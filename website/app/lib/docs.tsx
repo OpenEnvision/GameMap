@@ -11,8 +11,12 @@ import {
   docMessages,
   type DocLocale,
 } from "../../content/doc-language";
+import { unlocalizedPath } from "../../content/locale";
 import { pillars } from "./pillars";
 import { LanguageSwitcher, Link, useSiteI18n } from "./i18n";
+
+const isDocumentationHome = (pathname: string) =>
+  /^\/docs(?:\/zh)?\/?$/.test(unlocalizedPath(pathname));
 export function documentGroups(manifest: readonly DocumentMetadata[]) {
   const sectionFor = (slug: string) => {
     const path = slug.replace(/^zh\//, "");
@@ -72,7 +76,7 @@ export function DocumentationLanguage(_props: {
 function LearningNavigation() {
   const { t } = useSiteI18n();
   const { pathname } = useLocation();
-  const home = /^\/docs(?:\/zh)?\/?$/.test(pathname);
+  const home = isDocumentationHome(pathname);
   return (
     <nav className="docs-learn-nav" aria-label={t("Learn")}>
       <span className="docs-learn-label">{t("Learn")}</span>
@@ -142,8 +146,9 @@ export function DocumentationLayout({
     { t, href } = useSiteI18n(),
     selected = documentationViews(manifest, locale);
   const { pathname } = useLocation();
-  const home = /^\/docs(?:\/zh)?\/?$/.test(pathname);
+  const home = isDocumentationHome(pathname);
   const leaf = ([slug, name]: [string, string]): Item => ({
+    $id: `${locale}:${slug}`,
     type: "page",
     name:
       t(name) + (locale === "zh" && docLocale(slug) === "en" ? " · EN" : ""),
@@ -166,10 +171,14 @@ export function DocumentationLayout({
         ),
       ),
   );
+  // Fumadocs TreeContextProvider memoizes the sidebar tree by $id. Give each
+  // locale its own tree ID so client-side EN/ZH switches rebuild sidebar labels and links.
   const tree: Root = {
+    $id: `docs:${locale}`,
     name: text.title,
     children: groups.flatMap((group, index) => {
       const folder: Folder = {
+        $id: `${locale}:${group.title}`,
         type: "folder",
         name: folderName(group.title, group.pages.length),
         defaultOpen: home && index === 0,
@@ -177,6 +186,7 @@ export function DocumentationLayout({
           section.title
             ? [
                 {
+                  $id: `${locale}:${group.title}:${section.title}`,
                   type: "folder",
                   name: folderName(section.title, section.pages.length),
                   children: section.pages.map(leaf),
