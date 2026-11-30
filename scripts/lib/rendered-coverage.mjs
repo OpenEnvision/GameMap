@@ -3,6 +3,7 @@ import { parse, parseFragment } from "parse5";
 import { unified } from "unified";
 import remarkParse from "remark-parse";
 import remarkGfm from "remark-gfm";
+import { remarkHeading } from "fumadocs-core/mdx-plugins";
 import { visit } from "unist-util-visit";
 import { resolve } from "node:path";
 import { root, documentLinkResolver, sourceMarkdown } from "./documents.mjs";
@@ -299,20 +300,56 @@ export async function assertRenderedCoverage(
     const records = canonical.nodes.filter(
       (node) => attributes(node)["data-content-key"] === entry.key,
     );
-    assert.equal(
-      records.length,
-      1,
-      `${entry.key}: exactly one record must be present at ${entry.url}`,
-    );
-    const anchor = entry.url.split("#")[1];
-    if (anchor)
-      assert.ok(
-        canonical.nodes.some(
-          (node) => attributes(node).id === decodeURIComponent(anchor),
-        ),
-        `${entry.key}: missing canonical anchor ${anchor}`,
+    const gameLink = registry.gameLinkFor(entry);
+    if (gameLink) {
+      const target = gameLink.url;
+      const redirect = canonical.nodes.find(
+        (node) =>
+          node.tagName === "main" &&
+          attributes(node)["data-game-redirect"] === entry.key,
       );
-    assertRecordFields(entry, records[0], base);
+      assert.ok(redirect, `${entry.key}: missing direct game redirect`);
+      assert.equal(records.length, 0, `${entry.key}: no local case body`);
+      const links = elements(redirect).filter((node) => node.tagName === "a");
+      assert.equal(links.length, 1, `${entry.key}: one fallback link`);
+      visible(links[0], `${entry.key}: fallback link`);
+      assert.equal(
+        attributes(links[0]).href,
+        target,
+        `${entry.key}: fallback URL`,
+      );
+      const metas = canonical.nodes
+        .filter((node) => node.tagName === "meta")
+        .map(attributes);
+      assert.deepEqual(
+        metas
+          .filter((meta) => meta["http-equiv"] === "refresh")
+          .map((meta) => meta.content),
+        [`0;url=${target}`],
+        `${entry.key}: exact automatic redirect URL`,
+      );
+      assert.ok(
+        metas.some(
+          (meta) => meta.name === "robots" && meta.content === "noindex",
+        ),
+        `${entry.key}: fallback page must be noindex`,
+      );
+    } else {
+      assert.equal(
+        records.length,
+        1,
+        `${entry.key}: exactly one record must be present at ${entry.url}`,
+      );
+      const anchor = entry.url.split("#")[1];
+      if (anchor)
+        assert.ok(
+          canonical.nodes.some(
+            (node) => attributes(node).id === decodeURIComponent(anchor),
+          ),
+          `${entry.key}: missing canonical anchor ${anchor}`,
+        );
+      assertRecordFields(entry, records[0], base);
+    }
     const discovery = registry.collectionDiscoveryFor?.(entry) ?? {
       key: entry.key,
       url: entry.url,
@@ -387,11 +424,14 @@ export function assertMarkdownCoverage(
   assert.ok(body, `${metadata.slug}: missing rendered article body`);
   visible(body, metadata.slug);
   const bodyNodes = elements(body);
-  const processor = unified().use(remarkParse).use(remarkGfm);
+  const processor = unified()
+    .use(remarkParse)
+    .use(remarkGfm)
+    .use(remarkHeading, { generateToc: false });
   const { body: sourceBody, frontmatter } = sourceMarkdown(markdown);
   if (frontmatter)
     containsText([body], frontmatter, `${metadata.source} frontmatter`);
-  const tree = processor.parse(sourceBody);
+  const tree = processor.runSync(processor.parse(sourceBody));
   const rewrite = documentLinkResolver(documents, base);
   const normalizeDocumentAddress = (value) => {
     const url = new URL(value);
@@ -478,8 +518,8 @@ export function assertSearchCoverage(
     );
     assert.equal(
       document.url,
-      entry.url,
-      `Search canonical URL mismatch: ${entry.key}`,
+      registry.gameLinkFor(entry)?.url || entry.url,
+      `Search destination mismatch: ${entry.key}`,
     );
     assert.ok(
       document.text.includes(entry.title),

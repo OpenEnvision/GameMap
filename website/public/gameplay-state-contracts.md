@@ -1,3 +1,3 @@
-# Gameplay state, narrative checkpoints, and durable effects
+# State, checkpoints and replay in game experiments
 
-This document has moved to [Gameplay state, narrative checkpoints, and durable effects](./docs/evaluation/gameplay-state.md).
+This document has moved to [State, checkpoints and replay in game experiments](./docs/evaluation/gameplay-state.md).

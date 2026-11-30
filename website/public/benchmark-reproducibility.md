@@ -1,3 +1,3 @@
-# Reproducing game-development benchmarks
+# Reading and reproducing game AI benchmarks
 
-This document has moved to [Reproducing game-development benchmarks](./docs/evaluation/benchmarks.md).
+This document has moved to [Reading and reproducing game AI benchmarks](./docs/evaluation/benchmarks.md).

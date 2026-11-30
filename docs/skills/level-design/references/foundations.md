@@ -1,6 +1,6 @@
 # Foundations, Pre-production, Research, Worldbuilding, and Scope
 
-Sources: [What is level design](https://book.leveldesignbook.com/introduction), [How to make a level](https://book.leveldesignbook.com/process/overview), [Pre-production](https://book.leveldesignbook.com/process/preproduction), [Pacing](https://book.leveldesignbook.com/process/preproduction/pacing), [Research](https://book.leveldesignbook.com/process/preproduction/research), [Worldbuilding](https://book.leveldesignbook.com/process/preproduction/worldbuilding), [Scope](https://book.leveldesignbook.com/process/preproduction/scope). Adapted and reorganized under CC BY-NC-SA 4.0.
+In a prototype brief, specify what would change your next design decision. For a relay station, a participant who repeatedly walks past the gallery provides a reason to inspect the entrance. A participant who never saw the empty socket raises a different question about how the objective was introduced.
 
 ## 1. Decide what is being designed
 
@@ -136,3 +136,7 @@ Cut a costly weakly justified feature before uniformly degrading the entire leve
 ## Suggested deliverable
 
 One-page brief, the cheapest useful structural representation, one high-risk hypothesis, and the next playtest question. Add documentation when it improves a concrete decision or coordination problem.
+
+## Sources and attribution
+
+Sources: [What is level design](https://book.leveldesignbook.com/introduction), [How to make a level](https://book.leveldesignbook.com/process/overview), [Pre-production](https://book.leveldesignbook.com/process/preproduction), [Pacing](https://book.leveldesignbook.com/process/preproduction/pacing), [Research](https://book.leveldesignbook.com/process/preproduction/research), [Worldbuilding](https://book.leveldesignbook.com/process/preproduction/worldbuilding), [Scope](https://book.leveldesignbook.com/process/preproduction/scope). Adapted and reorganized under CC BY-NC-SA 4.0.

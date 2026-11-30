@@ -5,75 +5,66 @@ import { url } from "./site";
 export const learningPaths = [
   {
     id: "guides/reading-guide",
-    title: "Find the right reference",
+    title: "Trace a claim to its source",
     action:
-      "Three examples of choosing what to read: a Phaser touch port, a broken Godot import, and a world model with the wrong output.",
+      "Follow a Phaser port, a failed asset import, and a world-model demo back to the evidence needed to assess each claim.",
   },
   {
-    id: "guides/practical-guide",
-    title: "Prototype in Godot",
+    id: "evaluation/playing-policies",
+    title: "Compare game-playing policies",
     action:
-      "Make one room with three pickups and a locked exit. Get win, loss, and retry working before you add art.",
+      "Run two controllers on five small maps. Changing the move limit reveals which failures come from the policy and which come from the evaluation.",
   },
   {
-    id: "guides/level-design",
-    title: "Graybox and playtest",
+    id: "evaluation/development-evaluation",
+    title: "Evaluate a game development agent",
     action:
-      "Build a short out-and-back route. Watch where a first-time player turns, then change one thing in the layout.",
+      "Choose a game mechanic, define its expected behavior, and score the build an agent delivers. A project can compile and still implement the wrong rules.",
   },
 ] as const;
 
 export const learningBlockers = [
   {
-    question: "Retry starts with the wrong state",
+    question: "What changes when a generator adds a second route?",
     action:
-      "Compare the first round with the first frame after retry. Check the timer, counters, and spawned objects before touching the input code.",
-    ids: ["production/debugging"],
+      "Count the possible layouts, then measure how often each route length occurs. Two generators with the same range can favor quite different levels.",
+    ids: ["ecosystem/level-generators"],
   },
   {
-    question: "The animation breaks on import",
+    question: "Who controls an NPC’s quest state?",
     action:
-      "Put the old and new files in the same test scene. Check the rest pose and root motion before asking for a new export.",
-    ids: ["assets/validation", "assets/generation-delivery"],
+      "Separate the decision to grant a reward from the wording of the dialogue. Test what happens when a plausible reply conflicts with the quest log.",
+    ids: ["ecosystem/runtime-npcs", "evaluation/gameplay-state"],
   },
   {
-    question: "The edit disappears when you reopen the scene",
+    question: "Does a generated world respond to the player?",
     action:
-      "Find what was actually saved. Reopen the scene from disk before changing another node or rerunning the agent.",
-    ids: ["production/engine-operations", "production/native-operations"],
-  },
-  {
-    question: "The game runs in the editor. What do we ship?",
-    action:
-      "Install the exported build on the target machine. Check launch, a full round, and restart from the same package players will get.",
-    ids: ["production/release-readiness", "production/overview"],
+      "Branch from the same history, change one action, and revisit a location. The observations you can recover determine which claims about control or memory you can test.",
+    ids: ["ecosystem/world-models", "evaluation/benchmarks"],
   },
 ] as const;
 
 export const appliedLearningPaths = [
   {
-    title: "What can I learn from a playable demo?",
+    title: "Testing a locked exit in Three.js",
     action:
-      "Play one mechanic, then trace it to a published prompt, build log, or piece of source code.",
-    ids: ["guides/browser-game-case-study"],
+      "Replay a route through a one-room game, add a fourth fuse, and check whether the same inputs still open the exit.",
+    ids: ["guides/practical-guide", "production/debugging"],
   },
   {
-    title: "Did the agent fix the game?",
+    title: "A first encounter with a graybox level",
     action:
-      "Run the original repro and one neighboring mechanic. Keep a launch failure separate from a build that starts but plays wrong.",
-    ids: ["evaluation/development-evaluation", "evaluation/benchmarks"],
+      "Watch where a new player turns before offering a hint. A wrong turn can reveal a sightline problem even when the player eventually finishes.",
+    ids: [
+      "guides/level-design",
+      "skills/level-design/templates/playtest-report",
+    ],
   },
   {
-    title: "What should the NPC decide?",
+    title: "An asset handoff another person can check",
     action:
-      "Script the quest state first. Give the model room to vary the hint, and check what happens when it answers late or gives an impossible action.",
-    ids: ["ecosystem/runtime-npcs"],
-  },
-  {
-    title: "Does the world remember what happened?",
-    action:
-      "Take the key, open the door, leave, and come back. Check what stayed true and which state the system actually exposes.",
-    ids: ["ecosystem/world-models", "evaluation/gameplay-state"],
+      "Import the delivered file into a known scene and compare it with the source. A preview can hide changes in scale, material assignment, or animation.",
+    ids: ["assets/generation-delivery", "assets/validation"],
   },
 ] as const;
 

@@ -1,18 +1,18 @@
 import type { SearchDocument, SearchIndex } from "../../content/matching";
-import { parseSearchQuery, rankDocuments } from "../../content/matching";
+import { parseSearchQuery, rankSearchMatches } from "../../content/matching";
 import { contentKinds } from "../../content/models";
 import { localizedPath, translate, type Locale } from "../../content/locale";
 import { pages } from "../../content/site";
 import { searchKindInScope, type SearchScope } from "./search-scopes";
 
 const browsePages = [
-  ["docs", "docs", ["Docs", "Documentation", "Learning guides"]],
+  ["docs", "docs", ["Learn", "Docs", "Documentation", "Learning guides"]],
   ["resources", "tools", ["Tool library"]],
   ["agents", "tools", ["Agents", "Coding agents"]],
   ["testing", "tools", ["Test library"]],
   ["examples", "games", ["Games", "Game samples"]],
-  ["papers", "research", ["Paper library"]],
-  ["research", "research", ["Repository survey"]],
+  ["papers", "papers", ["Paper library"]],
+  ["research", "repositories", ["Repository survey", "Repositories"]],
 ] as const;
 
 function navigationDocuments(locale: Locale) {
@@ -29,7 +29,7 @@ function navigationDocuments(locale: Locale) {
       kind: "navigation",
       title,
       alternateTitle,
-      text: [title, alternateTitle, ...searchTerms].join("\n"),
+      aliases: searchTerms,
       url: localizedPath(page.path, locale),
     } satisfies SearchDocument;
     return { scope, document };
@@ -59,8 +59,16 @@ function preferCurrentLanguage(index: SearchIndex, locale: Locale) {
   return documents;
 }
 
-function loadSearchIndex(locale: Locale, docsOnly: boolean) {
-  const filename = docsOnly ? "docs-search-index.json" : "search-index.json";
+function loadSearchIndex(
+  locale: Locale,
+  scope: SearchScope,
+  includeText: boolean,
+) {
+  const filename = !includeText
+    ? "search-quick-index.json"
+    : scope === "docs"
+      ? "docs-search-index.json"
+      : "search-index.json";
   const path = `${import.meta.env.BASE_URL}${locale === "zh" ? "zh/" : ""}${filename}`;
   const existing = pending.get(path);
   if (existing) return existing;
@@ -81,15 +89,57 @@ function loadSearchIndex(locale: Locale, docsOnly: boolean) {
   return request;
 }
 
+export interface AtlasSearchResult {
+  id: string;
+  type: "page";
+  url: string;
+  content: string;
+  label: string;
+  description?: string;
+  textMatch?: boolean;
+}
+
+function isArchivedDocument(document: SearchDocument) {
+  return /^document:(?:zh\/)?(?:remote\/|remote-source-index$)/.test(
+    document.key,
+  );
+}
+
+function resultLabel(document: SearchDocument, locale: Locale) {
+  const { kind } = document;
+  if (kind === "navigation") return translate(locale, "Site page");
+  if (kind === "document")
+    return translate(
+      locale,
+      isArchivedDocument(document) ? "Archived source" : "Learn",
+    );
+  if (kind === "repository-research") return translate(locale, "Repository");
+  return translate(
+    locale,
+    (contentKinds as Record<string, { label: string }>)[kind]?.label || kind,
+  );
+}
+
+function presentExcerpt(value: string | undefined) {
+  const text = value
+    ?.replace(/\*\*|`/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (!text || text.length <= 220) return text;
+  const cut = text.lastIndexOf(" ", 220);
+  return text.slice(0, cut > 180 ? cut : 220).trimEnd() + "…";
+}
+
 export async function dialogSearch(
   query: string,
   locale: Locale,
   scope: SearchScope,
-) {
+  includeText: boolean,
+): Promise<AtlasSearchResult[]> {
   if (!parseSearchQuery(query).tokens.length) return [];
-  const index = await loadSearchIndex(locale, scope === "docs");
+  const index = await loadSearchIndex(locale, scope, includeText);
   const documents = preferCurrentLanguage(index, locale);
-  const matches = rankDocuments(
+  const matches = rankSearchMatches(
     [
       ...navigation[locale]
         .filter((page) => scope === "all" || page.scope === scope)
@@ -99,20 +149,24 @@ export async function dialogSearch(
       ),
     ],
     query,
+    { includeText },
   );
-  return matches.slice(0, 30).map((document) => ({
-    id: document.key,
-    type: "page" as const,
-    url: document.url,
-    content: document.title,
-    breadcrumbs: [
-      translate(
-        locale,
-        document.kind === "navigation"
-          ? "Site page"
-          : (contentKinds as Record<string, { label: string }>)[document.kind]
-              ?.label || document.kind,
-      ),
-    ],
-  }));
+  const seen = new Set<string>();
+  const results: AtlasSearchResult[] = [];
+  for (const { document, score, textMatch, excerpt } of matches) {
+    if (!includeText && score < 185 && isArchivedDocument(document)) continue;
+    if (seen.has(document.url)) continue;
+    seen.add(document.url);
+    results.push({
+      id: document.key,
+      type: "page",
+      url: document.url,
+      content: document.title,
+      label: resultLabel(document, locale),
+      description: presentExcerpt(excerpt ?? document.description),
+      textMatch,
+    });
+    if (results.length === 40) break;
+  }
+  return results;
 }

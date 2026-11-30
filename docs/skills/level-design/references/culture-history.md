@@ -1,6 +1,6 @@
 # Level Design as Culture and Historical Practice
 
-Sources: [Level design as culture](https://book.leveldesignbook.com/culture/overview), [History of the level designer](https://book.leveldesignbook.com/culture/history-level-designer), [Zero player level design](https://book.leveldesignbook.com/culture/zero-player), [Unfinished culture pages](https://book.leveldesignbook.com/culture/unfinished-pages), [History of architecture](https://book.leveldesignbook.com/culture/unfinished-pages/history-of-architecture), [Structural engineering primer](https://book.leveldesignbook.com/culture/unfinished-pages/structural-engineering-primer), [History of environment art](https://book.leveldesignbook.com/culture/unfinished-pages/history-of-environment-art), [History of furniture](https://book.leveldesignbook.com/culture/unfinished-pages/history-of-furniture), [History of encounter design](https://book.leveldesignbook.com/culture/unfinished-pages/history-encounter-design). Adapted and reorganized under CC BY-NC-SA 4.0.
+The same level can host competition, social play or a performance arranged for spectators. A benchmark based on time to exit presupposes a particular use of the map. Historical context helps identify whose goals are represented by that measure and which interactions it leaves out.
 
 ## 1. Why culture changes design advice
 
@@ -149,3 +149,7 @@ Use external, appropriate references when a project needs historical accuracy or
 ## Suggested analysis output
 
 State the work's social context, its success criteria, the production assumptions behind the proposed method, and one consequence for design. Keep historical interpretation separate from measured facts and predictions.
+
+## Sources and attribution
+
+Sources: [Level design as culture](https://book.leveldesignbook.com/culture/overview), [History of the level designer](https://book.leveldesignbook.com/culture/history-level-designer), [Zero player level design](https://book.leveldesignbook.com/culture/zero-player), [Unfinished culture pages](https://book.leveldesignbook.com/culture/unfinished-pages), [History of architecture](https://book.leveldesignbook.com/culture/unfinished-pages/history-of-architecture), [Structural engineering primer](https://book.leveldesignbook.com/culture/unfinished-pages/structural-engineering-primer), [History of environment art](https://book.leveldesignbook.com/culture/unfinished-pages/history-of-environment-art), [History of furniture](https://book.leveldesignbook.com/culture/unfinished-pages/history-of-furniture), [History of encounter design](https://book.leveldesignbook.com/culture/unfinished-pages/history-encounter-design). Adapted and reorganized under CC BY-NC-SA 4.0.

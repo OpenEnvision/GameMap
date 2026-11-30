@@ -1,12 +1,12 @@
-# World models: categories and selection
+# Testing action-conditioned world models
 
-A world-model demo can be useful to a game team without being the thing the team ships. Before assigning work, ask whether the next person needs editable geometry, executable rules, an agent-training environment or a video reference. The distinction determines the handoff, the remaining engine work and who can judge completion.
+A player collects the only key in a room, walks out and comes back. An image model can draw the room convincingly on both visits. Whether the key is still on the floor depends on the earlier action. That dependency gives us a test of memory with a known alternative outcome. A second test, opening the door, probes whether the remembered event constrains later actions.
 
-## Name clarification
+## Design two histories with a common viewpoint
 
-- `solarrender` most likely refers to **SolarRenderer: Few-Step Generative Reference Rendering**. The authors' [project page](https://enderfga.cn/SolarRenderer/), [repository](https://github.com/Enderfga/SolarRenderer), [weights](https://huggingface.co/Enderfga/SolarRenderer), and [data](https://huggingface.co/datasets/Enderfga/SolarRenderer-Data) were reviewed. The authors provide a standalone paper PDF, but its full text could not be extracted in the browser. Descriptions therefore rely on the official project and repository; no arXiv identifier is assumed.
-- `steamingrender-h3` most likely refers to NVIDIA's **StreamRender-H3**, officially titled [Interactive Coding Worlds with Real-time Streaming Diffusion Render](https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/). It is a Sol-Engine research system and technical blog, not a verified standalone arXiv paper.
-- Both pass engine- or program-produced structure to a generative video renderer. SolarRenderer's four-step generation and block-causal streaming interface share interface ideas with StreamRender-H3's two-step streaming deployment. Training objectives, control representations, hardware, and throughput differ, so an unconditional speed ranking would be misleading.
+Start two episodes at the same checkpoint. In one, collect the key. In the other, walk past it. Match the return viewpoint, elapsed time and door interaction as closely as the interface allows. If the model supports stochastic rollouts, draw several continuations from each history. Record the visible key, any inventory signal, and whether input can actually move the character through the door. If the system only renders a supplied engine trajectory, evaluate its depiction of the transition and assign the rule test to the engine.
+
+GameNGen predicts frames from previous frames and actions. Its authors measured next-frame quality and asked observers to discriminate short simulated clips from game recordings. Those measures concern visual prediction and perception. A return journey tests how feedback changes after a specific intervention, across an interval that the researcher controls. Report the interval and the cases where the necessary state was unobservable. [GameNGen project](https://gamengen.github.io/)
 
 ## Four distinct approaches
 

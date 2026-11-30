@@ -7,19 +7,27 @@ import type {
   DemoContent,
   DocumentMetadata,
 } from "./models";
-import { contentKinds } from "./models";
+import { contentKinds, originalGameLink } from "./models";
 import { fieldRules, presentFields, assertKeys } from "./fields";
 import { pages, tracks, url, detailRoutes, documentRedirects } from "./site";
 import type { Dimension } from "../src/types";
 import type { LearningMedia } from "../src/data/learningMedia";
 import type { ResourceIdentity } from "../src/data/resourceIdentities";
 import { publicAsset } from "../src/publicAsset";
-import { localizedPath, documentLanguages } from "./locale";
+import {
+  localizedPath,
+  documentLanguages,
+  translatedDocumentRedirects,
+} from "./locale";
 import { researchExampleListings } from "./research-games";
 import { anyPageCoverSchema, gameplayMediaSchema } from "./contracts";
 import type { GameplayMedia } from "../src/data/gameplayScreenshots";
 import { pageCoverAlt } from "./media";
-import { resourceForReading } from "./resource-compatibility";
+import {
+  isRetiredResource,
+  removeRetiredResourceLinks,
+  resourceForReading,
+} from "./resource-compatibility";
 
 const imageKeys = {
   src: true,
@@ -197,7 +205,14 @@ export function createRegistry(
 ): ContentRegistry {
   const entries: ContentEntry[] = [];
   const keys = new Map<string, ContentEntry>();
-  const resourceIds = new Set(sources.resources.map((resource) => resource.id));
+  const resources = sources.resources.filter(
+    (resource) => !isRetiredResource(resource),
+  );
+  const resourceIds = new Set(resources.map((resource) => resource.id));
+  const authoredResourceIds = new Set(sources.resources.map(({ id }) => id));
+  const retired = new Set(
+    [...authoredResourceIds].filter((id) => !resourceIds.has(id)),
+  );
   const demos = collectDemos(sources);
   const demoById = new Map(demos.map((demo) => [demo.id, demo]));
   function add<K extends ContentKind>(
@@ -239,7 +254,7 @@ export function createRegistry(
     add("paper", item.id, item, url.paper(item.id));
   for (const item of sources.threejsGames)
     add("threejs-game", item.id, item, url.threejsGame(item.id));
-  for (const resource of sources.resources) {
+  for (const resource of resources) {
     const item = resourceForReading(resource);
     const entry = add("resource", item.id, item, url.resource(item.id));
     const image = sources.projectMedia[item.id];
@@ -279,8 +294,8 @@ export function createRegistry(
   }
   const caseIds = new Set(sources.learningPaths.map((item) => item.id));
   for (const [name, values, owners] of [
-    ["projectMedia", sources.projectMedia, resourceIds],
-    ["identities", sources.identities, resourceIds],
+    ["projectMedia", sources.projectMedia, authoredResourceIds],
+    ["identities", sources.identities, authoredResourceIds],
     ["learningMedia", sources.learningMedia, caseIds],
     [
       "researchGameMedia",
@@ -294,7 +309,8 @@ export function createRegistry(
       check(owners.has(id), `Orphan ${name} attachment: ${id}`);
   for (const id of Object.keys(sources.gameCaseAgents))
     check(caseIds.has(id), `Attribution refers to missing game case: ${id}`);
-  for (const item of sources.learningPaths) {
+  for (const path of sources.learningPaths) {
+    const item = removeRetiredResourceLinks(path, retired);
     const attribution = sources.gameCaseAgents[item.id];
     if (item.category !== "community")
       check(
@@ -323,8 +339,10 @@ export function createRegistry(
         `Missing related resource ${id} in ${item.id}`,
       );
   }
-  for (const item of sources.foundationPaths)
+  for (const path of sources.foundationPaths) {
+    const item = removeRetiredResourceLinks(path, retired);
     add("foundation", item.id, item, url.example(item.id));
+  }
   for (const item of sources.repositoryResearch.records) {
     const entry = add(
       "repository-research",
@@ -550,6 +568,14 @@ export function createRegistry(
         entry.kind === "threejs-game",
     ),
   );
+  const gameLinkFor = (entry: ContentEntry) => {
+    if (
+      entry.kind === "repository-research" &&
+      researchListings.get(entry.key)?.key !== entry.key
+    )
+      return undefined;
+    return originalGameLink(entry);
+  };
   const registry: ContentRegistry = {
     entries,
     get: <K extends ContentKind>(kind: K, id: string) =>
@@ -562,12 +588,15 @@ export function createRegistry(
     all: <K extends ContentKind>(kind: K) =>
       entries.filter((entry) => entry.kind === kind) as ContentEntry<K>[],
     byKey: (key) => keys.get(key),
+    gameLinkFor,
     collectionDiscoveryFor: (entry) => {
       const listed = researchListings.get(entry.key);
       return listed
         ? {
             key: listed.key,
-            url: localizedPath(listed.url, entry.locale || "en"),
+            url:
+              gameLinkFor(listed)?.url ||
+              localizedPath(listed.url, entry.locale || "en"),
             collectionUrl: localizedPath(
               pages.examples.path,
               entry.locale || "en",
@@ -575,7 +604,7 @@ export function createRegistry(
           }
         : {
             key: entry.key,
-            url: entry.url,
+            url: gameLinkFor(entry)?.url || entry.url,
             collectionUrl: entry.collectionUrl,
           };
     },
@@ -611,7 +640,9 @@ export function expectedContentKeys(
     ...sources.repositoryResearch.records.map(
       (item) => `repository-research:${item.requested_repo}`,
     ),
-    ...sources.resources.map((item) => `resource:${item.id}`),
+    ...sources.resources
+      .filter((item) => !isRetiredResource(item))
+      .map((item) => `resource:${item.id}`),
     ...sources.learningPaths.map((item) => `example:${item.id}`),
     ...sources.foundationPaths.map((item) => `foundation:${item.id}`),
     ...sources.agentGameResources.map((item) => `agent:${item.id}`),
@@ -690,6 +721,7 @@ export function staticPagePaths(registry: ContentRegistry) {
       "/zh/docs/",
       "/zh/404/",
       ...Object.keys(documentRedirects),
+      ...Object.keys(translatedDocumentRedirects(documents)),
     ]),
   ];
 }

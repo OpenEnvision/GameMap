@@ -1,3 +1,3 @@
-# Asset candidate selection and visual-feedback creation
+# Evaluating how a system selects game assets
 
-This document has moved to [Asset candidate selection and visual-feedback creation](./docs/assets/selection.md).
+This document has moved to [Evaluating how a system selects game assets](./docs/assets/selection.md).

@@ -7,7 +7,13 @@ import remarkParse from "remark-parse";
 import remarkGfm from "remark-gfm";
 import { remarkHeading } from "fumadocs-core/mdx-plugins";
 import { visit } from "unist-util-visit";
-import { root, slash, preparedMarkdown } from "./documents.mjs";
+import {
+  root,
+  slash,
+  preparedMarkdown,
+  publishedDocumentRoute,
+  publishedDocumentSite,
+} from "./documents.mjs";
 import documentRedirects from "../../website/content/document-redirects.json" with { type: "json" };
 
 // Historical remote records retain their original language and provenance.
@@ -41,10 +47,34 @@ const phrasing = new Set([
 
 /** Rebase source links rather than resolving copied links from the new zh/ directory. */
 export function translatedDocumentLink(url, source, target, documents) {
+  const sharedSource =
+    source === "README.md" ||
+    source === "CONTRIBUTING.md" ||
+    source.startsWith("docs/reference/");
+  const route = sharedSource && url && publishedDocumentRoute(url);
+  if (route) {
+    if (/^\/(?:zh(?:\/|$)|docs\/zh(?:\/|$))/.test(route)) return url;
+    const localized = route.replace(/^\/docs(?=\/|$)/, "/docs/zh");
+    return (
+      publishedDocumentSite + (localized === route ? "/zh" + route : localized)
+    );
+  }
   if (!url || /^(?:[a-z][a-z\d+.-]*:|\/|#)/i.test(url)) return url;
   const [, path, suffix] = url.match(/^([^?#]*)(.*)$/);
   if (!path) return url;
   const absolute = resolve(root, dirname(source), decodeURI(path));
+  const localLab = slash(
+    relative(resolve(root, "website/public/learn"), absolute),
+  );
+  if (
+    !localLab.startsWith("../") &&
+    localLab.endsWith(".html") &&
+    suffix === "?lang=en"
+  )
+    return (
+      encodeURI(slash(relative(resolve(root, dirname(target)), absolute))) +
+      "?lang=zh"
+    );
   const original = documents.find(
     (page) => resolve(root, page.source) === absolute,
   );

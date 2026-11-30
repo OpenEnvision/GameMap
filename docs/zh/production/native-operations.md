@@ -1,10 +1,8 @@
-# 原生操作细节与生命周期边界
+# 用引擎原生操作校准实验
 
-自动化脚本报告按下了 Interact，游戏却可能根本没收到交互。同样的问题也会出现在烘焙与保存光照图之间，或停止音频事件与听完尾音之间。应按原生操作的真实生命周期决定等什么、收什么，以及失败交给谁；同时参照[引擎操作参考](engine-operations.md#animation-rendering-and-interchange)。
+试玩代理按下交互键，游戏没有反应。若连输入探针是否正常都不知道，再换十张地图运行策略也很难解释结果。在 Godot 4.5 中，`action_press()` 改变的是轮询能读到的动作状态。通过 `Node._input()` 监听输入的代码走另一条路径，测试程序可以用 `parse_input_event()` 向这条路径注入事件。[Godot 4.5 输入接口](https://docs.godotengine.org/en/4.5/classes/class_input.html#class-input-method-action-press)
 
-Godot 菜单能响应、玩家交互却没反应时，先看控制器怎样读取输入，再决定改不改它。[Godot 4.5 Input 参考](https://docs.godotengine.org/en/4.5/classes/class_input.html#class-input-method-action-press)说明，`action_press()` 改变轮询状态，却不调用 `Node._input()`；`parse_input_event()` 则进入事件路径。两条路径覆盖的控制器实现不同，测试端选错路径时，还不能证明玩法有缺陷。
-
-让自动化负责人提供注入动作和目标视口，玩法程序员说明应由哪个处理函数接收，以及 GUI 能否消费事件。沿原始送达、目标处理函数、世界状态变化逐步核对，再决定修注入、焦点/路由还是玩法。没有响应不能直接变成连续重发交互：第一条命令可能仍在排队，重复购买或拾取可能再产生一次效果。下方输入章节说明了消除这种不确定性所需的缓冲、更新和重置边界。
+用预期效果明确的小场景校准测试程序。记录处理函数是否被调用，同时独立观察游戏效果，例如拾取前后的物品数。比较真实按键、合成输入事件和无输入三种情况。每次都先恢复物品、背包、界面焦点和按键状态。如果只有一种输入路径失效，报告代理得分时注明这项限制。第一条事件仍在等待时反复下发动作，可能导致一次拾取被计算两次。
 
 ## 如何理解生命周期限制
 
@@ -342,10 +340,6 @@ Godot 的 [AudioServer 参考](https://docs.godotengine.org/en/4.5/classes/class
 [Epic 的行为树概述](https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---overview)，按 UE 5.8 文档检查，描述了所观察的 Blackboard 条件中止低优先级分支，以及 Simple Parallel／服务如何组织行为。概念上的并行不等于操作系统线程并行，也不能确立通用取消契约。
 
 关于运行时内容更新，[Godot 4.4 包激活](work-orders.md#godot-44-content-patches-mounting-is-not-dependency-activation)区分了已挂载包字节与缓存资源／依赖激活。这是独立的版本专用来源契约，而非热更新执行结果。
-
-## 有意保留的缺口
-
-这些条目没有一个提供通用保存／重新打开驱动器、跨引擎对象身份映射、渲染完成采集器、音频设备观察者、主机工具链、许可使用权或确定性重置夹具。并不暗示存在工作室私有 API。生产使用前，应通过可丢弃项目和自有进程验证取消与恢复；破坏性清理、源代码管理提交、分发和付费服务调用不属于本次仅限来源的研究范围。
 
 ## 录制对话与口型提示验证
 

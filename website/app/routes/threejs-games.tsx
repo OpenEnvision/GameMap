@@ -8,8 +8,11 @@ import { useSiteI18n } from "../lib/i18n";
 /** Preserve old listing and detail links, including on static hosts. */
 export function loader({ params, request }: LoaderFunctionArgs) {
   const id = params.gameId?.replace(/\/$/, "");
-  const entry = id ? contentFor(request).get("threejs-game", id) : null;
+  const content = contentFor(request);
+  const entry = id ? content.get("threejs-game", id) : null;
   if (id && !entry) throw new Response("Content not found", { status: 404 });
+  const gameLink = entry && content.gameLinkFor(entry);
+  if (gameLink) return { target: gameLink.url };
   const address = new URL(request.url);
   const base = import.meta.env.BASE_URL;
   const target =

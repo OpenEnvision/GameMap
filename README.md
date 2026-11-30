@@ -8,7 +8,7 @@
 
 Game examples you can study, production guides you can use on a project, and source notes for evaluating AI in games.
 
-[Website](https://openenvision.org/GameMap/) · [Resource catalog](docs/reference/catalog.md) · [Documentation](docs/guides/practical-guide.md) · [中文指南](docs/zh/guides/reading-guide.md) · [Contributing](CONTRIBUTING.md)
+[Website](https://openenvision.org/GameMap/) · [Resource catalog](docs/reference/catalog.md) · [Documentation](https://openenvision.github.io/GameMap/docs/) · [中文指南](docs/zh/guides/reading-guide.md) · [Contributing](CONTRIBUTING.md)
 
 </div>
 
@@ -44,11 +44,15 @@ https://github.com/OpenEnvision/GameMap
 - [Attribution and Reuse](#attribution-and-reuse)
 - [Citation](#citation)
 
+<a name="motivation"></a>
+
 ## Motivation
 
 AI-assisted game development spans materials that rarely live in one place: coding agents and MCP bridges for game engines, procedural and generative asset pipelines, playable browser and desktop games with public source code, world-model papers, and production postmortems covering validation, runtime performance, and API terms.
 
 That landscape changes rapidly and mixes shipped tools, partial research code, recorded demos, and marketing previews. GameMap organizes this space into a structured, source-reviewed atlas so readers can verify what is playable, what ships full source, what runs locally versus through a hosted API, and what limits remain before adopting a workflow in production.
+
+<a name="what-gamemap-is"></a>
 
 ## What GameMap Is
 
@@ -65,6 +69,8 @@ GameMap is not:
 - A leaderboard ranking models, engines, or studios across incomparable tasks or hardware.
 - A claim of independent playtesting, security certification, or commercial licensing clearance for third-party projects.
 - A substitute for inspecting primary repositories, papers, model cards, and upstream licenses.
+
+<a name="scope"></a>
 
 ## Scope
 
@@ -85,7 +91,7 @@ Structured catalog entries have a purpose category and a separate collection des
 | `publishing` | Publishing: stores, game distribution, and release workflows. | [Production overview](docs/production/overview.md) |
 | `world` | World models: learned simulation, code-based state, neural rendering, and interactive worlds. | [World models](docs/ecosystem/world-models.md) |
 
-The collections are `tools` (Tools & platforms), `learning` (Guides & examples), `research` (Research & benchmarks), and `reference` (Technical references). Papers and research prototypes remain distinguishable from usable tools; low-level operating-system or engine APIs remain technical references. The stable `2d` and `3d` category IDs describe asset work, while `dimensions` independently records whether a resource applies to 2D or 3D games.
+The collections are `tools` (Tools & platforms), `learning` (Guides & examples), and `research` (Research & benchmarks). Papers and research prototypes belong in `research`. The stable `2d` and `3d` category IDs describe asset work, while `dimensions` independently records whether a resource applies to 2D or 3D games.
 
 ### Collections and guides
 
@@ -94,10 +100,12 @@ Beyond the resource catalog, GameMap maintains dedicated collections and long-fo
 | Pillar | What it covers | Starting point |
 | --- | --- | --- |
 | Resource catalog | Searchable tools, frameworks, benchmarks, papers, and documentation entries. | [Full resource catalog](docs/reference/catalog.md) |
-| Games and workflows | Playable browser and desktop projects, creator build evidence, and complete game source. | [Game examples](/examples/) |
+| Games and workflows | Playable browser and desktop projects, creator build evidence, and complete game source. | [Game examples](https://openenvision.github.io/GameMap/examples/) |
 | Production and testing | Practical engine interfaces, evaluation methods, testing starters, and evidence boundaries. | [Testing library](docs/reference/testing-library.md) |
-| Repository research | Repository evidence for games, engines, agents, tools, and research, with review scope and license status. | [Repository research](/research/) |
+| Repository research | Repository evidence for games, engines, agents, tools, and research, with review scope and license status. | [Repository research](https://openenvision.github.io/GameMap/research/) |
 | Level design skill | A complete skill package with spatial layout references and reusable review templates. | [Level design guide](docs/guides/level-design.md) |
+
+<a name="editorial-standard"></a>
 
 ## Editorial Standard
 
@@ -112,6 +120,8 @@ Candidate resources, games, and research notes are reviewed against five dimensi
 | Taxonomic fit | Does the entry map cleanly to canonical categories, stages, dimensions, and stable `kind:id` identities without inflating counts through duplication? |
 
 Research candidates are never silently promoted into curated resources or verified playable cases, and ordinary engine foundations are not labeled as AI-authored games. See [Contributing](CONTRIBUTING.md) for the complete entry schema and evidence rules.
+
+<a name="information-architecture"></a>
 
 ## Information Architecture
 
@@ -143,6 +153,8 @@ All public routes are statically pre-rendered in English (`/`) and Chinese (`/zh
 | `scripts/` | Build generators (`build/`), validators (`check/`), shared catalog libraries (`lib/`), and Supabase direct SQL helper (`community-direct.mjs`). |
 | `supabase/direct-mode/` | Optional zero-server Supabase Direct community SQL schema and RPC setup. |
 
+<a name="metadata-model"></a>
+
 ## Metadata Model
 
 Structured resources follow versioned contracts declared in `website/content/contracts.ts`. Each segment in `data/segments/*.json` stores records with stable, authored `id` keys:
@@ -168,6 +180,8 @@ Structured resources follow versioned contracts declared in `website/content/con
 
 Authoritative schemas, coverage guarantees, one-to-many recordings, and bilingual fingerprint rules are documented in the [content model and coverage contract](docs/project/content-model.md).
 
+<a name="local-development"></a>
+
 ## Local Development
 
 GameMap requires **Node.js 22.22 or newer**. Start the local development server with:
@@ -187,6 +201,10 @@ npm run preview
 
 The public website is statically pre-rendered with Fumadocs, React Router, TypeScript, and Vite. See [development and deployment](docs/project/deployment.md) for full build and preview instructions.
 
+Run `npm run package:source` to create `build/GameMap-source.zip` from the current working tree, including local edits. Packaging requires Git and Python 3.9 or newer and follows the project's `.gitignore` rules. To write to another drive, pass the destination with `npm run package:source -- /path/to/GameMap-source.zip`.
+
+<a name="deployment-and-community"></a>
+
 ## Deployment and Community
 
 GameMap deploys directly to **GitHub Pages** via `.github/workflows/deploy-pages.yml` with zero backend servers required:
@@ -204,6 +222,8 @@ Settings -> Pages -> Build and deployment -> Source -> GitHub Actions
 
 See [development and deployment](docs/project/deployment.md) for Supabase direct-mode SQL generation (`npm run community:direct-sql`) and optional GitHub Actions repository variables (`GAMEMAP_SUPABASE_URL`, `GAMEMAP_SUPABASE_PUBLISHABLE_KEY`).
 
+<a name="quality-assurance"></a>
+
 ## Quality Assurance
 
 Run repository checks before opening a pull request or publishing a release:
@@ -218,11 +238,15 @@ Run repository checks before opening a pull request or publishing a release:
 
 These automated checks verify internal consistency, translation completeness, and rendered coverage; they do not install, train, or execute third-party game repositories.
 
+<a name="attribution-and-reuse"></a>
+
 ## Attribution and Reuse
 
 Repository code and GameMap-authored documentation are licensed under the **MIT License** (`LICENSE`). Original projects, brand marks, and third-party media remain with their respective rights holders.
 
 The bundled level-design adaptation is **CC BY-NC-SA 4.0**, with noncommercial and share-alike conditions. Read its [attribution and license](docs/skills/level-design/LICENSE.md) before reuse.
+
+<a name="citation"></a>
 
 ## Citation
 

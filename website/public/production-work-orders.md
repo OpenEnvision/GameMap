@@ -1,3 +1,3 @@
-# Production work orders: artifacts, recovery, and acceptance
+# Specifying production tasks for a game-development agent
 
-This document has moved to [Production work orders: artifacts, recovery, and acceptance](./docs/production/work-orders.md).
+This document has moved to [Specifying production tasks for a game-development agent](./docs/production/work-orders.md).

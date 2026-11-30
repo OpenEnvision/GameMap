@@ -1,3 +1,3 @@
-# Make a one-room Godot prototype
+# Test a game rule in a Three.js prototype
 
-This document has moved to [Make a one-room Godot prototype](./docs/guides/practical-guide.md).
+This document has moved to [Test a game rule in a Three.js prototype](./docs/guides/practical-guide.md).

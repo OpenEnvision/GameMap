@@ -3,6 +3,8 @@ import { canonicalValue } from "../catalog/codec.mjs";
 import { readFile } from "node:fs/promises";
 import documentRedirects from "../../../website/content/document-redirects.json" with { type: "json" };
 
+const supplementalGroup = "supplemental";
+
 export async function loadRepositoryResearch() {
   return validateRepositoryResearch(
     JSON.parse(
@@ -24,21 +26,31 @@ export function validateRepositoryResearch(data) {
     "This pinned source inventory contains 253 candidates",
   );
   assert.equal(new URL(data.source.url).protocol, "https:");
+  assert.ok(!Object.hasOwn(data.source.groups, supplementalGroup));
+  const supplemental = data.records.filter(
+    (row) => row.group === supplementalGroup,
+  );
   assert.deepEqual(
     new Set(Object.keys(data.group_titles)),
-    new Set(["reference", ...Object.keys(data.source.groups)]),
-    "Every source group must render",
+    new Set([
+      "reference",
+      ...Object.keys(data.source.groups),
+      ...(supplemental.length ? [supplementalGroup] : []),
+    ]),
+    "Every discovery group must render",
   );
-  const indexed = data.records.filter((row) => row.group !== "reference");
+  const indexed = data.records.filter(
+    (row) => row.group !== "reference" && row.group !== supplementalGroup,
+  );
   assert.equal(
     indexed.length,
     data.source.indexed_count,
     "Preserve every indexed candidate",
   );
   assert.equal(
-    new Set(indexed.map((row) => row.requested_repo.toLowerCase())).size,
-    indexed.length,
-    "Duplicate source candidate",
+    new Set(data.records.map((row) => row.requested_repo.toLowerCase())).size,
+    data.records.length,
+    "Duplicate requested repository",
   );
   assert.equal(
     data.records.filter((row) => row.group === "reference").length,
@@ -81,8 +93,25 @@ export function validateRepositoryResearch(data) {
     for (const url of row.source_urls)
       assert.equal(new URL(url).protocol, "https:");
     assert.match(row.checked_at, /^\d{4}-\d{2}-\d{2}$/);
-    if (row.group !== "reference")
-      assert.ok(data.source.groups[row.group].includes(row.requested_repo));
+    if (row.group !== "reference" && row.group !== supplementalGroup)
+      assert.ok(data.source.groups[row.group]?.includes(row.requested_repo));
+  }
+  if (supplemental.length) {
+    const known = new Set(
+      data.records
+        .filter((row) => row.group !== supplementalGroup)
+        .flatMap((row) => [row.requested_repo, row.canonical_repo])
+        .filter(Boolean)
+        .map((repo) => repo.toLowerCase()),
+    );
+    for (const row of supplemental) {
+      const current = (row.canonical_repo || row.requested_repo).toLowerCase();
+      assert.ok(
+        !known.has(current),
+        `Duplicate repository identity: ${current}`,
+      );
+      known.add(current);
+    }
   }
   return data;
 }

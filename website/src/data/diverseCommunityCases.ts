@@ -265,7 +265,7 @@ export const diverseCommunityCases: LearningPath[] = [
       url: 'https://github.com/TwitchCaptain/snake',
       note: 'The author-controlled repository description says the game was created by DeepSeek. This is an attribution, not a reproducible prompt log.',
     },
-    resourceIds: ['deepseek-agent-integrations'],
+    resourceIds: [],
   },
   {
     id: 'deepseek-mini-ksp',
@@ -303,6 +303,6 @@ export const diverseCommunityCases: LearningPath[] = [
       url: 'https://github.com/BairlyEmei/mini-ksp',
       note: 'AI development attribution appears in the author-controlled repository description. The Chinese README describes the shipped mechanics and local run procedure.',
     },
-    resourceIds: ['deepseek-agent-integrations', 'threejs'],
+    resourceIds: ['threejs'],
   },
 ]

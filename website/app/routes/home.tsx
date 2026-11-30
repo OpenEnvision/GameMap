@@ -51,7 +51,6 @@ const marqueeRows = [
     "codex",
     "claude-code",
     "gemini-cli",
-    "deepseek-agent-integrations",
     "cline",
     "openhands",
     "godot-engine",
@@ -100,14 +99,15 @@ export function loader({ request }: LoaderFunctionArgs) {
     const swap = Math.floor(random() * (index + 1));
     [pool[index], pool[swap]] = [pool[swap], pool[index]];
   }
-  // The wall renders plain anchors, so record addresses carry the site base.
+  // The wall renders plain anchors; only GameMap addresses need the site base.
   const base = import.meta.env.BASE_URL;
   const wall: WallGame[] = pool.slice(0, WALL_SIZE).map((entry) => ({
     id: entry.id,
     title: entry.title,
     src: publicAsset(media[entry.id].src),
     alt: media[entry.id].alt,
-    url: base + entry.url.replace(/^\/+/, ""),
+    url:
+      content.gameLinkFor(entry)?.url || base + entry.url.replace(/^\/+/, ""),
   }));
   // Every figure is counted the way the page it links to counts it.
   const games = exampleGames(content);
@@ -305,7 +305,7 @@ export default function Home() {
             <input
               name="q"
               aria-label={t("Search all game development content")}
-              placeholder={t("What would you like to build?")}
+              placeholder={t("Search guides, tools, games or papers…")}
               autoComplete="off"
             />
             <button

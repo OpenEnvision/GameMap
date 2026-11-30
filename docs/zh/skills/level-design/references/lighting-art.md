@@ -1,6 +1,6 @@
 # 照明、黑暗、环境美术、纹理与叙事
 
-来源：[照明](https://book.leveldesignbook.com/process/lighting)、[三点照明](https://book.leveldesignbook.com/process/lighting/three-point)、[D6 照明](https://book.leveldesignbook.com/process/lighting/d6-lighting)、[黑暗照明](https://book.leveldesignbook.com/process/lighting/darkness)、[环境美术](https://book.leveldesignbook.com/process/env-art)、[形状与色彩心理学](https://book.leveldesignbook.com/process/env-art/psychology)、[纹理](https://book.leveldesignbook.com/process/env-art/texturing)、[叙事](https://book.leveldesignbook.com/process/env-art/storytelling)。依据 CC BY-NC-SA 4.0 改编与重组。
+若要研究照明改动能否提示路线，先用相同机位和曝光记录两个版本，再在移动中接近开口。成对图像可说明画面改了什么；行进记录则能说明开口何时进入视野，以及玩家是否选择走进去。
 
 ## 1. 保留可玩的关系
 
@@ -174,3 +174,7 @@
 - 环境证据是否无需作者解释就能支撑一种解读？
 - 照明与材质在目标硬件上是否负担得起？
 - 哪些主张仍是等待试玩测试的假设？
+
+## 来源与署名
+
+来源：[照明](https://book.leveldesignbook.com/process/lighting)、[三点照明](https://book.leveldesignbook.com/process/lighting/three-point)、[D6 照明](https://book.leveldesignbook.com/process/lighting/d6-lighting)、[黑暗照明](https://book.leveldesignbook.com/process/lighting/darkness)、[环境美术](https://book.leveldesignbook.com/process/env-art)、[形状与色彩心理学](https://book.leveldesignbook.com/process/env-art/psychology)、[纹理](https://book.leveldesignbook.com/process/env-art/texturing)、[叙事](https://book.leveldesignbook.com/process/env-art/storytelling)。依据 CC BY-NC-SA 4.0 改编与重组。

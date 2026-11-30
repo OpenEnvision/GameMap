@@ -1,6 +1,6 @@
 # 寻路引导、玩家理解与试玩测试
 
-来源：[寻路引导](https://book.leveldesignbook.com/process/blockout/wayfinding)、[试玩测试](https://book.leveldesignbook.com/process/blockout/playtesting)、[玩家画像](https://book.leveldesignbook.com/process/blockout/playtesting/persona)。依据 CC BY-NC-SA 4.0 改编与重组。玩家画像页面简短且未完成；此处的操作检查清单属于改编。
+两个玩家走进同一条岔路，原因可能完全不同。一个也许没看到入口，另一个可能看到了却以为门锁着。先记录两人走向何处、当时能看见哪些线索，再听他们解释预期。仅凭路线记录区分不了这两种情况。
 
 ## 1. 区分导航问题
 
@@ -183,3 +183,7 @@
 使用[试玩测试报告模板](../templates/playtest-report.md)。说明样本限制，并明确结论属于观察、有证据支持的解释，还是未经测试的假设。
 
 如果没有开展试玩测试，应提供计划，并将发现标为 **专家走查** 或 **假设** ，绝不能写成“玩家做了什么”。
+
+## 来源与署名
+
+来源：[寻路引导](https://book.leveldesignbook.com/process/blockout/wayfinding)、[试玩测试](https://book.leveldesignbook.com/process/blockout/playtesting)、[玩家画像](https://book.leveldesignbook.com/process/blockout/playtesting/persona)。依据 CC BY-NC-SA 4.0 改编与重组。玩家画像页面简短且未完成；此处的操作检查清单属于改编。

@@ -1,6 +1,6 @@
 # Content model and coverage contract
 
-If a game is in a source fragment but missing from search, follow its stable ID. Check that the fragment reaches the owning collection, that its detail route was built, and that the search index lists that route. A row can pass source validation and still disappear at one of these steps. For a missing Chinese field, start from the same ID and compare the translation fingerprint before changing the page component.
+A GameMap entry can identify a tool, record a repository inspection, or connect a playable build to its creator’s account. Each supports a different kind of claim. When citing an entry, identify which evidence the record contains. When investigating a missing entry, trace its stable ID from the source fragment to the collection, detail page and search index.
 
 ## Authoritative definitions
 

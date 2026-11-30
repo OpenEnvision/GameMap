@@ -37,6 +37,7 @@ export function CommunityWorkCard({ work }: { work: CommunityWork }) {
   const { t } = useSiteI18n(),
     community = useCommunity(),
     first = work.screenshots[0];
+  const gameLink = { url: work.url, kind: work.accessKind };
   return (
     <GameCard
       contentKey={work.key}
@@ -44,7 +45,8 @@ export function CommunityWorkCard({ work }: { work: CommunityWork }) {
       description={work.description}
       track={work.track}
       engine={work.engine}
-      demo={{ url: work.url, kind: work.accessKind }}
+      demo={gameLink}
+      gameLink={gameLink}
       sourceUrl={work.sourceUrl || undefined}
       media={
         first

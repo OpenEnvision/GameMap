@@ -1,8 +1,8 @@
-# Community AI game case review
+# Evidence behind the community game cases
 
-If you want to try a small AI-built game before opening a toolchain, Dinosaur Game Offline has an author-hosted build. Use its keyboard start, jump, and retry loop. If you want to study how a creator gave a coding agent a series of tasks, Cloud Crush has a step-by-step codelab and a Go project. Both used Gemini CLI. Each answers a different question, and the original review records below say which one was played and which one was inspected from source.
+A creator's account can establish which client they say they used. A repository can establish that a mechanism is present in a particular revision. A saved play trace can establish that a player encountered it in one build. Before citing any case below, identify which of these observations supports your claim. For example, the archived Dinosaur Game Offline trial exercised start, jump, collision and restart. Cloud Crush documents a development sequence through a codelab. They support different uses in a research comparison.
 
-For a new comparison, check the author's disclosure for the client and model, the game's source revision for the implementation, and the release for the build you can launch. Keep unknowns in the corresponding field. Open [Game examples](../../tutorials-and-demos.md) for the current collection. The case counts and test notes on this page belong to the dated review batches.
+The counts, screenshots and launch results on this page belong to the dated review batches. Use the current collection to select a new case. Record your own build URL and visit date when a hosted game has changed. [Game examples](../../tutorials-and-demos.md) · [Browser case study](../guides/browser-game-case-study.md)
 
 ## Gemini CLI case addition
 

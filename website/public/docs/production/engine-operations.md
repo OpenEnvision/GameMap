@@ -1,6 +1,8 @@
-# Engine operations: completion, recovery, and evidence
+# Verifying an agent's engine edits
 
-When an NPC stops at a newly widened doorway, “navigation finished” is not enough to decide whether to rebake, change the controller or adjust the level. This reference follows operations from request through their actual outputs, so the person fixing the scene can choose the next action from evidence rather than rerunning everything.
+A level-editing agent widens a doorway. The editor shows the new opening, but an NPC still stops in front of it. The saved geometry may differ from the preview, the navigation query may use old data, or the controller may collide with a separate object. Each explanation predicts a different observation.
+
+Make the edit by hand in one copy of the scene and ask the agent to make it in another. In both copies, record the saved door dimensions, projected start and goal, path endpoint and the character's final position. Reopen both scenes and repeat. If both paths reach the goal but only one character crosses, examine collision and movement. If the endpoints already differ, compare the query and navigation data. The [navigation reference](#navigation-after-procedural-world-edits) lists the rebuild and query signals available for this investigation.
 
 ## How to read an operation
 

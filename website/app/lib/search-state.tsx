@@ -17,26 +17,41 @@ export function SearchStateProvider({ children }: { children: ReactNode }) {
     scope: SearchScope;
   }>();
   const [attempt, setAttempt] = useState(0);
+  const [includeText, setIncludeText] = useState(false);
   const scope =
     choice?.pathname === pathname ? choice.scope : searchScopeForPath(pathname);
   const query = useCallback(
-    (value: string) => dialogSearch(value, locale, scope),
-    [locale, scope, attempt],
+    (value: string) => dialogSearch(value, locale, scope, includeText),
+    [locale, scope, includeText, attempt],
   );
   const search = useSearch(query);
+  const { onSearchChange } = search;
+  const changeQuery = useCallback(
+    (value: string) => {
+      setIncludeText(false);
+      onSearchChange(value);
+    },
+    [onSearchChange],
+  );
   // The search hook keeps the last result while a new query, scope or locale loads.
   const current = !search.isLoading && Boolean(search.search.trim());
   return (
     <SearchState.Provider
       value={{
         ...search,
+        onSearchChange: changeQuery,
         data:
           current && !search.error && search.data?.query === search.search
             ? search.data
             : undefined,
         error: current ? search.error : undefined,
         scope,
-        onScopeChange: (next) => setChoice({ pathname, scope: next }),
+        onScopeChange: (next) => {
+          setIncludeText(false);
+          setChoice({ pathname, scope: next });
+        },
+        includeText,
+        onIncludeTextChange: setIncludeText,
         retry: () => setAttempt((previous) => previous + 1),
       }}
     >

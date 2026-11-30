@@ -1,3 +1,3 @@
-# Coding-agent game interfaces: source evidence
+# Source records for game agent interfaces
 
-This document has moved to [Coding-agent game interfaces: source evidence](./docs/evaluation/agent-interfaces.md).
+This document has moved to [Source records for game agent interfaces](./docs/evaluation/agent-interfaces.md).

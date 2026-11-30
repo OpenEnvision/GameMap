@@ -113,14 +113,8 @@ Primary sources: [paper v1, April 3, 2026](https://arxiv.org/html/2604.02648v1),
 
 **Editorial use:** Record whether a QA task is open-ended discovery or hinted diagnosis, whether source code is visible, and whether the score measures defect recall, localization or actual repair. Keep these outcomes separate from game-generation acceptance. Neither an author-linked repository nor a historical commit alone establishes release completeness.
 
-## Recommended integration and next acceptance gap
+## A test specification for one repair
 
-Integrate these as a focused evaluation-methods note before adding broad catalog entries. OpenGameEval and GameASG-Bench have inspected code/task surfaces with distinct hosted-service, reference-artifact and dependency limitations; the remaining studies warrant explicit paper/protocol or partial-artifact labels until their executable releases are established. Neither inspected release is a fully reproduced benchmark. GBQA adds inspectable historical/current QA examples without establishing its complete paper corpus. Five useful distinctions emerge:
+Set up a tower-defense shop with 10 gold and a single upgrade. Ask the coding agent to change the price from 8 to 6 while preserving the rule that a player cannot overspend. The evaluator controls the starting balance. At 6 gold the purchase should succeed, grant exactly one upgrade and leave zero gold. At 5 gold it should fail, leave the upgrade count unchanged and preserve all 5 gold. Attempt each purchase in the browser as well as in the simulator. A correct number in the interface with an incorrect debit is still a failed repair.
 
-1. Engine-state checks and visual judgment answer different questions.
-2. Repair requires both fixing the intended defect and preserving existing behavior.
-3. Agent play traces can guide development while a separate evaluator owns final scoring.
-4. Build/load success is a prerequisite, not evidence of complete requirements.
-5. Public paper, public task catalogue, public code and reproducible full benchmark are different availability states.
-
-These are editorial synthesis, not new benchmark findings. No cross-study numerical ranking is justified: task families, engine versions, action spaces, attempt budgets, memory, model/judge choices, human calibration and release completeness differ. A proposed comparison manifest should include all of those fields plus failures/timeouts, artifacts and rights scope. No such manifest-driven experiment or fixture is implemented here.
+Check the verdict before running a comparison. Give the evaluator a build with the old price, a build with the correct change and a build that always grants the upgrade for free. Only the second should pass both cases. Keep these checks outside the agent's editable project. Publish the number of tasks, attempts, successful builds and passing repairs, then identify whether each failure arose in editing, launch or interaction. [Worked example of paired scoring](benchmarks.md)

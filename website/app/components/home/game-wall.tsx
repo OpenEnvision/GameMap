@@ -85,6 +85,7 @@ export function GameWall({
                   <a
                     key={`${copy}-${game.id}`}
                     className="game-wall-card"
+                    data-content-ref={`example:${game.id}`}
                     href={game.url}
                     tabIndex={-1}
                   >
@@ -114,7 +115,7 @@ export function GameWall({
         </h2>
         <p className="lede">
           {t(
-            "Playable games with build stories and project source. Every one opens a real build, its code and the story of how it was made.",
+            "Browse original game links, project source and development notes.",
           )}
         </p>
         <ul className="game-wall-stats">

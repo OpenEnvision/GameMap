@@ -37,6 +37,7 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   'bash-fighter-agent': ['other'],
   'running-man-claude-pixellab': ['claude-code'],
   'garden-match-agents': ['codex', 'claude-code'],
+  'make-your-luck-unity': ['claude-code'],
   'dunkirk-ai-assisted': ['gemini-model', 'claude-model', 'chatgpt'],
   'gravity-birds-grok-cursor': ['cursor'],
   'quasar-saz-claude': ['claude-code'],

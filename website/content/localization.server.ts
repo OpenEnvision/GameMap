@@ -9,12 +9,14 @@ import open3dRound3Games from "./i18n/content/open3d-games-round3.zh.json";
 import itch3dGames from "./i18n/content/itch-3d-games.zh.json";
 import open3dRound4Games from "./i18n/content/open3d-games-round4.zh.json";
 import open3dRound5Games from "./i18n/content/open3d-games-round5.zh.json";
+import threejsaiGames from "./i18n/content/threejsai-games.zh.json";
 import browserPorts from "./i18n/content/browser-ports.zh.json";
 import toolkit from "./i18n/content/toolkit.zh.json";
 import testing from "./i18n/content/testing.zh.json";
 import papers from "./i18n/content/papers.zh.json";
 import research from "./i18n/content/research.zh.json";
 import approvedImportedCases from "./i18n/content/approved-imported-cases.zh.json";
+import enginePracticeGames from "./i18n/content/engine-practice-games.zh.json";
 import fingerprints from "./i18n/content.zh.sources.json";
 import docsMessages from "./doc-messages.json";
 import type {
@@ -58,11 +60,13 @@ for (const group of [
   open3dRound4Games,
   browserPorts,
   open3dRound5Games,
+  threejsaiGames,
   toolkit,
   testing,
   papers,
   research,
   approvedImportedCases,
+  enginePracticeGames,
 ])
   for (const [key, fields] of Object.entries(group)) {
     if (chineseContent[key])

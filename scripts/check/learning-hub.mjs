@@ -329,7 +329,7 @@ if (process.argv.includes("--built")) {
     assert.equal(headings.length, 1, `${page} must have exactly one h1`);
     assert.equal(
       normalized(textContent(headings[0])),
-      t("Game development handbook"),
+      t("Game AI research handbook"),
     );
     const owners = nodes.filter((node) => classIs(node, "learn-hub"));
     assert.equal(owners.length, 1, `${page} must have one learning hub`);
@@ -514,7 +514,7 @@ if (process.argv.includes("--built")) {
       );
   }
   for (const locale of ["en", "zh"]) {
-    const slug = `${locale === "zh" ? "zh/" : ""}guides/practical-guide`;
+    const slug = `${locale === "zh" ? "zh/" : ""}${hub.learningPaths[0].id}`;
     const page = `docs/${slug}/`;
     const { nodes } = parsePage(
       await readFile(resolve(root, "dist", page, "index.html"), "utf8"),

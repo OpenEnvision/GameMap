@@ -1,18 +1,16 @@
-# Visual evidence and agent-harness research
+# Capturing visual observations for game AI experiments
 
-An agent changes a character's material, captures a screenshot and declares the fix complete. First establish that the image shows the modified scene. In Godot 4.5, an offscreen [SubViewport](https://docs.godotengine.org/en/4.5/classes/class_subviewport.html) updates only when visible by default; a capture can therefore miss the intended update. The readback contracts below explain how to obtain and retain the right pixels.
+After a material edit, a screenshot can show the previous frame, the wrong camera or an empty render target. Check which image the evaluator actually receives. In Godot 4.5 an offscreen SubViewport defaults to updating when visible. An automated run that never displays the viewport may therefore need an explicit update policy. [Godot 4.5 SubViewport](https://docs.godotengine.org/en/4.5/classes/class_subviewport.html)
 
-For a capture check, add a temporary visible marker that changes with the test step. Record the scene revision, target viewport, step identity and original image. Require the expected marker and dimensions before sending the frame to a visual judge; diagnose a stale or empty capture as an observation failure. Keep the marker outside the region used for appearance scoring, or capture a separate qualification frame.
+Calibrate the capture with two successive states whose difference is unambiguous, such as a red square followed by a blue one. Save both original frames with the expected state, viewport size, camera and simulation step. A missing second frame and a blue frame incorrectly scored as red require different fixes. Remove the calibration marker before measuring appearance, or exclude it from the image presented to a judge.
 
-Once capture works, pair the image with the action and state evidence needed for the question: changing material color, hitting an enemy and saving a scene need different checks. Keep original images beside crops or annotated derivatives. A project from the [testing library](../reference/testing-library.md) can provide the controlled scene for this work.
-
-For concrete selector, memory, temporal-verification and asset-feedback mechanisms, see the [visual-feedback contract dossier](visual-feedback.md).
+For a gameplay claim, keep the action and the state transition alongside the frames. A painting mounted on a wall can be evaluated from one view. A pickup needs evidence before and after contact, including whether the inventory changed. For choosing what the reviewer sees, use the [visual feedback experiments](visual-feedback.md).
 
 ## Reading the evidence
 
-A source check establishes what the cited authors document. It does not establish an installed tool, a working adapter, a reproduced result, or suitability for a target game. Code, weights, datasets and hosted terms can differ. The licensing notes below describe the inspected source, not a complete clearance decision.
+When a model scores a crop or a compressed clip, keep enough information to trace it back to the original observation. Record the original frame time, crop rectangle, orientation, display transform and game build. For segmentation or depth, state whether labels came from engine state or model inference. Preserve empty frames and missed captures in the sampling record.
 
-Preserve original artifacts alongside model-facing derivatives. Record source frame/time base, image size and crop, camera/depth conventions, color transform, object IDs and the engine build. A screenshot similarity score cannot prove an interaction succeeded; inferred masks, tracks and depth cannot replace authoritative engine state. Empty observations and missing frames must remain visible failure cases.
+Keep two versions of any trajectory used to explain a result. One contains the full observations available to an independent reviewer. The other contains exactly what the evaluated agent saw. A debug camera or an object identifier available only to the reviewer can explain a decision without being a valid input to the policy.
 
 ## Visual observation and artifact fidelity
 

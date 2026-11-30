@@ -13,6 +13,7 @@ import {
 } from "react-router";
 import { RootProvider } from "fumadocs-ui/provider/react-router";
 import AtlasSearch from "./components/search";
+import MissingPageRedirect from "./components/missing-page-redirect";
 import { SearchStateProvider } from "./lib/search-state";
 import { FrameworkLink } from "./components/framework-link";
 import { SiteFooter, SiteHeader } from "./components/site-shell";
@@ -166,24 +167,15 @@ export default function App() {
 export function ErrorBoundary() {
   const error = useRouteError();
   const { t, href } = useSiteI18n();
-  const notFound = isRouteErrorResponse(error) && error.status === 404;
+  if (isRouteErrorResponse(error) && error.status === 404)
+    return <MissingPageRedirect />;
   return (
     <main id="main-content" className="error-page">
-      <span className="eyebrow">
-        {t(notFound ? "404 / OFF THE MAP" : "SOMETHING WENT WRONG")}
-      </span>
-      <h1>
-        {t(
-          notFound
-            ? "This path is still uncharted."
-            : "We could not load this page.",
-        )}
-      </h1>
+      <span className="eyebrow">{t("SOMETHING WENT WRONG")}</span>
+      <h1>{t("We could not load this page.")}</h1>
       <p>
         {t(
-          notFound
-            ? "Try the resource library or pick a guide to find your next step."
-            : "Refresh the page and try again. Your saved collection stays in this browser.",
+          "Refresh the page and try again. Your saved collection stays in this browser.",
         )}
       </p>
       <Link className="button button-primary" to={href("/")}>

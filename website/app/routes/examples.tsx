@@ -155,6 +155,7 @@ export function loader({ request }: LoaderFunctionArgs) {
       key: entry.key,
       id: entry.id,
       data: entry.data,
+      gameLink: content.gameLinkFor(entry),
       descriptionLanguage: entry.descriptionLanguage,
       searchText: searchableText(entry).split(/(https?:\/\/\S+)/),
     })),
@@ -162,6 +163,7 @@ export function loader({ request }: LoaderFunctionArgs) {
       key: entry.key,
       id: entry.id,
       data: entry.data,
+      gameLink: content.gameLinkFor(entry),
       description: entry.description,
       descriptionLanguage: entry.descriptionLanguage,
       url: entry.url,
@@ -171,6 +173,7 @@ export function loader({ request }: LoaderFunctionArgs) {
       key: entry.key,
       id: entry.id,
       data: entry.data,
+      gameLink: content.gameLinkFor(entry),
       description: entry.description,
       descriptionLanguage: entry.descriptionLanguage,
       url: entry.url,
@@ -272,7 +275,7 @@ export default function Examples() {
   ];
   const games = examples.filter(
     (entry) =>
-      matchesAccess(entry.data.demo.kind) &&
+      matchesAccess(entry.gameLink?.kind || entry.data.demo.kind) &&
       (track === "all" || entry.data.track === track) &&
       (client === "all" ||
         (attribution[entry.id] || []).includes(client as AgentId)) &&
@@ -287,7 +290,7 @@ export default function Examples() {
   );
   const importedGames = importedThreejs.filter(
     (entry) =>
-      matchesAccess("source") &&
+      matchesAccess(entry.gameLink?.kind || "source") &&
       client === "all" &&
       (track === "all" || track === "3d") &&
       matchesSearch(entry.searchText.join(""), query),
@@ -338,12 +341,15 @@ export default function Examples() {
     : allGames;
   // Live header figures follow the same filters as the grid.
   const shown = [
-    ...games.map((entry) => [entry.data.track, entry.data.demo.kind]),
+    ...games.map((entry) => [
+      entry.data.track,
+      entry.gameLink?.kind || entry.data.demo.kind,
+    ]),
     ...linkedGames.map((entry) => [
       entry.data.game_access.track,
       entry.data.game_access.kind,
     ]),
-    ...importedGames.map(() => ["3d", "source"]),
+    ...importedGames.map((entry) => ["3d", entry.gameLink?.kind || "source"]),
     ...submittedGames.map((work) => [work.track, work.accessKind]),
   ];
   const stats = [
@@ -544,6 +550,7 @@ export default function Examples() {
                       <ResearchGameCard
                         key={item.entry.key}
                         entry={item.entry}
+                        gameLink={item.entry.gameLink}
                         media={item.media}
                       />
                     );
@@ -552,6 +559,7 @@ export default function Examples() {
                       <ImportedThreejsCard
                         key={item.entry.key}
                         entry={item.entry}
+                        gameLink={item.entry.gameLink}
                         media={item.media}
                       />
                     );
@@ -564,6 +572,7 @@ export default function Examples() {
                       <ExampleCard
                         key={item.entry.key}
                         game={item.entry.data}
+                        gameLink={item.entry.gameLink}
                         descriptionLanguage={item.entry.descriptionLanguage}
                         media={item.media}
                       />

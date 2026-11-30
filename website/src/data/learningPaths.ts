@@ -16,7 +16,9 @@ import { open3dRound4Games } from './open3dRound4Games'
 import { open3dRound5Games } from './open3dRound5Games'
 import { browserPortGames } from './browserPortGames'
 import { fable52Games } from './fable52Games'
+import { threejsaiGames } from './threejsaiGames'
 import { approvedImportedCases } from './approvedImportedCases'
+import { enginePracticeGames } from './enginePracticeGames'
 export { communityCollections } from './communityResearch'
 export type { LearningPath } from './learningTypes'
 
@@ -25,7 +27,8 @@ export const learningPaths:LearningPath[] = [
   ...geminiCliCases,
   ai3dCases[0], ai3dCases[2], ...aiCommunityCases, ai3dCases[1], ...openGameCases,
   ...community3dExpansion, ...community2dExpansion, ...diverseCommunityCases,
-  ...jamGames, ...open3dGames, ...open3dRound2Games, ...open3dRound3Games, ...itch3dGames, ...open3dRound4Games, ...browserPortGames, ...open3dRound5Games, ...fable52Games, ...approvedImportedCases,
+  ...jamGames, ...open3dGames, ...open3dRound2Games, ...open3dRound3Games, ...itch3dGames, ...open3dRound4Games, ...browserPortGames, ...open3dRound5Games, ...fable52Games, ...threejsaiGames, ...approvedImportedCases,
+  ...enginePracticeGames,
 ]
 
 export const foundationPaths: PayloadModels['foundation'][] = [
@@ -58,7 +61,7 @@ export const foundationPaths: PayloadModels['foundation'][] = [
       url: 'https://github.com/godotengine/godot-demo-projects/tree/master/2d/dodge_the_creeps',
       note: 'Complete GDScript demo project with scenes and assets, inside the official demo repository. Match the project branch to your Godot version.',
     },
-    resourceIds: ['godot-engine', 'godot-demo-projects', 'godot-command-line', 'codex'],
+    resourceIds: ['godot-engine', 'godot-demo-projects', 'codex'],
   },
   {
     id: 'phaser-starshake',

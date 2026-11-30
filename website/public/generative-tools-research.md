@@ -1,3 +1,3 @@
-# Generative tools and services
+# Choosing a generator for a game asset study
 
-This document has moved to [Generative tools and services](./docs/assets/generative-tools.md).
+This document has moved to [Choosing a generator for a game asset study](./docs/assets/generative-tools.md).

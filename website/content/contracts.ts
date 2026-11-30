@@ -99,6 +99,9 @@ const resourceV1 = z.strictObject({
 const resourceV2 = resourceV1.extend({
   category: z.enum(keys(taxonomy.categories)),
   type: z.enum(keys(taxonomy.types)),
+  collection: z.enum(["tools", "learning", "research", "reference"]),
+});
+const resourceV3 = resourceV2.extend({
   collection: z.enum(keys(taxonomy.collections)),
 });
 const exampleV1 = z.strictObject({
@@ -483,7 +486,7 @@ const testingPackV2 = testingPackV1.extend({
 export const payloadSchemas = {
   paper: paperV1,
   "threejs-game": threejsGameV1,
-  resource: resourceV2,
+  resource: resourceV3,
   example: exampleV5,
   foundation: exampleV1,
   agent: agentV1,
@@ -811,6 +814,7 @@ export const versionedContracts: Record<
   resource: {
     1: handler("gamemap.resource", resourceV1, attachmentSchemasV1.resource),
     2: handler("gamemap.resource", resourceV2, attachmentSchemasV1.resource),
+    3: handler("gamemap.resource", resourceV3, attachmentSchemasV1.resource),
   },
   example: {
     1: handler("gamemap.example", exampleV1, attachmentSchemasV1.example),

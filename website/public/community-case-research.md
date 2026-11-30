@@ -1,3 +1,3 @@
-# Community AI game case review
+# Evidence behind the community game cases
 
-This document has moved to [Community AI game case review](./docs/evaluation/community-cases.md).
+This document has moved to [Evidence behind the community game cases](./docs/evaluation/community-cases.md).

@@ -984,9 +984,12 @@ export function IdeaLoopCanvas({
       ctx.restore();
     };
 
-    const tick = (now: number) => {
+    // A frame timestamp can predate this effect when the page is busy mounting.
+    const drawCurrentFrame = () =>
+      draw((performance.now() - start) / 1000 + STILL_TIME - 2.1);
+    const tick = () => {
       frame = 0;
-      draw((now - start) / 1000 + STILL_TIME - 2.1);
+      drawCurrentFrame();
       schedule();
     };
     const schedule = () => {
@@ -1001,7 +1004,7 @@ export function IdeaLoopCanvas({
       resize();
       if (reduced) renderStill();
       else {
-        draw((performance.now() - start) / 1000 + STILL_TIME - 2.1);
+        drawCurrentFrame();
         schedule();
       }
     };

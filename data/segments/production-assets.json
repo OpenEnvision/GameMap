@@ -177,7 +177,7 @@
     "type": "tool",
     "collection": "tools",
     "summary": "Generates game sound effects, Foley, and looping ambience from text through a web app or API.",
-    "detail": "Describe footsteps, impacts, UI feedback, or environmental sounds, control duration, and export audio for a game engine. The documentation describes loop-enabled generation for seamless repeat playback and a 30-second maximum per clip. Its overview lists MP3 for all effects and 48 kHz WAV for non-looping effects; API format support and plan requirements should be checked separately. Loop quality still needs validation in the target game. This is a hosted audio service. The public SDK connects to its API and does not release the generation model or a complete game project.",
+    "detail": "Describe footsteps, impacts, UI feedback, or environmental sounds, control duration, and export audio for a game engine. The documentation describes loop-enabled generation for seamless repeat playback and a 30-second maximum per clip. Its overview lists MP3 for all effects and 48 kHz WAV for non-looping effects; API format support and plan requirements should be checked separately. Loop quality still needs validation in the target game. This is a hosted audio service. The public SDK connects to its API and does not release the generation model or a complete game project. ElevenCreative’s sound-effects terms cover use in a larger production such as a game, subject to plan and usage restrictions. Check the separate restrictions on offering isolated files or sound libraries.",
     "url": "https://elevenlabs.io/docs/overview/capabilities/sound-effects",
     "links": [
       {
@@ -187,6 +187,10 @@
       {
         "label": "Sound Effects API reference",
         "url": "https://elevenlabs.io/docs/api-reference/text-to-sound-effects/convert"
+      },
+      {
+        "label": "Sound Effects output terms",
+        "url": "https://elevenlabs.io/creative-terms"
       }
     ],
     "access": {
@@ -224,7 +228,7 @@
       "2d",
       "3d"
     ],
-    "verified": "2026-10-19"
+    "verified": "2026-11-26"
   },
   {
     "id": "stable-audio-open",

@@ -1,8 +1,8 @@
-# 来源修订与实现边界
+# 怎样引用特定版本的游戏工具
 
-Bevy 无界面示例在本地表现不一样时，打开下方固定版本的源文件，和依赖锁文件里的 Bevy 版本对照。先找第一处变化，例如渲染器的初始化方式或图像读回路径。「证据范围」一栏会说明当时是看的源码，还是跑过示例。
+源码版本说明核查者当时读的是哪一份实现。要把记录用于已安装的工具，应先核对软件包版本、对应提交和随包附带的插件。以 Bevy 为例，渲染和图像回读的配置需要先对齐，才有条件判断差异是否与智能体有关。索引注明的是所读文件，所需的运行时观察仍要取自被研究的构建。
 
-要引用自己实际用过的文件，在 GitHub 打开它，按 `y` 后复制带提交号的网址。若运行的包或构建与源码版本不同，另行记下包版本或构建号。[GitHub 固定链接说明](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)
+引用实现时，链接到具体提交中的文件和行号，另记实际运行实验所用的版本。对于持续更新的 API 或没有公开构建标识的托管服务，应附上观察日期及实际请求或结果。GitHub 提供了把文件链接转换成永久链接的快捷键。[GitHub 永久链接说明](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)
 
 ## 修订索引
 

@@ -19,7 +19,9 @@ Open the URL printed by React Router. The main routes are:
 - `/resources/` — searchable, filterable resources and browser-local collections.
 - `/examples/` — playable games with creator evidence and project source.
 - `/testing/` — projects, environments, assets, and motion-data references.
-- `/docs/` — rendered guides, research notes, and source attribution.
+- `/docs/` — the game AI research handbook and its source records.
+- `/papers/` — publications indexed by research topic.
+- `/research/` — repository records with source and review information.
 
 The application lives in `website/app/`. Structured catalog data lives in `data/segments/` and `website/src/data/`; public source assets remain in `website/public/`.
 

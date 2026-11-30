@@ -1,6 +1,6 @@
 # 优化、文档、打包与发布
 
-来源：[优化](https://book.leveldesignbook.com/process/env-art/optimization)、[发布](https://book.leveldesignbook.com/process/release)。依据 CC BY-NC-SA 4.0 改编与重组。来源中的引擎命令、平台示例和数值预算取决于版本；请针对实际项目核实。
+门口的一次卡顿就可能改变限时导航任务的结果。固定构建、镜头路径和机器，记录穿过门口时各帧的耗时，并区分首次进入和再次经过。全程平均帧率会掩盖这次卡顿，也看不出它发生在哪里。
 
 ## 1. 尽早规划可行性；依据证据优化
 
@@ -179,3 +179,7 @@ Quake 特定结构见[工具与 Quake](tools-quake.md)。
 ## 交付物
 
 适用时提供实测性能报告、可复现的包、全新安装结果，以及准确呈现项目的发布页面。若未获授权发布，应准备包与说明，但不要公开发布任何内容。
+
+## 来源与署名
+
+来源：[优化](https://book.leveldesignbook.com/process/env-art/optimization)、[发布](https://book.leveldesignbook.com/process/release)。依据 CC BY-NC-SA 4.0 改编与重组。来源中的引擎命令、平台示例和数值预算取决于版本；请针对实际项目核实。

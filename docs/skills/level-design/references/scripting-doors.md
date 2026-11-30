@@ -1,6 +1,6 @@
 # Scripting, Navigation, and Doors
 
-Sources: [Scripting](https://book.leveldesignbook.com/process/scripting), [(stub) Navigation](https://book.leveldesignbook.com/process/scripting/nav), [Doors](https://book.leveldesignbook.com/process/scripting/doors). Adapted and reorganized under CC BY-NC-SA 4.0. The navigation source is a stub; the implementation checks below are explicitly practical extensions, not a completed navigation chapter from the book.
+Treat a door as part of the episode state. After saving with a key in hand, reload and try opening it twice. Record whether inventory, collision, visual position and the navigation link agree after each attempt. A replay with matching camera frames can still conceal a broken lock or duplicated key.
 
 ## 1. Describe behavior before choosing syntax
 
@@ -186,3 +186,7 @@ This is a practical extension for implementation tasks. Do not require irrelevan
 ## Deliverable
 
 A short behavior specification, ownership of state, feedback, a small set of meaningful transitions, and reproducible test cases. Supply implementation code only after inspecting the project's actual APIs and conventions.
+
+## Sources and attribution
+
+Sources: [Scripting](https://book.leveldesignbook.com/process/scripting), [(stub) Navigation](https://book.leveldesignbook.com/process/scripting/nav), [Doors](https://book.leveldesignbook.com/process/scripting/doors). Adapted and reorganized under CC BY-NC-SA 4.0. The navigation source is a stub; the implementation checks below are explicitly practical extensions, not a completed navigation chapter from the book.

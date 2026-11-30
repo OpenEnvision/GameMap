@@ -1189,6 +1189,9 @@ html[lang="zh-CN"] .ix-page .ix-empty h2 {
   gap: 16px;
   align-items: stretch;
 }
+.ix-resources .resource-grid:has(> :only-child) {
+  grid-template-columns: minmax(0, 560px);
+}
 .resource-grid > .resource-tile {
   --tone: var(--accent);
   position: relative;
@@ -4344,16 +4347,34 @@ html[lang="zh-CN"] .ix-mission-track .content-title {
 
 /* Purpose-led resource collections keep tools, learning and research distinct. */
 .ix-resources .ix-hero {
-  padding-bottom: clamp(28px, 4vw, 56px);
+  padding-block: calc(var(--header-h) + clamp(20px, 2.5vw, 34px)) 28px;
 }
-.ix-resources .ix-title {
-  font-size: clamp(42px, 6vw, 86px);
+.ix-resources .ix-hero-inner {
+  grid-template-columns: minmax(0, 1fr) minmax(190px, 0.4fr);
+  gap: clamp(24px, 4vw, 56px);
+}
+.ix-resources .ix-hero-stage {
+  max-width: 225px;
+}
+.ix-resources .ix-title,
+html[lang="zh-CN"] .ix-resources .ix-title {
+  max-width: none;
+  margin-top: 0;
+  font-size: clamp(36px, 4.7vw, 64px);
+  line-height: 1.04;
+}
+.ix-resources .ix-lede,
+.ix-resources .ix-hero .heading-links {
+  margin-top: 14px;
 }
 .ix-resources .resource-search {
   max-width: 740px;
 }
+.ix-resources .ix-bar {
+  margin-top: 18px;
+}
 .resource-collection-section {
-  margin-block: 24px 28px;
+  margin-block: 18px 20px;
 }
 .resource-collection-heading {
   display: flex;
@@ -4387,7 +4408,7 @@ html[lang="zh-CN"] .ix-mission-track .content-title {
 }
 .resource-collections {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
 }
 .resource-collections > button {
@@ -4550,11 +4571,6 @@ html[lang="zh-CN"] .ix-mission-track .content-title {
   cursor: default;
   opacity: 0.5;
 }
-@media (max-width: 900px) {
-  .resource-collections {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
 @media (max-width: 600px) {
   .ix-resources .ix-hero-inner {
     grid-template-columns: 1fr;
@@ -4564,6 +4580,9 @@ html[lang="zh-CN"] .ix-mission-track .content-title {
   }
   .resource-collection-section {
     margin-top: 16px;
+  }
+  .resource-collections {
+    grid-template-columns: 1fr;
   }
   .resource-collections > button {
     padding: 14px;
@@ -4576,6 +4595,13 @@ html[lang="zh-CN"] .ix-mission-track .content-title {
 .ix-resources .category-filters button {
   min-height: 40px;
   font-size: 0.875rem;
+}
+.ix-resources .resource-audio-uses {
+  margin-top: 12px;
+}
+.ix-resources .resource-audio-uses button:disabled {
+  opacity: 0.45;
+  cursor: default;
 }
 .ix-resources .ix-select select {
   font-size: 0.875rem;
@@ -4619,7 +4645,7 @@ html[lang="zh-CN"] .ix-mission-track .content-title {
 }
 .resource-directory-groups {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
   padding: 8px 4px 24px;
 }
@@ -4646,11 +4672,6 @@ html[lang="zh-CN"] .ix-mission-track .content-title {
 .resource-directory-groups a:hover {
   color: var(--accent);
   text-decoration-color: currentColor;
-}
-@media (max-width: 900px) {
-  .resource-directory-groups {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 @media (max-width: 600px) {
   .resource-directory-groups {

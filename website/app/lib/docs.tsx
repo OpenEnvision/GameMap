@@ -172,11 +172,7 @@ export function DocumentationLayout({
       const folder: Folder = {
         type: "folder",
         name: folderName(group.title, group.pages.length),
-        defaultOpen:
-          home &&
-          group.pages.some(([slug]) =>
-            /^guides\//.test(slug.replace(/^zh\//, "")),
-          ),
+        defaultOpen: home && index === 0,
         children: group.sections.flatMap((section): (Folder | Item)[] =>
           section.title
             ? [

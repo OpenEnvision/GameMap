@@ -1,6 +1,6 @@
 # Layout, Flow, Verticality, Critical Paths, and Gates
 
-Sources: [Layout](https://book.leveldesignbook.com/process/layout), [Flow](https://book.leveldesignbook.com/process/layout/flow), [Circulation](https://book.leveldesignbook.com/process/layout/flow/circulation), [Verticality](https://book.leveldesignbook.com/process/layout/flow/verticality), [Critical path](https://book.leveldesignbook.com/process/layout/criticalpath), [Parti](https://book.leveldesignbook.com/process/layout/parti), [Typology](https://book.leveldesignbook.com/process/layout/typology), [Gates](https://book.leveldesignbook.com/process/layout/typology/gates). Adapted and reorganized under CC BY-NC-SA 4.0.
+A route diagram tells you which spaces connect. At a junction, the player also needs enough information to choose between them. Mark each outgoing edge with the first position from which its destination or landmark is visible, then check those marks using the playable camera.
 
 ## 1. A layout describes relationships
 
@@ -146,3 +146,7 @@ Traverse the main route, reverse it, explore branches, then repeat using respawn
 - Exact confusion points and dominant-route incentives.
 
 Take the drawing into a playable blockout. A tidy overhead plan is not acceptance evidence.
+
+## Sources and attribution
+
+Sources: [Layout](https://book.leveldesignbook.com/process/layout), [Flow](https://book.leveldesignbook.com/process/layout/flow), [Circulation](https://book.leveldesignbook.com/process/layout/flow/circulation), [Verticality](https://book.leveldesignbook.com/process/layout/flow/verticality), [Critical path](https://book.leveldesignbook.com/process/layout/criticalpath), [Parti](https://book.leveldesignbook.com/process/layout/parti), [Typology](https://book.leveldesignbook.com/process/layout/typology), [Gates](https://book.leveldesignbook.com/process/layout/typology/gates). Adapted and reorganized under CC BY-NC-SA 4.0.

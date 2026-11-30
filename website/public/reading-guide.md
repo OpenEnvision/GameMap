@@ -1,3 +1,3 @@
-# Find the right reference for your game
+# Selecting evidence for a game AI experiment
 
-This document has moved to [Find the right reference for your game](./docs/guides/reading-guide.md).
+This document has moved to [Selecting evidence for a game AI experiment](./docs/guides/reading-guide.md).

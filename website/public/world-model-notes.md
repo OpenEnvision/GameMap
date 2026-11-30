@@ -1,3 +1,3 @@
-# World models: categories and selection
+# Testing action-conditioned world models
 
-This document has moved to [World models: categories and selection](./docs/ecosystem/world-models.md).
+This document has moved to [Testing action-conditioned world models](./docs/ecosystem/world-models.md).

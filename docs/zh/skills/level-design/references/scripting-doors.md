@@ -1,6 +1,6 @@
 # 脚本、导航与门
 
-来源：[脚本](https://book.leveldesignbook.com/process/scripting)、[（占位）导航](https://book.leveldesignbook.com/process/scripting/nav)、[门](https://book.leveldesignbook.com/process/scripting/doors)。依据 CC BY-NC-SA 4.0 改编与重组。导航来源为占位页；下列实现检查明确属于实用扩展，而非原书已完成的导航章节。
+门是回合状态的一部分。让玩家持有钥匙存档，读档后连续尝试开门两次。每次记录物品、碰撞、门的可见位置和导航连接是否一致。即便回放画面吻合，也可能存在门锁失效或钥匙重复的问题。
 
 ## 1. 选择语法之前先描述行为
 
@@ -186,3 +186,7 @@ use():
 ## 交付物
 
 简短的行为规格、状态归属、反馈、少量有意义的过渡，以及可复现测试用例。只有检查项目实际 API 与约定之后，才提供实现代码。
+
+## 来源与署名
+
+来源：[脚本](https://book.leveldesignbook.com/process/scripting)、[（占位）导航](https://book.leveldesignbook.com/process/scripting/nav)、[门](https://book.leveldesignbook.com/process/scripting/doors)。依据 CC BY-NC-SA 4.0 改编与重组。导航来源为占位页；下列实现检查明确属于实用扩展，而非原书已完成的导航章节。

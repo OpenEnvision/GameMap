@@ -1,5 +1,10 @@
 import { gameplayMediaSchema } from "./contracts";
-import { resourceForReading } from "./resource-compatibility";
+import {
+  isRetiredResource,
+  removeRetiredResourceLinks,
+  resourceForReading,
+  retiredResourceIds,
+} from "./resource-compatibility";
 import type { ContentSources } from "./source-data";
 import type {
   ContentKind,
@@ -66,6 +71,10 @@ export function assembleSources(
       (rank.get(a.key) ?? Infinity) - (rank.get(b.key) ?? Infinity) ||
       a.key.localeCompare(b.key),
   );
+  const retired = new Set(retiredResourceIds);
+  for (const record of ordered)
+    if (record.kind === "resource" && isRetiredResource(record.body.payload))
+      retired.add(record.identifier);
   const empty = {
     papers: [],
     threejsGames: [],
@@ -103,6 +112,8 @@ export function assembleSources(
     if (keys.has(record.key))
       throw new Error(`Duplicate snapshot record: ${record.key}`);
     keys.add(record.key);
+    const id = record.identifier;
+    if (record.kind === "resource" && retired.has(id)) continue;
     const data = record.body.payload;
     const attachments = record.body.attachments;
     if (attachments.pageCover)
@@ -117,7 +128,6 @@ export function assembleSources(
           ? { archivedPageCover: attachments.archivedPageCover as never }
           : {}),
       };
-    const id = record.identifier;
     // These adapters deliberately target typed collections consumed by the existing renderer.
     // New kinds must implement a renderer/assembly adapter, not fall back to arbitrary JSON.
     switch (record.kind) {
@@ -139,7 +149,10 @@ export function assembleSources(
         break;
       case "example":
         sources.learningPaths.push(
-          data as ContentSources["learningPaths"][number],
+          removeRetiredResourceLinks(
+            data as ContentSources["learningPaths"][number],
+            retired,
+          ),
         );
         if (attachments.learningMedia && !gameplay)
           sources.learningMedia[id] = attachments.learningMedia as never;
@@ -148,7 +161,10 @@ export function assembleSources(
         break;
       case "foundation":
         sources.foundationPaths.push(
-          data as ContentSources["foundationPaths"][number],
+          removeRetiredResourceLinks(
+            data as ContentSources["foundationPaths"][number],
+            retired,
+          ),
         );
         break;
       case "agent":

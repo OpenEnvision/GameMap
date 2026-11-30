@@ -1,3 +1,3 @@
-# Production tools and acceptance boundaries
+# Choosing production tools by their editable outputs
 
-This document has moved to [Production tools and acceptance boundaries](./docs/production/tools.md).
+This document has moved to [Choosing production tools by their editable outputs](./docs/production/tools.md).

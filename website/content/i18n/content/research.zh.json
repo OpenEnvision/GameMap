@@ -1090,14 +1090,22 @@
     "ai_note": "根据 2025–2026 年游戏 AI 综述阅读清单收录；未进行独立创作归属核查。"
   },
   "repository-research:solaris-wm/solaris": {
-    "summary": "Minecraft 中的首个多人视频世界模型。",
-    "license_note": "许可依据：Apache-2.0。资产和依赖的条款须另行检查。",
-    "ai_note": "根据 2025–2026 年游戏 AI 综述阅读清单收录；未进行独立创作归属核查。"
+    "summary": "Solaris 多人 Minecraft 视频世界模型的 JAX 实现，公开训练和推理代码、基于模型的多视角一致性评估，以及获取权重和评估数据的说明。",
+    "license_note": "仓库代码采用 Apache-2.0，链接的模型卡和评估数据卡也声明 Apache-2.0。这些声明不授予 Minecraft 或另有许可的第三方材料的权利。",
+    "ai_note": "源码说明了动作条件视频合成，以及用于评估的视觉语言模型。两者均属于视频世界模型研究。",
+    "limitations": [
+      "文档中的 GPU 推理配置每个样本至少需要 48 GB 显存。训练说明面向 TPU 环境。",
+      "本次核查覆盖源码与发布说明，未下载数据集或复现运行和评估结果。"
+    ]
   },
   "repository-research:WenyiWU0111/RSIGame": {
-    "summary": "RSIGame：通过递归自我改进实现自主代理式游戏开发。",
-    "license_note": "许可依据：Apache-2.0。资产和依赖的条款须另行检查。",
-    "ai_note": "根据 2025–2026 年游戏 AI 综述阅读清单收录；未进行独立创作归属核查。"
+    "summary": "面向 Godot 和 Phaser 的游戏修订框架。它记录游玩过程，为每轮选定一项修复目标，通过回放检查改动，并保留评分最高的构建。仓库公开了开发循环、配置和评分集成。",
+    "license_note": "仓库代码采用 Apache-2.0。NOTICE 说明 OpenGame 和 GameCraft-Bench 需要分别获取。仓库许可本身不界定模型输出或示例游戏资产的复用权。",
+    "ai_note": "公开工作流使用模型探索、修复和验证游戏，并记录了所需的修复智能体分支及模型服务配置。",
+    "limitations": [
+      "按文档部署需要单独获取并修补 GameCraft-Bench，同时配置 OpenGame-RSIGame 修复智能体、引擎工具和模型凭据。",
+      "README 指向另行托管的游戏包、评分与录像。此次未验证这些下载或复现实验分数。"
+    ]
   },
   "repository-research:jefferysha0627/agent-office-3d": {
     "summary": "展示 AI 编码代理实时状态的低多边形 3D 办公室；空闲代理会离开去玩 Minecraft，且不消耗 token。",
@@ -1105,9 +1113,13 @@
     "ai_note": "通过 2026 年 GitHub 仓库搜索收录，范围为浏览器游戏、引擎及游戏 AI 工具；未进行独立创作归属核查。"
   },
   "repository-research:Jimntu/GameDirector_code": {
-    "summary": "GameDirector：将玩法逻辑与渲染分离，用于玩家可配置的游戏世界模型。",
-    "license_note": "GitHub 元数据未记录许可；复用前须检查仓库声明。",
-    "ai_note": "根据 2025–2026 年游戏 AI 综述阅读清单收录；未进行独立创作归属核查。"
+    "summary": "显式维护战斗状态、由独立模型渲染视频的研究实现。基于画面的命中和空间状态估计器更新战斗状态，本地规划器依据配置规则选择并验证 Boss 动作。",
+    "license_note": "在源码仓库中未查到适用于整个项目的许可。已发布权重声明 Apache-2.0，公开的玩法训练数据另有条款，仅限研究用途。",
+    "ai_note": "公开系统使用学习式命中和空间估计器、基于 Gemma 的动作规划器和视频模型。各组件的运行前提与许可分别适用。",
+    "limitations": [
+      "旧 GitHub 路径重定向至 YeyingLab/GameDirector。目录保留原账本标识，同时链接到当前仓库。",
+      "作者列出的运行所需下载总量约为 55 GB。公开训练集只覆盖权重所用三个游戏领域中的两个。"
+    ]
   },
   "repository-research:melonjs/melonJS": {
     "summary": "面向 JavaScript／TypeScript 的现代 HTML5 游戏引擎，覆盖 2D 与 3D，包含 WebGL／WebGPU 渲染、内置物理、Tiled 地图及 glTF 支持和 WebAudio。",
@@ -1140,9 +1152,12 @@
     "ai_note": "通过 2026 年 GitHub 仓库搜索收录，范围为浏览器游戏、引擎及游戏 AI 工具；未进行独立创作归属核查。"
   },
   "repository-research:freeciv/freeciv-web": {
-    "summary": "Freeciv-web 是采用 HTML5 和 WebGL 的开源策略游戏，可在线与其他玩家对战，也可在单人模式中对抗 AI。",
-    "license_note": "GitHub 元数据未记录许可；复用前须检查仓库声明。",
-    "ai_note": "通过 2026 年 GitHub 仓库搜索收录，范围为浏览器游戏、引擎及游戏 AI 工具；未进行独立创作归属核查。"
+    "summary": "Freeciv 的浏览器客户端及服务器集成，提供等距 HTML5 视图和基于 Three.js 的 WebGL 视图。Java Web 应用和 Python WebSocket 代理将浏览器会话接入上游 Freeciv C 服务端。",
+    "license_note": "Freeciv-web 客户端使用 AGPL-3.0，上游 Freeciv C 服务端使用 GPL。其他组件和媒体分别适用其声明的条款。",
+    "ai_note": "README 介绍了游戏内的电脑对手，未将客户端开发归因于生成式 AI。",
+    "limitations": [
+      "仓库列有社区部署地址和本地服务部署说明。此次未通过运行验证部署可用性或多服务构建。"
+    ]
   },
   "repository-research:wellingfeng/UltraGameStudio": {
     "summary": "UltraGameStudio 是面向游戏开发的 AI 编码代理，涵盖引擎流程、玩法代码及资产生成。",
@@ -1225,9 +1240,12 @@
     "ai_note": "通过 2026 年 GitHub 仓库搜索收录，范围为浏览器游戏、引擎及游戏 AI 工具；未进行独立创作归属核查。"
   },
   "repository-research:piqnt/stage.js": {
-    "summary": "面向游戏开发的 2D HTML5 渲染与布局引擎。",
-    "license_note": "GitHub 元数据未记录许可；复用前须检查仓库声明。",
-    "ai_note": "通过 2026 年 GitHub 仓库搜索收录，范围为浏览器游戏、引擎及游戏 AI 工具；未进行独立创作归属核查。"
+    "summary": "面向网页和移动游戏的 2D Canvas 渲染与布局库，提供组件树、指针事件分发、纹理图集、精灵加载和布局过渡。",
+    "license_note": "LICENSE.md 将 MIT 许可用于 Stage.js 软件及相关文档。第三方资产和依赖适用各自条款。",
+    "ai_note": "项目 README 介绍渲染和布局功能，未说明开发中使用了 AI。",
+    "limitations": [
+      "渲染和界面功能来自仓库文档。此次未运行浏览器示例或验证运行表现。"
+    ]
   },
   "repository-research:ad044/lainTSX": {
     "summary": "Serial Experiments Lain PSX 游戏的 WebGL 实现。",
@@ -1265,8 +1283,174 @@
     "ai_note": "通过 2026 年 GitHub 仓库搜索收录，范围为浏览器游戏、引擎及游戏 AI 工具；未进行独立创作归属核查。"
   },
   "repository-research:MageStudio/Mage": {
-    "summary": "基于 Three.js 的 3D 游戏引擎，包含类似 Unity 的脚本、由 Ammo.js 驱动的物理 Worker、由 Infernojs 驱动的 UI 及简洁 API，正处于非常活跃的开发中。",
-    "license_note": "GitHub 元数据未记录许可；复用前须检查仓库声明。",
-    "ai_note": "通过 2026 年 GitHub 仓库搜索收录，范围为浏览器游戏、引擎及游戏 AI 工具；未进行独立创作归属核查。"
+    "summary": "基于 Three.js 的引擎库，包含 URL 路由驱动的关卡切换、逐帧场景循环和独立的 Ammo.js 物理工作线程。架构文档介绍了资产导入导出、关卡生命周期，以及渲染与模拟之间的消息边界。",
+    "license_note": "package.json 声明 BSD-3-Clause，仓库 LICENSE 的条款与之相符。第三方内置代码保留各自的原许可。",
+    "ai_note": "仓库提供面向编程智能体的贡献指南。已查阅的来源没有将引擎实现或某项已发布资产归因于特定 AI 模型。",
+    "limitations": [
+      "所查阅的包清单标注版本为 4.1.2。未验证包的发布状态、目标平台兼容性或物理运行表现。",
+      "物理工作线程的边界见仓库架构文档。内嵌依赖和示例资产的使用权须分别确认。"
+    ]
+  },
+  "repository-research:CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball": {
+    "summary": "Text2BT 将自然语言指令转换为 Unity 游戏角色的行为树，并在躲避球环境中进行测试。发布内容包括编辑器智能体、任务定义、实验自动化和比赛结果分析脚本。",
+    "license_note": "项目原创代码采用 MIT，内置的 Unity ML-Agents 躲避球环境采用 Apache-2.0。其余依赖适用各自许可。",
+    "ai_note": "编辑器中的智能体使用模型生成行为树 JSON。启用相应选项后也可生成 C# 节点。环境负责执行生成的行为树。",
+    "limitations": [
+      "论文实验需要 Unity 和受支持模型服务的凭据。此处核对了公开材料，未复现实验结果。",
+      "基准评测范围为一个竞技躲避球环境。行为树结构通过验证后，仍需检查其逐帧执行行为。"
+    ]
+  },
+  "repository-research:Preponderous-Software/playtester": {
+    "summary": "Python 试玩测试工具，可并行运行多场游戏会话、采集画面与输入证据，并把结构化观察合并成一份报告。",
+    "license_note": "仓库软件采用 MIT。配置中引用的外部游戏保留各自的条款。",
+    "ai_note": "Claude Code 子代理等外部智能体可操控游戏会话。维护者也披露代码和文档编写使用了 AI 辅助。",
+    "limitations": [
+      "虚拟显示流程需要 Linux 或 WSL2，并使用 Xvfb 和输入、截图工具。接入每款游戏需要配置；更详细的状态和事件数据需要可选的游戏探针。",
+      "另一套实验性的截图到动作流程使用模拟决策引擎。作者在 v0.2.0 发布页说明了他们执行的发布检查。"
+    ]
+  },
+  "repository-research:youichi-uda/godot-qa": {
+    "summary": "可独立运行的 Godot 4 测试工具，支持在 CI 中按脚本回放输入、断言节点与文本、比较基准截图和输出 JUnit 报告。",
+    "license_note": "仓库中的测试运行器及配套软件采用 MIT。",
+    "ai_note": "运行器执行编写好的 JSON 场景。该格式也供作者的 Godot MCP Pro 使用，可以借助编码助手起草并运行测试场景。",
+    "limitations": [
+      "逻辑断言可无界面运行。截图比较需要实际渲染环境及匹配的参考图。",
+      "运行器需要明确编写测试场景和断言，目前没有自动探索测试路径或发现玩法缺陷的功能。"
+    ]
+  },
+  "repository-research:pzy2000/State_Portal": {
+    "summary": "StatePortal 为深层状态测试生成可回放的检查点，覆盖部分游戏场景，并同时检查程序状态和渲染画面。",
+    "license_note": "仓库代码采用 MIT。目标应用与基线子模块保留各自的许可证。",
+    "ai_note": "智能体读取源码与功能测试描述，生成检查点。每个应用通过相应接口恢复检查点，再结合状态断言和视觉语言模型判定结果。",
+    "limitations": [
+      "DeepStateBench 报告了 10 个交互应用中的 61 项任务，其中包括游戏。公开仓库提供 46 项可运行的任务定义；两款浏览器游戏的源码及其 15 项任务未开放运行。",
+      "原生后台运行器依赖 macOS 的窗口 API。按文档安装所需依赖后，浏览器子集可在 Linux 和 macOS 上运行。"
+    ]
+  },
+  "repository-research:game2player/Game2Player": {
+    "summary": "Game2Player 改造网页游戏以支持基于状态验证的任务，并记录编码智能体与视觉语言智能体的游戏过程。PlayerBench 安装器面向 50 款留用于评测的游戏及 287 项任务。",
+    "license_note": "项目代码及项目方自行制作的两款 PlayerBench 游戏采用 Apache-2.0。上游游戏、素材及随附的第三方工具适用各自的条款。",
+    "ai_note": "编码智能体负责改造游戏并编写读取游戏状态的策略。另一个视觉语言智能体根据截图行动，可提交失败记录供修复。",
+    "limitations": [
+      "PlayerBench 从固定的上游来源下载第三方游戏，校验文件并在本地应用适配器。仓库不附带第三方游戏构建。",
+      "项目公开模型卡与安装说明。主 README 仍将训练轨迹数据集列为待发布。"
+    ]
+  },
+  "repository-research:THUSI-Lab/GameDojo": {
+    "summary": "面向 20 个重建游戏环境中 120 场首领战的评测和训练工具，支持实时或暂停交互、键鼠操作或语义动作。",
+    "license_note": "GameDojo 非商业研究许可证 1.0 适用于项目原创材料。原始游戏和其他第三方组件不在该授权范围内。",
+    "ai_note": "作者使用编码智能体重建游戏并编写轨迹采集脚本。公开版本含 PPO 示例，也可连接外部视觉语言智能体。",
+    "limitations": [
+      "GitHub 提供通用评测工具，对应的游戏运行环境需从官方 Hugging Face 环境包另行下载。",
+      "Hugging Face 查看器列有公开游戏录像及回放链接。仓库仍将完整 600 小时轨迹库列为待发布。"
+    ]
+  },
+  "repository-research:xt4d/PlayCraft": {
+    "summary": "PlayCraft 用视觉智能体试玩已有或新生成的浏览器游戏，再根据每局报告修改游戏代码。每轮分别保存改版游戏、截图和试玩日志。",
+    "license_note": "仓库代码采用 MIT 许可证。Codex 服务需单独登录。",
+    "ai_note": "试玩和修改由基于 Codex 的两个智能体配合完成。试玩智能体操作浏览器界面，修改智能体根据试玩报告调整从入门到熟练的过程。",
+    "limitations": [
+      "本地运行需要 Python、Chromium 或 Chrome，以及已登录的 Codex CLI。导入已有游戏时，根目录需要 index.html 和简短的 instruction.md。",
+      "论文测量智能体多轮试玩中的学习表现，并将其作为技能掌握程度的代理指标。"
+    ]
+  },
+  "repository-research:MajorDavidZhang/PlayGen-2": {
+    "summary": "PlayGen2 提供在本地浏览器运行的演示。学习得到的世界模型维护显式体素占据状态、玩家和实体状态，另一个自回归模型根据投影的深度与语义缓冲渲染 RGB 画面。",
+    "license_note": "原创代码和项目权重采用 Apache-2.0。源于 Freedoom 的场景几何与复用的 VAE 组件各自沿用原许可证及署名要求。",
+    "ai_note": "v0.1.0 发布包含本地推理代码、精简场景包，以及单独下载的预训练权重。浏览器将动作发送给本地 Python 会话，由该会话维护世界记忆和渲染历史。",
+    "limitations": [
+      "演示提供一个共享的单人会话和一个源于 Freedoom2 的场景。地形为静态，六处门口始终敞开，限制了可模拟的游戏动态。",
+      "推理需要 Python 与 PyTorch。设备与精度选项取决于本地硬件及渲染设置。"
+    ]
+  },
+  "repository-research:AetherLabsAI/GameAnything": {
+    "summary": "GameAnything 通过编码智能体和本地浏览器界面，将文字、图像或视频转为受支持游戏的模组。用户先从素材中选出要保留的元素，再根据试玩录像和反馈迭代构建。",
+    "license_note": "项目代码采用 Apache-2.0。README 明确将示意用的《星露谷物语》图标像素素材排除在外。目标游戏、模组加载器和导入素材各有独立条款。",
+    "ai_note": "发布的 CLI 与智能体技能将编码智能体接入项目状态、本机或沙箱构建，以及带录像的试玩反馈流程。",
+    "limitations": [
+      "本机和 Docker 沙箱模式均需可以使用目标游戏。支持的操作系统与构建依赖因游戏适配器和加载器而异。",
+      "工作流依赖智能体运行环境。可选的图片和 3D 模型生成需要另外配置服务。"
+    ]
+  },
+  "repository-research:VAST-AI-Research/EdenLive": {
+    "summary": "EdenLive 将运行中游戏或其他来源的视频交给神经渲染器。游戏规则与权威状态仍由上游程序维护。发布版包含离线和流式推理、浏览器工具，以及可选的文本生成灰盒游戏技能。",
+    "license_note": "第一方实现采用 Apache-2.0。模型组件分别适用各自条款，包括 DINOv3 许可，以及工作台首帧组件的 FLUX 非商业、非生产用途限制。",
+    "ai_note": "渲染器以输入视频、目标首帧和文字为条件。可选的 EdenGolem 技能在渲染前生成可玩的灰盒游戏。",
+    "limitations": [
+      "模型卡列出的完整权重约为 210 GB，其中包含可选组件。README 分别说明 GPU 推理与浏览器服务的设置流程。",
+      "完整创作工作台依赖已登录的 Claude CLI 与 FLUX 首帧组件。使用文档中的流式启动器试玩已注册游戏时可以跳过该组件。"
+    ]
+  },
+  "repository-research:SkyworkAI/Matrix-Game": {
+    "summary": "Matrix-Game 4.0 从低多边形游戏引擎流式生成神经渲染画面。引擎维护输入、物理和游戏状态。发布版包含三款原生示例游戏、离线渲染和单用户 WebRTC 浏览器演示。",
+    "license_note": "Matrix-Game-4 子目录使用 Apache-2.0。较早版本沿用各自条款，包括仓库根目录 MIT 许可证。分开发放的权重与第三方资产以模型卡和声明为准。",
+    "ai_note": "因果视频模型以引擎的 RGB 输出和文字为条件进行渲染。原生游戏可独立运行，可单独试玩和录制引擎参考画面。",
+    "limitations": [
+      "模型推理面向配有受支持 NVIDIA GPU 的 Linux 系统。文档中的 RTX 5080 与 RTX 5070 Ti 预设使用固定提示词。",
+      "模型权重和运行时游戏资产均需单独下载。原生参考游戏另需满足 C++20、CMake、SDL2 和 FFmpeg 的构建要求。"
+    ]
+  },
+  "repository-research:sequencer-media/genesis": {
+    "summary": "Genesis 是一个用于分支式模型渲染游戏体验的 TypeScript 运行时。宿主管理规则、物品栏和存档进度，适配器将玩家界面接入预制媒体或外部模型服务。",
+    "license_note": "源码预览采用 Apache-2.0。托管生成和外部服务各有独立条款。",
+    "ai_note": "运行时根据服务端世界状态和玩家动作组装模型请求。自带的本地单人示例使用预制媒体与工具响应，即时生成需另行配置服务。",
+    "limitations": [
+      "0.1 源码预览需用 Node.js 20 或更高版本从仓库构建。文档标明 npm 发布已禁用。",
+      "离线示例无需账号。即时生成需要自定义宿主及模型服务，连续流式生成还需接入服务对应的播放与会话接口。"
+    ]
+  },
+  "repository-research:OndrejNepozitek/Edgar-Unity": {
+    "summary": "在 Unity 中根据设计师编写的房间连接图与可复用的 Tilemap 房间模板组装二维地牢。连接图定义房间关系，生成器用门或走廊连接选中的模板。",
+    "license_note": "仓库中的代码采用 MIT 许可证。付费 PRO 版本另行提供。",
+    "ai_note": "文档描述的生成器结合图结构约束与手工房间模板。本次核查针对程序化布局制作。",
+    "limitations": [
+      "公开仓库包含核心二维地牢生成器。README 将平台跳跃和等距视角流程列为付费 PRO 功能。",
+      "尚未测试 Unity 导入、多个随机种子下的生成结果或玩家通行。"
+    ]
+  },
+  "repository-research:Cammin/LDtkToUnity": {
+    "summary": "将 LDtk 的关卡、图块集和实体数据导入 Unity，并在 LDtk 项目保存时重新导入。支持预制件替换、关卡和实体字段、碰撞选项以及自定义导入后脚本。",
+    "license_note": "导入器代码采用 MIT 许可证。LDtk 编辑器、导入的图块集与其他项目资产适用各自的权利条款。",
+    "ai_note": "文档描述的流程将已制作的 LDtk 文件转换为 Unity 数据，并可执行用户定义的导入钩子。",
+    "limitations": [
+      "兼容性取决于具体的 Unity 与 LDtk 版本，以及项目的字段、图块集和预制件配置。",
+      "尚未测试 Unity 导入、重新导入或本地编辑覆盖项的保留情况。"
+    ]
+  },
+  "repository-research:KhronosGroup/UnityGLTF": {
+    "summary": "在 Unity 编辑器和运行时导入、导出 glTF 2.0 资产。扩展插件与回调可用于对接项目的资产流水线。",
+    "license_note": "仓库中的 UnityGLTF 代码采用 MIT 许可证。导入或导出的美术资产适用各自的权利条款，另行授权的依赖也需单独核查。",
+    "ai_note": "该包实现 glTF 资产交换，同一流程可用于手工制作或生成的美术资产。",
+    "limitations": [
+      "维护者建议使用受支持的 Unity LTS 版本，记录了内置渲染管线与 URP 支持，并说明 HDRP 支持有限。",
+      "尚未测试特定资产、材质或扩展的往返保真度，以及在播放器构建中的表现。"
+    ]
+  },
+  "repository-research:TokisanGames/Terrain3D": {
+    "summary": "基于 C++ GDExtension 的 Godot 4 可编辑地形插件。它可导入高度图，供制作者在引擎内雕刻地形、挖孔、绘制纹理和布置实例化植被。",
+    "license_note": "Terrain3D 插件代码采用 MIT 许可证。外部高度图、纹理与模型须单独核查权利条款。",
+    "ai_note": "该制作流程用于编辑高度场和材质数据，也可导入外部软件生成的高度图。",
+    "limitations": [
+      "高度图指南要求使用经过正确缩放、转换为 EXR 或 R16 的 16 位或 32 位高度图。",
+      "尚未测试具体的引擎版本、渲染器、二进制包、目标平台、导入行为或性能。"
+    ]
+  },
+  "repository-research:blackears/cyclopsLevelBuilder": {
+    "summary": "在 Godot 视口内搭建和编辑三维灰盒关卡的编辑器插件。设计师可以拖拽创建实心块、赋予材质，并用块体自带的碰撞逐步验证布局。",
+    "license_note": "插件代码按 LICENSE.txt 中的 MIT 条款授权。项目所用材质适用各自的权利条款。",
+    "ai_note": "来源描述的是在 Godot 编辑器内通过直接操作手工搭建关卡灰盒。",
+    "limitations": [
+      "README 按插件版本说明兼容性，并为旧块体场景提供迁移步骤。",
+      "尚未测试编辑器安装、场景迁移、游戏中的碰撞或导航。"
+    ]
+  },
+  "repository-research:VAST-AI-Research/AniGen": {
+    "summary": "从单张图像生成三维网格、骨架与蒙皮权重的研究实现，并将绑定后的网格导出为 GLB。另一个 GLB 用于可视化骨架，便于导入引擎前检查生成的骨骼层级。",
+    "license_note": "AniGen 原创代码采用 MIT 许可证。仅训练使用的 CUBVH 扩展含有按 NVIDIA 非商业条款授权的代码。模型权重、第三方组件和输入图像须分别核查权利条款。",
+    "ai_note": "预训练模型以图像为条件，联合推断网格、骨架与蒙皮。模型文件由作者通过 Hugging Face 单独分发。",
+    "limitations": [
+      "README 描述的环境是 Linux 与 NVIDIA GPU，显存至少为 18 GB。",
+      "本次未运行推理或引擎导入。骨架质量、重定向、蒙皮变形与产物的生产使用权利仍待核查。"
+    ]
   }
 }

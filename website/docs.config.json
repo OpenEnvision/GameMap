@@ -1,22 +1,34 @@
 [
   {
-    "title": "Start here",
-    "description": "Three short guides for picking a reference, building a Godot prototype, and playtesting a level.",
+    "title": "Research methods",
+    "description": "Evidence for claims about playing games and developing them.",
     "pages": [
-      ["guides/reading-guide", "Find the right reference"],
-      ["guides/practical-guide", "Prototype in Godot"],
-      ["guides/level-design", "Graybox and playtest"]
+      ["guides/reading-guide", "Trace a claim to its source"],
+      ["evaluation/playing-policies", "Compare game-playing policies"],
+      ["evaluation/development-evaluation", "Evaluate a game development agent"]
     ]
   },
   {
-    "title": "Engines & AI tools",
-    "description": "Engine choices, agent integrations, NPC behavior, and world models.",
+    "title": "Game AI systems",
+    "description": "Level generators, runtime characters, world models, and tools that modify a game project.",
     "pages": [
-      ["ecosystem/agents", "Agents, skills & MCP"],
-      ["ecosystem/engines", "Game engines"],
-      ["ecosystem/2d-3d-development", "2D & 3D development"],
+      ["ecosystem/level-generators", "Measure a level generator"],
       ["ecosystem/runtime-npcs", "Runtime AI & NPCs"],
-      ["ecosystem/world-models", "World models"]
+      ["ecosystem/world-models", "World models"],
+      ["ecosystem/agents", "Agents, skills & MCP"],
+      ["ecosystem/2d-3d-development", "2D & 3D development"]
+    ]
+  },
+  {
+    "title": "Experiments and playtests",
+    "description": "Prototype mechanics, observe players, and reproduce published comparisons.",
+    "pages": [
+      ["ecosystem/engines", "Game engines"],
+      ["guides/practical-guide", "Prototype a game rule in Three.js"],
+      ["guides/level-design", "Graybox and playtest"],
+      ["evaluation/gameplay-state", "State, resets & replays"],
+      ["evaluation/benchmarks", "Read and compare benchmarks"],
+      ["guides/browser-game-case-study", "Study browser game cases"]
     ]
   },
   {
@@ -44,19 +56,6 @@
       ["assets/selection", "Asset selection"],
       ["assets/visual-evidence", "Capture visual evidence"],
       ["assets/visual-feedback", "Review visuals and request changes"]
-    ]
-  },
-  {
-    "title": "Testing & evaluation",
-    "description": "Checking game behavior and reading research results.",
-    "pages": [
-      [
-        "evaluation/development-evaluation",
-        "Evaluate a game development agent"
-      ],
-      ["evaluation/benchmarks", "Read and compare benchmarks"],
-      ["evaluation/gameplay-state", "State, resets & replays"],
-      ["guides/browser-game-case-study", "Study browser game cases"]
     ]
   },
   {

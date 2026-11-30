@@ -1,6 +1,6 @@
 # 学习、教学、练习、评议与作品集
 
-来源：[教育者笔记](https://book.leveldesignbook.com/learning/notes)、[项目计划](https://book.leveldesignbook.com/learning/projects)、[经典战斗](https://book.leveldesignbook.com/learning/projects/classic-combat)、[未完成的在制项目](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages)，以及下文列出的关联练习。依据 CC BY-NC-SA 4.0 改编与重组。
+给两名评审者同一段试玩记录，让他们独立标出第一次选错路的时刻。若时间点不同，先比较两人的判定依据，再评价设计。这项练习能揭示观察定义本身的歧义，适合放在研究玩家或智能体行为之前。
 
 ## 1. 教授完整的小型迭代
 
@@ -210,3 +210,7 @@
 ## 交付物
 
 学习计划应明确目标、前置条件、工具、时限、小型成果、反馈方法、修改要求与反思问题。标明来源练习在哪里结束，你的新增内容从哪里开始。
+
+## 来源与署名
+
+来源：[教育者笔记](https://book.leveldesignbook.com/learning/notes)、[项目计划](https://book.leveldesignbook.com/learning/projects)、[经典战斗](https://book.leveldesignbook.com/learning/projects/classic-combat)、[未完成的在制项目](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages)，以及下文列出的关联练习。依据 CC BY-NC-SA 4.0 改编与重组。

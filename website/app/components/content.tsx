@@ -18,7 +18,7 @@ import type {
   ContentSection,
   Fact,
 } from "../../content/models";
-import { contentKinds } from "../../content/models";
+import { contentKinds, originalGameLink } from "../../content/models";
 import { groupRecordings } from "../../content/media";
 import { pages } from "../../content/site";
 import { publicAsset } from "../../src/publicAsset";
@@ -1200,7 +1200,7 @@ export function RecordMiniCard({ entry }: { entry: ContentEntry }) {
       <div className="record-mini-body">
         <span className="small-label">{t(contentKinds[entry.kind].label)}</span>
         <h3>
-          <Link to={entry.url}>
+          <Link to={originalGameLink(entry)?.url || entry.url}>
             {entry.title}
             <ArrowRight size={15} aria-hidden="true" />
           </Link>

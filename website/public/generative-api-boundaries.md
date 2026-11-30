@@ -1,3 +1,3 @@
-# Generative API and model boundaries
+# Publishing research that uses generated assets
 
-This document has moved to [Generative API and model boundaries](./docs/assets/api-terms.md).
+This document has moved to [Publishing research that uses generated assets](./docs/assets/api-terms.md).

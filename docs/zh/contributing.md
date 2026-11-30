@@ -26,6 +26,8 @@ npm run check:build
 
 生成器会同步 Awesome List、网站数据与可下载目录。`npm run check` 无需构建网站，即可验证源数据、公共源媒体及生成的编辑文件。`npm run build` 会生成数据和可部署的 `dist/` 目录，其中包含预渲染的 Fumadocs 文章。`npm run check:build` 还会验证构建后的下载文件、部署媒体、渲染文档、静态搜索及内部链接；务必在构建后运行。这些检查不会安装、训练或游玩所列项目。目前未配置自动抓取或定期更新；条目通过人工阅读来源来维护。
 
+<a name="what-belongs-in-git"></a>
+
 ### 哪些内容应纳入 Git
 
 应用源代码 `website/app/`、目录和案例数据 `website/src/`、`package-lock.json`、`data/`、`docs/`，以及 `website/public/` 下的源资产与下载文件都应纳入版本控制。生成的编辑文件也应提交，以便审阅者检查目录和文档变更；CI 会检查其一致性。
@@ -33,6 +35,8 @@ npm run check:build
 不要提交依赖、`dist/` 或 `website/dist/`、旧版根目录预览、`.build/`、`.react-router/`、`website/.content/` 中准备好的文档、复制的 `website/public/docs-assets/`、TypeScript/Vite/lint 缓存、覆盖率与浏览器测试报告、智能体轨迹、日志、临时文件、本地环境机密，或特定机器的编辑器及操作系统文件。构建产物会在 CI 中重新生成，且只有 `dist/` 会发布到 GitHub Pages。可共享的环境配置应放在 `.env.example`、`.env.sample` 或 `.env.template` 中，且不得包含机密。`.gitignore` 有意不隐藏源媒体、锁文件、共享的 VS Code 配置或环境模板。
 
 类 Cadle 的研究清单维护在 `data/segments/repository-research.json` 中。其完整来源候选成员及审阅状态会接受验证；生成的 `docs/cadle-repositories.md` 指向仓库研究目录，完整台账保存在公开 JSON 下载中。这些研究行不会自动成为资源卡片或精选可玩案例。
+
+独立核查的仓库归入 `supplemental` 分组。`source.groups` 保存固定版本的导入名单。每个新增仓库都应在 `website/content/research-browser.ts` 中指定主题，并在仓库研究的中文翻译中提供摘要、许可、归属说明和适用限制。
 
 ### 仓库结构与格式
 
@@ -69,7 +73,7 @@ npm run check:build
 
 | 字段              | 取值与指导                                                                                                  |
 | --------------- | ------------------------------------------------------------------------------------------------------ |
-| `collection`    | 必填：`tools`、`learning`、`research` 或 `reference`；先判断条目如何使用，再选择其主题 |
+| `collection`    | 必填。根据条目的用途选择 `tools`、`learning` 或 `research`，再选择主题。 |
 | `category`      | `agents`、`engines`、`2d`、`3d`、`audio`、`production`、`runtime`、`testing`、`publishing` 或 `world`；按主要开发用途选择，独立于游戏维度 |
 | `type`          | `agent`、`framework`、`skill`、`benchmark`、`paper`、`docs`、`tool`、`community`、`dataset`、`tutorial` 或 `platform`；描述条目本身，而非其发布者 |
 | `stages`        | 从 `plan`、`code`、`assets`、`scene`、`test`、`ship`、`runtime` 和 `world` 中选择                                 |
@@ -85,7 +89,6 @@ npm run check:build
 | `tools` | 可使用的工具、引擎、服务、可复用技能、智能体桥接与发行平台。产品可以将其官方文档作为主要使用入口。 |
 | `learning` | 完整指南、教程、官方文档、示例项目与实用工程文章。 |
 | `research` | 论文、基准、评估协议与研究原型。仅公开管线代码，并不意味着研究原型已经成为生产工具。 |
-| `reference` | 专门 API、格式、底层库与集成参考。通用桌面自动化应放在这里，除非有具体的游戏编辑器或游戏测试集成证据支持其更广泛的相关性。 |
 
 分类用于描述主要用途：`agents` 涵盖智能体与引擎桥接；`engines` 涵盖引擎与渲染；`2d` 涵盖 2D 美术与精灵；`3d` 涵盖 3D 资产与动画；`audio` 涵盖音效与语音；`production` 涵盖游戏创作与设计；`runtime` 涵盖运行时 AI 与 NPC；`testing` 涵盖测试与质量保障；`publishing` 涵盖发行；`world` 涵盖世界模型。旧分类 ID 保持稳定以保留链接，显示名称则遵循这些含义。使用 `dimensions` 表示对 2D/3D 的适用性：Unity MCP 桥接即使控制 3D 场景，也应归入 `agents`；音频、测试与发行资源应分别使用对应的用途分类。
 

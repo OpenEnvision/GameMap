@@ -1,0 +1,1815 @@
+{
+  "checkedAt": "2026-11-27",
+  "confirmed": {
+    "example:open3d-blocksbeyondthestars": {
+      "url": "https://play.blocksbeyondthestars.de/",
+      "kind": "playable",
+      "source": "https://github.com/marceld23/BlocksBeyondTheStars#readme",
+      "finding": "The creator’s README links its official WebGL deployment and describes no-account single-player with a world saved in the browser. The author site exposes its own game launch and language controls."
+    },
+    "example:open3d-cold-smoke": {
+      "url": "https://huisky.xyz/cold-smoke/play",
+      "source": "https://github.com/huiskylabs/cold-smoke",
+      "finding": "The author deployment served the Cold Smoke game page."
+    },
+    "example:open3d-lanternfall": {
+      "url": "https://loktar00.github.io/lanternfall/",
+      "source": "https://github.com/loktar00/lanternfall",
+      "finding": "The repository owner's Pages deployment served the Lanternfall interface."
+    },
+    "example:open3d-claude-of-tanks": {
+      "url": "https://cot.kevinliu.studio/",
+      "source": "https://github.com/Kevin-Liu-01/Claude-of-Tanks",
+      "finding": "The author deployment served the Claude of Tanks page and linked back to the repository."
+    },
+    "threejs-game:snake-charmer": {
+      "url": "https://andrenanninga.github.io/ludum-dare-40/",
+      "source": "https://github.com/andrenanninga/ludum-dare-40",
+      "finding": "The current owner of the transferred repository publishes a Pages build titled Snake Charmer."
+    },
+    "threejs-game:trio-td": {
+      "url": "https://ttd.netlify.app/",
+      "source": "https://github.com/project-trio/td",
+      "finding": "The documented Netlify site slug serves the game's wave and multiplayer controls at the current Netlify hostname."
+    },
+    "example:browser-port-03": {
+      "url": "https://q3js.com/",
+      "kind": "reference"
+    },
+    "example:itch3d-g002": {
+      "url": "https://tailuge.itch.io/billiards",
+      "kind": "playable"
+    },
+    "example:itch3d-g014": {
+      "url": "https://samadipour.itch.io/snack-hole",
+      "kind": "playable"
+    },
+    "example:itch3d-g023": {
+      "url": "https://underclassity.itch.io/brains-out",
+      "kind": "playable"
+    },
+    "example:itch3d-g025": {
+      "url": "https://bearlikelion.itch.io/cube3",
+      "kind": "playable"
+    },
+    "example:itch3d-g030": {
+      "url": "https://saomin.itch.io/knightswaltz",
+      "kind": "playable"
+    },
+    "example:itch3d-g037": {
+      "url": "https://wiz-code.itch.io/cross-star-island",
+      "kind": "playable"
+    },
+    "example:itch3d-g038": {
+      "url": "https://invadium.itch.io/dronepolis",
+      "kind": "playable"
+    },
+    "example:itch3d-g040": {
+      "url": "https://sdsds222.itch.io/interstellar-demolition-office",
+      "kind": "playable"
+    },
+    "example:itch3d-g042": {
+      "url": "https://elocnat.itch.io/off-killter",
+      "kind": "playable"
+    },
+    "example:itch3d-g043": {
+      "url": "https://teeeece.itch.io/open-star-fighter",
+      "kind": "download"
+    },
+    "example:itch3d-g047": {
+      "url": "https://vegeta897.itch.io/spinblocks",
+      "kind": "playable"
+    },
+    "example:itch3d-g052": {
+      "url": "https://marshal666.itch.io/zr",
+      "kind": "download"
+    },
+    "example:itch3d-g053": {
+      "url": "https://squabix.itch.io/craftlander",
+      "kind": "download"
+    },
+    "example:itch3d-g057": {
+      "url": "https://overgrowth.wolfire.com/",
+      "kind": "download"
+    },
+    "example:itch3d-g059": {
+      "url": "https://oddwarg.itch.io/sulphur-nimbus-hels-elixir",
+      "kind": "download"
+    },
+    "example:itch3d-g060": {
+      "url": "https://llamacademy.itch.io/chicken-defense",
+      "kind": "playable"
+    },
+    "example:itch3d-g062": {
+      "url": "https://kamelmahjoub.itch.io/dishdash",
+      "kind": "playable"
+    },
+    "example:itch3d-g063": {
+      "url": "https://blendogames.itch.io/gravitybone",
+      "kind": "download"
+    },
+    "example:itch3d-g066": {
+      "url": "https://blendogames.itch.io/thirtyflightsofloving",
+      "kind": "download"
+    },
+    "example:itch3d-g067": {
+      "url": "https://gvaliente.itch.io/varooom-3d",
+      "kind": "playable"
+    },
+    "example:itch3d-g068": {
+      "url": "https://vero-game.itch.io/pointfall",
+      "kind": "playable"
+    },
+    "example:itch3d-g071": {
+      "url": "https://janhohenheim.itch.io/surf",
+      "kind": "playable"
+    },
+    "example:itch3d-g094": {
+      "url": "https://greweb.itch.io/amaz3d",
+      "kind": "playable"
+    },
+    "example:itch3d-g107": {
+      "url": "https://althruist.itch.io/envvr",
+      "kind": "playable"
+    },
+    "example:itch3d-g118": {
+      "url": "https://oxillenglowdist.itch.io/mt-sharpgrain",
+      "kind": "download"
+    },
+    "example:itch3d-g128": {
+      "url": "https://killedbyapixel.itch.io/sp13ktra",
+      "kind": "playable"
+    },
+    "example:itch3d-g132": {
+      "url": "https://eric-gurt.itch.io/star-defenders-3d",
+      "kind": "playable"
+    },
+    "example:itch3d-g134": {
+      "url": "https://everyoneisugly.itch.io/tap-a-lap-splash",
+      "kind": "playable"
+    },
+    "example:itch3d-g138": {
+      "url": "https://peterwangsc.itch.io/trainsim-3d",
+      "kind": "playable"
+    },
+    "example:open3d-101-chess-characters": {
+      "url": "https://swan4er.github.io/opus-100-projects/101-chess-characters/",
+      "kind": "playable"
+    },
+    "example:open3d-103-barista-shift": {
+      "url": "https://swan4er.github.io/opus-100-projects/103-barista-shift/",
+      "kind": "playable"
+    },
+    "example:open3d-3d-car-racing-game": {
+      "url": "https://codewithvinz.github.io/3D-Car-Racing-Game/",
+      "kind": "playable"
+    },
+    "example:open3d-3d-game-poc": {
+      "url": "https://jrr996shujin-png.github.io/3d-game-poc/",
+      "kind": "playable"
+    },
+    "example:open3d-3d-golf-sonnet": {
+      "url": "https://3d-golf-sonnet.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-3d-horror-proto": {
+      "url": "https://github.com/RenWinterfox/3d-horror-godot/releases/tag/v0.0.1a",
+      "kind": "download"
+    },
+    "example:open3d-3d-html-game": {
+      "url": "https://1oth3r.com/3D-HTML-Game/",
+      "kind": "playable"
+    },
+    "example:open3d-3d-space-dodge": {
+      "url": "https://aigamingdev.com/games/3d-space-dodge/",
+      "kind": "playable"
+    },
+    "example:open3d-404-race": {
+      "url": "https://play.js13kgames.com/404-race/",
+      "kind": "playable"
+    },
+    "example:open3d-a-wedding-game": {
+      "url": "https://bmad4ever.github.io/A_Wedding_Game/",
+      "kind": "playable"
+    },
+    "example:open3d-adagate": {
+      "url": "https://github.com/fastrgv/AdaGate/releases/tag/v7.5.1",
+      "kind": "download"
+    },
+    "example:open3d-ai-f1-racing-game": {
+      "url": "https://vibe-f1-racing.pages.dev/",
+      "kind": "playable"
+    },
+    "example:open3d-ai-horror-games": {
+      "url": "https://kostikoneuro.github.io/ai-horror-games/",
+      "kind": "reference"
+    },
+    "example:open3d-alien-arena": {
+      "url": "https://www.alienarena.org/",
+      "kind": "download"
+    },
+    "example:open3d-all-alone": {
+      "url": "https://teeeece.itch.io/all-alone",
+      "kind": "download"
+    },
+    "example:open3d-amar-io": {
+      "url": "https://onehundredapps.github.io/amar.io/",
+      "kind": "playable"
+    },
+    "example:open3d-apex-formula": {
+      "url": "https://bridge-mind.github.io/apex-formula/",
+      "kind": "playable"
+    },
+    "example:open3d-apex-lap-fable-5-2": {
+      "url": "https://ololo-dev.github.io/apex-lap-fable-5-2/",
+      "kind": "playable"
+    },
+    "example:open3d-arcade-3d": {
+      "url": "https://webgl-games.github.io/arcade-3d/",
+      "kind": "playable"
+    },
+    "example:open3d-ashworth-station": {
+      "url": "https://auaggy.github.io/ashworth-station/",
+      "kind": "playable"
+    },
+    "example:open3d-assembik-s-ruquired": {
+      "url": "https://bitwise-aiden.itch.io/assembiks-ruquired",
+      "kind": "playable"
+    },
+    "example:open3d-asteroid-farming": {
+      "url": "https://100devs.itch.io/asteroid-farming",
+      "kind": "playable"
+    },
+    "example:open3d-astrafloor": {
+      "url": "https://astrafloor.berochlu.workers.dev/",
+      "kind": "playable"
+    },
+    "example:open3d-atop": {
+      "url": "https://johngabrieluk.itch.io/atop",
+      "kind": "playable"
+    },
+    "example:open3d-back-rooms-ron-picard": {
+      "url": "https://ronpicard.github.io/back-rooms-game-web-app/",
+      "kind": "playable"
+    },
+    "example:open3d-backroad-rally": {
+      "url": "https://jason-c-dev.github.io/backroad-rally/",
+      "kind": "playable"
+    },
+    "example:open3d-backrooms-esyverse": {
+      "url": "https://esyverse.itch.io/backrooms",
+      "kind": "playable"
+    },
+    "example:open3d-baller": {
+      "url": "https://bluemagnificent.com/baller/",
+      "kind": "playable"
+    },
+    "example:open3d-bathysphere": {
+      "url": "https://mocchapi.itch.io/bathysphere",
+      "kind": "download"
+    },
+    "example:open3d-bejewelled-clone": {
+      "url": "https://aieatassam.github.io/bejewelled-clone/",
+      "kind": "playable"
+    },
+    "example:open3d-bevy-blast-ultra": {
+      "url": "https://1-doomy.itch.io/bevy-blast-ultra",
+      "kind": "download"
+    },
+    "example:open3d-black-door": {
+      "url": "https://green-workshop.github.io/black-door/",
+      "kind": "playable"
+    },
+    "example:open3d-blameless": {
+      "url": "https://blameless.petruha.ge/",
+      "kind": "playable"
+    },
+    "example:open3d-block-fps": {
+      "url": "https://games.jdilig.me/games/block-fps/",
+      "kind": "playable"
+    },
+    "example:open3d-blockbusters": {
+      "url": "https://blockbusters.louiebacaj.com/",
+      "kind": "playable"
+    },
+    "example:open3d-blocks-openworld": {
+      "url": "https://nipale-ai.github.io/blocks-openworld/game/",
+      "kind": "playable"
+    },
+    "example:open3d-blockworld": {
+      "url": "https://l1vsun.github.io/BLOCKWORLD/",
+      "kind": "playable"
+    },
+    "example:open3d-bloodew-valley": {
+      "url": "https://kraiom.itch.io/bloodew-valley",
+      "kind": "download"
+    },
+    "example:open3d-boat-astra-deepseek": {
+      "url": "https://bench-portal.pages.dev/games/boat-astra-deepseek/",
+      "kind": "playable"
+    },
+    "example:open3d-bogaz-vapuru": {
+      "url": "https://furkiozknn.github.io/bogaz-vapuru/",
+      "kind": "playable"
+    },
+    "example:open3d-breakout-3d": {
+      "url": "https://christiantracy.github.io/local-llm/breakout-3d/index.html",
+      "kind": "reference"
+    },
+    "example:open3d-breakout-game": {
+      "url": "https://breakout-game-delta.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-brick-up": {
+      "url": "https://chybby.itch.io/brick-up",
+      "kind": "download"
+    },
+    "example:open3d-broken-seals": {
+      "url": "https://relintai.github.io/broken_seals/",
+      "kind": "playable"
+    },
+    "example:open3d-browser-shooter": {
+      "url": "https://vkopitsa.github.io/browser-shooter/",
+      "kind": "playable"
+    },
+    "example:open3d-budget-backrooms": {
+      "url": "https://github.com/dabardibid/Budget-Backrooms/releases/tag/v0.0.18-alpha",
+      "kind": "download"
+    },
+    "example:open3d-bumblebee-echo-garden": {
+      "url": "https://arjunreddy91100.github.io/bumblebee-echo-garden/",
+      "kind": "playable"
+    },
+    "example:open3d-callsign-hangman": {
+      "url": "https://johngabrieluk.itch.io/callsign-hangman",
+      "kind": "download"
+    },
+    "example:open3d-car-game-fable-5-test": {
+      "url": "https://car-game-fable-5-test.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-castle-defender-vr": {
+      "url": "https://js13kgames.com/2023/games/castle-defender-vr",
+      "kind": "playable"
+    },
+    "example:open3d-castle-valley": {
+      "url": "https://omw-game.kimaki.dev/",
+      "kind": "playable"
+    },
+    "example:open3d-cat-sanctuary": {
+      "url": "https://rawal-sky.itch.io/cat-sanctuary",
+      "kind": "download"
+    },
+    "example:open3d-cat-shooter-ritual-catacombs": {
+      "url": "https://cat-shooter.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-cayley-flight-simulator": {
+      "url": "https://lauramionel.github.io/cayley-flight-simulator/",
+      "kind": "playable"
+    },
+    "example:open3d-ceba": {
+      "url": "https://gavilanbe.github.io/ceba/",
+      "kind": "playable"
+    },
+    "example:open3d-celadon": {
+      "url": "https://winchxyz.github.io/celadon/",
+      "kind": "playable"
+    },
+    "example:open3d-chess3dastra": {
+      "url": "https://yortch.github.io/chess3dastra/",
+      "kind": "playable"
+    },
+    "example:open3d-chromode": {
+      "url": "https://joshuakrauchi.itch.io/chromode",
+      "kind": "download"
+    },
+    "example:open3d-chuffelabs": {
+      "url": "https://queenofsquiggles.itch.io/chuffelabs",
+      "kind": "playable"
+    },
+    "example:open3d-cinderbelt": {
+      "url": "https://amoreo140.github.io/cinderbelt/",
+      "kind": "playable"
+    },
+    "example:open3d-cini-ustasi": {
+      "url": "https://furkiozknn.github.io/cini-ustasi/",
+      "kind": "playable"
+    },
+    "example:open3d-civitas": {
+      "url": "https://civitas.reneo.app/",
+      "kind": "playable"
+    },
+    "example:open3d-claude-bandicoot": {
+      "url": "https://atiqur-rahman-pro.github.io/claude-bandicoot/",
+      "kind": "playable"
+    },
+    "example:open3d-claude-code-games": {
+      "url": "https://opivankristovi.github.io/Claude_Code_Games/",
+      "kind": "reference"
+    },
+    "example:open3d-claude-fable-5-2-high": {
+      "url": "https://jamestsetsekas.github.io/oneshot-arcade/#view=model&model=claude-fable-5.2-high",
+      "kind": "reference"
+    },
+    "example:open3d-claude-fps": {
+      "url": "https://wongh26.github.io/claude_fps/",
+      "kind": "playable"
+    },
+    "example:open3d-claude-of-legends": {
+      "url": "https://claudeoflegends.com/",
+      "kind": "playable"
+    },
+    "example:open3d-claude-opus-5-5-games": {
+      "url": "https://promptengineer48.github.io/claude-opus-5.5-games/",
+      "kind": "reference"
+    },
+    "example:open3d-claudopoly": {
+      "url": "https://claudopoly.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-clawd-7-8": {
+      "url": "https://tanuu5.github.io/clawd-7-8/",
+      "kind": "playable"
+    },
+    "example:open3d-client": {
+      "url": "https://www.corosolto.com.br/",
+      "kind": "playable"
+    },
+    "example:open3d-cold-boot": {
+      "url": "https://rossinek.github.io/cold-boot/",
+      "kind": "playable"
+    },
+    "example:open3d-constellation-defense": {
+      "url": "https://hakhyun-kim.github.io/constellation-defense/",
+      "kind": "playable"
+    },
+    "example:open3d-core-business": {
+      "url": "https://leichtbier.github.io/core-business/",
+      "kind": "playable"
+    },
+    "example:open3d-cozy-isle": {
+      "url": "https://cozy-isle.hellokaton8143.workers.dev/",
+      "kind": "playable"
+    },
+    "example:open3d-craft": {
+      "url": "https://www.michaelfogleman.com/projects/craft/",
+      "kind": "download"
+    },
+    "example:open3d-craftmine": {
+      "url": "https://tront.xyz/craftmine/play/",
+      "kind": "playable"
+    },
+    "example:open3d-crazy-uber": {
+      "url": "https://filas.me/crazy-uber/",
+      "kind": "playable"
+    },
+    "example:open3d-cricket-doodle-inspired": {
+      "url": "https://siddqamar.github.io/cricket-doodle-inspired/",
+      "kind": "playable"
+    },
+    "example:open3d-cube-2-sauerbraten": {
+      "url": "http://sauerbraten.org/",
+      "kind": "download"
+    },
+    "example:open3d-dafeiyu": {
+      "url": "https://finderchangchang.github.io/cloud-stunt-3d/dafeiyu/",
+      "kind": "playable"
+    },
+    "example:open3d-dani-s-race": {
+      "url": "https://blenderdumbass.itch.io/danis-race",
+      "kind": "download"
+    },
+    "example:open3d-dante": {
+      "url": "https://js13kgames.com/2022/games/dante",
+      "kind": "playable"
+    },
+    "example:open3d-dark-lab": {
+      "url": "https://drive.google.com/file/d/1o_XpCx8slSd4Haln4bVSN0JU3BrQNqVN/view",
+      "kind": "download"
+    },
+    "example:open3d-deadwood-open": {
+      "url": "https://playdeadwood.com/",
+      "kind": "playable"
+    },
+    "example:open3d-death-and-taxes": {
+      "url": "https://js13kgames.com/2021/games/death-and-taxes",
+      "kind": "playable"
+    },
+    "example:open3d-decarlo-boyz": {
+      "url": "https://scalabled.github.io/decarlo-boyz/",
+      "kind": "playable"
+    },
+    "example:open3d-deepseek-game": {
+      "url": "https://deepseek-game.netlify.app/",
+      "kind": "playable"
+    },
+    "example:open3d-delivery-beyond-game-off-2022": {
+      "url": "https://failcake.itch.io/gameoff-2022",
+      "kind": "download"
+    },
+    "example:open3d-delixia": {
+      "url": "https://delixia.pages.dev/",
+      "kind": "playable"
+    },
+    "example:open3d-dgs-dystopian-generic-shooter": {
+      "url": "https://deadprocess.itch.io/dgs",
+      "kind": "download"
+    },
+    "example:open3d-doodle-sumo": {
+      "url": "https://automationbot24x7.github.io/doodle-sumo/",
+      "kind": "playable"
+    },
+    "example:open3d-downhill-mayhem": {
+      "url": "https://pranshuparmar.github.io/downhill-mayhem/",
+      "kind": "playable"
+    },
+    "example:open3d-driftwing": {
+      "url": "https://kylebuildsai.github.io/driftwing/",
+      "kind": "playable"
+    },
+    "example:open3d-drive-game": {
+      "url": "https://drive-game.pages.dev/",
+      "kind": "playable"
+    },
+    "example:open3d-drop-dead-delivery": {
+      "url": "https://martta.itch.io/drop-dead-delivery",
+      "kind": "playable"
+    },
+    "example:open3d-dsh-games": {
+      "url": "https://finiking.github.io/dsh-games/",
+      "kind": "reference"
+    },
+    "example:open3d-duel-knights": {
+      "url": "https://bitofastickler.github.io/duel-knights/",
+      "kind": "playable"
+    },
+    "example:open3d-duskline": {
+      "url": "https://duskline.antideploy.com/",
+      "kind": "playable"
+    },
+    "example:open3d-dustfall": {
+      "url": "https://dustfalls.netlify.app/",
+      "kind": "playable"
+    },
+    "example:open3d-earthquake-survive-from-the-earthquake": {
+      "url": "https://starnight-game.itch.io/earthquake",
+      "kind": "playable"
+    },
+    "example:open3d-emberdeep": {
+      "url": "https://dndnoob.github.io/EmberDeep/",
+      "kind": "playable"
+    },
+    "example:open3d-embervale": {
+      "url": "https://embervale-amber.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-emilius-wingsuit": {
+      "url": "https://dliedke.github.io/emilius_wingsuit/",
+      "kind": "playable"
+    },
+    "example:open3d-endless-death": {
+      "url": "https://js13kgames.com/2022/games/endless-death",
+      "kind": "playable"
+    },
+    "example:open3d-endless-runner-remarkablegames": {
+      "url": "https://remarkablegames.org/endless-runner/",
+      "kind": "playable"
+    },
+    "example:open3d-escape-from-claudov": {
+      "url": "https://vincentdn.github.io/escape-from-claudov/",
+      "kind": "playable"
+    },
+    "example:open3d-escape-the-fable": {
+      "url": "https://ai-gamez-r-funz.github.io/escape-the-fable/",
+      "kind": "playable"
+    },
+    "example:open3d-everyday-game": {
+      "url": "https://zhgarylu.github.io/everyday-game/",
+      "kind": "reference"
+    },
+    "example:open3d-ex-aeternum-redux": {
+      "url": "https://johngabrieluk.itch.io/ex-aeternum-redux",
+      "kind": "download"
+    },
+    "example:open3d-fable": {
+      "url": "https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/4-pocket-kaiju/fable/",
+      "kind": "playable"
+    },
+    "example:open3d-fable-5-1-one-prompt-game": {
+      "url": "https://nipale-ai.github.io/fable-5-1-one-prompt-game/fable/",
+      "kind": "reference"
+    },
+    "example:open3d-fable-5-2": {
+      "url": "https://krestnikov.org/korovany/fable-5.2/",
+      "kind": "playable"
+    },
+    "example:open3d-fable-5-2-high-rail-shooter": {
+      "url": "https://ealdent.github.io/the-grove/rail-shooter/fable-5.2-high-rail-shooter.html",
+      "kind": "playable"
+    },
+    "example:open3d-fable-chess": {
+      "url": "https://nervouna.github.io/fable-chess/",
+      "kind": "playable"
+    },
+    "example:open3d-fable-city": {
+      "url": "https://fatihlabsai.github.io/Claude/fable-city/",
+      "kind": "reference"
+    },
+    "example:open3d-fable-experiment": {
+      "url": "https://ravikiran-panchal.github.io/fable-experiment/",
+      "kind": "playable"
+    },
+    "example:open3d-fable5-2-salt-online": {
+      "url": "https://web-jjuuxm.tulingai.com/",
+      "kind": "playable"
+    },
+    "example:open3d-fable52-fps-repro": {
+      "url": "https://wquguru.github.io/fable52-fps-repro/demos/04-fps/",
+      "kind": "reference"
+    },
+    "example:open3d-fable52-gta6": {
+      "url": "https://github30.github.io/fable52-gta6/",
+      "kind": "reference"
+    },
+    "example:open3d-farm-ca": {
+      "url": "https://harvest-standoff.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-feast-night": {
+      "url": "https://js13kgames.com/2023/games/feast-night",
+      "kind": "playable"
+    },
+    "example:open3d-feiticeir0-github-io": {
+      "url": "https://feiticeir0.github.io/",
+      "kind": "playable"
+    },
+    "example:open3d-feng-3afps-demo": {
+      "url": "https://jifeng-2025.github.io/Feng-3afps-demo/",
+      "kind": "playable"
+    },
+    "example:open3d-fishslop-opus5-5": {
+      "url": "https://vasu-devs.github.io/FishSlop_Opus5.5/",
+      "kind": "playable"
+    },
+    "example:open3d-flappy-anna-3d": {
+      "url": "http://www.annajc.com/",
+      "kind": "playable"
+    },
+    "example:open3d-flingshot": {
+      "url": "https://johngabrieluk.itch.io/flingshot",
+      "kind": "download"
+    },
+    "example:open3d-floor-nowhere": {
+      "url": "https://mijkolsmith.itch.io/floor-nowhere",
+      "kind": "download"
+    },
+    "example:open3d-forget-to-foresee": {
+      "url": "https://159-195-130-113.sslip.io/",
+      "kind": "playable"
+    },
+    "example:open3d-forja-abisal": {
+      "url": "https://carte1972.github.io/forja-abisal/",
+      "kind": "playable"
+    },
+    "example:open3d-freeallegiance-allegiance": {
+      "url": "https://www.freeallegiance.org/",
+      "kind": "download"
+    },
+    "example:open3d-freemazes3d": {
+      "url": "https://github.com/neytjs/FreeMazes3D/releases/tag/v0.7.2",
+      "kind": "download"
+    },
+    "example:open3d-furiousreqman-3d": {
+      "url": "https://arnehaber.github.io/FuriousReqMan-3D/",
+      "kind": "playable"
+    },
+    "example:open3d-g-escape": {
+      "url": "https://g-escape.netlify.app/",
+      "kind": "playable"
+    },
+    "example:open3d-game-abyssal-raid": {
+      "url": "https://tccarneiro.github.io/game_abyssal-raid/",
+      "kind": "playable"
+    },
+    "example:open3d-game-barrel-shooter": {
+      "url": "https://barrel-shooter.freax.games/",
+      "kind": "playable"
+    },
+    "example:open3d-game-jellyjungle": {
+      "url": "https://experimental-jelly-jungle.quantumflare.ai/",
+      "kind": "playable"
+    },
+    "example:open3d-ghost-snap": {
+      "url": "https://github.com/MechanicalFlower/GhostSnap/releases/tag/0.1.1",
+      "kind": "download"
+    },
+    "example:open3d-glenn-explore": {
+      "url": "https://playglenn.com/play",
+      "kind": "reference"
+    },
+    "example:open3d-glitch": {
+      "url": "https://content.luanti.org/packages/Wuzzy/glitch/",
+      "kind": "download"
+    },
+    "example:open3d-glm-5-3-one-prompt-game": {
+      "url": "https://nipale-ai.github.io/glm-5-3-one-prompt-game/glm/",
+      "kind": "playable"
+    },
+    "example:open3d-glory": {
+      "url": "https://glory-game.vercel.app/play/",
+      "kind": "playable"
+    },
+    "example:open3d-glportal": {
+      "url": "https://glportal.de/download",
+      "kind": "download"
+    },
+    "example:open3d-godot-cyberpunk-neon-city": {
+      "url": "https://godot-cyberpunk-city-ryzenadvanceds-projects.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-gogh-strike": {
+      "url": "https://gogh-strike.surge.sh/",
+      "kind": "playable"
+    },
+    "example:open3d-gone-rogue": {
+      "url": "https://itaruf.itch.io/gone-rogue",
+      "kind": "download"
+    },
+    "example:open3d-gpt-6-astra-2026-09-11": {
+      "url": "https://bench-portal.pages.dev/games/gpt-6-astra-2026-09-11/",
+      "kind": "playable"
+    },
+    "example:open3d-gr-kart-game": {
+      "url": "https://gr-kart-sakura-circuit.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-grandma-gta": {
+      "url": "https://andyhuo520.github.io/grandma-gta/",
+      "kind": "playable"
+    },
+    "example:open3d-gravewake": {
+      "url": "https://shiny-guru.itch.io/gravewake",
+      "kind": "playable"
+    },
+    "example:open3d-gravity-game-js": {
+      "url": "https://n4no.com/projects/gravity/",
+      "kind": "playable"
+    },
+    "example:open3d-gridx": {
+      "url": "https://jarvis-llm-codec.github.io/gridx/",
+      "kind": "playable"
+    },
+    "example:open3d-gta-claude-fable": {
+      "url": "https://onego15.github.io/gta-claude-fable/",
+      "kind": "playable"
+    },
+    "example:open3d-gta-manucho-online": {
+      "url": "https://gtamanucho.netlify.app/",
+      "kind": "playable"
+    },
+    "example:open3d-guizang-game-skill": {
+      "url": "https://op7418.github.io/guizang-game-skill/",
+      "kind": "playable"
+    },
+    "example:open3d-h-craft-championship": {
+      "url": "https://play.google.com/store/apps/details?id=com.irrgheist.hcraft_championship",
+      "kind": "download"
+    },
+    "example:open3d-hallowmere": {
+      "url": "https://miguelsolorio.github.io/hallowmere/",
+      "kind": "playable"
+    },
+    "example:open3d-harvest-hollow": {
+      "url": "https://harvest-hollow.up.railway.app/",
+      "kind": "reference"
+    },
+    "example:open3d-haymaker-boxing": {
+      "url": "https://ethan-goldstein.github.io/haymaker-boxing/",
+      "kind": "playable"
+    },
+    "example:open3d-hearsay": {
+      "url": "https://hearsay-six.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-helgaskatzenspiel": {
+      "url": "https://marcelpetrick.github.io/HelgasKatzenspiel/",
+      "kind": "playable"
+    },
+    "example:open3d-hellgrid": {
+      "url": "https://hellgrid.pages.dev/",
+      "kind": "playable"
+    },
+    "example:open3d-hexon": {
+      "url": "https://luckeyproductions.itch.io/hexon",
+      "kind": "download"
+    },
+    "example:open3d-hobot-s-ascent": {
+      "url": "https://entikan.itch.io/hobot",
+      "kind": "download"
+    },
+    "example:open3d-holdout": {
+      "url": "https://samg-coder.github.io/holdout/",
+      "kind": "playable"
+    },
+    "example:open3d-hoptons-trip": {
+      "url": "https://ethanashulman.itch.io/hoptons-trip",
+      "kind": "playable"
+    },
+    "example:open3d-house-arkanum": {
+      "url": "https://house-arkanum.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-indys-adventure-3d": {
+      "url": "https://ohylli.github.io/indys-adventure-3d/",
+      "kind": "playable"
+    },
+    "example:open3d-ink-arcade": {
+      "url": "https://tanuu5.github.io/ink-arcade/",
+      "kind": "reference"
+    },
+    "example:open3d-invaders": {
+      "url": "https://play.js13kgames.com/invaders/",
+      "kind": "playable"
+    },
+    "example:open3d-iridium-reach-demo": {
+      "url": "https://jason-c-dev.github.io/iridium-reach-demo/",
+      "kind": "playable"
+    },
+    "example:open3d-irrlamb": {
+      "url": "https://irrlamb.gitlab.io/download/",
+      "kind": "download"
+    },
+    "example:open3d-island-not-found": {
+      "url": "https://js13kgames.com/2020/games/island-not-found",
+      "kind": "playable"
+    },
+    "example:open3d-jelly-colosseum": {
+      "url": "https://samg-coder.github.io/Jelly-Colosseum/",
+      "kind": "playable"
+    },
+    "example:open3d-jiggle-kings": {
+      "url": "https://gamesbyai.github.io/jiggle-kings/",
+      "kind": "playable"
+    },
+    "example:open3d-junk-magnet": {
+      "url": "https://playjunkmagnet.com/play/",
+      "kind": "reference"
+    },
+    "example:open3d-jurassic-nursery": {
+      "url": "https://platane.github.io/jurassic-nursery/",
+      "kind": "playable"
+    },
+    "example:open3d-kagit-kart": {
+      "url": "https://burakerdemci.com/kagit-kart/",
+      "kind": "playable"
+    },
+    "example:open3d-kaiju-dokan": {
+      "url": "https://tanuu5.github.io/kaiju-dokan/",
+      "kind": "playable"
+    },
+    "example:open3d-kale-savunmasi": {
+      "url": "https://furkiozknn.github.io/kale-savunmasi/",
+      "kind": "playable"
+    },
+    "example:open3d-keep-it-rollin": {
+      "url": "https://nilaysavant.itch.io/keep-it-rollin",
+      "kind": "playable"
+    },
+    "example:open3d-kekenon-cotonou": {
+      "url": "https://akotch.github.io/kekenon-cotonou/",
+      "kind": "playable"
+    },
+    "example:open3d-kids-games": {
+      "url": "https://games.vreshch.com/crystal-rooms",
+      "kind": "playable"
+    },
+    "example:open3d-kiki-the-nano-bot": {
+      "url": "https://kiki.sourceforge.net/download/index.html",
+      "kind": "download"
+    },
+    "example:open3d-kite-post": {
+      "url": "https://bunhine0452.github.io/ai-game-designer/games/kite-post/",
+      "kind": "playable"
+    },
+    "example:open3d-knights-of-acre": {
+      "url": "https://tamats.com/games/xiii/compo/",
+      "kind": "reference"
+    },
+    "example:open3d-kyro": {
+      "url": "https://100devs.itch.io/kyro",
+      "kind": "download"
+    },
+    "example:open3d-labyrinthbox": {
+      "url": "https://mesotracker.github.io/LabyrinthBox/",
+      "kind": "playable"
+    },
+    "example:open3d-langenium": {
+      "url": "https://langenium.com/",
+      "kind": "playable"
+    },
+    "example:open3d-last-courier": {
+      "url": "https://tanuu5.github.io/last-courier/",
+      "kind": "playable"
+    },
+    "example:open3d-last-return": {
+      "url": "https://last-return.sknol.com/",
+      "kind": "playable"
+    },
+    "example:open3d-lazarr": {
+      "url": "https://content.luanti.org/packages/Wuzzy/lazarr/",
+      "kind": "download"
+    },
+    "example:open3d-leonida": {
+      "url": "https://bridge-mind.github.io/leonida/",
+      "kind": "playable"
+    },
+    "example:open3d-liblast": {
+      "url": "https://libla.st/",
+      "kind": "download"
+    },
+    "example:open3d-liminal": {
+      "url": "https://liminal-tau.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-little-rain-cloud": {
+      "url": "https://dososo.github.io/little-rain-cloud/",
+      "kind": "playable"
+    },
+    "example:open3d-lockdown-breakout": {
+      "url": "https://github.com/painfulmoments/lockdown_breakout/releases/tag/v0.1.0-pcvr",
+      "kind": "download"
+    },
+    "example:open3d-locked-and-toasted": {
+      "url": "https://eddysanoli.itch.io/locked-and-toasted",
+      "kind": "playable"
+    },
+    "example:open3d-long-jump-cliffs": {
+      "url": "https://wwhasmile.itch.io/long-jump-cliffs",
+      "kind": "download"
+    },
+    "example:open3d-ludo-3d": {
+      "url": "https://horladoyin.github.io/Ludo-3D/",
+      "kind": "playable"
+    },
+    "example:open3d-lunaculture": {
+      "url": "https://legoandmars.itch.io/lunaculture",
+      "kind": "playable"
+    },
+    "example:open3d-magiccarpetwizard": {
+      "url": "https://threapchills.github.io/MagicCarpetWizard/",
+      "kind": "playable"
+    },
+    "example:open3d-manic-digger": {
+      "url": "https://github.com/manicdigger/manicdigger/releases/tag/2015-10-14a",
+      "kind": "download"
+    },
+    "example:open3d-manifest": {
+      "url": "https://ieve.me/manifest/",
+      "kind": "playable"
+    },
+    "example:open3d-maple-run-fable": {
+      "url": "https://maple-run-fable.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-mario-kart-snow": {
+      "url": "https://sorrycc.github.io/fable-arcade/games/mario-kart-snow/",
+      "kind": "playable"
+    },
+    "example:open3d-mathl33t": {
+      "url": "https://mathl33t.com/",
+      "kind": "playable"
+    },
+    "example:open3d-mawlight": {
+      "url": "https://js13kgames.com/2026/games/mawlight",
+      "kind": "playable"
+    },
+    "example:open3d-mazar-rawza-race": {
+      "url": "https://hashmatullahzaher.github.io/mazar-rawza-race/",
+      "kind": "playable"
+    },
+    "example:open3d-maze-exit": {
+      "url": "https://maze.bbbit.cc/",
+      "kind": "playable"
+    },
+    "example:open3d-maze-hunter-fps": {
+      "url": "https://ehsanhaque.github.io/maze-hunter-fps/",
+      "kind": "playable"
+    },
+    "example:open3d-medieval-duel-bench": {
+      "url": "https://bitofastickler.github.io/medieval-duel-bench/#play",
+      "kind": "reference"
+    },
+    "example:open3d-metal-nest": {
+      "url": "https://snoodlegames.itch.io/metal-nest",
+      "kind": "download"
+    },
+    "example:open3d-meteorite": {
+      "url": "https://bauxite.itch.io/meteorite",
+      "kind": "download"
+    },
+    "example:open3d-midnight-grid": {
+      "url": "https://mikenevermiss.github.io/midnight-grid/",
+      "kind": "playable"
+    },
+    "example:open3d-mineclonia": {
+      "url": "https://content.luanti.org/packages/ryvnf/mineclonia/",
+      "kind": "download"
+    },
+    "example:open3d-minecraft-web": {
+      "url": "https://k3mc.denohub.com/",
+      "kind": "playable"
+    },
+    "example:open3d-minetest-game": {
+      "url": "https://content.luanti.org/packages/Luanti/minetest_game/",
+      "kind": "download"
+    },
+    "example:open3d-mini-royale": {
+      "url": "https://mini-royale.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-minipunk": {
+      "url": "https://js13kgames.com/games/minipunk",
+      "kind": "playable"
+    },
+    "example:open3d-moon-rider": {
+      "url": "https://moonrider.xyz/",
+      "kind": "playable"
+    },
+    "example:open3d-need-for-cookies": {
+      "url": "https://leodantas.itch.io/need-for-the-cookies",
+      "kind": "download"
+    },
+    "example:open3d-neon-breach": {
+      "url": "https://barrycohen.github.io/neon_breach/",
+      "kind": "playable"
+    },
+    "example:open3d-neon-drift": {
+      "url": "https://chainsukritthikan-lab.github.io/neon-drift/",
+      "kind": "playable"
+    },
+    "example:open3d-neon-racer": {
+      "url": "https://oujingzhou.github.io/neon-racer/",
+      "kind": "playable"
+    },
+    "example:open3d-neon-zenith": {
+      "url": "https://zenith.billpwchan.art/",
+      "kind": "playable"
+    },
+    "example:open3d-neonbay": {
+      "url": "https://l1vsun.github.io/NEONBAY/",
+      "kind": "playable"
+    },
+    "example:open3d-neotrap": {
+      "url": "https://omarxo.itch.io/neotrap",
+      "kind": "playable"
+    },
+    "example:open3d-nexus-arena-the-last-earth-sport": {
+      "url": "https://lvmorap.github.io/nexus-arena/",
+      "kind": "playable"
+    },
+    "example:open3d-nightfall": {
+      "url": "https://miguelsolorio.github.io/nightfall/",
+      "kind": "playable"
+    },
+    "example:open3d-nightshift": {
+      "url": "https://eddizege.github.io/nightshift/",
+      "kind": "playable"
+    },
+    "example:open3d-nightshift-fable": {
+      "url": "https://eddizege.github.io/nightshift-fable/",
+      "kind": "playable"
+    },
+    "example:open3d-nodecore": {
+      "url": "https://content.luanti.org/packages/Warr1024/nodecore/",
+      "kind": "download"
+    },
+    "example:open3d-nodulus": {
+      "url": "https://hyperparticle.itch.io/nodulus",
+      "kind": "playable"
+    },
+    "example:open3d-ocean-battle-racing": {
+      "url": "https://fraher.github.io/ocean_battle_racing/",
+      "kind": "playable"
+    },
+    "example:open3d-octane-arena": {
+      "url": "https://goofykings.github.io/Octane-Arena/",
+      "kind": "playable"
+    },
+    "example:open3d-odoakersaquariumspiel": {
+      "url": "https://marcelpetrick.github.io/OdoakersAquariumSpiel/",
+      "kind": "playable"
+    },
+    "example:open3d-opendungeonsplus": {
+      "url": "https://opendungeons.org/downloads/releases/OpenDungeonsPlus/OpenDungeonsPlusSetup2026.exe",
+      "kind": "download"
+    },
+    "example:open3d-openmmo": {
+      "url": "https://openmmo.to.nexus/",
+      "kind": "playable"
+    },
+    "example:open3d-opus-v-fable": {
+      "url": "https://eval-forge.github.io/opus-v-fable/",
+      "kind": "reference"
+    },
+    "example:open3d-opus55-3d-games": {
+      "url": "https://games.xdullboy.com/",
+      "kind": "reference"
+    },
+    "example:open3d-opuscraft": {
+      "url": "https://opuscraft.pages.dev/",
+      "kind": "playable"
+    },
+    "example:open3d-orakyubu": {
+      "url": "https://peterlavigne.itch.io/orakyubu",
+      "kind": "playable"
+    },
+    "example:open3d-out-of-the-box": {
+      "url": "https://tanuu5.github.io/out-of-the-box/",
+      "kind": "playable"
+    },
+    "example:open3d-overrun-claude-opus-5-5": {
+      "url": "https://bench-portal.pages.dev/games/overrun-claude-opus-5.5/",
+      "kind": "playable"
+    },
+    "example:open3d-paletterider": {
+      "url": "https://aashishgtbit.github.io/PaletteRider/",
+      "kind": "playable"
+    },
+    "example:open3d-palmera-bay": {
+      "url": "https://cahlik.net/palmera-bay/",
+      "kind": "playable"
+    },
+    "example:open3d-paper-town-attack-of-the-bristling-boars": {
+      "url": "https://100devs.itch.io/paper-town",
+      "kind": "playable"
+    },
+    "example:open3d-passage": {
+      "url": "https://clockendbader.github.io/fable-builds/passage/",
+      "kind": "playable"
+    },
+    "example:open3d-peak-district-downhill": {
+      "url": "https://joe-heffer.github.io/Peak-District-Downhill/",
+      "kind": "playable"
+    },
+    "example:open3d-pelican-ride": {
+      "url": "https://pelicanride.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-peri-golf": {
+      "url": "https://furkiozknn.github.io/peri-golf/",
+      "kind": "playable"
+    },
+    "example:open3d-petalwake": {
+      "url": "https://petalwake.non.io/",
+      "kind": "playable"
+    },
+    "example:open3d-pew-pew-dungeon": {
+      "url": "https://nallebeorn.itch.io/pew-pew-dungeon",
+      "kind": "download"
+    },
+    "example:open3d-pigami": {
+      "url": "https://arthursonzogni.com/Pigami/play/",
+      "kind": "reference"
+    },
+    "example:open3d-pirate-zombies": {
+      "url": "https://jonathaneeckhout.itch.io/pirate-zombies",
+      "kind": "playable"
+    },
+    "example:open3d-pitch-patrol": {
+      "url": "https://pitch-patrol.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-pixel-tactical-shooter": {
+      "url": "https://vadaski.github.io/pixel-tactical-shooter/",
+      "kind": "playable"
+    },
+    "example:open3d-polytrack-racing-game": {
+      "url": "https://polytrack-racing-game-6boy.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-profundus": {
+      "url": "https://reygun.itch.io/profundus",
+      "kind": "download"
+    },
+    "example:open3d-punchline": {
+      "url": "https://federyeeco.itch.io/punchline",
+      "kind": "playable"
+    },
+    "example:open3d-quest-ai": {
+      "url": "https://quest-ai-smoky.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-quetoo": {
+      "url": "https://quetoo.org/downloads/",
+      "kind": "download"
+    },
+    "example:open3d-quoridor-3d": {
+      "url": "https://kccqzy.github.io/quoridor-3d/",
+      "kind": "playable"
+    },
+    "example:open3d-quota-qrunch": {
+      "url": "https://bowlmonkeylabs.itch.io/ludum-dare-50",
+      "kind": "playable"
+    },
+    "example:open3d-qwen27craft": {
+      "url": "https://kamjin3086.github.io/qwen27craft/",
+      "kind": "playable"
+    },
+    "example:open3d-race-to-the-shuk": {
+      "url": "https://danielrosehill.github.io/race-to-the-shuk/",
+      "kind": "playable"
+    },
+    "example:open3d-racing-web-game": {
+      "url": "https://emildimov93.github.io/Racing-Web-Game/",
+      "kind": "playable"
+    },
+    "example:open3d-radikal-bikers": {
+      "url": "https://javichur.github.io/radikal-bikers/leoGjAW41OH-fIkg/",
+      "kind": "playable"
+    },
+    "example:open3d-rally-mandaw": {
+      "url": "https://mandaw2014.itch.io/rally",
+      "kind": "download"
+    },
+    "example:open3d-raptor-race-fable": {
+      "url": "https://drew879.github.io/raptor-race-fable/",
+      "kind": "playable"
+    },
+    "example:open3d-red-panda-vibes": {
+      "url": "https://collidingscopes.github.io/red-panda-vibes/",
+      "kind": "playable"
+    },
+    "example:open3d-repixture": {
+      "url": "https://content.luanti.org/packages/Wuzzy/repixture/",
+      "kind": "download"
+    },
+    "example:open3d-riposte": {
+      "url": "https://riposte.amaansyed27.dev/",
+      "kind": "playable"
+    },
+    "example:open3d-rocket-arena": {
+      "url": "https://rocket-arena.endpx.cloud/",
+      "kind": "playable"
+    },
+    "example:open3d-rougelike-vibe": {
+      "url": "https://speedygfw.github.io/rougelike-vibe/",
+      "kind": "playable"
+    },
+    "example:open3d-rpg": {
+      "url": "https://rpg.grok.me/",
+      "kind": "playable"
+    },
+    "example:open3d-saber-battle": {
+      "url": "https://vheissu.github.io/saber-battle/",
+      "kind": "playable"
+    },
+    "example:open3d-saltline-fable-5-2": {
+      "url": "https://realcodebear.github.io/saltline-fable-5.2/",
+      "kind": "playable"
+    },
+    "example:open3d-sanctuarys-end": {
+      "url": "https://j3vb.github.io/Sanctuarys_End/sanctuary.html",
+      "kind": "playable"
+    },
+    "example:open3d-sands-of-the-restless": {
+      "url": "https://eddiebelaval.github.io/sands-of-the-restless/",
+      "kind": "playable"
+    },
+    "example:open3d-sandy-s-table-quest-3d": {
+      "url": "https://github.com/chrissotraidis/tablequestIII/releases/tag/v5.2-modern",
+      "kind": "download"
+    },
+    "example:open3d-santa-game": {
+      "url": "https://thestringtheories.github.io/Santa-Game/",
+      "kind": "playable"
+    },
+    "example:open3d-scoundrel-solitaire": {
+      "url": "https://konstantint.github.io/scoundrel-solitaire/",
+      "kind": "playable"
+    },
+    "example:open3d-scriptfox13k": {
+      "url": "https://play.js13kgames.com/scriptfox13k/",
+      "kind": "playable"
+    },
+    "example:open3d-search-and-rescue-ii": {
+      "url": "https://searchandrescue2.github.io/sar2/#download",
+      "kind": "download"
+    },
+    "example:open3d-serpentine": {
+      "url": "https://blinknbuild.in/games/serpentine-game/",
+      "kind": "reference"
+    },
+    "example:open3d-sf-bay-area-transit-fable-5-2-game": {
+      "url": "https://jakozaur.github.io/sf_bay_area_transit_fable_5_2_game/",
+      "kind": "playable"
+    },
+    "example:open3d-sheer-fish-attack": {
+      "url": "https://taikoestshow.itch.io/sheer-fish-attack",
+      "kind": "download"
+    },
+    "example:open3d-shutterpine": {
+      "url": "https://dquanbui.github.io/shutterpine/",
+      "kind": "playable"
+    },
+    "example:open3d-shuttlestrike": {
+      "url": "https://fedifianto.github.io/shuttlestrike/",
+      "kind": "playable"
+    },
+    "example:open3d-sigint": {
+      "url": "https://mattiasaksli.github.io/sigint/",
+      "kind": "reference"
+    },
+    "example:open3d-sintel-the-game": {
+      "url": "https://github.com/jonburesh/sintelgame/releases/tag/0.2",
+      "kind": "download"
+    },
+    "example:open3d-sky-isles": {
+      "url": "https://sky-isles.bles-software.com/",
+      "kind": "playable"
+    },
+    "example:open3d-skyfall": {
+      "url": "https://atulr.com/skyfall/",
+      "kind": "playable"
+    },
+    "example:open3d-snake-3d-fps": {
+      "url": "https://pcarioca.github.io/snake-3d-fps/",
+      "kind": "playable"
+    },
+    "example:open3d-snakeboard": {
+      "url": "https://snakeboard.wasmer.app/",
+      "kind": "playable"
+    },
+    "example:open3d-soccer-3d": {
+      "url": "https://shaunprice.github.io/soccer-3d/",
+      "kind": "playable"
+    },
+    "example:open3d-solstice-racing": {
+      "url": "https://samg-coder.github.io/solstice-racing/",
+      "kind": "reference"
+    },
+    "example:open3d-solus-stunts": {
+      "url": "https://www.moddb.com/games/solus-stunts/downloads",
+      "kind": "download"
+    },
+    "example:open3d-space-valet": {
+      "url": "https://halfwayordinary.itch.io/space-valet",
+      "kind": "playable"
+    },
+    "example:open3d-spaceship-startup": {
+      "url": "https://encreedem.itch.io/simple-spaceship-startup-scenario",
+      "kind": "download"
+    },
+    "example:open3d-speed-dreams": {
+      "url": "https://speed-dreams.net/en/downloads#2.4.2",
+      "kind": "download"
+    },
+    "example:open3d-spirit-call": {
+      "url": "https://spirit-call.typeonce.games/",
+      "kind": "playable"
+    },
+    "example:open3d-srak-l-zit-2": {
+      "url": "https://gavilanbe.github.io/srak-l-zit-2/",
+      "kind": "playable"
+    },
+    "example:open3d-star-ruler-2": {
+      "url": "https://store.steampowered.com/app/282590/Star_Ruler_2/",
+      "kind": "download"
+    },
+    "example:open3d-stellar-abyss-echoes-of-exile": {
+      "url": "https://jeffotoni.github.io/deathstar/",
+      "kind": "reference"
+    },
+    "example:open3d-stickfight": {
+      "url": "https://nhaouari.github.io/stickfight/",
+      "kind": "playable"
+    },
+    "example:open3d-sunset-down": {
+      "url": "https://sunset-down.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-super-golden-speedster-3d": {
+      "url": "https://zcipher90.itch.io/super-golden-speedster-3d",
+      "kind": "download"
+    },
+    "example:open3d-super-poli-ball": {
+      "url": "https://brawmario.itch.io/super-poli-ball",
+      "kind": "playable"
+    },
+    "example:open3d-surge-for-oinja": {
+      "url": "https://oinja-game.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-survival-game-cptnope": {
+      "url": "https://cptnope.github.io/Survival-Game/",
+      "kind": "playable"
+    },
+    "example:open3d-survival-island": {
+      "url": "https://ralphbutler.github.io/survival-island/",
+      "kind": "playable"
+    },
+    "example:open3d-tank-carnival": {
+      "url": "https://alexnottaben.itch.io/tank-carnival",
+      "kind": "download"
+    },
+    "example:open3d-tarkov-customs": {
+      "url": "https://inonono66.github.io/tarkov-customs/",
+      "kind": "playable"
+    },
+    "example:open3d-ten-memories-game": {
+      "url": "https://sanbuphy.github.io/ten-memories-game/",
+      "kind": "playable"
+    },
+    "example:open3d-the-aberratron": {
+      "url": "https://sim-the-bean.itch.io/the-aberratron",
+      "kind": "download"
+    },
+    "example:open3d-the-adventures-of-captain-callisto": {
+      "url": "https://js13kgames.com/games/the-adventures-of-captain-callisto",
+      "kind": "playable"
+    },
+    "example:open3d-the-chamber-crowd": {
+      "url": "https://wandering-door-games.itch.io/the-chamber-crowd",
+      "kind": "playable"
+    },
+    "example:open3d-the-city-without-that-number": {
+      "url": "https://js13kgames.com/2024/games/the-city-without-that-number",
+      "kind": "playable"
+    },
+    "example:open3d-the-little-drop": {
+      "url": "https://pyweek.org/e/Little_Drop/",
+      "kind": "download"
+    },
+    "example:open3d-the-lost-storm": {
+      "url": "https://theloststorm.com/play/",
+      "kind": "playable"
+    },
+    "example:open3d-the-scary-outlet": {
+      "url": "https://alexmax.itch.io/the-scary-outlet",
+      "kind": "download"
+    },
+    "example:open3d-the-soul-foundry": {
+      "url": "https://the-soul-foundry.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-the-typing-experiment": {
+      "url": "https://100devs.itch.io/the-typing-experiment",
+      "kind": "playable"
+    },
+    "example:open3d-the-village-sacrifice": {
+      "url": "https://bizbud.itch.io/the-village-sacrifice",
+      "kind": "download"
+    },
+    "example:open3d-theseus-the-descent": {
+      "url": "https://github.com/surya-sk/theseus-the-descent/releases/tag/v3.1.0",
+      "kind": "download"
+    },
+    "example:open3d-thirty-days": {
+      "url": "https://hilaytrivedi.github.io/thirty-days/",
+      "kind": "playable"
+    },
+    "example:open3d-three-quake": {
+      "url": "https://mrdoob.github.io/three-quake/",
+      "kind": "playable"
+    },
+    "example:open3d-threejs-forest-census": {
+      "url": "https://forestcensus.aioriented.dev/forest",
+      "kind": "playable"
+    },
+    "example:open3d-threejs-multiplayer-fps": {
+      "url": "https://threejs-multiplayer-fps.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-tic-tac-woe": {
+      "url": "https://js13kgames.com/2022/games/tic-tac-woe",
+      "kind": "playable"
+    },
+    "example:open3d-tides-of-fortune": {
+      "url": "https://tides-of-fortune.fr/",
+      "kind": "playable"
+    },
+    "example:open3d-tidewater": {
+      "url": "https://dgreenheck.github.io/tidewater/",
+      "kind": "playable"
+    },
+    "example:open3d-tidewright": {
+      "url": "https://winchxyz.github.io/tidewright/",
+      "kind": "playable"
+    },
+    "example:open3d-tower-defense": {
+      "url": "https://couchfriends.com/src/games/tower-defense/index.html",
+      "kind": "playable"
+    },
+    "example:open3d-tria-prima": {
+      "url": "https://winchxyz.github.io/tria-prima/",
+      "kind": "playable"
+    },
+    "example:open3d-tribal-gods": {
+      "url": "https://br3nt.github.io/tribal-gods/",
+      "kind": "playable"
+    },
+    "example:open3d-trigger-rally": {
+      "url": "https://trigger-rally.sourceforge.io/",
+      "kind": "download"
+    },
+    "example:open3d-trigger-rally-online-edition": {
+      "url": "https://codeartemis.github.io/TriggerRally/server/public/",
+      "kind": "reference"
+    },
+    "example:open3d-tube-masters": {
+      "url": "https://play.js13kgames.com/tube-masters/",
+      "kind": "playable"
+    },
+    "example:open3d-tuktuk": {
+      "url": "https://basemazab.github.io/tuktuk/",
+      "kind": "playable"
+    },
+    "example:open3d-tumblebuds": {
+      "url": "https://johnnyffm.github.io/tumblebuds/",
+      "kind": "playable"
+    },
+    "example:open3d-turbo-kart-grand-prix": {
+      "url": "https://turbo-kart-grand-prix.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-turbo-kart-rush": {
+      "url": "https://bridge-mind.github.io/turbo-kart-rush/",
+      "kind": "playable"
+    },
+    "example:open3d-turbo-rumble": {
+      "url": "https://turborumble.rastwork.pl/",
+      "kind": "playable"
+    },
+    "example:open3d-turno-da-madrugada-br-040": {
+      "url": "https://ismael-brito.github.io/gas-station-Three-JS/",
+      "kind": "playable"
+    },
+    "example:open3d-uebergame": {
+      "url": "https://store.steampowered.com/app/391780/Uebergame/",
+      "kind": "download"
+    },
+    "example:open3d-undead-siege-3d": {
+      "url": "https://itsababseh.github.io/undead-siege-3d/",
+      "kind": "playable"
+    },
+    "example:open3d-underrun": {
+      "url": "https://phoboslab.org/underrun/",
+      "kind": "playable"
+    },
+    "example:open3d-university-simulator": {
+      "url": "https://julmo.itch.io/university-simulator",
+      "kind": "playable"
+    },
+    "example:open3d-uno-com-escada": {
+      "url": "https://viktorkav.com.br/apoio/uno-com-escada/",
+      "kind": "playable"
+    },
+    "example:open3d-unsung-vale": {
+      "url": "https://unsung-vale.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-vacuumulate": {
+      "url": "https://vacuumulate.netlify.app/",
+      "kind": "reference"
+    },
+    "example:open3d-valle-morta": {
+      "url": "https://valle-morta.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-valley-ride": {
+      "url": "https://starknightt.github.io/valley-ride/",
+      "kind": "playable"
+    },
+    "example:open3d-vaquitas-de-bloque": {
+      "url": "https://vaquitas-de-bloque.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-vesper-street": {
+      "url": "https://winchxyz.github.io/vesper-street/",
+      "kind": "playable"
+    },
+    "example:open3d-vibe-coded-web-voxel-engine": {
+      "url": "https://briossant.com/vibed/voxel-engine/",
+      "kind": "playable"
+    },
+    "example:open3d-vibe-coding-browser-game-orange-shift": {
+      "url": "https://mirkoappel.github.io/Vibe-Coding-Browser-Game-Orange-Shift/",
+      "kind": "playable"
+    },
+    "example:open3d-vibeage": {
+      "url": "https://vibeage.eu/",
+      "kind": "playable"
+    },
+    "example:open3d-vibecoded-submarine": {
+      "url": "https://multisynq.github.io/vibecoded-submarine/",
+      "kind": "playable"
+    },
+    "example:open3d-vibecraft": {
+      "url": "https://alaggydev.github.io/vibecraft/",
+      "kind": "playable"
+    },
+    "example:open3d-viben-ring": {
+      "url": "https://viben-ring.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-vibenstein3d": {
+      "url": "https://vibenstein3d.yarlson.dev/",
+      "kind": "playable"
+    },
+    "example:open3d-viberacer": {
+      "url": "https://vibe-racer-three.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-video-to-game": {
+      "url": "https://fal-video-to-game.vercel.app/",
+      "kind": "reference"
+    },
+    "example:open3d-vite-endless-runner-game": {
+      "url": "https://vite-game-beta.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-vogelsimulator": {
+      "url": "https://pmmathias.github.io/VogelSimulator/",
+      "kind": "playable"
+    },
+    "example:open3d-voidrunner-astra": {
+      "url": "https://bench-portal.pages.dev/games/voidrunner-astra/",
+      "kind": "playable"
+    },
+    "example:open3d-voxel-gt-fable": {
+      "url": "https://mercurious.github.io/voxel-gt-fable/",
+      "kind": "playable"
+    },
+    "example:open3d-voxel-gta-city": {
+      "url": "https://sorrycc.github.io/fable-arcade/games/voxel-gta-city/",
+      "kind": "playable"
+    },
+    "example:open3d-voxel-musou": {
+      "url": "https://voxel-musou.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-voxel-sandbox": {
+      "url": "https://voxel-sandbox-seven.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-voxel-strike": {
+      "url": "https://yuanyang749.github.io/model-playground/voxel-strike/",
+      "kind": "playable"
+    },
+    "example:open3d-voxelibre": {
+      "url": "https://content.luanti.org/packages/Wuzzy/mineclone2/",
+      "kind": "download"
+    },
+    "example:open3d-voyager-simulator": {
+      "url": "https://heyvr.io/arcade/games/voyager-simulator",
+      "kind": "reference"
+    },
+    "example:open3d-warden-of-the-isles-hernz": {
+      "url": "https://hernz.itch.io/warden-of-the-isles",
+      "kind": "download"
+    },
+    "example:open3d-warfork": {
+      "url": "https://store.steampowered.com/app/671610/Warfork/",
+      "kind": "download"
+    },
+    "example:open3d-waterslide-game-astra": {
+      "url": "https://kjlkurt.github.io/waterslide-game-astra/",
+      "kind": "playable"
+    },
+    "example:open3d-waterslide-game-sonnet-5-5": {
+      "url": "https://kjlkurt.github.io/waterslide-game-sonnet-5.5/",
+      "kind": "playable"
+    },
+    "example:open3d-web-arena-game": {
+      "url": "https://arena.ibuildstuff.eu/",
+      "kind": "playable"
+    },
+    "example:open3d-webgl-flight-simulator": {
+      "url": "https://webgl-flight-simulator.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-weeping-angels": {
+      "url": "https://weeping-angels.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-what-the-water-keeps": {
+      "url": "https://echoes-beneath-the-tide.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-whiskers-witch-adventure": {
+      "url": "https://js13kgames.com/2025/games/whiskers-witch-adventure",
+      "kind": "playable"
+    },
+    "example:open3d-whiteout-protocol-glm-5-3": {
+      "url": "https://bench-portal.pages.dev/games/whiteout-protocol-glm-5.3/",
+      "kind": "playable"
+    },
+    "example:open3d-wild-fields-1648": {
+      "url": "https://0xinsiderhq.github.io/wild-fields-1648/",
+      "kind": "playable"
+    },
+    "example:open3d-workmelt": {
+      "url": "https://workmelt.com/",
+      "kind": "playable"
+    },
+    "example:open3d-world-of-claudecraft": {
+      "url": "https://worldofclaudecraft.com/",
+      "kind": "playable"
+    },
+    "example:open3d-x-game-template": {
+      "url": "https://grokgames.vercel.app/",
+      "kind": "playable"
+    },
+    "example:open3d-x-wing": {
+      "url": "https://samlin-ai.github.io/vibe-coding-happy-hour/examples/x-wing/",
+      "kind": "playable"
+    },
+    "example:open3d-xo-beta": {
+      "url": "https://xo-beta.pages.dev/",
+      "kind": "playable"
+    },
+    "example:open3d-yarn-planet": {
+      "url": "https://yarn.ynot.games/",
+      "kind": "playable"
+    },
+    "example:open3d-yolo-mini-fps": {
+      "url": "https://cyancity.github.io/yolo-mini-fps/",
+      "kind": "playable"
+    },
+    "example:open3d-zombie-carnage": {
+      "url": "https://ivess.itch.io/zombie-carnage",
+      "kind": "download"
+    },
+    "example:open3d-zombies": {
+      "url": "https://zombies.ethanplus.ai/",
+      "kind": "playable"
+    },
+    "threejs-game:3d-platformer-dan": {
+      "url": "https://dan-art-projects.github.io/3d-platformer-three/",
+      "kind": "playable"
+    },
+    "threejs-game:bubble-reactor": {
+      "url": "https://ninetailschris.github.io/bubble-reactor/build/",
+      "kind": "playable"
+    },
+    "threejs-game:cube-parking": {
+      "url": "https://arturitu.github.io/cube-parking/",
+      "kind": "playable"
+    },
+    "threejs-game:floppy-defense": {
+      "url": "https://anathemastudio.itch.io/floppy-defense",
+      "kind": "playable"
+    },
+    "threejs-game:grid-wars": {
+      "url": "https://github.com/loosecannons/grid-wars/releases/tag/1.5.0",
+      "kind": "download"
+    },
+    "threejs-game:island-escape-lost-treasure": {
+      "url": "https://island-escape-3dd.vercel.app/",
+      "kind": "playable"
+    },
+    "threejs-game:moto-craft-3d": {
+      "url": "https://somesh2228.github.io/Moto-Craft-3D---Pro-Edition/",
+      "kind": "playable"
+    },
+    "threejs-game:shadow-protocol": {
+      "url": "https://github.com/lalalaoneplus-dev/shadow-protocol/releases/tag/v1.0.5",
+      "kind": "download"
+    },
+    "threejs-game:simdrone": {
+      "url": "https://realedwinj.github.io/SimDrone/",
+      "kind": "playable"
+    },
+    "threejs-game:the-warcrooms": {
+      "url": "https://wildrelation.github.io/backrooms-horror/",
+      "kind": "playable"
+    },
+    "threejs-game:triangular-sphere-puzzle": {
+      "url": "https://mauricioperera.github.io/triangular-sphere-puzzle/",
+      "kind": "playable"
+    },
+    "threejs-game:ultimate-striker-run-v3": {
+      "url": "https://richducat.github.io/footy-run-3d/v3.html",
+      "kind": "playable"
+    },
+    "threejs-game:yet-another-zombie-horror": {
+      "url": "https://github.com/UstymUkhman/YetAnotherZombieHorror/releases/tag/v0.8.0",
+      "kind": "download"
+    }
+  },
+  "unavailable": {
+    "https://arena-8g34.onrender.com": "Service suspended, HTTP 503.",
+    "http://bombanauts.herokuapp.com/": "Heroku app missing, HTTP 404.",
+    "http://www.loxodrome.io/Harvest/index.html": "Author link redirected to an HTTP 404 page.",
+    "https://island-escape-3d.vercel.app/": "The deployment now serves an unrelated game, Neon Rush 3D.",
+    "http://parrothunt.nergal.se": "Host did not resolve during the link check.",
+    "https://fakeyou.github.io/ludum-dare-40/": "GitHub Pages site missing, HTTP 404.",
+    "https://spin-pingpong.app.workbuddy.host/": "The publishing service marked the link expired, HTTP 404.",
+    "https://spot-the-bot.com": "The host did not present a verifiable TLS certificate during the link check.",
+    "https://ttd.netlify.com": "Published address returned HTTP 404.",
+    "https://trolltower.app/": "Host did not resolve during the link check.",
+    "http://voxlords.webgl.nu": "Host did not resolve during the link check.",
+    "http://wizardwarz.nergal.se": "Host did not resolve during the link check.",
+    "https://zombie.oblfs.cc.cd": "Host did not resolve during the link check."
+  }
+}

@@ -108,12 +108,11 @@ assert.deepEqual(
   ids(select(english, "scope=research")),
 );
 const surveys = select(english, "type=survey");
-assert.equal(
-  surveys.length,
-  4,
+assert.deepEqual(
+  ids(surveys),
+  ids(english.filter((entry) => entry.data.referenceType === "survey")),
   "The Survey reference type is distinct from citing a survey",
 );
-assert.ok(surveys.every((entry) => entry.data.referenceType === "survey"));
 assert.ok(surveys.some((entry) => entry.id === "paper-arxiv-2609-16679"));
 for (const { id, count } of options.reviews) {
   const reviewed = select(

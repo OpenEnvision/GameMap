@@ -1,25 +1,14 @@
-# Engines, rendering libraries, and content tools
+# Choosing an engine for a gameplay experiment
 
-The engine choice also decides who owns collision, input, animation, saves and export. Godot, Unity and Unreal supply engine workflows; Phaser targets browser 2D games; Three.js and React Three Fiber leave more runtime systems for the team to assemble. Blender produces the assets they consume. Choose against the systems your game needs and the people who will maintain them.
+Consider a study of whether a policy learns to stop before the edge of a platform. The engine determines when an input takes effect, what counts as contact and when the observer sees the next frame. Changing the physics implementation halfway through can change the task itself. Choose a runtime by checking that these quantities can be measured in the build you intend to evaluate.
 
 ## Qualify the delivery path
 
-Before committing a prototype to an engine or renderer, choose one target platform and a tiny interaction. Carry it through the whole path; editor success leaves exported-player behavior unresolved.
+Use a flat approach and one drop. Spawn the character at the same location with the same velocity. Hold the movement key for a fixed number of physics steps, then release it. Record the step at which the game received each input, the first change in velocity and the last grounded position. Repeat in the editor and in the exported build. A difference in the input step points to the delivery schedule. A difference after matched inputs calls for inspecting the collision geometry, controller and time step.
 
-| Check | Concrete output |
-| --- | --- |
-| Match the environment | Engine/binary version, renderer, package lock and matching sample/documentation revision |
-| Import one representative asset | Import log and scene with expected scale, material and animation; retain separate asset terms |
-| Exercise one interaction | Normal input triggers the intended collision/state change, with readable logs and a matching capture |
-| Export and reopen | Target build starts outside the editor; saved source reopens with the same required settings |
+Keep photographs or frames for questions about what the player can see. Use the simulation trace to check contact and motion. If the agent only sees rendered frames, withhold the trace until scoring. Record render resolution, physics frequency, action repetition, observation frequency, engine version and target platform with the results. [Testing a playing policy](../evaluation/playing-policies.md)
 
-For Godot automation, retain the selected binary's `--version` and `--help` output. The [official CLI reference](https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html) warns that unknown arguments, including those unavailable in a build type, can be ignored without warning. A command returning successfully therefore does not establish that the intended check ran.
-
-Before replacing a movement controller, inspect the surface it is failing on. In Jasper Flick's [Surface Contact](https://catlikecoding.com/unity/tutorials/movement/surface-contact/) tutorial, a sphere can leave a ramp with upward momentum while the previous collision result still says grounded; unmerged geometry also produces a ghost collision in the nominally flat lane. This is a Unity 2019.2.14f1 engineering account, useful for its diagnosis rather than as a current API recipe.
-
-For the team's actual fault, give the programmer the affected slope or stair mesh, collision representation, speed, ground-contact observations and physics-update order. Ask whether the desired behavior is physical separation or deliberate ground snapping. The designer owns that choice; the programmer then decides whether the change belongs in geometry, contact classification or controller response. A visually smoother result obtained by changing all three at once is difficult to maintain. For a Three.js project, name the physics/controller component providing these observations before assigning the same task to an agent.
-
-Hand over the minimal project, exact commands, resulting artifacts and unresolved checks. If browser input works but native export is untested, keep that boundary in the project brief. Extend this working path before adding more systems; the [production work orders](../production/work-orders.md) provide deeper acceptance contracts.
+A headless invocation deserves a positive control. With Godot, check the flags in the actual binary and launch a test scene that emits a recognizable event. The command-line reference explains that unsupported flags can be silently ignored. A clean exit alone would also fit the case where the intended check never ran. [Godot CLI reference](https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html)
 
 ## Source status
 
@@ -48,7 +37,7 @@ A targeted 2026-10-19 check of Unity 2D Tech Demos at 6593d544 separates its [RE
 - **Observe state and visuals separately.** Unit tests check pure logic. Cross-frame, Play mode, or Functional Tests check lifecycle behavior. Screenshots, input traces, and actual play assess the final experience.
 - **Physics issues often depend on timing and configuration.** Godot grounded / floating modes; Unity FixedUpdate / Update timing, contact normals, collision layers, and ground rays; and Phaser static-body refreshes can all affect behavior. Rewriting only the controller script may leave the root cause intact.
 - **Blender-to-engine delivery is a conversion pipeline.** Fix units, axes, object transforms, material models, texture color spaces, rig names, and animation names. Check glTF / GLB export and import in the actual runtime. Validate file conformance, visual appearance, and collision behavior separately.
-- **Three.js flexibility leaves system design decisions to the project.** A rendering library can be combined with physics, navigation, ECS, input, audio, and save systems. Identify who provides each system. R3F organizes React scenes; it does not choose the simulation architecture.
+- **Three.js renders the scene.** In the [single-room experiment](../guides/practical-guide.md), JavaScript updates the character’s grid position and checks whether it has collected every fuse. Three.js draws the character and the exit from that state. Replaying a route can test the rule even when no frame is drawn. Checking that the player saw the gate open requires the rendered scene.
 - **Preserve reproduction conditions for community experience.** Author tutorials explain causes and engineering tradeoffs. Record versions, test scenes, hardware, source code, and failure cases; one demo or frame rate is not a capability ranking.
 
 Choose the coding loop in [agents and integrations](./agents.md), then inspect the [interface evidence](../evaluation/agent-interfaces.md) for editor and runtime boundaries.

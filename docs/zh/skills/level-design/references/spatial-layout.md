@@ -1,6 +1,6 @@
 # 布局、流动、垂直性、关键路径与门槛
 
-来源：[布局](https://book.leveldesignbook.com/process/layout)、[流动](https://book.leveldesignbook.com/process/layout/flow)、[流线](https://book.leveldesignbook.com/process/layout/flow/circulation)、[垂直性](https://book.leveldesignbook.com/process/layout/flow/verticality)、[关键路径](https://book.leveldesignbook.com/process/layout/criticalpath)、[空间构思图](https://book.leveldesignbook.com/process/layout/parti)、[类型学](https://book.leveldesignbook.com/process/layout/typology)、[门槛](https://book.leveldesignbook.com/process/layout/typology/gates)。依据 CC BY-NC-SA 4.0 改编与重组。
+路线图能说明空间之间的连接。到达岔路口时，玩家还需要足够的信息才能选路。对每条分支，标出沿途最早能看见目的地或地标的位置，再用实际游戏镜头核对。
 
 ## 1. 布局描述关系
 
@@ -146,3 +146,7 @@ S: start--J: junction -----G: socket--E: exit
 - 确切的困惑点，以及促使某条路线占优的诱因。
 
 将图纸落实为可玩的白盒。整洁的俯视平面图并不是验收证据。
+
+## 来源与署名
+
+来源：[布局](https://book.leveldesignbook.com/process/layout)、[流动](https://book.leveldesignbook.com/process/layout/flow)、[流线](https://book.leveldesignbook.com/process/layout/flow/circulation)、[垂直性](https://book.leveldesignbook.com/process/layout/flow/verticality)、[关键路径](https://book.leveldesignbook.com/process/layout/criticalpath)、[空间构思图](https://book.leveldesignbook.com/process/layout/parti)、[类型学](https://book.leveldesignbook.com/process/layout/typology)、[门槛](https://book.leveldesignbook.com/process/layout/typology/gates)。依据 CC BY-NC-SA 4.0 改编与重组。

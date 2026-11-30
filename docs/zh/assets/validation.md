@@ -1,10 +1,10 @@
-# 资产交换与验证契约
+# 在接收资产的游戏中验证交付结果
 
-敌人在生成器预览中正常，进入游戏却过大、缺少纹理或无法播放动画。保留原始下载，先检查实际接收资产的导入器，再考虑重新生成候选。Godot 4.5 的[格式指南](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html)推荐 glTF 2.0；直接导入 Blender 文件也会调用 Blender，因此这条路径增加了已安装工具的依赖。
+网格通过格式校验，放进关卡后却可能无法使用。以一扇两米高、绕铰链转动的门为例，文件结构、尺寸、轴心、动画和碰撞分别需要观察。在小型接收场景里从已验收的门开始，把原件与候选模型放在已知高度的参照物旁，使用相同的导入设置。查看结果前先写下目标尺寸及允许的偏差。glTF 规范的长度单位是米。[glTF 2.0 规范](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html)
 
-交接 GLB 时，先留一份 [Khronos Validator](https://github.com/KhronosGroup/glTF-Validator) 报告。修掉错误，再看警告涉及的扩展在引擎里是否支持。格式过关后，放到有尺寸参照物和固定光照的场景，挂上指定材质，播一段项目要用的动作。贴图缺失、比例错或蒙皮变形异常，就留在导入环节排查。
+先用 [Khronos 校验器](https://github.com/KhronosGroup/glTF-Validator)检查交换文件，再导入、保存并重新打开场景。记录导入后的高度和铰链位置，从侧面观察开门动作，并使用真实玩家碰撞体尝试通过。准备一份故意缩放错误的副本作对照。如果尺寸检查连这份副本也放行，先修正测试，再解释候选结果。Godot 的导入路径还取决于源文件格式。[Godot 4.5 格式指南](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html)
 
-对于 2D 精灵，在浅色与深色背景上，以玩法尺寸和相机缩放检查透明边缘。遇到暗边或模糊时，重新生成图像前，先对照 [Godot 4.5 图像导入指南](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_images.html)检查过滤、alpha 处理和 mipmap。把有效的导入设置与源图像一同记录，供下次重新导入时核对。
+对于精灵图，应在实际显示尺寸下设计相应实验。分别在明、暗背景上渲染，移动镜头并观察边缘。先记录源图像像素和导入设置，再决定是否修改美术稿。[Godot 4.5 图像导入指南](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_images.html)
 
 ## 1. 验证可移植资产，不要混淆格式有效性与保真度
 
@@ -398,10 +398,6 @@ v0.18.1 核心包包含原生 `otio_json`、`otiod` 和 `otioz` 适配器；其�
 | 将多媒体再分发审查与渲染成功分开 | [FFmpeg 法律说明](https://ffmpeg.org/legal.html)描述了 LGPL 2.1 或更高版本的基线，以及使 GPL 适用于 FFmpeg 的可选 GPL 部件。[FMOD 许可](https://www.fmod.com/licensing)按项目授予游戏分发权限，并要求商业项目注册；其免费独立开发者层级附带条件。                                         | 打包前保留 FFmpeg 构建配置／依赖声明及项目的 FMOD 授权。可执行文件名称或音频库创建成功，都不能确立再分发权利。不要把 LGPL 描述为适用于每个 FFmpeg 二进制文件，也不要把免费 FMOD 创作描述为普遍的分发许可。账户条款、捆绑依赖及实际资格需要项目审查。                                                                                                                                                                                             |
 
 [PhysX](https://github.com/NVIDIA-Omniverse/PhysX)仍是需要更具体接口研究的发现线索，并指引读者查看各子目录的许可证。宽泛的 [Yarn Spinner](https://docs.yarnspinner.dev/) 集成目录不能确立跨引擎一致性；对于文档记载的生命周期限制，请使用更具体的[已检查的叙事保存／停止／项目切换契约](../evaluation/gameplay-state.md#narrative-checkpoints-cancellation-and-world-effect-transactions)。
-
-## 本次迁移增加了什么
-
-实质性补充包括格式／扩展验证、USD 会话和加载集持久化、资产管理器前置要求、材质／颜色／编解码器分离、几何体属性重映射、媒体包解析、字体产物检查，以及限定协议／方向的网络劣化。它们使缺失的验收义务显现出来，但不会将文档变成已执行的支持，也不会确立生产覆盖已达饱和。
 
 ## 动画采样与压缩
 

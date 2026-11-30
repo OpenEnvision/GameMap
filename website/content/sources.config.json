@@ -57,6 +57,14 @@
       }
     }
   },
+  "website/src/data/enginePracticeGames.ts": {
+    "exports": {
+      "enginePracticeGames": {
+        "shape": "array",
+        "kind": "example"
+      }
+    }
+  },
   "website/src/data/ai3dCases.ts": {
     "exports": {
       "ai3dCases": {
@@ -306,6 +314,32 @@
       "fable52Games": {
         "shape": "array",
         "kind": "example"
+      }
+    }
+  },
+  "website/src/data/threejsaiGames.ts": {
+    "exports": {
+      "threejsaiGames": {
+        "shape": "array",
+        "kind": "example"
+      }
+    }
+  },
+  "data/segments/threejsai-game-audit.json": {
+    "exports": {
+      "default": {
+        "shape": "metadata",
+        "kind": "example",
+        "reason": "Dated audit of the ThreeJSAI games and driving directories. Records reviewed decisions, unresolved sources, and existing or new GameMap owners."
+      }
+    }
+  },
+  "data/segments/game-release-link-audit.json": {
+    "exports": {
+      "default": {
+        "shape": "metadata",
+        "kind": "example",
+        "reason": "Dated game-release link review for the existing examples that had a project or source destination only. Records verified author links and unresolved publication evidence."
       }
     }
   },

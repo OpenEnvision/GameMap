@@ -40,33 +40,6 @@
     "verified": "2026-10-18"
   },
   {
-    "id": "godot-command-line",
-    "name": "Godot · Command Line Tutorial",
-    "category": "engines",
-    "type": "docs",
-    "collection": "reference",
-    "summary": "Godot's official CLI reference for headless operation, script checks, asset import, execution, and export.",
-    "detail": "Lets coding agents launch projects, read logs, parse scripts, and export builds through commands, reducing GUI dependence. The --check-only flag parses a script supplied with --script; it does not execute gameplay tests. Supported flags vary by build type, and unknown flags are silently ignored; check the selected binary's --help. Headless runs cannot replace real rendering and input tests.",
-    "url": "https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html",
-    "tags": [
-      "Godot",
-      "CLI",
-      "Headless",
-      "Builds",
-      "Reproducibility"
-    ],
-    "stages": [
-      "code",
-      "test",
-      "ship"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "verified": "2026-10-19"
-  },
-  {
     "id": "godot-demo-projects",
     "name": "Godot Demo Projects",
     "category": "production",
@@ -706,8 +679,8 @@
     "type": "tool",
     "collection": "tools",
     "summary": "A JavaScript framework for building 2D browser games with scenes, animation, input, and collision systems.",
-    "detail": "Useful for quickly building browser-testable 2D core loops organized around preload / create / update. In the tutorial, scaled static Arcade Physics objects need their collision bodies refreshed. A visible scene alone does not verify input, restart behavior, or lifecycle handling.",
-    "url": "https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game",
+    "detail": "Start a 2D browser game with the current Phaser 4 installation guide, then use the matching framework documentation for scenes, input, physics and rendering. Existing Phaser 3 projects can use the versioned tutorial and official migration guide. Confirm input, restart behavior and lifecycle handling in the browser.",
+    "url": "https://www.phaser.io/oss/docs/phaser/getting-started/installation",
     "links": [
       {
         "label": "Framework source",
@@ -716,6 +689,14 @@
       {
         "label": "Official documentation",
         "url": "https://docs.phaser.io/"
+      },
+      {
+        "label": "Official Phaser 3 tutorial",
+        "url": "https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game"
+      },
+      {
+        "label": "Phaser 3 to Phaser 4 migration guide",
+        "url": "https://phaser.io/news/2026/04/migrating-from-phaser-3-to-phaser-4-what-you-need-to-know"
       }
     ],
     "tags": [
@@ -736,7 +717,7 @@
     "dimensions": [
       "2d"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-11-26"
   },
   {
     "id": "phaser-examples",

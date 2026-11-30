@@ -16,7 +16,10 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import type { ContentEntry } from "../../content/models";
-import { resourceRequirements } from "../../content/resource-requirements";
+import {
+  audioResourceUses,
+  resourceRequirements,
+} from "../../content/resource-requirements";
 import { resourceCollections, type AccessKind } from "../../src/types";
 import {
   dimensionGlyphs,
@@ -77,6 +80,7 @@ export function ResourceCardInfo({
   const { t } = useSiteI18n();
   const resource = entry.data;
   const requirements = resourceRequirements[resource.id];
+  const audioUse = requirements?.audioUse;
   const TypeGlyph = typeGlyphs[resource.type];
   const TrackGlyph =
     resource.dimensions.length === 1
@@ -106,7 +110,9 @@ export function ResourceCardInfo({
         )}
         <span>
           <TypeGlyph size={12} aria-hidden="true" />
-          {t(typeLabels[resource.type])}
+          {t(
+            audioUse ? audioResourceUses[audioUse] : typeLabels[resource.type],
+          )}
         </span>
         <span>
           <TrackGlyph size={12} aria-hidden="true" />
@@ -119,7 +125,9 @@ export function ResourceCardInfo({
                 .join(" / ")}
         </span>
       </div>
-      {requirements && (
+      {(requirements?.engine ||
+        requirements?.environment ||
+        requirements?.terms) && (
         <dl className="resource-requirements">
           {Object.entries(requirementLabels).map(([key, label]) => {
             const value = requirements[key as keyof typeof requirementLabels];

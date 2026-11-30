@@ -1,6 +1,6 @@
 # Wayfinding, Player Understanding, and Playtesting
 
-Sources: [Wayfinding](https://book.leveldesignbook.com/process/blockout/wayfinding), [Playtesting](https://book.leveldesignbook.com/process/blockout/playtesting), [Player persona](https://book.leveldesignbook.com/process/blockout/playtesting/persona). Adapted and reorganized under CC BY-NC-SA 4.0. The persona page is brief and incomplete; the operational checklist here is an adaptation.
+Two players can take the same wrong turn for different reasons. One may never see the entrance. The other may see it and believe it is locked. First record where they went and which cues were visible, then ask what they expected. A route log alone cannot distinguish those accounts.
 
 ## 1. Distinguish navigation failures
 
@@ -183,3 +183,7 @@ Retest:
 Use the [playtest report template](../templates/playtest-report.md). State sample limitations and whether the conclusion is an observation, a supported explanation, or an untested hypothesis.
 
 If no playtest occurred, provide a plan and label findings **expert walkthrough** or **hypothesis**, never “players did.”
+
+## Sources and attribution
+
+Sources: [Wayfinding](https://book.leveldesignbook.com/process/blockout/wayfinding), [Playtesting](https://book.leveldesignbook.com/process/blockout/playtesting), [Player persona](https://book.leveldesignbook.com/process/blockout/playtesting/persona). Adapted and reorganized under CC BY-NC-SA 4.0. The persona page is brief and incomplete; the operational checklist here is an adaptation.

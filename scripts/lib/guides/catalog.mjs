@@ -226,10 +226,10 @@ export function renderAwesome(
 This catalog lists **${total} resources** across engines, assets, coding agents, production, and research. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.github.io/GameMap/)
-- [A practical guide from resources to a working project](docs/guides/practical-guide.md)
+- [A playable Three.js prototype for testing game rules](docs/guides/practical-guide.md)
 - [Production research: interfaces, evidence and generative-service boundaries](docs/production/overview.md)
-- [Tutorials, playable demos, and complete example-game source](docs/tutorials-and-demos.md)
-- [Coding agents × games: skills, bridges, evaluations, and game code](docs/coding-agent-game-code.md)
+- [Game examples: playable builds and creator sources](https://openenvision.github.io/GameMap/examples/)
+- [Coding agents: skills, engine bridges, and evaluations](docs/ecosystem/agents.md)
 - [Testing library: games, AI environments, assets, rigs, and motion data](docs/reference/testing-library.md)
 - [Contributing and data maintenance](CONTRIBUTING.md) · [Structured JSON](data/resources.json)
 
@@ -286,7 +286,7 @@ This catalog lists **${total} resources** across engines, assets, coding agents,
 - [Engine ecosystems: documentation, source, tests, and community practice](docs/ecosystem/engines.md)
 - [AI for 2D and 3D: evaluation versions, asset pipelines, and release boundaries](docs/ecosystem/2d-3d-development.md)
 - [World models: code state, hybrid rendering, video simulation, and explicit 3D](docs/ecosystem/world-models.md)
-- [Practical guide: task contracts, asset import, validation, and reproduction](docs/guides/practical-guide.md)
+- [Three.js prototype: replaying a route after a rule change](docs/guides/practical-guide.md)
 
 ## Maintenance
 

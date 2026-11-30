@@ -234,7 +234,7 @@ export const resourceFields: FieldRules<ContentModels["resource"]> = {
   collection: mapped("Collection", collectionLabels),
   type: mapped("Resource type", typeLabels),
   detail: text("Why it belongs here"),
-  url: link("Project source"),
+  url: link("Primary source"),
   links: { present: (value) => linkedObjects("Further reading", value || []) },
   tags: list("Topics"),
   stages: labeledList("Development stages", stageLabels),

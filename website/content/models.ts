@@ -1,10 +1,19 @@
 import type { PayloadModels } from "./contracts";
+import gameLinkReview from "./original-game-link-review.json";
 export type ContentModels = PayloadModels;
 export type RepositoryResearchRecord = PayloadModels["repository-research"];
 export type DocumentMetadata = PayloadModels["document"];
 export type PathContent = PayloadModels["path"];
 export type DemoContent = PayloadModels["demo"];
 export type ContentKind = keyof ContentModels;
+
+export function isThreejsaiReference(game: ContentModels["example"]) {
+  return (
+    game.demo.kind === "reference" &&
+    game.intake?.dataset === "ThreeJSAI games and driving directories"
+  );
+}
+
 export interface ContentKindDefinition {
   label: string;
   plural: string;
@@ -36,7 +45,7 @@ export const contentKinds = {
     plural: "Resources",
     page: "resources",
     owner: "database",
-    schemaVersion: 2,
+    schemaVersion: 3,
     validatorKey: "gamemap.resource",
   },
   example: {
@@ -213,12 +222,85 @@ export interface BaseContent<K extends ContentKind> {
 export type ContentEntry<K extends ContentKind = ContentKind> = {
   [P in K]: BaseContent<P>;
 }[K];
+
+export type OriginalGameLink = {
+  kind: "playable" | "download" | "reference";
+  url: string;
+};
+
+const reviewedGameLinks = new Map<string, OriginalGameLink>(
+  Object.entries(gameLinkReview.confirmed).map(([key, entry]) => {
+    const kind = "kind" in entry ? entry.kind : undefined;
+    return [
+      key,
+      {
+        url: entry.url,
+        kind: kind === "download" || kind === "playable" ? kind : "reference",
+      },
+    ];
+  }),
+);
+
+function isPublishedGameDownload(value: string) {
+  const { hostname, pathname } = new URL(value);
+  if (hostname === "codeload.github.com") return false;
+  if (hostname !== "github.com") return true;
+  const [, , section] = pathname.split("/").filter(Boolean);
+  // A checkout archive or a README can document how to build a game locally.
+  return Boolean(
+    section && section !== "archive" && !/\.md\/?$/i.test(pathname),
+  );
+}
+
+export function originalGameLink(
+  entry: ContentEntry,
+): OriginalGameLink | undefined {
+  const reviewed = reviewedGameLinks.get(entry.key);
+  if (entry.kind === "threejs-game") {
+    if (reviewed) return reviewed;
+    const url = entry.data.demo.url;
+    return url && !Object.hasOwn(gameLinkReview.unavailable, url)
+      ? { kind: "reference", url }
+      : undefined;
+  }
+  if (entry.kind === "repository-research") {
+    const access = entry.data.game_access;
+    return (
+      access && {
+        kind: access.kind,
+        url: access.url,
+      }
+    );
+  }
+  if (entry.kind === "example" || entry.kind === "foundation") {
+    const demo = entry.data.demo;
+    if (reviewed?.kind === "playable" && demo.kind === "download")
+      return reviewed;
+    if (
+      demo.kind === "playable" ||
+      demo.kind === "reference" ||
+      (demo.kind === "download" && isPublishedGameDownload(demo.url))
+    )
+      return { kind: demo.kind, url: demo.url };
+    const release =
+      entry.kind === "example"
+        ? entry.data.distribution?.find(
+            ({ kind, url }) =>
+              kind === "playable" || isPublishedGameDownload(url),
+          )
+        : undefined;
+    if (release) return { kind: release.kind, url: release.url };
+    return reviewed;
+  }
+}
+
 export interface ContentRegistry {
   entries: readonly ContentEntry[];
   get<K extends ContentKind>(kind: K, id: string): ContentEntry<K> | undefined;
   require<K extends ContentKind>(kind: K, id: string): ContentEntry<K>;
   all<K extends ContentKind>(kind: K): ContentEntry<K>[];
   byKey(key: string): ContentEntry | undefined;
+  gameLinkFor(entry: ContentEntry): OriginalGameLink | undefined;
   collectionDiscoveryFor(entry: ContentEntry): {
     key: string;
     url: string;

@@ -8,6 +8,7 @@
   },
   "scripts": {
     "dev": "node scripts/build/dev.mjs",
+    "package:source": "python3 scripts/build/package-source.py",
     "build": "node scripts/build/generate.mjs && node scripts/build/prepare-docs.mjs && react-router typegen && tsc -b && react-router build && node scripts/build/finalize.mjs",
     "build:community-direct": "VITE_GAMEMAP_COMMUNITY=1 VITE_GAMEMAP_COMMUNITY_MODE=supabase-direct npm run build",
     "preview": "node scripts/build/preview.mjs",

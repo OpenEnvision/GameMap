@@ -206,7 +206,7 @@ export function SiteHeader() {
           <button
             className="global-search"
             onClick={() => setOpenSearch(true)}
-            aria-label={t("Search all content")}
+            aria-label={t("Search GameMap")}
           >
             <Search size={16} />
             <span>{t("Search")}</span>

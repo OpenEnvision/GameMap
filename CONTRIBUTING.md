@@ -26,6 +26,8 @@ npm run check:build
 
 The generator synchronizes the Awesome List, website data, and downloadable directory. `npm run check` validates source data, public source media, and generated editorial files without requiring a built website. `npm run build` generates the data and the deployable `dist/` directory, including pre-rendered Fumadocs articles. `npm run check:build` additionally validates built downloads, deployed media, rendered documents, static search, and internal links; always run it after building. These checks do not install, train, or play the listed projects. No automated scraping or scheduled updates are configured; entries are maintained by reading sources manually.
 
+<a name="what-belongs-in-git"></a>
+
 ### What belongs in Git
 
 Keep application source in `website/app/`, catalog/case data in `website/src/`, `package-lock.json`, `data/`, `docs/`, and source assets/downloads under `website/public/` versioned. Generated editorial files stay committed so reviewers can inspect catalog and documentation changes; CI checks their consistency.
@@ -33,6 +35,8 @@ Keep application source in `website/app/`, catalog/case data in `website/src/`, 
 Do not commit dependencies, `dist/` or `website/dist/`, legacy root previews, `.build/`, `.react-router/`, prepared documents in `website/.content/`, copied `website/public/docs-assets/`, TypeScript/Vite/lint caches, coverage and browser-test reports, agent traces, logs, temporary files, local environment secrets, or machine-specific editor/OS files. Build outputs are regenerated in CI and only `dist/` is published to GitHub Pages. Keep shareable environment configuration in `.env.example`, `.env.sample`, or `.env.template`, without secrets. The `.gitignore` deliberately does not hide source media, lockfiles, shared VS Code configuration, or environment templates.
 
 The Cadle-like research inventory is maintained in `data/segments/repository-research.json`. Its complete source-candidate membership and review statuses are validated; the generated `docs/cadle-repositories.md` points readers to the repository research directory, and the public JSON download retains the full ledger. These research rows do not automatically become resource cards or featured playable cases.
+
+Independent repository reviews use the `supplemental` discovery group. The pinned membership in `source.groups` records the imported inventory. Assign each additional repository a topic in `website/content/research-browser.ts` and provide its Chinese summary, license, attribution and limitations in the research translations.
 
 ### Repository layout and formatting
 
@@ -69,7 +73,7 @@ Resource segments are JSON arrays. Keep each resource `id` stable and unique acr
 
 | Field | Values and guidance |
 | --- | --- |
-| `collection` | Required: `tools`, `learning`, `research`, or `reference`; identify how the entry can be used before choosing its topic |
+| `collection` | Required. Choose `tools`, `learning`, or `research` based on how readers can use the entry. Then choose its topic. |
 | `category` | `agents`, `engines`, `2d`, `3d`, `audio`, `production`, `runtime`, `testing`, `publishing`, or `world`; choose the main development purpose, independently of game dimension |
 | `type` | `agent`, `framework`, `skill`, `benchmark`, `paper`, `docs`, `tool`, `community`, `dataset`, `tutorial`, or `platform`; describe the entry itself, rather than its publisher |
 | `stages` | Select from `plan`, `code`, `assets`, `scene`, `test`, `ship`, `runtime`, and `world` |
@@ -85,7 +89,6 @@ Use collections consistently:
 | `tools` | Usable tools, engines, services, reusable skills, agent bridges, and publishing platforms. A product may use its official documentation as the primary usage link. |
 | `learning` | Complete guides, tutorials, official documentation, example projects, and practical engineering write-ups. |
 | `research` | Papers, benchmarks, evaluation protocols, and research prototypes. Public pipeline code alone does not make a research prototype a production tool. |
-| `reference` | Specialized APIs, formats, low-level libraries, and integration references. Keep generic desktop automation here unless a concrete game-editor or game-testing integration establishes broader relevance. |
 
 Categories describe purpose: `agents` covers agents and engine bridges; `engines` covers engines and rendering; `2d` covers 2D art and sprites; `3d` covers 3D assets and animation; `audio` covers sound and voice; `production` covers game creation and design; `runtime` covers runtime AI and NPCs; `testing` covers testing and QA; `publishing` covers distribution; and `world` covers world models. The older category IDs remain stable for links, while their displayed labels follow these meanings. Use `dimensions` for 2D/3D applicability: a Unity MCP bridge belongs in `agents` even when it controls 3D scenes, and audio, testing, and publishing resources should use their own purpose categories.
 

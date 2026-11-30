@@ -191,7 +191,7 @@ export const community2dExpansion: LearningPath[] = [
     demo: { label: 'Play Dunkirk', url: 'https://cheery-sable-f2dce2.netlify.app/dunkirk.html', kind: 'playable', note: 'Creator-linked final browser test build. Follow the in-game controls; Esc pauses.' },
     source: { label: 'Open the complete Godot project', url: 'https://github.com/Ponloe/dunkirk-godot', note: 'Scenes, scripts, sprites, backgrounds, audio, and detailed asset credits.', scope: 'complete-project' },
     evidence: { label: 'See the manual and AI contribution breakdown', url: 'https://github.com/Ponloe/dunkirk-godot#what-ai-generated', note: 'The creator distinguishes generated visuals and suggested snippets from manual integration and licensed music.' },
-    resourceIds: ['godot-engine', 'godot-command-line'],
+    resourceIds: ['godot-engine'],
   },
   {
     id: 'gravity-birds-grok-cursor',
@@ -210,7 +210,7 @@ export const community2dExpansion: LearningPath[] = [
     demo: { label: 'Download and run Gravity Birds', url: 'https://github.com/az9713/grokbot-game-dev-demo#opening-in-godot-4', kind: 'download', note: 'Download the repository, import project.godot in Godot 4.3+, then press F5. A working browser export is not supplied.' },
     source: { label: 'Open the complete Godot game', url: 'https://github.com/az9713/grokbot-game-dev-demo', note: 'Scenes, puzzle rules, levels, art, audio helpers, and development documentation.', scope: 'complete-project' },
     evidence: { label: 'Read the creator’s agent workflow disclosure', url: 'https://github.com/az9713/grokbot-game-dev-demo#about', note: 'The creator identifies Grok Bot as the coordinator and Cursor Cloud Agent as the coding environment.' },
-    resourceIds: ['godot-engine', 'godot-command-line'],
+    resourceIds: ['godot-engine'],
   },
   {
     id: 'quasar-saz-claude',

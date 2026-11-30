@@ -1,6 +1,6 @@
 # 基础、前期制作、研究、世界构建与范围
 
-来源：[什么是关卡设计](https://book.leveldesignbook.com/introduction)、[如何制作关卡](https://book.leveldesignbook.com/process/overview)、[前期制作](https://book.leveldesignbook.com/process/preproduction)、[节奏](https://book.leveldesignbook.com/process/preproduction/pacing)、[研究](https://book.leveldesignbook.com/process/preproduction/research)、[世界构建](https://book.leveldesignbook.com/process/preproduction/worldbuilding)、[范围](https://book.leveldesignbook.com/process/preproduction/scope)。依据 CC BY-NC-SA 4.0 改编与重组。
+写原型简报时，先明确哪种观察会改变下一步设计。一名试玩者反复从中继站的廊道前经过，值得检查入口；另一名试玩者根本没见过空插座，则应回头检查关卡是怎样交代目标的。
 
 ## 1. 确定正在设计什么
 
@@ -136,3 +136,7 @@
 ## 建议交付物
 
 一页简报、成本最低且有用的结构表达、一个高风险假设，以及下一次试玩测试的问题。当文档能够改善具体决策或协调问题时，再增加文档。
+
+## 来源与署名
+
+来源：[什么是关卡设计](https://book.leveldesignbook.com/introduction)、[如何制作关卡](https://book.leveldesignbook.com/process/overview)、[前期制作](https://book.leveldesignbook.com/process/preproduction)、[节奏](https://book.leveldesignbook.com/process/preproduction/pacing)、[研究](https://book.leveldesignbook.com/process/preproduction/research)、[世界构建](https://book.leveldesignbook.com/process/preproduction/worldbuilding)、[范围](https://book.leveldesignbook.com/process/preproduction/scope)。依据 CC BY-NC-SA 4.0 改编与重组。

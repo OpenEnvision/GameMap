@@ -1,6 +1,6 @@
 # 研究关卡并迁移其中的关系
 
-来源：[如何研究关卡](https://book.leveldesignbook.com/studies/overview)、[单人研究](https://book.leveldesignbook.com/studies/sp)、[Undead Burg](https://book.leveldesignbook.com/studies/sp/undead-burg)、[Assassins](https://book.leveldesignbook.com/studies/sp/assassins)、[多人研究](https://book.leveldesignbook.com/studies/mp)、[Chill Out](https://book.leveldesignbook.com/studies/mp/chill-out)、[现实世界研究](https://book.leveldesignbook.com/studies/irl)、[Disneyland](https://book.leveldesignbook.com/studies/irl/disneyland)。依据 CC BY-NC-SA 4.0 改编与重组。这些是对原书分析的解读，而非新记录的试玩测试。
+把某张地图作为设计先例时，分别画下玩家选路之前和通过该处之后所见的空间连接。两次观察之间，哪些信息变得可见？将图与所依据的游戏版本或已发表的分析一并保存。这样才能在更换美术、尺度和机制后，判断所借鉴的关系是否仍然成立。
 
 ## 1. 将关卡作为可玩的作品来研究
 
@@ -212,3 +212,7 @@ A ---- B ---- C
 每次尝试都记录构建版本、初始状态、此前是否见过布局、给出的提示或帮助、所走路线，以及能定位观察的录像时间或截图。如果玩家把 A 误认为新庭院，修改可辨认的地标或返程框景，再请不熟悉该修订的人测试。不要将记住测试路线算作独立的首次体验证据。
 
 AI 评估还必须说明观察与行动接口。获得完整房间图的玩家与依靠渲染图像导航的玩家，拥有不同证据。判断 AI 生成的布局是否传达空间关系时，应分别保留这些结果。
+
+## 来源与署名
+
+来源：[如何研究关卡](https://book.leveldesignbook.com/studies/overview)、[单人研究](https://book.leveldesignbook.com/studies/sp)、[Undead Burg](https://book.leveldesignbook.com/studies/sp/undead-burg)、[Assassins](https://book.leveldesignbook.com/studies/sp/assassins)、[多人研究](https://book.leveldesignbook.com/studies/mp)、[Chill Out](https://book.leveldesignbook.com/studies/mp/chill-out)、[现实世界研究](https://book.leveldesignbook.com/studies/irl)、[Disneyland](https://book.leveldesignbook.com/studies/irl/disneyland)。依据 CC BY-NC-SA 4.0 改编与重组。这些是对原书分析的解读，而非新记录的试玩测试。

@@ -14,10 +14,7 @@ export const researchTopics = [
 ] as const;
 export type ResearchTopic = (typeof researchTopics)[number]["id"];
 
-/** Authored repository-level decisions, not the historical discovery-batch group.
- * Each of the original 254 summaries and qualifications has been reviewed.
- * New repositories stay unclassified until this inventory is reviewed as well.
- */
+/** Repository-level classifications independent of discovery groups. */
 export const researchRepositoryTopics: Readonly<Record<string, ResearchTopic>> =
   {
     // Original source batch: reference
@@ -286,6 +283,25 @@ export const researchRepositoryTopics: Readonly<Record<string, ResearchTopic>> =
     "iercann/notblox": "games",
     "icecreamyou/nemesis": "shooters",
     "magestudio/mage": "engines",
+    // GameMap source reviews
+    "aetherlabsai/gameanything": "tools",
+    "blackears/cyclopslevelbuilder": "tools",
+    "cammin/ldtktounity": "tools",
+    "cyberagentgameentertainment/ieee-cog2026-text2bt-dodgeball": "tools",
+    "game2player/game2player": "research",
+    "khronosgroup/unitygltf": "tools",
+    "majordavidzhang/playgen-2": "research",
+    "ondrejnepozitek/edgar-unity": "tools",
+    "preponderous-software/playtester": "tools",
+    "pzy2000/state_portal": "research",
+    "sequencer-media/genesis": "engines",
+    "skyworkai/matrix-game": "research",
+    "thusi-lab/gamedojo": "research",
+    "tokisangames/terrain3d": "tools",
+    "vast-ai-research/anigen": "research",
+    "vast-ai-research/edenlive": "research",
+    "xt4d/playcraft": "agents",
+    "youichi-uda/godot-qa": "tools",
   };
 
 export const researchDispositionLabels: Record<string, string> = {
@@ -407,7 +423,7 @@ function licenseEvidence(entry: ResearchEntry) {
     return { id: "unknown", terms: [] as string[] };
   const terms = licenseFamilies(note);
   const restricted =
-    /Redblock Community|All rights reserved|proprietary|Custom|PolyForm|Business Source|CC-BY-NC|Attribution-NonCommercial|Modified CC|Omnia Public|additional terms/i.test(
+    /Redblock Community|All rights reserved|proprietary|Custom|PolyForm|Business Source|CC-BY-NC|\bnon[ -]?commercial\b|research[- ]use only|Modified CC|Omnia Public|additional terms/i.test(
       declaration,
     );
   const id = restricted
