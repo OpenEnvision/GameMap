@@ -10,7 +10,7 @@ import documentRedirects from "../../website/content/document-redirects.json" wi
 export const root = fileURLToPath(new URL("../../", import.meta.url));
 // Raw HTML is source content too. Review new tags/attributes rather than dropping or executing them.
 const sourceHTML = {
-  a: ["id"],
+  a: ["id", "name"],
   br: [],
   code: [],
   details: ["open"],
@@ -203,8 +203,28 @@ export async function readDocuments() {
 const appRoutePath =
   /^\/(?:(?:docs|resources|examples|agents|testing|papers|research|paths|showcase|explore|threejs-games|account|submit|zh)(?:\/|$)|$)/;
 
+export const publishedDocumentSite = "https://openenvision.github.io/GameMap";
+
+export function publishedDocumentRoute(url) {
+  if (!url.startsWith(publishedDocumentSite + "/")) return undefined;
+  const route = url.slice(publishedDocumentSite.length);
+  const path = route.split(/[?#]/, 1)[0];
+  return path !== "/" && appRoutePath.test(path) ? route : undefined;
+}
+
 export function documentLinkResolver(documents, assetBase = "/") {
   return (url, sourceFile, image = false) => {
+    // Source Markdown links to the published atlas when GitHub cannot resolve a
+    // site route. Render those links on the current build and retain its base.
+    if (url && !image) {
+      const route = publishedDocumentRoute(url);
+      if (route) return route;
+      const skillArchive = url.startsWith(publishedDocumentSite + "/skills/")
+        ? url.slice(publishedDocumentSite.length + 1)
+        : "";
+      if (/^skills\/[\w.-]+\.zip$/.test(skillArchive))
+        return assetBase + skillArchive;
+    }
     if (!url || /^(?:[a-z][a-z\d+.-]*:|\/\/|#)/i.test(url)) return url;
     const [, path, suffix] = url.match(/^([^?#]*)(.*)$/);
     if (

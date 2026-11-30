@@ -19,7 +19,9 @@ npm run dev
 - `/resources/` — 可搜索、可筛选的资源及浏览器本地收藏。
 - `/examples/` — 附有创作者证据和项目源码的可玩游戏。
 - `/testing/` — 项目、环境、资产及动作数据参考资料。
-- `/docs/` — 渲染后的指南、研究笔记及来源署名。
+- `/docs/` — 游戏 AI 研究手册及其来源记录。
+- `/papers/` — 按研究主题组织的论文。
+- `/research/` — 仓库条目及其来源和核查记录。
 
 应用位于 `website/app/`。结构化目录数据位于 `data/segments/` 和 `website/src/data/`；公共源资产保留在 `website/public/` 中。
 

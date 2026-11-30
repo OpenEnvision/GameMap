@@ -1,6 +1,10 @@
-# Production debugging and evidence contracts
+# Finding the first measurable difference in a failing run
 
-A profiler capture is most useful when it answers a decision: which allocation should have been released, which shader invocation drew the wrong pixel, or which simulation step first diverged? Start from the failing gameplay route and choose the diagnostic surface that can identify its owner. Collecting every profiler at once adds noise and changes the workload.
+A test agent completes five level transitions. By the tenth, the game stutters. A slow frame is consistent with several causes, including a retained texture, a new shader permutation and increased gameplay work. Compare repeated visits to the same scene before changing any of them.
+
+For a memory hypothesis, record process memory and counts of a named resource after each return to the menu. Keep warm-up visits in the trace and note when the cache first fills. Repeat from a fresh process. A step on the first visit followed by a plateau is consistent with caching. Repeated growth in both object count and retained bytes points to an object lifetime worth investigating. Identify a retaining reference before assigning the fault to the agent or loader.
+
+Capture the shortest route that separates the explanations. Repeat once with the profiler disabled to estimate how much instrumentation changes the symptom. State the build, device, capture interval and the resource or event used to reach the diagnosis.
 
 ## Choose the diagnostic evidence
 
@@ -305,6 +309,6 @@ Use one disposable project and a declared cycle: load a fixed asset set, instant
 
 Cross-platform coverage, native/GPU accounting completeness, safe interrupted-capture recovery and actual retention thresholds remain unverified. A useful result is a reproducible lifetime violation with an identified owner or allocation origin; neither reduced bytes nor successful snapshot creation establishes that result.
 
-## Remaining practical boundary
+## Reporting a diagnosis
 
-A production failure still needs project-owned identity mapping between frame, solver update, asset/build revision and gameplay event. Animation foot contact requires the rig/controller, intended motion, coordinate transform and collision evidence; a contact API alone supplies no universal foot-sliding or retargeting threshold. Streaming readiness also includes project-specific geometry, navigation, scripts and durable state beyond texture mips. These joins, target-machine entitlements and real fixture outcomes remain unknown. Prefer a reproducible failing project and explicit acceptance target before claiming an automatic diagnosis or optimization loop.
+A useful report lets another engineer disprove your preferred explanation. For example, give the build and replay that produce the spike, the frame or solver step where the two traces diverge, the suspected resource and one intervention predicted to remove the spike. Repeat the comparison under the same workload after that intervention. If the symptom changes but the predicted resource behavior does not, the causal explanation still needs work.

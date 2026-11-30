@@ -291,7 +291,7 @@ export function IndexHero({
     let frame = 0;
     const start = performance.now();
     const tick = (now: number) => {
-      const progress = Math.min(1, (now - start) / 1400);
+      const progress = Math.max(0, Math.min(1, (now - start) / 1400));
       const eased = progress >= 1 ? 1 : 1 - Math.pow(2, -10 * progress);
       text.nodeValue = String(Math.round(count * eased));
       if (progress < 1) frame = requestAnimationFrame(tick);

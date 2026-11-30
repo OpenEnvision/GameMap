@@ -37,21 +37,13 @@ An unofficial English adaptation and reorganization of [The Level Design Book](h
 | Build a learning plan, exercise, critique, or portfolio                                    | [Learning and teaching](references/learning.md)                    |
 | Choose tools; work with TrenchBroom, Quake, FGD, MAP, or MDL                               | [Tools and Quake](references/tools-quake.md)                       |
 
-## Keep one iteration connected
+## Link the design question to the play session
 
-For a first assignment, use an existing controller and one start-to-goal route. In the brief, identify the build, the player's goal, the rule that changes progress, the reset state, and one question to test. Add a second route or encounter only when it helps answer that question.
+Choose a point at which a player must make a decision. In the relay station, the question is whether first-time players recognize the gallery when they return to the junction after inspecting the empty socket. Define entry and assistance before the session. If someone finds the cell first, keep the route and mark the planned decision inapplicable.
 
-The three templates follow the same version of the level. Give them a shared build identifier and retain earlier records when the level changes:
+Use the [brief](templates/level-brief.md) to fix the initial state and observation rule. Use the [session report](templates/playtest-report.md) to record actual routes and the timing of any hints. Cite a specific event and build in the [review](templates/review.md) before deciding whether to move a pillar that obscures the entrance. Retain both builds so the geometry seen by each participant can be identified.
 
-| Record                                          | Put here                                                                            | Example for a return-route level                                                          |
-| ----------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| [Brief](templates/level-brief.md)               | Intent, fixed rules, assumptions, and the planned test                              | After inspecting an empty socket, a new player can find a cell and return.                |
-| [Playtest report](templates/playtest-report.md) | What happened in each session, including assistance, timeout, and technical failure | Record the first route chosen at the junction after visiting the socket.                  |
-| [Review](templates/review.md)                   | A finding tied to that evidence, a proposed change, and its regression check        | If the gallery entrance is missed, test its floor continuity before adding a route arrow. |
-
-This is a GameMap working example. Its proposed route and checks are not observations from a played level. The templates contain a planning example and an explicitly hypothetical finding so that a team can see how the records connect.
-
-When an AI tool participates, name its job. A development agent may edit a level; a gameplay agent may attempt it; a person may judge whether its cues make sense. Keep those results separate. For an automated play session, record the observation/action interface, model and client versions, reset/seed, and action or time budget. Reaching the goal with a gameplay agent does not establish that unfamiliar human players understood the route.
+If the subject is an automated policy, report its observations and permitted actions. A policy that reads the full map can check route availability. Recognizing a passage from first-person images requires different information processing. Report these outcomes separately.
 
 ## Operating procedure
 

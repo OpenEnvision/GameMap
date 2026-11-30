@@ -1,6 +1,6 @@
 # Tools, Resources, TrenchBroom, Quake, and File Formats
 
-Sources: [Tools](https://book.leveldesignbook.com/appendix/tools), [TrenchBroom](https://book.leveldesignbook.com/appendix/tools/trenchbroom), [Assets & Resources](https://book.leveldesignbook.com/appendix/resources), [Recommended talks](https://book.leveldesignbook.com/appendix/resources/talks), [Recommended books](https://book.leveldesignbook.com/appendix/resources/books), [Quake resources](https://book.leveldesignbook.com/appendix/resources/quake), [Quake packaging](https://book.leveldesignbook.com/appendix/resources/quake/how-to-package), [File formats](https://book.leveldesignbook.com/appendix/resources/formats), [FGD](https://book.leveldesignbook.com/appendix/resources/formats/fgd), [MAP](https://book.leveldesignbook.com/appendix/resources/formats/map), [MDL](https://book.leveldesignbook.com/appendix/resources/formats/mdl), [Communities](https://book.leveldesignbook.com/appendix/communities). Adapted and reorganized under CC BY-NC-SA 4.0, except third-party material retains its own rights; see [LICENSE](../LICENSE.md).
+For an experiment on generated Quake maps, keep the editable map source and the compiled level together with the compiler version and options. If a route is missing, compare the source geometry with the collision in the map that subjects actually played. A screenshot of the editor cannot establish which build they received.
 
 ## 1. Select a workflow, not a fashionable logo
 
@@ -215,3 +215,7 @@ Do not claim to have consumed everything linked in these directories. The biblio
 ## Deliverable
 
 Recommend a minimal toolchain with its assumptions, a verified test-map pipeline, known compatibility gaps, asset provenance, and a reproducible package. Separate current verification from recommendations copied from the snapshot.
+
+## Sources and attribution
+
+Sources: [Tools](https://book.leveldesignbook.com/appendix/tools), [TrenchBroom](https://book.leveldesignbook.com/appendix/tools/trenchbroom), [Assets & Resources](https://book.leveldesignbook.com/appendix/resources), [Recommended talks](https://book.leveldesignbook.com/appendix/resources/talks), [Recommended books](https://book.leveldesignbook.com/appendix/resources/books), [Quake resources](https://book.leveldesignbook.com/appendix/resources/quake), [Quake packaging](https://book.leveldesignbook.com/appendix/resources/quake/how-to-package), [File formats](https://book.leveldesignbook.com/appendix/resources/formats), [FGD](https://book.leveldesignbook.com/appendix/resources/formats/fgd), [MAP](https://book.leveldesignbook.com/appendix/resources/formats/map), [MDL](https://book.leveldesignbook.com/appendix/resources/formats/mdl), [Communities](https://book.leveldesignbook.com/appendix/communities). Adapted and reorganized under CC BY-NC-SA 4.0, except third-party material retains its own rights; see [LICENSE](../LICENSE.md).

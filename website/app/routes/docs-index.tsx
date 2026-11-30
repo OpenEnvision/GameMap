@@ -46,26 +46,26 @@ export default function DocsIndex() {
         footer={{ enabled: false }}
         className="learn-hub"
       >
-        <title>{`${t("Game development handbook")} — GameMap`}</title>
+        <title>{`${t("Game AI research handbook")} — GameMap`}</title>
         <meta
           name="description"
           content={t(
-            "Field notes for Godot prototyping, playtesting, engine work, and evaluating AI in games.",
+            "Methods and practical studies for evaluating game-playing policies, development agents, and generated game content.",
           )}
         />
         <header className="learn-hub-header">
           <div className="learn-hub-topline">
-            <h1>{t("Game development handbook")}</h1>
+            <h1>{t("Game AI research handbook")}</h1>
             <DocumentationLanguage manifest={manifest} locale={locale} />
           </div>
           <p>
             {t(
-              "Make a prototype, work through an engine problem, or get a second opinion on an AI demo. The guides are organized around the work on your desk.",
+              "When an agent fails a level, the cause may lie in its policy, the level geometry, or the rules implemented by the game. These studies show how to distinguish those explanations using playable builds and records of individual episodes.",
             )}
           </p>
         </header>
         <section aria-labelledby="learning-paths-title">
-          <h2 id="learning-paths-title">{t("Start here")}</h2>
+          <h2 id="learning-paths-title">{t("Research methods")}</h2>
           <div className="learn-paths">
             {learningPaths.map((path) => {
               const doc = resolve(path.id);
@@ -87,7 +87,7 @@ export default function DocsIndex() {
         </section>
         <div className="learn-workbench">
           <section aria-labelledby="learning-blockers-title">
-            <h2 id="learning-blockers-title">{t("On a project")}</h2>
+            <h2 id="learning-blockers-title">{t("Questions in game AI")}</h2>
             {learningBlockers.map((blocker) => {
               const docs = blocker.ids
                 .map(resolve)
@@ -109,7 +109,7 @@ export default function DocsIndex() {
             })}
           </section>
           <section aria-labelledby="applied-learning-title">
-            <h2 id="applied-learning-title">{t("AI in games")}</h2>
+            <h2 id="applied-learning-title">{t("Practical studies")}</h2>
             {appliedLearningPaths.map((path) => {
               const docs = path.ids.map(resolve).filter((doc) => doc !== null);
               if (!docs.length) return null;

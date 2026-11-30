@@ -1,6 +1,6 @@
 # 白盒、体块、地景、构图与度量
 
-来源：[白盒](https://book.leveldesignbook.com/process/blockout)、[体块](https://book.leveldesignbook.com/process/blockout/massing)、[地景](https://book.leveldesignbook.com/process/blockout/massing/landscape)、[构图](https://book.leveldesignbook.com/process/blockout/massing/composition)、[瞭望—庇护](https://book.leveldesignbook.com/process/blockout/massing/prospect-refuge)、[度量](https://book.leveldesignbook.com/process/blockout/metrics)、[模块化套件设计](https://book.leveldesignbook.com/process/blockout/metrics/modular)、[Doom 度量](https://book.leveldesignbook.com/process/blockout/metrics/doom)、[Quake 度量](https://book.leveldesignbook.com/process/blockout/metrics/quake)。依据 CC BY-NC-SA 4.0 改编与重组。
+门洞的标称宽度很难直接说明智能体能否通过。在同一进路上，分别测试实际控制器和智能体使用的导航表示，记录进门角度、碰撞体尺寸及首次通行失败的位置。这样才能发现规划出的路线在哪一步走不通。
 
 ## 1. 让空间假设易于修改
 
@@ -166,3 +166,7 @@
 - 是否有足够证据支持投入成本更高的美术与脚本？
 
 如果没有，应指出不确定性，而不是宣布关卡“只差打磨就完成了”。
+
+## 来源与署名
+
+来源：[白盒](https://book.leveldesignbook.com/process/blockout)、[体块](https://book.leveldesignbook.com/process/blockout/massing)、[地景](https://book.leveldesignbook.com/process/blockout/massing/landscape)、[构图](https://book.leveldesignbook.com/process/blockout/massing/composition)、[瞭望—庇护](https://book.leveldesignbook.com/process/blockout/massing/prospect-refuge)、[度量](https://book.leveldesignbook.com/process/blockout/metrics)、[模块化套件设计](https://book.leveldesignbook.com/process/blockout/metrics/modular)、[Doom 度量](https://book.leveldesignbook.com/process/blockout/metrics/doom)、[Quake 度量](https://book.leveldesignbook.com/process/blockout/metrics/quake)。依据 CC BY-NC-SA 4.0 改编与重组。

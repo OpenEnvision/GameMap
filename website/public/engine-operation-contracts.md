@@ -1,3 +1,3 @@
-# Engine operations: completion, recovery, and evidence
+# Verifying an agent's engine edits
 
-This document has moved to [Engine operations: completion, recovery, and evidence](./docs/production/engine-operations.md).
+This document has moved to [Verifying an agent's engine edits](./docs/production/engine-operations.md).

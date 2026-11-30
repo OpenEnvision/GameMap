@@ -1,6 +1,6 @@
 # 署名、许可与改编声明
 
-本目录将 [The Level Design Book](https://book.leveldesignbook.com/) 改编、精简并重组为一项英文操作技能，添加了任务分流、检查清单、建议工作流程与模板。这份独立改编由 GameMap 维护。当前目录是该英文改编包的简体中文译本，改动为文字翻译和本地化链接；英文原包保持不变，原始署名、第三方例外及下述许可条件仍适用。
+本目录将 [The Level Design Book](https://book.leveldesignbook.com/) 改编、精简并重组为一项英文操作技能，添加了任务分流、检查清单、建议工作流程与模板。这份独立改编由 GameMap 维护。这份简体中文版本与英文版同步修订。游戏 AI 研究示例及观察表格由 GameMap 编写；原始署名、第三方例外及下述许可条件仍然适用。
 
 - 创立者、主要作者／编辑： **Robert Yang** 。
 - 贡献者包括  **Andrew Yoder** 。完整署名请见[关于本书／作者](https://book.leveldesignbook.com/appendix/about)及各来源页面。

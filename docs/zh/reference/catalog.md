@@ -2,13 +2,13 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **121 项资源**，涵盖引擎、资产、编码智能体、制作和研究。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **143 项资源**，涵盖引擎、资产、编码智能体、制作和研究。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.github.io/GameMap/)
-- [从资源到可运行项目的实践指南](../guides/practical-guide.md)
+- [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
 - [制作研究：接口、证据与生成服务边界](../production/overview.md)
-- [教程、可玩演示与完整示例游戏源码](../tutorials-and-demos.md)
-- [编程智能体 × 游戏：技能、桥接、评测与游戏代码](../coding-agent-game-code.md)
+- [游戏案例：可玩版本与创作者来源](https://openenvision.github.io/GameMap/zh/examples/)
+- [编程智能体：技能、引擎桥接与评估](../ecosystem/agents.md)
 - [测试资源库：游戏、AI 环境、资产、绑定与动作数据](testing-library.md)
 - [贡献与数据维护](../contributing.md) · [结构化 JSON](../../../data/resources.json)
 
@@ -27,15 +27,15 @@
 ## 目录
 
 - [1. 代理与引擎连接](#agents) — 21 项资源
-- [2. 引擎与渲染](#engines) — 15 项资源
-- [3. 2D 美术与精灵](#2d) — 5 项资源
-- [4. 3D 资产与动画](#3d) — 16 项资源
-- [5. 音频与配音](#audio) — 4 项资源
-- [6. 游戏生成与设计](#production) — 18 项资源
-- [7. 运行时 AI 与 NPC](#runtime) — 2 项资源
-- [8. 测试与质量验证](#testing) — 16 项资源
-- [9. 发行与发布](#publishing) — 5 项资源
-- [10. 世界模型](#world) — 19 项资源
+- [2. 引擎与渲染](#engines) — 14 项资源
+- [3. 2D 美术与精灵](#2d) — 7 项资源
+- [4. 3D 资产与动画](#3d) — 18 项资源
+- [5. 音频与配音](#audio) — 15 项资源
+- [6. 游戏生成与设计](#production) — 19 项资源
+- [7. 运行时 AI 与 NPC](#runtime) — 3 项资源
+- [8. 测试与质量验证](#testing) — 18 项资源
+- [9. 发行与发布](#publishing) — 8 项资源
+- [10. 世界模型](#world) — 20 项资源
 
 <a id="agents"></a>
 
@@ -51,6 +51,8 @@
 | [OpenCode](https://opencode.ai/docs/) | 支持多种模型服务、Plan / Build 模式和项目指令的开源编程代理。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
 | [Cline](https://github.com/cline/cline) | 支持多模型、Plan / Act 模式、项目规则和 MCP 的开源编程代理。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
 | [Aider](https://github.com/Aider-AI/aider) | 围绕仓库地图、Git 改动、静态检查和测试反馈组织工作的终端 AI 配对编程工具。 | 工具与平台 | 代码开发 / 测试验证 |
+| [Cursor](https://cursor.com/docs/agent/overview) | 在 Cursor 编辑器中让智能体查找游戏代码、修改文件并运行本地构建或测试。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-agent-mode) | 在 IDE 代理模式下跨文件修改游戏代码，并用终端命令辅助验证。 | 工具与平台 | 代码开发 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -90,6 +92,18 @@
 适合已有游戏项目的跨文件修改、重构和可测试逻辑开发，支持包括 DeepSeek 在内的模型。搭配视觉模型时可接收用户提供的截图；代码编辑流程不会直接操控 Unity、UE 或 Blender 编辑器，自动截图和游戏交互需要另外接入。
 
 标签: `CLI` · `Git` · `Repository map` · `Multiple models` · `Refactoring`. 资料审阅日期: 2026-10-19. 延伸阅读: [用户文档](https://aider.chat/docs/) · [截图与图像输入](https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/docs/usage/images-urls.md#L11-L27)
+
+**[Cursor](https://cursor.com/docs/agent/overview)**
+
+用项目规则记录引擎版本、构建命令和代码约定，再检查文件差异并在引擎中验证玩法。终端命令的执行方式取决于所选模式，云端代理则有独立的环境与配置。
+
+标签: `Coding agent` · `IDE` · `Project rules` · `Terminal`. 资料审阅日期: 2026-11-26. 延伸阅读: [下载 Cursor 编辑器](https://cursor.com/download) · [Cursor 终端集成](https://cursor.com/help/ai-features/terminal)
+
+**[GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-agent-mode)**
+
+Copilot 能生成代码改动、建议终端命令，并根据错误继续调整。请用本地引擎或构建工具验证脚本、场景和玩法。可用功能取决于 IDE、用量额度和管理员策略。
+
+标签: `Coding agent` · `VS Code` · `IDE` · `MCP`. 资料审阅日期: 2026-11-26. 延伸阅读: [GitHub Copilot 套餐与可用功能](https://docs.github.com/en/copilot/get-started/plans) · [Copilot 的 IDE 集成](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide)
 
 </details>
 
@@ -152,19 +166,11 @@
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
-| [DeepSeek · Agent Integrations](https://api-docs.deepseek.com/guides/anthropic_api/) | 将 DeepSeek 作为模型后端接入 Claude Code 等代理运行框架的官方指南。 | 技术参考 | 需求规划 / 代码开发 / 测试验证 |
 | [AGENTS.md](https://agents.md/) | 用 Markdown 向编程代理说明构建命令、测试规则和项目约定的开放格式。 | 指南与示例 | 需求规划 / 代码开发 / 测试验证 / 发布 |
 | [Agent Skills](https://agentskills.io/home) | 把领域流程打包成 SKILL.md 指令、脚本和参考资料的开放格式。 | 指南与示例 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
-| [Windows · UI Automation and Input Semantics](https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-controlpatternsoverview) | 通过控件提供的无障碍模式，检查和操作 Windows 桌面编辑器。 | 技术参考 | 代码开发 / 场景 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
-
-**[DeepSeek · Agent Integrations](https://api-docs.deepseek.com/guides/anthropic_api/)**
-
-Anthropic API 兼容层把 DeepSeek 接入现有工具循环，文件、测试和引擎连接由宿主框架负责。指南支持普通工具调用，但忽略服务端 mcp_servers 字段，也不支持 MCP 专用内容块。客户端 MCP 工具仍由运行框架提供，API 兼容不等于所有功能完全一致。
-
-标签: `DeepSeek` · `Model backend` · `Harness` · `API compatibility` · `Scope`. 资料审阅日期: 2026-10-18.
 
 **[AGENTS.md](https://agents.md/)**
 
@@ -177,12 +183,6 @@ Anthropic API 兼容层把 DeepSeek 接入现有工具循环，文件、测试�
 适合精灵归一化、GLB 导出、场景检查和回归测试等可重复任务，按需加载领域知识。技能包提供流程与资料；引擎控制仍需要相应工具、依赖和兼容客户端。
 
 标签: `Skills` · `Open format` · `Workflows` · `Progressive loading`. 资料审阅日期: 2026-10-18.
-
-**[Windows · UI Automation and Input Semantics](https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-controlpatternsoverview)**
-
-需要逐控件探测 provider 支持，不能假定任意游戏编辑器都可访问。UIA 使用物理像素坐标，绝对鼠标输入则使用归一化桌面坐标；边界矩形可能包含被遮挡点，前台激活可能被拒绝，输入插入也不代表应用完成操作。应遵守完整性级别限制。
-
-标签: `Windows` · `Accessibility` · `Native GUI` · `CUA` · `DPI`. 资料审阅日期: 2026-10-19. 延伸阅读: [属性与遮挡](https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-automation-element-propids) · [输入与完整性级别限制](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-sendinput) · [DPI 坐标](https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-screenscaling) · [窗口/显示器捕获与帧生命周期](https://learn.microsoft.com/en-us/windows/apps/develop/media-authoring-processing/screen-capture) · [GameMap：原生 UI 证据边界](https://github.com/OpenEnvision/GameMap/blob/main/docs/production/engine-operations.md#native-gui-automation-is-a-separate-evidence-surface)
 
 </details>
 
@@ -263,37 +263,16 @@ Anthropic API 兼容层把 DeepSeek 接入现有工具循环，文件、测试�
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
-| [Godot · Command Line Tutorial](https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html) | Godot 官方命令行参考，涵盖无头运行、脚本检查、资产导入、执行和导出。 | 技术参考 | 代码开发 / 测试验证 / 发布 |
 | [Three.js · Examples](https://threejs.org/examples/) | Three.js 官方可运行图形示例，提供对应 HTML 与 JavaScript 源码。 | 指南与示例 | 代码开发 / 美术资产 / 场景 / 测试验证 |
-| [Unreal Engine · Remote Control API](https://dev.epicgames.com/documentation/unreal-engine/remote-control-for-unreal-engine) | 通过 HTTP 暴露反射编辑器属性与函数，供外部工具操作 Unreal Engine。 | 技术参考 | 代码开发 / 场景 / 测试验证 |
-| [Unity · Addressables Build and Loading APIs](https://docs.unity3d.com/Packages/com.unity.addressables@1.21/manual/build-scripting-start-build.html) | 从明确配置构建 Addressables 内容，并通过异步句柄加载资产的 Unity API。 | 技术参考 | 美术资产 / 代码开发 / 发布 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
-
-**[Godot · Command Line Tutorial](https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html)**
-
-编程代理可用命令启动项目、读取日志、解析脚本和导出构建，减少对 GUI 的依赖。--check-only 仅解析 --script 指定的脚本，不执行玩法测试。支持的参数随构建类型变化，未知参数会被静默忽略，应检查当前二进制的 --help。无头运行不能替代真实渲染与输入测试。
-
-标签: `Godot` · `CLI` · `Headless` · `Builds` · `Reproducibility`. 资料审阅日期: 2026-10-19.
 
 **[Three.js · Examples](https://threejs.org/examples/)**
 
 为加载器、灯光、材质、动画和渲染技术提供最小参考，可改造成游戏场景。网站与 dev 分支持续变化，应让源码、addons 和运行时处于同一版本，避免混用示例。
 
 标签: `Three.js` · `Official examples` · `Materials` · `Loaders` · `Runnable source`. 资料审阅日期: 2026-10-18. 延伸阅读: [示例源码](https://github.com/mrdoob/three.js/tree/dev/examples)
-
-**[Unreal Engine · Remote Control API](https://dev.epicgames.com/documentation/unreal-engine/remote-control-for-unreal-engine)**
-
-Remote Control 是原生引擎接口，不同于社区 MCP 桥接。属性写入可请求编辑器事务及变更通知，但写入被确认不代表包已保存。Epic 的滚动指南将该功能标为 Beta，打包版本和 -game 默认关闭；需启用正确插件、限制网络暴露，并分别确认编辑器与打包运行时权限。
-
-标签: `Unreal Engine` · `HTTP` · `Editor automation` · `State mutation`. 资料审阅日期: 2026-10-18. 延伸阅读: [HTTP API 参考](https://dev.epicgames.com/documentation/en-us/unreal-engine/remote-control-api-http-reference-for-unreal-engine)
-
-**[Unity · Addressables Build and Loading APIs](https://docs.unity3d.com/Packages/com.unity.addressables@1.21/manual/build-scripting-start-build.html)**
-
-Addressables 1.21 文档区分内容构建与可执行程序构建。构建设置、活动 profile、builder 和内容状态文件都会影响输出。运行时加载要检查句柄状态与结果，并在使用后释放；多个资产共享一个 key 时可能只选中第一个，应保留依赖和缓存来源。
-
-标签: `Unity` · `Addressables` · `Asset dependencies` · `Async loading` · `Content builds`. 资料审阅日期: 2026-10-18. 延伸阅读: [LoadAssetAsync 参考](https://docs.unity3d.com/kr/Packages/com.unity.addressables%401.21/api/UnityEngine.AddressableAssets.Addressables.LoadAssetAsync.html)
 
 </details>
 
@@ -305,10 +284,12 @@ Addressables 1.21 文档区分内容构建与可执行程序构建。构建设�
 | [Unity](https://docs.unity3d.com/Manual/index.html) | 通过编辑器、C# 脚本、渲染、物理与资产流程构建 2D / 3D 项目的游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
 | [Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine) | 使用 C++、蓝图、渲染、动画、物理与打包流程创建交互项目的游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
 | [Three.js](https://github.com/mrdoob/three.js) | 面向浏览器的 JavaScript 3D 渲染库，提供场景、相机、材质和资源加载器。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
-| [Phaser](https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game) | 使用场景、动画、输入与碰撞系统构建 2D 浏览器游戏的 JavaScript 框架。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
+| [Phaser](https://www.phaser.io/oss/docs/phaser/getting-started/installation) | 使用场景、动画、输入与碰撞系统构建 2D 浏览器游戏的 JavaScript 框架。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
 | [FastNoise Lite](https://github.com/Auburn/FastNoiseLite) | 跨语言的便携噪声库，为程序化地形和材质提供基础输入。 | 工具与平台 | 代码开发 / 美术资产 |
-| [DirectX Shader Compiler](https://github.com/microsoft/DirectXShaderCompiler) | 通过 dxc 命令行或编译器 API 编译 HLSL 的工具。 | 技术参考 | 代码开发 / 测试验证 / 发布 |
 | [GDevelop AI & MCP](https://gdevelop.io/features) | 支持 2D 与 3D 的可视化游戏引擎，内置 AI 助手，并提供连接编程代理的官方 MCP 接口。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
+| [Bevy](https://bevy.org/) | 使用 Bevy 的实体组件系统、渲染器和插件，以 Rust 开发 2D 与 3D 游戏。 | 工具与平台 | 代码开发 / 场景 |
+| [GameMaker](https://gamemaker.io/en) | 用 GameMaker 的房间编辑器、GameMaker Language 和可视化脚本开发 2D 游戏。 | 工具与平台 | 代码开发 / 场景 / 发布 |
+| [Roblox Studio](https://create.roblox.com/docs/studio) | 在 Roblox Studio 中使用 Luau 脚本制作 3D 游戏，并用设备模拟功能试玩。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -337,11 +318,11 @@ Addressables 1.21 文档区分内容构建与可执行程序构建。构建设�
 
 标签: `Three.js` · `JavaScript` · `WebGL` · `WebGPU` · `Rendering library`. 资料审阅日期: 2026-10-18. 延伸阅读: [官方手册](https://threejs.org/manual/) · [官方示例](https://threejs.org/examples/)
 
-**[Phaser](https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game)**
+**[Phaser](https://www.phaser.io/oss/docs/phaser/getting-started/installation)**
 
-适合围绕 preload / create / update 快速搭建可在浏览器验证的核心循环。教程中的静态 Arcade Physics 对象缩放后，需要刷新碰撞体。场景可见后仍要检查输入、重启与生命周期。
+用当前 Phaser 4 安装指南启动 2D 浏览器游戏，并查阅对应版本的场景、输入、物理和渲染文档。已有 Phaser 3 项目可参考旧版教程和官方迁移指南。在浏览器里检查输入、重开流程和场景生命周期。
 
-标签: `Phaser` · `2D` · `JavaScript` · `Browser games` · `Arcade Physics`. 资料审阅日期: 2026-10-18. 延伸阅读: [框架源码](https://github.com/phaserjs/phaser) · [官方文档](https://docs.phaser.io/)
+标签: `Phaser` · `2D` · `JavaScript` · `Browser games` · `Arcade Physics`. 资料审阅日期: 2026-11-26. 延伸阅读: [框架源码](https://github.com/phaserjs/phaser) · [官方文档](https://docs.phaser.io/) · [Phaser 3 官方教程](https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game) · [从 Phaser 3 迁移到 Phaser 4 的指南](https://phaser.io/news/2026/04/migrating-from-phaser-3-to-phaser-4-what-you-need-to-know)
 
 **[FastNoise Lite](https://github.com/Auburn/FastNoiseLite)**
 
@@ -349,17 +330,29 @@ Addressables 1.21 文档区分内容构建与可执行程序构建。构建设�
 
 标签: `Procedural generation` · `Noise` · `Terrain`. 资料审阅日期: 2026-10-18.
 
-**[DirectX Shader Compiler](https://github.com/microsoft/DirectXShaderCompiler)**
-
-编译器调用成功与着色器编译成功是不同结果，应检查返回状态、诊断和所需输出。目标 profile、include 依赖和构建配置都会影响结果。编译后的着色器仍需验证渲染正确性与目标设备兼容性。
-
-标签: `Shaders` · `HLSL` · `Build validation`. 资料审阅日期: 2026-10-18. 延伸阅读: [编译器 API 指南](https://github.com/microsoft/DirectXShaderCompiler/wiki/Using-dxc.exe-and-dxcompiler.dll)
-
 **[GDevelop AI & MCP](https://gdevelop.io/features)**
 
 将功能需求转成可编辑的场景、对象、行为与事件逻辑，再预览游戏，或让代理运行玩法测试。GDevelop 也可导出 Web、移动端与桌面游戏。MCP 连接要求桌面编辑器在同一台电脑上保持运行；事件生成与资产搜索使用在线服务，需要登录。在编辑器中检查并保存改动后，再执行导出。
 
 标签: `GDevelop` · `Visual game editor` · `AI-assisted development` · `MCP`. 资料审阅日期: 2026-11-24. 延伸阅读: [Official MCP setup and workflow](https://wiki.gdevelop.io/gdevelop5/interface/ai/mcp/) · [引擎源码](https://github.com/4ian/GDevelop)
+
+**[Bevy](https://bevy.org/)**
+
+Bevy 提供 2D 与 3D 渲染、场景加载、动画及 glTF 支持。维护现有游戏时，按 Cargo.lock 中的 Bevy 版本选择示例和迁移指南。引擎代码采用 MIT 或 Apache-2.0 双许可，复用示例美术或音频前请核对资产来源和许可。
+
+标签: `Rust` · `ECS` · `Game engine` · `Open source` · `WebAssembly`. 资料审阅日期: 2026-11-26. 延伸阅读: [Bevy 引擎源码](https://github.com/bevyengine/bevy) · [Bevy 官方示例](https://bevy.org/examples/) · [Bevy 示例资产署名](https://github.com/bevyengine/bevy/blob/main/CREDITS.md)
+
+**[GameMaker](https://gamemaker.io/en)**
+
+GameMaker 支持用代码或可视化脚本编写对象、房间和玩法。免费版限非商业用途，商用发行需要相应许可，游戏主机导出另有套餐和平台要求。
+
+标签: `Game engine` · `GML` · `2D` · `Visual scripting`. 资料审阅日期: 2026-11-26. 延伸阅读: [GameMaker 使用手册](https://manual.gamemaker.io/) · [GameMaker 商用与主机许可](https://gamemaker.io/en/help/articles/how-to-upgrade-your-gamemaker-licence)
+
+**[Roblox Studio](https://create.roblox.com/docs/studio)**
+
+Studio 支持场景搭建、脚本编写、协作和试玩，完成后可在 Roblox 平台发布。新建云端项目默认私有，公开发行需满足账户资格、发布设置和平台要求。
+
+标签: `Game engine` · `Luau` · `Roblox` · `Playtesting` · `UGC`. 资料审阅日期: 2026-11-26. 延伸阅读: [Roblox Studio 测试模式](https://create.roblox.com/docs/studio/testing-modes) · [发布 Roblox 游戏和场景](https://create.roblox.com/docs/production/publishing/publish-games-and-places)
 
 </details>
 
@@ -425,7 +418,9 @@ Addressables 1.21 文档区分内容构建与可执行程序构建。构建设�
 | [PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp) | 通过 API 和 MCP 生成像素角色、动画及无缝瓦片集的资产工具。 | 工具与平台 | 美术资产 / 场景 |
 | [Scenario](https://www.scenario.com/) | 用定制风格模型与批量生成，构建一致的游戏美术流程。 | 工具与平台 | 美术资产 / 场景 |
 | [OpenAI Image Generation](https://developers.openai.com/api/docs/guides/image-generation) | 使用图像端点或对话式图像工具，生成与编辑栅格美术。 | 工具与平台 | 美术资产 |
-| [MSDF Atlas Generator](https://github.com/Chlumsky/msdf-atlas-gen) | 从字体生成距离场图集的命令行与库工具。 | 技术参考 | 美术资产 / 发布 |
+| [Aseprite](https://aseprite.org/) | 绘制像素画和逐帧动画，为 2D 游戏导出精灵表及帧数据。 | 工具与平台 | 美术资产 |
+| [Spine](https://esotericsoftware.com/) | 为 2D 角色绑定骨骼并制作动画，在游戏引擎中播放和混合动作。 | 工具与平台 | 美术资产 / 场景 |
+| [Kenney Game Assets](https://kenney.nl/assets/category:2D) | 下载风格统一的 2D 精灵、瓦片和界面素材，快速搭建游戏原型。 | 工具与平台 | 美术资产 / 场景 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -452,11 +447,23 @@ Addressables 1.21 文档区分内容构建与可执行程序构建。构建设�
 
 标签: `asset-generation`. 资料审阅日期: 2026-10-18.
 
-**[MSDF Atlas Generator](https://github.com/Chlumsky/msdf-atlas-gen)**
+**[Aseprite](https://aseprite.org/)**
 
-输出字形纹理与排版元数据，未覆盖时默认字符集为 ASCII，因此多语言字形范围需要明确指定。图集颜色通道应按线性数据采样，而非 sRGB；字体许可独立于工具许可。
+保留带图层和动画标签的 .aseprite 源文件。通过编辑器或命令行导出 PNG 精灵表及配套 JSON，再到游戏中检查帧顺序、时长和裁剪后的精灵位置。官方提供付费安装包及遵循 Aseprite EULA 的源码。官方常见问题明确允许将自制美术用于商业项目，同时限制再分发编辑器。
 
-标签: `Fonts` · `MSDF` · `UI`. 资料审阅日期: 2026-10-18.
+标签: `Pixel art` · `Sprites` · `Sprite sheets` · `Texture atlas` · `Frame animation` · `CLI`. 资料审阅日期: 2026-11-26. 延伸阅读: [精灵表导出](https://aseprite.org/docs/sprite-sheet/) · [命令行导出选项](https://aseprite.org/docs/cli/) · [编辑器和美术作品的许可说明](https://aseprite.org/faq/)
+
+**[Spine](https://esotericsoftware.com/)**
+
+建立骨骼层级，分别为角色部件制作动画。使用付费编辑器导出骨骼数据和纹理图集，再用匹配版本的 Spine Runtime 导入 Unity、Unreal Engine、Godot 或受支持的网页框架。网格等高级功能取决于编辑器版本。集成前应配对编辑器与运行时版本，并查阅随游戏分发运行时的许可。
+
+标签: `2D animation` · `Skeletal animation` · `Rigging` · `Texture atlas` · `Unity` · `Unreal Engine` · `Godot` · `Phaser`. 资料审阅日期: 2026-11-26. 延伸阅读: [引擎运行时与导出格式](https://esotericsoftware.com/spine-runtimes) · [编辑器版本和试用限制](https://esotericsoftware.com/spine-purchase) · [编辑器及运行时许可](https://esotericsoftware.com/spine-editor-license)
+
+**[Kenney Game Assets](https://kenney.nl/assets/category:2D)**
+
+从 2D 目录选择适合小型可玩关卡或界面的素材包，把包名、来源链接和附带的许可文件保留在项目中。Kenney 官方说明素材页上的资源采用 CC0，可用于商业项目。站点另外设有 3D 和音频目录。选用同系列素材有助于保持画风，导入后检查瓦片对齐和精灵原点。
+
+标签: `Game assets` · `Sprites` · `Tilesets` · `User interface` · `Asset packs` · `CC0`. 资料审阅日期: 2026-11-26. 延伸阅读: [全部 Kenney 素材包](https://kenney.nl/assets) · [CC0 素材包示例：RPG Base](https://kenney.nl/assets/rpg-base) · [官方素材许可常见问题](https://kenney.nl/support)
 
 </details>
 
@@ -549,6 +556,8 @@ BlenderLLM 从用户指令生成 bpy 建模脚本。仓库与公开数据文档�
 | [HY-Motion 1.0](https://github.com/Tencent-Hunyuan/HY-Motion-1.0) · 2025 | 从文本生成人形骨骼动作，公开推理代码与模型权重。 | 工具与平台 | 美术资产 |
 | [Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | 按版本提供文生模型能力，分别控制几何和纹理随机种子。 | 工具与平台 | 美术资产 |
 | [Adobe Mixamo](https://www.mixamo.com/) | 为人形角色自动绑定骨骼，并将动作库中的动画适配到模型，接入游戏资产制作流程。 | 工具与平台 | 美术资产 |
+| [Blockbench](https://blockbench.net/) | 用桌面或网页编辑器制作低多边形 3D 道具和角色，绘制贴图并添加动画。 | 工具与平台 | 美术资产 |
+| [Poly Haven](https://polyhaven.com/all) | 下载采用 CC0 的 3D 模型、PBR 纹理与 HDRI，用于游戏环境制作。 | 工具与平台 | 美术资产 / 场景 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -615,6 +624,18 @@ H3 文生模型请求 v3.1-20260211 与 v3.0-20250812 提供独立几何、纹�
 
 标签: `Character rigging` · `Skeletal animation` · `Humanoid` · `Animation library`. 资料审阅日期: 2026-11-24. 延伸阅读: [Official requirements and account restrictions](https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html)
 
+**[Blockbench](https://blockbench.net/)**
+
+选用通用模型格式，绘制贴图，并在目标引擎支持时导出 glTF 或 GLB。Blockbench 也提供 Minecraft 等游戏的专用格式。保留可编辑工程，再用目标引擎检查材质和动画，尤其注意用 glTF 关键帧替代动画表达式时的效果。官方以 GPLv3 发布编辑器源码，并说明用户原创模型和贴图与编辑器源码采用不同的授权边界。
+
+标签: `Low-poly modeling` · `Pixel textures` · `Animation` · `glTF` · `GLB`. 资料审阅日期: 2026-11-26. 延伸阅读: [游戏引擎导出格式](https://blockbench.net/wiki/guides/export-formats/) · [动画表达式及导出行为](https://blockbench.net/wiki/guides/animation-expressions/) · [编辑器源码与许可](https://github.com/JannisX11/blockbench)
+
+**[Poly Haven](https://polyhaven.com/all)**
+
+在模型、纹理套件和照明图像中选择合适的素材，按目标平台预算下载适当的分辨率。导入后检查材质、尺寸和碰撞。Poly Haven 素材采用 CC0；产品接入其在线 API 时另需注明来源，并使用唯一的 User-Agent。
+
+标签: `Asset library` · `3D models` · `PBR` · `Textures` · `HDRI` · `CC0`. 资料审阅日期: 2026-11-26. 延伸阅读: [资产许可](https://polyhaven.com/license) · [API 接入与署名条件](https://polyhaven.com/our-api)
+
 </details>
 
 ### 教程
@@ -638,6 +659,40 @@ H3 文生模型请求 v3.1-20260211 与 v3.0-20250812 提供独立几何、纹�
 
 ## 音频与配音
 
+### 框架
+
+| 资源 | 用途与范围 | 所属集合 | 阶段 |
+| --- | --- | --- | --- |
+| [howler.js](https://github.com/goldfire/howler.js) | 为浏览器游戏接入音频播放、短提示音、淡入淡出及立体声或空间音效。 | 工具与平台 | 代码开发 / 场景 |
+
+<details>
+<summary>输入、输出、局限与延伸阅读</summary>
+
+**[howler.js](https://github.com/goldfire/howler.js)**
+
+可把多条短音效合并到一个文件按片段播放，也可单独播放较长的背景音轨。该 JavaScript 库优先使用 Web Audio，必要时回退到 HTML5 Audio。请在目标浏览器实际测试玩家交互后的播放行为，并确认音频格式兼容。素材文件由项目提供。
+
+标签: `Engine integration` · `Web Audio` · `JavaScript` · `Audio sprites` · `Spatial audio`. 资料审阅日期: 2026-11-26. 延伸阅读: [在线示例](https://howlerjs.com/) · [移动端播放说明](https://github.com/goldfire/howler.js#mobile-playback)
+
+</details>
+
+### 文档
+
+| 资源 | 用途与范围 | 所属集合 | 阶段 |
+| --- | --- | --- | --- |
+| [Godot · Game Audio](https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html) | 用 Godot 音频总线分组处理配乐、音效和对白，并在场景中配置播放。 | 指南与示例 | 场景 / 测试验证 |
+
+<details>
+<summary>输入、输出、局限与延伸阅读</summary>
+
+**[Godot · Game Audio](https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html)**
+
+查阅 Godot 稳定版指南，设置独立音量分组、音频流路由和总线效果，并检查主混音是否削波。浏览器构建需单独测试。文档说明，网页导出默认的 Sample 播放模式不支持总线效果，启用效果需改用 Stream 模式，延迟也可能变化。
+
+标签: `Engine integration` · `Godot` · `Audio buses` · `Editing & mixing` · `Web export`. 资料审阅日期: 2026-11-26. 延伸阅读: [音频流指南](https://docs.godotengine.org/en/stable/tutorials/audio/audio_streams.html) · [网页导出中的音频播放](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html#audio-playback)
+
+</details>
+
 ### 工具
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
@@ -646,15 +701,24 @@ H3 文生模型请求 v3.1-20260211 与 v3.0-20250812 提供独立几何、纹�
 | [Stable Audio Open 1.0](https://huggingface.co/stabilityai/stable-audio-open-1.0) · 2024 | 提供可下载的文生音频权重与本地工具，面向音效和现场录音。 | 工具与平台 | 美术资产 |
 | [ElevenLabs Music](https://elevenlabs.io/docs/overview/capabilities/music) | 支持编曲计划、参考音频和分段编辑的提示式音乐生成。 | 工具与平台 | 美术资产 |
 | [ElevenLabs Speech Generation](https://elevenlabs.io/docs/api-reference/text-to-speech/convert) | 按指定音色合成语音，支持发音词典和相邻请求上下文衔接。 | 工具与平台 | 美术资产 |
+| [Suno](https://suno.com/making-a-song-101) | 在网页编辑器中，用提示词或歌词生成菜单音乐、主题曲和配乐草稿。 | 工具与平台 | 美术资产 |
+| [Google Lyria 3](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/lyria/lyria-3) | 通过 Google Cloud 接口，从文字或图像生成短音乐片段或完整配乐。 | 工具与平台 | 美术资产 |
+| [Kenney Audio Assets](https://kenney.nl/assets/category:Audio) | 下载 CC0 游戏音频包，涵盖菜单音效、撞击声、语音提示和短音乐片段。 | 工具与平台 | 美术资产 |
+| [Freesound](https://freesound.org/) | 按许可筛选录制音效、拟音和环境声，用作游戏音频素材。 | 工具与平台 | 美术资产 |
+| [Bfxr](https://www.bfxr.net/) | 在浏览器里合成跳跃、拾取和界面反馈音效，并导出 WAV。 | 工具与平台 | 美术资产 |
+| [Audacity](https://www.audacityteam.org/) | 在本地录制、剪辑、处理和批量导出对白、音效及循环配乐。 | 工具与平台 | 美术资产 |
+| [Piper TTS](https://github.com/OHF-Voice/piper1-gpl) | 使用可下载的语音模型，离线把文字合成为旁白或对白占位音频。 | 工具与平台 | 美术资产 |
+| [FMOD Studio](https://www.fmod.com/products/studio) | 为 Unity 和 Unreal Engine 项目制作自适应音乐和事件驱动音效。 | 工具与平台 | 美术资产 / 场景 / 发布 |
+| [Audiokinetic Wwise](https://info.audiokinetic.com/wwise-product-launcher-introduction) | 在 Unity 和 Unreal Engine 中接入交互式音乐、空间音频及随游戏状态变化的混音。 | 工具与平台 | 美术资产 / 场景 / 发布 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
 
 **[ElevenLabs Sound Effects](https://elevenlabs.io/docs/overview/capabilities/sound-effects)**
 
-描述脚步、撞击、UI 反馈或环境声，设置时长后导出音频。文档支持循环生成，单段最长 30 秒；概览列出所有音效可用 MP3，非循环音效可用 48 kHz WAV，API 格式与账户方案需另查。循环质量应在目标游戏中检查。公开 SDK 只连接托管 API，不包含生成模型或完整游戏。
+描述脚步、撞击、UI 反馈或环境声，设置时长后导出音频。文档支持循环生成，单段最长 30 秒；概览列出所有音效可用 MP3，非循环音效可用 48 kHz WAV，API 格式与账户方案需另查。循环质量应在目标游戏中检查。公开 SDK 只连接托管 API，不包含生成模型或完整游戏。 ElevenCreative 的音效条款按方案和用途规定了将音效用于游戏等作品的条件。单独提供音效文件或整套音效库适用另外的限制。
 
-标签: `Sound effects` · `Foley` · `Ambience` · `Audio loops` · `API` · `Commercial service`. 资料审阅日期: 2026-10-19. 延伸阅读: [产品操作指南](https://elevenlabs.io/docs/eleven-creative/playground/sound-effects) · [Sound Effects API 参考](https://elevenlabs.io/docs/api-reference/text-to-sound-effects/convert)
+标签: `Sound effects` · `Foley` · `Ambience` · `Audio loops` · `API` · `Commercial service`. 资料审阅日期: 2026-11-26. 延伸阅读: [产品操作指南](https://elevenlabs.io/docs/eleven-creative/playground/sound-effects) · [Sound Effects API 参考](https://elevenlabs.io/docs/api-reference/text-to-sound-effects/convert) · [音效生成产物的使用条款](https://elevenlabs.io/creative-terms)
 
 - **演示 · 交互式:** [音效生成器](https://elevenlabs.io/sound-effects). 官方文本转音频生成器及声音示例；这是音频工具，而非可玩游戏。
 - **源码 · SDK:** [官方 Python SDK](https://github.com/elevenlabs/elevenlabs-python). 仅提供 API 客户端源码；不包含生成模型和完整游戏源码。
@@ -681,6 +745,60 @@ H3 文生模型请求 v3.1-20260211 与 v3.0-20250812 提供独立几何、纹�
 语音端点接受版本化发音词典，以及前后文本或请求上下文。零保留模式仅面向企业，并关闭基于历史的连续性功能，需确认模型兼容性。2026 年 10 月政策限制 AI 开发与训练数据集用途，并要求面向 18 岁以下用户的产品取得批准；这些条件不同于普通输出商业权利和免费方案限制。
 
 标签: `speech-generation` · `audio-generation`. 资料审阅日期: 2026-10-18. 延伸阅读: [禁止使用政策（2026 年 10 月）](https://elevenlabs.io/use-policy) · [非欧洲经济区通用条款（2026 年 10 月）](https://elevenlabs.io/terms-of-use)
+
+**[Suno](https://suno.com/making-a-song-101)**
+
+可从文字、歌词或已获授权的参考音频开始。付费方案可在网页下载 WAV，Suno Studio 还支持导出 WAV 成品和分轨。Suno 条款仅允许对符合付费方案要求并经规定渠道下载的作品进行商业使用。免费方案生成的作品限个人非商业用途。请核对每首曲目创作和下载时的方案，并保留发行记录。
+
+标签: `Music generation` · `Soundtracks` · `Lyrics` · `WAV` · `Stems`. 资料审阅日期: 2026-11-26. 延伸阅读: [打开音乐生成器](https://suno.com/create) · [Suno 服务条款](https://suno.com/terms) · [Studio 导出指南](https://help.suno.com/en/articles/13925249)
+
+**[Google Lyria 3](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/lyria/lyria-3)**
+
+Lyria 3 Clip 和 Pro 均为预览版托管模型，可通过 API 或云端工作台使用。Clip 最长 30 秒，Pro 最长 184 秒。当前模型卡列出 MP3 输出、可选人声及 SynthID 水印。接入前请核对可用地区、费用和 Google Cloud 预览版条款。
+
+标签: `Music generation` · `Soundtracks` · `API` · `Preview`. 资料审阅日期: 2026-11-26. 延伸阅读: [音乐生成 API 指南](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/music/generate-music) · [Google Cloud 服务条款](https://cloud.google.com/terms/service-terms)
+
+**[Kenney Audio Assets](https://kenney.nl/assets/category:Audio)**
+
+可按界面反馈、撞击、RPG 音效、语音提示和短音乐片段选取素材包。Kenney 将资产页面上的下载标注为 CC0。建议随项目保存每个素材包的来源和许可，并在目标引擎的音量和格式下试听。
+
+标签: `Sound libraries` · `Sound effects` · `Game audio` · `CC0` · `UI sounds`. 资料审阅日期: 2026-11-26. 延伸阅读: [界面音效](https://kenney.nl/assets/interface-sounds) · [短音乐提示音](https://kenney.nl/assets/music-jingles) · [Kenney 素材许可常见问题](https://kenney.nl/support)
+
+**[Freesound](https://freesound.org/)**
+
+用许可筛选缩小范围，并为所选音频记录作者、原始网址和许可。用户上传的音频可能采用 CC0、CC BY、CC BY-NC 或旧版条款。API 的商业接入适用单独条款，自动下载或集成到产品前应查看。
+
+标签: `Sound libraries` · `Sound effects` · `Foley` · `Ambience` · `Creative Commons`. 资料审阅日期: 2026-11-26. 延伸阅读: [音频许可常见问题](https://freesound.org/help/faq/) · [Freesound API 条款](https://freesound.org/docs/api/terms_of_use.html)
+
+**[Bfxr](https://www.bfxr.net/)**
+
+从预设开始，调整波形与包络，保存可编辑参数和导出的 WAV。开源项目还提供脚步等音效的合成工具。如需把程序代码嵌入游戏，请查看仓库许可。
+
+标签: `Sound effects` · `Procedural audio` · `Game jams` · `WAV`. 资料审阅日期: 2026-11-26. 延伸阅读: [源码仓库与许可](https://github.com/increpare/bfxr2)
+
+**[Audacity](https://www.audacityteam.org/)**
+
+用桌面波形编辑器修剪静音、调整淡入淡出、混合片段，并导出 WAV 等格式。宏可以批量应用同一组效果和导出步骤。导入游戏后再试听，确认没有削波或明显的循环接缝。
+
+标签: `Editing & mixing` · `Audio editing` · `Dialogue` · `Audio loops` · `Batch processing`. 资料审阅日期: 2026-11-26. 延伸阅读: [音频编辑指南](https://support.audacityteam.org/basics/audacity-editing) · [使用宏批量处理](https://manual.audacityteam.org/man/macros.html) · [Audacity 源码](https://github.com/audacity/audacity)
+
+**[Piper TTS](https://github.com/OHF-Voice/piper1-gpl)**
+
+通过命令行或 Python 在本地合成语音，可导出 WAV 用于对白制作和本地化检查。引擎源码采用 GPL-3.0-or-later。商用或再分发前请核对实际使用的音色模型卡及其训练来源，部分音色依赖限制商业合成的数据集。
+
+标签: `Voice & dialogue` · `Text-to-speech` · `Local inference` · `Offline` · `WAV`. 资料审阅日期: 2026-11-26. 延伸阅读: [命令行指南](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md) · [语音模型许可](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md)
+
+**[FMOD Studio](https://www.fmod.com/products/studio)**
+
+在 Studio 编写事件、参数和音乐过渡规则，再构建音频库并通过 FMOD Engine 在游戏内播放。请匹配集成包与引擎版本，并检查发布构建中的音频库。商业游戏需注册项目并符合分发许可。独立开发者免费许可取决于收入和项目预算。
+
+标签: `Engine integration` · `Adaptive audio` · `Audio middleware` · `Unity` · `Unreal Engine`. 资料审阅日期: 2026-11-26. 延伸阅读: [Unity 集成指南](https://www.fmod.com/docs/unity/user-guide.html) · [Unreal 集成指南](https://www.fmod.com/docs/2.04/unreal/welcome.html) · [FMOD 游戏许可](https://www.fmod.com/licensing)
+
+**[Audiokinetic Wwise](https://info.audiokinetic.com/wwise-product-launcher-introduction)**
+
+在 Wwise Authoring 中设置事件、状态、实时参数和音频库。官方 Gyms 示例提供 Unity 与 Unreal 两种工作流程，可通过 Launcher 安装与引擎版本匹配的 Wwise 集成。游戏发布前请根据制作预算和目标平台核对适用的项目许可。Audiokinetic 为符合条件的小预算项目提供 Indie 许可。
+
+标签: `Engine integration` · `Interactive music` · `Audio middleware` · `Spatial audio` · `Unity` · `Unreal Engine`. 资料审阅日期: 2026-11-26. 延伸阅读: [官方 Unity 与 Unreal 示例](https://github.com/audiokinetic/Gyms) · [游戏许可与 Indie 资格](https://www.audiokinetic.com/en/wwise/pricing/for-games/) · [Audiokinetic Indie 许可概览](https://www.youtube.com/watch?v=IJ_Me34lexE)
 
 </details>
 
@@ -847,6 +965,7 @@ H3 文生模型请求 v3.1-20260211 与 v3.0-20250812 提供独立几何、纹�
 | --- | --- | --- | --- |
 | [Agent Game Forge](https://github.com/0x0funky/agent-game-forge) | 面向 Codex 与 Claude Code 的本地 2D 游戏 IDE，包含可视化场景编辑器。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
 | [Text2Game](https://github.com/boltomli/t2g) | 把长文本转成世界、角色和事件数据，用于叙事游戏原型。 | 研究与基准 | 需求规划 / 代码开发 / 场景 |
+| [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -862,6 +981,12 @@ H3 文生模型请求 v3.1-20260211 与 v3.0-20250812 提供独立几何、纹�
 分块分析文本、合并结果，并生成 Twine / Chapbook HTML 或 Godot 视觉小说项目。仓库提供 Python 流程与示例，适合研究叙事到可玩原型的转换，不是任意动作游戏的通用生成器。
 
 标签: `Interactive narrative` · `Twine` · `Godot` · `Visual novels`. 资料审阅日期: 2026-10-18.
+
+**[Tiled](https://www.mapeditor.org/)**
+
+绘制地图后，可用对象图层和自定义属性标注出生点、触发区和导航提示。导出 TMX 或 JSON，将这些对象接入目标引擎的玩法逻辑。导入前确认引擎支持所用的地图方向、图层功能和属性类型。Tiled 是开源的本地关卡编辑器，支持命令行导出。
+
+标签: `Level design` · `Tilemap` · `Tileset` · `Isometric` · `TMX` · `JSON`. 资料审阅日期: 2026-11-26. 延伸阅读: [支持的格式与导出选项](https://doc.mapeditor.org/en/stable/manual/export/) · [JSON 地图格式](https://doc.mapeditor.org/en/stable/reference/json-map-format/) · [编辑器源码及各组件许可](https://github.com/mapeditor/tiled)
 
 </details>
 
@@ -904,16 +1029,23 @@ H3 文生模型请求 v3.1-20260211 与 v3.0-20250812 提供独立几何、纹�
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
-| [Inworld Agent Runtime](https://docs.inworld.ai/character-studio-deprecation) | 提供 Unity 与 Unreal SDK 的 AI 编排工具包，用于语音角色、记忆与对话式 NPC。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI |
+| [Inworld Agent Runtime](https://inworld.ai/gaming-media) | 提供 Unity 与 Unreal SDK 的 AI 编排工具包，用于语音角色、记忆与对话式 NPC。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI |
+| [NVIDIA ACE for Games](https://developer.nvidia.com/ace-for-games) | 将语音识别、对话生成、语音合成和动画接入游戏角色。 | 工具与平台 | 代码开发 / 运行时 AI |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
 
-**[Inworld Agent Runtime](https://docs.inworld.ai/character-studio-deprecation)**
+**[Inworld Agent Runtime](https://inworld.ai/gaming-media)**
 
 在运行时图中组合语音识别、语言模型、语音合成与角色知识，再把角色模板连接到 Unity 或 Unreal 场景。旧版 Character Studio 已退役，相关流程现由 Portal 与 Runtime SDK 承接。SDK 详细指南目前需要登录。按项目配置模型服务与角色逻辑，并在目标游戏中测量对话延迟、检查角色行为。
 
-标签: `NPC` · `Dialogue` · `Voice` · `Unity` · `Unreal Engine`. 资料审阅日期: 2026-11-24. 延伸阅读: [Unity AI Runtime SDK guide (sign-in required)](https://docs.inworld.ai/Unity/runtime/get-started) · [Unreal Agent Runtime SDK guide (sign-in required)](https://docs.inworld.ai/unreal-engine/runtime/overview) · [Official game-development examples](https://inworld.ai/blog/introducing-unreal-ai-runtime-sdk)
+标签: `NPC` · `Dialogue` · `Voice` · `Unity` · `Unreal Engine`. 资料审阅日期: 2026-11-26. 延伸阅读: [Unity AI Runtime SDK guide (sign-in required)](https://docs.inworld.ai/Unity/runtime/get-started) · [Unreal Agent Runtime SDK guide (sign-in required)](https://docs.inworld.ai/unreal-engine/runtime/overview) · [Unreal AI Runtime SDK 发布公告](https://inworld.ai/blog/introducing-unreal-ai-runtime-sdk) · [Character Studio 迁移说明与运行时模板](https://docs.inworld.ai/character-studio-deprecation)
+
+**[NVIDIA ACE for Games](https://developer.nvidia.com/ace-for-games)**
+
+按角色需求选择云端或本地推理组件。NVIDIA 为 Unreal Engine 5 提供可本地运行的语音识别、语言生成和 TTS 插件，并为自研引擎提供测试阶段的 C/C++ Game Agent SDK。角色状态、可执行动作和备用对话仍由游戏负责。发行前检查插件及模型版本、GPU 支持、显存需求和各组件条款。
+
+标签: `NPC` · `Dialogue` · `Local inference` · `ASR` · `TTS` · `Unreal Engine` · `C++`. 资料审阅日期: 2026-11-26. 延伸阅读: [Unreal Engine 插件与自研引擎 SDK](https://developer.nvidia.com/blog/build-on-device-ai-companions-with-the-nvidia-ace-game-agent-sdk-and-unreal-engine-5-plugins/)
 
 </details>
 
@@ -1058,6 +1190,8 @@ Gauntlet 通过 AutomationTool 使用已准备的 cooked 构建，启动配置�
 | [modl.ai](https://modl.ai/) | 通过视觉代理和自然语言任务，测试上传游戏构建的商业服务。 | 工具与平台 | 测试验证 / 发布 |
 | [Playwright Test](https://playwright.dev/docs/test-snapshots) | 提供 DOM 操作、断言和截图比较的浏览器测试框架。 | 工具与平台 | 代码开发 / 测试验证 |
 | [Unreal Insights](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine) | Epic 为 Unreal Engine 提供的跟踪采集与分析套件，用于排查帧耗时、内存、网络和资产加载。 | 工具与平台 | 代码开发 / 测试验证 / 发布 |
+| [RenderDoc](https://renderdoc.org/) | 捕获并检查自己开发的游戏的单帧画面，排查渲染异常。 | 工具与平台 | 测试验证 |
+| [Google Cloud Device Run](https://docs.cloud.google.com/developer-device-platform/device-run) | 在 Google Cloud 托管的设备组合上运行已编写的 Android 和 iOS 测试。 | 工具与平台 | 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -1100,6 +1234,18 @@ SDK 结合玩法记录、状态检查、输入回放、Bot 逻辑和验证，官
 
 标签: `Unreal Engine` · `Performance profiling` · `Trace capture` · `Memory` · `Asset loading`. 资料审阅日期: 2026-11-25. 延伸阅读: [Epic 测试与性能工具目录](https://dev.epicgames.com/documentation/en-us/unreal-engine/testing-and-optimizing-your-content) · [Unreal Engine 许可与源码访问条款](https://www.unrealengine.com/eula/unreal)
 
+**[RenderDoc](https://renderdoc.org/)**
+
+在帧捕获中查看绘制调用、渲染目标、纹理和管线状态。官方文档列出在受支持目标上的 Vulkan、Direct3D 11 和 12、OpenGL 与 OpenGL ES 支持。按图形 API 和目标平台选择捕获流程，测量代表性帧耗时时另用性能分析器。
+
+标签: `Graphics debugging` · `Frame capture` · `Vulkan` · `Direct3D` · `OpenGL`. 资料审阅日期: 2026-11-26. 延伸阅读: [RenderDoc 源码与受支持的图形 API](https://github.com/baldurk/renderdoc) · [RenderDoc 发布版本](https://github.com/baldurk/renderdoc/releases)
+
+**[Google Cloud Device Run](https://docs.cloud.google.com/developer-device-platform/device-run)**
+
+Developer Device Platform 预览版可运行 Android 插桩测试或可执行文件，以及 iOS XCTest 套件。提交兼容构建和测试后，从 Cloud Storage 获取日志与报告。游戏控制与通过条件需要在测试中定义。Google 已宣布 Firebase Test Lab 将于 2027 年 9 月 30 日停用，并提供迁移说明。
+
+标签: `Android` · `iOS` · `Mobile` · `Device farm` · `CI` · `Firebase Test Lab`. 资料审阅日期: 2026-11-26. 延伸阅读: [配置 Developer Device Platform](https://docs.cloud.google.com/developer-device-platform/quickstart) · [从 Firebase Test Lab 迁移](https://firebase.google.com/docs/test-lab/migrate)
+
 </details>
 
 <a id="publishing"></a>
@@ -1115,6 +1261,9 @@ SDK 结合玩法记录、状态检查、输入回放、Bot 逻辑和验证，官
 | [GOG](https://www.gog.com/submit-your-game) | 探索无 DRM 的桌面游戏发行版，并向 GOG 精选目录提交作品。 | 工具与平台 | 发布 |
 | [itch.io](https://itch.io/developers) | 发掘独立游戏，并发布包含浏览器构建或可下载版本的项目主页。 | 工具与平台 | 发布 |
 | [Steam](https://partner.steamgames.com/) | 发现桌面游戏，并使用 Steamworks 准备商店页面、构建包、测试与发行。 | 工具与平台 | 发布 |
+| [Google Play Console](https://developer.android.com/distribute/console) | 在 Google Play 管理 Android 游戏构建、测试渠道、商店页面和分阶段发布。 | 工具与平台 | 测试验证 / 发布 |
+| [App Store Connect](https://developer.apple.com/app-store-connect/) | 通过 TestFlight 分发游戏测试版、管理商店页面，并将构建提交 App Review 审核。 | 工具与平台 | 测试验证 / 发布 |
+| [Poki for Developers](https://developers.poki.com/) | 向 Poki 提交网页游戏构建，用于试玩、质量检查和有审核的浏览器发行。 | 工具与平台 | 测试验证 / 发布 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -1168,6 +1317,24 @@ Valve 的 Steam 商店面向玩家分发已发布游戏；Steamworks 是用于�
 - **演示 · 服务:** [在 Steam 浏览游戏](https://store.steampowered.com/). 游戏商店页面。请查看各产品的发布状态、支持系统和获取要求；这不是嵌入式浏览器演示。
 - **源码 · 不可用:** 平台列表不是游戏源码. 每款游戏的完整源码都必须单独核实；Steam 页面本身不提供源码。
 - **教程 · 教程:** [Steamworks 入门](https://partner.steamgames.com/doc/gettingstarted). 官方发布工作流，涵盖合作伙伴配置、构建、商店展示与发布审核。
+
+**[Google Play Console](https://developer.android.com/distribute/console)**
+
+上传 Android App Bundle 后，可选择内部、封闭、开放测试或正式发布渠道，并在发布前检查商店页面。账户需有发布权限，部分个人开发者账户须达到测试要求才能申请正式发布资格。
+
+标签: `Android` · `Mobile games` · `Publishing` · `Android App Bundle` · `Play testing`. 资料审阅日期: 2026-11-26. 延伸阅读: [Google Play 发布流程](https://support.google.com/googleplay/android-developer/answer/9859348) · [Google Play Console 开发者后台](https://play.google.com/console/)
+
+**[App Store Connect](https://developer.apple.com/app-store-connect/)**
+
+创建应用记录并上传游戏构建后，可将版本分配给 TestFlight 内部或外部测试者。正式上线前准备商店页面，并提交选定构建审核。操作需要 Apple Developer Program 访问权限和相应账户角色。
+
+标签: `iOS` · `macOS` · `TestFlight` · `Publishing` · `Mobile games`. 资料审阅日期: 2026-11-26. 延伸阅读: [App Store Connect 发布流程](https://developer.apple.com/help/app-store-connect/get-started/app-store-connect-workflow/) · [TestFlight 测试版分发概览](https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview/)
+
+**[Poki for Developers](https://developers.poki.com/)**
+
+准备适配桌面、手机和平板的网页构建。申请试玩前，可用 Poki Inspector 检查 SDK 集成和技术要求。提交后先经过内容审核，公开发行还需满足 Poki 的质量要求并通过平台筛选。
+
+标签: `Browser games` · `HTML5` · `Publishing` · `Poki SDK` · `Playtesting`. 资料审阅日期: 2026-11-26. 延伸阅读: [向 Poki 提交网页游戏](https://developers.poki.com/guide/adding-your-game) · [Poki 技术与质量要求](https://developers.poki.com/guide/requirements-quality)
 
 </details>
 
@@ -1318,23 +1485,30 @@ Visual Details Matter in Atari 研究将扩散模型作为环境，让代理从�
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
-| [Genie 3 / Project Genie](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) · 2025 | 根据提示词生成可实时探索的交互视频世界。 | 工具与平台 | 需求规划 / 世界模型 |
-| [World Labs Marble](https://www.worldlabs.ai/blog/marble-world-model) · 2025 | 生成可持续导航的 3D 场景，支持 splat 与网格导出。 | 工具与平台 | 美术资产 / 场景 / 世界模型 |
+| [Tencent HY-World 2.0](https://github.com/Tencent-Hunyuan/HY-World-2.0) | 从文本或图像生成可漫游的 3D 场景，也能根据照片或视频重建空间。 | 工具与平台 | 美术资产 / 场景 / 世界模型 |
+| [Genie 3 / Project Genie](https://labs.google/fx/projectgenie) · 2025 | 根据提示词生成可实时探索的交互视频世界。 | 工具与平台 | 需求规划 / 世界模型 |
+| [World Labs Atlas](https://worldlabs.ai/atlas) · 2026 | 生成和重建可探索的 3D 环境，提供场景编辑和高斯泼溅转网格工具。 | 工具与平台 | 美术资产 / 场景 / 世界模型 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
 
-**[Genie 3 / Project Genie](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/)**
+**[Tencent HY-World 2.0](https://github.com/Tencent-Hunyuan/HY-World-2.0)**
 
-Google DeepMind 2025 年 8 月研究演示报告 720p、24 FPS 的交互世界，可保持数分钟一致性。独立的 Project Genie 原型将探索限制为 60 秒，当前帮助页要求可用地区内符合条件、年满 18 岁的个人 Google AI Ultra 账户。文档支持下载视频，但未确立可下载引擎源码、可导出关卡资产或确定性玩法规则。
+已发布的流程可生成可编辑网格和高斯泼溅场景，世界生成与重建使用各自的流程。官方世界生成指南建议至少使用四张 GPU，并通过单独的视觉语言模型服务规划相机轨迹。用作游戏关卡前，需导入、优化并验证生成场景。腾讯社区许可对模型与产物设有地区限制，覆盖范围排除欧盟、英国和韩国。
 
-标签: `interactive-video` · `neural-simulator` · `text-to-world` · `Google-DeepMind` · `hosted`. 资料审阅日期: 2026-10-19. 延伸阅读: [Project Genie 访问条件与限制](https://support.google.com/labs/answer/16875695?hl=en)
+标签: `Scene generation` · `3D reconstruction` · `Gaussian splats` · `3DGS` · `Meshes` · `World model`. 资料审阅日期: 2026-11-26. 延伸阅读: [项目概览与场景示例](https://3d-models.hunyuan.tencent.com/world/) · [世界生成流程与 GPU 要求](https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/main/hyworld2/worldgen/README.md) · [社区许可与地区限制](https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/main/License.txt)
 
-**[World Labs Marble](https://www.worldlabs.ai/blog/marble-world-model)**
+**[Genie 3 / Project Genie](https://labs.google/fx/projectgenie)**
 
-Marble 支持多模态世界创建，可导出 Gaussian splat、视觉网格和用于近似物理的碰撞网格，并沿相机路径渲染视频。相比纯视频续帧，它提供可交给下游引擎的空间资产，角色行为、任务逻辑与游戏循环仍需开发。所检查网页指南说明碰撞网格导出包含在 Standard 方案中，高质量带纹理 GLB 需要 Pro。
+在 Google Labs 中探索生成的视频世界。官方帮助说明，体验时长取决于模型和具体体验。符合条件的 Ultra 订阅用户可以使用，Pro 订阅用户可加入候补名单。使用者须年满 18 岁，并受每日用量限制。产品支持下载视频，可用于探索游戏环境与镜头创意。
 
-标签: `scene-generation` · `explicit-3d` · `Gaussian-splatting` · `mesh-export` · `hosted`. 资料审阅日期: 2026-10-19. 延伸阅读: [产品](https://marble.worldlabs.ai/) · [Web 应用网格导出](https://docs.worldlabs.ai/marble/export/mesh)
+标签: `interactive-video` · `neural-simulator` · `text-to-world` · `Google-DeepMind` · `hosted`. 资料审阅日期: 2026-11-26. 延伸阅读: [Genie 3 最初的研究演示](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) · [Project Genie 访问条件与限制](https://support.google.com/labs/answer/16875695?hl=en)
+
+**[World Labs Atlas](https://worldlabs.ai/atlas)**
+
+Atlas 接替 World Labs Marble。Chisel 用于灰盒搭建，Viewfinder 用于场景重建与相机路径，也可用 Atlas 开发者 API 串联脚本化工作流。将导出的空间资产接入引擎后，检查游戏中的比例、碰撞与渲染性能。World Labs 已宣布 Marble 及其 API 将于 2027 年 1 月 8 日停止服务。
+
+标签: `scene-generation` · `explicit-3d` · `Gaussian-splatting` · `mesh-export` · `hosted` · `Marble`. 资料审阅日期: 2026-11-26. 延伸阅读: [Atlas 网页应用](https://atlas.worldlabs.ai/) · [Atlas API 快速入门](https://docs.atlas.worldlabs.ai/quickstart) · [旧版 Marble 发布公告](https://www.worldlabs.ai/blog/marble-world-model)
 
 </details>
 
@@ -1344,7 +1518,7 @@ Marble 支持多模态世界创建，可导出 Gaussian splat、视觉网格和�
 - [引擎生态：文档、源码、测试与社区实践](../ecosystem/engines.md)
 - [面向 2D 和 3D 的 AI：评测版本、资产流水线与发布边界](../ecosystem/2d-3d-development.md)
 - [世界模型：代码状态、混合渲染、视频模拟与显式 3D](../ecosystem/world-models.md)
-- [实践指南：任务契约、资产导入、验证与复现](../guides/practical-guide.md)
+- [Three.js 原型：改变规则后复测同一条路线](../guides/practical-guide.md)
 
 ## 维护
 

@@ -1,10 +1,10 @@
-# Visual-feedback mechanisms for game-creation harnesses
+# Designing a visual feedback experiment
 
-The creator of [GothicVania Codex Demo](https://github.com/acatovic/gothicvania-codex-demo#implement---evaluate-cycle-is-the-key) describes a browser-testing loop that exposed a floating enemy and led to a gravity fix. That is a useful starting question for a visual-feedback system: which observations let a reviewer distinguish the defect from a jump, spawn animation or moving camera?
+In the GothicVania Codex Demo, the creator describes using browser tests to find a floating enemy and trace the fault to gravity. A single frame of an enemy above the floor could equally depict a jump. If the task is to detect a physics defect, specify the interval the reviewer needs to see: spawn, expected landing and movement afterwards. [Creator's development account](https://github.com/acatovic/gothicvania-codex-demo#implement---evaluate-cycle-is-the-key)
 
-For your own regression, record the same encounter before and after the change. Keep the input trace and inspect the approach, expected landing and subsequent movement. A selector that returns only a polished end frame has missed the evidence needed for this verdict. Mark the case insufficient when the relevant interval is absent, and retain the full recording for review.
+Start with recordings of both ordinary jumps and the fault. Annotate the landing interval on each full recording before running the selector. Compare uniform sampling with the proposed policy on the same recordings, at the same budget. Include every crop or follow-up frame the policy requested. Hide the policy identity from the reviewer.
 
-Compare uniform sampling with the proposed selector on the same recordings and inspection budget, counting exploratory crops and frames too. Have an independent reviewer check whether the selected evidence supports the stated diagnosis. Use the methods below to choose the intervention: retrieving a missed moment, enlarging a small object and retaining a past observation solve different problems. Add a new memory or critique loop only when it addresses the observed failure.
+Report separately how many faulty clips the selector covered with relevant frames, how often the reviewer correctly diagnosed the covered faults, and how often ordinary jumps were called faulty. Retain a category for insufficient evidence. A selector can retrieve the correct moment yet omit the approach needed to interpret it. Evaluate on held-out recordings after settling the budget and scoring rule.
 
 ## Choose the intervention before choosing the score
 

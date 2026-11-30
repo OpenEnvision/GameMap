@@ -294,7 +294,8 @@
     "classics": "Classic projects and ports",
     "woc_ecosystem": "World of ClaudeCraft-related candidates",
     "awesome": "Further discovery lists",
-    "discoveries_2026": "2026 discovery additions"
+    "discoveries_2026": "2026 discovery additions",
+    "supplemental": "GameMap source reviews"
   },
   "findings": [
     "[Cadle](https://github.com/Humpalumps/Cadle/blob/ea0da62549980816a6a27e08b75808b1f56d70e7/NOTICE) and World of ClaudeCraft distinguish code licenses from restricted media or branding. Public repository visibility is not blanket asset redistribution permission.",
@@ -10757,70 +10758,108 @@
       "requested_repo": "solaris-wm/solaris",
       "canonical_repo": "solaris-wm/solaris",
       "group": "discoveries_2026",
-      "checked_at": "2026-11-21",
+      "checked_at": "2026-11-29",
       "review_status": "source-reviewed",
       "inspection_scope": "metadata_and_readme_reviewed",
       "availability": "public_available",
       "disposition": "new-research",
-      "summary": "The first multiplayer video world model in Minecraft",
-      "license_note": "License evidence: Apache-2.0. Check the terms for assets and dependencies separately.",
-      "ai_note": "Indexed from a 2025-2026 game-AI survey reading list; no independent authorship audit.",
+      "summary": "A JAX implementation of the Solaris multiplayer video world model for Minecraft. It publishes training and inference code, a model-based cross-view consistency evaluator and instructions for obtaining checkpoints and evaluation data.",
+      "license_note": "Apache-2.0 covers the repository code. The linked model and evaluation dataset cards also declare Apache-2.0. Those declarations do not transfer rights in Minecraft or in separately licensed third-party material.",
+      "ai_note": "The source documents action-conditioned video synthesis and a vision-language model used as an evaluation judge. These functions are distinct from authorship of an executable Minecraft game.",
       "limitations": [
-        "GitHub metadata reviewed on 2026-11-21; source code was not installed, executed or reproduced.",
-        "Star counts, licence and activity reflect a point-in-time GitHub API response."
+        "The documented GPU inference configuration calls for at least 48 GB of GPU memory per sample. Training instructions target a TPU setup.",
+        "This review checked the code and artifact descriptions. It did not download the datasets or reproduce runtime and evaluation results."
       ],
       "source_urls": [
         "https://api.github.com/repos/solaris-wm/solaris",
-        "https://github.com/solaris-wm/solaris"
+        "https://github.com/solaris-wm/solaris/blob/3fc21fea0ae097db3c501a6cc3e466d875c890bf/README.md#L3-L54",
+        "https://github.com/solaris-wm/solaris/blob/3fc21fea0ae097db3c501a6cc3e466d875c890bf/README.md#L68-L76",
+        "https://github.com/solaris-wm/solaris/blob/3fc21fea0ae097db3c501a6cc3e466d875c890bf/LICENSE#L1-L9",
+        "https://huggingface.co/nyu-visionx/solaris",
+        "https://huggingface.co/datasets/nyu-visionx/solaris-eval-datasets"
       ],
       "maintainer": {
         "login": "solaris-wm",
-        "display_name_note": "GitHub repository owner login is verified; a personal display name was not separately queried.",
-        "owner_type": "User",
-        "url": "https://github.com/solaris-wm",
-        "display_name": null
+        "display_name": null,
+        "relationship": "Current GitHub repository owner",
+        "owner_type": "Organization",
+        "source_url": "https://api.github.com/repos/solaris-wm/solaris",
+        "url": "https://github.com/solaris-wm"
       },
-      "owner_type": "User",
+      "owner_type": "Organization",
       "archived": false,
       "is_fork": false,
       "existing_locations": [],
       "related_existing_entries": [],
       "related_repositories": [],
       "execution_validation": "not_run",
-      "revision": null,
-      "readme_blob_sha": null,
+      "revision": {
+        "kind": "commit",
+        "sha": "3fc21fea0ae097db3c501a6cc3e466d875c890bf",
+        "branch": "main",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "b989ef00bf5019ffa0bba88446eef66d0121eeec",
       "parent_repo": null,
-      "repository_id": null,
+      "repository_id": 1161285612,
       "alternative_repo": null,
       "alternative_url": null,
-      "metadata_scope": null
+      "metadata_scope": null,
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 3,
+          "line_end": 54,
+          "finding": "The README describes JAX inference, separate artifact downloads and the GPU memory requirement.",
+          "url": "https://github.com/solaris-wm/solaris/blob/3fc21fea0ae097db3c501a6cc3e466d875c890bf/README.md#L3-L54"
+        },
+        {
+          "path": "README.md",
+          "line_start": 68,
+          "line_end": 76,
+          "finding": "The documentation identifies the VLM evaluation implementation and FID output.",
+          "url": "https://github.com/solaris-wm/solaris/blob/3fc21fea0ae097db3c501a6cc3e466d875c890bf/README.md#L68-L76"
+        },
+        {
+          "path": "LICENSE",
+          "line_start": 1,
+          "line_end": 9,
+          "finding": "The repository includes Apache License version 2.0.",
+          "url": "https://github.com/solaris-wm/solaris/blob/3fc21fea0ae097db3c501a6cc3e466d875c890bf/LICENSE#L1-L9"
+        }
+      ]
     },
     {
       "requested_repo": "WenyiWU0111/RSIGame",
       "canonical_repo": "WenyiWU0111/RSIGame",
       "group": "discoveries_2026",
-      "checked_at": "2026-11-21",
+      "checked_at": "2026-11-29",
       "review_status": "source-reviewed",
       "inspection_scope": "metadata_and_readme_reviewed",
       "availability": "public_available",
       "disposition": "new-research",
-      "summary": "RSIGame: Autonomous agentic game development with recursive self-improvement",
-      "license_note": "License evidence: Apache-2.0. Check the terms for assets and dependencies separately.",
-      "ai_note": "Indexed from a 2025-2026 game-AI survey reading list; no independent authorship audit.",
+      "summary": "A Godot and Phaser game-revision framework that records play sessions, prioritizes one repair objective per round, replays checks and retains the highest-rated build. The repository publishes the development loop, configuration and scoring integration.",
+      "license_note": "Apache-2.0 applies to the repository code. The NOTICE identifies separate OpenGame and GameCraft-Bench checkouts. The repository license does not establish reuse terms for model outputs or example game assets.",
+      "ai_note": "Model-driven exploration, repair and verification are part of the published workflow. Releases document a repair-agent fork and separate model-provider configuration.",
       "limitations": [
-        "GitHub metadata reviewed on 2026-11-21; source code was not installed, executed or reproduced.",
-        "Star counts, licence and activity reflect a point-in-time GitHub API response."
+        "The documented setup uses a separate patched GameCraft-Bench checkout, the OpenGame-RSIGame repair agent, engine tooling and model credentials.",
+        "The README directs readers to separately hosted game bundles, scores and recordings. This review did not verify downloads or reproduce benchmark scores."
       ],
       "source_urls": [
         "https://api.github.com/repos/WenyiWU0111/RSIGame",
-        "https://github.com/WenyiWU0111/RSIGame"
+        "https://github.com/WenyiWU0111/RSIGame/blob/fb6d54ecba9dc989494c4dbcd67f9c883f2294a6/README.md#L79-L100",
+        "https://github.com/WenyiWU0111/RSIGame/blob/fb6d54ecba9dc989494c4dbcd67f9c883f2294a6/README.md#L102-L145",
+        "https://github.com/WenyiWU0111/RSIGame/blob/fb6d54ecba9dc989494c4dbcd67f9c883f2294a6/LICENSE#L1-L10",
+        "https://github.com/WenyiWU0111/RSIGame/blob/fb6d54ecba9dc989494c4dbcd67f9c883f2294a6/NOTICE#L1-L9",
+        "https://arxiv.org/abs/2609.39045"
       ],
       "maintainer": {
         "login": "WenyiWU0111",
-        "display_name_note": "GitHub repository owner login is verified; a personal display name was not separately queried.",
+        "display_name": null,
+        "relationship": "Current GitHub repository owner",
         "owner_type": "User",
-        "url": "https://github.com/WenyiWU0111",
-        "display_name": null
+        "source_url": "https://api.github.com/repos/WenyiWU0111/RSIGame",
+        "url": "https://github.com/WenyiWU0111"
       },
       "owner_type": "User",
       "archived": false,
@@ -10829,13 +10868,48 @@
       "related_existing_entries": [],
       "related_repositories": [],
       "execution_validation": "not_run",
-      "revision": null,
-      "readme_blob_sha": null,
+      "revision": {
+        "kind": "commit",
+        "sha": "fb6d54ecba9dc989494c4dbcd67f9c883f2294a6",
+        "branch": "main",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "7798a3f6b6b6e5e8d247f8c0ab55b85c89553f99",
       "parent_repo": null,
-      "repository_id": null,
+      "repository_id": 1393975337,
       "alternative_repo": null,
       "alternative_url": null,
-      "metadata_scope": null
+      "metadata_scope": null,
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 79,
+          "line_end": 100,
+          "finding": "The README describes the exploration-to-verification loop and retention of the best build.",
+          "url": "https://github.com/WenyiWU0111/RSIGame/blob/fb6d54ecba9dc989494c4dbcd67f9c883f2294a6/README.md#L79-L100"
+        },
+        {
+          "path": "README.md",
+          "line_start": 102,
+          "line_end": 145,
+          "finding": "The installation configures the benchmark, repair agent and engine dependencies separately.",
+          "url": "https://github.com/WenyiWU0111/RSIGame/blob/fb6d54ecba9dc989494c4dbcd67f9c883f2294a6/README.md#L102-L145"
+        },
+        {
+          "path": "LICENSE",
+          "line_start": 1,
+          "line_end": 10,
+          "finding": "Apache License version 2.0 is supplied for repository code.",
+          "url": "https://github.com/WenyiWU0111/RSIGame/blob/fb6d54ecba9dc989494c4dbcd67f9c883f2294a6/LICENSE#L1-L10"
+        },
+        {
+          "path": "NOTICE",
+          "line_start": 1,
+          "line_end": 9,
+          "finding": "The NOTICE distinguishes installed upstream code from the patches distributed here.",
+          "url": "https://github.com/WenyiWU0111/RSIGame/blob/fb6d54ecba9dc989494c4dbcd67f9c883f2294a6/NOTICE#L1-L9"
+        }
+      ]
     },
     {
       "requested_repo": "jefferysha0627/agent-office-3d",
@@ -10881,45 +10955,71 @@
     },
     {
       "requested_repo": "Jimntu/GameDirector_code",
-      "canonical_repo": "Jimntu/GameDirector_code",
+      "canonical_repo": "YeyingLab/GameDirector",
       "group": "discoveries_2026",
-      "checked_at": "2026-11-21",
+      "checked_at": "2026-11-29",
       "review_status": "source-reviewed",
       "inspection_scope": "metadata_and_readme_reviewed",
       "availability": "public_available",
-      "disposition": "new-research",
-      "summary": "GameDirector: Decoupling Gameplay Logic from Rendering for Player-Configurable Game World Models",
-      "license_note": "No license recorded in GitHub metadata; check the repository notice before reuse.",
-      "ai_note": "Indexed from a 2025-2026 game-AI survey reading list; no independent authorship audit.",
+      "disposition": "qualified",
+      "summary": "A research implementation that maintains explicit combat state while a separate model renders video. Frame-based hit and spatial estimators update the state, and a local planner selects and validates boss actions against the configured rules.",
+      "license_note": "No project-wide license was identified for the source repository. The published checkpoints declare Apache-2.0, and the released gameplay training data is limited to research use under separate terms.",
+      "ai_note": "The published system uses learned hit and spatial estimators, a Gemma-based action planner and a video model. Runtime setup and licenses differ across components.",
       "limitations": [
-        "GitHub metadata reviewed on 2026-11-21; source code was not installed, executed or reproduced.",
-        "Star counts, licence and activity reflect a point-in-time GitHub API response."
+        "The original GitHub path redirects to YeyingLab/GameDirector. Research keeps the original ledger identifier and links to the current repository.",
+        "The author lists roughly 55 GB of runtime downloads. The released training set covers two of the three game domains behind the checkpoints."
       ],
       "source_urls": [
-        "https://api.github.com/repos/Jimntu/GameDirector_code",
-        "https://github.com/Jimntu/GameDirector_code"
+        "https://api.github.com/repos/YeyingLab/GameDirector",
+        "https://github.com/YeyingLab/GameDirector/blob/7ff62e19937df83bbafa618a045d0e5d4de07999/README.md#L26-L50",
+        "https://github.com/YeyingLab/GameDirector/blob/7ff62e19937df83bbafa618a045d0e5d4de07999/model/README.md#L1-L31",
+        "https://github.com/Jimntu/GameDirector_code",
+        "https://huggingface.co/onepiece1999/GameDirector",
+        "https://huggingface.co/datasets/onepiece1999/GameDirector-Training-Data#terms"
       ],
       "maintainer": {
-        "login": "Jimntu",
-        "display_name_note": "GitHub repository owner login is verified; a personal display name was not separately queried.",
-        "owner_type": "User",
-        "url": "https://github.com/Jimntu",
-        "display_name": null
+        "login": "YeyingLab",
+        "display_name": null,
+        "relationship": "Current GitHub repository owner",
+        "owner_type": "Organization",
+        "source_url": "https://api.github.com/repos/YeyingLab/GameDirector",
+        "url": "https://github.com/YeyingLab"
       },
-      "owner_type": "User",
+      "owner_type": "Organization",
       "archived": false,
       "is_fork": false,
       "existing_locations": [],
       "related_existing_entries": [],
       "related_repositories": [],
       "execution_validation": "not_run",
-      "revision": null,
-      "readme_blob_sha": null,
+      "revision": {
+        "kind": "commit",
+        "sha": "7ff62e19937df83bbafa618a045d0e5d4de07999",
+        "branch": "main",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "2c5f57dce520aa4a7076a99c160a6f0e854643c8",
       "parent_repo": null,
-      "repository_id": null,
+      "repository_id": 1414074683,
       "alternative_repo": null,
       "alternative_url": null,
-      "metadata_scope": null
+      "metadata_scope": "GitHub redirects the requested repository to YeyingLab/GameDirector. Repository ID 1414074683 identifies the destination.",
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 26,
+          "line_end": 50,
+          "finding": "The author documents explicit combat rules coupled to a separate video renderer.",
+          "url": "https://github.com/YeyingLab/GameDirector/blob/7ff62e19937df83bbafa618a045d0e5d4de07999/README.md#L26-L50"
+        },
+        {
+          "path": "model/README.md",
+          "line_start": 1,
+          "line_end": 31,
+          "finding": "The setup page lists three checkpoint families and identifies the approximate runtime download size.",
+          "url": "https://github.com/YeyingLab/GameDirector/blob/7ff62e19937df83bbafa618a045d0e5d4de07999/model/README.md#L1-L31"
+        }
+      ]
     },
     {
       "requested_repo": "melonjs/melonJS",
@@ -11177,43 +11277,73 @@
       "requested_repo": "freeciv/freeciv-web",
       "canonical_repo": "freeciv/freeciv-web",
       "group": "discoveries_2026",
-      "checked_at": "2026-11-21",
+      "checked_at": "2026-11-29",
       "review_status": "source-reviewed",
       "inspection_scope": "metadata_and_readme_reviewed",
       "availability": "public_available",
       "disposition": "qualified",
-      "summary": "Freeciv-web is an Open Source strategy game implemented in HTML5 and WebGL, which can be played online against other players, or in single player mode against AI opponents.",
-      "license_note": "No license recorded in GitHub metadata; check the repository notice before reuse.",
-      "ai_note": "Indexed from a 2026 GitHub repository search for browser games, engines and game-AI tooling; no independent authorship audit.",
+      "summary": "A browser client and server integration for Freeciv, with isometric HTML5 and Three.js WebGL views. A Java web application and Python WebSocket proxy connect browser sessions to the upstream Freeciv C server.",
+      "license_note": "AGPL-3.0 applies to the Freeciv-web client, and GPL applies to the upstream Freeciv C server. Consult component and media notices for other parts of the stack.",
+      "ai_note": "The README documents in-game computer opponents. It does not attribute development of the client to generative AI.",
       "limitations": [
-        "GitHub metadata reviewed on 2026-11-21; source code was not installed, executed or reproduced.",
-        "Star counts, licence and activity reflect a point-in-time GitHub API response."
+        "The repository lists community deployments and documents a local server setup. Neither deployment access nor the multi-service build was verified by executing it."
       ],
       "source_urls": [
         "https://api.github.com/repos/freeciv/freeciv-web",
-        "https://github.com/freeciv/freeciv-web"
+        "https://github.com/freeciv/freeciv-web/blob/c19ce060fadc99663f8aba3652ca94b07174467c/README.md#L7-L18",
+        "https://github.com/freeciv/freeciv-web/blob/c19ce060fadc99663f8aba3652ca94b07174467c/README.md#L27-L44",
+        "https://github.com/freeciv/freeciv-web/blob/c19ce060fadc99663f8aba3652ca94b07174467c/LICENSE.txt#L1-L22"
       ],
       "maintainer": {
         "login": "freeciv",
-        "display_name_note": "GitHub repository owner login is verified; a personal display name was not separately queried.",
-        "owner_type": "User",
-        "url": "https://github.com/freeciv",
-        "display_name": null
+        "display_name": null,
+        "relationship": "Current GitHub repository owner",
+        "owner_type": "Organization",
+        "source_url": "https://api.github.com/repos/freeciv/freeciv-web",
+        "url": "https://github.com/freeciv"
       },
-      "owner_type": "User",
+      "owner_type": "Organization",
       "archived": false,
       "is_fork": false,
       "existing_locations": [],
       "related_existing_entries": [],
       "related_repositories": [],
       "execution_validation": "not_run",
-      "revision": null,
-      "readme_blob_sha": null,
+      "revision": {
+        "kind": "commit",
+        "sha": "c19ce060fadc99663f8aba3652ca94b07174467c",
+        "branch": "develop",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "5620055956ea2144456c9b594f3634ff7d3cf1a7",
       "parent_repo": null,
-      "repository_id": null,
+      "repository_id": 10426059,
       "alternative_repo": null,
       "alternative_url": null,
-      "metadata_scope": null
+      "metadata_scope": null,
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 7,
+          "line_end": 18,
+          "finding": "The project describes two browser clients and distinguishes the client and server licenses.",
+          "url": "https://github.com/freeciv/freeciv-web/blob/c19ce060fadc99663f8aba3652ca94b07174467c/README.md#L7-L18"
+        },
+        {
+          "path": "README.md",
+          "line_start": 27,
+          "line_end": 44,
+          "finding": "The architecture identifies the Java web application, upstream C server, proxy and game mode services.",
+          "url": "https://github.com/freeciv/freeciv-web/blob/c19ce060fadc99663f8aba3652ca94b07174467c/README.md#L27-L44"
+        },
+        {
+          "path": "LICENSE.txt",
+          "line_start": 1,
+          "line_end": 22,
+          "finding": "The license file states different terms for the C server and web client and includes the AGPL version 3 text.",
+          "url": "https://github.com/freeciv/freeciv-web/blob/c19ce060fadc99663f8aba3652ca94b07174467c/LICENSE.txt#L1-L22"
+        }
+      ]
     },
     {
       "requested_repo": "wellingfeng/UltraGameStudio",
@@ -11891,43 +12021,65 @@
       "requested_repo": "piqnt/stage.js",
       "canonical_repo": "piqnt/stage.js",
       "group": "discoveries_2026",
-      "checked_at": "2026-11-21",
+      "checked_at": "2026-11-29",
       "review_status": "source-reviewed",
       "inspection_scope": "metadata_and_readme_reviewed",
       "availability": "public_available",
       "disposition": "qualified",
-      "summary": "2D HTML5 rendering and layout engine for game development",
-      "license_note": "No license recorded in GitHub metadata; check the repository notice before reuse.",
-      "ai_note": "Indexed from a 2026 GitHub repository search for browser games, engines and game-AI tooling; no independent authorship audit.",
+      "summary": "A 2D Canvas rendering and layout library for web and mobile games. It provides a component tree, pointer-event dispatch, texture atlases, sprite loading and layout transitions.",
+      "license_note": "MIT applies to the Stage.js software and associated documentation under LICENSE.md. Review any third-party assets or dependencies separately.",
+      "ai_note": "The project README describes a rendering and layout library and does not document AI-assisted development.",
       "limitations": [
-        "GitHub metadata reviewed on 2026-11-21; source code was not installed, executed or reproduced.",
-        "Star counts, licence and activity reflect a point-in-time GitHub API response."
+        "Rendering and UI features are documented in the repository. Browser behavior and example builds were not exercised."
       ],
       "source_urls": [
         "https://api.github.com/repos/piqnt/stage.js",
-        "https://github.com/piqnt/stage.js"
+        "https://github.com/piqnt/stage.js/blob/2535352e89cdbdcbee85e3a04931afbc799e0d95/README.md#L3-L22",
+        "https://github.com/piqnt/stage.js/blob/2535352e89cdbdcbee85e3a04931afbc799e0d95/LICENSE.md#L1-L15"
       ],
       "maintainer": {
         "login": "piqnt",
-        "display_name_note": "GitHub repository owner login is verified; a personal display name was not separately queried.",
-        "owner_type": "User",
-        "url": "https://github.com/piqnt",
-        "display_name": null
+        "display_name": null,
+        "relationship": "Current GitHub repository owner",
+        "owner_type": "Organization",
+        "source_url": "https://api.github.com/repos/piqnt/stage.js",
+        "url": "https://github.com/piqnt"
       },
-      "owner_type": "User",
+      "owner_type": "Organization",
       "archived": false,
       "is_fork": false,
       "existing_locations": [],
       "related_existing_entries": [],
       "related_repositories": [],
       "execution_validation": "not_run",
-      "revision": null,
-      "readme_blob_sha": null,
+      "revision": {
+        "kind": "commit",
+        "sha": "2535352e89cdbdcbee85e3a04931afbc799e0d95",
+        "branch": "main",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "8bd98730afd7a637a0f9885114197e00ae43d1a5",
       "parent_repo": null,
-      "repository_id": null,
+      "repository_id": 14096024,
       "alternative_repo": null,
       "alternative_url": null,
-      "metadata_scope": null
+      "metadata_scope": null,
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 3,
+          "line_end": 22,
+          "finding": "The README documents Canvas rendering, pointer events, texture atlases and the component tree.",
+          "url": "https://github.com/piqnt/stage.js/blob/2535352e89cdbdcbee85e3a04931afbc799e0d95/README.md#L3-L22"
+        },
+        {
+          "path": "LICENSE.md",
+          "line_start": 1,
+          "line_end": 15,
+          "finding": "The project license explicitly grants MIT terms.",
+          "url": "https://github.com/piqnt/stage.js/blob/2535352e89cdbdcbee85e3a04931afbc799e0d95/LICENSE.md#L1-L15"
+        }
+      ]
     },
     {
       "requested_repo": "ad044/lainTSX",
@@ -12227,43 +12379,1386 @@
       "requested_repo": "MageStudio/Mage",
       "canonical_repo": "MageStudio/Mage",
       "group": "discoveries_2026",
-      "checked_at": "2026-11-21",
+      "checked_at": "2026-11-29",
       "review_status": "source-reviewed",
       "inspection_scope": "metadata_and_readme_reviewed",
       "availability": "public_available",
       "disposition": "new-research",
-      "summary": "Mage is a 3D Game Engine, built on top of THREE.js. It features Unity-like scripting, AMMO.js powered physics workers, an Infernojs powered UI and a clean API. Under (very) active development.",
-      "license_note": "No license recorded in GitHub metadata; check the repository notice before reuse.",
-      "ai_note": "Indexed from a 2026 GitHub repository search for browser games, engines and game-AI tooling; no independent authorship audit.",
+      "summary": "A Three.js engine library with URL-routed levels, a per-frame scene loop and an Ammo.js physics worker. Its architecture guide documents asset import and export, level lifecycle and the message boundary between rendering and simulation.",
+      "license_note": "BSD-3-Clause is declared in package.json and supported by the repository LICENSE. Third-party vendor code keeps its original licenses.",
+      "ai_note": "The repository contains contributor guidance for coding agents. The inspected sources do not attribute the engine implementation or a particular shipped asset to an AI model.",
       "limitations": [
-        "GitHub metadata reviewed on 2026-11-21; source code was not installed, executed or reproduced.",
-        "Star counts, licence and activity reflect a point-in-time GitHub API response."
+        "The inspected package manifest reports version 4.1.2. Package publication, target-platform compatibility and physics behavior were not tested.",
+        "The worker boundary is documented in the repository architecture. Embedded dependencies and sample assets need their own rights checks."
       ],
       "source_urls": [
         "https://api.github.com/repos/MageStudio/Mage",
-        "https://github.com/MageStudio/Mage"
+        "https://github.com/MageStudio/Mage/blob/e6e02aed21a5bf01ccca8fa629ab87a5723b9b58/ARCHITECTURE.md#L3-L22",
+        "https://github.com/MageStudio/Mage/blob/e6e02aed21a5bf01ccca8fa629ab87a5723b9b58/package.json#L1-L34",
+        "https://github.com/MageStudio/Mage/blob/e6e02aed21a5bf01ccca8fa629ab87a5723b9b58/LICENSE#L1-L16",
+        "https://github.com/MageStudio/Mage/blob/e6e02aed21a5bf01ccca8fa629ab87a5723b9b58/README.md#L51-L56",
+        "https://github.com/MageStudio/Mage/blob/e6e02aed21a5bf01ccca8fa629ab87a5723b9b58/CLAUDE.md"
       ],
       "maintainer": {
         "login": "MageStudio",
-        "display_name_note": "GitHub repository owner login is verified; a personal display name was not separately queried.",
-        "owner_type": "User",
-        "url": "https://github.com/MageStudio",
-        "display_name": null
+        "display_name": null,
+        "relationship": "Current GitHub repository owner",
+        "owner_type": "Organization",
+        "source_url": "https://api.github.com/repos/MageStudio/Mage",
+        "url": "https://github.com/MageStudio"
       },
-      "owner_type": "User",
+      "owner_type": "Organization",
       "archived": false,
       "is_fork": false,
       "existing_locations": [],
       "related_existing_entries": [],
       "related_repositories": [],
       "execution_validation": "not_run",
-      "revision": null,
-      "readme_blob_sha": null,
+      "revision": {
+        "kind": "commit",
+        "sha": "e6e02aed21a5bf01ccca8fa629ab87a5723b9b58",
+        "branch": "master",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "0b960f932245419feee4479be869ddc265e91948",
       "parent_repo": null,
-      "repository_id": null,
+      "repository_id": 23678719,
       "alternative_repo": null,
       "alternative_url": null,
-      "metadata_scope": null
+      "metadata_scope": null,
+      "source_evidence": [
+        {
+          "path": "ARCHITECTURE.md",
+          "line_start": 3,
+          "line_end": 22,
+          "finding": "The architecture describes hash-routed levels, the frame loop, and a separate Ammo.js worker.",
+          "url": "https://github.com/MageStudio/Mage/blob/e6e02aed21a5bf01ccca8fa629ab87a5723b9b58/ARCHITECTURE.md#L3-L22"
+        },
+        {
+          "path": "package.json",
+          "line_start": 1,
+          "line_end": 34,
+          "finding": "The package manifest records the version, entry point, build scripts and BSD-3-Clause declaration.",
+          "url": "https://github.com/MageStudio/Mage/blob/e6e02aed21a5bf01ccca8fa629ab87a5723b9b58/package.json#L1-L34"
+        },
+        {
+          "path": "LICENSE",
+          "line_start": 1,
+          "line_end": 16,
+          "finding": "The source license contains the three redistribution and endorsement clauses.",
+          "url": "https://github.com/MageStudio/Mage/blob/e6e02aed21a5bf01ccca8fa629ab87a5723b9b58/LICENSE#L1-L16"
+        },
+        {
+          "path": "README.md",
+          "line_start": 51,
+          "line_end": 56,
+          "finding": "The README identifies separate licensing for third-party vendor software.",
+          "url": "https://github.com/MageStudio/Mage/blob/e6e02aed21a5bf01ccca8fa629ab87a5723b9b58/README.md#L51-L56"
+        }
+      ]
+    },
+    {
+      "requested_repo": "CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball",
+      "canonical_repo": "CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "metadata_and_readme_reviewed",
+      "availability": "public_available",
+      "disposition": "new-research",
+      "summary": "Text2BT turns natural-language instructions into Unity character behavior trees and tests them in a DodgeBall environment. The release includes the editor agent, task definitions, experiment automation and match-analysis scripts.",
+      "license_note": "MIT applies to original project code and Apache-2.0 applies to the bundled Unity ML-Agents DodgeBall environment. Other dependencies retain their respective licenses.",
+      "ai_note": "A model-backed editor agent creates behavior-tree JSON and can generate C# nodes when enabled. The environment executes the resulting trees.",
+      "limitations": [
+        "The paper experiments require Unity and credentials for a supported model provider. Inclusion documents the release rather than reproducing the authors’ results.",
+        "The benchmark concerns behavior in one competitive dodgeball environment. A valid tree structure alone does not verify framewise behavior."
+      ],
+      "source_urls": [
+        "https://api.github.com/repos/CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball",
+        "https://github.com/CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball/blob/4e510588fac8f230eafc8c7783a9d9c21bb6d7bb/README.md#L9-L25",
+        "https://github.com/CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball/blob/4e510588fac8f230eafc8c7783a9d9c21bb6d7bb/LICENSE#L26-L36",
+        "https://github.com/CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball/blob/4e510588fac8f230eafc8c7783a9d9c21bb6d7bb/THIRD_PARTY_LICENSES.md#L15-L28",
+        "https://ieeexplore.ieee.org/abstract/document/11778759"
+      ],
+      "revision": {
+        "kind": "commit",
+        "sha": "4e510588fac8f230eafc8c7783a9d9c21bb6d7bb",
+        "branch": "work",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "38d7b6e014e58bd5a93e3307faed872d4d9ab6dd",
+      "maintainer": {
+        "login": "CyberAgentGameEntertainment",
+        "display_name": null,
+        "relationship": "GitHub repository owner",
+        "owner_type": "Organization",
+        "source_url": "https://api.github.com/repos/CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball",
+        "url": "https://github.com/CyberAgentGameEntertainment"
+      },
+      "owner_type": "Organization",
+      "archived": false,
+      "is_fork": false,
+      "parent_repo": null,
+      "repository_id": 1278953931,
+      "existing_locations": [],
+      "related_existing_entries": [
+        {
+          "id": "paper-doi-10-1109-cog67430-2026-11778759",
+          "path": "/papers/paper-doi-10-1109-cog67430-2026-11778759/",
+          "relationship": "Companion paper",
+          "note": "The paper compares different behavior authoring settings and documents runtime failure modes."
+        }
+      ],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": null,
+      "execution_validation": "not_run",
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 9,
+          "line_end": 25,
+          "finding": "The Unity project, editor-side generator, prompts, experiment runner and result tables are included.",
+          "url": "https://github.com/CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball/blob/4e510588fac8f230eafc8c7783a9d9c21bb6d7bb/README.md#L9-L25"
+        },
+        {
+          "path": "LICENSE",
+          "line_start": 26,
+          "line_end": 36,
+          "finding": "The license distinguishes original MIT code from the Apache-licensed Unity environment.",
+          "url": "https://github.com/CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball/blob/4e510588fac8f230eafc8c7783a9d9c21bb6d7bb/LICENSE#L26-L36"
+        },
+        {
+          "path": "THIRD_PARTY_LICENSES.md",
+          "line_start": 15,
+          "line_end": 28,
+          "finding": "The third-party notice identifies the vendored Unity DodgeBall environment and its upstream terms.",
+          "url": "https://github.com/CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball/blob/4e510588fac8f230eafc8c7783a9d9c21bb6d7bb/THIRD_PARTY_LICENSES.md#L15-L28"
+        }
+      ]
+    },
+    {
+      "requested_repo": "Preponderous-Software/playtester",
+      "canonical_repo": "Preponderous-Software/playtester",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "Repository metadata, pinned README, license, and linked project documentation inspected",
+      "availability": "public_available",
+      "disposition": "new-research",
+      "summary": "Python playtest toolkit that runs game sessions in parallel, captures screen and input evidence, and merges structured observations into a single report.",
+      "license_note": "MIT for repository software. External games referenced by profiles retain their own terms.",
+      "ai_note": "External agents such as Claude Code subagents can drive sessions. The maintainer also discloses AI assistance with the toolkit’s code and documentation.",
+      "limitations": [
+        "The virtual-display workflow uses Linux or WSL2 with Xvfb and input/capture tools. Each game needs a profile, and richer state and event telemetry requires an optional game probe.",
+        "The separate experimental screenshot-to-action loop has a mocked decision engine. The author’s v0.2.0 release describes its own release checks."
+      ],
+      "source_urls": [
+        "https://github.com/Preponderous-Software/playtester",
+        "https://github.com/Preponderous-Software/playtester/blob/5906429f63fcb7f33efc487da8e009a45473e532/README.md",
+        "https://github.com/Preponderous-Software/playtester/blob/5906429f63fcb7f33efc487da8e009a45473e532/LICENSE",
+        "https://github.com/Preponderous-Software/playtester/blob/5906429f63fcb7f33efc487da8e009a45473e532/docs/AGENT_PLAYTESTING.md",
+        "https://github.com/Preponderous-Software/playtester/releases/tag/v0.2.0"
+      ],
+      "revision": {
+        "kind": "commit",
+        "sha": "5906429f63fcb7f33efc487da8e009a45473e532",
+        "branch": "main",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "9b486dd4d4cd02e0d47cf37529c7750fa95f7523",
+      "maintainer": {
+        "login": "Preponderous-Software",
+        "display_name": "Daniel McCoy Stephenson",
+        "source_url": "https://github.com/Preponderous-Software",
+        "relationship": "Maintainer credited in project sources"
+      },
+      "owner_type": "Organization",
+      "archived": false,
+      "is_fork": null,
+      "parent_repo": null,
+      "repository_id": "1124309982",
+      "existing_locations": [],
+      "related_existing_entries": [],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": null,
+      "execution_validation": "not_run"
+    },
+    {
+      "requested_repo": "youichi-uda/godot-qa",
+      "canonical_repo": "youichi-uda/godot-qa",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "Repository metadata, pinned README, license, and linked project documentation inspected",
+      "availability": "public_available",
+      "disposition": "new-research",
+      "summary": "Standalone Godot 4 runner for scripted input replay, node and text assertions, screenshot baselines, and JUnit reports in CI.",
+      "license_note": "MIT for the repository runner and accompanying software.",
+      "ai_note": "The runner executes authored JSON scenarios. Its format is shared with the author’s Godot MCP Pro integration, which can be used to draft and run scenarios with coding assistants.",
+      "limitations": [
+        "Logic assertions can run headlessly. Screenshot comparison requires a rendering context and a matching reference image.",
+        "The runner expects explicit test scenarios and assertions. It does not discover test paths or gameplay defects autonomously."
+      ],
+      "source_urls": [
+        "https://github.com/youichi-uda/godot-qa",
+        "https://github.com/youichi-uda/godot-qa/blob/de2dad3f1a31ea3ad19dfd03132a562f4559a258/README.md",
+        "https://github.com/youichi-uda/godot-qa/blob/de2dad3f1a31ea3ad19dfd03132a562f4559a258/LICENSE",
+        "https://github.com/youichi-uda/godot-qa/blob/de2dad3f1a31ea3ad19dfd03132a562f4559a258/addons/godot_qa/runner.gd"
+      ],
+      "revision": {
+        "kind": "commit",
+        "sha": "de2dad3f1a31ea3ad19dfd03132a562f4559a258",
+        "branch": "master",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "9b11c143631e1d2ec4472528327abf6ecfae80ec",
+      "maintainer": {
+        "login": "youichi-uda",
+        "display_name": "Youichi Uda",
+        "source_url": "https://github.com/youichi-uda",
+        "relationship": "Maintainer credited in project sources"
+      },
+      "owner_type": "User",
+      "archived": false,
+      "is_fork": null,
+      "parent_repo": null,
+      "repository_id": "1290843620",
+      "existing_locations": [],
+      "related_existing_entries": [],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": null,
+      "execution_validation": "not_run"
+    },
+    {
+      "requested_repo": "pzy2000/State_Portal",
+      "canonical_repo": "pzy2000/State_Portal",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "Repository metadata, pinned README, license, and linked project documentation inspected",
+      "availability": "public_available",
+      "disposition": "qualified",
+      "summary": "StatePortal synthesizes replayable checkpoints for deep-state tests, including game scenarios, and checks both program state and rendered output.",
+      "license_note": "MIT covers repository code. Target applications and baseline submodules retain their own licenses.",
+      "ai_note": "An agent reads source and a functional test description to formulate a checkpoint. A per-application hook restores it, and evaluation combines state assertions with a vision-language judge.",
+      "limitations": [
+        "DeepStateBench reports 61 tasks across 10 interactive applications, including games. The public checkout exposes 46 runnable task definitions because the sources for two browser games and their 15 tasks are withheld.",
+        "Native background runners rely on macOS window APIs. The browser subset can be run on Linux and macOS with the documented dependencies."
+      ],
+      "source_urls": [
+        "https://github.com/pzy2000/State_Portal",
+        "https://github.com/pzy2000/State_Portal/blob/68e6b67567dabd76ce16eb0259464fb119db354a/README.md",
+        "https://github.com/pzy2000/State_Portal/blob/68e6b67567dabd76ce16eb0259464fb119db354a/LICENSE",
+        "https://github.com/pzy2000/State_Portal/blob/68e6b67567dabd76ce16eb0259464fb119db354a/.gitmodules",
+        "https://github.com/pzy2000/State_Portal/blob/68e6b67567dabd76ce16eb0259464fb119db354a/docs/runtimes.md",
+        "https://arxiv.org/abs/2611.23257"
+      ],
+      "revision": {
+        "kind": "commit",
+        "sha": "68e6b67567dabd76ce16eb0259464fb119db354a",
+        "branch": "main",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "c822d84470c9ef01bcca9cf8382121f9f5c7dcfc",
+      "maintainer": {
+        "login": "pzy2000",
+        "display_name": null,
+        "source_url": "https://github.com/pzy2000",
+        "relationship": "GitHub repository owning account"
+      },
+      "owner_type": "User",
+      "archived": false,
+      "is_fork": null,
+      "parent_repo": null,
+      "repository_id": "1394567261",
+      "existing_locations": [],
+      "related_existing_entries": [],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": null,
+      "execution_validation": "not_run"
+    },
+    {
+      "requested_repo": "game2player/Game2Player",
+      "canonical_repo": "game2player/Game2Player",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "Repository metadata, pinned README, license, and linked project documentation inspected",
+      "availability": "public_available",
+      "disposition": "new-research",
+      "summary": "Game2Player adapts web games for state-verified tasks and gathers gameplay from coding and vision-language agents. The PlayerBench installer targets 50 held-out games and 287 tasks.",
+      "license_note": "Apache-2.0 covers the project code and its two self-authored PlayerBench games. Upstream games, their assets, and bundled third-party tools retain their own terms.",
+      "ai_note": "A coding agent adapts games and implements state-reading policies. A separate vision-language player acts from screenshots and can report failures for repair.",
+      "limitations": [
+        "PlayerBench fetches third-party games from pinned upstream sources, verifies checksums, and applies local adapters. Third-party game builds are not included in this repository.",
+        "The project publishes model cards and installer instructions. The main README still marks the training trajectory dataset as forthcoming."
+      ],
+      "source_urls": [
+        "https://github.com/game2player/Game2Player",
+        "https://github.com/game2player/Game2Player/blob/ea62b0db14efd2a85d30240d7b89dc36077a91fa/README.md",
+        "https://github.com/game2player/Game2Player/blob/ea62b0db14efd2a85d30240d7b89dc36077a91fa/LICENSE",
+        "https://github.com/game2player/Game2Player/blob/ea62b0db14efd2a85d30240d7b89dc36077a91fa/THIRD_PARTY_NOTICES.md",
+        "https://github.com/game2player/Game2Player/blob/ea62b0db14efd2a85d30240d7b89dc36077a91fa/benchmark/playerbench/README.md",
+        "https://game2player.github.io/"
+      ],
+      "revision": {
+        "kind": "commit",
+        "sha": "ea62b0db14efd2a85d30240d7b89dc36077a91fa",
+        "branch": "main",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "ed7352b3927dc1a805ed6f056cb1328a67c87232",
+      "maintainer": {
+        "login": "game2player",
+        "display_name": null,
+        "source_url": "https://github.com/game2player",
+        "relationship": "GitHub repository owning account"
+      },
+      "owner_type": "Organization",
+      "archived": false,
+      "is_fork": null,
+      "parent_repo": null,
+      "repository_id": "1437897974",
+      "existing_locations": [],
+      "related_existing_entries": [
+        {
+          "id": "paper-arxiv-2611-24154",
+          "path": "/papers/paper-arxiv-2611-24154/",
+          "relationship": "Research paper",
+          "note": "The paper reports the method and measurements. This record covers the public implementation and PlayerBench installation model."
+        }
+      ],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": null,
+      "execution_validation": "not_run"
+    },
+    {
+      "requested_repo": "THUSI-Lab/GameDojo",
+      "canonical_repo": "THUSI-Lab/GameDojo",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "Repository metadata, pinned README, license, and linked project documentation inspected",
+      "availability": "public_available",
+      "disposition": "qualified",
+      "summary": "Evaluation and training harness for 120 boss encounters in 20 reconstructed game environments, with real-time or paused play and computer-use or semantic controls.",
+      "license_note": "The GameDojo Non-Commercial Research License 1.0 applies to original project materials. It grants no rights in the original games or other third-party components.",
+      "ai_note": "The authors use coding agents to reconstruct games and write scripts for trajectory collection. The release includes a PPO example and supports external vision-language players.",
+      "limitations": [
+        "The shared harness is on GitHub. Matching game runtimes must be fetched separately from the official Hugging Face environment bundle.",
+        "The Hugging Face viewer lists public game recordings with replay links. The repository still lists the complete 600-hour trajectory corpus as pending."
+      ],
+      "source_urls": [
+        "https://github.com/THUSI-Lab/GameDojo",
+        "https://github.com/THUSI-Lab/GameDojo/blob/9c35b158251e2e8f2bdb845990db563a947cec43/README.md",
+        "https://github.com/THUSI-Lab/GameDojo/blob/9c35b158251e2e8f2bdb845990db563a947cec43/LICENSE",
+        "https://github.com/THUSI-Lab/GameDojo/blob/9c35b158251e2e8f2bdb845990db563a947cec43/THIRD_PARTY_NOTICES.md",
+        "https://huggingface.co/datasets/THUSI-Lab/GameDojo",
+        "https://huggingface.co/THUSI-Lab/GameDojo-4B"
+      ],
+      "revision": {
+        "kind": "commit",
+        "sha": "9c35b158251e2e8f2bdb845990db563a947cec43",
+        "branch": "main",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "68a2ccda63b19ab831a4de6de09f8b73126eaa5b",
+      "maintainer": {
+        "login": "THUSI-Lab",
+        "display_name": null,
+        "source_url": "https://github.com/THUSI-Lab",
+        "relationship": "GitHub repository owning account"
+      },
+      "owner_type": "Organization",
+      "archived": false,
+      "is_fork": null,
+      "parent_repo": null,
+      "repository_id": "1467644505",
+      "existing_locations": [],
+      "related_existing_entries": [
+        {
+          "id": "paper-arxiv-2611-30771",
+          "path": "/papers/paper-arxiv-2611-30771/",
+          "relationship": "Research paper",
+          "note": "The paper describes the experimental design. This record identifies the harness, environment download, and reuse terms."
+        }
+      ],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": null,
+      "execution_validation": "not_run"
+    },
+    {
+      "requested_repo": "xt4d/PlayCraft",
+      "canonical_repo": "xt4d/PlayCraft",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "Default branch README, iteration runner, and license checked",
+      "availability": "public_available",
+      "disposition": "new-research",
+      "summary": "PlayCraft runs a visual agent through an existing or generated browser game, then uses its episode reports to guide revisions to the game code. Each iteration saves the revised game separately from the screenshots and play logs.",
+      "license_note": "MIT license for the repository code. Codex access is a separate authenticated service.",
+      "ai_note": "Codex-based player and revision agents share a feedback loop. The player acts through the browser UI, and the revision agent uses play reports to tune progression toward mastery.",
+      "limitations": [
+        "The local workflow requires Python, Chromium or Chrome, and an authenticated Codex CLI. Existing games need a root index.html and a short instruction.md.",
+        "The paper measures learning across episodes played by agents. It uses those outcomes as a proxy for mastery."
+      ],
+      "source_urls": [
+        "https://github.com/xt4d/PlayCraft",
+        "https://github.com/xt4d/PlayCraft/blob/28d673de9a80a5d466a8d18366cc8888adc51488/README.md#L31-L108",
+        "https://github.com/xt4d/PlayCraft/blob/28d673de9a80a5d466a8d18366cc8888adc51488/playcraft_loop.sh#L23-L43",
+        "https://github.com/xt4d/PlayCraft/blob/28d673de9a80a5d466a8d18366cc8888adc51488/LICENSE#L1-L12",
+        "https://arxiv.org/abs/2611.26624v1"
+      ],
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 31,
+          "line_end": 108,
+          "url": "https://github.com/xt4d/PlayCraft/blob/28d673de9a80a5d466a8d18366cc8888adc51488/README.md#L31-L108",
+          "finding": "Documents browser dependencies, supported game inputs, and revision outputs."
+        },
+        {
+          "path": "playcraft_loop.sh",
+          "line_start": 23,
+          "line_end": 43,
+          "url": "https://github.com/xt4d/PlayCraft/blob/28d673de9a80a5d466a8d18366cc8888adc51488/playcraft_loop.sh#L23-L43",
+          "finding": "Runs a screen-based agent over repeated episodes and turns the play logs into reports."
+        },
+        {
+          "path": "LICENSE",
+          "line_start": 1,
+          "line_end": 12,
+          "url": "https://github.com/xt4d/PlayCraft/blob/28d673de9a80a5d466a8d18366cc8888adc51488/LICENSE#L1-L12",
+          "finding": "MIT terms and author attribution."
+        }
+      ],
+      "revision": {
+        "kind": "default_branch",
+        "sha": "28d673de9a80a5d466a8d18366cc8888adc51488",
+        "branch": "main",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "39bcaf869872cf3d42149c7d9770be480b2e549f",
+      "maintainer": {
+        "login": "xt4d",
+        "display_name": "Weihao Cheng",
+        "relationship": "GitHub repository owner",
+        "owner_type": "User",
+        "url": "https://github.com/xt4d"
+      },
+      "owner_type": "User",
+      "archived": false,
+      "is_fork": false,
+      "parent_repo": null,
+      "repository_id": 1464492170,
+      "existing_locations": [],
+      "related_existing_entries": [],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": "GitHub repository identity, public status, default branch, and commit metadata",
+      "execution_validation": "not_run"
+    },
+    {
+      "requested_repo": "MajorDavidZhang/PlayGen-2",
+      "canonical_repo": "MajorDavidZhang/PlayGen-2",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "Default branch README, GitHub release, model and scene scope, and notices checked",
+      "availability": "public_available",
+      "disposition": "new-research",
+      "summary": "PlayGen2 ships a local browser demo in which a learned world model advances explicit voxel occupancy, player and entity state. A separate autoregressive model renders RGB views from projected depth and semantic buffers.",
+      "license_note": "Apache-2.0 covers original code and project weights. Freedoom-derived scene geometry and the reused VAE components retain their own terms and notices.",
+      "ai_note": "The v0.1.0 release includes local inference code, a compact scene bundle and a separate pretrained weights archive. The browser sends actions to a local Python session that owns world memory and rendering history.",
+      "limitations": [
+        "The model demo provides one shared single-player session and one Freedoom2-derived scene. Static terrain and six permanently open doorways limit the supported game dynamics.",
+        "The release provides inference with Python and PyTorch. Local hardware and renderer settings affect which device and precision options can be used."
+      ],
+      "source_urls": [
+        "https://github.com/MajorDavidZhang/PlayGen-2",
+        "https://github.com/MajorDavidZhang/PlayGen-2/blob/50092a8019645e52ed3e4b7489e805f087f8325b/README.md#L35-L72",
+        "https://github.com/MajorDavidZhang/PlayGen-2/blob/50092a8019645e52ed3e4b7489e805f087f8325b/THIRD_PARTY_NOTICES.md#L1-L25",
+        "https://github.com/MajorDavidZhang/PlayGen-2/blob/50092a8019645e52ed3e4b7489e805f087f8325b/LICENSE#L1-L4",
+        "https://github.com/MajorDavidZhang/PlayGen-2/releases/tag/v0.1.0",
+        "https://arxiv.org/abs/2611.07867"
+      ],
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 35,
+          "line_end": 72,
+          "url": "https://github.com/MajorDavidZhang/PlayGen-2/blob/50092a8019645e52ed3e4b7489e805f087f8325b/README.md#L35-L72",
+          "finding": "Describes the local server, initialization modes, explicit state and static-terrain limits."
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "line_start": 1,
+          "line_end": 25,
+          "url": "https://github.com/MajorDavidZhang/PlayGen-2/blob/50092a8019645e52ed3e4b7489e805f087f8325b/THIRD_PARTY_NOTICES.md#L1-L25",
+          "finding": "Separates Freedoom-derived occupancy geometry and VAE dependencies from original code."
+        },
+        {
+          "path": "LICENSE",
+          "line_start": 1,
+          "line_end": 4,
+          "url": "https://github.com/MajorDavidZhang/PlayGen-2/blob/50092a8019645e52ed3e4b7489e805f087f8325b/LICENSE#L1-L4",
+          "finding": "Apache-2.0 repository license."
+        }
+      ],
+      "revision": {
+        "kind": "default_branch",
+        "sha": "50092a8019645e52ed3e4b7489e805f087f8325b",
+        "branch": "main",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "f157b64196121d9d1cd305e8b970ff3e60130883",
+      "maintainer": {
+        "login": "MajorDavidZhang",
+        "display_name": null,
+        "relationship": "GitHub repository owner",
+        "owner_type": "User",
+        "url": "https://github.com/MajorDavidZhang"
+      },
+      "owner_type": "User",
+      "archived": false,
+      "is_fork": false,
+      "parent_repo": null,
+      "repository_id": 1446776301,
+      "existing_locations": [],
+      "related_existing_entries": [],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": "GitHub repository identity, public status, default branch, and commit metadata",
+      "execution_validation": "not_run"
+    },
+    {
+      "requested_repo": "AetherLabsAI/GameAnything",
+      "canonical_repo": "AetherLabsAI/GameAnything",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "Default branch README, authoring skill, and code and media license scopes checked",
+      "availability": "public_available",
+      "disposition": "new-research",
+      "summary": "GameAnything uses a coding agent and a local browser interface to turn text, images or video into mods for supported games. The workflow presents source elements for selection, then iterates on builds with recorded playtests and user feedback.",
+      "license_note": "Apache-2.0 for the project code. The README excludes its illustrative Stardew Valley icon sprites from that license. The target game, mod loader and imported assets have separate terms.",
+      "ai_note": "The released CLI and agent skill connect a coding agent to project status, native or sandbox builds, and recorded playtest feedback.",
+      "limitations": [
+        "Native and Docker sandbox paths both require access to the target game. Supported OS combinations and build requirements vary by game adapter and loader.",
+        "The workflow depends on an agent harness. Optional image and 3D model generation connects to separately configured providers."
+      ],
+      "source_urls": [
+        "https://github.com/AetherLabsAI/GameAnything",
+        "https://github.com/AetherLabsAI/GameAnything/blob/dcca62c67633963ab52963e7ca08d803fa42bc80/README.md#L38-L66",
+        "https://github.com/AetherLabsAI/GameAnything/blob/dcca62c67633963ab52963e7ca08d803fa42bc80/README.md#L303-L314",
+        "https://github.com/AetherLabsAI/GameAnything/blob/dcca62c67633963ab52963e7ca08d803fa42bc80/README.md#L488-L492",
+        "https://github.com/AetherLabsAI/GameAnything/blob/dcca62c67633963ab52963e7ca08d803fa42bc80/skills/gameanything/SKILL.md#L81-L96",
+        "https://github.com/AetherLabsAI/GameAnything/blob/dcca62c67633963ab52963e7ca08d803fa42bc80/LICENSE#L1-L5",
+        "https://arxiv.org/abs/2611.29238"
+      ],
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 38,
+          "line_end": 66,
+          "url": "https://github.com/AetherLabsAI/GameAnything/blob/dcca62c67633963ab52963e7ca08d803fa42bc80/README.md#L38-L66",
+          "finding": "Describes the multimodal input, selection, build, and recorded-playtest workflow."
+        },
+        {
+          "path": "README.md",
+          "line_start": 303,
+          "line_end": 314,
+          "url": "https://github.com/AetherLabsAI/GameAnything/blob/dcca62c67633963ab52963e7ca08d803fa42bc80/README.md#L303-L314",
+          "finding": "Lists native and Linux sandbox requirements, including access to a copy of the target game."
+        },
+        {
+          "path": "README.md",
+          "line_start": 488,
+          "line_end": 492,
+          "url": "https://github.com/AetherLabsAI/GameAnything/blob/dcca62c67633963ab52963e7ca08d803fa42bc80/README.md#L488-L492",
+          "finding": "Specifies the code license and the exception for illustrative icons."
+        },
+        {
+          "path": "skills/gameanything/SKILL.md",
+          "line_start": 81,
+          "line_end": 96,
+          "url": "https://github.com/AetherLabsAI/GameAnything/blob/dcca62c67633963ab52963e7ca08d803fa42bc80/skills/gameanything/SKILL.md#L81-L96",
+          "finding": "Documents milestone iteration, project status and feedback records."
+        },
+        {
+          "path": "LICENSE",
+          "line_start": 1,
+          "line_end": 5,
+          "url": "https://github.com/AetherLabsAI/GameAnything/blob/dcca62c67633963ab52963e7ca08d803fa42bc80/LICENSE#L1-L5",
+          "finding": "Apache-2.0 repository license."
+        }
+      ],
+      "revision": {
+        "kind": "default_branch",
+        "sha": "dcca62c67633963ab52963e7ca08d803fa42bc80",
+        "branch": "main",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "b907ee97cbb60e5d11b35eed5213ec7976a0405d",
+      "maintainer": {
+        "login": "AetherLabsAI",
+        "display_name": null,
+        "relationship": "GitHub repository owner",
+        "owner_type": "Organization",
+        "url": "https://github.com/AetherLabsAI"
+      },
+      "owner_type": "Organization",
+      "archived": false,
+      "is_fork": false,
+      "parent_repo": null,
+      "repository_id": 1469243734,
+      "existing_locations": [],
+      "related_existing_entries": [],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": "GitHub repository identity, public status, default branch, and commit metadata",
+      "execution_validation": "not_run"
+    },
+    {
+      "requested_repo": "VAST-AI-Research/EdenLive",
+      "canonical_repo": "VAST-AI-Research/EdenLive",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "Default branch README, notices, model card, and streaming and workbench release scope checked",
+      "availability": "public_available",
+      "disposition": "new-research",
+      "summary": "EdenLive applies a neural renderer to video from a running game or other reference source. The upstream program keeps the rules and authoritative state. The release includes offline and streaming inference, browser tools, and an optional prompt-to-graybox authoring skill.",
+      "license_note": "First-party implementation is Apache-2.0. Model components have separate terms, including DINOv3 terms and FLUX non-commercial, non-production restrictions for the workbench first-frame worker.",
+      "ai_note": "The renderer conditions on the upstream video, a target first frame and text. The optional EdenGolem skill creates the playable graybox before that render stage.",
+      "limitations": [
+        "The model card lists about 210 GB for the complete set of weights, including optional components. The README documents separate GPU inference and browser service setup.",
+        "The full authoring workbench uses an authenticated Claude CLI and the FLUX first-frame worker. Playing registered games through the documented streaming launcher bypasses that worker."
+      ],
+      "source_urls": [
+        "https://github.com/VAST-AI-Research/EdenLive",
+        "https://github.com/VAST-AI-Research/EdenLive/blob/2ea01626e6eaa32592a3b466d99d9739ceca35b0/README.md#L29-L40",
+        "https://github.com/VAST-AI-Research/EdenLive/blob/2ea01626e6eaa32592a3b466d99d9739ceca35b0/README.md#L181-L195",
+        "https://github.com/VAST-AI-Research/EdenLive/blob/2ea01626e6eaa32592a3b466d99d9739ceca35b0/README.md#L308-L326",
+        "https://github.com/VAST-AI-Research/EdenLive/blob/2ea01626e6eaa32592a3b466d99d9739ceca35b0/LICENSE#L1-L5",
+        "https://github.com/VAST-AI-Research/EdenLive/blob/2ea01626e6eaa32592a3b466d99d9739ceca35b0/NOTICE#L1-L31",
+        "https://huggingface.co/VAST-AI/EdenLive",
+        "https://www.tripo3d.ai/research/edenlive"
+      ],
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 29,
+          "line_end": 40,
+          "url": "https://github.com/VAST-AI-Research/EdenLive/blob/2ea01626e6eaa32592a3b466d99d9739ceca35b0/README.md#L29-L40",
+          "finding": "Explains game state ownership and the open release components."
+        },
+        {
+          "path": "README.md",
+          "line_start": 181,
+          "line_end": 195,
+          "url": "https://github.com/VAST-AI-Research/EdenLive/blob/2ea01626e6eaa32592a3b466d99d9739ceca35b0/README.md#L181-L195",
+          "finding": "Documents the optional workbench components and registered-game rendering path."
+        },
+        {
+          "path": "README.md",
+          "line_start": 308,
+          "line_end": 326,
+          "url": "https://github.com/VAST-AI-Research/EdenLive/blob/2ea01626e6eaa32592a3b466d99d9739ceca35b0/README.md#L308-L326",
+          "finding": "Lists separate licenses for implementation code and model components."
+        },
+        {
+          "path": "LICENSE",
+          "line_start": 1,
+          "line_end": 5,
+          "url": "https://github.com/VAST-AI-Research/EdenLive/blob/2ea01626e6eaa32592a3b466d99d9739ceca35b0/LICENSE#L1-L5",
+          "finding": "Apache-2.0 project code license."
+        },
+        {
+          "path": "NOTICE",
+          "line_start": 1,
+          "line_end": 31,
+          "url": "https://github.com/VAST-AI-Research/EdenLive/blob/2ea01626e6eaa32592a3b466d99d9739ceca35b0/NOTICE#L1-L31",
+          "finding": "Identifies third-party source and weight terms."
+        }
+      ],
+      "revision": {
+        "kind": "default_branch",
+        "sha": "2ea01626e6eaa32592a3b466d99d9739ceca35b0",
+        "branch": "main",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "d3b5cd8f42a50904745221aa052cf96a32b9fdf2",
+      "maintainer": {
+        "login": "VAST-AI-Research",
+        "display_name": null,
+        "relationship": "GitHub repository owner",
+        "owner_type": "Organization",
+        "url": "https://github.com/VAST-AI-Research"
+      },
+      "owner_type": "Organization",
+      "archived": false,
+      "is_fork": false,
+      "parent_repo": null,
+      "repository_id": 1414942519,
+      "existing_locations": [],
+      "related_existing_entries": [],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": "GitHub repository identity, public status, default branch, and commit metadata",
+      "execution_validation": "not_run"
+    },
+    {
+      "requested_repo": "SkyworkAI/Matrix-Game",
+      "canonical_repo": "SkyworkAI/Matrix-Game",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "Default branch README, v4 setup and license, model card, and game asset release scope checked",
+      "availability": "public_available",
+      "disposition": "new-research",
+      "summary": "Matrix-Game 4.0 streams neural rendering from a low-poly game engine. The engine owns input, physics, and gameplay state. The release includes three native sample games, offline rendering, and a single-user WebRTC browser demo.",
+      "license_note": "The Matrix-Game-4 subdirectory uses Apache-2.0. Earlier versions retain their own terms, including the root MIT license. See the model card and notices for separately distributed weights and third-party assets.",
+      "ai_note": "A causal video model renders from engine RGB and text. The native game builds also run without the model, so their reference output can be played and recorded separately.",
+      "limitations": [
+        "Model inference targets Linux with a supported NVIDIA GPU. The documented RTX 5080 and RTX 5070 Ti presets accept fixed prompts.",
+        "Model weights and runtime game assets are separate downloads. The native reference games have their own C++20, CMake, SDL2 and FFmpeg requirements."
+      ],
+      "source_urls": [
+        "https://github.com/SkyworkAI/Matrix-Game",
+        "https://github.com/SkyworkAI/Matrix-Game/blob/51913b2bfa78a6d54de912b8348b1d318f4d36e2/README.md#L13-L39",
+        "https://github.com/SkyworkAI/Matrix-Game/blob/51913b2bfa78a6d54de912b8348b1d318f4d36e2/README.md#L76-L82",
+        "https://github.com/SkyworkAI/Matrix-Game/blob/51913b2bfa78a6d54de912b8348b1d318f4d36e2/Matrix-Game-4/README.md#L25-L35",
+        "https://github.com/SkyworkAI/Matrix-Game/blob/51913b2bfa78a6d54de912b8348b1d318f4d36e2/Matrix-Game-4/README.md#L139-L181",
+        "https://github.com/SkyworkAI/Matrix-Game/blob/51913b2bfa78a6d54de912b8348b1d318f4d36e2/Matrix-Game-4/LICENSE#L1-L5",
+        "https://huggingface.co/Skywork/Matrix-Game-4.0",
+        "https://arxiv.org/abs/2610.27999"
+      ],
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 13,
+          "line_end": 39,
+          "url": "https://github.com/SkyworkAI/Matrix-Game/blob/51913b2bfa78a6d54de912b8348b1d318f4d36e2/README.md#L13-L39",
+          "finding": "Describes engine authority and the v4 release scope."
+        },
+        {
+          "path": "README.md",
+          "line_start": 76,
+          "line_end": 82,
+          "url": "https://github.com/SkyworkAI/Matrix-Game/blob/51913b2bfa78a6d54de912b8348b1d318f4d36e2/README.md#L76-L82",
+          "finding": "Explains version-specific licenses."
+        },
+        {
+          "path": "Matrix-Game-4/README.md",
+          "line_start": 25,
+          "line_end": 35,
+          "url": "https://github.com/SkyworkAI/Matrix-Game/blob/51913b2bfa78a6d54de912b8348b1d318f4d36e2/Matrix-Game-4/README.md#L25-L35",
+          "finding": "Lists GPU and standalone game requirements."
+        },
+        {
+          "path": "Matrix-Game-4/README.md",
+          "line_start": 139,
+          "line_end": 181,
+          "url": "https://github.com/SkyworkAI/Matrix-Game/blob/51913b2bfa78a6d54de912b8348b1d318f4d36e2/Matrix-Game-4/README.md#L139-L181",
+          "finding": "Documents native play and recording plus the browser rendering path."
+        },
+        {
+          "path": "Matrix-Game-4/LICENSE",
+          "line_start": 1,
+          "line_end": 5,
+          "url": "https://github.com/SkyworkAI/Matrix-Game/blob/51913b2bfa78a6d54de912b8348b1d318f4d36e2/Matrix-Game-4/LICENSE#L1-L5",
+          "finding": "Apache-2.0 for the v4 implementation."
+        }
+      ],
+      "revision": {
+        "kind": "default_branch",
+        "sha": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+        "branch": "main",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "3b3d6b86a16264b6b68ee09bb15bc41a51048452",
+      "maintainer": {
+        "login": "SkyworkAI",
+        "display_name": null,
+        "relationship": "GitHub repository owner",
+        "owner_type": "Organization",
+        "url": "https://github.com/SkyworkAI"
+      },
+      "owner_type": "Organization",
+      "archived": false,
+      "is_fork": false,
+      "parent_repo": null,
+      "repository_id": 978649191,
+      "existing_locations": [],
+      "related_existing_entries": [],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": "GitHub repository identity, public status, default branch, and commit metadata",
+      "execution_validation": "not_run"
+    },
+    {
+      "requested_repo": "sequencer-media/genesis",
+      "canonical_repo": "sequencer-media/genesis",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "Default branch README, getting-started, compatibility documentation and license checked",
+      "availability": "public_available",
+      "disposition": "new-research",
+      "summary": "Genesis is a TypeScript runtime for branching, model-rendered game experiences. The host maintains rules, inventory and saved progress. Adapters connect the player to prepared media or external model providers.",
+      "license_note": "Apache-2.0 for the source preview. Hosted generation and external providers use their own terms.",
+      "ai_note": "The runtime assembles model requests from server-side world state and player actions. A local solo sample uses prepared media and tool responses. Live generation connects to a separately configured provider.",
+      "limitations": [
+        "The 0.1 source preview is built from the repository on Node.js 20 or later. The documentation says npm publication is disabled.",
+        "The offline sample runs without an account. Live generation requires a custom host and provider, and continuous streaming requires provider-specific playback and session integration."
+      ],
+      "source_urls": [
+        "https://github.com/sequencer-media/genesis",
+        "https://github.com/sequencer-media/genesis/blob/6cf3caab7e2ac3f1e0abfa5a3515ad22bae96e6c/README.md#L40-L56",
+        "https://github.com/sequencer-media/genesis/blob/6cf3caab7e2ac3f1e0abfa5a3515ad22bae96e6c/docs/getting-started.md#L3-L19",
+        "https://github.com/sequencer-media/genesis/blob/6cf3caab7e2ac3f1e0abfa5a3515ad22bae96e6c/docs/compatibility.md#L3-L7",
+        "https://github.com/sequencer-media/genesis/blob/6cf3caab7e2ac3f1e0abfa5a3515ad22bae96e6c/LICENSE#L1-L5",
+        "https://sequencer.media/genesis"
+      ],
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 40,
+          "line_end": 56,
+          "url": "https://github.com/sequencer-media/genesis/blob/6cf3caab7e2ac3f1e0abfa5a3515ad22bae96e6c/README.md#L40-L56",
+          "finding": "Distinguishes model adapters, state ownership, and prepared-media previews."
+        },
+        {
+          "path": "docs/getting-started.md",
+          "line_start": 3,
+          "line_end": 19,
+          "url": "https://github.com/sequencer-media/genesis/blob/6cf3caab7e2ac3f1e0abfa5a3515ad22bae96e6c/docs/getting-started.md#L3-L19",
+          "finding": "Documents the local solo sample and external-provider requirements."
+        },
+        {
+          "path": "docs/compatibility.md",
+          "line_start": 3,
+          "line_end": 7,
+          "url": "https://github.com/sequencer-media/genesis/blob/6cf3caab7e2ac3f1e0abfa5a3515ad22bae96e6c/docs/compatibility.md#L3-L7",
+          "finding": "Records supported Node versions and source-only publication status."
+        },
+        {
+          "path": "LICENSE",
+          "line_start": 1,
+          "line_end": 5,
+          "url": "https://github.com/sequencer-media/genesis/blob/6cf3caab7e2ac3f1e0abfa5a3515ad22bae96e6c/LICENSE#L1-L5",
+          "finding": "Apache-2.0 repository license."
+        }
+      ],
+      "revision": {
+        "kind": "default_branch",
+        "sha": "6cf3caab7e2ac3f1e0abfa5a3515ad22bae96e6c",
+        "branch": "main",
+        "path": "README.md"
+      },
+      "readme_blob_sha": "7c3ec4782e7c8f0aa4abf7aad8e1226cd62a26e5",
+      "maintainer": {
+        "login": "sequencer-media",
+        "display_name": null,
+        "relationship": "GitHub repository owner",
+        "owner_type": "Organization",
+        "url": "https://github.com/sequencer-media"
+      },
+      "owner_type": "Organization",
+      "archived": false,
+      "is_fork": false,
+      "parent_repo": null,
+      "repository_id": 1416711856,
+      "existing_locations": [],
+      "related_existing_entries": [],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": "GitHub repository identity, public status, default branch, and commit metadata",
+      "execution_validation": "not_run"
+    },
+    {
+      "requested_repo": "OndrejNepozitek/Edgar-Unity",
+      "canonical_repo": "OndrejNepozitek/Edgar-Unity",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "metadata_and_readme_reviewed",
+      "availability": "public_available",
+      "disposition": "new-research",
+      "summary": "Unity plugin that assembles 2D dungeon layouts from a designer-authored room graph and reusable tilemap room templates. The graph controls connectivity, while door and corridor placement connects the selected templates.",
+      "license_note": "MIT License applies to the code in this repository. The paid PRO product is offered separately.",
+      "ai_note": "The documented generator combines graph constraints and handmade room templates. The source review concerns procedural layout authoring.",
+      "limitations": [
+        "The public repository covers the core 2D dungeon generator. The README lists platformer and isometric workflows among the paid PRO features.",
+        "Unity import, generation across multiple seeds, and player traversal remain untested."
+      ],
+      "source_urls": [
+        "https://github.com/OndrejNepozitek/Edgar-Unity",
+        "https://github.com/OndrejNepozitek/Edgar-Unity/blob/15426945e47bed1a74fe35a486efa7ba97e57927/README.md",
+        "https://github.com/OndrejNepozitek/Edgar-Unity/blob/15426945e47bed1a74fe35a486efa7ba97e57927/LICENSE"
+      ],
+      "revision": {
+        "kind": "default-branch-head",
+        "sha": "15426945e47bed1a74fe35a486efa7ba97e57927",
+        "branch": "master",
+        "path": "README.md",
+        "note": "Pinned the public default-branch head and reviewed the README, license and linked evidence."
+      },
+      "readme_blob_sha": "e31c2334bacbaa8567f6cf805f413136eff50d3b",
+      "maintainer": {
+        "login": "OndrejNepozitek",
+        "display_name": "Ondřej Nepožitek",
+        "relationship": "repository-owner",
+        "owner_type": "User",
+        "source_url": "https://github.com/OndrejNepozitek"
+      },
+      "owner_type": "User",
+      "archived": false,
+      "is_fork": false,
+      "parent_repo": null,
+      "repository_id": "144020905",
+      "existing_locations": [],
+      "related_existing_entries": [],
+      "related_repositories": [
+        {
+          "repo": "OndrejNepozitek/Edgar-DotNet",
+          "relationship": "upstream-dependency",
+          "note": "The README identifies Edgar for .NET as the underlying procedural generation library."
+        }
+      ],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": "Public GitHub metadata and fork search filters, default-branch revision, and commit-pinned README, license, and listed source evidence.",
+      "execution_validation": "not_run",
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 62,
+          "line_end": 80,
+          "url": "https://github.com/OndrejNepozitek/Edgar-Unity/blob/15426945e47bed1a74fe35a486efa7ba97e57927/README.md#L62-L80",
+          "finding": "The author describes a two-dimensional layout generator based on a room graph, hand-authored Unity Tilemap templates, and doors or corridors."
+        },
+        {
+          "path": "README.md",
+          "line_start": 84,
+          "line_end": 91,
+          "url": "https://github.com/OndrejNepozitek/Edgar-Unity/blob/15426945e47bed1a74fe35a486efa7ba97e57927/README.md#L84-L91",
+          "finding": "The README separates the free core from paid PRO features such as platformer and isometric support."
+        },
+        {
+          "path": "LICENSE",
+          "line_start": 1,
+          "line_end": 21,
+          "url": "https://github.com/OndrejNepozitek/Edgar-Unity/blob/15426945e47bed1a74fe35a486efa7ba97e57927/LICENSE#L1-L21",
+          "finding": "The repository license text sets out the MIT grant and notice conditions."
+        }
+      ]
+    },
+    {
+      "requested_repo": "Cammin/LDtkToUnity",
+      "canonical_repo": "Cammin/LDtkToUnity",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "metadata_and_readme_reviewed",
+      "availability": "public_available",
+      "disposition": "new-research",
+      "summary": "Unity package that imports LDtk level, tileset, and entity data and reimports when an LDtk project is saved. It supports prefab replacements, level and entity fields, collision options, and custom post-import scripting.",
+      "license_note": "MIT License applies to the importer code. The LDtk editor, imported tilesets, and other project assets have separate rights.",
+      "ai_note": "The documented workflow transforms authored LDtk files into Unity data and runs optional user-defined import hooks.",
+      "limitations": [
+        "Importer compatibility depends on the exact Unity and LDtk versions and the project’s field, tileset, and prefab configuration.",
+        "Unity import, reimport, and preservation of local editor overrides remain untested."
+      ],
+      "source_urls": [
+        "https://github.com/Cammin/LDtkToUnity",
+        "https://github.com/Cammin/LDtkToUnity/blob/2d9200a411fea05a69e46951991d3c9a0d75950a/README.md",
+        "https://github.com/Cammin/LDtkToUnity/blob/2d9200a411fea05a69e46951991d3c9a0d75950a/LICENSE.md"
+      ],
+      "revision": {
+        "kind": "default-branch-head",
+        "sha": "2d9200a411fea05a69e46951991d3c9a0d75950a",
+        "branch": "master",
+        "path": "README.md",
+        "note": "Pinned the public default-branch head and reviewed the README, license and linked evidence."
+      },
+      "readme_blob_sha": "0761c014ef277837a81c93433ea3ef829ade65dd",
+      "maintainer": {
+        "login": "Cammin",
+        "display_name": null,
+        "relationship": "repository-owner",
+        "owner_type": "User",
+        "source_url": "https://github.com/Cammin"
+      },
+      "owner_type": "User",
+      "archived": false,
+      "is_fork": false,
+      "parent_repo": null,
+      "repository_id": "311052664",
+      "existing_locations": [],
+      "related_existing_entries": [],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": "Public GitHub metadata and fork search filters, default-branch revision, and commit-pinned README, license, and listed source evidence.",
+      "execution_validation": "not_run",
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 22,
+          "line_end": 34,
+          "url": "https://github.com/Cammin/LDtkToUnity/blob/2d9200a411fea05a69e46951991d3c9a0d75950a/README.md#L22-L34",
+          "finding": "The README documents ScriptedImporter reimport, collision and entity configuration, custom post-import hooks, separate level files, and SpriteAtlas packing."
+        },
+        {
+          "path": "LICENSE.md",
+          "line_start": 1,
+          "line_end": 9,
+          "url": "https://github.com/Cammin/LDtkToUnity/blob/2d9200a411fea05a69e46951991d3c9a0d75950a/LICENSE.md#L1-L9",
+          "finding": "The repository license text sets out the MIT grant and notice conditions."
+        }
+      ]
+    },
+    {
+      "requested_repo": "KhronosGroup/UnityGLTF",
+      "canonical_repo": "KhronosGroup/UnityGLTF",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "manifest_and_bounded_static_source_reviewed",
+      "availability": "public_available",
+      "disposition": "new-research",
+      "summary": "Unity library for importing and exporting glTF 2.0 assets in the editor and at runtime. Its extension plugins and callbacks provide integration points for production asset pipelines.",
+      "license_note": "MIT License applies to the repository’s UnityGLTF code. Imported and exported art carries its own rights, and separately licensed dependencies require individual review.",
+      "ai_note": "The package implements glTF interchange. It can carry manually authored or generated art through the same pipeline.",
+      "limitations": [
+        "The maintainers recommend supported LTS Unity versions, document Built-in and URP support, and describe HDRP support as limited.",
+        "Round-trip fidelity for a specific asset, material or extension and performance in a player build remain untested."
+      ],
+      "source_urls": [
+        "https://github.com/KhronosGroup/UnityGLTF",
+        "https://github.com/KhronosGroup/UnityGLTF/blob/83f59f16035fc4c45343b16ca65088573a12f671/README.md",
+        "https://github.com/KhronosGroup/UnityGLTF/blob/83f59f16035fc4c45343b16ca65088573a12f671/LICENSE",
+        "https://github.com/KhronosGroup/UnityGLTF/blob/83f59f16035fc4c45343b16ca65088573a12f671/Runtime/Scripts/GLTFSceneImporter.cs"
+      ],
+      "revision": {
+        "kind": "default-branch-head",
+        "sha": "83f59f16035fc4c45343b16ca65088573a12f671",
+        "branch": "main",
+        "path": "README.md",
+        "note": "Pinned the public default-branch head and reviewed the README, license and linked evidence."
+      },
+      "readme_blob_sha": "b9701e39fb89e5ae65a6305825fcdea6e5522613",
+      "maintainer": {
+        "login": "KhronosGroup",
+        "display_name": "The Khronos Group",
+        "relationship": "repository-owner",
+        "owner_type": "Organization",
+        "source_url": "https://github.com/KhronosGroup"
+      },
+      "owner_type": "Organization",
+      "archived": false,
+      "is_fork": false,
+      "parent_repo": null,
+      "repository_id": "84389723",
+      "existing_locations": [],
+      "related_existing_entries": [],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": "Public GitHub metadata and fork search filters, default-branch revision, and commit-pinned README, license, and listed source evidence.",
+      "execution_validation": "not_run",
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 10,
+          "line_end": 19,
+          "url": "https://github.com/KhronosGroup/UnityGLTF/blob/83f59f16035fc4c45343b16ca65088573a12f671/README.md#L10-L19",
+          "finding": "The library explicitly supports glTF 2.0 import and export in the editor and at runtime, with plugin and callback extension points."
+        },
+        {
+          "path": "README.md",
+          "line_start": 88,
+          "line_end": 114,
+          "url": "https://github.com/KhronosGroup/UnityGLTF/blob/83f59f16035fc4c45343b16ca65088573a12f671/README.md#L88-L114",
+          "finding": "The compatibility section recommends LTS Unity, describes differences among render pipelines, and identifies limited HDRP support."
+        },
+        {
+          "path": "LICENSE",
+          "line_start": 1,
+          "line_end": 23,
+          "url": "https://github.com/KhronosGroup/UnityGLTF/blob/83f59f16035fc4c45343b16ca65088573a12f671/LICENSE#L1-L23",
+          "finding": "The repository license text sets out the MIT grant and notice conditions."
+        },
+        {
+          "path": "Runtime/Scripts/GLTFSceneImporter.cs",
+          "line_start": 57,
+          "line_end": 85,
+          "url": "https://github.com/KhronosGroup/UnityGLTF/blob/83f59f16035fc4c45343b16ca65088573a12f671/Runtime/Scripts/GLTFSceneImporter.cs#L57-L85",
+          "finding": "The pinned C# scene importer defines configurable asset loading, mesh and texture deduplication, and import options."
+        }
+      ]
+    },
+    {
+      "requested_repo": "TokisanGames/Terrain3D",
+      "canonical_repo": "TokisanGames/Terrain3D",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "metadata_and_readme_reviewed",
+      "availability": "public_available",
+      "disposition": "new-research",
+      "summary": "Editable Godot 4 terrain add-on implemented as a C++ GDExtension. It accepts heightmaps and gives artists in-engine tools to sculpt terrain, cut holes, paint textures, and place instanced foliage.",
+      "license_note": "MIT License applies to the Terrain3D add-on code. External heightmaps, textures, and models require their own rights review.",
+      "ai_note": "The authoring workflow edits heightfields and material data. Heightmaps produced with external software can be imported.",
+      "limitations": [
+        "The heightmap guide calls for a scaled 16- or 32-bit heightmap converted to EXR or R16.",
+        "The exact engine version, renderer, binary, platform, import behavior and performance remain untested."
+      ],
+      "source_urls": [
+        "https://github.com/TokisanGames/Terrain3D",
+        "https://github.com/TokisanGames/Terrain3D/blob/69699ff0e3b629230dd1a0d7e6e7dda84cca2d26/README.md",
+        "https://github.com/TokisanGames/Terrain3D/blob/69699ff0e3b629230dd1a0d7e6e7dda84cca2d26/LICENSE.txt",
+        "https://github.com/TokisanGames/Terrain3D/blob/69699ff0e3b629230dd1a0d7e6e7dda84cca2d26/doc/docs/heightmaps.md"
+      ],
+      "revision": {
+        "kind": "default-branch-head",
+        "sha": "69699ff0e3b629230dd1a0d7e6e7dda84cca2d26",
+        "branch": "main",
+        "path": "README.md",
+        "note": "Pinned the public default-branch head and reviewed the README, license and linked evidence."
+      },
+      "readme_blob_sha": "86e9e00444a934f88a0ae82ac70f1a4bd052f90e",
+      "maintainer": {
+        "login": "TokisanGames",
+        "display_name": null,
+        "relationship": "repository-owner",
+        "owner_type": "User",
+        "source_url": "https://github.com/TokisanGames"
+      },
+      "owner_type": "User",
+      "archived": false,
+      "is_fork": false,
+      "parent_repo": null,
+      "repository_id": "591945410",
+      "existing_locations": [],
+      "related_existing_entries": [],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": "Public GitHub metadata and fork search filters, default-branch revision, and commit-pinned README, license, and listed source evidence.",
+      "execution_validation": "not_run",
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 4,
+          "line_end": 15,
+          "url": "https://github.com/TokisanGames/Terrain3D/blob/69699ff0e3b629230dd1a0d7e6e7dda84cca2d26/README.md#L4-L15",
+          "finding": "The author documents editable Godot terrain, its C++ GDExtension implementation, source heightmaps, and sculpture, painting, and foliage tools."
+        },
+        {
+          "path": "LICENSE.txt",
+          "line_start": 1,
+          "line_end": 21,
+          "url": "https://github.com/TokisanGames/Terrain3D/blob/69699ff0e3b629230dd1a0d7e6e7dda84cca2d26/LICENSE.txt#L1-L21",
+          "finding": "The repository license text sets out the MIT grant and notice conditions."
+        },
+        {
+          "path": "doc/docs/heightmaps.md",
+          "line_start": 1,
+          "line_end": 6,
+          "url": "https://github.com/TokisanGames/Terrain3D/blob/69699ff0e3b629230dd1a0d7e6e7dda84cca2d26/doc/docs/heightmaps.md#L1-L6",
+          "finding": "The heightmap guide lists scaling, bit depth, and EXR or R16 format requirements."
+        }
+      ]
+    },
+    {
+      "requested_repo": "blackears/cyclopsLevelBuilder",
+      "canonical_repo": "blackears/cyclopsLevelBuilder",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "metadata_and_readme_reviewed",
+      "availability": "public_available",
+      "disposition": "new-research",
+      "summary": "Godot editor add-on for building and editing 3D graybox levels directly in the viewport. Designers can drag out solid blocks, assign materials and use the built-in block collision during iteration.",
+      "license_note": "MIT License applies to the add-on code under the terms in LICENSE.txt. The license status of project-specific materials remains separate.",
+      "ai_note": "The source describes manual scene blockout and direct manipulation in the Godot editor.",
+      "limitations": [
+        "The README specifies compatibility by plugin version and describes migration for older block scenes.",
+        "Editor installation, migrated scenes, collision in play, and navigation remain untested."
+      ],
+      "source_urls": [
+        "https://github.com/blackears/cyclopsLevelBuilder",
+        "https://github.com/blackears/cyclopsLevelBuilder/blob/ea41feaab5ddf38cfbd9e1e27e0cc22d10bad0f2/README.md",
+        "https://github.com/blackears/cyclopsLevelBuilder/blob/ea41feaab5ddf38cfbd9e1e27e0cc22d10bad0f2/LICENSE.txt"
+      ],
+      "revision": {
+        "kind": "default-branch-head",
+        "sha": "ea41feaab5ddf38cfbd9e1e27e0cc22d10bad0f2",
+        "branch": "master",
+        "path": "README.md",
+        "note": "Pinned the public default-branch head and reviewed the README, license and linked evidence."
+      },
+      "readme_blob_sha": "02033ceab933a7b45b534a6984c728baaa8a8109",
+      "maintainer": {
+        "login": "blackears",
+        "display_name": "Mark McKay",
+        "relationship": "repository-owner",
+        "owner_type": "User",
+        "source_url": "https://github.com/blackears"
+      },
+      "owner_type": "User",
+      "archived": false,
+      "is_fork": false,
+      "parent_repo": null,
+      "repository_id": "610605391",
+      "existing_locations": [],
+      "related_existing_entries": [],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": "Public GitHub metadata and fork search filters, default-branch revision, and commit-pinned README, license, and listed source evidence.",
+      "execution_validation": "not_run",
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 3,
+          "line_end": 5,
+          "url": "https://github.com/blackears/cyclopsLevelBuilder/blob/ea41feaab5ddf38cfbd9e1e27e0cc22d10bad0f2/README.md#L3-L5",
+          "finding": "The README documents viewport-based block editing, materials, collision and version-specific Godot support."
+        },
+        {
+          "path": "README.md",
+          "line_start": 23,
+          "line_end": 27,
+          "url": "https://github.com/blackears/cyclopsLevelBuilder/blob/ea41feaab5ddf38cfbd9e1e27e0cc22d10bad0f2/README.md#L23-L27",
+          "finding": "The migration instructions describe a new subtree and retain the prior subtree hidden after conversion."
+        },
+        {
+          "path": "LICENSE.txt",
+          "line_start": 1,
+          "line_end": 7,
+          "url": "https://github.com/blackears/cyclopsLevelBuilder/blob/ea41feaab5ddf38cfbd9e1e27e0cc22d10bad0f2/LICENSE.txt#L1-L7",
+          "finding": "The repository license text sets out the MIT grant and notice conditions."
+        }
+      ]
+    },
+    {
+      "requested_repo": "VAST-AI-Research/AniGen",
+      "canonical_repo": "VAST-AI-Research/AniGen",
+      "group": "supplemental",
+      "checked_at": "2026-11-29",
+      "review_status": "source-reviewed",
+      "inspection_scope": "metadata_and_readme_reviewed",
+      "availability": "public_available",
+      "disposition": "new-research",
+      "summary": "Research implementation that generates a 3D mesh, skeleton and skinning weights from one image and exports a rigged mesh as GLB. A second GLB visualizes the skeleton, which can help inspect the proposed hierarchy before engine import.",
+      "license_note": "MIT License applies to original AniGen code. The training-only CUBVH extension includes NVIDIA code under noncommercial terms. Weights, third-party code and input images require separate rights review.",
+      "ai_note": "The pretrained image-conditioned models jointly infer mesh, skeleton and skinning. Model files are distributed separately through the author’s Hugging Face repository.",
+      "limitations": [
+        "The README describes a Linux and NVIDIA setup with at least 18 GB GPU memory.",
+        "No inference or engine import was run. Skeleton correctness, retargeting, skin deformation, and artifact rights are unresolved for production use."
+      ],
+      "source_urls": [
+        "https://github.com/VAST-AI-Research/AniGen",
+        "https://github.com/VAST-AI-Research/AniGen/blob/c49db3d6b466537a02ccf2286688903d77af7e4f/README.md",
+        "https://github.com/VAST-AI-Research/AniGen/blob/c49db3d6b466537a02ccf2286688903d77af7e4f/LICENSE",
+        "https://github.com/VAST-AI-Research/AniGen/blob/c49db3d6b466537a02ccf2286688903d77af7e4f/THIRD_PARTY_LICENSES.md",
+        "https://arxiv.org/abs/2604.08746",
+        "https://huggingface.co/VAST-AI/AniGen/tree/main"
+      ],
+      "revision": {
+        "kind": "default-branch-head",
+        "sha": "c49db3d6b466537a02ccf2286688903d77af7e4f",
+        "branch": "main",
+        "path": "README.md",
+        "note": "Pinned the public default-branch head and reviewed the README, license and linked evidence."
+      },
+      "readme_blob_sha": "5cd93f15fc157f2dfddb7bf49f8c69146adcbe56",
+      "maintainer": {
+        "login": "VAST-AI-Research",
+        "display_name": "VAST AI Research",
+        "relationship": "repository-owner",
+        "owner_type": "Organization",
+        "source_url": "https://github.com/VAST-AI-Research"
+      },
+      "owner_type": "Organization",
+      "archived": false,
+      "is_fork": false,
+      "parent_repo": null,
+      "repository_id": "1168764387",
+      "existing_locations": [],
+      "related_existing_entries": [
+        {
+          "id": "paper-arxiv-2604-08746",
+          "path": "data/segments/approved-papers.json",
+          "relationship": "associated-paper",
+          "note": "The Papers record describes the method and evaluation. The repository record covers the public implementation, GLB output path, and license boundaries."
+        }
+      ],
+      "related_repositories": [],
+      "alternative_repo": null,
+      "alternative_url": null,
+      "metadata_scope": "Public GitHub metadata and fork search filters, default-branch revision, and commit-pinned README, license, and listed source evidence.",
+      "execution_validation": "not_run",
+      "source_evidence": [
+        {
+          "path": "README.md",
+          "line_start": 96,
+          "line_end": 100,
+          "url": "https://github.com/VAST-AI-Research/AniGen/blob/c49db3d6b466537a02ccf2286688903d77af7e4f/README.md#L96-L100",
+          "finding": "The setup section reports the authors’ Linux, NVIDIA and memory requirements."
+        },
+        {
+          "path": "README.md",
+          "line_start": 163,
+          "line_end": 175,
+          "url": "https://github.com/VAST-AI-Research/AniGen/blob/c49db3d6b466537a02ccf2286688903d77af7e4f/README.md#L163-L175",
+          "finding": "The example lists separate rigged-mesh and skeleton-visualization GLB outputs."
+        },
+        {
+          "path": "README.md",
+          "line_start": 210,
+          "line_end": 215,
+          "url": "https://github.com/VAST-AI-Research/AniGen/blob/c49db3d6b466537a02ccf2286688903d77af7e4f/README.md#L210-L215",
+          "finding": "The README states that CUBVH is required for training and separate from the inference example."
+        },
+        {
+          "path": "LICENSE",
+          "line_start": 1,
+          "line_end": 26,
+          "url": "https://github.com/VAST-AI-Research/AniGen/blob/c49db3d6b466537a02ccf2286688903d77af7e4f/LICENSE#L1-L26",
+          "finding": "The repository license text sets out the MIT grant and notice conditions."
+        },
+        {
+          "path": "THIRD_PARTY_LICENSES.md",
+          "line_start": 6,
+          "line_end": 16,
+          "url": "https://github.com/VAST-AI-Research/AniGen/blob/c49db3d6b466537a02ccf2286688903d77af7e4f/THIRD_PARTY_LICENSES.md#L6-L16",
+          "finding": "The third-party notices identify the different terms for the CUBVH wrapper and the NVIDIA-derived BVH code."
+        }
+      ]
     }
   ]
 }

@@ -1077,7 +1077,11 @@ export function GameDocument({
             </div>
             <div className="game-more-grid">
               {relatedGames.map((item) => (
-                <article key={item.key} className="game-more-card">
+                <article
+                  key={item.key}
+                  className="game-more-card"
+                  data-content-ref={item.key}
+                >
                   <Link
                     to={item.url}
                     className="game-more-link"

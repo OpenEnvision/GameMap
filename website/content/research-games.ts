@@ -1,4 +1,4 @@
-import type { ContentEntry } from "./models";
+import { originalGameLink, type ContentEntry } from "./models";
 
 type ResearchEntry = ContentEntry<"repository-research">;
 type NativeGameEntry =
@@ -9,12 +9,7 @@ const nativeSource = (entry: NativeGameEntry) =>
   entry.kind === "threejs-game"
     ? entry.data.repository_url
     : entry.data.source.url;
-const nativeBuild = (entry: NativeGameEntry) =>
-  entry.kind === "threejs-game"
-    ? entry.data.demo.url
-    : entry.data.demo.kind === "source" || entry.data.demo.kind === "reference"
-      ? null
-      : entry.data.demo.url;
+const nativeBuild = (entry: NativeGameEntry) => originalGameLink(entry)?.url;
 export type ResearchGame = ResearchEntry & {
   data: ResearchEntry["data"] & {
     game_access: NonNullable<ResearchEntry["data"]["game_access"]>;

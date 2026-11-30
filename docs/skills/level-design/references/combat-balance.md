@@ -1,6 +1,6 @@
 # Combat, Enemy Roles, Encounters, Cover, and Map Balance
 
-Sources: [Combat](https://book.leveldesignbook.com/process/combat), [Enemy design](https://book.leveldesignbook.com/process/combat/enemy), [Encounter](https://book.leveldesignbook.com/process/combat/encounter), [Cover](https://book.leveldesignbook.com/process/combat/cover), [Map balance](https://book.leveldesignbook.com/process/combat/balance). Adapted and reorganized under CC BY-NC-SA 4.0.
+Two controllers can win equally often and encounter different problems. One may lose most of its health before reaching cover while the other spends most of the encounter waiting there. For a map comparison, retain starting loadouts and spawn assignments, then examine the event sequence before interpreting the final win count.
 
 ## 1. Separate system design from encounter design
 
@@ -175,3 +175,7 @@ This adapted check asks whether an apparent side advantage follows the spawn or 
 ## Deliverable
 
 Provide an encounter or map hypothesis, annotated relationships, tested timings/states where available, and one prioritized change with a follow-up test. Do not claim “balanced” from a plan or a single match.
+
+## Sources and attribution
+
+Sources: [Combat](https://book.leveldesignbook.com/process/combat), [Enemy design](https://book.leveldesignbook.com/process/combat/enemy), [Encounter](https://book.leveldesignbook.com/process/combat/encounter), [Cover](https://book.leveldesignbook.com/process/combat/cover), [Map balance](https://book.leveldesignbook.com/process/combat/balance). Adapted and reorganized under CC BY-NC-SA 4.0.

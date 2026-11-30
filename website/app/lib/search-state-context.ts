@@ -5,6 +5,8 @@ import type { SearchScope } from "./search-scopes";
 type AtlasSearchState = UseSearchReturn & {
   scope: SearchScope;
   onScopeChange: (scope: SearchScope) => void;
+  includeText: boolean;
+  onIncludeTextChange: (includeText: boolean) => void;
   retry: () => void;
 };
 

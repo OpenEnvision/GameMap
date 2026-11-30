@@ -1,6 +1,10 @@
-# GameMap 文档
+# 游戏 AI 研究手册
 
-用 AI 开发游戏的指南、研究资料与参考页面。网站会在 `/docs/zh/<路径>/` 渲染每个页面，路径即下文的文件路径去掉 `.md`。本索引用于在 GitHub 上浏览文件夹；网站有自己的文档首页。本目录是英文文档的完整中文翻译，英文原文见 [English](../README.md)。
+可以从三个问题开始读：这项结论有哪些原始证据？策略能否在给定条件下通关？开发代理交付的项目是否实现了指定规则？本索引链接到中文版源文件。[English](../README.md)
+
+- [追溯研究结论的来源](guides/reading-guide.md)
+- [比较游戏中的行动策略](evaluation/playing-policies.md)
+- [评估游戏开发代理](evaluation/development-evaluation.md)
 
 ## 文件夹
 
@@ -20,7 +24,7 @@
 **入门指南**
 
 - [阅读指南](guides/reading-guide.md)：按你的问题选择入口。
-- [实践指南](guides/practical-guide.md)：从资源地图到可运行的游戏。
+- [Three.js 原型](guides/practical-guide.md)：改变出口的解锁条件，再用同一条路线验证结果。
 - [关卡设计](guides/level-design.md)：借助随附技能包规划、搭建灰盒并试玩关卡。
 
 **工具生态**
@@ -30,6 +34,7 @@
 - [2D 与 3D 开发中的 AI](ecosystem/2d-3d-development.md)：规则生成、项目构建、场景编辑与评估。
 - [运行时 AI 与 NPC](ecosystem/runtime-npcs.md)：手工与模型驱动的行为、状态边界和对照测试。
 - [世界模型](ecosystem/world-models.md)：可执行、视频与引擎驱动的世界模型。
+- [关卡生成器](ecosystem/level-generators.md)：穷举布局，衡量生成参数对路程分布的影响。
 
 **制作与工程**
 
@@ -57,6 +62,8 @@
 - [开发评估](evaluation/development-evaluation.md)：根据智能体的产出选择评估方法。
 - [基准复现](evaluation/benchmarks.md)：复现研究所需的代码、数据与运行框架。
 - [游戏状态](evaluation/gameplay-state.md)：存档、检查点、回放与持久效果。
+- [浏览器游戏案例](guides/browser-game-case-study.md)：对照运行行为、作者记录和源码。
+
 **GameMap 证据台账**
 
 - [代理接口来源核查](evaluation/agent-interfaces.md)：权限、重置和验证的来源证据。
@@ -81,7 +88,7 @@
 
 ## 生成的页面
 
-请勿手动编辑以下文件。它们由 `website/content/generators.config.json` 中的生成器从结构化数据渲染；修改数据后运行 `node scripts/build/generate.mjs`。英文页面是生成结果，`zh/` 下对应的页面是人工翻译，需要随英文更新。
+请勿手动编辑以下文件。它们由 `website/content/generators.config.json` 中的生成器从结构化数据渲染；修改数据后运行 `node scripts/build/generate.mjs`。资源目录和测试资源库的中英文页面均由数据生成。其他页面的维护方式见生成器配置。
 
 - `reference/catalog.md`，来自 `data/segments/*.json`
 - `reference/testing-library.md` 和 `reference/logo-sources.md`，来自 `website/src/data/` 中的目录模块

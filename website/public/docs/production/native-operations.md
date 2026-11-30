@@ -1,10 +1,8 @@
-# Native operation details and lifecycle boundaries
+# Calibrating experiments with native engine operations
 
-An automation script can report that it pressed Interact while the game never receives the interaction. Similar gaps occur between baking and saved lightmaps, or stopping an audio event and hearing its tail. Use the native operation's real lifecycle to decide what to wait for, what to collect and which owner should handle a failure. Pair the details with the [engine-operation reference](./engine-operations.md#animation-rendering-and-interchange).
+A playtesting agent presses Interact and nothing happens. Repeating its policy on ten more levels tells you little until the input probe itself works. In Godot 4.5, `action_press()` changes the polled action state. Code listening in `Node._input()` receives input through a different path. To inject an event into that path, the engine exposes `parse_input_event()`. [Godot 4.5 Input API](https://docs.godotengine.org/en/4.5/classes/class_input.html#class-input-method-action-press)
 
-If a Godot menu responds but the player interaction does not, inspect how that controller reads input before changing it. The [Godot 4.5 Input reference](https://docs.godotengine.org/en/4.5/classes/class_input.html#class-input-method-action-press) says `action_press()` updates polling state without calling `Node._input()`; `parse_input_event()` enters the event path. The two routes therefore exercise different controller implementations. A harness using the wrong one has not yet demonstrated a gameplay defect.
-
-Ask the automation owner to attach the injected action and target viewport; ask the gameplay programmer for the expected handler and whether GUI input can consume the event. Trace raw delivery, the intended handler and the resulting world-state change. Only then assign the fix to injection, focus/routing or gameplay. A missing response must not lead to repeated interaction submissions: the first command may still be pending, and a repeated purchase or pickup could create a second effect. The detailed input section below explains the buffering, update and reset boundaries needed to resolve that uncertainty.
+Calibrate the harness with a scene whose expected effect is known. Log the handler invocation and an independently observed effect, such as the inventory count before and after a pickup. Compare a real key press, a synthetic event and a trial with no input. Restore the item, inventory, focus and action state before each trial. If only one delivery path fails, report the unavailable input path alongside the agent's score. Repeatedly issuing an action while the first event is pending can award a pickup twice.
 
 ## How to read lifecycle limits
 
@@ -338,11 +336,6 @@ Browser-engine observation and export also have separate completion surfaces: [T
 [Epic's Behavior Tree overview](https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---overview), inspected as UE 5.8 documentation, describes observed Blackboard conditions aborting lower-priority branches and Simple Parallel/services organizing behavior. Conceptual parallelism does not establish OS-thread parallelism or a generic cancellation contract.
 
 For runtime content updates, [Godot 4.4 pack activation](./work-orders.md#godot-44-content-patches-mounting-is-not-dependency-activation) distinguishes mounted pack bytes from cached resource/dependency activation. This is a separate version-specific source contract, not a hot-update execution result.
-
-## Deliberately retained gaps
-
-None of these rows provides a universal save/reopen driver, cross-engine object identity map, render-completion collector, audio-device observer, console toolchain, license entitlement or deterministic reset fixture. Private studio APIs are not implied. Cancellation and recovery should be validated with disposable projects and owned processes before production use; destructive cleanup, source-control submission, distribution and paid service calls are outside this source-only research.
-
 
 ## Recorded dialogue and mouth-cue validation
 

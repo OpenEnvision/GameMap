@@ -498,8 +498,8 @@
     "type": "tool",
     "collection": "tools",
     "summary": "Generates interactive video worlds from prompts for real-time exploration.",
-    "detail": "Google DeepMind's August 2025 research demonstration reported interactive worlds at 720p and 24 FPS with consistency lasting several minutes. The separate Project Genie prototype limits exploration to 60 seconds; its current help page requires an eligible personal Google AI Ultra account, age 18+, where Ultra is available. Video download is documented, while downloadable engine source, exportable level assets, and deterministic gameplay rules are not established by these sources.",
-    "url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
+    "detail": "Explore video-based generated worlds in Google Labs. Google’s help page says experience length depends on the model and experience. Eligible Ultra subscribers have access, and Pro subscribers can join a waitlist. Users must be 18 or older and daily limits apply. The product documents video downloads. Use it to study environment and camera ideas for your own game.",
+    "url": "https://labs.google/fx/projectgenie",
     "tags": [
       "interactive-video",
       "neural-simulator",
@@ -516,8 +516,12 @@
       "world"
     ],
     "year": 2025,
-    "verified": "2026-10-19",
+    "verified": "2026-11-26",
     "links": [
+      {
+        "label": "Original Genie 3 research demonstration",
+        "url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
+      },
       {
         "label": "Project Genie access and limits",
         "url": "https://support.google.com/labs/answer/16875695?hl=en"
@@ -702,21 +706,25 @@
   },
   {
     "id": "marble",
-    "name": "World Labs Marble",
+    "name": "World Labs Atlas",
     "category": "world",
     "type": "tool",
     "collection": "tools",
-    "summary": "Generates persistent, navigable 3D scenes with splat and mesh exports.",
-    "detail": "Marble supports multimodal world creation, exports Gaussian splats, visual meshes, and collision meshes for approximate physics, and renders video along camera paths. Compared with pure video continuation, it produces spatial assets for downstream engines. Developers still need to build character behavior, quest logic, and game loops. According to the inspected web-app guide, collider mesh export is included with Standard and high-quality textured GLB export requires Pro.",
-    "url": "https://www.worldlabs.ai/blog/marble-world-model",
+    "summary": "Generates and reconstructs explorable 3D environments, with tools for scene editing and splat-to-mesh conversion.",
+    "detail": "Atlas is the successor to World Labs Marble. Use Chisel for grayboxing, Viewfinder for reconstruction and camera paths, or the Atlas developer API for a scripted workflow. Use exported spatial assets as inputs to an engine pipeline and check scale, collisions and rendering performance in your game. World Labs has announced that Marble and its API will be discontinued on January 8, 2027.",
+    "url": "https://worldlabs.ai/atlas",
     "links": [
       {
-        "label": "Product",
-        "url": "https://marble.worldlabs.ai/"
+        "label": "Atlas web app",
+        "url": "https://atlas.worldlabs.ai/"
       },
       {
-        "label": "Web-app mesh export",
-        "url": "https://docs.worldlabs.ai/marble/export/mesh"
+        "label": "Atlas API quickstart",
+        "url": "https://docs.atlas.worldlabs.ai/quickstart"
+      },
+      {
+        "label": "Legacy Marble announcement",
+        "url": "https://www.worldlabs.ai/blog/marble-world-model"
       }
     ],
     "tags": [
@@ -724,7 +732,8 @@
       "explicit-3d",
       "Gaussian-splatting",
       "mesh-export",
-      "hosted"
+      "hosted",
+      "Marble"
     ],
     "stages": [
       "assets",
@@ -735,7 +744,7 @@
       "3d",
       "world"
     ],
-    "year": 2025,
-    "verified": "2026-10-19"
+    "year": 2026,
+    "verified": "2026-11-26"
   }
 ]

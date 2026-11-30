@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fuse room · GameMap</title>
+    <link rel="stylesheet" href="./room.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1 data-text="title">Fuse room</h1>
+        <a id="language" href="?lang=zh" lang="zh-CN">中文</a>
+      </header>
+      <p class="intro" data-text="instruction">
+        Collect every gold fuse, then enter the gate. Each step advances the red
+        patrol. Use the arrow keys, WASD, or the direction buttons.
+      </p>
+      <div class="board">
+        <canvas id="view" role="img" aria-label="Room map"></canvas>
+        <p id="render-note" hidden data-text="fallback">
+          3D rendering is unavailable. Use the text map below to play.
+        </p>
+      </div>
+      <div class="readings">
+        <span
+          ><span data-text="fuses">Fuses</span> <strong id="count"></strong
+        ></span>
+        <span
+          ><span data-text="time">Time</span> <strong id="time"></strong
+        ></span>
+        <span
+          ><span data-text="moves">Moves</span> <strong id="moves"></strong
+        ></span>
+      </div>
+      <div class="controls">
+        <div class="round-buttons">
+          <button id="start" type="button" data-text="start">
+            Start round
+          </button>
+          <button id="pause" type="button" disabled data-text="pause">
+            Pause
+          </button>
+        </div>
+        <div class="dpad" role="group" aria-label="Move one tile">
+          <button type="button" data-key="up">↑</button>
+          <button type="button" data-key="left">←</button>
+          <button type="button" data-key="down">↓</button>
+          <button type="button" data-key="right">→</button>
+        </div>
+      </div>
+      <p id="status" role="status" aria-live="polite"></p>
+      <details id="map">
+        <summary data-text="textMap">Text map and positions</summary>
+        <pre id="tiles"></pre>
+        <p id="legend"></p>
+        <p id="position"></p>
+      </details>
+      <footer>
+        <span>Three.js r180 · <a href="./vendor/LICENSE">MIT</a></span>
+      </footer>
+    </main>
+    <script type="module" src="./room.js"></script>
+  </body>
+</html>

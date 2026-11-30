@@ -1,8 +1,8 @@
-# Graybox a route and watch someone play it
+# Studying wayfinding in a graybox level
 
-The player reaches a locked exit, turns around, then walks right past the corridor they need. Which piece of the room led them to make that choice? Build a small relay station out of primitives, put someone new in it, and make one change based on where they went.
+A passage can be reachable on a navigation graph and still look like a recess to someone entering the room. In this exercise you will build a small relay station, verify its two return routes, and observe the first route an unfamiliar player takes at a junction.
 
-Start with your existing walking controller. Walk the route with the actual camera, speed, and collision before you bring in a tester. [The Level Design Book](https://book.leveldesignbook.com/process/blockout/playtesting) separates a designer's own check from watching a fresh player. Your walk catches tight doorways. A newcomer can show you what reads as a doorway in the first place. The dimensions and test notes below belong to this exercise.
+Use a first-person walking controller so the participant can see only what is visible from the junction. An overhead camera like the one in the [Three.js rules exercise](practical-guide.md) could reveal a passage before the player reaches its entrance. If you have no playable scene yet, check movement, turning and interaction in an empty room before building the station. A designer's walkthrough checks traversal. A first encounter with the level provides evidence about what the space communicates. [The Level Design Book's playtesting chapter](https://book.leveldesignbook.com/process/blockout/playtesting) describes both methods.
 
 ## 1. Write the brief and draw the connections
 
@@ -31,17 +31,11 @@ The intended sequence is S–J–G, J–C–B, then B–R–G–E. Retracing B�
 5. Add cell, socket and latch states. Installing the cell opens E. R opens only from B's side and stays open for that run.
 6. Reset returns the player to S, restores the cell to B and closes both gates. Prevent leaving the greybox boundary. Keep these rules unchanged between comparison runs.
 
-## 3. State the prediction first
+## 3. Define the decision you will observe
 
-**Hypothesis:** after discovering the empty socket, an unfamiliar player can recognize the gallery route, collect the cell and return to the exit without a route hint.
+Count a player as having inspected G when they interact with the empty socket and its message appears. On their first return to J with no cell, record which exit from J they cross first: toward the gallery C, back toward the socket G, or toward the start S. Use the center of the controller crossing a doorway plane as the boundary for all three. A turn of the camera can be noted separately. If a player picks up the cell first, record that route and mark the planned decision inapplicable. If they reach J but stop before crossing a doorway, record “no choice observed.”
 
-| Question                                | Record                                            | What would challenge the prediction?                      |
-| --------------------------------------- | ------------------------------------------------- | --------------------------------------------------------- |
-| Does the gallery read as traversable?   | First route from J after visiting G               | Repeated returns to G without entering C                  |
-| Does the shortcut communicate a return? | Route after collecting B; attempts at R           | Player overlooks R or mistakes it for another locked exit |
-| Do dimensions fit the controller?       | Snags, failed interactions and camera obstruction | Collision or reach blocks a navigation choice             |
-
-Propose three unfamiliar testers and a 180-second observation window each. Aim for two unassisted completions; any softlock blocks acceptance. This is a revision trigger for a tiny sample, not a population success-rate claim. Log changes to the prediction instead of rewriting it after seeing results.
+Record completion and shortcut use as secondary outcomes. Completion establishes that the player reached the goal. The first route choice addresses the wayfinding question more directly. For this exercise, recruit three people who have never seen the layout and allow up to 180 seconds each. Three minutes is an observation window, not a target completion time. If several people turn back at the same spot, examine the sightline, floor continuity and socket message there. Report the actual counts and routes.
 
 ## 4. Provide feedback and recovery
 
@@ -56,11 +50,11 @@ Check forgetting the cell, visiting R early, retracing the long route and resett
 
 ## 5. Run a blind test and fill the sheet
 
-Give only the controls and “Restore the relay and leave.” Reset to the same state for every tester. Observe silently; do not point toward C or explain the mast. If assistance is necessary, record its time and content and classify the remaining run as assisted. Stop at completion or the time limit; a timeout is a valid outcome.
+Give the controls and the objective “Restore the relay and leave.” Reset to the same state for each participant. Start the clock when they gain control. Observe silently. If they need a hint, write down its time and wording. Keep decisions made before the hint in the unaided record. End the session upon completion, at the time limit, if the participant asks to stop, or if a defect blocks progress. Record the reason.
 
 Record build, controller settings and relevant player experience. Obtain permission before recording. Separate observed actions from your explanation.
 
-| Tester / build | Route and decisions | Times at G, B, R, E | Assistance / outcome | Concrete observation |
+| Session / build | Empty socket interaction; first return to J (times) | First threshold crossed after return (time and route) | First hint (time and words) | Route, end time and outcome |
 | -------------- | ------------------- | ------------------- | -------------------- | -------------------- |
 | ___ / ___      | ___                 | ___                 | ___                  | ___                  |
 | ___ / ___      | ___                 | ___                 | ___                  | ___                  |
@@ -78,33 +72,16 @@ Afterward ask: “What did you think the goal was?”, “Which openings seemed 
 
 Avoid simultaneously adding arrows, a minimap and brighter rewards. Keep a change log and repeat reverse-route and reset checks after each revision.
 
-## 7. Decide what is ready
+## 7. Interpret traversal, wayfinding and agent performance separately
 
-| Acceptance check                                                           | Evidence / result | Decision                   |
-| -------------------------------------------------------------------------- | ----------------- | -------------------------- |
-| Both returns work; reset restores every state                              | ___               | Pass / revise / not tested |
-| No unreachable cell, stuck gate or collision blocker                       | ___               | Pass / revise / not tested |
-| Blind-test criterion checked without hiding assistance or timeouts         | ___               | Pass / revise / not tested |
-| One prioritized revision has an observation and an alternative explanation | ___               | Pass / revise / not tested |
+Complete both return routes yourself. Reset with the cell in hand and again after reaching the exit. Resolve any reproducible softlock before testing the layout with players. In the report, give the number who started, how many reached J after inspecting G, and the first direction each took before receiving a hint. Account separately for a hint or stop before any choice. For instance, if two of three players reach the planned decision and just one enters C first, state what the other two players did. Use a view from the test build to document the sightline at J.
 
-Keep the greybox editable until you can explain the remaining uncertainty. Art production can follow that decision.
-
-## Carry one decision across the three templates
-
-The following filled entries show how the records connect. They are illustrative entries for the relay station, with no observed participant result.
-
-| Template | Example entry |
-| --- | --- |
-| Level brief | At the hub, a first-time player should recognize the gallery as a route after seeing the empty socket. Record the first turn from the hub. Keep controller and objective fixed. |
-| Playtest report | Record at the first return to the hub: time, chosen opening, what the player said, and whether a hint was given. Before the test, leave the observation and outcome fields blank. |
-| Review | If players pass the gallery repeatedly and describe it as a recess, test the opening silhouette in the next build. Retain the previous build and observe the same decision with a new player. |
-
-A construction agent can submit the scene and the named acceptance routes. A gameplay agent can check reachability, latch state or reset behavior using a fixed interface and budget. Use first-time human players to assess whether the opening reads as traversable and whether the objective is clear. Keep the three records separate and identify the test subject in each. See [development evaluation](../evaluation/development-evaluation.md).
+For a game-playing agent, record whether the controller receives a navigation mesh, object coordinates or a complete map. A successful trip from G to C establishes reachability for that agent and starting state. It gives little evidence about whether a person can recognize the entrance from a first-person view. To compare two policies on the same layouts with a fixed move limit, use [the game-playing policy experiment](../evaluation/playing-policies.md).
 
 ## Supporting materials, download and attribution
 
 Extend the exercise with the [level brief](../skills/level-design/templates/level-brief.md), [playtest report](../skills/level-design/templates/playtest-report.md) and [review template](../skills/level-design/templates/review.md). Read deeper guidance on [metrics](../skills/level-design/references/blockout-metrics.md), [spatial connections and gates](../skills/level-design/references/spatial-layout.md), and [wayfinding and playtesting](../skills/level-design/references/wayfinding-playtesting.md).
 
-[Read the skill](../skills/level-design/SKILL.md) or [download its complete package](../../website/public/skills/level-design.zip). Installation is optional; extraction installs no engine integration. The unchanged English package contains instructions, thirteen topical/source references and three templates, primarily for 3D work. State new assumptions when adapting it to 2D. It bundles no book screenshots, game assets, linked videos, external articles or pi configuration.
+[Read the skill](../skills/level-design/SKILL.md) or [download its complete package](../../website/public/skills/level-design.zip). Installation is optional; extraction installs no engine integration. The package contains instructions, thirteen topical/source references and three templates, primarily for 3D work. State new assumptions when adapting it to 2D. It bundles no book screenshots, game assets, linked videos, external articles or pi configuration.
 
 The community adaptation of **[The Level Design Book](https://book.leveldesignbook.com/)**, founded and primarily written/edited by **Robert Yang**, with contributors including **Andrew Yoder**, is **CC BY-NC-SA 4.0**. Retain attribution and adaptation notices and observe noncommercial/share-alike conditions. See the [license and third-party exceptions](../skills/level-design/LICENSE.md) and [source map, reading snapshot and unfinished sections](../skills/level-design/references/source-map.md). A host tool's MIT license does not replace these terms. This notice does not change the rest of GameMap's license or automatically determine every resulting game's license.

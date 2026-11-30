@@ -1,37 +1,26 @@
-# Design and evaluate runtime NPCs
+# Evaluating decisions and dialogue in game NPCs
 
-A guard sees the player, follows them to a shut door, and gets stuck running into it. Decide what the guard should do before you choose an AI tool. Should it wait, look for another route, or give up and go back to its post? Later in this guide, a different NPC helps the player find a way through a small level.
+A guide at a junction recommends the footbridge. While the guide is speaking, the bridge closes. The line may sound entirely in character even though following it now strands the player. This encounter gives us three distinct questions. Did the policy choose a legal route? Did the player understand the hint? Could the game recover when the advice ceased to be valid? Each requires a different observation.
 
-## Choose the smallest useful system
+## Establish a behavioral baseline
 
-| Player-facing need | Starting point | What to verify |
+Build one junction with two routes and a switch that closes the bridge. In the baseline, an authored rule reads the open routes and selects one of two hint IDs. The game displays a fixed line for each ID. For a wording experiment, keep the rule and vary only how the selected hint is expressed. For a planning experiment, keep the lines and compare the rule with a policy that selects a hint ID. Altering both components in the same comparison makes a difference in completion rate hard to explain.
+
+Park and colleagues studied the perceived believability of agents with memory, reflection and planning in a social sandbox. A navigation study needs a different outcome. An engine event can establish that the player reached the exit. A participant's judgment is needed to establish whether the guide's explanation made sense to them. [Generative Agents](https://arxiv.org/abs/2304.03442)
+
+## A delayed response at the junction
+
+Record which routes the NPC could observe at request time, the hint it proposed, the routes available when the reply arrived and the line the player actually saw. Give each request a session and sequence number. The game checks route availability before displaying the proposal. After a reload it discards replies from the previous session. [State and replay](../evaluation/gameplay-state.md)
+
+| Trial | Intervention | Observation that would expose a defect |
 | --- | --- | --- |
-| Predictable patrols, combat telegraphs or quest progression | Authored state machine, behavior tree or utility rules | Reachable states, readable cues, repeatable transitions and recovery |
-| Natural phrasing or optional questions about game lore | Authored quest state with generated responses grounded in approved facts | Consistency with the current state, supported languages, latency and a usable authored fallback |
-| Longer-horizon social or tactical decisions | Planner or learned policy that proposes a bounded action | Scenario success, state validity, recovery under disturbances and cost per episode |
+| First visit | Leave both routes open | The selected hint names a location outside the map |
+| Bridge closure | Close the bridge after the request and before the reply | The displayed line still sends the player across it |
+| Interrupted session | Reload at the junction while a reply is pending | A line from the previous session appears after the reload |
+| Service delay | Delay the reply past a declared limit | The player cannot obtain the authored fallback or leave the conversation |
 
-Use a small authored baseline first. Epic's [behavior tree documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-trees-in-unreal-engine) gives one engine implementation using decision branches and blackboard state. Park and colleagues' [Generative Agents](https://arxiv.org/abs/2304.03442) studies memory, planning and reflection in a social sandbox. Its believability results motivate ablations for a similar research question. Quest integrity and shipping budgets require their own evidence.
+## Interpret performance at two levels
 
-For the guard, sketch patrol, chase, search, and return. At the closed door, let a failed route or a short movement timeout send it to search or return. Check three situations in the same room: the door closes while it is chasing, the player comes back into view, and the guard reaches its post again. If those transitions are all the design calls for, keep the policy authored. Add a planner when choosing among several routes or goals is the mechanic you want to vary.
+Run both policies on the same saved states and closure schedules. Report how many proposals pointed to a closed route and how many of those reached the screen. A validation layer may intercept every bad proposal. Reporting only displayed errors would then conceal a weak policy, while counting rejected proposals as misleading advice would misdescribe the player's experience. Record timeouts and fallback use alongside successful responses.
 
-## Keep world state authoritative
-
-In the guide-NPC exercise, the engine supplies the current route availability, quest stage and knowledge the NPC may reveal. The policy returns an authored hint ID, a safe waypoint request, or no action. Validate each proposal against the current snapshot and check again at commit. The engine owns navigation, rewards, door state and saved progress. Optional generated wording is a separate output with its own content checks.
-
-| Condition | Expected behavior | Observable check |
-| --- | --- | --- |
-| Route blocked | Offer a reachable alternative from the current quest state | No locked route is marked traversable |
-| Player leaves or reloads mid-request | Discard the stale response or recreate the request for the new state | No old hint or waypoint appears after the new session starts |
-| Invalid action or timeout | Show the authored hint and let the player continue | The fallback appears within the budget and progress stays available |
-| Same request delivered twice | Apply any game effect once using a request identity | The event log has one committed effect and the saved state agrees |
-| Unapproved, off-topic or unsupported-language output | Use a localized authored response or offer the supported interaction | The displayed result stays within the approved experience |
-
-Review [gameplay state and durable effects](../evaluation/gameplay-state.md) for save, replay and transaction boundaries. If a remote policy is involved, budget requests per encounter and define data retention, player-visible service failure, and who can switch off the live path. Test the offline or scripted path using the same build.
-
-## Compare behavior under the same conditions
-
-Write the claim before collecting examples. A concrete hypothesis is that variable wording helps players identify the right route without increasing false hints or breaking the interaction when the service times out. Compare authored hints with the same hints expressed by a generator while holding the level, quest logic and fallback fixed. Test a planning change separately with its own baseline.
-
-Keep fixture states for first visit, blocked route, resumed save, and interrupted request. Use the same scenario IDs, time limits and allowed observations for both variants. Freeze the build, content snapshot, policy settings and grader. Separate prompts used to tune the feature from held-out cases. Store versioned inputs and redacted outputs so failures can be inspected later.
-
-Record mission success and state violations separately from human ratings for clarity and character consistency. Include unassisted completion, timeout and fallback rates, response latency percentiles, cost per completed interaction and the number of trials behind each value. Have raters use the same questions and avoid revealing the system when feasible. Treat playtest observations as qualitative evidence when the sample is small. Follow the [development evaluation guide](../evaluation/development-evaluation.md) for choosing evidence and reporting limitations.
+For a study of comprehension, give first-time players one version of the encounter without identifying its author. Ask which route they would take and why before revealing the outcome. Assign versions across participants or counterbalance order across comparable junctions. Seeing the same solution twice teaches the route. Count participants independently of dialogue turns and quote a specific misunderstanding when explaining a failed hint. [Designing a development evaluation](../evaluation/development-evaluation.md)

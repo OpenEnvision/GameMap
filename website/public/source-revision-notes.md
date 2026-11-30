@@ -1,3 +1,3 @@
-# Source revision and implementation boundaries
+# Citing a game tool at a specific revision
 
-This document has moved to [Source revision and implementation boundaries](./docs/evaluation/source-revisions.md).
+This document has moved to [Citing a game tool at a specific revision](./docs/evaluation/source-revisions.md).

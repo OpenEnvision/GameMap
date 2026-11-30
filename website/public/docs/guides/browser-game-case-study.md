@@ -1,12 +1,10 @@
-# Read a browser game as a case study
+# A case study from browser play and project history
 
-Open a game, choose one short interaction, and write down what happens. Then compare your observation with the creator's materials. The three exercises below focus on route feedback, exploration state and enemy movement.
+When a creator credits a coding agent, the current build can show how one game behaves. Establishing how a particular feature was produced takes different evidence. In this exercise, choose one mechanic, observe a successful and a failed interaction, then look for a change in the development record that could explain the difference. [Playable cases](/examples/?access=playable)
 
-## Pick a case with something to compare
+## Define the case before playing
 
-AI Arcade pairs games with prompts or skills when creators share them. Playground Arcade helps you find games by how you want to play. Game Off asks entrants for a public source repository, so you can compare a submission with its project files and check any AI-use claims in the creator's own notes. [AI Arcade](https://aiarcade.games/make) · [Playground Arcade](https://playgroundarcade.com/) · [Game Off](https://itch.io/jam/game-off-2026)
-
-Start with [browser-playable GameMap cases](/examples/?access=playable). Choose a case with a working play link and at least one creator-owned source, such as a repository, development log or build account.
+Write down the build URL, date, device and a starting condition another person can reach. Decide what would count as a counterexample. For an enemy that should remain on its platform, the counterexample might be a ghoul moving horizontally through empty space after walking beyond the edge. Deliberately approach the edge from both directions. If the behavior never occurs, report how many opportunities the trial supplied. A brief uneventful clip may have supplied none.
 
 ## How MOTHLIGHT became a driving game
 
@@ -26,13 +24,8 @@ Open the [GothicVania case](/examples/gothicvania-codex/), approach a ghoul and 
 
 The author describes how feedback from the browser revealed a floating enemy. The progress log records adding gravity and restricting airborne steering, followed by a switch from chasing to edge patrol. Compare that sequence with the current behavior. The credits also identify contributions beyond the agent-written code, including human-made art and music and a level the author built in Tiled. [Build account](https://github.com/acatovic/gothicvania-codex-demo#the-story) · [Progress log](https://github.com/acatovic/gothicvania-codex-demo/blob/main/PROGRESS.md) · [Credits](https://github.com/acatovic/gothicvania-codex-demo#attribution)
 
-## Leave with one useful comparison
+## Write one claim that a reader can check
 
-Record four things.
+A compact case note identifies the observed behavior, the creator's account and what remains unresolved. For the ghoul, write down the inputs and whether a fall occurred. Cite the progress entry that describes the change. If you can run both the earlier revision and the modified one, replay the same setup in each. If only today's hosted build is available, the evidence supports a description of current behavior and an attributed account of the fix. It cannot establish the effect of the change in isolation.
 
-- The play URL, visit date, device and exact input sequence.
-- One observed result, with a screenshot or short recording if useful.
-- The creator's explanation and its source link. Record the commit if you read the code.
-- One idea to adapt, plus the unanswered question you would test first.
-
-Choose something bounded, such as gate feedback or enemy grounding. Before copying code or assets, check their respective notices. A useful case study explains one design or implementation decision well enough to inform your next task.
+For a claim about development efficiency, a finished game and a prompt history leave the comparison unfinished. You would also need task selection, time spent on discarded attempts, human editing time and a comparable development condition. These case studies can motivate such a study without supplying those measurements. [Evaluating a development agent](../evaluation/development-evaluation.md)

@@ -1316,14 +1316,25 @@ for (const prefix of ["website/public", ...(checkBuilt ? ["dist"] : [])]) {
   );
 }
 console.log(
-  `Repository import checks passed: ${repositoryResearch.source.indexed_count} indexed candidates plus one reference; complete inventory and generated evidence ledger.`,
+  `Repository import checks passed: ${repositoryResearch.source.indexed_count} indexed candidates, one reference, and ${repositoryResearch.records.length - repositoryResearch.source.indexed_count - 1} supplemental reviews; complete inventory and generated evidence ledger.`,
 );
 
 for (const mutate of [
-  (data) => data.records.pop(),
+  (data) =>
+    data.records.splice(
+      data.records.findIndex((row) => row.group === "core"),
+      1,
+    ),
   (data) => delete data.group_titles.core,
   (data) => (data.records[0].limitations = null),
   (data) => (data.records[0].source_urls = ["javascript:alert(1)"]),
+  (data) => {
+    const supplemental = data.records.find(
+      (row) => row.group === "supplemental",
+    );
+    if (supplemental) supplemental.canonical_repo = data.source.reference_repo;
+    else data.group_titles.supplemental = "Unused discovery group";
+  },
 ]) {
   const invalid = structuredClone(repositoryResearch);
   mutate(invalid);

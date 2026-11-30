@@ -1,6 +1,6 @@
 # 工具、资源、TrenchBroom、Quake 与文件格式
 
-来源：[工具](https://book.leveldesignbook.com/appendix/tools)、[TrenchBroom](https://book.leveldesignbook.com/appendix/tools/trenchbroom)、[素材与资源](https://book.leveldesignbook.com/appendix/resources)、[推荐演讲](https://book.leveldesignbook.com/appendix/resources/talks)、[推荐书籍](https://book.leveldesignbook.com/appendix/resources/books)、[Quake 资源](https://book.leveldesignbook.com/appendix/resources/quake)、[Quake 打包](https://book.leveldesignbook.com/appendix/resources/quake/how-to-package)、[文件格式](https://book.leveldesignbook.com/appendix/resources/formats)、[FGD](https://book.leveldesignbook.com/appendix/resources/formats/fgd)、[MAP](https://book.leveldesignbook.com/appendix/resources/formats/map)、[MDL](https://book.leveldesignbook.com/appendix/resources/formats/mdl)、[社区](https://book.leveldesignbook.com/appendix/communities)。依据 CC BY-NC-SA 4.0 改编与重组，但第三方材料保留各自权利；参见[许可](../LICENSE.md)。
+若研究生成的 Quake 地图，应将可编辑地图源文件、编译成品、编译器版本与参数一起保存。如果某条路线无法通行，对照源几何与受试者实际使用版本中的碰撞。单张编辑器截图无法确定他们拿到的是哪一个构建。
 
 ## 1. 选择工作流程，而非时髦标志
 
@@ -215,3 +215,7 @@ MDL 扩展名并不代表跨游戏通用、可互换的模型格式。
 ## 交付物
 
 推荐最简工具链并说明其假设，提供已验证的测试地图流水线、已知兼容性缺口、资源来源和可复现的包。区分当前验证与从快照复制的建议。
+
+## 来源与署名
+
+来源：[工具](https://book.leveldesignbook.com/appendix/tools)、[TrenchBroom](https://book.leveldesignbook.com/appendix/tools/trenchbroom)、[素材与资源](https://book.leveldesignbook.com/appendix/resources)、[推荐演讲](https://book.leveldesignbook.com/appendix/resources/talks)、[推荐书籍](https://book.leveldesignbook.com/appendix/resources/books)、[Quake 资源](https://book.leveldesignbook.com/appendix/resources/quake)、[Quake 打包](https://book.leveldesignbook.com/appendix/resources/quake/how-to-package)、[文件格式](https://book.leveldesignbook.com/appendix/resources/formats)、[FGD](https://book.leveldesignbook.com/appendix/resources/formats/fgd)、[MAP](https://book.leveldesignbook.com/appendix/resources/formats/map)、[MDL](https://book.leveldesignbook.com/appendix/resources/formats/mdl)、[社区](https://book.leveldesignbook.com/appendix/communities)。依据 CC BY-NC-SA 4.0 改编与重组，但第三方材料保留各自权利；参见[许可](../LICENSE.md)。

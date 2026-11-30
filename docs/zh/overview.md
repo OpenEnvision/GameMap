@@ -8,7 +8,7 @@
 
 收录可研究的游戏案例、项目里用得上的制作指南，以及评估游戏 AI 的原始资料。
 
-[网站](https://openenvision.org/GameMap/) · [资源目录](reference/catalog.md) · [文档](guides/practical-guide.md) · [中文指南](guides/reading-guide.md) · [贡献指南](contributing.md)
+[网站](https://openenvision.org/GameMap/) · [资源目录](reference/catalog.md) · [文档](https://openenvision.github.io/GameMap/docs/zh/) · [中文指南](guides/reading-guide.md) · [贡献指南](contributing.md)
 
 </div>
 
@@ -44,11 +44,15 @@ https://github.com/OpenEnvision/GameMap
 - [署名与复用](#attribution-and-reuse)
 - [引用方式](#citation)
 
+<a name="motivation"></a>
+
 ## 动机
 
 AI 辅助游戏开发涉及多种分散在不同载体中的资料：面向游戏引擎的编码智能体与 MCP 桥接、程序化与生成式资产管线、附带完整源码的浏览器与桌面可玩游戏、世界模型论文，以及覆盖验证、运行时性能与 API 条款的生产复盘笔记。
 
 这一领域演进迅速，并将成熟工具、局部研究代码、录屏演示与营销预览混杂在一起。GameMap 将其整理为结构化、经来源核查的图谱，帮助读者在投入生产工作流之前迅速确认哪些项目真正可玩、哪些公开了完整源码、哪些可本地运行或依赖托管 API，以及尚存哪些使用限制。
+
+<a name="what-gamemap-is"></a>
 
 ## GameMap 的定位
 
@@ -65,6 +69,8 @@ GameMap 不是：
 - 在不可比的任务或硬件条件下对模型、引擎或工作室做排名的榜单。
 - 对第三方项目的独立试玩背书、安全认证或商业许可授权。
 - 替代读者亲自查阅原始仓库、论文、模型卡与上游许可证的快捷方式。
+
+<a name="scope"></a>
 
 ## 收录范围
 
@@ -85,7 +91,7 @@ GameMap 不是：
 | `publishing` | 发行：商店、游戏分发与发布工作流。 | [生产研究总览](production/overview.md) |
 | `world` | 世界模型：学习型模拟、基于代码的状态、神经渲染与交互世界。 | [世界模型](ecosystem/world-models.md) |
 
-四个集合为 `tools`（工具与平台）、`learning`（指南与示例）、`research`（研究与基准）及 `reference`（技术参考）。论文和研究原型与可使用工具保持区分；底层操作系统或引擎 API 则属于技术参考。稳定的 `2d` 与 `3d` 分类 ID 描述资产工作，`dimensions` 独立记录资源是否适用于 2D 或 3D 游戏。
+三个集合为 `tools`（工具与平台）、`learning`（指南与示例）和 `research`（研究与基准）。论文和研究原型归入 `research`。稳定的 `2d` 与 `3d` 分类 ID 描述资产工作，`dimensions` 独立记录资源是否适用于 2D 或 3D 游戏。
 
 ### 集合与文档支柱
 
@@ -94,10 +100,12 @@ GameMap 不是：
 | 支柱 | 收录内容 | 入口 |
 | --- | --- | --- |
 | 资源目录 | 可检索、可筛选的工具、框架、基准、论文与文档条目。 | [完整资源目录](reference/catalog.md) |
-| 游戏与工作流 | 浏览器与桌面可玩项目、创作者构建证据与完整游戏源码。 | [游戏案例](/examples/) |
+| 游戏与工作流 | 浏览器与桌面可玩项目、创作者构建证据与完整游戏源码。 | [游戏案例](https://openenvision.github.io/GameMap/zh/examples/) |
 | 生产与测试 | 实用引擎接口、评估方法、测试起步套件与证据边界。 | [测试参考库](reference/testing-library.md) |
-| 仓库研究 | 覆盖游戏、引擎、智能体、工具和研究的仓库证据，附核查范围和许可状态。 | [仓库研究](/research/) |
+| 仓库研究 | 覆盖游戏、引擎、智能体、工具和研究的仓库证据，附核查范围和许可状态。 | [仓库研究](https://openenvision.github.io/GameMap/zh/research/) |
 | 关卡设计技能 | 包含空间布局参考资料与可复用评审模板的完整技能包。 | [关卡设计指南](guides/level-design.md) |
+
+<a name="editorial-standard"></a>
 
 ## 编辑与证据标准
 
@@ -112,6 +120,8 @@ GameMap 不是：
 | 分类契合度 | 条目是否准确映射到规范分类、阶段、维度与稳定的 `kind:id` 标识，而不通过重复录入虚增数量？ |
 
 研究候选不会被静默提升为精选资源或已核验的可玩案例，普通引擎基础项目也不会被标注为 AI 创作游戏。完整字段规范与证据细则见[贡献指南](contributing.md)。
+
+<a name="information-architecture"></a>
 
 ## 信息架构
 
@@ -143,6 +153,8 @@ GameMap 不是：
 | `scripts/` | 构建生成器（`build/`）、校验器（`check/`）、共享目录库（`lib/`）与 Supabase 直连 SQL 助手（`community-direct.mjs`）。 |
 | `supabase/direct-mode/` | 可选的零服务器 Supabase 直连社区 SQL 模式与 RPC 配置。 |
 
+<a name="metadata-model"></a>
+
 ## 元数据模型
 
 结构化资源遵循 `website/content/contracts.ts` 中声明的版本化契约。`data/segments/*.json` 中的每个分片都以稳定、手工编排的 `id` 存储记录：
@@ -168,6 +180,8 @@ GameMap 不是：
 
 权威模式定义、渲染覆盖保证、一对多录屏模型与双语指纹校验规则见[内容模型与覆盖契约](project/content-model.md)。
 
+<a name="local-development"></a>
+
 ## 本地开发
 
 GameMap 需要 **Node.js 22.22 或更高版本** 。运行以下命令启动本地开发服务器：
@@ -187,6 +201,10 @@ npm run preview
 
 公共网站使用 Fumadocs、React Router、TypeScript 和 Vite 静态预渲染。完整构建与预览说明见[开发与部署](project/deployment.md)。
 
+运行 `npm run package:source` 可从当前工作树（含本地修改）打包生成 `build/GameMap-source.zip`。打包需要 Git 和 Python 3.9 或更高版本，并遵循项目的 `.gitignore` 规则。如需写入其他磁盘路径，可通过 `npm run package:source -- /path/to/GameMap-source.zip` 指定输出位置。
+
+<a name="deployment-and-community"></a>
+
 ## 部署与社区模式
 
 GameMap 通过 `.github/workflows/deploy-pages.yml` 直接部署到 **GitHub Pages** ，无需独立后端服务器：
@@ -204,6 +222,8 @@ Settings -> Pages -> Build and deployment -> Source -> GitHub Actions
 
 Supabase 直连模式 SQL 生成（`npm run community:direct-sql`）与可选 GitHub Actions 仓库变量（`GAMEMAP_SUPABASE_URL`、`GAMEMAP_SUPABASE_PUBLISHABLE_KEY`）见[开发与部署](project/deployment.md)。
 
+<a name="quality-assurance"></a>
+
 ## 质量保障
 
 提交拉取请求或发布版本前，运行以下仓库校验：
@@ -218,11 +238,15 @@ Supabase 直连模式 SQL 生成（`npm run community:direct-sql`）与可选 Gi
 
 这些自动化校验验证内部一致性、译文完整性与渲染覆盖率，不会安装、训练或执行第三方游戏仓库。
 
+<a name="attribution-and-reuse"></a>
+
 ## 署名与复用
 
 仓库代码及 GameMap 自编文档采用 **MIT 许可证** （`LICENSE`）。原始项目、品牌标志与第三方媒体归各自权利人所有。
 
 随附的关卡设计改编内容采用 **CC BY-NC-SA 4.0** ，带有非商业使用和相同方式共享条件。复用前请阅读其[署名与许可证](skills/level-design/LICENSE.md)。
+
+<a name="citation"></a>
 
 ## 引用方式
 

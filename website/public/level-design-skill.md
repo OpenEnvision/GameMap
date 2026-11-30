@@ -1,3 +1,3 @@
-# Graybox a route and watch someone play it
+# Studying wayfinding in a graybox level
 
-This document has moved to [Graybox a route and watch someone play it](./docs/guides/level-design.md).
+This document has moved to [Studying wayfinding in a graybox level](./docs/guides/level-design.md).

@@ -1,3 +1,3 @@
-# Visual-feedback mechanisms for game-creation harnesses
+# Designing a visual feedback experiment
 
-This document has moved to [Visual-feedback mechanisms for game-creation harnesses](./docs/assets/visual-feedback.md).
+This document has moved to [Designing a visual feedback experiment](./docs/assets/visual-feedback.md).

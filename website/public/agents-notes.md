@@ -1,3 +1,3 @@
-# Coding agents and game tool integrations
+# Comparing coding agents in a running game project
 
-This document has moved to [Coding agents and game tool integrations](./docs/ecosystem/agents.md).
+This document has moved to [Comparing coding agents in a running game project](./docs/ecosystem/agents.md).

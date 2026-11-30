@@ -1,8 +1,8 @@
-# Coding-agent game interfaces: source evidence
+# Source records for game agent interfaces
 
-Your Godot test runner prints “All 0 tests passed” after an edit. Start with the [Godot Forge test parser](#godot-forge-code-quality) below. If your checkout uses that implementation, compare the raw process exit status and test output with the list of tests you expected to run. For a boundary check, run a known passing test and a known failing test in the same project. Record an empty or unrecognized run as unverified.
+A research report might say that an agent had “Godot access.” That phrase could mean reading files, inspecting scene nodes in the editor, sending inputs to a running game or launching tests. These operations expose different information. Use the records below to identify the repository, revision and process that implemented each operation in the condition you intend to cite. [Comparing agent interfaces](../ecosystem/agents.md)
 
-Find your exact bridge before using any of these notes. Two tools called Godot Forge appear below, one for editor and runtime operations and one for code feedback. Match the repository and revision to your checkout, then check whether the operation needs a running game, writes project files, or starts another engine process.
+Two repositories use the name Godot Forge. The code-quality entry concerns how test output is parsed. If your runner reports that zero tests passed, verify a known failure and a known success in the same project and compare the expected case names with the raw output. An empty result leaves the behavior under test unobserved. [Godot Forge parser record](#godot-forge-code-quality)
 
 ## codex-official-browser-game-workflow
 

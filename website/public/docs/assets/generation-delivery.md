@@ -1,10 +1,10 @@
-# Generation jobs, artifact delivery, and asset acquisition
+# From a generation request to an asset you can inspect
 
-You submit a prop for generation, close the laptop, and return to a timeout message. Start recovery from the existing task identity. Query its state and available outputs before submitting again; the message describes the client's wait, while the provider may still be working.
+Suppose a study requests ten props, eight generation jobs finish, seven files arrive before their links expire, and five work in the target scene. These hypothetical numbers describe three distinct results: eight completions per ten requests, seven acquired assets per eight completed jobs, and five usable assets per ten requests. Reporting only five successes among the seven available files conceals where the other attempts ended.
 
-Meshy's [text-to-3D workflow](https://docs.meshy.ai/en/api/text-to-3d) makes the handoff concrete: an untextured preview is one task, and refinement uses that successful preview's ID to create textures. Keep both task identities and archive the preview if refinement fails. Record the actual failure stage so a missing texture does not erase usable geometry or trigger another geometry request unnecessarily.
+Give each brief a stable identifier and link every attempt, including retries, to that brief. On a timeout, inspect the existing job before resubmitting. In Meshy's two-stage workflow, refinement refers to a successful preview, so a texture failure and a geometry failure can require different repairs. Preserve the provider response and downloaded files under their respective task identifiers. [Meshy text-to-3D workflow](https://docs.meshy.ai/en/api/text-to-3d)
 
-Before engine import, require the output roles declared for this asset, completed local copies and matching hashes. The [archive gate](#run-a-local-archive-gate-before-engine-import) below gives a model/base-color/normal example; change that profile to match your material. Keep remote completion, acquired files and import acceptance as separate results. For usage rights, see [provider and model terms](./api-terms.md).
+The [local archive exercise](#run-a-local-archive-gate-before-engine-import) checks that the files required by a particular brief arrived intact. Run it on one complete candidate, then on a copy with one required map missing. The expected outcomes are a pass and a named missing file or role. After a pass, open the asset in its receiving scene and check whether it performs its intended function.
 
 ## A job ID is not an imported asset
 

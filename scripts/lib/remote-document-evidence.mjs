@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { parse } from "parse5";
+import gameAudit from "../../data/segments/threejsai-game-audit.json" with { type: "json" };
 
 // These two creator-hosted evidence URLs occur in the pinned rendered prose, not
 // GameMap navigation or hosting configuration. Keep the exception source-specific.
@@ -45,6 +46,24 @@ export const historicalDocumentEvidence = {
   },
 };
 
+// Creator-hosted games are external destinations for their reviewed cases.
+// Keep them out of the site's own navigation and hosting configuration.
+const structuredEvidenceUrls = new Map(
+  Object.entries(historicalDocumentEvidence.structuredSource.records),
+);
+for (const entry of gameAudit.rows) {
+  if (
+    entry.status === "accepted" &&
+    /(^|\.)chatgpt\.site$/i.test(new URL(entry.gameUrl).hostname)
+  ) {
+    structuredEvidenceUrls.set(`example:${entry.example}`, entry.gameUrl);
+  }
+}
+const routerEvidenceUrls = new Set([
+  ...historicalDocumentEvidence.urls,
+  ...structuredEvidenceUrls.values(),
+]);
+
 function isPinnedRouterEvidence(node) {
   if (node.parentNode?.tagName !== "script" || node.parentNode.attrs?.length)
     return false;
@@ -63,10 +82,7 @@ function isPinnedRouterEvidence(node) {
       ((value >= 0 && value < table.length) || value === -5 || value === -7);
     return table.every((value) => {
       if (typeof value === "string")
-        return (
-          !/chatgpt\.site/i.test(value) ||
-          historicalDocumentEvidence.urls.includes(value)
-        );
+        return !/chatgpt\.site/i.test(value) || routerEvidenceUrls.has(value);
       if (
         value === null ||
         typeof value === "number" ||
@@ -93,6 +109,7 @@ function isPinnedRouterEvidence(node) {
 }
 
 export function assertHistoricalDocumentEvidence(html, page) {
+  const home = page === "" || page === "zh/";
   const slug = /^(?:zh\/)?docs\/(.+)\/$/.exec(page)?.[1];
   const approved = historicalDocumentEvidence.documents[slug];
   const generated =
@@ -101,7 +118,26 @@ export function assertHistoricalDocumentEvidence(html, page) {
       slug?.replace(/^zh\//, ""),
     );
   const attr = (node, name) => node.attrs?.find((a) => a.name === name)?.value;
+  const hasClass = (node, name) =>
+    (attr(node, "class") || "").split(/\s+/).includes(name);
   const hasHost = (value) => /chatgpt\.site/i.test(value || "");
+  const exampleId = /^(?:zh\/)?examples\/([^/]+)\/$/.exec(page)?.[1];
+  const exampleKey = exampleId ? `example:${exampleId}` : undefined;
+  const redirect = structuredEvidenceUrls.get(exampleKey);
+  function isPinnedGameRedirect(node, attribute) {
+    if (!redirect) return false;
+    return (
+      (node.tagName === "meta" &&
+        attr(node, "http-equiv") === "refresh" &&
+        attribute.name === "content" &&
+        attribute.value === `0;url=${redirect}`) ||
+      (node.tagName === "a" &&
+        attribute.name === "href" &&
+        attribute.value === redirect &&
+        node.parentNode?.tagName === "main" &&
+        attr(node.parentNode, "data-game-redirect") === exampleKey)
+    );
+  }
   function isPinnedStructuredHostText(node) {
     if (node.nodeName !== "#text") return false;
     const text = (node.value || "").trim();
@@ -117,7 +153,7 @@ export function assertHistoricalDocumentEvidence(html, page) {
       if (parent.tagName === "article") {
         const key =
           attr(parent, "data-content-key") || attr(parent, "data-content-ref");
-        const pinned = historicalDocumentEvidence.structuredSource.records[key];
+        const pinned = structuredEvidenceUrls.get(key);
         if (pinned && text === new URL(pinned).host) matched = true;
       }
     }
@@ -131,15 +167,22 @@ export function assertHistoricalDocumentEvidence(html, page) {
       `Legacy hosting text outside an approved evidence link: ${page}`,
     );
     for (const attribute of node.attrs || []) {
-      if (!hasHost(attribute.value)) continue;
+      if (!hasHost(attribute.value) || isPinnedGameRedirect(node, attribute))
+        continue;
       let prose = false;
       let article = false;
       let structuredEvidence = false;
+      let gameWall = false;
       let chrome = false;
       let articleHeader = false;
       for (let parent = node.parentNode; parent; parent = parent.parentNode) {
-        if ((attr(parent, "class") || "").split(/\s+/).includes("prose"))
-          prose = true;
+        if (hasClass(parent, "prose")) prose = true;
+        if (
+          home &&
+          parent.tagName === "section" &&
+          hasClass(parent, "game-wall")
+        )
+          gameWall = true;
         if (
           parent.tagName === "article" &&
           attr(parent, "data-content-key") === `document:${slug}`
@@ -149,8 +192,7 @@ export function assertHistoricalDocumentEvidence(html, page) {
           attr(parent, "data-content-key") || attr(parent, "data-content-ref");
         if (
           parent.tagName === "article" &&
-          historicalDocumentEvidence.structuredSource.records[key] ===
-            attribute.value
+          structuredEvidenceUrls.get(key) === attribute.value
         )
           structuredEvidence = true;
         if (["nav", "script", "style"].includes(parent.tagName)) chrome = true;
@@ -161,12 +203,21 @@ export function assertHistoricalDocumentEvidence(html, page) {
         }
       }
       if (articleHeader && !structuredEvidence) chrome = true;
+      const wallEvidence =
+        gameWall &&
+        hasClass(node, "game-wall-card") &&
+        structuredEvidenceUrls.get(attr(node, "data-content-ref")) ===
+          attribute.value;
       assert.ok(
         node.tagName === "a" &&
           attribute.name === "href" &&
           !chrome &&
-          historicalDocumentEvidence.urls.includes(attribute.value) &&
-          (((approved || generated) && prose && article) || structuredEvidence),
+          (structuredEvidence ||
+            wallEvidence ||
+            ((approved || generated) &&
+              prose &&
+              article &&
+              historicalDocumentEvidence.urls.includes(attribute.value))),
         `Legacy hosting URL outside approved historical document evidence: ${page}`,
       );
     }

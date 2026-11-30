@@ -1,3 +1,3 @@
-# Catalog review coverage
+# Catalog review history
 
-This document has moved to [Catalog review coverage](./docs/evaluation/review-coverage.md).
+This document has moved to [Catalog review history](./docs/evaluation/review-coverage.md).

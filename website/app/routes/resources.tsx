@@ -29,6 +29,11 @@ import {
   parseDirectorySearchQuery,
 } from "../../content/directory-search";
 import { resourceSearchText } from "../../content/resource-search.server";
+import {
+  audioResourceUses,
+  resourceRequirements,
+  type AudioResourceUse,
+} from "../../content/resource-requirements";
 import { ResourceAttribution } from "../../src/components/ResourceIcon";
 import { CatalogIcon } from "../components/catalog-icon";
 import {
@@ -54,6 +59,7 @@ const productionToolTopics = ["Tiled", "LDtk", "Aseprite", "ink", "Nakama"];
 const resourceFilterKeys = [
   "q",
   "category",
+  "audioUse",
   "type",
   "stage",
   "track",
@@ -148,6 +154,13 @@ export default function Resources() {
       params.get("category"),
       categories.map(({ id }) => id),
     ),
+    audioUse =
+      category === "audio"
+        ? supportedFilter(
+            params.get("audioUse"),
+            Object.keys(audioResourceUses),
+          )
+        : "all",
     type = supportedFilter(params.get("type"), Object.keys(typeLabels)),
     stage = supportedFilter(params.get("stage"), Object.keys(stageLabels)),
     track = supportedFilter(params.get("track") || params.get("dimension"), [
@@ -176,11 +189,23 @@ export default function Resources() {
     const next = new URLSearchParams(window.location.search);
     if (key === "track") next.delete("dimension");
     if (key === "collection") {
-      for (const filter of ["category", "type", "stage", "track", "dimension"])
+      for (const filter of [
+        "category",
+        "audioUse",
+        "type",
+        "stage",
+        "track",
+        "dimension",
+      ])
         next.delete(filter);
       next.set("collection", value || "tools");
     } else {
       if (key === "saved" && value === "1") next.set("collection", "all");
+      if (key === "category") {
+        if (value !== "audio") next.delete("audioUse");
+        if (!next.has("collection") && value && value !== "all")
+          next.set("collection", collection);
+      }
       if (!value || value === "all") next.delete(key);
       else next.set(key, value);
     }
@@ -193,6 +218,8 @@ export default function Resources() {
     .filter(
       (resource) =>
         (category === "all" || resource.category === category) &&
+        (audioUse === "all" ||
+          resourceRequirements[resource.id]?.audioUse === audioUse) &&
         (type === "all" || resource.type === type) &&
         (stage === "all" || resource.stages.includes(stage as Stage)) &&
         (track === "all" || resource.dimensions.includes(track as Dimension)) &&
@@ -267,6 +294,12 @@ export default function Resources() {
   const availableCategories = categories.filter(
     (item) => counts[item.id] > 0 || category === item.id,
   );
+  const audioCounts = new Map<AudioResourceUse, number>();
+  for (const resource of collectionResources) {
+    const use = resourceRequirements[resource.id]?.audioUse;
+    if (use) audioCounts.set(use, (audioCounts.get(use) || 0) + 1);
+  }
+  const audioUseLabel = audioResourceUses[audioUse as AudioResourceUse];
   const availableTypes = Object.entries(typeLabels).filter(
     ([id]) =>
       type === id ||
@@ -302,6 +335,11 @@ export default function Resources() {
       label: t(selectedCategory?.label || "All resources"),
     },
     {
+      key: "audioUse",
+      value: audioUse,
+      label: audioUseLabel ? t(audioUseLabel) : "",
+    },
+    {
       key: "type",
       value: type,
       label: t(typeLabels[type as keyof typeof typeLabels] || "All types"),
@@ -323,15 +361,14 @@ export default function Resources() {
     for (const key of resourceFilterKeys) next.delete(key);
     return applyFilters(next);
   };
-  const lede =
-    "Choose tools for each part of making a game. Browse guides, research and technical references in their own collections.";
+  const lede = "Find tools, practical guides, and research for making games.";
   return (
     <main id="main-content" className="ix-page ix-resources">
       <title>{t("Resource library — GameMap")}</title>
       <meta name="description" content={t(lede)} />
       <IndexHero
         pillar="tools"
-        title="Your next building block."
+        title="Game development resources"
         lede={lede}
         count={collectionResources.length}
         countLabel={selectedCollection?.label || "All resources"}
@@ -443,7 +480,7 @@ export default function Resources() {
           aria-label={t("Browse the library")}
         >
           <div className="resource-collection-heading">
-            <h2>{t("What do you need?")}</h2>
+            <h2>{t("Browse by collection")}</h2>
             <button
               className="resource-all-collections"
               aria-pressed={collection === "all"}
@@ -479,12 +516,11 @@ export default function Resources() {
               </button>
             ))}
           </div>
-          <p className="resource-collection-context">
-            {t(
-              selectedCollection?.description ||
-                "Browse every tool, guide, research project and technical reference.",
-            )}
-          </p>
+          {selectedCollection && (
+            <p className="resource-collection-context">
+              {t(selectedCollection.description)}
+            </p>
+          )}
           <details className="resource-directory">
             <summary>
               {t("Browse the complete directory")}
@@ -514,6 +550,89 @@ export default function Resources() {
             </div>
           </details>
         </section>
+        <div className="ix-cats">
+          <div
+            className="category-filters"
+            role="group"
+            aria-label={t("Resource category")}
+          >
+            <button
+              aria-pressed={category === "all"}
+              onClick={() => update("category", "all")}
+            >
+              <LayoutGrid size={15} aria-hidden="true" />
+              {t("All tasks")}
+              <span>{collectionResources.length}</span>
+            </button>
+            {availableCategories.map((item) => {
+              const Glyph = categoryGlyphs[item.id];
+              return (
+                <button
+                  key={item.id}
+                  aria-pressed={category === item.id}
+                  onClick={() => update("category", item.id)}
+                  style={tone(item.id)}
+                >
+                  <Glyph size={15} aria-hidden="true" />
+                  {t(item.label)}
+                  <span>{counts[item.id]}</span>
+                </button>
+              );
+            })}
+          </div>
+          <div
+            className="ix-spectrum"
+            aria-hidden="true"
+            data-filtered={category !== "all" || undefined}
+          >
+            {availableCategories.map((item) => (
+              <i
+                key={item.id}
+                style={{ ...tone(item.id), flexGrow: counts[item.id] }}
+                data-active={category === item.id || undefined}
+              />
+            ))}
+          </div>
+        </div>
+        {selectedCategory && (
+          <p
+            className="resource-category-context"
+            style={tone(selectedCategory.id)}
+          >
+            <CategoryGlyph size={17} aria-hidden="true" />
+            {t(selectedCategory.description)}
+          </p>
+        )}
+        {category === "audio" && (
+          <div
+            className="category-filters resource-audio-uses"
+            role="group"
+            aria-label={t("Audio use")}
+            style={tone("audio")}
+          >
+            <button
+              aria-pressed={audioUse === "all"}
+              onClick={() => update("audioUse", "all")}
+            >
+              {t("All audio")}
+              <span>{counts.audio}</span>
+            </button>
+            {Object.entries(audioResourceUses).map(([id, label]) => {
+              const count = audioCounts.get(id as AudioResourceUse) ?? 0;
+              return (
+                <button
+                  key={id}
+                  aria-pressed={audioUse === id}
+                  disabled={count === 0 && audioUse !== id}
+                  onClick={() => update("audioUse", id)}
+                >
+                  {t(label)}
+                  <span>{count}</span>
+                </button>
+              );
+            })}
+          </div>
+        )}
         <div className="ix-bar">
           <div className="ix-bar-selects">
             <span className="ix-bar-hint">
@@ -603,59 +722,6 @@ export default function Resources() {
             )}
           </div>
         </div>
-        <div className="ix-cats">
-          <div
-            className="category-filters"
-            role="group"
-            aria-label={t("Resource category")}
-          >
-            <button
-              aria-pressed={category === "all"}
-              onClick={() => update("category", "all")}
-            >
-              <LayoutGrid size={15} aria-hidden="true" />
-              {t("All tasks")}
-              <span>{collectionResources.length}</span>
-            </button>
-            {availableCategories.map((item) => {
-              const Glyph = categoryGlyphs[item.id];
-              return (
-                <button
-                  key={item.id}
-                  aria-pressed={category === item.id}
-                  onClick={() => update("category", item.id)}
-                  style={tone(item.id)}
-                >
-                  <Glyph size={15} aria-hidden="true" />
-                  {t(item.label)}
-                  <span>{counts[item.id]}</span>
-                </button>
-              );
-            })}
-          </div>
-          <div
-            className="ix-spectrum"
-            aria-hidden="true"
-            data-filtered={category !== "all" || undefined}
-          >
-            {availableCategories.map((item) => (
-              <i
-                key={item.id}
-                style={{ ...tone(item.id), flexGrow: counts[item.id] }}
-                data-active={category === item.id || undefined}
-              />
-            ))}
-          </div>
-        </div>
-        {selectedCategory && (
-          <p
-            className="resource-category-context"
-            style={tone(selectedCategory.id)}
-          >
-            <CategoryGlyph size={17} aria-hidden="true" />
-            {t(selectedCategory.description)}
-          </p>
-        )}
         {activeFilters.length > 0 && (
           <div
             className="resource-active-filters"
@@ -709,6 +775,7 @@ export default function Resources() {
               category === "all"
                 ? ""
                 : t(categories.find((item) => item.id === category)!.label),
+              audioUseLabel ? t(audioUseLabel) : "",
               type === "all"
                 ? ""
                 : t(typeLabels[type as keyof typeof typeLabels]),
@@ -784,11 +851,11 @@ export default function Resources() {
                       href={resource.url}
                       target="_blank"
                       rel="noreferrer"
-                      aria-label={t("Visit {title} project", {
+                      aria-label={t("Open {title} source", {
                         title: resource.name,
                       })}
                     >
-                      {t("Open project")}
+                      {t("Visit source")}
                     </a>
                   </div>
                 </article>
@@ -801,7 +868,7 @@ export default function Resources() {
               title={
                 savedOnly
                   ? "Your collection has room to grow."
-                  : "No resources on this path."
+                  : "No matching resources"
               }
               body={
                 savedOnly

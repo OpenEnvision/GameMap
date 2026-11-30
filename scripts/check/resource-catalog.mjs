@@ -72,22 +72,14 @@ assert.throws(
   /research collection/,
 );
 
-// Preserve the editorial boundaries that prompted this resource-library cleanup.
-for (const id of [
-  "windows-ui-automation",
-  "unity-addressables-scripting",
-  "fastnoise-lite",
-])
-  assert.ok(byId.has(id), `Keep the reviewed resource boundary fixture: ${id}`);
-assert.equal(byId.get("windows-ui-automation")?.collection, "reference");
-assert.ok(
-  !byId.get("unity-addressables-scripting")?.stages.includes("runtime"),
-);
-assert.ok(!byId.get("fastnoise-lite")?.stages.includes("world"));
-assert.ok(!byId.get("fastnoise-lite")?.dimensions.includes("world"));
+const fastNoise = byId.get("fastnoise-lite");
+assert.ok(fastNoise);
+assert.ok(!fastNoise.stages.includes("world"));
+assert.ok(!fastNoise.dimensions.includes("world"));
 
 // Build from source segments so this regression check never needs generated files.
 const runtime = await loadContentRuntime("/", {});
+assert.ok(!Object.hasOwn(runtime.runtimeTaxonomy.collections, "reference"));
 // Read genuine v1-shaped payloads through both supported source entry points.
 const legacyFixtures = [
   ["codex", "agents", "agent", "tools"],
@@ -95,7 +87,6 @@ const legacyFixtures = [
   ["gameenginebench", "3d", "benchmark", "research"],
   ["godot-demo-projects", "engines", "docs", "learning"],
   ["epic-developer-community", "engines", "community", "learning"],
-  ["windows-ui-automation", "production", "docs", "reference"],
 ].map(([id, category, type, expectedCollection]) => {
   const payload = { ...byId.get(id), category, type };
   delete payload.collection;
@@ -105,13 +96,35 @@ const legacyFixtures = [
   assert.ok(!runtime.payloadSchemas.resource.safeParse(payload).success);
   return { payload, expectedCollection };
 });
-const snapshot = (kind, identifier, payload, attachments = {}) => ({
+const historicalDocs = legacyFixtures.find(
+  ({ payload }) => payload.type === "docs",
+).payload;
+const retiredV1 = { ...historicalDocs, id: "windows-ui-automation" };
+const retiredV2 = {
+  ...historicalDocs,
+  id: "legacy-technical-reference",
+  collection: "reference",
+};
+assert.ok(
+  runtime.versionedContracts.resource[1].payload.safeParse(retiredV1).success,
+);
+assert.ok(
+  runtime.versionedContracts.resource[2].payload.safeParse(retiredV2).success,
+);
+assert.ok(!runtime.payloadSchemas.resource.safeParse(retiredV2).success);
+const snapshot = (
+  kind,
+  identifier,
+  payload,
+  attachments = {},
+  version = 1,
+) => ({
   key: `${kind}:${identifier}`,
   kind,
   identifier,
   canonical_path: `/${kind}/${identifier}/`,
   collection_path: `/${kind}/`,
-  schema_version: 1,
+  schema_version: version,
   owner: "database",
   revision_id: "legacy-read-regression",
   fingerprint: "legacy-read-regression",
@@ -128,12 +141,21 @@ const pathSnapshots = ["2d", "3d", "world"].map((track) =>
     },
   ),
 );
+const historicalGame = {
+  ...runtime.sources.learningPaths.find(
+    (item) => item.category === "community",
+  ),
+  resourceIds: ["codex", retiredV1.id, retiredV2.id],
+};
 const restored = runtime.assembleSources(
   [
     ...pathSnapshots,
     ...legacyFixtures.map(({ payload }) =>
       snapshot("resource", payload.id, payload),
     ),
+    snapshot("resource", retiredV1.id, retiredV1),
+    snapshot("resource", retiredV2.id, retiredV2, {}, 2),
+    snapshot("example", historicalGame.id, historicalGame),
   ],
   runtime.configurationFromSources(runtime.sources, []),
 );
@@ -141,10 +163,23 @@ const historical = runtime.createRegistry(restored.sources, []);
 const directLegacy = runtime.createRegistry(
   {
     ...restored.sources,
-    resources: legacyFixtures.map(({ payload }) => payload),
+    learningPaths: [historicalGame],
+    resources: [
+      ...legacyFixtures.map(({ payload }) => payload),
+      retiredV1,
+      retiredV2,
+    ],
   },
   [],
 );
+for (const registry of [historical, directLegacy]) {
+  assert.equal(registry.get("resource", retiredV1.id), undefined);
+  assert.equal(registry.get("resource", retiredV2.id), undefined);
+  assert.deepEqual(
+    registry.require("example", historicalGame.id).data.resourceIds,
+    ["codex"],
+  );
+}
 for (const { payload, expectedCollection } of legacyFixtures)
   for (const registry of [historical, directLegacy]) {
     const entry = registry.require("resource", payload.id);

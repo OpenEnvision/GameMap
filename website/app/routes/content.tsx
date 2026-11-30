@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { useLoaderData, type LoaderFunctionArgs } from "react-router";
 import { Link, useSiteI18n } from "../lib/i18n";
 import { ArrowLeft } from "lucide-react";
@@ -86,7 +87,7 @@ function pickRelatedGames(
 
   return scored.slice(0, 20).map(({ other, image }) => ({
     key: other.key,
-    url: other.url,
+    url: content.gameLinkFor(other)?.url || other.url,
     title: other.title,
     engine: other.data.engine,
     track: other.data.track.toUpperCase(),
@@ -107,6 +108,15 @@ export function loader({ params, request }: LoaderFunctionArgs) {
           .find(Boolean)
       : undefined;
   if (!entry) throw new Response("Content not found", { status: 404 });
+  const gameLink = content.gameLinkFor(entry);
+  if (gameLink)
+    return {
+      gameRedirect: {
+        target: gameLink.url,
+        title: entry.title,
+        contentKey: entry.key,
+      },
+    };
 
   const linkedResources: Record<string, LinkedResourceInfo> = {};
   if (entry.kind === "example" || entry.kind === "foundation") {
@@ -142,10 +152,43 @@ export function loader({ params, request }: LoaderFunctionArgs) {
     demos: entry.kind === "resource" ? content.demosFor(entry.id) : [],
   };
 }
+
+function ExternalGameRedirect({
+  target,
+  title,
+  contentKey,
+}: {
+  target: string;
+  title: string;
+  contentKey: string;
+}) {
+  const { t } = useSiteI18n();
+  useEffect(() => {
+    window.location.replace(target);
+  }, [target]);
+  return (
+    <main
+      id="main-content"
+      className="site-main document-moved"
+      data-game-redirect={contentKey}
+    >
+      <title>{`${title} — GameMap`}</title>
+      <meta name="robots" content="noindex" />
+      <meta httpEquiv="refresh" content={`0;url=${target}`} />
+      <h1>{title}</h1>
+      <a className="document-moved-link" href={target}>
+        {t("Open game")}
+      </a>
+    </main>
+  );
+}
+
 export default function ContentPage() {
   const { t } = useSiteI18n();
+  const data = useLoaderData<typeof loader>();
+  if (data.gameRedirect) return <ExternalGameRedirect {...data.gameRedirect} />;
   const { entry, linkedResources, relatedGames, cases, demos, communityKey } =
-    useLoaderData<typeof loader>();
+    data;
   // Static builds have no community server: no panel, so no outline link to it.
   const discussionKey = communityEnabled ? communityKey : null;
   const collection = pages[contentKinds[entry.kind].page];

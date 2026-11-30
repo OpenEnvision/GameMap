@@ -23267,31 +23267,25 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
+      "checkedAt": "2026-11-29",
       "codeStatus": "not-released",
       "demos": [],
       "evidence": [
         {
-          "label": "Original publication reviewed",
-          "url": "https://arxiv.org/abs/2609.10540"
+          "label": "Preprint v2",
+          "url": "https://arxiv.org/abs/2609.10540v2"
         },
         {
-          "label": "Author project page reviewed",
+          "label": "Author project",
           "url": "https://alaya-lab.github.io/pwm"
         },
         {
-          "label": "Author-associated repository reviewed",
-          "url": "https://github.com/AlayaLab/pwm"
-        },
-        {
-          "label": "Survey authors’ official resource mapping",
-          "url": "https://github.com/Eurekaleo/awesome-ai-for-games/blob/main/data/official-resources.json"
+          "label": "Implementation release roadmap",
+          "url": "https://github.com/AlayaLab/PWM"
         }
       ],
       "notes": [
-        "The author-linked repository currently contains assets and documentation only. It does not establish release of complete inference code or weights.",
-        "README announces code release; no implementation file or standard code directory was visible at repository root.",
-        "Repository is public; an explicit open-source license was not established. Public visibility does not grant an open-source license."
+        "The current repository contains a README and assets. The authors list inference code and pretrained weights on the roadmap."
       ],
       "projects": [
         {
@@ -23332,8 +23326,8 @@
         "url": "https://arxiv.org/html/2609.16679v1#A1"
       }
     ],
-    "classification": "Editorial roles and topics follow the survey’s cited sections and system index and the existing GameMap research notes. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [143] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2609.10540, 2026b. Version 1.",
+    "classification": "A programmable game world model with separate rule execution and visual synthesis.",
+    "description": "Runs rules authored as executable programs and compiles persistent state through 3D bounding boxes into conditioning for a video renderer. CombatStateBench evaluates object counts and states.",
     "doi": "10.48550/arxiv.2609.10540",
     "id": "paper-arxiv-2609-10540",
     "origins": [
@@ -23344,11 +23338,15 @@
       {
         "label": "Primary publication",
         "url": "https://arxiv.org/abs/2609.10540"
+      },
+      {
+        "label": "Latest preprint revision",
+        "url": "https://arxiv.org/abs/2609.10540v2"
       }
     ],
-    "pdfUrl": "https://arxiv.org/pdf/2609.10540",
+    "pdfUrl": "https://arxiv.org/pdf/2609.10540v2",
     "primaryRole": "model",
-    "publication": "arXiv preprint arXiv:2609.10540, 2026b. Version 1.",
+    "publication": "arXiv preprint 2609.10540v2, 2026-10-13",
     "referenceType": "preprint",
     "resourceIds": [
       "programmable-world-model"
@@ -23360,12 +23358,11 @@
     ],
     "title": "Programmable World Model",
     "topics": [
-      "Role: model",
-      "Video and learned world models",
-      "Role: runtime",
-      "Code world models"
+      "World models",
+      "Programmable rules",
+      "Persistent state"
     ],
-    "url": "https://arxiv.org/abs/2609.10540v1",
+    "url": "https://arxiv.org/abs/2609.10540v2",
     "year": 2026
   },
   {
@@ -23524,14 +23521,14 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
+      "checkedAt": "2026-11-29",
       "codeStatus": "source-available",
       "demos": [
         {
           "access": "public",
           "kind": "interactive",
           "label": "Try original and replicated games",
-          "note": "Browser-playable showcase subset with originals and generated replicas; full 125-task corpus/evaluator release is not established.",
+          "note": "The author showcase renders available HTML replicas against originals where supplied. This access does not establish that the full evaluator and corpus have been released.",
           "url": "https://qqqqqqby.github.io/GameReplica/#demos"
         }
       ],
@@ -23551,10 +23548,14 @@
         {
           "label": "Survey authors’ official resource mapping",
           "url": "https://github.com/Eurekaleo/awesome-ai-for-games/blob/main/data/official-resources.json"
+        },
+        {
+          "label": "Version 2 author list, protocol and findings",
+          "url": "https://arxiv.org/abs/2609.22308v2"
         }
       ],
       "notes": [
-        "The public repository provides the project showcase and playable original/replica HTML examples. It does not establish a complete release of the 125-task corpus or evaluator, and no repository license was visible."
+        "The linked repository provides the public showcase and playable HTML examples. No repository-wide software license, complete task release or evaluation runner was verified. The interactive showcase was source-inspected, not replayed."
       ],
       "projects": [
         {
@@ -23576,10 +23577,15 @@
       "reviewStatus": "source-reviewed"
     },
     "arxivId": "2609.22308",
-    "authors": "Boyu Qiao, Zixin Tang, Xiaoshuai Hao, and Wenbo Li",
-    "citedSections": [],
-    "classification": "Editorial roles and topics follow the publication’s scope as discussed in GameMap.",
-    "description": "Preprint. arXiv:2609.22308, 2026. Indexed from the existing GameMap catalog or research notes.",
+    "authors": "Boyu Qiao, Zixin Tang, Kaige Li, Xiaoshuai Hao, Dongyu She, and Xiaochun Cao.",
+    "citedSections": [
+      {
+        "label": "Version 2 benchmark and failure analysis",
+        "url": "https://arxiv.org/html/2609.22308v2"
+      }
+    ],
+    "classification": "Reviewed the v2 paper and author showcase. Roles reflect black-box game implementation and behavioral comparison under a screenshot and input interface.",
+    "description": "Across 125 instances of 25 browser games, agents infer rules through actions and screenshots and submit a self-contained implementation and rule checklist. The evaluators score rule consistency, implementation consistency and visual fidelity separately.",
     "doi": "10.48550/arxiv.2609.22308",
     "id": "paper-arxiv-2609-22308",
     "origins": [
@@ -23588,9 +23594,9 @@
         "url": "https://arxiv.org/abs/2609.22308"
       }
     ],
-    "pdfUrl": "https://arxiv.org/pdf/2609.22308",
+    "pdfUrl": "https://arxiv.org/pdf/2609.22308v2",
     "primaryRole": "test",
-    "publication": "arXiv:2609.22308",
+    "publication": "arXiv preprint arXiv:2609.22308 (v2, 16 November 2026)",
     "referenceType": "preprint",
     "resourceIds": [],
     "roles": [
@@ -23599,10 +23605,10 @@
     ],
     "title": "GameReplica: A Benchmark for Black-Box Visual Game Replication by Vision-Language Agents",
     "topics": [
-      "Role: test",
-      "Role: build",
-      "Benchmarks and evaluation",
-      "Game development and coding"
+      "Game development",
+      "Agent evaluation",
+      "Rule recovery",
+      "Visual fidelity"
     ],
     "url": "https://arxiv.org/abs/2609.22308",
     "year": 2026
@@ -36608,7 +36614,7 @@
   {
     "id": "paper-arxiv-2610-05033",
     "title": "Code2Games: Enabling Coding Agents for Gaming World Generation",
-    "description": "Generating a high-quality gaming world from a natural-language game intent requires joint reasoning about scene structure, spatial layout, gameplay objectives, interactive entities, and executable gameplay logic.",
+    "description": "Code2Games plans scene layout and gameplay over a shared representation, then adapts generated worlds to Unreal Engine 5 using compile and runtime feedback. The public repository documents Blender scene staging and GLB export. The Unreal adaptation described in the paper was not verified in that release.",
     "authors": "Wei Wu, Ziyang Xu, Zeyu Zhang, Yang Zhao et al.",
     "year": 2026,
     "publication": "arXiv preprint arXiv:2610.05033",
@@ -36619,7 +36625,8 @@
     ],
     "topics": [
       "Game development",
-      "Multi-agent development"
+      "3D scene generation",
+      "Engine integration"
     ],
     "url": "https://arxiv.org/abs/2610.05033",
     "arxivId": "2610.05033",
@@ -36632,24 +36639,29 @@
       }
     ],
     "citedSections": [],
-    "classification": "Indexed from the 2026 AI for Games survey and the ACM CSUR game-agent reading list; roles and topics index this paper into GameMap's seven research areas.",
+    "classification": "Reviewed against the primary preprint, the author-linked repository, and its public pipeline documentation.",
     "access": {
       "codeStatus": "source-available",
       "repositories": [
         {
-          "label": "Code linked by the survey",
+          "label": "Author-linked Blender pipeline source",
           "url": "https://github.com/AIGeeksGroup/Code2Games",
-          "kind": "implementation",
+          "kind": "partial",
           "license": {
             "status": "unspecified",
             "name": "License not established"
           }
         }
       ],
-      "projects": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://aigeeksgroup.github.io/Code2Games/"
+        }
+      ],
       "demos": [],
-      "reviewStatus": "unverified",
-      "checkedAt": "2026-11-21",
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
       "evidence": [
         {
           "label": "arXiv record",
@@ -36661,7 +36673,8 @@
         }
       ],
       "notes": [
-        "Indexed from a 2025-2026 game-AI survey reading list; the paper itself was not independently reviewed here."
+        "The repository documents scene staging, GLB output and video-related tooling. The reviewed tree did not establish release of the Unreal Engine adaptation or all playable projects described in the preprint.",
+        "The public code repository did not expose a root license in the reviewed tree."
       ]
     }
   },
@@ -46236,20 +46249,21 @@
   {
     "id": "paper-arxiv-2512-18564",
     "title": "Vox Deorum: A Hybrid LLM Architecture for 4X / Grand Strategy Game AI -- Lessons from Civilization V",
-    "description": "Large Language Models' capacity to reason in natural language makes them uniquely promising for 4X and grand strategy games, enabling more natural human-AI gameplay interactions such as collaboration and negotiation.",
-    "classification": "Indexed from 2025-2026 game-AI survey reading lists; roles and topics index this paper into GameMap's seven research areas.",
-    "authors": "John Chen, Sihan Cheng, Can Gurkan et al.",
+    "description": "Vox Deorum delegates grand strategy to a language model and tactical execution to the existing Vox Populi AI in Civilization V. The preprint compares the resulting policies with the mod's AI over 2,327 completed games. The current release provides a playable mod and may differ from the configuration in the paper.",
+    "classification": "Reviewed against the original preprint, the first author's project page, and current component license notices.",
+    "authors": "John Chen, Sihan Cheng, Can Gurkan, Ryan Lay, and Moez Salahuddin",
     "year": 2025,
     "publication": "arXiv preprint arXiv:2512.18564",
     "referenceType": "preprint",
     "primaryRole": "play",
     "roles": [
-      "play"
+      "play",
+      "runtime"
     ],
     "topics": [
       "Game playing",
-      "Reinforcement learning",
-      "Reasoning & planning"
+      "Grand strategy",
+      "Hybrid game AI"
     ],
     "url": "https://arxiv.org/abs/2512.18564",
     "arxivId": "2512.18564",
@@ -46263,24 +46277,44 @@
     ],
     "citedSections": [],
     "access": {
-      "codeStatus": "unverified",
-      "repositories": [],
-      "projects": [],
+      "codeStatus": "restricted",
+      "repositories": [
+        {
+          "label": "Vox Deorum mod and agent source",
+          "url": "https://github.com/vox-deorum/vox-deorum",
+          "kind": "implementation",
+          "license": {
+            "status": "restricted",
+            "name": "CC BY-NC-SA 4.0 for the main components. The Civ5 DLL submodule uses GPL-3.0.",
+            "url": "https://github.com/vox-deorum/vox-deorum/blob/main/LICENSE.md"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "First author's project page",
+          "url": "https://civitas-john.github.io/portfolio/vox-deorum/"
+        }
+      ],
       "demos": [],
-      "reviewStatus": "unverified",
-      "checkedAt": "2026-11-21",
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
       "evidence": [
         {
-          "label": "arXiv record",
+          "label": "Primary preprint",
           "url": "https://arxiv.org/abs/2512.18564"
         },
         {
-          "label": "Survey reading list",
-          "url": "https://github.com/Scriptwonder/awesome-game-gen/blob/main/README.md"
+          "label": "First author's research project",
+          "url": "https://civitas-john.github.io/portfolio/vox-deorum/"
+        },
+        {
+          "label": "Component license summary",
+          "url": "https://github.com/vox-deorum/vox-deorum#license"
         }
       ],
       "notes": [
-        "Indexed from a 2025-2026 game-AI survey reading list; the paper itself was not independently reviewed here."
+        "The repository lists different terms for its main components and the DLL submodule. Running the mod also requires a compatible copy of Civilization V and Vox Populi."
       ]
     }
   },
@@ -46519,39 +46553,65 @@
   {
     "id": "paper-arxiv-2610-26098",
     "title": "From Code to Playable Systems: CEGame-Bench for Long-Horizon Game Creation Agents",
-    "description": "A game ships when a player can launch it, finish it, and return to a saved world, none of which a successful build guarantees, yet game-creation agents are mostly tested on one engine or on one-prompt browser games.",
-    "classification": "Indexed from 2025-2026 game-AI survey reading lists; roles and topics index this paper into GameMap's seven research areas.",
-    "authors": "Zixuan Dong, Yanghai Wang, Hanyan Bian et al.",
+    "description": "A cross-engine benchmark that asks agents to build a complete game from a design document on Defold, Godot, Roblox Studio, Unity or Unreal Engine. The evaluator uses real game input to check gameplay and reopening. The author repository packages 45 of the paper's 50 tasks.",
+    "classification": "Originally indexed from a game-AI survey reading list, then checked against the v2 paper and its author-linked partial benchmark release.",
+    "authors": "Zixuan Dong, Yanghai Wang, Hanyan Bian, Jiaxi Tao, Junze Li, Jiadong Wang, Xinyu Che, Lin Liu, Baoyun Peng, Xiaodong Wang, and Jiaheng Liu.",
     "year": 2026,
-    "publication": "arXiv preprint arXiv:2610.26098",
+    "publication": "arXiv preprint arXiv:2610.26098 (v2, 20 November 2026)",
     "referenceType": "preprint",
     "primaryRole": "build",
     "roles": [
-      "build"
+      "build",
+      "test"
     ],
     "topics": [
-      "Game agents",
       "Game development",
-      "Gameplay benchmarks"
+      "Coding agent evaluation",
+      "Cross-engine benchmarks",
+      "Game QA and playtesting"
     ],
     "url": "https://arxiv.org/abs/2610.26098",
     "arxivId": "2610.26098",
-    "pdfUrl": "https://arxiv.org/pdf/2610.26098",
+    "pdfUrl": "https://arxiv.org/pdf/2610.26098v2",
     "resourceIds": [],
     "origins": [
       {
         "label": "Survey reading list",
         "url": "https://github.com/Eurekaleo/awesome-ai-for-games/blob/main/README.md"
+      },
+      {
+        "label": "Primary arXiv record",
+        "url": "https://arxiv.org/abs/2610.26098"
       }
     ],
-    "citedSections": [],
+    "citedSections": [
+      {
+        "label": "Cross-engine benchmark protocol",
+        "url": "https://arxiv.org/html/2610.26098v2#S3"
+      },
+      {
+        "label": "Game Completion Boost",
+        "url": "https://arxiv.org/html/2610.26098v2#S4"
+      }
+    ],
     "access": {
-      "codeStatus": "unverified",
-      "repositories": [],
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "CEGame partial benchmark release",
+          "url": "https://github.com/ZexDong/CEGame",
+          "kind": "benchmark",
+          "license": {
+            "status": "open-source",
+            "name": "MIT for benchmark-authored material",
+            "url": "https://github.com/ZexDong/CEGame/blob/main/LICENSE"
+          }
+        }
+      ],
       "projects": [],
       "demos": [],
-      "reviewStatus": "unverified",
-      "checkedAt": "2026-11-21",
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
       "evidence": [
         {
           "label": "arXiv record",
@@ -46560,10 +46620,23 @@
         {
           "label": "Survey reading list",
           "url": "https://github.com/Eurekaleo/awesome-ai-for-games/blob/main/README.md"
+        },
+        {
+          "label": "Version 2 and design contract",
+          "url": "https://arxiv.org/html/2610.26098v2"
+        },
+        {
+          "label": "Released task inventory and evaluation sets",
+          "url": "https://github.com/ZexDong/CEGame#game-creation-benchmark"
+        },
+        {
+          "label": "Benchmark-authored code license scope",
+          "url": "https://github.com/ZexDong/CEGame/blob/main/LICENSE"
         }
       ],
       "notes": [
-        "Indexed from a 2025-2026 game-AI survey reading list; the paper itself was not independently reviewed here."
+        "The paper describes 50 tasks. The repository currently lists 45 released tasks across 44 games in five engine packages, with separate input and evaluator materials. Its README marks the remaining task packaging, third-party clearance and standalone adapter updates as ongoing.",
+        "The root MIT notice covers benchmark-authored evaluation code, release infrastructure, schemas, public contracts and documentation. Third-party assets, engine packages, reference images and upstream-derived code retain their terms. Full runtime reproduction was not performed."
       ]
     }
   },
@@ -47222,12 +47295,12 @@
   {
     "id": "paper-arxiv-2606-24893",
     "title": "AgentOdyssey: Open-Ended Long-Horizon Text Game Generation for Test-Time Continual Learning Agents",
-    "description": "For agents to learn continuously from interaction with the world at test time, they must be able to explore effectively, acquire new world knowledge and skills, retain relevant episodic experiences, and plan over long horizons.",
-    "classification": "Indexed from 2025-2026 game-AI survey reading lists; roles and topics index this paper into GameMap's seven research areas.",
-    "authors": "Zheyuan Zhang, Zehao Wen, Alvin Zhang et al.",
+    "description": "A text-game generation and evaluation framework for test-time continual learning. Experiments across six generated games track quest progress alongside exploration, world knowledge, episodic memory, action diversity and model cost.",
+    "classification": "Originally indexed from a game-AI survey reading list, then reviewed against the v3 paper, the NeurIPS 2026 program and the author implementation.",
+    "authors": "Zheyuan Zhang, Zehao Wen, Alvin Zhang, Andrew Wang, Jianwen Xie, Daniel Khashabi, and Tianmin Shu.",
     "year": 2026,
-    "publication": "arXiv preprint arXiv:2606.24893",
-    "referenceType": "preprint",
+    "publication": "NeurIPS 2026 (accepted), arXiv:2606.24893 v3",
+    "referenceType": "conference-paper",
     "primaryRole": "test",
     "roles": [
       "test"
@@ -47235,36 +47308,70 @@
     "topics": [
       "Game agents",
       "Procedural generation",
-      "Gameplay benchmarks"
+      "Gameplay benchmarks",
+      "Continual learning"
     ],
     "url": "https://arxiv.org/abs/2606.24893",
     "arxivId": "2606.24893",
-    "pdfUrl": "https://arxiv.org/pdf/2606.24893",
+    "pdfUrl": "https://arxiv.org/pdf/2606.24893v3",
     "resourceIds": [],
     "origins": [
       {
         "label": "Survey reading list",
         "url": "https://github.com/THUSI-Lab/Awesome-LFMs-Play-Games/blob/main/README.md"
+      },
+      {
+        "label": "NeurIPS 2026 program",
+        "url": "https://neurips.cc/Downloads/2026"
       }
     ],
-    "citedSections": [],
+    "citedSections": [
+      {
+        "label": "Game generation and evaluation metrics",
+        "url": "https://arxiv.org/html/2606.24893v3#S3"
+      },
+      {
+        "label": "Focused test-time training study",
+        "url": "https://arxiv.org/html/2606.24893v3#S6"
+      }
+    ],
     "access": {
-      "codeStatus": "source-available",
+      "codeStatus": "open-source",
       "repositories": [
         {
-          "label": "Code linked by the survey",
+          "label": "AgentOdyssey implementation",
           "url": "https://github.com/agentodyssey/agentodyssey",
           "kind": "implementation",
           "license": {
-            "status": "unspecified",
-            "name": "License not established"
+            "status": "open-source",
+            "name": "Apache-2.0 (repository)",
+            "url": "https://github.com/agentodyssey/agentodyssey/blob/main/LICENSE"
           }
         }
       ],
-      "projects": [],
-      "demos": [],
-      "reviewStatus": "unverified",
-      "checkedAt": "2026-11-21",
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://agentodyssey.github.io/"
+        },
+        {
+          "label": "Documentation",
+          "url": "https://agentodyssey.github.io/docs/"
+        },
+        {
+          "label": "Python package",
+          "url": "https://pypi.org/project/agentodyssey/"
+        }
+      ],
+      "demos": [
+        {
+          "label": "Play a text game locally",
+          "url": "https://github.com/agentodyssey/agentodyssey#quickstart",
+          "kind": "local",
+          "access": "setup",
+          "note": "The author documents a HumanAgent mode for local play. Model evaluation needs a compatible model provider."
+        }
+      ],
       "evidence": [
         {
           "label": "arXiv record",
@@ -47273,11 +47380,30 @@
         {
           "label": "Survey reading list",
           "url": "https://github.com/THUSI-Lab/Awesome-LFMs-Play-Games/blob/main/README.md"
+        },
+        {
+          "label": "v3 paper and acceptance statement",
+          "url": "https://arxiv.org/abs/2606.24893v3"
+        },
+        {
+          "label": "NeurIPS 2026 program",
+          "url": "https://neurips.cc/Downloads/2026"
+        },
+        {
+          "label": "Repository license file",
+          "url": "https://github.com/agentodyssey/agentodyssey/blob/main/LICENSE"
+        },
+        {
+          "label": "Package metadata and release files",
+          "url": "https://pypi.org/project/agentodyssey/"
         }
       ],
       "notes": [
-        "Indexed from a 2025-2026 game-AI survey reading list; the paper itself was not independently reviewed here."
-      ]
+        "The source repository's LICENSE contains Apache-2.0 terms. PyPI metadata labels its own uploaded distribution MIT, and that distribution's contents were not inspected. Verify the terms of the artifact used.",
+        "The repository documents local gameplay, generation and evaluation. This review did not run them or establish reproduction of the paper's results."
+      ],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29"
     }
   },
   {
@@ -47344,24 +47470,25 @@
   {
     "id": "paper-arxiv-2610-40339",
     "title": "Wizard: Manipulate Any World in Real Time via Agentic Control",
-    "description": "Recent advances in video world models have enabled increasingly realistic and interactive virtual environments, opening new possibilities for player-customizable gameplay.",
-    "classification": "Indexed from 2025-2026 game-AI survey reading lists; roles and topics index this paper into GameMap's seven research areas.",
-    "authors": "Yuzhe Wu, Zijun Lin, Cheston Tan et al.",
+    "description": "Uses explicit scene geometry, character skeletons and gameplay rules to control a video renderer. The paper evaluates motion and mechanics on WBench. Released code trains or runs the video generator on prepared proxies.",
+    "classification": "Game-state construction and hybrid video rendering. The research-only release covers the rendering component.",
+    "authors": "Yuzhe Wu, Zijun Lin, Cheston Tan, Bihan Wen, and Yeying Jin",
     "year": 2026,
-    "publication": "arXiv preprint arXiv:2610.40339",
+    "publication": "arXiv preprint 2610.40339v2, 2026-11-17",
     "referenceType": "preprint",
     "primaryRole": "model",
     "roles": [
-      "model"
+      "model",
+      "runtime"
     ],
     "topics": [
-      "Game agents",
       "World models",
-      "Game playing"
+      "Articulated characters",
+      "Game mechanics"
     ],
-    "url": "https://arxiv.org/abs/2610.40339",
+    "url": "https://arxiv.org/abs/2610.40339v2",
     "arxivId": "2610.40339",
-    "pdfUrl": "https://arxiv.org/pdf/2610.40339",
+    "pdfUrl": "https://arxiv.org/pdf/2610.40339v2",
     "resourceIds": [],
     "origins": [
       {
@@ -47371,24 +47498,49 @@
     ],
     "citedSections": [],
     "access": {
-      "codeStatus": "unverified",
-      "repositories": [],
-      "projects": [],
+      "codeStatus": "restricted",
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "repositories": [
+        {
+          "label": "Wizard video generator",
+          "url": "https://github.com/YeyingLab/Wizard",
+          "kind": "partial",
+          "license": {
+            "status": "restricted",
+            "name": "Non-commercial research use only",
+            "url": "https://github.com/YeyingLab/Wizard/blob/main/LICENSE.md"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Project and examples",
+          "url": "https://wyzardwu.github.io/wizard/"
+        }
+      ],
       "demos": [],
-      "reviewStatus": "unverified",
-      "checkedAt": "2026-11-21",
       "evidence": [
         {
-          "label": "arXiv record",
-          "url": "https://arxiv.org/abs/2610.40339"
+          "label": "Preprint v2",
+          "url": "https://arxiv.org/abs/2610.40339v2"
         },
         {
-          "label": "Survey reading list",
-          "url": "https://github.com/Eurekaleo/awesome-ai-for-games/blob/main/README.md"
+          "label": "Source and release description",
+          "url": "https://github.com/YeyingLab/Wizard"
+        },
+        {
+          "label": "Weights and release scope",
+          "url": "https://huggingface.co/yuzhewu207/Wizard"
+        },
+        {
+          "label": "Code license",
+          "url": "https://github.com/YeyingLab/Wizard/blob/main/LICENSE.md"
         }
       ],
       "notes": [
-        "Indexed from a 2025-2026 game-AI survey reading list; the paper itself was not independently reviewed here."
+        "The November release includes training and inference code for the video generator, research-use weights, and prepared proxy cases. Scene authoring, rigging, motion retargeting, combat simulation and the interactive front end are outside the released generator's scope.",
+        "The author tested the package on H200 GPUs. Wizard code is licensed for non-commercial research. Weights, datasets and third-party components have their own terms."
       ]
     }
   },
@@ -50410,7 +50562,7 @@
     "classification": "Indexed from 2025-2026 game-AI survey reading lists; roles and topics index this paper into GameMap's seven research areas.",
     "authors": "Ross Mawhorter, Matthew Guzdial",
     "year": 2026,
-    "publication": "arXiv preprint arXiv:2610.38987",
+    "publication": "AIIDE 2026. arXiv:2610.38987",
     "referenceType": "conference-paper",
     "primaryRole": "design",
     "roles": [
@@ -50461,7 +50613,7 @@
     "classification": "Indexed from 2025-2026 game-AI survey reading lists; roles and topics index this paper into GameMap's seven research areas.",
     "authors": "Ajay Vikram Periasami, Anjaneya Gupta, Ethan Cheng et al.",
     "year": 2026,
-    "publication": "arXiv preprint arXiv:2610.39049",
+    "publication": "EXAG 2026 (AIIDE workshop, accepted). arXiv:2610.39049",
     "referenceType": "conference-paper",
     "primaryRole": "play",
     "roles": [
@@ -51817,7 +51969,7 @@
     "classification": "Indexed from 2025-2026 game-AI survey reading lists; roles and topics index this paper into GameMap's seven research areas.",
     "authors": "Yoshiki Tanaka, Shuya Uchiyama, Daichi Hamaguchi et al.",
     "year": 2026,
-    "publication": "arXiv preprint arXiv:2610.32107",
+    "publication": "AIWolfDial 2026 (INLG workshop, accepted). arXiv:2610.32107",
     "referenceType": "conference-paper",
     "primaryRole": "play",
     "roles": [
@@ -53180,7 +53332,7 @@
     "classification": "Indexed from 2025-2026 game-AI survey reading lists; roles and topics index this paper into GameMap's seven research areas.",
     "authors": "Pooja Pol, Jianing Zhang, Qing Huang",
     "year": 2026,
-    "publication": "arXiv preprint arXiv:2610.37427",
+    "publication": "ACM ISS 2026 Companion Proceedings (poster extended abstract, accepted). arXiv:2610.37427",
     "referenceType": "conference-paper",
     "primaryRole": "model",
     "roles": [
@@ -64608,24 +64760,25 @@
   {
     "id": "paper-arxiv-2611-26624",
     "title": "PlayCraft: Designing Engaging Games from Agent Play Experience",
-    "description": "Recent AI agents can generate playable games, but these games are not necessarily engaging. Mastery is a key source of engagement, yet designing for it requires extensive human play and tuning.",
-    "classification": "Indexed from arXiv November 2026 game-AI submissions; roles and topics index this paper into GameMap's seven research areas.",
+    "description": "PlayCraft alternates between visual playtesting and revisions that use episode reports to tune the progression from beginner play to mastery. On ten 2D and 3D games, revised games had higher average learning gains than the initial games at all three agent capability settings. The study uses agent performance as a proxy for mastery.",
+    "classification": "A game-design study that uses automated playtesting to guide iteration. Learning gain and slope use normalized episode outcomes. The evaluation did not directly measure human engagement.",
     "authors": "Weihao Cheng",
     "year": 2026,
     "publication": "arXiv preprint arXiv:2611.26624",
     "referenceType": "preprint",
-    "primaryRole": "runtime",
+    "primaryRole": "design",
     "roles": [
-      "runtime"
+      "design",
+      "test"
     ],
     "topics": [
-      "Game agents",
-      "Game playing",
-      "Reasoning & planning"
+      "Game design",
+      "Automated playtesting",
+      "Difficulty tuning"
     ],
-    "url": "https://arxiv.org/abs/2611.26624",
+    "url": "https://arxiv.org/abs/2611.26624v1",
     "arxivId": "2611.26624",
-    "pdfUrl": "https://arxiv.org/pdf/2611.26624",
+    "pdfUrl": "https://arxiv.org/pdf/2611.26624v1",
     "resourceIds": [],
     "origins": [
       {
@@ -64635,86 +64788,46 @@
     ],
     "citedSections": [],
     "access": {
-      "codeStatus": "unverified",
-      "repositories": [],
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "PlayCraft implementation",
+          "url": "https://github.com/xt4d/PlayCraft",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/xt4d/PlayCraft/blob/main/LICENSE"
+          }
+        }
+      ],
       "projects": [],
       "demos": [],
-      "reviewStatus": "unverified",
-      "checkedAt": "2026-11-21",
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
       "evidence": [
         {
-          "label": "arXiv record",
-          "url": "https://arxiv.org/abs/2611.26624"
+          "label": "Preprint and experimental results",
+          "url": "https://arxiv.org/html/2611.26624v1"
         },
         {
-          "label": "arXiv November 2026 listing",
-          "url": "https://arxiv.org/list/cs.AI/2611"
+          "label": "Implementation and setup instructions",
+          "url": "https://github.com/xt4d/PlayCraft"
         }
       ],
       "notes": [
-        "Indexed from the arXiv November 2026 submissions; the paper itself was not independently reviewed here."
+        "The repository documents a local setup with Python, Chromium and an authenticated Codex CLI. It accepts browser games with an HTML entry point and a short file documenting the objectives and controls."
       ]
     }
   },
   {
     "id": "paper-arxiv-2611-26040",
     "title": "Streaming-AAA: Streaming AAA Game Video Generation at High Resolution, High Frame Rate, and Low Latency",
-    "description": "Controllable streaming video generation offers a promising route toward interactive game simulation, yet existing methods remain far from practical gameplay.",
-    "classification": "Indexed from arXiv November 2026 game-AI submissions; roles and topics index this paper into GameMap's seven research areas.",
-    "authors": "Zhihao Hu, Jianqi Ma, Jun Zhang et al.",
+    "description": "Generates streaming gameplay video conditioned on player input and scene controls. The authors report 43 frames per second at 1080p using separate NVIDIA A800 GPUs for diffusion and decoding. Their 198 ms action-to-pixel figure estimates computation time and excludes network and codec overhead.",
+    "classification": "A video world-model study with explicit inference-throughput and latency accounting.",
+    "authors": "Zhihao Hu, Jianqi Ma, Jun Zhang, Jiayang Bai, Haifeng Shi, Yanxiang Zhuang, Zhongqian Sun, Weidong Zhang, and Wei Yang",
     "year": 2026,
-    "publication": "arXiv preprint arXiv:2611.26040",
-    "referenceType": "preprint",
-    "primaryRole": "model",
-    "roles": [
-      "model"
-    ],
-    "topics": [
-      "Game playing",
-      "Reinforcement learning",
-      "Multimodal models"
-    ],
-    "url": "https://arxiv.org/abs/2611.26040",
-    "arxivId": "2611.26040",
-    "pdfUrl": "https://arxiv.org/pdf/2611.26040",
-    "resourceIds": [],
-    "origins": [
-      {
-        "label": "arXiv November 2026 listing",
-        "url": "https://arxiv.org/list/cs.AI/2611"
-      }
-    ],
-    "citedSections": [],
-    "access": {
-      "codeStatus": "unverified",
-      "repositories": [],
-      "projects": [],
-      "demos": [],
-      "reviewStatus": "unverified",
-      "checkedAt": "2026-11-21",
-      "evidence": [
-        {
-          "label": "arXiv record",
-          "url": "https://arxiv.org/abs/2611.26040"
-        },
-        {
-          "label": "arXiv November 2026 listing",
-          "url": "https://arxiv.org/list/cs.AI/2611"
-        }
-      ],
-      "notes": [
-        "Indexed from the arXiv November 2026 submissions; the paper itself was not independently reviewed here."
-      ]
-    }
-  },
-  {
-    "id": "paper-arxiv-2611-25838",
-    "title": "ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds",
-    "description": "Interactive game world models separate executable world evolution from visual generation, using video models to render engine-provided scene representations into detailed observations.",
-    "classification": "Indexed from arXiv November 2026 game-AI submissions; roles and topics index this paper into GameMap's seven research areas.",
-    "authors": "Runze Wang, Fei Zha, Bing He et al.",
-    "year": 2026,
-    "publication": "arXiv preprint arXiv:2611.25838",
+    "publication": "arXiv preprint arXiv:2611.26040, v2 (November 20, 2026)",
     "referenceType": "preprint",
     "primaryRole": "model",
     "roles": [
@@ -64722,12 +64835,13 @@
     ],
     "topics": [
       "World models",
-      "Game playing",
-      "Interactive narrative"
+      "Streaming video generation",
+      "Action conditioning",
+      "Inference latency"
     ],
-    "url": "https://arxiv.org/abs/2611.25838",
-    "arxivId": "2611.25838",
-    "pdfUrl": "https://arxiv.org/pdf/2611.25838",
+    "url": "https://arxiv.org/abs/2611.26040",
+    "arxivId": "2611.26040",
+    "pdfUrl": "https://arxiv.org/pdf/2611.26040v2",
     "resourceIds": [],
     "origins": [
       {
@@ -64735,50 +64849,132 @@
         "url": "https://arxiv.org/list/cs.AI/2611"
       }
     ],
-    "citedSections": [],
+    "citedSections": [
+      {
+        "label": "Evaluation setup, latency calculation and limitations",
+        "url": "https://arxiv.org/html/2611.26040v2"
+      }
+    ],
     "access": {
       "codeStatus": "unverified",
       "repositories": [],
       "projects": [],
       "demos": [],
-      "reviewStatus": "unverified",
-      "checkedAt": "2026-11-21",
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
       "evidence": [
         {
-          "label": "arXiv record",
-          "url": "https://arxiv.org/abs/2611.25838"
+          "label": "arXiv version history",
+          "url": "https://arxiv.org/abs/2611.26040"
         },
         {
-          "label": "arXiv November 2026 listing",
-          "url": "https://arxiv.org/list/cs.AI/2611"
+          "label": "Full preprint, including computation-latency breakdown",
+          "url": "https://arxiv.org/html/2611.26040v2"
         }
       ],
       "notes": [
-        "Indexed from the arXiv November 2026 submissions; the paper itself was not independently reviewed here."
+        "The model was trained with domain-specific footage from Genshin Impact. The checked v2 manuscript reports a one-hour stress test and cautions that transfer to unseen mechanics and titles is limited. The author-linked project site was not verified as reachable during review."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-25838",
+    "title": "ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds",
+    "description": "Renders successive video segments from an engine’s current scene proxy, text prompts, subject references and a compressed history of generated frames. GWM-Bench and Solar-Bench assess reconstruction and visual variation. The authors show minute-long examples with changing prompts and references, and identify inference speed as a limitation.",
+    "classification": "A generative renderer for engines that manage world state and interaction rules.",
+    "authors": "Runze Wang, Fei Zha, Bing He, Ke Xu, Zhongyuan Wu, Yuxuan Xie, Wenzheng Wu, Zhongyuan Liu, Youcheng Cai, and Ligang Liu",
+    "year": 2026,
+    "publication": "arXiv preprint arXiv:2611.25838, v1 (November 19, 2026)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model"
+    ],
+    "topics": [
+      "World models",
+      "Generative rendering",
+      "Engine scene proxies",
+      "Visual continuity"
+    ],
+    "url": "https://arxiv.org/abs/2611.25838",
+    "arxivId": "2611.25838",
+    "pdfUrl": "https://arxiv.org/pdf/2611.25838v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv November 2026 listing",
+        "url": "https://arxiv.org/list/cs.AI/2611"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Rendering model, WorldPrism and experimental results",
+        "url": "https://arxiv.org/html/2611.25838v1"
+      }
+    ],
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [
+        {
+          "label": "Author repository and release notice",
+          "url": "https://github.com/Rainzor/ContextRenderer",
+          "kind": "research-index",
+          "license": {
+            "status": "unspecified",
+            "name": "Implementation license pending release"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "ContextRenderer project and recorded examples",
+          "url": "https://rainzor.github.io/contextrenderer/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Versioned preprint",
+          "url": "https://arxiv.org/html/2611.25838v1"
+        },
+        {
+          "label": "Project gallery and timeline",
+          "url": "https://rainzor.github.io/contextrenderer/"
+        },
+        {
+          "label": "Author repository code status",
+          "url": "https://github.com/Rainzor/ContextRenderer"
+        }
+      ],
+      "notes": [
+        "The author repository announces a future code release. The project’s interactive gallery selects recorded comparisons. Public model weights and a WorldPrism download were not verified."
       ]
     }
   },
   {
     "id": "paper-arxiv-2611-24669",
     "title": "Movie2Game-Bench: Holistic Evaluation of Film-to-Game Adaptation Beyond Playability",
-    "description": "Adapting a film into a game requires selecting source elements and translating them into player actions, rules, and feedback.",
-    "classification": "Indexed from arXiv November 2026 game-AI submissions; roles and topics index this paper into GameMap's seven research areas.",
-    "authors": "Jialing Xie, Yifan Zhou, Yiwen Zhang et al.",
+    "description": "Movie2Game-Bench uses 22 films and 658 source reference items to assess how well coding agents preserve film content and turn it into gameplay in browser games. Playable sequences were the lowest-scoring category for content preservation across all 14 tested models. The supplement provides rubrics, prompts and the playtesting questionnaire.",
+    "classification": "A film-to-game benchmark that combines general quality assessment, source fidelity and playtesting by three GUI agents. On a 100-game human comparison, average agent playtesting scores were 11.1 points higher than human scores, with a Spearman rank correlation of 0.60.",
+    "authors": "Jialing Xie, Yifan Zhou, Yiwen Zhang, and Junjun He",
     "year": 2026,
     "publication": "arXiv preprint arXiv:2611.24669",
     "referenceType": "preprint",
     "primaryRole": "test",
     "roles": [
-      "test"
+      "test",
+      "design"
     ],
     "topics": [
-      "Gameplay benchmarks",
-      "Game playing",
-      "Real-time interaction"
+      "Game generation benchmarks",
+      "Film adaptation",
+      "Automated playtesting"
     ],
-    "url": "https://arxiv.org/abs/2611.24669",
+    "url": "https://arxiv.org/abs/2611.24669v1",
     "arxivId": "2611.24669",
-    "pdfUrl": "https://arxiv.org/pdf/2611.24669",
+    "pdfUrl": "https://arxiv.org/pdf/2611.24669v1",
     "resourceIds": [],
     "origins": [
       {
@@ -64788,24 +64984,20 @@
     ],
     "citedSections": [],
     "access": {
-      "codeStatus": "unverified",
+      "codeStatus": "not-found",
       "repositories": [],
       "projects": [],
       "demos": [],
-      "reviewStatus": "unverified",
-      "checkedAt": "2026-11-21",
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
       "evidence": [
         {
-          "label": "arXiv record",
-          "url": "https://arxiv.org/abs/2611.24669"
-        },
-        {
-          "label": "arXiv November 2026 listing",
-          "url": "https://arxiv.org/list/cs.AI/2611"
+          "label": "Preprint, evaluation prompts, and human comparison",
+          "url": "https://arxiv.org/html/2611.24669v1"
         }
       ],
       "notes": [
-        "Indexed from the arXiv November 2026 submissions; the paper itself was not independently reviewed here."
+        "The supplement documents the film list, scoring prompts and human comparison. A first-party implementation or downloadable benchmark package was not located."
       ]
     }
   },
@@ -64873,20 +65065,21 @@
   {
     "id": "paper-arxiv-2611-24154",
     "title": "Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development",
-    "description": "Games are a rich testbed for visual agents, demanding perception, long-horizon planning, and precise control. However, collecting human gameplay is costly, and learning from gameplay videos requires inferring missing actions.",
-    "classification": "Indexed from arXiv November 2026 game-AI submissions; roles and topics index this paper into GameMap's seven research areas.",
-    "authors": "Xirui Jiang, Yuxi Chen, Rui Yang et al.",
+    "description": "Adapts existing web games into tasks with state-based progress and success checks. Code and vision players report failures to the environment builder. The paper reserves 50 games and 287 tasks for PlayerBench.",
+    "classification": "Game environment adaptation, trajectory collection and evaluation of vision-based gameplay agents.",
+    "authors": "Xirui Jiang, Yuxi Chen, Rui Yang, Feng Luo, Pengcheng Wang, Bingxuan Li, Zihao Zhao, Yushan Li, Han Wang, Manling Li, Yang Zhang, Shiyu Chang, Tong Zhang, and Huan Zhang",
     "year": 2026,
-    "publication": "arXiv preprint arXiv:2611.24154",
+    "publication": "arXiv preprint 2611.24154v1, 2026-11-18",
     "referenceType": "preprint",
     "primaryRole": "test",
     "roles": [
-      "test"
+      "test",
+      "play"
     ],
     "topics": [
       "Game agents",
       "Gameplay benchmarks",
-      "Game playing"
+      "State-based verification"
     ],
     "url": "https://arxiv.org/abs/2611.24154",
     "arxivId": "2611.24154",
@@ -64900,24 +65093,49 @@
     ],
     "citedSections": [],
     "access": {
-      "codeStatus": "unverified",
-      "repositories": [],
-      "projects": [],
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Game2Player and PlayerBench",
+          "url": "https://github.com/game2player/Game2Player",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/game2player/Game2Player/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Project and PlayerBench leaderboard",
+          "url": "https://game2player.github.io/"
+        }
+      ],
       "demos": [],
-      "reviewStatus": "unverified",
-      "checkedAt": "2026-11-21",
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
       "evidence": [
         {
-          "label": "arXiv record",
-          "url": "https://arxiv.org/abs/2611.24154"
+          "label": "Preprint and project link",
+          "url": "https://arxiv.org/abs/2611.24154v1"
         },
         {
-          "label": "arXiv November 2026 listing",
-          "url": "https://arxiv.org/list/cs.AI/2611"
+          "label": "Author framework and Nov 28 update",
+          "url": "https://github.com/game2player/Game2Player"
+        },
+        {
+          "label": "PlayerBench installer source",
+          "url": "https://github.com/game2player/Game2Player/tree/main/benchmark/playerbench"
+        },
+        {
+          "label": "Third-party notices",
+          "url": "https://github.com/game2player/Game2Player/blob/main/THIRD_PARTY_NOTICES.md"
         }
       ],
       "notes": [
-        "Indexed from the arXiv November 2026 submissions; the paper itself was not independently reviewed here."
+        "On 2026-11-28 the authors documented a PlayerBench installer for all 50 held-out games and 287 tasks on Linux x86-64. The installer and benchmark were inspected at source level.",
+        "Apache-2.0 covers original project code, released model weights and task specifications. Third-party games retain separate terms."
       ]
     }
   },
@@ -65542,7 +65760,7 @@
     "classification": "Indexed from arXiv November 2026 game-AI submissions; roles and topics index this paper into GameMap's seven research areas.",
     "authors": "Amir Tahmasbi, Keshav Singh, Shaheer Raza et al.",
     "year": 2026,
-    "publication": "arXiv preprint arXiv:2611.14431",
+    "publication": "ACM UIST Adjunct 2026 (demonstration). arXiv:2611.14431",
     "referenceType": "conference-paper",
     "primaryRole": "runtime",
     "roles": [
@@ -65579,12 +65797,17 @@
         {
           "label": "arXiv November 2026 listing",
           "url": "https://arxiv.org/list/cs.AI/2611"
+        },
+        {
+          "label": "ACM publication DOI",
+          "url": "https://doi.org/10.1145/3830397.3842492"
         }
       ],
       "notes": [
         "Indexed from the arXiv November 2026 submissions; the paper itself was not independently reviewed here."
       ]
-    }
+    },
+    "doi": "10.1145/3830397.3842492"
   },
   {
     "id": "paper-arxiv-2611-13819",
@@ -65807,7 +66030,7 @@
     "classification": "Indexed from arXiv November 2026 game-AI submissions; roles and topics index this paper into GameMap's seven research areas.",
     "authors": "Mingjia Huo, Yao Fu, Bo Chang et al.",
     "year": 2026,
-    "publication": "arXiv preprint arXiv:2611.08755",
+    "publication": "NeurIPS 2026 (Evaluations and Datasets Track, accepted). arXiv:2611.08755",
     "referenceType": "conference-paper",
     "primaryRole": "test",
     "roles": [
@@ -65854,11 +66077,11 @@
   {
     "id": "paper-arxiv-2611-07867",
     "title": "PlayGen2: Learning Real-Time Playable Worlds with Explicit 3D State",
-    "description": "Building a playable world requires more than generating plausible video: it demands responsive control, persistent spatial structure, and coherent interactions with dynamic entities.",
-    "classification": "Indexed from arXiv November 2026 game-AI submissions; roles and topics index this paper into GameMap's seven research areas.",
-    "authors": "Jihai Zhang, Yuhan Zhou, Junyou Li et al.",
+    "description": "Separates learned state transitions from video rendering in a Doom-family world model. A persistent occupancy grid and indexed entity states support revisits after leaving view. The released local demo uses one Freedoom2 map and a single shared player session.",
+    "classification": "A learned game simulator with explicit 3D state. Paper experiments and local demo capabilities have separate scopes.",
+    "authors": "Jihai Zhang, Yuhan Zhou, Junyou Li, Deheng Ye, Qi Dou, and Yu Cheng",
     "year": 2026,
-    "publication": "arXiv preprint arXiv:2611.07867",
+    "publication": "arXiv preprint 2611.07867v1, 2026-11-05",
     "referenceType": "preprint",
     "primaryRole": "model",
     "roles": [
@@ -65866,8 +66089,8 @@
     ],
     "topics": [
       "World models",
-      "Real-time interaction",
-      "Reasoning & planning"
+      "Persistent 3D state",
+      "Game simulation"
     ],
     "url": "https://arxiv.org/abs/2611.07867",
     "arxivId": "2611.07867",
@@ -65881,34 +66104,52 @@
     ],
     "citedSections": [],
     "access": {
-      "codeStatus": "source-available",
+      "codeStatus": "open-source",
       "repositories": [
         {
-          "label": "Code linked by the survey",
+          "label": "PlayGen2 inference and local demo",
           "url": "https://github.com/MajorDavidZhang/PlayGen-2",
           "kind": "implementation",
           "license": {
-            "status": "unspecified",
-            "name": "License not established"
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/MajorDavidZhang/PlayGen-2/blob/main/LICENSE"
           }
         }
       ],
       "projects": [],
-      "demos": [],
-      "reviewStatus": "unverified",
-      "checkedAt": "2026-11-21",
+      "demos": [
+        {
+          "label": "Local Freedoom2 demo",
+          "url": "https://github.com/MajorDavidZhang/PlayGen-2#run",
+          "kind": "local",
+          "access": "setup",
+          "note": "Requires Python, PyTorch and separately downloaded pretrained weights for RGB rendering. Instructions and artifact listings were reviewed."
+        }
+      ],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
       "evidence": [
         {
-          "label": "arXiv record",
-          "url": "https://arxiv.org/abs/2611.07867"
+          "label": "Preprint and code link",
+          "url": "https://arxiv.org/abs/2611.07867v1"
         },
         {
-          "label": "arXiv November 2026 listing",
-          "url": "https://arxiv.org/list/cs.AI/2611"
+          "label": "Local demo and model card",
+          "url": "https://github.com/MajorDavidZhang/PlayGen-2"
+        },
+        {
+          "label": "v0.1.0 weight release",
+          "url": "https://github.com/MajorDavidZhang/PlayGen-2/releases/tag/v0.1.0"
+        },
+        {
+          "label": "Third-party notices",
+          "url": "https://github.com/MajorDavidZhang/PlayGen-2/blob/main/THIRD_PARTY_NOTICES.md"
         }
       ],
       "notes": [
-        "Indexed from the arXiv November 2026 submissions; the paper itself was not independently reviewed here."
+        "The authors report about 160 ms backend latency on an M4 Pro MacBook Pro in their setup. The released demo documents static terrain, permanent openings and a single-player server session.",
+        "Apache-2.0 applies to project code and model weights. Freedoom-derived assets and other third-party material have their own notices."
       ]
     }
   },
@@ -66123,8 +66364,8 @@
     "classification": "Indexed from arXiv November 2026 game-AI submissions; roles and topics index this paper into GameMap's seven research areas.",
     "authors": "Ruisheng Sun, Jiaqi Shao, Weijia Han et al.",
     "year": 2026,
-    "publication": "arXiv preprint arXiv:2611.01954",
-    "referenceType": "conference-paper",
+    "publication": "arXiv preprint arXiv:2611.01954 (under review at ACL Rolling Review)",
+    "referenceType": "preprint",
     "primaryRole": "design",
     "roles": [
       "design"
@@ -66221,18 +66462,20 @@
   {
     "id": "paper-arxiv-2611-26516",
     "title": "Plan4D: Generative Plannable 4D Worlds",
-    "description": "Most world models for future prediction prioritize aestetic quality of generated videos, but offer only weak physical grounding and limited geometric consistency over time, due to the lack of explicit 4D modeling.",
-    "classification": "Indexed from arXiv November 2026 game-AI submissions; roles and topics index this paper into GameMap's seven research areas.",
-    "authors": "Hangwei Zhang, Rujing Dang, Ruimin Lin et al.",
+    "description": "Predicts future video and synchronized depth, cameras, point clouds, and scene flow from observed scenes and text-specified actions. Its evaluations address geometric consistency and environmental reactions. They do not establish a playable game runtime.",
+    "classification": "World-model classification and NeurIPS attribution checked against the preprint and the author project page.",
+    "authors": "Hangwei Zhang, Rujing Dang, Ruimin Lin, Jiahong Wu, Xiangxiang Chu, and Chuanxia Zheng",
     "year": 2026,
-    "publication": "arXiv preprint arXiv:2611.26516",
+    "publication": "NeurIPS 2026. arXiv:2611.26516",
     "referenceType": "conference-paper",
     "primaryRole": "model",
     "roles": [
       "model"
     ],
     "topics": [
-      "World models"
+      "World models",
+      "Dynamic 3D geometry",
+      "Action-conditioned video generation"
     ],
     "url": "https://arxiv.org/abs/2611.26516",
     "arxivId": "2611.26516",
@@ -66248,7 +66491,12 @@
     "access": {
       "codeStatus": "unverified",
       "repositories": [],
-      "projects": [],
+      "projects": [
+        {
+          "label": "Plan4D author project",
+          "url": "https://fogradio.github.io/plan4d-project/"
+        }
+      ],
       "demos": [],
       "reviewStatus": "unverified",
       "checkedAt": "2026-11-21",
@@ -66260,10 +66508,14 @@
         {
           "label": "arXiv November 2026 listing",
           "url": "https://arxiv.org/list/cs.AI/2611"
+        },
+        {
+          "label": "Author project and NeurIPS attribution",
+          "url": "https://fogradio.github.io/plan4d-project/"
         }
       ],
       "notes": [
-        "Indexed from the arXiv November 2026 submissions; the paper itself was not independently reviewed here."
+        "The publication and author project page were checked for the bibliographic update. Runnable implementation and model files remain unverified."
       ]
     }
   },
@@ -66471,24 +66723,25 @@
   {
     "id": "paper-arxiv-2611-24869",
     "title": "WorldRuler: Interactive World Modeling under Configurable Rules",
-    "description": "Rules govern how player actions change interactive worlds. Different rules create distinct gameplay experiences within similar scenes and action spaces.",
-    "classification": "Indexed from arXiv November 2026 game-AI submissions; roles and topics index this paper into GameMap's seven research areas.",
-    "authors": "Mingliang Zhai, Chuanhao Li, Jiaming Tan et al.",
+    "description": "An executable 3D rule graph stores dependencies and object states together across save and load. A video renderer applies the resulting changes to specific objects, including objects first seen after the state changes. RuleVerse derives evaluation cases from GTA-V and Habitat.",
+    "classification": "A rule-driven game world model evaluated on save and load and the visual realization of object state.",
+    "authors": "Mingliang Zhai, Chuanhao Li, Jiaming Tan, Zhen Li, Yuwei Wu, Yunde Jia, Zian Meng, Yuanyang Yin, and Kaipeng Zhang",
     "year": 2026,
-    "publication": "arXiv preprint arXiv:2611.24869",
+    "publication": "arXiv preprint 2611.24869v2, 2026-11-19",
     "referenceType": "preprint",
     "primaryRole": "model",
     "roles": [
-      "model"
+      "model",
+      "runtime"
     ],
     "topics": [
       "World models",
-      "Game playing",
-      "Real-time interaction"
+      "Programmable rules",
+      "Save and load"
     ],
-    "url": "https://arxiv.org/abs/2611.24869",
+    "url": "https://arxiv.org/abs/2611.24869v2",
     "arxivId": "2611.24869",
-    "pdfUrl": "https://arxiv.org/pdf/2611.24869",
+    "pdfUrl": "https://arxiv.org/pdf/2611.24869v2",
     "resourceIds": [],
     "origins": [
       {
@@ -66498,24 +66751,51 @@
     ],
     "citedSections": [],
     "access": {
-      "codeStatus": "unverified",
-      "repositories": [],
-      "projects": [],
+      "codeStatus": "not-released",
+      "repositories": [
+        {
+          "label": "WorldRuler release index",
+          "url": "https://github.com/AlayaLab/WorldRuler",
+          "kind": "research-index",
+          "license": {
+            "status": "unspecified",
+            "name": "Repository license not established"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Project and examples",
+          "url": "https://alaya-lab.github.io/WorldRuler/"
+        }
+      ],
       "demos": [],
-      "reviewStatus": "unverified",
-      "checkedAt": "2026-11-21",
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
       "evidence": [
         {
-          "label": "arXiv record",
-          "url": "https://arxiv.org/abs/2611.24869"
+          "label": "Preprint v2 and author correction",
+          "url": "https://arxiv.org/abs/2611.24869v2"
         },
         {
-          "label": "arXiv November 2026 listing",
-          "url": "https://arxiv.org/list/cs.AI/2611"
+          "label": "Project and RuleVerse examples",
+          "url": "https://alaya-lab.github.io/WorldRuler/"
+        },
+        {
+          "label": "Release roadmap",
+          "url": "https://github.com/AlayaLab/WorldRuler"
+        },
+        {
+          "label": "Model file listing",
+          "url": "https://huggingface.co/AlayaLab/WorldRuler/tree/main"
+        },
+        {
+          "label": "RuleVerse dataset landing link",
+          "url": "https://huggingface.co/datasets/AlayaLab/RuleVerse"
         }
       ],
       "notes": [
-        "Indexed from the arXiv November 2026 submissions; the paper itself was not independently reviewed here."
+        "The author-linked repository contains a README and assets. The model repository lists metadata files only. The linked dataset returned an authorization error during this check."
       ]
     }
   },
@@ -66681,6 +66961,3209 @@
         "The author-linked repository includes training, inference, and evaluation code for video world models, including CS:GO configurations. Source inspection only; experiments were not reproduced.",
         "The repository LICENSE is Apache-2.0; its README's MIT badge conflicts with that file. Model checkpoints, base models, datasets, and game assets require separate review of their own terms.",
         "The year records the first preprint in 2025; the conference publication is ICLR 2026."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-33457",
+    "arxivId": "2611.33457",
+    "title": "Playfulness as Feedback for Agentic Game Development",
+    "authors": "Weijia Mao, Kevin Qinghong Lin, Zhen Fang, Danze Chen, Dongxing Mao, and Mike Zheng Shou",
+    "description": "Play2Evolve uses playtest feedback to revise executable game code and video-generated assets through initialization, refinement, and evolution. The paper evaluates core functionality, visual presentation, and broader gameplay. Its reported gains are specific to the compared methods and evaluation protocols.",
+    "classification": "Classified from the primary preprint and the author-linked Godot and HTML implementations.",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "primaryRole": "build",
+    "topics": [
+      "Game development",
+      "Automated playtesting",
+      "Iterative refinement"
+    ],
+    "year": 2026,
+    "publication": "arXiv preprint arXiv:2611.33457 · submitted November 24, 2026",
+    "referenceType": "preprint",
+    "url": "https://arxiv.org/abs/2611.33457",
+    "pdfUrl": "https://arxiv.org/pdf/2611.33457",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission record",
+        "url": "https://arxiv.org/abs/2611.33457"
+      }
+    ],
+    "citedSections": [],
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Play2Evolve research source",
+          "url": "https://github.com/showlab/Play2Evolve",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "No license selected in the inspected release-preparation snapshot"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Primary preprint, version 1",
+          "url": "https://arxiv.org/abs/2611.33457v1"
+        },
+        {
+          "label": "Author-linked release preparation and license status",
+          "url": "https://github.com/showlab/Play2Evolve"
+        },
+        {
+          "label": "Validation scope and remaining work",
+          "url": "https://github.com/showlab/Play2Evolve/blob/main/docs/validation.md"
+        }
+      ],
+      "notes": [
+        "The repository documents separate Godot and HTML backends. Their benchmark checkouts and evaluation environments are external dependencies.",
+        "The authors report source-package and mock-based checks. The release-preparation snapshot records no end-to-end live run of either backend and does not include H3 weights or its serving environment."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-28745",
+    "arxivId": "2611.28745",
+    "title": "Multimodal LLMs Know the Game but Assume the Real World",
+    "authors": "Jianxin Gao, Bohan Chen, Runze Li, and Qi Zhang",
+    "description": "RuleCraft tests whether multimodal models apply game-specific rules when given screenshots. The main dataset contains 1,240 questions covering 155 Minecraft rules, with outcomes verified in-engine. Text-only, game-named screenshot, and unnamed screenshot conditions isolate the effect of identifying the game. The task measures rule inference from observations.",
+    "classification": "Classified from the benchmark protocol and author-linked evaluation code and data.",
+    "roles": [
+      "test",
+      "model"
+    ],
+    "primaryRole": "test",
+    "topics": [
+      "Game rule understanding",
+      "Multimodal models",
+      "Agent benchmarks"
+    ],
+    "year": 2026,
+    "publication": "arXiv preprint arXiv:2611.28745 · submitted November 21, 2026",
+    "referenceType": "preprint",
+    "url": "https://arxiv.org/abs/2611.28745",
+    "pdfUrl": "https://arxiv.org/pdf/2611.28745",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission record",
+        "url": "https://arxiv.org/abs/2611.28745"
+      }
+    ],
+    "citedSections": [],
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "RuleCraft experiment and analysis code",
+          "url": "https://github.com/GaoJianXin05/RuleCraft",
+          "kind": "benchmark",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/GaoJianXin05/RuleCraft/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [
+        {
+          "label": "Benchmark data and model answers",
+          "url": "https://huggingface.co/datasets/GGjx/RuleCraft",
+          "kind": "download",
+          "access": "public",
+          "note": "The dataset card declares CC BY 4.0 and records game attribution separately."
+        }
+      ],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Versioned benchmark and methods",
+          "url": "https://arxiv.org/html/2611.28745v1#S3"
+        },
+        {
+          "label": "Author-linked dataset and license",
+          "url": "https://huggingface.co/datasets/GGjx/RuleCraft"
+        },
+        {
+          "label": "MIT code license",
+          "url": "https://github.com/GaoJianXin05/RuleCraft/blob/main/LICENSE"
+        }
+      ],
+      "notes": [
+        "The main experiment uses Minecraft. Terraria and Stardew Valley serve as bounded supplementary comparisons. Code and data licenses are documented separately."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-cog67430-2026-11778726",
+    "title": "Generative Remastering: LLM Versus Diffusion-Based Level Generation, Target Style Realization, and Autonomous Augmentation",
+    "authors": "Johannes Pfau, Ian Baverstock, Martin de Ronde, Michiel Mol, and Jasper Vis",
+    "description": "Compares token-, vector-, and diffusion-based structure generation for 2D platformer levels. A heuristic agent checks playability, and a separate visual stage applies style while conditioning on the level geometry. The comparative results and user study concern the tested platformer pipeline.",
+    "classification": "Reviewed against IEEE publication metadata and Utrecht University's author-affiliated research record.",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "primaryRole": "design",
+    "topics": [
+      "Procedural level generation",
+      "Automated playtesting",
+      "Assets, levels and procedural worlds"
+    ],
+    "year": 2026,
+    "publication": "2026 IEEE Conference on Games (CoG)",
+    "referenceType": "conference-paper",
+    "doi": "10.1109/CoG67430.2026.11778726",
+    "url": "https://doi.org/10.1109/CoG67430.2026.11778726",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "IEEE CoG 2026 program",
+        "url": "https://cog2026.org/schedule"
+      }
+    ],
+    "citedSections": [],
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "IEEE publication and abstract",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11778726"
+        },
+        {
+          "label": "University research record and publication date",
+          "url": "https://research-portal.uu.nl/en/publications/generative-remastering-llm-versus-diffusion-based-level-generatio/"
+        }
+      ],
+      "notes": [
+        "The public records verify the paper and its November 16 publication date. The checked records did not identify an implementation or runnable project."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-cog67430-2026-11778892",
+    "title": "A Memory-Driven Action Selection Framework for Scalable Ambient NPC Behavior",
+    "authors": "Eric Buitron-Lopez and Roberto Solis-Oba",
+    "description": "Uses bounded memory to select untried or least recently used transitions in authored action graphs for ambient NPCs. A shared C++ library was integrated with Unity and Unreal Engine. The scaling experiment measured decision-framework overhead for 50 to 200 NPCs in the Unity scenario.",
+    "classification": "Reviewed against the author-hosted camera-ready paper, conference record, and released framework and engine samples.",
+    "roles": [
+      "runtime",
+      "build"
+    ],
+    "primaryRole": "runtime",
+    "topics": [
+      "NPC behavior",
+      "Memory and consistency",
+      "Game development"
+    ],
+    "year": 2026,
+    "publication": "2026 IEEE Conference on Games (CoG)",
+    "referenceType": "conference-paper",
+    "doi": "10.1109/CoG67430.2026.11778892",
+    "url": "https://doi.org/10.1109/CoG67430.2026.11778892",
+    "pdfUrl": "https://www.csd.uwo.ca/~ebuitron/downloads/A%20Memory-Driven%20Action%20Selection%20Framework%20for%20Scalable%20Ambient%20NPC%20Behavior.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "IEEE CoG 2026 program",
+        "url": "https://cog2026.org/schedule"
+      }
+    ],
+    "citedSections": [],
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "C++ framework source",
+          "url": "https://github.com/EricBL3/ambient-npc-behavior-framework",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/EricBL3/ambient-npc-behavior-framework/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author's supplementary materials",
+          "url": "https://www.csd.uwo.ca/~ebuitron/"
+        },
+        {
+          "label": "Unity sample source",
+          "url": "https://github.com/EricBL3/ambient-npc-behavior-unity-sample"
+        },
+        {
+          "label": "Unreal Engine sample source",
+          "url": "https://github.com/EricBL3/ambient-npc-behavior-unreal-sample"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Author's camera-ready paper and supplementary materials",
+          "url": "https://www.csd.uwo.ca/~ebuitron/"
+        },
+        {
+          "label": "IEEE publisher DOI",
+          "url": "https://doi.org/10.1109/CoG67430.2026.11778892"
+        },
+        {
+          "label": "Framework license text",
+          "url": "https://github.com/EricBL3/ambient-npc-behavior-framework/blob/main/LICENSE"
+        }
+      ],
+      "notes": [
+        "The supplementary page includes recorded demonstrations. Running either sample requires the matching engine and a supported framework binary. The performance measurements were reported by the authors."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-29238",
+    "title": "GameAnything: From Any Inspirations to Playable Game Worlds",
+    "authors": "Wenyi Wu, Siqi Liu, Yuru Feng, Zixuan Song, Aayush Salvi, Sibo Zhu, Kun Zhou, and Biwei Huang.",
+    "year": 2026,
+    "publication": "arXiv preprint arXiv:2611.29238 (v1, 22 November 2026)",
+    "referenceType": "preprint",
+    "url": "https://arxiv.org/abs/2611.29238",
+    "arxivId": "2611.29238",
+    "pdfUrl": "https://arxiv.org/pdf/2611.29238v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Primary arXiv record",
+        "url": "https://arxiv.org/abs/2611.29238"
+      }
+    ],
+    "description": "An agentic platform and 205-task benchmark for translating text, images and video into playable additions and edits across 14 existing games. Runtime probes, input replay and exploratory playtesting evaluate functionality, presentation and preservation of the host game.",
+    "classification": "Reviewed the primary GameAnything paper and the author-linked platform and benchmark repositories. The roles identify game development and evaluation of existing-game modifications.",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Game development",
+      "Game modding",
+      "Game QA and playtesting",
+      "Multimodal references"
+    ],
+    "citedSections": [
+      {
+        "label": "Primary paper and benchmark design",
+        "url": "https://arxiv.org/html/2611.29238v1"
+      }
+    ],
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "GameAnything platform repository",
+          "url": "https://github.com/AetherLabsAI/GameAnything",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/AetherLabsAI/GameAnything/blob/main/LICENSE"
+          }
+        },
+        {
+          "label": "GameAnything-Bench repository",
+          "url": "https://github.com/AetherLabsAI/GameAnything-Bench",
+          "kind": "benchmark",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/AetherLabsAI/GameAnything-Bench/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://huggingface.co/spaces/GameAnything/GameAnything"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Primary paper and artifact links",
+          "url": "https://arxiv.org/html/2611.29238v1"
+        },
+        {
+          "label": "Benchmark runnable tracks and prerequisites",
+          "url": "https://github.com/AetherLabsAI/GameAnything-Bench#quick-start"
+        }
+      ],
+      "notes": [
+        "The open track covers nine open-source host games. Five commercial host games require separate access and can carry distinct licensing and setup requirements.",
+        "The author-documented benchmark setup needs Linux, Docker, model and judge credentials, and large game images. The Apache-2.0 repository licenses do not establish rights to third-party games or reference media. Full experimental reproduction was not performed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-31974",
+    "title": "Coding4Games: Can Modern Coding Agents Play Modern Video Games?",
+    "authors": "Shifang Zhao, Haoyu Wang, Yuyang Yin, Dong Chen, Xingyilang Yin, Yunkang Tao, Honghao Chen, Guangzhi Wang, Yiran Wang, Junfu Pu, Cheng Cheng, Xiaodong Cun, and Ying Shan.",
+    "year": 2026,
+    "publication": "arXiv preprint arXiv:2611.31974 (v1, 24 November 2026)",
+    "referenceType": "preprint",
+    "url": "https://arxiv.org/abs/2611.31974",
+    "arxivId": "2611.31974",
+    "pdfUrl": "https://arxiv.org/pdf/2611.31974v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Primary arXiv record",
+        "url": "https://arxiv.org/abs/2611.31974"
+      }
+    ],
+    "description": "A benchmark in 15 modern games where a coding agent uses visual observations and standard game inputs to develop a standalone player. The selected program is frozen and tested without language-model inference. Measurements cover game performance and the development process.",
+    "classification": "Reviewed the primary paper's benchmark design and results. The roles reflect standalone gameplay program development and evaluation under a separated test stage.",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "play"
+    ],
+    "topics": [
+      "Game agents",
+      "Gameplay benchmarks",
+      "Standalone game-playing programs"
+    ],
+    "citedSections": [
+      {
+        "label": "Benchmark and evaluation framework",
+        "url": "https://arxiv.org/html/2611.31974v1#S3"
+      }
+    ],
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Project URL listed in the paper",
+          "url": "https://coding4game.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Paper and development/test protocol",
+          "url": "https://arxiv.org/html/2611.31974v1"
+        }
+      ],
+      "notes": [
+        "The author-reported comparison of the best program on each game against a GUI baseline is a per-game selection, not a single agent's benchmark result.",
+        "The paper links a project site that could not be retrieved in this review. Runner, exact task artifacts and reuse terms remain unverified. No execution was performed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-28202",
+    "title": "AutoPILOT: A Visual Agent Harness for Real-Time Gameplay",
+    "authors": "Mark Zhao, Pengcheng Wang, Rui Yang, Jiarui Yao, Xirui Jiang, Yuxi Chen, Bingxuan Li, Hanyang Chen, Ke Yang, Manling Li, Tong Zhang, and Huan Zhang.",
+    "year": 2026,
+    "publication": "arXiv preprint arXiv:2611.28202 (v2, 25 November 2026)",
+    "referenceType": "preprint",
+    "url": "https://arxiv.org/abs/2611.28202",
+    "arxivId": "2611.28202",
+    "pdfUrl": "https://arxiv.org/pdf/2611.28202v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Primary arXiv record",
+        "url": "https://arxiv.org/abs/2611.28202"
+      }
+    ],
+    "description": "A visual game-agent harness that can delegate actions between model calls to an open-loop macro or a screen-driven controller. AFK-Bench compares live and paused time on 120 browser games grouped by how the game responds when the agent is inactive.",
+    "classification": "Reviewed the primary v2 paper and its author project. The roles reflect real-time game control and gameplay evaluation under different clock protocols.",
+    "primaryRole": "play",
+    "roles": [
+      "play",
+      "test"
+    ],
+    "topics": [
+      "Game agents",
+      "Gameplay benchmarks",
+      "Real-time game control",
+      "Agent harnesses"
+    ],
+    "citedSections": [
+      {
+        "label": "AutoPILOT execution modes",
+        "url": "https://arxiv.org/html/2611.28202v2#S3"
+      },
+      {
+        "label": "AFK-Bench and clock protocols",
+        "url": "https://arxiv.org/html/2611.28202v2#S4"
+      }
+    ],
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project and gameplay replays",
+          "url": "https://autopilot-harness.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Primary v2 paper",
+          "url": "https://arxiv.org/html/2611.28202v2"
+        },
+        {
+          "label": "Artifact release notice and recorded controller example",
+          "url": "https://autopilot-harness.github.io/"
+        }
+      ],
+      "notes": [
+        "The author project marks the harness code as forthcoming. It provides recorded comparisons, an interactive replay interface and an example controller from one run. Those materials do not supply the complete harness, benchmark or independently playable games.",
+        "Reported comparisons are conditional on the paper's harness, budget and clock protocol. No runtime reproduction was performed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2610-02331",
+    "title": "World Editing: Intervening on Executable Worlds at Increasing Depth",
+    "authors": "Max Ku, Nok-Kan Law, Yu-Chien Tang, Shih-Ying Yeh, Ping Nie, Andy Zheng, Tat Hei Lai, Fei-Yueh Chen, Nikko Yu, Wei-Chieh Sun, Suzy Huang, Chiao-Wei Hsu, Chih-Chuan Huang, Chak-Wing Mak, Ho Yin Sam Ng, Edisy Kin Wai Chan, Min-Hung Chen, and Ho Kei Cheng.",
+    "year": 2026,
+    "publication": "arXiv preprint arXiv:2610.02331 (v1, 1 October 2026)",
+    "referenceType": "preprint",
+    "url": "https://arxiv.org/abs/2610.02331",
+    "arxivId": "2610.02331",
+    "pdfUrl": "https://arxiv.org/pdf/2610.02331v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Primary arXiv record",
+        "url": "https://arxiv.org/abs/2610.02331"
+      }
+    ],
+    "description": "IGMBench evaluates 110 editing tasks in Minecraft and Terraria, from changing a property to altering coupled rules and systems. Over 1,100 executable criteria assess whether modifications launch, behave as requested and preserve unaffected behavior. The paper also examines visual consistency.",
+    "classification": "Reviewed the primary IGMWorld paper and author project. The roles reflect editing existing executable game worlds and checking behavioral preservation.",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Game development",
+      "Game modding",
+      "World editing",
+      "Behavioral evaluation"
+    ],
+    "citedSections": [
+      {
+        "label": "Executable world edit evaluation",
+        "url": "https://arxiv.org/html/2610.02331v1#S3"
+      },
+      {
+        "label": "Experimental findings",
+        "url": "https://arxiv.org/html/2610.02331v1#S4"
+      }
+    ],
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project and editing examples",
+          "url": "https://vinesmsuic.github.io/IGMWorld/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Primary paper and evaluation protocol",
+          "url": "https://arxiv.org/html/2610.02331v1"
+        },
+        {
+          "label": "Author repository release notice",
+          "url": "https://github.com/vinesmsuic/IGMWorld/blob/main/README.md"
+        }
+      ],
+      "notes": [
+        "The linked repository is an announcement that code will be released. The project examples and paper do not establish access to the task corpus, evaluator or associated reuse rights.",
+        "The task and visual scores are reported for the paper's two host games and conditions. No independent game execution was performed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-30771",
+    "arxivId": "2611.30771",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.30771",
+    "pdfUrl": "https://arxiv.org/pdf/2611.30771v1",
+    "referenceType": "preprint",
+    "publication": "arXiv preprint arXiv:2611.30771 (v1, 23 November 2026)",
+    "origins": [
+      {
+        "label": "Primary arXiv record",
+        "url": "https://arxiv.org/abs/2611.30771"
+      }
+    ],
+    "resourceIds": [],
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "play"
+    ],
+    "title": "GameDojo: Benchmarking Real-Time Interactive Agents in Video Games",
+    "authors": "Kuan Zhang, Zhihao Yang, Yukun Chen, Xingyilang Yin, Mingyu Ouyang, Yue Su, Xiangnan Wu, Jiaming Li, Longze Chen, Run Luo, Zirong Chen, Lu Wang, and Yiming Li.",
+    "description": "A gameplay benchmark with 120 reconstructed boss encounters from 20 games. It compares real-time and paused interaction using computer-use and semantic action interfaces, and uses scripted gameplay trajectories to study policy learning.",
+    "classification": "Reviewed the primary paper and the author-linked project, benchmark release and license. Roles reflect gameplay evaluation and policy learning in reconstructed environments.",
+    "topics": [
+      "Game agents",
+      "Gameplay benchmarks",
+      "Real-time game control",
+      "Imitation learning"
+    ],
+    "citedSections": [
+      {
+        "label": "Environments and scripted data collection",
+        "url": "https://arxiv.org/html/2611.30771v1#S3"
+      },
+      {
+        "label": "Interaction conditions and learning experiments",
+        "url": "https://arxiv.org/html/2611.30771v1#S4"
+      }
+    ],
+    "access": {
+      "codeStatus": "restricted",
+      "repositories": [
+        {
+          "label": "GameDojo environments and evaluation harness",
+          "url": "https://github.com/THUSI-Lab/GameDojo",
+          "kind": "benchmark",
+          "license": {
+            "status": "restricted",
+            "name": "GameDojo Non-Commercial Research License 1.0",
+            "url": "https://github.com/THUSI-Lab/GameDojo/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://gamedojo-benchmark.github.io/"
+        },
+        {
+          "label": "Environment bundle and recordings",
+          "url": "https://huggingface.co/datasets/THUSI-Lab/GameDojo"
+        },
+        {
+          "label": "GameDojo-4B model card",
+          "url": "https://huggingface.co/THUSI-Lab/GameDojo-4B"
+        }
+      ],
+      "demos": [
+        {
+          "label": "Run the GameDojo environments locally",
+          "url": "https://github.com/THUSI-Lab/GameDojo#download-and-set-up",
+          "kind": "local",
+          "access": "setup",
+          "note": "Requires the matching environment bundle and documented runtime dependencies. This is a local setup path."
+        }
+      ],
+      "evidence": [
+        {
+          "label": "Paper and author artifact links",
+          "url": "https://arxiv.org/html/2611.30771v1"
+        },
+        {
+          "label": "Release and setup",
+          "url": "https://github.com/THUSI-Lab/GameDojo#download-and-set-up"
+        },
+        {
+          "label": "Environment and dataset availability",
+          "url": "https://huggingface.co/datasets/THUSI-Lab/GameDojo"
+        },
+        {
+          "label": "Research-use terms",
+          "url": "https://github.com/THUSI-Lab/GameDojo/blob/main/LICENSE"
+        }
+      ],
+      "notes": [
+        "These tasks are independently reconstructed research environments. The code license limits use to non-commercial scientific research, and original game IP remains subject to its own terms.",
+        "The author repository describes the environments and harness as released. Hugging Face exposes browsable recordings and replay links, while its card still marks trajectory files as pending. Availability of the complete reported 600-hour training corpus was not established. No runtime reproduction was performed."
+      ],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29"
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-27741",
+    "arxivId": "2611.27741",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.27741",
+    "pdfUrl": "https://arxiv.org/pdf/2611.27741v2",
+    "referenceType": "preprint",
+    "publication": "arXiv preprint arXiv:2611.27741 (v2, 25 November 2026)",
+    "origins": [
+      {
+        "label": "Primary arXiv record",
+        "url": "https://arxiv.org/abs/2611.27741"
+      }
+    ],
+    "resourceIds": [],
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "play"
+    ],
+    "title": "Can Vision-Language Models Synthesize Executable Game-Playing Programs?",
+    "authors": "Yao Tong, Jiaxin Qi, Dingyu Zhang, and Jianqiang Huang.",
+    "description": "PlayScriptBench tests whether vision-language models can build screenshot-driven controllers for 16 deterministic HTML5 games. It scores exploration, perception, input API construction and strategy as distinct tasks and uses an oracle-perception diagnostic to separate perception and strategy failures.",
+    "classification": "Reviewed the primary v2 paper. The roles reflect game-agent controller synthesis and staged evaluation on deterministic browser games.",
+    "topics": [
+      "Game agents",
+      "Gameplay benchmarks",
+      "Visual program synthesis",
+      "Standalone game-playing programs"
+    ],
+    "citedSections": [
+      {
+        "label": "Evaluation harness and oracle–VLM probe",
+        "url": "https://arxiv.org/html/2611.27741v2#S3"
+      },
+      {
+        "label": "PlayScriptBench and the four-stage protocol",
+        "url": "https://arxiv.org/html/2611.27741v2#S4"
+      }
+    ],
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "evidence": [
+        {
+          "label": "Primary v2 paper and supplementary protocol",
+          "url": "https://arxiv.org/html/2611.27741v2"
+        }
+      ],
+      "notes": [
+        "The suite uses bounded-state browser tasks and controlled timing. Unlike Coding4Games, it scores stage-specific artifacts and reports an oracle-perception diagnostic, and the experimental populations and interfaces differ.",
+        "No author-linked runnable release or software license was verified from the primary paper. No runtime reproduction was performed."
+      ],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29"
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-30042",
+    "title": "SWAM: State-aware World Action Model for Multi-Agent 3D Environments",
+    "description": "Propagates off-camera NPC state from actions and conditions a separate video model on the predicted states. Experiments in a custom Godot first-person shooter test occlusion, interactions and respawns.",
+    "authors": "Jenna Kang, Bingxuan Li, Colin Groth, Anatolii Evdokimov, Sai Zhang, and Qi Sun",
+    "year": 2026,
+    "publication": "arXiv preprint 2611.30042v1, 2026-11-23",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime"
+    ],
+    "topics": [
+      "World models",
+      "Persistent NPC state",
+      "Godot"
+    ],
+    "url": "https://arxiv.org/abs/2611.30042v1",
+    "arxivId": "2611.30042",
+    "pdfUrl": "https://arxiv.org/pdf/2611.30042v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original preprint",
+        "url": "https://arxiv.org/abs/2611.30042v1"
+      }
+    ],
+    "citedSections": [],
+    "classification": "A game world model evaluated on learned character dynamics and generated observations in a Godot testbed.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Preprint v1",
+          "url": "https://arxiv.org/abs/2611.30042v1"
+        },
+        {
+          "label": "Paper and experimental setup",
+          "url": "https://arxiv.org/html/2611.30042v1"
+        }
+      ],
+      "notes": [
+        "The authors report about 40 hours of gameplay collected from four bots in a single custom game. The paper gives the experimental protocol. Public implementation, trained weights and game data remain unverified."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2608-29910",
+    "title": "Matrix-Game 3.5: Enhancing Real-Time Streaming Interactive World Models with Patch Memory",
+    "description": "Extends Matrix-Game 3.0 with geometric patch recall, projective camera conditioning and separate memory for scenery and moving subjects. The authors report minute-scale interactive video generation using a corpus that includes Unreal scenes and open-world game footage.",
+    "authors": "Runjia Qian, Zile Wang, Jihai Zhang, Kai Zou, Wei Yu, Jiaxing Li, Zexiang Liu, Yaokun Li, Fei Kang, Kaichen Huang, Mengyin An, Haobo Zhang, Biao Jiang, Jiahua Wang, Haofeng Sun, Yang Liu, and Yangguang Li",
+    "year": 2026,
+    "publication": "arXiv preprint 2608.29910v1, 2026-08-30",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model"
+    ],
+    "topics": [
+      "World models",
+      "Interactive video",
+      "Scene memory"
+    ],
+    "url": "https://arxiv.org/abs/2608.29910v1",
+    "arxivId": "2608.29910",
+    "pdfUrl": "https://arxiv.org/pdf/2608.29910v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original preprint",
+        "url": "https://arxiv.org/abs/2608.29910v1"
+      }
+    ],
+    "citedSections": [],
+    "classification": "A distinct Matrix-Game release for camera control, scene recall and subject consistency in streaming video.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Matrix-Game 3.5 inference",
+          "url": "https://github.com/Riemann-Dynamics/Matrix-Game-3.5",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/Riemann-Dynamics/Matrix-Game-3.5/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Project and results",
+          "url": "https://matrix-game-v3-5.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Preprint v1",
+          "url": "https://arxiv.org/abs/2608.29910v1"
+        },
+        {
+          "label": "3.5 project",
+          "url": "https://matrix-game-v3-5.github.io/"
+        },
+        {
+          "label": "Base checkpoints",
+          "url": "https://huggingface.co/RiemannDynamics/Matrix-Game-3.5-Base"
+        },
+        {
+          "label": "Distilled first-person checkpoint",
+          "url": "https://huggingface.co/RiemannDynamics/Matrix-Game-3.5-Distilled"
+        }
+      ],
+      "notes": [
+        "The 3.5 repository documents image, camera-trajectory and prompt inputs for base and distilled inference. The released command-line paths produce video files. The pretrained dependencies and bundled samples carry their own terms."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2603-07145",
+    "title": "LiveWorld: Simulating Out-of-Sight Dynamics in Generative Video World Models",
+    "description": "Keeps dynamic entities evolving while they are outside the camera view. LiveBench uses scripted events and return camera paths to test whether a video world model realizes those changes when the entities reappear.",
+    "authors": "Zicheng Duan, Jiatong Xia, Zeyu Zhang, Wenbo Zhang, Gengze Zhou, Chenhui Gou, Yefei He, Feng Chen, Xinyu Zhang, and Lingqiao Liu",
+    "year": 2026,
+    "publication": "ECCV 2026, as listed by the authors. arXiv:2603.07145v2",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model"
+    ],
+    "topics": [
+      "World models",
+      "Off-screen state",
+      "Video evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2603.07145v2",
+    "arxivId": "2603.07145",
+    "pdfUrl": "https://arxiv.org/pdf/2603.07145v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original preprint",
+        "url": "https://arxiv.org/abs/2603.07145v2"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Research on off-screen world-state continuity. The experiments evaluate camera-controlled video, with Matrix-Game and Hunyuan-GameCraft among the comparisons.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "LiveWorld implementation",
+          "url": "https://github.com/ZichengDuan/LiveWorld",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/ZichengDuan/LiveWorld/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Project and LiveBench methodology",
+          "url": "https://zichengduan.github.io/pages/LiveWorld/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Preprint v2",
+          "url": "https://arxiv.org/abs/2603.07145v2"
+        },
+        {
+          "label": "Author project and ECCV attribution",
+          "url": "https://zichengduan.github.io/pages/LiveWorld/"
+        },
+        {
+          "label": "Setup and infrastructure requirements",
+          "url": "https://github.com/ZichengDuan/LiveWorld#-installation"
+        },
+        {
+          "label": "Author adapter weights",
+          "url": "https://huggingface.co/ZichengD/LiveWorld"
+        }
+      ],
+      "notes": [
+        "The project provides Apache-2.0 code for inference, training and data preparation. Its documented setup fetches roughly 100 GB of model dependencies. The authors list Hopper GPUs and 128 GB or more of system memory as tested configurations.",
+        "The released pipeline takes an image, camera trajectory and event specification. The review covered linked artifacts and documentation."
+      ]
+    }
+  },
+  {
+    "id": "paper-genie-4-a-new-generation-of-world-simulation",
+    "title": "Genie 4: A new generation of world simulation",
+    "description": "Google DeepMind introduces Genie 4 through examples of real-time keyboard navigation, text-driven events and generated audio. The research overview includes prototype feedback from game developers and creative technologists.",
+    "authors": "Raia Hadsell, Diego Rivas, and Hang Qi",
+    "year": 2026,
+    "publication": "Google DeepMind technical announcement, 2026-10-27",
+    "referenceType": "blog",
+    "primaryRole": "model",
+    "roles": [
+      "model"
+    ],
+    "topics": [
+      "World models",
+      "Interactive video",
+      "Concept prototyping"
+    ],
+    "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Official research overview",
+        "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Official technical announcement and supporting reference. The evidence consists of publisher demonstrations and tester accounts.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Genie model overview",
+          "url": "https://deepmind.google/models/genie/"
+        }
+      ],
+      "demos": [
+        {
+          "label": "Project Genie",
+          "url": "https://labs.google/projectgenie",
+          "kind": "interactive",
+          "access": "signup",
+          "note": "Google documents access for eligible adults with AI Ultra and a waitlist for AI Pro. Account eligibility and sessions were outside this review."
+        }
+      ],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "DeepMind research overview",
+          "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
+        },
+        {
+          "label": "November Project Genie rollout",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+        },
+        {
+          "label": "Gemini API and AI Studio rollout",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/"
+        },
+        {
+          "label": "Project Genie access help",
+          "url": "https://support.google.com/labs/answer/16875695?hl=en"
+        }
+      ],
+      "notes": [
+        "Project Genie, Gemini API and AI Studio are hosted access routes. The October overview establishes research demonstrations. The November announcements establish product availability under their respective conditions."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-27336",
+    "title": "Zing-1.0: A Playable World System Built on Controllable Rendering",
+    "description": "An executable WorldKit runtime applies player actions and sends proxy video to a streaming renderer. The authors test the renderer on video editing benchmarks and report 23.82 FPS steady-state throughput at 832 × 480 using one H200 and two H100 GPUs.",
+    "authors": "Wenbo Zhang, Guoli Zhang, Xuewen Yu, Xueliang Yang, Jiangqiao Yan, Teng Xia, Xinmiao Wu, Zeyang Tian, Haoze Sun, Jinghui Niu, Hongli Ning, Zhiyuan Liu, Xinna Liu, Weimin Liu, Jialin Liu, Tianpeng Li, Kejun Li, Jun Li, Jiawen Li, Yirong He, Haoyuan Guo, Bosheng Gong, Junhao Gao, Xiaoxiao Fu, Xuezhi Chen, Shengdong Chen, Mingyang Chen, Diying Chen, Yinglun Chai, and Yiwen Cai",
+    "year": 2026,
+    "publication": "arXiv preprint 2611.27336v2, 2026-11-23",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build",
+      "runtime"
+    ],
+    "topics": [
+      "World models",
+      "Game engines",
+      "Controllable rendering"
+    ],
+    "url": "https://arxiv.org/abs/2611.27336v2",
+    "arxivId": "2611.27336",
+    "pdfUrl": "https://arxiv.org/pdf/2611.27336v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original preprint",
+        "url": "https://arxiv.org/abs/2611.27336v2"
+      }
+    ],
+    "citedSections": [],
+    "classification": "A hybrid game-world system combining an authoritative runtime with controllable video rendering. Rendering throughput and player input latency require separate measurements.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://zing.loopit.me/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Preprint v2",
+          "url": "https://arxiv.org/abs/2611.27336v2"
+        },
+        {
+          "label": "Project URL corrected in v2",
+          "url": "https://zing.loopit.me/"
+        }
+      ],
+      "notes": [
+        "The author-linked site returned a page shell. Public engine code, renderer weights and an independently usable runtime remain unverified."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-33734",
+    "title": "GameWeaver: Joint Video–Camera Diffusion for Automated Game World-Model Data Production",
+    "description": "Pairs gameplay footage with camera trajectories for training game world models. A shared diffusion model estimates camera poses, generates video for a given trajectory, or generates both from an image and text. Experiments use CrossFire, CS:GO, Minecraft and Arma Reforger.",
+    "authors": "Lifan Jiang, Yifan Huang, Jixuan Zhang, Peifeng Wang, Yuying Ma, Dehai Zhao, Deng Cai, and Boxi Wu",
+    "year": 2026,
+    "publication": "arXiv preprint 2611.33734v1, 2026-11-25",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model"
+    ],
+    "topics": [
+      "World-model training data",
+      "Gameplay video",
+      "Camera trajectories"
+    ],
+    "url": "https://arxiv.org/html/2611.33734v1",
+    "arxivId": "2611.33734",
+    "pdfUrl": "https://arxiv.org/pdf/2611.33734v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned manuscript",
+        "url": "https://arxiv.org/html/2611.33734v1"
+      }
+    ],
+    "citedSections": [],
+    "classification": "A data-production method for camera-conditioned game world models. The title follows the manuscript.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Manuscript and four-game experiments",
+          "url": "https://arxiv.org/html/2611.33734v1"
+        },
+        {
+          "label": "Manuscript PDF",
+          "url": "https://arxiv.org/pdf/2611.33734v1"
+        },
+        {
+          "label": "arXiv abstract metadata",
+          "url": "https://arxiv.org/abs/2611.33734v1"
+        }
+      ],
+      "notes": [
+        "The preprint HTML and PDF title pages agree on GameWeaver. The arXiv abstract metadata currently shows an unrelated DualCast title alongside the GameWeaver abstract. Public code, model weights and data archives remain unverified."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-09017",
+    "title": "Frontier3DBench: Benchmarking Coding Agents for 3D Creation across Objects, Scenes, and Interactive Open Worlds",
+    "description": "Evaluates coding agents on 145 tasks that yield editable Blender objects and scenes or Unreal Engine projects. Visual and structural scoring is paired with runtime tests in the interactive world tasks, where the authors report substantially lower scores for motion clearance and stateful workflows than for local mechanisms.",
+    "classification": "The development and testing roles follow the preprint’s editable-artifact requirements and Unreal Engine runtime checks.",
+    "authors": "Xinjie Lin, Qingle Liu, Wenyi Li, John Lam, Xiaoqiu Wang, Deyao Hong, Mingju Gao, Zheng Jiang, Yizhe Chi, Youjie Zheng, Calvin Xiao, Kaisen Yang, Huan-ang Gao",
+    "year": 2026,
+    "publication": "arXiv preprint arXiv:2611.09017, November 6, 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Game development",
+      "Coding agent evaluation",
+      "Editable 3D assets",
+      "Runtime interaction"
+    ],
+    "url": "https://arxiv.org/abs/2611.09017",
+    "arxivId": "2611.09017",
+    "pdfUrl": "https://arxiv.org/pdf/2611.09017",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Primary publication record",
+        "url": "https://arxiv.org/abs/2611.09017"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Task formulation and benchmark construction",
+        "url": "https://arxiv.org/html/2611.09017v1"
+      }
+    ],
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Frontier3DBench benchmark and setup",
+          "url": "https://github.com/Einsia/Frontier3D",
+          "kind": "benchmark",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/Einsia/Frontier3D/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author-hosted paper and project",
+          "url": "https://lab.einsia.ai/frontier3dbench"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Primary publication record",
+          "url": "https://arxiv.org/abs/2611.09017"
+        },
+        {
+          "label": "Full benchmark paper",
+          "url": "https://arxiv.org/html/2611.09017v1"
+        },
+        {
+          "label": "Benchmark documentation and asset terms",
+          "url": "https://github.com/Einsia/Frontier3D#license"
+        },
+        {
+          "label": "Software license text",
+          "url": "https://raw.githubusercontent.com/Einsia/Frontier3D/main/LICENSE"
+        }
+      ],
+      "notes": [
+        "The paper compares 11 model and harness configurations. Its Unreal tasks test within-session persistent outcomes and do not establish saved-game persistence or long-term production compatibility.",
+        "The repository documents a Git LFS checkout and separate Blender, Unreal Engine and model-provider setup. Task assets have individual terms and are outside the benchmark code license. No source checkout, engine execution or result reproduction was performed in this review."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2610-33106",
+    "title": "VibeGame: Prompt-to-Game Development with AI-Native Engine and Self-Evolving Adversarial Agent Team",
+    "description": "Generates editable 2D Phaser projects using schema-validated project state, frame-synchronous controls and separate implementation and review roles. The reported comparisons and ablations use a 30-task Phaser adaptation of GameCraft-Bench with a changed model judge. Godot has an experimental bridge in the public repository.",
+    "classification": "The development and testing roles follow the paper’s playable project generation and interactive review loop.",
+    "authors": "Wenbo Hu, Ken Li, Jiazhe Wei, Yukang Cao, Weiyi Hong, Jiayi Dai, Chenjun Bai, Jiajun Liang, Yucheng Liao, Ruichuan An, Zeyu Lou, Haofan Wang, Yueming Lyu, Jingkang Yang, Ziwei Liu, Chenyang Si",
+    "year": 2026,
+    "publication": "arXiv preprint arXiv:2610.33106, October 22, 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Game development",
+      "Multi-agent systems",
+      "Playable game generation",
+      "Runtime verification"
+    ],
+    "url": "https://arxiv.org/abs/2610.33106",
+    "arxivId": "2610.33106",
+    "pdfUrl": "https://arxiv.org/pdf/2610.33106",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Primary publication record",
+        "url": "https://arxiv.org/abs/2610.33106"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "System, evaluation and limitations",
+        "url": "https://arxiv.org/html/2610.33106v1"
+      }
+    ],
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "VibeGame implementation",
+          "url": "https://github.com/tettethu/VibeGame",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/tettethu/VibeGame/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project and recorded examples",
+          "url": "https://vibegame.tettet.org/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Primary publication record",
+          "url": "https://arxiv.org/abs/2610.33106"
+        },
+        {
+          "label": "Full preprint and evaluation protocol",
+          "url": "https://arxiv.org/html/2610.33106v1"
+        },
+        {
+          "label": "Godot integration scope",
+          "url": "https://github.com/tettethu/VibeGame#godot-experimental"
+        },
+        {
+          "label": "Implementation license text",
+          "url": "https://raw.githubusercontent.com/tettethu/VibeGame/main/LICENSE"
+        }
+      ],
+      "notes": [
+        "The paper studies 2D creation. The documented Godot companion has scaffolding and runtime controls, while the multi-agent build and art workflow remains Phaser-only.",
+        "The Apache-2.0 license applies to the implementation. Third-party services, referenced material and generated art have separate terms. This review verified the paper and public source surfaces and did not launch the agents or reproduce their scores."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2610-06910",
+    "title": "GAMEGO: Training Game-Dev Agents with Synthetic Trajectories Anchored in Real-World Assets",
+    "description": "Builds detailed specifications from game references, compresses them into task-adaptive requests, and trains browser-game development agents on 55,060 filtered trajectories. A separate 124-task benchmark assesses generated artifacts. The checked repository shares selected games and links models and benchmark data while the full training corpus and training code are absent.",
+    "classification": "The development and testing roles reflect the paper’s specification-to-game training pipeline and held-out browser artifact evaluation.",
+    "authors": "Haoyue Yang, Jingyao Li, Zhengfan Wu, Jing Liu, Xuanle Zhao, Kang Liu",
+    "year": 2026,
+    "publication": "arXiv preprint arXiv:2610.06910, October 2, 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Game development",
+      "Synthetic training trajectories",
+      "Game specifications",
+      "Coding agent evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2610.06910",
+    "arxivId": "2610.06910",
+    "pdfUrl": "https://arxiv.org/pdf/2610.06910",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Primary publication record",
+        "url": "https://arxiv.org/abs/2610.06910"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Task construction, training and evaluation",
+        "url": "https://arxiv.org/html/2610.06910v1"
+      }
+    ],
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Project figures, demo gallery and game source archives",
+          "url": "https://github.com/Haoyue-Yang/GameGo",
+          "kind": "materials",
+          "license": {
+            "status": "unspecified",
+            "name": "Figure and game artifact license pending"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "GameGoCoder 3.5 model record",
+          "url": "https://huggingface.co/Y36521478Y/GameGoCoder3_5"
+        },
+        {
+          "label": "GameGoCoder 3.8 model record",
+          "url": "https://huggingface.co/Y36521478Y/GameGoCoder3_8"
+        }
+      ],
+      "demos": [
+        {
+          "label": "GameGoCoder 3.8 playable gallery",
+          "url": "https://haoyue-yang.github.io/GameGo/games/",
+          "kind": "interactive",
+          "access": "public",
+          "note": "The authors selected 12 successful games from a 13-case subset and provide original artifact archives. This gallery is an illustrative sample."
+        }
+      ],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Primary publication record",
+          "url": "https://arxiv.org/abs/2610.06910"
+        },
+        {
+          "label": "Paper including appendix release boundary",
+          "url": "https://arxiv.org/html/2610.06910v1"
+        },
+        {
+          "label": "Repository contents and release status",
+          "url": "https://github.com/Haoyue-Yang/GameGo#repository-contents-and-release-status"
+        }
+      ],
+      "notes": [
+        "The 55,060 training trajectories and training implementation are outside the author repository. The benchmark-data link returned HTTP 401 during review, so access to its data files was not established. Model records were inspected without downloading weights.",
+        "The appendix distinguishes the proposed release of task compilation prompts from the unreleased training trajectories and their artifacts. Figure and playable artifact licensing remains pending according to the repository. No game was run here."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2604-08746",
+    "title": "AniGen: Unified S³ Fields for Animatable 3D Asset Generation",
+    "description": "Generates a mesh, skeleton and skinning weights jointly from one image. The author release documents a rigged GLB export, downloadable checkpoints and sample training data. Transfer into a specific engine still requires checks of joints, weights and deformation.",
+    "classification": "The development role reflects the released image-to-rigged-asset workflow and its export contract.",
+    "authors": "Yi-Hua Huang, Zi-Xin Zou, Yuting He, Chirui Chang, Cheng-Feng Pu, Ziyi Yang, Yuan-Chen Guo, Yan-Pei Cao, Xiaojuan Qi",
+    "year": 2026,
+    "publication": "ACM SIGGRAPH 2026 technical paper, presented July 21, 2026. arXiv v2 posted April 14, 2026.",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build"
+    ],
+    "topics": [
+      "3D assets",
+      "Character rigging",
+      "Skinning",
+      "Animation"
+    ],
+    "url": "https://arxiv.org/abs/2604.08746",
+    "arxivId": "2604.08746",
+    "pdfUrl": "https://arxiv.org/pdf/2604.08746",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "SIGGRAPH 2026 technical paper session",
+        "url": "https://s2026.conference-schedule.org/presentation/?id=papers_218&sess=sess121"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Published method and evaluation",
+        "url": "https://arxiv.org/html/2604.08746v2"
+      }
+    ],
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "AniGen original source and export example",
+          "url": "https://github.com/VAST-AI-Research/AniGen",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/VAST-AI-Research/AniGen/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "AniGen project and animation examples",
+          "url": "https://yihua7.github.io/AniGen_web/"
+        },
+        {
+          "label": "Published checkpoint files",
+          "url": "https://huggingface.co/VAST-AI/AniGen/tree/main"
+        },
+        {
+          "label": "Sample training dataset",
+          "url": "https://huggingface.co/datasets/VAST-AI/AniGen-Sample-Dataset"
+        }
+      ],
+      "demos": [
+        {
+          "label": "AniGen demo",
+          "url": "https://huggingface.co/spaces/VAST-AI/AniGen",
+          "kind": "interactive",
+          "access": "public",
+          "note": "The author links this Space for the demonstration. Inference was not run in this review."
+        }
+      ],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Primary publication record",
+          "url": "https://arxiv.org/abs/2604.08746"
+        },
+        {
+          "label": "Technical paper schedule",
+          "url": "https://s2026.conference-schedule.org/presentation/?id=papers_218&sess=sess121"
+        },
+        {
+          "label": "GLB export and checkpoint instructions",
+          "url": "https://github.com/VAST-AI-Research/AniGen"
+        },
+        {
+          "label": "Original MIT license text",
+          "url": "https://raw.githubusercontent.com/VAST-AI-Research/AniGen/main/LICENSE"
+        }
+      ],
+      "notes": [
+        "The documented outputs include a rigged mesh GLB and a separate skeleton visualization GLB. Public checkpoint files and sample data were inspected at their listings, with no inference or engine import performed.",
+        "MIT applies to original source code. The bundled CUBVH component carries a non-commercial research license. Checkpoints, data, and other dependencies have separate terms."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2610-14856",
+    "title": "CAST: Real-Time Motion Capture for Any Skeleton Topology",
+    "description": "Captures motion from monocular video for an existing target rig and corrects predicted joint rotations using bone directions. The public implementation documents preprocessing skinned FBX input and offers checkpoints and Blender tooling. The authors’ causal inference timing covers the encoder and motion prediction and excludes capture and rendering.",
+    "classification": "The development role reflects the released FBX-oriented animation workflow and its target-rig constraints.",
+    "authors": "Pu Pang, Zhongfei Qing, Ling-Hao Chen, Songnan Li, Hua Huang, Bo Hu",
+    "year": 2026,
+    "publication": "arXiv preprint arXiv:2610.14856, October 10, 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build"
+    ],
+    "topics": [
+      "3D assets",
+      "Motion capture",
+      "Animation retargeting",
+      "Character rigging"
+    ],
+    "url": "https://arxiv.org/abs/2610.14856",
+    "arxivId": "2610.14856",
+    "pdfUrl": "https://arxiv.org/pdf/2610.14856",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Primary publication record",
+        "url": "https://arxiv.org/abs/2610.14856"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Motion recovery, causal inference and timing",
+        "url": "https://arxiv.org/html/2610.14856v1"
+      }
+    ],
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "CAST implementation and Blender utilities",
+          "url": "https://github.com/fankewen/CAST",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/fankewen/CAST/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Primary publication record",
+          "url": "https://arxiv.org/abs/2610.14856"
+        },
+        {
+          "label": "Full preprint",
+          "url": "https://arxiv.org/html/2610.14856v1"
+        },
+        {
+          "label": "Inference and FBX preparation",
+          "url": "https://github.com/fankewen/CAST#inference"
+        },
+        {
+          "label": "Model weights and variants",
+          "url": "https://github.com/fankewen/CAST#model-weights"
+        },
+        {
+          "label": "Original MIT license text",
+          "url": "https://raw.githubusercontent.com/fankewen/CAST/main/LICENSE"
+        },
+        {
+          "label": "Third-party license notices",
+          "url": "https://github.com/fankewen/CAST/blob/main/LICENSE-3RD-PARTY"
+        }
+      ],
+      "notes": [
+        "The repository’s custom FBX preparation requires a skinned target and a single-root rig with complete axis declarations. It converts the declared axis and unit conventions and records provenance, with no consuming game-engine verification in this review.",
+        "MIT applies to original source. Linked weights, external models and training datasets have their own terms. No motion inference, model download or latency reproduction was performed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2509-12815",
+    "title": "Hunyuan3D Studio: End-to-End AI Pipeline for Game-Ready 3D Asset Generation",
+    "description": "Describes a game-asset pipeline spanning concept conditioning, part decomposition, retopology, semantic UV seams, PBR materials and character rigging. The report combines module-level evaluations with examples. The hosted Studio and related model releases do not establish a public implementation of the entire documented pipeline.",
+    "classification": "The development role follows the report’s game-asset pipeline and production handoff.",
+    "authors": "Biwen Lei, Yang Li, Xinhai Liu, Shuhui Yang, Lixin Xu, Jingwei Huang, Ruining Tang et al.",
+    "year": 2025,
+    "publication": "Tencent Hunyuan technical report, arXiv:2509.12815, September 16, 2025",
+    "referenceType": "technical-report",
+    "primaryRole": "build",
+    "roles": [
+      "build"
+    ],
+    "topics": [
+      "3D assets",
+      "Game asset pipelines",
+      "Mesh retopology",
+      "Materials and texturing",
+      "Character rigging"
+    ],
+    "url": "https://arxiv.org/abs/2509.12815",
+    "arxivId": "2509.12815",
+    "pdfUrl": "https://arxiv.org/pdf/2509.12815",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Primary publication record",
+        "url": "https://arxiv.org/abs/2509.12815"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "System and seven production-oriented modules",
+        "url": "https://arxiv.org/html/2509.12815v1"
+      }
+    ],
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Tencent Hunyuan3D Studio",
+          "url": "https://3d.hunyuan.tencent.com/studio"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Primary publication record",
+          "url": "https://arxiv.org/abs/2509.12815"
+        },
+        {
+          "label": "Full technical report",
+          "url": "https://arxiv.org/html/2509.12815v1"
+        },
+        {
+          "label": "Project lead’s report and Studio links",
+          "url": "https://chenzhuooooo.github.io/"
+        },
+        {
+          "label": "Related Hunyuan3D 2.1 model repository",
+          "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1"
+        }
+      ],
+      "notes": [
+        "The separately released Hunyuan3D model repository is a related project. It does not supply a verified release for every Studio module. The checked technical report does not establish a single end-to-end benchmark for producing and accepting assets in a shipped game.",
+        "No Studio run, game-engine import, or license review for generated assets was performed."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-cog67430-2026-11778759",
+    "title": "Text2BT: A Baseline Study on LLM-Agent-Based Behavior-Tree Generation for Game Character AI",
+    "description": "Evaluates language-model generation of runnable behavior trees in a Unity dodgeball environment. The tasks range from translating an explicit tree structure to composing procedures and specifying open-ended behavior. The authors identify failures involving action duration, conflicting states and the priority of control nodes during framewise execution.",
+    "classification": "A runtime behavior study with an editor-side authoring workflow and an executable evaluation environment.",
+    "authors": "Ray Ito, Naoyuki Jimbo, Koya Ihara",
+    "year": 2026,
+    "publication": "2026 IEEE Conference on Games (CoG)",
+    "referenceType": "conference-paper",
+    "primaryRole": "runtime",
+    "roles": [
+      "runtime",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Behavior trees",
+      "Unity",
+      "NPC authoring",
+      "Runtime semantics"
+    ],
+    "url": "https://doi.org/10.1109/CoG67430.2026.11778759",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Version of record",
+        "url": "https://doi.org/10.1109/CoG67430.2026.11778759"
+      },
+      {
+        "label": "Publisher metadata registered with Crossref",
+        "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778759"
+      },
+      {
+        "label": "Conference proceedings announcement",
+        "url": "https://cog2026.org/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "IEEE abstract and evaluation scope",
+        "url": "https://ieeexplore.ieee.org/abstract/document/11778759"
+      }
+    ],
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Text2BT agent, experiments and Unity environment",
+          "url": "https://github.com/CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT for original code and documentation",
+            "url": "https://github.com/CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball/blob/work/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Publisher metadata registered with Crossref",
+          "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778759"
+        },
+        {
+          "label": "IEEE abstract and evaluation scope",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11778759"
+        },
+        {
+          "label": "Reproduction materials and requirements",
+          "url": "https://github.com/CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball#reproducing-bt-generation-paper-experiments"
+        },
+        {
+          "label": "Third-party license inventory",
+          "url": "https://github.com/CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball/blob/work/THIRD_PARTY_LICENSES.md"
+        }
+      ],
+      "notes": [
+        "The bundled Unity ML-Agents DodgeBall environment uses Apache 2.0. The documented experiment runs require Unity and credentials for a supported model provider."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-cog67430-2026-11778548",
+    "title": "Path2Patrol: Path-Conditioned Guard Generation in Stealth Games Through MAP-Elites",
+    "description": "Generates guard patrols around a designer-specified route through a stealth level. MAP-Elites maintains alternatives with different coverage, risk and control over the level topology while preserving the feasibility of that route under the authors’ model. The study compares four baselines across four maps.",
+    "classification": "A level-design method that gives designers control over how NPC patrols constrain a particular player route.",
+    "authors": "Yiwei Zhang, Kaijie Xu, Richard Zhao, Clark Verbrugge",
+    "year": 2026,
+    "publication": "2026 IEEE Conference on Games (CoG)",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "runtime"
+    ],
+    "topics": [
+      "Stealth games",
+      "Patrol generation",
+      "MAP-Elites",
+      "Designer constraints"
+    ],
+    "url": "https://doi.org/10.1109/CoG67430.2026.11778548",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Version of record",
+        "url": "https://doi.org/10.1109/CoG67430.2026.11778548"
+      },
+      {
+        "label": "Publisher metadata registered with Crossref",
+        "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778548"
+      },
+      {
+        "label": "Conference proceedings announcement",
+        "url": "https://cog2026.org/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author abstract and evaluation scope",
+        "url": "https://nortrom1213.github.io/publications/2026-cog-path2patrol/"
+      }
+    ],
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Publisher metadata registered with Crossref",
+          "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778548"
+        },
+        {
+          "label": "Author abstract and evaluation scope",
+          "url": "https://nortrom1213.github.io/publications/2026-cog-path2patrol/"
+        },
+        {
+          "label": "Official conference programme",
+          "url": "https://cog2026.org/schedule"
+        }
+      ],
+      "notes": [
+        "Route feasibility is defined by the model used in the study. The author page provides an abstract and citation. A public implementation was not found in the checked sources."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-cog67430-2026-11778806",
+    "title": "Scene-Modular LLM-Driven Procedural Level Generation for Anomaly-Detection Games",
+    "description": "Represents objects and their components in a fixed 3D scene as independently addressable targets. A local language model proposes anomalies as structured edits, then revises them against schema constraints. The authors compare five methods using structural validity, semantic assessment by multiple judges and diversity across the resulting sets.",
+    "classification": "A level-generation study that expresses environmental changes as inspectable operations on an existing scene.",
+    "authors": "Kaijie Xu, Fandi Meng, Clark Verbrugge",
+    "year": 2026,
+    "publication": "2026 IEEE Conference on Games (CoG)",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Level generation",
+      "Anomaly-detection games",
+      "Scene representation",
+      "Structured generation"
+    ],
+    "url": "https://doi.org/10.1109/CoG67430.2026.11778806",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Version of record",
+        "url": "https://doi.org/10.1109/CoG67430.2026.11778806"
+      },
+      {
+        "label": "Publisher metadata registered with Crossref",
+        "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778806"
+      },
+      {
+        "label": "Conference proceedings announcement",
+        "url": "https://cog2026.org/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author abstract and evaluation criteria",
+        "url": "https://nortrom1213.github.io/publications/2026-cog-scene-modular-anomaly-generation/"
+      }
+    ],
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Publisher metadata registered with Crossref",
+          "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778806"
+        },
+        {
+          "label": "Author abstract and evaluation criteria",
+          "url": "https://nortrom1213.github.io/publications/2026-cog-scene-modular-anomaly-generation/"
+        },
+        {
+          "label": "Official conference programme",
+          "url": "https://cog2026.org/schedule"
+        }
+      ],
+      "notes": [
+        "The paper’s author summary describes local execution and evaluation. The checked summary does not link a public implementation or downloadable scene."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-cog67430-2026-11778879",
+    "title": "Boss Fights as Spatio-Temporal Level Generation",
+    "description": "Formulates 2D boss encounter generation as a search over player positions and hazards through time. In a fixed-screen platformer simulator, the pipeline proposes a route corridor, validates a replayable survival trace against avatar physics and compares it with a version of the arena without the boss.",
+    "classification": "Applies a time-expanded representation to encounter design and defines a machine-checkable survival criterion.",
+    "authors": "Kaijie Xu, Clark Verbrugge",
+    "year": 2026,
+    "publication": "2026 IEEE Conference on Games (CoG)",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Encounter design",
+      "Boss fights",
+      "Spatiotemporal generation",
+      "Solvability checks"
+    ],
+    "url": "https://doi.org/10.1109/CoG67430.2026.11778879",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Version of record",
+        "url": "https://doi.org/10.1109/CoG67430.2026.11778879"
+      },
+      {
+        "label": "Publisher metadata registered with Crossref",
+        "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778879"
+      },
+      {
+        "label": "Conference proceedings announcement",
+        "url": "https://cog2026.org/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author abstract and simulation procedure",
+        "url": "https://nortrom1213.github.io/publications/2026-cog-boss-fight-generation/"
+      }
+    ],
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Publisher metadata registered with Crossref",
+          "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778879"
+        },
+        {
+          "label": "Author abstract and simulation procedure",
+          "url": "https://nortrom1213.github.io/publications/2026-cog-boss-fight-generation/"
+        },
+        {
+          "label": "Official conference programme",
+          "url": "https://cog2026.org/schedule"
+        }
+      ],
+      "notes": [
+        "The validated outcome is survival under the simulator’s movement and hazard model. The stated check does not establish player enjoyment or transfer to other combat systems."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-cog67430-2026-11778816",
+    "title": "Procedural Content Metageneration via Program Search and Continual Abstraction Discovery",
+    "description": "Evolves executable Python level generators using language-model mutation and crossover. Continual Abstraction Discovery extracts functions from high-scoring candidates for reuse in later generations. In 160 completed runs across four tile-based game domains, the authors report higher mean final best fitness in all eight comparisons of domains and API conditions.",
+    "classification": "A generator-development study with controlled comparisons of reusable program abstractions.",
+    "authors": "Matthew Siper, Ahmed Khalifa, Julian Togelius",
+    "year": 2026,
+    "publication": "2026 IEEE Conference on Games (CoG)",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Procedural content generation",
+      "Program search",
+      "Level generators",
+      "Reusable abstractions"
+    ],
+    "url": "https://doi.org/10.1109/CoG67430.2026.11778816",
+    "arxivId": "2608.17947",
+    "pdfUrl": "https://arxiv.org/pdf/2608.17947v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Version of record",
+        "url": "https://doi.org/10.1109/CoG67430.2026.11778816"
+      },
+      {
+        "label": "Publisher metadata registered with Crossref",
+        "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778816"
+      },
+      {
+        "label": "Conference proceedings announcement",
+        "url": "https://cog2026.org/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author preprint with methods and results",
+        "url": "https://arxiv.org/html/2608.17947v1"
+      }
+    ],
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project and worked examples",
+          "url": "https://matt-quant-heads-io.github.io/procedural-content-metageneration/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Publisher metadata registered with Crossref",
+          "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778816"
+        },
+        {
+          "label": "Author preprint with methods and results",
+          "url": "https://arxiv.org/html/2608.17947v1"
+        },
+        {
+          "label": "arXiv submission and acceptance note",
+          "url": "https://arxiv.org/abs/2608.17947"
+        },
+        {
+          "label": "Author project and example generators",
+          "url": "https://matt-quant-heads-io.github.io/procedural-content-metageneration/"
+        }
+      ],
+      "notes": [
+        "Fitness is defined by the study’s game-specific objectives. The authors show individual generators and outputs on the project page. A public release of the full search and experiment pipeline was not found in the checked sources."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-cog67430-2026-11778650",
+    "title": "RuleSweeper: Procedurally Generating Gameplay Mechanics in Minesweeper",
+    "description": "Uses a language model to mutate clue, adjacency and other gameplay rules in a configurable Minesweeper engine. Candidate rules are evaluated by random play, a fixed symbolic solver and a solver adapted to each variant. The comparison shows how a fixed evaluator can understate playability when its assumptions about the rules cease to hold.",
+    "classification": "A study of mechanics generation with solver-based validation under changing rules.",
+    "authors": "Ryan Fleishman, Teddy Clark, Shresth Kapoor, Jan Borowski, Tim Merino, Julian Togelius",
+    "year": 2026,
+    "publication": "2026 IEEE Conference on Games (CoG)",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Mechanics generation",
+      "Puzzle games",
+      "Adaptive solvers",
+      "Quality diversity"
+    ],
+    "url": "https://doi.org/10.1109/CoG67430.2026.11778650",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Version of record",
+        "url": "https://doi.org/10.1109/CoG67430.2026.11778650"
+      },
+      {
+        "label": "Publisher metadata registered with Crossref",
+        "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778650"
+      },
+      {
+        "label": "Conference proceedings announcement",
+        "url": "https://cog2026.org/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author explanation, results and playable variants",
+        "url": "https://rulesweeper.vercel.app/"
+      }
+    ],
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Minesweeper research engine",
+          "url": "https://github.com/shresthkapoor7/rulesweeper",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "No license identified in the checked repository"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "RuleSweeper project",
+          "url": "https://rulesweeper.vercel.app/"
+        }
+      ],
+      "demos": [
+        {
+          "label": "Playable variant with drifting mines",
+          "url": "https://rulesweeper.vercel.app/play/radius-drift",
+          "kind": "interactive",
+          "access": "public",
+          "note": "A browser adaptation of one archived rule configuration."
+        }
+      ],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Publisher metadata registered with Crossref",
+          "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778650"
+        },
+        {
+          "label": "Author explanation, results and playable variants",
+          "url": "https://rulesweeper.vercel.app/"
+        },
+        {
+          "label": "Research engine and experiment options",
+          "url": "https://github.com/shresthkapoor7/rulesweeper"
+        }
+      ],
+      "notes": [
+        "The authors use the difference in safe-cell progress between skilled and random agents as an archive criterion. This serves as an operational measure of skill separation. The current repository documents additional search modes beyond the paper configuration."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-cog67430-2026-11778573",
+    "title": "Puzzle Level Generation with Designer-Intended Gimmick Usage and Verified Solvability in Hexa Away",
+    "description": "Develops a search-based level generator for the commercial puzzle game Hexa Away. The generator places authored mechanic patterns in three stages and targets four difficulty indicators derived from board structure and shortest-solution search. The authors report that the evaluated generated levels were solvable and required the intended mechanics.",
+    "classification": "A commercial production case that connects authored puzzle mechanics, solver checks and difficulty targets.",
+    "authors": "Nozomu Karai, Mitsuki Sakamoto, Kenshi Abe, Keisuke Niimi, Koya Ihara",
+    "year": 2026,
+    "publication": "2026 IEEE Conference on Games (CoG)",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Puzzle generation",
+      "Verified solvability",
+      "Difficulty control",
+      "Production workflow"
+    ],
+    "url": "https://doi.org/10.1109/CoG67430.2026.11778573",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Version of record",
+        "url": "https://doi.org/10.1109/CoG67430.2026.11778573"
+      },
+      {
+        "label": "Publisher metadata registered with Crossref",
+        "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778573"
+      },
+      {
+        "label": "Conference proceedings announcement",
+        "url": "https://cog2026.org/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "CyberAgent research summary and deployment scope",
+        "url": "https://www.cyberagent.co.jp/techinfo/news/detail/id=33794"
+      }
+    ],
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Publisher metadata registered with Crossref",
+          "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778573"
+        },
+        {
+          "label": "CyberAgent research summary and deployment scope",
+          "url": "https://www.cyberagent.co.jp/techinfo/news/detail/id=33794"
+        },
+        {
+          "label": "Official conference programme",
+          "url": "https://cog2026.org/schedule"
+        }
+      ],
+      "notes": [
+        "The developer reports integrating the method into Hexa Away’s live operations. Evidence pertains to the studied generator and game. The review did not verify a public generator or evaluation dataset."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-tg-2026-3734827",
+    "title": "Stealth in Games: A Survey",
+    "description": "Reviews 103 publications and practice reports on stealth games from 2000 to 2025. It organizes the literature around design, artificial intelligence, procedural generation, player experience and production. A recurring question is how to make agent behavior legible to players and controllable by designers.",
+    "classification": "A survey for relating individual stealth AI and generation techniques to design and evaluation evidence.",
+    "authors": "Kaijie Xu, Clark Verbrugge",
+    "year": 2026,
+    "publication": "IEEE Transactions on Games, early access, 2026",
+    "referenceType": "survey",
+    "primaryRole": "foundation",
+    "roles": [
+      "foundation",
+      "design",
+      "runtime"
+    ],
+    "topics": [
+      "Stealth games",
+      "Game AI",
+      "Player experience",
+      "Procedural content generation"
+    ],
+    "url": "https://doi.org/10.1109/TG.2026.3734827",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Version of record",
+        "url": "https://doi.org/10.1109/TG.2026.3734827"
+      },
+      {
+        "label": "Publisher metadata registered with Crossref",
+        "url": "https://api.crossref.org/works/10.1109/TG.2026.3734827"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author summary and survey scope",
+        "url": "https://nortrom1213.github.io/publications/2026-tog-stealth-survey/"
+      }
+    ],
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Publisher metadata registered with Crossref",
+          "url": "https://api.crossref.org/works/10.1109/TG.2026.3734827"
+        },
+        {
+          "label": "Author summary and survey scope",
+          "url": "https://nortrom1213.github.io/publications/2026-tog-stealth-survey/"
+        }
+      ],
+      "notes": [
+        "The entry is for the survey. Implementation availability varies among the works it reviews."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-cog67430-2026-11778675",
+    "title": "LLM-Based Automated Test Generation for Unity Games: An Empirical Study",
+    "description": "An empirical study of large language models for generating automated tests for Unity games.",
+    "classification": "An empirical software engineering study on game-engine test generation.",
+    "authors": "Esdras Caleb Oliveira Silva, Lyrene Fernandes da Silva, Roberta de Souza Coelho",
+    "year": 2026,
+    "publication": "2026 IEEE Conference on Games (CoG)",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Unity",
+      "Automated testing",
+      "Test generation",
+      "Empirical software engineering"
+    ],
+    "url": "https://doi.org/10.1109/CoG67430.2026.11778675",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Version of record",
+        "url": "https://doi.org/10.1109/CoG67430.2026.11778675"
+      },
+      {
+        "label": "Publisher metadata registered with Crossref",
+        "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778675"
+      },
+      {
+        "label": "Conference proceedings announcement",
+        "url": "https://cog2026.org/"
+      }
+    ],
+    "citedSections": [],
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "unverified",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Publisher metadata registered with Crossref",
+          "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778675"
+        },
+        {
+          "label": "First author’s publication list",
+          "url": "https://esdrascaleb.github.io/"
+        },
+        {
+          "label": "Official conference programme",
+          "url": "https://cog2026.org/schedule"
+        }
+      ],
+      "notes": [
+        "The cited sources establish the published record. Test design, measured results and implementation access remain unverified."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-cog67430-2026-11778899",
+    "title": "Categorizing Experience Management Problem Difficulty Using Graph Analysis",
+    "description": "Studies how graph analysis can categorize the difficulty of experience-management problems. The IEEE Conference on Games lists it as the 2026 Best Paper winner by delegate vote.",
+    "classification": "An experience-management reference for graph-based analysis of interactive narrative problems.",
+    "authors": "Valentina Genoese-Zerbi, Justus Robertson, Rogelio E. Cardona-Rivera",
+    "year": 2026,
+    "publication": "2026 IEEE Conference on Games (CoG)",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "foundation"
+    ],
+    "topics": [
+      "Experience management",
+      "Interactive narrative",
+      "Graph analysis",
+      "Problem difficulty"
+    ],
+    "url": "https://doi.org/10.1109/CoG67430.2026.11778899",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Version of record",
+        "url": "https://doi.org/10.1109/CoG67430.2026.11778899"
+      },
+      {
+        "label": "Publisher metadata registered with Crossref",
+        "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778899"
+      },
+      {
+        "label": "Conference proceedings announcement",
+        "url": "https://cog2026.org/"
+      }
+    ],
+    "citedSections": [],
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "unverified",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Publisher metadata registered with Crossref",
+          "url": "https://api.crossref.org/works/10.1109/CoG67430.2026.11778899"
+        },
+        {
+          "label": "Official Best Paper award",
+          "url": "https://cog2026.org/awards"
+        },
+        {
+          "label": "Rochester Institute of Technology publication list",
+          "url": "https://www.rit.edu/computing/selected-student-publications"
+        }
+      ],
+      "notes": [
+        "The DOI and award were verified. Graph features, evaluation design and implementation access remain unverified."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-31570",
+    "title": "Off-the-Shelf Autonomous Agents for Game Playtesting",
+    "authors": "Ayush Maniar and Eryk Banatt.",
+    "arxivId": "2611.31570",
+    "year": 2026,
+    "publication": "arXiv preprint arXiv:2611.31570 (v1, 23 November 2026)",
+    "referenceType": "preprint",
+    "url": "https://arxiv.org/abs/2611.31570",
+    "pdfUrl": "https://arxiv.org/pdf/2611.31570v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Primary arXiv record",
+        "url": "https://arxiv.org/abs/2611.31570"
+      }
+    ],
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "play"
+    ],
+    "description": "Buddy uses existing language models and coding-agent tools to playtest a 3D Godot RPG. It logs issues and converts successful traces into scripted hierarchical task networks for regression testing. A separate BugGym study pairs clean and planted-defect variants for 48 quest families.",
+    "classification": "Reviewed the primary paper's interactive playtesting, issue reporting and trace-to-regression experiments.",
+    "topics": [
+      "Game QA and playtesting",
+      "Regression testing",
+      "Game agents",
+      "Defect discovery"
+    ],
+    "citedSections": [
+      {
+        "label": "Buddy architecture and trace conversion",
+        "url": "https://arxiv.org/html/2611.31570v1#S4"
+      },
+      {
+        "label": "Gameplay and BugGym experiments",
+        "url": "https://arxiv.org/html/2611.31570v1#S5"
+      }
+    ],
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "evidence": [
+        {
+          "label": "Primary paper, scope and BugGym protocol",
+          "url": "https://arxiv.org/html/2611.31570v1"
+        }
+      ],
+      "notes": [
+        "The autonomous quest study uses a single unpublished Godot research game, Dogwood, with combat bypassed in the reported quest-solving runs. The BugGym study uses a separate proxy.",
+        "Reviewed author-described architecture and evidence. No author-linked Buddy implementation, Dogwood package or complete BugGym suite was verified in this review."
+      ],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29"
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-02797",
+    "title": "SelfImprove-Bench: Evaluating Generalization in Self-Improving Agents",
+    "authors": "Bangrui Xu, Jie Yang, Sidi Chen, Xuanhe Zhou, Jiantao Qiu, Qianyu Yang, Zijie Wang, Fan Wu, and Zhoufutu Wen.",
+    "arxivId": "2611.02797",
+    "year": 2026,
+    "publication": "arXiv preprint arXiv:2611.02797 (v1, 2 November 2026)",
+    "referenceType": "preprint",
+    "url": "https://arxiv.org/abs/2611.02797",
+    "pdfUrl": "https://arxiv.org/pdf/2611.02797v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Primary arXiv record",
+        "url": "https://arxiv.org/abs/2611.02797"
+      }
+    ],
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "play"
+    ],
+    "description": "A benchmark for testing whether changes to agent memory, skills or harnesses transfer beyond the tasks used for refinement. Six game scenarios cover exploration, planning and reasoning. The evaluation ranges from familiar instances to tasks requiring a different capability.",
+    "classification": "Reviewed the primary paper and author-linked benchmark repository. The roles reflect iterative agent improvement and evaluation in game environments.",
+    "topics": [
+      "Game agents",
+      "Continual learning",
+      "Agent harnesses",
+      "Gameplay benchmarks"
+    ],
+    "citedSections": [
+      {
+        "label": "Evaluation framework and generalization ladder",
+        "url": "https://arxiv.org/html/2611.02797v1#S3"
+      },
+      {
+        "label": "Game tasks and experiments",
+        "url": "https://arxiv.org/html/2611.02797v1#S4"
+      }
+    ],
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "SelfImprove-Bench runner and game configurations",
+          "url": "https://github.com/theseus-labs-rsi/SelfImprove-Bench",
+          "kind": "benchmark",
+          "license": {
+            "status": "open-source",
+            "name": "MIT for benchmark-authored material",
+            "url": "https://github.com/theseus-labs-rsi/SelfImprove-Bench/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://theseus-labs-rsi.github.io/SelfImprove-Bench/"
+        },
+        {
+          "label": "Dataset case examples and third-party terms",
+          "url": "https://huggingface.co/datasets/DreamEternal/SelfImprove-Bench-Cases"
+        }
+      ],
+      "demos": [],
+      "evidence": [
+        {
+          "label": "Primary paper",
+          "url": "https://arxiv.org/html/2611.02797v1"
+        },
+        {
+          "label": "Repository setup and runnable configurations",
+          "url": "https://github.com/theseus-labs-rsi/SelfImprove-Bench"
+        },
+        {
+          "label": "Source license",
+          "url": "https://github.com/theseus-labs-rsi/SelfImprove-Bench/blob/main/LICENSE"
+        },
+        {
+          "label": "Case examples and asset terms",
+          "url": "https://huggingface.co/datasets/DreamEternal/SelfImprove-Bench-Cases"
+        }
+      ],
+      "notes": [
+        "The source repository provides the benchmark runner and configurations. The linked case dataset displays example items and should not be treated as a full archive of experimental runs.",
+        "Bundled third-party frameworks and game assets have separate terms. Some are research-only or non-commercial. The repository documents additional runtime setup and model credentials for different methods. No run was reproduced."
+      ],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29"
+    }
+  },
+  {
+    "id": "paper-generalist-gaming-agents",
+    "title": "Generalist Gaming Agents",
+    "authors": "Benedikt Schink, Matin Urdu, Arian Urdu, Wayne Chi, Stephanie Milani, Chengshuai Shi, Fei Fang, Chi Jin, Karthik Narasimhan, Kiran Vodrahalli, and Seth Karten.",
+    "year": 2026,
+    "publication": "Official benchmark and Kaggle competition, 2026",
+    "referenceType": "benchmark-page",
+    "description": "A real-time benchmark where one agent plays 32 browser games in sequence through screenshots, keyboard and mouse controls. The agent retains memory between games. The competition provides four practice games and keeps 28 evaluation games hidden.",
+    "classification": "Reviewed the organizers' benchmark protocol and competition page. The roles reflect visual gameplay evaluation and cross-game memory.",
+    "url": "https://generalistgaming.org/",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Official benchmark site",
+        "url": "https://generalistgaming.org/"
+      }
+    ],
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "play"
+    ],
+    "topics": [
+      "Game agents",
+      "Gameplay benchmarks",
+      "Real-time game control",
+      "Continual learning"
+    ],
+    "citedSections": [
+      {
+        "label": "Construction, evaluation and scoring",
+        "url": "https://generalistgaming.org/benchmark/"
+      },
+      {
+        "label": "Competition protocol",
+        "url": "https://generalistgaming.org/competition/"
+      }
+    ],
+    "access": {
+      "codeStatus": "restricted",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Official benchmark methodology",
+          "url": "https://generalistgaming.org/benchmark/"
+        },
+        {
+          "label": "Kaggle competition and practice access",
+          "url": "https://www.kaggle.com/competitions/generalist-gaming-agent"
+        }
+      ],
+      "demos": [],
+      "evidence": [
+        {
+          "label": "Official benchmark and citation status",
+          "url": "https://generalistgaming.org/"
+        },
+        {
+          "label": "Competition split and submission format",
+          "url": "https://generalistgaming.org/competition/"
+        }
+      ],
+      "notes": [
+        "The organizers provide a benchmark protocol and a competition entry point. The hidden games and access terms for the full evaluator are not established through the four practice games.",
+        "The official citation lists a forthcoming paper with a placeholder arXiv identifier. This record describes the benchmark page. No competition notebook or game was run."
+      ],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29"
+    }
+  },
+  {
+    "id": "paper-edenlive-real-time-generative-rendering",
+    "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+    "description": "Renders a graybox game or other reference video as a detailed real-time stream. Upstream code owns the game rules and state. The release includes an optional prompt-to-graybox skill and a frontend for running the pipeline.",
+    "authors": "Zehuan Huang, Tianxing Xu, Chunli Peng, Cheng Zhang, Zeyi Zheng, Yifei Song, Zekai Gu, Zhipeng Yu, Peng Wang, and Yanpei Cao",
+    "year": 2026,
+    "publication": "VAST AI Research technical report, released 2026-10-18",
+    "referenceType": "technical-report",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build",
+      "runtime"
+    ],
+    "topics": [
+      "Generative rendering",
+      "Graybox game development",
+      "Interactive video"
+    ],
+    "url": "https://www.tripo3d.ai/research/edenlive",
+    "pdfUrl": "https://assets.vast-eden.ai/assets/edenlive/EdenLive-tech-report.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author technical report",
+        "url": "https://assets.vast-eden.ai/assets/edenlive/EdenLive-tech-report.pdf"
+      },
+      {
+        "label": "Release overview",
+        "url": "https://www.tripo3d.ai/research/edenlive"
+      }
+    ],
+    "citedSections": [],
+    "classification": "A technical report on proxy-conditioned game rendering. The author reports 720p at 24 FPS or higher for the 5B renderer on a single RTX 5090.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "EdenLive renderer and workbench",
+          "url": "https://github.com/VAST-AI-Research/EdenLive",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0 first-party code",
+            "url": "https://github.com/VAST-AI-Research/EdenLive/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author release overview and demonstrations",
+          "url": "https://www.tripo3d.ai/research/edenlive"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Author release and evaluation summary",
+          "url": "https://www.tripo3d.ai/research/edenlive"
+        },
+        {
+          "label": "Technical report PDF",
+          "url": "https://assets.vast-eden.ai/assets/edenlive/EdenLive-tech-report.pdf"
+        },
+        {
+          "label": "Streaming and workbench code",
+          "url": "https://github.com/VAST-AI-Research/EdenLive"
+        },
+        {
+          "label": "Checkpoint and component license listing",
+          "url": "https://huggingface.co/VAST-AI/EdenLive"
+        }
+      ],
+      "notes": [
+        "The code repository publishes offline and streaming inference and the optional workbench. The model card describes a roughly 210 GB complete weight download and component-specific terms. Several weights are Apache-2.0. The workbench's FLUX first-frame component has non-commercial and non-production terms.",
+        "Review covered the publisher's technical overview, repository and model card. The source PDF exceeded the text reader's size limit."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2607-11594",
+    "title": "MAGIC: Transition-Aware Generation of Navigable Multi-Scene Game Worlds with Large Language Models",
+    "description": "Turns an English prompt into a multi-scene Unity project. A transition graph connects the scenes, a grid search checks whether objects block access to portals, and an evaluator attempts the generated transitions in the running project.",
+    "authors": "Tsz Hei Fan, Choi Wing Fung, Yuxuan Wan, Shuqing Li, and Michael R. Lyu",
+    "year": 2026,
+    "publication": "arXiv preprint 2607.11594v1, 2026-07-13",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "design"
+    ],
+    "topics": [
+      "Unity",
+      "Multi-scene generation",
+      "Portal reachability"
+    ],
+    "url": "https://arxiv.org/abs/2607.11594v1",
+    "arxivId": "2607.11594",
+    "pdfUrl": "https://arxiv.org/pdf/2607.11594v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original preprint",
+        "url": "https://arxiv.org/abs/2607.11594v1"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Game-world authoring and validation for linked indoor Unity scenes.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "MAGIC generator and evaluation agent",
+          "url": "https://github.com/sereneee1201/MAGIC",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "Repository license not established"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Preprint v1",
+          "url": "https://arxiv.org/abs/2607.11594v1"
+        },
+        {
+          "label": "Generation, evaluation and limitations",
+          "url": "https://arxiv.org/html/2607.11594v1"
+        },
+        {
+          "label": "Paper-linked implementation",
+          "url": "https://github.com/sereneee1201/MAGIC"
+        }
+      ],
+      "notes": [
+        "The paper evaluates 100 authored multi-scene cases. Its implementation targets indoor Unity scenes, English descriptions and two transition effects. The repository exposes generation and evaluation source. Repository-wide reuse terms remain unverified."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2608-23189",
+    "title": "EchoWM: Open and Enterable Omnimodal World Models",
+    "description": "Generates synchronized video, ambient audio, music and speech along a first- or third-person navigation path. Keyboard commands and continuous poses are converted to a common six-degree-of-freedom camera trajectory.",
+    "authors": "Songchun Zhang, Yaowei Li, Junhao Zhuang, Weiyang Jin, Haoyu Wang, Xin Lu, Yilang Sun, Shiyi Zhang, Haoran Li, Xiaoxiao Ma, Yuming Li, Yijun Liu, Yaofeng Su, Yanwen Ma, Haoyu Wu, Zihan Su, Yue Ma, Lvmin Zhang, Haoyang Huang, Zeyue Xue, Anyi Rao, and Nan Duan",
+    "year": 2026,
+    "publication": "arXiv preprint 2608.23189v1, 2026-08-24",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime"
+    ],
+    "topics": [
+      "World models",
+      "Audiovisual generation",
+      "Camera navigation"
+    ],
+    "url": "https://arxiv.org/abs/2608.23189v1",
+    "arxivId": "2608.23189",
+    "pdfUrl": "https://arxiv.org/pdf/2608.23189v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original preprint",
+        "url": "https://arxiv.org/abs/2608.23189v1"
+      }
+    ],
+    "citedSections": [],
+    "classification": "An audiovisual world model for camera-controlled exploration. The author evaluates real, game and stylized scenes.",
+    "access": {
+      "codeStatus": "restricted",
+      "repositories": [
+        {
+          "label": "JoyAI-Echo world-model implementation",
+          "url": "https://github.com/jd-opensource/JoyAI-Echo/tree/main/echo_wm",
+          "kind": "implementation",
+          "license": {
+            "status": "restricted",
+            "name": "LTX-2-derived code with JD academic and research-use terms",
+            "url": "https://github.com/jd-opensource/JoyAI-Echo/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author demonstrations",
+          "url": "https://echo-team-joy-future-academy-jd.github.io/Echo-1.5-Page/wm/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Preprint v1",
+          "url": "https://arxiv.org/abs/2608.23189v1"
+        },
+        {
+          "label": "Project and examples",
+          "url": "https://echo-team-joy-future-academy-jd.github.io/Echo-1.5-Page/wm/"
+        },
+        {
+          "label": "World-model implementation",
+          "url": "https://github.com/jd-opensource/JoyAI-Echo/tree/main/echo_wm"
+        },
+        {
+          "label": "Weights and usage terms",
+          "url": "https://huggingface.co/Echo-Team/Echo-WM"
+        },
+        {
+          "label": "License and component terms",
+          "url": "https://github.com/jd-opensource/JoyAI-Echo/blob/main/LICENSE"
+        }
+      ],
+      "notes": [
+        "The base implementation documents camera or action-sequence inputs and video output. The separate Flash preview uses a causal generator with short-horizon support. Both setup paths use a Gemma 3 component with an access gate.",
+        "The model card identifies JD modifications for academic and research use. It refers users to the repository license and Lightricks for commercial-use terms."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2607-12592",
+    "title": "WanToFight: Real-Time Generative Game Engine for Multi-Player Combat Interaction",
+    "description": "Simulates two-player fighting-game footage from separate keyboard input streams. The authors report 30 FPS at 512 × 384 for a complete match of The King of Fighters ’97 on one RTX 5090.",
+    "authors": "Li Hu, Guangyuan Wang, Peng Zhang, and Bang Zhang",
+    "year": 2026,
+    "publication": "arXiv preprint 2607.12592v1, 2026-07-14",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime"
+    ],
+    "topics": [
+      "World models",
+      "Two-player control",
+      "Interactive video"
+    ],
+    "url": "https://arxiv.org/abs/2607.12592v1",
+    "arxivId": "2607.12592",
+    "pdfUrl": "https://arxiv.org/pdf/2607.12592v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original preprint",
+        "url": "https://arxiv.org/abs/2607.12592v1"
+      }
+    ],
+    "citedSections": [],
+    "classification": "A video-based multiplayer simulation evaluated on one fighting game.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Project and recorded demonstrations",
+          "url": "https://humanaigc.github.io/wantofight/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Preprint v1 and reported setup",
+          "url": "https://arxiv.org/abs/2607.12592v1"
+        },
+        {
+          "label": "Author recordings",
+          "url": "https://humanaigc.github.io/wantofight/"
+        }
+      ],
+      "notes": [
+        "The author project provides recordings for single-player inputs, simultaneous inputs and a full match. The reviewed project page and preprint do not identify a public implementation or weight release."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-06748",
+    "title": "EvoWorld: Towards Out-of-Sight World Evolution in Generative Video Models",
+    "description": "Uses a vision-language model to reason about the consequences of an injected event before a separate video renderer reveals the outcome on a camera revisit. The authors evaluate 120 scenarios, including 51 game or virtual cases.",
+    "authors": "Yequan Bie, Dengyang Jiang, Zhixuan Chen, Xiaozhuan Liang, Haoxuan Che, Quande Liu, Xi Chen, and Hao Chen",
+    "year": 2026,
+    "publication": "arXiv preprint 2611.06748v2, 2026-11-05",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "test"
+    ],
+    "topics": [
+      "World models",
+      "Off-screen dynamics",
+      "Event-conditioned generation"
+    ],
+    "url": "https://arxiv.org/abs/2611.06748v2",
+    "arxivId": "2611.06748",
+    "pdfUrl": "https://arxiv.org/pdf/2611.06748v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original preprint",
+        "url": "https://arxiv.org/abs/2611.06748v2"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Research on event-driven state evolution beyond the current field of view, evaluated through event realization, reaction and revisit checks.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Preprint v2",
+          "url": "https://arxiv.org/abs/2611.06748v2"
+        },
+        {
+          "label": "Benchmark construction and implementation protocol",
+          "url": "https://arxiv.org/html/2611.06748v2"
+        }
+      ],
+      "notes": [
+        "The benchmark uses described events and camera trajectories. It measures visual evidence of consequential world evolution. The review established the published method and protocol. Code, weights and dataset downloads remain unverified."
+      ]
+    }
+  },
+  {
+    "id": "paper-the-new-production-logic",
+    "title": "The new production logic? Exploring human-AI creative workflows in China’s video game development",
+    "description": "Examines AI-assisted production through interviews with professionals from major Chinese game studios. The author traces a shift toward directing, supervising and evaluating generated work, alongside standardization and continued reliance on contextual human judgment.",
+    "classification": "The development role reflects a qualitative study of creative labor across the stages of game production.",
+    "authors": "Xiao Lu",
+    "year": 2026,
+    "publication": "Media, Culture & Society, published online November 23, 2026",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build"
+    ],
+    "topics": [
+      "Game development",
+      "Game production workflows",
+      "Human–AI collaboration",
+      "Developer studies"
+    ],
+    "url": "https://journals.sagepub.com/doi/10.1177/01634437261508729",
+    "doi": "10.1177/01634437261508729",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Sage journal record",
+        "url": "https://journals.sagepub.com/doi/10.1177/01634437261508729"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Publisher abstract and publication record",
+        "url": "https://journals.sagepub.com/doi/10.1177/01634437261508729"
+      }
+    ],
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Journal abstract and publication history",
+          "url": "https://journals.sagepub.com/doi/10.1177/01634437261508729"
+        }
+      ],
+      "notes": [
+        "The author interprets semistructured interviews in a specific national and studio context. This design does not measure causal time savings or establish industry-wide prevalence.",
+        "The public publisher record and abstract were checked. Full text and underlying interview materials were not independently reviewed. The article is a workflow study, with no software artifact located in the checked record."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2503-02703",
+    "title": "Heuristics for AI-Driven Graphical Asset Generation Tools in Game Design and Development Pipelines: A User-Centered Approach",
+    "description": "Derives tool-design guidance from a study with 16 game designers and developers using graphical asset generators. Participants favored early design use and broad variation, with refinement after selecting a promising asset. The results inform workflow design and do not measure release-ready asset throughput.",
+    "classification": "The development and design roles reflect observed asset-generation practice and the resulting guidelines for tools.",
+    "authors": "Kaisei Fukaya, Damon Daylamani-Zad, Harry Agius",
+    "year": 2026,
+    "publication": "International Journal of Human-Computer Interaction, published online March 4, 2026",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "design"
+    ],
+    "topics": [
+      "Game asset pipelines",
+      "Graphical asset generation",
+      "Developer studies",
+      "Tool design"
+    ],
+    "url": "https://doi.org/10.1080/10447318.2026.2632170",
+    "arxivId": "2503.02703",
+    "doi": "10.1080/10447318.2026.2632170",
+    "pdfUrl": "https://arxiv.org/pdf/2503.02703v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Journal publication and author institution archive",
+        "url": "https://bura.brunel.ac.uk/handle/2438/28017?mode=full"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Open journal copy and study documentation",
+        "url": "https://bura.brunel.ac.uk/handle/2438/28017"
+      }
+    ],
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Published article record and dates",
+          "url": "https://bura.brunel.ac.uk/handle/2438/28017?mode=full"
+        },
+        {
+          "label": "Author preprint and study abstract",
+          "url": "https://arxiv.org/abs/2503.02703v2"
+        }
+      ],
+      "notes": [
+        "The publication record distinguishes the March 2026 journal publication from the June 2025 preprint revision. The PDF link points to the preprint.",
+        "The study concerns a specific group of participants and graphical-asset workflows. It does not establish that accepted production assets can be delivered faster across studios. No implementation repository was located in the inspected sources."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2607-12097",
+    "title": "Representing and Generating Levels Over Time through Playtrace Reconstructive Partitioning",
+    "description": "Represents a level and its progression as a stack of time-ordered states derived from playtraces. The generation method recombines compatible portions of these states and compares produced Sokoban levels against six baselines on validity and solution diversity.",
+    "classification": "The design and development roles follow the construction and evaluation of procedurally generated puzzle levels.",
+    "authors": "Emily Halina, Matthew Guzdial",
+    "year": 2026,
+    "publication": "Proceedings of the 21st ACM International Conference on the Foundations of Digital Games (FDG ’26), published online August 9, 2026",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "build"
+    ],
+    "topics": [
+      "Procedural generation",
+      "Level design",
+      "Playtraces",
+      "Puzzle games"
+    ],
+    "url": "https://arxiv.org/abs/2607.12097",
+    "arxivId": "2607.12097",
+    "doi": "10.1145/3815598.3815619",
+    "pdfUrl": "https://arxiv.org/pdf/2607.12097",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "FDG 2026 game artificial intelligence track",
+        "url": "https://fdg2026.org/abstracts/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, Sokoban implementation and evaluation",
+        "url": "https://arxiv.org/html/2607.12097v1#S3.SS5"
+      }
+    ],
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Full paper and link to source levels and time-state examples",
+          "url": "https://arxiv.org/html/2607.12097v1#S3.SS5"
+        },
+        {
+          "label": "FDG accepted abstract",
+          "url": "https://fdg2026.org/abstracts/"
+        },
+        {
+          "label": "ACM publication metadata",
+          "url": "https://doi.org/10.1145/3815598.3815619"
+        }
+      ],
+      "notes": [
+        "The main comparative evaluation uses Sokoban. Transferring the representation requires a domain-specific selection and matching policy and has not been established for other genres by that evaluation.",
+        "The paper points to a repository for the source levels and corresponding state representations. Its contents and terms could not be independently verified in this review. No generator or solver was executed."
+      ]
+    }
+  },
+  {
+    "id": "paper-smart-brush-game-map-editing",
+    "title": "With the Stroke of a Brush: A Generative-AI Smart Brush for Instant Game Map Editing",
+    "description": "Presents GAN and diffusion variants of a brush for editing selected map-art regions. The authors compare visual detail and surrounding-context preservation, and report sharper outputs for the GAN variant in their comparison. The reported visual checks leave engine geometry and playability to separate validation.",
+    "classification": "The development and design roles follow the paper’s artist-directed local editing workflow.",
+    "authors": "Vitaly Gnatyuk, Valeriia Koriukina, Ilya Levoshevich, Pavel Nurminskiy, Günter Wallner",
+    "year": 2026,
+    "publication": "Proceedings of the 21st ACM International Conference on the Foundations of Digital Games (FDG ’26), published August 9, 2026",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "design"
+    ],
+    "topics": [
+      "Game asset pipelines",
+      "Level editing",
+      "Generative image editing",
+      "Mixed-initiative design"
+    ],
+    "url": "https://doi.org/10.1145/3815598.3815603",
+    "doi": "10.1145/3815598.3815603",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author publication bibliography",
+        "url": "https://www.autoteles.org/index.php?p=publications"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Authors’ institution abstract and publication record",
+        "url": "https://research.jku.at/en/publications/with-the-stroke-of-a-brush-a-generative-ai-smart-brush-for-instan/"
+      }
+    ],
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "Official FDG conference abstracts",
+          "url": "https://fdg2026.org/abstracts/"
+        },
+        {
+          "label": "Author institution publication and abstract",
+          "url": "https://research.jku.at/en/publications/with-the-stroke-of-a-brush-a-generative-ai-smart-brush-for-instan/"
+        },
+        {
+          "label": "ACM publication DOI",
+          "url": "https://doi.org/10.1145/3815598.3815603"
+        }
+      ],
+      "notes": [
+        "The institutions and author records describe a comparative visual evaluation. This evidence does not establish target-engine scene mutation, collision, navigation or playable level acceptance.",
+        "A public implementation or model-weight release was not established from the checked sources."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2604-09132",
+    "title": "Strips as Tokens: Artist Mesh Generation with Native UV Segmentation",
+    "description": "Encodes connected face strips and UV boundaries in a sequence that can represent triangle or quadrilateral meshes. The public tokenizer serializes and decodes both topologies. Generated UV segments specify chart boundaries, with parameterization, packing, material work and importing handled separately.",
+    "classification": "The development role reflects the mesh authoring and UV representation used in asset workflows.",
+    "authors": "Rui Xu, Dafei Qin, Kaichun Qiao, Qiujie Dong, Huaijin Pi, Qixuan Zhang, Longwen Zhang, Lan Xu, Jingyi Yu, Wenping Wang, Taku Komura",
+    "year": 2026,
+    "publication": "ACM Transactions on Graphics, 45(4), Article 75, July 2026 (SIGGRAPH 2026)",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build"
+    ],
+    "topics": [
+      "3D assets",
+      "Mesh topology",
+      "UV segmentation",
+      "Game asset pipelines"
+    ],
+    "url": "https://arxiv.org/abs/2604.09132",
+    "arxivId": "2604.09132",
+    "doi": "10.1145/3811286",
+    "pdfUrl": "https://arxiv.org/pdf/2604.09132v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "SIGGRAPH 2026 technical paper session",
+        "url": "https://s2026.conference-schedule.org/presentation/?id=papers_164&sess=sess121"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method and evaluation in author manuscript",
+        "url": "https://arxiv.org/html/2604.09132v2"
+      }
+    ],
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "SATO tokenizer (partial release)",
+          "url": "https://github.com/Xrvitd/SATO",
+          "kind": "partial",
+          "license": {
+            "status": "open-source",
+            "name": "GNU GPL 3.0",
+            "url": "https://github.com/Xrvitd/SATO/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-11-29",
+      "evidence": [
+        {
+          "label": "ACM article DOI",
+          "url": "https://doi.org/10.1145/3811286"
+        },
+        {
+          "label": "SIGGRAPH 2026 technical paper page",
+          "url": "https://s2026.conference-schedule.org/presentation/?id=papers_164&sess=sess121"
+        },
+        {
+          "label": "Released tokenizer source",
+          "url": "https://github.com/Xrvitd/SATO/blob/main/sato_tokenizer.py"
+        },
+        {
+          "label": "GNU GPL license text",
+          "url": "https://raw.githubusercontent.com/Xrvitd/SATO/main/LICENSE"
+        }
+      ],
+      "notes": [
+        "The repository distributes the tokenizer. The checked source does not establish release of the full trained generator, training method implementation or weights.",
+        "The code expects seam-split geometry and represents UV islands using connected face components. Its source license does not establish rights to training data or generated assets. No tokenizer execution, model inference or engine import was performed."
       ]
     }
   }

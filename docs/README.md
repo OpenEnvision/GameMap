@@ -1,6 +1,10 @@
-# GameMap documentation
+# Game AI research handbook
 
-Guides, research dossiers, and reference pages for building games with AI. The website renders each page at `/docs/<path>/`, where the path is the file path below without `.md`. This index is for reading the folder on GitHub; the website has its own documentation home. Chinese translations of every page are in [`zh/`](zh/README.md).
+Three questions organize the handbook. What evidence supports a claim? Can a policy play the game under the stated conditions? Does an agent-built game implement the requested rules? This index links to the source files. [中文](zh/README.md)
+
+- [Trace a claim to its source](guides/reading-guide.md)
+- [Compare game-playing policies](evaluation/playing-policies.md)
+- [Evaluate a game development agent](evaluation/development-evaluation.md)
 
 ## Folders
 
@@ -21,7 +25,7 @@ Guides, research dossiers, and reference pages for building games with AI. The w
 **Guides**
 
 - [Reading guide](guides/reading-guide.md): choose an entry point for your question.
-- [Practical guide](guides/practical-guide.md): go from a resource map to a runnable game.
+- [Three.js prototype](guides/practical-guide.md): replay a route before and after changing an exit rule.
 - [Level design](guides/level-design.md): plan, block out, and playtest levels with the bundled skill.
 
 **Ecosystem**
@@ -31,6 +35,7 @@ Guides, research dossiers, and reference pages for building games with AI. The w
 - [AI for 2D and 3D](ecosystem/2d-3d-development.md): rule generation, project construction, scene editing, and evaluation.
 - [Runtime AI and NPCs](ecosystem/runtime-npcs.md): authored and model-driven behavior, game-state boundaries, and fair comparisons.
 - [World models](ecosystem/world-models.md): executable, video, and engine-driven world models.
+- [Level generators](ecosystem/level-generators.md) examines how a design parameter shifts the distribution of route lengths.
 
 **Production**
 
@@ -58,6 +63,8 @@ Guides, research dossiers, and reference pages for building games with AI. The w
 - [Development evaluation](evaluation/development-evaluation.md): choose an evaluation for what the agent produces.
 - [Benchmarks](evaluation/benchmarks.md): code, data, and harnesses needed to reproduce studies.
 - [Gameplay state](evaluation/gameplay-state.md): saves, checkpoints, replays, and durable effects.
+- [Browser game case study](guides/browser-game-case-study.md) relates observed behavior to creator records and source code.
+
 **GameMap evidence records**
 
 - [Agent interface source checks](evaluation/agent-interfaces.md): source evidence on permissions, resets, and verification.

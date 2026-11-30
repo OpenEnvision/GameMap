@@ -1,8 +1,8 @@
-# Source revision and implementation boundaries
+# Citing a game tool at a specific revision
 
-When a Bevy headless example behaves differently from your build, open its pinned file below and compare that revision with the Bevy version in your dependency lockfile. Then look for the first changed prerequisite, such as the renderer setup or image readback path. The evidence column tells you whether the record came from reading a file or running an example.
+A source revision identifies the implementation that was inspected. To compare a record with an installed tool, look up the package version, its corresponding commit and any bundled plugins. In the Bevy example, the rendering and image-readback setup must match before a discrepancy can be attributed to the agent. The index records which files were read. Runtime observations, where needed, must come from the build being studied.
 
-To cite the file you actually used, open it on GitHub, press `y`, and copy the resulting commit URL. Save the package version or build identifier separately when it differs from the source revision. [GitHub's permalink instructions](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)
+To cite an implementation, link to the file and lines at a commit, then record the version used to run the experiment. For a rolling API or a hosted service with no public build identifier, include the observation date and actual request or result. GitHub documents the keyboard shortcut for converting a file link into a permanent link. [GitHub permalink instructions](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)
 
 ## Revision index
 

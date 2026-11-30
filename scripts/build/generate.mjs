@@ -2,6 +2,7 @@ import { mkdir, readFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { build } from "esbuild";
+import { zipSync } from "fflate";
 import { readDocuments } from "../lib/documents.mjs";
 import { documentDownloads } from "../lib/document-downloads.mjs";
 import { generateSkillPackages } from "../lib/skill-packages.mjs";
@@ -28,6 +29,26 @@ const outputs = {
   "website/src/data/resources.json": json,
   "website/public/resources.json": json,
 };
+// The reader edits the same files that run in the hosted Three.js lesson.
+const room = new URL("../../website/public/learn/three-room/", import.meta.url);
+const roomFiles = [
+  "index.html",
+  "room.css",
+  "room.js",
+  "rules.js",
+  "scene.js",
+  "LICENSE",
+  "vendor/three.core.min.js",
+  "vendor/three.module.min.js",
+  "vendor/LICENSE",
+];
+const archive = {};
+for (const name of roomFiles)
+  archive[name] = [
+    await readFile(new URL(name, room)),
+    { mtime: new Date(2000, 0, 1) },
+  ];
+outputs["website/public/learn/three-room.zip"] = zipSync(archive, { level: 9 });
 const repositoryResearch = await loadRepositoryResearch();
 outputs["website/public/repository-research.json"] =
   JSON.stringify(repositoryResearch, null, 2) + "\n";

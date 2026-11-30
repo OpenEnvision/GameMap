@@ -1,6 +1,6 @@
 # Blockout, Massing, Landscape, Composition, and Metrics
 
-Sources: [Blockout](https://book.leveldesignbook.com/process/blockout), [Massing](https://book.leveldesignbook.com/process/blockout/massing), [Landscape](https://book.leveldesignbook.com/process/blockout/massing/landscape), [Composition](https://book.leveldesignbook.com/process/blockout/massing/composition), [Prospect-refuge](https://book.leveldesignbook.com/process/blockout/massing/prospect-refuge), [Metrics](https://book.leveldesignbook.com/process/blockout/metrics), [Modular kit design](https://book.leveldesignbook.com/process/blockout/metrics/modular), [Doom metrics](https://book.leveldesignbook.com/process/blockout/metrics/doom), [Quake metrics](https://book.leveldesignbook.com/process/blockout/metrics/quake). Adapted and reorganized under CC BY-NC-SA 4.0.
+A doorway's nominal width is a poor predictor of whether an agent can use it. Test the same approach with the live controller and with the navigation representation used by the agent. Record approach angle, collision dimensions and the first failed traversal. This makes disagreement between planned and executable paths visible.
 
 ## 1. Make a spatial hypothesis cheap to change
 
@@ -166,3 +166,7 @@ These are proposed decision checks, not an original universal milestone:
 - Is there enough evidence to justify more expensive art and scripting?
 
 If not, name the uncertainty rather than declaring the level “finished except for polish.”
+
+## Sources and attribution
+
+Sources: [Blockout](https://book.leveldesignbook.com/process/blockout), [Massing](https://book.leveldesignbook.com/process/blockout/massing), [Landscape](https://book.leveldesignbook.com/process/blockout/massing/landscape), [Composition](https://book.leveldesignbook.com/process/blockout/massing/composition), [Prospect-refuge](https://book.leveldesignbook.com/process/blockout/massing/prospect-refuge), [Metrics](https://book.leveldesignbook.com/process/blockout/metrics), [Modular kit design](https://book.leveldesignbook.com/process/blockout/metrics/modular), [Doom metrics](https://book.leveldesignbook.com/process/blockout/metrics/doom), [Quake metrics](https://book.leveldesignbook.com/process/blockout/metrics/quake). Adapted and reorganized under CC BY-NC-SA 4.0.

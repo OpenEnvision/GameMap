@@ -1,4 +1,9 @@
-import { pages, detailRoutes, canonicalGamePath } from "./site";
+import {
+  pages,
+  detailRoutes,
+  canonicalGamePath,
+  searchIndexRoutes,
+} from "./site";
 import chinese from "./i18n/zh.json";
 import documentMessages from "./i18n/docs.zh.json";
 export type Locale = "en" | "zh";
@@ -19,6 +24,17 @@ export function documentLanguages(
       .filter((page) => page.slug.startsWith("zh/"))
       .map((page) => page.slug.slice(3)),
   };
+}
+export function translatedDocumentRedirects(documents: DocumentLanguages) {
+  return Object.fromEntries(
+    documents.zh.flatMap((slug) => {
+      const target = `/docs/zh/${slug}/`;
+      return [
+        [`/zh/docs/${slug}/`, target],
+        [`/zh/docs/zh/${slug}/`, target],
+      ];
+    }),
+  );
 }
 export function localeFromPath(path: string, base = "/"): Locale {
   const prefix = base === "/" ? "" : base.replace(/\/$/, "");
@@ -48,8 +64,7 @@ export function localizedPath(
     /^\/404\/?$/.test(path) ||
     Object.values(pages).some((page) => page.path.split("/")[1] === root) ||
     detailRoutes.some((page) => page.path.split("/")[1] === root) ||
-    path === "/search-index.json" ||
-    path === "/docs-search-index.json";
+    searchIndexRoutes.some((page) => page.path === path);
   if (!isApp) return value;
   if (/^\/docs(?:\/|$)/.test(path)) {
     const slug = path.replace(/^\/docs\/?/, "").replace(/\/$/, "");

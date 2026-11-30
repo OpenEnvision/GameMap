@@ -2,16 +2,24 @@ import assert from "node:assert/strict";
 import { readFile, stat, access } from "node:fs/promises";
 import { resolve, sep } from "node:path";
 import { parse } from "parse5";
+import { loadContent } from "../lib/content.mjs";
 import { assertHistoricalDocumentEvidence } from "../lib/remote-document-evidence.mjs";
+import gameAudit from "../../data/segments/threejsai-game-audit.json" with { type: "json" };
 
 const root = resolve("dist");
 const site = JSON.parse(
   await readFile(resolve(root, "site-manifest.json"), "utf8"),
 );
+const { registry } = await loadContent(site.base);
 const origin = "https://static.test";
 const missing = new Set();
 let checked = 0;
 const files = new Map();
+const auditedGameUrls = new Map(
+  gameAudit.rows
+    .filter((row) => row.status === "accepted")
+    .map((row) => [`example:${row.example}`, row.gameUrl]),
+);
 
 async function targetExists(path) {
   if (files.has(path)) return files.get(path);
@@ -56,10 +64,16 @@ function assertGameGallery(tree, path) {
   );
   let reachedTextCard = false;
   for (const card of cards) {
-    const key = `${path} ${attribute(card, "data-content-ref")}`;
+    const record = attribute(card, "data-content-ref");
+    const key = `${path} ${record}`;
     const parts = elements(card);
     const poster = parts.find((node) => hasClass(node, "example-image"));
     const cover = attribute(card, "data-cover-kind");
+    const direct = attribute(card, "data-direct-link") === "true";
+    const entry = registry.byKey(record);
+    assert.ok(entry, `${key} must have a content record`);
+    const gameLink = registry.gameLinkFor(entry);
+    assert.equal(direct, Boolean(gameLink), `${key}: original game link`);
     assert.ok(
       !parts.some((node) => hasClass(node, "game-preview-unavailable")),
       `${key} must not show a placeholder cover`,
@@ -74,6 +88,48 @@ function assertGameGallery(tree, path) {
     } else {
       reachedTextCard = true;
       assert.ok(!poster, `${key} must not reserve a cover area`);
+    }
+    if (gameLink) {
+      const links = parts.filter((node) => node.tagName === "a");
+      const titles = links.filter((node) => node.parentNode.tagName === "h3");
+      assert.equal(titles.length, 1, `${key} must have exactly one title link`);
+      const target = attribute(titles[0], "href");
+      assert.equal(target, gameLink.url, `${key}: original game URL`);
+      assert.equal(
+        attribute(card, "data-access-kind"),
+        gameLink.kind,
+        `${key}: game access kind`,
+      );
+      assert.match(new URL(target).protocol, /^https?:$/, `${key}: game URL`);
+      if (poster) {
+        assert.equal(poster.tagName, "a", `${key}: cover must be a link`);
+        assert.equal(attribute(poster, "href"), target, `${key}: cover URL`);
+      }
+      assert.equal(
+        links.filter((link) => attribute(link, "href") === target).length,
+        poster ? 2 : 1,
+        `${key} must not add another game action`,
+      );
+      assert.ok(
+        links.every((link) => /^https?:\/\//i.test(attribute(link, "href"))),
+        `${key} must not link to a local case page`,
+      );
+      assert.ok(
+        !parts.some((node) =>
+          [
+            "example-access-link",
+            "example-record-link",
+            "game-rating-summary",
+          ].some((name) => hasClass(node, name)),
+        ),
+        `${key} must not show separate access or case controls`,
+      );
+      const auditedUrl = auditedGameUrls.get(record);
+      if (auditedUrl) {
+        assert.equal(target, auditedUrl, `${key}: original audited game URL`);
+        assert.equal(links.length, poster ? 2 : 1, `${key}: game links only`);
+      }
+    } else if (!cover) {
       assert.ok(
         parts.some((node) => hasClass(node, "example-access-link")),
         `${key} must still link to the game or project`,
@@ -88,7 +144,7 @@ for (const path of site.pages) {
   const tree = elements(parse(html));
   assert.equal(
     tree.filter((node) => node.tagName === "h1").length,
-    1,
+    path === "zh/404/" ? 0 : 1,
     `One clear page title: ${path || "/"}`,
   );
   assertHistoricalDocumentEvidence(html, path);
@@ -156,14 +212,62 @@ for (const locale of ["", "zh/"]) {
   const docs = JSON.parse(
     await readFile(resolve(root, locale, "docs-search-index.json"), "utf8"),
   );
+  const quick = JSON.parse(
+    await readFile(resolve(root, locale, "search-quick-index.json"), "utf8"),
+  );
   assert.equal(docs.version, full.version);
+  assert.equal(quick.version, full.version);
   assert.deepEqual(
     docs.documents,
     full.documents.filter((entry) => entry.kind === "document"),
     `${locale || "en"}: documentation search must export the full set of indexed documents`,
   );
+  assert.deepEqual(
+    quick.documents,
+    full.documents.map(({ text, alternateText, ...summary }) => summary),
+    `${locale || "en"}: quick search must keep full index identities and reader summaries without article text`,
+  );
+  for (const [slug, chinese, english] of [
+    ["guides/practical-guide", "Three.js 原型", "Three.js prototype"],
+    ["guides/level-design", "灰盒盲测", "blind playtest"],
+    ["assets/generation-delivery", "资产交付", "asset handoff"],
+  ]) {
+    const guide = quick.documents.find(
+      ({ key }) => key === `document:${locale}${slug}`,
+    );
+    assert.ok(guide?.description && guide.alternateDescription, slug);
+    assert.ok(
+      guide.aliases.includes(chinese) && guide.aliases.includes(english),
+      slug,
+    );
+  }
 }
-await access(resolve(root, "404.html"));
+for (const [file, fallback] of [
+  ["404.html", site.base],
+  ["404/index.html", site.base],
+  ["zh/404/index.html", site.base + "zh/"],
+]) {
+  const html = await readFile(resolve(root, file), "utf8");
+  const nodes = elements(parse(html, { scriptingEnabled: false }));
+  const hasMeta = (name, value, content) =>
+    nodes.some((node) => {
+      const attrs = Object.fromEntries(
+        node.attrs.map((attr) => [attr.name, attr.value]),
+      );
+      return (
+        node.tagName === "meta" &&
+        attrs[name] === value &&
+        attrs.content === content
+      );
+    });
+  assert.ok(!nodes.some((node) => node.tagName === "h1"), file);
+  assert.ok(
+    nodes.some((node) => node.tagName === "script" && !node.attrs.length),
+    file,
+  );
+  assert.ok(hasMeta("name", "robots", "noindex"), file);
+  assert.ok(hasMeta("http-equiv", "refresh", `0;url=${fallback}`), file);
+}
 await access(resolve(root, ".nojekyll"));
 const notices = await readFile(
   resolve(root, "THIRD-PARTY-NOTICES.txt"),
@@ -179,5 +283,5 @@ assert.equal(
   `Broken static routes or assets:\n${[...missing].join("\n")}`,
 );
 console.log(
-  `Static-site checks passed: ${site.pages.length} pre-rendered pages, ${site.docs.length} documents, ${checked} internal links/assets, offline search, and a real 404 page. Base: ${site.base}`,
+  `Static-site checks passed: ${site.pages.length} pre-rendered pages, ${site.docs.length} documents, ${checked} internal links/assets, offline search, and missing-link redirects. Base: ${site.base}`,
 );

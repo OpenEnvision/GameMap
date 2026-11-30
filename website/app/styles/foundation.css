@@ -260,6 +260,10 @@ kbd {
   backdrop-filter: blur(10px);
 }
 .atlas-search-content {
+  top: max(12px, calc(50% - 19rem));
+  max-height: min(38rem, calc(100dvh - 24px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
   border: 1px solid var(--glass-border);
   border-radius: var(--radius-lg);
   background: var(--glass-strong);
@@ -271,19 +275,36 @@ kbd {
 }
 /* The field itself shows focus; the bare input inside it should not draw a
    square outline inside the rounded dialog. */
-.atlas-search-content input:focus-visible {
+.atlas-search-header input:focus-visible {
   outline: none;
 }
-.atlas-search-content :has(> input:focus-visible) {
+.atlas-search-header:focus-within {
   box-shadow: inset 0 -2px 0 var(--accent);
 }
-.atlas-search-scopes {
+.atlas-search-header input::-webkit-search-cancel-button {
+  display: none;
+}
+.atlas-search-clear {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border-radius: var(--radius-pill);
+  color: var(--muted);
+}
+.atlas-search-scopes,
+.atlas-search-actions,
+.atlas-search-suggestions {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
+}
+.atlas-search-scopes {
   padding: 8px 12px;
 }
 .atlas-search-scopes button,
+.atlas-search-actions button,
+.atlas-search-suggestions button,
 .atlas-search-feedback button {
   min-height: 36px;
   padding: 5px 12px;
@@ -293,6 +314,9 @@ kbd {
   font-size: 0.875rem;
 }
 .atlas-search-scopes button:hover,
+.atlas-search-actions button:hover,
+.atlas-search-suggestions button:hover,
+.atlas-search-clear:hover,
 .atlas-search-feedback button:hover {
   background: var(--hover);
   color: var(--ink);
@@ -303,8 +327,72 @@ kbd {
   color: var(--ink);
   font-weight: 600;
 }
+.atlas-search-content .atlas-search-context {
+  min-width: 0;
+  margin: 0;
+  padding: 9px 16px 5px;
+  overflow: hidden;
+  border-bottom: 0;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
 .atlas-search-results #fd-search-list {
-  max-height: min(460px, calc(100dvh - 10rem));
+  max-height: clamp(6rem, calc(100dvh - 14rem), 26rem);
+  padding: 3px 6px 7px;
+  overscroll-behavior: contain;
+}
+.atlas-search-results .atlas-search-result {
+  padding: 8px 10px;
+  cursor: pointer;
+}
+.atlas-search-result-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 8px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+.atlas-search-result-meta span + span {
+  padding-inline-start: 8px;
+  border-inline-start: 1px solid var(--line);
+}
+.atlas-search-result-title {
+  color: var(--ink);
+  font-weight: 640;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.atlas-search-result-title a svg {
+  display: inline;
+  margin-inline-start: 4px;
+  vertical-align: -2px;
+}
+.atlas-search-result-description {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.atlas-search-actions {
+  padding: 8px 12px;
+}
+.atlas-search-suggestions {
+  padding: 14px 16px 17px;
+}
+.atlas-search-suggestions p {
+  width: 100%;
+  margin: 0 0 3px;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 600;
 }
 .atlas-search-feedback {
   display: grid;
@@ -316,7 +404,18 @@ kbd {
 }
 .atlas-search-feedback p {
   margin: 0;
+  overflow-wrap: anywhere;
 }
+.atlas-search-feedback p[role="status"] {
+  color: var(--ink);
+  font-weight: 600;
+}
+.atlas-search-feedback .atlas-search-actions {
+  justify-content: center;
+  padding: 4px 0 0;
+}
+.atlas-search-actions button,
+.atlas-search-suggestions button,
 .atlas-search-feedback button {
   border-color: var(--line);
   color: var(--ink);
@@ -352,6 +451,21 @@ kbd {
 }
 .atlas-search-content [aria-selected="true"] {
   box-shadow: inset 2px 0 0 var(--accent);
+}
+@media (max-width: 540px) {
+  .atlas-search-scopes {
+    gap: 3px;
+    padding: 6px;
+  }
+  .atlas-search-scopes button {
+    min-height: 40px;
+    padding: 4px 9px;
+  }
+  .atlas-search-actions button,
+  .atlas-search-suggestions button,
+  .atlas-search-feedback button {
+    min-height: 40px;
+  }
 }
 
 /* --- 7. Generic record furniture shared by many templates. --------------- */

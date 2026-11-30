@@ -1,20 +1,16 @@
-# Asset candidate selection and visual-feedback creation
+# Evaluating how a system selects game assets
 
-You need a chest the player can open, not just a chest-shaped decoration. Before comparing renders, require a movable lid, a usable pivot, room for the opening motion and a collider arrangement that allows the intended interaction. A fused lid disqualifies a candidate for this job even if it wins an appearance comparison.
+A chest selected from a set of generated meshes looks right in a thumbnail. In the game the lid is fused shut. Whether that counts as a failed selection depends on the brief: the same mesh might serve as background scenery. Require the pivot, clearance and collision behavior before comparing visual style. SceneSmith's inspected prompt screens out open cabinets because its generated meshes cannot articulate. The decision fits the representation available to that system. [SceneSmith validation prompt][SS-validation]
 
-This is a real representation issue in automated selection. SceneSmith's [inspected validation prompt][SS-validation] rejects generated cabinets with open doors because its generated meshes cannot articulate. Its acceptance criteria fit the supported scene objects; they do not supply the hinge or gameplay behavior your chest needs.
+Consider three policies on the same saved candidate pool: random choice, the first candidate to meet the functional criteria, and a learned visual ranker. If five of ten candidates are usable, a uniform draw has a one-half chance of selecting a usable one. A ranker can improve on this baseline only if the views or other observations it receives provide evidence of the required affordance. To test opening, give the evaluator an actual interaction or a recorded motion sequence.
 
-For a small candidate pool, inspect those hard requirements first. Place survivors in the same doorway or room, under the same camera and lighting, then compare style and silhouette. Keep a rejection reason and the candidate files so another reviewer can reproduce the choice. If none can open, return to asset preparation rather than choosing the prettiest failure. The methods below help distinguish retrieval, first-acceptable filtering and ranking when deciding how to automate that process.
+Measure how often the selected candidate works and also how often the pool contains any usable candidate. A selector cannot recover an articulated lid from ten fused meshes. For a comparison that includes generation or refinement, give each method the same total budget and repeat on new briefs.
 
 ## Reading the selection evidence
 
-The existing generative-tools and generation-delivery notes explain producing and obtaining assets. Asset-validation notes explain geometric and interchange checks. Visual-evidence notes cover perceptual diagnostics and several creation assistants, while benchmark-reproducibility covers task isolation. The missing connection is **how a system chooses among candidates, what evidence actually reaches its judge, and whether refinement beats spending the same budget on fresh candidates**.
+Use [frame selection and visual feedback](./visual-feedback.md) to check which views reached the selector. A fixed pool isolates the choice among available assets. To evaluate the whole generation-and-selection process, create new pools on independent briefs and retain failed generation attempts. [Experimental independence](../evaluation/benchmarks.md#harness-selection-statistical-independence-and-adaptive-feedback)
 
-See also [Visual-feedback mechanisms](./visual-feedback.md) for frame selection, crop memory and temporal diagnosis. Scene generation is relevant to game production, but is not itself a playable-game result.
-
-For the distinction between a fixed candidate-pool comparison and independent repetitions of a complete selection tournament, see [statistical independence and adaptive feedback](../evaluation/benchmarks.md#harness-selection-statistical-independence-and-adaptive-feedback).
-
-For fixed-reference render comparisons, [FLIP input/output and display contracts](./visual-evidence.md#flip-display-aware-render-differences) distinguish raw errors from colorized previews, HDR exposure policy and invalid aggregate sentinels. A perceptual distance remains one diagnostic, not a substitute for the task-specific acceptance evidence below.
+For comparisons against a reference image, record the display and exposure settings. The FLIP metric can locate perceptual differences under stated viewing conditions. It cannot determine whether the selected model animates or fits a navigation corridor. [Interpreting FLIP render differences](./visual-evidence.md#flip-display-aware-render-differences)
 
 ## 1. SceneSmith: semantic retrieval, geometric reranking and first-acceptable validation
 

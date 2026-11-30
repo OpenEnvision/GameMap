@@ -1,6 +1,6 @@
 # Lighting, Darkness, Environment Art, Texturing, and Storytelling
 
-Sources: [Lighting](https://book.leveldesignbook.com/process/lighting), [Three point lighting](https://book.leveldesignbook.com/process/lighting/three-point), [D6 lighting](https://book.leveldesignbook.com/process/lighting/d6-lighting), [Lighting for darkness](https://book.leveldesignbook.com/process/lighting/darkness), [Environment Art](https://book.leveldesignbook.com/process/env-art), [Shape and color psychology](https://book.leveldesignbook.com/process/env-art/psychology), [Texturing](https://book.leveldesignbook.com/process/env-art/texturing), [Storytelling](https://book.leveldesignbook.com/process/env-art/storytelling). Adapted and reorganized under CC BY-NC-SA 4.0.
+To test whether a lighting change communicates a route, capture the same camera pose and exposure in both builds, then approach the opening while moving. The matched images document the visual intervention. The play trace reveals when the opening comes into view and whether the player enters it.
 
 ## 1. Preserve the playable relationships
 
@@ -174,3 +174,7 @@ Record mood judgments separately from navigation and interaction outcomes. For a
 - Does environmental evidence support an interpretation without requiring author explanation?
 - Are lighting and materials affordable on target hardware?
 - Which claims remain hypotheses pending playtests?
+
+## Sources and attribution
+
+Sources: [Lighting](https://book.leveldesignbook.com/process/lighting), [Three point lighting](https://book.leveldesignbook.com/process/lighting/three-point), [D6 lighting](https://book.leveldesignbook.com/process/lighting/d6-lighting), [Lighting for darkness](https://book.leveldesignbook.com/process/lighting/darkness), [Environment Art](https://book.leveldesignbook.com/process/env-art), [Shape and color psychology](https://book.leveldesignbook.com/process/env-art/psychology), [Texturing](https://book.leveldesignbook.com/process/env-art/texturing), [Storytelling](https://book.leveldesignbook.com/process/env-art/storytelling). Adapted and reorganized under CC BY-NC-SA 4.0.

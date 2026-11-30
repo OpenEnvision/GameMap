@@ -1,6 +1,6 @@
 # Learning, Teaching, Exercises, Critique, and Portfolios
 
-Sources: [Notes for educators](https://book.leveldesignbook.com/learning/notes), [Project plans](https://book.leveldesignbook.com/learning/projects), [Classic Combat](https://book.leveldesignbook.com/learning/projects/classic-combat), [Unfinished WIP projects](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages), and its linked exercises listed below. Adapted and reorganized under CC BY-NC-SA 4.0.
+Give two reviewers the same short play trace and have them mark the first wrong turn independently. If their timestamps differ, compare their definitions before they grade the design. This exercise exposes ambiguity in the observation itself, a useful precursor to studying player or agent behavior.
 
 ## 1. Teach complete small iterations
 
@@ -210,3 +210,7 @@ Specific host and social-platform opinions in the draft are time-sensitive. Use 
 ## Deliverable
 
 For a learning plan, specify the goal, prerequisites, tools, timebox, small artifact, feedback method, revision requirement, and reflection question. Mark where a source exercise ends and your additions begin.
+
+## Sources and attribution
+
+Sources: [Notes for educators](https://book.leveldesignbook.com/learning/notes), [Project plans](https://book.leveldesignbook.com/learning/projects), [Classic Combat](https://book.leveldesignbook.com/learning/projects/classic-combat), [Unfinished WIP projects](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages), and its linked exercises listed below. Adapted and reorganized under CC BY-NC-SA 4.0.

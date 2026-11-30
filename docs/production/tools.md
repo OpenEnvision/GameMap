@@ -1,10 +1,8 @@
-# Production tools and acceptance boundaries
+# Choosing production tools by their editable outputs
 
-A production tool is useful when the next person can consume its output. If an animator delivers only a sprite sheet, the programmer may still be missing timing and tags; if a dialogue editor hands over only compiled runtime data, the writer may be unable to revise it. Use this page to choose the authoring tool and the file-level handoff together.
+A walking animation starts to jitter after a sprite replacement. The drawings may be stable while the trimmed frame origins shift. Compare three views of the same step: the artist's source, the exported frame placed at its metadata origin, and the frame at the gameplay camera. That comparison distinguishes an authoring problem from an export or playback problem.
 
-For a walking animation that jitters after import, ask for the editable source and the exact image/metadata pair used by the engine before commissioning a redraw. Aseprite's [CLI documentation](https://aseprite.org/docs/cli/) separates sheet-image export from JSON metadata and makes tag inclusion an explicit option. Keep the export settings with that pair; rebuilding a different sheet while reusing old metadata is not a repair.
-
-The animator owns pose and timing intent. The export/pipeline owner checks that the delivered frames, tags and files match the source; the consuming programmer owns anchor interpretation and playback configuration. Use the [sprite-delivery contract](../assets/validation.md#sprite-atlas-metadata-and-playback-delivery) when those boundaries disagree. Send a wrong pose back to animation, missing tags back to export, and stable source frames that shift only in-engine to the importer or placement code. This same division helps choose other tools below: retain an editable authoring artifact, its runtime derivative and the conversion settings, rather than making a rendered preview carry all three jobs.
+Aseprite can export a sheet and a JSON description. Tag export is an explicit option. Keep both outputs from the same invocation and test a named animation in the consuming project. When comparing an assisted workflow with manual work, give both the same source and ask a second animator to revise one pose and regenerate the delivery. This measures editability as well as first-pass output. [Aseprite CLI](https://aseprite.org/docs/cli/) · [Sprite metadata and playback](../assets/validation.md#sprite-atlas-metadata-and-playback-delivery)
 
 ## Authoring, localization and narrative
 

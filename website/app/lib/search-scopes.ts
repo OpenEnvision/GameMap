@@ -2,10 +2,11 @@ import { unlocalizedPath } from "../../content/locale";
 
 export const searchScopes = [
   ["all", "Entire site"],
-  ["docs", "Documentation"],
+  ["docs", "Learn"],
   ["tools", "Tools"],
   ["games", "Games"],
-  ["research", "Research"],
+  ["papers", "Papers"],
+  ["repositories", "Repositories"],
 ] as const;
 
 export type SearchScope = (typeof searchScopes)[number][0];
@@ -14,7 +15,8 @@ const kindsByScope: Record<Exclude<SearchScope, "all">, readonly string[]> = {
   docs: ["document"],
   tools: ["resource", "agent", "testing", "testing-pack", "demo"],
   games: ["example", "foundation", "threejs-game", "collection"],
-  research: ["paper", "repository-research"],
+  papers: ["paper"],
+  repositories: ["repository-research"],
 };
 
 export function searchScopeForPath(pathname: string): SearchScope {

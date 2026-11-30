@@ -1,6 +1,7 @@
 import type { Config } from "@react-router/dev/config";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
+import { searchIndexRoutes } from "./website/content/site";
 
 const basename =
   "/" +
@@ -27,10 +28,7 @@ export default {
     return [
       ...paths.map((path) => (path === "/" ? "/" : path.replace(/\/$/, ""))),
       "/404",
-      "/search-index.json",
-      "/zh/search-index.json",
-      "/docs-search-index.json",
-      "/zh/docs-search-index.json",
+      ...searchIndexRoutes.flatMap(({ path }) => [path, `/zh${path}`]),
     ];
   },
 } satisfies Config;

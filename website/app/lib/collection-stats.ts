@@ -2,7 +2,7 @@ import {
   researchGamesForExamples,
   researchNotInExamples,
 } from "../../content/research-games";
-import type { ContentRegistry } from "../../content/models";
+import { originalGameLink, type ContentRegistry } from "../../content/models";
 
 /*
  * Collection figures shared by pages that summarise other pages (the home
@@ -65,13 +65,19 @@ export function exampleGameFacets(
 ): GameFacet[] {
   return [
     ...games.native.map(
-      (entry) => [entry.data.track, entry.data.demo.kind] as const,
+      (entry) =>
+        [
+          entry.data.track,
+          originalGameLink(entry)?.kind || entry.data.demo.kind,
+        ] as const,
     ),
     ...games.linked.map(
       (entry) =>
         [entry.data.game_access.track, entry.data.game_access.kind] as const,
     ),
-    ...games.imported.map(() => ["3d", "source"] as const),
+    ...games.imported.map(
+      (entry) => ["3d", originalGameLink(entry)?.kind || "source"] as const,
+    ),
     ...submitted.map((work) => [work.track, work.accessKind] as const),
   ];
 }

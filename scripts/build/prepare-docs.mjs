@@ -36,6 +36,7 @@ const manifest = context.documents;
 const readBody = async (source) =>
   context.documentBodies?.[source] ?? readFile(resolve(root, source), "utf8");
 const rewriteLink = documentLinkResolver(manifest, assetBase);
+const searchLeads = {};
 await mkdir(contentDir, { recursive: true });
 const expectedDocs = new Set(
   manifest.map((page) => resolve(contentDir, page.slug + ".md")),
@@ -66,6 +67,20 @@ for (const page of manifest) {
     .use(remarkParse)
     .use(remarkGfm)
     .use(() => (tree) => {
+      for (const paragraph of tree.children.filter(
+        (node) => node.type === "paragraph",
+      )) {
+        let lead = "";
+        visit(paragraph, (node) => {
+          if (node.type === "text" || node.type === "inlineCode")
+            lead += node.value;
+        });
+        lead = lead.replace(/\s+/g, " ").trim();
+        if (lead.length >= 48) {
+          searchLeads[page.slug] = lead;
+          break;
+        }
+      }
       if (english !== undefined) applyTranslatedHeadingIds(tree, english);
       visit(tree, (node) => {
         if (node.type === "html") assertDocumentHTML(node.value, page.source);
@@ -84,6 +99,10 @@ for (const page of manifest) {
 await writeIfChanged(
   resolve(contentRoot, "manifest.json"),
   JSON.stringify(manifest, null, 2) + "\n",
+);
+await writeIfChanged(
+  resolve(contentRoot, "search-leads.json"),
+  JSON.stringify(searchLeads) + "\n",
 );
 const { registry, staticPagePaths } = context;
 await writeIfChanged(

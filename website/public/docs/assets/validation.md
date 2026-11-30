@@ -1,10 +1,10 @@
-# Asset interchange and validation contracts
+# Validating assets in the receiving game
 
-An enemy looks correct in the generator's viewer, but arrives oversized, untextured or unable to animate in your game. Keep the original download and test the actual receiving importer before generating another candidate. Godot 4.5's [format guide](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html) recommends glTF 2.0; direct Blender-file import also invokes Blender, so that path adds an installed-tool dependency.
+A mesh can pass a format validator and still be unusable in a level. Consider a two-metre door that opens around a hinge. File structure, scale, pivot, animation and collision are separate observations. Start with the accepted door in a small receiving scene. Place the original and candidate beside a reference of known height and use identical import settings. Record target dimensions and acceptable deviation before inspecting either result. The glTF specification uses metres for linear distances. [glTF 2.0 specification](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html)
 
-For a GLB handoff, retain the [Khronos Validator](https://github.com/KhronosGroup/glTF-Validator) report, resolve errors and review warnings against the extensions your importer supports. Then use a small receiving scene: a known-size reference, fixed lighting, the intended material and an animation you need. Reject missing textures, wrong scale or broken deformation against those declared requirements. A clean format report is the entry gate to this scene test.
+Run the [Khronos Validator](https://github.com/KhronosGroup/glTF-Validator) on the exchange file, import it, then save and reopen the scene. Record the imported height and hinge location, observe the opening motion from the side and attempt passage with the actual player collider. Keep one intentionally mis-scaled copy as a control. If that copy passes the size test, repair the test before interpreting the candidates. Godot's import path also depends on the source format. [Godot 4.5 format guide](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html)
 
-For a 2D sprite, inspect transparency over both light and dark backgrounds at gameplay size and camera zoom. Before regenerating a dark-fringed or blurry image, check filtering, alpha handling and mipmaps in the [Godot 4.5 image-import guide](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_images.html). Record the working import settings alongside the source image so the next reimport can be checked against them.
+For a sprite, the comparable experiment uses its actual screen size. Render the sprite over light and dark backgrounds, move the camera and inspect its edges. Record source pixels and import settings before deciding whether to revise the artwork. [Godot 4.5 image import](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_images.html)
 
 ## 1. Validate a portable asset without confusing format validity with fidelity
 
@@ -403,11 +403,6 @@ The checks below connect authoring tools to the artifacts consumed by the next s
 
 
 [PhysX](https://github.com/NVIDIA-Omniverse/PhysX) remains a discovery pointer requiring narrower interface research and directs readers to respective subfolder licenses. The broad [Yarn Spinner](https://docs.yarnspinner.dev/) integration directory does not establish cross-engine parity; use the narrower [checked narrative save/stop/project-swap contracts](../evaluation/gameplay-state.md#narrative-checkpoints-cancellation-and-world-effect-transactions) for documented lifecycle limits.
-
-## What this migration adds
-
-The substantive additions are format/extension validation, USD session and load-set persistence, asset-manager prerequisites, material/color/codec separation, geometry attribute remapping, media-bundle resolution, font artifact checks and protocol/direction-scoped impairment. They make missing acceptance obligations visible. They do not convert documentation into executed support or establish saturation of production coverage.
-
 
 ## Animation sampling and compression
 

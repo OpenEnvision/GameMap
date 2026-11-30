@@ -11,10 +11,6 @@
     "summary": "57461b51b8ae8897341ba141ba928b9aa9bee3dc32bedbb2871b88b9c0644718",
     "detail": "74c73b4e820ac0b0260dd1f5f386a57dc620866fd1bb24bbede83d5c57a7f6b2"
   },
-  "resource:deepseek-agent-integrations": {
-    "summary": "61ebed1105ccfc714e12da517b8f7f416dad3a7aa77cf53b5af9e77a3d4387ac",
-    "detail": "5471ca694d224d1fb67726f2a6f92488b53b1662d9b5435454a4266df0b99f57"
-  },
   "resource:opencode": {
     "summary": "656dfa15af1765789b0ba97f4eb808baa17ec5f7563860e2fb8f4890f0e3af59",
     "detail": "261e9cf18a810c697fec1b0757b1186a267cf46f20ff9c7fac620f88c93c3bef"
@@ -82,10 +78,6 @@
   "resource:godot-engine": {
     "summary": "39a3b97b90fb04919191913790c7d1a74e69018c366f1ef0acccbb019708ff76",
     "detail": "0051cf89ee1af2c5547ba1079152c96f284be9f86450cd10746d882cc122bc23"
-  },
-  "resource:godot-command-line": {
-    "summary": "b7a416f7d3656f5c8ee651cba971721f14ba57f1971c88ac9fc1dae4971f14cb",
-    "detail": "761d669f67e03572e64fae039f0ef123a06f2afc1230dcc50bba684e63494430"
   },
   "resource:godot-demo-projects": {
     "summary": "a63f017c5ad861445c9074b18b4e2806ecbf3ab2b3c268eb82858e93bea2f100",
@@ -161,19 +153,11 @@
   },
   "resource:phaser": {
     "summary": "4d1646fa86de44585feb4da476d507bc432672344cd620fe704fb833abe8d6c7",
-    "detail": "e934101d5f73a9a93438b2f3c432a133c8988cc03171ac53b321b15f4d37d4e2"
+    "detail": "77ddfef364c65ce7c95fde72a2acf78a05028aac905060901a5405735732c3b8"
   },
   "resource:phaser-examples": {
     "summary": "76482be8262aa1bda1ac5a99505214e460c1700444f313da6c2b6bace5ca966c",
     "detail": "6560c0d91fc1d47df18edee01986b51b819ce658fe32f602c2baec256f0f9b14"
-  },
-  "resource:unreal-remote-control": {
-    "summary": "5c38450e4afd762678f0db0e1a245d723efc6477c5586374e2600d2f5d793153",
-    "detail": "ff7eaa01e3b60738e28fe4f844965e91549bbb570016a2405037062a45ef042e"
-  },
-  "resource:unity-addressables-scripting": {
-    "summary": "e672dbcea15439034fb32ffb55a61e184d5da0eaffa4a0c6ec1a41f7521a8675",
-    "detail": "448206e1011cf636e926bba4a41f02c18ab7e78e8b5aea73e55f48852e041eac"
   },
   "resource:gamegpt": {
     "summary": "39782ab2acb6664e12f1d5fe5e5c3125720f942f5c3c2d99d45850b8f193e871",
@@ -301,7 +285,7 @@
   },
   "resource:elevenlabs-sfx": {
     "summary": "3f80f2c76b201039760ca561fb99c008390435a18ef097ac9d2e85efeda644a7",
-    "detail": "29ffd664f0883a9e68ba41a48016e071758bcb86a0c22ce727906ba635713838"
+    "detail": "1d6631a5a0a02f18e782b0feb753893043739bd3303228fcb5bc6b6774aa1c7e"
   },
   "resource:stable-audio-open": {
     "summary": "5b8064d27868f9caad6d79e5c7d9e893c1c961e1557d3d9ed61d9a4058d2c02f",
@@ -323,10 +307,6 @@
     "summary": "7d88bce64a8c9cc78936c355c3cf9f54ce2687c4f1665a984e01146d76d8afb0",
     "detail": "cae0c42ca756bc99d2538a2c11d76ee7c5d3a74e64e0e3a639a22cb713d2ca0b"
   },
-  "resource:windows-ui-automation": {
-    "summary": "16f65082ba4ec8b7bff37efcc26e7a1c128051ee500d56009080939f6da6e44f",
-    "detail": "a07a86c7810af9e6f5dac5b8c668cd3f281ea55ca1b6053fa71b58a25a53fea4"
-  },
   "resource:elevenlabs-music": {
     "summary": "310845ffae54d14255ef910576799f7288e8f740c599f11580b0fc7c2d383c1f",
     "detail": "ddd22a7563acbe552b4e5a329632b20411447cb97cb1738134b500e0eded5774"
@@ -339,17 +319,9 @@
     "summary": "2978b060093bea8e7ead7cd295bd32778d0c4c76cf35327808e07d8395c723ee",
     "detail": "0bb9d911010b8b1a97d937ef97180e5c5018998167760297c4760472c52dee5e"
   },
-  "resource:msdf-atlas-gen": {
-    "summary": "62670ab0597ee35dd1668e992379af4ecb40d163e72b336c6a003c309533d26f",
-    "detail": "d40c9d22bf9733ddba66e8ae32913f42848f5e64b2f4b058fb12539ef38d1eac"
-  },
   "resource:fastnoise-lite": {
     "summary": "21ffee008164781f945c4a1cc90a0422ffcffcb3b4bd3c123c13e40aa9d44eb1",
     "detail": "8de77486349ab6274fb851645eabcf0e843e140376b22fad9de4bbf454c96467"
-  },
-  "resource:directx-shader-compiler": {
-    "summary": "9cd942e5541b52ff12f146bc3a70fefafad389961783c3682e9ee897ab9c9e06",
-    "detail": "614aa37f25b1cbe9e7c496c7a394be52361ebcf1eda4ca6b2fd13de6b8f312f3"
   },
   "resource:playwright-test": {
     "summary": "94901866a42374160c2d5e9a1b6a9292d2ecb162243ad9b06ae5a2249e1ecbf2",
@@ -414,7 +386,7 @@
   },
   "resource:genie-3": {
     "summary": "b949dbb2bd6b52286400959beb3364ae613dd6e853f881e8ced3c1155d3ed2e7",
-    "detail": "64dd371f7a7c514c2fd22742f2c0af7bf2fb7957e47b136226188000536eabe1"
+    "detail": "cb54b9925de42a8b2159bebb0cfc204e368988af38542ab5a051d4656a931ea5"
   },
   "resource:gamengen": {
     "summary": "22719b602ff7b90ee480f957d8b8548e86e5f01925bd6ff24c614e04c2094796",
@@ -437,8 +409,8 @@
     "detail": "05395f5cdf77f4b82985bd0bf98d6de5683a9a948fab86187df12646f7059e46"
   },
   "resource:marble": {
-    "summary": "4ba5e89e8e322c6c2294fd027e028424d68be9f6e0079817d34400d5cd94946d",
-    "detail": "61572ced36cb8f737edbf2eb1ccd1f12bddbb53bbedd9814c049af300428be48"
+    "summary": "2d549b0a6e1f988a6bf8dc98d913f86a359782af06dc028e8531adaa2ddbec05",
+    "detail": "35440fd71a3be288581643c53ea34562e4ac9e80c61e8ed82314d08188ebf441"
   },
   "path:2d": {
     "title": "13d871a65c26288f43faea779b9c0b8ac1792a4aa2ef5194422b574199bf3cc9",
@@ -7060,14 +7032,16 @@
     "ai_note": "a316cb9e06d68497104a32e4192a6e325e3de83990cb15a949b6409beb829bbe"
   },
   "repository-research:solaris-wm/solaris": {
-    "summary": "9491c035cec25cab441bd84fc86c6de484ec930135058b2641421debdaf0b3c0",
-    "license_note": "b91e5c9b8a0deb87fa94a1bb71cea5ac254a04da8e6259564c8804662cc3d590",
-    "ai_note": "a316cb9e06d68497104a32e4192a6e325e3de83990cb15a949b6409beb829bbe"
+    "summary": "de6f853046b19853e0ac96a38ddea85acb0a10e42501690ed4aff8b48bcc2636",
+    "license_note": "0e3d2b7af01d63875adc8d6069a70316945cd2da97e57908d209458c38d50e4b",
+    "ai_note": "e75ecedae6c4dc94eb485f1a0102c74573809cd984bfc3c87e79841225185abd",
+    "limitations": "bb30dec27efaec52b3d7513b4dba61f8e71fda7c1fbb263c2ebfa4b96a24c3c1"
   },
   "repository-research:WenyiWU0111/RSIGame": {
-    "summary": "5e4b8696229d45bd9bd6965cab0dfcaf7b4158e44061b7b7eda3979bcb5d91c5",
-    "license_note": "b91e5c9b8a0deb87fa94a1bb71cea5ac254a04da8e6259564c8804662cc3d590",
-    "ai_note": "a316cb9e06d68497104a32e4192a6e325e3de83990cb15a949b6409beb829bbe"
+    "summary": "bfa2fa0347501b52263b2cc62336a5b340be30e29925be8baf3a73cb64c4ed8d",
+    "license_note": "02af2c5025df29ad03d04ca284ccf36222472f68a9bed6bb7246924cd8b298dd",
+    "ai_note": "29644270e1e7d244854c8df5e93d8e3544a09ea884a4089eb900b01a45326f9c",
+    "limitations": "93d330493dc48cafaac383c48e97293d443837ebc8bc9485781532f23b6d9f8b"
   },
   "repository-research:jefferysha0627/agent-office-3d": {
     "summary": "6599ce67531d10a491d57004fa49e0744460a26fc9998a98d7f0f510ea0b78e4",
@@ -7075,9 +7049,10 @@
     "ai_note": "8136c886fc0321ac08ed0c6a4183febb6f8a29c3310b08c4c2f3cfdba24e83c3"
   },
   "repository-research:Jimntu/GameDirector_code": {
-    "summary": "abea463f1dc51c0385216d1d20c38b1f6932206409b2d79bb8f5be1e191a6447",
-    "license_note": "59efd7ca55f86467996346eeb82c5772930af3a09827d0e3f44799c8f0c3a7d0",
-    "ai_note": "a316cb9e06d68497104a32e4192a6e325e3de83990cb15a949b6409beb829bbe"
+    "summary": "e9e96d73da1fe0da93b885ef1859164ddc91ba79e714b6d50d937af0369dedd5",
+    "license_note": "5f307b9932a6bcc215cef5c7eef6d8d37f3bf2077e2540f9b9226f4a79ac91b3",
+    "ai_note": "b32b492dc4d3f816262b1ffc0d1d90237de2ffec05aca566d9c835770506078f",
+    "limitations": "8f7d79351e8baa019e95622c7814036e16f0ed09532ae964edd840388118614d"
   },
   "repository-research:melonjs/melonJS": {
     "summary": "bbafd6aee9d3513cf138ee4d9f6c04ff683b16bdb1dba49d15d9e856db997187",
@@ -7110,9 +7085,10 @@
     "ai_note": "8136c886fc0321ac08ed0c6a4183febb6f8a29c3310b08c4c2f3cfdba24e83c3"
   },
   "repository-research:freeciv/freeciv-web": {
-    "summary": "1cf8ce5c76d25a479c4e2840a04ad4342126680bc010aac40652fdbfa8fbb364",
-    "license_note": "59efd7ca55f86467996346eeb82c5772930af3a09827d0e3f44799c8f0c3a7d0",
-    "ai_note": "8136c886fc0321ac08ed0c6a4183febb6f8a29c3310b08c4c2f3cfdba24e83c3"
+    "summary": "16ce703b5607019b793f39f4a20cfb32e0686372bed371d663142a3bde7f5331",
+    "license_note": "c24d19d1fdbb554118b386ff47e2066e9fe1f0251957c3a5b0f5df11e4b6c653",
+    "ai_note": "956eb510654a3cd386c33db9c5a4d3382a4b378a61d8dbd88b01679cf0c12692",
+    "limitations": "1a537e773419b5db0c60cad05dec380dc60c0c14ac678e429d38167a161871c7"
   },
   "repository-research:wellingfeng/UltraGameStudio": {
     "summary": "b74d60968b295cce923102a99db53c5b64cb91451829bfff5c1d5d6c8962dbf4",
@@ -7195,9 +7171,10 @@
     "ai_note": "8136c886fc0321ac08ed0c6a4183febb6f8a29c3310b08c4c2f3cfdba24e83c3"
   },
   "repository-research:piqnt/stage.js": {
-    "summary": "8fbf38ed6bcabe995616a3375ea7390517ba713cfe799d860187f5539f8085e5",
-    "license_note": "59efd7ca55f86467996346eeb82c5772930af3a09827d0e3f44799c8f0c3a7d0",
-    "ai_note": "8136c886fc0321ac08ed0c6a4183febb6f8a29c3310b08c4c2f3cfdba24e83c3"
+    "summary": "2766b5947acef9cebfb1ed23a7fed391e6030c34fecc3d3a321968aecbb74297",
+    "license_note": "29835cd52e1fbf3438f082f4ee43cba6c4e038300ac906040f8685f9738d3a5b",
+    "ai_note": "a763d1c6aeae936461449606ea8954922fab067dbcf7b0464372df5bab26940d",
+    "limitations": "ea92d74e377227baebb2c71251c3df25dc772185ba2ccbddd88f956dad112b1d"
   },
   "repository-research:ad044/lainTSX": {
     "summary": "9fc73df75618fc36a130b3abadd2438aa6768958d145a0397250d50e29bae286",
@@ -7235,9 +7212,10 @@
     "ai_note": "8136c886fc0321ac08ed0c6a4183febb6f8a29c3310b08c4c2f3cfdba24e83c3"
   },
   "repository-research:MageStudio/Mage": {
-    "summary": "f2d5dcaca7840ff9a509eba1e0a1bb53a28ba2f5077b77215e3e991fceea888d",
-    "license_note": "59efd7ca55f86467996346eeb82c5772930af3a09827d0e3f44799c8f0c3a7d0",
-    "ai_note": "8136c886fc0321ac08ed0c6a4183febb6f8a29c3310b08c4c2f3cfdba24e83c3"
+    "summary": "0b16f11242eb1556a7d1ded1a9616c2d69eb0a17549b58c66ec9d695c597351e",
+    "license_note": "00e1507f62850c58906b1ec462f487e24f1c0a143c4db2c184c13d8249c8a83b",
+    "ai_note": "3adbd2c723d6a00335d231ff269176ee7b35ea6eb3c4f0354f89e7fa26f77a82",
+    "limitations": "6430763aa3ad957be1229be03dbc426683951a8c8ea82d8a93713c6753fce0a4"
   },
   "resource:game-ci": {
     "summary": "fa46de4893e525f6b98eda47f5ab669485735680b293571464c07bf13e07fcdb",
@@ -7250,5 +7228,1447 @@
   "resource:unreal-insights": {
     "summary": "f8a6ccdcf8ed4d84b9758d779d2a39ff676578c673f191ce26ed529e50601a77",
     "detail": "31da2dda9d63693604a9d0da3cf87024d914e62688fc120cf793e904dbce3b55"
+  },
+  "resource:suno": {
+    "summary": "644eb07326cca4d8577023af029289fd06417367f354a4d468e36a804b5d54d7",
+    "detail": "9071afd61eabb75e23805abefc8d0f2c7949a25e1981eb01d0818ae6598ae7af"
+  },
+  "resource:google-lyria-3": {
+    "summary": "f437d3af81030f5b601787b86b1b55d2ce1d54b71306b138bbd32f7bb711a5dc",
+    "detail": "837f4abbee0d9f17185aa243d535e8c709fdd780ace0677c14006a8a1bcd44d7"
+  },
+  "resource:kenney-audio": {
+    "summary": "beaf3d08411bb6bba1d714a0004c314f28b457bc5fae972633b26f907ba394a7",
+    "detail": "2e76ef6f27898d9dbd24de8a8e7139530088a3eab2445b5478afbb848885cad4"
+  },
+  "resource:freesound": {
+    "summary": "50069fe0a98543217c07d2eb337d21d84b0308494ffa1efedce0867c47f05df4",
+    "detail": "c134a199e5f00d3a99d70e9fbfa229924ca3abc29aaf225564d728c2729715ef"
+  },
+  "resource:bfxr": {
+    "summary": "bc42a442133d6e397fde1cc77502b40e910c54ef5b8c3e9aee0dcfbcc46a0f94",
+    "detail": "a9ba93bccbede31e7002c993ebd461e4ec8ac73aa7dcd61cff4ec4da26128676"
+  },
+  "resource:audacity": {
+    "summary": "e02136defa40999ed1c9aa838841de2dd6afb69bc7d203e4deed25543dd051d8",
+    "detail": "bf390a35c3b60a4112a031df0f216ec55b020ca82c4917dc43cd946701276e43"
+  },
+  "resource:piper-tts": {
+    "summary": "8c32222e98f35d746bd02137b56e18fadf0c5322e6ea91f400a58a3d60bf6cf5",
+    "detail": "4da1e43cab7b5e580199c7093e8d3b689ab3f5355044ad946678ac0a818f6fba"
+  },
+  "resource:fmod-studio": {
+    "summary": "40730007c42bda891c6a228f3077e14e1e4061bb773a0849dbc9f83d67148a82",
+    "detail": "941728acbc1e380887e9bd5ea28f670e0d52d28052a1b3deaa4878fe9315ca1c"
+  },
+  "resource:howler-js": {
+    "summary": "2a2416d8b35e9286723bcb317d637a2752d9ccb4bf5ba56579191b56e7f3a5a1",
+    "detail": "e869f1796e6bb7bfa84cef8c5b42ec4ffd753b26132a74ca4b2ec261d8e73a10"
+  },
+  "resource:godot-game-audio": {
+    "summary": "cf733da41139d1a3889eaec4f6e5bb45dba4e50614508953ed45365f8c594058",
+    "detail": "a33b0b53d194e50ca40ddfe56e6350febd63a13d79ce0fc69abca747b867cc52"
+  },
+  "resource:wwise": {
+    "summary": "fe760449168674e1553639b9b632f6cadcecc7db475261c25c2999ca6af62a8a",
+    "detail": "b44200238695c4bfa350ed8de54e4f51e80eef7843720ebf31b397c8f6c67f27"
+  },
+  "resource:aseprite": {
+    "summary": "045a1ab30c789f8f73039d00c058484a278f69dd0c2def46e5bb048dce0ef347",
+    "detail": "1f3afec675d638b155d42739b604b9b93ee17e130bb56d01466c600156f5b68f"
+  },
+  "resource:tiled": {
+    "summary": "4abc75b922c1a2d9ed101016dd691177088849d06ea8d62279fb3c69e0618b17",
+    "detail": "a6d02fb1bbbe13c102bd3dd269da0409c1d6e47b35e56018486d4bfb1e649643"
+  },
+  "resource:spine": {
+    "summary": "58416f9cadaa48c3c7d3356caa2a6b789b4a1b49dd9aefd6ecfb9271e1d93716",
+    "detail": "f5bc8cbfad9e903e71f2fd47eb2275bc1579dfd2befa87dfbaa23f2fd14c3dc1"
+  },
+  "resource:kenney-game-assets": {
+    "summary": "37e57adcb59f4424f2bc3fcc0b474d3259109cb5a03c141df764136fa6d45338",
+    "detail": "8f6c11b7339d1a43ecb1ecc4d68bd8c8c3d3b0ed03bf27bb60a3abe4125ba951"
+  },
+  "resource:blockbench": {
+    "summary": "1d1bc6cd754575f46598f77f3be7f004b20e00769e05be98c095d0bff9b4081c",
+    "detail": "ba95f061b4c91dbae74baad4aacd1c1868731fb40753d4801aa5497b1c8cad0c"
+  },
+  "resource:poly-haven-assets": {
+    "summary": "e954008fcebe10796cab8272c8f192d1d5f0b4d6ddf38041ba4e7374f8207f43",
+    "detail": "f9605d39b7a483d23de04c63fbf05e3cc71932cb11d594cd922df09254ca133e"
+  },
+  "resource:nvidia-ace": {
+    "summary": "3ac677ee1289854627128a2d13426d2fd464b7a0c646df07ad43f7399edfb626",
+    "detail": "c8f20e706d919525d9817a8e2f28ecb2f467d8805509d1984f67feadaceebc3c"
+  },
+  "resource:hy-world-2": {
+    "summary": "4e9a0a0ca3d7dd10fe102a4aeefa4dbe35d1873be9d72a64ec634675c458153d",
+    "detail": "17651bdd54cf67f5fe546cc7301e2917e7fdd164b4416c50038f579bbd68f5cb"
+  },
+  "resource:cursor": {
+    "summary": "93eab7f4686c977a3cc4b45e4298dc7ebf21f54331947732d915ffd26ad06b7b",
+    "detail": "6c052cd3980b63d69e00cbfef1692afd49de0f58c6da5f087e5c9c505aa481dd"
+  },
+  "resource:github-copilot": {
+    "summary": "6d7659aa52523ae95c3df3e74c194e0ae447835438e938f3415d29ce90cc6d26",
+    "detail": "cd131f9ef4e93db78c04f607c02267b36ccd00334c827995c30eb454b5859959"
+  },
+  "resource:bevy-engine": {
+    "summary": "70d1f1fff9befbc3b4d3b30fd288a1324a567920783a1e388131b590f34b77c4",
+    "detail": "fa9b03f20a76f0f16465738ff9fa197a1c9306ab6acb5acc64e5c12ef2fa64dc"
+  },
+  "resource:gamemaker": {
+    "summary": "9ef62a2cac988186cc251791047d49db4656f4ca1f5dc15bcd6c213ee3fd1c37",
+    "detail": "c439d84b8f432493616c5f1a7535c59c10af26adcb9e9bf828c365f8850a4981"
+  },
+  "resource:roblox-studio": {
+    "summary": "0f21f3de2ad0d094a32b4b8fed82e03d8784f42f7a555210c8118fffd9e190fd",
+    "detail": "9ca5d2eeea2d176d0a6f603108b735828b2a10bc0550f36c25e005b9fd05a73d"
+  },
+  "resource:renderdoc": {
+    "summary": "528bae0ec5f818cda69cd009cff39837c0ee6f085b0e4f7395a598b2c6eb035a",
+    "detail": "819eb307d0a8ba3a3b1d57573f88e0fea3a0b354c98304ae2378fc0676cb429e"
+  },
+  "resource:google-cloud-device-run": {
+    "summary": "4bddbafb2226c5793be9d2fa67e3236f7fabcc397f1539bcaaff766c4ff69aef",
+    "detail": "208bb584999b7b3e44f1e4e5a0690a229efa9d094276ded8146bcb002e2d9e97"
+  },
+  "resource:google-play-console": {
+    "summary": "dedbc1cfbdcf938b51a379a9229e15fcc9226dbdc4fa0507062942e8570e0c9f",
+    "detail": "1a568b6fa8a025b1b16c51a00dba73b49af621e3a48eea167a85b6f241d3b360"
+  },
+  "resource:app-store-connect": {
+    "summary": "0590962dc4e67e7cd33d92309da91a4a0491234542905a0c8295a9f411c3ecee",
+    "detail": "e2731cf53b65fafc2ec43a782799aab0b33f5bebf16c5397f25abafc4357764a"
+  },
+  "resource:poki-developers": {
+    "summary": "035ad07781ec789ba920a6c1a31af4d255fe7efaa138b9616784ae3411f30ca3",
+    "detail": "6dfa5bf70fe5d877c5edc8e6fa06301735e011dde0df35477236364e2c56e6ca"
+  },
+  "example:threejsai-nova-football-26": {
+    "description": "24e70a65b7ab52ff8724b5484f5d22424efedfab334f43f38cea01587af7084a",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "a17843e5b545728b09d53491c2e67fd6d444226f75d7fb390de25fe6f01c1a85"
+  },
+  "example:threejsai-carrier": {
+    "description": "ee6cbb133313a130449935232a4f0173aacb7b6999abde2e9b42b01d558bc654",
+    "aiUse": "54ca9760c50b3deb936abe04109dbe0cf19c536bfd3f9433bff4b046d295ead8",
+    "steps": "7b42405f3aa202920cb414bfc27d8417b0a795d0e3ca488060f44f221634a62c"
+  },
+  "example:threejsai-huamo": {
+    "description": "5ffc7039b47a22ff9f3d50b7e383e169f03f520bc468ff4ffdb3409ec46ff3c8",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "0b16d02efe9f8c33efb5c7924c02015dd8449eec2b98e891faf16ed17352fa38",
+    "title": "221aad67f41c8dbdafeb2a709777baa07e3dc83b4dc75b0ac1dfe6e4e6ed3c47"
+  },
+  "example:threejsai-goku-four-star-road": {
+    "description": "646d30018b8fea11dd70f01aed21d1709b6718a6a71f70b0f112815de7c811c5",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "44737996c6102fbbedb531061fa57c4e5d6e2a9e04566fd67dbd8321d72de5e7"
+  },
+  "example:threejsai-hide-haunt": {
+    "description": "09657117024306c9f018df7594508de1105dfaa7b775bf145fe3e494ba74426b",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "789946a336f83d9f13dcd114f162b22f34932f821bcdc9693089dc7052d76053"
+  },
+  "example:threejsai-aussie-outback-4x4": {
+    "description": "3cfc2e7fbdbdfe407b518ab8e7aac65fc52eb8445a010f2c08f743ac5091d1d2",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "8f5688313c10eb185880fe28e8480fe59f873d35e5a56e7ec05240604da16cce"
+  },
+  "example:threejsai-wok-ing-dead": {
+    "description": "ab5ac95b87f6fc1d5b5ca0f8f08d969e83e9b3fde605af56b3ed343b03dc0abe",
+    "aiUse": "cafe585d4c7b82affbb17695755f1f55f28bcb519a57234f85b52968e5266b02",
+    "steps": "64a571fde96eea58b8bd68b9813a51f6f9b1ffe1113d92cb595fd01fe7567cc6"
+  },
+  "example:threejsai-tokyo-drift": {
+    "description": "852da6c5af8d9c9949ecc3d223767e118fa0ebdcae61652433b2e430e6b63bde",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "715be837babe6472db1cd181cbfbfac6581782a4a5d502fb8b3611900913465f"
+  },
+  "example:threejsai-nightclub-drift-speed": {
+    "description": "876875a4b0ca47cb65dddbe0b1e7f2e88740fb48d1dd69640ce676ac64a43860",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "88c9243910d92974b6dcd3e0458745b95c78d67f8b6429f879599733cd7c197f"
+  },
+  "example:threejsai-evensong": {
+    "description": "084ec60d662854efe26f741ec1b07974a8c35394b143c52b0c682622604932aa",
+    "aiUse": "1e152171b9f82b6838d3988433a0d7f89bc149620e0d87f67118e8d922480575",
+    "steps": "959fe54960d40a6ad387d9526460b2355b4e10cfbd5fa9ad2054216539d5b7e2"
+  },
+  "example:threejsai-dread-district": {
+    "description": "d17347bb869645d74f6737973f2bd5fe15bc9ad5f91a9710f5dfda200462ed96",
+    "aiUse": "8cbbe70671c8ae2c1179b57826c9753a7a1fd1bab819218fc6f36df225063352",
+    "steps": "dbbbf62efbfcd5813c69d013a28f4d3a462678ea0752353dcd1e8cefeb5bf2ab"
+  },
+  "example:threejsai-yardclash": {
+    "description": "c81ca7eb00db93fb83db7f780f9f7c8b8532f2507d93bbb5418433b2fba5a18a",
+    "aiUse": "4ce8197eed0fd7d41c62ff2ed386b2b70fa9744f9a754105f0cf5a1c9be81e83",
+    "steps": "97472e8210e9e9e4726bfe271607122fb14b341fece2ad4e2d6c84a5165fd994"
+  },
+  "example:threejsai-save-the-world": {
+    "description": "2452a1fc70711c18f48cdc724a207261ac2be259fe928515453aae45c69ab288",
+    "aiUse": "3ea08c2e1e6468a5f987ed46f141ef9b6a41b74d716fdef7f390e3f649dae72a",
+    "steps": "09fc6e5e6998fe73124281b1b9384445de235fb85850282ed5a2b8835e50dc39"
+  },
+  "example:threejsai-gilt-gutter": {
+    "description": "c610bcad55a1ae6468020e6066cb5d53597b83b1d40518a16d266f3496735c7f",
+    "aiUse": "0857b2ab4f3b42897e9f26919d7bdd4eba66122fe3964faf62b2996b506810c1",
+    "steps": "6438cf8496d00f6d54bbaa2d0a0d70895f4d7b1aeb9c7312cddbd4c387291358"
+  },
+  "example:threejsai-cozy-lisbon": {
+    "description": "684cd4567a370dee670a7b5fe48ff91c0fcddb03bfae6b0bb599dbae42bc740b",
+    "aiUse": "5c4dcef9ee0977a86365c85ddc54eb9cba6009df9396c4f9585a42d02f888f37",
+    "steps": "bc7106f7bc130b6b9ce29243ae838bacdf7e6e0b39feee610d88c39b39bad7d0"
+  },
+  "example:threejsai-turbo-tails": {
+    "description": "99d4bde5160da0988659729abad0446bde3bfaa71d09a7e9122d130d035bf915",
+    "aiUse": "8c70ce5af5eb71e6cec05b4d9c6e7a297e0b557779a2bab6ca63ffc8624b5b6a",
+    "steps": "6e1947c06fd4a5b51a0d55c55af3e057332de3502b54d8385f31a4d99be1a4a7"
+  },
+  "example:threejsai-coo-covert-ornithological-operations": {
+    "description": "a2a50aca75751e5f49757c948184048518d427a654554448935e1090ba11418b",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "9153ca29735fb067fae0c4b3fac25a7cf1bdda9b2dee4299378efe008c7bc9fb"
+  },
+  "example:threejsai-backrooms-dimension-9": {
+    "description": "05cbee2c7863e198a9b5f05f340fb651bf88473939ae1e87781b819532ce7ba8",
+    "aiUse": "bf8eac904f454e4da366dac71b1cb0d81f3c0cbd3c7fac7b8641b5939f8e3ba6",
+    "steps": "b3b7959a9a5fec694f08679d3fd3f16edd9df42832f426e469193d0ae26a7b45"
+  },
+  "example:threejsai-formulazero": {
+    "description": "4bbc24e1324494df378b29fcb13a9f4eb0d3ef3b6e0ff9918ad8a70518502e4c",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5d90051a63d892a908d982544b343d4950c8d216ce285f3ac7d0b316e2ce996f"
+  },
+  "example:threejsai-snowball": {
+    "description": "bda505864949ad13ccda17790c0cc1791788798059d90bb79c6b81587b079c0f",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "762e65f7821979c1463c32320c9d881fdefeacd25eea433fde42fe85fae8101f"
+  },
+  "example:threejsai-unfold-the-duo": {
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "description": "481c383884eae0851e89a776341e3ad285abef6ffaca26ca6db6d885be51012b",
+    "steps": "3106c061cf7bed8997155feb3d1d32e3ef2630c51a3187da6fbe9e0e661d5c17"
+  },
+  "example:threejsai-pw-learn-tokyo": {
+    "description": "e8bdadbf766ccaa88590fa6f0169d0d76d7e24d966cc432e16aab37bf229f849",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "0a983e8faf5738fc6e19c5864650bceb83c2adbb209a80ee9e415f55043106c9"
+  },
+  "example:threejsai-bounce": {
+    "description": "1bb17921d02544179f4b942fd9bfe50d0093439229b5f1eadaddf80eee52d18f",
+    "aiUse": "70821575ee3200b6b70db362243034856d29728dd00b3056b10ae99ae80486ec",
+    "steps": "2527784d0899f49e88476253096620a978958a7a569716cfa654fef7e7e5e438"
+  },
+  "example:threejsai-skyshard": {
+    "description": "59d07a084d0c4fb64093d8001cfdb0eb99b6db4b61577cf1492e0ede52935740",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "1308791d86236666c31272722afc9917650fb2515f3bfa2dfae0cc61fc7c1315"
+  },
+  "example:threejsai-spike-gp": {
+    "description": "ccaab479b256dfe99e14839b5266b74622a62bfee806fdee7ce0c569e560aa36",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "1d6447c84ded9c8d4461de38ad97534f34ece3f84aa21780adbdc534c364d3f7"
+  },
+  "example:threejsai-dino-mall": {
+    "description": "fc1a395f840185f9700989cb37d2a155d06d035ce0b5b7fd2f00beffde5f1e3d",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "2c1f00fbdf255b1739a12d835a915b888a90b49855f1d4fd49822054872a7c3e"
+  },
+  "example:threejsai-donut-maker-3d": {
+    "description": "92bc66344f3b22a41c8ad2f93dbfde9e67bd4271cd9861b0133f895b974548bc",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "608772d31ad4db707bd13149a8659ae64c70eea3c64daeb240ed36a14fec3ff3"
+  },
+  "example:threejsai-hanko-uki": {
+    "description": "2fc6b94db41fcbaf8ba9fcdf63454b743b595d73b99fc255a524cf824eacc1a2",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "ea1c7dfa69f713907af8b461317a9ecd1c75749bc90ba693b614934d91d169a1",
+    "title": "aed630e096801768d345c652889e7f06dfcd4d95f9f1651cc1e3c209c931744b"
+  },
+  "example:threejsai-saury-deboning": {
+    "description": "95c5f8a3b8d9989c698a6cf5adeb9029c572b52bc13a3abd10b510c8fb1e7ddc",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "8254b1125a06272aede51b37762768f360ee6683b55389352e034e9c1f25533c",
+    "title": "3719a9cf0d4770beea66ea3a6282c8eada71ec0ccc8a290cd40b783d0d7f0a90"
+  },
+  "example:threejsai-kappa-factory-boss-sauna": {
+    "description": "9fae70d0fc6edd59e43a7c51ebe19d2b091f3e8138f0dc4e4b136794679d7c11",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "7e2158eb14d5d7ff6e0217fdef3058f9211504717ad6faef4051bb0a007ddc6a",
+    "title": "8c332430730435cb40f111ea74410e322491a4f79be1af24368c580897189cc0"
+  },
+  "example:threejsai-tamago-kake-gohan": {
+    "description": "03a0639c55ece2a80bf16ca665ad61807de0808426ecaa45ab5fcddd57e27b67",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "adac8886d621f3a1636adbbb0fbe419db8bacba8e1e9618262348010f2bfd959",
+    "title": "95c56d3de549311065f50dd3d80801eefdc2f627cdeeac23e318e881b965c179"
+  },
+  "example:threejsai-daikon-mukimuki": {
+    "description": "5fdeffb37eca09a97a1661cd92df67790f9d6b543397ca2215c9a327b3747d84",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "e9a87a1cbd5a038ba383ebeed241f39910f53024d14a23dfa6499cb6a4fc2763",
+    "title": "5ea7f633b0925130fe967c1d1343a4188eab1cead6e032d0c2af8b66523b5d92"
+  },
+  "example:threejsai-pancake-axel": {
+    "description": "b801cdec5b2162aad6f1e77e95cfbc6e65afa9b35e4104c2c95d5e29105233f4",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5d6228eacdde463bf2c8b8597dcbb24d6c65a2ef5d004a230d5c41b32d20d8a7"
+  },
+  "example:threejsai-hyper-kawarawari": {
+    "description": "4684b255744e0fce881c7ac699467c0d00a0fcda142249596850263f87a1fc2b",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "57c59a686f82a8931fe0fc4b52591c10e43bd8981ae9a4df4a82088314651fd8",
+    "title": "85ad2e6d6f28d65f4a21e193f6cc38723534a2eb94c5e8233080bec1e68b92a4"
+  },
+  "example:threejsai-the-thousand-plated": {
+    "description": "17db0de840472f5c1c5b5c89235524470110e491182d52fe14b722945b487836",
+    "aiUse": "78e0ea0a7943f5185cb027b4712feaa156e5a69bc96c26ba993c325e3bc72a14",
+    "steps": "07d99e12a0df0832fd8314e42f294c811b97c296a14e849ebd7b285e6dd6e8db"
+  },
+  "example:threejsai-pizza-making": {
+    "description": "ab18a702f67a239ac318b7e8a04da44eed6516850d103fb1a35a192dfea5d05f",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "46e66ad4e75683ed3a47374e2726df3d310fe6aa49390b09d47420670e579265",
+    "title": "1ea7aa2036ee267d6abb11fcd4d3113a6a419570e724da42494cc4b27c429724"
+  },
+  "example:threejsai-hoppy-pogo": {
+    "description": "41ea5a7d7e0d8d81cd8706a6e1a3891a8fab543c3095b7e91381329479bf1b2d",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "3661f093291eba603ed6929147da019ef0abe47978ae746d6389cfd6e207b32f"
+  },
+  "example:threejsai-elderwake": {
+    "description": "674760e45badf04f237cf3183f2ee931f0b6c052e6c47021a75e0960db1b5e72",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "a3f700254e81f224dce6b855b814b354bd7ffd6a0b71afa68bfcaea94a1a5b1d"
+  },
+  "example:threejsai-road-thruster": {
+    "description": "0b120ac3a5bb19d48883ed5553645a72306349008065530d21b9b419bd814444",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "c226276b67b0ed3349e371fd8fefad996248ec32d71e841680413ed8f609a193"
+  },
+  "example:threejsai-slop-singapore": {
+    "description": "27d1dc8955b3fa3687e0670e820540e343b8db81ba553359e3f584da3ace6f7a",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5d2bcd1733a24a25d4b656de7ec2bfbca60ecc7badda6545ddb98a9b6237ee55"
+  },
+  "example:threejsai-flying-car-simulator": {
+    "description": "0432cb0ef8bff4f3b19b813ab7cbb2e3f04fe0fef2ab223944b84c6fcbb9e06d",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "ef7625cf3bbb5cfb2784b73b00c39a790e75832b67268dbe774dcb3b4b460dcf"
+  },
+  "example:threejsai-street-racer": {
+    "description": "32862d8363720acdfc6a4c97fb4759650a0216ca3e7a9e457ef5272e4eb45ef2",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "67cedec374a61e327a7bb489e15323ec5bf443d71a3b1757852b09100cb60feb"
+  },
+  "example:threejsai-zero-to-gone": {
+    "description": "83113958882bd9cea81c5d3282ec2b1041ef38d24b9eca1dd5eb241f9c76e0b4",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "c12d41a09999a129c946c99fff50b2e58421013a2ad7d4427be589bd1ce9b116"
+  },
+  "example:threejsai-overfloor": {
+    "description": "7db10001d666fc7094b51d8f2ae2738d8a2e76dab0518ecb0ec958d4c3c0be46",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "7aebb134cec603152a71d01777841306329b23deea94a7bb14393de93c73ad01"
+  },
+  "example:threejsai-tumblenook": {
+    "description": "7fa5705949909869fe8ca0031c6761cd7f86bc299d4181c774632f0adb7322d7",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "0dca568984bb94a59f1ffc47d2f979fc3e7e086212275c09d160178c1b6d8dd0"
+  },
+  "example:threejsai-kid-goku-beyond-the-clouds": {
+    "description": "f40450490aa500ee108c667251528bfd3fa6e4346cc1a9b4e276592c6d230016",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "0d123328c276c799f7070dbac4748460613848ae612740edad3f2ec53b86d3ab"
+  },
+  "example:threejsai-drivable-car-with-real-suspension-physics": {
+    "description": "673a995db69ecbe7ce204968846854ec216e3b3df868c47200356c3b6eda4c3e",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "826077562ee8c58863379e432d4cebd4ab81a940cbd6dfb6637c2cbc2fb1dc2c"
+  },
+  "example:threejsai-eastside-drift": {
+    "description": "e4ffaae7cbea8a8721f124f00a36f18b1312841654bafd87372d1a0ea4684b69",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "dfdc81465d0b973051e5188d6b703138ba5a55593e333acd06c663b5238785ad"
+  },
+  "example:threejsai-learn-to-park-step-by-step": {
+    "description": "97ea04a4892eb0374c3e69dc46b81a768546278d4de0922a784158cbdcf54e87",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "d78afb653da12be7c5d1b7f6f7b84fe68cb412c4423651c5a1420d6d9153e971"
+  },
+  "example:threejsai-turkish-ice-cream-3d": {
+    "description": "bcbaee6a0a29352d2ea67b96c94af5f374fc85d68e1a1c31a4c7251599a4a6a1",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "8c34ac935944f9848c267f0fbe6e4f8e76092dbdee2a1abe28ff70c4ee29e271"
+  },
+  "example:threejsai-bitumen-reborn": {
+    "description": "794925b33c7e1417ed7a726d13c08e28fde390e6d33a2b21f401a48b429c0212",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "4ca3f705277b75421277b60cebc2b3792bee5a1a39ddc5156554e93a24c275d4"
+  },
+  "example:threejsai-high-speed-pursuit": {
+    "description": "832ce8448f464a5d4d3e0bb48cadbaefd5aa534ab2bee15a2afe4530d461b1b7",
+    "aiUse": "181b335dd44958b73378b82a7c5d105c24f255cd1c2a7eb4042e617f9ecca622",
+    "steps": "cd0c29f9a7120e74eed326535c92319ad9d2519324494e99594398baec16fa15"
+  },
+  "example:threejsai-toothpaste-tower": {
+    "description": "b35d46ce64084718f7493cff43ae5a1b86e6e930250da02d2a64508fe3e15db5",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "45917416ca89f060194e6a895f5885c5d3082a5fb50b0dd2477c7afa8248d71a"
+  },
+  "example:threejsai-project-endurance": {
+    "description": "25eb62c9799f1fb20eccce5d14a1af46e4877d0453fd8e955e65d46df93998b3",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "8064ad6aa2b1ba013ba0d2f440010c116593ca4c9264fdc69a10935865434fa2"
+  },
+  "example:threejsai-the-inventor": {
+    "description": "be9c8cd3bc03a5bb368753139afc5f9ad650ae50675ff52aacc1a8cf5cfe5745",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "784ef1bd32a4a99e2fdc277a2009c2020425826311239b2637c243093fa77c09"
+  },
+  "example:threejsai-clip-clop": {
+    "description": "8c43b604d1321749aba17ca3c6555433994d6c35276bb290d1689c138cb99e4c",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "8bf42d35c9de6c76c362670b667ac53b89537564f3cffbf61f7e315f3c2c30ff"
+  },
+  "example:threejsai-lost-marbles": {
+    "description": "1974ed726abdaa3031a1a9c02a31140ff68e3cb941dfa2a0e8c111ba3fabf9b7",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "09e4d58178dda90705bdbed0e662664f175b6afbccfea18d17bdfeb477c214b6"
+  },
+  "example:threejsai-floppy-outbreak": {
+    "description": "ece164a8d3cd3df7f59a5d1984eb58821f48fc9b87d1be3581cdf86f52ab692d",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "f79cf860dea47df97b294ddb273ff31bd3947b08ea6053637608a888486c4352"
+  },
+  "example:threejsai-zero-g": {
+    "description": "cf8987f1f80b30dce423412e2761d4758d3534aca21a18816bd52e640ca319c9",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5005a310222bbdaad84668448bc011c079853f27ee34fd0d1e2b2292560e42bb"
+  },
+  "example:threejsai-test-drive": {
+    "description": "2632b75ca10886dd06b448af366c283d6385fa915097c64ac8823517ebf28d09",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "29e56f8491009cea3a56010c1ff561d08f75f68574acbb33e22d5fe2c24b7780"
+  },
+  "example:threejsai-party-bash": {
+    "description": "53a5cd23cb1b5576b5717121c011a16941b4a2701b6e8fc5272aa462170d8f18",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "f6b2ab0da6b31acb78ae0f8edd0377561e5abdfc58912ad19847bff8e8ac4930"
+  },
+  "example:threejsai-roadster-stunt-arena": {
+    "description": "42e5c67fea1221a982d5c5a6d9d1b45907c522b2583d1421cc0eb626e98f3cb8",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5634961312bb3480336469c230c1abeb14f1c80394dbb392b2c1190685aa2be0"
+  },
+  "example:threejsai-the-last-era": {
+    "description": "3f033c3cf9518222567f1d7bfe9010360401aeab0fbee9088ff8dc62539417ad",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "d60fa564c8dd7520984452c89bbaa487637430eafb47dfe9a889df58002333ed"
+  },
+  "example:threejsai-fluxar-black-orbit": {
+    "description": "cf32bc4ce2be55979839f90d9fe9d7feb188a381300d7dbeed8a0cc963c36370",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "13f7b8872ba9c849583207c7b932df4da8d871b32308a9caf999aa7243601738"
+  },
+  "example:threejsai-planetary-defender-nuke-edition": {
+    "description": "d3e25c9fed9739478746f36604c724d45b25482dbfc987b44f637feb594cec5c",
+    "aiUse": "e68241a71015600c31b55e870b0c1f6a8b768f8bd2fb45d95047f7a58aa2550a",
+    "steps": "2bf8d7c6a8b0a63ca8b86c9a2d8ebfe1f096be2fb4b8c19630bd4b0e004f2bfc"
+  },
+  "example:threejsai-custom-robo-rainy-night": {
+    "description": "d690b95db338578ff7cbbb1c7c0aca3ee181e570677ab684e1c33b1670b9326e",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "27f8f22431c3bd035d8eb6b47a9ceddae5071848cfcad3159f7c0bdc919b67ee"
+  },
+  "example:threejsai-no-time-to-waste": {
+    "description": "f9036a91961ae6662aa69b3a77ce0efc67f1ec99c28b087af7cab48eb89e8d7a",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "a830599dcd65430d817ce05c816787ae393311aa740003864a5ed849b2d47082"
+  },
+  "example:threejsai-operation-elsewhere": {
+    "description": "ab1cb1fe42b3176f9a3bf43922703eeffb2acff57888accdea6b1ba5f7a33a9b",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "dc6b566c5792b3c2cf6d2ad576d28ed03b3348167c6d378bef1daee639445e29"
+  },
+  "example:threejsai-midnight-apex": {
+    "description": "5020c445d7d3f6c19a88e05136d6865e647c3f018b97616b401c540ea7620a91",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "6f9f8d78bfa114f5668fe97ced1e5c9792ea007067c1ff12351b5b718ba0eab9"
+  },
+  "example:threejsai-aeloria": {
+    "description": "aa48912157c1ac785b76a3505aa2baee208aed71a9e19ea46f65b9d8b8b7edc5",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "f9096d6bb290ca5a811fbd8f94aba785f4dc52cc713e5b4461b4e9d4a17ef2e8"
+  },
+  "example:threejsai-train-driver-for-kids": {
+    "description": "5f86d320a9f153c6c9e5574365f4ffbd1609898016d296ac4f364988d3864fd1",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "25b06169be8bc650985303e712298845f88446eb23980b4f4eafb51c720c11b1"
+  },
+  "example:threejsai-roboflow-fun-motion-arcade": {
+    "description": "9cc98739642b50106174ffc46131a386fc757b80409a611c63dec1870d38b804",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "10331e633d9924e1d08ffb15ee799ea62fef192a48522757db24a6f2da7e71fd"
+  },
+  "example:threejsai-new-rad-city": {
+    "description": "a47b5353eb7a9c0b94356852e07a7a2b46fef9eaa9c5cb6e983f637927e8844f",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "dd7ee2441fe1b6be879194ae1e15c96c065e2d737502afbf12e5cfd0c43d26da"
+  },
+  "example:threejsai-freeskater-io": {
+    "description": "28f3906df01bee594cd4614a7ef048b0fd306abd8dd062987eea6230be2e92fe",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "0056b1ca2703f5c73944ee5108464e0341a65f293a94b489c5b04c3a703df3eb"
+  },
+  "example:threejsai-rakugaki-fighter": {
+    "description": "0f589d6b254dad88ab99f2ea96e66a2dd09a42333415c22717f5ff10f369ca3f",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "000dbe434bc0971f3fb40804e64a34d845b3f7a25ee570e1cff8ced942065b5b"
+  },
+  "example:threejsai-psec-99": {
+    "description": "5f7a10b078c8ebbdcff7568c3316544fa187b3efa41daf1d0d2ed11f8539c7da",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "c857a4a8f8c3b43ec310b26a8f4d92472d09503e77d73c83a2c4a219cf0cbafd"
+  },
+  "example:threejsai-glassjaw": {
+    "description": "8ae1e41559ecd2fe2ad8e9e0ae26fc2f1f293e83436c57d5dfe053faeb5ebb7e",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "6f7ee553f707420353bfdbca94340ccd06b0cb630b3924c36aac38f541b2cf61"
+  },
+  "example:threejsai-acrobatic-train": {
+    "description": "2234354ee133a43127c10b2fbd9b480754f4ecd68583a36f0544a995a64ec6db",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-meatsport": {
+    "description": "771c9853cee74f1af294b25c5596bca80ab82d1615ccf0e2fc0661843500d175",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-kingbots": {
+    "description": "e3b82c510236415476ca1a3f770ae2f5d7795c68d8d06634e9ebf6c3d49451c6",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-night-courier": {
+    "description": "1e77fe3510c6c473aff5f80c261c600d1b961e07dd0e8ba1f4f2da9a73624328",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-gyoko-drift": {
+    "description": "065f98219f3eac0c92a429588d037db602ca3818598d5070dff60fac60da89b3",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-tonten-kanten": {
+    "description": "39548f1bb5cf41a2da850c7929d9d416b8e83a0abf080c802e89abf739eb297c",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-crazy-clankers": {
+    "description": "6c8ff1e71c9b0390391457d6fb3cb0a11a737034e1992768dc9fc926464759e5",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-mice-hockey": {
+    "description": "87226fca9e070a992c05e7fd70dff8be16e9002696f13d35443e682b694b81be",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-demolition-derby": {
+    "description": "19a58370e2b8068f18032b37bff613ebb112886d523bfa258f39295af6b04f0e",
+    "aiUse": "01ea8730f50d49835005db92c60ec7d30dbd0618143508fb3899a5c7012e8a5b",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-hitch-park": {
+    "description": "3df1e7e5fe418255facf460533c5ed9259d3db7a9b8d8f514b349654e89a0bbb",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-threejs-punk-drive": {
+    "description": "d3a72043c9c9964a48bb5b8066ebe74230b3863d1aadda8028fc1c5c76cc6d58",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-shirokuro-tennis": {
+    "description": "a9fb4f68bcedec77e9f11f5f4e47ca417693aa224bd4161d07e660d0995a0b74",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-voxel-city": {
+    "description": "b094540cf33224169ecca6c2448828799bab2ec36cab6f31c06057037f8e4d6a",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-threejs-cafe": {
+    "description": "eaa4b1bc531e8d4457ac1d1d6a7e43d58182685fb01d83c2f737fbcfc9e41b4a",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-wildbrush": {
+    "description": "7e971eb85d9820017658ce682cf21b5e97ca90ac3c11db8c8f5096ab8035464b",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-claybound": {
+    "description": "cc63434cf907a4475ee547f76e7ca059071eb1cfb5070fa5fb67055b01a76569",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-databallr-iso": {
+    "description": "efb0422e62d0c61dd302cd736644499b5ae944c829c4ded5f5a3fa8ad1f701c8",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-opus-5-5-nba-2k": {
+    "description": "75ad196d92f5b8642915b074b43bed53f8c7dc91c26973d17e5487856ca01d7d",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-emberglass": {
+    "description": "39db35641fc300f3e7404dff77a07313cbcf2369194d45bb59b155f348138e63",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-3dtd": {
+    "description": "9d8ab1cdf614f4d73f8883c5eff15c342e1332e7cf82ac6b44b58682e6bcffcf",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-golden-hour-gp": {
+    "description": "903374020dd65b54e59a2f4d78f1572010bd101c4b5568bd4aae09ca16359f9f",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-polyverse-arena": {
+    "description": "bb7686a338186782b17924ffa6567a80d896dd45dd96ec97553ce4455ae7cdf4",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-survive-10-waves": {
+    "description": "b6c1a455dc0453a48a5f92301833fdff0254ea28154497ffaa7959541abc1b08",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-crumple": {
+    "description": "370bc5f0d2f64187bf9507b182a9ec8d1d389a240ae9bfe509e18fca11995e2c",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-nordic": {
+    "description": "1278118b6208ab557928532be9815bc1cd79c0059bbf07d0b063c67ba9118505",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-vibe-basketball": {
+    "description": "10aaf244bf1998b81b0e5adc8525ee2953ddf929652b942592e58c25a427b859",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-frontier": {
+    "description": "8a43ab129c07c3d807de3f20ff574d008cf0cca48e9f076cd7e46f8fcfe94df7",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-off-road-earth": {
+    "description": "5ca56b499078fb39a9d419654a5ee5543b6053de09502fd8cefa6bc4a32c29a3",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-cosmo-arena": {
+    "description": "71ec9b807e81d6cfe72e941f7886ac06a3dc072e91ca38aef29729d74dd3e450",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-dirt-line": {
+    "description": "3e1be253dca0fb35e98412958fc8755144b6520407d89308060e0265684ba130",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-hard-road": {
+    "description": "1b24841630ef6620d8bf8db28d0ba2eb94bb3ad7b593e835190bc4b889315f66",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-metropolis": {
+    "description": "13a8c7434b33d1f8a043151077f4deb9094d75483b5b44dfe2cefb9565ef8c68",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-skate-dog": {
+    "description": "69262d644de2eaae5b327702152c4cb557da32a4b63b8e9be8e3662002b0f352",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-water-ring-toss-game": {
+    "description": "e5f6b2b9fcf3d8fccb018cabf60535c24a25eca6a1b82ee932ae6df93dfc4544",
+    "aiUse": "1ba1d086e022b39493615fe9c080dbdbb70f71b38f219b2c1debd7b0937594b6",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-skate": {
+    "description": "7175042434f3b3f5d37cf256ea5cb19fa177b69da5c84d8a70564406e3f5d099",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-euler-grill": {
+    "description": "102e4c39739d6d94e8f02a349108092e4d0af794ea11816bb9be93b931580ee8",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-saasopoly": {
+    "description": "36cce6953a2972d1e5e14ffa19e67e21a12c0d0f1d51bcd04215c49181435711",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-sky-fang": {
+    "description": "bb9f61c9386151d3860ded364cbb2c5e2a4c2de32bb4da1ede5ac6cc52bd20af",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-wyrmhole": {
+    "description": "5d024a728f32e0bc5d3692613b368b5c0d4fb36c8bd56476a1c9bb1decb92486",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-herbal-space-program": {
+    "description": "d943d9e4dc81d701401888c26e48f5af4223646973cddbd1b4209d58649eb0b0",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-shiba-dash": {
+    "description": "1280cd55df9ce0f5d156c669dbc2b4b900acb024af6c09be8b5272d641bcf915",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-mecha-redline": {
+    "description": "9e5cf77d00632493b74197e3ef3c20a72f86335ca5f9d2a8d70c46f93b3dc78f",
+    "aiUse": "127ade8e8d55b3c11c0ed472fcff0f8fe084190992905e27d0202ea1343f57d9",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-skate-c478c96a": {
+    "description": "8795478af0f1f08e2fccd014b52c3c53ee45a140871ca5efde557931cf18069a",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-barnyard-defenders": {
+    "description": "c1aa2e35989c6bca499b575920e5221511b5171565ddc119faa7c3b2bef2d30c",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-king-s-gambit": {
+    "description": "468668d5849944bbe4b18d2e61b556ff6fbefe43785d01efd229c5a2f5d9ddb6",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-pileup": {
+    "description": "59897a04e14cedb1c64824bdab12977ea075c22e6047936dac23ba5c007f240e",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-descent": {
+    "description": "4a78ff77e9c82cd9add766e7138fe67b1a45fa5c3e95607639077b7af1c8bb03",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-ink-tide": {
+    "description": "342e5ff5fb7b745de9c42a7a8e4de9b8bb260db8c8e56ccfd798ae44a6dfd0e5",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-lom-yen-room": {
+    "description": "49eeba886ba7b33418ecada469855f01687e1482ac3a99371b1e40618a4aac1b",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-speedracer-horizon": {
+    "description": "0f120eb5a3f97b81a314757d5a0423d876e9e2cae97dcfd0900d0e653b304471",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-kart-royale": {
+    "description": "50e08c2ad447f0756950772118c80ed6a844351fb44424b2e92048221c994dbd",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-starfall": {
+    "description": "469a6ee4fd9b0a7b008d1a894d69d4aca7ca11e2978fe0a28db319013ccb301d",
+    "aiUse": "86c264317496d527ac53967ba68568c1211e29d0eb4f53ba908187c44e8f854e",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-operation-blackout": {
+    "description": "99d2ceb5dfe8d586cc6e2907ba0427f35f2eff7ff31fddc2476bd7f8be2acbf8",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-rocket-arena-am-will": {
+    "description": "ad8a5c2bbd07161bdba644c31cfb58b5feacfd510cc8579c411cdebbf42b938d",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-lagrange": {
+    "description": "3f9df883ba5ce725d3b20de393114a182eb5aeec48e9149f5dc2ea19c5dc2700",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-voidfall": {
+    "description": "e76eadc34b2b1f57dc33992e58a35342fc0905ea4029451aa3f618722f6f4f3e",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-hungry-manhole-game": {
+    "description": "b9aa800f37d5177ad24c5b3eeed9a3d153c465f5aa91b15be080b1a2c3dafad5",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-phantom-ball-world-cup": {
+    "description": "73bfacbd9526b2685abb099f260bb691d9a3d6026a6243aeda5b0eb4b444a1ad",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-gravecrawl": {
+    "description": "bdb6d9529a2bf251739b203e945107aef82818deae4ea7b6f4942b567a3bdcd0",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-sorting-balls-3d": {
+    "description": "dbfd7414428e54cbd7a1204c52dd39f13e1bdba4c838139e1056e745c8cec815",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-sector-glow-cyber-extract": {
+    "description": "ad752a99752e034b4f85757a90b3d661de01d5966c936dfd1ac7f3098d93e007",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-paradigm-shift": {
+    "description": "40ced9e0af7e20ec9a6f7ade89906464141b80676a2852f41ecda164446c7f7c",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-klotski": {
+    "description": "5f8440ef8349643ddd45e51c63da9685405367eee1085164232864d4fa447984",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-cybertruck-madness-98": {
+    "description": "59cdf0f6fabe4ddb5f0211b2d6be504898ad2caaee7a729f94c57c340a43a3fc",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "0d2f65d4fdb389fbc98a4fbcfa56e49671d1b903fd809d9f6bf8c580afd66c7d"
+  },
+  "example:threejsai-cosmic-velocity-gyro-control": {
+    "description": "681a062111ac28862b8810f56000fe6e12ba53cae46641f2a308734636899fb9",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "a0574e0c27358308cc75cad2f43d14b9ae9381cf01e5e96d4b809749a8585ed6"
+  },
+  "example:threejsai-ball-sort-3d": {
+    "description": "15ecfeb9cdbb72e7c45795d438e94783663ccc1e2ee6629d8491dba4428055c4",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "6f84fa732367ea19edd7353f3ad2d53c45507fe4fb2da442190a7d2bdbc7413b"
+  },
+  "example:threejsai-swapshot": {
+    "description": "33f94b2f842620d1d7028487a20d4c56579849731d10ee6a0de5fad007018f88",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "1e0101e583be9fc4717ada011ad785f6083685f708b23be48589e925d8f2b612"
+  },
+  "example:threejsai-horizon-drive": {
+    "description": "11a7d102bccefdd85b6c750b9e941e4cdcc92b22d25f765993b405a8b485a549",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "e389e9e25d44f69f33fe52fa33055107f13a157821a4310707245a2d1683b9e3"
+  },
+  "example:threejsai-taken": {
+    "description": "d7784371f134c0f06129dd8be9014a7216e8a1632a8fcc60f9df8eedd9ef026c",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "e9ec46e05b7d555055d764ac942bcf515a005808fcd02c7e19db6b5c01b12c79"
+  },
+  "example:threejsai-wenware": {
+    "description": "f23946946011095903bd0ef5708a280a5fa48b3a921079f87518f2e04c9c0ac1",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "f39b8a8941832b53e99a06ed8d6447c0e5a997d5833ce79e6dd250c328f4e02e"
+  },
+  "example:threejsai-beetlejump": {
+    "description": "4341cab79318c905e598cf3d5c735f821bc58dae729f0f920b663b6afd382588",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "f5b1ea4a888a9ee5cdb0c3ffef837fa36dccbea859e9ce1d84b6169a5e449eb4"
+  },
+  "example:threejsai-messenger": {
+    "description": "cf937c152058c1093a2a3ab29d14f593641de44eb9261756d781e14678b20463",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "419a59159dcfb1d533427d288d3587cae0725a5008d3cc9d563b6fb6d3c0fe5e"
+  },
+  "example:threejsai-neon-siege": {
+    "description": "f92c270fc529bdeddfbeb6292e3cd1cd7ad0ceda6cd5ff07b5f98469d5e6e8e0",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "839e3ce11b82bc1e57d4193debdd2b79c1f0f80433935cf1ac4895239287c56c"
+  },
+  "example:threejsai-tide-singer": {
+    "description": "5273808c5d5f123510f47e4c502e3a69c06edae4b139b1a4f3b629d4aa6bf7e8",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "4f27c745c9dd69816504c0399d22aeedb4439ec8c82062d83706f42c8787d2a4"
+  },
+  "example:threejsai-golden-goal-2026": {
+    "description": "5d2dfe7cb4799381e8c49773950f4879c0b14b2307a14ff28737dc83c396749c",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "8df44558bdb9cf30aa2843f8b0aae034408a6ba08267826e80e9c736a9b151c9"
+  },
+  "example:threejsai-starship-dogfight-arena": {
+    "description": "c7acc8e73a682aa0fedcb5e2bb8027b10ee13794ed8d2321a30e5b1eaa16115b",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "3b992fa76b928607189ce45774a7551a7cbac52a8311de02ce5cba1585cd8776"
+  },
+  "example:threejsai-xarena": {
+    "description": "63616e2a6e0e3911fdee657ab783deaecfef4c2eb7961cd0e7d5e807f6386024",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "845eb4b05d7cc3862b914bcc848965aba1a9b430d4599042755f37db307b53cd"
+  },
+  "example:threejsai-vibefall": {
+    "description": "74f8dd466d10797a96dc059d88c9cb8f00eb02abd35feef1a5477e8b653aca6b",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "de73ba8c35db8b78b89ff6c72940ad60559a5ba480559f2380130a319e76cc6e"
+  },
+  "example:threejsai-hotlap-f1-time-attack": {
+    "description": "f851b78abdb25ec4784721f1f4eab3b8c2bf6fed9e002f32ff0936ca4ecf5979",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "da7ff1b3bc0fb4162fa7e7d67d17ba5e0acc8d001af2548f93fd7e26bf93c1d8"
+  },
+  "example:threejsai-ace-breaker": {
+    "description": "8575c1b2db36cc8f7fcf884f819051dfa6f4d497d703f65de2b8f6b40b45ab06",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "89f5d98c5001c77520c446145eca88d05e161bcb2b1a581afbc19fda8a544f28"
+  },
+  "example:threejsai-water-toy": {
+    "description": "f3a03e0395e3d834bb9ffc48838dcd3a8a975abfb4b7475b0ca87b4d4546a583",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "3a4ca07f8ee4ea6b9e5c5e242aab0cc3657faa7279efed866e87166214a0fb0f"
+  },
+  "example:threejsai-three-js-descent": {
+    "description": "a2adbf46a1da4c8186d3c8b6f2e33f4e4b96f39596de6d6f432c46b2b182a920",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "6c2038d242ee6543ac823d2fd66816bcc7757ef85b5de6dd6ace60033cc5caa6"
+  },
+  "example:threejsai-darkstar-fury-evo-i": {
+    "description": "b042025d1752aead2267847d97fd40bdd6dfc5fb4df1b3db43fa14f04cd47a77",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "b50492777a2a34cff261158e9422c962ab28ad2d981cb35177bd7f372ccee1d7"
+  },
+  "example:threejsai-trainmania": {
+    "description": "13cfde8c23d682aa9989ba0969cc4c22ef8d29803cfba0f5b075b98675afa15c",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "3bda47e1b7425f002c5bd03c3f76b60355b43486b15ef0c6b5fe8df293ae30fe"
+  },
+  "example:threejsai-a-little-loco": {
+    "description": "b63383ba33ff1db40417110c3ab7d4666478acddd8766ac38f6fee09886e6b83",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "d171dfa62f68de0aeff15633b200e601c89860f615df7e56cc9003ff9b52bbe9"
+  },
+  "example:threejsai-floppy-brawler": {
+    "description": "4811a927dd3f4a8557006fa8122c1d9b7c51314611db9cd7ebcd326750572427",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "7f4e0fdff94d4f369d9d757c26d89e4930601937b77b4c0c371297c7047d37da"
+  },
+  "example:threejsai-starter-kit-racing-ghost-replay": {
+    "description": "fa109b91543a9c63600924a428fb4e1ae0c35eb3017d59b655d5a459ade689e5",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "13bfb2eb1ea0a005619a1843a3a14d59101c16977d7de82ee2d708048139d68e"
+  },
+  "example:threejsai-waifu-mercs": {
+    "description": "a5ded3e27be74f0872f1472f2ec20fc368153077dc31add00add8229bf0b3a85",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "e967a84e2b487761c49b502aa9f3db9e726e6060984d65d8ca77df395c841390"
+  },
+  "example:threejsai-not-crazy-max-wasteland-wheels": {
+    "description": "57038222700752bfdff75cbde19127dca77e0971eaa558b6ea0e984fc3966a54",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "a5133cae0d6f715533f9879f5b02e4b7417d1a26abcf6827653db5af89615278"
+  },
+  "example:threejsai-nutso-cab-o": {
+    "description": "6a4974772a943732335a3ec0e95365b6da029f1612a0ebb414bbfeaa401ccf75",
+    "aiUse": "c3682529bd3910d6c60a8dce6af3e71aa323897c4285563d58dce6fa2632ba6a",
+    "steps": "eabaf530759a9d5684c6d98e1c183d19937c127a9bf779f6f2c94c9a2b22cdc4"
+  },
+  "example:threejsai-copycat-one-of-them-isnt-you": {
+    "description": "0adb9db3b5a0f1ecec6c037ab1847fda0a639354b51b16382f00f17e79fbe392",
+    "aiUse": "68c3462349a3260605835a6ec1d8e2afe471dbac11e7245eef4c0e5aaa302789",
+    "steps": "4e5a85ddb3174def7ddf0b5d89a9827d3bf3072a150f0cf0680e2265e9b7f525"
+  },
+  "example:threejsai-ashen-sanctum": {
+    "description": "8317c2774b9fc475be7f0594a27d2aa40309a6a6bd43846a38adaff716d0c3c5",
+    "aiUse": "ebbae9a01bda436693f8ca7b9b1c3ef67422a87396ba7270e5a11fdc3de06346",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-build-the-cyber-daibutsu": {
+    "description": "309ccb8d05d06e630a04b5e069aadf4ca76817c8dc9bc57091c546d0bcaf82a0",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-tree-play-grove-defense": {
+    "description": "a55e1775830c5226e20421c8a70f1e8814ac28a8ecaed43156fdffa85b43d9db",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "70175ce1f6e279e17a0d66fdadd2843985e2bbe69854279a5c71658b8889709e"
+  },
+  "example:threejsai-roadster-hours": {
+    "description": "8518e9974cec10d76a5cac21326f3739dabe6e8c1438ca52cba11e7e417719be",
+    "aiUse": "91d5ee21f775485bc9b1c894ff299e1106dfeb078edc57b3a4f913ec62655e2b",
+    "steps": "e3adc65d1efd04216010d0bddd3715792f228b27c0d57b986b5a002d15c9a372"
+  },
+  "example:threejsai-horizon": {
+    "description": "4144e20455dd83c04d7466453ac0e58b82bd73fd4f9dfc1d615e1653166cb33e",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "c212867b58f0cecd40bf67168a7db63372f896fc755731d9493a9f3184c43c46"
+  },
+  "example:threejsai-baseboard": {
+    "description": "069a911ba04dd88eef379dd014d87713d41eb8466d1b67dea1dc56933a6f664f",
+    "aiUse": "28b1e48966620a07c06a69f2ef1ad12b5419a1ba6cc0f0ede449beb85911d31f",
+    "steps": "f89cdd4778b8a996e8f9e6ca04c59546bc7b0f1122032a8d2c13ad10f70edd68"
+  },
+  "example:threejsai-doopies-line-rider": {
+    "description": "afe9229d83893c7082faac4c8c4e72fd11790a21db5c074dc4d24b01f0fb6333",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-ricochet-rascals": {
+    "description": "489068e25b1ffe00ef102325bfef13abe75c00bffa56aabbb3f5fc52bda16ba2",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:threejsai-shellbound": {
+    "description": "9d5548b4c7476aaa3d9095d2932db558a1a7aa5ff6ff8f940d92351b72e83b0b",
+    "aiUse": "28903de8459c888ad17d294e7790ee6e1d67303b79ab9d2fc163006abf9bc993",
+    "steps": "5f11f21d80c2b66053e603bb042881b62077c666d606ed985e96755514de397b"
+  },
+  "example:shiny-gen-putt": {
+    "description": "0eebdb1d3478bd007a94bea96f7ac212ec21a277e07f112a930a24da43af2ca2",
+    "aiUse": "3b8cdbd4e4e6728bc7ad839fafbc85ba21bbcde760142dcf011a9acbcfd9fa18",
+    "steps": "71b267d7eab499c65e4b5d548260a177c8bf9429aa0f34a1ccf4323fe749c5d5"
+  },
+  "example:dragon-dragon-fire-fire": {
+    "description": "d5557ddc5f0d8136de417f6657055598ff6d4f96dd35ddb7686f27195f77bfa5",
+    "aiUse": "b213d8fb10c81b3e16d08677949ae65107a6cec776598900ea28d354b1ec8985",
+    "steps": "d18fb88e538ff251e82d1061dafc46c01ea0e38be43616c21fbf628caabdd7b0"
+  },
+  "example:make-your-luck-unity": {
+    "description": "3d28c7dc53f57d48fc94bdd4b07d606a2b209029b849f44c9fa0c8f03dc76bda",
+    "aiUse": "e8a079802fa55ea434b0d437eb6a4128ca9f383671979e2944fe3c7d35043ddf",
+    "steps": "6240c833b556d20a031e2201875e1ff518e174dcfe84d59c09a4b02fda15efa4"
+  },
+  "example:snowball-fight-ml-agents": {
+    "description": "a6090d1174b6ede811017e3e82371561da76ddc3070376b5e1d8e610b580cec0",
+    "aiUse": "6a0638b16e6240c619c0ae452af63ec8719ccad8ba06a4cf7c7ce90656ad3c01",
+    "steps": "27f6f346ab33758cd29d8cba15dc796f9e0baa137db9bbbf941cfa92d6feb5c0"
+  },
+  "example:hollywoodland-unreal": {
+    "description": "c26f9d111b4049236fb8b42fc0604f74e9defb08b5a3f8f44d7595ad9542372a",
+    "aiUse": "1256bf1d53bd61de39e725d30a403883ac79ae2e111293dc6f6b78f1d2143483",
+    "steps": "c09088594742ec1d54f5157cea5844df6f5fcb1412e5be4668f5a27a745b9d3b"
+  },
+  "paper:paper-arxiv-2611-33457": {
+    "description": "7ae4ea12aec006fc4dc5bea1708d979c7b2a1005ec4828ecdb8252d2b7556a00",
+    "classification": "e9ba4803f632bb211fd404ca2d7536126b627d9bf86b82b907e1ff389db021a9",
+    "topics": "9533a9ed831a62d0005dacc9446a24e2ba053d08b2a9bb01bc3068630708546c"
+  },
+  "paper:paper-arxiv-2611-28745": {
+    "description": "80dd37905ffd0c4cdccbd0aa5bdbd7a28f2989b3d642f592e288d198b1f5d7c1",
+    "classification": "37dd0e9c6a323d300c595a0b50d3526cc43749ba1062d676eec0a1067448424a",
+    "topics": "94a89e7a2dc7adbeec8b9a56a25c5606d8bc24a5a2c83b8c9e3a47c000fd47b9"
+  },
+  "paper:paper-doi-10-1109-cog67430-2026-11778726": {
+    "description": "eee6ac001ddf25a0cd21647456adbd12dd96f2031f53dc56b4ef57be99965495",
+    "classification": "9db1a26e4cf9582fa30d7b8d2c2cf1b69fe9ea39325861471563ebeeca069453",
+    "topics": "d093e75c922d82fec55a2300afa9727f7f23b188520265f35b7d06be9bb7c922"
+  },
+  "paper:paper-doi-10-1109-cog67430-2026-11778892": {
+    "description": "df1a7cdc1011d3ef86171454c6c444acde0fb7cf8513b80035da0bdd725d52f4",
+    "classification": "af2fd7fa31ac37522f4a0156d2a9b89fd380a5bd765ca133e95488a1e614670a",
+    "topics": "e343fe227b736a08925d9b18dcaafb6db8fa291c7ec2af67341594fc23253ecd"
+  },
+  "paper:paper-arxiv-2512-18564": {
+    "description": "c7608716e5ce16dd03d0fcd9cdc5874d4e84ba6feff48b059e2c3332dfeabdf4",
+    "classification": "2a823d266e985a20bcbb68c5dafe727f24bcd7de18608a60fd2014fd171d35a6",
+    "topics": "4537ea693ffb17632e81b82b258115a6eab3bd2a79829da98fb8ca64d6461076"
+  },
+  "paper:paper-arxiv-2611-29238": {
+    "description": "6bd6620f905715ea1d5211382690cb0a3a72f516b0a052dda06eba85d972e86c",
+    "classification": "40bd99c74c91d8546f3d2bc02c7d392e25dda7f29106b6c1a1a437677de54c52",
+    "topics": "e53929449b2483b760a26fd75d73676df589d083cfd3b772514034e633d15ebd"
+  },
+  "paper:paper-arxiv-2611-31974": {
+    "description": "ce513ee36692600a463f399a51ac99aea171eb54497788821a00241577c8a931",
+    "classification": "f20362f70f48fe08a17467a469103dd243fe7f3e9c243e2a4c8ac7acb2b48ea7",
+    "topics": "54b20ba2532d1eadaed6f476b5caf92e6d4383efb62adb7250449713d3ab5067"
+  },
+  "paper:paper-arxiv-2611-28202": {
+    "description": "9213501aca458e9620b296ad904517d5cc0c6f63c367a9c8a7b1c107eb613212",
+    "classification": "afdb3664b5967908663292c86f9f7f234ac932f6b5f3835a0ccd2c172282322a",
+    "topics": "fb31100b35cd118e92b8b48cbeb3b7bc0f8d84aa7d2b498273c20063d050d4d1"
+  },
+  "paper:paper-arxiv-2610-02331": {
+    "description": "31ac16c56590e22b433dc6237d8db76fa9b0d86b58ccb7bd81699523438943a3",
+    "classification": "08540356be1ab27c4a8758d41d6737c33731c224d36ccf7d4f45bf279890f92d",
+    "topics": "a85ad4c1e338bb6f1696cf12fbf63abf316dcaa0081601852b4bd05576291f2e"
+  },
+  "paper:paper-arxiv-2610-26098": {
+    "description": "329d0bd28026c52097fcca7f5fcfbb4c54d20ee409e59723878d5f00075d56a3",
+    "classification": "a0be5f417d071c7c96121134461daf368b08d3fe622168bd1f9889c7ab32b2fc",
+    "topics": "860a1f381ae69152a810d735936923de47299634e13cf5958a268fe0c527b3be"
+  },
+  "paper:paper-arxiv-2611-30771": {
+    "description": "c4e688c836c0307a773c08e563742b07af7e35027ff9d8be3d2512feab1a1cb7",
+    "classification": "0e9ac9665767dcccb6ca301f070ef26f00f85eeef6d3f5388d7d9338fa0799c9",
+    "topics": "3389e9c69be4aeaba6c208b1f209c8eb6087cfd55d08917cc5e32d27ccd57dfd"
+  },
+  "paper:paper-arxiv-2611-27741": {
+    "description": "478460b16cf755fcb6d147847eb8da784b0c11d80de5c8faabff8cd56d21eb64",
+    "classification": "cc0228420ed2e1768f7370cbf6fd95b0dba2b1b013d254a65c8c329bfe6e3861",
+    "topics": "1c1e0880b5acfbeb6ee796a964ee2a3b4dbf006192efcd4ce700e37984828956"
+  },
+  "paper:paper-arxiv-2609-22308": {
+    "description": "e8cbe769a0844aaabd07217c59f3def05f1abd7d7616002bfadec4f68f008995",
+    "classification": "7bc9b951bbbf64756a215f34f9212fdddf446bc82bfb872c36febc21b45ebe6b",
+    "topics": "8440dd0c0dc82ae78ac855c828b9ce7eac1fa92f555cd15833113c8137206bed"
+  },
+  "paper:paper-arxiv-2606-24893": {
+    "description": "6bafed3406e1aacdd7c18cd3b10af065e0631807c303d53a4a61f14963249f76",
+    "classification": "b9afa1a0fd15d7db72685cd651098a3fe1f334ebbe572d4c0bcc688eacbd311d",
+    "topics": "848c27f5b6e94f4bbf826eb3d65e2005c5d2efb94f90ea1b59bfc6bf94067d3f"
+  },
+  "paper:paper-arxiv-2611-30042": {
+    "description": "369a072c29ff8cc2c6011bf1b86d2d08edc710064f77288decb71f8618fba7a2",
+    "classification": "d9337ef365cedfd77f35bb1f6c1c020dff094bc80d7f1d1c1bbc5608ebb39ee7",
+    "topics": "d11705a893e2738b0844e37f6f75754e2b43531211f7828de23717091a045b8f"
+  },
+  "paper:paper-arxiv-2608-29910": {
+    "description": "e15f50382ec2ddef4f112192ae3b14a52657f71bf4ff108721227c6b3c2f6802",
+    "classification": "82a97107475d6b2e6d62ad63bc5b87850b01a6765e04f274d18c0abee704f60d",
+    "topics": "9bffd7bfe9c92f1f83b92959289e1e38f8fd0b58f9f0b133f820f2bc42d7c03a"
+  },
+  "paper:paper-arxiv-2603-07145": {
+    "description": "f32cff70178411dfdb88f4d42477df72f3c94ced4a7f7465808818a7e478d6a8",
+    "classification": "853d2b1b623562f4150e4d3170e3071ef13ade90150fc9149156a3756bc51cce",
+    "topics": "a6aa409cfafcf8f68a97e3490abb8a74db9e914f4127f9ddef8cd4de014082ca"
+  },
+  "paper:paper-genie-4-a-new-generation-of-world-simulation": {
+    "description": "be882b4550143f8f90867a6b7c7aa71d5ad7316de3d9abdb64e3bdb34db5b45e",
+    "classification": "ab231c608519a0d013ed09e2619a0305d59d1a522c09d0e48cbdb8961708d286",
+    "topics": "dd8c0cf0749e3f75a21703a6e535dd1a329a194adfa026c05efb200cb61358be"
+  },
+  "paper:paper-arxiv-2611-27336": {
+    "description": "35e6fda4fe5931abea27818c5e54598e0868ae0d2c213f822b24f037c4177e9f",
+    "classification": "31791b01a80d71112731cc0ed60fb8d4af7d4d1e413bb3e65bff847e0d3b68ca",
+    "topics": "3fff63ea4513415731bd7b253cd5cff280a6c4153032b8cdd8c13ee9bdb7c44c"
+  },
+  "paper:paper-arxiv-2611-33734": {
+    "description": "5daee1836849fc98619bee56106339a4205ac657d48b7236941e8b6ca6c0a5f2",
+    "classification": "dce3224406de10635c5f345e3c7b5b3a3b86991fe5d7da3f6ddcfda3c14644db",
+    "topics": "288e317c0357cdebc18b525cc7bc84ffb7c5143217b186e54b0a228c016a0c23"
+  },
+  "paper:paper-arxiv-2611-07867": {
+    "description": "4bd3829d3a0225d60fcbd95032a9256680f58277be723a567faab9323ffedb63",
+    "classification": "fc56ef7153c80b7e63e3419163ec5b7259d2e68ac98397a9e64deaf96c38bd51",
+    "topics": "657a7ba73092cb31f5922c28504c874d4004aa05af3b08b72244ce284763a0b7"
+  },
+  "paper:paper-arxiv-2611-24154": {
+    "description": "6052b13f5a5cf68146af67670d01a7b3b5a91893cf19e4bdc50ba780c9d8df23",
+    "classification": "3b052407aba1b0a99ee1fda65e3bd2a45aba886d15d30f1bef656c2949f83e1c",
+    "topics": "a7b7479f3d2d70321f66964dc2f889dcb7ebc85921771b5593f01aa7c1459fca"
+  },
+  "paper:paper-arxiv-2611-24869": {
+    "description": "cdc5ac9ff35bd5fd804c6cf9cfb714c6e0917f6b1ac3e5afaa32ff83e6cf30b9",
+    "classification": "c5c6a7f454947ae8e3328c05ad25cae51b44152215d05ecbe3574b7dff383aae",
+    "topics": "0bca4736bddfdc3f4b32accab0a7369a5d6f932c2631394bc673b71b03d643db"
+  },
+  "paper:paper-arxiv-2610-40339": {
+    "description": "0243ab845593e208868e84dd3906b5affe95f6f23d5a2ba94f330dd17ef3a930",
+    "classification": "8cd9c5385542163e6e894a462960196c3faf68269189ca7a0d8e2acb22a5981d",
+    "topics": "e2740386ff56340dc903043c13a511b02c994db9c6b64083831e94a8f0284932"
+  },
+  "paper:paper-arxiv-2609-10540": {
+    "description": "1858928a13f07b21785cb5b401d611e2ab21362689fcf626030a16638f0755c7",
+    "classification": "714b83294c64619aed1426f803c21062206950ed866fba1d92ac65029cadc2bf",
+    "topics": "ff5f4be5e57403dc05354d3d9d2ef15cf07ee4abb4cbabb3f65adb031f56af87"
+  },
+  "paper:paper-arxiv-2611-09017": {
+    "description": "ca13f9091ae8d476de5ef163fca3e748b46f1b385a56cb01710d84d3ec97fa1f",
+    "classification": "02e25f9d6f695244a6ed1e4c84c2ea58e50f3bdc29e5949b6da88eb375eabb76",
+    "topics": "3c77d629e77149e2a649cbc1483253a55b93cf350cca8bae0e4ddc97227fa05a"
+  },
+  "paper:paper-arxiv-2610-33106": {
+    "description": "bbc1838be2a8cb745f35857bca11df0e2ef53236e99a7fe74e8f04c8bd269010",
+    "classification": "50f31be156cf6dd532653b8eafd657e07e6868060b056adc282f770e8a0d85af",
+    "topics": "749ba61de6d275a1047be82beee90fe073954ed5652ef4ea10d26e785c622b37"
+  },
+  "paper:paper-arxiv-2610-06910": {
+    "description": "020f4279d9e2e1ae59ffad4ec39cf6fc4ec5daa1aeb46aa5b49f52701457df00",
+    "classification": "adfcd36c116ffe22d09273e44cfc1503d032030350481a87218eb177db388a78",
+    "topics": "331d7256f503d328300987e74d1e24e8a1262d9679e3b7c49717090b2398c208"
+  },
+  "paper:paper-arxiv-2604-08746": {
+    "description": "da315d50de7060aad2b78e6a9cf974beb06597fd61cfd7d5871b12029c2eeb99",
+    "classification": "f34ca05a444d1ed05dc99d8a88a161de049d5fd267be7adb27863e57d8db717f",
+    "topics": "5a3dd553c1ffce36e746e5b18b0de059f1ac91c72119b940c804686d98b29b45"
+  },
+  "paper:paper-arxiv-2610-14856": {
+    "description": "afc8182853484bdbfef4c90fbc4f6c4452d9806963daad7292f39f569e8f29cc",
+    "classification": "5a3477ecaecdaafa1ac33968c8a979e01bcd2f2caae2a45a29a878a66d675a73",
+    "topics": "cc78040d50a8a4fcf12a30dc152a7027de38d1b764c73c252d2c1f7c4a39b5fd"
+  },
+  "paper:paper-arxiv-2509-12815": {
+    "description": "abf35a2bf4abeaa8cca852234f4b2ac5a32fcf3ee28a90b453289bb555114baa",
+    "classification": "b0b0819f8f268341061dca8eed27445691a90856ed96d7b07d547e0d57812f97",
+    "topics": "e20bb70fa87a481126b9058113145c68d6399f3e99ad1ba801555afde603164d"
+  },
+  "paper:paper-arxiv-2610-05033": {
+    "description": "2eec74ed8962488dc1aa4b00a5fded72d572eb6a487682cef30d06114e14cdcf",
+    "classification": "f4d7be8945c2c3b5074340d9ccbfe03e780acdcec0fc31bff6b9c90fb8db1d0f",
+    "topics": "a2b7d1a0f235ac65a124a15dd24d2799f8884e85723bbd0a54001e58ceae8684"
+  },
+  "paper:paper-arxiv-2611-26516": {
+    "description": "421a69c7723f4082b4919324861ed178d155fe552f800ecd4499c4f1c271a21a",
+    "classification": "106910b25a6ffd942c9314addc59daf58da692acd4516e1eefbcaeed8cc456b9",
+    "topics": "e476f1177bb4ea009f2c62b69edd27ca1dd22048816cefd0587743f1332ce5b5"
+  },
+  "paper:paper-doi-10-1109-cog67430-2026-11778759": {
+    "description": "91948338c9239bd06930bf18b065d77c403ef21218e9ddacbfbef116628ac724",
+    "classification": "92774f618880bc70764e1b081e1037f7ef444a4805d850fff7dd5c3629acdaf8",
+    "topics": "d3568f0db0f5e72b94ec1d6e52fcdc2bc0a9c9f960ab5d35d6e9881f04ff674e"
+  },
+  "paper:paper-doi-10-1109-cog67430-2026-11778548": {
+    "description": "1987b8b93f2eb966b3fcaec277b9637fba7ac469a243b62321cbec8f2a6c82b4",
+    "classification": "27ef7ea976b62bb778a889f2c80dd20511beb07fd65f83ea2eef8d2d246df61f",
+    "topics": "ad3a860dda982c7ff42976e2e5d85c949401add122ac96e4047d22e4c9f10dd8"
+  },
+  "paper:paper-doi-10-1109-cog67430-2026-11778806": {
+    "description": "81830b7777480f5488f7fcd23e1889538ed380c28a04684ab42408c86251954c",
+    "classification": "80585c161daf4e8c2e4ff519de5a4e7099dab2085d9fae2fe140314ea2758cfb",
+    "topics": "bb944749607aec2f3c464663327445f611de971a33df7c4a8fabc24159bc2869"
+  },
+  "paper:paper-doi-10-1109-cog67430-2026-11778879": {
+    "description": "92a4719fdfca0cc9e544093adaafd820237521ccd703bc3ce01b79b5424891ae",
+    "classification": "46442642ad648a04335cd4c6e6404a18d95046ba0ce58ca39afee2c44613ad26",
+    "topics": "d7d791134b128112ef023e625b37a0a3374b60b8c151e4019f4ec5d6b5dabde9"
+  },
+  "paper:paper-doi-10-1109-cog67430-2026-11778816": {
+    "description": "2edf3b72d472835b048b1e0baabc3374d6e94392c9fae5f750491caeee9af161",
+    "classification": "b69c5c228af22dfb7d04707f176bde75974eaa88c18299f2ef871344d0a1f49a",
+    "topics": "9e139e92586d0cc7f3e93a472229ee49b07837db88a8405956f7738540a9905e"
+  },
+  "paper:paper-doi-10-1109-cog67430-2026-11778650": {
+    "description": "e37dd949d9c786fc1e33a2a20a100e1d9e25dc5dd1e3ed3915afd15a186b73d2",
+    "classification": "09dd441ececffa3826f53a0de90479ae4ccc1f8086d4bf72fed5bdb2029b2e34",
+    "topics": "9606250d324bb1a75dc00f14959e7891b8696d9bda84ec52d3eb7210365d882a"
+  },
+  "paper:paper-doi-10-1109-cog67430-2026-11778573": {
+    "description": "b1cea490a9cb5c3036772ccf5dc07aea6b8e7a3a43cacaa7ed627270c68eaea6",
+    "classification": "c898c5882c67bb0152f39f21643e0c0c49331aab8a2a738b104c260ee1324380",
+    "topics": "65730edd8bdc21eb6eddd10bdb3530ebb435fcab75c4f745d3feaaf1fda2986d"
+  },
+  "paper:paper-doi-10-1109-tg-2026-3734827": {
+    "description": "ceb63c4d31362a198fa6506f76688b2012af531202bea8e3e17f9fb661cec49b",
+    "classification": "4506cf1842b565e7d23ebd23b7be5a5c76aea3dfa761493707c103345543e3d6",
+    "topics": "9dcd54cb419d3908743fad39b026f4288bea0e158845106fcbf8dd212e236f9b"
+  },
+  "paper:paper-doi-10-1109-cog67430-2026-11778675": {
+    "description": "92fac0bfcebe8c5c92e17311ff465fd5eb712f192fe1ab7f9d624b30fd57bc3c",
+    "classification": "55055377bb18e869ab4edb54e9ed228d41cb0d052baba44e8bbdc4c4ac574bdc",
+    "topics": "358d77cb31d294aa9edbc8d6483fea1dd90b1b3a3b6322ba1cf7efe285d63e3d"
+  },
+  "paper:paper-doi-10-1109-cog67430-2026-11778899": {
+    "description": "009d3b51fb5e4f768f09b01765c7f7276a7c8265e106ad5df0449c4dca20467f",
+    "classification": "d078125858a0ef28478d2618708f49ef6ce2a2d0aef5322cc4f8dd900e7be5e3",
+    "topics": "620eec87eeda8ce3983f80aafc9b7becb46160ed307dc625c0d16187e16a9328"
+  },
+  "paper:paper-arxiv-2611-25838": {
+    "description": "bd6b8e9cacb371d369f112c7f3c3b55dfb5b105e6fb278698a3832ffca2d6183",
+    "classification": "135af5c9739ae758e22500dbd0bf3a1830f70b66e364806e4088dae52e1226bc",
+    "topics": "c23acca47a2b6738592b6460e779af598b8895d85f6d176abe3168b33f72091e"
+  },
+  "paper:paper-arxiv-2611-26040": {
+    "description": "86ebd81e856108b733e194bd3a4daadd115a375cd12406a35d9a73a1ec3f63c3",
+    "classification": "bf625b1d3006dfdda0b7e39e035c8b6a6ca6417519f182b739e8b37a9c4b6c4f",
+    "topics": "3d08b24f0b140af01dd2248ac000f95037993be816193d4183893d50f77b8ba6"
+  },
+  "paper:paper-arxiv-2611-31570": {
+    "description": "30afb0965d717f75f5d7dd7c3f0088e3307d895c38eb4cc179334dd4eff432b2",
+    "classification": "041c7a20d63d479d425c7c84a05641da9be61ab7b88e87938ba48bdac0684bc6",
+    "topics": "86eba80d0b85090f5d1a5e675fbd14f42ec7dd5ea2ee04fa5f7655b8809f6bdc"
+  },
+  "paper:paper-arxiv-2611-02797": {
+    "description": "2b70c5a39834af7468d37aced084f75795644e668250eb175d2d10302d4c31e1",
+    "classification": "461019a85a4c0eb0e705af4c2362188591d4840628aee78b0d248c4d0a396b8b",
+    "topics": "fb59b0b426a6f8df05a7ab2d39cd6b9208f31511794b6edd6e1b72b36f770865"
+  },
+  "paper:paper-generalist-gaming-agents": {
+    "description": "839e9d8ee5dfc8ce4d0133130b26e2e5d9c01c3ea67429360f751227a20842bc",
+    "classification": "a3ebf009de4d10b668e96ea75d4da4cf4be8f6774602a271d234cec39d905a81",
+    "topics": "92aa90eb309c71f3dc2146710a94ea5824d0c4bb8b3aad9b8db79cab99aebcf5"
+  },
+  "paper:paper-edenlive-real-time-generative-rendering": {
+    "description": "58964845b31146fdef3c88d86aa431d2cd4b6c5734ce8a8aab067013c881cbfc",
+    "classification": "3cd16d67d9208fce98040fbbd73693d157ad8b8ef327c59f82a0af4e91fc880c",
+    "topics": "fcb98ffdc6a0f846d18f14b54c2926e726d8af07e300cf5ec66b8d224733f1ea"
+  },
+  "paper:paper-arxiv-2607-11594": {
+    "description": "03593219900063dfee96e0246d3b72f0153249f0ec8aa78e8f13237f79f86389",
+    "classification": "fb16ea28e216871625609f042a28d736a497b35e63918f4b46f250c993aaa36d",
+    "topics": "89f38edf1b5df5185782a94dcbfcce8979eda6a3aafc5ed063eb9b5014e818fe"
+  },
+  "paper:paper-arxiv-2608-23189": {
+    "description": "ece4ee245c903630ce2daa6337d4ebfef3bbb61a35aa5854d17b15c85432ddc6",
+    "classification": "2b2f224cce84fc0a79667594776807a1ccef3f5103c2c4a4d419611113a955d2",
+    "topics": "91c599f2ab020a69080612a89bf6bb4d621cd6d87fd9d896552dcecf31e335e3"
+  },
+  "paper:paper-arxiv-2607-12592": {
+    "description": "029f72934f7dd4157049960f2fd061f35925955dc76d5b7885d01befa8b46181",
+    "classification": "2982ebe4a53f3cda3371e11fec0f208588d140612bf6770ad951b10e510d94bb",
+    "topics": "298f418943b32b93224f7cbdeeb4ef7c1a395f8eab1d69c2a3c7406ef8a8af88"
+  },
+  "paper:paper-arxiv-2611-06748": {
+    "description": "6758a6523d39316b75492418935d7665e71fedf64239296d9536331f03545565",
+    "classification": "fc870e6a7d63d06fafacf310d5cfdd32cbec6329b00310eeba3e535f4e04b463",
+    "topics": "efae883d0b9d4d0d9eb6729911cc334d60c9a153ef630e67c720e18bc7eeb8f7"
+  },
+  "paper:paper-the-new-production-logic": {
+    "description": "661a395dda86299136456cd64d1fa1c6f10e14aa0dea6e2a4ad91c927d73ad8b",
+    "classification": "dd97d4de503abcf74105b1d3cda5180ffb80069aa6c36b0e406794450a78544d",
+    "topics": "51435b1af23ce4df2c919b481b3c7986496c0d6781f4c1d91da6c98de22298d9"
+  },
+  "paper:paper-arxiv-2503-02703": {
+    "description": "371314c4e13b0065bffe0dddd556efe4bdc1f77d4c8913b410100bdde59e2fdb",
+    "classification": "7742fcd86d3d8bc897b17dc8579bdf7fd249b5b6f9bddeddf31934c0066a1b99",
+    "topics": "b2b64d4876bf44761dd0ca7c26b56a07e82b11e5958df070e9427fc488fde039"
+  },
+  "paper:paper-arxiv-2607-12097": {
+    "description": "769487a55ee6eba518f5bb9bf2bf5769924764196a9c294b032fb5eee5a06a06",
+    "classification": "99ba5740b3101ed6971df697220e73e7d1dcd15672e7c244f7ddc6f797ca19b5",
+    "topics": "ff21760af0617481c4400ff3aeb8a53e9e853075626569c4cea320018947261b"
+  },
+  "paper:paper-smart-brush-game-map-editing": {
+    "description": "83a7ecce272d84573e449be245c21bec7b2a52a2a6166602ecba3391b6e4e6ba",
+    "classification": "bece96f3264db8a0eeb32b077e167f5eb3a131ee9653d985efb8c7b7e0fc3d69",
+    "topics": "ea0323d4bfcfc4c23d3ed939b183b36179b2c35f5a6f74ee1a606c4138450a3a"
+  },
+  "paper:paper-arxiv-2604-09132": {
+    "description": "122ff5d465645f6cfc33f806f86f2c0837bb988915003cbe78fc3fc92cd24baa",
+    "classification": "a4c35157ce536e29edb3ce697f626a8e0524736ab7a8f4cf111536384e4de04a",
+    "topics": "fbb338d260fd54e4768cb96c9d951ec53a708d1bba742f09d2dc9a67d316552b"
+  },
+  "paper:paper-arxiv-2611-26624": {
+    "description": "724d104adec5764ed1a3b254d4a7c5c3204a380a6c30ff5ba52c2cad32d89ceb",
+    "classification": "d10cf1b83a7ea6f1a0df624db7246dff668e2939272f3101bf03f0cc64a82504",
+    "topics": "a18c5b11f6234437883f4f6f5be9058b6b5a88e415784929d325049ccdfa3104"
+  },
+  "paper:paper-arxiv-2611-24669": {
+    "description": "1db98f97cfbddcb2f1393f24550c3b4c1a6ff9f330b96c5d404c90d41448071f",
+    "classification": "4dc0a27f8c0737710bd2527400797d4c61572647edb3148fbede6239f2f87ef8",
+    "topics": "166b3b6a5eb284617c7bdb09e7bc48048c3d6de4c658a637e6fe2b5e9ed8bd15"
+  },
+  "repository-research:CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball": {
+    "summary": "78e041811b04357742c7ddb72e20be41cb7179776c5e5d9dc50d0605a40e4588",
+    "license_note": "726870c5ca999bd922fc9e86f1c994400afee40f0c85627521e6b028d50df6b4",
+    "ai_note": "e5fdf028351ac915f0029de4cb6812e3ef45e2cd6f311329a0a617b354e11fbe",
+    "limitations": "02a839e160c50c2dabd5bb25484d6a8073bb10551c71b4bc7cfce562e0fa5fcb"
+  },
+  "repository-research:Preponderous-Software/playtester": {
+    "summary": "6c56fa2ce798d196bd4926f262250c3e449013d380b1cd5e24aaf721da91eb54",
+    "license_note": "715fbf78b2479d2bf5e9abfbfb92d0569d547465ed6d3195bc8073e5400a0f0c",
+    "ai_note": "8a1a8ddcb9f301bc140398575d4cd4a15e57f949bbc186f65f6f026fe9087359",
+    "limitations": "0b3ed3b45803ee13c056d0866b3527290f6fa4582b0255f1f0e6a11bcfc697f0"
+  },
+  "repository-research:youichi-uda/godot-qa": {
+    "summary": "049caa44f01e3434e87a79d7b99ff7016a95d23d98fc4c1498b29ba5f39c23d4",
+    "license_note": "b9017dc92c126ccbcb8343ed68d0954f24b62fa641d7f42e984f3dd8a071046f",
+    "ai_note": "233acfe34a21592d3673d149516cc862cc8b2eb1437a10017e1d81937db4f937",
+    "limitations": "1dec3efe2c2c90b9949a674483e7d80a1c1c8ac31be19ec3bed187625828baf7"
+  },
+  "repository-research:pzy2000/State_Portal": {
+    "summary": "6e6ef8513de1152d81e207ee2bedf84400b54aa8031effafe9a92212e7cb691e",
+    "license_note": "abb4caec8825e2952e3fd806b2915a3a2c2303a32cc6710729d82493c8acd8a0",
+    "ai_note": "8e494097fc45c6c3f12027590dd15371403c0773983aa66cb42739bbbe5cf831",
+    "limitations": "0234cd9bf134d37a68889e6e16ac34ac420e36afda34f21b00a481d79f01579f"
+  },
+  "repository-research:game2player/Game2Player": {
+    "summary": "570d8aa5f6dac56298fbdc0abfcdebbd3fd4ab1f6fb52948e4bc849530b22fb2",
+    "license_note": "7f7a57ff819f3beb1f172bc5c41bad2798658e247055133810225e9ab097e753",
+    "ai_note": "54682ccc4bd15fa13704237d79654b8296c969711383cb9ba923595d41de87f3",
+    "limitations": "613d6504ec14b8214ecd8a902e866fe632de72d56b07380fbd8c5abfa011e8be"
+  },
+  "repository-research:THUSI-Lab/GameDojo": {
+    "summary": "d18d6d50724f75bccac9a5bb791bb34ebb8c72cc205cfd71ae25dd96e1671d5b",
+    "license_note": "e413fbd46e74a74260152b52d552fc5a7f2922e179e30a1bf582fe3616d513b2",
+    "ai_note": "1902e0100136bf74698a9c2c1fd65674ca4a3650cafbf83d3a60e72c371c5ed7",
+    "limitations": "af34daf88b976b7b089eb83389c2b37a6c46eb2c6443d1a3296364e06ee2ab8c"
+  },
+  "repository-research:xt4d/PlayCraft": {
+    "summary": "aa756cea71f7dc11ab72d04c9a0a8611e1df38c7ae6d2664cdfd6c32a4df3045",
+    "license_note": "11c719c30d7c33e91da480124c69de6992f8de48c691434f7cdff926af996a3b",
+    "ai_note": "50ad526fba9a2488d80a28e1b489ffcf0d63a17dde9a1c6efee28679c35f319c",
+    "limitations": "3aa5e1c6a61c9acf70e4636b13852a7f7958d6991125b93f304e988975bb2ee4"
+  },
+  "repository-research:MajorDavidZhang/PlayGen-2": {
+    "summary": "043d986233027b6e51b70348d997595de1f59e0c358ad26fe88377f5851a5dae",
+    "license_note": "aeabba5930acecdf4460ff1ac111953c880db4881266b5e0777bbc86e786970a",
+    "ai_note": "96ce84d04d8d54f631019929c96be480946219eb2ee7981ca5ed820a936ed71a",
+    "limitations": "b76cf5b4b4dd5f1c774e74b115fb613ad4cdfeeb2aa313a29eec0258066af008"
+  },
+  "repository-research:AetherLabsAI/GameAnything": {
+    "summary": "60114488593270ec4857e0fe404a781ca38248e0a0198eb5546b27e7cdaaf4ca",
+    "license_note": "665f7a0e67f30b09bb8f5ff2b72e7fb2944293fb1fbf3312f1cb8b023e419319",
+    "ai_note": "8ebad19c7d69a563c071edd8f960a08eebc64cf6bbd526657e55e74f8cf8fab3",
+    "limitations": "f1b653332da52e8aab8f0fdbefecdae361304edd25b80e471f309283027df9c4"
+  },
+  "repository-research:VAST-AI-Research/EdenLive": {
+    "summary": "0a20ba580286e4bac71d14b9a0b958e26605313100b4bea27af0a47259faabef",
+    "license_note": "d82e608092a422c056cef41f8d2e6813c93df009b1946b662d670287d28c1cbb",
+    "ai_note": "79fe9f1bd0c63d4d6c2d5ae2756616404078215ae501929a5eb4301ccce0f533",
+    "limitations": "a3791a5c24fe5088697aed15d9167663636a7cde0c249449d5525ee50acdd3d7"
+  },
+  "repository-research:SkyworkAI/Matrix-Game": {
+    "summary": "90c7ba01169c528618e0a411cebde60489aa95306e3a234b5f80714555a6d324",
+    "license_note": "26e69dc623c2fb9972ce23cacb9e43b3e9b93bc5a595060946022e6979756cd5",
+    "ai_note": "a6bf893c3bc724feac9ab6ffe9b365f582771ae86383e1067d13aa4c5bbea613",
+    "limitations": "095e1b6ded951989061881e61a4d9ea020f1dc46f334e6b27a9f36dba6118c07"
+  },
+  "repository-research:sequencer-media/genesis": {
+    "summary": "a0d5164272531113e772c054eca0d517cc2da288ff85f47716d5aceb089cfc92",
+    "license_note": "618b7d2c324da4d4130544ec92333d7cf1321f73b457b89b3b6cc92032eff782",
+    "ai_note": "0856ad347b3f4aab1f42419d2da0b5cfc882c9b8c1422192a30879cb1526123b",
+    "limitations": "bf2563ef6ff3e8d8542e1ba905d6dfe4e3324222908eebb2f8939c0e7a4fc91a"
+  },
+  "repository-research:OndrejNepozitek/Edgar-Unity": {
+    "summary": "5582da5e7390fb6fdc52cf977b5854bf61704752a9a7574962de5e2b9f91230d",
+    "license_note": "1915ee080ea7a850d2711d0e4c468a7732174f0ca07431fe8e55616f1e2b9bd2",
+    "ai_note": "0191603fabc5bf408b7693051ce21c5a239348a65e529a502c97d9b5a0bac736",
+    "limitations": "7413e0b54a01f970e6c58398f10024b012fb0b6ef789b0afa6c8e42f00bc5160"
+  },
+  "repository-research:Cammin/LDtkToUnity": {
+    "summary": "74dd8ad965518d444c93dcd8d81bf8521fd225920b220e34f3c9aeba627d395d",
+    "license_note": "85e5576b4fd74654095f0b84ddf29c473eb4d5dd9be22e6694009013ef8e8c81",
+    "ai_note": "2950cd62b38b94a9d229c7e49d4b64adf0a96f440eea1f0b889c86fa0bb57dd5",
+    "limitations": "67d692a5b172dfe57dd44fe179630a3ea85c4a3accbe758c4bd7138bbb5acb19"
+  },
+  "repository-research:KhronosGroup/UnityGLTF": {
+    "summary": "3ddf12f6ec86f2a323ca8fece42c190180eafd829b89e3299219fc08e23e2583",
+    "license_note": "0cb4306dd87e74c20c6c86fb2f2630cbd7a3ba08c9603977b614bbd1fa87e5f6",
+    "ai_note": "f007aaff5d8e7156ef9e90019013140df038d8069cd546bf875a9b58736c3e14",
+    "limitations": "f074b9f6f24c6e39146169682f6929111d77a280e4cfba3e36a78f7cca8f83da"
+  },
+  "repository-research:TokisanGames/Terrain3D": {
+    "summary": "99bb11f3c7bd61b4d24fd1500af01fbe043eb7684e05d54013936a81049fbc30",
+    "license_note": "0bc82cb9b3f63a226e1b2f31da9cba591eed5276f0f70bd234053ff6f69740b5",
+    "ai_note": "9107b16dd98ffde0f4821647f5711e91fdd8f9f8c9d5ecaeb3dbc77911bece97",
+    "limitations": "a91eb9ecb3f6422ac37c57f2c4de3d8c28301a094fcf232e4648528207bce9fa"
+  },
+  "repository-research:blackears/cyclopsLevelBuilder": {
+    "summary": "725b0b17f4e124e0049e0fb4cf9e061b4da09e7c7d94aba6e9bad32d4c11952e",
+    "license_note": "cd054f61c46e011d3e6f58bba7fe875528714d74d9f2987ef690fc58db67e65b",
+    "ai_note": "50aca7adfb957f6a990e2519cc7f60c7c22818f4023f875495ba6aaf126b35ca",
+    "limitations": "e8ca0941d14032f55053d6b5c97d7e04d0c4adacb3fb5814444e08419484abfc"
+  },
+  "repository-research:VAST-AI-Research/AniGen": {
+    "summary": "3c7733a62cc02e8906b8ec94a7e72c79a86e23d98218a678493614aca0bafd6e",
+    "license_note": "555dd590adfc77333dd34de8f4045e4c66c777373d34d0a6c6ff72da61746b83",
+    "ai_note": "61b4fae875a350ae4f974f59cb52ea18014e82d1882020e0dd4039c7eaa130f9",
+    "limitations": "905e9faa222b40bead10f338b4f3a02d4ffa32a72cd918aaa77df56c9164e217"
   }
 }

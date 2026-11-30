@@ -1,10 +1,8 @@
-# 资源目录核查覆盖情况
+# 资源目录核查记录
 
-资源条目与旧的接入笔记说法不一致时，在这份台账里搜产品名，从最早的审阅顺着看。Wwise 的[完成通知修正](#wwise-generation-completion-notification-correction-2026-10-19)解释了为什么收到通知还不能结束 SoundBank 生成工单。Play2Code 的[演示源码跟进](#focused-play2code-demo-source-follow-up-2026-10-18)则指出哪些文件是示例游戏，哪些评估产物还缺发布链接。
+本记录列出编辑者在各次核查中实际检查的内容。起始批次对应提交 `5b4735422f7eb22b405f49f6e4b124a9e9bb2143`，当时核查了 109 张资源卡。若同一项说明后来有修订，应继续追踪后续记录。该数字仅描述这批核查。要确定工具能否用于具体实验，还需核对源码版本，并在该实验的构建中验证。
 
-引用时把结论限定在记录写明的版本和操作上。要用于其他版本或报错勘误时，先回到它引用的来源核对。下面的基线说明台账从哪一批条目开始记录。
-
-核查基线：`5b4735422f7eb22b405f49f6e4b124a9e9bb2143`；共 109 张资源卡片。
+下面两项记录可以说明读法。Wwise 的更正说明区分了收到通知和 SoundBank 生成完成；Play2Code 的记录辨认出哪些公开文件是示例游戏，以及复现基准还需要哪些材料。引用时应写清当时核查的是哪项操作或材料，并保留日期。[Wwise 更正记录](#wwise-generation-completion-notification-correction-2026-10-19) · [Play2Code 发布材料核查](#focused-play2code-demo-source-follow-up-2026-10-18)
 
 ## 实质性修订
 
@@ -257,7 +255,7 @@ Dinosaur Game Offline 保留了明确注明归属的历史目录报告，内容�
 
 ## 测试框架选择方法专项核查（2026-10-18）
 
-补充了有来源支持的[统计与评判边界](benchmarks.md#harness-selection-statistical-independence-and-adaptive-feedback)：rliable 的 best-of-N 采样解释及具体 bootstrap API 路径、Thresholdout 的有界反馈假设，以及 MT-Bench／FastChat 的文本评判顺序检查。确切的 rliable 和 FastChat 代码修订与带版本论文一并链接。游戏生产采样、视觉评判控制及晋级规则仍明确属于拟议适配。本次核查不认证游戏评估器，不移用历史准确率／覆盖率，也不证明已执行、样本量充足、项目家族独立或受保护留出集保证成立。
+补充了有来源支持的[统计与评判边界](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/evaluation/benchmarks.md#harness-selection-statistical-independence-and-adaptive-feedback)：rliable 的 best-of-N 采样解释及具体 bootstrap API 路径、Thresholdout 的有界反馈假设，以及 MT-Bench／FastChat 的文本评判顺序检查。确切的 rliable 和 FastChat 代码修订与带版本论文一并链接。游戏生产采样、视觉评判控制及晋级规则仍明确属于拟议适配。本次核查不认证游戏评估器，不移用历史准确率／覆盖率，也不证明已执行、样本量充足、项目家族独立或受保护留出集保证成立。
 
 ## 程序化导航契约专项核查（2026-10-18）
 
@@ -269,7 +267,7 @@ Dinosaur Game Offline 保留了明确注明归属的历史目录报告，内容�
 
 ## 叙事与优化器执行契约专项核查（2026-10-18）
 
-解决了此前 Yarn Godot 来源固定版本受阻的问题，并修订[游戏玩法状态契约](gameplay-state.md)：内部过期延续保护不会取消外部世界效果；拆卸／重入式结束可能遗漏终止信号；变量恢复并非原子游戏检查点。在现有已检查修订版本上新增 [GEPA 执行边界](benchmarks.md#gepa-execution-controls-counts-caches-and-resumed-evidence)，区分迭代与提案任务、停止检查与准入控制、可调用的成本跟踪与实际支出，以及缓存／恢复的证据与独立试验。独立来源核查检查了重要主张，并修正了不同的新种子恢复路径。未运行上游软件、引擎、模型或评估；验收夹具仍属提案，针对特定用途的许可注意事项保持不变。
+解决了此前 Yarn Godot 来源固定版本受阻的问题，并修订[游戏玩法状态契约](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/evaluation/gameplay-state.md)：内部过期延续保护不会取消外部世界效果；拆卸／重入式结束可能遗漏终止信号；变量恢复并非原子游戏检查点。在现有已检查修订版本上新增 [GEPA 执行边界](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/evaluation/benchmarks.md#gepa-execution-controls-counts-caches-and-resumed-evidence)，区分迭代与提案任务、停止检查与准入控制、可调用的成本跟踪与实际支出，以及缓存／恢复的证据与独立试验。独立来源核查检查了重要主张，并修正了不同的新种子恢复路径。未运行上游软件、引擎、模型或评估；验收夹具仍属提案，针对特定用途的许可注意事项保持不变。
 
 ## 本地化与音频观察专项核查（2026-10-18）
 
@@ -309,7 +307,7 @@ Dinosaur Game Offline 保留了明确注明归属的历史目录报告，内容�
 
 ## 浏览器虚拟时间验收专项核查（2026-10-19）
 
-依据固定版本的 Playwright v1.64.1 文档、实现及所检查的测试源码，新增[浏览器游戏虚拟时间边界](benchmarks.md#browser-game-virtual-time-stepping-and-suspension-are-different-experiments)。限定范围核查区分步进回调与挂起式跳跃、合成动画／性能时钟与原生测量、端点后续操作、上下文范围及出错后状态。九份已保存来源文件经过哈希验证；上游测试是静态证据，而非执行结果。四个拟议夹具仍未实现、未执行；未新增浏览器／游戏运行、确定性模拟、外部时钟同步或实时性能主张。
+依据固定版本的 Playwright v1.64.1 文档、实现及所检查的测试源码，新增[浏览器游戏虚拟时间边界](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/evaluation/benchmarks.md#browser-game-virtual-time-stepping-and-suspension-are-different-experiments)。限定范围核查区分步进回调与挂起式跳跃、合成动画／性能时钟与原生测量、端点后续操作、上下文范围及出错后状态。九份已保存来源文件经过哈希验证；上游测试是静态证据，而非执行结果。四个拟议夹具仍未实现、未执行；未新增浏览器／游戏运行、确定性模拟、外部时钟同步或实时性能主张。
 
 ## 按请求导入 Cadle 类语料（2026-10-18）
 
@@ -321,7 +319,7 @@ Dinosaur Game Offline 保留了明确注明归属的历史目录报告，内容�
 
 ### 原生回放与物理检查点契约（2026-10-18）
 
-[游戏玩法状态专题档案](gameplay-state.md#unreal-replay-reconstruction-checkpoint-fidelity-and-reset-boundaries)新增限定范围核查，涵盖三份 Unreal Engine 5.6 官方页面及 MuJoCo 3.3.7 文档／源码，后者位于 f1d45bd5422c74beddfb0d1deb590a02583d21de。覆盖内容包括复制重建、多帧检查点、回放／共享世界副作用、存储及停止边界、状态掩码包含项、模型相关数组、观察重算、回调、热启动及插件状态范围。独立核查检查重要 API 和源码主张及生成导航。拟议验收夹具未实现；定位顺序、原子持久性、跨版本迁移及实际应用重置仍明确未知。通过交叉链接引用现有 Jolt 和叙事契约，而非重新认证或重复。
+[游戏玩法状态专题档案](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/evaluation/gameplay-state.md#unreal-replay-reconstruction-checkpoint-fidelity-and-reset-boundaries)新增限定范围核查，涵盖三份 Unreal Engine 5.6 官方页面及 MuJoCo 3.3.7 文档／源码，后者位于 f1d45bd5422c74beddfb0d1deb590a02583d21de。覆盖内容包括复制重建、多帧检查点、回放／共享世界副作用、存储及停止边界、状态掩码包含项、模型相关数组、观察重算、回调、热启动及插件状态范围。独立核查检查重要 API 和源码主张及生成导航。拟议验收夹具未实现；定位顺序、原子持久性、跨版本迁移及实际应用重置仍明确未知。通过交叉链接引用现有 Jolt 和叙事契约，而非重新认证或重复。
 
 ### 生产路径整合（2026-10-18）
 
@@ -365,7 +363,7 @@ Dinosaur Game Offline 保留了明确注明归属的历史目录报告，内容�
 
 ### 测试框架组合与计数（2026-10-18）
 
-[组合／计数章节](benchmarks.md#harness-composition-and-evaluation-accounting)扩展现有 GEPA f1cfdee2856e9dc4b5b4dc5cc2e391d0aa20d819 和 Meta-Harness 8123ccabe2b19fa1123090b2e5f1bacc20963ce8 检查。独立核查检查了十一份链接的实现／文档文件，涵盖耦合提案、全文组件合并、候选哈希、评估路径计数器、部分异常／重试、分类导入检查、种子／数据集分母及基于字符的上下文指标。加载器和评分观察仅限于分类示例；不将论文结果与当前默认值等同。拟议构建器验证、独立成本台账及缺失覆盖夹具仍未实现、未执行。未复现超支、工作流失败、隔离保证或游戏生产改进。
+[组合／计数章节](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/evaluation/benchmarks.md#harness-composition-and-evaluation-accounting)扩展现有 GEPA f1cfdee2856e9dc4b5b4dc5cc2e391d0aa20d819 和 Meta-Harness 8123ccabe2b19fa1123090b2e5f1bacc20963ce8 检查。独立核查检查了十一份链接的实现／文档文件，涵盖耦合提案、全文组件合并、候选哈希、评估路径计数器、部分异常／重试、分类导入检查、种子／数据集分母及基于字符的上下文指标。加载器和评分观察仅限于分类示例；不将论文结果与当前默认值等同。拟议构建器验证、独立成本台账及缺失覆盖夹具仍未实现、未执行。未复现超支、工作流失败、隔离保证或游戏生产改进。
 
 ### 创作反馈与生产失败证据（2026-10-18）
 
@@ -377,7 +375,7 @@ Dinosaur Game Offline 保留了明确注明归属的历史目录报告，内容�
 
 ### 有状态交互缩减（2026-10-18）
 
-[有状态测试章节](gameplay-state.md#stateful-interaction-discovery-and-failure-reduction)新增经独立核查、标注为 6.170.1 的 Hypothesis 官方文档／渲染源码。覆盖内容包括初始化／不变量条件、工厂／拆卸范围、生成的 TestCase 默认值、不稳定结果、缓存／种子／数据块复现限制及超出 max_examples 的执行。2026-10-19 来源后续核查将状态机实现固定至官方 v6.170.1 提交 `718686d1e392968eb0953c043ef249c5d9d11a59`，并限定初始化／步骤覆盖：无异常结果未必包含普通玩法动作或默认不变量求值。其他滚动文档和实际安装仍是独立验证义务。拟议游戏状态重置、缩减轨迹晋级及全成本计数仍未实现。未执行或复现生成测试、状态机、游戏、模型或缺陷发现收益。
+[有状态测试章节](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/evaluation/gameplay-state.md#stateful-interaction-discovery-and-failure-reduction)新增经独立核查、标注为 6.170.1 的 Hypothesis 官方文档／渲染源码。覆盖内容包括初始化／不变量条件、工厂／拆卸范围、生成的 TestCase 默认值、不稳定结果、缓存／种子／数据块复现限制及超出 max_examples 的执行。2026-10-19 来源后续核查将状态机实现固定至官方 v6.170.1 提交 `718686d1e392968eb0953c043ef249c5d9d11a59`，并限定初始化／步骤覆盖：无异常结果未必包含普通玩法动作或默认不变量求值。其他滚动文档和实际安装仍是独立验证义务。拟议游戏状态重置、缩减轨迹晋级及全成本计数仍未实现。未执行或复现生成测试、状态机、游戏、模型或缺陷发现收益。
 
 ### 原生语义观察与动作（2026-10-18）
 
@@ -393,7 +391,7 @@ Dinosaur Game Offline 保留了明确注明归属的历史目录报告，内容�
 
 ### 游戏规则设计搜索（2026-10-18）
 
-[GAVEL 审计](../ecosystem/2d-3d-development.md#gavel-rule-design-search-and-verdict-boundaries)扩展现有资源，不更改其卡片。独立核查将论文 v2 与源码快照 1a849c3ba00c3ecb1194c202451a617ef0556b60 比较，检查变异表示、归档准入／新颖性总体、适应度及完成语义、不同的模拟对局／技能样本、异常／数值超时路径、检查点预算及产物／权利范围。差异被记录为复用前需解决的协议问题，而非论文运行了这一确切源码的证据。Java 源码与随附类的对应关系及完整实验产物仍未经验证。所检查算子不能证明存在双亲交叉，而论文更广义的重组描述保留于原卡片。未执行或复现模型、Ludii 进程、归档反序列化、候选评估或人类兴趣收益。
+[GAVEL 审计](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/ecosystem/2d-3d-development.md#gavel-rule-design-search-and-verdict-boundaries)扩展现有资源，不更改其卡片。独立核查将论文 v2 与源码快照 1a849c3ba00c3ecb1194c202451a617ef0556b60 比较，检查变异表示、归档准入／新颖性总体、适应度及完成语义、不同的模拟对局／技能样本、异常／数值超时路径、检查点预算及产物／权利范围。差异被记录为复用前需解决的协议问题，而非论文运行了这一确切源码的证据。Java 源码与随附类的对应关系及完整实验产物仍未经验证。所检查算子不能证明存在双亲交叉，而论文更广义的重组描述保留于原卡片。未执行或复现模型、Ludii 进程、归档反序列化、候选评估或人类兴趣收益。
 
 ### 光照烘焙完成与持久化（2026-10-18）
 
@@ -421,7 +419,7 @@ Dinosaur Game Offline 保留了明确注明归属的历史目录报告，内容�
 
 ### MarioGPT 约束与评估器边界（2026-10-18）
 
-[MarioGPT 小节](../ecosystem/2d-3d-development.md#mariogpt-requested-constraints-and-executable-verdicts)新增经独立核查的论文 v3 及源码 e62bb2b0106a00734e724e272ba94fb179ad959a。核查区分 250 关重复控制器实验、1,000 样本逐特征遵从测试及以重叠为条件的路径误差；这些并非联合质量保证。固定版本代码从输出重新生成其返回的提示词，使用可配置数量分箱，在预览回退前输出诊断，并启动 JAR 而不返回结构化判定。论文的五管道措辞与所检查默认阈值不同，但这不能证明此源码产生了论文结果。已核查确切源码／文件树／JAR 列表／路线图及代码／图形声明；检查点字节和权重许可仍未经验证。未运行模型、JAR、评估器、预览或游戏。原目录卡片措辞保持不变，拟议的项目自有评估器未实现。
+[MarioGPT 小节](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/ecosystem/2d-3d-development.md#mariogpt-requested-constraints-and-executable-verdicts)新增经独立核查的论文 v3 及源码 e62bb2b0106a00734e724e272ba94fb179ad959a。核查区分 250 关重复控制器实验、1,000 样本逐特征遵从测试及以重叠为条件的路径误差；这些并非联合质量保证。固定版本代码从输出重新生成其返回的提示词，使用可配置数量分箱，在预览回退前输出诊断，并启动 JAR 而不返回结构化判定。论文的五管道措辞与所检查默认阈值不同，但这不能证明此源码产生了论文结果。已核查确切源码／文件树／JAR 列表／路线图及代码／图形声明；检查点字节和权重许可仍未经验证。未运行模型、JAR、评估器、预览或游戏。原目录卡片措辞保持不变，拟议的项目自有评估器未实现。
 
 ### 跨专题档案一致性与发现入口核查（2026-10-18）
 
@@ -437,7 +435,7 @@ Dinosaur Game Offline 保留了明确注明归属的历史目录报告，内容�
 
 ### 面向设计师的行为判定与人格反馈（2026-10-18）
 
-[试玩证据章节](../ecosystem/2d-3d-development.md#designer-facing-playtest-evidence)新增经独立核查的 Microsoft Bedrock GameTest 示例，位于 e0d67e171f11faa3ea5ea3be085e3f1992b27b83，以及 2015 年 MiniDungeons 人格评议器论文及其作者链接的最小模拟器，位于 298b86cac5624e4b121b4d2e5a2fd3cd93c622f7。GameTest 核查检查历史测试版依赖、确切人工编写谓词／tick 预算、未经检查的骑乘者设置、最终观察与按计划观察，以及实验性当前文档范围。MiniDungeons 核查检查可行性／完成／效用的区分、评估总体、训练／比较重叠、表 1 文字解释、逐次运行遥测、动作 300 的计数器重叠、占用图限制及代码／许可／发布边界。不将论文的演化人格及关卡生成流程归于最小发布。两个来源均不能证明人类对生成候选的享受程度。拟议负向对照、留出任务及设计师引导路径未实现。未执行或收集模拟器、JAR、引擎、游戏、模型、参与者数据或服务。
+[试玩证据章节](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/ecosystem/2d-3d-development.md#designer-facing-playtest-evidence)新增经独立核查的 Microsoft Bedrock GameTest 示例，位于 e0d67e171f11faa3ea5ea3be085e3f1992b27b83，以及 2015 年 MiniDungeons 人格评议器论文及其作者链接的最小模拟器，位于 298b86cac5624e4b121b4d2e5a2fd3cd93c622f7。GameTest 核查检查历史测试版依赖、确切人工编写谓词／tick 预算、未经检查的骑乘者设置、最终观察与按计划观察，以及实验性当前文档范围。MiniDungeons 核查检查可行性／完成／效用的区分、评估总体、训练／比较重叠、表 1 文字解释、逐次运行遥测、动作 300 的计数器重叠、占用图限制及代码／许可／发布边界。不将论文的演化人格及关卡生成流程归于最小发布。两个来源均不能证明人类对生成候选的享受程度。拟议负向对照、留出任务及设计师引导路径未实现。未执行或收集模拟器、JAR、引擎、游戏、模型、参与者数据或服务。
 
 ### 混合式生产测试机器人集成（2026-10-19）
 
@@ -445,7 +443,7 @@ Dinosaur Game Offline 保留了明确注明归属的历史目录报告，内容�
 
 ### 面向设计师的轨迹与代理模型反馈（2026-10-19）
 
-[Sonic 轨迹案例](../ecosystem/2d-3d-development.md#sonic-trajectory-visualization-comparing-training-populations)将汇总的生成路径比较与单次回放、因果诊断及测得的设计师收益分开。作者网站／仓库检查未确认匹配的可运行发布；不以无关可视化项目替代。[SuSketch 案例](../ecosystem/2d-3d-development.md#susketch-interactive-surrogate-feedback-with-a-separate-evidence-boundary)区分结构检查、学习所得的对局预测及显式应用的建议。保留论文总体筛选、特定输出准确率、创作研究范围及固定版本代码／论文类别对差异。模型／数据文件仅通过元数据检查；项目整体复用许可及实验复现仍未经验证。拟议对照未实现；未运行引擎、模型、参与者实验或已发布可执行程序。
+[Sonic 轨迹案例](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/ecosystem/2d-3d-development.md#sonic-trajectory-visualization-comparing-training-populations)将汇总的生成路径比较与单次回放、因果诊断及测得的设计师收益分开。作者网站／仓库检查未确认匹配的可运行发布；不以无关可视化项目替代。[SuSketch 案例](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/ecosystem/2d-3d-development.md#susketch-interactive-surrogate-feedback-with-a-separate-evidence-boundary)区分结构检查、学习所得的对局预测及显式应用的建议。保留论文总体筛选、特定输出准确率、创作研究范围及固定版本代码／论文类别对差异。模型／数据文件仅通过元数据检查；项目整体复用许可及实验复现仍未经验证。拟议对照未实现；未运行引擎、模型、参与者实验或已发布可执行程序。
 
 ### 截图定位与录制对话产物（2026-10-19）
 
@@ -511,15 +509,15 @@ Dinosaur Game Offline 保留了明确注明归属的历史目录报告，内容�
 
 ### 创作发布来源与保留的资产卡片（2026-10-19）
 
-现有[版本发布状态表](../ecosystem/2d-3d-development.md#versions-and-release-status)现将 OpenGame、GameXpert-Bench、GameGPT 和 GameGen-Verifier 的可用性陈述关联至独立检查的 README／文件树修订。其四张卡片仍具有实质支持，日期保留。GameGen-Verifier 的文档／文件树设置差异通过其手动输入及符号链接说明加以限定；不声称有全新克隆失败或评估器复现。未推断新的基准、任务数量比较或模型发布关联。
+现有[版本发布状态表](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/ecosystem/2d-3d-development.md#versions-and-release-status)现将 OpenGame、GameXpert-Bench、GameGPT 和 GameGen-Verifier 的可用性陈述关联至独立检查的 README／文件树修订。其四张卡片仍具有实质支持，日期保留。GameGen-Verifier 的文档／文件树设置差异通过其手动输入及符号链接说明加以限定；不声称有全新克隆失败或评估器复现。未推断新的基准、任务数量比较或模型发布关联。
 
 单独一次限定范围来源核查保留了 `trellis`、`triposr`、`hunyuan3d-2` 及 `pixellab`，未更改字段或日期。其输入／输出范围及现有代码／模型／版本限定仍有支持。这不解决组件级许可歧义、托管服务权益或引擎导入保真度。这八项保留结论是额外的抽样核查，而非对目录中每项主张的重新认证。未执行模型、评估器、游戏、生成 API 或受门槛限制的下载。
 
-相邻的四卡核查保留 `gamedevbench`、`agent-game-forge`、`agent-sprite-forge` 及 `cardiverse`，未更改字段／日期。同一[发布状态说明](../ecosystem/2d-3d-development.md#versions-and-release-status)现区分 GameDevBench 论文 v1（132 个任务）与 v2（333 个任务），替换误导性的不带版本历史链接；当前仓库与 v2 均为 333。固定版本来源澄清 Forge 文档所述旧版 Godot 支持，以及 Sprite Forge 作者报告的代码读取器重新渲染检查，而非 GUI 验证。Cardiverse 现有替代输入限定现链接至确切 Replicability Notice。未复现任务语料、导出、引擎、性能结果或评估，别处较早且有效的 GameDevBench README 固定版本予以保留。
+相邻的四卡核查保留 `gamedevbench`、`agent-game-forge`、`agent-sprite-forge` 及 `cardiverse`，未更改字段／日期。同一[发布状态说明](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/ecosystem/2d-3d-development.md#versions-and-release-status)现区分 GameDevBench 论文 v1（132 个任务）与 v2（333 个任务），替换误导性的不带版本历史链接；当前仓库与 v2 均为 333。固定版本来源澄清 Forge 文档所述旧版 Godot 支持，以及 Sprite Forge 作者报告的代码读取器重新渲染检查，而非 GUI 验证。Cardiverse 现有替代输入限定现链接至确切 Replicability Notice。未复现任务语料、导出、引擎、性能结果或评估，别处较早且有效的 GameDevBench README 固定版本予以保留。
 
 ### 现有场景生产卡片对齐（2026-10-19）
 
-对 `infinigen`、`holodeck`、`video2game` 及 `blenderllm` 的限定范围核查修订了后两张卡片，前两张保持不变。Video2Game 现保留文档所述 UE 漫反射烘焙建议，不声称存在普遍导入限制。BlenderLLM 的 12K 数量明确归于发布文档；[场景生产说明](../ecosystem/2d-3d-development.md#3d-execution-interfaces-models-and-environment-systems)区分论文的 8K 描述及不同的产物许可声明，不判定其优先关系。同一说明固定 Holodeck 的场景／资产交接，并链接至现有 Infinigen 契约。清单及源码树观察不能证明运行时失败、成功复现或穷尽性的发布缺失。未进行生成器、模型、引擎、数据集下载或法律资格评估。
+对 `infinigen`、`holodeck`、`video2game` 及 `blenderllm` 的限定范围核查修订了后两张卡片，前两张保持不变。Video2Game 现保留文档所述 UE 漫反射烘焙建议，不声称存在普遍导入限制。BlenderLLM 的 12K 数量明确归于发布文档；[场景生产说明](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/ecosystem/2d-3d-development.md#3d-execution-interfaces-models-and-environment-systems)区分论文的 8K 描述及不同的产物许可声明，不判定其优先关系。同一说明固定 Holodeck 的场景／资产交接，并链接至现有 Infinigen 契约。清单及源码树观察不能证明运行时失败、成功复现或穷尽性的发布缺失。未进行生成器、模型、引擎、数据集下载或法律资格评估。
 
 ### 现有世界模型发布与访问对齐（2026-10-19）
 
@@ -527,7 +525,7 @@ Dinosaur Game Offline 保留了明确注明归属的历史目录报告，内容�
 
 ### 混合渲染器与生产自动化卡片对齐（2026-10-19）
 
-八张互不重叠的现有卡片接受限定范围来源核查：`streamrender-h3`、`solarwm` 及 `autoue` 修订；`solarrenderer`、`code-world-model-brain`、`unigen`、`regression-games` 及 `convai` 保留，日期不变。[世界模型说明](../ecosystem/world-models.md#research-results-versus-released-artifacts)区分组件特定硬件／时序、所检查源码修订及具名的联系信息共享访问门槛。[3D 研究说明](../ecosystem/2d-3d-development.md#3d-execution-interfaces-models-and-environment-systems)将 AutoUE 论文层面的试玩与所检查的跳过移动／直接交互分派器分开。这不能证明运行时失败、穷尽性发布完整性、普遍服务可用性或产物权利资格。保留结论维持迭代调试与自主游玩、参考集成与已确认托管服务、运行时角色与完整游戏生成的区别。未运行或下载模型、引擎、SDK、托管体验、数据集或权重载荷；未接受任何门槛条件。
+八张互不重叠的现有卡片接受限定范围来源核查：`streamrender-h3`、`solarwm` 及 `autoue` 修订；`solarrenderer`、`code-world-model-brain`、`unigen`、`regression-games` 及 `convai` 保留，日期不变。[世界模型说明](../ecosystem/world-models.md#research-results-versus-released-artifacts)区分组件特定硬件／时序、所检查源码修订及具名的联系信息共享访问门槛。[3D 研究说明](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/ecosystem/2d-3d-development.md#3d-execution-interfaces-models-and-environment-systems)将 AutoUE 论文层面的试玩与所检查的跳过移动／直接交互分派器分开。这不能证明运行时失败、穷尽性发布完整性、普遍服务可用性或产物权利资格。保留结论维持迭代调试与自主游玩、参考集成与已确认托管服务、运行时角色与完整游戏生成的区别。未运行或下载模型、引擎、SDK、托管体验、数据集或权重载荷；未接受任何门槛条件。
 
 ### 现有智能体与指令格式卡片对齐（2026-10-19）
 
@@ -553,15 +551,15 @@ Dinosaur Game Offline 保留了明确注明归属的历史目录报告，内容�
 
 ### 在线适配与变更级审计证据（2026-10-19）
 
-[基准方法扩展](benchmarks.md#online-harness-adaptation-and-change-level-audit)结合作者链接的代码 `1cfe254e8d25b15f37048c3730134686abe60335` 阅读 Harness² 论文 v1，并单独阅读 v1 测试框架篡改研究。独立核查检查任务局部对比与正确性、共同基础与经验库、带种子的任务顺序与模型随机性、rollout／计数排除项、已评分行总体及调用方记录的完成元数据。完整性研究仍是论文层面参考，可执行发布可用性未经验证；不将种子控制、模型标志、抽样人工检查及已复现缺陷混为一谈。拟议游戏夹具及迁移比较未实现。未新增资源卡片或执行基准。
+[基准方法扩展](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/evaluation/benchmarks.md#online-harness-adaptation-and-change-level-audit)结合作者链接的代码 `1cfe254e8d25b15f37048c3730134686abe60335` 阅读 Harness² 论文 v1，并单独阅读 v1 测试框架篡改研究。独立核查检查任务局部对比与正确性、共同基础与经验库、带种子的任务顺序与模型随机性、rollout／计数排除项、已评分行总体及调用方记录的完成元数据。完整性研究仍是论文层面参考，可执行发布可用性未经验证；不将种子控制、模型标志、抽样人工检查及已复现缺陷混为一谈。拟议游戏夹具及迁移比较未实现。未新增资源卡片或执行基准。
 
 ### 游戏创作循环与发布边界（2026-10-19）
 
-[三项研究扩展](benchmarks.md#game-edit-loops-reusable-players-and-specification-recovery)将 RSIGame v1、Recursive Game Creator v2 和 GameReplica v1 与固定版本公开源码／产物接口进行核对。独立来源核查涵盖回溯与实时停止、模型辅助观察状态、游戏变更与策略／测试框架变更、原生捕获与官方回放、为空的严格成功字段、视觉评分分母、基于阈值的结果标签及发布／许可范围。RSIGame 清单运算是来源数据检查，而非重新计算游戏玩法评分；RGC 适配器和 GameReplica 展示库未获论文复现认证。未新增资源卡片。拟议比较仍未实现；未执行模型、游戏、引擎、评判器或基准。
+[三项研究扩展](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/evaluation/benchmarks.md#game-edit-loops-reusable-players-and-specification-recovery)将 RSIGame v1、Recursive Game Creator v2 和 GameReplica v1 与固定版本公开源码／产物接口进行核对。独立来源核查涵盖回溯与实时停止、模型辅助观察状态、游戏变更与策略／测试框架变更、原生捕获与官方回放、为空的严格成功字段、视觉评分分母、基于阈值的结果标签及发布／许可范围。RSIGame 清单运算是来源数据检查，而非重新计算游戏玩法评分；RGC 适配器和 GameReplica 展示库未获论文复现认证。未新增资源卡片。拟议比较仍未实现；未执行模型、游戏、引擎、评判器或基准。
 
 ### 上游 GameCraft 证据与分母契约（2026-10-19）
 
-[上游契约说明](benchmarks.md#gamecraft-bench-the-upstream-replay-to-score-contract)直接检查作者链接的 GameCraft 源码 `a43347534374df9a0c1a6c001aa9380862783f6d`，解决相邻 RSIGame 和 Recursive Game Creator 说明所用的依赖。独立核查检查可覆盖的提交／回放／采样上限、基于帧与视频的评判输入、逐要求汇总、捕获的回放错误导致遗漏与评判错误重试耗尽导致记零，以及发布／参考脚本／许可范围。该说明不将评分得分等同于一次完整通关，也不依据参考文件名推断全部任务复现。拟议控制仍未实现。未执行基准、游戏、引擎、模型或评判器；未新增卡片或文档。
+[上游契约说明](https://github.com/OpenEnvision/GameMap/blob/ccb5be4738ccb00d04cfa790d8a41e5271211ab8/docs/evaluation/benchmarks.md#gamecraft-bench-the-upstream-replay-to-score-contract)直接检查作者链接的 GameCraft 源码 `a43347534374df9a0c1a6c001aa9380862783f6d`，解决相邻 RSIGame 和 Recursive Game Creator 说明所用的依赖。独立核查检查可覆盖的提交／回放／采样上限、基于帧与视频的评判输入、逐要求汇总、捕获的回放错误导致遗漏与评判错误重试耗尽导致记零，以及发布／参考脚本／许可范围。该说明不将评分得分等同于一次完整通关，也不依据参考文件名推断全部任务复现。拟议控制仍未实现。未执行基准、游戏、引擎、模型或评判器；未新增卡片或文档。
 
 ### 主动视觉检查与历史上下文控制（2026-10-19）
 

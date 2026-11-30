@@ -3,6 +3,7 @@ import {
   matchesSearch,
   parseSearchQuery,
   rankDocuments,
+  rankSearchMatches,
   searchTitleScore,
 } from "../../website/content/matching.ts";
 
@@ -79,6 +80,62 @@ const bilingual = document("bilingual", "玩法案例", "自动试玩", {
   alternateText: "Godot gameplay examples",
 });
 assert.equal(rankDocuments([bilingual], "Godot 自动试玩")[0]?.key, "bilingual");
+
+const focusedResults = [
+  document(
+    "handbook",
+    "Handbook",
+    "One chapter mentions a graybox.\nAnother chapter discusses playtest reports.",
+  ),
+  document(
+    "journal",
+    "Test journal",
+    "Ask an unfamiliar player to try the graybox playtest.",
+  ),
+  document("overview", "Level design", "", {
+    description: "Plan a graybox playtest and record what new players do.",
+  }),
+  document("exercise", "Graybox a route and watch someone play it", "", {
+    aliases: ["graybox playtest", "灰盒盲测"],
+  }),
+];
+assert.deepEqual(
+  rankSearchMatches(focusedResults, "graybox playtest").map(
+    ({ document }) => document.key,
+  ),
+  ["exercise", "overview"],
+);
+assert.equal(
+  rankSearchMatches(focusedResults, "灰盒盲测")[0]?.document.key,
+  "exercise",
+);
+assert.equal(
+  rankSearchMatches(focusedResults, "灰盒 盲测")[0]?.document.key,
+  "exercise",
+);
+const withText = rankSearchMatches(focusedResults, "graybox playtest", {
+  includeText: true,
+});
+assert.deepEqual(
+  withText.map(({ document }) => document.key),
+  ["exercise", "overview", "journal"],
+);
+assert.equal(withText[2]?.textMatch, true);
+assert.equal(
+  withText[2]?.excerpt,
+  "Ask an unfamiliar player to try the graybox playtest.",
+);
+assert.equal(
+  rankSearchMatches(
+    [
+      document("false-positive", "Release notes", "", {
+        description: "An artificial city redesign",
+      }),
+    ],
+    "CI",
+  ).length,
+  0,
+);
 console.log(
-  "Search ranking checks passed: bilingual titles, compact names, technical terms, punctuation and all-token matching.",
+  "Search ranking checks passed: bilingual titles and tasks, technical terms, focused summaries and coherent text matches.",
 );

@@ -366,6 +366,15 @@ export function validateSourceDemoScope(example, decision, baselineDemo) {
     );
     kind = baselineDemo.kind;
   }
+  if (!decision && (kind === "playable" || kind === "download")) {
+    assert.ok(
+      ["complete-project", "game-code-greybox", "unverified-project"].includes(
+        example.source.scope,
+      ),
+      `Describe the project scope independently of the game release: ${example.id}`,
+    );
+    return;
+  }
   assert.equal(
     example.source.scope,
     kind === "source"

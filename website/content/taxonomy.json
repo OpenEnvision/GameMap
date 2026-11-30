@@ -140,10 +140,6 @@
     "research": {
       "label": "Research & benchmarks",
       "description": "Explore papers, evaluation benchmarks, and research prototypes with their release limits."
-    },
-    "reference": {
-      "label": "Technical references",
-      "description": "Consult specialized APIs, formats, and low-level integration references."
     }
   }
 }

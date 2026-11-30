@@ -1,12 +1,14 @@
-# Verify a game release candidate
+# Testing the build used in a game AI study
 
-A last-minute fix produces a new release candidate, even if its filename stays the same. The team's decision is which evidence still applies and which player paths must run again. For a small team, work from one supported platform and one core loop, keeping the exact installable build with its checks before repeating the gate for other targets.
+A policy trained in the editor may be evaluated by another lab against an exported build. The two can differ in input focus, bundled assets, debug shortcuts or timing. Choose a discrepancy your release test could detect. For example, use a short input trace to check that the packaged game resets the level and awards the first pickup again.
+
+Run the artifact from a clean user profile exactly as a participant would. Keep the artifact hash, launch instructions, trace and expected observations together. Record separately whether a person can finish the interaction and whether the evaluation harness can observe it. An unavailable test hook can otherwise turn a playable level into an apparent gameplay failure.
 
 ## Identify the exact build
 
 Record the source commit, engine and export template versions, preset, target OS and architecture, dependencies, and resulting artifact checksum. Store the install instructions and release notes beside the artifact. Keep signing credentials and production secrets outside the package and build log.
 
-For the [Fuse Courier exercise](../guides/practical-guide.md), export from a clean checkout using the installed Godot version and matching export templates. Name the preset and include the executable and any separate data pack. Godot distinguishes a playable project export from exporting project data alone. Use the [Godot export documentation](https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html) for the actual preset and platform instructions.
+For the [Three.js prototype](../guides/practical-guide.md), unpack the distributed archive in an empty directory and serve those files over HTTP. Open a fresh browser profile, start the room, and inspect the network requests. The page should load the Three.js modules from the unpacked folder without contacting a CDN. Record the archive checksum, browser version and renderer availability alongside the route you tested. [Three.js installation guide](https://threejs.org/manual/pages/installation.html)
 
 ## Exercise the player install and update paths
 
@@ -19,7 +21,7 @@ For the [Fuse Courier exercise](../guides/practical-guide.md), export from a cle
 | Failure and recovery | Interrupt a supported online dependency or suspend and resume the game. For an offline game, verify the core loop with networking unavailable. | Observed error, player-facing recovery, duplicate or lost effects, and reopen result |
 | Packaging and claims | Check the shipped package, credits and store materials against the candidate. Verify that the build contains the features and platform support being advertised. | Build contents, source and license ledger, and screenshot or clip IDs from the candidate |
 
-For a first Fuse Courier release candidate, pick one clean launch, one win, both loss states, pause and resume, three consecutive retries, and quit and relaunch. Record “not applicable” for saves or networking only when the game has no corresponding feature. Use the [Xbox Accessibility Guidelines](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines) to derive appropriate input, caption and visual cue checks. For larger projects, add a separate device, input and locale matrix.
+For the browser prototype, start with a clean page load, one win, both loss states, pause and resume, three retries, and a reload from the same address. Record “not applicable” for saves or networking only when the game has no corresponding feature. Use the [Xbox Accessibility Guidelines](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines) to derive appropriate input, caption and visual cue checks. For larger projects, add a separate device, input and locale matrix.
 
 ## Close source and distribution gaps
 

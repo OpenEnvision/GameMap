@@ -2,13 +2,13 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **121 resources** across engines, assets, coding agents, production, and research. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **143 resources** across engines, assets, coding agents, production, and research. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.github.io/GameMap/)
-- [A practical guide from resources to a working project](./docs/guides/practical-guide.md)
+- [A playable Three.js prototype for testing game rules](./docs/guides/practical-guide.md)
 - [Production research: interfaces, evidence and generative-service boundaries](./docs/production/overview.md)
-- [Tutorials, playable demos, and complete example-game source](./tutorials-and-demos.md)
-- [Coding agents × games: skills, bridges, evaluations, and game code](./coding-agent-game-code.md)
+- [Game examples: playable builds and creator sources](https://openenvision.github.io/GameMap/examples/)
+- [Coding agents: skills, engine bridges, and evaluations](./docs/ecosystem/agents.md)
 - [Testing library: games, AI environments, assets, rigs, and motion data](./docs/reference/testing-library.md)
 - [Contributing and data maintenance](./CONTRIBUTING.md) · [Structured JSON](./resources.json)
 
@@ -27,15 +27,15 @@ This catalog lists **121 resources** across engines, assets, coding agents, prod
 ## Contents
 
 - [1. Agents & engine bridges](#agents) — 21 resources
-- [2. Engines & rendering](#engines) — 15 resources
-- [3. 2D art & sprites](#2d) — 5 resources
-- [4. 3D assets & animation](#3d) — 16 resources
-- [5. Audio & voice](#audio) — 4 resources
-- [6. Game creation & design](#production) — 18 resources
-- [7. Runtime AI & NPCs](#runtime) — 2 resources
-- [8. Testing & QA](#testing) — 16 resources
-- [9. Publishing](#publishing) — 5 resources
-- [10. World models](#world) — 19 resources
+- [2. Engines & rendering](#engines) — 14 resources
+- [3. 2D art & sprites](#2d) — 7 resources
+- [4. 3D assets & animation](#3d) — 18 resources
+- [5. Audio & voice](#audio) — 15 resources
+- [6. Game creation & design](#production) — 19 resources
+- [7. Runtime AI & NPCs](#runtime) — 3 resources
+- [8. Testing & QA](#testing) — 18 resources
+- [9. Publishing](#publishing) — 8 resources
+- [10. World models](#world) — 20 resources
 
 <a id="agents"></a>
 
@@ -51,6 +51,8 @@ This catalog lists **121 resources** across engines, assets, coding agents, prod
 | [OpenCode](https://opencode.ai/docs/) | An open-source coding agent with multiple model providers, Plan / Build modes, and project instructions. | Tools & platforms | Planning / Coding / Testing |
 | [Cline](https://github.com/cline/cline) | An open-source coding agent with multiple models, Plan / Act modes, project rules, and MCP support. | Tools & platforms | Planning / Coding / Testing |
 | [Aider](https://github.com/Aider-AI/aider) | A terminal AI pair-programming tool built around repository maps, Git changes, and lint and test feedback. | Tools & platforms | Coding / Testing |
+| [Cursor](https://cursor.com/docs/agent/overview) | Use Cursor’s editor agent to navigate a game codebase, edit files, and run local builds or tests. | Tools & platforms | Planning / Coding / Testing |
+| [GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-agent-mode) | Use IDE agent mode for multi-file game-code changes and terminal-assisted verification. | Tools & platforms | Coding / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -90,6 +92,18 @@ Tags: `IDE` · `CLI` · `Multiple models` · `MCP` · `Plan / Act`. Source revie
 Useful for changes across files, refactoring, and testable logic in existing game projects, with model options including DeepSeek. It accepts supplied screenshots with a vision-capable model. Its code editing workflow does not directly control Unity, UE, or Blender editors; automated screenshot capture and game interaction need a separate setup.
 
 Tags: `CLI` · `Git` · `Repository map` · `Multiple models` · `Refactoring`. Source reviewed: 2026-10-19. Further reading: [User documentation](https://aider.chat/docs/) · [Screenshot and image input](https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/docs/usage/images-urls.md#L11-L27)
+
+**[Cursor](https://cursor.com/docs/agent/overview)**
+
+Use project rules to record the engine version, build commands, and code conventions, then review the file diff and verify gameplay in the engine. Terminal behavior depends on the configured execution mode. Cloud agents have a separate environment and setup.
+
+Tags: `Coding agent` · `IDE` · `Project rules` · `Terminal`. Source reviewed: 2026-11-26. Further reading: [Cursor editor download](https://cursor.com/download) · [Cursor terminal integration](https://cursor.com/help/ai-features/terminal)
+
+**[GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-agent-mode)**
+
+Copilot can propose edits, suggest terminal commands, and iterate on errors. Use the local engine or build runner to validate scripts, scenes, and gameplay. IDE support, credit limits, and administrator policies affect available features.
+
+Tags: `Coding agent` · `VS Code` · `IDE` · `MCP`. Source reviewed: 2026-11-26. Further reading: [GitHub Copilot plans and availability](https://docs.github.com/en/copilot/get-started/plans) · [Copilot IDE integrations](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide)
 
 </details>
 
@@ -152,19 +166,11 @@ Tags: `Official` · `Agent Skills` · `Unity` · `CLI` · `MCP`. Source reviewed
 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
-| [DeepSeek · Agent Integrations](https://api-docs.deepseek.com/guides/anthropic_api/) | Official guidance for using DeepSeek as a model backend within agent harnesses such as Claude Code. | Technical references | Planning / Coding / Testing |
 | [AGENTS.md](https://agents.md/) | An open Markdown format for giving coding agents build commands, test rules, and project conventions. | Guides & examples | Planning / Coding / Testing / Shipping |
 | [Agent Skills](https://agentskills.io/home) | An open format that packages domain workflows as SKILL.md instructions, scripts, and reference materials. | Guides & examples | Planning / Coding / Assets / Scenes / Testing / Shipping |
-| [Windows · UI Automation and Input Semantics](https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-controlpatternsoverview) | Exposes provider-supported accessibility control patterns for inspecting and manipulating desktop editor controls. | Technical references | Coding / Scenes / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
-
-**[DeepSeek · Agent Integrations](https://api-docs.deepseek.com/guides/anthropic_api/)**
-
-The Anthropic API compatibility layer connects DeepSeek to existing tool loops. The harness handles files, tests, and engine connections. The guide supports ordinary tool calls but ignores the server-side mcp_servers field and does not support MCP-specific content blocks. Client-side MCP tools therefore remain the harness's responsibility; API compatibility does not establish complete feature parity.
-
-Tags: `DeepSeek` · `Model backend` · `Harness` · `API compatibility` · `Scope`. Source reviewed: 2026-10-18.
 
 **[AGENTS.md](https://agents.md/)**
 
@@ -177,12 +183,6 @@ Tags: `Project instructions` · `Project conventions` · `Open format` · `Conte
 Useful for repeatable game tasks such as sprite normalization, GLB export, scene inspection, and regression testing, with domain knowledge loaded as needed. Skills provide procedures and resources; engine control still requires tools, dependencies, and a compatible client.
 
 Tags: `Skills` · `Open format` · `Workflows` · `Progressive loading`. Source reviewed: 2026-10-18.
-
-**[Windows · UI Automation and Input Semantics](https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-controlpatternsoverview)**
-
-Provider support must be probed per control; no specific game editor is assumed accessible. UIA coordinates are physical pixels, while absolute mouse input uses normalized desktop coordinates. Bounding rectangles may contain occluded points, foreground activation can be refused, and input insertion does not prove application completion. Integrity restrictions must be respected.
-
-Tags: `Windows` · `Accessibility` · `Native GUI` · `CUA` · `DPI`. Source reviewed: 2026-10-19. Further reading: [Properties and occlusion](https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-automation-element-propids) · [Input and integrity limits](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-sendinput) · [DPI coordinates](https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-screenscaling) · [Window/display capture and frame lifetime](https://learn.microsoft.com/en-us/windows/apps/develop/media-authoring-processing/screen-capture) · [GameMap: native UI evidence boundaries](https://github.com/OpenEnvision/GameMap/blob/main/docs/production/engine-operations.md#native-gui-automation-is-a-separate-evidence-surface)
 
 </details>
 
@@ -263,37 +263,16 @@ Tags: `Three.js` · `React` · `R3F` · `pmndrs` · `Declarative scenes`. Source
 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
-| [Godot · Command Line Tutorial](https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html) | Godot's official CLI reference for headless operation, script checks, asset import, execution, and export. | Technical references | Coding / Testing / Shipping |
 | [Three.js · Examples](https://threejs.org/examples/) | Official runnable Three.js graphics examples with their HTML and JavaScript source. | Guides & examples | Coding / Assets / Scenes / Testing |
-| [Unreal Engine · Remote Control API](https://dev.epicgames.com/documentation/unreal-engine/remote-control-for-unreal-engine) | Exposes reflected editor properties and functions over HTTP for external tooling. | Technical references | Coding / Scenes / Testing |
-| [Unity · Addressables Build and Loading APIs](https://docs.unity3d.com/Packages/com.unity.addressables@1.21/manual/build-scripting-start-build.html) | Builds addressable content from explicit profiles and loads assets through asynchronous handles. | Technical references | Assets / Coding / Shipping |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
-
-**[Godot · Command Line Tutorial](https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html)**
-
-Lets coding agents launch projects, read logs, parse scripts, and export builds through commands, reducing GUI dependence. The --check-only flag parses a script supplied with --script; it does not execute gameplay tests. Supported flags vary by build type, and unknown flags are silently ignored; check the selected binary's --help. Headless runs cannot replace real rendering and input tests.
-
-Tags: `Godot` · `CLI` · `Headless` · `Builds` · `Reproducibility`. Source reviewed: 2026-10-19.
 
 **[Three.js · Examples](https://threejs.org/examples/)**
 
 Provides minimal references for loaders, lighting, materials, animation, and rendering techniques to adapt into game scenes. The website and dev branch change continuously; keep source, addons, and runtime on the same release rather than mixing example versions.
 
 Tags: `Three.js` · `Official examples` · `Materials` · `Loaders` · `Runnable source`. Source reviewed: 2026-10-18. Further reading: [Example source](https://github.com/mrdoob/three.js/tree/dev/examples)
-
-**[Unreal Engine · Remote Control API](https://dev.epicgames.com/documentation/unreal-engine/remote-control-for-unreal-engine)**
-
-Remote Control provides a native engine integration surface distinct from a community MCP bridge. Property writes can request editor transactions and change notifications, but an acknowledged mutation does not establish package-save completion. The rolling Epic guide labels this feature Beta and disables it by default in packaged builds and -game. Enable the appropriate plugin, restrict network exposure, and qualify editor versus packaged-runtime access separately.
-
-Tags: `Unreal Engine` · `HTTP` · `Editor automation` · `State mutation`. Source reviewed: 2026-10-18. Further reading: [HTTP API reference](https://dev.epicgames.com/documentation/en-us/unreal-engine/remote-control-api-http-reference-for-unreal-engine)
-
-**[Unity · Addressables Build and Loading APIs](https://docs.unity3d.com/Packages/com.unity.addressables@1.21/manual/build-scripting-start-build.html)**
-
-The checked Addressables 1.21 documentation separates content builds from executable builds. Build settings, active profile, builder, and content-state file affect outputs. Runtime loading returns a handle whose status and result must be checked and later released. A key matching several assets can select only the first; preserve dependency and cache provenance.
-
-Tags: `Unity` · `Addressables` · `Asset dependencies` · `Async loading` · `Content builds`. Source reviewed: 2026-10-18. Further reading: [LoadAssetAsync reference](https://docs.unity3d.com/kr/Packages/com.unity.addressables%401.21/api/UnityEngine.AddressableAssets.Addressables.LoadAssetAsync.html)
 
 </details>
 
@@ -305,10 +284,12 @@ Tags: `Unity` · `Addressables` · `Asset dependencies` · `Async loading` · `C
 | [Unity](https://docs.unity3d.com/Manual/index.html) | A game engine for building 2D and 3D projects with an editor, C# scripting, rendering, physics, and asset workflows. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing / Shipping |
 | [Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine) | A game engine for creating interactive projects with C++, Blueprints, rendering, animation, physics, and packaging workflows. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing / Shipping |
 | [Three.js](https://github.com/mrdoob/three.js) | A JavaScript 3D rendering library for browsers, with scenes, cameras, materials, and loaders. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing / Shipping |
-| [Phaser](https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game) | A JavaScript framework for building 2D browser games with scenes, animation, input, and collision systems. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing / Shipping |
+| [Phaser](https://www.phaser.io/oss/docs/phaser/getting-started/installation) | A JavaScript framework for building 2D browser games with scenes, animation, input, and collision systems. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing / Shipping |
 | [FastNoise Lite](https://github.com/Auburn/FastNoiseLite) | A portable noise library for procedural terrain and material inputs. | Tools & platforms | Coding / Assets |
-| [DirectX Shader Compiler](https://github.com/microsoft/DirectXShaderCompiler) | HLSL compilation through the dxc command line and compiler APIs. | Technical references | Coding / Testing / Shipping |
 | [GDevelop AI & MCP](https://gdevelop.io/features) | A visual 2D and 3D game engine with an integrated AI helper and an official MCP connection for coding agents. | Tools & platforms | Coding / Scenes / Testing / Shipping |
+| [Bevy](https://bevy.org/) | Build 2D and 3D games in Rust with Bevy’s entity-component system, renderer, and plugins. | Tools & platforms | Coding / Scenes |
+| [GameMaker](https://gamemaker.io/en) | Author 2D games with GameMaker’s room editor, GameMaker Language, and visual scripting. | Tools & platforms | Coding / Scenes / Shipping |
+| [Roblox Studio](https://create.roblox.com/docs/studio) | Build and playtest 3D Roblox games in Studio with Luau scripts and device emulation. | Tools & platforms | Coding / Scenes / Testing / Shipping |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -337,11 +318,11 @@ Lets agents build browser-testable 3D prototypes directly in TypeScript or JavaS
 
 Tags: `Three.js` · `JavaScript` · `WebGL` · `WebGPU` · `Rendering library`. Source reviewed: 2026-10-18. Further reading: [Official manual](https://threejs.org/manual/) · [Official examples](https://threejs.org/examples/)
 
-**[Phaser](https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game)**
+**[Phaser](https://www.phaser.io/oss/docs/phaser/getting-started/installation)**
 
-Useful for quickly building browser-testable 2D core loops organized around preload / create / update. In the tutorial, scaled static Arcade Physics objects need their collision bodies refreshed. A visible scene alone does not verify input, restart behavior, or lifecycle handling.
+Start a 2D browser game with the current Phaser 4 installation guide, then use the matching framework documentation for scenes, input, physics and rendering. Existing Phaser 3 projects can use the versioned tutorial and official migration guide. Confirm input, restart behavior and lifecycle handling in the browser.
 
-Tags: `Phaser` · `2D` · `JavaScript` · `Browser games` · `Arcade Physics`. Source reviewed: 2026-10-18. Further reading: [Framework source](https://github.com/phaserjs/phaser) · [Official documentation](https://docs.phaser.io/)
+Tags: `Phaser` · `2D` · `JavaScript` · `Browser games` · `Arcade Physics`. Source reviewed: 2026-11-26. Further reading: [Framework source](https://github.com/phaserjs/phaser) · [Official documentation](https://docs.phaser.io/) · [Official Phaser 3 tutorial](https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game) · [Phaser 3 to Phaser 4 migration guide](https://phaser.io/news/2026/04/migrating-from-phaser-3-to-phaser-4-what-you-need-to-know)
 
 **[FastNoise Lite](https://github.com/Auburn/FastNoiseLite)**
 
@@ -349,17 +330,29 @@ Provides 2D/3D sampling, fractals and domain warping across multiple languages u
 
 Tags: `Procedural generation` · `Noise` · `Terrain`. Source reviewed: 2026-10-18.
 
-**[DirectX Shader Compiler](https://github.com/microsoft/DirectXShaderCompiler)**
-
-Compiler-call success and shader compilation success are separate: inspect the result status, diagnostics and requested outputs. Target profiles, include dependencies and build configuration matter. A compiled shader does not establish rendering correctness or target-device compatibility.
-
-Tags: `Shaders` · `HLSL` · `Build validation`. Source reviewed: 2026-10-18. Further reading: [Compiler API guide](https://github.com/microsoft/DirectXShaderCompiler/wiki/Using-dxc.exe-and-dxcompiler.dll)
-
 **[GDevelop AI & MCP](https://gdevelop.io/features)**
 
 Turn a feature request into editable scenes, objects, behaviors and event logic, then preview the game or ask an agent to run gameplay tests. GDevelop also exports games for web, mobile and desktop. The MCP connection requires the desktop editor to remain open on the same computer; event generation and asset searches use online services and require sign-in. Review and save the changes in the editor before exporting.
 
 Tags: `GDevelop` · `Visual game editor` · `AI-assisted development` · `MCP`. Source reviewed: 2026-11-24. Further reading: [Official MCP setup and workflow](https://wiki.gdevelop.io/gdevelop5/interface/ai/mcp/) · [Engine source](https://github.com/4ian/GDevelop)
+
+**[Bevy](https://bevy.org/)**
+
+Bevy provides 2D and 3D rendering, scene loading, animation, and glTF support. For an existing game, match the examples and migration guides to the Bevy version in Cargo.lock. The engine code is dual-licensed under MIT or Apache-2.0. Check the asset credits before copying example artwork or audio.
+
+Tags: `Rust` · `ECS` · `Game engine` · `Open source` · `WebAssembly`. Source reviewed: 2026-11-26. Further reading: [Bevy engine source](https://github.com/bevyengine/bevy) · [Bevy official examples](https://bevy.org/examples/) · [Bevy sample asset credits](https://github.com/bevyengine/bevy/blob/main/CREDITS.md)
+
+**[GameMaker](https://gamemaker.io/en)**
+
+GameMaker supports code and visual scripting for objects, rooms, and gameplay. Its free edition is for non-commercial use. Commercial releases require a qualifying license, and console export has separate tier and platform requirements.
+
+Tags: `Game engine` · `GML` · `2D` · `Visual scripting`. Source reviewed: 2026-11-26. Further reading: [GameMaker manual](https://manual.gamemaker.io/) · [GameMaker commercial and console licenses](https://gamemaker.io/en/help/articles/how-to-upgrade-your-gamemaker-licence)
+
+**[Roblox Studio](https://create.roblox.com/docs/studio)**
+
+Studio supports scene building, scripting, collaboration, and playtesting before you publish within Roblox. New cloud projects are private by default. Public release depends on the account’s eligibility, publishing settings, and platform requirements.
+
+Tags: `Game engine` · `Luau` · `Roblox` · `Playtesting` · `UGC`. Source reviewed: 2026-11-26. Further reading: [Roblox Studio testing modes](https://create.roblox.com/docs/studio/testing-modes) · [Publish Roblox games and places](https://create.roblox.com/docs/production/publishing/publish-games-and-places)
 
 </details>
 
@@ -425,7 +418,9 @@ Tags: `Agent Skill` · `Sprite pipeline` · `Animation` · `Asset QA`. Source re
 | [PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp) | Generates pixel characters, animation, and seamless tilesets through API and MCP tools. | Tools & platforms | Assets / Scenes |
 | [Scenario](https://www.scenario.com/) | Builds consistent game art pipelines with custom style models and batch generation. | Tools & platforms | Assets / Scenes |
 | [OpenAI Image Generation](https://developers.openai.com/api/docs/guides/image-generation) | Generate and edit raster art using image endpoints or a conversational image-generation tool. | Tools & platforms | Assets |
-| [MSDF Atlas Generator](https://github.com/Chlumsky/msdf-atlas-gen) | A command-line and library tool for generating distance-field font atlases. | Technical references | Assets / Shipping |
+| [Aseprite](https://aseprite.org/) | Draw and animate pixel art, then export sprite sheets and frame metadata for 2D games. | Tools & platforms | Assets |
+| [Spine](https://esotericsoftware.com/) | Rig and animate 2D characters, then play and blend their animations in a game engine. | Tools & platforms | Assets / Scenes |
+| [Kenney Game Assets](https://kenney.nl/assets/category:2D) | Download consistent 2D game art for sprites, tiles, interfaces and fast prototypes. | Tools & platforms | Assets / Scenes |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -452,11 +447,23 @@ Generate or edit raster images through the Images API or multi-turn Responses wo
 
 Tags: `asset-generation`. Source reviewed: 2026-10-18.
 
-**[MSDF Atlas Generator](https://github.com/Chlumsky/msdf-atlas-gen)**
+**[Aseprite](https://aseprite.org/)**
 
-Produces glyph textures and layout metadata from fonts. The default character set is ASCII unless overridden, so multilingual coverage must be explicit. Sample atlas color channels as linear data rather than sRGB; font licensing remains independent.
+Keep the layered .aseprite source with named animation tags. Export the sheet PNG and a matching JSON manifest from the editor or command line, then test frame order, timing and trimmed sprite placement in your game. The publisher offers paid builds and source under the Aseprite EULA. Its FAQ permits commercial artwork made with the editor and restricts redistribution of the editor itself.
 
-Tags: `Fonts` · `MSDF` · `UI`. Source reviewed: 2026-10-18.
+Tags: `Pixel art` · `Sprites` · `Sprite sheets` · `Texture atlas` · `Frame animation` · `CLI`. Source reviewed: 2026-11-26. Further reading: [Sprite sheet export](https://aseprite.org/docs/sprite-sheet/) · [Command-line export options](https://aseprite.org/docs/cli/) · [Editor and artwork licensing FAQ](https://aseprite.org/faq/)
+
+**[Spine](https://esotericsoftware.com/)**
+
+Build a bone hierarchy and animate parts of a character independently. Use the paid editor to export skeleton data and a texture atlas, then load them with a matching Spine Runtime for Unity, Unreal Engine, Godot or a supported web toolkit. Advanced features such as meshes depend on the editor edition. Match editor and runtime versions and read the licenses before integrating a runtime into a distributed game.
+
+Tags: `2D animation` · `Skeletal animation` · `Rigging` · `Texture atlas` · `Unity` · `Unreal Engine` · `Godot` · `Phaser`. Source reviewed: 2026-11-26. Further reading: [Engine runtimes and export formats](https://esotericsoftware.com/spine-runtimes) · [Editor editions and trial limits](https://esotericsoftware.com/spine-purchase) · [Editor and runtime license terms](https://esotericsoftware.com/spine-editor-license)
+
+**[Kenney Game Assets](https://kenney.nl/assets/category:2D)**
+
+Start with the 2D catalog and choose a pack for a small playable level or interface. Keep the pack name, source link and included license file with the project. Kenney says assets from its asset pages are CC0, including for commercial projects, and its site also groups 3D models and sound packs separately. Preserve the art style by choosing related packs and test tile alignment and sprite origins after import.
+
+Tags: `Game assets` · `Sprites` · `Tilesets` · `User interface` · `Asset packs` · `CC0`. Source reviewed: 2026-11-26. Further reading: [All Kenney asset packs](https://kenney.nl/assets) · [Example CC0 pack: RPG Base](https://kenney.nl/assets/rpg-base) · [Official asset license FAQ](https://kenney.nl/support)
 
 </details>
 
@@ -549,6 +556,8 @@ Tags: `scene-generation` · `explicit-3d` · `Gaussian-surfels` · `camera-contr
 | [HY-Motion 1.0](https://github.com/Tencent-Hunyuan/HY-Motion-1.0) · 2025 | Generates skeletal humanoid motion from text with public inference code and model weights. | Tools & platforms | Assets |
 | [Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | Versioned text-to-model generation with separate geometry and texture seeds. | Tools & platforms | Assets |
 | [Adobe Mixamo](https://www.mixamo.com/) | Automatically rigs humanoid characters and transfers motion-library animations to models for game asset workflows. | Tools & platforms | Assets |
+| [Blockbench](https://blockbench.net/) | Model, texture and animate low-poly 3D props and characters in a desktop or browser editor. | Tools & platforms | Assets |
+| [Poly Haven](https://polyhaven.com/all) | Download CC0 3D models, physically based textures and HDRIs for game environments. | Tools & platforms | Assets / Scenes |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -615,6 +624,18 @@ Upload a clean character mesh, fit a humanoid skeleton and choose motion clips, 
 
 Tags: `Character rigging` · `Skeletal animation` · `Humanoid` · `Animation library`. Source reviewed: 2026-11-24. Further reading: [Official requirements and account restrictions](https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html)
 
+**[Blockbench](https://blockbench.net/)**
+
+Start a generic model, paint its textures and export glTF or GLB when the target engine supports it. Blockbench also has dedicated formats for games such as Minecraft. Keep the editable project and test materials and animations in the target importer, especially when converting expression-based animation to glTF keyframes. The project publishes its editor code under GPLv3 and distinguishes original user-created models and textures from that code license.
+
+Tags: `Low-poly modeling` · `Pixel textures` · `Animation` · `glTF` · `GLB`. Source reviewed: 2026-11-26. Further reading: [Game-engine export formats](https://blockbench.net/wiki/guides/export-formats/) · [Animation expressions and export behavior](https://blockbench.net/wiki/guides/animation-expressions/) · [Editor source and license](https://github.com/JannisX11/blockbench)
+
+**[Poly Haven](https://polyhaven.com/all)**
+
+Choose a model, texture set or lighting image and download files at a practical resolution for the target platform. Check materials, scale and collision after importing. Poly Haven licenses the assets as CC0. For products using its live API, the publisher separately requires source attribution and a unique User-Agent.
+
+Tags: `Asset library` · `3D models` · `PBR` · `Textures` · `HDRI` · `CC0`. Source reviewed: 2026-11-26. Further reading: [Asset license](https://polyhaven.com/license) · [API access and attribution conditions](https://polyhaven.com/our-api)
+
 </details>
 
 ### Tutorial
@@ -638,6 +659,40 @@ Tags: `Blender` · `Python` · `bpy` · `Context` · `Automation`. Source review
 
 ## Audio & voice
 
+### Framework
+
+| Resource | Purpose and scope | Collection | Stages |
+| --- | --- | --- | --- |
+| [howler.js](https://github.com/goldfire/howler.js) | Add browser-game audio playback, short sound cues, fades, and stereo or spatial effects. | Tools & platforms | Coding / Scenes |
+
+<details>
+<summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[howler.js](https://github.com/goldfire/howler.js)**
+
+Use audio sprites for many short cues in one file, or play longer background tracks separately. The JavaScript library defaults to Web Audio and falls back to HTML5 Audio. Test playback after user interaction and select formats supported by the target browsers. It plays assets that your project already supplies.
+
+Tags: `Engine integration` · `Web Audio` · `JavaScript` · `Audio sprites` · `Spatial audio`. Source reviewed: 2026-11-26. Further reading: [Live examples](https://howlerjs.com/) · [Mobile playback notes](https://github.com/goldfire/howler.js#mobile-playback)
+
+</details>
+
+### Documentation
+
+| Resource | Purpose and scope | Collection | Stages |
+| --- | --- | --- | --- |
+| [Godot · Game Audio](https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html) | Route music, effects, and dialogue through Godot audio buses and configure playback in scenes. | Guides & examples | Scenes / Testing |
+
+<details>
+<summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[Godot · Game Audio](https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html)**
+
+Use Godot’s stable documentation to separate volume groups, route streams, add effects, and check the master mix for clipping. Test browser exports separately. The stable docs note that bus effects are unavailable in the web export’s default Sample playback mode and require Stream mode, which can change latency.
+
+Tags: `Engine integration` · `Godot` · `Audio buses` · `Editing & mixing` · `Web export`. Source reviewed: 2026-11-26. Further reading: [Audio stream guide](https://docs.godotengine.org/en/stable/tutorials/audio/audio_streams.html) · [Audio playback on web exports](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html#audio-playback)
+
+</details>
+
 ### Tool
 
 | Resource | Purpose and scope | Collection | Stages |
@@ -646,15 +701,24 @@ Tags: `Blender` · `Python` · `bpy` · `Context` · `Automation`. Source review
 | [Stable Audio Open 1.0](https://huggingface.co/stabilityai/stable-audio-open-1.0) · 2024 | Provides downloadable text-to-audio weights and local tools for sound effects and field recordings. | Tools & platforms | Assets |
 | [ElevenLabs Music](https://elevenlabs.io/docs/overview/capabilities/music) | Prompted music generation with composition plans, references and section editing. | Tools & platforms | Assets |
 | [ElevenLabs Speech Generation](https://elevenlabs.io/docs/api-reference/text-to-speech/convert) | Voice-conditioned speech synthesis with pronunciation dictionaries and neighboring-request continuity controls. | Tools & platforms | Assets |
+| [Suno](https://suno.com/making-a-song-101) | Generate menu music, themes, and soundtrack sketches from text or lyrics in a hosted editor. | Tools & platforms | Assets |
+| [Google Lyria 3](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/lyria/lyria-3) | Generate music cues and longer compositions from text or images through Google Cloud. | Tools & platforms | Assets |
+| [Kenney Audio Assets](https://kenney.nl/assets/category:Audio) | Download CC0 game audio packs for menus, impacts, voice cues, and short music jingles. | Tools & platforms | Assets |
+| [Freesound](https://freesound.org/) | Find recorded sound effects, Foley, and ambience by license for game audio. | Tools & platforms | Assets |
+| [Bfxr](https://www.bfxr.net/) | Synthesize jump, pickup, and interface effects in the browser and export WAV. | Tools & platforms | Assets |
+| [Audacity](https://www.audacityteam.org/) | Record, trim, clean up, and batch-export dialogue, sound effects, and music loops locally. | Tools & platforms | Assets |
+| [Piper TTS](https://github.com/OHF-Voice/piper1-gpl) | Generate placeholder narration and dialogue offline from text with downloadable voice models. | Tools & platforms | Assets |
+| [FMOD Studio](https://www.fmod.com/products/studio) | Build adaptive music and event-driven sound effects for Unity and Unreal Engine projects. | Tools & platforms | Assets / Scenes / Shipping |
+| [Audiokinetic Wwise](https://info.audiokinetic.com/wwise-product-launcher-introduction) | Implement interactive music, spatial sound, and state-driven mixing in Unity and Unreal Engine. | Tools & platforms | Assets / Scenes / Shipping |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
 
 **[ElevenLabs Sound Effects](https://elevenlabs.io/docs/overview/capabilities/sound-effects)**
 
-Describe footsteps, impacts, UI feedback, or environmental sounds, control duration, and export audio for a game engine. The documentation describes loop-enabled generation for seamless repeat playback and a 30-second maximum per clip. Its overview lists MP3 for all effects and 48 kHz WAV for non-looping effects; API format support and plan requirements should be checked separately. Loop quality still needs validation in the target game. This is a hosted audio service. The public SDK connects to its API and does not release the generation model or a complete game project.
+Describe footsteps, impacts, UI feedback, or environmental sounds, control duration, and export audio for a game engine. The documentation describes loop-enabled generation for seamless repeat playback and a 30-second maximum per clip. Its overview lists MP3 for all effects and 48 kHz WAV for non-looping effects; API format support and plan requirements should be checked separately. Loop quality still needs validation in the target game. This is a hosted audio service. The public SDK connects to its API and does not release the generation model or a complete game project. ElevenCreative’s sound-effects terms cover use in a larger production such as a game, subject to plan and usage restrictions. Check the separate restrictions on offering isolated files or sound libraries.
 
-Tags: `Sound effects` · `Foley` · `Ambience` · `Audio loops` · `API` · `Commercial service`. Source reviewed: 2026-10-19. Further reading: [Product walkthrough](https://elevenlabs.io/docs/eleven-creative/playground/sound-effects) · [Sound Effects API reference](https://elevenlabs.io/docs/api-reference/text-to-sound-effects/convert)
+Tags: `Sound effects` · `Foley` · `Ambience` · `Audio loops` · `API` · `Commercial service`. Source reviewed: 2026-11-26. Further reading: [Product walkthrough](https://elevenlabs.io/docs/eleven-creative/playground/sound-effects) · [Sound Effects API reference](https://elevenlabs.io/docs/api-reference/text-to-sound-effects/convert) · [Sound Effects output terms](https://elevenlabs.io/creative-terms)
 
 - **Demo · interactive:** [Sound effects generator](https://elevenlabs.io/sound-effects). Official text-to-audio generator and sound examples; this is an audio tool, not a playable game.
 - **Source · sdk:** [Official Python SDK](https://github.com/elevenlabs/elevenlabs-python). API client source only; generation model and complete game source are not included.
@@ -681,6 +745,60 @@ Tags: `audio-generation`. Source reviewed: 2026-10-18. Further reading: [ElevenL
 The speech endpoint accepts versioned pronunciation dictionaries and previous/next text or request context. Zero-retention mode is enterprise-only and disables history-based continuity features; verify model compatibility. October 2026 policy restricts AI-development/training datasets and requires approval for under-18-directed products. These constraints are distinct from ordinary output-commercial rights and free-plan restrictions.
 
 Tags: `speech-generation` · `audio-generation`. Source reviewed: 2026-10-18. Further reading: [Prohibited Use Policy (October 2026)](https://elevenlabs.io/use-policy) · [Non-EEA general terms (October 2026)](https://elevenlabs.io/terms-of-use)
+
+**[Suno](https://suno.com/making-a-song-101)**
+
+Use text, lyrics, or cleared audio as a starting point. Suno’s web workflow supports WAV downloads on paid plans, and Studio supports WAV mixes and stems. Suno’s terms limit commercial use to eligible paid-plan outputs obtained through permitted downloads. Free-tier outputs are personal and noncommercial. Check the plan in effect when creating and downloading each track, and keep its release records.
+
+Tags: `Music generation` · `Soundtracks` · `Lyrics` · `WAV` · `Stems`. Source reviewed: 2026-11-26. Further reading: [Open the music generator](https://suno.com/create) · [Suno terms](https://suno.com/terms) · [Studio export guide](https://help.suno.com/en/articles/13925249)
+
+**[Google Lyria 3](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/lyria/lyria-3)**
+
+Lyria 3 Clip and Pro are hosted preview models documented with an API and cloud studio workflow. Clip produces up to 30 seconds and Pro up to 184 seconds. The current model card lists MP3 output, optional vocals, and SynthID watermarking. Check model availability, billing, and Google Cloud’s pre-GA terms for the intended deployment.
+
+Tags: `Music generation` · `Soundtracks` · `API` · `Preview`. Source reviewed: 2026-11-26. Further reading: [Music generation API guide](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/music/generate-music) · [Google Cloud service terms](https://cloud.google.com/terms/service-terms)
+
+**[Kenney Audio Assets](https://kenney.nl/assets/category:Audio)**
+
+Choose packs for interface feedback, impacts, RPG sounds, voice cues, and jingles. Kenney marks its asset-page downloads CC0. Keep each pack’s source and license with your project, and audition the clips at the volume and format used by your engine.
+
+Tags: `Sound libraries` · `Sound effects` · `Game audio` · `CC0` · `UI sounds`. Source reviewed: 2026-11-26. Further reading: [Interface sounds](https://kenney.nl/assets/interface-sounds) · [Music jingles](https://kenney.nl/assets/music-jingles) · [Kenney asset license FAQ](https://kenney.nl/support)
+
+**[Freesound](https://freesound.org/)**
+
+Use the license filters for game-ready sourcing and record the creator, sound URL, and license for each selection. Individual uploads may use CC0, CC BY, or CC BY-NC, among other legacy terms. The API has separate licensing for commercial access, so check its terms before automating downloads or integrating it in a product.
+
+Tags: `Sound libraries` · `Sound effects` · `Foley` · `Ambience` · `Creative Commons`. Source reviewed: 2026-11-26. Further reading: [Sound license FAQ](https://freesound.org/help/faq/) · [Freesound API terms](https://freesound.org/docs/api/terms_of_use.html)
+
+**[Bfxr](https://www.bfxr.net/)**
+
+Start with a preset, tune the waveform and envelope, and keep the editable parameters alongside exported WAV files. The open-source project also includes additional synthesis tools for footsteps and other effects. Review the repository license if embedding its code in your build.
+
+Tags: `Sound effects` · `Procedural audio` · `Game jams` · `WAV`. Source reviewed: 2026-11-26. Further reading: [Source repository and license](https://github.com/increpare/bfxr2)
+
+**[Audacity](https://www.audacityteam.org/)**
+
+Use the desktop waveform editor to trim silence, adjust fades, mix clips and export assets such as WAV. Macros can apply the same effects and export steps to a batch of files. Listen for clipped effects and seams after importing the edited files into the game.
+
+Tags: `Editing & mixing` · `Audio editing` · `Dialogue` · `Audio loops` · `Batch processing`. Source reviewed: 2026-11-26. Further reading: [Audio editing guide](https://support.audacityteam.org/basics/audacity-editing) · [Batch processing with Macros](https://manual.audacityteam.org/man/macros.html) · [Audacity source](https://github.com/audacity/audacity)
+
+**[Piper TTS](https://github.com/OHF-Voice/piper1-gpl)**
+
+Run local text-to-speech through the CLI or Python, then export WAV for dialogue and localization passes. The engine code is GPL-3.0-or-later. Review the specific voice model card and its training lineage before commercial use or redistribution. Some voices derive from datasets that restrict commercial synthesis.
+
+Tags: `Voice & dialogue` · `Text-to-speech` · `Local inference` · `Offline` · `WAV`. Source reviewed: 2026-11-26. Further reading: [Command-line guide](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md) · [Voice model licensing](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md)
+
+**[FMOD Studio](https://www.fmod.com/products/studio)**
+
+Author events, parameters, and music transitions in Studio, then build sound banks to play in-game through FMOD Engine. Match the package to your engine version and verify banks in the shipped build. Commercial games require registration and appropriate distribution terms. Free Indie eligibility depends on the developer’s revenue and the project budget.
+
+Tags: `Engine integration` · `Adaptive audio` · `Audio middleware` · `Unity` · `Unreal Engine`. Source reviewed: 2026-11-26. Further reading: [Unity integration guide](https://www.fmod.com/docs/unity/user-guide.html) · [Unreal integration guide](https://www.fmod.com/docs/2.04/unreal/welcome.html) · [FMOD game licensing](https://www.fmod.com/licensing)
+
+**[Audiokinetic Wwise](https://info.audiokinetic.com/wwise-product-launcher-introduction)**
+
+Build Events, States, real-time parameter controls, and SoundBanks in Wwise Authoring. The official Gyms sample projects show Unity and Unreal workflows. Use the Launcher to install the matching Wwise integration for your engine. Before distributing a game, check which project license applies to its budget and target platforms. Audiokinetic offers an Indie license for eligible small-budget productions.
+
+Tags: `Engine integration` · `Interactive music` · `Audio middleware` · `Spatial audio` · `Unity` · `Unreal Engine`. Source reviewed: 2026-11-26. Further reading: [Official Unity and Unreal samples](https://github.com/audiokinetic/Gyms) · [Game licensing and Indie eligibility](https://www.audiokinetic.com/en/wwise/pricing/for-games/) · [Audiokinetic Indie license overview](https://www.youtube.com/watch?v=IJ_Me34lexE)
 
 </details>
 
@@ -847,6 +965,7 @@ Tags: `Phaser` · `Official examples` · `Runnable source` · `2D` · `Version s
 | --- | --- | --- | --- |
 | [Agent Game Forge](https://github.com/0x0funky/agent-game-forge) | A local 2D game IDE with a scene editor for Codex and Claude Code. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing / Shipping |
 | [Text2Game](https://github.com/boltomli/t2g) | Turns long-form text into world, character, and event data for narrative prototypes. | Research & benchmarks | Planning / Coding / Scenes |
+| [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -862,6 +981,12 @@ Tags: `2D IDE` · `Canvas` · `Scene editing` · `Prototyping`. Source reviewed:
 Analyzes text in chunks, merges the results, and generates Twine/Chapbook HTML or Godot visual novel projects. The repository provides a Python pipeline and examples for research on turning narratives into playable prototypes. It offers no general guarantee of generating arbitrary action games.
 
 Tags: `Interactive narrative` · `Twine` · `Godot` · `Visual novels`. Source reviewed: 2026-10-18.
+
+**[Tiled](https://www.mapeditor.org/)**
+
+Draw a map and use object layers and custom properties to mark spawn points, triggers and navigation hints. Export TMX or JSON and map those objects to the target engine’s gameplay code. Verify that your importer supports the map orientation, layer features and property types you use. Tiled is a local open-source editor with command-line export.
+
+Tags: `Level design` · `Tilemap` · `Tileset` · `Isometric` · `TMX` · `JSON`. Source reviewed: 2026-11-26. Further reading: [Supported formats and export options](https://doc.mapeditor.org/en/stable/manual/export/) · [JSON map format](https://doc.mapeditor.org/en/stable/reference/json-map-format/) · [Editor source and component licenses](https://github.com/mapeditor/tiled)
 
 </details>
 
@@ -904,16 +1029,23 @@ Tags: `Unity` · `Community experience` · `Physics` · `Character control` · `
 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
-| [Inworld Agent Runtime](https://docs.inworld.ai/character-studio-deprecation) | An AI orchestration toolkit with Unity and Unreal SDKs for voice-driven characters, memory and conversational NPCs. | Tools & platforms | Coding / Scenes / Runtime AI |
+| [Inworld Agent Runtime](https://inworld.ai/gaming-media) | An AI orchestration toolkit with Unity and Unreal SDKs for voice-driven characters, memory and conversational NPCs. | Tools & platforms | Coding / Scenes / Runtime AI |
+| [NVIDIA ACE for Games](https://developer.nvidia.com/ace-for-games) | Integrate speech recognition, dialogue, speech synthesis and animation into in-game characters. | Tools & platforms | Coding / Runtime AI |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
 
-**[Inworld Agent Runtime](https://docs.inworld.ai/character-studio-deprecation)**
+**[Inworld Agent Runtime](https://inworld.ai/gaming-media)**
 
 Compose speech recognition, language models, voice synthesis and character knowledge in a runtime graph, then connect character templates to a Unity or Unreal scene. The legacy Character Studio has retired; its workflows now use the Portal and Runtime SDKs. Detailed SDK guides currently require sign-in. Configure the model services and character logic for your project, and measure dialogue latency and behavior in the target game.
 
-Tags: `NPC` · `Dialogue` · `Voice` · `Unity` · `Unreal Engine`. Source reviewed: 2026-11-24. Further reading: [Unity AI Runtime SDK guide (sign-in required)](https://docs.inworld.ai/Unity/runtime/get-started) · [Unreal Agent Runtime SDK guide (sign-in required)](https://docs.inworld.ai/unreal-engine/runtime/overview) · [Official game-development examples](https://inworld.ai/blog/introducing-unreal-ai-runtime-sdk)
+Tags: `NPC` · `Dialogue` · `Voice` · `Unity` · `Unreal Engine`. Source reviewed: 2026-11-26. Further reading: [Unity AI Runtime SDK guide (sign-in required)](https://docs.inworld.ai/Unity/runtime/get-started) · [Unreal Agent Runtime SDK guide (sign-in required)](https://docs.inworld.ai/unreal-engine/runtime/overview) · [Unreal AI Runtime SDK announcement](https://inworld.ai/blog/introducing-unreal-ai-runtime-sdk) · [Character Studio migration and runtime templates](https://docs.inworld.ai/character-studio-deprecation)
+
+**[NVIDIA ACE for Games](https://developer.nvidia.com/ace-for-games)**
+
+Choose cloud or on-device components for a game character. NVIDIA provides Unreal Engine 5 plugins for local speech recognition, language generation and TTS, as well as a beta C/C++ Game Agent SDK for custom engines. The game still needs to supply character state, allowable actions and fallback dialogue. Check plugin and model versions, GPU support, VRAM, and the terms of each component before release.
+
+Tags: `NPC` · `Dialogue` · `Local inference` · `ASR` · `TTS` · `Unreal Engine` · `C++`. Source reviewed: 2026-11-26. Further reading: [Unreal Engine plugins and custom engine SDK](https://developer.nvidia.com/blog/build-on-device-ai-companions-with-the-nvidia-ace-game-agent-sdk-and-unreal-engine-5-plugins/)
 
 </details>
 
@@ -1058,6 +1190,8 @@ Tags: `Accessibility` · `QA` · `Guidelines`. Source reviewed: 2026-10-18.
 | [modl.ai](https://modl.ai/) | Uses visual agents and natural-language tasks to test uploaded game builds. | Tools & platforms | Testing / Shipping |
 | [Playwright Test](https://playwright.dev/docs/test-snapshots) | Browser testing with DOM actions, assertions and screenshot comparisons. | Tools & platforms | Coding / Testing |
 | [Unreal Insights](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine) | Epic's Unreal Engine trace capture and analysis suite for investigating frame time, memory, networking and asset loading. | Tools & platforms | Coding / Testing / Shipping |
+| [RenderDoc](https://renderdoc.org/) | Capture and inspect a frame of a game you develop to diagnose incorrect rendering. | Tools & platforms | Testing |
+| [Google Cloud Device Run](https://docs.cloud.google.com/developer-device-platform/device-run) | Run prepared Android and iOS tests across Google Cloud’s hosted device configurations. | Tools & platforms | Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -1100,6 +1234,18 @@ Record a representative game or editor session, preserve its .utrace file with t
 
 Tags: `Unreal Engine` · `Performance profiling` · `Trace capture` · `Memory` · `Asset loading`. Source reviewed: 2026-11-25. Further reading: [Epic testing and performance tool directory](https://dev.epicgames.com/documentation/en-us/unreal-engine/testing-and-optimizing-your-content) · [Unreal Engine license and source-access terms](https://www.unrealengine.com/eula/unreal)
 
+**[RenderDoc](https://renderdoc.org/)**
+
+Inspect draw calls, render targets, textures, and pipeline state in a frame capture. The project documents Vulkan, Direct3D 11 and 12, OpenGL, and OpenGL ES support across its supported targets. Match the graphics API and target to the capture workflow. Use a separate profiler when you need representative frame-time measurements.
+
+Tags: `Graphics debugging` · `Frame capture` · `Vulkan` · `Direct3D` · `OpenGL`. Source reviewed: 2026-11-26. Further reading: [RenderDoc source and supported graphics APIs](https://github.com/baldurk/renderdoc) · [RenderDoc releases](https://github.com/baldurk/renderdoc/releases)
+
+**[Google Cloud Device Run](https://docs.cloud.google.com/developer-device-platform/device-run)**
+
+The Developer Device Platform preview runs Android instrumentation tests or executables and iOS XCTest suites. Submit a compatible build and tests, then collect logs and reports from Cloud Storage. Game controls and pass criteria belong in the test suite. Google has announced the Firebase Test Lab shutdown for September 30, 2027 and provides migration instructions.
+
+Tags: `Android` · `iOS` · `Mobile` · `Device farm` · `CI` · `Firebase Test Lab`. Source reviewed: 2026-11-26. Further reading: [Developer Device Platform setup](https://docs.cloud.google.com/developer-device-platform/quickstart) · [Migrate from Firebase Test Lab](https://firebase.google.com/docs/test-lab/migrate)
+
 </details>
 
 <a id="publishing"></a>
@@ -1115,6 +1261,9 @@ Tags: `Unreal Engine` · `Performance profiling` · `Trace capture` · `Memory` 
 | [GOG](https://www.gog.com/submit-your-game) | Discover DRM-free desktop releases and submit a game to GOG's curated catalog. | Tools & platforms | Shipping |
 | [itch.io](https://itch.io/developers) | Discover independent games and publish project pages with browser builds or downloadable releases. | Tools & platforms | Shipping |
 | [Steam](https://partner.steamgames.com/) | Discover desktop games and use Steamworks to prepare store pages, builds, testing, and release. | Tools & platforms | Shipping |
+| [Google Play Console](https://developer.android.com/distribute/console) | Manage Android game builds, test tracks, store listings, and Google Play rollouts. | Tools & platforms | Testing / Shipping |
+| [App Store Connect](https://developer.apple.com/app-store-connect/) | Distribute game betas through TestFlight, manage store listings, and submit builds for App Review. | Tools & platforms | Testing / Shipping |
+| [Poki for Developers](https://developers.poki.com/) | Submit a web game build for Poki playtesting, QA, and curated browser distribution. | Tools & platforms | Testing / Shipping |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -1168,6 +1317,24 @@ Tags: `Publishing` · `Game discovery` · `Desktop games`. Source reviewed: 2026
 - **Demo · service:** [Browse games on Steam](https://store.steampowered.com/). Game storefront. Check each product's release status, supported systems, and acquisition requirements; this is not an embedded browser demo.
 - **Source · unavailable:** Platform listing is not game source. Complete source must be verified separately for each game; a Steam listing does not supply it.
 - **Tutorial · tutorial:** [Steamworks getting started](https://partner.steamgames.com/doc/gettingstarted). Official publishing workflow covering partner setup, builds, store presence, and release review.
+
+**[Google Play Console](https://developer.android.com/distribute/console)**
+
+Upload an Android App Bundle, choose internal, closed, open, or production release tracks, and review the store listing before rollout. The account needs release permissions. Certain personal developer accounts must complete testing requirements before they can request production access.
+
+Tags: `Android` · `Mobile games` · `Publishing` · `Android App Bundle` · `Play testing`. Source reviewed: 2026-11-26. Further reading: [Google Play release workflow](https://support.google.com/googleplay/android-developer/answer/9859348) · [Google Play Console developer portal](https://play.google.com/console/)
+
+**[App Store Connect](https://developer.apple.com/app-store-connect/)**
+
+Create the app record, upload the game build, and assign it to internal or external TestFlight testers. For an App Store release, prepare the listing and submit the selected build for review. Apple Developer Program access and suitable account roles are required.
+
+Tags: `iOS` · `macOS` · `TestFlight` · `Publishing` · `Mobile games`. Source reviewed: 2026-11-26. Further reading: [App Store Connect workflow](https://developer.apple.com/help/app-store-connect/get-started/app-store-connect-workflow/) · [TestFlight beta testing overview](https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview/)
+
+**[Poki for Developers](https://developers.poki.com/)**
+
+Prepare a desktop, mobile, and tablet web build. Use the Poki Inspector to check SDK integration and technical requirements before requesting a playtest. The initial moderation checkpoint precedes playtesting, and public release depends on Poki’s QA requirements and selection.
+
+Tags: `Browser games` · `HTML5` · `Publishing` · `Poki SDK` · `Playtesting`. Source reviewed: 2026-11-26. Further reading: [Submit a web game to Poki](https://developers.poki.com/guide/adding-your-game) · [Poki technical and quality requirements](https://developers.poki.com/guide/requirements-quality)
 
 </details>
 
@@ -1318,23 +1485,30 @@ Tags: `interactive-video` · `neural-simulator` · `action-control` · `Minecraf
 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
-| [Genie 3 / Project Genie](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) · 2025 | Generates interactive video worlds from prompts for real-time exploration. | Tools & platforms | Planning / World models |
-| [World Labs Marble](https://www.worldlabs.ai/blog/marble-world-model) · 2025 | Generates persistent, navigable 3D scenes with splat and mesh exports. | Tools & platforms | Assets / Scenes / World models |
+| [Tencent HY-World 2.0](https://github.com/Tencent-Hunyuan/HY-World-2.0) | Create navigable 3D scenes from text or images, or reconstruct scenes from photos and video. | Tools & platforms | Assets / Scenes / World models |
+| [Genie 3 / Project Genie](https://labs.google/fx/projectgenie) · 2025 | Generates interactive video worlds from prompts for real-time exploration. | Tools & platforms | Planning / World models |
+| [World Labs Atlas](https://worldlabs.ai/atlas) · 2026 | Generates and reconstructs explorable 3D environments, with tools for scene editing and splat-to-mesh conversion. | Tools & platforms | Assets / Scenes / World models |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
 
-**[Genie 3 / Project Genie](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/)**
+**[Tencent HY-World 2.0](https://github.com/Tencent-Hunyuan/HY-World-2.0)**
 
-Google DeepMind's August 2025 research demonstration reported interactive worlds at 720p and 24 FPS with consistency lasting several minutes. The separate Project Genie prototype limits exploration to 60 seconds; its current help page requires an eligible personal Google AI Ultra account, age 18+, where Ultra is available. Video download is documented, while downloadable engine source, exportable level assets, and deterministic gameplay rules are not established by these sources.
+The published pipeline produces editable meshes and Gaussian splats. World generation and reconstruction have separate workflows. The official world-generation guide recommends at least four GPUs and a separate vision-language model endpoint for trajectory planning. Import, optimize and test the resulting scene before using it as a game level. Tencent’s community license places regional limits on the model and its outputs, including exclusions for the EU, UK and South Korea.
 
-Tags: `interactive-video` · `neural-simulator` · `text-to-world` · `Google-DeepMind` · `hosted`. Source reviewed: 2026-10-19. Further reading: [Project Genie access and limits](https://support.google.com/labs/answer/16875695?hl=en)
+Tags: `Scene generation` · `3D reconstruction` · `Gaussian splats` · `3DGS` · `Meshes` · `World model`. Source reviewed: 2026-11-26. Further reading: [Project overview and scene examples](https://3d-models.hunyuan.tencent.com/world/) · [World generation workflow and GPU requirements](https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/main/hyworld2/worldgen/README.md) · [Community license and territorial limits](https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/main/License.txt)
 
-**[World Labs Marble](https://www.worldlabs.ai/blog/marble-world-model)**
+**[Genie 3 / Project Genie](https://labs.google/fx/projectgenie)**
 
-Marble supports multimodal world creation, exports Gaussian splats, visual meshes, and collision meshes for approximate physics, and renders video along camera paths. Compared with pure video continuation, it produces spatial assets for downstream engines. Developers still need to build character behavior, quest logic, and game loops. According to the inspected web-app guide, collider mesh export is included with Standard and high-quality textured GLB export requires Pro.
+Explore video-based generated worlds in Google Labs. Google’s help page says experience length depends on the model and experience. Eligible Ultra subscribers have access, and Pro subscribers can join a waitlist. Users must be 18 or older and daily limits apply. The product documents video downloads. Use it to study environment and camera ideas for your own game.
 
-Tags: `scene-generation` · `explicit-3d` · `Gaussian-splatting` · `mesh-export` · `hosted`. Source reviewed: 2026-10-19. Further reading: [Product](https://marble.worldlabs.ai/) · [Web-app mesh export](https://docs.worldlabs.ai/marble/export/mesh)
+Tags: `interactive-video` · `neural-simulator` · `text-to-world` · `Google-DeepMind` · `hosted`. Source reviewed: 2026-11-26. Further reading: [Original Genie 3 research demonstration](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) · [Project Genie access and limits](https://support.google.com/labs/answer/16875695?hl=en)
+
+**[World Labs Atlas](https://worldlabs.ai/atlas)**
+
+Atlas is the successor to World Labs Marble. Use Chisel for grayboxing, Viewfinder for reconstruction and camera paths, or the Atlas developer API for a scripted workflow. Use exported spatial assets as inputs to an engine pipeline and check scale, collisions and rendering performance in your game. World Labs has announced that Marble and its API will be discontinued on January 8, 2027.
+
+Tags: `scene-generation` · `explicit-3d` · `Gaussian-splatting` · `mesh-export` · `hosted` · `Marble`. Source reviewed: 2026-11-26. Further reading: [Atlas web app](https://atlas.worldlabs.ai/) · [Atlas API quickstart](https://docs.atlas.worldlabs.ai/quickstart) · [Legacy Marble announcement](https://www.worldlabs.ai/blog/marble-world-model)
 
 </details>
 
@@ -1344,7 +1518,7 @@ Tags: `scene-generation` · `explicit-3d` · `Gaussian-splatting` · `mesh-expor
 - [Engine ecosystems: documentation, source, tests, and community practice](./docs/ecosystem/engines.md)
 - [AI for 2D and 3D: evaluation versions, asset pipelines, and release boundaries](./docs/ecosystem/2d-3d-development.md)
 - [World models: code state, hybrid rendering, video simulation, and explicit 3D](./docs/ecosystem/world-models.md)
-- [Practical guide: task contracts, asset import, validation, and reproduction](./docs/guides/practical-guide.md)
+- [Three.js prototype: replaying a route after a rule change](./docs/guides/practical-guide.md)
 
 ## Maintenance
 

@@ -1,3 +1,3 @@
-# Production coverage and remaining work
+# Interpreting gaps in GameMap's production coverage
 
-This document has moved to [Production coverage and remaining work](./docs/production/coverage-gaps.md).
+This document has moved to [Interpreting gaps in GameMap's production coverage](./docs/production/coverage-gaps.md).

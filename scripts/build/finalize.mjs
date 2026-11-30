@@ -2,6 +2,7 @@ import { readFile, writeFile, cp, rm } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import { gzipSync } from "node:zlib";
 import { loadContent, contentDigest } from "../lib/content.mjs";
+import { staticMissingPages } from "../lib/missing-page.mjs";
 
 const base = (
   "/" +
@@ -31,7 +32,12 @@ if (base !== "/") {
   await cp(directory, "dist", { recursive: true });
   await rm(directory, { recursive: true, force: true });
 }
-await cp("dist/404/index.html", "dist/404.html");
+const missingPages = await staticMissingPages(base);
+await Promise.all([
+  writeFile("dist/404.html", missingPages.en),
+  writeFile("dist/404/index.html", missingPages.en),
+  writeFile("dist/zh/404/index.html", missingPages.zh),
+]);
 await rm("dist/__spa-fallback.html", { force: true });
 await writeFile(
   "dist/site-manifest.json",
@@ -104,19 +110,42 @@ for (const [directory, dependency] of Object.entries(lock.packages)) {
   }
 }
 await writeFile("dist/THIRD-PARTY-NOTICES.txt", notices.join("\n"));
-const searchBytes = await readFile("dist/search-index.json");
+const searchBytes = await readFile("dist/search-quick-index.json");
 console.log(
-  `Compact search: ${searchBytes.length} bytes, ${gzipSync(searchBytes).length} bytes gzip.`,
+  `Quick search index: ${searchBytes.length} bytes, ${gzipSync(searchBytes).length} bytes gzip.`,
 );
 const site = context.siteOrigin;
+const gameRedirects = new Set(
+  registry.entries
+    .filter((entry) => registry.gameLinkFor(entry))
+    .flatMap((entry) => [
+      entry.url,
+      ...(entry.kind === "threejs-game"
+        ? [`${context.pages.threejsGames.path}${encodeURIComponent(entry.id)}/`]
+        : []),
+    ])
+    .flatMap((url) => [url, context.localizedPath(url, "zh")])
+    .map((path) => path.slice(1)),
+);
+const translationRedirects = context.translatedDocumentRedirects(
+  context.documentLanguages(docs),
+);
 await writeFile(
   "dist/sitemap.xml",
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${pages.map((path) => `<url><loc>${site}${base}${path}</loc></url>`).join("")}</urlset>\n`,
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${pages
+    .filter(
+      (path) =>
+        path !== "zh/404/" &&
+        !gameRedirects.has(path) &&
+        !Object.hasOwn(translationRedirects, "/" + path),
+    )
+    .map((path) => `<url><loc>${site}${base}${path}</loc></url>`)
+    .join("")}</urlset>\n`,
 );
 await writeFile(
   "dist/robots.txt",
   `User-agent: *\nAllow: ${base}\nSitemap: ${site}${base}sitemap.xml\n`,
 );
 console.log(
-  `Static site ready: ${pages.length} pages, ${docs.length} rendered documents, search index, and a real 404 page. Only dist/ is published.`,
+  `Static site ready: ${pages.length} pages, ${docs.length} rendered documents, search index, and missing-link redirects. Only dist/ is published.`,
 );

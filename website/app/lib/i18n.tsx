@@ -123,8 +123,12 @@ export function useNavigate(): NavigateFunction {
 }
 export function LanguageSwitcher({
   className = "site-language",
+  label,
+  reloadDocument = false,
 }: {
   className?: string;
+  label?: string;
+  reloadDocument?: boolean;
 }) {
   const { locale, documents, t } = useSiteI18n(),
     location = useLocation(),
@@ -132,7 +136,7 @@ export function LanguageSwitcher({
     // hydration so the static and hydrated hrefs match.
     hydrated = useHydrated();
   return (
-    <nav className={className} aria-label={t("Switch language")}>
+    <nav className={className} aria-label={label ?? t("Switch language")}>
       {(["zh", "en"] as const).map((language, index) => (
         <Fragment key={language}>
           {index > 0 && (
@@ -149,6 +153,7 @@ export function LanguageSwitcher({
             )}
             lang={language === "zh" ? "zh-CN" : "en"}
             hrefLang={language === "zh" ? "zh-CN" : "en"}
+            reloadDocument={reloadDocument && language !== locale}
             aria-current={language === locale ? "true" : undefined}
           >
             {language === "zh" ? chineseMessages.Chinese : "English"}

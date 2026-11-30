@@ -1,0 +1,1249 @@
+{
+  "example:threejsai-nova-football-26": {
+    "description": "在 3D 球场踢一场足球比赛，通过传球和射门创造得分机会。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "开一场比赛，先完成一次传球，再尝试射门。"
+    ]
+  },
+  "example:threejsai-carrier": {
+    "description": "进入多人房间，在航空母舰场景中和其他玩家同场游玩。",
+    "aiUse": "作者说明用 Claude Fable 5.2 更新游戏。",
+    "steps": [
+      "加入一个房间，连接后查看比赛中能执行的动作。"
+    ]
+  },
+  "example:threejsai-baseboard": {
+    "description": "化身小鼠，在五间房的公寓中搜集食物、躲避猫和陷阱，把食物搬回窝里，与对手比拼得分。",
+    "aiUse": "作者在公开发布公告中说明使用了 Claude Fable 5.2。",
+    "steps": [
+      "把一块食物搬回窝里，看看存放奖励如何计分。"
+    ]
+  },
+  "example:threejsai-huamo": {
+    "description": "穿过水墨雾气，在剑士和动物形态之间切换，击败守在巨人前方的墨影。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在空中再次跳跃化成鹤，再比较挥剑和移动如何扰动雾气。"
+    ],
+    "title": "HUAMO | 化墨"
+  },
+  "example:threejsai-goku-four-star-road": {
+    "description": "在《龙珠》同人游戏中操控少年悟空，穿过红缎带军团营地，沿雪路前往玛斯鲁塔。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "进入第一段，观察如何通过移动和战斗沿地图到达塔楼。"
+    ]
+  },
+  "example:threejsai-hide-haunt": {
+    "description": "在闹鬼庄园轮流扮演幽灵和猎人，可和机器人进行单人对局，也可最多四人联机。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "先扮演幽灵附身一件物品，再切换猎人观察如何识别藏身处。"
+    ]
+  },
+  "example:threejsai-aussie-outback-4x4": {
+    "description": "在澳大利亚丛林越野模拟中驾驶四驱车，应对泥地、攀岩路段和天气变化。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "比较车辆通过泥地与陡峭岩石时的反应。"
+    ]
+  },
+  "example:threejsai-wok-ing-dead": {
+    "description": "在充满僵尸的唐人街里作战，做完三份外卖，再寻找出口。",
+    "aiUse": "作者使用 Cindy 在原有第一人称射击演示上改制。",
+    "steps": [
+      "开始一局，完成第一份订单，观察烹饪和战斗目标如何衔接。"
+    ]
+  },
+  "example:threejsai-tokyo-drift": {
+    "description": "在带螺旋坡道的 3D 车库赛道上跑两圈，靠漂移积累分数。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在螺旋弯道持续漂移，观察分数如何累加。"
+    ]
+  },
+  "example:threejsai-nightclub-drift-speed": {
+    "description": "在东京霓虹街道、挪威雪地山路和亚得里亚海岸三种 3D 场景中漂移。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在两张地图上用相同的漂移动作，比较转向手感。"
+    ]
+  },
+  "example:threejsai-evensong": {
+    "description": "在被水淹没的教堂内进行一场 3D 首领战。",
+    "aiUse": "作者称演示由 Claude Fable 5.2 生成。",
+    "steps": [
+      "尝试第一场首领战，观察敌人攻击结束后的空档。"
+    ]
+  },
+  "example:threejsai-dread-district": {
+    "description": "在奇幻城镇中搭建运输网络，并在需求变化时维持服务。",
+    "aiUse": "作者说明先给 Claude Fable 5.2 一段简短提示词，再让代理继续开发项目。",
+    "steps": [
+      "先连一条路线，再观察站点成为瓶颈时会发生什么。"
+    ]
+  },
+  "example:threejsai-yardclash": {
+    "description": "在卡通风格的街区七人制美式橄榄球赛中选择战术，操控球员突破防守。",
+    "aiUse": "开发者称这是自己用 Claude Fable 5.2 制作的第一款游戏。",
+    "steps": [
+      "选好战术后开球，尝试用变向改变防守球员的拦截角度。"
+    ]
+  },
+  "example:threejsai-save-the-world": {
+    "description": "在 3D 街区完成一系列任务，逐步接近最终目标。",
+    "aiUse": "作者称使用 Claude Fable 5.2 编写代码、组装场景并录制演示。",
+    "steps": [
+      "开始第一项任务，观察地图如何传达下一个目标。"
+    ]
+  },
+  "example:threejsai-gilt-gutter": {
+    "description": "在第一人称竞技场决斗，每轮一条命，先获胜五轮的一方赢得整场。",
+    "aiUse": "作者注明使用 Claude Fable 5.2。",
+    "steps": [
+      "比较两种武器，被击败后再进入下一轮。"
+    ]
+  },
+  "example:threejsai-cozy-lisbon": {
+    "description": "在轻松的 3D 飞行游戏中飞越里斯本及周边地区，没有比赛计时和坠机惩罚。",
+    "aiUse": "作者称使用一条提示词测试 Claude Fable 5.2。",
+    "steps": [
+      "从红桥飞向辛特拉，试着用沿途地标辨认方向。"
+    ]
+  },
+  "example:threejsai-turbo-tails": {
+    "description": "驾驶卡丁车跑一条紧凑的 3D 赛道，尝试缩短圈速。",
+    "aiUse": "作者注明由 Claude Fable 5.2 参与构建。",
+    "steps": [
+      "跑完一圈，观察急弯时的操控表现。"
+    ]
+  },
+  "example:threejsai-coo-covert-ornithological-operations": {
+    "description": "操控机器人鸽子飞越漫画风格的多伦多，执行城市任务。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "开始一项任务，用飞行操作尝试在屋顶着陆。"
+    ]
+  },
+  "example:threejsai-backrooms-dimension-9": {
+    "description": "独自或与其他玩家穿行于持续扩展的 3D 后室空间。",
+    "aiUse": "游戏官网注明使用 Claude Opus 5.5。",
+    "steps": [
+      "进入单人模式的一间房，观察出口如何通向其他空间。"
+    ]
+  },
+  "example:threejsai-formulazero": {
+    "description": "驾驶混动时代赛车在浏览器中跑计时赛，在能量使用和圈速之间取舍。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "跑完一圈，比较在直道和低速路段释放能量的效果。"
+    ]
+  },
+  "example:threejsai-snowball": {
+    "description": "在村庄里滚雪球，撞上较小的物体积累体积，和其他玩家同场挑战推倒冰宫。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "先从小物体积累体积，再测试雪球长到多大才能撞破建筑。"
+    ]
+  },
+  "example:threejsai-unfold-the-duo": {
+    "description": "反复开合模拟折叠手机，累积折叠次数并解锁成就。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "完成第一次开合，观察计数更新。"
+    ]
+  },
+  "example:threejsai-pw-learn-tokyo": {
+    "description": "在像素风城市中探索，完成街区里的支线任务和小游戏。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "和店主交谈，再到附近街道找回丢失的物品。"
+    ]
+  },
+  "example:threejsai-bounce": {
+    "description": "在 3D 谜题场景中移动墙体，改变光线方向，让花朵生长。",
+    "aiUse": "作者披露封面美术和页面文案使用了生成式 AI。",
+    "steps": [
+      "移动一面墙，观察新的光线路径如何影响花朵。"
+    ]
+  },
+  "example:threejsai-skyshard": {
+    "description": "跑跳和滑翔探索 3D 体素世界，途中采集材料并制作物品。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "先爬到高处，再尝试滑翔到仅靠跳跃无法抵达的地标。"
+    ]
+  },
+  "example:threejsai-spike-gp": {
+    "description": "在熔岩竞技场驾驶汽车打排球，在车辆无法过网的规则下阻止球落到己方。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "预判球的落点，尝试用车把球顶过网。"
+    ]
+  },
+  "example:threejsai-dino-mall": {
+    "description": "骑着电动恐龙穿过九十年代的商场竞速，踢开对手并撞散沿途物件。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "进入一局，看看踢击和可破坏物件如何改变你穿过美食广场的路线。"
+    ]
+  },
+  "example:threejsai-donut-maker-3d": {
+    "description": "画出自定义面团轮廓，炸成 3D 甜甜圈，再为成品装饰。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "画出两种不同的轮廓，比较它们油炸时如何膨胀。"
+    ]
+  },
+  "example:threejsai-hanko-uki": {
+    "description": "在短篇 3D 街机游戏中躲避不断落下的日本印章。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "观察印章落下的节奏，尝试在最后一刻移出落点。"
+    ],
+    "title": "Hanko-uki | ハンコう期"
+  },
+  "example:threejsai-saury-deboning": {
+    "description": "处理一条烤秋刀鱼，在不扯断的情况下把主骨完整抽出。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "先用筷子松开鱼肉，再试着沿稳定的角度抽骨。"
+    ],
+    "title": "Saury Deboning | 秋刀魚(骨抜き)"
+  },
+  "example:threejsai-kappa-factory-boss-sauna": {
+    "description": "在一款小型 3D 游戏中帮助河童工厂长通过桑拿放松。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "尝试完成桑拿流程，观察哪些互动能让河童放松。"
+    ],
+    "title": "Kappa Factory Boss Sauna | カッパの工場長のサウナ"
+  },
+  "example:threejsai-tamago-kake-gohan": {
+    "description": "把鸡蛋打在米饭上，搅拌后夹起一口，游戏会按操作精细程度评分。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "尝试一次动作打好鸡蛋，再做第二份比较最终得分。"
+    ],
+    "title": "Tamago Kake Gohan | 本気のたまごかけごはん"
+  },
+  "example:threejsai-daikon-mukimuki": {
+    "description": "一边旋转白萝卜，一边控制刀具，尽可能削出均匀不断的长条薄片。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "稳住刀具并旋转萝卜，比较不同尝试削出的长度。"
+    ],
+    "title": "Daikon Mukimuki | 大根むきむき"
+  },
+  "example:threejsai-pancake-axel": {
+    "description": "在六十秒内煎松饼、抛起翻转，通过空中动作得分。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "抛起第一张松饼，观察落地姿态怎样影响得分。"
+    ]
+  },
+  "example:threejsai-hyper-kawarawari": {
+    "description": "向下划动，尝试在一款短篇 3D 街机挑战中一击劈碎整摞屋瓦。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "试着改变下划角度，比较劈碎的瓦片数。"
+    ],
+    "title": "Hyper Kawarawari | ハイパー瓦割り"
+  },
+  "example:threejsai-the-thousand-plated": {
+    "description": "查看一款 3D 动作角色扮演原型，战斗循环围绕装备掉落、换装以及进入更深的区域展开。",
+    "aiUse": "开发者说明用 Codex 制作概念图，用 Tripo 建模及绑定，再在 Blender 整理。",
+    "steps": [
+      "观看原型录屏，跟踪一件掉落装备如何改变角色模型。"
+    ]
+  },
+  "example:threejsai-pizza-making": {
+    "description": "在分四个阶段的浏览器游戏中拉伸面团、用柴火窑烤制，再切分那不勒斯披萨。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "先把面团整形，再观察如何掌握火候，最后切分。"
+    ],
+    "title": "Pizza Making | 本気のピザづくり"
+  },
+  "example:threejsai-hoppy-pogo": {
+    "description": "在 3D 场景里把握弹跳时机，操控弹簧跳杆持续升高并保持连击。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "尝试连续完成几次落地，观察什么情况会中断连击。"
+    ]
+  },
+  "example:threejsai-elderwake": {
+    "description": "驾驶突击机甲在 3D 曼哈顿防御巨型怪兽。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "试着穿过街区，观察地形如何影响与怪兽交战。"
+    ]
+  },
+  "example:threejsai-road-thruster": {
+    "description": "沿着 3D 墙面、天花板和弯曲道路与七名对手竞速，用推进器跳跃、悬浮和加速。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "使用推进器加速，尝试从墙面切换到下一段赛道。"
+    ]
+  },
+  "example:threejsai-slop-singapore": {
+    "description": "在模拟的新加坡市中心驾车、骑行、步行或飞行，观察靠左行驶的车流与天气变化。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "选两种交通方式，比较同一路线在不同视角下的体验。"
+    ]
+  },
+  "example:threejsai-flying-car-simulator": {
+    "description": "驾驶敞篷跑车穿过按真实比例制作的曼哈顿街道，再起跳切换飞行，从空中穿过地标。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "先在地面开过一段街道，再切到飞行模式，比较两个视角的导航。"
+    ]
+  },
+  "example:threejsai-street-racer": {
+    "description": "在浏览器中驶上开放道路、参加街头赛车，并切换到会飞的车辆。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "先参加一场街头赛，再自由驾驶探索道路。"
+    ]
+  },
+  "example:threejsai-zero-to-gone": {
+    "description": "在雨夜的索拉纳湾尽可能撑过追逐。持续时间越长、追逐等级越高，越能赚到修车和升级车辆的资金。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "比较短时间与长时间追逐的收益，再决定把奖金用于修车还是换更快的车。"
+    ]
+  },
+  "example:threejsai-overfloor": {
+    "description": "在地板板块不断消失的竞技场上移动，争取比其他玩家坚持得更久。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "预判哪些板块会塌落，优先走还留有多条退路的路线。"
+    ]
+  },
+  "example:threejsai-tumblenook": {
+    "description": "按行列数字翻动木块，在五个季节中找出 75 张隐藏图案。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "从一张 5×5 图板开始按数字解题，可比较鼠标和触控操作。"
+    ]
+  },
+  "example:threejsai-kid-goku-beyond-the-clouds": {
+    "description": "非官方《龙珠》同人游戏，幼年悟空从包子山出发，在旅程中和布尔玛相遇并借助如意棒救援。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "沿开场路线前进，观察游戏如何提示从移动探索转入救援任务。"
+    ]
+  },
+  "example:threejsai-drivable-car-with-real-suspension-physics": {
+    "description": "驾驶模拟的小米 SU7 Max，观察制动与转弯时的轮胎抓地、载荷转移和车身姿态。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "先直线制动，再用相近速度过弯，比较悬架在两种情况下的运动。"
+    ]
+  },
+  "example:threejsai-eastside-drift": {
+    "description": "在奥克兰 Flat Bush 的街道上漂移，场景包含当地道路、地形、地标与车载电台。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "先正常开过一段街道，再沿同一路线练习过弯漂移。"
+    ]
+  },
+  "example:threejsai-learn-to-park-step-by-step": {
+    "description": "通过分步提示练习侧方停车与倒车入库，观察每一步的停车点和方向盘角度。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "分别用俯视和驾驶位视角练习同一个动作，再切到错误示范比较结果。"
+    ]
+  },
+  "example:threejsai-turkish-ice-cream-3d": {
+    "description": "控制土耳其冰淇淋摊主的手，躲开顾客抢甜筒的动作。撑得越久，顾客越快，还会加入假动作。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "观察顾客伸手前的预备动作，在真正伸手时变向。"
+    ]
+  },
+  "example:threejsai-bitumen-reborn": {
+    "description": "在街机风格的浏览器赛车里和机器人比赛赚金币，也可以与朋友竞速。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "先和机器人赛一场，再比较好友竞速的设置。"
+    ]
+  },
+  "example:threejsai-high-speed-pursuit": {
+    "description": "在霓虹灯下的洛杉矶用第一人称驾驶，尽量延长被警车追逐的时间。发布页提供分数榜。",
+    "aiUse": "GameFoundry 发布页注明使用其 Prompt → Browser Game 流程制作，未标注模型。",
+    "steps": [
+      "连续通过几段路并尽量避免碰撞，观察分数如何变化。"
+    ]
+  },
+  "example:threejsai-toothpaste-tower": {
+    "description": "挤压牙膏管并左右移动，把牙膏堆在牙刷上。垂下的牙膏会摆动，堆得不稳就会倒塌。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在牙膏摆回之前先移动牙膏管，观察牙膏能否落在更居中的位置。"
+    ]
+  },
+  "example:threejsai-roadster-hours": {
+    "description": "驾驶带有火箭推进器的跑车，在新地图上用跳跃、空翻和推进动作串联特技。",
+    "aiUse": "Aniket J 在发布帖中注明使用 Claude Opus 5.5、Crayon 和 Three.js。",
+    "steps": [
+      "两次驶向同一个跳台，在不同时间启动推进器，对比落地结果。"
+    ]
+  },
+  "example:threejsai-project-endurance": {
+    "description": "驾驶 GT3 赛车在雨天赛道上漂移竞速，赛道光线随过程变化，配有古典音乐。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "用正常走线和主动漂移各过一次同一弯道。"
+    ]
+  },
+  "example:threejsai-the-inventor": {
+    "description": "骑上独轮车穿越 Ludum Dare 60 作品中的世界，在循环的昨天里展开探索。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "沿开场路线前进，观察独轮车如何改变关卡中的移动手感。"
+    ]
+  },
+  "example:threejsai-clip-clop": {
+    "description": "分别控制马的四条腿冲过 50 米终点。幽灵会重现个人最快成绩，首次完成后还可解锁其他赛制。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "快速交替移动两条腿，再对照一次只动一条腿时的稳定性。"
+    ]
+  },
+  "example:threejsai-horizon": {
+    "description": "开着小车在延伸不尽的乡间路上慢行，切到车内视角看偶尔的雨景并听车载音乐。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在雨中切换车外与车内视角，比较两种视角下的能见度。"
+    ]
+  },
+  "example:threejsai-lost-marbles": {
+    "description": "控制弹珠参加 50 颗弹珠的淘汰赛。每个检查点淘汰一批，幸存者为下一阶段选择能力。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在检查点赛段比较转向和跳跃的用途，再换一种能力试试。"
+    ]
+  },
+  "example:threejsai-floppy-outbreak": {
+    "description": "操控商场打烊后醒来的充气摇摆人，在锦标赛或混战中与顾客和保安周旋。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在商场第一场遭遇中比较慢动作和抓取会怎样改变应对方式。"
+    ]
+  },
+  "example:threejsai-zero-g": {
+    "description": "操控反重力赛车穿过科幻城市，在弯道里压住路线，利用加速追赶对手。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "先按标准路线跑一圈，再把加速留到急弯出口，对比成绩。"
+    ]
+  },
+  "example:threejsai-test-drive": {
+    "description": "驾驶可配置的赛车，在五公里赛道上挑战计时，并与自动驾驶比较圈速和分段成绩。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "从自动驾驶接手，分别打开和关闭一项驾驶辅助，对比圈速差。"
+    ]
+  },
+  "example:threejsai-party-bash": {
+    "description": "参加最多六人的 3D 派对小游戏，撞开对手，在轮换的短关卡中生存。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "试两种小游戏，比较什么移动方式最容易撑到最后。"
+    ]
+  },
+  "example:threejsai-roadster-stunt-arena": {
+    "description": "驾驶未来跑车在霓虹特技场中使用推进器、贴墙行驶和空翻，还可挑战检查点计时。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "用悬浮推进器和不用推进器各跳一次，比较落地表现。"
+    ]
+  },
+  "example:threejsai-the-last-era": {
+    "description": "在浏览器角色扮演游戏中创建角色，在人类部族与机器阵营之间选择一方进入世界。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "创建角色之前，对照人类和机器两个阵营的开场介绍。"
+    ]
+  },
+  "example:threejsai-fluxar-black-orbit": {
+    "description": "驾驶 Viper 飞行器穿过海岸走廊，用爆发机动躲避威胁，在任务时限内回收 Flux。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在开场走廊中比较普通移动与矢量爆发机动的区别。"
+    ]
+  },
+  "example:threejsai-planetary-defender-nuke-edition": {
+    "description": "用一座炮塔保卫六座城市，抵挡外星母舰连续派出的敌机并争取高分。",
+    "aiUse": "项目通过 GameFoundry 的 Prompt → Browser Game 流程发布，未注明模型。",
+    "steps": [
+      "观察接下来两批来袭目标，判断应该先保护哪座城市。"
+    ]
+  },
+  "example:threejsai-custom-robo-rainy-night": {
+    "description": "驾驶小型机器人在雨夜竞技场里交战，在射击、投弹和冲刺之间切换。这是《Custom Robo》同人演示。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "先冲刺换位，再比较射击和炸弹控制空间的方式。"
+    ]
+  },
+  "example:threejsai-no-time-to-waste": {
+    "description": "骑自行车把包裹限时送到 El Faro，用跳跃、下蹲和加速躲避施工障碍。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "比较贴边绕过与跳过障碍时，速度和得分如何变化。"
+    ]
+  },
+  "example:threejsai-operation-elsewhere": {
+    "description": "在同屏双人合作原型中守住一间竞技场，抵挡无尽波次。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "和同伴分配防守方向，在波次间交换位置。"
+    ]
+  },
+  "example:threejsai-midnight-apex": {
+    "description": "在雨夜市中心赛道和四名 AI 对手跑三圈，利用漂移、氮气和尾流争取领先。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "把一次氮气留给直道，再和出弯后立刻加速的效果对比。"
+    ]
+  },
+  "example:threejsai-aeloria": {
+    "description": "骑乘飞行生物穿过按种子生成的世界，收集漂游种子，在浮空山之间参加光圈赛。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "启动光圈赛，比较俯冲加速与拍翼爬升的取舍。"
+    ]
+  },
+  "example:threejsai-train-driver-for-kids": {
+    "description": "驾驶列车在停车标记处精准停车，完成司机的安全确认，再控制车门开关。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "两次进站时在不同位置开始制动，对比停车准确度。"
+    ]
+  },
+  "example:threejsai-roboflow-fun-motion-arcade": {
+    "description": "用摄像头识别身体动作，玩一组网页体感挑战。推理在设备本地运行。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在启用摄像头的情况下，对比连续触发两个目标需要怎样移动身体。"
+    ]
+  },
+  "example:threejsai-new-rad-city": {
+    "description": "在核灾后的 1989 年曼哈顿展开探索，从市政大楼地下出发，通过护目镜和场景交互获取信息。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在开场区域开启护目镜，对照普通视角能看到的信息。"
+    ]
+  },
+  "example:threejsai-freeskater-io": {
+    "description": "在浏览器里扮演动物滑手，与其他玩家滑板，还能搭建自己的滑板公园。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "先在现成公园里滑过一段路线，再搭建一段自己的障碍路线。"
+    ]
+  },
+  "example:threejsai-rakugaki-fighter": {
+    "description": "随手画一个角色，把它变成立体斗士参与单人对战。外形、耐力和格挡影响每轮攻防。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "画出两种差异很大的轮廓，比较攻击方式和耐力消耗。"
+    ]
+  },
+  "example:threejsai-psec-99": {
+    "description": "在非官方《Parsec》3D 致敬作品中驾驶飞船越过复古星球。画面由 C# 像素缓冲渲染器绘制。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在两个不同高度飞行，比较地表轮廓和 HUD 显示。"
+    ]
+  },
+  "example:threejsai-glassjaw": {
+    "description": "在限时回合中进行踢拳，观察头部、躯干和腿部的独立状态，并可导出本地进度。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在一轮里比较躯干攻击和腿部攻击如何改变对手状态。"
+    ]
+  },
+  "example:threejsai-acrobatic-train": {
+    "description": "分别操控列车前后两组转向架，在三条轨道之间切换，收集分数并避开障碍。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-meatsport": {
+    "description": "用不同身体部件组装角斗生物，再看它的动作和攻击方式能撑过几场比赛。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-kingbots": {
+    "description": "把固定城堡变成步行机甲，击退怪物并收集资源来扩建堡垒。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-night-courier": {
+    "description": "在开放城市里接取配送订单，自行规划路线，以街机式驾驶完成运送。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-gyoko-drift": {
+    "description": "驾驶满载渔获的市场小车比赛，在弯道速度和货物脱落风险之间取舍。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-tonten-kanten": {
+    "description": "搬运木板、旋转对齐并敲入钉子，在其他选手前把桥搭到对岸。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-crazy-clankers": {
+    "description": "在时限内驾驶机器人出租车，在车费收入和可能导致停运的乘客评分之间取舍。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-mice-hockey": {
+    "description": "用老鼠队员进行节奏明快的三对三街机冰球赛。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-demolition-derby": {
+    "description": "在八字赛道上参加撞车赛，每圈经过交叉口都可能与其他车辆相撞。",
+    "aiUse": "创作者仓库说明使用了 Claude Code 实现游戏。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-hitch-park": {
+    "description": "倒车把拖车送入标线车位，同时修正车身与拖车之间的挂接角度。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-threejs-punk-drive": {
+    "description": "在雨夜赛博朋克城市竞技驾驶，完成任务来解锁更多车辆。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-shirokuro-tennis": {
+    "description": "回球的同时占领场地格子，在限时内夹住对方棋子并翻转归属。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-voxel-city": {
+    "description": "在实时沙盒里拆毁体素道具和建筑，观察 GPU 如何分别模拟各个方块。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-threejs-cafe": {
+    "description": "在复古咖啡馆里探索，直接游玩场景内的街机、飞镖和骰子桌游。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-wildbrush": {
+    "description": "探索奇幻世界，寻找需要解开环境谜题才能通过的地牢。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-claybound": {
+    "description": "把软黏土捏成斜坡与桥梁，跨越 3D 平台关卡中的断口。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-databallr-iso": {
+    "description": "参加一对一街头篮球，利用变向运球和跳投时机，在联网匹配中对决。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-opus-5-5-nba-2k": {
+    "description": "在浏览器篮球场单人练习运球、投篮、上篮和扣篮。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-emberglass": {
+    "description": "在浏览器即时战略游戏里指挥单位、经营基地，体验经典等距视角 RTS 的操作方式。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-3dtd": {
+    "description": "在真实街道上布设塔防，根据所选地址生成的行进路线调整炮塔位置。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-golden-hour-gp": {
+    "description": "在为展示模型制作流程而发布的 3D 原型中，驾驶赛车完成浏览器赛道。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-polyverse-arena": {
+    "description": "选择角色职业，躲避几何首领，并在多波战斗中组合技能与武器改装。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-survive-10-waves": {
+    "description": "在不断缩小的竞技场完成十波挑战，利用波次奖励升级，并到达撤离点。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-crumple": {
+    "description": "把纸团投进垃圾桶，判断抛物线并应对风扇等障碍。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-nordic": {
+    "description": "分别控制滑雪者的四肢，在雪道上保持节奏，完成越野滑行。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-vibe-basketball": {
+    "description": "在强调身体对抗的街头一对一，以及支持最多四人本地参加的三分球赛之间切换。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-not-crazy-max-wasteland-wheels": {
+    "description": "在程序生成的荒地中驾驶、漂移并拾取废料，在敌人到来前维修或升级车辆。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "开始一轮挑战，先收集废料，再打开车库。"
+    ]
+  },
+  "example:threejsai-frontier": {
+    "description": "在体素风格的 3D 射击游戏中守住阵地，应付连续波次并挑战排行榜。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-off-road-earth": {
+    "description": "驾驶可定制越野卡车或骑山地自行车探索真实地形，也可参加计时挑战。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-cosmo-arena": {
+    "description": "在团队太空竞技场驾驶飞船，失去座驾即结束本轮，因此需要兼顾交战与生存。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-dirt-line": {
+    "description": "通过前后移动骑手重心，并控制油门与刹车时机，翻越摩托车特技赛的障碍。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-hard-road": {
+    "description": "在末日后的阿拉斯加长途驾驶，应对降雪、降雨和昼夜变化带来的能见度变化。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-metropolis": {
+    "description": "规划城市布局，并观察聚落扩张时各项模拟系统如何响应。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-skate-dog": {
+    "description": "骑着腊肠犬探索风格化的 3D 滑板公园，利用地形在坡道与障碍之间穿行。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-water-ring-toss-game": {
+    "description": "用两个按钮推动水中的圆环，使它们套上立柱，体验掌上水玩具的数字版。",
+    "aiUse": "作者 README 说明大部分代码使用 Opus 5 或 Grok 4.6 实现。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-skate": {
+    "description": "在浏览器滑板场景中滑行，场景结合了滑板物理和着色器驱动的水体模拟。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-euler-grill": {
+    "description": "观察旋转的多面体，选择它的欧拉特征数，逐步取得 100 分。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-doopies-line-rider": {
+    "description": "为 Doopie 画出轨道，再启动 2D 物理模拟，把角色导向传送门。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-saasopoly": {
+    "description": "在棋盘上收购软件业务，争取以高于对手的经常性收入结束对局。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-sky-fang": {
+    "description": "骑龙沿固定路线飞行，同时锁定多个目标，并在每个关卡末尾迎战首领。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-wyrmhole": {
+    "description": "控制蛇在谜题地板上移动，用身体覆盖正确位置来点亮出口符文。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-herbal-space-program": {
+    "description": "在浏览器太空计划中建造载具、执行飞行任务，学习抵达目标所需的轨道操作。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-ricochet-rascals": {
+    "description": "用会回旋的魔法武器在可破坏掩体的竞技场中对战，可与机器人交手或最多六人本地游玩。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-shiba-dash": {
+    "description": "牵着拉住缰绳的柴犬在 3D 赛道上竞速，收集金币触发短时加速。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-mecha-redline": {
+    "description": "驾驶机甲闯过包含四项任务的街机战役，躲过密集弹幕并挑战关底首领。",
+    "aiUse": "作者在 itch.io 披露了代码、图形、声音及文本的 AI 辅助。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-skate-c478c96a": {
+    "description": "在浏览器 3D 滑板场尝试特技，也能通过多人模式与朋友一起滑行。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-barnyard-defenders": {
+    "description": "在敌人一波波到来时布置农场动物，保护作物不被夺走。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-king-s-gambit": {
+    "description": "在城堡大厅的 3D 棋盘上与引擎或朋友对弈。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-pileup": {
+    "description": "在 90 秒虫群围攻中求生，利用不断堆积的虫壳改变竞技场里的通行路线。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-descent": {
+    "description": "操控 BMX 车手完成下坡赛道，沿起伏地形选择路线与时机。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-ink-tide": {
+    "description": "在浏览器水上竞速中顺着运动的波浪前进，利用水面变化调整路线。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-nutso-cab-o": {
+    "description": "在新苹果城接乘客并把他们送到目的地，与其他出租车司机比拼运送量。",
+    "aiUse": "作者在发布页披露了代码、图形、声音和文本方面的 AI 辅助。",
+    "steps": [
+      "接上一名乘客，开到目的地，查看这一趟如何计分。"
+    ]
+  },
+  "example:threejsai-lom-yen-room": {
+    "description": "在泰式房间里打开风扇、折纸飞机，观察气流怎样改变飞行轨迹。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-speedracer-horizon": {
+    "description": "在浏览器赛车场上竞速，同时切换天气、光照和相机角度。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-kart-royale": {
+    "description": "沿海边赛道漂移为卡丁车积累加速，超越同场车手。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-starfall": {
+    "description": "在 3D 恒星系统里指挥舰队，在全局地图与近距离战术视图之间切换。",
+    "aiUse": "作者仓库记录了 Claude Opus 5 基于一条公开提示词运行多代理工作流。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-operation-blackout": {
+    "description": "按照屏幕上的行动简报掌握移动和装备操作，再进入浏览器第一人称任务。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-rocket-arena-am-will": {
+    "description": "驾驶赛车在街机球场中转向、提速并撞球射门。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-copycat-one-of-them-isnt-you": {
+    "description": "面对摄像头转动头部，找出哪个 3D 面具的反应与你的动作不同。",
+    "aiUse": "参赛页标明使用 Claude Fable 5，并公开了单提示词作品的需求。",
+    "steps": [
+      "如要体验该模式，授权摄像头，然后转头比较各个面具的反应。"
+    ]
+  },
+  "example:threejsai-ashen-sanctum": {
+    "description": "探索黑暗风格的动作角色扮演地牢，在浏览器砍杀玩法中迎战敌人。",
+    "aiUse": "作者称用 Claude、Codex 和 Three.js 在五天内完成了作品。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-lagrange": {
+    "description": "在空间站接受任务，在按实际比例搭建的太阳系内飞行，并停靠太空殖民地。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-build-the-cyber-daibutsu": {
+    "description": "收集声源、击败弹幕首领，并逐步拼装一座赛博大佛。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-voidfall": {
+    "description": "驾驶飞船穿过浏览器太空射击关卡，应对接近的敌人。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-tree-play-grove-defense": {
+    "description": "控制会动的树保护树林，击退巡逻队和伐木工，并成长到更强的形态。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开 Tree Play，按 Grove Defense 目标尝试成长到第三阶段。"
+    ]
+  },
+  "example:threejsai-hungry-manhole-game": {
+    "description": "在物理驱动的原型里移动地洞，吞下散落物件以获得分数。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-phantom-ball-world-cup": {
+    "description": "让足球在悬空 U 形槽里竞速，利用冲刺超越幽灵回放。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-gravecrawl": {
+    "description": "选定职业，独自或与少量队友组队，迎战逐渐升级的哥特式生存关卡。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-sorting-balls-3d": {
+    "description": "在玻璃试管之间移动彩球，把同色的球整理到同一支试管内。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-sector-glow-cyber-extract": {
+    "description": "在十张谜题棋盘上沿限定方向滑动方块，为红色核心清出通道。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-paradigm-shift": {
+    "description": "旋转视角观察散落的方块，让它们的投影拼成隐藏图案。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-klotski": {
+    "description": "把木块滑入相邻空位，让最大的红色方块抵达出口。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-cybertruck-madness-98": {
+    "description": "开着 Cybertruck 穿越 3D 特技场地，收集圆环，并在电量耗尽前充电。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "接近圆环时试一次漂移，再观察开到充电点一路的耗电情况。"
+    ]
+  },
+  "example:threejsai-cosmic-velocity-gyro-control": {
+    "description": "倾斜手机操纵小飞船，绕开小行星并收集圆环。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "用具备运动传感器的手机启动，试着避开小行星并飞过一枚圆环。"
+    ]
+  },
+  "example:threejsai-ball-sort-3d": {
+    "description": "把彩球在管子之间移动，直到每种颜色各自归在一起。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "用一根空管取出被堵住的彩球，再完成一组同色球。"
+    ]
+  },
+  "example:threejsai-swapshot": {
+    "description": "体验 Ethan Mollick 发布的 Unity WebGL 第一人称动作原型。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "启动浏览器版本，在开场遭遇中尝试移动和射击。"
+    ]
+  },
+  "example:threejsai-horizon-drive": {
+    "description": "在 Shopify 的网页赛道上竞速，尝试缩短完赛时间。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "入弯前减速，出弯时加速，再跑一轮对照完赛时间。"
+    ]
+  },
+  "example:threejsai-taken": {
+    "description": "白天经营蒙大拿偏僻农场，入夜后在不断升级的异象中求生。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "做完一项白天的农活，入夜后观察同一路线发生了什么变化。"
+    ]
+  },
+  "example:threejsai-wenware": {
+    "description": "观察历史全景，判断每个场景发生的时间与地点。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "选一轮单人游戏，根据地标或标牌判断后再提交地点和时间。"
+    ]
+  },
+  "example:threejsai-beetlejump": {
+    "description": "沿着层层悬浮平台向上跳，与其他甲虫竞逐山顶。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "开一场比赛，跳过前几个平台，再观察一次落空如何影响进度。"
+    ]
+  },
+  "example:threejsai-messenger": {
+    "description": "在小小的星球上沿路探索，拜访居民，找到等待收件的人。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "阅读第一份投递线索，靠地标找到对应的收件人。"
+    ]
+  },
+  "example:threejsai-neon-siege": {
+    "description": "在霓虹街区守过多轮敌人，网页提供桌面和 VR 的独立启动入口。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "用桌面模式出击，在第一波中观察移动和换弹反馈。"
+    ]
+  },
+  "example:threejsai-tide-singer": {
+    "description": "操纵海豚探索水下世界，用声呐辨认周围水域。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在一处地标附近试用声呐，寻找通向下一片区域的路线。"
+    ]
+  },
+  "example:threejsai-shellbound": {
+    "description": "选择炮战角色，判断风向与风力，用抛物线弹道在可破坏地图上进行回合制对决。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "打开游戏页面，查看主要玩法。"
+    ]
+  },
+  "example:threejsai-golden-goal-2026": {
+    "description": "踢出弧线任意球，绕过人墙与门将，推进足球挑战。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "面对第一道人墙试两种滑动弧线，对照球的轨迹。"
+    ]
+  },
+  "example:threejsai-starship-dogfight-arena": {
+    "description": "驾驶星际飞船进入遍布小行星的竞技场，尝试撑过敌机的攻击。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "试着绕过一颗小行星，再调整航线接近敌机。"
+    ]
+  },
+  "example:threejsai-xarena": {
+    "description": "在浏览器中排队进入竞技场对决，也可以先练习瞄准。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "对决前先进入瞄准练习，对照练习与对战的目标和反馈。"
+    ]
+  },
+  "example:threejsai-vibefall": {
+    "description": "以移动为核心的射击原型，包含计时跑酷、教程与独立任务。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "进入 The Gauntlet，在第一组障碍中尝试两条不同路线。"
+    ]
+  },
+  "example:threejsai-hotlap-f1-time-attack": {
+    "description": "完成一个计时圈，控制油门、刹车和短时加速，再重开争取更快。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在一段直道上用一次加速，完成一圈后查看用时。"
+    ]
+  },
+  "example:threejsai-ace-breaker": {
+    "description": "Lacoste 发布的网页小游戏，用网球击破砖块。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "瞄准一排砖块打一次反弹球，观察反弹方向对下一球的影响。"
+    ]
+  },
+  "example:threejsai-water-toy": {
+    "description": "按下虚拟水箱底部的按钮，把漂浮的圆环送上柱子。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "分别按下两个按钮，观察哪些圆环会靠近最近的柱子。"
+    ]
+  },
+  "example:threejsai-three-js-descent": {
+    "description": "在 mrdoob 移植的六自由度网页版本中探索《Descent》的共享版关卡。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在第一座矿井试过垂直移动和滚转，再进入下一条通道。"
+    ]
+  },
+  "example:threejsai-darkstar-fury-evo-i": {
+    "description": "驾驶飞船体验搭配合成器浪潮音乐的科幻街机射击。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "开始一轮，一边移动一边射击，观察游戏如何提示威胁。"
+    ]
+  },
+  "example:threejsai-trainmania": {
+    "description": "在行驶的列车前铺设直轨和弯轨，绕开障碍连接车站。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在首列火车到达断头路前铺一段弯轨，观察预览所指的方向。"
+    ]
+  },
+  "example:threejsai-a-little-loco": {
+    "description": "在小型调车谜题中挪动、重排车厢，按要求拼成列车。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "先挪开一节车厢，腾出下一次调车所需的轨道。"
+    ]
+  },
+  "example:threejsai-floppy-brawler": {
+    "description": "操纵布娃娃斗士，用挥击、抓取和跳跃把对手赶出擂台。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "在擂台边尝试抓取，观察角色跌出场地时发生什么。"
+    ]
+  },
+  "example:threejsai-starter-kit-racing-ghost-replay": {
+    "description": "竞速入门套件的改版，用幽灵车显示先前的最佳单圈。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "先跑完一圈，再跑同一路线，观察幽灵回放如何显示追赶或落后。"
+    ]
+  },
+  "example:threejsai-waifu-mercs": {
+    "description": "体验第三人称僵尸射击，带突袭、生存和街机模式入口，并可闪避。",
+    "aiUse": "核查的资料未说明这个案例使用了何种 AI 开发流程。",
+    "steps": [
+      "开启突袭，撤离敌人时试一次横向闪避。"
+    ]
+  }
+}

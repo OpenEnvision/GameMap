@@ -1,6 +1,6 @@
 # 作为文化与历史实践的关卡设计
 
-来源：[作为文化的关卡设计](https://book.leveldesignbook.com/culture/overview)、[关卡设计师的历史](https://book.leveldesignbook.com/culture/history-level-designer)、[零玩家关卡设计](https://book.leveldesignbook.com/culture/zero-player)、[未完成的文化页面](https://book.leveldesignbook.com/culture/unfinished-pages)、[建筑史](https://book.leveldesignbook.com/culture/unfinished-pages/history-of-architecture)、[结构工程入门](https://book.leveldesignbook.com/culture/unfinished-pages/structural-engineering-primer)、[环境美术史](https://book.leveldesignbook.com/culture/unfinished-pages/history-of-environment-art)、[家具史](https://book.leveldesignbook.com/culture/unfinished-pages/history-of-furniture)、[遭遇设计史](https://book.leveldesignbook.com/culture/unfinished-pages/history-encounter-design)。依据 CC BY-NC-SA 4.0 改编与重组。
+同一关卡可以用来比赛、社交，也可以供人编排演出。用抵达出口的用时作为指标，其实已经预设了地图的用途。了解其历史语境，有助于判断这个指标代表谁的目标，又漏掉了哪些互动。
 
 ## 1. 为什么文化会改变设计建议
 
@@ -149,3 +149,7 @@ AI 玩家完成自动关卡，单凭这一结果并不能证明其游戏推理�
 ## 建议的分析输出
 
 说明作品的社会情境、成功标准、建议方法背后的制作假设，以及一项设计后果。将历史解读与实测事实、预测分开。
+
+## 来源与署名
+
+来源：[作为文化的关卡设计](https://book.leveldesignbook.com/culture/overview)、[关卡设计师的历史](https://book.leveldesignbook.com/culture/history-level-designer)、[零玩家关卡设计](https://book.leveldesignbook.com/culture/zero-player)、[未完成的文化页面](https://book.leveldesignbook.com/culture/unfinished-pages)、[建筑史](https://book.leveldesignbook.com/culture/unfinished-pages/history-of-architecture)、[结构工程入门](https://book.leveldesignbook.com/culture/unfinished-pages/structural-engineering-primer)、[环境美术史](https://book.leveldesignbook.com/culture/unfinished-pages/history-of-environment-art)、[家具史](https://book.leveldesignbook.com/culture/unfinished-pages/history-of-furniture)、[遭遇设计史](https://book.leveldesignbook.com/culture/unfinished-pages/history-encounter-design)。依据 CC BY-NC-SA 4.0 改编与重组。

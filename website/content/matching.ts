@@ -45,7 +45,10 @@ export interface SearchDocument {
   kind: string;
   title: string;
   url: string;
-  text: string;
+  description?: string;
+  alternateDescription?: string;
+  aliases?: string[];
+  text?: string;
   alternateText?: string;
   alternateTitle?: string;
 }
@@ -121,7 +124,10 @@ const prepared = new WeakMap<
   {
     title: SearchTitle;
     alternate?: SearchTitle;
-    text: string;
+    aliases: SearchQuery[];
+    description: string;
+    otherDescription: string;
+    text?: string;
     otherText?: string;
   }
 >();
@@ -134,62 +140,147 @@ function getPreparedDocument(document: SearchDocument) {
     alternate: document.alternateTitle
       ? prepareTitle(document.alternateTitle)
       : undefined,
-    text: normalizeSearch(document.text),
-    otherText: document.alternateText
-      ? normalizeSearch(document.alternateText)
-      : undefined,
+    aliases: (document.aliases ?? []).map(parseSearchQuery),
+    description: normalizeSearch(document.description ?? ""),
+    otherDescription: normalizeSearch(document.alternateDescription ?? ""),
+    text: document.text && normalizeSearch(document.text),
+    otherText:
+      document.alternateText && normalizeSearch(document.alternateText),
   };
   prepared.set(document, entry);
   return entry;
+}
+
+function matchesTerms(text: string, query: SearchQuery) {
+  return query.tokens.every((token) => includesWholeWord(text, token));
+}
+
+function summaryScore(text: string, query: SearchQuery) {
+  if (!text) return 0;
+  if (includesWholeWord(text, query.phrase)) return 112;
+  return matchesTerms(text, query) ? 92 : 0;
+}
+
+function bestPassage(text: string, normalizedText: string, query: SearchQuery) {
+  if (!query.tokens.every((token) => normalizedText.includes(token))) return;
+  let best: { score: number; excerpt: string } | undefined;
+  for (const line of text.split("\n")) {
+    const excerpt = line.replace(/https?:\/\/\S+/gi, "").trim();
+    if (!excerpt) continue;
+    const normalized = normalizeSearch(excerpt);
+    if (!matchesTerms(normalized, query)) continue;
+    const score = includesWholeWord(normalized, query.phrase) ? 24 : 12;
+    if (
+      !best ||
+      score > best.score ||
+      (score === best.score && excerpt.length < best.excerpt.length)
+    )
+      best = { score, excerpt };
+  }
+  return best;
+}
+
+export interface SearchMatch {
+  document: SearchDocument;
+  score: number;
+  textMatch?: boolean;
+  excerpt?: string;
+}
+
+export function rankSearchMatches(
+  documents: readonly SearchDocument[],
+  value: string,
+  { includeText = false } = {},
+) {
+  const query = parseSearchQuery(value);
+  if (!query.tokens.length) return [];
+  const mixedLanguage =
+    query.tokens.some((token) => han.test(token)) &&
+    query.tokens.some((token) => latinWordCharacter.test(token));
+  const ranked: (SearchMatch & { titleLength: number })[] = [];
+  for (const document of documents) {
+    const {
+      title,
+      alternate,
+      aliases,
+      description,
+      otherDescription,
+      text,
+      otherText,
+    } = getPreparedDocument(document);
+    const primaryScore = titleScore(title, query) * 2;
+    const alternateScore = alternate ? titleScore(alternate, query) * 2 - 1 : 0;
+    const aliasScore = aliases.some(({ phrase }) => phrase === query.phrase)
+      ? 186
+      : aliases.some(({ compact }) => compact === query.compact)
+        ? 184
+        : 0;
+    let score = Math.max(primaryScore, alternateScore, aliasScore);
+    let textMatch = false;
+    let excerpt: string | undefined;
+    if (score < 112) {
+      score = Math.max(
+        score,
+        summaryScore(description, query),
+        summaryScore(otherDescription, query),
+      );
+      if (
+        !score &&
+        mixedLanguage &&
+        description &&
+        otherDescription &&
+        matchesTerms(`${description} ${otherDescription}`, query)
+      )
+        score = 88;
+    }
+    if (!score && includeText) {
+      const primaryPassage =
+        text && document.text && bestPassage(document.text, text, query);
+      const alternatePassage =
+        otherText &&
+        document.alternateText &&
+        bestPassage(document.alternateText, otherText, query);
+      const passage = primaryPassage || alternatePassage;
+      if (passage) {
+        score = passage.score;
+        excerpt = passage.excerpt;
+      } else if (
+        mixedLanguage &&
+        text &&
+        otherText &&
+        query.tokens.every(
+          (token) =>
+            includesWholeWord(han.test(token) ? text : otherText, token) ||
+            includesWholeWord(han.test(token) ? otherText : text, token),
+        )
+      ) {
+        score = 8;
+      }
+      textMatch = score > 0;
+    }
+    if (!score) continue;
+    ranked.push({
+      document,
+      score,
+      textMatch,
+      excerpt,
+      titleLength:
+        (alternateScore > primaryScore ? alternate : title)?.phrase.length ?? 0,
+    });
+  }
+  return ranked.sort(
+    (a, b) =>
+      b.score - a.score ||
+      a.titleLength - b.titleLength ||
+      a.document.title.localeCompare(b.document.title),
+  );
 }
 
 export function rankDocuments(
   documents: readonly SearchDocument[],
   value: string,
 ) {
-  const query = parseSearchQuery(value);
-  if (!query.tokens.length) return [];
-  const terms = query.tokens.map((token) => ({
-    token,
-    // In body text, abbreviations such as CI should not match arbitrary words.
-    whole: abbreviation.test(token),
-  }));
-  const ranked: {
-    document: SearchDocument;
-    score: number;
-    titleLength: number;
-  }[] = [];
-  for (const document of documents) {
-    const { title, alternate, text, otherText } = getPreparedDocument(document);
-    const primaryScore = titleScore(title, query) * 2;
-    const alternateScore = alternate ? titleScore(alternate, query) * 2 - 1 : 0;
-    let score = Math.max(primaryScore, alternateScore);
-    if (!score) {
-      const matches = terms.every(({ token, whole }) =>
-        whole
-          ? includesWholeWord(text, token) ||
-            (otherText && includesWholeWord(otherText, token))
-          : text.includes(token) || otherText?.includes(token),
-      );
-      if (!matches) continue;
-      score =
-        text.includes(query.phrase) || otherText?.includes(query.phrase)
-          ? 1
-          : 0;
-    }
-    ranked.push({
-      document,
-      score,
-      titleLength:
-        (alternateScore > primaryScore ? alternate : title)?.phrase.length ?? 0,
-    });
-  }
-  return ranked
-    .sort(
-      (a, b) =>
-        b.score - a.score ||
-        a.titleLength - b.titleLength ||
-        a.document.title.localeCompare(b.document.title),
-    )
-    .map((item) => item.document);
+  return rankSearchMatches(documents, value, { includeText: true }).map(
+    ({ document }) => document,
+  );
 }

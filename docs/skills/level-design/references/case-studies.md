@@ -1,6 +1,6 @@
 # Studying Levels and Transferring Their Relationships
 
-Sources: [How to study a level](https://book.leveldesignbook.com/studies/overview), [Single player studies](https://book.leveldesignbook.com/studies/sp), [Undead Burg](https://book.leveldesignbook.com/studies/sp/undead-burg), [Assassins](https://book.leveldesignbook.com/studies/sp/assassins), [Multiplayer studies](https://book.leveldesignbook.com/studies/mp), [Chill Out](https://book.leveldesignbook.com/studies/mp/chill-out), [Real world studies](https://book.leveldesignbook.com/studies/irl), [Disneyland](https://book.leveldesignbook.com/studies/irl/disneyland). Adapted and reorganized under CC BY-NC-SA 4.0. These are interpretations of the book's analyses, not new recorded playtests.
+When studying a map as a precedent, draw the relevant connection from two points of view. What can a player see before taking the route, and what becomes visible only afterward? Keep these drawings with the build or published analysis they came from. They make it possible to transfer a relationship while changing the art, scale and mechanics.
 
 ## 1. Study a level as a playable work
 
@@ -212,3 +212,7 @@ Make two separate notes: **what happened** and **what it might mean**. Taking G 
 For each attempt, record the build, start state, prior exposure to the layout, prompts or hints given, route taken, and a recording time or screenshot that anchors the observation. If a player mistakes A for a new courtyard, revise a recognizable landmark or the return framing, then test with someone unfamiliar with that revision. Do not count memorization of the test route as independent first-time evidence.
 
 An AI evaluation must also state the observation and action interface. A player given the complete room graph has different evidence from one navigating rendered images. Keep those results separate when judging whether an AI-generated layout communicates its spatial relationships.
+
+## Sources and attribution
+
+Sources: [How to study a level](https://book.leveldesignbook.com/studies/overview), [Single player studies](https://book.leveldesignbook.com/studies/sp), [Undead Burg](https://book.leveldesignbook.com/studies/sp/undead-burg), [Assassins](https://book.leveldesignbook.com/studies/sp/assassins), [Multiplayer studies](https://book.leveldesignbook.com/studies/mp), [Chill Out](https://book.leveldesignbook.com/studies/mp/chill-out), [Real world studies](https://book.leveldesignbook.com/studies/irl), [Disneyland](https://book.leveldesignbook.com/studies/irl/disneyland). Adapted and reorganized under CC BY-NC-SA 4.0. These are interpretations of the book's analyses, not new recorded playtests.

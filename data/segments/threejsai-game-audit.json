@@ -1,0 +1,2451 @@
+{
+  "reviewed": "2026-11-27",
+  "directories": [
+    "https://threejsai.com/games/",
+    "https://threejsai.com/driving-games/"
+  ],
+  "index": {
+    "url": "https://threejsai.com/showcase-data.json?v=c051cacb9c",
+    "sha256": "a62f7e887b9e85de37df587a2d4888acdea293b9acc1c19c536f4f8b461e40c7",
+    "catalogRows": 583,
+    "gameRows": 204,
+    "drivingRows": 45,
+    "overlap": 32,
+    "candidateRows": 217
+  },
+  "scope": "Directory entries with a Game or Driving tag. Compared with existing GameMap cases and checked against creator or publisher records. Each accepted record links to the corresponding game or its primary project page. The game links are external references.",
+  "counts": {
+    "non-game": 28,
+    "accepted": 177,
+    "duplicate": 8,
+    "pending": 4
+  },
+  "rows": [
+    {
+      "title": "kyel_ok's JurasSIM Park, an Evolving Three.js Simulator",
+      "directory": "https://threejsai.com/daily/kyel-ok-s-jurassim-park-an-evolving/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "The creator identifies viewing modes for an autonomous dinosaur ecosystem, without a player objective."
+    },
+    {
+      "title": "Daniel White builds 3D sprite stacking agent skill",
+      "directory": "https://threejsai.com/daily/daniel-white-builds-3d-sprite-stacking-agent/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "Orthographic-sprite stacking skill and viewer for game assets, with no game progression or player objective."
+    },
+    {
+      "title": "Pania Thong builds a playable Three.js football game with AI",
+      "directory": "https://threejsai.com/daily/pania-thong-builds-a-playable-three-js/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-nova-football-26",
+      "gameUrl": "https://coco3271.github.io/nova-football-26/",
+      "projectEvidence": "https://github.com/coco3271/nova-football-26",
+      "source": {
+        "url": "https://github.com/coco3271/nova-football-26",
+        "scope": "unverified-project",
+        "note": "Public browser build and third-party notices. The reviewed root has no game-wide license file."
+      }
+    },
+    {
+      "title": "Huisky's Cold Smoke, an endless ski game in one HTML file",
+      "directory": "https://threejsai.com/daily/huisky-s-cold-smoke-an-endless-downhill/",
+      "topics": [
+        "Game"
+      ],
+      "status": "duplicate",
+      "reason": "Same author repository and author-published ski game. It has a custom WebGPU/WebGL renderer.",
+      "existing": "open3d-cold-smoke"
+    },
+    {
+      "title": "Dax refreshes his Carrier game with Fable 5.2",
+      "directory": "https://threejsai.com/daily/dax-refreshes-his-carrier-game-with-fable/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-carrier",
+      "gameUrl": "https://anoma.ly/arcade/carrier/",
+      "projectEvidence": "https://x.com/thdxr/status/2122198024067940628"
+    },
+    {
+      "title": "Baseboard, a mouse survival game made with Fable 5.2",
+      "directory": "https://threejsai.com/daily/baseboard-a-mouse-survival-game-made-with/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-baseboard",
+      "gameUrl": "https://app.thinklet.io/t/baseboard-393600",
+      "projectEvidence": "https://app.thinklet.io/t/baseboard-393600"
+    },
+    {
+      "title": "Nelson Chui's HUAMO, an ink-wash action game with fluid fog",
+      "directory": "https://threejsai.com/daily/nelson-chui-s-huamo-an-ink-wash/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-huamo",
+      "gameUrl": "https://888wing.github.io/huamo/",
+      "projectEvidence": "https://github.com/888wing/huamo#run",
+      "source": {
+        "url": "https://github.com/888wing/huamo",
+        "scope": "complete-project",
+        "note": "Public source with build instructions. No game-wide license appeared in the reviewed repository root."
+      }
+    },
+    {
+      "title": "Aniket J's Goku: Four-Star Road, a Dragon Ball fan game",
+      "directory": "https://threejsai.com/daily/aniket-j-s-goku-four-star-road/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-goku-four-star-road",
+      "gameUrl": "https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8",
+      "projectEvidence": "https://x.com/aniketjart/status/2121793239175119279"
+    },
+    {
+      "title": "Hide & Haunt, an asymmetric ghost hide-and-seek game",
+      "directory": "https://threejsai.com/daily/hide-haunt-an-asymmetric-ghost-hide-and/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-hide-haunt",
+      "gameUrl": "https://newkrok.com/gamer-zone/hide-and-haunt",
+      "projectEvidence": "https://newkrok.com/gamer-zone/hide-and-haunt"
+    },
+    {
+      "title": "SamG builds an Aussie bush 4x4 off-road sim in Rust and WebGPU",
+      "directory": "https://threejsai.com/daily/samg-built-an-aussie-bush-4x4-off/",
+      "topics": [
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-aussie-outback-4x4",
+      "gameUrl": "https://rust4x4.com/play/",
+      "projectEvidence": "https://rust4x4.com/",
+      "source": {
+        "url": "https://github.com/SamG-Coder/aussie-outback-4x4",
+        "scope": "complete-project",
+        "note": "MIT game code. The author identifies the adapted Ford Raptor model as CC BY-NC-SA 4.0 and describes the game as noncommercial."
+      }
+    },
+    {
+      "title": "Super Spline Studios showcases game 3D character animation",
+      "directory": "https://threejsai.com/daily/super-spline-studios-showcases-premier-game-3d/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "80 Level article on an animation studio and hiring, without a standalone game release."
+    },
+    {
+      "title": "Dash turns an FPS demo into Wok-ing Dead, a zombie cooking game",
+      "directory": "https://threejsai.com/daily/dash-turns-a-shooter-demo-into-wok/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-wok-ing-dead",
+      "gameUrl": "https://wok.huang.co/",
+      "projectEvidence": "https://x.com/DashHuang/status/2121224848404025844"
+    },
+    {
+      "title": "Tokyo Drift, a one-shot drift game made with Fable 5.2",
+      "directory": "https://threejsai.com/daily/tokyo-drift-a-one-shot-drift-game/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-tokyo-drift",
+      "gameUrl": "https://tokyodrift.mindblown.ai/",
+      "projectEvidence": "https://x.com/mindblown_ai/status/2120951186274587095"
+    },
+    {
+      "title": "NightClub: Drift & Speed, a neon drift game made in 72 hours",
+      "directory": "https://threejsai.com/daily/nightclub-drift-speed-a-neon-drift-game/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-nightclub-drift-speed",
+      "gameUrl": "https://www.nightclub-driftspeed.xyz/",
+      "projectEvidence": "https://x.com/Story91_/status/2121016763190059194"
+    },
+    {
+      "title": "Lanternfall: Isometric Action Dungeon Crawler in Three.js",
+      "directory": "https://threejsai.com/daily/three-js-three-d479/",
+      "topics": [
+        "Game"
+      ],
+      "status": "duplicate",
+      "reason": "Same developer release and repository already represented in GameMap.",
+      "existing": "open3d-lanternfall"
+    },
+    {
+      "title": "David Ronai builds Track Maker in Three.js",
+      "directory": "https://threejsai.com/daily/creative-engineer-david-ronai-builds-track-maker/",
+      "topics": [
+        "Driving"
+      ],
+      "status": "non-game",
+      "reason": "Three.js driving track design and Bézier editing tool. The listing does not establish a race, score, or other game objective."
+    },
+    {
+      "title": "Evensong, a souls-like boss fight made by Claude Fable 5.2",
+      "directory": "https://threejsai.com/daily/evensong-a-souls-like-boss-fight-made/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-evensong",
+      "gameUrl": "https://evensong-phi.vercel.app/",
+      "projectEvidence": "https://x.com/kevin_t_ngo/status/2120238844754923874"
+    },
+    {
+      "title": "Ethan Mollick's Dread & District, a Fable 5.2 transport sim",
+      "directory": "https://threejsai.com/daily/ethan-mollick-s-dread-district-a-fantasy/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-dread-district",
+      "gameUrl": "https://dread-and-district.netlify.app/",
+      "projectEvidence": "https://x.com/emollick/status/2120248525254742318"
+    },
+    {
+      "title": "August's YARDCLASH, 7v7 street football made with Fable 5.2",
+      "directory": "https://threejsai.com/daily/august-s-yardclash-a-7v7-street-football/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-yardclash",
+      "gameUrl": "https://yardclash.vercel.app/",
+      "projectEvidence": "https://x.com/AugustCastilIo/status/2120302122776342865"
+    },
+    {
+      "title": "Mercy Thaddeus's Save the World, a mission game by Fable 5.2",
+      "directory": "https://threejsai.com/daily/mercy-thaddeus-s-save-the-world-a/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-save-the-world",
+      "gameUrl": "https://save-the-world-fable.vercel.app/",
+      "projectEvidence": "https://x.com/global_techgirl/status/2120246750459961453"
+    },
+    {
+      "title": "Felix Rieseberg builds Saltline, a 3D web game, with Fable 5.2",
+      "directory": "https://threejsai.com/daily/felix-rieseberg-saltline-3d-web-game/",
+      "topics": [
+        "Game"
+      ],
+      "status": "duplicate",
+      "reason": "Matching repository and author artifact already represented.",
+      "existing": "open3d-saltline-fable-5-2"
+    },
+    {
+      "title": "Gilt & Gutter, a 1v1 arena shooter made by Claude Fable 5.2",
+      "directory": "https://threejsai.com/daily/gilt-gutter-a-1v1-arena-shooter-made/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-gilt-gutter",
+      "gameUrl": "https://gilt-and-gutter.vercel.app/",
+      "projectEvidence": "https://x.com/kevin_t_ngo/status/2119900487688622171"
+    },
+    {
+      "title": "Cozy Lisbon, a peaceful flight over Lisbon made with Fable 5.2",
+      "directory": "https://threejsai.com/daily/cozy-lisbon-a-peaceful-plane-ride-over/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-cozy-lisbon",
+      "gameUrl": "https://cozylisbon.vercel.app/",
+      "projectEvidence": "https://x.com/goncalo_canhoto/status/2119932946346094690"
+    },
+    {
+      "title": "Peter Yang's Turbo Tails, a 3D kart racer made with Fable 5.2",
+      "directory": "https://threejsai.com/daily/peter-yang-s-turbo-tails-a-3d/",
+      "topics": [
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-turbo-tails",
+      "gameUrl": "https://turbo-tails.vercel.app/",
+      "projectEvidence": "https://x.com/petergyang/status/2119901658394358005"
+    },
+    {
+      "title": "Yegor Sak's COO, a robotic pigeon adventure over Toronto",
+      "directory": "https://threejsai.com/daily/yegor-sak-s-coo-a-robotic-pigeon/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-coo-covert-ornithological-operations",
+      "gameUrl": "https://coo.mx/",
+      "projectEvidence": "https://coo.mx/"
+    },
+    {
+      "title": "Apek's Dimension 9, an infinite self-evolving Backrooms game",
+      "directory": "https://threejsai.com/daily/apek-s-dimension-9-an-infinite-self/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-backrooms-dimension-9",
+      "gameUrl": "https://dimension9.space/",
+      "projectEvidence": "https://x.com/apekshik/status/2118847014071120179"
+    },
+    {
+      "title": "Dimi's FormulaZero, a realistic F1-style racing game on the web",
+      "directory": "https://threejsai.com/daily/dimi-s-formulazero-a-realistic-f1-style/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-formulazero",
+      "gameUrl": "https://playformula0.com/",
+      "projectEvidence": "https://playformula0.com/"
+    },
+    {
+      "title": "Open-source Web Game Studio With Three.js Voxel Templates",
+      "directory": "https://threejsai.com/daily/the-open-source-game-studio-toolkit-introduces/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "Game creation tool with templates. Its developer project is already linked from the DSH collection, which is the game grouping."
+    },
+    {
+      "title": "A real-time multiplayer snowball battle game in Three.js",
+      "directory": "https://threejsai.com/daily/slava-volkov-a-real-time-multiplayer-snowball/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-snowball",
+      "gameUrl": "https://genex.games/snowball",
+      "projectEvidence": "https://genex.games/snowball"
+    },
+    {
+      "title": "Slava Volkov's browser folding game made with Three.js",
+      "directory": "https://threejsai.com/daily/slava-volkov-robot-100-000-folds/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-unfold-the-duo",
+      "gameUrl": "https://unfold-the-duo.genex.technology/?mode=fold",
+      "projectEvidence": "https://x.com/buzzybats/status/2117241006546387304"
+    },
+    {
+      "title": "Interactive 3D Parallel-world Exploration Game Written Entirely",
+      "directory": "https://threejsai.com/daily/vivienna-btc-claude-three/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-pw-learn-tokyo",
+      "gameUrl": "https://parallel-world-cities-opening.vercel.app/explore",
+      "projectEvidence": "https://parallel-world-cities-opening.vercel.app/explore"
+    },
+    {
+      "title": "Lightmaps on the web usually meant an offline Blender bake",
+      "directory": "https://threejsai.com/daily/lightmaps-on-the-web-usually-meant-an/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-bounce",
+      "gameUrl": "https://oddjolt.itch.io/bounce",
+      "projectEvidence": "https://oddjolt.itch.io/bounce"
+    },
+    {
+      "title": "Indie Developer Hasibdreamer35 Built Skyshard, a Playable 3D",
+      "directory": "https://threejsai.com/daily/hasibul-hasan-3-hours-to-build-a/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-skyshard",
+      "gameUrl": "https://mdhasibul35.github.io/skyshard/",
+      "projectEvidence": "https://github.com/mdhasibul35/skyshard",
+      "source": {
+        "url": "https://github.com/mdhasibul35/skyshard",
+        "scope": "complete-project",
+        "note": "The inspected public repository contains the browser game in a single HTML file and has no visible license file."
+      }
+    },
+    {
+      "title": "Spike GP, volleyball played by cars over a lava floor",
+      "directory": "https://threejsai.com/daily/spike-gp-volleyball-played-by-cars-over/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-spike-gp",
+      "gameUrl": "https://versezero.com/games/spike_gp",
+      "projectEvidence": "https://versezero.com/games/spike_gp"
+    },
+    {
+      "title": "PlayCanvas adds a performance profiler to its inspector",
+      "directory": "https://threejsai.com/daily/new-in-the-playcanvas-inspector-a-performance/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "Performance profiler for PlayCanvas Inspector. It is a development feature with no playable game."
+    },
+    {
+      "title": "Gruberbuilds' interactive fountain simulation in WebGPU",
+      "directory": "https://threejsai.com/daily/brian-gruber-saw-a-fountain-yesterday-and/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-dino-mall",
+      "gameUrl": "https://dinomall.lol",
+      "projectEvidence": "https://dinomall.lol/"
+    },
+    {
+      "title": "Todonero's Donut Maker 3D: fry and decorate the shape you draw",
+      "directory": "https://threejsai.com/daily/todonero-s-donut-maker-3d-fry-and/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-donut-maker-3d",
+      "gameUrl": "https://x282665.com/games/donut-maker-3d/",
+      "projectEvidence": "https://x282665.com/games/donut-maker-3d/"
+    },
+    {
+      "title": "Kei Furukawa's Hanko-uki: escape the rubber stamp",
+      "directory": "https://threejsai.com/daily/kei-furukawa-s-hanko-uki-escape-the/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-hanko-uki",
+      "gameUrl": "https://keifurukawafunnych.com/games/hanko-hankouki/",
+      "projectEvidence": "https://keifurukawafunnych.com/games/hanko-hankouki/"
+    },
+    {
+      "title": "WAQK's grilled saury game: pull out the bones in one go",
+      "directory": "https://threejsai.com/daily/waqk-s-grilled-saury-game-pull-out/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-saury-deboning",
+      "gameUrl": "https://waqk.jp/sanma/",
+      "projectEvidence": "https://waqk.jp/sanma/"
+    },
+    {
+      "title": "Nishiibe's kappa sauna game: help the factory boss relax",
+      "directory": "https://threejsai.com/daily/nishiibe-s-kappa-sauna-game-help-the/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-kappa-factory-boss-sauna",
+      "gameUrl": "https://kappa.nishiibe.com/sauna/",
+      "projectEvidence": "https://kappa.nishiibe.com/sauna/"
+    },
+    {
+      "title": "Pokapoka Games' serious tamago kake gohan cooking game",
+      "directory": "https://threejsai.com/daily/pokapoka-games-serious-tamago-kake-gohan-cooking/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-tamago-kake-gohan",
+      "gameUrl": "https://pokapoka.games/games/tamago-paka/",
+      "projectEvidence": "https://pokapoka.games/games/tamago-paka/"
+    },
+    {
+      "title": "Shogo Oomori's daikon peeling game for CAEN Games",
+      "directory": "https://threejsai.com/daily/shogo-oomori-s-daikon-peeling-game-for/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-daikon-mukimuki",
+      "gameUrl": "https://mini.caen.games/daikon-mukimuki/",
+      "projectEvidence": "https://caen.games/daikon-mukimuki"
+    },
+    {
+      "title": "PANCAKE AXEL, a 60-second pancake flipping game",
+      "directory": "https://threejsai.com/daily/pancake-axel-a-60-second-pancake-flipping/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-pancake-axel",
+      "gameUrl": "https://cadmium2525.github.io/pancake/",
+      "projectEvidence": "https://cadmium2525.github.io/pancake/"
+    },
+    {
+      "title": "Hyper Kawarawari, a tile-breaking karate game by nog",
+      "directory": "https://threejsai.com/daily/hyper-kawarawari-a-tile-breaking-karate-game/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-hyper-kawarawari",
+      "gameUrl": "https://kawarawari.nog.cc/",
+      "projectEvidence": "https://kawarawari.nog.cc/"
+    },
+    {
+      "title": "Thousand Armors: Archer Phantom-clone Skill in a 3D Web Game",
+      "directory": "https://threejsai.com/daily/3d-indiegame-gamedev-tripoai-blender-threejs/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-the-thousand-plated",
+      "gameUrl": "https://senk.dev/en/works/thousand-armor",
+      "projectEvidence": "https://senk.dev/en/works/thousand-armor"
+    },
+    {
+      "title": "Pokapoka Games' serious pizza making game",
+      "directory": "https://threejsai.com/daily/pokapoka-games-serious-pizza-making-game/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-pizza-making",
+      "gameUrl": "https://pokapoka.games/games/honki-pizza/",
+      "projectEvidence": "https://pokapoka.games/games/honki-pizza/"
+    },
+    {
+      "title": "Lovis Odin's Video2Game turns a generated video into a game",
+      "directory": "https://threejsai.com/daily/lovis-odin-s-video2game-turns-a-generated/",
+      "topics": [
+        "Game"
+      ],
+      "status": "duplicate",
+      "reason": "An exact release URL and a matching source repository are already recorded.",
+      "existing": "open3d-video-to-game"
+    },
+    {
+      "title": "Paguon's HOPPY POGO, a combo-building pogo stick game",
+      "directory": "https://threejsai.com/daily/paguon-s-hoppy-pogo-a-combo-building/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-hoppy-pogo",
+      "gameUrl": "https://paguon.com/casualgame/hoppy-pogo/",
+      "projectEvidence": "https://paguon.com/casualgame/hoppy-pogo/"
+    },
+    {
+      "title": "Elderwake, a mech versus kaiju defense game in Manhattan",
+      "directory": "https://threejsai.com/daily/elderwake-a-mech-versus-kaiju-defense-game/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-elderwake",
+      "gameUrl": "https://elderwake-kaiju.vercel.app/",
+      "projectEvidence": "https://elderwake-kaiju.vercel.app/"
+    },
+    {
+      "title": "Road Thruster adds a race against a rocket to space",
+      "directory": "https://threejsai.com/daily/road-thruster-adds-a-race-against-a/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-road-thruster",
+      "gameUrl": "https://versezero.com/games/road_thruster",
+      "projectEvidence": "https://versezero.com/games/road_thruster"
+    },
+    {
+      "title": "Slop Singapore, a Three.js sim of real Singapore streets",
+      "directory": "https://threejsai.com/daily/slop-singapore-a-three-js-city-sim/",
+      "topics": [
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-slop-singapore",
+      "gameUrl": "https://zz85.github.io/slop-singapore/",
+      "projectEvidence": "https://github.com/zz85/slop-singapore",
+      "source": {
+        "url": "https://github.com/zz85/slop-singapore",
+        "scope": "complete-project",
+        "note": "The repository identifies an MIT code license and a fork of Slop New York. Check map data and other attributions separately."
+      }
+    },
+    {
+      "title": "16km² Open-World WebGPU Voxel Landscape & Cached HLOD",
+      "directory": "https://threejsai.com/daily/16km-open-world-webgpu-voxel-landscape/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "The author's BakedVoxelLighting repository describes a desktop woodland rendering study with browser GPU baking and HLOD. The fly and exploration controls are a rendering demonstration."
+    },
+    {
+      "title": "Flying Car Simulator, a flying roadster over Manhattan",
+      "directory": "https://threejsai.com/daily/flying-car-simulator-a-flying-roadster-over/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-flying-car-simulator",
+      "gameUrl": "https://flyingcarsimulator.io/",
+      "projectEvidence": "https://flyingcarsimulator.io/"
+    },
+    {
+      "title": "F1 Racing Car Aerodynamic Downforce 3D Simulation",
+      "directory": "https://threejsai.com/daily/f1-racing-car-aerodynamic-downforce-simulation/",
+      "topics": [
+        "Driving"
+      ],
+      "status": "non-game",
+      "reason": "The creator labels it an interactive F1 lesson with wind-tunnel, engine, brake and boost stages. The race beat is part of a guided teaching demonstration."
+    },
+    {
+      "title": "Street Racer, a driving game along California's Highway 1",
+      "directory": "https://threejsai.com/daily/zero-install-3d-coastal-driving-game-set-along/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-street-racer",
+      "gameUrl": "https://streetracer.app/",
+      "projectEvidence": "https://streetracer.app/"
+    },
+    {
+      "title": "AugustCastilIo builds a roadster driving game with Opus 5.5",
+      "directory": "https://threejsai.com/daily/augustcastilio-develops-roadster-game-by-uniting-claude-opus/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-zero-to-gone",
+      "gameUrl": "https://zero-to-gone.vercel.app/",
+      "projectEvidence": "https://zero-to-gone.vercel.app/"
+    },
+    {
+      "title": "Overfloor: Multiplayer Tile-Based 3D Game in Three.js",
+      "directory": "https://threejsai.com/daily/overfloor-multiplayer-tile-based-3d-game/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-overfloor",
+      "gameUrl": "https://overfloor.dammafra.dev",
+      "projectEvidence": "https://overfloor.dammafra.dev"
+    },
+    {
+      "title": "Modern Web3d Starter Kit Built on Three.js",
+      "directory": "https://threejsai.com/daily/modern-web3d-starter-kit-built-on-threejs/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "Hyperreal is a starter kit. Its current public repository presents a React and TypeScript workflow for Unreal Engine 5.8, rather than a separately released game case."
+    },
+    {
+      "title": "KSomoracz's Tumblenook, a cozy 3D picture logic puzzle",
+      "directory": "https://threejsai.com/daily/indie-3d-physics-marble-puzzle-game-created/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-tumblenook",
+      "gameUrl": "https://newkrok.com/gamer-zone/tumblenook",
+      "projectEvidence": "https://newkrok.com/gamer-zone/tumblenook"
+    },
+    {
+      "title": "Kid Goku: Beyond the Clouds, a Dragon Ball fan game",
+      "directory": "https://threejsai.com/daily/kid-goku-beyond-the-clouds-a-dragon/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-kid-goku-beyond-the-clouds",
+      "gameUrl": "https://app.usecrayon.ai/play/3a9001a5-28fa-4ae0-ba5c-3b068d1912a4",
+      "projectEvidence": "https://app.usecrayon.ai/play/3a9001a5-28fa-4ae0-ba5c-3b068d1912a4"
+    },
+    {
+      "title": "Jingfu Design's drivable Xiaomi SU7 Max with real physics",
+      "directory": "https://threejsai.com/daily/jingfu-design-s-drivable-xiaomi-su7-max/",
+      "topics": [
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-drivable-car-with-real-suspension-physics",
+      "gameUrl": "https://jingfu.design/work/car",
+      "projectEvidence": "https://jingfu.design/work/car"
+    },
+    {
+      "title": "Eastside Drift, a drift game on the real streets of Flat Bush",
+      "directory": "https://threejsai.com/daily/eastside-drift-a-drift-game-on-the/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-eastside-drift",
+      "gameUrl": "https://eastside-drift.vercel.app/",
+      "projectEvidence": "https://eastside-drift.vercel.app/"
+    },
+    {
+      "title": "Ryan Sael builds a 3D parking simulator after failing his test",
+      "directory": "https://threejsai.com/daily/turning-the-painful-experience-of-failing-his-driving/",
+      "topics": [
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-learn-to-park-step-by-step",
+      "gameUrl": "https://sael.net/parking/",
+      "projectEvidence": "https://sael.net/parking/"
+    },
+    {
+      "title": "Todonero's Turkish Ice Cream 3D: dodge the customer's hands",
+      "directory": "https://threejsai.com/daily/todonero-s-turkish-ice-cream-3d-dodge/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-turkish-ice-cream-3d",
+      "gameUrl": "https://x282665.com/games/turkish-ice-cream-3d/",
+      "projectEvidence": "https://x282665.com/games/turkish-ice-cream-3d/"
+    },
+    {
+      "title": "Arcade-inspired 3D Racing Minigame Engineered in Three.js",
+      "directory": "https://threejsai.com/daily/arcade-inspired-3d-racing-minigame-engineered-in-threejs/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-bitumen-reborn",
+      "gameUrl": "https://bitumen.prince-the.dev",
+      "projectEvidence": "https://bitumen.prince-the.dev"
+    },
+    {
+      "title": "High Speed Pursuit, a first-person police chase game",
+      "directory": "https://threejsai.com/daily/high-speed-pursuit-a-first-person-police/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-high-speed-pursuit",
+      "gameUrl": "https://www.gamefoundry.net/creations/cmvb3ti5r0006vybxxmmng3d4",
+      "projectEvidence": "https://www.gamefoundry.net/creations/cmvb3ti5r0006vybxxmmng3d4"
+    },
+    {
+      "title": "HedoroBomb's toothpaste tower, a stacking game",
+      "directory": "https://threejsai.com/daily/hedorobomb-s-toothpaste-tower-a-stacking-game/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-toothpaste-tower",
+      "gameUrl": "https://games.hedorobomb.com/hamigaki-game/",
+      "projectEvidence": "https://hedorobomb.com/game/hamigaki-game/"
+    },
+    {
+      "title": "A browser sports car racer adds a neon city track and free roam",
+      "directory": "https://threejsai.com/daily/this-browser-native-sports-car-racer-received/",
+      "topics": [
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-roadster-hours",
+      "gameUrl": "https://app.usecrayon.ai/play/0394c9e9-577c-4bfa-8baa-68860a3612fb",
+      "projectEvidence": "https://x.com/aniketjart/status/2111987727067652561"
+    },
+    {
+      "title": "Anderson Mancini's Project Endurance, a GT3 racetrack in WebGPU",
+      "directory": "https://threejsai.com/daily/celebrated-web3d-creator-anderson-mancini-unveiled-project-endurance/",
+      "topics": [
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-project-endurance",
+      "gameUrl": "https://endurance-racing.vercel.app/",
+      "projectEvidence": "https://endurance-racing.vercel.app/"
+    },
+    {
+      "title": "Dom Scholz's The Inventor, a monowheel Ludum Dare game",
+      "directory": "https://threejsai.com/daily/dom-scholz-s-the-inventor-a-monowheel/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-the-inventor",
+      "gameUrl": "https://dominikscholz.com/ld60",
+      "projectEvidence": "https://dominikscholz.com/ld60"
+    },
+    {
+      "title": "Tsuyatsuyatt's horse race: move each leg with its own button",
+      "directory": "https://threejsai.com/daily/tsuyatsuyatt-s-horse-race-move-each-leg/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-clip-clop",
+      "gameUrl": "https://tsuyatt.com/games/clip-clop/",
+      "projectEvidence": "https://tsuyatt.com/games/clip-clop/"
+    },
+    {
+      "title": "Indie Developer Pasha Refines a Browser 3D Character Controller",
+      "directory": "https://threejsai.com/daily/overview-indie-game-developer-pasha-is-refining/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "The linked repository is a Web starter kit and the card describes a character-controller development update, with no separately released game."
+    },
+    {
+      "title": "Zavrenn's Horizon, a quiet endless driving game",
+      "directory": "https://threejsai.com/daily/zavrenn-s-horizon-a-quiet-endless-driving/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-horizon",
+      "gameUrl": "https://horizon.zavrenn.chatgpt.site/",
+      "projectEvidence": "https://x.com/zavrenn/status/2115220406793572527"
+    },
+    {
+      "title": "Meticulai's LOST MARBLES, a 50-marble elimination race",
+      "directory": "https://threejsai.com/daily/meticulai-s-lost-marbles-a-50-marble/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-lost-marbles",
+      "gameUrl": "https://meticulai.com/games/lost-marbles/",
+      "projectEvidence": "https://meticulai.com/games/lost-marbles/"
+    },
+    {
+      "title": "Floppy Outbreak, a tube man loose in a mall",
+      "directory": "https://threejsai.com/daily/floppy-outbreak-a-tube-man-loose-in/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-floppy-outbreak",
+      "gameUrl": "https://floppiedanger.metalturtle.net/",
+      "projectEvidence": "https://floppiedanger.metalturtle.net/"
+    },
+    {
+      "title": "Andrew Blumson's Zero-G, a zero-gravity racer in WebGPU",
+      "directory": "https://threejsai.com/daily/threejs-and-blender-zero-g-is-a-high/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-zero-g",
+      "gameUrl": "https://zero-g.andrewblumson.com/",
+      "projectEvidence": "https://andrewblumson.com/"
+    },
+    {
+      "title": "Ryan Sael's Test Drive: race the car you designed",
+      "directory": "https://threejsai.com/daily/ryan-sael-s-test-drive-race-the/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-test-drive",
+      "gameUrl": "https://sael.net/test-drive/",
+      "projectEvidence": "https://sael.net/test-drive/"
+    },
+    {
+      "title": "MeticulAi's Party Bash, a party game with tough AI rivals",
+      "directory": "https://threejsai.com/daily/3d-hand-controlled-interactive-game-ai/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-party-bash",
+      "gameUrl": "https://wavedash.com/games/partybash",
+      "projectEvidence": "https://wavedash.com/games/partybash"
+    },
+    {
+      "title": "A Tesla Roadster browser racer built from chat prompts",
+      "directory": "https://threejsai.com/daily/synthesized-through-conversational-prompts-in-just-a-few/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-roadster-stunt-arena",
+      "gameUrl": "https://ragingbot.app/roadster",
+      "projectEvidence": "https://ragingbot.app/roadster"
+    },
+    {
+      "title": "Creator Constructed an Immersive Interactive 3D Showroom",
+      "directory": "https://threejsai.com/daily/creator-constructed-an-immersive-interactive-3d-showroom/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "The item describes an interactive Sandbox showroom and asset-placement workflow. The link serves a platform loader and no separately identified playable game was established."
+    },
+    {
+      "title": "Tayfun Erbilen's The Last Era, a multi-threaded WebGPU RPG",
+      "directory": "https://threejsai.com/daily/indie-developer-leveraged-webgpu-alongside-a-multi-threaded/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-the-last-era",
+      "gameUrl": "https://thelastera.net",
+      "projectEvidence": "https://thelastera.net"
+    },
+    {
+      "title": "Pixelnest's Demo Disc, a WebGL sampler of French indie games",
+      "directory": "https://threejsai.com/daily/team-used-webgl-to-faithfully-recreate-the-iconic/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "The Pixelnest deployment calls itself a selection of French indie game demos and uses a Unity interactive wrapper. The sampler is a collection, not a single new game case."
+    },
+    {
+      "title": "FLUXAR: Black Orbit, a WebGPU Space Dogfighting Game",
+      "directory": "https://threejsai.com/daily/engineered-in-webgpu-fluxar-black-orbit/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-fluxar-black-orbit",
+      "gameUrl": "https://fluxar.app",
+      "projectEvidence": "https://fluxar.app"
+    },
+    {
+      "title": "Uverse, a collaborative browser-native game engine on WebGPU",
+      "directory": "https://threejsai.com/daily/collaborative-browser-native-game-engine-featuring-a-webgpu/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "Uverse is a collaborative browser game engine. The linked page serves a platform shell without a separately named game to catalog."
+    },
+    {
+      "title": "OptiJuegos ports PES 2011 to the browser",
+      "directory": "https://threejsai.com/daily/developer-optimized-and-re-engineered-a-classic-association/",
+      "topics": [
+        "Game"
+      ],
+      "status": "pending",
+      "reason": "The publication is a browser recompilation of Konami's commercial PSP game Pro Evolution Soccer 2011. Upstream distribution authorization for the game data was not established.",
+      "candidateGameUrl": "https://pes11.optijuegos.net"
+    },
+    {
+      "title": "Planetary Defender: Nuke Edition, a free arcade defense game",
+      "directory": "https://threejsai.com/daily/planetary-defender-nuke-edition-a-free-arcade/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-planetary-defender-nuke-edition",
+      "gameUrl": "https://www.gamefoundry.net/creations/cmuvwvz6f0001cv4p4kuausdt?version=staged",
+      "projectEvidence": "https://www.gamefoundry.net/creations/cmuvwvz6f0001cv4p4kuausdt?version=staged"
+    },
+    {
+      "title": "Roberottt's Custom Robo: Rainy Night, a playable fan demo",
+      "directory": "https://threejsai.com/daily/roberottt-s-custom-robo-rainy-night-a/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-custom-robo-rainy-night",
+      "gameUrl": "https://customrobo.vercel.app/",
+      "projectEvidence": "https://customrobo.vercel.app/"
+    },
+    {
+      "title": "No Time To Waste, a bike courier race against the clock",
+      "directory": "https://threejsai.com/daily/no-time-to-waste-a-bike-courier/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-no-time-to-waste",
+      "gameUrl": "https://arcadia-17122591106.us-west1.run.app/retro-bike/",
+      "projectEvidence": "https://arcadia-17122591106.us-west1.run.app/retro-bike/"
+    },
+    {
+      "title": "Operation Elsewhere, a two-player co-op arena shooter",
+      "directory": "https://threejsai.com/daily/operation-elsewhere-a-two-player-co-op/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-operation-elsewhere",
+      "gameUrl": "https://operationelsewhere.com/play/",
+      "projectEvidence": "https://operationelsewhere.com/"
+    },
+    {
+      "title": "Midnight Apex, a neon night racing game against four rivals",
+      "directory": "https://threejsai.com/daily/midnight-apex-a-neon-night-racing-game/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-midnight-apex",
+      "gameUrl": "https://genex.games/midnight-apex",
+      "projectEvidence": "https://genex.games/midnight-apex"
+    },
+    {
+      "title": "An asset-free Avatar-style game built by Claude Opus 5.5",
+      "directory": "https://threejsai.com/daily/i-asked-claude-opus-5-5-to-build/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-aeloria",
+      "gameUrl": "https://aeloria.pokeable.app/",
+      "projectEvidence": "https://github.com/0xRhinoX/aeloria",
+      "source": {
+        "url": "https://github.com/0xRhinoX/aeloria",
+        "scope": "complete-project",
+        "note": "The creator publishes the source with MIT code terms and excludes the Aeloria name and logo from that license."
+      }
+    },
+    {
+      "title": "Jeantimex's Procedural Tokyo, an open-source city in Three.js",
+      "directory": "https://threejsai.com/daily/jeantimex-s-procedural-tokyo-an-open-source/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "The creator's repository identifies a real-time 3D model of Tokyo with camera flight and time-of-day controls. The city explorer is useful visual research, but no game loop was identified."
+    },
+    {
+      "title": "Asobodesign's train driver simulator for kids",
+      "directory": "https://threejsai.com/daily/asobodesign-s-train-driver-simulator-for-kids/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-train-driver-for-kids",
+      "gameUrl": "https://amix-design.com/tl/kids-g-train/",
+      "projectEvidence": "https://amix-design.com/tl/kids-g-train/"
+    },
+    {
+      "title": "Mirrash7 Builds a Kinect-style Motion Game Running on WebGPU",
+      "directory": "https://threejsai.com/daily/game-developer-mirrash7-crafted-a-browser-native-kinect/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-roboflow-fun-motion-arcade",
+      "gameUrl": "https://mirrash7.github.io/Games/",
+      "projectEvidence": "https://mirrash7.github.io/Games/",
+      "source": {
+        "url": "https://github.com/mirrash7/Games",
+        "scope": "unverified-project",
+        "note": "The public repository presents the arcade source. No explicit top-level license was identified in the inspected repository."
+      }
+    },
+    {
+      "title": "Chris First's New Rad City, a post-nuclear Manhattan RPG",
+      "directory": "https://threejsai.com/daily/chris-first-s-new-rad-city-a/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-new-rad-city",
+      "gameUrl": "https://newrad.city/",
+      "projectEvidence": "https://newrad.city/"
+    },
+    {
+      "title": "Endel's Freeskater.io, a multiplayer skateboarding game",
+      "directory": "https://threejsai.com/daily/endel-s-freeskater-io-a-multiplayer-skateboarding/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-freeskater-io",
+      "gameUrl": "https://tailgrab.io/",
+      "projectEvidence": "https://tailgrab.io/"
+    },
+    {
+      "title": "Todonero's Rakugaki Fighter: your doodles become 3D fighters",
+      "directory": "https://threejsai.com/daily/todonero-s-rakugaki-fighter-where-your-doodles/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-rakugaki-fighter",
+      "gameUrl": "https://x282665.com/games/rakugaki-fighter/",
+      "projectEvidence": "https://x282665.com/games/rakugaki-fighter/"
+    },
+    {
+      "title": "We Tried Turning a 1982 Ti-99/4a Game",
+      "directory": "https://threejsai.com/daily/we-tried-turning-a-1982-ti-99-4a/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-psec-99",
+      "gameUrl": "https://psec99.xaml.cloud/",
+      "projectEvidence": "https://www.reddit.com/r/dotnet/comments/1wvx4b6/we_tried_turning_a_1982_ti994a_game_into_3d_in/",
+      "source": {
+        "url": "https://xaml.io/s/Samples/PSEC-99?autorun=true",
+        "scope": "unverified-project",
+        "note": "The OpenSilver team describes the editable project as MIT licensed. The XAML.io source editor was not independently inspected."
+      }
+    },
+    {
+      "title": "GlassJaw, a kickboxing game in the browser",
+      "directory": "https://threejsai.com/daily/glassjaw-a-kickboxing-game-in-the-browser/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-glassjaw",
+      "gameUrl": "https://glassjaw-kickboxing.vercel.app/",
+      "projectEvidence": "https://glassjaw-kickboxing.vercel.app/"
+    },
+    {
+      "title": "Kuma Boy's Endless Drive adds a blizzard",
+      "directory": "https://threejsai.com/daily/kuma-boy-s-endless-drive-adds-a/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "non-game",
+      "reason": "The creator's deployment describes Endless Drive as a procedurally generated driving-scenery visualizer synchronized to real time. It does not advertise a gameplay mode."
+    },
+    {
+      "title": "Todonero's Acrobatic Train: switch the front and back cars",
+      "directory": "https://threejsai.com/daily/todonero-s-acrobatic-train-switch-the-front/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-acrobatic-train",
+      "gameUrl": "https://x282665.com/games/acrobatic-train/",
+      "projectEvidence": "https://x282665.com/games/acrobatic-train/"
+    },
+    {
+      "title": "LCB Game Studio's MEATSPORT: build meat monsters and fight",
+      "directory": "https://threejsai.com/daily/lcb-game-studio-s-meatsport-build-meat/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-meatsport",
+      "gameUrl": "https://meatsport.lcbgames.com/",
+      "projectEvidence": "https://meatsport.lcbgames.com/"
+    },
+    {
+      "title": "LCB Games' Kingbots: turn your castle into a walking mech",
+      "directory": "https://threejsai.com/daily/lcb-games-kingbots-turn-your-castle-into/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-kingbots",
+      "gameUrl": "https://kingbots.lcbgames.com/",
+      "projectEvidence": "https://kingbots.lcbgames.com/"
+    },
+    {
+      "title": "Danny Limanseta's Night Courier, a cozy delivery driving game",
+      "directory": "https://threejsai.com/daily/danny-limanseta-s-night-courier-a-cozy/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-night-courier",
+      "gameUrl": "https://wavedash.com/games/night-courier",
+      "projectEvidence": "https://wavedash.com/games/night-courier"
+    },
+    {
+      "title": "Gyoko Drift, a fish market cart drift racing game",
+      "directory": "https://threejsai.com/daily/gyoko-drift-a-fish-market-cart-drift/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-gyoko-drift",
+      "gameUrl": "https://amix-design.com/tl/tool-g-drift/",
+      "projectEvidence": "https://amix-design.com/tl/tool-g-drift/"
+    },
+    {
+      "title": "Tonten Kanten!, a frantic bridge-building race",
+      "directory": "https://threejsai.com/daily/tonten-kanten-a-frantic-bridge-building-race/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-tonten-kanten",
+      "gameUrl": "https://amix-design.com/tl/tool-g-tonten/",
+      "projectEvidence": "https://amix-design.com/tl/tool-g-tonten/"
+    },
+    {
+      "title": "Ben's Crazy Clankers, a Crazy Taxi-style game made in a day",
+      "directory": "https://threejsai.com/daily/ben-s-crazy-clankers-a-crazy-taxi/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-crazy-clankers",
+      "gameUrl": "https://crazyclankers.com/",
+      "projectEvidence": "https://crazyclankers.com/"
+    },
+    {
+      "title": "Mice Hockey, a 3-on-3 arcade hockey game on Wavedash",
+      "directory": "https://threejsai.com/daily/mice-hockey-a-3-on-3-arcade/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-mice-hockey",
+      "gameUrl": "https://wavedash.com/games/mice-hockey",
+      "projectEvidence": "https://wavedash.com/games/mice-hockey"
+    },
+    {
+      "title": "Demolition Derby, a Destruction Derby-style game by drcollect",
+      "directory": "https://threejsai.com/daily/demolition-derby-is-a-destruction-derby-style/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-demolition-derby",
+      "gameUrl": "https://drcollect.github.io/demolition-derby/",
+      "projectEvidence": "https://drcollect.github.io/demolition-derby/",
+      "source": {
+        "url": "https://github.com/drcollect/demolition-derby",
+        "scope": "complete-project",
+        "note": "MIT code, including the game and tooling. The five Collect vehicle models and designs are excluded and remain all rights reserved."
+      }
+    },
+    {
+      "title": "Hitch & Park, a trailer parking simulator in the browser",
+      "directory": "https://threejsai.com/daily/hitch-park-a-trailer-parking-simulator-in/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-hitch-park",
+      "gameUrl": "https://newkrok.com/games/hitch-park/",
+      "projectEvidence": "https://newkrok.com/gamer-zone/hitch-park"
+    },
+    {
+      "title": "Xikhar's third-person action web game reaches its third version",
+      "directory": "https://threejsai.com/daily/xikhar-presents-the-third-major-evolution/",
+      "topics": [
+        "Game"
+      ],
+      "status": "duplicate",
+      "reason": "The author repository is already listed as SpiderBench.",
+      "existing": "open3d-spiderbench"
+    },
+    {
+      "title": "Anderson Mancini launches Three.js Punk, a 3D racing game",
+      "directory": "https://threejsai.com/daily/creative-developer-anderson-mancini-launches-threejs-punk/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-threejs-punk-drive",
+      "gameUrl": "https://www.threejspunk.com/",
+      "projectEvidence": "https://andersonmancini.dev/projects/threejs-punk"
+    },
+    {
+      "title": "Gregg Tavares releases WebGPU Driving, an endless highway drive",
+      "directory": "https://threejsai.com/daily/computer-graphics-luminary-gregg-tavares-releases-webgpu-driving/",
+      "topics": [
+        "Driving"
+      ],
+      "status": "non-game",
+      "reason": "The author describes this as an automatic scenic drive and WebGPU rendering demo."
+    },
+    {
+      "title": "Shirokuro Tennis, a tennis and reversi mashup by asobodesign",
+      "directory": "https://threejsai.com/daily/shirokuro-tennis-a-tennis-and-reversi-mashup/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-shirokuro-tennis",
+      "gameUrl": "https://amix-design.com/tl/tool-g-shirokuro/",
+      "projectEvidence": "https://amix-design.com/tl/tool-g-shirokuro/"
+    },
+    {
+      "title": "Nybobs' Teardown-inspired Three.js voxel destruction game",
+      "directory": "https://threejsai.com/daily/nybobs-launches-a-threejs-voxel-destruction-playground-paying/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-voxel-city",
+      "gameUrl": "https://three-voxel-destruction.vercel.app/",
+      "projectEvidence": "https://github.com/sbobyn/three-avbd"
+    },
+    {
+      "title": "Mkcuriosity's Three.js Cafe, a rainy cyber-retro coffeehouse",
+      "directory": "https://threejsai.com/daily/mkcuriosity-opens-the-doors-to-threejs-cafe/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-threejs-cafe",
+      "gameUrl": "https://threejscafe.com/",
+      "projectEvidence": "https://threejscafe.com/"
+    },
+    {
+      "title": "Bruno Simon's 3D driving portfolio tops a list of 50 websites",
+      "directory": "https://threejsai.com/daily/50-websites-that-feel-illegal-to-know-exist/",
+      "topics": [
+        "Driving"
+      ],
+      "status": "non-game",
+      "reason": "The site is a vehicle-controlled portfolio. Its catalog entry points to the portfolio itself without identifying a distinct game release."
+    },
+    {
+      "title": "Danny Limanseta and his sons vibe code Wildbrush, a Zelda-like",
+      "directory": "https://threejsai.com/daily/danny-limanseta-and-his-sons-vibe-code/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-wildbrush",
+      "gameUrl": "https://wildbrush.vercel.app/",
+      "projectEvidence": "https://wildbrush.vercel.app/"
+    },
+    {
+      "title": "Claybound is a tactile clay-molding browser platformer",
+      "directory": "https://threejsai.com/daily/claybound-is-a-tactile-clay-molding-browser/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-claybound",
+      "gameUrl": "https://claybound-56949.web.app/",
+      "projectEvidence": "https://claybound-56949.web.app/"
+    },
+    {
+      "title": "Databallr releases databallr ISO, a 1v1 streetball game",
+      "directory": "https://threejsai.com/daily/databallr-officially-releases-databallr-iso-an-online-1v1/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-databallr-iso",
+      "gameUrl": "https://databallr.com/iso/v3/",
+      "projectEvidence": "https://databallr.com/iso/v3/"
+    },
+    {
+      "title": "Japanese River Landscape 3D Boat Scene in Three.js",
+      "directory": "https://threejsai.com/daily/japanese-river-landscape-3d-boat-scene/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "A lightweight boat-controlled scenery and weather demonstration whose author describes no game objective."
+    },
+    {
+      "title": "Genex's Opus 5.5 NBA 2K, solo basketball in the browser",
+      "directory": "https://threejsai.com/daily/genex-s-opus-5-5-nba-2k/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-opus-5-5-nba-2k",
+      "gameUrl": "https://genex.games/opus-2k",
+      "projectEvidence": "https://genex.games/opus-2k"
+    },
+    {
+      "title": "A Tiberian Sun-style RTS for the browser, built with Fable 5.1",
+      "directory": "https://threejsai.com/daily/but-for-the-browser-in-3d/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-emberglass",
+      "gameUrl": "https://emberglass.mindblown.ai/",
+      "projectEvidence": "https://emberglass.mindblown.ai/"
+    },
+    {
+      "title": "3DTD, a tower defense game played on your actual street",
+      "directory": "https://threejsai.com/daily/3dtd-a-tower-defense-game-played-on/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-3dtd",
+      "gameUrl": "https://3dtd.sgeht.net/play/",
+      "projectEvidence": "https://3dtd.sgeht.net/",
+      "source": {
+        "url": "https://github.com/ingel81/3dtd",
+        "scope": "complete-project",
+        "note": "AGPL-3.0 game repository. Third-party assets, tiles, and required services have their own terms."
+      }
+    },
+    {
+      "title": "Stick & Steel, a hand-drawn sword duel game in the browser",
+      "directory": "https://threejsai.com/daily/stick-steel-a-hand-drawn-sword-duel/",
+      "topics": [
+        "Game"
+      ],
+      "status": "duplicate",
+      "reason": "Same author repository and browser release.",
+      "existing": "stick-steel"
+    },
+    {
+      "title": "BubuAi builds Along the River During Qingming with GPT-6 Astra",
+      "directory": "https://threejsai.com/daily/i-used-gpt-6-astra-pro-built-along/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "The linked release is a guided walk through an artwork. The linked GitHub project is the unrelated Voxel Musou game."
+    },
+    {
+      "title": "Gpt 6 Astra Built this Web Game",
+      "directory": "https://threejsai.com/daily/gpt-6-astra-built-this-web-game/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-golden-hour-gp",
+      "gameUrl": "https://golden-hour-gp.mindblown.ai/",
+      "projectEvidence": "https://golden-hour-gp.mindblown.ai/"
+    },
+    {
+      "title": "Polyverse: Arena, a geometric bullet-hell roguelite on itch.io",
+      "directory": "https://threejsai.com/daily/polyverse-arena-a-geometric-bullet-hell-roguelite/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-polyverse-arena",
+      "gameUrl": "https://jetshen.itch.io/polyverse",
+      "projectEvidence": "https://jetshen.itch.io/polyverse"
+    },
+    {
+      "title": "Survive 10 Waves, an arena shooter that closes in on you",
+      "directory": "https://threejsai.com/daily/survive-10-waves-an-arena-shooter-that/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-survive-10-waves",
+      "gameUrl": "https://www.survive10waves.com/",
+      "projectEvidence": "https://www.survive10waves.com/"
+    },
+    {
+      "title": "Crumple, a first-person paper toss game in the browser",
+      "directory": "https://threejsai.com/daily/crumple-a-first-person-paper-toss-game/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-crumple",
+      "gameUrl": "https://scannertechs.com/games/crumple/",
+      "projectEvidence": "https://scannertechs.com/games/crumple/"
+    },
+    {
+      "title": "Nordic by SundayMondays, a cross-country skiing game",
+      "directory": "https://threejsai.com/daily/nordic-by-sundaymondays-a-cross-country-skiing/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-nordic",
+      "gameUrl": "https://sundaymondays.itch.io/nordic",
+      "projectEvidence": "https://sundaymondays.itch.io/nordic"
+    },
+    {
+      "title": "BubuAi's Vibe Basketball, a night-street 1v1 game",
+      "directory": "https://threejsai.com/daily/bubuai-s-vibe-basketball-a-night-street/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-vibe-basketball",
+      "gameUrl": "https://bubucn.com/en/ai-model-evals/vibe-basketball",
+      "projectEvidence": "https://bubucn.com/en/ai-model-evals/vibe-basketball"
+    },
+    {
+      "title": "Not Crazy Max, a procedural wasteland car combat game",
+      "directory": "https://threejsai.com/daily/not-crazy-max-a-procedural-wasteland-car/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-not-crazy-max-wasteland-wheels",
+      "gameUrl": "https://crazy-max.andriil.chatgpt.site/",
+      "projectEvidence": "https://x.com/threejs/status/2092016625482605022"
+    },
+    {
+      "title": "Filipz's FRONTIER, a voxel wave shooter featured by Codrops",
+      "directory": "https://threejsai.com/daily/filipz-s-frontier-a-voxel-wave-shooter/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-frontier",
+      "gameUrl": "https://fffrontier.co/",
+      "projectEvidence": "https://fffrontier.co/"
+    },
+    {
+      "title": "Claude of Tanks, a free browser tank game with 311 vehicles",
+      "directory": "https://threejsai.com/daily/claude-of-tanks-a-free-browser-tank/",
+      "topics": [
+        "Game"
+      ],
+      "status": "duplicate",
+      "reason": "Same Kevin Liu repository and browser build.",
+      "existing": "open3d-claude-of-tanks"
+    },
+    {
+      "title": "Off Road Earth, open-world off-roading on real terrain",
+      "directory": "https://threejsai.com/daily/off-road-earth-open-world-off-roading/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-off-road-earth",
+      "gameUrl": "https://offroadearth.com/",
+      "projectEvidence": "https://offroadearth.com/"
+    },
+    {
+      "title": "Cosmo Arena, a PvP space battle game built with Claude Code",
+      "directory": "https://threejsai.com/daily/cosmo-arena-a-pvp-space-battle-game/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-cosmo-arena",
+      "gameUrl": "https://cosmoarena.co/",
+      "projectEvidence": "https://cosmoarena.co/"
+    },
+    {
+      "title": "Alex St. Louis's DIRTLINE, a browser motorcycle trials game",
+      "directory": "https://threejsai.com/daily/alex-st-louis-s-dirtline-a-browser/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-dirt-line",
+      "gameUrl": "https://dirtline.pages.dev/",
+      "projectEvidence": "https://dirtline.pages.dev/"
+    },
+    {
+      "title": "Hard Road, a post-apocalyptic Alaska driving simulator",
+      "directory": "https://threejsai.com/daily/hard-road-a-post-apocalyptic-alaska-driving/",
+      "topics": [
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-hard-road",
+      "gameUrl": "https://hardroad.xyz/",
+      "projectEvidence": "https://hardroad.xyz/"
+    },
+    {
+      "title": "Andrew Milich's Metropolis, an AI-built city-building game",
+      "directory": "https://threejsai.com/daily/andrew-milich-s-metropolis-an-ai-built/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-metropolis",
+      "gameUrl": "https://metropolis-ten-gamma.vercel.app/",
+      "projectEvidence": "https://metropolis-ten-gamma.vercel.app/"
+    },
+    {
+      "title": "Skate Dog, a boy riding a dachshund through a skatepark",
+      "directory": "https://threejsai.com/daily/skate-dog-a-boy-riding-a-dachshund/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-skate-dog",
+      "gameUrl": "https://skate-dog.vercel.app/",
+      "projectEvidence": "https://skate-dog.vercel.app/"
+    },
+    {
+      "title": "Water Ring Toss, the retro handheld water game in Three.js",
+      "directory": "https://threejsai.com/daily/water-ring-toss-the-retro-handheld-water/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-water-ring-toss-game",
+      "gameUrl": "https://projects.arkon.digital/threejs/water-ring-toss-game/",
+      "projectEvidence": "https://projects.arkon.digital/threejs/water-ring-toss-game/",
+      "source": {
+        "url": "https://github.com/franky-adl/water-ring-toss-game",
+        "scope": "complete-project",
+        "note": "MIT project repository. The author credits separately sourced artwork for the sticker, which has its own terms."
+      }
+    },
+    {
+      "title": "Dash builds a skate game with Forge, R3F and a GLSL water sim",
+      "directory": "https://threejsai.com/daily/problem-with-building-forge-is-that-i-can/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-skate",
+      "gameUrl": "https://skate.ui8.dev/",
+      "projectEvidence": "https://skate.ui8.dev/"
+    },
+    {
+      "title": "Pavel Boytchev's Euler Grill, a VR lesson on polyhedra",
+      "directory": "https://threejsai.com/daily/pavel-boytchev-s-euler-grill-a-vr/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-euler-grill",
+      "gameUrl": "https://boytchev.github.io/scorm/src/euler-grill/index.html",
+      "projectEvidence": "https://boytchev.github.io/scorm/src/euler-grill/index.html",
+      "source": {
+        "url": "https://github.com/boytchev/scorm/tree/main/src/euler-grill",
+        "scope": "complete-project",
+        "note": "GPL-3.0 educational modules repository. Euler Grill is in src/euler-grill."
+      }
+    },
+    {
+      "title": "Hammy's Doopies Line Rider, a rainbow track toy in The Sandbox",
+      "directory": "https://threejsai.com/daily/hammy-s-doopies-line-rider-a-rainbow/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-doopies-line-rider",
+      "gameUrl": "https://studio.sandbox.game/play/7924599b-bf42-4961-8727-d2436ff971c3",
+      "projectEvidence": "https://x.com/RicardoDeZoete/status/2086816787283222759"
+    },
+    {
+      "title": "SaaSopoly, Monopoly where every square is a SaaS",
+      "directory": "https://threejsai.com/daily/saasopoly-monopoly-where-every-square-is-a/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-saasopoly",
+      "gameUrl": "https://saasopoly.com/",
+      "projectEvidence": "https://saasopoly.com/"
+    },
+    {
+      "title": "Yugiri Works' SKY FANG, a dragon on-rails shooter",
+      "directory": "https://threejsai.com/daily/yugiri-works-sky-fang-a-dragon-on/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-sky-fang",
+      "gameUrl": "https://yugiriworks.itch.io/sky-fang",
+      "projectEvidence": "https://yugiriworks.itch.io/sky-fang"
+    },
+    {
+      "title": "WYRMHOLE, a snake puzzle game on Wavedash",
+      "directory": "https://threejsai.com/daily/wyrmhole-a-snake-puzzle-game-on-wavedash/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-wyrmhole",
+      "gameUrl": "https://wavedash.com/games/wyrmhole",
+      "projectEvidence": "https://wavedash.com/games/wyrmhole"
+    },
+    {
+      "title": "Simon's Herbal Space Program, a KSP-style game in Three.js",
+      "directory": "https://threejsai.com/daily/simon-s-herbal-space-program-a-ksp/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-herbal-space-program",
+      "gameUrl": "https://herbal-space-program.pages.dev/",
+      "projectEvidence": "https://herbal-space-program.pages.dev/"
+    },
+    {
+      "title": "Ricochet Rascals, Hammy's game jam winner in The Sandbox",
+      "directory": "https://threejsai.com/daily/ricochet-rascals-hammy-s-game-jam-winner/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-ricochet-rascals",
+      "gameUrl": "https://studio.sandbox.game/play/49a240e6-bcdb-4d50-bb5b-26f3137701ee",
+      "projectEvidence": "https://www.sandbox.game/"
+    },
+    {
+      "title": "Shiba Dash!!, a Shiba Inu walking race by asobodesign",
+      "directory": "https://threejsai.com/daily/shiba-dash-a-shiba-inu-walking-race/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-shiba-dash",
+      "gameUrl": "https://amix-design.com/tl/tool-g-shiba/",
+      "projectEvidence": "https://amix-design.com/tl/tool-g-shiba/"
+    },
+    {
+      "title": "MECHA REDLINE, a PS1-style arcade mecha game by kengoworks",
+      "directory": "https://threejsai.com/daily/mecha-redline-a-ps1-style-arcade-mecha/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-mecha-redline",
+      "gameUrl": "https://kengoworks.itch.io/mecha-redline",
+      "projectEvidence": "https://kengoworks.itch.io/mecha-redline"
+    },
+    {
+      "title": "Genex's Three.js skate game adds realism and multiplayer",
+      "directory": "https://threejsai.com/daily/genex-s-three-js-skate-game-adds/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-skate-c478c96a",
+      "gameUrl": "https://genex.games/skate",
+      "projectEvidence": "https://genex.games/skate"
+    },
+    {
+      "title": "Barnyard Defenders, a farm defense game in the browser",
+      "directory": "https://threejsai.com/daily/barnyard-defenders-a-farm-defense-game-in/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-barnyard-defenders",
+      "gameUrl": "https://barnyarddefenders.com/",
+      "projectEvidence": "https://barnyarddefenders.com/"
+    },
+    {
+      "title": "King, cinematic 3D chess in a torch-lit castle hall",
+      "directory": "https://threejsai.com/daily/king-cinematic-3d-chess-in-a-torch/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-king-s-gambit",
+      "gameUrl": "https://medieval-3d-chess.rork.app/",
+      "projectEvidence": "https://medieval-3d-chess.rork.app/"
+    },
+    {
+      "title": "PILEUP, a 90-second horde arena against 100,000 bugs",
+      "directory": "https://threejsai.com/daily/pileup-a-90-second-horde-arena-against/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-pileup",
+      "gameUrl": "https://pileup-seven.vercel.app/",
+      "projectEvidence": "https://pileup-seven.vercel.app/"
+    },
+    {
+      "title": "Vyom's DESCENT, a BMX racer built with a gauntlet prompt",
+      "directory": "https://threejsai.com/daily/vyom-s-descent-a-bmx-racer-built/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-descent",
+      "gameUrl": "https://bmx-racer.vercel.app/",
+      "projectEvidence": "https://bmx-racer.vercel.app/"
+    },
+    {
+      "title": "Vyom's INK TIDE, a wave racer made from one prompt",
+      "directory": "https://threejsai.com/daily/vyom-s-ink-tide-a-wave-racer/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-ink-tide",
+      "gameUrl": "https://wave-racer.vercel.app/",
+      "projectEvidence": "https://wave-racer.vercel.app/"
+    },
+    {
+      "title": "RE:Skob's Nutso Cab-O, a multiplayer taxi game in Three.js",
+      "directory": "https://threejsai.com/daily/re-skob-s-nutso-cab-o-a/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-nutso-cab-o",
+      "gameUrl": "https://reskob.itch.io/nutso-cabo",
+      "projectEvidence": "https://reskob.itch.io/nutso-cabo/devlog/1628239/update-to-v0465"
+    },
+    {
+      "title": "Riz's Lom Yen Room, a cozy paper plane game for kids",
+      "directory": "https://threejsai.com/daily/riz-s-lom-yen-room-a-cozy/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-lom-yen-room",
+      "gameUrl": "https://www.lomyenroom.com/",
+      "projectEvidence": "https://www.lomyenroom.com/"
+    },
+    {
+      "title": "Rahil Bhansali's SPEEDRACER Horizon, made with Opus 5 Ultracode",
+      "directory": "https://threejsai.com/daily/rahil-bhansali-s-speedracer-horizon-built-with/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-speedracer-horizon",
+      "gameUrl": "https://speed-racer-ten.vercel.app/",
+      "projectEvidence": "https://speed-racer-ten.vercel.app/"
+    },
+    {
+      "title": "Ryan Campbell's Kart Royale, a seaside kart racer by Opus 5",
+      "directory": "https://threejsai.com/daily/ryan-campbell-s-kart-royale-a-seaside/",
+      "topics": [
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-kart-royale",
+      "gameUrl": "https://official.homie.rocks/kart-royale/play?via=homie.rocks",
+      "projectEvidence": "https://official.homie.rocks/kart-royale/play?via=homie.rocks"
+    },
+    {
+      "title": "Starfall, a Homeworld-style space RTS written by Claude Opus 5",
+      "directory": "https://threejsai.com/daily/starfall-a-homeworld-style-space-rts-written/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-starfall",
+      "gameUrl": "https://e01.ai/starfall/",
+      "projectEvidence": "https://e01.ai/starfall/",
+      "source": {
+        "url": "https://github.com/e01-ai/starfall",
+        "scope": "complete-project",
+        "note": "MIT browser project with the full prompt and documented local setup. Geometry and effects are generated in code."
+      }
+    },
+    {
+      "title": "James Altucher's Operation Blackout, made by Opus 5 in 10 hours",
+      "directory": "https://threejsai.com/daily/james-altucher-s-operation-blackout-made-by/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-operation-blackout",
+      "gameUrl": "https://operation-blackout-green.vercel.app/",
+      "projectEvidence": "https://operation-blackout-green.vercel.app/"
+    },
+    {
+      "title": "Skills for Creating an Action RPG with Three.js",
+      "directory": "https://threejsai.com/daily/i-m-open-sourcing-my-threejs-game-dev/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "The catalog row documents a coding skills repository. Its separately linked Vesperfall game build returned an access interstitial."
+    },
+    {
+      "title": "Am.will's Rocket Arena, a Rocket League clone built by Opus 5",
+      "directory": "https://threejsai.com/daily/am-will-s-rocket-arena-a-rocket/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-rocket-arena-am-will",
+      "gameUrl": "https://rl-opus5.vercel.app/",
+      "projectEvidence": "https://rl-opus5.vercel.app/"
+    },
+    {
+      "title": "COPYCAT: One of Them Isn't You, a One Shot Challenge puzzle",
+      "directory": "https://threejsai.com/daily/copycat-a-one-shot-challenge-puzzle-where/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-copycat-one-of-them-isnt-you",
+      "gameUrl": "https://oneshotchallenge.ai/entry/3f25db564dcc",
+      "projectEvidence": "https://oneshotchallenge.ai/winners"
+    },
+    {
+      "title": "Pavel's Ashen Sanctum, a Diablo-style game made in five days",
+      "directory": "https://threejsai.com/daily/pavel-s-ashen-sanctum-a-diablo-style/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-ashen-sanctum",
+      "gameUrl": "https://www.taply.games/games/ashen-sanctum",
+      "projectEvidence": "https://x.com/ptb_games/status/2079303105628307457"
+    },
+    {
+      "title": "Studio Veco's LAGRANGE, a real-scale solar system space game",
+      "directory": "https://threejsai.com/daily/studio-veco-s-lagrange-a-real-scale/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-lagrange",
+      "gameUrl": "https://lagrange-566.pages.dev/",
+      "projectEvidence": "https://lagrange-566.pages.dev/"
+    },
+    {
+      "title": "Misosita's Build the Cyber Daibutsu, a synth bullet-hell game",
+      "directory": "https://threejsai.com/daily/misosita-s-build-the-cyber-daibutsu-a/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-build-the-cyber-daibutsu",
+      "gameUrl": "https://www.pulcq.com/daibutsu",
+      "projectEvidence": "https://x.com/Misositaworks/status/2077362871001030987"
+    },
+    {
+      "title": "Been Building a Little Browser Space Shooter Game",
+      "directory": "https://threejsai.com/daily/been-building-a-little-browser-space-shooter-game/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-voidfall",
+      "gameUrl": "https://nickvanurk.com/voidfall/",
+      "projectEvidence": "https://nickvanurk.com/voidfall/"
+    },
+    {
+      "title": "Tree Forge started as a tree generator and became a game",
+      "directory": "https://threejsai.com/daily/tree-forge-started-as-a-tree-generator/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-tree-play-grove-defense",
+      "gameUrl": "https://rand.monster/editor/tree/play",
+      "projectEvidence": "https://rand.monster/editor/tree"
+    },
+    {
+      "title": "Marco Fugaro's Hungry Manhole, a fake mobile ad made real",
+      "directory": "https://threejsai.com/daily/marco-fugaro-s-hungry-manhole-a-fake/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-hungry-manhole-game",
+      "gameUrl": "https://omma.build/p/threejs-webgpu-city-scene-ck9hiq",
+      "projectEvidence": "https://omma.build/p/threejs-webgpu-city-scene-ck9hiq"
+    },
+    {
+      "title": "VibeCreAI's Phantom Ball, a ghost-race soccer ball game",
+      "directory": "https://threejsai.com/daily/vibecreai-s-phantom-ball-a-ghost-race/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-phantom-ball-world-cup",
+      "gameUrl": "https://www.astrocade.com/games/phantom-ball-world-cup/01KTVARPHW95PXTWZF47PR3VHQ",
+      "projectEvidence": "https://www.astrocade.com/games/phantom-ball-world-cup/01KTVARPHW95PXTWZF47PR3VHQ"
+    },
+    {
+      "title": "Majid Manzarpour's GRAVECRAWL, a co-op gothic survival ARPG",
+      "directory": "https://threejsai.com/daily/majid-manzarpour-s-gravecrawl-a-co-op/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-gravecrawl",
+      "gameUrl": "https://www.gravecrawl.com/",
+      "projectEvidence": "https://www.gravecrawl.com/"
+    },
+    {
+      "title": "Joe Nasr's Sorting Balls 3D, a ball sorting puzzle",
+      "directory": "https://threejsai.com/daily/joe-nasr-s-sorting-balls-3d-a/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-sorting-balls-3d",
+      "gameUrl": "https://joenasr.itch.io/sorting-balls-3d",
+      "projectEvidence": "https://joenasr.itch.io/sorting-balls-3d"
+    },
+    {
+      "title": "Joe Nasr's Sector Glow: Cyber-Extract, a path-clearing puzzle",
+      "directory": "https://threejsai.com/daily/joe-nasr-s-sector-glow-cyber-extract/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-sector-glow-cyber-extract",
+      "gameUrl": "https://joenasr.itch.io/sector-glow",
+      "projectEvidence": "https://joenasr.itch.io/sector-glow"
+    },
+    {
+      "title": "Joe Nasr's Paradigm Shift, a perspective puzzle game",
+      "directory": "https://threejsai.com/daily/joe-nasr-s-paradigm-shift-a-perspective/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-paradigm-shift",
+      "gameUrl": "https://joenasr.itch.io/paradigm-shift",
+      "projectEvidence": "https://joenasr.itch.io/paradigm-shift"
+    },
+    {
+      "title": "Joe Nasr's Klotski, the Hua Rong Dao puzzle in tactile 3D",
+      "directory": "https://threejsai.com/daily/joe-nasr-s-klotski-the-hua-rong/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-klotski",
+      "gameUrl": "https://joenasr.itch.io/klotski",
+      "projectEvidence": "https://joenasr.itch.io/klotski"
+    },
+    {
+      "title": "Joe Nasr's Cybertruck Madness '98, a Motocross Madness tribute",
+      "directory": "https://threejsai.com/daily/joe-nasr-s-cybertruck-madness-98-a/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-cybertruck-madness-98",
+      "gameUrl": "https://joenasr.itch.io/cybertruck-madness",
+      "projectEvidence": "https://joenasr.itch.io/cybertruck-madness"
+    },
+    {
+      "title": "Joe Nasr's Cosmic Velocity, a gyro-controlled asteroid dodger",
+      "directory": "https://threejsai.com/daily/joe-nasr-s-cosmic-velocity-a-gyro/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-cosmic-velocity-gyro-control",
+      "gameUrl": "https://joenasr.itch.io/cosmic-velocity",
+      "projectEvidence": "https://joenasr.itch.io/cosmic-velocity"
+    },
+    {
+      "title": "Joe Nasr's Ball Sort 3D, a relaxing color sorting puzzle",
+      "directory": "https://threejsai.com/daily/joe-nasr-s-ball-sort-3d-a/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-ball-sort-3d",
+      "gameUrl": "https://joenasr.itch.io/ball-sort-3d",
+      "projectEvidence": "https://joenasr.itch.io/ball-sort-3d"
+    },
+    {
+      "title": "Frank Force's plugin pairs the LittleJS engine with Three.js",
+      "directory": "https://threejsai.com/daily/frank-force-s-new-plugin-pairs-the/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "The listed work is a LittleJS/Three.js integration and example-browser entry; a standalone game objective was not established."
+    },
+    {
+      "title": "Ethan Mollick has Fable build Swapshot, a twist on the FPS",
+      "directory": "https://threejsai.com/daily/fable-you-have-unity-and-access-to-mcp/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-swapshot",
+      "gameUrl": "https://swapshot-void.netlify.app/",
+      "projectEvidence": "https://swapshot-void.netlify.app/"
+    },
+    {
+      "title": "GameBlocks: Open-source 3D Game Blocks for Coding Agents",
+      "directory": "https://threejsai.com/daily/introducing-gameblocks-open-source-building-blocks-that-help/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "The creator’s repository describes modular development building blocks for agents."
+    },
+    {
+      "title": "Shopify's Horizon Drive, a React Three Fiber driving game",
+      "directory": "https://threejsai.com/daily/this-is-seriously-one-of-the-most-impressive/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-horizon-drive",
+      "gameUrl": "https://www.shopify.com/ca/editions/summer2025/drive",
+      "projectEvidence": "https://www.shopify.com/ca/editions/summer2025/drive"
+    },
+    {
+      "title": "Little Landscapes, a playable browser landscape generator",
+      "directory": "https://threejsai.com/daily/you-can-play-around-with-the-landscape-generator/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "The primary page is a configurable landscape generation and visualization tool."
+    },
+    {
+      "title": "Multiplayer Browser 3D Online World Experience",
+      "directory": "https://threejsai.com/daily/multiplayer-browser-3d-online-world/",
+      "topics": [
+        "Game"
+      ],
+      "status": "pending",
+      "reason": "The creator’s URL redirected to www and timed out. The candidate lacks a verified playable release.",
+      "candidateGameUrl": "https://alons.life/"
+    },
+    {
+      "title": "André's TAKEN, a UFO horror game on a Montana farm",
+      "directory": "https://threejsai.com/daily/andr-s-taken-a-ufo-horror-game/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-taken",
+      "gameUrl": "https://www.taken-game.com/play",
+      "projectEvidence": "https://www.taken-game.com/play"
+    },
+    {
+      "title": "Nauts Fukuwarai, a Hover Oogiri face game in Three.js",
+      "directory": "https://threejsai.com/daily/organizers-will-also-actively-participate-in-hover-oogiri/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "The author presents a mouse-hover 3D portrait deformation experiment. The published experience does not identify an objective or rules for a game."
+    },
+    {
+      "title": "WenWare, a time travel game from levelsio's game jam ranking",
+      "directory": "https://threejsai.com/daily/wenware-a-time-travel-game-from-levelsio/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-wenware",
+      "gameUrl": "https://wen-ware.com/",
+      "projectEvidence": "https://wen-ware.com/"
+    },
+    {
+      "title": "BeetleJump, a race to the summit throne from levelsio's jam",
+      "directory": "https://threejsai.com/daily/beetlejump-a-race-to-the-summit-throne/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-beetlejump",
+      "gameUrl": "https://beetlejump.com/",
+      "projectEvidence": "https://beetlejump.com/"
+    },
+    {
+      "title": "Maysarah shares Abeto's Messenger, a WebGL game in Three.js",
+      "directory": "https://threejsai.com/daily/this-is-a-website-created-by-abeto/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-messenger",
+      "gameUrl": "https://messenger.abeto.co/",
+      "projectEvidence": "https://messenger.abeto.co/"
+    },
+    {
+      "title": "Mr.VR's NEON SIEGE, a VR wave shooter made with Fable 5",
+      "directory": "https://threejsai.com/daily/mr-vr-s-neon-siege-a-vr/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-neon-siege",
+      "gameUrl": "https://neon-siege-bz9.pages.dev/",
+      "projectEvidence": "https://neon-siege-bz9.pages.dev/"
+    },
+    {
+      "title": "Majid Manzarpour's TIDESINGER, an Ecco the Dolphin-style game",
+      "directory": "https://threejsai.com/daily/majid-manzarpour-s-tidesinger-an-ecco-the/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-tide-singer",
+      "gameUrl": "https://tidesinger.netlify.app/",
+      "projectEvidence": "https://tidesinger.netlify.app/"
+    },
+    {
+      "title": "André's ShellBound, a GunBound-style artillery game",
+      "directory": "https://threejsai.com/daily/andr-s-shellbound-a-gunbound-style-artillery/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-shellbound",
+      "gameUrl": "https://shellbound-game.com/",
+      "projectEvidence": "https://shellbound-game.com/"
+    },
+    {
+      "title": "Nil Ni's Golden Goal 2026, a World Cup free kick game",
+      "directory": "https://threejsai.com/daily/nil-ni-s-golden-goal-2026-a/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-golden-goal-2026",
+      "gameUrl": "https://www.aigameshare.com/games/golden-goal",
+      "projectEvidence": "https://www.aigameshare.com/games/golden-goal"
+    },
+    {
+      "title": "Marc Lou's DataEmpire turns website analytics into a village",
+      "directory": "https://threejsai.com/daily/marc-lou-s-dataempire-turns-website-analytics/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "The first-party page describes an analytics visualization driven by historical traffic."
+    },
+    {
+      "title": "Majid Manzarpour's Starship Dogfight Arena made by Fable 5",
+      "directory": "https://threejsai.com/daily/majid-manzarpour-s-starship-dogfight-arena-made/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-starship-dogfight-arena",
+      "gameUrl": "https://starshipdogfight.netlify.app/",
+      "projectEvidence": "https://starshipdogfight.netlify.app/"
+    },
+    {
+      "title": "Kevin Klatt's xArena, a browser arena shooter by Claude Fable",
+      "directory": "https://threejsai.com/daily/kevin-klatt-s-xarena-a-browser-arena/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-xarena",
+      "gameUrl": "https://xarena.io/",
+      "projectEvidence": "https://xarena.io/"
+    },
+    {
+      "title": "Vibefall, a Titanfall-inspired movement shooter made in a month",
+      "directory": "https://threejsai.com/daily/vibefall-a-titanfall-inspired-movement-shooter-made/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-vibefall",
+      "gameUrl": "https://vibefall.kieransmith.me/",
+      "projectEvidence": "https://vibefall.kieransmith.me/"
+    },
+    {
+      "title": "F1-inspired Racing Game that Runs in Your Browser",
+      "directory": "https://threejsai.com/daily/f1-inspired-racing-game-that-runs-in-your/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-hotlap-f1-time-attack",
+      "gameUrl": "https://hotlap-ecru.vercel.app/",
+      "projectEvidence": "https://hotlap-ecru.vercel.app/"
+    },
+    {
+      "title": "Merci-Michel's Ace Breaker for Lacoste at Roland Garros",
+      "directory": "https://threejsai.com/daily/merci-michel-s-ace-breaker-for-lacoste/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-ace-breaker",
+      "gameUrl": "https://members-play.lacoste.com/ace-breaker-rg/gb/en/",
+      "projectEvidence": "https://members-play.lacoste.com/ace-breaker-rg/gb/en/"
+    },
+    {
+      "title": "Dave Seidman's Water Toy brings the ring toss toy to Three.js",
+      "directory": "https://threejsai.com/daily/this-threejs-experiment-is-pure-nostalgia/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-water-toy",
+      "gameUrl": "https://daveseidman.github.io/watertoy/",
+      "projectEvidence": "https://daveseidman.github.io/watertoy/",
+      "source": {
+        "url": "https://github.com/daveseidman/watertoy",
+        "scope": "complete-project",
+        "note": "The public project includes the R3F scene and physics source. The repository license was not confirmed."
+      }
+    },
+    {
+      "title": "Three.js Descent, mrdoob's port of Descent to the browser",
+      "directory": "https://threejsai.com/daily/three-js-descent-mrdoob-s-port-of/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-three-js-descent",
+      "gameUrl": "https://mrdoob.github.io/three-descent/",
+      "projectEvidence": "https://mrdoob.github.io/three-descent/",
+      "source": {
+        "url": "https://github.com/mrdoob/three-descent",
+        "scope": "complete-project",
+        "note": "The port repository identifies MIT project code and separate terms for its vendored audio emulator. The full game requires a registered copy’s data files."
+      }
+    },
+    {
+      "title": "Three.js Quake, mrdoob's port of Quake to Three.js",
+      "directory": "https://threejsai.com/daily/three-js-quake-mrdoob-s-port-of/",
+      "topics": [
+        "Game"
+      ],
+      "status": "duplicate",
+      "reason": "Same mrdoob repository and deployment as an existing canonical case.",
+      "existing": "three-quake-claude-port"
+    },
+    {
+      "title": "Darkstar Fury: Evo I, a synthwave space shooter",
+      "directory": "https://threejsai.com/daily/darkstar-fury-evo-i-a-synthwave-space/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-darkstar-fury-evo-i",
+      "gameUrl": "https://www.darkstarfury.com/",
+      "projectEvidence": "https://www.darkstarfury.com/"
+    },
+    {
+      "title": "Gianni Ballerini's TrainMania, a Train challenge winner",
+      "directory": "https://threejsai.com/daily/gianni-ballerini-s-trainmania-a-train-challenge/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-trainmania",
+      "gameUrl": "https://trainmania.gianniballerini.dev/",
+      "projectEvidence": "https://trainmania.gianniballerini.dev/"
+    },
+    {
+      "title": "I Finally Redesigned My Portfolio as a Game Boy Game",
+      "directory": "https://threejsai.com/daily/i-finalyyy-redesigned-my-portfolio-as-a-gameboy/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "The published page is Esme Nava’s portfolio; its explorable résumé does not establish a separate game."
+    },
+    {
+      "title": "Jason Kneen's Tiny World Builder, a voxel world editor",
+      "directory": "https://threejsai.com/daily/jason-kneen-s-tiny-world-builder-a/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "The release and repository center on a voxel world editor; the listing does not identify a standalone game."
+    },
+    {
+      "title": "Akiraxtwo's Sakura Musou, a Three Kingdoms musou game",
+      "directory": "https://threejsai.com/daily/akiraxtwo-s-sakura-musou-a-three-kingdoms/",
+      "topics": [
+        "Game"
+      ],
+      "status": "pending",
+      "reason": "The author deployment returned HTTP 402 DEPLOYMENT_DISABLED.",
+      "candidateGameUrl": "https://sakura-musou.vercel.app/"
+    },
+    {
+      "title": "Francesco's A Little Loco, a train shunting puzzle",
+      "directory": "https://threejsai.com/daily/francesco-s-a-little-loco-a-train/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-a-little-loco",
+      "gameUrl": "https://a-little-loco.dammafra.dev/",
+      "projectEvidence": "https://a-little-loco.dammafra.dev/"
+    },
+    {
+      "title": "The Web Isn't for Documents It’s a Game Engine",
+      "directory": "https://threejsai.com/daily/the-web-isn-t-for-documents-it-s/",
+      "topics": [
+        "Game"
+      ],
+      "status": "non-game",
+      "reason": "The link is a character customization interface, with no game loop identified."
+    },
+    {
+      "title": "Floppy Brawler, chaotic four-player ragdoll combat",
+      "directory": "https://threejsai.com/daily/floppy-brawler-chaotic-four-player-ragdoll-combat/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-floppy-brawler",
+      "gameUrl": "https://floppybrawler.vercel.app/",
+      "projectEvidence": "https://floppybrawler.vercel.app/"
+    },
+    {
+      "title": "Lucas Lima adds ghost replays to the Starter Kit Racing game",
+      "directory": "https://threejsai.com/daily/lucas-lima-adds-ghost-replays-to-the/",
+      "topics": [
+        "Game",
+        "Driving"
+      ],
+      "status": "accepted",
+      "example": "threejsai-starter-kit-racing-ghost-replay",
+      "gameUrl": "https://raw.githack.com/gitdolucas/Starter-Kit-Racing/ghost-replay/index.html",
+      "projectEvidence": "https://raw.githack.com/gitdolucas/Starter-Kit-Racing/ghost-replay/index.html"
+    },
+    {
+      "title": "My Game \"Effective Immediately\" for the Vibe Jam",
+      "directory": "https://threejsai.com/daily/my-game-effective-immediately-for-the-vibejam/",
+      "topics": [
+        "Game"
+      ],
+      "status": "pending",
+      "reason": "The deployment returned the title only, and the creator presents the project as an unfinished demonstration.",
+      "candidateGameUrl": "https://vibejam2026.vercel.app/"
+    },
+    {
+      "title": "Jon Bear's Waifu Mercs adds four-way dive dodges",
+      "directory": "https://threejsai.com/daily/jon-bear-s-waifu-mercs-adds-four/",
+      "topics": [
+        "Game"
+      ],
+      "status": "accepted",
+      "example": "threejsai-waifu-mercs",
+      "gameUrl": "https://waifumercs.com/",
+      "projectEvidence": "https://waifumercs.com/"
+    }
+  ]
+}

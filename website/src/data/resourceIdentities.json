@@ -72,17 +72,6 @@
     "background": "light",
     "wide": false
   },
-  "deepseek-agent-integrations": {
-    "organization": "DeepSeek",
-    "kind": "brand",
-    "sourceUrl": "https://github.com/deepseek-ai",
-    "logoSourceUrl": "https://github.com/deepseek-ai.png?size=256",
-    "notes": "Official DeepSeek organization links its API documentation. This entry covers a model integration guide, not a separate game agent.",
-    "asset": "logos/deepseek-a96a716c8fa0.png",
-    "sha256": "dcd990222ad315c4e39ea41dc280e2dd552bea8c0ae72c13f65fe662def41fcf",
-    "background": "light",
-    "wide": false
-  },
   "opencode": {
     "organization": "OpenCode / Anomaly",
     "kind": "brand",
@@ -257,17 +246,6 @@
     "wide": false
   },
   "godot-engine": {
-    "organization": "Godot Engine",
-    "kind": "brand",
-    "sourceUrl": "https://github.com/godotengine/godot",
-    "logoSourceUrl": "https://github.com/godotengine.png?size=256",
-    "notes": "Official engine and its own documentation/demo repositories. The official Godot organization avatar is its recognizable project logo.",
-    "asset": "logos/godot-engine-3c9b7f792300.png",
-    "sha256": "8ab7c4c4bc650c9b6f6c0016bd9d7dc1e34dcb82de6a024cc798d854ab609a9c",
-    "background": "light",
-    "wide": false
-  },
-  "godot-command-line": {
     "organization": "Godot Engine",
     "kind": "brand",
     "sourceUrl": "https://github.com/godotengine/godot",
@@ -970,9 +948,9 @@
   "marble": {
     "organization": "World Labs",
     "kind": "brand",
-    "sourceUrl": "https://www.worldlabs.ai/blog/marble-world-model",
+    "sourceUrl": "https://worldlabs.ai/atlas",
     "logoSourceUrl": "https://www.worldlabs.ai/icon.svg",
-    "notes": "The official World Labs product announcement introduces Marble. Use the World Labs brand associated with the product announcement, not a generated scene or a third-party company logo. The SVG is the official site icon linked in https://www.worldlabs.ai/ HTML.",
+    "notes": "World Labs publishes Atlas. The original World Labs brand mark is the icon linked from its official website.",
     "asset": "logos/world-labs-d497d3eca146.svg",
     "sha256": "256785d5083f317abc585678fe217f720d77e1cc5578f74ecb66adb68a92787f",
     "background": "light",
@@ -1097,17 +1075,6 @@
     "background": "light",
     "wide": false
   },
-  "msdf-atlas-gen": {
-    "kind": "creator",
-    "asset": null,
-    "logoSourceUrl": null,
-    "sha256": null,
-    "background": "light",
-    "wide": false,
-    "organization": "Chlumsky",
-    "sourceUrl": "https://github.com/Chlumsky/msdf-atlas-gen",
-    "notes": "Official project or publisher attribution is supported by the linked primary source. Independent maintainer attribution is shown as text; no unrelated image is substituted."
-  },
   "fastnoise-lite": {
     "kind": "creator",
     "asset": null,
@@ -1118,17 +1085,6 @@
     "organization": "Auburn",
     "sourceUrl": "https://github.com/Auburn/FastNoiseLite",
     "notes": "Official project or publisher attribution is supported by the linked primary source. Independent maintainer attribution is shown as text; no unrelated image is substituted."
-  },
-  "directx-shader-compiler": {
-    "organization": "Microsoft",
-    "kind": "brand",
-    "sourceUrl": "https://github.com/microsoft/DirectXShaderCompiler",
-    "logoSourceUrl": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Microsoft-logo_rgb_c-gray_20?wid=120&hei=120",
-    "notes": "Official project or publisher attribution is supported by the linked primary source. The bundled mark identifies that organization or product.",
-    "asset": "logos/microsoft-f4a787ffde7c.jpg",
-    "sha256": "22085429a7aceb666f12e64505268d95c73132d8cd2164b050db30f5e372738a",
-    "background": "light",
-    "wide": false
   },
   "playwright-test": {
     "organization": "Microsoft / Playwright",
@@ -1185,17 +1141,6 @@
     "background": "light",
     "wide": false
   },
-  "unreal-remote-control": {
-    "organization": "Epic Games / Unreal Engine",
-    "kind": "brand",
-    "sourceUrl": "https://dev.epicgames.com/documentation/unreal-engine/remote-control-for-unreal-engine",
-    "logoSourceUrl": "https://github.com/EpicGames.png?size=256",
-    "notes": "Official documentation identifies the publisher of this interface. The existing bundled mark identifies the same publisher; documented API availability does not establish a working GameMap adapter.",
-    "asset": "logos/epic-games-unreal-engine-e0295cf4837c.png",
-    "sha256": "22a06f67ab790bcef639f5618ae7396b7f0f7a943817ef01efc9c9cb15a0e056",
-    "background": "light",
-    "wide": false
-  },
   "unreal-gauntlet": {
     "organization": "Epic Games / Unreal Engine",
     "kind": "brand",
@@ -1204,28 +1149,6 @@
     "notes": "Official documentation identifies the publisher of this interface. The existing bundled mark identifies the same publisher; documented API availability does not establish a working GameMap adapter.",
     "asset": "logos/epic-games-unreal-engine-e0295cf4837c.png",
     "sha256": "22a06f67ab790bcef639f5618ae7396b7f0f7a943817ef01efc9c9cb15a0e056",
-    "background": "light",
-    "wide": false
-  },
-  "unity-addressables-scripting": {
-    "organization": "Unity",
-    "kind": "brand",
-    "sourceUrl": "https://docs.unity3d.com/Packages/com.unity.addressables@1.21/manual/build-scripting-start-build.html",
-    "logoSourceUrl": "https://github.com/Unity-Technologies.png?size=256",
-    "notes": "Official documentation identifies the publisher of this interface. The existing bundled mark identifies the same publisher; documented API availability does not establish a working GameMap adapter.",
-    "asset": "logos/unity-c20a05de0895.png",
-    "sha256": "300cc9cf57b29fe09b43e587b23f563c390bb67242227524acfcc28fc477f4f7",
-    "background": "light",
-    "wide": false
-  },
-  "windows-ui-automation": {
-    "organization": "Microsoft",
-    "kind": "brand",
-    "sourceUrl": "https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-controlpatternsoverview",
-    "logoSourceUrl": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Microsoft-logo_rgb_c-gray_20?wid=120&hei=120",
-    "notes": "Official documentation identifies the publisher of this interface. The existing bundled mark identifies the same publisher; documented API availability does not establish a working GameMap adapter.",
-    "asset": "logos/microsoft-f4a787ffde7c.jpg",
-    "sha256": "22085429a7aceb666f12e64505268d95c73132d8cd2164b050db30f5e372738a",
     "background": "light",
     "wide": false
   },
@@ -1316,5 +1239,324 @@
     "sha256": "20180a27b278ae72e9c164904572e850d4feb438a3557012eff1e190b4d2420d",
     "background": "light",
     "wide": true
+  },
+  "suno": {
+    "organization": "Suno",
+    "kind": "brand",
+    "asset": "logos/suno-0f1bf086f91a.png",
+    "logoSourceUrl": "https://github.com/suno-ai.png?size=256",
+    "sha256": "0f1bf086f91ab4ab900020ff9789b7eaa7e340710d77b2bb911c9fb954a36bd4",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/suno-ai",
+    "notes": "Suno’s official organization links the music service. The organization avatar identifies the publisher."
+  },
+  "google-lyria-3": {
+    "organization": "Google DeepMind",
+    "kind": "brand",
+    "asset": "logos/google-lyria-3-35f642e09ae9.png",
+    "logoSourceUrl": "https://github.com/google-deepmind.png?size=256",
+    "sha256": "35f642e09ae9ff3c95c0aa81690b82d64e27627fb1d1804393448476d98fd073",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/google-deepmind",
+    "notes": "The organization avatar identifies Google DeepMind, publisher of Lyria. Generation is delivered by Google Cloud."
+  },
+  "kenney-audio": {
+    "organization": "Kenney",
+    "kind": "creator",
+    "asset": null,
+    "logoSourceUrl": null,
+    "sha256": null,
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://kenney.nl/support",
+    "notes": "Kenney publishes these CC0 sound packs. The publisher asks third-party users to reserve the Kenney logo for official projects."
+  },
+  "freesound": {
+    "organization": "Music Technology Group (UPF)",
+    "kind": "brand",
+    "asset": "logos/freesound-cf4479803316.png",
+    "logoSourceUrl": "https://github.com/MTG.png?size=256",
+    "sha256": "cf4479803316e04f6c48d9a53bf4eb2a5fe46154e4527e6ea8c95242685de968",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/MTG/freesound",
+    "notes": "The Music Technology Group at Universitat Pompeu Fabra maintains the official website repository. The organization mark identifies the maintainer."
+  },
+  "bfxr": {
+    "organization": "increpare",
+    "kind": "brand",
+    "asset": "logos/bfxr-fda5c44e198c.png",
+    "logoSourceUrl": "https://raw.githubusercontent.com/increpare/bfxr2/master/favicon.svg",
+    "sha256": "fda5c44e198ca51b42ca941cbedd6c1da0298fd8c1af29023c986901877acdd9",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/increpare/bfxr2",
+    "notes": "The favicon is part of the author’s official Bfxr web project."
+  },
+  "audacity": {
+    "organization": "Audacity",
+    "kind": "brand",
+    "asset": "logos/audacity-5922eb2a131b.png",
+    "logoSourceUrl": "https://github.com/audacity.png?size=256",
+    "sha256": "5922eb2a131bbfc00aac4f1af0043b82d7a4beba58de9ee9cb43f71cd8d20dd3",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/audacity/audacity",
+    "notes": "The Audacity organization maintains the official editor repository and supplies its logo."
+  },
+  "piper-tts": {
+    "organization": "Open Home Foundation",
+    "kind": "brand",
+    "asset": "logos/piper-tts-744a690630db.png",
+    "logoSourceUrl": "https://github.com/OHF-Voice.png?size=256",
+    "sha256": "744a690630db33a42cde472e8df1cc4c0b9bbee91bbb69ec30b093e35c13a4bd",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/OHF-Voice/piper1-gpl",
+    "notes": "The active Piper repository is published under the official Open Home Foundation voice organization."
+  },
+  "fmod-studio": {
+    "organization": "Firelight Technologies / FMOD",
+    "kind": "brand",
+    "asset": "logos/fmod-studio-361a7ba6cdd6.png",
+    "logoSourceUrl": "https://github.com/fmod.png?size=256",
+    "sha256": "361a7ba6cdd6e1657af1fd2d0b099917ed0c0487f0c5c76e52505e3924b5881b",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/fmod/fmod-for-unity",
+    "notes": "FMOD publishes its official Unity integration under this organization. The avatar identifies the middleware publisher."
+  },
+  "howler-js": {
+    "organization": "GoldFire Studios",
+    "kind": "brand",
+    "asset": "logos/howler-js-bb93a4a901c2.ico",
+    "logoSourceUrl": "https://howlerjs.com/assets/images/favicon.ico",
+    "sha256": "bb93a4a901c21e33de38ec3e62c9d16a36ec62e1ac01c8d503cdc2575d0a5944",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://howlerjs.com/",
+    "notes": "The favicon linked by the official howler.js site identifies the project maintained by GoldFire Studios."
+  },
+  "godot-game-audio": {
+    "organization": "Godot Engine",
+    "kind": "brand",
+    "asset": "logos/godot-engine-3c9b7f792300.png",
+    "sha256": "8ab7c4c4bc650c9b6f6c0016bd9d7dc1e34dcb82de6a024cc798d854ab609a9c",
+    "logoSourceUrl": "https://github.com/godotengine.png?size=256",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/godotengine/godot",
+    "notes": "The bundled publisher mark identifies the Godot project whose official documentation is linked."
+  },
+  "wwise": {
+    "organization": "Audiokinetic",
+    "kind": "brand",
+    "asset": "logos/wwise-ed94a74801f3.png",
+    "logoSourceUrl": "https://github.com/audiokinetic.png?size=256",
+    "sha256": "ed94a74801f36806b8fa029c4e92a824f63b98cde1146b19e14c6c38e2be798f",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/audiokinetic",
+    "notes": "The official Audiokinetic organization publishes the Wwise engine integrations and sample projects. Its avatar identifies the publisher."
+  },
+  "aseprite": {
+    "organization": "Aseprite",
+    "kind": "brand",
+    "asset": "logos/aseprite-d72c9983767c.png",
+    "logoSourceUrl": "https://github.com/aseprite.png?size=256",
+    "sha256": "d72c9983767c81b0d5210306d5401b31e58b25f3346dbea415d9223ae7e6f999",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/aseprite/aseprite",
+    "notes": "The official Aseprite organization publishes the editor and links to the project site."
+  },
+  "tiled": {
+    "organization": "Tiled",
+    "kind": "brand",
+    "asset": "logos/tiled-e0d04ed07bb5.png",
+    "logoSourceUrl": "https://github.com/mapeditor.png?size=256",
+    "sha256": "e0d04ed07bb52760828e17f77fafd5d9d1d10f90503ce8c5cd999410cd129bd9",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/mapeditor/tiled",
+    "notes": "The mapeditor organization publishes the Tiled editor and links to its official site."
+  },
+  "spine": {
+    "organization": "Esoteric Software",
+    "kind": "brand",
+    "asset": "logos/spine-854da635c77b.png",
+    "logoSourceUrl": "https://github.com/EsotericSoftware.png?size=256",
+    "sha256": "854da635c77b27f0eb275088d321635adc15fa3a9df87af9a64ffd922977cb2b",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/EsotericSoftware/spine-runtimes",
+    "notes": "The official Esoteric Software organization publishes the Spine Runtimes."
+  },
+  "kenney-game-assets": {
+    "organization": "Kenney",
+    "kind": "creator",
+    "asset": null,
+    "logoSourceUrl": null,
+    "sha256": null,
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://kenney.nl/support",
+    "notes": "The creator publishes the asset packs and reserves its logo for official projects. Attribute the creator by name."
+  },
+  "blockbench": {
+    "organization": "Blockbench",
+    "kind": "brand",
+    "asset": "logos/blockbench-662f2c356053.png",
+    "logoSourceUrl": "https://raw.githubusercontent.com/JannisX11/blockbench/master/icon.png",
+    "sha256": "662f2c3560531a850aa7a491e19443371e40ba9d99023c529fdda5ba16e4b4e1",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/JannisX11/blockbench",
+    "notes": "The official open-source repository contains the app icon and links to the project site."
+  },
+  "poly-haven-assets": {
+    "organization": "Poly Haven",
+    "kind": "brand",
+    "asset": "logos/poly-haven-assets-19d28439f4e2.png",
+    "logoSourceUrl": "https://github.com/Poly-Haven.png?size=256",
+    "sha256": "19d28439f4e2b106ebb7ac2e19c370d39baf9979627abf6bcd981cfadee2740c",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/Poly-Haven",
+    "notes": "The organization identifies itself as the public 3D asset library and publishes the asset API."
+  },
+  "nvidia-ace": {
+    "organization": "NVIDIA",
+    "kind": "brand",
+    "asset": "logos/nvidia-research-eeccd683f64c.svg",
+    "sha256": "281b4206abb4ab0c1e85ae507198a5a0184ecc453968185a85ad39819736c528",
+    "logoSourceUrl": "https://www.nvidia.com/content/nvidiaGDC/us/en_US/about-nvidia/legal-info/logo-brand-usage/_jcr_content/root/responsivegrid/nv_container_392921705/nv_container/nv_image.coreimg.svg/1776076920288/nvidia-logo-vert.svg",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://developer.nvidia.com/ace-for-games",
+    "notes": "NVIDIA publishes ACE for Games. Reuse the original NVIDIA publisher mark from its official brand guidance."
+  },
+  "hy-world-2": {
+    "organization": "Tencent Hunyuan",
+    "kind": "brand",
+    "asset": "logos/tencent-hunyuan-547abf65938b.png",
+    "sha256": "90db0495e4d538b565ef8392abb90dfc1a2fde4e4b15396db0507fc7d73bb291",
+    "logoSourceUrl": "https://avatars.githubusercontent.com/u/210980732?v=4",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/Tencent-Hunyuan/HY-World-2.0",
+    "notes": "The official Tencent-Hunyuan organization publishes HY-World. Reuse its reviewed brand mark."
+  },
+  "cursor": {
+    "organization": "Anysphere / Cursor",
+    "kind": "brand",
+    "asset": "logos/cursor-cc2a2c7610d0.ico",
+    "logoSourceUrl": "https://cursor.com/favicon.ico",
+    "sha256": "cc2a2c7610d0b68e275c3e4730b719e0b495d773e0d5e01ed60c874c3a51edf0",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://cursor.com/en-US/brand",
+    "notes": "Cursor’s own site icon identifies the editor. The project links to the publisher’s Agent documentation."
+  },
+  "github-copilot": {
+    "organization": "GitHub",
+    "kind": "brand",
+    "asset": "logos/github-copilot-639f3d7676c4.png",
+    "logoSourceUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "sha256": "639f3d7676c463beccb71e7df3a97512bb69354d91044fdc8fb993f435f7077f",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://brand.github.com/brand-identity/copilot",
+    "notes": "The GitHub site icon identifies the publisher of Copilot. The brand toolkit documents the product lockup."
+  },
+  "bevy-engine": {
+    "organization": "Bevy",
+    "kind": "brand",
+    "asset": "logos/testing-bevy-b5bbd0ddf88b.svg",
+    "logoSourceUrl": "https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg",
+    "sha256": "b5bbd0ddf88b6d234690be8f2608767ab02877f577791374bb00be4214700fe4",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://bevy.org/foundation/logo-policy/",
+    "notes": "The official engine icon is already bundled for Bevy’s examples in the testing library."
+  },
+  "gamemaker": {
+    "organization": "GameMaker / Opera",
+    "kind": "brand",
+    "asset": "logos/gamemaker-e1eb693af863.png",
+    "logoSourceUrl": "https://assets.gamemaker.io/Game_Makerlogo_597edcc2b5_177424495c.png",
+    "sha256": "e1eb693af863667efb7cf0dfb221e5909679f78194c4aa30f2f15a848719f761",
+    "background": "light",
+    "wide": true,
+    "sourceUrl": "https://gamemaker.io/en/legal/brand",
+    "notes": "The mark comes from GameMaker’s official brand guidelines."
+  },
+  "roblox-studio": {
+    "organization": "Roblox Corporation",
+    "kind": "brand",
+    "asset": "logos/roblox-studio-0d832d2ea83a.png",
+    "logoSourceUrl": "https://github.com/Roblox.png?size=256",
+    "sha256": "0d832d2ea83aedf46d0bc771393f0571062901dfefafa2f8a49a1d61b7222b66",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/Roblox",
+    "notes": "The Roblox organization avatar identifies the publisher of Roblox Studio."
+  },
+  "renderdoc": {
+    "organization": "RenderDoc / Baldur Karlsson",
+    "kind": "brand",
+    "asset": "logos/renderdoc-6ded0bb24b4f.ico",
+    "logoSourceUrl": "https://raw.githubusercontent.com/baldurk/renderdoc/v1.x/qrenderdoc/Resources/icon.ico",
+    "sha256": "6ded0bb24b4ff2aa368cf6f9bd751047a948e34aa0570f9a851b14ae054f9b19",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/baldurk/renderdoc",
+    "notes": "Application icon from the upstream RenderDoc source tree."
+  },
+  "google-cloud-device-run": {
+    "organization": "Google Cloud",
+    "kind": "brand",
+    "asset": "logos/google-cloud-device-run-7acc3f66b3c1.png",
+    "logoSourceUrl": "https://avatars.githubusercontent.com/u/2810941?s=200&v=4",
+    "sha256": "7acc3f66b3c11c05e2ccdee7b84fdcad2bd0c18a32ed0ee5000faf119e744845",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/GoogleCloudPlatform",
+    "notes": "The publisher’s official Google Cloud organization avatar identifies this cloud service."
+  },
+  "google-play-console": {
+    "organization": "Google Play",
+    "kind": "brand",
+    "asset": "logos/google-play-console-288b72849af4.png",
+    "logoSourceUrl": "https://play-lh.googleusercontent.com/JJzBMVRfYKzXk7cz_dUPoAzjXMpxoWp9Kuj3LLSC1Op1ytEPN2cMooJI7t6DlD4IYCAZOIKpHDLNlVAOBZqfgCE=w240-h480",
+    "sha256": "288b72849af4a1a1b8f598758466109650d5f390ddba8f920a834d842c66bcff",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.playconsole",
+    "notes": "Google’s official Play Console mobile app icon identifies the product."
+  },
+  "app-store-connect": {
+    "organization": "Apple",
+    "kind": "brand",
+    "asset": "logos/app-store-connect-ff40def61657.ico",
+    "logoSourceUrl": "https://developer.apple.com/favicon.ico",
+    "sha256": "ff40def6165731f2725e1ea0da2da7b1749dfe61cdfbf33b78b2b6af273df52b",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://developer.apple.com/app-store-connect/",
+    "notes": "The Apple Developer site icon identifies the publisher. The App Store badge is not used."
+  },
+  "poki-developers": {
+    "organization": "Poki",
+    "kind": "brand",
+    "asset": "logos/poki-developers-211c0e4eecd8.png",
+    "logoSourceUrl": "https://avatars.githubusercontent.com/u/12169411?s=200&v=4",
+    "sha256": "211c0e4eecd8ae7b117c5d466b61ff9bbe2e41c26d280e4a5b1ecfddb468d5db",
+    "background": "light",
+    "wide": false,
+    "sourceUrl": "https://github.com/poki",
+    "notes": "The organization uses this avatar and verifies control of the Poki developer domain on GitHub."
   }
 }

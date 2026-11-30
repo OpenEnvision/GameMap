@@ -1,24 +1,8 @@
-# Studio production case studies and acceptance lessons
+# Reading studio case studies as research evidence
 
-These production accounts are useful when the team has a decision to make: preserve an artist's override, accept a stale preview, reduce runtime cost or change a handoff. Read the case closest to that decision, including what the team gave up. The aim is to borrow a reasoning process that fits your project, rather than copy a studio's numbers or tool stack.
+Ubisoft Montréal's account of skin production on Rainbow Six Siege describes a team that mapped handoffs and reinvested the time gained in quality. An evaluation using only calendar time to release could therefore miss the benefit the team sought. A study claiming that AI shortens production should first establish where time is spent and who decides when an asset is ready. [Ubisoft Montréal's production account](https://montreal.ubisoft.com/en/value-stream-mapping-applied-to-video-game-production-the-rainbow-six-siege-case/)
 
-If the request is “make skin production faster,” start with a recently completed delivery and reconstruct where it waited, changed hands and came back for repair. Ubisoft Montréal's [Siege workflow account](https://montreal.ubisoft.com/en/value-stream-mapping-applied-to-video-game-production-the-rainbow-six-siege-case/) mapped task transfers with the participating team leads. It reports that gains were reinvested in quality within the existing schedule. That is a different production choice from shortening the calendar, and it changes what the automation should optimize.
-
-Bring three questions to the relevant case:
-
-- Where does the team lose time: authoring, waiting for a dependency, repeated review, rebuilding or fixing a rejected delivery? An exporter speedup helps only the part it changes.
-- Which authored choices must survive: a corrected encounter, a material exception, an animation contact or a locale-specific line? Identify their owner before introducing regeneration.
-- What would make this delivery acceptable: fewer escaped defects, more art iterations within the date, or an earlier date? Pick the actual goal with production and the receiving discipline before using task runtime as the success measure.
-
-For example, if a shader export finishes quickly but technical art repeatedly repairs material assignments in the engine, take the material handoff and consuming-scene case, not a GPU-budget case. Keep the failed delivery and the correction with the ticket. The case then informs a specific decision that the receiving team can review.
-
-## Main conclusions
-
-1. Catalog asset readiness as multiple states: authored, converted, dependency-complete, loaded, initialized, activated, saved and reopened.
-2. Separate preview shortcuts from release acceptance. A useful cached or stale preview is not a fully current build.
-3. Keep hardware, driver, cache state, internal resolution and exact engine fork in performance evidence.
-4. Treat behavior coverage, regression coverage and artistic quality as different acceptance dimensions.
-5. Capture negative results and unsupported rollback paths, not just successful API invocations.
+Read one case with a specific change in mind. Mark the original constraint, the intervention, the outcome the studio actually observed and a condition that could prevent the result transferring to your project. For a faster exporter, time the full route from the artist's last edit to a usable asset in a reopened scene. Measure how often a technical artist has to repair it. A studio's retrospective motivates that experiment. Its historical timings belong to the studio's workload.
 
 ## Find a production lesson
 
@@ -415,11 +399,6 @@ Eriksson separates authoring, disk and runtime representations, explicitly focus
 **Workflow template.** Before changing an encounter, write a specific experience hypothesis and its evidence needs. For example: players should recognize a recovery opportunity after a peak, understand why a later threat appeared and retain a meaningful choice about advancing. Keep four records separate: technical validity; actual player behavior; player-reported understanding/experience; and designer judgment against the brief. Tie observations to the same revision and encounter timeline. Use individual responses before group discussion where a study design calls for both; record prompts, assistance and testing conditions. Retain outlier sessions, failures and early exits. Predeclare comparisons, participant inclusion, experience level, stopping rules and exclusions rather than selecting only successful runs afterward. A controlled policy trace can establish that a director followed its rules; it cannot establish that those rules produced enjoyable, legible or appropriately tense play.
 
 **Boundary.** The deck's methodological cautions do not supply a validated universal fun score, representative participant dataset or causal benefit estimate. This review makes no physiological-measurement recommendation and collected no personal or biometric data. Human acceptance remains a separate, unperformed activity.
-
-## Concrete documented surfaces added
-
-- VSM page-area diagnostic console variable: documented in the historical Epic article; availability still requires a version probe.
-- Lumen quality-group configuration: documented values, with no claim that setting them guarantees a frame budget.
 
 ## Recommended evidence envelope for proposed recipes
 

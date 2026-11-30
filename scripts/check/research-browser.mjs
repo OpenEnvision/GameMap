@@ -29,7 +29,8 @@ const localized = runtime.localizedRegistry(registry, "zh");
 const all = registry.all("repository-research");
 const visible = (entry) =>
   browser.researchRecordVisible(entry.kind, entry.data);
-const english = browser.researchLedger(registry).filter(visible);
+const ledgerEntries = browser.researchLedger(registry);
+const english = ledgerEntries.filter(visible);
 const chinese = browser.researchLedger(localized).filter(visible);
 const options = browser.researchBrowserOptions(english);
 // Exercise the real loader serialization boundary.
@@ -49,15 +50,18 @@ const entry = (id) => {
   return found;
 };
 
-assert.equal(all.length, 254);
-assert.equal(browser.researchLedger(registry).length, 240);
-assert.equal(
-  english.length,
-  224,
-  "Keep the established public visibility boundary",
+const supplemental = all.filter((item) => item.data.group === "supplemental");
+const publicSupplemental = english.filter(
+  (item) => item.data.group === "supplemental",
 );
-assert.equal(all.length - browser.researchLedger(registry).length, 14);
-assert.equal(browser.researchLedger(registry).length - english.length, 16);
+assert.equal(all.length - supplemental.length, 254);
+assert.equal(
+  english.length - publicSupplemental.length,
+  224,
+  "Keep the established public visibility boundary for the source inventory",
+);
+assert.equal(all.length - ledgerEntries.length, 14);
+assert.equal(ledgerEntries.length - english.length, 16);
 assert.deepEqual(ids(select(english)), ids(english));
 assert.deepEqual(ids(chinese), ids(english));
 assert.deepEqual(
@@ -71,7 +75,7 @@ assert.ok(
 for (const facet of ["topics", "statuses", "stages", "snapshots", "licenses"]) {
   assert.equal(
     options[facet].reduce((sum, item) => sum + item.count, 0),
-    224,
+    english.length,
   );
   assert.ok(options[facet].every(({ count }) => count > 0));
 }
@@ -89,7 +93,10 @@ assert.deepEqual(
     sort: "ledger",
   },
 );
-assert.equal(select(english, "topic=invalid&status=invalid").length, 224);
+assert.equal(
+  select(english, "topic=invalid&status=invalid").length,
+  english.length,
+);
 
 for (const [repo, topic] of [
   ["Humpalumps/Aether", "tools"],
@@ -137,10 +144,22 @@ for (const repo of [
     repo,
   );
 }
-assert.equal(options.topics.find(({ id }) => id === "games").count, 66);
-assert.equal(options.topics.find(({ id }) => id === "shooters").count, 53);
-assert.equal(select(english, "topic=games").length, 66);
-assert.equal(select(english, "topic=shooters").length, 53);
+for (const [topic, historicalCount] of [
+  ["games", 66],
+  ["shooters", 53],
+]) {
+  const added = publicSupplemental.filter(
+    (item) => browser.researchTopicFor(item) === topic,
+  ).length;
+  assert.equal(
+    options.topics.find(({ id }) => id === topic).count,
+    historicalCount + added,
+  );
+  assert.equal(
+    select(english, `topic=${topic}`).length,
+    historicalCount + added,
+  );
+}
 
 assert.equal(
   browser.researchReadiness(entry("stobieee-bit/FPScape")).id,
@@ -189,8 +208,18 @@ assert.equal(
   "unknown",
 );
 assert.equal(browser.researchLicense(entry("hnprivv/Forge_FPS")).id, "unknown");
+assert.equal(
+  browser.researchLicense(entry("THUSI-Lab/GameDojo")).id,
+  "nonstandard",
+);
+assert.equal(
+  browser.researchLicense(
+    entry("CyberAgentGameEntertainment/ieee-cog2026-text2bt-dodgeball"),
+  ).id,
+  "mixed",
+);
 assert.ok(
-  select(english, "q=GPL-2.0").every(({ id }) => id === "mrdoob/three-doom"),
+  select(english, "q=GPL-2.0").some(({ id }) => id === "mrdoob/three-doom"),
 );
 assert.ok(
   !select(english, "q=0BSD").some(({ id }) => id === "geckosio/geckos.io"),
@@ -342,9 +371,12 @@ for (let number = 1; number <= Math.ceil(ledger.length / 24); number++) {
   paged.push(...ledger.slice(page.start - 1, page.end));
 }
 assert.deepEqual(ids(paged), ids(english));
-assert.equal(new Set(paged.map(({ id }) => id)).size, 224);
-assert.equal(browser.collectionPage("999999", 224).page, 10);
-assert.equal(browser.collectionPage("-4", 224).page, 1);
+assert.equal(new Set(paged.map(({ id }) => id)).size, english.length);
+assert.equal(
+  browser.collectionPage("999999", english.length).page,
+  Math.ceil(english.length / 24),
+);
+assert.equal(browser.collectionPage("-4", english.length).page, 1);
 assert.equal(
   select(english, "q=no-such-research-record&topic=engines").length,
   0,
@@ -388,10 +420,14 @@ if (process.argv.includes("--built")) {
     const keys = references.map((node) => attrs(node)["data-content-ref"]);
     assert.equal(
       keys.length,
-      224,
+      english.length,
       `${page}: all public cards must be in static HTML`,
     );
-    assert.equal(new Set(keys).size, 224, `${page}: duplicate research cards`);
+    assert.equal(
+      new Set(keys).size,
+      english.length,
+      `${page}: duplicate research cards`,
+    );
     assert.deepEqual(
       [...keys].sort(),
       [...expected.keys()].sort(),
@@ -472,7 +508,7 @@ if (process.argv.includes("--built")) {
     );
   }
   console.log(
-    "Built research checks passed: 224 unique public cards in each language, canonical topic labels, Games 66 / Shooters 53, and base-aware JSON downloads.",
+    `Built research checks passed: ${english.length} unique public cards in each language, canonical topic labels, topic counts, and base-aware JSON downloads.`,
   );
 }
 

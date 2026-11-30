@@ -2,6 +2,10 @@ import { url } from "../../content/site";
 import type { LearningMedia } from "../../src/data/learningMedia";
 import type { LearningPath } from "../../src/data/learningTypes";
 import type { Locale } from "../../content/locale";
+import {
+  isThreejsaiReference,
+  type OriginalGameLink,
+} from "../../content/models";
 import { GameCard } from "./game-card";
 
 export function ExampleCard({
@@ -9,12 +13,15 @@ export function ExampleCard({
   compact = false,
   media,
   descriptionLanguage,
+  gameLink,
 }: {
   game: LearningPath;
   compact?: boolean;
   media?: LearningMedia;
   descriptionLanguage?: Locale;
+  gameLink?: OriginalGameLink;
 }) {
+  const linkOnly = isThreejsaiReference(game);
   return (
     <GameCard
       contentKey={`${game.category === "foundation" ? "foundation" : "example"}:${game.id}`}
@@ -25,14 +32,20 @@ export function ExampleCard({
       track={game.track}
       engine={game.engine}
       demo={game.demo}
-      recordUrl={url.example(game.id)}
-      sourceUrl={game.source.url}
+      gameLink={gameLink}
+      recordUrl={linkOnly ? undefined : url.example(game.id)}
+      sourceUrl={linkOnly ? undefined : game.source.url}
       media={media}
       compact={compact}
-      extraLink={{
-        label: compact ? "Build story" : game.tutorial.label,
-        url: game.tutorial.url,
-      }}
+      linkOnly={linkOnly}
+      extraLink={
+        linkOnly
+          ? undefined
+          : {
+              label: compact ? "Build story" : game.tutorial.label,
+              url: game.tutorial.url,
+            }
+      }
     />
   );
 }

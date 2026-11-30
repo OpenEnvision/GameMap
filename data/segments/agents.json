@@ -104,34 +104,6 @@
     "verified": "2026-10-18"
   },
   {
-    "id": "deepseek-agent-integrations",
-    "name": "DeepSeek · Agent Integrations",
-    "category": "agents",
-    "type": "docs",
-    "collection": "reference",
-    "summary": "Official guidance for using DeepSeek as a model backend within agent harnesses such as Claude Code.",
-    "detail": "The Anthropic API compatibility layer connects DeepSeek to existing tool loops. The harness handles files, tests, and engine connections. The guide supports ordinary tool calls but ignores the server-side mcp_servers field and does not support MCP-specific content blocks. Client-side MCP tools therefore remain the harness's responsibility; API compatibility does not establish complete feature parity.",
-    "url": "https://api-docs.deepseek.com/guides/anthropic_api/",
-    "tags": [
-      "DeepSeek",
-      "Model backend",
-      "Harness",
-      "API compatibility",
-      "Scope"
-    ],
-    "stages": [
-      "plan",
-      "code",
-      "test"
-    ],
-    "dimensions": [
-      "2d",
-      "3d",
-      "world"
-    ],
-    "verified": "2026-10-18"
-  },
-  {
     "id": "opencode",
     "name": "OpenCode",
     "category": "agents",

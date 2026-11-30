@@ -3,6 +3,7 @@ import { Link, SourceLanguage, useSiteI18n } from "../lib/i18n";
 import { publicAsset } from "../lib/catalog";
 import type { LearningMedia } from "../../src/data/learningMedia";
 import { chineseMessages, type Locale } from "../../content/locale";
+import type { OriginalGameLink } from "../../content/models";
 import { RatingSummary } from "./community";
 
 const accessLabels = {
@@ -21,11 +22,13 @@ export function GameCard({
   track,
   engine,
   demo,
+  gameLink,
   recordUrl,
   sourceUrl,
   media,
   extraLink,
   compact = false,
+  linkOnly = false,
 }: {
   contentKey: string;
   id?: string;
@@ -35,22 +38,34 @@ export function GameCard({
   track: "2d" | "3d";
   engine: string;
   demo: { url: string; kind: "playable" | "download" | "source" | "reference" };
+  gameLink?: OriginalGameLink;
   recordUrl?: string;
   sourceUrl?: string;
   media?: Pick<LearningMedia, "src" | "alt" | "width" | "height">;
   extraLink?: { label: string; url: string };
   compact?: boolean;
+  linkOnly?: boolean;
 }) {
   const { t, locale } = useSiteI18n();
   const [failedImage, setFailedImage] = useState<string>();
   const image = media?.src === failedImage ? undefined : media;
-  const referenceOnly = demo.kind === "reference";
+  const access = gameLink ?? demo;
+  const direct = Boolean(gameLink) || linkOnly;
+  const caseUrl = direct ? undefined : recordUrl;
+  const showAccessLink = !direct && !image;
+  const showSource =
+    !linkOnly && sourceUrl && (sourceUrl !== access.url || (!direct && image));
+  const showExtra =
+    !linkOnly &&
+    extraLink &&
+    (!direct || (extraLink.url !== access.url && extraLink.url !== sourceUrl));
+  const referenceOnly = access.kind === "reference";
   const accessAction = t(
     referenceOnly
       ? "View project"
-      : demo.kind === "source"
+      : access.kind === "source"
         ? "View source"
-        : demo.kind === "playable"
+        : access.kind === "playable"
           ? "Play the game"
           : "Get the game",
   );
@@ -67,21 +82,22 @@ export function GameCard({
       id={id}
       data-content-ref={contentKey}
       data-game-track={track}
-      data-access-kind={demo.kind}
+      data-access-kind={access.kind}
+      data-direct-link={direct || undefined}
       data-cover-kind={image ? "gameplay" : undefined}
     >
       {image && (
         <a
           className="example-image"
-          href={demo.url}
+          href={access.url}
           target="_blank"
           rel="noreferrer"
           aria-label={t(
             referenceOnly
               ? "View project reference for {title}"
-              : demo.kind === "source"
+              : access.kind === "source"
                 ? "View source for {title}"
-                : demo.kind === "playable"
+                : access.kind === "playable"
                   ? "Play {title}"
                   : "Download {title}",
             { title },
@@ -112,54 +128,58 @@ export function GameCard({
             </span>{" "}
             <SourceLanguage english={descriptionLanguage === "en"} />
           </span>{" "}
-          <span className="card-access" data-access={demo.kind}>
-            {t(accessLabels[demo.kind])}
+          <span className="card-access" data-access={access.kind}>
+            {t(accessLabels[access.kind])}
           </span>
         </div>
         <h3>
-          <a href={demo.url} target="_blank" rel="noreferrer">
+          <a href={access.url} target="_blank" rel="noreferrer">
             {title}
           </a>
         </h3>
         <p lang={descriptionLanguage === "en" ? "en" : undefined}>
           {description}
         </p>
-        {recordUrl && (
-          <RatingSummary gameKey={contentKey} recordUrl={recordUrl} />
+        {caseUrl && <RatingSummary gameKey={contentKey} recordUrl={caseUrl} />}
+        {(showAccessLink || caseUrl || showSource || showExtra) && (
+          <div className="example-links">
+            {showAccessLink && (
+              <a
+                className="example-access-link"
+                href={access.url}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {accessAction}
+              </a>
+            )}
+            {caseUrl && (
+              <Link className="example-record-link" to={caseUrl} reloadDocument>
+                {t("Complete record")}
+              </Link>
+            )}
+            {showSource && (
+              <a href={sourceUrl} target="_blank" rel="noreferrer">
+                {t(
+                  demo.kind === "reference"
+                    ? "Project reference"
+                    : "Project source",
+                )}
+              </a>
+            )}
+            {showExtra && (
+              <a
+                href={extraLink.url}
+                target="_blank"
+                rel="noreferrer"
+                title={t(extraLink.label)}
+                lang={extraEnglish ? "en" : undefined}
+              >
+                {t(extraLink.label)}
+              </a>
+            )}
+          </div>
         )}
-        <div className="example-links">
-          {!image && (
-            <a
-              className="example-access-link"
-              href={demo.url}
-              target="_blank"
-              rel="noreferrer"
-            >
-              {accessAction}
-            </a>
-          )}
-          {recordUrl && (
-            <Link className="example-record-link" to={recordUrl} reloadDocument>
-              {t("Complete record")}
-            </Link>
-          )}
-          {sourceUrl && (image || sourceUrl !== demo.url) && (
-            <a href={sourceUrl} target="_blank" rel="noreferrer">
-              {t(referenceOnly ? "Project reference" : "Project source")}
-            </a>
-          )}
-          {extraLink && (
-            <a
-              href={extraLink.url}
-              target="_blank"
-              rel="noreferrer"
-              title={t(extraLink.label)}
-              lang={extraEnglish ? "en" : undefined}
-            >
-              {t(extraLink.label)}
-            </a>
-          )}
-        </div>
       </div>
     </article>
   );

@@ -1,6 +1,6 @@
 # Optimization, Documentation, Packaging, and Release
 
-Sources: [Optimization](https://book.leveldesignbook.com/process/env-art/optimization), [Release](https://book.leveldesignbook.com/process/release). Adapted and reorganized under CC BY-NC-SA 4.0. Engine commands, platform examples, and numerical budgets in the source are version-dependent; verify them for the actual project.
+A hitch near a doorway can alter the outcome of a timed navigation task. Keep the build, camera path and machine fixed, capture frame times across the transition, and identify the first visit separately from repeat visits. A single mean frame rate conceals both the hitch and its location.
 
 ## 1. Plan feasibility early; optimize from evidence
 
@@ -179,3 +179,7 @@ Audience size is not a direct quality metric. The source explicitly values small
 ## Deliverable
 
 A measured performance report where applicable, a reproducible package, a clean-install result, and a release page that accurately represents the project. If publishing is not authorized, prepare the package and instructions without posting anything publicly.
+
+## Sources and attribution
+
+Sources: [Optimization](https://book.leveldesignbook.com/process/env-art/optimization), [Release](https://book.leveldesignbook.com/process/release). Adapted and reorganized under CC BY-NC-SA 4.0. Engine commands, platform examples, and numerical budgets in the source are version-dependent; verify them for the actual project.

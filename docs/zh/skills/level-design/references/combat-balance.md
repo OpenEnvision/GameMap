@@ -1,6 +1,6 @@
 # 战斗、敌人职责、遭遇、掩体与地图平衡
 
-来源：[战斗](https://book.leveldesignbook.com/process/combat)、[敌人设计](https://book.leveldesignbook.com/process/combat/enemy)、[遭遇](https://book.leveldesignbook.com/process/combat/encounter)、[掩体](https://book.leveldesignbook.com/process/combat/cover)、[地图平衡](https://book.leveldesignbook.com/process/combat/balance)。依据 CC BY-NC-SA 4.0 改编与重组。
+两种控制策略的胜率可能相同，遇到的问题却很不一样。一种可能在抵达掩体前就损失大半生命值，另一种则可能大部分时间都待在掩体后。比较地图时，应记录初始装备和出生点分配，先查看交战过程，再解释最终胜场数。
 
 ## 1. 区分系统设计与遭遇设计
 
@@ -175,3 +175,7 @@
 ## 交付物
 
 提供遭遇或地图假设、带注释的关系、已有的实测时间／状态，以及一项带后续测试的优先改动。不要仅凭平面图或单场对局就声称“已平衡”。
+
+## 来源与署名
+
+来源：[战斗](https://book.leveldesignbook.com/process/combat)、[敌人设计](https://book.leveldesignbook.com/process/combat/enemy)、[遭遇](https://book.leveldesignbook.com/process/combat/encounter)、[掩体](https://book.leveldesignbook.com/process/combat/cover)、[地图平衡](https://book.leveldesignbook.com/process/combat/balance)。依据 CC BY-NC-SA 4.0 改编与重组。

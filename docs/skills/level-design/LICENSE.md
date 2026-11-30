@@ -1,6 +1,6 @@
 # Attribution, License, and Adaptation Notice
 
-This directory adapts, condenses, and reorganizes [The Level Design Book](https://book.leveldesignbook.com/) into an English operational skill. It adds task routing, checklists, proposed workflows, and templates. GameMap maintains this independent adaptation.
+This directory adapts, condenses, and reorganizes [The Level Design Book](https://book.leveldesignbook.com/) into an English operational skill. It adds task routing, checklists, proposed workflows, and templates. GameMap maintains this adaptation and contributed the game AI study examples and observation forms in the English and Chinese editions.
 
 - Founder, primary author/editor: **Robert Yang**.
 - Contributors include **Andrew Yoder**. See [About this book / authors](https://book.leveldesignbook.com/appendix/about) and individual source pages for full attribution.

@@ -1,3 +1,3 @@
-# Generation jobs, artifact delivery, and asset acquisition
+# From a generation request to an asset you can inspect
 
-This document has moved to [Generation jobs, artifact delivery, and asset acquisition](./docs/assets/generation-delivery.md).
+This document has moved to [From a generation request to an asset you can inspect](./docs/assets/generation-delivery.md).

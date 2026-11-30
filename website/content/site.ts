@@ -148,8 +148,7 @@ export const detailRoutes = [
     module: "routes/content.tsx",
   },
 ] as const;
-export const systemRoutes = [
-  { id: "document", path: "/docs/*", module: "routes/docs.tsx" },
+export const searchIndexRoutes = [
   {
     id: "search-index",
     path: "/search-index.json",
@@ -160,6 +159,15 @@ export const systemRoutes = [
     path: "/docs-search-index.json",
     module: "routes/search-index.ts",
   },
+  {
+    id: "search-quick-index",
+    path: "/search-quick-index.json",
+    module: "routes/search-index.ts",
+  },
+] as const;
+export const systemRoutes = [
+  { id: "document", path: "/docs/*", module: "routes/docs.tsx" },
+  ...searchIndexRoutes,
   { id: "not-found", path: "*", module: "routes/not-found.tsx" },
 ] as const;
 export const navigation = Object.entries(pages)
