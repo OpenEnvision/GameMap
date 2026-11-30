@@ -118,6 +118,16 @@ assert.deepEqual(
   "Every learning-hub UI message needs a Chinese translation",
 );
 
+const docsLayoutSource = await readFile(
+  resolve(root, "website/app/lib/docs.tsx"),
+  "utf8",
+);
+assert.match(
+  docsLayoutSource,
+  /\$id\s*:\s*`docs:\$\{locale\}`/,
+  "DocumentationLayout must assign a locale-scoped $id to the Fumadocs page tree so EN/ZH switches refresh the sidebar",
+);
+
 if (process.argv.includes("--built")) {
   const manifest = JSON.parse(
     await readFile(resolve(root, "dist/site-manifest.json"), "utf8"),
@@ -308,10 +318,19 @@ if (process.argv.includes("--built")) {
         path(hrefFor(locale, articleSlug)),
         `${page}: the current leaf must identify the actual article`,
       );
+    } else {
+      assert.equal(
+        attributes(navLinks[0])["aria-current"],
+        "page",
+        `${page}: document home link must be current on the Learn hub`,
+      );
     }
   };
-  for (const locale of ["en", "zh"]) {
-    const page = locale === "en" ? "docs/" : "docs/zh/";
+  for (const [locale, page] of [
+    ["en", "docs/"],
+    ["zh", "docs/zh/"],
+    ["zh", "zh/docs/"],
+  ]) {
     const { nodes } = parsePage(
       await readFile(resolve(root, "dist", page, "index.html"), "utf8"),
     );
