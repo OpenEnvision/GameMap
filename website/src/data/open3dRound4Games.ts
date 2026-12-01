@@ -109,10 +109,10 @@ export const open3dRound4Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Gravity Game JS",
-      "url": "https://github.com/b4rtaz/gravity-game-js",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Gravity Game JS",
+      "url": "https://n4no.com/projects/gravity/",
+      "note": "The release linked by the author's README loaded and rendered the active satellite mission in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",

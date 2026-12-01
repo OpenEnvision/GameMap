@@ -1999,10 +1999,10 @@ export const itch3dGames: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View the supplied source reference",
-      "url": "https://github.com/gre/js13k-2017",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play AMAZ3D",
+      "url": "https://greweb.itch.io/amaz3d",
+      "note": "The creator's embedded itch.io build loaded and rendered the active puzzle in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied project/source reference",

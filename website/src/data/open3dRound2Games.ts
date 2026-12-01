@@ -559,10 +559,10 @@ export const open3dRound2Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Endless Runner (remarkablegames)",
-      "url": "https://github.com/remarkablegames/endless-runner",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Endless Runner",
+      "url": "https://remarkablegames.org/endless-runner/",
+      "note": "The web build linked in the author's README loaded and rendered an active run in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
