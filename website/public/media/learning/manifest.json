@@ -980,6 +980,19 @@
       "sha256": "65fa29855892c51a9aa6b9b1268bd79c22bd2de028df9f5feef7b3af13c0a05c"
     },
     {
+      "id": "jam-wild-fishing-gwj41",
+      "src": "media/learning/jam-wild-fishing-gwj41.webp",
+      "alt": "Pixel-art angler sits in a boat with a fishing hook over the water; the cash and depth meter are visible.",
+      "caption": "The playable Coast fishing stage in Wild-Fishing, before casting the hook.",
+      "sourceUrl": "https://clarkthylord.itch.io/wild-fishing",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T12:15:59.216Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 25538,
+      "sha256": "ed519544d66149d89247630132363b0e6ec8fdccf968f1b1e998192fd9374652"
+    },
+    {
       "id": "jam-stars-exhumed-gwj57",
       "src": "media/learning/jam-stars-exhumed-gwj57.webp",
       "alt": "Glowing meteors hang above a mountainous horizon, with a constellation card and spell slots beside the aiming reticle.",
@@ -1489,6 +1502,19 @@
       "sha256": "dcefd6e14344a377f498ee8d86c6f39e57ce5a1e60ea1efa60f5ce96dc076e25"
     },
     {
+      "id": "jam-omens-ascent",
+      "src": "media/learning/jam-omens-ascent.webp",
+      "alt": "A pixel-art player stands on an orange forest platform with three hearts, an enemy counter and control hints.",
+      "caption": "Omen’s Ascent gameplay in the opening forest arena.",
+      "sourceUrl": "https://kodzukye.itch.io/omens-ascent",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T07:50:13.849Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 33306,
+      "sha256": "b7b2a55556d4a62c8faaf3f4fae03d9fa5e80f8e60c05ec750fe82a12575c079"
+    },
+    {
       "id": "jam-grounded",
       "src": "media/learning/jam-grounded.webp",
       "alt": "A pixel character stands in a kitchen beside a refrigerator and stove, beneath a clock and progress indicator.",
@@ -1570,6 +1596,19 @@
       "height": 720,
       "bytes": 73070,
       "sha256": "eeff9175beda69830b648ea72f577d280be09bd7e9ad3e31ea232d50b6ce6d1b"
+    },
+    {
+      "id": "jam-the-clicking-hour",
+      "src": "media/learning/jam-the-clicking-hour.webp",
+      "alt": "A drink approaches a neon-lit game grid, with order icons at the top and three hearts below.",
+      "caption": "The Clicking Hour gameplay after the introductory instructions.",
+      "sourceUrl": "https://flamasar.itch.io/the-clicking-hour-opening-time",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:08:21.361Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 177872,
+      "sha256": "253950c4c8c687402cb0e48f52a29e0d31568f2db08a795d2676b0d74d528059"
     },
     {
       "id": "jam-turbulent-tinctures",
@@ -2192,6 +2231,19 @@
       "sha256": "afe2d5a78041075988f8ea9917311d8ed73038bdff97572b01daf1f2aa3a2ecd"
     },
     {
+      "id": "jam-operation-spin",
+      "src": "media/learning/jam-operation-spin.webp",
+      "alt": "A quadcopter beneath a tiled ceiling, with a mode indicator and instrument meters in the corners.",
+      "caption": "Operation Spin gameplay in the opening level.",
+      "sourceUrl": "https://apmds.itch.io/operation-spin",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T07:42:35.844Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 61842,
+      "sha256": "c209aedb3ce228a0e3ee7f3bfb0be8e33cbc64414d4eb7b74f214f9bf9e8c4f4"
+    },
+    {
       "id": "jam-autumn-preserves",
       "src": "media/learning/jam-autumn-preserves.webp",
       "alt": "A pixel character stands among autumn orchard trees with fruit markers, while energy, money, day, and harvest information appear above.",
@@ -2648,6 +2700,20 @@
       "height": 720,
       "bytes": 45932,
       "sha256": "431973bfc56d6cfe9193fe0ee3131dab492875973a423fd6fd6c03b1ae0e0938"
+    },
+    {
+      "id": "jam-mousewheel",
+      "src": "media/learning/jam-mousewheel.webp",
+      "alt": "A bright yellow loop winds around pixel-art creatures in a stone arena with two meters in the corner.",
+      "caption": "Creator-published gameplay: A loop and a ×1 combo marker are visible on the Mousewheel playfield.",
+      "sourceUrl": "https://blendy.itch.io/mousewheel",
+      "origin": "creator-screenshot",
+      "reviewedAt": "2026-11-20",
+      "originalImageUrl": "https://img.itch.zone/aW1hZ2UvMzc4MDgzMS8yMjU4MDYzMC5wbmc=/original/06x0Ef.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 56022,
+      "sha256": "6fe21be121a4f6ece0c1d7b36914d86c13482f13bce8be44a7597e7ec8f7e388"
     },
     {
       "id": "jam-froglet-frenzy",
@@ -3794,6 +3860,19 @@
       "height": 720,
       "bytes": 52834,
       "sha256": "bdc7b0345853a32668fb792ace9b481364d1e05da445d25c4886dc7bb6d61144"
+    },
+    {
+      "id": "jam-automnia",
+      "src": "media/learning/jam-automnia.webp",
+      "alt": "A hand of cards is dealt beneath an autumn board with mushroom-shaped buildings and a 0/25 counter.",
+      "caption": "Automnia gameplay on the opening autumn board.",
+      "sourceUrl": "https://saltyn.itch.io/automnia",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:08:24.303Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 82780,
+      "sha256": "8d079738f3176780824d6d907f3a646199d21ec381957abae266385250a1a2e9"
     },
     {
       "id": "jam-haunted-circuits",
@@ -5338,6 +5417,19 @@
       "sha256": "26d83b49b27d0c39f02e8298c12b9902469b2573ac65162e1a1d27fe8a770211"
     },
     {
+      "id": "jam-cattle-quest",
+      "src": "media/learning/jam-cattle-quest.webp",
+      "alt": "A first-person plunger faces spotted cows on a wooden platform, with the cow-lives and moles counters visible.",
+      "caption": "Cattle Quest gameplay as rendered in the creator’s browser build.",
+      "sourceUrl": "https://carlos-michael.itch.io/moo",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T07:30:53.971Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 54436,
+      "sha256": "636c0922d921fb610a7f65520435d3c40a2767c54c055d0509c4eb273a7d065b"
+    },
+    {
       "id": "jam-collaboration-brothers-adventure",
       "src": "media/learning/jam-collaboration-brothers-adventure.webp",
       "alt": "Small green and blue characters occupy separate ledges inside a dark pixel cave, with a countdown timer at the top.",
@@ -5584,6 +5676,19 @@
       "sha256": "aa7306f0db92f495d41ca1dd7920be7c1c8838461644792f42d39b8bf64a9477"
     },
     {
+      "id": "jam-spacecraft",
+      "src": "media/learning/jam-spacecraft.webp",
+      "alt": "A white spherical probe in the right lane of a raised blue track curving above the Moon.",
+      "caption": "The Sputnik probe traverses the Moon track in the opening mission of the original competition build.",
+      "sourceUrl": "https://play.js13kgames.com/spacecraft/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T15:16:36.504Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 14614,
+      "sha256": "25967491f852b7c62938e6929e5c9f8020c6c50423bae879643559392a91a9ff"
+    },
+    {
       "id": "jam-raven",
       "src": "media/learning/jam-raven.webp",
       "alt": "A small character stands in a cyan-lit tiled room beside a larger teal chamber bounded by purple walls.",
@@ -5663,6 +5768,45 @@
       "sha256": "62ef19250b12f84a5d49cd6c182ebfd31fa47908d55b0ec2b67756017619366e"
     },
     {
+      "id": "open3d-arcade-3d",
+      "src": "media/learning/open3d-arcade-3d.webp",
+      "alt": "A third-person character stands near a city intersection with colorful cars, tall buildings, inventory and a minimap.",
+      "caption": "Tiny Planet gameplay from the Arcade 3D collection.",
+      "sourceUrl": "https://webgl-games.github.io/arcade-3d/tiny-planet.html",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T07:12:56.077Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 64904,
+      "sha256": "0a0168fce4a8d9f9c3f255750b17927b10e9ac7192941df7131020710ea3c346"
+    },
+    {
+      "id": "open3d-claude-bandicoot",
+      "src": "media/learning/open3d-claude-bandicoot.webp",
+      "alt": "An orange platformer character leaps above a lane beside collectibles, with crate and lives counters at the top.",
+      "caption": "Claude Bandicoot 2.0 gameplay during a jump in the first loop.",
+      "sourceUrl": "https://atiqur-rahman-pro.github.io/claude-bandicoot/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T07:20:00.026Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 26020,
+      "sha256": "dd50917754a04bb6ac7b4c92cb6a958efd42e390d0274a36bb142bb1f02dc26c"
+    },
+    {
+      "id": "open3d-house-arkanum",
+      "src": "media/learning/open3d-house-arkanum.webp",
+      "alt": "A ghost in a dark teal stone chamber beneath the Banish Progress and Stability indicators.",
+      "caption": "The Infinite Loop puzzle room in House Arkanum, with the apparition and its banish and stability indicators.",
+      "sourceUrl": "https://house-arkanum.vercel.app/room/loop",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T13:54:43.209Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 16934,
+      "sha256": "c9dbfc4b996d9e04021008479be5a5034bde6a123b2e17212fb6c1b9d2499846"
+    },
+    {
       "id": "open3d-langenium",
       "src": "media/learning/open3d-langenium.webp",
       "alt": "A hovercraft flies over reflective water with a compass, altitude, airspeed and touch flight controls.",
@@ -5675,6 +5819,19 @@
       "height": 720,
       "bytes": 87384,
       "sha256": "a56cb208f197e8ee4b98cfaced4e67cb10c36df9c105991a2f160d3eefc7536f"
+    },
+    {
+      "id": "open3d-liminal",
+      "src": "media/learning/open3d-liminal.webp",
+      "alt": "A first-person view down a yellow corridor with the Day 1 objective and status HUD.",
+      "caption": "The Backrooms level in LIMINAL.",
+      "sourceUrl": "https://liminal-tau.vercel.app/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:09:36.344Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 13734,
+      "sha256": "e65579043a2bcca3ad698292f06cce8520847bc8155693084fc5dcc09e120b37"
     },
     {
       "id": "open3d-the-soul-foundry",
@@ -5705,6 +5862,19 @@
       "sha256": "6bbf24a3c2a5f8def0038fca4f45a1db746ed0b72e7284a25135edb157c77ec5"
     },
     {
+      "id": "open3d-404-race",
+      "src": "media/learning/open3d-404-race.webp",
+      "alt": "Small droid racers circle a green marker between colored spherical obstacles, with an on-screen counter and keyboard indicator.",
+      "caption": "404 Race gameplay in the first race.",
+      "sourceUrl": "https://play.js13kgames.com/404-race/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T07:57:10.215Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 24322,
+      "sha256": "f2323389aacede409324ea4e10cfa8524ba1ef379d9ed0bbb1baca4bd45fa42d"
+    },
+    {
       "id": "open3d-invaders",
       "src": "media/learning/open3d-invaders.webp",
       "alt": "A first-person orange weapon faces a formation of hovering enemies and an explosion, with lives and score counters.",
@@ -5731,6 +5901,19 @@
       "height": 720,
       "bytes": 17780,
       "sha256": "5c1a99f539525d585de582a10b097b7d0d1d4b5b203d5605d2b45c8abc47bda5"
+    },
+    {
+      "id": "open3d-scriptfox13k",
+      "src": "media/learning/open3d-scriptfox13k.webp",
+      "alt": "A blue and red spacecraft and its shadow over green polygonal ground, with a red-centred flying object ahead.",
+      "caption": "Active flight in ScriptFox13k. The ship flies low over green terrain toward a flying object.",
+      "sourceUrl": "https://play.js13kgames.com/scriptfox13k/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T14:17:43.251Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 11122,
+      "sha256": "76a3bd662a1d1c0f3b655adfe13b3181ea8826eb0ef61da802cbd54623e7f86a"
     },
     {
       "id": "open3d-the-adventures-of-captain-callisto",
@@ -6573,6 +6756,20 @@
       "sha256": "e6c5a13d1550c639fccd1e1fa2a6988d7cf323cde5376aad2e84572e433de2c0"
     },
     {
+      "id": "open3d-mineclonia",
+      "src": "media/learning/open3d-mineclonia.webp",
+      "alt": "A bright blue river winds around grassy block banks and thick tree trunks in Mineclonia's dark forest.",
+      "caption": "Creator-published screenshot from the official Mineclonia Wiki. It shows naturally generated river water in the Valleys map generator. Image rights remain with the original creator and respective rights holders.",
+      "sourceUrl": "https://mineclonia.codeberg.page/wiki/exclusives/river-water.html",
+      "origin": "creator-screenshot",
+      "reviewedAt": "2026-11-29",
+      "originalImageUrl": "https://mineclonia.codeberg.page/wiki/_images/river-water-valleys.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 117176,
+      "sha256": "77fba3809a741ae1896b6af55d6263f4592c319483bd03e78f0ec36229cebd80"
+    },
+    {
       "id": "open3d-neverball-neverputt",
       "src": "media/learning/open3d-neverball-neverputt.webp",
       "alt": "Neverball gameplay with a rolling ball and collectible coins on a raised green course, plus timer and coin counters.",
@@ -6993,6 +7190,19 @@
       "sha256": "f675be1ac68c495726236c1ed6cb8738f479117c87d9c8966213f83d65761803"
     },
     {
+      "id": "open3d-endless-runner-remarkablegames",
+      "src": "media/learning/open3d-endless-runner-remarkablegames.webp",
+      "alt": "A cyan runner block approaches orange obstacles on a three-lane track.",
+      "caption": "Gameplay in Endless Runner with the distance counter at 47 meters.",
+      "sourceUrl": "https://remarkablegames.org/endless-runner/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:21:17.918Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 10266,
+      "sha256": "eff275d6ec72037ddec235e8335d8a5877a75acc8d6904f62dc4990a93f7af0c"
+    },
+    {
       "id": "open3d-stellar-abyss-echoes-of-exile",
       "src": "media/learning/open3d-stellar-abyss-echoes-of-exile.webp",
       "alt": "A spacecraft flies among asteroids in a dark star field with mission text, a central reticle and ship-status readouts.",
@@ -7005,6 +7215,20 @@
       "height": 720,
       "bytes": 15504,
       "sha256": "54f8441aaf2870257b462d1419f9a31a92ff688166d9fffbb6b66a2f0bc5e7bc"
+    },
+    {
+      "id": "open3d-survival-game-cptnope",
+      "src": "media/learning/open3d-survival-game-cptnope.webp",
+      "alt": "A deer stands among low-poly trees in the rain, with the first-tool objective, compass, and survival HUD visible.",
+      "caption": "Creator-published gameplay screenshot from Jeremy Anderson’s development retrospective. Day-one exploration in The Wilds shows the first-tool objective and a rainy forest. Image rights remain with the original creator and respective rights holders.",
+      "sourceUrl": "https://jeremyanderson.tech/vibe-coding-a-babylon-js-survival-game/",
+      "origin": "creator-screenshot",
+      "reviewedAt": "2026-11-22",
+      "originalImageUrl": "https://jeremyanderson.tech/wp-content/uploads/2026/11/babylon-js-survival-game.webp",
+      "width": 1280,
+      "height": 720,
+      "bytes": 51638,
+      "sha256": "6bf1e427dc9c1df0a87589944dd298e7d99c8b2d3d5875602c93adba93597696"
     },
     {
       "id": "open3d-moon-rider",
@@ -7483,6 +7707,20 @@
       "sha256": "312405dfbbc945fd87fc31d9ed23c782040ae444a6c1c952a4c6dda8c94a5a04"
     },
     {
+      "id": "open3d-quota-qrunch",
+      "src": "media/learning/open3d-quota-qrunch.webp",
+      "alt": "A first-person player holds a parcel facing the deposit marker under a timer and a one-of-five counter.",
+      "caption": "Creator-published gameplay screenshot. The player carries a parcel toward the deposit marker in Quota Qrunch. Image rights remain with the original creator.",
+      "sourceUrl": "https://ldjam.com/events/ludum-dare/50/quota-qrunch",
+      "origin": "creator-screenshot",
+      "reviewedAt": "2026-11-21",
+      "originalImageUrl": "https://static.ldjam.com/raw/ecb/32/z/4ba4b.gif",
+      "width": 1280,
+      "height": 720,
+      "bytes": 36306,
+      "sha256": "88c95d50a9fe33b4686bce316856f8fb38f25b559f3b6588a7f31cc5f5dc86d6"
+    },
+    {
       "id": "open3d-blackout-facility",
       "src": "media/learning/open3d-blackout-facility.webp",
       "alt": "A first-person reticle faces the dark generator room beside a glowing yellow objective marker.",
@@ -7917,6 +8155,32 @@
       "sha256": "222565fb18b65bc27465ea57c29bfd9aeb19240ccd49f10e5c573b63c28925b6"
     },
     {
+      "id": "open3d-knights-of-acre",
+      "src": "media/learning/open3d-knights-of-acre.webp",
+      "alt": "Two mounted figures in a low-poly desert with the current in-game assignment visible.",
+      "caption": "The active desert scene in Knights of Acre.",
+      "sourceUrl": "https://tamats.com/games/xiii/compo/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T10:11:07.109Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 21662,
+      "sha256": "842baaf2dffbca4407081923ad986e0e6dd7af3f5c8e1c5023f276c36dfa1799"
+    },
+    {
+      "id": "open3d-mawlight",
+      "src": "media/learning/open3d-mawlight.webp",
+      "alt": "A grayscale outlined city with markers, a Reach Beacon objective and health and experience counters.",
+      "caption": "MawLight gameplay after closing the controls panel.",
+      "sourceUrl": "https://play.js13kgames.com/mawlight/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:07:55.525Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 35468,
+      "sha256": "9c9fd91118da52e75c0e0bbd69a56facd21562643dc2ba6ead534d24e0de995d"
+    },
+    {
       "id": "open3d-the-city-without-that-number",
       "src": "media/learning/open3d-the-city-without-that-number.webp",
       "alt": "Buildings occupy a grassy city grid with construction tool icons and confirm/cancel controls.",
@@ -7945,6 +8209,19 @@
       "sha256": "2e47c072c9a41424a24c45e3cb9e6fc7b3eedcf42dcfd94161fd5e1183c4d8d9"
     },
     {
+      "id": "open3d-whiskers-witch-adventure",
+      "src": "media/learning/open3d-whiskers-witch-adventure.webp",
+      "alt": "A black cat faces a glowing purple orb in a grassy 3D area beneath floating rocks, with a witch counter and heart HUD.",
+      "caption": "Whiskers Witch Adventure gameplay in the opening area, with the cat facing a glowing purple orb.",
+      "sourceUrl": "https://play.js13kgames.com/whiskers-witch-adventure/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T06:42:31.340Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 31016,
+      "sha256": "28c63c187ca399d539ab17c418b6f0b1b3a43c1ad384882ee51cd1c6191ef09b"
+    },
+    {
       "id": "open3d-neotrap",
       "src": "media/learning/open3d-neotrap.webp",
       "alt": "A pink cube travels along a bordered track, with score 1350 and movement instructions visible.",
@@ -7957,6 +8234,32 @@
       "height": 720,
       "bytes": 24178,
       "sha256": "31cf5bafe24821a72e64d2dcfc817501ea60d0eea989e792cd9edeffeb5a169f"
+    },
+    {
+      "id": "open3d-nexus-arena-the-last-earth-sport",
+      "src": "media/learning/open3d-nexus-arena-the-last-earth-sport.webp",
+      "alt": "A glowing hexagonal arena with colored pucks and a Your Turn prompt.",
+      "caption": "The first turn on the Nexus Arena board.",
+      "sourceUrl": "https://lvmorap.github.io/nexus-arena/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:25:01.356Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 20886,
+      "sha256": "58f1bd163c93e5765835939bb5b249ab7871bbde9afb0920f75d194ae61d8018"
+    },
+    {
+      "id": "open3d-endless-death",
+      "src": "media/learning/open3d-endless-death.webp",
+      "alt": "A circular flashlight beam lights red walls in a dark maze beside health, battery and objective counters.",
+      "caption": "A flashlight reveals the active maze in the desktop mode of Dongyun Shin's original competition build.",
+      "sourceUrl": "https://play.js13kgames.com/endless-death/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T15:20:26.250Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 14042,
+      "sha256": "0c8d71fcc408ec9231e69b88c619c20878bd2ebcc2fed0077e26176a22ead2e6"
     },
     {
       "id": "open3d-3d-sledding",
@@ -8629,6 +8932,19 @@
       "height": 720,
       "bytes": 38136,
       "sha256": "ec35f23df428fd217eab8e241a3b332a509229c2b4a63cbbf546e7a6e20a77da"
+    },
+    {
+      "id": "open3d-bones-collector",
+      "src": "media/learning/open3d-bones-collector.webp",
+      "alt": "A small skull on a stone-tiled floor above four counters for bones, arms, legs and chest parts.",
+      "caption": "The playable scene in the author's Bone Collector web release, with the skull character and body-part inventory.",
+      "sourceUrl": "https://html-classic.itch.zone/html/6420737/index.html?v=1783455634",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T14:40:51.705Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 177760,
+      "sha256": "8232b5212b124fd88b9f4da0430711d50220c97ed8a745dd497f7a98165f228c"
     },
     {
       "id": "open3d-cannon-smash",
@@ -9457,6 +9773,19 @@
       "sha256": "f52c15a8fef8dae43e63842b1ea29643632d3cda1455ed1b3c304f3c99db5bec"
     },
     {
+      "id": "itch3d-g094",
+      "src": "media/learning/itch3d-g094.webp",
+      "alt": "A blue and white three-dimensional maze after rotation, with the in-game counter visible.",
+      "caption": "The active AMAZ3D maze after rotating it in the author's embedded release.",
+      "sourceUrl": "https://greweb.itch.io/amaz3d",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:58:22.801Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 7266,
+      "sha256": "15bddb5bc11d9031bd8f0b37d5c1cc34f91e6d8f47bf6de5d86fa1e0809b6129"
+    },
+    {
       "id": "itch3d-g098",
       "origin": "creator-screenshot",
       "sourceUrl": "https://varunramesh.itch.io/blue-screen",
@@ -9581,6 +9910,19 @@
       "height": 720,
       "bytes": 147668,
       "sha256": "32a780f4c71edae94cda721d165d591a89cd614b0f1cd6b1715c55a2e594dbde"
+    },
+    {
+      "id": "open3d-gravity-game-js",
+      "src": "media/learning/open3d-gravity-game-js.webp",
+      "alt": "A starfield with an orbit trace and the current speed and engine indicators.",
+      "caption": "The rendered Stop the satellite mission in Gravity Game JS.",
+      "sourceUrl": "https://n4no.com/projects/gravity/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T10:14:30.716Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 16338,
+      "sha256": "c85fd473278b3e91671a238e05f09e72245d092b5c8c6167f83438f286b813c2"
     },
     {
       "id": "open3d-sandy-s-table-quest-3d",
@@ -10617,6 +10959,19 @@
       "sha256": "c41c002a6bbd11c17f12553891e228701da8e4930ff59f9004a810fc3b856ce6"
     },
     {
+      "id": "open3d-shuttlestrike",
+      "src": "media/learning/open3d-shuttlestrike.webp",
+      "alt": "A first-person badminton racket and shuttle face an opponent on an indoor court with a scoreboard and first-serve prompt.",
+      "caption": "Shuttle Strike gameplay at the first serve in mouse mode.",
+      "sourceUrl": "https://fedifianto.github.io/shuttlestrike/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T07:32:28.540Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 95700,
+      "sha256": "e611c2c094ac6df6b44e2dc9bed1067a1281d19cc8a04bba1c89c46ecdd706b2"
+    },
+    {
       "id": "open3d-farm-ca",
       "src": "media/learning/open3d-farm-ca.webp",
       "alt": "A first-person toy water launcher faces animal teammates beside a farm trough, with green ally markers over their heads.",
@@ -10629,6 +10984,32 @@
       "height": 720,
       "bytes": 29846,
       "sha256": "139ec3560b1c78ed17d88963d0ac4b6c236ae425d38294d156b308be22a482cc"
+    },
+    {
+      "id": "open3d-emberdeep",
+      "src": "media/learning/open3d-emberdeep.webp",
+      "alt": "A first-person torch illuminates an old stone maze passage beside a minimap and a shard counter.",
+      "caption": "The Old Stonework at Depth 1 in EmberDeep's creator-published classic browser build.",
+      "sourceUrl": "https://dndnoob.github.io/EmberDeep/classic.html",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T15:33:15.712Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 38226,
+      "sha256": "73560a17210770104da458ca466f9981f10b5d9028afb147dc919ba1cc97b2bf"
+    },
+    {
+      "id": "open3d-fable-experiment",
+      "src": "media/learning/open3d-fable-experiment.webp",
+      "alt": "A character stands in a lantern-lit village street with the objective and minimap visible.",
+      "caption": "The live village roam mode in Hidden Ember.",
+      "sourceUrl": "https://ravikiran-panchal.github.io/fable-experiment/play.html#roam",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T10:00:57.242Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 77236,
+      "sha256": "3177e4c83117a958726fb06a9ea48ea2f19d2dbdce64b471504d7eae6cb44d89"
     },
     {
       "id": "open3d-fable5-2demo",
@@ -10645,6 +11026,19 @@
       "sha256": "80ef294a7e2a07d3c3ca7e5824eab89ecc642dbeff2324a252ee81e7c9653ab5"
     },
     {
+      "id": "open3d-opus-v-fable",
+      "src": "media/learning/open3d-opus-v-fable.webp",
+      "alt": "A jungle trail under a compass with the current objective and health and torch indicators.",
+      "caption": "The Jungle Approach level in the author's The Lost Temple benchmark build.",
+      "sourceUrl": "https://eval-forge.github.io/opus-v-fable/play/fable-5.2-xhigh/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:48:06.639Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 45932,
+      "sha256": "39e1f1362b7efe08c488708cd8b7d21d43d0e46dd274cf5af358641897986fd7"
+    },
+    {
       "id": "open3d-fable-5-2-potatobench",
       "src": "media/learning/open3d-fable-5-2-potatobench.webp",
       "alt": "Overhead farm fields with planting orders, crew portraits, weather and a year-one budget.",
@@ -10656,6 +11050,19 @@
       "height": 720,
       "bytes": 41678,
       "sha256": "510115a1d74d57efc619e55441489d335fc8747e3bf7338cb427b0b59f919331"
+    },
+    {
+      "id": "open3d-fable-5-2-high-rail-shooter",
+      "src": "media/learning/open3d-fable-5-2-high-rail-shooter.webp",
+      "alt": "A carousel horse gallops past illuminated carnival stalls, with star effects, a ticket counter and a boost meter.",
+      "caption": "Galloper Rail Shooter gameplay on the midway.",
+      "sourceUrl": "https://ealdent.github.io/the-grove/rail-shooter/fable-5.2-high-rail-shooter.html",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T06:55:39.448Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 104150,
+      "sha256": "9f056c7973ffd62727a086623527de35f788c8ad544c1bf244b4a455637d1189"
     },
     {
       "id": "open3d-fable-city",
@@ -10672,6 +11079,32 @@
       "sha256": "c24524040a8d271cff9a941d46a79926a3a3df6e258ae1335a74450bd16c1373"
     },
     {
+      "id": "open3d-aaron-portfolio",
+      "src": "media/learning/open3d-aaron-portfolio.webp",
+      "alt": "A helmeted pelican cycles along a curved path through low-poly trees, with floating fish and a hot-air balloon ahead.",
+      "caption": "The chase camera follows the pelican around the tiny planet, with the fish counter and jump and bell controls visible.",
+      "sourceUrl": "https://www.xuweinan.com/tools/prompt-lab/entries/fable-5-2-pelican-run-01/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T15:02:02.560Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 45038,
+      "sha256": "722908a802b4c01e45a63d951c5b24910ab198c669f9726b644b0ac16f5c2c87"
+    },
+    {
+      "id": "open3d-ceba",
+      "src": "media/learning/open3d-ceba.webp",
+      "alt": "An onion-shaped character stands beside a lamppost in a bright pixel-art village, with the live HUD and a camera hint.",
+      "caption": "Ceba gameplay in Villa Ristra, with the player beside a lamppost and the camera-control hint on screen.",
+      "sourceUrl": "https://gavilanbe.github.io/ceba/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T06:33:48.949Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 111364,
+      "sha256": "47f77fa99a3c4ef88a12a75794db820b7c66e859c1e60667051a96c57575d527"
+    },
+    {
       "id": "open3d-null-horizon",
       "src": "media/learning/open3d-null-horizon.webp",
       "alt": "Null Horizon first-person gameplay in a rain-soaked city, looking toward a red jammer pylon with tactical radar and objectives.",
@@ -10684,6 +11117,19 @@
       "height": 720,
       "bytes": 73200,
       "sha256": "2c891fe1240c346d142d5213f1c8822a70aba712c3d1b8f2b1149ff4addd35fe"
+    },
+    {
+      "id": "open3d-lanternfall",
+      "src": "media/learning/open3d-lanternfall.webp",
+      "alt": "A small party stands beside a lantern and a stream at night, with the stage and party indicators visible.",
+      "caption": "The opening Low Moor stage in Lanternfall.",
+      "sourceUrl": "https://loktar00.github.io/lanternfall/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T10:18:02.196Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 150610,
+      "sha256": "7ea1e87d57c551c0a47ca384b24fcf2096c2c27f99dafbac5fc64b10a83ec853"
     },
     {
       "id": "open3d-solstice-racing",
@@ -10756,6 +11202,58 @@
       "sha256": "0c3a571dfeb67f234745f3c392a8926f197c3ccc856afe5ed7ab2f30dcb17cfc"
     },
     {
+      "id": "open3d-vaquitas-de-bloque",
+      "src": "media/learning/open3d-vaquitas-de-bloque.webp",
+      "alt": "A first-person view of blocky green terrain and trees with a material hotbar and objective HUD.",
+      "caption": "The starting terrain in Adventure Mode in Vaquitas de Bloque.",
+      "sourceUrl": "https://vaquitas-de-bloque.vercel.app/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:22:38.657Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 148438,
+      "sha256": "7eca1fae17624ad41db3e2fd1e80dc5fe8f6f970c6d2f6e9d17bc4462b97a601"
+    },
+    {
+      "id": "open3d-voxel-gt-fable",
+      "src": "media/learning/open3d-voxel-gt-fable.webp",
+      "alt": "A blue voxel race car sits behind four rivals on the Monza straight, with the lap timer, standings and minimap.",
+      "caption": "Voxel GT gameplay near the start of a race at Monza.",
+      "sourceUrl": "https://mercurious.github.io/voxel-gt-fable/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T06:46:35.404Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 41516,
+      "sha256": "ed2543c1b87cb7f0808df5e8d876f86f3ebe84d7b22ef2bc03c6d23a6c638e68"
+    },
+    {
+      "id": "open3d-mario-kart-snow",
+      "src": "media/learning/open3d-mario-kart-snow.webp",
+      "alt": "Eight karts line up under a Frostline banner on a snowy circuit, with the lap, speed and minimap HUD visible.",
+      "caption": "Frostline Kart gameplay at the snowy starting grid.",
+      "sourceUrl": "https://sorrycc.github.io/fable-arcade/games/mario-kart-snow/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:07:00.232Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 82014,
+      "sha256": "3dd346e1da530cf6d63f30a0e3aebb0eb8515cc02d70d3451bce182322174eb1"
+    },
+    {
+      "id": "open3d-voxel-gta-city",
+      "src": "media/learning/open3d-voxel-gta-city.webp",
+      "alt": "A voxel character stands by a city street with colorful buildings, a minimap and the opening objective display.",
+      "caption": "Fable Theft Auto 5.1 gameplay at the opening objective.",
+      "sourceUrl": "https://sorrycc.github.io/fable-arcade/games/voxel-gta-city/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:06:19.643Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 80992,
+      "sha256": "619d8867bb5824e91e6fcb45f4085c328b930e2150e0da9be10f7c50eb542987"
+    },
+    {
       "id": "open3d-single-html-game-bench",
       "src": "media/learning/open3d-single-html-game-bench.webp",
       "alt": "A first-person revolver points into a stone corridor framed by block walls, with a minimap and seal objective.",
@@ -10781,6 +11279,19 @@
       "height": 720,
       "bytes": 107476,
       "sha256": "9a066ef08242cb4e4f2b43f6684555a500dcca113251eb0fe120aa0fae710c5a"
+    },
+    {
+      "id": "open3d-car-game-fable-5-test",
+      "src": "media/learning/open3d-car-game-fable-5-test.webp",
+      "alt": "A red car with headlights on faces a city street at dusk, with a speedometer and driving controls.",
+      "caption": "The starting street view in Sunset Drive.",
+      "sourceUrl": "https://car-game-fable-5-test.vercel.app/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:22:09.993Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 54354,
+      "sha256": "75d2e321e31db16ddeef18e080a2837745f0368f9ef616380af2a31a06d20b02"
     },
     {
       "id": "open3d-kite-post",
@@ -10881,6 +11392,32 @@
       "sha256": "257632cc68649e728410e5766b0e1cf4a7858568991635fd61ea223a0b6750cf"
     },
     {
+      "id": "open3d-claude-fps",
+      "src": "media/learning/open3d-claude-fps.webp",
+      "alt": "Twin pistols face a harbor courtyard with crates, trees, and the local practice scoreboard.",
+      "caption": "Local bot practice in the author's Riftline browser build.",
+      "sourceUrl": "https://wongh26.github.io/claude_fps/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T10:21:30.456Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 31182,
+      "sha256": "ffb046b52e96e3ab00d96fca5abc7284eb54290c2d73d1b6356b569b01b6bd15"
+    },
+    {
+      "id": "open3d-shutterpine",
+      "src": "media/learning/open3d-shutterpine.webp",
+      "alt": "A first-person view of a wooded trailhead at dusk, with a camera in hand, a parked car and an objective prompt.",
+      "caption": "SHUTTERPINE gameplay at the opening trailhead.",
+      "sourceUrl": "https://dquanbui.github.io/shutterpine/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T06:56:00.314Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 62962,
+      "sha256": "c4fe30bfea7d233dd79f7649acfc3a25c453c7176312d3fe7905f55540fbf858"
+    },
+    {
       "id": "open3d-cold-smoke",
       "src": "media/learning/open3d-cold-smoke.webp",
       "alt": "A skier descends a snowy mountain above clouds, with the speed readout visible.",
@@ -10893,6 +11430,32 @@
       "height": 720,
       "bytes": 67888,
       "sha256": "0ff846699ee16b3b8996f61d9f3fb00720c5ffccf518e5d9534d5464d76d23a8"
+    },
+    {
+      "id": "open3d-passage",
+      "src": "media/learning/open3d-passage.webp",
+      "alt": "Two interactive cubes cast blue and amber shadows above the rotation controls in the first room.",
+      "caption": "The first spatial puzzle in the author's Passage browser build.",
+      "sourceUrl": "https://clockendbader.github.io/fable-builds/passage/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T10:31:36.171Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 29504,
+      "sha256": "a90e6e1dc4faa691dbed133992a0a1c157fe51b8b210ff461981265d0e773ca5"
+    },
+    {
+      "id": "open3d-paletterider",
+      "src": "media/learning/open3d-paletterider.webp",
+      "alt": "A small cyclist on a path between colorful geometric buildings, with triangular game markers and a lit doorway ahead.",
+      "caption": "Riding into a town of geometric color blocks in PaletteRider, captured on the author’s live game.",
+      "sourceUrl": "https://aashishgtbit.github.io/PaletteRider/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T06:58:27.681Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 104110,
+      "sha256": "59b658f88dbb8a8b2d3175edf4d80851a447761c73a9f53936a7e7e47e63ad9d"
     },
     {
       "id": "open3d-the-lost-storm",
@@ -10951,6 +11514,19 @@
       "sha256": "1d2536c8f9ac0af4e9eea6d207d07252635a8d75b54fa9f48364f492b676e4b5"
     },
     {
+      "id": "open3d-thirty-days",
+      "src": "media/learning/open3d-thirty-days.webp",
+      "alt": "The player stands outside a low-poly house, with an objective and a minimap visible.",
+      "caption": "An early neighborhood scene in Thirty Days.",
+      "sourceUrl": "https://hilaytrivedi.github.io/thirty-days/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:51:08.816Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 44306,
+      "sha256": "6724a13f3422f9665d1d1c11fed5467416754366a62ce7432d54cb30c1d3fcf7"
+    },
+    {
       "id": "open3d-duel-knights",
       "src": "media/learning/open3d-duel-knights.webp",
       "alt": "Two armored knights face each other in a circular torchlit arena beneath an aurora.",
@@ -10963,6 +11539,45 @@
       "height": 720,
       "bytes": 50124,
       "sha256": "c3efc7f76680d8aad74adc688207b0ce0b0b460869c586a0b2ac15b1751e9085"
+    },
+    {
+      "id": "open3d-maze-exit",
+      "src": "media/learning/open3d-maze-exit.webp",
+      "alt": "A blue droplet sits in a transparent cube maze with yellow markers and a timer.",
+      "caption": "The Liquid Labyrinth cube after the first move.",
+      "sourceUrl": "https://maze.bbbit.cc/?seed=2zdmhk&size=5&shape=cube",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:22:38.325Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 37482,
+      "sha256": "8bbe7a05416474bef5069ecbf4ef6a781f0d3e93efa67c4993f7ebfa17cf6208"
+    },
+    {
+      "id": "open3d-escape-the-fable",
+      "src": "media/learning/open3d-escape-the-fable.webp",
+      "alt": "A chair, standing lamp and wall clock in a detective office, with a live escape-room timer and lock counter.",
+      "caption": "An active detective-office puzzle in the author's Escape the Fable browser build.",
+      "sourceUrl": "https://ai-gamez-r-funz.github.io/escape-the-fable/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T10:56:59.968Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 32914,
+      "sha256": "cf10182e94b3c9e8c38d35b62a985df5a667cfb1e5d54eae91b94a1bec18ea7c"
+    },
+    {
+      "id": "open3d-mazar-rawza-race",
+      "src": "media/learning/open3d-mazar-rawza-race.webp",
+      "alt": "Red race car behind three other cars at the Rawza Ring starting grid, with a circuit map and speedometer.",
+      "caption": "The Rawza Ring race scene as the four cars line up under the circuit banner.",
+      "sourceUrl": "https://hashmatullahzaher.github.io/mazar-rawza-race/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T12:51:10.107Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 93270,
+      "sha256": "01117dc8be701aff5dcd10d8c3190df30512a222f9372203877db888b415005d"
     },
     {
       "id": "open3d-catslop",
@@ -11019,6 +11634,19 @@
       "height": 720,
       "bytes": 67832,
       "sha256": "6d638972062b90cd6485ecd230196511c5b1407867cb125d0b84371b749dfd4b"
+    },
+    {
+      "id": "open3d-everyday-game",
+      "src": "media/learning/open3d-everyday-game.webp",
+      "alt": "Passengers wait on a metro platform beside an open train door, with a boarding counter visible.",
+      "caption": "The first stop in the Metro episode of the Everyday Game collection.",
+      "sourceUrl": "https://zhgarylu.github.io/everyday-game/metro/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:49:27.742Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 19636,
+      "sha256": "1d1037758cc76be90c2a8b6b03ceb50cd045c1bf4fabfc6a23dc0460f8f80425"
     },
     {
       "id": "open3d-skyfall",
@@ -11119,6 +11747,32 @@
       "sha256": "10d0f42e73e5c24fec0d3f8c82b290711a5e4c2e39664eeb0ca048f522560b44"
     },
     {
+      "id": "open3d-gist-30166e7c",
+      "src": "media/learning/open3d-gist-30166e7c.webp",
+      "alt": "A biplane flying above a low-poly forest with altitude, heading and mission indicators.",
+      "caption": "The active Dawn Patrol mission in Skyward.",
+      "sourceUrl": "https://senko.net/vibecode-bench/2026/flysim-gpt-6.1-terra.html",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T10:13:59.016Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 24880,
+      "sha256": "9d1782753aa86924213a0b902e79282067d9660193ce3b301c9b509d15d9b1ee"
+    },
+    {
+      "id": "open3d-minecraft",
+      "src": "media/learning/open3d-minecraft.webp",
+      "alt": "A grassy voxel forest with a reticle, health indicators and the inventory hotbar.",
+      "caption": "The active voxel world in the author's Blockhaven benchmark build.",
+      "sourceUrl": "https://senko.net/vibecode-bench/2026/voxel-gpt-6.1-terra.html",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T10:18:46.750Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 76262,
+      "sha256": "d4e934271a6ddb21e2e618f9187811d8f077304cd8b2bc160382c4bdbb3a424f"
+    },
+    {
       "id": "open3d-glm-5-3-one-prompt-game",
       "src": "media/learning/open3d-glm-5-3-one-prompt-game.webp",
       "alt": "A first-person view explores a dark landscape under an aurora, with glowing collectible shards, a shard counter and a countdown HUD.",
@@ -11161,6 +11815,19 @@
       "sha256": "2f9a44c094900f2b648f4b0719ad768cc464d2317c5e52d95bf868c3117e4ff7"
     },
     {
+      "id": "open3d-3d-golf-sonnet",
+      "src": "media/learning/open3d-3d-golf-sonnet.webp",
+      "alt": "A putter lines up a shot on a green with a bend between wooden rails.",
+      "caption": "The aiming view on Putt Quest's Sunny Meadow hole.",
+      "sourceUrl": "https://3d-golf-sonnet.vercel.app/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:28:48.461Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 88176,
+      "sha256": "79404b70ecd39c720fc89e17927105c902ef96acd8202d0289e20c1d759eeb89"
+    },
+    {
       "id": "open3d-yolo-mini-fps",
       "src": "media/learning/open3d-yolo-mini-fps.webp",
       "alt": "A first-person player aims at targets in DOCK ZERO with hit feedback and ammunition indicators.",
@@ -11173,6 +11840,32 @@
       "height": 720,
       "bytes": 75060,
       "sha256": "1b082884cbad74ef5832329237205172cf663e2a3c209f645cae2d9e699163d6"
+    },
+    {
+      "id": "open3d-waterslide-game-sonnet-5-5",
+      "src": "media/learning/open3d-waterslide-game-sonnet-5-5.webp",
+      "alt": "Racers sit on a blue waterslide beneath a start banner, with position, speed and steering controls visible.",
+      "caption": "Splash Rush gameplay at the starting line.",
+      "sourceUrl": "https://kjlkurt.github.io/waterslide-game-sonnet-5.5/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:01:37.277Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 66180,
+      "sha256": "6099e26f95758abc4a49c99061b6ed175900dd617bf9f546aad6a33023b4d3a2"
+    },
+    {
+      "id": "open3d-waterslide-game-astra",
+      "src": "media/learning/open3d-waterslide-game-astra.webp",
+      "alt": "Swimmers on colorful inner tubes race down a waterslide, with position, timer, speed and jump controls visible.",
+      "caption": "Splashline gameplay during the opening waterslide race.",
+      "sourceUrl": "https://kjlkurt.github.io/waterslide-game-astra/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T07:52:30.759Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 48814,
+      "sha256": "28cf7a81e79f33a2f5b9b9da7046968049e1bdc129cf2d90722e146db8ea5174"
     },
     {
       "id": "open3d-forja-abisal",
@@ -11301,6 +11994,19 @@
       "sha256": "c165deeb61de0ac623e2ee93589853e00a8d35f21f91258c025f24f78713f428"
     },
     {
+      "id": "open3d-gridx",
+      "src": "media/learning/open3d-gridx.webp",
+      "alt": "A blue wireframe arena with projectile trails, a score of 400 and the next-boss countdown.",
+      "caption": "GRIDX gameplay during the first wave.",
+      "sourceUrl": "https://jarvis-llm-codec.github.io/gridx/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T06:55:17.522Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 108410,
+      "sha256": "e25584ae87a00a1195f671a7a544da0610bcb100e7870def7a4450892d3bbd10"
+    },
+    {
       "id": "open3d-firstlight",
       "src": "media/learning/open3d-firstlight.webp",
       "alt": "A third-person player explores a grassy hub during the movement tutorial.",
@@ -11369,6 +12075,19 @@
       "height": 720,
       "bytes": 59490,
       "sha256": "0669de8411d479629a69966ea21e651386fdb2d9894ab4821bd7678913cbec87"
+    },
+    {
+      "id": "open3d-manifest",
+      "src": "media/learning/open3d-manifest.webp",
+      "alt": "A top-down mission view with glowing beacons and the objectives panel.",
+      "caption": "The Wasteland Expedition mission in Manifest.",
+      "sourceUrl": "https://ieve.me/manifest/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:03:03.851Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 38816,
+      "sha256": "7cff5ffddc1e02116d6c84ce89be137f6eb0d02926f746edc9ed1575b3e91cbc"
     },
     {
       "id": "open3d-nightshift",
@@ -11539,6 +12258,19 @@
       "sha256": "7d02259a654d762d780ef24b9c7fbe24d57d3ef37585ad9db39727a44a3e8fac"
     },
     {
+      "id": "open3d-tuktuk",
+      "src": "media/learning/open3d-tuktuk.webp",
+      "alt": "A yellow tuk-tuk drives along a sunlit city street under strings of colored flags, with distance and fare counters.",
+      "caption": "TukTuk gameplay during the opening drive.",
+      "sourceUrl": "https://basemazab.github.io/tuktuk/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T06:55:01.287Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 88488,
+      "sha256": "8150febe1282ae4b11ac73a687a7f08fbe02cf3d4637972c58999fa4e3e1d783"
+    },
+    {
       "id": "open3d-blameless",
       "src": "media/learning/open3d-blameless.webp",
       "alt": "First-person neon arena combat with a golden weapon, enemies and live HUD.",
@@ -11551,6 +12283,19 @@
       "height": 720,
       "bytes": 88658,
       "sha256": "6e00d9ac85090e8877224ead7acdf02f41e898c1ffccf740f9ff7fbae0076697"
+    },
+    {
+      "id": "open3d-soccer-3d",
+      "src": "media/learning/open3d-soccer-3d.webp",
+      "alt": "Two teams stand on a bright football pitch at kickoff, with the ball at midfield, a score display and play controls.",
+      "caption": "Pocket Soccer 3D gameplay at kickoff.",
+      "sourceUrl": "https://shaunprice.github.io/soccer-3d/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T07:15:58.575Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 89032,
+      "sha256": "8cc7440cda74b44e5df115180c3e266af1af2cd567f2fbabc3a37adf215f148f"
     },
     {
       "id": "open3d-petalwake",
@@ -11609,6 +12354,19 @@
       "sha256": "e893640d7758c5345e50e3b8fd32b0b6b1a50222febf82b9105f184973b0c22f"
     },
     {
+      "id": "open3d-black-door",
+      "src": "media/learning/open3d-black-door.webp",
+      "alt": "Rainy first-person street scene with lit brick buildings, squad labels, a barricade marker, and an ammunition counter.",
+      "caption": "The opening Black Door gameplay scene, with the squad ahead in the rain and the first objective visible.",
+      "sourceUrl": "https://green-workshop.github.io/black-door/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T12:02:43.677Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 67580,
+      "sha256": "2d3c8533c03d641fe55a5ccf1c3417cc21cd6d501b97e4f751ec467e1f5c9fc6"
+    },
+    {
       "id": "open3d-kekenon-cotonou",
       "src": "media/learning/open3d-kekenon-cotonou.webp",
       "alt": "A motorcycle taxi travels along a dusty street, with fare, speed, route and minimap indicators.",
@@ -11637,6 +12395,19 @@
       "sha256": "3223bd8a4f94aa7956c0e26c156ec545bc0ec4aeb3f2cbcefc2c24af1fefcbf9"
     },
     {
+      "id": "open3d-ai-f1-racing-game",
+      "src": "media/learning/open3d-ai-f1-racing-game.webp",
+      "alt": "An orange race car on the starting grid beneath red lights, with timing and track-map panels.",
+      "caption": "The race start sequence in Aurora Grand Prix.",
+      "sourceUrl": "https://vibe-f1-racing.pages.dev/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:43:38.403Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 111684,
+      "sha256": "833b931ecb6be9f29d92b5f29a74bd28e0f5895928154933b3afeb3638fc649f"
+    },
+    {
       "id": "open3d-3d-fps",
       "src": "media/learning/open3d-3d-fps.webp",
       "alt": "A first-person rifle aims across an industrial yard, with team scores, a minimap, health and ammunition displays.",
@@ -11649,6 +12420,19 @@
       "height": 720,
       "bytes": 86268,
       "sha256": "df0a77fa571f565bc9de0626ff7255bc17d913f825502c961f9e14a1bfac859b"
+    },
+    {
+      "id": "open3d-palmera-bay",
+      "src": "media/learning/open3d-palmera-bay.webp",
+      "alt": "A red roadster on a palm-lined waterfront road at dusk with a minimap.",
+      "caption": "Driving view in the Sunset Drive mode of Palmera Bay.",
+      "sourceUrl": "https://cahlik.net/palmera-bay/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:26:18.912Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 103592,
+      "sha256": "aa01c4e2278706fc3e34e527890c157243da5176e3f9b71bf636fa581b523b5d"
     },
     {
       "id": "open3d-srak-l-zit-2",
@@ -11705,6 +12489,19 @@
       "height": 720,
       "bytes": 43500,
       "sha256": "b437ecb937e7a7f88b3a6b2ee3634d5ed45ead7e9d0eb0c10de37c1749984496"
+    },
+    {
+      "id": "open3d-three-quake",
+      "src": "media/learning/open3d-three-quake.webp",
+      "alt": "A first-person view of a dark stone corridor with a shell pickup message, a drawn weapon, and Quake's health and ammunition HUD.",
+      "caption": "The browser port renders the Quake shareware scene, including the corridor and the in-game status bar.",
+      "sourceUrl": "https://mrdoob.github.io/three-quake/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T14:13:18.535Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 53828,
+      "sha256": "389b5e9b6702ecb2f08e25b35a5f4b99f1b534224db657f57ce6e0ceb134cc2d"
     },
     {
       "id": "open3d-driftwing",
@@ -11777,6 +12574,19 @@
       "sha256": "c5b695227a2f5d45ebb1d95a5a7b10246a0375873811acb58815db75a85d96f8"
     },
     {
+      "id": "open3d-gr-kart-game",
+      "src": "media/learning/open3d-gr-kart-game.webp",
+      "alt": "A kart on the Sakura Circuit straight with the course map and lap and speed displays.",
+      "caption": "The solo time-trial starting view in GR Kart: Sakura Circuit.",
+      "sourceUrl": "https://gr-kart-sakura-circuit.vercel.app/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:08:15.707Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 73912,
+      "sha256": "15453565a5bd22fea3fd290c72e17c34e3e190b08a630deff21ed00149b44b71"
+    },
+    {
       "id": "open3d-openmmo",
       "src": "media/learning/open3d-openmmo.webp",
       "alt": "A named character walks past a timber-framed house on a dark path lit around the player.",
@@ -11845,6 +12655,19 @@
       "height": 720,
       "bytes": 69828,
       "sha256": "68f7d49673407798f35d943d23a13564bd28cfe14560e6eb850885f3243b8ddc"
+    },
+    {
+      "id": "open3d-stickfight",
+      "src": "media/learning/open3d-stickfight.webp",
+      "alt": "A third-person character stands in a fenced arena surrounded by barrels and torches, with controls and a health bar.",
+      "caption": "Stick Fight gameplay at the start of an arena run.",
+      "sourceUrl": "https://nhaouari.github.io/stickfight/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T07:29:09.681Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 96478,
+      "sha256": "8504c60bb980161c1795b0ad6032842d53b0cb0afee18ddbd2a1cc09d02c957a"
     },
     {
       "id": "open3d-shadow-protocol",
@@ -12000,6 +12823,19 @@
       "sha256": "6d4df33d46e495e87377c5afb5e0bfc4d7c41d6331f7bebf828f9f1f681899f6"
     },
     {
+      "id": "open3d-polytrack-racing-game",
+      "src": "media/learning/open3d-polytrack-racing-game.webp",
+      "alt": "A turquoise car on a low-poly course, with lap, time, and speed indicators.",
+      "caption": "The first lap in PolyTrack Racing.",
+      "sourceUrl": "https://polytrack-racing-game-6boy.vercel.app/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:58:43.254Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 30640,
+      "sha256": "a3061b1f18ed4fcee5d81f0000921a389cdf7f35b9c73489290eec042b76c194"
+    },
+    {
       "id": "open3d-race-to-the-shuk",
       "src": "media/learning/open3d-race-to-the-shuk.webp",
       "alt": "A character runs along a city street beside a bus and obstacles, with an objective bar and gameplay prompts.",
@@ -12014,6 +12850,19 @@
       "sha256": "c3b41d602c7d28eae0ac3c2a7ea054351ce9c351ec9581ad04871c6dbcf36606"
     },
     {
+      "id": "open3d-vite-endless-runner-game",
+      "src": "media/learning/open3d-vite-endless-runner-game.webp",
+      "alt": "A blocky runner on a three-lane track with gold coins and a red obstacle ahead.",
+      "caption": "A run in Subway Rush with lanes and coins visible.",
+      "sourceUrl": "https://vite-game-beta.vercel.app/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:00:08.709Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 10254,
+      "sha256": "31794cf025ff52dedc6b53e1ee5b55f023f1a2461e3df4250cdde70f22727cec"
+    },
+    {
       "id": "open3d-hearsay",
       "src": "media/learning/open3d-hearsay.webp",
       "alt": "A character interacts in a low-poly village, with dialogue, rumor and interaction panels around the scene.",
@@ -12026,6 +12875,19 @@
       "height": 720,
       "bytes": 62504,
       "sha256": "3d28599b93e4bcc25cd41298e33a157052f16cee4c62867abfe822961966da7f"
+    },
+    {
+      "id": "open3d-vibenstein3d",
+      "src": "media/learning/open3d-vibenstein3d.webp",
+      "alt": "A first-person maze corridor with a minimap and live player status indicators.",
+      "caption": "The rendered maze in Vibenstein 3D.",
+      "sourceUrl": "https://vibenstein3d.yarlson.dev/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:25:58.865Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 12894,
+      "sha256": "eb802c015ba1c3dbf884ed109af09298aa4522a36e64e1302d46408bf56cf0fe"
     },
     {
       "id": "open3d-pokebrawl",
@@ -12067,6 +12929,19 @@
       "height": 720,
       "bytes": 114768,
       "sha256": "513428427bdd5bb70bd2716d079d6d3068b875e2a26c6267a222e31b65819b5a"
+    },
+    {
+      "id": "open3d-haymaker-boxing",
+      "src": "media/learning/open3d-haymaker-boxing.webp",
+      "alt": "Red boxing gloves face Diego Vargas inside a ring, with both fighters' health bars and the first-round timer.",
+      "caption": "HAYMAKER gameplay in the opening round of a Freeplay match.",
+      "sourceUrl": "https://ethan-goldstein.github.io/haymaker-boxing/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T07:09:23.104Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 65272,
+      "sha256": "2789fcff57416575dd40366570e663945d043b26dd2d288933b3b363eb73101d"
     },
     {
       "id": "open3d-unsung-vale",
@@ -12125,6 +13000,19 @@
       "sha256": "29e99d0d5e98d62e7262df0789325cf704f560a5473c24a3f8b1b3a9fd561948"
     },
     {
+      "id": "open3d-breakout-3d",
+      "src": "media/learning/open3d-breakout-3d.webp",
+      "alt": "Glowing ball and blue paddle beneath rows of colorful 3D bricks, with a score of 10 and three hearts.",
+      "caption": "The qwen3-8-RIDGE entry in the author’s Breakout 3D benchmark, after the ball was launched.",
+      "sourceUrl": "https://christiantracy.github.io/local-llm/breakout-3d/models/qwen3-8-RIDGE/index.html",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T12:52:58.657Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 21082,
+      "sha256": "8f68837e2c9ef13c84fb9e6680858e9852e160b442d06961bfc79b57cc3d9195"
+    },
+    {
       "id": "open3d-fiat-ludus",
       "src": "media/learning/open3d-fiat-ludus.webp",
       "alt": "Fiat Ludus gameplay with a third-person hero, moss creatures and wind lanterns on a grassy coastal island",
@@ -12165,6 +13053,19 @@
       "height": 720,
       "bytes": 73114,
       "sha256": "9183e0b1e6f6ac76e6ccead2b699b8a1bc44486ccfcf81bf3dc28fa7118a19d7"
+    },
+    {
+      "id": "open3d-voxel-sandbox",
+      "src": "media/learning/open3d-voxel-sandbox.webp",
+      "alt": "A block-built character on green tiled terrain, with the material hotbar and construction controls visible.",
+      "caption": "The sandbox's alternate camera view in Voxel Sandbox.",
+      "sourceUrl": "https://voxel-sandbox-seven.vercel.app/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:08:40.714Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 46712,
+      "sha256": "d0677a04e7ed0438edeb1d0fc79748d16741210c87a31f014214ea8dcebb6429"
     },
     {
       "id": "open3d-craftmine",
@@ -12237,6 +13138,32 @@
       "sha256": "3c3009015011f1ee2eb6f59d9d4da6ab51dd088d0d703343b7676dadbd48e048"
     },
     {
+      "id": "open3d-undead-siege-3d",
+      "src": "media/learning/open3d-undead-siege-3d.webp",
+      "alt": "A dark rendered bunker arena with the round indicator, player status and a minimap.",
+      "caption": "An active single-player round in Undead Siege.",
+      "sourceUrl": "https://itsababseh.github.io/undead-siege-3d/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:40:38.475Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 25202,
+      "sha256": "74825437ee41c9cac189769c3db7bbf2ed794a6deed442cf7d7e4e244e9ab402"
+    },
+    {
+      "id": "open3d-game-abyssal-raid",
+      "src": "media/learning/open3d-game-abyssal-raid.webp",
+      "alt": "A character stands among low-poly trees and rocks beneath the live wave and vitality indicators.",
+      "caption": "Wave one of the Whisperwood raid in Abyssal Raid.",
+      "sourceUrl": "https://tccarneiro.github.io/game_abyssal-raid/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:34:28.191Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 29710,
+      "sha256": "e21c255e0e5d2c1959f6bfef313bdad8611ef3c349d1802b92e97473c018d447"
+    },
+    {
       "id": "open3d-aetheria",
       "src": "media/learning/open3d-aetheria.webp",
       "alt": "A blocky character explores a green field with sheep and slimes, with health, abilities and minimap visible.",
@@ -12279,6 +13206,45 @@
       "sha256": "15a041467dd0e96e2ac131106aff4bfb538dad188053af498d27a22be3d96baa"
     },
     {
+      "id": "open3d-godot-cyberpunk-neon-city",
+      "src": "media/learning/open3d-godot-cyberpunk-neon-city.webp",
+      "alt": "A red car on a broad avenue between modern buildings, with the free-roam driving HUD visible.",
+      "caption": "The open-city driving view in the author's Godot web release.",
+      "sourceUrl": "https://godot-cyberpunk-city-ryzenadvanceds-projects.vercel.app/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:33:03.395Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 108770,
+      "sha256": "2441a4be4c429805841b9662d69f102bc1f12f252424bad7d634bd81a8083e80"
+    },
+    {
+      "id": "open3d-103-barista-shift",
+      "src": "media/learning/open3d-103-barista-shift.webp",
+      "alt": "A customer orders an Americano across a coffee kiosk counter, with a printed order and drink-preparation controls visible.",
+      "caption": "Barista Shift gameplay in the no-key demo mode, showing the first customer and their drink order.",
+      "sourceUrl": "https://swan4er.github.io/opus-100-projects/103-barista-shift/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T12:09:58.572Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 63072,
+      "sha256": "4cc8302eebd923c298096b53ba334d7cd362afed6c958ee46dc4f5094dbde51f"
+    },
+    {
+      "id": "open3d-mini-royale",
+      "src": "media/learning/open3d-mini-royale.webp",
+      "alt": "A blocky character stands in a field beside low-poly houses and trees, beneath the minimap and zone timer.",
+      "caption": "The first-person view during a solo bot match in the author's Mini Royale web release.",
+      "sourceUrl": "https://mini-royale.vercel.app/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T15:35:36.353Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 21380,
+      "sha256": "90165832761b72b53968146899e5a77c685d4d8effab0d099df0469dc5450dd7"
+    },
+    {
       "id": "open3d-sanctuarys-end",
       "src": "media/learning/open3d-sanctuarys-end.webp",
       "alt": "An overhead dungeon-town scene shows a mage among houses beside an open equipment and inventory panel.",
@@ -12291,6 +13257,19 @@
       "height": 720,
       "bytes": 54130,
       "sha256": "61eba44b4706edb67a9692566f91f787ba75af36831edf0824509bf031865b52"
+    },
+    {
+      "id": "open3d-crazy-uber",
+      "src": "media/learning/open3d-crazy-uber.webp",
+      "alt": "A yellow taxi approaches a city intersection with the passenger objective and fare timer visible.",
+      "caption": "The timed passenger search in Crazy Uber.",
+      "sourceUrl": "https://filas.me/crazy-uber/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:00:31.199Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 44464,
+      "sha256": "2584c3cd2f013db4a90b946868891d3f8036d5b86836eac5d40806ad28c99883"
     },
     {
       "id": "open3d-blocksbeyondthestars",
@@ -12349,6 +13328,32 @@
       "sha256": "58fd72a06d3e2e0cc69408032d1cb60df91a6927994ddb0b51c2dc33650cb2fe"
     },
     {
+      "id": "open3d-canvas-wire",
+      "src": "media/learning/open3d-canvas-wire.webp",
+      "alt": "A biplane flies above low-poly island terrain with speed, altitude and radar readouts.",
+      "caption": "The active first patrol in the author's Canvas & Wire benchmark build.",
+      "sourceUrl": "https://senko.net/vibecode-bench/2026/flysim-fable-5.2.html",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T11:32:25.577Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 53774,
+      "sha256": "53f0f3439f8c9309061258bcf1874f272600de1964eea9910e1212eeb9f7c9bb"
+    },
+    {
+      "id": "open3d-gist-minecraft",
+      "src": "media/learning/open3d-gist-minecraft.webp",
+      "alt": "Pink voxel trees over turquoise terrain, with the player's hand, crosshair, health and hotbar.",
+      "caption": "The active voxel forest in the author's Tessera benchmark build.",
+      "sourceUrl": "https://senko.net/vibecode-bench/2026/voxel-fable-5.2.html",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T11:00:03.774Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 68090,
+      "sha256": "990cbaa5973169d96df18289aab4436bf3d492de2c926b241ffcdff0457da154"
+    },
+    {
       "id": "open3d-argon-games",
       "src": "media/learning/open3d-argon-games.webp",
       "alt": "Four cartoon players compete on a grass tennis court with a score of 15 to 00 and swing-timing controls.",
@@ -12391,6 +13396,85 @@
       "sha256": "f3b1c02d2508f9c8323016db0c358575e59f288222b7c704db8d09fa600060db"
     },
     {
+      "id": "open3d-rougelike-vibe",
+      "src": "media/learning/open3d-rougelike-vibe.webp",
+      "alt": "An isometric village with stalls and trees, a character status panel, and a minimap.",
+      "caption": "The opening Village of Oakhaven scene in My Roguelike.",
+      "sourceUrl": "https://speedygfw.github.io/rougelike-vibe/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:43:06.769Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 39494,
+      "sha256": "52f6f9802dab863de9f9af56025694f7fafe0c1af5f7f5f90671e0d7e50770f6"
+    },
+    {
+      "id": "open3d-x-wing",
+      "src": "media/learning/open3d-x-wing.webp",
+      "alt": "A green targeting reticle and shield readout over a dark 3D trench.",
+      "caption": "The in-flight HUD and trench in X-Wing Trench Run.",
+      "sourceUrl": "https://samlin-ai.github.io/vibe-coding-happy-hour/examples/x-wing/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:42:09.121Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 10982,
+      "sha256": "97e55f0e32d95ce1d02acddd51e39a87a5388ecb2d02fc1e5586a8b7f6503ff6"
+    },
+    {
+      "id": "open3d-vibefighter",
+      "src": "media/learning/open3d-vibefighter.webp",
+      "alt": "Tanya and Volt Horn face each other in a desert arena beneath their green health and yellow energy bars.",
+      "caption": "Creator-published gameplay screenshot. A live Vibe Fighter match in the Retro Pop style, documented in the creator’s README. Image rights remain with the original creator.",
+      "sourceUrl": "https://github.com/arimk/vibefighter/blob/38b460606ac551dc0b94f038b379bb2de51e80b1/README.md",
+      "origin": "creator-screenshot",
+      "reviewedAt": "2026-11-20",
+      "originalImageUrl": "https://raw.githubusercontent.com/arimk/vibefighter/38b460606ac551dc0b94f038b379bb2de51e80b1/readme/pop2.jpg",
+      "width": 1280,
+      "height": 720,
+      "bytes": 52316,
+      "sha256": "c64bfddf9baf66356e787e24e467b4c6b0b7dcce448fbce3e60cacff05f82354"
+    },
+    {
+      "id": "open3d-3d-car-racing-game",
+      "src": "media/learning/open3d-3d-car-racing-game.webp",
+      "alt": "A red sports car on a city road lined with coins and pastel towers, with a score counter and on-screen steering buttons.",
+      "caption": "3D Car Racing Game during an early run through the city.",
+      "sourceUrl": "https://codewithvinz.github.io/3D-Car-Racing-Game/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T06:58:30.316Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 26850,
+      "sha256": "6c7b3bd0e8565e1435a7df0e042d1937b720eb3c08525349d74f24366aa0c341"
+    },
+    {
+      "id": "open3d-ai-horror-games",
+      "src": "media/learning/open3d-ai-horror-games.webp",
+      "alt": "A desk terminal in a dark room, with the in-game objective, interaction prompt and timestamp visible.",
+      "caption": "The opening terminal scene in Protocol: Don't Look.",
+      "sourceUrl": "https://kostikoneuro.github.io/ai-horror-games/episode-1-scare-kostya/gemini-4-argon/game/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:57:13.998Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 73154,
+      "sha256": "47e6cebdc3fbb1bf86823f5148d0286e4c8accfeaf380e383b9611c04d5e9205"
+    },
+    {
+      "id": "open3d-scoundrel-solitaire",
+      "src": "media/learning/open3d-scoundrel-solitaire.webp",
+      "alt": "Four dealt cards lie beside the deck on a green 3D table, with the adventurer health and remaining-card display.",
+      "caption": "Scoundrel Solitaire gameplay in the first room of the 3D edition.",
+      "sourceUrl": "https://konstantint.github.io/scoundrel-solitaire/index-3d.html",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T07:32:15.937Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 13234,
+      "sha256": "7177a6ee304684de46a2384e47075e1207994162e4bfbe696f38cc196711a771"
+    },
+    {
       "id": "open3d-nightfall",
       "src": "media/learning/open3d-nightfall.webp",
       "alt": "A flashlight illuminates a tall creature beside a cabin in a moonlit forest, with a foxfire collection counter.",
@@ -12403,6 +13487,32 @@
       "height": 720,
       "bytes": 14386,
       "sha256": "80e199c6badda86e4c34cf79b2017f41eba96ad4d4a8cbc9df05d9c74ba79970"
+    },
+    {
+      "id": "open3d-claude-opus-5-5-games",
+      "src": "media/learning/open3d-claude-opus-5-5-games.webp",
+      "alt": "Kage and Frost face each other in a moonlit arena, with health bars and a round timer reading 92.",
+      "caption": "Mortal Clash classic-mode gameplay: Kage and Frost fight beneath a red moon.",
+      "sourceUrl": "https://promptengineer48.github.io/claude-opus-5.5-games/mortal-clash/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T06:41:17.724Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 31228,
+      "sha256": "46547d8b426932da60bd9a14340a5b37e3a6751b4b0d16a21b8285d1cfa009ab"
+    },
+    {
+      "id": "open3d-opus55-3d-games",
+      "src": "media/learning/open3d-opus55-3d-games.webp",
+      "alt": "A red car on a city racing circuit with other cars, standings and a course map.",
+      "caption": "The City 11 race view in the author's QQ Speed 3D demo.",
+      "sourceUrl": "https://games.xdullboy.com/qq-speed/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T10:15:15.646Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 105178,
+      "sha256": "dcaed518eb70520e1d0fb8172a10f521a9af5c3aea02270c9c4595e8fd60b9be"
     },
     {
       "id": "open3d-tidewater",
@@ -12459,6 +13569,19 @@
       "height": 720,
       "bytes": 86818,
       "sha256": "29bd18b1125544e754a8d9107c6c6938a38ebc9918a19d2b3c84ef130c89b4ee"
+    },
+    {
+      "id": "open3d-ink-arcade",
+      "src": "media/learning/open3d-ink-arcade.webp",
+      "alt": "A colorful rail course with floating targets, a reticle and the score and combo HUD.",
+      "caption": "Ink Rail in progress, from the author's Ink Arcade collection.",
+      "sourceUrl": "https://tanuu5.github.io/ink-arcade/ink-rail.html",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:45:04.206Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 44750,
+      "sha256": "d72ab444dcf620ccd6db044f77138d5e13941e6224c59ef72390eef8987cc97c"
     },
     {
       "id": "open3d-fishslop-opus5-5",
@@ -12531,6 +13654,32 @@
       "sha256": "59e3da7ea55c2e1a91506d98aba2a8cfe0ab06e1d67d65a7964bea065ffe9f15"
     },
     {
+      "id": "open3d-clawd-7-8",
+      "src": "media/learning/open3d-clawd-7-8.webp",
+      "alt": "Four note lanes recede through a geometric tunnel beside a pixel character and rhythm HUD.",
+      "caption": "An active rhythm sequence in Clawd 7/8.",
+      "sourceUrl": "https://tanuu5.github.io/clawd-7-8/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:12:08.778Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 30994,
+      "sha256": "b15811bb64f6c379dad80b9339fbb80d30c0d6f93d7076d1e24da6630cea93b7"
+    },
+    {
+      "id": "open3d-claudopoly",
+      "src": "media/learning/open3d-claudopoly.webp",
+      "alt": "A London property board with red and blue player dashboards, game pieces and dice.",
+      "caption": "The initial turn of the Claudopoly board game.",
+      "sourceUrl": "https://claudopoly.vercel.app/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:15:30.138Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 75152,
+      "sha256": "bf174dd50c541fe445c042386089cd9054fe882031ccdb064168fe1127aa472e"
+    },
+    {
       "id": "open3d-backroad-rally",
       "src": "media/learning/open3d-backroad-rally.webp",
       "alt": "A rally car slides along a dirt road through autumn trees, with timer, gear and speed displays.",
@@ -12571,6 +13720,19 @@
       "height": 720,
       "bytes": 28666,
       "sha256": "316a6b51b507ee3d5c3bd19b3a334c9fb35e7488b031e19a40fcbde4232991dd"
+    },
+    {
+      "id": "open3d-opuscraft",
+      "src": "media/learning/open3d-opuscraft.webp",
+      "alt": "A first-person view of a blocky forest with a player hand, health indicators and a hotbar.",
+      "caption": "A forest scene in an active single-player OpusCraft world.",
+      "sourceUrl": "https://opuscraft.pages.dev/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:24:08.405Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 85930,
+      "sha256": "3004b77d97a810ad1e25722cbe54002ab051fb95272008e6fe7fd0b9ba1822b7"
     },
     {
       "id": "open3d-opus-fps",
@@ -12643,6 +13805,19 @@
       "sha256": "ca9f61a71a0b3a80837e4048f2b1ee7aac0ca671fccada44b37277a43ab24938"
     },
     {
+      "id": "open3d-pixel-tactical-shooter",
+      "src": "media/learning/open3d-pixel-tactical-shooter.webp",
+      "alt": "Neon Training Yard arena with an orange ring, cover blocks, a minimap, and the live contract HUD.",
+      "caption": "Pixel Tactical Shooter gameplay in the Training Yard with the contract timer running.",
+      "sourceUrl": "https://vadaski.github.io/pixel-tactical-shooter/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T12:36:06.332Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 40024,
+      "sha256": "5cb8580fab49dfea510cf888187596dd9f1aa6ab5288c9129886597227fc1c26"
+    },
+    {
       "id": "open3d-mineclaude",
       "src": "media/learning/open3d-mineclaude.webp",
       "alt": "A first-person voxel landscape contains leafy trees, tall grass and water, with health and hotbar displays.",
@@ -12713,6 +13888,19 @@
       "sha256": "04090e58c76a2a54ce0dc6434f537ef140c0cf71d2f9fd16dd8d22c691252f8c"
     },
     {
+      "id": "open3d-jiggle-kings",
+      "src": "media/learning/open3d-jiggle-kings.webp",
+      "alt": "A red jelly character surrounded by candy creatures near a crown flag in a grassy arena, with health and a timer visible.",
+      "caption": "Jiggle Kings in Solo mode, with candy creatures gathering around the player in the toy arena.",
+      "sourceUrl": "https://gamesbyai.github.io/jiggle-kings/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T12:41:16.106Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 69530,
+      "sha256": "5343b83b8b169f6d789d305053cd9f28e5bd07ab346f932fc1aeba113890108f"
+    },
+    {
       "id": "open3d-core-business",
       "src": "media/learning/open3d-core-business.webp",
       "alt": "A mining pod rests between upgrade and repair shops on Mars, above excavated tunnels with fuel and cargo displays.",
@@ -12755,6 +13943,19 @@
       "sha256": "d1a095c9b29bb7c4f0d433adea0d78c2a66804fe805d020ce7c0b52982f19248"
     },
     {
+      "id": "open3d-claude-opus-5-5-demo",
+      "src": "media/learning/open3d-claude-opus-5-5-demo.webp",
+      "alt": "A pelican rides a bicycle along a seaside road at sunset, with the live speed and ride displays.",
+      "caption": "The active coastal route in the author's Pelican on a Bike browser demo.",
+      "sourceUrl": "https://claude-opus-5-5.riba2534.cn/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:49:44.222Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 71462,
+      "sha256": "d5832ffaae78fc98cd85e8ae97199460146ba7f7d105c12ab9a2a1d9de158426"
+    },
+    {
       "id": "open3d-racing-web-game",
       "src": "media/learning/open3d-racing-web-game.webp",
       "alt": "A red block-shaped race car crosses a checkered start line behind blue and yellow rivals on a curved track.",
@@ -12781,6 +13982,58 @@
       "height": 720,
       "bytes": 93774,
       "sha256": "ac178ee3df28b907e07d693268066cb1187259bfeb95be861e2db4a706db158a"
+    },
+    {
+      "id": "open3d-quoridor-3d",
+      "src": "media/learning/open3d-quoridor-3d.webp",
+      "alt": "A wooden Quoridor board with two pawns and rows of fence pieces; the light pawn has advanced one square.",
+      "caption": "Quoridor 3D after the light pawn's first move.",
+      "sourceUrl": "https://kccqzy.github.io/quoridor-3d/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T06:47:18.499Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 197014,
+      "sha256": "0892bf0f7ac77cf79b09bfb126aa07c69ff451d09cec76b0f39aea04f04c1951"
+    },
+    {
+      "id": "open3d-ludo-3d",
+      "src": "media/learning/open3d-ludo-3d.webp",
+      "alt": "A 3D Ludo board with red and yellow pieces beside a die showing two and the turn scoreboard.",
+      "caption": "Ludo 3D against the computer, after a roll of two.",
+      "sourceUrl": "https://horladoyin.github.io/Ludo-3D/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T06:47:29.268Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 30798,
+      "sha256": "0be17d876225f371e9a3327a8ad068416af87f287f52474049de7f41f99de58f"
+    },
+    {
+      "id": "open3d-bejewelled-clone",
+      "src": "media/learning/open3d-bejewelled-clone.webp",
+      "alt": "An eight-by-eight grid of colorful gems beside the princess ability, gem counter and Dragon Threat meter.",
+      "caption": "Princess Puzzle gameplay board after selecting Dawn.",
+      "sourceUrl": "https://aieatassam.github.io/bejewelled-clone/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T07:14:49.648Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 38616,
+      "sha256": "05aab3de8addc26d7499529486e5b34fc805354543862215a0afaafa5ccdde59"
+    },
+    {
+      "id": "open3d-sunset-down",
+      "src": "media/learning/open3d-sunset-down.webp",
+      "alt": "A first-person view across a fairground at sunset with status indicators, a countdown and a minimap.",
+      "caption": "The opening wave in Sunset Hollow.",
+      "sourceUrl": "https://sunset-down.vercel.app/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:34:09.741Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 101746,
+      "sha256": "5ad4e9541f40aa9521074d939f1fdb80e1f2e758ef5a314ff4ae3bd407f52198"
     },
     {
       "id": "open3d-blockworld",
@@ -12837,6 +14090,32 @@
       "height": 720,
       "bytes": 78252,
       "sha256": "61ff28a6f9f0703bc0b34a538b7cb259f3b42b71ab036aff3b07b0f1506e2e70"
+    },
+    {
+      "id": "open3d-magiccarpetwizard",
+      "src": "media/learning/open3d-magiccarpetwizard.webp",
+      "alt": "A low flight over the Amber City with rings ahead and the spell and speed indicators visible.",
+      "caption": "Solo flight over the Amber City in Magic Carpet Wizard.",
+      "sourceUrl": "https://threapchills.github.io/MagicCarpetWizard/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:33:14.034Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 77952,
+      "sha256": "340253c992903262441f4e8b8e7359db9771a322103131599e80de09d748e550"
+    },
+    {
+      "id": "open3d-astrafloor",
+      "src": "media/learning/open3d-astrafloor.webp",
+      "alt": "A pistol faces an industrial quarantine yard with cargo containers, barriers and the first-wave HUD.",
+      "caption": "The first wave in the author's Astra Floor browser build.",
+      "sourceUrl": "https://astrafloor.berochlu.workers.dev/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T10:26:34.403Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 53322,
+      "sha256": "343857543418dd0e411164e68187b724758673fd279d92d026a3b77316b82583"
     },
     {
       "id": "open3d-gpt6-astra-one-shot-games",
@@ -12909,6 +14188,20 @@
       "sha256": "b74c67f3239a3e7b96889d7fd4f8e5e9ef6d712adc18254fcd607aa2f9056040"
     },
     {
+      "id": "open3d-meridian-wake-g6a",
+      "src": "media/learning/open3d-meridian-wake-g6a.webp",
+      "alt": "The Sparrow flies beside a low-poly planet and orbital station, with an active mission and flight instruments on screen.",
+      "caption": "Creator-published gameplay screenshot. A flight near New Boston, captured in the creator’s historical Meridian Wake verification report. Image rights remain with the original creator.",
+      "sourceUrl": "https://github.com/michaelcrosato/meridian-wake-g6a/blob/19e49a23f4ce9e41c3d937a73e6a9973cf3b49fd/docs/verification.md",
+      "origin": "creator-screenshot",
+      "reviewedAt": "2026-11-20",
+      "originalImageUrl": "https://raw.githubusercontent.com/michaelcrosato/meridian-wake-g6a/19e49a23f4ce9e41c3d937a73e6a9973cf3b49fd/docs/images/flight.png",
+      "width": 1280,
+      "height": 720,
+      "bytes": 37620,
+      "sha256": "6b79e95de1519014cb525f22f29b3a0182dac5e67be97cfbd4ec9187ea17350e"
+    },
+    {
       "id": "open3d-turbo-rumble",
       "src": "media/learning/open3d-turbo-rumble.webp",
       "alt": "Small cars race around a curved track beside lap, room and standings panels.",
@@ -12923,6 +14216,19 @@
       "sha256": "5f5607e35ba0b6efa2e60930030c353f79dd044613270932aed4803aab05c2c0"
     },
     {
+      "id": "open3d-threejs-forest-census",
+      "src": "media/learning/open3d-threejs-forest-census.webp",
+      "alt": "Voxel characters and chicks in a forest clearing beneath a yellow-chick counting goal and a 17.79-second timer.",
+      "caption": "The active counting round in Forest Census, with yellow chicks scattered among other animals in a voxel clearing.",
+      "sourceUrl": "https://forestcensus.aioriented.dev/forest",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T12:58:06.226Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 31522,
+      "sha256": "15cf17f1f989312b8ccde3877f3e363b5470450c51b1587f1ccfc089c72021de"
+    },
+    {
       "id": "open3d-highest-wins",
       "src": "media/learning/open3d-highest-wins.webp",
       "alt": "A blocky character jumps between floating colored platforms above a dark void.",
@@ -12935,6 +14241,19 @@
       "height": 720,
       "bytes": 8262,
       "sha256": "ee10b0ed2ebdd0b472bb4045f9ab4262a38e97c2e29626e72556c450fc2a2c57"
+    },
+    {
+      "id": "open3d-snake-3d-fps",
+      "src": "media/learning/open3d-snake-3d-fps.webp",
+      "alt": "A green segmented snake in a dark arena, with a small red object near a wall and a centered crosshair.",
+      "caption": "The running first-person Snake scene shows the snake segments, aim point, score and length counter.",
+      "sourceUrl": "https://pcarioca.github.io/snake-3d-fps/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T15:20:06.500Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 4366,
+      "sha256": "75bf1be3c16542790d06445cf7f9c3e8047ca2016ad5610a8e801ff53735a8f8"
     },
     {
       "id": "open3d-how-to-suck",
@@ -13077,6 +14396,19 @@
       "sha256": "940f5e8ffe6a7f917577779d8c57d9d750facffe1c01d7fe1ece5840701768dd"
     },
     {
+      "id": "open3d-vibecraft",
+      "src": "media/learning/open3d-vibecraft.webp",
+      "alt": "First-person voxel coastline with leafy blocks, blue sea, a held grass block, and a nine-slot hotbar.",
+      "caption": "VibeCraft gameplay overlooking a voxel coastline with a grass block selected.",
+      "sourceUrl": "https://alaggydev.github.io/vibecraft/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T12:03:39.703Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 65222,
+      "sha256": "461d618b3ffa11a02cf7ab71580381382ecee552746429a1433157e1616d0ef5"
+    },
+    {
       "id": "open3d-saber-battle",
       "src": "media/learning/open3d-saber-battle.webp",
       "alt": "Characters wield glowing swords inside a dim stone dungeon, surrounded by combat and equipment panels.",
@@ -13189,6 +14521,32 @@
       "sha256": "bb71903b6ee4c3217075c8c879be7a51844e3d5a27dc3fb50e97b8d81aa4b522"
     },
     {
+      "id": "open3d-3d-space-dodge",
+      "src": "media/learning/open3d-3d-space-dodge.webp",
+      "alt": "A blue sphere on a dark three-dimensional grid with red cubes around it.",
+      "caption": "The manual 3D Space Dodge game in progress.",
+      "sourceUrl": "https://aigamingdev.com/games/3d-space-dodge/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:00:15.759Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 29024,
+      "sha256": "362416f8a94d096ba09706e1cea7a2a51587e105296caa5e75826092dee3dbd9"
+    },
+    {
+      "id": "open3d-embervale",
+      "src": "media/learning/open3d-embervale.webp",
+      "alt": "A voxel character in a green grove with paths, trees, and live health and wave indicators.",
+      "caption": "The first wave in Embervale's grove.",
+      "sourceUrl": "https://embervale-amber.vercel.app/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:06:29.832Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 100264,
+      "sha256": "18b1146fd9995efce84e70fce61c75379b384621f54eb9e04291064a29bb116c"
+    },
+    {
       "id": "open3d-3d-chess",
       "src": "media/learning/open3d-3d-chess.webp",
       "alt": "Black and white chess pieces stand on a three-dimensional board beneath a White turn indicator.",
@@ -13245,6 +14603,19 @@
       "sha256": "d039ce6a6f6f1b3f8fa9502a23d6dca44e8466de8cad9bbc12afb1ca446cde9a"
     },
     {
+      "id": "open3d-x-game-template",
+      "src": "media/learning/open3d-x-game-template.webp",
+      "alt": "A blue character among trees below a trail of floating bananas, with a points and time display.",
+      "caption": "The timed collection scene in the Macaw example.",
+      "sourceUrl": "https://grokgames.vercel.app/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T08:57:02.864Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 22692,
+      "sha256": "f15b67284a9bd452f7e71f3f6f6443cbde8f4a2423212276c58462996e36a186"
+    },
+    {
       "id": "open3d-rpg",
       "src": "media/learning/open3d-rpg.webp",
       "alt": "A first-person dungeon view faces a dark stone wall with four party portraits, health bars and an interaction log.",
@@ -13273,6 +14644,19 @@
       "sha256": "76b6e242aef8ba74b4c5a90f5f93adb3568d43a54ba94ca8ea064cc7a256bbd3"
     },
     {
+      "id": "open3d-cozy-isle",
+      "src": "media/learning/open3d-cozy-isle.webp",
+      "alt": "Two low-poly villagers stand by a campfire near a bridge, with daily tasks and resource counters visible.",
+      "caption": "The island plaza and daily task panel in Cozy Isle.",
+      "sourceUrl": "https://cozy-isle.hellokaton8143.workers.dev/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:01:55.812Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 40510,
+      "sha256": "2d802adc66673a4a69b00c3004dba2650d3c18b1f42c1bddb0ad03c88a49f79c"
+    },
+    {
       "id": "open3d-round1",
       "src": "media/learning/open3d-round1.webp",
       "alt": "Bonsai Skate Runner round 1 gameplay with a skateboarder, road obstacles, coins and trick score",
@@ -13285,6 +14669,19 @@
       "height": 720,
       "bytes": 11142,
       "sha256": "9393daf936636d41d70a7cd4af79bd81b88dd42576bac416768f5ed0272bcaf8"
+    },
+    {
+      "id": "open3d-game-jellyjungle",
+      "src": "media/learning/open3d-game-jellyjungle.webp",
+      "alt": "A pink jelly jumps on a floating island, with a crystal counter and a running timer.",
+      "caption": "An active round in Jelly Jungle's author-provided Classic mode.",
+      "sourceUrl": "https://experimental-jelly-jungle.quantumflare.ai/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:12:55.334Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 50132,
+      "sha256": "1b4d344eacff74704510c571a95082d75935e17f201fd5b1202b52b0d59fbd8c"
     },
     {
       "id": "open3d-neon-racer",
@@ -13327,6 +14724,19 @@
       "height": 720,
       "bytes": 33478,
       "sha256": "f755df5cb9a383b903094af05d71e10b8410b5549aa3033f95175ad907c420de"
+    },
+    {
+      "id": "open3d-feiticeir0-github-io",
+      "src": "media/learning/open3d-feiticeir0-github-io.webp",
+      "alt": "A neon ring in a dark game world with live level, score and lives indicators.",
+      "caption": "Level one of the Neon Grid game in progress.",
+      "sourceUrl": "https://feiticeir0.github.io/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T09:29:29.035Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 10388,
+      "sha256": "1051f432233d65b8fd58b6f287cb7071b15f84386465a0d103f5957c7e12cfb3"
     },
     {
       "id": "open3d-viben-ring",
@@ -13383,6 +14793,19 @@
       "height": 720,
       "bytes": 69330,
       "sha256": "04922d383ab979df2f4054b8d7041e940d00b9d4c2cab936b171909cf756dcdc"
+    },
+    {
+      "id": "open3d-santa-game",
+      "src": "media/learning/open3d-santa-game.webp",
+      "alt": "Santa's sleigh flies above a snowy village with glowing chimney targets, a falling gift and a countdown.",
+      "caption": "Santa Express gameplay after dropping a gift.",
+      "sourceUrl": "https://thestringtheories.github.io/Santa-Game/",
+      "origin": "browser-capture",
+      "capturedAt": "2026-11-30T07:19:01.455Z",
+      "width": 1280,
+      "height": 720,
+      "bytes": 103564,
+      "sha256": "91f350649af31f74b44a4da202925b33f25765f241cd8c7d8ea29de0b4f4b9c7"
     },
     {
       "id": "open3d-pitch-patrol",

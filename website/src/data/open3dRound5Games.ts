@@ -649,10 +649,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Shuttle Strike",
-      "url": "https://github.com/fedifianto/shuttlestrike",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Shuttle Strike",
+      "url": "https://fedifianto.github.io/shuttlestrike/",
+      "note": "Author-hosted web game loaded in a sandboxed cloud browser on 2026-11-30. The live court and racket rendered in mouse mode."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -739,10 +739,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for EmberDeep",
-      "url": "https://github.com/DNDNoob/EmberDeep",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play EmberDeep",
+      "url": "https://dndnoob.github.io/EmberDeep/classic.html",
+      "note": "The creator-documented classic web build loaded its procedural maze in a sandboxed browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -784,10 +784,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Fable Experiment",
-      "url": "https://github.com/ravikiran-panchal/fable-experiment",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Hidden Ember",
+      "url": "https://ravikiran-panchal.github.io/fable-experiment/play.html#roam",
+      "note": "The author's documented roam route loaded and rendered the active village in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -874,10 +874,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for The Lost Temple",
-      "url": "https://github.com/eval-forge/opus-v-fable",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play The Lost Temple: Fable 5.2",
+      "url": "https://eval-forge.github.io/opus-v-fable/play/fable-5.2-xhigh/",
+      "note": "The author-published Fable 5.2 The Lost Temple build loaded and rendered the active approach level in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -1054,10 +1054,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Galloper Rail Shooter",
-      "url": "https://github.com/ealdent/the-grove/blob/main/rail-shooter/fable-5.2-high-rail-shooter.html",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Galloper Rail Shooter",
+      "url": "https://ealdent.github.io/the-grove/rail-shooter/fable-5.2-high-rail-shooter.html",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The active gameplay view rendered after starting the game."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -1144,10 +1144,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Tiny Planet Tour",
-      "url": "https://github.com/AaronXu-Lab/Aaron-Portfolio/commit/74e6719f7f933c109aed97cea641a9a5ff2b4973",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Tiny Planet Tour",
+      "url": "https://www.xuweinan.com/tools/prompt-lab/entries/fable-5-2-pelican-run-01/",
+      "note": "The exact Prompt Lab entry hosted by its creator loaded its playable scene in a sandboxed browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -1189,10 +1189,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Ceba",
-      "url": "https://github.com/gavilanbe/ceba",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Ceba",
+      "url": "https://gavilanbe.github.io/ceba/",
+      "note": "Author-hosted GitHub Pages build linked from the README; loaded in a sandboxed cloud browser on 2026-11-30. The opening village rendered and responded to movement."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -1279,10 +1279,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Lanternfall",
-      "url": "https://github.com/loktar00/lanternfall",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Lanternfall",
+      "url": "https://loktar00.github.io/lanternfall/",
+      "note": "The author's GitHub Pages build loaded and rendered the live Low Moor stage in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -1684,10 +1684,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Vaquitas de Bloque",
-      "url": "https://github.com/ivolivares/vaquitas-de-bloque",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Vaquitas de Bloque",
+      "url": "https://vaquitas-de-bloque.vercel.app/",
+      "note": "The release on the author's repository homepage loaded and rendered active Adventure Mode in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -1729,10 +1729,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Voxel GT",
-      "url": "https://github.com/mercurious/voxel-gt-fable",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Voxel GT",
+      "url": "https://mercurious.github.io/voxel-gt-fable/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The race view and running lap timer rendered after Race."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -1774,10 +1774,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Frostline Kart",
-      "url": "https://github.com/sorrycc/fable-arcade/tree/main/games/mario-kart-snow",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Frostline Kart",
+      "url": "https://sorrycc.github.io/fable-arcade/games/mario-kart-snow/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The starting grid and gameplay HUD rendered after Enter."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -1819,10 +1819,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Fable Theft Auto 5.1",
-      "url": "https://github.com/sorrycc/fable-arcade/tree/main/games/voxel-gta-city",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Fable Theft Auto 5.1",
+      "url": "https://sorrycc.github.io/fable-arcade/games/voxel-gta-city/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The city and gameplay HUD rendered after Click to Play."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -1954,10 +1954,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Sunset Drive",
-      "url": "https://github.com/taarichandaria/car-game-fable-5-test",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Sunset Drive",
+      "url": "https://car-game-fable-5-test.vercel.app/",
+      "note": "The release on the author's repository homepage loaded directly into the rendered driving scene in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -2449,10 +2449,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Riftline",
-      "url": "https://github.com/wongh26/claude_fps",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Riftline",
+      "url": "https://wongh26.github.io/claude_fps/",
+      "note": "The author's same-account GitHub Pages build loaded and rendered its local Practice round in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -2539,10 +2539,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for SHUTTERPINE",
-      "url": "https://github.com/DQuanBui/shutterpine",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play SHUTTERPINE",
+      "url": "https://dquanbui.github.io/shutterpine/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The active gameplay view rendered after starting the game."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -2629,10 +2629,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for fable-builds / Passage",
-      "url": "https://github.com/clockendbader/fable-builds/tree/main/passage",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Passage",
+      "url": "https://clockendbader.github.io/fable-builds/passage/",
+      "note": "The author's same-account Pages release loaded and rendered the first interactive cube puzzle in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -2674,10 +2674,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for PaletteRider",
-      "url": "https://github.com/Aashishgtbit/PaletteRider",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play PaletteRider",
+      "url": "https://aashishgtbit.github.io/PaletteRider/",
+      "note": "The author's GitHub Pages build loaded a rideable painting scene in a sandboxed browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -3034,10 +3034,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for The Long Climb / Thirty Days",
-      "url": "https://github.com/HILAYTRIVEDI/thirty-days",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Thirty Days",
+      "url": "https://hilaytrivedi.github.io/thirty-days/",
+      "note": "The same-author Pages build loaded and rendered the interactive neighborhood in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -3124,10 +3124,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Liquid Labyrinth",
-      "url": "https://github.com/tuki0918/maze-exit",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Liquid Labyrinth",
+      "url": "https://maze.bbbit.cc/?seed=2zdmhk&size=5&shape=cube",
+      "note": "The build on the author's repository homepage loaded and rendered an active seeded maze in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -3214,10 +3214,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Escape the Fable",
-      "url": "https://github.com/ai-gamez-r-funz/escape-the-fable",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Escape the Fable",
+      "url": "https://ai-gamez-r-funz.github.io/escape-the-fable/",
+      "note": "The author's matching GitHub Pages build loaded and rendered a generated detective office in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -3259,10 +3259,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Rawza Ring",
-      "url": "https://github.com/Hashmatullahzaher/mazar-rawza-race",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Rawza Ring",
+      "url": "https://hashmatullahzaher.github.io/mazar-rawza-race/",
+      "note": "Author-hosted GitHub Pages build linked from the README; loaded in a sandboxed cloud browser on 2026-11-30 and rendered the on-track race scene."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -3574,10 +3574,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Echo Arcade",
-      "url": "https://github.com/zhgarylu/everyday-game",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Metro: Everyday Game",
+      "url": "https://zhgarylu.github.io/everyday-game/metro/",
+      "note": "The author-published Metro episode loaded and rendered the live station in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -4024,10 +4024,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for SKYWARD — Dawn Patrol",
-      "url": "https://gist.github.com/senko/30166e7cdf71cf50751f55eaea9937de",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Skyward: Dawn Patrol",
+      "url": "https://senko.net/vibecode-bench/2026/flysim-gpt-6.1-terra.html",
+      "note": "The author's exact GPT-6.1 Terra Skyward release loaded and rendered active flight in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -4069,10 +4069,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Blockhaven",
-      "url": "https://gist.github.com/senko/0e0bd05e9af24a7074847db085da1109",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Blockhaven",
+      "url": "https://senko.net/vibecode-bench/2026/voxel-gpt-6.1-terra.html",
+      "note": "The author's exact GPT-6.1 Terra Blockhaven release loaded and rendered the active voxel world in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -4339,10 +4339,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Putt Quest",
-      "url": "https://github.com/leonvanzyl/3d-golf-sonnet",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Putt Quest",
+      "url": "https://3d-golf-sonnet.vercel.app/",
+      "note": "The build on the author's repository homepage loaded and rendered the first-hole aiming view in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -4429,10 +4429,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Splash Rush (Claude Sonnet 5.5 Version)",
-      "url": "https://github.com/KJLKurt/waterslide-game-sonnet-5.5",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Splash Rush",
+      "url": "https://kjlkurt.github.io/waterslide-game-sonnet-5.5/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The starting-line view and gameplay HUD rendered after Play Race."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -4474,10 +4474,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Splashline (GPT-6 Astra Version)",
-      "url": "https://github.com/KJLKurt/waterslide-game-astra",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Splashline",
+      "url": "https://kjlkurt.github.io/waterslide-game-astra/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The waterslide race and live HUD rendered."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -4969,10 +4969,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for GRIDX",
-      "url": "https://github.com/jarvis-llm-codec/gridx",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play GRIDX",
+      "url": "https://jarvis-llm-codec.github.io/gridx/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The active gameplay view rendered after starting the game."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -5239,10 +5239,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Manifest",
-      "url": "https://github.com/ieve-rothe/manifest",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Manifest",
+      "url": "https://ieve.me/manifest/",
+      "note": "The build on the author's repository homepage loaded and rendered the active Wasteland Expedition mission in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -6004,10 +6004,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for TukTuk",
-      "url": "https://github.com/basemazab/tuktuk",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play TukTuk",
+      "url": "https://basemazab.github.io/tuktuk/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The active gameplay view rendered after starting the game."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -6094,10 +6094,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Soccer 3D",
-      "url": "https://github.com/ShaunPrice/soccer-3d",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Pocket Soccer 3D",
+      "url": "https://shaunprice.github.io/soccer-3d/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The match field and controls rendered after Kick Off."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -6319,10 +6319,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Black Door",
-      "url": "https://github.com/green-workshop/black-door",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Black Door",
+      "url": "https://green-workshop.github.io/black-door/",
+      "note": "Author-hosted GitHub Pages build linked from the README; loaded in a sandboxed cloud browser on 2026-11-30 and rendered the first-person scene after Deploy."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -6544,10 +6544,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for AI F1 Racing Game",
-      "url": "https://github.com/hirosichen/ai-f1-racing-game",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Aurora Grand Prix",
+      "url": "https://vibe-f1-racing.pages.dev/",
+      "note": "The repository's recorded Cloudflare Pages build loaded and rendered the race grid and HUD in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -6679,10 +6679,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Palmera Bay",
-      "url": "https://github.com/vcahlik/palmera-bay",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Palmera Bay",
+      "url": "https://cahlik.net/palmera-bay/",
+      "note": "The release on the author's repository homepage loaded and rendered the driving view and HUD in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -6904,10 +6904,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Claude Code Games",
-      "url": "https://github.com/opivankristovi/Claude_Code_Games",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "label": "Play Neon Arkanoid (collection game)",
+      "kind": "playable",
+      "url": "https://opivankristovi.github.io/Claude_Code_Games/Arkanoid/",
+      "note": "This author-hosted GitHub Pages build is one 2D member of the Claude Code Games collection. Its Level 1 gameplay rendered in a sandboxed cloud browser on 2026-11-22."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -6994,10 +6994,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for three-quake",
-      "url": "https://github.com/mrdoob/three-quake",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play three-quake",
+      "url": "https://mrdoob.github.io/three-quake/",
+      "note": "The author's GitHub Pages port loaded its shareware game scene in a sandboxed browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -7309,10 +7309,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for GR KART · Sakura Circuit",
-      "url": "https://github.com/Guilh/gr-kart-game",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play GR Kart: Sakura Circuit",
+      "url": "https://gr-kart-sakura-circuit.vercel.app/",
+      "note": "The release on the author's repository homepage loaded and rendered the time-trial course and race HUD in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -7534,10 +7534,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Maze Hunter",
-      "url": "https://github.com/ehsanhaque/maze-hunter-fps",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Maze Hunter FPS",
+      "url": "https://ehsanhaque.github.io/maze-hunter-fps/",
+      "note": "Author-hosted GitHub Pages build linked from the author Gist; loaded in a sandboxed cloud browser on 2026-11-30 and rendered the first-person maze scene."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -7669,10 +7669,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Stick Fight",
-      "url": "https://github.com/nhaouari/stickfight",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Stick Fight",
+      "url": "https://nhaouari.github.io/stickfight/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The arena and gameplay HUD rendered after Enter."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -8344,10 +8344,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for PolyTrack Racing Game",
-      "url": "https://github.com/KProtoType/polytrack-racing-game",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play PolyTrack Racing",
+      "url": "https://polytrack-racing-game-6boy.vercel.app/",
+      "note": "The release on the author's configured repository homepage loaded and rendered an active lap in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -8434,10 +8434,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Endless Runner",
-      "url": "https://github.com/darupong/vite-endless-runner-game",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Subway Rush",
+      "url": "https://vite-game-beta.vercel.app/",
+      "note": "The release on the author's repository homepage loaded and rendered an active run in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -8524,10 +8524,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Vibenstein ThreeD",
-      "url": "https://github.com/yarlson/vibenstein3d",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Vibenstein 3D",
+      "url": "https://vibenstein3d.yarlson.dev/",
+      "note": "The build on the author's repository homepage loaded and rendered the real maze game in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -8929,10 +8929,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for HAYMAKER",
-      "url": "https://github.com/ethan-goldstein/haymaker-boxing",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play HAYMAKER",
+      "url": "https://ethan-goldstein.github.io/haymaker-boxing/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The first Freeplay round rendered after Touch Gloves."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -9154,10 +9154,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for local-llm / Breakout 3D",
-      "url": "https://github.com/ChristianTracy/local-llm/tree/main/breakout-3d",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play local-llm / Breakout 3D",
+      "url": "https://christiantracy.github.io/local-llm/breakout-3d/models/qwen3-8-RIDGE/index.html",
+      "note": "Author-hosted GitHub Pages qwen3-8-RIDGE build from the benchmark gallery; loaded in a sandboxed cloud browser on 2026-11-30 and rendered the active game after Space."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -9379,10 +9379,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Voxel Sandbox with Internet",
-      "url": "https://github.com/cod-git12/voxel-sandbox",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Voxel Sandbox",
+      "url": "https://voxel-sandbox-seven.vercel.app/",
+      "note": "The release on the author's repository homepage loaded and rendered the sandbox terrain and avatar in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -9919,10 +9919,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Undead Siege 3D",
-      "url": "https://github.com/itsababseh/undead-siege-3d",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Undead Siege",
+      "url": "https://itsababseh.github.io/undead-siege-3d/",
+      "note": "The author's GitHub Pages build loaded and rendered the solo round in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -9964,10 +9964,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Abyssal Raid",
-      "url": "https://github.com/TCCarneiro/game_abyssal-raid",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Abyssal Raid",
+      "url": "https://tccarneiro.github.io/game_abyssal-raid/",
+      "note": "The build on the author's repository homepage loaded and rendered the active Whisperwood round in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -10189,10 +10189,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Cyberpunk Neon City 3D",
-      "url": "https://github.com/romangalaxys10-spec/godot-cyberpunk-neon-city",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Neon District",
+      "url": "https://godot-cyberpunk-city-ryzenadvanceds-projects.vercel.app/",
+      "note": "The Play in Browser release linked by the author loaded directly into the rendered driving scene in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -10234,10 +10234,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Barista Shift / Смена",
-      "url": "https://github.com/swan4er/opus-100-projects/tree/main/103-barista-shift",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Barista Shift / Смена",
+      "url": "https://swan4er.github.io/opus-100-projects/103-barista-shift/",
+      "note": "Author-hosted GitHub Pages build linked from the project collection; loaded in a sandboxed cloud browser on 2026-11-30 and rendered the kiosk scene in the built-in no-key demo mode."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -10279,10 +10279,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Mini Royale",
-      "url": "https://github.com/Premshaw23/Mini-Royale",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Mini Royale",
+      "url": "https://mini-royale.vercel.app/",
+      "note": "The creator-linked Vercel release loaded its solo bot arena in a sandboxed browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -10369,10 +10369,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Crazy Uber",
-      "url": "https://github.com/filipef101/crazy-uber",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Crazy Uber",
+      "url": "https://filas.me/crazy-uber/",
+      "note": "The build on the author's repository homepage loaded and rendered the active city driving scene in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -10639,10 +10639,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Canvas & Wire",
-      "url": "https://gist.github.com/senko/afbc29324f082fdb6c3dbf35540b08e6",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Canvas & Wire",
+      "url": "https://senko.net/vibecode-bench/2026/flysim-fable-5.2.html",
+      "note": "The author's exact Fable 5.2 Canvas & Wire build loaded and rendered the active patrol scene in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -10684,10 +10684,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Tessera",
-      "url": "https://gist.github.com/senko/ecb4081653c4b3f192e7fdade9bba7a9",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Tessera",
+      "url": "https://senko.net/vibecode-bench/2026/voxel-fable-5.2.html",
+      "note": "The author's exact Fable 5.2 Tessera build loaded and rendered the active voxel world in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -10999,10 +10999,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for My Roguelike",
-      "url": "https://github.com/speedygfw/rougelike-vibe",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play My Roguelike",
+      "url": "https://speedygfw.github.io/rougelike-vibe/",
+      "note": "The same-author GitHub Pages build loaded and rendered the Village of Oakhaven gameplay scene in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -11044,10 +11044,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Star Wars: X-Wing Trench Run",
-      "url": "https://github.com/samlin-ai/vibe-coding-happy-hour/tree/main/examples/x-wing",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play X-Wing Trench Run",
+      "url": "https://samlin-ai.github.io/vibe-coding-happy-hour/examples/x-wing/",
+      "note": "The game linked by the author's GitHub Pages collection loaded and rendered the trench and flight HUD in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -11179,10 +11179,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for 3D Car Racing Game",
-      "url": "https://github.com/CodeWithVinz/3D-Car-Racing-Game",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play 3D Car Racing Game",
+      "url": "https://codewithvinz.github.io/3D-Car-Racing-Game/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The road and car rendered after the loading overlay cleared."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -11224,10 +11224,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for AI Horror Games",
-      "url": "https://github.com/KostiKoNeuro/ai-horror-games",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Protocol: Don’t Look",
+      "url": "https://kostikoneuro.github.io/ai-horror-games/episode-1-scare-kostya/gemini-4-argon/game/",
+      "note": "The author's exact Protocol: Don't Look release loaded and rendered an active level in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -11269,10 +11269,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Scoundrel Solitaire",
-      "url": "https://github.com/konstantint/scoundrel-solitaire",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Scoundrel Solitaire (3D)",
+      "url": "https://konstantint.github.io/scoundrel-solitaire/index-3d.html",
+      "note": "Author-hosted 3D edition loaded in a sandboxed cloud browser on 2026-11-30. Starting the game dealt the first room."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -11449,10 +11449,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Claude Opus 5.5 Games",
-      "url": "https://github.com/PromptEngineer48/claude-opus-5.5-games",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "label": "Play Mortal Clash (classic mode verified)",
+      "url": "https://promptengineer48.github.io/claude-opus-5.5-games/mortal-clash/",
+      "kind": "playable",
+      "note": "The author-hosted Mortal Clash build is one member of this collection. Its classic 2D mode rendered an active match in a sandboxed cloud browser on 2026-11-22; the 3D character mode was not verified."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -11494,10 +11494,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for opus55-3d-games",
-      "url": "https://github.com/xiiyioozzz/opus55-3d-games",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play QQ Speed 3D",
+      "url": "https://games.xdullboy.com/qq-speed/",
+      "note": "The author-listed QQ Speed web demo loaded and rendered the race scene in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -11719,10 +11719,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Ink Arcade",
-      "url": "https://github.com/tanuu5/ink-arcade",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Ink Rail",
+      "url": "https://tanuu5.github.io/ink-arcade/ink-rail.html",
+      "note": "The exact author-published Ink Rail route loaded and rendered the active game scene in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -12034,10 +12034,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Clawd 7/8",
-      "url": "https://github.com/tanuu5/clawd-7-8",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Clawd 7/8",
+      "url": "https://tanuu5.github.io/clawd-7-8/",
+      "note": "The author's GitHub Pages build loaded and rendered the active rhythm lanes in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -12079,10 +12079,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Claudopoly / Landlord: London 2026",
-      "url": "https://github.com/teddyjames1995/Claudopoly",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Landlord: London 2026",
+      "url": "https://claudopoly.vercel.app/",
+      "note": "The author's configured repository homepage loaded directly into the game board in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -12259,10 +12259,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for OpusCraft",
-      "url": "https://github.com/Oppenheimerism/OpusCraft",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play OpusCraft",
+      "url": "https://opuscraft.pages.dev/",
+      "note": "The release on the author's repository homepage loaded a single-player world and rendered active gameplay in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -12664,10 +12664,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Pixel Tactical Shooter",
-      "url": "https://github.com/Vadaski/pixel-tactical-shooter",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Pixel Tactical Shooter",
+      "url": "https://vadaski.github.io/pixel-tactical-shooter/",
+      "note": "Author-hosted GitHub Pages build deployed from the project repository; loaded in a sandboxed cloud browser on 2026-11-30 and rendered the Training Yard after Deploy."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -12979,10 +12979,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Jiggle Kings",
-      "url": "https://github.com/gamesbyai/jiggle-kings",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Jiggle Kings",
+      "url": "https://gamesbyai.github.io/jiggle-kings/",
+      "note": "Author-hosted GitHub Pages build linked from the README; loaded in a sandboxed cloud browser on 2026-11-30 and rendered the arena in Solo mode."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -13159,10 +13159,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for claude-opus-5-5-demo",
-      "url": "https://github.com/riba2534/claude-opus-5-5-demo",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Pelican on a Bike",
+      "url": "https://claude-opus-5-5.riba2534.cn/",
+      "note": "The author-linked Pelican on a Bike demo loaded and rendered the coastal ride in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -13294,10 +13294,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Quoridor 3D",
-      "url": "https://github.com/kccqzy/quoridor-3d",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Quoridor 3D",
+      "url": "https://kccqzy.github.io/quoridor-3d/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The board rendered and a pawn moved."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -13339,10 +13339,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Ludo 3D",
-      "url": "https://github.com/Horladoyin/Ludo-3D",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Ludo 3D",
+      "url": "https://horladoyin.github.io/Ludo-3D/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The 3D board rendered and processed a dice roll."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -13384,10 +13384,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Bejewelled Clone",
-      "url": "https://github.com/AieatAssam/bejewelled-clone",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Princess Puzzle",
+      "url": "https://aieatassam.github.io/bejewelled-clone/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The playable gem board rendered after skipping the introduction."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -13474,10 +13474,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Sunset Hollow",
-      "url": "https://github.com/sajalrajhans1/Sunset-Down",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Sunset Hollow",
+      "url": "https://sunset-down.vercel.app/",
+      "note": "The release on the author's repository homepage loaded and rendered the live first wave in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -13789,10 +13789,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Magic Carpet Wizard",
-      "url": "https://github.com/threapchills/MagicCarpetWizard",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Magic Carpet Wizard",
+      "url": "https://threapchills.github.io/MagicCarpetWizard/",
+      "note": "The author's GitHub Pages build loaded and rendered the solo flying scene in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -13834,10 +13834,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Astra Floor",
-      "url": "https://github.com/BEROCHLU/astrafloor",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Astra Floor",
+      "url": "https://astrafloor.berochlu.workers.dev/",
+      "note": "The developer-linked Cloudflare Workers build loaded and rendered the solo quarantine arena in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -14374,10 +14374,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Forest Census",
-      "url": "https://github.com/chongdashu/threejs-forest-census",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Forest Census",
+      "url": "https://forestcensus.aioriented.dev/forest",
+      "note": "The creator's showcase links directly to this Forest Census build. The timed counting round loaded in a sandboxed browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -14464,10 +14464,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Snake 3D FPS",
-      "url": "https://github.com/Pcarioca/snake-3d-fps",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Snake 3D FPS",
+      "url": "https://pcarioca.github.io/snake-3d-fps/",
+      "note": "The matching creator GitHub Pages release loaded its playable scene in a sandboxed browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -15049,10 +15049,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for VibeCraft",
-      "url": "https://github.com/ALaggyDev/vibecraft",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play VibeCraft",
+      "url": "https://alaggydev.github.io/vibecraft/",
+      "note": "Author-hosted GitHub Pages build linked from the project repository; loaded in a sandboxed cloud browser on 2026-11-30 and rendered the voxel world after Click to play."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -15499,10 +15499,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for 3D Space Dodge",
-      "url": "https://github.com/driphtyio/3d-space-dodge",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play 3D Space Dodge",
+      "url": "https://aigamingdev.com/games/3d-space-dodge/",
+      "note": "The Play Online release linked in the author's README loaded and rendered the manual game in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -15544,10 +15544,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Embervale",
-      "url": "https://github.com/carlomigueldy/embervale",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Embervale",
+      "url": "https://embervale-amber.vercel.app/",
+      "note": "The build on the author's repository homepage loaded and rendered the active grove in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -15904,10 +15904,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for X Game Template / Macaw",
-      "url": "https://github.com/webduno/X-Game-Template",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Macaw",
+      "url": "https://grokgames.vercel.app/",
+      "note": "The web build on the repository author's homepage loaded and rendered the active Macaw sample in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -16309,10 +16309,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Cozy Isle",
-      "url": "https://github.com/hellokaton/cozy-isle",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Cozy Isle",
+      "url": "https://cozy-isle.hellokaton8143.workers.dev/",
+      "note": "The release on the author's repository homepage loaded directly into the island scene in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -16534,10 +16534,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Jelly Jungle",
-      "url": "https://github.com/jf88888/game-jellyjungle",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Jelly Jungle",
+      "url": "https://experimental-jelly-jungle.quantumflare.ai/",
+      "note": "The web release linked by the author loaded and rendered the playable Classic mode in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -16714,10 +16714,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for NEON GRID",
-      "url": "https://github.com/feiticeir0/feiticeir0.github.io",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Neon Grid",
+      "url": "https://feiticeir0.github.io/",
+      "note": "The author's GitHub Pages build loaded and rendered the active level in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -17164,10 +17164,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Santa Express: Chimney Panic!",
-      "url": "https://github.com/thestringtheories/Santa-Game",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Santa Express: Chimney Panic!",
+      "url": "https://thestringtheories.github.io/Santa-Game/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The flight and gift drop rendered."
     },
     "source": {
       "label": "Inspect the supplied source reference",

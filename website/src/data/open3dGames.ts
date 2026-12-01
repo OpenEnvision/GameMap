@@ -19,10 +19,10 @@ export const open3dGames: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Arcade 3D",
-      "url": "https://github.com/webgl-games/arcade-3d",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Tiny Planet",
+      "url": "https://webgl-games.github.io/arcade-3d/tiny-planet.html",
+      "note": "Author-hosted Tiny Planet build linked from Arcade 3D. Loaded in a sandboxed cloud browser on 2026-11-30; the street view and game HUD rendered."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -154,10 +154,10 @@ export const open3dGames: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Claude Bandicoot",
-      "url": "https://github.com/atiqur-rahman-pro/claude-bandicoot",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Claude Bandicoot 2.0",
+      "url": "https://atiqur-rahman-pro.github.io/claude-bandicoot/",
+      "note": "Author-hosted GitHub Pages build loaded in a sandboxed cloud browser on 2026-11-30. The first loop and jump rendered."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -244,10 +244,10 @@ export const open3dGames: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for House Arkanum",
-      "url": "https://github.com/Arz472/House-arkanum",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play House Arkanum",
+      "url": "https://house-arkanum.vercel.app/room/loop",
+      "note": "The developer-linked build's Infinite Loop room loaded in a sandboxed browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -379,10 +379,10 @@ export const open3dGames: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for LIMINAL",
-      "url": "https://github.com/Onandthegr8/liminal",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play LIMINAL",
+      "url": "https://liminal-tau.vercel.app/",
+      "note": "The author-linked Vercel build loaded and rendered the active Backrooms level in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -604,10 +604,10 @@ export const open3dGames: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for 404 Race",
-      "url": "https://github.com/viljami/404race-js13k",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play 404 Race",
+      "url": "https://play.js13kgames.com/404-race/",
+      "note": "Official js13kGames browser build submitted by the creator. Loaded in a sandboxed cloud browser on 2026-11-30; the race view rendered."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -784,10 +784,10 @@ export const open3dGames: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for ScriptFox13k",
-      "url": "https://github.com/js13kGames/ScriptFox13k",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play ScriptFox13k",
+      "url": "https://play.js13kgames.com/scriptfox13k/",
+      "note": "The author's linked js13kGames competition build loaded its flight scene in a sandboxed browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -2224,10 +2224,10 @@ export const open3dGames: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Under the Cover of Night",
-      "url": "https://github.com/pashudzu/UnderTheCoverOfNight",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "download",
+      "url": "https://pashudzu.itch.io/under-the-cover-of-night",
+      "label": "Download game",
+      "note": "The author itch.io page lists a 331 MB Windows build. Checked on 2026-11-21 via the platform-labelled upload row; no archive was downloaded or executed."
     },
     "source": {
       "label": "Inspect the supplied source reference",

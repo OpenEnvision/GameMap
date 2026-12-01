@@ -469,10 +469,10 @@ export const open3dRound3Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Island Not Found",
-      "url": "https://github.com/SalvatorePreviti/js13k-2020",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Island Not Found",
+      "url": "https://play.js13kgames.com/island-not-found/",
+      "note": "Official competition web build submitted by the authors and linked from their README. Loaded in a sandboxed cloud browser on 2026-11-30; the WebGL2 opening scene rendered after New Game."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -559,10 +559,10 @@ export const open3dRound3Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Knights of Acre",
-      "url": "https://github.com/js13kGames/knights-of-acre",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Knights of Acre",
+      "url": "https://tamats.com/games/xiii/compo/",
+      "note": "The exact demo linked by the author loaded and rendered the riding scene in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -604,10 +604,10 @@ export const open3dRound3Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for MawLight",
-      "url": "https://github.com/js13kGames/mawlight",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play MawLight",
+      "url": "https://play.js13kgames.com/mawlight/",
+      "note": "Official creator-submitted competition build loaded in a sandboxed cloud browser on 2026-11-30. The beacon objective and game view rendered."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -739,10 +739,10 @@ export const open3dRound3Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Whiskers Witch Adventure",
-      "url": "https://github.com/roblouie/js13k-2025",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Whiskers Witch Adventure",
+      "url": "https://play.js13kgames.com/whiskers-witch-adventure/",
+      "note": "Official js13kGames web build submitted by the author. Loaded in a sandboxed cloud browser on 2026-11-30 and rendered the opening 3D gameplay area."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -829,10 +829,10 @@ export const open3dRound3Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for NEXUS ARENA: The Last Earth Sport",
-      "url": "https://github.com/lvmorap/nexus-arena",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Nexus Arena",
+      "url": "https://lvmorap.github.io/nexus-arena/",
+      "note": "The author's GitHub Pages build loaded and rendered the active first-round board in a sandboxed cloud browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -874,10 +874,10 @@ export const open3dRound3Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for ENDLESS DEATH",
-      "url": "https://github.com/js13kGames/endless-death",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play ENDLESS DEATH",
+      "url": "https://play.js13kgames.com/endless-death/",
+      "note": "The author-submitted js13kGames desktop browser build loaded its playable scene in a sandboxed browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -3304,10 +3304,10 @@ export const open3dRound3Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "Download Bones Collector",
-      "url": "https://drusyc123.itch.io/bone-collector",
-      "kind": "download",
-      "note": "The verified author itch page lists native game downloads with explicit platform labels; checked on 2026-11-18. Source-project uploads were excluded. No native package was downloaded or executed."
+      "kind": "playable",
+      "label": "Play Bones Collector",
+      "url": "https://html-classic.itch.zone/html/6420737/index.html?v=1783455634",
+      "note": "The author's itch.io HTML5 release loaded its playable scene in a sandboxed browser on 2026-11-30."
     },
     "source": {
       "label": "Inspect the supplied source reference",

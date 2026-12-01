@@ -1226,10 +1226,10 @@ export const jamGames: LearningPath[] = [
       "kind": "quickstart"
     },
     "demo": {
-      "label": "Open Wild-Fishing",
-      "url": "https://clarkthylord.itch.io/wild-fishing",
       "kind": "playable",
-      "note": "Creator-published release."
+      "label": "Play Wild-Fishing",
+      "url": "https://clarkthylord.itch.io/wild-fishing",
+      "note": "Author-hosted itch.io HTML5 build linked from the source repository; loaded in a sandboxed cloud browser on 2026-11-30 and rendered the Coast fishing stage."
     },
     "source": {
       "label": "Open the game project",
@@ -2708,10 +2708,10 @@ export const jamGames: LearningPath[] = [
       "kind": "quickstart"
     },
     "demo": {
-      "label": "Download Omen's Ascent",
+      "kind": "playable",
+      "label": "Play Omen's Ascent",
       "url": "https://kodzukye.itch.io/omens-ascent",
-      "kind": "download",
-      "note": "Creator-published release."
+      "note": "Author-hosted itch.io build loaded in a sandboxed cloud browser on 2026-11-30. The opening arena rendered after Start Game and the introduction."
     },
     "source": {
       "label": "Open the game project",
@@ -3012,10 +3012,10 @@ export const jamGames: LearningPath[] = [
       "kind": "quickstart"
     },
     "demo": {
-      "kind": "download",
-      "label": "Download The Clicking Hour",
+      "kind": "playable",
+      "label": "Play The Clicking Hour",
       "url": "https://flamasar.itch.io/the-clicking-hour-opening-time",
-      "note": "The author itch page lists native game packages for Android, Linux, Windows; verified public release metadata on 2026-11-19. No package was downloaded or executed."
+      "note": "The author's itch.io browser build loaded in a sandboxed cloud browser on 2026-11-30. The active drink and order view rendered."
     },
     "source": {
       "label": "Open the game project",
@@ -4836,10 +4836,10 @@ export const jamGames: LearningPath[] = [
       "kind": "quickstart"
     },
     "demo": {
-      "label": "Download Operation Spin",
+      "kind": "playable",
+      "label": "Play Operation Spin",
       "url": "https://apmds.itch.io/operation-spin",
-      "kind": "download",
-      "note": "Creator-published release."
+      "note": "Author-hosted itch.io game loaded in a sandboxed cloud browser on 2026-11-30. Level 1 rendered after Run game and Play."
     },
     "source": {
       "label": "Open the game project",
@@ -9682,10 +9682,10 @@ export const jamGames: LearningPath[] = [
       "kind": "quickstart"
     },
     "demo": {
-      "label": "Open Automnia",
-      "url": "https://saltyn.itch.io/automnia",
       "kind": "playable",
-      "note": "Creator-published release."
+      "label": "Play Automnia",
+      "url": "https://saltyn.itch.io/automnia",
+      "note": "Author-hosted itch.io build loaded in a sandboxed cloud browser on 2026-11-30. The board and hand rendered after Play and Enter."
     },
     "source": {
       "label": "Open the game project",
@@ -14242,10 +14242,10 @@ export const jamGames: LearningPath[] = [
       "kind": "quickstart"
     },
     "demo": {
-      "kind": "download",
-      "label": "Download Cattle Quest",
+      "kind": "playable",
+      "label": "Play Cattle Quest",
       "url": "https://carlos-michael.itch.io/moo",
-      "note": "The author itch page lists native game packages for Windows, macOS; verified public release metadata on 2026-11-19. No package was downloaded or executed."
+      "note": "The team’s itch.io game page loaded in a sandboxed cloud browser on 2026-11-30. The arena rendered after Run game and Start; pointer lock was not granted."
     },
     "source": {
       "label": "Open the game project",
@@ -14960,10 +14960,10 @@ export const jamGames: LearningPath[] = [
       "kind": "quickstart"
     },
     "demo": {
-      "label": "Open SPACECRAFT",
-      "url": "https://play.js13kgames.com/spacecraft/",
       "kind": "playable",
-      "note": "Creator-published release."
+      "label": "Play SPACECRAFT",
+      "url": "https://play.js13kgames.com/spacecraft/",
+      "note": "The creator-submitted js13kGames build loaded its playable scene in a sandboxed browser on 2026-11-30."
     },
     "source": {
       "label": "Open the game project",
