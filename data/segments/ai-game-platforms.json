@@ -1,0 +1,226 @@
+[
+  {
+    "id": "rosebud-ai",
+    "name": "Rosebud AI",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Build a browser game in chat, generate its sprites or 3D models and share a playable version.",
+    "detail": "Ask for one level and one scoring rule. Save a working version before changing the art, then test whether a replacement sprite still lines up with its hitbox. Check the plan’s code download and commercial rights before committing to a release.",
+    "url": "https://rosebud.ai/ai-game-creator",
+    "links": [
+      {
+        "label": "Game creation features",
+        "url": "https://rosebud.ai/vibe-coding-tool"
+      },
+      {
+        "label": "Plans and export rights",
+        "url": "https://rosebud.ai/pricing"
+      },
+      {
+        "label": "Publish a game",
+        "url": "https://rosebud.ai/docs/guides/publish-a-game"
+      }
+    ],
+    "tags": [
+      "AI game platform",
+      "Text to game",
+      "Playtesting",
+      "Prototyping"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "unity-spark",
+    "name": "Unity Spark",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Block out a 3D level with an AI assistant and refine object positions in Unity’s browser editor.",
+    "detail": "Start with a route the player can finish in a minute. Move a platform in the scene editor, test the jump and try the published game on a phone. Spark requires a desktop browser for authoring and limits where you can publish the build.",
+    "url": "https://unity.com/spark",
+    "links": [
+      {
+        "label": "Spark documentation",
+        "url": "https://docs.unity.com/en-us/unity-spark"
+      },
+      {
+        "label": "Editor and publishing limits",
+        "url": "https://docs.unity.com/en-us/unity-spark/intro/limitations"
+      },
+      {
+        "label": "Playtest a scene",
+        "url": "https://docs.unity.com/en-us/unity-spark/create/test-debug/playtest"
+      }
+    ],
+    "tags": [
+      "AI game platform",
+      "Text to game",
+      "Playtesting",
+      "Prototyping"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "roblox-build",
+    "name": "Roblox Build",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Describe a Roblox game on mobile, refine it during play and invite friends to test it before publishing.",
+    "detail": "Specify the player action, the obstacle and the goal in the first request. Test touch controls on a phone and send a private playtest link to up to ten friends. Check the current account and region requirements before planning a group test.",
+    "url": "https://create.roblox.com/docs/ai/build",
+    "links": [
+      {
+        "label": "Roblox Build overview",
+        "url": "https://about.roblox.com/what-is-roblox-build-ai-prompted-game-development"
+      },
+      {
+        "label": "AI workflows in Roblox",
+        "url": "https://create.roblox.com/docs/ai/accelerated-workflows"
+      }
+    ],
+    "tags": [
+      "AI game platform",
+      "Text to game",
+      "Playtesting",
+      "No-code"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "google-ai-studio-build",
+    "name": "Google AI Studio Build",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Generate a web game with editable source, then test a turn-based match in two browser sessions.",
+    "detail": "Follow Google’s game codelab to add sign-in and a move history. Open the same match in separate sessions and check that each move appears once and survives a refresh. Review the generated Firestore rules and remove unused cloud resources when testing ends.",
+    "url": "https://ai.google.dev/gemini-api/docs/aistudio-build-mode",
+    "links": [
+      {
+        "label": "Turn-based web game codelab",
+        "url": "https://codelabs.developers.google.com/codelabs/cloud-run/launch-your-web-based-video-game-with-ai?hl=en"
+      }
+    ],
+    "tags": [
+      "AI game platform",
+      "Text to game",
+      "Playtesting",
+      "Prototyping"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "gdevelop-ai-agent",
+    "name": "GDevelop AI Agent",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Add a feature to a GDevelop project by describing the objects, event conditions and actions you need.",
+    "detail": "Duplicate a scene before asking the agent to add a checkpoint. Inspect the events it creates, then try restarting both before and after reaching the checkpoint. Keep the tested events and modify respawn behavior in the visual editor.",
+    "url": "https://gdevelop.io/blog/make-games-with-ai-agent-gdevelop-automated-prompt",
+    "links": [
+      {
+        "label": "GDevelop plans and online services",
+        "url": "https://gdevelop.io/pricing"
+      },
+      {
+        "label": "GDevelop editor",
+        "url": "https://editor.gdevelop.io/"
+      }
+    ],
+    "tags": [
+      "AI game platform",
+      "Text to game",
+      "Playtesting",
+      "Prototyping"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "replit-game-builder",
+    "name": "Replit AI Game Builder",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Prototype a browser game from a description, play it in the workspace and keep a versioned copy of the code.",
+    "detail": "Describe a single movement mechanic and choose a screen size. Play the preview, change one value such as jump height, and compare keyboard and touch controls. Save the working revision in Git before asking the agent to extend the level.",
+    "url": "https://replit.com/usecases/ai-game-builder",
+    "links": [
+      {
+        "label": "Git in Replit",
+        "url": "https://docs.replit.com/features/workspace-tools/git-interface"
+      },
+      {
+        "label": "Replit plans",
+        "url": "https://replit.com/pricing"
+      }
+    ],
+    "tags": [
+      "AI game platform",
+      "Text to game",
+      "Playtesting",
+      "Prototyping"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  }
+]

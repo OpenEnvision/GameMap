@@ -37,7 +37,7 @@ export const agentLabels = {
 export type AgentId = keyof typeof agentLabelsV1;
 export type AttributionAgentId = keyof typeof agentLabels;
 
-export const agentResourceKinds = {
+export const agentResourceKindsV1 = {
   skill: 'Skills & instructions',
   bridge: 'Engine bridges',
   framework: 'Development frameworks',
@@ -47,6 +47,28 @@ export const agentResourceKinds = {
   'code-example': 'Runnable game code',
   client: 'Clients & harnesses',
   standard: 'Standards & registries',
+} as const;
+
+const {
+  evaluation,
+  'gameplay-evaluation': gameplayEvaluation,
+  ...toolKinds
+} = agentResourceKindsV1;
+
+export const agentResourceKinds = {
+  ...toolKinds,
+  'asset-tool': 'Asset production',
+  'development-playtesting': 'Development playtesting',
+  evaluation,
+  'gameplay-agent': 'Runnable game agents',
+  'gameplay-tool': 'Game control toolkits',
+  'gameplay-evaluation': gameplayEvaluation,
+} as const;
+
+export const agentResourcePurposes = {
+  create: 'Create games',
+  play: 'Play games',
+  general: 'General-purpose tooling',
 } as const;
 
 export type AgentGameResource = PayloadModels['agent'];

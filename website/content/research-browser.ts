@@ -1,7 +1,9 @@
 import type { ContentEntry } from "./models";
 import { translate } from "./locale";
+import { githubRepositoryIdentity } from "./research-games";
 
 type ResearchEntry = ContentEntry<"repository-research">;
+type ResearchData = ResearchEntry["data"];
 export const researchTopics = [
   { id: "games", label: "Games & game projects" },
   { id: "shooters", label: "FPS & shooter projects" },
@@ -14,6 +16,39 @@ export const researchTopics = [
 ] as const;
 export type ResearchTopic = (typeof researchTopics)[number]["id"];
 
+export interface ResearchFacetValues {
+  topic: ResearchTopic;
+  stage: string;
+  snapshot: string;
+  license: string;
+  scaffold: boolean;
+}
+
+/** Compact records can carry the canonical facet values and omit raw evidence. */
+export interface ResearchBrowserEntry {
+  id: string;
+  title?: string;
+  description?: string;
+  data: Pick<
+    ResearchData,
+    "requested_repo" | "canonical_repo" | "checked_at" | "disposition"
+  > &
+    Partial<
+      Pick<
+        ResearchData,
+        | "summary"
+        | "review_status"
+        | "inspection_scope"
+        | "source_evidence"
+        | "revision"
+        | "readme_blob_sha"
+        | "source_urls"
+        | "license_note"
+      >
+    >;
+  facets?: ResearchFacetValues;
+}
+
 /** Repository-level classifications independent of discovery groups. */
 export const researchRepositoryTopics: Readonly<Record<string, ResearchTopic>> =
   {
@@ -25,7 +60,7 @@ export const researchRepositoryTopics: Readonly<Record<string, ResearchTopic>> =
     "kevin-liu-01/claude-of-tanks": "games",
     "alexdevmotion/grand-theft-austerity-open-world": "games",
     "burry/mark-of-the-veil": "games",
-    "vkopitsa/browser-shooter": "games",
+    "vkopitsa/browser-shooter": "shooters",
     "reicapivararbx/capyquake": "shooters",
     "braffolk/fable5-world-demo": "engines",
     "braedonsaunders/voidstrike": "games",
@@ -313,7 +348,6 @@ export const researchDispositionLabels: Record<string, string> = {
 export const researchStageLabels: Record<string, string> = {
   documentation: "Documentation reviewed",
   static: "Implementation inspected",
-  scaffold: "Early scaffold",
   metadata: "Metadata only",
   unavailable: "Evidence unavailable",
 };
@@ -337,10 +371,14 @@ export const researchLicenseLabels: Record<string, string> = {
   unknown: "Unknown license",
 };
 
-const repositoryKey = (entry: ResearchEntry) =>
+const repositoryKey = (entry: ResearchBrowserEntry) =>
   entry.data.requested_repo.toLowerCase();
-export function researchTopicFor(entry: ResearchEntry): ResearchTopic {
-  return researchRepositoryTopics[repositoryKey(entry)] || "unclassified";
+export function researchTopicFor(entry: ResearchBrowserEntry): ResearchTopic {
+  return (
+    entry.facets?.topic ??
+    researchRepositoryTopics[repositoryKey(entry)] ??
+    "unclassified"
+  );
 }
 
 // These records explicitly leave their central engine/game implementation planned.
@@ -353,51 +391,85 @@ const earlyScaffolds = new Set([
   "whatgoodarewords/gungame",
   "dustinvii/the-outlands-game",
 ]);
-export function researchReadiness(entry: ResearchEntry) {
+export function researchIsScaffold(entry: ResearchBrowserEntry) {
+  return entry.facets?.scaffold ?? earlyScaffolds.has(repositoryKey(entry));
+}
+
+function implementationEvidence(data: ResearchBrowserEntry["data"]) {
+  const sources = data.source_evidence ?? [];
+  return (
+    (sources.length > 0 &&
+      /bounded_static_source_reviewed/.test(data.inspection_scope ?? "")) ||
+    sources.some(
+      ({ path, line_start, line_end }) =>
+        path &&
+        line_start !== null &&
+        line_end !== null &&
+        /\.(?:sh|bash|zsh|ps1|py|rb|lua|js|mjs|cjs|jsx|ts|tsx|gd|cs|cpp|c|rs|go|java|kt)$/i.test(
+          path,
+        ),
+    )
+  );
+}
+
+export function researchReadiness(entry: ResearchBrowserEntry) {
   const data = entry.data;
   const id =
-    data.review_status === "unavailable"
+    entry.facets?.stage ??
+    (data.review_status === "unavailable"
       ? "unavailable"
       : data.review_status === "metadata-only"
         ? "metadata"
-        : earlyScaffolds.has(repositoryKey(entry))
-          ? "scaffold"
-          : /bounded_static_source_reviewed/.test(data.inspection_scope) &&
-              (data.source_evidence?.length || 0) > 0
-            ? "static"
-            : "documentation";
+        : implementationEvidence(data)
+          ? "static"
+          : "documentation");
   return { id, label: researchStageLabels[id] };
 }
 
 /** A checked date is not a pinned source. Git/document blobs count as snapshots. */
-export function researchSnapshot(entry: ResearchEntry) {
+export function researchSnapshot(entry: ResearchBrowserEntry) {
   const revision = entry.data.revision;
   const sha = typeof revision === "string" ? revision : revision?.sha;
   const pinned =
     /^[a-f0-9]{40}$/i.test(sha || "") ||
     /^[a-f0-9]{40}$/i.test(entry.data.readme_blob_sha || "") ||
-    entry.data.source_urls.some((url) =>
+    entry.data.source_urls?.some((url) =>
       /\/blob\/[a-f0-9]{40}(?:\/|$)/i.test(url),
     );
-  const id = pinned ? "pinned" : "unpinned";
+  const id =
+    entry.facets?.snapshot === "pinned" ||
+    (entry.facets?.snapshot === undefined && pinned)
+      ? "pinned"
+      : "unpinned";
   return { id, label: researchSnapshotLabels[id] };
 }
 
 /** Only the initial project-code declaration; later media/dependency claims differ. */
 function licenseDeclaration(note: string) {
-  return note.split(/\.(?:\s|$)/, 1)[0];
+  return note
+    .split(/\.(?:\s|$)/, 1)[0]
+    .split(/\s*;\s*/)
+    .filter(
+      (clause) =>
+        !/^(?:(?:separate\s+)?(?:assets|models|media|art|audio|soundtrack)\b|CC0\s+(?:assets|models|media|art|audio)\b)/i.test(
+          clause,
+        ),
+    )
+    .join("; ");
 }
-function licenseFamilies(note: string): string[] {
-  const declaration = licenseDeclaration(note).replace(
-    /\b(?:not|no|without|rather than)\s+(?:licensed?\s+(?:under\s+)?|an?\s+)?(?:MIT|Apache(?:-2\.0)?|A?GPL(?:-[23]\.0)?|LGPL(?:-[23]\.0)?|MPL(?:-2\.0)?|BSD(?:-[23]-Clause)?|ISC|Zlib|CC0)\b/gi,
+function positiveLicenseDeclaration(declaration: string) {
+  return declaration.replace(
+    /\b(?:not|no|without|rather than)\s+(?:licensed?\s+(?:under\s+)?|an?\s+)?(?:MIT|Apache(?:-2\.0)?|[AL]?GPL(?:[- ]?v?[23](?:\.0)?)?|GNU (?:Affero |Lesser )?General Public License(?: v?[23](?:\.0)?)?|MPL(?:-2\.0)?|BSD(?:-[234]-Clause)?|ISC|Zlib|CC0)\b/gi,
     " ",
   );
+}
+function licenseFamilies(declaration: string): string[] {
   return [
     ["mit", /\bMIT\b/i],
     ["apache", /\bApache(?:[ -](?:License )?2(?:\.0)?)?\b/i],
-    ["agpl", /\bAGPL\b|\bGNU Affero General Public License\b/i],
-    ["lgpl", /\bLGPL\b|\bGNU Lesser General Public License\b/i],
-    ["gpl", /\bGPL\b|\bGNU General Public License\b/i],
+    ["agpl", /\bAGPL(?:v[23])?\b|\bGNU Affero General Public License\b/i],
+    ["lgpl", /\bLGPL(?:v[23])?\b|\bGNU Lesser General Public License\b/i],
+    ["gpl", /\bGPL(?:v[23])?\b|\bGNU General Public License\b/i],
     ["mpl", /\bMPL\b|\bMozilla Public License\b/i],
     ["bsd", /\b(?:0BSD|BSD)\b/i],
     ["isc", /\bISC\b/i],
@@ -407,21 +479,22 @@ function licenseFamilies(note: string): string[] {
     (pattern as RegExp).test(declaration) ? [id as string] : [],
   );
 }
-function licenseEvidence(entry: ResearchEntry) {
-  const note = entry.data.license_note;
-  const declaration = licenseDeclaration(note);
+function licenseEvidence(entry: ResearchBrowserEntry) {
+  const note = entry.data.license_note ?? "";
+  const projectDeclaration = licenseDeclaration(note);
   // In these records a declaration is explicitly package-only or contradicted by
   // the inspected project license. A later MIT/ISC mention is not a reuse grant.
   if (
     /no (?:project-wide reuse )?license|no project-wide license|license (?:and reuse scope )?(?:remains )?(?:unknown|unestablished)|license evidence: unknown|requested-location license unknown|no reuse license established|current license and reuse scope could not/i.test(
-      declaration,
+      projectDeclaration,
     ) ||
     /^(?:Project-wide license remains unestablished|Root package\.json declares)/i.test(
       note,
     )
   )
     return { id: "unknown", terms: [] as string[] };
-  const terms = licenseFamilies(note);
+  const declaration = positiveLicenseDeclaration(projectDeclaration);
+  const terms = licenseFamilies(declaration);
   const restricted =
     /Redblock Community|All rights reserved|proprietary|Custom|PolyForm|Business Source|CC-BY-NC|\bnon[ -]?commercial\b|research[- ]use only|Modified CC|Omnia Public|additional terms/i.test(
       declaration,
@@ -434,33 +507,52 @@ function licenseEvidence(entry: ResearchEntry) {
   const versionTerms = [
     ...["agpl", "lgpl", "gpl"].flatMap((family) => {
       if (!terms.includes(family)) return [];
-      const match = new RegExp(
-        `\\b${family}[- ]?v?([23])(?:\\.0)?\\b`,
-        "i",
-      ).exec(declaration);
       const fullName =
         family === "agpl" ? "Affero " : family === "lgpl" ? "Lesser " : "";
-      const spelled = new RegExp(
-        `GNU ${fullName}General Public License v?([23])(?:\\.0)?`,
-        "i",
-      ).exec(declaration);
-      const version = match?.[1] || spelled?.[1];
-      return version ? [`${family}-${version}.0`] : [];
+      const pattern = new RegExp(
+        `\\b(?:${family}[- ]?|GNU ${fullName}General Public License )v?([23])(?:\\.0)?\\b(-only|-or-later|\\+| or later)?`,
+        "gi",
+      );
+      return [...declaration.matchAll(pattern)].flatMap(
+        ([, version, suffix]) => {
+          const stem = `${family}-${version}.0`;
+          if (!suffix) return [stem];
+          return [
+            stem,
+            `${stem}${suffix.toLowerCase() === "-only" ? "-only" : "-or-later"}`,
+          ];
+        },
+      );
+    }),
+    ...["apache", "mpl"].flatMap((family) => {
+      if (!terms.includes(family)) return [];
+      const name =
+        family === "apache"
+          ? "Apache(?: License)?"
+          : "(?:MPL|Mozilla Public License)";
+      return [
+        ...declaration.matchAll(
+          new RegExp(`\\b${name}[- ]v?(\\d+(?:\\.\\d+)?)\\b`, "gi"),
+        ),
+      ].map(
+        ([, version]) =>
+          `${family}-${version.includes(".") ? version : version + ".0"}`,
+      );
     }),
     ...(terms.includes("bsd") && /\b0BSD\b/i.test(declaration) ? ["0bsd"] : []),
     ...(terms.includes("bsd")
-      ? [...declaration.matchAll(/\bBSD-([23])-Clause\b/gi)]
+      ? [...declaration.matchAll(/\bBSD[- ]([234])[- ]Clause\b/gi)]
       : []
     ).map((match) => `bsd-${match[1]}-clause`),
   ];
-  return { id, terms: [...terms, ...versionTerms] };
+  return { id, terms: [...new Set([...terms, ...versionTerms])] };
 }
 export function researchLicense(
-  entry: ResearchEntry,
+  entry: ResearchBrowserEntry,
   index?: ResearchSearchIndex,
 ) {
   if (index?.[entry.id]) return index[entry.id].license;
-  const { id } = licenseEvidence(entry);
+  const id = entry.facets?.license ?? licenseEvidence(entry).id;
   return { id, label: researchLicenseLabels[id] };
 }
 
@@ -486,46 +578,99 @@ export interface ResearchBrowserFilters {
   license: string;
   sort: "ledger" | "title" | "checked";
 }
+const allResearchFilters: ResearchBrowserFilters = {
+  query: "",
+  topic: "all",
+  status: "all",
+  stage: "all",
+  snapshot: "all",
+  license: "all",
+  sort: "ledger",
+};
+const facetKeys = ["topic", "status", "stage", "snapshot", "license"] as const;
+type ResearchFacetKey = (typeof facetKeys)[number];
+
+function facetValue(entry: ResearchBrowserEntry, search?: ResearchSearchIndex) {
+  return {
+    topic: researchTopicFor(entry),
+    status: entry.data.disposition,
+    stage: researchReadiness(entry).id,
+    snapshot: researchSnapshot(entry).id,
+    license: researchLicense(entry, search).id,
+  };
+}
+
+function matchesFacet(
+  key: ResearchFacetKey,
+  value: string,
+  filter: string,
+  entry: ResearchBrowserEntry,
+) {
+  if (key === "stage" && filter === "scaffold")
+    return researchIsScaffold(entry);
+  return filter === "all" || filter === value;
+}
+
 export function researchBrowserOptions(
-  entries: readonly ResearchEntry[],
+  entries: readonly ResearchBrowserEntry[],
 ): ResearchBrowserOptions {
-  const options = (
-    labels: Record<string, string>,
-    value: (entry: ResearchEntry) => string,
-  ) =>
+  return researchFacetOptions(entries, allResearchFilters);
+}
+
+/** Each facet's counts reflect the query and every other selected facet. */
+export function researchFacetOptions(
+  entries: readonly ResearchBrowserEntry[],
+  filters: ResearchBrowserFilters,
+  search?: ResearchSearchIndex,
+): ResearchBrowserOptions & { totals: Record<ResearchFacetKey, number> } {
+  const counts = {
+    topic: new Map<string, number>(),
+    status: new Map<string, number>(),
+    stage: new Map<string, number>(),
+    snapshot: new Map<string, number>(),
+    license: new Map<string, number>(),
+  };
+  const totals = { topic: 0, status: 0, stage: 0, snapshot: 0, license: 0 };
+  const matchesQuery = researchQueryMatcher(filters.query, search);
+  for (const entry of entries) {
+    const values = facetValue(entry, search);
+    const misses = facetKeys.filter(
+      (key) => !matchesFacet(key, values[key], filters[key], entry),
+    );
+    const queryMatch = matchesQuery(entry);
+    for (const key of facetKeys) {
+      const value = values[key];
+      const count = counts[key].get(value) ?? 0;
+      const matchesOthers =
+        queryMatch &&
+        (misses.length === 0 || (misses.length === 1 && misses[0] === key));
+      counts[key].set(value, count + Number(matchesOthers));
+      if (matchesOthers) totals[key] += 1;
+    }
+  }
+  const options = (key: ResearchFacetKey, labels: Record<string, string>) =>
     Object.entries(labels)
+      .filter(([id]) => counts[key].has(id))
       .map(([id, label]) => ({
         id,
         label,
-        count: entries.filter((entry) => value(entry) === id).length,
-      }))
-      .filter(({ count }) => count > 0);
+        count: counts[key].get(id)!,
+      }));
   return {
     topics: options(
+      "topic",
       Object.fromEntries(researchTopics.map(({ id, label }) => [id, label])),
-      researchTopicFor,
     ),
-    statuses: options(
-      researchDispositionLabels,
-      (entry) => entry.data.disposition,
-    ),
-    stages: options(
-      researchStageLabels,
-      (entry) => researchReadiness(entry).id,
-    ),
-    snapshots: options(
-      researchSnapshotLabels,
-      (entry) => researchSnapshot(entry).id,
-    ),
-    licenses: options(
-      researchLicenseLabels,
-      (entry) => researchLicense(entry).id,
-    ),
+    statuses: options("status", researchDispositionLabels),
+    stages: options("stage", researchStageLabels),
+    snapshots: options("snapshot", researchSnapshotLabels),
+    licenses: options("license", researchLicenseLabels),
     sorts: [
       { id: "ledger", label: "Ledger order" },
       { id: "title", label: "Repository title" },
       { id: "checked", label: "Recently checked" },
     ],
+    totals,
   };
 }
 export function normalizeResearchFilters(
@@ -539,7 +684,10 @@ export function normalizeResearchFilters(
     query: params.get("q")?.trim() || "",
     topic: supported(params.get("topic"), options.topics),
     status: supported(params.get("status"), options.statuses),
-    stage: supported(params.get("stage"), options.stages),
+    stage:
+      params.get("stage") === "scaffold"
+        ? "scaffold"
+        : supported(params.get("stage"), options.stages),
     snapshot: supported(params.get("snapshot"), options.snapshots),
     license: supported(params.get("license"), options.licenses),
     sort: sort === "title" || sort === "checked" ? sort : "ledger",
@@ -581,26 +729,23 @@ const facetAliases: Record<string, string> = {
   nonstandard: "受限或自定义条款",
   unknown: "许可未知 未知许可",
 };
-function discoveryText(entry: ResearchEntry) {
+function discoveryText(entry: ResearchBrowserEntry) {
   const data = entry.data;
-  // Actual discovery prose only. Provenance, source URLs, evidence findings,
-  // commit messages, dates, hashes, and presentation field labels stay out.
+  // Search the project description. Caveats and attribution notes can contain
+  // terms for claims that the audit explicitly found unsubstantiated.
   return [
     entry.title,
     entry.description,
     data.requested_repo,
     data.canonical_repo,
     data.summary,
-    data.ai_note,
-    data.license_note,
-    ...data.limitations,
   ]
     .filter(Boolean)
     .join(" ")
     .replace(/https?:\/\/\S+/gi, " ")
     .replace(/\b[a-f0-9]{40}\b/gi, " ");
 }
-function facetText(entry: ResearchEntry) {
+function facetText(entry: ResearchBrowserEntry) {
   const topic = researchTopicFor(entry);
   const idsAndLabels = [
     [topic, researchTopics.find(({ id }) => id === topic)!.label],
@@ -608,6 +753,7 @@ function facetText(entry: ResearchEntry) {
     Object.values(researchReadiness(entry)),
     Object.values(researchSnapshot(entry)),
     Object.values(researchLicense(entry)),
+    ...(researchIsScaffold(entry) ? [["scaffold", "Early scaffold"]] : []),
   ];
   return [
     topicAliases[topic],
@@ -647,54 +793,84 @@ export function buildResearchSearchText(
 }
 
 function licenseQueryTerm(token: string) {
-  const version = /^(agpl|lgpl|gpl)-?v?([23])(?:\.0)?(?:-or-later|\+)?$/.exec(
+  const version =
+    /^(agpl|lgpl|gpl)-?v?([23])(?:\.0)?(-only|-or-later|\+)?$/.exec(token);
+  if (version)
+    return `${version[1]}-${version[2]}.0${version[3] === "+" ? "-or-later" : (version[3] ?? "")}`;
+  const numbered = /^(apache|mpl)-?v?(\d+(?:\.\d+)?)$/.exec(token);
+  if (numbered)
+    return `${numbered[1]}-${numbered[2].includes(".") ? numbered[2] : numbered[2] + ".0"}`;
+  if (/^(?:0bsd|bsd-[234]-clause)$/.test(token)) return token;
+  return /^(mit|apache|agpl|lgpl|gpl|mpl|bsd|isc|zlib|cc0)(?:-?license)?$/.exec(
     token,
-  );
-  if (version) return `${version[1]}-${version[2]}.0`;
-  if (/^(?:0bsd|bsd-[23]-clause)$/.test(token)) return token;
-  const match =
-    /^(mit|apache|agpl|lgpl|gpl|mpl|bsd|isc|zlib|cc0)(?:-?(?:v?\d[\w.+-]*|license))?$/.exec(
-      token,
+  )?.[1];
+}
+function repositoryLookUp(query: string) {
+  if (/^[\w-]+\/[\w.-]+\/?$/i.test(query))
+    return githubRepositoryIdentity(`https://github.com/${query}`);
+  if (
+    /^(?:https?:\/\/)?(?:www\.)?github\.com\//i.test(query) &&
+    !/\s/.test(query)
+  )
+    return githubRepositoryIdentity(
+      /^https?:\/\//i.test(query) ? query : `https://${query}`,
+      true,
     );
-  return match?.[1];
 }
-function matchesResearchSearch(
-  item: ResearchSearchIndex[string],
+
+function researchQueryMatcher(
   query: string,
-) {
-  const tokens = query.toLocaleLowerCase().split(/\s+/).filter(Boolean);
-  const hasLicense = tokens.some((token) => licenseQueryTerm(token));
-  return tokens.every((token) => {
-    const license = licenseQueryTerm(token);
-    if (license) return item.licenseTerms.includes(license);
-    if (hasLicense && /^(?:licen[cs]e|许可证|许可)$/.test(token)) return true;
-    return item.text.includes(token);
-  });
+  index?: ResearchSearchIndex,
+): (entry: ResearchBrowserEntry) => boolean {
+  if (!query) return () => true;
+  const repo = repositoryLookUp(query);
+  if (repo) {
+    return (entry) =>
+      [entry.data.requested_repo, entry.data.canonical_repo].some(
+        (identity) => identity?.toLowerCase() === repo,
+      );
+  }
+  const terms = query
+    .toLocaleLowerCase()
+    .replace(/\bgnu affero general public licen[cs]e\b/g, "agpl")
+    .replace(/\bgnu lesser general public licen[cs]e\b/g, "lgpl")
+    .replace(/\bgnu general public licen[cs]e\b/g, "gpl")
+    .replace(/\bmozilla public licen[cs]e\b/g, "mpl")
+    .replace(/\b(agpl|lgpl|gpl|apache|mpl)(?: licen[cs]e)?\s+(?=v?\d)/g, "$1-")
+    .replace(/\bbsd\s+([234])(?:[- ]clause)\b/g, "bsd-$1-clause")
+    .split(/[\s,;，、；]+/)
+    .map((token) => token.replace(/^[("'\[{]+|[)"'\]}:.!?。！？]+$/g, ""))
+    .filter(Boolean)
+    .map((token) => ({ token, license: licenseQueryTerm(token) }));
+  const hasLicense = terms.some(({ license }) => license);
+  return (entry) => {
+    const item = index?.[entry.id] ?? {
+      text: `${discoveryText(entry)} ${facetText(entry)}`.toLocaleLowerCase(),
+      licenseTerms: licenseEvidence(entry).terms,
+      license: researchLicense(entry),
+    };
+    return terms.every(({ token, license }) => {
+      if (license) return item.licenseTerms.includes(license);
+      if (hasLicense && /^(?:licen[cs]e|许可证|许可)$/.test(token)) return true;
+      if (token === "ai") return /\bai\b/.test(item.text);
+      return item.text.includes(token);
+    });
+  };
 }
-export function selectResearchEntries(
-  entries: readonly ResearchEntry[],
+
+export function selectResearchEntries<Entry extends ResearchBrowserEntry>(
+  entries: readonly Entry[],
   filters: ResearchBrowserFilters,
   index?: ResearchSearchIndex,
-): ResearchEntry[] {
+): Entry[] {
+  const matchesQuery = researchQueryMatcher(filters.query, index);
   return entries
     .filter((entry) => {
-      const search = index?.[entry.id] || {
-        text: `${discoveryText(entry)} ${facetText(entry)}`.toLocaleLowerCase(),
-        licenseTerms: licenseEvidence(entry).terms,
-        license: researchLicense(entry),
-      };
+      const values = facetValue(entry, index);
       return (
-        (filters.topic === "all" ||
-          researchTopicFor(entry) === filters.topic) &&
-        (filters.status === "all" ||
-          entry.data.disposition === filters.status) &&
-        (filters.stage === "all" ||
-          researchReadiness(entry).id === filters.stage) &&
-        (filters.snapshot === "all" ||
-          researchSnapshot(entry).id === filters.snapshot) &&
-        (filters.license === "all" ||
-          researchLicense(entry, index).id === filters.license) &&
-        matchesResearchSearch(search, filters.query)
+        facetKeys.every((key) =>
+          matchesFacet(key, values[key], filters[key], entry),
+        ) && matchesQuery(entry)
       );
     })
     .sort((a, b) => {

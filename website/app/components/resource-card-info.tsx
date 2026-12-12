@@ -16,6 +16,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import type { ContentEntry } from "../../content/models";
+import { guideFormats, guideLibrary } from "../../content/guide-library";
 import {
   audioResourceUses,
   resourceRequirements,
@@ -30,7 +31,8 @@ import {
   typeLabels,
 } from "../lib/catalog";
 import { SourceLanguage, useSiteI18n } from "../lib/i18n";
-import { ContentLink } from "./content";
+import { ContentLink, resourceLinkKey } from "./content";
+import { PlatformFacts } from "./platform-facts";
 
 const accessGlyphs: Record<AccessKind, LucideIcon> = {
   tutorial: BookOpen,
@@ -47,7 +49,7 @@ const accessGlyphs: Record<AccessKind, LucideIcon> = {
   service: Globe,
   unavailable: CircleMinus,
 };
-const accessLabels: Record<AccessKind, string> = {
+export const accessLabels: Record<AccessKind, string> = {
   tutorial: "Tutorial",
   playable: "Playable demo",
   interactive: "Interactive tool",
@@ -62,7 +64,7 @@ const accessLabels: Record<AccessKind, string> = {
   service: "Hosted service",
   unavailable: "Unavailable",
 };
-const requirementLabels = {
+export const requirementLabels = {
   engine: "Engine / version",
   environment: "Runtime / platform",
   terms: "Access & license",
@@ -79,9 +81,11 @@ export function ResourceCardInfo({
 }) {
   const { t } = useSiteI18n();
   const resource = entry.data;
+  const guide = guideLibrary[resource.id];
   const requirements = resourceRequirements[resource.id];
   const audioUse = requirements?.audioUse;
-  const TypeGlyph = typeGlyphs[resource.type];
+  const TypeGlyph =
+    guide?.format === "project" ? Boxes : typeGlyphs[resource.type];
   const TrackGlyph =
     resource.dimensions.length === 1
       ? dimensionGlyphs[resource.dimensions[0]]
@@ -94,8 +98,16 @@ export function ResourceCardInfo({
         { section: "Source & integration", ...resource.access.source },
       ]
     : [];
-  const linkCount =
-    (resource.links?.length || 0) + access.filter((item) => item.url).length;
+  const accessLinks = new Set(
+    access.flatMap(({ url }) => (url ? [resourceLinkKey(url)] : [])),
+  );
+  const furtherReading = (resource.links || []).filter(({ url }) => {
+    const key = resourceLinkKey(url);
+    if (accessLinks.has(key)) return false;
+    accessLinks.add(key);
+    return true;
+  });
+  const linkCount = accessLinks.size;
 
   return (
     <div className="resource-tags resource-card-info">
@@ -111,7 +123,11 @@ export function ResourceCardInfo({
         <span>
           <TypeGlyph size={12} aria-hidden="true" />
           {t(
-            audioUse ? audioResourceUses[audioUse] : typeLabels[resource.type],
+            audioUse
+              ? audioResourceUses[audioUse]
+              : guide
+                ? guideFormats[guide.format]
+                : typeLabels[resource.type],
           )}
         </span>
         <span>
@@ -190,6 +206,7 @@ export function ResourceCardInfo({
           <p lang={detail?.type === "text" ? detail.language : undefined}>
             {resource.detail}
           </p>
+          <PlatformFacts id={resource.id} />
           {access.length > 0 && (
             <dl className="resource-access-list">
               {access.map((item) => {
@@ -219,14 +236,14 @@ export function ResourceCardInfo({
               })}
             </dl>
           )}
-          {!!resource.links?.length && (
+          {!!furtherReading.length && (
             <div className="resource-reading">
               <h3>
                 <Link2 size={13} aria-hidden="true" />
                 {t("Further reading")}
               </h3>
               <ul>
-                {resource.links.map((link) => (
+                {furtherReading.map((link) => (
                   <li key={link.url}>
                     <ContentLink href={link.url}>
                       {t(link.label)}

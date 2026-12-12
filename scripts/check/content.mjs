@@ -3,21 +3,18 @@ import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { loadContent, contentDigest } from "../lib/content.mjs";
 import {
+  publicEntries,
   assertRenderedCoverage,
-  assertMarkdownCoverage,
   assertSearchCoverage,
 } from "../lib/rendered-coverage.mjs";
-import { root } from "../lib/documents.mjs";
-import { checkSkillPackages } from "../lib/skill-packages.mjs";
-
 const built = process.argv.includes("--built");
-await checkSkillPackages(built);
 const site = built
   ? JSON.parse(await readFile("dist/site-manifest.json", "utf8"))
   : undefined;
 const context = await loadContent(site?.base || "/");
 const { registry, documents, sources, contentManifest, staticPagePaths } =
   context;
+assert.deepEqual(documents, [], "The archive stays outside the site registry");
 const counts = Object.fromEntries(
   Object.keys(context.contentKinds).map((kind) => [
     kind,
@@ -34,6 +31,11 @@ if (built) {
     await readFile("dist/content-manifest.json", "utf8"),
   );
   const expected = contentManifest(registry);
+  assert.deepEqual(
+    expected.map(({ key }) => key),
+    publicEntries(registry).map(({ key }) => key),
+    "The public manifest must cover every published record exactly once",
+  );
   assert.equal(
     manifest.sourceDigest,
     contentDigest({ sources, documents }),
@@ -47,7 +49,7 @@ if (built) {
   assert.equal(
     contentDigest(manifest.records),
     contentDigest(expected),
-    "Published content manifest must include every record and presentation field",
+    "Published content manifest must include every public record and presentation field",
   );
   assert.deepEqual(
     site.pages,
@@ -57,29 +59,6 @@ if (built) {
   const readPage = (path) =>
     readFile(resolve("dist", path.replace(/^\//, ""), "index.html"), "utf8");
   const result = await assertRenderedCoverage(registry, readPage, site.base);
-  for (const metadata of documents)
-    await assertMarkdownCoverage(
-      metadata,
-      await readFile(resolve(root, metadata.source), "utf8"),
-      await readPage("/docs/" + metadata.slug + "/"),
-      documents,
-      site.base,
-      metadata.slug.startsWith("zh/")
-        ? {
-            link: (url, node) => {
-              const text = (value) =>
-                value.value || (value.children || []).map(text).join("");
-              return context.isEnglishSourceLabel(text(node))
-                ? url
-                : context.localizedPath(
-                    url,
-                    "zh",
-                    context.documentLanguages(documents),
-                  );
-            },
-          }
-        : {},
-    );
   assertSearchCoverage(
     registry,
     JSON.parse(await readFile("dist/search-index.json", "utf8")),
@@ -87,6 +66,6 @@ if (built) {
     context.localizedRegistry(registry, "zh"),
   );
   console.log(
-    `Rendered coverage passed: ${result.records} canonical records with field-level proofs, owning collections, collection-directory entrances, ${documents.length} full Markdown bodies, static search, and matching source digests.`,
+    `Rendered coverage passed: ${result.records} canonical records with field-level proofs, owning collections, collection-directory entrances, static search, and matching source digests.`,
   );
 }

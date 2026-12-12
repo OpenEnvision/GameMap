@@ -18,6 +18,155 @@ type ResourceRequirements = {
 export const resourceRequirements: Readonly<
   Record<string, ResourceRequirements | undefined>
 > = {
+  "msdf-bmfont-xml": {
+    environment: "Node.js CLI · MSDF-capable renderer",
+    terms: "MIT generator · Check the font license separately",
+  },
+  "unity-sprite-editor": {
+    environment: "Unity Editor · 2D Sprite package",
+    terms: "Unity Editor software terms",
+  },
+  "unity-2d-lights": {
+    environment: "Unity Editor · URP 2D Renderer",
+    terms: "Unity Editor software terms",
+  },
+  "godot-2d-particles": {
+    environment: "Godot 4 · 2D editor",
+    terms: "MIT engine · Third-party assets have separate licenses",
+  },
+  "instant-meshes": {
+    environment: "Windows, macOS or Linux · Linux requires Zenity",
+    terms: "Project license covers redistribution and contributions",
+  },
+  xatlas: {
+    environment: "C++ library · Integrate into an asset importer",
+    terms: "MIT library",
+  },
+  "blender-node-wrangler": {
+    environment: "Blender Shader Editor · Enable Node Wrangler",
+    terms: "GPL-2.0-or-later add-on",
+  },
+  gltfpack: {
+    environment: "Native CLI or npm package · glTF and GLB",
+    terms: "MIT tool · Check loader support for compressed output",
+  },
+  "unity-lod-group": {
+    environment: "Unity Editor · Renderers for each LOD level",
+    terms: "Unity Editor software terms",
+  },
+  "gltf-validator": {
+    environment: "Local browser check, CLI or npm package",
+    terms: "Apache-2.0 tool · Browser checks run locally",
+  },
+  "ktx-software": {
+    environment: "KTX command-line tools · KTX2-capable loader",
+    terms: "Primarily Apache-2.0 · Component licenses vary",
+  },
+  "unreal-live-link-face": {
+    environment:
+      "Unreal Engine · Supported iOS or Android device on the same LAN",
+    terms: "Check app store terms and Unreal Engine licensing",
+  },
+  "unreal-ik-retargeter": {
+    environment: "Unreal Engine · Source and target IK Rigs",
+    terms: "Unreal Engine EULA",
+  },
+  "godot-interactive-music": {
+    environment: "Godot 4 · AudioStreamPlayer and aligned stems",
+    terms: "MIT engine · Check music rights separately",
+  },
+  "rosebud-ai": {
+    environment: "Rosebud browser editor",
+    terms: "Code download and commercial rights depend on the plan",
+  },
+  "unity-spark": {
+    environment: "Desktop browser with WebGPU",
+    terms: "Closed beta with age and region restrictions",
+  },
+  "roblox-build": {
+    environment: "Roblox mobile app",
+    terms: "Account eligibility and rollout vary by region",
+  },
+  "google-ai-studio-build": {
+    environment: "Browser and Google account",
+    terms: "Firebase access needed for the multiplayer tutorial",
+  },
+  "gdevelop-ai-agent": {
+    environment: "GDevelop web or desktop editor",
+    terms: "AI credits and cloud builds depend on the plan",
+  },
+  "replit-game-builder": {
+    environment: "Replit browser workspace",
+    terms: "Agent usage and publishing limits depend on the plan",
+  },
+  "google-playground": {
+    environment: "Desktop or mobile browser",
+    terms: "18+ in supported regions · Creation access and credits vary",
+  },
+  astrocade: {
+    environment: "Astrocade Studio · Web or iOS",
+    terms: "Account required for MCP · Games are reviewed before listing",
+  },
+  playcanvas: {
+    environment: "Browser with WebGL2 or WebGPU",
+    terms: "MIT engine and Editor frontend; account for the hosted Editor",
+  },
+  "playcanvas-editor-mcp": {
+    engine: "PlayCanvas Editor",
+    environment:
+      "Node.js 22.18 or later and a connected PlayCanvas Editor session",
+    terms:
+      "MIT server; operates with the connected Editor account’s permissions",
+  },
+  "playcanvas-first-physics-game": {
+    engine: "PlayCanvas Editor",
+    environment: "Desktop browser and keyboard",
+    terms: "Free PlayCanvas account for the tutorial",
+  },
+  "playcanvas-platformer-starter": {
+    engine: "PlayCanvas Engine",
+    environment: "Node.js 22.23.2 or later, Vite and a browser",
+    terms: "MIT scaffolder; local project",
+  },
+  "construct-3": {
+    environment: "Modern web browser",
+    terms: "Limited Free edition · Paid license for commercial use",
+  },
+  "construct-3-manual": {
+    engine: "Construct 3",
+    environment: "Web documentation",
+  },
+  "construct-3-spell-caster-tutorial": {
+    engine: "Construct 3",
+    environment: "Browser editor",
+  },
+  "construct-3-platformer-project": {
+    engine: "Construct 3",
+    environment: "Browser editor · Downloadable .c3p",
+    terms: "Free edition limits apply",
+  },
+  comfyui: {
+    environment: "Local installation or hosted workspace",
+    terms: "GPL-3.0 code · model and custom-node terms vary",
+  },
+  "git-lfs": {
+    environment:
+      "Git and Git LFS client · LFS-compatible remote for sharing objects",
+    terms: "Open-source client · remote storage and transfer terms vary",
+  },
+  "perforce-p4": {
+    environment: "P4 Server · P4V or command-line client",
+    terms: "Publisher licensing varies by deployment and team size",
+  },
+  nakama: {
+    environment:
+      "Docker Compose or standalone server · PostgreSQL-compatible database",
+    terms: "Apache-2.0 server code · hosted and enterprise options separate",
+  },
+  "comfyui-first-text-to-image": {
+    environment: "Local ComfyUI installation · Stable Diffusion 1.5 checkpoint",
+    terms: "Review the checkpoint's terms before using generated art",
+  },
   "godot-engine": {
     engine: "Godot 4.x documentation",
     environment: "Windows, macOS and Linux editor",
@@ -36,46 +185,6 @@ export const resourceRequirements: Readonly<
     environment: "Windows, macOS and Linux · same computer as the agent",
     terms: "Sign-in for online features",
   },
-  "godot-gut": {
-    engine: "Godot · match the GUT release to the editor version",
-    environment: "Editor or command line · GDScript",
-    terms: "MIT",
-  },
-  gdunit4: {
-    engine: "Godot 4.5 or newer for GdUnit4 6.x",
-    environment: "Editor or CI · GDScript and C#",
-    terms: "MIT",
-  },
-  "unity-test-framework": {
-    engine: "Unity · use the package version supported by your editor",
-    environment: "Edit Mode, Play Mode and command line",
-  },
-  "game-ci": {
-    engine: "Unity · pin the Editor version in CI",
-    environment: "Automated Unity tests on GitHub Actions",
-    terms: "Unity license activation required",
-  },
-  "unreal-automation-tests": {
-    engine: "Unreal Engine",
-    environment: "Editor or command line · functional and content tests",
-  },
-  "unreal-gauntlet": {
-    engine: "Unreal Engine · prepared cooked build required",
-    environment: "AutomationTool · local machine or target device",
-  },
-  "unreal-insights": {
-    engine: "Unreal Engine 5.9 documentation reviewed",
-    environment: "Trace capture and Unreal Insights analysis",
-    terms: "Unreal Engine EULA",
-  },
-  "playwright-test": {
-    environment: "Chromium, Firefox and WebKit · local or CI",
-    terms: "Apache-2.0",
-  },
-  "playwright-mcp": {
-    environment: "Node.js · browser automation via MCP",
-    terms: "Apache-2.0",
-  },
   pixellab: {
     environment: "Hosted API and MCP",
     terms: "Commercial asset service",
@@ -92,6 +201,36 @@ export const resourceRequirements: Readonly<
     environment: "Hosted rigging and animation library",
     terms: "Adobe account required · regional restrictions",
   },
+  chiptone: { audioUse: "effects" },
+  beepbox: { audioUse: "music" },
+  "audacity-seamless-loop": { audioUse: "workflow" },
+  "godot-adaptive-music-transitions": { audioUse: "music" },
+  "wwise-music-transition-segments": { audioUse: "music" },
+  "unreal-quartz-schedule-on-beat": { audioUse: "music" },
+  "gamemaker-moving-audio-emitter": { audioUse: "effects" },
+  "defold-control-repeated-sfx": { audioUse: "effects" },
+  "phaser-audio-sprite-markers": { audioUse: "effects" },
+  "unreal-sound-distance-shapes": { audioUse: "effects" },
+  "fmod-audio-table-dialogue": { audioUse: "voice" },
+  "unity-localize-audio-clips": { audioUse: "voice" },
+  "renpy-auto-voice-lines": { audioUse: "voice" },
+  "unity-mixer-snapshot-contrast": { audioUse: "workflow" },
+  "mdn-enable-game-audio": { audioUse: "workflow" },
+  "xbox-subtitles-and-captions": { audioUse: "voice" },
+  woosh: { audioUse: "effects" },
+  controlfoley: { audioUse: "effects" },
+  flatsounds: { audioUse: "effects" },
+  foleybench: { audioUse: "effects" },
+  "unity-audio-mixer": { engine: "Unity", audioUse: "workflow" },
+  "fmod-unity-kart-engine-audio": { engine: "Unity", audioUse: "workflow" },
+  "fmod-celeste-live-mix": { audioUse: "workflow" },
+  "godot-bpm-sync-demo": { engine: "Godot", audioUse: "music" },
+  "unreal-metasounds-procedural-melody": {
+    engine: "Unreal Engine",
+    audioUse: "music",
+  },
+  "wwise-spatial-audio-gyms": { engine: "Unity", audioUse: "effects" },
+  "unreal-metasounds": { engine: "Unreal Engine", audioUse: "effects" },
   "stable-audio-open": {
     audioUse: "effects",
     environment: "Local inference · Python",
@@ -196,17 +335,6 @@ export const resourceRequirements: Readonly<
     environment: "Web asset downloads · public API available",
     terms: "CC0 assets · live API has separate terms",
   },
-  "nvidia-ace": {
-    engine: "Unreal Engine 5 plugins · beta C/C++ custom engine SDK",
-    environment: "Cloud or on-device models · check hardware support",
-    terms: "Check the selected SDK and model terms",
-  },
-  "hy-world-2": {
-    environment:
-      "CUDA and Python · at least four GPUs recommended for world generation",
-    terms:
-      "Tencent community license · model and output have territorial limits",
-  },
   cursor: {
     environment:
       "Cursor editor · local project or separately configured cloud agent",
@@ -227,16 +355,6 @@ export const resourceRequirements: Readonly<
   "roblox-studio": {
     environment: "Roblox Studio · Windows or macOS · Luau",
     terms: "Free editor · Roblox account and public publishing eligibility",
-  },
-  renderdoc: {
-    environment:
-      "Supported graphics API · Windows, Linux or a supported target",
-    terms: "MIT · capture games and programs you develop",
-  },
-  "google-cloud-device-run": {
-    environment:
-      "Google Cloud CLI or API · Android instrumentation or iOS XCTest",
-    terms: "Cloud preview · project billing required",
   },
   "google-play-console": {
     environment: "Google Play Console · Android App Bundle",

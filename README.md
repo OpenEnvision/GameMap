@@ -6,9 +6,9 @@
 
 **OpenEnvision X Tencent · AI Game Development**
 
-Game examples you can study, production guides you can use on a project, and source notes for evaluating AI in games.
+Explore AI games, development tools, research papers, and the source material behind each project.
 
-[Website](https://openenvision.org/GameMap/) · [Resource catalog](docs/reference/catalog.md) · [Documentation](https://openenvision.github.io/GameMap/docs/) · [中文指南](docs/zh/guides/reading-guide.md) · [Contributing](CONTRIBUTING.md)
+[Website](https://openenvision.org/GameMap/) · [Resource catalog](docs/reference/catalog.md) · [Games](https://openenvision.github.io/GameMap/examples/) · [Papers](https://openenvision.github.io/GameMap/papers/)
 
 </div>
 
@@ -59,7 +59,7 @@ That landscape changes rapidly and mixes shipped tools, partial research code, r
 GameMap is:
 
 - A curated, source-linked atlas covering AI game development tools, playable game examples, papers, testing resources, and engineering guides.
-- A bilingual (English and Chinese) static documentation and discovery site built with Fumadocs, React Router, TypeScript, and Vite, with browser-side full-text search.
+- A bilingual (English and Chinese) game and resource directory built with Fumadocs, React Router, TypeScript, and Vite, with browser-side full-text search.
 - A Git-driven static release pipeline paired with optional zero-server Supabase Direct community features (ratings, comments, reports, and submissions).
 - An evidence-conscious reference that separates primary-source inspection from local reproduction, and playable builds from recorded videos.
 
@@ -80,16 +80,14 @@ Structured catalog entries have a purpose category and a separate collection des
 
 | Category | Scope | Guide |
 | --- | --- | --- |
-| `agents` | Agents & engine bridges: coding agents, skills, MCP servers, and editor-control loops. | [Agents, skills and MCP](docs/ecosystem/agents.md) |
+| `agents` | Coding agents that can read and edit game projects, plus related workflows. | [Coding agents](docs/ecosystem/agents.md) |
+| `engine-mcp` | MCP servers that connect coding clients to game engines for scene editing and runtime feedback. | [Engine operations](docs/production/engine-operations.md) |
 | `engines` | Engines & rendering: game engines, rendering libraries, and engine integration. | [Game engines](docs/ecosystem/engines.md) |
 | `2d` | 2D art & sprites: images, sprites, tilesets, and related asset workflows. | [2D and 3D development](docs/ecosystem/2d-3d-development.md) |
 | `3d` | 3D assets & animation: models, scenes, rigging, and character motion. | [2D and 3D development](docs/ecosystem/2d-3d-development.md) |
 | `audio` | Audio & voice: music, sound effects, dialogue, and speech assets. | [Production overview](docs/production/overview.md) |
 | `production` | Game creation & design: generated game projects, rules, gameplay, and level design. | [Production overview](docs/production/overview.md) |
-| `runtime` | Runtime AI & NPCs: conversational characters and in-game AI behavior. | [Production overview](docs/production/overview.md) |
-| `testing` | Testing & QA: game tests, accessibility reviews, and evaluation workflows. | [Testing library](docs/reference/testing-library.md) |
 | `publishing` | Publishing: stores, game distribution, and release workflows. | [Production overview](docs/production/overview.md) |
-| `world` | World models: learned simulation, code-based state, neural rendering, and interactive worlds. | [World models](docs/ecosystem/world-models.md) |
 
 The collections are `tools` (Tools & platforms), `learning` (Guides & examples), and `research` (Research & benchmarks). Papers and research prototypes belong in `research`. The stable `2d` and `3d` category IDs describe asset work, while `dimensions` independently records whether a resource applies to 2D or 3D games.
 
@@ -119,7 +117,7 @@ Candidate resources, games, and research notes are reviewed against five dimensi
 | License and provenance clarity | Are code, model weights, datasets, and third-party media tracked as separate reuse boundaries with links to upstream terms? |
 | Taxonomic fit | Does the entry map cleanly to canonical categories, stages, dimensions, and stable `kind:id` identities without inflating counts through duplication? |
 
-Research candidates are never silently promoted into curated resources or verified playable cases, and ordinary engine foundations are not labeled as AI-authored games. See [Contributing](CONTRIBUTING.md) for the complete entry schema and evidence rules.
+Research candidates are never silently promoted into curated resources or verified playable cases, and ordinary engine foundations are not labeled as AI-authored games.
 
 <a name="information-architecture"></a>
 
@@ -138,18 +136,17 @@ All public routes are statically pre-rendered in English (`/`) and Chinese (`/zh
 | `/agents/` | Coding agents, MCP integrations, and game-development skill toolkits. |
 | `/testing/` | Testing starters, environments, asset packs, and evaluation references. |
 | `/research/` | Repository research ledger preserving candidate membership and review status. |
-| `/docs/` | Pre-rendered Fumadocs guides, engineering notes, catalog references, and source attribution. |
 
 ### Repository layout
 
 | Path | Ownership and role |
 | --- | --- |
 | `data/segments/` | Checked-in JSON segments for resources, papers, Three.js games, game-jam ledgers, media, and repository research. |
-| `docs/` | Long-form English guides (`docs/`), full Chinese translations (`docs/zh/`), and the level-design skill package (`docs/skills/`). |
+| `docs/` | Repository archive of English guides (`docs/`), Chinese translations (`docs/zh/`), and the level-design skill package (`docs/skills/`). The site build excludes this directory. |
 | `website/app/` | React Router routes, UI components, community client modules, and styles. |
 | `website/content/` | Zod runtime contracts (`contracts.ts`), models, registry, site routes, taxonomy, and i18n overlays. |
 | `website/src/data/` | Typed catalog data modules and curated recordings consumed by static builds. |
-| `website/public/` | Brand marks, source logos, gameplay screenshots, page covers, skill archives, and public downloads. |
+| `website/public/` | Brand marks, source logos, gameplay screenshots, page covers, and public JSON data. |
 | `scripts/` | Build generators (`build/`), validators (`check/`), shared catalog libraries (`lib/`), and Supabase direct SQL helper (`community-direct.mjs`). |
 | `supabase/direct-mode/` | Optional zero-server Supabase Direct community SQL schema and RPC setup. |
 
@@ -178,8 +175,6 @@ Structured resources follow versioned contracts declared in `website/content/con
 }
 ```
 
-Authoritative schemas, coverage guarantees, one-to-many recordings, and bilingual fingerprint rules are documented in the [content model and coverage contract](docs/project/content-model.md).
-
 <a name="local-development"></a>
 
 ## Local Development
@@ -199,7 +194,7 @@ npm run check:build
 npm run preview
 ```
 
-The public website is statically pre-rendered with Fumadocs, React Router, TypeScript, and Vite. See [development and deployment](docs/project/deployment.md) for full build and preview instructions.
+The public website is statically pre-rendered with Fumadocs, React Router, TypeScript, and Vite.
 
 Run `npm run package:source` to create `build/GameMap-source.zip` from the current working tree, including local edits. Packaging requires Git and Python 3.9 or newer and follows the project's `.gitignore` rules. To write to another drive, pass the destination with `npm run package:source -- /path/to/GameMap-source.zip`.
 
@@ -211,7 +206,7 @@ GameMap deploys directly to **GitHub Pages** via `.github/workflows/deploy-pages
 
 | Mode | Configuration | Capabilities |
 | --- | --- | --- |
-| Static GitHub Pages | Default `npm run build` | Pre-rendered EN/ZH site, offline search, downloadable JSON/Markdown catalogs, zero backend. |
+| Static GitHub Pages | Default `npm run build` | Pre-rendered EN/ZH site, offline search, downloadable JSON catalogs, zero backend. |
 | Zero-server hybrid community | `npm run build:community-direct` + `supabase/direct-mode/enable-supabase-direct.sql` | Adds email/GitHub sign-in, 5-star ratings, comments, reports, screenshot submissions, and browser moderation via Supabase Cloud. |
 
 GitHub repository settings for Pages publishing:
@@ -220,7 +215,7 @@ GitHub repository settings for Pages publishing:
 Settings -> Pages -> Build and deployment -> Source -> GitHub Actions
 ```
 
-See [development and deployment](docs/project/deployment.md) for Supabase direct-mode SQL generation (`npm run community:direct-sql`) and optional GitHub Actions repository variables (`GAMEMAP_SUPABASE_URL`, `GAMEMAP_SUPABASE_PUBLISHABLE_KEY`).
+Generate the Supabase direct-mode SQL with `npm run community:direct-sql` and configure the optional GitHub Actions repository variables (`GAMEMAP_SUPABASE_URL`, `GAMEMAP_SUPABASE_PUBLISHABLE_KEY`).
 
 <a name="quality-assurance"></a>
 
@@ -230,10 +225,10 @@ Run repository checks before opening a pull request or publishing a release:
 
 | Command | Purpose |
 | --- | --- |
-| `node scripts/build/generate.mjs` | Synchronizes `docs/reference/catalog.md`, `data/resources.json`, `website/src/data/resources.json`, and public downloads. |
+| `node scripts/build/generate.mjs` | Synchronizes `docs/reference/catalog.md`, `data/resources.json`, `website/src/data/resources.json`, and public JSON data. |
 | `npm run check` | Validates source schemas, media references, bilingual translation parity, and Prettier formatting. |
 | `npm run check:docs` | Verifies formal English/Chinese document AST parity and reviewed translation fingerprints in `website/content/i18n/docs.zh.sources.json`. |
-| `npm run build` | Prepares Markdown articles, checks TypeScript, pre-renders all EN/ZH routes, and assembles `dist/`. |
+| `npm run build` | Generates the route inventory, checks TypeScript, pre-renders all EN/ZH routes, and assembles `dist/`. |
 | `npm run check:build` | Verifies built HTML coverage, internal links and assets, localized routes, offline search index, `404.html`, and license notices. |
 
 These automated checks verify internal consistency, translation completeness, and rendered coverage; they do not install, train, or execute third-party game repositories.

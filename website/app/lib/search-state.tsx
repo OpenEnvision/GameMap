@@ -4,7 +4,7 @@ import { useSearchContext } from "fumadocs-ui/contexts/search";
 import { useLocation } from "react-router";
 import { dialogSearch } from "./content-search";
 import { useSiteI18n } from "./i18n";
-import { searchScopeForPath, type SearchScope } from "./search-scopes";
+import type { SearchScope } from "./search-scopes";
 import { SearchState } from "./search-state-context";
 
 // One query/result state serves the homepage form, header shortcut and dialog.
@@ -18,8 +18,7 @@ export function SearchStateProvider({ children }: { children: ReactNode }) {
   }>();
   const [attempt, setAttempt] = useState(0);
   const [includeText, setIncludeText] = useState(false);
-  const scope =
-    choice?.pathname === pathname ? choice.scope : searchScopeForPath(pathname);
+  const scope = choice?.pathname === pathname ? choice.scope : "all";
   const query = useCallback(
     (value: string) => dialogSearch(value, locale, scope, includeText),
     [locale, scope, includeText, attempt],

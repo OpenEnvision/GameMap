@@ -68,7 +68,7 @@
 }
 .game-hero-inner {
   display: grid;
-  gap: clamp(20px, 2.2vw, 32px);
+  gap: clamp(16px, 1.8vw, 28px);
 }
 .game-hero-bar {
   display: flex;
@@ -128,20 +128,20 @@
   margin: 0;
   color: var(--ink);
   font-family: var(--font-display);
-  font-weight: 600;
-  letter-spacing: -0.048em;
-  line-height: 1;
+  font-weight: 670;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
   overflow-wrap: anywhere;
   text-wrap: balance;
 }
 .game-title.is-xl {
-  font-size: clamp(38px, 4.9vw, 72px);
+  font-size: clamp(36px, 4vw, 60px);
 }
 .game-title.is-l {
-  font-size: clamp(34px, 4.1vw, 60px);
+  font-size: clamp(32px, 3.6vw, 54px);
 }
 .game-title.is-m {
-  font-size: clamp(30px, 3.2vw, 48px);
+  font-size: clamp(29px, 3vw, 44px);
   letter-spacing: -0.042em;
   line-height: 1.08;
 }
@@ -149,11 +149,6 @@
   font-size: clamp(26px, 2.6vw, 38px);
   letter-spacing: -0.035em;
   line-height: 1.14;
-}
-.game-title .serif-accent {
-  padding-right: 0.04em;
-  font-size: 1.06em;
-  letter-spacing: -0.015em;
 }
 html[lang="zh-CN"] .game-title {
   letter-spacing: -0.025em;
@@ -175,11 +170,11 @@ html[lang="zh-CN"] .game-lead {
   line-height: 1.85;
 }
 
-/* The screenshot and its caption sit on the page, beside an unboxed rail. */
+/* The screenshot and its caption sit alongside the game facts. */
 .game-stage {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.38fr);
-  gap: clamp(28px, 4vw, 56px);
+  grid-template-columns: minmax(0, 1fr) minmax(304px, 0.44fr);
+  gap: clamp(20px, 2.2vw, 32px);
   align-items: start;
   scroll-margin-top: 16px;
 }
@@ -187,6 +182,7 @@ html[lang="zh-CN"] .game-lead {
   min-width: 0;
 }
 .game-media-frame {
+  position: relative;
   margin: 0;
 }
 .game-media-canvas {
@@ -219,6 +215,15 @@ html[lang="zh-CN"] .game-lead {
   font-size: 12px;
   font-weight: 500;
   white-space: nowrap;
+}
+/* The caption button also covers the screenshot without adding a tab stop. */
+.game-media-expand::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  aspect-ratio: 16 / 9;
+  cursor: zoom-in;
+  border-radius: var(--radius-sm);
 }
 .game-media-expand:is(:hover, :focus-visible) {
   color: var(--accent);
@@ -317,21 +322,13 @@ html[lang="zh-CN"] .game-lead {
   overflow: hidden;
   aspect-ratio: 16 / 9;
   border-radius: var(--radius-xs);
-  background:
-    radial-gradient(ellipse at 62% 42%, var(--accent-soft), transparent 72%),
-    #08080a;
+  background: var(--media-bg);
   color: var(--chip-ink);
-  --art-hi: #ffd8d4;
-  --art-a: var(--action);
-  --art-b: #240305;
-  --star: rgb(255 255 255 / 0.72);
-  --orbit-line: rgb(255 255 255 / 0.16);
 }
-.game-blueprint-orbit {
+.game-blueprint-stage .record-landscape {
   position: absolute;
   inset: 0;
-  width: 100%;
-  height: 100%;
+  opacity: 0.7;
 }
 .game-blueprint-hud {
   position: relative;
@@ -359,18 +356,21 @@ html[lang="zh-CN"] .game-lead {
 }
 .game-console {
   display: grid;
-  gap: 24px;
+  gap: 14px;
   min-width: 0;
-  padding: 4px 0 0;
+  padding: clamp(16px, 1.6vw, 24px);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-1);
 }
 .game-console-top {
   display: grid;
-  gap: 28px;
+  gap: 16px;
 }
 .game-console-actions {
   display: grid;
-  justify-items: start;
-  gap: 14px;
+  gap: 10px;
 }
 .game-cta-primary {
   max-width: 100%;
@@ -396,7 +396,7 @@ html[lang="zh-CN"] .game-lead {
 }
 .game-cta-secondary-list {
   display: grid;
-  gap: 4px;
+  gap: 8px;
   width: 100%;
 }
 .game-cta-secondary {
@@ -404,7 +404,10 @@ html[lang="zh-CN"] .game-lead {
   align-items: center;
   gap: 10px;
   min-height: 44px;
-  padding-block: 6px;
+  padding: 7px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--soft);
   color: var(--body);
   font-size: 14px;
   font-weight: 500;
@@ -424,8 +427,10 @@ html[lang="zh-CN"] .game-lead {
 .game-console-specs {
   display: grid;
   gap: 10px;
-  padding-top: 20px;
-  border-top: 1px solid var(--line-strong);
+}
+.game-console-actions + .game-console-specs {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
 }
 .game-console-specs-head {
   display: grid;
@@ -435,19 +440,22 @@ html[lang="zh-CN"] .game-lead {
   margin: 0;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 0.12em;
+  font-size: 12px;
+  font-weight: 550;
+  letter-spacing: 0.08em;
   line-height: 1.4;
   text-transform: uppercase;
 }
 .game-console-pills {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 14px;
+  gap: 6px 8px;
 }
 .game-status-pill {
   display: inline-flex;
+  padding: 3px 8px;
+  border-radius: var(--radius-xs);
+  background: var(--soft);
   align-items: center;
   gap: 6px;
   color: var(--muted);
@@ -455,6 +463,7 @@ html[lang="zh-CN"] .game-lead {
   line-height: 1.5;
 }
 .game-status-pill.is-playable {
+  background: var(--accent-soft);
   color: var(--accent);
 }
 .game-status-pill.is-playable::before {
@@ -504,6 +513,15 @@ html[lang="zh-CN"] .game-spec-row {
   padding: 0;
   list-style: none;
 }
+.game-spec-chips a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 38%, transparent);
+  text-underline-offset: 3px;
+}
+.game-spec-chips a:hover {
+  text-decoration-color: currentColor;
+}
 .game-console-foot {
   display: flex;
   flex-wrap: wrap;
@@ -513,12 +531,13 @@ html[lang="zh-CN"] .game-spec-row {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  min-height: 32px;
-  color: var(--muted);
-  font-size: 12px;
+  min-height: 36px;
+  color: var(--accent);
+  font-size: 13px;
 }
 .game-console-jump:hover {
-  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 /* Underlined section navigation */
@@ -1088,6 +1107,7 @@ html[lang="zh-CN"] .game-more-head h2 {
 }
 .game-more-link {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 10px;
   border-radius: var(--radius-sm);
   scroll-margin-top: 60px;
@@ -1135,6 +1155,8 @@ html[lang="zh-CN"] .game-more-head h2 {
   text-wrap: pretty;
 }
 .game-more-body h3 > span {
+  overflow-wrap: anywhere;
+  min-width: 0;
   display: -webkit-box;
   min-height: 3em;
   overflow: hidden;
@@ -1173,6 +1195,9 @@ html[lang="zh-CN"] .game-more-head h2 {
 }
 
 /* Screenshot lightbox */
+html:has(.game-lightbox[open]) {
+  overflow: hidden;
+}
 .game-lightbox {
   position: fixed;
   inset: 0;
@@ -1281,7 +1306,7 @@ body:has(.game-lightbox[open]) {
     gap: 40px;
     align-items: start;
   }
-  .game-console-specs {
+  .game-console-actions + .game-console-specs {
     padding-top: 0;
     border-top: 0;
   }
@@ -1304,9 +1329,6 @@ body:has(.game-lightbox[open]) {
   .game-hero {
     padding-top: calc(var(--header-h) + 10px);
     padding-bottom: 28px;
-  }
-  .game-hero-bar {
-    align-items: flex-start;
   }
   .game-telemetry {
     gap: 8px;
@@ -1339,8 +1361,8 @@ body:has(.game-lightbox[open]) {
     grid-template-columns: minmax(0, 1fr);
     gap: 24px;
   }
-  .game-console-specs {
-    padding-top: 20px;
+  .game-console-actions + .game-console-specs {
+    padding-top: 16px;
     border-top: 1px solid var(--line);
   }
   .game-spec-row {
@@ -1430,4 +1452,50 @@ body:has(.game-lightbox[open]) {
   .game-stage {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+.game-creator-note {
+  display: grid;
+  gap: clamp(12px, 2vw, 24px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: clamp(20px, 3vw, 44px);
+  background:
+    linear-gradient(
+      125deg,
+      color-mix(in srgb, var(--accent) 6%, transparent),
+      transparent 70%
+    ),
+    var(--panel);
+}
+.game-creator-note h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: clamp(1.16rem, 1.6vw, 1.6rem);
+  color: var(--ink);
+  margin: 0;
+}
+.game-creator-note p {
+  margin: 0;
+  color: var(--body);
+  font-size: clamp(1rem, 1.2vw, 1.2rem);
+  line-height: 1.8;
+  max-width: 60ch;
+}
+.game-creator-note h2 svg,
+.game-creator-note a {
+  color: var(--accent);
+}
+.game-creator-note a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  width: fit-content;
+  min-height: 42px;
+}
+.game-creator-note a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }

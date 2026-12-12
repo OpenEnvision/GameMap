@@ -1,10 +1,11 @@
 import { build } from "esbuild";
 
-export async function staticMissingPages(base) {
+export async function staticMissingPages(base, paperIds) {
   const result = await build({
     stdin: {
       contents: `import { missingPageTarget } from "./website/content/missing-page";
-        location.replace(missingPageTarget(location.pathname, ${JSON.stringify(base)}));`,
+        const paperIds = new Set(${JSON.stringify(paperIds)});
+        location.replace(missingPageTarget(location.pathname, ${JSON.stringify(base)}, paperIds));`,
       resolveDir: process.cwd(),
     },
     bundle: true,

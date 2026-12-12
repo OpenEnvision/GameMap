@@ -1,94 +1,137 @@
-import type { CSSProperties } from "react";
+import { useCallback, useState, useEffect, type ReactNode } from "react";
+import { useLocation } from "react-router";
+import { ArrowUpRight } from "lucide-react";
+import type { Category } from "../../../src/types";
+import { categoryGlyphs, publicAsset } from "../../lib/catalog";
 import { Link, useSiteI18n } from "../../lib/i18n";
-import { categories, publicAsset } from "../../lib/catalog";
 
-export type MarqueeTool = {
+export type HomeTool = {
   id: string;
   /** The resource title, e.g. "Godot Engine · Official Documentation". */
   name: string;
-  /** The product alone ("Godot Engine"), for chips and orbit labels. */
+  /** The product alone ("Godot Engine"), for cards and orbit labels. */
   short: string;
   url: string;
   logo: string;
   background: "light" | "dark";
   wide: boolean;
-  category: string;
+  category: Category;
+  label: string;
 };
 
-function ToolChip({ tool }: { tool: MarqueeTool }) {
-  const { t } = useSiteI18n();
+type ToolGroup = {
+  id: string;
+  label: string;
+  tools: readonly HomeTool[];
+};
+
+function ToolLogo({ tool }: { tool: HomeTool }) {
+  const [failed, setFailed] = useState(false);
+  const checkImage = useCallback((image: HTMLImageElement | null) => {
+    // An eager request can fail before React hydrates the static homepage.
+    if (image?.complete && image.naturalWidth === 0) setFailed(true);
+  }, []);
+  const Glyph = categoryGlyphs[tool.category];
   return (
-    <>
-      <span
-        className="hm-logo"
-        data-background={tool.background}
-        data-wide={tool.wide || undefined}
-      >
+    <span
+      className="hm-tool-logo"
+      data-background={failed ? undefined : tool.background}
+      data-wide={(!failed && tool.wide) || undefined}
+      data-fallback={failed || undefined}
+      aria-hidden="true"
+    >
+      {failed ? (
+        <Glyph size={22} strokeWidth={1.6} />
+      ) : (
         <img
+          ref={checkImage}
           src={publicAsset(tool.logo)}
           alt=""
-          width={tool.wide ? 80 : 32}
-          height={32}
-          loading="lazy"
+          width={tool.wide ? 52 : 36}
+          height={36}
+          loading="eager"
+          fetchPriority="low"
           decoding="async"
+          onError={() => setFailed(true)}
         />
-      </span>
-      <span className="hm-tool-text">
-        <strong>{tool.short}</strong>
-        <small
-          style={{ "--tax": `var(--tax-${tool.category})` } as CSSProperties}
-        >
-          {t(categoryLabel[tool.category] ?? "Resources")}
-        </small>
-      </span>
-    </>
+      )}
+    </span>
   );
 }
-const categoryLabel: Record<string, string> = Object.fromEntries(
-  categories.map(({ id, label }) => [id, label]),
-);
 
-/**
- * Two rows of real tools drifting in opposite directions. The first copy of
- * each row holds the links; the second copy only closes the loop and is
- * hidden from assistive technology (and removed under reduced motion, where
- * the row becomes a native horizontal scroller; home.css does the same while
- * a link in the row has keyboard focus, so the focused link is always in view).
- */
-export function ToolMarquee({ rows }: { rows: readonly MarqueeTool[][] }) {
+/** A fixed showcase: one visible, keyboard-accessible link per tool. */
+export function ToolShowcase({
+  groups,
+  children,
+}: {
+  groups: readonly ToolGroup[];
+  children: ReactNode;
+}) {
+  const { t } = useSiteI18n();
+  const { hash } = useLocation();
+  const [active, setActive] = useState<string | null>(null);
+  useEffect(() => {
+    setActive(hash === "#models-and-mcp" ? "mcp" : "code");
+  }, [hash]);
+  const tabs = [...groups, { id: "mcp", label: "Engine MCP" }];
   return (
-    <div className="hm-marquee">
-      {rows.map((row, index) => (
+    <div className="hm-tool-showcase" data-ready={active !== null || undefined}>
+      {active !== null && (
         <div
-          key={index}
-          className="hm-marquee-row"
-          data-direction={index % 2 ? "reverse" : "forward"}
-          style={{ "--count": row.length } as CSSProperties}
+          role="group"
+          aria-label={t("Developer tools")}
+          className="hm-tool-tabs"
         >
-          <ul className="hm-marquee-track">
-            {row.map((tool) => (
+          {tabs.map(({ id, label }) => (
+            <button
+              type="button"
+              key={id}
+              aria-pressed={active === id}
+              aria-controls={"tools-" + id}
+              onClick={() => setActive(id)}
+            >
+              {t(label)}
+            </button>
+          ))}
+        </div>
+      )}
+      {groups.map(({ id, label, tools }) => (
+        <section
+          key={id}
+          className="hm-tool-group"
+          data-group={id}
+          id={"tools-" + id}
+          hidden={active !== null && active !== id}
+          aria-labelledby={`hm-tools-${id}`}
+        >
+          <h3 id={`hm-tools-${id}`}>{t(label)}</h3>
+          <ul className="hm-tool-grid">
+            {tools.map((tool) => (
               <li key={tool.id}>
                 <Link
                   className="hm-tool"
                   to={tool.url}
                   title={tool.short === tool.name ? undefined : tool.name}
                 >
-                  <ToolChip tool={tool} />
+                  <ToolLogo tool={tool} />
+                  <span className="hm-tool-text">
+                    <strong>{tool.short}</strong>
+                    <small>{t(tool.label)}</small>
+                  </span>
+                  <ArrowUpRight
+                    className="hm-tool-arrow"
+                    size={15}
+                    aria-hidden="true"
+                  />
                 </Link>
               </li>
             ))}
           </ul>
-          <ul className="hm-marquee-track" data-clone aria-hidden="true">
-            {row.map((tool) => (
-              <li key={tool.id}>
-                <span className="hm-tool">
-                  <ToolChip tool={tool} />
-                </span>
-              </li>
-            ))}
-          </ul>
-        </div>
+        </section>
       ))}
+      <div id="tools-mcp" hidden={active !== null && active !== "mcp"}>
+        {children}
+      </div>
     </div>
   );
 }

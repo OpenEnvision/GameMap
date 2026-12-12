@@ -22,8 +22,13 @@ import {
 } from "lucide-react";
 import { Link, SourceLanguage, useSiteI18n } from "../lib/i18n";
 import type { ContentBlock, ContentEntry, Fact } from "../../content/models";
-import { contentKinds } from "../../content/models";
+import {
+  contentKinds,
+  displayedGameDemo,
+  hasGameMakingOf,
+} from "../../content/models";
 import { pages } from "../../content/site";
+import { creatorScreenshots } from "../../content/creator-screenshots";
 import { publicAsset } from "../../src/publicAsset";
 import type { Resource } from "../../src/types";
 import type { ResourceIdentity } from "../../src/data/resourceIdentities";
@@ -35,7 +40,7 @@ import {
   ContentLink,
   DisplayTitle,
   MediaPreview,
-  OrbitArt,
+  RecordLandscape,
   catalogueCode,
   englishSource,
   heroActions,
@@ -280,18 +285,21 @@ function GameSectionHeader({
 export function GameDocument({
   entry,
   linkedResources = {},
+  attributionTargets = [],
   relatedGames = [],
   hasCommunity = false,
   children,
 }: {
   entry: GameEntry;
   linkedResources?: Record<string, LinkedResourceInfo>;
+  attributionTargets?: string[];
   relatedGames?: RelatedGameCard[];
   hasCommunity?: boolean;
   children?: ReactNode;
 }) {
   const { t } = useSiteI18n();
   const kind = contentKinds[entry.kind];
+  const makingOf = hasGameMakingOf(entry);
   const collection = pages[kind.page];
   const track = trackBadge(entry);
   const code = catalogueCode(entry);
@@ -299,6 +307,7 @@ export function GameDocument({
   const lightboxRef = useRef<HTMLDialogElement>(null);
   const expandButtonRef = useRef<HTMLButtonElement>(null);
   const heroRef = useRef<HTMLElement>(null);
+  const subnavRef = useRef<HTMLElement>(null);
 
   const visibleBlocks = entry.blocks.filter(
     (block) => block.section !== "metadata",
@@ -333,6 +342,13 @@ export function GameDocument({
   const extraMedia = mediaBlocks.filter(
     (block) => block !== primaryImage && block !== primaryVideo,
   );
+  const creatorScreenshot =
+    makingOf && !primaryImage && !primaryVideo
+      ? creatorScreenshots[entry.id]
+      : undefined;
+  const creatorNote = creatorScreenshot
+    ? take((block) => block.type === "text" && block.field === "aiUse")[0]
+    : undefined;
   const mediaMetaBlocks = take((block) =>
     ["captureDate", "mediaReviewed", "originalImage"].includes(block.field),
   );
@@ -340,6 +356,7 @@ export function GameDocument({
   // 3. At-a-glance facts
   const specFieldOrder = [
     "engine",
+    ...(makingOf ? ["category"] : []),
     "attribution",
     "assetTools",
     "genres",
@@ -353,15 +370,15 @@ export function GameDocument({
     ),
   );
 
-  // 4. Catalog provenance and the generic study guidance stay in the record.
-  //    The same labels and "play it, read the source" steps recur on every
-  //    game, so they say nothing about this one.
-  take(
-    (block) =>
-      block.field === "aiUse" ||
-      block.field === "steps" ||
-      block.field === "category",
-  );
+  // Imported source records can contain generic directory notes in these
+  // fields. Authored cases have individual production accounts and steps.
+  if (!makingOf)
+    take(
+      (block) =>
+        block.field === "aiUse" ||
+        block.field === "steps" ||
+        block.field === "category",
+    );
 
   // 5. Destinations (demo, source, tutorial; Three.js facts stay in the ledger)
   const destOrder = ["demo", "source", "tutorial"] as const;
@@ -394,7 +411,7 @@ export function GameDocument({
   const demoIcon =
     entry.kind === "threejs-game"
       ? "play"
-      : gameAccessIcons[entry.data.demo.kind];
+      : gameAccessIcons[displayedGameDemo(entry.data.demo).kind];
   const actions = heroActions(entry, t).map((action) =>
     entry.kind !== "threejs-game" && action.href === entry.data.demo.url
       ? { ...action, icon: demoIcon }
@@ -475,11 +492,13 @@ export function GameDocument({
 
   useEffect(() => {
     const ids = outlineKey.split(" ");
+    const bar = subnavRef.current?.closest(".game-subnav");
+    let stickyTop = 0;
     let frame = 0;
     const update = () => {
       frame = 0;
       const heroBottom = heroRef.current?.getBoundingClientRect().bottom ?? 999;
-      setHeroPast(heroBottom < 96);
+      setHeroPast(heroBottom <= stickyTop + 1);
       const line = window.innerHeight * 0.36;
       const atEnd =
         window.innerHeight + window.scrollY >=
@@ -495,15 +514,32 @@ export function GameDocument({
     const schedule = () => {
       if (!frame) frame = requestAnimationFrame(update);
     };
-    update();
+    const resize = () => {
+      stickyTop = bar ? parseFloat(getComputedStyle(bar).top) : 0;
+      schedule();
+    };
+    resize();
     window.addEventListener("scroll", schedule, { passive: true });
-    window.addEventListener("resize", schedule);
+    window.addEventListener("resize", resize);
     return () => {
       cancelAnimationFrame(frame);
       window.removeEventListener("scroll", schedule);
-      window.removeEventListener("resize", schedule);
+      window.removeEventListener("resize", resize);
     };
   }, [outlineKey]);
+
+  // Keep the selected section visible inside a horizontally scrolling tab bar.
+  useEffect(() => {
+    const nav = subnavRef.current;
+    const tab = nav?.querySelector('[aria-current="location"]');
+    if (!nav || !tab || nav.scrollWidth <= nav.clientWidth) return;
+    const bounds = nav.getBoundingClientRect();
+    const selected = tab.getBoundingClientRect();
+    if (selected.left < bounds.left)
+      nav.scrollLeft += selected.left - bounds.left;
+    else if (selected.right > bounds.right)
+      nav.scrollLeft += selected.right - bounds.right;
+  }, [active]);
 
   useEffect(() => {
     if (lightboxOpen) lightboxRef.current?.showModal();
@@ -647,9 +683,24 @@ export function GameDocument({
                 >
                   <MediaPreview block={primaryVideo} />
                 </figure>
+              ) : creatorScreenshot && creatorNote?.type === "text" ? (
+                <section
+                  className="game-creator-note"
+                  data-content-field={creatorNote.field}
+                >
+                  <h2>
+                    <Layers size={21} aria-hidden="true" />
+                    {t("AI assistance in this project")}
+                  </h2>
+                  <p lang={creatorNote.language}>{creatorNote.value}</p>
+                  <ContentLink href={creatorScreenshot}>
+                    {t("View the creator’s screenshot")}{" "}
+                    <ArrowUpRight size={16} aria-hidden="true" />
+                  </ContentLink>
+                </section>
               ) : (
                 <div className="game-blueprint-stage" aria-hidden="true">
-                  <OrbitArt seed={entry.key} className="game-blueprint-orbit" />
+                  <RecordLandscape />
                   <div className="game-blueprint-hud">
                     <span className="game-blueprint-tag">
                       <Gamepad2 size={14} aria-hidden="true" />
@@ -799,9 +850,20 @@ export function GameDocument({
                         <dd lang={block.language === "en" ? "en" : undefined}>
                           {block.type === "list" ? (
                             <ul className="game-spec-chips">
-                              {block.items.map((item, itemIndex) => (
-                                <li key={`${itemIndex}-${item}`}>{t(item)}</li>
-                              ))}
+                              {block.items.map((item, itemIndex) => {
+                                const to =
+                                  block.field === "attribution" &&
+                                  attributionTargets[itemIndex];
+                                return (
+                                  <li key={`${itemIndex}-${item}`}>
+                                    {to ? (
+                                      <Link to={to}>{t(item)}</Link>
+                                    ) : (
+                                      t(item)
+                                    )}
+                                  </li>
+                                );
+                              })}
                             </ul>
                           ) : block.type === "text" ? (
                             t(block.value)
@@ -847,7 +909,11 @@ export function GameDocument({
           data-stuck={heroPast || undefined}
         >
           <div className="game-wrap game-subnav-inner">
-            <nav className="game-subnav-nav" aria-label={t("On this record")}>
+            <nav
+              ref={subnavRef}
+              className="game-subnav-nav"
+              aria-label={t("On this record")}
+            >
               {outline.map((item, idx) => {
                 const isTop = item.id === "record-intro";
                 const isActive = active === item.id;
@@ -932,7 +998,7 @@ export function GameDocument({
                       key={`${block.field}-${index}`}
                       className="game-tech-card"
                     >
-                      <ContentBlockView block={block} heading="h2" />
+                      <ContentBlockView block={block} heading="h3" />
                     </div>
                   ),
                 )}
@@ -1133,7 +1199,7 @@ export function GameDocument({
           aria-label={headingText}
           onClose={() => {
             setLightboxOpen(false);
-            expandButtonRef.current?.focus();
+            expandButtonRef.current?.focus({ preventScroll: true });
           }}
           onClick={(event) => {
             if (event.target === event.currentTarget) {

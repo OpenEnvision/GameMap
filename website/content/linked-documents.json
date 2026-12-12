@@ -1,0 +1,11 @@
+{
+  "reference/catalog": "Full resource catalog",
+  "reference/testing-library": "Testing library",
+  "reference/media-sources": "Media sources",
+  "reference/logo-sources": "Logo sources",
+  "evaluation/agent-interfaces": "Agent interface source checks",
+  "evaluation/community-cases": "Community game case review",
+  "evaluation/review-coverage": "Catalog review log",
+  "evaluation/source-revisions": "Pinned source revisions",
+  "production/coverage-gaps": "GameMap coverage gaps"
+}

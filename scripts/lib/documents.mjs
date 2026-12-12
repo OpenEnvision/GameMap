@@ -1,11 +1,12 @@
 import { readFile, readdir } from "node:fs/promises";
-import { resolve, relative, sep, extname, dirname } from "node:path";
+import { resolve, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 import { parseFragment } from "parse5";
 import { execFileSync } from "node:child_process";
 import { documentOrigin } from "./catalog/generated-registry.mjs";
 import documentRedirects from "../../website/content/document-redirects.json" with { type: "json" };
+import linkedDocuments from "../../website/content/linked-documents.json" with { type: "json" };
 
 export const root = fileURLToPath(new URL("../../", import.meta.url));
 // Raw HTML is source content too. Review new tags/attributes rather than dropping or executing them.
@@ -99,6 +100,12 @@ export async function readDocuments() {
   const groups = JSON.parse(
     await readFile(resolve(root, "website/docs.config.json"), "utf8"),
   );
+  const summaries = JSON.parse(
+    await readFile(
+      resolve(root, "website/content/guide-summaries.json"),
+      "utf8",
+    ),
+  );
   const chinese = Object.assign(
     {},
     ...(await Promise.all(
@@ -134,11 +141,11 @@ export async function readDocuments() {
       (filename) =>
         filename.endsWith(".md") && publishablePath(filename, visible),
     )
-    .sort())
-    files.push({
-      file: resolve(root, filename),
-      slug: rootSlugs[filename] || filename.slice(0, -3).toLowerCase(),
-    });
+    .sort()) {
+    const slug = rootSlugs[filename] || filename.slice(0, -3).toLowerCase();
+    if (!Object.hasOwn(documentRedirects, `/docs/${slug}/`))
+      files.push({ file: resolve(root, filename), slug });
+  }
   const known = new Set(files.map((item) => item.slug));
   if (known.size !== files.length) throw new Error("Document slug collision");
   const configured = new Set();
@@ -166,6 +173,7 @@ export async function readDocuments() {
       const label =
         group?.pages.find(([id]) => id === slug)?.[1] ||
         group?.pages.find(([id]) => id === originalSlug)?.[1] ||
+        linkedDocuments[originalSlug] ||
         title;
       const description =
         group?.description ||
@@ -178,7 +186,9 @@ export async function readDocuments() {
         slug,
         title,
         label: localize(label),
-        description: localize(description),
+        description:
+          summaries[originalSlug]?.[slug.startsWith("zh/") ? "zh" : "en"] ||
+          localize(description),
         group: group?.title || "More notes",
         source: slash(relative(root, file)),
         ...documentOrigin(slash(relative(root, file))),
@@ -199,7 +209,7 @@ export async function readDocuments() {
   );
 }
 
-/** One link policy for rendered documents and their independent HTML checks. */
+/** Interpret historical site URLs when checking repository translation pairs. */
 const appRoutePath =
   /^\/(?:(?:docs|resources|examples|agents|testing|papers|research|paths|showcase|explore|threejs-games|account|submit|zh)(?:\/|$)|$)/;
 
@@ -210,76 +220,4 @@ export function publishedDocumentRoute(url) {
   const route = url.slice(publishedDocumentSite.length);
   const path = route.split(/[?#]/, 1)[0];
   return path !== "/" && appRoutePath.test(path) ? route : undefined;
-}
-
-export function documentLinkResolver(documents, assetBase = "/") {
-  return (url, sourceFile, image = false) => {
-    // Source Markdown links to the published atlas when GitHub cannot resolve a
-    // site route. Render those links on the current build and retain its base.
-    if (url && !image) {
-      const route = publishedDocumentRoute(url);
-      if (route) return route;
-      const skillArchive = url.startsWith(publishedDocumentSite + "/skills/")
-        ? url.slice(publishedDocumentSite.length + 1)
-        : "";
-      if (/^skills\/[\w.-]+\.zip$/.test(skillArchive))
-        return assetBase + skillArchive;
-    }
-    if (!url || /^(?:[a-z][a-z\d+.-]*:|\/\/|#)/i.test(url)) return url;
-    const [, path, suffix] = url.match(/^([^?#]*)(.*)$/);
-    if (
-      !image &&
-      extname(path).toLowerCase() !== ".md" &&
-      appRoutePath.test(path)
-    )
-      return path + suffix;
-    const absolute = path.startsWith("/")
-      ? resolve(root, "website/public", decodeURI(path).slice(1))
-      : resolve(dirname(sourceFile), decodeURI(path));
-    if (extname(absolute).toLowerCase() === ".md") {
-      const slug = slash(relative(resolve(root, "docs"), absolute)).slice(
-        0,
-        -3,
-      );
-      const redirect = documentRedirects[`/docs/${slug}/`];
-      if (redirect) {
-        const chineseSource = slash(
-          relative(root, resolve(root, sourceFile)),
-        ).startsWith("docs/zh/");
-        // Moved documents redirect to their own localized path; retired catalogs
-        // redirect to a site page whose Chinese version lives under /zh/.
-        return (
-          (chineseSource &&
-          !redirect.startsWith("/zh/") &&
-          !redirect.startsWith("/docs/")
-            ? "/zh" + redirect
-            : redirect) + suffix
-        );
-      }
-      const document = documents.find(
-        (page) => resolve(root, page.source) === absolute,
-      );
-      if (!document) {
-        const original = slug.startsWith("zh/")
-          ? documents.find(
-              (page) =>
-                page.slug === slug.slice(3) && page.sourceMode === "generated",
-            )
-          : undefined;
-        if (original) return "/zh/docs/" + original.slug + "/" + suffix;
-        throw new Error(`Unregistered Markdown link in ${sourceFile}: ${url}`);
-      }
-      return "/docs/" + document.slug + "/" + suffix;
-    }
-    const publicPath = slash(
-      relative(resolve(root, "website/public"), absolute),
-    );
-    if (!publicPath.startsWith("..")) return assetBase + publicPath + suffix;
-    const docPath = slash(relative(resolve(root, "docs"), absolute));
-    if (!docPath.startsWith("..") && image)
-      return assetBase + "docs-assets/" + docPath + suffix;
-    if (absolute === resolve(root, "data/resources.json"))
-      return assetBase + "resources.json" + suffix;
-    return url;
-  };
 }

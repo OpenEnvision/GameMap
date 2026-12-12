@@ -1,8 +1,8 @@
 import type { PayloadModels } from "./contracts";
 import gameLinkReview from "./original-game-link-review.json";
-export type ContentModels = PayloadModels;
+// Archived snapshots can contain documents, but they have no public UI.
+export type ContentModels = Omit<PayloadModels, "document">;
 export type RepositoryResearchRecord = PayloadModels["repository-research"];
-export type DocumentMetadata = PayloadModels["document"];
 export type PathContent = PayloadModels["path"];
 export type DemoContent = PayloadModels["demo"];
 export type ContentKind = keyof ContentModels;
@@ -69,7 +69,7 @@ export const contentKinds = {
     plural: "Agent toolkit",
     page: "agents",
     owner: "database",
-    schemaVersion: 1,
+    schemaVersion: 2,
     validatorKey: "gamemap.agent",
   },
   testing: {
@@ -99,7 +99,7 @@ export const contentKinds = {
   path: {
     label: "Development path",
     plural: "Development paths",
-    page: "docs",
+    page: "resources",
     owner: "database",
     schemaVersion: 1,
     validatorKey: "gamemap.path",
@@ -107,7 +107,7 @@ export const contentKinds = {
   step: {
     label: "Path step",
     plural: "Steps & checkpoints",
-    page: "docs",
+    page: "resources",
     owner: "database",
     schemaVersion: 2,
     validatorKey: "gamemap.step",
@@ -127,14 +127,6 @@ export const contentKinds = {
     owner: "database",
     schemaVersion: 1,
     validatorKey: "gamemap.collection",
-  },
-  document: {
-    label: "Document",
-    plural: "Guides & notes",
-    page: "docs",
-    owner: "git",
-    schemaVersion: 1,
-    validatorKey: "gamemap.document",
   },
 } as const satisfies Record<ContentKind, ContentKindDefinition>;
 
@@ -223,6 +215,11 @@ export type ContentEntry<K extends ContentKind = ContentKind> = {
   [P in K]: BaseContent<P>;
 }[K];
 
+/** The source inventory includes development plans with no public destination. */
+export function isSiteEntry(entry: ContentEntry) {
+  return entry.kind !== "path" && entry.kind !== "step";
+}
+
 export type OriginalGameLink = {
   kind: "playable" | "download" | "reference";
   url: string;
@@ -249,6 +246,36 @@ function isPublishedGameDownload(value: string) {
   // A checkout archive or a README can document how to build a game locally.
   return Boolean(
     section && section !== "archive" && !/\.md\/?$/i.test(pathname),
+  );
+}
+
+/** Older snapshots use "download" for both built games and source packages.
+ * Keep their original URLs and run instructions, but never advertise a source
+ * archive or setup guide as a downloadable build. */
+export function displayedGameDemo(demo: ContentModels["example"]["demo"]) {
+  if (demo.kind !== "download" || isPublishedGameDownload(demo.url))
+    return demo;
+  const archive = /\/archive\/|^https:\/\/codeload\.github\.com\//i.test(
+    demo.url,
+  );
+  return {
+    ...demo,
+    kind: "source" as const,
+    label: archive ? "Source archive" : "Local build instructions",
+  };
+}
+
+export function hasGameMakingOf(entry: ContentEntry) {
+  if (entry.kind !== "example") return false;
+  const { category, intake, evidence } = entry.data;
+  if (category === "ai-assisted" || category === "ai-generated") return true;
+  // A curated community project can also document its development tools.
+  // A bulk directory tag or an in-game AI feature alone is insufficient.
+  return (
+    category === "community" &&
+    !intake &&
+    !!evidence &&
+    entry.blocks.some((block) => block.field === "attribution")
   );
 }
 
@@ -301,6 +328,9 @@ export interface ContentRegistry {
   all<K extends ContentKind>(kind: K): ContentEntry<K>[];
   byKey(key: string): ContentEntry | undefined;
   gameLinkFor(entry: ContentEntry): OriginalGameLink | undefined;
+  gameRedirectFor(entry: ContentEntry): OriginalGameLink | undefined;
+  gameAliasFor(entry: ContentEntry): string | undefined;
+  gameTitlesFor(entry: ContentEntry): readonly string[];
   collectionDiscoveryFor(entry: ContentEntry): {
     key: string;
     url: string;

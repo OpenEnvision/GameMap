@@ -1,0 +1,343 @@
+[
+  {
+    "id": "unity-editor-manual-reference",
+    "name": "Unity · Editor Manual and C# Reference",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Look up an editor workflow and its scripting API in the same release of the Unity documentation.",
+    "detail": "The Unity 6.6 manual covers scenes, components, rendering, builds and supported packages. Follow its Script Reference link to inspect class members and method signatures. For example, compare the workflow for configuring a Rigidbody with the properties your movement script can change.",
+    "url": "https://docs.unity.com/en-us/engine/6000.6/manual",
+    "links": [
+      {
+        "label": "Unity 6.6 C# reference",
+        "url": "https://docs.unity.com/en-us/engine/6000.6/script-reference"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Editor manual",
+      "C#"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-event-execution-order",
+    "name": "Unity · Event Function Execution Order",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Follow a frame from script initialization through physics, gameplay and late camera updates.",
+    "detail": "Use the Unity 6.6 execution diagram to choose where a MonoBehaviour should initialize state, apply physics or follow a moving target. Log Awake, Start, FixedUpdate, Update and LateUpdate in a test scene. Notice that physics steps can occur more or less often than rendered frames.",
+    "url": "https://docs.unity.com/en-us/engine/6000.6/manual/scripting/managing-update-order/execution-order",
+    "tags": [
+      "Unity",
+      "C#",
+      "Script lifecycle"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-prefab-variants",
+    "name": "Unity · Prefab Variants",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Keep a family of enemies or props on one base prefab while giving a variant different components or property values.",
+    "detail": "The Unity 6.6 manual explains what a variant inherits and which overrides it records. Create a variant of a prop, override one property, and change another property on the base. Compare both instances and inspect the Overrides menu before applying any changes back to the base.",
+    "url": "https://docs.unity.com/en-us/engine/6000.6/manual/working-with-gameobjects/prefabs/prefab-variants",
+    "tags": [
+      "Unity",
+      "Prefabs",
+      "Scene authoring"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-physics-collision-layers",
+    "name": "Unity · The 3D Collision Layer Matrix",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Choose which categories of 3D objects can collide before writing any gameplay callbacks.",
+    "detail": "Use the 3D Physics project settings in Unity 6.6 to enable or disable collisions for a pair of layers. Put a moving Rigidbody and a wall on those layers, then switch their matrix entry and repeat the same movement. Physics 2D has its own settings.",
+    "url": "https://docs.unity.com/en-us/engine/6000.6/manual/physics-section/physics-overview/collision-section/collision-detection/layer-based-collision",
+    "tags": [
+      "Unity",
+      "Collision filtering",
+      "3D physics"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-cpu-profiler-module",
+    "name": "Unity · Read a CPU Profiler Frame",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Find which thread and call took time during a slow frame.",
+    "detail": "Select a recorded frame in the Unity 6.6 CPU Usage module. Use Timeline to place work on the main, render and worker threads in time. Switch to Hierarchy to compare total time, self time and call count. These views answer different questions about the same capture.",
+    "url": "https://docs.unity.com/en-us/engine/6000.6/manual/analysis/profiler/visualizing-data/cpu/cpu",
+    "tags": [
+      "Unity",
+      "CPU profiling",
+      "Frame time"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-learn-roll-a-ball",
+    "name": "Unity Learn · Roll-a-ball",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Build a small 3D arena, move a physics-driven ball, collect objects and display the score.",
+    "detail": "Follow the Unity 6.0 course from the first scene through player input, camera movement and collectible triggers. Play one lap of the arena and check that each pickup disappears and increments the counter once. The lessons finish by building the game.",
+    "url": "https://learn.unity.com/course/roll-a-ball/unity-version?version=6.0",
+    "tags": [
+      "Unity",
+      "Rigidbody",
+      "Collectibles"
+    ],
+    "stages": [
+      "plan",
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-learn-shader-graph",
+    "name": "Unity Learn · Build Effects in Shader Graph",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Build and compare highlight, hologram, dither and liquid materials with Unity’s node-based shader editor.",
+    "detail": "The Unity 6.3 course groups the exercises by visible effect. Start with the highlight and X-ray lesson, then try the vertex-displacement or liquid lesson. Apply the resulting materials to scene objects and vary a graph parameter to see which part of the effect it controls.",
+    "url": "https://learn.unity.com/course/get-started-with-shader-graph/unity-version?version=6.3",
+    "tags": [
+      "Unity",
+      "Shader Graph",
+      "Materials"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-learn-create-with-vr",
+    "name": "Unity Learn · Create with VR",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Create a VR space that a player can move through and fill it with objects they can grab and release.",
+    "detail": "Use the Unity 6.2 setup and locomotion lessons, then configure a grabbable GameObject. Try moving through the room and picking up the object before adding more interactions. The course continues with interaction events, lighting and VR-specific optimization.",
+    "url": "https://learn.unity.com/course/create-with-vr/unity-version?version=6.2",
+    "links": [
+      {
+        "label": "VR basics and grabbable objects",
+        "url": "https://learn.unity.com/course/create-with-vr/unit/vr-basics?version=6.2"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Virtual reality",
+      "XR interaction"
+    ],
+    "stages": [
+      "plan",
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-learn-cinemachine-orbit",
+    "name": "Unity Learn · Follow and Orbit with Cinemachine",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Configure virtual cameras to follow and orbit a scene object as the player moves.",
+    "detail": "Use the Cinemachine module in the Unity 6.0 C# interactions course. Set a target, compare a following view with an orbiting view, and move the target during Play mode. Work from the course’s existing scene if you are following the modules in sequence.",
+    "url": "https://learn.unity.com/course/programming-interactions-with-c-scripting-in-unity/unit/module-3-cinemachine-setup?version=6.0",
+    "tags": [
+      "Unity",
+      "Cinemachine",
+      "Gameplay camera"
+    ],
+    "stages": [
+      "plan",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-ar-foundation-sample-app",
+    "name": "Unity · AR Foundation Sample App",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Build a sample app with individual scenes for detecting surfaces and tracking images on supported AR hardware.",
+    "detail": "Clone the 6.3 branch, whose ProjectVersion.txt records Unity 6000.3.1f1. Select the appropriate ARCore or ARKit provider and build to a compatible device. Open the scenes under Assets/Scenes individually to inspect how each feature reports its results.",
+    "url": "https://github.com/Unity-Technologies/arfoundation-samples/tree/6.3",
+    "tags": [
+      "Unity",
+      "Augmented reality",
+      "Plane detection"
+    ],
+    "stages": [
+      "scene",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-megacity-metro",
+    "name": "Unity · Megacity Metro",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Open a large city driving and action game, then inspect how it predicts and synchronizes vehicles across clients.",
+    "detail": "Clone Unity’s project with Git LFS and use the editor version in ProjectSettings (6000.1.0f1 in the reviewed project). Open Assets/Scenes/Menu and try Single Player first. The multiplayer setup covers a dedicated server and Netcode for Entities, with prediction on the client and authority on the server.",
+    "url": "https://github.com/Unity-Technologies/megacity-metro",
+    "links": [
+      {
+        "label": "Megacity multiplayer setup",
+        "url": "https://github.com/Unity-Technologies/megacity-metro/blob/master/Documentation/multiplayer-setup.md"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "ECS",
+      "Multiplayer",
+      "Vehicles"
+    ],
+    "stages": [
+      "scene",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-happy-harvest",
+    "name": "Unity · Happy Harvest 2D Sample",
+    "category": "2d",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Inspect a working 2D farm scene and see how its lights and shadows change the same artwork throughout the day.",
+    "detail": "Import the Unity Asset Store project with a compatible URP editor. The listing includes Unity 6000.3.0f1 and 2022.3.29f1. Follow Unity’s scene breakdown to compare sprite lighting, shadows and the day-night cycle. Try changing one light while keeping the underlying sprites in place.",
+    "url": "https://unity.com/blog/games/happy-harvest-demo-latest-2d-techniques",
+    "links": [
+      {
+        "label": "Download Happy Harvest",
+        "url": "https://assetstore.unity.com/packages/templates/packs/happy-harvest-2d-sample-project-259218"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "URP",
+      "2D lighting",
+      "Sprites"
+    ],
+    "stages": [
+      "scene",
+      "assets"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-dragon-crashers-ui",
+    "name": "Unity · Dragon Crashers UI Toolkit Sample",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Explore a working RPG interface with character details, inventory slots and a shop backed by sample data.",
+    "detail": "Import the URP sample from the Unity Asset Store and run it in Game view. The listing includes Unity 6000.5.10f1 and 6000.0.24f1. Equip an inventory item, open the shop, then inspect its UXML templates and ScriptableObject data. The purchases are simulated inside the project.",
+    "url": "https://unity.com/blog/try-the-new-ui-toolkit-sample-now-available-on-the-asset-store",
+    "links": [
+      {
+        "label": "Download Dragon Crashers UI",
+        "url": "https://marketplace.unity.com/packages/templates/packs/dragon-crashers-ui-toolkit-sample-project-231178"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "UI Toolkit",
+      "Inventory",
+      "Shop UI"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  }
+]

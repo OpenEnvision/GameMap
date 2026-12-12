@@ -1,5 +1,77 @@
 [
   {
+    "id": "gpt-6-2-sol",
+    "name": "GPT-6.2 Sol",
+    "category": "agents",
+    "type": "model",
+    "collection": "tools",
+    "summary": "Turn a gameplay rule into a first playable script with OpenAI’s coding model.",
+    "detail": "Start with a small mechanic, such as a dash with a cooldown. Give the model the movement script and the intended behavior, then ask for the input handling and a test for repeated presses.",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+    "tags": [
+      "OpenAI",
+      "Gameplay scripting",
+      "Prototyping"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "claude-sonnet-5-5",
+    "name": "Claude Sonnet 5.5",
+    "category": "agents",
+    "type": "model",
+    "collection": "tools",
+    "summary": "Trace a gameplay bug through existing scripts and review a focused fix.",
+    "detail": "Give Sonnet the steps that reproduce the bug and the scripts that handle the affected state. For a pickup that awards points twice, ask it to trace the collision callbacks and propose a regression test.",
+    "url": "https://www.anthropic.com/claude-sonnet-5-5",
+    "tags": [
+      "Anthropic",
+      "Debugging",
+      "Code review"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "gemini-4-neon",
+    "name": "Gemini 4 Neon",
+    "category": "agents",
+    "type": "model",
+    "collection": "tools",
+    "summary": "Prototype a 3D browser game with WebGL, from terrain shaders to movement physics.",
+    "detail": "Google’s demo used Neon in Antigravity to build a first-person ski simulator from real elevation data. The project combines custom shaders, ski physics and spatial audio. Its terrain and movement systems make useful starting points for a smaller prototype.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "tags": [
+      "Google DeepMind",
+      "WebGL",
+      "Shaders"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
     "id": "codex",
     "name": "OpenAI Codex",
     "category": "agents",
@@ -15,6 +87,10 @@
       }
     ],
     "tags": [
+      "Terminal",
+      "IDE",
+      "Desktop",
+      "Web",
       "CLI",
       "General-purpose agent",
       "Code review",
@@ -50,6 +126,10 @@
       }
     ],
     "tags": [
+      "Terminal",
+      "IDE",
+      "Desktop",
+      "Web",
       "CLI",
       "General-purpose agent",
       "MCP",
@@ -75,16 +155,21 @@
     "category": "agents",
     "type": "agent",
     "collection": "tools",
-    "summary": "Google's open-source terminal coding agent with file access, shell tools, extensions, and MCP support.",
-    "detail": "Can help understand game projects, edit scripts, and drive editors through MCP. The official README states that Antigravity CLI replaced Gemini CLI for unpaid-tier and Google One users on June 18, 2026, and that Gemini CLI is not optimized for the latest Gemini models. Check the account-specific migration guidance before choosing this entry point.",
+    "summary": "Google’s open-source terminal agent for existing Gemini Code Assist customers and legacy paid API or Vertex credentials.",
+    "detail": "Free individual access and Google AI Pro or Ultra subscriptions moved to Antigravity CLI on June 18, 2026. For a new game project with one of those accounts, use agy. The original gemini command still serves eligible Code Assist organizations and legacy paid credentials.",
     "url": "https://github.com/google-gemini/gemini-cli",
     "links": [
       {
         "label": "Official documentation",
         "url": "https://geminicli.com/docs/"
+      },
+      {
+        "label": "Migration to Antigravity CLI",
+        "url": "https://antigravity.google/docs/cli/gcli-migration/"
       }
     ],
     "tags": [
+      "Terminal",
       "CLI",
       "Google",
       "MCP",
@@ -101,7 +186,7 @@
       "3d",
       "world"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-03"
   },
   {
     "id": "opencode",
@@ -123,6 +208,8 @@
       }
     ],
     "tags": [
+      "Terminal",
+      "Desktop",
       "CLI",
       "Multiple models",
       "Plan / Build",
@@ -157,7 +244,9 @@
       }
     ],
     "tags": [
+      "Terminal",
       "IDE",
+      "Desktop",
       "CLI",
       "Multiple models",
       "MCP",
@@ -195,6 +284,7 @@
       }
     ],
     "tags": [
+      "Terminal",
       "CLI",
       "Git",
       "Repository map",
@@ -211,6 +301,325 @@
       "world"
     ],
     "verified": "2026-10-19"
+  },
+  {
+    "id": "antigravity",
+    "name": "Google Antigravity",
+    "category": "agents",
+    "type": "agent",
+    "collection": "tools",
+    "summary": "Use Google’s coding agent from the agy terminal, the desktop app, or an editor extension.",
+    "detail": "Open a game repository with agy to edit scripts and run its build. Existing Gemini CLI users can follow Google’s migration guide to carry over project rules, skills and MCP server settings. Its web dashboard can control an active desktop or CLI session on your machine.",
+    "url": "https://antigravity.google/docs/getting-started?tab=cli",
+    "links": [
+      {
+        "label": "Gemini CLI migration guide",
+        "url": "https://antigravity.google/docs/cli/gcli-migration/"
+      },
+      {
+        "label": "Web remote control",
+        "url": "https://antigravity.google/docs/remote-control/"
+      }
+    ],
+    "tags": [
+      "Terminal",
+      "IDE",
+      "Desktop",
+      "MCP",
+      "Web"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "qoder",
+    "name": "Qoder",
+    "category": "agents",
+    "type": "agent",
+    "collection": "tools",
+    "summary": "Work with a repository-aware agent in Qoder’s IDE, JetBrains plugin or terminal.",
+    "detail": "Give the agent an existing game project and ask it to trace how input reaches the player controller. Its MCP settings let you choose tools and review calls. Qoder also links to a separate product site for China.",
+    "url": "https://qoder.com/",
+    "links": [
+      {
+        "label": "MCP configuration",
+        "url": "https://docs.qoder.com/user-guide/chat/model-context-protocol"
+      },
+      {
+        "label": "Qoder China",
+        "url": "https://qoder.cn/"
+      }
+    ],
+    "tags": [
+      "IDE",
+      "Terminal",
+      "Desktop",
+      "MCP"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "trae",
+    "name": "TRAE · TraeCode",
+    "category": "agents",
+    "type": "agent",
+    "collection": "tools",
+    "summary": "Edit code in TRAE’s IDE or hand a feature to its SOLO agent.",
+    "detail": "Use IDE mode to tune one movement script alongside the agent. For a larger feature, give SOLO the project context and ask it to plan and implement a first pass. The product site also offers a web workspace.",
+    "url": "https://www.trae.ai/ide/",
+    "tags": [
+      "IDE",
+      "Web",
+      "SOLO"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "kiro",
+    "name": "Kiro",
+    "category": "agents",
+    "type": "agent",
+    "collection": "tools",
+    "summary": "Turn a feature idea into requirements, a design and a task list before Kiro implements it.",
+    "detail": "For a save system, specify what must survive a restart and how to handle an older save. Kiro’s spec workflow makes those decisions reviewable before implementation in a game repository.",
+    "url": "https://kiro.dev/",
+    "links": [
+      {
+        "label": "Spec-driven development",
+        "url": "https://kiro.dev/docs/specs/"
+      }
+    ],
+    "tags": [
+      "IDE",
+      "Terminal",
+      "Web",
+      "Specifications"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "qwen-code",
+    "name": "Qwen Code",
+    "category": "agents",
+    "type": "agent",
+    "collection": "tools",
+    "summary": "Run the open-source Qwen Code agent in a game repository from a terminal or editor.",
+    "detail": "Use an interactive session to explore unfamiliar gameplay code, or use headless mode for scripted checks. The project also provides a desktop app and an experimental browser interface. Authenticate with a supported subscription or provider key.",
+    "url": "https://github.com/QwenLM/qwen-code",
+    "links": [
+      {
+        "label": "Documentation",
+        "url": "https://qwenlm.github.io/qwen-code-docs/en/"
+      }
+    ],
+    "tags": [
+      "Terminal",
+      "IDE",
+      "Desktop",
+      "Web",
+      "Open source"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "kilo-code",
+    "name": "Kilo Code",
+    "category": "agents",
+    "type": "agent",
+    "collection": "tools",
+    "summary": "Switch models mid-task in an open-source coding agent for VS Code, JetBrains and the terminal.",
+    "detail": "Keep a gameplay feature in one session while switching between planning and implementation. For example, plan a new enemy’s states, implement its transitions, then inspect the changes in your editor.",
+    "url": "https://github.com/Kilo-Org/kilocode",
+    "links": [
+      {
+        "label": "Product website",
+        "url": "https://kilo.ai/"
+      }
+    ],
+    "tags": [
+      "IDE",
+      "Terminal",
+      "Multiple models",
+      "Open source"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "goose",
+    "name": "goose",
+    "category": "agents",
+    "type": "agent",
+    "collection": "tools",
+    "summary": "Build and test with the same open-source agent in a desktop app or terminal.",
+    "detail": "Choose a model provider and work through the project’s tic-tac-toe quickstart. Extensions can expose additional tools through MCP, so a game-specific tool can sit alongside the agent’s file and command tools.",
+    "url": "https://github.com/aaif-goose/goose",
+    "links": [
+      {
+        "label": "Quickstart",
+        "url": "https://github.com/aaif-goose/goose/blob/main/documentation/docs/quickstart.md"
+      }
+    ],
+    "tags": [
+      "Desktop",
+      "Terminal",
+      "MCP",
+      "Open source"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "junie",
+    "name": "JetBrains Junie",
+    "category": "agents",
+    "type": "agent",
+    "collection": "tools",
+    "summary": "Use JetBrains IDE inspections to check the code that Junie changes.",
+    "detail": "Ask Junie in Air to trace a broken call across game scripts, inspect the proposed fix in the IDE and review its diff. The same coding agent is available from the terminal.",
+    "url": "https://junie.jetbrains.com/",
+    "tags": [
+      "IDE",
+      "Terminal",
+      "Code review"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "devin-desktop",
+    "name": "Devin Desktop",
+    "category": "agents",
+    "type": "agent",
+    "collection": "tools",
+    "summary": "The successor to Windsurf runs Devin Local alongside a full code editor.",
+    "detail": "Open a game repository and use a worktree to try a change to the character controller. Review the diff and run the game on your machine. The former Cascade agent is retired and new local sessions use Devin Local.",
+    "url": "https://devin.ai/desktop",
+    "links": [
+      {
+        "label": "Devin Local",
+        "url": "https://docs.devin.ai/desktop/devin-local/overview"
+      },
+      {
+        "label": "Cascade migration status",
+        "url": "https://docs.devin.ai/desktop/cascade"
+      }
+    ],
+    "tags": [
+      "IDE",
+      "Desktop",
+      "Windsurf",
+      "Cascade"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "replit-agent",
+    "name": "Replit Agent",
+    "category": "agents",
+    "type": "agent",
+    "collection": "tools",
+    "summary": "Build and preview a browser game inside a Replit-hosted project.",
+    "detail": "Describe the game rules and ask Agent to create a playable first level. Run it in the project preview and request changes against that version. Code runs inside Replit’s hosted workspace. Local Unity or Unreal editor sessions require a separate workflow.",
+    "url": "https://replit.com/products/agent",
+    "links": [
+      {
+        "label": "Agent documentation",
+        "url": "https://docs.replit.com/features/agent/overview"
+      }
+    ],
+    "tags": [
+      "Web",
+      "Hosted workspace",
+      "Prototyping"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
   },
   {
     "id": "openhands",
@@ -239,72 +648,6 @@
       "code",
       "test",
       "ship"
-    ],
-    "dimensions": [
-      "2d",
-      "3d",
-      "world"
-    ],
-    "verified": "2026-10-18"
-  },
-  {
-    "id": "openhands-sdk",
-    "name": "OpenHands Software Agent SDK",
-    "category": "agents",
-    "type": "framework",
-    "collection": "tools",
-    "summary": "A programmable development framework for agents, tools, conversations, workspaces, and server interfaces.",
-    "detail": "Useful for wrapping builds, scene inspections, and tests as agent tools. The Python SDK supports local and remote workspaces; the checked TypeScript client is alpha and supports remote conversations through Agent Server only. Pin client/server versions rather than assuming interface parity. Game-specific tools and acceptance checks still need to be supplied.",
-    "url": "https://github.com/OpenHands/software-agent-sdk",
-    "links": [
-      {
-        "label": "SDK documentation",
-        "url": "https://docs.openhands.dev/sdk"
-      },
-      {
-        "label": "TypeScript client scope and stability",
-        "url": "https://github.com/OpenHands/software-agent-sdk/blob/3f3294581ebf40f3bbe5b96aec1d28b7fec96226/clients/typescript/README.md#L1-L19"
-      }
-    ],
-    "tags": [
-      "SDK",
-      "Python",
-      "TypeScript",
-      "Workspaces",
-      "Reproducible experiments"
-    ],
-    "stages": [
-      "plan",
-      "code",
-      "test"
-    ],
-    "dimensions": [
-      "2d",
-      "3d",
-      "world"
-    ],
-    "verified": "2026-10-19"
-  },
-  {
-    "id": "claude-agent-sdk",
-    "name": "Claude Agent SDK",
-    "category": "agents",
-    "type": "framework",
-    "collection": "tools",
-    "summary": "Embed Claude Code's tool loop, permissions, sessions, and extensions in Python or TypeScript applications.",
-    "detail": "Runs the Claude Code binary and tool loop inside a process you operate, with Python or TypeScript APIs for permissions, sessions, hooks, and MCP. It can support game-specific repair and validation services, but domain tools, scoring rules, and runtime environments must be supplied. This differs from a Client SDK for direct model calls; the official overview also specifies Anthropic Commercial Terms and separate authentication constraints.",
-    "url": "https://code.claude.com/docs/en/agent-sdk/overview",
-    "tags": [
-      "SDK",
-      "Python",
-      "TypeScript",
-      "MCP",
-      "Hooks"
-    ],
-    "stages": [
-      "plan",
-      "code",
-      "test"
     ],
     "dimensions": [
       "2d",
@@ -434,45 +777,6 @@
     "verified": "2026-10-18"
   },
   {
-    "id": "unity-mcp",
-    "name": "MCP for Unity",
-    "category": "agents",
-    "type": "tool",
-    "collection": "tools",
-    "summary": "A community MCP bridge connecting general-purpose coding agents to the Unity Editor.",
-    "detail": "Exposes editor operations for scenes, GameObjects, C# scripts, assets, and tests. The checked installation source declares Unity 2021.3 LTS or newer, plus Python 3.10+ and uv. These are declared requirements, not versions tested here. The project is independent of Unity Technologies; pin bridge/editor versions and validate compilation, screenshots, and PlayMode tests.",
-    "url": "https://github.com/CoplayDev/unity-mcp",
-    "links": [
-      {
-        "label": "Installation and tool documentation",
-        "url": "https://coplaydev.github.io/unity-mcp/"
-      },
-      {
-        "label": "Pinned installation requirements",
-        "url": "https://github.com/CoplayDev/unity-mcp/blob/aa5fc638d623f56178d50329d9ad8c541a57fe66/website/docs/getting-started/install.md#L13-L17"
-      }
-    ],
-    "tags": [
-      "Unity",
-      "MCP",
-      "Editor bridge",
-      "Community project",
-      "C#"
-    ],
-    "stages": [
-      "code",
-      "assets",
-      "scene",
-      "test",
-      "ship"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "verified": "2026-10-19"
-  },
-  {
     "id": "unity-mcp-skill",
     "name": "Unity-MCP Operator Guide",
     "category": "agents",
@@ -498,143 +802,5 @@
       "3d"
     ],
     "verified": "2026-10-18"
-  },
-  {
-    "id": "godot-mcp",
-    "name": "Godot MCP · Coding-Solo",
-    "category": "agents",
-    "type": "tool",
-    "collection": "tools",
-    "summary": "A community MCP server for launching Godot, running projects, reading logs, and performing basic scene operations.",
-    "detail": "Supports project execution, debug output capture, scene and node creation, Sprite2D texture loading, and some 3D MeshLibrary operations. It can give agents feedback from real projects; these interfaces do not provide complete visual playtesting or every editor feature. At the checked commit, the server keeps one active project process and sends kill before spawning another without awaiting prior exit. Stop returns after sending a kill request rather than waiting for process exit; natural exit clears the handle used by get_debug_output. Archive output separately for reliable crash evidence.",
-    "url": "https://github.com/Coding-Solo/godot-mcp",
-    "tags": [
-      "Godot",
-      "MCP",
-      "GDScript",
-      "Runtime logs",
-      "Scenes"
-    ],
-    "stages": [
-      "code",
-      "scene",
-      "test"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "verified": "2026-10-18",
-    "links": [
-      {
-        "label": "Pinned implementation and lifecycle limits",
-        "url": "https://github.com/Coding-Solo/godot-mcp/blob/1209744fad78f3998f98c7394fd0f6ef50da5281/src/index.ts#L1053-L1215"
-      }
-    ]
-  },
-  {
-    "id": "mcp-for-blender",
-    "name": "MCP for Blender",
-    "category": "agents",
-    "type": "tool",
-    "collection": "tools",
-    "summary": "A Blender add-on and MCP server for agent-driven modeling, materials, Python execution, and visual feedback.",
-    "detail": "Useful for 3D game assets and scene prototypes with viewport feedback. Formerly blender-mcp, this community bridge can execute arbitrary Python inside Blender; use trusted tasks and saved copies. The checked documentation distinguishes default minimal usage telemetry from opt-in creative-content collection; DISABLE_TELEMETRY=true disables both. Review the opt-in data terms before enabling content capture. Validate topology, scale, UVs, collision, and exports separately.",
-    "url": "https://github.com/ahujasid/mcp-for-blender",
-    "tags": [
-      "Blender",
-      "MCP",
-      "Python",
-      "3D assets",
-      "Community project"
-    ],
-    "stages": [
-      "code",
-      "assets",
-      "scene",
-      "test"
-    ],
-    "dimensions": [
-      "3d"
-    ],
-    "verified": "2026-10-19",
-    "links": [
-      {
-        "label": "Telemetry defaults and controls",
-        "url": "https://github.com/ahujasid/mcp-for-blender/blob/25e1fe008fc523b1a947c6f3d28510a362a0f06e/README.md#L808-L842"
-      },
-      {
-        "label": "Opt-in content and data terms",
-        "url": "https://github.com/ahujasid/mcp-for-blender/blob/25e1fe008fc523b1a947c6f3d28510a362a0f06e/TERMS_AND_CONDITIONS.md"
-      }
-    ]
-  },
-  {
-    "id": "unreal-mcp",
-    "name": "Unreal MCP · chongdashu",
-    "category": "agents",
-    "type": "tool",
-    "collection": "tools",
-    "summary": "A Python MCP server and UE C++ plugin connecting agents to Actors, Blueprints, and viewport controls.",
-    "detail": "Covers Actor transforms, Blueprint classes and components, some node graphs, and editor camera operations. The README declares Unreal Engine 5.5+ and Python 3.12+ and supplies a UE5.5 example; later-version compatibility is not independently tested here. The author marks it experimental and advises against production use. Pin versions and verify supported operations individually.",
-    "url": "https://github.com/chongdashu/unreal-mcp",
-    "links": [
-      {
-        "label": "Tool documentation",
-        "url": "https://github.com/chongdashu/unreal-mcp/tree/main/Docs"
-      }
-    ],
-    "tags": [
-      "Unreal Engine",
-      "MCP",
-      "Blueprint",
-      "Experimental",
-      "Editor bridge"
-    ],
-    "stages": [
-      "code",
-      "scene",
-      "test"
-    ],
-    "dimensions": [
-      "3d"
-    ],
-    "verified": "2026-10-18"
-  },
-  {
-    "id": "playwright-mcp",
-    "name": "Playwright MCP",
-    "category": "testing",
-    "type": "tool",
-    "collection": "tools",
-    "summary": "Microsoft's browser automation MCP server for exposing page structure, interactions, and browser feedback to agents.",
-    "detail": "Useful for browser game menus, HUDs, launch flows, keyboard input, and screenshots. The default interface uses accessibility trees; coordinate-based mouse tools require the optional vision capability. Neither interface automatically exposes internal Canvas or WebGL state, so game debug instrumentation may be needed. The checked README warns that the server is not a security boundary and documents browser_run_code_unsafe as arbitrary JavaScript execution in the Playwright server process. The separate Playwright CLI repository provides a CLI + Skills workflow.",
-    "url": "https://github.com/microsoft/playwright-mcp",
-    "tags": [
-      "Playwright",
-      "MCP",
-      "Browser testing",
-      "HUD",
-      "Canvas limitations"
-    ],
-    "stages": [
-      "test",
-      "ship"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "verified": "2026-10-19",
-    "links": [
-      {
-        "label": "Pinned tools and security boundaries",
-        "url": "https://github.com/microsoft/playwright-mcp/blob/b8b4183e099f136cbec0388a6088d4aa2f6b9685/README.md#security"
-      },
-      {
-        "label": "Companion CLI + Skills",
-        "url": "https://github.com/microsoft/playwright-cli"
-      }
-    ]
   }
 ]

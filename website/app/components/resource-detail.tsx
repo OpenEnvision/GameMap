@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
-import { useHref } from "react-router";
+import { useHref, useLocation } from "react-router";
 import { Link, useSiteI18n, LanguageSwitcher } from "../lib/i18n";
 import {
   ArrowUpRight,
@@ -12,17 +12,23 @@ import {
 } from "lucide-react";
 import { resourceCollections, type Resource } from "../../src/types";
 import type { ResourceIdentity } from "../../src/data/resourceIdentities";
-import { CatalogIcon } from "./catalog-icon";
+import { ResourceMark } from "./resource-mark";
 import type { ContentEntry } from "../../content/models";
+import { pages } from "../../content/site";
+import {
+  guideEngines,
+  guideFormats,
+  guideLibrary,
+} from "../../content/guide-library";
 import {
   ContentBlockView,
   ContentDocument,
   RelatedDemos,
   MediaPreview,
+  resourceActions,
 } from "./content";
 import {
   categories,
-  categoryGlyphs,
   dimensionGlyphs,
   stageGlyphs,
   stageLabels,
@@ -49,7 +55,10 @@ export function ResourceDetail({
   const dialog = useRef<HTMLDialogElement>(null);
   const [copy, setCopy] = useState("");
   const resource: Resource = entry.data;
+  const guide = guideLibrary[resource.id];
+  const actions = resourceActions(resource).slice(0, 3);
   const permalink = useHref(entry.url);
+  const { search } = useLocation();
   const [selected, setSelected] = useState("");
   const demo = demos.find((entry) => entry.key === selected) || demos[0];
   const video = demo?.blocks.find((block) => block.type === "video");
@@ -71,7 +80,6 @@ export function ResourceDetail({
     };
   }, []);
   const category = categories.find((item) => item.id === resource.category);
-  const CategoryGlyph = categoryGlyphs[resource.category];
   const TypeGlyph = typeGlyphs[resource.type];
   const TrackGlyph =
     resource.dimensions.length === 1
@@ -122,7 +130,7 @@ export function ResourceDetail({
       </div>
       <div className="rd-layout">
         <div className="rd-head">
-          <CatalogIcon icon={CategoryGlyph} />
+          <ResourceMark resource={resource} identity={identity} />
           <div className="rd-head-text">
             {category && (
               <span className="small-label rd-category">
@@ -148,15 +156,18 @@ export function ResourceDetail({
         </div>
         <aside className="rd-rail">
           <div className="detail-actions">
-            <a
-              className="button button-primary"
-              href={resource.url}
-              target="_blank"
-              rel="noreferrer"
-            >
-              {t("Visit project")}
-              <ArrowUpRight size={16} />
-            </a>
+            {actions.map(({ href, label }, index) => (
+              <a
+                key={href}
+                className={`button ${index === 0 ? "button-primary" : "button-secondary"}`}
+                href={href}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {t(label)}
+                <ArrowUpRight size={16} aria-hidden="true" />
+              </a>
+            ))}
             <button
               className="button button-secondary"
               aria-pressed={saved}
@@ -182,8 +193,20 @@ export function ResourceDetail({
                 <TypeGlyph size={13} aria-hidden="true" />
                 {t("Resource type")}
               </dt>
-              <dd>{t(typeLabels[resource.type])}</dd>
+              <dd>
+                {t(
+                  guide
+                    ? guideFormats[guide.format]
+                    : typeLabels[resource.type],
+                )}
+              </dd>
             </div>
+            {guide && (
+              <div>
+                <dt>{t("Guide engine")}</dt>
+                <dd>{t(guideEngines[guide.engine])}</dd>
+              </div>
+            )}
             <div>
               <dt>
                 <TrackGlyph size={13} aria-hidden="true" />
@@ -222,7 +245,14 @@ export function ResourceDetail({
             )}
           </dl>
           <div className="detail-footer">
-            <Link className="inline-link" to={entry.url}>
+            <Link
+              className="inline-link"
+              to={entry.url}
+              state={{
+                resourceReturnTo:
+                  pages.resources.path + search + "#resource-results",
+              }}
+            >
               {t("Open complete project record")}
               <ArrowUpRight size={14} />
             </Link>

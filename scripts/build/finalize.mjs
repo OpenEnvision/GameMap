@@ -1,4 +1,4 @@
-import { readFile, writeFile, cp, rm } from "node:fs/promises";
+import { readFile, writeFile, cp, rename, rm } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import { gzipSync } from "node:zlib";
 import { loadContent, contentDigest } from "../lib/content.mjs";
@@ -24,7 +24,14 @@ if (!context.siteSource)
   } catch {}
 const builtAt = new Date().toISOString();
 await rm("dist", { recursive: true, force: true });
-await cp(".build/website/client", "dist", { recursive: true });
+// The client output is disposable. Move it into place to avoid keeping
+// two copies of every screenshot, media file and prerendered page.
+try {
+  await rename(".build/website/client", "dist");
+} catch (error) {
+  if (error.code !== "EXDEV") throw error;
+  await cp(".build/website/client", "dist", { recursive: true });
+}
 // Prerendered routes include basename on disk, while Vite's assets do not.
 // Pages mounts dist/ at that base already, so flatten only the route directory.
 if (base !== "/") {
@@ -32,7 +39,10 @@ if (base !== "/") {
   await cp(directory, "dist", { recursive: true });
   await rm(directory, { recursive: true, force: true });
 }
-const missingPages = await staticMissingPages(base);
+const missingPages = await staticMissingPages(
+  base,
+  registry.all("paper").map(({ id }) => id),
+);
 await Promise.all([
   writeFile("dist/404.html", missingPages.en),
   writeFile("dist/404/index.html", missingPages.en),
@@ -65,10 +75,9 @@ await writeFile(
       locales: context.locales,
       contentDigest: contentDigest(records),
       counts: Object.fromEntries(
-        Object.keys(context.contentKinds).map((kind) => [
-          kind,
-          registry.all(kind).length,
-        ]),
+        Object.entries(Object.groupBy(records, (record) => record.kind)).map(
+          ([kind, entries]) => [kind, entries.length],
+        ),
       ),
       totalRecords: records.length,
       recordings: sources.recordings.map((recording) => ({
@@ -117,7 +126,7 @@ console.log(
 const site = context.siteOrigin;
 const gameRedirects = new Set(
   registry.entries
-    .filter((entry) => registry.gameLinkFor(entry))
+    .filter((entry) => registry.gameRedirectFor(entry))
     .flatMap((entry) => [
       entry.url,
       ...(entry.kind === "threejs-game"
@@ -127,18 +136,10 @@ const gameRedirects = new Set(
     .flatMap((url) => [url, context.localizedPath(url, "zh")])
     .map((path) => path.slice(1)),
 );
-const translationRedirects = context.translatedDocumentRedirects(
-  context.documentLanguages(docs),
-);
 await writeFile(
   "dist/sitemap.xml",
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${pages
-    .filter(
-      (path) =>
-        path !== "zh/404/" &&
-        !gameRedirects.has(path) &&
-        !Object.hasOwn(translationRedirects, "/" + path),
-    )
+    .filter((path) => path !== "zh/404/" && !gameRedirects.has(path))
     .map((path) => `<url><loc>${site}${base}${path}</loc></url>`)
     .join("")}</urlset>\n`,
 );
@@ -147,5 +148,5 @@ await writeFile(
   `User-agent: *\nAllow: ${base}\nSitemap: ${site}${base}sitemap.xml\n`,
 );
 console.log(
-  `Static site ready: ${pages.length} pages, ${docs.length} rendered documents, search index, and missing-link redirects. Only dist/ is published.`,
+  `Static site ready: ${pages.length} pages, search index, and missing-link redirects. Only dist/ is published.`,
 );

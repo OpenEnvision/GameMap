@@ -1,87 +1,5 @@
 [
   {
-    "id": "gdevelop-ai-mcp",
-    "name": "GDevelop AI & MCP",
-    "category": "engines",
-    "collection": "tools",
-    "type": "tool",
-    "summary": "A visual 2D and 3D game engine with an integrated AI helper and an official MCP connection for coding agents.",
-    "detail": "Turn a feature request into editable scenes, objects, behaviors and event logic, then preview the game or ask an agent to run gameplay tests. GDevelop also exports games for web, mobile and desktop. The MCP connection requires the desktop editor to remain open on the same computer; event generation and asset searches use online services and require sign-in. Review and save the changes in the editor before exporting.",
-    "url": "https://gdevelop.io/features",
-    "links": [
-      {
-        "label": "Official MCP setup and workflow",
-        "url": "https://wiki.gdevelop.io/gdevelop5/interface/ai/mcp/"
-      },
-      {
-        "label": "Engine source",
-        "url": "https://github.com/4ian/GDevelop"
-      }
-    ],
-    "tags": [
-      "GDevelop",
-      "Visual game editor",
-      "AI-assisted development",
-      "MCP"
-    ],
-    "stages": [
-      "code",
-      "scene",
-      "test",
-      "ship"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "verified": "2026-11-24"
-  },
-  {
-    "id": "inworld-agent-runtime",
-    "name": "Inworld Agent Runtime",
-    "category": "runtime",
-    "collection": "tools",
-    "type": "framework",
-    "summary": "An AI orchestration toolkit with Unity and Unreal SDKs for voice-driven characters, memory and conversational NPCs.",
-    "detail": "Compose speech recognition, language models, voice synthesis and character knowledge in a runtime graph, then connect character templates to a Unity or Unreal scene. The legacy Character Studio has retired; its workflows now use the Portal and Runtime SDKs. Detailed SDK guides currently require sign-in. Configure the model services and character logic for your project, and measure dialogue latency and behavior in the target game.",
-    "url": "https://inworld.ai/gaming-media",
-    "links": [
-      {
-        "label": "Unity AI Runtime SDK guide (sign-in required)",
-        "url": "https://docs.inworld.ai/Unity/runtime/get-started"
-      },
-      {
-        "label": "Unreal Agent Runtime SDK guide (sign-in required)",
-        "url": "https://docs.inworld.ai/unreal-engine/runtime/overview"
-      },
-      {
-        "label": "Unreal AI Runtime SDK announcement",
-        "url": "https://inworld.ai/blog/introducing-unreal-ai-runtime-sdk"
-      },
-      {
-        "label": "Character Studio migration and runtime templates",
-        "url": "https://docs.inworld.ai/character-studio-deprecation"
-      }
-    ],
-    "tags": [
-      "NPC",
-      "Dialogue",
-      "Voice",
-      "Unity",
-      "Unreal Engine"
-    ],
-    "stages": [
-      "code",
-      "scene",
-      "runtime"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "verified": "2026-11-26"
-  },
-  {
     "id": "mixamo",
     "name": "Adobe Mixamo",
     "category": "3d",
@@ -109,142 +27,6 @@
       "3d"
     ],
     "verified": "2026-11-24"
-  },
-  {
-    "id": "game-ci",
-    "name": "GameCI",
-    "category": "testing",
-    "collection": "tools",
-    "type": "framework",
-    "summary": "Community-maintained Unity build and test automation for CI, with reusable GitHub Actions and container workflows.",
-    "detail": "Run Unity Edit mode and Play mode tests, archive their reports, and build selected player targets from a repository. Pin the action, exact Editor version, runner OS and target toolchain; Unity activation and CI credentials must be configured separately. The reviewed unity-builder 6.0.0 and unity-test-runner 4.4.0 releases delegate to game-ci/cli, while the documentation still labels its examples v4. Check the release notes before copying an older workflow. Both action repositories declare MIT. That license does not include Unity Editor rights or hosted runner capacity. This community project is not affiliated with Unity Technologies.",
-    "url": "https://game.ci/docs/",
-    "links": [
-      {
-        "label": "Unity build workflow and Editor selection",
-        "url": "https://game.ci/docs/github/builder/"
-      },
-      {
-        "label": "Unity test reports and activation",
-        "url": "https://game.ci/docs/github/test-runner/"
-      },
-      {
-        "label": "Builder 6.0.0 release and CLI migration",
-        "url": "https://github.com/game-ci/unity-builder/releases/tag/v6.0.0"
-      },
-      {
-        "label": "Test runner 4.4.0 release",
-        "url": "https://github.com/game-ci/unity-test-runner/releases/tag/v4.4.0"
-      },
-      {
-        "label": "Builder source and MIT license",
-        "url": "https://github.com/game-ci/unity-builder#licence"
-      },
-      {
-        "label": "Test runner source and MIT license",
-        "url": "https://github.com/game-ci/unity-test-runner#license"
-      }
-    ],
-    "tags": [
-      "Unity",
-      "CI",
-      "GitHub Actions",
-      "Build automation",
-      "Test reports"
-    ],
-    "stages": [
-      "code",
-      "test",
-      "ship"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "verified": "2026-11-25"
-  },
-  {
-    "id": "gdunit4",
-    "name": "GdUnit4",
-    "category": "testing",
-    "collection": "tools",
-    "type": "framework",
-    "summary": "A Godot testing framework for GDScript, C# and scenes, with assertions, test doubles, scene inputs and CI reports.",
-    "detail": "Create a test suite for a gameplay rule or scene, drive its inputs with Scene Runner, and retain assertions and reports from editor or command-line runs. The reviewed 6.2.3 release is MIT-licensed. Its 6.2.x compatibility table lists Godot 4.5 through 4.7.1, while Godot 4.3/4.4 projects use the older 5.x line. Match the framework to the exact Godot version before installing. C# tests require the separately documented .NET setup. Scene assertions cover the conditions you write. They do not replace checking rendered appearance, controls and game feel in the target build.",
-    "url": "https://github.com/godot-gdunit-labs/gdUnit4",
-    "links": [
-      {
-        "label": "GdUnit4 installation and first test",
-        "url": "https://godot-gdunit-labs.github.io/gdUnit4/latest/"
-      },
-      {
-        "label": "GdUnit4 6.2.3 release",
-        "url": "https://github.com/godot-gdunit-labs/gdUnit4/releases/tag/v6.2.3"
-      },
-      {
-        "label": "Versioned Godot compatibility table",
-        "url": "https://github.com/godot-gdunit-labs/gdUnit4/blob/v6.2.3/README.md#compatibility-overview"
-      },
-      {
-        "label": "GdUnit4 6.2.3 MIT license",
-        "url": "https://github.com/godot-gdunit-labs/gdUnit4/blob/v6.2.3/LICENSE"
-      }
-    ],
-    "tags": [
-      "Godot",
-      "GDScript",
-      "C#",
-      "Scene testing",
-      "CLI",
-      "JUnit"
-    ],
-    "stages": [
-      "code",
-      "scene",
-      "test"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "verified": "2026-11-25"
-  },
-  {
-    "id": "unreal-insights",
-    "name": "Unreal Insights",
-    "category": "testing",
-    "collection": "tools",
-    "type": "tool",
-    "summary": "Epic's Unreal Engine trace capture and analysis suite for investigating frame time, memory, networking and asset loading.",
-    "detail": "Record a representative game or editor session, preserve its .utrace file with the engine version, build configuration and enabled trace channels, then inspect the relevant timing, memory or loading tracks. The reviewed Epic documentation is labeled Unreal Engine 5.9. Insights ships with binary engine installations or can be built as the UnrealInsights target. Tracing setup and available workflows depend on the engine build and operating system. Engine use and source access follow the Unreal Engine EULA, not a permissive open-source license. A trace identifies measured work in that session. Compare equivalent workloads and hardware before treating a timing change as a regression.",
-    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine",
-    "links": [
-      {
-        "label": "Epic testing and performance tool directory",
-        "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/testing-and-optimizing-your-content"
-      },
-      {
-        "label": "Unreal Engine license and source-access terms",
-        "url": "https://www.unrealengine.com/eula/unreal"
-      }
-    ],
-    "tags": [
-      "Unreal Engine",
-      "Performance profiling",
-      "Trace capture",
-      "Memory",
-      "Asset loading"
-    ],
-    "stages": [
-      "code",
-      "test",
-      "ship"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "verified": "2026-11-25"
   },
   {
     "id": "suno",
@@ -889,82 +671,6 @@
     "verified": "2026-11-26"
   },
   {
-    "id": "nvidia-ace",
-    "name": "NVIDIA ACE for Games",
-    "category": "runtime",
-    "type": "framework",
-    "summary": "Integrate speech recognition, dialogue, speech synthesis and animation into in-game characters.",
-    "detail": "Choose cloud or on-device components for a game character. NVIDIA provides Unreal Engine 5 plugins for local speech recognition, language generation and TTS, as well as a beta C/C++ Game Agent SDK for custom engines. The game still needs to supply character state, allowable actions and fallback dialogue. Check plugin and model versions, GPU support, VRAM, and the terms of each component before release.",
-    "url": "https://developer.nvidia.com/ace-for-games",
-    "links": [
-      {
-        "label": "Unreal Engine plugins and custom engine SDK",
-        "url": "https://developer.nvidia.com/blog/build-on-device-ai-companions-with-the-nvidia-ace-game-agent-sdk-and-unreal-engine-5-plugins/"
-      }
-    ],
-    "tags": [
-      "NPC",
-      "Dialogue",
-      "Local inference",
-      "ASR",
-      "TTS",
-      "Unreal Engine",
-      "C++"
-    ],
-    "stages": [
-      "code",
-      "runtime"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "collection": "tools",
-    "verified": "2026-11-26"
-  },
-  {
-    "id": "hy-world-2",
-    "name": "Tencent HY-World 2.0",
-    "category": "world",
-    "type": "tool",
-    "summary": "Create navigable 3D scenes from text or images, or reconstruct scenes from photos and video.",
-    "detail": "The published pipeline produces editable meshes and Gaussian splats. World generation and reconstruction have separate workflows. The official world-generation guide recommends at least four GPUs and a separate vision-language model endpoint for trajectory planning. Import, optimize and test the resulting scene before using it as a game level. Tencent’s community license places regional limits on the model and its outputs, including exclusions for the EU, UK and South Korea.",
-    "url": "https://github.com/Tencent-Hunyuan/HY-World-2.0",
-    "links": [
-      {
-        "label": "Project overview and scene examples",
-        "url": "https://3d-models.hunyuan.tencent.com/world/"
-      },
-      {
-        "label": "World generation workflow and GPU requirements",
-        "url": "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/main/hyworld2/worldgen/README.md"
-      },
-      {
-        "label": "Community license and territorial limits",
-        "url": "https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/main/License.txt"
-      }
-    ],
-    "tags": [
-      "Scene generation",
-      "3D reconstruction",
-      "Gaussian splats",
-      "3DGS",
-      "Meshes",
-      "World model"
-    ],
-    "stages": [
-      "assets",
-      "scene",
-      "world"
-    ],
-    "dimensions": [
-      "3d",
-      "world"
-    ],
-    "collection": "tools",
-    "verified": "2026-11-26"
-  },
-  {
     "id": "cursor",
     "name": "Cursor",
     "category": "agents",
@@ -1017,12 +723,19 @@
       {
         "label": "Copilot IDE integrations",
         "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide"
+      },
+      {
+        "label": "Product overview",
+        "url": "https://github.com/features/copilot"
       }
     ],
     "tags": [
+      "IDE",
+      "Terminal",
+      "Desktop",
+      "Web",
       "Coding agent",
       "VS Code",
-      "IDE",
       "MCP"
     ],
     "stages": [
@@ -1148,77 +861,6 @@
     "verified": "2026-11-26"
   },
   {
-    "id": "renderdoc",
-    "name": "RenderDoc",
-    "category": "testing",
-    "type": "tool",
-    "collection": "tools",
-    "summary": "Capture and inspect a frame of a game you develop to diagnose incorrect rendering.",
-    "detail": "Inspect draw calls, render targets, textures, and pipeline state in a frame capture. The project documents Vulkan, Direct3D 11 and 12, OpenGL, and OpenGL ES support across its supported targets. Match the graphics API and target to the capture workflow. Use a separate profiler when you need representative frame-time measurements.",
-    "url": "https://renderdoc.org/",
-    "links": [
-      {
-        "label": "RenderDoc source and supported graphics APIs",
-        "url": "https://github.com/baldurk/renderdoc"
-      },
-      {
-        "label": "RenderDoc releases",
-        "url": "https://github.com/baldurk/renderdoc/releases"
-      }
-    ],
-    "tags": [
-      "Graphics debugging",
-      "Frame capture",
-      "Vulkan",
-      "Direct3D",
-      "OpenGL"
-    ],
-    "stages": [
-      "test"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "verified": "2026-11-26"
-  },
-  {
-    "id": "google-cloud-device-run",
-    "name": "Google Cloud Device Run",
-    "category": "testing",
-    "type": "tool",
-    "collection": "tools",
-    "summary": "Run prepared Android and iOS tests across Google Cloud’s hosted device configurations.",
-    "detail": "The Developer Device Platform preview runs Android instrumentation tests or executables and iOS XCTest suites. Submit a compatible build and tests, then collect logs and reports from Cloud Storage. Game controls and pass criteria belong in the test suite. Google has announced the Firebase Test Lab shutdown for September 30, 2027 and provides migration instructions.",
-    "url": "https://docs.cloud.google.com/developer-device-platform/device-run",
-    "links": [
-      {
-        "label": "Developer Device Platform setup",
-        "url": "https://docs.cloud.google.com/developer-device-platform/quickstart"
-      },
-      {
-        "label": "Migrate from Firebase Test Lab",
-        "url": "https://firebase.google.com/docs/test-lab/migrate"
-      }
-    ],
-    "tags": [
-      "Android",
-      "iOS",
-      "Mobile",
-      "Device farm",
-      "CI",
-      "Firebase Test Lab"
-    ],
-    "stages": [
-      "test"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "verified": "2026-11-26"
-  },
-  {
     "id": "google-play-console",
     "name": "Google Play Console",
     "category": "publishing",
@@ -1325,5 +967,1119 @@
       "3d"
     ],
     "verified": "2026-11-26"
+  },
+  {
+    "id": "chiptone",
+    "name": "ChipTone",
+    "category": "audio",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Make short synthesized cues for menu selections, pickups and errors, then save them as WAV files.",
+    "detail": "Start with a preset, listen to it on a button press and adjust the pitch and duration until successive taps sound distinct. The free editor runs in a browser or as a Windows or macOS download. SFB Games releases the sounds you create under CC0.",
+    "url": "https://sfbgames.itch.io/chiptone",
+    "links": [
+      {
+        "label": "Browser editor and desktop downloads",
+        "url": "https://sfbgames.itch.io/chiptone#download"
+      }
+    ],
+    "tags": [
+      "UI sounds",
+      "Short cues",
+      "Sound synthesis",
+      "WAV",
+      "CC0"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "beepbox",
+    "name": "BeepBox",
+    "category": "audio",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Compose a looping title theme or level track in a browser and share the editable arrangement as a link.",
+    "detail": "Write a short melody, add harmony and drums on separate channels, then move the loop handles to audition the transition from the last bar to the first. The song is encoded in its URL, so another musician can open the exact arrangement and revise it.",
+    "url": "https://www.beepbox.co/",
+    "links": [
+      {
+        "label": "Editor and synthesizer source",
+        "url": "https://github.com/johnnesky/beepbox"
+      }
+    ],
+    "tags": [
+      "Music composition",
+      "Chiptune",
+      "Loops",
+      "Pattern sequencer",
+      "Browser"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-audio-mixer",
+    "name": "Unity Audio Mixer",
+    "category": "audio",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Route music, dialogue and effects into separate mixer groups and store different mixes for gameplay and menus.",
+    "detail": "Assign each Audio Source to a mixer group, set the group levels and save a snapshot. A quieter music mix can make dialogue clearer. Blend between snapshots during play and listen for abrupt jumps when opening or closing a menu.",
+    "url": "https://docs.unity3d.com/Manual/AudioMixer.html",
+    "links": [
+      {
+        "label": "Mixer groups, ducking and snapshots",
+        "url": "https://docs.unity3d.com/Manual/AudioMixerOverview.html"
+      },
+      {
+        "label": "Blend between snapshots",
+        "url": "https://docs.unity3d.com/ScriptReference/Audio.AudioMixer.TransitionToSnapshots.html"
+      }
+    ],
+    "tags": [
+      "Audio mixing",
+      "Mixer groups",
+      "Snapshots",
+      "Dialogue",
+      "Unity"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-metasounds",
+    "name": "Unreal Engine MetaSounds",
+    "category": "audio",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Drive a procedural sound from gameplay data, such as a wind layer that grows louder as the player moves faster.",
+    "detail": "Epic’s quick start builds an ambient wind source in the MetaSound graph and passes the player’s speed from Blueprint. Audition the range in the editor, then run the level and compare standing still, walking and sprinting.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-quick-start",
+    "links": [
+      {
+        "label": "MetaSound sources, patches and presets",
+        "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-reference-guide-in-unreal-engine"
+      }
+    ],
+    "tags": [
+      "Procedural audio",
+      "Gameplay parameters",
+      "Ambience",
+      "DSP graph",
+      "Unreal Engine"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "trenchbroom",
+    "name": "TrenchBroom",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Block out rooms, ramps and corridors with solid brushes for Quake-engine games.",
+    "detail": "Build the route at player scale, place the start and an objective, then use the configured compiler and game engine to run the map. Walking it reveals where a turn hides the destination or a doorway is too narrow.",
+    "url": "https://trenchbroom.github.io/",
+    "links": [
+      {
+        "label": "Brush editing, map compilation and engine launch",
+        "url": "https://trenchbroom.github.io/manual/latest/"
+      },
+      {
+        "label": "Editor source and releases",
+        "url": "https://github.com/TrenchBroom/TrenchBroom"
+      }
+    ],
+    "tags": [
+      "Level design",
+      "3D blockout",
+      "Brush editing",
+      "Quake",
+      "Playtesting"
+    ],
+    "stages": [
+      "plan",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "ink",
+    "name": "ink and Inky",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine.",
+    "detail": "Use an ink variable to remember an earlier decision, then test both routes in the editor’s play pane. Inky exports a playable web page or compiled JSON. Inkle’s small game The Intercept includes the ink script and Unity project for comparison.",
+    "url": "https://www.inklestudios.com/ink/",
+    "links": [
+      {
+        "label": "Writing and playing an ink story",
+        "url": "https://www.inklestudios.com/ink/web-tutorial/"
+      },
+      {
+        "label": "The Intercept game and ink source",
+        "url": "https://github.com/inkle/the-intercept"
+      }
+    ],
+    "tags": [
+      "Narrative design",
+      "Branching dialogue",
+      "Interactive fiction",
+      "Choice tracking",
+      "Playable web export"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "machinations",
+    "name": "Machinations",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Simulate how quickly players earn and spend resources before changing a game’s reward or crafting rules.",
+    "detail": "Represent a reward as a source, the inventory as a pool and a crafting cost as a sink. Run several scenarios with different reward rates and compare how long it takes to afford the next upgrade. The game-design page includes a playable crafting economy.",
+    "url": "https://machinations.io/games",
+    "links": [
+      {
+        "label": "Playable economy models",
+        "url": "https://machinations.io/selected-models/game-economy"
+      }
+    ],
+    "tags": [
+      "Game balance",
+      "Economy design",
+      "Progression",
+      "Crafting",
+      "Simulation"
+    ],
+    "stages": [
+      "plan",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "puzzlescript",
+    "name": "PuzzleScript",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Prototype a turn-based puzzle by defining grid rules and drawing a small room in the browser editor.",
+    "detail": "Start with the included crate-pushing example. Change what happens when the player meets a crate, place a target, then play the same room to see whether the win condition still works. The editor keeps the rule text and playable level side by side.",
+    "url": "https://www.puzzlescript.net/",
+    "links": [
+      {
+        "label": "Edit and play a puzzle",
+        "url": "https://www.puzzlescript.net/editor.html"
+      },
+      {
+        "label": "Rules and crate-pushing example",
+        "url": "https://www.puzzlescript.net/Documentation/rules101.html"
+      }
+    ],
+    "tags": [
+      "Puzzle design",
+      "Playable prototype",
+      "Grid rules",
+      "Turn-based",
+      "Level design"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "roblox-island-jump-greybox",
+    "name": "Roblox Studio · Greybox Island Jump",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Lay out Island Jump’s seven platform heights with simple cylinders, then check each jump in Roblox Studio before adding scenery.",
+    "detail": "Anchor the platforms, align their bases and cut a tunnel through one stack. In a playtest, enable UseJumpPower on the avatar’s Humanoid and raise JumpPower in steps of 30 to see which landings each upgrade unlocks. This chapter simulates the upgrades by hand. The next chapter adds the coin and jump scripts.",
+    "url": "https://create.roblox.com/docs/tutorials/curriculums/core/building/greybox-a-playable-area",
+    "links": [
+      {
+        "label": "Island Jump sample level",
+        "url": "https://www.roblox.com/games/14239096301/Island-Jump-Building"
+      }
+    ],
+    "tags": [
+      "Roblox Studio",
+      "Level blockout",
+      "Jump progression"
+    ],
+    "stages": [
+      "plan",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "defold-magic-link",
+    "name": "Defold · Magic Link Puzzle",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Build a drag-to-connect puzzle in Lua. Clearing colored blocks changes where the magic blocks settle and can complete the level.",
+    "detail": "Start with an empty Defold project or open the finished game to inspect the board script. Connect blocks of one color and release them. When all the magic blocks touch through their sides, the completion dialog opens. Continue to a new board with one more magic block, or change the difficulty rule and compare two rounds.",
+    "url": "https://defold.com/tutorials/magic-link/",
+    "links": [
+      {
+        "label": "Project source",
+        "url": "https://github.com/defold/defold-examples/tree/master/magic-link"
+      }
+    ],
+    "tags": [
+      "Defold",
+      "Lua",
+      "Puzzle progression",
+      "Grid puzzles"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "gdevelop-dialogue-tree",
+    "name": "GDevelop · Dialogue Trees with Yarn",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Give an NPC a different reply after the player finds an item, using GDevelop’s dialogue demo and its Yarn editor.",
+    "detail": "Open the platformer example and follow its event sheet from loading the Yarn JSON to displaying dialogue and offering choices. Add a variable when the player examines an item, then use it to change the NPC’s next line. Preview the scene twice, visiting the item before and after the NPC. The example uses GDevelop 5’s Dialogue Tree extension.",
+    "url": "https://wiki.gdevelop.io/gdevelop5/all-features/dialogue-tree/",
+    "links": [
+      {
+        "label": "Playable dialogue example",
+        "url": "https://gdevelop.io/game-example/free/dialogue-tree-with-yarn"
+      },
+      {
+        "label": "Open the editable project",
+        "url": "https://editor.gdevelop.io/?create-from-example=dialogue-tree-with-yarn"
+      }
+    ],
+    "tags": [
+      "GDevelop",
+      "Yarn",
+      "Branching dialogue",
+      "Visual scripting"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "cocos-wechat-game-build",
+    "name": "Cocos Creator · Build a WeChat Mini Game",
+    "category": "publishing",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Package a Cocos Creator 3.8 LTS scene as a WeChat Mini Game and open the build in WeChat DevTools for a preview.",
+    "detail": "Use your own scene or start with the Hello World cube. Set the path to WeChat DevTools in Creator, select the WeChat Game build target and enter the mini game’s AppID. After building, check that project.config.json contains that AppID and game.json contains the selected orientation. Run the preview in DevTools. Public release goes through WeChat’s submission and review process.",
+    "url": "https://docs.cocos.com/creator/3.8/manual/en/editor/publish/publish-wechatgame.html",
+    "links": [
+      {
+        "label": "Hello World starter scene",
+        "url": "https://docs.cocos.com/creator/3.8/manual/en/getting-started/helloworld/"
+      },
+      {
+        "label": "Chinese build guide",
+        "url": "https://docs.cocos.com/creator/3.8/manual/zh/editor/publish/publish-wechatgame.html"
+      }
+    ],
+    "tags": [
+      "Cocos Creator",
+      "WeChat Mini Games",
+      "Build configuration",
+      "WeChat DevTools"
+    ],
+    "stages": [
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-save-load",
+    "name": "Godot · Save and Restore a Game",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Save selected scene objects to a player-local file and recreate them when the game restarts.",
+    "detail": "Give each persistent node a save method and add it to the Persist group. The Godot 4 example writes one JSON record per line under user://, then instantiates the original scenes and restores their properties. Move an object, save, and reload to check its position. Store the two coordinates separately because JSON has no Vector2 type.",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html",
+    "links": [
+      {
+        "label": "Serialization demo project",
+        "url": "https://github.com/godotengine/godot-demo-projects/tree/master/loading/serialization"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Save games",
+      "Serialization"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-3d-navigation",
+    "name": "Godot · Build a 3D Navigation Scene",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Bake a walkable surface and guide a 3D character to a target with a navigation mesh.",
+    "detail": "Build the example floor under a NavigationRegion3D, bake its mesh, and add a NavigationAgent3D to a CharacterBody3D. Use the supplied GDScript or C# movement code and set the target after the navigation map has synchronized. Move the target and run the scene again to check the route.",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_introduction_3d.html",
+    "links": [
+      {
+        "label": "Navigation mesh baking",
+        "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Navigation mesh",
+      "Level design"
+    ],
+    "stages": [
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-android-export",
+    "name": "Godot · Export an Android Game",
+    "category": "publishing",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Install a debug build on an Android device, then export a signed Android App Bundle for a Play submission.",
+    "detail": "Configure the Android tools and an export preset for the project. Use an APK for the device check. For an AAB, install the Gradle build template, select the release keystore, and clear Export With Debug. The guide covers the build and signing steps. The store submission happens in Play Console.",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html",
+    "links": [
+      {
+        "label": "Android Gradle build setup",
+        "url": "https://docs.godotengine.org/en/stable/tutorials/export/android_gradle_build.html"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Android",
+      "Release signing"
+    ],
+    "stages": [
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-runtime-list-view",
+    "name": "Unity · Build a Character Selection Screen",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Build a two-panel character selector that updates the details panel when a player chooses a name.",
+    "detail": "In the Unity 6.0 UI Toolkit tutorial, lay out the screen with UXML, style the list with USS, and bind the character data in C#. Enter Play mode and select two characters to check the displayed details. The Unity repository includes the finished files for comparison.",
+    "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/UIE-HowTo-CreateRuntimeUI.html",
+    "links": [
+      {
+        "label": "Completed character selector",
+        "url": "https://github.com/Unity-Technologies/ui-toolkit-manual-code-examples/tree/master/create-listview-runtime-ui"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "UI Toolkit",
+      "Character selection"
+    ],
+    "stages": [
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-input-rebinding",
+    "name": "Unity · Rebind Controls in Play Mode",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Build a controls screen where players can replace a keyboard or gamepad binding while the game runs.",
+    "detail": "Import Rebinding UI from the installed Input System package’s Samples tab. Inspect RebindActionUI and its prefab, start an interactive rebind, and press a replacement control. Check that the label follows the new binding and try resetting the override. The repository also shows a stick-swap option for gamepads.",
+    "url": "https://github.com/Unity-Technologies/InputSystem/tree/develop/Assets/Samples/RebindingUI",
+    "links": [
+      {
+        "label": "Input action bindings manual",
+        "url": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.14/manual/ActionBindings.html"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Input remapping",
+      "Gamepad"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-boss-room",
+    "name": "Unity · Boss Room Co-op RPG",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Host a dungeon with one local game instance, join with a second, and trace how movement and abilities reach both players.",
+    "detail": "Open the Boss Room project in the Unity editor version named by its README (6000.0 LTS). The host controls game state and the clients display it. Run two builds with different profiles, choose characters and compare their positions after moving. For the online services path, link the project to Unity Gaming Services.",
+    "url": "https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop",
+    "tags": [
+      "Unity",
+      "Multiplayer",
+      "Co-op RPG",
+      "State replication"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-coin-pickup",
+    "name": "Unreal Engine · Blueprint Coin Pickup and Counter",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Make a coin in Unreal Editor and show a running total as the player collects copies placed in a level.",
+    "detail": "This third module in Epic’s introductory Blueprint course builds on the preceding player and level setup. Create the pickup mesh and material, then follow the two counter lessons to connect it to the player Blueprint. Place several coins, play the level, and check that collecting each one increments the display.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/module-3-create-a-coin-pickup-with-modeling-tools-and-blueprints",
+    "tags": [
+      "Unreal Engine",
+      "Blueprints",
+      "Collectibles",
+      "HUD"
+    ],
+    "stages": [
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-game-localization",
+    "name": "Unreal Engine · Localize Game Text",
+    "category": "publishing",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Take a game text string through Unreal’s gather, translate and compile cycle using the Localization Dashboard.",
+    "detail": "Add a target culture to the Game localization target and gather the project’s text. Export a PO file, translate a visible menu label, then import and compile it. Repeat after changing the source text and inspect which entries need review. Epic also documents the Translation Editor for editing entries inside Unreal.",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/localization-tools-in-unreal-engine",
+    "tags": [
+      "Unreal Engine",
+      "Localization",
+      "PO files"
+    ],
+    "stages": [
+      "code",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "bevy-breakout",
+    "name": "Bevy · Breakout in Rust",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Play a brick-breaker in the browser, then follow the Rust systems that move the paddle, bounce the ball and update the score.",
+    "detail": "The example runs movement and collisions on a fixed update schedule and redraws the score in a separate system. Follow a hit from the contact check to the brick disappearing. Change the paddle speed or brick layout in the linked source and compare the result with the WebGL2 demo.",
+    "url": "https://bevy.org/examples/games/breakout/",
+    "links": [
+      {
+        "label": "Project source",
+        "url": "https://github.com/bevyengine/bevy/blob/latest/examples/showcase/breakout.rs"
+      }
+    ],
+    "tags": [
+      "Bevy",
+      "Rust",
+      "Arcade physics",
+      "ECS"
+    ],
+    "stages": [
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "bevy-game-menu",
+    "name": "Bevy · Switch Between Menu States",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Make a menu with separate splash, settings and game screens, and keep settings as Bevy resources across transitions.",
+    "detail": "Use the browser example to change the display quality or volume, then start the game. The placeholder game shows the selected settings for five seconds before returning to the menu. In the Rust source, follow the button interaction to the state change and the setup and cleanup for each screen.",
+    "url": "https://bevy.org/examples/games/game-menu/",
+    "links": [
+      {
+        "label": "Project source",
+        "url": "https://github.com/bevyengine/bevy/blob/latest/examples/showcase/game_menu.rs"
+      }
+    ],
+    "tags": [
+      "Bevy",
+      "Rust",
+      "Game menus",
+      "State machines"
+    ],
+    "stages": [
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "phaser-first-platformer",
+    "name": "Phaser 3 · Build a Star-Collecting Platformer",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Make a browser platformer with keyboard movement, jumping, collectible stars and bombs that end the round.",
+    "detail": "Serve the downloaded tutorial files locally and work through the JavaScript examples in order. Give the player a physics body, add collisions with platforms, and count stars through an overlap callback. Clear a batch of stars to see another bomb appear. The download contains a working file for each step and targets Phaser 3.",
+    "url": "https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game",
+    "links": [
+      {
+        "label": "Step-by-step project ZIP",
+        "url": "https://cdn.phaser.io/tutorials/making-your-first-phaser-3-game/phaser3-tutorial-src.zip"
+      }
+    ],
+    "tags": [
+      "Phaser",
+      "JavaScript",
+      "Arcade physics",
+      "Platformer"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "roblox-gold-rush-data",
+    "name": "Roblox Studio · Save Gold Rush Player Data",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Retain a player’s gold and position after they leave a Roblox experience and join again.",
+    "detail": "Fork the starter place for this exercise and enable Studio access to API services on that copy. Add server scripts to save and load gold and position using DataStoreService. Collect gold, move, leave and rejoin. Compare the restored result with the completed Gold Rush place.",
+    "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/data-storage/save-player-data",
+    "links": [
+      {
+        "label": "Gold Rush starter place",
+        "url": "https://www.roblox.com/games/116344152904993/Gold-Rush-save-data-tutorial-Start"
+      },
+      {
+        "label": "Gold Rush completed place",
+        "url": "https://www.roblox.com/games/114290473705422/Gold-Rush-save-data-tutorial-Complete"
+      }
+    ],
+    "tags": [
+      "Roblox Studio",
+      "Save games",
+      "Server persistence"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "defold-level-proxies",
+    "name": "Defold · Load Levels with Collection Proxies",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Switch from a menu to one of three levels, unload it and return to the menu using collection proxies.",
+    "detail": "Read the sample’s controller.script alongside its collection tree. A menu button sends a level message to the controller, which unloads the current collection and enables the next one after it is ready. Check the input-focus setup if the new screen appears but its buttons do not respond.",
+    "url": "https://defold.com/examples/collection/proxy/",
+    "links": [
+      {
+        "label": "Collection proxy manual",
+        "url": "https://defold.com/manuals/collection-proxy/"
+      }
+    ],
+    "tags": [
+      "Defold",
+      "Lua",
+      "Scene management"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "gamemaker-rpg-tutorial",
+    "name": "GameMaker · Build a First RPG",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Build a top-down RPG and choose a real-time or turn-based battle system from two separate project downloads.",
+    "detail": "Start with player movement and enemies, then pick one of the two combat lessons. Later modules add character levels, stats and dialogue boxes. Open the project file for your chosen combat path and compare how a battle starts, when the player can act and how the game returns control.",
+    "url": "https://gamemaker.io/en/tutorials/how-to-make-an-rpg",
+    "links": [
+      {
+        "label": "Turn-based combat project",
+        "url": "https://assets.gamemaker.io/Game_Maker_RPG_Turn_Based_Combat_0f1b4ca0d1.yyz"
+      }
+    ],
+    "tags": [
+      "GameMaker",
+      "RPG",
+      "Turn-based",
+      "Combat systems"
+    ],
+    "stages": [
+      "plan",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "gamemaker-inventory",
+    "name": "GameMaker · Build a Slot Inventory in GML",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Pick up items, stack quantities, select a slot with the mouse wheel and drop an item back into the room.",
+    "detail": "Open the supplied GameMaker Studio 2 starter project. Use arrays and macros to represent item types and amounts, then draw the stack count for each occupied slot. Pick up two matching items and drop one to check that the quantity changes correctly. This version of the lesson uses GML code.",
+    "url": "https://gamemaker.io/en/tutorials/coffee-break-tutorials-simple-inventory-gml",
+    "links": [
+      {
+        "label": "Inventory starter project",
+        "url": "https://assets.gamemaker.io/legacy-tech-blog/SimpleInventory/SimpleInventoryGML.yyz"
+      }
+    ],
+    "tags": [
+      "GameMaker",
+      "GML",
+      "Inventory"
+    ],
+    "stages": [
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "cocos-gameplay-tweens",
+    "name": "Cocos Creator · Sequence and Repeat Node Movement",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Move a scene node out and back, group the two movements, and repeat the whole motion a fixed number of times.",
+    "detail": "Attach a TypeScript component to a node and adapt the manual’s by, reverse, union and repeat example. Mark the forward movement with an ID, reverse that action, and repeat the joined sequence three times. The overload that starts a group at a given ID requires Creator 3.8.4 or later.",
+    "url": "https://docs.cocos.com/creator/3.8/manual/en/tween/tween-example",
+    "tags": [
+      "Cocos Creator",
+      "Tweens",
+      "TypeScript",
+      "Movement"
+    ],
+    "stages": [
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "gdevelop-multiplayer-lobbies",
+    "name": "GDevelop · Add a Two-Player Lobby",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Turn a platformer into a two-player game with a hosted lobby and a separate character for each player.",
+    "detail": "Open the game lobbies from a menu event. When the lobby starts, give each player ownership of their character and apply the Multiplayer behavior to synchronize it. Join the same preview lobby from two clients and compare their movement. Preview and published games have separate lobbies, and players sign in to join.",
+    "url": "https://wiki.gdevelop.io/gdevelop5/all-features/multiplayer/",
+    "tags": [
+      "GDevelop",
+      "Multiplayer",
+      "Lobby",
+      "Visual scripting"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "itch-html5-upload",
+    "name": "itch.io · Publish a Playable HTML5 Build",
+    "category": "publishing",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Package a browser game so players can launch it inside an itch.io page and load all its assets.",
+    "detail": "For a multi-file build, put index.html at the root of a ZIP and keep asset references relative. Upload it to an HTML project, configure the embedded viewport or fullscreen launcher, and play through the first scene on the project page. A self-contained HTML file can also be uploaded on its own.",
+    "url": "https://itch.io/docs/creators/html5",
+    "tags": [
+      "itch.io",
+      "HTML5",
+      "Web publishing"
+    ],
+    "stages": [
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "steam-pipe-builds",
+    "name": "Steamworks · Deliver a Build with SteamPipe",
+    "category": "publishing",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Map game files to Steam depots, preview the mappings and install an uploaded build from a private beta branch.",
+    "detail": "Start with the app and depot build-script examples in Valve’s guide. Set Preview to inspect the file list locally. A Steamworks partner with the application’s build permissions can then upload the real build and assign it to a private branch. Opt into that branch in the Steam client and check the installed files before a public release.",
+    "url": "https://partner.steamgames.com/doc/sdk/uploading",
+    "links": [
+      {
+        "label": "Set up a Steam beta branch",
+        "url": "https://partner.steamgames.com/doc/store/application/branches"
+      }
+    ],
+    "tags": [
+      "Steamworks",
+      "SteamPipe",
+      "Release branches",
+      "Desktop builds"
+    ],
+    "stages": [
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "comfyui",
+    "name": "ComfyUI",
+    "category": "2d",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Build reusable node graphs for generating and revising 2D game concepts, icons, and textures.",
+    "detail": "Use a checkpoint, prompt nodes, and a sampler to make a small batch of concept variations. Save the workflow with the selected image and record the checkpoint, seed, and any custom nodes so a teammate can recreate the setup. ComfyUI runs locally or in the cloud. Check model and node terms separately before using an output in a shipped game.",
+    "url": "https://docs.comfy.org/",
+    "links": [
+      {
+        "label": "First text-to-image workflow",
+        "url": "https://docs.comfy.org/get_started/first_generation"
+      },
+      {
+        "label": "ComfyUI source and installation options",
+        "url": "https://github.com/Comfy-Org/ComfyUI"
+      }
+    ],
+    "tags": [
+      "Image generation",
+      "Node graph",
+      "Texture generation",
+      "Asset workflow"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-10"
+  },
+  {
+    "id": "git-lfs",
+    "name": "Git LFS",
+    "category": "production",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Version large game assets such as source art, models, and audio alongside code in a Git project.",
+    "detail": "Install Git LFS on developer and build machines. Start with a narrow pattern for source assets such as *.psd, commit the shared .gitattributes file, and check that a fresh clone retrieves the binary before opening the project. Git stores a pointer and the LFS remote stores the file. Check the remote's storage and transfer terms, and plan separately for assets already committed to ordinary Git history.",
+    "url": "https://git-lfs.com/",
+    "links": [
+      {
+        "label": "Configure a repository for Git LFS",
+        "url": "https://docs.github.com/en/repositories/working-with-files/managing-large-files/configuring-git-large-file-storage"
+      },
+      {
+        "label": "GitHub LFS billing",
+        "url": "https://docs.github.com/en/billing/concepts/product-billing/git-lfs"
+      }
+    ],
+    "tags": [
+      "Git",
+      "Version control",
+      "Binary assets",
+      "Asset workflow"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-10"
+  },
+  {
+    "id": "perforce-p4",
+    "name": "Perforce P4 (Helix Core)",
+    "category": "production",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Manage game code and large binary assets in shared depots, with exclusive checkout for files that cannot be merged.",
+    "detail": "Use P4V or the CLI to sync a workspace and submit project changes in changelists. For an Unreal project, ask the depot administrator to review the file typemap before adding assets. Perforce's example assigns binary+l to .uasset and .umap to prevent concurrent checkout. Confirm the rule against a disposable file before applying it to a shared depot.",
+    "url": "https://www.perforce.com/products/p4",
+    "links": [
+      {
+        "label": "P4 exclusive checkout",
+        "url": "https://help.perforce.com/helix-core/server-apps/cmdref/current/Content/P4Guide/resolve.lock.exclusive.html"
+      },
+      {
+        "label": "Perforce typemap example for Unreal Engine",
+        "url": "https://help.perforce.com/helix-core/cloud/current/Content/Cloud/admin-set-up-typemap.html"
+      }
+    ],
+    "tags": [
+      "Version control",
+      "Binary assets",
+      "Exclusive checkout",
+      "Unreal Engine"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-10"
+  },
+  {
+    "id": "nakama",
+    "name": "Nakama",
+    "category": "production",
+    "collection": "tools",
+    "type": "framework",
+    "summary": "Add accounts, matchmaking, persistent player data, and multiplayer sessions to a game.",
+    "detail": "Start a local Nakama server and compatible database with the official Docker Compose example. Choose a client SDK for your engine. Connect two test accounts to a single match and compare the state seen by both clients. In the relayed model, the server forwards game messages. To validate player actions on the server, implement rules in an authoritative match handler.",
+    "url": "https://heroiclabs.com/docs/nakama/",
+    "links": [
+      {
+        "label": "Local Docker Compose setup",
+        "url": "https://heroiclabs.com/docs/nakama/getting-started/docker-quickstart/"
+      },
+      {
+        "label": "Relayed and authoritative multiplayer",
+        "url": "https://heroiclabs.com/docs/nakama/concepts/multiplayer/"
+      },
+      {
+        "label": "Nakama server source",
+        "url": "https://github.com/heroiclabs/nakama"
+      },
+      {
+        "label": "Server-authoritative Tic-Tac-Toe with Defold",
+        "url": "https://defold.com/2021/03/02/Creating-online-games-using-Nakama-and-Defold/"
+      }
+    ],
+    "tags": [
+      "Multiplayer",
+      "Game backend",
+      "Matchmaking",
+      "Player data"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-10"
+  },
+  {
+    "id": "comfyui-first-text-to-image",
+    "name": "ComfyUI · Save and reopen a concept-art workflow",
+    "category": "2d",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Build a small text-to-image workflow, generate a 512 × 512 concept sketch, and recover the graph from its PNG.",
+    "detail": "Follow the official local tutorial to connect a Stable Diffusion 1.5 checkpoint, text prompts, a sampler, and Save Image. Replace the example prompt with one for a simple game prop. Run the graph and find the PNG in the output folder. Drag that unmodified PNG onto the canvas and verify that the checkpoint, prompts, and node connections reappear. Compare two prompt variations while keeping the checkpoint and seed fixed.",
+    "url": "https://docs.comfy.org/get_started/first_generation",
+    "links": [
+      {
+        "label": "ComfyUI workspace and localization",
+        "url": "https://docs.comfy.org/interface/overview"
+      }
+    ],
+    "tags": [
+      "ComfyUI",
+      "Image generation",
+      "Concept art",
+      "Workflow metadata"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-10"
   }
 ]

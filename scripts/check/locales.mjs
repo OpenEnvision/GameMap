@@ -6,11 +6,9 @@ import { loadContent } from "../lib/content.mjs";
 import { writeIfChanged } from "../lib/files.mjs";
 import { root } from "../lib/documents.mjs";
 import { contentDigest } from "../lib/content.mjs";
-import { assertFormalDocumentTranslations } from "../lib/document-translations.mjs";
 import {
   assertRenderedCoverage,
   assertSearchCoverage,
-  assertMarkdownCoverage,
   publicEntries,
   parsePage,
   attributes,
@@ -21,21 +19,7 @@ const siteManifest = built
   : undefined;
 const context = await loadContent(siteManifest?.base || "/"),
   { registry, canTranslate, translationHash } = context;
-if (context.inputMode === "git") {
-  const documentFingerprints = JSON.parse(
-    await readFile(
-      resolve(root, "website/content/i18n/docs.zh.sources.json"),
-      "utf8",
-    ),
-  );
-  const count = await assertFormalDocumentTranslations(
-    context.documents,
-    documentFingerprints,
-  );
-  console.log(
-    `Complete document translation checks passed: ${count} English/Chinese pairs.`,
-  );
-}
+assert.deepEqual(context.documents, [], "Localize only published records");
 const translated = context.chineseContent;
 const sourcePath = resolve(
   root,
@@ -199,38 +183,7 @@ if (process.argv.includes("--built")) {
       "zh-CN",
       `${entry.url}: Chinese document language`,
     );
-    if (entry.kind === "document") {
-      const text = (node) =>
-        node.value || (node.children || []).map(text).join("");
-      await assertMarkdownCoverage(
-        entry.data,
-        await readFile(resolve(root, entry.data.source), "utf8"),
-        html,
-        context.documents,
-        site.base,
-        {
-          language: "zh-CN",
-          link: (url, node) =>
-            context.isEnglishSourceLabel(text(node))
-              ? url
-              : context.localizedPath(
-                  url,
-                  "zh",
-                  context.documentLanguages(context.documents),
-                ),
-        },
-      );
-    }
-    if (entry.kind === "document") {
-      const body = page.nodes.find((node) =>
-        attributes(node).class?.split(/\s+/).includes("prose"),
-      );
-      assert.equal(
-        attributes(body).lang,
-        context.documentBodyLocale(entry.id) === "zh" ? "zh-CN" : "en",
-        `${entry.key}: document body must retain its declared source language`,
-      );
-    }
+    assert.notEqual(entry.kind, "document");
   }
   assertSearchCoverage(
     zh,
@@ -241,7 +194,7 @@ if (process.argv.includes("--built")) {
     registry,
   );
   console.log(
-    `Chinese rendered coverage passed: ${result.records} reader identities, complete discovery, localized fields, source-language markers and search.`,
+    `Chinese rendered coverage passed: ${result.records} reader identities, complete discovery, localized fields and search.`,
   );
 }
 console.log(

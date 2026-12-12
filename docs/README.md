@@ -1,91 +1,128 @@
-# Game AI research handbook
+# GameMap Docs
 
-Three questions organize the handbook. What evidence supports a claim? Can a policy play the game under the stated conditions? Does an agent-built game implement the requested rules? This index links to the source files. [中文](zh/README.md)
+[中文](zh/README.md) · [Documentation site](https://openenvision.github.io/GameMap/docs/)
 
-- [Trace a claim to its source](guides/reading-guide.md)
-- [Compare game-playing policies](evaluation/playing-policies.md)
-- [Evaluate a game development agent](evaluation/development-evaluation.md)
+Choose a topic below. For a runnable example, start with the [pathfinding experiment](evaluation/playing-policies.md) or download the [Three.js project](guides/practical-guide.md).
 
 ## Folders
 
-| Folder | What it covers | Start with |
+| Topic | Scope | First guide |
 | --- | --- | --- |
-| [`guides/`](guides/) | Finding a starting point and turning resources into a working game | [Reading guide](guides/reading-guide.md) |
-| [`ecosystem/`](ecosystem/) | Coding agents, engines, AI for 2D and 3D, and world models | [Coding agents](ecosystem/agents.md) |
-| [`production/`](production/) | Engine operations, work orders, debugging, and studio case studies | [Overview](production/overview.md) |
-| [`assets/`](assets/) | Generative tools, provider terms, delivery, validation, and visual feedback | [Generative tools](assets/generative-tools.md) |
-| [`evaluation/`](evaluation/) | Evaluation research, benchmarks, and review ledgers | [Evaluating agents](evaluation/development-evaluation.md) |
-| [`reference/`](reference/) | The full resource catalog, the testing library, and media and logo credits | [Resource catalog](reference/catalog.md) |
-| [`skills/`](skills/) | Installable agent skill packages | [Level design skill](skills/level-design/SKILL.md) |
-| [`project/`](project/) | Running and maintaining this site: deployment and content model | [Development and deployment](project/deployment.md) |
-| [`zh/`](zh/) | The same tree in Chinese | [中文文档](zh/README.md) |
+| Evaluation methods | Experimental controls, paired statistics, replication and player studies. | [Experiment design](guides/reading-guide.md) |
+| Game AI systems | Navigation, NPC decisions, policy learning and generated environments. | [NPC decision-making](ecosystem/decision-making.md) |
+| Prototyping and testing | Core loops, movement, cameras, narrative, interface design and playtests. | [Core loops and economies](guides/game-design.md) |
+| Production engineering | Engine integration, inference latency, multiplayer state and release criteria. | [Production workflow](production/overview.md) |
+| Art and asset pipelines | Sprites, meshes, materials, character animation and visual verification. | [2D sprites and tile seams](assets/sprite-pipeline.md) |
+| Skills & practice | Level design methods, playtest reports and review templates. | [Level design skill](skills/level-design/SKILL.md) |
+| About GameMap | What GameMap covers and how the collections are organized. | [Project overview](../README.md) |
 
 ## Pages
 
-**Guides**
+### Evaluation methods
 
-- [Reading guide](guides/reading-guide.md): choose an entry point for your question.
-- [Three.js prototype](guides/practical-guide.md): replay a route before and after changing an exit rule.
-- [Level design](guides/level-design.md): plan, block out, and playtest levels with the bundled skill.
+#### Study design and evaluation
 
-**Ecosystem**
+- [Experiment design](guides/reading-guide.md) — Define the test conditions, identify comparable baselines and trace a result to its source.
+- [Policy comparison](evaluation/playing-policies.md) — Compare greedy movement with breadth-first search on five maps under two move limits.
+- [Development agent evaluation](evaluation/development-evaluation.md) — Specify acceptance tests for a repair, check existing behavior and select a suitable evaluation protocol.
 
-- [Coding agents](ecosystem/agents.md): models, harnesses, skills, MCP, and engine bridges.
-- [Engines](ecosystem/engines.md): game engines, rendering libraries, and content tools.
-- [AI for 2D and 3D](ecosystem/2d-3d-development.md): rule generation, project construction, scene editing, and evaluation.
-- [Runtime AI and NPCs](ecosystem/runtime-npcs.md): authored and model-driven behavior, game-state boundaries, and fair comparisons.
-- [World models](ecosystem/world-models.md): executable, video, and engine-driven world models.
-- [Level generators](ecosystem/level-generators.md) examines how a design parameter shifts the distribution of route lengths.
+#### Inference and replication
 
-**Production**
+- [Paired comparisons](evaluation/statistics.md) — Compute an exact paired test on eight tasks and see why weighting by game changes the estimated effect.
+- [Benchmark reproduction](evaluation/benchmarks.md) — Score two agents on matched tasks and check how retries, time limits and judging rules affect the comparison.
+- [Player experience research](evaluation/player-experience.md) — Test whether an AI hint improves wayfinding while preserving the player’s sense of autonomy.
 
-- [Overview](production/overview.md): find the right dossier for a production task.
-- [Tools](production/tools.md): animation, procedural content, audio, rendering, and validation tools.
-- [Engine operations](production/engine-operations.md): completion signals, artifacts, and recovery.
-- [Work orders](production/work-orders.md): templates from asset creation to delivery.
-- [Release candidate checks](production/release-readiness.md): clean install, platform checks, saves, performance, and sign-off.
-- [Studio case studies](production/studio-case-studies.md): lessons from published engineering accounts.
-- [Native operations](production/native-operations.md): native commands, files, and lifecycle events.
-- [Debugging](production/debugging.md): profilers and diagnostics tied to a game state.
+### Game AI systems
 
-**Assets**
+#### Behaviour and navigation
 
-- [Generative tools](assets/generative-tools.md): job lifecycles, outputs, integration, and terms.
-- [API terms](assets/api-terms.md): output rights, research use, and provider training terms.
-- [Generation and delivery](assets/generation-delivery.md): from a job request to a validated asset.
-- [Validation](assets/validation.md): format, geometry, material, animation, and import checks.
-- [Selection](assets/selection.md): retrieve, compare, and revise asset candidates.
-- [Visual evidence](assets/visual-evidence.md): screenshots, video, and traces as evidence of change.
-- [Visual feedback](assets/visual-feedback.md): what an agent should inspect and when to check again.
+- [NPC decision-making](ecosystem/decision-making.md) — Use action conditions to compare utility scoring, behavior trees and planning for an NPC.
+- [Pathfinding and local avoidance](ecosystem/navigation.md) — Compare 2D grid paths, 3D navigation meshes and local collision avoidance at a narrow passage.
+- [Runtime NPC behavior](ecosystem/runtime-npcs.md) — Close a bridge while an NPC prepares a reply and check whether outdated directions reach the player.
 
-**Evaluation and reproducibility**
+#### Training and adaptation
 
-- [Development evaluation](evaluation/development-evaluation.md): choose an evaluation for what the agent produces.
-- [Benchmarks](evaluation/benchmarks.md): code, data, and harnesses needed to reproduce studies.
-- [Gameplay state](evaluation/gameplay-state.md): saves, checkpoints, replays, and durable effects.
-- [Browser game case study](guides/browser-game-case-study.md) relates observed behavior to creator records and source code.
+- [Learning and generalization](ecosystem/learning-agents.md) — Compare learning from demonstrations, rewards and self-play on unseen levels and opponents.
+- [Dynamic difficulty](ecosystem/adaptation.md) — Estimate jump success from recent attempts and test whether adaptive assistance transfers to a new room.
+- [World models](ecosystem/world-models.md) — Return to the same room with and without collecting a key to test a world model’s memory.
 
-**GameMap evidence records**
+#### Generation and integration
 
-- [Agent interface source checks](evaluation/agent-interfaces.md): source evidence on permissions, resets, and verification.
-- [Coverage gaps](production/coverage-gaps.md): what each production stage covers and what remains.
-- [Review coverage](evaluation/review-coverage.md): corrections to catalog descriptions and terms.
-- [Source revisions](evaluation/source-revisions.md): pinned source files behind documented behavior.
-- [Community cases](evaluation/community-cases.md): community games traced to build notes and source.
+- [Procedural level generation](ecosystem/level-generators.md) — Enumerate wall openings to see how a second route changes the distribution of shortest paths.
+- [2D and 3D scene generation](ecosystem/2d-3d-development.md) — Trace a generated reward room from the layout to a playtest that checks whether characters can enter.
+- [Agents, skills and MCP](ecosystem/agents.md) — Use a locked door to separate the effects of the coding model, agent software, skills and engine interface.
 
-**Reference**
+### Prototyping and testing
 
-- [Resource catalog](reference/catalog.md): every curated resource, by category.
-- [Testing library](reference/testing-library.md): runnable projects, environments, and assets for tests.
-- [Media sources](reference/media-sources.md): credits for preview clips and screenshots.
-- [Logo sources](reference/logo-sources.md): the identity and source behind each resource mark.
+#### Mechanics and space
 
-**Project**
+- [Core loops and economies](guides/game-design.md) — Balance a courier game by modelling route choice, income per second and time to the first upgrade.
+- [2D platform movement](guides/movement-2d.md) — Derive jump parameters from height and timing, then measure the landing margin at three physics rates.
+- [3D camera design](guides/camera-3d.md) — Predict the screen height of a landmark and isolate lost visibility caused by framing, characters or camera collision.
+- [Level design and playtesting](guides/level-design.md) — Build a graybox relay station and record which exit new players choose before receiving a hint.
 
-- [Development and deployment](project/deployment.md): local development, builds, and GitHub Pages.
-- [Content model](project/content-model.md): source content, presentation, and coverage checks.
+#### Interaction and storytelling
 
-The project overview and contribution guide are the repository's [README](../README.md) and [CONTRIBUTING](../CONTRIBUTING.md).
+- [Branching quests and AI dialogue](guides/narrative.md) — Keep two endings mutually exclusive and check generated dialogue against each character’s knowledge.
+- [UI, audio and accessibility](guides/feedback.md) — Trace a switch interaction across the HUD, spatial audio and alternative controls, then test comprehension.
+
+#### Build and test
+
+- [Engine comparison](ecosystem/engines.md) — Compare input timing, collisions and rendered frames as a character approaches a platform edge in different engines.
+- [Three.js rule testing](guides/practical-guide.md) — Add a fourth fuse to a Three.js room and replay the same route to test the exit rule.
+- [Save states and replays](evaluation/gameplay-state.md) — Interrupt a quest reward and reload the save to check inventory, coins and gate state for inconsistencies.
+- [Browser game case studies](guides/browser-game-case-study.md) — Compare browser play with project history to trace a mechanic or explain a bug in three games.
+
+### Production engineering
+
+#### Production planning
+
+- [Production workflow](production/overview.md) — Plan a production study around replacing a door model while preserving the switch that opens it.
+- [Tool selection](production/tools.md) — Trace a jittery sprite through source art, export metadata and playback to identify which tool needs adjustment.
+- [Task specifications](production/work-orders.md) — Specify what an agent may change, what it must preserve and how to verify Unity and Godot builds.
+
+#### Engine and runtime
+
+- [Engine edit verification](production/engine-operations.md) — Compare manual and agent edits to find why an NPC still stops at a widened doorway.
+- [Engine commands and logs](production/native-operations.md) — Use engine commands and logs to verify when imports, builds and input events actually take effect.
+- [Runtime AI inference](production/inference.md) — Set decision deadlines for 2D and 3D agents, then test late results, fallback behavior and frame times.
+- [Multiplayer AI and synchronization](production/multiplayer.md) — Test authority, state convergence and replay consistency when players and AI compete for the same object.
+
+#### Profiling and delivery
+
+- [Performance diagnostics](production/debugging.md) — Repeat scene transitions and compare frame times and memory use to isolate the cause of a stutter.
+- [Release readiness](production/release-readiness.md) — Test a packaged build from a clean install through updates and recovery, then document the release decision.
+- [Studio case studies](production/studio-case-studies.md) — Examine how studios measured production costs, rendering budgets and iteration time in projects such as Fortnite.
+
+### Art and asset pipelines
+
+#### Art production
+
+- [2D sprites and tile seams](assets/sprite-pipeline.md) — Turn AI-generated poses into a sprite atlas, check frame timing and pivots, and distinguish tile seams from texture bleeding.
+- [Texture generation](assets/generative-tools.md) — Compare texture workflows on a tiled stone floor using visible seams and cleanup time.
+- [3D meshes and PBR materials](assets/mesh-materials.md) — Check mesh scale, UVs, material channels and LOD transitions on a hinged chest in glTF.
+- [Animation retargeting](assets/character-motion.md) — Inspect skinning, retarget a walk cycle and measure foot sliding and loop discontinuities.
+
+#### Selection and import
+
+- [Asset selection](assets/selection.md) — Compare selection methods on the same set of chest models and count how often they choose one that opens.
+- [Asset delivery](assets/generation-delivery.md) — Track each generation request and run a Python check for missing model files or texture maps before import.
+- [Asset validation](assets/validation.md) — Verify scale, pivots, animation and collision after importing a model into the game that will use it.
+
+#### Visual quality and rights
+
+- [Frame capture and analysis](assets/visual-evidence.md) — Verify the camera, frame and simulation state behind a screenshot before using it to evaluate an agent.
+- [Visual regression testing](assets/visual-feedback.md) — Use footage of a floating enemy to measure frame selection, fault diagnosis and repair success separately.
+- [API terms and distribution](assets/api-terms.md) — Check which service terms and licenses apply when sharing generated assets in games, videos or datasets.
+
+### Skills & practice
+
+- [Level design skill](skills/level-design/SKILL.md) — Choose the relevant level design references and connect a design brief to playtest observations and revisions.
+- [Attribution and license](skills/level-design/LICENSE.md) — Check attribution and sharing requirements for the adapted level design materials and identify third-party exceptions.
+
+### About GameMap
+
+- [Project overview](../README.md) — Find the right GameMap collection for a project and see how to cite its records.
 
 ## Generated pages
 
@@ -97,9 +134,7 @@ Do not edit these files by hand. They are rendered from structured data by the g
 
 ## Writing conventions
 
-These rules extend the "Writing for readers" and "Translations" sections of [CONTRIBUTING](../CONTRIBUTING.md).
-
-- **Placement.** Put a page in the folder that matches its navigation group, and add it to `website/docs.config.json`. A page outside the navigation is listed under "More notes".
+- **Placement.** Put a page in the folder that matches its navigation group, and add it to `website/docs.config.json`. List pages used only for direct attribution and source links in `website/content/linked-documents.json` to keep them out of the guide index and search.
 - **File names.** Use short, lowercase, hyphenated nouns for the topic, without type suffixes such as `-notes` or `-contracts`. The file path is the public URL. When you move or rename a page, add redirects for `/docs/<old>/`, `/docs/zh/<old>/`, `/zh/docs/<old>/`, and `/zh/docs/zh/<old>/` to `website/content/document-redirects.json`.
 - **Title.** Write one H1 in sentence case: capitalize the first word and proper names only. Name the topic; do not add words such as "notes", "research", or "GameMap".
 - **Opening paragraph.** Say what the page helps the reader decide or do. Keep review dates, counts, and internal identifiers out of it. Pages under `project/` are maintenance records and may open with a status or verdict after that sentence.

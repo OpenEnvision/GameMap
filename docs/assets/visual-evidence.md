@@ -1,63 +1,78 @@
-# Capturing visual observations for game AI experiments
+# Verify game screenshots and frame timing
 
-After a material edit, a screenshot can show the previous frame, the wrong camera or an empty render target. Check which image the evaluator actually receives. In Godot 4.5 an offscreen SubViewport defaults to updating when visible. An automated run that never displays the viewport may therefore need an explicit update policy. [Godot 4.5 SubViewport](https://docs.godotengine.org/en/4.5/classes/class_subviewport.html)
+Calibrate the capture pipeline before measuring image quality or scoring an agent. Use a visible square that changes from red to blue on a known simulation step. Save both original frames with their step numbers, camera, viewport size and expected color.
 
-Calibrate the capture with two successive states whose difference is unambiguous, such as a red square followed by a blue one. Save both original frames with the expected state, viewport size, camera and simulation step. A missing second frame and a blue frame incorrectly scored as red require different fixes. Remove the calibration marker before measuring appearance, or exclude it from the image presented to a judge.
+| Observation | Check next |
+| --- | --- |
+| Empty image or missing second frame | Confirm that the intended render target updated. In [Godot 4.5](https://docs.godotengine.org/en/4.5/classes/class_subviewport.html), an offscreen SubViewport defaults to updating when visible. Check its update policy during automated runs. |
+| Two red frames after the color change | Compare simulation and capture times to find a stale frame. Verify the active camera. |
+| The saved image is blue but the evaluator reports red | Inspect the exact input sent to the evaluator, including cropping, scaling and color conversion. |
 
-For a gameplay claim, keep the action and the state transition alongside the frames. A painting mounted on a wall can be evaluated from one view. A pickup needs evidence before and after contact, including whether the inventory changed. For choosing what the reviewer sees, use the [visual feedback experiments](visual-feedback.md).
+Remove the marker before judging appearance. For a pickup, retain the input, images before and after contact, and the inventory change. See [visual feedback experiments](visual-feedback.md) for ways to measure which frames reached the reviewer.
 
 ## Reading the evidence
 
-When a model scores a crop or a compressed clip, keep enough information to trace it back to the original observation. Record the original frame time, crop rectangle, orientation, display transform and game build. For segmentation or depth, state whether labels came from engine state or model inference. Preserve empty frames and missed captures in the sampling record.
+Keep two synchronized records. The first contains only what the agent saw. The second may include debug views, object IDs and engine state for independent review. Mark depth and segmentation data as engine outputs or model estimates.
 
-Keep two versions of any trajectory used to explain a result. One contains the full observations available to an independent reviewer. The other contains exactly what the evaluated agent saw. A debug camera or an object identifier available only to the reviewer can explain a decision without being a valid input to the policy.
+For each derived image, retain the source timestamp, build, crop rectangle, orientation and display transform. Keep missing and empty frames in the log. Excluding them can hide exactly when capture failed.
+
+## Trace a late color change through three clocks
+
+Set the square to blue at simulation step 120 and keep it blue. Record one line per capture attempt, including a visible step number drawn into the test image. The following exercise assumes a fixed 60 Hz simulation. The capture index counts attempts, while the visible number comes from the rendered content.
+
+| Capture index | Simulation step at request | Step visible in the saved image | Color |
+| --- | --- | --- | --- |
+| 40 | 119 | 119 | Red |
+| 41 | 120 | 119 | Red |
+| 42 | 121 | 120 | Blue |
+| 43 | 122 | Missing | Unknown |
+
+At request 41 the saved image is one simulation step old, about 16.7 ms of simulation time. The first saved blue sample occurs at request 42. The missing fourth image leaves persistence unverified. This log cannot establish wall-clock input latency, which also depends on scheduling, presentation and the display.
+
+In Godot 4.5, [RenderingServer's frame_post_draw signal](https://docs.godotengine.org/en/4.5/classes/class_renderingserver.html) fires after it has updated the viewports for a frame. Compare captures taken at that signal with the original captures. Verify that the test viewport was scheduled to update. If the raw image is correct and the recorded video is late, inspect the video timeline separately.
+
+For a short local recording, use [FFprobe's frame output](https://ffmpeg.org/ffprobe.html) to list the first video stream's frame timestamps in seconds.
+
+```sh
+ffprobe -v error -select_streams v:0 -show_frames \
+  -show_entries frame=pts_time -of csv=p=0 capture.mp4
+```
+
+Match each presentation timestamp to the visible step number in its decoded frame. Preserve missing timestamps as unknown. [FFmpeg's fps filter](https://ffmpeg.org/ffmpeg-filters.html#fps-1) can duplicate or drop frames when converting to a constant rate, so an encoded frame index cannot recover the original simulation step on its own.
 
 ## Visual observation and artifact fidelity
 
 ### OpenCV motion and tracking
 
-Classical image alignment and sparse/dense optical-flow building blocks.
-
-- **Documented surface and proposed use:** calcOpticalFlowPyrLK returns tracked points/status/errors; calcOpticalFlowFarneback computes dense flow. Proposed contract records frame pair IDs, pixel coordinates, resize map and elapsed time.
-- **Limits:** Flow is inferred image displacement, not authoritative object/world velocity; occlusion and camera motion require separate treatment.
-- **Source terms:** License not checked in these API pages.
-- **Primary sources:** [OpenCV tracking](https://docs.opencv.org/4.13.0/dc/d6b/group__video__track.html)
+Use [OpenCV tracking](https://docs.opencv.org/4.13.0/dc/d6b/group__video__track.html) to estimate motion between two images. `calcOpticalFlowPyrLK` returns tracked points, status and errors. `calcOpticalFlowFarneback` estimates dense flow. Record both frame IDs, pixel coordinates, resize mapping and elapsed time. Check camera motion and occlusion before attributing image displacement to an object.
 
 ### OpenCV calibration and geometry
 
-Projection/calibration vocabulary and tools for cross-camera evidence.
-
-- **Documented surface and proposed use:** Use calibration/solvePnP/projectPoints only with explicit intrinsics, distortion and world-to-camera transform. Proposed adapter propagates crop/scale into intrinsics.
-- **Limits:** Inferred calibration is distinct from engine-provided matrices; reject missing conventions rather than silently treating matrices as interchangeable.
-- **Source terms:** License not checked in this API page.
-- **Primary sources:** [OpenCV calibration](https://docs.opencv.org/4.13.0/d9/d0c/group__calib3d.html)
+When projecting points between views, record camera intrinsics, distortion and the world-to-camera transform. Adjust intrinsics after cropping or resizing. Keep inferred calibration separate from engine matrices. If coordinate conventions are missing, pause the comparison. The review covered [OpenCV calibration](https://docs.opencv.org/4.13.0/d9/d0c/group__calib3d.html) and tracking APIs without verifying their licenses.
 
 ### PySceneDetect
 
-Shot-boundary detection and representative-frame extraction.
+Shot-boundary detection and representative-frame extraction. Headless package is documented; splitting requires FFmpeg or mkvmerge. Use detect-content/detect-adaptive then list-scenes/save-images.
 
-- **Documented surface and proposed use:** Headless package is documented; splitting requires FFmpeg or mkvmerge. Use detect-content/detect-adaptive then list-scenes/save-images.
-- **Limits:** Shot boundaries are visual-change proposals, not guaranteed game events. Record detector parameters and original timestamps.
-- **Source terms:** License not checked in opened documentation.
-- **Primary sources:** [PySceneDetect documentation](https://www.scenedetect.com/docs/latest/)
+**Limitations.** Shot boundaries are visual-change proposals, not guaranteed game events. Record detector parameters and original timestamps.
+
+[PySceneDetect documentation](https://www.scenedetect.com/docs/latest/) · License not checked in opened documentation.
 
 ### Pixelmatch
 
-Small pixel-difference baseline for deterministic screenshot regressions.
+Small pixel-difference baseline for deterministic screenshot regressions. Node/browser typed-array interface; PNG CLI. Normalize viewport and capture conditions before comparison.
 
-- **Documented surface and proposed use:** Node/browser typed-array interface; PNG CLI. Normalize viewport and capture conditions before comparison.
-- **Limits:** Threshold is per-pixel perceptual difference, not allowed fraction of mismatched pixels. Anti-alias exclusion changes failure sensitivity.
-- **Source terms:** ISC as displayed by upstream repository.
-- **Primary sources:** [Pixelmatch README](https://github.com/mapbox/pixelmatch)
+**Limitations.** Threshold is per-pixel perceptual difference, not allowed fraction of mismatched pixels. Anti-alias exclusion changes failure sensitivity.
+
+[Pixelmatch README](https://github.com/mapbox/pixelmatch) · ISC as displayed by upstream repository.
 
 ### OpenImageIO / oiiotool
 
-Production image metadata, conversion and numerical difference operations.
+Production image metadata, conversion and numerical difference operations. Use oiiotool inputA inputB --diff and --absdiff for diagnostics; keep channel names, data type and color interpretation in artifacts.
 
-- **Documented surface and proposed use:** Use oiiotool inputA inputB --diff and --absdiff for diagnostics; keep channel names, data type and color interpretation in artifacts.
-- **Limits:** A passing image diff does not establish functional equivalence; thresholds and color normalization are experiment inputs.
-- **Source terms:** Current upstream original code Apache-2.0; third-party components differ; documentation CC-BY-4.0.
-- **Primary sources:** [oiiotool manual](https://openimageio.readthedocs.io/en/latest/oiiotool.html); [OpenImageIO README](https://github.com/AcademySoftwareFoundation/OpenImageIO)
+**Limitations.** A passing image diff does not establish functional equivalence; thresholds and color normalization are experiment inputs.
+
+[oiiotool manual](https://openimageio.readthedocs.io/en/latest/oiiotool.html); [OpenImageIO README](https://github.com/AcademySoftwareFoundation/OpenImageIO) · Current upstream original code Apache-2.0; third-party components differ; documentation CC-BY-4.0.
 
 ### Engine frame readback and capture ownership
 
@@ -221,21 +236,19 @@ The batch visibility relaxation applies only after earlier accessibility, frustu
 
 ### OpenColorIO
 
-Shared color-management configuration for evidence comparison.
+Shared color-management configuration for evidence comparison. Proposed use: hash the exact color configuration and transform/view choice with every processed observation.
 
-- **Documented surface and proposed use:** Proposed use: hash the exact color configuration and transform/view choice with every processed observation.
-- **Limits:** Color conversion does not recover clipped/highlight information; unspecified source color interpretation remains unknown.
-- **Source terms:** BSD-3-Clause shown by upstream repository.
-- **Primary sources:** [OpenColorIO README](https://github.com/AcademySoftwareFoundation/OpenColorIO)
+**Limitations.** Color conversion does not recover clipped/highlight information; unspecified source color interpretation remains unknown.
+
+[OpenColorIO README](https://github.com/AcademySoftwareFoundation/OpenColorIO) · BSD-3-Clause shown by upstream repository.
 
 ### LPIPS / PerceptualSimilarity
 
-Learned perceptual distance as a secondary visual-regression signal.
+Learned perceptual distance as a secondary visual-regression signal. PyTorch API; RGB tensors normalized to [-1,1]. Record network variant/checkpoint and input preprocessing.
 
-- **Documented surface and proposed use:** PyTorch API; RGB tensors normalized to [-1,1]. Record network variant/checkpoint and input preprocessing.
-- **Limits:** Do not use perceptual similarity alone as task-success reward; small contact/UI errors may be consequential despite low aggregate distance.
-- **Source terms:** BSD-2-Clause repository; audit model/data rights separately before redistribution.
-- **Primary sources:** [LPIPS README](https://github.com/richzhang/PerceptualSimilarity)
+**Limitations.** Do not use perceptual similarity alone as task-success reward; small contact/UI errors may be consequential despite low aggregate distance.
+
+[LPIPS README](https://github.com/richzhang/PerceptualSimilarity) · BSD-2-Clause repository; audit model/data rights separately before redistribution.
 
 ### FLIP: display-aware render differences
 
@@ -282,12 +295,11 @@ Inspected repository code is BSD-3-Clause; bundled TinyEXR and stb have separate
 
 ### SAM 2
 
-Promptable image masks and temporally propagated video masklets.
+Promptable image masks and temporally propagated video masklets. SAM2ImagePredictor and video predictor; Python >=3.10, torch >=2.5.1, torchvision >=0.20.1 documented. GPU examples; optional CUDA extension affects some postprocessing.
 
-- **Documented surface and proposed use:** SAM2ImagePredictor and video predictor; Python >=3.10, torch >=2.5.1, torchvision >=0.20.1 documented. GPU examples; optional CUDA extension affects some postprocessing.
-- **Limits:** Predicted masks are inferred evidence, not engine object IDs. Track prompt history, checkpoint, frame indices and inference-state resets.
-- **Source terms:** Model checkpoints/training/demo Apache-2.0; optional third-party code/fonts have separate terms.
-- **Primary sources:** [SAM 2 README](https://github.com/facebookresearch/sam2)
+**Limitations.** Predicted masks are inferred evidence, not engine object IDs. Track prompt history, checkpoint, frame indices and inference-state resets.
+
+[SAM 2 README](https://github.com/facebookresearch/sam2) · Model checkpoints/training/demo Apache-2.0; optional third-party code/fonts have separate terms.
 
 #### SAM 2 temporal mask-state contract
 
@@ -339,189 +351,169 @@ This contract distinguishes a correction within one clip from replacement eviden
 
 ### CoTracker3
 
-Point trajectories and visibility estimates for temporal diagnosis.
+Point trajectories and visibility estimates for temporal diagnosis. Offline and online interfaces; example video shape B,T,C,H,W and tracks B,T,N,2. GPU strongly recommended; online mode uses less memory.
 
-- **Documented surface and proposed use:** Offline and online interfaces; example video shape B,T,C,H,W and tracks B,T,N,2. GPU strongly recommended; online mode uses less memory.
-- **Limits:** Not automatic commercial eligibility. Visibility and trajectory identities are model estimates; preserve source frame mapping.
-- **Source terms:** Majority CC-BY-NC; included components have separate MIT/Apache terms.
-- **Primary sources:** [CoTracker README](https://github.com/facebookresearch/co-tracker)
+**Limitations.** Not automatic commercial eligibility. Visibility and trajectory identities are model estimates; preserve source frame mapping.
+
+[CoTracker README](https://github.com/facebookresearch/co-tracker) · Majority CC-BY-NC; included components have separate MIT/Apache terms.
 
 ### Depth Anything V2
 
-Monocular relative-depth inference for visual reasoning.
+Monocular relative-depth inference for visual reasoning. infer_image returns HxW NumPy depth; example selects CUDA, MPS or CPU. Main pretrained models estimate relative depth; metric variants are distinct.
 
-- **Documented surface and proposed use:** infer_image returns HxW NumPy depth; example selects CUDA, MPS or CPU. Main pretrained models estimate relative depth; metric variants are distinct.
-- **Limits:** Relative prediction must never be labeled engine metric depth. Record checkpoint, scale convention and resize transformations.
-- **Source terms:** Small Apache-2.0; Base/Large/Giant CC-BY-NC-4.0 according to README.
-- **Primary sources:** [Depth Anything V2 README](https://github.com/DepthAnything/Depth-Anything-V2)
+**Limitations.** Relative prediction must never be labeled engine metric depth. Record checkpoint, scale convention and resize transformations.
+
+[Depth Anything V2 README](https://github.com/DepthAnything/Depth-Anything-V2) · Small Apache-2.0; Base/Large/Giant CC-BY-NC-4.0 according to README.
 
 ### Open3D
 
-3D geometry inspection, alignment and visualization support.
+3D geometry inspection, alignment and visualization support. C++/Python APIs; CPU wheel available on Linux x86_64, GPU acceleration for core operations. Rendering backend availability needs separate probe.
 
-- **Documented surface and proposed use:** C++/Python APIs; CPU wheel available on Linux x86_64, GPU acceleration for core operations. Rendering backend availability needs separate probe.
-- **Limits:** Do not infer all visualization works headlessly from CPU processing support. Asset units and camera/depth conventions still need explicit contracts.
-- **Source terms:** License not checked in retrieved feature excerpt.
-- **Primary sources:** [Open3D README](https://github.com/isl-org/Open3D)
+**Limitations.** Do not infer all visualization works headlessly from CPU processing support. Asset units and camera/depth conventions still need explicit contracts.
+
+[Open3D README](https://github.com/isl-org/Open3D) · License not checked in retrieved feature excerpt.
 
 ### TAP / TAPIR / TAP-Vid
 
-Point-tracking models and benchmark with explicit coordinate semantics.
+Point-tracking models and benchmark with explicit coordinate semantics. Pin exact algorithm/checkpoint. Dataset normalized raster coordinates and code raster coordinates differ; 2D typically (x,y), time-bearing query coordinates (t,y,x).
 
-- **Documented surface and proposed use:** Pin exact algorithm/checkpoint. Dataset normalized raster coordinates and code raster coordinates differ; 2D typically (x,y), time-bearing query coordinates (t,y,x).
-- **Limits:** Frame coordinates are not seconds. Benchmark point annotations do not imply correct 3D contact or engine object identity.
-- **Source terms:** Software/checkpoints Apache-2.0 except separately licensed TAPVid-3D; dataset/source-video terms vary.
-- **Primary sources:** [Tracking Any Point README](https://github.com/google-deepmind/tapnet)
+**Limitations.** Frame coordinates are not seconds. Benchmark point annotations do not imply correct 3D contact or engine object identity.
+
+[Tracking Any Point README](https://github.com/google-deepmind/tapnet) · Software/checkpoints Apache-2.0 except separately licensed TAPVid-3D; dataset/source-video terms vary.
 
 ## Frame, graphics and simulation diagnostics
 
 ### RenderDoc
 
-Frame-capture graphics debugger for diagnosing rendering failures.
+Frame-capture graphics debugger for diagnosing rendering failures. Upstream includes renderdoccmd; supported capture/replay target and driver must be probed. The later [diagnostic contract review](../production/debugging.md) inspects versioned capture and replay interfaces; no adapter was executed.
 
-- **Documented surface and proposed use:** Upstream includes renderdoccmd; supported capture/replay target and driver must be probed. The later [diagnostic contract review](../production/debugging.md) inspects versioned capture and replay interfaces; no adapter was executed.
-- **Limits:** No Metal support in upstream support matrix. Intended for own programs; capturing own Unreal/Unity projects is supported. Replay is not full gameplay-state restoration.
-- **Source terms:** MIT.
-- **Primary sources:** [RenderDoc README](https://github.com/baldurk/renderdoc)
+**Limitations.** No Metal support in upstream support matrix. Intended for own programs; capturing own Unreal/Unity projects is supported. Replay is not full gameplay-state restoration.
+
+[RenderDoc README](https://github.com/baldurk/renderdoc) · MIT.
 
 ### Tracy profiler
 
-Correlates performance traces with instrumented frames.
+Correlates performance traces with instrumented frames. CPU instrumentation and multiple GPU APIs; upstream includes capture and csvexport tools. Capture and screenshot production add workload to measure.
 
-- **Documented surface and proposed use:** CPU instrumentation and multiple GPU APIs; upstream includes capture and csvexport tools. Capture and screenshot production add workload to measure.
-- **Limits:** Instrumented timing is not equivalent to an uninstrumented benchmark. Align frame markers and screenshot timestamps with game evidence.
-- **Source terms:** License file exists; exact terms not checked.
-- **Primary sources:** [Tracy README](https://github.com/wolfpld/tracy)
+**Limitations.** Instrumented timing is not equivalent to an uninstrumented benchmark. Align frame markers and screenshot timestamps with game evidence.
+
+[Tracy README](https://github.com/wolfpld/tracy) · License file exists; exact terms not checked.
 
 ### NVIDIA Nsight Graphics
 
-NVIDIA rendering-performance and shader/ray-tracing diagnosis.
+NVIDIA rendering-performance and shader/ray-tracing diagnosis. NVIDIA-platform GPU profiling/debugging; inspect exact device/driver/platform requirements before scheduling. The later [diagnostic contract review](../production/debugging.md) covers documented SDK/CLI artifact readiness; no automation was executed.
 
-- **Documented surface and proposed use:** NVIDIA-platform GPU profiling/debugging; inspect exact device/driver/platform requirements before scheduling. The later [diagnostic contract review](../production/debugging.md) covers documented SDK/CLI artifact readiness; no automation was executed.
-- **Limits:** Hardware-specific counters are not portable metrics; no GameMap runtime integration verified.
-- **Source terms:** Vendor license; detailed terms not reviewed.
-- **Primary sources:** [NVIDIA Nsight Graphics](https://developer.nvidia.com/nsight-graphics)
+**Limitations.** Hardware-specific counters are not portable metrics; no GameMap runtime integration verified.
+
+[NVIDIA Nsight Graphics](https://developer.nvidia.com/nsight-graphics) · Vendor license; detailed terms not reviewed.
 
 ### PresentMon
 
-Windows frame timing capture with console CSV output and service API.
+Windows frame timing capture with console CSV output and service API. ETW-derived CPU/GPU/display durations and latencies; permissions must satisfy documented trace-session access.
 
-- **Documented surface and proposed use:** ETW-derived CPU/GPU/display durations and latencies; permissions must satisfy documented trace-session access.
-- **Limits:** OpenGL/Vulkan have less instrumentation; hardware-accelerated GPU scheduling can reduce timing accuracy. Do not silently change system settings to improve measurements.
-- **Source terms:** MIT.
-- **Primary sources:** [PresentMon README](https://github.com/GameTechDev/PresentMon)
+**Limitations.** OpenGL/Vulkan have less instrumentation; hardware-accelerated GPU scheduling can reduce timing accuracy. Do not silently change system settings to improve measurements.
+
+[PresentMon README](https://github.com/GameTechDev/PresentMon) · MIT.
 
 ### Radeon GPU Profiler
 
-AMD-specific GPU timing, wavefront and barrier diagnosis.
+AMD-specific GPU timing, wavefront and barrier diagnosis. Current documented graphics APIs: D3D12 and Vulkan; Windows 11 and Ubuntu 24.04 (Vulkan only); supported AMD hardware list must be checked against worker.
 
-- **Documented surface and proposed use:** Current documented graphics APIs: D3D12 and Vulkan; Windows 11 and Ubuntu 24.04 (Vulkan only); supported AMD hardware list must be checked against worker.
-- **Limits:** Hardware-specific profiling requires driver/device match; wall time and GPU counters are distinct measurements.
-- **Source terms:** Vendor terms not checked.
-- **Primary sources:** [AMD Radeon GPU Profiler](https://gpuopen.com/rgp/)
+**Limitations.** Hardware-specific profiling requires driver/device match; wall time and GPU counters are distinct measurements.
+
+[AMD Radeon GPU Profiler](https://gpuopen.com/rgp/) · Vendor terms not checked.
 
 ### GFXReconstruct
 
-Graphics-command capture/replay plus structured trace conversion.
+Graphics-command capture/replay plus structured trace conversion. Vulkan capture layer, D3D12 capture libraries; replay/info/extract/convert tools. Proposed use: attach capture hashes and driver IDs to failures.
 
-- **Documented surface and proposed use:** Vulkan capture layer, D3D12 capture libraries; replay/info/extract/convert tools. Proposed use: attach capture hashes and driver IDs to failures.
-- **Limits:** Supported-platform table assumes same platform/driver replay; cross-platform replay generally unsupported. OpenXR is experimental. Capture does not preserve whole gameplay state.
-- **Source terms:** MIT.
-- **Primary sources:** [GFXReconstruct README](https://github.com/LunarG/gfxreconstruct)
+**Limitations.** Supported-platform table assumes same platform/driver replay; cross-platform replay generally unsupported. OpenXR is experimental. Capture does not preserve whole gameplay state.
+
+[GFXReconstruct README](https://github.com/LunarG/gfxreconstruct) · MIT.
 
 ### SPIRV-Tools
 
-Shader binary validation, optimization and failure reduction primitives.
+Shader binary validation, optimization and failure reduction primitives. spirv-val validates binary SPIR-V; spirv-opt applies passes; spirv-reduce uses a user-supplied interestingness predicate.
 
-- **Documented surface and proposed use:** spirv-val validates binary SPIR-V; spirv-opt applies passes; spirv-reduce uses a user-supplied interestingness predicate.
-- **Limits:** Validator is explicitly incomplete; validation success is not proof of correct shading. Optimization benefit must be measured.
-- **Source terms:** Exact license not checked in inspected excerpt.
-- **Primary sources:** [SPIRV-Tools README](https://github.com/KhronosGroup/SPIRV-Tools)
+**Limitations.** Validator is explicitly incomplete; validation success is not proof of correct shading. Optimization benefit must be measured.
+
+[SPIRV-Tools README](https://github.com/KhronosGroup/SPIRV-Tools) · Exact license not checked in inspected excerpt.
 
 ### Vulkan Validation Layers
 
-Development-time Vulkan API misuse diagnostics.
+Development-time Vulkan API misuse diagnostics. Enable through Vulkan Configurator or process environment; record layer/settings/SDK revision and collect messages.
 
-- **Documented surface and proposed use:** Enable through Vulkan Configurator or process environment; record layer/settings/SDK revision and collect messages.
-- **Limits:** API validation is not visual correctness. GPU-assisted/synchronization validation are configurable; instrumentation can perturb performance.
-- **Source terms:** Upstream describes Apache-style Khronos license; full license inventory requires review.
-- **Primary sources:** [Vulkan Validation Layers README](https://github.com/KhronosGroup/Vulkan-ValidationLayers)
+**Limitations.** API validation is not visual correctness. GPU-assisted/synchronization validation are configurable; instrumentation can perturb performance.
+
+[Vulkan Validation Layers README](https://github.com/KhronosGroup/Vulkan-ValidationLayers) · Upstream describes Apache-style Khronos license; full license inventory requires review.
 
 ### Trimesh
 
-Mesh topology, bounds, volume and distance inspection.
+Mesh topology, bounds, volume and distance inspection. Python 3.10+; use is_watertight, bounds, component split and nearest/signed-distance queries. Optional boolean/viewer backends are separate dependencies.
 
-- **Documented surface and proposed use:** Python 3.10+; use is_watertight, bounds, component split and nearest/signed-distance queries. Optional boolean/viewer backends are separate dependencies.
-- **Limits:** Watertightness is not sufficient for valid rigging/collision/gameplay; open meshes may be intentional. Do not silently repair source assets during inspection.
-- **Source terms:** MIT.
-- **Primary sources:** [Trimesh README](https://github.com/mikedh/trimesh)
+**Limitations.** Watertightness is not sufficient for valid rigging/collision/gameplay; open meshes may be intentional. Do not silently repair source assets during inspection.
+
+[Trimesh README](https://github.com/mikedh/trimesh) · MIT.
 
 ### MuJoCo contact diagnostics
 
-Articulated-physics reference and contact/geometry diagnostic primitives.
+Articulated-physics reference and contact/geometry diagnostic primitives. C API mj_contactForce returns 6D force/torque in contact frame; mj_geomDistance returns signed geometry distance bounded by distmax.
 
-- **Documented surface and proposed use:** C API mj_contactForce returns 6D force/torque in contact frame; mj_geomDistance returns signed geometry distance bounded by distmax.
-- **Limits:** Requires a MuJoCo model; cannot claim to validate Unreal/Unity physics without conversion and equivalence tests. Legacy CCD distance caveat documented.
-- **Source terms:** Source Apache-2.0; docs/media CC-BY-4.0.
-- **Primary sources:** [MuJoCo API](https://mujoco.readthedocs.io/en/stable/APIreference/APIfunctions.html); [MuJoCo README](https://github.com/google-deepmind/mujoco)
+**Limitations.** Requires a MuJoCo model; cannot claim to validate Unreal/Unity physics without conversion and equivalence tests. Legacy CCD distance caveat documented.
+
+[MuJoCo API](https://mujoco.readthedocs.io/en/stable/APIreference/APIfunctions.html); [MuJoCo README](https://github.com/google-deepmind/mujoco) · Source Apache-2.0; docs/media CC-BY-4.0.
 
 ## Video and creation research
 
 ### VBench
 
-Decomposed video-generation quality metrics as auxiliary diagnostics.
+Decomposed video-generation quality metrics as auxiliary diagnostics. CLI supports selected custom-input dimensions such as subject/background consistency and motion smoothness. Dependency/GPU requirements vary by metric.
 
-- **Documented surface and proposed use:** CLI supports selected custom-input dimensions such as subject/background consistency and motion smoothness. Dependency/GPU requirements vary by metric.
-- **Limits:** Generated-video quality benchmark, not game-physics validator. Custom input supports a subset of standard dimensions; smoothness alone can reward inactivity.
-- **Source terms:** Repository Apache-2.0; dependencies/checkpoints need separate audit.
-- **Primary sources:** [VBench README](https://github.com/Vchitect/VBench)
+**Limitations.** Generated-video quality benchmark, not game-physics validator. Custom input supports a subset of standard dimensions; smoothness alone can reward inactivity.
+
+[VBench README](https://github.com/Vchitect/VBench) · Repository Apache-2.0; dependencies/checkpoints need separate audit.
 
 ### Video-MME-v2
 
-Diagnostic hierarchy for video retrieval, temporal understanding and reasoning.
+Diagnostic hierarchy for video retrieval, temporal understanding and reasoning. Official repository documents standalone Transformers evaluation with frame extraction/cache, subtitles and scoring.
 
-- **Documented surface and proposed use:** Official repository documents standalone Transformers evaluation with frame extraction/cache, subtitles and scoring.
-- **Limits:** Video QA does not certify game completion. Subtitle/audio access changes information conditions and must be locked per experiment.
-- **Source terms:** Dataset/video/code licenses not checked; verify separately.
-- **Primary sources:** [Video-MME-v2 paper](https://arxiv.org/abs/2604.05015); [Video-MME-v2 README](https://github.com/MME-Benchmarks/Video-MME-v2)
+**Limitations.** Video QA does not certify game completion. Subtitle/audio access changes information conditions and must be locked per experiment.
+
+[Video-MME-v2 paper](https://arxiv.org/abs/2604.05015); [Video-MME-v2 README](https://github.com/MME-Benchmarks/Video-MME-v2) · Dataset/video/code licenses not checked; verify separately.
 
 ### DreamGarden
 
-Human-steerable game-environment creation assistant in Unreal Engine.
+Human-steerable game-environment creation assistant in Unreal Engine. Hierarchical planner distributes implementation to specialized modules; inspect implementation/version before executable promotion.
 
-- **Documented surface and proposed use:** Hierarchical planner distributes implementation to specialized modules; inspect implementation/version before executable promotion.
-- **Limits:** Creation study, not merely gameplay. Human feedback/intervention is part of the system; do not compare to fully autonomous baseline without counting it.
-- **Source terms:** Paper/code/engine licenses not checked.
-- **Primary sources:** [DreamGarden paper](https://arxiv.org/abs/2410.01791)
+**Limitations.** Creation study, not merely gameplay. Human feedback/intervention is part of the system; do not compare to fully autonomous baseline without counting it.
+
+[DreamGarden paper](https://arxiv.org/abs/2410.01791) · Paper/code/engine licenses not checked.
 
 ### Game-Creation-Agents (GCA)
 
-Recent full browser-game production pipeline with build-linked verification and bounded repair.
+Recent full browser-game production pipeline with build-linked verification and bounded repair. Requires Python 3.11+, Node20+, Playwright/Chromium, FFmpeg, Claude Code and generation/VLM service credentials. No setup performed.
 
-- **Documented surface and proposed use:** Requires Python 3.11+, Node20+, Playwright/Chromium, FFmpeg, Claude Code and generation/VLM service credentials. No setup performed.
-- **Limits:** Preprint published 2026-10-12, unreplicated here. Browser Phaser scope, not AAA validation. Paper reports visual-evidence citation caveat; not superior on every automatic dimension.
-- **Source terms:** Apache-2.0 repository with third-party exceptions; optional RMBG-2.0 is noncommercial and not enabled/bundled by default.
-- **Primary sources:** [GCA paper abstract](https://arxiv.org/abs/2610.16776); [GCA full paper](https://arxiv.org/html/2610.16776v1); [GCA README](https://github.com/Tencent/Game-Creation-Agents)
+**Limitations.** Preprint published 2026-10-12, unreplicated here. Browser Phaser scope, not AAA validation. Paper reports visual-evidence citation caveat; not superior on every automatic dimension.
+
+[GCA paper abstract](https://arxiv.org/abs/2610.16776); [GCA full paper](https://arxiv.org/html/2610.16776v1); [GCA README](https://github.com/Tencent/Game-Creation-Agents) · Apache-2.0 repository with third-party exceptions; optional RMBG-2.0 is noncommercial and not enabled/bundled by default.
 
 ### WorldGUI
 
-Varied-initial-state GUI evaluation and critique-loop research.
+Varied-initial-state GUI evaluation and critique-loop research. Transfer hypothesis: vary editor startup/dialog/selection states when testing GUI-only game-production workflows.
 
-- **Documented surface and proposed use:** Transfer hypothesis: vary editor startup/dialog/selection states when testing GUI-only game-production workflows.
-- **Limits:** Desktop benchmark, not game creation evidence. Initial-state robustness must be measured independently of visual grounding accuracy.
-- **Source terms:** Paper/code/data licenses not checked.
-- **Primary sources:** [WorldGUI paper](https://arxiv.org/abs/2502.08047)
+**Limitations.** Desktop benchmark, not game creation evidence. Initial-state robustness must be measured independently of visual grounding accuracy.
+
+[WorldGUI paper](https://arxiv.org/abs/2502.08047) · Paper/code/data licenses not checked.
 
 ## Agent interfaces, memory and optimization
 
 ### pi coding-agent extensions
 
-Extensible baseline for loading GameMap tools and observation/context policies.
+Extensible baseline for loading GameMap tools and observation/context policies. Proposed integration: tool registration, event hooks, explicit evidence recorder. Preserve loading order and version.
 
-- **Documented surface and proposed use:** Proposed integration: tool registration, event hooks, explicit evidence recorder. Preserve loading order and version.
-- **Limits:** Nested tool results do not automatically create transcript entries; the calling tool can report them. Persist full evidence elsewhere. Sibling calls may run concurrently; mutable engine sessions require serialization.
-- **Source terms:** MIT repository.
-- **Primary sources:** [pi extensions](https://github.com/earendil-works/pi/blob/482c1381a00d8d00bc81697e4a980c593db6803e/packages/coding-agent/docs/extensions.md); [pi repository](https://github.com/earendil-works/pi)
+**Limitations.** Nested tool results do not automatically create transcript entries; the calling tool can report them. Persist full evidence elsewhere. Sibling calls may run concurrently; mutable engine sessions require serialization.
+
+[pi extensions](https://github.com/earendil-works/pi/blob/482c1381a00d8d00bc81697e4a980c593db6803e/packages/coding-agent/docs/extensions.md); [pi repository](https://github.com/earendil-works/pi) · MIT repository.
 
 #### Pi evidence lifecycle and interrupted execution
 
@@ -573,21 +565,19 @@ Unknowns: actual engine cancellation/transaction semantics, service idempotency,
 
 ### GEPA adapter and optimizer
 
-Reflective evolution over named textual candidate components.
+Reflective evolution over named textual candidate components. Domain adapter implements evaluate and make_reflective_dataset; optional proposal logic. Candidate maps component names to text.
 
-- **Documented surface and proposed use:** Domain adapter implements evaluate and make_reflective_dataset; optional proposal logic. Candidate maps component names to text.
-- **Limits:** GameMap must build executable policies and independent evaluator. Rich visual artifacts need deliberate reflection-packet conversion; benchmark gains are not game-production evidence. See [execution-control boundaries](../evaluation/benchmarks.md#gepa-execution-controls-counts-caches-and-resumed-evidence) for proposal counts, budget admission, cost tracking, cache identity and resumed scores. See [composition and accounting](../evaluation/benchmarks.md#harness-composition-and-evaluation-accounting) for coupled components, whole-text merges and execution-path counter differences.
-- **Source terms:** MIT repository.
-- **Primary sources:** [GEPA adapter protocol](https://github.com/gepa-ai/gepa/blob/f1cfdee2856e9dc4b5b4dc5cc2e391d0aa20d819/src/gepa/core/adapter.py); [GEPA repository](https://github.com/gepa-ai/gepa); [GEPA paper](https://arxiv.org/abs/2507.19457)
+**Limitations.** GameMap must build executable policies and independent evaluator. Rich visual artifacts need deliberate reflection-packet conversion; benchmark gains are not game-production evidence. See [execution-control boundaries](../evaluation/benchmarks.md#gepa-execution-controls-counts-caches-and-resumed-evidence) for proposal counts, budget admission, cost tracking, cache identity and resumed scores. See [composition and accounting](../evaluation/benchmarks.md#harness-composition-and-evaluation-accounting) for coupled components, whole-text merges and execution-path counter differences.
+
+[GEPA adapter protocol](https://github.com/gepa-ai/gepa/blob/f1cfdee2856e9dc4b5b4dc5cc2e391d0aa20d819/src/gepa/core/adapter.py); [GEPA repository](https://github.com/gepa-ai/gepa); [GEPA paper](https://arxiv.org/abs/2507.19457) · MIT repository.
 
 ### Meta-Harness
 
-Outer-loop search over code controlling model information access.
+Outer-loop search over code controlling model information access. Use onboarding to specify task, mutable boundary, interface, evaluation splits, baseline, budget and evidence.
 
-- **Documented surface and proposed use:** Use onboarding to specify task, mutable boundary, interface, evaluation splits, baseline, budget and evidence.
-- **Limits:** General harness optimization evidence; transfer to game production remains untested. Do not expose final test data/results through persistent memory. The [classification implementation audit](../evaluation/benchmarks.md#harness-composition-and-evaluation-accounting) narrows import validation, dataset/seed coverage and character-based cost interpretation.
-- **Source terms:** MIT upstream repository.
-- **Primary sources:** [Meta-Harness onboarding](https://github.com/stanford-iris-lab/meta-harness/blob/8123ccabe2b19fa1123090b2e5f1bacc20963ce8/ONBOARDING.md); [Meta-Harness repository](https://github.com/stanford-iris-lab/meta-harness); [Meta-Harness paper](https://arxiv.org/abs/2603.28052)
+**Limitations.** General harness optimization evidence; transfer to game production remains untested. Do not expose final test data/results through persistent memory. The [classification implementation audit](../evaluation/benchmarks.md#harness-composition-and-evaluation-accounting) narrows import validation, dataset/seed coverage and character-based cost interpretation.
+
+[Meta-Harness onboarding](https://github.com/stanford-iris-lab/meta-harness/blob/8123ccabe2b19fa1123090b2e5f1bacc20963ce8/ONBOARDING.md); [Meta-Harness repository](https://github.com/stanford-iris-lab/meta-harness); [Meta-Harness paper](https://arxiv.org/abs/2603.28052) · MIT upstream repository.
 
 ### DiscoveryRSI: preserve the hypothesis through task compilation
 
@@ -601,21 +591,19 @@ Outer-loop search over code controlling model information access.
 
 ### SWE-agent ACI research
 
-Evidence that agent-facing tool/interface design is an optimization variable.
+Evidence that agent-facing tool/interface design is an optimization variable. GameMap hypothesis: domain-specific inspect/edit/test tools outperform raw editor scripting under matched permissions and budgets.
 
-- **Documented surface and proposed use:** GameMap hypothesis: domain-specific inspect/edit/test tools outperform raw editor scripting under matched permissions and budgets.
-- **Limits:** Software-engineering benchmark evidence does not validate visual production or engine-state reasoning.
-- **Source terms:** Paper/code licenses should be checked independently before reuse.
-- **Primary sources:** [SWE-agent paper](https://arxiv.org/abs/2405.15793); [SWE-agent implementation](https://github.com/SWE-agent/SWE-agent)
+**Limitations.** Software-engineering benchmark evidence does not validate visual production or engine-state reasoning.
+
+[SWE-agent paper](https://arxiv.org/abs/2405.15793); [SWE-agent implementation](https://github.com/SWE-agent/SWE-agent) · Paper/code licenses should be checked independently before reuse.
 
 ### Voyager
 
-Executable skill memory and iterative environment-feedback learning in Minecraft.
+Executable skill memory and iterative environment-feedback learning in Minecraft. Transfer hypothesis: retrieve versioned validated tool compositions as reusable skills; invalidate after environment/API changes.
 
-- **Documented surface and proposed use:** Transfer hypothesis: retrieve versioned validated tool compositions as reusable skills; invalidate after environment/API changes.
-- **Limits:** Gameplay learning is not asset-authoring evidence; do not describe its code-skill memory as raw visual memory.
-- **Source terms:** Paper and code rights require separate review.
-- **Primary sources:** [Voyager paper](https://arxiv.org/abs/2305.16291)
+**Limitations.** Gameplay learning is not asset-authoring evidence; do not describe its code-skill memory as raw visual memory.
+
+[Voyager paper](https://arxiv.org/abs/2305.16291) · Paper and code rights require separate review.
 
 ### Minecraft teamwork: adjacent execution-harness evidence
 
@@ -631,78 +619,69 @@ Proposed GameMap adaptation, unimplemented: declare observation privileges, memo
 
 ### Reflexion
 
-Episodic textual reflection as a non-weight-update adaptation baseline.
+Episodic textual reflection as a non-weight-update adaptation baseline. Transfer hypothesis: bounded failure lessons with links to original evidence and separate train/test memory.
 
-- **Documented surface and proposed use:** Transfer hypothesis: bounded failure lessons with links to original evidence and separate train/test memory.
-- **Limits:** Verbal feedback can be wrong; preserve observations and evaluator evidence rather than overwriting them with summaries.
-- **Source terms:** Paper/code rights not checked.
-- **Primary sources:** [Reflexion paper](https://arxiv.org/abs/2303.11366)
+**Limitations.** Verbal feedback can be wrong; preserve observations and evaluator evidence rather than overwriting them with summaries.
+
+[Reflexion paper](https://arxiv.org/abs/2303.11366) · Paper/code rights not checked.
 
 ### VideoAgent (Fan et al.): memory-augmented
 
-Structured temporal event and object-state memory for video question answering.
+Structured temporal event and object-state memory for video question answering. Transfer hypothesis: object-centric retrieval over episode evidence, with timestamps and model confidence attached.
 
-- **Documented surface and proposed use:** Transfer hypothesis: object-centric retrieval over episode evidence, with timestamps and model confidence attached.
-- **Limits:** Offline video understanding is not causal game-state observation; distinguish from the different Wang et al. VideoAgent paper.
-- **Source terms:** Paper/code rights not checked.
-- **Primary sources:** [VideoAgent: A Memory-augmented Multimodal Agent for Video Understanding](https://arxiv.org/abs/2403.11481)
+**Limitations.** Offline video understanding is not causal game-state observation; distinguish from the different Wang et al. VideoAgent paper.
+
+[VideoAgent: A Memory-augmented Multimodal Agent for Video Understanding](https://arxiv.org/abs/2403.11481) · Paper/code rights not checked.
 
 ### VideoAgent (Wang et al.): long-form
 
-Iterative information selection rather than full-video context loading.
+Iterative information selection rather than full-video context loading. Transfer hypothesis: request additional frames only when diagnosis uncertainty warrants; compare at matched visual-token budgets.
 
-- **Documented surface and proposed use:** Transfer hypothesis: request additional frames only when diagnosis uncertainty warrants; compare at matched visual-token budgets.
-- **Limits:** Paper studies video QA, not engine debugging; reported frame efficiency is not a GameMap result.
-- **Source terms:** Paper/code rights not checked.
-- **Primary sources:** [VideoAgent: Long-form Video Understanding with Large Language Model as Agent](https://arxiv.org/abs/2403.10517)
+**Limitations.** Paper studies video QA, not engine debugging; reported frame efficiency is not a GameMap result.
+
+[VideoAgent: Long-form Video Understanding with Large Language Model as Agent](https://arxiv.org/abs/2403.10517) · Paper/code rights not checked.
 
 ### Cradle / General Computer Control
 
-Screenshot-only observation and keyboard/mouse action comparison condition.
+Screenshot-only observation and keyboard/mouse action comparison condition. Transfer hypothesis: keep screenshot-only and privileged engine-state profiles separate to avoid hidden information advantages.
 
-- **Documented surface and proposed use:** Transfer hypothesis: keep screenshot-only and privileged engine-state profiles separate to avoid hidden information advantages.
-- **Limits:** Game playing and GUI tasks do not establish production correctness. Screenshot access cannot expose all hidden world state.
-- **Source terms:** Paper/code/game licenses require separate review.
-- **Primary sources:** [Cradle paper](https://arxiv.org/abs/2403.03186)
+**Limitations.** Game playing and GUI tasks do not establish production correctness. Screenshot access cannot expose all hidden world state.
+
+[Cradle paper](https://arxiv.org/abs/2403.03186) · Paper/code/game licenses require separate review.
 
 ## Evaluation design
 
 ### Procgen Benchmark
 
-Procedural game environments for evaluating playing-agent generalization.
+Procedural game environments for evaluating playing-agent generalization. start_level and num_levels determine level seeds; gym3 get_state/set_state use byte strings. No GPU used by environment.
 
-- **Documented surface and proposed use:** start_level and num_levels determine level seeds; gym3 get_state/set_state use byte strings. No GPU used by environment.
-- **Limits:** Playing benchmark, not evidence of game creation ability or absence of LLM training contamination. Pin library version; gym reset/render and fork/thread limitations are documented.
-- **Source terms:** MIT code; repository separately lists asset licenses.
-- **Primary sources:** [Procgen Benchmark official documentation](https://github.com/openai/procgen)
+**Limitations.** Playing benchmark, not evidence of game creation ability or absence of LLM training contamination. Pin library version; gym reset/render and fork/thread limitations are documented.
+
+[Procgen Benchmark official documentation](https://github.com/openai/procgen) · MIT code; repository separately lists asset licenses.
 
 ### Crafter
 
-Achievement-oriented survival benchmark for playing agents.
+Achievement-oriented survival benchmark for playing agents. Gym interface exposes 64x64x3 observations and 17 categorical actions; recorder can save stats, video and episodes.
 
-- **Documented surface and proposed use:** Gym interface exposes 64x64x3 observations and 17 categorical actions; recorder can save stats, video and episodes.
-- **Limits:** Achievement progress is not proof of asset authoring or repair ability. Held-out world seeds do not alone demonstrate freedom from model-training contamination.
-- **Source terms:** MIT repository license; inspect asset rights before redistribution.
-- **Primary sources:** [Crafter official documentation](https://github.com/danijar/crafter)
+**Limitations.** Achievement progress is not proof of asset authoring or repair ability. Held-out world seeds do not alone demonstrate freedom from model-training contamination.
+
+[Crafter official documentation](https://github.com/danijar/crafter) · MIT repository license; inspect asset rights before redistribution.
 
 ### rliable
 
-Uncertainty-aware aggregate benchmark analysis.
+Uncertainty-aware aggregate benchmark analysis. Stratified bootstrap intervals, performance profiles, IQM, optimality gap and probability of improvement.
 
-- **Documented surface and proposed use:** Stratified bootstrap intervals, performance profiles, IQM, optimality gap and probability of improvement.
-- **Limits:** Statistical intervals do not remove selection bias, leaked held-out tasks or dependent reruns. Define task/seed sampling units before comparing harness variants.
-- **Source terms:** Apache-2.0.
-- **Primary sources:** [rliable official documentation](https://github.com/google-research/rliable)
+**Limitations.** Statistical intervals do not remove selection bias, leaked held-out tasks or dependent reruns. Define task/seed sampling units before comparing harness variants.
+
+[rliable official documentation](https://github.com/google-research/rliable) · Apache-2.0.
 
 ## Proposed acceptance and optimization protocol
 
-For a controlled comparison:
+Use a known-good build, a deliberately faulty build and a missing file to check the test itself. Verify that each produces a distinguishable result before comparing methods.
 
-1. Choose a bounded work order and authoritative state assertions before optimizing prompts or tools. Include a known-good control, deliberately broken project and missing-artifact case.
-2. Separate build success, functional correctness, visual quality, playability, performance and evidence completeness. Do not compress them into an unexplained success score.
-3. Split candidate development, selection and final evaluation. Reset persistent memory, caches and project copies according to a recorded policy; do not let final-test observations enter later candidate selection.
-4. Compare an unchanged harness with one intervention at a time: semantic tools, visual selection, debug views, memory, or generation-in-the-loop. Retain resource budgets, failed attempts and tool errors.
-5. Save the candidate source, model/service identifiers, inputs, commands, seeds, output hashes, logs and measurement conditions. A source-code commit does not pin a running service, model weights or target project.
-6. Treat a timeout as an unresolved job until the underlying process or remote task is accounted for. Test cold reopen and a regression scenario separately from an in-session preview.
+1. Set the task, expected state changes and resource budget. Measure build success, functional behavior, appearance, playability, performance and evidence completeness independently.
+2. Compare the baseline with one change at a time. Keep development, selection and final evaluation separate. Reset project copies, memory and caches on a recorded schedule.
+3. Archive source revisions, model and service identifiers, inputs, commands, seeds, hashes, errors and measurement conditions. Check the underlying job after any timeout.
+4. Reopen the project in a new process and repeat a regression test. Record any difference from the live preview.
 
-Open gaps include game-specific action/state alignment, reliable capture after asynchronous operations, uncertainty calibration for inferred visual features, objective appearance targets, and independent end-to-end reproduction. No local engine, profiler, model or paid API was executed for this collection.
+This source review did not run engines, profilers, models or paid APIs. Each project still needs to establish action timing, asynchronous capture reliability, acceptable visual differences and the uncertainty of inferred features.

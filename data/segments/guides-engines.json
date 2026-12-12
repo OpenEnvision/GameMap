@@ -1,0 +1,658 @@
+[
+  {
+    "id": "unreal-sun-temple-streaming",
+    "name": "Unreal Engine · Stream the Sun Temple patio",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Use a volume to load a patio before the player rounds a corner in Epic’s Sun Temple.",
+    "detail": "Open SunTemple_Persistent, add SunTemple_Streaming as a sublevel and associate it with a Level Streaming Volume. In Play in Editor, approach and leave the patio. The active camera triggers the volume, so test the transition with the camera position used by your game.",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine",
+    "links": [
+      {
+        "label": "Epic’s Sun Temple project",
+        "url": "https://www.fab.com/listings/b5516e01-8511-4ff4-b658-a6efd6bc7c6f"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "Level streaming",
+      "Scene management"
+    ],
+    "stages": [
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-blueprint-render-targets",
+    "name": "Unreal Engine · Paint a heightfield with a Blueprint",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Inspect the heightfield painter in Epic’s runnable Content Examples project to see how a Blueprint draws into a texture.",
+    "detail": "Get Content Examples from Fab using an engine version supported by the listing, then open the BlueprintRenderToTarget map. Find the heightfield painter and trace the render target from its Blueprint into the material. The same map contains a texture creator and a GPU fluid surface for comparison.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine",
+    "links": [
+      {
+        "label": "Content Examples project on Fab",
+        "url": "https://fab.com/s/d435deb8d960"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "Blueprints",
+      "Render targets"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-addressable-scene-loading",
+    "name": "Unity · Add and unload an Addressables scene",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Keep a base scene running while a button adds and removes another scene.",
+    "detail": "The sample project records Unity 2019.4.9f1. Start in Bootstrap and move to Foundation, where the load buttons add item scenes. AddScenes.cs saves the completed SceneInstance and uses it to unload the selected scene. Watch the Hierarchy while toggling an item to identify what remains loaded.",
+    "url": "https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading",
+    "links": [
+      {
+        "label": "Scene load and unload script",
+        "url": "https://github.com/Unity-Technologies/Addressables-Sample/blob/master/Basic/Scene%20Loading/Assets/AddScenes.cs"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Addressables",
+      "Additive scenes"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-urp-rendergraph-blit",
+    "name": "Unity URP · Apply a material to the camera color texture",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Add a full-screen material pass to a Unity 6 URP render graph and hand the resulting texture to the next pass.",
+    "detail": "Use the URP Render Graph samples for your installed package. Blit With Material includes a renderer feature, a shader and a material. Follow the active camera color into a new texture, then find where the feature updates the camera color handle. Reading the camera image requires an intermediate texture.",
+    "url": "https://docs.unity.com/en-us/engine/6000.6/manual/render-pipelines/universal-render-pipeline/customizing-urp/render-graph/blit",
+    "links": [
+      {
+        "label": "Blit With Material sample",
+        "url": "https://github.com/Unity-Technologies/Graphics/tree/master/Packages/com.unity.render-pipelines.universal/Samples~/URPRenderGraphSamples/BlitWithMaterial"
+      }
+    ],
+    "tags": [
+      "Unity 6",
+      "URP",
+      "Render graph"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-room-occlusion",
+    "name": "Godot · Measure what room walls can cull",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Toggle occlusion culling in a grid of rooms and compare the cost of drawing the geometry hidden behind their walls.",
+    "detail": "Open the Godot 4.7 demo with Forward+. Its walls supply baked occluders. Keep the camera and mesh LOD setting fixed while switching occlusion culling on and off. Compare the same view on your hardware to isolate the effect of skipping hidden rooms.",
+    "url": "https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/3d/occlusion_culling_mesh_lod",
+    "links": [
+      {
+        "label": "Occlusion culling guide",
+        "url": "https://docs.godotengine.org/en/stable/tutorials/3d/occlusion_culling.html"
+      }
+    ],
+    "tags": [
+      "Godot 4.7",
+      "Occlusion culling",
+      "Forward+"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-subviewport-3d-panel",
+    "name": "Godot · Use a working interface inside a 3D scene",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Place a working 2D control panel on a 3D surface and direct mouse and keyboard events to it.",
+    "detail": "Run the Godot 4.7 GUI in 3D project with the Compatibility renderer. Inspect how the SubViewport supplies the panel texture and how the script forwards input. Click a control on the displayed panel, then use the keyboard to check which control holds focus.",
+    "url": "https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/viewport/gui_in_3d",
+    "links": [
+      {
+        "label": "Downloadable viewport demo",
+        "url": "https://godotengine.org/asset-library/asset/2807"
+      }
+    ],
+    "tags": [
+      "Godot 4.7",
+      "SubViewport",
+      "3D interface"
+    ],
+    "stages": [
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-threaded-enemy-loading",
+    "name": "Godot · Load an enemy scene in the background",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Start loading an enemy before it is needed, then enable the spawn action when the scene is available.",
+    "detail": "The guide queues a threaded ResourceLoader request, checks its status and obtains the PackedScene when the player presses the button. Retrieving a resource before the background task finishes can still block the main thread. Both GDScript and C# versions show where to do the readiness check.",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/io/background_loading.html",
+    "links": [
+      {
+        "label": "Worked GDScript and C# example",
+        "url": "https://github.com/godotengine/godot-docs/blob/stable/tutorials/io/background_loading.rst"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "ResourceLoader",
+      "Background loading"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "babylon-asset-container-copies",
+    "name": "Babylon.js · Place copies from one asset container",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Use one loaded model as a template and remove a single set of instantiated meshes without emptying the scene.",
+    "detail": "Open the linked Playground and inspect the entries returned by instantiateModelsToScene. Move a copy using its root node and dispose its entries when finished. The guide also shows how to share or clone materials, which determines whether a material edit affects another copy.",
+    "url": "https://doc.babylonjs.com/features/featuresDeepDive/importers/assetContainers",
+    "links": [
+      {
+        "label": "Interactive instantiation example",
+        "url": "https://playground.babylonjs.com/#S7E00P#439"
+      }
+    ],
+    "tags": [
+      "Babylon.js",
+      "AssetContainer",
+      "Scene management"
+    ],
+    "stages": [
+      "assets",
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "babylon-thin-instance-buffers",
+    "name": "Babylon.js · Place repeated meshes with thin-instance buffers",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Draw copies of one mesh using per-instance transformation matrices and colors.",
+    "detail": "The Playground builds a Float32Array for three transforms and a separate color buffer. Change one translation or color and inspect the matching copy. The guide explains how to mark a buffer as updateable and notify Babylon.js when its values change after creation.",
+    "url": "https://doc.babylonjs.com/features/featuresDeepDive/mesh/copies/thinInstances",
+    "links": [
+      {
+        "label": "Matrix and color buffer demo",
+        "url": "https://playground.babylonjs.com/#217750#2"
+      }
+    ],
+    "tags": [
+      "Babylon.js",
+      "Thin instances",
+      "GPU buffers"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "pixijs-manifest-bundles",
+    "name": "PixiJS · Load assets one screen at a time",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Group a loading screen and a game screen into named bundles, then fetch each group when it is needed.",
+    "detail": "The v8 guide defines a manifest with aliases for the background, progress bar, character and enemy textures. Initialize Assets with the manifest, request the loading-screen bundle and preload the game-screen bundle in the background. The example shows how names in the manifest become lookup keys in code.",
+    "url": "https://pixijs.com/8.x/guides/components/assets/manifest",
+    "links": [
+      {
+        "label": "Runnable manifest bundles example",
+        "url": "https://pixijs.com/8.x/examples?example=assets_manifest_bundles"
+      }
+    ],
+    "tags": [
+      "PixiJS v8",
+      "Asset manifests",
+      "Background loading"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "pixijs-cache-container",
+    "name": "PixiJS · Cache a sprite container as one texture",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Cache a group of sprites that rarely changes so later frames can draw a single texture.",
+    "detail": "The working example fills a container with sprites from the monsters atlas. Enable cacheAsTexture, change a child and call updateCacheTexture to refresh the result. Try it on a static panel and compare with a group that changes every frame, where rebuilding the cache costs work.",
+    "url": "https://pixijs.com/8.x/guides/components/scene-objects/container/cache-as-texture",
+    "links": [
+      {
+        "label": "Interactive caching example",
+        "url": "https://pixijs.com/8.x/examples?example=container_cache-as-texture_optimization"
+      }
+    ],
+    "tags": [
+      "PixiJS v8",
+      "Sprite containers",
+      "Rendering performance"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "threejs-gpu-picking",
+    "name": "Three.js · Pick the visible pixel of an object",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Select a textured object through an opening in another object and compare the result with raycasting.",
+    "detail": "The manual assigns each selectable object a unique color in a second scene and renders the pointer location into a one-pixel target. Read that pixel to recover the object ID. The paired transparent-cube examples show how texture holes can change which object should receive a click.",
+    "url": "https://threejs.org/manual/pages/picking.html",
+    "links": [
+      {
+        "label": "Live GPU picking example",
+        "url": "https://threejs.org/manual/examples/picking-gpu.html"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "GPU picking",
+      "Transparency"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "threejs-offscreen-worker",
+    "name": "Three.js · Render an interactive canvas in a worker",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Move a Three.js renderer off the main thread while keeping camera orbit and browser resizing functional.",
+    "detail": "Follow the examples from transferring an OffscreenCanvas to forwarding size and input events from the page. The final scene runs OrbitControls through an event proxy. Resize the canvas and drag the model to check that the worker receives both kinds of updates. The guide also includes a fallback for browsers without OffscreenCanvas.",
+    "url": "https://threejs.org/manual/pages/offscreencanvas.html",
+    "links": [
+      {
+        "label": "Worker scene with OrbitControls",
+        "url": "https://threejs.org/manual/examples/offscreencanvas-w-orbitcontrols.html"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "OffscreenCanvas",
+      "Web Workers"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "r3f-demand-rendering",
+    "name": "React Three Fiber · Stop rendering an idle scene",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Render a still model only when scene properties change or the camera moves.",
+    "detail": "Set the Canvas frame loop to demand and register invalidate with the controls’ change event. Open the linked example, rotate the model and let it come to rest. The guide explains why camera changes made outside React need to request a frame.",
+    "url": "https://r3f.docs.pmnd.rs/advanced/scaling-performance",
+    "links": [
+      {
+        "label": "On-demand rendering demo",
+        "url": "https://wvgxp.csb.app/"
+      },
+      {
+        "label": "Guide and sample code",
+        "url": "https://github.com/pmndrs/react-three-fiber/blob/master/docs/advanced/scaling-performance.mdx"
+      }
+    ],
+    "tags": [
+      "React Three Fiber",
+      "On-demand rendering",
+      "Camera controls"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "raylib-split-screen-targets",
+    "name": "raylib · Give each player a separate camera view",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Render two views of the same 3D scene and place them side by side in one window.",
+    "detail": "The C example allocates a half-width render texture for each camera. W/S moves one view and the up/down arrows move the other. Trace the two BeginTextureMode calls and the final pair of DrawTextureRec calls to see where the scene is drawn and where the split-screen layout is assembled.",
+    "url": "https://github.com/raysan5/raylib/blob/master/examples/core/core_3d_camera_split_screen.c",
+    "links": [
+      {
+        "label": "Split-screen example",
+        "url": "https://www.raylib.com/examples/core/loader.html?name=core_3d_camera_split_screen"
+      }
+    ],
+    "tags": [
+      "raylib",
+      "Split screen",
+      "Render textures"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "raylib-reload-shader",
+    "name": "raylib · Reload a fragment shader while it runs",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Edit a fragment shader on disk and see its effect in a running desktop window.",
+    "detail": "Build the example for desktop OpenGL 3.3 and keep reload.fs beside the example resources. Click to reload changes or press A to watch automatically. The C code checks the file modification time, loads the replacement shader and reacquires its uniform locations.",
+    "url": "https://github.com/raysan5/raylib/blob/master/examples/shaders/shaders_hot_reloading.c",
+    "links": [
+      {
+        "label": "Editable GLSL shader",
+        "url": "https://github.com/raysan5/raylib/blob/master/examples/shaders/resources/shaders/glsl330/reload.fs"
+      }
+    ],
+    "tags": [
+      "raylib",
+      "GLSL",
+      "Shader debugging"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "monogame-content-pipeline-logo",
+    "name": "MonoGame · Build a PNG through the content pipeline",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Import the chapter’s logo into an MGCB content project, build it and draw the compiled texture in a game.",
+    "detail": "Create an images folder in the content project and add the supplied PNG. After building, locate images/logo.xnb in the game output. The C# example loads images/logo as a Texture2D using Content.Load. The asset name preserves the folder path and omits the extension.",
+    "url": "https://docs.monogame.net/articles/tutorials/building_2d_games/05_content_pipeline/index.html",
+    "links": [
+      {
+        "label": "Sample logo supplied with the chapter",
+        "url": "https://docs.monogame.net/articles/tutorials/building_2d_games/05_content_pipeline/images/logo.png"
+      }
+    ],
+    "tags": [
+      "MonoGame",
+      "MGCB",
+      "Content pipeline"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "monogame-grid-render-target",
+    "name": "MonoGame · Draw a grid into a render target",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Render a supplied grid into a texture, then draw that texture back into the game window.",
+    "detail": "Add grid.png to the content project and create a RenderTarget2D. Set it as the active target for the first SpriteBatch, restore the back buffer, then draw the resulting image. Follow the order of these calls to see how a minimap or picture-in-picture surface can be composed.",
+    "url": "https://docs.monogame.net/articles/getting_to_know/howto/graphics/HowTo_Create_a_RenderTarget.html",
+    "links": [
+      {
+        "label": "Grid texture used by the example",
+        "url": "https://docs.monogame.net/articles/getting_to_know/howto/graphics/images/grid.png"
+      }
+    ],
+    "tags": [
+      "MonoGame",
+      "RenderTarget2D",
+      "Offscreen rendering"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "love-persistent-canvas",
+    "name": "LÖVE · Accumulate brush strokes on a canvas",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Draw new lines into a persistent offscreen canvas and display the accumulated picture on every frame.",
+    "detail": "Use the wiki’s Lua example in main.lua. It creates one Canvas, adds random red lines through renderTo during updates, then draws the Canvas to the window. Move the initialization or change when you clear the surface to see why earlier lines remain visible.",
+    "url": "https://love2d.org/wiki/Canvas%3ArenderTo",
+    "links": [
+      {
+        "label": "Canvas creation reference",
+        "url": "https://love2d.org/wiki/love.graphics.newCanvas"
+      },
+      {
+        "label": "Canvas API reference source",
+        "url": "https://github.com/love2d-community/love-api/blob/master/modules/graphics/types/Canvas.lua"
+      }
+    ],
+    "tags": [
+      "LÖVE",
+      "Lua",
+      "Canvas"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "love-batched-tile-scrolling",
+    "name": "LÖVE · Scroll a tile map using a sprite batch",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Draw the visible portion of a scrolling map from one tileset using a SpriteBatch.",
+    "detail": "The Lua tutorial slices tileset.png into quads and allocates enough batch entries for the visible rows and columns. Follow the map update when a new tile enters view. The sample tileset and code show how screen offsets can move the view between tile boundaries without rebuilding each tile every frame.",
+    "url": "https://www.love2d.org/wiki/Tutorial%3AEfficient_Tile-based_Scrolling",
+    "links": [
+      {
+        "label": "SpriteBatch reference",
+        "url": "https://love2d.org/wiki/SpriteBatch"
+      },
+      {
+        "label": "SpriteBatch API reference source",
+        "url": "https://github.com/love2d-community/love-api/blob/master/modules/graphics/types/SpriteBatch.lua"
+      }
+    ],
+    "tags": [
+      "LÖVE",
+      "Tile maps",
+      "SpriteBatch"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "defold-frame-profiler",
+    "name": "Defold · Inspect a slow frame and its loaded resources",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Capture a frame in a running Defold game, inspect its timing scopes and check which resources are loaded.",
+    "detail": "Run a desktop or mobile build with profiler support, then open the Web Profiler from the editor’s Debug menu. Pause the frame profiler and select a frame to inspect the cost of nested operations. The resource profiler shows the loaded assets, so you can also compare memory use before and after a scene change.",
+    "url": "https://defold.com/manuals/profiling/",
+    "links": [
+      {
+        "label": "Profiler Lua reference",
+        "url": "https://defold.com/ref/profiler-lua/"
+      }
+    ],
+    "tags": [
+      "Defold",
+      "Frame profiling",
+      "Resource usage"
+    ],
+    "stages": [
+      "test",
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "bevy-loading-screen-pipelines",
+    "name": "Bevy · Keep the loading screen up until rendering is ready",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Wait for both asset loading and render-pipeline compilation before revealing a new Bevy scene.",
+    "detail": "The Rust example tracks asset handles, including an animated fox model, and checks the renderer’s pending pipelines. Both conditions must stay ready for several frames before the loading screen disappears. Follow the two counters separately to diagnose a scene that appears before its graphics are ready.",
+    "url": "https://bevy.org/examples/games/loading-screen/",
+    "links": [
+      {
+        "label": "Rust loading screen source",
+        "url": "https://github.com/bevyengine/bevy/blob/latest/examples/showcase/loading_screen.rs"
+      }
+    ],
+    "tags": [
+      "Bevy",
+      "Asset loading",
+      "Render pipelines"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  }
+]

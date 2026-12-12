@@ -1,14 +1,35 @@
-# From a generation request to an asset you can inspect
+# Track generation jobs and verify downloaded game assets
 
-Suppose a study requests ten props, eight generation jobs finish, seven files arrive before their links expire, and five work in the target scene. These hypothetical numbers describe three distinct results: eight completions per ten requests, seven acquired assets per eight completed jobs, and five usable assets per ten requests. Reporting only five successes among the seven available files conceals where the other attempts ended.
+Keep a separate count for each stage. In this example, ten requests yield eight completed jobs, seven downloads and five assets that work in the target scene.
 
-Give each brief a stable identifier and link every attempt, including retries, to that brief. On a timeout, inspect the existing job before resubmitting. In Meshy's two-stage workflow, refinement refers to a successful preview, so a texture failure and a geometry failure can require different repairs. Preserve the provider response and downloaded files under their respective task identifiers. [Meshy text-to-3D workflow](https://docs.meshy.ai/en/api/text-to-3d)
+| Measure | Result | Denominator |
+| --- | --- | --- |
+| Job completion | 8/10 | All requests |
+| File acquisition | 7/8 | Completed jobs |
+| Usable assets | 5/10 | All requests |
 
-The [local archive exercise](#run-a-local-archive-gate-before-engine-import) checks that the files required by a particular brief arrived intact. Run it on one complete candidate, then on a copy with one required map missing. The expected outcomes are a pass and a named missing file or role. After a pass, open the asset in its receiving scene and check whether it performs its intended function.
+Assign each brief an ID and link every attempt to it. Before retrying a timeout, inspect the original job. In [Meshy’s two-stage workflow](https://docs.meshy.ai/en/api/text-to-3d), refinement refers to a successful preview. Retain the preview ID so you can isolate a texture failure from a geometry failure.
+
+Use the [archive check](#run-a-local-archive-gate-before-engine-import) to verify a downloaded model and its maps before importing them.
+
+## Replay a delayed and duplicated notification
+
+[Replicate's webhook guide](https://replicate.com/docs/topics/webhooks/receive-webhook) documents retries for failed delivery of terminal notifications, possible duplicates and occasional out-of-order arrival. Test the receiver locally with the following invented sequence for one prediction, `job-17`. Use a tiny known file as the output and record its expected hash.
+
+| Arrival order | Input | Expected local effect |
+| --- | --- | --- |
+| 1 | `processing` | Create one job record. |
+| 2 | `succeeded` with an output URL | Record completion and schedule the download. Simulate an interrupted transfer. |
+| 3 | The same `succeeded` notification | Keep one completion. Resume or retry the unfinished acquisition once. |
+| 4 | A delayed `processing` notification | Preserve the terminal state. Do not queue another generation. |
+
+Key the acquisition by provider, prediction and output slot. Keep download state separately from the terminal job status. For a multi-file model, count the package as acquired only after every required file has been checked. A repeated notification must not create a second game asset.
+
+After arrival 2, the expected totals are one completed job and zero acquired packages. After a successful retry, expect one of each and zero verified imports. Repeat once with an unavailable file and no duplicate notification. The download worker must be able to retry independently or report an acquisition failure. This exercise tests local recovery and says nothing about charges for a new submission.
 
 ## A job ID is not an imported asset
 
-Preserve submission identity, raw provider state, version/model choices, input hashes, output roles and the target project revision. Distinguish transport failure, remote execution failure, missing artifact, expired URL, integration failure and quality rejection. Do not infer create-request idempotency from a correlation ID, or cancellation/refund from a client timeout. Signed URLs belong in controlled operational storage, not public logs.
+Record the provider’s raw status, model version, input hashes, expected files and target project revision. Classify failures by stage, including transport errors, failed jobs, expired links, missing files, import failures and quality rejections. A correlation ID alone cannot guarantee safe resubmission. Check cancellation and billing separately after a timeout. Keep signed URLs out of public logs.
 
 | Surface and primary evidence | Documented boundary | Proposed acceptance or unresolved issue |
 | --- | --- | --- |
@@ -26,9 +47,9 @@ Preserve submission identity, raw provider state, version/model choices, input h
 
 ## Run a local archive gate before engine import
 
-Start with one downloaded candidate and a declared output profile. For this example only, the receiving material requires three roles: model, base_color and normal. A different work order may require a different set. Record the actual provider, task, model/version and target-project revision; do not put credentials or signed URLs in this manifest. Create a fresh archive directory, finish copying its files, then write the manifest with independently calculated SHA256 values. Keep this record separate from the provider's terminal-state response.
+This example requires a model, a base color map and a normal map. Copy the files into a new directory and wait for all writes to finish. Calculate the SHA-256 hash of each local file.
 
-Save this structure as manifest.json beside the downloaded files, replacing every placeholder with observed values. Filenames are local examples, not a provider naming contract. Each role occurs exactly once; the hashes must describe the archived bytes, not a thumbnail or another format variant.
+Save the following as `manifest.json` in that directory. Replace the placeholders with the original job details and the hashes you calculated. Use one entry per required role and relative file paths. Keep the provider’s final response separately and omit credentials and signed URLs.
 
 ```json
 {
@@ -44,7 +65,11 @@ Save this structure as manifest.json beside the downloaded files, replacing ever
 }
 ```
 
-Save the following as check_archive.py and run python3 check_archive.py path/to/manifest.json model base_color normal. Python 3.9 or newer and its standard library are sufficient. The required roles come from the command, so removing a missing map from the manifest cannot redefine the acceptance profile. This checker reads files without modifying them; use it on a quiescent local archive, not a directory another process is still writing.
+Save the script as `check_archive.py`. It requires Python 3.9 or later and uses only the standard library. Pass the required roles on the command line so that removing an entry from the manifest still triggers a failure.
+
+```sh
+python3 check_archive.py path/to/manifest.json model base_color normal
+```
 
 ```python
 import hashlib
@@ -105,9 +130,11 @@ if __name__ == "__main__":
         sys.exit(1)
 ```
 
-On failure, retain the directory and report; restore an interrupted local copy from the same retained remote task when possible, rather than submitting another generation automatically. A wrong output role or model requires reconciling the task response, not renaming a file until the checker passes. Freeze the accepted archive before downstream tools edit its contents.
+**Check the result.** A complete archive should print `PASS: 3 local artifact roles and byte hashes`. Make a copy, remove the normal map and rerun the command on the copy. Expect `FAIL: missing or empty file: normal` and exit code 1. Keep the failure log and recover the missing download from the original job if available. Verify the role and model against the original response before retrying.
 
-**Local verification scope:** the snippet was exercised on 2026-11-25 with synthetic local bytes: a matching three-role archive passed; changed bytes, an empty file, a missing role, a duplicate role, an absolute path and a path escaping the archive failed. These are checks of the snippet, not provider or engine results. A pass establishes local role/byte consistency only: provenance strings are recorded, not authenticated; file extensions, format validity, channel interpretation, visual quality, rights and target-engine behavior are not checked. Continue with [portable-asset validation](validation.md#1-validate-a-portable-asset-without-confusing-format-validity-with-fidelity) and the [export/import work order](../production/work-orders.md#1-export-an-authored-asset-import-it-and-audit-dependencies), recording import, save and fresh-process reopen separately.
+Local tests on 2026-11-25 used synthetic files. The complete archive passed. Changed bytes, empty files, missing or duplicate roles, absolute paths and paths outside the archive failed. The script checks file consistency only. It cannot authenticate the provider, validate the format or assess texture channels, quality, rights or engine behavior.
+
+Preserve the accepted archive unchanged. Follow the [asset validation procedure](validation.md#1-validate-a-portable-asset-without-confusing-format-validity-with-fidelity) and [export and import work order](../production/work-orders.md#1-export-an-authored-asset-import-it-and-audit-dependencies) to record import, save and reopen results separately.
 
 ## Replicate file acquisition and terminal accounting
 
@@ -127,7 +154,7 @@ At the [inspected server revision](https://github.com/Comfy-Org/ComfyUI/blob/c06
 
 The [same-revision image example](https://github.com/Comfy-Org/ComfyUI/blob/c06bf5f569d268b80076e5f44126f87cdf835869/script_examples/websockets_api_example.py) resolves history output descriptors through /view; binary WebSocket data is preview evidence. Its image descriptors do not define every video/audio/custom-node output schema.
 
-**Proposed fixture:** disconnect the client after accepted submission, reconcile queue/history without resubmission, include a cached node and failing output node, and compare expected output roles with archived bytes. Record custom-node and checkpoint revisions separately. Restart durability and external-side-effect rollback remain unknown; a shared-worker global interrupt is not an acceptable substitute for task-scoped control.
+**Proposed test.** disconnect the client after accepted submission, reconcile queue/history without resubmission, include a cached node and failing output node, and compare expected output roles with archived bytes. Record custom-node and checkpoint revisions separately. Restart durability and external-side-effect rollback remain unknown; a shared-worker global interrupt is not an acceptable substitute for task-scoped control.
 
 ## Geometry and animation transformations can invalidate earlier work
 
@@ -163,7 +190,7 @@ Do not use [`ak.wwise.core.soundbank.generationDone`](https://www.audiokinetic.c
 
 **Proposed harness gate, not an upstream guarantee.** Record authoring version/project revision and an explicit bank/platform/language manifest, including `skipLanguages`, before generation. Establish the generated-topic subscription before a no-disk request; retain the received payloads and their hashes, or verify the requested files when disk output is enabled. Track the synchronous call outcome, notifications and captured output coverage separately; review diagnostics rather than accepting an empty WwiseConsole log as positive validation. Check actual output coverage rather than assuming the requested user-bank list is the complete generated set. Treat authoring generation, captured artifact persistence, native bank loading and event execution as separate gates. This note establishes neither notification replay after disconnect nor timeout cancellation, retry idempotence or rollback. If receipt is uncertain, preserve evidence and inspect outputs before retrying. Cache clearing requires separately authorized scope; it is not a harmless repair switch.
 
-**Unimplemented fixture:** selected user bank plus an auto-defined bank; omitted language/platform lists; no-disk generation with a missed notification; a call outcome without a `generationDone` receipt; generation diagnostics; WwiseConsole empty-log behavior. No engine integration, entitlement, redistribution or audible-success claim follows from this documentation.
+**Test case (not implemented).** selected user bank plus an auto-defined bank; omitted language/platform lists; no-disk generation with a missed notification; a call outcome without a `generationDone` receipt; generation diagnostics; WwiseConsole empty-log behavior. No engine integration, entitlement, redistribution or audible-success claim follows from this documentation.
 
 ## Proposed acceptance and recovery envelope
 

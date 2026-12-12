@@ -1,9 +1,10 @@
-import { useRef, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, type ReactNode } from "react";
 import { useLoaderData, type LoaderFunctionArgs } from "react-router";
-import { ArrowUpRight, ChevronDown, Search, X } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Images, Search, X } from "lucide-react";
 import {
   CollectionPagination,
   IndexEmpty,
+  IndexTitle,
 } from "../components/catalog-browser";
 import { ExampleCard } from "../components/example-card";
 import { ResearchGameCard } from "../components/research-game-card";
@@ -12,19 +13,25 @@ import {
   useCommunityWorks,
 } from "../components/community-work-card";
 import { ImportedThreejsCard } from "../components/imported-threejs-card";
-import { exampleGames } from "../lib/collection-stats";
+import {
+  accessOptions,
+  engineOptions,
+  filterKeys,
+  gameFilters,
+  gamePage,
+  withCommunityGames,
+} from "../lib/game-catalog";
+import { gameCatalogFor } from "../lib/game-catalog.server";
+import { useGameCatalog } from "../lib/use-game-catalog";
 import { useClientQuery } from "../lib/client-query";
-import { collectionPage, updateCollectionQuery } from "../lib/collection-query";
+import { CatalogSearchInput } from "../components/catalog-search-input";
+import { updateCollectionQuery } from "../lib/collection-query";
 import { publicAsset } from "../lib/catalog";
 import { contentFor, sources } from "../../content/registry.server";
-import { localizeGameplayMedia } from "../../content/localization.server";
-import { matchesSearch } from "../../content/matching";
-import { agentLabels, type AgentId } from "../../src/data/agentGameTypes";
-import { searchableText } from "../../content/search";
+import { agentLabels } from "../../src/data/agentGameTypes";
 import { ContentBlockView, ContentLink } from "../components/content";
-import { contentKinds, type ContentEntry } from "../../content/models";
-import { url } from "../../content/site";
-import { Link, SourceLanguage, useSiteI18n } from "../lib/i18n";
+import type { ContentEntry } from "../../content/models";
+import { SourceLanguage, useSiteI18n } from "../lib/i18n";
 export { shouldRevalidateCollection as shouldRevalidate } from "../lib/collection-query";
 
 /** Reviewed gameplay captures that make up the drifting header collage.
@@ -51,13 +58,13 @@ const mosaicPicks = [
 ];
 const mosaicRows = 3;
 
-/** "github.com/owner" or "itch.io": where a community collection lives. */
+/** Credit a GitHub list's owner beside the link. */
 function collectionHost(href: string) {
   try {
     const { hostname, pathname } = new URL(href);
     const host = hostname.replace(/^www\./, "");
     const owner = pathname.split("/")[1];
-    return host === "github.com" && owner ? `${host}/${owner}` : host;
+    return host === "github.com" && owner ? `@${owner}` : host;
   } catch {
     return "";
   }
@@ -76,7 +83,6 @@ function CollectionTile({ entry }: { entry: ContentEntry<"collection"> }) {
       data-content-key={entry.key}
       data-content-kind={entry.kind}
     >
-      <span className="eyebrow">{t(contentKinds[entry.kind].label)}</span>
       <SourceLanguage english={entry.descriptionLanguage === "en"} />
       {entry.blocks.map((block, index) =>
         block.type === "links" ? (
@@ -122,27 +128,26 @@ function emphasize(text: string): ReactNode {
     );
 }
 
-/** The URL keys this page filters by; anything else in the query (campaign
- *  tags and the like) survives clearing. */
-const filterKeys = ["q", "track", "client", "access"] as const;
-const accessOptions = {
-  all: "All access types",
-  playable: "Play in browser",
-  download: "Downloadable build",
-  source: "Source only",
-  reference: "Project reference",
-} as const;
-// The grid shows 1–5 columns (gallery.css); 60 divides by each, so every
-// page except the last one ends on a full row.
-const pageSize = 60;
-
 export function loader({ request }: LoaderFunctionArgs) {
   const content = contentFor(request);
-  const {
-    native: nativeGames,
-    imported: importedThreejs,
-    linked: researchGames,
-  } = exampleGames(content);
+  const catalog = gameCatalogFor(request);
+  const initial = gamePage(catalog, new URLSearchParams());
+  // Keep every title discoverable without downloading the cards or running JS.
+  // Making-of cases have a local path. Other game links keep their original URL.
+  const collator = new Intl.Collator("en", {
+    numeric: true,
+    sensitivity: "base",
+  });
+  const titles = catalog.entries
+    .map(({ entry: { key } }) => {
+      const entry = content.byKey(key)!;
+      return [
+        key,
+        entry.title,
+        content.collectionDiscoveryFor(entry).url,
+      ] as const;
+    })
+    .sort((a, b) => collator.compare(a[1], b[1]));
   const captures = new Map(
     Object.values(sources.learningMedia).map((media) => [
       media.src.replace(/^.*\/|\.\w+$/g, ""),
@@ -150,45 +155,16 @@ export function loader({ request }: LoaderFunctionArgs) {
     ]),
   );
   return {
-    // Full evidence stays on detail pages; avoid duplicating its field blocks in the grid.
-    examples: nativeGames.map((entry) => ({
-      key: entry.key,
-      id: entry.id,
-      data: entry.data,
-      gameLink: content.gameLinkFor(entry),
-      descriptionLanguage: entry.descriptionLanguage,
-      searchText: searchableText(entry).split(/(https?:\/\/\S+)/),
-    })),
-    researchGames: researchGames.map((entry) => ({
-      key: entry.key,
-      id: entry.id,
-      data: entry.data,
-      gameLink: content.gameLinkFor(entry),
-      description: entry.description,
-      descriptionLanguage: entry.descriptionLanguage,
-      url: entry.url,
-      searchText: searchableText(entry).split(/(https?:\/\/\S+)/),
-    })),
-    importedThreejs: importedThreejs.map((entry) => ({
-      key: entry.key,
-      id: entry.id,
-      data: entry.data,
-      gameLink: content.gameLinkFor(entry),
-      description: entry.description,
-      descriptionLanguage: entry.descriptionLanguage,
-      url: entry.url,
-      searchText: searchableText(entry).split(/(https?:\/\/\S+)/),
-    })),
+    initial,
+    titles,
+    clients: [
+      ...new Set(
+        catalog.entries.flatMap((game) =>
+          game.type === "native" ? (catalog.agents[game.entry.id] ?? []) : [],
+        ),
+      ),
+    ],
     collections: content.all("collection"),
-    media: sources.learningMedia,
-    gameplayMedia: Object.fromEntries(
-      Object.entries(sources.gameplayScreenshots || {}).map(([key, value]) => [
-        key,
-        localizeGameplayMedia(value.media, content.byKey(key)?.locale || "en"),
-      ]),
-    ),
-    researchMedia: sources.researchGameMedia,
-    attribution: sources.gameCaseAgents,
     mosaic: mosaicPicks.flatMap((name) => {
       const media = captures.get(name);
       return media
@@ -199,41 +175,37 @@ export function loader({ request }: LoaderFunctionArgs) {
 }
 export default function Examples() {
   const { t } = useSiteI18n(),
-    {
-      examples,
-      researchGames,
-      importedThreejs,
-      collections,
-      media,
-      gameplayMedia,
-      researchMedia,
-      attribution,
-      mosaic,
-    } = useLoaderData<typeof loader>(),
+    { initial, titles, clients, collections, mosaic } =
+      useLoaderData<typeof loader>(),
     [params, setParams, hydrated] = useClientQuery();
   const {
     works,
     error: worksUnavailable,
     refresh: refreshWorks,
   } = useCommunityWorks();
-  const query = params.get("q") || "",
-    track = params.get("track") || "all",
-    client = Object.hasOwn(agentLabels, params.get("client") || "")
-      ? params.get("client")!
-      : "all";
-  const requestedAccess = params.get("access") || "";
-  const access = Object.hasOwn(accessOptions, requestedAccess)
-    ? (requestedAccess as keyof typeof accessOptions)
-    : "all";
-  const matchesAccess = (kind: string) => access === "all" || access === kind;
+  const { query, track, client, access, engine, withImages } =
+    gameFilters(params);
   const summary = useRef<HTMLInputElement>(null);
   const results = useRef<HTMLParagraphElement>(null);
+  const pending = useRef<URLSearchParams | null>(null);
+  useEffect(() => {
+    if (pending.current?.toString() === params.toString())
+      pending.current = null;
+  }, [params]);
+  useEffect(() => {
+    const restore = () => {
+      pending.current = null;
+    };
+    window.addEventListener("popstate", restore);
+    return () => window.removeEventListener("popstate", restore);
+  }, []);
   const update = (key: string, value: string) => {
     // Compose rapid edits from the current URL; filter changes reset the page.
     const next = updateCollectionQuery(
-      new URLSearchParams(window.location.search),
+      pending.current || new URLSearchParams(window.location.search),
       { [key]: value },
     );
+    pending.current = next;
     setParams(next, {
       replace: key !== "page",
       preventScrollReset: true,
@@ -256,6 +228,7 @@ export default function Examples() {
     const next = new URLSearchParams(window.location.search);
     for (const key of filterKeys) next.delete(key);
     next.delete("page");
+    pending.current = next;
     setParams(next, {
       replace: true,
       preventScrollReset: true,
@@ -267,95 +240,38 @@ export default function Examples() {
     ...(query ? ([["q", `“${query}”`]] as const) : []),
     ...(track !== "all" ? ([["track", track.toUpperCase()]] as const) : []),
     ...(client !== "all"
-      ? ([["client", t(agentLabels[client as AgentId])]] as const)
+      ? ([["client", t(agentLabels[client])]] as const)
       : []),
     ...(access !== "all"
       ? ([["access", t(accessOptions[access])]] as const)
       : []),
+    ...(engine !== "all"
+      ? ([["engine", engineOptions[engine].label]] as const)
+      : []),
+    ...(withImages ? ([["media", t("With screenshots")]] as const) : []),
   ];
-  const games = examples.filter(
-    (entry) =>
-      matchesAccess(entry.gameLink?.kind || entry.data.demo.kind) &&
-      (track === "all" || entry.data.track === track) &&
-      (client === "all" ||
-        (attribution[entry.id] || []).includes(client as AgentId)) &&
-      matchesSearch(entry.searchText.join(""), query),
+  const needsCatalog =
+    activeFilters.length > 0 || Number(params.get("page")) > 1;
+  const { catalog, index, ready, failed, retry } = useGameCatalog(
+    needsCatalog,
+    Boolean(query.trim()),
   );
-  const linkedGames = researchGames.filter(
-    (entry) =>
-      matchesAccess(entry.data.game_access.kind) &&
-      client === "all" &&
-      (track === "all" || entry.data.game_access.track === track) &&
-      matchesSearch(entry.searchText.join(""), query),
+  const {
+    items: visibleGames,
+    stats: counts,
+    pagination,
+  } = useMemo(
+    () =>
+      catalog && needsCatalog && ready
+        ? gamePage(catalog, params, works, index)
+        : withCommunityGames(initial, works),
+    [catalog, needsCatalog, ready, params, works, initial, index],
   );
-  const importedGames = importedThreejs.filter(
-    (entry) =>
-      matchesAccess(entry.gameLink?.kind || "source") &&
-      client === "all" &&
-      (track === "all" || track === "3d") &&
-      matchesSearch(entry.searchText.join(""), query),
-  );
-  const submittedGames = works.filter(
-    (work) =>
-      matchesAccess(work.accessKind) &&
-      client === "all" &&
-      (track === "all" || work.track === track) &&
-      matchesSearch(
-        `${work.title} ${work.description} ${work.engine} ${work.author}`,
-        query,
-      ),
-  );
-  const allGames = [
-    ...linkedGames.map((entry) => ({
-      type: "research" as const,
-      entry,
-      media: researchMedia[entry.id],
-    })),
-    ...importedGames.map((entry) => ({
-      type: "imported" as const,
-      entry,
-      media: gameplayMedia[entry.key],
-    })),
-    ...submittedGames.map((work) => ({ type: "submitted" as const, work })),
-    ...games.map((entry) => ({
-      type: "native" as const,
-      entry,
-      media: gameplayMedia[entry.key] || media[entry.id],
-    })),
-  ];
-  if (!query && track === "all" && client === "all" && access === "all") {
-    const hasScreenshot = (game: (typeof allGames)[number]) =>
-      game.type === "submitted"
-        ? Boolean(game.work.screenshots[0])
-        : Boolean(game.media);
-    allGames.sort(
-      (a, b) => Number(hasScreenshot(b)) - Number(hasScreenshot(a)),
-    );
-  }
-  const gameCount = allGames.length;
-  const pagination = collectionPage(params.get("page"), gameCount, pageSize);
-  // Static HTML retains the complete catalog; the browser pages the combined
-  // result so research, imported, submitted and native games share one range.
-  const visibleGames = hydrated
-    ? allGames.slice(pagination.start - 1, pagination.end)
-    : allGames;
-  // Live header figures follow the same filters as the grid.
-  const shown = [
-    ...games.map((entry) => [
-      entry.data.track,
-      entry.gameLink?.kind || entry.data.demo.kind,
-    ]),
-    ...linkedGames.map((entry) => [
-      entry.data.game_access.track,
-      entry.data.game_access.kind,
-    ]),
-    ...importedGames.map((entry) => ["3d", entry.gameLink?.kind || "source"]),
-    ...submittedGames.map((work) => [work.track, work.accessKind]),
-  ];
+  const gameCount = counts.total;
   const stats = [
-    ["Playable builds", shown.filter(([, kind]) => kind === "playable").length],
-    ["3D games", shown.filter(([dimension]) => dimension === "3d").length],
-    ["2D games", shown.filter(([dimension]) => dimension === "2d").length],
+    ["Playable builds", counts.playable],
+    ["3D games", counts.threeD],
+    ["2D games", counts.twoD],
   ] as const;
   const perRow = Math.ceil(mosaic.length / mosaicRows);
   return (
@@ -394,36 +310,22 @@ export default function Examples() {
         </div>
         <div className="gallery-hero-inner">
           <div className="gallery-hero-copy">
-            <h1 className="gallery-title">
-              {emphasize(t("Real games. *Open* starting points."))}
-            </h1>
+            <IndexTitle chapter="games" title="Game examples" />
             <p className="lede">
               {t(
                 "Play a game, follow the creator’s process, and explore the project behind it.",
               )}
             </p>
-            <p className="gallery-hero-note">
-              {t(
-                "AI authorship is optional. Community games retain source evidence and explicit verification limits.",
-              )}
-            </p>
-            <Link
-              className="gallery-study-link"
-              to={url.document("guides/browser-game-case-study")}
-            >
-              {t("Study a browser game")}
-              <ArrowUpRight size={15} aria-hidden="true" />
-            </Link>
           </div>
           <dl className="gallery-stats">
             <div className="gallery-stat-total">
               <dt>{t("Games in view")}</dt>
-              <dd>{gameCount}</dd>
+              <dd>{ready ? gameCount : "…"}</dd>
             </div>
             {stats.map(([label, value]) => (
               <div key={label}>
                 <dt>{t(label)}</dt>
-                <dd>{value}</dd>
+                <dd>{ready ? value : "…"}</dd>
               </div>
             ))}
           </dl>
@@ -434,24 +336,16 @@ export default function Examples() {
           <div className="gallery-controls">
             <label className="gallery-search">
               <Search size={18} aria-hidden="true" />
-              <input
+              <CatalogSearchInput
                 ref={summary}
                 aria-label={t("Search game examples")}
-                placeholder={t("Find a game, engine, or AI workflow…")}
+                placeholder={t("Search games")}
                 value={query}
                 autoComplete="off"
                 autoCapitalize="none"
                 spellCheck={false}
                 enterKeyHint="search"
-                onChange={(event) => update("q", event.target.value)}
-                onKeyDown={(event) => {
-                  // A plain text field (its role stays "textbox"), so Escape
-                  // clears it the way a native search field would.
-                  if (event.key === "Escape" && query) {
-                    event.preventDefault();
-                    update("q", "");
-                  }
-                }}
+                onSearch={(value) => update("q", value)}
               />
             </label>
             <div className="gallery-select gallery-access">
@@ -474,10 +368,25 @@ export default function Examples() {
                 value={client}
                 onChange={(event) => update("client", event.target.value)}
               >
-                <option value="all">{t("All clients & models")}</option>
-                {Object.entries(agentLabels).map(([id, label]) => (
+                <option value="all">{t("Client or model")}</option>
+                {clients.map((id) => (
                   <option key={id} value={id}>
-                    {t(label)}
+                    {t(agentLabels[id])}
+                  </option>
+                ))}
+              </select>
+              <ChevronDown size={16} aria-hidden="true" />
+            </div>
+            <div className="gallery-select gallery-engine">
+              <select
+                aria-label={t("Engine or framework")}
+                value={engine}
+                onChange={(event) => update("engine", event.target.value)}
+              >
+                <option value="all">{t("All engines")}</option>
+                {Object.entries(engineOptions).map(([id, { label }]) => (
+                  <option key={id} value={id}>
+                    {label}
                   </option>
                 ))}
               </select>
@@ -506,9 +415,8 @@ export default function Examples() {
         </div>
         <noscript>
           <p className="catalog-sidebar-note">
-            {t(
-              "All games are shown. Enable JavaScript to filter and browse by page.",
-            )}
+            <a href="#game-title-index">{t("Browse all game titles")}</a>{" "}
+            {t("Enable JavaScript to filter games and browse by page.")}
           </p>
         </noscript>
         {worksUnavailable && (
@@ -519,7 +427,7 @@ export default function Examples() {
             <button onClick={() => void refreshWorks()}>{t("Retry")}</button>
           </p>
         )}
-        {gameCount > 0 && (
+        {(!ready || gameCount > 0) && (
           <>
             <div className="catalog-results-bar gallery-results">
               <p
@@ -528,59 +436,103 @@ export default function Examples() {
                 tabIndex={-1}
                 aria-live="polite"
               >
-                {hydrated
-                  ? t("{start}–{end} of {count} records", {
-                      start: pagination.start,
-                      end: pagination.end,
-                      count: gameCount,
-                    })
-                  : t("{count} records", { count: gameCount })}
+                {!ready ? (
+                  failed ? (
+                    t("Game title index")
+                  ) : (
+                    t("Loading game catalog…")
+                  )
+                ) : (
+                  <>
+                    <span className="gallery-count-full">
+                      {t("{start}–{end} of {count} records", {
+                        start: pagination.start,
+                        end: pagination.end,
+                        count: gameCount,
+                      })}
+                    </span>
+                    <span className="gallery-count-short" aria-hidden="true">
+                      {pagination.start}–{pagination.end} / {gameCount}
+                    </span>
+                  </>
+                )}
               </p>
+              <button
+                type="button"
+                className="gallery-image-filter"
+                aria-label={t("With screenshots")}
+                title={t("With screenshots")}
+                aria-pressed={withImages}
+                onClick={() => update("media", withImages ? "" : "screenshots")}
+              >
+                <Images size={16} aria-hidden="true" />
+                <span>{t("With screenshots")}</span>
+              </button>
+              {activeFilters.length > 0 && (
+                <button
+                  type="button"
+                  className="gallery-clear"
+                  aria-label={t("Clear filters")}
+                  title={t("Clear filters")}
+                  onClick={clearFilters}
+                >
+                  <X size={15} aria-hidden="true" />
+                  <span>{t("Clear filters")}</span>
+                </button>
+              )}
+              {hydrated && ready && (
+                <CollectionPagination
+                  pagination={pagination}
+                  onPageChange={turnPage}
+                />
+              )}
             </div>
-            <div
-              id="game-examples"
-              className="example-grid"
-              role="region"
-              aria-label={t("Game examples")}
-            >
-              {visibleGames.map((item) => {
-                switch (item.type) {
-                  case "research":
-                    return (
-                      <ResearchGameCard
-                        key={item.entry.key}
-                        entry={item.entry}
-                        gameLink={item.entry.gameLink}
-                        media={item.media}
-                      />
-                    );
-                  case "imported":
-                    return (
-                      <ImportedThreejsCard
-                        key={item.entry.key}
-                        entry={item.entry}
-                        gameLink={item.entry.gameLink}
-                        media={item.media}
-                      />
-                    );
-                  case "submitted":
-                    return (
-                      <CommunityWorkCard work={item.work} key={item.work.key} />
-                    );
-                  case "native":
-                    return (
-                      <ExampleCard
-                        key={item.entry.key}
-                        game={item.entry.data}
-                        gameLink={item.entry.gameLink}
-                        descriptionLanguage={item.entry.descriptionLanguage}
-                        media={item.media}
-                      />
-                    );
-                }
-              })}
-            </div>
-            {hydrated && pagination.pages > 1 && (
+            {failed && (
+              <p className="community-error" role="alert">
+                {t(
+                  "Could not load game cards. You can still open games from the title index.",
+                )}{" "}
+                <button onClick={retry}>{t("Retry")}</button>
+              </p>
+            )}
+            {!ready && !failed && (
+              <div className="gallery-loading" aria-hidden="true">
+                {Array.from({ length: 4 }, (_, i) => (
+                  <div key={i} />
+                ))}
+              </div>
+            )}
+            {ready && (
+              <div
+                id="game-examples"
+                className="example-grid"
+                role="region"
+                aria-label={t("Game examples")}
+              >
+                {visibleGames.map((item) => {
+                  switch (item.type) {
+                    case "research":
+                      return (
+                        <ResearchGameCard key={item.entry.key} {...item} />
+                      );
+                    case "imported":
+                      return (
+                        <ImportedThreejsCard key={item.entry.key} {...item} />
+                      );
+                    case "submitted":
+                      return (
+                        <CommunityWorkCard
+                          work={item.work}
+                          key={item.work.key}
+                        />
+                      );
+                    case "native":
+                      return <ExampleCard key={item.entry.key} {...item} />;
+                  }
+                })}
+              </div>
+            )}
+            {hydrated && ready && pagination.pages > 1 && (
               <div className="catalog-bottom-pagination gallery-pagination">
                 <CollectionPagination
                   pagination={pagination}
@@ -591,12 +543,11 @@ export default function Examples() {
             )}
           </>
         )}
-        {!gameCount && (
+        {ready && !gameCount && (
           <IndexEmpty
             title="No games found."
             body="Try another search or change a filter."
             className="gallery-empty"
-            seed={29}
           >
             {activeFilters.length > 0 && (
               <ul
@@ -629,10 +580,23 @@ export default function Examples() {
           </IndexEmpty>
         )}
       </div>
+      {(!hydrated || failed) && (
+        <section className="gallery-title-index" id="game-title-index">
+          <h2>{t("Game title index")}</h2>
+          <div>
+            {titles.map(([key, title, destination]) => (
+              <article key={key} data-content-ref={key}>
+                <a href={publicAsset(destination)} dir="auto">
+                  {title}
+                </a>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
       <section id="community-collections" className="gallery-collections">
         <header className="gallery-section-head">
-          <h2>{emphasize(t("Community *collections*"))}</h2>
-          <p>{t("Discover more projects in community-curated collections.")}</p>
+          <h2>{emphasize(t("Community-curated *Awesome Lists*"))}</h2>
         </header>
         <div className="content-grid community-collections">
           {collections.map((entry) => (

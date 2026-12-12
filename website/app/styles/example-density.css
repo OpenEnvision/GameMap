@@ -1,3 +1,51 @@
-/* The Examples catalogue density (columns 1/2/3/4/5 at 0/600/960/1200/1600px,
-   three-line summaries) now lives with the rest of the gallery template in
-   gallery.css, which loads after the legacy stylesheets. */
+/* Games with no capture use the extra width for a legible project summary.
+   At a mixed page boundary preserve the grid of genuine gameplay images. */
+#game-examples.example-grid:not(:has(> [data-cover-kind])) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+@media (max-width: 759px) {
+  #game-examples.example-grid:not(:has(> [data-cover-kind])) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+#game-examples > .example-card:not([data-cover-kind]) {
+  --access-tone: var(--tax-engine-mcp);
+  background:
+    linear-gradient(
+      125deg,
+      color-mix(in srgb, var(--access-tone) 6%, transparent),
+      transparent 44%
+    ),
+    var(--panel);
+}
+#game-examples
+  > .example-card[data-access-kind="playable"]:not([data-cover-kind]) {
+  --access-tone: var(--accent);
+}
+#game-examples
+  > .example-card[data-access-kind="source"]:not([data-cover-kind]) {
+  --access-tone: var(--tax-2d);
+}
+#game-examples
+  > .example-card[data-access-kind="reference"]:not([data-cover-kind]) {
+  --access-tone: var(--tax-world);
+}
+#game-examples > .example-card:not([data-cover-kind]) .card-access {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--body);
+}
+#game-examples > .example-card:not([data-cover-kind]) .card-access::before {
+  display: none;
+}
+#game-examples > .example-card:not([data-cover-kind]) .card-access svg {
+  color: color-mix(in srgb, var(--access-tone) 74%, var(--ink));
+}
+#game-examples.example-grid:not(:has(> [data-cover-kind])) .example-body {
+  padding: clamp(16px, 1.5vw, 21px);
+}
+#game-examples.example-grid:not(:has(> [data-cover-kind])) .example-links {
+  gap: 4px 18px;
+}

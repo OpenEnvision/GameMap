@@ -1,14 +1,38 @@
-# Calibrating experiments with native engine operations
+# Engine API completion signals and recovery checks
 
-A playtesting agent presses Interact and nothing happens. Repeating its policy on ten more levels tells you little until the input probe itself works. In Godot 4.5, `action_press()` changes the polled action state. Code listening in `Node._input()` receives input through a different path. To inject an event into that path, the engine exposes `parse_input_event()`. [Godot 4.5 Input API](https://docs.godotengine.org/en/4.5/classes/class_input.html#class-input-method-action-press)
+Before scoring a playtesting agent, verify that a known input reaches the game. In Godot 4.5, `action_press()` changes the polled action state. A handler in `Node._input()` receives events. Use `parse_input_event()` to exercise that route, as described in the [Godot 4.5 Input API](https://docs.godotengine.org/en/4.5/classes/class_input.html#class-input-method-action-press).
 
-Calibrate the harness with a scene whose expected effect is known. Log the handler invocation and an independently observed effect, such as the inventory count before and after a pickup. Compare a real key press, a synthetic event and a trial with no input. Restore the item, inventory, focus and action state before each trial. If only one delivery path fails, report the unavailable input path alongside the agent's score. Repeatedly issuing an action while the first event is pending can award a pickup twice.
+Set up one pickup and an empty inventory. Reset the item, action state, focus and inventory before each trial. Record both the handler call and the item count.
+
+| Trial | Expected result | If it differs |
+| --- | --- | --- |
+| No input | The count stays at zero. | Check for leftover events or automatic pickup. |
+| One physical key press | The intended handler runs and the count becomes one. | Check focus, bindings and pickup range before testing automation. |
+| One equivalent synthetic event | The same handler runs and the count becomes one. | If the handler never runs, trace event delivery. If it runs twice, check for duplicate submissions before retrying. |
 
 ## How to read lifecycle limits
 
-Each row distinguishes known completion/persistence behavior from unknown cancellation, retry and recovery semantics. “Unknown” marks a behavior left unspecified by the examined sources. Unless a row explicitly states otherwise, idempotent retry, transactional rollback, safe concurrent writers, crash/power-loss durability and complete application reset remain **unknown**. A successful API call, callback, file write or process exit alone does not establish accepted production output.
+For each operation, find the signal that tells you when to inspect its result. For an import, wait for the task to finish, inspect the returned objects, then verify that a fresh session opens the intended saved assets. If a wait expires, inspect the existing task and destination before resubmitting.
 
-Version scope: Epic sources vary across versioned experimental Python 5.4/5.5/5.6/5.8 and rolling pages displayed as 5.8. Unity sources include 6000.0, CLI 6000.3, Test Framework 1.4.6, AI Navigation 2.0 and Input System 1.9. FMOD sources are 2.04 (pages identified 2.04.00, 2026-09-29). Max references are 2024; Substance documentation is rolling. Use the exact per-row links and source scope index below rather than assuming one coherent installed stack.
+**Unknown** means the cited source leaves the behaviour open. Verify cancellation, repeat execution, rollback, concurrent writes, crash recovery and reset independently if your workflow relies on them.
+
+Check versions per row. The examples span Unreal Python 5.4 through 5.8, Unity 6000.0, CLI 6000.3, Test Framework 1.4.6, AI Navigation 2.0, Input System 1.9, FMOD 2.04 and 3ds Max 2024. Substance documentation changes over time.
+
+## Turn a pickup test into a reliable build check
+
+Run the no-input case immediately after a successful pickup. Run it again in a fresh process. A difference suggests a leaked event, stale inventory or persistent listener. Reverse the order and save the order with the report. [Epic's automation test guidelines](https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine) advise treating prior state and test order as unreliable. Give parallel workers independent save slots and output directories.
+
+Before launch, save the expected case IDs and the build identifier. At the reporting deadline, reconcile the selected cases against the first result for each ID. A worker that exits before discovery can produce a clean process exit with no observations. Keep those cases visible.
+
+| Example first run | Count | Decision |
+| --- | --- | --- |
+| Passed with the expected item count | 17 | Retain the matching input trace |
+| Assertion failed | 1 | Preserve the failing inventory and handler log before retrying |
+| Worker stopped before a result | 2 | Mark incomplete and recover the worker log |
+
+Here 17 of 20 selected cases passed on the first attempt. Only 18 produced a gameplay verdict. If the assertion passes on retry, annotate it as intermittent and keep both results. [Playwright's retry model](https://playwright.dev/docs/test-retries) makes this distinction explicit for browser tests. A passing retry alone cannot distinguish a timing bug in the game from a race in the test driver.
+
+As a negative control, disable the pickup handler in a disposable test build. The synthetic input case must now fail on the missing pickup. If it still passes, inspect whether the driver sets inventory directly or reads a result from an earlier run.
 
 ## Unreal: authoring, import and persistence
 
@@ -223,7 +247,7 @@ For the separate Wwise Authoring output boundary, [SoundBank generation and arti
 
 [Studio stealing modes](https://www.fmod.com/docs/2.04/studio/event-macro-controls-reference.html#stealing) distinguish Oldest/Furthest/Quietest (stop the selected instance), Virtualize (quiet instances continue without output and can become real as relative audibility or capacity changes) and None (refuse new playback while at the limit). These are event max-instance policies, not Core software-channel limits. [Core resource management, Interaction with the Core API Virtual Voice System](https://www.fmod.com/docs/2.04/api/managing-resources-in-the-core-api.html) documents that `EventInstance::isVirtual == false` can coexist with some or all underlying Core Channels being virtual because of the software-channel limit. A real Studio event therefore does not prove audible Core voices.
 
-**Proposed acceptance contract.** Record instance identity, API result, callback type, playback enum, pause state, event virtualization, applicable Core voice limits and stop intent separately. Join these observations to the existing captured-output evidence. Distinguish refusal, invalidated observation, normal native stop and verified audible completion. Neither STOPPED nor PLAYING nor event-level nonvirtual status is a standalone audible-success gate. Reconcile uncertain starts before retrying.
+**Acceptance criteria.** Record instance identity, API result, callback type, playback enum, pause state, event virtualization, applicable Core voice limits and stop intent separately. Join these observations to the existing captured-output evidence. Distinguish refusal, invalidated observation, normal native stop and verified audible completion. Neither STOPPED nor PLAYING nor event-level nonvirtual status is a standalone audible-success gate. Reconcile uncertain starts before retrying.
 
 **Unimplemented fixtures:** polyphony refusal with no STOPPED callback; Studio-real/Core-virtual playback under a constrained software-channel limit; pause while PLAYING; handle invalidation before terminal polling; virtual-to-real restoration. Capture onset and intended tail separately. No fixture, adapter, engine/API/model execution or physical-device measurement was performed.
 
@@ -266,7 +290,7 @@ Repeat markers across the intended session to separate offset from drift. Device
 
 ## Source scope and migration accounting
 
-The entries below retain version boundaries from inspected source records. This list is not an additional unique-tool count. The Wwise header was independently refetched and pinned to commit `be96b3af20bf27647f458bac10d973a63cd75e02` (January 25, 2018). Its [version header](https://github.com/audiokinetic/WwiseIncludes/blob/be96b3af20bf27647f458bac10d973a63cd75e02/SDK/include/AK/AkWwiseSDKVersion.h) identifies **2017.2.0 build 6500**. Those lifecycle claims are historical source evidence, not current-Wwise or installed-SDK compatibility claims. Movie Render Graph deliberately preserves the corrected fatal-error/cancellation distinction. Niagara CPU overhead remains a performance constraint, not concurrency evidence.
+Match each claim to the version below. For example, the Wwise [version header](https://github.com/audiokinetic/WwiseIncludes/blob/be96b3af20bf27647f458bac10d973a63cd75e02/SDK/include/AK/AkWwiseSDKVersion.h) at commit `be96b3af20bf27647f458bac10d973a63cd75e02` from January 25, 2018 identifies **2017.2.0 build 6500**. Check your SDK before relying on its event lifecycle.
 
 - [Unreal Editor Python scripting](https://dev.epicgames.com/documentation/en-us/unreal-engine/scripting-the-unreal-editor-using-python): page labeled UE 5.8; not a verified installed version
 - [AssetTools API](https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/AssetTools?application_version=5.6): UE Python 5.6 experimental

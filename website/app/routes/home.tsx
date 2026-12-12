@@ -4,13 +4,18 @@ import {
   useLoaderData,
   type LoaderFunctionArgs,
 } from "react-router";
-import { ArrowRight, ArrowUpRight, Search } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Gamepad2, Layers3 } from "lucide-react";
 import { Link, useNavigate, useSiteI18n } from "../lib/i18n";
 import { contentFor, sources, url } from "../../content/registry.server";
-import { retiredDocumentTarget } from "../../content/site";
-import { categories, publicAsset } from "../lib/catalog";
-import { pillars } from "../lib/pillars";
-import { seeded } from "../lib/motion";
+import { categories, publicAsset, typeLabels } from "../lib/catalog";
+import { isCatalogResource } from "../../src/types";
+import { agentToolkitEntries } from "../../content/agent-browser";
+import { engineMcpDirectory, engineMcpTargets } from "../lib/engine-mcp";
+import {
+  allResourcesDirectory,
+  matchesResourceFilters,
+  resourceDirectoryFilters,
+} from "../lib/resource-directory";
 import { communityEnabled } from "../lib/community";
 import {
   exampleGameFacets,
@@ -19,26 +24,72 @@ import {
   researchLedger,
 } from "../lib/collection-stats";
 import { researchRecordVisible } from "../../content/research-visibility";
-import { useOpenAtlasSearch } from "../lib/search-state";
-import { PlanetHero } from "../components/home/planet-hero";
+import { PixelIcon } from "../components/home/pixel-icon";
 import { HomeStory } from "../components/home/story";
 import { GameWall, type WallGame } from "../components/home/game-wall";
-import { AtlasBento } from "../components/home/bento";
-import { ToolMarquee, type MarqueeTool } from "../components/home/marquee";
+import { AtlasBento, EngineBridges } from "../components/home/bento";
+import { ToolShowcase, type HomeTool } from "../components/home/marquee";
+import { useCommunityWorks } from "../components/community-work-card";
 
-/** The "Play" chapter shows the first of these builds that has a screenshot. */
-const storyPlayIds = [
-  "dragons-reach-claude",
-  "long-wind-claude",
-  "moonlight-mayhem-codex",
+// Each feature ties a short exercise to an actual build and its author's notes.
+const studies = [
+  {
+    id: "long-wind-claude",
+    focus: "Timing a parry",
+    prompt:
+      "Face the first boss and guard early, then try just before impact. Watch how the character reacts. Can you tell when the timing was right?",
+    context:
+      "The creator describes playtesting Claude Code’s changes and using Tripo and Mixamo for characters and animation.",
+    controls: "WASD to move · Q to lock on · Space to dodge",
+  },
+  {
+    id: "dragons-reach-claude",
+    focus: "Designing a glide",
+    prompt:
+      "Jump from the same ledge twice. Start gliding at different heights and compare your landing spots. Which islands can you reach?",
+    context:
+      "Read the initial prompt alongside the creator’s follow-up changes to see where the generated terrain needed work.",
+    controls: "WASD to move · Space to jump and glide",
+  },
+  {
+    id: "flux-codex-runner",
+    focus: "A one-button game",
+    prompt:
+      "Flip gravity early, then late, as you approach an obstacle. Notice what the animation and sound tell you about a collision.",
+    context:
+      "The creator documents seven milestones with Codex, from collision handling to sound, controls and visual feedback.",
+    controls: "Tap or press Space to flip · P to pause",
+  },
 ];
-/** The wall shows a fixed, seeded shuffle so prerendered HTML is stable. */
-const WALL_SIZE = 80;
-const WALL_SEED = 0x6a3e;
+/** The gallery uses verified playable links and each project's own screenshot. */
+const featuredGames = [
+  "open3d-unsung-vale",
+  "open3d-neon-racer",
+  "jam-omens-ascent",
+  "jam-absurd-herd",
+  "long-wind-claude",
+  "jam-bubble-bubble",
+  "open3d-palmera-bay",
+  "open3d-gist-minecraft",
+  "jam-big-black-book-of-magic",
+  "open3d-langenium",
+  "open3d-iridium-reach-demo",
+  "open3d-forget-to-foresee",
+];
+const featuredEngineIds = [
+  "unity-cli-mcp",
+  "unreal-editor-mcp",
+  "godot-mcp",
+  "roblox-studio-mcp",
+  "mcp-for-blender",
+  "phaser-editor-mcp",
+  "cocos-creator-mcp",
+  "gdevelop-ai-mcp",
+];
 const buildToolIds = [
   "claude-code",
   "codex",
-  "gemini-cli",
+  "antigravity",
   "godot-engine",
   "unity-engine",
   "threejs",
@@ -46,39 +97,67 @@ const buildToolIds = [
   "meshy",
   "pixellab",
 ];
-const marqueeRows = [
-  [
-    "codex",
-    "claude-code",
-    "gemini-cli",
-    "cline",
-    "openhands",
-    "godot-engine",
-    "unity-engine",
-    "unreal-engine",
-    "threejs",
-    "phaser",
-    "blender",
-  ],
-  [
-    "pixellab",
-    "meshy",
-    "scenario",
-    "hunyuan3d-2",
-    "triposr",
-    "elevenlabs-sfx",
-    "stable-audio-open",
-    "playwright-mcp",
-    "convai",
-    "react-three-fiber",
-    "genie",
-    "marble",
-  ],
+const toolGroups = [
+  {
+    id: "code",
+    label: "Coding agents",
+    ids: [
+      "codex",
+      "claude-code",
+      "antigravity",
+      "qwen-code",
+      "cline",
+      "openhands",
+    ],
+  },
+  {
+    id: "engines",
+    label: "Engines & rendering",
+    ids: [
+      "godot-engine",
+      "unity-engine",
+      "unreal-engine",
+      "threejs",
+      "phaser",
+      "cocos-creator",
+      "defold",
+    ],
+  },
+  {
+    id: "art",
+    label: "Art & animation",
+    ids: [
+      "pixellab",
+      "pixelorama",
+      "aseprite",
+      "blender",
+      "meshy",
+      "material-maker",
+      "mixamo",
+      "spine",
+    ],
+  },
+  {
+    id: "production",
+    label: "Game design & audio",
+    ids: [
+      "google-playground",
+      "astrocade",
+      "tiled",
+      "ink",
+      "elevenlabs-sfx",
+      "chiptone",
+      "fmod-studio",
+    ],
+  },
 ];
-/** Documents move between topic folders, so the loader follows the site's
- *  redirect table to each guide's current address. */
-const startGuide = "/docs/practical-guide/";
-const contributingGuide = "/docs/contributing/";
+const heroStats = [
+  { path: "/examples/", label: "Games" },
+  { path: allResourcesDirectory, label: "Resources" },
+  { path: "/papers/", label: "Papers" },
+  { path: "/research/", label: "Repositories" },
+  { path: "/agents/", label: "Agent toolkit" },
+];
 /** A chip names the product, not the page: "Godot Engine · Official
  *  Documentation" and "Genie: Generative Interactive Environments" read as
  *  "Godot Engine" and "Genie" (the full title stays on the link). */
@@ -92,50 +171,51 @@ export function loader({ request }: LoaderFunctionArgs) {
   const media = sources.learningMedia;
   const examples = content.all("example");
   const exampleById = new Map(examples.map((entry) => [entry.id, entry]));
-  // Every example with a reviewed screenshot, shuffled deterministically.
-  const random = seeded(WALL_SEED);
-  const pool = examples.filter((entry) => media[entry.id]);
-  for (let index = pool.length - 1; index > 0; index--) {
-    const swap = Math.floor(random() * (index + 1));
-    [pool[index], pool[swap]] = [pool[swap], pool[index]];
-  }
-  // The wall renders plain anchors; only GameMap addresses need the site base.
-  const base = import.meta.env.BASE_URL;
-  const wall: WallGame[] = pool.slice(0, WALL_SIZE).map((entry) => ({
-    id: entry.id,
-    title: entry.title,
-    src: publicAsset(media[entry.id].src),
-    alt: media[entry.id].alt,
-    url:
-      content.gameLinkFor(entry)?.url || base + entry.url.replace(/^\/+/, ""),
-  }));
+  const wall: WallGame[] = featuredGames.flatMap((id) => {
+    const entry = exampleById.get(id);
+    if (!entry || !media[id]) return [];
+    const link = content.gameLinkFor(entry);
+    if (link?.kind !== "playable") return [];
+    return [
+      {
+        id,
+        title: entry.title,
+        src: publicAsset(media[id].src),
+        engine: entry.data.engine,
+        track: entry.data.track,
+        url: link.url,
+      },
+    ];
+  });
   // Every figure is counted the way the page it links to counts it.
   const games = exampleGames(content);
   const gameFigures = gameStats(exampleGameFacets(games));
+  const catalogResources = content
+    .all("resource")
+    .filter(({ data }) => isCatalogResource(data));
+  const countResourcesAt = (path: string) => {
+    const filters = resourceDirectoryFilters(
+      new URLSearchParams(path.split("?")[1]),
+      [],
+    );
+    const saved = new Set<string>();
+    return catalogResources.filter(({ data }) =>
+      matchesResourceFilters(data, filters, saved),
+    ).length;
+  };
   const counts: Record<string, number> = {
     "/examples/": gameFigures.total,
-    "/resources/": total("resource"),
-    "/agents/": total("agent"),
+    "/resources/": countResourcesAt("/resources/"),
+    [allResourcesDirectory]: countResourcesAt(allResourcesDirectory),
+    "/agents/": agentToolkitEntries(content.all("agent")).length,
     "/testing/": total("testing"),
     "/papers/": total("paper"),
     "/research/": researchLedger(content).filter((entry) =>
       researchRecordVisible("repository-research", entry.data),
     ).length,
-    // One logical guide per English/Chinese pair, in either locale.
-    "/docs/": new Set(
-      content.all("document").map((entry) => entry.id.replace(/^zh\//, "")),
-    ).size,
   };
-  const pillarCounts = Object.fromEntries(
-    pillars.map((pillar) => [
-      pillar.id,
-      pillar.links.reduce((sum, link) => sum + (counts[link.path] ?? 0), 0),
-    ]),
-  );
-  const resources = new Map(
-    content.all("resource").map((entry) => [entry.id, entry]),
-  );
-  const tool = (id: string): MarqueeTool | null => {
+  const resources = new Map(catalogResources.map((entry) => [entry.id, entry]));
+  const tool = (id: string): HomeTool | null => {
     const entry = resources.get(id);
     const identity = sources.identities[id as keyof typeof sources.identities];
     if (!entry || entry.data.collection !== "tools" || !identity?.asset)
@@ -149,94 +229,85 @@ export function loader({ request }: LoaderFunctionArgs) {
       background: identity.background === "dark" ? "dark" : "light",
       wide: Boolean(identity.wide),
       category: entry.data.category,
+      label:
+        entry.data.category === "agents"
+          ? typeLabels[entry.data.type]
+          : categories.find((category) => category.id === entry.data.category)!
+              .label,
     };
   };
   const tools = (ids: readonly string[]) =>
-    ids.map(tool).filter((value): value is MarqueeTool => value !== null);
-  const playCandidates = [
-    ...storyPlayIds.map((id) => exampleById.get(id)),
-    ...pool,
-    ...examples,
-  ].filter(
-    (entry, index, list): entry is (typeof examples)[number] =>
-      Boolean(entry && media[entry.id]) &&
-      list.findIndex((item) => item?.id === entry?.id) === index,
-  );
-  const play = (playCandidates[0] ?? examples[0]).data;
-  const companion = playCandidates[1]?.data;
-  const secondary = playCandidates[2]?.data;
+    ids.map(tool).filter((value): value is HomeTool => value !== null);
+  const features = studies.flatMap(({ id, ...study }) => {
+    const entry = exampleById.get(id);
+    if (!entry || !media[id]) return [];
+    const game = content.gameLinkFor(entry);
+    const { source, tutorial, engine, track } = entry.data;
+    if (game?.kind !== "playable" || !source?.url || !tutorial?.url) return [];
+    return [
+      {
+        ...study,
+        id,
+        title: entry.title,
+        engine,
+        track,
+        image: publicAsset(media[id].src),
+        url: game.url,
+        source: source.url,
+        notes: tutorial.url,
+        promptFile: tutorial.kind === "prompt",
+      },
+    ];
+  });
   return {
-    docs: {
-      start: retiredDocumentTarget(startGuide) ?? startGuide,
-      contributing:
-        retiredDocumentTarget(contributingGuide) ?? contributingGuide,
-    },
+    featuredBridges: featuredEngineIds.flatMap((id) => {
+      const entry = resources.get(id);
+      const engine = engineMcpTargets[id];
+      if (entry?.data.category !== "engine-mcp" || !engine) return [];
+      return [
+        {
+          id,
+          category: entry.data.category,
+          title: entry.title,
+          summary: entry.description,
+          url: entry.url,
+          engine: engine.name,
+        },
+      ];
+    }),
     wall,
     wallStats: gameFigures,
     counts,
-    pillarCounts,
-    stats: [
-      { path: "/examples/", label: "Game examples" },
-      { path: "/resources/", label: "Resources" },
-      { path: "/papers/", label: "Papers" },
-      { path: "/research/", label: "Repository research" },
-      { path: "/agents/", label: "Agent toolkit" },
-    ]
-      .map((stat) => ({
-        ...stat,
-        count: counts[stat.path],
-        path:
-          stat.path === "/resources/"
-            ? "/resources/?collection=all"
-            : stat.path,
-      }))
-      .filter((stat) => stat.count > 0)
-      .slice(0, 4),
-    categoryCounts: Object.fromEntries(
-      categories.map((category) => [
-        category.id,
-        content
-          .all("resource")
-          .filter((entry) => entry.data.category === category.id).length,
-      ]),
-    ),
+    mcpCount: countResourcesAt(engineMcpDirectory),
     story: {
       tools: tools(buildToolIds),
-      play: {
-        title: play.title,
-        track: play.track,
-        engine: play.engine,
-        summary: play.description,
-        media: media[play.id],
-        companion: companion
-          ? {
-              title: companion.title,
-              track: companion.track,
-              engine: companion.engine,
-              media: media[companion.id],
-            }
-          : undefined,
-        secondary: secondary
-          ? {
-              title: secondary.title,
-              track: secondary.track,
-              engine: secondary.engine,
-              media: media[secondary.id],
-            }
-          : undefined,
-      },
+      features,
     },
-    marquee: marqueeRows.map(tools),
+    toolkit: toolGroups.map(({ id, label, ids }) => ({
+      id,
+      label,
+      tools: tools(ids),
+    })),
   };
 }
 
 export default function Home() {
-  const { t, locale } = useSiteI18n();
-  // Chinese headlines close with full-width punctuation and need no space
-  // between two translated segments; Latin text keeps its period and spaces.
-  const zh = locale === "zh";
-  const openSearch = useOpenAtlasSearch();
+  const { t } = useSiteI18n();
   const data = useLoaderData<typeof loader>();
+  const { works } = useCommunityWorks();
+  const wallStats = gameStats(
+    works.map(({ track, accessKind }) => [track, accessKind]),
+    data.wallStats,
+  );
+  const counts: Record<string, number> = {
+    ...data.counts,
+    "/examples/": wallStats.total,
+    "/examples/?access=playable": wallStats.playable,
+  };
+  const stats = heroStats.filter(({ path }) => counts[path] > 0).slice(0, 4);
+  const [aboutPrefix, aboutSuffix] = t(
+    "GameMap is an AI gaming platform by {partners}.",
+  ).split("{partners}");
   const location = useLocation();
   const navigate = useNavigate();
   useEffect(() => {
@@ -245,9 +316,7 @@ export default function Home() {
     const routes: Record<string, string> = {
       library: "/resources/",
       saved: "/resources/?saved=1",
-      learn: "/examples/",
       test: "/testing/",
-      notes: "/docs/",
     };
     if (view && routes[view]) {
       query.delete("view");
@@ -262,143 +331,180 @@ export default function Home() {
       );
     } else if (location.hash.startsWith("#resource/"))
       navigate("/resources/" + location.hash, { replace: true });
+    else if (location.hash === "#models-and-mcp") {
+      const frame = requestAnimationFrame(() =>
+        document
+          .getElementById("toolkit")
+          ?.scrollIntoView({ behavior: "instant" }),
+      );
+      return () => cancelAnimationFrame(frame);
+    }
   }, [location.search, location.hash, navigate]);
 
   return (
     <main id="main-content" className="site-main home-page">
-      <title>{t("GameMap — Find your next playable idea")}</title>
+      <title>{t("GameMap — AI game development atlas")}</title>
       <meta
         name="description"
         content={t(
-          "The tools, working examples, and practical knowledge to build games with AI. Less wandering. More making.",
+          "Explore playable games, developer tools, and research for building games with AI.",
         )}
       />
-
-      {/* 1. Hero: a living planet under a sunrise. */}
       <section className="hm-hero" aria-labelledby="hm-hero-title">
-        <PlanetHero />
+        <img
+          className="hm-landscape"
+          fetchPriority="high"
+          src={publicAsset("brand/sunset-valley.webp")}
+          width="2021"
+          height="778"
+          alt=""
+        />
+        <div className="hm-fireflies" aria-hidden="true">
+          <i />
+          <i />
+          <i />
+          <i />
+          <i />
+          <i />
+          <i />
+          <i />
+        </div>
         <div className="hm-hero-copy">
+          <p className="hm-eyebrow">
+            <PixelIcon name="spark" />
+            {t("AI game development atlas")}
+          </p>
           <h1 id="hm-hero-title" className="hm-hero-title">
-            {t("Ideas worth building.")}
-            <br />
-            <em>
-              {t("Playable worlds")}
-              {zh ? "\u3002" : null}
-            </em>
-            {zh ? null : <span className="brand-period">.</span>}
+            <img
+              src={publicAsset("brand/gamemap-pixel.svg")}
+              width="546"
+              height="112"
+              alt="GameMap"
+            />
           </h1>
           <p className="hm-hero-lede">
             {t(
-              "The tools, working examples, and practical knowledge to build games with AI. Less wandering. More making.",
+              "Explore playable games, developer tools, and research for building games with AI.",
             )}
           </p>
-          <form
-            className="hero-search hm-search"
-            role="search"
-            onSubmit={(event) => {
-              event.preventDefault();
-              const form = new FormData(event.currentTarget);
-              openSearch(String(form.get("q") || ""));
-            }}
-          >
-            <Search size={19} aria-hidden="true" />
-            <input
-              name="q"
-              aria-label={t("Search all game development content")}
-              placeholder={t("Search guides, tools, games or papers…")}
-              autoComplete="off"
-            />
-            <button
-              type="submit"
-              aria-label={t("Search all content from home")}
-            >
-              <ArrowRight size={19} />
-            </button>
-          </form>
           <div className="hm-hero-actions">
-            <Link className="button button-primary" to="/resources/">
-              {t("Explore the resources")}
-              <ArrowRight size={16} />
+            <Link
+              className="button button-primary"
+              to="/examples/?access=playable"
+            >
+              <Gamepad2 size={21} />
+              {t("Play {count} games", { count: wallStats.playable })}
             </Link>
-            <Link className="button button-secondary" to={data.docs.start}>
-              {t("Find a starting point")}
-              <ArrowUpRight size={16} />
+            <Link
+              className="button button-secondary"
+              to={allResourcesDirectory}
+            >
+              <Layers3 size={19} />
+              {t("Browse resources")}
             </Link>
           </div>
-        </div>
-        <div className="hm-hero-foot">
           <nav className="hm-stats" aria-label={t("The atlas at a glance")}>
-            {data.stats.map((stat) => (
+            {stats.map((stat) => (
               <Link key={stat.path} to={stat.path} className="hm-stat">
-                <strong>{stat.count}</strong>
-                <span>
-                  {t(stat.label)}
-                  <ArrowUpRight size={12} aria-hidden="true" />
-                </span>
+                <strong>{counts[stat.path].toLocaleString("en-US")}</strong>
+                <span>{t(stat.label)}</span>
               </Link>
             ))}
           </nav>
-          <span className="hm-scroll-cue" aria-hidden="true">
-            <span>{t("Scroll to explore")}</span>
-            <i />
-          </span>
         </div>
       </section>
-
-      {/* 2. The story: idea, build, play. */}
+      <section
+        id="about"
+        className="hm-about"
+        aria-labelledby="hm-about-title"
+        tabIndex={-1}
+      >
+        <h2 id="hm-about-title" className="hm-title">
+          <PixelIcon name="map" />
+          {t("About GameMap")}
+        </h2>
+        <div className="hm-about-copy">
+          <p>
+            {aboutPrefix}
+            <strong>OpenEnvision X Tencent</strong>
+            {aboutSuffix}
+          </p>
+          <p>
+            {t(
+              "It brings together AI games, source code, development tools and research papers.",
+            )}
+          </p>
+        </div>
+      </section>
+      <GameWall games={data.wall} />
       <HomeStory
-        counts={data.counts}
+        counts={counts}
         tools={data.story.tools}
-        play={data.story.play}
+        features={data.story.features}
       />
 
-      {/* 3. The wall of worlds: the whole collection behind one number. */}
-      <GameWall games={data.wall} stats={data.wallStats} />
-
-      {/* 4. Collection directories and resource tasks. */}
-      <AtlasBento
-        pillarCounts={data.pillarCounts}
-        counts={data.counts}
-        categoryCounts={data.categoryCounts}
-      />
-
-      {/* 5. The toolkit in motion. */}
-      <section className="hm-toolkit" aria-labelledby="hm-toolkit-title">
-        <div className="hm-toolkit-head">
-          <div>
-            <h2 id="hm-toolkit-title" className="hm-title">
-              <span>{t("Pick a tool.")}</span>
-              {zh ? null : " "}
-              <em>{t("Start making.")}</em>
-            </h2>
-          </div>
-          <Link className="inline-link" to="/resources/?collection=all">
-            {data.counts["/resources/"]
+      <section
+        className="hm-toolkit"
+        id="toolkit"
+        aria-labelledby="hm-toolkit-title"
+      >
+        <div className="hm-section-head">
+          <h2 id="hm-toolkit-title" className="hm-title">
+            <PixelIcon name="chest" />
+            {t("Developer tools")}
+          </h2>
+          <Link className="inline-link" to={allResourcesDirectory}>
+            {counts[allResourcesDirectory]
               ? t("Browse all {count} resources", {
-                  count: data.counts["/resources/"],
+                  count: counts[allResourcesDirectory],
                 })
               : t("Browse all resources")}
             <ArrowRight size={16} />
           </Link>
         </div>
-        <ToolMarquee rows={data.marquee} />
+        <ToolShowcase groups={data.toolkit}>
+          <EngineBridges
+            featuredBridges={data.featuredBridges}
+            mcpCount={data.mcpCount}
+          />
+        </ToolShowcase>
       </section>
 
-      {/* 6. Closing band. */}
+      <AtlasBento counts={counts} />
       <section className="hm-closing" aria-labelledby="hm-closing-title">
         <div className="hm-closing-inner">
-          <h2 id="hm-closing-title" className="hm-title">
-            {t("Made something playable?")}
+          <img
+            className="hm-camp"
+            src={publicAsset("brand/night-camp.webp")}
+            width="1640"
+            height="631"
+            loading="lazy"
+            decoding="async"
+            alt=""
+          />
+          <div className="hm-embers" aria-hidden="true">
+            <i />
+            <i />
+            <i />
+            <i />
+            <i />
+          </div>
+          <h2 id="hm-closing-title" className="hm-outro">
+            {communityEnabled
+              ? t("Made something playable?")
+              : t("Pick a game.")}
             <br />
-            <em>{t("Put it on the map.")}</em>
+            <em>
+              {communityEnabled
+                ? t("Put it on the map.")
+                : t("See how it works.")}
+            </em>
           </h2>
-          {/* Submissions need the community API; static builds point to the
-              catalog and to the contribution guide instead. */}
           {communityEnabled ? (
             <>
               <p>
                 {t(
-                  "Share a playable link, the build story and the source. Other makers play it, rate it and learn from it.",
+                  "Share your game, its source code and the story behind it. Other creators can play it, rate it and leave feedback.",
                 )}
               </p>
               <div className="hm-closing-actions">
@@ -416,20 +522,13 @@ export default function Home() {
             <>
               <p>
                 {t(
-                  "See what other makers shipped, then add yours with a playable link, the build story and the source. The contribution guide shows how.",
+                  "Explore playable demos, source code and development notes in the game collection.",
                 )}
               </p>
               <div className="hm-closing-actions">
                 <Link className="button button-primary" to="/examples/">
                   {t("Browse all games")}
                   <ArrowRight size={16} />
-                </Link>
-                <Link
-                  className="button button-secondary"
-                  to={data.docs.contributing}
-                >
-                  {t("Contribute")}
-                  <ArrowUpRight size={16} />
                 </Link>
               </div>
             </>

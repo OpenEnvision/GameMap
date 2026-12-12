@@ -1,10 +1,16 @@
 {
   "categories": {
     "agents": {
-      "label": "Agents & engine bridges",
-      "documentLabel": "Agents & engine bridges",
+      "label": "Coding agents",
+      "documentLabel": "Coding agents",
       "color": "#6e9d51",
-      "description": "Connect coding agents, skills, and automation bridges to game projects."
+      "description": "Find coding agents for your terminal, editor, desktop or browser, plus practical project workflows."
+    },
+    "engine-mcp": {
+      "label": "Engine & creation MCP servers",
+      "documentLabel": "Engine & creation MCP servers",
+      "color": "#6299af",
+      "description": "Find MCP servers for game engines and tools for building scenes, testing games, or making assets."
     },
     "engines": {
       "label": "Engines & rendering",
@@ -39,12 +45,14 @@
     "runtime": {
       "label": "Runtime AI & NPCs",
       "documentLabel": "Runtime AI & NPCs",
+      "listed": false,
       "color": "#cc8c66",
       "description": "Add conversational characters and AI behavior to running games."
     },
     "testing": {
       "label": "Testing & QA",
       "documentLabel": "Testing & QA",
+      "listed": false,
       "color": "#8ca75c",
       "description": "Check game logic, gameplay, accessibility, and visual behavior."
     },
@@ -57,11 +65,14 @@
     "world": {
       "label": "World models",
       "documentLabel": "World models",
+      "listed": false,
       "color": "#cd85ad",
       "description": "Explore learned simulation, code-based world state, and interactive worlds."
     }
   },
   "types": {
+    "model": "Coding model",
+    "mcp": "MCP server",
     "agent": "Agent",
     "framework": "Framework",
     "skill": "Skill",
@@ -135,10 +146,11 @@
     },
     "learning": {
       "label": "Guides & examples",
-      "description": "Learn from practical guides, official documentation, tutorials, and example projects."
+      "description": "Browse by engine to find official documentation, hands-on tutorials, and downloadable example projects."
     },
     "research": {
       "label": "Research & benchmarks",
+      "listed": false,
       "description": "Explore papers, evaluation benchmarks, and research prototypes with their release limits."
     }
   }

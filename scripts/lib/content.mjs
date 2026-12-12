@@ -1,5 +1,5 @@
 import { build } from "esbuild";
-import { root, readDocuments } from "./documents.mjs";
+import { root } from "./documents.mjs";
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import {
@@ -25,7 +25,7 @@ export async function loadContentRuntime(base = "/", contracts) {
     .join(",");
   const result = await build({
     stdin: {
-      contents: `${imports.join("\n")}\nexport const sourceModules = {${moduleMap}}; export * from './website/content/registry-core'; export * from './website/content/site'; export * from './website/content/models'; export * from './website/content/contracts'; export { default as runtimeTaxonomy } from './website/content/taxonomy.json'; export * from './website/content/assembly'; export * from './website/content/matching'; export * from './website/content/doc-language'; export * from './website/content/locale'; export * from './website/content/localization.server'; export * from './website/content/resource-search'; export { blockText, searchableBlocks, searchFields, searchableText } from './website/content/search'; ${contracts ? "export { sources } from './website/content/git-sources.server';" : ""}`,
+      contents: `${imports.join("\n")}\nexport const sourceModules = {${moduleMap}}; export * from './website/content/registry-core'; export * from './website/content/site'; export * from './website/content/models'; export * from './website/content/contracts'; export { default as runtimeTaxonomy } from './website/content/taxonomy.json'; export * from './website/content/assembly'; export * from './website/content/matching'; export * from './website/content/locale'; export * from './website/content/localization.server'; export * from './website/content/resource-search'; export { blockText, searchableBlocks, searchFields, searchableText } from './website/content/search'; ${contracts ? "export { sources } from './website/content/git-sources.server';" : ""}`,
       resolveDir: root,
       loader: "ts",
     },
@@ -55,9 +55,7 @@ export async function loadContent(base = "/") {
   assertKnownSourceFiles(files, contracts);
   const module = await loadContentRuntime(base, contracts);
   const sources = module.sources;
-  const documents = await readDocuments();
-  const registry = module.createRegistry(sources, documents);
-  module.assertRegistryCoverage(sources, documents, registry);
+  const registry = module.createRegistry(sources);
   const sourceRows = assertSourceModuleCoverage(
     contracts,
     module.sourceModules,
@@ -69,7 +67,7 @@ export async function loadContent(base = "/") {
     ...module,
     sources,
     registry,
-    documents,
+    documents: [],
     contracts,
     sourceRows,
     inputMode: "git",

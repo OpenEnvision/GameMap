@@ -109,5 +109,459 @@
       "3d"
     ],
     "verified": "2026-10-18"
+  },
+  {
+    "id": "gameatlas",
+    "name": "GameAtlas",
+    "category": "3d",
+    "type": "benchmark",
+    "collection": "research",
+    "summary": "Measure whether coding agents can deliver usable meshes, UVs, animation and other game production assets.",
+    "detail": "Ninety-one tasks cover eight disciplines, from image-to-mesh reconstruction and retopology to animation, scene and camera layout, rendering, and layered 2D art. Authors publish task-specific executable checks, task data and a leaderboard. Review the dataset card and the repository's access and environment instructions before running.",
+    "url": "https://github.com/AllSpark-Research/GameAtlas",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2611.36351"
+      },
+      {
+        "label": "Dataset",
+        "url": "https://huggingface.co/datasets/AllSpark-Research/GameAtlas"
+      },
+      {
+        "label": "Project site",
+        "url": "https://allspark-research.github.io/GameAtlas/"
+      }
+    ],
+    "tags": [
+      "game-development",
+      "asset-generation",
+      "benchmark",
+      "spatial-reasoning"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "sprint3d",
+    "name": "Sprint3D",
+    "category": "3d",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Generate a textured GLB from one image and examine how mesh processing affects end-to-end latency.",
+    "detail": "Alaya Lab released code and distilled student weights in November 2026. Its technical report measures image input through exported GLB on an NVIDIA H200 at one specified mesh and texture setting. The student weights use CC BY-NC 4.0. The complete workflow also uses upstream models and components with separate terms.",
+    "url": "https://github.com/AlayaLab/sprint3d",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2611.16701"
+      }
+    ],
+    "tags": [
+      "image-to-3d",
+      "glb",
+      "mesh-processing",
+      "asset-generation"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "trellis-2",
+    "name": "TRELLIS.2",
+    "category": "3d",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Test Microsoft's second-generation image-to-3D model or texture an existing mesh from a reference image.",
+    "detail": "The release includes image-to-3D and shape-conditioned texturing code, a 4B checkpoint and a GLB export example. The O-Voxel representation models color, roughness, metalness and opacity. The authors list Linux and a GPU with at least 24 GB VRAM for local use. Microsoft publishes the model and source under MIT and lists separately licensed dependencies.",
+    "url": "https://github.com/microsoft/TRELLIS.2",
+    "links": [
+      {
+        "label": "Project site",
+        "url": "https://microsoft.github.io/TRELLIS.2/"
+      },
+      {
+        "label": "Model weights",
+        "url": "https://huggingface.co/microsoft/TRELLIS.2-4B"
+      }
+    ],
+    "tags": [
+      "image-to-3d",
+      "pbr",
+      "glb",
+      "texturing"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2025,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "ink3d-texturegen",
+    "name": "Ink3D TextureGen",
+    "category": "3d",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Bake detailed surface color onto an existing mesh from consistent multi-view textured video.",
+    "detail": "The ECCV 2026 release includes rendering and baking scripts, example inputs, intermediate video outputs and downloadable weights. You can use the supplied videos to inspect the bake and GLB export separately from generation. In the documented GLB example, the texture is baked and roughness and metallic are configurable constants.",
+    "url": "https://github.com/YueHan99/Ink3D.TextureGen",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2607.01222"
+      },
+      {
+        "label": "Model weights",
+        "url": "https://huggingface.co/Yuehavingfun/orbitpainter-single"
+      },
+      {
+        "label": "Sample outputs",
+        "url": "https://huggingface.co/datasets/Yuehavingfun/orbitpainter_example_output"
+      }
+    ],
+    "tags": [
+      "mesh-texturing",
+      "texture-baking",
+      "multi-view",
+      "glb"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "matlat",
+    "name": "MatLat",
+    "category": "3d",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Study text-guided PBR material generation with albedo, metallic and roughness channels.",
+    "detail": "The CVPR 2026 project supplies inference code and MatVAE and MatDiff checkpoints. Use the project examples to compare standalone material images and multi-view material predictions for objects. The published checkpoints use CC BY-NC 4.0, and the pipeline calls for separate base and post-processing components.",
+    "url": "https://github.com/KAIST-Visual-AI-Group/MatLat",
+    "links": [
+      {
+        "label": "Project site",
+        "url": "https://matlat-proj.github.io/"
+      },
+      {
+        "label": "Model weights",
+        "url": "https://huggingface.co/32V/MatLat"
+      }
+    ],
+    "tags": [
+      "pbr",
+      "material-generation",
+      "texture",
+      "maps"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "skintokens",
+    "name": "SkinTokens / TokenRig",
+    "category": "3d",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Produce a skeleton hierarchy and per-vertex skinning weights from a mesh with a unified rigging pipeline.",
+    "detail": "The authors provide source, a pretrained TokenRig checkpoint and mesh-to-rig examples for 3D characters. Evaluate bone structure and deformation on the character poses you need. The paper compares it with UniRig, which predicts the skeleton and skinning in separate stages.",
+    "url": "https://github.com/VAST-AI-Research/SkinTokens",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2602.04805"
+      },
+      {
+        "label": "Model weights",
+        "url": "https://huggingface.co/VAST-AI/SkinTokens"
+      }
+    ],
+    "tags": [
+      "rigging",
+      "skeleton",
+      "skinning",
+      "3d-animation"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "mocapanything-v2",
+    "name": "MoCapAnything V2",
+    "category": "3d",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Turn monocular video into joint rotations for a reference skeleton, with a BVH export path.",
+    "detail": "The team ships a reimplementation, pretrained weights and a browser demo for human, animal and object motion. The custom-rig guide covers the Blender preprocessing needed for a rigged FBX. Released V2 code and weights use MIT. Training data and some third-party components are subject to separate access and terms.",
+    "url": "https://github.com/phongdaot/MocapAnything",
+    "links": [
+      {
+        "label": "Project site",
+        "url": "https://animotionlab.github.io/MoCapAnythingV2/"
+      },
+      {
+        "label": "Interactive demo",
+        "url": "https://huggingface.co/spaces/kehong/MoCapAnythingV2"
+      },
+      {
+        "label": "Custom rig guide",
+        "url": "https://github.com/phongdaot/MocapAnything/blob/main/examples/custom_rig/README.md"
+      }
+    ],
+    "tags": [
+      "motion-capture",
+      "retargeting",
+      "bvh",
+      "animation"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "woosh",
+    "name": "Woosh",
+    "category": "audio",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Generate game sound-effect candidates from a text prompt or a reference video and export WAV previews.",
+    "detail": "Sony AI publishes inference code, text- and video-conditioned model weights, sample media and test scripts. Code uses MIT or Apache 2.0 depending on the component, while the downloadable weights use CC BY-NC and each sample archive documents its own terms.",
+    "url": "https://github.com/SonyResearch/Woosh",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2604.01929"
+      },
+      {
+        "label": "Releases",
+        "url": "https://github.com/SonyResearch/Woosh/releases"
+      }
+    ],
+    "tags": [
+      "sound-effects",
+      "text-to-audio",
+      "video-to-audio",
+      "foley"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "controlfoley",
+    "name": "ControlFoley",
+    "category": "audio",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Generate Foley synchronized to video while steering the sound with a text prompt or reference audio.",
+    "detail": "The ACM MM 2026 project provides inference code, downloadable weights and a browser demo. It also publishes ComfyUI workflows and a benchmark for videos whose visible action and text instructions suggest different sounds. The source uses Apache 2.0 and weights use CC BY-NC 4.0.",
+    "url": "https://github.com/xiaomi-research/controlfoley",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2604.15086"
+      },
+      {
+        "label": "Interactive demo",
+        "url": "https://huggingface.co/spaces/YJX-Xiaomi/controlfoley"
+      },
+      {
+        "label": "ComfyUI workflows",
+        "url": "https://github.com/YJX-Research/comfyui-controlfoley-official"
+      }
+    ],
+    "tags": [
+      "foley",
+      "sound-effects",
+      "video-to-audio",
+      "reference-audio"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "flatsounds",
+    "name": "FlatSounds",
+    "category": "audio",
+    "type": "benchmark",
+    "collection": "research",
+    "summary": "Check whether video-to-audio models reflect changes of material, striker or room and synchronize individual impacts.",
+    "detail": "FlatSounds-Physics Verified and the evaluation scripts were released in November 2026. The revised physics set has 302 test cases with acoustic checks, while FlatSounds-Single measures hit timing on annotated recordings. Evaluation code is MIT and the benchmark data is CC BY-NC 4.0.",
+    "url": "https://github.com/Tinglok/flatsounds",
+    "links": [
+      {
+        "label": "Project site",
+        "url": "https://research.nvidia.com/labs/cosmos-lab/flatsounds/"
+      }
+    ],
+    "tags": [
+      "foley",
+      "video-to-audio",
+      "audio-physics",
+      "benchmark"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "foleybench",
+    "name": "FoleyBench",
+    "category": "audio",
+    "type": "benchmark",
+    "collection": "research",
+    "summary": "Compare video-to-audio models on Foley clips with visible sound sources and annotated sound types.",
+    "detail": "The ICASSP 2026 authors publish a benchmark of 5,000 video, audio and text triplets, a long-video set and a public leaderboard. Source-count and sound-type annotations support targeted comparisons. Dataset downloads require accepting the CC BY-NC-SA 4.0 research terms and the source clips retain their own licenses.",
+    "url": "https://gclef-cmu.org/foleybench/",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2511.13219"
+      },
+      {
+        "label": "Dataset",
+        "url": "https://huggingface.co/datasets/FoleyBench/foleybench"
+      },
+      {
+        "label": "Long-video dataset",
+        "url": "https://huggingface.co/datasets/FoleyBench/foleybench-long"
+      }
+    ],
+    "tags": [
+      "foley",
+      "video-to-audio",
+      "audio-evaluation",
+      "benchmark"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "neural-sprite-frame-generation",
+    "name": "Neural Controlled Directional Frame Generation for Sprite Animation",
+    "category": "2d",
+    "type": "paper",
+    "collection": "research",
+    "summary": "Read how an RGBA-aware model fills missing frames before, between or after two known pixel-art frames.",
+    "detail": "The October 2026 preprint compares three specialized temporal directions and reports results on 42 test triplets with visual examples. Use the paper to study alpha handling and compare interpolation with extrapolation. This entry provides the paper and its figures.",
+    "url": "https://arxiv.org/abs/2610.27253",
+    "links": [
+      {
+        "label": "Full text",
+        "url": "https://arxiv.org/html/2610.27253v1"
+      }
+    ],
+    "tags": [
+      "pixel-art",
+      "sprite-animation",
+      "interpolation",
+      "rgba"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "spritekiln-first-character",
+    "name": "SpriteKiln · First character",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Build an animated character from a procedural description and export a pixel-art sprite sheet for your engine.",
+    "detail": "Start with the author's character tutorial and bundled examples. SpriteKiln renders a YAML-described model to directional frames and packs them for formats or runtimes such as Godot, Unity and MonoGame. The repository describes separate terms for sample assets and showcase characters.",
+    "url": "https://github.com/LucasJRamos/spritekiln/blob/main/docs/tutorials/first-character.md",
+    "links": [
+      {
+        "label": "Source repository",
+        "url": "https://github.com/LucasJRamos/spritekiln"
+      }
+    ],
+    "tags": [
+      "pixel-art",
+      "sprite-animation",
+      "sprite-atlas",
+      "procedural-art"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
   }
 ]

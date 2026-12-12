@@ -6847,7 +6847,7 @@ export const threejsaiGames: LearningPath[] = [
       url: "https://www.astrocade.com/games/phantom-ball-world-cup/01KTVARPHW95PXTWZF47PR3VHQ",
       note: "The cited page identifies the game and its publication link.",
     },
-    resourceIds: ["threejs"],
+    resourceIds: ["threejs", "astrocade"],
     intake: {
       dataset: "ThreeJSAI games and driving directories",
       rowId: "cc0f4dc4",

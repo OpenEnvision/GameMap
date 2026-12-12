@@ -3,104 +3,104 @@
   "locale": "zh",
   "documents": {
     "guides/reading-guide": {
-      "sourceHash": "9e0f07c615303fca8ffd92c8ff2190fb5e775370b1c6c2ba6688885745cbd92a",
-      "translationHash": "a4216dba3b64be0dfd87225f7124001c8c8d05a09a076f17ecd3ab6270211b10"
+      "sourceHash": "c9896d53bf15691ac95948984a946bf64c93337faa765ac5c783a22e583578fc",
+      "translationHash": "2593136020411b87bca9976c3ea352970f81263c3b6fab4324dfc022636e93b5"
     },
     "guides/practical-guide": {
-      "sourceHash": "5bc225738a42beaca7bbc6ab1c4b17f8e69eef635f64bfb8c34adb9e0542368f",
-      "translationHash": "178fdd11e8d88fef6c2fa3fe58bd6397307f316254bddafe2b083ed859557ecb"
+      "sourceHash": "9d952f58e164bba7f364379de9d3c509c905a3e3a5717e583233ae6490b288c3",
+      "translationHash": "7156bf80b88bbbf388b4b6381676e52c23facc9acda9ea6ec49bd90ab45c022c"
     },
     "reference/testing-library": {
       "sourceHash": "d6e48797f0a40c9959b22adb1849abc03f96bf3a4f6047ae86f3e26ea93c2e98",
-      "translationHash": "fd5ea83fcd4a99550aa6b55edebf3f070afee19413dd1bff1a469c85f6438db1"
+      "translationHash": "f4d3fbd7414256f0d0c72f9ebe12764739393ea0aea3ff72ce2af2b961cd7bbe"
     },
     "ecosystem/agents": {
-      "sourceHash": "f38fdedbbbc449195a081e242d604af260e65e0135acb1a03ffd237b0d81a998",
-      "translationHash": "bac1a127d7b5a60ae46ca2a421664df2e843ad012d54788bb511683f316beb53"
+      "sourceHash": "47949d3585f777b9529a7586020c14b9f9ae0e598f421ebf5e59bf80e4f6e36a",
+      "translationHash": "d45d49aa5531a0374787eae492be163842c450c825a06a497e48e49dd07c3ccd"
     },
     "ecosystem/engines": {
-      "sourceHash": "de7a2cb5edbba92fcbf37d5fd10fbc258399befee7526c61b5c9106aab5fc09d",
-      "translationHash": "c455046d794a0fbd61272d80e954dc891a42972eb8acb5dc454936a06f5024d8"
+      "sourceHash": "b710400e89ce0baa38344c4ac163dfa39eb9cc5e4ec8b3ed21d9d5288cde5b0c",
+      "translationHash": "f531f3301c2ec31be6c92f965760ce3facc0021e7d1058c8955eb8d03f83ff5d"
     },
     "ecosystem/2d-3d-development": {
-      "sourceHash": "12a2d103bf20ef9577c13c4cbf109e22ae116b672a96a152b28b2fd6ee1ed7fb",
-      "translationHash": "418dcb28ed3dc4819e6ee53e37a49e87cc5358126d0b4c0e151e5edb9bfbb26e"
+      "sourceHash": "53052183545770b513bb5ce516a2105819e3b8a7434ca967dd25b0a4bc7ed21b",
+      "translationHash": "efd487dbab8c0692c7ffccadf0bc5a334e95f63720b3465438caf14d33f241e0"
     },
     "ecosystem/world-models": {
-      "sourceHash": "26d00bb15f6c4d38494388770e478be81a8886bd9a0dda5f84c9c6d4ff98ca02",
-      "translationHash": "428de11c7ab7050c3acb4eb1ce9685052d07e44499fc007d56c4d99c7da113b7"
+      "sourceHash": "f633b97e9cdb7e20756366acb82d49bc04f01cf3cb3a2439b97ad3bc38f2d89c",
+      "translationHash": "301fbdf2550a2088b0fc8c23c63f44dd6bf7aa39e7bc1045f84e0cecb5fba88e"
     },
     "production/overview": {
-      "sourceHash": "21f2bf721cbefeb829fa193ebcee959d358adaf81bba817570ee05b724a22453",
-      "translationHash": "13a91e90ecde0b797aca2aa0de41ed089f4867aabefb4a80d1b42c3219ef8765"
+      "sourceHash": "342d8f94138341021f94d31bd565b4f35cda8d08b3e1f790a53c702994538b15",
+      "translationHash": "d0f6ad084982097c2184a1e638283b5cf6d603ddfe0ceac88cc2724c96f706ff"
     },
     "production/tools": {
-      "sourceHash": "923feae6ed35021f712898bba3693dce6db224ff93acaee8958a6fc506da8151",
-      "translationHash": "6cb58650daa1acd67b23728e8038c264ffca3805ba005a80199db486e80c6fda"
+      "sourceHash": "9566d972ad5b48cf78d08983bb066a3ee272d3cc050bdabe1824f393ccb5c3a3",
+      "translationHash": "3b09a62bb4e09d1fc986a4a7e5189db924ccf3dcfc3df275dfcbbda8e2cbfa41"
     },
     "production/engine-operations": {
-      "sourceHash": "15c39d56959768e2e227fd30a03e632990d02e87950b90f7a795d16eeddd2ea1",
-      "translationHash": "d3d9baeded4389be1a1326ad7dfd05b95b7fdc3552732d814d5f52968bacf2d8"
+      "sourceHash": "a5eaec883c71a72544c8f9bfdbdb2c1f8ad95697fef091640443bc46ad9f0937",
+      "translationHash": "f506a1bdc00120041ad924cca7cc19564b294708d57809586d304077547b4849"
     },
     "production/work-orders": {
-      "sourceHash": "a7b139da5ca75ca4c1916b0f82a89b1ea1354349849754c504703884aa93b9d0",
-      "translationHash": "b143002c1d0c11b6bae9d0e7fcbb857f2c0be55974d77581fa53ccac4a093b45"
+      "sourceHash": "500d9f036ce382056b693efccc75976a6e388df128149ee60930dada4927edc9",
+      "translationHash": "4f48ad9c34f93e73f0fb735d99c83b1df92b8637ebc456a6e60ea94436a37a3f"
     },
     "production/studio-case-studies": {
-      "sourceHash": "79f603ef669c7979e4818fade070d11162e895a0eb3683ba55b3634dd1ab3e58",
-      "translationHash": "a874f98d0ee6553de1bb3c3ee7f0072de7fb34907da2653690b5dcb4789855bd"
+      "sourceHash": "0bc454ecbd6afc95925302a83c047399c4f7b673aa0722b73909b49116d16ea2",
+      "translationHash": "d8a913a60274e46e0ba86023483009f67ea184d6b258076a3d4dcdbb854e776c"
     },
     "production/native-operations": {
-      "sourceHash": "c4199c53ef096d876eff4d46b568170807bb5434b3151b62313ecf186afdd51f",
-      "translationHash": "a5c6f982e546aae252f1ca146f5fba8648a00b76ece4a0c512b9cedc9b9c25e8"
+      "sourceHash": "f064d74608fa3509e4a009f6dd03d25067d1fcb5dd642845697975c8bc4815e5",
+      "translationHash": "f971ada5706a562d6c26aeb61933c3724cf1e051266096de2ed3e9250cbe7ff0"
     },
     "production/debugging": {
-      "sourceHash": "cf33a5faed4167a251727037b0a0fcc5acb49148e3b9642222816dda1b7bd256",
-      "translationHash": "6848df8063b9ea38b4b3dc31c7c9305dfd6badd37960b4a7e6f0807ee32d7351"
+      "sourceHash": "4560cc450104705c456d3c28f34a9a92d398a0343b17b9f521435bc5a89d77f4",
+      "translationHash": "3502465a6ecdca1f5a2a26c0182632e06d10e866155cc1913935371f8b699ecd"
     },
     "production/coverage-gaps": {
       "sourceHash": "7f776459d42b5c6b8dc1fc4893633b0bb6ceaf41d2db86dcd50f4efecd1fa9dc",
       "translationHash": "ab448c9025f53c10142907ed6741e72a28b46fd7482d1da649a4726030ec7432"
     },
     "assets/generative-tools": {
-      "sourceHash": "0c363e58b27d6de53ba22e6cafd4128cccc2c17a1f93747efa34cb7be4af3d94",
-      "translationHash": "559a9193f86a078cd8d2fc14715e7f913149b377a293d62820963f9b6dae493e"
+      "sourceHash": "93c9c94b39be0841a959253bbf61745acb50009873290b29b4d6bd02b1515b26",
+      "translationHash": "ce5ea1c31ca8cd49aa72a34117f2e2d73eebc24b39d2a9fac2dfd62b6f31a76a"
     },
     "assets/api-terms": {
-      "sourceHash": "c57388a3a0674d9bada3dc65b0cfbcc1e835ccfff78a74754c1598fa83f5af4a",
-      "translationHash": "01448534f7c15bd431446edf18bb01e5ead1632a60633550cfbabceecb89d19c"
+      "sourceHash": "b6538404d3c5ada598602261bc22c69a62009d3aff24adb9372dbeee76601d4a",
+      "translationHash": "8b0100cd0af12f23d19a068764abf3b900629154aa169482f7dc4a321c06cba4"
     },
     "assets/generation-delivery": {
-      "sourceHash": "2b2276bc126c055ca5f3245231a547e2e2454971e44eb81faef96d742af7393c",
-      "translationHash": "e2bd75112540cbdcd2ea26f09d2da8d92a17dd1e3af8b500d05684b382dd26d6"
+      "sourceHash": "211881463adf3545069c3430e464bdafbe432a3c459e6bf26fb6a77b7bd64206",
+      "translationHash": "e552e177ce19f7a3c0413d44e2c6cfde39f592226aad53e3340373acd0dc5429"
     },
     "assets/validation": {
-      "sourceHash": "2ef097441cd49237b8921403e6e0f2f12a16b5d9c4b8e96335008705709fdc8f",
-      "translationHash": "b86fa63201d5b6bb3c1682b97d24a8a8c0008107ff908e592e6892748d4f981f"
+      "sourceHash": "3e593961b78635d8c294a8244096647402ad88ab70297b456f6c106fce92b2b6",
+      "translationHash": "d048885f81fd88b22bb8ee22bff9f879f56f056ddf4c208048df74046609a6ab"
     },
     "assets/selection": {
-      "sourceHash": "3033484981e6f5025f5f6156545e7a5d1966dd7b5e50ca2edc68d9216dd60334",
-      "translationHash": "d1d538600a7747ed43dc75a89996c7e630ea695e1b1bdb380960f399f0de1b8e"
+      "sourceHash": "bf0b794c2db8d1c38a18026b8c5068fc1cefef5306fa642d749a436eb215b2f6",
+      "translationHash": "40f5b2473469f64eda24ffd24a4ed210effcec10e1e0aecd6f08f8acfac2fdcb"
     },
     "assets/visual-evidence": {
-      "sourceHash": "1619194f8364e1043de5665a2a4be3e58d53cfd9b4af9f9f455d264ea06091ce",
-      "translationHash": "2df5748fbe6c69d2ca949fdf632169d58cc58b9dbe2be1fceda4ca168560b0de"
+      "sourceHash": "2726a86995617cc6e7a3a5e5b4f0c98d940d62849e72d85ece0727e14212a541",
+      "translationHash": "aee11eb2fdddab566a06d793abef5e12568b8da5177a5862e46a7e1454a6ece1"
     },
     "assets/visual-feedback": {
-      "sourceHash": "ce774c7f3dc3e4631895642194e32983dbf8924a12a90af3cc3c4783d86b7d30",
-      "translationHash": "d6485b5b5885c606a16272ae5514f22ed7c6d0cbeefe340b24977244e089dcb1"
+      "sourceHash": "9a1762b6012cf608742ebcb5c766227f22adef892016cfa5785dace1d4246526",
+      "translationHash": "d8764cd43f5e208807be04b17d29b625d0eedb270776da843257d08d4cb2591c"
     },
     "evaluation/development-evaluation": {
-      "sourceHash": "6b92f66c3792b0d3eee9c6ab96337442f784b034088740706bcb18658c83fc68",
-      "translationHash": "265b07eac173c38c01a028e0c46c516242369101fd89934a2906f997962a14cc"
+      "sourceHash": "ca62be3778a79b0275e092f8f0589b714769c28af465336d8e61a4880a793b59",
+      "translationHash": "4e9f3c2927051c396de588d1dcc3aa8d920b8206670a285a709b6f25d95258bc"
     },
     "evaluation/benchmarks": {
-      "sourceHash": "f08250a7821b3e297d4fa96406f4192eb3c272acd6cc00ebcfc467d8d9e3e2dc",
-      "translationHash": "e990c57dbe4e1a48db447d035df6c0f0435ebe4827ccd9d71ba55fdc75ee6a48"
+      "sourceHash": "7b7bd855aae1c673f6d127071d0db049c59baac73bb11a2890c6ed8168a4571b",
+      "translationHash": "7e15300136b3128874261b0b11bc8ecdaefe58d0fad68c3b13c20e77d87dea93"
     },
     "evaluation/gameplay-state": {
-      "sourceHash": "9cd51390db270e39b399afd9ad7c3cd78bb2ca55f5b6644fd9e3f8fd9ed6e571",
-      "translationHash": "24a453fc575ab8d42c90d61dbbfc9ab51a4900585932462f35f0f192fd230354"
+      "sourceHash": "c007b9838820b3226a0b0c57e36852d700ec2ad3e5f68b0b5e5f5907c88152ba",
+      "translationHash": "fce414f600f442708f04c06a14e37ce21e7f8c49101fe52910cd8ff963883f46"
     },
     "evaluation/agent-interfaces": {
       "sourceHash": "52e347c2cbd40b8165500624c73ebac608ba0a20822338ed3502474a24ef5e47",
@@ -119,36 +119,24 @@
       "translationHash": "b45b8aaff8fbdaeed2b88ea6692fe11cb38f983b7832b99407d288db7860cbd5"
     },
     "overview": {
-      "sourceHash": "37cc4fcb67a6adb6b9b769bfdad849957523e3f14bc702c771e540b031306a86",
-      "translationHash": "86474efba7611dd4d7b22e7ecfba9abe5764a9a902c8388dd933cef8bac0824b"
+      "sourceHash": "638317fca2374a644c9311b2e0b75804d5cdc1195332bebef42d46ab1f70de69",
+      "translationHash": "c27522d29499b533b67ba89dfc9bfae0439f643fe9232300e57976e76641386e"
     },
     "reference/catalog": {
-      "sourceHash": "0a726c953b45844c5421f44434e413d0bba68dc56f2e9e523236bf95edb2b378",
-      "translationHash": "fcaad987f0446d85152f592ed3a94d0a983226190394877a5c655fe65cedf64f"
-    },
-    "contributing": {
-      "sourceHash": "1e7243ee2742b75c8f2913be5fcb4a90eb42b11d4bcfa3b23b5ac01ae9a27148",
-      "translationHash": "9634cb0a077b543ca08fd116d79bb8d54b279754ae5ae2a3de22da542e3a7728"
+      "sourceHash": "a27a16f08e7be47da507fe79449e2c02078d8a9529362404c0fd50d9a58244c7",
+      "translationHash": "f99a995aae8c847f4ad53948d3c0159ae94111b47a4209365d0a8726ada9fddd"
     },
     "reference/media-sources": {
-      "sourceHash": "f6b82bcd600235aab924acf293ea119662d3b8c02e4767c079f725c85e21322c",
-      "translationHash": "c7ba65d36ad9b86dec9c5ad88697b6d18cc0ac5e64b0cc25c0e77027aa613e2c"
+      "sourceHash": "bf467c67f2a86523353cb0fe940d0e97c6b8a22be409a46e5be66734c42da512",
+      "translationHash": "ab4d5ca4efe7b7edb55151e553e37a68a8249c473d0ccb633748041f61266a98"
     },
     "reference/logo-sources": {
-      "sourceHash": "ac9a69d78b6151b1aa2e3cf580c1246f1b61fefd0f5ab640abac4e7831ec5868",
-      "translationHash": "124af01912e5528dd4dc51d66aecaebc97c19847019a837a7830e869b8e6199f"
-    },
-    "project/deployment": {
-      "sourceHash": "579b4ab5460b7d1d79953276e95b9a804402b81bc6d769e97cb7715dd8672d1b",
-      "translationHash": "aace6b62ddecf6ea03fa406e7ddedee0ee22e48607502d2bddd17dca760564fa"
-    },
-    "project/content-model": {
-      "sourceHash": "ee40dba8af6abb858af9b15711906b439c1297b83dbaa4ec55be903e8aad001b",
-      "translationHash": "d7cc587dcaa41328111a74568357e0d82cb5fe8991e93b27e2ec1c2b890098d4"
+      "sourceHash": "09f8c28bc2f9e5a6aa2d3b3160beb4045277788565a74c4abf12c697a7369388",
+      "translationHash": "d77f858757b7b66785f690cdb2ed43a9573357b3ea137ffd379a8583a55f15cd"
     },
     "guides/level-design": {
-      "sourceHash": "be6ba41ffe3410bc76a42add4edb951c41c8fe3a12a4ea6a536c470d6bcc7c79",
-      "translationHash": "df2c8696f80bbb887d81b812a7df9f43215ce7a9bcf341acabca2be1221741f2"
+      "sourceHash": "de164b8037da7a68658231ca6d09d99f34ba19ec2efaa6e4556d77c1e9ba781c",
+      "translationHash": "8c565412030874afff5abf32e3ecc375e621817cec846a166b91916c74316e6c"
     },
     "skills/level-design/SKILL": {
       "sourceHash": "e69e44d54e176a26dbb10789aa706e06ca4797419457cd70b0bbfadf7dce194f",
@@ -223,24 +211,88 @@
       "translationHash": "77cf188b6b1ccd392ea0281243504c4ec6007083bf1f4133f3c35863ab89cdbf"
     },
     "ecosystem/runtime-npcs": {
-      "sourceHash": "abcdb9e600a9a682510f2819df0ab66098ffb25669ae5b2e30415221cc134ec5",
-      "translationHash": "bbd901c075ca8b3dab8fce0d53080a1361614119258abe995cf4c6f5a780dc46"
+      "sourceHash": "22ea9989e78705c1c1fd84245895e669f7e3019e6c51a17f2b8f8db859f08393",
+      "translationHash": "071d6ec73ec2a2840d739fea196ca6ed0037f33a64f6d72227172ae7c3915351"
     },
     "production/release-readiness": {
-      "sourceHash": "157791aaf5e20e2d7f1865c9026621ac2de2b7f7d39f0dbec2cc0207fdb9e7f3",
-      "translationHash": "cf529d2304c30d9d7501815dca2501e5cf925b874af09adcdefc6a8e1bcea711"
+      "sourceHash": "e5e1ebaf97a2a9e5af006c8c76ed60fa3dca01dee0980be0419296c832dbcd0d",
+      "translationHash": "e8affa328ebf1967cfe5b9e2ffaa01f9bb32de0eaa0248e9bbea02bbfeaaccf9"
     },
     "guides/browser-game-case-study": {
-      "sourceHash": "320b808bd436ceebc5594645e1c3115812040d33bac388550a76064becfd530d",
-      "translationHash": "b68fb6fb4c5458e7cd6d3676c1fa3a57c0c7c91e2879288a6b23573bf7d6c09c"
+      "sourceHash": "56722d8403b12995255f8c7b0872e2fe660102d70335e0f9dffdf65bb09c3f4c",
+      "translationHash": "9806ccedadedca6791f3bd7023f49ee2c86efea34e73f35dcda0b18924ac16c3"
     },
     "evaluation/playing-policies": {
-      "sourceHash": "37d154dfd4de876af0a31a86054e270e07b67d7a578bebd41e54cc2ed84ed18d",
-      "translationHash": "9d821089cdced6851b35bd7f6a36386f39d58faae8b2f895ec007f97f885043e"
+      "sourceHash": "792e17fe27af6706df9d5dd4f638137c83819faf144a43ecc6378541f1c88547",
+      "translationHash": "bbf7f5774ecef94365a909607529906a0d4433d291b147e2a2cf13454568dc7b"
     },
     "ecosystem/level-generators": {
-      "sourceHash": "bd3faeebf3f8f993143ace5f6b96414ae940a2fcc9514cd0879f8fe78fbf41cb",
-      "translationHash": "5225e39e4a051e6b9e232def91dcb734c0c0eec1ada0451e9223371f41fa1ade"
+      "sourceHash": "ffcc8414e0058bbd7714774603549f093f9a7476b47dbd94718fadaffdcf0193",
+      "translationHash": "1d73ac34950bd51394081efb287255ade32f4e028ba96043f0a92c0b9136c574"
+    },
+    "evaluation/statistics": {
+      "sourceHash": "829337a82a151f574ee89f30cf12dc0aa252a19a52ecb9df8bb07b930e7a8e30",
+      "translationHash": "1bd6b8986de993d789ed0a30d93e1083da99be0b9eae72f08c449c9776c40755"
+    },
+    "evaluation/player-experience": {
+      "sourceHash": "1e9744991b9e209daa4f5fe18f8fac5c705e208bc60c975b79f66bc8649472cf",
+      "translationHash": "31364a46dc693ba0d45bc9535e2992f7938e841791cb53c7c1acc25da4fee3df"
+    },
+    "ecosystem/decision-making": {
+      "sourceHash": "63082212d7fa114454027aea9d119768efc1871eee48e2ae64bae6eb5267c1ae",
+      "translationHash": "77d3be36f3094e027a876676e92584451cb0d4ea674a0789a5ea066e504d033a"
+    },
+    "ecosystem/navigation": {
+      "sourceHash": "64e747ed45a526b8828fa26e4aa90936b36f01116e3f8c63776b246bddfd8c96",
+      "translationHash": "08330a281cf51d262b831f7f1593d73d261a4690364a2863cf2b1ccb3b913bc7"
+    },
+    "ecosystem/learning-agents": {
+      "sourceHash": "a7aae1da2e9b0fb237be42872afcf714be45a78999f1bb1486df2b0854258c0f",
+      "translationHash": "245473f688e42bc356075a93d4c698a8c190ebdc3ea269892673982aae75921d"
+    },
+    "ecosystem/adaptation": {
+      "sourceHash": "866c08be32120c010d71ecc9fd6c7829b8e4c7973eb602bf36d472aad7b36387",
+      "translationHash": "a8eb7f769bcc1a44893c7483d1c74c6f8516e930f0f44bca46174ee3cf3a5b74"
+    },
+    "guides/game-design": {
+      "sourceHash": "eb92f1e5aa8d269ceaad4a78580ee243c505191a6529b92f97181093175bfff7",
+      "translationHash": "450f87f4036aa3cda9196c7e1003d8d22ecd76a1c141b81d189b13193d29ac0d"
+    },
+    "guides/movement-2d": {
+      "sourceHash": "6f37f309e1f93678e4bdbb4e6e0bb120e31920cdca1df28edd9a444a4028ea87",
+      "translationHash": "e9e760dad61e7f58fd0405029851da90e3166974dcc3c0f3038c0143d56686af"
+    },
+    "guides/camera-3d": {
+      "sourceHash": "517371145b289b3f684a9c1cf83adafd5b2971713a7502c6e76e7d38b960b521",
+      "translationHash": "c8b55dcf87e8092ae874d5c0f8712977603e47fbb495a5443331f9545f07a70f"
+    },
+    "guides/narrative": {
+      "sourceHash": "1a0fe0c37f38ea59e53798d2e8c7caab1ac2981ac170bea1a2a7d19e37897e75",
+      "translationHash": "805dc276d86a2fd78ea7a7f166f9aaeff9a19da29d51c183ef959372b7cecccd"
+    },
+    "guides/feedback": {
+      "sourceHash": "16ff443b2c75b2c3ef454f337f4d867159aa345fb827cbead5e82e2c195f962e",
+      "translationHash": "73904e6bd75dab0a6620d1ffb691a4a41b8dc607644d94e34590ac0b70be1574"
+    },
+    "production/inference": {
+      "sourceHash": "47069a0ceea565b86a00e91b903853a0cc3765f75512346a69f55f159679847f",
+      "translationHash": "a95420b1ac5ed6bc3cb575239418eb9bedc0994cf6f9f5775732138c19883e62"
+    },
+    "production/multiplayer": {
+      "sourceHash": "214fbd9e447f94834d785e00696216263b538b3026f999d45340d4666ae070c0",
+      "translationHash": "b90e01d20cef4779ecf8d76966299072d83b3f31fc0c695182ba052fa55b6b8c"
+    },
+    "assets/sprite-pipeline": {
+      "sourceHash": "a2961fa2d448d3059f0e8edf09274b0cb04a5576fc5246d2c4d4c80714e3105b",
+      "translationHash": "f4842e4c93852b88502b8968efe507a1c0115e420c0f062f80c1cc1cb1a234ab"
+    },
+    "assets/mesh-materials": {
+      "sourceHash": "b3dbcfcb3ec5fb34d61471dab20269ba5ba9bc6a261e8651ee2d6f6535733cad",
+      "translationHash": "46cc26fcf277c4ef5569527f1db34894d08c398397b377eb074942dcc600354e"
+    },
+    "assets/character-motion": {
+      "sourceHash": "3a71502ba27f5f52c2db95837bfc1acf368ea522a37d3c4fa7ab47ce3629bd53",
+      "translationHash": "84e3fab19e332810b0e3ce8f7b62c9d75f1cafb1726ec200640ba739cb0885e6"
     }
   }
 }

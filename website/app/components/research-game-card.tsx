@@ -1,20 +1,11 @@
-import type { ResearchGame } from "../../content/research-games";
-import type { OriginalGameLink } from "../../content/models";
-import type { LearningMedia } from "../../src/data/learningMedia";
+import type { CatalogGame } from "../lib/game-catalog.server";
 import { GameCard } from "./game-card";
 
 export function ResearchGameCard({
   entry,
   media,
   gameLink,
-}: {
-  entry: Pick<
-    ResearchGame,
-    "key" | "data" | "description" | "descriptionLanguage" | "url"
-  >;
-  media?: LearningMedia;
-  gameLink?: OriginalGameLink;
-}) {
+}: Extract<CatalogGame, { type: "research" }>) {
   const game = entry.data.game_access;
   return (
     <GameCard

@@ -1,22 +1,41 @@
-# 在接收资产的游戏中验证交付结果
+# 游戏资产导入后的验收测试
 
-网格通过格式校验，放进关卡后却可能无法使用。以一扇两米高、绕铰链转动的门为例，文件结构、尺寸、轴心、动画和碰撞分别需要观察。在小型接收场景里从已验收的门开始，把原件与候选模型放在已知高度的参照物旁，使用相同的导入设置。查看结果前先写下目标尺寸及允许的偏差。glTF 规范的长度单位是米。[glTF 2.0 规范](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html)
+在小型场景中用相同设置导入待验收资产和已通过验收的对照资产。以两米高的铰链门为例，在两扇门旁放置已知高度的参照物，测量前先规定允许的误差。[glTF 2.0 规范](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html)以米为长度单位。
 
-先用 [Khronos 校验器](https://github.com/KhronosGroup/glTF-Validator)检查交换文件，再导入、保存并重新打开场景。记录导入后的高度和铰链位置，从侧面观察开门动作，并使用真实玩家碰撞体尝试通过。准备一份故意缩放错误的副本作对照。如果尺寸检查连这份副本也放行，先修正测试，再解释候选结果。Godot 的导入路径还取决于源文件格式。[Godot 4.5 格式指南](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html)
+| 检查项 | 操作 | 暂停验收的条件 |
+| --- | --- | --- |
+| 文件与依赖 | 运行 [Khronos 校验器](https://github.com/KhronosGroup/glTF-Validator)，核对必需扩展和外部文件。 | 导入器不支持必需扩展，或缺少文件。 |
+| 尺寸 | 导入两扇门，再加入一个故意缩放错误的副本。保存并重新打开场景。 | 门高超出允许误差，或尺寸检查未能识别错误副本。 |
+| 轴心与动画 | 检查铰链位置，从侧面观察开门动作。 | 铰链偏离门框，或门扇绕错误的位置旋转。 |
+| 碰撞 | 使用玩家角色的碰撞体，分别在关门和开门时尝试通过。 | 关门时能够穿过，或开门后仍然受阻。 |
 
-对于精灵图，应在实际显示尺寸下设计相应实验。分别在明、暗背景上渲染，移动镜头并观察边缘。先记录源图像像素和导入设置，再决定是否修改美术稿。[Godot 4.5 图像导入指南](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_images.html)
+如果尺寸检查放过了错误副本，先修正测试，再判断其余测量结果。比较不同源文件格式时，可查阅 [Godot 4.5 格式指南](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html)。
+
+验收精灵图时，在游戏实际分辨率下分别使用明暗背景，移动镜头并观察边缘。修改原画前，先对照源图像的像素与[图像导入设置](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_images.html)。
+
+## 先证明验收场景能发现缺陷
+
+复制一份已验收的资产，只改一个属性。原件和副本经过相同的导入流程，保存并重新打开场景，再重放同一组输入。下表的容差仅供项目参考，与文件格式自身的有效性规则相互独立。
+
+| 测试场景 | 人为引入的错误 | 应能区分副本的观察结果 |
+| --- | --- | --- |
+| [四帧行走精灵](sprite-pipeline.md) | 只将第二帧的锚点向右移三像素。 | 固定角色位置，副本图像应比原件第二帧向左偏三像素。按镜头缩放前的精灵像素计量。 |
+| [带铰链的宝箱](mesh-materials.md) | 保持闭合姿势不变，沿箱盖表面垂直于铰链的方向平移转轴 2 厘米。 | 打开 90 度后，原轴线上的标记点应离初始位置约 2.83 厘米。 |
+| [支撑脚](character-motion.md) | 在支撑中点把脚横移 12 毫米，再回到起点。 | 只比较首尾会漏检。在中点采样可以看到 12 毫米的偏移。 |
+
+箱盖上的标记点沿半径为 2 厘米的四分之一圆弧运动，位移大小等于边长 2 厘米的正方形对角线。若示例允许偏移一厘米，副本就应被判为不合格。如果两份都通过，确认采样点确实跟着箱盖运动，并以静止箱体为参照。如果两份都失败，先检查参照物和坐标换算，再修改候选模型。
+
+记录资产编号、姿势时刻、测量值、限值和能显示偏差的画面。正确识别这份副本，只能说明测试对这一类错误敏感。碰撞、材质表现和帧耗时还需分别验收。
 
 ## 1. 验证可移植资产，不要混淆格式有效性与保真度
 
-**已记录的操作与字段。**  [glTF 2.0 规范](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.pdf)规定使用米、弧度、右手坐标系及 Y 轴正方向朝上。[Khronos Validator](https://github.com/KhronosGroup/glTF-Validator) 验证 glTF 2.0，并生成 JSON 格式的问题报告与资产统计信息。[glTF Transform](https://gltf-transform.dev/) 提供读取／编辑／写入 API、扩展包和批处理 CLI。[Assimp](https://github.com/assimp/assimp) 将受支持的导入格式转换为通用的内存表示，但只能导出其中部分格式。因此，导入支持与导出支持是不同的能力。
+[glTF 规范](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.pdf)采用米、弧度和 Y 轴正向朝上的右手坐标系。转换前后都要保留[校验器](https://github.com/KhronosGroup/glTF-Validator)输出的 JSON 报告和工具版本。[glTF Transform](https://gltf-transform.dev/) 支持脚本编辑和批处理。使用 [Assimp](https://github.com/assimp/assimp) 时，还要单独确认它能否导出目标格式。
 
-**建议的验收契约。**  转换前，记录单位／基底、扩展清单、外部资源标识、场景层级、材质槽及动画／蒙皮预期。为原始资产与候选资产保留完整的验证器报告和工具版本。将不受支持的必需扩展和缺失的外部资源视为明确的阻断项。随后，在实际消费该资产的导入器中，比较候选资产的几何体、场景标识和采样变形。结构有效的资产仍可能丢失预期的材质行为、动画或碰撞语义。
+记录源场景的层级、坐标系、外部文件、材质槽、蒙皮和动画采样结果。每次转换都写入新目录，重启应用后再打开文件，对照原件检查几何形状、节点标识和采样时刻的变形。保留源文件与设置，以便转换失败后重试。
 
-**失败／恢复／持久化。**  保留原始资产和转换设置。导入器返回对象，并不能证明每项创作特性都得到了保留。修正候选资产后，应在新的输出位置重试；绝不要覆盖唯一的源文件，也不要根据函数成功返回就推断导出／回滚具有原子性。另一个建议的门槛是在新进程中重新打开，并核对外部资源清单。
+**建议测试。** 准备一个形状不对称的蒙皮模型，指定一项必需扩展和一个已知的动画姿态。从副本中移除一张贴图。检查报告能否指出缺失的依赖，并核对完整版本能否还原参考姿态。此测试尚未执行。
 
-**尚未实现的测试夹具：**  一个不对称的蒙皮对象、一个必需扩展、一张缺失的纹理和一个声明的动画采样。比较转换前后的报告和目标引擎状态，而非仅比较一张预览图。
-
-**版本／许可证范围：**  格式范围为 glTF 2.0；未锁定规范的具体修订版及实现版本。Validator 声明采用 Apache-2.0；Assimp 文档注明采用修改版三条款 BSD。glTF Transform 在[所检查提交 8e2a94a 上的许可证](https://github.com/donmccurdy/glTF-Transform/blob/8e2a94a2616d293c4b503d0fb6a4b42e6ec7c62f/LICENSE.md)为 MIT；依赖项与输入资产的条款仍须分别考虑。此前解析 Validator 提交时受到速率限制；此处不虚构不可变修订版本。
+**版本与许可。** 本次核查范围为 glTF 2.0，未固定规范及各工具的具体修订版本。校验器声明采用 Apache-2.0，Assimp 文档注明采用修改版三条款 BSD 许可。glTF Transform 在[提交 8e2a94a](https://github.com/donmccurdy/glTF-Transform/blob/8e2a94a2616d293c4b503d0fb6a4b42e6ec7c62f/LICENSE.md)中使用 MIT 许可。依赖项和输入资产的条款需分别核对。
 
 ### 高斯泼溅编辑与交付
 
@@ -53,7 +72,7 @@ SuperSplat 常规导出组合了绕 Z 轴 -180° 的旋转（代码将其描述�
 
 证据：[格式专用设置](https://github.com/playcanvas/supersplat/blob/f2a1b4975b4766e0ee0c95e63c2737dc2ecb6e5b/src/file-handler.ts#L748-L786)、[过滤谓词](https://github.com/playcanvas/supersplat/blob/f2a1b4975b4766e0ee0c95e63c2737dc2ecb6e5b/src/splat-serialize.ts#L219-L296)、[导入／导出格式](https://developer.playcanvas.com/user-manual/supersplat/editor/import-export/)、[SOG 规范](https://developer.playcanvas.com/user-manual/gaussian-splatting/formats/sog/)。
 
-#### 4. “支持 SPZ”并不是导入器兼容性契约
+#### 4. SPZ 文件与导入器的兼容性
 
 SuperSplat 的锁定版序列化器提供 SPZ 版本 3 和 4，默认采用 4。所选 Unity 导入器明确要求 SPZ 头部版本为 2，否则会抛出异常。这是通过静态检查确定的版本不匹配，而非实际观察到的导入失败。将 SuperSplat 从 SPZ 4 改为 SPZ 3，并不能满足该导入器的要求。
 
@@ -65,7 +84,7 @@ Unity 仅将 `.ply` 和 `.spz` 路由至相应读取路径；其 PLY 读取器�
 
 锁定版 Unity 编辑指南建议编辑时采用 Very High 导入质量，因为较低预设已经过量化／近似处理。导出会排除已删除及被裁切掉的高斯；文档中的世界空间选项会烘焙变换并旋转 SH。裁切体是用于视觉包含／排除的体积，不是碰撞体。手动编辑没有撤销功能；指南建议通过禁用／重新启用渲染器来还原所有编辑。
 
-不要把“世界空间导出”泛化为已证明任意层级／缩放均能保持保真度。实现会将 localRotation/localScale 与 localToWorldMatrix 一起传入；着色器单独处理坐标轴符号翻转，并明确限制了该处理。嵌套变换、非均匀缩放和反射需要测试夹具验证，而不能假设具有往返保证。
+不要把“世界空间导出”泛化为已证明任意层级／缩放均能保持保真度。实现会将 localRotation/localScale 与 localToWorldMatrix 一起传入；着色器单独处理坐标轴符号翻转，并明确限制了该处理。嵌套变换、非均匀缩放和反射需要测试样例验证，而不能假设具有往返保证。
 
 证据：[编辑指南](https://github.com/aras-p/UnityGaussianSplatting/blob/2c6fed37da67a217367261fcfcd3316d34c73e76/docs/splat-editing.md)、[导出保留项／写入路径](https://github.com/aras-p/UnityGaussianSplatting/blob/2c6fed37da67a217367261fcfcd3316d34c73e76/package/Editor/GaussianSplatRendererEditor.cs#L394-L444)、[变换参数](https://github.com/aras-p/UnityGaussianSplatting/blob/2c6fed37da67a217367261fcfcd3316d34c73e76/package/Runtime/GaussianSplatRenderer.cs#L936-L956)、[着色器变换](https://github.com/aras-p/UnityGaussianSplatting/blob/2c6fed37da67a217367261fcfcd3316d34c73e76/package/Shaders/SplatUtilities.compute#L617-L642)。
 
@@ -79,13 +98,13 @@ Unity 仅将 `.ply` 和 `.spz` 路由至相应读取路径；其 PLY 读取器�
 
 所检查的泼溅导出接口均不生成网格连接关系、玩法规则或碰撞验收结果。可能存在独立的碰撞生成工具。
 
-#### 建议的 GameMap 往返测试夹具，并非文档记载或已执行的行为
+#### 导出后重新导入的测试方案（尚未执行）
 
 保留不可变的源字节、来源／许可证、全精度参考、`.ssproj`、编辑器／导入器提交，以及派生物清单。声明单位／基底、世界变换与局部变换策略、可见／选中／已删除／锁定数量、保留的 SH 阶带、源模型标签／自定义字段、已加载 LOD、压缩／过滤设置及预期输出模式。
 
-使用一个小型的 **合成、权利已获许可、不对称的全阶带高斯测试夹具** ，包含坐标轴标记、一个旋转的各向异性高斯、可区分的 SH 响应、低于／等于／高于 1/255 的不透明度样本、一个隐藏图层、选中及锁定示例，以及一个有意删除的样本。比较普通 PLY 与压缩派生物；单独重新打开编辑工程。对于建议的 Unity 桥接，使用经确认符合要求的二进制小端标准高斯 PLY，而非 SPZ 3/4 或笼统的“PLY”声明。
+使用一个小型的 **合成、权利已获许可、不对称的全阶带高斯测试样例** ，包含坐标轴标记、一个旋转的各向异性高斯、可区分的 SH 响应、低于／等于／高于 1/255 的不透明度样本、一个隐藏图层、选中及锁定示例，以及一个有意删除的样本。比较普通 PLY 与压缩派生物；单独重新打开编辑工程。对于建议的 Unity 桥接，使用经确认符合要求的二进制小端标准高斯 PLY，而非 SPZ 3/4 或笼统的“PLY”声明。
 
-验收需要新写出的产物，记录其哈希并解析出非零数量／模式、预期保留项清单、变换后的位置／协方差，以及在固定相机／渲染／显示设置下对方向性 SH 的观察，并单独记录导入器结果。包括全部被过滤／空导出、较低 SH 阶带、损坏／截断输出、缺少相机伴随文件、嵌套父级变换、非均匀／反射缩放，以及紧凑保存／重新打开等情况。具体容差与目标 GPU／渲染管线仍由项目决定。不要将部分文件提升为正式产物；保留原始资产，并以修正后的设置重试生成新候选。碰撞、导航和动态交互需要各自的产物与玩法测试。
+验收需要新写出的产物，记录其哈希并解析出非零数量／模式、预期保留项清单、变换后的位置／协方差，以及在固定相机／渲染／显示设置下对方向性 SH 的观察，并单独记录导入器结果。包括全部被过滤／空导出、较低 SH 阶带、损坏／截断输出、缺少相机伴随文件、嵌套父级变换、非均匀／反射缩放，以及紧凑保存／重新打开等情况。具体容差与目标 GPU／渲染管线仍由项目决定。不要将部分文件交付正式版本；保留原始资产，并以修正后的设置重试生成新候选。碰撞、导航和动态交互需要各自的产物与玩法测试。
 
 #### 许可证范围
 
@@ -93,23 +112,23 @@ Unity 仅将 `.ply` 和 `.spz` 路由至相应读取路径；其 PLY 读取器�
 
 ## 2. 保留 USD 组合，并审慎解析受管资产
 
-**已记录的操作与字段。**  [UsdStage](https://openusd.org/release/api/class_usd_stage.html) 提供组合、变体、载荷加载、保存和展平操作。`Save()` 不包含会话层；已修改的匿名层需要显式导出。展平会解析组合，而非保留原始可编辑结构。`GetUsedLayers()` 是受加载集和变体选择影响的快照，并非所有可能配置的清单。`GetTimeCodesPerSecond()` 返回舞台的时间码速率，并遵循文档规定的元数据回退规则。更广泛的 [OpenUSD 文档](https://openusd.org/release/index.html)介绍了场景组合工具集。[Blender 4.4 USD 交换](https://docs.blender.org/manual/en/4.4/files/import_export/usd.html)支持 USD 数据的一个子集，并记录了包括 UDIM 纹理在内的 USDZ 限制；这并不是对后续 Blender 版本的声明。
+**接口与参数。** [UsdStage](https://openusd.org/release/api/class_usd_stage.html) 提供组合、变体、载荷加载、保存和展平操作。`Save()` 不包含会话层；已修改的匿名层需要显式导出。展平会解析组合，而非保留原始可编辑结构。`GetUsedLayers()` 是受加载集和变体选择影响的快照，并非所有可能配置的清单。`GetTimeCodesPerSecond()` 返回舞台的时间码速率，并遵循文档规定的元数据回退规则。更广泛的 [OpenUSD 文档](https://openusd.org/release/index.html)介绍了场景组合工具集。[Blender 4.4 USD 交换](https://docs.blender.org/manual/en/4.4/files/import_export/usd.html)支持 USD 数据的一个子集，并记录了包括 UDIM 纹理在内的 USDZ 限制；这并不是对后续 Blender 版本的声明。
 
 [OpenAssetIO 示例](https://docs.openassetio.org/OpenAssetIO/examples.html)需要具体的管理器插件；部分示例明确说明，没有插件便无法运行。资产管理 API 不会提供已配置的资产数据库，也不保证实体可解析。
 
-**建议的验收契约。**  记录根层／会话层／编辑目标标识、选定变体、载荷加载策略、时间元数据、解析器／管理器标识，以及已解析资源清单。在写入前，选择交付可编辑组合，还是交付展平求值结果。明确标出拟交付的会话编辑。在新进程中，使用预期解析器打开候选资产，并比较必需变体和时间样本。
+**验收方法。** 记录根层／会话层／编辑目标标识、选定变体、载荷加载策略、时间元数据、解析器／管理器标识，以及已解析资源清单。在写入前，选择交付可编辑组合，还是交付展平求值结果。明确标出拟交付的会话编辑。在新进程中，使用预期解析器打开候选资产，并比较必需变体和时间样本。
 
-**失败／恢复／持久化。**  管理器缺失、引用未解析、匿名层未保存或会话编辑缺失，都会阻止提升为正式产物。保留未解析的标识符及诊断信息，而不是用猜测的本地路径替换。保存失败不意味着可以展平并丢弃组合。仅可在记录的同一管理器／配置下重新解析，否则应将改变后的解析结果标记为新候选。事务性多层保存与跨管理器等价性仍属未知。
+**故障处理与恢复。** 管理器缺失、引用未解析、匿名层未保存或会话编辑缺失，都会阻止交付正式版本。保留未解析的标识符及诊断信息，而不是用猜测的本地路径替换。保存失败不意味着可以展平并丢弃组合。仅可在记录的同一管理器／配置下重新解析，否则应将改变后的解析结果标记为新候选。事务性多层保存与跨管理器等价性仍属未知。
 
-**尚未实现的测试夹具：**  仅存在于会话中的变体选择、已编辑的匿名层、未加载的载荷，以及经管理器解析的引用。要求同时提供序列化产物清单及冷启动重新打开的观察结果。
+**测试样例（尚未实现）。** 仅存在于会话中的变体选择、已编辑的匿名层、未加载的载荷，以及经管理器解析的引用。要求同时提供序列化产物清单及冷启动重新打开的观察结果。
 
-**版本／许可证范围：**  OpenUSD `release` 和 OpenAssetIO 示例为滚动更新内容；在所检查的页面中，未确立确切的库／许可证及插件条款。Blender 证据明确针对 4.4。下文的专项打包审查锁定了部分 OpenUSD 源码；它不能确立已安装库、解析器插件或资产的权利。未访问任何工作室资产服务器。
+**版本与许可。** OpenUSD `release` 和 OpenAssetIO 示例为滚动更新内容；查阅的页面未能确认确切的库／许可证及插件条款。Blender 证据明确针对 4.4。下文的专项打包审查锁定了部分 OpenUSD 源码；它不能确立已安装库、解析器插件或资产的权利。未访问任何工作室资产服务器。
 
 ### OpenUSD 打包：发现依赖不等于形成可移植的完整依赖闭包
 
 来源检查日期为 2026-10-19；仅进行了静态源码检查。本次选定版本审查以依赖发现范围、包修改策略和包验收补充组合／保存指导；并不确立可运行的适配器。
 
-**版本范围。**  官方 [v25.05 标签引用](https://api.github.com/repos/PixarAnimationStudios/OpenUSD/git/ref/tags/v25.05)解析到 `25f3d3d84440d0a80cb27f7e3383f2e71d8cfb28`。该选定源码版本不能标识已安装的运行时或最新发行版。
+**版本范围。** 官方 [v25.05 标签引用](https://api.github.com/repos/PixarAnimationStudios/OpenUSD/git/ref/tags/v25.05)解析到 `25f3d3d84440d0a80cb27f7e3383f2e71d8cfb28`。该选定源码版本不能标识已安装的运行时或最新发行版。
 
 **文档记载及源码观察到的边界。**
 
@@ -120,23 +139,23 @@ Unity 仅将 `.ply` 和 `.spz` 路由至相应读取路径；其 PLY 读取器�
 - [ARKit 专用路径](https://github.com/PixarAnimationStudios/OpenUSD/blob/25f3d3d84440d0a80cb27f7e3383f2e71d8cfb28/pxr/usd/usdUtils/usdzPackage.cpp#L107-L185)可在打包前展平外部组合，并明确警告变体集会丢失。对于需要可编辑组合的交付物，它不是可互换的“仅打包”后备方案。
 - [包写入](https://github.com/PixarAnimationStudios/OpenUSD/blob/25f3d3d84440d0a80cb27f7e3383f2e71d8cfb28/pxr/usd/usdUtils/assetLocalizationPackage.cpp#L87-L129)对重复目标路径以及无法重新打开的层发出警告并跳过；在这些分支中，不会把基础写入器累积的成功标志置为 false。[USDZ 包装器](https://github.com/PixarAnimationStudios/OpenUSD/blob/25f3d3d84440d0a80cb27f7e3383f2e71d8cfb28/pxr/usd/usdUtils/usdzPackage.cpp#L27-L40)另行要求归档的 `Save()` 成功。这说明应独立验证成员；它不能确立此类情况出现的频率，也不意味着每个成功生成的包都不完整。
 
-**建议的验收契约，尚未实现。**  记录根标识符／哈希、解析器／上下文标识、发现回调及排除项、预期的组合／变体／载荷范围、包类型、首层名称及修改标志。分别保存枚举布尔值、层／资产／未解析列表、不支持的发现情形、打包布尔值和完整诊断信息。提升为正式产物前，将项目自行维护的预期依赖清单与实际包成员及重写后的路径进行核对；明确标出被忽略的目录和不受支持的片段模板情形。在无法访问原始资产树的新消费进程中，从迁移后的包重新打开，再测试必需的变体、载荷和时间样本。这只能支持针对该消费方／配置的有限可移植性声明，而非所有可能的场景配置。
+**验收方案（尚未实现）。** 记录根标识符／哈希、解析器／上下文标识、发现回调及排除项、预期的组合／变体／载荷范围、包类型、首层名称及修改标志。分别保存枚举布尔值、层／资产／未解析列表、不支持的发现情形、打包布尔值和完整诊断信息。交付正式版本前，将项目自行维护的预期依赖清单与实际包成员及重写后的路径进行核对；明确标出被忽略的目录和不受支持的片段模板情形。在无法访问原始资产树的新消费进程中，从迁移后的包重新打开，再测试必需的变体、载荷和时间样本。这只能支持针对该消费方／配置的有限可移植性声明，而非所有可能的场景配置。
 
 保留源字节，并使用隔离的候选目标位置。拒绝必需资产未解析、意外跳过成员或未经授权展平的情况。不要通过静默移除引用、更改解析器上下文或启用原位编辑来修复。包创建与目标验收是两个独立判定；中断回滚及多文件持久性仍未经验证。
 
-**未执行的测试夹具：**  缺失的纹理、未选变体中的引用、未加载的载荷、值为目录的依赖、包内片段模板、包成员冲突，以及对外部组合进行 ARKit 打包。比较声明的覆盖范围、诊断、成员及冷启动重新打开的观察结果，而非仅比较文件是否存在或返回值。本提案未附带任何 DCC 安装、上游代码执行、资产下载或运行时兼容性声明。
+**测试样例（尚未执行）。** 缺失的纹理、未选变体中的引用、未加载的载荷、值为目录的依赖、包内片段模板、包成员冲突，以及对外部组合进行 ARKit 打包。比较声明的覆盖范围、诊断、成员及冷启动重新打开的观察结果，而非仅比较文件是否存在或返回值。本提案未附带任何 DCC 安装、上游代码执行、资产下载或运行时兼容性声明。
 
 ## 3. 将材质图、颜色处理和纹理压缩分开
 
-**已记录的操作与字段。**  [MaterialX](https://materialx.org/) 使用标准处理／着色节点表示材质网络、数值和分配；其[官方实现仓库](https://github.com/AcademySoftwareFoundation/MaterialX)提供代码和 Python 接口。[OpenColorIO 文档](https://opencolorio.readthedocs.io/en/latest/)介绍可配置的颜色管理和 ACES 工作流。[KTX-Software](https://github.com/KhronosGroup/KTX-Software) 提供 KTX2/Basis Universal 工具、创建／转换／比较／提取操作以及 JavaScript/WebAssembly 接口。完整的源码检出需要 Git LFS 内容。
+**接口与参数。** [MaterialX](https://materialx.org/) 使用标准处理／着色节点表示材质网络、数值和分配；其[官方实现仓库](https://github.com/AcademySoftwareFoundation/MaterialX)提供代码和 Python 接口。[OpenColorIO 文档](https://opencolorio.readthedocs.io/en/latest/)介绍可配置的颜色管理和 ACES 工作流。[KTX-Software](https://github.com/KhronosGroup/KTX-Software) 提供 KTX2/Basis Universal 工具、创建／转换／比较／提取操作以及 JavaScript/WebAssembly 接口。完整的源码检出需要 Git LFS 内容。
 
-**建议的验收契约。**  在纹理导出工单中增加三份清单：材质图及受支持的节点实现；选定的颜色配置／变换；容器／编解码器及实际目标转码格式。将颜色纹理与法线／遮罩／数据纹理分开。记录解码后的尺寸、mip 层级、通道含义及 alpha 策略，然后在目标渲染条件下检查预期材质。仅支持文件／容器，并不能确立 GPU 纹理保真度可接受或渲染器效果一致。
+**验收方法。** 在纹理导出工单中增加三份清单：材质图及受支持的节点实现；选定的颜色配置／变换；容器／编解码器及实际目标转码格式。将颜色纹理与法线／遮罩／数据纹理分开。记录解码后的尺寸、mip 层级、通道含义及 alpha 策略，然后在目标渲染条件下检查预期材质。仅支持文件／容器，并不能确立 GPU 纹理保真度可接受或渲染器效果一致。
 
-**失败／恢复／持久化。**  缺少节点实现、缺少 LFS 字节、不支持转码目标或源颜色解释未知，都会使验收处于未完成状态。保留未压缩母版、图、配置及压缩派生物的哈希。编码器／质量／转码目标发生变化时，应作为新候选重试。不要静默替换着色器、重复应用显示变换，或将不完整的源码检出标为可构建。跨渲染器视觉等价性及导出中断后的持久性仍未经验证。
+**故障处理与恢复。** 缺少节点实现、缺少 LFS 字节、不支持转码目标或源颜色解释未知，都会使验收处于未完成状态。保留未压缩母版、图、配置及压缩派生物的哈希。编码器／质量／转码目标发生变化时，应作为新候选重试。不要静默替换着色器、重复应用显示变换，或将不完整的源码检出标为可构建。跨渲染器视觉等价性及导出中断后的持久性仍未经验证。
 
-**尚未实现的测试夹具：**  在两种受支持的目标格式中使用颜色渐变、alpha 边缘、打包数据贴图和法线贴图，声明误差容限并提供引擎渲染观察结果。这是在先前纹理工单中增加压缩／图覆盖，而非重复其图像清单门槛。
+**测试样例（尚未实现）。** 在两种受支持的目标格式中使用颜色渐变、alpha 边缘、打包数据贴图和法线贴图，声明误差容限并提供引擎渲染观察结果。这是在先前纹理工单中增加压缩／图覆盖，而非重复其图像清单门槛。
 
-**版本／许可证范围：**  上述概览链接为滚动更新内容；已安装的 MaterialX 节点库、OCIO 配置及 KTX 编码器／转码器版本未知。下文专项 MaterialX 审查现已锁定选定版本，取代此前源码版本未锁定的状态。这些页面并未确立确切的 OCIO/KTX 依赖项／许可证清单。
+**版本与许可。** 上述概览链接为滚动更新内容；已安装的 MaterialX 节点库、OCIO 配置及 KTX 编码器／转码器版本未知。下文专项 MaterialX 审查现已锁定选定版本，取代此前源码版本未锁定的状态。这些页面并未确立确切的 OCIO/KTX 依赖项／许可证清单。
 
 ### MaterialX 图、生成代码及编译器判定
 
@@ -161,15 +180,15 @@ GitHub 标签端点将 MaterialX v1.39.4 解析为 `270b5cf2ae2be24a3b6ef4b0569f
 4. 可渲染元素循环可能为空，而不填充 `failedShaders`；仅凭最后的失败检查，不能确立任何预期材质都已生成。测试框架需要一份预期输出清单。
 5. 输出文件在外部验证之前直接写入。脚本没有确立所有材质的原子事务，也没有确立后续失败时的回滚。源产物的持久化与验收必须分别记录。
 
-#### 建议的验收契约
+#### 建议的验收标准
 
 输入：材质文档哈希；确切的标准／自定义节点库和源码搜索路径；生成器／版本／目标；预期可渲染元素及阶段；目标引擎／编译器／驱动；纹理、单位、颜色解释和宿主绑定。
 
 维护独立结果：文档有效性与诊断；非空的预期元素／阶段覆盖；生成源码哈希；编译器是否调用标志、确切参数、退出码及完整日志；目标渲染器执行和视觉证据。不要根据单一退出码或面向人的“通过”文本行推断这些状态。
 
-每个候选使用新的输出目录，隔离部分输出，并在提升为正式产物前将输出清单与预期材质比较。节点库、目标绑定或纹理的变化会产生不同候选。建议的负面测试夹具包括格式错误的图、缺少目标实现、空可渲染集合、成功但有输出的验证器、失败但无输出的验证器，以及中断的多材质生成。这些测试夹具尚未实现或运行。
+每个候选使用新的输出目录，隔离部分输出，并在交付正式版本前将输出清单与预期材质比较。节点库、目标绑定或纹理的变化会产生不同候选。建议的负面测试样例包括格式错误的图、缺少目标实现、空可渲染集合、成功但有输出的验证器、失败但无输出的验证器，以及中断的多材质生成。这些测试样例尚未实现或运行。
 
-最后在实际消费方中渲染受控测试夹具，保留相机、灯光、几何体、纹理绑定及原始／通道产物。比较预期语义，而非要求跨渲染器像素完全一致。编译器成功不能确立法线贴图／色彩空间处理正确、材质外观正确或 GPU 性能达标。实际导入器保真度、取消、原子持久化及运行时正确性仍未经验证；要进一步增强信心，需要经授权的运行时实验。
+最后在实际消费方中渲染受控测试样例，保留相机、灯光、几何体、纹理绑定及原始／通道产物。比较预期语义，而非要求跨渲染器像素完全一致。编译器成功不能确立法线贴图／色彩空间处理正确、材质外观正确或 GPU 性能达标。实际导入器保真度、取消、原子持久化及运行时正确性仍未经验证；要进一步增强信心，需要经授权的运行时实验。
 
 对于原始图像证据，除了最终效果预览，还要保留[渲染通道与遮罩契约](visual-evidence.md#render-pass-and-matte-artifacts)。
 
@@ -211,27 +230,27 @@ KTX-Software 的最新发行版 URL 解析为  **v4.4.2** ，而其实时生成�
 
 来源：[KHR_texture_basisu](https://github.com/KhronosGroup/glTF/blob/521a91d491f02bb7db7d445b35f591d09d2a64ce/extensions/2.0/Khronos/KHR_texture_basisu/README.md)。源码修订版：521a91d491f02bb7db7d445b35f591d09d2a64ce。该扩展将标准法线贴图归类为 RGB 纹理；只有在具备明确兼容的着色器／编码契约时，才能将通用的 XY-in-GA 预设用于标准 glTF 法线槽。所审查的来源均未确立保持 alpha 覆盖率的 mip 保证；不要将完整 mip 金字塔或验证成功等同于保留了裁切覆盖率。
 
-**建议的证据与恢复方式：**  保留源纹理／材质用途、所有调用参数、工具锁定版本、验证策略／报告／退出状态、输入／输出哈希、通道映射、传递元数据、尺寸／mip 清单及请求／实际的转码目标。隔离未完成候选并保留原始资产。尚未实现的负面测试夹具包括无效的 glTF 通道重排／方向、有效但不可转码的 KTX2、双分量归一化不匹配、没有 JSON 的早期 I/O 失败，以及默认转码成功但其未压缩输出超出项目预算的情况。目标 GPU 支持、alpha 裁切覆盖率、编解码器质量及材质外观仍需消费方测试。这些命令和测试夹具均未执行。本次源码审查未确立确切的依赖项／输入资产许可，也未确立转换原子性。
+**建议的证据与恢复方式：** 保留源纹理／材质用途、所有调用参数、工具锁定版本、验证策略／报告／退出状态、输入／输出哈希、通道映射、传递元数据、尺寸／mip 清单及请求／实际的转码目标。隔离未完成候选并保留原始资产。尚未实现的负面测试样例包括无效的 glTF 通道重排／方向、有效但不可转码的 KTX2、双分量归一化不匹配、没有 JSON 的早期 I/O 失败，以及默认转码成功但其未压缩输出超出项目预算的情况。目标 GPU 支持、alpha 裁切覆盖率、编解码器质量及材质外观仍需消费方测试。这些命令和测试样例均未执行。本次源码审查未确立确切的依赖项／输入资产许可，也未确立转换原子性。
 
 ## 4. 优化、重拓扑、展 UV 和重建切线时，不要丢失对应关系
 
-**已记录的操作与字段。**  [meshoptimizer 的 f0a684f1 版本](https://github.com/zeux/meshoptimizer/blob/f0a684f11ead064e176775c9b796f82a55910e92/README.md)提供面向 GPU 的优化、简化和压缩，包括 gltfpack 及一个 JavaScript 子集。[Draco 的 d429de84 版本](https://github.com/google/draco/blob/d429de84b52a860705507da0884764c5d8321423/README.md)压缩网格／点云，并提供 JavaScript/WebAssembly 解码器；其文档建议使用特定版本的解码器 URL。这些操作本身不能确立目标导入器的扩展／解码器兼容性。
+**接口与参数。** [meshoptimizer 的 f0a684f1 版本](https://github.com/zeux/meshoptimizer/blob/f0a684f11ead064e176775c9b796f82a55910e92/README.md)提供面向 GPU 的优化、简化和压缩，包括 gltfpack 及一个 JavaScript 子集。[Draco 的 d429de84 版本](https://github.com/google/draco/blob/d429de84b52a860705507da0884764c5d8321423/README.md)压缩网格／点云，并提供 JavaScript/WebAssembly 解码器；其文档建议使用特定版本的解码器 URL。这些操作本身不能确立目标导入器的扩展／解码器兼容性。
 
 在所检查的 meshoptimizer 快照中，[基本简化误差](https://github.com/zeux/meshoptimizer/blob/f0a684f11ead064e176775c9b796f82a55910e92/README.md#L548-L571)是近似值，且相对于网格范围；拓扑／误差限制可能使简化在达到请求的索引数之前停止。[SimplifyErrorAbsolute](https://github.com/zeux/meshoptimizer/blob/f0a684f11ead064e176775c9b796f82a55910e92/src/meshoptimizer.h#L466-L474)将输入及报告的误差改为绝对单位；否则可通过 [simplifyScale](https://github.com/zeux/meshoptimizer/blob/f0a684f11ead064e176775c9b796f82a55910e92/src/meshoptimizer.h#L609-L615)换算误差单位。建议门槛：保留源单位、误差模式、请求／实际索引数及返回误差，并将这些记录与渲染或变形保真度分开。
 
-[顶点编解码器](https://github.com/zeux/meshoptimizer/blob/f0a684f11ead064e176775c9b796f82a55910e92/README.md#L401-L417)是无损的，而之前的量化及[顶点过滤器](https://github.com/zeux/meshoptimizer/blob/f0a684f11ead064e176775c9b796f82a55910e92/README.md#L518-L540)可能丢失信息。其文档中的默认顶点／索引位流版本均为 1，分别兼容 v0.23+／v0.14+；这些兼容性保证针对正式小版本，不包含开发分支。除编码器／解码器标识外，还要记录位流版本。Draco 的[文档化编码器 CLI](https://github.com/google/draco/blob/d429de84b52a860705507da0884764c5d8321423/README.md#L307-L320)默认将位置量化为 11 位；零值仅对指定属性禁用量化。其[版本化解码器 URL 指南](https://github.com/google/draco/blob/d429de84b52a860705507da0884764c5d8321423/README.md#L10-L20)旨在处理传播／缓存不匹配。建议门槛：保留每项属性的量化／过滤设置，并将最终解码后的候选与原始资产比较；编解码器标签不是整个流水线的保真度证据。本次审查未执行编码、解码或简化。
+[顶点编解码器](https://github.com/zeux/meshoptimizer/blob/f0a684f11ead064e176775c9b796f82a55910e92/README.md#L401-L417)是无损的，而之前的量化及[顶点过滤器](https://github.com/zeux/meshoptimizer/blob/f0a684f11ead064e176775c9b796f82a55910e92/README.md#L518-L540)可能丢失信息。其文档中的默认顶点／索引位流版本均为 1，分别兼容 v0.23+／v0.14+；这些兼容性保证针对正式小版本，不包含开发分支。除编码器／解码器标识外，还要记录位流版本。Draco 的[编码器命令行文档](https://github.com/google/draco/blob/d429de84b52a860705507da0884764c5d8321423/README.md#L307-L320)默认将位置量化为 11 位；零值仅对指定属性禁用量化。其[版本化解码器 URL 指南](https://github.com/google/draco/blob/d429de84b52a860705507da0884764c5d8321423/README.md#L10-L20)旨在处理传播／缓存不匹配。建议门槛：保留每项属性的量化／过滤设置，并将最终解码后的候选与原始资产比较；编解码器标签不是整个流水线的保真度证据。本次审查未执行编码、解码或简化。
 
 [xatlas 的 f700c779 版本](https://github.com/jpcy/xatlas/blob/f700c7790aaa030e794b52ba7791a05c085faf0c/README.md)将图表生成与打包分开。UV 接缝会增加输出顶点数；进度回调返回 false 表示请求取消。其[输出头文件](https://github.com/jpcy/xatlas/blob/f700c7790aaa030e794b52ba7791a05c085faf0c/source/xatlas/xatlas.h#L58-L118)将 Vertex.xref 定义为输出到输入的顶点映射，uv 则使用图集尺寸单位，而非归一化坐标。被忽略的面仍会保留，UV 为 (0,0)，atlasIndex 为 -1，因此非空输出不能证明完整的可用图集覆盖。[MikkTSpace 的锁定版头文件](https://github.com/mmikk/MikkTSpace/blob/3e895b49d05ea07e4c2133156cfa94369e19e409/mikktspace.h#L79-L139)按面顶点返回切线，并警告不要通过旧索引列表进行平均或覆盖。烘焙器／渲染器的三角化必须一致。其[实现](https://github.com/mmikk/MikkTSpace/blob/3e895b49d05ea07e4c2133156cfa94369e19e409/mikktspace.c#L374-L419)跳过非三角形／非四边形面，并有条件地调用输出回调；仅返回 true 不能证明每个输入面都已收到并存储切线。这些是源码观察，而非复现的故障。[UVAtlas](https://github.com/microsoft/UVAtlas) 提供创建／分区／打包和重映射 API，但已于 2026 年 4 月 24 日归档；上游不鼓励新项目使用。
 
 [Instant Meshes](https://github.com/wjakob/instant-meshes) 的文档描述了先求解方向场、再求解位置场，并支持交互引导的流程。该工作流不能作为无界面自动化 API 的证据。[QuadriFlow](https://github.com/hjwdzh/QuadriFlow) 处理 OBJ 几何体；其文档中的求解器选择会改变依赖项许可。两种重网格工具均未确立能够保留蒙皮或生成适用于动画的边流。
 
-**建议的验收契约。**  冻结源拓扑和属性归属 → 创建优化／重拓扑候选 → 在可用时建立明确的新旧对应关系 → 展 UV 并将顶点重映射应用于所有受影响属性 → 重建兼容切线 → 烘焙／解码／导入 → 比较几何体、UV 接缝、法线响应和采样变形。记录解码器、三角化及目标扩展支持。索引数相同不能证明顶点标识未改变。
+**验收方法。** 冻结源拓扑和属性归属 → 创建优化／重拓扑候选 → 在可用时建立明确的新旧对应关系 → 展 UV 并将顶点重映射应用于所有受影响属性 → 重建兼容切线 → 烘焙／解码／导入 → 比较几何体、UV 接缝、法线响应和采样变形。记录解码器、三角化及目标扩展支持。索引数相同不能证明顶点标识未改变。
 
-**失败／恢复／持久化。**  权重／形态对应关系丢失、UV 重叠、切线符号改变、解码器不受支持或几何误差过大，都会阻止提升为正式产物。修正参数后，从保留的前一阶段重新开始；不要通过猜测旧索引来修复。在锁定版 xatlas 的[重新打包路径](https://github.com/jpcy/xatlas/blob/f700c7790aaa030e794b52ba7791a05c085faf0c/source/xatlas/xatlas.cpp#L9574-L9603)中，先销毁原有输出，再执行可取消的打包。[输出数组与 meshCount](https://github.com/jpcy/xatlas/blob/f700c7790aaa030e794b52ba7791a05c085faf0c/source/xatlas/xatlas.cpp#L9627-L9643)在逐网格循环之前初始化；[网格输出之间的取消](https://github.com/jpcy/xatlas/blob/f700c7790aaa030e794b52ba7791a05c085faf0c/source/xatlas/xatlas.cpp#L9793-L9802)可能导致后续条目未构建。不要从 meshCount 推断输出完整，也不要假设每次取消都会留下相同的部分状态。单独保留前一产物，并验证每个网格／面的覆盖。这些静态路径未执行。仅将通过验证的阶段输出归档为可复用输入；通用的中断／重试保证仍未知。
+**故障处理与恢复。** 权重／形态对应关系丢失、UV 重叠、切线符号改变、解码器不受支持或几何误差过大，都会阻止交付正式版本。修正参数后，从保留的前一阶段重新开始；不要通过猜测旧索引来修复。在锁定版 xatlas 的[重新打包路径](https://github.com/jpcy/xatlas/blob/f700c7790aaa030e794b52ba7791a05c085faf0c/source/xatlas/xatlas.cpp#L9574-L9603)中，先销毁原有输出，再执行可取消的打包。[输出数组与 meshCount](https://github.com/jpcy/xatlas/blob/f700c7790aaa030e794b52ba7791a05c085faf0c/source/xatlas/xatlas.cpp#L9627-L9643)在逐网格循环之前初始化；[网格输出之间的取消](https://github.com/jpcy/xatlas/blob/f700c7790aaa030e794b52ba7791a05c085faf0c/source/xatlas/xatlas.cpp#L9793-L9802)可能导致后续条目未构建。不要从 meshCount 推断输出完整，也不要假设每次取消都会留下相同的部分状态。单独保留前一产物，并验证每个网格／面的覆盖。这些静态路径未执行。仅将通过验证的阶段输出归档为可复用输入；通用的中断／重试保证仍未知。
 
-**尚未实现的测试夹具：**  镜像 UV、需要复制顶点的接缝、采用固定三角化的不对称四边形、蒙皮权重边界和已知轮廓。在运动及灯光条件下评估；压缩率和四边形数量不是质量分数。
+**测试样例（尚未实现）。** 镜像 UV、需要复制顶点的接缝、采用固定三角化的不对称四边形、蒙皮权重边界和已知轮廓。在运动及灯光条件下评估；压缩率和四边形数量不是质量分数。
 
-**版本／许可证范围：**  xatlas 锁定为 f700c7790aaa030e794b52ba7791a05c085faf0c（2022-07-25），MikkTSpace 锁定为 3e895b49d05ea07e4c2133156cfa94369e19e409（2020-03-25；头文件 Version 1.0），源码检查日期为 2026-10-19。这些是源码快照，而非已安装版本。meshoptimizer 锁定为 f0a684f11ead064e176775c9b796f82a55910e92（头文件 1.3），Draco 锁定为 d429de84b52a860705507da0884764c5d8321423（头文件 1.5.9），同样于 2026-10-19 检查；不声称这两个快照为已核验的发行标签。本节的其他引用为滚动更新内容。[meshoptimizer](https://github.com/zeux/meshoptimizer/blob/f0a684f11ead064e176775c9b796f82a55910e92/LICENSE.md)、[xatlas](https://github.com/jpcy/xatlas/blob/f700c7790aaa030e794b52ba7791a05c085faf0c/LICENSE) 及 UVAtlas 声明采用 MIT；[Draco 采用 Apache-2.0](https://github.com/google/draco/blob/d429de84b52a860705507da0884764c5d8321423/LICENSE)。MikkTSpace 的宽松许可声明包含来源、修改源码及保留声明的条件。Instant Meshes 的[许可证带有补充条款](https://raw.githubusercontent.com/wjakob/instant-meshes/master/LICENSE.txt)，需要完整审查。QuadriFlow 采用 MIT，但其 README 指明了采用 LGPL 的稀疏 Cholesky 依赖、通过 `BUILD_FREE_LICENSE` 选择的 MPL2 稀疏 LU 替代方案，以及可选 Gurobi 的单独条款。审查范围取决于所选构建依赖，而非仅取决于项目徽章。
+**版本与许可。** xatlas 锁定为 f700c7790aaa030e794b52ba7791a05c085faf0c（2022-07-25），MikkTSpace 锁定为 3e895b49d05ea07e4c2133156cfa94369e19e409（2020-03-25；头文件 Version 1.0），源码检查日期为 2026-10-19。这些是源码快照，而非已安装版本。meshoptimizer 锁定为 f0a684f11ead064e176775c9b796f82a55910e92（头文件 1.3），Draco 锁定为 d429de84b52a860705507da0884764c5d8321423（头文件 1.5.9），同样于 2026-10-19 检查；不声称这两个快照为已核验的发行标签。本节的其他引用为滚动更新内容。[meshoptimizer](https://github.com/zeux/meshoptimizer/blob/f0a684f11ead064e176775c9b796f82a55910e92/LICENSE.md)、[xatlas](https://github.com/jpcy/xatlas/blob/f700c7790aaa030e794b52ba7791a05c085faf0c/LICENSE) 及 UVAtlas 声明采用 MIT；[Draco 采用 Apache-2.0](https://github.com/google/draco/blob/d429de84b52a860705507da0884764c5d8321423/LICENSE)。MikkTSpace 的宽松许可声明包含来源、修改源码及保留声明的条件。Instant Meshes 的[许可证带有补充条款](https://raw.githubusercontent.com/wjakob/instant-meshes/master/LICENSE.txt)，需要完整审查。QuadriFlow 采用 MIT，但其 README 指明了采用 LGPL 的稀疏 Cholesky 依赖、通过 `BUILD_FREE_LICENSE` 选择的 MPL2 稀疏 LU 替代方案，以及可选 Gurobi 的单独条款。审查范围取决于所选构建依赖，而非仅取决于项目徽章。
 
 ### 碰撞烘焙与玩法形状验收
 
@@ -245,7 +264,7 @@ Unity 要求在禁用清理或顶点焊接时提供替代验证器：关闭清�
 
 组件参考描述了四个标志：`CookForFasterSimulation` 通过增加预处理／存储来减少运行时工作；`EnableMeshCleaning` 尝试移除退化元素／伪影；`WeldColocatedVertices` 合并位置相同的顶点；`UseFastMidphase` 选择平台上最快的可用中间阶段算法，出现问题时可改用旧算法。凸碰撞体有文档规定的 255 个三角形限制。默认禁用的 `Provides Contacts` 会请求持续生成接触，即使没有通常的接收者；因此，缺少接触观察结果时需要考虑配置上下文。[MeshCollider 参考](https://docs.unity3d.com/6000.0/Documentation/Manual/class-MeshCollider.html)。
 
-**建议门槛，并非上游保证：**  记录几何体修订版／哈希、单位、绕序、顶点／索引／三角形数、有限坐标检查、面积容差及同位置顶点策略。明确项目容差；这些页面没有定义通用安全 epsilon。具有重复 UV／法线接缝顶点的渲染网格可能需要单独的碰撞网格。保留启用的标志及被拒绝输入的诊断信息。不要承诺清理能够修复任意生成的几何体。
+**建议门槛，并非上游保证：** 记录几何体修订版／哈希、单位、绕序、顶点／索引／三角形数、有限坐标检查、面积容差及同位置顶点策略。明确项目容差；这些页面没有定义通用安全 epsilon。具有重复 UV／法线接缝顶点的渲染网格可能需要单独的碰撞网格。保留启用的标志及被拒绝输入的诊断信息。不要承诺清理能够修复任意生成的几何体。
 
 #### 有意识地烘焙、复用并使其失效
 
@@ -253,7 +272,7 @@ Unity 要求在禁用清理或顶点焊接时提供替代验证器：关闭清�
 
 在修改顶点、索引或三角形之后赋值 `sharedMesh`，会重建碰撞体形状。这记录的是赋值触发的重建；不要推断之前的烘焙覆盖了后续网格变更。[sharedMesh](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/MeshCollider-sharedMesh.html)。
 
-**建议门槛：**  分别记录输入验证、烘焙返回／诊断、碰撞体赋值、实测复用及玩法验收。对调度的网格 ID 去重，并串行执行同一网格的烘焙；仅对不同网格并行处理。void 返回不是保真度报告。记录目标平台、确切引擎构建、凸形选择、标志位掩码及完整变换层级。使用诊断和分析器证据确定实际重新烘焙成本；此处未确立可移植磁盘缓存或跨会话复用契约。
+**建议门槛：** 分别记录输入验证、烘焙返回／诊断、碰撞体赋值、实测复用及玩法验收。对调度的网格 ID 去重，并串行执行同一网格的烘焙；仅对不同网格并行处理。void 返回不是保真度报告。记录目标平台、确切引擎构建、凸形选择、标志位掩码及完整变换层级。使用诊断和分析器证据确定实际重新烘焙成本；此处未确立可移植磁盘缓存或跨会话复用契约。
 
 #### 验收碰撞形状
 
@@ -261,7 +280,7 @@ Unity 要求在禁用清理或顶点焊接时提供替代验证器：关闭清�
 
 凸几何体没有孔洞／入口，且必须具有非零体积。Unity 可能将凸平面／四边形加厚，最大厚度为其平面内最长尺寸的 0.05 倍。因此，即使视觉上正确的平面或门口，也可能产生实质不同的碰撞几何体。[convex](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/MeshCollider-convex.html)。
 
-**建议门槛：**  在选择凸形、三角网格或复合表示之前，定义允许的门口净空、台阶高度、墙厚及凸包近似误差。将文档中的三角形上限视为碰撞体约束，而不是证明任何低于该上限的源网格都能成功烘焙，或源多边形数等于最终凸包数。本次研究没有确立超限凸包的确切拒绝／错误码契约。
+**建议门槛：** 在选择凸形、三角网格或复合表示之前，定义允许的门口净空、台阶高度、墙厚及凸包近似误差。将文档中的三角形上限视为碰撞体约束，而不是证明任何低于该上限的源网格都能成功烘焙，或源多边形数等于最终凸包数。本次研究没有确立超限凸包的确切拒绝／错误码契约。
 
 #### 将查询与接触分开解释
 
@@ -269,30 +288,30 @@ Unity 要求在禁用清理或顶点焊接时提供替代验证器：关闭清�
 
 普通物理查询默认忽略背面命中。[queriesHitBackfaces](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Physics-queriesHitBackfaces.html)。`Physics.SyncTransforms` 手动将变换更改（包括对子碰撞体的影响）刷新到物理系统。[SyncTransforms](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Physics.SyncTransforms.html)。
 
-**建议门槛：**  保留查询类型、碰撞体对、姿态／缩放、面朝向、层／触发器策略、变换同步及模拟步上下文。正面射线命中不能证明双面接触行为或可通行性。穿透结果不是模拟接触流形，也不是整个场景的碰撞证明。不要将 ComputePenetration 的同步例外推广到宽相位查询。
+**建议门槛：** 保留查询类型、碰撞体对、姿态／缩放、面朝向、层／触发器策略、变换同步及模拟步上下文。正面射线命中不能证明双面接触行为或可通行性。穿透结果不是模拟接触流形，也不是整个场景的碰撞证明。不要将 ComputePenetration 的同步例外推广到宽相位查询。
 
-#### 未执行的验收测试夹具
+#### 验收用例（尚未执行）
 
-1. **脏输入与安全预处理：**  一个有效四面体对照、一个零面积三角形及重复位置顶点。建议的预检必须在调用关闭清理／焊接的烘焙前拒绝无效输入。不要为了寻求稳定错误码而故意触发未定义行为。在记录的标志组合下比较可接受的干净输入。
-2. **复用与失效：**  烘焙一次，赋值给匹配的碰撞体，随后分别更改标志、几何体及变换层级。包括镜像的凸／非凸变体，以及父级缩放／子级旋转产生的剪切。记录赋值诊断和分析器证据；不要根据截图未变化推断复用。验证调度能拒绝重复的并发网格 ID，而不实际让原生烘焙发生竞态。
-3. **形状保真度：**  一个凹形门口、一个平面四边形和已知尺寸实体。根据要求的净空和厚度比较三角网格与凸形表示。包括接近上限的凸形复杂度，并保留实际诊断／结果，不预测凸包简化或失败的行为。
-4. **观察边界：**  查询已知绕序墙体的两侧，在指定姿态下测试有效的基本体与网格穿透对，然后单独收集记录了设置的模拟接触证据。移动父级，并在普通空间查询前同步。缺失／不受支持的观察仍属未验证。
+1. **脏输入与安全预处理：** 一个有效四面体对照、一个零面积三角形及重复位置顶点。建议的预检必须在调用关闭清理／焊接的烘焙前拒绝无效输入。不要为了寻求稳定错误码而故意触发未定义行为。在记录的标志组合下比较可接受的干净输入。
+2. **复用与失效：** 烘焙一次，赋值给匹配的碰撞体，随后分别更改标志、几何体及变换层级。包括镜像的凸／非凸变体，以及父级缩放／子级旋转产生的剪切。记录赋值诊断和分析器证据；不要根据截图未变化推断复用。验证调度能拒绝重复的并发网格 ID，而不实际让原生烘焙发生竞态。
+3. **形状保真度：** 一个凹形门口、一个平面四边形和已知尺寸实体。根据要求的净空和厚度比较三角网格与凸形表示。包括接近上限的凸形复杂度，并保留实际诊断／结果，不预测凸包简化或失败的行为。
+4. **观察边界：** 查询已知绕序墙体的两侧，在指定姿态下测试有效的基本体与网格穿透对，然后单独收集记录了设置的模拟接触证据。移动父级，并在普通空间查询前同步。缺失／不受支持的观察仍属未验证。
 
 ## 5. 交付仍能解析媒体的时间线包
 
-**已记录的操作与字段。**  [OpenTimelineIO 0.14 文件包](https://opentimelineio.readthedocs.io/en/v0.14/tutorials/otio-filebundles.html)将时间线数据与引用的媒体一起打包。包引用可以使用本地相对路径，也可以表示缺失媒体。OTIO 不编码或解码媒体。
+**接口与参数。** [OpenTimelineIO 0.14 文件包](https://opentimelineio.readthedocs.io/en/v0.14/tutorials/otio-filebundles.html)将时间线数据与引用的媒体一起打包。包引用可以使用本地相对路径，也可以表示缺失媒体。OTIO 不编码或解码媒体。
 
-**建议的验收契约。**  记录时间线／适配器版本、片段标识、源范围、速率、缺失引用状态及媒体哈希 → 打包至新目标位置 → 从不同根目录重新打开 → 使用预期播放路径独立解码引用的媒体 → 比较预期片段边界和时间。这是媒体验证解析的验收，与之前的可听见的音视频同步测试夹具分开。
+**验收方法。** 记录时间线／适配器版本、片段标识、源范围、速率、缺失引用状态及媒体哈希 → 打包至新目标位置 → 从不同根目录重新打开 → 使用预期播放路径独立解码引用的媒体 → 比较预期片段边界和时间。这是媒体验证解析的验收，与之前的可听见的音视频同步测试样例分开。
 
-**失败／恢复／持久化。**  如果片段解析为缺失媒体，时间线可解析或文件包存在都不够。明确保留缺失引用。从已验证的源媒体重新构建；不要静默下载替代内容、更改范围，或以代理文件替代母版。解码器可用性、适配器特定的保留能力、原子包写入及通用编解码器权利均未知。
+**故障处理与恢复。** 如果片段解析为缺失媒体，时间线可解析或文件包存在都不够。明确保留缺失引用。从已验证的源媒体重新构建；不要静默下载替代内容、更改范围，或以代理文件替代母版。解码器可用性、适配器特定的保留能力、原子包写入及通用编解码器权利均未知。
 
-**尚未实现的测试夹具：**  移动后的包根目录、一个缺失源、混合速率片段，以及声明的代理／母版区别。本次审查未执行媒体解码或播放。
+**测试样例（尚未实现）。** 移动后的包根目录、一个缺失源、混合速率片段，以及声明的代理／母版区别。本次审查未执行媒体解码或播放。
 
-**版本／许可证范围：**  文件包教程适用于 0.14；新版适配器的兼容性需另行测试。该教程未确立 OTIO、适配器及媒体的许可证清单。
+**版本与许可。** 文件包教程适用于 0.14；新版适配器的兼容性需另行测试。该教程未确立 OTIO、适配器及媒体的许可证清单。
 
 ### 影视剪辑交接：保留时间坐标和声明的特性
 
-**范围与锁定版本。**  源码审查日期为 2026-10-19；未安装、导入、渲染、解码或执行任何往返流程。OpenTimelineIO [v0.18.1 发行版](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/releases/tag/v0.18.1)解析到 [44236713c1db295a6ffc66189ae98dbdfd0cb9c4](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/commit/44236713c1db295a6ffc66189ae98dbdfd0cb9c4)；[版本文件](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/44236713c1db295a6ffc66189ae98dbdfd0cb9c4/OTIO_VERSION.json)与之相符。GitHub 将其标记为 Beta／预发行版。这以确切的核心语义补充了较早的 0.14 文件包解析说明。它不能确立引擎支持、已安装的依赖版本，或任何外部适配器的兼容性。
+**范围与锁定版本。** 源码审查日期为 2026-10-19；未安装、导入、渲染、解码或执行任何往返流程。OpenTimelineIO [v0.18.1 发行版](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/releases/tag/v0.18.1)解析到 [44236713c1db295a6ffc66189ae98dbdfd0cb9c4](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/commit/44236713c1db295a6ffc66189ae98dbdfd0cb9c4)；[版本文件](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/44236713c1db295a6ffc66189ae98dbdfd0cb9c4/OTIO_VERSION.json)与之相符。GitHub 将其标记为 Beta／预发行版。这以确切的核心语义补充了较早的 0.14 文件包解析说明。它不能确立引擎支持、已安装的依赖版本，或任何外部适配器的兼容性。
 
 #### 1. 在正确的坐标系中比较时间
 
@@ -316,21 +335,21 @@ v0.18.1 核心包包含原生 `otio_json`、`otiod` 和 `otioz` 适配器；其�
 
 即使原生 JSON 也有具体的有损兼容路径。`target_schema_versions`，或 `OTIO_DEFAULT_TARGET_VERSION_FAMILY_LABEL`（当该参数为 `None` 时），可以请求旧版模式。所检查的 `Clip.2`→`Clip.1` 降级保留活动引用，并删除多引用映射及活动键字段。因此，不能假设非活动代理／母版清单能够保留。这是源码确立的损失，而非复现的转换结果。[JSON 目标选择](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/44236713c1db295a6ffc66189ae98dbdfd0cb9c4/src/py-opentimelineio/opentimelineio/adapters/otio_json.py#L75-L153)、[确切的降级操作](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/44236713c1db295a6ffc66189ae98dbdfd0cb9c4/src/opentimelineio/typeRegistry.cpp#L119-L138)
 
-#### 建议的输入／输出／错误契约及未执行的测试夹具
+#### 输入、输出与错误处理要求（含未执行的用例）
 
-**输入：**  不可变的剪辑源、核心／适配器／消费方锁定版本、速率和坐标标签、源／父级／可见范围、媒体哈希及所有引用键、活动引用、标记、转场、效果和转换设置。 **输出：**  新写出的原生检查点及交换候选、冷启动重新导入的语义清单、明确的受支持／丢失／未知特性报告，以及消费方观察结果。原生 JSON 文档规定写入返回布尔结果，写入出错时抛出 `ValueError`；格式错误／未知的默认模式族标签会引发 `InvalidEnvironmentVariableError`。适配器查找会另行抛出 `NoKnownAdapterForExtensionError` 或 `NotSupportedError`。保留诊断及原始资产；重试时写入新候选。写入成功不等于多产物原子持久化或视觉保真度成立。[原生写入与模式环境错误](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/44236713c1db295a6ffc66189ae98dbdfd0cb9c4/src/py-opentimelineio/opentimelineio/adapters/otio_json.py#L43-L153)、[适配器查找／错误](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/44236713c1db295a6ffc66189ae98dbdfd0cb9c4/src/py-opentimelineio/opentimelineio/adapters/__init__.py#L79-L116)
+**输入：** 不可变的剪辑源、核心／适配器／消费方锁定版本、速率和坐标标签、源／父级／可见范围、媒体哈希及所有引用键、活动引用、标记、转场、效果和转换设置。 **输出：** 新写出的原生检查点及交换候选、冷启动重新导入的语义清单、明确的受支持／丢失／未知特性报告，以及消费方观察结果。原生 JSON 文档规定写入返回布尔结果，写入出错时抛出 `ValueError`；格式错误／未知的默认模式族标签会引发 `InvalidEnvironmentVariableError`。适配器查找会另行抛出 `NoKnownAdapterForExtensionError` 或 `NotSupportedError`。保留诊断及原始资产；重试时写入新候选。写入成功不等于多产物原子持久化或视觉保真度成立。[原生写入与模式环境错误](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/44236713c1db295a6ffc66189ae98dbdfd0cb9c4/src/py-opentimelineio/opentimelineio/adapters/otio_json.py#L43-L153)、[适配器查找／错误](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/44236713c1db295a6ffc66189ae98dbdfd0cb9c4/src/py-opentimelineio/opentimelineio/adapters/__init__.py#L79-L116)
 
 使用权利已获许可、带帧标签的合成媒体。以 24 fps 放置 A，其可用范围为 `[96,132)`、源范围为 `[100,124)`，随后放置 in=4/out=6 的内部转场，再放置 B，其可用范围为 `[200,236)`、源范围为 `[204,228)`。建议的算术判定基准：轨道时长 48 帧；转场父级范围 `[20,30)`；A 的可见范围 `[100,130)`；B 的可见范围 `[200,228)`。将 A 的可用终点缩短为 128：剪辑仍在范围内，但所需尾部帧中有两帧不可用。检查确切的首／末帧及不包含的边界帧标识，而不只是时长。
 
-单独的变体应包括 25 fps 下的 25 帧与 24 fps 下的 24 帧；有／无源范围时的未知可用范围；转换至父级坐标的片段标记；不自动改变时长的标量 2 及定格效果；禁用的效果；嵌套父级裁剪；不受支持的转场／效果保留；以及在显式 `Clip.1` 降级下的活动母版／非活动代理引用。对于不受支持的特性，要求声明拒绝、保留但不求值，或经批准的派生／烘焙策略。选定的引擎桥接必须单独测试；尚未确立通用导入或渲染支持。所有测试夹具数值及验收门槛均为 GameMap 提案，尚未实现或执行。
+单独的变体应包括 25 fps 下的 25 帧与 24 fps 下的 24 帧；有／无源范围时的未知可用范围；转换至父级坐标的片段标记；不自动改变时长的标量 2 及定格效果；禁用的效果；嵌套父级裁剪；不受支持的转场／效果保留；以及在显式 `Clip.1` 降级下的活动母版／非活动代理引用。对于不受支持的特性，要求声明拒绝、保留但不求值，或经批准的派生／烘焙策略。选定的引擎桥接必须单独测试；尚未确立通用导入或渲染支持。所有测试样例数值及验收门槛均为 GameMap 提案，尚未实现或执行。
 
-**许可证边界：**  锁定版 [OTIO 许可证](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/44236713c1db295a6ffc66189ae98dbdfd0cb9c4/LICENSE.txt)为 Apache-2.0。该软件许可证不能确立外部适配器、引擎集成、编解码器、视频素材、音乐或源项目资产的条款。单独保留其来源和条款。
+**许可证边界：** 锁定版 [OTIO 许可证](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/44236713c1db295a6ffc66189ae98dbdfd0cb9c4/LICENSE.txt)为 Apache-2.0。该软件许可证不能确立外部适配器、引擎集成、编解码器、视频素材、音乐或源项目资产的条款。单独保留其来源和条款。
 
 ### OTIO 到 Unreal：序列脚手架是有条件的转换
 
 源码阅读日期为 2026-10-19。检查了 OpenTimelineIO 项目 Unreal 插件的 [3894893001733f90178ee9a9b0f05b55e51b140e](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/tree/3894893001733f90178ee9a9b0f05b55e51b140e) 版本，这是 2025 年 7 月 14 日的源码快照。其描述符标记版本为 0.1 Beta；依赖要求列出 OpenTimelineIO 和 PySide2，但未锁定版本。这些并非对它与单独审查的 OTIO 核心版本或当前 Unreal 发行版兼容性的验证。未执行插件、导入、导出或渲染。
 
-**接口与映射。**  `otio_unreal.adapter.import_otio` 读取适配器支持的文件，运行项目定义的钩子，创建／更新关卡序列层级，并返回根序列及处理后的时间线。`export_otio` 返回时间线，并通过选定的 OTIO 适配器写入，除非 dry_run 为 true。README 的特性矩阵不包含音频轨道／片段、转场、视听效果、非线性速度效果及图像序列引用。它支持嵌套视频镜头及线性速度效果。不要将接受某种时间线扩展名等同于保留其内容。[README](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/blob/3894893001733f90178ee9a9b0f05b55e51b140e/README.md)、[插件描述符](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/blob/3894893001733f90178ee9a9b0f05b55e51b140e/OpenTimelineIOUtilities/OpenTimelineIOUtilities.uplugin)
+**接口与映射。** `otio_unreal.adapter.import_otio` 读取适配器支持的文件，运行项目定义的钩子，创建／更新关卡序列层级，并返回根序列及处理后的时间线。`export_otio` 返回时间线，并通过选定的 OTIO 适配器写入，除非 dry_run 为 true。README 的特性矩阵不包含音频轨道／片段、转场、视听效果、非线性速度效果及图像序列引用。它支持嵌套视频镜头及线性速度效果。不要将接受某种时间线扩展名等同于保留其内容。[README](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/blob/3894893001733f90178ee9a9b0f05b55e51b140e/README.md)、[插件描述符](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/blob/3894893001733f90178ee9a9b0f05b55e51b140e/OpenTimelineIOUtilities/OpenTimelineIOUtilities.uplugin)
 
 | 边界        | 检查到的行为                                                                                                      | 建议的验收门槛，尚未执行                                                  |
 | --------- | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
@@ -342,11 +361,11 @@ v0.18.1 核心包包含原生 `otio_json`、`otiod` 和 `otioz` 适配器；其�
 
 上表各行依据锁定版的[适配器](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/blob/3894893001733f90178ee9a9b0f05b55e51b140e/OpenTimelineIOUtilities/Content/Python/otio_unreal/adapter.py#L21-L138)、[序列映射](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/blob/3894893001733f90178ee9a9b0f05b55e51b140e/OpenTimelineIOUtilities/Content/Python/otio_unreal/level_sequence.py#L96-L141)、[标记限制](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/blob/3894893001733f90178ee9a9b0f05b55e51b140e/OpenTimelineIOUtilities/Content/Python/otio_unreal/level_sequence.py#L301-L393)、[镜头同步](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/blob/3894893001733f90178ee9a9b0f05b55e51b140e/OpenTimelineIOUtilities/Content/Python/otio_unreal/level_sequence.py#L530-L616)及[效果循环](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/blob/3894893001733f90178ee9a9b0f05b55e51b140e/OpenTimelineIOUtilities/Content/Python/otio_unreal/shot_section.py#L111-L132)。这些是静态观察，而非复现的数据丢失或运行时故障发现。
 
-**钩子名称差异。**  README 记载了独立的 `otio_ue_post_export_clip` 钩子。但在该源码快照中，`HOOK_POST_EXPORT_ITEM` 等于 `otio_ue_post_export`，逐片段函数分发的也是该值。项目在依赖逐片段媒体链接之前，应检查实际运行的钩子。这是确切锁定版本中的源码差异；未复现异常或受影响的导出。[钩子常量与分发](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/blob/3894893001733f90178ee9a9b0f05b55e51b140e/OpenTimelineIOUtilities/Content/Python/otio_unreal/hooks.py#L7-L66)
+**钩子名称差异。** README 记载了独立的 `otio_ue_post_export_clip` 钩子。但在该源码快照中，`HOOK_POST_EXPORT_ITEM` 等于 `otio_ue_post_export`，逐片段函数分发的也是该值。项目在依赖逐片段媒体链接之前，应检查实际运行的钩子。这是确切锁定版本中的源码差异；未复现异常或受影响的导出。[钩子常量与分发](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/blob/3894893001733f90178ee9a9b0f05b55e51b140e/OpenTimelineIOUtilities/Content/Python/otio_unreal/hooks.py#L7-L66)
 
-**建议的组合测试夹具：**  一个嵌套双镜头剪辑，包含一个复用资产、一个缺失映射、一条音轨、一个转场、一个标记范围及一个菜单外帧率。首先生成所需特性／损失报告；拒绝不受支持的必需语义。使用经审计的钩子预览，比较预期成员差异，应用到可丢弃的项目副本，保存／重新打开，导出／重新链接，并单独比较解码后的边界帧和音频。记录适配器／核心／插件／引擎版本及钩子哈希。原子文件替换、取消、崩溃恢复、跨版本兼容性及最终影视质量仍未经验证。
+**建议的组合测试样例：** 一个嵌套双镜头剪辑，包含一个复用资产、一个缺失映射、一条音轨、一个转场、一个标记范围及一个菜单外帧率。首先生成所需特性／损失报告；拒绝不受支持的必需语义。使用经审计的钩子预览，比较预期成员差异，应用到可丢弃的项目副本，保存／重新打开，导出／重新链接，并单独比较解码后的边界帧和音频。记录适配器／核心／插件／引擎版本及钩子哈希。原子文件替换、取消、崩溃恢复、跨版本兼容性及最终影视质量仍未经验证。
 
-**权利与依赖。**  插件的 Apache-2.0 源码许可证不涵盖 Unreal、Python 依赖或项目媒体。未安装，也未接受任何许可协议。[源码许可证](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/blob/3894893001733f90178ee9a9b0f05b55e51b140e/LICENSE.txt)
+**权利与依赖。** 插件的 Apache-2.0 源码许可证不涵盖 Unreal、Python 依赖或项目媒体。未安装，也未接受任何许可协议。[源码许可证](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/blob/3894893001733f90178ee9a9b0f05b55e51b140e/LICENSE.txt)
 
 - [UE-T1：锁定版 README 及特性矩阵](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/blob/3894893001733f90178ee9a9b0f05b55e51b140e/README.md)
 - [UE-T2：插件 Beta 描述符](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/blob/3894893001733f90178ee9a9b0f05b55e51b140e/OpenTimelineIOUtilities/OpenTimelineIOUtilities.uplugin)、[未锁定的依赖列表](https://github.com/OpenTimelineIO/OpenTimelineIO-Unreal-Plugin/blob/3894893001733f90178ee9a9b0f05b55e51b140e/requirements.txt)
@@ -355,31 +374,31 @@ v0.18.1 核心包包含原生 `otio_json`、`otiod` 和 `otioz` 适配器；其�
 
 ## 6. 测试本地化界面前，先验证字体产物
 
-**已记录的操作与字段。**  [fontTools 子集化](https://fonttools.readthedocs.io/en/latest/subset/index.html)接受 Unicode／文本／字形选择及布局特性选项。默认忽略请求中缺失的 Unicode，而缺失的字形标识符默认会导致失败；`--no-ignore-missing-unicodes` 会将 Unicode 缺失视为失败。[fontTools 仓库](https://github.com/fonttools/fonttools)还记录了 TTX XML 交换。[Font Bakery](https://github.com/fonttools/fontbakery) 检查字体二进制文件／项目元数据，并支持自定义 Python 检查。[OpenType Sanitizer](https://github.com/khaledhosny/ots) 通过解析和序列化 OpenType/WOFF/WOFF2 来验证与清理；其构建有意不生成共享库。
+**接口与参数。** [fontTools 子集化](https://fonttools.readthedocs.io/en/latest/subset/index.html)接受 Unicode／文本／字形选择及布局特性选项。默认忽略请求中缺失的 Unicode，而缺失的字形标识符默认会导致失败；`--no-ignore-missing-unicodes` 会将 Unicode 缺失视为失败。[fontTools 仓库](https://github.com/fonttools/fonttools)还记录了 TTX XML 交换。[Font Bakery](https://github.com/fonttools/fontbakery) 检查字体二进制文件／项目元数据，并支持自定义 Python 检查。[OpenType Sanitizer](https://github.com/khaledhosny/ots) 通过解析和序列化 OpenType/WOFF/WOFF2 来验证与清理；其构建有意不生成共享库。
 
-**建议的验收契约。**  在本地化工单之前增加产物门槛：冻结已获许可的字体及代表性语料 → 按明确的缺失字符／布局策略生成子集 → 保留子集诊断 → 运行合适的 Font Bakery 检查配置 → 如有意清理，则对单独候选进行清理 → 比较原始／派生产物哈希 → 在目标渲染器中测试整形后的字符串及回退行为。保留布局特性选择及确切的检查配置／版本。
+**验收方法。** 在本地化工单之前增加产物门槛：冻结已获许可的字体及代表性语料 → 按明确的缺失字符／布局策略生成子集 → 保留子集诊断 → 运行合适的 Font Bakery 检查配置 → 如有意清理，则对单独候选进行清理 → 比较原始／派生产物哈希 → 在目标渲染器中测试整形后的字符串及回退行为。保留布局特性选择及确切的检查配置／版本。
 
-**失败／恢复／持久化。**  使用默认设置成功生成子集，不能作为覆盖率证据。清理可能改变字节；保留两种产物，并针对实际交付候选重新运行整形／覆盖率检查。结构或元数据检查通过，不能确立语言覆盖、外观可接受性、无障碍性或字体再分发权利。修正源／设置后重新构建；不要抑制失败检查，也不要用未说明的回退替换缺失字形。原子输出、取消及检查点恢复语义仍未经验证。
+**故障处理与恢复。** 使用默认设置成功生成子集，不能作为覆盖率证据。清理可能改变字节；保留两种产物，并针对实际交付候选重新运行整形／覆盖率检查。结构或元数据检查通过，不能确立语言覆盖、外观可接受性、无障碍性或字体再分发权利。修正源／设置后重新构建；不要抑制失败检查，也不要用未说明的回退替换缺失字形。原子输出、取消及检查点恢复语义仍未经验证。
 
-**尚未实现的测试夹具：**  一个请求中不存在的 Unicode 字符、组合序列、必需的整形特性，以及刻意构造的格式错误字体表。将结构结果与实际渲染语言验收配对；二者不能相互替代。
+**测试样例（尚未实现）。** 一个请求中不存在的 Unicode 字符、组合序列、必需的整形特性，以及刻意构造的格式错误字体表。将结构结果与实际渲染语言验收配对；二者不能相互替代。
 
-**版本／许可证范围：**  来源为滚动更新内容；审查时 fontTools README 记录要求 Python 3.11+，这不是环境探测结果。项目许可证：fontTools 为 MIT，Font Bakery 为 Apache-2.0，OTS 为 BSD-3-Clause。字体文件和可选依赖有独立条款；Font Bakery 不是 Google 官方支持的产品。
+**版本与许可。** 来源为滚动更新内容；审查时 fontTools README 记录要求 Python 3.11+，这不是环境探测结果。项目许可证：fontTools 为 MIT，Font Bakery 为 Apache-2.0，OTS 为 BSD-3-Clause。字体文件和可选依赖有独立条款；Font Bakery 不是 Google 官方支持的产品。
 
 ## 7. 为回归选择正确的劣化与输入接口
 
 关于引擎输入队列、动作阶段、焦点／重置行为以及尚未解决的渲染响应关联，参见[输入交付与观察对齐](../production/native-operations.md#input-delivery-and-observation-alignment)。
 
-**已记录的操作与字段。**  [Toxiproxy](https://github.com/Shopify/toxiproxy) 是通过 HTTP/CLI 控制的 TCP 代理。延迟故障注入器默认作用于下行；对称延迟需要配置两个方向。其未经身份验证的控制 API 不得暴露给不受信任的网络。[Linux netem 手册](https://man7.org/linux/man-pages/man8/tc-netem.8.html)记录了延迟／丢包／重复／损坏及带种子的随机性，但计时器粒度会影响延迟／速率保真度；真实的 TCP 测试有布置约束，包括接收端入口方面的指导。
+**接口与参数。** [Toxiproxy](https://github.com/Shopify/toxiproxy) 是通过 HTTP/CLI 控制的 TCP 代理。延迟故障注入器默认作用于下行；对称延迟需要配置两个方向。其未经身份验证的控制 API 不得暴露给不受信任的网络。[Linux netem 手册](https://man7.org/linux/man-pages/man8/tc-netem.8.html)记录了延迟／丢包／重复／损坏及带种子的随机性，但计时器粒度会影响延迟／速率保真度；真实的 TCP 测试有布置约束，包括接收端入口方面的指导。
 
 [GGPO](https://github.com/pond3r/ggpo) 使用预测输入和推测执行实现回滚；所检查的 README 记录了 Windows 构建和 Vector War 示例。[SDL3 虚拟摇杆附加](https://wiki.libsdl.org/SDL3/SDL_AttachVirtualJoystick)自 3.2.0 起可用，可从任何线程调用，失败时返回零。虚拟设备无需物理硬件即可接受程序提供的输入。
 
-**建议的验收契约。**  扩展多人游戏工单，明确协议、方向、布置位置及实测劣化，而非仅给出一个“延迟”参数。Toxiproxy 的 TCP 行为不能演示 UDP 劣化。仅有种子不能确立在内核／计时器／负载差异下可复现。对于回滚，单独测试状态保存／恢复及重复的外部副作用。对于虚拟输入，将设备标识和注入计划绑定至观察到的游戏 tick／事件；附加成功不代表输入已被消费，也不代表与物理设备等价。
+**验收方法。** 扩展多人游戏工单，明确协议、方向、布置位置及实测劣化，而非仅给出一个“延迟”参数。Toxiproxy 的 TCP 行为不能演示 UDP 劣化。仅有种子不能确立在内核／计时器／负载差异下可复现。对于回滚，单独测试状态保存／恢复及重复的外部副作用。对于虚拟输入，将设备标识和注入计划绑定至观察到的游戏 tick／事件；附加成功不代表输入已被消费，也不代表与物理设备等价。
 
-**失败／恢复／持久化。**  拒绝不受支持的协议覆盖、未观察到的劣化、失效的设备句柄，以及回滚导致的奖励／音频／网络效果重复。隔离由进程拥有的测试夹具；保留测试前状态并确认清理。主机网络变更需要明确授权和恢复计划；本说明未执行也未授权任何此类变更。超时不能证明故障已被移除。归档流量／事件／状态证据，而非仅归档配置的故障数值。
+**故障处理与恢复。** 拒绝不受支持的协议覆盖、未观察到的劣化、失效的设备句柄，以及回滚导致的奖励／音频／网络效果重复。隔离由进程拥有的测试样例；保留测试前状态并确认清理。主机网络变更需要明确授权和恢复计划；本说明未执行也未授权任何此类变更。超时不能证明故障已被移除。归档流量／事件／状态证据，而非仅归档配置的故障数值。
 
-**尚未实现的测试夹具：**  对比 TCP 仅下行延迟与双向延迟；一次性效果后的回滚；虚拟设备附加失败与重新连接。不声称具有通用的跨平台确定性、字面意义上的零延迟、触觉保真度或持久事务保证。
+**测试样例（尚未实现）。** 对比 TCP 仅下行延迟与双向延迟；一次性效果后的回滚；虚拟设备附加失败与重新连接。不声称具有通用的跨平台确定性、字面意义上的零延迟、触觉保真度或持久事务保证。
 
-**版本／许可证范围：**  Toxiproxy 和 GGPO 声明采用 MIT；所引函数／手册页面未确立 netem 软件包及 SDL 的许可。已安装版本和平台支持仍未知。SDL 的“自 3.2.0 起”标记是 API 最低版本，而非经测试的软件包锁定版本。
+**版本与许可。** Toxiproxy 和 GGPO 声明采用 MIT；所引函数／手册页面未确立 netem 软件包及 SDL 的许可。已安装版本和平台支持仍未知。SDL 的“自 3.2.0 起”标记是 API 最低版本，而非经测试的软件包锁定版本。
 
 ## 其他交付、协作与运行时边界
 
@@ -388,7 +407,7 @@ v0.18.1 核心包包含原生 `otio_json`、`otiod` 和 `otioz` 适配器；其�
 | 工作流              | 文档记载的事实及确切来源                                                                                                                                                                                                           | 建议的验收、失败／恢复与持久化边界                                                                                                                                                                                                                                                                                                                       |
 | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 显示转换前保留 HDR 证据   | [OpenEXR](https://openexr.com/en/latest/) 区分场景线性 HDR 与可直接显示的图像存储，并支持多部件／多通道元数据。其 2026 年 10 月 2 日的 3.5.2 通告建议重新生成由 3.5.0/3.5.1 写出的有损 LJ2K 文件；兼容性后备方案不能替代该建议。                                                            | 将原始通道／部件、压缩／库版本及显示变换与审阅用 PNG 分开保留。重新生成前识别受影响的压缩方式／版本；不要将此警告推广到所有 EXR。已安装库及文件沿革仍未知。                                                                                                                                                                                                                                                      |
-| 降噪但不丢失参考证据       | [OIDN 概览与发行历史](https://www.openimagedenoise.org/)记录了对光线追踪 beauty 缓冲区进行 C/C++ 降噪，可选用反照率／法线，并有硬件／驱动专用支持。发行历史记录了 2.3.0 出现问题后，2.3.1 对 CPU 取消功能的修复。库许可证为 Apache-2.0。                                                        | 随派生物保存带噪声输入、辅助缓冲区来源、过滤器设置和实际后端／版本。不要将更干净的图像当作真值，也不要假定各版本取消行为相同。[OIDN 2.3.1 API 指南](https://github.com/RenderKit/oidn/blob/v2.3.1/README.md)区分阻塞执行与 `oidnExecuteFilterAsync`：读取输出或释放过滤器之前，须通过 `oidnSyncDevice` 同步。异步错误在同步时呈现。进度回调返回 false 会请求尽力而为的取消；仅当取消得到执行时才引发 `OIDN_ERROR_CANCELLED`。该 API 不保证取消。保留原生错误，并通过尚未实现的测试夹具验证这些路径；产物持久性仍未知。 |
+| 降噪但不丢失参考证据       | [OIDN 概览与发行历史](https://www.openimagedenoise.org/)记录了对光线追踪 beauty 缓冲区进行 C/C++ 降噪，可选用反照率／法线，并有硬件／驱动专用支持。发行历史记录了 2.3.0 出现问题后，2.3.1 对 CPU 取消功能的修复。库许可证为 Apache-2.0。                                                        | 随派生物保存带噪声输入、辅助缓冲区来源、过滤器设置和实际后端／版本。不要将更干净的图像当作真值，也不要假定各版本取消行为相同。[OIDN 2.3.1 API 指南](https://github.com/RenderKit/oidn/blob/v2.3.1/README.md)区分阻塞执行与 `oidnExecuteFilterAsync`：读取输出或释放过滤器之前，须通过 `oidnSyncDevice` 同步。异步错误在同步时呈现。进度回调返回 false 会请求尽力而为的取消；仅当取消得到执行时才引发 `OIDN_ERROR_CANCELLED`。该 API 不保证取消。保留原生错误，并通过尚未实现的测试样例验证这些路径；产物持久性仍未知。 |
 | 提交共享二进制资产        | [P4 lock，页面标记为 2026.1](https://help.perforce.com/helix-core/server-apps/cmdref/current/Content/CmdRef/p4_lock.html)会阻止其他用户提交，若另一用户持锁则失败，并在持锁者提交时释放锁。省略文件参数会锁定默认变更列表中的所有已打开文件。                                          | 明确指定文件／变更列表；报告竞争，不要盲目重试或强制解除他人的锁。提交锁不承诺阻止其他用户编辑本地文件。将实际提交结果／修订号与获取锁分别记录。服务器拓扑、权限和许可证授权仍由项目决定。                                                                                                                                                                                                                                           |
 | 将导航生成与运行时运动分开    | [Recast 主分支 README](https://github.com/recastnavigation/recastnavigation)区分 Recast 生成、Detour 加载／路径查询、DetourTileCache 流送及 DetourCrowd 运动／避障。仓库显示采用 Zlib 许可。                                                             | 随查询／群体观察结果保留生成参数和导航网格产物。仅生成网格或返回路径，不能证明实际角色控制器可通行。该 README 未确立瓦片失效、取消、持久化兼容性或恢复。[锁定源码的导航契约](../production/engine-operations.md#navigation-after-procedural-world-edits)现已详述查询／状态及瓦片重建限制；执行和恢复仍未经验证。                                                                                                                                          |
 | 销毁物理刚体前先将其移除     | [Jolt 架构](https://jrouwe.github.io/JoltPhysics/)记录了 CreateBody → AddBody → RemoveBody → DestroyBody；DestroyBody 不会自动从 PhysicsSystem 移除刚体。已准备的批量添加可通过对应函数完成或中止。                                                         | 跟踪已创建／已添加／已准备状态，使清理选择匹配的操作。批量中止不是任意模拟回滚。在声称可复制之前，保留输入／版本并验证确定性限制；主页对确定性的说明明确链接了限定条件。此处未检查确切的构建／许可证清单及持久化兼容性。                                                                                                                                                                                                                            |
@@ -403,21 +422,21 @@ v0.18.1 核心包包含原生 `otio_json`、`otiod` 和 `otioz` 适配器；其�
 
 关于解码后的引擎侧剔除、求值阶段、事件和根运动归属，参见[运行时动画观察门槛](../production/engine-operations.md#runtime-animation-observation-gates)。
 
-于  **2026-10-18**  根据官方 ozz-animation  **0.17.0** ，提交 `744eb9d99f606eda849acb0b1204f7a3dc20bca1`（2026-08-01）进行检查。仅检查源码；未安装库、构建或执行动画。这为现有重定向和交换格式说明增加了运行时采样／压缩门槛。下文区分 API 文档、静态源码发现和建议的 GameMap 门槛。\[S1]
+于  **2026-10-18** 根据官方 ozz-animation  **0.17.0** ，提交 `744eb9d99f606eda849acb0b1204f7a3dc20bca1`（2026-08-01）进行检查。仅检查源码；未安装库、构建或执行动画。这为现有重定向和交换格式说明增加了运行时采样／压缩门槛。下文区分 API 文档、静态源码发现和建议的 GameMap 门槛。\[S1]
 
 ### 精简操作链
 
-**1. 将片段轨道绑定到实际绑定骨架。**  RawAnimation 记录了正时长、严格有序的关键帧及片段内的关键帧时间。静态验证还会限制轨道数量，但不确立变换的有限性或语义关节标识。优化器对照骨架关节数检查轨道数；数量相等不能证明关节顺序、层级或静止姿态匹配。建议门槛：随源哈希保留导入器映射、有序关节名称／父级／静止姿态、单位及基底。SkeletonBuilder 生成深度优先索引；Animation 的一个头文件注释却称为广度优先，因此应使用实际生成的顺序，而不是该不一致的注释。\[S3–S6, S8, S16–S17]
+**1. 将片段轨道绑定到实际绑定骨架。** RawAnimation 记录了正时长、严格有序的关键帧及片段内的关键帧时间。静态验证还会限制轨道数量，但不确立变换的有限性或语义关节标识。优化器对照骨架关节数检查轨道数；数量相等不能证明关节顺序、层级或静止姿态匹配。建议门槛：随源哈希保留导入器映射、有序关节名称／父级／静止姿态、单位及基底。SkeletonBuilder 生成深度优先索引；Animation 的一个头文件注释却称为广度优先，因此应使用实际生成的顺序，而不是该不一致的注释。\[S3–S6, S8, S16–S17]
 
-**2. 将关键帧缩减为独立候选。**  AnimationOptimizer 记录了考虑层级的关键帧缩减、全局设置及逐关节覆盖。默认容差为 0.001，距离为 0.1，注释为 1 毫米／10 厘米；应记录资产单位。距离用于近似远离关节处的影响，而非求值蒙皮网格。静态实现拒绝输入／输出指向同一对象；对于独立目标，它会在验证／数量检查之前清空输出。保留源，并要求结果为 true 后才将候选提升为正式产物。调用失败不是先前目标内容的回滚机制。\[S7–S8]
+**2. 将关键帧缩减为独立候选。** AnimationOptimizer 记录了考虑层级的关键帧缩减、全局设置及逐关节覆盖。默认容差为 0.001，距离为 0.1，注释为 1 毫米／10 厘米；应记录资产单位。距离用于近似远离关节处的影响，而非求值蒙皮网格。静态实现拒绝输入／输出指向同一对象；对于独立目标，它会在验证／数量检查之前清空输出。保留源，并要求结果为 true 后才将候选交付正式版本。调用失败不是先前目标内容的回滚机制。\[S7–S8]
 
-**3. 单独构建运行时压缩。**  AnimationBuilder 不执行关键帧优化。然而，静态实现会将平移／缩放量化为半精度浮点数，并压缩四元数分量；因此，优化器容差不能证明最终解码误差。保留原始数据、缩减后的原始数据及运行时派生物的各自标识。要求构建的动画非空，并记录 iframe 设置；iframe 支持跳转，而非保真度验证。在声明的位置和角度容差下，将原始数据采样与最终运行时采样比较。\[S9–S10]
+**3. 单独构建运行时压缩。** AnimationBuilder 不执行关键帧优化。然而，静态实现会将平移／缩放量化为半精度浮点数，并压缩四元数分量；因此，优化器容差不能证明最终解码误差。保留原始数据、缩减后的原始数据及运行时派生物的各自标识。要求构建的动画非空，并记录 iframe 设置；iframe 支持跳转，而非保真度验证。在声明的位置和角度容差下，将原始数据采样与最终运行时采样比较。\[S9–S10]
 
-**4. 以独占状态采样完整姿态。**  SamplingJob 记录了在经钳制的归一化比率处输出局部空间姿态。当输出较短时，它可以有意省略尾部轨道，并使多余 SoA 变换保持不变。若上下文容量足够，静态 Validate 会接受非空的短输出。建议的完整姿态门槛：要求数量兼容，且至少提供 ceil(joints/4) 个 SoA 变换；仅 Run()==true 还不够。使动画、上下文及缓冲区在执行期间持续有效；并发求值应独占各自可变上下文／输出。调整大小会使上下文失效。在复用的存储中替换动画之前，显式调用 Invalidate：自动检测使用动画地址，且头文件警告地址复用可能导致崩溃。\[S11–S12]
+**4. 以独占状态采样完整姿态。** SamplingJob 记录了在经钳制的归一化比率处输出局部空间姿态。当输出较短时，它可以有意省略尾部轨道，并使多余 SoA 变换保持不变。若上下文容量足够，静态 Validate 会接受非空的短输出。建议的完整姿态门槛：要求数量兼容，且至少提供 ceil(joints/4) 个 SoA 变换；仅 Run()==true 还不够。使动画、上下文及缓冲区在执行期间持续有效；并发求值应独占各自可变上下文／输出。调整大小会使上下文失效。在复用的存储中替换动画之前，显式调用 Invalidate：自动检测使用动画地址，且头文件警告地址复用可能导致崩溃。\[S11–S12]
 
-**5. 使用记录的层级进行转换。**  LocalToModelJob 要求按骨架顺序排列的局部变换，以及每个关节一个输出模型矩阵。网格重映射／逆绑定应用仍是独立步骤。其可选根矩阵可前置应用世界空间放置。局部更新要求父级模型状态已有效；失效的父级可能使原本成功的更新无效。建议先以全层级转换开始验收，再单独测试局部更新。转换成功既不能确立蒙皮变形，也不能确立根运动提取。\[S13–S14]
+**5. 使用记录的层级进行转换。** LocalToModelJob 要求按骨架顺序排列的局部变换，以及每个关节一个输出模型矩阵。网格重映射／逆绑定应用仍是独立步骤。其可选根矩阵可前置应用世界空间放置。局部更新要求父级模型状态已有效；失效的父级可能使原本成功的更新无效。建议先以全层级转换开始验收，再单独测试局部更新。转换成功既不能确立蒙皮变形，也不能确立根运动提取。\[S13–S14]
 
-**6. 在消费方中验收运动。**  官方优化器示例在局部到模型转换后，比较原始／运行时关节原点的平移。该指标可能遗漏旋转的蒙皮表面。建议但未执行的测试夹具：一个不对称骨架，包含长肢体、非均匀缩放、末端关节旋转、支撑脚及移动根节点；包括数量相同但轨道互换的负面对照、过小输出、向后跳转、循环边界及动画替换。比较采样的关节位置／朝向及蒙皮顶点，随后依据声明的消费方策略，单独评估脚部滑动／穿透、接触及根轨迹。有限采样不能确立连续时间界限。\[S15]
+**6. 在消费方中验收运动。** 官方优化器示例在局部到模型转换后，比较原始／运行时关节原点的平移。该指标可能遗漏旋转的蒙皮表面。建议但未执行的测试样例：一个不对称骨架，包含长肢体、非均匀缩放、末端关节旋转、支撑脚及移动根节点；包括数量相同但轨道互换的负面对照、过小输出、向后跳转、循环边界及动画替换。比较采样的关节位置／朝向及蒙皮顶点，随后依据声明的消费方策略，单独评估脚部滑动／穿透、接触及根轨迹。有限采样不能确立连续时间界限。\[S15]
 
 ### 恢复、证据与范围
 
@@ -425,58 +444,58 @@ v0.18.1 核心包包含原生 `otio_json`、`otiod` 和 `otioz` 适配器；其�
 
 ### 已检查的一手来源
 
-- **S1**  — [CMakeLists.txt，第 7–13 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/CMakeLists.txt#L7-L13) · 版本声明
-- **S2**  — [LICENSE.md，第 1–22 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/LICENSE.md#L1-L22) · 许可证正文
-- **S3**  — [include/ozz/animation/offline/raw_animation.h，第 48–81 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/offline/raw_animation.h#L48-L81) · API 文档
-- **S4**  — [src/animation/offline/raw_animation.cc，第 40–79 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/offline/raw_animation.cc#L40-L79) · 静态实现
-- **S5**  — [include/ozz/animation/runtime/skeleton.h，第 51–79、96–113 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/runtime/skeleton.h#L51-L79) · API 文档；其他已检查范围：[96–113](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/runtime/skeleton.h#L96-L113)
-- **S6**  — [src/animation/offline/skeleton_builder.cc，第 74–118 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/offline/skeleton_builder.cc#L74-L118) · 静态实现
-- **S7**  — [include/ozz/animation/offline/animation_optimizer.h，第 43–97 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/offline/animation_optimizer.h#L43-L97) · API 文档
-- **S8**  — [src/animation/offline/animation_optimizer.cc，第 93–150、250–308 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/offline/animation_optimizer.cc#L93-L150) · 静态实现；其他已检查范围：[250–308](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/offline/animation_optimizer.cc#L250-L308)
-- **S9**  — [include/ozz/animation/offline/animation_builder.h，第 44–65 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/offline/animation_builder.h#L44-L65) · API 文档
-- **S10**  — [src/animation/offline/animation_builder.cc，第 241–310、434–519、553–567 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/offline/animation_builder.cc#L241-L310) · 静态实现；其他已检查范围：[434–519](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/offline/animation_builder.cc#L434-L519)、[553–567](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/offline/animation_builder.cc#L553-L567)
-- **S11**  — [include/ozz/animation/runtime/sampling_job.h，第 47–90、99–138 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/runtime/sampling_job.h#L47-L90) · API 文档；其他已检查范围：[99–138](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/runtime/sampling_job.h#L99-L138)
-- **S12**  — [src/animation/runtime/sampling_job.cc，第 59–76、456–515、531–603 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/runtime/sampling_job.cc#L59-L76) · 静态实现；其他已检查范围：[456–515](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/runtime/sampling_job.cc#L456-L515)、[531–603](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/runtime/sampling_job.cc#L531-L603)
-- **S13**  — [include/ozz/animation/runtime/local_to_model_job.h，第 51–115 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/runtime/local_to_model_job.h#L51-L115) · API 文档
-- **S14**  — [src/animation/runtime/local_to_model_job.cc，第 40–103 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/runtime/local_to_model_job.cc#L40-L103) · 静态实现
-- **S15**  — [samples/optimize/sample_optimize.cc，第 75–158、338–346、426–461 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/samples/optimize/sample_optimize.cc#L75-L158) · 官方示例的静态阅读；其他已检查范围：[338–346](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/samples/optimize/sample_optimize.cc#L338-L346)、[426–461](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/samples/optimize/sample_optimize.cc#L426-L461)
-- **S16**  — [samples/playback/sample_playback.cc，第 88–110 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/samples/playback/sample_playback.cc#L88-L110) · 官方示例的静态阅读
-- **S17**  — [include/ozz/animation/runtime/animation.h，第 54–63 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/runtime/animation.h#L54-L63) · API 文档冲突
+- **S1** — [CMakeLists.txt，第 7–13 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/CMakeLists.txt#L7-L13) · 版本声明
+- **S2** — [LICENSE.md，第 1–22 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/LICENSE.md#L1-L22) · 许可证正文
+- **S3** — [include/ozz/animation/offline/raw_animation.h，第 48–81 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/offline/raw_animation.h#L48-L81) · API 文档
+- **S4** — [src/animation/offline/raw_animation.cc，第 40–79 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/offline/raw_animation.cc#L40-L79) · 静态实现
+- **S5** — [include/ozz/animation/runtime/skeleton.h，第 51–79、96–113 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/runtime/skeleton.h#L51-L79) · API 文档；其他已检查范围：[96–113](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/runtime/skeleton.h#L96-L113)
+- **S6** — [src/animation/offline/skeleton_builder.cc，第 74–118 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/offline/skeleton_builder.cc#L74-L118) · 静态实现
+- **S7** — [include/ozz/animation/offline/animation_optimizer.h，第 43–97 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/offline/animation_optimizer.h#L43-L97) · API 文档
+- **S8** — [src/animation/offline/animation_optimizer.cc，第 93–150、250–308 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/offline/animation_optimizer.cc#L93-L150) · 静态实现；其他已检查范围：[250–308](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/offline/animation_optimizer.cc#L250-L308)
+- **S9** — [include/ozz/animation/offline/animation_builder.h，第 44–65 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/offline/animation_builder.h#L44-L65) · API 文档
+- **S10** — [src/animation/offline/animation_builder.cc，第 241–310、434–519、553–567 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/offline/animation_builder.cc#L241-L310) · 静态实现；其他已检查范围：[434–519](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/offline/animation_builder.cc#L434-L519)、[553–567](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/offline/animation_builder.cc#L553-L567)
+- **S11** — [include/ozz/animation/runtime/sampling_job.h，第 47–90、99–138 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/runtime/sampling_job.h#L47-L90) · API 文档；其他已检查范围：[99–138](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/runtime/sampling_job.h#L99-L138)
+- **S12** — [src/animation/runtime/sampling_job.cc，第 59–76、456–515、531–603 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/runtime/sampling_job.cc#L59-L76) · 静态实现；其他已检查范围：[456–515](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/runtime/sampling_job.cc#L456-L515)、[531–603](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/runtime/sampling_job.cc#L531-L603)
+- **S13** — [include/ozz/animation/runtime/local_to_model_job.h，第 51–115 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/runtime/local_to_model_job.h#L51-L115) · API 文档
+- **S14** — [src/animation/runtime/local_to_model_job.cc，第 40–103 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/src/animation/runtime/local_to_model_job.cc#L40-L103) · 静态实现
+- **S15** — [samples/optimize/sample_optimize.cc，第 75–158、338–346、426–461 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/samples/optimize/sample_optimize.cc#L75-L158) · 官方示例的静态阅读；其他已检查范围：[338–346](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/samples/optimize/sample_optimize.cc#L338-L346)、[426–461](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/samples/optimize/sample_optimize.cc#L426-L461)
+- **S16** — [samples/playback/sample_playback.cc，第 88–110 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/samples/playback/sample_playback.cc#L88-L110) · 官方示例的静态阅读
+- **S17** — [include/ozz/animation/runtime/animation.h，第 54–63 行](https://github.com/guillaumeblanc/ozz-animation/blob/744eb9d99f606eda849acb0b1204f7a3dc20bca1/include/ozz/animation/runtime/animation.h#L54-L63) · API 文档冲突
 
 ### ACL：压缩片段需要解码上下文和运动语义
 
-于  **2026-10-18**  根据官方 ACL 提交 `3ee568542eca4428e1041908b4a644b98e7885bd` 进行检查。所检查的 develop 快照的[版本头文件](https://github.com/nfrechette/acl/blob/3ee568542eca4428e1041908b4a644b98e7885bd/includes/acl/version.h)标为  **2.1.99** ；这里不声称它是带标签的生产发行版。代码采用 [MIT 许可证](https://github.com/nfrechette/acl/blob/3ee568542eca4428e1041908b4a644b98e7885bd/LICENSE)。未运行压缩、解压、插件安装或目标引擎导入。
+于  **2026-10-18** 根据官方 ACL 提交 `3ee568542eca4428e1041908b4a644b98e7885bd` 进行检查。所检查的 develop 快照的[版本头文件](https://github.com/nfrechette/acl/blob/3ee568542eca4428e1041908b4a644b98e7885bd/includes/acl/version.h)标为  **2.1.99** ；这里不声称它是带标签的生产发行版。代码采用 [MIT 许可证](https://github.com/nfrechette/acl/blob/3ee568542eca4428e1041908b4a644b98e7885bd/LICENSE)。未运行压缩、解压、插件安装或目标引擎导入。
 
-| 接口      | 经源码检查的契约                                                                                                                                                                                                                                                                                                                                                                    | 建议的 GameMap 门槛                                           |
+| 接口      | 源码中的接口约定                                                                                                                                                                                                                                                                                                                                                                    | 建议的 GameMap 门槛                                           |
 | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
 | 骨架／输出映射 | 变换轨道描述符带有父级和输出索引。输出索引唯一且连续；无效输出索引会剥离一条轨道。默认子轨道不会存入压缩数据。如果所选默认值不是恒等值，解码器必须提供这些值；仅凭压缩轨道无法重建它们。[轨道描述符](https://github.com/nfrechette/acl/blob/3ee568542eca4428e1041908b4a644b98e7885bd/includes/acl/core/track_desc.h)                                                                                                                                                         | 随压缩字节保留父级／输出映射、轨道剥离策略及确切的默认／参考姿态。不要仅按轨道数判断兼容性。           |
 | 误差尺度    | 同一描述符在每个变换周围刚性变形的壳层上测量误差，默认精度为  **0.01 厘米** ，壳层距离为  **3 厘米** ；单位不同时必须调整。[轨道描述符](https://github.com/nfrechette/acl/blob/3ee568542eca4428e1041908b4a644b98e7885bd/includes/acl/core/track_desc.h)                                                                                                                                                                             | 保留单位、逐轨道精度及壳层距离。较小的压缩误差设置不是通用的可见网格、脚部接触或玩法容差。            |
 | 宿主变换运算  | 默认 QVV 误差度量无法表示组合骨骼链产生的剪切／偏斜。矩阵变体可处理带缩放的对象空间组合，但极端缩放／平移会累积数值误差。测量误差时，叠加片段在局部空间应用于基础片段；对象空间叠加混合被忽略。[度量指导](https://github.com/nfrechette/acl/blob/3ee568542eca4428e1041908b4a644b98e7885bd/docs/error_metrics.md)                                                                                                                                                             | 解释压缩保真度前，匹配实际宿主的层级、缩放和叠加约定；单独检查蒙皮及接触。                    |
 | 采样与循环策略 | 解码绑定上下文，按明确的舍入策略定位，并通过轨道写入器写出。插值、向下取整、向上取整、最近值和逐轨道舍入是不同方式。[解码指南](https://github.com/nfrechette/acl/blob/3ee568542eca4428e1041908b4a644b98e7885bd/docs/decompressing_a_track_list.md) 环绕播放会引入合成的首样本重复并改变时长；采样完整时长后会返回该首样本。这可能与绝对根位移冲突，且环绕不适用于非循环片段。[循环指南](https://github.com/nfrechette/acl/blob/3ee568542eca4428e1041908b4a644b98e7885bd/docs/handling_looping_playback.md) | 记录上下文／片段标识、时间、舍入及循环策略。分别比较循环接缝及累积根轨迹；“片段终点”的一个姿态不能确立总行程。 |
 
-**测试夹具模板：**  在不对称层级上比较原始、优化和解码片段，该层级包含非恒等参考姿态、被剥离轨道、非均匀缩放、叠加层及非零根位移。检查创作采样时间及关键帧之间的时间、循环接缝和重复循环。保留逐关节／世界空间观察结果和渲染后的蒙皮；脚部滑动、穿透及控制器／根运动应用需要实际目标项目观察，而非库成功返回或压缩率。
+**测试样例模板：** 在不对称层级上比较原始、优化和解码片段，该层级包含非恒等参考姿态、被剥离轨道、非均匀缩放、叠加层及非零根位移。检查创作采样时间及关键帧之间的时间、循环接缝和重复循环。保留逐关节／世界空间观察结果和渲染后的蒙皮；脚部滑动、穿透及控制器／根运动应用需要实际目标项目观察，而非库成功返回或压缩率。
 
 ### Godot 重定向：归一化关键帧不等于控制器行程
 
-于  **2026-10-19**  根据官方  **Godot 4.4-stable** ，提交 `4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41` 进行检查。[标签引用](https://api.github.com/repos/godotengine/godot/git/ref/tags/4.4-stable)和[版本文件](https://github.com/godotengine/godot/blob/4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41/version.py#L1-L9)确立了这一选定源码版本，而非已安装引擎或与后续版本的兼容性。仅做静态源码审查；未执行导入、重定向或播放。
+于  **2026-10-19** 根据官方  **Godot 4.4-stable** ，提交 `4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41` 进行检查。[标签引用](https://api.github.com/repos/godotengine/godot/git/ref/tags/4.4-stable)和[版本文件](https://github.com/godotengine/godot/blob/4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41/version.py#L1-L9)确立了这一选定源码版本，而非已安装引擎或与后续版本的兼容性。仅做静态源码审查；未执行导入、重定向或播放。
 
-**边界。**  将导入的动画与其目标骨架及根运动消费方一起验收，而不只是匹配片段采样。这扩展了前述压缩门槛：在有效骨骼位置轨道的默认后处理路径上，同一未改变的动画资源，在 `motion_scale` 不同的骨架上，可以合理地产生不同的位置运动。这不应不加区分地应用于每条动画轨道。复用[运行时动画观察门槛](../production/engine-operations.md#runtime-animation-observation-gates)，处理播放时机、可见根变换抵消和移动归属；这里增加的边界是导入关键帧 → 按目标缩放的采样 → 提取的增量 → 控制器行程。
+**边界。** 将导入的动画与其目标骨架及根运动消费方一起验收，而不只是匹配片段采样。这扩展了前述压缩门槛：在有效骨骼位置轨道的默认后处理路径上，同一未改变的动画资源，在 `motion_scale` 不同的骨架上，可以合理地产生不同的位置运动。这不应不加区分地应用于每条动画轨道。复用[运行时动画观察门槛](../production/engine-operations.md#runtime-animation-observation-gates)，处理播放时机、可见根变换抵消和移动归属；这里增加的边界是导入关键帧 → 按目标缩放的采样 → 提取的增量 → 控制器行程。
 
-**源码观察到的契约。**
+**源码中的实现约定。**
 
 - [静止姿态修正器](https://github.com/godotengine/godot/blob/4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41/editor/import/3d/post_import_plugin_skeleton_rest_fixer.cpp#L464-L473)仅在找到配置文件中的缩放基准骨骼且值为正时，才将 `motion_scale` 设置为该骨骼全局静止姿态 Y 坐标的绝对值。如果缺少缩放基准骨骼，或其全局静止姿态 Y 坐标绝对值为零，此分支保留原有缩放，而不报告显式失败。启用归一化不能证明计算出了新缩放；后续归一化过程仍可能使用保留的缩放。其[归一化过程](https://github.com/godotengine/godot/blob/4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41/editor/import/3d/post_import_plugin_skeleton_rest_fixer.cpp#L850-L889)将符合条件的位置关键帧除以该缩放；压缩轨道被跳过，且该过程仅限相关骨架。缺少 BoneMap／配置文件会导致[提前返回](https://github.com/godotengine/godot/blob/4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41/editor/import/3d/post_import_plugin_skeleton_rest_fixer.cpp#L86-L100)，而不是逐片段的成功判定。
 - 默认 [AnimationMixer 后处理器](https://github.com/godotengine/godot/blob/4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41/scene/animation/animation_mixer.cpp#L997-L1025)将骨骼位置采样乘以 **接收方** 骨架的 `motion_scale`；脚本重写可以替换这一默认行为。[根运动计算](https://github.com/godotengine/godot/blob/4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41/scene/animation/animation_mixer.cpp#L1311-L1356)也会在形成增量前对位置采样进行后处理。因此，在此默认路径上，再手动将返回增量乘以同一缩放会重复应用它。这是控制流推断，而非测得的缺陷。
 - [根运动 API 契约](https://github.com/godotengine/godot/blob/4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41/doc/classes/AnimationMixer.xml#L106-L174)区分逐次更新的位移与混合位置累加器。错误的轨道类型会返回零位移，而累加器数值作差可能在循环处跳变。因此，零增量不是完整的有效性或静止片段判定；应单独验证配置的路径／类型。链接的运行时观察门槛已经覆盖可见变换抵消及消费它的控制器。
 
-**建议的验收，尚未实现。**  记录源／导入动画标识、BoneMap／配置文件、归一化及重定向方法设置、源与目标静止变换、测得的 `motion_scale` 值、解析后的根运动路径／类型、`root_motion_local`、任何关键帧值重写、更新时间／增量及控制器代码／配置。为导入关键帧值、求值后的目标骨骼姿态、提取的根运动增量和最终控制器／世界轨迹分别保留输出。控制器碰撞和旋转策略可能使实际行程不同于动画请求；应保留两者，而不是声称其中一个就是另一个。如果测试转向扩展，应先将每个局部增量转换至该旋转策略要求的一致控制器／世界坐标系，再累积；原始局部空间求和不是世界行程。
+**建议的验收，尚未实现。** 记录源／导入动画标识、BoneMap／配置文件、归一化及重定向方法设置、源与目标静止变换、测得的 `motion_scale` 值、解析后的根运动路径／类型、`root_motion_local`、任何关键帧值重写、更新时间／增量及控制器代码／配置。为导入关键帧值、求值后的目标骨骼姿态、提取的根运动增量和最终控制器／世界轨迹分别保留输出。控制器碰撞和旋转策略可能使实际行程不同于动画请求；应保留两者，而不是声称其中一个就是另一个。如果测试转向扩展，应先将每个局部增量转换至该旋转策略要求的一致控制器／世界坐标系，再累积；原始局部空间求和不是世界行程。
 
-**未执行的测试夹具。**  在其他方面完全相同、`motion_scale` 分别为 1 和 2 的两个目标骨架上，求值同一个导入的移动根节点片段。使用有效的骨骼根运动路径、默认后处理、一个权重为 1 的片段、无修改器或旋转，并在同一内部时间区间内进行普通非定位播放。要求该区间内的基线位移可证实为非零、明确数值容差，并在混合器更新后观察，以免零／零结果空泛地通过。建议的判定基准为 `postprocessed_sample₂ = 2 × postprocessed_sample₁` 和 `extracted_delta₂ = 2 × extracted_delta₁`，而不是可见骨骼姿态或混合累加器之比。这检查的是默认运行时运动缩放求值，而非导入器归一化或重定向映射本身成功。使用现有运行时观察门槛单独记录控制器行程，不重复其播放及移动归属测试夹具。增加缺少缩放基准骨骼、缩放基准高度为零及根运动轨道类型无效的情况。在单独的循环接缝案例中，区分累积的逐更新增量与累加器差值；累加器终点不是总行程。要求测试框架标记意外的缩放／路径配置；不要假设引擎会将它们报告为失败。这些是建议的断言，而非执行结果。
+**未执行的测试样例。** 在其他方面完全相同、`motion_scale` 分别为 1 和 2 的两个目标骨架上，求值同一个导入的移动根节点片段。使用有效的骨骼根运动路径、默认后处理、一个权重为 1 的片段、无修改器或旋转，并在同一内部时间区间内进行普通非定位播放。要求该区间内的基线位移可证实为非零、明确数值容差，并在混合器更新后观察，以免零／零结果空泛地通过。建议的判定基准为 `postprocessed_sample₂ = 2 × postprocessed_sample₁` 和 `extracted_delta₂ = 2 × extracted_delta₁`，而不是可见骨骼姿态或混合累加器之比。这检查的是默认运行时运动缩放求值，而非导入器归一化或重定向映射本身成功。使用现有运行时观察门槛单独记录控制器行程，不重复其播放及移动归属测试样例。增加缺少缩放基准骨骼、缩放基准高度为零及根运动轨道类型无效的情况。在单独的循环接缝案例中，区分累积的逐更新增量与累加器差值；累加器终点不是总行程。要求测试框架标记意外的缩放／路径配置；不要假设引擎会将它们报告为失败。这些是建议的断言，而非执行结果。
 
-**恢复与限制。**  保留原始场景、导入设置和失败候选。修正明确的映射、缩放或消费方契约，再重新导入至隔离候选；不要通过改变片段关键帧或控制器速度来静默补偿。未确立通用步幅／接触保证、连续时间界限、修改器链正确性、崩溃安全的重新导入或跨版本结果。所检查的引擎代码采用 [MIT/Expat](https://github.com/godotengine/godot/blob/4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41/LICENSE.txt)；[第三方许可证清单](https://github.com/godotengine/godot/blob/4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41/COPYRIGHT.txt#L1-L46)、插件及动画／模型权利仍须分别考虑。
+**恢复与限制。** 保留原始场景、导入设置和失败候选。修正明确的映射、缩放或消费方契约，再重新导入至隔离候选；不要通过改变片段关键帧或控制器速度来静默补偿。未确立通用步幅／接触保证、连续时间界限、修改器链正确性、崩溃安全的重新导入或跨版本结果。所检查的引擎代码采用 [MIT/Expat](https://github.com/godotengine/godot/blob/4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41/LICENSE.txt)；[第三方许可证清单](https://github.com/godotengine/godot/blob/4c311cbee68c0b66ff8ebb8b0defdd9979dd2a41/COPYRIGHT.txt#L1-L46)、插件及动画／模型权利仍须分别考虑。
 
 ## 精灵图集元数据与播放交付
 
-来源检查日期为 2026-10-18；未进行完整复现。这是经源码审查的交付契约和 **未执行的验收测试夹具** ，而非经验证的导入器。Aseprite 实现引用锁定到 v1.3.18.6，提交 `331e898ef405d919539c03fd1675691cfa16c3a3`；Godot 引用使用 4.5 文档及 4.5-stable 提交 `876b290332ec6f2e6d173d08162a02aa7e6ca46d`。这些是明确的检查目标，不是升级建议。
+来源检查日期为 2026-10-18；未进行完整复现。这是经源码审查的交付契约和 **未执行的验收测试样例** ，而非经验证的导入器。Aseprite 实现引用锁定到 v1.3.18.6，提交 `331e898ef405d919539c03fd1675691cfa16c3a3`；Godot 引用使用 4.5 文档及 4.5-stable 提交 `876b290332ec6f2e6d173d08162a02aa7e6ca46d`。这些是明确的检查目标，不是升级建议。
 
 ### 输入及刻意限定的导出配置
 
@@ -495,7 +514,7 @@ v0.18.1 核心包包含原生 `otio_json`、`otiod` 和 `otioz` 适配器；其�
 - 启用裁边且不忽略空帧时，全透明帧会得到一个保留时序的 1×1 条目。忽略空帧会移除该样本。[空帧分支](https://github.com/aseprite/aseprite/blob/331e898ef405d919539c03fd1675691cfa16c3a3/src/app/doc_exporter.cpp#L1124-L1163)
 - 标签元数据使用源 `from`/`to`、方向，以及为正时以字符串表示的 `repeat`；切片暴露按帧键控的边界及可选轴心。[标签](https://github.com/aseprite/aseprite/blob/331e898ef405d919539c03fd1675691cfa16c3a3/src/app/doc_exporter.cpp#L1530-L1579)、[切片](https://github.com/aseprite/aseprite/blob/331e898ef405d919539c03fd1675691cfa16c3a3/src/app/doc_exporter.cpp#L1683-L1756)
 
-**编辑审查验收：**  拒绝不受支持的旋转、不一致的尺寸、越界的图集矩形、重复逻辑名称、无效标签引用、非正时长、缺少必需切片或意外帧数。报告不受支持的特性，而非静默替换默认值。将解码的 PNG 尺寸与元数据核对，并从交付包而非作者机器路径解析图像依赖。
+**编辑审查验收：** 拒绝不受支持的旋转、不一致的尺寸、越界的图集矩形、重复逻辑名称、无效标签引用、非正时长、缺少必需切片或意外帧数。报告不受支持的特性，而非静默替换默认值。将解码的 PNG 尺寸与元数据核对，并从交付包而非作者机器路径解析图像依赖。
 
 ### 保留坐标系与时间单位
 
@@ -507,24 +526,24 @@ Aseprite 的帧时长在[帧规范](https://github.com/aseprite/aseprite/blob/33
 
 Godot 的循环设置为布尔值。Aseprite 的[标签规范](https://github.com/aseprite/aseprite/blob/331e898ef405d919539c03fd1675691cfa16c3a3/docs/ase-file-specs.md#tags-chunk-0x2018)还定义了有限重复次数和方向；重复次数为零的含义未指定，且 UI 与导出播放之间存在差异。声明如何转换有限重复、倒放及往返播放，或拒绝它们。绝不要根据标签名称匹配推断播放完全相同。
 
-### 建议的往返测试夹具，未执行
+### 建议的往返测试用例，未执行
 
-**测试模板：**  创作一个 32×32 RGBA 精灵，四帧时长分别为 80、160、120 和 40 毫秒。第 0 帧和第 1 帧像素及边界完全相同；第 2 帧改变轮廓／边界，但保留绘制的地面接触点；第 3 帧透明。使用恒定的切片原点 `(4,6)` 和轴心 `(12,22)`，确立源锚点 `(16,28)`。添加 `pulse`，第 0–3 帧，正向，重复 2 次；添加 `rewind`，第 0–2 帧，反向，重复 1 次。导出期间隐藏一个可见的辅助图层。
+**测试模板：** 创作一个 32×32 RGBA 精灵，四帧时长分别为 80、160、120 和 40 毫秒。第 0 帧和第 1 帧像素及边界完全相同；第 2 帧改变轮廓／边界，但保留绘制的地面接触点；第 3 帧透明。使用恒定的切片原点 `(4,6)` 和轴心 `(12,22)`，确立源锚点 `(16,28)`。添加 `pulse`，第 0–3 帧，正向，重复 2 次；添加 `rewind`，第 0–2 帧，反向，重复 1 次。导出期间隐藏一个可见的辅助图层。
 
 1. 导出受限配置，包含标签／切片元数据、两像素的形状间距及一像素的边缘挤出。保留命令／设置和诊断输出。不要硬编码打包坐标。
 2. 检查四个逻辑记录和精确时长，包括透明帧。确认第 0 帧和第 1 帧可以共享图集像素，同时不丢失各自时序。重建每个未裁边画布，并与独立导出的源帧参考比较。
 3. 在锁定版本的 Godot 项目中通过建议的适配器加载。在 10 FPS、速度为 1 时，预期相对时长为 0.8、1.6、1.2 和 0.4。一次正向遍历共 400 毫秒；两次遍历共 800 毫秒。反向顺序 2,1,0 共 360 毫秒。在声明的容差内测量完成时间，而非依据算术声称实际时钟时间精确无误。
 4. 捕获相对于锚点的放置、透明帧停留及最终状态。重新导入、重新打开并重复。单独检查缩放渲染是否出现接缝／光晕；[AtlasTexture 过滤裁剪](https://docs.godotengine.org/en/4.5/classes/class_atlastexture.html#class-atlastexture-property-filter-clip)处理图集周围像素，但不能确立整个采样配置。
 
-如出现停留丢失、时序漂移、锚点抖动、顺序反转、完成行为错误、纹理失效或导入输出改变，应判定失败。通过仅能证明被测试的视觉／时序契约。碰撞形状、命中框、动画事件、角色移动及玩法脚部接触行为需要单独的测试夹具。本说明未执行 Aseprite 导出、Godot 导入、播放、图像比较或运行时测试。
+如出现停留丢失、时序漂移、锚点抖动、顺序反转、完成行为错误、纹理失效或导入输出改变，应判定失败。通过仅能证明被测试的视觉／时序契约。碰撞形状、命中框、动画事件、角色移动及玩法脚部接触行为需要单独的测试样例。本说明未执行 Aseprite 导出、Godot 导入、播放、图像比较或运行时测试。
 
 ## 瓦片地图标识、几何体与运行时交付
 
-实现 Tiled 到 Godot 的适配器时，应保留瓦片标识、变换后的碰撞几何体及负坐标持久化。使用以下测试夹具检查运行时就绪状态。
+实现 Tiled 到 Godot 的适配器时，应保留瓦片标识、变换后的碰撞几何体及负坐标持久化。使用以下测试样例检查运行时就绪状态。
 
 ### 版本与输入边界
 
-所检查的 Tiled 文档标识为  **1.12.2** 。其版本化 [v1.12.2 发行版](https://github.com/mapeditor/tiled/releases/tag/v1.12.2)解析为 [1fd984638f9898af920103799bcd68b467287295](https://github.com/mapeditor/tiled/commit/1fd984638f9898af920103799bcd68b467287295)，发行说明中的日期为 2026-05-27。Godot 引用使用  **4.5**  文档和 [4.5-stable 源码，876b290332ec6f2e6d173d08162a02aa7e6ca46d](https://github.com/godotengine/godot/commit/876b290332ec6f2e6d173d08162a02aa7e6ca46d)，并非对已安装引擎的声明。
+所检查的 Tiled 文档标识为  **1.12.2** 。其版本化 [v1.12.2 发行版](https://github.com/mapeditor/tiled/releases/tag/v1.12.2)解析为 [1fd984638f9898af920103799bcd68b467287295](https://github.com/mapeditor/tiled/commit/1fd984638f9898af920103799bcd68b467287295)，发行说明中的日期为 2026-05-27。Godot 引用使用  **4.5** 文档和 [4.5-stable 源码，876b290332ec6f2e6d173d08162a02aa7e6ca46d](https://github.com/godotengine/godot/commit/876b290332ec6f2e6d173d08162a02aa7e6ca46d)，并非对已安装引擎的声明。
 
 建议的输入清单：地图格式／应用版本、方向、网格大小、图层层级及偏移、外部瓦片集／图像路径和哈希、编码／压缩、导入器修订版及明确的受支持特性列表。初始转换仅限正交地图及声明的形状；以诊断信息拒绝不受支持的方向／特性，而非静默展平它们。
 
@@ -558,10 +577,10 @@ Godot 的 `set_cell` 接受由三部分组成的瓦片标识；将源／替代�
 
 源码中有更明确的回读边界：`_build_runtime_update_tile_data_for_cell` 创建运行时副本，而 `get_cell_tile_data()` 检索的是图集源的基础数据。因此，仅该 getter 无法证明运行时覆盖已应用。记录回调输入／结果，并独立观察受影响的子系统。[运行时副本，第 1693–1738 行](https://github.com/godotengine/godot/blob/876b290332ec6f2e6d173d08162a02aa7e6ca46d/scene/2d/tile_map_layer.cpp#L1693-L1738)、[getter，第 2820–2832 行](https://github.com/godotengine/godot/blob/876b290332ec6f2e6d173d08162a02aa7e6ca46d/scene/2d/tile_map_layer.cpp#L2820-L2832)。
 
-### 建议的验收测试夹具，尚未实现或执行
+### 验收用例（尚未实现或运行）
 
 使用一个可丢弃的地图，包含两个瓦片集、一个稀疏图像集合、带标记的矩形瓦片、全部八种翻转组合、负坐标分块、非零偏移、一个旋转的多边形和一个调整过大小的瓦片对象。包括空单元格及坐标边界情况。独立于适配器输出记录预期标识及变换后的参考点。
 
 要求五个独立判定：解析后的标识；坐标／几何体一致性；原生单元格赋值；运行时观察；保存／重新打开一致性。以刻意无效的 ID、缺失依赖、格式错误的分块长度及不受支持的方向作为失败案例。重新排序瓦片集后，在重新计算 GID 的情况下应保留逻辑内容。越界持久化必须在预检时失败，或保留声明的可逆映射。
 
-对于仅限 Godot 的运行时扩展，测试共享同一源瓦片但仅其中一个收到覆盖的单元格、延后处理与强制处理、场景瓦片，以及禁用／重新启用。确认不受影响的单元格保持不变。单独捕获渲染地标和显式碰撞探测；单元格数量或正确截图都不能同时证明两者。随产物保留错误、不受支持特性报告及观察器时序。此处未执行导入器、测试夹具、引擎运行、保存／重新打开测试或玩法验证。
+对于仅限 Godot 的运行时扩展，测试共享同一源瓦片但仅其中一个收到覆盖的单元格、延后处理与强制处理、场景瓦片，以及禁用／重新启用。确认不受影响的单元格保持不变。单独捕获渲染地标和显式碰撞探测；单元格数量或正确截图都不能同时证明两者。随产物保留错误、不受支持特性报告及观察器时序。此处未执行导入器、测试样例、引擎运行、保存／重新打开测试或玩法验证。

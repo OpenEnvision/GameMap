@@ -18,7 +18,6 @@ import research from "./i18n/content/research.zh.json";
 import approvedImportedCases from "./i18n/content/approved-imported-cases.zh.json";
 import enginePracticeGames from "./i18n/content/engine-practice-games.zh.json";
 import fingerprints from "./i18n/content.zh.sources.json";
-import docsMessages from "./doc-messages.json";
 import type {
   ContentEntry,
   ContentKind,
@@ -28,8 +27,8 @@ import type {
 } from "./models";
 import {
   localizedPath,
-  documentLanguages,
   translate,
+  translateGameAction,
   chineseMessages,
   type Locale,
 } from "./locale";
@@ -91,7 +90,6 @@ export const translationCatalogs = {
 >;
 export const localizationSnapshot = {
   messages: chineseMessages,
-  docsMessages,
   content: chineseContent,
   fingerprints: translationSources,
 };
@@ -167,26 +165,22 @@ export function canTranslate(
           JSON.stringify(value) === JSON.stringify(block.items))),
   );
 }
-function localFact(
-  item: Fact,
-  documents: ReturnType<typeof documentLanguages>,
-): Fact {
+function localFact(item: Fact): Fact {
   const label = translate("zh", item.label);
   return item.type === "group"
     ? {
         ...item,
         label,
-        items: item.items.map((child) => localFact(child, documents)),
+        items: item.items.map((child) => localFact(child)),
       }
     : item.type === "link"
-      ? { ...item, label, url: localizedPath(item.url, "zh", documents) }
+      ? { ...item, label, url: localizedPath(item.url, "zh") }
       : { ...item, label, value: translate("zh", item.value) };
 }
 function localBlock(
   block: ContentBlock,
   value: TranslationValue | undefined,
-  nativeChinese: boolean,
-  documents: ReturnType<typeof documentLanguages>,
+  gameTitle?: string,
 ): ContentBlock {
   const label =
     "label" in block && block.label
@@ -203,10 +197,7 @@ function localBlock(
       ...block,
       ...label,
       value: text,
-      language:
-        nativeChinese || value !== undefined || text !== block.value
-          ? "zh"
-          : "en",
+      language: value !== undefined || text !== block.value ? "zh" : "en",
     };
   }
   if (block.type === "list")
@@ -216,13 +207,13 @@ function localBlock(
       items: Array.isArray(value)
         ? value
         : block.items.map((item) => translate("zh", item)),
-      language: nativeChinese || value !== undefined ? "zh" : "en",
+      language: value !== undefined ? "zh" : "en",
     };
   if (block.type === "facts")
     return {
       ...block,
       ...label,
-      items: block.items.map((item) => localFact(item, documents)),
+      items: block.items.map((item) => localFact(item)),
     };
   if (block.type === "links")
     return {
@@ -230,13 +221,16 @@ function localBlock(
       ...label,
       items: block.items.map((item) => ({
         ...item,
-        label: translate("zh", item.label),
-        url: localizedPath(item.url, "zh", documents),
+        label:
+          gameTitle && (block.field === "demo" || block.field === "source")
+            ? translateGameAction("zh", item.label, gameTitle)
+            : translate("zh", item.label),
+        url: localizedPath(item.url, "zh"),
         ...(item.note
           ? {
               note: translate("zh", item.note),
               noteLanguage:
-                nativeChinese || translate("zh", item.note) !== item.note
+                translate("zh", item.note) !== item.note
                   ? ("zh" as const)
                   : ("en" as const),
             }
@@ -258,9 +252,7 @@ function localBlock(
       alt: media.alt,
       ...(block.localizations ? { label: media.caption } : {}),
       ...(block.credit ? { credit: translate("zh", block.credit) } : {}),
-      ...(block.source
-        ? { source: localizedPath(block.source, "zh", documents) }
-        : {}),
+      ...(block.source ? { source: localizedPath(block.source, "zh") } : {}),
     };
   }
   return { ...block, ...label };
@@ -268,13 +260,11 @@ function localBlock(
 export function localizeEntry<K extends ContentKind>(
   entry: ContentEntry<K>,
   locale: Locale,
-  documents: ReturnType<typeof documentLanguages>,
   catalogs: TranslationCatalogs = translationCatalogs,
 ): ContentEntry<K> {
   if (locale === "en") return entry;
   const { content: translatedContent = {}, fingerprints: sources = {} } =
     catalogs[locale] || {};
-  const nativeChinese = entry.kind === "document" && entry.id.startsWith("zh/");
   const raw = entry.data as unknown as Record<string, unknown>;
   const inherited: Record<string, TranslationValue> = {};
   if (entry.kind === "agent" && typeof raw.catalogResourceId === "string") {
@@ -302,8 +292,14 @@ export function localizeEntry<K extends ContentKind>(
       ),
     ),
   };
+  const gameTitle =
+    entry.kind === "example" ||
+    entry.kind === "foundation" ||
+    entry.kind === "threejs-game"
+      ? entry.title
+      : undefined;
   const blocks = entry.blocks.map((block) =>
-    localBlock(block, values[block.field], nativeChinese, documents),
+    localBlock(block, values[block.field], gameTitle),
   );
   const title = blocks.find((block) => block.type === "title"),
     lead = blocks.find((block) => block.type === "lead");
@@ -313,11 +309,11 @@ export function localizeEntry<K extends ContentKind>(
     blocks,
     title: title && "value" in title ? title.value : entry.title,
     description: lead && "value" in lead ? lead.value : entry.description,
-    url: localizedPath(entry.url, locale, documents),
-    collectionUrl: localizedPath(entry.collectionUrl, locale, documents),
+    url: localizedPath(entry.url, locale),
+    collectionUrl: localizedPath(entry.collectionUrl, locale),
     locale,
     originalTitle: entry.title,
-    descriptionLanguage: nativeChinese || lead?.language === "zh" ? "zh" : "en",
+    descriptionLanguage: lead?.language === "zh" ? "zh" : "en",
   } as ContentEntry<K>;
 }
 export function localizedRegistry(
@@ -326,25 +322,12 @@ export function localizedRegistry(
   catalogs: TranslationCatalogs = translationCatalogs,
 ): ContentRegistry {
   if (locale === "en") return registry;
-  const documents = documentLanguages(
-    registry.all("document").map((entry) => entry.data),
+  const entries = registry.entries.map((entry) =>
+    localizeEntry(entry, locale, catalogs),
   );
-  const allEntries = registry.entries.map((entry) =>
-    localizeEntry(entry, locale, documents, catalogs),
-  );
-  const map = new Map(allEntries.map((entry) => [entry.key, entry]));
-  // A translated article replaces its English counterpart in the Chinese reading view only.
-  const entries = allEntries.filter(
-    (entry) =>
-      entry.kind !== "document" ||
-      entry.id.startsWith("zh/") ||
-      !documents.zh.includes(entry.id),
-  );
+  const map = new Map(entries.map((entry) => [entry.key, entry]));
   const get = <K extends ContentKind>(kind: K, id: string) =>
-    ((kind === "document" &&
-      !id.startsWith("zh/") &&
-      map.get(`document:zh/${id}`)) ||
-      map.get(`${kind}:${id}` as ContentEntry["key"])) as
+    map.get(`${kind}:${id}` as ContentEntry["key"]) as
       ContentEntry<K> | undefined;
   return {
     ...registry,

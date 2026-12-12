@@ -1,50 +1,108 @@
 import { url } from "../../content/site";
-import type { LearningMedia } from "../../src/data/learningMedia";
-import type { LearningPath } from "../../src/data/learningTypes";
-import type { Locale } from "../../content/locale";
-import {
-  isThreejsaiReference,
-  type OriginalGameLink,
-} from "../../content/models";
+import type { CatalogGame } from "../lib/game-catalog.server";
+import { useSiteI18n } from "../lib/i18n";
 import { GameCard } from "./game-card";
 
-export function ExampleCard({
+// Keep actions short enough for a phone and localizable even when the
+// creator's link title has only been published in English.
+const tutorialActions = {
+  "build-log": "Build story",
+  prompt: "Creator prompt",
+  disclosure: "AI disclosure source",
+  tutorial: "Tutorial",
+  quickstart: "Instructions",
+};
+
+type Game = Extract<CatalogGame, { type: "native" }>;
+
+function GameAiDisclosure({
   game,
-  compact = false,
-  media,
-  descriptionLanguage,
-  gameLink,
+  gameUrl,
 }: {
-  game: LearningPath;
-  compact?: boolean;
-  media?: LearningMedia;
-  descriptionLanguage?: Locale;
-  gameLink?: OriginalGameLink;
+  game: NonNullable<Game["entry"]["disclosure"]>;
+  gameUrl: string;
 }) {
-  const linkOnly = isThreejsaiReference(game);
+  const { t, locale } = useSiteI18n();
+
+  const seen = new Set([gameUrl, game.evidence]);
+  const otherReleases = (game.distribution || []).filter(({ url }) => {
+    if (seen.has(url)) return false;
+    seen.add(url);
+    return true;
+  });
+  return (
+    <details className="game-ai-disclosure">
+      <summary>{t("How this game uses AI")}</summary>
+      <p data-content-field="aiUse" lang={game.language}>
+        {game.aiUse}
+      </p>
+      <div className="game-ai-evidence">
+        {game.evidence === gameUrl ? (
+          <span>{t("AI disclosure on the game page")}</span>
+        ) : (
+          <a href={game.evidence} target="_blank" rel="noreferrer">
+            {game.evidenceIsSource
+              ? t("AI disclosure and project source")
+              : t("AI disclosure source")}
+          </a>
+        )}
+      </div>
+      {otherReleases.length > 0 && (
+        <ul className="game-ai-distribution" aria-label={t("Distribution")}>
+          {otherReleases.map((release) => {
+            const label = t(release.platform);
+            return (
+              <li key={release.url}>
+                <a href={release.url} target="_blank" rel="noreferrer">
+                  {label}
+                </a>
+                {release.note && (
+                  <span lang={locale === "zh" ? "en" : undefined}>
+                    {release.note}
+                  </span>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </details>
+  );
+}
+
+export function ExampleCard({ entry: game, media, gameLink }: Game) {
+  const { linkOnly, tutorial, disclosure } = game;
   return (
     <GameCard
-      contentKey={`${game.category === "foundation" ? "foundation" : "example"}:${game.id}`}
+      contentKey={game.key}
       id={game.id}
       title={game.title}
       description={game.description}
-      descriptionLanguage={descriptionLanguage}
+      descriptionLanguage={game.descriptionLanguage}
       track={game.track}
       engine={game.engine}
       demo={game.demo}
       gameLink={gameLink}
+      makingOf={game.makingOf}
       recordUrl={linkOnly ? undefined : url.example(game.id)}
-      sourceUrl={linkOnly ? undefined : game.source.url}
+      sourceUrl={game.sourceUrl}
       media={media}
-      compact={compact}
       linkOnly={linkOnly}
+      releaseDetails={
+        disclosure && gameLink ? (
+          <GameAiDisclosure game={disclosure} gameUrl={gameLink.url} />
+        ) : undefined
+      }
       extraLink={
-        linkOnly
-          ? undefined
-          : {
-              label: compact ? "Build story" : game.tutorial.label,
-              url: game.tutorial.url,
-            }
+        tutorial && {
+          label: game.projectReference
+            ? "Project reference"
+            : tutorial.kind
+              ? tutorialActions[tutorial.kind]
+              : tutorial.label,
+          title: tutorial.label,
+          url: tutorial.url,
+        }
       }
     />
   );

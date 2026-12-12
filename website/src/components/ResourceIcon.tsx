@@ -6,6 +6,7 @@ interface ResourceIconProps {
   identity: ResourceIdentity;
   size?: number;
   decorative?: boolean;
+  className?: string;
 }
 
 /** Original organization or project artwork, verified per resource. */
@@ -14,12 +15,13 @@ export function ResourceIcon({
   identity,
   size = 44,
   decorative = false,
+  className,
 }: ResourceIconProps) {
   const description = `${identity.organization} — ${identity.kind === "institution" ? "verified affiliation" : identity.kind === "creator" ? "project maintainer" : "official organization or project"}`;
   if (!identity.asset) return null;
   return (
     <span
-      className={`resource-icon has-verified-logo logo-${identity.background ?? "light"}${identity.wide ? " is-wide" : ""}`}
+      className={`resource-icon has-verified-logo logo-${identity.background ?? "light"}${identity.wide ? " is-wide" : ""}${className ? ` ${className}` : ""}`}
       style={{
         width: identity.wide ? size * 2.5 : size,
         height: size,

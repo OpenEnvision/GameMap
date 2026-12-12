@@ -1,16 +1,4 @@
 import type { Dimension } from "../src/types";
-import retiredDocumentRoutes from "./document-redirects.json" with { type: "json" };
-
-export const documentRedirects: Record<string, string> = retiredDocumentRoutes;
-export function retiredDocumentTarget(pathname: string, base = "/") {
-  const prefix = base.replace(/\/$/, "");
-  const relative = pathname.startsWith(prefix + "/")
-    ? pathname.slice(prefix.length)
-    : pathname;
-  const target =
-    documentRedirects[relative.endsWith("/") ? relative : relative + "/"];
-  return target ? prefix + target : null;
-}
 
 export const siteOrigin = "https://openenvision.github.io";
 /** Old Three.js addresses and their Examples targets identify the same game. */
@@ -58,6 +46,12 @@ export const pages = {
     title: "Papers",
     nav: "primary",
   },
+  paperIndex: {
+    path: "/papers/index/",
+    module: "routes/paper-index.tsx",
+    title: "Paper title index",
+    nav: "hidden",
+  },
   agents: {
     path: "/agents/",
     module: "routes/agents.tsx",
@@ -76,28 +70,9 @@ export const pages = {
     title: "Testing library",
     nav: "secondary",
   },
-  docsZh: {
-    path: "/docs/zh/",
-    module: "routes/docs-index.tsx",
-    title: "Chinese documentation",
-    nav: "hidden",
-  },
-  docs: {
-    path: "/docs/",
-    module: "routes/docs-index.tsx",
-    title: "Guides & notes",
-    nav: "primary",
-  },
 } as const;
 export type PageId = keyof typeof pages;
 export const detailRoutes = [
-  {
-    id: "paper-detail",
-    path: "/papers/:paperId",
-    param: "paperId",
-    kinds: ["paper"],
-    module: "routes/content.tsx",
-  },
   {
     id: "threejs-game-detail",
     path: "/threejs-games/:gameId",
@@ -155,26 +130,44 @@ export const searchIndexRoutes = [
     module: "routes/search-index.ts",
   },
   {
-    id: "docs-search-index",
-    path: "/docs-search-index.json",
-    module: "routes/search-index.ts",
-  },
-  {
     id: "search-quick-index",
     path: "/search-quick-index.json",
     module: "routes/search-index.ts",
   },
 ] as const;
+export const gameCatalogRoute = {
+  id: "game-catalog-data",
+  path: "/examples/catalog.json",
+  module: "routes/game-catalog-data.ts",
+} as const;
+export const gameSearchRoute = {
+  id: "game-search-data",
+  path: "/examples/search.json",
+  module: "routes/game-search-data.ts",
+} as const;
+export const paperCatalogRoute = {
+  id: "paper-catalog-data",
+  path: "/papers/catalog.json",
+  module: "routes/paper-catalog-data.ts",
+} as const;
+export const researchCatalogRoute = {
+  id: "research-catalog-data",
+  path: "/research/catalog.json",
+  module: "routes/research-catalog-data.ts",
+} as const;
 export const systemRoutes = [
-  { id: "document", path: "/docs/*", module: "routes/docs.tsx" },
   ...searchIndexRoutes,
+  gameCatalogRoute,
+  gameSearchRoute,
+  paperCatalogRoute,
+  researchCatalogRoute,
   { id: "not-found", path: "*", module: "routes/not-found.tsx" },
 ] as const;
 export const navigation = Object.entries(pages)
   .map(([id, definition]) => ({ id: id as PageId, ...definition }))
   .filter((page) => page.nav !== "hidden");
 export const url = {
-  paper: (id: string) => `${pages.papers.path}${encodeURIComponent(id)}/`,
+  paper: (id: string) => `${pages.paperIndex.path}#${encodeURIComponent(id)}`,
   threejsGame: (id: string) =>
     `${pages.examples.path}${encodeURIComponent(id)}/`,
   page: (id: PageId) => pages[id].path,
@@ -192,8 +185,6 @@ export const url = {
     `${pages.examples.path}#collection-${encodeURIComponent(id)}`,
   research: (repository: string) =>
     `${pages.research.path}${repository.split("/").map(encodeURIComponent).join("/")}/`,
-  document: (slug: string) =>
-    `${pages.docs.path}${slug.split("/").map(encodeURIComponent).join("/")}/`,
 };
 export const tracks = {
   "2d": {

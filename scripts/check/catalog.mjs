@@ -8,6 +8,7 @@ import { build } from "esbuild";
 import { parse } from "parse5";
 import {
   categories,
+  listedResources,
   loadCatalog,
   validate,
   renderAwesome,
@@ -72,7 +73,9 @@ for (const path of [
 ])
   assert.equal(
     await readFile(new URL("../../" + path, import.meta.url), "utf8"),
-    expected,
+    path === "website/public/resources.json"
+      ? JSON.stringify(listedResources(records), null, 2) + "\n"
+      : expected,
     `Stale generated file: ${path}`,
   );
 const awesome = renderAwesome(records, {
@@ -97,10 +100,15 @@ assert.equal(
   }),
   "Regenerate docs/zh/reference/catalog.md",
 );
-for (const r of records)
+for (const r of listedResources(records))
   assert.ok(
     awesome.includes(`](${r.url})`),
     `Resource missing from awesome list: ${r.id}`,
+  );
+for (const category of ["runtime", "testing", "world"])
+  assert.ok(
+    !awesome.includes(`<a id="${category}"></a>`),
+    `Archived category appears in the public catalog: ${category}`,
   );
 const summary = Object.fromEntries(
   categories.map(([c]) => [c, records.filter((r) => r.category === c).length]),
@@ -238,16 +246,8 @@ assert.ok(
   !learningGuide.includes("| Game |"),
   "Do not regenerate a duplicate document game catalog",
 );
-assert.equal(
-  await readFile(
-    new URL("../../website/public/tutorials-and-demos.md", import.meta.url),
-    "utf8",
-  ),
-  learningGuide,
-  "Regenerate the downloadable tutorial guide",
-);
 console.log(
-  `Learning-link checks passed: ${learningPaths.filter((path) => ["playable", "download"].includes(path.demo.kind)).length} release-linked examples, ${learningPaths.filter((path) => path.demo.kind === "source").length} source-only imports, ${learningPaths.filter((path) => path.demo.kind === "reference").length} project references, ${foundationPaths.length} engine foundations, and matched project/evidence links.`,
+  `Example-link checks passed: ${learningPaths.filter((path) => ["playable", "download"].includes(path.demo.kind)).length} release-linked examples, ${learningPaths.filter((path) => path.demo.kind === "source").length} source-only imports, ${learningPaths.filter((path) => path.demo.kind === "reference").length} project references, ${foundationPaths.length} engine foundations, and matched project/evidence links.`,
 );
 
 const { agentGameResources, gameCaseAgents, agentLabels, agentResourceKinds } =
@@ -266,15 +266,14 @@ const agentGuide = renderAgentCodeGuide(
   agentLabels,
   agentResourceKinds,
 );
-for (const path of [
-  "docs/coding-agent-game-code.md",
-  "website/public/coding-agent-game-code.md",
-])
-  assert.equal(
-    await readFile(new URL("../../" + path, import.meta.url), "utf8"),
-    agentGuide,
-    `Regenerate agent game-code guide: ${path}`,
-  );
+assert.equal(
+  await readFile(
+    new URL("../../docs/coding-agent-game-code.md", import.meta.url),
+    "utf8",
+  ),
+  agentGuide,
+  "Regenerate the archived agent game-code guide",
+);
 console.log(
   `Agent-code checks passed: ${agentGameResources.length} source-reviewed resources and ${Object.keys(gameCaseAgents).length} exact client/model game attributions; community games need no AI claim.`,
 );
@@ -283,16 +282,14 @@ const testingContent = await loadTestingContent();
 const testingResources = validateTestingContent(testingContent);
 const testingGuide = renderTestingGuide(testingContent),
   testingJson = testingManifest(testingContent);
-for (const path of [
-  "docs/reference/testing-library.md",
-  "website/public/docs/reference/testing-library.md",
-  ...(checkBuilt ? ["dist/docs/reference/testing-library.md"] : []),
-])
-  assert.equal(
-    await readFile(new URL("../../" + path, import.meta.url), "utf8"),
-    testingGuide,
-    `Regenerate the testing guide: ${path}`,
-  );
+assert.equal(
+  await readFile(
+    new URL("../../docs/reference/testing-library.md", import.meta.url),
+    "utf8",
+  ),
+  testingGuide,
+  "Regenerate the archived testing guide",
+);
 for (const path of [
   "website/public/testing-resources.json",
   ...(checkBuilt ? ["dist/testing-resources.json"] : []),
@@ -303,7 +300,7 @@ for (const path of [
     `Regenerate the testing manifest: ${path}`,
   );
 console.log(
-  `Testing-library checks passed: ${testingResources.length} reviewed resources, ${Object.keys(testingContent.testingKinds).length} resource types, three testing goals, and matched guide/JSON downloads.`,
+  `Testing-library checks passed: ${testingResources.length} reviewed resources, ${Object.keys(testingContent.testingKinds).length} resource types, three testing goals, and matching archived guide and JSON export.`,
 );
 
 // Every preview preserves real game pixels, bundled locally with capture/creator provenance.
@@ -646,16 +643,8 @@ if (checkBuilt)
     learningManifestText,
     "Rebuild deployed gameplay provenance",
   );
-assert.equal(
-  await readFile(
-    new URL("../../website/public/media-sources.md", import.meta.url),
-    "utf8",
-  ),
-  mediaSources.replaceAll("../../website/public/", "./"),
-  "Regenerate public media attribution",
-);
 console.log(
-  `Learning-preview checks passed: ${previewPaths.length} real-game screenshots, matched source URLs, 16:9 WebP pixels, ${checkBuilt ? "public/deployment" : "public"} integrity, ${(gameplayPreviewBytes / 1_000_000).toFixed(2)} MB total.`,
+  `Game-preview checks passed: ${previewPaths.length} real-game screenshots, matched source URLs, 16:9 WebP pixels, ${checkBuilt ? "public/deployment" : "public"} integrity, ${(gameplayPreviewBytes / 1_000_000).toFixed(2)} MB total.`,
 );
 
 // Catch missing assignments, accidental remote dependencies, and damaged assets.
@@ -765,14 +754,20 @@ const {
 );
 const bundle = await build({
   absWorkingDir: fileURLToPath(new URL("../../", import.meta.url)),
-  entryPoints: ["website/src/data/recordings.ts"],
+  stdin: {
+    contents:
+      'export { recordings } from "./recordings"; export { showcaseByTrack } from "./showcase";',
+    resolveDir: fileURLToPath(
+      new URL("../../website/src/data/", import.meta.url),
+    ),
+  },
   bundle: true,
   write: false,
   format: "esm",
   platform: "node",
   define: { "import.meta.env.BASE_URL": '"./"' },
 });
-const { recordings } = await import(
+const { recordings, showcaseByTrack } = await import(
   "data:text/javascript;base64," +
     Buffer.from(bundle.outputFiles[0].text).toString("base64")
 );
@@ -797,33 +792,23 @@ const showcaseCases = Object.fromEntries(
       ]),
   ),
 );
-const showcaseByTrack = Object.fromEntries(
-  ["2d", "3d", "world"].map((track) => [
-    track,
-    {
-      cases: Object.values(showcaseCases)
-        .filter((view) => view.track === track)
-        .map((view) => view.id),
-    },
-  ]),
-);
-assert.equal(
-  clips.length,
-  6,
-  "Keep six primary showcase cases; responsive variants are not extra cases",
-);
+// Archived excerpts stay in the provenance ledger because the media-source article
+// links to the original clips and their local mobile comparison.
+const activeClips = clips.filter((clip) => !clip.archived);
 assert.deepEqual(
-  clips.map((clip) => clip.id).sort(),
+  activeClips.map((clip) => clip.id).sort(),
   Object.keys(showcaseCases).sort(),
-  "Video provenance must match the rendered cases",
+  "Video provenance must match the published cases",
 );
-for (const track of ["2d", "3d", "world"]) {
-  assert.equal(
-    showcaseByTrack[track].cases.length,
-    2,
-    `Two reviewed cases required: ${track}`,
+for (const [track, selection] of Object.entries(showcaseByTrack)) {
+  assert.deepEqual(
+    [...selection.cases].sort(),
+    activeClips
+      .filter((clip) => clip.track === track)
+      .map((clip) => clip.id)
+      .sort(),
+    `Showcase selection and active media must agree: ${track}`,
   );
-  assert.equal(clips.filter((clip) => clip.track === track).length, 2);
 }
 assert.equal(
   new Set([...clips, ...variants, ...libraryClips].map((clip) => clip.id)).size,
@@ -903,19 +888,22 @@ async function checkLocalPreview(clip) {
   assert.ok(clip.silent && clip.fullFramePreserved && clip.fastStart);
 }
 for (const clip of clips) {
-  const demo = showcaseCases[clip.id];
-  assert.ok(
-    records.some(
-      (resource) =>
-        resource.id === clip.resourceId &&
-        resource.dimensions.includes(clip.track),
-    ),
-    `Missing source resource: ${clip.id}`,
-  );
-  assert.equal(demo.video.previewSrc, "./" + clip.asset);
-  assert.equal(demo.poster, "./" + clip.poster);
-  assert.equal(demo.video.src, clip.originalVideoUrl);
-  assert.equal(demo.video.source, clip.sourceUrl);
+  if (!clip.archived) {
+    const demo = showcaseCases[clip.id];
+    assert.ok(
+      records.some(
+        (resource) =>
+          resource.id === clip.resourceId &&
+          resource.dimensions.includes(clip.track),
+      ),
+      `Missing source resource: ${clip.id}`,
+    );
+    assert.equal(demo.video.previewSrc, "./" + clip.asset);
+    assert.equal(demo.poster, "./" + clip.poster);
+    assert.equal(demo.video.src, clip.originalVideoUrl);
+    assert.equal(demo.video.source, clip.sourceUrl);
+  }
+  assert.equal(new URL(clip.sourceUrl).protocol, "https:");
   assert.equal(new URL(clip.originalVideoUrl).protocol, "https:");
   await checkLocalPreview(clip);
   assert.ok(
@@ -955,7 +943,10 @@ const mobileCases = Object.values(showcaseCases).filter(
   (demo) => demo.mobilePreview,
 );
 assert.deepEqual(
-  variants.map((variant) => variant.parentId).sort(),
+  variants
+    .filter((variant) => showcaseCases[variant.parentId])
+    .map((variant) => variant.parentId)
+    .sort(),
   mobileCases.map((demo) => demo.id).sort(),
   "Every runtime mobile preview needs one provenance variant",
 );
@@ -963,17 +954,19 @@ for (const variant of variants) {
   const parent = clips.find((clip) => clip.id === variant.parentId),
     mobile = showcaseCases[variant.parentId]?.mobilePreview;
   assert.ok(
-    parent && mobile,
-    `Mobile variant needs an existing case: ${variant.id}`,
+    parent && (parent.archived || mobile),
+    `Mobile variant needs a published case or archived source: ${variant.id}`,
   );
   assert.equal(variant.kind, "mobile-stacked-comparison");
   assert.equal(variant.id, variant.parentId + "-mobile");
-  assert.equal(mobile.src, "./" + variant.asset);
-  assert.equal(mobile.poster, "./" + variant.poster);
-  assert.ok(
-    Math.abs(mobile.aspectRatio - variant.width / variant.height) < 1e-9,
-    `Mobile runtime aspect ratio: ${variant.id}`,
-  );
+  if (mobile) {
+    assert.equal(mobile.src, "./" + variant.asset);
+    assert.equal(mobile.poster, "./" + variant.poster);
+    assert.ok(
+      Math.abs(mobile.aspectRatio - variant.width / variant.height) < 1e-9,
+      `Mobile runtime aspect ratio: ${variant.id}`,
+    );
+  }
   assert.equal(variant.sourceAsset, parent.asset);
   assert.equal(variant.sourceWidth, parent.width);
   assert.equal(variant.sourceHeight, parent.height);
@@ -1012,26 +1005,9 @@ for (const variant of variants) {
   await checkLocalPreview(variant);
 }
 console.log(
-  `Showcase checks passed: ${clips.length} real cases, ${variants.length} responsive variant, ${libraryClips.length} library clip, matched posters, H.264, no audio, progressive playback and local asset integrity.`,
+  `Showcase checks passed: ${activeClips.length} published cases, ${clips.length - activeClips.length} archived excerpts, ${variants.length} responsive variant, ${libraryClips.length} library clip, matched posters, H.264, no audio, progressive playback and local asset integrity.`,
 );
 
-// English raw downloads mirror docs/ under website/public/docs/.
-async function markdownDownloads(directory) {
-  const entries = await readdir(
-    new URL("../../" + directory, import.meta.url),
-    { withFileTypes: true },
-  );
-  const nested = await Promise.all(
-    entries.map((entry) =>
-      entry.isDirectory()
-        ? markdownDownloads(`${directory}/${entry.name}`)
-        : entry.name.endsWith(".md")
-          ? [`${directory}/${entry.name}`]
-          : [],
-    ),
-  );
-  return nested.flat();
-}
 async function englishSources(directory) {
   const entries = await readdir(
     new URL("../../" + directory, import.meta.url),
@@ -1048,48 +1024,14 @@ async function englishSources(directory) {
   );
   return nested.flat();
 }
-// This is a bilingual source-evidence document, not English interface copy.
-// Its raw download must still match the generated reader source exactly.
-const sourceIndex = await readFile(
-  new URL("../../docs/remote-source-index.md", import.meta.url),
-  "utf8",
-).catch((error) => {
-  if (error.code === "ENOENT") return null;
-  throw error;
-});
-if (sourceIndex !== null) {
-  const download = await readFile(
-    new URL("../../website/public/remote-source-index.md", import.meta.url),
-    "utf8",
-  );
-  assert.equal(
-    download,
-    sourceIndex.trimEnd() + "\n",
-    "Rebuild the complete bilingual source-index download",
-  );
-  if (checkBuilt)
-    assert.equal(
-      await readFile(
-        new URL("../../dist/remote-source-index.md", import.meta.url),
-        "utf8",
-      ),
-      download,
-      "Rebuild the deployed source-index download",
-    );
-}
 const englishFiles = [
   ...(await englishSources("website/src")),
   ...(await englishSources("website/app")),
   ...(checkBuilt ? ["dist/index.html"] : []),
   "README.md",
   "docs/reference/catalog.md",
-  ...(await markdownDownloads("website/public/docs")),
   ...(await readdir(new URL("../../website/public/", import.meta.url)))
-    .filter(
-      (name) =>
-        /\.(md|json)$/.test(name) &&
-        !(sourceIndex !== null && name === "remote-source-index.md"),
-    )
+    .filter((name) => name.endsWith(".json"))
     .map((name) => "website/public/" + name),
 ];
 // Preserve the language-switch label and the source filename in the round-5 import ledger.
@@ -1305,14 +1247,6 @@ for (const prefix of ["website/public", ...(checkBuilt ? ["dist"] : [])]) {
     ),
     JSON.stringify(repositoryResearch, null, 2) + "\n",
     "Stale repository research download",
-  );
-  assert.equal(
-    await readFile(
-      new URL("../../" + prefix + "/cadle-repositories.md", import.meta.url),
-      "utf8",
-    ),
-    repositoryDocument.replaceAll("](../website/public/", "](./"),
-    "Stale repository research document",
   );
 }
 console.log(

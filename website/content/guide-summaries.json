@@ -1,0 +1,294 @@
+{
+  "guides/reading-guide": {
+    "en": "Define the test conditions, identify comparable baselines and trace a result to its source.",
+    "zh": "明确测试条件，筛选可比较的基线，并将结论追溯到原始资料。"
+  },
+  "evaluation/playing-policies": {
+    "en": "Compare greedy movement with breadth-first search on five maps under two move limits.",
+    "zh": "在五张地图上设置两种步数上限，对照贪心策略与广度优先搜索的通关结果。"
+  },
+  "evaluation/development-evaluation": {
+    "en": "Specify acceptance tests for a repair, check existing behavior and select a suitable evaluation protocol.",
+    "zh": "为代码修改制定验收标准，核对原有行为，并按任务类型选择评测方案。"
+  },
+  "ecosystem/level-generators": {
+    "en": "Enumerate wall openings to see how a second route changes the distribution of shortest paths.",
+    "zh": "穷举隔墙上的缺口组合，看增加一条通路如何改变最短路径的长度分布。"
+  },
+  "ecosystem/runtime-npcs": {
+    "en": "Close a bridge while an NPC prepares a reply and check whether outdated directions reach the player.",
+    "zh": "在 NPC 回复前关闭桥梁，检查玩家是否仍会收到过桥提示。"
+  },
+  "ecosystem/world-models": {
+    "en": "Return to the same room with and without collecting a key to test a world model’s memory.",
+    "zh": "分别拾取和绕过钥匙，再回到同一房间，检验世界模型能否记住先前动作。"
+  },
+  "ecosystem/agents": {
+    "en": "Use a locked door to separate the effects of the coding model, agent software, skills and engine interface.",
+    "zh": "让智能体实现开锁与重置，用同一任务比较模型、技能包和引擎接口的影响。"
+  },
+  "ecosystem/2d-3d-development": {
+    "en": "Trace a generated reward room from the layout to a playtest that checks whether characters can enter.",
+    "zh": "从生成的布局图追到实际试玩，检查角色能否跳过障碍、进入奖励房。"
+  },
+  "ecosystem/engines": {
+    "en": "Compare input timing, collisions and rendered frames as a character approaches a platform edge in different engines.",
+    "zh": "让角色走近平台边缘，对照不同引擎中输入、碰撞和画面更新的时机。"
+  },
+  "guides/practical-guide": {
+    "en": "Add a fourth fuse to a Three.js room and replay the same route to test the exit rule.",
+    "zh": "在 Three.js 房间里加入第四枚保险丝，重走原路线验证通关条件。"
+  },
+  "guides/level-design": {
+    "en": "Build a graybox relay station and record which exit new players choose before receiving a hint.",
+    "zh": "搭建中继站灰盒，记录初次试玩者在收到提示前先走向哪个出口。"
+  },
+  "evaluation/gameplay-state": {
+    "en": "Interrupt a quest reward and reload the save to check inventory, coins and gate state for inconsistencies.",
+    "zh": "在任务结算中途打断游戏，读档核对背包、金币和大门状态是否一致。"
+  },
+  "evaluation/benchmarks": {
+    "en": "Score two agents on matched tasks and check how retries, time limits and judging rules affect the comparison.",
+    "zh": "给两个智能体的同一组任务配对计分，核对重试、时限和评判规则的影响。"
+  },
+  "guides/browser-game-case-study": {
+    "en": "Compare browser play with project history to trace a mechanic or explain a bug in three games.",
+    "zh": "对照三款浏览器游戏的试玩结果与开发记录，追溯玩法改动和故障修复过程。"
+  },
+  "production/overview": {
+    "en": "Plan a production study around replacing a door model while preserving the switch that opens it.",
+    "zh": "从更换门模型并保留开关功能入手，设计一次 AI 辅助制作的对照实验。"
+  },
+  "production/tools": {
+    "en": "Trace a jittery sprite through source art, export metadata and playback to identify which tool needs adjustment.",
+    "zh": "沿着原画、导出信息和游戏播放逐步排查精灵抖动，判断该调整哪个工具。"
+  },
+  "production/engine-operations": {
+    "en": "Compare manual and agent edits to find why an NPC still stops at a widened doorway.",
+    "zh": "对照人工与智能体的引擎修改，排查门洞加宽后 NPC 仍然受阻的原因。"
+  },
+  "production/work-orders": {
+    "en": "Specify what an agent may change, what it must preserve and how to verify Unity and Godot builds.",
+    "zh": "用 Unity 和 Godot 示例写清修改范围与构建验收步骤。"
+  },
+  "production/release-readiness": {
+    "en": "Test a packaged build from a clean install through updates and recovery, then document the release decision.",
+    "zh": "从全新安装、版本更新测到故障恢复，记录候选构建能否发布及其依据。"
+  },
+  "production/studio-case-studies": {
+    "en": "Examine how studios measured production costs, rendering budgets and iteration time in projects such as Fortnite.",
+    "zh": "从《堡垒之夜》等项目中查找工作室衡量制作成本、渲染预算和迭代时间的方法。"
+  },
+  "production/native-operations": {
+    "en": "Use engine commands and logs to verify when imports, builds and input events actually take effect.",
+    "zh": "用引擎原生命令和日志确认导入、构建和输入事件何时真正生效。"
+  },
+  "production/debugging": {
+    "en": "Repeat scene transitions and compare frame times and memory use to isolate the cause of a stutter.",
+    "zh": "反复切换场景，对照逐帧耗时与内存变化，定位游戏开始卡顿的原因。"
+  },
+  "assets/generative-tools": {
+    "en": "Compare texture workflows on a tiled stone floor using visible seams and cleanup time.",
+    "zh": "用石板地面比较两种贴图流程，按接缝是否可见和人工修整时间选择工具。"
+  },
+  "assets/api-terms": {
+    "en": "Check which service terms and licenses apply when sharing generated assets in games, videos or datasets.",
+    "zh": "按游戏、视频或数据集的发布方式，核对生成素材涉及的服务条款与许可。"
+  },
+  "assets/generation-delivery": {
+    "en": "Track each generation request and run a Python check for missing model files or texture maps before import.",
+    "zh": "跟踪每次生成请求，导入前用 Python 检查归档里是否缺少模型或贴图。"
+  },
+  "assets/validation": {
+    "en": "Verify scale, pivots, animation and collision after importing a model into the game that will use it.",
+    "zh": "在实际使用模型的游戏场景中，逐项验证导入后的尺寸、轴心、动画与碰撞。"
+  },
+  "assets/selection": {
+    "en": "Compare selection methods on the same set of chest models and count how often they choose one that opens.",
+    "zh": "让不同筛选方法从同一批宝箱模型中选取成品，比较箱盖能打开的比例。"
+  },
+  "assets/visual-evidence": {
+    "en": "Verify the camera, frame and simulation state behind a screenshot before using it to evaluate an agent.",
+    "zh": "用截图评估智能体之前，先核对摄像机、采样帧和对应的仿真状态。"
+  },
+  "assets/visual-feedback": {
+    "en": "Use footage of a floating enemy to measure frame selection, fault diagnosis and repair success separately.",
+    "zh": "用敌人悬空的录像，分别衡量选帧、故障诊断和修复三个环节的效果。"
+  },
+  "skills/level-design/SKILL": {
+    "en": "Choose the relevant level design references and connect a design brief to playtest observations and revisions.",
+    "zh": "按关卡任务选取参考资料，把设计简报、试玩观察与修改决定对应起来。"
+  },
+  "skills/level-design/LICENSE": {
+    "en": "Check attribution and sharing requirements for the adapted level design materials and identify third-party exceptions.",
+    "zh": "核对关卡设计改编材料的署名与共享条件，识别需要单独处理的第三方内容。"
+  },
+  "reference/catalog": {
+    "en": "Look up engines, coding agents and production tools alongside their source links and review dates.",
+    "zh": "按类别查找引擎、编码智能体和制作工具，核对各条目的来源与审阅日期。"
+  },
+  "reference/testing-library": {
+    "en": "Find resettable sample projects, animation rigs and navigation environments for repeatable game tests.",
+    "zh": "为可重复测试挑选便于重置的示例工程、动画绑定和导航环境。"
+  },
+  "reference/media-sources": {
+    "en": "Trace GameMap screenshots and video clips to their original builds, capture methods and credits.",
+    "zh": "追溯 GameMap 截图与视频片段对应的游戏版本、采集方式和署名。"
+  },
+  "reference/logo-sources": {
+    "en": "Check the original artwork and author affiliations behind the logos used in GameMap entries.",
+    "zh": "查看条目标志的原始图像与选用依据，核对作者及其所属机构。"
+  },
+  "evaluation/agent-interfaces": {
+    "en": "Check source records to see which editor operations, game inputs and test results an agent could access.",
+    "zh": "查阅源码记录，确认智能体能否操作编辑器、发送游戏输入或读取测试结果。"
+  },
+  "evaluation/community-cases": {
+    "en": "Trace community game reviews to creator accounts, repository inspections and recorded browser sessions.",
+    "zh": "对照创作者自述、仓库核查和浏览器试玩记录，查明社区游戏的收录依据。"
+  },
+  "evaluation/review-coverage": {
+    "en": "Look up which catalog claims editors checked in each review round and what they revised.",
+    "zh": "按核查批次查找编辑者验证过的目录信息，以及据此做出的修订。"
+  },
+  "evaluation/source-revisions": {
+    "en": "Find the exact commit behind a tool claim and compare it with the version you installed.",
+    "zh": "查找工具行为所依据的源码提交，核对它与本地安装版本是否一致。"
+  },
+  "production/coverage-gaps": {
+    "en": "Identify production stages where GameMap has interface documentation but still lacks tests on working projects.",
+    "zh": "查找 GameMap 已收录接口文档、仍缺少实际项目测试的制作环节。"
+  },
+  "overview": {
+    "en": "Find the right GameMap collection for a project and see how to cite its records.",
+    "zh": "按项目需要找到对应的 GameMap 资料库，了解收录标准和引用方式。"
+  },
+  "skills/level-design/references/blockout-metrics": {
+    "en": "Test doorway widths and approach angles against the character controller and navigation mesh during blockout.",
+    "zh": "搭建白盒时，用角色控制器和导航网格检验门洞宽度与进门角度。"
+  },
+  "skills/level-design/references/case-studies": {
+    "en": "Diagram what players see before and after a route choice to adapt a published level’s spatial design.",
+    "zh": "画出玩家选路前后可见的空间连接，提炼经典关卡中可借鉴的布局关系。"
+  },
+  "skills/level-design/references/combat-balance": {
+    "en": "Compare how spawn points, starting equipment and access to cover affect the outcome of an encounter.",
+    "zh": "对照出生点、初始装备和抵达掩体的路线，解释交战结果为何不同。"
+  },
+  "skills/level-design/references/culture-history": {
+    "en": "Examine how competitive, social and creative uses of a map change the meaning of completion time.",
+    "zh": "从竞技、社交和表演等地图用途出发，判断通关用时能反映哪些玩家目标。"
+  },
+  "skills/level-design/references/foundations": {
+    "en": "Define player goals, pacing, scope and production costs before building the first playable section of a level.",
+    "zh": "搭建首个可玩片段前，确定关卡的玩家目标、节奏、范围与制作成本。"
+  },
+  "skills/level-design/references/learning": {
+    "en": "Plan a short design exercise, compare reviewers’ playtest notes and document revisions for a portfolio.",
+    "zh": "设计一次关卡练习，对照评审者的试玩笔记，把修改过程整理进作品集。"
+  },
+  "skills/level-design/references/lighting-art": {
+    "en": "Compare matched camera views and player movement to test whether lighting makes a route easier to spot.",
+    "zh": "对照同机位画面与玩家移动记录，检验灯光是否让路线入口更容易被发现。"
+  },
+  "skills/level-design/references/optimization-release": {
+    "en": "Compare frame times on first and repeat visits, then package the level with reproducible performance evidence.",
+    "zh": "对照首次进入和再次经过时的逐帧耗时，整理关卡发布所需的性能记录。"
+  },
+  "skills/level-design/references/scripting-doors": {
+    "en": "Reload a save and try opening a door twice to check inventory, collision and navigation state.",
+    "zh": "读档后连续尝试开门两次，检查钥匙数量、碰撞和导航状态是否一致。"
+  },
+  "skills/level-design/references/source-map": {
+    "en": "Trace each part of the level design skill to its source pages and check which were drafts.",
+    "zh": "按页追溯关卡设计技能包的改编来源，查看哪些原始章节仍处于草稿阶段。"
+  },
+  "skills/level-design/references/spatial-layout": {
+    "en": "Map branches, landmarks and gates to check what players can see when they choose a route.",
+    "zh": "标出岔路、地标和通行条件，用游戏镜头核对玩家选路时能看到什么。"
+  },
+  "skills/level-design/references/tools-quake": {
+    "en": "Follow a Quake map from TrenchBroom through compilation and packaging to diagnose differences in playable geometry.",
+    "zh": "追踪 Quake 地图的制图、编译与打包流程，排查碰撞差异。"
+  },
+  "skills/level-design/references/wayfinding-playtesting": {
+    "en": "Combine observed routes with interviews to distinguish a missed entrance from one players thought was locked.",
+    "zh": "结合选路记录和试玩后访谈，判断玩家是没看到入口，还是误以为门上了锁。"
+  },
+  "skills/level-design/templates/level-brief": {
+    "en": "Fill in the player objective, decision points, reset rules and first build requirements before prototyping.",
+    "zh": "制作原型前，在简报中填好玩家目标、决策点、重置规则与首版要求。"
+  },
+  "skills/level-design/templates/playtest-report": {
+    "en": "Record one session’s conditions, events and outcome, including cases where the player stopped early.",
+    "zh": "逐场填写试玩条件、事件和结果，保留玩家提前结束的场次记录。"
+  },
+  "skills/level-design/templates/review": {
+    "en": "Document one proposed level change with the observed problem, alternative explanations and a plan to retest.",
+    "zh": "为每项关卡修改建议填写观察到的问题、其他可能解释和复测方案。"
+  },
+  "evaluation/statistics": {
+    "en": "Compute an exact paired test on eight tasks and see why weighting by game changes the estimated effect.",
+    "zh": "用八项任务复算配对检验，比较按任务与按游戏加权得到的效应差异。"
+  },
+  "evaluation/player-experience": {
+    "en": "Test whether an AI hint improves wayfinding while preserving the player’s sense of autonomy.",
+    "zh": "设计一次对照试玩，分别测量 AI 提示对寻路表现和自主感的影响。"
+  },
+  "ecosystem/navigation": {
+    "en": "Compare 2D grid paths, 3D navigation meshes and local collision avoidance at a narrow passage.",
+    "zh": "在狭窄通道中对照 2D 网格、3D 导航网格和局部避障的作用。"
+  },
+  "ecosystem/decision-making": {
+    "en": "Use action conditions to compare utility scoring, behavior trees and planning for an NPC.",
+    "zh": "从动作的前置条件出发，比较效用评分、行为树与规划如何决定 NPC 的下一步。"
+  },
+  "ecosystem/learning-agents": {
+    "en": "Compare learning from demonstrations, rewards and self-play on unseen levels and opponents.",
+    "zh": "比较模仿学习、强化学习与自博弈，区分对新关卡和新对手的泛化能力。"
+  },
+  "ecosystem/adaptation": {
+    "en": "Estimate jump success from recent attempts and test whether adaptive assistance transfers to a new room.",
+    "zh": "估计跳跃成功概率，检验自适应辅助能否改善玩家在陌生房间里的独立表现。"
+  },
+  "guides/game-design": {
+    "en": "Balance a courier game by modelling route choice, income per second and time to the first upgrade.",
+    "zh": "比较快递游戏两条路线的收益率与首次升级时间，分析玩家的选择如何随难度变化。"
+  },
+  "guides/movement-2d": {
+    "en": "Derive jump parameters from height and timing, then measure the landing margin at three physics rates.",
+    "zh": "用跳跃高度和时间反推控制器参数，比较三种物理频率下的落点余量。"
+  },
+  "guides/camera-3d": {
+    "en": "Predict the screen height of a landmark and isolate lost visibility caused by framing, characters or camera collision.",
+    "zh": "计算地标在屏幕上的投影高度，区分取景、角色遮挡与镜头碰撞造成的可见性问题。"
+  },
+  "guides/narrative": {
+    "en": "Keep two endings mutually exclusive and check generated dialogue against each character’s knowledge.",
+    "zh": "验证两种结局互斥，并按角色已知的事实核对生成台词。"
+  },
+  "guides/feedback": {
+    "en": "Trace a switch interaction across the HUD, spatial audio and alternative controls, then test comprehension.",
+    "zh": "追踪一次开关操作在界面、空间音频与替代输入中的反馈，验证玩家能否理解。"
+  },
+  "production/inference": {
+    "en": "Set decision deadlines for 2D and 3D agents, then test late results, fallback behavior and frame times.",
+    "zh": "为 2D 和 3D 智能体设置决策期限，验证迟到结果、备用行为与帧耗时。"
+  },
+  "production/multiplayer": {
+    "en": "Test authority, state convergence and replay consistency when players and AI compete for the same object.",
+    "zh": "用玩家与智能体争用同一物品的场景，验证状态裁决、同步和回放一致性。"
+  },
+  "assets/sprite-pipeline": {
+    "en": "Turn AI-generated poses into a sprite atlas, check frame timing and pivots, and distinguish tile seams from texture bleeding.",
+    "zh": "将 AI 生成的姿势整理为精灵图集，核对切片、锚点和动画时长，区分原画接缝与采样串色。"
+  },
+  "assets/mesh-materials": {
+    "en": "Check mesh scale, UVs, material channels and LOD transitions on a hinged chest in glTF.",
+    "zh": "用带铰链的 glTF 宝箱检查网格尺寸、UV、材质通道与 LOD 切换。"
+  },
+  "assets/character-motion": {
+    "en": "Inspect skinning, retarget a walk cycle and measure foot sliding and loop discontinuities.",
+    "zh": "检查骨骼和蒙皮，重定向步行动画，用接触区间测量足滑与循环跳变。"
+  }
+}

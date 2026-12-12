@@ -1,16 +1,41 @@
-# Evaluating how a system selects game assets
+# Evaluate asset selection with a fixed candidate pool
 
-A chest selected from a set of generated meshes looks right in a thumbnail. In the game the lid is fused shut. Whether that counts as a failed selection depends on the brief: the same mesh might serve as background scenery. Require the pivot, clearance and collision behavior before comparing visual style. SceneSmith's inspected prompt screens out open cabinets because its generated meshes cannot articulate. The decision fits the representation available to that system. [SceneSmith validation prompt][SS-validation]
+An interactive chest needs a movable lid, room to open and working collision. A chest used as scenery may need none of these. Define the required behavior before ranking appearances. [SceneSmith’s validation prompt][SS-validation] illustrates this distinction by excluding open cabinets when the generated mesh cannot articulate.
 
-Consider three policies on the same saved candidate pool: random choice, the first candidate to meet the functional criteria, and a learned visual ranker. If five of ten candidates are usable, a uniform draw has a one-half chance of selecting a usable one. A ranker can improve on this baseline only if the views or other observations it receives provide evidence of the required affordance. To test opening, give the evaluator an actual interaction or a recorded motion sequence.
-
-Measure how often the selected candidate works and also how often the pool contains any usable candidate. A selector cannot recover an articulated lid from ten fused meshes. For a comparison that includes generation or refinement, give each method the same total budget and repeat on new briefs.
+1. Save a single set of models. Test every lid in the game and label the usable models independently of the selector.
+2. Compare a uniform random draw, the first model to pass the functional checks and a learned visual ranking. Give each method the same candidates. Record which views or motion clips it receives.
+3. Check the selected model in the same interaction. If five of ten lids open, a uniform draw succeeds with probability 50%.
 
 ## Reading the selection evidence
 
-Use [frame selection and visual feedback](visual-feedback.md) to check which views reached the selector. A fixed pool isolates the choice among available assets. To evaluate the whole generation-and-selection process, create new pools on independent briefs and retain failed generation attempts. [Experimental independence](../evaluation/benchmarks.md#harness-selection-statistical-independence-and-adaptive-feedback)
+| Measure | Calculation | Interpretation |
+| --- | --- | --- |
+| Candidate availability | Pools with at least one usable model divided by all pools | How often the generator supplied a viable choice |
+| Selection success | Usable selections divided by all trials | How often the workflow delivered a usable model |
+| Selection success when possible | Usable selections divided by trials with at least one usable model | How well the method chose among available options |
 
-For comparisons against a reference image, record the display and exposure settings. The FLIP metric can locate perceptual differences under stated viewing conditions. It cannot determine whether the selected model animates or fits a navigation corridor. [Interpreting FLIP render differences](visual-evidence.md#flip-display-aware-render-differences)
+If every lid is fused shut, include the failure in the overall result and exclude that trial from the last denominator. Report the last measure as undefined if no trial offered a viable choice.
+
+Use [visual feedback tests](visual-feedback.md) to audit the views supplied to the selector. To include generation and refinement, run a separate comparison on [independent assignments](../evaluation/benchmarks.md#harness-selection-statistical-independence-and-adaptive-feedback) with equal budgets. Retain failed attempts.
+
+For comparisons with a reference image, record exposure and display settings. [FLIP](visual-evidence.md#flip-display-aware-render-differences) can locate perceptual differences. Test animation and clearance in the game.
+
+## Separate a poor choice from an empty pool
+
+Give each of four chest designs three candidates, labeled A through C in a randomized order. Hold back the gameplay test results until each selector has committed to one choice. The following is an illustrative worksheet, independent of the [SceneSmith validation criteria][SS-validation].
+
+| Design | Usable after the gameplay test | Selected | What happened |
+| --- | --- | --- | --- |
+| Low wooden chest | A, C | A | The lid opened and the player could collect the item. |
+| Wall-mounted chest | B | C | The selected lid struck the wall. |
+| Round chest | None | B | Every lid was fused to the body. |
+| Iron chest | C | C | The interaction worked. |
+
+A usable option exists in 3/4 of the pools. The selector succeeds in 2/4 overall and in 2/3 when a usable option exists. A uniform draw from each pool would have expected success of `(2/3 + 1/3 + 0 + 1/3) / 4 = 1/3`. Four designs are enough to check the calculations. They do not establish a reliable ranking of selectors.
+
+The wall-mounted chest calls for a side view of the [opening motion](mesh-materials.md). The round chest calls for new geometry. Giving the selector more views of the same fused lids cannot fix either the hinge or the pool's availability.
+
+If a method can run a functional check during selection, count each run and charge the same budget to its competitors. Use a separate held-out interaction for final scoring. A method with free access to the final labels is useful only as an upper bound.
 
 ## 1. SceneSmith: semantic retrieval, geometric reranking and first-acceptable validation
 
@@ -149,18 +174,15 @@ For the complementary observation gate, see [InfiniBench constraint verdicts and
 
 ## Shared proposed acceptance record
 
-Use this implementation plan to connect asset selection, visual feedback, and piRSI.
+Keep one record per trial. Retain rejected candidates and failed generation attempts alongside the chosen model.
 
-1. **Candidate identity:** requested purpose, original prompt, generation/retrieval source, model/checkpoint, seed, source license and immutable asset hashes. Retain failures and candidates rejected before rendering.
-2. **Evidence packet:** camera extrinsics/intrinsics, units/up/front conventions, lighting/material setup, frame order, image sizes/crops and actual model-facing packet. Preserve original files separately from resized judge images.
-3. **Separate judgments:** semantic fit, visual coherence, geometric constraints, functional representation, runtime behavior and legal eligibility. Aesthetic ranking must not override a required collision, articulation, readability or rights gate.
-4. **Selection policy:** first acceptable, scalar ranker, sequential tournament and regenerate-with-revised-prompt are different algorithms. Declare pool size, tie rule, abstention, retries, judge repeats and candidate ordering.
-5. **Final independence:** use held-out views, target-engine state assertions and human checks where appropriate. Do not train, select and report solely against the same learned/VLM score. Block benchmark solutions and final-test evidence from reflective memory.
-6. **Budget and end state:** account for generator, renderer, evaluator, repair and infrastructure cost. Record accepted, rejected, inconclusive, infrastructure-failed and budget-exhausted separately. A rendered preview or saved scene is not proof of a functioning game.
+- **Inputs.** Save the brief, prompt, source, license, model version, seed and asset hashes.
+- **Observations.** Keep the original views and the exact images shown to the judge, including camera settings, scale, lighting, crop and order.
+- **Decision.** Record the pool size, selection rule, ties, abstentions, retries and repeated judgments. Score appearance separately from geometry, interaction and rights checks.
+- **Verification.** Test unseen views and in-game behavior independently. Exclude final test evidence from later selection and model memory.
+- **Cost and outcome.** Track generation, rendering, evaluation and repairs. Distinguish acceptance, rejection, insufficient evidence, infrastructure failure and exhausted budget.
 
-The most defensible first fixture is **selection over an already frozen, rights-cleared candidate pool**. It tests ranking/feedback without confounding generation quality, incurring paid generation calls, or suggesting that this source review granted execution permission. A later generation-in-the-loop study is a separate experiment.
-
-For dialogue drafts, the [Ubisoft authoring research](../production/tools.md#dialogue-drafting-preserve-preference-edited-acceptance-and-character-references) provides a separate example of why pairwise preference, edited acceptance, character-reference revisions and automatic style scores need distinct records. It does not establish a deployed visual-asset selection method.
+[Ubisoft’s dialogue research](../production/tools.md#dialogue-drafting-preserve-preference-edited-acceptance-and-character-references) illustrates the same reporting principle. An author may prefer a draft and still edit it before acceptance.
 
 ## Revision record
 

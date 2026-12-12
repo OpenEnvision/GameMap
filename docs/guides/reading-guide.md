@@ -1,17 +1,29 @@
-# Selecting evidence for a game AI experiment
+# Experiment design and baseline selection
 
-Suppose a paper reports that an agent solved a game. Can you use its result as the baseline for a study of play from pixels? First find out what the agent could observe. A policy given object coordinates and a policy given only rendered frames face different inference problems, even in the same build.
+Start with the same game build, levels, actions and move limit. Policies that receive object coordinates and those that receive rendered frames face different inference problems. Report their scores separately unless the input representation is the variable under study.
+
+The minimum record depends on the claim. When evaluating a change in input representation, hold the other conditions fixed and report how the inputs differ.
+
+## A matched 2D and 3D design
+
+Represent the same room twice, once as a tile map and once as a 3D scene. Assign a stable ID to each walkable cell and use four discrete actions. For every cell and action, compare the successor ID, reward and termination flag. For 28 valid cells this requires 112 one-step checks per build. If a door can be open or closed, include its state in the test matrix. Matching images alone cannot verify the transition rules.
+
+First feed both versions the same state observations. Then repeat with rendered frames at a fixed resolution and sampling interval. A difference that emerges only in the second comparison motivates a visibility or perception test. It does not identify which of the two is responsible. Reserve unseen layouts before tuning, following the distinction between training and test levels in [Cobbe et al., ICML 2020](https://proceedings.mlr.press/v119/cobbe20a.html). Report [paired estimates](../evaluation/statistics.md) and collect [player judgements](../evaluation/player-experience.md) independently.
 
 ## Write the question before choosing the source
 
-Specify the game and version, the decision the agent makes, the information available at decision time, and the outcome you intend to measure. For a development agent, the object under study is the change it makes to the project. For a playing agent, it is the sequence of decisions within an episode. These tasks need different records.
+| Evaluation goal | Controlled conditions | Required record |
+| --- | --- | --- |
+| Compare navigation policies | Identical layouts, observations and action budgets | Observations and actions at each step, plus the termination reason |
+| Verify an agent edit | The same starting project and acceptance tests | Patch, build status and results for the new and existing behavior |
+| Diagnose an import difference | Identical file and settings across editor versions | File checksum, editor version and pose at a fixed timestamp |
 
 ## Locate the record you need
 
 | Research need | Collection | What to retain |
 | --- | --- | --- |
-| Recover an experimental claim | [Papers][papers] and [research resources][resource-research] | The task definition, comparator, unit of analysis and reported result |
-| Examine an implementation | [Repository research][research] and [technical references][reference] | A file at a fixed commit, its entry point and the arguments that select the relevant behavior |
+| Recover an experimental claim | [Papers][papers] | The task definition, comparator, unit of analysis and reported result |
+| Examine an implementation | [Repository research][research] and [pinned source references](../evaluation/source-revisions.md) | A file at a fixed commit, its entry point and the arguments that select the relevant behavior |
 | Reconstruct a game or authoring task | [Game examples][examples] and [guides and examples][learning] | The playable build or source project, its controls and the parts needed to reproduce the task |
 | Assemble the toolchain | [Tools and platforms][resources] and the [agent toolkit][agents] | Editor version, client, accessible files and engine operations granted to the agent |
 | Choose a test input | [Testing library][testing] | A redistributable input or retrieval instructions, plus an observable expected outcome |
@@ -32,19 +44,25 @@ An editor that needs collision surfaces requires a different output from a simul
 
 ## Record the decision
 
-Keep a short note alongside the experiment. Cite the original paper section or file revision, state which claim it supports, and describe what you inspected or ran yourself. End with the unresolved question that affects your decision. For example, “The original desktop game accepts keyboard movement. The adaptation still needs the two-contact release test on the target phone.” Use the [work order](../production/work-orders.md) when another contributor will implement or test the change.
+The following record summarizes the [grid study](../evaluation/playing-policies.md#two-policies-five-layouts). Include the script revision and per-layout outcomes when reporting a reproduction.
+
+| Record | Example |
+| --- | --- |
+| Supported claim | Both policies see the full map. With 12 moves, the planner clears all five single-opening layouts and the greedy policy clears one. |
+| Change one condition | Reduce the limit to 8 moves and the planner clears three layouts. The other two require at least 10 moves. |
+| Open question | Neither policy had to recognize walls in an image. A claim about play from pixels requires a new test on the same maps with image input. |
+
+When someone else will repeat the test, put the inputs, expected results and open question in a [work order](../production/work-orders.md).
 
 [resources]: /resources/?collection=tools
 [learning]: /resources/?collection=learning
-[reference]: /resources/?collection=reference
 [examples]: /examples/
 [agents]: /agents/
 [testing]: /testing/
-[papers]: /papers/?scope=research
-[resource-research]: /resources/?collection=research
+[papers]: /papers/
 [research]: /research/
 [starshake]: /examples/phaser-starshake/
 [phaser-agents]: /agents/?client=codex&engine=phaser
 [pipeline-tests]: /testing/?use=pipeline&dimension=3d&terms=open
-[marble]: /resources/marble/
-[worldcoder]: /resources/worldcoder/
+[marble]: https://www.worldlabs.ai/blog/marble-world-model
+[worldcoder]: https://arxiv.org/abs/2402.12275

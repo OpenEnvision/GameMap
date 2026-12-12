@@ -10,6 +10,29 @@ const abbreviation = /^[a-z]{1,2}$/;
 export const normalizeSearch = (value: string) =>
   value.normalize("NFKC").toLowerCase().replaceAll("♯", "#");
 
+// The gallery and both global indexes must agree on a game's engine. An
+// audit mentioning a dependency it checked for is not an engine declaration.
+export const gameEngineOptions = {
+  threejs: {
+    label: "Three.js",
+    pattern: /\b(?:three[. ]?js|react three fiber|r3f)\b/i,
+  },
+  godot: { label: "Godot", pattern: /\bgodot\b/i },
+  unity: { label: "Unity", pattern: /\bunity\b/i },
+  unreal: { label: "Unreal Engine", pattern: /\b(?:unreal|ue[45])\b/i },
+  cocos: { label: "Cocos Creator", pattern: /\bcocos(?: creator)?\b/i },
+  canvas: { label: "Canvas", pattern: /\bcanvas\b/i },
+  phaser: { label: "Phaser", pattern: /\bphaser\b/i },
+  bevy: { label: "Bevy", pattern: /\bbevy\b/i },
+} as const;
+
+export function gameEngineQuery(phrase: string) {
+  if (!phrase) return;
+  return Object.entries(gameEngineOptions).find(
+    ([id, { label }]) => id === phrase || normalizeSearch(label) === phrase,
+  )?.[1];
+}
+
 function tokenize(normalized: string) {
   return normalized
     .replace(scriptBoundary, "$1$2 ")
@@ -48,6 +71,7 @@ export interface SearchDocument {
   description?: string;
   alternateDescription?: string;
   aliases?: string[];
+  gameEngine?: string;
   text?: string;
   alternateText?: string;
   alternateTitle?: string;
@@ -73,7 +97,11 @@ function prepareTitle(value: string) {
 
 type SearchTitle = ReturnType<typeof prepareTitle>;
 
-function includesWholeWord(text: string, word: string) {
+export function includesSearchWord(
+  text: string,
+  word: string,
+  allowPrefix = false,
+) {
   if (han.test(word)) return text.includes(word);
   for (
     let start = text.indexOf(word);
@@ -82,7 +110,10 @@ function includesWholeWord(text: string, word: string) {
   ) {
     const before = text[start - 1] || "";
     const after = text[start + word.length] || "";
-    if (!latinWordCharacter.test(before) && !latinWordCharacter.test(after))
+    if (
+      !latinWordCharacter.test(before) &&
+      (allowPrefix || !latinWordCharacter.test(after))
+    )
       return true;
   }
   return false;
@@ -98,13 +129,13 @@ function titleScore(title: SearchTitle, query: SearchQuery) {
     (han.test(query.phrase) && title.phrase.startsWith(query.phrase))
   )
     return 85;
-  if (includesWholeWord(title.phrase, query.phrase)) return 80;
-  if (query.tokens.every((token) => includesWholeWord(title.phrase, token)))
+  if (includesSearchWord(title.phrase, query.phrase)) return 80;
+  if (query.tokens.every((token) => includesSearchWord(title.phrase, token)))
     return 70;
   if (
     query.tokens.some(
       (token) =>
-        abbreviation.test(token) && !includesWholeWord(title.phrase, token),
+        abbreviation.test(token) && !includesSearchWord(title.phrase, token),
     )
   )
     return 0;
@@ -152,30 +183,37 @@ function getPreparedDocument(document: SearchDocument) {
 }
 
 function matchesTerms(text: string, query: SearchQuery) {
-  return query.tokens.every((token) => includesWholeWord(text, token));
+  return query.tokens.every((token) => includesSearchWord(text, token));
 }
 
 function summaryScore(text: string, query: SearchQuery) {
   if (!text) return 0;
-  if (includesWholeWord(text, query.phrase)) return 112;
+  if (includesSearchWord(text, query.phrase)) return 112;
   return matchesTerms(text, query) ? 92 : 0;
+}
+
+type SearchPassage = { score: number; excerpt: string };
+
+function strongerPassage(candidate: SearchPassage, incumbent?: SearchPassage) {
+  return (
+    !incumbent ||
+    candidate.score > incumbent.score ||
+    (candidate.score === incumbent.score &&
+      candidate.excerpt.length < incumbent.excerpt.length)
+  );
 }
 
 function bestPassage(text: string, normalizedText: string, query: SearchQuery) {
   if (!query.tokens.every((token) => normalizedText.includes(token))) return;
-  let best: { score: number; excerpt: string } | undefined;
+  let best: SearchPassage | undefined;
   for (const line of text.split("\n")) {
     const excerpt = line.replace(/https?:\/\/\S+/gi, "").trim();
     if (!excerpt) continue;
     const normalized = normalizeSearch(excerpt);
     if (!matchesTerms(normalized, query)) continue;
-    const score = includesWholeWord(normalized, query.phrase) ? 24 : 12;
-    if (
-      !best ||
-      score > best.score ||
-      (score === best.score && excerpt.length < best.excerpt.length)
-    )
-      best = { score, excerpt };
+    const score = includesSearchWord(normalized, query.phrase) ? 24 : 12;
+    const candidate = { score, excerpt };
+    if (strongerPassage(candidate, best)) best = candidate;
   }
   return best;
 }
@@ -198,7 +236,13 @@ export function rankSearchMatches(
     query.tokens.some((token) => han.test(token)) &&
     query.tokens.some((token) => latinWordCharacter.test(token));
   const ranked: (SearchMatch & { titleLength: number })[] = [];
+  const engine = gameEngineQuery(query.phrase);
   for (const document of documents) {
+    let engineScore = 0;
+    if (engine && document.gameEngine !== undefined) {
+      if (!engine.pattern.test(document.gameEngine)) continue;
+      engineScore = 60;
+    }
     const {
       title,
       alternate,
@@ -215,7 +259,7 @@ export function rankSearchMatches(
       : aliases.some(({ compact }) => compact === query.compact)
         ? 184
         : 0;
-    let score = Math.max(primaryScore, alternateScore, aliasScore);
+    let score = Math.max(primaryScore, alternateScore, aliasScore, engineScore);
     let textMatch = false;
     let excerpt: string | undefined;
     if (score < 112) {
@@ -234,13 +278,11 @@ export function rankSearchMatches(
         score = 88;
     }
     if (!score && includeText) {
-      const primaryPassage =
-        text && document.text && bestPassage(document.text, text, query);
-      const alternatePassage =
-        otherText &&
-        document.alternateText &&
-        bestPassage(document.alternateText, otherText, query);
-      const passage = primaryPassage || alternatePassage;
+      let passage: SearchPassage | undefined;
+      if (text && document.text)
+        passage = bestPassage(document.text, text, query);
+      if (!passage && otherText && document.alternateText)
+        passage = bestPassage(document.alternateText, otherText, query);
       if (passage) {
         score = passage.score;
         excerpt = passage.excerpt;
@@ -250,8 +292,8 @@ export function rankSearchMatches(
         otherText &&
         query.tokens.every(
           (token) =>
-            includesWholeWord(han.test(token) ? text : otherText, token) ||
-            includesWholeWord(han.test(token) ? otherText : text, token),
+            includesSearchWord(text, token) ||
+            includesSearchWord(otherText, token),
         )
       ) {
         score = 8;

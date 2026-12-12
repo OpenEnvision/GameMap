@@ -2,7 +2,11 @@ import {
   researchGamesForExamples,
   researchNotInExamples,
 } from "../../content/research-games";
-import { originalGameLink, type ContentRegistry } from "../../content/models";
+import {
+  displayedGameDemo,
+  originalGameLink,
+  type ContentRegistry,
+} from "../../content/models";
 
 /*
  * Collection figures shared by pages that summarise other pages (the home
@@ -17,7 +21,7 @@ import { originalGameLink, type ContentRegistry } from "../../content/models";
  * Pure functions of the registry: no request, locale or client state.
  */
 
-type Collections = Pick<ContentRegistry, "all">;
+type Collections = Pick<ContentRegistry, "all" | "gameAliasFor">;
 
 /** A game as the examples header counts it: its dimension and how it is reached. */
 export type GameFacet = readonly [track: string, access: string];
@@ -54,7 +58,13 @@ export function exampleGames(content: Collections) {
     ...native,
     ...imported,
   ]);
-  return { native, linked, imported };
+  // Retain every repository identity when matching the research ledger.
+  // Only the public gallery collapses alternate records for the same game.
+  return {
+    native: native.filter((entry) => !content.gameAliasFor(entry)),
+    imported: imported.filter((entry) => !content.gameAliasFor(entry)),
+    linked,
+  };
 }
 
 /** One [track, access] pair per listed game, built the way the examples page
@@ -68,7 +78,8 @@ export function exampleGameFacets(
       (entry) =>
         [
           entry.data.track,
-          originalGameLink(entry)?.kind || entry.data.demo.kind,
+          originalGameLink(entry)?.kind ||
+            displayedGameDemo(entry.data.demo).kind,
         ] as const,
     ),
     ...games.linked.map(
@@ -83,12 +94,20 @@ export function exampleGameFacets(
 }
 
 /** The examples header figures for a list of games. */
-export function gameStats(facets: readonly GameFacet[]): GameStats {
+export function gameStats(
+  facets: readonly GameFacet[],
+  initial?: GameStats,
+): GameStats {
   return {
-    total: facets.length,
-    playable: facets.filter(([, access]) => access === "playable").length,
-    threeD: facets.filter(([track]) => track === "3d").length,
-    twoD: facets.filter(([track]) => track === "2d").length,
+    total: (initial?.total ?? 0) + facets.length,
+    playable:
+      (initial?.playable ?? 0) +
+      facets.filter(([, access]) => access === "playable").length,
+    threeD:
+      (initial?.threeD ?? 0) +
+      facets.filter(([track]) => track === "3d").length,
+    twoD:
+      (initial?.twoD ?? 0) + facets.filter(([track]) => track === "2d").length,
   };
 }
 

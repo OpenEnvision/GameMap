@@ -17,6 +17,15 @@ const taxonomy = JSON.parse(
 export const categories = Object.entries(taxonomy.categories).map(
   ([id, { documentLabel }]) => [id, documentLabel],
 );
+const listedCategories = categories.filter(
+  ([id]) => taxonomy.categories[id].listed !== false,
+);
+export const listedResources = (records) =>
+  records.filter(
+    ({ category, collection }) =>
+      taxonomy.categories[category].listed !== false &&
+      taxonomy.collections[collection].listed !== false,
+  );
 export const types = taxonomy.types;
 export const stages = Object.fromEntries(
   Object.entries(taxonomy.stages).map(([id, entry]) => [
@@ -95,7 +104,7 @@ export function validate(records) {
       throw Error(`Invalid ID: ${r.id}`);
     if (ids.has(r.id)) throw Error(`Duplicate ID: ${r.id}`);
     ids.add(r.id);
-    if (!categories.some(([id]) => id === r.category) || !types[r.type])
+    if (!listedCategories.some(([id]) => id === r.category) || !types[r.type])
       throw Error(`Invalid taxonomy: ${r.id}`);
     if (!collections.includes(r.collection))
       throw Error(`Invalid collection: ${r.id}`);
@@ -205,7 +214,7 @@ export function renderAwesome(
     throw Error("Unsupported resource catalog source path");
   if (!["en", "zh"].includes(locale))
     throw Error(`Unsupported resource catalog locale: ${locale}`);
-  records = canonicalValue(records);
+  records = canonicalValue(listedResources(records));
   if (locale === "zh") records = records.map(translatedResource);
   const t = (value) =>
     locale === "zh"
@@ -223,7 +232,7 @@ export function renderAwesome(
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **${total} resources** across engines, assets, coding agents, production, and research. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **${total} resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.github.io/GameMap/)
 - [A playable Three.js prototype for testing game rules](docs/guides/practical-guide.md)
@@ -231,7 +240,7 @@ This catalog lists **${total} resources** across engines, assets, coding agents,
 - [Game examples: playable builds and creator sources](https://openenvision.github.io/GameMap/examples/)
 - [Coding agents: skills, engine bridges, and evaluations](docs/ecosystem/agents.md)
 - [Testing library: games, AI environments, assets, rigs, and motion data](docs/reference/testing-library.md)
-- [Contributing and data maintenance](CONTRIBUTING.md) · [Structured JSON](data/resources.json)
+- [Structured JSON](data/resources.json)
 
 ## How to read the map
 
@@ -240,10 +249,9 @@ This catalog lists **${total} resources** across engines, assets, coding agents,
 | Model / coding agent / harness | Reasoning, code changes, and tool execution | Actual tools, runtime feedback, and supported tasks |
 | Skill / MCP / CLI | Domain knowledge and engine editing | Real SKILL.md files, protocols, and editor operations |
 | Framework / tool | Organizing generation or completing a production task | Inputs, outputs, project formats, and release status |
-| Benchmark | Repeatable development evaluation | Tasks, scoring scripts, environments, and versions |
-| Paper / world model | Executable state, neural simulation, or hybrid rendering | World representation, action interface, long-term consistency, and public availability |
+| Guide / sample project | Learning a production workflow in context | Supported version, editable files, setup, and licensing |
 
-**Example.** If you need to replace one rigged character, check the source format, the included textures and animation, and whether your engine can open the exported asset. Use the detail section of a candidate to find its deliverables before trying the demo. For a study of game agents, start from the action interface and the available evaluation artifacts. A world-model recording can show what the renderer produced from a specific input; it leaves scene editing and game-state access to be checked separately.
+**Example.** To replace a rigged character, check the source format, included textures and animations, and whether your engine can open the exported asset. Open the resource details for file formats and official instructions. For a sample project, check the documented engine version and license before reusing its content.
 
 ## Contents
 
@@ -251,11 +259,11 @@ This catalog lists **${total} resources** across engines, assets, coding agents,
   if (locale === "zh")
     text =
       chineseCatalog.introduction.replace("{total}", String(total)) + "\n\n";
-  categories.forEach(([id, title], i) => {
+  listedCategories.forEach(([id, title], i) => {
     text += `- [${i + 1}. ${t(title)}](#${id}) — ${records.filter((r) => r.category === id).length} ${t("resources")}\n`;
   });
   text += "\n";
-  for (const [id, title] of categories) {
+  for (const [id, title] of listedCategories) {
     const section = records.filter((r) => r.category === id);
     text += `<a id="${id}"></a>\n\n## ${t(title)}\n\n`;
     for (const [type, label] of Object.entries(types)) {

@@ -1,10 +1,23 @@
-# State, checkpoints and replay in game experiments
+# Save recovery and replay consistency
 
-A quest exchanges a herb for coins and unlocks a gate. Interrupt the game after the inventory update and before the reward reaches the save file. What should a player find after loading? A replay study needs a precise answer, because a duplicated reward changes the starting conditions of every subsequent trial.
+A quest exchanges one herb for five coins and unlocks a gate. Recovery must restore inventory, balance, gate and quest progress from the same transaction. Loading a save again or retrying a confirmed exchange must leave the balance unchanged.
+
+## Find the first divergent tick
+
+From the same checkpoint, replay the same inputs twice with rendering enabled and disabled. At each simulation tick, write a canonical record of sorted entity IDs, quest stage, inventory, action queue and random stream state. Compare records at the first mismatch. Equal final balances can conceal an earlier duplicated pickup followed by a compensating deduction.
+
+Separate decorative randomness from gameplay draws. If a 3D particle burst consumes a draw from the same stream as a 2D loot table, disabling the effect can change a later reward. In [Godot 4.4](https://docs.godotengine.org/en/4.4/classes/class_randomnumbergenerator.html) store the generator state for continuation and retain the engine version. For a remote dialogue model, record the reply, request ID and tick of acceptance so that replay can inject the original response at the same point.
 
 ## Reconstruct a failure from the save state
 
-In this example the agreed pre-exchange state is one herb, zero coins and a locked gate. The completed state is zero herbs, five coins and an open gate. A recovered save may represent either state according to the declared recovery policy. Zero herbs and zero coins indicates a partial exchange. Ten coins after a second reload indicates that recovery can apply the reward twice. Include dialogue progress in the observation if it determines whether the player can attempt the exchange again.
+Specify whether an interrupted exchange should roll back or finish committing. Check dialogue progress as well if it controls eligibility for another exchange.
+
+| Herbs | Coins | Gate | Diagnosis |
+| --- | --- | --- | --- |
+| 1 | 0 | Locked | Rolled back. A new exchange is allowed. |
+| 0 | 5 | Open | Committed. A retry must leave the balance unchanged. |
+| 0 | 0 | Locked | Partial write. The herb was removed without granting the reward. |
+| 0 | 10 | Open | Duplicate credit for the same exchange. |
 
 1. Save before the exchange and inspect the inventory, reward balance and gate. Choose an operation ID for this exchange that survives a reload.
 2. Repeat from the same save and interrupt before the debit, between debit and credit, and after both writes. Record the last acknowledged operation and the state recovered in a fresh process.

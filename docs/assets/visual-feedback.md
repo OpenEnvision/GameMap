@@ -1,30 +1,57 @@
-# Designing a visual feedback experiment
+# Measure frame selection and visual diagnosis
 
-In the GothicVania Codex Demo, the creator describes using browser tests to find a floating enemy and trace the fault to gravity. A single frame of an enemy above the floor could equally depict a jump. If the task is to detect a physics defect, specify the interval the reviewer needs to see: spawn, expected landing and movement afterwards. [Creator's development account](https://github.com/acatovic/gothicvania-codex-demo#implement---evaluate-cycle-is-the-key)
+A character above the floor could be jumping or stuck in midair. In the [GothicVania development notes](https://github.com/acatovic/gothicvania-codex-demo#implement---evaluate-cycle-is-the-key), the creator traced a floating enemy to gravity settings. Use the expected landing to test whether a reviewer saw enough of the motion to diagnose the fault.
 
-Start with recordings of both ordinary jumps and the fault. Annotate the landing interval on each full recording before running the selector. Compare uniform sampling with the proposed policy on the same recordings, at the same budget. Include every crop or follow-up frame the policy requested. Hide the policy identity from the reviewer.
-
-Report separately how many faulty clips the selector covered with relevant frames, how often the reviewer correctly diagnosed the covered faults, and how often ordinary jumps were called faulty. Retain a category for insufficient evidence. A selector can retrieve the correct moment yet omit the approach needed to interpret it. Evaluate on held-out recordings after settling the budget and scoring rule.
+1. Record ordinary jumps and faulty motion. Mark the expected landing interval on each complete recording before selecting frames.
+2. Compare uniform sampling and the candidate policy on identical clips. Count every inspected frame and crop against the same budget.
+3. Hide the method names. Ask reviewers to classify each event as a normal jump, a fault or insufficient evidence. Reserve separate clips for final evaluation.
 
 ## Choose the intervention before choosing the score
 
-| Question | Relevant mechanism | Evidence that must remain separate |
+| Measure | Numerator | Denominator |
 | --- | --- | --- |
-| Which moments support an interaction judgment? | Rubric-directed replay positions; bug-frame retrieval | Frame-selection support versus correct verdict; selected frame versus full event interval |
-| Where should the agent look? | High-resolution crop search and coordinate memory | Predicted region versus authoritative object identity; crop-local versus source coordinates |
-| What can fit in context? | Hierarchical selection, learned token compression, compact investigation memory | Omitted evidence versus absence of a defect; black-box context policy versus changed model internals |
-| Is a strange motion actually a defect? | Game-aware context, alternative-explanation debate, temporal grouping | Inferred rules versus project specifications; model confidence versus calibrated accuracy |
-| Which generated asset should be kept? | Retrieval ranking, first-acceptable validation, iterative scene criticism | Appearance versus geometry/material/runtime validity; more candidates versus a better selector |
+| Event coverage | Faulty clips with selected frames in the annotated interval | All faulty clips |
+| Diagnosis given coverage | Covered faults correctly identified | All covered faults |
+| False alarms | Normal jumps classified as faults | All normal jumps |
+
+Report inconclusive cases separately. If no faulty clip was covered, diagnosis given coverage is undefined. Inspect missed events before adjusting the reviewer. A frame at landing time may still omit the approach needed to interpret it.
+
+For a crop experiment, retain original image coordinates. For context compression, log the omitted frames. For asset selection, keep the candidate count fixed so that a larger pool cannot explain an improvement.
+
+## Audit a four-frame review
+
+Use five 60-frame clips numbered from 0 to 59, with one landing event per clip. Give the reviewer frames 0, 20, 40 and 59 at the same resolution. Keep the reference labels and landing intervals hidden. The following invented decisions illustrate how to score a run. The intervals include both endpoints.
+
+| Clip | Reference | Landing interval | Frame inside interval | Review |
+| --- | --- | --- | --- | --- |
+| A | Floating | 19–22 | 20 | Fault |
+| B | Floating | 31–34 | None | Normal |
+| C | Floating | 40–42 | 40 | Insufficient evidence |
+| D | Normal | 18–21 | 20 | Fault |
+| E | Normal | 43–46 | None | Normal |
+
+Coverage is 2/3, diagnosis given coverage is 1/2 and the false alarm rate is 1/2. There is one inconclusive decision in five clips. Keep C in the denominator for diagnosis. Dropping it would make a single correct decision look like perfect performance. Only one of the three faults was found overall.
+
+For B, first verify that the [recorded frames have the expected timing](visual-evidence.md). For C and D, check whether the reviewer could see the approach, the floor and the moment after landing. A single image can show a gap under the feet without revealing its duration.
+
+Try a second four-frame policy that uses a recorded jump input and the design's expected flight time to predict landing. Take one frame near takeoff and three around the predicted landing. Keep the annotated intervals private and count duplicate requests against the budget. The [A2Z GameSpec-Bench authors](https://arxiv.org/html/2609.39564v1) describe using input traces to retrieve frames. The five-clip worksheet tests the scoring logic only. Compare the two policies on fresh clips with different jump heights and terrain.
 
 ## 1. A2Z GameSpec-Bench: trace-guided frame retrieval
 
-**Paper-described interface.** A selector receives a visual rubric, executed input trace with render timestamps, and observation budget. It requests replay positions/intervals; a deterministic resolver returns recorded frames. The final judge receives frames and rubric, producing item scores, rationales and cited frame IDs. In its matched-budget experiment, requests resolve to the first captured frame at or after the requested timestamp, subsequent requests can use observed frames, and every inspected frame counts toward the budget.
+The selector receives scoring criteria, input events with rendering timestamps and a frame budget. A request returns the first recorded frame at or after the requested time. Each inspected frame consumes part of the budget. The reviewer scores each criterion and cites the frames supporting the decision.
 
-**Reported finding and qualification.** Across 244 replays from 50 generated Small games, adaptive selection won 60.5% of the 1,159 preference-bearing item comparisons. Among all 4,102 comparisons, 17.1% favored adaptive, 11.2% uniform, 69.4% were equivalent and 2.3% insufficient. This is model-audited rationale support, not correctness against reference labels. Method names were masked but paths retained source-directory names. [Paper v1, §§D.2 and G.3](https://arxiv.org/html/2609.39564v1)
+The [paper, sections D.2 and G.3](https://arxiv.org/html/2609.39564v1) reports 244 replays from 50 games in the Small category. The percentages depend on which comparisons enter the denominator.
 
-**Availability and terms.** The [official repository](https://github.com/krafton-ai/a2z-gamespec-bench) explicitly says code is forthcoming; its inspected tree has documentation/assets rather than a released evaluator. Do not repeat the abstract’s broader availability claim as proof of an executable selector. Original repository code/GDDs/contracts are MIT, third-party materials retain their own terms. The [dataset card](https://huggingface.co/datasets/KRAFTON/A2Z-GameSpec-Bench) releases 100 GDD/contract/scenario tasks, all in `test`; Small/Big are size categories, not train/test partitions. It specifies Phaser 4.1, TypeScript and Vite.
+| Comparisons | Reported preference |
+| --- | --- |
+| 1,159 with a preferred method | Adaptive selection won 60.5%. |
+| All 4,102 comparisons | Adaptive 17.1%, uniform 11.2%, equivalent 69.4%, insufficient evidence 2.3%. |
 
-**Proposed GameMap adaptation, unimplemented.** Use this first for brief UI feedback and action-triggered transitions. Baseline: uniformly spaced original-resolution frames from the *same recording*. Candidate: trace-guided frames, matched by total inspected pixels/frames, including exploratory retrievals. Measure annotated transition coverage and unsupported verdicts. Input events are not proof of rendered outcomes. Keep evaluator-only requirements out of agent context.
+These results measure how well the selected frames supported the explanations in a model review. They do not measure accuracy against reference labels. The review masked method names but retained source directory names in file paths.
+
+The [repository](https://github.com/krafton-ai/a2z-gamespec-bench) contained documentation and assets at review time, with evaluator code listed as forthcoming. The repository’s original code, design documents and contracts use MIT. Third-party materials have separate terms. The [dataset card](https://huggingface.co/datasets/KRAFTON/A2Z-GameSpec-Bench) lists 100 tasks using Phaser 4.1, TypeScript and Vite. All belong to the `test` split. Small and Big describe game size.
+
+**Suggested comparison, not yet implemented.** Mark a brief UI transition in a full recording. Compare uniform sampling and trace-guided retrieval at the same frame and pixel budgets, including exploratory requests. Count missed transitions and unsupported decisions. Withhold review criteria from the acting agent.
 
 ## 2. V* / SEAL: guided crops plus visual working memory
 

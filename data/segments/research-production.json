@@ -1,30 +1,5 @@
 [
   {
-    "id": "xbox-accessibility-guidelines",
-    "name": "Xbox Accessibility Guidelines",
-    "category": "testing",
-    "type": "docs",
-    "collection": "learning",
-    "summary": "Game-specific accessibility guidance for designers, developers and test teams.",
-    "detail": "The guidelines cover accessible game experiences and provide criteria for review. They are best-practice guidance, not a legal compliance checklist or certification. Automated scans alone cannot replace manual assessment and testing with disabled players.",
-    "url": "https://learn.microsoft.com/en-us/xbox/accessibility/guidelines",
-    "tags": [
-      "Accessibility",
-      "QA",
-      "Guidelines"
-    ],
-    "stages": [
-      "plan",
-      "test"
-    ],
-    "dimensions": [
-      "2d",
-      "3d",
-      "world"
-    ],
-    "verified": "2026-10-18"
-  },
-  {
     "id": "fastnoise-lite",
     "name": "FastNoise Lite",
     "category": "engines",
@@ -49,28 +24,33 @@
     "verified": "2026-10-18"
   },
   {
-    "id": "playwright-test",
-    "name": "Playwright Test",
-    "category": "testing",
-    "type": "tool",
-    "collection": "tools",
-    "summary": "Browser testing with DOM actions, assertions and screenshot comparisons.",
-    "detail": "Screenshot assertions wait for two matching captures before comparison, but stable pixels do not prove application readiness. Record browser, fonts, viewport and capture options: animation disabling, masks and styles can alter evidence. DOM access is a different observation surface from screenshot-only control or Playwright MCP.",
-    "url": "https://playwright.dev/docs/test-snapshots",
+    "id": "swe-game",
+    "name": "SWE-Game",
+    "category": "production",
+    "type": "benchmark",
+    "collection": "research",
+    "summary": "Build, complete, repair or port a game, then score the project against a playable reference.",
+    "detail": "Release v1.0.0 packages 246 tasks based on 41 reference Godot games. Download task briefs, projects, assets and recordings from the dataset. The Linux runner checks behavior in Godot 4.5.1. Porting tasks require licensed Unity 6000.3.23f1. Visual scoring uses a separate model. The paper reports 247 tasks, including one additional repair case.",
+    "url": "https://github.com/Charly-chan/SWE-Game",
     "links": [
       {
-        "label": "Actionability",
-        "url": "https://playwright.dev/docs/actionability"
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2609.33678"
       },
       {
-        "label": "Screenshot assertion API",
-        "url": "https://playwright.dev/docs/api/class-pageassertions"
+        "label": "Task packages and reference projects",
+        "url": "https://huggingface.co/datasets/Charly-chan/SWE-Game"
+      },
+      {
+        "label": "Task protocol",
+        "url": "https://github.com/Charly-chan/SWE-Game/blob/main/docs/tasks.md"
       }
     ],
     "tags": [
-      "Browser testing",
-      "Visual regression",
-      "DOM"
+      "Godot",
+      "Unity",
+      "Game development",
+      "Benchmark"
     ],
     "stages": [
       "code",
@@ -78,9 +58,115 @@
     ],
     "dimensions": [
       "2d",
-      "3d",
-      "world"
+      "3d"
     ],
-    "verified": "2026-10-18"
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "pcgrl",
+    "name": "PCGRL",
+    "category": "production",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Train an agent to edit a tile map and reward it for meeting a level-design goal, such as producing a solvable Sokoban puzzle.",
+    "detail": "The authors’ Gym interface v0.4.0 pairs level goals with three ways to place tiles. Its Python examples let you change map dimensions, render edits and compare objectives such as connectivity and solution length. The release includes training scripts and saved policies. Some original policies require Python 3.5 to load.",
+    "url": "https://github.com/amidos2006/gym-pcgrl",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://doi.org/10.1609/aiide.v16i1.7416"
+      },
+      {
+        "label": "Level goals and tile sets",
+        "url": "https://github.com/amidos2006/gym-pcgrl#supported-problems"
+      }
+    ],
+    "tags": [
+      "Procedural generation",
+      "Tile maps",
+      "Level design",
+      "Reinforcement learning"
+    ],
+    "stages": [
+      "plan",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2020,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "puzzlejax",
+    "name": "PuzzleJAX",
+    "category": "production",
+    "type": "benchmark",
+    "collection": "research",
+    "summary": "Playtest custom PuzzleScript rules and check solver traces against the original puzzle engine.",
+    "detail": "Place a game in the custom_games folder to play it from Python. The Node.js search saves action sequences and final states. A separate validator checks them against the JAX implementation, which supports a subset of PuzzleScript. The current setup calls for Python 3.13. Collecting games from the online archive also requires a GitHub token.",
+    "url": "https://github.com/smearle/script-doctor",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2508.16821"
+      },
+      {
+        "label": "Playtesting and search",
+        "url": "https://github.com/smearle/script-doctor#readme"
+      }
+    ],
+    "tags": [
+      "PuzzleScript",
+      "Game rules",
+      "Solvability",
+      "Puzzle design"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2025,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "shapeassembly",
+    "name": "ShapeAssembly",
+    "category": "3d",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Edit a furniture model as a program of connected cuboid parts, then export the resulting geometry as an OBJ mesh.",
+    "detail": "The Python executor converts an example chair program to OBJ. Edit dimensions or attachment points to produce variants. The repository includes part programs and trained models for chairs, tables and storage furniture. The meshes represent structural proxies. Materials, detailed surfaces and game-engine setup are separate production steps.",
+    "url": "https://github.com/rkjones4/ShapeAssembly",
+    "links": [
+      {
+        "label": "Author project page",
+        "url": "https://rkjones4.github.io/shapeAssembly.html"
+      },
+      {
+        "label": "Paper",
+        "url": "https://rkjones4.github.io/pdf/shapeAssembly.pdf"
+      }
+    ],
+    "tags": [
+      "Procedural modeling",
+      "Editable geometry",
+      "3D assets",
+      "OBJ"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2020,
+    "verified": "2026-12-03"
   }
 ]

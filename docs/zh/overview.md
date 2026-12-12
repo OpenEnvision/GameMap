@@ -6,9 +6,9 @@
 
 **OpenEnvision X Tencent · AI 游戏开发**
 
-收录可研究的游戏案例、项目里用得上的制作指南，以及评估游戏 AI 的原始资料。
+收录 AI 游戏、开发工具、研究论文与项目原始资料。
 
-[网站](https://openenvision.org/GameMap/) · [资源目录](reference/catalog.md) · [文档](https://openenvision.github.io/GameMap/docs/zh/) · [中文指南](guides/reading-guide.md) · [贡献指南](contributing.md)
+[网站](https://openenvision.org/GameMap/) · [资源目录](reference/catalog.md) · [游戏](https://openenvision.github.io/GameMap/zh/examples/) · [论文](https://openenvision.github.io/GameMap/zh/papers/)
 
 </div>
 
@@ -59,7 +59,7 @@ AI 辅助游戏开发涉及多种分散在不同载体中的资料：面向游�
 GameMap 是：
 
 - 一份经过人工审阅、直连一手来源的图谱，覆盖 AI 游戏开发工具、可玩游戏案例、研究论文、测试资源与工程指南。
-- 一个基于 Fumadocs、React Router、TypeScript 和 Vite 构建的中英双语静态文档与发现站点，内置浏览器端全文检索。
+- 一个基于 Fumadocs、React Router、TypeScript 和 Vite 构建的中英双语游戏与资源目录，内置浏览器端全文检索。
 - 一套 Git 驱动的静态发布管线，搭配可选的零服务器 Supabase 直连社区能力（评分、评论、举报与投稿）。
 - 一份强调证据边界的参考资料，明确区分一手来源核查与本地复现，以及可玩构建与录屏视频。
 
@@ -80,16 +80,14 @@ GameMap 不是：
 
 | 分类 | 范围 | 指南 |
 | --- | --- | --- |
-| `agents` | 智能体与引擎桥接：编码智能体、技能、MCP 服务器与编辑器控制闭环。 | [智能体、技能与 MCP](ecosystem/agents.md) |
+| `agents` | 能读取、修改游戏项目的编程代理及相关工作流。 | [编程代理](ecosystem/agents.md) |
+| `engine-mcp` | 将编程客户端连接到游戏引擎，用于编辑场景、获取运行反馈的 MCP 服务。 | [引擎操作](production/engine-operations.md) |
 | `engines` | 引擎与渲染：游戏引擎、渲染库与引擎集成。 | [游戏引擎](ecosystem/engines.md) |
 | `2d` | 2D 美术与精灵：图像、精灵、图块集及相关资产工作流。 | [2D 与 3D 开发](ecosystem/2d-3d-development.md) |
 | `3d` | 3D 资产与动画：模型、场景、骨骼绑定与角色动作。 | [2D 与 3D 开发](ecosystem/2d-3d-development.md) |
 | `audio` | 音频与语音：音乐、音效、对白与语音资产。 | [生产研究总览](production/overview.md) |
 | `production` | 游戏创作与设计：生成的游戏项目、规则、玩法与关卡设计。 | [生产研究总览](production/overview.md) |
-| `runtime` | 运行时 AI 与 NPC：对话角色与游戏内 AI 行为。 | [生产研究总览](production/overview.md) |
-| `testing` | 测试与质量保障：游戏测试、无障碍评审与评估工作流。 | [测试参考库](reference/testing-library.md) |
 | `publishing` | 发行：商店、游戏分发与发布工作流。 | [生产研究总览](production/overview.md) |
-| `world` | 世界模型：学习型模拟、基于代码的状态、神经渲染与交互世界。 | [世界模型](ecosystem/world-models.md) |
 
 三个集合为 `tools`（工具与平台）、`learning`（指南与示例）和 `research`（研究与基准）。论文和研究原型归入 `research`。稳定的 `2d` 与 `3d` 分类 ID 描述资产工作，`dimensions` 独立记录资源是否适用于 2D 或 3D 游戏。
 
@@ -119,7 +117,7 @@ GameMap 不是：
 | 许可与来源清晰度 | 代码、模型权重、数据集与第三方媒体是否作为各自独立的复用边界跟踪，并链接到上游条款？ |
 | 分类契合度 | 条目是否准确映射到规范分类、阶段、维度与稳定的 `kind:id` 标识，而不通过重复录入虚增数量？ |
 
-研究候选不会被静默提升为精选资源或已核验的可玩案例，普通引擎基础项目也不会被标注为 AI 创作游戏。完整字段规范与证据细则见[贡献指南](contributing.md)。
+研究候选不会被静默提升为精选资源或已核验的可玩案例，普通引擎基础项目也不会被标注为 AI 创作游戏。
 
 <a name="information-architecture"></a>
 
@@ -138,18 +136,17 @@ GameMap 不是：
 | `/agents/` | 编码智能体、MCP 集成与游戏开发技能工具包。 |
 | `/testing/` | 测试起步项目、环境、素材包与评估参考。 |
 | `/research/` | 保留完整候选成员与审阅状态的仓库研究台账。 |
-| `/docs/` | 预渲染的 Fumadocs 指南、工程笔记、目录参考与来源署名。 |
 
 ### 仓库目录结构
 
 | 路径 | 职责与归属 |
 | --- | --- |
 | `data/segments/` | 检入 Git 的分片 JSON 数据，涵盖资源、论文、Three.js 游戏、Game Jam 台账、媒体与仓库研究。 |
-| `docs/` | 长篇英文指南（`docs/`）、完整中文译文（`docs/zh/`）以及关卡设计技能包（`docs/skills/`）。 |
+| `docs/` | 仓库内归档的英文指南（`docs/`）、中文译文（`docs/zh/`）和关卡设计技能包（`docs/skills/`）。网站构建时不发布此目录。 |
 | `website/app/` | React Router 路由、界面组件、社区客户端模块与样式。 |
 | `website/content/` | Zod 运行时契约（`contracts.ts`）、数据模型、注册表、站点路由、分类法与国际化覆盖层。 |
 | `website/src/data/` | 供静态构建使用的类型化目录模块与精选录屏数据。 |
-| `website/public/` | 品牌标志、原始标志、实机截图、页面封面、技能归档包与公开下载文件。 |
+| `website/public/` | 品牌标志、原始标志、实机截图、页面封面与公开 JSON 数据。 |
 | `scripts/` | 构建生成器（`build/`）、校验器（`check/`）、共享目录库（`lib/`）与 Supabase 直连 SQL 助手（`community-direct.mjs`）。 |
 | `supabase/direct-mode/` | 可选的零服务器 Supabase 直连社区 SQL 模式与 RPC 配置。 |
 
@@ -178,8 +175,6 @@ GameMap 不是：
 }
 ```
 
-权威模式定义、渲染覆盖保证、一对多录屏模型与双语指纹校验规则见[内容模型与覆盖契约](project/content-model.md)。
-
 <a name="local-development"></a>
 
 ## 本地开发
@@ -199,7 +194,7 @@ npm run check:build
 npm run preview
 ```
 
-公共网站使用 Fumadocs、React Router、TypeScript 和 Vite 静态预渲染。完整构建与预览说明见[开发与部署](project/deployment.md)。
+公共网站使用 Fumadocs、React Router、TypeScript 和 Vite 静态预渲染。
 
 运行 `npm run package:source` 可从当前工作树（含本地修改）打包生成 `build/GameMap-source.zip`。打包需要 Git 和 Python 3.9 或更高版本，并遵循项目的 `.gitignore` 规则。如需写入其他磁盘路径，可通过 `npm run package:source -- /path/to/GameMap-source.zip` 指定输出位置。
 
@@ -211,7 +206,7 @@ GameMap 通过 `.github/workflows/deploy-pages.yml` 直接部署到 **GitHub Pag
 
 | 模式 | 配置方式 | 能力 |
 | --- | --- | --- |
-| 纯静态 GitHub Pages | 默认 `npm run build` | 中英双语预渲染站点、离线搜索、可下载 JSON/Markdown 目录，零后端。 |
+| 纯静态 GitHub Pages | 默认 `npm run build` | 中英双语预渲染站点、离线搜索、可下载 JSON 目录，零后端。 |
 | 零服务器混合社区模式 | `npm run build:community-direct` + `supabase/direct-mode/enable-supabase-direct.sql` | 借助 Supabase Cloud 启用邮箱/GitHub 登录、五星评分、评论、举报、截图投稿与浏览器端审核。 |
 
 GitHub 仓库的 Pages 发布设置路径：
@@ -220,7 +215,7 @@ GitHub 仓库的 Pages 发布设置路径：
 Settings -> Pages -> Build and deployment -> Source -> GitHub Actions
 ```
 
-Supabase 直连模式 SQL 生成（`npm run community:direct-sql`）与可选 GitHub Actions 仓库变量（`GAMEMAP_SUPABASE_URL`、`GAMEMAP_SUPABASE_PUBLISHABLE_KEY`）见[开发与部署](project/deployment.md)。
+使用 `npm run community:direct-sql` 生成 Supabase 直连模式的 SQL。可选的 GitHub Actions 仓库变量包括 `GAMEMAP_SUPABASE_URL`、`GAMEMAP_SUPABASE_PUBLISHABLE_KEY`。
 
 <a name="quality-assurance"></a>
 
@@ -230,10 +225,10 @@ Supabase 直连模式 SQL 生成（`npm run community:direct-sql`）与可选 Gi
 
 | 命令 | 用途 |
 | --- | --- |
-| `node scripts/build/generate.mjs` | 同步生成 `docs/reference/catalog.md`、`data/resources.json`、`website/src/data/resources.json` 与公开下载文件。 |
+| `node scripts/build/generate.mjs` | 同步生成 `docs/reference/catalog.md`、`data/resources.json`、`website/src/data/resources.json` 与公开 JSON 数据。 |
 | `npm run check` | 校验源数据模式、媒体引用、双语译文一致性与 Prettier 格式。 |
 | `npm run check:docs` | 核查正式中英文文档的 AST 结构一致性与 `website/content/i18n/docs.zh.sources.json` 中经审阅的翻译指纹。 |
-| `npm run build` | 准备 Markdown 文章、检查 TypeScript、预渲染全部中英文路由并组装 `dist/`。 |
+| `npm run build` | 生成路由清单、检查 TypeScript、预渲染全部中英文路由并组装 `dist/`。 |
 | `npm run check:build` | 核查构建后 HTML 覆盖率、站内链接与资源、本地化路由、离线搜索索引、`404.html` 及第三方许可声明。 |
 
 这些自动化校验验证内部一致性、译文完整性与渲染覆盖率，不会安装、训练或执行第三方游戏仓库。

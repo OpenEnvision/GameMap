@@ -289,5 +289,891 @@
     ],
     "year": 2024,
     "verified": "2026-10-19"
+  },
+  {
+    "id": "pixelorama",
+    "name": "Pixelorama",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Draw pixel sprites and animate a character one frame at a time.",
+    "detail": "Keep idle and run cycles in separate frame tags. Export a sprite sheet, then set the same frame size and playback speed in your game so the loop matches the editor preview.",
+    "url": "https://github.com/Orama-Interactive/Pixelorama",
+    "tags": [
+      "Pixel art",
+      "Frame animation",
+      "Sprite sheets",
+      "Open source"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03",
+    "links": [
+      {
+        "label": "Product website",
+        "url": "https://pixelorama.org/"
+      }
+    ]
+  },
+  {
+    "id": "ldtk",
+    "name": "LDtk",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Build tile-based levels with auto-tiling rules and typed game entities.",
+    "detail": "Paint a collision grid, let rules choose the visible terrain tiles, then add spawn points and triggers as entities. The exported JSON keeps the level layout and gameplay properties together for the engine importer.",
+    "url": "https://ldtk.io/",
+    "tags": [
+      "Tilemaps",
+      "Level editor",
+      "Auto-tiles",
+      "JSON"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "texturepacker",
+    "name": "TexturePacker",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Pack individual sprites into a texture atlas with frame data for the target engine.",
+    "detail": "Import a folder of animation frames and choose the format your engine expects. Publish the packed texture and its data file together so the loader can find trimmed or rotated sprites by name.",
+    "url": "https://www.codeandweb.com/texturepacker",
+    "tags": [
+      "Sprite sheets",
+      "Texture atlases",
+      "Packing"
+    ],
+    "stages": [
+      "assets",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03",
+    "links": [
+      {
+        "label": "Texture atlas settings",
+        "url": "https://www.codeandweb.com/texturepacker/documentation/texture-settings"
+      }
+    ]
+  },
+  {
+    "id": "rive",
+    "name": "Rive",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Animate HUDs and menus with vector artwork and state machines driven by game data.",
+    "detail": "Build a health bar with normal and low-health states in the Rive editor. Export the .riv file and bind its state to game data with the Rive runtime for your engine.",
+    "url": "https://rive.app/game-ui",
+    "tags": [
+      "Vector animation",
+      "State machines",
+      "HUD",
+      "Game UI"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03",
+    "links": [
+      {
+        "label": "Unity runtime",
+        "url": "https://rive.app/docs/game-runtimes/unity/unity"
+      },
+      {
+        "label": "Unreal Engine runtime",
+        "url": "https://rive.app/docs/game-runtimes/unreal/unreal"
+      }
+    ]
+  },
+  {
+    "id": "krita",
+    "name": "Krita",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Paint hand-drawn backgrounds, effects and character frames on layered canvases.",
+    "detail": "Separate a platform backdrop into foreground and background layers for parallax, or animate a hit effect frame by frame and render transparent PNGs for your engine.",
+    "url": "https://krita.org/en/",
+    "tags": [
+      "Digital painting",
+      "Hand-drawn animation",
+      "Image sequences",
+      "Open source"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03",
+    "links": [
+      {
+        "label": "Render animation",
+        "url": "https://docs.krita.org/en/reference_manual/render_animation.html"
+      }
+    ]
+  },
+  {
+    "id": "accurig",
+    "name": "ActorCore AccuRIG",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Fit a skeleton to a humanoid mesh and preview deformation before exporting it.",
+    "detail": "Place and adjust joint markers on your character, check how shoulders and fingers bend in a test pose, then export a rigged FBX for animation work in the target engine.",
+    "url": "https://actorcore.reallusion.com/auto-rig/accurig",
+    "tags": [
+      "Character rigging",
+      "Skeletons",
+      "Skinning",
+      "FBX"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03",
+    "links": [
+      {
+        "label": "Rigging and export workflow",
+        "url": "https://www.reallusion.com/auto-rig/accurig/"
+      }
+    ]
+  },
+  {
+    "id": "cascadeur",
+    "name": "Cascadeur",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Author character keyframes and clean up motion capture with physics-assisted tools.",
+    "detail": "Pose a character at takeoff and landing, then inspect the center-of-mass trajectory and contacts with the ground. Use the revised animation in the game and check its timing against the character controller.",
+    "url": "https://cascadeur.com/",
+    "tags": [
+      "Character animation",
+      "Keyframes",
+      "Mocap cleanup",
+      "Physics"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "material-maker",
+    "name": "Material Maker",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Build tileable PBR materials from a node graph and export maps for a game engine.",
+    "detail": "Use one pattern to drive the color, surface relief and roughness of a floor tile. Export the maps with the preset for Godot, Unity or Unreal and inspect the surface under your level lighting.",
+    "url": "https://www.materialmaker.org/",
+    "tags": [
+      "Procedural materials",
+      "PBR",
+      "Node graph",
+      "Open source"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03",
+    "links": [
+      {
+        "label": "Source repository",
+        "url": "https://github.com/RodZill4/material-maker"
+      }
+    ]
+  },
+  {
+    "id": "meshlab",
+    "name": "MeshLab",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Clean up scanned or generated geometry and simplify a mesh for delivery.",
+    "detail": "Inspect an imported prop for duplicate faces or stray geometry, then make a lower-poly copy. Compare its silhouette and normals with the source before importing it into a game scene.",
+    "url": "https://www.meshlab.net/",
+    "tags": [
+      "Mesh cleanup",
+      "Decimation",
+      "Geometry",
+      "Open source"
+    ],
+    "stages": [
+      "assets",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03",
+    "links": [
+      {
+        "label": "Source repository",
+        "url": "https://github.com/cnr-isti-vclab/meshlab"
+      }
+    ]
+  },
+  {
+    "id": "substance-painter",
+    "name": "Adobe Substance 3D Painter",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Bake mesh maps and paint PBR textures directly on a game prop or character.",
+    "detail": "Bake the mesh maps for a UV-unwrapped prop, add layers for painted metal and edge wear, then export the texture set with a preset matching your engine's material inputs.",
+    "url": "https://www.adobe.com/products/substance3d/apps/painter.html",
+    "tags": [
+      "Texture painting",
+      "PBR",
+      "Mesh maps",
+      "Baking"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "phaser-texturepacker-walk-cycle",
+    "name": "Phaser 4 · Pack a walk cycle",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Pack the supplied character frames into a sprite atlas and play a walk cycle in Phaser 4.",
+    "detail": "The example project includes the city scene and individual character frames. Load the sprites folder into TexturePacker, publish the Phaser atlas image and JSON, then use the frame names to assemble the walk cycle. Compare your result with the running preview embedded in the guide.",
+    "url": "https://www.codeandweb.com/texturepacker/tutorials/how-to-create-sprite-sheets-for-phaser",
+    "links": [
+      {
+        "label": "Source repository",
+        "url": "https://github.com/CodeAndWeb/phaser-sprite-sheet-example"
+      }
+    ],
+    "tags": [
+      "Phaser 4",
+      "TexturePacker",
+      "Sprite sheets",
+      "Frame animation"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-blender-gltf-import",
+    "name": "Godot 4.5 · Import an animated GLB",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Export a Blender scene as a glTF 2.0 binary and inspect the imported scene in Godot 4.5.",
+    "detail": "Start with a mesh and a keyed transform in Blender. Export a .glb, place it in the Godot project and preview its animation. For comparison, import Khronos’s BoxAnimated sample. Its inner box rises, flips and sinks, making a missing rotation or translation channel easy to spot.",
+    "url": "https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html",
+    "links": [
+      {
+        "label": "BoxAnimated sample asset",
+        "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BoxAnimated"
+      }
+    ],
+    "tags": [
+      "Godot 4.5",
+      "Blender",
+      "glTF 2.0",
+      "Animation import"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "threejs-skeletal-animation-blending",
+    "name": "Three.js · Blend character animations",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Use the live controls to crossfade a skinned character between idle, walk and run.",
+    "detail": "The r187 example loads Soldier.glb, creates an AnimationMixer and assigns three actions to the same skeleton. Switch from walk to run, then change the blend duration or weights and watch the stride through the transition.",
+    "url": "https://threejs.org/examples/webgl_animation_skinning_blending.html",
+    "links": [
+      {
+        "label": "Source code (r187)",
+        "url": "https://github.com/mrdoob/three.js/blob/r187/examples/webgl_animation_skinning_blending.html"
+      },
+      {
+        "label": "Sample asset (r187)",
+        "url": "https://github.com/mrdoob/three.js/blob/r187/examples/models/gltf/Soldier.glb"
+      }
+    ],
+    "tags": [
+      "Three.js r187",
+      "glTF",
+      "Skeletal animation",
+      "Crossfading"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "fmod-unity-kart-engine-audio",
+    "name": "FMOD · Drive kart audio with RPM",
+    "category": "audio",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Make a kart engine respond to acceleration by sending a live RPM parameter from Unity to FMOD.",
+    "detail": "The FMOD 2.03 tutorial uses Unity 2021.3 or earlier, the Karting Microgame template and the FMOD Studio examples project. Build the sound bank, attach the engine event and listen at a fixed RPM. Then connect the kart’s speed to the parameter and drive a lap to hear the engine change.",
+    "url": "https://www.fmod.com/docs/2.03/unity/integration-tutorial.html",
+    "links": [
+      {
+        "label": "Karting Microgame project",
+        "url": "https://assetstore.unity.com/packages/templates/packs/karting-microgame-3d-sample-project-150956"
+      }
+    ],
+    "tags": [
+      "FMOD 2.03",
+      "Unity 2021.3",
+      "Interactive audio",
+      "RPM"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "aseprite-batch-sprite-atlas",
+    "name": "Aseprite · Batch-export a pixel atlas",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Pack pixel animation frames into a PNG and write their frame rectangles and timing into JSON.",
+    "detail": "Start with an animated Aseprite file. The command-line examples combine batch mode, sheet packing and data export. Inspect the JSON beside the image to locate a frame and check its duration. Include frame tags when the engine needs named animation ranges.",
+    "url": "https://aseprite.org/docs/cli/#data",
+    "links": [
+      {
+        "label": "Sprite sheet examples",
+        "url": "https://aseprite.org/docs/sprite-sheet/"
+      }
+    ],
+    "tags": [
+      "Pixel art",
+      "Sprite sheets",
+      "JSON",
+      "Batch export"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "krita-handdrawn-walk-cycle",
+    "name": "Krita · Draw a walk cycle frame by frame",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Draw contact and passing poses, then use onion skins to fill in the steps between them.",
+    "detail": "The Krita 5.3 manual starts with a blank canvas and a character sketch. Time the keyframes, keep the arms on their own animated layer and play the loop to spot a sliding foot. Render the finished frames as a numbered PNG sequence for a game artist or engine importer.",
+    "url": "https://docs.krita.org/en/user_manual/animation.html",
+    "links": [
+      {
+        "label": "Render an image sequence",
+        "url": "https://docs.krita.org/en/reference_manual/render_animation.html"
+      }
+    ],
+    "tags": [
+      "Krita 5.3",
+      "Hand-drawn animation",
+      "Onion skinning",
+      "PNG sequence"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "tiled-tile-collision-shapes",
+    "name": "Tiled · Draw collision shapes on tiles",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Author reusable collision geometry on tiles for walls, floors and slopes.",
+    "detail": "Open a tileset in Tiled 1.12 and use the Tile Collision Editor to draw shapes on individual tiles. Add a property to a shape, then enable the collision overlay in the map view to inspect the result wherever you paint the tile. The JSON format documents how to read the exported object group.",
+    "url": "https://doc.mapeditor.org/en/stable/manual/editing-tilesets/#tile-collision-editor",
+    "links": [
+      {
+        "label": "Tiled JSON tile objects",
+        "url": "https://doc.mapeditor.org/en/stable/reference/json-map-format/#tile-definition"
+      }
+    ],
+    "tags": [
+      "Tiled 1.12",
+      "Tilesets",
+      "Collision shapes",
+      "JSON"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "spine-mix-and-match-avatar",
+    "name": "Spine · Assemble a modular avatar",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Dress one animated skeleton with separate skins for hair, clothes and accessories.",
+    "detail": "Download Esoteric Software’s Mix and Match example for your Spine Professional editor version. Pin individual skins in the Skins view and play the animation. Inspect the bag or hair to see which bones and constraints belong to an item and how they follow the shared character.",
+    "url": "https://esotericsoftware.com/spine-examples-mix-and-match",
+    "links": [
+      {
+        "label": "Working with Spine skins",
+        "url": "https://esotericsoftware.com/spine-skins"
+      }
+    ],
+    "tags": [
+      "Spine Professional",
+      "Character customization",
+      "Skins",
+      "2D rigging"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "rive-unity-interactive-artboard",
+    "name": "Rive · Send pointer input to vector artwork",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Use a Unity sample scene to connect the pointer to listeners inside a Rive artboard.",
+    "detail": "Open the getting-started project in Unity 6000.0.63f1, the editor version recorded by Rive’s sample and select DrawToCameraScene. The scene draws the artboard to a camera and feeds mouse input back to it. Use EventsScene to inspect how the example receives events from the artwork.",
+    "url": "https://github.com/rive-app/rive-unity-examples/tree/main/getting-started",
+    "links": [
+      {
+        "label": "Sample scene descriptions",
+        "url": "https://github.com/rive-app/rive-unity-examples#running-locally"
+      }
+    ],
+    "tags": [
+      "Rive",
+      "Unity 6",
+      "Vector animation",
+      "Pointer input"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-2d-light-occluders",
+    "name": "Godot · Cast shadows from 2D shapes",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Compare how 2D lights and occluder outlines shape shadows in a working scene.",
+    "detail": "Open the browser demo or download the project for Godot 4.7. Inspect the Light2D and LightOccluder2D nodes in the scene, then move a light or edit an occluder polygon in the editor to see how the shadow changes against the background.",
+    "url": "https://store.godotengine.org/asset/godot-foundation/lights-and-shadows-2d-demo/",
+    "links": [
+      {
+        "label": "Play the demo",
+        "url": "https://godotengine.github.io/godot-demo-projects/2d/lights_and_shadows/"
+      }
+    ],
+    "tags": [
+      "Godot 4.7",
+      "2D lighting",
+      "Occluders",
+      "Shadows"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "blender-cycles-normal-bake",
+    "name": "Blender · Bake detail onto a low-poly mesh",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Transfer fine surface detail to a tangent-space normal map for a UV-unwrapped game mesh.",
+    "detail": "The Blender 5.3 Cycles manual describes normal baking from selected objects to the active mesh. Set an image texture as the low-poly target, choose tangent-space normals and bake. Inspect the resulting RGB map and apply it through a Normal Map node to compare the shading.",
+    "url": "https://docs.blender.org/manual/en/5.3/render/cycles/baking.html",
+    "links": [
+      {
+        "label": "Normal Map node",
+        "url": "https://docs.blender.org/manual/en/5.3/render/shader_nodes/displacement/normal_map.html"
+      }
+    ],
+    "tags": [
+      "Blender 5.3",
+      "Cycles",
+      "Normal maps",
+      "Texture baking"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "khronos-gltf-shoe-material-variants",
+    "name": "glTF · Switch materials on one shoe model",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Compare three colorways in a single GLB that shares its mesh and most textures.",
+    "detail": "Open Shopify’s Materials Variants Shoe in the Khronos sample viewer or download the model. Switch between Beach, Midnight and Street. Inspect the glTF 2.0 source to see how KHR_materials_variants maps named choices to materials on a shared mesh.",
+    "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/MaterialsVariantsShoe",
+    "links": [
+      {
+        "label": "Open the model in Sample Viewer",
+        "url": "https://github.khronos.org/glTF-Sample-Viewer-Release/?model=https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/MaterialsVariantsShoe/glTF-Binary/MaterialsVariantsShoe.glb"
+      }
+    ],
+    "tags": [
+      "glTF 2.0",
+      "Material variants",
+      "GLB",
+      "Shared geometry"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-mesh-lod-inspection",
+    "name": "Godot · Inspect mesh levels of detail",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Watch an imported mesh switch to fewer triangles as it gets smaller on screen.",
+    "detail": "Import a 3D scene with mesh LOD generation enabled in Godot 4.7. Use the editor’s wireframe debug view and adjust the threshold in pixels. Compare the silhouette and triangle density on the same object before choosing a setting for the scene.",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/3d/mesh_lod.html",
+    "links": [
+      {
+        "label": "Advanced scene import settings",
+        "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_3d_scenes/advanced_import_settings.html"
+      }
+    ],
+    "tags": [
+      "Godot 4.7",
+      "Mesh LOD",
+      "Wireframe",
+      "Asset import"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-humanoid-retargeting",
+    "name": "Godot · Share animation between humanoid rigs",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Build a bone map so two humanoid skeletons can play the same animation library.",
+    "detail": "Use the advanced import settings in Godot 4.7 to assign a BoneMap and SkeletonProfileHumanoid. Check the rest pose and bone mapping, import the motion as an AnimationLibrary and preview it on the second character. The guide explains how position normalization affects characters of different heights.",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html",
+    "links": [
+      {
+        "label": "Humanoid skeleton profile",
+        "url": "https://docs.godotengine.org/en/stable/classes/class_skeletonprofilehumanoid.html"
+      }
+    ],
+    "tags": [
+      "Godot 4.7",
+      "Humanoid rigs",
+      "Retargeting",
+      "AnimationLibrary"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-niagara-footstep-dust",
+    "name": "Unreal · Time a dust puff to each footstep",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Attach a Niagara particle burst to a running animation at the frame where a foot meets the ground.",
+    "detail": "Epic’s Unreal Engine 5.9 quick start builds a dust material and a Niagara burst for the Third Person template. Tune the spawn, velocity and drag, then place animation notifies at foot contact. Play the character to judge whether the puffs appear at the right time and height.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-for-niagara-effects-in-unreal-engine",
+    "links": [
+      {
+        "label": "Niagara effects overview",
+        "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-visual-effects-in-niagara-for-unreal-engine"
+      }
+    ],
+    "tags": [
+      "Unreal Engine 5.9",
+      "Niagara",
+      "Particles",
+      "Animation notifies"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-vfx-graph-fire-prefab",
+    "name": "Unity · Inspect a fire particle graph",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Drop a working fire prefab into a Unity 6 scene and trace the graph that spawns and renders it.",
+    "detail": "Install Visual Effect Graph and import its Additions samples from Package Manager. Drag the fire prefab into the Hierarchy and open its graph. Compare the fire, smoke and spark prefabs to see how each effect uses different particle behavior. The linked package manual covers version 17.2.",
+    "url": "https://discussions.unity.com/t/getting-started-with-the-vfx-graph-in-unity-6/1617550",
+    "links": [
+      {
+        "label": "Visual Effect Graph 17.2 samples",
+        "url": "https://docs.unity3d.com/Packages/com.unity.visualeffectgraph@17.2/manual/sample-content.html"
+      }
+    ],
+    "tags": [
+      "Unity 6",
+      "VFX Graph 17.2",
+      "Fire",
+      "Particles"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-metasounds-procedural-melody",
+    "name": "Unreal · Generate a melody with MetaSounds",
+    "category": "audio",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Build a playable music graph that picks notes from a scale and synthesizes them.",
+    "detail": "Epic’s Unreal Engine 5.9 lesson starts with a stereo MetaSound Source. Connect the timing and melody sections, map MIDI notes to frequencies and send the result into sine oscillators. Trigger a new melody and listen to how changing the scale or timing affects the phrase.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-procedural-music-with-metasounds",
+    "links": [
+      {
+        "label": "MetaSounds reference",
+        "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-reference-guide-in-unreal-engine"
+      }
+    ],
+    "tags": [
+      "Unreal Engine 5.9",
+      "MetaSounds",
+      "Procedural music",
+      "Synthesis"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-bpm-sync-demo",
+    "name": "Godot · Synchronize a beat to audio playback",
+    "category": "audio",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Compare the audio clock with the system clock while a track plays at a fixed tempo.",
+    "detail": "Run the browser example or download the GDScript project for Godot 4.7. Switch between the two timing methods and compare the visual beat with the track. Inspect the AudioServer calls in the project before adapting the timing to a rhythm-game cue.",
+    "url": "https://store.godotengine.org/asset/godot-foundation/audio-bpm-sync-demo/",
+    "links": [
+      {
+        "label": "Play the BPM synchronization demo",
+        "url": "https://godotengine.github.io/godot-demo-projects/audio/bpm_sync/"
+      }
+    ],
+    "tags": [
+      "Godot 4.7",
+      "BPM",
+      "Audio timing",
+      "GDScript"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "fmod-celeste-live-mix",
+    "name": "FMOD · Explore the original Celeste mix",
+    "category": "audio",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Open the game’s annotated audio project and audition events or adjust them while playing.",
+    "detail": "The FMOD 2.04 manual points to the original project, which requires FMOD Studio 1.10.x and a free account to download. Read Power Up Audio’s event notes and audition the sounds in Studio. Live Update additionally requires a purchased Windows or Mac copy of Celeste. The project has its own EULA.",
+    "url": "https://www.fmod.com/docs/2.04/studio/appendix-a-celeste.html",
+    "links": [
+      {
+        "label": "FMOD project downloads",
+        "url": "https://www.fmod.com/download"
+      }
+    ],
+    "tags": [
+      "FMOD Studio 1.10",
+      "Celeste",
+      "Original project",
+      "Live Update"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "wwise-spatial-audio-gyms",
+    "name": "Wwise · Audition a room’s reverb zone",
+    "category": "audio",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Use an interactive sample room to hear the effect of changing a reverb zone around a room tone.",
+    "detail": "Use the 2024.1 branch of Audiokinetic’s Wwise Gyms. Integrate the Unity project with the matching Wwise version and generate its SoundBanks. Open the Single Collision Reverb Zone with Room Tone gym, move the listener and change the zone parameters to compare the sound.",
+    "url": "https://github.com/audiokinetic/Gyms/blob/main_24.1/Documentation/Gyms/README.md#single-collision-reverb-zone-with-room-tone",
+    "links": [
+      {
+        "label": "Unity gym setup and controls",
+        "url": "https://github.com/audiokinetic/Gyms/blob/main_24.1/Unity/README.md"
+      }
+    ],
+    "tags": [
+      "Wwise 2024.1",
+      "Unity",
+      "Spatial audio",
+      "Reverb zones"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
   }
 ]

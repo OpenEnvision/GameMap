@@ -1,0 +1,368 @@
+[
+  {
+    "id": "unreal-gameplay-framework",
+    "name": "Unreal Engine · Gameplay framework classes",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Find which Unreal Engine class owns a character, enforces match rules or tracks a player’s state.",
+    "detail": "Use Epic’s class overview to decide where a rule or piece of state belongs. It traces the lifetime of the Game Instance and World, separates the Pawn from its Controller, and explains the roles of Game Mode, Game State and Player State. Follow the linked class references when a value must persist across a map change.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-framework-in-unreal-engine",
+    "tags": [
+      "Unreal Engine",
+      "Gameplay framework",
+      "Game Mode",
+      "Player State"
+    ],
+    "stages": [
+      "plan",
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-actor-lifecycle",
+    "name": "Unreal Engine · Actor lifecycle",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Trace an Actor from loading or spawning through initialization, play and cleanup.",
+    "detail": "The flowchart separates Actors loaded from a map, duplicated for Play in Editor and spawned during play. Follow PostLoad or PostActorCreated into initialization and BeginPlay, then locate EndPlay on destruction or level transition. The distinctions help explain why a callback fires through one creation path only.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-actor-lifecycle",
+    "tags": [
+      "Unreal Engine",
+      "Actor lifecycle",
+      "BeginPlay",
+      "EndPlay"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-enhanced-input-contexts",
+    "name": "Unreal Engine · Enhanced Input and mapping contexts",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Map the same key to different actions as a player switches between movement modes.",
+    "detail": "Review Input Actions, Mapping Contexts, Modifiers and Triggers in the UE5 Enhanced Input system. Epic uses walking, sprinting and vehicle controls to show how the same physical input can acquire a different meaning. The guide shows where the local player subsystem adds a context and how priorities resolve competing mappings.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine",
+    "tags": [
+      "Unreal Engine",
+      "Enhanced Input",
+      "Mapping contexts",
+      "Input actions"
+    ],
+    "stages": [
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-gameplay-ability-system",
+    "name": "Unreal Engine · Gameplay Ability System",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Identify which Gameplay Ability System objects store attributes, change values and control when an ability can run.",
+    "detail": "Start with the Actor’s Ability System Component, then follow a Gameplay Ability, its resource cost and its cooldown. The overview explains how Attribute Sets store values, Gameplay Effects change them and Gameplay Tags gate or describe actions. The separate setup guide covers enabling the plugin in a project.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/understanding-the-unreal-engine-gameplay-ability-system",
+    "links": [
+      {
+        "label": "Gameplay Ability System setup",
+        "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-ability-system-for-unreal-engine"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "GAS",
+      "Gameplay Abilities",
+      "Gameplay Effects"
+    ],
+    "stages": [
+      "plan",
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-blueprint-launchpad",
+    "name": "Unreal Engine · Build a reusable Blueprint launchpad",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Turn a mesh and a trigger into a reusable launchpad you can place throughout a level.",
+    "detail": "Assemble an Actor from a mesh and a box trigger, convert it into a Blueprint Class and connect the overlap event to character launching. Place a second instance from the Content Browser and play through both pads to check that they share the same behavior.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-guide-for-blueprints-visual-scripting-in-unreal-engine",
+    "links": [
+      {
+        "label": "Gameplay framework classes",
+        "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-framework-in-unreal-engine"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "Blueprints",
+      "Actor components",
+      "Reusable actors"
+    ],
+    "stages": [
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-blueprint-interact-interface",
+    "name": "Unreal Engine · Share an interaction between a lamp and a door",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Make two different Actors respond to one Blueprint interface with their own behavior.",
+    "detail": "Follow the UE 5.6 version of Epic’s guide from a Third Person project. Define the Interact function in a Blueprint Interface, implement it separately on the lamp and door, then send the message from the character. Test that the lamp toggles and the door opens from the same interface call.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/interface-quick-start-guide-in-unreal-engine?application_version=5.6",
+    "tags": [
+      "Unreal Engine",
+      "Blueprint Interfaces",
+      "Actor communication",
+      "Interaction"
+    ],
+    "stages": [
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-cpp-floating-actor",
+    "name": "Unreal Engine · Create a floating Actor in C++",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Compile a native Actor and make its cube hover and rotate in the level editor.",
+    "detail": "Create the FloatingActor class, attach a static mesh in its constructor and use DeltaTime in Tick to update height and rotation. Compile the class, place an instance in a level and inspect it in Play in Editor. The tutorial requires a C++ toolchain supported by the selected Unreal Engine version.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-cpp-quick-start",
+    "links": [
+      {
+        "label": "Actor lifecycle",
+        "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-actor-lifecycle"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "C++",
+      "Actor components",
+      "Tick"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-umg-player-hud",
+    "name": "Unreal Engine · Build a UMG player HUD",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Display a character’s health, energy and ammo with widgets that update during play.",
+    "detail": "Use Epic’s Blueprint First Person setup with Starter Content. Lay out a Widget Blueprint with progress bars and text, attach it to the viewport and connect its displayed values to the character’s variables. The tutorial also shows how to hide the ammo counter until the character is equipped.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/umg-ui-designer-quick-start-guide-in-unreal-engine",
+    "tags": [
+      "Unreal Engine",
+      "UMG",
+      "Widget Blueprints",
+      "HUD"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-replicated-player-health",
+    "name": "Unreal Engine · Replicate player health to each client",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Change a value on the server and observe how a RepNotify delivers the change to connected players.",
+    "detail": "Use the player-health section of Epic’s C++ multiplayer walkthrough. Mark CurrentHealth for replication and implement OnRep_CurrentHealth to update the local view. Run multiple players in the editor and compare the server and client messages after the value changes. The full guide also distinguishes replicated state from remote procedure calls.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/multiplayer-programming-quick-start-for-unreal-engine",
+    "tags": [
+      "Unreal Engine",
+      "Networking",
+      "Replication",
+      "RepNotify"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-stack-o-bot",
+    "name": "Stack O Bot · Blueprint platformer project",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Open Epic’s complete robot platformer and study its traversal, physics puzzles and annotated Blueprints.",
+    "detail": "Epic rebuilt Stack O Bot for UE 5.6. Sign in to Fab with an Epic Games account, add the free project to your library and create a copy in the Launcher for a listed engine version. Play a jetpack section, then inspect its commented Blueprints and in-game developer commentary to see how the robot and level work together.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/stack-o-bot-sample-game-in-unreal-engine",
+    "links": [
+      {
+        "label": "Download the project on Fab",
+        "url": "https://www.fab.com/listings/b4dfff49-0e7d-4c4b-a6c5-8a0315831c9c"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "Platformer",
+      "Blueprints",
+      "Sample project"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-game-animation-sample",
+    "name": "Game Animation Sample · Motion Matching project",
+    "category": "3d",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Compare running, stopping and vaulting in a complete Motion Matching character project.",
+    "detail": "Epic first released this project for UE 5.4 and documents a UE 5.8 update. Sign in with an Epic Games account, add it to your Fab library and create the version you want in the Launcher. Play through the obstacle course, then open its Animation Blueprint and Pose Search databases to inspect how it chooses movement clips.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/game-animation-sample-project-in-unreal-engine",
+    "links": [
+      {
+        "label": "Download the project on Fab",
+        "url": "https://www.fab.com/listings/880e319a-a59e-4ed2-b268-b32dac7fa016"
+      },
+      {
+        "label": "Epic’s UE 5.8 release notes",
+        "url": "https://www.unrealengine.com/tech-blog/download-the-latest-game-animation-sample-project-now-updated-for-ue-5-8"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "Motion Matching",
+      "Pose Search",
+      "Sample project"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-city-sample",
+    "name": "City Sample · Open a streamed city",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Explore how world streaming, traffic and crowds fit together in both maps from Epic’s city demo.",
+    "detail": "Epic’s UE5 sample includes a small and a large map. Start with Small_City_LVL to inspect World Partition and Mass crowds in the editor. Epic lists 64 GB of system memory in the recommended desktop configuration. Sign in with an Epic Games account and add the full City Sample to Fab, then create a compatible project from the Launcher.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/city-sample-project-unreal-engine-demonstration",
+    "links": [
+      {
+        "label": "Download the project on Fab",
+        "url": "https://www.fab.com/listings/4898e707-7855-404b-af0e-a505ee690e68"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "World Partition",
+      "Mass",
+      "Sample project"
+    ],
+    "stages": [
+      "scene",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-electric-dreams-pcg",
+    "name": "Electric Dreams · Procedural forest project",
+    "category": "3d",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Inspect the procedural graphs that build a forest, from a single spline assembly to a complete environment.",
+    "detail": "The project introduced UE 5.2’s Procedural Content Generation framework. Sign in with an Epic Games account, add the free environment to your Fab library and create a project for a supported editor version. Compare ElectricDreams_Env with the procedural-only ElectricDreams_PCG, then open the smaller spline example to isolate one assembly rule.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/electric-dreams-environment-in-unreal-engine",
+    "links": [
+      {
+        "label": "Download the project on Fab",
+        "url": "https://www.fab.com/listings/d79688f5-29be-4fb2-a650-2d4a813f5306"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "PCG",
+      "Procedural environments",
+      "Sample project"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  }
+]

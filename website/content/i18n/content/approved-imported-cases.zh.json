@@ -160,20 +160,8 @@
   "demo:recording-castle-clash": {
     "description": "招募小队并派遣带动画的 Tiny Swords 单位向敌方城堡推进。"
   },
-  "demo:recording-cwm-brain-cloud-harbor": {
-    "description": "官方录屏展示风帆小艇在云海港口中航行，画面同时呈现移动控制输入。"
-  },
-  "demo:recording-diamond-csgo": {
-    "description": "作者录制的键鼠交互片段，运行于使用 CS:GO 画面训练的扩散世界模型中。"
-  },
-  "demo:recording-genie3-jetski": {
-    "description": "Google DeepMind 录制的夜间可操控摩托艇世界，画面在生成的水面与灯笼之上叠加展示了方向输入。"
-  },
   "demo:recording-hunyuan3d-assets": {
     "description": "作者发布的旋转展示，呈现 Hunyuan3D 2.0 形状与纹理管线生成的带贴图 3D 角色。"
-  },
-  "demo:recording-marble-blue-diner": {
-    "description": "World Labs 漫游展示生成的蓝色餐馆，呈现由文本提示词创建的持久化 3D 室内空间。"
   },
   "demo:recording-moonlight-mayhem": {
     "description": "在 Three.js 博物馆场景中躲避移动巡逻保安并解救浣熊同伴。"
@@ -186,9 +174,6 @@
   },
   "demo:recording-sakura-crossing": {
     "description": "漫步在本地 Qwen 模型生成的赛璐璐日式街区中，经过带动画的铁路道口。"
-  },
-  "demo:recording-solarwm-overview": {
-    "description": "官方概览展示由相机控制移动的生成雪村、风景、遗迹与其他世界。"
   },
   "demo:recording-sprite-forge": {
     "description": "早期 0.3 版本介绍展示了 Ryo 从静态图像经视频动画到抠图精灵序列的工作流。"

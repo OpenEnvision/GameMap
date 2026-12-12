@@ -26,246 +26,260 @@ const english = registry.all("paper");
 const chinese = runtime.localizedRegistry(registry, "zh").all("paper");
 const options = browser.paperBrowserOptions(english);
 const search = browser.buildPaperSearchText(english, chinese);
-const filters = (params) =>
-  browser.normalizePaperFilters(new URLSearchParams(params), options);
-const select = (entries, params) =>
-  browser.selectPaperEntries(entries, filters(params), search);
+const params = (query) => new URLSearchParams(query);
+const filters = (query) =>
+  browser.normalizePaperFilters(params(query), options);
+const select = (entries, query, index = search) =>
+  browser.selectPaperEntries(entries, filters(query), index);
 const ids = (entries) => entries.map((entry) => entry.id).sort();
-const academicTypes = new Set([
-  "conference-paper",
-  "journal-paper",
-  "preprint",
-  "survey",
-  "technical-report",
-]);
+const linksFor = (entry) => browser.paperLinksFor(entry.data);
 
-const vid2World = english.find(
-  (entry) => entry.id === "paper-arxiv-2505-14357",
+assert.deepEqual(ids(select(english, "")), ids(english));
+assert.deepEqual(ids(select(chinese, "")), ids(english));
+assert.deepEqual(
+  ids(select(english, "scope=references&type=book")),
+  ids(english),
 );
-assert.ok(vid2World, "The verified Vid2World paper must be indexed");
+assert.ok(
+  select(english, "").some((entry) => entry.data.referenceType === "book"),
+);
+assert.ok(
+  select(english, "").some((entry) => entry.data.referenceType === "preprint"),
+);
+assert.ok(english.some(({ id }) => id === "paper-arxiv-2609-16679"));
+assert.deepEqual(
+  filters("q=%20Godot%20&area=invalid&year=invalid&code=invalid&sort=invalid"),
+  { query: "Godot", area: "all", year: "all", code: "all", sort: "relevance" },
+);
+assert.equal(filters("").sort, "recent");
+assert.equal(filters("q=Godot&sort=oldest").sort, "oldest");
+assert.deepEqual(ids(select(english, "link=github")), ids(english));
+
+const shadow = english.find((entry) => entry.title.startsWith("ShadowDancer:"));
+assert.ok(shadow);
+assert.equal(
+  linksFor(shadow).github,
+  "https://github.com/AlayaLab/ShadowDancer",
+);
+
+const first = english[0];
+const fixture = (id, data = {}) => ({
+  ...first,
+  id,
+  key: `paper:${id}`,
+  title: id,
+  description: "",
+  data: {
+    ...first.data,
+    arxivId: undefined,
+    doi: undefined,
+    url: "https://example.com/article",
+    pdfUrl: undefined,
+    access: { codeStatus: "unverified", repositories: [], projects: [] },
+    ...data,
+  },
+});
+const githubOnly = fixture("github-only", {
+  access: {
+    codeStatus: "source-available",
+    repositories: [],
+    projects: [{ url: "https://github.com/author/game-research#demo" }],
+  },
+});
+const arxivOnly = fixture("arxiv-only", {
+  pdfUrl: "https://export.arxiv.org/pdf/2402.12345v2.pdf?download=1",
+});
+const both = fixture("both", {
+  url: "https://github.com/author/game-research/blob/main/README.md",
+  arxivId: "2402.12345",
+});
+const neither = fixture("neither", {
+  arxivId: "2499.12345",
+  pdfUrl: "https://arxiv.org.evil.example/pdf/2402.12345.pdf",
+  access: {
+    codeStatus: "unverified",
+    repositories: [
+      {
+        url: "https://github.com.evil.example/author/game-research",
+        kind: "implementation",
+      },
+      {
+        url: "https://github.com/topics/game-research",
+        kind: "implementation",
+      },
+      { url: "https://github.com/author", kind: "implementation" },
+    ],
+    projects: [{ url: "https://author.github.io/game-research/" }],
+    demos: [{ url: "https://github.com/author/unrelated-game", kind: "local" }],
+  },
+  origins: [
+    { label: "Survey reference", url: "https://github.com/author/survey" },
+  ],
+});
+const linkFixtures = [githubOnly, arxivOnly, both, neither];
+assert.equal(
+  linksFor(githubOnly).github,
+  "https://github.com/author/game-research#demo",
+);
+assert.equal(linksFor(arxivOnly).arxiv, "https://arxiv.org/abs/2402.12345v2");
+assert.deepEqual(linksFor(both), {
+  github: "https://github.com/author/game-research/blob/main/README.md",
+  arxiv: "https://arxiv.org/abs/2402.12345",
+});
+assert.equal(linksFor(neither).github, undefined);
+assert.equal(linksFor(neither).arxiv, undefined);
+const open = select(english, "code=open-source");
+const closed = select(english, "code=not-released");
+assert.ok(open.length > 0 && closed.length > 0);
+assert.deepEqual(
+  ids(open),
+  ids(english.filter(({ data }) => data.access.codeStatus === "open-source")),
+);
+assert.deepEqual(
+  ids(closed),
+  ids(english.filter(({ data }) => data.access.codeStatus === "not-released")),
+);
+assert.ok(open.some((entry) => !linksFor(entry).github));
+assert.ok(closed.some((entry) => linksFor(entry).github));
+assert.equal(select(linkFixtures, "code=open-source").length, 0);
+assert.equal(select(linkFixtures, "code=not-released").length, 0);
+assert.deepEqual(
+  options.areas.map(({ id }) => id),
+  ["play", "model", "design", "build", "runtime", "test", "foundation"],
+);
+assert.deepEqual(
+  ids(options.areas.flatMap(({ id }) => select(english, `area=${id}`))),
+  ids(english),
+);
+
+const facetQuery = "year=2026&area=build&code=open-source";
+const facets = browser.paperFacetOptions(english, filters(facetQuery), search);
+for (const [facet, choices] of Object.entries({
+  area: facets.areas,
+  year: facets.years,
+  code: facets.codes,
+})) {
+  for (const { id, count } of choices) {
+    const query = params(facetQuery);
+    query.set(facet, id);
+    assert.equal(count, select(english, query).length, `${facet}=${id}`);
+  }
+}
+const noMatches = browser.paperFacetOptions(
+  english,
+  filters("q=ImpossibleSearchTestOnly2026&code=open-source"),
+  search,
+);
+assert.deepEqual(noMatches.codes, [
+  { id: "open-source", label: "Open source", count: 0 },
+  { id: "not-released", label: "Closed source", count: 0 },
+]);
+assert.ok(noMatches.areas.every(({ count }) => count === 0));
+
+const vid2World = english.find(({ id }) => id === "paper-arxiv-2505-14357");
+assert.ok(vid2World);
 assert.equal(vid2World.data.year, 2025);
 assert.deepEqual(browser.paperConferencePublication(vid2World.data), {
   label: "ICLR 2026",
   year: 2026,
   abbreviated: true,
 });
-
+for (const year of [2025, 2026])
+  assert.ok(select(english, `q=Vid2World&year=${year}`).includes(vid2World));
 assert.ok(
-  english.some((entry) => entry.id === "paper-arxiv-2609-16679"),
-  "Removing the featured survey must preserve its record",
+  select(english, "q=ICLR").some(({ id }) => id === "paper-arxiv-2408-14837"),
 );
-assert.deepEqual(
-  ids(select(english, "")),
-  ids(english.filter((entry) => academicTypes.has(entry.data.referenceType))),
-);
-assert.deepEqual(
-  ids(select(english, "scope=references")),
-  ids(english.filter((entry) => !academicTypes.has(entry.data.referenceType))),
-);
-assert.equal(select(english, "scope=all").length, english.length);
-assert.equal(
-  options.scopes.find(({ id }) => id === "all").count,
-  english.length,
-);
-assert.equal(
-  options.scopes
-    .filter(({ id }) => id !== "all")
-    .reduce((sum, item) => sum + item.count, 0),
-  english.length,
-);
-for (const group of Object.values(options))
-  assert.ok(group.every(({ count }) => count > 0));
-
-assert.deepEqual(
-  filters(
-    "area=invalid&type=invalid&scope=invalid&year=invalid&status=invalid&review=invalid&demo=invalid&project=true&sort=invalid&q=%20Godot%20",
-  ),
-  {
-    query: "Godot",
-    area: "all",
-    type: "all",
-    scope: "research",
-    year: "all",
-    status: "all",
-    review: "all",
-    demo: "all",
-    project: false,
-    sort: "recent",
-  },
-);
-assert.equal(filters("type=book").scope, "all");
-assert.equal(filters("referenceType=blog").scope, "all");
-assert.deepEqual(
-  ids(select(english, "referenceType=book")),
-  ids(select(english, "type=book")),
-);
-assert.equal(filters("type=book&referenceType=preprint").type, "book");
-assert.equal(filters("type=book&scope=research").scope, "research");
-assert.equal(filters("type=book&scope=research").type, "all");
-assert.equal(filters("type=survey&scope=references").type, "all");
-assert.deepEqual(
-  ids(select(english, "type=book&scope=research")),
-  ids(select(english, "scope=research")),
-);
-const surveys = select(english, "type=survey");
-assert.deepEqual(
-  ids(surveys),
-  ids(english.filter((entry) => entry.data.referenceType === "survey")),
-  "The Survey reference type is distinct from citing a survey",
-);
-assert.ok(surveys.some((entry) => entry.id === "paper-arxiv-2609-16679"));
-for (const { id, count } of options.reviews) {
-  const reviewed = select(
-    english,
-    new URLSearchParams({ scope: "all", review: id }).toString(),
-  );
-  assert.equal(reviewed.length, count);
-  assert.ok(reviewed.every((entry) => entry.data.access.reviewStatus === id));
-}
-
-const newest = select(english, "scope=all&sort=recent");
-const oldest = select(english, "scope=all&sort=oldest");
-assert.ok(
-  newest.every(
-    (entry, index) =>
-      index === 0 || newest[index - 1].data.year >= entry.data.year,
-  ),
-  "Newest first must prioritize the recorded first-publication year",
-);
-assert.ok(
-  oldest.every(
-    (entry, index) =>
-      index === 0 || oldest[index - 1].data.year <= entry.data.year,
-  ),
-);
-assert.equal(browser.collectionPage("-1", newest.length).page, 1);
-assert.equal(
-  browser.collectionPage("9999999", newest.length).page,
-  Math.ceil(newest.length / 24),
-);
-assert.deepEqual(browser.collectionPage("2", 0), {
-  page: 1,
-  pages: 1,
-  start: 0,
-  end: 0,
-});
-
-const example = english[0];
-const synthetic = {
-  ...example,
-  title: "Isolated engine compilation sentinel",
-  description:
-    "Conference paper cited as reference [99] in AI for Games in the Foundation Model Era. ICML, 2026.",
-  data: {
-    ...example.data,
-    title: "Isolated engine compilation sentinel",
-    authors: "Example Author",
-    description:
-      "Conference paper cited as reference [99] in AI for Games in the Foundation Model Era. ICML, 2026.",
-    publication: "ICML, 2026",
-    topics: ["Engine compilation"],
-    primaryRole: "build",
-    roles: ["build"],
-    referenceType: "conference-paper",
-    classification: "UnicornProvenanceTerm survey source index",
-    origins: [
-      {
-        label: "Survey reference [99]",
-        url: "https://example.org/UnicornProvenanceTerm",
-      },
-    ],
-  },
-};
-assert.ok(
-  !runtime.matchesSearch(browser.paperSearchFields(synthetic), "survey"),
-);
-assert.ok(
-  !runtime.matchesSearch(
-    browser.paperSearchFields(synthetic),
-    "UnicornProvenanceTerm",
-  ),
-);
-assert.equal(
-  browser.paperDiscoveryDescription(synthetic.description),
-  "ICML, 2026.",
-);
-const realAbstract =
-  "A real abstract about a survey and world models, rather than bibliographic import boilerplate.";
-assert.equal(browser.paperDiscoveryDescription(realAbstract), realAbstract);
-assert.ok(
-  runtime.matchesSearch(
-    browser.paperSearchFields({ ...synthetic, description: realAbstract }),
-    "survey",
-  ),
-);
-
-for (const { label } of [
-  ...options.areas,
-  ...options.types,
-  ...options.statuses,
-  ...options.reviews,
-  ...options.scopes,
-]) {
-  for (const query of [label, runtime.translate("zh", label)]) {
-    const params = new URLSearchParams({ scope: "all", q: query }).toString();
-    assert.deepEqual(
-      ids(select(english, params)),
-      ids(select(chinese, params)),
-      `Paper search must be independent of page language: ${query}`,
-    );
-  }
-}
-for (const entry of english) {
-  const labels = [
-    browser.paperTypeLabels[entry.data.referenceType],
-    browser.paperStatusLabels[entry.data.access.codeStatus],
-    browser.paperReviewLabels[entry.data.access.reviewStatus],
-    ...entry.data.roles.map((role) => browser.paperAreaLabels[role]),
-  ];
-  for (const label of labels)
-    for (const query of [label, runtime.translate("zh", label)])
-      assert.ok(
-        runtime.matchesSearch(search[entry.id], query),
-        `${entry.id}: missing searchable facet ${query}`,
-      );
-}
-for (const sort of ["recent", "oldest", "practical", "title"]) {
-  const params = `scope=all&sort=${sort}`;
+assert.ok(select(english, "q=AR").length < english.length);
+assert.ok(select(english, params({ q: "我的世界" })).length);
+assert.ok(select(chinese, params({ q: "游戏测试" })).length);
+for (const query of [
+  "1710.02264",
+  "arXiv:1710.02264",
+  "arxiv.org/abs/1710.02264",
+  "https://arxiv.org/pdf/1710.02264v1.pdf",
+  "10.1109/dsaa.2016.84",
+  "doi:10.1109/dsaa.2016.84",
+  "https://doi.org/10.1109/dsaa.2016.84",
+  "https://doi.org/10.1109%2Fdsaa.2016.84?source=reference",
+])
   assert.deepEqual(
-    select(english, params).map((entry) => entry.id),
-    select(chinese, params).map((entry) => entry.id),
-    `Paper sort must be language-independent: ${sort}`,
+    ids(select(english, params({ q: query }))),
+    ["paper-arxiv-1710-02264"],
+    query,
+  );
+
+const doiOnlyInSource = english.find(
+  ({ data }) =>
+    !data.doi && /^https:\/\/(?:dx\.)?doi\.org\/10\./i.test(data.url),
+);
+assert.ok(doiOnlyInSource);
+assert.ok(
+  select(english, params({ q: doiOnlyInSource.data.url })).includes(
+    doiOnlyInSource,
+  ),
+);
+
+const citation =
+  "Conference paper cited as reference [99] in AI for Games in the Foundation Model Era. ICML, 2026.";
+assert.equal(browser.paperDiscoveryDescription(citation), "ICML, 2026.");
+assert.equal(
+  browser.paperDiscoveryDescription("A real abstract."),
+  "A real abstract.",
+);
+const synthetic = { ...fixture("sentinel"), description: citation };
+assert.equal(select([synthetic], "q=Foundation%20Model%20Era").length, 0);
+
+const alpha = { ...fixture("alpha", { year: 2020 }), title: "Alpha" };
+const zulu = {
+  ...fixture("zulu", { year: 2025 }),
+  title: "Zulu",
+  description: "A recent citation about Alpha.",
+};
+const ranking = [alpha, zulu];
+assert.deepEqual(
+  select(ranking, "q=Alpha").map(({ id }) => id),
+  ["alpha", "zulu"],
+);
+assert.deepEqual(
+  select(ranking, "q=Alpha&sort=recent").map(({ id }) => id),
+  ["zulu", "alpha"],
+);
+assert.deepEqual(
+  select(ranking, "sort=oldest").map(({ id }) => id),
+  ["alpha", "zulu"],
+);
+assert.deepEqual(
+  select(ranking, "sort=title").map(({ id }) => id),
+  ["alpha", "zulu"],
+);
+const zhRanking = [
+  { ...alpha, originalTitle: alpha.title, title: "相关论文" },
+  {
+    ...zulu,
+    originalTitle: zulu.title,
+    title: "会议记录",
+    description: "这篇记录提到相关论文。",
+  },
+];
+const relevanceSearch = browser.buildPaperSearchText(ranking, zhRanking);
+for (const entries of [ranking, zhRanking]) {
+  assert.deepEqual(
+    select(entries, params({ q: "相关论文" }), relevanceSearch).map(
+      ({ id }) => id,
+    ),
+    ["alpha", "zulu"],
   );
 }
-const titleFixtures = [
-  {
-    ...example,
-    id: "alpha",
-    key: "paper:alpha",
-    title: "Alpha",
-    data: { ...example.data, title: "Alpha" },
-  },
-  {
-    ...example,
-    id: "zulu",
-    key: "paper:zulu",
-    title: "Zulu",
-    data: { ...example.data, title: "Zulu" },
-  },
-];
-const translatedFixtures = [
-  { ...titleFixtures[0], originalTitle: "Alpha", title: "乙" },
-  { ...titleFixtures[1], originalTitle: "Zulu", title: "甲" },
-];
-assert.deepEqual(
-  browser
-    .selectPaperEntries(titleFixtures, filters("scope=all&sort=title"))
-    .map((entry) => entry.id),
-  browser
-    .selectPaperEntries(translatedFixtures, filters("scope=all&sort=title"))
-    .map((entry) => entry.id),
+for (const sort of ["recent", "oldest", "title"])
+  assert.deepEqual(
+    select(english, `sort=${sort}`).map(({ id }) => id),
+    select(chinese, `sort=${sort}`).map(({ id }) => id),
+  );
+assert.equal(
+  browser.collectionPage("9999999", english.length).page,
+  Math.ceil(english.length / 24),
 );
 
 console.log(
-  `Paper-browser regressions passed: ${english.length} preserved records, research/reference scopes, exact reference types, bilingual discovery search, publication-year ordering, and pagination bounds.`,
+  `Papers regressions passed: ${english.length} records in seven categories, ${open.length} open source, ${closed.length} with implementation code unreleased. Search, filtering, source links and sort passed.`,
 );

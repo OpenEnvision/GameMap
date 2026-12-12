@@ -6,6 +6,7 @@ import type {
   Fact,
   ContentSection,
 } from "./models";
+import { displayedGameDemo } from "./models";
 import type { ResourceAccess } from "../src/types";
 import {
   categories,
@@ -14,12 +15,14 @@ import {
   typeLabels,
 } from "../src/types";
 import { url } from "./site";
-import { docLocale, docMessages } from "./doc-language";
 import taxonomy from "./taxonomy.json";
-import documentGenerators from "./generators.config.json";
 import type { ContentSources } from "./source-data";
-import { agentResourceKinds } from "../src/data/agentGameTypes";
+import {
+  agentResourceKinds,
+  agentResourcePurposes,
+} from "../src/data/agentGameTypes";
 import { agentClientIds, agentClientLabels } from "./agent-presentation";
+import { researchSourceLinks, researchVersionLinks } from "./research-evidence";
 import {
   testingKinds,
   testingUses,
@@ -323,12 +326,20 @@ export const exampleFields: FieldRules<ContentModels["example"]> = {
   },
   steps: list("Study this workflow", true),
   tutorial: {
-    present: (value) =>
-      describedLink("Build story / tutorial", value, tutorialKeys),
+    present: (value, record) => {
+      if (record.intake && value.kind === "disclosure") {
+        assertKeys(value, tutorialKeys, "Project reference");
+        return linkedObjects("Project reference", [
+          { label: value.label, url: value.url },
+        ]);
+      }
+      return describedLink("Build story / tutorial", value, tutorialKeys);
+    },
   },
   demo: {
-    present: (value) =>
-      describedLink(
+    present: (demo) => {
+      const value = displayedGameDemo(demo);
+      return describedLink(
         value.kind === "source"
           ? "Source reference"
           : value.kind === "reference"
@@ -336,7 +347,8 @@ export const exampleFields: FieldRules<ContentModels["example"]> = {
             : "Play or run",
         value,
         demoKeys,
-      ),
+      );
+    },
   },
   source: {
     present: (value) =>
@@ -392,6 +404,7 @@ export const agentFields: FieldRules<ContentModels["agent"]> = {
   title,
   summary: lead,
   kind: mapped("Toolkit category", agentResourceKinds, "guidance"),
+  purpose: mapped("Primary purpose", agentResourcePurposes, "guidance"),
   agents: {
     present: (_value, record) =>
       labeledList("Attributed clients / models", agentClientLabels).present(
@@ -505,7 +518,7 @@ export const collectionFields: FieldRules<ContentModels["collection"]> = {
   id: skip("Stable identity is the canonical anchor."),
   title,
   description: lead,
-  url: link("Browse collection"),
+  url: link("View list"),
 };
 export const demoFields: FieldRules<ContentModels["demo"]> = {
   demoType: text("Demo content type", "provenance"),
@@ -682,6 +695,56 @@ const evidenceLabels = {
   url: "Pinned source",
   finding: "Source inspection findings",
 };
+const relatedEntryLabels = {
+  id: "Entry ID",
+  path: "Coverage path",
+  relationship: "Relationship",
+  note: "Qualification",
+};
+const relationshipLabels: Record<string, string> = {
+  derived_from_not_exact_duplicate: "Derived project",
+  "associated-paper": "Research paper",
+};
+
+function relatedResearchEntries(
+  entries: ContentModels["repository-research"]["related_existing_entries"],
+  _record: ContentModels["repository-research"],
+  sources?: ContentSources,
+): BlockValue[] {
+  const label = "Related existing entry";
+  return [
+    {
+      type: "facts",
+      label,
+      items: entries.map((entry) => {
+        const target = sources?.papers?.some(({ id }) => id === entry.id)
+          ? url.paper(entry.id)
+          : sources?.agentGameResources?.some(({ id }) => id === entry.id)
+            ? url.agent(entry.id)
+            : undefined;
+        const relationship =
+          relationshipLabels[entry.relationship] || entry.relationship;
+        const facts = objectFacts(
+          { ...entry, relationship },
+          relatedEntryLabels,
+          label,
+        );
+        return {
+          type: "group",
+          label: relationship,
+          items: target
+            ? facts.map((fact): Fact =>
+                fact.label === relatedEntryLabels.path
+                  ? { type: "link", label: "Related record", url: target }
+                  : fact,
+              )
+            : facts,
+        };
+      }),
+    },
+  ];
+}
+
 function factArray(
   label: string,
   value: readonly object[] | undefined,
@@ -809,6 +872,27 @@ export const repositoryResearchFields: FieldRules<
   ai_note: text("AI attribution boundary"),
   limitations: list("Qualifications and limitations"),
   checked_at: text("Source checked", "provenance"),
+  revision: {
+    includeNull: true,
+    section: "metadata",
+    present: (value, record) => {
+      const metadata = factObject("Inspected revision", revisionLabels).present(
+        value,
+      );
+      const snapshots = researchVersionLinks(record);
+      return snapshots.length
+        ? [
+            {
+              type: "links",
+              label: "Reviewed source versions",
+              items: snapshots,
+              section: "resources",
+            },
+            ...metadata,
+          ]
+        : metadata;
+    },
+  },
   source_urls: {
     present: (
       value: ContentModels["repository-research"]["source_urls"],
@@ -816,16 +900,9 @@ export const repositoryResearchFields: FieldRules<
       {
         type: "links",
         label: "Primary evidence",
-        items: value.map((url, index) => ({
-          label: `Source ${index + 1}`,
-          url,
-        })),
+        items: researchSourceLinks(value),
       },
     ],
-  },
-  revision: {
-    ...factObject("Inspected revision", revisionLabels),
-    section: "metadata",
   },
   readme_blob_sha: nullableText("Inspected README blob SHA"),
   maintainer: {
@@ -855,17 +932,7 @@ export const repositoryResearchFields: FieldRules<
       ];
     },
   },
-  related_existing_entries: {
-    present: (
-      value: ContentModels["repository-research"]["related_existing_entries"],
-    ) =>
-      factArray("Related existing entry", value, {
-        id: "Entry ID",
-        path: "Coverage path",
-        relationship: "Relationship",
-        note: "Qualification",
-      }),
-  },
+  related_existing_entries: { present: relatedResearchEntries },
   related_repositories: {
     present: (
       value: ContentModels["repository-research"]["related_repositories"],
@@ -892,39 +959,6 @@ export const repositoryResearchFields: FieldRules<
   alternative_maintenance_evidence: factObject(
     "Dated ecosystem maintenance guidance",
     alternativeLabels,
-  ),
-};
-export const documentFields: FieldRules<ContentModels["document"]> = {
-  slug: skip("Stable identity is the canonical document route."),
-  title,
-  description: lead,
-  label: skip("Rendered in the registry-generated document navigation."),
-  group: skip("Rendered in the registry-generated document navigation."),
-  sourceMode: skip(
-    "Trusted source ownership is checked when synchronizing, freezing and reading releases.",
-  ),
-  generatorKey: skip(
-    "A registered code-owned generator, never executable database code.",
-  ),
-  source: {
-    present: (value, record) => [
-      {
-        type: "links",
-        label: "Markdown source",
-        items: [
-          {
-            label:
-              record.sourceMode === "generated"
-                ? docMessages(docLocale(record.slug)).generatedSource
-                : docMessages(docLocale(record.slug)).source,
-            url: `https://github.com/OpenEnvision/GameMap/blob/main/${record.sourceMode === "generated" ? documentGenerators[record.generatorKey as keyof typeof documentGenerators]?.renderer : value}`,
-          },
-        ],
-      },
-    ],
-  },
-  sourceHash: skip(
-    "Checked against the source Markdown by source/build validation.",
   ),
 };
 /** Keep native nested labels and every caveat visible, including false, null and empty lists.
@@ -1008,9 +1042,16 @@ function paperAccessBlocks(
     },
   ];
   if (value.repositories.length) {
+    const hasImplementation =
+      ["open-source", "source-available"].includes(value.codeStatus) &&
+      value.repositories.some(
+        (repo) => repo.kind === "implementation" || repo.kind === "partial",
+      );
     blocks.push({
       type: "links",
-      label: "Code repositories",
+      label: hasImplementation
+        ? "Code repositories"
+        : "Repositories & materials",
       items: value.repositories.map((repo) => ({
         label: repo.label,
         url: repo.url,
@@ -1227,5 +1268,4 @@ export const fieldRules: {
   step: stepFields,
   demo: demoFields,
   collection: collectionFields,
-  document: documentFields,
 };

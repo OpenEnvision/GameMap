@@ -135,7 +135,8 @@
       "codec": "avc1",
       "silent": true,
       "fastStart": true,
-      "fullFramePreserved": true
+      "fullFramePreserved": true,
+      "archived": true
     },
     {
       "id": "solar-voxel",
@@ -162,7 +163,8 @@
       "codec": "avc1",
       "silent": true,
       "fastStart": true,
-      "fullFramePreserved": true
+      "fullFramePreserved": true,
+      "archived": true
     }
   ],
   "variants": [

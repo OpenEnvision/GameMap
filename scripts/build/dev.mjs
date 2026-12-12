@@ -3,7 +3,6 @@ import { watch } from "node:fs";
 import { readFile, stat } from "node:fs/promises";
 import { resolve } from "node:path";
 import { root } from "../lib/documents.mjs";
-import { generateSkillPackages } from "../lib/skill-packages.mjs";
 import { websiteEnvironment } from "../lib/website-environment.mjs";
 
 const args = process.argv.slice(2);
@@ -34,10 +33,9 @@ async function main() {
   try {
     async function prepare() {
       await run("scripts/build/generate.mjs");
-      await run("scripts/build/prepare-docs.mjs");
-      console.log("[content] Website data and documents refreshed.");
+      await run("scripts/build/prepare-content.mjs");
+      console.log("[content] Website data refreshed.");
     }
-    await generateSkillPackages();
     await prepare();
     let running = false,
       queued = false;
@@ -63,23 +61,11 @@ async function main() {
         }
       }
     }
-    const generatedDocs = new Set([
-      "docs/reference/logo-sources.md",
-      "docs/tutorials-and-demos.md",
-      "docs/coding-agent-game-code.md",
-      "docs/reference/testing-library.md",
-      "docs/cadle-repositories.md",
-    ]);
     const relevant = (path) =>
       path &&
       !path.split("/").some((part) => part.startsWith(".")) &&
-      !generatedDocs.has(path) &&
       path !== "website/src/data/resources.json" &&
-      (/^(?:docs\/|website\/content\/|data\/segments\/|website\/src\/data\/)/.test(
-        path,
-      ) ||
-        /^[^/]+\.md$/.test(path) ||
-        path === "website/docs.config.json");
+      path !== "website/content/i18n/docs.zh.sources.json";
     const contents = new Map();
     const onChange = async (path) => {
       if (!relevant(path?.replaceAll("\\", "/"))) return;
@@ -103,7 +89,6 @@ async function main() {
       timer = setTimeout(() => void refresh(), 250);
     };
     for (const directory of [
-      "docs",
       "website/content",
       "data/segments",
       "website/src/data",
@@ -113,13 +98,6 @@ async function main() {
           void onChange(directory + "/" + path);
         }),
       );
-    watches.push(
-      watch(root, (_event, path) => void onChange(path)),
-      watch(
-        resolve(root, "website"),
-        (_event, path) => void onChange("website/" + path),
-      ),
-    );
     vite = spawn(
       process.execPath,
       [

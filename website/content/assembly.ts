@@ -1,22 +1,23 @@
-import { gameplayMediaSchema } from "./contracts";
+import {
+  gameplayMediaSchema,
+  payloadSchemas,
+  versionedContracts,
+} from "./contracts";
 import {
   isRetiredResource,
+  removeRetiredCatalogReference,
   removeRetiredResourceLinks,
   resourceForReading,
   retiredResourceIds,
 } from "./resource-compatibility";
 import type { ContentSources } from "./source-data";
-import type {
-  ContentKind,
-  ContentEntry,
-  DocumentMetadata,
-  PathContent,
-} from "./models";
+import type { ContentKind, ContentEntry, PathContent } from "./models";
 import type { Dimension } from "../src/types";
+import { agentResourceKinds } from "../src/data/agentGameTypes";
 
 export interface SnapshotRecord {
   key: string;
-  kind: ContentKind;
+  kind: ContentKind | "document";
   identifier: string;
   canonical_path: string;
   collection_path: string;
@@ -58,6 +59,26 @@ export function configurationFromSources(
   };
 }
 
+function agentForReading(value: unknown): ContentEntry<"agent">["data"] {
+  const current = payloadSchemas.agent.safeParse(value);
+  if (current.success) return current.data;
+  const legacy = versionedContracts.agent[1].payload.parse(value) as Omit<
+    ContentEntry<"agent">["data"],
+    "purpose"
+  >;
+  if (legacy.id === "aura-autopilot-open-playtester")
+    return { ...legacy, kind: "development-playtesting", purpose: "create" };
+  if (legacy.id === "cocos-pink-official-agent")
+    return { ...legacy, purpose: "create" };
+  const purpose =
+    legacy.kind === "client" || legacy.kind === "standard"
+      ? "general"
+      : legacy.kind === "gameplay-evaluation"
+        ? "play"
+        : "create";
+  return { ...legacy, purpose };
+}
+
 /** Rehydrate selected revisions only. No missing business row is filled from a Git catalog. */
 export function assembleSources(
   records: readonly SnapshotRecord[],
@@ -86,7 +107,10 @@ export function assembleSources(
     agentGameResources: [],
     gameCaseAgents: {},
     agentLabels: configuration.agentLabels,
-    agentResourceKinds: configuration.agentResourceKinds,
+    agentResourceKinds: {
+      ...agentResourceKinds,
+      ...configuration.agentResourceKinds,
+    },
     testingResources: [],
     testingStarterPacks: [],
     testingKinds: configuration.testingKinds,
@@ -105,14 +129,15 @@ export function assembleSources(
     pathDefinitions: {},
   };
   const sources = empty as unknown as ContentSources;
-  const documents: DocumentMetadata[] = [];
   const paths: Partial<Record<Dimension, PathContent>> = {};
   const keys = new Set<string>();
+  const retiredDemos = new Set<string>();
   for (const record of ordered) {
     if (keys.has(record.key))
       throw new Error(`Duplicate snapshot record: ${record.key}`);
     keys.add(record.key);
     const id = record.identifier;
+    if (record.kind === "document") continue;
     if (record.kind === "resource" && retired.has(id)) continue;
     const data = record.body.payload;
     const attachments = record.body.attachments;
@@ -132,7 +157,12 @@ export function assembleSources(
     // New kinds must implement a renderer/assembly adapter, not fall back to arbitrary JSON.
     switch (record.kind) {
       case "paper":
-        sources.papers.push(data as ContentSources["papers"][number]);
+        sources.papers.push(
+          removeRetiredResourceLinks(
+            data as ContentSources["papers"][number],
+            retired,
+          ),
+        );
         break;
       case "threejs-game":
         sources.threejsGames.push(
@@ -169,7 +199,7 @@ export function assembleSources(
         break;
       case "agent":
         sources.agentGameResources.push(
-          data as ContentSources["agentGameResources"][number],
+          removeRetiredCatalogReference(agentForReading(data), retired),
         );
         break;
       case "testing":
@@ -194,9 +224,6 @@ export function assembleSources(
           data as ContentSources["communityCollections"][number],
         );
         break;
-      case "document":
-        documents.push(data as DocumentMetadata);
-        break;
       case "step": {
         const { track, ...node } = data as ContentEntry<"step">["data"];
         if (!sources.plans[track])
@@ -214,6 +241,10 @@ export function assembleSources(
       case "demo": {
         const { recordingId, resourceId, originalUrl, ...view } =
           data as ContentEntry<"demo">["data"];
+        if (retired.has(resourceId)) {
+          retiredDemos.add(id);
+          break;
+        }
         let original = sources.recordings.find((row) => row.id === recordingId);
         if (!original) {
           original = { id: recordingId, resourceId, originalUrl, views: [] };
@@ -231,8 +262,15 @@ export function assembleSources(
         throw new Error(`Unsupported snapshot content kind: ${record.kind}`);
     }
   }
-  for (const track of ["2d", "3d", "world"] as const)
+  for (const track of ["2d", "3d", "world"] as const) {
     if (!paths[track]) throw new Error(`Missing development path: ${track}`);
+    const showcase = sources.showcaseByTrack[track];
+    if (showcase && retiredDemos.size)
+      sources.showcaseByTrack[track] = {
+        ...showcase,
+        cases: showcase.cases.filter((id) => !retiredDemos.has(id)),
+      };
+  }
   sources.pathDefinitions = paths as Record<Dimension, PathContent>;
-  return { sources, documents };
+  return { sources, documents: [] };
 }

@@ -75,7 +75,7 @@ export const ai3dCases: LearningPath[] = [
       url: 'https://github.com/simonw/raccoon-heist/blob/main/notes.md',
       note: 'Documents the implemented game, generated and committed assets, mobile fixes, gameplay checks, and exported Claude Code session.',
     },
-    resourceIds: ['claude-code', 'threejs', 'playwright-mcp'],
+    resourceIds: ['claude-code', 'threejs'],
   },
   {
     id: 'tron-exonix-claude',

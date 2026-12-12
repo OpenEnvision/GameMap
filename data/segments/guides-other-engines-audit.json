@@ -1,0 +1,911 @@
+[
+  {
+    "id": "roblox-script-locations",
+    "name": "Roblox · Script types and locations",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Look up where server, client and shared Luau scripts belong.",
+    "detail": "The Creator Hub compares Script, LocalScript and ModuleScript and explains how location and RunContext determine where code executes. Use the tables when deciding where to put entry scripts and shared modules in Studio.",
+    "url": "https://create.roblox.com/docs/scripting/locations",
+    "links": [],
+    "tags": [
+      "Roblox Studio",
+      "Luau",
+      "Script structure"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "roblox-platformer-place-template",
+    "name": "Roblox Studio · Platformer template",
+    "category": "production",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Open an editable platformer place with movement, coins and obstacles already wired up.",
+    "detail": "In Studio, create a game from the official Platformer template. The generated place includes character movement, collectible assets and configurable platforms. Use Studio’s Save to File to keep a local .rbxl copy. The template is obtained in Studio.",
+    "url": "https://create.roblox.com/docs/resources/roblox-connect",
+    "links": [
+      {
+        "label": "Place files",
+        "url": "https://create.roblox.com/docs/projects/place-files"
+      }
+    ],
+    "tags": [
+      "Roblox Studio",
+      "Platformer",
+      "Editable project"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "gamemaker-object-event-reference",
+    "name": "GameMaker · Object events reference",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Look up when GameMaker calls Create, Step, Draw, Clean Up and other object events.",
+    "detail": "The LTS manual organizes events by what initiates them and explains their execution behavior. Use it to choose a place for initialization, movement, drawing or cleanup.",
+    "url": "https://manual.gamemaker.io/lts/en/The_Asset_Editors/Object_Properties/Object_Events.htm",
+    "links": [],
+    "tags": [
+      "GameMaker",
+      "GML",
+      "Object events"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "defold-project-building-blocks",
+    "name": "Defold · Collections, game objects and components",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Understand how a Defold project turns editor resources into objects in a running scene.",
+    "detail": "The manual describes the role of collections, game objects and components. Use the examples to distinguish a resource template from an instance and understand when to group objects into a collection.",
+    "url": "https://defold.com/manuals/building-blocks/",
+    "links": [],
+    "tags": [
+      "Defold",
+      "Collections",
+      "Project structure"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "gdevelop-event-reference",
+    "name": "GDevelop · Events reference",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Look up how event conditions select objects and actions change a scene.",
+    "detail": "The official events documentation provides definitions for conditions, actions, event types and sub-events. Use it when an action needs to affect only the instances selected by the conditions above it.",
+    "url": "https://wiki.gdevelop.io/gdevelop5/events/",
+    "links": [],
+    "tags": [
+      "GDevelop",
+      "Events",
+      "Object selection"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "cocos-component-lifecycle",
+    "name": "Cocos Creator · Component lifecycle",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Look up when Cocos Creator calls initialization, per-frame updates and cleanup.",
+    "detail": "The Creator 3.8 manual explains the order and scope of callbacks such as onLoad, start, update and onDestroy. Refer to the lifecycle chart before moving scene setup or listener cleanup between callbacks.",
+    "url": "https://docs.cocos.com/creator/3.8/manual/en/scripting/life-cycle-callbacks.html",
+    "links": [],
+    "tags": [
+      "Cocos Creator 3.8",
+      "TypeScript",
+      "Lifecycle"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "cocos-38-engine-sample-scenes",
+    "name": "Cocos Creator 3.8.7 · Engine feature scenes",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Open the official editable project and inspect engine features in isolated scenes.",
+    "detail": "The v3.8.7 branch contains the Creator project configuration, scripts and assets. Clone or download that branch and open it with the corresponding Cocos Creator series. Browse the scenes to find focused engine examples you can inspect separately.",
+    "url": "https://github.com/cocos/cocos-test-projects/tree/v3.8.7",
+    "links": [],
+    "tags": [
+      "Cocos Creator 3.8.7",
+      "Scenes",
+      "Editor project"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "phaser-scene-api-reference",
+    "name": "Phaser 4 · Scene API reference",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Look up the scene lifecycle, scene systems and parallel overlays.",
+    "detail": "The Phaser 4 API explains scene callbacks and documents the systems that provide the loader, renderer and input services. Use it to split loading, gameplay and UI and keep state in the appropriate scene.",
+    "url": "https://docs.phaser.io/api-documentation/class/scene",
+    "links": [],
+    "tags": [
+      "Phaser 4",
+      "Scene API",
+      "JavaScript"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "phaser4-vite-example-project",
+    "name": "Phaser 4 · Vite starter project",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Download Phaser Studio’s runnable browser starter with its scenes, assets and build scripts.",
+    "detail": "Open the official Phaser 4 template repository and download it or use the template. Inspect the package manifest to match the Phaser and Vite versions, then use the development and production tasks in the README. The example scene and local assets can be replaced with your own.",
+    "url": "https://github.com/phaserjs/template-vite",
+    "links": [
+      {
+        "label": "Official project templates",
+        "url": "https://phaser.io/oss/docs/phaser/getting-started/project-templates"
+      }
+    ],
+    "tags": [
+      "Phaser 4",
+      "Vite",
+      "JavaScript",
+      "Browser games"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "bevy-019-ecs-reference",
+    "name": "Bevy 0.19 · ECS reference",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Look up entities, components, systems, queries and resources in Bevy’s versioned API.",
+    "detail": "The published 0.19 Rust documentation describes the ECS types and explains how systems access shared resources and component data through queries. Select the version that matches your Cargo manifest when interpreting examples.",
+    "url": "https://docs.rs/bevy/0.19.0/bevy/ecs/index.html",
+    "links": [],
+    "tags": [
+      "Bevy 0.19",
+      "Rust",
+      "ECS",
+      "Queries"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "monogame-game-loop-reference",
+    "name": "MonoGame · Game loop reference",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Understand fixed and variable time steps and when MonoGame calls Update and Draw.",
+    "detail": "The official manual describes the default fixed-step loop, what happens when an update falls behind and how variable timing changes the role of elapsed time in your game logic.",
+    "url": "https://docs.monogame.net/articles/getting_to_know/whatis/game_loop/",
+    "links": [],
+    "tags": [
+      "MonoGame",
+      "C#",
+      "Game loop"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "monogame-platformer-solution",
+    "name": "MonoGame · Platformer 2D sample solution",
+    "category": "production",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Download a complete MonoGame project with levels, enemies and collectible items.",
+    "detail": "The 3.8.4 sample tree contains the platformer solution, game code and content files. Open Platformer2D after getting the repository. MonoGame also provides it as an mg2dstartkit project template.",
+    "url": "https://github.com/MonoGame/MonoGame.Samples/tree/3.8.4/Platformer2D",
+    "links": [
+      {
+        "label": "MonoGame samples and templates",
+        "url": "https://docs.monogame.net/articles/samples.html"
+      }
+    ],
+    "tags": [
+      "MonoGame 3.8.4",
+      "C#",
+      "Platformer",
+      "Content Pipeline"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "raylib-60-api-reference",
+    "name": "raylib · API reference sheet",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Find the framework’s functions for input, rendering, textures, models and sound.",
+    "detail": "The maintainer publishes a single-page API sheet grouped by module. Use the signatures beside the raylib examples to check which handles need loading and unloading and which functions run inside the frame loop.",
+    "url": "https://www.raylib.com/cheatsheet/cheatsheet.html",
+    "links": [],
+    "tags": [
+      "raylib",
+      "C",
+      "API reference"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "raylib-game-starter-project",
+    "name": "raylib · Game template with build files",
+    "category": "production",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Download the maintainer’s ready-to-build project with a minimal game loop and build configuration.",
+    "detail": "The repository includes the game sources and IDE/build files. Choose the platform path in the README, match its raylib version and replace the starter drawing code with your own. It is useful as a starting project when a single raylib sample file is too small.",
+    "url": "https://github.com/raysan5/raylib-game-template",
+    "links": [],
+    "tags": [
+      "raylib",
+      "C",
+      "Starter project",
+      "Game loop"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "love-project-configuration-reference",
+    "name": "LÖVE · Project configuration reference",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Look up window, module and identity settings for a LÖVE project.",
+    "detail": "The official wiki documents conf.lua and the options LÖVE reads before project startup. Use it to define window dimensions, save identity and modules in one place.",
+    "url": "https://love2d.org/wiki/Config_Files",
+    "links": [
+      {
+        "label": "LÖVE startup configuration source",
+        "url": "https://github.com/love2d/love/blob/main/src/modules/love/boot.lua"
+      }
+    ],
+    "tags": [
+      "LÖVE",
+      "Lua",
+      "Configuration"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "love-bytepath-source-project",
+    "name": "LÖVE · BYTEPATH project source",
+    "category": "production",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Inspect the original author’s full LÖVE project, from entry point to scenes, objects and assets.",
+    "detail": "The source repository contains main.lua, assets and the code used across the author’s development series. Use the project as a reference for organizing a larger Lua game. This is an older project, so check its configuration and engine compatibility before opening it.",
+    "url": "https://github.com/a327ex/BYTEPATH",
+    "links": [],
+    "tags": [
+      "LÖVE",
+      "Lua",
+      "Project source"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "renpy-language-basics-reference",
+    "name": "Ren’Py · Language basics",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Find the syntax rules for script statements, indentation, strings and identifiers.",
+    "detail": "The Ren’Py manual explains how scripts are written and read. It is a starting reference for editing dialogue and branches while keeping script blocks and comments valid.",
+    "url": "https://www.renpy.org/doc/html/language_basics.html",
+    "links": [],
+    "tags": [
+      "Ren’Py",
+      "Visual novels",
+      "Script reference"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "renpy-the-question-project",
+    "name": "Ren’Py · The Question sample project",
+    "category": "production",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Open the sample visual novel shipped with Ren’Py and trace dialogue, images and choices.",
+    "detail": "The sample’s game directory contains the scripts and presentation assets. Use The Question in the Ren’Py Launcher to open the bundled version, or review the matching project source in the engine repository.",
+    "url": "https://github.com/renpy/renpy/tree/master/the_question",
+    "links": [
+      {
+        "label": "Ren’Py quickstart",
+        "url": "https://www.renpy.org/doc/html/quickstart.html"
+      }
+    ],
+    "tags": [
+      "Ren’Py",
+      "Visual novels",
+      "Branching dialogue"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "puzzlescript-language-sections",
+    "name": "PuzzleScript · Rules and level structure",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Look up the sections of a PuzzleScript file and how rules and wins are defined.",
+    "detail": "The author’s documentation links to the object, collision layer, rule, win condition and level reference pages. Use it alongside the editor to understand how a complete plain-text project is assembled.",
+    "url": "https://www.puzzlescript.net/Documentation/documentation.html",
+    "links": [],
+    "tags": [
+      "PuzzleScript",
+      "Rules",
+      "Level design"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "puzzlescript-push-example-project",
+    "name": "PuzzleScript · Basic crate-pushing project",
+    "category": "production",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Get a complete editable PuzzleScript project with objects, push rules and levels in one file.",
+    "detail": "The engine repository publishes the full sample script used to demonstrate basic pushing. Download the text file or open the equivalent sample in the web editor, then study how collision layers, push rules, win conditions and maps work together.",
+    "url": "https://raw.githubusercontent.com/increpare/PuzzleScript/master/src/demo/sokoban_basic.txt",
+    "links": [
+      {
+        "label": "PuzzleScript editor",
+        "url": "https://www.puzzlescript.net/editor.html"
+      }
+    ],
+    "tags": [
+      "PuzzleScript",
+      "Editable source",
+      "Grid puzzles"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "threejs-installation-reference",
+    "name": "Three.js · Installation and addons",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Find the supported ways to load Three.js and keep core and addon versions aligned.",
+    "detail": "The official manual compares an npm project and a CDN import-map setup. It shows where addons such as OrbitControls and GLTFLoader come from and how to serve files for local development.",
+    "url": "https://threejs.org/manual/pages/installation.html",
+    "links": [],
+    "tags": [
+      "Three.js",
+      "JavaScript",
+      "Modules",
+      "Web rendering"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "r3f-canvas-reference",
+    "name": "React Three Fiber · Canvas reference",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Look up how Canvas configures the camera, renderer, device pixel ratio and frame loop.",
+    "detail": "The pmndrs reference documents Canvas props and the defaults Three Fiber creates. Use the renderer and event options when embedding a scene in a React application.",
+    "url": "https://r3f.docs.pmnd.rs/api/canvas",
+    "links": [],
+    "tags": [
+      "React Three Fiber",
+      "Canvas",
+      "Web rendering"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "r3f-next-starter-project",
+    "name": "React Three Fiber · Next.js starter project",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Download a complete pmndrs starter that puts a 3D canvas inside a Next.js application.",
+    "detail": "The repository includes routes, scene components, configuration and a package manifest. Clone or download it, check the pinned framework dependencies and use the README to start the included scene.",
+    "url": "https://github.com/pmndrs/react-three-next",
+    "links": [],
+    "tags": [
+      "React Three Fiber",
+      "Next.js",
+      "Starter project"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "babylon-scene-class-reference",
+    "name": "Babylon.js · Scene class reference",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Look up the scene APIs for cameras, render lists, meshes and asset management.",
+    "detail": "The official TypeDoc describes public Scene methods and properties. Use it alongside Babylon.js tutorials when connecting a scene to its render loop or looking up scene-owned objects.",
+    "url": "https://doc.babylonjs.com/typedoc/classes/BABYLON.Scene",
+    "links": [],
+    "tags": [
+      "Babylon.js",
+      "Scene API",
+      "TypeScript"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "babylon-summer-festival-project",
+    "name": "Babylon.js · Summer Festival project",
+    "category": "production",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Download the full Summer Festival tutorial project with game logic, scenes and art assets.",
+    "detail": "BabylonJS publishes the tutorial’s source, public assets and package files. Its written walkthrough targets an older Babylon.js release. Reproduce the sample with the dependency versions in the repository before adapting it.",
+    "url": "https://github.com/BabylonJS/SummerFestival",
+    "links": [
+      {
+        "label": "Written game tutorial",
+        "url": "https://doc.babylonjs.com/guidedLearning/createAGame"
+      }
+    ],
+    "tags": [
+      "Babylon.js",
+      "TypeScript",
+      "Complete sample"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "pixijs-scene-graph-reference",
+    "name": "PixiJS · Scene graph reference",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Read how transforms, alpha, nesting and rendering order compose in PixiJS containers.",
+    "detail": "The PixiJS 8 guide describes the relationship between parent and child objects. Use it to determine why a child follows its parent and where to place HUD layers that must remain over gameplay.",
+    "url": "https://pixijs.com/8.x/guides/concepts/scene-graph",
+    "links": [],
+    "tags": [
+      "PixiJS 8",
+      "Scene graph",
+      "2D rendering"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "pixijs-vite-starter-project",
+    "name": "PixiJS · Vite and TypeScript starter",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Get the official Vite template with a PixiJS entry point, sample assets and build setup.",
+    "detail": "The official create-pixi scaffolder assembles the Vite and TypeScript example as a local project with build scripts, an entry point and assets. Choose bundler-vite in the tool and check the Node.js requirement in the current project README.",
+    "url": "https://github.com/pixijs/create-pixi",
+    "links": [
+      {
+        "label": "PixiJS quick start",
+        "url": "https://pixijs.com/8.x/guides/getting-started/quick-start"
+      }
+    ],
+    "tags": [
+      "PixiJS",
+      "Vite",
+      "TypeScript",
+      "Starter project"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "playcanvas-user-manual",
+    "name": "PlayCanvas · Official user manual",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Find the official Engine and Editor references for scene setup, scripting, rendering and web publishing.",
+    "detail": "Use the entities and components chapters for scene structure, then consult scripting, physics, UI and publishing as the project needs them. The Engine API reference lists available classes and methods. The AI development chapter shows how to supply project context and verify changes in a browser.",
+    "url": "https://developer.playcanvas.com/user-manual/",
+    "links": [
+      {
+        "label": "PlayCanvas API reference",
+        "url": "https://api.playcanvas.com/"
+      },
+      {
+        "label": "Official AI development guide",
+        "url": "https://developer.playcanvas.com/user-manual/engine/developing-with-ai/"
+      }
+    ],
+    "tags": [
+      "PlayCanvas",
+      "Official documentation",
+      "Scenes and components",
+      "Web export"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-10"
+  },
+  {
+    "id": "playcanvas-first-physics-game",
+    "name": "PlayCanvas · Build a first physics game",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Build Can Knockdown in the browser editor and publish a playable link.",
+    "detail": "Start from an empty project, stack cans with dynamic rigid bodies and add a ball controlled by the arrow keys. Preview and tune the physical behavior through Live Link, then publish the build. The tutorial requires a free PlayCanvas account and a desktop browser. The linked demo shows the finished exercise.",
+    "url": "https://developer.playcanvas.com/user-manual/editor/getting-started/your-first-app/",
+    "links": [
+      {
+        "label": "Play the finished Can Knockdown demo",
+        "url": "https://playcanv.as/p/gLOk3TQH/"
+      }
+    ],
+    "tags": [
+      "PlayCanvas",
+      "Beginner",
+      "Rigid bodies",
+      "Web publishing"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-10"
+  },
+  {
+    "id": "playcanvas-platformer-starter",
+    "name": "PlayCanvas · TypeScript platformer starter",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Generate an editable Vite and TypeScript platformer starter with sprites, keyboard input and an orthographic camera.",
+    "detail": "Use the official create-playcanvas scaffolder, select the Engine format and choose the Platformer starter. It creates a local project you can run with Vite and edit in your own code editor. Compare it with the publisher’s live preview before changing its input or sprite animation. The scaffolder repository is MIT licensed.",
+    "url": "https://developer.playcanvas.com/user-manual/getting-started/start-with-create-playcanvas/",
+    "links": [
+      {
+        "label": "Run the platformer starter preview",
+        "url": "https://playcanvas.github.io/create-playcanvas/engine/platformer/"
+      }
+    ],
+    "tags": [
+      "PlayCanvas",
+      "TypeScript",
+      "Vite",
+      "Starter project",
+      "Platformer"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-10"
+  },
+  {
+    "id": "construct-3-manual",
+    "name": "Construct 3 · Official manual",
+    "category": "engines",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Look up layouts, event sheets, behaviors, and the Construct 3 editor in Scirra’s reference manual.",
+    "detail": "Use the manual to understand how layouts and objects connect to event sheets, then look up the behavior or plugin used by your project. The project-saving reference explains how to save editable .c3p files and reopen them in the editor.",
+    "url": "https://www.construct.net/en/make-games/manuals/construct-3",
+    "links": [
+      {
+        "label": "Save and open .c3p projects",
+        "url": "https://www.construct.net/en/make-games/manuals/construct-3/overview/saving-projects"
+      }
+    ],
+    "tags": [
+      "Construct 3",
+      "Reference",
+      "Layouts",
+      "Event sheets",
+      "Behaviors"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-10"
+  },
+  {
+    "id": "construct-3-spell-caster-tutorial",
+    "name": "Construct 3 · Build Spell Caster",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Follow Scirra’s beginner tutorial to build a top-down Spell Caster game in the browser editor.",
+    "detail": "Start from an empty project, arrange the sprites and layers, then use built-in behaviors and event sheets to make the player, monsters, and projectiles interact. Preview the layout as you work to check movement, shooting, and collisions.",
+    "url": "https://www.construct.net/en/tutorials/beginners-guide-to-construct-3-1",
+    "links": [
+      {
+        "label": "Open Construct 3",
+        "url": "https://editor.construct.net/"
+      }
+    ],
+    "tags": [
+      "Construct 3",
+      "Beginner",
+      "Top-down game",
+      "Behaviors",
+      "Event sheets"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-10"
+  },
+  {
+    "id": "construct-3-platformer-project",
+    "name": "Construct 3 · Platformer Abstraction project",
+    "category": "engines",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Download the editable platformer-abstraction.c3p file to inspect a finished 2D platformer.",
+    "detail": "Open the .c3p in Construct 3 and inspect its layouts, event sheets, and built-in Platform and Solid behaviors. Use Preview in the editor to test the level, then return to the project to change how it plays. The Free edition’s limits may affect editing or exporting examples.",
+    "url": "https://www.construct.net/en/tutorials/platformer-game-2329",
+    "links": [
+      {
+        "label": "Read the project walkthrough",
+        "url": "https://www.construct.net/en/tutorials/platformer-game-2329"
+      },
+      {
+        "label": "Download editable .c3p project",
+        "url": "https://construct-static.com/tutorials/downloads/133686/platformer-abstraction.c3p"
+      },
+      {
+        "label": "Open Construct 3",
+        "url": "https://editor.construct.net/"
+      }
+    ],
+    "tags": [
+      "Construct 3",
+      "Platformer",
+      "Editable project",
+      "Tilemap",
+      "Event sheets"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-10"
+  }
+]

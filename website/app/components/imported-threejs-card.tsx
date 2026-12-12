@@ -1,5 +1,4 @@
-import type { ContentEntry, OriginalGameLink } from "../../content/models";
-import type { LearningMedia } from "../../src/data/learningMedia";
+import type { CatalogGame } from "../lib/game-catalog.server";
 import { GameCard } from "./game-card";
 
 /** Reuse an existing project record; do not manufacture a second game or playable link. */
@@ -7,14 +6,7 @@ export function ImportedThreejsCard({
   entry,
   media,
   gameLink,
-}: {
-  entry: Pick<
-    ContentEntry<"threejs-game">,
-    "key" | "id" | "data" | "description" | "descriptionLanguage" | "url"
-  >;
-  media?: LearningMedia;
-  gameLink?: OriginalGameLink;
-}) {
+}: Extract<CatalogGame, { type: "imported" }>) {
   const game = entry.data;
   return (
     <GameCard

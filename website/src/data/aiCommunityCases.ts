@@ -2,6 +2,83 @@ import type { LearningPath } from './learningTypes'
 
 export const aiCommunityCases: LearningPath[] = [
   {
+    id: "otherlife-life-crossroads",
+    title: "Otherlife",
+    description:
+      "Start a life from a randomly assigned birthplace. Make choices about school, work, and relationships, then return to a decision to follow a different timeline.",
+    engine: "JavaScript · Canvas · Node.js",
+    track: "2d",
+    category: "ai-assisted",
+    aiUse:
+      "LancerLSY credits Codex with most implementation under the creator’s direction. The browser release uses its local story engine. An optional DeepSeek connection in the self-hosted edition adds dialogue and narration, while simulation rules still resolve major outcomes.",
+    steps: [
+      "Start a life in the browser and follow an early event through to a choice.",
+      "Revisit a decision and compare the two timeline branches.",
+      "Read the creator’s account of using Codex and trace where a story event is resolved in the local rules.",
+    ],
+    tutorial: {
+      label: "Read the developer’s AI workflow notes",
+      url: "https://github.com/LancerLSY/life-crossroads/blob/main/docs/ai-assisted-development.md",
+      kind: "build-log",
+    },
+    demo: {
+      label: "Play Otherlife",
+      url: "https://lancerlsy.github.io/life-crossroads/",
+      kind: "playable",
+      note: "Simplified Chinese browser build. The hosted game saves progress in this browser and requires no model key.",
+    },
+    source: {
+      label: "Open the complete Otherlife project",
+      url: "https://github.com/LancerLSY/life-crossroads",
+      scope: "complete-project",
+      note: "Includes the browser game and local Node.js server. The MIT grant covers original materials the author can license. See NOTICE for third-party terms.",
+    },
+    evidence: {
+      label: "Read the creator’s game and model disclosures",
+      url: "https://github.com/LancerLSY/life-crossroads#readme",
+      note: "The README identifies Codex development, the local story engine in the hosted build, and the optional DeepSeek features for self-hosting.",
+    },
+    resourceIds: ["codex"],
+  },
+  {
+    id: "nomad-space-shooter",
+    title: "Space Shooter (Nomad Worker Studio)",
+    description:
+      "Fly through three waves of enemy formations and boss fights in a compact Canvas shooter with keyboard and gamepad support.",
+    engine: "JavaScript · Canvas · Web Audio",
+    track: "2d",
+    category: "ai-assisted",
+    aiUse:
+      "Nomad Worker Studio describes directing Claude Code in Japanese to plan, implement, and publish the game, then asking it for targeted changes such as keyboard pause.",
+    steps: [
+      "Start a round and test movement, fire, and pause.",
+      "Compare the author’s design notes with the enemy formation and input logic in the single HTML file.",
+    ],
+    tutorial: {
+      label: "Read the creator’s Japanese build log",
+      url: "https://note.com/nwstudio/n/n8173cc917f46",
+      kind: "build-log",
+    },
+    demo: {
+      label: "Play Space Shooter",
+      url: "https://nomad-worker-studio.github.io/space-shooter/",
+      kind: "playable",
+      note: "Press Enter to start. Use the arrow keys to move, Space to fire, and Esc to pause.",
+    },
+    source: {
+      label: "Open the Space Shooter project",
+      url: "https://github.com/nomad-worker-studio/space-shooter",
+      scope: "complete-project",
+      note: "The repository includes the self-contained game, design brief, and specification. The README declares the game public domain.",
+    },
+    evidence: {
+      label: "Read Nomad Worker Studio’s Claude Code attribution",
+      url: "https://note.com/nwstudio/n/n8173cc917f46",
+      note: "The author’s article links to the browser build and credits Claude Code, including for revisions and publication.",
+    },
+    resourceIds: ["claude-code"],
+  },
+  {
     id: 'claude-agent-team-tetris',
     title: 'Tetris built by an AI agent team',
     description: 'A complete browser game with a published account of how three Claude Code teammates divided the rules, rendering, and controls.',
@@ -37,7 +114,7 @@ export const aiCommunityCases: LearningPath[] = [
       url: 'https://github.com/caiguanhao/tetris#the-prompt-used-to-spawn-the-team',
       note: 'The author publishes the team prompt, individual assignments, model name, and coordination sequence. This is a documented AI-assisted build.',
     },
-    resourceIds: ['claude-code', 'playwright-mcp'],
+    resourceIds: ['claude-code'],
   },
   {
     id: 'tower-of-time-ai-build',

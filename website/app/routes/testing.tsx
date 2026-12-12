@@ -3,21 +3,10 @@ import {
   useLocation,
   type LoaderFunctionArgs,
 } from "react-router";
-import {
-  Activity,
-  Box,
-  Boxes,
-  ClipboardCheck,
-  FlaskConical,
-  Gamepad2,
-  Globe,
-  Layers3,
-  MonitorCheck,
-  Search,
-  Workflow,
-} from "lucide-react";
+import { Box, Boxes, Globe, Layers3, Search } from "lucide-react";
 import { LayoutGrid, testingKindGlyphs } from "../lib/catalog";
 import { useClientQuery } from "../lib/client-query";
+import { CatalogSearchInput } from "../components/catalog-search-input";
 import { content, contentFor } from "../../content/registry.server";
 import {
   testingBrowserOptions,
@@ -26,12 +15,10 @@ import {
   selectTestingStarters,
 } from "../../content/testing-browser";
 import { testingSearchText } from "../../content/testing-browser.server";
-import { resourceSearchText } from "../../content/resource-search.server";
-import { matchesSearch } from "../../content/matching";
 import {
-  compareDirectoryTitles,
-  parseDirectorySearchQuery,
-} from "../../content/directory-search";
+  findTestingTools,
+  testingToolGroups,
+} from "../../content/testing-execution-tools";
 import { CatalogIcon } from "../components/catalog-icon";
 import { TestingResourceCard } from "../components/testing-resource-card";
 import { TestingStarterCard } from "../components/testing-starter-card";
@@ -40,72 +27,27 @@ import { IndexEmpty, IndexHero } from "../components/catalog-browser";
 import type { CSSProperties } from "react";
 export { shouldRevalidateCollection as shouldRevalidate } from "../lib/collection-query";
 
-const executionGroups = [
-  {
-    label: "Godot",
-    icon: Box,
-    tools: [
-      { id: "godot-gut", icon: FlaskConical },
-      { id: "gdunit4", icon: FlaskConical },
-    ],
-  },
-  {
-    label: "Unity",
-    icon: Layers3,
-    tools: [
-      { id: "unity-test-framework", icon: FlaskConical },
-      { id: "game-ci", icon: Workflow },
-    ],
-  },
-  {
-    label: "Unreal Engine",
-    icon: Boxes,
-    tools: [
-      { id: "unreal-automation-tests", icon: ClipboardCheck },
-      { id: "unreal-gauntlet", icon: Gamepad2 },
-      { id: "unreal-insights", icon: Activity },
-    ],
-  },
-  {
-    label: "Web",
-    icon: Globe,
-    tools: [{ id: "playwright-test", icon: MonitorCheck }],
-  },
-];
+const engineIcons = {
+  Godot: Box,
+  Unity: Layers3,
+  "Unreal Engine": Boxes,
+  Web: Globe,
+};
 
 export function loader({ request }: LoaderFunctionArgs) {
   const localized = contentFor(request);
-  const toolSearch = resourceSearchText();
-  const executionTools = localized
-    .all("resource")
-    .filter((entry) => entry.data.category === "testing")
-    .map((entry) => ({
-      id: entry.id,
-      title: entry.title,
-      url: entry.url,
-      searchText: toolSearch[entry.id] || entry.title,
-    }));
   return {
     entries: localized.all("testing"),
     packs: localized.all("testing-pack"),
     options: testingBrowserOptions(content.all("testing")),
     searchText: testingSearchText(),
-    executionTools,
   };
 }
 
 export default function Testing() {
   const { t } = useSiteI18n();
-  const { entries, packs, options, searchText, executionTools } =
+  const { entries, packs, options, searchText } =
     useLoaderData<typeof loader>();
-  const toolsById = new Map(executionTools.map((tool) => [tool.id, tool]));
-  const publishedExecutionGroups = executionGroups.map((group) => ({
-    ...group,
-    tools: group.tools.flatMap(({ id, icon }) => {
-      const tool = toolsById.get(id);
-      return tool ? [{ ...tool, icon }] : [];
-    }),
-  }));
   const [params] = useClientQuery();
   const location = useLocation();
   const navigate = useNavigate();
@@ -114,20 +56,7 @@ export default function Testing() {
   const { kind, use, terms, dimension } = filters;
   const filtered = selectTestingEntries(entries, filters, searchText);
   const starters = selectTestingStarters(packs, filtered, filters);
-  const search = parseDirectorySearchQuery(filters.query);
-  const matchingTools = !search.empty
-    ? executionTools
-        .filter((entry) => matchesSearch(entry.searchText, search))
-        .sort((a, b) => compareDirectoryTitles(search, a.title, b.title))
-        .slice(0, 6)
-    : [];
-  const toolSearchUrl =
-    "/resources/?" +
-    new URLSearchParams({
-      collection: "all",
-      category: "testing",
-      ...(filters.query ? { q: filters.query } : {}),
-    }).toString();
+  const matchingTools = findTestingTools(query);
   const invalid = (["kind", "use", "terms", "dimension"] as const).filter(
     (key) => params.has(key) && params.get(key) !== filters[key],
   );
@@ -147,7 +76,7 @@ export default function Testing() {
   const update = (key: string, value: string) => {
     const next = new URLSearchParams(window.location.search);
     for (const key of invalid) next.delete(key);
-    if (!value || value === "all") next.delete(key);
+    if (!value || (key !== "q" && value === "all")) next.delete(key);
     else next.set(key, value);
     return applyFilters(next);
   };
@@ -182,19 +111,13 @@ export default function Testing() {
         )}
       />
       <IndexHero
-        pillar="tools"
-        title="Give your ideas a real test."
+        chapter="testing"
+        title="Testing library"
         lede="Projects, environments and assets for repeatable tests, with setup steps and case-specific checks."
-        count={entries.length}
-        countLabel="testing resources"
+        total={{ count: entries.length, label: "testing resources" }}
       >
         <div className="heading-links">
-          <Link to="/docs/reference/testing-library/">
-            {t("Read the testing guide")}
-          </Link>
-          <Link to="/docs/evaluation/development-evaluation/">
-            {t("What should you measure?")}
-          </Link>
+          <a href="#testing-materials">{t("Search testing resources")}</a>
         </div>
       </IndexHero>
       <div className="ix-wrap">
@@ -205,36 +128,26 @@ export default function Testing() {
               <h3>{t("Test an existing project")}</h3>
               <p>
                 {t(
-                  "Choose a test runner, CI workflow or profiler for your project. These links open tools and guides in Resources.",
+                  "Open the official project or documentation for your test runner, CI workflow or profiler.",
                 )}
               </p>
               <dl className="testing-engine-tools">
-                {publishedExecutionGroups
-                  .filter(({ tools }) => tools.length > 0)
-                  .map(({ label, icon, tools }) => (
-                    <div key={label}>
-                      <dt className="inline-icon-label">
-                        <CatalogIcon icon={icon} size="small" />
-                        {label}
-                      </dt>
-                      <dd>
-                        {tools.map((tool) => (
-                          <Link
-                            key={tool.id}
-                            to={tool.url}
-                            className="inline-icon-label"
-                          >
-                            <CatalogIcon icon={tool.icon} size="inline" />
-                            {tool.title}
-                          </Link>
-                        ))}
-                      </dd>
-                    </div>
-                  ))}
+                {testingToolGroups.map(({ engine, tools }) => (
+                  <div key={engine}>
+                    <dt className="inline-icon-label">
+                      <CatalogIcon icon={engineIcons[engine]} size="small" />
+                      {engine}
+                    </dt>
+                    <dd>
+                      {tools.map((tool) => (
+                        <a key={tool.url} href={tool.url}>
+                          {tool.title}
+                        </a>
+                      ))}
+                    </dd>
+                  </div>
+                ))}
               </dl>
-              <Link to="/resources/?collection=all&category=testing">
-                {t("More testing tools and guides")}
-              </Link>
             </article>
             <article>
               <h3>{t("Test a change or asset pipeline")}</h3>
@@ -270,23 +183,25 @@ export default function Testing() {
                   </Link>
                 </li>
                 <li>
-                  <Link to="/docs/evaluation/development-evaluation/">
-                    {t("Development evaluation methods")}
-                  </Link>
+                  <Link to="/agents/">{t("Agent toolkit")}</Link>
                 </li>
               </ul>
             </article>
           </div>
         </section>
-        <div className="ix-bar testing-filters" id="testing-materials">
+        <div
+          className="ix-bar testing-filters"
+          id="testing-materials"
+          tabIndex={-1}
+        >
           <label className="ix-search">
             <Search size={18} aria-hidden="true" />
-            <input
+            <CatalogSearchInput
               type="search"
               aria-label={t("Search testing resources")}
               placeholder={t("Find a game, environment, or asset library…")}
               value={query}
-              onChange={(event) => update("q", event.target.value)}
+              onSearch={(value) => update("q", value)}
             />
           </label>
           <div className="ix-bar-selects">
@@ -334,25 +249,16 @@ export default function Testing() {
             </label>
           </div>
         </div>
-        {!search.empty && (
+        {matchingTools.length > 0 && (
           <aside className="testing-tool-search">
-            <p>
-              {t(
-                "Test runners and QA services are listed in Resources. The results below are test materials.",
-              )}{" "}
-              <Link to={toolSearchUrl}>
-                {t("Search testing tools and guides")}
-              </Link>
-            </p>
-            {matchingTools.length > 0 && (
-              <ul>
-                {matchingTools.map((tool) => (
-                  <li key={tool.id}>
-                    <Link to={tool.url}>{tool.title}</Link>
-                  </li>
-                ))}
-              </ul>
-            )}
+            <p>{t("Matching testing tools")}</p>
+            <ul>
+              {matchingTools.map((tool) => (
+                <li key={tool.url}>
+                  <a href={tool.url}>{tool.title}</a>
+                </li>
+              ))}
+            </ul>
           </aside>
         )}
         <div className="ix-cats">
@@ -449,7 +355,7 @@ export default function Testing() {
               />
             ))}
           </div>
-        ) : (
+        ) : !matchingTools.length ? (
           <IndexEmpty
             title="No resources match these filters."
             body="Clear filters or try another goal, resource type, dimension or keyword."
@@ -458,7 +364,7 @@ export default function Testing() {
               {t("Clear filters")}
             </button>
           </IndexEmpty>
-        )}
+        ) : null}
       </div>
     </main>
   );

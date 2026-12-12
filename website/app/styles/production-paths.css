@@ -1,0 +1,124 @@
+.production-paths {
+  margin-top: 14px;
+  border-block: 1px solid var(--line);
+  scroll-margin-top: calc(var(--header-h) + 14px);
+}
+.production-paths nav,
+.production-callout {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+}
+.production-paths :is(a, button, strong) {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  font-size: 0.875rem;
+  font-weight: 590;
+  line-height: 1.42;
+}
+.production-paths nav a {
+  position: relative;
+  min-height: 44px;
+  color: var(--body);
+}
+.production-paths nav a[aria-current]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  background: currentColor;
+}
+.production-paths
+  :is(
+    nav a[aria-current],
+    nav a:hover,
+    .production-callout a,
+    .production-callout strong,
+    .production-callout button
+  ) {
+  color: var(--accent);
+}
+.production-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(215px, 100%), 1fr));
+  gap: 6px;
+  margin: 12px 0 2px;
+}
+.production-steps button {
+  min-height: 42px;
+  padding: 7px 10px;
+  color: var(--ink);
+  text-align: start;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--panel);
+}
+.production-steps button:is([aria-pressed="true"], :hover) {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  background: var(--accent-soft);
+}
+.production-steps span,
+.production-steps small {
+  font: 500 0.75rem/1.2 var(--font-mono);
+  color: var(--muted);
+}
+.production-steps span {
+  color: var(--accent);
+}
+.production-steps small {
+  margin-inline-start: auto;
+}
+.production-callout {
+  font-size: 0.875rem;
+  color: var(--body);
+  line-height: 1.6;
+  padding: 8px 0;
+}
+.production-callout > span {
+  flex: 1 1 420px;
+}
+.production-callout strong {
+  vertical-align: middle;
+  margin-inline-end: 6px;
+}
+.production-callout :is(a, button) {
+  min-height: 34px;
+}
+.production-callout :is(a, button):hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 700px) {
+  .production-paths nav,
+  .production-steps {
+    display: grid;
+    gap: 5px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .production-paths nav {
+    padding: 4px 0;
+  }
+  .production-paths nav a {
+    min-height: 39px;
+  }
+  .production-paths :is(button, a) {
+    font-size: 0.8125rem;
+  }
+  .production-paths svg {
+    flex-shrink: 0;
+  }
+  .production-steps button {
+    padding: 7px;
+    gap: 5px;
+    min-height: 44px;
+  }
+  .production-steps span {
+    font-size: 0.69rem;
+  }
+  .production-callout {
+    justify-content: space-between;
+  }
+}

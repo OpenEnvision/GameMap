@@ -6,7 +6,6 @@ import { pages } from "../../content/site";
 import { searchKindInScope, type SearchScope } from "./search-scopes";
 
 const browsePages = [
-  ["docs", "docs", ["Learn", "Docs", "Documentation", "Learning guides"]],
   ["resources", "tools", ["Tool library"]],
   ["agents", "tools", ["Agents", "Coding agents"]],
   ["testing", "tools", ["Test library"]],
@@ -41,34 +40,11 @@ const navigation = {
   zh: navigationDocuments("zh"),
 };
 const pending = new Map<string, Promise<SearchIndex>>();
-const preferredDocuments = new WeakMap<SearchIndex, SearchDocument[]>();
 
-function preferCurrentLanguage(index: SearchIndex, locale: Locale) {
-  const cached = preferredDocuments.get(index);
-  if (cached) return cached;
-  const keys = new Set(index.documents.map(({ key }) => key));
-  const documents = index.documents.filter(({ key, kind }) => {
-    if (kind !== "document") return true;
-    if (locale === "en" && key.startsWith("document:zh/"))
-      return !keys.has(`document:${key.slice("document:zh/".length)}`);
-    if (locale === "zh" && !key.startsWith("document:zh/"))
-      return !keys.has(`document:zh/${key.slice("document:".length)}`);
-    return true;
-  });
-  preferredDocuments.set(index, documents);
-  return documents;
-}
-
-function loadSearchIndex(
-  locale: Locale,
-  scope: SearchScope,
-  includeText: boolean,
-) {
-  const filename = !includeText
-    ? "search-quick-index.json"
-    : scope === "docs"
-      ? "docs-search-index.json"
-      : "search-index.json";
+function loadSearchIndex(locale: Locale, includeText: boolean) {
+  const filename = includeText
+    ? "search-index.json"
+    : "search-quick-index.json";
   const path = `${import.meta.env.BASE_URL}${locale === "zh" ? "zh/" : ""}${filename}`;
   const existing = pending.get(path);
   if (existing) return existing;
@@ -99,20 +75,9 @@ export interface AtlasSearchResult {
   textMatch?: boolean;
 }
 
-function isArchivedDocument(document: SearchDocument) {
-  return /^document:(?:zh\/)?(?:remote\/|remote-source-index$)/.test(
-    document.key,
-  );
-}
-
 function resultLabel(document: SearchDocument, locale: Locale) {
   const { kind } = document;
   if (kind === "navigation") return translate(locale, "Site page");
-  if (kind === "document")
-    return translate(
-      locale,
-      isArchivedDocument(document) ? "Archived source" : "Learn",
-    );
   if (kind === "repository-research") return translate(locale, "Repository");
   return translate(
     locale,
@@ -137,8 +102,7 @@ export async function dialogSearch(
   includeText: boolean,
 ): Promise<AtlasSearchResult[]> {
   if (!parseSearchQuery(query).tokens.length) return [];
-  const index = await loadSearchIndex(locale, scope, includeText);
-  const documents = preferCurrentLanguage(index, locale);
+  const { documents } = await loadSearchIndex(locale, includeText);
   const matches = rankSearchMatches(
     [
       ...navigation[locale]
@@ -153,8 +117,7 @@ export async function dialogSearch(
   );
   const seen = new Set<string>();
   const results: AtlasSearchResult[] = [];
-  for (const { document, score, textMatch, excerpt } of matches) {
-    if (!includeText && score < 185 && isArchivedDocument(document)) continue;
+  for (const { document, textMatch, excerpt } of matches) {
     if (seen.has(document.url)) continue;
     seen.add(document.url);
     results.push({

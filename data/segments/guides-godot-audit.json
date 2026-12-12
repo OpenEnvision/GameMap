@@ -1,0 +1,396 @@
+[
+  {
+    "id": "godot-gdscript-language-reference",
+    "name": "Godot · GDScript language reference",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Look up the syntax used in scripts attached to Godot scenes.",
+    "detail": "The Godot 4.7 reference covers declarations, typed collections, functions, signals and annotations. Use its annotated script to trace how a member variable, an @onready reference and a method fit into a node script.",
+    "url": "https://docs.godotengine.org/en/4.7/tutorials/scripting/gdscript/gdscript_basics.html",
+    "links": [
+      {
+        "label": "Static typing in GDScript",
+        "url": "https://docs.godotengine.org/en/4.7/tutorials/scripting/gdscript/static_typing.html"
+      }
+    ],
+    "tags": [
+      "GDScript",
+      "Language reference",
+      "Static typing"
+    ],
+    "stages": [
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-csharp-dotnet-basics",
+    "name": "Godot · C# editor and project setup",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Set up the .NET edition of Godot and understand how a C# script becomes part of a project.",
+    "detail": "The 4.7 manual identifies the .NET editor and SDK prerequisites, explains how to connect an external editor and shows what Godot generates when you attach the first C# script. Refer to the build and naming notes when comparing an example with GDScript.",
+    "url": "https://docs.godotengine.org/en/4.7/tutorials/scripting/c_sharp/c_sharp_basics.html",
+    "links": [
+      {
+        "label": "C# API differences from GDScript",
+        "url": "https://docs.godotengine.org/en/4.7/tutorials/scripting/c_sharp/c_sharp_differences.html"
+      }
+    ],
+    "tags": [
+      "C#",
+      ".NET",
+      "Editor setup"
+    ],
+    "stages": [
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-node-lifecycle",
+    "name": "Godot · Node lifecycle and processing order",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Check when a parent and its children enter the scene tree, become ready and leave it.",
+    "detail": "Use the Godot 4.7 Node reference to compare _enter_tree(), _ready() and _exit_tree() on a parent and child. It also distinguishes the frame callback from the fixed physics callback. Those details determine when a child reference is ready and where movement code belongs.",
+    "url": "https://docs.godotengine.org/en/4.7/classes/class_node.html",
+    "links": [
+      {
+        "label": "Using the scene tree",
+        "url": "https://docs.godotengine.org/en/4.7/tutorials/scripting/scene_tree.html"
+      }
+    ],
+    "tags": [
+      "Nodes",
+      "Scene tree",
+      "Lifecycle",
+      "Physics processing"
+    ],
+    "stages": [
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-resource-types",
+    "name": "Godot · Resources, scenes and shared data",
+    "category": "engines",
+    "type": "docs",
+    "collection": "learning",
+    "summary": "Distinguish data embedded in a scene from a resource file shared by several scenes.",
+    "detail": "The Godot 4.7 manual compares nodes with resources, built-in data with external files, and loading a resource with instantiating a PackedScene. Its custom Resource example shows how to expose editable data fields in the Inspector.",
+    "url": "https://docs.godotengine.org/en/4.7/tutorials/scripting/resources.html",
+    "links": [
+      {
+        "label": "Resource class reference",
+        "url": "https://docs.godotengine.org/en/4.7/classes/class_resource.html"
+      }
+    ],
+    "tags": [
+      "Resources",
+      "PackedScene",
+      "Inspector",
+      "Data assets"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-connect-node-signals",
+    "name": "Godot · Connect a button and timer with signals",
+    "category": "engines",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Make a button stop a moving sprite and a timer toggle its visibility.",
+    "detail": "Start with the moving sprite from Godot’s step-by-step lessons. Connect the button’s pressed signal in the editor, then connect a Timer’s timeout signal in code. Run the scene to compare the two connections. The page includes the complete script in GDScript and C#.",
+    "url": "https://docs.godotengine.org/en/4.7/getting_started/step_by_step/signals.html",
+    "links": [
+      {
+        "label": "Previous lesson and starting scene",
+        "url": "https://docs.godotengine.org/en/4.7/getting_started/step_by_step/scripting_player_input.html"
+      }
+    ],
+    "tags": [
+      "Signals",
+      "GDScript",
+      "C#",
+      "Buttons",
+      "Timer"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-control-anchors",
+    "name": "Godot · Center a control as its window resizes",
+    "category": "engines",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Combine relative anchors with pixel offsets to keep a control centered.",
+    "detail": "Follow the 4.7 manual’s centering exercise on a Control node. Put the anchors at the parent’s midpoint and offset the edges by half the control’s size. Resize the parent, then compare the result with applying an anchor preset in the editor.",
+    "url": "https://docs.godotengine.org/en/4.7/tutorials/ui/size_and_anchors.html",
+    "links": [
+      {
+        "label": "Control layout properties",
+        "url": "https://docs.godotengine.org/en/4.7/classes/class_control.html"
+      }
+    ],
+    "tags": [
+      "Control",
+      "Anchors",
+      "Offsets",
+      "Responsive UI"
+    ],
+    "stages": [
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-spring-arm-camera",
+    "name": "Godot · Keep a follow camera outside walls",
+    "category": "production",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Build a third-person camera rig whose spring arm retracts when scenery gets in the way.",
+    "detail": "In Godot 4.7, arrange a pivot, SpringArm3D and Camera3D. Set the arm length and keep the camera as its direct child so the arm can use the camera shape. Move the rig close to a wall and compare the available camera distance with open space.",
+    "url": "https://docs.godotengine.org/en/4.7/tutorials/3d/spring_arm.html",
+    "links": [
+      {
+        "label": "SpringArm3D reference",
+        "url": "https://docs.godotengine.org/en/4.7/classes/class_springarm3d.html"
+      }
+    ],
+    "tags": [
+      "SpringArm3D",
+      "Third-person camera",
+      "Collision"
+    ],
+    "stages": [
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-first-3d-squash",
+    "name": "Godot · Build the 3D Squash the Creeps game",
+    "category": "production",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Build a complete small 3D game with jumping, enemy spawning, a score and a retry screen.",
+    "detail": "Work through the Godot 4.7 tutorial in order. Move a character across a floor, detect a stomp, animate the character and display the score. The matching 4.7 demo ZIP contains the finished GDScript project for comparison with your version.",
+    "url": "https://docs.godotengine.org/en/4.7/getting_started/first_3d_game/index.html",
+    "links": [
+      {
+        "label": "Download the finished GDScript project",
+        "url": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/3d_squash_the_creeps.zip"
+      }
+    ],
+    "tags": [
+      "Godot 4.7",
+      "First 3D game",
+      "CharacterBody3D",
+      "Score UI"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-csharp-dodge",
+    "name": "Godot · Dodge the Creeps in C#",
+    "category": "production",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Open the finished .NET game and trace movement, enemy spawning and scoring through its scenes.",
+    "detail": "Import the ZIP in the .NET edition of Godot 4.7. It includes project.godot, the C# project and solution, plus separate Player, Mob, HUD and Main scripts. Play a round and inspect how the HUD and game scene react when the player is hit.",
+    "url": "https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/mono/dodge_the_creeps",
+    "links": [
+      {
+        "label": "Download the Godot 4.7 C# project",
+        "url": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/mono_dodge_the_creeps.zip"
+      }
+    ],
+    "tags": [
+      "Godot 4.7",
+      "C#",
+      ".NET",
+      "2D game",
+      "Compatibility"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-csharp-25d-projection",
+    "name": "Godot · Project a 3D position onto a 2D sprite",
+    "category": "engines",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Explore a working 2.5D editor and game that draw sprites from three-dimensional positions.",
+    "detail": "Use the .NET edition of Godot 4.7. The project contains C# and a small amount of GDScript. Compare top-down, side and isometric projections, then follow Node25D and Basis25D to see how the same spatial coordinates become different 2D layouts.",
+    "url": "https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/mono/2.5d",
+    "links": [
+      {
+        "label": "Download the Godot 4.7 C# project",
+        "url": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/mono_2.5d.zip"
+      }
+    ],
+    "tags": [
+      "Godot 4.7",
+      "C#",
+      "2.5D",
+      "Isometric",
+      "Editor plugin"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-platformer-3d-demo",
+    "name": "Godot · Explore a multidirectional 3D platformer",
+    "category": "production",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Run a complete platforming level and trace directional input through acceleration, turning and jumps.",
+    "detail": "Open the Godot 4.7 Forward+ project. Its GDScript controller combines horizontal input with separate vertical velocity on CharacterBody3D. Inspect the player scene, coins, enemies and touch-screen controls while comparing ground movement with a jump.",
+    "url": "https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/3d/platformer",
+    "links": [
+      {
+        "label": "Download the complete platformer",
+        "url": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/3d_platformer.zip"
+      }
+    ],
+    "tags": [
+      "Godot 4.7",
+      "CharacterBody3D",
+      "3D platformer",
+      "Forward+"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-gui-color-drag-drop",
+    "name": "Godot · Drag colors between GUI controls",
+    "category": "engines",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Drag a color between buttons and inspect the callbacks that accept and apply the drop.",
+    "detail": "The Godot 4.7 Compatibility project includes the GUI scene and its GDScript. Click a button to edit its color, then drag it to another button to copy the value. Compare the drag data, preview and drop target in the script.",
+    "url": "https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/gui/drag_and_drop",
+    "links": [
+      {
+        "label": "Download the GUI project",
+        "url": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/gui_drag_and_drop.zip"
+      }
+    ],
+    "tags": [
+      "Godot 4.7",
+      "Control",
+      "Drag and drop",
+      "GDScript"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-compute-heightmap",
+    "name": "Godot · Generate a heightmap on the GPU",
+    "category": "engines",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Compare CPU and compute-shader implementations that turn noise into an island heightmap.",
+    "detail": "The Godot 4.7 Mobile-renderer project includes the GLSL compute shader, a matching GDScript path and a complete scene. Use a compute-capable native renderer, change the exported Dimensions property and compare the generated maps and timings on the same machine.",
+    "url": "https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/compute/heightmap",
+    "links": [
+      {
+        "label": "Download the compute-shader project",
+        "url": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/compute_heightmap.zip"
+      }
+    ],
+    "tags": [
+      "Godot 4.7",
+      "Compute shaders",
+      "GLSL",
+      "Heightmaps",
+      "Mobile renderer"
+    ],
+    "stages": [
+      "code",
+      "assets"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  }
+]

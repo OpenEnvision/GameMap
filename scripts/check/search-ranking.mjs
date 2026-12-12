@@ -6,6 +6,8 @@ import {
   rankSearchMatches,
   searchTitleScore,
 } from "../../website/content/matching.ts";
+import { loadContent } from "../lib/content.mjs";
+import "./game-catalog.mjs";
 
 function document(key, title, text = title, translated = {}) {
   return {
@@ -136,6 +138,45 @@ assert.equal(
   ).length,
   0,
 );
+
+const {
+  registry,
+  localizedRegistry,
+  translationCatalogs,
+  buildResourceSearchText,
+  matchesResourceSearch,
+  compareResourceSearchResults,
+} = await loadContent();
+const enResources = registry.all("resource");
+const zhResources = localizedRegistry(registry, "zh", translationCatalogs).all(
+  "resource",
+);
+const resourceSearch = buildResourceSearchText(enResources, zhResources);
+const reverseResourceSearch = buildResourceSearchText(zhResources, enResources);
+function resourceResults(value, index = resourceSearch) {
+  const query = parseSearchQuery(value);
+  return enResources
+    .map((entry) => entry.data)
+    .filter((resource) => matchesResourceSearch(index[resource.id], query))
+    .sort((a, b) => compareResourceSearchResults(query, a, b, index))
+    .map(({ id }) => id);
+}
+
+assert.equal(resourceResults("Godot")[0], "godot-engine");
+assert.equal(resourceResults("Godot MCP")[0], "godot-mcp");
+assert.ok(resourceResults("God").includes("godot-engine"));
+assert.ok(resourceResults("Godot动画").includes("godot-animation-tree-states"));
+assert.deepEqual(
+  resourceResults("Godot动画", reverseResourceSearch),
+  resourceResults("Godot动画"),
+);
+assert.equal(resourceResults("ink")[0], "ink");
+assert.ok(!resourceResults("ink").includes("aider"));
+assert.ok(!resourceResults("ink").includes("qoder"));
+assert.ok(!matchesResourceSearch("Procedural cities\nScripts and links", "CI"));
+const soundEffects = resourceResults("sound effects").sort();
+assert.ok(soundEffects.includes("elevenlabs-sfx"));
+assert.deepEqual(resourceResults("SFX").sort(), soundEffects);
 console.log(
-  "Search ranking checks passed: bilingual titles and tasks, technical terms, focused summaries and coherent text matches.",
+  "Search ranking checks passed: bilingual titles and tasks, technical terms, focused summaries, and resource relevance and aliases.",
 );
