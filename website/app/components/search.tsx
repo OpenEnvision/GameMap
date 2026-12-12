@@ -24,11 +24,7 @@ import { searchScopes, type SearchScope } from "../lib/search-scopes";
 import { useAtlasSearchState } from "../lib/search-state";
 
 const previewLimit = 6;
-const suggestedQueries = [
-  "Three.js prototype",
-  "Graybox playtest",
-  "Asset handoff",
-];
+const suggestedQueries = ["Godot", "Three.js", "Minecraft"];
 
 type ResultRow = SearchResultRecord & AtlasSearchResult;
 type ExternalSearchAction = Extract<SearchItemType, { type: "action" }> & {
@@ -201,11 +197,6 @@ export default function AtlasSearch(props: SharedProps) {
             ref={input}
             type="search"
             aria-label={t("Search GameMap")}
-            placeholder={t(
-              search.scope === "docs"
-                ? "Search guides and notes…"
-                : "Search GameMap…",
-            )}
           />
           {search.search !== "" && (
             <button
@@ -249,13 +240,12 @@ export default function AtlasSearch(props: SharedProps) {
                 type="button"
                 key={suggestion}
                 onClick={() => {
-                  if (search.scope !== "all" && search.scope !== "docs")
-                    changeScope("all");
-                  changeQuery(t(suggestion));
+                  if (search.scope !== "all") changeScope("all");
+                  changeQuery(suggestion);
                   focusInput();
                 }}
               >
-                {t(suggestion)}
+                {suggestion}
               </button>
             ))}
           </div>

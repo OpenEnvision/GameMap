@@ -10,7 +10,7 @@
 
 **修改一个可运行的游戏。**
 
-**建议从这些资源开始：** [Godot official demos](/testing/godot-demos/) · [SuperTux](/testing/supertux/) · [The Battle for Wesnoth](/testing/wesnoth/).
+**建议从这些资源开始：** [Godot official demos](/testing/godot-demos/) · [SuperTux](/testing/supertux/) · [韦诺之战](/testing/wesnoth/).
 
 先构建基线，再修改一个机制，并回放同一段输入序列。
 
@@ -757,7 +757,7 @@
 
 **类型：** AI 评估环境 · **目标：** 代码修改与自动试玩; 视觉、控制与规划 · **维度：** 2D
 
-[免费 Python 包与源码](https://github.com/NetHack-LE/nle#installation) — 可能需要原生编译的前置依赖；仓库包含交互式及随机代理脚本。
+[免费 Python 包与源码](https://github.com/NetHack-LE/nle#installation) — 可能需要原生编译的前置依赖；仓库包含交互式及随机智能体脚本。
 
 [项目／来源记录](https://github.com/NetHack-LE/nle) · [许可／条款](https://github.com/NetHack-LE/nle/blob/main/LICENSE)
 
@@ -1296,7 +1296,7 @@ CC0 纹理与资产来源，可建立通道、地形、光照和材质分辨率�
 **主要依据**
 
 - [Asset Store 条款与 EULA](https://unity.com/legal/as-terms)
-- [2026 年条款更新与代理访问说明](https://unity.com/legal)
+- [2026 年条款更新与智能体访问说明](https://unity.com/legal)
 
 ### Khronos glTF Sample Assets
 

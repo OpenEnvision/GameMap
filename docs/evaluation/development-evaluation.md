@@ -1,120 +1,129 @@
-# Evaluating agents that create games
+# Acceptance tests and benchmarks for game development agents
 
-Suppose you want an agent to change a tower-defense game's upgrade prices without breaking wave progression. Before borrowing a paper's success rate, check what its agent could edit, observe and control, and how the result was accepted. The studies below cover different jobs; the [reproduction reference](benchmarks.md) identifies their available artifacts.
+A game development agent passes a repair task when it implements the requested change and preserves the behavior that must remain intact. The example below tests a shop price change and wave progression. The benchmark comparison identifies which outcomes each protocol measures. See the [reproduction reference](benchmarks.md) for available code and data.
 
-## Choose a verdict and preserve every run
+## Locate a regression in a generated patch
 
-The community [Claude tower-defense project](https://github.com/mdkess/claude-game/blob/8b02fe3de81755536d8cb7376fc47db093a8ae00/README.md) provides a useful example: its headless simulator exercises game logic separately from rendering. Your coding agent would modify the source; the simulator's player is a strategy function. It receives game state, upgrade costs and metrics, chooses an upgrade, and the runner checks affordability before purchasing. That interface gives it direct state access rather than a player's view of the shop.
+Compare three builds from one project revision. Keep the unmodified project, make a minimal manual reference patch and let the agent edit a separate copy. Give each the same inputs. If both patches pass the transaction check but only the agent version breaks wave progression, replay from the last shared state and inspect the first different event. Retain failed builds in the [end-to-end denominator](benchmarks.md).
 
-Read the verdict just as closely. In the [simulator implementation](https://github.com/mdkess/claude-game/blob/8b02fe3de81755536d8cb7376fc47db093a8ae00/src/simulator/Simulator.ts), `success: true` follows an exception-free run even when the tower was destroyed. Survival time, final wave and purchase history carry the gameplay outcome. Using that Boolean as a win rate would answer the wrong question.
-
-For the price-change task, keep the player strategy, starting upgrades, wave fixtures and simulation budget fixed. Have the developer-owned checks verify the charged price, remaining gold and continued wave progression; keep those checks outside the agent's edit scope. Then buy the upgrade through the browser UI to check the displayed price and interaction. Preserve the baseline and modified results, failed launches and retries. Longer survival helps assess this economy under the tested strategy; shop readability needs observation of the rendered game.
-
-This task calls for a development evaluation with preservation checks, such as the SWE-Game protocol discussed below. A gameplay-agent result may help choose a test player, while a defect-localization result addresses finding a fault. Neither substitutes for checking the submitted modification.
-
-## 1. OpenGameEval: stateful development and exploration
-
-Primary sources: [Roblox repository](https://github.com/Roblox/open-game-eval), [paper](https://arxiv.org/abs/2610.02563).
-
-- **Tasks and evaluation:** The [paper v1](https://arxiv.org/html/2610.02563v1) scores 113 tasks: 84 core and 29 debugging, analyzed separately after four exclusions. Thirteen models receive 16 attempts per task. Public reference solutions cover 67 of the 113. Every check phase must pass; the 84-task core denominator retains ten tasks with no between-model discrimination.
-- **Available artifacts:** Task Lua files, places, plugin and submission client are public under MIT. Hosted runs require a Roblox account/OpenCloud key and caller-provided LLM credentials. The [reproduction review](benchmarks.md#evidence-and-revision-boundary) records the paper's explicit private-runtime and unreleased-system-prompt blockers; the local plugin does not invoke an assistant.
-- **Concrete annotation caveat:** Empty expected-instance fields mean unannotated dependencies, not zero dependencies. They should not become zeroes in an exploration score.
-- **Lifecycle boundary:** The README lists queued/pending/completed/failed service states and a ten-minute default timeout. A subsequent [client-code inspection](benchmarks.md) found a 900-second polling budget that excludes request durations, so the README figure is not a verified wall-clock limit. Neither timeout nor job completion alone establishes cancellation or a passing task verdict. Custom model endpoint URLs are described as unsupported.
-
-**Editorial use:** This is a stronger source for “inspect before editing” measurement than anecdotal development transcripts. Retain task/check revision, attempts, observation trace, final check results and service errors separately. A correlation between inspection and success is not a causal guarantee. Before execution, review credential transmission and service permissions rather than assuming repository access grants them.
-
-## 2. SWE-Game: restoration and preservation across construction, repair and porting
-
-Primary source: [paper v3, October 7, 2026](https://arxiv.org/html/2609.33678v3).
-
-- **Tasks:** 247 tasks derive from 41 reference Godot games across 13 categories. Modes include briefs, game-design documents, skeleton completion, 83 injected-fault repair cases and Godot-to-Unity porting.
-- **Evaluation:** Semantic instrumentation connects independently structured implementations to evaluator-owned actions and engine-state observations. Certified reference-input replay and agent-authored demonstrations complement local checks. Matched no-input controls test action dependence. Repair checks compare reference, faulty and repaired projects for both restoration and preservation; construction also has separate visual rubrics.
-- **Limits:** Instrumentation and demonstrations are part of the evaluation contract, not a universal correctness oracle. Reported human-alignment studies validate specified samples, not every possible behavior or future engine version.
-
-**Version review:** The task counts, instrumentation, replay/no-input controls, and restoration/preservation distinctions above are based on v3.
-
-**Artifact availability and identity:** The previously linked Touchstone-AI-Lab catalogue does not establish this paper's release. Its [pinned task JSON](https://github.com/Touchstone-AI-Lab/swe-game-tasks/blob/8459c64cb1839dbaffa9e2c23800363f13078425/tasks.json) contains 156 mod-repair/construction entries across 12 games, including Don't Starve Together, Garry's Mod and The Binding of Isaac; its [site description](https://github.com/Touchstone-AI-Lab/swe-game-tasks/blob/8459c64cb1839dbaffa9e2c23800363f13078425/index.html) explicitly says game-mod tasks. That inventory does not match the paper's 247 tasks, 41 Godot games and five modes. No author-provided linkage was verified. Treat the catalogue as a same-name identity collision until established otherwise; the paper's executable release and software/data rights remain unverified.
-
-**Editorial use:** Porting should be scored on preserved behavior under an engine-specific execution contract, not source resemblance. Keep repaired-target checks and previously correct behavior as separate results. Proposed local fixtures would include a fake victory screen with no input, a repair that breaks an unrelated mechanic, and a port with visually correct but ineffective collisions.
-
-## 3. Play2Code / PlaytestArena: separate refinement feedback from final judging
-
-Primary sources: [GUI Agents for Continual Game Generation, v2](https://arxiv.org/html/2605.28258v2), [author project page](https://continual-game-generation.vercel.app/).
-
-- **Tasks and dimensions:** PlaytestArena contains 200 browser-game prompts across eight genres with criterion-level expected behavior. The paper separates a coding/refinement loop from benchmark judgment.
-- **Evaluation boundary:** The Play2Code GUI playtester sees the game and returns traces/actionable feedback without the final rubric. A separate GUI judge receives the rubric and determines criterion pass/fail. It neither shares the loop's memory nor provides refinement feedback. This distinction matters more than treating every GUI agent as an interchangeable “tester.”
-- **Limits:** Human comparison and cross-judge studies are reported, but timing-sensitive failures may reflect evaluator action latency rather than a broken game. The paper retains this ambiguity.
-- **Available artifacts:** An author-associated [demo repository at `8c5e167`](https://github.com/RunRiotComeOn/gui-agents-for-continual-game-generation/tree/8c5e1675fc25da0876e48dcbe1da5f5f4e57bed7) provides eight browser-demo directories and a root [Apache-2.0 LICENSE](https://github.com/RunRiotComeOn/gui-agents-for-continual-game-generation/blob/8c5e1675fc25da0876e48dcbe1da5f5f4e57bed7/LICENSE). The [README](https://github.com/RunRiotComeOn/gui-agents-for-continual-game-generation/blob/8c5e1675fc25da0876e48dcbe1da5f5f4e57bed7/README.md) describes a static gallery; some directories contain bundled builds rather than uniform development sources. The [owner profile](https://github.com/RunRiotComeOn) matches the paper author’s name, affiliation and public correspondence, and the repository links the paper-designated project domain. This corroborates author association; the paper does not directly link this code revision. The full 200-task/rubric corpus and executable refinement/final-judge implementation remain unverified. The root license does not independently clear bundled third-party assets. No demo was executed or benchmark result reproduced.
-
-**Editorial use:** A future fixture should save revision-specific builds, play traces and repair requests, then evaluate the final build with a separate rubric holder. Reusing the same evaluator feedback for optimization and final scoring would change this experimental design. Cross-task memory must also be recorded so an apparent improvement is not attributed only to one local revision.
-
-## 4. WebGameBench: delivery quality rather than build success
-
-Primary source: [paper v1](https://arxiv.org/html/2605.17637v1), [abstract](https://arxiv.org/abs/2605.17637).
-
-- **Tasks:** 111 browser-game tasks use frozen structured specifications, a unified build/serve protocol and runtime interaction; the study reports 12 agents across 14 configurations.
-- **Dimensions and denominator:** The evaluator checks input, spatial mapping, rules, state transitions, terminal conditions and restart. Excellent/Usable rates use only valid scored attempts; Usable includes Excellent. Coverage is the fraction of attempts receiving a valid label. Artifact-caused build/serve/access failures count as Unusable; evaluator/infrastructure failures, corrupted evidence and unresolved evaluator timeouts may be unscored. Report coverage alongside quality rates. This policy is also explicit in [v2, §4.1](https://arxiv.org/html/2605.17637v2).
-- **Limits:** The paper explicitly says human alignment is stronger for usable-rate estimation than exact three-way quality labeling. Template-generated specifications and runtime preconditions do not exhaust randomized, long-horizon or multi-session behavior. It is evidence about browser-accessible artifact delivery, not arbitrary software competence.
-- **Availability:** The examined primary paper provides a protocol; no working official evaluator/data repository or reusable code/data license was verified. Do not advertise a ready-to-run package solely from the paper.
-
-**Editorial use:** Preserve build health, load health, playable delivery and requirement satisfaction as distinct fields. An acceptable failure report should show the interaction and observation that failed, rather than translating “page loaded” into “game works.” This is complementary to the existing engine-native benchmark notes.
-
-## 5. JAMER / JamSet / JamBench: project structure and runtime behavior
-
-Primary source: [paper v1, June 18, 2026](https://arxiv.org/html/2606.19830v1).
-
-- **Tasks and data:** The paper describes 8,133 verified 2D Godot projects, with 300 manually verified benchmark projects and the remainder forming JamSet. Tasks cover theme-driven generation and completion at different code granularities.
-- **Evaluation:** Headless checks separate file integrity, compilation, runtime stability, Structural Completeness Score and Behavioral Alignment Score. No online LLM verdict is used, but offline LLM-generated eval_config selects player nodes, tracked signals and expected behaviors used to derive input strategies. Thus verification depends on model-produced configuration; it is not annotation-independent. This distinction persists in [v2, §§3.3/4.4 and Appendix D.1](https://arxiv.org/html/2606.19830v2).
-- **Scope limits:** It evaluates code frameworks, not complete art/audio quality, and does not cover Unity/Unreal. Cross-file dependencies can fail behaviorally despite a structurally complete result.
-- **Availability and rights:** The abstract claims all data/code are public, but the Ethics/Open-Source Commitment section says they will be released. It says only open-source-licensed source projects were included. A working official release URL and consolidated downstream license inventory were not verified from the examined source. Preserve “paper claims public availability” separately from “artifact retrieved and verified”; source-project licenses cannot be replaced by a blanket dataset assumption.
-
-**Editorial use:** This fills a project-scale engineering gap without relabeling code completeness as polished game quality. A future experiment should record project scale, removed code granularity, imported asset treatment, headless settings and behavioral coverage alongside compilation.
-
-## Adjacent dataset worth retaining, not an agent leaderboard
-
-[OSSGameBench's author-hosted MSR paper](https://nimmiw.com/papers/MSR_2026_data_and_tool_track.pdf) explicitly links [Zenodo record 18359123, version v3](https://zenodo.org/records/18359123). Its publication date is **January 23, 2026**; January 24 is the record's technical created/modified date. The paper reports 950 game/tool repositories after deduplicating 970 candidates. These are development-history records, not 950 executable repair tasks.
-
-### Exact release and inspected artifacts
-
-| Surface | Source-backed finding | Boundary |
-| --- | --- | --- |
-| v3 inventory | Four files: analysis.zip, Scripts.zip, README.md and online-appendix.pdf, totaling about 1 MB | The inspected archive inventories contain collection/analysis code and supporting material. Full per-repository mined data retrieval was not established. A separate historical [v2 record](https://zenodo.org/records/17553539) lists a 65.8 GB OSSGameBench.zip; it was not downloaded or inspected. |
-| Record rights | Zenodo metadata declares CC-BY-4.0 | This record-level license does not independently inventory or clear every upstream repository, asset, issue or discussion. |
-| Collection scripts | The README describes retrieval/linking/cleanup. filter_script.py itself filters totalIssues > 10; do not infer that this file also performs every topic-selection step described in the paper | Prior inputs and pipeline order matter. No collector was run. |
-| Link cleanup | pr_cross_repo_fix.py rebuilds issue/PR links from formal same-repository closing references | Earlier regex-only links can be removed on that path. This static observation does not measure errors or omissions in a released dataset. |
-| Pagination | Ordinary issue/PR requests paginate, but inspected nested label/review-thread/review-comment requests use first-10 / first-20 / first-20 limits; PR-commit retrieval does not follow Link pagination | Those source paths require completeness checks before being used to establish complete repair histories. |
-
-The inspected [Scripts.zip](https://zenodo.org/records/18359123/files/Scripts.zip?download=1) matches the record's MD5 `b416d06113d02a7abdccb636508c0c9d`; [analysis.zip](https://zenodo.org/records/18359123/files/analysis.zip?download=1) matches `8c6155a7603b391ded1991caf69ed6b6`. Relevant members are get_issues_pr_data.py, get_pr_commit_links.py, get_remaining_comments.py and pr_cross_repo_fix.py. These checksums identify inspected bytes; they do not validate execution, data completeness or rights. The [appendix](https://zenodo.org/records/18359123/files/online-appendix.pdf?download=1) describes a richer storage schema than the paper's simplified entity diagram. No supplied executable game-repair evaluator, project-held-out split or contamination-control protocol was established in the inspected materials.
-
-Before deriving agent tasks, obtain and validate exact data versions, record upstream rights and verify issue/PR/commit linkage. Separate repository families and time periods; withhold target fixes and post-resolution discussion from agent context. Add a reproducible failing fixture, repair acceptance checks and regression tests. None of those proposed gates was implemented or evaluated here.
-
-See the [reproducibility matrix and concrete client/checker review](benchmarks.md) for subsequent availability, memory-isolation and task-verdict findings.
-
-## 6. GameASG-Bench: declare behavioral testability before generation
-
-Primary sources: [paper v1, September 18, 2026](https://arxiv.org/abs/2609.21293v1), which directly links the [official repository](https://github.com/areal-project/GameASG-Bench); this review inspects [release commit `6427cb6`](https://github.com/areal-project/GameASG-Bench/tree/6427cb6517ce11ff350ec45fcae17b67c5aec245). Source inspection only; no installation, model call or benchmark execution.
-
-- **Tasks and delivery:** 47 browser-game generation tasks span 12 primary genres, including 32 2D and 15 3D games. Each task provides a prompt, gameplay specification and public testing contract; the submission is a single `index.html`. The inspected release contains all 47 task prompts and matching executable L2 suites. [Pinned README](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/README.md)
-- **Contract and runtime evidence:** `window.__gameTest` exposes reset, legal scenario setup, player-level input and stable snapshots. Scenario setup must not pre-apply the outcome being tested. The Armor Alley suite combines semantic observations with real keyboard/mouse input, checking resource changes, sustained fire/release, pause invariants and terminal locks. This is concrete behavioral coverage, not a general correctness oracle. [Contract](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/task/armor-alley/tdd.md), [checks](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/tests/armor-alley/checks.js), [Chromium CDP runner](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/scripts/l2/run.js)
-- **Isolation and entrypoints:** Generation receives task documents without benchmark tests. Separate evaluation mounts the submission and checker inputs read-only and writes reports separately. `docker_run.sh` supports Claude Code/Codex generation; `docker_test.sh` evaluates an existing HTML without a model key. Isolation reduces experiment-time exposure but does not establish training-data decontamination. [Evaluation orchestration](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/docker_test.sh), [entrypoint](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/docker_test_entrypoint.sh)
-- **Metric boundary:** The report's strict success requires recorded successful generation, usable evaluation results, every L1 check passing, and applicable checks in **both P0 and P1**, all passing; P2 is excluded. Its denominator is `len(results)`: the stock collector includes every task directory, even those with missing summaries. Test-only submissions contribute check pass rates but not strict successes; generation metadata is not independent authentication. The paper's 26/47 best strict result belongs to its reported experiment, not this audit. [Report implementation](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/scripts/gen_report.py)
-- **Availability and limits:** The repository is [Apache-2.0](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/LICENSE); third-party materials retain their own terms. The paper describes verified reference implementations, but the [complete pinned release tree](https://api.github.com/repos/areal-project/GameASG-Bench/git/trees/6c9c4e334bd166e924ed430f567ec78cb77feb9a?recursive=1) contains no HTML files, so do not describe reference games or generated HTML as released by this tree. The [Dockerfile](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/Dockerfile) pins agent CLI versions but not the base-image digest, apt/Chromium packages or `ws`; record those before reproduction. The sampled TDD also mentions `design-doc.md`, absent from that task's three-file release, a documentation inconsistency rather than an established runtime blocker.
-
-**Editorial use:** Separate an explicit game-state observation contract from the implementation, and test action-to-outcome behavior rather than trusting self-reported state alone. Preserve per-check outcomes, applicable checks, missing tasks, generation records and evaluator errors. Public source availability and successful runner completion do not establish a playable game or reproduced paper result.
-
-## 7. GBQA: keep defect discovery separate from generation and repair
-
-Primary sources: [paper v1, April 3, 2026](https://arxiv.org/html/2604.02648v1), [paper-era repository snapshot `ca7e3fb`](https://github.com/camel-ai/GBQA/tree/ca7e3fb652a2e4826d0f14392a9a390522a1f1a7), and [later revision `500e5ea`](https://github.com/camel-ai/GBQA/tree/500e5ea252ee7afccc275b0e28fbd6de8c8f5dfc). The historical README uses the paper's exact title and matching research description; the author-associated [paper page](https://huggingface.co/papers/2604.02648) links this repository. These establish project linkage, not equivalence between the paper experiment and either inspected revision. Read-only source review; no game, model, container or evaluator was run.
-
-- **Task boundary:** The paper evaluates autonomous bug discovery in 30 game environments containing 124 human-verified defects, not production of a new game or successful repair. Agents interact through backend APIs; exploration-only and specification/source-informed conditions are separate. A critic matches reported defects to annotations to compute recall. This does not establish visual QA, false-positive control or generated-game quality. [Paper §§3–5](https://arxiv.org/html/2604.02648v1)
-- **Historical artifact boundary:** The March 29 snapshot includes the agent, prompts, evaluator and one Dark Castle environment with [three annotated bugs](https://github.com/camel-ai/GBQA/blob/ca7e3fb652a2e4826d0f14392a9a390522a1f1a7/hub/dark-castle/bugs/dark-castle.json). Its [complete tree](https://api.github.com/repos/camel-ai/GBQA/git/trees/ca7e3fb652a2e4826d0f14392a9a390522a1f1a7?recursive=1) does not contain the reported 30-game corpus or a LICENSE file. This is an inspectable paper-era example, not a verified paper release or a claim about every historical revision.
-- **Later protocol boundary:** At June 25 revision `500e5ea`, the [README](https://github.com/camel-ai/GBQA/blob/500e5ea252ee7afccc275b0e28fbd6de8c8f5dfc/README.md) describes a broader software-QA framework with a selected bug hint and a binary reward for a complete report whose source pinpoint aligns with a golden patch. Its [tree](https://api.github.com/repos/camel-ai/GBQA/git/trees/500e5ea252ee7afccc275b0e28fbd6de8c8f5dfc?recursive=1) has three named Dark Castle target-task packages plus a template, not three distinct games. The [key-fragment manifest](https://github.com/camel-ai/GBQA/blob/500e5ea252ee7afccc275b0e28fbd6de8c8f5dfc/gbqa/tasks/dark-castle-key-fragment-combine/gbqa.yaml) specifies medium hinting, a separate upstream release and Daytona/Modal execution. These are not the paper's recall protocol; patch-shaped localization evidence is not proof of a repaired game. Runtime and verifier behavior were not independently tested.
-- **Reuse boundary:** The later revision has an [Apache-2.0 LICENSE](https://github.com/camel-ai/GBQA/blob/500e5ea252ee7afccc275b0e28fbd6de8c8f5dfc/LICENSE). That observation does not establish rights for missing corpus content or separately fetched software/assets. Full paper-corpus reproduction remains unverified: obtain the designated revision, environment/annotation inventory and matching evaluation configuration before comparing results.
-
-**Editorial use:** Record whether a QA task is open-ended discovery or hinted diagnosis, whether source code is visible, and whether the score measures defect recall, localization or actual repair. Keep these outcomes separate from game-generation acceptance. Neither an author-linked repository nor a historical commit alone establishes release completeness.
+Run the transaction through a 2D shop button and a 3D vendor interaction. Both must emit one purchase command per confirmation. If approaching the vendor triggers a purchase before confirmation, a correct balance after one click could hide a second, rejected purchase. Count attempted and committed transactions separately. This isolates input routing from the [economy rule](../guides/game-design.md).
 
 ## A test specification for one repair
 
-Set up a tower-defense shop with 10 gold and a single upgrade. Ask the coding agent to change the price from 8 to 6 while preserving the rule that a player cannot overspend. The evaluator controls the starting balance. At 6 gold the purchase should succeed, grant exactly one upgrade and leave zero gold. At 5 gold it should fail, leave the upgrade count unchanged and preserve all 5 gold. Attempt each purchase in the browser as well as in the simulator. A correct number in the interface with an incorrect debit is still a failed repair.
+In a test level, offer one repeatable upgrade at a fixed price. Ask the agent to lower the price from 8 gold to 6. Start each row with zero upgrades and try one purchase in both the simulator and the browser. In the browser, check the price on the button too.
 
-Check the verdict before running a comparison. Give the evaluator a build with the old price, a build with the correct change and a build that always grants the upgrade for free. Only the second should pass both cases. Keep these checks outside the agent's editable project. Publish the number of tasks, attempts, successful builds and passing repairs, then identify whether each failure arose in editing, launch or interaction. [Worked example of paired scoring](benchmarks.md)
+| Starting gold | Purchase | Gold left | Upgrades held |
+| --- | --- | --- | --- |
+| 5 | Refused | 5 | 0 |
+| 6 | Accepted | 0 | 1 |
+| 10 | Accepted | 4 | 1 |
+
+Try to buy again after the third row. The player should still have 4 gold and one upgrade. Clear the first wave with a scripted sequence and verify that the second wave starts. Hold the player strategy, enemy setup and simulation time fixed. Keep the checks outside the files the agent can edit.
+
+Test the evaluator on three builds. The old price should block the purchase at 6 gold. A free upgrade should slip through at 5. Only the correctly priced build should pass every check. If the button says 6 but the game charges 8, the balance in the third row exposes the error.
+
+## Choose a verdict and preserve every run
+
+In the [Claude tower-defense project](https://github.com/mdkess/claude-game/blob/8b02fe3de81755536d8cb7376fc47db093a8ae00/README.md) the coding agent changes the project, while a strategy function plays the game using internal state and upgrade costs. The headless simulator can check the transaction. Use the browser to check the displayed price and purchase controls.
+
+In the [simulator implementation](https://github.com/mdkess/claude-game/blob/8b02fe3de81755536d8cb7376fc47db093a8ae00/src/simulator/Simulator.ts), `success: true` indicates that the run completed without an exception. The tower may have been destroyed. Use the purchase history, final wave and survival time to assess the gameplay result.
+
+Record the task ID, build, attempt number, launch status and each check result. Keep failed launches and retries. When comparing agents, pair their results by task before aggregating them. See the [worked example of paired scoring](benchmarks.md).
+
+| Evaluation target | Reference protocol | Decisive evidence |
+| --- | --- | --- |
+| Inspect and edit an existing scene | OpenGameEval | Observations before editing and results of each check phase |
+| Repair or port a game | SWE-Game | Restored behavior and preserved functionality |
+| Improve a build through playtesting | Play2Code / PlaytestArena | Independent final judgment after feedback |
+| Deliver a playable browser build | WebGameBench | Runtime behavior and fraction of submissions scored |
+| Complete a multi-file Godot project | JAMER / JamBench | Project integrity and observed responses to input |
+| Generate a game with a test interface | GameASG-Bench | State changes after player actions |
+| Find defects in existing games | GBQA | Recall against annotated defects |
+
+The shop example uses the repair design. The purchase tests verify the price change and the second wave checks for regressions. The summaries below describe published methods and inspected source revisions. The reported benchmark results have not been independently reproduced here.
+
+## 1. OpenGameEval: stateful development and exploration
+
+OpenGameEval requires every check phase to pass. [Paper v1](https://arxiv.org/html/2610.02563v1) reports 113 scored tasks after four exclusions, with 84 core tasks and 29 debugging tasks analyzed separately. Each of 13 models had 16 attempts per task. The core set retains ten tasks on which model performance did not differ. Treat empty expected-instance fields as missing annotations when measuring exploration.
+
+The [Roblox repository](https://github.com/Roblox/open-game-eval) provides MIT-licensed Lua tasks, places, a plug-in and a submission client. Reference solutions cover 67 tasks. Hosted runs require Roblox and OpenCloud access plus model credentials. The local plug-in does not invoke an assistant. The private runtime and unpublished system prompt limit reproduction of the [paper](https://arxiv.org/abs/2610.02563). See the [reproduction review](benchmarks.md#evidence-and-revision-boundary).
+
+Store service status separately from the task verdict. The README states a ten-minute timeout, while the [client-code inspection](benchmarks.md) found a 900-second polling budget excluding request time. A timeout alone leaves cancellation unconfirmed.
+
+## 2. SWE-Game: restoration and preservation across construction, repair and porting
+
+SWE-Game covers 247 tasks from 41 Godot games in 13 categories. It includes construction from briefs or design documents, skeleton completion, 83 injected-fault repairs and ports to Unity. [paper v3, October 7, 2026](https://arxiv.org/html/2609.33678v3)
+
+For repairs, run the same checks on the reference, faulty and repaired builds. Identify which checks must recover and which must remain passing. Replay reference inputs and include a no-input control to detect outcomes that trigger automatically. The evaluator observes engine state through instrumentation. A port that looks correct but permits movement through a wall fails the collision check.
+
+Verify the dataset identity before comparing scores. The Touchstone-AI-Lab [pinned task JSON](https://github.com/Touchstone-AI-Lab/swe-game-tasks/blob/8459c64cb1839dbaffa9e2c23800363f13078425/tasks.json) and [site description](https://github.com/Touchstone-AI-Lab/swe-game-tasks/blob/8459c64cb1839dbaffa9e2c23800363f13078425/index.html) describe 156 mod tasks across 12 games. That collection differs from the Godot benchmark. The paper’s executable release and reuse terms remain unverified.
+
+## 3. Play2Code / PlaytestArena: separate refinement feedback from final judging
+
+PlaytestArena defines expected behavior for 200 browser-game prompts across eight genres. During refinement, a GUI playtester returns traces and repair suggestions without seeing the final rubric. The final GUI judge receives the rubric but shares no memory with the playtester and gives no refinement feedback. [GUI Agents for Continual Game Generation, v2](https://arxiv.org/html/2605.28258v2) · [author project page](https://continual-game-generation.vercel.app/)
+
+Save each build with its trace and requested repair. Record any memory carried across tasks. For timing-sensitive failures, compare input timestamps with the game response before attributing a missed action to the build.
+
+The [demo repository at `8c5e167`](https://github.com/RunRiotComeOn/gui-agents-for-continual-game-generation/tree/8c5e1675fc25da0876e48dcbe1da5f5f4e57bed7) contains eight browser demos. The [README](https://github.com/RunRiotComeOn/gui-agents-for-continual-game-generation/blob/8c5e1675fc25da0876e48dcbe1da5f5f4e57bed7/README.md) describes a static gallery, and the [owner profile](https://github.com/RunRiotComeOn) supports the author association. The full task set, rubrics and executable judges remain unverified. The root [Apache-2.0 LICENSE](https://github.com/RunRiotComeOn/gui-agents-for-continual-game-generation/blob/8c5e1675fc25da0876e48dcbe1da5f5f4e57bed7/LICENSE) does not establish reuse rights for third-party assets.
+
+## 4. WebGameBench: delivery quality rather than build success
+
+WebGameBench uses fixed specifications and a common build and serving procedure for 111 tasks. The study covers 12 agents in 14 configurations. Tests examine inputs, spatial mapping, rules, state transitions, terminal conditions and restart. [Paper v1](https://arxiv.org/html/2605.17637v1) · [abstract](https://arxiv.org/abs/2605.17637)
+
+Report coverage alongside quality. [v2, §4.1](https://arxiv.org/html/2605.17637v2) defines coverage as the fraction of attempts with a valid label. Calculate Usable and Excellent rates over labeled attempts only. Usable includes Excellent.
+
+- Count a build, serving or access failure caused by the submission as Unusable.
+- Keep evaluator failures, damaged evidence and unresolved infrastructure timeouts separate. These may remain unscored.
+
+For example, if 90 of 100 attempts receive labels and 72 qualify as Usable, coverage is 90% and the Usable rate is 80%. Human agreement was stronger for usability than for the exact three-way label. The study documents a protocol. An official runnable evaluator and dataset license remain unverified.
+
+## 5. JAMER / JamSet / JamBench: project structure and runtime behavior
+
+The study describes 8,133 verified 2D Godot projects. Researchers manually verified 300 for the benchmark, with the remainder forming JamSet. Tasks cover generation from a theme and completion at several levels of code removal. [paper v1, June 18, 2026](https://arxiv.org/html/2606.19830v1)
+
+Record file integrity, compilation and runtime stability before comparing the Structural Completeness Score with the Behavioral Alignment Score. A project may compile while a signal between two files never reaches its target. Inspect the player node, signals and expected behaviors in `eval_config`. An offline model selects these inputs even though the headless run uses no live model judge. [v2, §§3.3/4.4 and Appendix D.1](https://arxiv.org/html/2606.19830v2)
+
+The scope is Godot project code. Art, sound quality and other engines require separate tests. The abstract and release statement differ on availability. Verify the release location and individual source licenses before assembling a dataset.
+
+## Adjacent dataset worth retaining, not an agent leaderboard
+
+[OSSGameBench's author-hosted MSR paper](https://nimmiw.com/papers/MSR_2026_data_and_tool_track.pdf) identifies 950 game and tool repositories after deduplicating 970 candidates. The linked [Zenodo record 18359123, version v3](https://zenodo.org/records/18359123) was published on January 23, 2026. Each record describes development history. Turning it into a repair task requires a reproducible failure and independent acceptance tests.
+
+### Exact release and inspected artifacts
+
+| Check | Implication for task construction |
+| --- | --- |
+| Archive version | The four v3 files total about 1 MB and contain scripts and supporting material. The historical [v2 record](https://zenodo.org/records/17553539) lists a separate 65.8 GB archive that was not inspected. |
+| Rights | Zenodo lists CC BY 4.0 for the record. Check each upstream repository, asset and discussion separately. |
+| Selection | `filter_script.py` selects records with more than ten issues. Verify earlier filters before inferring topic coverage. |
+| Traceability | `pr_cross_repo_fix.py` rebuilds links from same-repository closing references. Check links derived only from text patterns. |
+| Completeness | Nested queries cap labels, review threads and comments at 10, 20 and 20. The inspected PR commit request does not follow pagination links. |
+
+The inspected [Scripts.zip](https://zenodo.org/records/18359123/files/Scripts.zip?download=1) and [analysis.zip](https://zenodo.org/records/18359123/files/analysis.zip?download=1) have MD5 values `b416d06113d02a7abdccb636508c0c9d` and `8c6155a7603b391ded1991caf69ed6b6` respectively. Consult the [appendix](https://zenodo.org/records/18359123/files/online-appendix.pdf?download=1) for the storage schema.
+
+Verify the issue, pull request and commit chain. Split tasks by repository family and date. Withhold the target fix and later discussion from the agent. Retain tests for the original failure and previously correct behavior. See the [reproducibility matrix and concrete client/checker review](benchmarks.md).
+
+## 6. GameASG-Bench: declare behavioral testability before generation
+
+GameASG-Bench covers 47 browser games in 12 genres, including 32 2D and 15 3D tasks. The agent receives a prompt, gameplay specification and test contract, and submits a single `index.html`. The [September 18, 2026 paper](https://arxiv.org/abs/2609.21293v1) links the [official repository](https://github.com/areal-project/GameASG-Bench). The [release commit `6427cb6`](https://github.com/areal-project/GameASG-Bench/tree/6427cb6517ce11ff350ec45fcae17b67c5aec245) contains all 47 prompts and corresponding L2 suites. [Pinned README](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/README.md)
+
+1. **Set the initial state.** Use `window.__gameTest` to reset, prepare a legal scenario and capture a stable snapshot. Leave the target outcome for the player action to trigger. [Contract](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/task/armor-alley/tdd.md)
+2. **Exercise the controls.** The Armor Alley suite combines keyboard and mouse inputs with state observations to test resource changes, input release, pause and terminal states. [checks](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/tests/armor-alley/checks.js) · [Chromium CDP runner](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/scripts/l2/run.js)
+3. **Isolate evaluation.** Supply task documents without the tests to `docker_run.sh`. Use `docker_test.sh` to check an existing HTML submission without a model key. Inputs are read-only and reports go to a separate location. [Evaluation orchestration](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/docker_test.sh) · [entrypoint](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/docker_test_entrypoint.sh)
+
+The strict score requires recorded generation success, usable results, all L1 checks passing and applicable checks in both P0 and P1, all passing. P2 is excluded. The denominator `len(results)` includes task directories with missing summaries. Test-only runs contribute individual check results but cannot count as strict successes. The paper reports a best strict score of 26/47. [Report implementation](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/scripts/gen_report.py)
+
+The repository uses [Apache-2.0](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/LICENSE) with separate third-party terms. The [complete pinned release tree](https://api.github.com/repos/areal-project/GameASG-Bench/git/trees/6c9c4e334bd166e924ed430f567ec78cb77feb9a?recursive=1) contains no reference HTML files. For reproduction, record the base image digest, system packages, Chromium and `ws` alongside the agent CLI versions pinned in the [Dockerfile](https://github.com/areal-project/GameASG-Bench/blob/6427cb6517ce11ff350ec45fcae17b67c5aec245/Dockerfile).
+
+## 7. GBQA: keep defect discovery separate from generation and repair
+
+The [April 3, 2026 paper](https://arxiv.org/html/2604.02648v1) measures autonomous defect discovery across 30 environments with 124 human-verified defects. Agents use backend APIs. Report exploration-only results separately from runs that expose specifications or source code. A critic matches reports to annotations to calculate recall. This metric leaves false positives, visual defects and repair success unresolved. [Paper §§3–5](https://arxiv.org/html/2604.02648v1)
+
+The author’s [paper page](https://huggingface.co/papers/2604.02648) links the repository. Its two inspected revisions support different tests.
+
+| Revision | Available evidence | Comparison limit |
+| --- | --- | --- |
+| [paper-era repository snapshot `ca7e3fb`](https://github.com/camel-ai/GBQA/tree/ca7e3fb652a2e4826d0f14392a9a390522a1f1a7) | One Dark Castle environment with [three annotated bugs](https://github.com/camel-ai/GBQA/blob/ca7e3fb652a2e4826d0f14392a9a390522a1f1a7/hub/dark-castle/bugs/dark-castle.json), agent, prompts and evaluator | The [complete tree](https://api.github.com/repos/camel-ai/GBQA/git/trees/ca7e3fb652a2e4826d0f14392a9a390522a1f1a7?recursive=1) lacks the full 30-game corpus and a license file |
+| [later revision `500e5ea`](https://github.com/camel-ai/GBQA/tree/500e5ea252ee7afccc275b0e28fbd6de8c8f5dfc) | The [README](https://github.com/camel-ai/GBQA/blob/500e5ea252ee7afccc275b0e28fbd6de8c8f5dfc/README.md) describes a hinted diagnosis task scored against a reference patch. The [tree](https://api.github.com/repos/camel-ai/GBQA/git/trees/500e5ea252ee7afccc275b0e28fbd6de8c8f5dfc?recursive=1) includes three Dark Castle tasks and a template. | The [key-fragment manifest](https://github.com/camel-ai/GBQA/blob/500e5ea252ee7afccc275b0e28fbd6de8c8f5dfc/gbqa/tasks/dark-castle-key-fragment-combine/gbqa.yaml) specifies a medium hint and a separate upstream release. Correct localization does not verify a repair |
+
+The later revision includes an [Apache-2.0 LICENSE](https://github.com/camel-ai/GBQA/blob/500e5ea252ee7afccc275b0e28fbd6de8c8f5dfc/LICENSE). Check separately acquired assets and software independently. Before comparing recall, match the environment list, annotations, task revision and evaluation configuration to the paper.

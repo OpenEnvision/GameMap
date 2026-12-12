@@ -20,7 +20,7 @@ export const community2dExpansion: LearningPath[] = [
     demo: { label: 'Play GothicVania', url: 'https://acatovic.github.io/gothicvania-codex-demo/', kind: 'playable', note: 'Browser platformer. The in-game help lists movement and combat controls.' },
     source: { label: 'Open the complete project', url: 'https://github.com/acatovic/gothicvania-codex-demo', note: 'Game code, tilemaps, sprites, audio, design notes, and agent workflow files.', scope: 'complete-project' },
     evidence: { label: 'Read the asset and human contribution credits', url: 'https://github.com/acatovic/gothicvania-codex-demo#attribution', note: 'The author explicitly credits the human-made assets and manually authored level.' },
-    resourceIds: ['codex', 'phaser', 'playwright-mcp'],
+    resourceIds: ['codex', 'phaser'],
   },
   {
     id: 'pixel-princess-claude',
@@ -77,7 +77,7 @@ export const community2dExpansion: LearningPath[] = [
     demo: { label: 'Play the platformer', url: 'https://commjoen.github.io/generated-game-experiment/', kind: 'playable', note: 'Arrow keys or WASD move; Space or Up jumps. Solo play works on the static site.' },
     source: { label: 'Open the complete project', url: 'https://github.com/commjoen/generated-game-experiment', note: 'Client game, level generation, multiplayer server, build setup, and documentation.', scope: 'complete-project' },
     evidence: { label: 'See the creator’s Cursor attribution', url: 'https://github.com/commjoen/generated-game-experiment', note: 'The repository description explicitly identifies the project as a Cursor game experiment.' },
-    resourceIds: ['agents-md', 'playwright-mcp'],
+    resourceIds: ['agents-md'],
   },
   {
     id: 'claude-mini-snake',

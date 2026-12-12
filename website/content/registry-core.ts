@@ -5,28 +5,31 @@ import type {
   ContentEntry,
   ContentRegistry,
   DemoContent,
-  DocumentMetadata,
 } from "./models";
-import { contentKinds, originalGameLink } from "./models";
+import {
+  contentKinds,
+  hasGameMakingOf,
+  isSiteEntry,
+  originalGameLink,
+} from "./models";
 import { fieldRules, presentFields, assertKeys } from "./fields";
-import { pages, tracks, url, detailRoutes, documentRedirects } from "./site";
+import { pages, tracks, url, detailRoutes } from "./site";
 import type { Dimension } from "../src/types";
 import type { LearningMedia } from "../src/data/learningMedia";
 import type { ResourceIdentity } from "../src/data/resourceIdentities";
 import { publicAsset } from "../src/publicAsset";
-import {
-  localizedPath,
-  documentLanguages,
-  translatedDocumentRedirects,
-} from "./locale";
-import { researchExampleListings } from "./research-games";
+import { localizedPath } from "./locale";
+import { gameListingAliases, researchExampleListings } from "./research-games";
+import { indexResourceExamples } from "./example-resource-links";
 import { anyPageCoverSchema, gameplayMediaSchema } from "./contracts";
 import type { GameplayMedia } from "../src/data/gameplayScreenshots";
 import { pageCoverAlt } from "./media";
 import {
   isRetiredResource,
+  removeRetiredCatalogReference,
   removeRetiredResourceLinks,
   resourceForReading,
+  retiredResourceIds,
 } from "./resource-compatibility";
 
 const imageKeys = {
@@ -74,7 +77,6 @@ const sourcePaths: Record<ContentKind, string> = {
   step: "website/src/data/plans.ts",
   demo: "website/src/data/recordings.ts",
   collection: "website/src/data/communityResearch.ts",
-  document: "docs/",
 };
 function check(condition: unknown, message: string): asserts condition {
   if (!condition) throw new Error(message);
@@ -199,10 +201,14 @@ function appendGameplayScreenshot(
     );
 }
 
-export function createRegistry(
-  sources: ContentSources,
-  documents: readonly DocumentMetadata[],
-): ContentRegistry {
+function retiredIdsIn(sources: ContentSources) {
+  const ids = new Set(retiredResourceIds);
+  for (const resource of sources.resources)
+    if (isRetiredResource(resource)) ids.add(resource.id);
+  return ids;
+}
+
+export function createRegistry(sources: ContentSources): ContentRegistry {
   const entries: ContentEntry[] = [];
   const keys = new Map<string, ContentEntry>();
   const resources = sources.resources.filter(
@@ -210,10 +216,14 @@ export function createRegistry(
   );
   const resourceIds = new Set(resources.map((resource) => resource.id));
   const authoredResourceIds = new Set(sources.resources.map(({ id }) => id));
-  const retired = new Set(
-    [...authoredResourceIds].filter((id) => !resourceIds.has(id)),
+  const retired = retiredIdsIn(sources);
+  const authoredDemos = collectDemos(sources);
+  const retiredDemos = new Set(
+    authoredDemos
+      .filter(({ resourceId }) => retired.has(resourceId))
+      .map(({ id }) => id),
   );
-  const demos = collectDemos(sources);
+  const demos = authoredDemos.filter(({ id }) => !retiredDemos.has(id));
   const demoById = new Map(demos.map((demo) => [demo.id, demo]));
   function add<K extends ContentKind>(
     kind: K,
@@ -251,7 +261,12 @@ export function createRegistry(
     return entry;
   }
   for (const item of sources.papers)
-    add("paper", item.id, item, url.paper(item.id));
+    add(
+      "paper",
+      item.id,
+      removeRetiredResourceLinks(item, retired),
+      url.paper(item.id),
+    );
   for (const item of sources.threejsGames)
     add("threejs-game", item.id, item, url.threejsGame(item.id));
   for (const resource of resources) {
@@ -322,13 +337,21 @@ export function createRegistry(
       entry.blocks.push({
         type: "list",
         field: "attribution",
-        label: "Creator-reported clients and models",
+        label:
+          item.category === "community"
+            ? "Attributed clients and models"
+            : "Creator-reported clients and models",
         items: attribution.map((id) => {
           const name = sources.agentLabels[id];
           check(name, `Unknown attribution: ${id}`);
           return name;
         }),
       });
+    if (item.category === "community" && hasGameMakingOf(entry)) {
+      const category = entry.blocks.find((block) => block.field === "category");
+      if (category?.type === "text")
+        category.value = "AI-assisted community game";
+    }
     const media = sources.learningMedia[item.id];
     if (item.category !== "community")
       check(media, `Missing gameplay screenshot: ${item.id}`);
@@ -353,7 +376,8 @@ export function createRegistry(
     const media = sources.researchGameMedia[item.requested_repo];
     if (media) appendGameplayScreenshot(entry, media, "researchGameMedia");
   }
-  for (const item of sources.agentGameResources) {
+  for (const sourceItem of sources.agentGameResources) {
+    const item = removeRetiredCatalogReference(sourceItem, retired);
     if (item.catalogResourceId)
       check(
         resourceIds.has(item.catalogResourceId),
@@ -415,11 +439,13 @@ export function createRegistry(
       type: "links",
       field: "previewSelection",
       label: "Selected project previews",
-      items: previews.cases.map((id) => {
-        const demo = demoById.get(id);
-        check(demo, `Missing showcase selection ${id}`);
-        return { label: demo.title, url: url.demo(id) };
-      }),
+      items: previews.cases
+        .filter((id) => !retiredDemos.has(id))
+        .map((id) => {
+          const demo = demoById.get(id);
+          check(demo, `Missing showcase selection ${id}`);
+          return { label: demo.title, url: url.demo(id) };
+        }),
     });
     for (const node of nodes)
       add(
@@ -439,10 +465,6 @@ export function createRegistry(
   }
   for (const item of sources.communityCollections)
     add("collection", item.id, item, url.collection(item.id));
-  for (const item of documents) {
-    const entry = add("document", item.slug, item, url.document(item.slug));
-    if (item.slug.startsWith("zh/")) entry.collectionUrl = "/docs/zh/";
-  }
   for (const [key, value] of Object.entries(
     sources.gameplayScreenshots || {},
   )) {
@@ -551,22 +573,30 @@ export function createRegistry(
           if (target && item.label === target.id) item.label = target.title;
         }
   }
+  const games = entries.filter(
+    (
+      entry,
+    ): entry is
+      | ContentEntry<"example">
+      | ContentEntry<"foundation">
+      | ContentEntry<"threejs-game"> =>
+      entry.kind === "example" ||
+      entry.kind === "foundation" ||
+      entry.kind === "threejs-game",
+  );
+  const { aliases, titles } = gameListingAliases(games);
+  const examplesByResource = indexResourceExamples(
+    games,
+    aliases,
+    sources.gameCaseAgents,
+    resourceIds,
+  );
   const researchListings = researchExampleListings(
     entries.filter(
       (entry): entry is ContentEntry<"repository-research"> =>
         entry.kind === "repository-research",
     ),
-    entries.filter(
-      (
-        entry,
-      ): entry is
-        | ContentEntry<"example">
-        | ContentEntry<"foundation">
-        | ContentEntry<"threejs-game"> =>
-        entry.kind === "example" ||
-        entry.kind === "foundation" ||
-        entry.kind === "threejs-game",
-    ),
+    games,
   );
   const gameLinkFor = (entry: ContentEntry) => {
     if (
@@ -576,6 +606,8 @@ export function createRegistry(
       return undefined;
     return originalGameLink(entry);
   };
+  const gameRedirectFor = (entry: ContentEntry) =>
+    hasGameMakingOf(entry) ? undefined : gameLinkFor(entry);
   const registry: ContentRegistry = {
     entries,
     get: <K extends ContentKind>(kind: K, id: string) =>
@@ -589,13 +621,17 @@ export function createRegistry(
       entries.filter((entry) => entry.kind === kind) as ContentEntry<K>[],
     byKey: (key) => keys.get(key),
     gameLinkFor,
+    gameRedirectFor,
+    gameAliasFor: (entry) => aliases.get(entry.key)?.key,
+    gameTitlesFor: (entry) => titles.get(entry.key) ?? [],
     collectionDiscoveryFor: (entry) => {
-      const listed = researchListings.get(entry.key);
+      const research = researchListings.get(entry.key);
+      const listed = aliases.get(research?.key ?? entry.key) ?? research;
       return listed
         ? {
             key: listed.key,
             url:
-              gameLinkFor(listed)?.url ||
+              gameRedirectFor(listed)?.url ||
               localizedPath(listed.url, entry.locale || "en"),
             collectionUrl: localizedPath(
               pages.examples.path,
@@ -604,7 +640,7 @@ export function createRegistry(
           }
         : {
             key: entry.key,
-            url: gameLinkFor(entry)?.url || entry.url,
+            url: gameRedirectFor(entry)?.url || entry.url,
             collectionUrl: entry.collectionUrl,
           };
     },
@@ -613,10 +649,7 @@ export function createRegistry(
         ref.kind === "resource" && resourceIds.has(ref.id),
         `Invalid resource reference: ${ref.kind}:${ref.id}`,
       );
-      return entries.filter(
-        (entry) =>
-          entry.kind === "example" && entry.data.resourceIds.includes(ref.id),
-      ) as ContentEntry<"example">[];
+      return [...(examplesByResource.get(ref.id) ?? [])];
     },
     demosFor: (resourceId) =>
       entries.filter(
@@ -625,15 +658,13 @@ export function createRegistry(
       ) as ContentEntry<"demo">[],
     attributionFor: (exampleId) => sources.gameCaseAgents[exampleId] || [],
   };
-  assertRegistryCoverage(sources, documents, registry);
+  assertRegistryCoverage(sources, registry);
   return registry;
 }
 
 /** Inventory is read from raw collections, independently of registry presentation. */
-export function expectedContentKeys(
-  sources: ContentSources,
-  documents: readonly DocumentMetadata[],
-) {
+export function expectedContentKeys(sources: ContentSources) {
+  const retired = retiredIdsIn(sources);
   return [
     ...sources.papers.map((item) => `paper:${item.id}`),
     ...sources.threejsGames.map((item) => `threejs-game:${item.id}`),
@@ -652,19 +683,17 @@ export function expectedContentKeys(
       `path:${track}`,
       ...steps.map((step) => `step:${track}/${step.id}`),
     ]),
-    ...sources.recordings.flatMap((recording) =>
-      recording.views.map((view) => `demo:${view.id}`),
-    ),
+    ...sources.recordings
+      .filter(({ resourceId }) => !retired.has(resourceId))
+      .flatMap((recording) => recording.views.map((view) => `demo:${view.id}`)),
     ...sources.communityCollections.map((item) => `collection:${item.id}`),
-    ...documents.map((item) => `document:${item.slug}`),
   ];
 }
 export function assertRegistryCoverage(
   sources: ContentSources,
-  documents: readonly DocumentMetadata[],
   registry: Pick<ContentRegistry, "entries">,
 ) {
-  const expected = expectedContentKeys(sources, documents);
+  const expected = expectedContentKeys(sources);
   check(
     new Set(expected).size === expected.length,
     "Duplicate IDs in source inventory",
@@ -681,12 +710,16 @@ export function assertRegistryCoverage(
     `Content coverage mismatch. Missing: ${missing.join(", ")}. Unexpected: ${unexpected.join(", ")}`,
   );
   for (const entry of registry.entries) {
-    const path = entry.url.split("#")[0];
-    if (
-      ["document", "step", "path", "collection", "testing-pack"].includes(
-        entry.kind,
-      )
-    )
+    const [path, fragment] = entry.url.split("#");
+    if (entry.kind === "paper") {
+      check(
+        path === pages.paperIndex.path &&
+          fragment === encodeURIComponent(entry.id),
+        `Missing title-index anchor for ${entry.key}`,
+      );
+      continue;
+    }
+    if (["step", "path", "collection", "testing-pack"].includes(entry.kind))
       continue;
     check(
       detailRoutes.some(
@@ -702,7 +735,7 @@ export function staticPagePaths(registry: ContentRegistry) {
   const original = [
     ...Object.values(pages).map((page) => page.path),
     ...registry.entries
-      .filter((entry) => entry.kind !== "path" && entry.kind !== "step")
+      .filter(isSiteEntry)
       .map((entry) => entry.url.split("#")[0]),
     // Prerender the old addresses as redirects on static hosts as well.
     ...registry
@@ -711,42 +744,38 @@ export function staticPagePaths(registry: ContentRegistry) {
         (entry) => `${pages.threejsGames.path}${encodeURIComponent(entry.id)}/`,
       ),
   ];
-  const documents = documentLanguages(
-    registry.all("document").map((entry) => entry.data),
-  );
   return [
     ...new Set([
       ...original,
-      ...original.map((path) => localizedPath(path, "zh", documents)),
-      "/zh/docs/",
+      ...original.map((path) => localizedPath(path, "zh")),
       "/zh/404/",
-      ...Object.keys(documentRedirects),
-      ...Object.keys(translatedDocumentRedirects(documents)),
     ]),
   ];
 }
 export function contentManifest(registry: ContentRegistry) {
-  return registry.entries.map(
-    ({
-      key,
-      kind,
-      id,
-      title,
-      description,
-      url,
-      collectionUrl,
-      blocks,
-      source,
-    }) => ({
-      key,
-      kind,
-      id,
-      title,
-      description,
-      url,
-      collectionUrl,
-      blocks,
-      source,
-    }),
-  );
+  return registry.entries
+    .filter(isSiteEntry)
+    .map(
+      ({
+        key,
+        kind,
+        id,
+        title,
+        description,
+        url,
+        collectionUrl,
+        blocks,
+        source,
+      }) => ({
+        key,
+        kind,
+        id,
+        title,
+        description,
+        url,
+        collectionUrl,
+        blocks,
+        source,
+      }),
+    );
 }

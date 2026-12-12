@@ -1,12 +1,6 @@
 import assert from "node:assert/strict";
-import { parse, parseFragment } from "parse5";
-import { unified } from "unified";
-import remarkParse from "remark-parse";
-import remarkGfm from "remark-gfm";
-import { remarkHeading } from "fumadocs-core/mdx-plugins";
-import { visit } from "unist-util-visit";
-import { resolve } from "node:path";
-import { root, documentLinkResolver, sourceMarkdown } from "./documents.mjs";
+import { parse } from "parse5";
+import resourceTaxonomy from "../../website/content/taxonomy.json" with { type: "json" };
 
 export const attributes = (node) =>
   Object.fromEntries((node.attrs || []).map((attr) => [attr.name, attr.value]));
@@ -33,6 +27,34 @@ export function researchRecordVisible(kind, data) {
     /placeholder|unavailable/i.test(data.inspection_scope ?? "")
   );
 }
+function collectionRecordVisible({ kind, data }) {
+  if (kind === "resource")
+    return (
+      resourceTaxonomy.categories[data.category]?.listed !== false &&
+      resourceTaxonomy.collections[data.collection]?.listed !== false
+    );
+  return researchRecordVisible(kind, data);
+}
+export function agentDiscoveryPurpose({ id, data }) {
+  if (data.purpose === "general")
+    return data.kind === "client" ? "create" : undefined;
+  if (
+    ["evaluation", "gameplay-evaluation", "code-example"].includes(data.kind) ||
+    [
+      "aider-pong-game-editing-transcript",
+      "agent-game-ci-evidence-workflow",
+    ].includes(id)
+  )
+    return undefined;
+  return data.purpose;
+}
+function hasCollectionDiscovery(entry) {
+  return entry.kind === "agent"
+    ? Boolean(agentDiscoveryPurpose(entry))
+    : collectionRecordVisible(entry);
+}
+const collectionInventory = (entry, collectionUrl) =>
+  entry.kind === "paper" ? `${collectionUrl}index/` : collectionUrl;
 export function elements(node, result = []) {
   if (node.tagName) result.push(node);
   for (const child of node.childNodes || []) elements(child, result);
@@ -42,26 +64,28 @@ export function parsePage(html) {
   const tree = parse(html);
   return { tree, nodes: elements(tree) };
 }
-function visible(node, context) {
+function visibilityProblem(node) {
   for (let parent = node; parent; parent = parent.parentNode) {
     const attrs = attributes(parent);
-    assert.ok(
-      !["script", "style", "template"].includes(parent.tagName),
-      `${context} cannot be serialized data or a template`,
-    );
-    assert.ok(
-      !Object.hasOwn(attrs, "hidden") &&
-        !Object.hasOwn(attrs, "inert") &&
-        attrs["aria-hidden"] !== "true" &&
-        !/(?:display\s*:\s*none|visibility\s*:\s*hidden)/.test(
-          attrs.style || "",
-        ) &&
-        !(attrs.class || "")
-          .split(/\s+/)
-          .some((token) => ["hidden", "sr-only"].includes(token)),
-      `${context} must be readable without JavaScript`,
-    );
+    if (["script", "style", "template"].includes(parent.tagName))
+      return "cannot be serialized data or a template";
+    if (
+      Object.hasOwn(attrs, "hidden") ||
+      Object.hasOwn(attrs, "inert") ||
+      attrs["aria-hidden"] === "true" ||
+      /(?:display\s*:\s*none|visibility\s*:\s*hidden)/.test(
+        attrs.style || "",
+      ) ||
+      (attrs.class || "")
+        .split(/\s+/)
+        .some((token) => ["hidden", "sr-only"].includes(token))
+    )
+      return "must be readable without JavaScript";
   }
+}
+function visible(node, context) {
+  const problem = visibilityProblem(node);
+  assert.ok(!problem, `${context} ${problem}`);
 }
 function address(value, base, page) {
   const url = new URL(
@@ -103,14 +127,21 @@ function containsURL(
     `${context}: missing ${attr} ${value}`,
   );
 }
-// A game page carries the game, its entry points and its technical facts. The
-// catalog's provenance label and the repeated study guidance stay in the
-// manifest: every record shares those labels and the same "play it, read the
-// source" steps, so they are bookkeeping rather than reader content.
+// Imported records repeat survey metadata. Authored AI cases must publish
+// their own category, account of AI use, and project-specific steps.
+export const isMakingOf = (entry) =>
+  entry.kind === "example" &&
+  (["ai-generated", "ai-assisted"].includes(entry.data.category) ||
+    (entry.data.category === "community" &&
+      !entry.data.intake &&
+      entry.data.evidence &&
+      entry.blocks.some((block) => block.field === "attribution")));
 const gamePageOmission = new Set(["category", "aiUse", "steps"]);
 const gamePageKinds = new Set(["example", "foundation", "threejs-game"]);
 const gamePageOmits = (entry, block) =>
-  gamePageKinds.has(entry.kind) && gamePageOmission.has(block.field);
+  !isMakingOf(entry) &&
+  gamePageKinds.has(entry.kind) &&
+  gamePageOmission.has(block.field);
 function factProof(fact, nodes, context, base, page) {
   containsText(nodes, fact.label, context);
   if (fact.type === "group")
@@ -119,12 +150,51 @@ function factProof(fact, nodes, context, base, page) {
     containsURL(nodes, fact.url, context, base, page);
   else containsText(nodes, fact.value, context);
 }
+function visibleText(node) {
+  if (visibilityProblem(node)) return "";
+  if (node.nodeName === "#text") return node.value;
+  return (node.childNodes || []).map(visibleText).join("");
+}
+
+function agentLinkProof(item, links, context, base, page) {
+  const destination = address(item.url, base, page);
+  const matches = links.filter(
+    (link) => address(attributes(link).href, base, page) === destination,
+  );
+  assert.ok(matches.length, `${context}: missing visible link to ${item.url}`);
+  if (item.note)
+    assert.ok(
+      matches.some((link) =>
+        normalizeText(visibleText(link.parentNode)).includes(
+          normalizeText(item.note),
+        ),
+      ),
+      `${context}: missing visible note for ${item.url}`,
+    );
+}
+
 export function assertRecordFields(entry, record, base = "/") {
   visible(record, entry.key);
   const nodes = elements(record);
+  // Agent links can move into the hero or share a single action with another field.
+  const agentLinks =
+    entry.kind === "agent"
+      ? nodes.filter(
+          (node) =>
+            node.tagName === "a" &&
+            attributes(node).href &&
+            normalizeText(visibleText(node)),
+        )
+      : undefined;
   for (const block of entry.blocks) {
     if (block.section === "metadata") continue; // Source-only fields remain in the manifest, not the reader interface.
     if (gamePageOmits(entry, block)) continue;
+    const context = `${entry.key}.${block.field}`;
+    if (agentLinks && block.type === "links") {
+      for (const item of block.items)
+        agentLinkProof(item, agentLinks, context, base, entry.url);
+      continue;
+    }
     const fields = nodes.filter(
       (node) => attributes(node)["data-content-field"] === block.field,
     );
@@ -134,7 +204,24 @@ export function assertRecordFields(entry, record, base = "/") {
     );
     fields.forEach((field) => visible(field, `${entry.key}.${block.field}`));
     const descendants = fields.flatMap((field) => elements(field));
-    const context = `${entry.key}.${block.field}`;
+    if (
+      isMakingOf(entry) &&
+      block.field === "attribution" &&
+      block.type === "list"
+    ) {
+      const targets = descendants.filter(
+        (node) => node.tagName === "a" && attributes(node).href,
+      );
+      assert.equal(
+        targets.length,
+        block.items.length,
+        `${context}: link each client or model`,
+      );
+      targets.forEach((node, index) => {
+        visible(node, context);
+        containsText([node], block.items[index], context);
+      });
+    }
     switch (block.type) {
       case "title":
       case "lead":
@@ -226,6 +313,44 @@ export function assertRecordFields(entry, record, base = "/") {
     }
   }
 }
+
+function assertPaperIndexRow(entry, record) {
+  visible(record, entry.key);
+  const nodes = elements(record);
+  assert.deepEqual(
+    nodes
+      .filter((node) => node.tagName === "h2")
+      .map((node) => normalizeText(visibleText(node))),
+    [normalizeText(entry.title)],
+    `${entry.key}: expected its title in the index row heading`,
+  );
+  const links = nodes.filter(
+    (node) => node.tagName === "a" && attributes(node).href,
+  );
+  const hosts = new Set();
+  for (const link of links) {
+    visible(link, `${entry.key}: paper source link`);
+    const href = attributes(link).href;
+    assert.ok(URL.canParse(href), `${entry.key}: use an absolute source URL`);
+    const { hostname } = new URL(href);
+    assert.ok(
+      hostname === "github.com" || hostname === "arxiv.org",
+      `${entry.key}: unexpected paper source host ${hostname}`,
+    );
+    assert.ok(!hosts.has(hostname), `${entry.key}: duplicate ${hostname} link`);
+    hosts.add(hostname);
+  }
+  if (!links.length) {
+    const marker = nodes.find((node) =>
+      attributes(node).class?.split(/\s+/).includes("paper-list-missing"),
+    );
+    assert.ok(
+      marker && visibleText(marker).trim(),
+      `${entry.key}: missing source availability marker`,
+    );
+  }
+}
+
 export async function assertRenderedCoverage(
   registry,
   readPage,
@@ -241,19 +366,22 @@ export async function assertRenderedCoverage(
   countPath(indexUrl);
   for (const entry of entries) {
     countPath(entry.url);
-    if (
-      entry.kind !== "document" &&
-      researchRecordVisible(entry.kind, entry.data)
-    ) {
+    assert.notEqual(
+      entry.kind,
+      "document",
+      "The learning archive cannot own a public page",
+    );
+    if (hasCollectionDiscovery(entry)) {
       const discovery = registry.collectionDiscoveryFor?.(entry) ?? {
         key: entry.key,
         url: entry.url,
         collectionUrl: entry.collectionUrl,
       };
-      countPath(discovery.collectionUrl);
+      countPath(collectionInventory(entry, discovery.collectionUrl));
     }
   }
   const visited = new Set();
+  const checkedIndexes = new Set();
   const cache = new Map();
   const page = async (url) => {
     const path = url.split("#")[0];
@@ -300,7 +428,23 @@ export async function assertRenderedCoverage(
     const records = canonical.nodes.filter(
       (node) => attributes(node)["data-content-key"] === entry.key,
     );
-    const gameLink = registry.gameLinkFor(entry);
+    const gameLink = isMakingOf(entry)
+      ? undefined
+      : registry.gameLinkFor(entry);
+    assert.deepEqual(
+      registry.gameRedirectFor(entry),
+      gameLink,
+      `${entry.key}: redirect policy`,
+    );
+    if (isMakingOf(entry))
+      assert.ok(
+        !canonical.nodes.some(
+          (node) =>
+            node.tagName === "meta" &&
+            attributes(node)["http-equiv"] === "refresh",
+        ),
+        `${entry.key}: making-of page must remain readable`,
+      );
     if (gameLink) {
       const target = gameLink.url;
       const redirect = canonical.nodes.find(
@@ -341,15 +485,27 @@ export async function assertRenderedCoverage(
         `${entry.key}: exactly one record must be present at ${entry.url}`,
       );
       const anchor = entry.url.split("#")[1];
-      if (anchor)
-        assert.ok(
-          canonical.nodes.some(
-            (node) => attributes(node).id === decodeURIComponent(anchor),
-          ),
-          `${entry.key}: missing canonical anchor ${anchor}`,
+      if (entry.kind === "paper") {
+        assert.ok(anchor, `${entry.key}: expected an index fragment`);
+        assert.equal(
+          attributes(records[0]).id,
+          decodeURIComponent(anchor),
+          `${entry.key}: missing canonical anchor on its paper index row`,
         );
-      assertRecordFields(entry, records[0], base);
+        assertPaperIndexRow(entry, records[0]);
+      } else {
+        if (anchor)
+          assert.ok(
+            canonical.nodes.some(
+              (node) => attributes(node).id === decodeURIComponent(anchor),
+            ),
+            `${entry.key}: missing canonical anchor ${anchor}`,
+          );
+        assertRecordFields(entry, records[0], base);
+      }
     }
+    // Canonical links still resolve for records outside the public collections.
+    if (!hasCollectionDiscovery(entry)) continue;
     const discovery = registry.collectionDiscoveryFor?.(entry) ?? {
       key: entry.key,
       url: entry.url,
@@ -367,16 +523,28 @@ export async function assertRenderedCoverage(
       ),
       `${entry.key}: missing owning collection entrance in site navigation`,
     );
-    // Guides are linked from the learning hub and the shared sidebar.
-    // Their complete source bodies are checked on their document pages.
-    // Hidden research rows stay reachable at their canonical URL (with noindex)
-    // and downloadable ledger, but are intentionally omitted from /research/.
+    const inventory = collectionInventory(entry, discovery.collectionUrl);
     if (
-      entry.kind === "document" ||
-      !researchRecordVisible(entry.kind, entry.data)
-    )
-      continue;
-    const collection = await page(discovery.collectionUrl);
+      inventory !== discovery.collectionUrl &&
+      !checkedIndexes.has(inventory)
+    ) {
+      const owner = await page(discovery.collectionUrl);
+      const links = owner.nodes.filter(
+        (node) =>
+          node.tagName === "a" &&
+          Object.hasOwn(attributes(node), "data-paper-title-index"),
+      );
+      links.forEach((node) => visible(node, "Paper title index entrance"));
+      containsURL(
+        links,
+        inventory,
+        "Paper title index entrance",
+        base,
+        discovery.collectionUrl,
+      );
+      checkedIndexes.add(inventory);
+    }
+    const collection = await page(inventory);
     const owners = collection.nodes.filter(
       (node) =>
         attributes(node)["data-content-ref"] === discovery.key ||
@@ -390,100 +558,16 @@ export async function assertRenderedCoverage(
       visible(node, `Collection discovery ${entry.key}`),
     );
     for (const owner of owners)
-      if (attributes(owner)["data-content-ref"])
+      if (entry.kind !== "paper" && attributes(owner)["data-content-ref"])
         containsURL(
           elements(owner),
           discovery.url,
           `Collection discovery ${entry.key}`,
           base,
-          discovery.collectionUrl,
+          inventory,
         );
   }
   return { records: entries.length, pages: visited.size };
-}
-/** Compare original Markdown, not merely MDX metadata or a nonempty prose wrapper. */
-export function assertMarkdownCoverage(
-  metadata,
-  markdown,
-  html,
-  documents,
-  base = "/",
-  options = {},
-) {
-  const page = parsePage(html);
-  const documentElement = page.nodes.find((node) => node.tagName === "html");
-  if (documentElement)
-    assert.equal(
-      attributes(documentElement).lang,
-      options.language || (metadata.slug.startsWith("zh/") ? "zh-CN" : "en"),
-      `${metadata.slug}: matching document language`,
-    );
-  const body = page.nodes.find((node) =>
-    (attributes(node).class || "").split(/\s+/).includes("prose"),
-  );
-  assert.ok(body, `${metadata.slug}: missing rendered article body`);
-  visible(body, metadata.slug);
-  const bodyNodes = elements(body);
-  const processor = unified()
-    .use(remarkParse)
-    .use(remarkGfm)
-    .use(remarkHeading, { generateToc: false });
-  const { body: sourceBody, frontmatter } = sourceMarkdown(markdown);
-  if (frontmatter)
-    containsText([body], frontmatter, `${metadata.source} frontmatter`);
-  const tree = processor.runSync(processor.parse(sourceBody));
-  const rewrite = documentLinkResolver(documents, base);
-  const normalizeDocumentAddress = (value) => {
-    const url = new URL(value);
-    // Root-relative Markdown links lose a trailing slash during path resolution.
-    // Reader links may use either spelling. Only known local docs are equivalent;
-    // queries, fragments, external URLs and unknown paths still compare exactly.
-    const match = /^\/docs\/(.+?)\/?$/.exec(url.pathname);
-    if (
-      url.origin === "https://content.test" &&
-      match &&
-      documents.some((doc) => doc.slug === match[1])
-    )
-      url.pathname = `/docs/${match[1]}/`;
-    return url.href;
-  };
-  visit(tree, (node) => {
-    if (
-      node.type === "text" ||
-      node.type === "inlineCode" ||
-      node.type === "code"
-    ) {
-      if (normalizeText(node.value).length > 2)
-        containsText([body], node.value, `${metadata.source} ${node.type}`);
-    } else if (node.type === "html") {
-      const value = textContent(parseFragment(node.value));
-      if (normalizeText(value).length > 2)
-        containsText([body], value, metadata.source);
-    } else if (node.type === "link" || node.type === "definition")
-      containsURL(
-        bodyNodes,
-        options.link
-          ? options.link(
-              rewrite(node.url, resolve(root, metadata.source)),
-              node,
-            )
-          : rewrite(node.url, resolve(root, metadata.source)),
-        metadata.source,
-        base,
-        "/docs/" + metadata.slug + "/",
-        "href",
-        normalizeDocumentAddress,
-      );
-    else if (node.type === "image")
-      containsURL(
-        bodyNodes,
-        rewrite(node.url, resolve(root, metadata.source), true),
-        metadata.source,
-        base,
-        "/docs/" + metadata.slug + "/",
-        "src",
-      );
-  });
 }
 export function assertSearchCoverage(
   registry,
@@ -500,12 +584,33 @@ export function assertSearchCoverage(
     index.documents.length,
     "Search identities must be unique",
   );
-  const entries = publicEntries(registry).filter((entry) =>
-    researchRecordVisible(entry.kind, entry.data),
-  );
+  const entries = publicEntries(registry)
+    .filter(collectionRecordVisible)
+    .filter((entry) => {
+      const owner = registry.gameAliasFor(entry);
+      if (!owner) return true;
+      assert.ok(
+        !pages.has(entry.key),
+        `Duplicate game in search: ${entry.key}`,
+      );
+      assert.ok(pages.has(owner), `Missing primary game: ${owner}`);
+      return false;
+    });
   for (const entry of entries) {
     const document = pages.get(entry.key);
     assert.ok(document, `Search omits ${entry.key}`);
+    if (gamePageKinds.has(entry.kind))
+      assert.equal(
+        document.gameEngine,
+        entry.kind === "threejs-game" ? "Three.js" : entry.data.engine,
+        `Search engine mismatch: ${entry.key}`,
+      );
+    else
+      assert.equal(
+        document.gameEngine,
+        undefined,
+        `Game engine filter on non-game record: ${entry.key}`,
+      );
     assert.equal(
       document.kind,
       entry.kind,
@@ -518,7 +623,9 @@ export function assertSearchCoverage(
     );
     assert.equal(
       document.url,
-      registry.gameLinkFor(entry)?.url || entry.url,
+      isMakingOf(entry)
+        ? entry.url
+        : registry.gameLinkFor(entry)?.url || entry.url,
       `Search destination mismatch: ${entry.key}`,
     );
     assert.ok(
@@ -527,7 +634,6 @@ export function assertSearchCoverage(
     );
     // Check the serialized export independently of the route's block selection.
     // Resource facets are reader-visible search fields; other metadata stays out.
-    // Metadata may legitimately recur in article prose, so do not strip body text.
     const readerBlocks = (record) => {
       const blocks = record.blocks.filter(
         (block) =>
@@ -551,35 +657,14 @@ export function assertSearchCoverage(
         ].filter(Boolean),
       ),
     ].join("\n");
-    if (entry.kind === "document") {
-      assert.ok(
-        document.text === fields || document.text.startsWith(fields + "\n"),
-        `Search article fields differ: ${entry.key}`,
-      );
-      assert.ok(
-        document.text.slice(fields.length).trim(),
-        `Search omits article body: ${entry.key}`,
-      );
-    } else {
-      assert.equal(
-        document.text,
-        fields,
-        `Search must include reader fields and resource facets, excluding review/year and other source-only metadata: ${entry.key}`,
-      );
-    }
+    assert.notEqual(entry.kind, "document");
+    assert.equal(
+      document.text,
+      fields,
+      `Search must include reader fields and resource facets, excluding review/year and other source-only metadata: ${entry.key}`,
+    );
     if (alternateRegistry) {
-      const sourceSlug = entry.id.replace(/^zh\//, "");
-      const translatedKey =
-        entry.kind === "document" &&
-        sourceSlug !== "remote-source-index" &&
-        !sourceSlug.startsWith("remote/")
-          ? entry.id.startsWith("zh/")
-            ? `document:${sourceSlug}`
-            : `document:zh/${sourceSlug}`
-          : entry.key;
-      const other =
-        alternateRegistry.byKey(translatedKey) ||
-        alternateRegistry.byKey(entry.key);
+      const other = alternateRegistry.byKey(entry.key);
       assert.ok(other, `Search alternate language omits ${entry.key}`);
       const otherFields = [
         ...new Set(

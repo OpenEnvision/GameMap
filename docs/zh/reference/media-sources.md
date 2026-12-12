@@ -73,6 +73,29 @@ Tower of Time 截取自作者“运行游戏”按钮所提供的[嵌入式构�
 
 Cloud Crush 使用发布者的 `screenshots/09_gameplay.png`，取自固定源码修订版 `cdded29daeb83a24d37dc5c7ead5c85d8a08ff89`。完整的 687 × 500 画面予以保留，包括原有的浏览器自动化状态栏，并适配到统一的 1280 × 720 衬底上。它署名为创作者截图；不声称曾在本地运行 Cloud Crush。Dinosaur Game Offline 的截图来自作者在线的 GitHub Pages 构建，在正常按空格键开始和跳跃后，以 1280 × 720 截取。截图前已等待原始奔跑精灵素材加载完成；未修改游戏代码或所显示的场景。在最终截图运行中，开始、计分、跳跃、碰撞和重新开始均通过验证，且没有 JavaScript 错误或请求失败。
 
+## 2026 年 12 月 Games 目录截图
+
+2026 年 12 月 10 日核对以下画面。Space Shooter 来自进入第一关并开火后的公开网页实机截图。其余画面由各游戏作者或发行方发布。《人生岔路》的预览取自作者发布的年龄阶段动画。
+
+| 游戏 | 来源记录 | 创作者原图 | 本地预览 |
+| --- | --- | --- | --- |
+| Otherlife / 人生岔路 | [来源](https://github.com/LancerLSY/life-crossroads#readme) | [原图](https://raw.githubusercontent.com/LancerLSY/life-crossroads/main/docs/media/life-stages.gif) | [实机截图](../../../website/public/media/learning/otherlife-life-crossroads.webp) |
+| Space Shooter (Nomad Worker Studio) | [来源](https://nomad-worker-studio.github.io/space-shooter/) | — | [实机截图](../../../website/public/media/learning/nomad-space-shooter.webp) |
+| Justice Mobile / 逆水寒手游 | [来源](https://fuxi.netease.com/database/1264) | [原图](https://static.fuxi.netease.com/fuxi-official/web/20241122/8e4d64d8e1ca7e242c15456c1cb5b40e.png) | [实机截图](../../../website/public/media/learning/justice-mobile.webp) |
+| AI: Art Impostor | [来源](https://store.steampowered.com/app/2154230/) | [原图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2154230/ss_be402be4020ca26d3889d9a9af5d9bae578fa996.1920x1080.jpg?t=1745915662) | [实机截图](../../../website/public/media/learning/ai-art-impostor-pocketpair.webp) |
+| Pick Me Pick Me | [来源](https://store.steampowered.com/app/3189430/) | [原图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3189430/ss_6bb9d430fa18315f8e7a8006e95d25643ee1fa16.1920x1080.jpg?t=1749060718) | [实机截图](../../../website/public/media/learning/pick-me-pick-me-optillusion.webp) |
+| Doki Doki AI Interrogation | [来源](https://store.steampowered.com/app/2844700/) | [原图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2844700/ss_52c29a435807dd3da061394d49f18e9766293cdd.1920x1080.jpg?t=1753613928) | [实机截图](../../../website/public/media/learning/doki-doki-ai-interrogation.webp) |
+| Couch Detective | [来源](https://store.steampowered.com/app/3600810/) | [原图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3600810/74a1f2051f83249eb7bee6d207863c363ee0b59d/ss_74a1f2051f83249eb7bee6d207863c363ee0b59d.1920x1080.jpg?t=1779831883) | [实机截图](../../../website/public/media/learning/couch-detective-gamtropy.webp) |
+| Magical Mic Duel: Senpai, Hear My Spell | [来源](https://store.steampowered.com/app/2696400/) | [原图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2696400/ss_27bef69a92fa0b5eb18f09aac438eead265d40c5.1920x1080.jpg?t=1760355389) | [实机截图](../../../website/public/media/learning/magical-mic-duel-relu.webp) |
+| AI Society | [来源](https://store.steampowered.com/app/4468180/) | [原图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4468180/a67dfe6c63cd247c95f57b09fb871c8a4d426536/ss_a67dfe6c63cd247c95f57b09fb871c8a4d426536.1920x1080.jpg) | [实机截图](../../../website/public/media/learning/ai-society-b8ve.webp) |
+| Hearthlight | [来源](https://github.com/Hearthlight/hearthlight.github.io) | [原图](https://raw.githubusercontent.com/Hearthlight/hearthlight.github.io/main/docs/screenshots/solo_hud_compact.png) | [实机截图](../../../website/public/media/learning/hearthlight.webp) |
+| Turf War: Taipei / 角頭械鬥 | [来源](https://github.com/madeyexz/turfwar) | [原图](https://raw.githubusercontent.com/madeyexz/turfwar/dev/docs/media/screenshot-ximending-fight.jpg) | [实机截图](../../../website/public/media/learning/turf-war-taipei.webp) |
+| fly.pieter.com | [来源](https://levels.io/fly-pieter-com-vibecoded-flight-simulator) | [原图](https://r2.levels.io/covers/fly-pieter-com-vibecoded-flight-simulator.jpg) | [实机截图](../../../website/public/media/learning/fly-pieter.webp) |
+| AI Cultivation World Simulator / AI修仙模拟器 | [来源](https://github.com/4thfever/cultivation-world-simulator) | [原图](https://raw.githubusercontent.com/4thfever/cultivation-world-simulator/main/assets/zh-CN/screenshots/%E6%80%9D%E8%80%83.png) | [实机截图](../../../website/public/media/learning/ai-cultivation-world-simulator.webp) |
+| CODEX MORTIS | [来源](https://store.steampowered.com/app/4084120/) | [原图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084120/c1a4019f9a7ed3afba72256557b05f580c8a678d/ss_c1a4019f9a7ed3afba72256557b05f580c8a678d.1920x1080.jpg?t=1790624630) | [实机截图](../../../website/public/media/learning/codex-mortis.webp) |
+| Ski Lines: Trail Map | [来源](https://store.steampowered.com/app/4854120/) | [原图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854120/3eb99af627e1fdde5cc689868deb7797901c74e1/ss_3eb99af627e1fdde5cc689868deb7797901c74e1.1920x1080.jpg?t=1796166014) | [实机截图](../../../website/public/media/learning/ski-lines-trail-map.webp) |
+| Orrow | [来源](https://www.spawn.co/@j/orrow) | [原图](https://spawnfile.io/dev/spawn-clips/v1/2c540253-ebf7-4de3-9fc1-69f23f1cc4fe/seo-preview/seo-thumbnail/value.39224f3138d4e112d680b8f18e1fef7ca89df55fbc2840e181af96ad49ea0e81.jpg) | [实机截图](../../../website/public/media/learning/orrow-spawn.webp) |
+
 ## 首页视频片段
 
 这六段视频出自早期首页的影片展示。要查片段前后发生了什么，或与其他发布成果对照，打开对应的原始录像。

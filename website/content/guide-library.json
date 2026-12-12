@@ -1,0 +1,978 @@
+{
+  "agents-md": {
+    "engine": "cross-engine",
+    "format": "docs"
+  },
+  "agent-skills-format": {
+    "engine": "cross-engine",
+    "format": "docs"
+  },
+  "epic-developer-community": {
+    "engine": "unreal",
+    "format": "docs"
+  },
+  "threejs-examples": {
+    "engine": "threejs",
+    "format": "project",
+    "projectUrl": "https://github.com/mrdoob/three.js"
+  },
+  "threejs-crowd-experience": {
+    "engine": "threejs",
+    "format": "tutorial"
+  },
+  "unreal-sun-temple-streaming": {
+    "engine": "unreal",
+    "format": "tutorial"
+  },
+  "unreal-blueprint-render-targets": {
+    "engine": "unreal",
+    "format": "project",
+    "projectUrl": "https://www.fab.com/listings/4d251261-d98c-48e2-baee-8f4e47c67091"
+  },
+  "unity-addressable-scene-loading": {
+    "engine": "unity",
+    "format": "project",
+    "projectUrl": "https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading"
+  },
+  "unity-urp-rendergraph-blit": {
+    "engine": "unity",
+    "format": "tutorial"
+  },
+  "godot-room-occlusion": {
+    "engine": "godot",
+    "format": "project",
+    "projectUrl": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/3d_occlusion_culling_mesh_lod.zip"
+  },
+  "godot-subviewport-3d-panel": {
+    "engine": "godot",
+    "format": "project",
+    "projectUrl": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/viewport_gui_in_3d.zip"
+  },
+  "godot-threaded-enemy-loading": {
+    "engine": "godot",
+    "format": "tutorial"
+  },
+  "babylon-asset-container-copies": {
+    "engine": "babylonjs",
+    "format": "tutorial"
+  },
+  "babylon-thin-instance-buffers": {
+    "engine": "babylonjs",
+    "format": "tutorial"
+  },
+  "pixijs-manifest-bundles": {
+    "engine": "pixijs",
+    "format": "tutorial"
+  },
+  "pixijs-cache-container": {
+    "engine": "pixijs",
+    "format": "tutorial"
+  },
+  "threejs-gpu-picking": {
+    "engine": "threejs",
+    "format": "tutorial"
+  },
+  "threejs-offscreen-worker": {
+    "engine": "threejs",
+    "format": "tutorial"
+  },
+  "r3f-demand-rendering": {
+    "engine": "r3f",
+    "format": "tutorial"
+  },
+  "raylib-split-screen-targets": {
+    "engine": "raylib",
+    "format": "tutorial"
+  },
+  "raylib-reload-shader": {
+    "engine": "raylib",
+    "format": "tutorial"
+  },
+  "monogame-content-pipeline-logo": {
+    "engine": "monogame",
+    "format": "tutorial"
+  },
+  "monogame-grid-render-target": {
+    "engine": "monogame",
+    "format": "tutorial"
+  },
+  "love-persistent-canvas": {
+    "engine": "love2d",
+    "format": "docs"
+  },
+  "love-batched-tile-scrolling": {
+    "engine": "love2d",
+    "format": "tutorial"
+  },
+  "defold-frame-profiler": {
+    "engine": "defold",
+    "format": "tutorial"
+  },
+  "bevy-loading-screen-pipelines": {
+    "engine": "bevy",
+    "format": "project",
+    "projectUrl": "https://github.com/bevyengine/bevy/tree/v0.19.0"
+  },
+  "godot-gdscript-language-reference": {
+    "engine": "godot",
+    "format": "docs"
+  },
+  "godot-csharp-dotnet-basics": {
+    "engine": "godot",
+    "format": "docs"
+  },
+  "godot-node-lifecycle": {
+    "engine": "godot",
+    "format": "docs"
+  },
+  "godot-resource-types": {
+    "engine": "godot",
+    "format": "docs"
+  },
+  "godot-connect-node-signals": {
+    "engine": "godot",
+    "format": "tutorial"
+  },
+  "godot-control-anchors": {
+    "engine": "godot",
+    "format": "tutorial"
+  },
+  "godot-csharp-25d-projection": {
+    "engine": "godot",
+    "format": "project",
+    "projectUrl": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/mono_2.5d.zip"
+  },
+  "godot-gui-color-drag-drop": {
+    "engine": "godot",
+    "format": "project",
+    "projectUrl": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/gui_drag_and_drop.zip"
+  },
+  "godot-compute-heightmap": {
+    "engine": "godot",
+    "format": "project",
+    "projectUrl": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/compute_heightmap.zip"
+  },
+  "roblox-script-locations": {
+    "engine": "roblox",
+    "format": "docs"
+  },
+  "gamemaker-object-event-reference": {
+    "engine": "gamemaker",
+    "format": "docs"
+  },
+  "defold-project-building-blocks": {
+    "engine": "defold",
+    "format": "docs"
+  },
+  "gdevelop-event-reference": {
+    "engine": "gdevelop",
+    "format": "docs"
+  },
+  "cocos-component-lifecycle": {
+    "engine": "cocos",
+    "format": "docs"
+  },
+  "cocos-38-engine-sample-scenes": {
+    "engine": "cocos",
+    "format": "project",
+    "projectUrl": "https://github.com/cocos/cocos-test-projects/tree/v3.8.7"
+  },
+  "phaser-scene-api-reference": {
+    "engine": "phaser",
+    "format": "docs"
+  },
+  "phaser4-vite-example-project": {
+    "engine": "phaser",
+    "format": "project",
+    "projectUrl": "https://github.com/phaserjs/template-vite"
+  },
+  "bevy-019-ecs-reference": {
+    "engine": "bevy",
+    "format": "docs"
+  },
+  "monogame-game-loop-reference": {
+    "engine": "monogame",
+    "format": "docs"
+  },
+  "raylib-60-api-reference": {
+    "engine": "raylib",
+    "format": "docs"
+  },
+  "love-project-configuration-reference": {
+    "engine": "love2d",
+    "format": "docs"
+  },
+  "renpy-language-basics-reference": {
+    "engine": "renpy",
+    "format": "docs"
+  },
+  "puzzlescript-language-sections": {
+    "engine": "puzzlescript",
+    "format": "docs"
+  },
+  "threejs-installation-reference": {
+    "engine": "threejs",
+    "format": "docs"
+  },
+  "r3f-canvas-reference": {
+    "engine": "r3f",
+    "format": "docs"
+  },
+  "r3f-next-starter-project": {
+    "engine": "r3f",
+    "format": "project",
+    "projectUrl": "https://github.com/pmndrs/react-three-next"
+  },
+  "babylon-scene-class-reference": {
+    "engine": "babylonjs",
+    "format": "docs"
+  },
+  "pixijs-scene-graph-reference": {
+    "engine": "pixijs",
+    "format": "docs"
+  },
+  "pixijs-vite-starter-project": {
+    "engine": "pixijs",
+    "format": "project",
+    "projectUrl": "https://github.com/pixijs/create-pixi#choosing-a-template-up-front"
+  },
+  "unity-editor-manual-reference": {
+    "engine": "unity",
+    "format": "docs"
+  },
+  "unity-event-execution-order": {
+    "engine": "unity",
+    "format": "docs"
+  },
+  "unity-prefab-variants": {
+    "engine": "unity",
+    "format": "docs"
+  },
+  "unity-physics-collision-layers": {
+    "engine": "unity",
+    "format": "docs"
+  },
+  "unity-cpu-profiler-module": {
+    "engine": "unity",
+    "format": "docs"
+  },
+  "unity-learn-shader-graph": {
+    "engine": "unity",
+    "format": "tutorial"
+  },
+  "unity-ar-foundation-sample-app": {
+    "engine": "unity",
+    "format": "project",
+    "projectUrl": "https://github.com/Unity-Technologies/arfoundation-samples/tree/6.3"
+  },
+  "unreal-gameplay-framework": {
+    "engine": "unreal",
+    "format": "docs"
+  },
+  "unreal-actor-lifecycle": {
+    "engine": "unreal",
+    "format": "docs"
+  },
+  "unreal-enhanced-input-contexts": {
+    "engine": "unreal",
+    "format": "docs"
+  },
+  "unreal-gameplay-ability-system": {
+    "engine": "unreal",
+    "format": "docs"
+  },
+  "unreal-cpp-floating-actor": {
+    "engine": "unreal",
+    "format": "tutorial"
+  },
+  "unreal-umg-player-hud": {
+    "engine": "unreal",
+    "format": "tutorial"
+  },
+  "unreal-replicated-player-health": {
+    "engine": "unreal",
+    "format": "tutorial"
+  },
+  "unreal-city-sample": {
+    "engine": "unreal",
+    "format": "project",
+    "projectUrl": "https://www.fab.com/listings/4898e707-7855-404b-af0e-a505ee690e68"
+  },
+  "godot-save-load": {
+    "engine": "godot",
+    "format": "tutorial",
+    "projectUrl": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/loading_serialization.zip"
+  },
+  "unity-runtime-list-view": {
+    "engine": "unity",
+    "format": "tutorial"
+  },
+  "unity-input-rebinding": {
+    "engine": "unity",
+    "format": "project",
+    "projectUrl": "https://github.com/Unity-Technologies/InputSystem/tree/develop/Assets/Samples/RebindingUI"
+  },
+  "bevy-game-menu": {
+    "engine": "bevy",
+    "format": "project",
+    "projectUrl": "https://github.com/bevyengine/bevy/tree/v0.19.0"
+  },
+  "roblox-gold-rush-data": {
+    "engine": "roblox",
+    "format": "tutorial"
+  },
+  "defold-level-proxies": {
+    "engine": "defold",
+    "format": "project",
+    "projectUrl": "https://github.com/defold/examples/releases/latest/download/collection_proxy.zip"
+  },
+  "cocos-gameplay-tweens": {
+    "engine": "cocos",
+    "format": "tutorial"
+  },
+  "ldtk-intgrid-auto-tiles": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "ldtk-gridvania-world": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "tiled-sewer-automapping": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "defold-slice-nine-panel": {
+    "engine": "defold",
+    "format": "project",
+    "projectUrl": "https://github.com/defold/examples/releases/latest/download/gui_slice9.zip"
+  },
+  "pixijs-bitmap-font-label": {
+    "engine": "pixijs",
+    "format": "tutorial"
+  },
+  "pixijs-animated-mask": {
+    "engine": "pixijs",
+    "format": "tutorial"
+  },
+  "godot-2d-polygon-weights": {
+    "engine": "godot",
+    "format": "tutorial"
+  },
+  "spine-stretchy-path-rig": {
+    "engine": "cross-engine",
+    "format": "project",
+    "projectUrl": "https://esotericsoftware.com/spine-examples-stretchyman"
+  },
+  "gdevelop-parallax-layers": {
+    "engine": "gdevelop",
+    "format": "tutorial"
+  },
+  "phaser-particle-emit-zones": {
+    "engine": "phaser",
+    "format": "tutorial"
+  },
+  "godot-canvasitem-sprite-shader": {
+    "engine": "godot",
+    "format": "tutorial"
+  },
+  "bevy-vertex-color-star": {
+    "engine": "bevy",
+    "format": "tutorial"
+  },
+  "unity-happy-harvest": {
+    "engine": "unity",
+    "format": "project",
+    "projectUrl": "https://assetstore.unity.com/packages/templates/packs/happy-harvest-2d-sample-project-259218"
+  },
+  "phaser-texturepacker-walk-cycle": {
+    "engine": "phaser",
+    "format": "tutorial"
+  },
+  "aseprite-batch-sprite-atlas": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "krita-handdrawn-walk-cycle": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "tiled-tile-collision-shapes": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "spine-mix-and-match-avatar": {
+    "engine": "cross-engine",
+    "format": "project",
+    "projectUrl": "https://esotericsoftware.com/spine-examples-mix-and-match"
+  },
+  "rive-unity-interactive-artboard": {
+    "engine": "unity",
+    "format": "project",
+    "projectUrl": "https://github.com/rive-app/rive-unity-examples/tree/main/getting-started"
+  },
+  "godot-2d-light-occluders": {
+    "engine": "godot",
+    "format": "project",
+    "projectUrl": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/2d_lights_and_shadows.zip"
+  },
+  "spritekiln-first-character": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "blender-python-quickstart": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "blender-unwrap-uv-seams": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "godot-gridmap-mesh-library": {
+    "engine": "godot",
+    "format": "tutorial",
+    "projectUrl": "https://github.com/godotengine/godot-docs-project-starters/releases/download/latest-4.x/gridmap_starter.zip"
+  },
+  "unreal-static-mesh-collision": {
+    "engine": "unreal",
+    "format": "tutorial"
+  },
+  "godot-animation-tree-states": {
+    "engine": "godot",
+    "format": "docs"
+  },
+  "threejs-ccdik-hand-target": {
+    "engine": "threejs",
+    "format": "tutorial"
+  },
+  "threejs-morph-target-shapes": {
+    "engine": "threejs",
+    "format": "tutorial"
+  },
+  "bevy-custom-vertex-color": {
+    "engine": "bevy",
+    "format": "tutorial"
+  },
+  "unreal-niagara-ribbon-trail": {
+    "engine": "unreal",
+    "format": "tutorial"
+  },
+  "babylon-baked-level-lightmap": {
+    "engine": "babylonjs",
+    "format": "tutorial"
+  },
+  "threejs-project-mesh-decals": {
+    "engine": "threejs",
+    "format": "tutorial"
+  },
+  "blockbench-bedrock-robot": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "khronos-toy-car-pbr": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "unreal-game-animation-sample": {
+    "engine": "unreal",
+    "format": "project",
+    "projectUrl": "https://www.fab.com/listings/880e319a-a59e-4ed2-b268-b32dac7fa016"
+  },
+  "unreal-electric-dreams-pcg": {
+    "engine": "unreal",
+    "format": "project",
+    "projectUrl": "https://www.fab.com/listings/d79688f5-29be-4fb2-a650-2d4a813f5306"
+  },
+  "godot-blender-gltf-import": {
+    "engine": "godot",
+    "format": "docs"
+  },
+  "threejs-skeletal-animation-blending": {
+    "engine": "threejs",
+    "format": "tutorial"
+  },
+  "blender-cycles-normal-bake": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "khronos-gltf-shoe-material-variants": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "godot-mesh-lod-inspection": {
+    "engine": "godot",
+    "format": "docs"
+  },
+  "godot-humanoid-retargeting": {
+    "engine": "godot",
+    "format": "tutorial"
+  },
+  "unreal-niagara-footstep-dust": {
+    "engine": "unreal",
+    "format": "tutorial"
+  },
+  "unity-vfx-graph-fire-prefab": {
+    "engine": "unity",
+    "format": "tutorial"
+  },
+  "audacity-seamless-loop": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "godot-adaptive-music-transitions": {
+    "engine": "godot",
+    "format": "docs"
+  },
+  "wwise-music-transition-segments": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "unreal-quartz-schedule-on-beat": {
+    "engine": "unreal",
+    "format": "docs"
+  },
+  "gamemaker-moving-audio-emitter": {
+    "engine": "gamemaker",
+    "format": "docs"
+  },
+  "defold-control-repeated-sfx": {
+    "engine": "defold",
+    "format": "tutorial"
+  },
+  "phaser-audio-sprite-markers": {
+    "engine": "phaser",
+    "format": "tutorial"
+  },
+  "unreal-sound-distance-shapes": {
+    "engine": "unreal",
+    "format": "docs"
+  },
+  "fmod-audio-table-dialogue": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "unity-localize-audio-clips": {
+    "engine": "unity",
+    "format": "tutorial"
+  },
+  "renpy-auto-voice-lines": {
+    "engine": "renpy",
+    "format": "tutorial"
+  },
+  "unity-mixer-snapshot-contrast": {
+    "engine": "unity",
+    "format": "docs"
+  },
+  "mdn-enable-game-audio": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "xbox-subtitles-and-captions": {
+    "engine": "cross-engine",
+    "format": "docs"
+  },
+  "fmod-unity-kart-engine-audio": {
+    "engine": "unity",
+    "format": "tutorial"
+  },
+  "unreal-metasounds-procedural-melody": {
+    "engine": "unreal",
+    "format": "tutorial"
+  },
+  "godot-bpm-sync-demo": {
+    "engine": "godot",
+    "format": "project",
+    "projectUrl": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/audio_bpm_sync.zip"
+  },
+  "fmod-celeste-live-mix": {
+    "engine": "cross-engine",
+    "format": "project",
+    "projectUrl": "https://www.fmod.com/docs/2.04/studio/appendix-a-celeste.html"
+  },
+  "wwise-spatial-audio-gyms": {
+    "engine": "unity",
+    "format": "project",
+    "projectUrl": "https://github.com/audiokinetic/Gyms/tree/main_24.1/Unity"
+  },
+  "godot-game-audio": {
+    "engine": "godot",
+    "format": "docs"
+  },
+  "codex-browser-games": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "godot-demo-projects": {
+    "engine": "godot",
+    "format": "project",
+    "projectUrl": "https://github.com/godotengine/godot-demo-projects/releases/tag/4.7-6ad6167"
+  },
+  "gdquest-first-2d-game": {
+    "engine": "godot",
+    "format": "tutorial",
+    "projectUrl": "https://github.com/gdquest-demos/getting-started-with-godot-4/tree/940f23e54e0207cc1135c2f6dc7fdd1ce5b52127/2d-project-completed"
+  },
+  "unity-2d-techdemos": {
+    "engine": "unity",
+    "format": "project",
+    "projectUrl": "https://github.com/Unity-Technologies/2d-techdemos"
+  },
+  "catlike-coding-movement": {
+    "engine": "unity",
+    "format": "tutorial"
+  },
+  "unreal-lyra": {
+    "engine": "unreal",
+    "format": "project",
+    "projectUrl": "https://www.fab.com/listings/93faede1-4434-47c0-85f1-bf27c0820ad0"
+  },
+  "phaser-examples": {
+    "engine": "phaser",
+    "format": "tutorial"
+  },
+  "godot-player-state-machine": {
+    "engine": "godot",
+    "format": "project",
+    "projectUrl": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/2d_finite_state_machine.zip"
+  },
+  "unity-moving-platform-controller": {
+    "engine": "unity",
+    "format": "tutorial"
+  },
+  "raylib-platformer-camera": {
+    "engine": "raylib",
+    "format": "tutorial"
+  },
+  "gdevelop-health-and-shield": {
+    "engine": "gdevelop",
+    "format": "project",
+    "projectUrl": "https://github.com/GDevelopApp/GDevelop-examples/tree/main/examples/health-with-shield"
+  },
+  "defold-variable-jump-platformer": {
+    "engine": "defold",
+    "format": "tutorial"
+  },
+  "godot-grid-astar-steering": {
+    "engine": "godot",
+    "format": "project",
+    "projectUrl": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/2d_navigation_astar.zip"
+  },
+  "gdevelop-dungeon-generation": {
+    "engine": "gdevelop",
+    "format": "project",
+    "projectUrl": "https://github.com/GDevelopApp/GDevelop-examples/tree/main/examples/dungeon-generator"
+  },
+  "gdevelop-tactical-hex-grid": {
+    "engine": "gdevelop",
+    "format": "project",
+    "projectUrl": "https://github.com/GDevelopApp/GDevelop-examples/tree/main/examples/tactical-game-grid-movement"
+  },
+  "puzzlescript-rigid-crates": {
+    "engine": "puzzlescript",
+    "format": "tutorial"
+  },
+  "unity-turn-based-roguelike": {
+    "engine": "unity",
+    "format": "tutorial"
+  },
+  "unreal-behavior-tree-patrol": {
+    "engine": "unreal",
+    "format": "tutorial"
+  },
+  "unity-chop-chop-quests": {
+    "engine": "unity",
+    "format": "project",
+    "projectUrl": "https://github.com/UnityTechnologies/open-project-1/tree/main/UOP1_Project"
+  },
+  "inkle-intercept-branching-story": {
+    "engine": "unity",
+    "format": "project",
+    "projectUrl": "https://github.com/inkle/the-intercept"
+  },
+  "roblox-dungeon-proximity-prompts": {
+    "engine": "roblox",
+    "format": "tutorial"
+  },
+  "roblox-team-round-loop": {
+    "engine": "roblox",
+    "format": "tutorial"
+  },
+  "godot-multiplayer-bomber": {
+    "engine": "godot",
+    "format": "project",
+    "projectUrl": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/networking_multiplayer_bomber.zip"
+  },
+  "godot-dynamic-split-screen": {
+    "engine": "godot",
+    "format": "project",
+    "projectUrl": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/viewport_dynamic_split_screen.zip"
+  },
+  "defold-xoxo-networked-turns": {
+    "engine": "defold",
+    "format": "tutorial"
+  },
+  "unreal-cropout-rts": {
+    "engine": "unreal",
+    "format": "project",
+    "projectUrl": "https://www.fab.com/listings/bd733d81-7c29-44fe-b53f-65b14d06a9e2"
+  },
+  "bevy-alien-cake-addict": {
+    "engine": "bevy",
+    "format": "project",
+    "projectUrl": "https://github.com/bevyengine/bevy/tree/v0.19.0"
+  },
+  "phaser-card-memory": {
+    "engine": "phaser",
+    "format": "tutorial"
+  },
+  "godot-menu-focus-navigation": {
+    "engine": "godot",
+    "format": "docs"
+  },
+  "gamemaker-towers-vs-monsters": {
+    "engine": "gamemaker",
+    "format": "project",
+    "projectUrl": "https://marketplace.gamemaker.io/assets/11322/towers-vs-monsters-template-gml-visual"
+  },
+  "godot-spring-arm-camera": {
+    "engine": "godot",
+    "format": "tutorial"
+  },
+  "godot-first-3d-squash": {
+    "engine": "godot",
+    "format": "tutorial",
+    "projectUrl": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/3d_squash_the_creeps.zip"
+  },
+  "godot-csharp-dodge": {
+    "engine": "godot",
+    "format": "project",
+    "projectUrl": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/mono_dodge_the_creeps.zip"
+  },
+  "godot-platformer-3d-demo": {
+    "engine": "godot",
+    "format": "project",
+    "projectUrl": "https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/3d_platformer.zip"
+  },
+  "roblox-platformer-place-template": {
+    "engine": "roblox",
+    "format": "project",
+    "projectUrl": "https://create.roblox.com/docs/resources/roblox-connect#platformer"
+  },
+  "monogame-platformer-solution": {
+    "engine": "monogame",
+    "format": "project",
+    "projectUrl": "https://github.com/MonoGame/MonoGame.Samples/tree/3.8.4/Platformer2D"
+  },
+  "raylib-game-starter-project": {
+    "engine": "raylib",
+    "format": "project",
+    "projectUrl": "https://github.com/raysan5/raylib-game-template"
+  },
+  "love-bytepath-source-project": {
+    "engine": "love2d",
+    "format": "project",
+    "projectUrl": "https://github.com/a327ex/BYTEPATH"
+  },
+  "renpy-the-question-project": {
+    "engine": "renpy",
+    "format": "project",
+    "projectUrl": "https://github.com/renpy/renpy/tree/master/the_question"
+  },
+  "puzzlescript-push-example-project": {
+    "engine": "puzzlescript",
+    "format": "project",
+    "projectUrl": "https://raw.githubusercontent.com/increpare/PuzzleScript/master/src/demo/sokoban_basic.txt"
+  },
+  "babylon-summer-festival-project": {
+    "engine": "babylonjs",
+    "format": "project",
+    "projectUrl": "https://github.com/BabylonJS/SummerFestival"
+  },
+  "unity-learn-roll-a-ball": {
+    "engine": "unity",
+    "format": "tutorial"
+  },
+  "unity-learn-create-with-vr": {
+    "engine": "unity",
+    "format": "tutorial"
+  },
+  "unity-learn-cinemachine-orbit": {
+    "engine": "unity",
+    "format": "tutorial"
+  },
+  "unity-megacity-metro": {
+    "engine": "unity",
+    "format": "project",
+    "projectUrl": "https://github.com/Unity-Technologies/megacity-metro"
+  },
+  "unity-dragon-crashers-ui": {
+    "engine": "unity",
+    "format": "project",
+    "projectUrl": "https://marketplace.unity.com/packages/templates/packs/dragon-crashers-ui-toolkit-sample-project-231178"
+  },
+  "unreal-blueprint-launchpad": {
+    "engine": "unreal",
+    "format": "tutorial"
+  },
+  "unreal-blueprint-interact-interface": {
+    "engine": "unreal",
+    "format": "tutorial"
+  },
+  "unreal-stack-o-bot": {
+    "engine": "unreal",
+    "format": "project",
+    "projectUrl": "https://www.fab.com/listings/b4dfff49-0e7d-4c4b-a6c5-8a0315831c9c"
+  },
+  "roblox-island-jump-greybox": {
+    "engine": "roblox",
+    "format": "tutorial"
+  },
+  "defold-magic-link": {
+    "engine": "defold",
+    "format": "tutorial"
+  },
+  "gdevelop-dialogue-tree": {
+    "engine": "gdevelop",
+    "format": "tutorial"
+  },
+  "godot-3d-navigation": {
+    "engine": "godot",
+    "format": "tutorial"
+  },
+  "unity-boss-room": {
+    "engine": "unity",
+    "format": "project",
+    "projectUrl": "https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop"
+  },
+  "unreal-coin-pickup": {
+    "engine": "unreal",
+    "format": "tutorial"
+  },
+  "bevy-breakout": {
+    "engine": "bevy",
+    "format": "project",
+    "projectUrl": "https://github.com/bevyengine/bevy/tree/v0.19.0"
+  },
+  "phaser-first-platformer": {
+    "engine": "phaser",
+    "format": "tutorial"
+  },
+  "gamemaker-rpg-tutorial": {
+    "engine": "gamemaker",
+    "format": "tutorial"
+  },
+  "gamemaker-inventory": {
+    "engine": "gamemaker",
+    "format": "tutorial"
+  },
+  "gdevelop-multiplayer-lobbies": {
+    "engine": "gdevelop",
+    "format": "tutorial"
+  },
+  "godot-web-export-hosting": {
+    "engine": "godot",
+    "format": "docs"
+  },
+  "unity-web-build-hosting": {
+    "engine": "unity",
+    "format": "docs"
+  },
+  "unity-ios-xcode-build": {
+    "engine": "unity",
+    "format": "docs"
+  },
+  "unreal-package-desktop-release": {
+    "engine": "unreal",
+    "format": "tutorial"
+  },
+  "renpy-build-desktop-distributions": {
+    "engine": "renpy",
+    "format": "tutorial"
+  },
+  "gameci-unity-build-artifacts": {
+    "engine": "unity",
+    "format": "docs"
+  },
+  "steam-playtest-separate-build": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "steam-hardware-compatibility-review": {
+    "engine": "cross-engine",
+    "format": "docs"
+  },
+  "apple-testflight-external-groups": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "google-play-internal-closed-release": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "crazygames-preview-to-launch": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "poki-first-web-release": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "roblox-publish-start-place": {
+    "engine": "roblox",
+    "format": "tutorial"
+  },
+  "renpy-translate-scripts-and-fonts": {
+    "engine": "renpy",
+    "format": "tutorial"
+  },
+  "cocos-wechat-game-build": {
+    "engine": "cocos",
+    "format": "tutorial"
+  },
+  "godot-android-export": {
+    "engine": "godot",
+    "format": "docs"
+  },
+  "unreal-game-localization": {
+    "engine": "unreal",
+    "format": "docs"
+  },
+  "itch-html5-upload": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "steam-pipe-builds": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  },
+  "playcanvas-user-manual": {
+    "engine": "playcanvas",
+    "format": "docs"
+  },
+  "playcanvas-first-physics-game": {
+    "engine": "playcanvas",
+    "format": "tutorial"
+  },
+  "playcanvas-platformer-starter": {
+    "engine": "playcanvas",
+    "format": "project",
+    "projectUrl": "https://github.com/playcanvas/create-playcanvas"
+  },
+  "construct-3-manual": {
+    "engine": "construct3",
+    "format": "docs"
+  },
+  "construct-3-spell-caster-tutorial": {
+    "engine": "construct3",
+    "format": "tutorial"
+  },
+  "construct-3-platformer-project": {
+    "engine": "construct3",
+    "format": "project",
+    "projectUrl": "https://construct-static.com/tutorials/downloads/133686/platformer-abstraction.c3p"
+  },
+  "comfyui-first-text-to-image": {
+    "engine": "cross-engine",
+    "format": "tutorial"
+  }
+}

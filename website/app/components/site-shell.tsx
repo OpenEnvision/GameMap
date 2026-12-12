@@ -1,8 +1,17 @@
 import { useEffect, useRef, useState, type PointerEvent } from "react";
 import { useLocation } from "react-router";
-import { ArrowUpRight, Menu, Moon, Search, Sun, X } from "lucide-react";
+import {
+  ArrowUpRight,
+  ChevronDown,
+  Menu,
+  Moon,
+  Search,
+  Sun,
+  X,
+} from "lucide-react";
 import { useSearchContext } from "fumadocs-ui/contexts/search";
 import { useTheme } from "next-themes";
+import { useHydrated } from "../lib/client-query";
 import { CommunityAccountLink } from "./community";
 import { communityEnabled } from "../lib/community";
 import {
@@ -41,10 +50,44 @@ function usePillarActive() {
     pillar.links.some((link) => current.startsWith(link.path));
 }
 
+function HomeLinks({
+  className,
+  onClick,
+}: {
+  className: string;
+  onClick?: () => void;
+}) {
+  const { t } = useSiteI18n();
+  const { pathname, hash } = useLocation();
+  const mounted = useHydrated();
+  const home = unlocalizedPath(pathname) === "/";
+  const about = home && mounted && hash === "#about";
+  return (
+    <>
+      <Link
+        to="/"
+        className={home && !about ? className + " active" : className}
+        aria-current={home && !about ? "page" : undefined}
+        onClick={onClick}
+      >
+        {t("Home")}
+      </Link>
+      <Link
+        to="/#about"
+        className={about ? className + " active" : className}
+        aria-current={about ? "location" : undefined}
+        onClick={onClick}
+      >
+        {t("About")}
+      </Link>
+    </>
+  );
+}
+
 export function SiteHeader() {
   const { t } = useSiteI18n(),
     [open, setOpen] = useState(false),
-    [mounted, setMounted] = useState(false),
+    mounted = useHydrated(),
     [scrolled, setScrolled] = useState(false);
   const { setOpenSearch } = useSearchContext(),
     { resolvedTheme, setTheme } = useTheme(),
@@ -63,8 +106,21 @@ export function SiteHeader() {
       if (panel !== except) panel.open = false;
     });
 
-  useEffect(() => setMounted(true), []);
   useEffect(() => {
+    const desktop = matchMedia("(min-width: 961px)");
+    const reset = () => {
+      window.clearTimeout(hoverTimer.current);
+      closePanels();
+      setOpen(false);
+    };
+    desktop.addEventListener("change", reset);
+    return () => {
+      desktop.removeEventListener("change", reset);
+      window.clearTimeout(hoverTimer.current);
+    };
+  }, []);
+  useEffect(() => {
+    window.clearTimeout(hoverTimer.current);
     setOpen(false);
     closePanels();
   }, [location.pathname, location.search, location.hash]);
@@ -141,6 +197,7 @@ export function SiteHeader() {
           aria-label={t("Main navigation")}
           ref={navRef}
         >
+          <HomeLinks className="nav-direct" />
           {pillars.map((pillar) =>
             pillar.links.length === 1 ? (
               <NavLink
@@ -175,7 +232,7 @@ export function SiteHeader() {
                       event.preventDefault();
                   }}
                 >
-                  {t(pillar.label)}
+                  {t(pillar.label)} <ChevronDown size={14} aria-hidden="true" />
                 </summary>
                 <div className="nav-panel">
                   <div className="nav-panel-intro">
@@ -205,12 +262,20 @@ export function SiteHeader() {
         <div className="header-controls">
           <button
             className="global-search"
-            onClick={() => setOpenSearch(true)}
+            onClick={() => {
+              setOpen(false);
+              closePanels();
+              setOpenSearch(true);
+            }}
             aria-label={t("Search GameMap")}
           >
             <Search size={16} />
-            <span>{t("Search")}</span>
-            <kbd>⌘K</kbd>
+            <span>{t("Search GameMap")}…</span>
+            <kbd>
+              {mounted && !/Mac|iPhone|iPad/.test(navigator.platform)
+                ? "Ctrl K"
+                : "⌘ K"}
+            </kbd>
           </button>
           <LanguageSwitcher />
           <button
@@ -226,6 +291,23 @@ export function SiteHeader() {
               <Moon size={17} />
             )}
           </button>
+          <a
+            className="quiet-icon nav-github"
+            href="https://github.com/OpenEnvision/GameMap"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GameMap · GitHub"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.5 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.31-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.38.81 1.1.81 2.22v3.29c0 .32.22.69.83.58A12 12 0 0 0 12 .3Z" />
+            </svg>
+          </a>
           <CommunityAccountLink />
           <button
             id="mobile-navigation-button"
@@ -245,6 +327,7 @@ export function SiteHeader() {
           id="mobile-navigation"
           aria-label={t("Mobile navigation")}
         >
+          <HomeLinks className="mobile-direct" onClick={() => setOpen(false)} />
           {pillars.map((pillar, index) =>
             pillar.links.length === 1 ? (
               <NavLink
@@ -300,10 +383,28 @@ export function SiteFooter() {
           <Link to="/" aria-label={t("GameMap home")}>
             <Brand />
           </Link>
-          <p>{t("A little direction for your next playable world.")}</p>
+          <p>
+            {t("AI game development atlas")}
+            <br />
+            <small>OpenEnvision X Tencent</small>
+          </p>
           <div className="footer-links">
-            <Link to="/docs/contributing/">{t("Contribute")}</Link>
-            <Link to="/docs/reference/media-sources/">{t("Credits")}</Link>
+            <a
+              href="https://github.com/OpenEnvision/GameMap/blob/main/docs/reference/media-sources.md"
+              target="_blank"
+              rel="noreferrer"
+            >
+              {t("Credits")}
+              <ArrowUpRight size={13} aria-hidden="true" />
+            </a>
+            <a
+              href="https://github.com/OpenEnvision/GameMap"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub
+              <ArrowUpRight size={13} aria-hidden="true" />
+            </a>
           </div>
         </div>
         <nav className="footer-columns" aria-label={t("Site map")}>
@@ -320,35 +421,6 @@ export function SiteFooter() {
             </div>
           ))}
         </nav>
-      </div>
-      <div className="footer-bottom">
-        <nav className="footer-friends" aria-label={t("Related sites")}>
-          <span className="footer-friends-label">{t("Related sites")}</span>
-          <a
-            href="https://gameartstyle.loopyhop.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-describedby="footer-game-art-style-description"
-          >
-            Game Art Style
-            <ArrowUpRight size={13} aria-hidden="true" />
-          </a>
-          <p id="footer-game-art-style-description">
-            {t("Game art styles and visual references.")}
-          </p>
-        </nav>
-        <a
-          className="footer-github"
-          href="https://github.com/OpenEnvision/GameMap"
-          target="_blank"
-          rel="noreferrer"
-        >
-          GitHub
-          <ArrowUpRight size={13} aria-hidden="true" />
-        </a>
-      </div>
-      <div className="footer-wordmark" aria-hidden="true">
-        GameMap
       </div>
     </footer>
   );

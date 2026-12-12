@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import {
+  BookOpen,
   ChartNoAxesCombined,
   ChartPie,
   ChevronDown,
@@ -227,7 +228,7 @@ export function ResourceOverview({
             </h3>
             <ul>
               {distribution.types.map(({ id, label, count }) => {
-                const Glyph = typeGlyphs[id];
+                const Glyph = id === "project" ? BookOpen : typeGlyphs[id];
                 return (
                   <li key={id}>
                     <button

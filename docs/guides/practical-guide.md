@@ -1,24 +1,39 @@
-# Test a game rule in a Three.js prototype
+# Exit conditions and regression tests in Three.js
 
-A character carries three fuses to the exit and the game declares a win. That run is consistent with several rules: perhaps any three fuses suffice, perhaps every fuse in the room is required, or perhaps reaching the exit is enough. You will add a fourth fuse to a small Three.js game and replay the same route. The two builds should give different outcomes at the same square.
+[Run the demo](../../website/public/learn/three-room/index.html?lang=en) to verify two events. Collecting all fuses unlocks the gate. Entering the unlocked gate completes the round. Adding a fourth fuse to the original three tests whether the exit rule adapts to the item count.
+
+The online demo runs in a browser. To change the project, download its source and serve it locally with Python 3.
+
+## Distinguish rule state from rendered state
+
+For the original three-fuse room, take a snapshot immediately after move 10. The player has all three fuses but is four moves from the exit. Check that the barrier disappears and the game remains in progress. After move 14 verify the win screen. These two observations catch a common error in generated code that ends the round on the last pickup.
+
+The text map and the 3D scene share one rules module. A missing barrier in both views points to shared state or display conditions. If only the 3D view is wrong, inspect the frame drawn after the move. A policy that reads the fuse count directly bypasses visual recognition, so keep its score separate from a policy that uses pixels.
 
 ## Establish a baseline
 
-Open the [playable room](../../website/public/learn/three-room/index.html?lang=en) and start a round. The board has seven columns and five rows. Read positions as column and row, starting from zero at the upper left. Your character begins at (0, 4), the exit is at (6, 4), and the fuses lie at (0, 0), (3, 0) and (6, 0). A patrol moves horizontally across the middle row. Use the arrow keys, WASD or the on-screen controls. Tap once per move.
+Choose **Start round**. Tap once per square with the arrow keys, WASD or the on-screen buttons. Holding a key does not repeat moves. You have 45 seconds of active play. Use **Pause** to take notes.
 
-Take four steps up, six right and four down. This route visits the three fuses along the top and approaches the exit from above. The patrol stays clear of both edges. You should win on move 14 if you finish within 45 seconds of active play. Restart and take six steps right along the bottom edge. This time the same exit should leave the round in progress with zero fuses. Together the two runs rule out a simple “reach the exit” condition.
+| Start a fresh round for each route | At the exit | Expected result |
+| --- | --- | --- |
+| Right × 6 along the bottom | Move 6, 0/3 fuses | The gate stays locked. Reaching it alone is insufficient. |
+| Up × 4, right × 6, down × 4 | Move 14, 3/3 fuses | The gate opens at the third pickup on move 10. You win on entering it. |
+
+If you lose track, open **Text map and positions**. It also works when 3D rendering is unavailable. The room is seven columns by five rows, counted from (0, 0) at the top left. The longer route starts at (0, 4), crosses the three fuses at (0, 0), (3, 0) and (6, 0), and ends at (6, 4). Stay on the edges to avoid the patrol in the middle row.
 
 ## Trace a move from input to screen
 
-[Download the editable room](../../website/public/learn/three-room.zip), extract it, and open a terminal in the directory containing `index.html` and `rules.js`. With Python 3 installed, start a local server and open `http://127.0.0.1:8000/` in your browser. The archive includes Three.js r180 and its license. You can run the exercise locally without a package install.
+[Download the editable room](../../website/public/learn/three-room.zip) and extract it. In the folder containing `index.html` and `rules.js`, start a local server with Python 3. The archive includes Three.js r180 and its license. No package install is needed.
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Start in [the rules module](../../website/public/learn/three-room/rules.js). Follow one legal move from the old square to the new square. The patrol advances one step, and entering a fuse square credits that fuse once. Now find the test for entering the exit. Notice which quantities the code compares. Looking at the visible exit alone cannot tell you whether the winning restriction is enforced.
+Open `http://127.0.0.1:8000/` and check that you see 0/3 before playing. A directory listing means you may be serving the parent folder. Open the folder containing the game. Repeat the 14 moves locally before editing anything.
 
-In [the scene code](../../website/public/learn/three-room/scene.js), `makeScene` builds the meshes once. The orthographic camera looks down on the XZ plane. Changing a board column moves the player along X, changing a row moves it along Z, and the player's height stays fixed. Look for these three lines inside `draw`. They place the character, show the gate bar while fuses are missing, and draw the board through the camera.
+In [the rules module](../../website/public/learn/three-room/rules.js), follow `move`. A legal step advances the patrol once. The game checks for contact, records each fuse index only once, then checks for arrival at the exit. Find the comparison `state.collected.size === FUSES.length`. Adding an entry raises the required count to four.
+
+In [the scene code](../../website/public/learn/three-room/scene.js), `makeScene` creates the meshes once. The orthographic camera looks down on the XZ plane. Columns move the player along X, rows along Z, and height stays fixed. Find these three lines in `draw`.
 
 ```js
 player.position.set(state.player.x, 0.35, state.player.z);
@@ -26,11 +41,11 @@ barrier.visible = state.collected.size !== FUSES.length;
 renderer.render(scene, camera);
 ```
 
-The gate bar and the win condition both read the collection count. They can still disagree if a later edit changes just one of them. At the end of a run, check the visible bar as well as the reported outcome. The [Three.js scene tutorial](https://threejs.org/manual/pages/creating-a-scene) explains how the camera and renderer produce the image.
+The middle line controls the visible bar. Compare it with the win check in `move`. A change to just one comparison could let a player win through a closed gate. The [Three.js scene tutorial](https://threejs.org/manual/pages/creating-a-scene) explains how the camera and renderer produce the image.
 
 ## Add one fuse and replay the route
 
-In your local copy of `rules.js`, find `FUSES`. Append one position so the array contains the following four entries. Keep the timer, patrol and other positions fixed. Save and reload the page.
+Edit only `FUSES` in your local `rules.js`. Append the last position below. It puts the extra fuse one square left of the exit, just outside the original 14 moves. Keep the patrol, timer and win check unchanged.
 
 ```js
 export const FUSES = [
@@ -41,17 +56,26 @@ export const FUSES = [
 ];
 ```
 
-The new fuse should appear one square left of the exit. Repeat the original fourteen moves. On reaching the exit you should see three of four fuses collected and a round still in progress. Move left once to take the fourth fuse, then right once to return to the exit. The modified build should win on move 16. If it wins on move 14, inspect the exit condition for a fixed count of three. If it stays locked on move 16, compare the collection record with the four configured positions.
+Save and reload the local page. **Check for 0/4 before starting.** If you still see 0/3, check that the address starts with `http://127.0.0.1:8000/` and that you edited the served copy. Restarting a round alone does not reload the code.
+
+| Move | Input | Position | Expected result |
+| --- | --- | --- | --- |
+| 14 | Up × 4, right × 6, down × 4 | (6, 4) | 3/4, gate locked, round continues |
+| 15 | Left once | (5, 4) | 4/4, bar disappears, round continues |
+| 16 | Right once | (6, 4) | 4/4, round won |
+
+If you win with 3/4, look for a fixed count of three in the exit check. If the count stays at 3/4 on move 15, compare your position with the new array entry. If you see 4/4 and an open gate, **step back onto the exit**. Collecting the last fuse opens the gate one move before you win.
 
 ## Check what the edit might have broken
 
-Start a fresh round for each row. Keep the browser tab in the foreground for the timeout test.
+Start a fresh round for each row. Keep the tab in the foreground for the timeout test.
 
 | Procedure | Expected observation |
 | --- | --- |
-| Go four steps up to the first fuse, move one square away and step back. | The fuse disappears once. Returning to its square leaves the count at one. |
-| From the starting square, go two steps up and four right. | On move six the character and patrol exchange squares. The round ends in a collision. Checking only whether the final squares coincide would miss this contact. |
-| Start a round and stay at the starting square for 45 seconds of active play. | The round ends on time with no fuses collected. This tests a different failure condition from patrol contact. |
-| Restart after a win, a collision and a timeout. | The character returns to (0, 4), the patrol to (1, 2), and all configured fuses are present again. The counter and time allowance return to their initial values. |
+| Go right six times along the bottom in the modified room. | You pass the new fuse on move 5. The gate stays locked at 1/4 on move 6. |
+| Go up four times, step off the first fuse and return. | The fuse disappears once. The count stays at one. |
+| Go up twice and right four times. | On move 6 the player and patrol swap squares. The round ends in contact even though they finish on different squares. |
+| Stand still for 45 seconds of active play. | The round times out with no fuses collected. |
+| Restart after a win, a collision and a timeout. | The player returns to (0, 4), the patrol to (1, 2). All fuses return, the count resets and the timer shows 45 seconds. |
 
-For a study of a development agent, give it the original room and a request to place the extra fuse. Keep the two route specifications as independent checks. Record the build, ordered moves, fuse count when the exit was first reached, and final outcome. These observations support a claim about how the submitted game handles this rule. To study whether players *understand* the rule, observe their first visit to the locked exit before telling them what to collect. The [graybox playtest guide](level-design.md) describes how to record a player's first choice. For scoring agent submissions, continue with [development agent evaluation](../evaluation/development-evaluation.md).
+Keep a record of the build, inputs, fuse count at the first exit visit and final outcome. If a development agent makes the edit, give it the placement request and keep both routes as independent [acceptance checks](../evaluation/development-evaluation.md). To test whether players *understand* the rule, use the [graybox playtest guide](level-design.md) and watch their first visit to the locked gate before offering a hint.

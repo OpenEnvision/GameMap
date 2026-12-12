@@ -4,6 +4,21 @@ import { approvedImportedAgents } from './approvedImportedAgents';
 // Attribution follows the creator evidence for each game, not its related-tool links.
 // A model name alone does not establish which coding-agent client was used.
 export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
+  "ephemera-claude-code": ["claude-code"],
+  "xianxia-slg-claude-code": ["claude-code"],
+  "afterimage-claude-code": ["claude-code"],
+  "reflex-age-claude-code": ["claude-code"],
+  "otherlife-life-crossroads": ["codex"],
+  "nomad-space-shooter": ["claude-code"],
+  "codex-mortis": ["claude-code"],
+  "komachi-saiss": ["claude-code", "codex"],
+  "orrow-spawn": ["fable"],
+  hearthlight: ["claude-code"],
+  "turf-war-taipei": ["claude-model", "other"],
+  "fly-pieter": ["cursor"],
+  "sumplete-daniel-tait": ["chatgpt"],
+  "xibao-fangxian": ["chatgpt"],
+  "rift-runners-blackhorse": ["codex"],
   ...approvedImportedAgents,
   'cloud-crush-gemini-cli': ['gemini-cli'],
   'dinosaur-offline-gemini-cli': ['gemini-cli'],

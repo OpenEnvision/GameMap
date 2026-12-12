@@ -2,12 +2,13 @@ import { mkdir, readFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { build } from "esbuild";
-import { zipSync } from "fflate";
-import { readDocuments } from "../lib/documents.mjs";
-import { documentDownloads } from "../lib/document-downloads.mjs";
-import { generateSkillPackages } from "../lib/skill-packages.mjs";
 import { writeIfChanged } from "../lib/files.mjs";
-import { categories, loadCatalog, validate } from "../lib/guides/catalog.mjs";
+import {
+  categories,
+  listedResources,
+  loadCatalog,
+  validate,
+} from "../lib/guides/catalog.mjs";
 import { renderGeneratedDocuments } from "../lib/catalog/generated-documents.mjs";
 import { documentGenerators } from "../lib/catalog/generated-registry.mjs";
 import { loadLearningContent } from "../lib/guides/learning.mjs";
@@ -27,28 +28,9 @@ const outputs = {
   ),
   "data/resources.json": json,
   "website/src/data/resources.json": json,
-  "website/public/resources.json": json,
+  "website/public/resources.json":
+    JSON.stringify(listedResources(records), null, 2) + "\n",
 };
-// The reader edits the same files that run in the hosted Three.js lesson.
-const room = new URL("../../website/public/learn/three-room/", import.meta.url);
-const roomFiles = [
-  "index.html",
-  "room.css",
-  "room.js",
-  "rules.js",
-  "scene.js",
-  "LICENSE",
-  "vendor/three.core.min.js",
-  "vendor/three.module.min.js",
-  "vendor/LICENSE",
-];
-const archive = {};
-for (const name of roomFiles)
-  archive[name] = [
-    await readFile(new URL(name, room)),
-    { mtime: new Date(2000, 0, 1) },
-  ];
-outputs["website/public/learn/three-room.zip"] = zipSync(archive, { level: 9 });
 const repositoryResearch = await loadRepositoryResearch();
 outputs["website/public/repository-research.json"] =
   JSON.stringify(repositoryResearch, null, 2) + "\n";
@@ -139,28 +121,11 @@ for (const slug of ["reference/catalog", "reference/testing-library"])
   };
 outputs[documentTranslationsPath] =
   JSON.stringify(documentTranslations, null, 2) + "\n";
-// Raw Markdown downloads, including notices at moved or retired download names.
-const documents = await readDocuments();
-const bodies = {
-  "CONTRIBUTING.md": await readFile(
-    new URL("../../CONTRIBUTING.md", import.meta.url),
-    "utf8",
-  ),
-};
-for (const page of documents)
-  bodies[page.source] =
-    outputs[page.source] ??
-    (await readFile(new URL("../../" + page.source, import.meta.url), "utf8"));
-for (const [path, value] of Object.entries(
-  documentDownloads(documents, bodies),
-))
-  outputs["website/public/" + path] = value;
 for (const [path, value] of Object.entries(outputs)) {
   const url = new URL("../../" + path, import.meta.url);
   await mkdir(new URL(".", url), { recursive: true });
   await writeIfChanged(url, value);
 }
-await generateSkillPackages();
 console.log(
   `Generated awesome list and website data: ${records.length} resources, ${categories.length} categories.`,
 );

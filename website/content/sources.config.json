@@ -1,6 +1,11 @@
 {
   "data/segments/resource-workflow-additions.json": {
-    "exports": { "default": { "shape": "array", "kind": "resource" } }
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
   },
   "website/src/data/resources.json": {
     "exports": {
@@ -113,6 +118,14 @@
       }
     }
   },
+  "website/src/data/verifiedEngineCases.ts": {
+    "exports": {
+      "verifiedEngineCases": {
+        "shape": "array",
+        "kind": "example"
+      }
+    }
+  },
   "website/src/data/geminiCliCases.ts": {
     "exports": {
       "geminiCliCases": {
@@ -126,6 +139,14 @@
       "communityCollections": {
         "shape": "array",
         "kind": "collection"
+      }
+    }
+  },
+  "website/src/data/gameAgentSkills.ts": {
+    "exports": {
+      "gameAgentSkills": {
+        "shape": "array",
+        "kind": "agent"
       }
     }
   },
@@ -173,10 +194,20 @@
         "kind": "agent",
         "reason": "Shared attribution labels; model names are not inferred to identify a client."
       },
+      "agentResourceKindsV1": {
+        "shape": "metadata",
+        "kind": "agent",
+        "reason": "Frozen categories for reading archived v1 toolkit entries."
+      },
       "agentResourceKinds": {
         "shape": "metadata",
         "kind": "agent",
         "reason": "Shared category schema, not a separate material collection."
+      },
+      "agentResourcePurposes": {
+        "shape": "metadata",
+        "kind": "agent",
+        "reason": "Primary use labels shared by the toolkit browser and detail records."
       }
     }
   },
@@ -539,8 +570,9 @@
   "website/src/data/browserPortCollections.ts": {
     "exports": {
       "browserPortCollections": {
-        "shape": "array",
-        "kind": "collection"
+        "shape": "metadata",
+        "kind": "collection",
+        "reason": "Preserves the repository catalogue recorded during the browser-port review."
       }
     }
   },
@@ -700,6 +732,14 @@
       }
     }
   },
+  "data/segments/engine-mcp.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
   "data/segments/distribution-platforms.json": {
     "exports": {
       "default": {
@@ -740,14 +780,6 @@
       }
     }
   },
-  "data/segments/research-engine-interfaces.json": {
-    "exports": {
-      "default": {
-        "shape": "array",
-        "kind": "resource"
-      }
-    }
-  },
   "data/segments/research-generation.json": {
     "exports": {
       "default": {
@@ -773,6 +805,86 @@
     }
   },
   "data/segments/world.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/guides-engines.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/guides-gameplay.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/guides-assets.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/guides-audio-publishing.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/guides-unity-audit.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/guides-unreal-audit.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/guides-godot-audit.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/guides-other-engines-audit.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/ai-game-platforms.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/art-pipeline-tools.json": {
     "exports": {
       "default": {
         "shape": "array",

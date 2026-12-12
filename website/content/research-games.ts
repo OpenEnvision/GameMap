@@ -1,4 +1,4 @@
-import { originalGameLink, type ContentEntry } from "./models";
+import { hasGameMakingOf, originalGameLink, type ContentEntry } from "./models";
 
 type ResearchEntry = ContentEntry<"repository-research">;
 type NativeGameEntry =
@@ -16,14 +16,23 @@ export type ResearchGame = ResearchEntry & {
   };
 };
 
-function repositoryIdentity(value: string) {
+export function githubRepositoryIdentity(value: string, allowNested = false) {
   try {
     const url = new URL(value);
-    if (url.hostname.toLowerCase() !== "github.com") return undefined;
-    const [owner, repo] = url.pathname.split("/").filter(Boolean);
-    return owner && repo
-      ? `${owner}/${repo.replace(/\.git$/i, "")}`.toLowerCase()
-      : undefined;
+    if (
+      !/^https?:$/.test(url.protocol) ||
+      !/^(?:www\.)?github\.com$/i.test(url.hostname)
+    )
+      return undefined;
+    const [owner, repo, ...path] = url.pathname
+      .split("/")
+      .filter(Boolean)
+      .map(decodeURIComponent);
+    if (!owner || !repo) return undefined;
+    const branchRoot = path.length === 2 && path[0] === "tree";
+    if (!allowNested && path.length > 0 && !branchRoot) return undefined;
+    if (!/^[\w-]+$/.test(owner) || !/^[\w.-]+$/.test(repo)) return undefined;
+    return `${owner}/${repo.replace(/\.git$/i, "")}`.toLowerCase();
   } catch {
     return undefined;
   }
@@ -37,6 +46,45 @@ function buildIdentity(value: string) {
   return url.href;
 }
 
+// A title alone cannot identify a game. Require both the same deployment and
+// the same source repository, preserving distinct demos in a monorepo.
+export function gameListingAliases(examples: NativeGameEntry[]) {
+  const groups = new Map<string, NativeGameEntry[]>();
+  for (const entry of examples) {
+    const link = originalGameLink(entry);
+    const repo = githubRepositoryIdentity(nativeSource(entry), true);
+    if (!link || !repo) continue;
+    const key = repo + "\n" + buildIdentity(link.url);
+    const group = groups.get(key);
+    if (group) group.push(entry);
+    else groups.set(key, [entry]);
+  }
+  const priority = (entry: NativeGameEntry) =>
+    (hasGameMakingOf(entry) ? 8 : 0) +
+    (originalGameLink(entry)?.kind === "playable" ? 4 : 0) +
+    (entry.kind === "example" && entry.data.source.scope === "complete-project"
+      ? 2
+      : 0) +
+    (entry.blocks.some(({ type }) => type === "image") ? 1 : 0);
+  const aliases = new Map<string, NativeGameEntry>();
+  const titles = new Map<string, string[]>();
+  for (const group of groups.values()) {
+    if (group.length < 2) continue;
+    const [primary, ...other] = group.sort(
+      (a, b) => priority(b) - priority(a) || a.key.localeCompare(b.key),
+    );
+    for (const entry of other) aliases.set(entry.key, primary);
+    titles.set(primary.key, [
+      ...new Set(
+        other
+          .map(({ title }) => title)
+          .filter((title) => title !== primary.title),
+      ),
+    ]);
+  }
+  return { aliases, titles };
+}
+
 /** Opt-in source-reviewed game builds only; no URL guessing or source-only promotion. */
 export function researchGamesForExamples(
   research: ResearchEntry[],
@@ -44,7 +92,7 @@ export function researchGamesForExamples(
 ): ResearchGame[] {
   const repositories = new Set(
     examples
-      .map((entry) => repositoryIdentity(nativeSource(entry)))
+      .map((entry) => githubRepositoryIdentity(nativeSource(entry)))
       .filter(Boolean),
   );
   const builds = new Set(
@@ -99,7 +147,7 @@ export function researchExampleListings(
   ]) {
     const identities =
       entry.kind !== "repository-research"
-        ? [repositoryIdentity(nativeSource(entry))]
+        ? [githubRepositoryIdentity(nativeSource(entry))]
         : [entry.data.requested_repo, entry.data.canonical_repo];
     for (const repo of identities)
       if (repo && !repositories.has(repo.toLowerCase()))

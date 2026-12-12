@@ -13,15 +13,19 @@
   },
   "agent:epic-unreal-claude-skills": {
     "title": "Epic Games · Claude Code 的 Unreal Engine 技能包",
-    "summary": "Epic 的 Claude Code 插件指导代理发现 Unreal 工具集，通过原生 Unreal MCP 操作正在运行的编辑器，并在会话开始时注入项目上下文。"
+    "summary": "Epic 的 Claude Code 插件指导代理发现 Unreal 工具集，通过原生 Unreal MCP 操作正在运行的编辑器，并在会话开始时注入项目上下文。",
+    "codeScope": "已核对 unreal-mcp、create-toolset 和 unreal-skill 的公开技能文件及参考资料，以及可执行脚本 hooks/unreal-context.sh 和 Claude 插件元数据。仓库提供代理指令与钩子脚本，ModelContextProtocol 和 AllToolsets 的引擎端实现由 Unreal 提供。",
+    "limitations": "需运行 Unreal Editor，启用 ModelContextProtocol 和 AllToolsets，并从编辑器生成 MCP 配置。默认可发现的工具为 list_toolsets、describe_toolset 和 call_tool。Python 工具可修改或删除项目内容，同一用户的其他进程也可能访问本机服务，请保留客户端审批。Windows 上运行会话上下文钩子需要 Git Bash 或 WSL。插件文档仅覆盖 Claude Code。"
   },
   "agent:codex-game-studio-cli": {
     "title": "Codex Game Studio · 本地 CLI 与工作室模板",
     "summary": "面向 Codex 的工作流 CLI，包含可追踪的代理角色、可复用技能、引擎参考包、项目状态、任务编排与验证。"
   },
   "agent:phaser-game-agent-bridge": {
-    "title": "Phaser Game Agent · 编程代理桥接",
-    "summary": "Phaser 官方设置 CLI 与 stdio 到 HTTP 桥接，将外部编程代理接入托管的 Phaser 游戏制作工作区，并附带轻量技能包。"
+    "title": "Phaser Game Agent · 云端制作工具",
+    "summary": "将编程代理连接到 Phaser Studio 的托管工作区，创建并预览基于 Phaser AE 的浏览器游戏。",
+    "codeScope": "公开仓库包含安装与登录 CLI、转发 JSON-RPC 的桥接程序、客户端配置与测试，以及代理技能包。Phaser Studio 还记录了如何导出游戏的 TypeScript 源码及其锁定版本的 Phaser AE 引擎包。",
+    "limitations": "需要 Phaser 账号、托管工作区权限和相应额度。Phaser AE 的 API 与开源 Phaser 4 框架不同。MIT 许可覆盖本地桥接和配置代码，托管构建服务及 Phaser AE 引擎适用各自的条款。不同客户端的配置和传输方式有所区别。"
   },
   "agent:gemini-cli-dinosaur-source": {
     "title": "Dinosaur Game Offline · Gemini CLI 辅助开发示例",
@@ -33,7 +37,9 @@
   },
   "agent:claude-code-game-studios": {
     "title": "Claude Code Game Studios · 实现技能包",
-    "summary": "将游戏设计故事转成实现任务的 Claude Code 技能与代理包，包含架构上下文、专业程序员角色、评审和可配置完成检查。"
+    "summary": "将游戏设计故事转成实现任务的 Claude Code 技能与代理包，包含架构上下文、专业程序员角色、评审和可配置完成检查。",
+    "codeScope": "已核对 dev-story/SKILL.md、配套实现指南和 .claude/hooks/validate-commit.sh。仓库提供代理指令及可执行的 Shell 校验钩子。src/ 中仅有占位文件和 CLAUDE.md，未包含游戏运行时。",
+    "limitations": "需要 Claude Code 和单独配置的引擎项目。最低限度的质量检查模式可能跳过测试。仅凭流程源码无法判断代理能否自主完成任务或成品质量如何。"
   },
   "agent:everything-game-dev-code": {
     "title": "Everything Game Dev Code · 多代理游戏工作流",
@@ -71,17 +77,21 @@
   },
   "agent:unity-agent-workflow-skills": {
     "title": "Unity Agent · CLI、无头运行、MCP 与包管理技能",
-    "summary": "可复用的 Unity 工作流包，将任务分流到 CLI 探测、批处理验证、MCP 选择、包管理及基于证据的完成检查。"
+    "summary": "可复用的 Unity 工作流包，将任务分流到 CLI 探测、批处理验证、MCP 选择、包管理及基于证据的完成检查。",
+    "codeScope": "已核对 5 份 SKILL.md 工作流、输出 JSON 的 unity_probe.ps1 与 unity_headless.ps1 脚本，以及 PackageInstaller.cs。README 列出了多种代理读取技能的方式。该社区技能包围绕 Unity 工具组织操作流程，未包含 Unity CLI 的实现。",
+    "limitations": "探测和运行脚本主要使用 PowerShell。Unity、CLI 与 Pipeline 软件包、SDK 和所选的 MCP 桥接工具都需单独安装。文档说明了各客户端如何发现技能，尚未对所有客户端进行相同的端到端验证。"
   },
   "agent:unreal-mcp-codex-runners": {
     "title": "Unreal Engine MCP for Codex · 社区技能与执行工具",
     "summary": "Epic Unreal MCP 流程的社区 Codex 改编，包含环境探测、自动化测试、Python commandlet、构建与基础 cook 的命令行辅助工具。"
   },
   "agent:gamelogicbench": {
-    "summary": "包含 72 项玩法逻辑任务的编程代理基准，Godot 确定性评估器逐个模拟 tick 检查可观察状态，而不是评分代理自述。"
+    "summary": "包含 72 项玩法逻辑任务的编程代理基准，Godot 确定性评估器逐个模拟 tick 检查可观察状态，而不是评分代理自述。",
+    "limitations": "需要 Docker、匹配的 Godot 4.4 环境、代理 CLI 软件包、任务库和已配置的模型端点。评测范围限于运行时游戏逻辑，视觉质量和完整商业游戏制作不在评测范围内。网络限制与任务库的提交版本会显著影响结果。后端支持某个模型并不能证明存在对应的编程代理适配器。"
   },
   "agent:gamecraft-bench": {
-    "summary": "端到端游戏生成基准，包含 15 类共 140 项任务、可运行 Godot 工作区、可回放输入、屏幕录像和隐藏的视觉与玩法评分规则。"
+    "summary": "端到端游戏生成基准，包含 15 类共 140 项任务、可运行 Godot 工作区、可回放输入、屏幕录像和隐藏的视觉与玩法评分规则。",
+    "limitations": "复现指南指定了 Godot 4.6.2 以及 Linux、Xvfb 和输入录制依赖的版本。所需素材库要单独下载，许可按素材条目区分。评分取决于评审模型与回放规则。评分器支持 Gemini，不代表基准提供 Gemini CLI 编程代理适配器。"
   },
   "agent:summer-gemini-engine-extension": {
     "title": "Summer · Gemini CLI 扩展、引擎 MCP 与游戏技能",
@@ -93,23 +103,33 @@
   },
   "agent:phaser-official-agent-skills": {
     "title": "Phaser 4 · 含引擎代码示例的官方代理技能",
-    "summary": "Phaser 引擎仓库提供场景、Arcade / Matter 物理、输入、资产、相机、动画、UI 与迁移技能。官方 README 列出多种编程代理，技能内含链接引擎源码的实际 API 示例。"
+    "summary": "Phaser 引擎仓库提供场景、Arcade / Matter 物理、输入、资产、相机、动画、UI 与迁移技能。官方 README 列出多种编程代理，技能内含链接引擎源码的实际 API 示例。",
+    "codeScope": "技能文件包含可复用的 JavaScript 示例。skills/physics-arcade/SKILL.md 介绍了角色与平台设置、碰撞注册、键盘移动和 GameConfig，并指向引擎实现 src/physics/arcade/。场景与版本迁移示例分别位于 skills/scenes/SKILL.md 和 skills/v3-to-v4-migration/SKILL.md。",
+    "limitations": "面向 Phaser 4，用于 Phaser 3 项目前需重新核对渲染与迁移说明。技能包提供指南和示例代码，不含编辑器控制服务或完整游戏。代理名单来自官方 README，未经逐一端到端验证。文档提及 Google 模型，无法据此确认使用了 Gemini CLI。"
   },
   "agent:godot-prompter-agent-skills": {
     "title": "GodotPrompter · 多代理技能与可复用移动代码",
-    "summary": "Godot 专用技能框架，覆盖玩法、场景架构、着色器、动画、测试、导出与代码审查；包含 GDScript / C# 方案、代理分流、平台元数据、OpenCode 插件和可机读的宿主验证状态。"
+    "summary": "Godot 专用技能框架，覆盖玩法、场景架构、着色器、动画、测试、导出与代码审查；包含 GDScript / C# 方案、代理分流、平台元数据、OpenCode 插件和可机读的宿主验证状态。",
+    "codeScope": "仓库使用 master 分支。skills/player-controller/references/common-movement-recipes.md 提供 GDScript 和 C# 的冲刺与蹬墙跳示例。插件 .opencode/plugins/godot-prompter.js 负责注入初始上下文并注册技能，scripts/ 下的脚本校验技能与平台元数据。",
+    "limitations": "作者将 Claude Code 和 Copilot CLI 标为已验证。Cursor 的技能注册仍待端到端确认，部分其他客户端只有使用说明。Antigravity 文档中的 GEMINI.md 路径不能证明已验证 Gemini CLI 集成。技能无法直接操作 Godot 编辑器，使用示例前须核对项目的 Godot 版本。"
   },
   "agent:playgama-web-game-performance-skill": {
     "title": "Playgama · 网页游戏性能技能与可执行探测",
-    "summary": "在预热后测量实际游戏，以帧时间、JavaScript 开销、绘制调用和三角形数指导优化；包含无头测量脚本和用于真机观察的游戏内探针。"
+    "summary": "在预热后测量实际游戏，以帧时间、JavaScript 开销、绘制调用和三角形数指导优化；包含无头测量脚本和用于真机观察的游戏内探针。",
+    "codeScope": "包含 SKILL.md、scripts/perf.mjs 和 scripts/probe.js。perf.mjs 调用 Puppeteer，支持指定游戏网址、预热和测量时长、手机模拟、就绪检查与初始化钩子，可输出 JSON 并对比优化前后的结果。根目录 README 列出了 Gemini CLI 等适用客户端。",
+    "limitations": "需要 Node.js 18 或更高版本、Puppeteer 或 puppeteer-core，以及可运行的 Chrome。无头浏览器限速测试适合在本地对比，实际手机性能仍须在真机上采集。该工具由 Playgama 提供，用于游戏性能验证，不含成品游戏或 Google 开发的扩展。"
   },
   "agent:playgama-web-game-assets-skill": {
     "title": "Playgama · 资产制作技能与 GLB / 音频流程",
-    "summary": "帮助编程代理选择一致的资产集、记录署名并准备发布。可执行流程在保留名称的前提下清理、压缩 GLB，转换音频，并可重新编码纹理。"
+    "summary": "帮助编程代理选择一致的资产集、记录署名并准备发布。可执行流程在保留名称的前提下清理、压缩 GLB，转换音频，并可重新编码纹理。",
+    "codeScope": "包含 SKILL.md 和 scripts/assets.mjs。已核对脚本的命令行入口、几何体、纹理与音频处理选项、增量哈希计算，以及保留对象名称的 glTF 处理流程。根目录安装说明列出了 Gemini CLI、Claude Code、Codex、Cursor 和 Copilot。",
+    "limitations": "需要 Node.js 18 或更高版本、glTF Transform 和 meshoptimizer。sharp 可选，处理音频需另备 ffmpeg。第三方组件和素材需自行准备。工具用于处理已有素材，不提供图像或模型生成服务，也不含游戏引擎或成品游戏。"
   },
   "agent:gamedev-agent-skills-router": {
     "title": "GameDev Agent Skills · 引擎分流与测试方案",
-    "summary": "社区技能库的路由器识别项目引擎，再加载任务专用指南。除链接目录外，还包含完整技能、带来源的代码方案、技能验证器及资产报告与预览工具。"
+    "summary": "社区技能库的路由器识别项目引擎，再加载任务专用指南。除链接目录外，还包含完整技能、带来源的代码方案、技能验证器及资产报告与预览工具。",
+    "codeScope": "包含路由器和按引擎、专业领域、游戏类型及工作流组织的 SKILL.md。skills/godot/godot-gdscript-headless-testing/SKILL.md 提供 SceneTree 测试运行器与失败退出处理。scripts/validate-skills.py 校验技能库，skills/disciplines/create-game-assets/scripts/ 下有 asset_report.py 和 build_preview_sheet.py。据 README 介绍，该技能库原生支持 Gemini CLI。",
+    "limitations": "技能库按引擎版本提供操作指南和示例，无法直接控制引擎。Godot 测试指南面向 4.7，其他引擎各有对应版本。安装兼容性来自维护者说明，GameMap 未在多个代理客户端逐一试运行。"
   },
   "agent:aider-pong-game-editing-transcript": {
     "title": "Aider · 含实际代码改动的官方 Pong 开发记录",
@@ -121,8 +141,10 @@
     "codeScope": "官方迁移页说明，com.unity.ai.assistant 的编辑器内 MCP Server 已弃用，由使用同一协议的 Unity CLI 内置 unity mcp 承接，而 CLI 的 MCP 模式继续受到完整支持。文档列出 unity pipeline install、unity mcp configure、unity mcp configure --list、unity skill install，以及直接操作编辑器的 unity command / unity eval。CLI 无需 AI 代理也能管理编辑器版本、执行无头构建与测试套件；官方技能涵盖 Claude Code、Codex、Cursor、Copilot、Windsurf 等客户端。Unity 的 Codex 专用指南说明如何从 Unity-Technologies/unity-agent-plugin 插件市场安装 unity@unity-agent-plugin，并验证技能已加载；官方 CLI 发布说明也记载 unity mcp configure codex。第三方 MCP 包不受此次弃用影响。"
   },
   "agent:roblox-studio-official-mcp": {
-    "title": "Roblox Studio · 官方 MCP Server、Assistant 与试玩代理",
-    "summary": "Roblox 官方记录了第一方 Studio MCP Server，以及 Assistant、Code Assist、屏幕截图、虚拟输入试玩和自带客户端的工作流；外部编程代理因此可以查看并修改正在运行的 place，而不只是编辑文件。"
+    "title": "Roblox Studio MCP · 创建与编辑场景",
+    "summary": "将外部编程代理连接到 Roblox Studio，查看当前打开的场景，修改实例和 Luau 脚本，并在 Studio 内检查改动。",
+    "codeScope": "Roblox 官方文档列出 stdio 接入方式及 DataModel 查看、Luau 编辑、Studio 运行模式、虚拟输入、截图和保存场景版本等工具。Studio Assistant 提供编辑器内对话工作流，Code Assist 提供脚本补全。连接 Studio MCP 的外部客户端可访问你打开的项目。",
+    "limitations": "需要 Windows 或 macOS 上的 Roblox Studio，并启用 MCP 服务器、连接可信的 stdio 客户端。单独的 Studio AI 功能可能需要开启 Beta 或配置 API 密钥。MCP 保存会创建场景版本或写入本地文件，发布需要另行操作。"
   },
   "agent:epic-unreal-mcp-official": {
     "title": "Epic Unreal MCP · 官方实验性编辑器工具集",
@@ -166,15 +188,18 @@
   },
   "agent:orak-game-agent-benchmark": {
     "title": "Orak · 基于 MCP 的 LLM 游戏代理基准与轨迹数据",
-    "summary": "Orak 用独立的 MCP Server 承载游戏环境与代理模块，在 12 款真实电子游戏、六个类型上评测并训练 LLM 代理，并提供专家游玩轨迹、排行榜、对战竞技场与消融实验。"
+    "summary": "Orak 用独立的 MCP Server 承载游戏环境与代理模块，在 12 款真实电子游戏、六个类型上评测并训练 LLM 代理，并提供专家游玩轨迹、排行榜、对战竞技场与消融实验。",
+    "limitations": "该基准衡量代理游玩现有游戏的能力。GameCraft-Bench 和 GameLogicBench 衡量的是开发任务，分数不宜直接比较。已公布的模型表现差异、视觉输入效果和迁移结果来自作者实验。商业游戏及其许可与运行环境需另行准备。GameMap 未在本地运行或复现。"
   },
   "agent:balrog-game-agent-benchmark": {
     "title": "BALROG · 文本与视觉游戏中的 LLM 与 VLM 推理",
-    "summary": "BALROG 在一系列强化学习游戏上评测 LLM 与 VLM 的代理式推理，任务难度从数秒可解到 NetHack Learning Environment，提供细粒度指标以及文本或视觉观测。"
+    "summary": "BALROG 在一系列强化学习游戏上评测 LLM 与 VLM 的代理式推理，任务难度从数秒可解到 NetHack Learning Environment，提供细粒度指标以及文本或视觉观测。",
+    "limitations": "评测范围限于游戏游玩和长程推理。模型成绩和榜单数值会随时间变化，这次审阅的版本不足以确认 2026 年当前的模型排名。GameMap 未复现结果或运行环境，也未核查榜单的评测成本与尝试次数。"
   },
   "agent:videogamebench-vlm-benchmark": {
     "title": "VideoGameBench · VLM 实时通关 1990 年代电子游戏",
-    "summary": "VideoGameBench 要求视觉语言模型仅凭原始截图和高层控制说明，实时通关十款 1990 年代游戏；Lite 模式会在模型推理时暂停游戏。"
+    "summary": "VideoGameBench 要求视觉语言模型仅凭原始截图和高层控制说明，实时通关十款 1990 年代游戏；Lite 模式会在模型推理时暂停游戏。",
+    "limitations": "评测范围限于视觉语言模型的游玩表现。已公布的结果使用 2025 年春季的模型配置，论文后续修订本身不足以说明当前模型能力。推理延迟显著影响实时游玩，报告中的最高完成度为实时模式 0.48%、Lite 模式 1.6%。GameMap 未复现模拟器运行，也未核实更新的榜单条目。"
   },
   "agent:agent-game-ci-evidence-workflow": {
     "title": "可复现的代理游戏开发证据工作流",
@@ -182,11 +207,13 @@
   },
   "agent:gamedevbench-development-benchmark": {
     "title": "GameDevBench · 面向代理游戏开发的 333 项 Godot 任务",
-    "summary": "ICML 2026 基准包含 333 项 Godot 4 游戏开发任务，用确定性的引擎状态检查而非模型自述评分，并提供编辑器截图 MCP 服务与运行时视频反馈以考察多模态推理。"
+    "summary": "ICML 2026 基准包含 333 项 Godot 4 游戏开发任务，用确定性的引擎状态检查而非模型自述评分，并提供编辑器截图 MCP 服务与运行时视频反馈以考察多模态推理。",
+    "limitations": "衡量的是代理在既有 Godot 项目中完成特定开发任务的能力，无法据此判断从零制作的商业游戏质量。官方榜单要求使用确切的 Godot 4.4.1 构建版本，其他版本的成绩不可直接比较。榜单排名与视觉反馈带来的增益来自作者实验，GameMap 未在本地运行或复现。多数任务涉及非文本资产，环境还需另行配置代理 CLI 软件包和 API 密钥。"
   },
   "agent:swe-game-development-benchmark": {
-    "title": "SWE-Game · 247 项可执行的构建、修复与移植任务",
-    "summary": "基准包含 247 项可执行游戏开发任务，基于 41 款可运行的 Godot 参考游戏，覆盖从 brief 到游戏、从 GDD 到游戏、骨架补全、注入故障修复与 Godot 到 Unity 移植，并以引擎状态检查和视觉语言评分表评估。"
+    "title": "SWE-Game · 246 项已发布的游戏构建、修复与移植任务",
+    "summary": "v1.0.0 围绕 41 款 Godot 游戏提供 246 项任务。可按简要需求或设计文档构建游戏、补全代码骨架、修复游戏或移植至 Unity。评测器按每款游戏的行为要求和视觉标准检查提交的工程。",
+    "limitations": "v1.0.0 实际发布了 41 款游戏的 246 项任务，论文则报告了 247 项。Linux 运行器使用 Godot 4.5.1，移植任务还需要获得许可的 Unity 安装。视觉评测使用单独的模型。此次审阅以已发布的材料为依据。"
   },
   "agent:cocos-pink-official-agent": {
     "title": "Cocos PinK Beta · 官方 AI 原生 IDE、COCOS CLI 与 MCP 工具链",
@@ -198,7 +225,8 @@
   },
   "agent:aura-autopilot-open-playtester": {
     "title": "Aura Autopilot · Apache-2.0 开源试玩代理，含引擎插件与 MCP",
-    "summary": "开源自动试玩系统由编辑器插件与本地代理服务组成，让编程代理编写项目专用测试框架、向运行中的游戏注入真实输入，并输出探索、测试、验证或目标达成结果，附带项目级记忆与可用于 CI 的无头退出码。"
+    "summary": "开源自动试玩系统由编辑器插件与本地代理服务组成，让编程代理编写项目专用测试框架、向运行中的游戏注入真实输入，并输出探索、测试、验证或目标达成结果，附带项目级记忆与可用于 CI 的无头退出码。",
+    "limitations": "采用 Apache-2.0 许可，于 2026 年 10 月 30 日发布，仅支持 Windows 和 macOS。需要 Aura 账号或自备模型密钥，目前只有 Unreal 提供源码构建文档。7/7 对 5/7 的对比结果仅来自厂商在单个 Unreal 项目上的实验。录像、轨迹、记忆和 MCP 对话默认会共享，测试未发布游戏前须显式设置 AUTOPILOT_SHARE=0。GameMap 未在本地安装或试玩。"
   },
   "agent:godot-ai-assistant-hub": {
     "title": "Godot AI Assistant Hub · 带逐工具权限的编辑器内插件",
@@ -211,5 +239,702 @@
     "codeScope": "已核查的 LiveMcpServer.js 实现了本机回环地址上的 Streamable HTTP、Bearer token 与 Origin 校验、绑定到编辑器窗口的客户端会话、JSON-RPC 转发，以及停止服务时的清理。GDevelop IDE 的 README 另行说明共用的编辑器操作工具，以及通过 stdio 运行的 CLI MCP 入口；托管的事件生成后端与本地桥接相互独立。",
     "limitations": "需要在同一台电脑上运行桌面编辑器、主动开启访问并提供 Bearer 访问密钥。每个会话操作一个编辑器窗口；改动在明确保存前不会落盘。事件生成以及资产或扩展查找需要登录 GDevelop 并使用在线服务。模型用量由代理服务商单独计费。已审阅源码与文档，未执行本地安装或端到端试玩。",
     "publisher": "GDevelop / 4ian"
+  },
+  "agent:open-game-eval-development-benchmark": {
+    "title": "OpenGameEval · Roblox Studio 开发基准",
+    "summary": "让代理按需求修改一个已有的 Roblox 游戏。可执行检查会对改动后的场景和模拟试玩中的游戏行为评分。",
+    "codeScope": "Roblox 发布了初始关卡、Luau 任务、Studio 插件和托管运行提交脚本。论文报告了 84 项人工筛选的核心任务，并记录代理在修改前查看了哪些内容。",
+    "limitations": "运行托管评测需要 Roblox 账号、具备评测权限的 Roblox Open Cloud 密钥和模型凭据。Studio 插件支持在本地查看和验证任务。GameMap 已核查公开材料，未运行托管评测。"
+  },
+  "agent:gamedriver-mcp-playtesting": {
+    "title": "GameDriver MCP · 运行时测试编写",
+    "summary": "检查正在运行的 Unity 或 Unreal 游戏版本，找出要验证的对象及其属性，据此编写并运行可重复的游戏测试。",
+    "codeScope": "厂商文档涵盖 Claude Code 与 Claude Desktop 的配置、运行时对象层级检查、对象路径查询、模拟输入，以及通过 Test Assistant 编写测试的流程。",
+    "limitations": "厂商文档中的 MCP 集成随 Windows 和 macOS 版 GameDriver Test Assistant 2026.08 提供。运行测试需要游戏集成 GameDriver Agent，并具备产品许可。GameMap 已审阅厂商文档，未安装或运行该工具。"
+  },
+  "agent:mindcraft-minecraft-agent": {
+    "title": "Mindcraft · Minecraft 游玩代理",
+    "summary": "通过 Mineflayer 将语言模型机器人接入 Minecraft 世界，让一个或多个机器人在游戏内采集资源、合成物品或合作完成任务。",
+    "codeScope": "MIT 许可的仓库包含代理启动器、模型配置、任务定义和基于 Mineflayer 的游戏操作。可加载指定任务，并在同一世界中启动多个配置的机器人。",
+    "limitations": "需要兼容的 Minecraft Java 版、Node.js 和已配置的模型服务。测试时请保持模型生成代码的执行功能关闭，并使用私有本地世界。GameMap 已审阅仓库，未实际运行机器人。"
+  },
+  "agent:lmgame-bench-gamingagent": {
+    "title": "lmgame-Bench · GamingAgent 游玩评测框架",
+    "summary": "测量视觉语言模型独立玩现有游戏的表现，并与接入 GamingAgent 游玩框架后的表现比较。",
+    "codeScope": "公开实现包含统一的游戏接口、游玩任务配置，以及用于单模型和框架辅助评测的脚本。仓库说明如何加入新游戏，并提供推箱子、2048 等示例。",
+    "limitations": "文档中的环境使用 Python 3.10 和模型服务凭据。部分模拟器任务需要另行获取原始游戏文件。比较结果时应记录模型、操作接口和是否启用框架。GameMap 已核查公开材料，未实际运行评测。"
+  },
+  "agent:phaser-desktop-editor-mcp": {
+    "title": "Phaser Editor v5 MCP · 桌面场景与瓦片地图编辑",
+    "summary": "通过 MCP 客户端在 Phaser 桌面编辑器中创建场景、摆放精灵和其他对象，并绘制可编辑的瓦片地图。",
+    "codeScope": "随编辑器提供的 MCP 服务器能读取项目素材、打开和保存场景、获取场景预览，并通过运行中的编辑器修改场景对象和瓦片地图图层。",
+    "limitations": "需要运行 Phaser Editor v5 桌面版并安装 Node.js。MCP 可操作已支持的编辑器资源和场景功能，玩法源码需在代码编辑器中修改。这一集成面向桌面 Phaser 项目，Phaser AE 的云端 Phaser Game Agent 是独立服务。"
+  },
+  "agent:agent-game-forge-ide": {
+    "title": "Agent Game Forge · 本地 2D 网页游戏 IDE",
+    "summary": "用 Codex CLI 或 Claude Code 制作浏览器游戏，再在可视化编辑器里移动平台和道具、调整碰撞框并预览效果。",
+    "codeScope": "Apache-2.0 仓库提供本地后台服务、网页编辑器和预览、代理启动器、项目约定，以及精灵和视差素材处理。当前生成器输出原生 JavaScript 和 Canvas 游戏。",
+    "limitations": "项目仍处于正式发布前阶段，横版平台游戏支持最完整。需要 Node.js 20+、npm 10+ 和受支持的编程 CLI。素材生成取决于所选服务。现有旧版 Godot 项目可加载编辑，正式支持 Godot 和 Unity 仍在路线图上。"
+  },
+  "agent:coplay-unity-editor-mcp": {
+    "title": "MCP for Unity · Coplay 编辑器桥接",
+    "summary": "通过外部 MCP 客户端创建 Unity 场景、GameObject 和预制体，修改 C# 与项目素材，并查看编辑结果。",
+    "codeScope": "MIT 许可的 Unity 软件包和 Python 服务器。已公开的工具支持场景和素材编辑、脚本修改、查看控制台、构建和可选的编辑工具组。",
+    "limitations": "需要安装 Unity 软件包，通过 uv 使用 Python 3.10 或更新版本，并配置 MCP 客户端。它是社区桥接，与 Unity 官方 CLI MCP 的软件包和安装方式各自独立。部分工具依赖项目安装的软件包和启用的工具组。"
+  },
+  "agent:coding-solo-godot-mcp": {
+    "title": "Godot MCP · Coding-Solo 项目和场景工具",
+    "summary": "创建或编辑 Godot 场景文件、添加节点和配置精灵，再启动本地项目并查看调试输出。",
+    "codeScope": "服务器可以启动 Godot、运行或停止项目、读取控制台输出，并提供场景和资源操作。项目文档说明了 Cursor 的项目级配置和 Claude Code 的安装方式。",
+    "limitations": "需要 Godot 可执行文件、Node.js 18+ 和 npm。UID 操作需要 Godot 4.4 或更新版本。主要功能是修改场景和读取进程输出，运行中场景状态和输入控制需要独立的运行时桥接。"
+  },
+  "agent:defold-editor-mcp": {
+    "title": "Defold MCP · Lua 脚本与项目资源编辑",
+    "summary": "查看 Defold 项目，编辑 Lua 和文本资源、修改集合与游戏对象，并通过本地 Defold 工具构建或运行项目。",
+    "codeScope": "本地 stdio 服务器提供项目文件和资源操作、Lua 和引用验证，以及限定于已配置项目的构建与运行命令。",
+    "limitations": "需要 Node.js 20+ 和包含 game.project 的项目。构建与运行还需要本地 Defold。编辑以项目文件为单位，并提供特定资源类型的结构化操作。"
+  },
+  "agent:gamemaker-gms-mcp": {
+    "title": "GMS MCP · GameMaker 项目工具",
+    "summary": "让编程代理修改 GameMaker 房间、素材、对象和 GML，再通过 GameMaker 的 Igor 工具链编译并启动项目。",
+    "codeScope": "面向单一项目的 MCP 服务器和 CLI 提供 GML 与资源工具、可选的房间及瓦片地图操作，以及受管理的编译和运行会话。",
+    "limitations": "需要 Python 3.11+ 和 GameMaker .yyp 项目。默认安全配置可查看项目，编辑和构建需要相应的访问配置。构建还需要有许可的 GameMaker 运行时及目标平台 SDK。游戏内运行诊断是可选功能。"
+  },
+  "agent:blender-asset-mcp": {
+    "title": "MCP for Blender · 游戏 3D 资产制作",
+    "summary": "从 MCP 客户端操控 Blender 进行建模、修改材质或变换属性，在视口检查结果后再导出游戏资产。",
+    "codeScope": "编辑器插件和 MCP 服务器支持检查、创建与编辑场景，获取视口图像，并可连接外部素材服务。2.4.0 起采用 GPL-3.0-or-later 许可。",
+    "limitations": "需要 Blender 3.0+、Python 3.10+、uv 和已启用的插件。插件能在 Blender 内执行 Python。基本使用遥测默认开启，创作内容采集需单独同意。导入游戏引擎后需检查拓扑、比例、材质和导出结果。"
+  },
+  "agent:pixellab-asset-mcp": {
+    "title": "PixelLab MCP · 像素游戏素材",
+    "summary": "通过编程代理生成风格一致的像素角色、多方向动画帧、瓦片组和界面美术。",
+    "codeScope": "PixelLab 文档提供需身份验证的 HTTP MCP 接口，涵盖角色、动画、地图和其他 2D 图形。托管服务生成素材，可进入项目自己的导入流程。",
+    "limitations": "需要 PixelLab 账号与 API 令牌。使用资格和额度取决于当前方案。素材导入、碰撞设置与游戏逻辑由自己的游戏项目实现。"
+  },
+  "agent:yapb-counter-strike-offline-bot": {
+    "title": "YaPB ·《反恐精英》离线对战机器人",
+    "summary": "在本地《反恐精英 1.6》或《反恐精英：零点行动》里加入电脑队友和对手。机器人会自行在地图上移动并决定回合中的行动。",
+    "codeScope": "项目发布可安装的构建和 C++ 机器人源码。机器人在 GoldSrc 内运行，使用针对各张地图的导航图。",
+    "limitations": "需要兼容的 GoldSrc 版《反恐精英》。安装文档以 Steam 版为准。请选择匹配操作系统的构建，自定义地图需确认是否有导航图。文档列出的游戏是《反恐精英 1.6》和《零点行动》。"
+  },
+  "agent:mechjeb2-ksp-autopilot": {
+    "title": "MechJeb2 ·《坎巴拉太空计划》自动驾驶",
+    "summary": "把《坎巴拉太空计划》里的单项飞行任务交给游戏内的自动驾驶。可选择模块，自动完成上升、执行轨道机动或与目标飞船对接。",
+    "codeScope": "模组包含飞行控制模块、游戏内界面和飞船零件。维护者提供编译好的版本，并通过模组管理器 CKAN 分发。",
+    "limitations": "需要初代《坎巴拉太空计划》和兼容版本的模组。飞船、目标和模块由玩家选择。生涯模式的部分模块需要先完成研发或升级设施。"
+  },
+  "agent:hivemind-screeps-agent": {
+    "title": "Hivemind · Screeps 私有服务器殖民地代理",
+    "summary": "在私有的 Screeps 服务器里加入一个能自行经营殖民地的对手。Hivemind 会主动侦察房间、收集资源、管理建造并维持经济。",
+    "codeScope": "采用 MIT 许可的 TypeScript 代理包含殖民地规划、经济、扩张和单位控制逻辑。公开 npm 包提供已编译的入口，采用 Screeps 私有服务器支持的 NPC 代理格式。",
+    "limitations": "需要兼容的 Screeps 私有服务器，并配置服务器加载代理。已发布的策略以建立和经营自己的殖民地为主，战斗行为有限。"
+  },
+  "agent:stockfish-chess-engine": {
+    "title": "Stockfish · 国际象棋对弈引擎",
+    "summary": "把 Stockfish 用作本地国际象棋对手，也可通过通用国际象棋接口（UCI）提交局面并取得引擎选择的走法。",
+    "codeScope": "项目采用 GPL-3.0 许可，提供内置 NNUE 权重的原生可执行文件。命令行进程接收棋局并返回选出的走法。",
+    "limitations": "请选择与操作系统和 CPU 匹配的版本。图形棋盘和整局管理由支持 UCI 的本地棋类界面提供。引擎负责读取局面与搜索走法。"
+  },
+  "agent:katago-go-engine": {
+    "title": "KataGo · 围棋对弈引擎",
+    "summary": "将 KataGo 用作本地围棋对手。客户端通过围棋文本协议（GTP）传入当前棋局，引擎用训练好的神经网络选择落子。",
+    "codeScope": "C++ GTP 引擎提供落子和规则设置。项目单独发布神经网络权重，并提供包括 CPU 在内的多种计算后端。",
+    "limitations": "需要匹配计算后端的程序、配置和网络权重。图形棋盘由兼容的围棋客户端提供，部分发行包已经整合两者。"
+  },
+  "agent:burnysc2-starcraft-agent": {
+    "title": "BurnySC2 / python-sc2 ·《星际争霸 II》机器人接口",
+    "summary": "编写 Python 控制逻辑来读取单位和局面，通过《星际争霸 II》的脚本接口下达指令，并在本地与内置电脑玩家对战。",
+    "codeScope": "客户端库提供逐步调用的 BotAI 接口、单位和资源状态、命令以及本地对局运行器。仓库附有示例机器人。",
+    "limitations": "需要 Python、兼容的《星际争霸 II》程序和地图文件。原始接口提供结构化状态，游戏策略由调用方实现。本地对局须遵守暴雪的 AI 与机器学习许可。"
+  },
+  "agent:poke-env-showdown": {
+    "title": "poke-env · Pokémon Showdown 对战机器人接口",
+    "summary": "把编程控制的玩家接入私有 Pokémon Showdown 服务器，在模拟器内读取回合状态并选择招式或更换宝可梦。",
+    "codeScope": "采用 MIT 许可的 Python 库，提供玩家和战斗状态、动作选择接口以及可用于本地对战的示例玩家。支持用 Gymnasium 封装接入自定义策略。",
+    "limitations": "实际对战需要 Python 3.10 或以上版本以及 Pokémon Showdown 服务器，可使用本地或私有服务器。不同世代和对战规则的机制覆盖程度会有所差异。"
+  },
+  "agent:vizdoom-agent-interface": {
+    "title": "ViZDoom ·《毁灭战士》游戏控制接口",
+    "summary": "将控制器接入本地 Doom 场景，读取画面和选定的游戏变量，发送按键动作并推进模拟。",
+    "codeScope": "提供原生 DoomGame 接口、Gymnasium 封装以及随包提供的场景配置。观测和可用操作随场景变化。",
+    "limitations": "需要另外提供或实现选择操作的策略。部分自定义或商业场景需要单独取得兼容的游戏数据文件。适用范围为受支持的 Doom 运行环境。"
+  },
+  "agent:stable-retro-agent-interface": {
+    "title": "Stable-Retro · 复古游戏手柄控制接口",
+    "summary": "在模拟器里运行已适配的复古游戏。Python 策略通过 Gymnasium 环境读取游戏画面并操作虚拟手柄。",
+    "codeScope": "提供模拟器适配，以及各游戏的起始状态和动作映射。主仓库记录了使用附带非商业 Airstriker ROM 的示例。",
+    "limitations": "大多数商业游戏需要单独取得兼容的 ROM，部分系统还需要 BIOS。支持范围随硬件和模拟核心变化。按键决策由调用方提供的策略完成。"
+  },
+  "agent:openspiel-mcp-play": {
+    "title": "OpenSpiel · 棋盘与卡牌游戏控制接口",
+    "summary": "开启本地棋类或卡牌游戏，让人、内置机器人或接入的代理占据席位。图形界面服务的 MCP 桥接提供局面、合法动作和回合操作。",
+    "codeScope": "图形界面服务管理对局和可用控制器。基于标准输入输出的 MCP 桥接可开启对局、读取某个席位可见的状态、列出并提交合法动作。内置控制器可在本地运行井字棋等游戏。",
+    "limitations": "MCP 桥接需要运行中的 OpenSpiel 图形界面服务和 MCP 客户端。可用的人机对弈方式取决于所选游戏。对局含隐藏信息时，应明确选择目标席位的视角，默认的全知视角会看到更多信息。"
+  },
+  "agent:mineflayer-minecraft-bot-api": {
+    "title": "Mineflayer · Minecraft Java 版机器人接口",
+    "summary": "在 Node.js 里编写 Minecraft Java 版玩家程序，让机器人在本地或私有世界读取附近实体与方块、移动、管理物品栏，并执行采矿、合成等操作。",
+    "codeScope": "JavaScript 接口提供事件、世界与物品栏状态、移动和交互操作。示例覆盖挖掘、箱子和寻路集成。Mindcraft 以 Mineflayer 作为操作层。",
+    "limitations": "需要 Node.js 以及兼容的 Minecraft Java 版服务端或局域网世界。行为由调用方编写或交给独立代理。在自己管理或明确许可机器人运行的世界中使用。"
+  },
+  "agent:pokechamp-showdown-agent": {
+    "title": "PokéChamp · Pokémon Showdown 对战代理",
+    "summary": "在本地 Pokémon Showdown 对战中运行语言模型玩家。PokéChamp 读取战斗状态，通过搜索候选走法选择本回合的动作。",
+    "codeScope": "项目发布了走法选择代码、本地一对一对战运行器和内置对手。运行器可在私有 Showdown 实例上安排 PokéChamp 与另一机器人对战。",
+    "limitations": "本地运行需要安装仓库的 Python 依赖，并准备兼容的 Pokémon Showdown 服务器和受支持的模型后端。托管模型服务需要凭据。对战格式须同时受到运行器和服务器支持。"
+  },
+  "agent:rlbot-rocket-league-botpack": {
+    "title": "RLBot v5 Botpack ·《火箭联盟》离线对战机器人",
+    "summary": "在《火箭联盟》的离线对局中对战 Necto、Nexto、Element 等社区机器人。在 RLBot 图形界面选好机器人后，它就会在对局中操控自己的赛车。",
+    "codeScope": "v5 机器人包提供构建好的可运行机器人，图形界面负责下载和启动。包内的 NectoFamily 移植项目提供 Necto、Nexto 的模型文件及机器人配置。",
+    "limitations": "需要 PC 版游戏和兼容的 RLBot v5 图形界面测试版。对局使用《火箭联盟》的离线机器人接口。Necto、Nexto 的相关材料采用限制商业用途且要求以相同方式共享的许可。"
+  },
+  "agent:openhyperai-dota2-coop-bots": {
+    "title": "Open Hyper AI ·《Dota 2》自定义大厅机器人",
+    "summary": "在本地主持的《Dota 2》自定义大厅中加入可完成一整局对战的机器人。它们会选英雄、对线、打钱、战斗、购买物品和攻守目标。",
+    "codeScope": "社区仓库发布 Lua 机器人脚本，包含按英雄配置的出装、技能与物品逻辑，以及打钱、推进、防守和游走等模式。作者说明了在本地自定义大厅中使用开发脚本的方式。",
+    "limitations": "需要《Dota 2》和选择 Local Host 的自定义大厅。游戏更新后应核对项目支持的补丁。作者的默认安装流程使用 Steam 创意工坊条目，仓库也公开了机器人脚本文件。"
+  },
+  "agent:bothack-nethack-agent": {
+    "title": "BotHack · 在终端中操作《NetHack》的机器人",
+    "summary": "让项目内置的规则机器人在本地终端里玩《NetHack》。它从终端输出读取地牢状态，再发出游戏指令探索、战斗和管理装备。",
+    "codeScope": "源码包含完整的 Clojure 决策逻辑和启动内置主机器人的终端配置。项目已包含终端解析和角色行为，无需另写控制器或训练模型。",
+    "limitations": "项目已归档。文档里的本地方案面向 Linux，需要旧版 JDK、Leiningen、原生终端组件，以及带 nethack.alt.org 补丁集的 NetHack 3.4.3。"
+  },
+  "agent:scmjs-starcraft-brood-war-bots": {
+    "title": "scmJS Play ·《星际争霸：母巢之战》现成机器人",
+    "summary": "在浏览器的对局设置中选择现成的星际争霸机器人。Vanta、Starter 和 Gather 可以占据电脑玩家席位，页面也提供 McRave 和 UAlbertaBot 的移植版。",
+    "codeScope": "这个社区项目用玩家自备的游戏文件在浏览器中运行对局，已实现的 JavaScript 和 WebAssembly 机器人可以在游戏中发出指令。文档说明了如何通过电脑玩家下拉选项启动机器人。",
+    "limitations": "需要自备兼容的《母巢之战》1.16.1 或《星际争霸：重制版》游戏文件。浏览器对局每场支持一个自定义机器人。选择站点提供的 McRave 和 UAlbertaBot 需要 scmJS 账号。"
+  },
+  "agent:pokemon-red-experiments-agent": {
+    "title": "Pokémon Red Experiments ·《宝可梦 红》预训练代理",
+    "summary": "在本地 Game Boy 模拟器里观看预训练代理操作《宝可梦 红》原版，移动并探索地图。交互运行器支持暂停代理并手动接管。",
+    "codeScope": "v2 运行脚本加载随仓库发布的 Stable-Baselines3 PPO 权重和起始存档，通过 PyBoy 读取画面与游戏状态，并发送 Game Boy 按键。可在本地切换代理与人工输入。",
+    "limitations": "需要合法取得的兼容《宝可梦 红》ROM 和项目的 Python 依赖。维护者建议使用 Python 3.10 或更新版本及 FFmpeg，并为 macOS 提供独立的 v2 依赖清单，另可能需要安装 SDL。公开权重适用于从随项目提供的存档开始探索。"
+  },
+  "agent:super-mario-bros-ppo-agent": {
+    "title": "Super Mario Bros. PPO · NES 关卡预训练代理",
+    "summary": "加载随仓库发布的权重，观看 PPO 代理实际操作马力欧游玩指定的 NES 关卡。运行器支持用 CPU 推理并保存视频。",
+    "codeScope": "仓库提供驱动游戏的 test.py 和各关卡的模型权重。默认的第 1 世界第 1 关有与运行器文件名匹配的权重。代理根据模拟器画面选择 NES 手柄输入。",
+    "limitations": "依赖旧版 Gym 和 PyTorch。项目的 Dockerfile 固定 PyTorch 1.5.1 和 gym-super-mario-bros 7.3.2，文档还指出 Docker 的窗口渲染问题。运行前需选择有对应权重的关卡，发布的是分关策略。此次仅核对公开源码和权重，未运行。"
+  },
+  "agent:arnold-vizdoom-agent": {
+    "title": "Arnold · 预训练 ViZDoom 对战代理（旧版）",
+    "summary": "观看预训练代理实际操作兼容 Doom 的本地场景，也可作为玩家加入随仓库提供的地图，与 Arnold 对战。",
+    "codeScope": "项目提供五组预训练权重、兼容 Doom 的 WAD 资源和启动脚本。脚本会载入所选权重并启动相应场景，也支持真人加入配套对战地图。",
+    "limitations": "旧版项目。原文档面向 Linux 和 macOS，依赖相互兼容的 Python、PyTorch、NumPy、OpenCV 和 ViZDoom。现有启动流程适用于随仓库提供的场景和地图。此次核对了源码、启动脚本和权重，未运行，也未验证与当前依赖版本的兼容性。"
+  },
+  "agent:ai-engineer-factorio-agent": {
+    "title": "AI Engineer · Factorio 队友与前期自动化代理",
+    "summary": "在私有的 Factorio 对局中给第二名工程师下达任务。它会用自己的物品栏资源行走、采矿、制作和建造。内置的自动模式能搭建前期采矿、冶炼和供电设施。",
+    "codeScope": "项目公开了 Factorio 模组、前期自动化脚本和配套程序的源码。测试版提供未签名的 Windows 和 macOS 程序。配套程序可连接 Ollama 或 Claude 处理自然语言指令。",
+    "limitations": "需要自行安装 Factorio、安装模组，并通过 RCON 将配套程序连到私有对局。作者测试的是游戏前期的自动化，目前自动生产设施遇到石油或其他流体需求会暂停。自然语言指令需要已配置的 Ollama 模型或 Claude API 密钥。"
+  },
+  "agent:ironbee-gamer-browser-agent": {
+    "title": "IronBee Gamer · 带预训练模型的网页游戏代理",
+    "summary": "启动支持的网页游戏后，由本地决策模型选择操作。项目发布了多个游戏的配置，包括《Chrome Dino》《Flappy Bird》和《Pac-Man》的指定网页版本。",
+    "codeScope": "TypeScript 运行程序通过 Playwright 打开已配置的游戏网页，提取特征并发送键盘或鼠标输入。公开的游戏库提供配套配置和为各游戏微调的 Laya 模型权重。也可选择使用托管的 Jev 后端。",
+    "limitations": "本地 Laya 游玩需要 Node.js、Python、可访问的游戏网页和匹配的模型权重，每款游戏通常需要下载数百 MB 或更多。新增游戏需要配置和训练。实时模式取决于所选游戏配置和后端。"
+  },
+  "agent:voyager-minecraft-agent": {
+    "title": "Voyager · Minecraft 自动探索代理",
+    "summary": "让语言模型代理探索私有的 Minecraft 世界并积累可复用的技能。已发布的运行程序可以自行提出探索任务，也可加载已有技能库并完成指定目标。",
+    "codeScope": "采用 MIT 许可的项目包含 Mineflayer 桥接、任务选择与操作逻辑，以及示例技能库。Python 入口可运行操作循环，也可从保存的技能检查点恢复。",
+    "limitations": "项目记录的是 Minecraft Java 1.19 的较早版本配置，需要 Fabric 模组、Python、Node.js 和有权使用兼容模型的 OpenAI API 密钥。运行时会执行模型生成的游戏控制代码。请使用专门的私有世界，并确认文档所列游戏和模型版本。"
+  },
+  "agent:playcanvas-editor-mcp": {
+    "title": "PlayCanvas Editor MCP · 官方浏览器编辑器桥接",
+    "summary": "让编程代理接入 PlayCanvas 编辑器，修改游戏场景、素材和脚本，再通过视口或运行中的游戏查看效果。",
+    "codeScope": "官方 MCP 服务采用 MIT 许可，已发布 npm 包，可连接浏览器编辑器和 MCP 客户端。PlayCanvas 提供 Codex、Claude Code、Cursor 和 Claude Desktop 的接入步骤，并说明了项目、场景和运行时检查工具。",
+    "limitations": "需要 Node.js 22.18 或更新版本，并在浏览器中登录 PlayCanvas。浏览器权限可能拦截本地连接。场景操作需要先打开工程，能执行的操作取决于已连接账号的权限和套餐。"
+  },
+  "agent:codex-cli-client": {
+    "title": "Codex · 命令行与项目工作区",
+    "summary": "在游戏仓库中用 Codex 修改脚本、运行构建和测试。需要操控编辑器时可接入对应的引擎桥接。",
+    "codeScope": "OpenAI 发布了命令行源码和网页游戏工作流，展示如何先定玩法计划，再在浏览器里试玩迭代。可用 AGENTS.md 记录项目的导入、构建和测试命令。CLI 可以调用工作环境里已有的工具。",
+    "limitations": "需要安装 Codex，并使用受支持的账号或凭据登录。引擎 SDK、用于交互检查的浏览器和编辑器专用 MCP 工具需另配。在工作区内审查代码与工程变更。",
+    "engine": "引擎无关 · 终端 / IDE"
+  },
+  "agent:claude-code-client": {
+    "title": "Claude Code · 命令行与编辑器集成",
+    "summary": "用 Claude Code 读取游戏工程、跨文件修改代码，并通过 MCP 连接编辑器工具。",
+    "codeScope": "Anthropic 提供项目指令、命令和 MCP 集成文档。Epic 另有面向 Claude Code 的官方技能插件，可发现并使用 Unreal 编辑器工具。",
+    "limitations": "需要客户端支持的套餐或模型服务。可用的引擎功能和配置取决于 MCP 服务、编辑器版本和工程。可先做一项易撤销的小改动，再交给代理修改场景或素材。",
+    "engine": "引擎无关 · 终端 / IDE / 桌面"
+  },
+  "agent:opencode-editor-client": {
+    "title": "OpenCode · 开源编程客户端",
+    "summary": "自行选择模型服务，并为编程代理配置游戏工程需要的工具。",
+    "codeScope": "官方文档包含本地与远程 MCP 服务、项目配置和代理权限。接入桥接时应参照已安装版本的配置文档。",
+    "limitations": "模型凭据、套餐和工具权限取决于所选配置。V1 和 V2 的 MCP 配置结构不同。编辑器控制、启动游戏和试玩需要连接相应工具。",
+    "engine": "引擎无关 · 终端 / 桌面 / 网页"
+  },
+  "agent:comfyui-official-mcp": {
+    "title": "Comfy MCP · 用代理运行可复用的 ComfyUI 素材工作流",
+    "summary": "让编程代理运行已保存的 ComfyUI 节点图，取回游戏概念图、界面面板或贴图的多种方案。",
+    "codeScope": "本地 Python 服务封装 comfy-cli，可查阅模板和已安装节点，验证并排队执行工作流，再取回生成文件。Comfy Cloud 提供独立的托管 MCP。上游指南说明了 Claude Code、Cursor 的本地配置，以及 Codex 的云端配置。",
+    "limitations": "本地服务处于 Beta 阶段，采用 AGPL-3.0-or-later 或商业许可。本地流程依赖相应模型、节点和算力。合作方 API 节点和托管服务各有凭据和使用条款。"
+  },
+  "agent:meshy-official-mcp": {
+    "title": "Meshy MCP · 生成 3D 道具与准备角色素材",
+    "summary": "通过代理从文字或参考图生成道具，再请求贴图、重拓扑、导出，或为人形角色绑定骨骼。",
+    "codeScope": "Meshy 托管服务提供预览、精修、图生 3D、任务状态与下载。骨骼绑定和动画是独立步骤。采用 MIT 许可的本地 MCP 服务公开工具定义，并能直接把文件下载到运行客户端的机器。",
+    "limitations": "两种方式都在 Meshy 服务器上生成并消耗额度。任意方案的账号可用 OAuth 连接托管服务，功能和下载受方案限制。本地桥接需要付费方案的 API 密钥。导入生成素材前应检查网格、UV 和骨骼兼容性。",
+    "engine": "Meshy · 托管 3D 生成"
+  },
+  "agent:elevencreative-audio-mcp": {
+    "title": "ElevenCreative MCP · 生成游戏音效和对白草稿",
+    "summary": "用代理生成多种界面音、环境提示音或对白版本，并在 Flow 里继续编辑。",
+    "codeScope": "官方 MCP 支持生成语音，并通过 Flow 节点制作音效和音乐。提示词、参考素材和生成结果一起保存在工作区中。厂商文档提供工具清单与连接方式。",
+    "limitations": "连接受工作区权限限制并消耗额度。Claude 目录版支持语音和音效，生成音乐需要完整的自定义连接器。从 Flow 导出选中的音频，在发布前核对方案条款和声音使用权。",
+    "engine": "ElevenCreative · 托管音频生成"
+  },
+  "agent:babylonjs-official-graph-mcp": {
+    "title": "Babylon.js MCP 服务 · 材质、粒子与界面节点图",
+    "summary": "让编程代理制作或修改节点材质、粒子特效或 HUD 节点图，再在对应的 Babylon.js 可视化编辑器里查看效果。",
+    "codeScope": "采用 Apache-2.0 的 npm 包为节点材质、几何、渲染和粒子图、GUI 等编辑器提供专用服务。桥接支持导入、校验与导出节点图，也可把浏览器编辑器接入本机会话，方便目视核查。",
+    "limitations": "每种服务对应特定的节点图。需要从支持 stdio 的客户端启动本地进程，将本次会话地址填入对应编辑器。这套连接面向节点图编辑，独立于 Babylon.js 桌面场景编辑器。",
+    "engine": "Babylon.js · 浏览器节点图编辑器"
+  },
+  "agent:gua-game-ui-playtesting": {
+    "title": "Gua · Godot 与 Unity 游戏界面试玩测试",
+    "summary": "让代理按角色及文字找到「开始」按钮，点击后等待下一个菜单，并把同一检查保留为可重复运行的测试。",
+    "codeScope": "MIT 项目包含运行时适配器、界面语义树、代码测试绑定、截图基线，以及名为 gui-mcp 的 MCP 服务。Unity 适配器可呈现 UI Toolkit、uGUI 和 TextMeshPro 控件。Godot 插件可呈现标准 Control 节点。",
+    "limitations": "需要将相应插件或安装包加入游戏。文档覆盖 Godot 4.7 或 Unity 6000.5 以上的桌面 Mono 运行环境。Unity IL2CPP、IMGUI 和 EditorWindow 自动化不在该包覆盖范围内。远程自动化需在测试构建中主动开启。",
+    "engine": "Godot 4.7 · Unity 6 · 桌面运行时"
+  },
+  "agent:razer-qa-companion-ai": {
+    "title": "Razer QA Companion-AI · 录制试玩与排查缺陷",
+    "summary": "录制一次实际试玩，让视觉 AI 标记可能的游戏缺陷，再查看附有录像片段的报告草稿，辅助分派和排查。",
+    "codeScope": "Windows 端录制工具与网页面板可保存试玩视频、截图和性能指标。视觉 AI 检查录像并起草复现步骤。厂商还提供 Jira 接入文档，以及可选接入游戏事件的 Unreal 示例。",
+    "limitations": "需要 Windows 10 或 11、Razer Game Data Bridge、面板账号及网络连接，用于分析和上传视频。AI 分析录制内容，操作游戏仍由试玩人员完成。报告中的问题需由测试人员复现确认。",
+    "engine": "引擎无关 · Windows 游戏版本"
+  },
+  "agent:google-playground-design-mode": {
+    "title": "Google Playground · 用设计模式制作游戏原型",
+    "summary": "写明镜头视角、玩家操作和获胜条件，核对设计文档，再生成可试玩的版本。",
+    "codeScope": "Google 官方指南介绍如何用对话修改规则，在素材工作室调整精灵和音效，并在浏览器里验证修改。例如，调试平台跳跃游戏时，可以固定关卡布局，每轮只改变跳跃高度，比较落点。",
+    "limitations": "这项实验服务面向受支持地区的成年用户。能试玩游戏的账号未必已有创作权限，生成游戏会消耗额度。草稿需要手动发布。",
+    "engine": "Google Playground · 浏览器"
+  },
+  "agent:astrocade-mcp": {
+    "title": "Astrocade MCP · 用编程智能体编辑和发布游戏",
+    "summary": "在编程助手里打开已有的 Astrocade 项目，修改玩法，再把新版本保存到原账号。",
+    "codeScope": "官方接入指南介绍各客户端的配置和账号授权流程。托管服务支持新建游戏、打开工作室中的已有项目、保存修改和提交发布。",
+    "limitations": "保存修改后仍需单独提交发布。提交前先确认当前账号，并试玩已保存的版本。游戏通过审核后才会出现在公开推荐流中。",
+    "engine": "Astrocade Studio · 网页游戏"
+  },
+  "agent:unity-spark-creation-assistant": {
+    "title": "Unity Spark · 浏览器游戏制作与试玩助手",
+    "summary": "用内置助手把游戏设计简报变成可在浏览器运行的 3D 原型，再在可视化编辑器中持续修改。",
+    "codeScope": "Unity Spark 文档介绍规划和代理模式、场景与素材引用、运行时参数调节和三种试玩模式。引导模式为制作者提供检查清单。自动模式下，助手可以操作游戏，并根据观察结果调整原型。",
+    "limitations": "目前在支持地区面向成年人邀请内测。制作需要支持 WebGPU 的桌面浏览器和获得内测资格的 Unity 账号。助手消耗工作区额度。这套流程在独立的 Spark 工作区内运行。",
+    "engine": "Unity Spark · 浏览器"
+  },
+  "agent:cold-clear-tetris-bot": {
+    "title": "Cold Clear · 俄罗斯方块练习对手",
+    "summary": "与俄罗斯方块机器人进行本地对战。它会搜索方块的落点，操作速度可以调整。",
+    "codeScope": "MPL-2.0 仓库包含搜索算法、独立桌面对战客户端以及 Rust 和 C 接口。alpha5 发布页提供 Windows 可执行文件。",
+    "limitations": "使用独立客户端进行本地练习。v1 项目已归档，发布的 Windows 构建为 alpha 版。从源码构建需要 Rust 和 Cargo。独立客户端无需另装俄罗斯方块游戏。",
+    "engine": "俄罗斯方块规则 · 本地桌面客户端 · Rust"
+  },
+  "agent:choochoo-openttd-opponent": {
+    "title": "ChooChoo · OpenTTD 铁路对手",
+    "summary": "在 OpenTTD 单人游戏中加入一家由电脑经营的运输公司，由它规划并修建铁路网络。",
+    "codeScope": "源码以 Squirrel 编写，包含铁路规划、寻路、铺轨、车站施工和车辆管理模块。BaNaNaS 将 434 版登记为 CC BY-SA 3.0。",
+    "limitations": "434 版要求 OpenTTD 12.0 或更新版本及 Pathfinder.Road 3 库。通过游戏内内容下载器取得插件，然后在 AI 设置中启用该对手。"
+  },
+  "agent:wesnoth-lua-micro-ai-toolkit": {
+    "title": "《韦诺之战》· Lua 与 Micro AI 工具包",
+    "summary": "为《韦诺之战》的本地场景配置电脑阵营的行为，也可以用 Lua 编写自己的逐回合决策。",
+    "codeScope": "游戏内置专用的 Micro AI，以及用 Lua 定义候选行动的接口。所列源码和文档覆盖守卫、撤退与成组移动等行为。",
+    "limitations": "需要安装《韦诺之战》，并查阅对应版本的 AI 接口文档。源码链接指向 1.18 分支。可以给场景配置现成行为，或提供自己的 Lua 决策逻辑。",
+    "engine": "韦诺之战 1.18 · Lua · WML"
+  },
+  "agent:pystk2-supertuxkart-interface": {
+    "title": "PySuperTuxKart2 · 本地赛车控制接口",
+    "summary": "在 Python 中逐步推进本地卡丁车比赛，为车辆输入操作，并读取比赛状态或渲染画面。",
+    "codeScope": "基于 SuperTuxKart 1.4 的 Python 绑定支持比赛配置和分步运行。启用渲染后，可读取彩色图像、深度和实例标签。快速入门演示了与内置赛车对手同场比赛。",
+    "limitations": "需要为受控赛车提供自己的 Python 驾驶逻辑。0.7.4 提供适用于部分 Linux、Windows 和 macOS 环境的 CPython 3.10–3.14 安装包。游戏素材下载后保存在缓存中，渲染需要相应的图形环境。"
+  },
+  "agent:bottled-ai-slay-the-spire": {
+    "title": "Bottled AI ·《杀戮尖塔》单机游玩机器人",
+    "summary": "观看规则驱动的机器人运行一局本地《杀戮尖塔》，由它选牌、升级、处理战斗和事件。",
+    "codeScope": "MIT 项目包含命令行机器人与可配置的策略，包括选取奖励的优先级和处理事件的条件规则。Communication Mod 将 Python 进程接入正在运行的游戏。",
+    "limitations": "作者提供了 Windows 和 macOS 上《杀戮尖塔》初代的配置说明，需要 Python 3.11.8 或更新版本，以及 BaseMod、StSLib、ModTheSpire 和 Communication Mod。表现会随角色和策略而变化。",
+    "engine": "杀戮尖塔 · Communication Mod · Python"
+  },
+  "agent:celestetas-local-input-toolkit": {
+    "title": "CelesteTAS ·《蔚蓝》本地输入回放与搜索",
+    "summary": "逐帧编写并回放《蔚蓝》的移动输入。Studio 工具可以搜索抵达附近目标位置的操作，或优化一段移动。",
+    "codeScope": "Everest 模组会执行可编辑的输入脚本。Celeste Studio 提供 Radeline Simulator 搜索输入组合，以及使用遗传算法优化移动的 Featherline。",
+    "limitations": "需要《蔚蓝》桌面版及 Everest 模组加载器。搜索功能适用于单个动作片段。较长的游玩流程需要输入脚本，并使用版本匹配的模组和 Studio。",
+    "engine": "蔚蓝 · Everest 模组加载器 · Celeste Studio"
+  },
+  "agent:nneonneo-2048-expectimax-agent": {
+    "title": "2048 AI · 离线 Expectimax 游玩代理",
+    "summary": "在本地终端观看 Expectimax 代理自动玩 2048。它会搜索后续操作及随机生成新方块的可能结果。",
+    "codeScope": "C++ 源码包含紧凑位棋盘、启发式评分和可自动游玩的终端程序。README 给出源码编译方式和独立终端入口。",
+    "limitations": "需要 C++ 工具链构建。独立模式在本地运行，无需准备额外的游戏文件或模型凭据。仓库另提供有独立兼容要求的浏览器接入方式。",
+    "engine": "2048 · 终端游戏 · C++"
+  },
+  "agent:df-ai-dwarf-fortress-agent": {
+    "title": "df-ai ·《矮人要塞》经典版定居点代理",
+    "summary": "观看专家系统经营一座新开局的《矮人要塞》，由它决定建设、劳作分配、耕种和储备品管理。",
+    "codeScope": "原生 DFHack 插件结合规则和蓝图控制要塞。0.47.05-r1 发布页提供多平台二进制文件和所需的蓝图资源。",
+    "limitations": "需要旧版 Dwarf Fortress Classic 0.47.05、DFHack 0.47.05-r1 和对应的 df-ai 资源。使用新开局或从 df-ai 生成的存档继续。现行 Steam 版使用不同的游戏版本。",
+    "engine": "矮人要塞经典版 0.47.05 · DFHack · C++"
+  },
+  "agent:cline-game-project-client": {
+    "title": "Cline · 编辑器检查点与 MCP",
+    "summary": "用 Cline 修改玩法代码、运行项目命令，并连接本地或托管的 MCP 桥接。编辑器检查点可用于比对和恢复迭代中的文件改动。",
+    "engine": "引擎无关 · IDE / 终端 / 桌面",
+    "codeScope": "开源仓库包含客户端实现。文档介绍本地 stdio 和远程 Streamable HTTP MCP，分别说明了命令行和受支持 IDE 扩展的配置路径。",
+    "limitations": "需配置模型服务及工程使用的引擎工具链。检查点支持取决于所选客户端。操作引擎编辑器需要兼容的桥接与相应插件。"
+  },
+  "agent:aider-game-project-client": {
+    "title": "Aider · 通过 Git 迭代游戏代码",
+    "summary": "在本地 Git 仓库中使用模型辅助编辑与自动提交，并调用工程已有的检查、构建或测试命令。",
+    "engine": "引擎无关 · 终端 / Git",
+    "codeScope": "Aider 提供 Python CLI 源码及构建、测试反馈配置。官方示例对话分别展示了修改一个 JavaScript 游戏和创建一个小型 Pygame 工程。",
+    "limitations": "需要配置受支持的本地模型或服务商凭据，并安装游戏的依赖。公开示例覆盖代码编辑，图形化场景修改和交互式试玩需另配工具。"
+  },
+  "agent:kimi-code-cli-game-project-client": {
+    "title": "Kimi Code CLI · 终端工具与项目级 MCP",
+    "summary": "修改游戏脚本、运行引擎的命令行工具，并为当前游戏仓库配置 MCP 服务。",
+    "engine": "引擎无关 · 终端 / VS Code",
+    "codeScope": "月之暗面开源了 TypeScript 客户端，并提供本地 stdio 和远程 HTTP MCP 文档。项目级服务器通过 .kimi-code/mcp.json 配置，需要信任工作区。",
+    "limitations": "使用现行 Kimi Code CLI 与受支持的账号登录或模型服务。旧版 Kimi CLI 仓库已归档。引擎程序与桥接需要另装，Windows 命令行需按文档配置 Git Bash。"
+  },
+  "agent:construct3-folder-mcp": {
+    "title": "Construct 3 MCP · 从项目文件夹编辑事件表和布局",
+    "summary": "将 Construct 3 项目文件夹交给代理，添加布局、更新事件表、摆放对象并检查结果。",
+    "codeScope": "这个采用 MIT 许可的社区服务保留 Construct 的对象 ID 与项目引用关系，支持写入对象、事件表、布局和实例，备份改动的文件，并将文件夹打包为 .c3p。",
+    "limitations": "需用 Node.js 18 或以上版本从源码构建。编辑目标必须是包含 project.c3proj 的目录。代理编辑前，在 Construct 中关闭项目，完成后再重新打开，避免编辑器把内存中的旧内容写回。可选的浏览器运行时工具需要 Node.js 22 或以上版本。"
+  },
+  "agent:bevy-brp-agent-mcp": {
+    "title": "Bevy BRP MCP · 查看和修改运行中的游戏实体",
+    "summary": "通过代理启动 Bevy 应用，检查或修改运行时实体组件、资源和场景层级。",
+    "codeScope": "项目采用 MIT 或 Apache-2.0 双许可，通过 Bevy Remote Protocol 查找实体、添加或修改支持反射的组件、调整父子关系并跟踪运行时变化。已发布的 crate 提供 Bevy 0.16 至 0.20 的适配版本表。",
+    "limitations": "按项目的 Bevy 版本选择适配器。游戏需要启用 bevy_remote 功能和远程协议插件。实体修改作用于当前运行会话。截图和模拟输入需要另外集成 bevy_brp_extras。"
+  },
+  "agent:redseb-rpg-maker-mz-mcp": {
+    "title": "RPG Maker MZ MCP · 编辑地图、事件和数据库",
+    "summary": "让代理修改 MZ 项目，添加 NPC 事件与对白、检查地块通行性，或更新 RPG 战斗数据。",
+    "codeScope": "采用 MIT 许可的服务按 MZ 项目格式编辑地图树、事件页、地块集和数据库。提供 npm 包，以及附带制作技能的 Claude Code 插件。发布页提供 Claude Desktop 安装包。",
+    "limitations": "需要包含 game.rmmzproject 和 data/System.json 的 RPG Maker MZ 项目目录。服务修改磁盘文件，应在编辑器里核对结果，批量修改使用项目副本。此处的工具格式针对 MZ。"
+  },
+  "agent:renforge-renpy-editor-mcp": {
+    "title": "RenForge · 实时调整 Ren'Py 界面并修改脚本",
+    "summary": "检查运行中的视觉小说对白与界面控件，预览布局变更后再写回 Ren'Py 脚本。",
+    "codeScope": "MIT 发布包包含本地 MCP 服务、命令行工具、网页面板和演示项目。Live Editor 支持查看位置、在写入受支持的 .rpy 源码前预览画面、启动游戏及保存截图。",
+    "limitations": "RenForge 处于 Alpha 阶段。文档中的启动方式需要 Python 3.11 以上和 uv。实时功能依赖 Ren'Py SDK，工具可以查找或下载。部分目标在 Live Editor 中只读，自定义界面代码可能需要手动调整。"
+  },
+  "agent:estella-official-editor-mcp": {
+    "title": "Estella Editor MCP · 在编辑器里搭建场景与修改组件",
+    "summary": "连接代理与 Estella 桌面编辑器，搭建场景、修改实体组件，并在游玩模式里查看结果。",
+    "codeScope": "编辑器的 MCP 可执行与可视化界面相同的操作，包括创建场景和实体、修改组件、组合预制体、运行游玩模式、截图和导出构建。Claude Code 与 Cursor 可通过编辑器设置连接，Codex 与 Windsurf 支持手动配置。",
+    "limitations": "文档提供 Windows 与 macOS 的桌面编辑器安装路径。会话默认只读，可在编辑器里授予修改权限。运行时、SDK 和 CLI 采用 Apache-2.0。桌面编辑器是独立的免费程序，源码未公开。"
+  },
+  "agent:charon-game-data-mcp": {
+    "title": "Charon MCP · 按数据结构编辑任务、道具与对白",
+    "summary": "让代理按游戏数据结构编辑任务、道具数值或本地化对白，并由数据生成带类型的代码。",
+    "codeScope": "离线 CLI 的 MCP 能查看数据结构，查询和更新文档，导入和导出数据，对比版本，并为 C#、Unreal C++、TypeScript 等目标生成类型。Charon 提供可选的 Unity 和 Unreal 集成。",
+    "limitations": "文档里的一步启动需要 .NET SDK 10 以上版本。本地文件不需要 API 密钥，远程数据需要服务凭据。离线 CLI 可免费使用。代理操作的是 Charon 管理的游戏数据，并不直接修改引擎里的可视化场景。"
+  },
+  "agent:gbs-toolkit-project-mcp": {
+    "title": "GB Studio Toolkit MCP · 编辑角色和场景并构建 ROM",
+    "summary": "让代理创建场景、编写角色交互、检查对白宽度，并将 GB Studio 项目构建为 Game Boy ROM。",
+    "codeScope": "MIT npm 包以结构化方式修改 GB Studio 4.x 的角色、场景、触发器及事件。它可按默认字体列宽校验对白，并调用 GB Studio CLI。开发者提供可玩的 ROM 示例。",
+    "limitations": "编辑需要 GB Studio 4.x 项目和 Node/npm。构建 ROM 需要 GB Studio CLI。可选的模拟器工具需要项目提供的链接 libmGBA 的运行器。其他二进制素材通常在 GB Studio 界面中导入。"
+  },
+  "agent:cryengine-sandbox-community-mcp": {
+    "title": "CRYENGINE Sandbox MCP · 通过本地代理编辑地形与关卡",
+    "summary": "在 Sandbox 编辑器中用代理检查打开的 CRYENGINE 关卡，修改地形、植被或已摆放的对象。",
+    "codeScope": "这项 MIT 社区项目组合了 Python MCP 服务与 C++ Sandbox 插件，支持关卡编辑、编辑器视口截图，以及对材质、流程图和动画等项目数据做校验。",
+    "limitations": "仅支持 Windows。文档要求具有 CRYENGINE 5.7.1 源码访问权限，并使用仓库提供的构建补丁编译 Sandbox 插件。作者验证过本机编译的编辑器，未经修改的 Launcher 版本尚未验证。本地桥接无认证。"
+  },
+  "agent:roblox-build-mobile-assistant": {
+    "title": "Roblox Build · 在手机对话中制作和迭代小游戏",
+    "summary": "在 Roblox 手机应用里描述一个小型 2D 或 2.5D 游戏，试玩生成的初版，再在对话里提出具体修改。",
+    "codeScope": "官方指南说明生成、修改、私有试玩链接与发布流程。Build 在自己的手机工作流里组合游戏规则、人物、场景、声音和成就。",
+    "limitations": "仅在部分地区向符合条件的 Roblox 账号逐步开放，需要完成年龄验证。当前开放地区以产品页为准。提示词次数有限，额外次数可能消耗 Robux。在 Roblox Studio 中编辑 Build 游戏，会将该版本永久转为标准 Studio 游戏。"
+  },
+  "agent:nobodywho-godot-npc-runtime": {
+    "title": "NobodyWho · Godot 本地 NPC",
+    "summary": "在玩家设备上运行 NPC 对话，并让角色通过指定函数执行 Godot 游戏中的操作。",
+    "codeScope": "开源 GDExtension 将 GDScript 接到本地模型推理和流式对话。文档也介绍如何将 GDScript 函数注册为带结构化参数的工具。",
+    "limitations": "当前快速入门要求 Godot 4.6 或更高版本。发布包支持 Windows、macOS、Linux 和受支持的 64 位 Android 架构。需提供兼容模型权重并核对许可。首次使用时下载模型需要联网，下载后可离线游玩。"
+  },
+  "agent:llmunity-local-npc-runtime": {
+    "title": "LLMUnity · 本地 NPC 对话与游戏知识",
+    "summary": "让 Unity NPC 在本地进行对话，并从游戏世界中检索相关知识。可从角色示例场景或侦探游戏示例开始。",
+    "codeScope": "Unity 包包含 LLMAgent 组件、通过 LlamaLib 运行的本地推理、角色知识检索，以及对话、结构化响应和多角色的示例场景。",
+    "limitations": "本地运行需要兼容的 GGUF 模型，以及目标设备上足够的内存与存储。模型权重适用各自许可。第 3 版将 LLMCharacter 改名为 LLMAgent，并更改了脚本 API。也可单独配置远程推理。"
+  },
+  "agent:convai-unity-npc-sdk": {
+    "title": "Convai Unity SDK · NPC 语音与游戏动作",
+    "summary": "为 Unity 场景添加实时 NPC 语音对话，并将角色动作、视线和动画接入游戏。",
+    "engine": "Unity · Convai SDK 4.6 · 托管 NPC 服务",
+    "codeScope": "发布者提供 Unity 安装包，并记录了管理器、NPC 与玩家组件的接入。文档涵盖对话会话、动作执行组件和各平台的部署说明。",
+    "limitations": "需要 Convai 账号、网络以及受支持的 Unity 工程和目标平台。开发时可用本地 API 密钥模式，发行构建时应使用短效 Auth Token 模式。可用功能随平台而异。"
+  },
+  "agent:scenario-game-art-mcp": {
+    "title": "Scenario MCP · 在项目内批量制作风格一致的素材",
+    "summary": "先做一个道具图标，再估算同风格变体的花费，把选中的方案批量生成到共用美术项目。",
+    "codeScope": "托管 MCP 支持选模型、查看参数、估算花费、异步生成和管理项目素材。Scenario 提供客户端 Skill，并演示如何从一张图标派生多种变体。",
+    "limitations": "生成作业消耗选定项目的额度。OAuth 遵循用户获得的权限，API 密钥需要有运行模型的权限。某些模型先返回任务 ID，需要另行查询结果。"
+  },
+  "agent:retro-diffusion-pixel-art-mcp": {
+    "title": "Retro Diffusion MCP · 像素动画精灵表与图块",
+    "summary": "生成对齐像素网格的精灵、无缝图块和 PNG 动画精灵表，付费生成前可免费估算花费。",
+    "codeScope": "远程 MCP 提供不同精灵、动作和图块样式，支持像素网格修复与花费估算。API 文档说明各样式支持的精灵表输出、参考图、调色板控制和素材数据。",
+    "limitations": "托管服务需要 Retro Diffusion API 密钥，生成消耗预付余额或套餐额度。输入与导出选项随样式而变，导入精灵表前应检查帧顺序、配色和透明边缘。"
+  },
+  "agent:tripo-studio-mcp": {
+    "title": "Tripo Studio MCP · 低模道具、绑定及 FBX 导出",
+    "summary": "生成并贴图一个低模道具，导出 FBX。兼容的角色可再分别执行绑定和动画任务。",
+    "codeScope": "Studio MCP 文档涵盖文生和图生 3D、贴图、网格处理、绑定、动画和导出。指南展示了 FBX 道具工作流，并说明如何从已连接的代理取回文件。",
+    "limitations": "面向 Tripo Studio 个人账号，具体功能取决于套餐。任务使用 Studio 额度，网页的免费试用次数和免费重试不适用于 MCP。结果需经代理取回，不会自动出现在 Studio 网页素材库。"
+  },
+  "agent:sloyd-asset-mcp": {
+    "title": "Sloyd MCP · 拆分 GLB 道具与生成天空盒",
+    "summary": "把有纹理的 GLB 道具拆成可分别移动的部件，或生成由全景图和六张立方体贴图组成的天空盒。",
+    "codeScope": "托管 MCP 封装 Sloyd API 的模型生成、重新贴图、网格拆分和天空盒功能。生成与编辑先返回任务 ID，查询完成的任务可取得文件链接。3D 输出为 GLB，天空盒输出为全景图及立方体贴图。",
+    "limitations": "生成需要预付费 API 额度和 Sloyd 控制台发放的客户端 ID 与密钥。仅支持 OAuth 连接器的客户端不在文档范围内。拆分网格可为编辑或动画准备独立部件。"
+  },
+  "agent:preponderous-playtester": {
+    "title": "Playtester · 并行测试 Linux 游戏与复现冒烟检查",
+    "summary": "让多个测试会话运行本地构建，将观察结果汇总成报告，并把有固定步骤的冒烟检查保留在 CI 中。",
+    "codeScope": "这个 MIT 工具附带小型演示游戏、由配置驱动的命令行、Claude Code 协调 Skill 和可复现的冒烟测试。会话可以只用截图，也可接入可选的状态和事件探针。协调器可汇总各会话的结构化报告。",
+    "limitations": "标准虚拟显示路径要求 Linux 或 WSL2、Python 3.8 以上、Xvfb、xdotool 和 ImageMagick。为已有游戏准备启动与输入配置。项目还单独提供一套实验性自动化框架，其中决策引擎仍是模拟实现。"
+  },
+  "agent:modl-visual-game-qa": {
+    "title": "modl.ai · 面向游戏构建的托管视觉测试",
+    "summary": "上传游戏构建，指定完成新手教程等测试任务，再审阅带录屏和日志的质量报告。",
+    "codeScope": "当前托管服务从上传的构建读屏，借助视觉模型和 OCR 识别游戏状态并模拟输入，无需在游戏中嵌入 SDK。运行目标用自然语言描述，服务会录制视频、日志和性能数据以供排查。",
+    "limitations": "需要联系厂商预约演示并开通。厂商列出 Android 和桌面平台支持，iOS 仍在开发，对强时序要求的游戏支持有限。提交已确认缺陷前，应在待测构建中核对报告。"
+  },
+  "agent:rosebud-game-publishing-mcp": {
+    "title": "Rosebud MCP · 发布可编辑的浏览器游戏",
+    "summary": "从代理发布浏览器游戏，取得未公开列出的试玩链接和可在 Rosebud 中继续编辑的项目。",
+    "codeScope": "连接器支持发布 HTML、JavaScript、CSS 和 JSON，并引用 Rosebud 素材库。发布后返回试玩与编辑链接。ChatGPT 和 Codex 还能在设置花费上限后生成素材。",
+    "limitations": "需要 Rosebud 账号并通过 OAuth 登录。连接器发布的游戏不会列入公开目录，但持链接者可试玩。读取已有源码需要支持下载代码的套餐。连接器的素材生成支持 ChatGPT 和 Codex，Claude 和 Claude Code 发布或编辑时使用提供的素材或素材库。"
+  },
+  "agent:google-ai-studio-turn-based-game-codelab": {
+    "title": "Google AI Studio · 制作并部署回合制网页游戏",
+    "summary": "制作带对局链接和行动历史的回合制原型，测试登录和游戏状态，也可部署到 Cloud Run。",
+    "codeScope": "Google 官方实操课展示了 AI Studio Build 模式如何生成网页前端与 Firestore 事件历史，连接 Firebase Authentication，用多个浏览器会话测试并发布到 Cloud Run。课程包括检查生成的 Firestore 规则和清理资源的步骤。",
+    "limitations": "需要具备 AI Studio Build 模式和 Firebase 访问权限的 Google 账号。受管理的 Workspace 策略可能禁用集成。Starter 部署受账号和地区限制，标准 Cloud Run 部署可能需要开通结算并产生费用。"
+  },
+  "agent:robocode-tank-royale-bot-toolkit": {
+    "title": "Robocode Tank Royale · 本地坦克机器人套件",
+    "summary": "用附带的示例坦克开启本地对战，或编写机器人，读取竞技场事件并决定移动、瞄准等操作。",
+    "codeScope": "项目发布了图形界面、比赛服务器、机器人接口和示例包。入门文档演示如何在界面中加载示例机器人并开始本地对局。",
+    "limitations": "安装图形界面和兼容版本的 Java 运行时，再选用匹配的示例包，并安装相应语言的运行环境。自定义坦克行为需要用代码实现。"
+  },
+  "agent:battlecode-2026-bot-scaffold": {
+    "title": "Battlecode 2026 · 本地策略机器人模板",
+    "summary": "用随附的示例机器人运行一场 MIT Battlecode 2026 策略对局，再换成自己的决策代码。",
+    "codeScope": "官方模板提供示例选手、对局配置、运行器和回放客户端接入。引擎仓库同时说明了 Java 游玩方式和可用的 Python 入口。",
+    "limitations": "使用 Battlecode 2026 对应模板和兼容的 JDK。Gradle 会获取引擎依赖。Python 接口限定可用库，机器人需要遵循 2026 年的规则和接口。"
+  },
+  "agent:pyboy-game-boy-control-api": {
+    "title": "PyBoy · Game Boy 游玩控制接口",
+    "summary": "用 Python 操作 Game Boy 和 Game Boy Color 游戏。发送虚拟按键、推进模拟器帧数，并读取画面或游戏状态。",
+    "codeScope": "已发布的模拟器提供逐帧控制、屏幕缓冲区、即时存读档，并为部分游戏封装了 Python 接口。官方文档包含可运行的输入示例。",
+    "limitations": "使用有权使用的兼容 ROM，例如自制游戏。PyBoy 2.9.0 要求 Python 3.9 或更新版本。游玩策略由 Python 脚本提供，一些游戏的状态读取需要自行封装。"
+  },
+  "agent:bizhawk-lua-console-control": {
+    "title": "BizHawk · 主机游戏 Lua 控制接口",
+    "summary": "在 BizHawk 中运行 Lua 脚本，读取本地模拟游戏的状态、发送手柄输入，并逐帧推进。",
+    "codeScope": "桌面模拟器支持多种主机核心，并提供 Lua 控制台。官方接口列出手柄状态、逐帧推进、即时存档和游戏状态读取等功能。",
+    "limitations": "2.11.1 提供 Windows 与 Linux x64 构建。需自行准备有权使用的兼容游戏镜像，以及模拟核心所需的固件。手柄名称和内存布局取决于游戏和核心，策略脚本需要分别适配。"
+  },
+  "agent:brood-war-bwapi-native-toolkit": {
+    "title": "BWAPI ·《星际争霸：母巢之战》原生机器人 SDK",
+    "summary": "编写 C++ 机器人，读取本地《母巢之战》对局，并通过原生游戏接口控制单位。",
+    "codeScope": "BWAPI 提供 Windows 发布包和示例 AI 模块。接口可读取单位和对局状态，并由机器人下达游戏内指令。",
+    "limitations": "需要有权使用的 Windows 原版《母巢之战》1.16.1 及匹配的 BWAPI 构建。示例是编写本地机器人的起点。重制版和《星际争霸 II》使用不同的游戏版本及接口。"
+  },
+  "agent:openra-red-alert-skirmish-ai": {
+    "title": "OpenRA ·《红色警戒》遭遇战电脑对手",
+    "summary": "在本地《红色警戒》遭遇战中与电脑对手交战。它会建造基地、生产和控制单位，并派部队进攻。",
+    "codeScope": "社区维护的 GPL 引擎内置多种遭遇战 AI 配置，包含建造、生产与小队行动模块。源码链接指向公开稳定版本的《红色警戒》规则。",
+    "limitations": "使用 OpenRA 的《红色警戒》发行版，并按首次启动流程取得经典游戏素材，或提供原版介质中的兼容文件。对手在 OpenRA 的重实现中运行。"
+  },
+  "agent:edax-reversi-local-opponent": {
+    "title": "Edax · 本地黑白棋对手",
+    "summary": "在本地与搜索引擎下黑白棋，也可以在命令行分析局面或求解残局。",
+    "codeScope": "Edax 实现了多线程搜索和局面评估。上游 4.7 版公开了 Linux、Windows 原生安装包和源码归档。",
+    "limitations": "选择适合平台的二进制文件，或从源码构建，并准备项目随附或说明的评估数据。可在本地命令行下棋，图形棋盘由独立客户端提供。"
+  },
+  "agent:rlbot-v5-local-rocket-league-sdk": {
+    "title": "RLBot v5 ·《火箭联盟》离线机器人接口",
+    "summary": "通过 RLBot 获取对局状态并发送手柄数据，在本地《火箭联盟》比赛中运行并开发自己的机器人。",
+    "codeScope": "项目发布了与游戏通信的服务端，以及机器人配置和对局配置文档。v5 提供多种语言的入门客户端。",
+    "limitations": "需要兼容的 PC 版《火箭联盟》及相配的 RLBot v5 工具。v5 官方指南将这条版本线标为测试版，并提供 Windows 安装入口。此接口用于离线机器人对战。"
+  },
+  "agent:nvidia-nitrogen-gamepad-agent": {
+    "title": "NitroGen · 视觉驱动的 PC 手柄游玩代理",
+    "summary": "运行预训练视觉代理，读取游戏画面，并在支持的 Windows 游戏中发送手柄操作。",
+    "codeScope": "NVIDIA 发布了 ng.pt 权重。公开的推理仓库提供模型服务和 Windows 客户端，由客户端采集画面并应用模型给出的手柄操作。",
+    "limitations": "使用有权运行的 Windows 游戏，优先选择为手柄设计的作品。上游在 Windows 11 和 Python 3.12 或更新版本上测试，推理也可在 Linux 运行。权重采用 NVIDIA 非商业许可证，实际表现随游戏而异。"
+  },
+  "agent:openai-vpt-minecraft-agent": {
+    "title": "OpenAI VPT ·《我的世界》预训练生存代理",
+    "summary": "通过 MineRL 在本地《我的世界》生存世界中观看预训练视觉代理采集资源并执行操作。",
+    "codeScope": "公开 VPT 仓库提供带游戏窗口的运行脚本，以及多套可下载的模型配置和权重。策略根据游戏画面生成玩家动作。",
+    "limitations": "需要与《我的世界》Java 版 1.16.5 兼容的 MineRL 1.x 环境和运行依赖。原始 PyTorch 1.9 配置早于 Python 3.10。发布方指出，改用较新的 PyTorch 软件包可能改变模型表现。"
+  },
+  "agent:openai-game-playtest": {
+    "title": "Game Studio · 浏览器游戏试玩测试",
+    "summary": "从首次操作一直测到暂停、失败和重开。对照截图，排查界面遮挡和打开菜单后镜头仍在移动的问题。",
+    "codeScope": "Codex 的 game-playtest 技能将浏览器操作与 Game Studio 的桌面和移动端清单结合，检查焦点切换、指针锁定、视口变化和 3D 碰撞体对齐。",
+    "limitations": "先启动可玩的网页版。自动化测试需要 Playwright 或同类工具。遇到难以稳定复现的场景，可手动重复操作并保存故障截图。"
+  },
+  "agent:gamedev-npc-decisions": {
+    "title": "NPC 决策 · 行为树与效用 AI",
+    "summary": "排查 NPC 每帧重启动作或反复改变决定的原因。用测试验证更高优先级任务出现时，正在执行的动作能否正确中断。",
+    "codeScope": "ai-behavior-trees-utility-ai 技能覆盖黑板数据、任务中断与效用曲线。C# 示例统计节点执行和重置次数，帮助定位一直无法完成的动作。",
+    "limitations": "安装时保留配套参考文件。示例需适配项目的测试框架与更新频率，寻路和感知由其他系统提供。"
+  },
+  "agent:wyrd-interactive-fiction": {
+    "title": "Wyrd AI · 自然语言冒险游戏",
+    "summary": "让玩家自由输入指令，由剧情图决定结果。模型可以匹配当前允许的动作，也可以只作回应，保持场景不变。",
+    "codeScope": "Codex 的 interactive-fiction-studio 技能配有 Python 工程生成器和浏览器播放器。作者定义的动作控制物品栏、状态标记与场景切换，可选配插图和音频。",
+    "limitations": "保留配套脚本和浏览器运行时。自然语言交互需要 Python 3.10 或更高版本和 OpenAI API 密钥，当前场景与对话记录会发送给模型。生成配音或音乐需另有 ElevenLabs 权限。"
+  },
+  "agent:nice-wolf-unity-npc-behavior": {
+    "title": "在 Unity 中实现 NPC 感知与决策",
+    "summary": "让守卫和平民共用一套感知逻辑，再根据角色身份决定各自看到玩家后的行动。",
+    "codeScope": "C# 示例将感知、决策和执行分开。球形范围查询复用缓冲区，通过图层掩码区分目标与障碍物。",
+    "limitations": "面向 Unity 6.3 LTS，依赖同仓库的物理查询、状态机和游戏架构指南。需要按场景配置图层和缓冲区容量，并在角色密集处检查漏检情况。"
+  },
+  "agent:divergent-godot-navigation": {
+    "title": "Godot NPC 寻路与脱困",
+    "summary": "排查 NPC 在导航地图就绪前出发、接近目标时抖动或遇到移动障碍后卡住的问题。",
+    "codeScope": "技能文件介绍 NavigationAgent2D 和 NavigationAgent3D，并按问题指向卡住检测、动态烘焙和避障的配套 GDScript 示例。",
+    "limitations": "仓库面向 Godot 4.7 及以上版本，按单项技能提供安装说明。需要兼容的技能客户端并保留脚本目录。部分示例使用 2D 接口，应用到 3D 时要核对节点、碰撞尺寸和烘焙后的导航地图。"
+  },
+  "agent:kaggle-openspiel-games": {
+    "title": "Kaggle · OpenSpiel 对战环境",
+    "summary": "把游戏接入 AI 对战环境，映射观测与合法动作，让随机智能体跑完一局，再逐回合检查状态变化。",
+    "codeScope": "onboard-open-spiel-game 指南涵盖 GAMES_LIST 注册、可选适配层和自定义 Python 游戏。配套解释器展示了 Kaggle 如何通过统一接口运行多款游戏。",
+    "limitations": "需要 Kaggle Environments 源码及 OpenSpiel 依赖。说明按该仓库目录编写，要求技能文件包含头部元数据的客户端可能需要手动打开文件。"
+  },
+  "agent:openai-phaser-2d": {
+    "title": "Game Studio · Phaser 2D 玩法开发",
+    "summary": "让输入先改变游戏状态，再由 Phaser 场景更新精灵、相机和 HUD。适合搭建能反复重开的 2D 原型。",
+    "codeScope": "phaser-2d-game 技能及配套架构说明将玩法规则、输入映射、场景切换和资产清单分开管理，重置游戏状态时可以保留界面。",
+    "limitations": "使用 Codex 的 Game Studio 插件和 Phaser、TypeScript、Vite 开发环境。需自行准备项目依赖与美术素材，并在浏览器中检查输入和精灵动画时序。"
+  },
+  "agent:openai-three-webgl": {
+    "title": "Game Studio · Three.js 游戏运行时",
+    "summary": "把 GLB 场景、可控相机和物理世界接起来。将模拟与渲染分开，便于用同一组输入复查玩法。",
+    "codeScope": "three-webgl-game 技能涵盖资源加载、渲染循环和 WebGL 诊断。配套架构说明区分 Three.js 场景对象与 Rapier 的刚体、碰撞体。",
+    "limitations": "适合直接控制渲染循环的 TypeScript 或 Vite 项目。需要物理模拟时另装 Rapier。由 React 管理的场景可选用 React Three Fiber 技能。"
+  },
+  "agent:pxl-pixel-art-skill": {
+    "title": "pxl · 可编辑的像素精灵与地图瓦片",
+    "summary": "用 JavaScript 描述精灵、瓦片和配色变体，在本地渲染，再对照放大预览逐像素修正。",
+    "codeScope": "pxl-pixel-art 技能配合 .px.js 文件与仓库自带的命令行工具使用，支持只构建指定素材、按坐标查看字符预览和在浏览器中实时预览。项目可导出 PNG、附带 JSON 的精灵图集和动画 GIF。",
+    "limitations": "需要 Node.js 22.18 或更高版本。使用 Codex 或 Cursor 时应指明技能文件和命令行工具的位置。仅运行可信的美术脚本，导入和碰撞设置需在目标引擎中完成。"
+  },
+  "agent:gamedev-procedural-levels": {
+    "title": "程序化关卡 · 随机种子与可达性",
+    "summary": "用随机种子生成地牢，检查入口能否到达出口。修改生成器后，可用原来的种子复查出错的布局。",
+    "codeScope": "procedural-gen 技能用 Python 演示房间、走廊、洞穴与波函数坍缩算法。配套检查覆盖地图连通性，并比较不同进程生成的地图摘要。",
+    "limitations": "共享种子时需固定随机数生成算法。网格连通后，还要在游戏中验证角色尺寸、门锁和移动规则对通行的影响。"
+  },
+  "agent:yuki-game-balance": {
+    "title": "数值平衡 · 游戏经济与成长",
+    "summary": "估算玩家需要多久才能买到一次升级。改变奖励频率和价格，对比不同玩法下的等待时间。",
+    "codeScope": "game-balance-analysis 技能引导智能体建立模型、批量扫描参数并对比调整方案。配套说明区分了快速计算和可重复运行的模拟。",
+    "limitations": "需要提供现行规则、调整目标与玩家行为假设，由智能体据此建立模型。改动数值前，应先用试玩或实测数据核对预测。"
+  },
+  "agent:gamedev-dialogue-systems": {
+    "title": "NPC 对话 · 分支与条件",
+    "summary": "逐条追踪剧情分支，找出没有目标的跳转，以及变量变化后意外消失的对话选项。",
+    "codeScope": "dialogue-systems 技能对照 Ink 与 Yarn Spinner 的条件写法，另用 Python 演示 JSON 对话图的变量更新、台词编号、本地化与图结构校验。",
+    "limitations": "选择适合项目的运行时并保留对应参考文件。需要自备剧情文本与游戏界面，并使用已有存档验证不同分支。"
+  },
+  "agent:openai-sprite-pipeline": {
+    "title": "Game Studio · 精灵动画对齐",
+    "summary": "以确认过的角色姿势为基准制作整条动画，统一各帧的脚底位置和比例，减少原地播放时的抖动。",
+    "codeScope": "sprite-pipeline 技能配有生成编辑画布、处理横向帧序列和制作预览表的 Python 脚本。对齐脚本使用统一缩放比例和底部中心锚点。",
+    "limitations": "保留 Game Studio 的配套脚本。对齐需要 Python 和 Pillow，生成新帧还需要图像工具。交付前应在游戏内检查循环衔接。"
+  },
+  "agent:tripo-game-asset-skill": {
+    "title": "Tripo · 按面数预算制作三维游戏资产",
+    "summary": "为移动端道具和桌面端模型选择网格拓扑与面数上限，并为动画角色安排绑定检查。",
+    "codeScope": "tripo-game-asset 技能依赖 tripo-3d，比较移动端、桌面端和角色动画预设，说明纹理选项、骨骼绑定检查及动作重定向流程。",
+    "limitations": "需要 DeepSeek Harness、命令行执行权限、最新版 tripo-cli 和对应地区的 Tripo 账号。生成会消耗点数，提交前应确认任务计划，导出后在目标引擎中检查网格。"
+  },
+  "agent:elevenlabs-sound-effects-skill": {
+    "title": "ElevenLabs · 游戏音效与环境声",
+    "summary": "用文字生成短促的界面提示音或循环环境声，并调整声音与描述的贴合程度。",
+    "codeScope": "sound-effects 技能提供 Python、JavaScript 和命令行调用示例，涵盖时长、循环、提示词影响程度及接口错误处理。",
+    "limitations": "需要联网、ElevenLabs API 密钥和兼容 Agent Skills 的客户端。接入游戏前仍需试听循环接缝并检查音量。"
+  },
+  "agent:yuki-game-design-review": {
+    "title": "玩法评审 · 玩家选择",
+    "summary": "把对玩法或谜题的疑问变成能验证的问题。找出影响体验的关键选择，明确一次短试玩要观察什么。",
+    "codeScope": "game-design-review 技能可直接评审概念、设计文档、原型或试玩记录，要求列出证据、取舍及下一轮修改前可做的小实验。",
+    "limitations": "需提供具体的设计决策和预期体验。对玩家反应的预测要通过实际观察验证。"
+  },
+  "agent:openai-game-ui": {
+    "title": "Game Studio · HUD 与菜单设计",
+    "summary": "判断哪些信息需要常驻、哪些适合收进菜单，再检查手机上的触控区是否挡住角色和关键场景。",
+    "codeScope": "game-ui-frontend 技能根据镜头、玩家操作和屏幕尺寸安排 HUD。配套提示模板涵盖浮层、菜单状态和响应式布局。",
+    "limitations": "面向在游戏画布上叠加 DOM 文字的网页界面。需在手机和桌面尺寸下实测，并检查浮层打开和关闭时的输入焦点。"
+  },
+  "agent:jrejaud-playtest-recordings": {
+    "title": "Claude Code · 试玩录像复盘",
+    "summary": "把带口述反馈的试玩录像整理成附时间戳和截图的问题清单。确认清单后，再让智能体逐项修复并重测。",
+    "codeScope": "game-playtest 技能带有录像处理脚本和复盘模板，支持对齐视频、输入与状态日志，并提供 Godot 和 mGBA 的示例。",
+    "limitations": "需要 Claude Code 插件、FFmpeg 和兼容 Whisper 的转录工具。请使用可分享的录像。内置录制脚本面向 macOS，自动重测还需要可控制的游戏版本。"
+  },
+  "agent:summer-sprite-sheet-skill": {
+    "title": "Summer Engine · 角色动画图集",
+    "summary": "从参考姿势制作行走或待机循环，将图集切成单帧，再把动画接到 AnimatedSprite2D 节点。",
+    "codeScope": "sprite-sheet 技能对比了参考图引导的逐帧生成、自动网格切分和手绘三种方法，说明如何将帧序列写入 SpriteFrames 资源并挂接到场景。",
+    "limitations": "使用 Summer 云端生成需登录并消耗点数。本地引擎配置需要 Node.js 22 或更高版本。自动切图无法修复帧间画风差异，仍需逐帧检查姿势和光照。"
+  },
+  "agent:smanaton-bevy-ecs": {
+    "title": "Bevy 玩法系统与更新顺序",
+    "summary": "将玩法拆分为 ECS 组件和系统，明确哪些状态变化必须在下一个系统执行前生效。",
+    "codeScope": "示例按插件组织系统，讲解更新依赖、消息传递和 Mesh3d、MeshMaterial3d 组件。仓库说明了如何在 Claude Code 中调用 /bevy。",
+    "limitations": "需要 Rust、Cargo 和 Bevy 项目。指南面向 Bevy 0.19，移植前应按 Cargo.toml 中的版本核对消息、查询和渲染接口。"
+  },
+  "agent:terminal-skills-babylonjs": {
+    "title": "Babylon.js 3D 场景与 Havok 物理",
+    "summary": "在浏览器中创建带相机的场景，载入 glTF 模型，再用 Havok 为物体添加物理行为。",
+    "codeScope": "TypeScript 示例涵盖渲染循环、模型加载、HavokPlugin 初始化、PhysicsAggregate 物理体和 WebGPU 不可用时的 WebGL 回退。",
+    "limitations": "面向 Babylon.js 9 的 ES 模块，需要 Vite 等打包工具。物理示例还需要 @babylonjs/havok 和 WebAssembly SIMD 支持。模型与浏览器运行环境需另备。"
+  },
+  "agent:chrislaupama-threejs-game-studio": {
+    "title": "Three.js Game Studio 浏览器玩法循环",
+    "summary": "用固定模拟步长和碰撞代理搭建游戏原型，支持键鼠、触摸、胜负判定和重新开始。",
+    "codeScope": "根目录的技能文件按渲染后端选择 WebGL 或 WebGPU 参考资料并规定更新顺序。仓库说明了起始项目、Three.js 版本探测和 Playwright 检查流程。",
+    "limitations": "作者说明了 skills 命令行与 $threejs-game-studio 的用法，未指定唯一客户端。本地检查需要 npm 依赖和浏览器。开发服务与 Playwright 测试默认共用 5188 端口。"
+  },
+  "agent:openai-react-three-fiber": {
+    "title": "Game Studio · React Three Fiber 场景",
+    "summary": "让 React 菜单与可交互的 3D 场景同步，避免动画每推进一帧就刷新整个界面。",
+    "codeScope": "react-three-fiber-game 技能划分模拟数据、场景对象和界面状态的管理职责，配套资料介绍 Drei、物理绑定和后处理。",
+    "limitations": "适用于通过 React Three Fiber 使用 Three.js 的 React 项目。需安装兼容的依赖并测量运行开销。原生 Three.js 项目可选择 WebGL 运行时技能。"
+  },
+  "agent:openai-web-3d-assets": {
+    "title": "Game Studio · 3D 资产交付",
+    "summary": "为网页游戏整理 Blender 模型，导出后核对尺寸、碰撞体、纹理大小和细节层级。",
+    "codeScope": "web-3d-asset-pipeline 技能覆盖场景清理、GLB 打包、压缩和目标渲染器中的加载测试，并区分可见网格与碰撞代理。",
+    "limitations": "导出和压缩需另备工具。替换原资产前，先在目标浏览器中验证解码支持和材质表现。"
+  },
+  "agent:level-design-book-skill": {
+    "codeScope": "包含纯文本 SKILL.md、13 份专题与来源参考资料和 3 份模板。复制或改编时须保留署名及 CC BY-NC-SA 4.0 许可声明。",
+    "limitations": "这是原书的非官方改编版，并非 pi 维护者发布的版本，也不能直接操作游戏引擎。GameMap 未独立运行这些流程或验证设计效果。使用时须遵守非商业性使用和相同方式共享条款，并核对第三方材料的许可例外。覆盖 94 页原文的说法来自收录时的技能包快照。"
   }
 }

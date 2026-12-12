@@ -1,16 +1,33 @@
-# Verifying an agent's engine edits
+# Verify engine edits from saved scene to NPC movement
 
-A level-editing agent widens a doorway. The editor shows the new opening, but an NPC still stops in front of it. The saved geometry may differ from the preview, the navigation query may use old data, or the controller may collide with a separate object. Each explanation predicts a different observation.
+An NPC still stops at a widened doorway. Check the saved opening, the route returned by the navigation system and the actual movement in that order. The first point where the results diverge determines which part of the project to inspect.
 
-Make the edit by hand in one copy of the scene and ask the agent to make it in another. In both copies, record the saved door dimensions, projected start and goal, path endpoint and the character's final position. Reopen both scenes and repeat. If both paths reach the goal but only one character crosses, examine collision and movement. If the endpoints already differ, compare the query and navigation data. The [navigation reference](#navigation-after-procedural-world-edits) lists the rebuild and query signals available for this investigation.
+Make the same edit by hand and by agent in separate copies of one scene. Save both, reopen them in fresh processes and send the same character between fixed points on opposite sides. Keep the original scene as a control. The [navigation reference](#navigation-after-procedural-world-edits) describes the signals available during a rebuild and query.
 
 ## How to read an operation
 
-Record the exact tool/engine version, execution mode, project/world identity, requested operation, native result, output artifacts, and acceptance condition. Keep request acceptance, operation completion, persisted output, and fresh-session reopen separate. A tool name or successful process launch does not prove gameplay correctness.
+| Observation | Next action |
+| --- | --- |
+| The width reverts after reopening. | Compare the saved scene, instance overrides and referenced mesh. Confirm which object received the edit. |
+| The query starts on another floor or has no target. | Log the requested and projected points. Detour’s [query header](https://github.com/recastnavigation/recastnavigation/blob/9f4ce64458dfae86e1239c525ddc219c4e9e06f1/Detour/Include/DetourNavMeshQuery.h#L315-L340) allows a zero polygon reference when no match exists. Stop that query and correct the projection. |
+| The path ends before the goal. | Inspect partial results, filters, buffer limits and the navigation mesh revision before changing the movement code. |
+| The route reaches the goal but the character stops. | Compare the character collider, physical clearance and the component that applies movement. |
 
-For that doorway fault, work from the query outward. First identify the requested start/goal and where the navigation system actually projected them. Detour's [pinned query header](https://github.com/recastnavigation/recastnavigation/blob/9f4ce64458dfae86e1239c525ddc219c4e9e06f1/Detour/Include/DetourNavMeshQuery.h#L315-L340) allows the nearest polygon reference to be zero when no match exists. Do not pass that unresolved endpoint down the chain or conceal a wrong-floor projection by enlarging tolerances.
+Log the tool and engine versions, execution mode, scene ID, requested change and native result. Attach the saved artifact and the observations from the reopened build. A missing test result leaves that step unverified.
 
-Next inspect the complete path status, endpoint and capacities using the navigation section below. If the route ends short, resolve partial search, filters, mesh freshness or buffer limits before tuning locomotion. If the intended route is complete but the character cannot cross, inspect its real collider, clearance and movement owner; another path query will not explain a blocking body. The level designer decides whether the opening should accommodate this character, the navigation owner fixes query/bake data, and the gameplay programmer owns actual traversal. Keep those decisions separate in the bug rather than assigning every failure to “AI.”
+### Observe the door at three different times
+
+In Godot 4.5, [TileMapLayer](https://docs.godotengine.org/en/4.5/classes/class_tilemaplayer.html) normally batches updates until the end of the frame. Calling `update_internals()` forces that layer to update. The [navigation servers](https://docs.godotengine.org/en/4.5/tutorials/navigation/navigation_using_navigationservers.html) have their own synchronization step at the end of a physics frame. A newly drawn doorway can therefore coexist with a path query against an older map.
+
+Build two small scenes with one straight corridor and no alternate path. For each, keep a permanently blocked copy and a copy open from startup. Verify that the same agent stops in the former and reaches the goal in the latter. Then open the gate during play.
+
+| Observation | 2D tile corridor | 3D doorway |
+| --- | --- | --- |
+| Edit requested | Log the physics tick and cell to clear | Log the tick, obstacle change and navigation update requested |
+| Route available | Query the path after map synchronization and check the final point against the goal | Verify that the path crosses the opening and reaches the far side for the intended agent radius |
+| Passage completed | Move the actual body and record any blocking contact | Move the capsule through the opening and check clearance at the sill and lintel |
+
+Give each stage a deadline in physics ticks. Record the first tick at which each condition holds. A path ending near a wall can be partial. Confirm arrival by measuring the body's position, using the game's normal movement code such as [CharacterBody2D collision movement](https://docs.godotengine.org/en/4.5/tutorials/physics/using_character_body_2d.html). If the goal changes while a planner is running, discard [decisions made against an obsolete state](inference.md).
 
 ### Execution and recovery
 
@@ -106,7 +123,7 @@ Bind each GUI action to a current process/window/control observation; retain phy
 
 **Proposed acceptance contract, unimplemented/unexecuted.** Record engine/package/build, requested locale, table/key, formatting inputs, font assets, control identity and a locale-change generation identifier. Collect separately: accepted/rejected refresh request; delivered localized value; bound control value; post-layout rendered frame; native accessible name/role/state and observed assistive-technology behavior. Do not collapse these into a single “locale changed” success.
 
-**Failure/recovery fixture.** Change locale while a string is loading, alter a dynamic argument, then change locale again. Record ignored refreshes and apply a bounded application retry only after the relevant operation settles; accept only evidence matching the intended final locale and inputs. Include an expanded or RTL label, an icon-only button, and a button whose explicit accessible name differs from translated text. Check clipping, shaping/fallback, focus continuity, semantic naming and announced updates independently. Missing semantic/assistive-technology evidence remains unverified, even when screenshots pass.
+**Failure and recovery test.** Change locale while a string is loading, alter a dynamic argument, then change locale again. Record ignored refreshes and apply a bounded application retry only after the relevant operation settles; accept only evidence matching the intended final locale and inputs. Include an expanded or RTL label, an icon-only button, and a button whose explicit accessible name differs from translated text. Check clipping, shaping/fallback, focus continuity, semantic naming and announced updates independently. Missing semantic/assistive-technology evidence remains unverified, even when screenshots pass.
 
 **Version boundary.** Unity’s `@1.5` URL is a version-family documentation route, not an immutable package pin. Godot `4.5-stable` was resolved to inspected commit `876b290332ec6f2e6d173d08162a02aa7e6ca46d`; this pins source, not a measured installed build. No cross-platform screen-reader coverage, timing guarantee or rendering/accessibility synchronization guarantee is established.
 
@@ -160,13 +177,13 @@ Necessary but currently unimplemented components are a project driver, native se
 
 ## One useful integration fixture
 
-**Suggested check:** use a disposable door scene to connect object identification, asset edits, streaming/physics readiness, actual interaction, temporal capture, save and fresh reopen. Include an interrupted action and a stale-reference case. Declare expected world-state transitions and image/geometry tolerances before running. If the project-specific interaction API or event observer is missing, report that gap rather than substituting generic editor dispatch.
+In a disposable door scene, save an edit and reopen it. Keep a handle from the earlier scene as a negative control. Verify that a stale handle cannot change the new door. Then interrupt one interaction and inspect the switch, door and collision state before deciding whether to retry.
 
-The remaining unknowns include platform-specific renderer behavior, installed plugin compatibility, complete reset ownership, save durability under interruption, and project-specific quest/reward transactions. None of the source checks above supplies those runtime results.
+Define the expected state changes, time limit and geometry tolerance before running. If the project exposes only editor actions, report which interactions still need a runtime observer. Test interrupted saves and reward recovery separately when those behaviours matter.
 
 ## Additional checked interface references
 
-These references preserve useful operational context; they are not separate directory cards in this update. Sources checked; full reproduction not performed.
+Choose the interface that can observe the failed step. The following capabilities come from the linked references and still require a test in your installed version.
 
 ### Bevy · Remote Protocol
 
@@ -224,7 +241,7 @@ Unity 6000.0 and Godot 4.5 use separate navigation stacks and operation lifecycl
 | Godot map synchronization | NavigationServer3D changes generally take effect after the next physics frame. A map iteration of zero means never synchronized; IDs increment on synchronized changes and eventually wrap. In **4.5**, `map_force_update` is deprecated and unsupported for asynchronous updates, with single-threaded use at the caller's risk. Avoidance ignores regions and may move an agent outside traversable space. [4.5 API](https://docs.godotengine.org/en/4.5/classes/class_navigationserver3d.html) | Correlate the edited map/region and navigation iteration with the queried world revision; nonzero alone is not proof of the latest edit. Do not copy an older force-update recipe into an asynchronous workflow. Preserve collision/controller checks independently of avoidance velocity. |
 | Godot arrival versus stopping | `navigation_finished` / `is_navigation_finished` can mean reaching the last waypoint of an **unreachable** target. Search limits can yield a route toward the closest polygon found so far. `is_target_reachable` compares the final path position with the target using target_desired_distance. [4.5 Agent API](https://docs.godotengine.org/en/4.5/classes/class_navigationagent3d.html) | Separate stopped, path exhausted, target reachable and target reached; retain search limits and measured endpoint error. A completion signal alone cannot approve a generated doorway/quest route. |
 
-**Fixture template:** retain one reachable route and deliberate disconnected-island, wrong-floor, narrow-door and dynamically blocked variants. After an edit, verify update readiness, endpoint projection, full query status and actual character traversal independently. Include cancellation/rebuild interruption and cold-reopen cases; their recovery and persistence behavior remains unknown until exercised in a pinned project. Associate screenshots with geometry revision, navmesh identity, query filters, agent dimensions, path endpoint and controller events. Rendered continuity alone cannot establish traversability.
+**Test case template.** retain one reachable route and deliberate disconnected-island, wrong-floor, narrow-door and dynamically blocked variants. After an edit, verify update readiness, endpoint projection, full query status and actual character traversal independently. Include cancellation/rebuild interruption and cold-reopen cases; their recovery and persistence behavior remains unknown until exercised in a pinned project. Associate screenshots with geometry revision, navmesh identity, query filters, agent dimensions, path endpoint and controller events. Rendered continuity alone cannot establish traversability.
 
 
 ### Pinned Detour sources
@@ -242,6 +259,3 @@ Unity 6000.0 and Godot 4.5 use separate navigation stacks and operation lifecycl
 - **S11** — [DetourTileCache/Source/DetourTileCache.cpp, lines 359–637](https://github.com/recastnavigation/recastnavigation/blob/9f4ce64458dfae86e1239c525ddc219c4e9e06f1/DetourTileCache/Source/DetourTileCache.cpp#L359-L637) · static implementation inference
 - **S12** — [DetourTileCache/Include/DetourTileCache.h, lines 62–80](https://github.com/recastnavigation/recastnavigation/blob/9f4ce64458dfae86e1239c525ddc219c4e9e06f1/DetourTileCache/Include/DetourTileCache.h#L62-L80) and [queue capacities, lines 244–250](https://github.com/recastnavigation/recastnavigation/blob/9f4ce64458dfae86e1239c525ddc219c4e9e06f1/DetourTileCache/Include/DetourTileCache.h#L244-L250); bounded collection is in [source lines 482–580](https://github.com/recastnavigation/recastnavigation/blob/9f4ce64458dfae86e1239c525ddc219c4e9e06f1/DetourTileCache/Source/DetourTileCache.cpp#L482-L580) · static implementation inference
 - **S13** — [DetourTileCache/Source/DetourTileCache.cpp, lines 727–779](https://github.com/recastnavigation/recastnavigation/blob/9f4ce64458dfae86e1239c525ddc219c4e9e06f1/DetourTileCache/Source/DetourTileCache.cpp#L727-L779) · static implementation inference
-
-
-

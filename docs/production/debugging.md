@@ -1,31 +1,41 @@
-# Finding the first measurable difference in a failing run
+# Diagnose frame spikes and memory growth across level loads
 
-A test agent completes five level transitions. By the tenth, the game stutters. A slow frame is consistent with several causes, including a retained texture, a new shader permutation and increased gameplay work. Compare repeated visits to the same scene before changing any of them.
+When a game stutters after several level changes, compare a smooth transition with a slow one in the same build. Keep the failing process alive until you have identified which resources survived the last scene exit.
 
-For a memory hypothesis, record process memory and counts of a named resource after each return to the menu. Keep warm-up visits in the trace and note when the cache first fills. Repeat from a fresh process. A step on the first visit followed by a plateau is consistent with caching. Repeated growth in both object count and retained bytes points to an object lifetime worth investigating. Identify a retaining reference before assigning the fault to the agent or loader.
+1. Choose a short loop from the menu into one level and back. Fix the device, graphics settings, camera route and time spent in the level. Include the first load.
+2. After each return, record process memory, the count and retained bytes of a named texture, and the slowest frame during the transition. Mark the first visit that stutters.
+3. Repeat from a new process. Run once with detailed profiling off to estimate the cost of collecting the trace.
 
-Capture the shortest route that separates the explanations. Repeat once with the profiler disabled to estimate how much instrumentation changes the symptom. State the build, device, capture interval and the resource or event used to reach the diagnosis.
+An example trace might show one, two and three copies of a texture after successive exits. Follow the references holding the older copies. If the count rises once and stays at one, check the cache policy. If the count and retained bytes stay flat while the frame slows, inspect shader work and gameplay events on that frame.
 
 ## Choose the diagnostic evidence
 
-| Symptom | Source-backed surface below | What remains unproven |
+| Symptom | First comparison | Follow-up |
 | --- | --- | --- |
-| Wrong pixels or shader result | RenderDoc invocation trace; native Metal capture | Intended game appearance and target-driver correctness |
-| Slow or irregular frames | Nsight live/replay distinction; PresentMon populations; delayed Unity samples | Comparable uninstrumented performance and physical-display latency |
-| GPU removal | DRED breadcrumbs and allocation candidates | Exact failing instruction and safe device recovery |
-| Contact or rollback failure | CVD recorded solver stages; Jolt contact/state APIs | Whole-game reset, animation semantics and cross-engine equivalence |
-| Unexpected build size or blurred streamed assets | UnityDataTool content analysis; Addressables reports; UE streaming counters | Runtime memory, project quality targets and complete-world readiness |
-| Memory grows across repeated edit/playtest cycles | [Allocation windows, snapshots and retained references](#memory-lifetime-across-repeated-production-cycles) | Intended cache lifetime, complete native/GPU ownership and an actual leak verdict |
+| Wrong colour or missing object | Compare the draw call and shader inputs in RenderDoc or a Metal capture. | Check the intended game view on the target driver. |
+| Uneven frames | Separate live Nsight measurements from replay and align delayed Unity samples with their frames. | Check which frames PresentMon included before comparing runs. |
+| GPU device removal | Match DRED breadcrumbs to recent work and candidate allocations. | Verify the suspect operation independently before assigning a cause. |
+| Contact or rollback mismatch | Compare recorded CVD solver steps or Jolt contact and state records. | Inspect game state outside the solver after restoration. |
+| Larger package or blurred assets | Compare UnityDataTool and Addressables reports or Unreal streaming counters. | Check runtime residency and the camera view separately. |
+| Memory growth | Compare [allocation windows and retained references](#memory-lifetime-across-repeated-production-cycles). | Check who owns the resource after exit. |
 
-When memory grows after several level visits, keep the failing session alive long enough to identify what survives. Record which scene objects and asset handles the game intended to release on exit, and which caches are deliberately retained. A fresh process may clear the symptom while removing the evidence of the lifetime error.
+In Unity’s [Memory Profiler References panel](https://docs.unity3d.com/Packages/com.unity.memoryprofiler@1.1/manual/references-component.html), follow **Referenced By** towards the root that keeps a texture alive. **References To** shows what the texture itself references. Check the code that acquired a handle or subscribed to an event. If a shared cache owns the object, verify its budget and eviction policy. If the scene owns it, inspect the release path on exit.
 
-In Unity's [Memory Profiler References panel](https://docs.unity3d.com/Packages/com.unity.memoryprofiler@1.1/manual/references-component.html), follow Referenced By toward roots to investigate why an object is retained; References To only lists its direct outgoing references. Take that ownership chain to the code that acquired the handle or subscribed the event. If the retained data is an intended shared cache, discuss its budget and eviction policy instead of filing every positive delta as a leak. If ownership was meant to end at scene exit, the programmer should fix that release path and verify the same route, not force a collection merely to lower the chart. Use the memory-lifetime section below for capture conditions and comparison limits.
+## Measure the hitch at the display
+
+Record consecutive presentation timestamps on the same clock and subtract adjacent values. Annotate each interval with the scene transition and the game frame that produced the image where available. A render submission timestamp measures an earlier stage. Keep it in a separate column. Google's [Android Frame Pacing library](https://developer.android.com/games/sdk/frame-pacing) illustrates how presentation timing can produce visibly uneven motion even at a stable average frame rate.
+
+On a fixed 120 Hz display, a game targeting 60 frames per second can present every two refreshes. Alternating between one and three refreshes gives the same mean interval over each pair, about 16.7 ms, but the player sees alternating short and long steps. Check the actual refresh mode before interpreting the intervals.
+
+A percentile can hide an isolated stall. In a hypothetical load with 99 intervals of 15 ms and one of 100 ms, the nearest-rank 99th percentile is 15 ms. Report the maximum, the count over the chosen budget and the longest consecutive run over budget for each load. Separate the first load from subsequent visits.
+
+For Android releases, [Google's slow session metric](https://developer.android.com/games/optimize/vitals/slow-session) classifies a session when more than a quarter of its frames are slow, with separate targets of 50 ms and 34 ms. A single severe hitch can escape that summary. To isolate [runtime inference](inference.md), replay a recorded decision at the same simulation tick with model execution disabled and compare repeated runs under the same cache conditions. A change narrows the investigation to model execution or shared resource contention. It cannot identify the responsible kernel by itself.
 
 ## Capture, shader and GPU diagnosis
 
 ### 1. Finish or discard an application-triggered RenderDoc capture
 
-**Gap filled:** the existing entry names `renderdoccmd` but leaves the programmable capture lifecycle unverified.
+**Capture target.** Use the application API when the game must choose the capture interval. Keep the `renderdoccmd` launch log separate from the capture result.
 
 **Source/version:** [in-application API at RenderDoc v1.46](https://github.com/baldurk/renderdoc/blob/e4bd23b671d3d5a747ff5221dbe08a63eb6ca200/docs/in_application_api.rst), API **1.7.0**; exact [release commit](https://github.com/baldurk/renderdoc/commit/e4bd23b671d3d5a747ff5221dbe08a63eb6ca200).
 
@@ -37,7 +47,7 @@ In Unity's [Memory Profiler References panel](https://docs.unity3d.com/Packages/
 
 ### 2. Complete a specific shader invocation diagnosis
 
-**Gap filled:** compiler/validator success is already covered; replay readiness, fragment selection and shader-debug completion are not.
+**Shader target.** A valid shader can produce the wrong pixel. Verify replay readiness, select the intended fragment and wait for the debug trace to complete.
 
 **Source/version:** [RenderDoc v1.46 replay API](https://github.com/baldurk/renderdoc/blob/e4bd23b671d3d5a747ff5221dbe08a63eb6ca200/renderdoc/api/replay/renderdoc_replay.h); [v1.46 release limitations](https://github.com/baldurk/renderdoc/releases/tag/v1.46).
 
@@ -49,7 +59,7 @@ In Unity's [Memory Profiler References panel](https://docs.unity3d.com/Packages/
 
 ### 3. Await Nsight artifacts, then distinguish replay cost from live timing
 
-**Gap filled:** the existing Nsight card explicitly leaves automation unverified.
+**Profiling target.** Identify which artifact the requested Nsight operation must produce before measuring a frame.
 
 **Source/version:** NVIDIA's rolling **2026.3 documentation family**, identified by [release notes](https://docs.nvidia.com/nsight-graphics/ReleaseNotes/index.html); [SDK guide](https://docs.nvidia.com/nsight-graphics/UserGuide/sdk.html), [capture CLI](https://docs.nvidia.com/nsight-graphics/UserGuide/graphics-capture-cli.html), [GPU Trace CLI](https://docs.nvidia.com/nsight-graphics/UserGuide/gpu-trace-overview.html), [replay interpretation](https://docs.nvidia.com/nsight-graphics/UserGuide/graphics-capture-ui.html). Pages report July 21, 2026 updates; URLs are not immutable version pins. The SDK guide identifies header-only SDK 0.9.0 as beta, subject to change and unsuitable for mission-critical reliance.
 
@@ -61,7 +71,7 @@ In Unity's [Memory Profiler References panel](https://docs.unity3d.com/Packages/
 
 ### 4. End a bounded PresentMon run without losing the measurement population
 
-**Gap filled:** existing coverage gives timing capability and platform caveats, but no run termination or frame-selection contract.
+**Timing target.** Set the capture duration and frame selection rules before comparing runs.
 
 **Source/version:** [PresentMon v2.3.1 console reference](https://github.com/GameTechDev/PresentMon/blob/v2.3.1/README-ConsoleApplication.md), deliberately version-pinned rather than assuming current-main columns.
 
@@ -73,7 +83,7 @@ In Unity's [Memory Profiler References panel](https://docs.unity3d.com/Packages/
 
 ### 5. Capture the intended Metal command-buffer interval
 
-**Gap filled:** RenderDoc's Metal exclusion currently has no native capture alternative or command-buffer inclusion rule.
+**Metal target.** Use native capture and check which command buffers fall within the capture interval.
 
 **Source/version:** Apple's [programmatic Metal capture article](https://developer.apple.com/documentation/xcode/capturing-a-metal-workload-programmatically), rolling documentation inspected October 18, 2026 through its indexed official text; direct HTML returned a JavaScript shell. The documented environment-variable route requires macOS 14+; this is not a universal SDK-version claim.
 
@@ -85,7 +95,7 @@ In Unity's [Memory Profiler References panel](https://docs.unity3d.com/Packages/
 
 ### 6. Collect D3D12 removal diagnostics before claiming a root cause
 
-**Gap filled:** graphics API validation and frame capture do not cover the separate device-removal diagnostic path.
+**Device removal.** Preserve the diagnostics for the failed device before attempting to recreate it.
 
 **Source/version:** Microsoft's [DRED guide](https://learn.microsoft.com/windows/win32/direct3d12/use-dred), updated July 1, 2022; [breadcrumb getter](https://learn.microsoft.com/en-us/windows/win32/api/d3d12/nf-d3d12-id3d12deviceremovedextendeddata-getautobreadcrumbsoutput) and [page-fault getter](https://learn.microsoft.com/en-us/windows/win32/api/d3d12/nf-d3d12-id3d12deviceremovedextendeddata-getpagefaultallocationoutput), updated February 22, 2024. These method pages specify Windows 10 version 1903 minimum; installed SDK/runtime compatibility remains unchecked.
 
@@ -215,7 +225,7 @@ Preserve exact engine/build/platform, scene/content identity, body/constraint id
 
 ### UnityDataTool: query the shipped bytes before proposing an asset fix
 
-**New gap filled:** existing asset notes validate formats and dependency operations; they do not establish how an agent can inspect actual Unity build contents or detect an invalid analysis.
+**Build contents.** Inspect the files in the distributed Unity build and check that the reader can interpret them before drawing conclusions about missing assets.
 
 The [inspected UnityDataTools README](https://github.com/Unity-Technologies/UnityDataTools/blob/db19dffbf40008e3a61e7566a5ddd6888eb68717/README.md) describes an offline CLI over archives and serialized files, without a running Editor. The native UnityFileSystemApi is backward-compatible but not forward-compatible with newer Editor content. The project is experimental and explicitly not officially supported; source availability does not guarantee support or compatibility. No binary was downloaded or run. The [same-revision license notice](https://github.com/Unity-Technologies/UnityDataTools/blob/db19dffbf40008e3a61e7566a5ddd6888eb68717/LICENSE.md) identifies the Unity Companion License for Unity-dependent projects. The linked [current license, v1.4](https://unity.com/legal/licenses/unity-companion-license) permits use in connection with authoring/distribution under a valid Unity Engine License, prohibits competitive analysis and competing products/services, and retains notice and third-party-rights conditions. This is a use-restricted license, not a generic noncommercial rule or verified deployment entitlement.
 
@@ -227,7 +237,7 @@ The same-revision [agent guide](https://github.com/Unity-Technologies/UnityDataT
 - Potential-duplicate rows are candidates based on matching attributes, not verified byte-identical redundancy. Whole-build coverage matters; analyzing one bundle cannot establish build-wide duplication.
 - Reference-chain tooling is experimental; a missing result is not proof that no dependency exists.
 
-**Proposed gate:** preserve build provenance, target, native-reader version, file inventory and skipped-file diagnostics before interpreting a query. Archive the database schema and join on the correct identity domain. Reinspect the object and dependencies before changing bundling or Read/Write settings. These are research recommendations, not a working automated optimizer.
+**Acceptance check.** preserve build provenance, target, native-reader version, file inventory and skipped-file diagnostics before interpreting a query. Archive the database schema and join on the correct identity domain. Reinspect the object and dependencies before changing bundling or Read/Write settings. These are research recommendations, not a working automated optimizer.
 
 ### Compare build outputs without confusing identifiers or byte domains
 
@@ -251,7 +261,7 @@ The [Unity 6000.0 FrameTimingManager manual](https://docs.unity.com/en-us/engine
 
 [GetLatestTimings, Unity 6000.0](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/FrameTimingManager.GetLatestTimings.html) returns the number actually obtained, at most the request; element zero is the latest completed sample, with older samples afterward. Array capacity is the caller's responsibility.
 
-**Proposed gate:** record capture request, actual returned count, sample timestamps, graphics API/device and instrumentation configuration. Do not align a delayed sample with the current screenshot solely by array position, or interpret unavailable data as zero cost. Performance acceptance needs a specified target workload, comparable capture overhead and repeated observations. No frame collector or benchmark was executed here.
+**Acceptance check.** record capture request, actual returned count, sample timestamps, graphics API/device and instrumentation configuration. Do not align a delayed sample with the current screenshot solely by array position, or interpret unavailable data as zero cost. Performance acceptance needs a specified target workload, comparable capture overhead and repeated observations. No frame collector or benchmark was executed here.
 
 ## Memory lifetime across repeated production cycles
 
@@ -311,5 +321,4 @@ Cross-platform coverage, native/GPU accounting completeness, safe interrupted-ca
 
 ## Reporting a diagnosis
 
-A useful report lets another engineer disprove your preferred explanation. For example, give the build and replay that produce the spike, the frame or solver step where the two traces diverge, the suspected resource and one intervention predicted to remove the spike. Repeat the comparison under the same workload after that intervention. If the symptom changes but the predicted resource behavior does not, the causal explanation still needs work.
-
+Attach the build ID, replay, device, capture window and first divergent frame. Make one prediction before changing code. For example, releasing a scene-owned texture handle should stop the copy count rising after each exit. If the count stabilizes and the spike remains, record the lifetime fix and keep the frame-time issue open.

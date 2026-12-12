@@ -1,12 +1,18 @@
-# Studying wayfinding in a graybox level
+# Traversal and wayfinding tests in a graybox level
 
-A passage can be reachable on a navigation graph and still look like a recess to someone entering the room. In this exercise you will build a small relay station, verify its two return routes, and observe the first route an unfamiliar player takes at a junction.
+Use a relay station layout to test traversal and wayfinding separately. First verify both return routes. Then record the first turn each new player takes at the junction. Track completion time and shortcut use as secondary outcomes.
 
-Use a first-person walking controller so the participant can see only what is visible from the junction. An overhead camera like the one in the [Three.js rules exercise](practical-guide.md) could reveal a passage before the player reaches its entrance. If you have no playable scene yet, check movement, turning and interaction in an empty room before building the station. A designer's walkthrough checks traversal. A first encounter with the level provides evidence about what the space communicates. [The Level Design Book's playtesting chapter](https://book.leveldesignbook.com/process/blockout/playtesting) describes both methods.
+Check movement, turning and interaction in an empty scene. Use a first-person controller with a fixed camera height and field of view. An [overhead camera](practical-guide.md) can reveal a passage before the player reaches it. See [The Level Design Book on playtesting](https://book.leveldesignbook.com/process/blockout/playtesting) for the two types of observations.
+
+## Turn a graybox into a matched 2D test
+
+Use the graph below for an overhead tile version as well. At 0.2 m per tile, a 2 m corridor is ten tiles wide and a 1.4 m doorway is seven tiles wide. For a circular character of diameter 1 m, a centred crossing leaves 0.2 m per side. Inspect the inflated navigation obstacles and the collision shapes independently. An agent planning on cell centres can lose the last feasible lane after rounding.
+
+Keep the connection graph, item order and walking speed constant. Compare time to the first decision point before comparing choices. If the overhead view reveals the battery at spawn, mask distant cells or record the extra information as a separate condition. For the first-person version, measure the [landmark in the frame](camera-3d.md). Use different first-time players for each version to avoid route memory.
 
 ## 1. Write the brief and draw the connections
 
-**Player verbs:** move, look, interact. Picking up the cell sets a carried state; no inventory interface is required. **Goal:** restore the exit socket and leave. **Audience:** someone familiar with first-person controls who has not seen this layout.
+Recruit players familiar with first-person controls who have never seen the layout. Their goal is to retrieve the relay cell, restore power and leave. Support movement, looking and interaction. A carried flag is sufficient to track the cell.
 
 The start faces the exit. The empty socket explains that a relay cell is missing. A striped mast beside the cell supplies a landmark through the gallery opening. The return passage opens from its far side.
 

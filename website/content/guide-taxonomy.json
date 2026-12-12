@@ -1,0 +1,31 @@
+{
+  "engines": {
+    "unity": "Unity",
+    "unreal": "Unreal Engine",
+    "godot": "Godot",
+    "roblox": "Roblox Studio",
+    "gamemaker": "GameMaker",
+    "defold": "Defold",
+    "gdevelop": "GDevelop",
+    "construct3": "Construct 3",
+    "cocos": "Cocos Creator",
+    "phaser": "Phaser",
+    "bevy": "Bevy",
+    "monogame": "MonoGame",
+    "raylib": "raylib",
+    "love2d": "LÖVE",
+    "renpy": "Ren’Py",
+    "puzzlescript": "PuzzleScript",
+    "threejs": "Three.js",
+    "playcanvas": "PlayCanvas",
+    "r3f": "React Three Fiber",
+    "babylonjs": "Babylon.js",
+    "pixijs": "PixiJS",
+    "cross-engine": "Cross-engine & production tools"
+  },
+  "formats": {
+    "docs": "Official documentation",
+    "tutorial": "Hands-on tutorials",
+    "project": "Downloadable example projects"
+  }
+}

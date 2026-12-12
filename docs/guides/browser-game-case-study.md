@@ -1,31 +1,49 @@
-# A case study from browser play and project history
+# Reproducing browser game behavior from a build and its source
 
-When a creator credits a coding agent, the current build can show how one game behaves. Establishing how a particular feature was produced takes different evidence. In this exercise, choose one mechanic, observe a successful and a failed interaction, then look for a change in the development record that could explain the difference. [Playable cases](/examples/?access=playable)
+Select a repeatable interaction from a [playable game](/examples/?access=playable). The cases below cover checkpoints, persistent state and collision errors. Record what the current build does, then inspect the matching source revision and development log to explain how it works.
+
+## Control elapsed time and simulation time
+
+Use a local test with one reward scheduled each second. Advance five seconds once with `runFor` and once with `fastForward`, starting from identical states. [Playwright’s clock API](https://playwright.dev/docs/api/class-clock) describes the difference between firing intermediate timers and jumping forward. A counter incremented by a repeating callback can show five awards in the first run and one in the second. A counter derived from elapsed time can show five in both.
+
+Write down the intended background policy first. Compare the simulated case with a physical device after switching tabs. Record visibility changes, the first resumed frame and whether the input remained held. An automated clock isolates timer logic while real tab suspension also exercises browser and device policies.
 
 ## Define the case before playing
 
-Write down the build URL, date, device and a starting condition another person can reach. Decide what would count as a counterexample. For an enemy that should remain on its platform, the counterexample might be a ghoul moving horizontally through empty space after walking beyond the edge. Deliberately approach the edge from both directions. If the behavior never occurs, report how many opportunities the trial supplied. A brief uneventful clip may have supplied none.
+Record the play URL, build or date, browser, device and precise starting position. For a checkpoint test, compare the reset positions after crossing and bypassing the same gate. Specify the expected positions before running the test.
+
+| Record | First attempt | Repeat with one change |
+| --- | --- | --- |
+| Starting state | Last gate crossed and next target | Start a fresh run and reach the same gate and target |
+| Input | Cross the target, then reset | Miss the target, then reset |
+| Observation | Record where the car returns and which target lights up | Record both again, even if neither changes |
+
+Use the table as a plan. Fill in what actually happened. If a hosted build will not start, record the launch issue and leave the outcome open. The [editable Three.js room](practical-guide.md) lets you practice the same comparison locally, change one item and replay a fixed route.
 
 ## How MOTHLIGHT became a driving game
 
-Open the [MOTHLIGHT case](/examples/fable52-mothlight/) on desktop and drive through one light gate. Before accelerating, identify the next target. Miss a turn, then press `R` to return to the previous gate. Note which camera, route or gate cues help you resume the course.
+On desktop, open the [MOTHLIGHT case](/examples/fable52-mothlight/) and drive through a light gate. Pick out the next gate before accelerating. Use `R` to reset after each attempt in the table. If you miss a turn, note the camera, road or gate cue that helps you rejoin the route. If the two resets appear identical, check whether the next target actually changed when you crossed the gate.
 
-Compare that experience with the [arcade's process account](https://aiarcade.games/play/mothlight?tab=prompt) and the [creator's repository](https://github.com/hahaliu1029/fable5.2demo). The published account describes a third instruction changing an existing walking experience into a driving game, reusing its city, rain and reflections. In the repository's `mothlight/` directory, look for the vehicle controls and gate logic that serve the new design.
+Read the [arcade’s process account](https://aiarcade.games/play/mothlight?tab=prompt). It describes a third instruction converting an existing walking experience into a driving game while keeping the city, rain and reflections. The [creator’s repository](https://github.com/hahaliu1029/fable5.2demo) also covers the earlier walking version. Look in `mothlight/` for the driving controls and the code that updates the checkpoint. Record the file and revision that match the interaction you tested.
 
 ## What Papertrails remembers
 
-Use the [Papertrails case](/examples/fable52-papertrails/) to reach a biome transition, collect something and revisit a familiar location. Watch when paper scenery appears or folds away, whether you can recognize the return route, and what persists after reloading.
+In the [Papertrails case](/examples/fable52-papertrails/), cross into a different biome, pick up an item and return to a landmark. Watch the paper scenery rise or fold away. Record what helps you recognize the return route and whether the pickup appears in the atlas. Reload in the same browser. Check the landmark and the collection separately.
 
-The arcade entry links an author-hosted game and describes how it was made. Compare your notes with the screenshots and implementation in the creator's repository. Look for what gets stored for the seed you played. The arcade credits two models, so look to project files and author notes for any feature-level attribution. [Arcade entry](https://aiarcade.games/play/papertrails) · [Creator's repository](https://github.com/xikhar/papertrails)
+A familiar village could come from regenerating the same seed. A retained pickup would be a separate clue about saved progress. Compare your notes with the screenshots and look in the [creator’s repository](https://github.com/xikhar/papertrails) for where the game reads the seed and stores collection state. The [arcade entry](https://aiarcade.games/play/papertrails) links the creator-hosted build and credits two models. Attributing a specific feature to either one would require a project record or creator account for that feature.
 
 ## How GothicVania fixed a floating enemy
 
-Open the [GothicVania case](/examples/gothicvania-codex/), approach a ghoul and watch its movement near a platform edge. If it leaves the ground, track its position against the platform as the animation plays.
+Open the [GothicVania case](/examples/gothicvania-codex/). If you get stuck on the title screen, focus the game and hold Enter briefly so the keypress spans a rendered frame, as described in the [browser verification record](../evaluation/community-cases.md#browser-verification).
 
-The author describes how feedback from the browser revealed a floating enemy. The progress log records adding gravity and restricting airborne steering, followed by a switch from chasing to edge patrol. Compare that sequence with the current behavior. The credits also identify contributions beyond the agent-written code, including human-made art and music and a level the author built in Tiled. [Build account](https://github.com/acatovic/gothicvania-codex-demo#the-story) · [Progress log](https://github.com/acatovic/gothicvania-codex-demo/blob/main/PROGRESS.md) · [Credits](https://github.com/acatovic/gothicvania-codex-demo#attribution)
+Approach a ghoul near a platform edge from each direction. Count how often it reaches the edge. If it steps off, track its feet against the platform over several frames. Does it fall, turn back, or continue sideways at the same height? If it never reaches the edge, the clip gives you no opportunity to test the fall.
+
+The [author’s account](https://github.com/acatovic/gothicvania-codex-demo#the-story) describes spotting the floating enemy during browser testing. The [progress log](https://github.com/acatovic/gothicvania-codex-demo/blob/main/PROGRESS.md) records adding gravity, restricting airborne steering and later replacing pursuit with edge patrol. A ghoul that turns back may never exercise the gravity change. The [credits](https://github.com/acatovic/gothicvania-codex-demo#attribution) distinguish the agent-written code from human-made art, music and the level the author built in Tiled.
 
 ## Write one claim that a reader can check
 
-A compact case note identifies the observed behavior, the creator's account and what remains unresolved. For the ghoul, write down the inputs and whether a fall occurred. Cite the progress entry that describes the change. If you can run both the earlier revision and the modified one, replay the same setup in each. If only today's hosted build is available, the evidence supports a description of current behavior and an attributed account of the fix. It cannot establish the effect of the change in isolation.
+Use this example only if it fits your observations. Replace the counts and attach the build URL, inputs and relevant log entry.
 
-For a claim about development efficiency, a finished game and a prompt history leave the comparison unfinished. You would also need task selection, time spent on discarded attempts, human editing time and a comparable development condition. These case studies can motivate such a study without supplying those measurements. [Evaluating a development agent](../evaluation/development-evaluation.md)
+> In three approaches the ghoul reached the edge twice and turned back both times. I saw no fall. The author describes adding gravity and later changing the patrol. These runs show the turn, but leave the behavior after stepping off untested.
+
+To isolate a change, replay the same setup on revisions immediately before and after it. To compare development efficiency, you would also need comparable tasks, the time spent on discarded attempts and human edits, and a comparison workflow. See [evaluating a development agent](../evaluation/development-evaluation.md).

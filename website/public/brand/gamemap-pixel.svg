@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 78 16" fill-rule="evenodd">
+  <title>GameMap</title>
+  <defs>
+    <path id="a" d="M1 3H8V4H9V12H1V11H0V7H1V6H6V5H1ZM3 8V10H6V8Z"/>
+    <g id="game">
+      <path d="M2 0H9V1H10V4H7V3H3V9H7V8H5V6H10V11H9V12H2V11H1V10H0V2H1V1H2Z"/>
+      <use href="#a" x="11"/>
+      <path d="M21 3H27V4H28V3H33V4H34V12H31V6H29V12H26V6H24V12H21Z"/>
+      <path d="M36 3H43V4H44V9H38V10H44V12H36V11H35V4H36ZM38 5V7H41V5Z"/>
+    </g>
+    <g id="map">
+      <path d="M46 0H49V1H50V3H51V5H53V3H54V1H55V0H58V12H55V6H54V8H53V9H51V8H50V6H49V12H46Z"/>
+      <use href="#a" x="59"/>
+      <path d="M69 3H77V4H78V11H77V12H72V15H69ZM72 6V9H75V6Z"/>
+    </g>
+  </defs>
+  <use href="#game" fill="#a9adc9" y=".65"/>
+  <use href="#map" fill="#ba3a38" y=".65"/>
+  <use href="#game" fill="#fffaf1"/>
+  <use href="#map" fill="#ff7856"/>
+</svg>

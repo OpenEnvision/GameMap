@@ -1,100 +1,114 @@
 [
   {
-    "title": "Research methods",
-    "description": "Evidence for claims about playing games and developing them.",
+    "title": "Evaluation methods",
+    "description": "Experimental controls, paired statistics, replication and player studies.",
     "pages": [
-      ["guides/reading-guide", "Trace a claim to its source"],
-      ["evaluation/playing-policies", "Compare game-playing policies"],
-      ["evaluation/development-evaluation", "Evaluate a game development agent"]
-    ]
+      ["guides/reading-guide", "Experiment design"],
+      ["evaluation/playing-policies", "Policy comparison"],
+      ["evaluation/development-evaluation", "Development agent evaluation"],
+      ["evaluation/statistics", "Paired comparisons"],
+      ["evaluation/benchmarks", "Benchmark reproduction"],
+      ["evaluation/player-experience", "Player experience research"]
+    ],
+    "sections": {
+      "guides/reading-guide": "Study design and evaluation",
+      "evaluation/statistics": "Inference and replication"
+    }
   },
   {
     "title": "Game AI systems",
-    "description": "Level generators, runtime characters, world models, and tools that modify a game project.",
+    "description": "Navigation, NPC decisions, policy learning and generated environments.",
     "pages": [
-      ["ecosystem/level-generators", "Measure a level generator"],
-      ["ecosystem/runtime-npcs", "Runtime AI & NPCs"],
+      ["ecosystem/decision-making", "NPC decision-making"],
+      ["ecosystem/navigation", "Pathfinding and local avoidance"],
+      ["ecosystem/runtime-npcs", "Runtime NPC behavior"],
+      ["ecosystem/learning-agents", "Learning and generalization"],
+      ["ecosystem/adaptation", "Dynamic difficulty"],
       ["ecosystem/world-models", "World models"],
-      ["ecosystem/agents", "Agents, skills & MCP"],
-      ["ecosystem/2d-3d-development", "2D & 3D development"]
-    ]
+      ["ecosystem/level-generators", "Procedural level generation"],
+      ["ecosystem/2d-3d-development", "2D and 3D scene generation"],
+      ["ecosystem/agents", "Agents, skills and MCP"]
+    ],
+    "sections": {
+      "ecosystem/decision-making": "Behaviour and navigation",
+      "ecosystem/learning-agents": "Training and adaptation",
+      "ecosystem/level-generators": "Generation and integration"
+    }
   },
   {
-    "title": "Experiments and playtests",
-    "description": "Prototype mechanics, observe players, and reproduce published comparisons.",
+    "title": "Prototyping and testing",
+    "description": "Core loops, movement, cameras, narrative, interface design and playtests.",
     "pages": [
-      ["ecosystem/engines", "Game engines"],
-      ["guides/practical-guide", "Prototype a game rule in Three.js"],
-      ["guides/level-design", "Graybox and playtest"],
-      ["evaluation/gameplay-state", "State, resets & replays"],
-      ["evaluation/benchmarks", "Read and compare benchmarks"],
-      ["guides/browser-game-case-study", "Study browser game cases"]
-    ]
+      ["guides/game-design", "Core loops and economies"],
+      ["guides/movement-2d", "2D platform movement"],
+      ["guides/camera-3d", "3D camera design"],
+      ["guides/level-design", "Level design and playtesting"],
+      ["guides/narrative", "Branching quests and AI dialogue"],
+      ["guides/feedback", "UI, audio and accessibility"],
+      ["ecosystem/engines", "Engine comparison"],
+      ["guides/practical-guide", "Three.js rule testing"],
+      ["evaluation/gameplay-state", "Save states and replays"],
+      ["guides/browser-game-case-study", "Browser game case studies"]
+    ],
+    "sections": {
+      "guides/game-design": "Mechanics and space",
+      "guides/narrative": "Interaction and storytelling",
+      "ecosystem/engines": "Build and test"
+    }
   },
   {
-    "title": "Production",
-    "description": "Working with engine changes, build failures, and release candidates.",
+    "title": "Production engineering",
+    "description": "Engine integration, inference latency, multiplayer state and release criteria.",
     "pages": [
-      ["production/overview", "Production workflow map"],
-      ["production/tools", "Production tool reference"],
-      ["production/engine-operations", "Verify an engine edit"],
-      ["production/work-orders", "Production work orders"],
-      ["production/release-readiness", "Release candidate checks"],
-      ["production/studio-case-studies", "Studio case studies"],
+      ["production/overview", "Production workflow"],
+      ["production/tools", "Tool selection"],
+      ["production/work-orders", "Task specifications"],
+      ["production/engine-operations", "Engine edit verification"],
       ["production/native-operations", "Engine commands and logs"],
-      ["production/debugging", "Debug game behavior"]
-    ]
+      ["production/inference", "Runtime AI inference"],
+      ["production/multiplayer", "Multiplayer AI and synchronization"],
+      ["production/debugging", "Performance diagnostics"],
+      ["production/release-readiness", "Release readiness"],
+      ["production/studio-case-studies", "Studio case studies"]
+    ],
+    "sections": {
+      "production/overview": "Production planning",
+      "production/engine-operations": "Engine and runtime",
+      "production/debugging": "Profiling and delivery"
+    }
   },
   {
-    "title": "Art & asset pipeline",
-    "description": "Generating, importing, and reviewing game assets.",
+    "title": "Art and asset pipelines",
+    "description": "Sprites, meshes, materials, character animation and visual verification.",
     "pages": [
-      ["assets/generative-tools", "Generative tools"],
-      ["assets/api-terms", "API boundaries"],
-      ["assets/generation-delivery", "Generation & delivery"],
-      ["assets/validation", "Asset validation"],
+      ["assets/sprite-pipeline", "2D sprites and tile seams"],
+      ["assets/generative-tools", "Texture generation"],
+      ["assets/mesh-materials", "3D meshes and PBR materials"],
+      ["assets/character-motion", "Animation retargeting"],
       ["assets/selection", "Asset selection"],
-      ["assets/visual-evidence", "Capture visual evidence"],
-      ["assets/visual-feedback", "Review visuals and request changes"]
-    ]
+      ["assets/generation-delivery", "Asset delivery"],
+      ["assets/validation", "Asset validation"],
+      ["assets/visual-evidence", "Frame capture and analysis"],
+      ["assets/visual-feedback", "Visual regression testing"],
+      ["assets/api-terms", "API terms and distribution"]
+    ],
+    "sections": {
+      "assets/sprite-pipeline": "Art production",
+      "assets/selection": "Selection and import",
+      "assets/visual-evidence": "Visual quality and rights"
+    }
   },
   {
     "title": "Skills & practice",
-    "description": "Practical skill packages, templates, and their source boundaries.",
+    "description": "Level design methods, playtest reports and review templates.",
     "pages": [
       ["skills/level-design/SKILL", "Level design skill"],
-      ["skills/level-design/LICENSE", "Skill attribution & license"]
+      ["skills/level-design/LICENSE", "Attribution and license"]
     ]
   },
   {
-    "title": "Reference",
-    "description": "The full resource catalog, testing library, and source attribution.",
-    "pages": [
-      ["reference/catalog", "Full resource catalog"],
-      ["reference/testing-library", "Testing library"],
-      ["reference/media-sources", "Media sources"],
-      ["reference/logo-sources", "Logo sources"]
-    ]
-  },
-  {
-    "title": "GameMap evidence records",
-    "description": "Source revisions, case reviews, and coverage limits for the GameMap catalog.",
-    "pages": [
-      ["evaluation/agent-interfaces", "Agent interface source checks"],
-      ["evaluation/community-cases", "Community game case review"],
-      ["evaluation/review-coverage", "Catalog review log"],
-      ["evaluation/source-revisions", "Pinned source revisions"],
-      ["production/coverage-gaps", "GameMap coverage gaps"]
-    ]
-  },
-  {
-    "title": "About this atlas",
-    "description": "Project overview, contribution standards, and site maintenance.",
-    "pages": [
-      ["overview", "Project overview"],
-      ["contributing", "Contributing"],
-      ["project/deployment", "Development & deployment"],
-      ["project/content-model", "Content model & coverage"]
-    ]
+    "title": "About GameMap",
+    "description": "What GameMap covers and how the collections are organized.",
+    "pages": [["overview", "Project overview"]]
   }
 ]

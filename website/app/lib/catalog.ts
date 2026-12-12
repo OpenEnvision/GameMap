@@ -42,6 +42,7 @@ export { LayoutGrid };
 
 export const categoryGlyphs: Record<Category, LucideIcon> = {
   agents: Code2,
+  "engine-mcp": Cable,
   engines: Boxes,
   "2d": Gamepad2,
   "3d": Layers3,
@@ -54,6 +55,8 @@ export const categoryGlyphs: Record<Category, LucideIcon> = {
 };
 
 export const typeGlyphs: Record<ResourceType, LucideIcon> = {
+  model: Sparkles,
+  mcp: Cable,
   agent: Bot,
   framework: Workflow,
   skill: ScrollText,
@@ -92,12 +95,24 @@ export const testingKindGlyphs: Record<TestingResource["kind"], LucideIcon> = {
   fixture: Joystick,
 };
 
+export const skillTopicGlyphs: Record<string, LucideIcon> = {
+  "game-ai": Bot,
+  design: ScrollText,
+  gameplay: Gamepad2,
+  assets: Palette,
+  testing: ListChecks,
+};
+
 export const agentKindGlyphs: Record<AgentGameResource["kind"], LucideIcon> = {
   skill: BookOpen,
   bridge: Cable,
   framework: Boxes,
+  "asset-tool": Palette,
+  "development-playtesting": ListChecks,
   evaluation: ChartNoAxesCombined,
-  "gameplay-evaluation": Gamepad2,
+  "gameplay-agent": Bot,
+  "gameplay-tool": Gamepad2,
+  "gameplay-evaluation": ChartNoAxesCombined,
   workflow: Workflow,
   "code-example": CodeXml,
   client: Bot,

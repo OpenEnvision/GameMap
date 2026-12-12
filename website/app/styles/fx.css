@@ -266,10 +266,10 @@
       translate: 0 22px;
     }
   }
-  :where(main, #nd-page) :where(h1) {
+  :where(main) :where(h1) {
     animation: fx-title 1200ms var(--ease-expo) 120ms backwards;
   }
-  :where(main, #nd-page)
+  :where(main)
     :where(
       :is(.kicker, .eyebrow, .small-label, .chip, nav, span, small, p):has(
         + h1
@@ -280,34 +280,32 @@
     ) {
     animation: fx-lift 950ms var(--ease-expo) backwards;
   }
-  :where(main, #nd-page) :where(:has(+ h1)) {
+  :where(main) :where(:has(+ h1)) {
     animation-delay: 30ms;
   }
-  :where(main, #nd-page) :where(h1 + *) {
+  :where(main) :where(h1 + *) {
     animation-delay: 320ms;
   }
-  :where(main, #nd-page) :where(h1 + * + *) {
+  :where(main) :where(h1 + * + *) {
     animation-delay: 400ms;
   }
-  :where(main, #nd-page) :where(h1 + * + * + *) {
+  :where(main) :where(h1 + * + * + *) {
     animation-delay: 480ms;
   }
   /* While the first-visit intro plays, the entrance waits for the curtain. */
-  html:not([data-fx-intro="off"]) :where(main, #nd-page) h1 {
+  html:not([data-fx-intro="off"]) :where(main) h1 {
     animation-delay: calc(var(--fx-intro-curtain) + 100ms);
   }
-  html:not([data-fx-intro="off"]) :where(main, #nd-page) :where(:has(+ h1)) {
+  html:not([data-fx-intro="off"]) :where(main) :where(:has(+ h1)) {
     animation-delay: calc(var(--fx-intro-curtain) + 40ms);
   }
-  html:not([data-fx-intro="off"]) :where(main, #nd-page) :where(h1 + *) {
+  html:not([data-fx-intro="off"]) :where(main) :where(h1 + *) {
     animation-delay: calc(var(--fx-intro-curtain) + 280ms);
   }
-  html:not([data-fx-intro="off"]) :where(main, #nd-page) :where(h1 + * + *) {
+  html:not([data-fx-intro="off"]) :where(main) :where(h1 + * + *) {
     animation-delay: calc(var(--fx-intro-curtain) + 360ms);
   }
-  html:not([data-fx-intro="off"])
-    :where(main, #nd-page)
-    :where(h1 + * + * + *) {
+  html:not([data-fx-intro="off"]) :where(main) :where(h1 + * + * + *) {
     animation-delay: calc(var(--fx-intro-curtain) + 440ms);
   }
 }

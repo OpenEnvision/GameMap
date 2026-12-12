@@ -1,4 +1,59 @@
 {
+  "example:ephemera-claude-code": {
+    "description": "沿着海洋行星 Dawnhollow 的黑沙海湾漫步，借喷气背包跃上玄武岩峭壁，再飞往卫星。从海岸到太空，同一片地貌随视角逐渐展开。",
+    "aiUse": "开发者 0xWerz 在项目介绍和致谢中明确提到使用了 Claude Code，未逐项说明它参与了哪些系统。",
+    "steps": [
+      "用 WASD 沿岸行走，按住空格键启动喷气背包，按 Ctrl 降落到崖顶。",
+      "按 V 切换到自由飞行，滚动滚轮调节速度。飞离行星时按 G 校平地平线。",
+      "打开 unreal/Source/Ephemera/Private/Player 目录下的 EphemeraPlayer.cpp，对照操作查看移动与飞行的实现。"
+    ]
+  },
+  "example:xianxia-slg-claude-code": {
+    "title": "仙侠 SLG + VN 游戏",
+    "description": "在分支对话中选择剧情走向，分配精力完成宗门任务，再用收集的灵草、灵石炼丹。这款修仙养成游戏可在 Cocos Creator 中本地预览。",
+    "aiUse": "作者从设计文档、架构规划到实现都借助了 AI。工具清单列明 Claude Code 生成代码，MiniMax 2.7 生成文案，Cocos MCP 用于搭建场景。",
+    "steps": [
+      "用 Cocos Creator 3.8.7 打开项目，预览 assets/mian.scene。作者列出的运行环境为 Node.js 18 及以上。",
+      "选择一个对话选项，在 DialogueEngine.ts 中跟踪它的 next 字段，找到对应的下一句对白。",
+      "对照丹方和库存，查看 AlchemyEngine.ts 的 canCraft 如何在炼丹前检查境界、灵草、灵石和灵兽蛋数量。"
+    ]
+  },
+  "example:afterimage-claude-code": {
+    "description": "踩住开关，回到起点，让上一次行动留下的残影替你撑开门。四间等距视角谜室逐步增加难度，最多要同时调度五个残影。",
+    "aiUse": "参加布里斯托游戏创作赛的团队说明，Claude Code 辅助编程，PixelLab 生成像素画，ElevenLabs 生成音效与音乐。片尾另有一首合成乐曲。",
+    "steps": [
+      "走上地板开关，停留几秒，按 R 保存这段行动。",
+      "等残影按原路走到开关上，趁它还站在开关上时穿过门。",
+      "若时间不够，用数字键 1–5 选中旧记录，重新录制并延长停留时间。查看 AfterimageManager.cs 如何保存记录，以及 AfterimageReplayer.cs 如何回放。"
+    ]
+  },
+  "example:reflex-age-claude-code": {
+    "description": "等信号、点目标、找色差，约一分钟完成五项鼠标挑战。结算页会列出各项得分和趣味“反应年龄”，还可将成绩记入本地当日榜。",
+    "aiUse": "作者使用 Claude Code 编写了前两版。为解决玩家中途离开展台的问题，作者在 Rider 内通过 JetBrains Air 调用 Claude Code，并在提交前审查了 0.3.0 版的修复。",
+    "steps": [
+      "等信号变绿再点击。依次命中八个目标，下一关只点绿色圆形，避开红色方块。",
+      "让移动条停在金线上，再找出颜色深浅不同的方块。结算后比较五项得分。",
+      "再开一局，连续 20 秒不点击鼠标，观察游戏是否返回标题页，并确认这局成绩没有保存。"
+    ]
+  },
+  "example:otherlife-life-crossroads": {
+    "title": "Otherlife / 人生岔路",
+    "description": "抽签决定出生地，在学业、工作和关系中作出选择，也能返回过去的决定，走出另一条时间线。",
+    "aiUse": "LancerLSY 指导 Codex 完成了大部分实现。公开网页版使用本地故事引擎。自部署版可选接入 DeepSeek，补充对话与叙事，重大结果仍由模拟规则结算。",
+    "steps": [
+      "在浏览器里开启一段人生，跟随一个早期事件做出选择。",
+      "回到某个决定前，比较两条分支。",
+      "阅读作者的 Codex 开发记录，再看看本地规则如何结算剧情事件。"
+    ]
+  },
+  "example:nomad-space-shooter": {
+    "description": "驾驶飞船闯过三关敌军编队和首领战。游戏使用 Canvas 绘制，支持键盘和手柄。",
+    "aiUse": "Nomad Worker Studio 用日语给 Claude Code 下达指令，完成规划、实现和发布，并让它做了键盘暂停等定向修改。",
+    "steps": [
+      "开始一局，试试移动、射击和暂停。",
+      "对照作者的设计稿，查看单个 HTML 文件中的敌人编队和输入逻辑。"
+    ]
+  },
   "example:cloud-crush-gemini-cli": {
     "title": "Cloud Crush：用 Gemini CLI 制作消除游戏",
     "description": "在 8×8 棋盘上匹配云服务图标，争夺限时高分并创造特殊 Gemini 宝石。Google 公开完整 Go 游戏及 Gemini CLI 开发教程。",
@@ -222,22 +277,6 @@
     "title": "3AGameFactory · 村庄任务",
     "description": "穿过风格化村庄，收集宝藏并观察任务推进。"
   },
-  "demo:streamrender-car": {
-    "title": "StreamRender-H3 · 从引擎到神经渲染",
-    "description": "同步比较引擎输入与相应的神经渲染画面。"
-  },
-  "demo:recording-streamrender-h3": {
-    "title": "StreamRender-H3 · 引擎与神经渲染对照",
-    "description": "官方同步比较：左侧为引擎输出，右侧为流式神经渲染，两幅画面均完整展示。"
-  },
-  "demo:solar-voxel": {
-    "title": "SolarRenderer · 体素世界的视觉转换",
-    "description": "简单体素场景转成风格丰富、持续运动的世界。"
-  },
-  "demo:recording-solarrenderer": {
-    "title": "SolarRenderer · 官方演示片",
-    "description": "先预览官方赛博朋克街景，再观看完整影片中的更多结构控制与生成渲染示例。"
-  },
   "demo:recording-opengame": {
     "title": "OpenGame · 猫咪塔防演示",
     "description": "OpenGame 官方演示，展示生成的像素游戏如何运行。"
@@ -255,14 +294,7 @@
     "description": "作者发布的生成式波西米亚风客厅导览。"
   },
   "collection:awesome-ai-built-games": {
-    "description": "按动作、竞速、冒险、策略、解谜和街机等方向整理的社区游戏集，各项目公开源码的程度不同。"
-  },
-  "collection:open-source-ai-game-jam": {
-    "description": "浏览在代码、资产或玩法中使用 AI 的 Game Jam 作品；活动名称中的开源指 AI 工具，并不保证每个游戏都公开源码。"
-  },
-  "collection:claude-community-use-cases": {
-    "title": "Claude 社区案例",
-    "description": "寻找创作者演示和开发记录；此项目集也包含游戏之外的影片、工具与实验。"
+    "description": "按类型整理的 AI 辅助开发游戏，提供试玩入口，并尽可能标注开发工具和引擎。"
   },
   "example:fable52-papertrails": {
     "title": "纸径 · Papertrails",
@@ -334,8 +366,62 @@
     "description": "2026-11-20，两位创作者发布了用三个不同前沿模型完成的近似相同命题。天灯漂流有同一作者的 Claude Fable 5.2 版与 GPT-6.2 Astra 版；Mall Action 有另一作者的 GPT-6.2 Astra 版与 Claude Opus 5.5 版。四个可玩构建在街机里并列展示并附源码查看器，是可复现地比较同一命题在不同模型下如何被理解的一组材料。",
     "aiUse": "这是一条关于多模型对照的方法条目，不是对单一代理的归因。街机为每个构建分别标注模型：Claude Fable 5.2、GPT-6.2 Astra 与 Claude Opus 5.5（街机记录核于 2026-11-22）。GameMap 只汇总已公开记录，未重跑构建，也未审计作者身份。"
   },
-  "collection:fable52-games-arcade": {
-    "title": "Fable 5.2 游戏街机",
-    "description": "由前沿模型构建的浏览器游戏社区街机；最初的 fable52.games 入口现已跳转到此处。GameMap 于 2026-11-22 复核了公开构建索引：共列出 94 个构建，跨越多个模型版本，各构建是否公开提示词、源码仓库以及许可情况都不相同。这是一个发现入口，不是对每一款游戏的完整认证目录：GameMap 未运行这些构建，未审计作者身份，也未确认复用权利。较早的 Fable 相关卡片来自 2026-11-19 的供给目录；其模型标签只用于已核查 README 明确点名的版本，不是独立的作者身份审计，也不构成对所用编码客户端的判定。"
+  "collection:awesome-ai-browser-games": {
+    "description": "汇总免费浏览器游戏，按 AI 的用途组织条目，涵盖辅助开发、生成对话等玩法。"
+  },
+  "collection:awesome-opus-games": {
+    "description": "收集使用 Claude Opus 5.5 制作的游戏，附截图、试玩入口和已公开的源码仓库。"
+  },
+  "collection:astra-game-source-collection": {
+    "description": "按类型整理使用 GPT-6 Astra 制作的游戏，附试玩入口、作者笔记，以及已公开的源码或提示词。"
+  },
+  "collection:vibegamer-awesome-ai-games": {
+    "description": "可按模型或游戏类型查找 AI 制作的网页游戏，条目附创作者和试玩链接。"
+  },
+  "collection:gamesbyai-open-catalog": {
+    "description": "将社区提交的游戏整理成 YAML 条目，记录发行入口、创作者、游戏引擎，以及作者披露的 AI 工具。"
+  },
+  "collection:shyboy-ai-made-games": {
+    "title": "AI 游戏收录",
+    "description": "中文维护的网页和单机游戏清单，附发行入口、作者信息，以及仓库内可运行的单文件 HTML 游戏。"
+  },
+  "collection:awesome-ai-game-case": {
+    "description": "双语试玩索引，汇集游戏和演示、作者链接，并标明哪些 AI 制作流程仍待作者确认。"
+  },
+  "collection:ai-game-hub": {
+    "description": "收录包括台湾和日本创作者在内的浏览器游戏。这份清单要求作者或游戏发布页明确标注至少一种 AI 工具。"
+  },
+  "collection:vibegamedb": {
+    "description": "可按平台、语言、AI 工具及发行状态筛选网页、桌面和移动端游戏，条目注明相关证据。"
+  },
+  "collection:awesome-ai-game-runtime": {
+    "description": "收录在游玩中使用 AI 的游戏，涵盖 NPC 对话、互动故事、模拟和派对玩法。"
+  },
+  "collection:awesome-ai-native-games-collection": {
+    "description": "按 AI 机制和游戏类型整理的双语研究目录，标明各游戏、试玩版和原型的发行状态。"
+  },
+  "collection:awesome-open-source-ai-native-games": {
+    "description": "开源 AI 原生游戏清单，附试玩入口和原始代码链接。仓库也有单独的浏览器游戏起步项目。"
+  },
+  "collection:ai-playable": {
+    "description": "查找游玩时实时运行 AI 的游戏和模组，可按语音或文字 NPC、AI 主持人、本地或在线推理筛选。"
+  },
+  "collection:zadely-ai-browser-games": {
+    "description": "Zadely 按类型整理的 AI 制作网页游戏清单，附作者链接、启动条件和操作说明。"
+  },
+  "collection:awesome-html-games": {
+    "description": "中文维护的 AI 生成 HTML5 游戏收藏，提供试玩入口、原始源码出处和部分离线归档。"
+  },
+  "collection:browsergaming-ai-built-games": {
+    "description": "收集了许多 3D 网页游戏。条目记录游戏引擎，并链接作者披露或 Game Jam 的 AI 使用依据。"
+  },
+  "collection:awesome-fable-games": {
+    "description": "多语言的 Fable 5.2 游戏和交互世界清单，附作者信息和动图预览，并单列视频演示。"
+  },
+  "collection:player1ai-codex-games": {
+    "description": "免费网页游戏专题，收录注明使用 ChatGPT、Codex 或 GPT 模型的作品，附试玩入口和作者的制作说明。"
+  },
+  "collection:prompt-arcade-gemini-games": {
+    "description": "收录公开注明使用 Gemini 的浏览器游戏，每个条目说明玩法和试玩入口。"
   }
 }

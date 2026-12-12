@@ -1,0 +1,484 @@
+[
+  {
+    "id": "msdf-bmfont-xml",
+    "name": "msdf-bmfont-xml",
+    "category": "2d",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Build a scalable bitmap font atlas for score counters, menus and localized HUD text.",
+    "detail": "Put the characters used by your interface in a text file and pass it to the CLI with --charset-file. Load the resulting PNG and BMFont .fnt file together in a renderer that supports MSDF. Try a score with punctuation and the widest translated label at two sizes. If a glyph is missing, check both the font and the character list before increasing the atlas size.",
+    "url": "https://github.com/soimy/msdf-bmfont-xml",
+    "links": [
+      {
+        "label": "Font atlas examples",
+        "url": "https://soimy.github.io/msdf-bmfont-xml/"
+      },
+      {
+        "label": "Generator license",
+        "url": "https://github.com/soimy/msdf-bmfont-xml/blob/master/LICENSE.md"
+      }
+    ],
+    "tags": [
+      "Bitmap fonts",
+      "MSDF",
+      "Font atlases",
+      "Localization"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "unity-sprite-editor",
+    "name": "Unity Sprite Editor",
+    "category": "2d",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Slice a sprite sheet into individual frames by grid size, row and column count, or transparent gaps.",
+    "detail": "For a walk cycle laid out in four columns and two rows, set Sprite Mode to Multiple. Choose Grid By Cell Count in the Slice menu and check all eight rectangles before applying. Use Automatic for irregularly spaced sprites separated by transparent pixels. If one frame splits into pieces, inspect disconnected details such as a shadow and adjust the rectangle manually.",
+    "url": "https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/sprite/use-editor",
+    "links": [
+      {
+        "label": "Import a sprite sheet",
+        "url": "https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/sprite/import-images-sprites"
+      },
+      {
+        "label": "Unity Editor software terms",
+        "url": "https://unity.com/legal/editor-terms-of-service/software"
+      }
+    ],
+    "tags": [
+      "Sprite sheets",
+      "Sprite slicing",
+      "Frame animation",
+      "Unity"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "unity-2d-lights",
+    "name": "Unity Light 2D",
+    "category": "2d",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Light selected sprite layers in Unity URP and control how scenery blocks a moving light.",
+    "detail": "Give a cave a dim Global light, then add a Spot light to the player. Use Target Sorting Layers to light the cave and character while leaving interface sprites alone. Add a Shadow Caster 2D to a pillar and walk around it. If the pillar casts no shadow, check the caster and shadow settings before changing the light intensity.",
+    "url": "https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-index/2dlight-properties",
+    "links": [
+      {
+        "label": "2D shadow setup",
+        "url": "https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-index/2d-shadows/2dshadows"
+      },
+      {
+        "label": "Unity Editor software terms",
+        "url": "https://unity.com/legal/editor-terms-of-service/software"
+      }
+    ],
+    "tags": [
+      "2D lighting",
+      "Sprite shadows",
+      "Sorting layers",
+      "Unity URP"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "godot-2d-particles",
+    "name": "Godot GPUParticles2D",
+    "category": "2d",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Author a one-shot burst of GPU particles for a pickup, landing or impact in Godot.",
+    "detail": "Add a GPUParticles2D node with a ParticleProcessMaterial. Enable One Shot and raise Explosiveness so the particles leave together. Adjust Lifetime to let the burst clear before the next pickup. Trigger the effect at the edge of the camera. If the particles disappear while still in view, regenerate the visibility rectangle in the Particles menu.",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html",
+    "links": [
+      {
+        "label": "Particle settings and visibility bounds",
+        "url": "https://docs.godotengine.org/en/stable/classes/class_gpuparticles2d.html"
+      },
+      {
+        "label": "Godot Engine license",
+        "url": "https://godotengine.org/license/"
+      }
+    ],
+    "tags": [
+      "GPU particles",
+      "2D effects",
+      "One-shot bursts",
+      "Godot"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "instant-meshes",
+    "name": "Instant Meshes",
+    "category": "3d",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Retopologize a dense prop by guiding the direction of its new mesh edges with a brush.",
+    "detail": "Load a scanned prop and solve the orientation field first. Brush along important contours such as the rim of a vase, then solve the position field and export the mesh. Compare its silhouette with the scan at gameplay distance. Inspect the inside of the rim and any narrow handles before unwrapping UVs or baking detail.",
+    "url": "https://github.com/wjakob/instant-meshes",
+    "links": [
+      {
+        "label": "Instant Meshes license",
+        "url": "https://github.com/wjakob/instant-meshes/blob/master/LICENSE.txt"
+      }
+    ],
+    "tags": [
+      "Retopology",
+      "Remeshing",
+      "Scanned meshes",
+      "Edge flow"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "xatlas",
+    "name": "xatlas",
+    "category": "3d",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Generate non-overlapping UV charts and pack them into texture atlases for lightmap baking.",
+    "detail": "Add a level mesh to xatlas and call Generate to create a UV channel. Use the returned mesh when exporting. UV seams can split vertices even though the number of indices stays the same. For a second bake at a different resolution, reuse the charts with PackCharts. Check a lit corner for seams and compare texel density across adjacent walls.",
+    "url": "https://github.com/jpcy/xatlas",
+    "links": [
+      {
+        "label": "UV generation examples",
+        "url": "https://github.com/jpcy/xatlas/tree/master/source/examples"
+      },
+      {
+        "label": "xatlas license",
+        "url": "https://github.com/jpcy/xatlas/blob/master/LICENSE"
+      }
+    ],
+    "tags": [
+      "UV unwrapping",
+      "Atlas packing",
+      "Lightmaps",
+      "UV seams"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "blender-node-wrangler",
+    "name": "Blender Node Wrangler",
+    "category": "3d",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Connect a set of PBR textures to a Principled BSDF shader by matching filenames in Blender.",
+    "detail": "Enable Node Wrangler and select a Principled BSDF node. Run Add Principled Texture Setup with the base color, roughness, metallic and normal maps for one prop. Check that the normal texture passes through a Normal Map node. If shiny areas look dull, inspect the filename tags and verify that a gloss map was inverted before reaching Roughness.",
+    "url": "https://github.com/blender/blender/tree/main/scripts/addons_core/node_wrangler",
+    "links": [
+      {
+        "label": "Principled texture setup logic",
+        "url": "https://github.com/blender/blender/blob/main/scripts/addons_core/node_wrangler/operators/add_principled_setup.py"
+      },
+      {
+        "label": "Texture filename tags",
+        "url": "https://raw.githubusercontent.com/blender/blender/main/scripts/addons_core/node_wrangler/preferences.py"
+      }
+    ],
+    "tags": [
+      "PBR materials",
+      "Texture maps",
+      "Normal maps",
+      "Shader nodes"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "gltfpack",
+    "name": "gltfpack",
+    "category": "3d",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Simplify a glTF mesh for a lower level of detail and compress geometry for delivery.",
+    "detail": "For a trial LOD, run gltfpack -i prop.glb -o lod.glb -si 0.5. The ratio targets half the triangles. Compare the silhouette and actual count, then test a separate export with -c. The compressed version needs a loader that supports EXT_meshopt_compression. Use -kn if gameplay code moves named nodes that might otherwise be merged.",
+    "url": "https://github.com/zeux/meshoptimizer/blob/master/gltf/README.md",
+    "links": [
+      {
+        "label": "Download gltfpack binaries",
+        "url": "https://github.com/zeux/meshoptimizer/releases"
+      },
+      {
+        "label": "meshoptimizer license",
+        "url": "https://github.com/zeux/meshoptimizer/blob/master/LICENSE.md"
+      }
+    ],
+    "tags": [
+      "Mesh compression",
+      "Mesh simplification",
+      "LOD",
+      "glTF",
+      "meshoptimizer"
+    ],
+    "stages": [
+      "assets",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "unity-lod-group",
+    "name": "Unity LOD Group",
+    "category": "3d",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Preview when a detailed mesh switches to a simpler one as the object shrinks on screen.",
+    "detail": "Assign the detailed and simplified renderers of a tree to two LOD levels. Drag the camera icon across their boundary in the Inspector and watch the canopy in the Scene view. The threshold uses the tree’s height as a fraction of screen height. If the switch is obvious, adjust the threshold or test Cross Fade, which draws both levels during the transition.",
+    "url": "https://docs.unity.com/en-us/engine/6000.0/manual/analysis/graphics-performance-profiling/simplifying-distant-meshes-with-level-of-detail-lod/class-lodgroup",
+    "links": [
+      {
+        "label": "Mesh LOD workflow",
+        "url": "https://docs.unity.com/en-us/engine/6000.0/manual/analysis/graphics-performance-profiling/simplifying-distant-meshes-with-level-of-detail-lod/level-of-detail"
+      },
+      {
+        "label": "Unity Editor software terms",
+        "url": "https://unity.com/legal/editor-terms-of-service/software"
+      }
+    ],
+    "tags": [
+      "LOD",
+      "Mesh switching",
+      "Cross-fading",
+      "Unity"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "gltf-validator",
+    "name": "Khronos glTF Validator",
+    "category": "3d",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Check glTF 2.0 and GLB exports for format errors in the browser or a build pipeline.",
+    "detail": "Drop a GLB into the browser validator for a local check. Use the issue codes and object paths in the report to trace errors back to the exporter. For a batch, point the CLI at the export folder and save the JSON reports. An error gives a nonzero exit code. After fixing the file, load it in the target engine to check materials and animation playback.",
+    "url": "https://github.khronos.org/glTF-Validator/",
+    "links": [
+      {
+        "label": "Command-line validation",
+        "url": "https://github.com/KhronosGroup/glTF-Validator"
+      },
+      {
+        "label": "Validation issue codes",
+        "url": "https://github.com/KhronosGroup/glTF-Validator/blob/main/ISSUES.md"
+      }
+    ],
+    "tags": [
+      "glTF validation",
+      "GLB",
+      "Asset validation",
+      "Build automation"
+    ],
+    "stages": [
+      "assets",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "ktx-software",
+    "name": "Khronos KTX-Software",
+    "category": "3d",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Encode images as KTX2 textures and check compatibility with the glTF Basis Universal extension.",
+    "detail": "Run ktx create on the same texture with BasisLZ (ETC1S) and UASTC LDR 4×4, keeping the dimensions and mip levels fixed. Compare file sizes and look for damaged edges or highlights on the target device. For glTF, run ktx validate --gltf-basisu on the chosen file. Confirm that the target loader can transcode the texture before replacing the original.",
+    "url": "https://github.com/KhronosGroup/KTX-Software",
+    "links": [
+      {
+        "label": "KTX2 encoding options",
+        "url": "https://github.khronos.org/KTX-Software/ktxtools/ktx_create.html"
+      },
+      {
+        "label": "Validate KTX2 for glTF",
+        "url": "https://github.khronos.org/KTX-Software/ktxtools/ktx_validate.html"
+      },
+      {
+        "label": "KTX component licenses",
+        "url": "https://github.com/KhronosGroup/KTX-Software/blob/main/LICENSE.md"
+      }
+    ],
+    "tags": [
+      "Texture compression",
+      "KTX2",
+      "Basis Universal",
+      "UASTC",
+      "glTF"
+    ],
+    "stages": [
+      "assets",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "unreal-live-link-face",
+    "name": "Live Link Face",
+    "category": "3d",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Stream facial motion from a supported phone to a MetaHuman in Unreal Engine.",
+    "detail": "Start Live Link Face on a compatible phone. In Unreal Engine, add a Live Link Face source, connect to the device and assign the resulting subject to the character. Test a blink and a short line of dialogue before a longer take. If the phone does not appear in discovery, check that it shares a network subnet with the computer and that the app is running.",
+    "url": "https://dev.epicgames.com/documentation/en-us/metahuman/using-a-live-link-face-source",
+    "links": [
+      {
+        "label": "Supported capture devices",
+        "url": "https://dev.epicgames.com/documentation/metahuman/metahuman-animator-capture-device-requirements"
+      },
+      {
+        "label": "Live Link Face for iOS",
+        "url": "https://apps.apple.com/us/app/live-link-face/id1495370836"
+      },
+      {
+        "label": "Live Link Face for Android",
+        "url": "https://play.google.com/store/apps/details?id=com.epicgames.facelink"
+      }
+    ],
+    "tags": [
+      "Facial motion capture",
+      "Live Link",
+      "MetaHuman",
+      "Unreal Engine"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "unreal-ik-retargeter",
+    "name": "Unreal Engine IK Retargeter",
+    "category": "3d",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Transfer animation between skeletons with different proportions and preview foot contact before export.",
+    "detail": "Define matching leg chains on the source and target IK Rigs. Align their retarget poses, then preview a walk cycle on the target character. Pause where a foot should stay planted and advance several frames. If the foot slides or floats, inspect the chain mapping, IK goals and root offset before exporting the animation.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-rig-animation-retargeting-in-unreal-engine",
+    "links": [
+      {
+        "label": "Retarget a biped animation",
+        "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/retargeting-bipeds-with-ik-rig-in-unreal-engine"
+      },
+      {
+        "label": "Unreal Engine EULA",
+        "url": "https://www.unrealengine.com/eula/unreal"
+      }
+    ],
+    "tags": [
+      "Animation retargeting",
+      "Inverse kinematics",
+      "Foot contact",
+      "Unreal Engine"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "godot-interactive-music",
+    "name": "Godot AudioStreamSynchronized",
+    "category": "audio",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Layer synchronized music stems and bring the drums forward as a game scene becomes more intense.",
+    "detail": "Export a melody and drum loop with the same start and length. Add both to AudioStreamSynchronized and start playback once through AudioStreamPlayer. Raise the drum level with set_sync_stream_volume as the player approaches danger. Listen across several loop boundaries. A looping stem keeps playback alive, so check the stop behavior when the scene ends.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_audiostreamsynchronized.html",
+    "links": [
+      {
+        "label": "Background music playback",
+        "url": "https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html"
+      },
+      {
+        "label": "Godot Engine license",
+        "url": "https://godotengine.org/license/"
+      }
+    ],
+    "tags": [
+      "Adaptive music",
+      "Music stems",
+      "Synchronized playback",
+      "Godot"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  }
+]

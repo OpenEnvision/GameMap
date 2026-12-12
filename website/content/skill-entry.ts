@@ -12,6 +12,7 @@ export function levelDesignToolkit(): AgentGameResource {
     title: resource.name,
     summary: resource.summary,
     kind: "skill",
+    purpose: "create",
     agents: ["agent-neutral"],
     engine: "Engine-agnostic · primarily 3D level design",
     sourceUrl: resource.url,

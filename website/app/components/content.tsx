@@ -18,16 +18,45 @@ import type {
   ContentSection,
   Fact,
 } from "../../content/models";
-import { contentKinds, originalGameLink } from "../../content/models";
+import {
+  contentKinds,
+  hasGameMakingOf,
+  originalGameLink,
+} from "../../content/models";
+import {
+  agentActions,
+  agentConnectionFacts,
+  agentConnections,
+} from "../../content/agent-presentation";
 import { groupRecordings } from "../../content/media";
 import { pages } from "../../content/site";
+import { guideLibrary } from "../../content/guide-library";
+import type { Resource } from "../../src/types";
 import { publicAsset } from "../../src/publicAsset";
 import { pillars } from "../lib/pillars";
-import { seeded } from "../lib/motion";
+import { typeLabels } from "../lib/catalog";
+import { PixelIcon } from "./home/pixel-icon";
+import { researchQuery } from "../lib/research-catalog";
+import { researchReadiness } from "../../content/research-browser";
 import {
-  researchReadiness,
-  researchSnapshot,
-} from "../../content/research-browser";
+  researchSnapshotKind,
+  researchVersionLabels,
+} from "../../content/research-evidence";
+
+export function researchReturnPath(state: unknown) {
+  if (!state || typeof state !== "object" || !("researchSearch" in state))
+    return undefined;
+  const search = state.researchSearch;
+  if (
+    typeof search !== "string" ||
+    !search.startsWith("?") ||
+    search.includes("#")
+  )
+    return undefined;
+  const query = researchQuery(new URLSearchParams(search));
+  return query.size ? `${pages.research.path}?${query}` : undefined;
+}
+
 export function ContentLink({
   href,
   children,
@@ -97,7 +126,11 @@ function Facts({ items }: { items: Fact[] }) {
             {item.type === "group" ? (
               <Facts items={item.items} />
             ) : item.type === "link" ? (
-              <ContentLink href={item.url}>{item.url}</ContentLink>
+              <ContentLink href={item.url}>
+                {/^\/(?!\/)/.test(item.url)
+                  ? t("Open related record")
+                  : item.url}
+              </ContentLink>
             ) : (
               t(item.value)
             )}
@@ -334,14 +367,12 @@ export function ContentCard({
   >;
 }) {
   const { t } = useSiteI18n();
-  const nativeChinese = entry.key.startsWith("document:zh/");
-  const descriptionLanguage =
-    entry.descriptionLanguage || (nativeChinese ? "zh" : undefined);
+  const descriptionLanguage = entry.descriptionLanguage;
   return (
     <article className="content-card" data-content-ref={entry.key}>
       <span className="small-label">{t(contentKinds[entry.kind].label)}</span>
       <SourceLanguage english={entry.descriptionLanguage === "en"} />
-      <h3 lang={nativeChinese ? "zh-CN" : undefined}>
+      <h3>
         <Link to={entry.url}>
           {entry.title}
           <ArrowRight size={15} />
@@ -432,12 +463,89 @@ function specBlocks(blocks: readonly ContentBlock[]) {
 export type ActionIcon =
   "play" | "download" | "code" | "book" | "film" | "link";
 export type HeroAction = { href: string; label: string; icon: ActionIcon };
+
+export function resourceLinkKey(href: string) {
+  return href.replace(/\/+(?=[?#]|$)/, "");
+}
+
+function resourceDestination(href: string): Omit<HeroAction, "href"> {
+  const { hostname, pathname } = new URL(href, "https://gamemap.invalid");
+  if (
+    /^partner\./.test(hostname) ||
+    (hostname.startsWith("developer.") && pathname === "/") ||
+    /\/(?:developers|distribution|submit-your-game)\/?$/.test(pathname)
+  )
+    return { label: "Developer portal", icon: "link" };
+  if (/\/releases\/download\/|\.(?:zip|tgz|exe|dmg)$/i.test(pathname))
+    return { label: "Download", icon: "download" };
+  if (
+    /^(?:docs|doc|developer|documentation)\./.test(hostname) ||
+    /\/(?:docs|doc|documentation|manual|help)(?:\/|$)/.test(pathname)
+  )
+    return { label: "Official documentation", icon: "book" };
+  if (
+    /^(?:github\.com|gitlab\.com|codeberg\.org|projects\.blender\.org)$/.test(
+      hostname,
+    )
+  )
+    return { label: "Open repository", icon: "code" };
+  return { label: "Project website", icon: "link" };
+}
+
+export function resourceActions(resource: Resource): HeroAction[] {
+  const guide = guideLibrary[resource.id];
+  const project =
+    guide?.format !== "docs" && guide?.projectUrl
+      ? {
+          href: guide.projectUrl,
+          label: "Get project",
+          icon: "download" as const,
+        }
+      : undefined;
+  const primary: HeroAction = {
+    href: resource.url,
+    ...(guide?.format === "tutorial"
+      ? { label: "Tutorial", icon: "book" }
+      : resource.type === "paper"
+        ? { label: "Read paper", icon: "book" }
+        : resourceDestination(resource.url)),
+  };
+  const actions =
+    guide?.format === "project" && project
+      ? [project, primary]
+      : project
+        ? [primary, project]
+        : [primary];
+  const { access } = resource;
+  if (access) {
+    for (const [item, icon] of [
+      [access.tutorial, "book"],
+      [access.demo, access.demo.kind === "playable" ? "play" : "link"],
+      [access.source, "code"],
+    ] as const) {
+      if (item.url) actions.push({ href: item.url, label: item.label, icon });
+    }
+  }
+  for (const link of resource.links || []) {
+    actions.push({
+      href: link.url,
+      label: link.label,
+      icon: resourceDestination(link.url).icon,
+    });
+  }
+  const seen = new Set<string>();
+  return actions.filter(({ href }) => {
+    const key = resourceLinkKey(href);
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
 const actionFields: Partial<Record<ContentKind, readonly string[]>> = {
   example: ["demo", "source", "tutorial"],
   foundation: ["demo", "source", "tutorial"],
   "threejs-game": ["demo", "repository_url"],
-  resource: ["url", "links"],
-  agent: ["sourceUrl", "codeUrl", "evidenceUrl"],
   testing: ["access", "sourceUrl"],
   demo: ["originalUrl", "sourceUrl", "resourceId"],
   path: ["previewSelection"],
@@ -449,7 +557,6 @@ const actionIcons: Record<string, ActionIcon> = {
   repository_url: "code",
   sourceUrl: "code",
   codeUrl: "code",
-  url: "code",
   tutorial: "book",
   originalUrl: "film",
 };
@@ -469,6 +576,16 @@ export function heroActions(
   entry: ContentEntry,
   t: (key: string) => string,
 ): HeroAction[] {
+  if (entry.kind === "agent")
+    return agentActions(entry.data).map((action) => ({
+      ...action,
+      label: t(action.label),
+    }));
+  if (entry.kind === "resource")
+    return resourceActions(entry.data).map((action) => ({
+      ...action,
+      label: t(action.label),
+    }));
   if (entry.kind === "repository-research") {
     const repository = entry.data.canonical_repo || entry.data.requested_repo;
     const actions: HeroAction[] = [
@@ -580,9 +697,8 @@ function hashText(text: string) {
   }
   return hash >>> 0;
 }
-const round = (value: number) => Math.round(value * 10) / 10;
 
-/** Catalogue designations for the art hero's annotation ("TOOL · 6019"). */
+/** Short catalogue designations ("TOOL · 6019"). */
 const kindCodes: Partial<Record<ContentKind, string>> = {
   paper: "PAPER",
   "threejs-game": "GAME",
@@ -597,220 +713,21 @@ const kindCodes: Partial<Record<ContentKind, string>> = {
   step: "STEP",
   demo: "DEMO",
   collection: "SET",
-  document: "DOC",
 };
 export const catalogueCode = (entry: ContentEntry) =>
   `${kindCodes[entry.kind] || entry.kind.slice(0, 4).toUpperCase()} · ${hashText(entry.key).toString(16).slice(0, 4).toUpperCase()}`;
 
-/** A deterministic "uncharted world" for records without imagery: a ringed
- *  planet, a few moons and a star field, all seeded by the record key. The
- *  optional label is drawn as a survey annotation: a leader line from the
- *  planet's rim to a mono catalogue code, with moons and stars kept clear. */
-export function OrbitArt({
-  seed,
-  label,
-  className = "",
-}: {
-  seed: string;
-  label?: string;
-  className?: string;
-}) {
-  const uid = "orbit" + useId().replace(/[^a-zA-Z0-9]/g, "");
-  const random = seeded(hashText(seed));
-  const radius = round(112 + random() * 44);
-  const cx = round(500 + (random() - 0.5) * 70),
-    cy = round(400 + (random() - 0.5) * 60);
-  const tilt = round(-26 + random() * 22);
-  const rings = [1.48, 2.02, 2.68].map((scale, index) => ({
-    rx: round(radius * scale),
-    ry: round(radius * scale * (0.22 + random() * 0.1)),
-    index,
-  }));
-  // The annotation (relative to the planet's centre): rim point at -60deg,
-  // an elbow up and out, a short horizontal tail, then the label. It stays
-  // left of x≈800, the part of the viewBox every layout keeps on screen.
-  const rimAngle = (-60 * Math.PI) / 180;
-  const rim = {
-    x: round(Math.cos(rimAngle) * radius * 1.04),
-    y: round(Math.sin(rimAngle) * radius * 1.04),
-  };
-  const elbow = { x: round(rim.x + radius * 0.2), y: round(rim.y - 40) };
-  const tail = { x: round(elbow.x + 30), y: elbow.y };
-  // Generous box around the label text (13px mono, wide tracking).
-  const labelBox = label
-    ? {
-        x0: tail.x - 6,
-        x1: tail.x + 16 + label.length * 11,
-        y0: tail.y - 20,
-        y1: tail.y + 14,
-      }
-    : null;
-  const inLabel = (x: number, y: number, pad = 0) =>
-    labelBox !== null &&
-    x > labelBox.x0 - pad &&
-    x < labelBox.x1 + pad &&
-    y > labelBox.y0 - pad &&
-    y < labelBox.y1 + pad;
-  const tiltRad = (tilt * Math.PI) / 180;
-  const moons = rings.map((ring, index) => {
-    const angle = random() * Math.PI * 2;
-    const moon = {
-      x: round(Math.cos(angle) * ring.rx),
-      y: round(Math.sin(angle) * ring.ry),
-      r: round(index === 2 ? 7 + random() * 6 : 3 + random() * 4),
-    };
-    // Moons live in the tilted ring frame; one that would sit on the label
-    // moves to the opposite side of its ring.
-    const worldX = moon.x * Math.cos(tiltRad) - moon.y * Math.sin(tiltRad),
-      worldY = moon.x * Math.sin(tiltRad) + moon.y * Math.cos(tiltRad);
-    return inLabel(worldX, worldY, moon.r + 6)
-      ? { ...moon, x: -moon.x, y: -moon.y }
-      : moon;
-  });
-  const bands = Array.from({ length: 4 }, () => ({
-    y: round((random() - 0.5) * radius * 1.5),
-    h: round(5 + random() * 18),
-    o: round(0.05 + random() * 0.12),
-  }));
-  const stars = Array.from({ length: 64 }, (_, index) => ({
-    x: round(random() * 1000),
-    y: round(random() * 800),
-    r: round(random() < 0.85 ? 0.5 + random() * 0.9 : 1.4 + random() * 1.2),
-    o: round(0.2 + random() * 0.8),
-    twinkle: index % 9 === 0,
-  })).filter((star) => !inLabel(star.x - cx, star.y - cy, 8));
-  const front = (rx: number, ry: number) =>
-    `M ${-rx} 0 A ${rx} ${ry} 0 0 0 ${rx} 0`;
+/** Decorative landscape for records without an archived image. */
+export function RecordLandscape() {
   return (
-    <svg
-      className={`orbit-art ${className}`.trim()}
-      viewBox="0 0 1000 800"
-      preserveAspectRatio="xMidYMid slice"
-      aria-hidden="true"
-      focusable="false"
-    >
-      <defs>
-        <radialGradient id={`${uid}-planet`} cx="34%" cy="28%" r="78%">
-          <stop offset="0" style={{ stopColor: "var(--art-hi)" }} />
-          <stop offset="0.42" style={{ stopColor: "var(--art-a)" }} />
-          <stop offset="1" style={{ stopColor: "var(--art-b)" }} />
-        </radialGradient>
-        <radialGradient id={`${uid}-shade`} cx="74%" cy="78%" r="78%">
-          <stop offset="0" stopColor="#000" stopOpacity="0.72" />
-          <stop offset="0.62" stopColor="#000" stopOpacity="0" />
-        </radialGradient>
-        <radialGradient id={`${uid}-glow`}>
-          <stop
-            offset="0.5"
-            style={{ stopColor: "var(--art-a)", stopOpacity: 0.42 }}
-          />
-          <stop
-            offset="1"
-            style={{ stopColor: "var(--art-a)", stopOpacity: 0 }}
-          />
-        </radialGradient>
-        <clipPath id={`${uid}-clip`}>
-          <circle r={radius} />
-        </clipPath>
-      </defs>
-      <g className="orbit-art-stars">
-        {stars.map((star, index) => (
-          <circle
-            key={index}
-            className={star.twinkle ? "is-twinkle" : undefined}
-            cx={star.x}
-            cy={star.y}
-            r={star.r}
-            opacity={star.o}
-          />
-        ))}
-      </g>
-      <g className="orbit-art-system" transform={`translate(${cx} ${cy})`}>
-        <circle
-          className="orbit-art-glow"
-          r={round(radius * 1.9)}
-          fill={`url(#${uid}-glow)`}
-        />
-        <g transform={`rotate(${tilt})`}>
-          {rings.map((ring) => (
-            <ellipse
-              key={ring.index}
-              className={`orbit-art-ring is-${ring.index}`}
-              rx={ring.rx}
-              ry={ring.ry}
-            />
-          ))}
-          {moons.map(
-            (moon, index) =>
-              moon.y < 0 && (
-                <circle
-                  key={index}
-                  className="orbit-art-moon"
-                  cx={moon.x}
-                  cy={moon.y}
-                  r={moon.r}
-                />
-              ),
-          )}
-        </g>
-        <circle r={radius} fill={`url(#${uid}-planet)`} />
-        <g clipPath={`url(#${uid}-clip)`} transform={`rotate(${tilt})`}>
-          {bands.map((band, index) => (
-            <rect
-              key={index}
-              x={-radius}
-              y={band.y}
-              width={radius * 2}
-              height={band.h}
-              fill="#fff"
-              opacity={band.o}
-            />
-          ))}
-        </g>
-        <circle r={radius} fill={`url(#${uid}-shade)`} />
-        <g transform={`rotate(${tilt})`}>
-          {rings.map((ring) => (
-            <path
-              key={ring.index}
-              className={`orbit-art-ring is-front is-${ring.index}`}
-              d={front(ring.rx, ring.ry)}
-            />
-          ))}
-          {moons.map(
-            (moon, index) =>
-              moon.y >= 0 && (
-                <circle
-                  key={index}
-                  className="orbit-art-moon"
-                  cx={moon.x}
-                  cy={moon.y}
-                  r={moon.r}
-                />
-              ),
-          )}
-        </g>
-      </g>
-      {label && (
-        <g
-          className="orbit-art-annotation"
-          transform={`translate(${cx} ${cy})`}
-        >
-          <path
-            className="orbit-art-leader"
-            d={`M ${rim.x} ${rim.y} L ${elbow.x} ${elbow.y} H ${tail.x}`}
-          />
-          <circle className="orbit-art-pin" cx={rim.x} cy={rim.y} r={2.6} />
-          <text
-            className="orbit-art-label"
-            x={round(tail.x + 10)}
-            y={tail.y}
-            dominantBaseline="central"
-          >
-            {label}
-          </text>
-        </g>
-      )}
-    </svg>
+    <img
+      className="record-landscape"
+      width={2021}
+      height={778}
+      src={publicAsset("brand/sunset-valley.webp")}
+      alt=""
+      decoding="async"
+    />
   );
 }
 
@@ -822,30 +739,18 @@ export const titleScale = (text: string) =>
       : text.length <= 64
         ? "is-m"
         : "is-s";
-/** The last Latin word of a display title takes the serif italic; repository
- *  slugs may break after each slash. Text content is unchanged. */
+/** Keep repository names readable on narrow screens. */
 export function DisplayTitle({ text }: { text: string }) {
-  const space = text.lastIndexOf(" "),
-    last = space > 0 ? text.slice(space + 1) : "";
-  const accent =
-    /^[A-Za-z][A-Za-z'’-]{2,13}[.!?]?$/.test(last) &&
-    !/[^\u0000-ɏ‐-‧\s]/.test(text);
-  const head = accent ? text.slice(0, space + 1) : text;
-  return (
-    <>
-      {head.split("/").map((piece, index) => (
-        <Fragment key={index}>
-          {index > 0 && (
-            <>
-              /<wbr />
-            </>
-          )}
-          {piece}
-        </Fragment>
-      ))}
-      {accent && <span className="serif-accent">{last}</span>}
-    </>
-  );
+  return text.split("/").map((piece, index) => (
+    <Fragment key={index}>
+      {index > 0 && (
+        <>
+          /<wbr />
+        </>
+      )}
+      {piece}
+    </Fragment>
+  ));
 }
 
 function SpecItem({ block }: { block: ContentBlock }) {
@@ -894,29 +799,91 @@ export function RecordSectionHead({
 }
 
 export type RecordOutlineItem = { id: string; label: string };
+
+function agentRecordBlocks(
+  entry: ContentEntry<"agent">,
+  primaryActions: readonly HeroAction[],
+  allActions: readonly HeroAction[],
+  relatedResourceTitle?: string,
+) {
+  const seen = new Set(primaryActions.map(({ href }) => href));
+  const labels = new Map(allActions.map(({ href, label }) => [href, label]));
+  const blocks = entry.blocks.flatMap((block): ContentBlock[] => {
+    if (block.type !== "links") return [block];
+    const related = block.field === "catalogResourceId" && relatedResourceTitle;
+    const items = block.items.flatMap((item) => {
+      if (seen.has(item.url) && !item.note) return [];
+      seen.add(item.url);
+      return [
+        { ...item, label: related || labels.get(item.url) || item.label },
+      ];
+    });
+    if (!items.length) return [];
+    return [
+      {
+        ...block,
+        label: related ? "Related resources" : items[0].label,
+        items,
+      },
+    ];
+  });
+  const connection = agentConnections[entry.id];
+  if (connection)
+    blocks.push(
+      ...agentConnectionFacts(connection).map((fact) => ({
+        ...fact,
+        type: "text" as const,
+      })),
+    );
+  return blocks;
+}
+
 export function RecordDocument({
   entry,
   mark,
+  returnTo,
+  agentResourceTitle,
   extras = [],
   children,
 }: {
   entry: ContentEntry;
   mark?: ReactNode;
+  returnTo?: string;
+  agentResourceTitle?: string;
   extras?: RecordOutlineItem[];
   children?: ReactNode;
 }) {
   const { t } = useSiteI18n();
   const specId = useId();
+  const guide = entry.kind === "resource" ? guideLibrary[entry.id] : undefined;
   const kind = contentKinds[entry.kind],
     collection = pages[kind.page],
     pillar = pillars.find((item) =>
       item.links.some((link) => link.collection === kind.page),
     );
-  const spec = specBlocks(entry.blocks);
+  const media = heroMedia(entry.blocks);
+  const outboundActions = heroActions(entry, t);
+  const actions: HeroAction[] = [
+    ...(media?.video
+      ? [
+          {
+            href: "#record-media",
+            label: t("Watch the recording"),
+            icon: "play" as const,
+          },
+        ]
+      : []),
+    ...outboundActions,
+  ].slice(0, 3);
+  const recordBlocks =
+    entry.kind === "agent"
+      ? agentRecordBlocks(entry, actions, outboundActions, agentResourceTitle)
+      : entry.blocks;
+  const spec = specBlocks(recordBlocks);
   const sections = readerSections
     .map((section) => ({
       section,
-      blocks: entry.blocks.filter(
+      blocks: recordBlocks.filter(
         (block) => sectionOf(block) === section && !spec.includes(block),
       ),
     }))
@@ -931,22 +898,10 @@ export function RecordDocument({
     })),
     ...extras,
   ];
-  const media = heroMedia(entry.blocks);
-  const actions: HeroAction[] = [
-    ...(media?.video
-      ? [
-          {
-            href: "#record-media",
-            label: t("Watch the recording"),
-            icon: "play" as const,
-          },
-        ]
-      : []),
-    ...heroActions(entry, t),
-  ].slice(0, 3);
   const title = intro?.find((block) => block.type === "title");
   const heading = title?.type === "title" ? title.value : entry.title;
-  const code = catalogueCode(entry);
+  const category =
+    entry.kind === "resource" ? typeLabels[entry.data.type] : pillar?.label;
   const outlineKey = outline.map((item) => item.id).join(" ");
   const [active, setActive] = useState<string | null>(null);
   // The current section is the last one whose top has passed a reading line
@@ -991,7 +946,7 @@ export function RecordDocument({
       <header
         className="record-hero"
         data-hero={media ? "media" : "art"}
-        data-tone={pillar?.id || "learn"}
+        data-tone={pillar?.id}
       >
         <div className="record-hero-backdrop" aria-hidden="true">
           {media ? (
@@ -1004,7 +959,7 @@ export function RecordDocument({
               fetchPriority="high"
             />
           ) : (
-            <OrbitArt seed={entry.key} label={code} />
+            <RecordLandscape />
           )}
         </div>
         <div className="record-hero-inner">
@@ -1012,25 +967,34 @@ export function RecordDocument({
             className="content-breadcrumb record-breadcrumb"
             aria-label={t("Breadcrumb")}
           >
-            <Link to={collection.path}>
+            <Link
+              to={
+                returnTo ??
+                (guide
+                  ? `${collection.path}?collection=learning&guideEngine=${guide.engine}`
+                  : collection.path)
+              }
+            >
               <ArrowLeft size={15} aria-hidden="true" />
-              {t(collection.title)}
+              {t(guide ? "Guides & examples" : collection.title)}
             </Link>
           </nav>
           <div className="record-hero-copy">
-            <p className="record-kicker">
-              <span className="kicker">{t(kind.label)}</span>
-              {pillar && (
-                <span className="record-kicker-pillar">{t(pillar.label)}</span>
+            <div className="record-identity">
+              {mark && (
+                <div className="content-resource-mark record-mark">{mark}</div>
               )}
-              <SourceLanguage
-                partial={entry.descriptionLanguage !== "en"}
-                english={englishSource(entry)}
-              />
-            </p>
-            {mark && (
-              <div className="content-resource-mark record-mark">{mark}</div>
-            )}
+              <p className="record-kicker">
+                <span className="kicker">{t(kind.label)}</span>
+                {category && category !== kind.label && (
+                  <span className="record-kicker-pillar">{t(category)}</span>
+                )}
+                <SourceLanguage
+                  partial={entry.descriptionLanguage !== "en"}
+                  english={englishSource(entry)}
+                />
+              </p>
+            </div>
             <div className="record-section record-intro" id="record-intro">
               {!title && (
                 <h1
@@ -1088,13 +1052,19 @@ export function RecordDocument({
               <dl>
                 {entry.kind === "repository-research" && (
                   <>
-                    <div>
+                    <div className="record-spec-item">
                       <dt>{t("Review depth")}</dt>
                       <dd>{t(researchReadiness(entry).label)}</dd>
                     </div>
-                    <div>
+                    <div className="record-spec-item">
                       <dt>{t("Evidence snapshot")}</dt>
-                      <dd>{t(researchSnapshot(entry).label)}</dd>
+                      <dd>
+                        {t(
+                          researchVersionLabels[
+                            researchSnapshotKind(entry.data)
+                          ],
+                        )}
+                      </dd>
                     </div>
                   </>
                 )}
@@ -1124,6 +1094,7 @@ export function RecordDocument({
                     key={item.id}
                     href={`#${item.id}`}
                     className={className || undefined}
+                    aria-current={active === item.id ? "location" : undefined}
                   >
                     <span className="record-outline-index" aria-hidden="true">
                       {top && <ArrowUp size={12} strokeWidth={2.25} />}
@@ -1169,9 +1140,7 @@ export function RecordMiniCard({ entry }: { entry: ContentEntry }) {
   const tone = pillars.find((item) =>
     item.links.some((link) => link.collection === page),
   )?.id;
-  const language =
-    entry.descriptionLanguage ||
-    (entry.key.startsWith("document:zh/") ? "zh" : undefined);
+  const language = entry.descriptionLanguage;
   return (
     <article
       className="record-mini"
@@ -1189,7 +1158,9 @@ export function RecordMiniCard({ entry }: { entry: ContentEntry }) {
             height={media.height || 360}
           />
         ) : (
-          <span className="record-mini-art" />
+          <span className="record-mini-art">
+            <PixelIcon name={tone === "games" ? "flag" : "chest"} />
+          </span>
         )}
         {media?.video && (
           <span className="record-mini-play" aria-hidden="true">
@@ -1200,7 +1171,13 @@ export function RecordMiniCard({ entry }: { entry: ContentEntry }) {
       <div className="record-mini-body">
         <span className="small-label">{t(contentKinds[entry.kind].label)}</span>
         <h3>
-          <Link to={originalGameLink(entry)?.url || entry.url}>
+          <Link
+            to={
+              hasGameMakingOf(entry)
+                ? entry.url
+                : originalGameLink(entry)?.url || entry.url
+            }
+          >
             {entry.title}
             <ArrowRight size={15} aria-hidden="true" />
           </Link>
@@ -1217,22 +1194,40 @@ export function RecordShelf({
   title,
   note,
   entries,
+  moreEntries = [],
 }: {
   id: string;
   title: string;
   note?: string;
   entries: readonly ContentEntry[];
+  moreEntries?: readonly { key: string; title: string; url: string }[];
 }) {
+  const { t } = useSiteI18n();
   if (!entries.length) return null;
+  const count = entries.length + moreEntries.length;
   return (
     <section className="record-section record-shelf related-content" id={id}>
-      <RecordSectionHead title={title} count={entries.length} />
+      <RecordSectionHead title={title} count={count} />
       {note && <p className="record-shelf-note">{note}</p>}
       <div className="record-mini-grid">
         {entries.map((entry) => (
           <RecordMiniCard key={entry.key} entry={entry} />
         ))}
       </div>
+      {!!moreEntries.length && (
+        <details className="record-shelf-more">
+          <summary>{t("Show all {count} examples", { count })}</summary>
+          <ul className="content-links">
+            {moreEntries.map(({ key, title, url }) => (
+              <li key={key}>
+                <article data-content-ref={key}>
+                  <ContentLink href={url}>{title}</ContentLink>
+                </article>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
     </section>
   );
 }

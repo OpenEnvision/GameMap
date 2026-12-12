@@ -53,25 +53,4 @@ export const projectMedia: Record<
     credit: "Holodeck authors · generated bohemian living room",
     kind: "official-demo",
   },
-  solarrenderer: {
-    src: publicAsset("media/demos/solarrenderer.webp"),
-    alt: "Official SolarRenderer cyberpunk render showing pedestrians on a rainy neon-lit street",
-    source: "https://enderfga.cn/SolarRenderer/",
-    credit: "SolarRenderer authors · model output",
-    kind: "official-demo",
-  },
-  "streamrender-h3": {
-    src: publicAsset("media/demos/streamrender-h3.webp"),
-    alt: "Official StreamRender-H3 car comparison: engine output on the left and diffusion rendering on the right",
-    source: "https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/",
-    credit: "NVIDIA · StreamRender-H3",
-    kind: "official-demo",
-  },
-  gamengen: {
-    src: publicAsset("media/demos/gamengen.webp"),
-    alt: "Official GameNGen method figure showing model training to predict the next frame from prior game frames and actions",
-    source: "https://gamengen.github.io/",
-    credit: "GameNGen authors · method figure",
-    kind: "official-demo",
-  },
 };

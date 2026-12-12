@@ -32,6 +32,92 @@
     "verified": "2026-10-18"
   },
   {
+    "id": "google-playground",
+    "name": "Google Playground",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Describe a game, review its rules and assets, then play the result in a browser and refine it through chat.",
+    "detail": "Google’s experimental platform turns a prompt into an editable design document. Check the camera, controls and win conditions in Design Mode, then adjust sprites and audio before building. Share an unlisted link with playtesters or submit the game for public discovery. Later edits stay in a draft until you publish again.",
+    "url": "https://playground.google/",
+    "links": [
+      {
+        "label": "Explore Playground games",
+        "url": "https://playground.google/explore"
+      },
+      {
+        "label": "Design Mode and creation tips",
+        "url": "https://playground.google/blog"
+      },
+      {
+        "label": "Access, credits and sharing",
+        "url": "https://playground.google/helpcenter"
+      }
+    ],
+    "tags": [
+      "AI game platform",
+      "Text to game",
+      "No-code",
+      "Playtesting"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "assets",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "id": "astrocade",
+    "name": "Astrocade",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Create a game from a prompt or remix a community game, then use player feedback to guide the next version.",
+    "detail": "Start in Astrocade Studio or choose a game whose creator has enabled Remix. Try adding a new mechanic or level, play through the first round and adjust one rule at a time. After publication, compare player comments with the analytics in Studio. The hosted MCP connector lets a coding assistant open the same project and save changes back to your account.",
+    "url": "https://www.astrocade.com/",
+    "links": [
+      {
+        "label": "Open Astrocade Studio",
+        "url": "https://www.astrocade.com/create"
+      },
+      {
+        "label": "Creator tools and analytics",
+        "url": "https://www.astrocade.com/creators"
+      },
+      {
+        "label": "Connect a coding agent",
+        "url": "https://www.astrocade.com/create/mcp"
+      },
+      {
+        "label": "Remix guidelines",
+        "url": "https://www.astrocade.com/plagiarism-policy"
+      }
+    ],
+    "tags": [
+      "AI game platform",
+      "Text to game",
+      "Game remix",
+      "Creator analytics"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
     "id": "opengame",
     "name": "OpenGame",
     "category": "production",
@@ -56,104 +142,6 @@
       "plan",
       "code",
       "assets",
-      "test"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "year": 2026,
-    "verified": "2026-10-18"
-  },
-  {
-    "id": "gamedevbench",
-    "name": "GameDevBench",
-    "category": "testing",
-    "type": "benchmark",
-    "collection": "research",
-    "summary": "Evaluates coding agents on development tasks in existing Godot projects.",
-    "detail": "The repository contains 333 tasks across 2D, 3D, UI, and gameplay logic. Agents receive an existing project and a task, then produce changes that can be checked in the engine. Comparable official runs require Godot 4.4.1 and provide image or video feedback. This measures bounded development tasks, not the quality of commercial games created from scratch.",
-    "url": "https://github.com/waynchi/gamedevbench",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://arxiv.org/abs/2602.11103"
-      }
-    ],
-    "tags": [
-      "Development benchmark",
-      "Godot",
-      "Multimodal",
-      "Visual feedback"
-    ],
-    "stages": [
-      "code",
-      "scene",
-      "test"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "year": 2026,
-    "verified": "2026-10-18"
-  },
-  {
-    "id": "gamexpert-bench",
-    "name": "GameXpert-Bench",
-    "category": "testing",
-    "type": "benchmark",
-    "collection": "research",
-    "summary": "Benchmarks game creation, bug fixing, and iterative improvement in three tracks.",
-    "detail": "The paper introduces GameGen, GameFix, and GameOpt using complete development trajectories to study the lifecycle beyond a single generation. At review, the official repository still said data and evaluation code were being prepared for release. Treat it as a paper and protocol reference, not a ready-to-run benchmark.",
-    "url": "https://arxiv.org/abs/2608.21833",
-    "links": [
-      {
-        "label": "Repository and release status",
-        "url": "https://github.com/Kwen-Chen/GameXpert-Bench"
-      }
-    ],
-    "tags": [
-      "Development benchmark",
-      "Bug fixing",
-      "Iterative improvement",
-      "Full release pending"
-    ],
-    "stages": [
-      "plan",
-      "code",
-      "test"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "year": 2026,
-    "verified": "2026-10-18"
-  },
-  {
-    "id": "gamegen-verifier",
-    "name": "GameGen-Verifier",
-    "category": "testing",
-    "type": "framework",
-    "collection": "research",
-    "summary": "Verifies generated game behavior through runtime state hooks and focused checks.",
-    "detail": "Breaks game requirements into independently testable checkpoints and checks functionality through browser and runtime adapters. The repository provides GGV-Harness and verifier skills for Codex and Claude. Public code does not include all generated games, run outputs, or private configurations. State hooks also provide observability beyond a purely black-box playtest.",
-    "url": "https://github.com/NetX-lab/GameGen-Verifier",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://arxiv.org/abs/2605.07442"
-      }
-    ],
-    "tags": [
-      "Functional verification",
-      "Playwright",
-      "Runtime state",
-      "Verifier Skill"
-    ],
-    "stages": [
-      "code",
       "test"
     ],
     "dimensions": [
@@ -403,41 +391,6 @@
     "verified": "2026-10-18"
   },
   {
-    "id": "gameenginebench",
-    "name": "GameEngineBench",
-    "category": "testing",
-    "type": "benchmark",
-    "collection": "research",
-    "summary": "Tests agent-written C++ runtime changes in real Unreal Engine projects.",
-    "detail": "Paper v2 describes 110 scoped C++ tasks from nine Unreal projects. Agents receive a buildable start, allowed files, and behavioral requirements. After compilation and Play-in-Editor listen-server tests, an LLM judge reviews the specification, test evidence, edits, and reference solution to determine success. The paper-linked repository could not be retrieved during review, so runnable-code availability remains unverified. The scope is local C++ implementation, not complete 3D game generation.",
-    "url": "https://arxiv.org/abs/2607.03525",
-    "links": [
-      {
-        "label": "Paper-linked repository (availability unverified)",
-        "url": "https://github.com/Nitrode-Research/GameEngineBench"
-      },
-      {
-        "label": "Versioned evaluation protocol",
-        "url": "https://arxiv.org/html/2607.03525v2"
-      }
-    ],
-    "tags": [
-      "Development benchmark",
-      "Unreal Engine",
-      "C++",
-      "Behavior tests"
-    ],
-    "stages": [
-      "code",
-      "test"
-    ],
-    "dimensions": [
-      "3d"
-    ],
-    "year": 2026,
-    "verified": "2026-10-18"
-  },
-  {
     "id": "unity-agent-plugin",
     "name": "Unity Agent Plugin",
     "category": "agents",
@@ -469,32 +422,6 @@
       "scene",
       "test",
       "ship"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "verified": "2026-10-18"
-  },
-  {
-    "id": "mcp-unity",
-    "name": "MCP Unity Editor",
-    "category": "agents",
-    "type": "tool",
-    "collection": "tools",
-    "summary": "A community MCP bridge for querying, editing, and testing Unity projects.",
-    "detail": "Exposes scenes, GameObjects, components, Prefabs, logs, Unity Test Runner, and other editor operations to MCP clients. This community tool is separate from Unity's official plugin. Its README warns that entering Play Mode with domain reload can disconnect the bridge; check the installed version, test configuration, and actual results. Editor automation alone does not establish correct gameplay.",
-    "url": "https://github.com/CoderGamester/mcp-unity",
-    "tags": [
-      "Unity",
-      "MCP",
-      "Editor automation",
-      "Community tool"
-    ],
-    "stages": [
-      "code",
-      "scene",
-      "test"
     ],
     "dimensions": [
       "2d",
@@ -760,5 +687,488 @@
     ],
     "year": 2024,
     "verified": "2026-10-19"
+  },
+  {
+    "id": "gamecraft-bench",
+    "name": "GameCraft-Bench",
+    "category": "production",
+    "type": "benchmark",
+    "collection": "research",
+    "summary": "Build a Godot game from a specification and submit input traces that demonstrate its mechanics.",
+    "detail": "The release contains 140 tasks from 15 game families. The verifier launches the submitted project, replays the inputs and records the results for a multimodal judge. Local evaluation uses Godot, the Harbor harness and model credentials. Selected finished games can be played in the authors’ web gallery.",
+    "url": "https://github.com/FreedomIntelligence/gamecraft-bench",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2606.17861"
+      },
+      {
+        "label": "Playable Godot examples",
+        "url": "https://tongxuluo.github.io/gamecraft-bench-website/#demos"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Game development",
+      "Input replay"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unitybench-mini3d",
+    "name": "UnityBench-Mini3D",
+    "category": "production",
+    "type": "paper",
+    "collection": "research",
+    "summary": "Compare starting scenes with human-authored solutions for 77 Unity editor challenges.",
+    "detail": "The public gallery pairs a brief with before-and-after images for tasks such as calibrating a compass, editing collisions and assembling a street. The paper describes 1,178 EditMode and PlayMode milestone checks. The authors list the Unity project files and evaluation framework as forthcoming.",
+    "url": "https://github.com/Unity-China/UnityBench-Mini3D",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2610.35980"
+      },
+      {
+        "label": "Challenge scene gallery",
+        "url": "https://github.com/Unity-China/UnityBench-Mini3D#unitybench-mini3d-challenge-scenes"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Scene editing",
+      "Reference gallery"
+    ],
+    "stages": [
+      "scene",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "gameasg-bench",
+    "name": "GameASG-Bench",
+    "category": "production",
+    "type": "benchmark",
+    "collection": "research",
+    "summary": "Implement a game in one HTML file and check its controls, progression and state changes against a published task contract.",
+    "detail": "The repository includes 47 tasks across 12 genres, the public interfaces and per-game checks. One layer checks the submitted file and a second exercises gameplay in headless Chromium. Testing an existing submission requires Docker and Python. Model credentials are required to generate new games.",
+    "url": "https://github.com/areal-project/GameASG-Bench",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2609.21293"
+      }
+    ],
+    "tags": [
+      "HTML5",
+      "Game development",
+      "Behavioral tests"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "cegame-bench",
+    "name": "CEGame-Bench",
+    "category": "production",
+    "type": "benchmark",
+    "collection": "research",
+    "summary": "Build games from design documents across five engines and inspect how each requirement is scored.",
+    "detail": "The paper describes 50 tasks. The public release contains 45 tasks from 44 games in Unity, Godot, Roblox, Unreal and Defold. Each package separates starter material from evaluator source and scoring rules. Engine-specific setup is documented separately. The authors are still clearing assets and updating adapters for the remaining tasks.",
+    "url": "https://github.com/ZexDong/CEGame",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2610.26098"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Godot",
+      "Unreal Engine",
+      "Roblox",
+      "Defold"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "open-game-eval",
+    "name": "OpenGameEval",
+    "category": "production",
+    "type": "benchmark",
+    "collection": "research",
+    "summary": "Edit a Roblox Studio experience and evaluate both the saved scene and what happens during play.",
+    "detail": "Roblox publishes the Luau tasks, submission client and leaderboard. For example, a task asks an agent to make cars faster. The hosted Studio evaluation examines the resulting project and simulated play session. Running it requires a Roblox account, an Open Cloud key with evaluation access and model credentials.",
+    "url": "https://github.com/Roblox/open-game-eval",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2610.02563"
+      }
+    ],
+    "tags": [
+      "Roblox Studio",
+      "Luau",
+      "Engine state"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "a2z-gamespec-bench",
+    "name": "A2Z GameSpec-Bench",
+    "category": "production",
+    "type": "dataset",
+    "collection": "research",
+    "summary": "Use 100 game design documents and their dependency-aware contracts to see exactly which design requirements a game must satisfy.",
+    "detail": "The dataset provides 50 small and 50 large designs for 2D Phaser games, along with their rules, invariants and dependencies. The paper scores completed games using source inspection, scenario replays and adaptive playtests. The authors have released the documents and contracts and list the evaluation code as forthcoming.",
+    "url": "https://huggingface.co/datasets/KRAFTON/A2Z-GameSpec-Bench",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2609.39564"
+      },
+      {
+        "label": "Release status",
+        "url": "https://github.com/krafton-ai/a2z-gamespec-bench"
+      }
+    ],
+    "tags": [
+      "Phaser",
+      "Design documents",
+      "Game rules"
+    ],
+    "stages": [
+      "plan",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "gamerecreationbench",
+    "name": "GameRecreationBench",
+    "category": "production",
+    "type": "benchmark",
+    "collection": "research",
+    "summary": "Explore an existing game through play and recreate its rules and presentation in a Godot project.",
+    "detail": "The November 30 release describes 100 reference games across seven domains. The repository documents fetching a game package, recording input traces on a frozen submission and scoring replay videos against game-specific criteria. The visual judge needs model access. Original game assets retain their upstream licenses.",
+    "url": "https://github.com/GameRecreationBench/GameRecreationBench",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2611.41733"
+      },
+      {
+        "label": "Reference game packages",
+        "url": "https://huggingface.co/datasets/lulidong/GameRecreationBench"
+      },
+      {
+        "label": "Game catalog",
+        "url": "https://gamerecreationbench.github.io/games/"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Game recreation",
+      "Input replay"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "playcraft",
+    "name": "PlayCraft",
+    "category": "production",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Revise a browser game after watching a player agent learn it over repeated attempts.",
+    "detail": "Start with an HTML game and a short description of its controls and goals. The player records screenshots and an episode journal. The design agent uses those observations to change the game. The author publishes playable examples. Running the research workflow requires Python, Chromium and an authenticated Codex CLI.",
+    "url": "https://github.com/xt4d/PlayCraft",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2611.26624"
+      },
+      {
+        "label": "Playable game gallery",
+        "url": "https://playcraft.cheng.website/"
+      }
+    ],
+    "tags": [
+      "Game design",
+      "Playtesting",
+      "Browser games"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "vibegame",
+    "name": "VibeGame",
+    "category": "production",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Generate an editable Phaser project from a brief, then inspect its objects, artwork and controls in a local dashboard.",
+    "detail": "The published multi-agent workflow builds 2D games with Phaser using Python 3.12 or newer, tmux and Claude Code or Codex. The project includes a separate experimental Godot 4 scaffold with runtime controls. The automated build and art workflow currently targets Phaser.",
+    "url": "https://github.com/tettethu/VibeGame",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2610.33106"
+      },
+      {
+        "label": "Project and demos",
+        "url": "https://vibegame.tettet.org/"
+      }
+    ],
+    "tags": [
+      "Phaser",
+      "Game development",
+      "Prototyping"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "rulesweeper",
+    "name": "RuleSweeper",
+    "category": "production",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Play Minesweeper variants such as moving mines and extra lives, then compare how a solver and a random player fare under the same rules.",
+    "detail": "The Python implementation exposes rule changes, built-in players and a search over new mechanics. The authors score how much more progress a skilled agent makes than a random one. Named variants are playable locally or in the web gallery. Generating new rules with the model requires an OpenRouter key.",
+    "url": "https://github.com/shresthkapoor7/rulesweeper",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://doi.org/10.1109/CoG67430.2026.11778650"
+      },
+      {
+        "label": "Playable rule variants",
+        "url": "https://rulesweeper.vercel.app/"
+      }
+    ],
+    "tags": [
+      "Game rules",
+      "Minesweeper",
+      "Procedural generation"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "mortar",
+    "name": "Mortar",
+    "category": "production",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Evolve a library of game mechanics and combine them into games to see which rules reward more skilled play.",
+    "detail": "The authors publish Python modules for creating mechanics, assembling games with tree search and playing the results. A candidate is evaluated by whether stronger players consistently outperform weaker players. The repository includes a Conda environment and configuration for the language model that proposes rule changes.",
+    "url": "https://github.com/umair-nasir14/Mortar",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://doi.org/10.1145/3795095.3805100"
+      },
+      {
+        "label": "Authors’ paper and project",
+        "url": "https://www.raillab.org/publication/nasir-2026-mortar/"
+      }
+    ],
+    "tags": [
+      "Game rules",
+      "Procedural generation",
+      "Quality diversity"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "agentodyssey",
+    "name": "AgentOdyssey",
+    "category": "production",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Generate a text adventure with locations, character actions and quests, then play it or measure an agent’s progress.",
+    "detail": "The generator builds locations and entities, defines actions and automatic events, then creates a quest line. A supplied game can be played from the Python interface. Evaluations cover goals and learned facts about the rules. The documented environment uses Python 3.12. Hosted models require separate credentials.",
+    "url": "https://github.com/agentodyssey/agentodyssey",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2606.24893"
+      },
+      {
+        "label": "Author documentation",
+        "url": "https://agentodyssey.github.io/docs"
+      }
+    ],
+    "tags": [
+      "Text games",
+      "Quest design",
+      "Game rules"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "agentic-pcg",
+    "name": "Agentic PCG",
+    "category": "production",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Let a model edit a tile map, inspect its measured quality and revise the layout.",
+    "detail": "The authors publish six level configurations, including mazes, Sokoban and platformers. Experiments record individual edits and compare level quality, diversity and control over target properties. The code uses Python 3.12 or newer and bundles the evaluation benchmark as a Git submodule. Model-driven edits require a configured provider.",
+    "url": "https://github.com/JiangZehua/AgenticPCG",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://ssrn.com/abstract=6499021"
+      },
+      {
+        "label": "Project examples",
+        "url": "https://zehua-jiang.github.io/AgenticPCG/"
+      }
+    ],
+    "tags": [
+      "Level design",
+      "Tile maps",
+      "Procedural generation"
+    ],
+    "stages": [
+      "plan",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "procedural-content-metageneration",
+    "name": "Procedural Content Metageneration",
+    "category": "production",
+    "type": "framework",
+    "collection": "research",
+    "summary": "Inspect and edit four Python programs that generate tile levels for Sokoban, Zelda, Dangerous Dave and Lode Runner.",
+    "detail": "The paper evolves level-generator programs and extracts reusable helper functions from successful candidates. The author repository includes four example generators, solvers and an execution tracer. The site illustrates what each line changes on the map. A release of the complete evolutionary search pipeline was not established.",
+    "url": "https://github.com/matt-quant-heads-io/procedural-content-metageneration/tree/main/generators",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2608.17947"
+      },
+      {
+        "label": "Annotated generator traces",
+        "url": "https://matt-quant-heads-io.github.io/procedural-content-metageneration/"
+      }
+    ],
+    "tags": [
+      "Level design",
+      "Procedural generation",
+      "Tile maps"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-03"
   }
 ]

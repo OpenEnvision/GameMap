@@ -91,7 +91,7 @@ export const community3dExpansion: LearningPath[] = [
     demo: { label: 'Play Operation Naptime', url: 'https://operacion-siesta.vercel.app/', kind: 'playable', note: 'A real-time 3D browser game. First-person by default; V switches to third-person. English and Spanish are available.' },
     source: { label: 'Open the complete game project', url: 'https://github.com/alandaitch/operacion-siesta', scope: 'complete-project', note: 'Full source and Vite setup. Meshes, textures, and sounds are generated at runtime; npm install and npm run dev launch locally.' },
     evidence: { label: 'Read the published Claude Code session', url: 'https://operacion-siesta.vercel.app/transcript.html', note: 'The creator links this rendered session with tool calls. The repository also contains docs/transcript.html and public/transcript.html.' },
-    resourceIds: ['claude-code', 'threejs', 'playwright-mcp'],
+    resourceIds: ['claude-code', 'threejs'],
   },
   {
     id: 'ombres-claude',

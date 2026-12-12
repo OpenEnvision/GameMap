@@ -19,14 +19,11 @@ import {
   localizedPath,
   translate,
   chineseMessages,
-  emptyDocumentLanguages,
   type Locale,
-  type DocumentLanguages,
 } from "../../content/locale";
 import { useHydrated } from "./client-query";
 const defaultValue = {
   locale: "en" as Locale,
-  documents: emptyDocumentLanguages,
   t: (key: string, values?: Record<string, string | number>) =>
     translate("en", key, values),
   href: (value: string) => value,
@@ -34,25 +31,22 @@ const defaultValue = {
 const Context = createContext(defaultValue);
 export function LocaleProvider({
   locale,
-  documents = emptyDocumentLanguages,
   children,
 }: {
   locale: Locale;
-  documents?: DocumentLanguages;
   children: ReactNode;
 }) {
   const value = useMemo(
     () => ({
       locale,
-      documents,
       t: (key: string, values?: Record<string, string | number>) =>
         translate(locale, key, values),
       href: (path: string) =>
-        locale === "en" && /^\/(?:zh(?:\/|$)|docs\/zh(?:\/|$))/.test(path)
+        locale === "en" && /^\/zh(?:\/|$)/.test(path)
           ? path
-          : localizedPath(path, locale, documents),
+          : localizedPath(path, locale),
     }),
-    [locale, documents],
+    [locale],
   );
   return <Context.Provider value={value}>{children}</Context.Provider>;
 }
@@ -99,7 +93,8 @@ export function NavLink({
       : target.pathname || "";
   const current = withTrailingSlash(pathname);
   const wanted = withTrailingSlash(targetPath);
-  const active = wanted === "/" ? current === "/" : current.startsWith(wanted);
+  const active =
+    wanted === href("/") ? current === wanted : current.startsWith(wanted);
   return (
     <RouterLink
       to={target}
@@ -121,22 +116,14 @@ export function useNavigate(): NavigateFunction {
     [navigate, href],
   ) as NavigateFunction;
 }
-export function LanguageSwitcher({
-  className = "site-language",
-  label,
-  reloadDocument = false,
-}: {
-  className?: string;
-  label?: string;
-  reloadDocument?: boolean;
-}) {
-  const { locale, documents, t } = useSiteI18n(),
+export function LanguageSwitcher() {
+  const { locale, t } = useSiteI18n(),
     location = useLocation(),
     // Prerendered HTML has no query string or fragment; add them only after
     // hydration so the static and hydrated hrefs match.
     hydrated = useHydrated();
   return (
-    <nav className={className} aria-label={label ?? t("Switch language")}>
+    <nav className="site-language" aria-label={t("Switch language")}>
       {(["zh", "en"] as const).map((language, index) => (
         <Fragment key={language}>
           {index > 0 && (
@@ -149,11 +136,9 @@ export function LanguageSwitcher({
               withTrailingSlash(location.pathname) +
                 (hydrated ? location.search + location.hash : ""),
               language,
-              documents,
             )}
             lang={language === "zh" ? "zh-CN" : "en"}
             hrefLang={language === "zh" ? "zh-CN" : "en"}
-            reloadDocument={reloadDocument && language !== locale}
             aria-current={language === locale ? "true" : undefined}
           >
             {language === "zh" ? chineseMessages.Chinese : "English"}

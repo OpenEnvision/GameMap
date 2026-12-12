@@ -1,11 +1,42 @@
 import type { ContentEntry } from "./models";
-import { matchesSearch } from "./matching";
+import {
+  includesSearchWord,
+  normalizeSearch,
+  parseSearchQuery,
+  searchTitleScore,
+} from "./matching";
 import { translate } from "./locale";
+import { paperConferencePublication } from "../app/lib/paper-publication";
+import { paperArxivIdentifier, type PaperLinkSources } from "./paper-links";
 
-type PaperEntry = ContentEntry<"paper">;
-type PaperRole = PaperEntry["data"]["primaryRole"];
-type PaperType = PaperEntry["data"]["referenceType"];
-type PaperStatus = PaperEntry["data"]["access"]["codeStatus"];
+export { paperLinksFor } from "./paper-links";
+
+type PaperData = ContentEntry<"paper">["data"];
+type PaperRole = PaperData["primaryRole"];
+type PaperType = PaperData["referenceType"];
+export type PaperBrowserEntry = Pick<
+  ContentEntry<"paper">,
+  | "key"
+  | "id"
+  | "url"
+  | "title"
+  | "originalTitle"
+  | "description"
+  | "descriptionLanguage"
+> & {
+  data: PaperLinkSources &
+    Pick<
+      PaperData,
+      | "authors"
+      | "publication"
+      | "year"
+      | "referenceType"
+      | "doi"
+      | "primaryRole"
+      | "roles"
+      | "topics"
+    > & { access: Pick<PaperData["access"], "codeStatus"> };
+};
 
 export const paperAreaLabels: Record<PaperRole, string> = {
   play: "Play & agents",
@@ -30,30 +61,11 @@ export const paperTypeLabels: Record<PaperType, string> = {
   "product-page": "Product page",
   repository: "Repository",
 };
-export const paperStatusLabels: Record<PaperStatus, string> = {
+const paperCodeLabels = {
   "open-source": "Open source",
-  "source-available": "Source available",
-  "not-found": "No source located",
-  "not-released": "Not released",
-  restricted: "Restricted",
-  unverified: "Unverified",
-};
-export const paperScopeLabels = {
-  research: "Research papers",
-  references: "Supporting references",
-  all: "All records",
+  "not-released": "Closed source",
 } as const;
-export const paperReviewLabels = {
-  "source-reviewed": "Source links checked",
-  unverified: "Artifact links unverified",
-} as const;
-export const paperResearchTypes: readonly PaperType[] = [
-  "conference-paper",
-  "journal-paper",
-  "preprint",
-  "survey",
-  "technical-report",
-];
+type PaperCodeFilter = "all" | keyof typeof paperCodeLabels;
 
 export interface PaperBrowserOption {
   id: string;
@@ -62,72 +74,108 @@ export interface PaperBrowserOption {
 }
 export interface PaperBrowserOptions {
   areas: PaperBrowserOption[];
-  types: PaperBrowserOption[];
   years: PaperBrowserOption[];
-  statuses: PaperBrowserOption[];
-  reviews: PaperBrowserOption[];
-  scopes: PaperBrowserOption[];
+  codes: PaperBrowserOption[];
 }
 export interface PaperBrowserFilters {
   query: string;
   area: string;
-  type: string;
-  scope: "research" | "references" | "all";
   year: string;
-  status: string;
-  review: string;
-  demo: string;
-  project: boolean;
-  sort: "recent" | "oldest" | "practical" | "title";
+  code: PaperCodeFilter;
+  sort: "recent" | "oldest" | "title" | "relevance";
 }
 
-const scopeFor = (entry: PaperEntry) =>
-  paperResearchTypes.includes(entry.data.referenceType)
-    ? "research"
-    : "references";
+const conferenceCache = new WeakMap<
+  PaperBrowserEntry,
+  ReturnType<typeof paperConferencePublication>
+>();
+function conferenceFor(entry: PaperBrowserEntry) {
+  if (!conferenceCache.has(entry))
+    conferenceCache.set(entry, paperConferencePublication(entry.data));
+  return conferenceCache.get(entry);
+}
 
-export function paperBrowserOptions(
-  entries: readonly PaperEntry[],
+function paperYears(entry: PaperBrowserEntry) {
+  const firstYear = entry.data.year;
+  const conferenceYear = conferenceFor(entry)?.year;
+  return conferenceYear && conferenceYear !== firstYear
+    ? [String(firstYear), String(conferenceYear)]
+    : [String(firstYear)];
+}
+
+type PaperFacet = "area" | "year" | "code";
+
+function matchesFacets(
+  entry: PaperBrowserEntry,
+  filters: PaperBrowserFilters,
+  except?: PaperFacet,
+) {
+  return (
+    (except === "area" ||
+      filters.area === "all" ||
+      entry.data.primaryRole === filters.area) &&
+    (except === "year" ||
+      filters.year === "all" ||
+      paperYears(entry).includes(filters.year)) &&
+    (except === "code" ||
+      filters.code === "all" ||
+      entry.data.access.codeStatus === filters.code)
+  );
+}
+
+function facetOptions(
+  entries: readonly PaperBrowserEntry[],
+  filters?: PaperBrowserFilters,
+  text?: Readonly<Record<string, string>>,
 ): PaperBrowserOptions {
+  const matchSearch = paperSearchMatcher(filters?.query ?? "", text);
+  const matches = filters
+    ? entries.filter((entry) => matchSearch(entry) >= 0)
+    : entries;
   const options = (
-    labels: Record<string, string>,
-    matches: (entry: PaperEntry, id: string) => boolean,
-  ) =>
-    Object.entries(labels)
-      .map(([id, label]) => ({
-        id,
-        label,
-        count: entries.filter((entry) => matches(entry, id)).length,
-      }))
-      .filter(({ count }) => count > 0);
-  return {
-    areas: options(paperAreaLabels, (entry, id) =>
-      (entry.data.roles as readonly string[]).includes(id),
-    ),
-    types: options(
-      paperTypeLabels,
-      (entry, id) => entry.data.referenceType === id,
-    ),
-    years: [...new Set(entries.map((entry) => String(entry.data.year)))]
-      .sort((a, b) => Number(b) - Number(a))
-      .map((id) => ({
-        id,
-        label: id,
-        count: entries.filter((entry) => String(entry.data.year) === id).length,
-      })),
-    statuses: options(
-      paperStatusLabels,
-      (entry, id) => entry.data.access.codeStatus === id,
-    ),
-    reviews: options(
-      paperReviewLabels,
-      (entry, id) => entry.data.access.reviewStatus === id,
-    ),
-    scopes: options(
-      paperScopeLabels,
-      (entry, id) => id === "all" || scopeFor(entry) === id,
-    ),
+    facet: PaperFacet,
+    labels: Readonly<Record<string, string>> | undefined,
+    values: (entry: PaperBrowserEntry) => readonly string[],
+  ) => {
+    const counts = new Map<string, number>();
+    for (const entry of matches) {
+      if (filters && !matchesFacets(entry, filters, facet)) continue;
+      for (const id of new Set(values(entry)))
+        counts.set(id, (counts.get(id) ?? 0) + 1);
+    }
+    const selected = filters?.[facet];
+    if (selected && selected !== "all" && !counts.has(selected))
+      counts.set(selected, 0);
+    const ids = labels
+      ? Object.keys(labels)
+      : [...counts.keys()].sort((a, b) => Number(b) - Number(a));
+    return ids.map((id) => ({
+      id,
+      label: labels?.[id] ?? id,
+      count: counts.get(id) ?? 0,
+    }));
   };
+  return {
+    areas: options("area", paperAreaLabels, (entry) => [
+      entry.data.primaryRole,
+    ]),
+    years: options("year", undefined, paperYears),
+    codes: options("code", paperCodeLabels, (entry) => [
+      entry.data.access.codeStatus,
+    ]),
+  };
+}
+
+export function paperBrowserOptions(entries: readonly PaperBrowserEntry[]) {
+  return facetOptions(entries);
+}
+
+export function paperFacetOptions(
+  entries: readonly PaperBrowserEntry[],
+  filters: PaperBrowserFilters,
+  text?: Readonly<Record<string, string>>,
+) {
+  return facetOptions(entries, filters, text);
 }
 
 const supported = (
@@ -139,46 +187,28 @@ export function normalizePaperFilters(
   params: URLSearchParams,
   options: PaperBrowserOptions,
 ): PaperBrowserFilters {
-  const rawType = params.get("type") || params.get("referenceType");
-  let type = supported(rawType, options.types);
-  const explicitType = rawType === "all" || type !== "all";
-  const rawScope = params.get("scope");
-  const scope =
-    rawScope === "research" || rawScope === "references" || rawScope === "all"
-      ? rawScope
-      : explicitType
-        ? "all"
-        : "research";
-  const rawDemo = params.get("demo");
-  const rawSort = params.get("sort");
-  if (scope !== "all" && type !== "all") {
-    const typeScope = paperResearchTypes.includes(type as PaperType)
-      ? "research"
-      : "references";
-    if (typeScope !== scope) type = "all";
-  }
+  const query = params.get("q")?.trim() || "";
+  const sort = params.get("sort");
+  const code = params.get("code");
   return {
-    query: params.get("q")?.trim() || "",
+    query,
     area: supported(params.get("area"), options.areas),
-    type,
-    scope,
     year: supported(params.get("year"), options.years),
-    status: supported(params.get("status"), options.statuses),
-    review: supported(params.get("review"), options.reviews),
-    demo:
-      rawDemo && ["interactive", "local", "download"].includes(rawDemo)
-        ? rawDemo
-        : "all",
-    project: params.get("project") === "1",
+    code: code === "open-source" || code === "not-released" ? code : "all",
     sort:
-      rawSort === "oldest" || rawSort === "practical" || rawSort === "title"
-        ? rawSort
-        : "recent",
+      sort === "recent" ||
+      sort === "oldest" ||
+      sort === "title" ||
+      sort === "relevance"
+        ? sort
+        : query
+          ? "relevance"
+          : "recent",
   };
 }
 
 /** Recorded first-publication year is primary; arXiv only orders the same year. */
-function preprintOrder(entry: PaperEntry) {
+function preprintOrder(entry: PaperBrowserEntry) {
   const match = /^(\d{2})(0[1-9]|1[0-2])\.(\d{4,5})(?:v\d+)?$/.exec(
     entry.data.arxivId || "",
   );
@@ -186,60 +216,110 @@ function preprintOrder(entry: PaperEntry) {
     ? Number(`${match[1]}${match[2]}${match[3].padStart(5, "0")}`)
     : 0;
 }
-const artifactScore = (entry: PaperEntry) =>
-  (entry.data.access.demos.some(
-    (demo) => demo.kind === "interactive" && demo.access === "public",
-  )
-    ? 4
-    : 0) +
-  (entry.data.access.repositories.length ? 2 : 0) +
-  (entry.data.access.projects.length ? 1 : 0);
+function paperIdentifier(value: string) {
+  const query = normalizeSearch(value).trim();
+  const doiPath = /^(?:https?:\/\/)?(?:dx\.)?doi\.org\/([^?#]+)/.exec(
+    query,
+  )?.[1];
+  let doi = query.replace(/^doi:\s*/, "");
+  if (doiPath) {
+    try {
+      doi = normalizeSearch(decodeURIComponent(doiPath));
+    } catch {
+      return undefined;
+    }
+  }
+  if (/^10\.\d{4,9}\/\S+$/.test(doi))
+    return { field: "doi" as const, value: doi };
+  const arxiv = paperArxivIdentifier(query);
+  if (arxiv)
+    return { field: "arxivId" as const, value: arxiv.id.toLowerCase() };
+  return undefined;
+}
 
-export function selectPaperEntries(
-  entries: readonly PaperEntry[],
+// A negative score excludes the record. Facets need membership without scoring titles.
+function paperSearchMatcher(
+  value: string,
+  search?: Readonly<Record<string, string>>,
+  rank = false,
+) {
+  const query = parseSearchQuery(value);
+  if (query.empty) return () => 0;
+  const identifier = paperIdentifier(value);
+  if (identifier)
+    return ({ data }: PaperBrowserEntry) =>
+      [data[identifier.field], data.url, data.pdfUrl].some((source) => {
+        const candidate = source && paperIdentifier(source);
+        return (
+          candidate &&
+          candidate.field === identifier.field &&
+          candidate.value === identifier.value
+        );
+      })
+        ? 0
+        : -1;
+  return (entry: PaperBrowserEntry) => {
+    const indexed = search?.[entry.id];
+    const text = normalizeSearch(indexed ?? paperSearchFields(entry));
+    if (
+      !query.tokens.length ||
+      !query.tokens.every((token) =>
+        /^[a-z]{1,3}$/.test(token)
+          ? includesSearchWord(text, token)
+          : text.includes(token),
+      )
+    )
+      return -1;
+    if (!rank) return 0;
+    // The shared index starts with the two language variants of the title.
+    const titles = indexed ? indexed.split("\n", 2) : [entry.title];
+    const title = Math.max(
+      ...[entry.originalTitle ?? entry.title, ...titles].map((candidate) =>
+        searchTitleScore(candidate, query),
+      ),
+    );
+    return title * 2 + Number(text.includes(query.phrase));
+  };
+}
+
+export function selectPaperEntries<T extends PaperBrowserEntry>(
+  entries: readonly T[],
   filters: PaperBrowserFilters,
   text?: Readonly<Record<string, string>>,
-): PaperEntry[] {
+): T[] {
+  const matchSearch = paperSearchMatcher(
+    filters.query,
+    text,
+    filters.sort === "relevance",
+  );
   return entries
-    .filter((entry) => {
-      const data = entry.data;
-      return (
-        (filters.scope === "all" || scopeFor(entry) === filters.scope) &&
-        (filters.area === "all" ||
-          (data.roles as readonly string[]).includes(filters.area)) &&
-        (filters.type === "all" || data.referenceType === filters.type) &&
-        (filters.year === "all" || String(data.year) === filters.year) &&
-        (filters.status === "all" ||
-          data.access.codeStatus === filters.status) &&
-        (filters.review === "all" ||
-          data.access.reviewStatus === filters.review) &&
-        (filters.demo === "all" ||
-          data.access.demos.some((demo) => demo.kind === filters.demo)) &&
-        (!filters.project || data.access.projects.length > 0) &&
-        matchesSearch(
-          text?.[entry.id] ?? paperSearchFields(entry),
-          filters.query,
-        )
-      );
+    .flatMap((entry) => {
+      if (!matchesFacets(entry, filters)) return [];
+      const relevance = matchSearch(entry);
+      return relevance < 0 ? [] : [{ entry, relevance }];
     })
-    .sort((a, b) => {
-      const canonicalTitle = (entry: PaperEntry) =>
-        entry.originalTitle || entry.title;
-      const direction = filters.sort === "oldest" ? 1 : -1;
-      return (
-        (filters.sort === "practical"
-          ? artifactScore(b) - artifactScore(a)
-          : 0) ||
-        (filters.sort === "title"
-          ? 0
-          : direction * (a.data.year - b.data.year)) ||
-        (filters.sort === "title"
-          ? 0
-          : direction * (preprintOrder(a) - preprintOrder(b))) ||
-        canonicalTitle(a).localeCompare(canonicalTitle(b), "en") ||
-        a.key.localeCompare(b.key, "en")
-      );
-    });
+    .sort(
+      (
+        { entry: a, relevance: aRelevance },
+        { entry: b, relevance: bRelevance },
+      ) => {
+        const canonicalTitle = (entry: PaperBrowserEntry) =>
+          entry.originalTitle || entry.title;
+        const direction = filters.sort === "oldest" ? 1 : -1;
+        return (
+          bRelevance - aRelevance ||
+          (filters.sort === "title"
+            ? 0
+            : direction * (a.data.year - b.data.year)) ||
+          (filters.sort === "title"
+            ? 0
+            : direction * (preprintOrder(a) - preprintOrder(b))) ||
+          canonicalTitle(a).localeCompare(canonicalTitle(b), "en") ||
+          a.key.localeCompare(b.key, "en")
+        );
+      },
+    )
+    .map(({ entry }) => entry);
 }
 
 // This is a bibliographic import sentence, not an abstract about the source survey.
@@ -251,49 +331,78 @@ export function paperDiscoveryDescription(description: string): string {
   );
 }
 
-/** Search discovery fields, excluding attribution ledgers and review boilerplate. */
-export function paperSearchFields(entry: PaperEntry): string {
+const chineseSearchAliases: readonly [RegExp, string][] = [
+  [/\bminecraft\b/i, "我的世界"],
+  [/\b(?:video games?|videogames?)\b/i, "电子游戏 视频游戏"],
+  [
+    /\b(?:game[- ]playing|gameplay agents?|game agents?)\b/i,
+    "游戏智能体 游玩代理",
+  ],
+  [/\b(?:world[- ]models?|world[- ]simulators?)\b/i, "世界模型"],
+  [/\b(?:game development|game creation)\b/i, "游戏开发 游戏制作"],
+  [/\bgame design\b/i, "游戏设计"],
+  [/\b(?:game testing|playtesting)\b/i, "游戏测试 游戏试玩测试"],
+  [/\b(?:level generation|level design)\b/i, "关卡生成 关卡设计"],
+  [/\b(?:procedural content generation|pcg)\b/i, "PCG 程序化内容生成 程序生成"],
+  [/\b(?:large language models?|llms?)\b/i, "LLM 大语言模型 大型语言模型"],
+  [/\b(?:reinforcement learning|deep rl)\b/i, "RL 强化学习"],
+  [/\baugmented reality\b/i, "AR 增强现实"],
+  [/\bvirtual reality\b/i, "VR 虚拟现实"],
+];
+
+function paperSearchBody(entry: PaperBrowserEntry): string {
   const data = entry.data;
+  const description = paperDiscoveryDescription(entry.description);
+  const topics = data.topics.filter((topic) => !/^Role:\s*/i.test(topic));
+  const subject = [entry.title, description, ...topics].join("\n");
   const labels = [
     ...data.roles.map((role) => paperAreaLabels[role]),
     paperTypeLabels[data.referenceType],
-    paperStatusLabels[data.access.codeStatus],
-    paperReviewLabels[data.access.reviewStatus],
-    paperScopeLabels[scopeFor(entry)],
   ];
   return [
-    entry.title,
-    paperDiscoveryDescription(entry.description),
+    description,
     data.authors,
     data.publication,
-    String(data.year),
+    conferenceFor(entry)?.label,
+    ...paperYears(entry),
     data.arxivId,
     data.doi,
-    ...data.topics.filter((topic) => !/^Role:\s*/i.test(topic)),
+    ...topics,
+    ...chineseSearchAliases.flatMap(([pattern, aliases]) =>
+      pattern.test(subject) ? [aliases] : [],
+    ),
     ...data.roles,
     data.referenceType,
-    data.access.codeStatus,
-    data.access.reviewStatus,
-    scopeFor(entry),
     ...labels.flatMap((label) => [label, translate("zh", label)]),
   ]
     .filter(Boolean)
     .join("\n");
 }
 
+/** Search discovery fields, excluding attribution ledgers and review boilerplate. */
+export function paperSearchFields(entry: PaperBrowserEntry): string {
+  return [entry.title, paperSearchBody(entry)].join("\n");
+}
+
 export function buildPaperSearchText(
-  english: readonly PaperEntry[],
-  chinese: readonly PaperEntry[],
+  english: readonly PaperBrowserEntry[],
+  chinese: readonly PaperBrowserEntry[],
 ): Record<string, string> {
   const alternate = new Map(chinese.map((entry) => [entry.id, entry]));
+  const indexTitle = (title: string) => title.replace(/\s+/g, " ").trim();
   return Object.fromEntries(
     english.map((entry) => {
       const translated = alternate.get(entry.id);
+      const lines = [
+        paperSearchBody(entry),
+        translated ? paperSearchBody(translated) : "",
+      ];
       return [
         entry.id,
         [
-          paperSearchFields(entry),
-          translated ? paperSearchFields(translated) : "",
+          indexTitle(entry.title),
+          indexTitle(translated?.title ?? entry.title),
+          ...new Set(lines.join("\n").split("\n")),
         ]
           .filter(Boolean)
           .join("\n"),

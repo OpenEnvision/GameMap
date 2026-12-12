@@ -8,23 +8,26 @@ export type PillarLink = {
   collection?: PageId;
 };
 export type Pillar = {
-  id: "games" | "tools" | "research" | "learn";
+  id: "games" | "tools" | "research";
   label: string;
   kicker: string;
   description: string;
   links: PillarLink[];
 };
 
-const collection = (id: PageId, blurb: string): PillarLink => ({
+const collection = (
+  id: PageId,
+  blurb: string,
+  title: string = pages[id].title,
+): PillarLink => ({
   path: pages[id].path,
-  title: pages[id].title,
+  title,
   blurb,
   collection: id,
 });
 
 /**
- * The information architecture: four pillars that group every public
- * collection. Copy is English source text; translate it with `t()`.
+ * Shared navigation for the header, home page and footer.
  */
 export const pillars: readonly Pillar[] = [
   {
@@ -42,19 +45,20 @@ export const pillars: readonly Pillar[] = [
   },
   {
     id: "tools",
-    label: "Tools",
+    label: "Resources",
     kicker: "Build",
     description: "Coding agents, engines and pipelines that ship games.",
     links: [
       collection(
         "resources",
         "Curated tools, engines, models and asset pipelines.",
+        "Tools",
       ),
       collection(
         "agents",
-        "Skills, bridges, frameworks, workflows, benchmarks and game code.",
+        "Tools for making games, plus agents and control interfaces for playing games.",
       ),
-      collection("testing", "Playtesting, QA automation and benchmarks."),
+      collection("testing", "Projects and tools for repeatable game tests."),
     ],
   },
   {
@@ -64,14 +68,10 @@ export const pillars: readonly Pillar[] = [
     description: "The papers and repositories behind the craft.",
     links: [
       collection("papers", "Papers on game generation and world models."),
-      collection("research", "Open-source game repositories, read closely."),
+      collection(
+        "research",
+        "Game repositories with source evidence and license notes.",
+      ),
     ],
-  },
-  {
-    id: "learn",
-    label: "Learn",
-    kicker: "Learn",
-    description: "Guides from a first idea to a released game.",
-    links: [collection("docs", "Practical guides and field notes.")],
   },
 ];

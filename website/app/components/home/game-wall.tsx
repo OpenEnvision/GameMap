@@ -1,141 +1,101 @@
-import { useEffect, useRef, type CSSProperties } from "react";
-import { ArrowRight } from "lucide-react";
+import { useRef } from "react";
+import { ArrowRight, ChevronLeft, ChevronRight, Play } from "lucide-react";
 import { Link, useSiteI18n } from "../../lib/i18n";
-import { REDUCED_MOTION, matches } from "../../lib/motion";
-import type { GameStats } from "../../lib/collection-stats";
+import { PixelIcon } from "./pixel-icon";
 import "../../styles/home-wall.css";
 
 export type WallGame = {
   id: string;
   title: string;
   src: string;
-  alt: string;
+  track: string;
+  engine: string;
   url: string;
 };
-/** The examples page header figures (lib/collection-stats.ts), so every
- *  number here matches the gallery the call to action opens. */
-export type WallStats = GameStats;
 
-const ROWS = 5;
-/** Seconds per loop for each row; neighbouring rows drift in opposite directions. */
-const ROW_SPEED = [96, 128, 84, 116, 104] as const;
-
-/**
- * "The wall of worlds": every row is a real slice of the collection, drifting
- * on a tilted plane behind one enormous number. The wall itself is decorative
- * (hidden from assistive technology and the tab order); the call to action is
- * the accessible way into the full gallery.
- */
-export function GameWall({
-  games,
-  stats,
-}: {
-  games: readonly WallGame[];
-  stats: WallStats;
-}) {
+/** Native scroll snapping supports touch, keyboard focus and page controls. */
+export function GameWall({ games }: { games: readonly WallGame[] }) {
   const { t } = useSiteI18n();
-  const countRef = useRef<HTMLSpanElement>(null);
-  const rows = Array.from({ length: ROWS }, (_, row) =>
-    games.filter((_, index) => index % ROWS === row),
-  );
-
-  // Count up once when the wall comes into view; static HTML already shows the total.
-  useEffect(() => {
-    const node = countRef.current;
-    if (!node || matches(REDUCED_MOTION, true)) return;
-    let frame = 0;
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry?.isIntersecting) return;
-        observer.disconnect();
-        const start = performance.now();
-        const duration = 1600;
-        const tick = (now: number) => {
-          const progress = Math.min(1, (now - start) / duration);
-          const eased = 1 - Math.pow(1 - progress, 4);
-          node.textContent = String(Math.round(stats.total * eased));
-          if (progress < 1) frame = requestAnimationFrame(tick);
-        };
-        frame = requestAnimationFrame(tick);
-      },
-      { threshold: 0.35 },
-    );
-    observer.observe(node);
-    return () => {
-      observer.disconnect();
-      cancelAnimationFrame(frame);
-      node.textContent = String(stats.total);
-    };
-  }, [stats.total]);
-
+  const row = useRef<HTMLDivElement>(null);
+  function move(direction: number) {
+    const node = row.current;
+    if (!node || !node.firstElementChild) return;
+    const max = node.scrollWidth - node.clientWidth;
+    const stride =
+      node.firstElementChild.getBoundingClientRect().width +
+      parseFloat(getComputedStyle(node).columnGap);
+    const page = Math.max(1, Math.round(node.clientWidth / stride));
+    const from = Math.round(node.scrollLeft / stride);
+    const left =
+      direction > 0 && node.scrollLeft >= max - 2
+        ? 0
+        : direction < 0 && node.scrollLeft < 2
+          ? max
+          : (from + page * direction) * stride;
+    node.scrollTo({ left });
+  }
+  if (!games.length) return null;
   return (
     <section className="game-wall" aria-labelledby="game-wall-title">
-      <div className="game-wall-stage" aria-hidden="true">
-        {rows.map((row, rowIndex) => (
-          <div
-            key={rowIndex}
-            className="game-wall-row"
-            style={
-              { "--wall-speed": `${ROW_SPEED[rowIndex]}s` } as CSSProperties
-            }
-          >
-            <div className="game-wall-track">
-              {[0, 1].map((copy) =>
-                row.map((game) => (
-                  <a
-                    key={`${copy}-${game.id}`}
-                    className="game-wall-card"
-                    data-content-ref={`example:${game.id}`}
-                    href={game.url}
-                    tabIndex={-1}
-                  >
-                    <img
-                      src={game.src}
-                      alt=""
-                      width={1280}
-                      height={720}
-                      loading="lazy"
-                      decoding="async"
-                    />
-                    <span>{game.title}</span>
-                  </a>
-                )),
-              )}
-            </div>
-          </div>
-        ))}
-      </div>
-      <div className="game-wall-copy">
-        <span className="kicker">{t("Games")}</span>
-        <p className="game-wall-count">
-          <span ref={countRef}>{stats.total}</span>
-        </p>
-        <h2 id="game-wall-title" className="display-l">
-          {t("Made with AI. Ready to explore.")}
+      <header className="hm-section-head">
+        <h2 id="game-wall-title" className="hm-title">
+          <PixelIcon name="flame" />
+          {t("Featured games")}
         </h2>
-        <p className="lede">
-          {t(
-            "Browse original game links, project source and development notes.",
-          )}
-        </p>
-        <ul className="game-wall-stats">
-          <li>
-            <strong>{stats.threeD}</strong>
-            <span>{t("3D worlds")}</span>
-          </li>
-          <li>
-            <strong>{stats.twoD}</strong>
-            <span>{t("2D games")}</span>
-          </li>
-          <li>
-            <strong>{stats.playable}</strong>
-            <span>{t("Playable builds")}</span>
-          </li>
-        </ul>
-        <Link className="button button-primary" to="/examples/">
-          {t("Browse all {count} games", { count: stats.total })}
-          <ArrowRight size={16} />
-        </Link>
+        <div className="game-wall-controls">
+          <Link className="inline-link" to="/examples/">
+            {t("View all games")}
+            <ArrowRight size={16} />
+          </Link>
+          <button
+            type="button"
+            aria-label={t("Previous games")}
+            aria-controls="game-wall-row"
+            onClick={() => move(-1)}
+          >
+            <ChevronLeft size={18} />
+          </button>
+          <button
+            type="button"
+            aria-label={t("Next games")}
+            aria-controls="game-wall-row"
+            onClick={() => move(1)}
+          >
+            <ChevronRight size={18} />
+          </button>
+        </div>
+      </header>
+      <div className="game-wall-row" id="game-wall-row" ref={row}>
+        {games.map((game, index) => (
+          <a
+            key={game.id}
+            className="game-wall-card"
+            data-content-ref={`example:${game.id}`}
+            href={game.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={t("Play {title}", { title: game.title })}
+          >
+            <div className="game-wall-picture">
+              <img
+                src={game.src}
+                width="1280"
+                height="720"
+                alt=""
+                loading={index < 4 ? "eager" : "lazy"}
+                decoding="async"
+              />
+              <span>{game.track.toUpperCase()}</span>
+            </div>
+            <div className="game-wall-caption">
+              <h3>{game.title}</h3>
+              <span>{game.engine}</span>
+              <i aria-hidden="true">
+                <Play fill="currentColor" size={14} />
+              </i>
+            </div>
+          </a>
+        ))}
       </div>
     </section>
   );

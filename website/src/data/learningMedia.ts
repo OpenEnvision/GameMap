@@ -13,6 +13,203 @@ export type LearningMedia = Omit<CanonicalLearningMedia, "origin"> & {
 
 // Browser/local captures and attributed creator screenshots. See docs/reference/media-sources.md.
 export const learningMedia: Record<string, LearningMedia> = {
+  "ephemera-claude-code": {
+    src: "media/learning/ephemera-claude-code.webp",
+    alt: "A blue ocean planet rises above a cratered moon in the starry sky.",
+    caption: "Dawnhollow and its moon in 0xWerz’s real-time Unreal Engine capture.",
+    sourceUrl: "https://github.com/0xWerz/ephemera/blob/e9e0a38448deb70907563d47d4e0648e9f79356f/media/2_planet_and_moon.jpg",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://raw.githubusercontent.com/0xWerz/ephemera/e9e0a38448deb70907563d47d4e0648e9f79356f/media/2_planet_and_moon.jpg",
+    reviewedAt: "2026-12-12",
+    width: 1280,
+    height: 720
+  },
+  "reflex-age-claude-code": {
+    src: "media/learning/reflex-age-claude-code.webp",
+    alt: "The results screen shows 697 points, a reflex age of 32 and scores for all five tests.",
+    caption: "khj1222’s in-game results screen before saving a score to the local leaderboard.",
+    sourceUrl: "https://github.com/khj1222/reflex-age/blob/2d10b6ccfd7b3b859c2171908b70105cbe52471a/docs/result.png",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://raw.githubusercontent.com/khj1222/reflex-age/2d10b6ccfd7b3b859c2171908b70105cbe52471a/docs/result.png",
+    reviewedAt: "2026-12-12",
+    width: 1280,
+    height: 720
+  },
+  "otherlife-life-crossroads": {
+    src: "media/learning/otherlife-life-crossroads.webp",
+    alt: "Chinese pixel-art scene of a family outside a house.",
+    caption: "A frame from LancerLSY’s in-game life-stage sequence.",
+    sourceUrl: "https://github.com/LancerLSY/life-crossroads#readme",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://raw.githubusercontent.com/LancerLSY/life-crossroads/main/docs/media/life-stages.gif",
+    reviewedAt: "2026-12-10",
+    width: 1280,
+    height: 720
+  },
+  "nomad-space-shooter": {
+    src: "media/learning/nomad-space-shooter.webp",
+    alt: "Colorful formations of invaders above the player's ship in Stage 1.",
+    caption: "The public browser game after starting Stage 1 and firing.",
+    sourceUrl: "https://nomad-worker-studio.github.io/space-shooter/",
+    origin: "browser-capture",
+    capturedAt: "2026-12-10",
+    width: 1280,
+    height: 720
+  },
+  "codex-mortis": {
+    src: "media/learning/codex-mortis.webp",
+    alt: "Player HUD, spell effects, and undead hordes in four gameplay views.",
+    caption: "GROLAF’s four-panel gameplay image from the Steam release.",
+    sourceUrl: "https://store.steampowered.com/app/4084120/",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084120/c1a4019f9a7ed3afba72256557b05f580c8a678d/ss_c1a4019f9a7ed3afba72256557b05f580c8a678d.1920x1080.jpg?t=1790624630",
+    reviewedAt: "2026-12-10",
+    width: 1280,
+    height: 720
+  },
+  "ski-lines-trail-map": {
+    src: "media/learning/ski-lines-trail-map.webp",
+    alt: "Ski routes and lifts drawn across a mountain map with resort tools on the left.",
+    caption: "Yunogames’ trail map and live planning interface.",
+    sourceUrl: "https://store.steampowered.com/app/4854120/",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4854120/3eb99af627e1fdde5cc689868deb7797901c74e1/ss_3eb99af627e1fdde5cc689868deb7797901c74e1.1920x1080.jpg?t=1796166014",
+    reviewedAt: "2026-12-10",
+    width: 1280,
+    height: 720
+  },
+  "orrow-spawn": {
+    src: "media/learning/orrow-spawn.webp",
+    alt: "A rider in shallow turquoise water below suspended shipwrecks.",
+    caption: "Spawn creator @j’s in-game capture from horseback.",
+    sourceUrl: "https://www.spawn.co/@j/orrow",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://spawnfile.io/dev/spawn-clips/v1/2c540253-ebf7-4de3-9fc1-69f23f1cc4fe/seo-preview/seo-thumbnail/value.39224f3138d4e112d680b8f18e1fef7ca89df55fbc2840e181af96ad49ea0e81.jpg",
+    reviewedAt: "2026-12-10",
+    width: 1280,
+    height: 720
+  },
+  "justice-mobile": {
+    src: "media/learning/justice-mobile.webp",
+    alt: "Two contestants alongside the AI arena interface in the Chinese edition.",
+    caption: "NetEase Fuxi’s version 2.2.2 AI arena screenshot.",
+    sourceUrl: "https://fuxi.netease.com/database/1264",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://static.fuxi.netease.com/fuxi-official/web/20241122/8e4d64d8e1ca7e242c15456c1cb5b40e.png",
+    reviewedAt: "2026-12-10",
+    width: 1280,
+    height: 720
+  },
+  "ai-art-impostor-pocketpair": {
+    src: "media/learning/ai-art-impostor-pocketpair.webp",
+    alt: "A party-game screen announcing the theme and the player's secret impostor role.",
+    caption: "Pocketpair’s theme announcement in a round of AI: Art Impostor.",
+    sourceUrl: "https://store.steampowered.com/app/2154230/",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2154230/ss_be402be4020ca26d3889d9a9af5d9bae578fa996.1920x1080.jpg?t=1745915662",
+    reviewedAt: "2026-12-10",
+    width: 1280,
+    height: 720
+  },
+  "pick-me-pick-me-optillusion": {
+    src: "media/learning/pick-me-pick-me-optillusion.webp",
+    alt: "Two characters trade dialogue in a dating battle.",
+    caption: "Optillusion’s screenshot of a dating match.",
+    sourceUrl: "https://store.steampowered.com/app/3189430/",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3189430/ss_6bb9d430fa18315f8e7a8006e95d25643ee1fa16.1920x1080.jpg?t=1749060718",
+    reviewedAt: "2026-12-10",
+    width: 1280,
+    height: 720
+  },
+  "doki-doki-ai-interrogation": {
+    src: "media/learning/doki-doki-ai-interrogation.webp",
+    alt: "A green holographic suspect and question input in a dark interview room.",
+    caption: "YAMADA’s screenshot of an interrogation, with room controls and question entry.",
+    sourceUrl: "https://store.steampowered.com/app/2844700/",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2844700/ss_52c29a435807dd3da061394d49f18e9766293cdd.1920x1080.jpg?t=1753613928",
+    reviewedAt: "2026-12-10",
+    width: 1280,
+    height: 720
+  },
+  "couch-detective-gamtropy": {
+    src: "media/learning/couch-detective-gamtropy.webp",
+    alt: "A lateral-thinking puzzle with question and answer bubbles in front of a bar.",
+    caption: "Gamtropy’s in-game screenshot of a lateral-thinking puzzle.",
+    sourceUrl: "https://store.steampowered.com/app/3600810/",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3600810/74a1f2051f83249eb7bee6d207863c363ee0b59d/ss_74a1f2051f83249eb7bee6d207863c363ee0b59d.1920x1080.jpg?t=1779831883",
+    reviewedAt: "2026-12-10",
+    width: 1280,
+    height: 720
+  },
+  "magical-mic-duel-relu": {
+    src: "media/learning/magical-mic-duel-relu.webp",
+    alt: "Two spellcasters in a duel with status bars and a countdown.",
+    caption: "ReLU Games’ screenshot of the countdown during a voice-driven duel.",
+    sourceUrl: "https://store.steampowered.com/app/2696400/",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2696400/ss_27bef69a92fa0b5eb18f09aac438eead265d40c5.1920x1080.jpg?t=1760355389",
+    reviewedAt: "2026-12-10",
+    width: 1280,
+    height: 720
+  },
+  "ai-society-b8ve": {
+    src: "media/learning/ai-society-b8ve.webp",
+    alt: "An overhead pixel-art town with homes, market stalls, paths, and residents.",
+    caption: "b8ve’s image of the AI Town mode.",
+    sourceUrl: "https://store.steampowered.com/app/4468180/",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4468180/a67dfe6c63cd247c95f57b09fb871c8a4d426536/ss_a67dfe6c63cd247c95f57b09fb871c8a4d426536.1920x1080.jpg",
+    reviewedAt: "2026-12-10",
+    width: 1280,
+    height: 720
+  },
+  "ai-cultivation-world-simulator": {
+    src: "media/learning/ai-cultivation-world-simulator.webp",
+    alt: "Chinese text showing a cultivator's current reasoning in the simulation interface.",
+    caption: "Fat Bridge Studio’s screenshot of a cultivator’s reasoning panel.",
+    sourceUrl: "https://github.com/4thfever/cultivation-world-simulator",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://raw.githubusercontent.com/4thfever/cultivation-world-simulator/main/assets/zh-CN/screenshots/%E6%80%9D%E8%80%83.png",
+    reviewedAt: "2026-12-10",
+    width: 1280,
+    height: 720
+  },
+  "hearthlight": {
+    src: "media/learning/hearthlight.webp",
+    alt: "The player in a pixel-art village with open quests and an inventory bar.",
+    caption: "The creator’s solo-mode screenshot with the compact HUD.",
+    sourceUrl: "https://github.com/Hearthlight/hearthlight.github.io",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://raw.githubusercontent.com/Hearthlight/hearthlight.github.io/main/docs/screenshots/solo_hud_compact.png",
+    reviewedAt: "2026-12-10",
+    width: 1280,
+    height: 720
+  },
+  "turf-war-taipei": {
+    src: "media/learning/turf-war-taipei.webp",
+    alt: "An in-game first-person view of an urban street beneath a covered walkway.",
+    caption: "The creator’s screenshot of the Ximending map.",
+    sourceUrl: "https://github.com/madeyexz/turfwar",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://raw.githubusercontent.com/madeyexz/turfwar/dev/docs/media/screenshot-ximending-fight.jpg",
+    reviewedAt: "2026-12-10",
+    width: 1280,
+    height: 720
+  },
+  "fly-pieter": {
+    src: "media/learning/fly-pieter.webp",
+    alt: "An airfield seen from a small aircraft, with a minimap and other aircraft on screen.",
+    caption: "Pieter Levels’ browser-flight screenshot.",
+    sourceUrl: "https://levels.io/fly-pieter-com-vibecoded-flight-simulator",
+    origin: "creator-screenshot",
+    originalImageUrl: "https://r2.levels.io/covers/fly-pieter-com-vibecoded-flight-simulator.jpg",
+    reviewedAt: "2026-12-10",
+    width: 1280,
+    height: 720
+  },
   ...communityMedia,
   ...jamGameMedia,
   ...open3dRound5Media,

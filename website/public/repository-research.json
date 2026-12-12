@@ -12504,7 +12504,7 @@
       "related_existing_entries": [
         {
           "id": "paper-doi-10-1109-cog67430-2026-11778759",
-          "path": "/papers/paper-doi-10-1109-cog67430-2026-11778759/",
+          "path": "/papers/index/#paper-doi-10-1109-cog67430-2026-11778759",
           "relationship": "Companion paper",
           "note": "The paper compares different behavior authoring settings and documents runtime failure modes."
         }
@@ -12731,7 +12731,7 @@
       "related_existing_entries": [
         {
           "id": "paper-arxiv-2611-24154",
-          "path": "/papers/paper-arxiv-2611-24154/",
+          "path": "/papers/index/#paper-arxiv-2611-24154",
           "relationship": "Research paper",
           "note": "The paper reports the method and measurements. This record covers the public implementation and PlayerBench installation model."
         }
@@ -12788,7 +12788,7 @@
       "related_existing_entries": [
         {
           "id": "paper-arxiv-2611-30771",
-          "path": "/papers/paper-arxiv-2611-30771/",
+          "path": "/papers/index/#paper-arxiv-2611-30771",
           "relationship": "Research paper",
           "note": "The paper describes the experimental design. This record identifies the harness, environment download, and reuse terms."
         }

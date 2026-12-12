@@ -139,7 +139,7 @@
   },
   "testing-pack:change-a-game": {
     "title": "修改一个可运行的游戏。",
-    "resources": "Godot official demos · SuperTux · The Battle for Wesnoth",
+    "resources": "Godot official demos · SuperTux · 韦诺之战",
     "task": "先构建基线，再修改一个机制，并回放同一段输入序列。",
     "measure": "构建是否成功、目标行为是否实现、出现哪些回归，以及修复尝试。",
     "check": "在所选的一个项目中定义预期结果，保存未修改的基线运行记录。修改后重新构建、实际执行要求的机制，并回放原始输入序列以检查已有行为。记录全部三项检查的命令及通过／失败证据。"

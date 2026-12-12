@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
+import { CodeXml, Download, ExternalLink, Play } from "lucide-react";
 import { Link, SourceLanguage, useSiteI18n } from "../lib/i18n";
 import { publicAsset } from "../lib/catalog";
 import type { LearningMedia } from "../../src/data/learningMedia";
@@ -13,6 +14,13 @@ const accessLabels = {
   reference: "Project reference",
 } as const;
 
+const accessGlyphs = {
+  playable: Play,
+  download: Download,
+  source: CodeXml,
+  reference: ExternalLink,
+} as const;
+
 export function GameCard({
   contentKey,
   id,
@@ -23,10 +31,12 @@ export function GameCard({
   engine,
   demo,
   gameLink,
+  makingOf = false,
   recordUrl,
   sourceUrl,
   media,
   extraLink,
+  releaseDetails,
   compact = false,
   linkOnly = false,
 }: {
@@ -39,10 +49,12 @@ export function GameCard({
   engine: string;
   demo: { url: string; kind: "playable" | "download" | "source" | "reference" };
   gameLink?: OriginalGameLink;
+  makingOf?: boolean;
   recordUrl?: string;
   sourceUrl?: string;
   media?: Pick<LearningMedia, "src" | "alt" | "width" | "height">;
-  extraLink?: { label: string; url: string };
+  extraLink?: { label: string; title?: string; url: string };
+  releaseDetails?: ReactNode;
   compact?: boolean;
   linkOnly?: boolean;
 }) {
@@ -51,7 +63,7 @@ export function GameCard({
   const image = media?.src === failedImage ? undefined : media;
   const access = gameLink ?? demo;
   const direct = Boolean(gameLink) || linkOnly;
-  const caseUrl = direct ? undefined : recordUrl;
+  const caseUrl = !direct || makingOf ? recordUrl : undefined;
   const showAccessLink = !direct && !image;
   const showSource =
     !linkOnly && sourceUrl && (sourceUrl !== access.url || (!direct && image));
@@ -60,6 +72,7 @@ export function GameCard({
     extraLink &&
     (!direct || (extraLink.url !== access.url && extraLink.url !== sourceUrl));
   const referenceOnly = access.kind === "reference";
+  const AccessGlyph = accessGlyphs[access.kind];
   const accessAction = t(
     referenceOnly
       ? "View project"
@@ -116,7 +129,14 @@ export function GameCard({
             }}
             onError={() => setFailedImage(image.src)}
           />
-          <span className="image-action">{accessAction}</span>
+          <span className="image-action">
+            <AccessGlyph
+              size={13}
+              fill={access.kind === "playable" ? "currentColor" : "none"}
+              aria-hidden="true"
+            />
+            {accessAction}
+          </span>
         </a>
       )}
       <div className="example-body">
@@ -124,11 +144,12 @@ export function GameCard({
           <span className="card-spec">
             <span className="card-track">{track.toUpperCase()}</span>{" "}
             <span className="card-engine" title={engine}>
-              {engine}
+              {engine === "Not disclosed" ? t("Not disclosed") : engine}
             </span>{" "}
             <SourceLanguage english={descriptionLanguage === "en"} />
           </span>{" "}
           <span className="card-access" data-access={access.kind}>
+            {!image && <AccessGlyph size={14} aria-hidden="true" />}
             {t(accessLabels[access.kind])}
           </span>
         </div>
@@ -140,7 +161,10 @@ export function GameCard({
         <p lang={descriptionLanguage === "en" ? "en" : undefined}>
           {description}
         </p>
-        {caseUrl && <RatingSummary gameKey={contentKey} recordUrl={caseUrl} />}
+        {releaseDetails}
+        {caseUrl && !direct && (
+          <RatingSummary gameKey={contentKey} recordUrl={caseUrl} />
+        )}
         {(showAccessLink || caseUrl || showSource || showExtra) && (
           <div className="example-links">
             {showAccessLink && (
@@ -155,7 +179,7 @@ export function GameCard({
             )}
             {caseUrl && (
               <Link className="example-record-link" to={caseUrl} reloadDocument>
-                {t("Complete record")}
+                {makingOf ? t("How it was built") : t("Complete record")}
               </Link>
             )}
             {showSource && (
@@ -172,7 +196,7 @@ export function GameCard({
                 href={extraLink.url}
                 target="_blank"
                 rel="noreferrer"
-                title={t(extraLink.label)}
+                title={t(extraLink.title ?? extraLink.label)}
                 lang={extraEnglish ? "en" : undefined}
               >
                 {t(extraLink.label)}

@@ -1,81 +1,275 @@
 # 资源标志来源
 
-给研究演示署名时，先打开条目里的「证据」找作者和机构，再用「原始标志」核对页面上的图。比如 [SolarRenderer](#solarrenderer) 的盾徽来自新加坡国立大学的计算机学院网站，作者名单还列了其他机构。写署名应依据作者页，图标的下载地址只说明图从哪里来。
+给研究演示署名时，先打开条目里的「证据」找作者和机构，再用「原始标志」核对页面上的图。写署名应依据作者页，图标的下载地址只说明图从哪里来。
 
-学校和研究机构标志表示已核实的作者机构归属，而非独占所有权或背书。对于合作研究，下方说明保留了标志选择理由及其他机构归属。官方项目标志仅标识其自身项目；第三方引擎工具不沿用引擎标志。没有可公开核实标志的独立项目仅显示维护者姓名。不以生成标志、通用图标、默认 identicon 或肖像替代。
+学校和研究机构标志表示已核实的作者机构归属，而非独占所有权或背书。对于合作研究，下方说明保留了标志选择理由及其他机构归属。项目标志用于标识发布方或维护者。在「引擎与创作工具 MCP」目录里，产品标志表示该服务适用的工具。没有可公开核实标志的独立项目仅显示维护者姓名。不以生成标志、通用图标、默认 identicon 或肖像替代。
 
-原始图形以完整的宽高比和原色显示。宽幅文字标志获得更多展示空间。SVG 文件中的非可视 XML 声明和外部 DTD 头部会被移除；图形本身不作修改。文件从本地 <code>website/public/logos/</code> 提供，无需发起远程图像请求。标识注册表记录原始图片 URL、主要机构归属证据和 SHA-256 校验和。<code>website/public/icons/</code> 下的旧文件不用于资源标识；其随附许可证仍与这些文件一同保留。
+原始图形以完整的宽高比和原色显示。宽幅文字标志获得更多展示空间。SVG 文件中的非可视 XML 声明和外部 DTD 头部会被移除；图形本身不作修改。文件从本地 <code>website/public/logos/</code> 提供，无需发起远程图像请求。标识注册表记录原始图片 URL、主要机构归属证据和 SHA-256 校验和。引擎图标也随网站提供。下列标志来自各引擎官网或官方文档仓库。[Roblox Studio](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) · [Cocos Creator](https://docs.cocos.com/creator/3.8/manual/logo.png) · [Defold](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) · [GameMaker](https://gamemaker.io/next/images/icons/apple-touch-icon.png)。
 
-| 资源                                 | 已核实标识                                                                  | 角色  | 证据                                                                                                                               | 原始标志                                                                                                                                                                                                                          | 本地文件                                                                                             |
-| ---------------------------------- | ---------------------------------------------------------------------- | --- | -------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| OpenAI Codex                       | OpenAI                                                                 | 品牌  | [一手来源](https://github.com/openai/codex)                                                                                          | [原图](https://github.com/openai.png?size=256)                                                                                                                                                                                  | <code>logos/openai-cde5d42ad75d.png</code>                                                       |
-| Claude Code                        | Anthropic                                                              | 品牌  | [一手来源](https://github.com/anthropics/claude-code)                                                                                | [原图](https://github.com/anthropics.png?size=256)                                                                                                                                                                              | <code>logos/anthropic-71c4fa5d4a22.png</code>                                                    |
-| Gemini CLI                         | Google Gemini                                                          | 品牌  | [一手来源](https://github.com/google-gemini/gemini-cli)                                                                              | [原图](https://github.com/google-gemini.png?size=256)                                                                                                                                                                           | <code>logos/google-gemini-58e971a4ea5a.jpg</code>                                                |
-| OpenCode                           | OpenCode / Anomaly                                                     | 品牌  | [一手来源](https://github.com/anomalyco/opencode)                                                                                    | [原图](https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/console/app/src/asset/logo-ornate-light.svg)                                                                                                           | <code>logos/opencode-anomaly-f26c1a011686.svg</code>                                             |
-| Cline                              | Cline                                                                  | 品牌  | [一手来源](https://github.com/cline/cline)                                                                                           | [原图](https://raw.githubusercontent.com/cline/cline/main/assets/icons/icon.png)                                                                                                                                                | <code>logos/cline-ff8f84b407d2.png</code>                                                        |
-| Aider                              | Aider                                                                  | 品牌  | [一手来源](https://github.com/Aider-AI/aider)                                                                                        | [原图](https://aider.chat/assets/logo.svg)                                                                                                                                                                                      | <code>logos/aider-8dd7bc13afeb.svg</code>                                                        |
-| OpenHands · Agent Canvas           | OpenHands                                                              | 品牌  | [一手来源](https://github.com/OpenHands/OpenHands)                                                                                   | [原图](https://assets.openhands.dev/logo-whitebackground.png)                                                                                                                                                                   | <code>logos/openhands-a0e4c05d7411.png</code>                                                    |
-| OpenHands Software Agent SDK       | OpenHands                                                              | 品牌  | [一手来源](https://github.com/OpenHands/OpenHands)                                                                                   | [原图](https://assets.openhands.dev/logo-whitebackground.png)                                                                                                                                                                   | <code>logos/openhands-a0e4c05d7411.png</code>                                                    |
-| Claude Agent SDK                   | Anthropic                                                              | 品牌  | [一手来源](https://github.com/anthropics/claude-code)                                                                                | [原图](https://github.com/anthropics.png?size=256)                                                                                                                                                                              | <code>logos/anthropic-71c4fa5d4a22.png</code>                                                    |
-| mini-swe-agent                     | mini-SWE-agent / SWE-agent                                             | 品牌  | [一手来源](https://github.com/SWE-agent/mini-swe-agent/blob/main/mkdocs.yml)                                                         | [原图](https://raw.githubusercontent.com/SWE-agent/mini-swe-agent/main/docs/assets/mini_square.svg)                                                                                                                             | <code>logos/mini-swe-agent-swe-agent-bfd49ec27a1e.svg</code>                                     |
-| AGENTS.md                          | Agentic AI Foundation                                                  | 机构  | [一手来源](https://agents.md/)                                                                                                       | [原图](https://cdn.sanity.io/images/4o10fa7h/production/b2a2e03cf5baa4ada47dccb4cfabb3e29c5dc1b9-2000x2000.png)                                                                                                                 | <code>logos/agentic-ai-foundation-e19aebeb3141.png</code>                                        |
-| Agent Skills                       | Anthropic                                                              | 创作者 | [一手来源](https://agentskills.io/home)                                                                                              | [原图](https://github.com/anthropics.png?size=256)                                                                                                                                                                              | <code>logos/anthropic-71c4fa5d4a22.png</code>                                                    |
-| MCP for Unity                      | MCP for Unity / CoplayDev                                              | 创作者 | [一手来源](https://github.com/CoplayDev/unity-mcp)                                                                                   | [原图](https://raw.githubusercontent.com/CoplayDev/unity-mcp/beta/docs/images/logo-header-light.png)                                                                                                                            | <code>logos/mcp-for-unity-coplaydev-83f6d5fb6cb7.png</code>                                      |
-| Unity-MCP 操作指南                     | MCP for Unity / CoplayDev                                              | 创作者 | [一手来源](https://github.com/CoplayDev/unity-mcp)                                                                                   | [原图](https://raw.githubusercontent.com/CoplayDev/unity-mcp/beta/docs/images/logo-header-light.png)                                                                                                                            | <code>logos/mcp-for-unity-coplaydev-83f6d5fb6cb7.png</code>                                      |
-| Godot MCP · Coding-Solo            | Solomon Elias / Coding-Solo                                            | 创作者 | [一手来源](https://github.com/Coding-Solo/godot-mcp)                                                                                 | 无已发布的项目标志                                                                                                                                                                                                                     | 仅显示维护者姓名                                                                                         |
-| MCP for Blender | Siddharth Ahuja / ahujasid | 创作者 | [一手来源](https://github.com/ahujasid/mcp-for-blender) | [原图](https://www.mcp-for-blender.com/favicons/apple-touch-icon.png) | <code>logos/mcp-for-blender-b5ad1a118cfb.png</code> |
-| Unreal MCP · chongdashu            | Chong-U / AI Oriented Dev                                              | 创作者 | [一手来源](https://github.com/chongdashu/unreal-mcp)                                                                                 | 无已发布的项目标志                                                                                                                                                                                                                     | 仅显示维护者姓名                                                                                         |
-| Unity Agent Plugin                 | Unity Technologies                                                     | 品牌  | [一手来源](https://docs.unity.com/en-us/ai/unity-plugin/about-unity-plugin)                                                          | [原图](https://github.com/Unity-Technologies.png)                                                                                                                                                                               | <code>logos/unity-technologies-84b30ca73d1e.png</code>                                           |
-| MCP Unity Editor                   | Miguel Tomas · CoderGamester                                           | 创作者 | [一手来源](https://github.com/CoderGamester/mcp-unity)                                                                               | 无已发布的项目标志                                                                                                                                                                                                                     | 仅显示维护者姓名                                                                                         |
+| 资源 | 已核实标识 | 角色 | 证据 | 原始标志 | 本地文件 |
+| --- | --- | --- | --- | --- | --- |
+| GPT-6.2 Sol | OpenAI | 品牌 | [一手来源](https://developers.openai.com/api/docs/models/gpt-6.2-sol) | [原图](https://github.com/openai.png?size=256) | <code>logos/openai-cde5d42ad75d.png</code> |
+| Claude Sonnet 5.5 | Anthropic | 品牌 | [一手来源](https://claude.com/) | [原图](https://claude.com/icon.svg) | <code>logos/claude-b150888bc725.svg</code> |
+| Gemini 4 Neon | Google DeepMind | 品牌 | [一手来源](https://gemini.google.com/app) | [原图](https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png) | <code>logos/gemini-sparkle-5e7cfecaa53f.png</code> |
+| OpenAI Codex | OpenAI | 品牌 | [一手来源](https://github.com/openai/codex) | [原图](https://github.com/openai.png?size=256) | <code>logos/openai-cde5d42ad75d.png</code> |
+| Claude Code | Anthropic | 品牌 | [一手来源](https://github.com/anthropics/claude-code) | [原图](https://github.com/anthropics.png?size=256) | <code>logos/anthropic-71c4fa5d4a22.png</code> |
+| Gemini CLI | Google Gemini | 品牌 | [一手来源](https://github.com/google-gemini/gemini-cli) | [原图](https://github.com/google-gemini.png?size=256) | <code>logos/google-gemini-58e971a4ea5a.jpg</code> |
+| OpenCode | OpenCode / Anomaly | 品牌 | [一手来源](https://github.com/anomalyco/opencode) | [原图](https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/console/app/src/asset/logo-ornate-light.svg) | <code>logos/opencode-anomaly-f26c1a011686.svg</code> |
+| Cline | Cline | 品牌 | [一手来源](https://github.com/cline/cline) | [原图](https://raw.githubusercontent.com/cline/cline/main/assets/icons/icon.png) | <code>logos/cline-ff8f84b407d2.png</code> |
+| Aider | Aider | 品牌 | [一手来源](https://github.com/Aider-AI/aider) | [原图](https://aider.chat/assets/logo.svg) | <code>logos/aider-8dd7bc13afeb.svg</code> |
+| Google Antigravity | Google | 品牌 | [一手来源](https://antigravity.google/) | [原图](https://antigravity.google/assets/image/antigravity-logo.png) | <code>logos/antigravity-193ba1805de1.png</code> |
+| Qoder | Qoder | 品牌 | [一手来源](https://qoder.com/en) | [原图](https://img.alicdn.com/imgextra/i3/O1CN01r1a1zKvnpOG0cGga_%21%216000000005369-2-tps-304-304.png) | <code>logos/agent-qoder-73864c4c2013.png</code> |
+| TRAE · TraeCode | TRAE | 品牌 | [一手来源](https://www.trae.ai/) | [原图](https://lf16-web-neutral.traecdn.ai/obj/trae-ai-static/trae_website/favicon.png) | <code>logos/trae-49d523938a22.png</code> |
+| Kiro | Kiro | 品牌 | [一手来源](https://kiro.dev/) | [原图](https://kiro.dev/apple-icon.png?4cefa8c54a20b098) | <code>logos/kiro-eaf4e3a56ad0.png</code> |
+| Qwen Code | Qwen | 品牌 | [一手来源](https://qwenlm.github.io/qwen-code-docs/en/) | [原图](https://qwenlm.github.io/qwen-code-docs/favicon.png?v=2) | <code>logos/qwen-code-ad7aaf529ec0.png</code> |
+| Kilo Code | Kilo | 品牌 | [一手来源](https://kilo.ai/) | [原图](https://kilo.ai/favicon/android-chrome-192x192.png?v=3) | <code>logos/kilo-code-175ae35fa740.png</code> |
+| goose | goose / Agentic AI Foundation | 品牌 | [一手来源](https://github.com/aaif-goose/goose) | [原图](https://raw.githubusercontent.com/aaif-goose/goose/main/documentation/static/img/favicon.ico) | <code>logos/goose-902bebf8d1dd.ico</code> |
+| JetBrains Junie | JetBrains | 品牌 | [一手来源](https://junie.jetbrains.com/) | [原图](https://junie.jetbrains.com/favicons/apple-touch-icon.png) | <code>logos/junie-dabe816a7607.png</code> |
+| Devin Desktop | Cognition | 品牌 | [一手来源](https://devin.ai/desktop) | [原图](https://devin.ai/apple-icon.png) | <code>logos/devin-desktop-8724ba9cc5fb.png</code> |
+| Replit Agent | Replit | 品牌 | [一手来源](https://replit.com/products/agent) | [原图](https://replit.com/cdn-cgi/imagedelivery/3caXs657xcWBvFz04GwEnw/marketing-favicon-rb-48-png/fullsize) | <code>logos/replit-agent-6bdf95eaecac.png</code> |
+| OpenHands · Agent Canvas | OpenHands | 品牌 | [一手来源](https://github.com/OpenHands/OpenHands) | [原图](https://assets.openhands.dev/logo-whitebackground.png) | <code>logos/openhands-a0e4c05d7411.png</code> |
+| mini-swe-agent | mini-SWE-agent / SWE-agent | 品牌 | [一手来源](https://github.com/SWE-agent/mini-swe-agent/blob/main/mkdocs.yml) | [原图](https://raw.githubusercontent.com/SWE-agent/mini-swe-agent/main/docs/assets/mini_square.svg) | <code>logos/mini-swe-agent-swe-agent-bfd49ec27a1e.svg</code> |
+| AGENTS.md | Agentic AI Foundation | 机构 | [一手来源](https://agents.md/) | [原图](https://cdn.sanity.io/images/4o10fa7h/production/b2a2e03cf5baa4ada47dccb4cfabb3e29c5dc1b9-2000x2000.png) | <code>logos/agentic-ai-foundation-e19aebeb3141.png</code> |
+| Agent Skills | Anthropic | 维护者 | [一手来源](https://agentskills.io/home) | [原图](https://github.com/anthropics.png?size=256) | <code>logos/anthropic-71c4fa5d4a22.png</code> |
+| Unity-MCP 操作指南 | MCP for Unity / CoplayDev | 维护者 | [一手来源](https://github.com/CoplayDev/unity-mcp) | [原图](https://raw.githubusercontent.com/CoplayDev/unity-mcp/beta/docs/images/logo-header-light.png) | <code>logos/mcp-for-unity-coplaydev-83f6d5fb6cb7.png</code> |
+| Unity Agent Plugin | Unity Technologies | 品牌 | [一手来源](https://docs.unity.com/en-us/ai/unity-plugin/about-unity-plugin) | [原图](https://github.com/Unity-Technologies.png) | <code>logos/unity-technologies-84b30ca73d1e.png</code> |
 | Cursor | Anysphere / Cursor | 品牌 | [一手来源](https://cursor.com/en-US/brand) | [原图](https://cursor.com/favicon.ico) | <code>logos/cursor-cc2a2c7610d0.ico</code> |
 | GitHub Copilot | GitHub | 品牌 | [一手来源](https://brand.github.com/brand-identity/copilot) | [原图](https://github.githubassets.com/favicons/favicon.svg) | <code>logos/github-copilot-639f3d7676c4.png</code> |
-| Godot Engine                | Godot Engine                                                           | 品牌  | [一手来源](https://github.com/godotengine/godot)                                                                                     | [原图](https://github.com/godotengine.png?size=256)                                                                                                                                                                             | <code>logos/godot-engine-3c9b7f792300.png</code>                                                 |
-| Unity                         | Unity                                                                  | 品牌  | [一手来源](https://github.com/Unity-Technologies/2d-techdemos)                                                                       | [原图](https://github.com/Unity-Technologies.png?size=256)                                                                                                                                                                      | <code>logos/unity-c20a05de0895.png</code>                                                        |
-| Unreal Engine                 | Epic Games / Unreal Engine                                             | 品牌  | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine)                                                              | [原图](https://github.com/EpicGames.png?size=256)                                                                                                                                                                               | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code>                                     |
-| Epic Developer Community · UE      | Epic Games / Unreal Engine                                             | 品牌  | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine)                                                              | [原图](https://github.com/EpicGames.png?size=256)                                                                                                                                                                               | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code>                                     |
-| Three.js                           | Three.js                                                               | 品牌  | [一手来源](https://github.com/mrdoob/three.js)                                                                                       | [原图](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg)                                                                                                                                                    | <code>logos/three-js-e71c607c8ef4.svg</code>                                                     |
-| Three.js · 示例                      | Three.js                                                               | 品牌  | [一手来源](https://github.com/mrdoob/three.js)                                                                                       | [原图](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg)                                                                                                                                                    | <code>logos/three-js-e71c607c8ef4.svg</code>                                                     |
-| Three.js · 实例化人群工程                 | red-reddington                                                         | 创作者 | [一手来源](https://discourse.threejs.org/t/one-draw-call-massive-crowd-performance-engineering-in-three-js/89928)                    | 无已发布的项目标志                                                                                                                                                                                                                     | 仅显示维护者姓名                                                                                         |
-| React Three Fiber                  | Poimandres / pmndrs                                                    | 创作者 | [一手来源](https://github.com/pmndrs/react-three-fiber)                                                                              | [原图](https://github.com/pmndrs.png?size=256)                                                                                                                                                                                  | <code>logos/poimandres-pmndrs-8f3e6d6b8c62.png</code>                                            |
-| Phaser                    | Phaser / Phaser Studio                                                 | 品牌  | [一手来源](https://github.com/phaserjs/phaser)                                                                                       | [原图](https://github.com/phaserjs.png?size=256)                                                                                                                                                                                | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code>                                         |
-| FastNoise Lite                     | Auburn                                                                 | 创作者 | [一手来源](https://github.com/Auburn/FastNoiseLite)                                                                                  | 无已发布的项目标志                                                                                                                                                                                                                     | 仅显示维护者姓名                                                                                         |
-| GDevelop AI & MCP | GDevelop | 品牌 | [一手来源](https://gdevelop.io/features) | [原图](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| Unity CLI MCP | Unity | 品牌 | [一手来源](https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unreal Editor MCP | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor) | [原图](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
+| Roblox Studio MCP | Roblox Corporation | 品牌 | [一手来源](https://create.roblox.com/docs/studio/mcp) | [原图](https://github.com/Roblox.png?size=256) | <code>logos/roblox-studio-0d832d2ea83a.png</code> |
+| Phaser Editor MCP | Phaser / Phaser Studio | 品牌 | [一手来源](https://www.phaser.io/oss/docs/phaser-editor/ai/mcp-server) | [原图](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| Cocos Creator MCP | harady | 维护者 | [一手来源](https://github.com/harady/cocos-creator-mcp) | 仅署名维护者 | 仅显示维护者名称 |
+| Defold MCP | zrnge | 维护者 | [一手来源](https://github.com/zrnge/defold-mcp) | 仅署名维护者 | 仅显示维护者名称 |
+| GMS MCP | Ampersand Game Studios | 维护者 | [一手来源](https://github.com/Ampersand-Game-Studios/gms-mcp) | 仅署名维护者 | 仅显示维护者名称 |
+| MCP for Unity | MCP for Unity / CoplayDev | 维护者 | [一手来源](https://github.com/CoplayDev/unity-mcp) | [原图](https://raw.githubusercontent.com/CoplayDev/unity-mcp/beta/docs/images/logo-header-light.png) | <code>logos/mcp-for-unity-coplaydev-83f6d5fb6cb7.png</code> |
+| Godot MCP · Coding-Solo | Solomon Elias / Coding-Solo | 维护者 | [一手来源](https://github.com/Coding-Solo/godot-mcp) | 仅署名维护者 | 仅显示维护者名称 |
+| Unreal MCP · chongdashu | Chong-U / AI Oriented Dev | 维护者 | [一手来源](https://github.com/chongdashu/unreal-mcp) | 仅署名维护者 | 仅显示维护者名称 |
+| MCP Unity Editor | Miguel Tomas · CoderGamester | 维护者 | [一手来源](https://github.com/CoderGamester/mcp-unity) | 仅署名维护者 | 仅显示维护者名称 |
+| GDevelop MCP | GDevelop | 品牌 | [一手来源](https://gdevelop.io/features) | [原图](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| MCP for Blender | Siddharth Ahuja / ahujasid | 维护者 | [一手来源](https://github.com/ahujasid/mcp-for-blender) | [原图](https://www.mcp-for-blender.com/favicons/apple-touch-icon.png) | <code>logos/mcp-for-blender-b5ad1a118cfb.png</code> |
+| PlayCanvas Editor MCP Server | PlayCanvas | 品牌 | [一手来源](https://github.com/playcanvas/editor-mcp-server) | [原图](https://developer.playcanvas.com/img/playcanvas.webp) | <code>logos/playcanvas-25e3a8736f77.webp</code> |
+| Godot Engine | Godot Engine | 品牌 | [一手来源](https://github.com/godotengine/godot) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Unity | Unity | 品牌 | [一手来源](https://github.com/Unity-Technologies/2d-techdemos) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unreal Engine | Epic Games / Unreal Engine | 品牌 | [一手来源](https://www.youtube.com/@UnrealEngine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine 5.9 · Official documentation | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-documentation) | [原图](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
+| Three.js | Three.js | 品牌 | [一手来源](https://github.com/mrdoob/three.js) | [原图](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
+| Three.js · 示例 | Three.js | 品牌 | [一手来源](https://github.com/mrdoob/three.js) | [原图](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
+| Three.js · 实例化人群工程 | red-reddington | 维护者 | [一手来源](https://discourse.threejs.org/t/one-draw-call-massive-crowd-performance-engineering-in-three-js/89928) | 仅署名维护者 | 仅显示维护者名称 |
+| React Three Fiber | Poimandres / pmndrs | 维护者 | [一手来源](https://github.com/pmndrs/react-three-fiber) | [原图](https://github.com/pmndrs.png?size=256) | <code>logos/poimandres-pmndrs-8f3e6d6b8c62.png</code> |
+| Phaser | Phaser / Phaser Studio | 品牌 | [一手来源](https://github.com/phaserjs/phaser) | [原图](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| Cocos Creator | Cocos | 品牌 | [一手来源](https://docs.cocos.com/creator/3.8/manual/en/) | [原图](https://docs.cocos.com/creator/3.8/manual/logo.png) | <code>logos/cocos-creator-287d9b1d90b9.png</code> |
+| Defold | Defold Foundation | 品牌 | [一手来源](https://defold.com/product/) | [原图](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| GDevelop | GDevelop | 品牌 | [一手来源](https://gdevelop.io/features) | [原图](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| Babylon.js | Babylon.js | 品牌 | [一手来源](https://www.babylonjs.com/) | [原图](https://raw.githubusercontent.com/BabylonJS/Brand-Toolkit/master/babylon_logo/fullColor/babylon_logo_color.svg) | <code>logos/babylonjs-a78d5e177b76.svg</code> |
+| PixiJS 2D | PixiJS | 品牌 | [一手来源](https://pixijs.com/2d) | [原图](https://pixijs.com/images/logo-p.svg) | <code>logos/pixijs-69658ef3a0dd.svg</code> |
+| raylib | raylib | 品牌 | [一手来源](https://www.raylib.com/) | [原图](https://raw.githubusercontent.com/raysan5/raylib/master/logo/raylib_256x256.png) | <code>logos/raylib-d89bf0333a7b.png</code> |
+| LÖVE | LÖVE | 品牌 | [一手来源](https://love2d.org/) | [原图](https://raw.githubusercontent.com/love2d/love/main/platform/xcode/Images.xcassets/OS%20X%20AppIcon.appiconset/256.png) | <code>logos/love2d-efe1bcd9f931.png</code> |
+| PlayCanvas | PlayCanvas | 品牌 | [一手来源](https://playcanvas.com/) | [原图](https://developer.playcanvas.com/img/playcanvas.webp) | <code>logos/playcanvas-25e3a8736f77.webp</code> |
+| Construct 3 | Scirra | 品牌 | [一手来源](https://www.construct.net/en) | [原图](https://editor.construct.net/r506-4/media/icon-256.png) | <code>logos/construct-3-18bb2378502d.png</code> |
+| Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unity · Add and unload an Addressables scene | Unity | 品牌 | [一手来源](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity URP · Apply a material to the camera color texture | Unity | 品牌 | [一手来源](https://docs.unity.com/en-us/engine/6000.6/manual/render-pipelines/universal-render-pipeline/customizing-urp/render-graph/blit) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Godot · Measure what room walls can cull | Godot Engine | 品牌 | [一手来源](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/3d/occlusion_culling_mesh_lod) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Use a working interface inside a 3D scene | Godot Engine | 品牌 | [一手来源](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/viewport/gui_in_3d) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Load an enemy scene in the background | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/stable/tutorials/io/background_loading.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Babylon.js · Place copies from one asset container | Babylon.js | 品牌 | [一手来源](https://doc.babylonjs.com/features/featuresDeepDive/importers/assetContainers) | [原图](https://raw.githubusercontent.com/BabylonJS/Brand-Toolkit/master/babylon_logo/fullColor/babylon_logo_color.svg) | <code>logos/babylonjs-a78d5e177b76.svg</code> |
+| Babylon.js · Place repeated meshes with thin-instance buffers | Babylon.js | 品牌 | [一手来源](https://doc.babylonjs.com/features/featuresDeepDive/mesh/copies/thinInstances) | [原图](https://raw.githubusercontent.com/BabylonJS/Brand-Toolkit/master/babylon_logo/fullColor/babylon_logo_color.svg) | <code>logos/babylonjs-a78d5e177b76.svg</code> |
+| PixiJS · Load assets one screen at a time | PixiJS | 品牌 | [一手来源](https://pixijs.com/8.x/guides/components/assets/manifest) | [原图](https://pixijs.com/images/logo-p.svg) | <code>logos/pixijs-69658ef3a0dd.svg</code> |
+| PixiJS · Cache a sprite container as one texture | PixiJS | 品牌 | [一手来源](https://pixijs.com/8.x/guides/components/scene-objects/container/cache-as-texture) | [原图](https://pixijs.com/images/logo-p.svg) | <code>logos/pixijs-69658ef3a0dd.svg</code> |
+| Three.js · Pick the visible pixel of an object | Three.js | 品牌 | [一手来源](https://threejs.org/manual/pages/picking.html) | [原图](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
+| Three.js · Render an interactive canvas in a worker | Three.js | 品牌 | [一手来源](https://threejs.org/manual/pages/offscreencanvas.html) | [原图](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
+| React Three Fiber · Stop rendering an idle scene | Poimandres / pmndrs | 维护者 | [一手来源](https://r3f.docs.pmnd.rs/advanced/scaling-performance) | [原图](https://github.com/pmndrs.png?size=256) | <code>logos/poimandres-pmndrs-8f3e6d6b8c62.png</code> |
+| raylib · Give each player a separate camera view | raylib | 品牌 | [一手来源](https://github.com/raysan5/raylib/blob/master/examples/core/core_3d_camera_split_screen.c) | [原图](https://raw.githubusercontent.com/raysan5/raylib/master/logo/raylib_256x256.png) | <code>logos/raylib-d89bf0333a7b.png</code> |
+| raylib · Reload a fragment shader while it runs | raylib | 品牌 | [一手来源](https://github.com/raysan5/raylib/blob/master/examples/shaders/shaders_hot_reloading.c) | [原图](https://raw.githubusercontent.com/raysan5/raylib/master/logo/raylib_256x256.png) | <code>logos/raylib-d89bf0333a7b.png</code> |
+| MonoGame · Build a PNG through the content pipeline | MonoGame Foundation | 品牌 | [一手来源](https://docs.monogame.net/articles/tutorials/building_2d_games/05_content_pipeline/index.html) | [原图](https://github.com/MonoGame.png?size=256) | <code>logos/monogame-cc76254c870c.png</code> |
+| MonoGame · Draw a grid into a render target | MonoGame Foundation | 品牌 | [一手来源](https://docs.monogame.net/articles/getting_to_know/howto/graphics/HowTo_Create_a_RenderTarget.html) | [原图](https://github.com/MonoGame.png?size=256) | <code>logos/monogame-cc76254c870c.png</code> |
+| LÖVE · Accumulate brush strokes on a canvas | LÖVE | 品牌 | [一手来源](https://love2d.org/wiki/Canvas%3ArenderTo) | [原图](https://raw.githubusercontent.com/love2d/love/main/platform/xcode/Images.xcassets/OS%20X%20AppIcon.appiconset/256.png) | <code>logos/love2d-efe1bcd9f931.png</code> |
+| LÖVE · Scroll a tile map using a sprite batch | LÖVE | 品牌 | [一手来源](https://www.love2d.org/wiki/Tutorial%3AEfficient_Tile-based_Scrolling) | [原图](https://raw.githubusercontent.com/love2d/love/main/platform/xcode/Images.xcassets/OS%20X%20AppIcon.appiconset/256.png) | <code>logos/love2d-efe1bcd9f931.png</code> |
+| Defold · Inspect a slow frame and its loaded resources | Defold Foundation | 品牌 | [一手来源](https://defold.com/manuals/profiling/) | [原图](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| Bevy · Keep the loading screen up until rendering is ready | Bevy | 品牌 | [一手来源](https://bevy.org/examples/games/loading-screen/) | [原图](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
+| Godot · GDScript language reference | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/4.7/tutorials/scripting/gdscript/gdscript_basics.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · C# editor and project setup | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/4.7/tutorials/scripting/c_sharp/c_sharp_basics.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Node lifecycle and processing order | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/4.7/classes/class_node.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Resources, scenes and shared data | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/4.7/tutorials/scripting/resources.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Connect a button and timer with signals | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/4.7/getting_started/step_by_step/signals.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Center a control as its window resizes | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/4.7/tutorials/ui/size_and_anchors.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Project a 3D position onto a 2D sprite | Godot Engine | 品牌 | [一手来源](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/mono/2.5d) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Drag colors between GUI controls | Godot Engine | 品牌 | [一手来源](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/gui/drag_and_drop) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Generate a heightmap on the GPU | Godot Engine | 品牌 | [一手来源](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/compute/heightmap) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Roblox · Script types and locations | Roblox Corporation | 品牌 | [一手来源](https://create.roblox.com/docs/scripting/locations) | [原图](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) | <code>logos/roblox-studio-product-68d616978f46.webp</code> |
+| GameMaker · Object events reference | GameMaker / Opera | 品牌 | [一手来源](https://manual.gamemaker.io/lts/en/The_Asset_Editors/Object_Properties/Object_Events.htm) | [原图](https://gamemaker.io/next/images/icons/apple-touch-icon.png) | <code>logos/gamemaker-product-07d6eeefd688.png</code> |
+| Defold · Collections, game objects and components | Defold Foundation | 品牌 | [一手来源](https://defold.com/manuals/building-blocks/) | [原图](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| GDevelop · Events reference | GDevelop | 品牌 | [一手来源](https://wiki.gdevelop.io/gdevelop5/events/) | [原图](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| Cocos Creator · Component lifecycle | Cocos | 品牌 | [一手来源](https://docs.cocos.com/creator/3.8/manual/en/scripting/life-cycle-callbacks.html) | [原图](https://docs.cocos.com/creator/3.8/manual/logo.png) | <code>logos/cocos-creator-287d9b1d90b9.png</code> |
+| Cocos Creator 3.8.7 · Engine feature scenes | Cocos | 品牌 | [一手来源](https://github.com/cocos/cocos-test-projects/tree/v3.8.7) | [原图](https://docs.cocos.com/creator/3.8/manual/logo.png) | <code>logos/cocos-creator-287d9b1d90b9.png</code> |
+| Phaser 4 · Scene API reference | Phaser / Phaser Studio | 品牌 | [一手来源](https://docs.phaser.io/api-documentation/class/scene) | [原图](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| Phaser 4 · Vite starter project | Phaser / Phaser Studio | 品牌 | [一手来源](https://github.com/phaserjs/template-vite) | [原图](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| Bevy 0.19 · ECS reference | Bevy | 品牌 | [一手来源](https://docs.rs/bevy/0.19.0/bevy/ecs/index.html) | [原图](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
+| MonoGame · Game loop reference | MonoGame Foundation | 品牌 | [一手来源](https://docs.monogame.net/articles/getting_to_know/whatis/game_loop/) | [原图](https://github.com/MonoGame.png?size=256) | <code>logos/monogame-cc76254c870c.png</code> |
+| raylib · API reference sheet | raylib | 品牌 | [一手来源](https://www.raylib.com/cheatsheet/cheatsheet.html) | [原图](https://raw.githubusercontent.com/raysan5/raylib/master/logo/raylib_256x256.png) | <code>logos/raylib-d89bf0333a7b.png</code> |
+| LÖVE · Project configuration reference | LÖVE | 品牌 | [一手来源](https://love2d.org/wiki/Config_Files) | [原图](https://raw.githubusercontent.com/love2d/love/main/platform/xcode/Images.xcassets/OS%20X%20AppIcon.appiconset/256.png) | <code>logos/love2d-efe1bcd9f931.png</code> |
+| Ren’Py · Language basics | Ren’Py | 品牌 | [一手来源](https://www.renpy.org/doc/html/language_basics.html) | [原图](https://avatars.githubusercontent.com/u/1900740?s=200&v=4) | <code>logos/renpy-guides-f056a19c72a1.png</code> |
+| PuzzleScript · Rules and level structure | increpare | 品牌 | [一手来源](https://www.puzzlescript.net/Documentation/documentation.html) | [原图](https://www.puzzlescript.net/Documentation/ico/favicon.ico) | <code>logos/puzzlescript-de127e345d8f.png</code> |
+| Three.js · Installation and addons | Three.js | 品牌 | [一手来源](https://threejs.org/manual/pages/installation.html) | [原图](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
+| React Three Fiber · Canvas reference | Poimandres / pmndrs | 维护者 | [一手来源](https://r3f.docs.pmnd.rs/api/canvas) | [原图](https://github.com/pmndrs.png?size=256) | <code>logos/poimandres-pmndrs-8f3e6d6b8c62.png</code> |
+| React Three Fiber · Next.js starter project | Poimandres / pmndrs | 维护者 | [一手来源](https://github.com/pmndrs/react-three-next) | [原图](https://github.com/pmndrs.png?size=256) | <code>logos/poimandres-pmndrs-8f3e6d6b8c62.png</code> |
+| Babylon.js · Scene class reference | Babylon.js | 品牌 | [一手来源](https://doc.babylonjs.com/typedoc/classes/BABYLON.Scene) | [原图](https://raw.githubusercontent.com/BabylonJS/Brand-Toolkit/master/babylon_logo/fullColor/babylon_logo_color.svg) | <code>logos/babylonjs-a78d5e177b76.svg</code> |
+| PixiJS · Scene graph reference | PixiJS | 品牌 | [一手来源](https://pixijs.com/8.x/guides/concepts/scene-graph) | [原图](https://pixijs.com/images/logo-p.svg) | <code>logos/pixijs-69658ef3a0dd.svg</code> |
+| PixiJS · Vite and TypeScript starter | PixiJS | 品牌 | [一手来源](https://github.com/pixijs/create-pixi) | [原图](https://pixijs.com/images/logo-p.svg) | <code>logos/pixijs-69658ef3a0dd.svg</code> |
+| PlayCanvas · Official user manual | PlayCanvas | 品牌 | [一手来源](https://developer.playcanvas.com/user-manual/) | [原图](https://developer.playcanvas.com/img/playcanvas.webp) | <code>logos/playcanvas-25e3a8736f77.webp</code> |
+| PlayCanvas · Build a first physics game | PlayCanvas | 品牌 | [一手来源](https://developer.playcanvas.com/user-manual/editor/getting-started/your-first-app/) | [原图](https://developer.playcanvas.com/img/playcanvas.webp) | <code>logos/playcanvas-25e3a8736f77.webp</code> |
+| PlayCanvas · TypeScript platformer starter | PlayCanvas | 品牌 | [一手来源](https://github.com/playcanvas/create-playcanvas) | [原图](https://developer.playcanvas.com/img/playcanvas.webp) | <code>logos/playcanvas-25e3a8736f77.webp</code> |
+| Construct 3 · Official manual | Scirra | 品牌 | [一手来源](https://www.construct.net/en) | [原图](https://editor.construct.net/r506-4/media/icon-256.png) | <code>logos/construct-3-18bb2378502d.png</code> |
+| Construct 3 · Build Spell Caster | Scirra | 品牌 | [一手来源](https://www.construct.net/en) | [原图](https://editor.construct.net/r506-4/media/icon-256.png) | <code>logos/construct-3-18bb2378502d.png</code> |
+| Construct 3 · Platformer Abstraction project | Kyatric · Construct Tutorials | 创作者 | [一手来源](https://www.construct.net/en/tutorials/platformer-game-2329) | [原图](https://editor.construct.net/r506-4/media/icon-256.png) | <code>logos/construct-3-18bb2378502d.png</code> |
+| Unity · Editor Manual and C# Reference | Unity | 品牌 | [一手来源](https://docs.unity.com/en-us/engine/6000.6/manual) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity · Event Function Execution Order | Unity | 品牌 | [一手来源](https://docs.unity.com/en-us/engine/6000.6/manual/scripting/managing-update-order/execution-order) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity · Prefab Variants | Unity | 品牌 | [一手来源](https://docs.unity.com/en-us/engine/6000.6/manual/working-with-gameobjects/prefabs/prefab-variants) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity · The 3D Collision Layer Matrix | Unity | 品牌 | [一手来源](https://docs.unity.com/en-us/engine/6000.6/manual/physics-section/physics-overview/collision-section/collision-detection/layer-based-collision) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity · Read a CPU Profiler Frame | Unity | 品牌 | [一手来源](https://docs.unity.com/en-us/engine/6000.6/manual/analysis/profiler/visualizing-data/cpu/cpu) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity Learn · Build Effects in Shader Graph | Unity | 品牌 | [一手来源](https://learn.unity.com/course/get-started-with-shader-graph/unity-version?version=6.3) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity · AR Foundation Sample App | Unity | 品牌 | [一手来源](https://github.com/Unity-Technologies/arfoundation-samples/tree/6.3) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unreal Engine · Gameplay framework classes | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-framework-in-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine · Actor lifecycle | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-actor-lifecycle) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine · Enhanced Input and mapping contexts | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine · Gameplay Ability System | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/understanding-the-unreal-engine-gameplay-ability-system) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine · Create a floating Actor in C++ | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-cpp-quick-start) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine · Build a UMG player HUD | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/umg-ui-designer-quick-start-guide-in-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine · Replicate player health to each client | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/multiplayer-programming-quick-start-for-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| City Sample · Open a streamed city | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/city-sample-project-unreal-engine-demonstration) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| FastNoise Lite | Auburn | 维护者 | [一手来源](https://github.com/Auburn/FastNoiseLite) | 仅署名维护者 | 仅显示维护者名称 |
 | Bevy | Bevy | 品牌 | [一手来源](https://bevy.org/foundation/logo-policy/) | [原图](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
-| GameMaker | GameMaker / Opera | 品牌 | [一手来源](https://gamemaker.io/en/legal/brand) | [原图](https://assets.gamemaker.io/Game_Makerlogo_597edcc2b5_177424495c.png) | <code>logos/gamemaker-e1eb693af863.png</code> |
-| Roblox Studio | Roblox Corporation | 品牌 | [一手来源](https://github.com/Roblox) | [原图](https://github.com/Roblox.png?size=256) | <code>logos/roblox-studio-0d832d2ea83a.png</code> |
-| PixelLab AI Agent Toolkit          | PixelLab                                                               | 品牌  | [一手来源](https://www.pixellab.ai/mcp)                                                                                              | [原图](https://avatars.githubusercontent.com/u/151592092?v=4)                                                                                                                                                                   | <code>logos/pixellab-c3af2d8508f8.png</code>                                                     |
-| Agent Sprite Forge                 | 0x0funky                                                               | 创作者 | [一手来源](https://github.com/0x0funky/agent-sprite-forge)                                                                           | 无已发布的项目标志                                                                                                                                                                                                                     | 仅显示维护者姓名                                                                                         |
-| Scenario                           | Scenario                                                               | 品牌  | [一手来源](https://github.com/scenario-labs/Scenario-Unity)                                                                          | [原图](https://avatars.githubusercontent.com/u/71755875?s=200\&v=4)                                                                                                                                                             | <code>logos/scenario-69c44818c77c.png</code>                                                     |
-| OpenAI 图像生成                        | OpenAI                                                                 | 品牌  | [一手来源](https://developers.openai.com/api/docs/guides/image-generation)                                                           | [原图](https://github.com/openai.png?size=256)                                                                                                                                                                                  | <code>logos/openai-cde5d42ad75d.png</code>                                                       |
+| GameMaker | GameMaker / Opera | 品牌 | [一手来源](https://gamemaker.io/en/legal/brand) | [原图](https://gamemaker.io/next/images/icons/apple-touch-icon.png) | <code>logos/gamemaker-product-07d6eeefd688.png</code> |
+| Roblox Studio | Roblox Corporation | 品牌 | [一手来源](https://create.roblox.com/docs/studio) | [原图](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) | <code>logos/roblox-studio-product-68d616978f46.webp</code> |
+| Godot · Save and Restore a Game | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Unity · Build a Character Selection Screen | Unity | 品牌 | [一手来源](https://docs.unity3d.com/6000.0/Documentation/Manual/UIE-HowTo-CreateRuntimeUI.html) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity · Rebind Controls in Play Mode | Unity | 品牌 | [一手来源](https://github.com/Unity-Technologies/InputSystem/tree/develop/Assets/Samples/RebindingUI) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Bevy · Switch Between Menu States | Bevy | 品牌 | [一手来源](https://bevy.org/examples/games/game-menu/) | [原图](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
+| Roblox Studio · Save Gold Rush Player Data | Roblox Corporation | 品牌 | [一手来源](https://create.roblox.com/docs/tutorials/use-case-tutorials/data-storage/save-player-data) | [原图](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) | <code>logos/roblox-studio-product-68d616978f46.webp</code> |
+| Defold · Load Levels with Collection Proxies | Defold Foundation | 品牌 | [一手来源](https://defold.com/examples/collection/proxy/) | [原图](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| Cocos Creator · Sequence and Repeat Node Movement | Cocos | 品牌 | [一手来源](https://docs.cocos.com/creator/3.8/manual/en/tween/tween-example) | [原图](https://docs.cocos.com/creator/3.8/manual/logo.png) | <code>logos/cocos-creator-287d9b1d90b9.png</code> |
+| PixelLab AI Agent Toolkit | PixelLab | 品牌 | [一手来源](https://www.pixellab.ai/mcp) | [原图](https://avatars.githubusercontent.com/u/151592092?v=4) | <code>logos/pixellab-c3af2d8508f8.png</code> |
+| Agent Sprite Forge | 0x0funky | 维护者 | [一手来源](https://github.com/0x0funky/agent-sprite-forge) | 仅署名维护者 | 仅显示维护者名称 |
+| LDtk · Turn a painted grid into tiles | Deepnight Games / LDtk | 品牌 | [一手来源](https://ldtk.io/docs/general/auto-layers/) | [原图](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
+| LDtk · Lay out a grid of connected rooms | Deepnight Games / LDtk | 品牌 | [一手来源](https://ldtk.io/docs/general/world/) | [原图](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
+| Tiled · Apply sewer map rules | Tiled | 品牌 | [一手来源](https://doc.mapeditor.org/en/stable/manual/automapping/) | [原图](https://github.com/mapeditor.png?size=256) | <code>logos/tiled-e0d04ed07bb5.png</code> |
+| Defold · Resize a nine-slice panel | Defold Foundation | 品牌 | [一手来源](https://defold.com/examples/gui/slice9/) | [原图](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| PixiJS · Render a bitmap-font label | PixiJS | 品牌 | [一手来源](https://pixijs.com/8.x/examples?example=text_bitmap_xml) | [原图](https://pixijs.com/images/logo-p.svg) | <code>logos/pixijs-69658ef3a0dd.svg</code> |
+| PixiJS · Animate a graphics mask | PixiJS | 品牌 | [一手来源](https://pixijs.com/8.x/examples?example=graphics_mask_animation) | [原图](https://pixijs.com/images/logo-p.svg) | <code>logos/pixijs-69658ef3a0dd.svg</code> |
+| Godot · Weight a cutout character to bones | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/4.7/tutorials/animation/2d_skeletons.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Spine · Build a stretchable limb | Esoteric Software | 品牌 | [一手来源](https://esotericsoftware.com/spine-examples-stretchyman) | [原图](https://github.com/EsotericSoftware.png?size=256) | <code>logos/spine-854da635c77b.png</code> |
+| GDevelop · Scroll a layered background | GDevelop | 品牌 | [一手来源](https://gdevelop.io/game-example/free/parallax-scrolling) | [原图](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| Phaser · Emit particles around shape outlines | Phaser / Phaser Studio | 品牌 | [一手来源](https://phaser.io/oss/examples/v4.1.0/game%20objects/particle%20emitter/view/add-emit-zone) | [原图](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| Godot · Animate a sprite with a shader | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/4.7/tutorials/shaders/your_first_shader/your_first_2d_shader.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Bevy · Draw a star from colored vertices | Bevy | 品牌 | [一手来源](https://bevy.org/examples/2d-rendering/mesh2d-manual/) | [原图](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
+| Unity · Happy Harvest 2D Sample | Unity | 品牌 | [一手来源](https://unity.com/blog/games/happy-harvest-demo-latest-2d-techniques) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Scenario | Scenario | 品牌 | [一手来源](https://github.com/scenario-labs/Scenario-Unity) | [原图](https://avatars.githubusercontent.com/u/71755875?s=200&v=4) | <code>logos/scenario-69c44818c77c.png</code> |
+| Pixelorama | Orama Interactive / Pixelorama | 品牌 | [一手来源](https://pixelorama.org/) | [原图](https://pixelorama.org/img/favicon.ico) | <code>logos/pixelorama-bc991e5e0176.ico</code> |
+| LDtk | Deepnight Games / LDtk | 品牌 | [一手来源](https://ldtk.io/) | [原图](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
+| TexturePacker | CodeAndWeb / TexturePacker | 品牌 | [一手来源](https://www.codeandweb.com/texturepacker) | [原图](https://www.codeandweb.com/texturepacker) | <code>logos/texturepacker-d895e5bc3825.svg</code> |
+| Rive | Rive | 品牌 | [一手来源](https://rive.app/game-ui) | [原图](https://framerusercontent.com/images/xEFhFKE7k4k8KriW3cITTzJm1Y.png) | <code>logos/rive-888f198dd5a1.png</code> |
+| Krita | Krita | 品牌 | [一手来源](https://krita.org/en/) | [原图](https://krita.org/images/favicon.ico) | <code>logos/krita-06a61fd29faf.ico</code> |
+| Phaser 4 · Pack a walk cycle | CodeAndWeb / TexturePacker | 品牌 | [一手来源](https://www.codeandweb.com/texturepacker/tutorials/how-to-create-sprite-sheets-for-phaser) | [原图](https://www.codeandweb.com/texturepacker) | <code>logos/texturepacker-d895e5bc3825.svg</code> |
+| Aseprite · Batch-export a pixel atlas | Aseprite | 品牌 | [一手来源](https://aseprite.org/docs/cli/#data) | [原图](https://github.com/aseprite.png?size=256) | <code>logos/aseprite-d72c9983767c.png</code> |
+| Krita · Draw a walk cycle frame by frame | Krita | 品牌 | [一手来源](https://docs.krita.org/en/user_manual/animation.html) | [原图](https://krita.org/images/favicon.ico) | <code>logos/krita-06a61fd29faf.ico</code> |
+| Tiled · Draw collision shapes on tiles | Tiled | 品牌 | [一手来源](https://doc.mapeditor.org/en/stable/manual/editing-tilesets/#tile-collision-editor) | [原图](https://github.com/mapeditor.png?size=256) | <code>logos/tiled-e0d04ed07bb5.png</code> |
+| Spine · Assemble a modular avatar | Esoteric Software | 品牌 | [一手来源](https://esotericsoftware.com/spine-examples-mix-and-match) | [原图](https://github.com/EsotericSoftware.png?size=256) | <code>logos/spine-854da635c77b.png</code> |
+| Rive · Send pointer input to vector artwork | Rive | 品牌 | [一手来源](https://github.com/rive-app/rive-unity-examples/tree/main/getting-started) | [原图](https://framerusercontent.com/images/xEFhFKE7k4k8KriW3cITTzJm1Y.png) | <code>logos/rive-888f198dd5a1.png</code> |
+| Godot · Cast shadows from 2D shapes | Godot Engine | 品牌 | [一手来源](https://store.godotengine.org/asset/godot-foundation/lights-and-shadows-2d-demo/) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| OpenAI 图像生成 | OpenAI | 品牌 | [一手来源](https://developers.openai.com/api/docs/guides/image-generation) | [原图](https://github.com/openai.png?size=256) | <code>logos/openai-cde5d42ad75d.png</code> |
+| Neural Controlled Directional Frame Generation for Sprite Animation | Kenneth Alonso / Gustavo Patow | 维护者 | [一手来源](https://arxiv.org/abs/2610.27253) | 仅署名维护者 | 仅显示维护者名称 |
+| SpriteKiln · First character | Lucas Ramos | 维护者 | [一手来源](https://github.com/LucasJRamos/spritekiln) | 仅署名维护者 | 仅显示维护者名称 |
 | Aseprite | Aseprite | 品牌 | [一手来源](https://github.com/aseprite/aseprite) | [原图](https://github.com/aseprite.png?size=256) | <code>logos/aseprite-d72c9983767c.png</code> |
 | Spine | Esoteric Software | 品牌 | [一手来源](https://github.com/EsotericSoftware/spine-runtimes) | [原图](https://github.com/EsotericSoftware.png?size=256) | <code>logos/spine-854da635c77b.png</code> |
-| Kenney Game Assets | Kenney | 创作者 | [一手来源](https://kenney.nl/support) | 无可用于第三方项目的标志 | 仅显示维护者姓名 |
-| Blender                            | Blender                                                                | 品牌  | [一手来源](https://github.com/blender/blender)                                                                                       | [原图](https://github.com/blender.png?size=256)                                                                                                                                                                                 | <code>logos/blender-2f115b53a895.png</code>                                                      |
-| Blender Python · API 快速入门          | Blender                                                                | 品牌  | [一手来源](https://github.com/blender/blender)                                                                                       | [原图](https://github.com/blender.png?size=256)                                                                                                                                                                                 | <code>logos/blender-2f115b53a895.png</code>                                                      |
-| Khronos · glTF-Blender-IO          | Khronos Group                                                          | 创作者 | [一手来源](https://github.com/KhronosGroup/glTF-Blender-IO)                                                                          | [原图](https://github.com/KhronosGroup.png?size=256)                                                                                                                                                                            | <code>logos/khronos-group-f784820a94fc.png</code>                                                |
-| Godot MCP 3D Asset Builder         | LuigiDeFacci                                                           | 创作者 | [一手来源](https://github.com/LuigiDeFacci/godot-create-3d-assets)                                                                   | 无已发布的项目标志                                                                                                                                                                                                                     | 仅显示维护者姓名                                                                                         |
-| Hunyuan3D 2.0                      | Tencent Hunyuan                                                        | 品牌  | [一手来源](https://github.com/Tencent-Hunyuan/Hunyuan3D-2)                                                                           | [原图](https://avatars.githubusercontent.com/u/210980732?v=4)                                                                                                                                                                   | <code>logos/tencent-hunyuan-547abf65938b.png</code>                                              |
-| TRELLIS                            | Microsoft                                                              | 品牌  | [一手来源](https://github.com/microsoft/TRELLIS)                                                                                     | [原图](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Microsoft-logo_rgb_c-gray_20?wid=120\&hei=120)                                                                                                               | <code>logos/microsoft-f4a787ffde7c.jpg</code>                                                    |
-| TripoSR                            | Tripo AI · VAST                                                        | 品牌  | [一手来源](https://github.com/VAST-AI-Research/TripoSR)                                                                              | [原图](https://avatars.githubusercontent.com/u/149052137?v=4)                                                                                                                                                                   | <code>logos/tripo-ai-vast-50f52a476f35.png</code>                                                |
-| Infinigen                          | Princeton University · Vision & Learning Lab                           | 机构  | [一手来源](https://github.com/princeton-vl/infinigen)                                                                                | [原图](https://pvl.cs.princeton.edu/pvl-logo-orange.png)                                                                                                                                                                        | <code>logos/princeton-university-vision-learning-lab-acd2e0b729b5.png</code>                     |
-| Holodeck                           | Allen Institute for AI · Ai2                                           | 机构  | [一手来源](https://arxiv.org/html/2312.09067)                                                                                        | [原图](https://allenai.org/icon.png?56c26b049606f4e5)                                                                                                                                                                           | <code>logos/allen-institute-for-ai-ai2-c42b207f6534.png</code>                                   |
-| Video2Game                         | University of Illinois Urbana-Champaign                                | 机构  | [一手来源](https://arxiv.org/html/2404.09833)                                                                                        | [原图](https://cdn.brand.illinois.edu/touch-icon-180x180.png)                                                                                                                                                                   | <code>logos/university-of-illinois-urbana-champaign-3e3bb99e394e.png</code>                      |
-| BlenderLLM / BlendNet / CADBench   | The Chinese University of Hong Kong, Shenzhen · School of Data Science | 机构  | [一手来源](https://github.com/FreedomIntelligence/BlenderLLM)                                                                        | [原图](https://www.cuhk.edu.cn/sites/default/files/zh-hans_logo.png)                                                                                                                                                            | <code>logos/the-chinese-university-of-hong-kong-shenzhen-school-of-data--afe7ceb4b29f.png</code> |
-| Meshy API                          | Meshy                                                                  | 品牌  | [一手来源](https://www.meshy.ai/media-kit)                                                                                           | [原图](https://cdn.meshy.ai/ti_w%3A2048%2Cq%3A75/landing-assets/media-kit/meshy-logo-general.webp)                                                                                                                              | <code>logos/meshy-a8d0b59eb31a.webp</code>                                                       |
-| HY-Motion 1.0                      | Tencent Hunyuan                                                        | 品牌  | [一手来源](https://github.com/Tencent-Hunyuan/HY-Motion-1.0)                                                                         | [原图](https://avatars.githubusercontent.com/u/210980732?v=4)                                                                                                                                                                   | <code>logos/tencent-hunyuan-547abf65938b.png</code>                                              |
-| Tripo 模型生成 API                     | Tripo AI / VAST                                                        | 品牌  | [一手来源](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html)                                                    | [原图](https://avatars.githubusercontent.com/u/149052137?v=4)                                                                                                                                                                   | <code>logos/tripo-ai-vast-50f52a476f35.png</code>                                                |
-| Adobe Mixamo | Adobe / Mixamo | 品牌 | [一手来源](https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html) | [原图](https://helpx.adobe.com/content/dam/helpx/icons/adobe-logo.svg) | <code>logos/adobe-20180a27b278.svg</code> |
+| Kenney Game Assets | Kenney | 维护者 | [一手来源](https://kenney.nl/support) | 仅署名维护者 | 仅显示维护者名称 |
+| ComfyUI | Comfy Org | 品牌 | [一手来源](https://github.com/Comfy-Org/ComfyUI) | [原图](https://docs.comfy.org/mintlify-assets/_mintlify/favicons/dripart/lS3H5I41bE6LSXEf/_generated/favicon/android-chrome-192x192.png) | <code>logos/comfyui-9b3fc30d5bc0.png</code> |
+| ComfyUI · Save and reopen a concept-art workflow | Comfy Org | 品牌 | [一手来源](https://docs.comfy.org/get_started/first_generation) | [原图](https://docs.comfy.org/mintlify-assets/_mintlify/favicons/dripart/lS3H5I41bE6LSXEf/_generated/favicon/android-chrome-192x192.png) | <code>logos/comfyui-9b3fc30d5bc0.png</code> |
+| Blender | Blender | 品牌 | [一手来源](https://github.com/blender/blender) | [原图](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
+| Blender Python · API 快速入门 | Blender | 品牌 | [一手来源](https://github.com/blender/blender) | [原图](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
+| Khronos · glTF-Blender-IO | Khronos Group | 维护者 | [一手来源](https://github.com/KhronosGroup/glTF-Blender-IO) | [原图](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
+| Godot MCP 3D Asset Builder | LuigiDeFacci | 维护者 | [一手来源](https://github.com/LuigiDeFacci/godot-create-3d-assets) | 仅署名维护者 | 仅显示维护者名称 |
+| Hunyuan3D 2.0 | Tencent Hunyuan | 品牌 | [一手来源](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | [原图](https://avatars.githubusercontent.com/u/210980732?v=4) | <code>logos/tencent-hunyuan-547abf65938b.png</code> |
+| TRELLIS | Microsoft / TRELLIS | 品牌 | [一手来源](https://microsoft.github.io/TRELLIS/) | [原图](https://microsoft.github.io/TRELLIS/favicon.png) | <code>logos/trellis-b75b4a2b8f29.png</code> |
+| TripoSR | Tripo AI · VAST | 品牌 | [一手来源](https://github.com/VAST-AI-Research/TripoSR) | [原图](https://avatars.githubusercontent.com/u/149052137?v=4) | <code>logos/tripo-ai-vast-50f52a476f35.png</code> |
+| Infinigen | Infinigen / Princeton Vision & Learning Lab | 品牌 | [一手来源](https://infinigen.org/) | [原图](https://infinigen.org/img/favicon.ico) | <code>logos/infinigen-f97ea9497235.png</code> |
+| Holodeck | Allen Institute for AI · Ai2 | 机构 | [一手来源](https://arxiv.org/html/2312.09067) | [原图](https://allenai.org/icon.png?56c26b049606f4e5) | <code>logos/allen-institute-for-ai-ai2-c42b207f6534.png</code> |
+| Video2Game | University of Illinois Urbana-Champaign | 机构 | [一手来源](https://arxiv.org/html/2404.09833) | [原图](https://cdn.brand.illinois.edu/touch-icon-180x180.png) | <code>logos/university-of-illinois-urbana-champaign-3e3bb99e394e.png</code> |
+| BlenderLLM / BlendNet / CADBench | The Chinese University of Hong Kong, Shenzhen · School of Data Science | 机构 | [一手来源](https://github.com/FreedomIntelligence/BlenderLLM) | [原图](https://www.cuhk.edu.cn/sites/default/files/zh-hans_logo.png) | <code>logos/the-chinese-university-of-hong-kong-shenzhen-school-of-data--afe7ceb4b29f.png</code> |
+| Blender · Mark seams and unwrap a mesh | Blender | 品牌 | [一手来源](https://docs.blender.org/manual/en/5.3/modeling/meshes/uv/unwrapping/seams.html) | [原图](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
+| Godot · Paint a level from modular meshes | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/4.7/tutorials/3d/using_gridmaps.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Unreal · Fit collision to a chair | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-collisions-with-static-meshes-in-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Godot · Connect animation states in a graph | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/4.7/tutorials/animation/animation_tree.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Three.js · Pose a hand with an IK target | Three.js | 品牌 | [一手来源](https://threejs.org/examples/webgl_animation_skinning_ik.html) | [原图](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
+| Three.js · Blend two mesh shape targets | Three.js | 品牌 | [一手来源](https://threejs.org/examples/webgl_morphtargets.html) | [原图](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
+| Bevy · Send a custom attribute to a material | Bevy | 品牌 | [一手来源](https://bevy.org/examples/shaders/custom-vertex-attribute/) | [原图](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
+| Unreal · Draw a continuous Niagara ribbon | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/how-to-create-a-ribbon-effect-in-niagara-for-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Babylon.js · Bake lighting for a test level | Babylon.js | 品牌 | [一手来源](https://doc.babylonjs.com/guidedLearning/lightmaps/) | [原图](https://raw.githubusercontent.com/BabylonJS/Brand-Toolkit/master/babylon_logo/fullColor/babylon_logo_color.svg) | <code>logos/babylonjs-a78d5e177b76.svg</code> |
+| Three.js · Project decals onto a mesh | Three.js | 品牌 | [一手来源](https://threejs.org/examples/webgl_decals.html) | [原图](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
+| Blockbench · Model and animate a Bedrock robot | Blockbench | 品牌 | [一手来源](https://www.blockbench.net/wiki/guides/bedrock-modeling/) | [原图](https://raw.githubusercontent.com/JannisX11/blockbench/master/icon.png) | <code>logos/blockbench-662f2c356053.png</code> |
+| glTF · Inspect layered materials on a toy car | Khronos Group | 维护者 | [一手来源](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) | [原图](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
+| Game Animation Sample · Motion Matching project | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/game-animation-sample-project-in-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Electric Dreams · Procedural forest project | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/electric-dreams-environment-in-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Meshy API | Meshy | 品牌 | [一手来源](https://www.meshy.ai/media-kit) | [原图](https://cdn.meshy.ai/ti_w%3A2048%2Cq%3A75/landing-assets/media-kit/meshy-logo-general.webp) | <code>logos/meshy-a8d0b59eb31a.webp</code> |
+| HY-Motion 1.0 | Tencent Hunyuan | 品牌 | [一手来源](https://github.com/Tencent-Hunyuan/HY-Motion-1.0) | [原图](https://avatars.githubusercontent.com/u/210980732?v=4) | <code>logos/tencent-hunyuan-547abf65938b.png</code> |
+| ActorCore AccuRIG | Reallusion / ActorCore | 品牌 | [一手来源](https://www.reallusion.com/auto-rig/accurig/) | [原图](https://www.reallusion.com/auto-rig/accurig/includes/images/auto-rig/logo-accurig-atc.png) | <code>logos/accurig-1cd5c9f82764.png</code> |
+| Cascadeur | Cascadeur | 品牌 | [一手来源](https://cascadeur.com/) | [原图](https://cascadeur.com/favicon/favicon_192.png) | <code>logos/cascadeur-cf368c7dbc4c.png</code> |
+| Material Maker | Material Maker | 品牌 | [一手来源](https://www.materialmaker.org/) | [原图](https://www.materialmaker.org/favicon.ico) | <code>logos/material-maker-f8dded753646.ico</code> |
+| MeshLab | MeshLab | 品牌 | [一手来源](https://www.meshlab.net/) | [原图](https://www.meshlab.net/img/meshlabLogo.png) | <code>logos/meshlab-9c85b222e010.png</code> |
+| Adobe Substance 3D Painter | Adobe / Substance 3D Painter | 品牌 | [一手来源](https://www.adobe.com/products/substance3d/apps/painter.html) | [原图](https://www.adobe.com/cc-shared/assets/img/product-icons/svg/substance-3d-painter-64.svg) | <code>logos/substance-painter-7b7e001a8025.svg</code> |
+| Godot 4.5 · Import an animated GLB | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Three.js · Blend character animations | Three.js | 品牌 | [一手来源](https://threejs.org/examples/webgl_animation_skinning_blending.html) | [原图](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
+| Blender · Bake detail onto a low-poly mesh | Blender | 品牌 | [一手来源](https://docs.blender.org/manual/en/5.3/render/cycles/baking.html) | [原图](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
+| glTF · Switch materials on one shoe model | Khronos Group | 维护者 | [一手来源](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/MaterialsVariantsShoe) | [原图](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
+| Godot · Inspect mesh levels of detail | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/stable/tutorials/3d/mesh_lod.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Share animation between humanoid rigs | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Unreal · Time a dust puff to each footstep | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-for-niagara-effects-in-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unity · Inspect a fire particle graph | Unity | 品牌 | [一手来源](https://discussions.unity.com/t/getting-started-with-the-vfx-graph-in-unity-6/1617550) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Tripo 模型生成 API | Tripo AI / VAST | 品牌 | [一手来源](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | [原图](https://avatars.githubusercontent.com/u/149052137?v=4) | <code>logos/tripo-ai-vast-50f52a476f35.png</code> |
+| GameAtlas | AllSpark Team / GameAtlas | 品牌 | [一手来源](https://github.com/AllSpark-Research/GameAtlas) | [原图](https://allspark-research.github.io/GameAtlas/favicon.svg) | <code>logos/gameatlas-research-962ee7e4aec0.svg</code> |
+| Sprint3D | Alaya Lab | 品牌 | [一手来源](https://github.com/AlayaLab/sprint3d) | [原图](https://alayalab.ai/assets/brand/alaya-lab-icon-dark.svg) | <code>logos/alaya-lab-5a8322ca3e48.svg</code> |
+| TRELLIS.2 | Microsoft | 品牌 | [一手来源](https://github.com/microsoft/TRELLIS.2) | [原图](https://avatars.githubusercontent.com/u/6154722?s=200&v=4) | <code>logos/microsoft-research-667f0dd915fa.png</code> |
+| Ink3D TextureGen | Yue Han and Ink3D coauthors | 维护者 | [一手来源](https://github.com/YueHan99/Ink3D.TextureGen) | 仅署名维护者 | 仅显示维护者名称 |
+| MatLat | KAIST Visual AI Group | 机构 | [一手来源](https://github.com/KAIST-Visual-AI-Group/MatLat) | [原图](https://avatars.githubusercontent.com/u/136315144?s=200&v=4) | <code>logos/kaist-research-81aa9b666f1a.png</code> |
+| SkinTokens / TokenRig | VAST AI Research | 品牌 | [一手来源](https://github.com/VAST-AI-Research/SkinTokens) | [原图](https://avatars.githubusercontent.com/u/149052137?v=4) | <code>logos/tripo-ai-vast-50f52a476f35.png</code> |
+| MoCapAnything V2 | MoCapAnything research team | 维护者 | [一手来源](https://github.com/phongdaot/MocapAnything) | 仅署名维护者 | 仅显示维护者名称 |
+| ShapeAssembly | Brown University | 机构 | [一手来源](https://rkjones4.github.io/shapeAssembly.html) | [原图](https://www.brown.edu/themes/custom/brown/static/apple-touch-icon.png) | <code>logos/shapeassembly-eececbfb7495.png</code> |
+| Adobe Mixamo | Adobe / Mixamo | 品牌 | [一手来源](https://www.mixamo.com/) | [原图](https://www.mixamo.com/favicon.ico) | <code>logos/mixamo-19adcbfd0f82.ico</code> |
 | Blockbench | Blockbench | 品牌 | [一手来源](https://github.com/JannisX11/blockbench) | [原图](https://raw.githubusercontent.com/JannisX11/blockbench/master/icon.png) | <code>logos/blockbench-662f2c356053.png</code> |
 | Poly Haven | Poly Haven | 品牌 | [一手来源](https://github.com/Poly-Haven) | [原图](https://github.com/Poly-Haven.png?size=256) | <code>logos/poly-haven-assets-19d28439f4e2.png</code> |
-| WonderWorld                        | Stanford University                                                    | 机构  | [一手来源](https://kovenyu.com/wonderworld/)                                                                                         | [原图](https://www-media.stanford.edu/assets/favicon/apple-touch-icon-180x180.png)                                                                                                                                              | <code>logos/stanford-university-28c9f9e81778.png</code>                                          |
-| ElevenLabs 音效                      | ElevenLabs                                                             | 品牌  | [一手来源](https://github.com/elevenlabs/elevenlabs-python)                                                                          | [原图](https://github.com/elevenlabs.png?size=256)                                                                                                                                                                              | <code>logos/elevenlabs-sfx-61d3a1f305ac.png</code>                                               |
-| Stable Audio Open 1.0              | Stability AI                                                           | 品牌  | [一手来源](https://stability.ai/)                                                                                                    | [原图](https://images.squarespace-cdn.com/content/v1/6213c340453c3f502425776e/4e38b1d7-350c-4fd8-ac08-114a3448f110/Stability-ai-logo-white-dot.png)                                                                             | <code>logos/stable-audio-open-e030c46f6897.png</code>                                            |
-| ElevenLabs 音乐                      | ElevenLabs                                                             | 品牌  | [一手来源](https://elevenlabs.io/docs/overview/capabilities/music)                                                                   | [原图](https://github.com/elevenlabs.png?size=256)                                                                                                                                                                              | <code>logos/elevenlabs-sfx-61d3a1f305ac.png</code>                                               |
-| ElevenLabs 语音生成                    | ElevenLabs                                                             | 品牌  | [一手来源](https://elevenlabs.io/docs/api-reference/text-to-speech/convert)                                                          | [原图](https://github.com/elevenlabs.png?size=256)                                                                                                                                                                              | <code>logos/elevenlabs-sfx-61d3a1f305ac.png</code>                                               |
+| WonderWorld | Stanford University | 机构 | [一手来源](https://kovenyu.com/wonderworld/) | [原图](https://www-media.stanford.edu/assets/favicon/apple-touch-icon-180x180.png) | <code>logos/stanford-university-28c9f9e81778.png</code> |
+| Audacity · Cut a seamless loop | Audacity | 品牌 | [一手来源](https://support.audacityteam.org/music/working-with-audio-loops/making-audio-loops) | [原图](https://github.com/audacity.png?size=256) | <code>logos/audacity-5922eb2a131b.png</code> |
+| Godot · Switch music with game state | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/4.7/classes/class_audiostreaminteractive.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Wwise 201 · Bridge two music states | Audiokinetic | 品牌 | [一手来源](https://www.youtube.com/watch?v=yFr6LiQyeSk) | [原图](https://github.com/audiokinetic.png?size=256) | <code>logos/wwise-ed94a74801f3.png</code> |
+| Unreal · Schedule cues on the beat | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/overview-of-quartz-in-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| GameMaker · Attach positional audio to an object | GameMaker | 品牌 | [一手来源](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Audio/Audio_Emitters/audio_emitter_position.htm) | [原图](https://gamemaker.io/next/images/icons/apple-touch-icon.png) | <code>logos/gamemaker-product-07d6eeefd688.png</code> |
+| Defold · Tame repeated sound effects | Defold Foundation | 品牌 | [一手来源](https://defold.com/manuals/sound/) | [原图](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| Phaser 4 · Play sound-effect markers | Phaser Studio | 品牌 | [一手来源](https://phaser.io/oss/examples/v4.1.0/audio/Web%20Audio/view/audiosprite) | [原图](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| Unreal · Shape the range of a sound | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/sound-attenuation-in-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| FMOD 2.04 · Play dialogue by key | Firelight Technologies / FMOD | 品牌 | [一手来源](https://www.fmod.com/docs/2.04/studio/working-with-instruments.html#audio-table-instruments) | [原图](https://github.com/fmod.png?size=256) | <code>logos/fmod-studio-361a7ba6cdd6.png</code> |
+| Unity · Swap voice clips by locale | Unity | 品牌 | [一手来源](https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/QuickStartGuideWithVariants.html#localize-audio) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Ren’Py · Auto-match recorded voice lines | Ren’Py | 品牌 | [一手来源](https://www.renpy.org/doc/html/voice.html#automatic-voice) | [原图](https://avatars.githubusercontent.com/u/1900740?s=200&v=4) | <code>logos/renpy-guides-f056a19c72a1.png</code> |
+| Unity · Switch between gameplay and pause mixes | Unity | 品牌 | [一手来源](https://docs.unity.com/en-us/engine/6000.6/manual/audio/mixer/mixer) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| MDN · Start web game audio after input | Mozilla / MDN Web Docs | 品牌 | [一手来源](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Best_practices) | [原图](https://avatars.githubusercontent.com/u/7565578?s=200&v=4) | <code>logos/mdn-guides-c08492436b33.png</code> |
+| Xbox Accessibility · Design subtitles and sound captions | Microsoft / Xbox | 品牌 | [一手来源](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/104) | [原图](https://avatars.githubusercontent.com/u/6154722?s=200&v=4) | <code>logos/microsoft-research-667f0dd915fa.png</code> |
+| ElevenLabs 音效 | ElevenLabs | 品牌 | [一手来源](https://github.com/elevenlabs/elevenlabs-python) | [原图](https://github.com/elevenlabs.png?size=256) | <code>logos/elevenlabs-sfx-61d3a1f305ac.png</code> |
+| Stable Audio Open 1.0 | Stability AI | 品牌 | [一手来源](https://stability.ai/) | [原图](https://images.squarespace-cdn.com/content/v1/6213c340453c3f502425776e/4e38b1d7-350c-4fd8-ac08-114a3448f110/Stability-ai-logo-white-dot.png) | <code>logos/stable-audio-open-e030c46f6897.png</code> |
+| FMOD · Drive kart audio with RPM | Firelight Technologies / FMOD | 品牌 | [一手来源](https://www.fmod.com/docs/2.03/unity/integration-tutorial.html) | [原图](https://github.com/fmod.png?size=256) | <code>logos/fmod-studio-361a7ba6cdd6.png</code> |
+| Unreal · Generate a melody with MetaSounds | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-procedural-music-with-metasounds) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Godot · Synchronize a beat to audio playback | Godot Engine | 品牌 | [一手来源](https://store.godotengine.org/asset/godot-foundation/audio-bpm-sync-demo/) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| FMOD · Explore the original Celeste mix | Firelight Technologies / FMOD | 品牌 | [一手来源](https://www.fmod.com/docs/2.04/studio/appendix-a-celeste.html) | [原图](https://github.com/fmod.png?size=256) | <code>logos/fmod-studio-361a7ba6cdd6.png</code> |
+| Wwise · Audition a room’s reverb zone | Audiokinetic | 品牌 | [一手来源](https://github.com/audiokinetic/Gyms/blob/main_24.1/Documentation/Gyms/README.md#single-collision-reverb-zone-with-room-tone) | [原图](https://github.com/audiokinetic.png?size=256) | <code>logos/wwise-ed94a74801f3.png</code> |
+| ElevenLabs 音乐 | ElevenLabs | 品牌 | [一手来源](https://elevenlabs.io/docs/overview/capabilities/music) | [原图](https://github.com/elevenlabs.png?size=256) | <code>logos/elevenlabs-sfx-61d3a1f305ac.png</code> |
+| ElevenLabs 语音生成 | ElevenLabs | 品牌 | [一手来源](https://elevenlabs.io/docs/api-reference/text-to-speech/convert) | [原图](https://github.com/elevenlabs.png?size=256) | <code>logos/elevenlabs-sfx-61d3a1f305ac.png</code> |
+| Woosh | Sony AI | 品牌 | [一手来源](https://github.com/SonyResearch/Woosh) | [原图](https://avatars.githubusercontent.com/u/23086292?s=200&v=4) | <code>logos/sony-research-78f20d8510fc.png</code> |
+| ControlFoley | Xiaomi Research | 品牌 | [一手来源](https://github.com/xiaomi-research/controlfoley) | [原图](https://avatars.githubusercontent.com/u/202599105?s=200&v=4) | <code>logos/xiaomi-research-1e2731b6e7c7.png</code> |
+| FlatSounds | NVIDIA Cosmos Lab | 品牌 | [一手来源](https://research.nvidia.com/labs/cosmos-lab/flatsounds/) | [原图](https://avatars.githubusercontent.com/u/1728152?s=200&v=4) | <code>logos/nvidia-research-cf982a397b6c.png</code> |
+| FoleyBench | Carnegie Mellon University / Sony AI | 品牌 | [一手来源](https://gclef-cmu.org/foleybench/) | [原图](https://avatars.githubusercontent.com/u/23086292?s=200&v=4) | <code>logos/sony-research-78f20d8510fc.png</code> |
 | Suno | Suno | 品牌 | [一手来源](https://github.com/suno-ai) | [原图](https://github.com/suno-ai.png?size=256) | <code>logos/suno-0f1bf086f91a.png</code> |
 | Google Lyria 3 | Google DeepMind | 品牌 | [一手来源](https://github.com/google-deepmind) | [原图](https://github.com/google-deepmind.png?size=256) | <code>logos/google-lyria-3-35f642e09ae9.png</code> |
-| Kenney Audio Assets | Kenney | 创作者 | [一手来源](https://kenney.nl/support) | 无可用于第三方项目的标志 | 仅显示维护者姓名 |
-| Freesound | Music Technology Group (UPF) | 品牌 | [一手来源](https://github.com/MTG/freesound) | [原图](https://github.com/MTG.png?size=256) | <code>logos/freesound-cf4479803316.png</code> |
+| Kenney Audio Assets | Kenney | 维护者 | [一手来源](https://kenney.nl/support) | 仅署名维护者 | 仅显示维护者名称 |
+| Freesound | Freesound · Music Technology Group (UPF) | 品牌 | [一手来源](https://freesound.org/) | [原图](https://freesound.org/apple-touch-icon.png) | <code>logos/freesound-0bfdcea6f19e.png</code> |
 | Bfxr | increpare | 品牌 | [一手来源](https://github.com/increpare/bfxr2) | [原图](https://raw.githubusercontent.com/increpare/bfxr2/master/favicon.svg) | <code>logos/bfxr-fda5c44e198c.png</code> |
 | Audacity | Audacity | 品牌 | [一手来源](https://github.com/audacity/audacity) | [原图](https://github.com/audacity.png?size=256) | <code>logos/audacity-5922eb2a131b.png</code> |
 | Piper TTS | Open Home Foundation | 品牌 | [一手来源](https://github.com/OHF-Voice/piper1-gpl) | [原图](https://github.com/OHF-Voice.png?size=256) | <code>logos/piper-tts-744a690630db.png</code> |
@@ -83,76 +277,147 @@
 | howler.js | GoldFire Studios | 品牌 | [一手来源](https://howlerjs.com/) | [原图](https://howlerjs.com/assets/images/favicon.ico) | <code>logos/howler-js-bb93a4a901c2.ico</code> |
 | Godot · Game Audio | Godot Engine | 品牌 | [一手来源](https://github.com/godotengine/godot) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
 | Audiokinetic Wwise | Audiokinetic | 品牌 | [一手来源](https://github.com/audiokinetic) | [原图](https://github.com/audiokinetic.png?size=256) | <code>logos/wwise-ed94a74801f3.png</code> |
-| Codex · 创建浏览器游戏                    | OpenAI                                                                 | 品牌  | [一手来源](https://github.com/openai/codex)                                                                                          | [原图](https://github.com/openai.png?size=256)                                                                                                                                                                                  | <code>logos/openai-cde5d42ad75d.png</code>                                                       |
-| Godot 演示项目                         | Godot Engine                                                           | 品牌  | [一手来源](https://github.com/godotengine/godot)                                                                                     | [原图](https://github.com/godotengine.png?size=256)                                                                                                                                                                             | <code>logos/godot-engine-3c9b7f792300.png</code>                                                 |
-| GDQuest · 第一个 2D 游戏                | GDQuest                                                                | 品牌  | [一手来源](https://www.gdquest.com/library/first_2d_game_godot4_vampire_survivor/)                                                   | [原图](https://github.com/GDQuest.png?size=256)                                                                                                                                                                                 | <code>logos/gdquest-9b58a051e485.png</code>                                                      |
-| Unity · 2D 技术演示                    | Unity                                                                  | 品牌  | [一手来源](https://github.com/Unity-Technologies/2d-techdemos)                                                                       | [原图](https://github.com/Unity-Technologies.png?size=256)                                                                                                                                                                      | <code>logos/unity-c20a05de0895.png</code>                                                        |
-| Catlike Coding · 表面接触              | Catlike Coding / Jasper Flick                                          | 创作者 | [一手来源](https://catlikecoding.com/)                                                                                               | [原图](https://catlikecoding.com/unity/code-documentation/logo-catlikecoding.png)                                                                                                                                               | <code>logos/catlike-coding-jasper-flick-0b71b19bfa2a.png</code>                                  |
-| Lyra 示例游戏                          | Epic Games / Unreal Engine                                             | 品牌  | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine)                                                              | [原图](https://github.com/EpicGames.png?size=256)                                                                                                                                                                               | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code>                                     |
-| Phaser · 示例                        | Phaser / Phaser Studio                                                 | 品牌  | [一手来源](https://github.com/phaserjs/phaser)                                                                                       | [原图](https://github.com/phaserjs.png?size=256)                                                                                                                                                                                | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code>                                         |
-| GameGPT                            | AutoGame Research                                                      | 品牌  | [一手来源](https://arxiv.org/html/2310.08067)                                                                                        | [原图](https://autogame.ai/images/logo.svg)                                                                                                                                                                                     | <code>logos/autogame-research-e967543b6c83.svg</code>                                            |
-| OpenGame                           | The Chinese University of Hong Kong · MMLab                            | 机构  | [一手来源](https://github.com/leigest519/OpenGame)                                                                                   | [原图](https://www.cuhk.edu.hk/english/images/fav-icons/apple-touch-icon.png)                                                                                                                                                   | <code>logos/the-chinese-university-of-hong-kong-mmlab-bc9252642a5a.png</code>                    |
-| MarioGPT                           | IT University of Copenhagen                                            | 机构  | [一手来源](https://arxiv.org/html/2302.05981)                                                                                        | [原图](https://en.itu.dk/svg/itu/logo_en.svg)                                                                                                                                                                                   | <code>logos/it-university-of-copenhagen-a4764ab8996e.svg</code>                                  |
-| GAVEL                              | New York University · Tandon School of Engineering                     | 机构  | [一手来源](https://arxiv.org/html/2407.09388)                                                                                        | [原图](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png)                                                                                                                                    | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code>             |
-| Cardiverse                         | Rutgers University                                                     | 机构  | [一手来源](https://arxiv.org/html/2502.07128)                                                                                        | [原图](https://communications.rutgers.edu/sites/default/files/Rutgers_Primary_Mark_Horizontal_Red_and_Black_RGB.svg)                                                                                                            | <code>logos/rutgers-university-d9578e3c36ff.svg</code>                                           |
-| Agent Game Forge                   | Agent Game Forge · 0x0funky                                            | 品牌  | [一手来源](https://github.com/0x0funky/agent-game-forge)                                                                             | [原图](https://raw.githubusercontent.com/0x0funky/agent-game-forge/main/apps/web/public/ogf-logo-256.png)                                                                                                                       | <code>logos/agent-game-forge-0x0funky-43c95b0fa403.png</code>                                    |
-| Text2Game                          | Song Li · boltomli                                                     | 创作者 | [一手来源](https://github.com/boltomli/t2g)                                                                                          | 无已发布的项目标志                                                                                                                                                                                                                     | 仅显示维护者姓名                                                                                         |
-| 3AGameFactory                      | OpenDCAI                                                               | 品牌  | [一手来源](https://github.com/OpenDCAI/GameFactory-3A)                                                                               | [原图](https://avatars.githubusercontent.com/u/177615276?v=4)                                                                                                                                                                   | <code>logos/opendcai-1d87e5fed141.png</code>                                                     |
-| AutoUE                             | Pluto156                                                               | 创作者 | [一手来源](https://github.com/Pluto156/AutoUE)                                                                                       | 无已发布的项目标志                                                                                                                                                                                                                     | 仅显示维护者姓名                                                                                         |
-| UniGen                             | yxwan123                                                               | 创作者 | [一手来源](https://github.com/yxwan123/UniGen)                                                                                       | 无已发布的项目标志                                                                                                                                                                                                                     | 仅显示维护者姓名                                                                                         |
+| ChipTone | SFB Games | 品牌 | [一手来源](https://sfbgames.itch.io/chiptone) | [原图](https://img.itch.zone/aW1nLzM3NzY2NzIucG5n/32x32%23/hQBCPK.png) | <code>logos/chiptone-59107ee454be.png</code> |
+| BeepBox | BeepBox | 品牌 | [一手来源](https://www.beepbox.co/) | [原图](https://www.beepbox.co/apple-touch-icon.png) | <code>logos/beepbox-2117f11fb383.png</code> |
+| Unity Audio Mixer | Unity | 品牌 | [一手来源](https://docs.unity3d.com/Manual/AudioMixer.html) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unreal Engine MetaSounds | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-quick-start) | [原图](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
+| Codex · 创建浏览器游戏 | OpenAI | 品牌 | [一手来源](https://github.com/openai/codex) | [原图](https://github.com/openai.png?size=256) | <code>logos/openai-cde5d42ad75d.png</code> |
+| Godot 演示项目 | Godot Engine | 品牌 | [一手来源](https://github.com/godotengine/godot) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| GDQuest · 第一个 2D 游戏 | GDQuest | 品牌 | [一手来源](https://www.gdquest.com/library/first_2d_game_godot4_vampire_survivor/) | [原图](https://github.com/GDQuest.png?size=256) | <code>logos/gdquest-9b58a051e485.png</code> |
+| Unity · 2D 技术演示 | Unity | 品牌 | [一手来源](https://github.com/Unity-Technologies/2d-techdemos) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Catlike Coding · 表面接触 | Catlike Coding / Jasper Flick | 维护者 | [一手来源](https://catlikecoding.com/) | [原图](https://catlikecoding.com/unity/code-documentation/logo-catlikecoding.png) | <code>logos/catlike-coding-jasper-flick-0b71b19bfa2a.png</code> |
+| Lyra 示例游戏 | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine) | [原图](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
+| Phaser · 示例 | Phaser / Phaser Studio | 品牌 | [一手来源](https://github.com/phaserjs/phaser) | [原图](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| GameGPT | AutoGame Research | 品牌 | [一手来源](https://arxiv.org/html/2310.08067) | [原图](https://autogame.ai/images/logo.svg) | <code>logos/autogame-research-e967543b6c83.svg</code> |
+| OpenGame | The Chinese University of Hong Kong · MMLab | 机构 | [一手来源](https://github.com/leigest519/OpenGame) | [原图](https://www.cuhk.edu.hk/english/images/fav-icons/apple-touch-icon.png) | <code>logos/the-chinese-university-of-hong-kong-mmlab-bc9252642a5a.png</code> |
+| MarioGPT | IT University of Copenhagen | 机构 | [一手来源](https://arxiv.org/html/2302.05981) | [原图](https://en.itu.dk/svg/itu/logo_en.svg) | <code>logos/it-university-of-copenhagen-a4764ab8996e.svg</code> |
+| GAVEL | New York University · Tandon School of Engineering | 机构 | [一手来源](https://arxiv.org/html/2407.09388) | [原图](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
+| Cardiverse | Rutgers University | 机构 | [一手来源](https://arxiv.org/html/2502.07128) | [原图](https://communications.rutgers.edu/sites/default/files/Rutgers_Primary_Mark_Horizontal_Red_and_Black_RGB.svg) | <code>logos/rutgers-university-d9578e3c36ff.svg</code> |
+| Agent Game Forge | Agent Game Forge · 0x0funky | 品牌 | [一手来源](https://github.com/0x0funky/agent-game-forge) | [原图](https://raw.githubusercontent.com/0x0funky/agent-game-forge/main/apps/web/public/ogf-logo-256.png) | <code>logos/agent-game-forge-0x0funky-43c95b0fa403.png</code> |
+| Text2Game | Song Li · boltomli | 维护者 | [一手来源](https://github.com/boltomli/t2g) | 仅署名维护者 | 仅显示维护者名称 |
+| 3AGameFactory | OpenDCAI | 品牌 | [一手来源](https://github.com/OpenDCAI/GameFactory-3A) | [原图](https://avatars.githubusercontent.com/u/177615276?v=4) | <code>logos/opendcai-1d87e5fed141.png</code> |
+| GameCraft-Bench | GameCraft-Bench authors | 品牌 | [一手来源](https://tongxuluo.github.io/gamecraft-bench-website/) | [原图](https://tongxuluo.github.io/gamecraft-bench-website/static/images/favicon.png) | <code>logos/gamecraft-bench-54614a072683.png</code> |
+| UnityBench-Mini3D | Unity China | 品牌 | [一手来源](https://github.com/Unity-China/UnityBench-Mini3D) | [原图](https://github.com/Unity-China.png?size=256) | <code>logos/unitybench-mini3d-51c41ef5c8b3.jpg</code> |
+| GameASG-Bench | AReaL | 品牌 | [一手来源](https://github.com/areal-project/GameASG-Bench) | [原图](https://github.com/areal-project.png?size=256) | <code>logos/gameasg-bench-478b4fffe0f1.jpg</code> |
+| CEGame-Bench | Nanjing University | 机构 | [一手来源](https://arxiv.org/html/2610.26098) | [原图](https://www.nju.edu.cn/images/favicon.png) | <code>logos/cegame-bench-a7ba0b2c7187.png</code> |
+| OpenGameEval | Roblox Corporation | 品牌 | [一手来源](https://github.com/Roblox/open-game-eval) | [原图](https://github.com/Roblox.png?size=256) | <code>logos/roblox-studio-0d832d2ea83a.png</code> |
+| A2Z GameSpec-Bench | KRAFTON | 品牌 | [一手来源](https://a2z-gamespec-bench.github.io/) | [原图](https://a2z-gamespec-bench.github.io/assets/favicon.png) | <code>logos/a2z-gamespec-bench-ac2cc44f985c.png</code> |
+| GameRecreationBench | GameRecreationBench authors | 品牌 | [一手来源](https://gamerecreationbench.github.io/) | [原图](https://gamerecreationbench.github.io/assets/mascot.png) | <code>logos/gamerecreationbench-ed6f1e4a0a18.png</code> |
+| PlayCraft | Weihao Cheng | 维护者 | [一手来源](https://playcraft.cheng.website/) | 仅署名维护者 | 仅显示维护者名称 |
+| VibeGame | VibeGame authors | 品牌 | [一手来源](https://vibegame.tettet.org/) | [原图](https://vibegame.tettet.org/logo.svg) | <code>logos/vibegame-a579f7f74a65.svg</code> |
+| RuleSweeper | RuleSweeper authors | 品牌 | [一手来源](https://rulesweeper.vercel.app/) | [原图](https://rulesweeper.vercel.app/icon.svg) | <code>logos/rulesweeper-514d2a97e87b.svg</code> |
+| Mortar | Robotics, Autonomous Intelligence and Learning Lab | 机构 | [一手来源](https://www.raillab.org/publication/nasir-2026-mortar/) | [原图](https://www.raillab.org/media/icon_hu0e7c9926680c85e6e3c2a042586bf509_39129_180x180_fill_lanczos_center_3.png) | <code>logos/mortar-f8110c941919.png</code> |
+| AgentOdyssey | AgentOdyssey authors | 品牌 | [一手来源](https://agentodyssey.github.io/) | [原图](https://agentodyssey.github.io/img/logo.png) | <code>logos/agentodyssey-8c83530a9c7f.png</code> |
+| Agentic PCG | New York University · Game Innovation Lab | 机构 | [一手来源](https://zehua-jiang.github.io/AgenticPCG/) | [原图](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
+| Procedural Content Metageneration | New York University · Game Innovation Lab | 机构 | [一手来源](https://matt-quant-heads-io.github.io/procedural-content-metageneration/) | [原图](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
+| Godot · A Player State Machine | Godot Engine | 品牌 | [一手来源](https://github.com/godotengine/godot-demo-projects/tree/master/2d/finite_state_machine) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Unity · Ride a Moving Platform | Unity | 品牌 | [一手来源](https://github.com/Unity-Technologies/CharacterControllerSamples/blob/master/_Documentation/Tutorial/tutorial-movingplatforms.md) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| raylib · Compare Five Platformer Cameras | arvyy / raylib | 品牌 | [一手来源](https://github.com/raysan5/raylib/blob/master/examples/core/core_2d_camera_platformer.c) | [原图](https://raw.githubusercontent.com/raysan5/raylib/master/logo/raylib_256x256.png) | <code>logos/raylib-d89bf0333a7b.png</code> |
+| GDevelop · Health, Shields and Regeneration | VictrisGames / GDevelop | 品牌 | [一手来源](https://gdevelop.io/game-example/free/health-with-shield) | [原图](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| Defold · Tune a Platformer Jump | Defold Foundation | 品牌 | [一手来源](https://defold.com/tutorials/platformer/) | [原图](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| Godot · A* on a 2D Grid | Godot Engine | 品牌 | [一手来源](https://github.com/godotengine/godot-demo-projects/tree/master/2d/navigation_astar) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| GDevelop · Generate a Dungeon or Cave | VictrisGames / GDevelop | 品牌 | [一手来源](https://gdevelop.io/game-example/free/dungeon-generator) | [原图](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| GDevelop · Move Units on a Hex Grid | D8H / GDevelop | 品牌 | [一手来源](https://gdevelop.io/game-example/free/tactical-game-grid-movement) | [原图](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| PuzzleScript · Push Multi-Cell Crates | increpare | 品牌 | [一手来源](https://www.puzzlescript.net/Documentation/rigidbodies.html) | [原图](https://www.puzzlescript.net/Documentation/ico/favicon.ico) | <code>logos/puzzlescript-de127e345d8f.png</code> |
+| Unity 6 · Build a Turn-Based Roguelike | Unity | 品牌 | [一手来源](https://learn.unity.com/course/2d-roguelike-tutorial/unity-version?version=6.0) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unreal Engine · An NPC That Patrols and Pursues | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---quick-start-guide) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unity · Quest Steps in Chop Chop | Unity | 品牌 | [一手来源](https://github.com/UnityTechnologies/open-project-1) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| inkle · The Intercept Story Source | inkle | 品牌 | [一手来源](https://github.com/inkle/the-intercept) | [原图](https://www.inklestudios.com/ink/img/ink-logo.png) | <code>logos/ink-53ff661a6942.png</code> |
+| Roblox Studio · Interact with a Dungeon Door | Roblox Corporation | 品牌 | [一手来源](https://create.roblox.com/docs/tutorials/use-case-tutorials/ui/proximity-prompts) | [原图](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) | <code>logos/roblox-studio-product-68d616978f46.webp</code> |
+| Roblox Studio · Run a Team Round | Roblox Corporation | 品牌 | [一手来源](https://create.roblox.com/docs/tutorials/curriculums/gameplay-scripting/add-rounds) | [原图](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) | <code>logos/roblox-studio-product-68d616978f46.webp</code> |
+| Godot · Multiplayer Bomber | Godot Engine | 品牌 | [一手来源](https://github.com/godotengine/godot-demo-projects/tree/master/networking/multiplayer_bomber) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Split the Screen as Players Separate | Godot Engine | 品牌 | [一手来源](https://github.com/godotengine/godot-demo-projects/tree/master/viewport/dynamic_split_screen) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Defold · Two-Player Tic-Tac-Toe with Nakama | Defold Foundation | 品牌 | [一手来源](https://defold.com/2021/03/02/Creating-online-games-using-Nakama-and-Defold/) | [原图](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| Unreal Engine · Cropout Strategy Sample | Epic Games / Unreal Engine | 品牌 | [一手来源](https://www.fab.com/listings/bd733d81-7c29-44fe-b53f-65b14d06a9e2) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Bevy · Alien Cake Addict | Bevy | 品牌 | [一手来源](https://bevy.org/examples/games/alien-cake-addict/) | [原图](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
+| Phaser 4 · Card Memory Game | Phaser / Phaser Studio | 品牌 | [一手来源](https://www.phaser.io/oss/examples/v4.1.0/games/card%20memory/view/card-memory) | [原图](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| Godot · Navigate a Menu Without a Mouse | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/stable/tutorials/ui/gui_navigation.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| GameMaker · Towers vs. Monsters | GameMaker / Opera | 品牌 | [一手来源](https://gamemaker.io/en/blog/towers-vs-monsters-template) | [原图](https://gamemaker.io/next/images/icons/apple-touch-icon.png) | <code>logos/gamemaker-product-07d6eeefd688.png</code> |
+| Godot · Keep a follow camera outside walls | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/4.7/tutorials/3d/spring_arm.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Build the 3D Squash the Creeps game | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/4.7/getting_started/first_3d_game/index.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Dodge the Creeps in C# | Godot Engine | 品牌 | [一手来源](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/mono/dodge_the_creeps) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Explore a multidirectional 3D platformer | Godot Engine | 品牌 | [一手来源](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/3d/platformer) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Roblox Studio · Platformer template | Roblox Corporation | 品牌 | [一手来源](https://create.roblox.com/docs/resources/roblox-connect) | [原图](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) | <code>logos/roblox-studio-product-68d616978f46.webp</code> |
+| MonoGame · Platformer 2D sample solution | MonoGame Foundation | 品牌 | [一手来源](https://github.com/MonoGame/MonoGame.Samples/tree/3.8.4/Platformer2D) | [原图](https://github.com/MonoGame.png?size=256) | <code>logos/monogame-cc76254c870c.png</code> |
+| raylib · Game template with build files | raylib | 品牌 | [一手来源](https://github.com/raysan5/raylib-game-template) | [原图](https://raw.githubusercontent.com/raysan5/raylib/master/logo/raylib_256x256.png) | <code>logos/raylib-d89bf0333a7b.png</code> |
+| LÖVE · BYTEPATH project source | a327ex / BYTEPATH | 维护者 | [一手来源](https://github.com/a327ex/BYTEPATH) | 仅署名维护者 | 仅显示维护者名称 |
+| Ren’Py · The Question sample project | Ren’Py | 品牌 | [一手来源](https://github.com/renpy/renpy/tree/master/the_question) | [原图](https://avatars.githubusercontent.com/u/1900740?s=200&v=4) | <code>logos/renpy-guides-f056a19c72a1.png</code> |
+| PuzzleScript · Basic crate-pushing project | increpare | 品牌 | [一手来源](https://raw.githubusercontent.com/increpare/PuzzleScript/master/src/demo/sokoban_basic.txt) | [原图](https://www.puzzlescript.net/Documentation/ico/favicon.ico) | <code>logos/puzzlescript-de127e345d8f.png</code> |
+| Babylon.js · Summer Festival project | Babylon.js | 品牌 | [一手来源](https://github.com/BabylonJS/SummerFestival) | [原图](https://raw.githubusercontent.com/BabylonJS/Brand-Toolkit/master/babylon_logo/fullColor/babylon_logo_color.svg) | <code>logos/babylonjs-a78d5e177b76.svg</code> |
+| Unity Learn · Roll-a-ball | Unity | 品牌 | [一手来源](https://learn.unity.com/course/roll-a-ball/unity-version?version=6.0) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity Learn · Create with VR | Unity | 品牌 | [一手来源](https://learn.unity.com/course/create-with-vr/unity-version?version=6.2) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity Learn · Follow and Orbit with Cinemachine | Unity | 品牌 | [一手来源](https://learn.unity.com/course/programming-interactions-with-c-scripting-in-unity/unit/module-3-cinemachine-setup?version=6.0) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity · Megacity Metro | Unity | 品牌 | [一手来源](https://github.com/Unity-Technologies/megacity-metro) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity · Dragon Crashers UI Toolkit Sample | Unity | 品牌 | [一手来源](https://unity.com/blog/try-the-new-ui-toolkit-sample-now-available-on-the-asset-store) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unreal Engine · Build a reusable Blueprint launchpad | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-guide-for-blueprints-visual-scripting-in-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine · Share an interaction between a lamp and a door | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/interface-quick-start-guide-in-unreal-engine?application_version=5.6) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Stack O Bot · Blueprint platformer project | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/stack-o-bot-sample-game-in-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| AutoUE | Pluto156 | 维护者 | [一手来源](https://github.com/Pluto156/AutoUE) | 仅署名维护者 | 仅显示维护者名称 |
+| UniGen | yxwan123 | 维护者 | [一手来源](https://github.com/yxwan123/UniGen) | 仅署名维护者 | 仅显示维护者名称 |
+| SWE-Game | Shanghai Jiao Tong University | 机构 | [一手来源](https://arxiv.org/html/2609.33678) | [原图](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
+| PCGRL | PCGRL authors | 品牌 | [一手来源](https://github.com/amidos2006/gym-pcgrl) | [原图](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
+| PuzzleJAX | New York University · Tandon School of Engineering | 机构 | [一手来源](https://game.engineering.nyu.edu/about/) | [原图](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
 | Tiled | Tiled | 品牌 | [一手来源](https://github.com/mapeditor/tiled) | [原图](https://github.com/mapeditor.png?size=256) | <code>logos/tiled-e0d04ed07bb5.png</code> |
-| Level Design Book · 非官方设计技能        | The Level Design Book · 非官方改编                                          | 创作者 | [一手来源](https://book.leveldesignbook.com/appendix/about)                                                                          | 无已发布的项目标志                                                                                                                                                                                                                     | 仅显示维护者姓名                                                                                         |
-| Convai                             | Convai                                                                 | 品牌  | [一手来源](https://convai.com/)                                                                                                      | [原图](https://cdn.prod.website-files.com/66f6655083b0f778e338eebf/66fb9e2f3b4c9acafeeeca64_Group%20654947.png)                                                                                                                 | <code>logos/convai-da09160535bb.png</code>                                                       |
-| Inworld Agent Runtime | Inworld AI | 品牌 | [一手来源](https://docs.inworld.ai/character-studio-deprecation) | [原图](https://inworld.ai/) | <code>logos/inworld-ae122592c46b.svg</code> |
-| NVIDIA ACE for Games | NVIDIA | 品牌 | [一手来源](https://developer.nvidia.com/ace-for-games) | [原图](https://www.nvidia.com/content/nvidiaGDC/us/en_US/about-nvidia/legal-info/logo-brand-usage/_jcr_content/root/responsivegrid/nv_container_392921705/nv_container/nv_image.coreimg.svg/1776076920288/nvidia-logo-vert.svg) | <code>logos/nvidia-research-eeccd683f64c.svg</code> |
-| Playwright MCP                     | Microsoft / Playwright                                                 | 品牌  | [一手来源](https://github.com/microsoft/playwright-mcp)                                                                              | [原图](https://playwright.dev/img/playwright-logo.svg)                                                                                                                                                                          | <code>logos/microsoft-playwright-42a5ff460d7c.svg</code>                                         |
-| GUT · Godot 单元测试                   | GUT / bitwes                                                           | 品牌  | [一手来源](https://github.com/bitwes/Gut)                                                                                            | [原图](https://raw.githubusercontent.com/bitwes/Gut/main/images/gut_logo_256x256.png)                                                                                                                                           | <code>logos/gut-bitwes-df8cdf532c90.png</code>                                                   |
-| Unity Test Framework               | Unity                                                                  | 品牌  | [一手来源](https://github.com/Unity-Technologies/2d-techdemos)                                                                       | [原图](https://github.com/Unity-Technologies.png?size=256)                                                                                                                                                                      | <code>logos/unity-c20a05de0895.png</code>                                                        |
-| Unreal · 自动化测试框架                   | Epic Games / Unreal Engine                                             | 品牌  | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine)                                                              | [原图](https://github.com/EpicGames.png?size=256)                                                                                                                                                                               | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code>                                     |
-| GameDevBench                       | Carnegie Mellon University                                             | 机构  | [一手来源](https://arxiv.org/html/2602.11103)                                                                                        | [原图](https://live-cmu-brand.pantheonsite.io/sites/default/files/cmu-brand-files/inline-images/cmu-wordmark-square-w-on-r%201.png)                                                                                             | <code>logos/carnegie-mellon-university-c40d43eb19fa.png</code>                                   |
-| GameXpert-Bench                    | Institute of Automation, Chinese Academy of Sciences                   | 机构  | [一手来源](https://arxiv.org/html/2608.21833)                                                                                        | [原图](https://ia.cas.cn/images/favicon.png)                                                                                                                                                                                    | <code>logos/institute-of-automation-chinese-academy-of-sciences-1568edd09a70.png</code>          |
-| GameGen-Verifier                   | The Chinese University of Hong Kong                                    | 机构  | [一手来源](https://arxiv.org/pdf/2605.07442)                                                                                         | [原图](https://www.cuhk.edu.hk/english/images/fav-icons/apple-touch-icon.png)                                                                                                                                                   | <code>logos/the-chinese-university-of-hong-kong-mmlab-bc9252642a5a.png</code>                    |
-| GameEngineBench                    | Nitrode                                                                | 品牌  | [一手来源](https://arxiv.org/html/2607.03525)                                                                                        | [原图](https://nitrode.com/assets/nitrode/nitrode-mark.svg)                                                                                                                                                                     | <code>logos/nitrode-140a4ff0a205.svg</code>                                                      |
-| Regression Games                   | Regression Games                                                       | 品牌  | [一手来源](https://github.com/Regression-Games)                                                                                      | [原图](https://github.com/Regression-Games.png?size=256)                                                                                                                                                                        | <code>logos/regression-games-42b84c069d79.png</code>                                             |
-| modl.ai                            | modl.ai                                                                | 品牌  | [一手来源](https://github.com/modl-ai)                                                                                               | [原图](https://github.com/modl-ai.png?size=256)                                                                                                                                                                                 | <code>logos/modl-ai-5ab80a9907ac.png</code>                                                      |
-| Unreal Engine · Gauntlet           | Epic Games / Unreal Engine                                             | 品牌  | [一手来源](https://dev.epicgames.com/documentation/unreal-engine/gauntlet-automation-framework-overview-in-unreal-engine?lang=en-US) | [原图](https://github.com/EpicGames.png?size=256)                                                                                                                                                                               | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code>                                     |
-| Xbox 无障碍指南                         | Microsoft                                                              | 品牌  | [一手来源](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines)                                                          | [原图](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Microsoft-logo_rgb_c-gray_20?wid=120\&hei=120)                                                                                                               | <code>logos/microsoft-f4a787ffde7c.jpg</code>                                                    |
-| Playwright Test                    | Microsoft / Playwright                                                 | 品牌  | [一手来源](https://playwright.dev/docs/test-snapshots)                                                                               | [原图](https://playwright.dev/img/playwright-logo.svg)                                                                                                                                                                          | <code>logos/microsoft-playwright-42a5ff460d7c.svg</code>                                         |
-| GameCI | GameCI contributors | 创作者 | [一手来源](https://github.com/game-ci/unity-builder) | [原图](https://raw.githubusercontent.com/game-ci/documentation/main/static/assets/images/game-ci-brand-logo-wordmark-light.svg) | <code>logos/gameci-a81a25dbfbf6.svg</code> |
-| GdUnit4 | Godot GdUnit Labs / Mike Schulze | 创作者 | [一手来源](https://github.com/godot-gdunit-labs/gdUnit4) | [原图](https://raw.githubusercontent.com/godot-gdunit-labs/gdUnit4/v6.2.3/icon.png) | <code>logos/gdunit4-ed176306a061.png</code> |
-| Unreal Insights | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine) | [原图](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
-| RenderDoc | RenderDoc / Baldur Karlsson | 品牌 | [一手来源](https://github.com/baldurk/renderdoc) | [原图](https://raw.githubusercontent.com/baldurk/renderdoc/v1.x/qrenderdoc/Resources/icon.ico) | <code>logos/renderdoc-6ded0bb24b4f.ico</code> |
-| Google Cloud Device Run | Google Cloud | 品牌 | [一手来源](https://github.com/GoogleCloudPlatform) | [原图](https://avatars.githubusercontent.com/u/2810941?s=200&v=4) | <code>logos/google-cloud-device-run-7acc3f66b3c1.png</code> |
-| CrazyGames                         | CrazyGames                                                             | 品牌  | [一手来源](https://developer.crazygames.com/)                                                                                        | [原图](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop)                                                                                                     | <code>logos/crazygames-c284e89a355c.jpg</code>                                                   |
-| Epic Games Store                   | Epic Games / Epic Games Store                                          | 品牌  | [一手来源](https://store.epicgames.com/en-US/distribution)                                                                           | [原图](https://github.com/EpicGames.png?size=256)                                                                                                                                                                               | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code>                                     |
-| GOG                                | GOG                                                                    | 品牌  | [一手来源](https://www.gog.com/pressroom/press-kit/)                                                                                 | [原图](https://www.gog.com/pressroom/wp-content/uploads/2025/06/GOG_LOGO_DARK.png)                                                                                                                                              | <code>logos/gog-e8ee9c8c97d9.png</code>                                                          |
-| itch.io                            | itch.io                                                                | 品牌  | [一手来源](https://itch.io/press-kit)                                                                                                | [原图](https://static.itch.io/images/app-icon.svg)                                                                                                                                                                              | <code>logos/itch-io-7c7c74347fbf.svg</code>                                                      |
-| Steam                              | Valve / Steam                                                          | 品牌  | [一手来源](https://partner.steamgames.com/)                                                                                          | [原图](https://store.fastly.steamstatic.com/public/shared/images/header/logo_steam.svg?t=962016)                                                                                                                                | <code>logos/steam-ec1098f56177.svg</code>                                                        |
+| TrenchBroom | TrenchBroom | 品牌 | [一手来源](https://trenchbroom.github.io/) | [原图](https://trenchbroom.github.io/images/logo.png) | <code>logos/trenchbroom-3e6fa414a1c0.png</code> |
+| ink and Inky | inkle | 品牌 | [一手来源](https://www.inklestudios.com/ink/) | [原图](https://www.inklestudios.com/ink/img/ink-logo.png) | <code>logos/ink-53ff661a6942.png</code> |
+| Machinations | Machinations | 品牌 | [一手来源](https://machinations.io/games) | [原图](https://machinations.io/icon-192.png) | <code>logos/machinations-cda70c9592a1.png</code> |
+| PuzzleScript | increpare | 品牌 | [一手来源](https://www.puzzlescript.net/) | [原图](https://www.puzzlescript.net/Documentation/ico/favicon.ico) | <code>logos/puzzlescript-de127e345d8f.png</code> |
+| Roblox Studio · Greybox Island Jump | Roblox Corporation | 品牌 | [一手来源](https://create.roblox.com/docs/tutorials/curriculums/core/building/greybox-a-playable-area) | [原图](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) | <code>logos/roblox-studio-product-68d616978f46.webp</code> |
+| Defold · Magic Link Puzzle | Defold Foundation | 品牌 | [一手来源](https://defold.com/tutorials/magic-link/) | [原图](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| GDevelop · Dialogue Trees with Yarn | GDevelop | 品牌 | [一手来源](https://wiki.gdevelop.io/gdevelop5/all-features/dialogue-tree/) | [原图](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| Godot · Build a 3D Navigation Scene | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_introduction_3d.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Unity · Boss Room Co-op RPG | Unity | 品牌 | [一手来源](https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unreal Engine · Blueprint Coin Pickup and Counter | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/module-3-create-a-coin-pickup-with-modeling-tools-and-blueprints) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Bevy · Breakout in Rust | Bevy | 品牌 | [一手来源](https://bevy.org/examples/games/breakout/) | [原图](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
+| Phaser 3 · Build a Star-Collecting Platformer | Phaser / Phaser Studio | 品牌 | [一手来源](https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game) | [原图](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| GameMaker · Build a First RPG | GameMaker / Opera | 品牌 | [一手来源](https://gamemaker.io/en/tutorials/how-to-make-an-rpg) | [原图](https://gamemaker.io/next/images/icons/apple-touch-icon.png) | <code>logos/gamemaker-product-07d6eeefd688.png</code> |
+| GameMaker · Build a Slot Inventory in GML | GameMaker / Opera | 品牌 | [一手来源](https://gamemaker.io/en/tutorials/coffee-break-tutorials-simple-inventory-gml) | [原图](https://gamemaker.io/next/images/icons/apple-touch-icon.png) | <code>logos/gamemaker-product-07d6eeefd688.png</code> |
+| GDevelop · Add a Two-Player Lobby | GDevelop | 品牌 | [一手来源](https://wiki.gdevelop.io/gdevelop5/all-features/multiplayer/) | [原图](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| Git LFS | Git LFS project | 品牌 | [一手来源](https://github.com/git-lfs/git-lfs) | [原图](https://git-lfs.com/favicon.png) | <code>logos/git-lfs-f2ebeab76f79.png</code> |
+| Perforce P4 (Helix Core) | Perforce Software | 品牌 | [一手来源](https://www.perforce.com/products/p4) | [原图](https://www.perforce.com/themes/custom/p4base/assets/favicons/p4/android-chrome-192x192.png) | <code>logos/perforce-p4-4bc020870c10.png</code> |
+| Nakama | Heroic Labs | 品牌 | [一手来源](https://heroiclabs.com/docs/nakama/) | [原图](https://heroiclabs.com/images/brand/Nakama.e0f2609d288d494df7ebc78e4173c0bbbc626c31fffe00f549fb26663bc29d52.svg) | <code>logos/nakama-e0f2609d288d.svg</code> |
+| Level Design Book · 非官方设计技能 | The Level Design Book · unofficial adaptation | 维护者 | [一手来源](https://book.leveldesignbook.com/appendix/about) | 仅署名维护者 | 仅显示维护者名称 |
+| CrazyGames | CrazyGames | 品牌 | [一手来源](https://developer.crazygames.com/) | [原图](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
+| Epic Games Store | Epic Games / Epic Games Store | 品牌 | [一手来源](https://store.epicgames.com/en-US/distribution) | [原图](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
+| GOG | GOG | 品牌 | [一手来源](https://www.gog.com/pressroom/press-kit/) | [原图](https://www.gog.com/pressroom/wp-content/uploads/2025/06/GOG_LOGO_DARK.png) | <code>logos/gog-e8ee9c8c97d9.png</code> |
+| itch.io | itch.io | 品牌 | [一手来源](https://itch.io/press-kit) | [原图](https://static.itch.io/images/app-icon.svg) | <code>logos/itch-io-7c7c74347fbf.svg</code> |
+| Steam | Valve / Steam | 品牌 | [一手来源](https://partner.steamgames.com/) | [原图](https://store.fastly.steamstatic.com/public/shared/images/header/logo_steam.svg?t=962016) | <code>logos/steam-ec1098f56177.svg</code> |
+| Godot 4.7 · Host a Web export | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/4.7/tutorials/export/exporting_for_web.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Unity 6.6 · Deploy a compressed Web build | Unity | 品牌 | [一手来源](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/webgl/building-distribution/deploying) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity 6.6 · Build and sign an iOS player | Unity | 品牌 | [一手来源](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/iphone/ios-building-and-delivering/build-process) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unreal 5.9 · Package a desktop game | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Ren’Py · Package a visual novel for desktop | Ren’Py | 品牌 | [一手来源](https://www.renpy.org/doc/html/build.html) | [原图](https://avatars.githubusercontent.com/u/1900740?s=200&v=4) | <code>logos/renpy-guides-f056a19c72a1.png</code> |
+| GameCI · Produce Unity build artifacts | GameCI | 品牌 | [一手来源](https://game.ci/docs/github/builder/) | [原图](https://avatars.githubusercontent.com/u/66185740?s=200&v=4) | <code>logos/game-ci-guides-49463082483b.png</code> |
+| Steamworks · Release a Steam Playtest | Valve / Steam | 品牌 | [一手来源](https://partner.steamgames.com/doc/features/playtest) | [原图](https://store.fastly.steamstatic.com/public/shared/images/header/logo_steam.svg?t=962016) | <code>logos/steam-ec1098f56177.svg</code> |
+| Steamworks · Prepare for Steam hardware review | Valve / Steam | 品牌 | [一手来源](https://partner.steamgames.com/doc/steamhardware/compat) | [原图](https://store.fastly.steamstatic.com/public/shared/images/header/logo_steam.svg?t=962016) | <code>logos/steam-ec1098f56177.svg</code> |
+| TestFlight · Share a beta with an external group | Apple | 品牌 | [一手来源](https://developer.apple.com/help/app-store-connect/test-a-beta-version/invite-external-testers) | [原图](https://developer.apple.com/favicon.ico) | <code>logos/app-store-connect-ff40def61657.ico</code> |
+| Google Play · Deliver a build to a test track | Google Play | 品牌 | [一手来源](https://support.google.com/googleplay/android-developer/answer/9845334?hl=en) | [原图](https://play-lh.googleusercontent.com/JJzBMVRfYKzXk7cz_dUPoAzjXMpxoWp9Kuj3LLSC1Op1ytEPN2cMooJI7t6DlD4IYCAZOIKpHDLNlVAOBZqfgCE=w240-h480) | <code>logos/google-play-console-288b72849af4.png</code> |
+| CrazyGames · Preview a build and enter Basic Launch | CrazyGames | 品牌 | [一手来源](https://docs.crazygames.com/#launching-on-crazygames) | [原图](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
+| Poki · Upload a prototype and prepare for release | Poki | 品牌 | [一手来源](https://developers.poki.com/guide/adding-your-game) | [原图](https://avatars.githubusercontent.com/u/12169411?s=200&v=4) | <code>logos/poki-developers-211c0e4eecd8.png</code> |
+| Roblox · Publish a start place and choose its audience | Roblox | 品牌 | [一手来源](https://create.roblox.com/docs/production/publishing/publish-games-and-places) | [原图](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) | <code>logos/roblox-studio-product-68d616978f46.webp</code> |
+| Ren’Py · Translate dialogue, menus and fonts | Ren’Py | 品牌 | [一手来源](https://www.renpy.org/doc/html/translation.html) | [原图](https://avatars.githubusercontent.com/u/1900740?s=200&v=4) | <code>logos/renpy-guides-f056a19c72a1.png</code> |
 | Google Play Console | Google Play | 品牌 | [一手来源](https://play.google.com/store/apps/details?id=com.google.android.apps.playconsole) | [原图](https://play-lh.googleusercontent.com/JJzBMVRfYKzXk7cz_dUPoAzjXMpxoWp9Kuj3LLSC1Op1ytEPN2cMooJI7t6DlD4IYCAZOIKpHDLNlVAOBZqfgCE=w240-h480) | <code>logos/google-play-console-288b72849af4.png</code> |
 | App Store Connect | Apple | 品牌 | [一手来源](https://developer.apple.com/app-store-connect/) | [原图](https://developer.apple.com/favicon.ico) | <code>logos/app-store-connect-ff40def61657.ico</code> |
 | Poki for Developers | Poki | 品牌 | [一手来源](https://github.com/poki) | [原图](https://avatars.githubusercontent.com/u/12169411?s=200&v=4) | <code>logos/poki-developers-211c0e4eecd8.png</code> |
-| Tencent HY-World 2.0 | Tencent Hunyuan | 品牌 | [一手来源](https://github.com/Tencent-Hunyuan/HY-World-2.0) | [原图](https://avatars.githubusercontent.com/u/210980732?v=4) | <code>logos/tencent-hunyuan-547abf65938b.png</code> |
-| SolarRenderer                      | National University of Singapore                                       | 机构  | [一手来源](https://enderfga.cn/SolarRenderer/)                                                                                       | [原图](https://www.comp.nus.edu.sg/wp-content/uploads/2023/09/cropped-favicon-180x180.png)                                                                                                                                      | <code>logos/national-university-of-singapore-208339f730ed.png</code>                             |
-| StreamRender-H3                    | NVIDIA Research                                                        | 品牌  | [一手来源](https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/)                                                                | [原图](https://www.nvidia.com/content/nvidiaGDC/us/en_US/about-nvidia/legal-info/logo-brand-usage/_jcr_content/root/responsivegrid/nv_container_392921705/nv_container/nv_image.coreimg.svg/1776076920288/nvidia-logo-vert.svg) | <code>logos/nvidia-research-eeccd683f64c.svg</code>                                              |
-| Code World Model：以编程智能体作为世界大脑      | Westlake University                                                    | 机构  | [一手来源](https://buaacyw.github.io/cwm/)                                                                                           | [原图](https://en.westlake.edu.cn/images/header_icon_color.png)                                                                                                                                                                 | <code>logos/westlake-university-0523b293fb55.png</code>                                          |
-| Programmable World Model           | Alaya Lab                                                              | 品牌  | [一手来源](https://alaya-lab.github.io/pwm/)                                                                                         | [原图](https://alayalab.ai/assets/brand/alaya-lab-icon-dark.svg)                                                                                                                                                                | <code>logos/alaya-lab-5a8322ca3e48.svg</code>                                                    |
-| CoDeR — 代码规划，扩散渲染                  | University of Science and Technology of China                          | 机构  | [一手来源](https://arxiv.org/html/2609.26458v1)                                                                                      | [原图](https://en.ustc.edu.cn/images/school-icon.png)                                                                                                                                                                           | <code>logos/university-of-science-and-technology-of-china-e21fee5bdb8d.png</code>                |
-| Magpie：面向交互式游戏的实时世界渲染器             | Nanjing University                                                     | 机构  | [一手来源](https://arxiv.org/pdf/2608.27168)                                                                                         | [原图](https://cs.nju.edu.cn/_upload/site/00/42/66/logo.png)                                                                                                                                                                    | <code>logos/nanjing-university-d605e6af946b.png</code>                                           |
-| SolarWM                            | The Chinese University of Hong Kong, Shenzhen                          | 机构  | [一手来源](https://junchao-cs.github.io/SolarWM-Web/)                                                                                | [原图](https://www.cuhk.edu.cn/sites/default/files/zh-hans_logo.png)                                                                                                                                                            | <code>logos/the-chinese-university-of-hong-kong-shenzhen-school-of-data--afe7ceb4b29f.png</code> |
-| WorldCoder                         | Cornell University                                                     | 机构  | [一手来源](https://arxiv.org/html/2402.12275v1)                                                                                      | [原图](https://www.cs.cornell.edu/themes/custom/computer_science/logo.svg)                                                                                                                                                      | <code>logos/cornell-university-8858dc0430e1.svg</code>                                           |
-| GIF-MCTS / 代码世界模型基准                | Aalto University                                                       | 机构  | [一手来源](https://sites.google.com/view/code-world-models/home)                                                                     | [原图](https://www.aalto.fi/sites/default/files/favicons/apple-touch-icon.png)                                                                                                                                                  | <code>logos/aalto-university-c704d8cdfabc.png</code>                                             |
-| 面向通用游戏游玩的代码世界模型                    | Google DeepMind                                                        | 品牌  | [一手来源](https://arxiv.org/html/2510.04542v1)                                                                                      | [原图](https://avatars.githubusercontent.com/u/8596759?s=200\&v=4)                                                                                                                                                              | <code>logos/google-deepmind-377933de024e.png</code>                                              |
-| PoE-World                          | Cornell University                                                     | 机构  | [一手来源](https://arxiv.org/pdf/2505.10819)                                                                                         | [原图](https://www.cs.cornell.edu/themes/custom/computer_science/logo.svg)                                                                                                                                                      | <code>logos/cornell-university-8858dc0430e1.svg</code>                                           |
-| FactorSim                          | Stanford University                                                    | 机构  | [一手来源](https://cs.stanford.edu/~sunfanyun/factorsim/)                                                                            | [原图](https://www-media.stanford.edu/assets/favicon/apple-touch-icon-180x180.png)                                                                                                                                              | <code>logos/stanford-university-28c9f9e81778.png</code>                                          |
-| Genie：生成式交互环境                      | Google DeepMind                                                        | 品牌  | [一手来源](https://arxiv.org/html/2402.15391v1)                                                                                      | [原图](https://avatars.githubusercontent.com/u/8596759?s=200\&v=4)                                                                                                                                                              | <code>logos/google-deepmind-377933de024e.png</code>                                              |
-| Genie 3 / Project Genie            | Google DeepMind                                                        | 品牌  | [一手来源](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/)                                                    | [原图](https://avatars.githubusercontent.com/u/8596759?s=200\&v=4)                                                                                                                                                              | <code>logos/google-deepmind-377933de024e.png</code>                                              |
-| GameNGen — 扩散模型即实时游戏引擎             | Google Research                                                        | 品牌  | [一手来源](https://gamengen.github.io/)                                                                                              | [原图](https://avatars.githubusercontent.com/u/43830688?s=200\&v=4)                                                                                                                                                             | <code>logos/google-research-87403a8c3b23.png</code>                                              |
-| DIAMOND — 用于世界建模的扩散模型              | University of Geneva                                                   | 机构  | [一手来源](https://diamond-wm.github.io/)                                                                                            | [原图](https://www.unige.ch/cdn/themes/unige2016/img/unige-logo.svg)                                                                                                                                                            | <code>logos/university-of-geneva-1463fc8ebff6.svg</code>                                         |
-| GameFactory                        | The University of Hong Kong                                            | 机构  | [一手来源](https://github.com/KlingAIResearch/GameFactory)                                                                           | [原图](https://www.hku.hk/etc.clientlibs/hkucms/clientlibs/clientlib-site/resources/apple-touch-icon-180x180.png)                                                                                                               | <code>logos/the-university-of-hong-kong-9f73767c00f9.png</code>                                  |
-| Oasis：Transformer 中的宇宙             | Decart                                                                 | 品牌  | [一手来源](https://oasis-model.github.io/)                                                                                           | [原图](https://cdn.prod.website-files.com/69a974f0b1fffb03644ecf2c/69ac71152873beed5390c042_footer-signet.svg)                                                                                                                  | <code>logos/decart-6ca0a89a6eb1.svg</code>                                                       |
-| World Labs Atlas                  | World Labs                                                             | 品牌  | [一手来源](https://worldlabs.ai/atlas)                                                                         | [原图](https://www.worldlabs.ai/icon.svg)                                                                                                                                                                                       | <code>logos/world-labs-d497d3eca146.svg</code>                                                   |
+| Cocos Creator · Build a WeChat Mini Game | Cocos | 品牌 | [一手来源](https://docs.cocos.com/creator/3.8/manual/en/editor/publish/publish-wechatgame.html) | [原图](https://docs.cocos.com/creator/3.8/manual/logo.png) | <code>logos/cocos-creator-287d9b1d90b9.png</code> |
+| Godot · Export an Android Game | Godot Engine | 品牌 | [一手来源](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Unreal Engine · Localize Game Text | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/unreal-engine/localization-tools-in-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| itch.io · Publish a Playable HTML5 Build | itch.io | 品牌 | [一手来源](https://itch.io/docs/creators/html5) | [原图](https://static.itch.io/images/app-icon.svg) | <code>logos/itch-io-7c7c74347fbf.svg</code> |
+| Steamworks · Deliver a Build with SteamPipe | Valve / Steam | 品牌 | [一手来源](https://partner.steamgames.com/doc/sdk/uploading) | [原图](https://store.fastly.steamstatic.com/public/shared/images/header/logo_steam.svg?t=962016) | <code>logos/steam-ec1098f56177.svg</code> |
 
 ## 署名说明
+
+### GPT-6.2 Sol
+
+此图取自 OpenAI 在 GitHub 上的官方组织头像，用来标识 GPT-6.2 Sol 的开发机构。
+
+### Claude Sonnet 5.5
+
+Claude 产品官网将这枚星芒图形作为网站图标，在这里用来标识 Claude 模型系列。
+
+### Gemini 4 Neon
+
+Gemini 官方应用将这枚四色星芒设为产品图标。
 
 ### OpenAI Codex
 
@@ -178,17 +443,49 @@ Google Gemini 官方项目组织；Gemini 标志代表产品品牌。
 
 官方项目 README 链接的原版标志。
 
+### Google Antigravity
+
+此图取自 Google Antigravity 官网声明的产品图标。
+
+### Qoder
+
+此图取自 Qoder 国际版产品官网。
+
+### TRAE · TraeCode
+
+此图来自 TRAE 官网引用的产品图标，由其官方 CDN 提供。
+
+### Kiro
+
+此图取自 Kiro 官网公开的应用图标。
+
+### Qwen Code
+
+此图取自 Qwen Code 官方文档使用的产品图标。
+
+### Kilo Code
+
+此应用图标取自 Kilo 产品官网。
+
+### goose
+
+此图取自 goose 官方仓库的文档图标目录。
+
+### JetBrains Junie
+
+此图取自 JetBrains 的 Junie 产品官网。
+
+### Devin Desktop
+
+此图取自 Devin Desktop 官网公布的产品图标。
+
+### Replit Agent
+
+此图取自 Replit 官方产品页的品牌图标。
+
 ### OpenHands · Agent Canvas
 
 OpenHands 官方 README 标志；Software Agent SDK 由同一 OpenHands 组织维护。
-
-### OpenHands Software Agent SDK
-
-OpenHands 官方 README 标志；Software Agent SDK 由同一 OpenHands 组织维护。
-
-### Claude Agent SDK
-
-Anthropic 官方产品和 SDK。组织头像是官方企业标志。
 
 ### mini-swe-agent
 
@@ -202,33 +499,13 @@ AGENTS.md 明确说明目前由 Linux Foundation 旗下的 Agentic AI Foundation
 
 官方格式网站说明 Agent Skills 最初由 Anthropic 开发。将其标注为创作者；该开放格式已在整个生态中被采用。
 
-### MCP for Unity
-
-来自其 README 的原版 MCP for Unity 项目标志。这是独立的社区集成，明确声明不隶属于 Unity Technologies。操作指南属于同一仓库。
-
 ### Unity-MCP 操作指南
 
 来自其 README 的原版 MCP for Unity 项目标志。这是独立的社区集成，明确声明不隶属于 Unity Technologies。操作指南属于同一仓库。
 
-### Godot MCP · Coding-Solo
-
-仓库和创作者个人资料确认了所有者身份，但未找到独立的项目图形标志。README 中只有 Godot ASCII 图案。不得将默认 identicon、个人照片或 Godot 引擎标志用作创作者品牌标识。
-
-### MCP for Blender
-
-仓库署名为 Siddharth Ahuja，并说明此社区项目独立于 Blender Foundation。项目官网的方形标志与仓库标题图中的标志一致，用于标识 MCP for Blender 项目。
-
-### Unreal MCP · chongdashu
-
-仓库所有者为 chongdashu；链接的创作者个人资料标明 AI Oriented Dev 和 aioriented.dev。尚未确认项目/创作者品牌图像。不得使用 Epic/Unreal 品牌标识来暗示其为创作者。
-
 ### Unity Agent Plugin
 
 Unity 自有产品文档标明了官方插件，其源码位于 Unity-Technologies 组织下。使用官方组织的品牌图片；这一署名适用于官方插件，而非独立的 Unity MCP 桥接工具。
-
-### MCP Unity Editor
-
-独立仓库由 CoderGamester 维护，其个人资料中的姓名为 Miguel Tomas。文件索引中没有项目图像标志，README 使用 ASCII 图案和第三方徽章。维护者头像是个人照片，因此不用作品牌标志。不得将这一第三方插件归属于 Unity 或维护者的雇主。
 
 ### Cursor
 
@@ -237,6 +514,62 @@ Unity 自有产品文档标明了官方插件，其源码位于 Unity-Technologi
 ### GitHub Copilot
 
 标识来自 GitHub 的官方网站、官方仓库或其公开登记的发布渠道，用于标注资源发布方。
+
+### Unity CLI MCP
+
+Unity CLI 迁移文档明确说明该服务由 Unity 提供，沿用已核实的 Unity 品牌标志。
+
+### Unreal Editor MCP
+
+Epic 在虚幻引擎文档中发布该实验性编辑器插件。署名沿用 Epic Games 标志，界面中另以 Unreal Engine 图标标示适用引擎。
+
+### Roblox Studio MCP
+
+Roblox Creator Hub 记载了内置 MCP。展示的蓝色 Studio 图标来自 Roblox 的 creator-docs 仓库。
+
+### Phaser Editor MCP
+
+Phaser Studio 在 Phaser Editor v5 的官方文档中列出内置 MCP 工具。品牌标志沿用 Phaser 项目已有的来源记录。
+
+### Cocos Creator MCP
+
+项目由 harady 维护。Cocos Creator 手册中的图标仅用于标明目标编辑器。
+
+### Defold MCP
+
+项目由 zrnge 维护。目标引擎标志取自 Defold Foundation 发布的官方品牌资源。
+
+### GMS MCP
+
+Ampersand Game Studios 维护 GMS MCP。GameMaker 官网页面提供的应用图标只用于标注适用引擎。
+
+### MCP for Unity
+
+来自其 README 的原版 MCP for Unity 项目标志。这是独立的社区集成，明确声明不隶属于 Unity Technologies。操作指南属于同一仓库。
+
+### Godot MCP · Coding-Solo
+
+仓库和创作者个人资料确认了所有者身份，但未找到独立的项目图形标志。README 中只有 Godot ASCII 图案。不得将默认 identicon、个人照片或 Godot 引擎标志用作创作者品牌标识。
+
+### Unreal MCP · chongdashu
+
+仓库所有者为 chongdashu；链接的创作者个人资料标明 AI Oriented Dev 和 aioriented.dev。尚未确认项目/创作者品牌图像。不得使用 Epic/Unreal 品牌标识来暗示其为创作者。
+
+### MCP Unity Editor
+
+独立仓库由 CoderGamester 维护，其个人资料中的姓名为 Miguel Tomas。文件索引中没有项目图像标志，README 使用 ASCII 图案和第三方徽章。维护者头像是个人照片，因此不用作品牌标志。不得将这一第三方插件归属于 Unity 或维护者的雇主。
+
+### GDevelop MCP
+
+来自 GDevelop 官网链接的官方媒体包内 GDevelop_press_kit/GDevelop - Press Kit/Logos/ 目录中的原始 GDevelop G logo (purple background).svg。媒体包将 GDevelop Ltd 标为商标持有人。保留原始路径、色彩和宽高比。
+
+### MCP for Blender
+
+仓库署名为 Siddharth Ahuja，并说明此社区项目独立于 Blender Foundation。项目官网的方形标志与仓库标题图中的标志一致，用于标识 MCP for Blender 项目。
+
+### PlayCanvas Editor MCP Server
+
+PlayCanvas 官方开发者站点用此图标标识引擎与编辑器文档。
 
 ### Godot Engine
 
@@ -248,11 +581,11 @@ Unity 官方编辑器文档、测试框架和演示。这一关联仅限于 Unit
 
 ### Unreal Engine
 
-Epic Games 官方文档、自动化框架、Lyra 示例和开发者社区。使用 Epic Games 企业标志是恰当的，也避免了对第三方关系的推断。
+该图来自 Unreal Engine 官方认证频道，以黑底白色圆形 U 标志标识引擎产品。频道链接至引擎官网，Epic Games 是产品发布方。
 
-### Epic Developer Community · UE
+### Unreal Engine 5.9 · Official documentation
 
-Epic Games 官方文档、自动化框架、Lyra 示例和开发者社区。使用 Epic Games 企业标志是恰当的，也避免了对第三方关系的推断。
+Epic Games 发布 UE 5.9 官方文档，卡片沿用 Unreal Engine 的已核实产品标志。
 
 ### Three.js
 
@@ -274,13 +607,333 @@ Three.js 官方项目/网站图标。不得将 mrdoob 的个人肖像用作机�
 
 官方框架及示例组织。README 明确将 Phaser 标志和角色归属于 Phaser Studio Inc.。使用组织头像可避免在 Phaser-3 示例上使用第 4 版文字标志。
 
+### Cocos Creator
+
+标志取自 Cocos Creator 3.8 官方手册的页首。
+
+### Defold
+
+使用 Defold Foundation 官方品牌素材仓库发布的经典彩色标志。
+
+### GDevelop
+
+紫底 G 图标来自 GDevelop 官方新闻素材包。
+
+### Babylon.js
+
+使用 Babylon.js 官方品牌素材库中的全彩标志。
+
+### PixiJS 2D
+
+紧凑的 P 图标来自 PixiJS 2D 官网。
+
+### raylib
+
+方形 raylib 标志来自项目源码仓库的 logo 目录。
+
+### LÖVE
+
+使用 LÖVE 项目 macOS 资产目录中的官方桌面应用图标。
+
+### PlayCanvas
+
+PlayCanvas 官方开发者站点用此图标标识引擎与编辑器文档。
+
+### Construct 3
+
+Construct 3 官方浏览器编辑器将此图指定为应用图标。
+
+### Unreal Engine · Stream the Sun Temple patio
+
+本练习与配套示例由 Epic 发布，标志表示虚幻引擎。
+
+### Unreal Engine · Paint a heightfield with a Blueprint
+
+本练习与配套示例由 Epic 发布，标志表示虚幻引擎。
+
+### Unity · Add and unload an Addressables scene
+
+教程或示例由 Unity 通过官方文档和仓库提供，此处使用 Unity 标志。
+
+### Unity URP · Apply a material to the camera color texture
+
+教程或示例由 Unity 通过官方文档和仓库提供，此处使用 Unity 标志。
+
+### Godot · Measure what room walls can cull
+
+学习材料来自 Godot 官方文档或演示仓库，此处使用引擎项目标志。
+
+### Godot · Use a working interface inside a 3D scene
+
+学习材料来自 Godot 官方文档或演示仓库，此处使用引擎项目标志。
+
+### Godot · Load an enemy scene in the background
+
+学习材料来自 Godot 官方文档或演示仓库，此处使用引擎项目标志。
+
+### Babylon.js · Place copies from one asset container
+
+Babylon.js 文档团队发布指南并链接交互式 Playground，此处使用 Babylon.js 标志。
+
+### Babylon.js · Place repeated meshes with thin-instance buffers
+
+Babylon.js 文档团队发布指南并链接交互式 Playground，此处使用 Babylon.js 标志。
+
+### PixiJS · Load assets one screen at a time
+
+这份 v8 指南和示例由 PixiJS 团队提供，此处使用 PixiJS 标志。
+
+### PixiJS · Cache a sprite container as one texture
+
+这份 v8 指南和示例由 PixiJS 团队提供，此处使用 PixiJS 标志。
+
+### Three.js · Pick the visible pixel of an object
+
+Three.js 官方手册收录了这节实作课及浏览器示例，此处使用项目标志。
+
+### Three.js · Render an interactive canvas in a worker
+
+Three.js 官方手册收录了这节实作课及浏览器示例，此处使用项目标志。
+
+### React Three Fiber · Stop rendering an idle scene
+
+React Three Fiber 文档由 Poimandres 发布，此标志表示维护团队。
+
+### raylib · Give each player a separate camera view
+
+这段 C 示例收录在 raylib 官方示例库，此处使用 raylib 标志。
+
+### raylib · Reload a fragment shader while it runs
+
+这段 C 示例收录在 raylib 官方示例库，此处使用 raylib 标志。
+
+### MonoGame · Build a PNG through the content pipeline
+
+教程来自 MonoGame 官方文档，标志取自 MonoGame 的 GitHub 组织。
+
+### MonoGame · Draw a grid into a render target
+
+教程来自 MonoGame 官方文档，标志取自 MonoGame 的 GitHub 组织。
+
+### LÖVE · Accumulate brush strokes on a canvas
+
+这段 Lua 实作练习收录在 LÖVE 社区维基，此标志表示游戏框架。
+
+### LÖVE · Scroll a tile map using a sprite batch
+
+这段 Lua 实作练习收录在 LÖVE 社区维基，此标志表示游戏框架。
+
+### Defold · Inspect a slow frame and its loaded resources
+
+Defold 基金会为其引擎内置分析器编写了使用文档，此处使用 Defold 标志。
+
+### Bevy · Keep the loading screen up until rendering is ready
+
+Bevy 发布了该 Rust 示例及其源码，此处使用引擎项目标志。
+
+### Godot · GDScript language reference
+
+Godot 在官方文档中发布GDScript 语言参考。
+
+### Godot · C# editor and project setup
+
+Godot 在官方文档中发布C# 工程配置说明。
+
+### Godot · Node lifecycle and processing order
+
+Godot 在官方文档中发布Node 类参考。
+
+### Godot · Resources, scenes and shared data
+
+Godot 在官方文档中发布资源系统文档。
+
+### Godot · Connect a button and timer with signals
+
+Godot 在官方文档中发布按钮与计时器的信号练习。
+
+### Godot · Center a control as its window resizes
+
+Godot 在官方文档中发布控件锚点布局练习。
+
+### Godot · Project a 3D position onto a 2D sprite
+
+Godot 在官方示例仓库中发布C# 版 2.5D 投影示例工程。
+
+### Godot · Drag colors between GUI controls
+
+Godot 在官方示例仓库中发布GUI 拖放示例工程。
+
+### Godot · Generate a heightmap on the GPU
+
+Godot 在官方示例仓库中发布计算着色器高度图示例工程。
+
+### Roblox · Script types and locations
+
+指南或工程来源注明了所属产品，卡片复用 Roblox Corporation 的已核实标识。
+
+### GameMaker · Object events reference
+
+指南或工程来源注明了所属产品，卡片复用 GameMaker / Opera 的已核实标识。
+
+### Defold · Collections, game objects and components
+
+指南或工程来源注明了所属产品，卡片复用 Defold Foundation 的已核实标识。
+
+### GDevelop · Events reference
+
+指南或工程来源注明了所属产品，卡片复用 GDevelop 的已核实标识。
+
+### Cocos Creator · Component lifecycle
+
+指南或工程来源注明了所属产品，卡片复用 Cocos 的已核实标识。
+
+### Cocos Creator 3.8.7 · Engine feature scenes
+
+指南或工程来源注明了所属产品，卡片复用 Cocos 的已核实标识。
+
+### Phaser 4 · Scene API reference
+
+指南或工程来源注明了所属产品，卡片复用 Phaser / Phaser Studio 的已核实标识。
+
+### Phaser 4 · Vite starter project
+
+指南或工程来源注明了所属产品，卡片复用 Phaser / Phaser Studio 的已核实标识。
+
+### Bevy 0.19 · ECS reference
+
+指南或工程来源注明了所属产品，卡片复用 Bevy 的已核实标识。
+
+### MonoGame · Game loop reference
+
+指南或工程来源注明了所属产品，卡片复用 MonoGame Foundation 的已核实标识。
+
+### raylib · API reference sheet
+
+指南或工程来源注明了所属产品，卡片复用 raylib 的已核实标识。
+
+### LÖVE · Project configuration reference
+
+指南或工程来源注明了所属产品，卡片复用 LÖVE 的已核实标识。
+
+### Ren’Py · Language basics
+
+指南或工程来源注明了所属产品，卡片复用 Ren’Py 的已核实标识。
+
+### PuzzleScript · Rules and level structure
+
+指南或工程来源注明了所属产品，卡片复用 increpare 的已核实标识。
+
+### Three.js · Installation and addons
+
+指南或工程来源注明了所属产品，卡片复用 Three.js 的已核实标识。
+
+### React Three Fiber · Canvas reference
+
+指南或工程来源注明了所属产品，卡片复用 Poimandres / pmndrs 的已核实标识。
+
+### React Three Fiber · Next.js starter project
+
+指南或工程来源注明了所属产品，卡片复用 Poimandres / pmndrs 的已核实标识。
+
+### Babylon.js · Scene class reference
+
+指南或工程来源注明了所属产品，卡片复用 Babylon.js 的已核实标识。
+
+### PixiJS · Scene graph reference
+
+指南或工程来源注明了所属产品，卡片复用 PixiJS 的已核实标识。
+
+### PixiJS · Vite and TypeScript starter
+
+指南或工程来源注明了所属产品，卡片复用 PixiJS 的已核实标识。
+
+### PlayCanvas · Official user manual
+
+PlayCanvas 官方开发者站点用此图标标识引擎与编辑器文档。
+
+### PlayCanvas · Build a first physics game
+
+PlayCanvas 官方开发者站点用此图标标识引擎与编辑器文档。
+
+### PlayCanvas · TypeScript platformer starter
+
+PlayCanvas 官方开发者站点用此图标标识引擎与编辑器文档。
+
+### Construct 3 · Official manual
+
+Construct 3 官方浏览器编辑器将此图指定为应用图标。
+
+### Construct 3 · Build Spell Caster
+
+Construct 3 官方浏览器编辑器将此图指定为应用图标。
+
+### Construct 3 · Platformer Abstraction project
+
+发布方托管的教程署名 Kyatric，并说明可下载的工程。图标用于识别打开该工程所需的官方编辑器。
+
+### Unity · Editor Manual and C# Reference
+
+使用 Unity 官方组织的品牌标志，标识 Unity 发布的官方文档。
+
+### Unity · Event Function Execution Order
+
+使用 Unity 官方组织的品牌标志，标识 Unity 发布的官方文档。
+
+### Unity · Prefab Variants
+
+使用 Unity 官方组织的品牌标志，标识 Unity 发布的官方文档。
+
+### Unity · The 3D Collision Layer Matrix
+
+使用 Unity 官方组织的品牌标志，标识 Unity 发布的官方文档。
+
+### Unity · Read a CPU Profiler Frame
+
+使用 Unity 官方组织的品牌标志，标识 Unity 发布的官方文档。
+
+### Unity Learn · Build Effects in Shader Graph
+
+使用 Unity 官方组织的品牌标志，标识 Unity 发布的Unity Learn 实作课程。
+
+### Unity · AR Foundation Sample App
+
+使用 Unity 官方组织的品牌标志，标识 Unity 发布的示例工程。
+
+### Unreal Engine · Gameplay framework classes
+
+本资料出自 Epic Games 的虚幻引擎官方文档。标志表示引擎项目。
+
+### Unreal Engine · Actor lifecycle
+
+本资料出自 Epic Games 的虚幻引擎官方文档。标志表示引擎项目。
+
+### Unreal Engine · Enhanced Input and mapping contexts
+
+本资料出自 Epic Games 的虚幻引擎官方文档。标志表示引擎项目。
+
+### Unreal Engine · Gameplay Ability System
+
+本资料出自 Epic Games 的虚幻引擎官方文档。标志表示引擎项目。
+
+### Unreal Engine · Create a floating Actor in C++
+
+本资料出自 Epic Games 的虚幻引擎官方文档。标志表示引擎项目。
+
+### Unreal Engine · Build a UMG player HUD
+
+本资料出自 Epic Games 的虚幻引擎官方文档。标志表示引擎项目。
+
+### Unreal Engine · Replicate player health to each client
+
+本资料出自 Epic Games 的虚幻引擎官方文档。标志表示引擎项目。
+
+### City Sample · Open a streamed city
+
+工程由 Epic Games 发布，并提供 Fab 下载入口。标志表示虚幻引擎。
+
 ### FastNoise Lite
 
 所链接的一手来源支持官方项目或发布者署名。独立维护者署名以文字显示；不以无关图片替代。
-
-### GDevelop AI & MCP
-
-来自 GDevelop 官网链接的官方媒体包内 GDevelop_press_kit/GDevelop - Press Kit/Logos/ 目录中的原始 GDevelop G logo (purple background).svg。媒体包将 GDevelop Ltd 标为商标持有人。保留原始路径、色彩和宽高比。
 
 ### Bevy
 
@@ -288,11 +941,39 @@ Three.js 官方项目/网站图标。不得将 mrdoob 的个人肖像用作机�
 
 ### GameMaker
 
-标识来自 GameMaker / Opera 的官方网站、官方仓库或其公开登记的发布渠道，用于标注资源发布方。
+此方形应用标志来自 GameMaker 官方品牌网站。
 
 ### Roblox Studio
 
-标识来自 Roblox Corporation 的官方网站、官方仓库或其公开登记的发布渠道，用于标注资源发布方。
+此蓝色 Studio 产品标志来自 Roblox 官方创作者文档仓库。
+
+### Godot · Save and Restore a Game
+
+Godot 官方组织头像使用引擎标志，用于标识这篇官方教程。
+
+### Unity · Build a Character Selection Screen
+
+Unity 官方组织标志用于标识 Unity 发布的技术文档与示例工程。
+
+### Unity · Rebind Controls in Play Mode
+
+Unity 官方组织标志用于标识 Unity 发布的技术文档与示例工程。
+
+### Bevy · Switch Between Menu States
+
+使用 Bevy 官方引擎图标，标识 Bevy 项目维护的 Rust 示例。
+
+### Roblox Studio · Save Gold Rush Player Data
+
+蓝色 Studio 产品图标来自 Roblox 官方创作者文档仓库。
+
+### Defold · Load Levels with Collection Proxies
+
+Defold 基金会的官方品牌仓库提供了这一引擎标志，用于标识其集合代理示例。
+
+### Cocos Creator · Sequence and Repeat Node Movement
+
+Cocos Creator 产品标志来自官方 3.8 手册页眉。
 
 ### PixelLab AI Agent Toolkit
 
@@ -302,13 +983,121 @@ PixelLab 官方网站介绍了其 MCP 素材服务。pixellab-code GitHub 组织
 
 由 0x0funky 维护的独立项目。尚未确认独立的公开项目标志或机构归属。维护者使用自定义插画个人头像；由于它并非官方项目或组织标志，因此不予使用。Agent Game Forge 的机器人标志属于另一项目，不在此复用。
 
+### LDtk · Turn a painted grid into tiles
+
+Deepnight Games 发布 LDtk 自动图层规则指南及配套工程。
+
+### LDtk · Lay out a grid of connected rooms
+
+Deepnight Games 发布 LDtk 世界布局指南和 GridVania 工程。
+
+### Tiled · Apply sewer map rules
+
+Tiled 团队发布自动映射指南，并在编辑器仓库维护下水道示例和规则地图。
+
+### Defold · Resize a nine-slice panel
+
+Defold 基金会通过官方示例库分发九宫格界面工程。
+
+### PixiJS · Render a bitmap-font label
+
+PixiJS 在其第八版官方示例库中提供位图字体示例。
+
+### PixiJS · Animate a graphics mask
+
+PixiJS 在其第八版官方示例库中提供图形遮罩动画。
+
+### Godot · Weight a cutout character to bones
+
+Godot 官方手册提供二维骨骼教程及可下载的角色部件纹理。
+
+### Spine · Build a stretchable limb
+
+Esoteric Software 发布 Stretchyman 工程及带图解的 Spine 绑定说明。
+
+### GDevelop · Scroll a layered background
+
+GDevelop 在官方游戏示例站提供可编辑的多层视差模板。
+
+### Phaser · Emit particles around shape outlines
+
+Phaser Studio 在 Phaser 4.1 示例库发布该案例，并提供 JavaScript 源码。
+
+### Godot · Animate a sprite with a shader
+
+Godot 在官方着色器教程中收录该精灵材质练习。
+
+### Bevy · Draw a star from colored vertices
+
+Bevy 维护星形网格示例并发布其 Rust 实现。
+
+### Unity · Happy Harvest 2D Sample
+
+使用 Unity 官方组织的品牌标志，标识 Unity 发布的示例工程。
+
 ### Scenario
 
 Scenario 官方组织标志。公开的 Unity 集成属于 scenario-labs，该组织链接至 scenario.com。
 
+### Pixelorama
+
+此像素角色图标取自 Pixelorama 产品官网。
+
+### LDtk
+
+此彩色应用图标取自 LDtk 官网。
+
+### TexturePacker
+
+此 SVG 取自 CodeAndWeb 官方产品导航内嵌的 TexturePacker 标志。
+
+### Rive
+
+此应用图标取自 Rive 游戏界面产品页。
+
+### Krita
+
+此应用图标取自 Krita 官网。
+
+### Phaser 4 · Pack a walk cycle
+
+教程和完整 Phaser 示例均由 TexturePacker 开发商 CodeAndWeb 发布，标志对应作者的产品。
+
+### Aseprite · Batch-export a pixel atlas
+
+Aseprite 官方手册收录该编辑器的命令行图集导出示例。
+
+### Krita · Draw a walk cycle frame by frame
+
+Krita 官方手册发布逐帧行走教程及动画导出说明。
+
+### Tiled · Draw collision shapes on tiles
+
+Tiled 官方手册提供瓦片碰撞编辑器教程与 JSON 格式参考。
+
+### Spine · Assemble a modular avatar
+
+Esoteric Software 发布可下载的 Spine 换装工程及图解。
+
+### Rive · Send pointer input to vector artwork
+
+Rive 维护这组 Unity 示例场景，用于演示自家画板和交互监听器。
+
+### Godot · Cast shadows from 2D shapes
+
+Godot 基金会收录该官方示例，Godot 项目同时托管浏览器演示。
+
 ### OpenAI 图像生成
 
 所链接的一手来源支持官方项目或发布者署名。随附标志对应同一组织或产品。
+
+### Neural Controlled Directional Frame Generation for Sprite Animation
+
+以 arXiv 论文所列的两位作者署名。
+
+### SpriteKiln · First character
+
+项目由 Lucas Ramos 维护，卡片显示作者名称。
 
 ### Aseprite
 
@@ -321,6 +1110,14 @@ Scenario 官方组织标志。公开的 Unity 集成属于 scenario-labs，该�
 ### Kenney Game Assets
 
 素材由 Kenney 发布。按其官方说明，此处使用发布者名称，Kenney 标志留给官方项目。
+
+### ComfyUI
+
+Comfy Org 在 ComfyUI 官方文档站声明了此应用图标。
+
+### ComfyUI · Save and reopen a concept-art workflow
+
+Comfy Org 在 ComfyUI 官方文档站声明了此应用图标。
 
 ### Blender
 
@@ -344,7 +1141,7 @@ Blender 官方镜像及 API 快速入门来源。官方组织头像使用 Blende
 
 ### TRELLIS
 
-官方研究仓库托管于 Microsoft 组织下。素材来自 Microsoft 官方品牌页面，用于标识该组织，而非虚构 TRELLIS 项目标志。
+此常春藤装饰的 T 字标志取自微软的 TRELLIS 研究项目页。
 
 ### TripoSR
 
@@ -352,7 +1149,7 @@ Blender 官方镜像及 API 快速入门来源。官方组织头像使用 Blende
 
 ### Infinigen
 
-官方仓库由 Princeton Vision & Learning Lab 维护。实验室位于 cs.princeton.edu 的官方首页链接了这个橙色实验室图标。它是真实的实验室标识，而非重建的大学校徽。
+此彩色无穷符号取自 Infinigen 项目官网。原项目仓库由普林斯顿视觉与学习实验室维护。
 
 ### Holodeck
 
@@ -366,6 +1163,62 @@ Blender 官方镜像及 API 快速入门来源。官方组织头像使用 Blende
 
 官方 README 的“关于”部分明确说明团队来自 School of Data Science, CUHK Shenzhen。大学标志由其官方英文首页链接。CUHK Shenzhen 与香港的 CUHK 被明确区分。
 
+### Blender · Mark seams and unwrap a mesh
+
+Blender 在 5.3 版官方手册中说明接缝标记和 UV 展开方法。
+
+### Godot · Paint a level from modular meshes
+
+Godot 发布 GridMap 指南，并在官方文档示例仓库提供模块网格起步工程。
+
+### Unreal · Fit collision to a chair
+
+Epic Games 发布此指南，使用 Unreal Engine 起步素材讲解碰撞编辑。
+
+### Godot · Connect animation states in a graph
+
+Godot 发布动画树指南与状态机播放类参考。
+
+### Three.js · Pose a hand with an IK target
+
+Three.js 托管 IK 示例；示例署名 Aki 制作 Kira 角色，abernier 搭建场景。
+
+### Three.js · Blend two mesh shape targets
+
+Three.js 官方示例库维护形变目标演示及源码。
+
+### Bevy · Send a custom attribute to a material
+
+Bevy 发布自定义顶点属性示例及相应的材质着色器。
+
+### Unreal · Draw a continuous Niagara ribbon
+
+Epic Games 在 Unreal Engine 官方文档中发布 Niagara 飘带教程。
+
+### Babylon.js · Bake lighting for a test level
+
+Babylon.js 发布 Blender 光照贴图教程，并托管成品 Playground 场景。
+
+### Three.js · Project decals onto a mesh
+
+Three.js 发布贴花示例，并在演示页注明模型出处。
+
+### Blockbench · Model and animate a Bedrock robot
+
+Blockbench 官方维基发布机器人教程，Microsoft Learn 提供配套基岩版文档。
+
+### glTF · Inspect layered materials on a toy car
+
+Khronos 维护该示例；模型作者为 Guido Odendahl，Eric Chadwick 负责材质扩展和场景编排。
+
+### Game Animation Sample · Motion Matching project
+
+工程由 Epic Games 发布，并提供 Fab 下载入口。标志表示虚幻引擎。
+
+### Electric Dreams · Procedural forest project
+
+工程由 Epic Games 发布，并提供 Fab 下载入口。标志表示虚幻引擎。
+
 ### Meshy API
 
 从官方媒体资料包下载的原始全彩 Meshy 品牌标志；保留原图及宽高比。
@@ -374,13 +1227,97 @@ Blender 官方镜像及 API 快速入门来源。官方组织头像使用 Blende
 
 HY-Motion 由 Tencent-Hunyuan 官方组织发布。复用其已核实的原始 Tencent Hunyuan 品牌标志，该标志也用于 Hunyuan3D。
 
+### ActorCore AccuRIG
+
+此 ActorCore AccuRIG 字标取自 Reallusion 官方产品页。
+
+### Cascadeur
+
+此应用图标取自 Cascadeur 官网。
+
+### Material Maker
+
+此紫色应用标志取自 Material Maker 官网。
+
+### MeshLab
+
+此眼睛形状的 MeshLab 标志取自项目官网。
+
+### Adobe Substance 3D Painter
+
+此 Substance 3D Painter 应用图标取自 Adobe 的 Painter 产品页。
+
+### Godot 4.5 · Import an animated GLB
+
+此 Blender 导入指南由 Godot 发布。单独链接的动画对照样本由 Khronos 维护。
+
+### Three.js · Blend character animations
+
+交互示例及对应版本源码由 Three.js 项目发布，示例将角色模型署名给 Mixamo。
+
+### Blender · Bake detail onto a low-poly mesh
+
+Blender 官方手册发布 Cycles 烘焙流程及法线贴图节点说明。
+
+### glTF · Switch materials on one shoe model
+
+Khronos 维护 glTF 示例集合和查看器，鞋款模型作者为 Shopify。
+
+### Godot · Inspect mesh levels of detail
+
+Godot 官方手册提供带线框对照图的网格 LOD 生成与检查指南。
+
+### Godot · Share animation between humanoid rigs
+
+Godot 官方手册提供人形骨架配置和动画重定向流程。
+
+### Unreal · Time a dust puff to each footstep
+
+Epic Games 在 Unreal Engine 官方文档中发布 Niagara 脚步扬尘教程。
+
+### Unity · Inspect a fire particle graph
+
+Unity 发布技术教程，并通过 Visual Effect Graph 包分发火焰示例。
+
 ### Tripo 模型生成 API
 
 所链接的一手来源支持官方项目或发布者署名。随附标志对应同一组织或产品。
 
+### GameAtlas
+
+标志取自 AllSpark Team 在作者仓库中链接的 GameAtlas 项目站点图标。
+
+### Sprint3D
+
+复用 Sprint3D 发布方 Alaya Lab 官网的机构标志。
+
+### TRELLIS.2
+
+使用微软 GitHub 官方组织头像标识 TRELLIS.2 发布机构。
+
+### Ink3D TextureGen
+
+项目用作者仓库署名，卡片显示研究团队名称。
+
+### MatLat
+
+从发布方 KAIST Visual AI Group 的官方 GitHub 组织取得头像。
+
+### SkinTokens / TokenRig
+
+复用发布方 VAST AI Research 的官方组织头像。
+
+### MoCapAnything V2
+
+卡片显示维护 V2 发布版本的 MoCapAnything 研究团队名称。
+
+### ShapeAssembly
+
+作者项目页列明第一作者 R. Kenny Jones 和另外五位作者来自布朗大学，合作者来自 Adobe Research 及伦敦大学学院。盾形标志取自布朗大学官网。
+
 ### Adobe Mixamo
 
-Mixamo 官方常见问题页面页脚展示的原始 Adobe 文字标志。它标识 Adobe 是服务维护者，而非角色或动画资产的作者。保留原始 SVG 路径、红色和宽高比，仅移除了 XML 声明。
+Mixamo 应用使用此橙色奔跑人物图标，服务由 Adobe 发布。
 
 ### Blockbench
 
@@ -394,6 +1331,62 @@ Mixamo 官方常见问题页面页脚展示的原始 Adobe 文字标志。它标
 
 作者页面列明共同贡献的第一作者 Hong-Xing (Koven) Yu 和 Haoyi Duan 隶属于 Stanford University，同时也有 MIT 参与。选择 Stanford。标志是 <https://identity.stanford.edu/> 链接的官方触控图标。
 
+### Audacity · Cut a seamless loop
+
+教程来自 Audacity 官方支持文档，卡片复用其标志。
+
+### Godot · Switch music with game state
+
+Godot 官方类文档提供交互音乐的曲段和转场接口，卡片使用 Godot 标志。
+
+### Wwise 201 · Bridge two music states
+
+视频由 Audiokinetic 的官方频道发布，卡片使用其组织标志。
+
+### Unreal · Schedule cues on the beat
+
+Epic Games 官方文档给出 Quartz 设置、调度和蓝图事件。
+
+### GameMaker · Attach positional audio to an object
+
+GameMaker 的 LTS 手册提供发声器坐标图和逐帧更新示例。
+
+### Defold · Tame repeated sound effects
+
+Defold 基金会的手册提供音频组件、混音组和触发控制脚本。
+
+### Phaser 4 · Play sound-effect markers
+
+Phaser Studio 公开的示例可在浏览器运行并查看源码。
+
+### Unreal · Shape the range of a sound
+
+Epic Games 官方文档展示形状、边界、距离衰减和空间化参数。
+
+### FMOD 2.04 · Play dialogue by key
+
+Firelight Technologies 的 FMOD 2.04 手册说明新版 Audio Table Instrument 的制作与试听。
+
+### Unity · Swap voice clips by locale
+
+Unity Localization 官方快速指南提供可跟做的音频资产表和组件设置。
+
+### Ren’Py · Auto-match recorded voice lines
+
+Ren’Py 官方声音手册说明自动配音和配音重播功能。
+
+### Unity · Switch between gameplay and pause mixes
+
+Unity 当前版本手册的混音器指南图解快照和音频路由。
+
+### MDN · Start web game audio after input
+
+MDN Web Docs 发布 Web Audio 最佳实践及其浏览器示例，采用 MDN 官方组织标志。
+
+### Xbox Accessibility · Design subtitles and sound captions
+
+微软游戏开发文档发布 Xbox 无障碍指南；卡片使用微软标志。
+
 ### ElevenLabs 音效
 
 ElevenLabs 官方 SDK 组织使用 ElevenLabs 双竖线标志。这是公司标志，而非音频占位图。
@@ -402,6 +1395,26 @@ ElevenLabs 官方 SDK 组织使用 ElevenLabs 双竖线标志。这是公司标�
 
 官方网站页脚提供的原始 Stability AI 文字标志；Stable Audio Open 模型由 stabilityai 发布。
 
+### FMOD · Drive kart audio with RPM
+
+教程由 FMOD for Unity 团队发布，单独链接的卡丁车模板由 Unity 发布。
+
+### Unreal · Generate a melody with MetaSounds
+
+Epic Games 官方教程提供 MetaSounds 程序音乐练习。
+
+### Godot · Synchronize a beat to audio playback
+
+Godot 基金会发布节拍同步工程，Godot 项目托管可运行的网页版本。
+
+### FMOD · Explore the original Celeste mix
+
+FMOD 发布工程指南。游戏由 Maddy Makes Games 制作，Lena Raine 作曲，Power Up Audio 负责声音设计。
+
+### Wwise · Audition a room’s reverb zone
+
+Audiokinetic 维护 Wwise Gyms，并在清单中注明每个场景适用的引擎集成。
+
 ### ElevenLabs 音乐
 
 所链接的一手来源支持官方项目或发布者署名。随附标志对应同一组织或产品。
@@ -409,6 +1422,22 @@ ElevenLabs 官方 SDK 组织使用 ElevenLabs 双竖线标志。这是公司标�
 ### ElevenLabs 语音生成
 
 所链接的一手来源支持官方项目或发布者署名。随附标志对应同一组织或产品。
+
+### Woosh
+
+项目由 Sony AI 制作并通过 Sony Research 发布，标志取自其官方组织头像。
+
+### ControlFoley
+
+标志取自 Xiaomi Research 官方组织头像，仓库列出了小米 MiLM Plus 团队与合作者。
+
+### FlatSounds
+
+NVIDIA Cosmos Lab 发布项目页并链接作者仓库；标志来自 NVIDIA 官方 GitHub 组织。
+
+### FoleyBench
+
+作者列出卡内基梅隆大学、Sony AI 和 Sony Group Corporation，标志指其中的 Sony 研究组织。
 
 ### Suno
 
@@ -424,7 +1453,7 @@ ElevenLabs 官方 SDK 组织使用 ElevenLabs 双竖线标志。这是公司标�
 
 ### Freesound
 
-标识来自 Music Technology Group (UPF) 的官方网站、官方仓库或其公开登记的发布渠道，用于标注资源发布方。
+这枚波形图标是 Freesound 官网提供的应用标识，项目由庞培法布拉大学的音乐技术研究组维护。
 
 ### Bfxr
 
@@ -453,6 +1482,22 @@ ElevenLabs 官方 SDK 组织使用 ElevenLabs 双竖线标志。这是公司标�
 ### Audiokinetic Wwise
 
 标识来自 Audiokinetic 的官方网站、官方仓库或其公开登记的发布渠道，用于标注资源发布方。
+
+### ChipTone
+
+SFB Games 在项目的 itch.io 页面上使用这枚 ChipTone 字标，制作人员名单注明 Logo 设计者为 Adam Vian。
+
+### BeepBox
+
+BeepBox 官方在线编辑器在网页中指定了这枚应用图标。
+
+### Unity Audio Mixer
+
+Audio Mixer 是 Unity Editor 的内置功能。此处沿用 Unity Technologies 的官方组织标识，标注手册的发布方。
+
+### Unreal Engine MetaSounds
+
+MetaSounds 编辑器及其 Unreal Engine 入门指南由 Epic 发布，此处使用 Epic Games 的官方组织标识。
 
 ### Codex · 创建浏览器游戏
 
@@ -514,6 +1559,230 @@ Epic Games 官方文档、自动化框架、Lyra 示例和开发者社区。使�
 
 官方仓库归 OpenDCAI 组织所有，其个人资料介绍了以数据为中心的 AI 研究。未能从项目或组织资料中确立大学归属。仅使用该组织实际选定的标识图片；不得根据项目名称推断学校。
 
+### GameCraft-Bench
+
+作者在 GameCraft-Bench 项目网站上使用此机器人吉祥物作为图标。
+
+### UnityBench-Mini3D
+
+任务图集由 Unity 中国在其 GitHub 组织下发布，立方体标志来自该组织。
+
+### GameASG-Bench
+
+研究团队通过 AReaL 组织发布 GameASG-Bench，图为该组织在 GitHub 上使用的珍珠奶茶标志。
+
+### CEGame-Bench
+
+论文列出南京大学等五家机构。这里以南京大学官网的校徽表示其中一家参研单位。
+
+### OpenGameEval
+
+Roblox 发布 OpenGameEval 代码并提供 Studio 评测服务，此标志取自发布者的 GitHub 组织。
+
+### A2Z GameSpec-Bench
+
+A2Z GameSpec-Bench 项目网站使用 KRAFTON 的红色 K 标志，作者均列有 KRAFTON 署名。
+
+### GameRecreationBench
+
+此吉祥物出现在作者网站的页首和站点图标中。
+
+### PlayCraft
+
+项目页以文字展示 PlayCraft，并署名作者 Weihao Cheng。
+
+### VibeGame
+
+作者项目网站将这个机器人巫师作为 VibeGame 的标志。
+
+### RuleSweeper
+
+作者的 RuleSweeper 试玩网站以这枚地雷图案作为站点图标。
+
+### Mortar
+
+RAIL 实验室在其论文列表中收录了这项研究，此处使用实验室网站的标志表示参研单位。
+
+### AgentOdyssey
+
+研究团队在 AgentOdyssey 项目网站页首使用此宇航员与轨道图案。
+
+### Agentic PCG
+
+作者列明纽约大学游戏创新实验室与马耳他大学参与研究。此处使用纽约大学工程学院官网图标表示参研实验室。
+
+### Procedural Content Metageneration
+
+作者列明纽约大学游戏创新实验室与马耳他大学参与研究。此处使用纽约大学工程学院官网图标表示参研实验室。
+
+### Godot · A Player State Machine
+
+Godot 官方组织头像使用引擎标志，标识 Godot 发布的文档或示例。
+
+### Unity · Ride a Moving Platform
+
+Unity 官方组织标志用于标识 Unity 发布的教程与示例工程。
+
+### raylib · Compare Five Platformer Cameras
+
+方形标志来自 raylib 官方源码仓库，示例源码中将镜头算法署名为 arvyy。
+
+### GDevelop · Health, Shields and Regeneration
+
+GDevelop 官方媒体包标志标识编辑器和示例库；本模板在 GDevelop 页面上的署名作者是 VictrisGames。
+
+### Defold · Tune a Platformer Jump
+
+引擎标志取自 Defold 基金会官方品牌仓库，用于标识这篇游戏制作教程。
+
+### Godot · A* on a 2D Grid
+
+Godot 官方组织头像使用引擎标志，标识 Godot 发布的文档或示例。
+
+### GDevelop · Generate a Dungeon or Cave
+
+GDevelop 官方媒体包标志标识编辑器和示例库；本模板在 GDevelop 页面上的署名作者是 VictrisGames。
+
+### GDevelop · Move Units on a Hex Grid
+
+GDevelop 官方媒体包标志标识编辑器和示例库；本模板在 GDevelop 页面上的署名作者是 D8H。
+
+### PuzzleScript · Push Multi-Cell Crates
+
+PuzzleScript 官方文档使用这一像素风项目图标。
+
+### Unity 6 · Build a Turn-Based Roguelike
+
+Unity 官方组织标志用于标识 Unity 发布的教程与示例工程。
+
+### Unreal Engine · An NPC That Patrols and Pursues
+
+标志来自 Unreal Engine 认证频道，标识 Epic Games 发布的学习资料。
+
+### Unity · Quest Steps in Chop Chop
+
+Unity 官方组织标志用于标识 Unity 发布的教程与示例工程。
+
+### inkle · The Intercept Story Source
+
+ink 字标来自 inkle 官方语言页面，标识其短篇游戏脚本使用的叙事语言。
+
+### Roblox Studio · Interact with a Dungeon Door
+
+蓝色 Roblox Studio 应用图标来自 Roblox 官方创作者文档仓库。
+
+### Roblox Studio · Run a Team Round
+
+蓝色 Roblox Studio 应用图标来自 Roblox 官方创作者文档仓库。
+
+### Godot · Multiplayer Bomber
+
+Godot 官方组织头像使用引擎标志，标识 Godot 发布的文档或示例。
+
+### Godot · Split the Screen as Players Separate
+
+Godot 官方组织头像使用引擎标志，标识 Godot 发布的文档或示例。
+
+### Defold · Two-Player Tic-Tac-Toe with Nakama
+
+引擎标志取自 Defold 基金会官方品牌仓库，用于标识这篇游戏制作教程。
+
+### Unreal Engine · Cropout Strategy Sample
+
+标志来自 Unreal Engine 认证频道，标识 Epic Games 发布的学习资料。
+
+### Bevy · Alien Cake Addict
+
+使用 Bevy 项目官方引擎图标，标识其 Rust 游戏示例。
+
+### Phaser 4 · Card Memory Game
+
+Phaser 官方组织标志用于标识 Phaser 4 官方示例库。
+
+### Godot · Navigate a Menu Without a Mouse
+
+Godot 官方组织头像使用引擎标志，标识 Godot 发布的文档或示例。
+
+### GameMaker · Towers vs. Monsters
+
+GameMaker 官方应用图标用于标识 YoYo Games 发布的塔防模板。
+
+### Godot · Keep a follow camera outside walls
+
+Godot 在官方文档中发布第三人称摄像机教程。
+
+### Godot · Build the 3D Squash the Creeps game
+
+Godot 在官方文档中发布首个完整三维游戏教程。
+
+### Godot · Dodge the Creeps in C#
+
+Godot 在官方示例仓库中发布C# 版躲避怪物示例工程。
+
+### Godot · Explore a multidirectional 3D platformer
+
+Godot 在官方示例仓库中发布三维平台游戏工程。
+
+### Roblox Studio · Platformer template
+
+指南或工程来源注明了所属产品，卡片复用 Roblox Corporation 的已核实标识。
+
+### MonoGame · Platformer 2D sample solution
+
+指南或工程来源注明了所属产品，卡片复用 MonoGame Foundation 的已核实标识。
+
+### raylib · Game template with build files
+
+指南或工程来源注明了所属产品，卡片复用 raylib 的已核实标识。
+
+### LÖVE · BYTEPATH project source
+
+原作者源码仓库提供完整参考项目，卡片显示作者署名。
+
+### Ren’Py · The Question sample project
+
+指南或工程来源注明了所属产品，卡片复用 Ren’Py 的已核实标识。
+
+### PuzzleScript · Basic crate-pushing project
+
+指南或工程来源注明了所属产品，卡片复用 increpare 的已核实标识。
+
+### Babylon.js · Summer Festival project
+
+指南或工程来源注明了所属产品，卡片复用 Babylon.js 的已核实标识。
+
+### Unity Learn · Roll-a-ball
+
+使用 Unity 官方组织的品牌标志，标识 Unity 发布的Unity Learn 实作课程。
+
+### Unity Learn · Create with VR
+
+使用 Unity 官方组织的品牌标志，标识 Unity 发布的Unity Learn 实作课程。
+
+### Unity Learn · Follow and Orbit with Cinemachine
+
+使用 Unity 官方组织的品牌标志，标识 Unity 发布的Unity Learn 实作课程。
+
+### Unity · Megacity Metro
+
+使用 Unity 官方组织的品牌标志，标识 Unity 发布的示例工程。
+
+### Unity · Dragon Crashers UI Toolkit Sample
+
+使用 Unity 官方组织的品牌标志，标识 Unity 发布的示例工程。
+
+### Unreal Engine · Build a reusable Blueprint launchpad
+
+本资料出自 Epic Games 的虚幻引擎官方文档。标志表示引擎项目。
+
+### Unreal Engine · Share an interaction between a lamp and a door
+
+本资料出自 Epic Games 的虚幻引擎官方文档。标志表示引擎项目。
+
+### Stack O Bot · Blueprint platformer project
+
+工程由 Epic Games 发布，并提供 Fab 下载入口。标志表示虚幻引擎。
+
 ### AutoUE
 
 公共实现由 Pluto156 维护。未能从仓库核实独立项目标志或机构归属。显示真实维护者姓名；不得以账户肖像、identicon 或引擎标志替代。
@@ -522,97 +1791,97 @@ Epic Games 官方文档、自动化框架、Lyra 示例和开发者社区。使�
 
 公共实现由 yxwan123 维护。未能从仓库核实独立项目标志或机构归属。显示真实维护者姓名；不得以账户肖像、identicon 或引擎标志替代。
 
+### SWE-Game
+
+论文列出上海交通大学等六家参研机构。此标志来自上海交通大学官网，表示其中一家参研单位。
+
+### PCGRL
+
+PCGRL 作者在 Gym 接口仓库的首页使用此项目标志。
+
+### PuzzleJAX
+
+论文列明第一作者 Sam Earle 来自纽约大学，该校游戏创新实验室将其列为成员。标志来自纽约大学坦登工程学院官网。
+
 ### Tiled
 
 标识来自 Tiled 的官方网站、官方仓库或其公开登记的发布渠道，用于标注资源发布方。
 
+### TrenchBroom
+
+TrenchBroom 编辑器官网将这张图标注为项目 Logo。
+
+### ink and Inky
+
+inkle 在语言官网顶部展示这枚 ink 产品字标，并在同页发布写作工具和 Inky 下载。
+
+### Machinations
+
+Machinations 的产品官网提供这枚彩色应用图标。
+
+### PuzzleScript
+
+PuzzleScript 官网链接了这枚项目的像素图标，官方源码仓库也保留了原文件。
+
+### Roblox Studio · Greybox Island Jump
+
+蓝色 Roblox Studio 应用图标来自 Roblox 官方创作者文档仓库，标示本教程搭建《Island Jump》关卡所用的编辑器。
+
+### Defold · Magic Link Puzzle
+
+彩色 Defold 标志来自 Defold 基金会的官方品牌仓库，标示《Magic Link》教程的发布方与使用的引擎。
+
+### GDevelop · Dialogue Trees with Yarn
+
+紫色 GDevelop 标志来自引擎官方媒体包，标示对话示例使用的游戏编辑器。
+
+### Godot · Build a 3D Navigation Scene
+
+Godot 官方组织头像使用引擎标志，用于标识这篇官方教程。
+
+### Unity · Boss Room Co-op RPG
+
+Unity 官方组织标志用于标识 Unity 发布的技术文档与示例工程。
+
+### Unreal Engine · Blueprint Coin Pickup and Counter
+
+标志取自 Unreal Engine 认证频道，用于标识 Epic 发布的虚幻引擎文档。
+
+### Bevy · Breakout in Rust
+
+使用 Bevy 官方引擎图标，标识 Bevy 项目维护的 Rust 示例。
+
+### Phaser 3 · Build a Star-Collecting Platformer
+
+使用 Phaser 官方组织头像，标识 Phaser Studio 发布的 Phaser 3 教程。
+
+### GameMaker · Build a First RPG
+
+方形 GameMaker 应用图标来自官方品牌页面，用于标识 GameMaker 发布的教程。
+
+### GameMaker · Build a Slot Inventory in GML
+
+方形 GameMaker 应用图标来自官方品牌页面，用于标识 GameMaker 发布的教程。
+
+### GDevelop · Add a Two-Player Lobby
+
+GDevelop 标志来自官方媒体包，标识这篇多人游戏指南的发布方。
+
+### Git LFS
+
+此项目图标由 Git LFS 官网声明。
+
+### Perforce P4 (Helix Core)
+
+Perforce P4 产品站使用此应用图标。
+
+### Nakama
+
+Heroic Labs 将此文字标识用于 Nakama 产品。
+
 ### Level Design Book · 非官方设计技能
 
 原著：Robert Yang 及包括 Andrew Yoder 在内的贡献者。GameMap 分发的是非官方操作性改编版本，保留原有 CC BY-NC-SA 4.0 许可证、署名、来源映射及第三方例外。该书作者和 pi 维护者均未为此软件包背书。不使用生成标志或维护者肖像。
-
-### Convai
-
-来自官方网站 apple-touch-icon 的原始 Convai 标志。GitHub 组织头像是默认 identicon，因此有意不予使用。
-
-### Inworld Agent Runtime
-
-来自 Inworld 官方首页页头、标为 Inworld home 的链接中的原始内联 SVG；提取时没有重绘路径，也没有改变色彩或比例。这是 Inworld 企业文字标志；官方迁移指南标明了其 Agent Runtime 与引擎 SDK。
-
-### NVIDIA ACE for Games
-
-标识来自 NVIDIA 的官方网站、官方仓库或其公开登记的发布渠道，用于标注资源发布方。
-
-### Playwright MCP
-
-Microsoft 官方 Playwright 项目。使用真实的 Playwright 品牌标志；与第三方引擎桥接工具不同，这是由 Microsoft 维护的 MCP。
-
-### GUT · Godot 单元测试
-
-官方 README 的第一行引用了实际的 GUT 项目标志；不得用 Godot 引擎标志替代。
-
-### Unity Test Framework
-
-Unity 官方编辑器文档、测试框架和演示。这一关联仅限于 Unity 官方资源，不适用于第三方 MCP 项目。
-
-### Unreal · 自动化测试框架
-
-Epic Games 官方文档、自动化框架、Lyra 示例和开发者社区。使用 Epic Games 企业标志是恰当的，也避免了对第三方关系的推断。
-
-### GameDevBench
-
-论文列明第一作者 Wayne Chi 及大多数合作者隶属于 Carnegie Mellon；一位合作者隶属于 Princeton。这代表第一作者的机构归属，不声称该机构独占作者身份。900px 方形标志是 CMU 官方品牌规范“大学标志”页面展示的图片。
-
-### GameXpert-Bench
-
-论文列明第一作者 Kun Chen 隶属于 MAIS, Institute of Automation, Chinese Academy of Sciences。文中还列有 Tsinghua、HKUST、CUHK Shenzhen、Tencent Lightspeed Studios 和 Tencent Hunyuan 团队。研究所图标由其官方形象标识页面 <https://ia.cas.cn/gkjj/xxbs/> 链接。机构归属具有代表性，而非排他性。
-
-### GameGen-Verifier
-
-PDF 首页将第一作者 Chaobo Jia 和 Hong Xu 标为机构 1，即 CUHK。共同贡献者及合作者还列有 HUST、Lionrock AI Lab、NTU、HKU 及一位独立研究者。大学图标标识一个已核实的作者机构归属，而非唯一项目所有者。
-
-### GameEngineBench
-
-论文列明 Brian La、Sejoon Chang 和 Ben Kim 隶属于 Nitrode，提供 <research@nitrode.com>，并链接至 Nitrode-Research 仓库。其他机构归属包括 Nexon Intelligence Labs 和多所大学。论文明确指出，作者观点不一定反映雇主或机构政策。标志由 Nitrode 官方网站链接。
-
-### Regression Games
-
-Regression Games 官方组织链接至 regression.gg，并发布 RGUnityBots；使用其原始 RG 公司标志。
-
-### modl.ai
-
-modl-ai 组织链接至 modl.ai。其自定义黑色圆角方形公司标志已经过视觉核实，不是默认 GitHub identicon。
-
-### Unreal Engine · Gauntlet
-
-官方文档标明了此接口的发布者。现有随附标志标识的是同一发布者；文档中记载 API 可用，并不意味着存在可运行的 GameMap 适配器。
-
-### Xbox 无障碍指南
-
-所链接的一手来源支持官方项目或发布者署名。随附标志对应同一组织或产品。
-
-### Playwright Test
-
-所链接的一手来源支持官方项目或发布者署名。随附标志对应同一组织或产品。
-
-### GameCI
-
-GameCI 由社区维护。Unity Builder 仓库列出项目贡献者，并说明项目独立于 Unity Technologies。此处采用 GameCI 官方文档导航中使用的标志。
-
-### GdUnit4
-
-GdUnit4 是独立的 Godot 测试框架。仓库及对应版本的 MIT 许可证列出 Mike Schulze 和项目贡献者。v6.2.3 的项目图标与 Godot 资产库发布的图标一致。
-
-### Unreal Insights
-
-Epic 的 Unreal Engine 文档介绍了 Unreal Insights、随引擎分发的可执行文件以及源码构建目标。已核查的 Epic Games 标志用于标识发布者。适用的引擎条款见资源条目。
-
-### RenderDoc
-
-标识来自 RenderDoc / Baldur Karlsson 的官方网站、官方仓库或其公开登记的发布渠道，用于标注资源发布方。
-
-### Google Cloud Device Run
-
-标识来自 Google Cloud 的官方网站、官方仓库或其公开登记的发布渠道，用于标注资源发布方。
 
 ### CrazyGames
 
@@ -634,6 +1903,62 @@ Epic 的 Unreal Engine 文档介绍了 Unreal Insights、随引擎分发的可�
 
 官方 Steam 商店使用的精确 Steam 文字标志。在保留色彩与宽高比的前提下本地打包，仅移除了 XML 声明和外部 DTD 头部。Steam 品牌标识 Valve 的分发平台，不代表任何收录游戏的作者身份。
 
+### Godot 4.7 · Host a Web export
+
+Godot 4.7 官方手册说明网页导出、线程支持和服务器配置。
+
+### Unity 6.6 · Deploy a compressed Web build
+
+Unity 6.6 当前版手册提供挂载压缩网页包的方案和服务器示例。
+
+### Unity 6.6 · Build and sign an iOS player
+
+Unity 当前版手册说明 iOS 的两段构建流程及所需模块。
+
+### Unreal 5.9 · Package a desktop game
+
+Epic Games 官方 UE 5.9 指南讲解编译、资源预处理、暂存和打包。
+
+### Ren’Py · Package a visual novel for desktop
+
+Ren’Py 官方手册说明桌面发行包、文件分类与归档。
+
+### GameCI · Produce Unity build artifacts
+
+GameCI 发布构建指南和可读的工作流示例，卡片使用官方组织标志。
+
+### Steamworks · Release a Steam Playtest
+
+Valve 官方 Steamworks 文档介绍独立 Playtest appID 和开放方式。
+
+### Steamworks · Prepare for Steam hardware review
+
+Valve 官方指南包含 Steam Deck 和 Steam Machine 的兼容性审核流程。
+
+### TestFlight · Share a beta with an external group
+
+Apple Developer 官方帮助提供外部测试组和审核流程。
+
+### Google Play · Deliver a build to a test track
+
+Google Play Console 官方帮助说明如何上传和分发测试构建。
+
+### CrazyGames · Preview a build and enter Basic Launch
+
+CrazyGames 官方开发者文档介绍预览、基础发行和全面发行。
+
+### Poki · Upload a prototype and prepare for release
+
+Poki 官方开发指南说明上传、试玩和后续发行阶段。
+
+### Roblox · Publish a start place and choose its audience
+
+Roblox Creator Hub 发布场景上传和受众配置文档，复用 Studio 标志。
+
+### Ren’Py · Translate dialogue, menus and fonts
+
+Ren’Py 官方翻译手册包含可复用的台词、界面文字、图片与样式示例。
+
 ### Google Play Console
 
 标识来自 Google Play 的官方网站、官方仓库或其公开登记的发布渠道，用于标注资源发布方。
@@ -646,82 +1971,22 @@ Epic 的 Unreal Engine 文档介绍了 Unreal Insights、随引擎分发的可�
 
 标识来自 Poki 的官方网站、官方仓库或其公开登记的发布渠道，用于标注资源发布方。
 
-### Tencent HY-World 2.0
+### Cocos Creator · Build a WeChat Mini Game
 
-标识来自 Tencent Hunyuan 的官方网站、官方仓库或其公开登记的发布渠道，用于标注资源发布方。
+Cocos Creator 产品标志取自官方 3.8 手册页眉，本条目的微信小游戏构建说明也出自该手册。
 
-### SolarRenderer
+### Godot · Export an Android Game
 
-第一作者 Guian Fang 的机构归属为 1（NUS）。作者页面还列有 LIGHTSPEED、CUHK(SZ)、SLAI 和 HKUST(GZ)。随站使用的标志是 School of Computing 网站提供的 NUS 网站盾徽。完整的机构标志参见 <https://www.nus.edu.sg/identity/elements-of-the-nus-logo>。图标来源不代表论文归属于该学院。
+Godot 官方组织头像使用引擎标志，用于标识这篇官方教程。
 
-### StreamRender-H3
+### Unreal Engine · Localize Game Text
 
-官方项目页面页脚将 StreamRender-H3 标明为 NVIDIA Research。完整、原始的竖版 NVIDIA 标志由 NVIDIA 官方“标志与品牌指南”页面提供。
+标志取自 Unreal Engine 认证频道，用于标识 Epic 发布的虚幻引擎文档。
 
-### Code World Model：以编程智能体作为世界大脑
+### itch.io · Publish a Playable HTML5 Build
 
-作者项目页面将 AGI Lab, Westlake University 列为机构 1，将 Nanyang Technological University 列为机构 2。第一作者 Yiwen Chen 同时具有这两个机构归属。选择首个列出的机构。标志 URL 在大学官方英文首页 JSON-LD 中声明为 Organization.logo。
+itch.io 应用图标来自官方媒体包，标识发布 HTML5 游戏上传指南的平台。
 
-### Programmable World Model
+### Steamworks · Deliver a Build with SteamPipe
 
-官方项目页面和仓库明确标明 Alaya Lab。标志是 <https://alayalab.ai/> 链接的实验室官方网站图标。该处还链接了 assets/brand/alaya-lab-icon-white.svg 白色版本。不推断大学归属。
-
-### CoDeR — 代码规划，扩散渲染
-
-CoDeR 原论文列有 USTC 和 TongYi Lab；USTC 是首个列出的机构归属。选择 USTC，同时保留 TongYi Lab 为合作者。该 PNG 在大学官方英文首页的页头和页脚中用作学校图标图片。
-
-### Magpie：面向交互式游戏的实时世界渲染器
-
-论文第 1 页将第一作者 Xiaoyu Zhan 标为机构 1 和 2：Mogo AI Ltd. 和 Nanjing University。选择第一作者的大学归属。其他作者也代表 University of Southampton。此标志是 <https://cs.nju.edu.cn/> 的 Nanjing University/Computer Science 官方页头标识；作者网站还单独链接了真实的 Magpie 项目网站图标：<https://zhanxy.xyz/Magpie-website/magpie-mark.png>。
-
-### SolarWM
-
-第一作者 Junchao Huang 隶属于 CUHK-SZ 和 SLAI。选择首个列出的机构 CUHK-Shenzhen，而非另一校区 CUHK。项目还列有 NUS、CUHK、HKUST、HKUST-GZ、NVIDIA、UCLA 和 MSRA。标志是 CUHK-Shenzhen 官方首页 HTML 中的首页图片。
-
-### WorldCoder
-
-原论文标明 Hao Tang、Darren Key 和 Kevin Ellis 隶属于 Cornell University, Department of Computer Science。Cornell CS 官方首页嵌入了此 SVG，其替代文本为 Department of Computer Science | Cornell Bowers。
-
-### GIF-MCTS / 代码世界模型基准
-
-作者项目页面明确将 Nicola Dainese、Matteo Merler、Minttu Alakuijala 和 Pekka Marttinen 列于 Aalto University 名下。标志 URL 是 Aalto 官方首页的触控图标，由主智能体提供并核实。
-
-### 面向通用游戏游玩的代码世界模型
-
-原论文将 Google DeepMind 列为作者的机构归属。使用官方 google-deepmind 组织页面 <https://github.com/google-deepmind> 嵌入的头像；不使用作者肖像。
-
-### PoE-World
-
-原论文列有 Cornell University、University of Cambridge、The Alan Turing Institute 和 Dalhousie University。选择首个列出的机构、也是第一作者所在机构 Cornell。SVG 是 Cornell CS 官方首页标识，也用于 WorldCoder。
-
-### FactorSim
-
-项目页面将第一作者 Fan-Yun Sun 和大多数作者归属于 Stanford University；NVIDIA 是第二个机构。标志是 <https://identity.stanford.edu/> 链接的 Stanford 官方触控图标。
-
-### Genie：生成式交互环境
-
-原论文明确定义作者的机构归属为 Google DeepMind。Jeff Clune 还列有 University of British Columbia。选择主要机构；使用官方 google-deepmind 组织头像。
-
-### Genie 3 / Project Genie
-
-Genie 3 由 Google DeepMind 官方博客介绍。使用官方 google-deepmind 组织头像，与原始 Genie 论文保持一致。
-
-### GameNGen — 扩散模型即实时游戏引擎
-
-项目页面列明共同贡献作者 Dani Valevski 和 Yaniv Leviathan 隶属于 Google Research；Moab Arar 隶属于 Tel Aviv University，工作在其任职 Google Research 期间完成；Shlomi Fruchter 隶属于 Google DeepMind。选择首个列出的组织 Google Research。标志是来自 <https://github.com/google-research> 的官方 google-research 组织头像。
-
-### DIAMOND — 用于世界建模的扩散模型
-
-项目页面列明共同贡献的第一作者 Eloi Alonso（University of Geneva）和 Adam Jelley（University of Edinburgh），Microsoft Research 也参与其中。选择第一作者的首个机构 Geneva。SVG 来自大学官方首页，由主智能体提供/核实。
-
-### GameFactory
-
-官方仓库列明第一作者 Jiwen Yu 和 Yiran Qin 隶属于 The University of Hong Kong（机构 1）；Kuaishou Technology 是机构 2，也是实习接收单位。选择 HKU，而非通用 Kling 标志。图标来自 HKU 官方首页，由主智能体提供/核实。
-
-### Oasis：Transformer 中的宇宙
-
-Oasis 官方页面署名 Decart 和 Etched，并特别注明 Decart 的 AI 团队。选择模型团队所属公司 Decart，同时确认 Etched 的贡献。标志是 <https://decart.ai/> HTML 中明确标为 Decart 图形标志的页脚图片。
-
-### World Labs Atlas
-
-Atlas 由 World Labs 发布。使用其官方网站链接的 World Labs 品牌标识。
+Steam 字标取自 Valve 官方商店页面，标识本指南介绍的游戏分发平台。

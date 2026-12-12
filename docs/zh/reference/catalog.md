@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **143 项资源**，涵盖引擎、资产、编码智能体、制作和研究。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **376 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.github.io/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -10,7 +10,7 @@
 - [游戏案例：可玩版本与创作者来源](https://openenvision.github.io/GameMap/zh/examples/)
 - [编程智能体：技能、引擎桥接与评估](../ecosystem/agents.md)
 - [测试资源库：游戏、AI 环境、资产、绑定与动作数据](testing-library.md)
-- [贡献与数据维护](../contributing.md) · [结构化 JSON](../../../data/resources.json)
+- [结构化 JSON](../../../data/resources.json)
 
 ## 如何阅读这份地图
 
@@ -19,38 +19,76 @@
 | 模型 / 编程智能体 / 执行框架 | 推理、代码修改与工具执行    | 实际工具、运行时反馈与支持的任务         |
 | 技能 / MCP / CLI    | 领域知识与引擎编辑       | 真实的 SKILL.md 文件、协议与编辑器操作 |
 | 框架 / 工具           | 组织生成过程或完成制作任务   | 输入、输出、项目格式与发布状态          |
-| 基准测试              | 可重复的开发评测        | 任务、评分脚本、环境与版本            |
-| 论文 / 世界模型         | 可执行状态、神经模拟或混合渲染 | 世界表示、动作接口、长期一致性与公开可用性    |
+| 指南 / 示例工程         | 学习一项具体的制作流程    | 支持版本、可编辑文件、设置与许可       |
 
-**举例。** 要换一个带骨骼的角色，先查源文件格式、附带的贴图和动作，以及引擎能否打开导出资产。先展开候选条目的详情看交付项，再试演示。研究游戏智能体时，则先看动作接口和公开的评估产物。世界模型录像能展示渲染器收到特定输入后的结果，场景能否编辑、游戏状态能否读取还要另查。
+**举例。** 要换一个带骨骼的角色，先查源文件格式、附带的贴图和动作，以及引擎能否打开导出资产。展开资源详情，查看文件格式和官方说明。复用示例工程的内容前，先核对它要求的引擎版本和许可。
 
 ## 目录
 
-- [1. 代理与引擎连接](#agents) — 21 项资源
-- [2. 引擎与渲染](#engines) — 14 项资源
-- [3. 2D 美术与精灵](#2d) — 7 项资源
-- [4. 3D 资产与动画](#3d) — 18 项资源
-- [5. 音频与配音](#audio) — 15 项资源
-- [6. 游戏生成与设计](#production) — 19 项资源
-- [7. 运行时 AI 与 NPC](#runtime) — 3 项资源
-- [8. 测试与质量验证](#testing) — 18 项资源
-- [9. 发行与发布](#publishing) — 8 项资源
-- [10. 世界模型](#world) — 20 项资源
+- [1. 编程智能体](#agents) — 26 项资源
+- [2. 引擎与创作工具 MCP](#engine-mcp) — 14 项资源
+- [3. 引擎与渲染](#engines) — 101 项资源
+- [4. 2D 美术与精灵](#2d) — 39 项资源
+- [5. 3D 资产与动画](#3d) — 50 项资源
+- [6. 音频与配音](#audio) — 39 项资源
+- [7. 游戏生成与设计](#production) — 80 项资源
+- [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
 
-## 代理与引擎连接
+## 编程智能体
 
-### 代理
+### 编程模型
+
+| 资源 | 用途与范围 | 所属集合 | 阶段 |
+| --- | --- | --- | --- |
+| [GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol) | 用 OpenAI 的模型把玩法规则写成可试玩的脚本。 | 工具与平台 | 代码开发 / 测试验证 |
+| [Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5) | 沿着现有游戏脚本定位问题，审查具体的修复改动。 | 工具与平台 | 代码开发 / 测试验证 |
+| [Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) | 用 WebGL 制作 3D 网页游戏原型，编写地形着色器和运动逻辑。 | 工具与平台 | 代码开发 / 测试验证 |
+
+<details>
+<summary>输入、输出、局限与延伸阅读</summary>
+
+**[GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol)**
+
+可以先做一个有冷却时间的冲刺动作。把移动脚本和预期行为交给模型，请它补上输入处理，再写一个连续按键的测试。
+
+标签: `OpenAI` · `Gameplay scripting` · `Prototyping`. 资料审阅日期: 2026-12-03.
+
+**[Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5)**
+
+把复现步骤和相关脚本交给 Sonnet。例如，拾取一枚金币却加了两次分时，可以让它追踪碰撞回调，并为这个问题设计回归测试。
+
+标签: `Anthropic` · `Debugging` · `Code review`. 资料审阅日期: 2026-12-03.
+
+**[Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)**
+
+Google 在演示中用 Antigravity 里的 Neon 读取真实海拔数据，制作了第一人称滑雪模拟器，包含自定义着色器、滑雪物理和空间音效。做小型原型时，可以先尝试地形渲染和下坡移动。
+
+标签: `Google DeepMind` · `WebGL` · `Shaders`. 资料审阅日期: 2026-12-03.
+
+</details>
+
+### 智能体
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
 | [OpenAI Codex](https://learn.chatgpt.com/docs/codex/cli) | 在本地仓库中阅读与修改文件、执行命令、审查代码的通用编程代理。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 / 发布 |
 | [Claude Code](https://code.claude.com/docs/en/overview) | 支持读取项目、修改代码、调用工具，以及技能包、Hooks 和 MCP 的终端与 IDE 编程代理。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 / 发布 |
-| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | Google 开源的终端编程代理，提供文件访问、Shell 工具、扩展和 MCP 支持。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | Google 开源终端代理，面向已有的 Gemini Code Assist 用户及仍受支持的旧版付费 API 或 Vertex 凭据。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
 | [OpenCode](https://opencode.ai/docs/) | 支持多种模型服务、Plan / Build 模式和项目指令的开源编程代理。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
 | [Cline](https://github.com/cline/cline) | 支持多模型、Plan / Act 模式、项目规则和 MCP 的开源编程代理。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
 | [Aider](https://github.com/Aider-AI/aider) | 围绕仓库地图、Git 改动、静态检查和测试反馈组织工作的终端 AI 配对编程工具。 | 工具与平台 | 代码开发 / 测试验证 |
+| [Google Antigravity](https://antigravity.google/docs/getting-started?tab=cli) | 在 agy 终端、桌面应用或编辑器扩展中使用 Google 的编程代理。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [Qoder](https://qoder.com/) | 在 Qoder IDE、JetBrains 插件或终端里，让代理结合整个仓库编写代码。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [TRAE · TraeCode](https://www.trae.ai/ide/) | 在 TRAE IDE 里边读边改代码，也可以把完整功能交给 SOLO 代理。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [Kiro](https://kiro.dev/) | 让 Kiro 把功能构想整理为需求、设计和任务清单，再开始写代码。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [Qwen Code](https://github.com/QwenLM/qwen-code) | 用开源的 Qwen Code 从终端或编辑器打开游戏仓库，阅读和修改代码。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [Kilo Code](https://github.com/Kilo-Org/kilocode) | 在 VS Code、JetBrains 或终端中使用 Kilo Code，可在同一任务中切换模型。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [goose](https://github.com/aaif-goose/goose) | 在桌面应用或终端中用同一款开源代理编写代码、运行测试。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [JetBrains Junie](https://junie.jetbrains.com/) | 在 JetBrains IDE 里使用 Junie，请它借助编辑器的代码检查验证改动。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [Devin Desktop](https://devin.ai/desktop) | Windsurf 的后续产品，内置代码编辑器，并提供 Devin Local 本地编程代理。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [Replit Agent](https://replit.com/products/agent) | 在 Replit 托管的项目里制作网页游戏，并在浏览器中预览。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
 | [Cursor](https://cursor.com/docs/agent/overview) | 在 Cursor 编辑器中让智能体查找游戏代码、修改文件并运行本地构建或测试。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
 | [GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-agent-mode) | 在 IDE 代理模式下跨文件修改游戏代码，并用终端命令辅助验证。 | 工具与平台 | 代码开发 / 测试验证 |
 
@@ -61,37 +99,97 @@
 
 可作为游戏项目的代码迭代主循环：拆解玩法、维护脚本、运行构建并检查失败。连接引擎还需要命令行、编辑器桥接或 MCP 服务；编译通过后仍要检查游戏是否实际可玩。
 
-标签: `CLI` · `General-purpose agent` · `Code review` · `MCP` · `Skills`. 资料审阅日期: 2026-10-18. 延伸阅读: [官方游戏工作流](https://learn.chatgpt.com/use-cases/browser-games)
+标签: `Terminal` · `IDE` · `Desktop` · `Web` · `CLI` · `General-purpose agent` · `Code review` · `MCP` · `Skills`. 资料审阅日期: 2026-10-18. 延伸阅读: [官方游戏工作流](https://learn.chatgpt.com/use-cases/browser-games)
 
 **[Claude Code](https://code.claude.com/docs/en/overview)**
 
 可用于游戏脚本开发、架构迁移、构建排错，并通过社区 MCP 服务连接 Unity、Godot 或 UE。结合 CLAUDE.md、技能包和编辑器状态使用；单个 MCP 演示不能替代完整引擎流程的验证。
 
-标签: `CLI` · `General-purpose agent` · `MCP` · `Skills` · `Hooks`. 资料审阅日期: 2026-10-18. 延伸阅读: [官方仓库与示例](https://github.com/anthropics/claude-code)
+标签: `Terminal` · `IDE` · `Desktop` · `Web` · `CLI` · `General-purpose agent` · `MCP` · `Skills` · `Hooks`. 资料审阅日期: 2026-10-18. 延伸阅读: [官方仓库与示例](https://github.com/anthropics/claude-code)
 
 **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**
 
-可帮助理解游戏项目、编辑脚本，并通过 MCP 操作编辑器。官方 README 说明，免费层和 Google One 用户自 2026-06-18 起迁移到 Antigravity CLI，且 Gemini CLI 并未针对最新 Gemini 模型优化。选择入口前应查阅对应账户的迁移说明。
+个人免费用户和 Google AI Pro、Ultra 订阅用户已于 2026 年 6 月 18 日迁移到 Antigravity CLI。这些账户新建游戏项目时应使用 agy；原 gemini 命令仍供符合条件的 Code Assist 组织及旧版付费凭据使用。
 
-标签: `CLI` · `Google` · `MCP` · `Open source` · `Migration guidance`. 资料审阅日期: 2026-10-18. 延伸阅读: [官方文档](https://geminicli.com/docs/)
+标签: `Terminal` · `CLI` · `Google` · `MCP` · `Open source` · `Migration guidance`. 资料审阅日期: 2026-12-03. 延伸阅读: [官方文档](https://geminicli.com/docs/) · [Migration to Antigravity CLI](https://antigravity.google/docs/cli/gcli-migration/)
 
 **[OpenCode](https://opencode.ai/docs/)**
 
 适合独立选择模型与服务来规划和修改游戏项目。应明确固定 V1 或 V2：V2 迁移指南记录了不兼容的插件与服务端 API、默认允许访问外部目录，以及接受 LSP 配置却不运行 LSP 或返回诊断等差异。按所选版本检查权限、MCP 集成和编译测试反馈；编辑器与玩法观察仍需要其他工具。
 
-标签: `CLI` · `Multiple models` · `Plan / Build` · `Open source` · `AGENTS.md`. 资料审阅日期: 2026-10-18. 延伸阅读: [源码](https://github.com/anomalyco/opencode) · [V1 到 V2 的迁移边界](https://opencode.ai/v2/docs/migrate-v1/)
+标签: `Terminal` · `Desktop` · `CLI` · `Multiple models` · `Plan / Build` · `Open source` · `AGENTS.md`. 资料审阅日期: 2026-10-18. 延伸阅读: [源码](https://github.com/anomalyco/opencode) · [V1 到 V2 的迁移边界](https://opencode.ai/v2/docs/migrate-v1/)
 
 **[Cline](https://github.com/cline/cline)**
 
 可在 IDE 或 CLI 中审查、修改游戏代码，把构建输出和 MCP 编辑器工具接入反馈循环。用 .clinerules 和技能包记录引擎约定，具体编辑器操作能力取决于桥接服务。
 
-标签: `IDE` · `CLI` · `Multiple models` · `MCP` · `Plan / Act`. 资料审阅日期: 2026-10-18. 延伸阅读: [文档](https://docs.cline.bot/)
+标签: `Terminal` · `IDE` · `Desktop` · `CLI` · `Multiple models` · `MCP` · `Plan / Act`. 资料审阅日期: 2026-10-18. 延伸阅读: [文档](https://docs.cline.bot/)
 
 **[Aider](https://github.com/Aider-AI/aider)**
 
 适合已有游戏项目的跨文件修改、重构和可测试逻辑开发，支持包括 DeepSeek 在内的模型。搭配视觉模型时可接收用户提供的截图；代码编辑流程不会直接操控 Unity、UE 或 Blender 编辑器，自动截图和游戏交互需要另外接入。
 
-标签: `CLI` · `Git` · `Repository map` · `Multiple models` · `Refactoring`. 资料审阅日期: 2026-10-19. 延伸阅读: [用户文档](https://aider.chat/docs/) · [截图与图像输入](https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/docs/usage/images-urls.md#L11-L27)
+标签: `Terminal` · `CLI` · `Git` · `Repository map` · `Multiple models` · `Refactoring`. 资料审阅日期: 2026-10-19. 延伸阅读: [用户文档](https://aider.chat/docs/) · [截图与图像输入](https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/docs/usage/images-urls.md#L11-L27)
+
+**[Google Antigravity](https://antigravity.google/docs/getting-started?tab=cli)**
+
+用 agy 打开游戏仓库，可以修改脚本并运行构建。原 Gemini CLI 用户可按 Google 的迁移指南转移项目规则、技能和 MCP 服务器配置。也可以通过网页控制台操作本机正在运行的桌面或终端会话。
+
+标签: `Terminal` · `IDE` · `Desktop` · `MCP` · `Web`. 资料审阅日期: 2026-12-03. 延伸阅读: [Gemini CLI migration guide](https://antigravity.google/docs/cli/gcli-migration/) · [Web remote control](https://antigravity.google/docs/remote-control/)
+
+**[Qoder](https://qoder.com/)**
+
+可以请它沿着已有游戏项目追踪玩家输入如何传到角色控制器。Qoder 的 MCP 设置支持选择工具并确认调用，官网也提供中国版产品入口。
+
+标签: `IDE` · `Terminal` · `Desktop` · `MCP`. 资料审阅日期: 2026-12-03. 延伸阅读: [MCP configuration](https://docs.qoder.com/user-guide/chat/model-context-protocol) · [Qoder China](https://qoder.cn/)
+
+**[TRAE · TraeCode](https://www.trae.ai/ide/)**
+
+微调移动脚本时，可以在 IDE 模式中逐项查看修改。要实现一项较大的功能，可以提供项目上下文，请 SOLO 先规划再制作初版。官网另提供网页工作区。
+
+标签: `IDE` · `Web` · `SOLO`. 资料审阅日期: 2026-12-03.
+
+**[Kiro](https://kiro.dev/)**
+
+例如制作存档系统时，可以先写清重启后要保留哪些状态、旧存档怎样读取。Kiro 会把这些要求整理为可审阅的规格，再按任务实现。
+
+标签: `IDE` · `Terminal` · `Web` · `Specifications`. 资料审阅日期: 2026-12-03. 延伸阅读: [Spec-driven development](https://kiro.dev/docs/specs/)
+
+**[Qwen Code](https://github.com/QwenLM/qwen-code)**
+
+交互模式适合梳理不熟悉的玩法代码，无头模式可接入自动检查。项目还提供桌面客户端和实验性网页界面，可使用受支持的订阅或模型服务密钥。
+
+标签: `Terminal` · `IDE` · `Desktop` · `Web` · `Open source`. 资料审阅日期: 2026-12-03. 延伸阅读: [文档](https://qwenlm.github.io/qwen-code-docs/en/)
+
+**[Kilo Code](https://github.com/Kilo-Org/kilocode)**
+
+例如给敌人增加一套行为，可以在同一会话里先设计状态，再实现状态切换，最后在编辑器中检查改动。
+
+标签: `IDE` · `Terminal` · `Multiple models` · `Open source`. 资料审阅日期: 2026-12-03. 延伸阅读: [Product website](https://kilo.ai/)
+
+**[goose](https://github.com/aaif-goose/goose)**
+
+选好模型服务后，可以跟随项目的井字棋教程做出第一个小游戏。goose 通过 MCP 加载扩展，能把游戏项目的专用工具接入现有的文件和命令工具。
+
+标签: `Desktop` · `Terminal` · `MCP` · `Open source`. 资料审阅日期: 2026-12-03. 延伸阅读: [Quickstart](https://github.com/aaif-goose/goose/blob/main/documentation/docs/quickstart.md)
+
+**[JetBrains Junie](https://junie.jetbrains.com/)**
+
+可在 Air 中让 Junie 沿游戏脚本排查调用错误，查看检查结果，并逐行审阅修复。Junie 也提供终端入口。
+
+标签: `IDE` · `Terminal` · `Code review`. 资料审阅日期: 2026-12-03.
+
+**[Devin Desktop](https://devin.ai/desktop)**
+
+打开游戏仓库，在独立工作树里试改角色控制器，然后审阅差异并在本机运行游戏。原 Cascade 代理已停用，新本地会话使用 Devin Local。
+
+标签: `IDE` · `Desktop` · `Windsurf` · `Cascade`. 资料审阅日期: 2026-12-03. 延伸阅读: [Devin Local](https://docs.devin.ai/desktop/devin-local/overview) · [Cascade migration status](https://docs.devin.ai/desktop/cascade)
+
+**[Replit Agent](https://replit.com/products/agent)**
+
+说明游戏规则，请 Agent 制作可玩的第一关，在项目预览中试玩后继续调整。代码在 Replit 托管工作区运行，本地 Unity 或 Unreal 编辑器需要另外接入。
+
+标签: `Web` · `Hosted workspace` · `Prototyping`. 资料审阅日期: 2026-12-03. 延伸阅读: [Agent documentation](https://docs.replit.com/features/agent/overview)
 
 **[Cursor](https://cursor.com/docs/agent/overview)**
 
@@ -103,38 +201,7 @@
 
 Copilot 能生成代码改动、建议终端命令，并根据错误继续调整。请用本地引擎或构建工具验证脚本、场景和玩法。可用功能取决于 IDE、用量额度和管理员策略。
 
-标签: `Coding agent` · `VS Code` · `IDE` · `MCP`. 资料审阅日期: 2026-11-26. 延伸阅读: [GitHub Copilot 套餐与可用功能](https://docs.github.com/en/copilot/get-started/plans) · [Copilot 的 IDE 集成](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide)
-
-</details>
-
-### 框架
-
-| 资源 | 用途与范围 | 所属集合 | 阶段 |
-| --- | --- | --- | --- |
-| [OpenHands Software Agent SDK](https://github.com/OpenHands/software-agent-sdk) | 为代理、工具、对话、工作区和服务端接口提供可编程开发框架。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
-| [Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview) | 在 Python 或 TypeScript 应用中嵌入 Claude Code 的工具循环、权限、会话与扩展。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
-| [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | 便于修改和检查执行轨迹的最小 Shell 编程代理研究基线。 | 研究与基准 | 代码开发 / 测试验证 |
-
-<details>
-<summary>输入、输出、局限与延伸阅读</summary>
-
-**[OpenHands Software Agent SDK](https://github.com/OpenHands/software-agent-sdk)**
-
-可把构建、场景检查和测试封装成代理工具。Python SDK 支持本地与远程工作区；所检查的 TypeScript 客户端仍为 alpha，仅支持通过 Agent Server 进行远程对话。固定客户端与服务端版本，避免假设接口一致；游戏专用工具和验收检查需要自行提供。
-
-标签: `SDK` · `Python` · `TypeScript` · `Workspaces` · `Reproducible experiments`. 资料审阅日期: 2026-10-19. 延伸阅读: [SDK 文档](https://docs.openhands.dev/sdk) · [TypeScript 客户端的范围与稳定性](https://github.com/OpenHands/software-agent-sdk/blob/3f3294581ebf40f3bbe5b96aec1d28b7fec96226/clients/typescript/README.md#L1-L19)
-
-**[Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview)**
-
-在自主管理的进程中运行 Claude Code 二进制与工具循环，通过 Python 或 TypeScript API 配置权限、会话、Hooks 和 MCP。可用于游戏修复与验证服务，但领域工具、评分规则及运行环境需要另外提供。它不同于直接调用模型的 Client SDK；官方概览还规定了 Anthropic 商业条款和独立认证条件。
-
-标签: `SDK` · `Python` · `TypeScript` · `MCP` · `Hooks`. 资料审阅日期: 2026-10-18.
-
-**[mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent)**
-
-可研究模型、提示词和环境对游戏代码生成与修复的影响，也可封装无头引擎命令。最小循环在独立子进程中执行命令，而非持久 Shell，因此每次命令或脚本都要携带工作目录及环境配置。它面向通用软件工程，玩法、视觉和物理需要额外验证。
-
-标签: `Research baseline` · `Shell` · `Harness` · `Traces` · `Open source`. 资料审阅日期: 2026-10-18. 延伸阅读: [前身：SWE-agent](https://github.com/SWE-agent/SWE-agent)
+标签: `IDE` · `Terminal` · `Desktop` · `Web` · `Coding agent` · `VS Code` · `MCP`. 资料审阅日期: 2026-11-26. 延伸阅读: [GitHub Copilot 套餐与可用功能](https://docs.github.com/en/copilot/get-started/plans) · [Copilot 的 IDE 集成](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide) · [Product overview](https://github.com/features/copilot)
 
 </details>
 
@@ -191,11 +258,6 @@ Copilot 能生成代码改动、建议终端命令，并根据错误继续调整
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
 | [OpenHands · Agent Canvas](https://github.com/OpenHands/OpenHands) | 管理本地、远程和云端代理环境的开源开发控制台。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 / 发布 |
-| [MCP for Unity](https://github.com/CoplayDev/unity-mcp) | 将通用编程代理连接到 Unity Editor 的社区 MCP 桥接。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
-| [Godot MCP · Coding-Solo](https://github.com/Coding-Solo/godot-mcp) | 支持启动 Godot、运行项目、读取日志及基础场景操作的社区 MCP 服务。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
-| [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) | 让代理进行建模、材质设置、Python 执行和视觉反馈的 Blender 插件与 MCP 服务。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 测试验证 |
-| [Unreal MCP · chongdashu](https://github.com/chongdashu/unreal-mcp) | 用 Python MCP 服务和 UE C++ 插件连接代理与 Actor、Blueprint、视口控制的社区项目。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
-| [MCP Unity Editor](https://github.com/CoderGamester/mcp-unity) | 用于查询、编辑和测试 Unity 项目的社区 MCP 桥接。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -206,35 +268,117 @@ Copilot 能生成代码改动、建议终端命令，并根据错误继续调整
 
 标签: `Agent Canvas` · `Environments` · `Multi-agent` · `Open source` · `Orchestration`. 资料审阅日期: 2026-10-18. 延伸阅读: [核心 SDK](https://github.com/OpenHands/software-agent-sdk)
 
+</details>
+
+<a id="engine-mcp"></a>
+
+## 引擎与创作工具 MCP
+
+### MCP 服务
+
+| 资源 | 用途与范围 | 所属集合 | 阶段 |
+| --- | --- | --- | --- |
+| [Unity CLI MCP](https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli) | 通过 Unity CLI 和项目里的 Pipeline 包，将编程代理连接到正在运行的 Unity 编辑器。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Unreal Editor MCP](https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor) | 通过 Epic 内置的编辑器工具创建 Actor、编写蓝图并编辑材质。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Roblox Studio MCP](https://create.roblox.com/docs/studio/mcp) | 查看体验的 DataModel、编辑 Luau 脚本，并在 Studio 的游玩模式下测试游戏。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Phaser Editor MCP](https://www.phaser.io/oss/docs/phaser-editor/ai/mcp-server) | 在运行中的场景编辑器里创建 Phaser 场景、摆放精灵并编辑瓦片地图。 | 工具与平台 | 美术资产 / 场景 |
+| [Cocos Creator MCP](https://github.com/harady/cocos-creator-mcp) | 检查场景树、修改组件属性，再在 Cocos Creator 中预览。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 测试验证 |
+| [Defold MCP](https://github.com/zrnge/defold-mcp) | 编辑集合和 GUI 节点，构建并运行 Defold 游戏，再查看运行输出。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [GMS MCP](https://github.com/Ampersand-Game-Studios/gms-mcp) | 在房间中放置实例、编辑对象事件，并用 Igor 构建或运行 GameMaker 项目。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [MCP for Unity](https://github.com/CoplayDev/unity-mcp) | 在 Unity 编辑器里创建游戏对象、修改 C# 脚本并运行测试。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
+| [Godot MCP · Coding-Solo](https://github.com/Coding-Solo/godot-mcp) | 向场景添加节点，运行项目并查看 Godot 的调试输出。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Unreal MCP · chongdashu](https://github.com/chongdashu/unreal-mcp) | 在关卡中放置 Actor、连接蓝图节点并编译蓝图。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [MCP Unity Editor](https://github.com/CoderGamester/mcp-unity) | 检查 Unity 场景、修改游戏对象与预制体，再通过 Unity Test Runner 测试改动。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [GDevelop MCP](https://wiki.gdevelop.io/gdevelop5/interface/ai/mcp/) | 在 GDevelop 桌面编辑器中创建场景、放置实例、添加事件逻辑并运行玩法测试。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
+| [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) | 让代理进行建模、材质设置、Python 执行和视觉反馈的 Blender 插件与 MCP 服务。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 测试验证 |
+| [PlayCanvas Editor MCP Server](https://developer.playcanvas.com/user-manual/editor/mcp-server/) | 把 AI 编程助手接入 PlayCanvas Editor，编辑场景并检查游戏运行结果。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+
+<details>
+<summary>输入、输出、局限与延伸阅读</summary>
+
+**[Unity CLI MCP](https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli)**
+
+Unity CLI 内置 unity mcp 服务。在 Unity 6.0 LTS 或更新版本的项目中安装 Pipeline 包，用编辑器打开项目，再通过 CLI 配置 MCP 客户端。它接替了旧版 Unity AI Assistant 包提供的服务。
+
+标签: `Official` · `Unity` · `MCP` · `Unity Pipeline` · `Editor automation`. 资料审阅日期: 2026-12-03.
+
+**[Unreal Editor MCP](https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor)**
+
+在虚幻引擎 5.9 中，Epic 将 Unreal MCP 列为实验性插件。在编辑器中启用插件并选择工具集后，客户端可以操作当前关卡、查看编辑器状态，并运行已提供的自动化测试。
+
+标签: `Official` · `Unreal Engine` · `MCP` · `Blueprint` · `Experimental`. 资料审阅日期: 2026-12-03.
+
+**[Roblox Studio MCP](https://create.roblox.com/docs/studio/mcp)**
+
+Roblox Studio 自带此服务。在桌面编辑器中打开体验并启用 MCP 连接后，即可让外部客户端接入当前会话，检查实例并在已打开的体验中运行 Luau。
+
+标签: `Official` · `Roblox Studio` · `MCP` · `Luau` · `Playtesting`. 资料审阅日期: 2026-12-03.
+
+**[Phaser Editor MCP](https://www.phaser.io/oss/docs/phaser-editor/ai/mcp-server)**
+
+Phaser Editor v5 随附 Node.js MCP 服务，可在配置窗口中获取客户端需要的服务路径。场景和资产的改动由运行中的桌面编辑器处理，工具涵盖场景编辑器和资源包编辑器。
+
+标签: `Official` · `Phaser` · `MCP` · `Tilemaps` · `Scene Editor`. 资料审阅日期: 2026-12-03.
+
+**[Cocos Creator MCP](https://github.com/harady/cocos-creator-mcp)**
+
+该社区扩展适用于 Cocos Creator 3.8 及更新版本。在项目中构建并启用扩展，启动编辑器中的服务后，即可连接 MCP 客户端。可操作场景节点、组件、预制体和资产，也可启动项目预览。
+
+标签: `Community` · `Cocos Creator` · `MCP` · `Scene graph` · `Prefabs`. 资料审阅日期: 2026-12-03.
+
+**[Defold MCP](https://github.com/zrnge/defold-mcp)**
+
+这个社区服务需要 Node.js 20 或更新版本，以及包含 game.project 的项目目录。它会修改本地资源，调用本机 Defold 完成构建和运行，并可显示资源依赖、构建问题和所启动进程的输出。
+
+标签: `Community` · `Defold` · `MCP` · `Lua` · `Build tools`. 资料审阅日期: 2026-12-03.
+
+**[GMS MCP](https://github.com/Ampersand-Game-Studios/gms-mcp)**
+
+该独立服务适用于 GameMaker 的 .yyp 项目，需要 Python 3.11 或更新版本。资源编辑直接作用于项目文件。构建和运行需要本地 GameMaker 运行时及目标平台权限；可选的游戏内桥接还能提供运行日志与截图。
+
+标签: `Community` · `GameMaker` · `MCP` · `GML` · `Igor`. 资料审阅日期: 2026-12-03.
+
 **[MCP for Unity](https://github.com/CoplayDev/unity-mcp)**
 
 提供场景、GameObject、C# 脚本、资产与测试等编辑器操作。安装说明要求 Unity 2021.3 LTS 或更新版本、Python 3.10+ 和 uv，这些是文档声明的要求。项目独立于 Unity Technologies；应固定桥接与编辑器版本，检查编译、截图和 PlayMode 测试。
 
-标签: `Unity` · `MCP` · `Editor bridge` · `Community project` · `C#`. 资料审阅日期: 2026-10-19. 延伸阅读: [安装与工具文档](https://coplaydev.github.io/unity-mcp/) · [固定版本的安装要求](https://github.com/CoplayDev/unity-mcp/blob/aa5fc638d623f56178d50329d9ad8c541a57fe66/website/docs/getting-started/install.md#L13-L17)
+标签: `Community` · `Unity` · `MCP` · `Editor bridge` · `C#`. 资料审阅日期: 2026-10-19. 延伸阅读: [安装与工具文档](https://coplaydev.github.io/unity-mcp/) · [固定版本的安装要求](https://github.com/CoplayDev/unity-mcp/blob/aa5fc638d623f56178d50329d9ad8c541a57fe66/website/docs/getting-started/install.md#L13-L17)
 
 **[Godot MCP · Coding-Solo](https://github.com/Coding-Solo/godot-mcp)**
 
 支持执行项目、采集调试输出、创建场景与节点、加载 Sprite2D 纹理及部分 3D MeshLibrary 操作，但不覆盖全部编辑器功能或视觉试玩。所检查版本只保留一个活动项目进程：启动新进程前发出 kill，却不等待旧进程退出；停止操作也仅发送请求。自然退出会清除 get_debug_output 使用的句柄，可靠的崩溃记录需另行归档日志。
 
-标签: `Godot` · `MCP` · `GDScript` · `Runtime logs` · `Scenes`. 资料审阅日期: 2026-10-18. 延伸阅读: [固定版本的实现与生命周期限制](https://github.com/Coding-Solo/godot-mcp/blob/1209744fad78f3998f98c7394fd0f6ef50da5281/src/index.ts#L1053-L1215)
-
-**[MCP for Blender](https://github.com/ahujasid/mcp-for-blender)**
-
-适合通过视口反馈制作 3D 游戏资产和场景原型。该社区桥接原名 blender-mcp，可在 Blender 内执行任意 Python，应仅用于可信任务并保留工程副本。文档区分默认的最小使用遥测与需主动开启的创作内容采集；DISABLE_TELEMETRY=true 可关闭两者。开启内容采集前检查数据条款，另行验证拓扑、比例、UV、碰撞和导出结果。
-
-标签: `Blender` · `MCP` · `Python` · `3D assets` · `Community project`. 资料审阅日期: 2026-10-19. 延伸阅读: [遥测默认设置与控制](https://github.com/ahujasid/mcp-for-blender/blob/25e1fe008fc523b1a947c6f3d28510a362a0f06e/README.md#L808-L842) · [选择加入的内容与数据条款](https://github.com/ahujasid/mcp-for-blender/blob/25e1fe008fc523b1a947c6f3d28510a362a0f06e/TERMS_AND_CONDITIONS.md)
+标签: `Community` · `Godot` · `MCP` · `GDScript` · `Runtime logs` · `Scenes`. 资料审阅日期: 2026-10-18. 延伸阅读: [固定版本的实现与生命周期限制](https://github.com/Coding-Solo/godot-mcp/blob/1209744fad78f3998f98c7394fd0f6ef50da5281/src/index.ts#L1053-L1215)
 
 **[Unreal MCP · chongdashu](https://github.com/chongdashu/unreal-mcp)**
 
 覆盖 Actor 变换、Blueprint 类与组件、部分节点图和编辑器相机操作。README 要求 Unreal Engine 5.5+、Python 3.12+，并提供 UE5.5 示例。作者将其标为实验项目，不建议用于生产；应固定版本并逐项核验支持的操作，后续版本兼容性需单独确认。
 
-标签: `Unreal Engine` · `MCP` · `Blueprint` · `Experimental` · `Editor bridge`. 资料审阅日期: 2026-10-18. 延伸阅读: [工具文档](https://github.com/chongdashu/unreal-mcp/tree/main/Docs)
+标签: `Community` · `Unreal Engine` · `MCP` · `Blueprint` · `Experimental` · `Editor bridge`. 资料审阅日期: 2026-10-18. 延伸阅读: [工具文档](https://github.com/chongdashu/unreal-mcp/tree/main/Docs)
 
 **[MCP Unity Editor](https://github.com/CoderGamester/mcp-unity)**
 
-向 MCP 客户端暴露场景、GameObject、组件、Prefab、日志和 Unity Test Runner 等操作。它不同于 Unity 官方插件。README 提醒，进入带域重载的 Play Mode 可能断开桥接，需检查安装版本、测试配置及实际结果；编辑器自动操作并不等于玩法正确。
+CoderGamester 的编辑器包声明最低版本为 Unity 2022.3，服务端需要 Node.js 18 或更新版本。客户端可访问场景对象、组件、预制体、日志和 Unity Test Runner。启用域重载时，进入游玩模式可能会断开连接。
 
-标签: `Unity` · `MCP` · `Editor automation` · `Community tool`. 资料审阅日期: 2026-10-18.
+标签: `Community` · `Unity` · `MCP` · `Editor automation`. 资料审阅日期: 2026-12-03. 延伸阅读: [Unity package manifest](https://github.com/CoderGamester/mcp-unity/blob/main/package.json)
+
+**[GDevelop MCP](https://wiki.gdevelop.io/gdevelop5/interface/ai/mcp/)**
+
+GDevelop 5 桌面编辑器内置该服务。在项目中允许 AI 代理连接，再从同一台电脑接入客户端，即可在编辑器中看到改动。生成事件和搜索资产需要登录在线服务。
+
+标签: `Official` · `GDevelop` · `Visual game editor` · `AI-assisted development` · `MCP`. 资料审阅日期: 2026-12-03. 延伸阅读: [引擎源码](https://github.com/4ian/GDevelop)
+
+**[MCP for Blender](https://github.com/ahujasid/mcp-for-blender)**
+
+适合通过视口反馈制作 3D 游戏资产和场景原型。该社区桥接原名 blender-mcp，可在 Blender 内执行任意 Python，应仅用于可信任务并保留工程副本。文档区分默认的最小使用遥测与需主动开启的创作内容采集；DISABLE_TELEMETRY=true 可关闭两者。开启内容采集前检查数据条款，另行验证拓扑、比例、UV、碰撞和导出结果。
+
+标签: `Community` · `Blender` · `MCP` · `Python` · `3D assets`. 资料审阅日期: 2026-10-19. 延伸阅读: [遥测默认设置与控制](https://github.com/ahujasid/mcp-for-blender/blob/25e1fe008fc523b1a947c6f3d28510a362a0f06e/README.md#L808-L842) · [选择加入的内容与数据条款](https://github.com/ahujasid/mcp-for-blender/blob/25e1fe008fc523b1a947c6f3d28510a362a0f06e/TERMS_AND_CONDITIONS.md)
+
+**[PlayCanvas Editor MCP Server](https://developer.playcanvas.com/user-manual/editor/mcp-server/)**
+
+在支持的客户端中启动官方本地 MCP 服务，然后从 PlayCanvas Editor 标签页连接。可以读取和修改场景实体、资产与脚本，并在视口或已启动的游戏中核对结果。连接使用当前编辑器会话和项目权限。官方文档提供 Codex、Claude Code、Claude Desktop 和 Cursor 的配置方法。
+
+标签: `Official` · `PlayCanvas` · `MCP` · `Editor automation` · `Runtime verification`. 资料审阅日期: 2026-12-10. 延伸阅读: [打开仓库](https://github.com/playcanvas/editor-mcp-server) · [已发布的 npm 包](https://www.npmjs.com/package/@playcanvas/editor-mcp-server)
 
 </details>
 
@@ -247,6 +391,10 @@ Copilot 能生成代码改动、建议终端命令，并根据错误继续调整
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
 | [React Three Fiber](https://r3f.docs.pmnd.rs/getting-started/introduction) | Three.js 的 React 渲染器，以组件和声明式方式组织 3D 场景。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 |
+| [Babylon.js](https://www.babylonjs.com/) | 用摄像机、灯光和基于物理的材质，在浏览器中渲染可交互的 3D 场景。 | 工具与平台 | 代码开发 / 美术资产 / 场景 |
+| [PixiJS 2D](https://pixijs.com/2d) | 使用 GPU 渲染精灵、文字和矢量图形，在网页上绘制可交互的 2D 场景。 | 工具与平台 | 代码开发 / 美术资产 / 场景 |
+| [raylib](https://www.raylib.com/) | 用 C 编写 2D 或 3D 游戏循环，通过一个轻量库处理图形、输入与音频。 | 工具与平台 | 代码开发 / 场景 |
+| [LÖVE](https://love2d.org/) | 用 Lua 的加载、更新和绘制回调制作 2D 游戏。 | 工具与平台 | 代码开发 / 场景 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -257,22 +405,347 @@ Copilot 能生成代码改动、建议终端命令，并根据错误继续调整
 
 标签: `Three.js` · `React` · `R3F` · `pmndrs` · `Declarative scenes`. 资料审阅日期: 2026-10-18. 延伸阅读: [源码](https://github.com/pmndrs/react-three-fiber)
 
+**[Babylon.js](https://www.babylonjs.com/)**
+
+这一 JavaScript 和 TypeScript 渲染引擎支持 WebGL 与 WebGPU。可以载入 glTF 资产、添加动画，并在浏览器中检查场景。Playground 可直接运行和修改示例，节点材质编辑器可用于可视化编排着色器。
+
+标签: `Rendering engine` · `TypeScript` · `WebGL` · `WebGPU` · `glTF`. 资料审阅日期: 2026-12-03. 延伸阅读: [项目源码](https://github.com/BabylonJS/Babylon.js) · [Playground](https://playground.babylonjs.com/)
+
+**[PixiJS 2D](https://pixijs.com/2d)**
+
+PixiJS v8 用场景图组织显示对象。载入纹理后可通过帧循环驱动精灵动画，处理指针事件，并用 WebGL 或 WebGPU 应用滤镜。本条收录其 2D 渲染库。
+
+标签: `Rendering library` · `Sprites` · `WebGL` · `WebGPU`. 资料审阅日期: 2026-12-03. 延伸阅读: [项目源码](https://github.com/pixijs/pixijs)
+
+**[raylib](https://www.raylib.com/)**
+
+从代码创建窗口、读取输入并逐帧绘制。库中包含纹理、形状、摄像机、3D 模型、着色器和音频模块。官方示例按模块提供完整的可运行程序。
+
+标签: `Graphics library` · `C` · `Game loop` · `Native`. 资料审阅日期: 2026-12-03. 延伸阅读: [项目源码](https://github.com/raysan5/raylib) · [Runnable examples](https://www.raylib.com/examples.html)
+
+**[LÖVE](https://love2d.org/)**
+
+从 main.lua 开始，在相应回调中加载素材、更新玩法并逐帧绘制。框架提供 2D 图形、音频、输入和物理模块，支持 Windows、macOS、Linux、Android 与 iOS。
+
+标签: `Game framework` · `Lua` · `Game loop`. 资料审阅日期: 2026-12-03. 延伸阅读: [项目源码](https://github.com/love2d/love)
+
 </details>
 
 ### 文档
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
+| [Unreal Engine 5.9 · 官方文档](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-documentation) | 从 Epic 的 Unreal Engine 5.9 官方入口找到相应的指南和 API 参考。 | 指南与示例 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 |
 | [Three.js · Examples](https://threejs.org/examples/) | Three.js 官方可运行图形示例，提供对应 HTML 与 JavaScript 源码。 | 指南与示例 | 代码开发 / 美术资产 / 场景 / 测试验证 |
+| [Godot · GDScript 语言参考](https://docs.godotengine.org/en/4.7/tutorials/scripting/gdscript/gdscript_basics.html) | 查阅 Godot 场景脚本使用的语法。 | 指南与示例 | 代码开发 |
+| [Godot · C# 编辑器与工程配置](https://docs.godotengine.org/en/4.7/tutorials/scripting/c_sharp/c_sharp_basics.html) | 配置 Godot 的 .NET 版本，了解 C# 脚本如何加入工程。 | 指南与示例 | 代码开发 |
+| [Godot · 节点生命周期与处理顺序](https://docs.godotengine.org/en/4.7/classes/class_node.html) | 查清父节点和子节点何时进入场景树、就绪以及退出。 | 指南与示例 | 代码开发 |
+| [Godot · 资源、场景与共享数据](https://docs.godotengine.org/en/4.7/tutorials/scripting/resources.html) | 区分内嵌在场景中的数据和可供多个场景共享的外部资源。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Roblox · 脚本类型和存放位置](https://create.roblox.com/docs/scripting/locations) | 查阅服务端、客户端和共享 Luau 脚本应该放在哪里。 | 指南与示例 | 代码开发 / 场景 |
+| [GameMaker · 对象事件参考](https://manual.gamemaker.io/lts/en/The_Asset_Editors/Object_Properties/Object_Events.htm) | 查阅 GameMaker 何时触发 Create、Step、Draw、Clean Up 等对象事件。 | 指南与示例 | 代码开发 / 场景 |
+| [Defold · 集合、游戏对象和组件参考](https://defold.com/manuals/building-blocks/) | 了解 Defold 如何把编辑器资源组织为运行场景中的对象。 | 指南与示例 | 代码开发 / 场景 |
+| [GDevelop · 事件系统参考](https://wiki.gdevelop.io/gdevelop5/events/) | 查阅事件条件如何选择对象，以及动作怎样改变场景。 | 指南与示例 | 代码开发 / 场景 |
+| [Cocos Creator · 组件生命周期](https://docs.cocos.com/creator/3.8/manual/en/scripting/life-cycle-callbacks.html) | 查阅 Cocos Creator 何时执行初始化、每帧更新和清理。 | 指南与示例 | 代码开发 / 场景 |
+| [Cocos Creator 3.8.7 · 引擎功能示例工程](https://github.com/cocos/cocos-test-projects/tree/v3.8.7) | 打开官方可编辑工程，按场景逐项查看引擎功能。 | 指南与示例 | 代码开发 / 场景 |
+| [Phaser 4 · Scene API 参考](https://docs.phaser.io/api-documentation/class/scene) | 查阅场景生命周期、场景系统和可并行运行的界面层。 | 指南与示例 | 代码开发 / 场景 |
+| [Phaser 4 · Vite 示例工程](https://github.com/phaserjs/template-vite) | 下载 Phaser Studio 的可运行网页模板，包含场景、素材和构建脚本。 | 指南与示例 | 代码开发 / 场景 |
+| [Bevy 0.19 · ECS 参考](https://docs.rs/bevy/0.19.0/bevy/ecs/index.html) | 在 Bevy 版本化 API 中查找实体、组件、系统、查询和资源。 | 指南与示例 | 代码开发 / 场景 |
+| [MonoGame · 游戏循环参考](https://docs.monogame.net/articles/getting_to_know/whatis/game_loop/) | 了解固定与可变时间步，以及 MonoGame 何时调用 Update 和 Draw。 | 指南与示例 | 代码开发 / 场景 |
+| [raylib · API 速查表](https://www.raylib.com/cheatsheet/cheatsheet.html) | 快速查找输入、渲染、纹理、模型与声音接口。 | 指南与示例 | 代码开发 / 场景 |
+| [LÖVE · 工程配置参考](https://love2d.org/wiki/Config_Files) | 查阅 LÖVE 工程中的窗口、模块和应用标识配置。 | 指南与示例 | 代码开发 / 场景 |
+| [Ren’Py · 脚本语言基础](https://www.renpy.org/doc/html/language_basics.html) | 查阅脚本语句、缩进、字符串和标识符的语法规则。 | 指南与示例 | 代码开发 / 场景 |
+| [PuzzleScript · 规则与关卡文件结构](https://www.puzzlescript.net/Documentation/documentation.html) | 查阅 PuzzleScript 文件中的各部分，以及规则与胜利条件的定义方式。 | 指南与示例 | 代码开发 / 场景 |
+| [Three.js · 安装与附加模块](https://threejs.org/manual/pages/installation.html) | 查阅 Three.js 的加载方式，以及如何匹配核心库与附加模块版本。 | 指南与示例 | 代码开发 / 场景 |
+| [React Three Fiber · Canvas 参考](https://r3f.docs.pmnd.rs/api/canvas) | 查阅 Canvas 如何配置相机、渲染器、像素比和帧循环。 | 指南与示例 | 代码开发 / 场景 |
+| [React Three Fiber · Next.js 起步工程](https://github.com/pmndrs/react-three-next) | 下载 pmndrs 的完整模板，查看如何把 3D 画布放进 Next.js 应用。 | 指南与示例 | 代码开发 / 场景 |
+| [Babylon.js · Scene 类参考](https://doc.babylonjs.com/typedoc/classes/BABYLON.Scene) | 查阅场景中的相机、渲染列表、网格和资产管理 API。 | 指南与示例 | 代码开发 / 场景 |
+| [PixiJS · 场景图参考](https://pixijs.com/8.x/guides/concepts/scene-graph) | 查阅 PixiJS 容器中的变换、透明度、嵌套和渲染顺序如何叠加。 | 指南与示例 | 代码开发 / 场景 |
+| [PixiJS · Vite 与 TypeScript 起步工程](https://github.com/pixijs/create-pixi) | 获取带 PixiJS 入口、示例素材和构建配置的官方 Vite 模板。 | 指南与示例 | 代码开发 / 场景 |
+| [PlayCanvas · 官方使用手册](https://developer.playcanvas.com/user-manual/) | 查阅 PlayCanvas Engine 和 Editor 的官方手册，了解场景、脚本、渲染与网页发布。 | 指南与示例 | 代码开发 / 场景 / 测试验证 / 发布 |
+| [PlayCanvas · TypeScript 平台跳跃模板](https://developer.playcanvas.com/user-manual/getting-started/start-with-create-playcanvas/) | 生成可编辑的 Vite 与 TypeScript 平台跳跃模板，包含精灵、键盘输入和正交相机。 | 指南与示例 | 代码开发 / 场景 / 测试验证 |
+| [Construct 3 · 官方手册](https://www.construct.net/en/make-games/manuals/construct-3) | 在 Scirra 的官方手册中查阅 Construct 3 的布局、事件表、行为和编辑器功能。 | 指南与示例 | 代码开发 / 场景 / 测试验证 / 发布 |
+| [Unity · 编辑器手册与 C# 脚本参考](https://docs.unity.com/en-us/engine/6000.6/manual) | 在同一版本的 Unity 文档中，查找编辑器的操作流程及其对应的脚本 API。 | 指南与示例 | 需求规划 / 代码开发 / 场景 |
+| [Unity · 事件函数的执行顺序](https://docs.unity.com/en-us/engine/6000.6/manual/scripting/managing-update-order/execution-order) | 沿着生命周期图，查看脚本初始化、物理运算、玩法更新和镜头更新的先后顺序。 | 指南与示例 | 代码开发 / 测试验证 |
+| [Unity · 预制件变体](https://docs.unity.com/en-us/engine/6000.6/manual/working-with-gameobjects/prefabs/prefab-variants) | 用同一个基础预制件维护一组敌人或道具，再为变体覆盖组件或属性。 | 指南与示例 | 代码开发 / 场景 |
+| [Unity · 3D 碰撞层矩阵](https://docs.unity.com/en-us/engine/6000.6/manual/physics-section/physics-overview/collision-section/collision-detection/layer-based-collision) | 先决定哪些种类的 3D 对象可以发生碰撞，再编写玩法所需的回调。 | 指南与示例 | 代码开发 / 测试验证 |
+| [Unity · 阅读 CPU Profiler 帧数据](https://docs.unity.com/en-us/engine/6000.6/manual/analysis/profiler/visualizing-data/cpu/cpu) | 从一个慢帧出发，找到耗时所在的线程和调用。 | 指南与示例 | 代码开发 / 测试验证 |
+| [Unity · AR Foundation 增强现实示例工程](https://github.com/Unity-Technologies/arfoundation-samples/tree/6.3) | 构建增强现实示例应用，在支持的设备上分别检验平面检测和图像跟踪。 | 指南与示例 | 场景 / 代码开发 / 测试验证 |
+| [Unreal Engine · 游戏框架的类与职责](https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-framework-in-unreal-engine) | 查清角色由谁控制、比赛规则由谁执行，以及玩家状态存在哪里。 | 指南与示例 | 需求规划 / 代码开发 |
+| [Unreal Engine · Actor 的生命周期](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-actor-lifecycle) | 跟踪 Actor 从载入或生成，到初始化、运行和清理的全过程。 | 指南与示例 | 代码开发 / 测试验证 |
+| [Unreal Engine · 增强输入与映射上下文](https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine) | 让同一按键在玩家切换移动状态时触发不同动作。 | 指南与示例 | 代码开发 |
+| [Unreal Engine · 玩法技能系统](https://dev.epicgames.com/documentation/en-us/unreal-engine/understanding-the-unreal-engine-gameplay-ability-system) | 区分哪些技能系统对象保存属性、改变数值，以及决定技能能否发动。 | 指南与示例 | 需求规划 / 代码开发 |
+| [City Sample · 打开流送城市工程](https://dev.epicgames.com/documentation/en-us/unreal-engine/city-sample-project-unreal-engine-demonstration) | 在 Epic 城市演示的两张地图中研究世界流送、交通和人群系统如何协同运行。 | 指南与示例 | 场景 / 代码开发 / 测试验证 |
+| [Unity · 在游戏内重设按键](https://github.com/Unity-Technologies/InputSystem/tree/develop/Assets/Samples/RebindingUI) | 制作控制设置界面，让玩家在游戏运行时更换键盘或手柄绑定。 | 指南与示例 | 代码开发 / 测试验证 |
+| [Bevy · 切换游戏菜单状态](https://bevy.org/examples/games/game-menu/) | 把启动画面、设置页和游戏画面划分为不同状态，用 Bevy 资源在切换时保留设置。 | 指南与示例 | 代码开发 |
+| [Defold · 用集合代理切换关卡](https://defold.com/examples/collection/proxy/) | 用集合代理从菜单进入三个关卡之一，卸载当前关卡并返回菜单。 | 指南与示例 | 代码开发 / 场景 |
+| [Cocos Creator · 编排与重复节点移动](https://docs.cocos.com/creator/3.8/manual/en/tween/tween-example) | 让场景节点移动后折返，再把两个动作合成一组，按指定次数重复整段运动。 | 指南与示例 | 代码开发 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
+
+**[Unreal Engine 5.9 · 官方文档](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-documentation)**
+
+版本化入口可通往引擎安装、编程、美术、渲染和各平台文档；另附 Epic 开发者社区入口，便于查阅创作者教程与讨论。
+
+标签: `Unreal Engine 5.9` · `Documentation` · `API reference`. 资料审阅日期: 2026-12-03. 延伸阅读: [Epic 开发者社区](https://dev.epicgames.com/community/unreal-engine)
 
 **[Three.js · Examples](https://threejs.org/examples/)**
 
 为加载器、灯光、材质、动画和渲染技术提供最小参考，可改造成游戏场景。网站与 dev 分支持续变化，应让源码、addons 和运行时处于同一版本，避免混用示例。
 
 标签: `Three.js` · `Official examples` · `Materials` · `Loaders` · `Runnable source`. 资料审阅日期: 2026-10-18. 延伸阅读: [示例源码](https://github.com/mrdoob/three.js/tree/dev/examples)
+
+**[Godot · GDScript 语言参考](https://docs.godotengine.org/en/4.7/tutorials/scripting/gdscript/gdscript_basics.html)**
+
+Godot 4.7 参考手册涵盖声明、类型化集合、函数、信号和注解。可从文中的完整脚本入手，对照节点脚本里的成员变量、@onready 引用和方法分别如何工作。
+
+标签: `GDScript` · `Language reference` · `Static typing`. 资料审阅日期: 2026-12-03. 延伸阅读: [GDScript 静态类型](https://docs.godotengine.org/en/4.7/tutorials/scripting/gdscript/static_typing.html)
+
+**[Godot · C# 编辑器与工程配置](https://docs.godotengine.org/en/4.7/tutorials/scripting/c_sharp/c_sharp_basics.html)**
+
+4.7 手册列出 .NET 版编辑器和开发工具要求，介绍外部编辑器配置，以及首次绑定 C# 脚本时 Godot 生成的工程文件。将示例与 GDScript 对照时，可查阅构建流程和命名差异。
+
+标签: `C#` · `.NET` · `Editor setup`. 资料审阅日期: 2026-12-03. 延伸阅读: [C# 与 GDScript 的 API 差异](https://docs.godotengine.org/en/4.7/tutorials/scripting/c_sharp/c_sharp_differences.html)
+
+**[Godot · 节点生命周期与处理顺序](https://docs.godotengine.org/en/4.7/classes/class_node.html)**
+
+Godot 4.7 的 Node 参考按父子关系说明 _enter_tree()、_ready() 与 _exit_tree() 的调用顺序，也区分逐帧和固定物理步长的回调。可用来判断何时读取子节点，以及把移动逻辑放在哪里。
+
+标签: `Nodes` · `Scene tree` · `Lifecycle` · `Physics processing`. 资料审阅日期: 2026-12-03. 延伸阅读: [使用场景树](https://docs.godotengine.org/en/4.7/tutorials/scripting/scene_tree.html)
+
+**[Godot · 资源、场景与共享数据](https://docs.godotengine.org/en/4.7/tutorials/scripting/resources.html)**
+
+Godot 4.7 手册对照节点与资源、内嵌数据与外部文件，也区分加载资源和实例化 PackedScene。自定义 Resource 示例展示了如何在检查器中公开可编辑的数据字段。
+
+标签: `Resources` · `PackedScene` · `Inspector` · `Data assets`. 资料审阅日期: 2026-12-03. 延伸阅读: [Resource 类参考](https://docs.godotengine.org/en/4.7/classes/class_resource.html)
+
+**[Roblox · 脚本类型和存放位置](https://create.roblox.com/docs/scripting/locations)**
+
+Creator Hub 对照 Script、LocalScript 和 ModuleScript，并解释存放位置和 RunContext 如何决定执行端。可据此安排 Studio 中的入口脚本和共享模块。
+
+标签: `Roblox Studio` · `Luau` · `Script structure`. 资料审阅日期: 2026-12-03.
+
+**[GameMaker · 对象事件参考](https://manual.gamemaker.io/lts/en/The_Asset_Editors/Object_Properties/Object_Events.htm)**
+
+LTS 手册按触发条件整理对象事件，并说明其执行行为。可用来确定初始化、移动、绘制和资源回收分别应放在哪个事件。
+
+标签: `GameMaker` · `GML` · `Object events`. 资料审阅日期: 2026-12-03.
+
+**[Defold · 集合、游戏对象和组件参考](https://defold.com/manuals/building-blocks/)**
+
+手册介绍集合、游戏对象和组件的职责。结合说明区分资源模板和场景实例，并判断何时应把对象组织成一组集合。
+
+标签: `Defold` · `Collections` · `Project structure`. 资料审阅日期: 2026-12-03.
+
+**[GDevelop · 事件系统参考](https://wiki.gdevelop.io/gdevelop5/events/)**
+
+官方事件文档定义条件、动作、事件类型和子事件。需要让动作只作用于前置条件选中的实例时，可以用它核对逻辑。
+
+标签: `GDevelop` · `Events` · `Object selection`. 资料审阅日期: 2026-12-03.
+
+**[Cocos Creator · 组件生命周期](https://docs.cocos.com/creator/3.8/manual/en/scripting/life-cycle-callbacks.html)**
+
+Creator 3.8 手册说明 onLoad、start、update 和 onDestroy 等回调的顺序和作用。调整场景初始化或监听器解绑的位置时，可先核对生命周期图。
+
+标签: `Cocos Creator 3.8` · `TypeScript` · `Lifecycle`. 资料审阅日期: 2026-12-03.
+
+**[Cocos Creator 3.8.7 · 引擎功能示例工程](https://github.com/cocos/cocos-test-projects/tree/v3.8.7)**
+
+v3.8.7 分支包含 Creator 工程配置、脚本和资产。下载或克隆该分支并用相应版本的 Cocos Creator 打开，按场景分别检查引擎能力。
+
+标签: `Cocos Creator 3.8.7` · `Scenes` · `Editor project`. 资料审阅日期: 2026-12-03.
+
+**[Phaser 4 · Scene API 参考](https://docs.phaser.io/api-documentation/class/scene)**
+
+Phaser 4 API 说明场景回调及加载、渲染和输入子系统。可以据此把加载、玩法与界面拆给不同场景，并确定状态归属。
+
+标签: `Phaser 4` · `Scene API` · `JavaScript`. 资料审阅日期: 2026-12-03.
+
+**[Phaser 4 · Vite 示例工程](https://github.com/phaserjs/template-vite)**
+
+从 Phaser 4 官方模板仓库下载工程或使用模板。可在依赖清单核对 Phaser 和 Vite 版本，再按 README 使用开发与生产构建任务。示例场景和本地素材均可替换。
+
+标签: `Phaser 4` · `Vite` · `JavaScript` · `Browser games`. 资料审阅日期: 2026-12-03. 延伸阅读: [官方工程模板](https://phaser.io/oss/docs/phaser/getting-started/project-templates)
+
+**[Bevy 0.19 · ECS 参考](https://docs.rs/bevy/0.19.0/bevy/ecs/index.html)**
+
+0.19 版 Rust 文档说明 ECS 类型，以及系统如何通过查询访问组件数据和共享资源。阅读示例前，先确认文档版本与 Cargo 依赖一致。
+
+标签: `Bevy 0.19` · `Rust` · `ECS` · `Queries`. 资料审阅日期: 2026-12-03.
+
+**[MonoGame · 游戏循环参考](https://docs.monogame.net/articles/getting_to_know/whatis/game_loop/)**
+
+官方手册说明默认固定时间步、循环落后时的行为，以及切换到可变步进后应该如何在逻辑中使用经过时间。
+
+标签: `MonoGame` · `C#` · `Game loop`. 资料审阅日期: 2026-12-03.
+
+**[raylib · API 速查表](https://www.raylib.com/cheatsheet/cheatsheet.html)**
+
+维护方提供按模块分组的接口速查表。结合 raylib 示例核对哪些句柄需要加载和释放，以及哪些调用应放在帧循环中。
+
+标签: `raylib` · `C` · `API reference`. 资料审阅日期: 2026-12-03.
+
+**[LÖVE · 工程配置参考](https://love2d.org/wiki/Config_Files)**
+
+官方 Wiki 说明 conf.lua 以及 LÖVE 启动前会读取的配置。可在一处设置窗口尺寸、存档标识和所用模块。
+
+标签: `LÖVE` · `Lua` · `Configuration`. 资料审阅日期: 2026-12-03. 延伸阅读: [LÖVE 启动配置源码](https://github.com/love2d/love/blob/main/src/modules/love/boot.lua)
+
+**[Ren’Py · 脚本语言基础](https://www.renpy.org/doc/html/language_basics.html)**
+
+Ren’Py 手册说明脚本的写法与读取规则。编辑对话和分支时，可用它核对语句块、缩进与注释。
+
+标签: `Ren’Py` · `Visual novels` · `Script reference`. 资料审阅日期: 2026-12-03.
+
+**[PuzzleScript · 规则与关卡文件结构](https://www.puzzlescript.net/Documentation/documentation.html)**
+
+作者文档链接到对象、碰撞层、规则、胜利条件和关卡参考。可以对照编辑器了解一个完整的纯文本工程如何组成。
+
+标签: `PuzzleScript` · `Rules` · `Level design`. 资料审阅日期: 2026-12-03.
+
+**[Three.js · 安装与附加模块](https://threejs.org/manual/pages/installation.html)**
+
+官方手册对照 npm 工程与 CDN 导入映射两种方式，说明 OrbitControls、GLTFLoader 等模块的来源和本地服务的要求。
+
+标签: `Three.js` · `JavaScript` · `Modules` · `Web rendering`. 资料审阅日期: 2026-12-03.
+
+**[React Three Fiber · Canvas 参考](https://r3f.docs.pmnd.rs/api/canvas)**
+
+pmndrs 的参考文档列出 Canvas 属性与默认对象。将场景嵌入 React 应用时，可用来核对渲染器与交互事件相关配置。
+
+标签: `React Three Fiber` · `Canvas` · `Web rendering`. 资料审阅日期: 2026-12-03.
+
+**[React Three Fiber · Next.js 起步工程](https://github.com/pmndrs/react-three-next)**
+
+仓库包含路由、场景组件、配置和依赖清单。下载或克隆后检查其中指定的框架版本，再按 README 打开随附的场景。
+
+标签: `React Three Fiber` · `Next.js` · `Starter project`. 资料审阅日期: 2026-12-03.
+
+**[Babylon.js · Scene 类参考](https://doc.babylonjs.com/typedoc/classes/BABYLON.Scene)**
+
+官方 TypeDoc 列出 Scene 的公开方法和属性。连接场景与渲染循环，或查找归场景管理的对象时，可以与教程对照使用。
+
+标签: `Babylon.js` · `Scene API` · `TypeScript`. 资料审阅日期: 2026-12-03.
+
+**[PixiJS · 场景图参考](https://pixijs.com/8.x/guides/concepts/scene-graph)**
+
+PixiJS 8 指南说明父子对象的关系。可以据此分析子对象为什么跟随父节点，并决定游戏上方的 HUD 应该放到哪一层。
+
+标签: `PixiJS 8` · `Scene graph` · `2D rendering`. 资料审阅日期: 2026-12-03.
+
+**[PixiJS · Vite 与 TypeScript 起步工程](https://github.com/pixijs/create-pixi)**
+
+官方 create-pixi 将 Vite 与 TypeScript 样例生成到本地，包含构建脚本、入口和示例素材。选择 bundler-vite 模板，并在当前 README 中核对 Node.js 版本要求。
+
+标签: `PixiJS` · `Vite` · `TypeScript` · `Starter project`. 资料审阅日期: 2026-12-03. 延伸阅读: [PixiJS 快速入门](https://pixijs.com/8.x/guides/getting-started/quick-start)
+
+**[PlayCanvas · 官方使用手册](https://developer.playcanvas.com/user-manual/)**
+
+先从实体和组件章节了解场景结构，再按项目需要查阅脚本、物理、界面和发布。引擎 API 参考可用于核对类与方法。AI 开发章节说明了如何提供项目上下文，并在浏览器中验证修改。
+
+标签: `PlayCanvas` · `Official documentation` · `Scenes and components` · `Web export`. 资料审阅日期: 2026-12-10. 延伸阅读: [PlayCanvas API 参考](https://api.playcanvas.com/) · [官方 AI 开发指南](https://developer.playcanvas.com/user-manual/engine/developing-with-ai/)
+
+**[PlayCanvas · TypeScript 平台跳跃模板](https://developer.playcanvas.com/user-manual/getting-started/start-with-create-playcanvas/)**
+
+使用官方 create-playcanvas 脚手架，选择 Engine 格式和 Platformer 模板。生成的本地工程可用 Vite 运行，也可在自己的代码编辑器中修改。调整输入或精灵动画前，可先与官方实时预览对比。脚手架仓库采用 MIT 许可证。
+
+标签: `PlayCanvas` · `TypeScript` · `Vite` · `Starter project` · `Platformer`. 资料审阅日期: 2026-12-10. 延伸阅读: [试玩平台跳跃模板](https://playcanvas.github.io/create-playcanvas/engine/platformer/)
+
+**[Construct 3 · 官方手册](https://www.construct.net/en/make-games/manuals/construct-3)**
+
+先了解布局、对象与事件表如何关联，再查阅项目用到的行为或插件。工程保存文档说明了如何保存可编辑的 .c3p 文件，以及如何在编辑器里重新打开。
+
+标签: `Construct 3` · `Reference` · `Layouts` · `Event sheets` · `Behaviors`. 资料审阅日期: 2026-12-10. 延伸阅读: [保存与打开 .c3p 工程](https://www.construct.net/en/make-games/manuals/construct-3/overview/saving-projects)
+
+**[Unity · 编辑器手册与 C# 脚本参考](https://docs.unity.com/en-us/engine/6000.6/manual)**
+
+Unity 6.6 手册涵盖场景、组件、渲染、构建及支持的软件包。通过脚本参考可以查看类成员和方法签名，例如在手册中确认刚体配置，再核对移动脚本可以修改哪些 Rigidbody 属性。
+
+标签: `Unity` · `Editor manual` · `C#`. 资料审阅日期: 2026-12-03. 延伸阅读: [Unity 6.6 C# 脚本参考](https://docs.unity.com/en-us/engine/6000.6/script-reference)
+
+**[Unity · 事件函数的执行顺序](https://docs.unity.com/en-us/engine/6000.6/manual/scripting/managing-update-order/execution-order)**
+
+利用 Unity 6.6 的执行顺序图，决定 MonoBehaviour 应何时初始化状态、参与物理更新或跟随目标。在示例场景里记录 Awake、Start、FixedUpdate、Update 和 LateUpdate，比较物理步与渲染帧出现的频率。
+
+标签: `Unity` · `C#` · `Script lifecycle`. 资料审阅日期: 2026-12-03.
+
+**[Unity · 预制件变体](https://docs.unity.com/en-us/engine/6000.6/manual/working-with-gameobjects/prefabs/prefab-variants)**
+
+Unity 6.6 手册说明了变体继承哪些内容，以及哪些改动会被记录为覆盖。为一个道具建立变体，覆盖其一项属性，再在基础预制件上修改另一项属性。比较两个实例，并在应用修改前查看 Overrides 菜单。
+
+标签: `Unity` · `Prefabs` · `Scene authoring`. 资料审阅日期: 2026-12-03.
+
+**[Unity · 3D 碰撞层矩阵](https://docs.unity.com/en-us/engine/6000.6/manual/physics-section/physics-overview/collision-section/collision-detection/layer-based-collision)**
+
+在 Unity 6.6 的 3D Physics 项目设置中，启用或关闭一对层之间的碰撞。把移动的 Rigidbody 和墙分别放到这两层，更改矩阵中对应的一格，再重复相同的移动。二维物理有独立的设置。
+
+标签: `Unity` · `Collision filtering` · `3D physics`. 资料审阅日期: 2026-12-03.
+
+**[Unity · 阅读 CPU Profiler 帧数据](https://docs.unity.com/en-us/engine/6000.6/manual/analysis/profiler/visualizing-data/cpu/cpu)**
+
+在 Unity 6.6 的 CPU Usage 模块中选择已录制的一帧。先用 Timeline 查看主线程、渲染线程和工作线程各自在何时运行，再到 Hierarchy 对比总耗时、自身耗时和调用次数，从同一份记录定位具体的成本。
+
+标签: `Unity` · `CPU profiling` · `Frame time`. 资料审阅日期: 2026-12-03.
+
+**[Unity · AR Foundation 增强现实示例工程](https://github.com/Unity-Technologies/arfoundation-samples/tree/6.3)**
+
+克隆 6.3 分支；其 ProjectVersion.txt 记录的是 Unity 6000.3.1f1。选择适合设备的 ARCore 或 ARKit 提供程序，构建到兼容设备。Assets/Scenes 下的独立场景便于分别查看每项跟踪功能如何返回结果。
+
+标签: `Unity` · `Augmented reality` · `Plane detection`. 资料审阅日期: 2026-12-03.
+
+**[Unreal Engine · 游戏框架的类与职责](https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-framework-in-unreal-engine)**
+
+根据 Epic 的类关系说明判断一条规则或一份状态应存放在哪里。文档梳理 Game Instance 与 World 的生命周期、Pawn 与 Controller 的分工，以及 Game Mode、Game State 和 Player State 各自管理的内容。若某项数值要跨地图保留，可沿链接核对对应类的生命周期。
+
+标签: `Unreal Engine` · `Gameplay framework` · `Game Mode` · `Player State`. 资料审阅日期: 2026-12-03.
+
+**[Unreal Engine · Actor 的生命周期](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-actor-lifecycle)**
+
+流程图区分从地图载入、为编辑器试玩复制以及运行时生成的 Actor。从 PostLoad 或 PostActorCreated 开始，顺着初始化过程看到 BeginPlay，再找到销毁对象或切换关卡时的 EndPlay。这能解释某些回调为何只在一种创建路径中触发。
+
+标签: `Unreal Engine` · `Actor lifecycle` · `BeginPlay` · `EndPlay`. 资料审阅日期: 2026-12-03.
+
+**[Unreal Engine · 增强输入与映射上下文](https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine)**
+
+按 UE5 Enhanced Input 的说明查阅输入操作、映射上下文、修饰器和触发器。Epic 用步行、冲刺或驾驶说明同一按键怎样获得不同含义。文档还给出本地玩家子系统添加上下文的位置，以及映射冲突时优先级如何生效。
+
+标签: `Unreal Engine` · `Enhanced Input` · `Mapping contexts` · `Input actions`. 资料审阅日期: 2026-12-03.
+
+**[Unreal Engine · 玩法技能系统](https://dev.epicgames.com/documentation/en-us/unreal-engine/understanding-the-unreal-engine-gameplay-ability-system)**
+
+从 Actor 的技能系统组件出发，追踪一次技能的执行、资源消耗和冷却。文档解释属性集如何保存数值、Gameplay Effect 如何修改数值，以及玩法标签如何标记动作或限定触发条件。配套的配置文档说明了在工程里启用插件的方法。
+
+标签: `Unreal Engine` · `GAS` · `Gameplay Abilities` · `Gameplay Effects`. 资料审阅日期: 2026-12-03. 延伸阅读: [配置 Gameplay Ability System](https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-ability-system-for-unreal-engine)
+
+**[City Sample · 打开流送城市工程](https://dev.epicgames.com/documentation/en-us/unreal-engine/city-sample-project-unreal-engine-demonstration)**
+
+Epic 的 UE5 工程内含大小两张城市地图。先打开 Small_City_LVL，在编辑器里查看世界分区和 Mass 人群。Epic 的桌面推荐配置列有 64 GB 系统内存。用 Epic Games 账户在 Fab 将完整 City Sample 加入库，再从启动器创建与本机引擎版本匹配的工程。
+
+标签: `Unreal Engine` · `World Partition` · `Mass` · `Sample project`. 资料审阅日期: 2026-12-03. 延伸阅读: [在 Fab 获取工程](https://www.fab.com/listings/4898e707-7855-404b-af0e-a505ee690e68)
+
+**[Unity · 在游戏内重设按键](https://github.com/Unity-Technologies/InputSystem/tree/develop/Assets/Samples/RebindingUI)**
+
+从已安装的 Input System 包的 Samples 标签导入 Rebinding UI。查看 RebindActionUI 组件和预制件，开始重新绑定后按下新键，核对界面上的按键名称，再试着恢复原绑定。仓库还演示了手柄左右摇杆互换。
+
+标签: `Unity` · `Input remapping` · `Gamepad`. 资料审阅日期: 2026-12-03. 延伸阅读: [输入动作绑定手册](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.14/manual/ActionBindings.html)
+
+**[Bevy · 切换游戏菜单状态](https://bevy.org/examples/games/game-menu/)**
+
+在浏览器示例里更改显示质量或音量，再开始游戏。占位游戏画面会显示所选设置五秒，然后返回菜单。可以从 Rust 源码中的按钮交互一路追踪到状态切换，以及各个屏幕的创建和清理。
+
+标签: `Bevy` · `Rust` · `Game menus` · `State machines`. 资料审阅日期: 2026-12-03. 延伸阅读: [项目源码](https://github.com/bevyengine/bevy/blob/latest/examples/showcase/game_menu.rs)
+
+**[Defold · 用集合代理切换关卡](https://defold.com/examples/collection/proxy/)**
+
+将示例的 controller.script 与集合树对照阅读。菜单按钮向控制器发送关卡消息，控制器卸载当前集合，待下一个集合就绪后启用它。如果新界面出现但按钮没有反应，可顺着脚本检查输入焦点。
+
+标签: `Defold` · `Lua` · `Scene management`. 资料审阅日期: 2026-12-03. 延伸阅读: [集合代理手册](https://defold.com/manuals/collection-proxy/)
+
+**[Cocos Creator · 编排与重复节点移动](https://docs.cocos.com/creator/3.8/manual/en/tween/tween-example)**
+
+把 TypeScript 组件挂到节点上，参考手册中的 by、reverse、union 和 repeat 示例。为去程指定 ID，反向执行该动作，再把往返组合起来重复三次。按 ID 指定组合起点的写法需要 Creator 3.8.4 或更高版本。
+
+标签: `Cocos Creator` · `Tweens` · `TypeScript` · `Movement`. 资料审阅日期: 2026-12-03.
 
 </details>
 
@@ -285,8 +758,12 @@ Copilot 能生成代码改动、建议终端命令，并根据错误继续调整
 | [Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine) | 使用 C++、蓝图、渲染、动画、物理与打包流程创建交互项目的游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
 | [Three.js](https://github.com/mrdoob/three.js) | 面向浏览器的 JavaScript 3D 渲染库，提供场景、相机、材质和资源加载器。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
 | [Phaser](https://www.phaser.io/oss/docs/phaser/getting-started/installation) | 使用场景、动画、输入与碰撞系统构建 2D 浏览器游戏的 JavaScript 框架。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
+| [Cocos Creator](https://docs.cocos.com/creator/3.8/manual/en/) | 在可视化场景编辑器中制作 2D 或 3D 游戏，并给节点挂载 TypeScript 组件。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 发布 |
+| [Defold](https://defold.com/product/) | 在 Defold 编辑器中用 Lua 脚本、可复用的游戏对象和集合制作 2D 或 3D 游戏。 | 工具与平台 | 代码开发 / 场景 / 发布 |
+| [GDevelop](https://gdevelop.io/features) | 通过可视化事件系统组织对象行为和场景逻辑，制作 2D 与 3D 游戏。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 发布 |
+| [PlayCanvas](https://playcanvas.com/) | 使用支持 WebGPU 和 WebGL2 的引擎及协作式可视化编辑器制作网页游戏。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
+| [Construct 3](https://www.construct.net/en/make-games/games-editor) | 在浏览器里用可视化布局编辑器、事件表和可选的脚本制作并预览 2D 游戏。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
 | [FastNoise Lite](https://github.com/Auburn/FastNoiseLite) | 跨语言的便携噪声库，为程序化地形和材质提供基础输入。 | 工具与平台 | 代码开发 / 美术资产 |
-| [GDevelop AI & MCP](https://gdevelop.io/features) | 支持 2D 与 3D 的可视化游戏引擎，内置 AI 助手，并提供连接编程代理的官方 MCP 接口。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
 | [Bevy](https://bevy.org/) | 使用 Bevy 的实体组件系统、渲染器和插件，以 Rust 开发 2D 与 3D 游戏。 | 工具与平台 | 代码开发 / 场景 |
 | [GameMaker](https://gamemaker.io/en) | 用 GameMaker 的房间编辑器、GameMaker Language 和可视化脚本开发 2D 游戏。 | 工具与平台 | 代码开发 / 场景 / 发布 |
 | [Roblox Studio](https://create.roblox.com/docs/studio) | 在 Roblox Studio 中使用 Luau 脚本制作 3D 游戏，并用设备模拟功能试玩。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
@@ -324,17 +801,41 @@ Copilot 能生成代码改动、建议终端命令，并根据错误继续调整
 
 标签: `Phaser` · `2D` · `JavaScript` · `Browser games` · `Arcade Physics`. 资料审阅日期: 2026-11-26. 延伸阅读: [框架源码](https://github.com/phaserjs/phaser) · [官方文档](https://docs.phaser.io/) · [Phaser 3 官方教程](https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game) · [从 Phaser 3 迁移到 Phaser 4 的指南](https://phaser.io/news/2026/04/migrating-from-phaser-3-to-phaser-4-what-you-need-to-know)
 
+**[Cocos Creator](https://docs.cocos.com/creator/3.8/manual/en/)**
+
+用节点、组件和预制体搭建关卡。2D 场景可用精灵和瓦片地图，3D 场景可导入模型并设置灯光。在 Creator 编辑器中预览后，可构建网页、原生应用或支持的小游戏平台版本。
+
+标签: `Game engine` · `TypeScript` · `Scene editor` · `Prefabs`. 资料审阅日期: 2026-12-03. 延伸阅读: [项目源码](https://github.com/cocos/cocos-engine)
+
+**[Defold](https://defold.com/product/)**
+
+用游戏对象和组件组装集合，再用 Lua 脚本实现玩法。瓦片地图、精灵、模型和自定义渲染脚本共用同一运行时。编辑器和 Bob 构建工具可为桌面、移动端和网页打包。
+
+标签: `Game engine` · `Lua` · `Collections` · `Cross-platform`. 资料审阅日期: 2026-12-03. 延伸阅读: [项目源码](https://github.com/defold/defold)
+
+**[GDevelop](https://gdevelop.io/features)**
+
+在场景中放置精灵和 3D 模型，为对象添加内置行为，再在事件表中把条件与动作连接起来。可在编辑器中预览，导出到网页、桌面或移动端，也可用 JavaScript 事件扩展逻辑。
+
+标签: `Game engine` · `Visual scripting` · `Events` · `Scene editor`. 资料审阅日期: 2026-12-03. 延伸阅读: [项目源码](https://github.com/4ian/GDevelop)
+
+**[PlayCanvas](https://playcanvas.com/)**
+
+可在 JavaScript 或 TypeScript 工程中直接使用 PlayCanvas Engine，也可在托管编辑器中搭建场景并发布构建。引擎与编辑器前端的源码均采用 MIT 许可证。托管编辑器需要 PlayCanvas 账号，支持免费创建公开项目。
+
+标签: `PlayCanvas` · `WebGPU` · `WebGL2` · `Visual editor` · `Open source`. 资料审阅日期: 2026-12-10. 延伸阅读: [引擎源码](https://github.com/playcanvas/engine) · [编辑器前端源码](https://github.com/playcanvas/editor) · [官方文档](https://developer.playcanvas.com/user-manual/)
+
+**[Construct 3](https://www.construct.net/en/make-games/games-editor)**
+
+可以先以访客身份打开浏览器编辑器。按 Scirra 的说明，访客每个项目最多可用 25 个事件，登录后为 40 个，验证邮箱后为 50 个。可在编辑器里预览游戏，并保存可编辑的 .c3p 工程。免费版支持发布到 HTML5 和 Construct Arcade。发布桌面版或移动版，以及用于商业用途，都需要相应的付费套餐。
+
+标签: `Construct 3` · `Event sheets` · `Browser editor` · `Visual scripting`. 资料审阅日期: 2026-12-10. 延伸阅读: [打开 Construct 3](https://editor.construct.net/) · [免费版和账号限制](https://www.construct.net/en/make-games/manuals/construct-3/getting-started/using-an-account) · [比较 Construct 套餐](https://www.construct.net/en/make-games/buy-construct) · [商用许可常见问题](https://www.construct.net/en/make-games/faq/monetising)
+
 **[FastNoise Lite](https://github.com/Auburn/FastNoiseLite)**
 
 在 MIT 许可下提供 2D / 3D 采样、分形和域扭曲。它们是生成基础算子；网格生成、侵蚀、持久世界状态和有意义的关卡设计需要其他系统。
 
 标签: `Procedural generation` · `Noise` · `Terrain`. 资料审阅日期: 2026-10-18.
-
-**[GDevelop AI & MCP](https://gdevelop.io/features)**
-
-将功能需求转成可编辑的场景、对象、行为与事件逻辑，再预览游戏，或让代理运行玩法测试。GDevelop 也可导出 Web、移动端与桌面游戏。MCP 连接要求桌面编辑器在同一台电脑上保持运行；事件生成与资产搜索使用在线服务，需要登录。在编辑器中检查并保存改动后，再执行导出。
-
-标签: `GDevelop` · `Visual game editor` · `AI-assisted development` · `MCP`. 资料审阅日期: 2026-11-24. 延伸阅读: [Official MCP setup and workflow](https://wiki.gdevelop.io/gdevelop5/interface/ai/mcp/) · [引擎源码](https://github.com/4ian/GDevelop)
 
 **[Bevy](https://bevy.org/)**
 
@@ -356,28 +857,48 @@ Studio 支持场景搭建、脚本编写、协作和试玩，完成后可在 Rob
 
 </details>
 
-### 社区
-
-| 资源 | 用途与范围 | 所属集合 | 阶段 |
-| --- | --- | --- | --- |
-| [Epic Developer Community · UE](https://dev.epicgames.com/community/unreal-engine) | Epic 的 UE 社区入口，汇集作者教程、学习资料和版本相关讨论。 | 指南与示例 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 |
-
-<details>
-<summary>输入、输出、局限与延伸阅读</summary>
-
-**[Epic Developer Community · UE](https://dev.epicgames.com/community/unreal-engine)**
-
-适合查找官方参考之外的材质、动画、Blueprint 和性能排错经验。查阅社区文章时，可按作者、发布日期、引擎版本和配套项目筛选。
-
-标签: `Unreal Engine` · `Community` · `Tutorials` · `Practical experience` · `Per-source verification`. 资料审阅日期: 2026-10-18.
-
-</details>
-
 ### 教程
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
 | [Three.js · Instanced Crowd Engineering](https://discourse.threejs.org/t/one-draw-call-massive-crowd-performance-engineering-in-three-js/89928) · 2026 | 游戏作者在 Three.js 论坛分享的单次绘制群体系统，涵盖实例数据、LOD 和错峰更新。 | 指南与示例 | 代码开发 / 场景 / 测试验证 |
+| [Unreal Engine · 按需载入太阳神庙的露台](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | 用流送体积提前加载露台，让玩家在太阳神庙转角后就能看见它。 | 指南与示例 | 场景 / 代码开发 |
+| [Unreal Engine · 用蓝图绘制高度场](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | 打开 Epic 可运行的 Content Examples 工程，查看蓝图如何把高度场画进纹理。 | 指南与示例 | 代码开发 / 场景 |
+| [Unity · 叠加载入并卸载可寻址场景](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | 保持基础场景运行，通过按钮叠加载入和卸载另一个场景。 | 指南与示例 | 代码开发 / 场景 |
+| [Unity URP · 用材质处理相机颜色纹理](https://docs.unity.com/en-us/engine/6000.6/manual/render-pipelines/universal-render-pipeline/customizing-urp/render-graph/blit) | 在 Unity 6 的 URP 渲染图中添加全屏材质处理，再把结果交给后续渲染过程。 | 指南与示例 | 代码开发 / 场景 |
+| [Godot · 测量房间墙壁的遮挡剔除效果](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/3d/occlusion_culling_mesh_lod) | 在成排的房间中切换遮挡剔除，比较绘制墙后几何体的开销。 | 指南与示例 | 场景 / 测试验证 |
+| [Godot · 在三维场景中操作界面面板](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/viewport/gui_in_3d) | 把可操作的二维控件面板投到三维表面，并将鼠标和键盘事件传给面板。 | 指南与示例 | 场景 / 代码开发 |
+| [Godot · 在后台加载敌人场景](https://docs.godotengine.org/en/stable/tutorials/io/background_loading.html) | 提前开始加载敌人资源，等场景就绪后再启用生成按钮。 | 指南与示例 | 代码开发 / 场景 |
+| [Babylon.js · 从同一资产容器放置多个模型](https://doc.babylonjs.com/features/featuresDeepDive/importers/assetContainers) | 把载入的模型当作模板重复放置，并单独移除一组实例。 | 指南与示例 | 美术资产 / 代码开发 / 场景 |
+| [Babylon.js · 用薄实例缓冲区布置重复网格](https://doc.babylonjs.com/features/featuresDeepDive/mesh/copies/thinInstances) | 利用每个实例自己的变换矩阵和颜色，绘制同一网格的多个副本。 | 指南与示例 | 代码开发 / 场景 |
+| [PixiJS · 按界面分批加载资源](https://pixijs.com/8.x/guides/components/assets/manifest) | 将加载界面和游戏界面拆成具名资源包，按显示顺序取得各组素材。 | 指南与示例 | 美术资产 / 代码开发 |
+| [PixiJS · 把一组精灵缓存成一张纹理](https://pixijs.com/8.x/guides/components/scene-objects/container/cache-as-texture) | 把一组很少变化的精灵缓存起来，让后续帧只需绘制一张纹理。 | 指南与示例 | 代码开发 / 测试验证 |
+| [Three.js · 按可见像素选中物体](https://threejs.org/manual/pages/picking.html) | 透过前方物体的纹理孔洞选中后面的物体，并对照射线拾取的结果。 | 指南与示例 | 代码开发 / 场景 |
+| [Three.js · 在工作线程中渲染可交互画布](https://threejs.org/manual/pages/offscreencanvas.html) | 把 Three.js 渲染器移出主线程，同时保留旋转相机和调整画布大小的能力。 | 指南与示例 | 代码开发 / 测试验证 |
+| [React Three Fiber · 让静止的场景停止重绘](https://r3f.docs.pmnd.rs/advanced/scaling-performance) | 让静态模型仅在场景属性变化或相机移动时重绘。 | 指南与示例 | 代码开发 / 测试验证 |
+| [raylib · 为两名玩家绘制独立视角](https://github.com/raysan5/raylib/blob/master/examples/core/core_3d_camera_split_screen.c) | 从两台相机绘制同一个三维场景，并在一个窗口中左右分屏显示。 | 指南与示例 | 代码开发 / 场景 |
+| [raylib · 在运行中重载片元着色器](https://github.com/raysan5/raylib/blob/master/examples/shaders/shaders_hot_reloading.c) | 编辑磁盘上的片元着色器，直接在运行中的桌面窗口里观察变化。 | 指南与示例 | 代码开发 / 测试验证 |
+| [MonoGame · 用内容管线编译并载入 PNG](https://docs.monogame.net/articles/tutorials/building_2d_games/05_content_pipeline/index.html) | 将章节提供的标志导入 MGCB 内容工程，经构建后在游戏中绘制编译好的纹理。 | 指南与示例 | 美术资产 / 代码开发 |
+| [MonoGame · 将网格绘制到离屏渲染目标](https://docs.monogame.net/articles/getting_to_know/howto/graphics/HowTo_Create_a_RenderTarget.html) | 将示例网格先画进纹理，再把这张纹理放回游戏窗口。 | 指南与示例 | 代码开发 / 场景 |
+| [LÖVE · 在画布上保留每次绘制的笔迹](https://love2d.org/wiki/Canvas%3ArenderTo) | 把新线条画到持续保留的离屏画布上，每一帧都能看到此前累积的图案。 | 指南与示例 | 代码开发 / 场景 |
+| [LÖVE · 用精灵批次滚动图块地图](https://www.love2d.org/wiki/Tutorial%3AEfficient_Tile-based_Scrolling) | 从一张图块集建立精灵批次，只绘制滚动地图的可视区域。 | 指南与示例 | 代码开发 / 场景 / 测试验证 |
+| [Defold · 分析慢帧并查看已载入资源](https://defold.com/manuals/profiling/) | 在运行中的 Defold 游戏里捕获一帧，检查各段耗时和已载入的资源。 | 指南与示例 | 测试验证 / 代码开发 |
+| [Bevy · 等资源和渲染管线就绪后再退出加载界面](https://bevy.org/examples/games/loading-screen/) | 将资源读取和渲染管线编译都纳入就绪条件，再显示新的 Bevy 场景。 | 指南与示例 | 代码开发 / 场景 |
+| [Godot · 用信号连接按钮和计时器](https://docs.godotengine.org/en/4.7/getting_started/step_by_step/signals.html) | 让按钮控制精灵运动，再用计时器切换它的可见性。 | 指南与示例 | 代码开发 / 场景 |
+| [Godot · 让控件在窗口缩放时保持居中](https://docs.godotengine.org/en/4.7/tutorials/ui/size_and_anchors.html) | 组合相对锚点与像素偏移，让控件保持居中。 | 指南与示例 | 场景 / 代码开发 |
+| [Godot · 将三维位置投影到二维精灵](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/mono/2.5d) | 打开可运行的 2.5D 编辑器扩展与游戏，将三维空间位置映射为精灵的绘制位置。 | 指南与示例 | 代码开发 / 场景 |
+| [Godot · 在界面控件之间拖放颜色](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/gui/drag_and_drop) | 在按钮之间拖放颜色，检查接收和应用数据的回调。 | 指南与示例 | 代码开发 / 场景 |
+| [Godot · 在 GPU 上生成高度图](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/compute/heightmap) | 比较两种将噪声转换为岛屿高度图的实现，一种在 CPU 上运行，另一种使用计算着色器。 | 指南与示例 | 代码开发 / 美术资产 |
+| [PlayCanvas · 制作第一个物理小游戏](https://developer.playcanvas.com/user-manual/editor/getting-started/your-first-app/) | 用浏览器编辑器制作 Can Knockdown，并发布可直接游玩的链接。 | 指南与示例 | 代码开发 / 场景 / 测试验证 / 发布 |
+| [Construct 3 · 制作 Spell Caster](https://www.construct.net/en/tutorials/beginners-guide-to-construct-3-1) | 跟着 Scirra 的入门教程，在浏览器编辑器里做出俯视角游戏 Spell Caster。 | 指南与示例 | 代码开发 / 场景 / 测试验证 |
+| [Construct 3 · Platformer Abstraction 示例工程](https://www.construct.net/en/tutorials/platformer-game-2329) | 下载可编辑的 platformer-abstraction.c3p 工程，查看一个完整的 2D 平台跳跃游戏。 | 指南与示例 | 代码开发 / 场景 / 测试验证 |
+| [Unity Learn · 用 Shader Graph 制作效果](https://learn.unity.com/course/get-started-with-shader-graph/unity-version?version=6.3) | 使用 Unity 节点式着色器编辑器，制作并对比高亮、全息、抖动和液体材质。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Unreal Engine · 用 C++ 创建悬浮 Actor](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-cpp-quick-start) | 编译一个原生 Actor，让它的立方体在编辑器试玩时悬浮旋转。 | 指南与示例 | 代码开发 / 场景 |
+| [Unreal Engine · 用 UMG 搭建玩家状态栏](https://dev.epicgames.com/documentation/en-us/unreal-engine/umg-ui-designer-quick-start-guide-in-unreal-engine) | 使用随游戏状态更新的控件显示角色生命值、能量与弹药数量。 | 指南与示例 | 代码开发 / 场景 |
+| [Unreal Engine · 将玩家生命值同步到各客户端](https://dev.epicgames.com/documentation/en-us/unreal-engine/multiplayer-programming-quick-start-for-unreal-engine) | 在服务端改变数值，观察 RepNotify 如何把变化传递给已连接的玩家。 | 指南与示例 | 代码开发 / 测试验证 |
+| [Godot · 保存与恢复游戏](https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html) | 把选中的场景对象写入玩家本地的存档文件，重启游戏后再创建并恢复这些对象。 | 指南与示例 | 代码开发 / 测试验证 |
+| [Unity · 制作角色选择界面](https://docs.unity3d.com/6000.0/Documentation/Manual/UIE-HowTo-CreateRuntimeUI.html) | 制作双栏角色选择界面。玩家在列表中选中姓名时，右侧会切换到对应角色的资料。 | 指南与示例 | 代码开发 |
+| [Roblox Studio · 持久保存《Gold Rush》玩家进度](https://create.roblox.com/docs/tutorials/use-case-tutorials/data-storage/save-player-data) | 玩家离开 Roblox 体验后再次进入时，恢复其金币数和角色位置。 | 指南与示例 | 代码开发 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -387,6 +908,228 @@ Studio 支持场景搭建、脚本编写、协作和试玩，完成后可在 Rob
 作者通过可玩演示解释性能技术与视觉取舍。帧率来自作者硬件上的自述，并非跨设备基准；优化后仍需分别测量 GPU、CPU、带宽和视觉质量。
 
 标签: `Three.js` · `Community experience` · `Instancing` · `LOD` · `Performance`. 资料审阅日期: 2026-10-18. 延伸阅读: [社区论坛](https://discourse.threejs.org/)
+
+**[Unreal Engine · 按需载入太阳神庙的露台](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine)**
+
+打开 SunTemple_Persistent，将 SunTemple_Streaming 作为子关卡加入，并为其指定关卡流送体积。在编辑器中向露台靠近，再退出。触发依据是当前相机位置，可用游戏实际采用的视角核对加载时机。
+
+标签: `Unreal Engine` · `Level streaming` · `Scene management`. 资料审阅日期: 2026-12-03. 延伸阅读: [Epic 的 Sun Temple 项目](https://www.fab.com/listings/b5516e01-8511-4ff4-b658-a6efd6bc7c6f)
+
+**[Unreal Engine · 用蓝图绘制高度场](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine)**
+
+从 Fab 获取与编辑器版本匹配的工程，打开 BlueprintRenderToTarget 地图。找到高度场画笔，顺着蓝图查看渲染目标如何传入材质。地图里另有纹理生成器和 GPU 流体表面，可对照它们的用法。
+
+标签: `Unreal Engine` · `Blueprints` · `Render targets`. 资料审阅日期: 2026-12-03. 延伸阅读: [Fab 上的 Content Examples 工程](https://fab.com/s/d435deb8d960)
+
+**[Unity · 叠加载入并卸载可寻址场景](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading)**
+
+示例工程记录的编辑器版本是 Unity 2019.4.9f1。从 Bootstrap 进入 Foundation，点击加载按钮添加物品场景。AddScenes.cs 会保存载入成功的 SceneInstance，再用其卸载对应场景。切换时可在 Hierarchy 窗口核对哪些对象仍在。
+
+标签: `Unity` · `Addressables` · `Additive scenes`. 资料审阅日期: 2026-12-03. 延伸阅读: [场景加载与卸载脚本](https://github.com/Unity-Technologies/Addressables-Sample/blob/master/Basic/Scene%20Loading/Assets/AddScenes.cs)
+
+**[Unity URP · 用材质处理相机颜色纹理](https://docs.unity.com/en-us/engine/6000.6/manual/render-pipelines/universal-render-pipeline/customizing-urp/render-graph/blit)**
+
+导入与所装 URP 包匹配的 Render Graph 示例。Blit With Material 提供渲染器功能、着色器和材质。沿代码跟踪相机颜色如何写入新纹理，再找到替换相机颜色句柄的位置。读取相机图像需要使用中间纹理。
+
+标签: `Unity 6` · `URP` · `Render graph`. 资料审阅日期: 2026-12-03. 延伸阅读: [使用材质执行 Blit 的示例](https://github.com/Unity-Technologies/Graphics/tree/master/Packages/com.unity.render-pipelines.universal/Samples~/URPRenderGraphSamples/BlitWithMaterial)
+
+**[Godot · 测量房间墙壁的遮挡剔除效果](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/3d/occlusion_culling_mesh_lod)**
+
+用 Forward+ 打开 Godot 4.7 示例，房间墙壁已烘焙为遮挡体。固定相机和网格 LOD 设置，再分别开启和关闭遮挡剔除。在同一设备上比较同一视角，观察跳过被遮挡房间的实际效果。
+
+标签: `Godot 4.7` · `Occlusion culling` · `Forward+`. 资料审阅日期: 2026-12-03. 延伸阅读: [遮挡剔除指南](https://docs.godotengine.org/en/stable/tutorials/3d/occlusion_culling.html)
+
+**[Godot · 在三维场景中操作界面面板](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/viewport/gui_in_3d)**
+
+在 Compatibility 渲染器中打开 Godot 4.7 的 GUI in 3D 工程。查看 SubViewport 如何提供面板纹理，以及脚本如何转发输入。点击三维表面上的控件，再用键盘确认焦点落在哪个控件上。
+
+标签: `Godot 4.7` · `SubViewport` · `3D interface`. 资料审阅日期: 2026-12-03. 延伸阅读: [可下载的视口示例](https://godotengine.org/asset-library/asset/2807)
+
+**[Godot · 在后台加载敌人场景](https://docs.godotengine.org/en/stable/tutorials/io/background_loading.html)**
+
+指南发起 ResourceLoader 后台请求、轮询其状态，并在玩家按按钮时取得 PackedScene。若在后台任务完成前就取资源，主线程仍可能阻塞。GDScript 和 C# 两种实现都展示了应在何处检查就绪状态。
+
+标签: `Godot` · `ResourceLoader` · `Background loading`. 资料审阅日期: 2026-12-03. 延伸阅读: [GDScript 和 C# 实作示例](https://github.com/godotengine/godot-docs/blob/stable/tutorials/io/background_loading.rst)
+
+**[Babylon.js · 从同一资产容器放置多个模型](https://doc.babylonjs.com/features/featuresDeepDive/importers/assetContainers)**
+
+打开 Playground，检查 instantiateModelsToScene 返回的对象。通过根节点移动单个副本，用完后释放这组实例。指南也演示了共享与克隆材质，两种选择决定了修改材质会不会影响另一份模型。
+
+标签: `Babylon.js` · `AssetContainer` · `Scene management`. 资料审阅日期: 2026-12-03. 延伸阅读: [可交互的实例化示例](https://playground.babylonjs.com/#S7E00P#439)
+
+**[Babylon.js · 用薄实例缓冲区布置重复网格](https://doc.babylonjs.com/features/featuresDeepDive/mesh/copies/thinInstances)**
+
+Playground 示例把三组变换写入 Float32Array，并单独建立颜色缓冲区。改动一个位移或颜色，观察对应副本的变化。指南还说明了如何将缓冲区设为可更新，并在创建后通知 Babylon.js 数据已改变。
+
+标签: `Babylon.js` · `Thin instances` · `GPU buffers`. 资料审阅日期: 2026-12-03. 延伸阅读: [矩阵与颜色缓冲区示例](https://playground.babylonjs.com/#217750#2)
+
+**[PixiJS · 按界面分批加载资源](https://pixijs.com/8.x/guides/components/assets/manifest)**
+
+v8 指南为背景、进度条、角色和敌人纹理定义别名。用清单初始化 Assets，先取得加载界面的资源，再在后台预取游戏界面。示例展示了如何在代码中通过清单里的名称找到已载入的素材。
+
+标签: `PixiJS v8` · `Asset manifests` · `Background loading`. 资料审阅日期: 2026-12-03. 延伸阅读: [可运行的资源包清单示例](https://pixijs.com/8.x/examples?example=assets_manifest_bundles)
+
+**[PixiJS · 把一组精灵缓存成一张纹理](https://pixijs.com/8.x/guides/components/scene-objects/container/cache-as-texture)**
+
+示例用 monsters 图集的精灵填充容器。启用 cacheAsTexture 后，修改其中一个子对象，再调用 updateCacheTexture 刷新。可以对照静态面板与每帧变化的容器，观察反复重建缓存的成本。
+
+标签: `PixiJS v8` · `Sprite containers` · `Rendering performance`. 资料审阅日期: 2026-12-03. 延伸阅读: [可交互的缓存示例](https://pixijs.com/8.x/examples?example=container_cache-as-texture_optimization)
+
+**[Three.js · 按可见像素选中物体](https://threejs.org/manual/pages/picking.html)**
+
+手册在第二个场景中给每个可选物体分配唯一颜色，将指针所在位置绘制到单像素渲染目标，再由该像素还原对象编号。对照两个透明立方体示例，可检验带孔的纹理怎样影响点击目标。
+
+标签: `Three.js` · `GPU picking` · `Transparency`. 资料审阅日期: 2026-12-03. 延伸阅读: [GPU 拾取在线示例](https://threejs.org/manual/examples/picking-gpu.html)
+
+**[Three.js · 在工作线程中渲染可交互画布](https://threejs.org/manual/pages/offscreencanvas.html)**
+
+从把 OffscreenCanvas 交给工作线程开始，逐步转发网页中的尺寸和输入事件。最后一个示例让 OrbitControls 通过事件代理工作。缩放页面并拖动模型，可核对两类更新是否都已传过去。指南也给出了浏览器缺少 OffscreenCanvas 时的回退示例。
+
+标签: `Three.js` · `OffscreenCanvas` · `Web Workers`. 资料审阅日期: 2026-12-03. 延伸阅读: [使用 OrbitControls 的 Worker 场景](https://threejs.org/manual/examples/offscreencanvas-w-orbitcontrols.html)
+
+**[React Three Fiber · 让静止的场景停止重绘](https://r3f.docs.pmnd.rs/advanced/scaling-performance)**
+
+将 Canvas 的 frameloop 设为 demand，在控制器的 change 事件里调用 invalidate。打开配套示例，转动模型后停手，观察场景何时停止重绘。指南解释了为什么控制器在 React 之外改变相机后需要主动请求一帧。
+
+标签: `React Three Fiber` · `On-demand rendering` · `Camera controls`. 资料审阅日期: 2026-12-03. 延伸阅读: [按需渲染在线示例](https://wvgxp.csb.app/) · [指南与示例源码](https://github.com/pmndrs/react-three-fiber/blob/master/docs/advanced/scaling-performance.mdx)
+
+**[raylib · 为两名玩家绘制独立视角](https://github.com/raysan5/raylib/blob/master/examples/core/core_3d_camera_split_screen.c)**
+
+C 示例为每个视角分配半个窗口宽度的渲染纹理。W/S 控制一侧，上下方向键控制另一侧。对照两次 BeginTextureMode 和最后两次 DrawTextureRec，可分清绘制场景与组合画面分别发生在哪里。
+
+标签: `raylib` · `Split screen` · `Render textures`. 资料审阅日期: 2026-12-03. 延伸阅读: [分屏示例](https://www.raylib.com/examples/core/loader.html?name=core_3d_camera_split_screen)
+
+**[raylib · 在运行中重载片元着色器](https://github.com/raysan5/raylib/blob/master/examples/shaders/shaders_hot_reloading.c)**
+
+按桌面 OpenGL 3.3 配置编译示例，保留资源目录中的 reload.fs。单击窗口手动重载，或按 A 自动监视改动。C 代码检查文件修改时间，载入新着色器，并重新取得 uniform 的位置。
+
+标签: `raylib` · `GLSL` · `Shader debugging`. 资料审阅日期: 2026-12-03. 延伸阅读: [可编辑的 GLSL 着色器](https://github.com/raysan5/raylib/blob/master/examples/shaders/resources/shaders/glsl330/reload.fs)
+
+**[MonoGame · 用内容管线编译并载入 PNG](https://docs.monogame.net/articles/tutorials/building_2d_games/05_content_pipeline/index.html)**
+
+在内容工程中创建 images 文件夹并加入 PNG。构建后，在游戏输出目录找到 images/logo.xnb。C# 示例用 Content.Load 将 images/logo 读成 Texture2D。资源名保留目录并省略文件扩展名。
+
+标签: `MonoGame` · `MGCB` · `Content pipeline`. 资料审阅日期: 2026-12-03. 延伸阅读: [本章随附的示例标志](https://docs.monogame.net/articles/tutorials/building_2d_games/05_content_pipeline/images/logo.png)
+
+**[MonoGame · 将网格绘制到离屏渲染目标](https://docs.monogame.net/articles/getting_to_know/howto/graphics/HowTo_Create_a_RenderTarget.html)**
+
+把 grid.png 加入内容工程并创建 RenderTarget2D。第一轮 SpriteBatch 绘制时使用该目标，随后恢复后台缓冲区，再绘制结果。跟随这些调用的次序，可以理解小地图或画中画的合成过程。
+
+标签: `MonoGame` · `RenderTarget2D` · `Offscreen rendering`. 资料审阅日期: 2026-12-03. 延伸阅读: [示例使用的网格纹理](https://docs.monogame.net/articles/getting_to_know/howto/graphics/images/grid.png)
+
+**[LÖVE · 在画布上保留每次绘制的笔迹](https://love2d.org/wiki/Canvas%3ArenderTo)**
+
+将维基里的 Lua 示例保存为 main.lua。程序只创建一个 Canvas，在更新时通过 renderTo 追加红色随机线条，然后把整张画布绘制到窗口。改变创建时机或清屏时机，可观察哪些旧笔迹会被保留。
+
+标签: `LÖVE` · `Lua` · `Canvas`. 资料审阅日期: 2026-12-03. 延伸阅读: [创建画布的参考文档](https://love2d.org/wiki/love.graphics.newCanvas) · [Canvas API 参考文档源文件](https://github.com/love2d-community/love-api/blob/master/modules/graphics/types/Canvas.lua)
+
+**[LÖVE · 用精灵批次滚动图块地图](https://www.love2d.org/wiki/Tutorial%3AEfficient_Tile-based_Scrolling)**
+
+Lua 教程将 tileset.png 切成多个 Quad，再按可见行列数预留批次条目。当新的图块进入视野时，跟踪地图更新，再查看屏幕偏移量如何在两个图块边界之间移动视图，省去每帧重建所有图块的操作。
+
+标签: `LÖVE` · `Tile maps` · `SpriteBatch`. 资料审阅日期: 2026-12-03. 延伸阅读: [SpriteBatch 参考文档](https://love2d.org/wiki/SpriteBatch) · [SpriteBatch API 参考文档源文件](https://github.com/love2d-community/love-api/blob/master/modules/graphics/types/SpriteBatch.lua)
+
+**[Defold · 分析慢帧并查看已载入资源](https://defold.com/manuals/profiling/)**
+
+启动包含分析器的桌面或移动构建，通过编辑器 Debug 菜单打开 Web Profiler。暂停帧分析器并选中一帧，查看嵌套操作的耗时。资源分析器列出已载入的素材，还可以在切换场景前后比较内存占用。
+
+标签: `Defold` · `Frame profiling` · `Resource usage`. 资料审阅日期: 2026-12-03. 延伸阅读: [性能分析器 Lua 参考](https://defold.com/ref/profiler-lua/)
+
+**[Bevy · 等资源和渲染管线就绪后再退出加载界面](https://bevy.org/examples/games/loading-screen/)**
+
+Rust 示例跟踪资源句柄，其中包括一个带动画的狐狸模型，同时检查渲染器中待编译的管线。两项条件连续数帧都满足后，加载界面才会消失。分别查看两类状态，便能排查画面尚未就绪就切换场景的问题。
+
+标签: `Bevy` · `Asset loading` · `Render pipelines`. 资料审阅日期: 2026-12-03. 延伸阅读: [Rust 加载界面源码](https://github.com/bevyengine/bevy/blob/latest/examples/showcase/loading_screen.rs)
+
+**[Godot · 用信号连接按钮和计时器](https://docs.godotengine.org/en/4.7/getting_started/step_by_step/signals.html)**
+
+沿用 Godot 入门课程中的移动精灵。在编辑器连接按钮的 pressed 信号，再在代码中连接 Timer 的 timeout 信号。运行场景，对照两种连接方式。教程附有 GDScript 和 C# 的完整脚本。
+
+标签: `Signals` · `GDScript` · `C#` · `Buttons` · `Timer`. 资料审阅日期: 2026-12-03. 延伸阅读: [上一课与起步场景](https://docs.godotengine.org/en/4.7/getting_started/step_by_step/scripting_player_input.html)
+
+**[Godot · 让控件在窗口缩放时保持居中](https://docs.godotengine.org/en/4.7/tutorials/ui/size_and_anchors.html)**
+
+在 Godot 4.7 的 Control 节点上跟做居中练习。把锚点放在父节点中点，再按控件尺寸的一半设置边缘偏移。调整父节点大小，并对照直接使用锚点预设时的布局。
+
+标签: `Control` · `Anchors` · `Offsets` · `Responsive UI`. 资料审阅日期: 2026-12-03. 延伸阅读: [Control 布局属性](https://docs.godotengine.org/en/4.7/classes/class_control.html)
+
+**[Godot · 将三维位置投影到二维精灵](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/mono/2.5d)**
+
+使用 Godot 4.7 的 .NET 版本。工程以 C# 为主，也含少量 GDScript。对照俯视、侧视和等距投影，再查看 Node25D 和 Basis25D 如何把同一组三维坐标转换为不同的二维布局。
+
+标签: `Godot 4.7` · `C#` · `2.5D` · `Isometric` · `Editor plugin`. 资料审阅日期: 2026-12-03. 延伸阅读: [下载 Godot 4.7 C# 工程](https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/mono_2.5d.zip)
+
+**[Godot · 在界面控件之间拖放颜色](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/gui/drag_and_drop)**
+
+这份 Godot 4.7 Compatibility 工程附有完整界面场景和 GDScript。先点击按钮修改颜色，再拖到另一按钮复制颜色值。在脚本中对照拖动数据、预览及接收目标。
+
+标签: `Godot 4.7` · `Control` · `Drag and drop` · `GDScript`. 资料审阅日期: 2026-12-03. 延伸阅读: [下载 GUI 工程](https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/gui_drag_and_drop.zip)
+
+**[Godot · 在 GPU 上生成高度图](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/compute/heightmap)**
+
+Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDScript 实现和完整场景。在支持计算着色器的原生渲染环境中调整 Dimensions 属性，对比同一台机器上生成的高度图和耗时。
+
+标签: `Godot 4.7` · `Compute shaders` · `GLSL` · `Heightmaps` · `Mobile renderer`. 资料审阅日期: 2026-12-03. 延伸阅读: [下载计算着色器工程](https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/compute_heightmap.zip)
+
+**[PlayCanvas · 制作第一个物理小游戏](https://developer.playcanvas.com/user-manual/editor/getting-started/your-first-app/)**
+
+从空白工程开始，为一叠罐子添加动态刚体，再制作一颗用方向键控制的球。用 Live Link 预览和调整物理效果，最后发布构建。跟做需要免费的 PlayCanvas 账号和桌面浏览器。可打开链接查看教程成品。
+
+标签: `PlayCanvas` · `Beginner` · `Rigid bodies` · `Web publishing`. 资料审阅日期: 2026-12-10. 延伸阅读: [试玩完成版 Can Knockdown](https://playcanv.as/p/gLOk3TQH/)
+
+**[Construct 3 · 制作 Spell Caster](https://www.construct.net/en/tutorials/beginners-guide-to-construct-3-1)**
+
+从空白工程开始布置精灵和图层，再用内置行为与事件表实现角色、怪物和弹射物之间的交互。制作过程中可预览布局，检查移动、射击和碰撞。
+
+标签: `Construct 3` · `Beginner` · `Top-down game` · `Behaviors` · `Event sheets`. 资料审阅日期: 2026-12-10. 延伸阅读: [打开 Construct 3](https://editor.construct.net/)
+
+**[Construct 3 · Platformer Abstraction 示例工程](https://www.construct.net/en/tutorials/platformer-game-2329)**
+
+在 Construct 3 中打开 .c3p，查看布局、事件表以及内置的平台移动和固体行为。在编辑器里预览并试玩关卡，再回到工程修改玩法。免费版的限制可能影响编辑或导出示例。
+
+标签: `Construct 3` · `Platformer` · `Editable project` · `Tilemap` · `Event sheets`. 资料审阅日期: 2026-12-10. 延伸阅读: [阅读工程教程](https://www.construct.net/en/tutorials/platformer-game-2329) · [下载可编辑的 .c3p 工程](https://construct-static.com/tutorials/downloads/133686/platformer-abstraction.c3p) · [打开 Construct 3](https://editor.construct.net/)
+
+**[Unity Learn · 用 Shader Graph 制作效果](https://learn.unity.com/course/get-started-with-shader-graph/unity-version?version=6.3)**
+
+这套 Unity 6.3 课程按视觉效果组织练习。先制作高亮和透视材质，再选择顶点位移或液体效果。把材质赋给场景物体并改变图中的参数，观察它具体控制了哪部分效果。
+
+标签: `Unity` · `Shader Graph` · `Materials`. 资料审阅日期: 2026-12-03.
+
+**[Unreal Engine · 用 C++ 创建悬浮 Actor](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-cpp-quick-start)**
+
+创建 FloatingActor 类，在构造函数中附加静态网格，再在 Tick 中用 DeltaTime 更新高度和旋转。编译后把实例放进关卡，在编辑器中运行并观察。需要与所选虚幻引擎版本匹配的 C++ 编译工具链。
+
+标签: `Unreal Engine` · `C++` · `Actor components` · `Tick`. 资料审阅日期: 2026-12-03. 延伸阅读: [Actor 生命周期](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-actor-lifecycle)
+
+**[Unreal Engine · 用 UMG 搭建玩家状态栏](https://dev.epicgames.com/documentation/en-us/unreal-engine/umg-ui-designer-quick-start-guide-in-unreal-engine)**
+
+按 Epic 的说明从带 Starter Content 的第一人称蓝图工程开始。用进度条和文字组成控件蓝图，将其加入视口，再把显示数值与角色变量关联。教程还演示了怎样在角色装备物品前隐藏弹药计数。
+
+标签: `Unreal Engine` · `UMG` · `Widget Blueprints` · `HUD`. 资料审阅日期: 2026-12-03.
+
+**[Unreal Engine · 将玩家生命值同步到各客户端](https://dev.epicgames.com/documentation/en-us/unreal-engine/multiplayer-programming-quick-start-for-unreal-engine)**
+
+跟随 Epic 的 C++ 联机教程中关于玩家生命值的一节。将 CurrentHealth 标记为可复制，再实现 OnRep_CurrentHealth 更新本地显示。在编辑器中运行多个玩家，当数值发生变化时核对服务端与客户端消息。完整教程还区分了状态复制和远程过程调用。
+
+标签: `Unreal Engine` · `Networking` · `Replication` · `RepNotify`. 资料审阅日期: 2026-12-03.
+
+**[Godot · 保存与恢复游戏](https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html)**
+
+给需要保留的节点添加保存方法，并放进 Persist 分组。Godot 4 示例在 user:// 下逐行写入 JSON，读取时重新实例化原场景并恢复属性。移动一个对象后存档，再读档核对位置。JSON 没有 Vector2 类型，需要分别保存两个坐标。
+
+标签: `Godot` · `Save games` · `Serialization`. 资料审阅日期: 2026-12-03. 延伸阅读: [序列化存档示例工程](https://github.com/godotengine/godot-demo-projects/tree/master/loading/serialization)
+
+**[Unity · 制作角色选择界面](https://docs.unity3d.com/6000.0/Documentation/Manual/UIE-HowTo-CreateRuntimeUI.html)**
+
+按 Unity 6.0 的 UI Toolkit 教程用 UXML 排版、用 USS 设置列表样式，再用 C# 绑定角色数据。进入运行模式，依次点选两个角色，对照详情区显示的资料。Unity 仓库提供了完整文件。
+
+标签: `Unity` · `UI Toolkit` · `Character selection`. 资料审阅日期: 2026-12-03. 延伸阅读: [完成版角色选择界面](https://github.com/Unity-Technologies/ui-toolkit-manual-code-examples/tree/master/create-listview-runtime-ui)
+
+**[Roblox Studio · 持久保存《Gold Rush》玩家进度](https://create.roblox.com/docs/tutorials/use-case-tutorials/data-storage/save-player-data)**
+
+复制起始场景，并为该副本启用 Studio 的 API 服务访问。在服务端脚本中通过 DataStoreService 保存、读取金币和位置。收集金币、走到新地点、离开并重新进入，核对恢复结果，再与完成版《Gold Rush》对照。
+
+标签: `Roblox Studio` · `Save games` · `Server persistence`. 资料审阅日期: 2026-12-03. 延伸阅读: [《Gold Rush》起始场景](https://www.roblox.com/games/116344152904993/Gold-Rush-save-data-tutorial-Start) · [《Gold Rush》完成版场景](https://www.roblox.com/games/114290473705422/Gold-Rush-save-data-tutorial-Complete)
 
 </details>
 
@@ -411,19 +1154,70 @@ Studio 支持场景搭建、脚本编写、协作和试玩，完成后可在 Rob
 
 </details>
 
+### 文档
+
+| 资源 | 用途与范围 | 所属集合 | 阶段 |
+| --- | --- | --- | --- |
+| [Unity ·《Happy Harvest》2D 农场示例](https://unity.com/blog/games/happy-harvest-demo-latest-2d-techniques) | 在完整 2D 农场场景中观察一天里灯光和阴影如何改变同一套画面的表现。 | 指南与示例 | 场景 / 美术资产 |
+
+<details>
+<summary>输入、输出、局限与延伸阅读</summary>
+
+**[Unity ·《Happy Harvest》2D 农场示例](https://unity.com/blog/games/happy-harvest-demo-latest-2d-techniques)**
+
+使用兼容 URP 的编辑器导入 Unity 资源商店工程。商店兼容表列有 Unity 6000.3.0f1 和 2022.3.29f1。对照 Unity 的场景讲解，查看精灵受光、阴影与昼夜循环；保持精灵位置不动，只改一盏灯观察差异。
+
+标签: `Unity` · `URP` · `2D lighting` · `Sprites`. 资料审阅日期: 2026-12-03. 延伸阅读: [下载 Happy Harvest 工程](https://assetstore.unity.com/packages/templates/packs/happy-harvest-2d-sample-project-259218)
+
+</details>
+
 ### 工具
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
+| [msdf-bmfont-xml](https://github.com/soimy/msdf-bmfont-xml) | 把计分板、菜单和多语言界面用到的字形打包成可缩放的位图字体图集。 | 工具与平台 | 美术资产 |
+| [Unity Sprite Editor](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/sprite/use-editor) | 按格子尺寸、行列数或透明间隙切分精灵表，得到可独立使用的动画帧。 | 工具与平台 | 美术资产 |
+| [Unity Light 2D](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-index/2dlight-properties) | 在 Unity URP 中指定受光的精灵图层，控制场景物体如何遮挡移动光源。 | 工具与平台 | 美术资产 / 场景 |
+| [Godot GPUParticles2D](https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html) | 用 Godot 的 GPU 粒子制作拾取物品、落地或碰撞时短暂迸发的特效。 | 工具与平台 | 美术资产 / 场景 |
 | [PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp) | 通过 API 和 MCP 生成像素角色、动画及无缝瓦片集的资产工具。 | 工具与平台 | 美术资产 / 场景 |
 | [Scenario](https://www.scenario.com/) | 用定制风格模型与批量生成，构建一致的游戏美术流程。 | 工具与平台 | 美术资产 / 场景 |
+| [Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | 绘制像素精灵，逐帧制作角色动作。 | 工具与平台 | 美术资产 |
+| [LDtk](https://ldtk.io/) | 用自动铺砖规则搭建图块关卡，并为实体设置带类型的属性。 | 工具与平台 | 美术资产 / 场景 |
+| [TexturePacker](https://www.codeandweb.com/texturepacker) | 把独立精灵打包成纹理图集，并生成目标引擎需要的帧数据。 | 工具与平台 | 美术资产 / 发布 |
+| [Rive](https://rive.app/game-ui) | 用矢量图形和状态机构建随游戏数据变化的 HUD 与菜单。 | 工具与平台 | 美术资产 / 代码开发 |
+| [Krita](https://krita.org/en/) | 分层绘制手绘背景、角色帧和特效。 | 工具与平台 | 美术资产 |
 | [OpenAI Image Generation](https://developers.openai.com/api/docs/guides/image-generation) | 使用图像端点或对话式图像工具，生成与编辑栅格美术。 | 工具与平台 | 美术资产 |
 | [Aseprite](https://aseprite.org/) | 绘制像素画和逐帧动画，为 2D 游戏导出精灵表及帧数据。 | 工具与平台 | 美术资产 |
 | [Spine](https://esotericsoftware.com/) | 为 2D 角色绑定骨骼并制作动画，在游戏引擎中播放和混合动作。 | 工具与平台 | 美术资产 / 场景 |
 | [Kenney Game Assets](https://kenney.nl/assets/category:2D) | 下载风格统一的 2D 精灵、瓦片和界面素材，快速搭建游戏原型。 | 工具与平台 | 美术资产 / 场景 |
+| [ComfyUI](https://docs.comfy.org/) | 搭建可复用的节点流程，生成和调整游戏概念图、图标与贴图。 | 工具与平台 | 美术资产 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
+
+**[msdf-bmfont-xml](https://github.com/soimy/msdf-bmfont-xml)**
+
+把界面要用的字符整理成文本文件，通过命令行参数 --charset-file 指定字符集。在支持 MSDF 的渲染器里一起载入生成的 PNG 和 BMFont 的 .fnt 文件。用两种字号检查带标点的分数和翻译后最宽的标签。遇到缺字时先核对原字体和字符清单，再考虑扩大图集。
+
+标签: `Bitmap fonts` · `MSDF` · `Font atlases` · `Localization`. 资料审阅日期: 2026-12-12. 延伸阅读: [字体图集示例](https://soimy.github.io/msdf-bmfont-xml/) · [生成器许可协议](https://github.com/soimy/msdf-bmfont-xml/blob/master/LICENSE.md)
+
+**[Unity Sprite Editor](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/sprite/use-editor)**
+
+以四列两行的行走动画为例，把 Sprite Mode 设为 Multiple，在 Slice 菜单选择 Grid By Cell Count，确认八个选框都对齐后再应用。精灵间距不规则且有透明像素分隔时可选 Automatic。若一帧被拆开，检查阴影等与主体分离的部分，手动调整选框。
+
+标签: `Sprite sheets` · `Sprite slicing` · `Frame animation` · `Unity`. 资料审阅日期: 2026-12-12. 延伸阅读: [导入精灵表](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/sprite/import-images-sprites) · [Unity 编辑器软件条款](https://unity.com/legal/editor-terms-of-service/software)
+
+**[Unity Light 2D](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-index/2dlight-properties)**
+
+用较暗的 Global 光照亮洞穴，再给角色加一盏 Spot 灯。通过 Target Sorting Layers 只选中洞穴与角色所在的排序图层，让界面精灵保持原样。给石柱添加 Shadow Caster 2D，绕柱走一圈。若看不到投影，先检查投影组件和灯光的阴影设置，再调亮度。
+
+标签: `2D lighting` · `Sprite shadows` · `Sorting layers` · `Unity URP`. 资料审阅日期: 2026-12-12. 延伸阅读: [设置 2D 阴影](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-index/2d-shadows/2dshadows) · [Unity 编辑器软件条款](https://unity.com/legal/editor-terms-of-service/software)
+
+**[Godot GPUParticles2D](https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html)**
+
+添加 GPUParticles2D 节点并配置 ParticleProcessMaterial。打开 One Shot，调高 Explosiveness 让粒子集中喷出。再调 Lifetime，让上一次拾取的粒子能及时消散。在镜头边缘触发特效，若画面内的粒子突然消失，在 Particles 菜单中重新生成可见区域矩形。
+
+标签: `GPU particles` · `2D effects` · `One-shot bursts` · `Godot`. 资料审阅日期: 2026-12-12. 延伸阅读: [粒子参数和可见范围](https://docs.godotengine.org/en/stable/classes/class_gpuparticles2d.html) · [Godot 引擎许可协议](https://godotengine.org/license/)
 
 **[PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp)**
 
@@ -440,6 +1234,36 @@ Studio 支持场景搭建、脚本编写、协作和试玩，完成后可在 Rob
 - **演示 · 交互式:** [资产生成应用](https://app.scenario.com/). 需要账户的托管创意工具；这是资产工作区，而非可玩游戏。
 - **源码 · SDK:** [Unity 集成源码](https://github.com/scenario-labs/Scenario-Unity). 公开 Unity 集成插件；不包含托管模型源码和完整游戏项目。
 - **教程 · 教程:** [一致的游戏资产流水线](https://docs.scenario.com/get-started/documentation/integrating-with-applications-real-world-scenarios#1-game-asset-pipeline--batch-generation-with-style-consistency). 官方操作指南，介绍自定义风格训练、批量生成与资产交付。
+
+**[Pixelorama](https://github.com/Orama-Interactive/Pixelorama)**
+
+把待机和奔跑动作放进不同的帧标签。导出精灵图集后，在引擎中设定同样的帧尺寸和播放速度，使游戏中的循环与编辑器预览一致。
+
+标签: `Pixel art` · `Frame animation` · `Sprite sheets` · `Open source`. 资料审阅日期: 2026-12-03. 延伸阅读: [Product website](https://pixelorama.org/)
+
+**[LDtk](https://ldtk.io/)**
+
+先绘制碰撞网格，让规则选择对应的地形图块，再放置出生点和触发器。导出的 JSON 将布局和玩法属性一起交给引擎读取。
+
+标签: `Tilemaps` · `Level editor` · `Auto-tiles` · `JSON`. 资料审阅日期: 2026-12-03.
+
+**[TexturePacker](https://www.codeandweb.com/texturepacker)**
+
+导入动画序列，选择引擎支持的格式，将图集与数据文件一起发布。加载器可按名称找出裁边或旋转后的精灵，还原正确的显示位置。
+
+标签: `Sprite sheets` · `Texture atlases` · `Packing`. 资料审阅日期: 2026-12-03. 延伸阅读: [Texture atlas settings](https://www.codeandweb.com/texturepacker/documentation/texture-settings)
+
+**[Rive](https://rive.app/game-ui)**
+
+在 Rive 编辑器里制作带正常和低血量两种状态的血条，导出 .riv 文件，再使用对应引擎的 Rive 运行时将界面状态绑定到游戏数据。
+
+标签: `Vector animation` · `State machines` · `HUD` · `Game UI`. 资料审阅日期: 2026-12-03. 延伸阅读: [Unity runtime](https://rive.app/docs/game-runtimes/unity/unity) · [Unreal Engine runtime](https://rive.app/docs/game-runtimes/unreal/unreal)
+
+**[Krita](https://krita.org/en/)**
+
+可以把横版关卡背景画成独立的前后景图层，方便制作视差滚动；也可以逐帧绘制命中特效，再导出透明 PNG 序列供引擎导入。
+
+标签: `Digital painting` · `Hand-drawn animation` · `Image sequences` · `Open source`. 资料审阅日期: 2026-12-03. 延伸阅读: [Render animation](https://docs.krita.org/en/reference_manual/render_animation.html)
 
 **[OpenAI Image Generation](https://developers.openai.com/api/docs/guides/image-generation)**
 
@@ -465,6 +1289,169 @@ Studio 支持场景搭建、脚本编写、协作和试玩，完成后可在 Rob
 
 标签: `Game assets` · `Sprites` · `Tilesets` · `User interface` · `Asset packs` · `CC0`. 资料审阅日期: 2026-11-26. 延伸阅读: [全部 Kenney 素材包](https://kenney.nl/assets) · [CC0 素材包示例：RPG Base](https://kenney.nl/assets/rpg-base) · [官方素材许可常见问题](https://kenney.nl/support)
 
+**[ComfyUI](https://docs.comfy.org/)**
+
+用模型、提示词节点和采样器制作一小批方案。把工作流与选中的图一起保存，记录模型、种子和自定义节点，方便同事还原设置。ComfyUI 支持本机和云端运行。把图像用于正式发布的游戏前，分别核对模型和节点的使用条款。
+
+标签: `Image generation` · `Node graph` · `Texture generation` · `Asset workflow`. 资料审阅日期: 2026-12-10. 延伸阅读: [第一个文生图工作流](https://docs.comfy.org/get_started/first_generation) · [ComfyUI 源码和安装方式](https://github.com/Comfy-Org/ComfyUI)
+
+</details>
+
+### 教程
+
+| 资源 | 用途与范围 | 所属集合 | 阶段 |
+| --- | --- | --- | --- |
+| [LDtk · 用网格规则自动铺砖](https://ldtk.io/docs/general/auto-layers/) | 画出地形数值，让规则决定边缘应该铺哪块砖。 | 指南与示例 | 美术资产 / 场景 |
+| [LDtk · 用世界网格编排相邻房间](https://ldtk.io/docs/general/world/) | 把独立房间排列在同一张世界网格上，再从 LDtk 工程读取各房间的位置。 | 指南与示例 | 需求规划 / 场景 |
+| [Tiled · 用规则生成下水道地图](https://doc.mapeditor.org/en/stable/manual/automapping/) | 编辑底图，观察 Tiled 如何用规则地图把匹配的图案替换为成品瓦片。 | 指南与示例 | 美术资产 / 场景 |
+| [Defold · 缩放九宫格面板](https://defold.com/examples/gui/slice9/) | 把界面面板拉到不同尺寸，同时保留四角的装饰。 | 指南与示例 | 美术资产 / 场景 |
+| [PixiJS · 用位图字体绘制文字](https://pixijs.com/8.x/examples?example=text_bitmap_xml) | 加载字形图集和字形度量，让一张字体贴图绘制出文本。 | 指南与示例 | 美术资产 / 代码开发 |
+| [PixiJS · 用动态图形遮罩显示画面](https://pixijs.com/8.x/examples?example=graphics_mask_animation) | 让移动的几何遮罩只露出画面中的一部分。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Godot · 给剪纸角色分配骨骼权重](https://docs.godotengine.org/en/4.7/tutorials/animation/2d_skeletons.html) | 把提供的角色部件图做成多边形，让部件随二维骨架自然弯曲。 | 指南与示例 | 美术资产 / 场景 |
+| [Spine · 绑定可拉伸的肢体](https://esotericsoftware.com/spine-examples-stretchyman) | 拆解卡通腿部的双骨 IK、路径和网格权重，观察它们怎样共同控制拉伸。 | 指南与示例 | 美术资产 / 场景 |
+| [GDevelop · 让多层背景产生视差](https://gdevelop.io/game-example/free/parallax-scrolling) | 让横向场景中的多层背景以不同速度移动，形成远近层次。 | 指南与示例 | 美术资产 / 场景 |
+| [Phaser · 沿形状轮廓发射粒子](https://phaser.io/oss/examples/v4.1.0/game%20objects/particle%20emitter/view/add-emit-zone) | 使用同一个发射器，让粒子依次勾勒圆、椭圆、矩形、线段和三角形。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Godot · 用着色器改变精灵颜色和位置](https://docs.godotengine.org/en/4.7/tutorials/shaders/your_first_shader/your_first_2d_shader.html) | 为精灵编写控制颜色的片元函数，再用顶点函数让它沿圆周运动。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Bevy · 用带颜色的顶点绘制星形](https://bevy.org/examples/2d-rendering/mesh2d-manual/) | 构建带索引的二维星形网格，并绘制储存在各顶点上的颜色。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Phaser 4 · 打包并播放行走动画](https://www.codeandweb.com/texturepacker/tutorials/how-to-create-sprite-sheets-for-phaser) | 把示例角色的序列帧打包成精灵图集，在 Phaser 4 里播放行走动画。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Aseprite · 批量导出像素图集](https://aseprite.org/docs/cli/#data) | 把像素动画帧打包为一张 PNG，并将每帧的位置和时长写入 JSON。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Krita · 逐帧画出行走循环](https://docs.krita.org/en/user_manual/animation.html) | 先画出双脚触地和交错的姿势，再用洋葱皮补上中间帧。 | 指南与示例 | 美术资产 |
+| [Tiled · 为瓦片绘制碰撞轮廓](https://doc.mapeditor.org/en/stable/manual/editing-tilesets/#tile-collision-editor) | 在墙体、地面和斜坡瓦片上绘制可重复使用的碰撞轮廓。 | 指南与示例 | 美术资产 / 场景 |
+| [Spine · 组合可换装的角色](https://esotericsoftware.com/spine-examples-mix-and-match) | 在同一副动画骨骼上组合发型、服装和配饰。 | 指南与示例 | 美术资产 / 场景 |
+| [Rive · 让矢量画板响应指针](https://github.com/rive-app/rive-unity-examples/tree/main/getting-started) | 在 Unity 示例场景中，将指针接入 Rive 画板内的监听器。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Godot · 让二维轮廓投下阴影](https://store.godotengine.org/asset/godot-foundation/lights-and-shadows-2d-demo/) | 在可运行的场景中对照二维光源、遮挡轮廓和投影。 | 指南与示例 | 美术资产 / 场景 |
+| [SpriteKiln · 制作首个像素角色](https://github.com/LucasJRamos/spritekiln/blob/main/docs/tutorials/first-character.md) · 2026 | 按流程用参数化描述组装一个角色，再导出引擎可用的像素动画图集。 | 指南与示例 | 美术资产 |
+| [ComfyUI · 保存并恢复概念图工作流](https://docs.comfy.org/get_started/first_generation) | 搭建一条小型文生图流程，生成 512 × 512 的概念草图，并从 PNG 还原节点图。 | 指南与示例 | 美术资产 |
+
+<details>
+<summary>输入、输出、局限与延伸阅读</summary>
+
+**[LDtk · 用网格规则自动铺砖](https://ldtk.io/docs/general/auto-layers/)**
+
+打开 AutoLayers_1_basic 示例，选择 IntGrid 图层，查看规则怎样匹配周围格子的数值。修改关卡中的网格，再改动规则或输出瓦片，对照自动生成的结果。
+
+标签: `LDtk` · `IntGrid` · `Auto-tiles` · `Rule patterns`. 资料审阅日期: 2026-12-03. 延伸阅读: [自动图层入门工程](https://github.com/deepnight/ldtk/blob/master/app/extraFiles/samples/AutoLayers_1_basic.ldtk)
+
+**[LDtk · 用世界网格编排相邻房间](https://ldtk.io/docs/general/world/)**
+
+在 LDtk 打开 WorldMap_GridVania_layout。沿世界网格移动或调整关卡大小，保存后对照工程中该关卡的坐标与尺寸。若要制作不规则地图，还可查看文档中的自由布局示意。
+
+标签: `LDtk` · `GridVania` · `Room layout` · `World coordinates`. 资料审阅日期: 2026-12-03. 延伸阅读: [GridVania 世界布局示例](https://github.com/deepnight/ldtk/blob/master/app/extraFiles/samples/WorldMap_GridVania_layout.ldtk)
+
+**[Tiled · 用规则生成下水道地图](https://doc.mapeditor.org/en/stable/manual/automapping/)**
+
+下载 sewer_automap 示例，保留 sewers.tmx、rules.txt 以及带编号的规则地图。查看一组输入与输出图层，在底图上运行自动映射。只修改一处图案再执行一次，就能看到该规则究竟影响哪些格子。
+
+标签: `Tiled 1.12` · `Automapping` · `Rule maps` · `Level art`. 资料审阅日期: 2026-12-03. 延伸阅读: [下水道工程与规则地图](https://github.com/mapeditor/tiled/tree/master/examples/sewer_automap)
+
+**[Defold · 缩放九宫格面板](https://defold.com/examples/gui/slice9/)**
+
+Defold 工程提供一张 90 × 91 像素的图和一个 GUI 盒节点。查看四边的切片宽度并播放尺寸动画，再修改一侧宽度，观察面板放大时四角、边缘和中心各自如何变化。
+
+标签: `Defold` · `Nine-slice` · `GUI panels` · `Responsive art`. 资料审阅日期: 2026-12-03. 延伸阅读: [下载示例工程](https://github.com/defold/examples/releases/latest/download/gui_slice9.zip)
+
+**[PixiJS · 用位图字体绘制文字](https://pixijs.com/8.x/examples?example=text_bitmap_xml)**
+
+运行 PixiJS 8 的 Bitmap XML 示例，查看加载位图字体和创建 BitmapText 的顺序。修改文本或字号，再结合指南核对字体家族名称、字库所含字符以及图集分辨率对显示的影响。
+
+标签: `PixiJS 8` · `Bitmap fonts` · `Glyph atlas` · `Game UI`. 资料审阅日期: 2026-12-03. 延伸阅读: [位图字体加载和字符覆盖](https://pixijs.com/8.x/guides/components/scene-objects/text/bitmap)
+
+**[PixiJS · 用动态图形遮罩显示画面](https://pixijs.com/8.x/examples?example=graphics_mask_animation)**
+
+打开 PixiJS 8 示例库的 Mask animation，查看用作遮罩的 Graphics 对象。改动它的轮廓或动画，再观察遮罩移动时下方图像的哪些区域会露出来。
+
+标签: `PixiJS 8` · `Graphics masks` · `2D compositing` · `Animation`. 资料审阅日期: 2026-12-03. 延伸阅读: [PixiJS 场景对象与遮罩](https://pixijs.com/8.x/guides/components/scene-objects)
+
+**[Godot · 给剪纸角色分配骨骼权重](https://docs.godotengine.org/en/4.7/tutorials/animation/2d_skeletons.html)**
+
+在 Godot 4.7 中使用教程附带的 gBot 部件图和拼合参考图。描出多边形，拼好角色，创建 Skeleton2D。给顶点分配权重后转动关节，对照哪些部位应该形成硬边、哪些需要平滑弯曲。
+
+标签: `Godot 4.7` · `2D skinning` · `Polygon2D` · `Bone weights`. 资料审阅日期: 2026-12-03. 延伸阅读: [下载角色各部件素材](https://docs.godotengine.org/en/4.7/_downloads/411d24b75fb71e4ae65083a28435826d/gBot_pieces.png)
+
+**[Spine · 绑定可拉伸的肢体](https://esotericsoftware.com/spine-examples-stretchyman)**
+
+下载与 Spine Professional 编辑器版本匹配的 Stretchyman 工程。移动后腿的 IK 目标，对照开启拉伸时的效果，再检查沿路径排列、用于驱动网格的骨骼。图解展示了动画师怎样用少量控制点调整整条腿。
+
+标签: `Spine Professional` · `2D rigging` · `Path constraints` · `Stretch IK`. 资料审阅日期: 2026-12-03. 延伸阅读: [Spine 路径约束](https://esotericsoftware.com/spine-path-constraints)
+
+**[GDevelop · 让多层背景产生视差](https://gdevelop.io/game-example/free/parallax-scrolling)**
+
+在 GDevelop 打开可编辑的 Parallax scrolling 模板。运行场景，对照前景和远景的位移，打开事件表修改其中一层的移动幅度。再次经过同一段场景，观察景深的变化。
+
+标签: `GDevelop` · `Parallax` · `Layered backgrounds` · `Side scrolling`. 资料审阅日期: 2026-12-03. 延伸阅读: [平铺精灵对象](https://wiki.gdevelop.io/gdevelop5/objects/tiled_sprite/)
+
+**[Phaser · 沿形状轮廓发射粒子](https://phaser.io/oss/examples/v4.1.0/game%20objects/particle%20emitter/view/add-emit-zone)**
+
+可编辑的 Phaser 4.1 示例为一个发射器设置五种边缘区域和一套彩色光斑图集。修改采样点数量或某个形状的尺寸，再重新运行，比较各条轮廓上粒子的间隔。
+
+标签: `Phaser 4.1` · `Particle emitters` · `Edge zones` · `Geometry`. 资料审阅日期: 2026-12-03. 延伸阅读: [JavaScript 示例源码](https://github.com/phaserjs/examples/blob/master/public/src/game%20objects/particle%20emitter/add%20emit%20zone.js)
+
+**[Godot · 用着色器改变精灵颜色和位置](https://docs.godotengine.org/en/4.7/tutorials/shaders/your_first_shader/your_first_2d_shader.html)**
+
+在 Godot 4.7 中为 Sprite2D 指定 ShaderMaterial。采样精灵纹理，公开一个 uniform 参数并从脚本修改。再用 TIME 驱动顶点偏移，对照画面中的圆周运动与节点自身的变换值。
+
+标签: `Godot 4.7` · `CanvasItem shader` · `Sprite materials` · `Vertex animation`. 资料审阅日期: 2026-12-03. 延伸阅读: [CanvasItem 着色器参考](https://docs.godotengine.org/en/4.7/tutorials/shaders/shader_reference/canvas_item_shader.html)
+
+**[Bevy · 用带颜色的顶点绘制星形](https://bevy.org/examples/2d-rendering/mesh2d-manual/)**
+
+运行 Bevy 的 Manual Mesh 2D 示例，查看 Rust 代码中创建星形的部分。对照中心点、外轮廓、三角形索引和颜色缓冲区。修改一个点的位置或颜色，沿自定义渲染流程检查最后绘出的图形。
+
+标签: `Bevy` · `2D meshes` · `Vertex color` · `Rust`. 资料审阅日期: 2026-12-03. 延伸阅读: [Bevy 的 WebGPU 版本](https://bevy.org/examples-webgpu/2d-rendering/mesh2d-manual/)
+
+**[Phaser 4 · 打包并播放行走动画](https://www.codeandweb.com/texturepacker/tutorials/how-to-create-sprite-sheets-for-phaser)**
+
+完整项目附城市背景和逐帧角色图片。把精灵文件夹导入 TexturePacker，导出 Phaser 图集贴图和 JSON，再用帧名组成行走循环。教程中嵌有运行预览，方便对照最终效果。
+
+标签: `Phaser 4` · `TexturePacker` · `Sprite sheets` · `Frame animation`. 资料审阅日期: 2026-12-03. 延伸阅读: [源码仓库](https://github.com/CodeAndWeb/phaser-sprite-sheet-example)
+
+**[Aseprite · 批量导出像素图集](https://aseprite.org/docs/cli/#data)**
+
+从含有动画帧的 Aseprite 文件开始，照命令行示例组合批处理、紧密排布和数据导出。对照 PNG 和 JSON 找到指定帧、核对播放时长。引擎需要按动作名播放时，还可以导出帧标签。
+
+标签: `Pixel art` · `Sprite sheets` · `JSON` · `Batch export`. 资料审阅日期: 2026-12-03. 延伸阅读: [精灵图表示例](https://aseprite.org/docs/sprite-sheet/)
+
+**[Krita · 逐帧画出行走循环](https://docs.krita.org/en/user_manual/animation.html)**
+
+Krita 5.3 手册从空画布和角色草稿开始。调整关键帧间隔，把手臂单独放在动画图层，循环播放时留意脚底是否打滑。完成后可导出带序号的 PNG 帧序列，交给美术同伴或引擎导入器。
+
+标签: `Krita 5.3` · `Hand-drawn animation` · `Onion skinning` · `PNG sequence`. 资料审阅日期: 2026-12-03. 延伸阅读: [渲染图像序列](https://docs.krita.org/en/reference_manual/render_animation.html)
+
+**[Tiled · 为瓦片绘制碰撞轮廓](https://doc.mapeditor.org/en/stable/manual/editing-tilesets/#tile-collision-editor)**
+
+在 Tiled 1.12 打开图块集，在瓦片碰撞编辑器中给单个瓦片绘制轮廓。为轮廓添加属性，再打开地图的碰撞覆盖层，检查同一瓦片铺在不同位置时的效果。若要接入自有引擎，可按 JSON 格式说明读取导出的对象组。
+
+标签: `Tiled 1.12` · `Tilesets` · `Collision shapes` · `JSON`. 资料审阅日期: 2026-12-03. 延伸阅读: [Tiled JSON 瓦片对象](https://doc.mapeditor.org/en/stable/reference/json-map-format/#tile-definition)
+
+**[Spine · 组合可换装的角色](https://esotericsoftware.com/spine-examples-mix-and-match)**
+
+下载与自己 Spine Professional 编辑器版本匹配的 Mix and Match 工程。在皮肤视图固定多个部件并播放动画。展开背包或头发，观察部件专用的骨骼和约束如何随同一角色一起运动。
+
+标签: `Spine Professional` · `Character customization` · `Skins` · `2D rigging`. 资料审阅日期: 2026-12-03. 延伸阅读: [使用 Spine 皮肤](https://esotericsoftware.com/spine-skins)
+
+**[Rive · 让矢量画板响应指针](https://github.com/rive-app/rive-unity-examples/tree/main/getting-started)**
+
+用示例记录的 Unity 6000.0.63f1 打开 Rive 的 getting-started 工程，选择 DrawToCameraScene。场景将画板绘制到摄像机，并把鼠标输入传回画板。另一个 EventsScene 展示了工程怎样接收画板发出的事件。
+
+标签: `Rive` · `Unity 6` · `Vector animation` · `Pointer input`. 资料审阅日期: 2026-12-03. 延伸阅读: [示例场景说明](https://github.com/rive-app/rive-unity-examples#running-locally)
+
+**[Godot · 让二维轮廓投下阴影](https://store.godotengine.org/asset/godot-foundation/lights-and-shadows-2d-demo/)**
+
+先看浏览器演示，或下载适用于 Godot 4.7 的工程。检查场景中的 Light2D 与 LightOccluder2D 节点，在编辑器中移动光源或调整遮挡多边形，观察背景上的影子怎样变化。
+
+标签: `Godot 4.7` · `2D lighting` · `Occluders` · `Shadows`. 资料审阅日期: 2026-12-03. 延伸阅读: [打开演示](https://godotengine.github.io/godot-demo-projects/2d/lights_and_shadows/)
+
+**[SpriteKiln · 制作首个像素角色](https://github.com/LucasJRamos/spritekiln/blob/main/docs/tutorials/first-character.md)**
+
+从作者的入门教程和仓库示例开始。SpriteKiln 将 YAML 描述的模型渲染成不同朝向的动画帧，并为 Godot、Unity、MonoGame 等目标打包。普通示例资产和展示角色适用不同条款。
+
+标签: `pixel-art` · `sprite-animation` · `sprite-atlas` · `procedural-art`. 资料审阅日期: 2026-12-03. 延伸阅读: [源码仓库](https://github.com/LucasJRamos/spritekiln)
+
+**[ComfyUI · 保存并恢复概念图工作流](https://docs.comfy.org/get_started/first_generation)**
+
+按官方本机教程连接 Stable Diffusion 1.5 模型、提示词、采样器和 Save Image 节点。把示例提示词换成一种简单的游戏道具，运行后在输出目录找到 PNG。将未修改的 PNG 拖回画布，检查模型、提示词和节点连线是否重现。固定模型和种子，再比较两种提示词得到的图像。
+
+标签: `ComfyUI` · `Image generation` · `Concept art` · `Workflow metadata`. 资料审阅日期: 2026-12-10. 延伸阅读: [ComfyUI 界面与语言设置](https://docs.comfy.org/interface/overview)
+
 </details>
 
 <a id="3d"></a>
@@ -476,7 +1463,6 @@ Studio 支持场景搭建、脚本编写、协作和试玩，完成后可在 Rob
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
 | [Infinigen](https://github.com/princeton-vl/infinigen) · 2023 | 程序化生成自然与室内 Blender 场景，以及配套合成数据。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
-| [Holodeck](https://github.com/allenai/Holodeck) · 2023 | 根据文本布置带家具、可交互的 3D 室内环境。 | 研究与基准 | 需求规划 / 场景 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -486,12 +1472,6 @@ Studio 支持场景搭建、脚本编写、协作和试玩，完成后可在 Rob
 由随机种子、参数和资产生成器产生几何、材质、场景及标注，并提供 OBJ、OpenUSD 等导出文档。它是程序化系统，而非语言模型，可为 AI 开发流程提供可控场景与数据；实时游戏还需要优化、碰撞和玩法集成。
 
 标签: `Procedural generation` · `Blender` · `Synthetic data` · `Scenes`. 资料审阅日期: 2026-10-18. 延伸阅读: [项目与论文](https://infinigen.org/)
-
-**[Holodeck](https://github.com/allenai/Holodeck)**
-
-结合语言规划、资产检索与空间约束，将房间需求转成 AI2-THOR 场景，并提供 Unity 加载说明。评估主要面向具身 AI 环境生成，可借鉴布局与语义交互方法，但不能直接视为完整游戏关卡设计或商业发布方案。
-
-标签: `Text-to-scene` · `AI2-THOR` · `Spatial constraints` · `Embodied environments`. 资料审阅日期: 2026-10-18. 延伸阅读: [论文](https://arxiv.org/abs/2312.09067)
 
 </details>
 
@@ -512,34 +1492,27 @@ Studio 支持场景搭建、脚本编写、协作和试玩，完成后可在 Rob
 
 </details>
 
-### 论文
+### 文档
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
-| [Video2Game](https://github.com/video2game/video2game) · 2024 | 把真实世界视频重建成可在浏览器交互的 3D 环境。 | 研究与基准 | 美术资产 / 场景 / 世界模型 |
-| [BlenderLLM / BlendNet / CADBench](https://github.com/FreedomIntelligence/BlenderLLM) · 2024 | 研究文本到 Blender 脚本的系统，配有训练数据与建模基准。 | 研究与基准 | 美术资产 / 测试验证 |
-| [WonderWorld](https://arxiv.org/abs/2406.09394) · 2024 | 从单张图像构建可探索、可继续扩展的显式 3D 场景。 | 研究与基准 | 美术资产 / 场景 / 世界模型 |
+| [Game Animation Sample · 运动匹配工程](https://dev.epicgames.com/documentation/en-us/unreal-engine/game-animation-sample-project-in-unreal-engine) | 在完整的运动匹配角色工程中对照跑动、停步和翻越障碍。 | 指南与示例 | 美术资产 / 场景 / 测试验证 |
+| [Electric Dreams · 程序化森林工程](https://dev.epicgames.com/documentation/en-us/unreal-engine/electric-dreams-environment-in-unreal-engine) | 从单条样条的布景规则入手，查看如何用程序化图表构建整片森林。 | 指南与示例 | 美术资产 / 场景 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
 
-**[Video2Game](https://github.com/video2game/video2game)**
+**[Game Animation Sample · 运动匹配工程](https://dev.epicgames.com/documentation/en-us/unreal-engine/game-animation-sample-project-in-unreal-engine)**
 
-视频与相机信息经过重建、网格提取、外观烘焙和碰撞生成，进入 three.js 游戏环境。文档中的 UE 路线建议完全漫反射的烘焙网格，将烘焙高光维度设为零。它采用显式环境重建，仍有手工场景设置与物理集成，与预测下一帧的交互视频世界模型不同。
+工程首发于 UE 5.4，Epic 也发布了明确适配 UE 5.8 的更新。用 Epic Games 账户登录 Fab、加入库，再在启动器里选择对应版本创建工程。试玩障碍场后，打开动画蓝图与 Pose Search 数据库，查看系统如何挑选动作片段。
 
-标签: `Video-to-3D` · `Reconstruction` · `Three.js` · `Collision`. 资料审阅日期: 2026-10-19. 延伸阅读: [论文](https://arxiv.org/abs/2404.09833) · [固定版本的引擎交接建议](https://github.com/video2game/video2game/blob/7bcf8ae754240b9fd2de75a154eb73c75a146b79/readme.md#L256-L273)
+标签: `Unreal Engine` · `Motion Matching` · `Pose Search` · `Sample project`. 资料审阅日期: 2026-12-03. 延伸阅读: [在 Fab 获取工程](https://www.fab.com/listings/880e319a-a59e-4ed2-b268-b32dac7fa016) · [Epic 的 UE 5.8 发布说明](https://www.unrealengine.com/tech-blog/download-the-latest-game-animation-sample-project-now-updated-for-ue-5-8)
 
-**[BlenderLLM / BlendNet / CADBench](https://github.com/FreedomIntelligence/BlenderLLM)**
+**[Electric Dreams · 程序化森林工程](https://dev.epicgames.com/documentation/en-us/unreal-engine/electric-dreams-environment-in-unreal-engine)**
 
-BlenderLLM 从用户指令生成 bpy 建模脚本。仓库与公开数据文档记录约 12K 组 BlendNet 配对，CADBench 包含合成与论坛任务。评估集中在基础 CAD 风格建模和指令遵循；README 说明高级材质、多模态输入与多轮协作的限制，它不是游戏创作基准。
+此工程用于展示 UE 5.2 的程序化内容生成框架。用 Epic Games 账户登录 Fab，将免费环境加入库，再选择支持的编辑器版本创建工程。对照包含手工布景的 ElectricDreams_Env 和纯程序化的 ElectricDreams_PCG，然后打开规模更小的样条示例，单独检查一条组装规则。
 
-标签: `Text-to-bpy` · `CADBench` · `Dataset` · `Modeling benchmark`. 资料审阅日期: 2026-10-19. 延伸阅读: [论文](https://arxiv.org/abs/2412.14203) · [BlendNet 数据集](https://huggingface.co/datasets/FreedomIntelligence/BlendNet) · [CADBench](https://huggingface.co/datasets/FreedomIntelligence/CADBench) · [固定版本的发布数据集说明](https://github.com/FreedomIntelligence/BlenderLLM/blob/f778bfd6992ddd675f7615d0eaf965a8576f2879/README.md#L44-L50)
-
-**[WonderWorld](https://arxiv.org/abs/2406.09394)**
-
-利用 Fast Layered Gaussian Surfels 与引导式深度扩散，随相机移动和提示词变化连接新场景，提供显式空间表示与实时渲染，主要解决几何和外观问题。玩法交互、物理和持久动态状态仍需要另外实现。
-
-标签: `scene-generation` · `explicit-3d` · `Gaussian-surfels` · `camera-control` · `CVPR-2025`. 资料审阅日期: 2026-10-18. 延伸阅读: [项目](https://kovenyu.com/WonderWorld/)
+标签: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`. 资料审阅日期: 2026-12-03. 延伸阅读: [在 Fab 获取工程](https://www.fab.com/listings/d79688f5-29be-4fb2-a650-2d4a813f5306)
 
 </details>
 
@@ -547,6 +1520,15 @@ BlenderLLM 从用户指令生成 bpy 建模脚本。仓库与公开数据文档�
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
+| [Instant Meshes](https://github.com/wjakob/instant-meshes) | 为高密度道具模型重拓扑，用笔刷控制新网格的布线方向。 | 工具与平台 | 美术资产 |
+| [xatlas](https://github.com/jpcy/xatlas) | 自动展开 UV，把互不重叠的 UV 岛排入图集，供烘焙光照贴图使用。 | 工具与平台 | 美术资产 / 代码开发 |
+| [Blender Node Wrangler](https://github.com/blender/blender/tree/main/scripts/addons_core/node_wrangler) | 在 Blender 中按文件名识别成套 PBR 贴图，自动连接到 Principled BSDF 着色器。 | 工具与平台 | 美术资产 |
+| [gltfpack](https://github.com/zeux/meshoptimizer/blob/master/gltf/README.md) | 为 glTF 模型生成低细节网格，并在交付前压缩几何数据。 | 工具与平台 | 美术资产 / 发布 |
+| [Unity LOD Group](https://docs.unity.com/en-us/engine/6000.0/manual/analysis/graphics-performance-profiling/simplifying-distant-meshes-with-level-of-detail-lod/class-lodgroup) | 预览物体在屏幕上变小时，何时从精细网格切换到简化网格。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Khronos glTF Validator](https://github.khronos.org/glTF-Validator/) | 在浏览器或构建流程中检查 glTF 2.0 与 GLB 导出文件的格式错误。 | 工具与平台 | 美术资产 / 测试验证 / 发布 |
+| [Khronos KTX-Software](https://github.com/KhronosGroup/KTX-Software) | 把图片编码为 KTX2 纹理，检查它与 glTF 的 Basis Universal 扩展是否兼容。 | 工具与平台 | 美术资产 / 发布 |
+| [Live Link Face](https://dev.epicgames.com/documentation/en-us/metahuman/using-a-live-link-face-source) | 用支持的手机捕捉面部动作，实时驱动虚幻引擎中的 MetaHuman 角色。 | 工具与平台 | 美术资产 / 场景 |
+| [Unreal Engine IK Retargeter](https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-rig-animation-retargeting-in-unreal-engine) | 在比例不同的骨架之间重定向动画，导出前检查角色双脚能否稳稳着地。 | 工具与平台 | 美术资产 / 场景 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -554,6 +1536,11 @@ BlenderLLM 从用户指令生成 bpy 建模脚本。仓库与公开数据文档�
 | [TripoSR](https://github.com/VAST-AI-Research/TripoSR) · 2024 | 从单张图像快速重建 3D 物体，适合资产原型制作。 | 工具与平台 | 美术资产 |
 | [Meshy API](https://docs.meshy.ai/en) | 将 AI 模型生成、人形绑定和动画导出接入游戏资产流程的 API。 | 工具与平台 | 美术资产 / 场景 |
 | [HY-Motion 1.0](https://github.com/Tencent-Hunyuan/HY-Motion-1.0) · 2025 | 从文本生成人形骨骼动作，公开推理代码与模型权重。 | 工具与平台 | 美术资产 |
+| [ActorCore AccuRIG](https://actorcore.reallusion.com/auto-rig/accurig) | 为人形网格绑定骨架，导出前可以预览弯曲变形。 | 工具与平台 | 美术资产 |
+| [Cascadeur](https://cascadeur.com/) | 用关键帧制作角色动作，并借助物理辅助工具整理动捕数据。 | 工具与平台 | 美术资产 / 测试验证 |
+| [Material Maker](https://www.materialmaker.org/) | 在节点图中制作可平铺的 PBR 材质，导出引擎所需的贴图。 | 工具与平台 | 美术资产 / 场景 |
+| [MeshLab](https://www.meshlab.net/) | 清理扫描或生成的几何模型，减面后交付到游戏项目。 | 工具与平台 | 美术资产 / 发布 |
+| [Adobe Substance 3D Painter](https://www.adobe.com/products/substance3d/apps/painter.html) | 为游戏道具或角色烘焙网格贴图，直接在模型表面绘制 PBR 纹理。 | 工具与平台 | 美术资产 |
 | [Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | 按版本提供文生模型能力，分别控制几何和纹理随机种子。 | 工具与平台 | 美术资产 |
 | [Adobe Mixamo](https://www.mixamo.com/) | 为人形角色自动绑定骨骼，并将动作库中的动画适配到模型，接入游戏资产制作流程。 | 工具与平台 | 美术资产 |
 | [Blockbench](https://blockbench.net/) | 用桌面或网页编辑器制作低多边形 3D 道具和角色，绘制贴图并添加动画。 | 工具与平台 | 美术资产 |
@@ -561,6 +1548,60 @@ BlenderLLM 从用户指令生成 bpy 建模脚本。仓库与公开数据文档�
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
+
+**[Instant Meshes](https://github.com/wjakob/instant-meshes)**
+
+导入扫描模型，先求解方向场。沿瓶口等关键轮廓用笔刷引导布线，再求解位置场并导出网格。按游戏中的观察距离对比新旧模型的轮廓。展开 UV 或烘焙细节前，放大检查瓶口内侧和细窄把手是否变形。
+
+标签: `Retopology` · `Remeshing` · `Scanned meshes` · `Edge flow`. 资料审阅日期: 2026-12-12. 延伸阅读: [Instant Meshes 许可协议](https://github.com/wjakob/instant-meshes/blob/master/LICENSE.txt)
+
+**[xatlas](https://github.com/jpcy/xatlas)**
+
+把关卡网格交给 xatlas，调用 Generate 生成 UV 通道。导出时要使用返回的新网格。即使索引数不变，UV 接缝也可能让顶点数增加。换分辨率重烘时，可用 PackCharts 重新排列已有的 UV 岛。检查受光墙角有无接缝，并对比相邻墙面的纹素密度。
+
+标签: `UV unwrapping` · `Atlas packing` · `Lightmaps` · `UV seams`. 资料审阅日期: 2026-12-12. 延伸阅读: [生成 UV 的代码示例](https://github.com/jpcy/xatlas/tree/master/source/examples) · [xatlas 许可协议](https://github.com/jpcy/xatlas/blob/master/LICENSE)
+
+**[Blender Node Wrangler](https://github.com/blender/blender/tree/main/scripts/addons_core/node_wrangler)**
+
+启用 Node Wrangler，选中 Principled BSDF 节点。执行 Add Principled Texture Setup，选取同一道具的基础色、粗糙度、金属度和法线贴图。确认法线贴图经过 Normal Map 节点。若亮面反而发暗，核对文件名标签，并检查光泽度贴图是否先反相再接入 Roughness。
+
+标签: `PBR materials` · `Texture maps` · `Normal maps` · `Shader nodes`. 资料审阅日期: 2026-12-12. 延伸阅读: [查看贴图自动连接逻辑](https://github.com/blender/blender/blob/main/scripts/addons_core/node_wrangler/operators/add_principled_setup.py) · [贴图文件名识别规则](https://raw.githubusercontent.com/blender/blender/main/scripts/addons_core/node_wrangler/preferences.py)
+
+**[gltfpack](https://github.com/zeux/meshoptimizer/blob/master/gltf/README.md)**
+
+试做一档 LOD 时运行 gltfpack -i prop.glb -o lod.glb -si 0.5，目标是保留一半三角形。对比轮廓并核对实际面数，再用 -c 单独导出压缩版。加载器须支持 EXT_meshopt_compression 才能读取这份压缩文件。若游戏脚本要移动具名节点，可用 -kn 避免节点被合并。
+
+标签: `Mesh compression` · `Mesh simplification` · `LOD` · `glTF` · `meshoptimizer`. 资料审阅日期: 2026-12-12. 延伸阅读: [下载 gltfpack 可执行文件](https://github.com/zeux/meshoptimizer/releases) · [meshoptimizer 许可协议](https://github.com/zeux/meshoptimizer/blob/master/LICENSE.md)
+
+**[Unity LOD Group](https://docs.unity.com/en-us/engine/6000.0/manual/analysis/graphics-performance-profiling/simplifying-distant-meshes-with-level-of-detail-lod/class-lodgroup)**
+
+把同一棵树的精细版和简化版渲染器分配给两档 LOD。在检视面板里拖动相机图标越过分界线，观察场景视图中的树冠。切换阈值取决于树的屏幕高度占画面高度的比例。若轮廓跳变明显，可调整阈值或试用 Cross Fade。后者会在过渡期同时绘制两档网格。
+
+标签: `LOD` · `Mesh switching` · `Cross-fading` · `Unity`. 资料审阅日期: 2026-12-12. 延伸阅读: [网格 LOD 工作流程](https://docs.unity.com/en-us/engine/6000.0/manual/analysis/graphics-performance-profiling/simplifying-distant-meshes-with-level-of-detail-lod/level-of-detail) · [Unity 编辑器软件条款](https://unity.com/legal/editor-terms-of-service/software)
+
+**[Khronos glTF Validator](https://github.khronos.org/glTF-Validator/)**
+
+把 GLB 拖进浏览器即可在本地校验。根据报告中的问题代码和对象路径追查导出环节。批量检查时，把导出目录传给命令行工具并保留 JSON 报告。发现错误时，程序会返回非零退出码。修复后还要把文件载入目标引擎，检查材质和动画播放效果。
+
+标签: `glTF validation` · `GLB` · `Asset validation` · `Build automation`. 资料审阅日期: 2026-12-12. 延伸阅读: [命令行校验](https://github.com/KhronosGroup/glTF-Validator) · [校验问题代码表](https://github.com/KhronosGroup/glTF-Validator/blob/main/ISSUES.md)
+
+**[Khronos KTX-Software](https://github.com/KhronosGroup/KTX-Software)**
+
+保持图片尺寸和多级渐远纹理层数一致，用 ktx create 分别以 BasisLZ（ETC1S）和 UASTC LDR 4×4 编码同一张图。比较文件大小，在目标设备上检查轮廓和高光是否受损。用于 glTF 时，对选定文件运行 ktx validate --gltf-basisu。替换原图前，确认目标加载器可以完成纹理转码。
+
+标签: `Texture compression` · `KTX2` · `Basis Universal` · `UASTC` · `glTF`. 资料审阅日期: 2026-12-12. 延伸阅读: [KTX2 编码选项](https://github.khronos.org/KTX-Software/ktxtools/ktx_create.html) · [校验 glTF 使用的 KTX2 文件](https://github.khronos.org/KTX-Software/ktxtools/ktx_validate.html) · [KTX 组件许可协议](https://github.com/KhronosGroup/KTX-Software/blob/main/LICENSE.md)
+
+**[Live Link Face](https://dev.epicgames.com/documentation/en-us/metahuman/using-a-live-link-face-source)**
+
+在兼容的手机上启动 Live Link Face。在虚幻引擎中添加 Live Link Face 数据源，连接手机，把生成的 Subject 指定给角色。正式录制前，先眨眼并说一句短台词检查效果。若设备列表中找不到手机，检查手机与电脑是否在同一子网，并确认应用正在运行。
+
+标签: `Facial motion capture` · `Live Link` · `MetaHuman` · `Unreal Engine`. 资料审阅日期: 2026-12-12. 延伸阅读: [支持的采集设备](https://dev.epicgames.com/documentation/metahuman/metahuman-animator-capture-device-requirements) · [iOS 版 Live Link Face](https://apps.apple.com/us/app/live-link-face/id1495370836) · [Android 版 Live Link Face](https://play.google.com/store/apps/details?id=com.epicgames.facelink)
+
+**[Unreal Engine IK Retargeter](https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-rig-animation-retargeting-in-unreal-engine)**
+
+在源角色和目标角色的 IK Rig 中分别定义对应的腿部骨骼链。对齐重定向姿势后，在目标角色上预览行走循环。停在脚掌应当踩稳的时刻，再向前逐帧查看。若出现滑步或悬空，先检查骨骼链映射、IK 目标和根节点偏移，再导出动画。
+
+标签: `Animation retargeting` · `Inverse kinematics` · `Foot contact` · `Unreal Engine`. 资料审阅日期: 2026-12-12. 延伸阅读: [双足角色动画重定向示例](https://dev.epicgames.com/documentation/en-us/unreal-engine/retargeting-bipeds-with-ik-rig-in-unreal-engine) · [Unreal Engine 最终用户许可协议](https://www.unrealengine.com/eula/unreal)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -612,6 +1653,36 @@ BlenderLLM 从用户指令生成 bpy 建模脚本。仓库与公开数据文档�
 - **源码 · 模型:** [动作实现源码](https://github.com/Tencent-Hunyuan/HY-Motion-1.0). 公开的推理与可视化实现，权重通过独立链接提供；不含完整游戏项目。
 - **教程 · 教程:** [安装与动作工作流](https://github.com/Tencent-Hunyuan/HY-Motion-1.0/blob/master/README.md). 官方设置、CLI 推理、本地 UI 和提示编写指南。本地执行需要文档所述 GPU 资源。
 
+**[ActorCore AccuRIG](https://actorcore.reallusion.com/auto-rig/accurig)**
+
+在角色上放置并调整关节标记，用测试姿势观察肩部和手指是否扭曲，再将绑定好的 FBX 导入目标引擎制作动画。
+
+标签: `Character rigging` · `Skeletons` · `Skinning` · `FBX`. 资料审阅日期: 2026-12-03. 延伸阅读: [Rigging and export workflow](https://www.reallusion.com/auto-rig/accurig/)
+
+**[Cascadeur](https://cascadeur.com/)**
+
+先确定起跳和落地姿势，再检查重心轨迹与脚部接触。把调整后的动作放进游戏，对照角色控制器检查起跳时机和落地节奏。
+
+标签: `Character animation` · `Keyframes` · `Mocap cleanup` · `Physics`. 资料审阅日期: 2026-12-03.
+
+**[Material Maker](https://www.materialmaker.org/)**
+
+用同一套图案驱动地砖的颜色、凹凸和粗糙度。选择 Godot、Unity 或 Unreal 的导出预设，再在关卡灯光下检查材质效果。
+
+标签: `Procedural materials` · `PBR` · `Node graph` · `Open source`. 资料审阅日期: 2026-12-03. 延伸阅读: [源码仓库](https://github.com/RodZill4/material-maker)
+
+**[MeshLab](https://www.meshlab.net/)**
+
+检查道具网格中重复的面和游离几何体，再制作低面数副本。导入游戏场景前，对照原模型检查轮廓和法线。
+
+标签: `Mesh cleanup` · `Decimation` · `Geometry` · `Open source`. 资料审阅日期: 2026-12-03. 延伸阅读: [源码仓库](https://github.com/cnr-isti-vclab/meshlab)
+
+**[Adobe Substance 3D Painter](https://www.adobe.com/products/substance3d/apps/painter.html)**
+
+为已展开 UV 的道具烘焙网格贴图，分层绘制金属漆面和边缘磨损，再按目标引擎材质输入所需的预设导出整套纹理。
+
+标签: `Texture painting` · `PBR` · `Mesh maps` · `Baking`. 资料审阅日期: 2026-12-03.
+
 **[Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html)**
 
 H3 文生模型请求 v3.1-20260211 与 v3.0-20250812 提供独立几何、纹理种子及 PBR 控制。保存 model_version 与任务 ID，使用提交请求的 API Key 查询，并及时下载成功输出：文件 URL 默认五分钟过期。复杂输入可能导致低多边形生成失败；跨版本复现、输出权利、取消端点和重试费用仍需确认。
@@ -643,6 +1714,26 @@ H3 文生模型请求 v3.1-20260211 与 v3.0-20250812 提供独立几何、纹�
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
 | [Blender Python · API Quickstart](https://github.com/blender/blender/blob/main/doc/python_api/rst/info_quickstart.rst) | Blender 官方 Python API 入门，介绍 bpy 数据、上下文、操作器和 Python 操作。 | 指南与示例 | 代码开发 / 美术资产 / 场景 / 测试验证 |
+| [Blender · 标记接缝并展开网格 UV](https://docs.blender.org/manual/en/5.3/modeling/meshes/uv/unwrapping/seams.html) | 为网格选择接缝，把表面展开为可绘制或烘焙纹理的 UV 岛。 | 指南与示例 | 美术资产 |
+| [Godot · 用模块网格绘制三维关卡](https://docs.godotengine.org/en/4.7/tutorials/3d/using_gridmaps.html) | 把可复用的三维部件整理成 MeshLibrary，再在 GridMap 上铺出关卡。 | 指南与示例 | 美术资产 / 场景 |
+| [Unreal · 为椅子拟合碰撞体](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-collisions-with-static-meshes-in-unreal-engine) | 为椅架制作碰撞体，同时给椅面上方留出可进入的空间。 | 指南与示例 | 美术资产 / 场景 |
+| [Godot · 用状态图连接角色动画](https://docs.godotengine.org/en/4.7/tutorials/animation/animation_tree.html) | 将 AnimationPlayer 中的动作片段组织成具名状态，并为状态设置切换条件。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Three.js · 用 IK 目标控制手部姿势](https://threejs.org/examples/webgl_animation_skinning_ik.html) | 拖动目标，让角色的手臂关节实时求解伸手姿势。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Three.js · 混合同一网格的两种形变](https://threejs.org/examples/webgl_morphtargets.html) | 分别控制圆化和扭转的权重，让同一立方体产生组合形变。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Bevy · 将自定义顶点属性传给材质](https://bevy.org/examples/shaders/custom-vertex-attribute/) | 把立方体顶点缓冲区里的额外混合色传给 WGSL 材质着色器。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Unreal · 用 Niagara 绘制连续飘带](https://dev.epicgames.com/documentation/en-us/unreal-engine/how-to-create-a-ribbon-effect-in-niagara-for-unreal-engine) | 使用飘带渲染器连接发射出的粒子，形成连续轨迹。 | 指南与示例 | 美术资产 / 场景 |
+| [Babylon.js · 为测试关卡烘焙光照贴图](https://doc.babylonjs.com/guidedLearning/lightmaps/) | 在 Blender 中使用第二套 UV 烘焙光照，再到 Babylon.js 关卡中查看结果。 | 指南与示例 | 美术资产 / 场景 |
+| [Three.js · 在网格表面投射贴花](https://threejs.org/examples/webgl_decals.html) | 点击弯曲的模型表面，添加贴合曲面的贴花。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Blockbench · 为基岩版制作机器人模型和动画](https://www.blockbench.net/wiki/guides/bedrock-modeling/) | 从方块搭出机器人，建立具名骨骼、绘制纹理，并制作专属动画。 | 指南与示例 | 美术资产 / 场景 |
+| [glTF · 拆解玩具车的多层材质](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) | 在同一个可下载的 glTF 2.0 模型中，对照清漆、透射与绒面效果。 | 指南与示例 | 美术资产 / 场景 |
+| [Godot 4.5 · 从 Blender 导入带动画的 GLB](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html) | 把 Blender 场景导出为 glTF 2.0 二进制文件，再到 Godot 4.5 中检查导入的场景。 | 指南与示例 | 美术资产 / 场景 |
+| [Three.js · 混合角色的待机、行走与奔跑动作](https://threejs.org/examples/webgl_animation_skinning_blending.html) | 在可交互示例里切换待机、行走和奔跑，观察同一角色的动作如何平滑过渡。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Blender · 把高模细节烘焙到低模](https://docs.blender.org/manual/en/5.3/render/cycles/baking.html) | 将高模表面细节烘焙为切线空间法线贴图，供已展开 UV 的游戏低模使用。 | 指南与示例 | 美术资产 |
+| [glTF · 在同一双鞋上切换材质](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/MaterialsVariantsShoe) | 在一个 GLB 中切换三种配色，观察网格和大部分纹理怎样复用。 | 指南与示例 | 美术资产 / 场景 |
+| [Godot · 检查网格的细节层级](https://docs.godotengine.org/en/stable/tutorials/3d/mesh_lod.html) | 观察导入网格在屏幕上缩小时，何时切换到三角形更少的版本。 | 指南与示例 | 美术资产 / 场景 |
+| [Godot · 让不同人形骨架共享动画](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html) | 建立骨骼映射，让两套不同的人形骨架播放同一个动画库。 | 指南与示例 | 美术资产 / 场景 |
+| [Unreal · 让扬尘对准落脚时刻](https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-for-niagara-effects-in-unreal-engine) | 在脚底触地的那一帧，让奔跑动画触发一次 Niagara 扬尘。 | 指南与示例 | 美术资产 / 场景 |
+| [Unity · 拆解火焰粒子图](https://discussions.unity.com/t/getting-started-with-the-vfx-graph-in-unity-6/1617550) | 把现成的火焰预制体放进 Unity 6 场景，查看粒子如何生成并绘制。 | 指南与示例 | 美术资产 / 场景 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -652,6 +1743,126 @@ H3 文生模型请求 v3.1-20260211 与 v3.0-20250812 提供独立几何、纹�
 重点区分直接访问数据与依赖当前模式、选择和视口的操作。bpy.ops 的 poll 检查可能因上下文不符而失败；资产脚本应读取实际状态并核验输出，不能只检查语法。
 
 标签: `Blender` · `Python` · `bpy` · `Context` · `Automation`. 资料审阅日期: 2026-10-18. 延伸阅读: [API 文档](https://docs.blender.org/api/current/)
+
+**[Blender · 标记接缝并展开网格 UV](https://docs.blender.org/manual/en/5.3/modeling/meshes/uv/unwrapping/seams.html)**
+
+在 Blender 5.3 编辑模式中选择边、标记接缝并展开面。在 UV 编辑器查看各个 UV 岛，再换一条接缝重新展开，比较两次布局。手册还说明了怎样从已有 UV 岛反向生成接缝标记。
+
+标签: `Blender 5.3` · `UV mapping` · `Seams` · `UV islands`. 资料审阅日期: 2026-12-03. 延伸阅读: [UV 展开概览](https://docs.blender.org/manual/en/5.3/modeling/meshes/uv/unwrapping/introduction.html)
+
+**[Godot · 用模块网格绘制三维关卡](https://docs.godotengine.org/en/4.7/tutorials/3d/using_gridmaps.html)**
+
+下载 Godot 4.7 指南附带的 Godot 4 起步工程。打开 mesh_library_source 场景，为需要碰撞的部件设置形状并导出库。随后从 GridMap 面板选择部件，在关卡中放置和旋转它们。
+
+标签: `Godot 4.7` · `MeshLibrary` · `GridMap` · `Modular levels`. 资料审阅日期: 2026-12-03. 延伸阅读: [GridMap 入门工程 ZIP](https://github.com/godotengine/godot-docs-project-starters/releases/download/latest-4.x/gridmap_starter.zip)
+
+**[Unreal · 为椅子拟合碰撞体](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-collisions-with-static-meshes-in-unreal-engine)**
+
+在 Unreal Engine 5.9 的静态网格编辑器中打开 Starter Content 的 SM_Door 和 SM_Chair。比较单个基础形状、多个组合形状以及自动凸包碰撞，在关卡中重点检查坐垫上方的空隙。
+
+标签: `Unreal Engine 5.9` · `Static meshes` · `Collision hulls` · `Level props`. 资料审阅日期: 2026-12-03. 延伸阅读: [简单和复杂碰撞](https://dev.epicgames.com/documentation/en-us/unreal-engine/simple-versus-complex-collision-in-unreal-engine)
+
+**[Godot · 用状态图连接角色动画](https://docs.godotengine.org/en/4.7/tutorials/animation/animation_tree.html)**
+
+将 Godot 4.7 的 AnimationTree 指向角色的 AnimationPlayer，选择状态机作为根节点。添加动作、连接过渡，并用播放对象的 travel() 切换到目标状态。观察状态图经过哪些节点，再调整过渡的交叉淡化时间。
+
+标签: `Godot 4.7` · `AnimationTree` · `State machines` · `Transitions`. 资料审阅日期: 2026-12-03. 延伸阅读: [动画状态机播放 API](https://docs.godotengine.org/en/4.7/classes/class_animationnodestatemachineplayback.html)
+
+**[Three.js · 用 IK 目标控制手部姿势](https://threejs.org/examples/webgl_animation_skinning_ik.html)**
+
+Three.js 示例载入已绑定骨骼的角色，并在左手目标上添加变换控件。拖动目标，切换自动 IK 更新或只执行一次求解，然后在源码中检查传给 CCDIKSolver 的骨骼链。
+
+标签: `Three.js` · `CCDIKSolver` · `Skeletal animation` · `Inverse kinematics`. 资料审阅日期: 2026-12-03. 延伸阅读: [源码与场景署名](https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/webgl_animation_skinning_ik.html)
+
+**[Three.js · 混合同一网格的两种形变](https://threejs.org/examples/webgl_morphtargets.html)**
+
+打开 Morph Targets 示例，分别拖动 Spherify、Twist，再同时调节两者。源码为同一个细分立方体构建两组目标顶点坐标，写入 morphAttributes.position。沿滑块事件查看 morphTargetInfluences 的变化。
+
+标签: `Three.js` · `Morph targets` · `Mesh deformation` · `Vertex positions`. 资料审阅日期: 2026-12-03. 延伸阅读: [形变目标示例源码](https://github.com/mrdoob/three.js/blob/dev/examples/webgl_morphtargets.html)
+
+**[Bevy · 将自定义顶点属性传给材质](https://bevy.org/examples/shaders/custom-vertex-attribute/)**
+
+运行浏览器示例，查看 Rust 中 ATTRIBUTE_BLEND_COLOR 的定义。沿网格和材质管线追踪它的数据格式及着色器输入位置，再改动储存值，对照立方体的着色变化。
+
+标签: `Bevy` · `WGSL` · `Vertex attributes` · `Custom materials`. 资料审阅日期: 2026-12-03. 延伸阅读: [Bevy 的 WebGPU 版本](https://bevy.org/examples-webgpu/shaders/custom-vertex-attribute/)
+
+**[Unreal · 用 Niagara 绘制连续飘带](https://dev.epicgames.com/documentation/en-us/unreal-engine/how-to-create-a-ribbon-effect-in-niagara-for-unreal-engine)**
+
+根据 Epic 的 Unreal Engine 5.9 教程创建 Niagara 系统，为飘带渲染器指定插件内的 DefaultRibbonMaterial。设置连续发射速率并在关卡中预览，修改宽度、颜色或粒子寿命，对照教程展示的轨迹。
+
+标签: `Unreal Engine 5.9` · `Niagara` · `Ribbon renderer` · `Particle trails`. 资料审阅日期: 2026-12-03. 延伸阅读: [Niagara 特效教程](https://dev.epicgames.com/documentation/en-us/unreal-engine/tutorials-for-niagara-effects-in-unreal-engine)
+
+**[Babylon.js · 为测试关卡烘焙光照贴图](https://doc.babylonjs.com/guidedLearning/lightmaps/)**
+
+从指南中的关卡白盒开始，分别建立平铺材质 UV 和打包后的光照贴图 UV。在 Blender 中烘焙关卡光照，再打开 Babylon.js Playground 查看贴图的接入方式，以及墙面和地面之间的光照过渡。
+
+标签: `Babylon.js` · `Blender` · `Lightmaps` · `Secondary UVs`. 资料审阅日期: 2026-12-03. 延伸阅读: [在 Playground 中打开完成的场景](https://playground.babylonjs.com/#SSD1Q5#1)
+
+**[Three.js · 在网格表面投射贴花](https://threejs.org/examples/webgl_decals.html)**
+
+Three.js 示例对 Lee Perry-Smith 头部模型进行射线拾取。用缩放与旋转选项比较贴花效果，检查源码如何把命中位置和朝向传给 DecalGeometry，再移除贴花并试试另一处曲面。
+
+标签: `Three.js` · `DecalGeometry` · `Raycasting` · `Surface details`. 资料审阅日期: 2026-12-03. 延伸阅读: [源码与模型署名](https://github.com/mrdoob/three.js/blob/dev/examples/webgl_decals.html)
+
+**[Blockbench · 为基岩版制作机器人模型和动画](https://www.blockbench.net/wiki/guides/bedrock-modeling/)**
+
+按 Blockbench 官方维基的 Minecraft 基岩版练习操作。用骨骼层级组织方块并设置轴心，绘制纹理模板，再在时间线上为机器人添加关键帧。最后通过基岩版动画控制器把动作接到实体上。
+
+标签: `Blockbench` · `Minecraft Bedrock` · `Cube modeling` · `Character animation`. 资料审阅日期: 2026-12-03. 延伸阅读: [Bedrock 实体建模与动画](https://learn.microsoft.com/en-us/minecraft/creator/documents/entitymodelingandanimation?view=minecraft-bedrock-stable)
+
+**[glTF · 拆解玩具车的多层材质](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar)**
+
+在 Khronos 示例查看器中打开 Toy Car，切换八个示例摄像机，对照不同表面的材质。下载 GLB 或打开 JSON 版本，找到 KHR_materials_clearcoat、KHR_materials_transmission 和 KHR_materials_sheen 对应的定义。
+
+标签: `glTF 2.0` · `PBR` · `Clearcoat` · `Transmission` · `Sheen`. 资料审阅日期: 2026-12-03. 延伸阅读: [在示例查看器打开玩具车模型](https://github.khronos.org/glTF-Sample-Viewer-Release/?model=https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb)
+
+**[Godot 4.5 · 从 Blender 导入带动画的 GLB](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html)**
+
+在 Blender 里给网格的变换打上关键帧，导出 .glb，放入 Godot 项目并预览动画。可另行导入 Khronos 的 BoxAnimated 对照样本。内层盒子应升起、翻转后落回，旋转或位移轨道缺失时很容易发现。
+
+标签: `Godot 4.5` · `Blender` · `glTF 2.0` · `Animation import`. 资料审阅日期: 2026-12-03. 延伸阅读: [BoxAnimated 示例资产](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BoxAnimated)
+
+**[Three.js · 混合角色的待机、行走与奔跑动作](https://threejs.org/examples/webgl_animation_skinning_blending.html)**
+
+r187 示例加载 Soldier.glb，创建 AnimationMixer，并让同一副骨架播放三段动作。从走路切到奔跑后，改变过渡时长或混合权重，对照观察切换时角色的步态。
+
+标签: `Three.js r187` · `glTF` · `Skeletal animation` · `Crossfading`. 资料审阅日期: 2026-12-03. 延伸阅读: [示例源码（r187）](https://github.com/mrdoob/three.js/blob/r187/examples/webgl_animation_skinning_blending.html) · [示例资产（r187）](https://github.com/mrdoob/three.js/blob/r187/examples/models/gltf/Soldier.glb)
+
+**[Blender · 把高模细节烘焙到低模](https://docs.blender.org/manual/en/5.3/render/cycles/baking.html)**
+
+Blender 5.3 的 Cycles 手册说明如何把所选物体的法线烘焙到活动网格。在低模上指定目标图像纹理，选择切线空间法线并烘焙。检查生成的 RGB 贴图，再通过法线贴图节点接回材质，对照表面明暗。
+
+标签: `Blender 5.3` · `Cycles` · `Normal maps` · `Texture baking`. 资料审阅日期: 2026-12-03. 延伸阅读: [法线贴图节点](https://docs.blender.org/manual/en/5.3/render/shader_nodes/displacement/normal_map.html)
+
+**[glTF · 在同一双鞋上切换材质](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/MaterialsVariantsShoe)**
+
+在 Khronos 示例查看器打开 Shopify 的 Materials Variants Shoe，也可以直接下载模型。切换 Beach、Midnight 与 Street 三种配色。检查 glTF 2.0 源数据，查看 KHR_materials_variants 如何把选项对应到同一网格上的不同材质。
+
+标签: `glTF 2.0` · `Material variants` · `GLB` · `Shared geometry`. 资料审阅日期: 2026-12-03. 延伸阅读: [在示例查看器中打开模型](https://github.khronos.org/glTF-Sample-Viewer-Release/?model=https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/MaterialsVariantsShoe/glTF-Binary/MaterialsVariantsShoe.glb)
+
+**[Godot · 检查网格的细节层级](https://docs.godotengine.org/en/stable/tutorials/3d/mesh_lod.html)**
+
+在 Godot 4.7 导入三维场景时启用网格 LOD 生成。在编辑器中打开线框调试视图，调整以像素计的切换阈值。对照同一物体的轮廓和三角形密度，再为场景选定参数。
+
+标签: `Godot 4.7` · `Mesh LOD` · `Wireframe` · `Asset import`. 资料审阅日期: 2026-12-03. 延伸阅读: [高级场景导入设置](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_3d_scenes/advanced_import_settings.html)
+
+**[Godot · 让不同人形骨架共享动画](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html)**
+
+在 Godot 4.7 的高级导入设置中指定 BoneMap 和 SkeletonProfileHumanoid。核对静置姿态与骨骼对应关系，将动作作为 AnimationLibrary 导入，再在第二个角色上预览。手册还说明了位置归一化如何影响不同身高的角色。
+
+标签: `Godot 4.7` · `Humanoid rigs` · `Retargeting` · `AnimationLibrary`. 资料审阅日期: 2026-12-03. 延伸阅读: [人形骨架配置](https://docs.godotengine.org/en/stable/classes/class_skeletonprofilehumanoid.html)
+
+**[Unreal · 让扬尘对准落脚时刻](https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-for-niagara-effects-in-unreal-engine)**
+
+Epic 的 Unreal Engine 5.9 教程从第三人称模板开始，制作尘土材质和 Niagara 爆发效果。调整粒子数量、速度和阻力，在脚部触地处放置动画通知。操控角色，观察烟尘出现的时刻和离地高度。
+
+标签: `Unreal Engine 5.9` · `Niagara` · `Particles` · `Animation notifies`. 资料审阅日期: 2026-12-03. 延伸阅读: [Niagara 特效概览](https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-visual-effects-in-niagara-for-unreal-engine)
+
+**[Unity · 拆解火焰粒子图](https://discussions.unity.com/t/getting-started-with-the-vfx-graph-in-unity-6/1617550)**
+
+安装 Visual Effect Graph，在包管理器导入 Additions 示例。把火焰预制体拖入层级面板并打开特效图，再对照烟雾和火星预制体，观察不同效果使用的粒子行为。附带的包手册对应 17.2。
+
+标签: `Unity 6` · `VFX Graph 17.2` · `Fire` · `Particles`. 资料审阅日期: 2026-12-03. 延伸阅读: [Visual Effect Graph 17.2 示例](https://docs.unity3d.com/Packages/com.unity.visualeffectgraph@17.2/manual/sample-content.html)
 
 </details>
 
@@ -680,10 +1891,45 @@ H3 文生模型请求 v3.1-20260211 与 v3.0-20250812 提供独立几何、纹�
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
+| [Godot · 随游戏状态切换音乐](https://docs.godotengine.org/en/4.7/classes/class_audiostreaminteractive.html) | 为探索和战斗导入不同曲段，通过转场表控制切换时机。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Unreal · 让声音按节拍准确入场](https://dev.epicgames.com/documentation/en-us/unreal-engine/overview-of-quartz-in-unreal-engine) | 用 Quartz 时钟和量化边界，让音频在指定节拍或小节开始。 | 指南与示例 | 美术资产 / 代码开发 |
+| [GameMaker · 让声音随对象移动](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Audio/Audio_Emitters/audio_emitter_position.htm) | 将发声器绑到对象上，移动听者并比较同一个音效的方位变化。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Unreal · 为场景声音划定播放范围](https://dev.epicgames.com/documentation/en-us/unreal-engine/sound-attenuation-in-unreal-engine) | 给局部环境声选择衰减形状，并在关卡不同位置试听。 | 指南与示例 | 美术资产 / 场景 |
+| [Xbox 无障碍 · 设计台词字幕和音效说明](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/104) | 参考官方案例，设计发言者标识、可调字幕，以及关键信息音效的文字说明。 | 指南与示例 | 美术资产 / 发布 |
 | [Godot · Game Audio](https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html) | 用 Godot 音频总线分组处理配乐、音效和对白，并在场景中配置播放。 | 指南与示例 | 场景 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
+
+**[Godot · 随游戏状态切换音乐](https://docs.godotengine.org/en/4.7/classes/class_audiostreaminteractive.html)**
+
+新建 AudioStreamInteractive，设置起始曲段，再为两个曲段添加转场并选择退出与进入时机。通过 AudioStreamPlaybackInteractive 触发切换，反复改变游戏状态，试听转场时机和淡入淡出。
+
+标签: `Godot 4.7` · `Adaptive music` · `Transitions` · `GDScript`. 资料审阅日期: 2026-12-03. 延伸阅读: [交互播放 API](https://docs.godotengine.org/en/4.7/classes/class_audiostreamplaybackinteractive.html)
+
+**[Unreal · 让声音按节拍准确入场](https://dev.epicgames.com/documentation/en-us/unreal-engine/overview-of-quartz-in-unreal-engine)**
+
+UE 5.9 文档介绍 Quartz 时钟、播放调度和蓝图量化事件。把循环伴奏和第二段音频放在同一时钟上，先让第二段在下一拍进入，再改为下一小节，试听时机差异。
+
+标签: `Unreal Engine 5.9` · `Quartz` · `Blueprint` · `Adaptive music`. 资料审阅日期: 2026-12-03.
+
+**[GameMaker · 让声音随对象移动](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Audio/Audio_Emitters/audio_emitter_position.htm)**
+
+按 LTS 手册示例创建发声器，用对象坐标更新其位置，再从该发声器播放音效。在房间内移动听者或发声器，比较左右方位的变化。对象销毁后也可按文档释放发声器。
+
+标签: `GameMaker` · `GML` · `Spatial audio` · `Sound effects`. 资料审阅日期: 2026-12-03. 延伸阅读: [通过发声器播放](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Audio/Audio_Emitters/audio_play_sound_on.htm) · [释放发声器](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Audio/Audio_Emitters/audio_emitter_free.htm)
+
+**[Unreal · 为场景声音划定播放范围](https://dev.epicgames.com/documentation/en-us/unreal-engine/sound-attenuation-in-unreal-engine)**
+
+在 UE 5.9 新建 Sound Attenuation 资产并分配给循环声音。比较球形和盒形，调节内部尺寸与衰减距离，再移动听者穿过边界。试着将长条形范围用于走廊并与点声源对照。
+
+标签: `Unreal Engine 5.9` · `Spatial audio` · `Attenuation` · `Ambience`. 资料审阅日期: 2026-12-03.
+
+**[Xbox 无障碍 · 设计台词字幕和音效说明](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/104)**
+
+比较示例如何标注说话者，以及如何提示画面外声音和非台词音效。针对一段场景确定发言者标识、字号和字幕背景选项；关闭声音后检查台词字幕与关键音效说明是否仍易懂。
+
+标签: `Xbox` · `Subtitles` · `Closed captions` · `Accessibility`. 资料审阅日期: 2026-12-03.
 
 **[Godot · Game Audio](https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html)**
 
@@ -697,6 +1943,7 @@ H3 文生模型请求 v3.1-20260211 与 v3.0-20250812 提供独立几何、纹�
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
+| [Godot AudioStreamSynchronized](https://docs.godotengine.org/en/stable/classes/class_audiostreamsynchronized.html) | 同步播放音乐分轨，在场景气氛变紧张时逐渐突出鼓声。 | 工具与平台 | 美术资产 / 场景 / 代码开发 |
 | [ElevenLabs Sound Effects](https://elevenlabs.io/docs/overview/capabilities/sound-effects) | 通过网页或 API，从文本生成游戏音效、拟音与循环环境声。 | 工具与平台 | 美术资产 |
 | [Stable Audio Open 1.0](https://huggingface.co/stabilityai/stable-audio-open-1.0) · 2024 | 提供可下载的文生音频权重与本地工具，面向音效和现场录音。 | 工具与平台 | 美术资产 |
 | [ElevenLabs Music](https://elevenlabs.io/docs/overview/capabilities/music) | 支持编曲计划、参考音频和分段编辑的提示式音乐生成。 | 工具与平台 | 美术资产 |
@@ -710,9 +1957,19 @@ H3 文生模型请求 v3.1-20260211 与 v3.0-20250812 提供独立几何、纹�
 | [Piper TTS](https://github.com/OHF-Voice/piper1-gpl) | 使用可下载的语音模型，离线把文字合成为旁白或对白占位音频。 | 工具与平台 | 美术资产 |
 | [FMOD Studio](https://www.fmod.com/products/studio) | 为 Unity 和 Unreal Engine 项目制作自适应音乐和事件驱动音效。 | 工具与平台 | 美术资产 / 场景 / 发布 |
 | [Audiokinetic Wwise](https://info.audiokinetic.com/wwise-product-launcher-introduction) | 在 Unity 和 Unreal Engine 中接入交互式音乐、空间音频及随游戏状态变化的混音。 | 工具与平台 | 美术资产 / 场景 / 发布 |
+| [ChipTone](https://sfbgames.itch.io/chiptone) | 制作菜单选择、拾取物品和操作出错时的短音效，导出为 WAV。 | 工具与平台 | 美术资产 / 测试验证 |
+| [BeepBox](https://www.beepbox.co/) | 在浏览器里编写可循环的标题曲或关卡配乐，用链接分享可继续编辑的编曲。 | 工具与平台 | 美术资产 / 测试验证 |
+| [Unity Audio Mixer](https://docs.unity3d.com/Manual/AudioMixer.html) | 将音乐、对白和音效分别送入混音组，为游玩和菜单状态保存不同的混音。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Unreal Engine MetaSounds](https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-quick-start) | 用游戏运行时的数据驱动程序化音效，例如让风声随角色移动速度而增强。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
+
+**[Godot AudioStreamSynchronized](https://docs.godotengine.org/en/stable/classes/class_audiostreamsynchronized.html)**
+
+导出起点和时长相同的旋律与鼓点循环，放入同一个 AudioStreamSynchronized 资源。用 AudioStreamPlayer 一次启动两轨，玩家接近危险区域时通过 set_sync_stream_volume 提高鼓轨音量。连续试听几次循环接缝。只要有分轨在循环，播放就会继续，因此还要检查场景结束时音乐能否按时停止。
+
+标签: `Adaptive music` · `Music stems` · `Synchronized playback` · `Godot`. 资料审阅日期: 2026-12-12. 延伸阅读: [播放背景音乐](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) · [Godot 引擎许可协议](https://godotengine.org/license/)
 
 **[ElevenLabs Sound Effects](https://elevenlabs.io/docs/overview/capabilities/sound-effects)**
 
@@ -800,13 +2057,145 @@ Lyria 3 Clip 和 Pro 均为预览版托管模型，可通过 API 或云端工作
 
 标签: `Engine integration` · `Interactive music` · `Audio middleware` · `Spatial audio` · `Unity` · `Unreal Engine`. 资料审阅日期: 2026-11-26. 延伸阅读: [官方 Unity 与 Unreal 示例](https://github.com/audiokinetic/Gyms) · [游戏许可与 Indie 资格](https://www.audiokinetic.com/en/wwise/pricing/for-games/) · [Audiokinetic Indie 许可概览](https://www.youtube.com/watch?v=IJ_Me34lexE)
 
+**[ChipTone](https://sfbgames.itch.io/chiptone)**
+
+先从预设起步，把声音放到按钮上连续试按，再调整音高和时长，让每一声都听得清。可在浏览器中使用，也可下载 Windows 或 macOS 版。SFB Games 允许按 CC0 条款使用工具生成的声音。
+
+标签: `UI sounds` · `Short cues` · `Sound synthesis` · `WAV` · `CC0`. 资料审阅日期: 2026-12-03. 延伸阅读: [Browser editor and desktop downloads](https://sfbgames.itch.io/chiptone#download)
+
+**[BeepBox](https://www.beepbox.co/)**
+
+先写一小段旋律，在独立声部加上和声和鼓点，再拖动循环边界，听最后一小节能否自然接回开头。乐曲数据保存在网址中，其他人打开同一链接就能听到并修改这份编曲。
+
+标签: `Music composition` · `Chiptune` · `Loops` · `Pattern sequencer` · `Browser`. 资料审阅日期: 2026-12-03. 延伸阅读: [Editor and synthesizer source](https://github.com/johnnesky/beepbox)
+
+**[Unity Audio Mixer](https://docs.unity3d.com/Manual/AudioMixer.html)**
+
+把各个 Audio Source 分配到混音组，调整组音量并保存快照。对白出现时可以降低音乐电平。试玩时在快照之间渐变，反复打开、关闭菜单，听音量是否突然跳变。
+
+标签: `Audio mixing` · `Mixer groups` · `Snapshots` · `Dialogue` · `Unity`. 资料审阅日期: 2026-12-03. 延伸阅读: [Mixer groups, ducking and snapshots](https://docs.unity3d.com/Manual/AudioMixerOverview.html) · [Blend between snapshots](https://docs.unity3d.com/ScriptReference/Audio.AudioMixer.TransitionToSnapshots.html)
+
+**[Unreal Engine MetaSounds](https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-quick-start)**
+
+Epic 的入门示例在 MetaSound 图中制作环境风声，再从蓝图传入玩家速度。可以先在编辑器中试听参数范围，然后进入关卡，对比静止、行走和冲刺三个状态。
+
+标签: `Procedural audio` · `Gameplay parameters` · `Ambience` · `DSP graph` · `Unreal Engine`. 资料审阅日期: 2026-12-03. 延伸阅读: [MetaSound sources, patches and presets](https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-reference-guide-in-unreal-engine)
+
+</details>
+
+### 教程
+
+| 资源 | 用途与范围 | 所属集合 | 阶段 |
+| --- | --- | --- | --- |
+| [Audacity · 剪出无缝循环](https://support.audacityteam.org/music/working-with-audio-loops/making-audio-loops) | 把环境录音或一段音乐剪成衔接自然的循环音频。 | 指南与示例 | 美术资产 |
+| [Wwise 201 · 为音乐状态编写连接段](https://www.youtube.com/watch?v=yFr6LiQyeSk) | 为探索到战斗的音乐切换加入连接段，再设置提示点和淡入淡出。 | 指南与示例 | 美术资产 / 场景 |
+| [Defold · 控制同一音效的重复播放](https://defold.com/manuals/sound/) | 用音效触发间隔和分组音量，让高频触发的音效仍然清楚。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Phaser 4 · 按标记播放音效片段](https://phaser.io/oss/examples/v4.1.0/audio/Web%20Audio/view/audiosprite) | 用一个音频文件和一份 JSON 标记表，按名称播放各个游戏音效。 | 指南与示例 | 美术资产 / 代码开发 |
+| [FMOD 2.04 · 按台词键播放配音](https://www.fmod.com/docs/2.04/studio/working-with-instruments.html#audio-table-instruments) | 用一张音频表和一个播放事件试听、触发多条配音。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Unity · 按所选语言切换配音](https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/QuickStartGuideWithVariants.html#localize-audio) | 将 AudioSource 绑定到资产表，让切换语言时自动选用正确的音频。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Ren’Py · 让配音自动匹配台词](https://www.renpy.org/doc/html/voice.html#automatic-voice) | 用 Ren’Py 的台词 ID 命名录音，并让引擎自动在配音通道播放。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Unity · 在游戏与暂停混音之间切换](https://docs.unity.com/en-us/engine/6000.6/manual/audio/mixer/mixer) | 制作两种混音快照，让暂停菜单打开时自动降低音量并加上滤波。 | 指南与示例 | 美术资产 / 代码开发 |
+| [MDN · 在玩家操作后开启网页游戏音频](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Best_practices) | 将开始按钮与 AudioContext 相连，确认浏览器暂缓播放时，游戏仍可操作。 | 指南与示例 | 代码开发 / 发布 |
+| [FMOD · 用转速驱动卡丁车引擎音效](https://www.fmod.com/docs/2.03/unity/integration-tutorial.html) | 将 Unity 中实时变化的转速参数传给 FMOD，让引擎音效随卡丁车加速而变化。 | 指南与示例 | 美术资产 / 代码开发 |
+| [Unreal · 用 MetaSounds 生成旋律](https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-procedural-music-with-metasounds) | 搭建可试听的音乐图，从音阶中选取音符并合成旋律。 | 指南与示例 | 美术资产 / 场景 |
+| [Godot · 让画面节拍对齐音频播放](https://store.godotengine.org/asset/godot-foundation/audio-bpm-sync-demo/) | 在固定速度的音乐播放时，对照音频时钟和系统时钟的节拍。 | 指南与示例 | 代码开发 / 场景 |
+| [FMOD · 拆解《Celeste》的原始混音](https://www.fmod.com/docs/2.04/studio/appendix-a-celeste.html) | 打开带有声音设计师注释的游戏音频工程，试听事件，或边玩边调混音。 | 指南与示例 | 美术资产 / 场景 |
+| [Wwise · 试听房间的混响区域](https://github.com/audiokinetic/Gyms/blob/main_24.1/Documentation/Gyms/README.md#single-collision-reverb-zone-with-room-tone) | 在可交互的示例房间里调整混响区域，听环境底噪的变化。 | 指南与示例 | 美术资产 / 场景 |
+
+<details>
+<summary>输入、输出、局限与延伸阅读</summary>
+
+**[Audacity · 剪出无缝循环](https://support.audacityteam.org/music/working-with-audio-loops/making-audio-loops)**
+
+划定循环区间，试听首尾交接处，再放大波形调整边界。导出前将循环部分复制到新音轨或工程。最后在目标引擎里连续播放导出的文件并试听接缝。
+
+标签: `Audacity` · `Loop points` · `Ambience` · `WAV`. 资料审阅日期: 2026-12-03. 延伸阅读: [在编辑器中试听循环音频](https://www.audacityteam.org/manual/toolbar/transport/)
+
+**[Wwise 201 · 为音乐状态编写连接段](https://www.youtube.com/watch?v=yFr6LiQyeSk)**
+
+用 Audiokinetic 的课程练习连接段和转场规则优先级。为同一对曲段分别设置直接淡化和通过连接段的切换，试听两种衔接方式。书面示例还给出了试听转场的步骤。
+
+标签: `Wwise` · `Music segments` · `Adaptive music` · `Transitions`. 资料审阅日期: 2026-12-03. 延伸阅读: [文字版转场练习](https://www.audiokinetic.com/download/documents/WwiseProjectAdventure_en.pdf#page=168)
+
+**[Defold · 控制同一音效的重复播放](https://defold.com/manuals/sound/)**
+
+跟着声音组件和触发间隔示例，连续触发同一拾取音效，比较限制间隔前后的效果。用声音分组单独调节音效音量，再参考手册保留播放 ID 以控制单个播放实例。
+
+标签: `Defold` · `Lua` · `Sound effects` · `Mixing`. 资料审阅日期: 2026-12-03. 延伸阅读: [声音 API](https://defold.com/ref/sound-lua/)
+
+**[Phaser 4 · 按标记播放音效片段](https://phaser.io/oss/examples/v4.1.0/audio/Web%20Audio/view/audiosprite)**
+
+打开 Phaser 4.1 在线示例，同时查看源码。根据 JSON 的片段位置，分别播放同一资源中的两个音效。在自己的示例里调整一个标记，检查是否会误播紧邻的下一段。
+
+标签: `Phaser 4` · `Audio sprites` · `Web Audio` · `Sound effects`. 资料审阅日期: 2026-12-03.
+
+**[FMOD 2.04 · 按台词键播放配音](https://www.fmod.com/docs/2.04/studio/working-with-instruments.html#audio-table-instruments)**
+
+在 Studio 事件里添加 Audio Table Instrument，用两个键试听不同台词。运行时由游戏填充事件实例的键队列。若有多语言配音，构建本地化音频表并加载对应语言的音频包。
+
+标签: `FMOD Studio 2.04` · `Voice acting` · `Audio tables` · `Localization`. 资料审阅日期: 2026-12-03. 延伸阅读: [FMOD 2.04 运行时变更](https://www.fmod.com/docs/2.04/api/welcome-whats-new-204.html)
+
+**[Unity · 按所选语言切换配音](https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/QuickStartGuideWithVariants.html#localize-audio)**
+
+按 Localization 1.5 快速指南新建语言区域和资产表，把每种语言的音频放在同一表项。在 AudioSource 添加 Localize Audio Clip Event 后，通过运行模式切换语言并确认音频变化。
+
+标签: `Unity` · `Localization 1.5` · `Voice acting` · `AudioSource`. 资料审阅日期: 2026-12-03.
+
+**[Ren’Py · 让配音自动匹配台词](https://www.renpy.org/doc/html/voice.html#automatic-voice)**
+
+通过脚本工具查看台词 ID，按约定路径存放配音文件，再设置自动配音的路径格式。运行一段对话，使用配音重播确认当前声音和台词对应。
+
+标签: `Ren’Py` · `Voice acting` · `Visual novels` · `Dialogue`. 资料审阅日期: 2026-12-03.
+
+**[Unity · 在游戏与暂停混音之间切换](https://docs.unity.com/en-us/engine/6000.6/manual/audio/mixer/mixer)**
+
+先把声音路由到混音器分组，再保存游戏中和暂停时的两份快照。在菜单打开、关闭时使用快照切换接口做渐变。比较两份快照的效果器设置，并试听恢复游戏时的变化。
+
+标签: `Unity 6.6` · `Audio Mixer` · `Snapshots` · `Mixing`. 资料审阅日期: 2026-12-03. 延伸阅读: [快照切换 API](https://docs.unity3d.com/6000.6/Documentation/ScriptReference/Audio.AudioMixerSnapshot.TransitionTo.html)
+
+**[MDN · 在玩家操作后开启网页游戏音频](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Best_practices)**
+
+用 MDN 示例查看音频上下文状态，在点击或触屏后恢复播放。将做法用到自己的构建，重新加载以确认互动前没有启动声音，再在游戏实际使用的嵌入页面里检查相同流程。
+
+标签: `Web Audio` · `Browser games` · `Autoplay` · `AudioContext`. 资料审阅日期: 2026-12-03. 延伸阅读: [浏览器自动播放指南](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay)
+
+**[FMOD · 用转速驱动卡丁车引擎音效](https://www.fmod.com/docs/2.03/unity/integration-tutorial.html)**
+
+这份 FMOD 2.03 教程使用 Unity 2021.3 或更早版本、Karting Microgame 模板及 FMOD Studio 示例工程。构建音频库，绑定引擎事件，先听固定转速的声音。再把车速映射到转速参数，开一圈听加速时的变化。
+
+标签: `FMOD 2.03` · `Unity 2021.3` · `Interactive audio` · `RPM`. 资料审阅日期: 2026-12-03. 延伸阅读: [卡丁车微型游戏工程](https://assetstore.unity.com/packages/templates/packs/karting-microgame-3d-sample-project-150956)
+
+**[Unreal · 用 MetaSounds 生成旋律](https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-procedural-music-with-metasounds)**
+
+Epic 的 Unreal Engine 5.9 教程从立体声 MetaSound Source 开始。连接节拍与旋律生成部分，把 MIDI 音符换算为频率并送入正弦振荡器。触发新的旋律，听音阶或节拍设置如何改变乐句。
+
+标签: `Unreal Engine 5.9` · `MetaSounds` · `Procedural music` · `Synthesis`. 资料审阅日期: 2026-12-03. 延伸阅读: [MetaSounds 参考手册](https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-reference-guide-in-unreal-engine)
+
+**[Godot · 让画面节拍对齐音频播放](https://store.godotengine.org/asset/godot-foundation/audio-bpm-sync-demo/)**
+
+先打开浏览器演示，或下载适用于 Godot 4.7 的 GDScript 工程。切换两种计时方法，对照画面节拍与音乐，再检查工程中的 AudioServer 调用，将需要的计时方式用于节奏游戏提示。
+
+标签: `Godot 4.7` · `BPM` · `Audio timing` · `GDScript`. 资料审阅日期: 2026-12-03. 延伸阅读: [打开节拍同步演示](https://godotengine.github.io/godot-demo-projects/audio/bpm_sync/)
+
+**[FMOD · 拆解《Celeste》的原始混音](https://www.fmod.com/docs/2.04/studio/appendix-a-celeste.html)**
+
+FMOD 2.04 手册提供原始工程的下载说明。下载需免费账户，打开工程需 FMOD Studio 1.10.x。可在 Studio 中阅读 Power Up Audio 的事件注释并试听。要用 Live Update 边玩边调，还需持有 Windows 或 Mac 版《Celeste》。工程附有自己的使用协议。
+
+标签: `FMOD Studio 1.10` · `Celeste` · `Original project` · `Live Update`. 资料审阅日期: 2026-12-03. 延伸阅读: [FMOD 工程下载](https://www.fmod.com/download)
+
+**[Wwise · 试听房间的混响区域](https://github.com/audiokinetic/Gyms/blob/main_24.1/Documentation/Gyms/README.md#single-collision-reverb-zone-with-room-tone)**
+
+使用 Audiokinetic 的 Wwise Gyms 2024.1 分支。为 Unity 工程集成对应版本的 Wwise 并生成 SoundBank。打开 Single Collision Reverb Zone with Room Tone 场景，移动听者并修改区域参数，对照环境声的差异。
+
+标签: `Wwise 2024.1` · `Unity` · `Spatial audio` · `Reverb zones`. 资料审阅日期: 2026-12-03. 延伸阅读: [Unity 示例配置与操作](https://github.com/audiokinetic/Gyms/blob/main_24.1/Unity/README.md)
+
 </details>
 
 <a id="production"></a>
 
 ## 游戏生成与设计
 
-### 代理
+### 智能体
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
@@ -827,26 +2216,11 @@ Lyria 3 Clip 和 Pro 均为预览版托管模型，可通过 API 或云端工作
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
-| [GAVEL](https://github.com/gdrtodd/gavel) · 2024 | 结合语言模型与质量多样性搜索，生成棋盘游戏规则。 | 研究与基准 | 需求规划 / 代码开发 / 测试验证 |
-| [Cardiverse](https://github.com/danruili/Cardiverse) · 2025 | 把卡牌游戏设计、Python 规则代码和试玩连接起来的原型流程。 | 研究与基准 | 需求规划 / 代码开发 / 测试验证 |
 | [3AGameFactory](https://github.com/OpenDCAI/GameFactory-3A) · 2026 | 通过技能包、模型流程和引擎适配器，协调游戏资产、玩法与 UI 制作。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 |
-| [AutoUE](https://github.com/Pluto156/AutoUE) · 2026 | 协调代理构建 Unreal 场景、玩法代码、交互与试玩的研究流程。 | 研究与基准 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 |
-| [UniGen](https://github.com/yxwan123/UniGen) · 2025 | 规划 Unity 原型、生成脚本、组装场景，并支持迭代调试的多代理流程。 | 研究与基准 | 需求规划 / 代码开发 / 场景 / 测试验证 |
+| [Nakama](https://heroiclabs.com/docs/nakama/) | 为游戏接入玩家账号、匹配、持久化数据和多人会话。 | 工具与平台 | 代码开发 / 测试验证 / 发布 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
-
-**[GAVEL](https://github.com/gdrtodd/gavel)**
-
-以 Ludii 游戏描述代码为表示，由语言模型变异和重组规则，再通过模拟与搜索筛选游戏。代码、实验及相关模型和数据参考均有公开内容。输出限定在规则系统内的棋盘游戏，不能据此推断通用 2D 动作游戏开发能力。
-
-标签: `Game design` · `Ludii` · `Evolutionary search` · `Rule generation`. 资料审阅日期: 2026-10-18. 延伸阅读: [论文](https://arxiv.org/abs/2407.09388)
-
-**[Cardiverse](https://github.com/danruili/Cardiverse)**
-
-通过机制图与检索，从卡牌描述生成变体和代码，再用生成的对局记录迭代检查规则一致性。仓库也包含玩法 AI 竞技场，但开发贡献主要是规则与代码原型。公开替代规则说明与论文原始输入不同，复现时应注意。
-
-标签: `Card games` · `Mechanism graphs` · `Code generation` · `Self-play validation`. 资料审阅日期: 2026-10-18. 延伸阅读: [论文](https://arxiv.org/abs/2502.07128)
 
 **[3AGameFactory](https://github.com/OpenDCAI/GameFactory-3A)**
 
@@ -854,25 +2228,11 @@ Lyria 3 Clip 和 Pro 均为预览版托管模型，可通过 API 或云端工作
 
 标签: `Agent Skills` · `Asset pipelines` · `Multiple engines` · `Game generation`. 资料审阅日期: 2026-10-18. 延伸阅读: [中文文档](https://github.com/OpenDCAI/GameFactory-3A/blob/main/README_zh.md)
 
-**[AutoUE](https://github.com/Pluto156/AutoUE)**
+**[Nakama](https://heroiclabs.com/docs/nakama/)**
 
-从游戏描述生成 UE 场景与 C++ 玩法，公开实现包含配置说明、演示视频，以及生成游戏与资产的数据集链接。复现需要 Unreal 集成和外部模型服务，演示视频不是托管试玩。固定版本评估调度器的静态代码显示，移动命令被跳过、交互处理器被直接调用，因此脚本路径完成并不能证明玩家成功导航。
+用官方 Docker Compose 示例在本机启动 Nakama 服务器和兼容数据库。选择适合所用引擎的客户端 SDK，让两个测试账号加入同一场对局，对比双方看到的状态。转发模式下，服务器只负责转发游戏消息。若需由服务器验证玩家操作，则需在权威对局处理器中编写规则。
 
-标签: `Unreal Engine` · `Game generation` · `Multi-agent` · `Research prototype`. 资料审阅日期: 2026-10-19. 延伸阅读: [论文](https://arxiv.org/abs/2603.07106) · [生成游戏与资产数据集](https://huggingface.co/datasets/Pluto156/AutoUE_DataSet) · [固定版本的评测分派器](https://github.com/Pluto156/AutoUE/blob/8686a4d51c19813f2b3368bd73f685a940db7531/PCGGen_UE/Plugins/LLMEditor/Source/LLMEditor/Private/Core/EvaluateExecutor/EvaluateExecutor.cpp#L174-L186)
-
-- **演示 · 视频:** [游戏生成视频](https://github.com/Pluto156/AutoUE/blob/main/assets/show.mp4). 生成的 Unreal 游戏的录制演示；未验证存在可在浏览器游玩的公开构建。
-- **源码 · 流水线源码:** [流水线源码](https://github.com/Pluto156/AutoUE). 公开的框架实现；引擎设置、模型服务和数据集资产仍是独立要求。
-- **教程 · 教程:** [设置与使用](https://github.com/Pluto156/AutoUE#setup-and-usage). 作者提供的依赖、服务凭据及运行 Unreal 生成流水线的说明。
-
-**[UniGen](https://github.com/yxwan123/UniGen)**
-
-研究从自然语言创建 Unity 游戏，仓库公开 Python 流程、模型连接器、安装指南与演示录像。需要 Unity 和模型服务账户。公开流程代码不等于可直接试玩的托管版本，基准游戏的完整可下载版本仍需确认。
-
-标签: `Unity` · `Game generation` · `Scene assembly` · `Research prototype`. 资料审阅日期: 2026-10-18. 延伸阅读: [论文](https://arxiv.org/abs/2509.26161)
-
-- **演示 · 视频:** [Unity 生成视频](https://www.youtube.com/watch?v=xyJjFfnxUx0). 作者链接的演示视频，不是可在浏览器游玩的游戏。
-- **源码 · 流水线源码:** [流水线源码](https://github.com/yxwan123/UniGen). 已发布的生成器实现和提示词；这不是所有基准测试游戏的完整发布。
-- **教程 · 教程:** [安装与使用](https://github.com/yxwan123/UniGen#-installation). README 涵盖先决条件和本地 Unity 生成工作流；运行前请审查路径与项目设置。
+标签: `Multiplayer` · `Game backend` · `Matchmaking` · `Player data`. 资料审阅日期: 2026-12-10. 延伸阅读: [使用 Docker Compose 在本地部署](https://heroiclabs.com/docs/nakama/getting-started/docker-quickstart/) · [中继与服务端权威联机](https://heroiclabs.com/docs/nakama/concepts/multiplayer/) · [Nakama 服务端源码](https://github.com/heroiclabs/nakama) · [Defold 服务端权威井字棋教程](https://defold.com/2021/03/02/Creating-online-games-using-Nakama-and-Defold/)
 
 </details>
 
@@ -897,30 +2257,6 @@ Lyria 3 Clip 和 Pro 均为预览版托管模型，可通过 API 或云端工作
 
 </details>
 
-### 论文
-
-| 资源 | 用途与范围 | 所属集合 | 阶段 |
-| --- | --- | --- | --- |
-| [GameGPT](https://arxiv.org/abs/2310.08067) · 2023 | 通过多代理规划和代码生成研究自动化游戏开发。 | 研究与基准 | 需求规划 / 代码开发 / 测试验证 |
-| [MarioGPT](https://github.com/shyamsn97/mario-gpt) · 2023 | 用 GPT 根据文本描述生成马里奥风格的可玩关卡布局。 | 研究与基准 | 需求规划 / 场景 / 测试验证 |
-
-<details>
-<summary>输入、输出、局限与延伸阅读</summary>
-
-**[GameGPT](https://arxiv.org/abs/2310.08067)**
-
-规划、审查与实现代理共同拆解游戏需求并生成代码，重点研究幻觉与冗余。这是早期游戏开发代理研究框架；链接仓库仅含论文和 README，不提供可直接部署的完整实现。
-
-标签: `Multi-agent` · `Task planning` · `Research prototype`. 资料审阅日期: 2026-10-18. 延伸阅读: [论文与 README 仓库](https://github.com/leyiwo/GameGPT)
-
-**[MarioGPT](https://github.com/shyamsn97/mario-gpt)**
-
-将敌人、管道和高低差描述转成字符网格关卡与预览，并可结合交互模拟器或 A* 检查。它在既有规则内生成关卡内容，用于研究可控程序化内容生成，不覆盖游戏引擎、角色美术或完整玩法代码。
-
-标签: `PCG` · `Level generation` · `Text-to-level` · `GPT-2`. 资料审阅日期: 2026-10-18. 延伸阅读: [论文](https://arxiv.org/abs/2302.05981)
-
-</details>
-
 ### 文档
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
@@ -929,6 +2265,32 @@ Lyria 3 Clip 和 Pro 均为预览版托管模型，可通过 API 或云端工作
 | [Unity · 2D Tech Demos](https://github.com/Unity-Technologies/2d-techdemos) | Unity 官方 2D 示例源码，展示 Tilemap、Scripted Tile、笔刷和运行时地图修改。 | 指南与示例 | 代码开发 / 美术资产 / 场景 / 测试验证 |
 | [Lyra Sample Game](https://dev.epicgames.com/documentation/en-us/unreal-engine/lyra-sample-game-in-unreal-engine) | Epic 的模块化 UE5 示例游戏，包含玩法插件、能力、动画、输入和 UI。 | 指南与示例 | 需求规划 / 代码开发 / 场景 / 测试验证 |
 | [Phaser · Examples](https://github.com/phaserjs/examples) | Phaser 官方示例源码，为具体 API 和玩法组件提供可运行参考。 | 指南与示例 | 代码开发 / 场景 / 测试验证 |
+| [Godot · 角色动作状态机](https://github.com/godotengine/godot-demo-projects/tree/master/2d/finite_state_machine) | 让 2D 角色移动、跳跃、攻击和硬直，观察动作切换时状态栈如何变化。 | 指南与示例 | 代码开发 / 测试验证 |
+| [raylib · 对比五种平台游戏镜头](https://github.com/raysan5/raylib/blob/master/examples/core/core_2d_camera_platformer.c) | 用五种跟随方式重复同一组跳跃，比较平滑追踪和落地后校正镜头高度的区别。 | 指南与示例 | 需求规划 / 代码开发 |
+| [GDevelop · 生命、护盾与再生](https://gdevelop.io/game-example/free/health-with-shield) | 让带护盾的角色承受伤害并接受治疗，对照观察生命和护盾如何恢复。 | 指南与示例 | 需求规划 / 代码开发 |
+| [Godot · 在 2D 网格上用 A* 寻路](https://github.com/godotengine/godot-demo-projects/tree/master/2d/navigation_astar) | 让角色绕开阻挡格，对照网格路径和经过平滑处理的移动轨迹。 | 指南与示例 | 场景 / 代码开发 |
+| [GDevelop · 生成地牢或洞穴](https://gdevelop.io/game-example/free/dungeon-generator) | 在场景开始时从游戏对象生成关卡，再进入其中查看地牢或洞穴的布局。 | 指南与示例 | 需求规划 / 场景 / 代码开发 |
+| [GDevelop · 在六边形战棋地图上移动单位](https://gdevelop.io/game-example/free/tactical-game-grid-movement) | 搭建六边形战棋棋盘，让单位在不同格子之间移动。 | 指南与示例 | 需求规划 / 场景 / 代码开发 |
+| [Unity ·《Chop Chop》的任务步骤](https://github.com/UnityTechnologies/open-project-1) | 从一次 NPC 对话出发，追踪 Unity 开源动作冒险示例如何推进到下一个任务步骤。 | 指南与示例 | 需求规划 / 代码开发 |
+| [inkle ·《The Intercept》分支叙事源码](https://github.com/inkle/the-intercept) | 阅读一部可玩侦探短篇的完整脚本，观察先前的回答如何改变后续对话。 | 指南与示例 | 需求规划 / 代码开发 |
+| [Godot · 多人炸弹人对局](https://github.com/godotengine/godot-demo-projects/tree/master/networking/multiplayer_bomber) | 创建网格竞技场对局，再用第二个实例加入，对照两名玩家看到的比赛状态。 | 指南与示例 | 代码开发 / 测试验证 |
+| [Godot · 根据两名玩家的距离动态分屏](https://github.com/godotengine/godot-demo-projects/tree/master/viewport/dynamic_split_screen) | 让靠近的两名玩家共享画面，走远后再动态分屏。 | 指南与示例 | 需求规划 / 代码开发 |
+| [Unreal Engine ·《Cropout》即时策略示例](https://www.fab.com/listings/bd733d81-7c29-44fe-b53f-65b14d06a9e2) | 从可玩的农场策略游戏出发，查看新岛屿的生成与玩家指令的处理。 | 指南与示例 | 需求规划 / 代码开发 / 场景 |
+| [Bevy ·《Alien Cake Addict》限时收集游戏](https://bevy.org/examples/games/alien-cake-addict/) | 在 3D 棋盘上移动并收集蛋糕，追踪计时和得分怎样触发游戏结束。 | 指南与示例 | 需求规划 / 代码开发 |
+| [Phaser 4 · 翻牌配对游戏](https://www.phaser.io/oss/examples/v4.1.0/games/card%20memory/view/card-memory) | 把盖着的卡牌洗牌排成网格，每回合翻开两张并判断是否配对。 | 指南与示例 | 需求规划 / 代码开发 |
+| [GameMaker ·《Towers vs. Monsters》塔防模板](https://gamemaker.io/en/blog/towers-vs-monsters-template) | 在完整塔防游戏中布置和升级防御塔，比较它们面对不同敌人时的效果。 | 指南与示例 | 需求规划 / 场景 / 代码开发 |
+| [Roblox Studio · 平台跳跃工程模板](https://create.roblox.com/docs/resources/roblox-connect) | 打开自带玩家移动、金币和障碍的可编辑平台跳跃工程。 | 指南与示例 | 代码开发 / 场景 |
+| [MonoGame · 2D 平台跳跃示例解决方案](https://github.com/MonoGame/MonoGame.Samples/tree/3.8.4/Platformer2D) | 下载包含关卡、敌人和收集物的完整 MonoGame 工程。 | 指南与示例 | 代码开发 / 场景 |
+| [raylib · 自带构建配置的游戏模板](https://github.com/raysan5/raylib-game-template) | 下载维护者发布的可构建工程，包含最小游戏循环和编译配置。 | 指南与示例 | 代码开发 / 场景 |
+| [LÖVE · BYTEPATH 完整工程源码](https://github.com/a327ex/BYTEPATH) | 查看原作者公开的完整 LÖVE 工程，包括入口、场景、对象和素材。 | 指南与示例 | 代码开发 / 场景 |
+| [Ren’Py · The Question 示例工程](https://github.com/renpy/renpy/tree/master/the_question) | 打开 Ren’Py 随附的视觉小说示例，查看台词、图片与分支选项。 | 指南与示例 | 代码开发 / 场景 |
+| [PuzzleScript · 基础推箱子示例工程](https://raw.githubusercontent.com/increpare/PuzzleScript/master/src/demo/sokoban_basic.txt) | 获取包含对象、推动规则和关卡的一文件 PuzzleScript 工程。 | 指南与示例 | 代码开发 / 场景 |
+| [Babylon.js · Summer Festival 示例工程](https://github.com/BabylonJS/SummerFestival) | 下载配套的 Summer Festival 完整工程，包含玩法逻辑、场景和素材。 | 指南与示例 | 代码开发 / 场景 |
+| [Unity ·《Megacity Metro》多人城市工程](https://github.com/Unity-Technologies/megacity-metro) | 打开大型城市载具动作游戏，查看多个客户端如何预测并同步车辆状态。 | 指南与示例 | 场景 / 代码开发 / 测试验证 |
+| [Unity ·《Dragon Crashers》UI Toolkit 示例工程](https://unity.com/blog/try-the-new-ui-toolkit-sample-now-available-on-the-asset-store) | 在可运行的 RPG 界面中查看角色资料、装备槽和使用示例数据的商店。 | 指南与示例 | 代码开发 / 场景 |
+| [Stack O Bot · 蓝图平台游戏工程](https://dev.epicgames.com/documentation/en-us/unreal-engine/stack-o-bot-sample-game-in-unreal-engine) | 打开 Epic 完整的机器人平台游戏，研究移动系统、物理谜题和带注释的蓝图。 | 指南与示例 | 代码开发 / 场景 / 测试验证 |
+| [Unity ·《Boss Room》合作 RPG](https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop) | 用一个本地游戏实例创建房间，再用另一个加入，追踪角色移动和技能如何同步到两名玩家。 | 指南与示例 | 代码开发 / 测试验证 |
+| [Bevy · 用 Rust 制作打砖块](https://bevy.org/examples/games/breakout/) | 先在浏览器里玩打砖块，再看 Rust 系统如何移动球拍、反弹小球和更新分数。 | 指南与示例 | 代码开发 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -957,18 +2319,235 @@ Lyria 3 Clip 和 Pro 均为预览版托管模型，可通过 API 或云端工作
 
 标签: `Phaser` · `Official examples` · `Runnable source` · `2D` · `Version scope`. 资料审阅日期: 2026-10-18.
 
+**[Godot · 角色动作状态机](https://github.com/godotengine/godot-demo-projects/tree/master/2d/finite_state_machine)**
+
+打开官方 GDScript 工程，对比待机和移动状态共用的地面运动逻辑。从玩家控制器追踪一次攻击或硬直到对应的状态脚本，再用状态显示器观察哪个动作接管角色、结束后恢复哪个动作。
+
+标签: `Godot` · `GDScript` · `State machines` · `Character controls`. 资料审阅日期: 2026-12-03. 延伸阅读: [下载 Godot 示例工程](https://store.godotengine.org/asset/godot-foundation/hierarchical-finite-state-machine-demo/)
+
+**[raylib · 对比五种平台游戏镜头](https://github.com/raysan5/raylib/blob/master/examples/core/core_2d_camera_platformer.c)**
+
+运行示例后移动、跳跃，按 C 切换镜头模式，无须更换关卡。五种 Camera2D 更新函数都在同一个 C 文件中。分别在关卡边缘和中央跳跃，查看场景边界或屏幕边界怎样影响构图。
+
+标签: `raylib` · `Gameplay camera` · `Platformer`. 资料审阅日期: 2026-12-03. 延伸阅读: [运行镜头示例](https://www.raylib.com/examples/core/loader.html?name=core_2d_camera_platformer)
+
+**[GDevelop · 生命、护盾与再生](https://gdevelop.io/game-example/free/health-with-shield)**
+
+在 GDevelop 中打开 VictrisGames 的可编辑示例。找到施加伤害的事件，查看 Health 扩展中控制护盾和再生的设置。改变两次受击的间隔，观察数值，再对照治疗前后的变化。
+
+标签: `GDevelop` · `Health systems` · `Combat feedback`. 资料审阅日期: 2026-12-03. 延伸阅读: [项目源码](https://github.com/GDevelopApp/GDevelop-examples/tree/main/examples/health-with-shield)
+
+**[Godot · 在 2D 网格上用 A* 寻路](https://github.com/godotengine/godot-demo-projects/tree/master/2d/navigation_astar)**
+
+打开 AStarGrid2D 示例，对照 pathfind_astar.gd 和 character.gd。前者选择可通行的格子，后者处理角色如何平滑地跟随路线。改变瓦片布局中的障碍，再让角色前往同一目标。
+
+标签: `Godot` · `Grid navigation` · `Pathfinding`. 资料审阅日期: 2026-12-03. 延伸阅读: [下载 Godot 示例工程](https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/)
+
+**[GDevelop · 生成地牢或洞穴](https://gdevelop.io/game-example/free/dungeon-generator)**
+
+打开 VictrisGames 的地牢生成示例，查看场景开始时的事件如何用对象搭出地牢或洞穴。重启预览对比地图；改变生成设置后，再观察角色可活动的空间如何变化。
+
+标签: `GDevelop` · `Procedural levels` · `Dungeons`. 资料审阅日期: 2026-12-03. 延伸阅读: [项目源码](https://github.com/GDevelopApp/GDevelop-examples/tree/main/examples/dungeon-generator)
+
+**[GDevelop · 在六边形战棋地图上移动单位](https://gdevelop.io/game-example/free/tactical-game-grid-movement)**
+
+打开 D8H 的可编辑战术移动示例，选择单位以查看可达格。事件表将相邻格子连接起来，排除已被占用的目的地，并按地形计算移动点数。改变一种地形的消耗，再选择同一单位，对比可达范围。
+
+标签: `GDevelop` · `Hex grids` · `Tactics`. 资料审阅日期: 2026-12-03. 延伸阅读: [项目源码](https://github.com/GDevelopApp/GDevelop-examples/tree/main/examples/tactical-game-grid-movement)
+
+**[Unity ·《Chop Chop》的任务步骤](https://github.com/UnityTechnologies/open-project-1)**
+
+打开 UOP1_Project 里的任务资产，比较任务线、单个任务及其步骤。与角色交谈时，可从 StepController 找到任务管理器选择对白的位置。这个由 Unity 和社区共同制作的归档工程使用 Unity 2020.3 LTS。
+
+标签: `Unity` · `Quest design` · `Dialogue`. 资料审阅日期: 2026-12-03. 延伸阅读: [任务脚本源码](https://github.com/UnityTechnologies/open-project-1/tree/main/UOP1_Project/Assets/Scripts/Quests)
+
+**[inkle ·《The Intercept》分支叙事源码](https://github.com/inkle/the-intercept)**
+
+对照 inkle 为游戏创作活动制作的 Unity 工程与 TheIntercept.ink。从开场选项跟进下一个叙事节点，追踪 forceful 和 evasive 两个变量。沿两种路线进行询问，对比它们何时汇合、何时解锁不同的台词。工程保留了 2016 年的 Unity 集成方式。
+
+标签: `ink` · `Interactive fiction` · `Dialogue` · `Branching story`. 资料审阅日期: 2026-12-03. 延伸阅读: [阅读完整 ink 故事脚本](https://github.com/inkle/the-intercept/blob/master/Assets/Ink/TheIntercept.ink)
+
+**[Godot · 多人炸弹人对局](https://github.com/godotengine/godot-demo-projects/tree/master/networking/multiplayer_bomber)**
+
+启动两次 GDScript 示例，在第一个实例创建房间，另一端填入主机地址加入。移动两名角色、放置游戏内的炸弹，比较两边的场地变化和得分。工程将大厅、玩家输入、对象生成及计分分在各自的脚本中。
+
+标签: `Godot` · `Multiplayer` · `State replication`. 资料审阅日期: 2026-12-03. 延伸阅读: [下载 Godot 示例工程](https://store.godotengine.org/asset/godot-foundation/multiplayer-bomber-demo/)
+
+**[Godot · 根据两名玩家的距离动态分屏](https://github.com/godotengine/godot-demo-projects/tree/master/viewport/dynamic_split_screen)**
+
+打开本地双人示例，让两个角色先沿水平方向、再沿斜线分开。观察分割线如何根据相对位置改变角度，以及两人重聚后如何消失。工程提供了两台视口相机、控制脚本和合成两个画面的着色器。
+
+标签: `Godot` · `Local multiplayer` · `Split screen`. 资料审阅日期: 2026-12-03. 延伸阅读: [下载 Godot 示例工程](https://store.godotengine.org/asset/godot-foundation/dynamic-split-screen-demo/)
+
+**[Unreal Engine ·《Cropout》即时策略示例](https://www.fab.com/listings/bd733d81-7c29-44fe-b53f-65b14d06a9e2)**
+
+下载 Epic 的 UE5 蓝图工程。新开两局比较程序生成的岛屿，再追踪玩家切换操作模式时 Enhanced Input 如何更换输入映射。示例还提供 Common UI 界面，可对比不同输入设备怎样执行相同的指令。
+
+标签: `Unreal Engine` · `RTS` · `Procedural levels`. 资料审阅日期: 2026-12-03.
+
+**[Bevy ·《Alien Cake Addict》限时收集游戏](https://bevy.org/examples/games/alien-cake-addict/)**
+
+在同一页试玩 WebGL2 示例并阅读 Rust 源码。分别找到角色的移动冷却和重复生成奖励的计时器。比较及时拿到蛋糕和错过奖励时的变化，再查看下一局如何重置棋盘和得分。
+
+标签: `Bevy` · `Rust` · `Timed challenges` · `Scoring`. 资料审阅日期: 2026-12-03.
+
+**[Phaser 4 · 翻牌配对游戏](https://www.phaser.io/oss/examples/v4.1.0/games/card%20memory/view/card-memory)**
+
+试玩 Phaser 4.1 官方示例，分别翻出相同和不同的两张牌。对照洗牌与配对判断的代码，查看从接受第一张选择到开放下一回合输入之间，程序如何安排翻牌动画。
+
+标签: `Phaser` · `Memory game` · `Turn-based`. 资料审阅日期: 2026-12-03.
+
+**[GameMaker ·《Towers vs. Monsters》塔防模板](https://gamemaker.io/en/blog/towers-vs-monsters-template)**
+
+下载 YoYo Games 发布的 GML Code 或 GML Visual 版本，先运行原关卡。改变防御塔位置或制作新关，再放入相同类型的敌人，观察穿过防线的数量。两个版本均提供可编辑工程。
+
+标签: `GameMaker` · `Tower defense` · `Level design`. 资料审阅日期: 2026-12-03. 延伸阅读: [GML Visual 可视化工程模板](https://marketplace.gamemaker.io/assets/11322/towers-vs-monsters-template-gml-visual)
+
+**[Roblox Studio · 平台跳跃工程模板](https://create.roblox.com/docs/resources/roblox-connect)**
+
+在 Studio 中从官方 Platformer 模板新建工程。生成的场景含角色移动逻辑、收集物件和可调整的平台。可在 Studio 另存为本地 .rbxl 文件。模板通过 Studio 获取。
+
+标签: `Roblox Studio` · `Platformer` · `Editable project`. 资料审阅日期: 2026-12-03. 延伸阅读: [场景文件](https://create.roblox.com/docs/projects/place-files)
+
+**[MonoGame · 2D 平台跳跃示例解决方案](https://github.com/MonoGame/MonoGame.Samples/tree/3.8.4/Platformer2D)**
+
+3.8.4 示例分支包含解决方案、游戏代码和资源文件。下载仓库后打开 Platformer2D。MonoGame 也以 mg2dstartkit 提供该工程模板。
+
+标签: `MonoGame 3.8.4` · `C#` · `Platformer` · `Content Pipeline`. 资料审阅日期: 2026-12-03. 延伸阅读: [MonoGame 示例和工程模板](https://docs.monogame.net/articles/samples.html)
+
+**[raylib · 自带构建配置的游戏模板](https://github.com/raysan5/raylib-game-template)**
+
+仓库包含游戏源码以及 IDE 和构建配置。按 README 选择平台和对应 raylib 版本，然后将入门绘制代码替换为自己的逻辑。它可以作为有实际目录结构的起步工程。
+
+标签: `raylib` · `C` · `Starter project` · `Game loop`. 资料审阅日期: 2026-12-03.
+
+**[LÖVE · BYTEPATH 完整工程源码](https://github.com/a327ex/BYTEPATH)**
+
+源码仓库包含 main.lua、素材以及作者开发系列用到的代码，适合用来研究较大 Lua 游戏的目录结构。工程年代较早，打开前可先核对配置与引擎版本。
+
+标签: `LÖVE` · `Lua` · `Project source`. 资料审阅日期: 2026-12-03.
+
+**[Ren’Py · The Question 示例工程](https://github.com/renpy/renpy/tree/master/the_question)**
+
+该示例的 game 目录含脚本与呈现素材。可从 Ren’Py 启动器打开随附工程，或在引擎源码仓库查阅对应示例。
+
+标签: `Ren’Py` · `Visual novels` · `Branching dialogue`. 资料审阅日期: 2026-12-03. 延伸阅读: [Ren’Py 快速入门](https://www.renpy.org/doc/html/quickstart.html)
+
+**[PuzzleScript · 基础推箱子示例工程](https://raw.githubusercontent.com/increpare/PuzzleScript/master/src/demo/sokoban_basic.txt)**
+
+引擎仓库发布了演示基础推动机制的完整脚本。可下载文本文件，或在网页编辑器打开对应样例，查看碰撞层、推动规则、胜利条件与地图如何配合。
+
+标签: `PuzzleScript` · `Editable source` · `Grid puzzles`. 资料审阅日期: 2026-12-03. 延伸阅读: [PuzzleScript 编辑器](https://www.puzzlescript.net/editor.html)
+
+**[Babylon.js · Summer Festival 示例工程](https://github.com/BabylonJS/SummerFestival)**
+
+BabylonJS 发布教程对应的源码、公开素材和依赖配置。该系列基于较早的 Babylon.js 版本，查看和改造工程时可先使用仓库指定的依赖。
+
+标签: `Babylon.js` · `TypeScript` · `Complete sample`. 资料审阅日期: 2026-12-03. 延伸阅读: [游戏制作图文教程](https://doc.babylonjs.com/guidedLearning/createAGame)
+
+**[Unity ·《Megacity Metro》多人城市工程](https://github.com/Unity-Technologies/megacity-metro)**
+
+用 Git LFS 克隆工程，使用 ProjectSettings 中指定的编辑器，核查时为 6000.1.0f1。打开 Assets/Scenes/Menu，先试玩单人模式，再跟随多人配置查看专用服务器与 Netcode for Entities 如何配合，分别在客户端预测、在服务端确认状态。
+
+标签: `Unity` · `ECS` · `Multiplayer` · `Vehicles`. 资料审阅日期: 2026-12-03. 延伸阅读: [Megacity 多人配置](https://github.com/Unity-Technologies/megacity-metro/blob/master/Documentation/multiplayer-setup.md)
+
+**[Unity ·《Dragon Crashers》UI Toolkit 示例工程](https://unity.com/blog/try-the-new-ui-toolkit-sample-now-available-on-the-asset-store)**
+
+从 Unity 资源商店导入 URP 工程并在 Game 视图中运行。商店兼容表列有 Unity 6000.5.10f1 和 6000.0.24f1。为角色装备物品、进入商店，再查看对应的 UXML 模板和 ScriptableObject 数据。商店购买在工程内模拟。
+
+标签: `Unity` · `UI Toolkit` · `Inventory` · `Shop UI`. 资料审阅日期: 2026-12-03. 延伸阅读: [下载 Dragon Crashers 界面工程](https://marketplace.unity.com/packages/templates/packs/dragon-crashers-ui-toolkit-sample-project-231178)
+
+**[Stack O Bot · 蓝图平台游戏工程](https://dev.epicgames.com/documentation/en-us/unreal-engine/stack-o-bot-sample-game-in-unreal-engine)**
+
+Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费加入库，再在启动器中选择列表支持的版本创建本地工程。试玩喷气背包关卡后，可查看带注释的蓝图和开发者讲解，了解机器人与关卡怎样配合。
+
+标签: `Unreal Engine` · `Platformer` · `Blueprints` · `Sample project`. 资料审阅日期: 2026-12-03. 延伸阅读: [在 Fab 获取工程](https://www.fab.com/listings/b4dfff49-0e7d-4c4b-a6c5-8a0315831c9c)
+
+**[Unity ·《Boss Room》合作 RPG](https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop)**
+
+用项目 README 指定的 Unity 版本（6000.0 LTS）打开工程。主机维护游戏状态，客户端显示结果。用不同玩家配置启动两个实例，选好角色后移动并对照两边的位置。若使用在线服务连接，还需将项目关联到 Unity Gaming Services。
+
+标签: `Unity` · `Multiplayer` · `Co-op RPG` · `State replication`. 资料审阅日期: 2026-12-03.
+
+**[Bevy · 用 Rust 制作打砖块](https://bevy.org/examples/games/breakout/)**
+
+示例按固定时间步更新移动与碰撞，再由单独的系统刷新得分。沿代码追踪小球从触砖到砖块消失的过程。可在源码里调整球拍速度或砖块布局，再与网页上的 WebGL2 示例对照。
+
+标签: `Bevy` · `Rust` · `Arcade physics` · `ECS`. 资料审阅日期: 2026-12-03. 延伸阅读: [项目源码](https://github.com/bevyengine/bevy/blob/latest/examples/showcase/breakout.rs)
+
 </details>
 
 ### 工具
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
+| [Rosebud AI](https://rosebud.ai/ai-game-creator) | 在对话中制作浏览器游戏，生成精灵或 3D 模型，再分享可试玩的版本。 | 工具与平台 | 代码开发 / 美术资产 / 测试验证 / 发布 |
+| [Unity Spark](https://unity.com/spark) | 用 AI 助手搭建 3D 关卡雏形，再在 Unity 网页编辑器中微调物体位置。 | 工具与平台 | 代码开发 / 美术资产 / 测试验证 / 发布 |
+| [Roblox Build](https://create.roblox.com/docs/ai/build) | 在手机上描述想做的 Roblox 游戏，边玩边调整，发布前可邀请好友试玩。 | 工具与平台 | 代码开发 / 美术资产 / 测试验证 / 发布 |
+| [Google AI Studio Build](https://ai.google.dev/gemini-api/docs/aistudio-build-mode) | 生成可编辑源码的网页游戏，用两个浏览器会话测试回合制对局。 | 工具与平台 | 代码开发 / 美术资产 / 测试验证 / 发布 |
+| [GDevelop AI Agent](https://gdevelop.io/blog/make-games-with-ai-agent-gdevelop-automated-prompt) | 描述所需对象、事件条件和动作，给 GDevelop 项目添加一项玩法。 | 工具与平台 | 代码开发 / 美术资产 / 测试验证 / 发布 |
+| [Replit AI Game Builder](https://replit.com/usecases/ai-game-builder) | 用文字描述生成网页游戏，在工作区内试玩，并保留有版本记录的代码副本。 | 工具与平台 | 代码开发 / 美术资产 / 测试验证 / 发布 |
+| [Google Playground](https://playground.google/) | 用文字描述游戏，确认玩法规则和素材，在浏览器里试玩，再通过对话调整细节。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 测试验证 / 发布 |
+| [Astrocade](https://www.astrocade.com/) | 用提示词生成游戏，或改编社区作品，再根据玩家评论和游玩数据调整下一版。 | 工具与平台 | 代码开发 / 测试验证 / 发布 |
 | [Agent Game Forge](https://github.com/0x0funky/agent-game-forge) | 面向 Codex 与 Claude Code 的本地 2D 游戏 IDE，包含可视化场景编辑器。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
-| [Text2Game](https://github.com/boltomli/t2g) | 把长文本转成世界、角色和事件数据，用于叙事游戏原型。 | 研究与基准 | 需求规划 / 代码开发 / 场景 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
+| [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
+| [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [Machinations](https://machinations.io/games) | 在修改奖励或合成规则前，模拟玩家获取和消耗资源的速度。 | 工具与平台 | 需求规划 / 测试验证 |
+| [PuzzleScript](https://www.puzzlescript.net/) | 在浏览器编辑器里定义网格规则、画出一个房间，搭建回合制解谜原型。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [Git LFS](https://git-lfs.com/) | 在 Git 项目中与代码一起管理原始美术、模型和音频等大型游戏文件的版本。 | 工具与平台 | 代码开发 / 美术资产 / 发布 |
+| [Perforce P4 (Helix Core)](https://www.perforce.com/products/p4) | 在共享仓库中管理游戏代码和大型二进制素材，对无法合并的文件启用独占检出。 | 工具与平台 | 代码开发 / 美术资产 / 发布 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
+
+**[Rosebud AI](https://rosebud.ai/ai-game-creator)**
+
+先做一个关卡和一条计分规则。替换美术素材前保存可运行的版本，换图后检查精灵与碰撞框是否仍然对齐。准备发行时，核对套餐中的代码下载与商用权限。
+
+标签: `AI game platform` · `Text to game` · `Playtesting` · `Prototyping`. 资料审阅日期: 2026-12-12. 延伸阅读: [游戏创作功能](https://rosebud.ai/vibe-coding-tool) · [套餐与导出权限](https://rosebud.ai/pricing) · [发布游戏](https://rosebud.ai/docs/guides/publish-a-game)
+
+**[Unity Spark](https://unity.com/spark)**
+
+先搭一段一分钟能跑完的路线。在场景编辑器中移动平台，测试跳跃距离，再用手机试玩发布版。Spark 需要在桌面浏览器中创作，成品发布渠道也有限制。
+
+标签: `AI game platform` · `Text to game` · `Playtesting` · `Prototyping`. 资料审阅日期: 2026-12-12. 延伸阅读: [Spark 官方文档](https://docs.unity.com/en-us/unity-spark) · [编辑与发布限制](https://docs.unity.com/en-us/unity-spark/intro/limitations) · [试玩场景](https://docs.unity.com/en-us/unity-spark/create/test-debug/playtest)
+
+**[Roblox Build](https://create.roblox.com/docs/ai/build)**
+
+第一次描述时写清玩家动作、障碍和目标。在手机上测试触控操作，再把私密试玩链接发给最多十位好友。安排集体测试前，先确认账号与地区要求。
+
+标签: `AI game platform` · `Text to game` · `Playtesting` · `No-code`. 资料审阅日期: 2026-12-12. 延伸阅读: [Roblox Build 介绍](https://about.roblox.com/what-is-roblox-build-ai-prompted-game-development) · [Roblox 的 AI 工作流](https://create.roblox.com/docs/ai/accelerated-workflows)
+
+**[Google AI Studio Build](https://ai.google.dev/gemini-api/docs/aistudio-build-mode)**
+
+按 Google 实验教程接入登录与行动记录。在两个独立会话中打开同一对局，确认每步只入账一次，刷新后仍能恢复。检查生成的 Firestore 规则，测试结束后清理闲置的云资源。
+
+标签: `AI game platform` · `Text to game` · `Playtesting` · `Prototyping`. 资料审阅日期: 2026-12-12. 延伸阅读: [回合制网页游戏实验教程](https://codelabs.developers.google.com/codelabs/cloud-run/launch-your-web-based-video-game-with-ai?hl=en)
+
+**[GDevelop AI Agent](https://gdevelop.io/blog/make-games-with-ai-agent-gdevelop-automated-prompt)**
+
+先复制场景，再让智能体加入存档点。检查它创建的事件，分别在触发存档点前后重开关卡。保留验证过的事件，在可视化编辑器中微调重生逻辑。
+
+标签: `AI game platform` · `Text to game` · `Playtesting` · `Prototyping`. 资料审阅日期: 2026-12-12. 延伸阅读: [GDevelop 套餐与在线服务](https://gdevelop.io/pricing) · [GDevelop 编辑器](https://editor.gdevelop.io/)
+
+**[Replit AI Game Builder](https://replit.com/usecases/ai-game-builder)**
+
+先描述一种移动机制并指定屏幕尺寸。在预览中只改一个参数，例如跳跃高度，再对比键盘与触屏操作。让智能体扩展关卡前，先用 Git 保存能正常运行的版本。
+
+标签: `AI game platform` · `Text to game` · `Playtesting` · `Prototyping`. 资料审阅日期: 2026-12-12. 延伸阅读: [在 Replit 中使用 Git](https://docs.replit.com/features/workspace-tools/git-interface) · [Replit 套餐](https://replit.com/pricing)
+
+**[Google Playground](https://playground.google/)**
+
+Google 的实验性 AI 游戏平台会根据提示词生成可编辑的设计文档。先在设计模式中核对镜头、操作和胜负条件，再调整精灵与音效。生成游戏后，可以把未公开列出的链接发给试玩者，也可以提交审核，申请公开展示。后续修改保存在草稿中，重新发布后才会对玩家生效。
+
+标签: `AI game platform` · `Text to game` · `No-code` · `Playtesting`. 资料审阅日期: 2026-12-12. 延伸阅读: [浏览 Playground 游戏](https://playground.google/explore) · [设计模式与创作技巧](https://playground.google/blog) · [访问条件、创作额度与分享方式](https://playground.google/helpcenter)
+
+**[Astrocade](https://www.astrocade.com/)**
+
+可以在 Astrocade Studio 新建游戏，或选择原作者已开放 Remix 的作品，加入新机制或关卡。先试玩一局，每次调整一条规则。发布后，对照工作室里的游玩数据和玩家评论判断改动效果。也可以通过官方托管的 MCP 服务让编程助手打开同一个项目，把修改保存到自己的账号。
+
+标签: `AI game platform` · `Text to game` · `Game remix` · `Creator analytics`. 资料审阅日期: 2026-12-12. 延伸阅读: [打开 Astrocade Studio](https://www.astrocade.com/create) · [创作工具与数据分析](https://www.astrocade.com/creators) · [接入编程智能体](https://www.astrocade.com/create/mcp) · [Remix 改编规则](https://www.astrocade.com/plagiarism-policy)
 
 **[Agent Game Forge](https://github.com/0x0funky/agent-game-forge)**
 
@@ -976,17 +2555,47 @@ Lyria 3 Clip 和 Pro 均为预览版托管模型，可通过 API 或云端工作
 
 标签: `2D IDE` · `Canvas` · `Scene editing` · `Prototyping`. 资料审阅日期: 2026-10-18.
 
-**[Text2Game](https://github.com/boltomli/t2g)**
-
-分块分析文本、合并结果，并生成 Twine / Chapbook HTML 或 Godot 视觉小说项目。仓库提供 Python 流程与示例，适合研究叙事到可玩原型的转换，不是任意动作游戏的通用生成器。
-
-标签: `Interactive narrative` · `Twine` · `Godot` · `Visual novels`. 资料审阅日期: 2026-10-18.
-
 **[Tiled](https://www.mapeditor.org/)**
 
 绘制地图后，可用对象图层和自定义属性标注出生点、触发区和导航提示。导出 TMX 或 JSON，将这些对象接入目标引擎的玩法逻辑。导入前确认引擎支持所用的地图方向、图层功能和属性类型。Tiled 是开源的本地关卡编辑器，支持命令行导出。
 
 标签: `Level design` · `Tilemap` · `Tileset` · `Isometric` · `TMX` · `JSON`. 资料审阅日期: 2026-11-26. 延伸阅读: [支持的格式与导出选项](https://doc.mapeditor.org/en/stable/manual/export/) · [JSON 地图格式](https://doc.mapeditor.org/en/stable/reference/json-map-format/) · [编辑器源码及各组件许可](https://github.com/mapeditor/tiled)
+
+**[TrenchBroom](https://trenchbroom.github.io/)**
+
+按角色尺寸搭出路线，放置出生点和目标，再用配置好的编译工具与游戏引擎运行地图。走一遍路线，就能发现哪些转角挡住了目标、哪些门洞太窄。
+
+标签: `Level design` · `3D blockout` · `Brush editing` · `Quake` · `Playtesting`. 资料审阅日期: 2026-12-03. 延伸阅读: [Brush editing, map compilation and engine launch](https://trenchbroom.github.io/manual/latest/) · [Editor source and releases](https://github.com/TrenchBroom/TrenchBroom)
+
+**[ink and Inky](https://www.inklestudios.com/ink/)**
+
+可以把前面的决定记入 ink 变量，在编辑器的试玩窗里分别走两条路线，检查后续对白。Inky 可导出可玩的网页或编译后的 JSON。inkle 的小游戏《The Intercept》公开了脚本和 Unity 工程，可对照查看。
+
+标签: `Narrative design` · `Branching dialogue` · `Interactive fiction` · `Choice tracking` · `Playable web export`. 资料审阅日期: 2026-12-03. 延伸阅读: [Writing and playing an ink story](https://www.inklestudios.com/ink/web-tutorial/) · [The Intercept game and ink source](https://github.com/inkle/the-intercept)
+
+**[Machinations](https://machinations.io/games)**
+
+把奖励建成资源源头、背包建成资源池、合成费用建成消耗点。以不同的奖励速率运行多组方案，对比攒够下一次升级费用要多久。官方游戏设计页附有可直接运行的合成经济示例。
+
+标签: `Game balance` · `Economy design` · `Progression` · `Crafting` · `Simulation`. 资料审阅日期: 2026-12-03. 延伸阅读: [Playable economy models](https://machinations.io/selected-models/game-economy)
+
+**[PuzzleScript](https://www.puzzlescript.net/)**
+
+从内置的推箱子示例开始，修改角色碰到箱子时的规则，放置目标，再试玩同一间房，检查通关条件是否仍然成立。规则文本和可试玩的关卡在编辑器中并排显示。
+
+标签: `Puzzle design` · `Playable prototype` · `Grid rules` · `Turn-based` · `Level design`. 资料审阅日期: 2026-12-03. 延伸阅读: [Edit and play a puzzle](https://www.puzzlescript.net/editor.html) · [Rules and crate-pushing example](https://www.puzzlescript.net/Documentation/rules101.html)
+
+**[Git LFS](https://git-lfs.com/)**
+
+开发机和构建机都需要安装 Git LFS。先为 *.psd 等源素材指定范围明确的匹配规则，提交共享的 .gitattributes，再确认全新克隆能取回实际文件后打开项目。Git 中保存指针，文件本体由 LFS 远端保存。检查远端的存储和流量条款，已经提交到普通 Git 历史中的素材则需要另行处理。
+
+标签: `Git` · `Version control` · `Binary assets` · `Asset workflow`. 资料审阅日期: 2026-12-10. 延伸阅读: [为仓库配置 Git LFS](https://docs.github.com/en/repositories/working-with-files/managing-large-files/configuring-git-large-file-storage) · [GitHub LFS 计费说明](https://docs.github.com/en/billing/concepts/product-billing/git-lfs)
+
+**[Perforce P4 (Helix Core)](https://www.perforce.com/products/p4)**
+
+用 P4V 或命令行同步工作区，通过变更列表提交项目修改。在 Unreal 项目中，添加资源前请管理员核对文件类型映射。Perforce 的示例把 .uasset 和 .umap 设为 binary+l，以防多人同时检出同一文件。在共享仓库采用规则前，可先用临时文件确认效果。
+
+标签: `Version control` · `Binary assets` · `Exclusive checkout` · `Unreal Engine`. 资料审阅日期: 2026-12-10. 延伸阅读: [P4 独占签出](https://help.perforce.com/helix-core/server-apps/cmdref/current/Content/P4Guide/resolve.lock.exclusive.html) · [Unreal Engine 的 Perforce 文件类型配置示例](https://help.perforce.com/helix-core/cloud/current/Content/Cloud/admin-set-up-typemap.html)
 
 </details>
 
@@ -997,6 +2606,33 @@ Lyria 3 Clip 和 Pro 均为预览版托管模型，可通过 API 或云端工作
 | [Codex · Create Browser-based Games](https://learn.chatgpt.com/use-cases/browser-games) | OpenAI 的浏览器游戏开发流程，涵盖规划、项目指令、资产生成和浏览器迭代。 | 指南与示例 | 需求规划 / 代码开发 / 美术资产 / 测试验证 / 发布 |
 | [GDQuest · First 2D Game](https://www.gdquest.com/library/first_2d_game_godot4_vampire_survivor/) | GDQuest 的 Godot 2D 生存游戏教程，包含完整脚本、项目和故障排查说明。 | 指南与示例 | 需求规划 / 代码开发 / 场景 / 测试验证 |
 | [Catlike Coding · Surface Contact](https://catlikecoding.com/unity/tutorials/movement/surface-contact/) | Jasper Flick 的 Unity 移动教程，分析斜坡、台阶、接触时序和角色控制。 | 指南与示例 | 代码开发 / 场景 / 测试验证 |
+| [Unity · 让角色站稳移动平台](https://github.com/Unity-Technologies/CharacterControllerSamples/blob/master/_Documentation/Tutorial/tutorial-movingplatforms.md) | 让角色站在平移或旋转的平台上，并随平台运动。 | 指南与示例 | 代码开发 / 场景 |
+| [Defold · 调整平台跳跃手感](https://defold.com/tutorials/platformer/) | 组合加速、重力与提前松键，让玩家控制跳跃高度。 | 指南与示例 | 需求规划 / 代码开发 |
+| [PuzzleScript · 推动占据多个格子的箱子](https://www.puzzlescript.net/Documentation/rigidbodies.html) | 编写推箱规则，让整只箱子一起移动；只要其中一部分撞墙，箱子就留在原位。 | 指南与示例 | 需求规划 / 代码开发 |
+| [Unity 6 · 制作回合制地牢游戏](https://learn.unity.com/course/2d-roguelike-tutorial/unity-version?version=6.0) | 制作网格地牢，让移动消耗食物，并在玩家行动后推进敌人的回合。 | 指南与示例 | 需求规划 / 场景 / 代码开发 |
+| [Unreal Engine · 让 NPC 巡逻与追逐](https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---quick-start-guide) | 让 NPC 在导航区内巡逻，发现玩家后追逐，丢失视野一段时间后回到巡逻。 | 指南与示例 | 需求规划 / 代码开发 / 场景 |
+| [Roblox Studio · 靠近并操作地牢门锁](https://create.roblox.com/docs/tutorials/use-case-tutorials/ui/proximity-prompts) | 把交互提示放在门锁上，让玩家靠近后看见提示并执行动作。 | 指南与示例 | 代码开发 / 场景 |
+| [Roblox Studio · 编排多人回合](https://create.roblox.com/docs/tutorials/curriculums/gameplay-scripting/add-rounds) | 重置分数，让大厅中的玩家分队入场，显示胜负结果，再为下一回合做准备。 | 指南与示例 | 需求规划 / 代码开发 |
+| [Defold · 用 Nakama 同步双人井字棋](https://defold.com/2021/03/02/Creating-online-games-using-Nakama-and-Defold/) | 让两个客户端加入同一局井字棋，由服务器判断每次落子是否有效。 | 指南与示例 | 代码开发 / 测试验证 |
+| [Godot · 用键盘或手柄操作菜单](https://docs.godotengine.org/en/stable/tutorials/ui/gui_navigation.html) | 为菜单指定初始焦点，并决定玩家按下方向键时要选中哪个按钮。 | 指南与示例 | 需求规划 / 代码开发 / 测试验证 |
+| [Godot · 让跟随摄像机避开墙壁](https://docs.godotengine.org/en/4.7/tutorials/3d/spring_arm.html) | 搭建第三人称摄像机，在墙面挡住视线时缩短摄像机弹簧臂。 | 指南与示例 | 场景 / 代码开发 |
+| [Godot · 从零制作三维踩怪游戏](https://docs.godotengine.org/en/4.7/getting_started/first_3d_game/index.html) | 制作一款含跳跃、敌人生成、计分和重试界面的完整三维小游戏。 | 指南与示例 | 代码开发 / 场景 |
+| [Godot · C# 版躲避怪物](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/mono/dodge_the_creeps) | 打开完整的 .NET 游戏，沿场景追踪角色移动、敌人生成和计分逻辑。 | 指南与示例 | 代码开发 / 场景 |
+| [Godot · 拆解支持多方向移动的三维平台游戏](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/3d/platformer) | 运行完整的平台关卡，从多方向输入追踪角色加速、转向和跳跃。 | 指南与示例 | 代码开发 / 场景 |
+| [Unity Learn · 制作滚球收集游戏](https://learn.unity.com/course/roll-a-ball/unity-version?version=6.0) | 搭建小型 3D 场地，用物理组件驱动球体，拾取物体并显示得分。 | 指南与示例 | 需求规划 / 场景 / 代码开发 |
+| [Unity Learn · 制作可操作的 VR 场景](https://learn.unity.com/course/create-with-vr/unity-version?version=6.2) | 制作可以移动探索的 VR 空间，并让玩家抓起、放下其中的对象。 | 指南与示例 | 需求规划 / 场景 / 代码开发 |
+| [Unity Learn · 用 Cinemachine 跟随和环绕目标](https://learn.unity.com/course/programming-interactions-with-c-scripting-in-unity/unit/module-3-cinemachine-setup?version=6.0) | 配置虚拟相机，让镜头在玩家移动时跟随或环绕场景物体。 | 指南与示例 | 需求规划 / 场景 |
+| [Unreal Engine · 制作可复用的蓝图弹跳台](https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-guide-for-blueprints-visual-scripting-in-unreal-engine) | 把网格与触发器做成可重复放置在关卡中的弹跳台。 | 指南与示例 | 场景 / 代码开发 |
+| [Unreal Engine · 用同一条接口消息控制灯和门](https://dev.epicgames.com/documentation/en-us/unreal-engine/interface-quick-start-guide-in-unreal-engine?application_version=5.6) | 让两种 Actor 通过同一套蓝图接口响应，并各自执行不同动作。 | 指南与示例 | 场景 / 代码开发 |
+| [Roblox Studio · 搭建《Island Jump》的关卡白盒](https://create.roblox.com/docs/tutorials/curriculums/core/building/greybox-a-playable-area) | 用圆柱体搭出《Island Jump》的七级跳台。在 Roblox Studio 中逐级试跳，确认哪些平台可达，再布置场景美术。 | 指南与示例 | 需求规划 / 场景 / 测试验证 |
+| [Defold · 制作《Magic Link》连线谜题](https://defold.com/tutorials/magic-link/) | 用 Lua 制作拖动连线的解谜游戏。消除彩色方块，改变魔法方块的落点，让它们靠在一起过关。 | 指南与示例 | 需求规划 / 代码开发 / 测试验证 |
+| [GDevelop · 用 Yarn 编写分支对话](https://wiki.gdevelop.io/gdevelop5/all-features/dialogue-tree/) | 在 GDevelop 的对话示例里编辑 Yarn 节点，让 NPC 根据玩家是否找到物品，说出不同的台词。 | 指南与示例 | 需求规划 / 代码开发 / 测试验证 |
+| [Godot · 搭建 3D 寻路场景](https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_introduction_3d.html) | 烘焙可行走区域，在三维场景里让角色沿导航网格走到目标点。 | 指南与示例 | 场景 / 代码开发 |
+| [Unreal Engine · 用蓝图制作金币拾取与计数](https://dev.epicgames.com/documentation/en-us/unreal-engine/module-3-create-a-coin-pickup-with-modeling-tools-and-blueprints) | 在虚幻编辑器里制作金币，将它复制到关卡中，并在玩家拾取时更新屏幕上的计数。 | 指南与示例 | 场景 / 代码开发 |
+| [Phaser 3 · 制作收集星星的平台游戏](https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game) | 制作能在浏览器运行的平台游戏，接入键盘移动、跳跃、星星收集和碰到炸弹后的失败判定。 | 指南与示例 | 代码开发 / 场景 |
+| [GameMaker · 制作第一款 RPG](https://gamemaker.io/en/tutorials/how-to-make-an-rpg) | 制作俯视角 RPG，在独立工程中任选实时或回合制战斗系统。 | 指南与示例 | 需求规划 / 代码开发 |
+| [GameMaker · 用 GML 制作物品栏](https://gamemaker.io/en/tutorials/coffee-break-tutorials-simple-inventory-gml) | 拾取并堆叠物品，用鼠标滚轮切换格子，再把选中的物品丢回房间。 | 指南与示例 | 代码开发 |
+| [GDevelop · 添加双人游戏大厅](https://wiki.gdevelop.io/gdevelop5/all-features/multiplayer/) | 给平台跳跃游戏加上托管大厅，为两名玩家分别分配可控制的角色。 | 指南与示例 | 代码开发 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -1019,238 +2655,326 @@ Lyria 3 Clip 和 Pro 均为预览版托管模型，可通过 API 或云端工作
 
 标签: `Unity` · `Community experience` · `Physics` · `Character control` · `Debugging`. 资料审阅日期: 2026-10-18. 延伸阅读: [完整移动系列](https://catlikecoding.com/unity/tutorials/movement/) · [着色器与项目教程](https://catlikecoding.com/unity/tutorials/)
 
-</details>
+**[Unity · 让角色站稳移动平台](https://github.com/Unity-Technologies/CharacterControllerSamples/blob/master/_Documentation/Tutorial/tutorial-movingplatforms.md)**
 
-<a id="runtime"></a>
+沿用 Character Controller 包教程中的 Entities 子场景。给运动学方块添加可跟踪的变换组件，用示例系统设置 PhysicsVelocity。跳上平台、随它移动，再跳离；改变平移幅度或转速，对照角色的表现。
 
-## 运行时 AI 与 NPC
+标签: `Unity` · `Moving platforms` · `Character controls`. 资料审阅日期: 2026-12-03. 延伸阅读: [Character Controller 示例工程](https://github.com/Unity-Technologies/CharacterControllerSamples)
 
-### 框架
+**[Defold · 调整平台跳跃手感](https://defold.com/tutorials/platformer/)**
 
-| 资源 | 用途与范围 | 所属集合 | 阶段 |
-| --- | --- | --- | --- |
-| [Inworld Agent Runtime](https://inworld.ai/gaming-media) | 提供 Unity 与 Unreal SDK 的 AI 编排工具包，用于语音角色、记忆与对话式 NPC。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI |
-| [NVIDIA ACE for Games](https://developer.nvidia.com/ace-for-games) | 将语音识别、对话生成、语音合成和动画接入游戏角色。 | 工具与平台 | 代码开发 / 运行时 AI |
+从 Defold 的 Platformer 模板开始。分别轻点和长按跳跃键，再调整加速度和起跳速度，比较跳跃弧线。教程还对比手动放置与由瓦片地图生成的碰撞形状，并说明相邻瓦片如何衔接。
 
-<details>
-<summary>输入、输出、局限与延伸阅读</summary>
+标签: `Defold` · `Jump physics` · `Platformer`. 资料审阅日期: 2026-12-03. 延伸阅读: [完整平台跳跃工程](https://defold.com/assets/platformertutorial/)
 
-**[Inworld Agent Runtime](https://inworld.ai/gaming-media)**
+**[PuzzleScript · 推动占据多个格子的箱子](https://www.puzzlescript.net/Documentation/rigidbodies.html)**
 
-在运行时图中组合语音识别、语言模型、语音合成与角色知识，再把角色模板连接到 Unity 或 Unreal 场景。旧版 Character Studio 已退役，相关流程现由 Portal 与 Runtime SDK 承接。SDK 详细指南目前需要登录。按项目配置模型服务与角色逻辑，并在目标游戏中测量对话延迟、检查角色行为。
+通过 Stephen Lavelle 手册里的 Edit 链接，在浏览器中打开各组规则。分别在箱子一侧有墙和无墙时尝试同一次推动。后续例子加入第二名玩家，演示如何用刚性规则组取消受阻的移动。
 
-标签: `NPC` · `Dialogue` · `Voice` · `Unity` · `Unreal Engine`. 资料审阅日期: 2026-11-26. 延伸阅读: [Unity AI Runtime SDK guide (sign-in required)](https://docs.inworld.ai/Unity/runtime/get-started) · [Unreal Agent Runtime SDK guide (sign-in required)](https://docs.inworld.ai/unreal-engine/runtime/overview) · [Unreal AI Runtime SDK 发布公告](https://inworld.ai/blog/introducing-unreal-ai-runtime-sdk) · [Character Studio 迁移说明与运行时模板](https://docs.inworld.ai/character-studio-deprecation)
+标签: `PuzzleScript` · `Grid puzzles` · `Push mechanics`. 资料审阅日期: 2026-12-03.
 
-**[NVIDIA ACE for Games](https://developer.nvidia.com/ace-for-games)**
+**[Unity 6 · 制作回合制地牢游戏](https://learn.unity.com/course/2d-roguelike-tutorial/unity-version?version=6.0)**
 
-按角色需求选择云端或本地推理组件。NVIDIA 为 Unreal Engine 5 提供可本地运行的语音识别、语言生成和 TTS 插件，并为自研引擎提供测试阶段的 C/C++ Game Agent SDK。角色状态、可执行动作和备用对话仍由游戏负责。发行前检查插件及模型版本、GPU 支持、显存需求和各组件条款。
+按 Unity 6.0 课程依次制作棋盘、角色、回合顺序、障碍和胜负判定。先尝试在食物尚有剩余时到达出口，再耗尽食物观察失败结果。回合系统课程把一次玩家操作与随后进行的棋盘更新拆开处理。
 
-标签: `NPC` · `Dialogue` · `Local inference` · `ASR` · `TTS` · `Unreal Engine` · `C++`. 资料审阅日期: 2026-11-26. 延伸阅读: [Unreal Engine 插件与自研引擎 SDK](https://developer.nvidia.com/blog/build-on-device-ai-companions-with-the-nvidia-ace-game-agent-sdk-and-unreal-engine-5-plugins/)
+标签: `Unity` · `Roguelike` · `Turn-based`. 资料审阅日期: 2026-12-03. 延伸阅读: [制作回合系统](https://learn.unity.com/course/2d-roguelike-tutorial/tutorial/add-a-turn-system?version=6.0)
 
-</details>
+**[Unreal Engine · 让 NPC 巡逻与追逐](https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---quick-start-guide)**
 
-### 工具
+在第三人称工程中搭建 Epic 示例的行为树和黑板，配置感知、巡逻和追逐分支。从 NPC 面前经过并离开其视野，观察树调试器中正在执行的分支，再调整 NPC 放弃追逐前的等待时间。
 
-| 资源 | 用途与范围 | 所属集合 | 阶段 |
-| --- | --- | --- | --- |
-| [Convai](https://convai.com/) | 通过语音、记忆、情绪和场景内动作，为游戏加入对话 NPC。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI |
+标签: `Unreal Engine` · `Behavior trees` · `NPC behavior`. 资料审阅日期: 2026-12-03.
 
-<details>
-<summary>输入、输出、局限与延伸阅读</summary>
+**[Roblox Studio · 靠近并操作地牢门锁](https://create.roblox.com/docs/tutorials/use-case-tutorials/ui/proximity-prompts)**
 
-**[Convai](https://convai.com/)**
+在 Studio 中打开 Dungeon Delve 参考场景，把 ProximityPrompt 附在门锁上，设置动作文字、键盘或手柄按键及生效距离。前后移动，找到提示出现的边界；修改 HoldDuration，对照轻按和长按的操作体验。
 
-通过引擎集成连接角色与运行时对话、行为服务。Unity 指南包含安装、示例场景及角色设置，Unreal SDK 源码也已公开，浏览器体验需要账户。它为已有游戏提供 AI 行为，不生成完整游戏；公开 SDK 不包含全部托管 AI 服务。
+标签: `Roblox Studio` · `Interaction prompts` · `Gamepad`. 资料审阅日期: 2026-12-03. 延伸阅读: [Dungeon Delve 示例场景](https://www.roblox.com/games/6749940622/Dungeon-Delve)
 
-标签: `Runtime AI` · `NPC dialogue` · `Character actions` · `Unity / Unreal`. 资料审阅日期: 2026-10-18. 延伸阅读: [Unity SDK 文档](https://docs.convai.com/api-docs/plugins-and-integrations/convai-unity-sdk) · [Unreal SDK 源码](https://github.com/Conv-AI/Convai-UnrealEngine-SDK-V4) · [项目与体验](https://convai.com/gallery)
+**[Roblox Studio · 编排多人回合](https://create.roblox.com/docs/tutorials/curriculums/gameplay-scripting/add-rounds)**
 
-- **演示 · 交互式:** [尝试角色体验](https://x.convai.com/). 需要账户的浏览器角色体验；这些是对话与角色扮演，而非完整游戏生成演示。
-- **源码 · SDK:** [Unreal Engine SDK 源码](https://github.com/Conv-AI/Convai-UnrealEngine-SDK-V4). 公开引擎集成源码；不包含完整云端对话服务。
-- **教程 · 教程:** [构建你的首个 AI 角色](https://docs.convai.com/api-docs/plugins-and-integrations/convai-unity-sdk/getting-started). 官方 Unity 安装、服务设置、示例场景和自定义角色操作指南。
+打开课程提供的体验示例，跟踪服务端 Rounds 脚本里的 startRoundLoopAsync。依次查看队伍出生点、回合目标和胜负画面。调整回合参数后再进行一局，核对分数和出生位置是否重置。
 
-</details>
+标签: `Roblox Studio` · `Multiplayer` · `Round management`. 资料审阅日期: 2026-12-03. 延伸阅读: [团队对局示例场景](https://www.roblox.com/games/14817965191/Gameplay-Scripting-and-UI-Design-Curriculum-Sample)
 
-<a id="testing"></a>
+**[Defold · 用 Nakama 同步双人井字棋](https://defold.com/2021/03/02/Creating-online-games-using-Nakama-and-Defold/)**
 
-## 测试与质量验证
+使用 Defold 的 XOXO 客户端及配套 Nakama 服务端工程。启动服务端与数据库，接入两个客户端并轮流选格。沿着一次落子追踪请求和服务端更新的棋盘，再核对两边画面。这篇 2021 年的教程提供了两端的源码。
 
-### 框架
+标签: `Defold` · `Turn-based` · `Multiplayer` · `Server authority`. 资料审阅日期: 2026-12-03. 延伸阅读: [XOXO 客户端工程](https://github.com/defold/game-xoxo-nakama-client) · [XOXO 服务端工程](https://github.com/defold/game-xoxo-nakama-server) · [Nakama 官方部署和 SDK 文档](https://heroiclabs.com/docs/nakama/)
 
-| 资源 | 用途与范围 | 所属集合 | 阶段 |
-| --- | --- | --- | --- |
-| [GUT · Godot Unit Test](https://github.com/bitwes/Gut) | 为 GDScript 提供断言、测试替身和参数化用例的社区 Godot 测试框架。 | 工具与平台 | 代码开发 / 测试验证 |
-| [Unity Test Framework](https://docs.unity3d.com/6000.2/Documentation/Manual/test-framework/test-framework-introduction.html) | Unity 官方测试框架，支持 Edit mode、Play mode 和命令行执行。 | 工具与平台 | 代码开发 / 测试验证 / 发布 |
-| [Unreal · Automation Test Framework](https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine) | UE 官方测试基础设施，支持单元、功能、内容压力和截图比较测试。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
-| [GameGen-Verifier](https://github.com/NetX-lab/GameGen-Verifier) · 2026 | 通过运行时状态钩子与针对性检查，验证生成游戏的行为。 | 研究与基准 | 代码开发 / 测试验证 |
-| [GameCI](https://game.ci/docs/) | 由社区维护的 Unity CI 构建与测试自动化工具，提供可复用的 GitHub Actions 和容器工作流。 | 工具与平台 | 代码开发 / 测试验证 / 发布 |
-| [GdUnit4](https://github.com/godot-gdunit-labs/gdUnit4) | 面向 GDScript、C# 与场景的 Godot 测试框架，提供断言、测试替身、场景输入驱动及 CI 报告。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+**[Godot · 用键盘或手柄操作菜单](https://docs.godotengine.org/en/stable/tutorials/ui/gui_navigation.html)**
 
-<details>
-<summary>输入、输出、局限与延伸阅读</summary>
+搭一个小型 Control 界面，在第一个按钮上调用 grab_focus，再为自动顺序不明确的位置指定相邻焦点。打开菜单，分别用方向键、Tab 和手柄移动。隐藏当前控件后再次显示菜单，检查焦点落在哪里。
 
-**[GUT · Godot Unit Test](https://github.com/bitwes/Gut)**
+标签: `Godot` · `Accessibility` · `Focus navigation` · `Gamepad`. 资料审阅日期: 2026-12-03.
 
-提供 CLI 与 JUnit XML 输出，可自动回归检查生成的游戏状态、伤害、背包等逻辑。GUT 与 Godot 有明确的版本兼容条件；逻辑测试通过后仍要检查视觉、控制和场景集成。
+**[Godot · 让跟随摄像机避开墙壁](https://docs.godotengine.org/en/4.7/tutorials/3d/spring_arm.html)**
 
-标签: `Godot` · `Unit testing` · `GDScript` · `CLI` · `JUnit`. 资料审阅日期: 2026-10-18. 延伸阅读: [作者文档](https://gut.readthedocs.io/)
+在 Godot 4.7 中依次放置旋转支点、SpringArm3D 和 Camera3D。设置臂长，让摄像机直接挂在弹簧臂下，以便弹簧臂使用摄像机的形状。将整套装置移近墙壁，对比空旷处与墙边的可用距离。
 
-**[Unity Test Framework](https://docs.unity3d.com/6000.2/Documentation/Manual/test-framework/test-framework-introduction.html)**
+标签: `SpringArm3D` · `Third-person camera` · `Collision`. 资料审阅日期: 2026-12-03. 延伸阅读: [SpringArm3D 参考](https://docs.godotengine.org/en/4.7/classes/class_springarm3d.html)
 
-可持续回归检查生成脚本及场景行为，使用跨帧 UnityTest 检查生命周期、协程与状态变化。Edit mode 和 Play mode 的执行循环不同，应等待真实帧或条件，而不只检查脚本文件生成。所检查的 Test Framework 1.4.6 API 返回任务 GUID，取消时有跨帧清理：活动用例变为 Canceled，剩余用例为 NotRun。取消不能算通过，Editor 与包版本的兼容性需分别确认。
+**[Godot · 从零制作三维踩怪游戏](https://docs.godotengine.org/en/4.7/getting_started/first_3d_game/index.html)**
 
-标签: `Unity` · `Testing` · `Edit mode` · `Play mode` · `CLI`. 资料审阅日期: 2026-10-18. 延伸阅读: [包与 API 文档](https://docs.unity3d.com/Packages/com.unity.test-framework@latest/) · [版本化的测试作业与取消 API](https://docs.unity3d.com/Packages/com.unity.test-framework@1.4/api/UnityEditor.TestTools.TestRunner.Api.TestRunnerApi.html)
+按顺序完成 Godot 4.7 教程，让角色在地面上移动，判定踩中敌人，添加角色动画并显示得分。配套的 4.7 ZIP 提供已完成的 GDScript 工程，可以与自己制作的版本对照。
 
-**[Unreal · Automation Test Framework](https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine)**
+标签: `Godot 4.7` · `First 3D game` · `CharacterBody3D` · `Score UI`. 资料审阅日期: 2026-12-03. 延伸阅读: [下载完成版 GDScript 工程](https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/3d_squash_the_creeps.zip)
 
-可将 Blueprint 编译、关卡加载、模拟输入与视觉回归接入代理反馈循环，并结合 Functional Testing 等接口。测试在引擎内运行，需要正确插件和状态清理。ResumeRunTest 读取已有 JSON 报告，继续 NotRun 测试，并把中断时仍在运行的测试标为失败；应保存报告并区分编辑器与客户端测试环境。
+**[Godot · C# 版躲避怪物](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/mono/dodge_the_creeps)**
 
-标签: `Unreal Engine` · `Automated testing` · `Blueprint` · `Visual regression` · `Content validation`. 资料审阅日期: 2026-10-18. 延伸阅读: [命令行报告与中断运行恢复](https://dev.epicgames.com/documentation/en-us/unreal-engine/run-automation-tests-in-unreal-engine)
+用 Godot 4.7 的 .NET 版本导入 ZIP。包内含 project.godot、C# 工程、解决方案以及独立的 Player、Mob、HUD 和 Main 脚本。运行一局，再沿玩家受击后的事件，查看界面和主场景如何响应。
 
-**[GameGen-Verifier](https://github.com/NetX-lab/GameGen-Verifier)**
+标签: `Godot 4.7` · `C#` · `.NET` · `2D game` · `Compatibility`. 资料审阅日期: 2026-12-03. 延伸阅读: [下载 Godot 4.7 C# 工程](https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/mono_dodge_the_creeps.zip)
 
-把游戏需求拆成独立检查点，通过浏览器和运行时适配器验证功能。仓库提供 GGV-Harness 及 Codex、Claude 验证技能，但不包含全部生成游戏、运行输出与私有配置。状态钩子提供的观察能力高于纯黑盒试玩，比较结果时应区分。
+**[Godot · 拆解支持多方向移动的三维平台游戏](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/3d/platformer)**
 
-标签: `Functional verification` · `Playwright` · `Runtime state` · `Verifier Skill`. 资料审阅日期: 2026-10-18. 延伸阅读: [论文](https://arxiv.org/abs/2605.07442)
+打开 Godot 4.7 的 Forward+ 工程。GDScript 控制器在 CharacterBody3D 上分别处理水平输入和垂直速度。对比地面移动与跳跃，再检查玩家、金币、敌人和触屏控件对应的场景。
 
-**[GameCI](https://game.ci/docs/)**
+标签: `Godot 4.7` · `CharacterBody3D` · `3D platformer` · `Forward+`. 资料审阅日期: 2026-12-03. 延伸阅读: [下载完整平台跳跃工程](https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/3d_platformer.zip)
 
-从仓库运行 Unity 的 Edit mode 和 Play mode 测试，归档报告，并构建指定目标平台的 Player。固定 Action、完整编辑器版本、运行器操作系统与目标工具链。Unity 激活和 CI 凭据需另行配置。已核对的 unity-builder 6.0.0 和 unity-test-runner 4.4.0 都转交 game-ci/cli 执行，而文档示例仍标作 v4。复制旧工作流前先对照发布说明。两个 Action 仓库都声明 MIT 许可，该许可不包含 Unity Editor 使用权或托管运行器资源。GameCI 是与 Unity Technologies 无隶属关系的社区项目。
+**[Unity Learn · 制作滚球收集游戏](https://learn.unity.com/course/roll-a-ball/unity-version?version=6.0)**
 
-标签: `Unity` · `CI` · `GitHub Actions` · `Build automation` · `Test reports`. 资料审阅日期: 2026-11-25. 延伸阅读: [Unity 构建工作流与编辑器版本选择](https://game.ci/docs/github/builder/) · [Unity 测试报告与许可证激活](https://game.ci/docs/github/test-runner/) · [Builder 6.0.0 发布说明与 CLI 迁移](https://github.com/game-ci/unity-builder/releases/tag/v6.0.0) · [Test runner 4.4.0 发布说明](https://github.com/game-ci/unity-test-runner/releases/tag/v4.4.0) · [Builder 源码与 MIT 许可](https://github.com/game-ci/unity-builder#licence) · [Test runner 源码与 MIT 许可](https://github.com/game-ci/unity-test-runner#license)
+按 Unity 6.0 课程从首个场景做到玩家输入、跟随镜头和拾取触发器。绕场地玩一圈，确认每个道具在拾取后消失并只加一次分。最后跟随课程打包游戏。
 
-**[GdUnit4](https://github.com/godot-gdunit-labs/gdUnit4)**
+标签: `Unity` · `Rigidbody` · `Collectibles`. 资料审阅日期: 2026-12-03.
 
-为玩法规则或场景编写测试套件，通过 Scene Runner 驱动输入，并保留编辑器或命令行运行产生的断言与报告。已核对的 6.2.3 版本采用 MIT 许可。其 6.2.x 兼容表列出 Godot 4.5 至 4.7.1，而 Godot 4.3/4.4 项目应使用较早的 5.x 分支。安装前先匹配框架与 Godot 的确切版本。C# 测试还需按专门文档配置 .NET。场景断言只能检查已编写的条件，目标构建的画面、操作和游戏手感仍需实际检查。
+**[Unity Learn · 制作可操作的 VR 场景](https://learn.unity.com/course/create-with-vr/unity-version?version=6.2)**
 
-标签: `Godot` · `GDScript` · `C#` · `Scene testing` · `CLI` · `JUnit`. 资料审阅日期: 2026-11-25. 延伸阅读: [安装 GdUnit4 并编写首个测试](https://godot-gdunit-labs.github.io/gdUnit4/latest/) · [GdUnit4 6.2.3 发布说明](https://github.com/godot-gdunit-labs/gdUnit4/releases/tag/v6.2.3) · [指定版本的 Godot 兼容表](https://github.com/godot-gdunit-labs/gdUnit4/blob/v6.2.3/README.md#compatibility-overview) · [GdUnit4 6.2.3 MIT 许可](https://github.com/godot-gdunit-labs/gdUnit4/blob/v6.2.3/LICENSE)
+从 Unity 6.2 的软件配置和 VR 移动课程开始，再设置一个可抓取的 GameObject。先在房间中移动并试着拿起物体，随后再加入更多互动。后续章节还介绍交互事件、灯光和针对 VR 的优化。
 
-</details>
+标签: `Unity` · `Virtual reality` · `XR interaction`. 资料审阅日期: 2026-12-03. 延伸阅读: [VR 基础与可抓取对象](https://learn.unity.com/course/create-with-vr/unit/vr-basics?version=6.2)
 
-### 基准测试
+**[Unity Learn · 用 Cinemachine 跟随和环绕目标](https://learn.unity.com/course/programming-interactions-with-c-scripting-in-unity/unit/module-3-cinemachine-setup?version=6.0)**
 
-| 资源 | 用途与范围 | 所属集合 | 阶段 |
-| --- | --- | --- | --- |
-| [GameDevBench](https://github.com/waynchi/gamedevbench) · 2026 | 在已有 Godot 项目中评估编程代理完成开发任务的能力。 | 研究与基准 | 代码开发 / 场景 / 测试验证 |
-| [GameXpert-Bench](https://arxiv.org/abs/2608.21833) · 2026 | 从游戏创建、缺陷修复与迭代优化三个方向评估游戏开发。 | 研究与基准 | 需求规划 / 代码开发 / 测试验证 |
-| [GameEngineBench](https://arxiv.org/abs/2607.03525) · 2026 | 在真实 Unreal Engine 项目中测试代理编写的 C++ 运行时代码。 | 研究与基准 | 代码开发 / 测试验证 |
+使用 Unity 6.0 C# 交互课程中的 Cinemachine 单元。指定目标，分别设置跟随和环绕视角，再进入运行模式移动目标并比较结果。按完整课程顺序学习时，可直接沿用前面搭好的场景。
 
-<details>
-<summary>输入、输出、局限与延伸阅读</summary>
+标签: `Unity` · `Cinemachine` · `Gameplay camera`. 资料审阅日期: 2026-12-03.
 
-**[GameDevBench](https://github.com/waynchi/gamedevbench)**
+**[Unreal Engine · 制作可复用的蓝图弹跳台](https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-guide-for-blueprints-visual-scripting-in-unreal-engine)**
 
-仓库包含 333 项任务，覆盖 2D、3D、UI 和玩法逻辑。代理接收现有项目与任务，产出可在引擎检查的改动。可比的官方运行要求 Godot 4.4.1，并提供图像或视频反馈。它评估有边界的开发任务，不直接衡量从零制作商业游戏的质量。
+用网格和盒形触发器组成 Actor，将其转换为蓝图类，再用重叠事件触发角色弹跳。从内容浏览器拖入第二个实例，依次踩过两个弹跳台，检查它们能否复用同一套行为。
 
-标签: `Development benchmark` · `Godot` · `Multimodal` · `Visual feedback`. 资料审阅日期: 2026-10-18. 延伸阅读: [论文](https://arxiv.org/abs/2602.11103)
+标签: `Unreal Engine` · `Blueprints` · `Actor components` · `Reusable actors`. 资料审阅日期: 2026-12-03. 延伸阅读: [玩法框架的类](https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-framework-in-unreal-engine)
 
-**[GameXpert-Bench](https://arxiv.org/abs/2608.21833)**
+**[Unreal Engine · 用同一条接口消息控制灯和门](https://dev.epicgames.com/documentation/en-us/unreal-engine/interface-quick-start-guide-in-unreal-engine?application_version=5.6)**
 
-论文提出 GameGen、GameFix 和 GameOpt，使用完整开发轨迹研究单次生成之外的生命周期。核查时官方仓库仍在准备数据和评估代码，应将其作为论文与协议参考，而非已经可直接运行的基准。
+使用 Epic 的 UE 5.6 版本教程，从第三人称工程开始。先在蓝图接口中定义 Interact，再为灯与门分别实现，最后由角色发出消息。测试同一个接口调用能否让灯切换开关、门执行打开动作。
 
-标签: `Development benchmark` · `Bug fixing` · `Iterative improvement` · `Full release pending`. 资料审阅日期: 2026-10-18. 延伸阅读: [仓库与发布状态](https://github.com/Kwen-Chen/GameXpert-Bench)
+标签: `Unreal Engine` · `Blueprint Interfaces` · `Actor communication` · `Interaction`. 资料审阅日期: 2026-12-03.
 
-**[GameEngineBench](https://arxiv.org/abs/2607.03525)**
+**[Roblox Studio · 搭建《Island Jump》的关卡白盒](https://create.roblox.com/docs/tutorials/curriculums/core/building/greybox-a-playable-area)**
 
-论文 v2 描述了来自九个 Unreal 项目的 110 项 C++ 任务，代理获得可构建的起点、允许修改的文件和行为要求。编译与 Play-in-Editor 监听服务器测试后，由 LLM 评判需求、测试证据、改动及参考解。核查时无法取得论文链接仓库，可运行代码是否可获取仍需确认；任务范围是局部 C++ 实现，不是完整 3D 游戏生成。
+将平台锚定、对齐底面，再从一座石柱中挖出隧道。试玩时，在角色的 Humanoid 上启用 UseJumpPower，每次将 JumpPower 提高 30，记录每次升级后新能跳上的平台。本章手动模拟升级，下一章再为金币和跳跃编写脚本。
 
-标签: `Development benchmark` · `Unreal Engine` · `C++` · `Behavior tests`. 资料审阅日期: 2026-10-18. 延伸阅读: [论文链接的仓库（可用性未经验证）](https://github.com/Nitrode-Research/GameEngineBench) · [版本化的评测协议](https://arxiv.org/html/2607.03525v2)
+标签: `Roblox Studio` · `Level blockout` · `Jump progression`. 资料审阅日期: 2026-12-03. 延伸阅读: [《Island Jump》示例关卡](https://www.roblox.com/games/14239096301/Island-Jump-Building)
 
-</details>
+**[Defold · 制作《Magic Link》连线谜题](https://defold.com/tutorials/magic-link/)**
 
-### 文档
+从 Defold 的空工程开始，或打开完成版对照棋盘脚本。拖动连接同色方块，松手即可消除。当所有魔法方块通过相邻边连成一片，就会弹出过关界面。继续游戏，查看新棋盘上多出的一个魔法方块，也可以修改难度规则，对比前后两轮。
 
-| 资源 | 用途与范围 | 所属集合 | 阶段 |
-| --- | --- | --- | --- |
-| [Unreal Engine · Gauntlet](https://dev.epicgames.com/documentation/unreal-engine/gauntlet-automation-framework-overview-in-unreal-engine?lang=en-US) | 编排包含多进程、角色、设备和日志采集的 Unreal 游戏测试会话。 | 指南与示例 | 测试验证 / 发布 |
-| [Xbox Accessibility Guidelines](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines) | 面向设计师、开发者和测试团队的游戏无障碍指南。 | 指南与示例 | 需求规划 / 测试验证 |
+标签: `Defold` · `Lua` · `Puzzle progression` · `Grid puzzles`. 资料审阅日期: 2026-12-03. 延伸阅读: [项目源码](https://github.com/defold/defold-examples/tree/master/magic-link)
 
-<details>
-<summary>输入、输出、局限与延伸阅读</summary>
+**[GDevelop · 用 Yarn 编写分支对话](https://wiki.gdevelop.io/gdevelop5/all-features/dialogue-tree/)**
 
-**[Unreal Engine · Gauntlet](https://dev.epicgames.com/documentation/unreal-engine/gauntlet-automation-framework-overview-in-unreal-engine?lang=en-US)**
+打开平台跳跃示例，顺着事件表查看如何加载 Yarn JSON、显示台词和列出选项。给物品加一个触发条件，玩家调查它时设置变量，再让 NPC 依据这个变量切换台词。试玩两次，分别先找物品和先找 NPC，对照两段对话。示例使用 GDevelop 5 的 Dialogue Tree 扩展。
 
-Gauntlet 通过 AutomationTool 使用已准备的 cooked 构建，启动配置好的游戏角色。游戏专用测试节点定义断言与终态，启动客户端和服务器本身不代表场景测试成功。构建生产、设备可用性、进程清理和并行会话端口分配仍需分别处理。
+标签: `GDevelop` · `Yarn` · `Branching dialogue` · `Visual scripting`. 资料审阅日期: 2026-12-03. 延伸阅读: [可试玩的对话示例](https://gdevelop.io/game-example/free/dialogue-tree-with-yarn) · [打开可编辑工程](https://editor.gdevelop.io/?create-from-example=dialogue-tree-with-yarn)
 
-标签: `Unreal Engine` · `AutomationTool` · `Multi-process testing` · `Cooked builds`. 资料审阅日期: 2026-10-18.
+**[Godot · 搭建 3D 寻路场景](https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_introduction_3d.html)**
 
-**[Xbox Accessibility Guidelines](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines)**
+在 NavigationRegion3D 下搭好示例地面并烘焙网格，给 CharacterBody3D 添加 NavigationAgent3D。选择教程里的 GDScript 或 C# 移动脚本，在导航地图同步完成后设置目标。挪动目标再运行场景，就能观察路线是否随之变化。
 
-覆盖无障碍游戏体验并提供评审标准，属于最佳实践指导，不是法律合规清单或认证。自动扫描不能替代人工评估及残障玩家参与的测试。
+标签: `Godot` · `Navigation mesh` · `Level design`. 资料审阅日期: 2026-12-03. 延伸阅读: [烘焙导航网格](https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html)
 
-标签: `Accessibility` · `QA` · `Guidelines`. 资料审阅日期: 2026-10-18.
+**[Unreal Engine · 用蓝图制作金币拾取与计数](https://dev.epicgames.com/documentation/en-us/unreal-engine/module-3-create-a-coin-pickup-with-modeling-tools-and-blueprints)**
 
-</details>
+这是 Epic 蓝图入门课程的第三个模块，沿用前面制作的角色和关卡。先建好拾取物的网格与材质，再跟着两节计数器教程接入玩家蓝图。把几枚金币放进关卡，逐个拾取，核对界面上的数字每次是否加一。
 
-### 工具
+标签: `Unreal Engine` · `Blueprints` · `Collectibles` · `HUD`. 资料审阅日期: 2026-12-03.
 
-| 资源 | 用途与范围 | 所属集合 | 阶段 |
-| --- | --- | --- | --- |
-| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Microsoft 的浏览器自动化 MCP 服务，向代理提供页面结构、交互与浏览器反馈。 | 工具与平台 | 测试验证 / 发布 |
-| [Regression Games](https://github.com/Regression-Games/RGUnityBots) | 提供公开 Unity SDK，用于玩法记录、输入回放和回归测试参考流程。 | 工具与平台 | 测试验证 / 发布 |
-| [modl.ai](https://modl.ai/) | 通过视觉代理和自然语言任务，测试上传游戏构建的商业服务。 | 工具与平台 | 测试验证 / 发布 |
-| [Playwright Test](https://playwright.dev/docs/test-snapshots) | 提供 DOM 操作、断言和截图比较的浏览器测试框架。 | 工具与平台 | 代码开发 / 测试验证 |
-| [Unreal Insights](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine) | Epic 为 Unreal Engine 提供的跟踪采集与分析套件，用于排查帧耗时、内存、网络和资产加载。 | 工具与平台 | 代码开发 / 测试验证 / 发布 |
-| [RenderDoc](https://renderdoc.org/) | 捕获并检查自己开发的游戏的单帧画面，排查渲染异常。 | 工具与平台 | 测试验证 |
-| [Google Cloud Device Run](https://docs.cloud.google.com/developer-device-platform/device-run) | 在 Google Cloud 托管的设备组合上运行已编写的 Android 和 iOS 测试。 | 工具与平台 | 测试验证 |
+**[Phaser 3 · 制作收集星星的平台游戏](https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game)**
 
-<details>
-<summary>输入、输出、局限与延伸阅读</summary>
+通过本地服务器打开下载的教程文件，依次练习各步 JavaScript 示例。给角色添加物理体，让它与平台碰撞，并在重叠回调中累计星星。收集完一批星星，检查场内是否多出一枚炸弹。教程对应 Phaser 3，压缩包内含每一步的可运行文件。
 
-**[Playwright MCP](https://github.com/microsoft/playwright-mcp)**
+标签: `Phaser` · `JavaScript` · `Arcade physics` · `Platformer`. 资料审阅日期: 2026-12-03. 延伸阅读: [分步示例工程压缩包](https://cdn.phaser.io/tutorials/making-your-first-phaser-3-game/phaser3-tutorial-src.zip)
 
-适合检查浏览器游戏的菜单、HUD、启动流程、键盘输入和截图。默认使用无障碍树，坐标鼠标工具需要可选 vision 能力；两者都不会自动暴露 Canvas 或 WebGL 内部状态，可能需要游戏调试接口。README 提醒该服务不是安全边界，browser_run_code_unsafe 可在服务进程中执行任意 JavaScript。独立的 Playwright CLI 仓库另提供 CLI + Skills 流程。
+**[GameMaker · 制作第一款 RPG](https://gamemaker.io/en/tutorials/how-to-make-an-rpg)**
 
-标签: `Playwright` · `MCP` · `Browser testing` · `HUD` · `Canvas limitations`. 资料审阅日期: 2026-10-19. 延伸阅读: [固定版本的工具与安全边界](https://github.com/microsoft/playwright-mcp/blob/b8b4183e099f136cbec0388a6088d4aa2f6b9685/README.md#security) · [配套 CLI + Skills](https://github.com/microsoft/playwright-cli)
+从角色移动和敌人开始，接着选择一种战斗机制。后续课程介绍角色升级、属性和对话框。打开对应战斗路线的项目文件，观察战斗如何开始、玩家何时可以行动，以及结束后如何恢复操作。
 
-**[Regression Games](https://github.com/Regression-Games/RGUnityBots)**
+标签: `GameMaker` · `RPG` · `Turn-based` · `Combat systems`. 资料审阅日期: 2026-12-03. 延伸阅读: [回合制战斗工程](https://assets.gamemaker.io/Game_Maker_RPG_Turn_Based_Combat_0f1b4ca0d1.yyz)
 
-SDK 结合玩法记录、状态检查、输入回放、Bot 逻辑和验证，官方首测教程与 Boss Room UI 测试项目仍保存在 GitHub。适合作为集成参考：核查时旧文档域名不可达，当前托管服务与维护状态未确认。采用前检查 SDK 兼容性和服务依赖。
+**[GameMaker · 用 GML 制作物品栏](https://gamemaker.io/en/tutorials/coffee-break-tutorials-simple-inventory-gml)**
 
-标签: `Unity` · `Automated playtesting` · `Input replay` · `Regression testing` · `Reference integration`. 资料审阅日期: 2026-10-18. 延伸阅读: [Unity SDK](https://github.com/Regression-Games/RGUnityBots) · [Boss Room UI 测试示例](https://github.com/Regression-Games/UITest-BossRoom) · [首个测试教程的仓库备用入口](https://github.com/Regression-Games/RegressionDocs/blob/main/docs/getting-started/creating-your-first-automated-test.mdx)
+打开教程附带的 GameMaker Studio 2 起始工程。用数组和宏表示物品类型与数量，再为非空格绘制堆叠数。拾取两个相同物品，丢出其中一个，核对数量变化。本篇使用 GML 代码。
 
-- **演示 · 示例:** [可运行的 Boss Room 示例](https://github.com/Regression-Games/UITest-BossRoom). 带 UI 测试的完整 Unity 示例项目；请下载并在本地打开，而非在浏览器中游玩。
-- **源码 · SDK:** [Unity 测试 SDK 源码](https://github.com/Regression-Games/RGUnityBots). 公开客户端 SDK 源码；不包含完整的托管仪表板后端。
-- **教程 · 教程:** [你的首个自动化测试](https://github.com/Regression-Games/RegressionDocs/blob/main/docs/getting-started/creating-your-first-automated-test.mdx). 保存在文档仓库中的官方首个测试操作指南。审阅期间无法访问原在线文档域名。
+标签: `GameMaker` · `GML` · `Inventory`. 资料审阅日期: 2026-12-03. 延伸阅读: [物品栏起始工程](https://assets.gamemaker.io/legacy-tech-blog/SimpleInventory/SimpleInventoryGML.yyz)
 
-**[modl.ai](https://modl.ai/)**
+**[GDevelop · 添加双人游戏大厅](https://wiki.gdevelop.io/gdevelop5/all-features/multiplayer/)**
 
-当前服务观察屏幕并模拟输入，不要求引擎 SDK。团队上传构建、描述任务，再查看会话记录与缺陷报告。厂商声称覆盖 Android 与桌面，但对时序敏感的玩法有限制；也描述了利用测试数据进行游戏专用训练，因此无 SDK 不等于无需专门准备。它不同于旧版 SDK 文档，公开自助试玩、完整产品源码和独立实操教程仍需确认。
+用菜单事件打开大厅。大厅开始后，将各自角色的控制权分配给相应玩家，用 Multiplayer 行为同步对象。用两个客户端加入同一个预览大厅，移动角色并对照两边的画面。预览和发布版本使用各自的大厅，玩家需要登录才能加入。
 
-标签: `Automated playtesting` · `Visual agents` · `Commercial service` · `Game QA`. 资料审阅日期: 2026-10-18. 延伸阅读: [申请产品演示](https://modl.ai/contact)
-
-- **演示 · 服务:** [预约产品演示](https://modl.ai/contact). 需预约的商业演示；这不是公开可玩游戏或即时沙盒。
-- **源码 · 不可用:** 完整产品源码不可获取. 未验证当前托管测试产品有完整源码发布；旧版公开示例不是其后端。
-- **教程 · 服务:** [工作流概述](https://modl.ai/). 官方上传、任务定义与报告概述；详细入门指导通过服务提供。
-
-**[Playwright Test](https://playwright.dev/docs/test-snapshots)**
-
-截图断言会等待连续两次匹配的捕获后再比较，但像素稳定不代表应用已经就绪。应记录浏览器、字体、视口和捕获选项；禁用动画、蒙版及注入样式都可能改变证据。DOM 访问与纯截图控制、Playwright MCP 是不同观察接口。
-
-标签: `Browser testing` · `Visual regression` · `DOM`. 资料审阅日期: 2026-10-18. 延伸阅读: [可操作性](https://playwright.dev/docs/actionability) · [截图断言 API](https://playwright.dev/docs/api/class-pageassertions)
-
-**[Unreal Insights](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine)**
-
-录制有代表性的游戏或编辑器会话，保存 .utrace 文件及引擎版本、构建配置和启用的跟踪通道，再检查相应的时序、内存或加载轨道。本次核对的 Epic 文档标注为 Unreal Engine 5.9。Insights 随二进制引擎安装包提供，也可通过 UnrealInsights 构建目标自行编译。跟踪配置与可用流程取决于引擎构建和操作系统。引擎使用与源码访问遵循 Unreal Engine EULA，而非宽松开源许可。跟踪结果记录的是该次会话中的工作。只有在负载与硬件可比时，才适合判断耗时变化是否属于回归。
-
-标签: `Unreal Engine` · `Performance profiling` · `Trace capture` · `Memory` · `Asset loading`. 资料审阅日期: 2026-11-25. 延伸阅读: [Epic 测试与性能工具目录](https://dev.epicgames.com/documentation/en-us/unreal-engine/testing-and-optimizing-your-content) · [Unreal Engine 许可与源码访问条款](https://www.unrealengine.com/eula/unreal)
-
-**[RenderDoc](https://renderdoc.org/)**
-
-在帧捕获中查看绘制调用、渲染目标、纹理和管线状态。官方文档列出在受支持目标上的 Vulkan、Direct3D 11 和 12、OpenGL 与 OpenGL ES 支持。按图形 API 和目标平台选择捕获流程，测量代表性帧耗时时另用性能分析器。
-
-标签: `Graphics debugging` · `Frame capture` · `Vulkan` · `Direct3D` · `OpenGL`. 资料审阅日期: 2026-11-26. 延伸阅读: [RenderDoc 源码与受支持的图形 API](https://github.com/baldurk/renderdoc) · [RenderDoc 发布版本](https://github.com/baldurk/renderdoc/releases)
-
-**[Google Cloud Device Run](https://docs.cloud.google.com/developer-device-platform/device-run)**
-
-Developer Device Platform 预览版可运行 Android 插桩测试或可执行文件，以及 iOS XCTest 套件。提交兼容构建和测试后，从 Cloud Storage 获取日志与报告。游戏控制与通过条件需要在测试中定义。Google 已宣布 Firebase Test Lab 将于 2027 年 9 月 30 日停用，并提供迁移说明。
-
-标签: `Android` · `iOS` · `Mobile` · `Device farm` · `CI` · `Firebase Test Lab`. 资料审阅日期: 2026-11-26. 延伸阅读: [配置 Developer Device Platform](https://docs.cloud.google.com/developer-device-platform/quickstart) · [从 Firebase Test Lab 迁移](https://firebase.google.com/docs/test-lab/migrate)
+标签: `GDevelop` · `Multiplayer` · `Lobby` · `Visual scripting`. 资料审阅日期: 2026-12-03.
 
 </details>
 
 <a id="publishing"></a>
 
 ## 发行与发布
+
+### 文档
+
+| 资源 | 用途与范围 | 所属集合 | 阶段 |
+| --- | --- | --- | --- |
+| [Godot 4.7 · 导出并部署网页游戏](https://docs.godotengine.org/en/4.7/tutorials/export/exporting_for_web.html) | 导出可试玩的网页版本，再根据托管环境的能力选择线程设置。 | 指南与示例 | 发布 |
+| [Steamworks · 准备 Steam 硬件兼容性审核](https://partner.steamgames.com/doc/steamhardware/compat) | 提交构建前，按兼容性要求检查 Steam Deck 和 Steam Machine 上的游戏体验。 | 指南与示例 | 发布 |
+| [Unreal Engine · 翻译与编译游戏文本](https://dev.epicgames.com/documentation/unreal-engine/localization-tools-in-unreal-engine) | 用虚幻引擎的本地化面板走通游戏文字的收集、翻译与编译流程。 | 指南与示例 | 代码开发 / 发布 |
+| [itch.io · 发布可在线游玩的 HTML5 构建](https://itch.io/docs/creators/html5) | 将浏览器游戏打包为可嵌入 itch.io 页面运行的版本，让玩家直接进入游戏并加载资源。 | 指南与示例 | 发布 |
+| [Steamworks · 用 SteamPipe 分发构建](https://partner.steamgames.com/doc/sdk/uploading) | 把游戏文件映射到 Steam 内容仓库，先预览映射，再从私有测试分支安装已上传的构建。 | 指南与示例 | 发布 |
+
+<details>
+<summary>输入、输出、局限与延伸阅读</summary>
+
+**[Godot 4.7 · 导出并部署网页游戏](https://docs.godotengine.org/en/4.7/tutorials/export/exporting_for_web.html)**
+
+使用兼容渲染器与 Web 导出预设，再通过本地 HTTP 服务访问导出的文件。多线程版本在部署时依赖跨源隔离和安全上下文。随后在实际托管环境里检查首次加载与音频。
+
+标签: `Godot 4.7` · `Browser games` · `Web export` · `Hosting`. 资料审阅日期: 2026-12-03.
+
+**[Steamworks · 准备 Steam 硬件兼容性审核](https://partner.steamgames.com/doc/steamhardware/compat)**
+
+按 Valve 的标准检查控制器操作、文本可读性、启动流程和平台兼容性。在 Steamworks 中查看审核结果与说明，再决定接收公开评级还是请求复审。
+
+标签: `Steamworks` · `Steam Deck` · `Steam Machine` · `Controller support`. 资料审阅日期: 2026-12-03.
+
+**[Unreal Engine · 翻译与编译游戏文本](https://dev.epicgames.com/documentation/unreal-engine/localization-tools-in-unreal-engine)**
+
+在 Game 本地化目标下添加目标语言，收集项目文本，再导出 PO 文件。翻译一个能在菜单中看到的标签，导入并编译译文。修改原文后再收集一次，查看哪些条目需要复核。也可以用 Epic 在本页介绍的翻译编辑器直接修改条目。
+
+标签: `Unreal Engine` · `Localization` · `PO files`. 资料审阅日期: 2026-12-03.
+
+**[itch.io · 发布可在线游玩的 HTML5 构建](https://itch.io/docs/creators/html5)**
+
+多文件构建需要把 index.html 放在 ZIP 根目录，并用相对路径引用资源。将压缩包上传到 HTML 类型的项目，设置嵌入窗口或全屏启动，再从项目页面进入首个场景检查资源。若所有代码和资源都已内嵌，只上传一个 HTML 文件也可以。
+
+标签: `itch.io` · `HTML5` · `Web publishing`. 资料审阅日期: 2026-12-03.
+
+**[Steamworks · 用 SteamPipe 分发构建](https://partner.steamgames.com/doc/sdk/uploading)**
+
+从 Valve 手册中的应用和内容仓库构建脚本开始。启用 Preview，先在本地检查文件映射。拥有该应用构建权限的 Steamworks 合作伙伴可以上传正式构建并将其设置到私有分支。在 Steam 客户端选择该分支安装，公开发布前核对实际文件。
+
+标签: `Steamworks` · `SteamPipe` · `Release branches` · `Desktop builds`. 资料审阅日期: 2026-12-03. 延伸阅读: [设置 Steam 测试分支](https://partner.steamgames.com/doc/store/application/branches)
+
+</details>
+
+### 教程
+
+| 资源 | 用途与范围 | 所属集合 | 阶段 |
+| --- | --- | --- | --- |
+| [Unity 6.6 · 部署压缩后的网页构建](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/webgl/building-distribution/deploying) | 为 gzip 或 Brotli 构建配置响应头，让浏览器正确加载游戏。 | 指南与示例 | 发布 |
+| [Unity 6.6 · 构建和签名 iOS 游戏](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/iphone/ios-building-and-delivering/build-process) | 在 Unity 导出 Xcode 工程，再将签名后的版本安装到苹果设备。 | 指南与示例 | 发布 |
+| [Unreal 5.9 · 打包桌面游戏](https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project) | 预处理项目资源、指定默认地图，并打包可独立启动的桌面游戏。 | 指南与示例 | 发布 |
+| [Ren’Py · 打包桌面视觉小说](https://www.renpy.org/doc/html/build.html) | 生成桌面下载包，并控制 Ren’Py 启动器会打包哪些项目文件。 | 指南与示例 | 发布 |
+| [GameCI · 生成可下载的 Unity 自动构建](https://game.ci/docs/github/builder/) | 为 Unity 仓库设置可重复执行的构建流程，并生成可下载的产物。 | 指南与示例 | 代码开发 / 发布 |
+| [Steamworks · 开放独立试玩版本](https://partner.steamgames.com/doc/features/playtest) | 创建独立试玩应用、上传对应构建，并管理玩家的加入时机。 | 指南与示例 | 发布 |
+| [TestFlight · 向外部玩家分发测试版本](https://developer.apple.com/help/app-store-connect/test-a-beta-version/invite-external-testers) | 在 App Store Connect 创建测试组，添加构建并邀请外部玩家。 | 指南与示例 | 发布 |
+| [Google Play · 向测试渠道分发 Android 构建](https://support.google.com/googleplay/android-developer/answer/9845334?hl=en) | 上传 Android App Bundle，再按目标玩家范围选择测试渠道。 | 指南与示例 | 发布 |
+| [CrazyGames · 预览构建并提交基础发行](https://docs.crazygames.com/#launching-on-crazygames) | 在接近实际发行的环境里预览网页构建，并准备首次提交。 | 指南与示例 | 发布 |
+| [Poki · 上传原型并准备发行](https://developers.poki.com/guide/adding-your-game) | 上传网页原型，核对提交条件，并按平台流程逐步走向发行。 | 指南与示例 | 发布 |
+| [Roblox · 发布起始场景并设置可玩对象](https://create.roblox.com/docs/production/publishing/publish-games-and-places) | 从 Studio 上传项目，再为起始场景设置可访问的玩家范围。 | 指南与示例 | 发布 |
+| [Ren’Py · 翻译台词、菜单并切换字体](https://www.renpy.org/doc/html/translation.html) | 生成翻译文件，并检查切换语言时的台词、菜单和素材。 | 指南与示例 | 美术资产 / 发布 |
+| [Cocos Creator · 构建微信小游戏](https://docs.cocos.com/creator/3.8/manual/en/editor/publish/publish-wechatgame.html) | 将 Cocos Creator 3.8 LTS 的场景打包为微信小游戏，在微信开发者工具中打开构建产物并预览。 | 指南与示例 | 发布 |
+| [Godot · 导出 Android 游戏](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html) | 先在 Android 设备上安装调试构建，再导出可提交到 Google Play 的签名 Android App Bundle。 | 指南与示例 | 发布 |
+
+<details>
+<summary>输入、输出、局限与延伸阅读</summary>
+
+**[Unity 6.6 · 部署压缩后的网页构建](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/webgl/building-distribution/deploying)**
+
+在 Web Player 里选一种压缩方式，确认输出文件类型。参照 Unity 的服务器配置示例设置对应的 Content-Encoding 和 WebAssembly 响应类型；在无法配置这些响应头的托管环境，可使用手册中的解压回退选项。
+
+标签: `Unity 6.6` · `Web build` · `Brotli` · `Hosting`. 资料审阅日期: 2026-12-03. 延伸阅读: [服务器配置示例](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/webgl/building-distribution/server-configuration-code-samples)
+
+**[Unity 6.6 · 构建和签名 iOS 游戏](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/iphone/ios-building-and-delivering/build-process)**
+
+安装 iOS 构建模块，选择 iOS 构建配置并生成工程。为 Unity 与 Xcode 配置包标识符和签名团队，再到设备上确认可安装和启动。
+
+标签: `Unity 6.6` · `iOS` · `Xcode` · `Code signing`. 资料审阅日期: 2026-12-03. 延伸阅读: [iOS 构建环境配置](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/iphone/getting-started/ios-environment-setup)
+
+**[Unreal 5.9 · 打包桌面游戏](https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project)**
+
+按教程选择支持的桌面平台，设置 Game Default Map，比较 Development 和 Shipping 构建，然后启动打包后的程序。检查启动场景是否正确，以及发行版本是否保留供玩家使用的退出入口。
+
+标签: `Unreal Engine 5.9` · `Cooking` · `Shipping build` · `Desktop`. 资料审阅日期: 2026-12-03.
+
+**[Ren’Py · 打包桌面视觉小说](https://www.renpy.org/doc/html/build.html)**
+
+用启动器里的 Build Distributions 生成发行包，比较各平台的直装文件与商店上传包。按手册检查文件分类和素材归档规则，再在目标系统里启动生成的游戏。
+
+标签: `Ren’Py 8.6` · `Visual novels` · `Packaging` · `Desktop`. 资料审阅日期: 2026-12-03.
+
+**[GameCI · 生成可下载的 Unity 自动构建](https://game.ci/docs/github/builder/)**
+
+从 GameCI 的构建示例开始，选择 Unity 版本与目标平台，配置构建环境的许可，再把构建产物保留为可下载文件。打开首次成功的工作流，确认下载的文件和平台匹配。
+
+标签: `GameCI` · `Unity` · `GitHub Actions` · `Build automation`. 资料审阅日期: 2026-12-03. 延伸阅读: [Unity Builder 源码](https://github.com/game-ci/unity-builder)
+
+**[Steamworks · 开放独立试玩版本](https://partner.steamgames.com/doc/features/playtest)**
+
+创建关联到主游戏的 Playtest 应用，准备构建和所需商店资料，再选择限额报名或开放加入。按文档查看如何增加试玩名额或暂停试玩，同时保留主游戏商店页。
+
+标签: `Steamworks` · `Playtest` · `PC distribution` · `Beta builds`. 资料审阅日期: 2026-12-03. 延伸阅读: [Steam 构建与分支指南](https://partner.steamgames.com/doc/sdk/uploading)
+
+**[TestFlight · 向外部玩家分发测试版本](https://developer.apple.com/help/app-store-connect/test-a-beta-version/invite-external-testers)**
+
+将构建和测试说明加入外部测试组，按要求送审首个外部测试构建。获批后通过邮件或公开链接发出邀请，并确认玩家能安装预期的版本。
+
+标签: `Apple` · `App Store Connect` · `TestFlight` · `Mobile distribution`. 资料审阅日期: 2026-12-03. 延伸阅读: [TestFlight 概览](https://developer.apple.com/testflight/)
+
+**[Google Play · 向测试渠道分发 Android 构建](https://support.google.com/googleplay/android-developer/answer/9845334?hl=en)**
+
+比较内部测试、封闭测试和公开测试渠道。可先创建一个内测版本，分配少量测试玩家并分享加入链接，再在 Play Console 确认对应渠道及玩家能安装的最新版本。
+
+标签: `Google Play` · `Android App Bundle` · `Release tracks` · `Mobile distribution`. 资料审阅日期: 2026-12-03.
+
+**[CrazyGames · 预览构建并提交基础发行](https://docs.crazygames.com/#launching-on-crazygames)**
+
+先在开发者预览中检查桌面与移动端，再准备游戏描述、操作说明和封面。官方指南分别说明基础发行与全面发行，以及每一步需要提交的资料。
+
+标签: `CrazyGames` · `Browser games` · `Store submission` · `Preview build`. 资料审阅日期: 2026-12-03. 延伸阅读: [游戏提交要求](https://docs.crazygames.com/requirements/intro/)
+
+**[Poki · 上传原型并准备发行](https://developers.poki.com/guide/adding-your-game)**
+
+准备可在桌面、平板和手机上玩的构建。按平台说明上传并用 Inspector 检查，再申请首轮玩家反馈。后续可按官方说明了解申请全球发行前的各个阶段。
+
+标签: `Poki` · `Browser games` · `Prototype distribution` · `Store submission`. 资料审阅日期: 2026-12-03. 延伸阅读: [从玩家试玩到审核的流程](https://developers.poki.com/guide/how-testing-works)
+
+**[Roblox · 发布起始场景并设置可玩对象](https://create.roblox.com/docs/production/publishing/publish-games-and-places)**
+
+按 Creator Hub 指引把首个场景保存到云端，再配置受众。对照官方文档区分编辑者专用、指定试玩者和公开发行三种范围，并核对权限是否对应预期对象。
+
+标签: `Roblox Studio` · `Places` · `Audience controls` · `Store submission`. 资料审阅日期: 2026-12-03. 延伸阅读: [配置游戏和场景](https://create.roblox.com/docs/projects/configure-games)
+
+**[Ren’Py · 翻译台词、菜单并切换字体](https://www.renpy.org/doc/html/translation.html)**
+
+在 Ren’Py 启动器生成一种语言的文件，查看台词块和界面字符串的结构。添加一行翻译和语言专用字体或图片，再在游戏里切换语言，核对文字与排版。
+
+标签: `Ren’Py 8.6` · `Localization` · `Visual novels` · `Fonts`. 资料审阅日期: 2026-12-03.
+
+**[Cocos Creator · 构建微信小游戏](https://docs.cocos.com/creator/3.8/manual/en/editor/publish/publish-wechatgame.html)**
+
+准备自己的场景，或跟着 Hello World 教程搭一个立方体。在 Creator 中指定微信开发者工具的路径，选择微信小游戏构建目标并填入小游戏 AppID。构建后，检查 project.config.json 中的 AppID 和 game.json 中的屏幕方向，再用微信开发者工具运行预览。公开发布还需提交微信审核。
+
+标签: `Cocos Creator` · `WeChat Mini Games` · `Build configuration` · `WeChat DevTools`. 资料审阅日期: 2026-12-03. 延伸阅读: [Hello World 入门场景](https://docs.cocos.com/creator/3.8/manual/en/getting-started/helloworld/) · [中文版构建指南](https://docs.cocos.com/creator/3.8/manual/zh/editor/publish/publish-wechatgame.html)
+
+**[Godot · 导出 Android 游戏](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html)**
+
+配置 Android 工具链和项目导出预设，用 APK 在设备上检查能否启动。导出 AAB 时，安装 Gradle 构建模板，选择发布密钥库并取消调试导出选项。教程涵盖打包和签名，商店提审需另在 Play Console 中完成。
+
+标签: `Godot` · `Android` · `Release signing`. 资料审阅日期: 2026-12-03. 延伸阅读: [配置 Android Gradle 构建](https://docs.godotengine.org/en/stable/tutorials/export/android_gradle_build.html)
+
+</details>
 
 ### 发行平台
 
@@ -1335,180 +3059,6 @@ Valve 的 Steam 商店面向玩家分发已发布游戏；Steamworks 是用于�
 准备适配桌面、手机和平板的网页构建。申请试玩前，可用 Poki Inspector 检查 SDK 集成和技术要求。提交后先经过内容审核，公开发行还需满足 Poki 的质量要求并通过平台筛选。
 
 标签: `Browser games` · `HTML5` · `Publishing` · `Poki SDK` · `Playtesting`. 资料审阅日期: 2026-11-26. 延伸阅读: [向 Poki 提交网页游戏](https://developers.poki.com/guide/adding-your-game) · [Poki 技术与质量要求](https://developers.poki.com/guide/requirements-quality)
-
-</details>
-
-<a id="world"></a>
-
-## 世界模型
-
-### 框架
-
-| 资源 | 用途与范围 | 所属集合 | 阶段 |
-| --- | --- | --- | --- |
-| [StreamRender-H3](https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/) · 2026 | 由代码引擎维护世界状态，通过流式扩散渲染语义地图。 | 研究与基准 | 代码开发 / 场景 / 世界模型 |
-| [Oasis: A Universe in a Transformer](https://oasis-model.github.io/) · 2024 | 根据历史帧和动作预测类 Minecraft 画面的神经游戏研究。 | 研究与基准 | 代码开发 / 世界模型 |
-
-<details>
-<summary>输入、输出、局限与延伸阅读</summary>
-
-**[StreamRender-H3](https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/)**
-
-NVIDIA Sol-Engine 的 Interactive Coding Worlds 使用 three.js 赛车游戏：引擎处理地图、物理、碰撞和输入，两步流式 MiniMax-H3 根据首帧与提示词渲染语义视频。公开训练和测试覆盖这一个游戏及第三人称视角，语义颜色代表类别而非独立物体。扩散渲染计时使用八张 GB200，因果解码器另在单张 GB200 测量；独立阶段耗时不能等同端到端输入显示延迟。运行源码与权重包已公开，各组件条款不同。
-
-标签: `hybrid-renderer` · `executable-state` · `streaming` · `three.js` · `MiniMax-H3` · `NVIDIA`. 资料审阅日期: 2026-10-19. 延伸阅读: [Sol-Engine](https://nvlabs.github.io/Sana/Sol-Engine/) · [智能体工作流](https://nvlabs.github.io/Sana/Sol-Engine/docs/agent-workflow/) · [固定版本的运行时源码](https://github.com/NVlabs/Sana/tree/0527465fdcbbf27180a76419a4e73643aa1aac73/models/streamrender_h3) · [权重与组件许可](https://huggingface.co/Efficient-Large-Model/StreamRender-H3)
-
-**[Oasis: A Universe in a Transformer](https://oasis-model.github.io/)**
-
-Decart 与 Etched 的 Oasis 使用 Transformer 自编码器和潜在扩散。MIT 推理代码与 500M checkpoint 是缩小版本，不同于更大的托管演示；Hugging Face 权重下载需同意分享联系信息。公开脚本从首帧和动作序列生成视频，并非完整实时游戏接口或训练流程。作者指出长期记忆、精确背包控制、泛化与物体一致性的限制。
-
-标签: `neural-simulator` · `interactive-video` · `transformer` · `Minecraft` · `released-code`. 资料审阅日期: 2026-10-19. 延伸阅读: [推理代码](https://github.com/etched-ai/open-oasis) · [500M 权重、许可与访问](https://huggingface.co/Etched/oasis-500m)
-
-</details>
-
-### 论文
-
-| 资源 | 用途与范围 | 所属集合 | 阶段 |
-| --- | --- | --- | --- |
-| [SolarRenderer](https://enderfga.cn/SolarRenderer/) · 2026 | 把引擎或代理生成的结构视频，转成带风格的最终画面。 | 研究与基准 | 代码开发 / 场景 / 世界模型 |
-| [Code World Model: Coding Agent as World Brain](https://arxiv.org/abs/2608.25927) · 2026 | 让编程代理编写可执行规则与持久状态，驱动视频世界演化。 | 研究与基准 | 需求规划 / 代码开发 / 世界模型 |
-| [Programmable World Model](https://arxiv.org/abs/2609.10540) · 2026 | 用显式全局状态与可编程规则，保持视野外实体的持续性。 | 研究与基准 | 代码开发 / 测试验证 / 世界模型 |
-| [CoDeR — Code Plans, Diffusion Renders](https://arxiv.org/abs/2609.26458) · 2026 | 多代理共同构建可执行世界，再由扩散模型渲染观察结果。 | 研究与基准 | 需求规划 / 代码开发 / 世界模型 |
-| [Magpie: Real-Time World Renderer for Interactive Games](https://arxiv.org/abs/2608.27168) · 2026 | 游戏引擎运行玩法，独立 Render Server 生成最终视觉画面。 | 研究与基准 | 代码开发 / 场景 / 世界模型 |
-| [SolarWM](https://arxiv.org/abs/2609.02886) · 2026 | 面向开放数据、训练和长时推理的交互视频世界模型框架。 | 研究与基准 | 代码开发 / 场景 / 世界模型 |
-| [WorldCoder](https://arxiv.org/abs/2402.12275) · 2024 | 从环境交互归纳 Python 世界模型，再在模型内进行规划。 | 研究与基准 | 需求规划 / 代码开发 / 世界模型 |
-| [GIF-MCTS / Code World Models Benchmark](https://arxiv.org/abs/2405.15383) · 2024 | 通过生成、改进与修复的树搜索，合成可运行环境模型。 | 研究与基准 | 需求规划 / 代码开发 / 测试验证 / 世界模型 |
-| [Code World Models for General Game Playing](https://arxiv.org/abs/2510.04542) · 2025 | 将自然语言游戏规则编译成可验证模拟器，用于 MCTS 规划。 | 研究与基准 | 需求规划 / 代码开发 / 测试验证 / 世界模型 |
-| [PoE-World](https://arxiv.org/abs/2505.10819) · 2025 | 组合小型程序专家，建模具有随机性的世界动态。 | 研究与基准 | 需求规划 / 代码开发 / 世界模型 |
-| [FactorSim](https://arxiv.org/abs/2409.17652) · 2024 | 通过因子化状态表示，从语言生成模拟环境与任务代码。 | 研究与基准 | 需求规划 / 代码开发 / 测试验证 / 世界模型 |
-| [Genie: Generative Interactive Environments](https://arxiv.org/abs/2402.15391) · 2024 | 从没有动作标签的视频中，学习由潜在动作控制的 2D 世界。 | 研究与基准 | 世界模型 |
-| [GameNGen — Diffusion Models Are Real-Time Game Engines](https://arxiv.org/abs/2408.14837) · 2024 | 从 DOOM 游玩轨迹训练可交互的扩散模拟器。 | 研究与基准 | 测试验证 / 世界模型 |
-| [DIAMOND — Diffusion for World Modeling](https://arxiv.org/abs/2405.12399) · 2024 | 让强化学习代理在保留视觉细节的扩散世界模型中训练。 | 研究与基准 | 测试验证 / 世界模型 |
-| [GameFactory](https://arxiv.org/abs/2501.08325) · 2025 | 结合开放领域视频生成与键盘、鼠标动作控制的交互视频研究。 | 研究与基准 | 世界模型 |
-
-<details>
-<summary>输入、输出、局限与延伸阅读</summary>
-
-**[SolarRenderer](https://enderfga.cn/SolarRenderer/)**
-
-Few-Step Generative Reference Rendering 用语义图、灰盒、骨骼、深度等结构条件控制 MiniMax-H3，也支持首帧和文本。控制与四步 LoRA 包含块因果变体。代码为 Apache-2.0，权重采用有地区限制的 MiniMax H3 Community License，数据各部分条款不同，包含非商业和仅研究部分。世界状态与规则仍由上游程序维护；四步采样不等于已能在消费级硬件实时交互。
-
-标签: `hybrid-renderer` · `structure-conditioning` · `streaming` · `MiniMax-H3` · `LoRA` · `released-code`. 资料审阅日期: 2026-10-18. 延伸阅读: [代码](https://github.com/Enderfga/SolarRenderer) · [论文 PDF](https://enderfga.cn/data/solarrenderer.pdf) · [权重](https://huggingface.co/Enderfga/SolarRenderer) · [数据与评测](https://huggingface.co/datasets/Enderfga/SolarRenderer-Data) · [使用指南](https://github.com/Junchao-cs/SolarWM/blob/main/docs/solar_renderer.md)
-
-**[Code World Model: Coding Agent as World Brain](https://arxiv.org/abs/2608.25927)**
-
-把世界演化与视觉生成分开：代理维护可执行状态，再编译为微调 MiniMax-H3 渲染器的控制条件。公开推理接口使用 RGB 首帧锚点、逐帧深度和语义 ID，以及按窗口提供的提示词。推理代码、LoRA 与示例已公开，但生成代理结构的底层游戏代码不能再分发，因此不能仅凭这些文件原样复现完整代理到引擎流程。
-
-标签: `code-world-model` · `coding-agent` · `executable-state` · `hybrid-renderer` · `MiniMax-H3` · `partial-release`. 资料审阅日期: 2026-10-18. 延伸阅读: [项目](https://buaacyw.github.io/cwm/) · [推理代码](https://github.com/buaacyw/code-world-model) · [复现范围](https://github.com/buaacyw/code-world-model/blob/main/ENVIRONMENT.md)
-
-**[Programmable World Model](https://arxiv.org/abs/2609.10540)**
-
-代理把指令转成实体状态与状态转移程序，轻量引擎维护全局状态，再将有状态的 3D 定向包围盒和相机轨迹编译为视频模型控制。论文提出 CombatStateBench，检查实体计数与不可逆状态。公开仓库目前以项目文档为主，完整推理代码和权重是否可用需另行确认。
-
-标签: `code-world-model` · `executable-state` · `hybrid-renderer` · `persistent-state` · `CombatStateBench`. 资料审阅日期: 2026-10-18. 延伸阅读: [项目与发布进展](https://github.com/AlayaLab/pwm)
-
-**[CoDeR — Code Plans, Diffusion Renders](https://arxiv.org/abs/2609.26458)**
-
-Code Plans, Diffusion Renders 使用五种协作角色，把概念转成规则、代码与观察，让实体在视野之外持续演化。论文研究长期记忆、开放式交互和多代理世界；摘要称代码与权重将发布，应区分论文报告与当前可获取文件。
-
-标签: `code-world-model` · `multi-agent` · `hybrid-renderer` · `persistent-state` · `research`. 资料审阅日期: 2026-10-18. 延伸阅读: [项目](https://becauseimbatman0.github.io/CoDeR)
-
-**[Magpie: Real-Time World Renderer for Interactive Games](https://arxiv.org/abs/2608.27168)**
-
-设计者在传统引擎中定义场景与规则，运行时由引擎处理玩家输入和状态，再由渲染服务将白盒帧转为最终视觉。该分工主要降低原型对完整美术资产的依赖。论文仍记录分块交互延迟与视觉一致性限制，不能直接视为生产就绪的游戏渲染器。
-
-标签: `hybrid-renderer` · `executable-state` · `game-engine` · `render-server` · `research`. 资料审阅日期: 2026-10-19. 延伸阅读: [论文 v1 中的延迟与局限](https://arxiv.org/html/2608.27168v1)
-
-**[SolarWM](https://arxiv.org/abs/2609.02886)**
-
-统一相机控制流式视频的数据、训练与推理接口。来源矩阵列出 Wan2.2-5B 和 MiniMax-H3 的三个阶段，而 Wan2.2-14B、LTX-2.5 的后续阶段仍待发布；不同骨干需要独立环境。主数据集提供标注和索引，latent 单独发布，完整处理后训练视频需要重建或获批访问。Hugging Face 的主数据和 H3 模型仓库还要求同意分享联系信息。它不是具有可查询实体状态的代码世界。
-
-标签: `interactive-video` · `training-framework` · `camera-control` · `streaming` · `released-code`. 资料审阅日期: 2026-10-19. 延伸阅读: [代码与文档](https://github.com/Junchao-cs/SolarWM) · [项目](https://junchao-cs.github.io/SolarWM-Web/) · [数据访问](https://huggingface.co/datasets/junchaoh-cs/SolarWM-Data) · [H3 权重与访问](https://huggingface.co/junchaoh-cs/SolarWM-H3-33B)
-
-**[WorldCoder](https://arxiv.org/abs/2402.12275)**
-
-WorldCoder 将世界知识表示为可执行 Python 程序，用交互记录约束程序，并通过规划寻找潜在奖励。这项 NeurIPS 2024 工作主要在网格世界和任务规划中评估，适合研究规则发现与模型修复，而非完整视觉游戏生成。
-
-标签: `code-world-model` · `program-synthesis` · `model-based-planning` · `gridworld` · `NeurIPS-2024`. 资料审阅日期: 2026-10-18.
-
-**[GIF-MCTS / Code World Models Benchmark](https://arxiv.org/abs/2405.15383)**
-
-用 Python 表达状态转移、奖励与终止逻辑，由轨迹和测试反馈引导 GIF-MCTS 搜索。论文还发布覆盖 18 个强化学习环境的 CWMB，用于检查模型正确性与下游规划，是代码世界模型的基础阅读与评估参考。
-
-标签: `code-world-model` · `program-synthesis` · `MCTS` · `benchmark` · `CWMB` · `NeurIPS-2024`. 资料审阅日期: 2026-10-18. 延伸阅读: [代码与 CWMB](https://github.com/nicoladainese96/code-world-models) · [项目](https://sites.google.com/view/code-world-models/home)
-
-**[Code World Models for General Game Playing](https://arxiv.org/abs/2510.04542)**
-
-根据规则和游戏轨迹生成 Python 状态转移、合法动作与终止函数，并为规划生成启发式价值及隐藏状态推断函数。论文评估十个完全或部分可观察游戏，包括棋盘与卡牌。能否避免非法动作取决于合成规则是否正确，模型验证仍然必要。
-
-标签: `code-world-model` · `game-rules` · `MCTS` · `formal-simulator` · `imperfect-information`. 资料审阅日期: 2026-10-18.
-
-**[PoE-World](https://arxiv.org/abs/2505.10819)**
-
-把 LLM 合成的程序组成指数加权的专家乘积，用少量观察学习复杂随机世界模型，并在 Pong 和 Montezuma's Revenge 中接入规划器，研究样本效率及新关卡泛化。它是程序化动态建模方法，不是美术生成工具。
-
-标签: `code-world-model` · `program-synthesis` · `stochastic-dynamics` · `Atari` · `model-based-planning`. 资料审阅日期: 2026-10-18. 延伸阅读: [代码](https://github.com/topwasu/poe-world) · [项目](https://topwasu.github.io/poe-world)
-
-**[FactorSim](https://arxiv.org/abs/2409.17652)**
-
-使用因子化 POMDP 表示，减少每一步生成所需上下文，面向代理训练生成 2D 游戏模拟。机器人实验在既有 CLIPort 框架内生成物体状态、奖励结构等任务代码。NeurIPS 2024 论文的游戏基准覆盖八个 Pygame 环境，3D 游戏生成仍属未来工作；机器人实验的 3D 相关性不等于能生成完整物理引擎。
-
-标签: `code-world-model` · `simulation-generation` · `POMDP` · `benchmark` · `NeurIPS-2024`. 资料审阅日期: 2026-10-19. 延伸阅读: [项目](https://cs.stanford.edu/~sunfanyun/factorsim/) · [论文 v2 的范围](https://arxiv.org/html/2409.17652v2)
-
-**[Genie: Generative Interactive Environments](https://arxiv.org/abs/2402.15391)**
-
-结合时空视频分词器、自回归动态与潜在动作模型，形成可从图像或草图逐帧探索的生成式交互环境。ICML 2024 工作重点是在缺少真实动作标签时学习控制。动态隐含在模型内，没有可编辑、可查询的游戏规则程序。
-
-标签: `interactive-video` · `latent-actions` · `neural-simulator` · `2D-platformer` · `ICML-2024`. 资料审阅日期: 2026-10-18.
-
-**[GameNGen — Diffusion Models Are Real-Time Game Engines](https://arxiv.org/abs/2408.14837)**
-
-先由强化学习代理采集轨迹，再让扩散模型根据视觉历史与动作预测下一帧，并用条件噪声增强减轻自回归误差。论文在单张 TPU 上展示实时 DOOM 模拟；这种特定游戏神经模拟并不会自动提供可维护的通用游戏规则或资产流程。
-
-标签: `neural-simulator` · `interactive-video` · `diffusion` · `DOOM` · `ICLR-2025`. 资料审阅日期: 2026-10-18. 延伸阅读: [项目](https://gamengen.github.io/)
-
-**[DIAMOND — Diffusion for World Modeling](https://arxiv.org/abs/2405.12399)**
-
-Visual Details Matter in Atari 研究将扩散模型作为环境，让代理从想象轨迹学习，分析视觉细节对策略的影响。除 Atari 100k 评估外，论文还用录制的 CS:GO 游玩数据训练可交互神经引擎，适合研究模拟、控制与累积预测误差。
-
-标签: `neural-simulator` · `interactive-video` · `diffusion` · `Atari` · `reinforcement-learning` · `NeurIPS-2024`. 资料审阅日期: 2026-10-18. 延伸阅读: [代码与可玩模型](https://diamond-wm.github.io/)
-
-**[GameFactory](https://arxiv.org/abs/2501.08325)**
-
-通过领域适配器与动作控制模块生成自回归游戏视频。公开 GF-Minecraft 数据集包含动作标签，所检查仓库提供数据说明、检测和可视化工具，但未确立完整训练、推理流程或权重已发布。视觉泛化应与规则正确性、物品持续性及可导出游戏项目分别评估。
-
-标签: `interactive-video` · `neural-simulator` · `action-control` · `Minecraft` · `dataset` · `ICCV-2025`. 资料审阅日期: 2026-10-18. 延伸阅读: [数据集工具与文档](https://github.com/KlingAIResearch/GameFactory) · [GF-Minecraft 数据集](https://huggingface.co/datasets/KlingTeam/GameFactory-Dataset)
-
-</details>
-
-### 工具
-
-| 资源 | 用途与范围 | 所属集合 | 阶段 |
-| --- | --- | --- | --- |
-| [Tencent HY-World 2.0](https://github.com/Tencent-Hunyuan/HY-World-2.0) | 从文本或图像生成可漫游的 3D 场景，也能根据照片或视频重建空间。 | 工具与平台 | 美术资产 / 场景 / 世界模型 |
-| [Genie 3 / Project Genie](https://labs.google/fx/projectgenie) · 2025 | 根据提示词生成可实时探索的交互视频世界。 | 工具与平台 | 需求规划 / 世界模型 |
-| [World Labs Atlas](https://worldlabs.ai/atlas) · 2026 | 生成和重建可探索的 3D 环境，提供场景编辑和高斯泼溅转网格工具。 | 工具与平台 | 美术资产 / 场景 / 世界模型 |
-
-<details>
-<summary>输入、输出、局限与延伸阅读</summary>
-
-**[Tencent HY-World 2.0](https://github.com/Tencent-Hunyuan/HY-World-2.0)**
-
-已发布的流程可生成可编辑网格和高斯泼溅场景，世界生成与重建使用各自的流程。官方世界生成指南建议至少使用四张 GPU，并通过单独的视觉语言模型服务规划相机轨迹。用作游戏关卡前，需导入、优化并验证生成场景。腾讯社区许可对模型与产物设有地区限制，覆盖范围排除欧盟、英国和韩国。
-
-标签: `Scene generation` · `3D reconstruction` · `Gaussian splats` · `3DGS` · `Meshes` · `World model`. 资料审阅日期: 2026-11-26. 延伸阅读: [项目概览与场景示例](https://3d-models.hunyuan.tencent.com/world/) · [世界生成流程与 GPU 要求](https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/main/hyworld2/worldgen/README.md) · [社区许可与地区限制](https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/main/License.txt)
-
-**[Genie 3 / Project Genie](https://labs.google/fx/projectgenie)**
-
-在 Google Labs 中探索生成的视频世界。官方帮助说明，体验时长取决于模型和具体体验。符合条件的 Ultra 订阅用户可以使用，Pro 订阅用户可加入候补名单。使用者须年满 18 岁，并受每日用量限制。产品支持下载视频，可用于探索游戏环境与镜头创意。
-
-标签: `interactive-video` · `neural-simulator` · `text-to-world` · `Google-DeepMind` · `hosted`. 资料审阅日期: 2026-11-26. 延伸阅读: [Genie 3 最初的研究演示](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) · [Project Genie 访问条件与限制](https://support.google.com/labs/answer/16875695?hl=en)
-
-**[World Labs Atlas](https://worldlabs.ai/atlas)**
-
-Atlas 接替 World Labs Marble。Chisel 用于灰盒搭建，Viewfinder 用于场景重建与相机路径，也可用 Atlas 开发者 API 串联脚本化工作流。将导出的空间资产接入引擎后，检查游戏中的比例、碰撞与渲染性能。World Labs 已宣布 Marble 及其 API 将于 2027 年 1 月 8 日停止服务。
-
-标签: `scene-generation` · `explicit-3d` · `Gaussian-splatting` · `mesh-export` · `hosted` · `Marble`. 资料审阅日期: 2026-11-26. 延伸阅读: [Atlas 网页应用](https://atlas.worldlabs.ai/) · [Atlas API 快速入门](https://docs.atlas.worldlabs.ai/quickstart) · [旧版 Marble 发布公告](https://www.worldlabs.ai/blog/marble-world-model)
 
 </details>
 

@@ -6,7 +6,6 @@
 @import "./research-games.css";
 @import "./card-alignment.css";
 @import "./example-density.css";
-@import "./paper-detail.css";
 
 @theme {
   --font-sans:
@@ -17,9 +16,7 @@
     "PingFang SC", "Microsoft YaHei", monospace;
 }
 
-/* Event Horizon in the OpenEnvision palette: ink black, signal red and white.
-   An immersive black stage by default and a warm white studio in light mode. Tested tokens stay plain #rrggbb so contrast checks can
-   parse them; every text/background pair the suite measures is >= 4.5:1. */
+/* Shared colors for the light and night palettes. */
 :root {
   font-family: var(--font-sans);
   font-optical-sizing: auto;
@@ -28,46 +25,46 @@
     "Inter Variable", Inter, ui-sans-serif, system-ui, "PingFang SC",
     "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --font-serif: "Instrument Serif", "Songti SC", "STSong", Georgia, serif;
-  --paper: #f4f4f0;
+  --paper: #f6f7fa;
   --panel: #ffffff;
-  --ink: #050505;
-  --body: #2b2b2b;
-  --muted: #5f666a;
-  --border: #dcdcd6;
-  --soft: #ebebe6;
-  --hover: #e2e2dc;
-  --brand: #df1f26;
-  --accent: #b80f16;
-  --accent-soft: #fbe3e2;
-  --action: #df1f26;
-  --action-hover: #b80f16;
+  --ink: #191a2b;
+  --body: #34394f;
+  --muted: #61677b;
+  --border: #dce0e9;
+  --soft: #eceff5;
+  --hover: #e4e8f0;
+  --brand: #e94932;
+  --accent: #b33521;
+  --accent-soft: #ffebe5;
+  --action: #c03924;
+  --action-hover: #a62f1c;
   --on-action: #ffffff;
-  --selection: #f9d0ce;
+  --selection: #ffcdbd;
   --overlay: rgb(5 5 5 / 0.42);
-  --hero-glow: rgb(223 31 38 / 0.08);
+  --hero-glow: rgb(144 134 255 / 0.09);
   --grid-line: rgb(5 5 5 / 0.05);
-  --signal: #3a3f44;
-  --signal-soft: #e6e6e1;
+  --signal: #394363;
+  --signal-soft: #e7ebf5;
   --line: rgb(5 5 5 / 0.12);
   --line-strong: rgb(5 5 5 / 0.22);
   --glass: rgb(255 255 255 / 0.68);
   --glass-strong: rgb(255 255 255 / 0.9);
   --glass-border: rgb(5 5 5 / 0.1);
   --glass-highlight: rgb(255 255 255 / 0.9);
-  --glow-accent: rgb(223 31 38 / 0.28);
+  --glow-accent: rgb(233 73 50 / 0.18);
   --glow-signal: rgb(5 5 5 / 0.14);
-  --nebula-a: rgb(223 31 38 / 0.09);
-  --nebula-b: rgb(5 5 5 / 0.05);
+  --nebula-a: rgb(255 121 87 / 0.045);
+  --nebula-b: rgb(112 138 222 / 0.055);
   --star: rgb(5 5 5 / 0.22);
   --orbit-line: rgb(5 5 5 / 0.14);
   --surface-sheen: rgb(255 255 255 / 0.6);
   --orbit-opacity: 0.35;
   --shadow-1: 0 1px 2px rgb(11 11 13 / 0.05), 0 10px 30px rgb(11 11 13 / 0.06);
   --shadow-2: 0 2px 8px rgb(11 11 13 / 0.06), 0 30px 80px rgb(11 11 13 / 0.14);
-  --shadow-glow-accent: 0 12px 34px rgb(223 31 38 / 0.26);
+  --shadow-glow-accent: 0 4px 14px rgb(190 66 44 / 0.12);
   --shadow-glow-signal:
     0 0 0 1px rgb(5 5 5 / 0.12), 0 16px 46px rgb(5 5 5 / 0.12);
-  --grain-opacity: 0.05;
+  --grain-opacity: 0.016;
   /* Theme-independent surfaces drawn over game imagery and brand logos. */
   --chip-bg: rgb(5 5 5 / 0.8);
   --chip-ink: #f7f7f5;
@@ -76,6 +73,7 @@
   --logo-dark-bg: #161616;
   /* Taxonomy hues from website/content/taxonomy.json. */
   --tax-agents: #df1f26;
+  --tax-engine-mcp: #397895;
   --tax-engines: #050505;
   --tax-2d: #e8706a;
   --tax-3d: #5f666a;
@@ -88,21 +86,20 @@
   /* Scales. */
   --radius-xs: 6px;
   --radius-sm: 10px;
-  --radius-md: 16px;
-  --radius-lg: 22px;
-  --radius-xl: 32px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
   --radius-pill: 999px;
-  --gutter: clamp(20px, 4vw, 56px);
-  --content-max: 1360px;
-  --reading-max: 760px;
-  --nav-h: 64px;
-  --header-h: 96px;
+  --gutter: clamp(20px, 5.55vw, 96px);
+  --content-max: 1344px;
+  --nav-h: var(--header-h);
+  --header-h: 72px;
   --text-hero: clamp(56px, 9.2vw, 168px);
-  --text-display: clamp(44px, 6vw, 104px);
-  --text-h1: clamp(40px, 5vw, 84px);
+  --text-display: clamp(40px, 5vw, 80px);
+  --text-h1: clamp(38px, 4.2vw, 68px);
   --text-h2: clamp(30px, 3.4vw, 56px);
   --text-h3: clamp(22px, 2vw, 30px);
-  --text-lead: clamp(17px, 1.35vw, 21px);
+  --text-lead: clamp(16px, 1.25vw, 20px);
   --dur-fast: 160ms;
   --dur-base: 280ms;
   --dur-slow: 560ms;
@@ -116,56 +113,55 @@
 }
 .dark {
   color-scheme: dark;
-  --paper: #050505;
-  --panel: #0e0e0f;
-  --ink: #f7f7f5;
-  --body: #c8c8c4;
-  --muted: #8d8d89;
-  --border: #252527;
-  --soft: #141415;
-  --hover: #1c1c1e;
-  --brand: #e53a32;
-  --accent: #f04a3a;
-  --accent-soft: #2a0c0b;
-  --action: #df1f26;
-  --action-hover: #d01b22;
-  --on-action: #ffffff;
-  --selection: #5a0f12;
+  --paper: #0d0f19;
+  --panel: #161925;
+  --ink: #fafafe;
+  --body: #cdd1e1;
+  --muted: #a0a6bd;
+  --border: #2a2e40;
+  --soft: #1b1e2e;
+  --hover: #24283b;
+  --brand: #ff684d;
+  --accent: #ff856d;
+  --accent-soft: #39222a;
+  --action: #ff7658;
+  --action-hover: #ff947c;
+  --on-action: #200e10;
+  --selection: #7d342b;
   --overlay: rgb(0 0 0 / 0.74);
-  --hero-glow: rgb(223 31 38 / 0.16);
+  --hero-glow: rgb(137 123 255 / 0.12);
   --grid-line: rgb(255 255 255 / 0.04);
-  --signal: #d9d9d4;
-  --signal-soft: #18181a;
+  --signal: #d4dcff;
+  --signal-soft: #222943;
   --line: rgb(255 255 255 / 0.09);
   --line-strong: rgb(255 255 255 / 0.18);
-  --glass: rgb(14 14 15 / 0.6);
-  --glass-strong: rgb(10 10 11 / 0.88);
+  --glass: rgb(23 26 40 / 0.72);
+  --glass-strong: rgb(20 23 36 / 0.97);
   --glass-border: rgb(255 255 255 / 0.11);
   --glass-highlight: rgb(255 255 255 / 0.07);
-  --glow-accent: rgb(223 31 38 / 0.5);
+  --glow-accent: rgb(255 111 84 / 0.26);
   --glow-signal: rgb(255 255 255 / 0.22);
-  --nebula-a: rgb(223 31 38 / 0.15);
-  --nebula-b: rgb(255 255 255 / 0.05);
+  --nebula-a: rgb(148 107 238 / 0.07);
+  --nebula-b: rgb(69 104 210 / 0.08);
   --star: rgb(255 255 255 / 0.8);
   --orbit-line: rgb(255 255 255 / 0.12);
   --surface-sheen: rgb(255 255 255 / 0.035);
   --orbit-opacity: 0.8;
-  --shadow-1:
-    0 1px 0 rgb(255 255 255 / 0.04) inset, 0 14px 40px rgb(0 0 0 / 0.45);
+  --shadow-1: 0 4px 18px rgb(3 6 17 / 0.18);
   --shadow-2:
     0 1px 0 rgb(255 255 255 / 0.06) inset, 0 40px 100px rgb(0 0 0 / 0.65);
-  --shadow-glow-accent:
-    0 0 0 1px rgb(223 31 38 / 0.32), 0 16px 50px rgb(223 31 38 / 0.32);
+  --shadow-glow-accent: 0 6px 20px rgb(255 93 68 / 0.13);
   --shadow-glow-signal:
     0 0 0 1px rgb(255 255 255 / 0.16), 0 20px 60px rgb(255 255 255 / 0.1);
-  --grain-opacity: 0.07;
-  --tax-agents: #f04a3a;
+  --grain-opacity: 0.012;
+  --tax-agents: #ff826b;
+  --tax-engine-mcp: #81c4ff;
   --tax-engines: #f7f7f5;
-  --tax-2d: #ff8a80;
+  --tax-2d: #ffc087;
   --tax-3d: #a8a8a2;
   --tax-production: #d9d9d4;
   --tax-world: #c4161d;
-  --tax-audio: #9bb2ce;
+  --tax-audio: #b29cff;
   --tax-runtime: #d79c9c;
   --tax-testing: #9fbfb2;
   --tax-publishing: #ccb18d;
@@ -189,14 +185,6 @@
   --color-fd-border: var(--border);
   --color-fd-ring: var(--accent);
   --color-fd-overlay: var(--overlay);
-}
-#nd-sidebar,
-.dark #nd-sidebar {
-  --color-fd-background: var(--paper);
-  --color-fd-card: var(--paper);
-  --color-fd-muted: var(--soft);
-  --color-fd-secondary: var(--hover);
-  --color-fd-muted-foreground: var(--muted);
 }
 * {
   box-sizing: border-box;
@@ -614,35 +602,6 @@ kbd {
 .footer-links a:hover {
   color: var(--ink);
 }
-.footer-friends {
-  display: flex;
-  flex-basis: 100%;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 18px;
-  padding-top: 18px;
-  border-top: 1px solid var(--border);
-  color: var(--muted);
-  font-size: 11px;
-  line-height: 1.7;
-}
-.footer-friends-label {
-  color: var(--body);
-  font-weight: 550;
-}
-.footer-friends a {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  min-height: 24px;
-  color: var(--ink);
-}
-.footer-friends a:hover {
-  color: var(--accent);
-}
-.footer-friends p {
-  margin: 0;
-}
 .listing-page {
   padding-top: 58px;
   padding-bottom: 64px;
@@ -1041,82 +1000,10 @@ kbd {
   line-height: 1.8;
   margin-bottom: 22px;
 }
-/* A still, low-contrast grid gives document headers a quiet backdrop. */
-#nd-page {
-  position: relative;
-  isolation: isolate;
-}
-#nd-page::before,
-#nd-page::after {
-  content: "";
-  position: absolute;
-  inset: 0 0 auto;
-  height: 380px;
-  z-index: -1;
-  pointer-events: none;
-}
-#nd-page::before {
-  background: radial-gradient(
-    ellipse 60% 80% at 50% 0%,
-    var(--hero-glow),
-    transparent 80%
-  );
-}
-#nd-page::after {
-  background-image:
-    linear-gradient(var(--grid-line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-  background-size: 48px 48px;
-  mask-image: radial-gradient(
-    ellipse 60% 85% at 50% 0%,
-    black,
-    transparent 85%
-  );
-}
 .example-card,
 .resource-tile,
 .testing-card {
   border-radius: 12px;
-}
-#nd-sidebar a[data-active="true"] {
-  border-radius: 9px;
-}
-/* Fumadocs owns navigation, table of contents, search, and article typography. */
-#nd-sidebar .atlas-brand {
-  font-size: 22px;
-}
-#nd-sidebar .atlas-brand img {
-  width: 27px;
-  height: 27px;
-}
-#nd-page h1 {
-  font-size: clamp(28px, 2.5vw, 36px);
-  line-height: 1.2;
-  letter-spacing: -0.035em;
-  font-weight: 600;
-  text-wrap: balance;
-}
-#nd-page h2,
-#nd-page h3 {
-  letter-spacing: -0.025em;
-}
-#nd-page .prose {
-  color: var(--body);
-  font-size: 16px;
-  line-height: 1.8;
-}
-#nd-page .prose table {
-  font-size: 13px;
-}
-#nd-page .prose th {
-  min-width: 130px;
-}
-#nd-page .prose td {
-  min-width: 150px;
-  line-height: 1.8;
-}
-#nd-page .prose img {
-  border-radius: 6px;
 }
 @media (max-width: 1150px) {
   .desktop-navigation {
@@ -1127,18 +1014,6 @@ kbd {
   }
 }
 @media (max-width: 900px) {
-  .global-search kbd,
-  .global-search span {
-    display: none;
-  }
-  .global-search {
-    border: 0;
-    background: transparent;
-    padding-inline: 5px;
-  }
-  .header-controls {
-    gap: 6px;
-  }
   .example-grid,
   .resource-grid,
   .testing-grid {
@@ -1278,9 +1153,6 @@ kbd {
   .detail-actions .button {
     font-size: 11px;
     padding-inline: 12px;
-  }
-  #nd-page .prose {
-    font-size: 15px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

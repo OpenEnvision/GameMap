@@ -1,15 +1,42 @@
-# Evaluating generated levels and scenes
+# Acceptance criteria for generated 2D levels and 3D scenes
 
-A designer asks for an optional reward room reachable from the main route. A generator could satisfy the request on a tile map and still produce a room the character cannot enter. The difference may be a one-tile jump, the collider above the entrance, or a key that spawns behind its own lock. Which records would distinguish these explanations?
+An optional reward room requires two playable routes. One must reach the exit without entering the room. The other must allow the player to enter, collect the reward and finish the level. Use the same generated layout for both tests and retain the first failing step.
 
 ## Categories and evidence
 
-1. Save the request and the generated layout. Identify the entrance, reward, exit and every state change needed to reach them. If a prompt asks for fewer enemies, define how many count as “fewer” before sampling.
-2. Test the graph implied by the layout. Where doors require keys, include inventory in the search state. A connected graph of rooms can contain an impossible acquisition order. Save a witness path or the first unsatisfied prerequisite.
-3. Test the imported scene with the character's actual controller. Keep the route, input sequence and collision events. In 3D, a visually open archway may have a closed collider. Reaching a waypoint by assigning a position bypasses the traversal under study.
-4. Ask a first-time player to find the detour without prompting. Note the first place they looked or turned away. A solver trace establishes a route under its movement rules. It gives no direct observation of whether the player could discover that route.
+| Stage | Check | Evidence to retain |
+| --- | --- | --- |
+| Request | Locate the entrance, reward and exit. Convert qualitative constraints such as fewer enemies into explicit bounds before sampling. | Original request, limits and raw layout |
+| Reachability | Search over position and inventory. A key behind its own lock invalidates the detour even when the rooms are connected. | Both valid paths or the first unmet prerequisite |
+| Runtime | Replay both paths through the actual controller. Check jump distance and clearance under the arch. Directly assigning a position bypasses these constraints. | Inputs, collision events, pickup and exit status |
+| Discovery | Observe a first-time player without indicating the detour. | First turn, missed entrance and any hints required |
 
-Sébastien Bénard's account of Dead Cells describes designers building individual rooms for particular purposes and using constraints to assemble them into biomes. It offers an authored baseline for an experiment on variation. Match the desired room roles and movement abilities before comparing a generator's layouts with the authored set. [Dead Cells design account](https://deepnight.net/tutorial/the-level-design-of-dead-cells-a-hybrid-approach/) · [Comparing level generators](level-generators.md)
+**Example verdict.** If the solver finds both routes but the character hits an invisible collider, record a traversal failure. If the character can enter but a player misses the doorway, retain the successful traversal and report the discovery observation separately.
+
+Sébastien Bénard describes assembling rooms with defined roles into biomes under explicit constraints. Match room roles and movement abilities before using an authored set as a baseline. [Dead Cells design account](https://deepnight.net/tutorial/the-level-design-of-dead-cells-a-hybrid-approach/) · [Comparing level generators](level-generators.md)
+
+## Count levels that meet both design and runtime requirements
+
+For the reward room, specify two separate checks before generating levels. The design check requires exactly one side room containing a reward and no enemies. The runtime check requires both a direct finish and a finish after collecting the reward. Each route starts from a fresh copy of the same layout with a fixed input budget. A room containing an enemy can fail the design check while both routes still work.
+
+Suppose a batch of 20 layouts produces these illustrative results. Preserve one row per layout in the raw records, even if the controller needs several attempts.
+
+| Design check | Both routes work | At least one route fails | Total |
+| --- | --- | --- | --- |
+| Pass | 13 | 3 | 16 |
+| Fail | 2 | 2 | 4 |
+| Total | 15 | 5 | 20 |
+
+The observed joint yield is `13/20 = 65%`. Given only the totals, at least `16 + 15 − 20 = 11` layouts must pass both and at most `min(16, 15) = 15` can pass both. Multiplying the two rates gives `0.8 × 0.75 = 0.6` under an independence assumption. Geometry can affect both outcomes, so retain the paired results.
+
+### Diagnose a failed detour
+
+For one of the 3 layouts that satisfy the design check but fail in play, save the last reachable position and the first rejected input. Use a known working version of the obstacle as a control.
+
+- In 2D, record the takeoff position, horizontal speed and landing contact. If the solver treats every adjacent platform as reachable, replay its proposed jump with the actual acceleration and jump duration. Remove an impossible transition from the search graph.
+- In 3D, inspect the rendered arch, collision shape and [baked navigation mesh](navigation.md) separately. If a player can walk through the arch but the agent cannot plan through it, compare the bake radius with the controller radius. If both collide, inspect the collider before rebaking.
+
+After changing the obstacle, replay the direct route too. Widening an arch can accidentally make the reward room part of the direct route. Keep the original yield separate from the yield after repair.
 
 ## Versions and release status
 
@@ -24,8 +51,7 @@ Sébastien Bénard's account of Dead Cells describes designers building individu
 | [Agent Game Forge](https://github.com/0x0funky/agent-game-forge) | [README at 96c8e15e](https://github.com/0x0funky/agent-game-forge/blob/96c8e15e450fc6fa4c96c60d1ddef41b0df43276/README.md#L190-L224): Project status | JS + Canvas is the default. The README says existing Godot projects still load and edit, while first-class Godot support and Unity remain on the roadmap. The project is marked pre-launch. |
 | [Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge) | [README at 5324342f](https://github.com/0x0funky/agent-sprite-forge/blob/5324342fdfab72430f4e9604f3fe427009f8596d/README.md#L253-L268), [known limitations](https://github.com/0x0funky/agent-sprite-forge/blob/5324342fdfab72430f4e9604f3fe427009f8596d/docs/known-limitations.md#engines-and-players) | For 0.4.0, the authors report parse-level round trips, but no Godot, LDtk or Aseprite editor-import checks. Tiled re-render checks use a built-in reader and pytiled-parser, not the Tiled GUI. |
 
-
-The pinned OpenGame, GameXpert-Bench, GameGPT, GameGen-Verifier, GameDevBench, Agent Game Forge, Agent Sprite Forge and Cardiverse sources were rechecked on **2026-10-19**; their availability statements are bounded to those revisions, not promises about later releases. No framework or evaluator was executed. For GameGen-Verifier, the tracked descriptions are under `VeriGame/`, while the README names `descriptions_example/`; its [pipeline guide](https://github.com/NetX-lab/GameGen-Verifier/blob/2604b6b7330ca93c2e9fcb1036daf8cdf660aade/docs/pipeline.md) instructs users to add inputs there. The [skills guide](https://github.com/NetX-lab/GameGen-Verifier/blob/2604b6b7330ca93c2e9fcb1036daf8cdf660aade/docs/skills.md) provides manual symlink recreation although its claimed `.codex/skills` and `.claude-plugin/plugin.json` paths are absent from the inspected tree. Reconcile the documented setup and selected backend before testing; this source-level discrepancy is not a reproduced runtime failure.
+The release notes refer to the revisions inspected on 2026-10-19. The review covered source files and documentation only. For GameGen-Verifier, the checked tree stores descriptions in `VeriGame/` while the README and [pipeline guide](https://github.com/NetX-lab/GameGen-Verifier/blob/2604b6b7330ca93c2e9fcb1036daf8cdf660aade/docs/pipeline.md) refer to `descriptions_example/`. The [skills guide](https://github.com/NetX-lab/GameGen-Verifier/blob/2604b6b7330ca93c2e9fcb1036daf8cdf660aade/docs/skills.md) explains how to recreate links. Verify the input directory, backend and paths `.codex/skills` and `.claude-plugin/plugin.json` before running. The last two paths were absent from the inspected tree.
 
 ## 2D: Contributions at different stages
 
@@ -54,18 +80,17 @@ The pinned OpenGame, GameXpert-Bench, GameGPT, GameGen-Verifier, GameDevBench, A
 | [Video2Game](https://github.com/video2game/video2game) | Real-world video to mesh, appearance, and collision in three.js / UE environments | Repository marked MIT. [README at 7bcf8ae7](https://github.com/video2game/video2game/blob/7bcf8ae754240b9fd2de75a154eb73c75a146b79/readme.md#L238-L273) recommends fully diffuse meshes for UE (`--baking_specular_dim=0`) and warns that Cannon.js physics integration is laborious. Its [checklist](https://github.com/video2game/video2game/blob/7bcf8ae754240b9fd2de75a154eb73c75a146b79/readme.md#L24-L31) leaves Baking Finetune Module and GPT-4 Query unchecked; this does not prove absence elsewhere or runtime incompatibility. Reconstructed environments are not complete games. |
 | [BlenderLLM](https://github.com/FreedomIntelligence/BlenderLLM) | Instructions to bpy modeling scripts, with BlendNet and CADBench | The [release README at f778bfd6](https://github.com/FreedomIntelligence/BlenderLLM/blob/f778bfd6992ddd675f7615d0eaf965a8576f2879/README.md#L44-L50) reports 12K BlendNet pairs, while [paper v1 §3.1.3](https://arxiv.org/html/2412.14203v1#S3.SS1.SSS3) describes 8K. Scope remains basic modeling, with multi-turn and advanced-material limitations. Check model and dataset cards separately rather than assuming one shared license. |
 
-These four scene-production rows received a targeted source check on **2026-10-19**. No scene generator, engine handoff or dataset was executed. The BlenderLLM paper's [Ethics Statement](https://arxiv.org/html/2412.14203v1) names CC-BY 4.0 for datasets/models, whereas the inspected [model card](https://huggingface.co/FreedomIntelligence/BlenderLLM/blob/095b8f8cdc606b59afa3128805aea233c1ba77b0/README.md), [CADBench card](https://huggingface.co/datasets/FreedomIntelligence/CADBench/blob/62ab9da214eb305d41229a69c91df75b9d4f543e/README.md) and [rolling BlendNet card](https://huggingface.co/datasets/FreedomIntelligence/BlendNet) label Apache-2.0. This records differing author documentation without resolving legal precedence or artifact eligibility. No model weights or dataset rows were downloaded or counted; the release-documentation count is not silently substituted for the paper's study population.
+**BlenderLLM licensing.** The paper’s [Ethics Statement](https://arxiv.org/html/2412.14203v1) names CC BY 4.0 for data and models, while the [model card](https://huggingface.co/FreedomIntelligence/BlenderLLM/blob/095b8f8cdc606b59afa3128805aea233c1ba77b0/README.md), [CADBench card](https://huggingface.co/datasets/FreedomIntelligence/CADBench/blob/62ab9da214eb305d41229a69c91df75b9d4f543e/README.md) and [rolling BlendNet card](https://huggingface.co/datasets/FreedomIntelligence/BlendNet) list Apache-2.0. Verify terms for the exact artifact before reuse. The conflicting records do not establish precedence.
 
-AutoUE's [paper v1 §3.7](https://arxiv.org/html/2603.07106v1#S3.SS7) describes move-to/interact playtesting. At [source pin 8686a4d5](https://github.com/Pluto156/AutoUE/blob/8686a4d51c19813f2b3368bd73f685a940db7531/PCGGen_UE/Plugins/LLMEditor/Source/LLMEditor/Private/Core/EvaluateExecutor/EvaluateExecutor.cpp#L174-L186), its published dispatcher skips movement commands, and the [interaction path](https://github.com/Pluto156/AutoUE/blob/8686a4d51c19813f2b3368bd73f685a940db7531/PCGGen_UE/Plugins/LLMEditor/Source/LLMEditor/Private/Core/EvaluateExecutor/EvaluateExecutor.cpp#L383-L431) invokes handlers directly. Completion of that script path alone does not establish player navigation success. This 2026-10-19 check is a static source observation, not a reproduced runtime result or a conclusion about every evaluation implementation; binary assets and dataset projects were not inspected.
+**AutoUE navigation.** The [paper v1 §3.7](https://arxiv.org/html/2603.07106v1#S3.SS7) describes moving to a target before interaction. At [source pin 8686a4d5](https://github.com/Pluto156/AutoUE/blob/8686a4d51c19813f2b3368bd73f685a940db7531/PCGGen_UE/Plugins/LLMEditor/Source/LLMEditor/Private/Core/EvaluateExecutor/EvaluateExecutor.cpp#L174-L186) the dispatcher skips movement and the [interaction path](https://github.com/Pluto156/AutoUE/blob/8686a4d51c19813f2b3368bd73f685a940db7531/PCGGen_UE/Plugins/LLMEditor/Source/LLMEditor/Private/Core/EvaluateExecutor/EvaluateExecutor.cpp#L383-L431) calls handlers directly. A successful handler call leaves physical traversal untested. This finding is limited to the inspected source.
 
-
-Unity's interface migration needs a separate distinction. The [official migration guide](https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli) deprecates the old MCP server inside `com.unity.ai.assistant`. The CLI's `unity mcp` remains supported, and this deprecation does not affect third-party MCP tools. The website should provide both the current official entry point and a separate community bridge entry.
+**Unity integration.** The [official migration guide](https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli) deprecates the MCP server bundled with `com.unity.ai.assistant`. The CLI command `unity mcp` remains supported in that guide. Third-party bridges have their own release cycles.
 
 ## MarioGPT requested constraints and executable verdicts
 
-MarioGPT offers a useful exercise in reading denominators. The authors evaluated playability on 250 generated levels with up to five opportunities for the controller to complete each level. They report completion on 88.4% of the levels. Prompt adherence was measured on a separate sample of 1,000. Multiplying a reported feature-adherence rate by the playability rate would require assumptions about their dependence. To measure the joint outcome, evaluate both properties on each of the same generated levels. [MarioGPT, sections 3 and 4](https://arxiv.org/html/2302.05981v3)
+Sudhakaran and colleagues report that Baumgarten’s A* controller completed 88.4% of 250 generated levels within five attempts per level. They measured prompt adherence on 1,000 samples. Multiplying these rates cannot recover the observed proportion meeting both requirements. [MarioGPT, sections 3 and 4](https://arxiv.org/html/2302.05981v3)
 
-Keep the original prompt and raw tile grid. In the inspected sampler, the returned description is computed from the generated level. Comparing that description with the same grid would test the description routine and leave the user's original request out of the experiment. The simulator wrapper also launches the Java player without returning a structured completion result. Inspect the player's actual outcome before counting a level as solved. [Sampler](https://github.com/shyamsn97/mario-gpt/blob/e62bb2b0106a00734e724e272ba94fb179ad959a/mario_gpt/sampler.py) · [Simulator wrapper](https://github.com/shyamsn97/mario-gpt/blob/e62bb2b0106a00734e724e272ba94fb179ad959a/mario_gpt/simulator/simulator.py)
+For each generated level, retain the original prompt, raw grid and outcome of each attempt. Count a joint success only when the grid satisfies the request and the controller finishes within the budget. The [Sampler](https://github.com/shyamsn97/mario-gpt/blob/e62bb2b0106a00734e724e272ba94fb179ad959a/mario_gpt/sampler.py) derives its returned description from the output grid. Use the original prompt for comparison. The [Simulator wrapper](https://github.com/shyamsn97/mario-gpt/blob/e62bb2b0106a00734e724e272ba94fb179ad959a/mario_gpt/simulator/simulator.py) launches a Java player without returning a structured verdict, so collect the actual game outcome.
 
 ## GAVEL: rule-design search and verdict boundaries
 

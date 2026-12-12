@@ -1,12 +1,18 @@
-# Testing action-conditioned world models
+# State persistence tests for action-conditioned world models
 
-A player collects the only key in a room, walks out and comes back. An image model can draw the room convincingly on both visits. Whether the key is still on the floor depends on the earlier action. That dependency gives us a test of memory with a known alternative outcome. A second test, opening the door, probes whether the remembered event constrains later actions.
+Test whether an earlier action changes both the rendered scene and the behavior available after a return visit. The procedure below uses one key, a locked door and two runs from the same checkpoint. It measures the effect of collecting the key while controlling the camera view and elapsed time.
 
 ## Design two histories with a common viewpoint
 
-Start two episodes at the same checkpoint. In one, collect the key. In the other, walk past it. Match the return viewpoint, elapsed time and door interaction as closely as the interface allows. If the model supports stochastic rollouts, draw several continuations from each history. Record the visible key, any inventory signal, and whether input can actually move the character through the door. If the system only renders a supplied engine trajectory, evaluate its depiction of the transition and assign the rule test to the engine.
+Use a scene where the key unlocks the door and remains collected after leaving the room. In run A collect it. In run B walk past it. Leave the key’s location out of view for the same interval, return to the same viewpoint and issue the same door interaction. Record any mismatch in timing or camera position.
 
-GameNGen predicts frames from previous frames and actions. Its authors measured next-frame quality and asked observers to discriminate short simulated clips from game recordings. Those measures concern visual prediction and perception. A return journey tests how feedback changes after a specific intervention, across an interval that the researcher controls. Report the interval and the cases where the necessary state was unobservable. [GameNGen project](https://gamengen.github.io/)
+| Observation | Run A, key collected | Run B, key untouched |
+| --- | --- | --- |
+| Floor on return | Key absent | Key present |
+| Inventory before door interaction | One key | No key |
+| Result of attempting entry | Door opens and the player passes | Door remains locked |
+
+If the system renders an engine trajectory, score its depiction of the event and test the rule in the engine. The [GameNGen project](https://gamengen.github.io/) evaluates next-frame quality and the perception of short clips. This paired test instead measures the effect of a recorded action over a specified interval.
 
 ## Four distinct approaches
 
@@ -21,18 +27,35 @@ Here, Coding World Model mainly means representing an external world in code. Me
 
 ## Test the claim with a return journey
 
-Use a project-owned key-and-door scene. Fix the initial condition, actions, observations and reset method. Record unsupported setup or observations; a different demo is not an equivalent test.
+Run the paired test in a project-owned scene with a documented reset procedure. For stochastic systems, sample multiple continuations from each history. Save the input sequence, checkpoint, return interval, screenshots and exposed state for each run.
 
-| Probe | Evidence to inspect |
+| Result | Interpretation |
 | --- | --- |
-| Try the locked door before collecting the key | Visible response and, when exposed, authoritative lock/inventory state |
-| Collect once, open the door, leave its view and return | Object identity, pickup count, door state and visual continuity |
-| Repeat from the initial condition | Whether reset restores the intended state; record stochastic differences |
-| Deliver the result to the target project | Actual exported files and a reopened consumer scene, or an explicit lack of export support |
+| Inventory is correct but the key reappears | Visual inconsistency |
+| The player can enter without a key | Rule violation in the component responsible for entry |
+| The model has no inventory readout | Inventory is unobserved. Report the visible key and door response separately |
+| The system cannot restore the initial state | The paired comparison is unsupported. Record the reset limitation |
 
-Report rule violations, visual inconsistencies and unsupported operations separately. A convincing image cannot prove hidden inventory correctness; inspectable state does not prove faithful rendering. GameNGen's [v1 discussion](https://arxiv.org/html/2408.14837v1#S7) identifies limited history and unvisited interactions as limitations, motivating persistence probes without implying universal failure.
+Repeat after reopening the scene to verify reset behavior. GameNGen’s [v1 discussion](https://arxiv.org/html/2408.14837v1#S7) identifies limited history and unvisited interactions as limitations. The tests above are proposed checks. No result for an individual model is implied.
 
-For interactive use, measure input-to-visible-response delay on the full configured path and record hardware, buffering and sampling conditions. Keep this separate from generation throughput. The fixture above is a proposed qualification method, not a reproduced result for any listed system.
+## Measure both outcomes in each pair
+
+[Valevski and colleagues](https://arxiv.org/abs/2408.14837) report a next-frame peak signal-to-noise ratio of 29.4 for GameNGen on DOOM. An image similarity score can remain high when a small key icon disappears. To measure the consequence for gameplay, score entry after the same input sequence in both histories. Count entry only if the character crosses the threshold.
+
+Suppose 10 matched trials produce the following outcomes. These counts illustrate the calculation.
+
+| Entry after pickup (A) | Entry without pickup (B) | Pairs | Meaning |
+| --- | --- | --- | --- |
+| Yes | No | 6 | Expected distinction |
+| Yes | Yes | 2 | Entry allowed without the key |
+| No | No | 1 | Entry denied even with the key |
+| No | Yes | 1 | Reversed behavior |
+
+After pickup, entry succeeds in `8/10` trials. Without pickup it succeeds in `3/10`. The difference is `8/10 − 3/10 = 0.5`. Counting each run independently gives `(8 + 7) / 20 = 75%` correct decisions. Only `6/10` pairs preserve both sides of the rule. An always-locked door would get half of the individual decisions right and no pair right.
+
+Repeat the table with an immediate return, then after progressively longer absences. If the immediate condition already fails, inspect the pickup event and reset before blaming memory. To isolate visual cues, repeat with the inventory overlay hidden from the model when the interface permits. Record whether the key was still visible in any input. Successful entry with a visible inventory icon can be explained by the current frame alone.
+
+For stochastic rollouts, state how continuations are paired. Pairing independent draws and reusing the same random stream answer different questions about joint success. Keep that choice fixed across delays and report missing observations separately.
 
 ## Suggested reading order
 
@@ -45,7 +68,7 @@ For interactive use, measure input-to-visible-response delay on the full configu
 
 ## Research results versus released artifacts
 
-This pass checked primary source text, artifact listings, interface documentation, and selected license terms. No model or engine was run. Abstract-only checks and individual fetch failures are recorded in the [coverage ledger](../evaluation/review-coverage.md); they are not full-paper review or reproduction.
+The following release information comes from documentation and source snapshots. No model or engine was executed. The [coverage ledger](../evaluation/review-coverage.md) lists abstract-only reviews and unavailable sources.
 
 - **CWM / World Brain:** the official [environment notes](https://github.com/buaacyw/code-world-model/blob/17fa82ba2fb8168aa0d30fc51a1d1d0ebbc9180b/ENVIRONMENT.md) explicitly list MiniMax-H3 Ref2VA inference components, LoRAs, and proxy examples as public. The underlying game code that creates proxies cannot be redistributed. It should not be described as a fully open-source agent world engine.
 - **Programmable World Model:** the [inspected repository roadmap](https://github.com/AlayaLab/PWM/blob/0286dc7a193a99f84c29f8d25fc67976311d0833/README.md#L29-L34) leaves inference code and pretrained weights unchecked; its snapshot tree contains a README and teaser asset. The catalog labels it a paper rather than a fully released framework.
@@ -56,29 +79,26 @@ This pass checked primary source text, artifact listings, interface documentatio
 - **Oasis:** the [project](https://oasis-model.github.io/) distinguishes its larger hosted demo from the MIT-licensed [500M checkpoint](https://huggingface.co/Etched/oasis-500m) and [inference code](https://github.com/etched-ai/open-oasis/tree/f59deef2c019c212bd0c5a3a5b986a51f3701847). The [current weight-access page](https://huggingface.co/Etched/oasis-500m) requires agreement to share contact information; this access gate is separate from the MIT license. The [pinned generation script](https://github.com/etched-ai/open-oasis/blob/f59deef2c019c212bd0c5a3a5b986a51f3701847/generate.py#L56-L63) uses an initial frame and action sequence; it is not evidence that the complete live demo interface or training pipeline is released.
 - **Marble:** the [official introduction](https://www.worldlabs.ai/blog/marble-world-model) supports splat, visual mesh, and collision mesh export. This provides spatial assets, without establishing that complete rules or quest systems have been generated. The [web-app mesh guide](https://docs.worldlabs.ai/marble/export/mesh) associates collider export with Standard and high-quality textured GLB export with Pro; [web-app and World API billing](https://docs.worldlabs.ai/marble/support/account-billing) are separate. These documented tiers do not establish account eligibility, actual export or API entitlement.
 
-The four release observations above for PWM, CoDeR, GameFactory and Oasis were rechecked on 2026-10-19. Repository pins identify inspected source snapshots, not installed or compatible releases. CoDeR's project-page fetch was inconclusive, so the statement remains limited to its paper's release promise. GameFactory's publicly listed data does not establish unrestricted reuse: the inspected repository and dataset metadata did not settle code/data terms, and archive contents were not inspected. Website-template licenses must not be transferred to those artifacts. Rolling Oasis access/license pages were read without accepting the gate or downloading weights. This targeted pass does not refresh all claims in this document.
+**Access and reuse.** The 2026-10-19 review could confirm only CoDeR’s release plan. GameFactory’s data and code terms remained unclear. The reviewers did not accept access conditions or download the gated Oasis or SolarWM files.
 
-The four related world-model cards received a separate targeted source check on 2026-10-19. SolarRenderer and CWM were retained; their inspected source revisions are now explicit above. StreamRender-H3's [pinned measurements](https://github.com/NVlabs/Sana/blob/33bfd79c500aee1ff3cb3e24068fe6728761a0e6/Sol-Engine/StreamRender-H3/assets/streaming_render_latency_v6.json) separate the later decoder update; the [pinned hardware descriptions](https://github.com/NVlabs/Sana/blob/33bfd79c500aee1ff3cb3e24068fe6728761a0e6/Sol-Engine/StreamRender-H3/index.html#L248-L252) identify eight-GB200 diffusion rendering and one-GB200 decoder measurements. Independent stage medians are not a newly measured additive end-to-end latency, still less input-to-display latency. Its [runtime README](https://github.com/NVlabs/Sana/blob/0527465fdcbbf27180a76419a4e73643aa1aac73/models/streamrender_h3/README.md) and [weight card](https://huggingface.co/Efficient-Large-Model/StreamRender-H3) establish public artifacts with component-specific terms: H3-derived weights retain MiniMax terms, Qwen uses Apache-2.0 and TAE MIT; engine/assets have separate notices. No common license, installed compatibility, runtime performance or training/data completeness is inferred. SolarWM's named access gates were read without accepting them.
+**Latency.** StreamRender-H3’s [pinned measurements](https://github.com/NVlabs/Sana/blob/33bfd79c500aee1ff3cb3e24068fe6728761a0e6/Sol-Engine/StreamRender-H3/assets/streaming_render_latency_v6.json) and [pinned hardware descriptions](https://github.com/NVlabs/Sana/blob/33bfd79c500aee1ff3cb3e24068fe6728761a0e6/Sol-Engine/StreamRender-H3/index.html#L248-L252) describe diffusion rendering on eight GB200s and decoding on one GB200. Separate stage medians cannot establish input-to-display latency. The [runtime README](https://github.com/NVlabs/Sana/blob/0527465fdcbbf27180a76419a4e73643aa1aac73/models/streamrender_h3/README.md) and [weight card](https://huggingface.co/Efficient-Large-Model/StreamRender-H3) list MiniMax terms for H3-derived weights, Apache-2.0 for Qwen and MIT for TAE. Engine and asset notices apply separately.
 
-A separate 2026-10-19 targeted paper check narrows two production-relevance boundaries. [FactorSim v2](https://arxiv.org/html/2409.17652v2) evaluates eight 2D Pygame games and generates object-state/reward task code inside CLIPort; 3D game generation remains future work. Its robotics setting does not imply a generated physics engine. [Magpie v1](https://arxiv.org/html/2608.27168v1) reports a 5B renderer on one H100 at 1280×768: about 620 ms per regular 20-frame chunk, or 32.2 compute FPS after warm-up, excluding the first 17-frame chunk. Its 24-FPS interaction pipeline separately estimates about 1.55 seconds from action to generated feedback. These author-reported conditions do not describe a general latency distribution or reproduced performance; the paper explicitly acknowledges unmet production latency, fidelity and persistence requirements. Architecture and classifications remain unchanged.
+**Experimental scope.** [FactorSim v2](https://arxiv.org/html/2409.17652v2) evaluates eight 2D Pygame games and generates task code for object state and rewards in CLIPort. [Magpie v1](https://arxiv.org/html/2608.27168v1) reports about 620 ms per 20-frame chunk for a 5B renderer at 1280 × 768 on one H100, excluding the initial 17-frame chunk. Its 32.2 compute FPS after warm-up and estimated 1.55 seconds from action to generated feedback in the 24 FPS pipeline measure different properties.
 
-A targeted 2026-10-19 product check separates Genie 3's [August 2025 research announcement](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) from [current Project Genie help](https://support.google.com/labs/answer/16875695?hl=en): research persistence over several minutes is not the prototype's session allowance. The latter documents 60-second exploration, personal-account sign-in, age 18+ and eligible Google AI Ultra access where available. Its video download is not an editable level export. Marble's web-app export tiers above were checked separately from API billing. No account, subscription, session, generation, export or download was tested; rolling product requirements can change.
+**Session limits.** Genie 3’s [August 2025 research announcement](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) discusses persistence over several minutes. At review, [current Project Genie help](https://support.google.com/labs/answer/16875695?hl=en) specified 60-second exploration sessions for eligible adult Google AI Ultra users with personal accounts in supported regions. A video download provides no editable level. Check access conditions before planning a test.
 
 ## Choose a world representation
 
-For a playable town that must preserve inventory and quest state, assign those systems to an explicit game-state owner before discussing the renderer. A scene-generation delivery can enter that project as environment content; it should not quietly become the authority for whether an item was consumed or a quest completed. Write the receiving scene, coordinate/scale convention, editable outputs and collision responsibilities into the task.
+Select the representation by the artifact the receiving project needs. For example, a town with persistent quests requires a component that saves inventory and quest flags. A generated environment can supply the streets and buildings while the game owns these transitions.
 
-Marble's [mesh-export guide](https://docs.worldlabs.ai/marble/export/mesh) makes one handoff distinction explicit: collider meshes are simplified for physics and are not the visual-rendering asset; visual meshes can contain reconstruction artifacts. For an environment delivery, ask the artist for the chosen visual representation and the gameplay integrator for walkable openings, blocking surfaces and any repairs the level needs. Keep the original export alongside derivatives. If the system only delivers a video experience, route it to visual or interaction reference work; do not schedule downstream mesh editing against files it cannot supply.
+| Required output | Acceptance check |
+| --- | --- |
+| Playable game | Save, reload and replay a quest. Inspect entity identities, collision, item use and irreversible events |
+| Interactive video | Repeat camera moves after occlusion. Measure input-to-display latency, first-frame time, chunk throughput, concurrency and memory under stated hardware and buffering conditions |
+| Editable scene | Reopen the export in the target engine. Check scale, transforms, visible surfaces and walkable openings |
+| Simulator for planning | Compare legal actions, transitions and rewards with reference traces. Record whether rules can be changed without retraining |
 
-Choose the intended output first: **a shippable game project, an explorable neural video experience, reusable world assets, or a simulator for training and planning**. Then choose the world representation and agent workflow.
-
-- **World state:** can entity identities, coordinates, health, inventory, cooldowns, quest flags, and event logs be queried, saved, and replayed?
-- **Rule correctness:** does executable code determine legal actions, collision, irreversible events, and win/loss conditions?
-- **Visual control:** does structure include semantics, depth, instance IDs, cameras, and poses? Do generated frames follow those controls?
-- **Long-term consistency:** do state and identity persist after leaving and returning, occlusion, multiple characters crossing, item consumption, and quest completion?
-- **Interaction performance:** measure FPS, generation time per chunk, time to first frame, input-to-display latency, concurrency, and GPU memory separately. Report complete hardware conditions.
-- **Editability:** does changing a rule require retraining? Can appearance change through only a first frame or prompt? Can assets return to conventional engines?
-- **Evaluation:** visual appeal cannot replace state accuracy. CWMB dynamics and planning evaluations, CombatStateBench entity and state checks, and SolarRenderer structure-preservation evaluations support different testing layers.
+For Marble, the [mesh-export guide](https://docs.worldlabs.ai/marble/export/mesh) distinguishes the simplified collider from the visual mesh. Keep the original export, test passage through each opening and record any mesh repairs. CWMB, CombatStateBench and SolarRenderer address different aspects of evaluation, respectively dynamics and planning, entity state and structural fidelity.
 
 ## Classification of the current 20 entries
 

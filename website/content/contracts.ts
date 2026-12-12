@@ -5,6 +5,8 @@ import {
   agentLabels,
   agentLabelsV1,
   agentResourceKinds,
+  agentResourceKindsV1,
+  agentResourcePurposes,
 } from "../src/data/agentGameTypes";
 import {
   testingKinds,
@@ -139,7 +141,7 @@ const agentV1 = z.strictObject({
   id: identifier,
   catalogResourceId: identifier.optional(),
   title: text,
-  kind: z.enum(keys(agentResourceKinds)),
+  kind: z.enum(keys(agentResourceKindsV1)),
   agents: unique(z.enum(keys(agentLabelsV1))).min(1),
   engine: text,
   summary: text,
@@ -152,6 +154,10 @@ const agentV1 = z.strictObject({
   publisher: text,
   official: z.boolean(),
   reviewed: date,
+});
+const agentV2 = agentV1.extend({
+  kind: z.enum(keys(agentResourceKinds)),
+  purpose: z.enum(keys(agentResourcePurposes)),
 });
 const testingV1 = z.strictObject({
   id: identifier,
@@ -489,7 +495,7 @@ export const payloadSchemas = {
   resource: resourceV3,
   example: exampleV5,
   foundation: exampleV1,
-  agent: agentV1,
+  agent: agentV2,
   testing: testingV1,
   "testing-pack": testingPackV2,
   "repository-research": researchV2,
@@ -832,7 +838,10 @@ export const versionedContracts: Record<
     3: handler("gamemap.foundation", exampleV1, anyPageCoverAttachments),
     4: handler("gamemap.foundation", exampleV1, gameplayOwnerAttachments),
   },
-  agent: { 1: handler("gamemap.agent", agentV1, attachmentSchemasV1.agent) },
+  agent: {
+    1: handler("gamemap.agent", agentV1, attachmentSchemasV1.agent),
+    2: handler("gamemap.agent", agentV2, attachmentSchemasV1.agent),
+  },
   testing: {
     1: handler("gamemap.testing", testingV1, attachmentSchemasV1.testing),
   },

@@ -1,0 +1,654 @@
+[
+  {
+    "id": "godot-player-state-machine",
+    "name": "Godot · A Player State Machine",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Switch a 2D character between movement, jumping, attacking and staggering, then watch the state stack change.",
+    "detail": "Open the official GDScript project and compare the idle and moving states, which share the ground-motion code. Follow an attack or stagger from the player controller to its state script. The state display makes it possible to inspect which behavior takes over and which one resumes.",
+    "url": "https://github.com/godotengine/godot-demo-projects/tree/master/2d/finite_state_machine",
+    "links": [
+      {
+        "label": "Download the Godot demo",
+        "url": "https://store.godotengine.org/asset/godot-foundation/hierarchical-finite-state-machine-demo/"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "GDScript",
+      "State machines",
+      "Character controls"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-moving-platform-controller",
+    "name": "Unity · Ride a Moving Platform",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Keep a character on a translating or rotating platform and let platform motion affect the character.",
+    "detail": "Use the Character Controller package tutorial’s Entities subscene. Give a kinematic box a tracked transform and drive its PhysicsVelocity with the sample system. Jump onto the box, ride it, and jump off. Try changing translation amplitude or rotation speed to see how the controller handles the motion.",
+    "url": "https://github.com/Unity-Technologies/CharacterControllerSamples/blob/master/_Documentation/Tutorial/tutorial-movingplatforms.md",
+    "links": [
+      {
+        "label": "Character Controller sample projects",
+        "url": "https://github.com/Unity-Technologies/CharacterControllerSamples"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Moving platforms",
+      "Character controls"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "raylib-platformer-camera",
+    "name": "raylib · Compare Five Platformer Cameras",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Try the same jumps with five camera behaviors, including smooth following and vertical correction after landing.",
+    "detail": "Move and jump in the sample, then press C to cycle the camera mode without changing the level. Read the five Camera2D update functions in the single C file. Compare a jump near the edge of the level with one at the center to see where scene bounds or a screen boundary change the framing.",
+    "url": "https://github.com/raysan5/raylib/blob/master/examples/core/core_2d_camera_platformer.c",
+    "links": [
+      {
+        "label": "Run the camera demo",
+        "url": "https://www.raylib.com/examples/core/loader.html?name=core_2d_camera_platformer"
+      }
+    ],
+    "tags": [
+      "raylib",
+      "Gameplay camera",
+      "Platformer"
+    ],
+    "stages": [
+      "plan",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "gdevelop-health-and-shield",
+    "name": "GDevelop · Health, Shields and Regeneration",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Apply damage and healing to a character with a shield, then compare how its two reserves recover.",
+    "detail": "Open VictrisGames’ editable GDevelop example. Follow the event that applies damage and inspect the Health extension settings for shielding and regeneration. Apply damage twice at different intervals and watch the values change before and after healing.",
+    "url": "https://gdevelop.io/game-example/free/health-with-shield",
+    "links": [
+      {
+        "label": "Project source",
+        "url": "https://github.com/GDevelopApp/GDevelop-examples/tree/main/examples/health-with-shield"
+      }
+    ],
+    "tags": [
+      "GDevelop",
+      "Health systems",
+      "Combat feedback"
+    ],
+    "stages": [
+      "plan",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "defold-variable-jump-platformer",
+    "name": "Defold · Tune a Platformer Jump",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Use acceleration, gravity and an early button release to give the player control over a jump’s height.",
+    "detail": "Start from Defold’s Platformer template. Compare a quick tap of jump with a held press, then change acceleration and jump speed. The tutorial also compares hand-placed collision shapes with collision generated from a tile map, including how neighboring tiles meet.",
+    "url": "https://defold.com/tutorials/platformer/",
+    "links": [
+      {
+        "label": "Complete platformer project",
+        "url": "https://defold.com/assets/platformertutorial/"
+      }
+    ],
+    "tags": [
+      "Defold",
+      "Jump physics",
+      "Platformer"
+    ],
+    "stages": [
+      "plan",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-grid-astar-steering",
+    "name": "Godot · A* on a 2D Grid",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Send a character around blocked tiles and compare the grid path with its smoothed movement.",
+    "detail": "Open the AStarGrid2D demo and compare pathfind_astar.gd with character.gd. The pathfinder chooses walkable cells, while steering controls how the character follows the route. Change an obstacle in the tile layout and try the same destination again.",
+    "url": "https://github.com/godotengine/godot-demo-projects/tree/master/2d/navigation_astar",
+    "links": [
+      {
+        "label": "Download the Godot demo",
+        "url": "https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Grid navigation",
+      "Pathfinding"
+    ],
+    "stages": [
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "gdevelop-dungeon-generation",
+    "name": "GDevelop · Generate a Dungeon or Cave",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Generate a fresh level from game objects when the scene starts and explore the resulting layout.",
+    "detail": "Open VictrisGames’ dungeon generator example and inspect the scene-start events. They create the dungeon or cave as objects before the player explores it. Restart the preview to compare maps, then edit the generation settings and compare the space available for movement.",
+    "url": "https://gdevelop.io/game-example/free/dungeon-generator",
+    "links": [
+      {
+        "label": "Project source",
+        "url": "https://github.com/GDevelopApp/GDevelop-examples/tree/main/examples/dungeon-generator"
+      }
+    ],
+    "tags": [
+      "GDevelop",
+      "Procedural levels",
+      "Dungeons"
+    ],
+    "stages": [
+      "plan",
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "gdevelop-tactical-hex-grid",
+    "name": "GDevelop · Move Units on a Hex Grid",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Build a tactical board where a unit travels between hexagonal cells.",
+    "detail": "Open D8H’s editable tactical movement example. Select a unit to reveal the cells it can reach. The events link neighboring cells, exclude occupied destinations and apply a movement cost for each terrain type. Change one cost, then select the same unit and compare its range.",
+    "url": "https://gdevelop.io/game-example/free/tactical-game-grid-movement",
+    "links": [
+      {
+        "label": "Project source",
+        "url": "https://github.com/GDevelopApp/GDevelop-examples/tree/main/examples/tactical-game-grid-movement"
+      }
+    ],
+    "tags": [
+      "GDevelop",
+      "Hex grids",
+      "Tactics"
+    ],
+    "stages": [
+      "plan",
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "puzzlescript-rigid-crates",
+    "name": "PuzzleScript · Push Multi-Cell Crates",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Write a puzzle rule that moves a whole crate together or leaves it in place when part of it meets a wall.",
+    "detail": "Use the Edit links in Stephen Lavelle’s guide to open each rule set in the browser. Try the same push with and without a wall behind one part of the crate. The later examples add a second player and use rigid rule groups so an obstruction can cancel the affected movement.",
+    "url": "https://www.puzzlescript.net/Documentation/rigidbodies.html",
+    "tags": [
+      "PuzzleScript",
+      "Grid puzzles",
+      "Push mechanics"
+    ],
+    "stages": [
+      "plan",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-turn-based-roguelike",
+    "name": "Unity 6 · Build a Turn-Based Roguelike",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Build a grid dungeon in which movement spends food and the enemies take their turns after the player.",
+    "detail": "Follow the Unity 6.0 course from the board and player through turn order, obstacles and win and loss conditions. Try reaching the exit with food to spare, then spend food until the losing condition triggers. The turn-system lesson separates a single player action from the rest of the board update.",
+    "url": "https://learn.unity.com/course/2d-roguelike-tutorial/unity-version?version=6.0",
+    "links": [
+      {
+        "label": "Build the turn system",
+        "url": "https://learn.unity.com/course/2d-roguelike-tutorial/tutorial/add-a-turn-system?version=6.0"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Roguelike",
+      "Turn-based"
+    ],
+    "stages": [
+      "plan",
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-behavior-tree-patrol",
+    "name": "Unreal Engine · An NPC That Patrols and Pursues",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Make an NPC roam a navigation area, pursue a visible player and return to patrol after losing sight.",
+    "detail": "Build Epic’s Behavior Tree and Blackboard in a Third Person project. Set up perception and the patrol and chase branches, then run past the NPC and out of view. Watch the active branch in the tree debugger and adjust the delay before the NPC gives up.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---quick-start-guide",
+    "tags": [
+      "Unreal Engine",
+      "Behavior trees",
+      "NPC behavior"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unity-chop-chop-quests",
+    "name": "Unity · Quest Steps in Chop Chop",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Follow a quest from a conversation with an NPC through the next step in Unity’s open action-adventure demo.",
+    "detail": "Open the quest assets in UOP1_Project and compare a quest line, a quest and its individual steps. Follow StepController when a player talks to an actor and inspect how the quest manager selects the dialogue. Unity and community contributors built the archived project with Unity 2020.3 LTS.",
+    "url": "https://github.com/UnityTechnologies/open-project-1",
+    "links": [
+      {
+        "label": "Quest scripts",
+        "url": "https://github.com/UnityTechnologies/open-project-1/tree/main/UOP1_Project/Assets/Scripts/Quests"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Quest design",
+      "Dialogue"
+    ],
+    "stages": [
+      "plan",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "inkle-intercept-branching-story",
+    "name": "inkle · The Intercept Story Source",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Study the complete script of a short detective story in which earlier answers change later dialogue.",
+    "detail": "Read TheIntercept.ink alongside the Unity project from inkle’s game jam. Follow one of the opening choices to its next knot and trace the forceful and evasive variables. Compare two routes through the interview and see where they rejoin or unlock different text. The 2016 project preserves its original Unity integration.",
+    "url": "https://github.com/inkle/the-intercept",
+    "links": [
+      {
+        "label": "Read the complete ink story",
+        "url": "https://github.com/inkle/the-intercept/blob/master/Assets/Ink/TheIntercept.ink"
+      }
+    ],
+    "tags": [
+      "ink",
+      "Interactive fiction",
+      "Dialogue",
+      "Branching story"
+    ],
+    "stages": [
+      "plan",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "roblox-dungeon-proximity-prompts",
+    "name": "Roblox Studio · Interact with a Dungeon Door",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Set up a prompt on a lock so the player can see and trigger an action while standing near the door.",
+    "detail": "Open the Dungeon Delve reference place in Studio. Attach a ProximityPrompt to the lock, set its action text, keyboard or gamepad binding, and activation distance. Step toward and away from the lock to find the threshold. Change HoldDuration and compare a tap with a held interaction.",
+    "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/ui/proximity-prompts",
+    "links": [
+      {
+        "label": "Dungeon Delve sample place",
+        "url": "https://www.roblox.com/games/6749940622/Dungeon-Delve"
+      }
+    ],
+    "tags": [
+      "Roblox Studio",
+      "Interaction prompts",
+      "Gamepad"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "roblox-team-round-loop",
+    "name": "Roblox Studio · Run a Team Round",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Reset the scores, move players from the lobby into teams, show a result, then prepare the next round.",
+    "detail": "Open the curriculum’s sample experience and follow startRoundLoopAsync in the server’s Rounds script. Trace team spawning, the round objective, and the win or loss screen. Adjust the round values and run another match to check that scores and spawn locations reset.",
+    "url": "https://create.roblox.com/docs/tutorials/curriculums/gameplay-scripting/add-rounds",
+    "links": [
+      {
+        "label": "Team round sample place",
+        "url": "https://www.roblox.com/games/14817965191/Gameplay-Scripting-and-UI-Design-Curriculum-Sample"
+      }
+    ],
+    "tags": [
+      "Roblox Studio",
+      "Multiplayer",
+      "Round management"
+    ],
+    "stages": [
+      "plan",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-multiplayer-bomber",
+    "name": "Godot · Multiplayer Bomber",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Host a grid-arena game and join from a second instance to compare both players’ view of the same match.",
+    "detail": "Run the GDScript project twice. Select Host in the first instance and use the host address to join from the other. Move both players, place an in-game bomb and compare the resulting changes to the arena and score. The project separates lobby, player controls, spawning and scoring into scripts.",
+    "url": "https://github.com/godotengine/godot-demo-projects/tree/master/networking/multiplayer_bomber",
+    "links": [
+      {
+        "label": "Download the Godot demo",
+        "url": "https://store.godotengine.org/asset/godot-foundation/multiplayer-bomber-demo/"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Multiplayer",
+      "State replication"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-dynamic-split-screen",
+    "name": "Godot · Split the Screen as Players Separate",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Share a camera view while two players are close, then divide the screen as they travel apart.",
+    "detail": "Open the local two-player demo and move the characters apart horizontally, then diagonally. Notice how the split line follows their relative positions and disappears when they meet. The project includes both viewport cameras, the controller script and the shader that combines their images.",
+    "url": "https://github.com/godotengine/godot-demo-projects/tree/master/viewport/dynamic_split_screen",
+    "links": [
+      {
+        "label": "Download the Godot demo",
+        "url": "https://store.godotengine.org/asset/godot-foundation/dynamic-split-screen-demo/"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Local multiplayer",
+      "Split screen"
+    ],
+    "stages": [
+      "plan",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "defold-xoxo-networked-turns",
+    "name": "Defold · Two-Player Tic-Tac-Toe with Nakama",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Connect two game clients to one match and let the server decide whether each board move is valid.",
+    "detail": "Use Defold’s XOXO client and companion Nakama server project. Start the server and database, connect two clients, and take turns selecting squares. Follow one move from the client request to the server’s updated board, then compare both screens. The original tutorial was published in 2021 and supplies both sides of the example.",
+    "url": "https://defold.com/2021/03/02/Creating-online-games-using-Nakama-and-Defold/",
+    "links": [
+      {
+        "label": "XOXO client project",
+        "url": "https://github.com/defold/game-xoxo-nakama-client"
+      },
+      {
+        "label": "XOXO server project",
+        "url": "https://github.com/defold/game-xoxo-nakama-server"
+      },
+      {
+        "label": "Official Nakama setup and SDKs",
+        "url": "https://heroiclabs.com/docs/nakama/"
+      }
+    ],
+    "tags": [
+      "Defold",
+      "Turn-based",
+      "Multiplayer",
+      "Server authority"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-cropout-rts",
+    "name": "Unreal Engine · Cropout Strategy Sample",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Study how a playable farming strategy game creates a new island and interprets the player’s commands.",
+    "detail": "Download Epic’s UE5 Blueprint project. Start two games to compare the procedurally generated islands, then follow how Enhanced Input switches mapping contexts as the player changes mode. The sample also includes a Common UI interface for comparing the same commands across control devices.",
+    "url": "https://www.fab.com/listings/bd733d81-7c29-44fe-b53f-65b14d06a9e2",
+    "tags": [
+      "Unreal Engine",
+      "RTS",
+      "Procedural levels"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "bevy-alien-cake-addict",
+    "name": "Bevy · Alien Cake Addict",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Move across a 3D board to collect cakes and trace how timers and scores lead to a game-over screen.",
+    "detail": "Play the WebGL2 sample and read its Rust code on the same page. Track the character’s move cooldown and the repeating bonus-spawn timer separately. Compare collecting a cake with letting a bonus expire, then inspect how the game resets the board and score for another run.",
+    "url": "https://bevy.org/examples/games/alien-cake-addict/",
+    "tags": [
+      "Bevy",
+      "Rust",
+      "Timed challenges",
+      "Scoring"
+    ],
+    "stages": [
+      "plan",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "phaser-card-memory",
+    "name": "Phaser 4 · Card Memory Game",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Shuffle a grid of face-down cards and reveal pairs one turn at a time.",
+    "detail": "Play the Phaser 4.1 example and compare a matching pair with a mismatch. Follow the shuffling and pair-comparison code, then watch how the flip animation fits between accepting the first choice and reopening input for the next turn.",
+    "url": "https://www.phaser.io/oss/examples/v4.1.0/games/card%20memory/view/card-memory",
+    "tags": [
+      "Phaser",
+      "Memory game",
+      "Turn-based"
+    ],
+    "stages": [
+      "plan",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-menu-focus-navigation",
+    "name": "Godot · Navigate a Menu Without a Mouse",
+    "category": "production",
+    "collection": "learning",
+    "type": "tutorial",
+    "summary": "Give a menu a starting focus and control which button receives focus when a player presses a direction.",
+    "detail": "Build a small Control layout, call grab_focus on its first button, and set focus neighbors where the automatic order is ambiguous. Open the menu and navigate with arrow keys, Tab and a controller. Hide the focused control and check where focus goes when the menu appears again.",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/ui/gui_navigation.html",
+    "tags": [
+      "Godot",
+      "Accessibility",
+      "Focus navigation",
+      "Gamepad"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "gamemaker-towers-vs-monsters",
+    "name": "GameMaker · Towers vs. Monsters",
+    "category": "production",
+    "collection": "learning",
+    "type": "docs",
+    "summary": "Place and upgrade towers, then compare how they perform against different enemies in a complete tower-defense game.",
+    "detail": "Download YoYo Games’ template in GML Code or GML Visual and run its level once. Change a tower placement or make a new level, then replay the same enemy types and observe how many get through. Both editions provide an editable project.",
+    "url": "https://gamemaker.io/en/blog/towers-vs-monsters-template",
+    "links": [
+      {
+        "label": "GML Visual template",
+        "url": "https://marketplace.gamemaker.io/assets/11322/towers-vs-monsters-template-gml-visual"
+      }
+    ],
+    "tags": [
+      "GameMaker",
+      "Tower defense",
+      "Level design"
+    ],
+    "stages": [
+      "plan",
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  }
+]

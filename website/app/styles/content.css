@@ -38,12 +38,6 @@
   letter-spacing: 0.02em;
   vertical-align: middle;
 }
-.document-source-language {
-  display: inline-block;
-  margin: -12px 0 20px;
-  color: var(--muted);
-  font-size: 12px;
-}
 html[lang="zh-CN"] .page-heading h1 {
   letter-spacing: -0.035em;
 }
@@ -53,23 +47,6 @@ html[lang="zh-CN"] .example-body > p {
   line-height: 1.8;
 }
 
-.document-information {
-  margin-top: 42px;
-  padding-top: 16px;
-  border-top: 1px solid var(--border);
-  font-size: 12px;
-  line-height: 1.8;
-  color: var(--muted);
-}
-.document-information summary {
-  cursor: pointer;
-}
-.document-information p {
-  margin: 12px 0;
-}
-.document-information a {
-  color: var(--accent);
-}
 .recording-links {
   min-width: 0;
   display: grid;

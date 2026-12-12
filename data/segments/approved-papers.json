@@ -1,17 +1,21 @@
 [
   {
     "access": {
-      "checkedAt": "2026-10-20",
+      "checkedAt": "2026-12-10",
       "codeStatus": "unverified",
       "demos": [],
       "evidence": [
         {
           "label": "Official publication or source",
           "url": "https://openreview.net/forum?id=CsoSWpR5xC"
+        },
+        {
+          "label": "Author manuscript and abstract",
+          "url": "https://arxiv.org/abs/2412.03920"
         }
       ],
       "notes": [
-        "The publication page was blocked, unavailable or did not provide enough artifact information. Code availability remains unverified."
+        "The author manuscript supplies the abstract and taxonomy. The OpenReview landing page presented an access challenge during this review. Implementation availability remains unverified."
       ],
       "projects": [],
       "repositories": [],
@@ -29,7 +33,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Journal paper cited as reference [98] in AI for Games in the Foundation Model Era. Transactions on Machine Learning Research, 2025.",
+    "description": "A survey of language-model agents in game-theoretic settings, with a taxonomy for the games, social behavior and evaluation methods studied. It examines what experiments in cooperation, competition and other strategic interactions can reveal about the social capabilities of these agents.",
     "id": "paper-a-survey-on-large-language-model-based-social-agents-in-game-theoretic-scenarios",
     "origins": [
       {
@@ -5619,7 +5623,7 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
+      "checkedAt": "2026-12-10",
       "codeStatus": "not-released",
       "demos": [],
       "evidence": [
@@ -5632,19 +5636,18 @@
           "url": "https://github.com/Eurekaleo/awesome-ai-for-games/blob/main/data/official-resources.json"
         },
         {
-          "label": "Source repository",
+          "label": "Author repository contents checked",
           "url": "https://github.com/OpenGVLab/GITM"
         }
       ],
       "notes": [
-        "Repository contains README, paper PDF and figures; no implementation files were published there at check time.",
-        "Repository is public; an explicit open-source license was not established. Public visibility does not grant an open-source license."
+        "The public author repository contains a README, the paper PDF and figures. No runnable agent implementation is present in the checked repository."
       ],
       "projects": [],
       "repositories": [
         {
-          "kind": "implementation",
-          "label": "OpenGVLab/GITM",
+          "kind": "materials",
+          "label": "Paper and figures archive",
           "license": {
             "name": "License not established",
             "status": "unspecified"
@@ -5667,7 +5670,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [415] in AI for Games in the Foundation Model Era. arXiv:2305.17144",
+    "description": "A Minecraft agent that uses a language model to break goals into plans over structured game actions. Text descriptions of its surroundings, external knowledge and records of prior interactions help the agent work toward varied objectives in a sparse-reward world.",
     "id": "paper-arxiv-2305-17144",
     "origins": [
       {
@@ -7127,9 +7130,7 @@
     "primaryRole": "model",
     "publication": "arXiv preprint arXiv:2402.12275, 2024a.",
     "referenceType": "preprint",
-    "resourceIds": [
-      "worldcoder"
-    ],
+    "resourceIds": [],
     "roles": [
       "model",
       "play"
@@ -7219,9 +7220,7 @@
     "primaryRole": "model",
     "publication": "In Proceedings of the 41st International Conference on Machine Learning, volume 235 of Proceedings of Machine Learning Research, pages 4603–4623, 2024.",
     "referenceType": "conference-paper",
-    "resourceIds": [
-      "genie"
-    ],
+    "resourceIds": [],
     "roles": [
       "model",
       "runtime"
@@ -7902,7 +7901,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Journal paper cited as reference [139] in AI for Games in the Foundation Model Era. ACM Computing Surveys, 2026b. First posted in 2024; revised 2026.",
+    "description": "A survey of language-model game agents organized around memory, reasoning and perception-action interfaces. It also reviews how groups of agents coordinate through communication, and relates research challenges to the demands of six broad game genres.",
     "id": "paper-arxiv-2404-02039",
     "origins": [
       {
@@ -8445,9 +8444,7 @@
     "primaryRole": "model",
     "publication": "In Advances in Neural Information Processing Systems, 2024.",
     "referenceType": "conference-paper",
-    "resourceIds": [
-      "diamond"
-    ],
+    "resourceIds": [],
     "roles": [
       "play",
       "model"
@@ -8539,9 +8536,7 @@
     "primaryRole": "model",
     "publication": "arXiv preprint arXiv:2405.15383, 2024.",
     "referenceType": "preprint",
-    "resourceIds": [
-      "gif-mcts-cwm"
-    ],
+    "resourceIds": [],
     "roles": [
       "model",
       "play"
@@ -9433,9 +9428,7 @@
     "primaryRole": "model",
     "publication": "In International Conference on Learning Representations, 2025.",
     "referenceType": "conference-paper",
-    "resourceIds": [
-      "gamengen"
-    ],
+    "resourceIds": [],
     "roles": [
       "model",
       "runtime"
@@ -9514,9 +9507,7 @@
     "primaryRole": "model",
     "publication": "NeurIPS 2024",
     "referenceType": "conference-paper",
-    "resourceIds": [
-      "factorsim"
-    ],
+    "resourceIds": [],
     "roles": [
       "model",
       "build"
@@ -11161,9 +11152,7 @@
     "primaryRole": "model",
     "publication": "In Proceedings of the IEEE/CVF International Conference on Computer Vision, 2025b.",
     "referenceType": "conference-paper",
-    "resourceIds": [
-      "gamefactory"
-    ],
+    "resourceIds": [],
     "roles": [
       "model",
       "runtime"
@@ -12736,9 +12725,7 @@
     "primaryRole": "model",
     "publication": "arXiv:2505.10819",
     "referenceType": "preprint",
-    "resourceIds": [
-      "poe-world"
-    ],
+    "resourceIds": [],
     "roles": [
       "model",
       "play"
@@ -13162,7 +13149,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Conference paper cited as reference [243] in AI for Games in the Foundation Model Era. In International Conference on Learning Representations, 2026.",
+    "description": "Orak uses a common MCP interface to evaluate and train language-model agents across 12 games. The benchmark compares observation modalities, agent strategies and fine-tuning under a shared protocol. It also supplies gameplay trajectories for training and game-specific evaluation results.",
     "id": "paper-arxiv-2506-03610",
     "origins": [
       {
@@ -14086,24 +14073,47 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
-      "codeStatus": "not-found",
-      "demos": [],
+      "checkedAt": "2026-12-03",
+      "codeStatus": "open-source",
+      "demos": [
+        {
+          "kind": "local",
+          "access": "setup",
+          "url": "https://github.com/smearle/script-doctor#readme",
+          "label": "Play a custom puzzle locally",
+          "note": "The README documents loading a custom PuzzleScript game and using the search and validation scripts."
+        }
+      ],
       "evidence": [
         {
-          "label": "Original paper and author comments",
+          "label": "Original paper",
           "url": "https://arxiv.org/abs/2508.16821"
         },
         {
-          "label": "Survey authors’ official resource mapping",
-          "url": "https://github.com/Eurekaleo/awesome-ai-for-games/blob/main/data/official-resources.json"
+          "label": "Author implementation and setup",
+          "url": "https://github.com/smearle/script-doctor"
+        },
+        {
+          "label": "Repository license",
+          "url": "https://github.com/smearle/script-doctor/blob/main/LICENSE"
         }
       ],
       "notes": [
-        "No official implementation repository was verified in the checked abstract, author comments, metadata, or survey-author resource mapping. This is a scoped search result, not a claim that code cannot exist elsewhere."
+        "The paper links this implementation. Its README documents playing custom games, saving Node.js search trajectories and checking those trajectories against the JAX backend."
       ],
       "projects": [],
-      "repositories": [],
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "Author repository",
+          "license": {
+            "name": "MIT",
+            "status": "open-source",
+            "url": "https://github.com/smearle/script-doctor/blob/main/LICENSE"
+          },
+          "url": "https://github.com/smearle/script-doctor"
+        }
+      ],
       "reviewStatus": "source-reviewed"
     },
     "arxivId": "2508.16821",
@@ -14135,7 +14145,9 @@
     "primaryRole": "play",
     "publication": "arXiv:2508.16821",
     "referenceType": "preprint",
-    "resourceIds": [],
+    "resourceIds": [
+      "puzzlejax"
+    ],
     "roles": [
       "play"
     ],
@@ -14671,9 +14683,7 @@
     "primaryRole": "model",
     "publication": "In International Conference on Learning Representations, 2026. First posted in 2025.",
     "referenceType": "conference-paper",
-    "resourceIds": [
-      "cwm-general-game-playing"
-    ],
+    "resourceIds": [],
     "roles": [
       "play",
       "model"
@@ -15590,7 +15600,7 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
+      "checkedAt": "2026-12-10",
       "codeStatus": "source-available",
       "demos": [],
       "evidence": [
@@ -15613,10 +15623,14 @@
         {
           "label": "Source repository",
           "url": "https://github.com/MineDojo/NitroGen"
+        },
+        {
+          "label": "NitroGen repository license terms",
+          "url": "https://github.com/MineDojo/NitroGen/blob/main/LICENSE"
         }
       ],
       "notes": [
-        "Repository is public; an explicit open-source license was not established. Public visibility does not grant an open-source license."
+        "The repository’s NVIDIA License limits use to non-commercial research. The README requires users to supply the game environments. A game runs on Windows even when the inference server runs on Linux. Model and dataset links have separate terms."
       ],
       "projects": [
         {
@@ -15627,12 +15641,13 @@
       "repositories": [
         {
           "kind": "implementation",
-          "label": "MineDojo/NitroGen",
+          "label": "NitroGen agent and evaluation code",
+          "url": "https://github.com/MineDojo/NitroGen",
           "license": {
-            "name": "License not established",
-            "status": "unspecified"
-          },
-          "url": "https://github.com/MineDojo/NitroGen"
+            "name": "NVIDIA License (non-commercial research)",
+            "status": "restricted",
+            "url": "https://github.com/MineDojo/NitroGen/blob/main/LICENSE"
+          }
         }
       ],
       "reviewStatus": "source-reviewed"
@@ -15666,7 +15681,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Conference paper cited as reference [206] in AI for Games in the Foundation Model Era. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 21511–21521, 2026.",
+    "description": "NitroGen trains a vision-to-controller policy by recovering player inputs from videos covering more than 1,000 games. Its experiments evaluate transfer to unfamiliar games, including 3D combat, navigation and 2D platforming. The authors publish model weights and an evaluation suite.",
     "id": "paper-arxiv-2601-02427",
     "origins": [
       {
@@ -15735,7 +15750,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [185] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2601.07251, 2026e.",
+    "description": "MeepleLM generates board-game critique from different player perspectives. It is trained on rulebooks and reviews enriched with reasoning that connects rules to emergent play and experience. The paper evaluates whether its feedback resembles community judgments and helps designers.",
     "id": "paper-arxiv-2601-07251",
     "origins": [
       {
@@ -15914,7 +15929,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [266] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2601.20540, 2026.",
+    "description": "LingBot-World generates camera-controlled video across realistic and stylized settings. The report describes maintaining visual context over minute-scale sequences and a streaming configuration that generates 16 frames per second with subsecond latency.",
     "id": "paper-arxiv-2601-20540",
     "origins": [
       {
@@ -16163,7 +16178,7 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
+      "checkedAt": "2026-12-10",
       "codeStatus": "open-source",
       "demos": [],
       "evidence": [
@@ -16189,8 +16204,7 @@
         }
       ],
       "notes": [
-        "Apache-2.0 benchmark source and task projects are released. Official comparisons require the documented Godot 4.4.1 and agent/model setup; the leaderboard is not an interactive game demo.",
-        "A repository mentioning this paper was found through paper metadata, but author ownership or an official project-to-code link was not established. It is not counted as official source code."
+        "The author project page links the Apache-2.0 benchmark repository. Its README requires Godot 4.4.1 for official validation and comparable leaderboard runs, plus a supported agent setup. The benchmark and leaderboard are intended for evaluation."
       ],
       "projects": [
         {
@@ -16237,7 +16251,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index and the existing GameMap research notes. These are navigation categories, not independently verified capability claims.",
-    "description": "Conference paper cited as reference [63] in AI for Games in the Foundation Model Era. In International Conference on Machine Learning, 2026.",
+    "description": "A benchmark of 333 Godot development tasks adapted from written and video tutorials. Agents edit existing projects across gameplay, graphics and other engine workflows. The paper compares text-only runs with image and video feedback and finds that visual feedback helps, while graphics-heavy tasks remain harder.",
     "doi": "10.48550/arxiv.2602.11103",
     "id": "paper-arxiv-2602-11103",
     "origins": [
@@ -16254,9 +16268,7 @@
     "primaryRole": "build",
     "publication": "In International Conference on Machine Learning, 2026.",
     "referenceType": "conference-paper",
-    "resourceIds": [
-      "gamedevbench"
-    ],
+    "resourceIds": [],
     "roles": [
       "build",
       "test"
@@ -16512,7 +16524,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Conference paper cited as reference [105] in AI for Games in the Foundation Model Era. In International Conference on Machine Learning, 2026.",
+    "description": "PERSIST generates interactive video by evolving a latent 3D scene representation alongside camera and rendering state. Quantitative tests and a user study compare its spatial memory, geometric consistency and stability across long camera trajectories with previous video-based approaches.",
     "id": "paper-arxiv-2603-03482",
     "origins": [
       {
@@ -16765,7 +16777,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index and the existing GameMap research notes. These are navigation categories, not independently verified capability claims.",
-    "description": "Conference paper cited as reference [382] in AI for Games in the Foundation Model Era. In Findings of the Association for Computational Linguistics: ACL 2026, pages 2341–2364. Association for Computational Linguistics, 2026a.",
+    "description": "AutoUE coordinates agents for asset retrieval, scene assembly, interaction code and runtime testing in Unreal Engine. Agents consult engine documentation and design constraints while generating the project. Playtests execute generated commands to check how the resulting game behaves.",
     "doi": "10.18653/v1/2026.findings-acl.111",
     "id": "paper-arxiv-2603-07106",
     "origins": [
@@ -17047,7 +17059,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [200] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2603.22706, 2026a.",
+    "description": "This study evaluates a vision-language model on 19,738 keyframes from 41 hours of real gameplay QA recordings. A second model checking predictions and retrieved metadata from prior bug reports deliver only modest gains over a single prompt, adding cost and variability.",
     "id": "paper-arxiv-2603-22706",
     "origins": [
       {
@@ -17190,7 +17202,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [14] in AI for Games in the Foundation Model Era. arXiv:2603.24621",
+    "description": "ARC-AGI-3 presents unfamiliar turn-based environments in which an agent must infer the goal and rules through interaction. Its scores compare the number of actions a system needs with human baselines. The report explains how the tasks were designed and difficulty-calibrated with human participants.",
     "id": "paper-arxiv-2603-24621",
     "origins": [
       {
@@ -17316,7 +17328,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [22] in AI for Games in the Foundation Model Era. arXiv:2603.26782",
+    "description": "Multiverse learns a shared representation of levels and descriptions from multiple games. A text prompt can specify which structural features to preserve while blending levels. Experiments test compositional prompts and controlled interpolation across games.",
     "id": "paper-arxiv-2603-26782",
     "origins": [
       {
@@ -17515,7 +17527,7 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
+      "checkedAt": "2026-12-10",
       "codeStatus": "open-source",
       "demos": [],
       "evidence": [
@@ -17541,8 +17553,7 @@
         }
       ],
       "notes": [
-        "The current Apache-2.0 repository is an industrial QA framework with Dark Castle example task packages. Its current hint/reward protocol differs from the paper-era game-bug recall evaluation; the full 30-game paper corpus was not established. Hosted sandbox/model accounts and external software releases are separate requirements.",
-        "A repository mentioning this paper was found through paper metadata, but author ownership or an official project-to-code link was not established. It is not counted as official source code."
+        "The public camel-ai/GBQA repository includes an Apache-2.0 Harbor harness and example tasks with a hinted, target-bug verifier. That protocol differs from the paper’s open-ended gameplay defect discovery experiment, and access to the complete 30-game paper corpus was not established."
       ],
       "projects": [],
       "repositories": [
@@ -17568,7 +17579,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index and the existing GameMap research notes. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [150] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2604.02648, 2026a.",
+    "description": "GBQA evaluates whether language-model agents can find bugs through play. The paper’s benchmark contains 30 games and 124 human-verified defects at three difficulty levels. It measures discovery during exploration, and the best evaluated model identifies fewer than half the known bugs.",
     "doi": "10.48550/arxiv.2604.02648",
     "id": "paper-arxiv-2604-02648",
     "origins": [
@@ -17733,8 +17744,8 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
-      "codeStatus": "unverified",
+      "checkedAt": "2026-12-10",
+      "codeStatus": "open-source",
       "demos": [],
       "evidence": [
         {
@@ -17746,24 +17757,39 @@
           "url": "https://github.com/Eurekaleo/awesome-ai-for-games/blob/main/data/official-resources.json"
         },
         {
-          "label": "Project homepage",
-          "url": "https://gameworld-bench.github.io/"
+          "label": "Current author project page",
+          "url": "https://gameworld-project.github.io/"
         },
         {
-          "label": "Unverified repository candidate",
-          "url": "https://github.com/gameworld-project/gameworld"
+          "label": "Author benchmark repository",
+          "url": "https://github.com/gameworld-project/GameWorld"
+        },
+        {
+          "label": "Evaluation framework license",
+          "url": "https://github.com/gameworld-project/GameWorld/blob/main/LICENSE"
         }
       ],
       "notes": [
-        "A repository mentioning this paper was found through paper metadata, but author ownership or an official project-to-code link was not established. It is not counted as official source code."
+        "Apache-2.0 covers the evaluation runtime, harness and task specifications. The author README gives separate non-commercial research terms for third-party game snapshots, the external game library and media. Local evaluation also needs the separate game library and Chromium."
       ],
       "projects": [
         {
           "label": "Project homepage",
-          "url": "https://gameworld-bench.github.io/"
+          "url": "https://gameworld-project.github.io/"
         }
       ],
-      "repositories": [],
+      "repositories": [
+        {
+          "kind": "benchmark",
+          "label": "GameWorld evaluation framework",
+          "url": "https://github.com/gameworld-project/GameWorld",
+          "license": {
+            "name": "Apache License 2.0",
+            "status": "open-source",
+            "url": "https://github.com/gameworld-project/GameWorld/blob/main/LICENSE"
+          }
+        }
+      ],
       "reviewStatus": "source-reviewed"
     },
     "arxivId": "2604.07429",
@@ -17787,7 +17813,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [238] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2604.07429, 2026.",
+    "description": "GameWorld evaluates multimodal agents over 170 tasks in 34 browser games. It compares direct keyboard and mouse control with parsed semantic actions. Each task uses game-state measurements for outcome verification, making it possible to compare control interfaces on the same objectives.",
     "id": "paper-arxiv-2604-07429",
     "origins": [
       {
@@ -17875,7 +17901,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Conference paper cited as reference [59] in AI for Games in the Foundation Model Era. In Companion Proceedings of the ACM International Conference on the Foundations of Software Engineering, 2026c.",
+    "description": "MIMIC-Py provides reusable Python components for personality-driven game testing. Test designers configure player traits, while planning, execution and memory are separate from the game-specific adapter. Agents can interact through an exposed game API or generated code.",
     "doi": "10.1145/3803437.3806414",
     "id": "paper-arxiv-2604-07752",
     "origins": [
@@ -17957,7 +17983,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index and the existing GameMap research notes. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [406] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2604.07818, 2026.",
+    "description": "VideoGlitchBench asks models to describe a glitch in gameplay video and identify when it happens. The benchmark contains 5,238 clips from 120 games. The companion GliDe framework combines game context, multiple candidate interpretations and event-level localization.",
     "doi": "10.48550/arxiv.2604.07818",
     "id": "paper-arxiv-2604-07818",
     "origins": [
@@ -18074,7 +18100,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [349] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2604.08995, 2026b.",
+    "description": "Matrix-Game 3.0 combines camera-aware memory with autoregressive video generation for long interactive sessions. The authors report up to 40 FPS at 720p with a distilled 5B configuration and evaluate visual consistency over minute-long sequences.",
     "id": "paper-arxiv-2604-08995",
     "origins": [
       {
@@ -18224,7 +18250,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [391] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2604.11082, 2026.",
+    "description": "This study pairs each suspect gameplay frame with a nearby reference frame so a vision-language model can compare what changed. Controlled glitches and real gameplay are used to test reference selection, including how a bad reference can propagate detection errors.",
     "id": "paper-arxiv-2604-11082",
     "origins": [
       {
@@ -18316,7 +18342,7 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
+      "checkedAt": "2026-12-10",
       "codeStatus": "open-source",
       "demos": [
         {
@@ -18350,8 +18376,7 @@
         }
       ],
       "notes": [
-        "Author-associated source files and the listed license were inspected. External model accounts, environments, datasets, assets and dependency terms remain separate from the repository license; no model/game was executed in this review.",
-        "A repository mentioning this paper was found through paper metadata, but author ownership or an official project-to-code link was not established. It is not counted as official source code."
+        "The project page and research repository link to the paper, and the repository announces a public Apache-2.0 release of the OpenGame framework. The framework license is separate from model access, external assets, and dependency terms."
       ],
       "projects": [
         {
@@ -18386,7 +18411,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index and the existing GameMap research notes. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [151] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2604.18394, 2026b.",
+    "description": "OpenGame combines reusable project templates and debugging routines with GameCoder-27B to generate web games. Its benchmark loads generated builds in a headless browser and evaluates build health, visual usability and whether the game follows the request.",
     "doi": "10.48550/arxiv.2604.18394",
     "id": "paper-arxiv-2604-18394",
     "origins": [
@@ -18419,8 +18444,8 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
-      "codeStatus": "unverified",
+      "checkedAt": "2026-12-10",
+      "codeStatus": "source-available",
       "demos": [],
       "evidence": [
         {
@@ -18432,15 +18457,25 @@
           "url": "https://github.com/Eurekaleo/awesome-ai-for-games/blob/main/data/official-resources.json"
         },
         {
-          "label": "Unverified repository candidate",
+          "label": "Author PlayCoder source repository",
           "url": "https://github.com/Tencent/PlayCoder"
         }
       ],
       "notes": [
-        "A repository mentioning this paper was found through paper metadata, but author ownership or an official project-to-code link was not established. It is not counted as official source code."
+        "Tencent’s repository contains the implementation, benchmark metadata and evaluation scripts and cites the PlayCoder paper. Its README documents separate terms for vendored dependencies. A blanket open-source license for the repository was not established in this review."
       ],
       "projects": [],
-      "repositories": [],
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "PlayCoder code and evaluation tools",
+          "url": "https://github.com/Tencent/PlayCoder",
+          "license": {
+            "name": "Repository-wide license not established",
+            "status": "unspecified"
+          }
+        }
+      ],
       "reviewStatus": "source-reviewed"
     },
     "arxivId": "2604.19742",
@@ -18452,7 +18487,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [248] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2604.19742, 2026.",
+    "description": "PlayEval uses 43 GUI applications to test generated code through end-to-end interactions. PlayTester checks whether an interaction sequence can finish without logic errors, and PlayCoder feeds those failures into a repair loop. The evaluation includes games and other GUI application categories.",
     "id": "paper-arxiv-2604-19742",
     "origins": [
       {
@@ -18676,7 +18711,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Conference paper cited as reference [96] in AI for Games in the Foundation Model Era. In International Conference on Machine Learning, 2026.",
+    "description": "iWorld-Bench maps different world-model control interfaces into a common action framework. Its six task types assess visual generation, trajectory following and memory. The paper evaluates 14 models on approximately 4,900 test samples.",
     "id": "paper-arxiv-2605-03941",
     "origins": [
       {
@@ -18752,7 +18787,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [196] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2605.07342, 2026.",
+    "description": "Mage evaluates generated executable game scenes using several checks beyond whether they compile. Replay-based measurements distinguish successfully built scenes from scenes that implement the intended interaction and behavior. The paper shows that these signals can diverge enough to reverse model comparisons.",
     "id": "paper-arxiv-2605-07342",
     "origins": [
       {
@@ -18862,7 +18897,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index and the existing GameMap research notes. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [149] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2605.07442, 2026.",
+    "description": "GameGen-Verifier turns gameplay requirements into independent checks. Each check sets up a target runtime state, executes a short interaction and tests the outcome against one assertion. The isolated harness evaluates generated games in parallel and compares its verdicts with human judgments.",
     "doi": "10.48550/arxiv.2605.07442",
     "id": "paper-arxiv-2605-07442",
     "origins": [
@@ -18879,9 +18914,7 @@
     "primaryRole": "test",
     "publication": "arXiv preprint arXiv:2605.07442, 2026.",
     "referenceType": "preprint",
-    "resourceIds": [
-      "gamegen-verifier"
-    ],
+    "resourceIds": [],
     "roles": [
       "test",
       "build"
@@ -19642,7 +19675,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index and the existing GameMap research notes. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [142] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2605.28258, 2026a.",
+    "description": "PlaytestArena contains 200 browser-game generation tasks with rubrics for observable gameplay. Play2Code uses a separate GUI playtester to generate feedback during repeated build-and-repair cycles. A different judge applies the rubric to the final game.",
     "doi": "10.48550/arxiv.2605.28258",
     "id": "paper-arxiv-2605-28258",
     "origins": [
@@ -19873,7 +19906,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [186] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2606.01976, 2026f. Version 2.",
+    "description": "AutoBG helps designers draft a board game, turn the draft into a rulebook and revise it with a critic module. Its feedback module simulates different player profiles. An evaluation on 207 held-out games compares generated rulebooks with other approaches.",
     "id": "paper-arxiv-2606-01976",
     "origins": [
       {
@@ -19968,7 +20001,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [192] in AI for Games in the Foundation Model Era. arXiv:2606.09826",
+    "description": "OmniGameArena evaluates vision-language agents in 12 Unreal Engine 5 games covering solo, versus and cooperative play. Alongside first-attempt scores, it measures how bounded revisions to an agent’s skill instructions change performance across attempts and transfer to held-out variants.",
     "id": "paper-arxiv-2606-09826",
     "origins": [
       {
@@ -20286,7 +20319,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [359] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2606.17730, 2026.",
+    "description": "ActWorld extends an interactive video model from navigation to mid-sequence object interaction, such as opening doors or moving objects. It uses annotated interaction clips and a memory system that retains changes to object state and identity across long generations.",
     "id": "paper-arxiv-2606-17730",
     "origins": [
       {
@@ -20414,7 +20447,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index and the existing GameMap research notes. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [202] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2606.17861, 2026.",
+    "description": "GameCraft-Bench asks coding agents to build playable projects for 140 tasks across 15 game families in Godot. An evaluator checks the running game against task requirements, including interaction, visual feedback and completeness. The authors find that recognizable mechanics are easier to deliver than a coherent finished game.",
     "doi": "10.48550/arxiv.2606.17861",
     "id": "paper-arxiv-2606-17861",
     "origins": [
@@ -20431,7 +20464,9 @@
     "primaryRole": "build",
     "publication": "arXiv preprint arXiv:2606.17861, 2026.",
     "referenceType": "preprint",
-    "resourceIds": [],
+    "resourceIds": [
+      "gamecraft-bench"
+    ],
     "roles": [
       "build",
       "test"
@@ -20495,7 +20530,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index and the existing GameMap research notes. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [305] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2606.19830, 2026.",
+    "description": "JAMER introduces a project-scale dataset and a 300-project benchmark for theme-driven game creation and code completion. The evaluation tracks compilation, project structure and runtime behavior separately. Models lose much more runtime accuracy as project size grows than compilation scores suggest.",
     "doi": "10.48550/arxiv.2606.19830",
     "id": "paper-arxiv-2606-19830",
     "origins": [
@@ -20715,7 +20750,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [62] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2607.02255, 2026. Version 1.",
+    "description": "AgenticSTS uses Slay the Spire 2 to study how language-model agents remember information across hundreds of decisions. A typed retrieval system assembles a bounded context for each turn. The release includes 298 completed trajectories so researchers can compare memory configurations under the same harness.",
     "id": "paper-arxiv-2607-02255",
     "origins": [
       {
@@ -20744,7 +20779,7 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
+      "checkedAt": "2026-12-10",
       "codeStatus": "unverified",
       "demos": [],
       "evidence": [
@@ -20762,8 +20797,7 @@
         }
       ],
       "notes": [
-        "The paper-linked repository could not be retrieved. Runnable-code availability remains unverified; no open-source claim is made.",
-        "No official implementation repository was verified in the checked abstract, author comments, metadata, or survey-author resource mapping. This is a scoped search result, not a claim that code cannot exist elsewhere."
+        "The paper documents the Unreal Engine evaluation. The linked GameEngineBench repository was inaccessible during the December review, so the current availability of its runnable harness remains unverified."
       ],
       "projects": [],
       "repositories": [],
@@ -20806,7 +20840,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index and the existing GameMap research notes. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [165] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2607.03525, 2026.",
+    "description": "Coding agents complete 110 C++ implementation tasks drawn from nine existing Unreal Engine 5 projects. Hidden tests run inside Play-in-Editor sessions and check behavior such as actor lifecycle and state replication between network clients.",
     "doi": "10.48550/arxiv.2607.03525",
     "id": "paper-arxiv-2607-03525",
     "origins": [
@@ -20823,9 +20857,7 @@
     "primaryRole": "build",
     "publication": "arXiv preprint arXiv:2607.03525, 2026.",
     "referenceType": "preprint",
-    "resourceIds": [
-      "gameenginebench"
-    ],
+    "resourceIds": [],
     "roles": [
       "build",
       "test"
@@ -20938,7 +20970,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [184] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2607.14076, 2026d. Version 1.",
+    "description": "A survey organized around a game engine’s action, state and observation loop. It compares interactive world models on control, state transitions, persistence and real-time generation. The authors demonstrate a data collection pipeline with more than 90 hours of aligned actions, game states and frames from Black Myth: Wukong.",
     "id": "paper-arxiv-2607-14076",
     "origins": [
       {
@@ -21159,7 +21191,7 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
+      "checkedAt": "2026-12-10",
       "codeStatus": "not-released",
       "demos": [],
       "evidence": [
@@ -21176,13 +21208,12 @@
           "url": "https://ShadowDancer-1.github.io/"
         },
         {
-          "label": "Source repository",
+          "label": "Author repository contents checked",
           "url": "https://github.com/AlayaLab/ShadowDancer"
         }
       ],
       "notes": [
-        "README: code and model weights are being cleaned up and undergoing internal review before release.",
-        "Repository is public; an explicit open-source license was not established. Public visibility does not grant an open-source license."
+        "The public author repository contains a README and assets. It does not supply runnable training or inference code or model weights. The project site presents recorded video examples."
       ],
       "projects": [
         {
@@ -21192,8 +21223,8 @@
       ],
       "repositories": [
         {
-          "kind": "implementation",
-          "label": "AlayaLab/ShadowDancer",
+          "kind": "materials",
+          "label": "Project material and release notice",
           "license": {
             "name": "License not established",
             "status": "unspecified"
@@ -21216,7 +21247,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [47] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2607.28362, 2026.",
+    "description": "ShadowDancer learns an action representation from video pairs that preserve motion while changing appearance. The learned representation lets a video world model transfer a demonstrated movement into a new scene and continue the rollout under frame-level control.",
     "id": "paper-arxiv-2607-28362",
     "origins": [
       {
@@ -21445,7 +21476,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [203] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2608.08160, 2026. Version 1.",
+    "description": "NCP-Bench checks whether a language-model narrator preserves established facts and story commitments through long interactive exchanges. Its 100 environments specify initial facts and expected narrative commitments. Automated checks track when player interventions lead the narrator to contradict them.",
     "id": "paper-arxiv-2608-08160",
     "origins": [
       {
@@ -21810,7 +21841,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [81] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2608.13552, 2026. Version 2; Tables 2–3.",
+    "description": "PlayWorld uses multimodal player agents to pursue objectives in 171 world-model scenarios. It tests whether geometry stays coherent, actions have plausible consequences and changes persist outside the camera view. The paper evaluates nine interactive video models.",
     "id": "paper-arxiv-2608-13552",
     "origins": [
       {
@@ -22405,7 +22436,7 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
+      "checkedAt": "2026-12-10",
       "codeStatus": "not-released",
       "demos": [],
       "evidence": [
@@ -22431,8 +22462,7 @@
         }
       ],
       "notes": [
-        "The repository currently contains a project-site scaffold. Its README explicitly says benchmark data, evaluation code and model artifacts are being prepared for release.",
-        "No official implementation repository was verified in the checked abstract, author comments, metadata, or survey-author resource mapping. This is a scoped search result, not a claim that code cannot exist elsewhere."
+        "The project site presents the benchmark and results. The public GitHub tree contains a website scaffold, and the author README states that benchmark data, evaluation code and model artifacts are still being prepared."
       ],
       "projects": [
         {
@@ -22482,7 +22512,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index and the existing GameMap research notes. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [56] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2608.21833, 2026b.",
+    "description": "GameXpert-Bench separates three development stages: building a new game, diagnosing and fixing bugs, and improving an existing game through a sequence of requests. The study finds that agents follow explicit requests more consistently than they discover runtime defects or preserve behavior during revisions.",
     "doi": "10.48550/arxiv.2608.21833",
     "id": "paper-arxiv-2608-21833",
     "origins": [
@@ -22499,9 +22529,7 @@
     "primaryRole": "build",
     "publication": "arXiv preprint arXiv:2608.21833, 2026b.",
     "referenceType": "preprint",
-    "resourceIds": [
-      "gamexpert-bench"
-    ],
+    "resourceIds": [],
     "roles": [
       "build",
       "test"
@@ -22656,7 +22684,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [284] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2608.24680, 2026b.",
+    "description": "Game2World builds paired gameplay videos with and without interface overlays, and catalogs HUD elements from real game footage. Its GameCleaner model removes interface elements while preserving background motion. A pilot experiment compares world-model training on cleaned clips with training on clips that retain overlays.",
     "id": "paper-arxiv-2608-24680",
     "origins": [
       {
@@ -22712,7 +22740,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Preprint cited as reference [410] in AI for Games in the Foundation Model Era. arXiv preprint arXiv:2608.25518, 2026.",
+    "description": "A position paper proposing game development as a source of verifiable world-model training data. It argues that executable scenes let engines check collisions, physics and navigability, while developers judge scene-level quality. Gameplay trajectories supply action and state sequences for subsequent training.",
     "id": "paper-arxiv-2608-25518",
     "origins": [
       {
@@ -22821,9 +22849,7 @@
     "primaryRole": "model",
     "publication": "arXiv:2608.25927",
     "referenceType": "preprint",
-    "resourceIds": [
-      "code-world-model-brain"
-    ],
+    "resourceIds": [],
     "roles": [
       "model",
       "runtime"
@@ -22882,9 +22908,7 @@
     "primaryRole": "runtime",
     "publication": "arXiv:2608.27168",
     "referenceType": "technical-report",
-    "resourceIds": [
-      "magpie-renderer"
-    ],
+    "resourceIds": [],
     "roles": [
       "runtime",
       "model"
@@ -23167,9 +23191,7 @@
     "primaryRole": "model",
     "publication": "arXiv:2609.02886",
     "referenceType": "preprint",
-    "resourceIds": [
-      "solarwm"
-    ],
+    "resourceIds": [],
     "roles": [
       "model",
       "runtime"
@@ -23348,9 +23370,7 @@
     "primaryRole": "model",
     "publication": "arXiv preprint 2609.10540v2, 2026-10-13",
     "referenceType": "preprint",
-    "resourceIds": [
-      "programmable-world-model"
-    ],
+    "resourceIds": [],
     "roles": [
       "model",
       "build",
@@ -23504,7 +23524,9 @@
     "primaryRole": "test",
     "publication": "arXiv:2609.21293",
     "referenceType": "preprint",
-    "resourceIds": [],
+    "resourceIds": [
+      "gameasg-bench"
+    ],
     "roles": [
       "test",
       "build"
@@ -23662,9 +23684,7 @@
     "primaryRole": "model",
     "publication": "arXiv:2609.26458",
     "referenceType": "preprint",
-    "resourceIds": [
-      "coder-world-model"
-    ],
+    "resourceIds": [],
     "roles": [
       "model",
       "runtime"
@@ -23680,29 +23700,56 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
-      "codeStatus": "not-found",
-      "demos": [],
+      "checkedAt": "2026-12-03",
+      "codeStatus": "open-source",
+      "demos": [
+        {
+          "kind": "download",
+          "access": "public",
+          "url": "https://huggingface.co/datasets/Charly-chan/SWE-Game",
+          "label": "Downloadable benchmark tasks",
+          "note": "The authors provide task packages, reference projects, assets and recordings."
+        }
+      ],
       "evidence": [
         {
-          "label": "Original publication reviewed",
+          "label": "Original paper",
           "url": "https://arxiv.org/abs/2609.33678"
         },
         {
-          "label": "Survey authors’ official resource mapping",
-          "url": "https://github.com/Eurekaleo/awesome-ai-for-games/blob/main/data/official-resources.json"
+          "label": "Author implementation and setup",
+          "url": "https://github.com/Charly-chan/SWE-Game"
         },
         {
-          "label": "Unverified repository candidate",
-          "url": "https://github.com/Charly-chan/SWE-Game"
+          "label": "Repository license",
+          "url": "https://github.com/Charly-chan/SWE-Game/blob/main/LICENSE"
+        },
+        {
+          "label": "Task and reference data",
+          "url": "https://huggingface.co/datasets/Charly-chan/SWE-Game"
         }
       ],
       "notes": [
-        "A same-named catalogue repository was previously inspected but its association with this Godot paper was not established. It is intentionally excluded as an official implementation.",
-        "A repository mentioning this paper was found through paper metadata, but author ownership or an official project-to-code link was not established. It is not counted as official source code."
+        "v1.0.0 publishes 246 tasks for 41 games. The paper reports 247. The Linux runner uses Godot 4.5.1 and the porting tasks also require a licensed Unity installation."
       ],
-      "projects": [],
-      "repositories": [],
+      "projects": [
+        {
+          "label": "Task and reference data",
+          "url": "https://huggingface.co/datasets/Charly-chan/SWE-Game"
+        }
+      ],
+      "repositories": [
+        {
+          "kind": "benchmark",
+          "label": "Author repository",
+          "license": {
+            "name": "Apache-2.0",
+            "status": "open-source",
+            "url": "https://github.com/Charly-chan/SWE-Game/blob/main/LICENSE"
+          },
+          "url": "https://github.com/Charly-chan/SWE-Game"
+        }
+      ],
       "reviewStatus": "source-reviewed"
     },
     "arxivId": "2609.33678",
@@ -23722,7 +23769,9 @@
     "primaryRole": "test",
     "publication": "arXiv:2609.33678",
     "referenceType": "preprint",
-    "resourceIds": [],
+    "resourceIds": [
+      "swe-game"
+    ],
     "roles": [
       "test",
       "build"
@@ -24046,7 +24095,9 @@
     "primaryRole": "test",
     "publication": "arXiv:2609.39564",
     "referenceType": "preprint",
-    "resourceIds": [],
+    "resourceIds": [
+      "a2z-gamespec-bench"
+    ],
     "roles": [
       "test",
       "build"
@@ -24113,7 +24164,9 @@
     "primaryRole": "test",
     "publication": "arXiv:2610.02563",
     "referenceType": "preprint",
-    "resourceIds": [],
+    "resourceIds": [
+      "open-game-eval"
+    ],
     "roles": [
       "test",
       "build"
@@ -24706,7 +24759,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Conference paper cited as reference [3] in AI for Games in the Foundation Model Era. In Proceedings of the 39th Canadian Conference on Artificial Intelligence, volume 318 of Proceedings of Machine Learning Research, pages 89–102. PMLR, 2026.",
+    "description": "CA2 trains a game test agent to reach target functions using current game observations and the program’s call trace. The authors instrument environments with both state-based and image-based observations and compare coverage of those target functions with agents that do not receive code signals.",
     "id": "paper-ca2-code-aware-agent-for-automated-game-testing",
     "origins": [
       {
@@ -28957,21 +29010,45 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
-      "codeStatus": "unverified",
+      "checkedAt": "2026-12-03",
+      "codeStatus": "open-source",
       "demos": [],
       "evidence": [
         {
-          "label": "Official publication or source",
-          "url": "https://doi.org/10.1145/3795095.3805100"
+          "label": "Lab publication",
+          "url": "https://www.raillab.org/publication/nasir-2026-mortar/"
+        },
+        {
+          "label": "Author implementation",
+          "url": "https://github.com/umair-nasir14/Mortar"
+        },
+        {
+          "label": "Repository license",
+          "url": "https://github.com/umair-nasir14/Mortar/blob/HEAD/LICENSE"
         }
       ],
       "notes": [
-        "The publication page was blocked, unavailable or did not provide enough artifact information. Code availability remains unverified."
+        "The repository contains separate modules for mechanic generation, game assembly and play, with a Conda environment and model configuration."
       ],
-      "projects": [],
-      "repositories": [],
-      "reviewStatus": "unverified"
+      "projects": [
+        {
+          "label": "Lab publication",
+          "url": "https://www.raillab.org/publication/nasir-2026-mortar/"
+        }
+      ],
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "Author implementation",
+          "url": "https://github.com/umair-nasir14/Mortar",
+          "license": {
+            "name": "Apache-2.0",
+            "status": "open-source",
+            "url": "https://github.com/umair-nasir14/Mortar/blob/HEAD/LICENSE"
+          }
+        }
+      ],
+      "reviewStatus": "source-reviewed"
     },
     "authors": "Muhammad U. Nasir, Yuchen Li, Steven James, and Julian Togelius.",
     "citedSections": [
@@ -29009,7 +29086,9 @@
     "primaryRole": "design",
     "publication": "In Proceedings of the Genetic and Evolutionary Computation Conference, pages 310–318. ACM, 2026.",
     "referenceType": "conference-paper",
-    "resourceIds": [],
+    "resourceIds": [
+      "mortar"
+    ],
     "roles": [
       "design"
     ],
@@ -29580,7 +29659,9 @@
     "primaryRole": "design",
     "publication": "In Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment, volume 16, pages 95–101, 2020.",
     "referenceType": "conference-paper",
-    "resourceIds": [],
+    "resourceIds": [
+      "pcgrl"
+    ],
     "roles": [
       "design"
     ],
@@ -31336,7 +31417,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Conference paper cited as reference [285] in AI for Games in the Foundation Model Era. In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 43530–43552, 2026a.",
+    "description": "FairGamer tests for social biases in language-model NPCs during trading, cooperation and competition. Twelve tasks examine four attributes, including age and nationality. The authors compare seven models using a common bias metric.",
     "doi": "10.18653/v1/2026.acl-long.2015",
     "id": "paper-doi-10-18653-v1-2026-acl-long-2015",
     "origins": [
@@ -31821,7 +31902,7 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
+      "checkedAt": "2026-12-10",
       "codeStatus": "not-released",
       "demos": [],
       "evidence": [
@@ -31834,12 +31915,12 @@
           "url": "https://omnijarvis.github.io/"
         },
         {
-          "label": "Author repository / implementation",
+          "label": "Author repository contents checked",
           "url": "https://github.com/CraftJarvis/OmniJARVIS"
         }
       ],
       "notes": [
-        "The official code link currently leads to a README-only placeholder, without a runnable implementation. It does not qualify as released source code."
+        "The author’s code link opens a repository containing only a README. The project site presents research examples, and its dataset link is marked as forthcoming."
       ],
       "projects": [
         {
@@ -31849,7 +31930,7 @@
       ],
       "repositories": [
         {
-          "kind": "partial",
+          "kind": "materials",
           "label": "Release placeholder",
           "license": {
             "name": "License not established",
@@ -31872,7 +31953,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Conference paper cited as reference [346] in AI for Games in the Foundation Model Era. In Advances in Neural Information Processing Systems, volume 37, 2024b.",
+    "description": "OmniJARVIS turns short Minecraft behavior trajectories into discrete tokens that share a vocabulary with text and visual inputs. A transformer combines instructions, observations and memory to choose those behavior tokens, and a learned controller decodes them into game actions.",
     "doi": "10.52202/079017-2331",
     "id": "paper-doi-10-52202-079017-2331",
     "origins": [
@@ -32096,7 +32177,9 @@
     "primaryRole": "build",
     "publication": "Official project repository, 2026. Commit a433475. Accessed 7 September 2026.",
     "referenceType": "repository",
-    "resourceIds": [],
+    "resourceIds": [
+      "gamecraft-bench"
+    ],
     "roles": [
       "build"
     ],
@@ -32110,17 +32193,9 @@
   },
   {
     "access": {
-      "checkedAt": "2026-10-20",
+      "checkedAt": "2026-12-10",
       "codeStatus": "open-source",
-      "demos": [
-        {
-          "access": "setup",
-          "kind": "local",
-          "label": "Documented local run",
-          "note": "Local benchmark setup requires Godot and a supported coding-agent CLI or provider credentials. The project page is a benchmark/leaderboard, not an interactive agent service.",
-          "url": "https://github.com/waynchi/gamedevbench#readme"
-        }
-      ],
+      "demos": [],
       "evidence": [
         {
           "label": "Official publication or source",
@@ -32136,7 +32211,7 @@
         }
       ],
       "notes": [
-        "Local benchmark setup requires Godot and a supported coding-agent CLI or provider credentials. The project page is a benchmark/leaderboard, not an interactive agent service."
+        "This record points to the leaderboard CSV at commit 3a80dfd. The live project page can include newer results. The repository documents local benchmark setup with Godot 4.4.1 and supported coding-agent or model access."
       ],
       "projects": [
         {
@@ -32174,7 +32249,7 @@
       }
     ],
     "classification": "Editorial roles and topics follow the survey’s cited sections and system index. These are navigation categories, not independently verified capability claims.",
-    "description": "Repository cited as reference [104] in AI for Games in the Foundation Model Era. Official project repository, 2026. Official leaderboard, commit 3a80dfd. Accessed 7 September 2026.",
+    "description": "A pinned snapshot of the GameDevBench leaderboard. It records how evaluated coding agents scored on the benchmark’s Godot tasks. The linked repository contains task projects, evaluation commands and instructions for comparable local runs.",
     "id": "paper-gamedevbench-official-repository-and-results",
     "origins": [
       {
@@ -34043,9 +34118,7 @@
     "primaryRole": "runtime",
     "publication": "Author technical report",
     "referenceType": "technical-report",
-    "resourceIds": [
-      "solarrenderer"
-    ],
+    "resourceIds": [],
     "roles": [
       "runtime",
       "model"
@@ -34590,7 +34663,9 @@
     "url": "https://arxiv.org/abs/2610.35980",
     "arxivId": "2610.35980",
     "pdfUrl": "https://arxiv.org/pdf/2610.35980",
-    "resourceIds": [],
+    "resourceIds": [
+      "unitybench-mini3d"
+    ],
     "origins": [
       {
         "label": "Survey reading list",
@@ -34600,34 +34675,29 @@
     "citedSections": [],
     "classification": "Indexed from the 2026 AI for Games survey and the ACM CSUR game-agent reading list; roles and topics index this paper into GameMap's seven research areas.",
     "access": {
-      "codeStatus": "source-available",
-      "repositories": [
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
         {
-          "label": "Code linked by the survey",
-          "url": "https://github.com/Unity-China/UnityBench-Mini3D",
-          "kind": "implementation",
-          "license": {
-            "status": "unspecified",
-            "name": "License not established"
-          }
+          "label": "Author challenge gallery",
+          "url": "https://github.com/Unity-China/UnityBench-Mini3D"
         }
       ],
-      "projects": [],
       "demos": [],
-      "reviewStatus": "unverified",
-      "checkedAt": "2026-11-21",
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-03",
       "evidence": [
         {
-          "label": "arXiv record",
+          "label": "Paper",
           "url": "https://arxiv.org/abs/2610.35980"
         },
         {
-          "label": "Survey reading list",
-          "url": "https://github.com/git-disl/awesome-LLM-game-agent-papers/blob/main/README.md"
+          "label": "Challenge materials and release roadmap",
+          "url": "https://github.com/Unity-China/UnityBench-Mini3D#release-roadmap"
         }
       ],
       "notes": [
-        "Indexed from a 2025-2026 game-AI survey reading list; the paper itself was not independently reviewed here."
+        "The public repository presents briefs and reference images for 77 tasks. Unity project files and the evaluation framework are listed as forthcoming."
       ]
     }
   },
@@ -46573,7 +46643,9 @@
     "url": "https://arxiv.org/abs/2610.26098",
     "arxivId": "2610.26098",
     "pdfUrl": "https://arxiv.org/pdf/2610.26098v2",
-    "resourceIds": [],
+    "resourceIds": [
+      "cegame-bench"
+    ],
     "origins": [
       {
         "label": "Survey reading list",
@@ -47314,7 +47386,9 @@
     "url": "https://arxiv.org/abs/2606.24893",
     "arxivId": "2606.24893",
     "pdfUrl": "https://arxiv.org/pdf/2606.24893v3",
-    "resourceIds": [],
+    "resourceIds": [
+      "agentodyssey"
+    ],
     "origins": [
       {
         "label": "Survey reading list",
@@ -47356,7 +47430,7 @@
         },
         {
           "label": "Documentation",
-          "url": "https://agentodyssey.github.io/docs/"
+          "url": "https://agentodyssey.github.io/docs"
         },
         {
           "label": "Python package",
@@ -64779,7 +64853,9 @@
     "url": "https://arxiv.org/abs/2611.26624v1",
     "arxivId": "2611.26624",
     "pdfUrl": "https://arxiv.org/pdf/2611.26624v1",
-    "resourceIds": [],
+    "resourceIds": [
+      "playcraft"
+    ],
     "origins": [
       {
         "label": "arXiv November 2026 listing",
@@ -68171,7 +68247,9 @@
     "url": "https://arxiv.org/abs/2610.33106",
     "arxivId": "2610.33106",
     "pdfUrl": "https://arxiv.org/pdf/2610.33106",
-    "resourceIds": [],
+    "resourceIds": [
+      "vibegame"
+    ],
     "origins": [
       {
         "label": "Primary publication record",
@@ -68889,7 +68967,9 @@
     "url": "https://doi.org/10.1109/CoG67430.2026.11778816",
     "arxivId": "2608.17947",
     "pdfUrl": "https://arxiv.org/pdf/2608.17947v1",
-    "resourceIds": [],
+    "resourceIds": [
+      "procedural-content-metageneration"
+    ],
     "origins": [
       {
         "label": "Version of record",
@@ -68911,8 +68991,18 @@
       }
     ],
     "access": {
-      "codeStatus": "not-found",
-      "repositories": [],
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "partial",
+          "label": "Four example generators, solvers and execution tracer",
+          "url": "https://github.com/matt-quant-heads-io/procedural-content-metageneration/tree/main/generators",
+          "license": {
+            "name": "License not established",
+            "status": "unspecified"
+          }
+        }
+      ],
       "projects": [
         {
           "label": "Author project and worked examples",
@@ -68921,7 +69011,7 @@
       ],
       "demos": [],
       "reviewStatus": "source-reviewed",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-03",
       "evidence": [
         {
           "label": "Publisher metadata registered with Crossref",
@@ -68938,10 +69028,14 @@
         {
           "label": "Author project and example generators",
           "url": "https://matt-quant-heads-io.github.io/procedural-content-metageneration/"
+        },
+        {
+          "label": "Published example programs",
+          "url": "https://github.com/matt-quant-heads-io/procedural-content-metageneration/tree/main/generators"
         }
       ],
       "notes": [
-        "Fitness is defined by the study’s game-specific objectives. The authors show individual generators and outputs on the project page. A public release of the full search and experiment pipeline was not found in the checked sources."
+        "The author repository contains Python examples for Sokoban, Zelda, Lode Runner and Dangerous Dave, with solvers and an execution tracer. The public project materials reviewed do not include the full evolutionary search pipeline."
       ]
     }
   },
@@ -68967,7 +69061,9 @@
       "Quality diversity"
     ],
     "url": "https://doi.org/10.1109/CoG67430.2026.11778650",
-    "resourceIds": [],
+    "resourceIds": [
+      "rulesweeper"
+    ],
     "origins": [
       {
         "label": "Version of record",
@@ -70164,6 +70260,1153 @@
       "notes": [
         "The repository distributes the tokenizer. The checked source does not establish release of the full trained generator, training method implementation or weights.",
         "The code expects seam-split geometry and represents UV islands using connected face components. Its source license does not establish rights to training data or generated assets. No tokenizer execution, model inference or engine import was performed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-01413",
+    "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+    "description": "Evaluates three stages of AI game production: building a playable white-box prototype, generating individual assets, and playtesting and refining the integrated game. The experiments show that strong standalone assets can still be difficult to integrate.",
+    "authors": "Yifan Yang, Bohan Zeng, Kaixin Zhu, Tianqi Xiao, Yuanyi Yan, Jinhang Liu, Dongge Yu, Zhou Liu, Chengyu Shen, Zeli Su, Mingkun Chang, Daili Hua, Zihao Wu, Yifan Dai, Yuran Wang, Chengzhuo Tong, Hao Liang, Xiaochen Ma, Ruichuan An, Sheng Zhang, Zhen Hao Wong, Mingrui Chen, Yang Shi, Hongcheng Gao, Heng Chang, jinhaozhang, Tianyi Bai, Zeno Zeng, Penghao Zhao, Yuanbo Peng, Key Zhang, Qihui Zhao, and Wentao Zhang",
+    "year": 2026,
+    "publication": "arXiv preprint 2612.01413v2, 2026-12-02",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Game generation",
+      "Asset generation",
+      "Automated playtesting"
+    ],
+    "url": "https://arxiv.org/abs/2612.01413",
+    "arxivId": "2612.01413",
+    "pdfUrl": "https://arxiv.org/pdf/2612.01413v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2612.01413"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Production stages and evaluation",
+        "url": "https://arxiv.org/html/2612.01413v2#S3"
+      }
+    ],
+    "classification": "Game-production benchmark with separate prototype, asset and integrated refinement stages.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Companion GameFactory-3A framework",
+          "url": "https://github.com/OpenDCAI/GameFactory-3A",
+          "kind": "partial",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/OpenDCAI/GameFactory-3A/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2612.01413"
+        },
+        {
+          "label": "Versioned manuscript and linked code",
+          "url": "https://arxiv.org/html/2612.01413v2"
+        },
+        {
+          "label": "Companion GameFactory-3A framework",
+          "url": "https://github.com/OpenDCAI/GameFactory-3A"
+        }
+      ],
+      "notes": [
+        "The Apache-licensed repository contains the companion generation framework. The availability of the complete benchmark tasks and evaluator was not verified. Engine, asset and model licenses are separate."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-05164",
+    "title": "GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games",
+    "description": "Tests multimodal agents on 130 tasks across nine modern games, including Portal, Slay the Spire, Terraria and osu!mania. Its GameStationHarness tracks progress over extended keyboard-and-mouse interaction and lets researchers compare tool and observation choices.",
+    "authors": "Xiaoran Shang, Zhenyu Wu, Zonglin Li, Tianyao Cai, Qizhi Pei, Jinjie Gu, Feng Zhao, and Lijun Wu",
+    "year": 2026,
+    "publication": "arXiv preprint 2612.05164v1, 2026-12-03",
+    "referenceType": "preprint",
+    "primaryRole": "play",
+    "roles": [
+      "play",
+      "test"
+    ],
+    "topics": [
+      "Game-playing agents",
+      "Long-horizon evaluation",
+      "Multimodal interaction"
+    ],
+    "url": "https://arxiv.org/abs/2612.05164",
+    "arxivId": "2612.05164",
+    "pdfUrl": "https://arxiv.org/pdf/2612.05164v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2612.05164"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Benchmark tasks and evaluation",
+        "url": "https://arxiv.org/html/2612.05164v1#S3"
+      },
+      {
+        "label": "GameStationHarness",
+        "url": "https://arxiv.org/html/2612.05164v1#S4"
+      }
+    ],
+    "classification": "Game-playing benchmark with native game adapters and separate task progress and completion measures.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "GameStation adapters, tasks and evaluators",
+          "url": "https://github.com/xrose3159/GameStation",
+          "kind": "benchmark",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/xrose3159/GameStation/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "GameStation project, task catalog and replay viewer",
+          "url": "https://xrose3159.github.io/GameStation/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2612.05164"
+        },
+        {
+          "label": "GameStation project, task catalog and replay viewer",
+          "url": "https://xrose3159.github.io/GameStation/"
+        },
+        {
+          "label": "GameStation adapters, tasks and evaluators",
+          "url": "https://github.com/xrose3159/GameStation"
+        }
+      ],
+      "notes": [
+        "Commercial game installations must be supplied by users. The packaged runner interfaces and the Codex-based harness configuration reported in the paper differ. The project replay viewer displays recorded runs."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-10323",
+    "title": "UniGameBench: Unified Benchmark for Diverse Game Generation with Fine-Grained Vision-Grounded Verification",
+    "description": "Defines 100 game-generation tasks across 18 genres and seven implementation technologies. One agent gathers time-stamped gameplay evidence, and a separate reviewer checks observable mechanics at 2,198 checkpoints.",
+    "authors": "Qixiang Yin, Huanjin Yao, Cai Yuchen, Defan Xue, Jianghao Chen, Ziyi Wang, Fei Su, and Zhicheng Zhao",
+    "year": 2026,
+    "publication": "arXiv preprint 2612.10323v1, 2026-12-07",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Game generation",
+      "Functional verification",
+      "Automated playtesting"
+    ],
+    "url": "https://arxiv.org/abs/2612.10323",
+    "arxivId": "2612.10323",
+    "pdfUrl": "https://arxiv.org/pdf/2612.10323v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2612.10323"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Benchmark construction and grounding",
+        "url": "https://arxiv.org/html/2612.10323v1#S3"
+      }
+    ],
+    "classification": "A work-in-progress game generation evaluation protocol with separate play and verification agents.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2612.10323"
+        },
+        {
+          "label": "Technical report with task inventory and worked example",
+          "url": "https://arxiv.org/html/2612.10323v1"
+        }
+      ],
+      "notes": [
+        "The public report includes the task inventory and a worked evaluation example. An executable benchmark implementation remains unverified."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-35062",
+    "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+    "description": "Zoooo-WM simulates characters whose memories, goals and relationships accumulate over time. It selects stories from that social history and uses coding agents to generate playable scenes with direct controls and language-driven interventions.",
+    "authors": "Zoooo Team: Zeyu Zhang, Xianghao Kong, Songlin Yang, Longji Huang, Mingchen Li, Xuyi Yang, Hohin Kwan, Shiqin Hou, Yudi Xie, Siyu Huang, Xuhuan Shen, Eddy Chen, Lvmin Zhang, and Anyi Rao",
+    "year": 2026,
+    "publication": "arXiv preprint 2611.35062v1, 2026-11-25",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime",
+      "design"
+    ],
+    "topics": [
+      "Social world models",
+      "Emergent narrative",
+      "Multi-agent simulation"
+    ],
+    "url": "https://arxiv.org/abs/2611.35062",
+    "arxivId": "2611.35062",
+    "pdfUrl": "https://arxiv.org/pdf/2611.35062v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2611.35062"
+      }
+    ],
+    "citedSections": [],
+    "classification": "A research prototype combining persistent social simulation, emergent narratives and playable scene generation.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Zoooo-WM project and demonstration recordings",
+          "url": "https://research.zoooo.ai/Zoooo-WM"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2611.35062"
+        },
+        {
+          "label": "Technical report",
+          "url": "https://arxiv.org/html/2611.35062v1"
+        },
+        {
+          "label": "Zoooo-WM project and demonstration recordings",
+          "url": "https://research.zoooo.ai/Zoooo-WM"
+        }
+      ],
+      "notes": [
+        "The authors show research examples and videos. Public code, checkpoints and an independently accessible playable build remain unverified."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-38800",
+    "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+    "description": "Uses 1,001 game references across 15 primary genres to evaluate generated games against the experience of playing the original. Human testers record their inputs and gameplay, then rate how closely playable outputs match the reference. The study also compares automated reviewers and repeated generation with player feedback.",
+    "authors": "Pengfei Zhou, Yixing Ma, Weidong Tang, Hexin Wang, Shuo Liang, Yi Zhang, Ruizhi Qiu, Meng Luo, Yanlin Li, Hongzhan Lin, Bowen Li, Jiancheng Pan, Zhongjie Lao, Qinglong Cao, Zhengfeiyang Zhang, Haoyuan Chen, Bin Xu, Yingxuan Ren, Xiaoda Yang, Yuhui Xie, Jianye Pang, Siyao Wang, Chongbin Yu, Siyuan Ma, Jiachen Luo, Jiaqi Lang, Run Liu, Longtao Wu, Shusheng Li, Zeyu Yan, Da Peng, Xiao Cui, Zhaokai Wang, Mingyang Wang, Suhan Duan, Anqi Li, Jiangming Wang, Yixu Huang, Lekang Jiang, Yaxi Qu, Wentong Zhao, Chunlin Liu, Mo Zhang, Shengrui Han, Xinfeng Yang, Ruilin Tang, Zhenglin Wan, Yeying Jin, Kaipeng Zhang, Wangbo Zhao, and Yang You",
+    "year": 2026,
+    "publication": "arXiv preprint 2611.38800v1, 2026-11-28",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "3D game generation",
+      "Human playtesting",
+      "Game evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2611.38800",
+    "arxivId": "2611.38800",
+    "pdfUrl": "https://arxiv.org/pdf/2611.38800v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2611.38800"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Reference-based evaluation of short playable generated recreations, including human and automated review.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "AAAWorld benchmark and release links",
+          "url": "https://bench.cardinal-agi.com/aaaworld/"
+        }
+      ],
+      "demos": [
+        {
+          "label": "Blind Play Arena",
+          "url": "https://bench.cardinal-agi.com/aaaworld/arena/",
+          "kind": "interactive",
+          "access": "public",
+          "note": "Loads two model-generated versions of the same game for timed blind comparison and voting."
+        }
+      ],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2611.38800"
+        },
+        {
+          "label": "Linked ModelScope collection for released tasks and reviewer weights",
+          "url": "https://modelscope.cn/collections/InfRec-Cardinal/AAAWorld"
+        },
+        {
+          "label": "AAAWorld benchmark and release links",
+          "url": "https://bench.cardinal-agi.com/aaaworld/"
+        }
+      ],
+      "notes": [
+        "The project provides a browser comparison arena and links to a public task and reviewer-weight collection. The complete benchmark evaluation implementation remains unverified."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-36517",
+    "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+    "description": "Separates fast game control from scene interpretation and long-term planning in a vision-language agent. The authors report a 20-hour Grand Theft Auto V main-story run and release Grand Theft Auto VI preview gameplay trajectories.",
+    "authors": "Jiahao Lu, Shicheng Fang, Jiajun Chen, Chuanyuan Tan, Chunbiao Feng, JingJing Gong, Yining Zheng, Yuxin Wang, and Xipeng Qiu",
+    "year": 2026,
+    "publication": "arXiv preprint 2611.36517v2, 2026-11-30",
+    "referenceType": "preprint",
+    "primaryRole": "play",
+    "roles": [
+      "play",
+      "test"
+    ],
+    "topics": [
+      "Game-playing agents",
+      "Real-time control",
+      "Open-world games"
+    ],
+    "url": "https://arxiv.org/abs/2611.36517",
+    "arxivId": "2611.36517",
+    "pdfUrl": "https://arxiv.org/pdf/2611.36517v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2611.36517"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Real-time game-agent framework evaluated in commercial open-world titles.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Inference infrastructure and agent harness",
+          "url": "https://github.com/OpenMOSS/MOSS-ZETA",
+          "kind": "partial",
+          "license": {
+            "status": "unspecified",
+            "name": "License unverified"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "OpenMOSS ZETA project and videos",
+          "url": "https://openmoss.ai/MOSS-ZETA/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2611.36517"
+        },
+        {
+          "label": "Versioned manuscript with code and data links",
+          "url": "https://arxiv.org/html/2611.36517v2"
+        },
+        {
+          "label": "GTA VI preview trajectories",
+          "url": "https://huggingface.co/datasets/OpenMOSS-Team/GTAVI-preview"
+        },
+        {
+          "label": "OpenMOSS ZETA project and videos",
+          "url": "https://openmoss.ai/MOSS-ZETA/"
+        },
+        {
+          "label": "Inference infrastructure and agent harness",
+          "url": "https://github.com/OpenMOSS/MOSS-ZETA"
+        }
+      ],
+      "notes": [
+        "The repository exposes the agent framework. The manuscript deferred release of model weights; a full-weight release remains unverified."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-tg-2026-3733302",
+    "title": "LLM-Based NPCs in Video Games: A Systematic Mapping Study",
+    "description": "Screens 377 academic publications and analyzes 42 studies of LLM-based game characters, including memory, grounding in game state, response delays, and reproducibility. Its findings inform component and evaluation choices for runtime NPCs.",
+    "authors": "Dilan Mian, Jeremy Bradbury, Yann-Gaël Guéhéneuc, Fabio Petrillo, and Cristiano Politowski",
+    "year": 2026,
+    "publication": "IEEE Transactions on Games, Early Access (2026)",
+    "referenceType": "journal-paper",
+    "primaryRole": "foundation",
+    "roles": [
+      "foundation",
+      "runtime"
+    ],
+    "topics": [
+      "LLM-powered NPCs",
+      "Systematic mapping",
+      "Latency and reproducibility"
+    ],
+    "url": "https://ieeexplore.ieee.org/abstract/document/11704098/",
+    "arxivId": "2611.05427",
+    "doi": "10.1109/TG.2026.3733302",
+    "pdfUrl": "https://arxiv.org/pdf/2611.05427v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Publisher record",
+        "url": "https://ieeexplore.ieee.org/abstract/document/11704098/"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Published mapping study on game NPC architecture, evaluation and deployment constraints.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Publisher record",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11704098/"
+        },
+        {
+          "label": "Open accepted manuscript",
+          "url": "https://arxiv.org/abs/2611.05427"
+        },
+        {
+          "label": "Institutional publication record",
+          "url": "https://pure.etsmtl.ca/en/publications/llm-based-npcs-in-video-games-a-systematic-mapping-study/"
+        }
+      ],
+      "notes": [
+        "The paper maps prior research. A new runtime NPC implementation is outside its scope."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-3756-artsci-25-12-1",
+    "title": "Lottery and Sprint Arcade: Enabling Player-Driven Game Editing with Generative AI",
+    "description": "Lets players use spoken requests to edit a Space Invaders-style game while playing. An LLM translates requests into structured updates to around 100 settings, including mechanics, visuals and sound. The user study compares how different edits affect usability and enjoyment.",
+    "authors": "Maya Grace Torii, Takahito Murakami, and Yoichi Ochiai",
+    "year": 2026,
+    "publication": "The Journal of the Society for Art and Science 25(2), 12_1–12_14 (30 June 2026)",
+    "referenceType": "journal-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "runtime"
+    ],
+    "topics": [
+      "Human–AI co-creation",
+      "Live game editing",
+      "Voice interfaces"
+    ],
+    "url": "https://www.jstage.jst.go.jp/article/artsci/25/2/25_57/_article/-char/en",
+    "arxivId": "2607.10711",
+    "doi": "10.3756/artsci.25.12_1",
+    "pdfUrl": "https://arxiv.org/pdf/2607.10711v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Publisher record",
+        "url": "https://www.jstage.jst.go.jp/article/artsci/25/2/25_57/_article/-char/en"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Published user study of runtime editing and structured LLM control in an arcade game.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Publisher record",
+          "url": "https://www.jstage.jst.go.jp/article/artsci/25/2/25_57/_article/-char/en"
+        },
+        {
+          "label": "Open manuscript",
+          "url": "https://arxiv.org/abs/2607.10711"
+        }
+      ],
+      "notes": [
+        "The manuscript reports a research prototype and play study. Source or a publicly runnable version remains unverified."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-cog67430-2026-11778706",
+    "title": "PCG.ME: Procedural Content Generation with Multiple Experts",
+    "description": "Combines optimization, reinforcement learning and LLM generation in one design tool for Super Mario Bros. levels and General Video Game AI-style games. The platform supports generating, editing, playtesting and exporting content in a common text-based format.",
+    "authors": "Yunlong Zhao, Yi Yuan, Qingquan Zhang, Ziqi Wang, Jian Yang, Bo Yuan, Jichen Zhu, Georgios N. Yannakakis, and Jialin Liu",
+    "year": 2026,
+    "publication": "2026 IEEE Conference on Games (CoG), September 2026",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "build"
+    ],
+    "topics": [
+      "Procedural content generation",
+      "Level editors",
+      "Human–AI co-creation"
+    ],
+    "url": "https://ieeexplore.ieee.org/document/11778706/",
+    "doi": "10.1109/CoG67430.2026.11778706",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Publisher record",
+        "url": "https://ieeexplore.ieee.org/document/11778706/"
+      }
+    ],
+    "citedSections": [],
+    "classification": "IEEE CoG paper about a mixed-initiative creation tool unifying multiple procedural generation methods.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "University technology-transfer page",
+          "url": "https://www.ln.edu.hk/orkt/technology-transfer/technology-licensing/ai-x/pcg-me"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Publisher record",
+          "url": "https://ieeexplore.ieee.org/document/11778706/"
+        },
+        {
+          "label": "Author institution’s proceedings record and abstract",
+          "url": "https://scholars.ln.edu.hk/en/publications/pcgme-procedural-content-generation-with-multiple-experts/"
+        },
+        {
+          "label": "University technology-transfer page",
+          "url": "https://www.ln.edu.hk/orkt/technology-transfer/technology-licensing/ai-x/pcg-me"
+        }
+      ],
+      "notes": [
+        "The university’s technology-transfer page directs licensing inquiries to its office. Public source and playable access remain unverified."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-07628",
+    "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+    "description": "Tests whether a Pokémon Emerald video world model remembers earlier choices and triggers later story events accordingly. PokéLogic checks game-state consistency, while a training method that preserves state across full playthroughs improves both partner recall and history-dependent event accuracy.",
+    "authors": "Minhyuk Hwang, Joonghyuk Shin, and Jaesik Park",
+    "year": 2026,
+    "publication": "arXiv preprint 2612.07628v1, 2026-12-04",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Video world models",
+      "Game-state persistence",
+      "Role-playing games"
+    ],
+    "url": "https://arxiv.org/abs/2612.07628",
+    "arxivId": "2612.07628",
+    "pdfUrl": "https://arxiv.org/pdf/2612.07628v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2612.07628"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Long-context video world model and state-grounded evaluation for a role-playing game.",
+    "access": {
+      "codeStatus": "restricted",
+      "repositories": [
+        {
+          "label": "PokéWorld training, gameplay and evaluation code",
+          "url": "https://github.com/SNU-VGILab/pokeworld",
+          "kind": "implementation",
+          "license": {
+            "status": "restricted",
+            "name": "PokéWorld Research License",
+            "url": "https://github.com/SNU-VGILab/pokeworld/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "PokéWorld project and recorded play examples",
+          "url": "https://sisyphm.com/pokeworld-page/"
+        }
+      ],
+      "demos": [
+        {
+          "label": "Local keyboard-controlled play setup",
+          "url": "https://github.com/SNU-VGILab/pokeworld#play",
+          "kind": "local",
+          "access": "setup",
+          "note": "Requires a compatible local environment, the research-use checkpoint and data reconstructed from a user-provided copy of Pokémon Emerald."
+        }
+      ],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2612.07628"
+        },
+        {
+          "label": "Research-use checkpoints",
+          "url": "https://huggingface.co/sisyphm/pokeworld"
+        },
+        {
+          "label": "Input and state recordings",
+          "url": "https://huggingface.co/datasets/sisyphm/pokeworld-recordings"
+        },
+        {
+          "label": "PokéWorld project and recorded play examples",
+          "url": "https://sisyphm.com/pokeworld-page/"
+        },
+        {
+          "label": "PokéWorld training, gameplay and evaluation code",
+          "url": "https://github.com/SNU-VGILab/pokeworld"
+        }
+      ],
+      "notes": [
+        "The code, weights and recordings are licensed for non-commercial research and education. The release contains neither game ROMs nor rendered game frames."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-08539",
+    "title": "GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement",
+    "description": "Evaluates how well multimodal agents infer game mechanics from interaction and construct offline playable versions. Its 32 tasks span web technologies, Three.js and Godot. The benchmark scores internal game rules and rendered behavior separately.",
+    "authors": "Hongmin Zhan, Fanrui Zhang, Guoxin Wang, Yunwei Jiang, Sizhuo Zhou, Tianqi You, Jiawei Liu, Zheng-Jun Zha, and Kaipeng Zhang",
+    "year": 2026,
+    "publication": "arXiv preprint 2612.08539v1, 2026-12-05",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Game mechanics",
+      "Behavioral verification",
+      "Game reconstruction"
+    ],
+    "url": "https://arxiv.org/abs/2612.08539",
+    "arxivId": "2612.08539",
+    "pdfUrl": "https://arxiv.org/pdf/2612.08539v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2612.08539"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Game reconstruction evaluation with separate logic and presentation criteria.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "GameRecon release tracker and comparison recordings",
+          "url": "https://github.com/learnmorezhan/GameRecon"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2612.08539"
+        },
+        {
+          "label": "Full manuscript and author-linked release tracker",
+          "url": "https://arxiv.org/html/2612.08539v1"
+        },
+        {
+          "label": "GameRecon release tracker and comparison recordings",
+          "url": "https://github.com/learnmorezhan/GameRecon"
+        }
+      ],
+      "notes": [
+        "The authors’ release tracker marks the benchmark harness, task packages and ReconEvolve-rsi implementation as forthcoming. The available comparisons are recordings."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-00725",
+    "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+    "description": "Tests multimodal agents in 94 first-person puzzle rooms. It varies exploration scope separately from puzzle complexity to diagnose failures in finding clues, reasoning about them and completing multistage physical interactions.",
+    "authors": "Ran Chen, Haodong Wang, and Haojian Huang",
+    "year": 2026,
+    "publication": "arXiv preprint 2612.00725v1, 2026-12-01",
+    "referenceType": "preprint",
+    "primaryRole": "play",
+    "roles": [
+      "play",
+      "test"
+    ],
+    "topics": [
+      "Puzzle games",
+      "Multimodal interaction",
+      "Long-horizon evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2612.00725",
+    "arxivId": "2612.00725",
+    "pdfUrl": "https://arxiv.org/pdf/2612.00725v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2612.00725"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Runnable 3D escape-room evaluation separating exploration, reasoning and execution.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "PuzzleMixEscape simulator integration and evaluation",
+          "url": "https://github.com/r1234chen/PuzzleMixEscape",
+          "kind": "benchmark",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/r1234chen/PuzzleMixEscape/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2612.00725"
+        },
+        {
+          "label": "Author dataset and setup requirements",
+          "url": "https://huggingface.co/datasets/r1234chen/PuzzleMixEscape"
+        },
+        {
+          "label": "PuzzleMixEscape simulator integration and evaluation",
+          "url": "https://github.com/r1234chen/PuzzleMixEscape"
+        }
+      ],
+      "notes": [
+        "Local execution requires OmniGibson, Isaac Sim, a compatible NVIDIA RTX GPU and external assets. Some rooms require accepting the BEHAVIOR dataset terms."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-35782",
+    "title": "MaLiang: Painting Playable Game Worlds from Numbers",
+    "description": "Renders a game as video directly from a pixelwise integer map of the scene, characters and effects. Game rules edit that map, and a distilled diffusion model renders successive frames without first producing proxy footage.",
+    "authors": "Zhiyang Deng, Shushan Xu, and Yeying Jin",
+    "year": 2026,
+    "publication": "arXiv preprint 2611.35782v1, 2026-11-26",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime"
+    ],
+    "topics": [
+      "Playable video generation",
+      "Game rendering",
+      "State-conditioned diffusion"
+    ],
+    "url": "https://arxiv.org/abs/2611.35782",
+    "arxivId": "2611.35782",
+    "pdfUrl": "https://arxiv.org/pdf/2611.35782v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2611.35782"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Neural game renderer using explicit state maps as conditions for controllable video generation.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "MaLiang training, inference and evaluation",
+          "url": "https://github.com/YeyingLab/MaLiang",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/YeyingLab/MaLiang/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "MaLiang project and recorded demonstrations",
+          "url": "https://yeyinglab.github.io/MaLiang/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2611.35782"
+        },
+        {
+          "label": "MaLiang project and recorded demonstrations",
+          "url": "https://yeyinglab.github.io/MaLiang/"
+        },
+        {
+          "label": "MaLiang training, inference and evaluation",
+          "url": "https://github.com/YeyingLab/MaLiang"
+        }
+      ],
+      "notes": [
+        "The Apache-licensed code release covers training, distillation, inference and evaluation. The separately released checkpoints and training recordings are limited to research use."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2604-22847",
+    "title": "Dream-Cubed: Controllable Generative Modeling in Minecraft by Training on Billions of Cubes",
+    "description": "Trains diffusion models at Minecraft block resolution using a large voxel dataset of procedural terrain and player-authored maps. Designers can condition generation on biomes or existing blocks and use inpainting or outpainting to extend editable worlds.",
+    "authors": "Tim Merino, Sam Earle, Ryunosuke Iwai, Julian Togelius, and Edoardo Cetin",
+    "year": 2026,
+    "publication": "NeurIPS 2026 · arXiv preprint 2604.22847v1, 2026-04-22",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model",
+      "design"
+    ],
+    "topics": [
+      "Minecraft",
+      "3D level generation",
+      "Playable world generation"
+    ],
+    "url": "https://arxiv.org/abs/2604.22847",
+    "arxivId": "2604.22847",
+    "pdfUrl": "https://arxiv.org/pdf/2604.22847v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2604.22847"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Playable 3D content generation with native Minecraft blocks and interactive authoring workflows.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Dream-Cubed implementation, data preparation and generation",
+          "url": "https://github.com/SakanaAI/DreamCubed",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/SakanaAI/DreamCubed/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Sakana AI Dream-Cubed technical report and demonstrations",
+          "url": "https://pub.sakana.ai/dream-cubed/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2604.22847"
+        },
+        {
+          "label": "NeurIPS 2026 official program entry",
+          "url": "https://neurips.cc/virtual/2026/poster/139806"
+        },
+        {
+          "label": "Sakana AI release announcement",
+          "url": "https://sakana.ai/dream-cubed/"
+        },
+        {
+          "label": "Core pretrained models",
+          "url": "https://huggingface.co/dream-cubed/dream-cubed-models"
+        },
+        {
+          "label": "Sakana AI Dream-Cubed technical report and demonstrations",
+          "url": "https://pub.sakana.ai/dream-cubed/"
+        },
+        {
+          "label": "Dream-Cubed implementation, data preparation and generation",
+          "url": "https://github.com/SakanaAI/DreamCubed"
+        }
+      ],
+      "notes": [
+        "The released code, model variants and datasets have separate terms. Check the model or dataset card for the specific artifact being reused."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-03685",
+    "title": "LOLPlay: Benchmarking Real-Time Visual Agents in League of Legends",
+    "description": "Runs screenshot-based agents in 36 champion-specific League of Legends tasks. A separate evaluator reads the game’s Live Client Data API and uses 82 subgoal checks to track progress toward resource, combat, cooperation and map objectives.",
+    "authors": "Zhaojian Yu",
+    "year": 2026,
+    "publication": "arXiv preprint 2611.03685v2, 2026-11-11",
+    "referenceType": "preprint",
+    "primaryRole": "play",
+    "roles": [
+      "play",
+      "test"
+    ],
+    "topics": [
+      "MOBA games",
+      "Real-time control",
+      "Visual gameplay agents"
+    ],
+    "url": "https://arxiv.org/abs/2611.03685",
+    "arxivId": "2611.03685",
+    "pdfUrl": "https://arxiv.org/pdf/2611.03685v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2611.03685"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Native real-time MOBA game benchmark with executable subgoals and configurable agent backends.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "LOLPlay tasks, runtime and evaluation code",
+          "url": "https://github.com/answers111/LOLPlay",
+          "kind": "benchmark",
+          "license": {
+            "status": "unspecified",
+            "name": "License unverified"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "LOLPlay task catalog, videos and results",
+          "url": "https://answers111.github.io/LOL-Play-homepage/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2611.03685"
+        },
+        {
+          "label": "Versioned manuscript and repository citation",
+          "url": "https://arxiv.org/html/2611.03685v2"
+        },
+        {
+          "label": "LOLPlay task catalog, videos and results",
+          "url": "https://answers111.github.io/LOL-Play-homepage/"
+        },
+        {
+          "label": "LOLPlay tasks, runtime and evaluation code",
+          "url": "https://github.com/answers111/LOLPlay"
+        }
+      ],
+      "notes": [
+        "The runner targets Windows and requires a signed-in League of Legends client, the relevant champions and bots, and a compatible model endpoint. A repository license remains unverified."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1145-3772318-3790869",
+    "title": "A Potential Teammate?: Understanding How Indie Game Developers Approach Generative AI's Involvement in Their Small-Scale Creative Teamwork",
+    "description": "Interviews 15 independent game developers about where generative AI fits into creative teamwork. The interviews identify barriers to assigning AI the role of a teammate, including shared creative context, initiative and accountability.",
+    "authors": "Ruchi Panchanadikar and Guo Freeman",
+    "year": 2026,
+    "publication": "ACM CHI 2026, 13–17 April 2026",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "build"
+    ],
+    "topics": [
+      "Indie game development",
+      "Human–AI collaboration",
+      "Production workflows"
+    ],
+    "url": "https://doi.org/10.1145/3772318.3790869",
+    "doi": "10.1145/3772318.3790869",
+    "pdfUrl": "https://guof.people.clemson.edu/papers/chi26indie.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Publisher record",
+        "url": "https://doi.org/10.1145/3772318.3790869"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Qualitative study of how small game development teams assign creative and technical work.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "Publisher record",
+          "url": "https://doi.org/10.1145/3772318.3790869"
+        },
+        {
+          "label": "Author-hosted proceedings paper",
+          "url": "https://guof.people.clemson.edu/papers/chi26indie.pdf"
+        }
+      ],
+      "notes": [
+        "The findings draw on qualitative interviews and describe participants’ experiences and expectations."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1145-3831347",
+    "title": "Player Perceptions of Generative AI in Games: A Steam Review Analysis",
+    "description": "Studies 508,192 English-language Steam reviews and qualitatively analyzes 600 to understand how players respond to disclosed generative AI use in games. Players frequently interpreted the use of AI as a signal of lower developer investment.",
+    "authors": "Mahsa Bazzaz and Seth Cooper",
+    "year": 2026,
+    "publication": "Proceedings of the ACM on Human-Computer Interaction 10(7), CHI PLAY (November 2026)",
+    "referenceType": "journal-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "foundation"
+    ],
+    "topics": [
+      "Player experience",
+      "Steam reviews",
+      "Generative AI disclosure"
+    ],
+    "url": "https://arxiv.org/abs/2608.11539",
+    "arxivId": "2608.11539",
+    "doi": "10.1145/3831347",
+    "pdfUrl": "https://arxiv.org/pdf/2608.11539v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2608.11539"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Player reception study for teams evaluating how generative AI use and disclosure are perceived.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-10",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2608.11539"
+        },
+        {
+          "label": "ACM journal DOI",
+          "url": "https://doi.org/10.1145/3831347"
+        },
+        {
+          "label": "Conference video presentation by ACM SIGCHI",
+          "url": "https://www.youtube.com/watch?v=1NeafxIezeg"
+        }
+      ],
+      "notes": [
+        "Review scores describe associations in the sampled games. The paper’s thematic findings reflect a purposively analyzed subset of comments."
       ]
     }
   }

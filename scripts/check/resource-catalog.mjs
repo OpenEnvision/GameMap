@@ -1,4 +1,7 @@
 import assert from "node:assert/strict";
+import retiredCatalogResources from "../../website/content/retired-catalog-resources.json" with { type: "json" };
+import guideLibrary from "../../website/content/guide-library.json" with { type: "json" };
+import guideTaxonomy from "../../website/content/guide-taxonomy.json" with { type: "json" };
 import { loadContentRuntime } from "../lib/content.mjs";
 import {
   catalogSegmentRule,
@@ -35,6 +38,7 @@ assert.throws(
 );
 
 const records = validate(await loadCatalog());
+assert.ok(records.every(({ id }) => !retiredCatalogResources.includes(id)));
 const englishCatalog = renderAwesome(records, {
   source: "docs/reference/catalog.md",
 });
@@ -58,6 +62,30 @@ applyTranslatedHeadingIds(
   englishCatalog,
 );
 const byId = new Map(records.map((record) => [record.id, record]));
+const guides = records.filter(({ collection }) => collection === "learning");
+assert.equal(Object.keys(guideLibrary).length, guides.length);
+const formatsByEngine = new Map();
+for (const { id } of guides) {
+  const guide = guideLibrary[id];
+  assert.ok(guide, `${id} has no reviewed guide placement`);
+  assert.ok(Object.hasOwn(guideTaxonomy.engines, guide.engine), id);
+  assert.ok(Object.hasOwn(guideTaxonomy.formats, guide.format), id);
+  if (guide.format === "project") assert.ok(guide.projectUrl, id);
+  if (guide.projectUrl)
+    assert.equal(new URL(guide.projectUrl).protocol, "https:", id);
+  if (guide.format === "docs") assert.equal(guide.projectUrl, undefined, id);
+  const formats = formatsByEngine.get(guide.engine) ?? new Set();
+  formats.add(guide.format);
+  formatsByEngine.set(guide.engine, formats);
+}
+for (const engine of Object.keys(guideTaxonomy.engines)) {
+  if (engine === "cross-engine") continue;
+  assert.deepEqual(
+    formatsByEngine.get(engine),
+    new Set(Object.keys(guideTaxonomy.formats)),
+    `${engine} should offer documentation, tutorials and downloadable projects`,
+  );
+}
 const sample = records[0];
 assert.throws(
   () => validate([{ ...sample, collection: undefined }]),
@@ -80,11 +108,11 @@ assert.ok(!fastNoise.dimensions.includes("world"));
 // Build from source segments so this regression check never needs generated files.
 const runtime = await loadContentRuntime("/", {});
 assert.ok(!Object.hasOwn(runtime.runtimeTaxonomy.collections, "reference"));
-// Read genuine v1-shaped payloads through both supported source entry points.
+// Read v1-shaped payloads through both supported source entry points.
 const legacyFixtures = [
   ["codex", "agents", "agent", "tools"],
   ["gamegpt", "2d", "paper", "research"],
-  ["gameenginebench", "3d", "benchmark", "research"],
+  ["gavel", "3d", "benchmark", "research"],
   ["godot-demo-projects", "engines", "docs", "learning"],
   ["epic-developer-community", "engines", "community", "learning"],
 ].map(([id, category, type, expectedCollection]) => {
@@ -105,6 +133,21 @@ const retiredV2 = {
   id: "legacy-technical-reference",
   collection: "reference",
 };
+const oldCatalogPages = [
+  { ...historicalDocs, id: "convai", category: "runtime", collection: "tools" },
+  {
+    ...historicalDocs,
+    id: "playwright-mcp",
+    category: "testing",
+    collection: "tools",
+  },
+  {
+    ...historicalDocs,
+    id: "worldcoder",
+    category: "world",
+    collection: "research",
+  },
+];
 assert.ok(
   runtime.versionedContracts.resource[1].payload.safeParse(retiredV1).success,
 );
@@ -130,6 +173,14 @@ const snapshot = (
   fingerprint: "legacy-read-regression",
   body: { title: identifier, summary: identifier, payload, attachments },
 });
+const sampleRecording = runtime.sources.recordings[0];
+const oldDemo = {
+  ...sampleRecording.views[0],
+  id: "retired-world-model-preview",
+  recordingId: "retired-world-model-recording",
+  resourceId: "worldcoder",
+  originalUrl: sampleRecording.originalUrl,
+};
 const pathSnapshots = ["2d", "3d", "world"].map((track) =>
   snapshot(
     "path",
@@ -137,7 +188,10 @@ const pathSnapshots = ["2d", "3d", "world"].map((track) =>
     { id: track, ...runtime.tracks[track] },
     {
       editorial: runtime.sources.editorial[track],
-      showcase: { ...runtime.sources.showcaseByTrack[track], cases: [] },
+      showcase: {
+        ...runtime.sources.showcaseByTrack[track],
+        cases: track === "world" ? [oldDemo.id] : [],
+      },
     },
   ),
 );
@@ -145,17 +199,44 @@ const historicalGame = {
   ...runtime.sources.learningPaths.find(
     (item) => item.category === "community",
   ),
-  resourceIds: ["codex", retiredV1.id, retiredV2.id],
+  resourceIds: [
+    "codex",
+    retiredV1.id,
+    retiredV2.id,
+    ...oldCatalogPages.map(({ id }) => id),
+  ],
 };
+const historicalPaper = {
+  ...runtime.sources.papers[0],
+  resourceIds: ["codex", "worldcoder"],
+};
+const historicalAgent = {
+  ...runtime.sources.agentGameResources[0],
+  catalogResourceId: "gamedevbench",
+};
+const oldBridges = [
+  { ...byId.get("godot-mcp"), category: "agents", type: "tool" },
+  { ...byId.get("mcp-unity"), category: "agents", type: "mcp" },
+];
+delete oldBridges[0].collection;
 const restored = runtime.assembleSources(
   [
     ...pathSnapshots,
     ...legacyFixtures.map(({ payload }) =>
       snapshot("resource", payload.id, payload),
     ),
+    ...oldBridges.map((bridge) =>
+      snapshot("resource", bridge.id, bridge, {}, bridge.collection ? 3 : 1),
+    ),
     snapshot("resource", retiredV1.id, retiredV1),
     snapshot("resource", retiredV2.id, retiredV2, {}, 2),
+    ...oldCatalogPages.map((resource) =>
+      snapshot("resource", resource.id, resource, {}, 3),
+    ),
     snapshot("example", historicalGame.id, historicalGame),
+    snapshot("paper", historicalPaper.id, historicalPaper),
+    snapshot("agent", historicalAgent.id, historicalAgent),
+    snapshot("demo", oldDemo.id, oldDemo),
   ],
   runtime.configurationFromSources(runtime.sources, []),
 );
@@ -163,22 +244,63 @@ const historical = runtime.createRegistry(restored.sources, []);
 const directLegacy = runtime.createRegistry(
   {
     ...restored.sources,
+    papers: [historicalPaper],
+    agentGameResources: [historicalAgent],
+    recordings: [
+      {
+        id: oldDemo.recordingId,
+        resourceId: oldDemo.resourceId,
+        originalUrl: oldDemo.originalUrl,
+        views: [{ ...sampleRecording.views[0], id: oldDemo.id }],
+      },
+    ],
+    showcaseByTrack: {
+      ...restored.sources.showcaseByTrack,
+      world: { ...restored.sources.showcaseByTrack.world, cases: [oldDemo.id] },
+    },
     learningPaths: [historicalGame],
     resources: [
       ...legacyFixtures.map(({ payload }) => payload),
+      ...oldBridges,
       retiredV1,
       retiredV2,
+      ...oldCatalogPages,
     ],
   },
   [],
 );
 for (const registry of [historical, directLegacy]) {
+  for (const bridge of oldBridges) {
+    const entry = registry.require("resource", bridge.id);
+    assert.deepEqual(entry.data, {
+      ...bridge,
+      category: "engine-mcp",
+      type: "mcp",
+      collection: "tools",
+    });
+  }
   assert.equal(registry.get("resource", retiredV1.id), undefined);
   assert.equal(registry.get("resource", retiredV2.id), undefined);
+  const paths = runtime.staticPagePaths(registry);
+  for (const id of retiredCatalogResources) {
+    assert.equal(registry.get("resource", id), undefined);
+    assert.ok(!paths.includes(`/resources/${id}/`));
+    assert.ok(!paths.includes(`/zh/resources/${id}/`));
+  }
   assert.deepEqual(
     registry.require("example", historicalGame.id).data.resourceIds,
     ["codex"],
   );
+  assert.deepEqual(
+    registry.require("paper", historicalPaper.id).data.resourceIds,
+    ["codex"],
+  );
+  assert.equal(
+    registry.require("agent", historicalAgent.id).data.catalogResourceId,
+    undefined,
+  );
+  assert.equal(registry.get("demo", oldDemo.id), undefined);
+  assert.ok(!paths.includes(runtime.url.demo(oldDemo.id)));
 }
 for (const { payload, expectedCollection } of legacyFixtures)
   for (const registry of [historical, directLegacy]) {
@@ -206,6 +328,19 @@ const enEntries = english.all("resource");
 const zhEntries = chinese.all("resource");
 const search = runtime.buildResourceSearchText(enEntries, zhEntries);
 const reverse = runtime.buildResourceSearchText(zhEntries, enEntries);
+for (const [id, url] of [
+  ["google-playground", "https://playground.google/"],
+  ["astrocade", "https://www.astrocade.com/"],
+]) {
+  const platform = byId.get(id);
+  assert.equal(platform.url, url);
+  assert.equal(platform.category, "production");
+  assert.equal(platform.collection, "tools");
+  for (const term of ["AI game platforms", "AI 游戏创作平台", platform.name]) {
+    assert.ok(runtime.matchesSearch(search[id], term), term);
+    assert.ok(runtime.matchesSearch(reverse[id], term), term);
+  }
+}
 const hits = (index, query) =>
   records
     .filter((record) => runtime.matchesSearch(index[record.id], query))

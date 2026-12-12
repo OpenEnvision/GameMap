@@ -68,38 +68,6 @@
     "verified": "2026-10-18"
   },
   {
-    "id": "godot-gut",
-    "name": "GUT · Godot Unit Test",
-    "category": "testing",
-    "type": "framework",
-    "collection": "tools",
-    "summary": "A community Godot testing framework for GDScript assertions, test doubles, and parameterized cases.",
-    "detail": "Provides a CLI and JUnit XML output for automated regression checks on generated game state, damage, inventory, and other logic. GUT and Godot versions have explicit compatibility requirements; passing logic tests still leaves visuals, controls, and scene integration to check.",
-    "url": "https://github.com/bitwes/Gut",
-    "links": [
-      {
-        "label": "Author documentation",
-        "url": "https://gut.readthedocs.io/"
-      }
-    ],
-    "tags": [
-      "Godot",
-      "Unit testing",
-      "GDScript",
-      "CLI",
-      "JUnit"
-    ],
-    "stages": [
-      "code",
-      "test"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "verified": "2026-10-18"
-  },
-  {
     "id": "gdquest-first-2d-game",
     "name": "GDQuest · First 2D Game",
     "category": "production",
@@ -163,43 +131,6 @@
       "code",
       "assets",
       "scene",
-      "test",
-      "ship"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "verified": "2026-10-18"
-  },
-  {
-    "id": "unity-test-framework",
-    "name": "Unity Test Framework",
-    "category": "testing",
-    "type": "framework",
-    "collection": "tools",
-    "summary": "Unity's official testing framework, with Edit mode, Play mode, and command-line execution.",
-    "detail": "Enables ongoing regression checks for generated scripts and scene behavior, using UnityTest across frames to check lifecycles, coroutines, and state changes. Edit mode and Play mode have different execution loops; tests should wait for real frames or conditions rather than only confirming script creation. The separately checked Test Framework 1.4.6 API returns a job GUID and documents multi-frame cancellation cleanup. Active tests become Canceled and remaining tests NotRun; do not equate cancellation with passing or assume compatibility with every Editor package version.",
-    "url": "https://docs.unity3d.com/6000.2/Documentation/Manual/test-framework/test-framework-introduction.html",
-    "links": [
-      {
-        "label": "Package and API documentation",
-        "url": "https://docs.unity3d.com/Packages/com.unity.test-framework@latest/"
-      },
-      {
-        "label": "Versioned test-job and cancellation API",
-        "url": "https://docs.unity3d.com/Packages/com.unity.test-framework@1.4/api/UnityEditor.TestTools.TestRunner.Api.TestRunnerApi.html"
-      }
-    ],
-    "tags": [
-      "Unity",
-      "Testing",
-      "Edit mode",
-      "Play mode",
-      "CLI"
-    ],
-    "stages": [
-      "code",
       "test",
       "ship"
     ],
@@ -327,40 +258,6 @@
     "verified": "2026-10-18"
   },
   {
-    "id": "unreal-automation-tests",
-    "name": "Unreal · Automation Test Framework",
-    "category": "testing",
-    "type": "framework",
-    "collection": "tools",
-    "summary": "UE's official infrastructure for unit, functional, content stress, and screenshot comparison tests.",
-    "detail": "Can bring Blueprint compilation, level loading, simulated input, and visual regression checks into an agent feedback loop, alongside interfaces such as Functional Testing. Tests require the appropriate plugins and state cleanup; the framework runs within the engine. ResumeRunTest reads an existing JSON report, resumes NotRun tests, and marks interrupted in-progress tests as failures. Preserve the report and distinguish compatible editor and client test contexts.",
-    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine",
-    "tags": [
-      "Unreal Engine",
-      "Automated testing",
-      "Blueprint",
-      "Visual regression",
-      "Content validation"
-    ],
-    "stages": [
-      "code",
-      "scene",
-      "test",
-      "ship"
-    ],
-    "dimensions": [
-      "2d",
-      "3d"
-    ],
-    "verified": "2026-10-18",
-    "links": [
-      {
-        "label": "Command-line reports and interrupted-run resumption",
-        "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/run-automation-tests-in-unreal-engine"
-      }
-    ]
-  },
-  {
     "id": "unreal-lyra",
     "name": "Lyra Sample Game",
     "category": "production",
@@ -395,19 +292,17 @@
   },
   {
     "id": "epic-developer-community",
-    "name": "Epic Developer Community · UE",
+    "name": "Unreal Engine 5.9 · Official documentation",
     "category": "engines",
-    "type": "community",
+    "type": "docs",
     "collection": "learning",
-    "summary": "Epic's UE community hub for author tutorials, learning materials, and version-specific discussions.",
-    "detail": "Useful for practical material, animation, Blueprint, and performance troubleshooting beyond official references. Check each contribution's author, date, engine version, and reproducible project; access to the hub does not establish that every post has been verified.",
-    "url": "https://dev.epicgames.com/community/unreal-engine",
+    "summary": "Start from Epic’s official Unreal Engine 5.9 manual and find the right guide or API reference.",
+    "detail": "Use the version-specific landing page to reach engine setup, programming, art, rendering and platform documentation. The separately linked Epic Developer Community includes contributed tutorials and discussions.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-documentation",
     "tags": [
-      "Unreal Engine",
-      "Community",
-      "Tutorials",
-      "Practical experience",
-      "Per-source verification"
+      "Unreal Engine 5.9",
+      "Documentation",
+      "API reference"
     ],
     "stages": [
       "plan",
@@ -420,7 +315,13 @@
       "2d",
       "3d"
     ],
-    "verified": "2026-10-18"
+    "verified": "2026-12-03",
+    "links": [
+      {
+        "label": "Epic Developer Community",
+        "url": "https://dev.epicgames.com/community/unreal-engine"
+      }
+    ]
   },
   {
     "id": "threejs",
@@ -744,5 +645,320 @@
       "2d"
     ],
     "verified": "2026-10-18"
+  },
+  {
+    "id": "cocos-creator",
+    "name": "Cocos Creator",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Build 2D and 3D games in a visual scene editor and attach TypeScript components to nodes.",
+    "detail": "Compose levels from nodes, components and prefabs. Use sprites and tilemaps for 2D scenes, or import models and light a 3D scene. The Creator editor previews the project and builds it for the web, native devices or supported mini-game platforms.",
+    "url": "https://docs.cocos.com/creator/3.8/manual/en/",
+    "links": [
+      {
+        "label": "Project source",
+        "url": "https://github.com/cocos/cocos-engine"
+      }
+    ],
+    "tags": [
+      "Game engine",
+      "TypeScript",
+      "Scene editor",
+      "Prefabs"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "scene",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "defold",
+    "name": "Defold",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Build 2D and 3D games with Lua scripts, reusable game objects and collections in the Defold editor.",
+    "detail": "Assemble a collection from game objects and components, then attach Lua scripts for gameplay. Tilemaps, sprites, models and custom render scripts share one runtime. The editor and Bob build tools package games for desktop, mobile and the web.",
+    "url": "https://defold.com/product/",
+    "links": [
+      {
+        "label": "Project source",
+        "url": "https://github.com/defold/defold"
+      }
+    ],
+    "tags": [
+      "Game engine",
+      "Lua",
+      "Collections",
+      "Cross-platform"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "gdevelop",
+    "name": "GDevelop",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Create 2D and 3D games with a visual event system for object behavior and scene logic.",
+    "detail": "Place sprites and 3D models in a scene, give objects built-in behaviors, and connect conditions to actions in event sheets. Preview the game in the editor and export it for the web, desktop or mobile. JavaScript events can extend the visual logic.",
+    "url": "https://gdevelop.io/features",
+    "links": [
+      {
+        "label": "Project source",
+        "url": "https://github.com/4ian/GDevelop"
+      }
+    ],
+    "tags": [
+      "Game engine",
+      "Visual scripting",
+      "Events",
+      "Scene editor"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "scene",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "babylonjs",
+    "name": "Babylon.js",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Render interactive 3D scenes in the browser with cameras, lighting and physically based materials.",
+    "detail": "The JavaScript and TypeScript engine supports WebGL and WebGPU. Load glTF assets, animate a scene, and inspect it in the browser. The Babylon.js Playground runs editable examples, and the Node Material Editor builds shaders visually.",
+    "url": "https://www.babylonjs.com/",
+    "links": [
+      {
+        "label": "Project source",
+        "url": "https://github.com/BabylonJS/Babylon.js"
+      },
+      {
+        "label": "Playground",
+        "url": "https://playground.babylonjs.com/"
+      }
+    ],
+    "tags": [
+      "Rendering engine",
+      "TypeScript",
+      "WebGL",
+      "WebGPU",
+      "glTF"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "pixijs",
+    "name": "PixiJS 2D",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Draw interactive 2D scenes on the web with a GPU renderer for sprites, text and vector graphics.",
+    "detail": "PixiJS v8 organizes display objects in a scene graph. Load textures, animate sprites with the ticker, handle pointer events and add filters through WebGL or WebGPU. This entry covers the 2D renderer.",
+    "url": "https://pixijs.com/2d",
+    "links": [
+      {
+        "label": "Project source",
+        "url": "https://github.com/pixijs/pixijs"
+      }
+    ],
+    "tags": [
+      "Rendering library",
+      "Sprites",
+      "WebGL",
+      "WebGPU"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "raylib",
+    "name": "raylib",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Write a 2D or 3D game loop in C with a small library for graphics, input and audio.",
+    "detail": "Create a window, poll inputs and draw each frame in code. The library includes textures, shapes, cameras, 3D models, shaders and audio. The official examples provide complete programs for each subsystem.",
+    "url": "https://www.raylib.com/",
+    "links": [
+      {
+        "label": "Project source",
+        "url": "https://github.com/raysan5/raylib"
+      },
+      {
+        "label": "Runnable examples",
+        "url": "https://www.raylib.com/examples.html"
+      }
+    ],
+    "tags": [
+      "Graphics library",
+      "C",
+      "Game loop",
+      "Native"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "love2d",
+    "name": "LÖVE",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Make 2D games in Lua using callbacks for loading assets, updating gameplay and drawing each frame.",
+    "detail": "Start with main.lua and implement the load, update and draw callbacks. The framework provides graphics, audio, input and physics modules for 2D games running on Windows, macOS, Linux, Android and iOS.",
+    "url": "https://love2d.org/",
+    "links": [
+      {
+        "label": "Project source",
+        "url": "https://github.com/love2d/love"
+      }
+    ],
+    "tags": [
+      "Game framework",
+      "Lua",
+      "Game loop"
+    ],
+    "stages": [
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "playcanvas",
+    "name": "PlayCanvas",
+    "category": "engines",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Build browser games with a WebGPU and WebGL2 engine and a collaborative visual editor.",
+    "detail": "Use the PlayCanvas Engine directly in JavaScript or TypeScript, or assemble scenes and publish builds with the hosted Editor. The Engine and Editor frontend have MIT-licensed repositories. The hosted Editor uses a PlayCanvas account and offers free public projects.",
+    "url": "https://playcanvas.com/",
+    "links": [
+      {
+        "label": "Engine source",
+        "url": "https://github.com/playcanvas/engine"
+      },
+      {
+        "label": "Editor frontend source",
+        "url": "https://github.com/playcanvas/editor"
+      },
+      {
+        "label": "Official documentation",
+        "url": "https://developer.playcanvas.com/user-manual/"
+      }
+    ],
+    "tags": [
+      "PlayCanvas",
+      "WebGPU",
+      "WebGL2",
+      "Visual editor",
+      "Open source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "verified": "2026-12-10"
+  },
+  {
+    "id": "construct-3",
+    "name": "Construct 3",
+    "category": "engines",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "Build and preview 2D games in a browser with a visual layout editor, event sheets, and optional scripting.",
+    "detail": "Start in the browser as a guest. Scirra documents a 25-event guest limit, 40 events with an account, and 50 after verifying its email address. Use the editor to preview your game and save an editable .c3p project. The Free edition includes HTML5 and Construct Arcade publishing. Desktop and mobile publishing and commercial use require an appropriate paid plan.",
+    "url": "https://www.construct.net/en/make-games/games-editor",
+    "links": [
+      {
+        "label": "Open Construct 3",
+        "url": "https://editor.construct.net/"
+      },
+      {
+        "label": "Free edition and account limits",
+        "url": "https://www.construct.net/en/make-games/manuals/construct-3/getting-started/using-an-account"
+      },
+      {
+        "label": "Compare Construct plans",
+        "url": "https://www.construct.net/en/make-games/buy-construct"
+      },
+      {
+        "label": "Commercial-use FAQ",
+        "url": "https://www.construct.net/en/make-games/faq/monetising"
+      }
+    ],
+    "tags": [
+      "Construct 3",
+      "Event sheets",
+      "Browser editor",
+      "Visual scripting"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-10"
   }
 ]

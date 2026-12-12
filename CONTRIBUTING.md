@@ -74,8 +74,8 @@ Resource segments are JSON arrays. Keep each resource `id` stable and unique acr
 | Field | Values and guidance |
 | --- | --- |
 | `collection` | Required. Choose `tools`, `learning`, or `research` based on how readers can use the entry. Then choose its topic. |
-| `category` | `agents`, `engines`, `2d`, `3d`, `audio`, `production`, `runtime`, `testing`, `publishing`, or `world`; choose the main development purpose, independently of game dimension |
-| `type` | `agent`, `framework`, `skill`, `benchmark`, `paper`, `docs`, `tool`, `community`, `dataset`, `tutorial`, or `platform`; describe the entry itself, rather than its publisher |
+| `category` | `agents`, `engine-mcp`, `engines`, `2d`, `3d`, `audio`, `production`, or `publishing`. Choose the main development purpose independently of game dimension. |
+| `type` | `agent`, `model`, `mcp`, `framework`, `skill`, `benchmark`, `paper`, `docs`, `tool`, `community`, `dataset`, `tutorial`, or `platform`; describe the entry itself, rather than its publisher |
 | `stages` | Select from `plan`, `code`, `assets`, `scene`, `test`, `ship`, `runtime`, and `world` |
 | `dimensions` | Select from `2d`, `3d`, and `world` |
 | `links`, `year` | Optional; link to specific pages that support their labels. For papers, prefer the first preprint year |
@@ -90,7 +90,9 @@ Use collections consistently:
 | `learning` | Complete guides, tutorials, official documentation, example projects, and practical engineering write-ups. |
 | `research` | Papers, benchmarks, evaluation protocols, and research prototypes. Public pipeline code alone does not make a research prototype a production tool. |
 
-Categories describe purpose: `agents` covers agents and engine bridges; `engines` covers engines and rendering; `2d` covers 2D art and sprites; `3d` covers 3D assets and animation; `audio` covers sound and voice; `production` covers game creation and design; `runtime` covers runtime AI and NPCs; `testing` covers testing and QA; `publishing` covers distribution; and `world` covers world models. The older category IDs remain stable for links, while their displayed labels follow these meanings. Use `dimensions` for 2D/3D applicability: a Unity MCP bridge belongs in `agents` even when it controls 3D scenes, and audio, testing, and publishing resources should use their own purpose categories.
+Use category `agents` for coding agents and their project workflows. Use `engine-mcp` for an MCP server that connects a coding client to a game engine, and give the server the type `mcp`. For example, a Unity MCP server that edits scenes belongs in `engine-mcp`. Record its 2D and 3D support under `dimensions`.
+
+Use `engines` for game engines and rendering libraries, `2d` for 2D art and sprites, `3d` for 3D assets and animation, and `audio` for sound and voice. Use `production` for game creation and design and `publishing` for distribution.
 
 Use `tutorial` for a step-by-step learning resource and `platform` for a game publishing or distribution platform. Reserve `community` for an actual community or learning hub; a community-authored tutorial still has type `tutorial` or `docs`. Use the `runtime` stage for AI or NPC behavior, not ordinary asset loading, and the `world` stage and dimension for world-model work, not every procedural terrain or noise library.
 

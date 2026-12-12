@@ -7,6 +7,7 @@ import { community2dExpansion } from './community2dExpansion'
 import { community3dExpansion } from './community3dExpansion'
 import { diverseCommunityCases } from './diverseCommunityCases'
 import { geminiCliCases } from './geminiCliCases'
+import { verifiedEngineCases } from './verifiedEngineCases'
 import { jamGames } from './jamGames'
 import { open3dGames } from './open3dGames'
 import { open3dRound2Games } from './open3dRound2Games'
@@ -25,6 +26,7 @@ export type { LearningPath } from './learningTypes'
 // Games and prototypes share the catalog; source-only status and AI-attribution limits remain explicit.
 export const learningPaths:LearningPath[] = [
   ...geminiCliCases,
+  ...verifiedEngineCases,
   ai3dCases[0], ai3dCases[2], ...aiCommunityCases, ai3dCases[1], ...openGameCases,
   ...community3dExpansion, ...community2dExpansion, ...diverseCommunityCases,
   ...jamGames, ...open3dGames, ...open3dRound2Games, ...open3dRound3Games, ...itch3dGames, ...open3dRound4Games, ...browserPortGames, ...open3dRound5Games, ...fable52Games, ...threejsaiGames, ...approvedImportedCases,
@@ -92,7 +94,7 @@ export const foundationPaths: PayloadModels['foundation'][] = [
       url: 'https://github.com/phaserjs/phaser-by-example/tree/main/starshake',
       note: 'Complete original game with scenes, assets, and build setup. The link guide also includes the tutorial’s full mobile adaptation.',
     },
-    resourceIds: ['phaser', 'phaser-examples', 'codex-browser-games', 'playwright-mcp'],
+    resourceIds: ['phaser', 'phaser-examples', 'codex-browser-games'],
   },
   {
     id: 'godot-3d-squash',

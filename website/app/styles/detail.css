@@ -1,43 +1,42 @@
 /* ==========================================================================
-   Detail template — record pages (examples, resources, agents, testing,
-   research, demos, Three.js games), papers, community forms and the
-   lost-in-space error page.
+   Detail template — record pages, related records and the error page.
 
    A record page is one <article data-content-key>:
      .record-hero    cinematic intro. data-hero="media" puts the first
                      screenshot or recording poster full-bleed behind a scrim
-                     on a theme-independent dark stage; data-hero="art" draws a
-                     seeded ringed planet (OrbitArt) on the page background.
+                     on a theme-independent dark stage; data-hero="art" uses the
+                     brand landscape when the record has no media.
      .record-body    a sticky rail (.record-spec "At a glance" + the
                      .record-outline) beside the numbered reading flow.
    Section numbers are CSS counters so the outline and the flow agree.
    ========================================================================== */
 
-/* --- 0. Tones: one planet palette per pillar, drawn from the brand's
-   ink / signal-red / white palette. --------------------------------------- */
-.record-hero,
-.record-mini,
-.paper-page,
 .error-page {
   --art-hi: #ffd8d4;
   --art-a: var(--action);
   --art-b: #240305;
 }
-[data-tone="tools"] {
-  --art-hi: #ffffff;
-  --art-a: #9a9a95;
-  --art-b: #111113;
+
+.site-main.game-redirect {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  width: min(760px, calc(100% - 2 * var(--gutter)));
+  min-height: 60svh;
+  padding-block: 56px;
+  gap: 24px;
 }
-[data-tone="research"],
-.paper-page {
-  --art-hi: #ffb1aa;
-  --art-a: #8a0c12;
-  --art-b: #160203;
+.game-redirect h1 {
+  margin: 0;
+  font-size: clamp(32px, 5vw, 64px);
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+  overflow-wrap: anywhere;
 }
-[data-tone="learn"] {
-  --art-hi: #fff1ee;
-  --art-a: #e8706a;
-  --art-b: #2a0b09;
+.game-redirect .button {
+  min-height: 48px;
+  padding-inline: 22px;
+  font-size: 15px;
 }
 
 /* --- 1. Page frame. -------------------------------------------------------- */
@@ -72,7 +71,7 @@
 .record-hero-inner {
   display: grid;
   grid-template-rows: auto 1fr;
-  gap: clamp(20px, 3vw, 40px);
+  gap: clamp(18px, 2.1vw, 30px);
   width: min(var(--content-max), calc(100% - 2 * var(--gutter)));
   min-width: 0;
   margin-inline: auto;
@@ -83,7 +82,7 @@
   max-width: 1040px;
 }
 
-/* Breadcrumb: a small glass pill under the navigation. */
+/* Return to the parent collection. */
 .record-page .record-breadcrumb {
   margin: 0;
   font-size: 13px;
@@ -92,28 +91,29 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  min-height: 38px;
-  padding: 6px 16px 6px 12px;
-  border: 1px solid var(--glass-border);
-  border-radius: var(--radius-pill);
-  background: var(--glass);
+  min-height: 40px;
+  padding: 4px 0;
+  font-size: 14px;
   color: var(--body);
   font-weight: 500;
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
 }
 .record-page .record-breadcrumb a:hover {
-  color: var(--ink);
-  border-color: var(--line-strong);
+  color: var(--accent);
 }
 
-/* Kicker: kind + pillar. */
+/* Category and product identity. */
+.record-identity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
 .record-kicker {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 8px 14px;
-  margin: 0 0 clamp(12px, 1.4vw, 18px);
+  margin: 0;
 }
 .record-kicker .kicker {
   color: var(--accent);
@@ -141,14 +141,13 @@ html[lang="zh-CN"] .record-kicker-pillar {
 }
 
 .record-mark {
-  margin: 0 0 clamp(14px, 1.6vw, 20px);
+  display: flex;
+  flex: none;
+  margin: 0;
 }
-.record-mark .resource-icon {
-  border-radius: 18px;
-  border-color: var(--line-strong);
-  box-shadow:
-    0 0 0 6px color-mix(in srgb, var(--panel) 50%, transparent),
-    0 24px 60px -24px var(--glow-signal);
+.record-mark :is(.resource-icon, .catalog-icon) {
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-1);
 }
 
 /* Title and lead. */
@@ -162,38 +161,28 @@ html[lang="zh-CN"] .record-kicker-pillar {
   margin: 0;
   color: var(--ink);
   font-family: var(--font-display);
-  font-weight: 600;
-  letter-spacing: -0.05em;
-  line-height: 0.98;
+  font-weight: 670;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
   overflow-wrap: anywhere;
   text-wrap: balance;
 }
 .record-page .record-title.is-xl {
-  font-size: clamp(40px, 5vw, 76px);
-  letter-spacing: -0.055em;
-  line-height: 0.95;
+  font-size: clamp(36px, 4vw, 60px);
 }
 .record-page .record-title.is-l {
-  font-size: clamp(36px, 4.2vw, 62px);
-  letter-spacing: -0.05em;
-  line-height: 0.98;
+  font-size: clamp(32px, 3.6vw, 54px);
 }
 .record-page .record-title.is-m {
-  font-size: clamp(30px, 3.3vw, 50px);
+  font-size: clamp(29px, 3vw, 44px);
 }
 .record-page .record-title.is-s {
-  font-size: clamp(26px, 2.6vw, 40px);
-  letter-spacing: -0.04em;
-  line-height: 1.05;
-}
-.record-page .record-title .serif-accent {
-  padding-right: 0.04em;
-  font-size: 1.05em;
-  letter-spacing: -0.015em;
+  font-size: clamp(26px, 2.4vw, 36px);
+  line-height: 1.2;
 }
 html[lang="zh-CN"] .record-page .record-title {
-  letter-spacing: -0.03em;
-  line-height: 1.08;
+  letter-spacing: -0.02em;
+  line-height: 1.22;
 }
 .record-page .record-lead {
   max-width: 72ch;
@@ -212,7 +201,7 @@ html[lang="zh-CN"] .record-page .record-lead {
   line-height: 1.7;
 }
 
-/* Actions: pills. Labels are real link text and may wrap on phones. */
+/* Actions. Labels are real link text and may wrap on phones. */
 .record-actions {
   display: flex;
   flex-wrap: wrap;
@@ -220,7 +209,7 @@ html[lang="zh-CN"] .record-page .record-lead {
   margin-top: clamp(18px, 2vw, 24px);
 }
 .record-page .record-action {
-  min-height: 42px;
+  min-height: 44px;
   max-width: 100%;
   padding: 8px 18px 8px 15px;
   font-size: 14px;
@@ -303,6 +292,12 @@ html[lang="zh-CN"] .record-page .record-lead {
 .record-hero[data-hero="media"] .source-language {
   color: var(--hero-muted);
 }
+.record-hero[data-hero="media"] .record-breadcrumb a {
+  border: 1px solid;
+  border-radius: var(--radius-sm);
+  padding: 6px 14px;
+  backdrop-filter: blur(12px);
+}
 .record-hero[data-hero="media"] .record-breadcrumb a,
 .record-hero[data-hero="media"] .record-action.button-secondary {
   border-color: rgb(255 255 255 / 0.18);
@@ -330,83 +325,46 @@ html[lang="zh-CN"] .record-page .record-lead {
   box-shadow: 0 40px 90px -50px rgb(11 11 13 / 0.6);
 }
 
-/* 2b. Art hero: typographic, with a seeded uncharted world. */
+/* The landscape remains to the right of the readable text column. */
 .record-hero[data-hero="art"] {
   border-bottom: 1px solid var(--line);
+  background: var(--paper);
 }
-.record-hero[data-hero="art"] .record-hero-backdrop::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(
-      ellipse 46% 60% at 72% 46%,
-      color-mix(in srgb, var(--art-a) 16%, transparent),
-      transparent 70%
-    ),
-    radial-gradient(
-      ellipse 40% 50% at 8% 90%,
-      color-mix(in srgb, var(--art-a) 7%, transparent),
-      transparent 70%
-    );
+.record-landscape {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 80% center;
+}
+.record-hero[data-hero="art"] .record-hero-backdrop {
+  left: 46%;
+  top: var(--header-h);
+  mask-image: linear-gradient(90deg, transparent, #000 52%);
+}
+.record-hero[data-hero="art"] .record-hero-copy {
+  width: 55%;
+}
+.record-hero[data-hero="art"] .record-lead {
+  max-width: 62ch;
 }
 .record-hero[data-hero="art"] .record-hero-backdrop::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    90deg,
-    var(--paper) 0%,
-    color-mix(in srgb, var(--paper) 72%, transparent) 34%,
-    transparent 62%
-  );
+  background: linear-gradient(0deg, var(--paper), transparent 42%);
 }
-.record-hero[data-hero="art"] .orbit-art {
-  position: absolute;
-  top: 0;
-  right: -4%;
-  width: 64%;
-  height: 100%;
-}
-.record-hero[data-hero="art"] .record-hero-copy {
-  max-width: min(100%, 940px);
-}
-.record-hero[data-hero="art"] .record-title {
-  max-width: 12em;
-}
-.orbit-art {
-  display: block;
-  overflow: visible;
-}
-.orbit-art-stars circle {
-  fill: var(--star);
-}
-.orbit-art-ring {
-  fill: none;
-  stroke: var(--orbit-line);
-  stroke-width: 1.2;
-  vector-effect: non-scaling-stroke;
-}
-.orbit-art-ring.is-0 {
-  stroke: color-mix(in srgb, var(--art-a) 55%, var(--orbit-line));
-  stroke-width: 1.6;
-}
-.orbit-art-ring.is-1 {
-  stroke-dasharray: 2 7;
-}
-.orbit-art-moon {
-  fill: var(--art-hi);
-  stroke: color-mix(in srgb, var(--art-b) 60%, transparent);
-  stroke-width: 1;
-}
-.orbit-art-label {
-  fill: var(--muted);
-  font-family: var(--font-mono);
-  font-size: 13px;
-  letter-spacing: 0.22em;
-}
-:root:not(.dark) .orbit-art-glow {
-  opacity: 0.55;
+@media (min-width: 1660px) {
+  .record-hero[data-hero="art"] .record-hero-backdrop {
+    max-width: 960px;
+    mask-image: linear-gradient(
+      90deg,
+      transparent,
+      #000 48%,
+      #000 80%,
+      transparent
+    );
+  }
 }
 
 /* --- 3. Body: rail + flow. ------------------------------------------------ */
@@ -420,7 +378,7 @@ html[lang="zh-CN"] .record-page .record-lead {
 }
 .record-rail {
   position: sticky;
-  top: calc(var(--header-h) + 8px);
+  top: calc(var(--header-h) + 20px);
   display: grid;
   gap: 28px;
   max-height: calc(100svh - var(--header-h) - 24px);
@@ -429,10 +387,8 @@ html[lang="zh-CN"] .record-page .record-lead {
   margin: -4px -4px 0;
   overflow-y: auto;
   overscroll-behavior: contain;
-  scrollbar-width: none;
-}
-.record-rail::-webkit-scrollbar {
-  display: none;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
 }
 .record-page .record-rail-title {
   display: block;
@@ -450,6 +406,12 @@ html[lang="zh-CN"] .record-page .record-rail-title {
 }
 
 /* At a glance. */
+.record-spec {
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--panel);
+}
 .record-spec dl {
   display: grid;
   margin: 0;
@@ -460,7 +422,7 @@ html[lang="zh-CN"] .record-page .record-rail-title {
   border-top: 1px solid var(--line);
 }
 .record-spec-item:last-child {
-  border-bottom: 1px solid var(--line);
+  padding-bottom: 0;
 }
 .record-spec-item dt {
   color: var(--muted);
@@ -485,9 +447,9 @@ html[lang="zh-CN"] .record-page .record-rail-title {
   list-style: none;
 }
 .record-spec-item li {
-  padding: 4px 11px;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-pill);
+  padding: 4px 8px;
+  background: var(--soft);
+  border-radius: var(--radius-xs);
   color: var(--body);
   font-size: 12px;
   font-weight: 500;
@@ -556,7 +518,7 @@ html[lang="zh-CN"] .record-page .record-rail-title {
   color: var(--ink);
 }
 .record-page .record-outline a.is-active {
-  background: var(--soft);
+  background: var(--accent-soft);
   color: var(--ink);
 }
 .record-page .record-outline a.is-active::before {
@@ -581,7 +543,7 @@ html[lang="zh-CN"] .record-page .record-rail-title {
   padding: 0;
   border: 0;
   background: none;
-  scroll-margin-top: calc(var(--header-h) + 20px);
+  scroll-margin-top: 20px;
 }
 .record-section-head {
   counter-increment: record-section;
@@ -637,17 +599,17 @@ html[lang="zh-CN"] .record-page .record-section-head h2 {
   padding-top: 3px;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 0.12em;
+  font-size: 12px;
+  font-weight: 550;
+  letter-spacing: 0.06em;
   line-height: 1.6;
   text-transform: uppercase;
   text-wrap: pretty;
 }
 html[lang="zh-CN"] .record-page .record-flow .content-field > :is(h2, h3, h4) {
   font-family: var(--font-sans);
-  font-size: 12px;
-  letter-spacing: 0.04em;
+  font-size: 13px;
+  letter-spacing: 0.025em;
 }
 .record-page .record-flow .content-field > :not(h2, h3, h4) {
   grid-column: 2;
@@ -735,6 +697,12 @@ html[lang="zh-CN"] .record-page .record-flow .content-field :is(p, li) {
   width: 14px;
   height: 14px;
   color: var(--accent);
+}
+.record-page-repository-research .record-flow .content-links a {
+  overflow-wrap: anywhere;
+}
+.record-page-repository-research .record-flow .content-links a svg {
+  flex: none;
 }
 .record-page .record-flow .content-links a:hover {
   color: var(--accent);
@@ -871,6 +839,28 @@ html[lang="zh-CN"] .record-page .record-flow .content-field :is(p, li) {
   gap: 12px;
   margin-top: 18px;
 }
+.record-shelf-more {
+  margin-top: 16px;
+  padding-inline: 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--panel);
+}
+.record-shelf-more summary {
+  padding-block: 14px;
+  color: var(--body);
+  font-size: 14px;
+  font-weight: 550;
+  cursor: pointer;
+}
+.record-shelf-more summary:is(:hover, :focus-visible),
+.record-shelf-more summary::marker {
+  color: var(--accent);
+}
+.record-shelf-more ul {
+  padding-bottom: 16px;
+  overflow-wrap: anywhere;
+}
 .record-mini {
   position: relative;
   display: grid;
@@ -907,41 +897,9 @@ html[lang="zh-CN"] .record-page .record-flow .content-field :is(p, li) {
 .record-mini-art {
   position: absolute;
   inset: 0;
-  background:
-    radial-gradient(
-      circle at 60% 52%,
-      var(--art-hi) 0,
-      var(--art-a) 11%,
-      var(--art-b) 20%,
-      transparent 21%
-    ),
-    radial-gradient(
-      ellipse 42% 9% at 60% 54%,
-      transparent 70%,
-      color-mix(in srgb, var(--art-a) 70%, transparent) 76%,
-      transparent 84%
-    ),
-    radial-gradient(
-      circle at 18% 26%,
-      rgb(255 255 255 / 0.7) 0 1px,
-      transparent 1.5px
-    ),
-    radial-gradient(
-      circle at 84% 18%,
-      rgb(255 255 255 / 0.5) 0 1px,
-      transparent 1.5px
-    ),
-    radial-gradient(
-      circle at 30% 80%,
-      rgb(255 255 255 / 0.4) 0 1px,
-      transparent 1.5px
-    ),
-    radial-gradient(
-      ellipse 80% 70% at 60% 50%,
-      color-mix(in srgb, var(--art-a) 22%, transparent),
-      transparent 70%
-    ),
-    var(--media-bg);
+  display: grid;
+  place-items: center;
+  background: var(--soft);
 }
 .record-mini-play {
   position: absolute;
@@ -1007,7 +965,8 @@ html[lang="zh-CN"] .record-page .record-flow .content-field :is(p, li) {
     flex-direction: column;
     gap: 28px;
     max-height: none;
-    padding: 4px;
+    margin: 0;
+    padding: 0;
     overflow: visible;
   }
   .record-rail > .record-outline {
@@ -1040,24 +999,12 @@ html[lang="zh-CN"] .record-page .record-flow .content-field :is(p, li) {
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
     column-gap: 28px;
   }
-  .record-spec-item:last-child {
-    border-bottom: 0;
+  .record-hero[data-hero="art"] .record-hero-copy {
+    width: 64%;
   }
-  .record-hero[data-hero="art"] .orbit-art {
-    top: calc(var(--header-h) - 64px);
-    right: -16%;
-    width: 84%;
-    height: 66%;
-  }
-  .record-hero[data-hero="art"] .record-hero-backdrop::after {
-    background:
-      linear-gradient(0deg, var(--paper) 26%, transparent 58%),
-      linear-gradient(
-        90deg,
-        var(--paper) 0%,
-        color-mix(in srgb, var(--paper) 60%, transparent) 30%,
-        transparent 56%
-      );
+  .record-hero[data-hero="art"] .record-hero-backdrop {
+    left: 52%;
+    mask-image: linear-gradient(90deg, transparent 9%, #000 72%);
   }
 }
 @media (max-width: 720px) {
@@ -1100,23 +1047,35 @@ html[lang="zh-CN"] .record-page .record-flow .content-field :is(p, li) {
   .record-hero[data-hero="art"] {
     padding-top: calc(var(--header-h) + 4px);
   }
-  .record-hero[data-hero="art"] .orbit-art {
-    top: calc(var(--header-h) - 70px);
-    right: -30%;
-    width: 112%;
-    height: auto;
-    aspect-ratio: 1000 / 800;
+  .record-hero[data-hero="art"] .record-hero-backdrop {
+    inset: var(--header-h) 0 auto;
+    height: clamp(130px, 38vw, 190px);
+    mask-image: linear-gradient(0deg, transparent, #000 62%);
   }
   .record-hero[data-hero="art"] .record-hero-backdrop::after {
     background: linear-gradient(
-      0deg,
-      var(--paper) 30%,
-      color-mix(in srgb, var(--paper) 70%, transparent) 52%,
-      transparent 72%
+      90deg,
+      var(--paper) 5%,
+      color-mix(in srgb, var(--paper) 78%, transparent) 30%,
+      transparent 68%
     );
   }
   .record-hero[data-hero="art"] .record-hero-copy {
-    padding-top: 46%;
+    padding-top: clamp(76px, calc(38vw - 54px), 136px);
+    width: 100%;
+  }
+  .record-identity {
+    margin-bottom: 14px;
+  }
+  .record-page .record-outline a {
+    flex: 1 0 auto;
+    max-width: 100%;
+    justify-content: center;
+    min-height: 40px;
+    gap: 6px;
+    padding: 10px 8px;
+    font-size: 12.5px;
+    white-space: normal;
   }
   .record-page .record-action {
     flex: 1 1 100%;
@@ -1140,8 +1099,15 @@ html[lang="zh-CN"] .record-page .record-flow .content-field :is(p, li) {
     grid-template-columns: minmax(0, 1fr);
   }
   .record-mini {
-    grid-template-columns: 112px minmax(0, 1fr);
-    gap: 12px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding: 12px;
+  }
+  .record-mini-media {
+    aspect-ratio: 16 / 9;
+  }
+  .record-mini-body {
+    padding: 0 4px 4px;
   }
   .record-page .media-preview.has-mobile-preview .preview-desktop {
     display: none;
@@ -1156,60 +1122,21 @@ html[lang="zh-CN"] .record-page .record-flow .content-field :is(p, li) {
   @keyframes record-rise {
     from {
       opacity: 0;
-      translate: 0 28px;
+      translate: 0 12px;
     }
   }
   @keyframes record-settle {
     from {
-      scale: 1.12;
+      scale: 1.025;
       opacity: 0.2;
     }
   }
-  @keyframes record-float {
-    50% {
-      translate: 0 -10px;
-    }
-  }
-  @keyframes record-twinkle {
-    50% {
-      opacity: 0.15;
-    }
-  }
-  @keyframes record-pulse {
-    50% {
-      opacity: 0.6;
-    }
-  }
-  .record-hero-copy > *,
+  .record-hero-copy,
   .record-breadcrumb {
-    animation: record-rise 1000ms var(--ease-expo) both;
-  }
-  .record-hero-copy > :nth-child(2) {
-    animation-delay: 80ms;
-  }
-  .record-hero-copy > :nth-child(3) {
-    animation-delay: 150ms;
-  }
-  .record-hero-copy > :nth-child(4) {
-    animation-delay: 230ms;
+    animation: record-rise 340ms var(--ease-expo) both;
   }
   .record-hero[data-hero="media"] .record-hero-backdrop img {
-    animation: record-settle 1800ms var(--ease-expo) both;
-  }
-  .record-hero[data-hero="art"] .orbit-art {
-    animation:
-      record-rise 1400ms var(--ease-expo) both,
-      record-float 14s var(--ease-in-out) 1400ms infinite;
-  }
-  .orbit-art-stars .is-twinkle {
-    animation: record-twinkle 5s var(--ease-in-out) infinite;
-  }
-  .orbit-art-stars .is-twinkle:nth-child(2n) {
-    animation-duration: 7s;
-    animation-delay: -2s;
-  }
-  .orbit-art-glow {
-    animation: record-pulse 9s var(--ease-in-out) infinite;
+    animation: record-settle 620ms var(--ease-expo) both;
   }
   .record-page .record-outline a,
   .record-page .record-outline a::before,
@@ -1233,45 +1160,6 @@ html[lang="zh-CN"] .record-page .record-flow .content-field :is(p, li) {
   }
   .record-mini:hover .record-mini-media img {
     scale: 1.06;
-  }
-
-  /* Scroll-driven storytelling where supported: the hero image drifts and the
-     copy recedes as you leave it; sections rise into view. */
-  @supports (animation-timeline: scroll()) {
-    @keyframes record-drift {
-      to {
-        translate: 0 14%;
-      }
-    }
-    @keyframes record-recede {
-      to {
-        opacity: 0.25;
-        translate: 0 -48px;
-      }
-    }
-    @keyframes record-reveal {
-      from {
-        opacity: 0;
-        translate: 0 48px;
-      }
-    }
-    .record-hero[data-hero="media"] .record-hero-backdrop {
-      animation: record-drift linear both;
-      animation-timeline: scroll(root);
-      animation-range: 0 100svh;
-    }
-    .record-hero-inner {
-      animation: record-recede linear both;
-      animation-timeline: scroll(root);
-      animation-range: 30svh 110svh;
-    }
-    [data-client-ready="true"]
-      .record-flow
-      > :is(.record-section, .community-panel) {
-      animation: record-reveal linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 28%;
-    }
   }
 }
 
@@ -1414,4 +1302,23 @@ html[lang="zh-CN"] .error-page h1 {
   .error-page > :nth-child(4) {
     animation-delay: 250ms;
   }
+}
+
+.record-platform .resource-requirements {
+  font-size: 1rem;
+  line-height: 1.6;
+  gap: 12px;
+  padding: 16px 0;
+}
+.record-platform > a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  margin-top: 6px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.record-platform > a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }

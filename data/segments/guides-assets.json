@@ -1,0 +1,722 @@
+[
+  {
+    "id": "ldtk-intgrid-auto-tiles",
+    "name": "LDtk · Turn a painted grid into tiles",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Paint terrain values and let a rule choose which tile appears at their edges.",
+    "detail": "Open the AutoLayers_1_basic sample, select its IntGrid layer and inspect a rule’s neighborhood pattern. Alter the grid in the level, then change the pattern or output tile and compare the generated layer.",
+    "url": "https://ldtk.io/docs/general/auto-layers/",
+    "links": [
+      {
+        "label": "Basic auto-layer project",
+        "url": "https://github.com/deepnight/ldtk/blob/master/app/extraFiles/samples/AutoLayers_1_basic.ldtk"
+      }
+    ],
+    "tags": [
+      "LDtk",
+      "IntGrid",
+      "Auto-tiles",
+      "Rule patterns"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "ldtk-gridvania-world",
+    "name": "LDtk · Lay out a grid of connected rooms",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Arrange separate rooms on a shared grid and read their world positions from an LDtk project.",
+    "detail": "Open WorldMap_GridVania_layout in LDtk. Move and resize a level using the world grid as a guide, then compare its world coordinates and dimensions in the saved project. The layout documentation also illustrates free placement for irregular maps.",
+    "url": "https://ldtk.io/docs/general/world/",
+    "links": [
+      {
+        "label": "GridVania world sample",
+        "url": "https://github.com/deepnight/ldtk/blob/master/app/extraFiles/samples/WorldMap_GridVania_layout.ldtk"
+      }
+    ],
+    "tags": [
+      "LDtk",
+      "GridVania",
+      "Room layout",
+      "World coordinates"
+    ],
+    "stages": [
+      "plan",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "tiled-sewer-automapping",
+    "name": "Tiled · Apply sewer map rules",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Edit a working map and see how Tiled’s rule maps turn matching patterns into finished tiles.",
+    "detail": "Download the sewer_automap example with sewers.tmx, rules.txt and its numbered rule maps. Examine an input/output pair and run AutoMap on the working map. Change one local pattern and run it again to see exactly where the rule applies.",
+    "url": "https://doc.mapeditor.org/en/stable/manual/automapping/",
+    "links": [
+      {
+        "label": "Sewer project and rule maps",
+        "url": "https://github.com/mapeditor/tiled/tree/master/examples/sewer_automap"
+      }
+    ],
+    "tags": [
+      "Tiled 1.12",
+      "Automapping",
+      "Rule maps",
+      "Level art"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "defold-slice-nine-panel",
+    "name": "Defold · Resize a nine-slice panel",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Stretch a GUI panel to different sizes while preserving its decorated corners.",
+    "detail": "The downloadable Defold project starts with a 90 × 91 pixel image and a GUI box node. Inspect its four slice margins and run the size animation. Try changing a margin and compare the corners, borders and center as the panel expands.",
+    "url": "https://defold.com/examples/gui/slice9/",
+    "links": [
+      {
+        "label": "Download the sample project",
+        "url": "https://github.com/defold/examples/releases/latest/download/gui_slice9.zip"
+      }
+    ],
+    "tags": [
+      "Defold",
+      "Nine-slice",
+      "GUI panels",
+      "Responsive art"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "pixijs-bitmap-font-label",
+    "name": "PixiJS · Render a bitmap-font label",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Load bitmap glyphs and their metrics to draw a label from a font atlas.",
+    "detail": "Run the Bitmap XML example in the PixiJS 8 gallery. Inspect how it loads the bitmap font before constructing BitmapText, then change the text or font size. The accompanying guide explains how the font family, glyph coverage and atlas resolution affect the result.",
+    "url": "https://pixijs.com/8.x/examples?example=text_bitmap_xml",
+    "links": [
+      {
+        "label": "Bitmap font loading and glyph coverage",
+        "url": "https://pixijs.com/8.x/guides/components/scene-objects/text/bitmap"
+      }
+    ],
+    "tags": [
+      "PixiJS 8",
+      "Bitmap fonts",
+      "Glyph atlas",
+      "Game UI"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "pixijs-animated-mask",
+    "name": "PixiJS · Animate a graphics mask",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Reveal only the portion of a scene covered by a moving graphics mask.",
+    "detail": "Open the Mask animation example in the PixiJS 8 gallery and inspect the Graphics object used as the mask. Change its shape or animation, then check which parts of the underlying artwork become visible as the mask moves.",
+    "url": "https://pixijs.com/8.x/examples?example=graphics_mask_animation",
+    "links": [
+      {
+        "label": "PixiJS scene objects and masks",
+        "url": "https://pixijs.com/8.x/guides/components/scene-objects"
+      }
+    ],
+    "tags": [
+      "PixiJS 8",
+      "Graphics masks",
+      "2D compositing",
+      "Animation"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-2d-polygon-weights",
+    "name": "Godot · Weight a cutout character to bones",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Turn a supplied character sheet into cutout polygons that bend with a 2D skeleton.",
+    "detail": "Use the guide’s gBot pieces and assembled reference in Godot 4.7. Trace the polygons, arrange the pieces and build a Skeleton2D. Assign vertex weights and rotate a joint to see where a hard seam or a soft bend needs adjustment.",
+    "url": "https://docs.godotengine.org/en/4.7/tutorials/animation/2d_skeletons.html",
+    "links": [
+      {
+        "label": "Download the character parts",
+        "url": "https://docs.godotengine.org/en/4.7/_downloads/411d24b75fb71e4ae65083a28435826d/gBot_pieces.png"
+      }
+    ],
+    "tags": [
+      "Godot 4.7",
+      "2D skinning",
+      "Polygon2D",
+      "Bone weights"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "spine-stretchy-path-rig",
+    "name": "Spine · Build a stretchable limb",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Study how a two-bone IK target, a path and mesh weights work together on a cartoon leg.",
+    "detail": "Download Stretchyman for the matching Spine Professional editor. Move the rear leg’s IK target, compare its behavior with Stretch enabled and inspect the path-constrained bones that carry the mesh. The annotated project shows how the animator controls the limb with a small set of handles.",
+    "url": "https://esotericsoftware.com/spine-examples-stretchyman",
+    "links": [
+      {
+        "label": "Spine path constraints",
+        "url": "https://esotericsoftware.com/spine-path-constraints"
+      }
+    ],
+    "tags": [
+      "Spine Professional",
+      "2D rigging",
+      "Path constraints",
+      "Stretch IK"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "gdevelop-parallax-layers",
+    "name": "GDevelop · Scroll a layered background",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Move background layers at different speeds to suggest depth in a side-scrolling scene.",
+    "detail": "Open the editable Parallax scrolling template in GDevelop and play the scene. Compare the foreground’s motion against a distant layer, then inspect the events and change one layer’s movement. Replay the same section to judge the new depth effect.",
+    "url": "https://gdevelop.io/game-example/free/parallax-scrolling",
+    "links": [
+      {
+        "label": "Tiled sprite object",
+        "url": "https://wiki.gdevelop.io/gdevelop5/objects/tiled_sprite/"
+      }
+    ],
+    "tags": [
+      "GDevelop",
+      "Parallax",
+      "Layered backgrounds",
+      "Side scrolling"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "phaser-particle-emit-zones",
+    "name": "Phaser · Emit particles around shape outlines",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Make one particle emitter trace a circle, ellipse, rectangle, line and triangle.",
+    "detail": "The editable Phaser 4.1 example gives one emitter five edge zones and a colored flare atlas. Change the number of sampled points or the dimensions of a shape, then replay the scene to compare particle spacing around each outline.",
+    "url": "https://phaser.io/oss/examples/v4.1.0/game%20objects/particle%20emitter/view/add-emit-zone",
+    "links": [
+      {
+        "label": "Example JavaScript source",
+        "url": "https://github.com/phaserjs/examples/blob/master/public/src/game%20objects/particle%20emitter/add%20emit%20zone.js"
+      }
+    ],
+    "tags": [
+      "Phaser 4.1",
+      "Particle emitters",
+      "Edge zones",
+      "Geometry"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-canvasitem-sprite-shader",
+    "name": "Godot · Animate a sprite with a shader",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Write a fragment function for a sprite’s color and a vertex function for circular movement.",
+    "detail": "Assign a ShaderMaterial to a Sprite2D in Godot 4.7. Sample the sprite texture, expose a uniform and change it from a script. Add a vertex offset driven by TIME and compare the movement with the sprite’s unchanged node transform.",
+    "url": "https://docs.godotengine.org/en/4.7/tutorials/shaders/your_first_shader/your_first_2d_shader.html",
+    "links": [
+      {
+        "label": "CanvasItem shader reference",
+        "url": "https://docs.godotengine.org/en/4.7/tutorials/shaders/shader_reference/canvas_item_shader.html"
+      }
+    ],
+    "tags": [
+      "Godot 4.7",
+      "CanvasItem shader",
+      "Sprite materials",
+      "Vertex animation"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "bevy-vertex-color-star",
+    "name": "Bevy · Draw a star from colored vertices",
+    "category": "2d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Build an indexed 2D star mesh and render colors stored on its vertices.",
+    "detail": "Run Bevy’s Manual Mesh 2D example and inspect the Rust star builder. Compare its center and outline vertices, triangle indices and color buffer. Adjust a point or its color and follow the custom rendering pipeline to the final shape.",
+    "url": "https://bevy.org/examples/2d-rendering/mesh2d-manual/",
+    "links": [
+      {
+        "label": "Bevy WebGPU version",
+        "url": "https://bevy.org/examples-webgpu/2d-rendering/mesh2d-manual/"
+      }
+    ],
+    "tags": [
+      "Bevy",
+      "2D meshes",
+      "Vertex color",
+      "Rust"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "blender-unwrap-uv-seams",
+    "name": "Blender · Mark seams and unwrap a mesh",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Choose where a mesh will split into UV islands before painting or baking a texture.",
+    "detail": "In Blender 5.3 Edit Mode, select edges, mark them as seams and unwrap the faces. Inspect the islands in the UV Editor, then move a seam and unwrap again. The manual also shows how to recover seam markings from an existing island layout.",
+    "url": "https://docs.blender.org/manual/en/5.3/modeling/meshes/uv/unwrapping/seams.html",
+    "links": [
+      {
+        "label": "UV unwrapping overview",
+        "url": "https://docs.blender.org/manual/en/5.3/modeling/meshes/uv/unwrapping/introduction.html"
+      }
+    ],
+    "tags": [
+      "Blender 5.3",
+      "UV mapping",
+      "Seams",
+      "UV islands"
+    ],
+    "stages": [
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-gridmap-mesh-library",
+    "name": "Godot · Paint a level from modular meshes",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Turn reusable 3D pieces into a MeshLibrary, then paint them onto a GridMap.",
+    "detail": "Download the Godot 4 starter project linked in the 4.7 guide. Inspect its mesh_library_source scene, assign collision shapes to pieces that need them and export the library. Select pieces in the GridMap palette to paint and rotate them in a level.",
+    "url": "https://docs.godotengine.org/en/4.7/tutorials/3d/using_gridmaps.html",
+    "links": [
+      {
+        "label": "GridMap starter project ZIP",
+        "url": "https://github.com/godotengine/godot-docs-project-starters/releases/download/latest-4.x/gridmap_starter.zip"
+      }
+    ],
+    "tags": [
+      "Godot 4.7",
+      "MeshLibrary",
+      "GridMap",
+      "Modular levels"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-static-mesh-collision",
+    "name": "Unreal · Fit collision to a chair",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Build collision that blocks the chair frame while leaving the seat accessible.",
+    "detail": "In Unreal Engine 5.9, open SM_Door and SM_Chair from Starter Content in the Static Mesh Editor. Compare a simple primitive, multiple shapes and automatic convex collision. Check the result in the level, especially the empty space above the cushion.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-collisions-with-static-meshes-in-unreal-engine",
+    "links": [
+      {
+        "label": "Simple and complex collision",
+        "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/simple-versus-complex-collision-in-unreal-engine"
+      }
+    ],
+    "tags": [
+      "Unreal Engine 5.9",
+      "Static meshes",
+      "Collision hulls",
+      "Level props"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-animation-tree-states",
+    "name": "Godot · Connect animation states in a graph",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Turn clips in an AnimationPlayer into named states with explicit transitions.",
+    "detail": "Point a Godot 4.7 AnimationTree at a character’s AnimationPlayer and choose a state-machine root. Add clips, connect transitions and send the playback object to a target state with travel(). Watch which path the graph takes and tune the transition’s crossfade.",
+    "url": "https://docs.godotengine.org/en/4.7/tutorials/animation/animation_tree.html",
+    "links": [
+      {
+        "label": "State machine playback API",
+        "url": "https://docs.godotengine.org/en/4.7/classes/class_animationnodestatemachineplayback.html"
+      }
+    ],
+    "tags": [
+      "Godot 4.7",
+      "AnimationTree",
+      "State machines",
+      "Transitions"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "threejs-ccdik-hand-target",
+    "name": "Three.js · Pose a hand with an IK target",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Move a target and watch a character’s arm joints solve the reach in real time.",
+    "detail": "The Three.js example loads a rigged character and attaches transform controls to its left-hand target. Drag the control, toggle automatic IK updates or apply a single update, then inspect the chain passed to CCDIKSolver in the example source.",
+    "url": "https://threejs.org/examples/webgl_animation_skinning_ik.html",
+    "links": [
+      {
+        "label": "Source and scene credits",
+        "url": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/webgl_animation_skinning_ik.html"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "CCDIKSolver",
+      "Skeletal animation",
+      "Inverse kinematics"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "threejs-morph-target-shapes",
+    "name": "Three.js · Blend two mesh shape targets",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Use independent sliders to round and twist a cube without changing its topology.",
+    "detail": "Open the Morph Targets example and compare Spherify, Twist and both together. The source builds two alternate vertex-position arrays for one subdivided cube and assigns them to morphAttributes.position. Trace how the sliders change morphTargetInfluences.",
+    "url": "https://threejs.org/examples/webgl_morphtargets.html",
+    "links": [
+      {
+        "label": "Morph-target source",
+        "url": "https://github.com/mrdoob/three.js/blob/dev/examples/webgl_morphtargets.html"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "Morph targets",
+      "Mesh deformation",
+      "Vertex positions"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "bevy-custom-vertex-color",
+    "name": "Bevy · Send a custom attribute to a material",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Pass an extra blend color from a cube’s vertex buffer into a WGSL material shader.",
+    "detail": "Run the browser example and inspect the Rust definition of ATTRIBUTE_BLEND_COLOR. Follow its format and shader location from the mesh to the material pipeline, then change the stored value and compare the cube’s shading.",
+    "url": "https://bevy.org/examples/shaders/custom-vertex-attribute/",
+    "links": [
+      {
+        "label": "Bevy WebGPU version",
+        "url": "https://bevy.org/examples-webgpu/shaders/custom-vertex-attribute/"
+      }
+    ],
+    "tags": [
+      "Bevy",
+      "WGSL",
+      "Vertex attributes",
+      "Custom materials"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "unreal-niagara-ribbon-trail",
+    "name": "Unreal · Draw a continuous Niagara ribbon",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Connect spawned particles with a ribbon renderer to produce a continuous trail.",
+    "detail": "In Epic’s Unreal Engine 5.9 lesson, build a Niagara system with a ribbon renderer and the plugin’s DefaultRibbonMaterial. Set a continuous spawn rate and inspect the system in a level. Compare changes in width, color and particle lifetime against the illustrated result.",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/how-to-create-a-ribbon-effect-in-niagara-for-unreal-engine",
+    "links": [
+      {
+        "label": "Niagara effects tutorials",
+        "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/tutorials-for-niagara-effects-in-unreal-engine"
+      }
+    ],
+    "tags": [
+      "Unreal Engine 5.9",
+      "Niagara",
+      "Ribbon renderer",
+      "Particle trails"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "babylon-baked-level-lightmap",
+    "name": "Babylon.js · Bake lighting for a test level",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Bake lighting onto a second UV set in Blender and inspect it on a Babylon.js level.",
+    "detail": "Start with the guide’s blockout and separate the tiling material UVs from a packed lightmap layout. Bake the level lighting in Blender, then inspect the Babylon.js Playground where the lightmap is applied. Compare surface lighting across the walls and floor.",
+    "url": "https://doc.babylonjs.com/guidedLearning/lightmaps/",
+    "links": [
+      {
+        "label": "Finished scene in the Playground",
+        "url": "https://playground.babylonjs.com/#SSD1Q5#1"
+      }
+    ],
+    "tags": [
+      "Babylon.js",
+      "Blender",
+      "Lightmaps",
+      "Secondary UVs"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "threejs-project-mesh-decals",
+    "name": "Three.js · Project decals onto a mesh",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Click a curved model to stamp decals that follow its surface.",
+    "detail": "The interactive Three.js example raycasts against the Lee Perry-Smith head. Use the scale and rotation controls to compare stamps. Inspect how the surface hit position and orientation are passed to DecalGeometry, then remove the decals and repeat on another part of the mesh.",
+    "url": "https://threejs.org/examples/webgl_decals.html",
+    "links": [
+      {
+        "label": "Source and model credits",
+        "url": "https://github.com/mrdoob/three.js/blob/dev/examples/webgl_decals.html"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "DecalGeometry",
+      "Raycasting",
+      "Surface details"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "blockbench-bedrock-robot",
+    "name": "Blockbench · Model and animate a Bedrock robot",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Build a cube-based robot with named bones, a painted texture and its own animation.",
+    "detail": "Follow the Blockbench wiki’s Minecraft Bedrock exercise. Organize the cubes under a bone hierarchy, place pivots, paint a texture template and keyframe the robot. The final section connects the animation to the entity through a Bedrock animation controller.",
+    "url": "https://www.blockbench.net/wiki/guides/bedrock-modeling/",
+    "links": [
+      {
+        "label": "Bedrock entity modeling and animation",
+        "url": "https://learn.microsoft.com/en-us/minecraft/creator/documents/entitymodelingandanimation?view=minecraft-bedrock-stable"
+      }
+    ],
+    "tags": [
+      "Blockbench",
+      "Minecraft Bedrock",
+      "Cube modeling",
+      "Character animation"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "id": "khronos-toy-car-pbr",
+    "name": "glTF · Inspect layered materials on a toy car",
+    "category": "3d",
+    "type": "tutorial",
+    "collection": "learning",
+    "summary": "Compare clearcoat, transmission and sheen on a single downloadable glTF 2.0 asset.",
+    "detail": "Open Toy Car in the Khronos sample viewer, switch among its eight cameras and inspect how the glTF materials describe the surfaces. Download the GLB or read the JSON version to locate KHR_materials_clearcoat, KHR_materials_transmission and KHR_materials_sheen.",
+    "url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar",
+    "links": [
+      {
+        "label": "Open Toy Car in the sample viewer",
+        "url": "https://github.khronos.org/glTF-Sample-Viewer-Release/?model=https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+      }
+    ],
+    "tags": [
+      "glTF 2.0",
+      "PBR",
+      "Clearcoat",
+      "Transmission",
+      "Sheen"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-03"
+  }
+]

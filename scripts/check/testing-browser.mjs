@@ -10,7 +10,7 @@ const bundle = await build({
   stdin: {
     contents: `
       export * from './website/content/testing-browser';
-      export * from './website/content/directory-search';
+      export { findTestingTools, testingToolGroups } from './website/content/testing-execution-tools';
       export { testingBrandIdentities } from './website/content/testing-brand-identities';
     `,
     resolveDir: root,
@@ -45,31 +45,18 @@ for (const entries of [english, chinese]) {
   assert.deepEqual(ids(find("3D动画")), ids(find("3D 动画")));
   assert.equal(find("MiniGrid，BabyAI")[0]?.id, "minigrid");
 }
-const resourceEntries = registry.all("resource");
-const resourceText = runtime.buildResourceSearchText(
-  resourceEntries,
-  translated.all("resource"),
-);
-function findResources(query) {
-  const search = browser.parseDirectorySearchQuery(query);
-  return resourceEntries
-    .filter((entry) => runtime.matchesSearch(resourceText[entry.id], search))
-    .sort((a, b) => browser.compareDirectoryTitles(search, a.title, b.title));
-}
-assert.deepEqual(ids(findResources("Game CI")), ids(findResources("GameCI")));
-assert.equal(findResources("Game CI")[0]?.id, "game-ci");
-assert.equal(findResources("GdUnit 4")[0]?.id, "gdunit4");
-assert.ok(
-  findResources("虚幻引擎").some((entry) => entry.id === "unreal-engine"),
-);
-assert.deepEqual(
-  ids(findResources("Godot测试")),
-  ids(findResources("Godot 测试")),
-);
-assert.deepEqual(
-  ids(findResources("Unity，测试")),
-  ids(findResources("Unity 测试")),
-);
+const toolTitles = (query) =>
+  browser.findTestingTools(query).map((tool) => tool.title);
+assert.deepEqual(toolTitles("Game CI"), toolTitles("GameCI"));
+assert.equal(toolTitles("Game CI")[0], "GameCI");
+assert.equal(toolTitles("GdUnit 4")[0], "GdUnit4");
+assert.ok(toolTitles("虚幻引擎").includes("Unreal Insights"));
+assert.deepEqual(toolTitles("Godot测试"), toolTitles("Godot 测试"));
+assert.ok(toolTitles("Godot测试").includes("GUT · Godot Unit Test"));
+assert.deepEqual(toolTitles("Unity，测试"), toolTitles("Unity 测试"));
+assert.ok(toolTitles("Unity，测试").includes("Unity Test Framework"));
+for (const { tools } of browser.testingToolGroups)
+  for (const tool of tools) assert.equal(new URL(tool.url).protocol, "https:");
 
 const logoEntries = Object.entries(browser.testingBrandIdentities);
 const indexedIds = new Set(ids(english));
@@ -82,8 +69,10 @@ for (const [id, logo] of logoEntries) {
     logo.logoSourceUrl?.startsWith("https://"),
     `${id}: use a public logo source`,
   );
-  assert.match(logo.asset, /^logos\/[a-z0-9.-]+\.(?:png|svg|webp|jpe?g)$/);
+  assert.match(logo.asset, /^logos\/[a-z0-9.-]+\.(?:png|svg|webp|jpe?g|ico)$/);
   const bytes = await readFile(resolve(root, "website/public", logo.asset));
+  if (logo.asset.endsWith(".ico"))
+    assert.equal(bytes.readUInt32LE(), 65536, `${id}: invalid ICO header`);
   assert.equal(
     createHash("sha256").update(bytes).digest("hex"),
     logo.sha256,

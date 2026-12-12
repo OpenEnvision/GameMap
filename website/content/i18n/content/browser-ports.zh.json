@@ -29,8 +29,5 @@
   },
   "example:browser-port-22": {
     "description": "Quake II 多人浏览器移植参考，页面注明 FTE QuakeWorld；未验证完整战役版本。 注意：页面称最多八人多人模式；不参与公共对局，资产版本及战役完整性未确认。 仅核对公开文字，未运行、加载资产、登录或参加多人游戏。"
-  },
-  "collection:wasm-arcade-repository-catalogue": {
-    "description": "WASM Arcade 的公开仓库索引，涉及源码移植、模拟等运行方式。各项目的代码、ROM 与资产采用各自的许可。"
   }
 }

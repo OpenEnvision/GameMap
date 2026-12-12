@@ -1,9 +1,7 @@
 import { reactRouter } from "@react-router/dev/vite";
 import tailwindcss from "@tailwindcss/vite";
-import { fumadocsMdx } from "fumadocs-mdx/vite";
 import { defineConfig } from "vite";
 import { fileURLToPath } from "node:url";
-import rehypeRaw from "rehype-raw";
 
 const base =
   "/" +
@@ -15,7 +13,7 @@ export default defineConfig({
   publicDir: fileURLToPath(new URL("./website/public", import.meta.url)),
   optimizeDeps: {
     // Fumadocs serves its ESM modules as source. Prepare the shared UI runtime
-    // together so first-page/document imports cannot replace the React chunks.
+    // together so lazy imports cannot replace the React chunks.
     include: [
       "lucide-react",
       "next-themes",
@@ -38,32 +36,5 @@ export default defineConfig({
       "@radix-ui/react-tabs",
     ],
   },
-  plugins: [
-    fumadocsMdx({
-      globalOptions: {
-        mdxOptions: {
-          // Content is Markdown, never executable expressions supplied by catalog editors.
-          format: "md",
-          remarkImageOptions: { useImport: false },
-          rehypePlugins: (plugins) => [
-            [
-              rehypeRaw,
-              {
-                passThrough: [
-                  "mdxjsEsm",
-                  "mdxJsxFlowElement",
-                  "mdxJsxTextElement",
-                  "mdxFlowExpression",
-                  "mdxTextExpression",
-                ],
-              },
-            ],
-            ...plugins,
-          ],
-        },
-      },
-    }),
-    tailwindcss(),
-    reactRouter(),
-  ],
+  plugins: [tailwindcss(), reactRouter()],
 });

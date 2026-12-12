@@ -1,0 +1,107 @@
+.ix-hero.ix-illustrated {
+  padding-block: clamp(16px, 2vw, 28px);
+}
+.ix-illustrated .ix-hero-inner {
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(148px, 13vw, 190px);
+  justify-content: center;
+  align-items: start;
+  flex-direction: column;
+}
+.ix-scenery {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 auto;
+  width: 50%;
+  height: 100%;
+  border-radius: var(--radius-lg, 18px);
+  object-fit: cover;
+  object-position: 69% center;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 45%);
+  pointer-events: none;
+}
+.ix-illustrated .ix-hero-copy {
+  width: 58%;
+  padding-block: 6px;
+}
+.ix-hero-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+}
+.ix-hero-title .ix-count {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 550;
+}
+.ix-hero-title .ix-count strong {
+  font-size: 1.08rem;
+  letter-spacing: -0.01em;
+}
+.ix-illustrated .ix-lede {
+  margin-block: 10px 4px;
+  max-width: 58ch;
+  line-height: 1.48;
+  text-wrap: balance;
+}
+.ix-illustrated .agent-hub-links {
+  justify-content: flex-start;
+}
+.ix-illustrated .paper-index-link {
+  margin-top: 8px;
+  padding-inline: 0;
+  min-height: 36px;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+}
+.ix-illustrated .paper-index-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 990px) {
+  .ix-illustrated .ix-hero-copy {
+    width: 63%;
+  }
+  .ix-scenery {
+    width: 41%;
+  }
+}
+@media (max-width: 720px) {
+  .ix-illustrated .ix-hero-inner {
+    min-height: 0;
+  }
+  .ix-illustrated .ix-hero-copy {
+    width: 100%;
+    padding-block: 0;
+  }
+  .ix-hero-title {
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    min-height: 80px;
+    width: 66%;
+  }
+  .ix-scenery {
+    width: 44%;
+    height: 80px;
+    object-position: 74% center;
+    border-radius: 12px;
+    mask-image: linear-gradient(90deg, transparent 2%, #000 40%);
+  }
+  .ix-illustrated .ix-lede {
+    max-width: none;
+    text-wrap: pretty;
+  }
+  .ix-illustrated .paper-index-link {
+    min-height: 44px;
+    margin-top: 0;
+  }
+  .ix-hero.ix-illustrated {
+    padding-bottom: 12px;
+  }
+}

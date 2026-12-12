@@ -37,7 +37,7 @@ export const openGameCases: LearningPath[] = [
       url: 'https://github.com/leigest519/OpenGame#playable-demos',
       note: 'The authors identify the gallery games as generated end to end from single prompts and publish each brief beside its source archive.',
     },
-    resourceIds: ['opengame', 'codex-browser-games', 'playwright-mcp'],
+    resourceIds: ['opengame', 'codex-browser-games'],
   },
   {
     id: 'opengame-marvel-platformer',
@@ -75,7 +75,7 @@ export const openGameCases: LearningPath[] = [
       url: 'https://github.com/leigest519/OpenGame#playable-demos',
       note: 'Listed in the authors’ single-prompt generated-game gallery, with the original platformer brief and an exact source download.',
     },
-    resourceIds: ['opengame', 'codex-browser-games', 'playwright-mcp'],
+    resourceIds: ['opengame', 'codex-browser-games'],
   },
   {
     id: 'opengame-arithmancy-card-battle',
@@ -113,7 +113,7 @@ export const openGameCases: LearningPath[] = [
       url: 'https://github.com/leigest519/OpenGame#playable-demos',
       note: 'The official README pairs this generated game with the original educational battle brief and its full project archive.',
     },
-    resourceIds: ['opengame', 'codex-browser-games', 'playwright-mcp'],
+    resourceIds: ['opengame', 'codex-browser-games'],
   },
   {
     id: 'opengame-mandalorian-shooter',
@@ -151,6 +151,6 @@ export const openGameCases: LearningPath[] = [
       url: 'https://github.com/leigest519/OpenGame#playable-demos',
       note: 'The authors publish the original top-down shooter brief, live gallery entry, and full generated project together.',
     },
-    resourceIds: ['opengame', 'codex-browser-games', 'playwright-mcp'],
+    resourceIds: ['opengame', 'codex-browser-games'],
   },
 ]

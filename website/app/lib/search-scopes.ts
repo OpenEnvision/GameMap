@@ -1,8 +1,5 @@
-import { unlocalizedPath } from "../../content/locale";
-
 export const searchScopes = [
   ["all", "Entire site"],
-  ["docs", "Learn"],
   ["tools", "Tools"],
   ["games", "Games"],
   ["papers", "Papers"],
@@ -12,17 +9,17 @@ export const searchScopes = [
 export type SearchScope = (typeof searchScopes)[number][0];
 
 const kindsByScope: Record<Exclude<SearchScope, "all">, readonly string[]> = {
-  docs: ["document"],
   tools: ["resource", "agent", "testing", "testing-pack", "demo"],
   games: ["example", "foundation", "threejs-game", "collection"],
   papers: ["paper"],
   repositories: ["repository-research"],
 };
 
-export function searchScopeForPath(pathname: string): SearchScope {
-  return /^\/docs(?:\/|$)/.test(unlocalizedPath(pathname)) ? "docs" : "all";
-}
+// A cached index can contain kinds whose routes have been retired.
+const searchableKinds = new Set(Object.values(kindsByScope).flat());
 
 export function searchKindInScope(kind: string, scope: SearchScope) {
-  return scope === "all" || kindsByScope[scope].includes(kind);
+  return scope === "all"
+    ? searchableKinds.has(kind)
+    : kindsByScope[scope].includes(kind);
 }

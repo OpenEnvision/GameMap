@@ -74,8 +74,8 @@ npm run check:build
 | 字段              | 取值与指导                                                                                                  |
 | --------------- | ------------------------------------------------------------------------------------------------------ |
 | `collection`    | 必填。根据条目的用途选择 `tools`、`learning` 或 `research`，再选择主题。 |
-| `category`      | `agents`、`engines`、`2d`、`3d`、`audio`、`production`、`runtime`、`testing`、`publishing` 或 `world`；按主要开发用途选择，独立于游戏维度 |
-| `type`          | `agent`、`framework`、`skill`、`benchmark`、`paper`、`docs`、`tool`、`community`、`dataset`、`tutorial` 或 `platform`；描述条目本身，而非其发布者 |
+| `category`      | `agents`、`engine-mcp`、`engines`、`2d`、`3d`、`audio`、`production` 或 `publishing`。按主要开发用途选择，独立于游戏维度。 |
+| `type`          | `agent`、`model`、`mcp`、`framework`、`skill`、`benchmark`、`paper`、`docs`、`tool`、`community`、`dataset`、`tutorial` 或 `platform`；描述条目本身，而非其发布者 |
 | `stages`        | 从 `plan`、`code`、`assets`、`scene`、`test`、`ship`、`runtime` 和 `world` 中选择                                 |
 | `dimensions`    | 从 `2d`、`3d` 和 `world` 中选择                                                                              |
 | `links`, `year` | 可选；链接应指向能够支持其标签含义的具体页面。论文优先使用首个预印本的年份                                                                  |
@@ -90,7 +90,9 @@ npm run check:build
 | `learning` | 完整指南、教程、官方文档、示例项目与实用工程文章。 |
 | `research` | 论文、基准、评估协议与研究原型。仅公开管线代码，并不意味着研究原型已经成为生产工具。 |
 
-分类用于描述主要用途：`agents` 涵盖智能体与引擎桥接；`engines` 涵盖引擎与渲染；`2d` 涵盖 2D 美术与精灵；`3d` 涵盖 3D 资产与动画；`audio` 涵盖音效与语音；`production` 涵盖游戏创作与设计；`runtime` 涵盖运行时 AI 与 NPC；`testing` 涵盖测试与质量保障；`publishing` 涵盖发行；`world` 涵盖世界模型。旧分类 ID 保持稳定以保留链接，显示名称则遵循这些含义。使用 `dimensions` 表示对 2D/3D 的适用性：Unity MCP 桥接即使控制 3D 场景，也应归入 `agents`；音频、测试与发行资源应分别使用对应的用途分类。
+编程代理及其项目工作流归入 `agents`。通过 MCP 把编程客户端连接到游戏引擎的服务归入 `engine-mcp`，类型为 `mcp`。例如，能编辑场景的 Unity MCP 服务归入 `engine-mcp`，它对 2D 和 3D 的支持记录在 `dimensions` 字段中。
+
+游戏引擎与渲染库归入 `engines`，2D 美术与精灵归入 `2d`，3D 资产与动画归入 `3d`，声音与语音归入 `audio`。游戏创作与设计使用 `production`，发行使用 `publishing`。
 
 按步骤展开的学习资料使用 `tutorial`，游戏发行或分发平台使用 `platform`。`community` 仅用于实际社区或学习中心；社区作者撰写的教程仍应使用 `tutorial` 或 `docs` 类型。`runtime` 阶段用于 AI 或 NPC 行为，而非普通资产加载；`world` 阶段和维度用于世界模型工作，而非所有程序化地形或噪声库。
 

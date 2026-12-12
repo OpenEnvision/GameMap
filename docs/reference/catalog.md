@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **143 resources** across engines, assets, coding agents, production, and research. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **376 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.github.io/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -10,7 +10,7 @@ This catalog lists **143 resources** across engines, assets, coding agents, prod
 - [Game examples: playable builds and creator sources](https://openenvision.github.io/GameMap/examples/)
 - [Coding agents: skills, engine bridges, and evaluations](../ecosystem/agents.md)
 - [Testing library: games, AI environments, assets, rigs, and motion data](testing-library.md)
-- [Contributing and data maintenance](../../CONTRIBUTING.md) · [Structured JSON](../../data/resources.json)
+- [Structured JSON](../../data/resources.json)
 
 ## How to read the map
 
@@ -19,27 +19,55 @@ This catalog lists **143 resources** across engines, assets, coding agents, prod
 | Model / coding agent / harness | Reasoning, code changes, and tool execution | Actual tools, runtime feedback, and supported tasks |
 | Skill / MCP / CLI | Domain knowledge and engine editing | Real SKILL.md files, protocols, and editor operations |
 | Framework / tool | Organizing generation or completing a production task | Inputs, outputs, project formats, and release status |
-| Benchmark | Repeatable development evaluation | Tasks, scoring scripts, environments, and versions |
-| Paper / world model | Executable state, neural simulation, or hybrid rendering | World representation, action interface, long-term consistency, and public availability |
+| Guide / sample project | Learning a production workflow in context | Supported version, editable files, setup, and licensing |
 
-**Example.** If you need to replace one rigged character, check the source format, the included textures and animation, and whether your engine can open the exported asset. Use the detail section of a candidate to find its deliverables before trying the demo. For a study of game agents, start from the action interface and the available evaluation artifacts. A world-model recording can show what the renderer produced from a specific input; it leaves scene editing and game-state access to be checked separately.
+**Example.** To replace a rigged character, check the source format, included textures and animations, and whether your engine can open the exported asset. Open the resource details for file formats and official instructions. For a sample project, check the documented engine version and license before reusing its content.
 
 ## Contents
 
-- [1. Agents & engine bridges](#agents) — 21 resources
-- [2. Engines & rendering](#engines) — 14 resources
-- [3. 2D art & sprites](#2d) — 7 resources
-- [4. 3D assets & animation](#3d) — 18 resources
-- [5. Audio & voice](#audio) — 15 resources
-- [6. Game creation & design](#production) — 19 resources
-- [7. Runtime AI & NPCs](#runtime) — 3 resources
-- [8. Testing & QA](#testing) — 18 resources
-- [9. Publishing](#publishing) — 8 resources
-- [10. World models](#world) — 20 resources
+- [1. Coding agents](#agents) — 26 resources
+- [2. Engine & creation MCP servers](#engine-mcp) — 14 resources
+- [3. Engines & rendering](#engines) — 101 resources
+- [4. 2D art & sprites](#2d) — 39 resources
+- [5. 3D assets & animation](#3d) — 50 resources
+- [6. Audio & voice](#audio) — 39 resources
+- [7. Game creation & design](#production) — 80 resources
+- [8. Publishing](#publishing) — 27 resources
 
 <a id="agents"></a>
 
-## Agents & engine bridges
+## Coding agents
+
+### Coding model
+
+| Resource | Purpose and scope | Collection | Stages |
+| --- | --- | --- | --- |
+| [GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol) | Turn a gameplay rule into a first playable script with OpenAI’s coding model. | Tools & platforms | Coding / Testing |
+| [Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5) | Trace a gameplay bug through existing scripts and review a focused fix. | Tools & platforms | Coding / Testing |
+| [Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) | Prototype a 3D browser game with WebGL, from terrain shaders to movement physics. | Tools & platforms | Coding / Testing |
+
+<details>
+<summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol)**
+
+Start with a small mechanic, such as a dash with a cooldown. Give the model the movement script and the intended behavior, then ask for the input handling and a test for repeated presses.
+
+Tags: `OpenAI` · `Gameplay scripting` · `Prototyping`. Source reviewed: 2026-12-03.
+
+**[Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5)**
+
+Give Sonnet the steps that reproduce the bug and the scripts that handle the affected state. For a pickup that awards points twice, ask it to trace the collision callbacks and propose a regression test.
+
+Tags: `Anthropic` · `Debugging` · `Code review`. Source reviewed: 2026-12-03.
+
+**[Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)**
+
+Google’s demo used Neon in Antigravity to build a first-person ski simulator from real elevation data. The project combines custom shaders, ski physics and spatial audio. Its terrain and movement systems make useful starting points for a smaller prototype.
+
+Tags: `Google DeepMind` · `WebGL` · `Shaders`. Source reviewed: 2026-12-03.
+
+</details>
 
 ### Agent
 
@@ -47,10 +75,20 @@ This catalog lists **143 resources** across engines, assets, coding agents, prod
 | --- | --- | --- | --- |
 | [OpenAI Codex](https://learn.chatgpt.com/docs/codex/cli) | A general-purpose coding agent for reading, editing, running commands, and reviewing code in a local repository. | Tools & platforms | Planning / Coding / Testing / Shipping |
 | [Claude Code](https://code.claude.com/docs/en/overview) | A coding agent that reads and edits projects, runs tools, and supports skills, hooks, and MCP through terminal and IDE interfaces. | Tools & platforms | Planning / Coding / Testing / Shipping |
-| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | Google's open-source terminal coding agent with file access, shell tools, extensions, and MCP support. | Tools & platforms | Planning / Coding / Testing |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | Google’s open-source terminal agent for existing Gemini Code Assist customers and legacy paid API or Vertex credentials. | Tools & platforms | Planning / Coding / Testing |
 | [OpenCode](https://opencode.ai/docs/) | An open-source coding agent with multiple model providers, Plan / Build modes, and project instructions. | Tools & platforms | Planning / Coding / Testing |
 | [Cline](https://github.com/cline/cline) | An open-source coding agent with multiple models, Plan / Act modes, project rules, and MCP support. | Tools & platforms | Planning / Coding / Testing |
 | [Aider](https://github.com/Aider-AI/aider) | A terminal AI pair-programming tool built around repository maps, Git changes, and lint and test feedback. | Tools & platforms | Coding / Testing |
+| [Google Antigravity](https://antigravity.google/docs/getting-started?tab=cli) | Use Google’s coding agent from the agy terminal, the desktop app, or an editor extension. | Tools & platforms | Planning / Coding / Testing |
+| [Qoder](https://qoder.com/) | Work with a repository-aware agent in Qoder’s IDE, JetBrains plugin or terminal. | Tools & platforms | Planning / Coding / Testing |
+| [TRAE · TraeCode](https://www.trae.ai/ide/) | Edit code in TRAE’s IDE or hand a feature to its SOLO agent. | Tools & platforms | Planning / Coding / Testing |
+| [Kiro](https://kiro.dev/) | Turn a feature idea into requirements, a design and a task list before Kiro implements it. | Tools & platforms | Planning / Coding / Testing |
+| [Qwen Code](https://github.com/QwenLM/qwen-code) | Run the open-source Qwen Code agent in a game repository from a terminal or editor. | Tools & platforms | Planning / Coding / Testing |
+| [Kilo Code](https://github.com/Kilo-Org/kilocode) | Switch models mid-task in an open-source coding agent for VS Code, JetBrains and the terminal. | Tools & platforms | Planning / Coding / Testing |
+| [goose](https://github.com/aaif-goose/goose) | Build and test with the same open-source agent in a desktop app or terminal. | Tools & platforms | Planning / Coding / Testing |
+| [JetBrains Junie](https://junie.jetbrains.com/) | Use JetBrains IDE inspections to check the code that Junie changes. | Tools & platforms | Planning / Coding / Testing |
+| [Devin Desktop](https://devin.ai/desktop) | The successor to Windsurf runs Devin Local alongside a full code editor. | Tools & platforms | Planning / Coding / Testing |
+| [Replit Agent](https://replit.com/products/agent) | Build and preview a browser game inside a Replit-hosted project. | Tools & platforms | Planning / Coding / Testing |
 | [Cursor](https://cursor.com/docs/agent/overview) | Use Cursor’s editor agent to navigate a game codebase, edit files, and run local builds or tests. | Tools & platforms | Planning / Coding / Testing |
 | [GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-agent-mode) | Use IDE agent mode for multi-file game-code changes and terminal-assisted verification. | Tools & platforms | Coding / Testing |
 
@@ -61,37 +99,97 @@ This catalog lists **143 resources** across engines, assets, coding agents, prod
 
 Useful as the main code execution loop for a game project: break down gameplay, maintain scripts, run builds, and inspect failures. Engine integration still requires a CLI, editor bridge, or MCP server; compiling successfully does not establish that a game is playable.
 
-Tags: `CLI` · `General-purpose agent` · `Code review` · `MCP` · `Skills`. Source reviewed: 2026-10-18. Further reading: [Official game workflow](https://learn.chatgpt.com/use-cases/browser-games)
+Tags: `Terminal` · `IDE` · `Desktop` · `Web` · `CLI` · `General-purpose agent` · `Code review` · `MCP` · `Skills`. Source reviewed: 2026-10-18. Further reading: [Official game workflow](https://learn.chatgpt.com/use-cases/browser-games)
 
 **[Claude Code](https://code.claude.com/docs/en/overview)**
 
 Can develop game scripts, migrate architecture, troubleshoot builds, and connect to Unity, Godot, or UE through community MCP servers. Use CLAUDE.md, skills, and editor state together; one MCP demonstration does not establish complete engine automation.
 
-Tags: `CLI` · `General-purpose agent` · `MCP` · `Skills` · `Hooks`. Source reviewed: 2026-10-18. Further reading: [Official repository and examples](https://github.com/anthropics/claude-code)
+Tags: `Terminal` · `IDE` · `Desktop` · `Web` · `CLI` · `General-purpose agent` · `MCP` · `Skills` · `Hooks`. Source reviewed: 2026-10-18. Further reading: [Official repository and examples](https://github.com/anthropics/claude-code)
 
 **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**
 
-Can help understand game projects, edit scripts, and drive editors through MCP. The official README states that Antigravity CLI replaced Gemini CLI for unpaid-tier and Google One users on June 18, 2026, and that Gemini CLI is not optimized for the latest Gemini models. Check the account-specific migration guidance before choosing this entry point.
+Free individual access and Google AI Pro or Ultra subscriptions moved to Antigravity CLI on June 18, 2026. For a new game project with one of those accounts, use agy. The original gemini command still serves eligible Code Assist organizations and legacy paid credentials.
 
-Tags: `CLI` · `Google` · `MCP` · `Open source` · `Migration guidance`. Source reviewed: 2026-10-18. Further reading: [Official documentation](https://geminicli.com/docs/)
+Tags: `Terminal` · `CLI` · `Google` · `MCP` · `Open source` · `Migration guidance`. Source reviewed: 2026-12-03. Further reading: [Official documentation](https://geminicli.com/docs/) · [Migration to Antigravity CLI](https://antigravity.google/docs/cli/gcli-migration/)
 
 **[OpenCode](https://opencode.ai/docs/)**
 
 Useful for planning and editing game projects with independently selected providers and models. Pin V1 or V2: the V2 migration guide documents incompatible plugin/server APIs, external-directory access allowed by default, and no running LSP or LSP diagnostics despite accepted configuration. Validate permissions, MCP integrations, and compiler/test feedback for the chosen version; editor and gameplay inspection still require separate tools.
 
-Tags: `CLI` · `Multiple models` · `Plan / Build` · `Open source` · `AGENTS.md`. Source reviewed: 2026-10-18. Further reading: [Source code](https://github.com/anomalyco/opencode) · [V1 to V2 migration boundaries](https://opencode.ai/v2/docs/migrate-v1/)
+Tags: `Terminal` · `Desktop` · `CLI` · `Multiple models` · `Plan / Build` · `Open source` · `AGENTS.md`. Source reviewed: 2026-10-18. Further reading: [Source code](https://github.com/anomalyco/opencode) · [V1 to V2 migration boundaries](https://opencode.ai/v2/docs/migrate-v1/)
 
 **[Cline](https://github.com/cline/cline)**
 
 Useful for reviewing and editing game code in an IDE or CLI, with build output and MCP editor tools in the feedback loop. Reuse .clinerules and skills to capture engine conventions; editor operations depend on the specific bridge service.
 
-Tags: `IDE` · `CLI` · `Multiple models` · `MCP` · `Plan / Act`. Source reviewed: 2026-10-18. Further reading: [Documentation](https://docs.cline.bot/)
+Tags: `Terminal` · `IDE` · `Desktop` · `CLI` · `Multiple models` · `MCP` · `Plan / Act`. Source reviewed: 2026-10-18. Further reading: [Documentation](https://docs.cline.bot/)
 
 **[Aider](https://github.com/Aider-AI/aider)**
 
 Useful for changes across files, refactoring, and testable logic in existing game projects, with model options including DeepSeek. It accepts supplied screenshots with a vision-capable model. Its code editing workflow does not directly control Unity, UE, or Blender editors; automated screenshot capture and game interaction need a separate setup.
 
-Tags: `CLI` · `Git` · `Repository map` · `Multiple models` · `Refactoring`. Source reviewed: 2026-10-19. Further reading: [User documentation](https://aider.chat/docs/) · [Screenshot and image input](https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/docs/usage/images-urls.md#L11-L27)
+Tags: `Terminal` · `CLI` · `Git` · `Repository map` · `Multiple models` · `Refactoring`. Source reviewed: 2026-10-19. Further reading: [User documentation](https://aider.chat/docs/) · [Screenshot and image input](https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/docs/usage/images-urls.md#L11-L27)
+
+**[Google Antigravity](https://antigravity.google/docs/getting-started?tab=cli)**
+
+Open a game repository with agy to edit scripts and run its build. Existing Gemini CLI users can follow Google’s migration guide to carry over project rules, skills and MCP server settings. Its web dashboard can control an active desktop or CLI session on your machine.
+
+Tags: `Terminal` · `IDE` · `Desktop` · `MCP` · `Web`. Source reviewed: 2026-12-03. Further reading: [Gemini CLI migration guide](https://antigravity.google/docs/cli/gcli-migration/) · [Web remote control](https://antigravity.google/docs/remote-control/)
+
+**[Qoder](https://qoder.com/)**
+
+Give the agent an existing game project and ask it to trace how input reaches the player controller. Its MCP settings let you choose tools and review calls. Qoder also links to a separate product site for China.
+
+Tags: `IDE` · `Terminal` · `Desktop` · `MCP`. Source reviewed: 2026-12-03. Further reading: [MCP configuration](https://docs.qoder.com/user-guide/chat/model-context-protocol) · [Qoder China](https://qoder.cn/)
+
+**[TRAE · TraeCode](https://www.trae.ai/ide/)**
+
+Use IDE mode to tune one movement script alongside the agent. For a larger feature, give SOLO the project context and ask it to plan and implement a first pass. The product site also offers a web workspace.
+
+Tags: `IDE` · `Web` · `SOLO`. Source reviewed: 2026-12-03.
+
+**[Kiro](https://kiro.dev/)**
+
+For a save system, specify what must survive a restart and how to handle an older save. Kiro’s spec workflow makes those decisions reviewable before implementation in a game repository.
+
+Tags: `IDE` · `Terminal` · `Web` · `Specifications`. Source reviewed: 2026-12-03. Further reading: [Spec-driven development](https://kiro.dev/docs/specs/)
+
+**[Qwen Code](https://github.com/QwenLM/qwen-code)**
+
+Use an interactive session to explore unfamiliar gameplay code, or use headless mode for scripted checks. The project also provides a desktop app and an experimental browser interface. Authenticate with a supported subscription or provider key.
+
+Tags: `Terminal` · `IDE` · `Desktop` · `Web` · `Open source`. Source reviewed: 2026-12-03. Further reading: [Documentation](https://qwenlm.github.io/qwen-code-docs/en/)
+
+**[Kilo Code](https://github.com/Kilo-Org/kilocode)**
+
+Keep a gameplay feature in one session while switching between planning and implementation. For example, plan a new enemy’s states, implement its transitions, then inspect the changes in your editor.
+
+Tags: `IDE` · `Terminal` · `Multiple models` · `Open source`. Source reviewed: 2026-12-03. Further reading: [Product website](https://kilo.ai/)
+
+**[goose](https://github.com/aaif-goose/goose)**
+
+Choose a model provider and work through the project’s tic-tac-toe quickstart. Extensions can expose additional tools through MCP, so a game-specific tool can sit alongside the agent’s file and command tools.
+
+Tags: `Desktop` · `Terminal` · `MCP` · `Open source`. Source reviewed: 2026-12-03. Further reading: [Quickstart](https://github.com/aaif-goose/goose/blob/main/documentation/docs/quickstart.md)
+
+**[JetBrains Junie](https://junie.jetbrains.com/)**
+
+Ask Junie in Air to trace a broken call across game scripts, inspect the proposed fix in the IDE and review its diff. The same coding agent is available from the terminal.
+
+Tags: `IDE` · `Terminal` · `Code review`. Source reviewed: 2026-12-03.
+
+**[Devin Desktop](https://devin.ai/desktop)**
+
+Open a game repository and use a worktree to try a change to the character controller. Review the diff and run the game on your machine. The former Cascade agent is retired and new local sessions use Devin Local.
+
+Tags: `IDE` · `Desktop` · `Windsurf` · `Cascade`. Source reviewed: 2026-12-03. Further reading: [Devin Local](https://docs.devin.ai/desktop/devin-local/overview) · [Cascade migration status](https://docs.devin.ai/desktop/cascade)
+
+**[Replit Agent](https://replit.com/products/agent)**
+
+Describe the game rules and ask Agent to create a playable first level. Run it in the project preview and request changes against that version. Code runs inside Replit’s hosted workspace. Local Unity or Unreal editor sessions require a separate workflow.
+
+Tags: `Web` · `Hosted workspace` · `Prototyping`. Source reviewed: 2026-12-03. Further reading: [Agent documentation](https://docs.replit.com/features/agent/overview)
 
 **[Cursor](https://cursor.com/docs/agent/overview)**
 
@@ -103,38 +201,7 @@ Tags: `Coding agent` · `IDE` · `Project rules` · `Terminal`. Source reviewed:
 
 Copilot can propose edits, suggest terminal commands, and iterate on errors. Use the local engine or build runner to validate scripts, scenes, and gameplay. IDE support, credit limits, and administrator policies affect available features.
 
-Tags: `Coding agent` · `VS Code` · `IDE` · `MCP`. Source reviewed: 2026-11-26. Further reading: [GitHub Copilot plans and availability](https://docs.github.com/en/copilot/get-started/plans) · [Copilot IDE integrations](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide)
-
-</details>
-
-### Framework
-
-| Resource | Purpose and scope | Collection | Stages |
-| --- | --- | --- | --- |
-| [OpenHands Software Agent SDK](https://github.com/OpenHands/software-agent-sdk) | A programmable development framework for agents, tools, conversations, workspaces, and server interfaces. | Tools & platforms | Planning / Coding / Testing |
-| [Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview) | Embed Claude Code's tool loop, permissions, sessions, and extensions in Python or TypeScript applications. | Tools & platforms | Planning / Coding / Testing |
-| [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | A minimal shell-based coding-agent research baseline designed for modification and trace inspection. | Research & benchmarks | Coding / Testing |
-
-<details>
-<summary>Inputs, outputs, limitations, and further reading</summary>
-
-**[OpenHands Software Agent SDK](https://github.com/OpenHands/software-agent-sdk)**
-
-Useful for wrapping builds, scene inspections, and tests as agent tools. The Python SDK supports local and remote workspaces; the checked TypeScript client is alpha and supports remote conversations through Agent Server only. Pin client/server versions rather than assuming interface parity. Game-specific tools and acceptance checks still need to be supplied.
-
-Tags: `SDK` · `Python` · `TypeScript` · `Workspaces` · `Reproducible experiments`. Source reviewed: 2026-10-19. Further reading: [SDK documentation](https://docs.openhands.dev/sdk) · [TypeScript client scope and stability](https://github.com/OpenHands/software-agent-sdk/blob/3f3294581ebf40f3bbe5b96aec1d28b7fec96226/clients/typescript/README.md#L1-L19)
-
-**[Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview)**
-
-Runs the Claude Code binary and tool loop inside a process you operate, with Python or TypeScript APIs for permissions, sessions, hooks, and MCP. It can support game-specific repair and validation services, but domain tools, scoring rules, and runtime environments must be supplied. This differs from a Client SDK for direct model calls; the official overview also specifies Anthropic Commercial Terms and separate authentication constraints.
-
-Tags: `SDK` · `Python` · `TypeScript` · `MCP` · `Hooks`. Source reviewed: 2026-10-18.
-
-**[mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent)**
-
-Useful for isolating model, prompt, and environment effects in game code generation and repair, or wrapping headless engine commands. Its minimal loop executes commands in independent subprocesses rather than a persistent shell, so working-directory and environment setup must be carried into each command or script. It is a general software-engineering baseline; playability, visuals, and physics require additional validation.
-
-Tags: `Research baseline` · `Shell` · `Harness` · `Traces` · `Open source`. Source reviewed: 2026-10-18. Further reading: [Predecessor: SWE-agent](https://github.com/SWE-agent/SWE-agent)
+Tags: `IDE` · `Terminal` · `Desktop` · `Web` · `Coding agent` · `VS Code` · `MCP`. Source reviewed: 2026-11-26. Further reading: [GitHub Copilot plans and availability](https://docs.github.com/en/copilot/get-started/plans) · [Copilot IDE integrations](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide) · [Product overview](https://github.com/features/copilot)
 
 </details>
 
@@ -191,11 +258,6 @@ Tags: `Skills` · `Open format` · `Workflows` · `Progressive loading`. Source 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
 | [OpenHands · Agent Canvas](https://github.com/OpenHands/OpenHands) | An open-source development console for managing local, remote, and cloud agent environments. | Tools & platforms | Planning / Coding / Testing / Shipping |
-| [MCP for Unity](https://github.com/CoplayDev/unity-mcp) | A community MCP bridge connecting general-purpose coding agents to the Unity Editor. | Tools & platforms | Coding / Assets / Scenes / Testing / Shipping |
-| [Godot MCP · Coding-Solo](https://github.com/Coding-Solo/godot-mcp) | A community MCP server for launching Godot, running projects, reading logs, and performing basic scene operations. | Tools & platforms | Coding / Scenes / Testing |
-| [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) | A Blender add-on and MCP server for agent-driven modeling, materials, Python execution, and visual feedback. | Tools & platforms | Coding / Assets / Scenes / Testing |
-| [Unreal MCP · chongdashu](https://github.com/chongdashu/unreal-mcp) | A Python MCP server and UE C++ plugin connecting agents to Actors, Blueprints, and viewport controls. | Tools & platforms | Coding / Scenes / Testing |
-| [MCP Unity Editor](https://github.com/CoderGamester/mcp-unity) | A community MCP bridge for querying, editing, and testing Unity projects. | Tools & platforms | Coding / Scenes / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -206,35 +268,117 @@ Can centralize multi-agent tasks, environments, and execution records for game p
 
 Tags: `Agent Canvas` · `Environments` · `Multi-agent` · `Open source` · `Orchestration`. Source reviewed: 2026-10-18. Further reading: [Core SDK](https://github.com/OpenHands/software-agent-sdk)
 
+</details>
+
+<a id="engine-mcp"></a>
+
+## Engine & creation MCP servers
+
+### MCP server
+
+| Resource | Purpose and scope | Collection | Stages |
+| --- | --- | --- | --- |
+| [Unity CLI MCP](https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli) | Connect a coding agent to the Unity Editor through the Unity CLI and the project’s Pipeline package. | Tools & platforms | Coding / Scenes / Testing |
+| [Unreal Editor MCP](https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor) | Create Actors, author Blueprints and edit materials with Epic’s built-in Unreal Editor toolsets. | Tools & platforms | Assets / Scenes / Testing |
+| [Roblox Studio MCP](https://create.roblox.com/docs/studio/mcp) | Explore a place’s DataModel, edit Luau scripts and test the game in Studio play mode. | Tools & platforms | Coding / Scenes / Testing |
+| [Phaser Editor MCP](https://www.phaser.io/oss/docs/phaser-editor/ai/mcp-server) | Create Phaser scenes, place sprites and edit tilemaps in the running Scene Editor. | Tools & platforms | Assets / Scenes |
+| [Cocos Creator MCP](https://github.com/harady/cocos-creator-mcp) | Inspect the scene tree, change component properties and preview the result in Cocos Creator. | Tools & platforms | Coding / Assets / Scenes / Testing |
+| [Defold MCP](https://github.com/zrnge/defold-mcp) | Edit collections and GUI nodes, launch a Defold build and inspect the game’s output. | Tools & platforms | Coding / Scenes / Testing |
+| [GMS MCP](https://github.com/Ampersand-Game-Studios/gms-mcp) | Place room instances, edit object events and build or run a GameMaker project with Igor. | Tools & platforms | Coding / Scenes / Testing |
+| [MCP for Unity](https://github.com/CoplayDev/unity-mcp) | Create GameObjects, edit C# scripts and run tests in the Unity Editor. | Tools & platforms | Coding / Assets / Scenes / Testing / Shipping |
+| [Godot MCP · Coding-Solo](https://github.com/Coding-Solo/godot-mcp) | Add nodes to a scene, run the project and read Godot’s debug output. | Tools & platforms | Coding / Scenes / Testing |
+| [Unreal MCP · chongdashu](https://github.com/chongdashu/unreal-mcp) | Place Actors in a level, connect Blueprint nodes and compile the Blueprint. | Tools & platforms | Coding / Scenes / Testing |
+| [MCP Unity Editor](https://github.com/CoderGamester/mcp-unity) | Inspect Unity scenes, edit GameObjects and Prefabs, then run Unity Test Runner against the changes. | Tools & platforms | Coding / Scenes / Testing |
+| [GDevelop MCP](https://wiki.gdevelop.io/gdevelop5/interface/ai/mcp/) | Create scenes, place instances, add event logic and run gameplay tests in the GDevelop desktop editor. | Tools & platforms | Coding / Scenes / Testing / Shipping |
+| [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) | A Blender add-on and MCP server for agent-driven modeling, materials, Python execution, and visual feedback. | Tools & platforms | Coding / Assets / Scenes / Testing |
+| [PlayCanvas Editor MCP Server](https://developer.playcanvas.com/user-manual/editor/mcp-server/) | Connect an AI coding assistant to PlayCanvas Editor to edit scenes and check the running game. | Tools & platforms | Coding / Scenes / Testing |
+
+<details>
+<summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[Unity CLI MCP](https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli)**
+
+The Unity CLI includes the supported unity mcp server. Install the Pipeline package in a Unity 6.0 LTS or newer project, open it in the Editor, then configure the MCP client through the CLI. This replaces the server previously distributed in the Unity AI Assistant package.
+
+Tags: `Official` · `Unity` · `MCP` · `Unity Pipeline` · `Editor automation`. Source reviewed: 2026-12-03.
+
+**[Unreal Editor MCP](https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor)**
+
+Epic documents Unreal MCP as an experimental plugin in Unreal Engine 5.9. Enable it in the editor and select the toolsets to expose. A connected client can work in the current level, inspect editor state and run the available automation tests.
+
+Tags: `Official` · `Unreal Engine` · `MCP` · `Blueprint` · `Experimental`. Source reviewed: 2026-12-03.
+
+**[Roblox Studio MCP](https://create.roblox.com/docs/studio/mcp)**
+
+Roblox bundles the server with Studio. Open a place in the desktop editor, enable the MCP connection and connect an external client to that running session. The client can inspect instances and run Luau against the open place.
+
+Tags: `Official` · `Roblox Studio` · `MCP` · `Luau` · `Playtesting`. Source reviewed: 2026-12-03.
+
+**[Phaser Editor MCP](https://www.phaser.io/oss/docs/phaser-editor/ai/mcp-server)**
+
+Phaser Editor v5 ships a Node.js MCP server. Its configuration dialog supplies the server path for external clients. Changes go through the running desktop editor and its Scene Editor and Asset Pack Editor tools.
+
+Tags: `Official` · `Phaser` · `MCP` · `Tilemaps` · `Scene Editor`. Source reviewed: 2026-12-03.
+
+**[Cocos Creator MCP](https://github.com/harady/cocos-creator-mcp)**
+
+This community extension targets Cocos Creator 3.8 and later. Build and enable the extension in the project, start its server in the editor and connect an MCP client. Tools cover scene nodes, components, prefabs, assets and project previews.
+
+Tags: `Community` · `Cocos Creator` · `MCP` · `Scene graph` · `Prefabs`. Source reviewed: 2026-12-03.
+
+**[Defold MCP](https://github.com/zrnge/defold-mcp)**
+
+This community server uses Node.js 20 or later and a project folder containing game.project. It edits local resources and invokes a local Defold installation for builds and runs. Its tools expose dependencies, build issues and output from processes that it starts.
+
+Tags: `Community` · `Defold` · `MCP` · `Lua` · `Build tools`. Source reviewed: 2026-12-03.
+
+**[GMS MCP](https://github.com/Ampersand-Game-Studios/gms-mcp)**
+
+This independent server works with GameMaker .yyp projects and Python 3.11 or later. Asset editing operates on project files. Building and launching need the installed GameMaker runtime and access to the selected target. An optional in-game bridge supplies runtime logs and screenshots.
+
+Tags: `Community` · `GameMaker` · `MCP` · `GML` · `Igor`. Source reviewed: 2026-12-03.
+
 **[MCP for Unity](https://github.com/CoplayDev/unity-mcp)**
 
 Exposes editor operations for scenes, GameObjects, C# scripts, assets, and tests. The checked installation source declares Unity 2021.3 LTS or newer, plus Python 3.10+ and uv. These are declared requirements, not versions tested here. The project is independent of Unity Technologies; pin bridge/editor versions and validate compilation, screenshots, and PlayMode tests.
 
-Tags: `Unity` · `MCP` · `Editor bridge` · `Community project` · `C#`. Source reviewed: 2026-10-19. Further reading: [Installation and tool documentation](https://coplaydev.github.io/unity-mcp/) · [Pinned installation requirements](https://github.com/CoplayDev/unity-mcp/blob/aa5fc638d623f56178d50329d9ad8c541a57fe66/website/docs/getting-started/install.md#L13-L17)
+Tags: `Community` · `Unity` · `MCP` · `Editor bridge` · `C#`. Source reviewed: 2026-10-19. Further reading: [Installation and tool documentation](https://coplaydev.github.io/unity-mcp/) · [Pinned installation requirements](https://github.com/CoplayDev/unity-mcp/blob/aa5fc638d623f56178d50329d9ad8c541a57fe66/website/docs/getting-started/install.md#L13-L17)
 
 **[Godot MCP · Coding-Solo](https://github.com/Coding-Solo/godot-mcp)**
 
 Supports project execution, debug output capture, scene and node creation, Sprite2D texture loading, and some 3D MeshLibrary operations. It can give agents feedback from real projects; these interfaces do not provide complete visual playtesting or every editor feature. At the checked commit, the server keeps one active project process and sends kill before spawning another without awaiting prior exit. Stop returns after sending a kill request rather than waiting for process exit; natural exit clears the handle used by get_debug_output. Archive output separately for reliable crash evidence.
 
-Tags: `Godot` · `MCP` · `GDScript` · `Runtime logs` · `Scenes`. Source reviewed: 2026-10-18. Further reading: [Pinned implementation and lifecycle limits](https://github.com/Coding-Solo/godot-mcp/blob/1209744fad78f3998f98c7394fd0f6ef50da5281/src/index.ts#L1053-L1215)
-
-**[MCP for Blender](https://github.com/ahujasid/mcp-for-blender)**
-
-Useful for 3D game assets and scene prototypes with viewport feedback. Formerly blender-mcp, this community bridge can execute arbitrary Python inside Blender; use trusted tasks and saved copies. The checked documentation distinguishes default minimal usage telemetry from opt-in creative-content collection; DISABLE_TELEMETRY=true disables both. Review the opt-in data terms before enabling content capture. Validate topology, scale, UVs, collision, and exports separately.
-
-Tags: `Blender` · `MCP` · `Python` · `3D assets` · `Community project`. Source reviewed: 2026-10-19. Further reading: [Telemetry defaults and controls](https://github.com/ahujasid/mcp-for-blender/blob/25e1fe008fc523b1a947c6f3d28510a362a0f06e/README.md#L808-L842) · [Opt-in content and data terms](https://github.com/ahujasid/mcp-for-blender/blob/25e1fe008fc523b1a947c6f3d28510a362a0f06e/TERMS_AND_CONDITIONS.md)
+Tags: `Community` · `Godot` · `MCP` · `GDScript` · `Runtime logs` · `Scenes`. Source reviewed: 2026-10-18. Further reading: [Pinned implementation and lifecycle limits](https://github.com/Coding-Solo/godot-mcp/blob/1209744fad78f3998f98c7394fd0f6ef50da5281/src/index.ts#L1053-L1215)
 
 **[Unreal MCP · chongdashu](https://github.com/chongdashu/unreal-mcp)**
 
 Covers Actor transforms, Blueprint classes and components, some node graphs, and editor camera operations. The README declares Unreal Engine 5.5+ and Python 3.12+ and supplies a UE5.5 example; later-version compatibility is not independently tested here. The author marks it experimental and advises against production use. Pin versions and verify supported operations individually.
 
-Tags: `Unreal Engine` · `MCP` · `Blueprint` · `Experimental` · `Editor bridge`. Source reviewed: 2026-10-18. Further reading: [Tool documentation](https://github.com/chongdashu/unreal-mcp/tree/main/Docs)
+Tags: `Community` · `Unreal Engine` · `MCP` · `Blueprint` · `Experimental` · `Editor bridge`. Source reviewed: 2026-10-18. Further reading: [Tool documentation](https://github.com/chongdashu/unreal-mcp/tree/main/Docs)
 
 **[MCP Unity Editor](https://github.com/CoderGamester/mcp-unity)**
 
-Exposes scenes, GameObjects, components, Prefabs, logs, Unity Test Runner, and other editor operations to MCP clients. This community tool is separate from Unity's official plugin. Its README warns that entering Play Mode with domain reload can disconnect the bridge; check the installed version, test configuration, and actual results. Editor automation alone does not establish correct gameplay.
+CoderGamester’s editor package declares Unity 2022.3 as its minimum version and uses a Node.js 18+ server. It exposes scene objects, components, Prefabs, logs and Unity Test Runner. Entering Play Mode with domain reload can disconnect the bridge.
 
-Tags: `Unity` · `MCP` · `Editor automation` · `Community tool`. Source reviewed: 2026-10-18.
+Tags: `Community` · `Unity` · `MCP` · `Editor automation`. Source reviewed: 2026-12-03. Further reading: [Unity package manifest](https://github.com/CoderGamester/mcp-unity/blob/main/package.json)
+
+**[GDevelop MCP](https://wiki.gdevelop.io/gdevelop5/interface/ai/mcp/)**
+
+GDevelop 5 includes the MCP server in its desktop editor. Enable AI-agent access in the open project and connect a client on the same computer. Edits appear in the current editor session. Event generation and asset search use online services and require sign-in.
+
+Tags: `Official` · `GDevelop` · `Visual game editor` · `AI-assisted development` · `MCP`. Source reviewed: 2026-12-03. Further reading: [Engine source](https://github.com/4ian/GDevelop)
+
+**[MCP for Blender](https://github.com/ahujasid/mcp-for-blender)**
+
+Useful for 3D game assets and scene prototypes with viewport feedback. Formerly blender-mcp, this community bridge can execute arbitrary Python inside Blender; use trusted tasks and saved copies. The checked documentation distinguishes default minimal usage telemetry from opt-in creative-content collection; DISABLE_TELEMETRY=true disables both. Review the opt-in data terms before enabling content capture. Validate topology, scale, UVs, collision, and exports separately.
+
+Tags: `Community` · `Blender` · `MCP` · `Python` · `3D assets`. Source reviewed: 2026-10-19. Further reading: [Telemetry defaults and controls](https://github.com/ahujasid/mcp-for-blender/blob/25e1fe008fc523b1a947c6f3d28510a362a0f06e/README.md#L808-L842) · [Opt-in content and data terms](https://github.com/ahujasid/mcp-for-blender/blob/25e1fe008fc523b1a947c6f3d28510a362a0f06e/TERMS_AND_CONDITIONS.md)
+
+**[PlayCanvas Editor MCP Server](https://developer.playcanvas.com/user-manual/editor/mcp-server/)**
+
+Run the official local MCP server from a supported client and connect it from a PlayCanvas Editor tab. Read and change scene entities, assets and scripts, then check the result in the viewport or a launched app. The connection uses the current Editor session and its project permissions. The official setup guide covers Codex, Claude Code, Claude Desktop and Cursor.
+
+Tags: `Official` · `PlayCanvas` · `MCP` · `Editor automation` · `Runtime verification`. Source reviewed: 2026-12-10. Further reading: [Open repository](https://github.com/playcanvas/editor-mcp-server) · [Published npm package](https://www.npmjs.com/package/@playcanvas/editor-mcp-server)
 
 </details>
 
@@ -247,6 +391,10 @@ Tags: `Unity` · `MCP` · `Editor automation` · `Community tool`. Source review
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
 | [React Three Fiber](https://r3f.docs.pmnd.rs/getting-started/introduction) | A React renderer for Three.js that brings component-based, declarative scenes into the React ecosystem. | Tools & platforms | Planning / Coding / Scenes / Testing |
+| [Babylon.js](https://www.babylonjs.com/) | Render interactive 3D scenes in the browser with cameras, lighting and physically based materials. | Tools & platforms | Coding / Assets / Scenes |
+| [PixiJS 2D](https://pixijs.com/2d) | Draw interactive 2D scenes on the web with a GPU renderer for sprites, text and vector graphics. | Tools & platforms | Coding / Assets / Scenes |
+| [raylib](https://www.raylib.com/) | Write a 2D or 3D game loop in C with a small library for graphics, input and audio. | Tools & platforms | Coding / Scenes |
+| [LÖVE](https://love2d.org/) | Make 2D games in Lua using callbacks for loading assets, updating gameplay and drawing each frame. | Tools & platforms | Coding / Scenes |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -257,22 +405,347 @@ Useful for combining web HUDs, application state, and 3D scenes, with pmndrs too
 
 Tags: `Three.js` · `React` · `R3F` · `pmndrs` · `Declarative scenes`. Source reviewed: 2026-10-18. Further reading: [Source code](https://github.com/pmndrs/react-three-fiber)
 
+**[Babylon.js](https://www.babylonjs.com/)**
+
+The JavaScript and TypeScript engine supports WebGL and WebGPU. Load glTF assets, animate a scene, and inspect it in the browser. The Babylon.js Playground runs editable examples, and the Node Material Editor builds shaders visually.
+
+Tags: `Rendering engine` · `TypeScript` · `WebGL` · `WebGPU` · `glTF`. Source reviewed: 2026-12-03. Further reading: [Project source](https://github.com/BabylonJS/Babylon.js) · [Playground](https://playground.babylonjs.com/)
+
+**[PixiJS 2D](https://pixijs.com/2d)**
+
+PixiJS v8 organizes display objects in a scene graph. Load textures, animate sprites with the ticker, handle pointer events and add filters through WebGL or WebGPU. This entry covers the 2D renderer.
+
+Tags: `Rendering library` · `Sprites` · `WebGL` · `WebGPU`. Source reviewed: 2026-12-03. Further reading: [Project source](https://github.com/pixijs/pixijs)
+
+**[raylib](https://www.raylib.com/)**
+
+Create a window, poll inputs and draw each frame in code. The library includes textures, shapes, cameras, 3D models, shaders and audio. The official examples provide complete programs for each subsystem.
+
+Tags: `Graphics library` · `C` · `Game loop` · `Native`. Source reviewed: 2026-12-03. Further reading: [Project source](https://github.com/raysan5/raylib) · [Runnable examples](https://www.raylib.com/examples.html)
+
+**[LÖVE](https://love2d.org/)**
+
+Start with main.lua and implement the load, update and draw callbacks. The framework provides graphics, audio, input and physics modules for 2D games running on Windows, macOS, Linux, Android and iOS.
+
+Tags: `Game framework` · `Lua` · `Game loop`. Source reviewed: 2026-12-03. Further reading: [Project source](https://github.com/love2d/love)
+
 </details>
 
 ### Documentation
 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
+| [Unreal Engine 5.9 · Official documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-documentation) | Start from Epic’s official Unreal Engine 5.9 manual and find the right guide or API reference. | Guides & examples | Planning / Coding / Assets / Scenes / Testing |
 | [Three.js · Examples](https://threejs.org/examples/) | Official runnable Three.js graphics examples with their HTML and JavaScript source. | Guides & examples | Coding / Assets / Scenes / Testing |
+| [Godot · GDScript language reference](https://docs.godotengine.org/en/4.7/tutorials/scripting/gdscript/gdscript_basics.html) | Look up the syntax used in scripts attached to Godot scenes. | Guides & examples | Coding |
+| [Godot · C# editor and project setup](https://docs.godotengine.org/en/4.7/tutorials/scripting/c_sharp/c_sharp_basics.html) | Set up the .NET edition of Godot and understand how a C# script becomes part of a project. | Guides & examples | Coding |
+| [Godot · Node lifecycle and processing order](https://docs.godotengine.org/en/4.7/classes/class_node.html) | Check when a parent and its children enter the scene tree, become ready and leave it. | Guides & examples | Coding |
+| [Godot · Resources, scenes and shared data](https://docs.godotengine.org/en/4.7/tutorials/scripting/resources.html) | Distinguish data embedded in a scene from a resource file shared by several scenes. | Guides & examples | Assets / Coding |
+| [Roblox · Script types and locations](https://create.roblox.com/docs/scripting/locations) | Look up where server, client and shared Luau scripts belong. | Guides & examples | Coding / Scenes |
+| [GameMaker · Object events reference](https://manual.gamemaker.io/lts/en/The_Asset_Editors/Object_Properties/Object_Events.htm) | Look up when GameMaker calls Create, Step, Draw, Clean Up and other object events. | Guides & examples | Coding / Scenes |
+| [Defold · Collections, game objects and components](https://defold.com/manuals/building-blocks/) | Understand how a Defold project turns editor resources into objects in a running scene. | Guides & examples | Coding / Scenes |
+| [GDevelop · Events reference](https://wiki.gdevelop.io/gdevelop5/events/) | Look up how event conditions select objects and actions change a scene. | Guides & examples | Coding / Scenes |
+| [Cocos Creator · Component lifecycle](https://docs.cocos.com/creator/3.8/manual/en/scripting/life-cycle-callbacks.html) | Look up when Cocos Creator calls initialization, per-frame updates and cleanup. | Guides & examples | Coding / Scenes |
+| [Cocos Creator 3.8.7 · Engine feature scenes](https://github.com/cocos/cocos-test-projects/tree/v3.8.7) | Open the official editable project and inspect engine features in isolated scenes. | Guides & examples | Coding / Scenes |
+| [Phaser 4 · Scene API reference](https://docs.phaser.io/api-documentation/class/scene) | Look up the scene lifecycle, scene systems and parallel overlays. | Guides & examples | Coding / Scenes |
+| [Phaser 4 · Vite starter project](https://github.com/phaserjs/template-vite) | Download Phaser Studio’s runnable browser starter with its scenes, assets and build scripts. | Guides & examples | Coding / Scenes |
+| [Bevy 0.19 · ECS reference](https://docs.rs/bevy/0.19.0/bevy/ecs/index.html) | Look up entities, components, systems, queries and resources in Bevy’s versioned API. | Guides & examples | Coding / Scenes |
+| [MonoGame · Game loop reference](https://docs.monogame.net/articles/getting_to_know/whatis/game_loop/) | Understand fixed and variable time steps and when MonoGame calls Update and Draw. | Guides & examples | Coding / Scenes |
+| [raylib · API reference sheet](https://www.raylib.com/cheatsheet/cheatsheet.html) | Find the framework’s functions for input, rendering, textures, models and sound. | Guides & examples | Coding / Scenes |
+| [LÖVE · Project configuration reference](https://love2d.org/wiki/Config_Files) | Look up window, module and identity settings for a LÖVE project. | Guides & examples | Coding / Scenes |
+| [Ren’Py · Language basics](https://www.renpy.org/doc/html/language_basics.html) | Find the syntax rules for script statements, indentation, strings and identifiers. | Guides & examples | Coding / Scenes |
+| [PuzzleScript · Rules and level structure](https://www.puzzlescript.net/Documentation/documentation.html) | Look up the sections of a PuzzleScript file and how rules and wins are defined. | Guides & examples | Coding / Scenes |
+| [Three.js · Installation and addons](https://threejs.org/manual/pages/installation.html) | Find the supported ways to load Three.js and keep core and addon versions aligned. | Guides & examples | Coding / Scenes |
+| [React Three Fiber · Canvas reference](https://r3f.docs.pmnd.rs/api/canvas) | Look up how Canvas configures the camera, renderer, device pixel ratio and frame loop. | Guides & examples | Coding / Scenes |
+| [React Three Fiber · Next.js starter project](https://github.com/pmndrs/react-three-next) | Download a complete pmndrs starter that puts a 3D canvas inside a Next.js application. | Guides & examples | Coding / Scenes |
+| [Babylon.js · Scene class reference](https://doc.babylonjs.com/typedoc/classes/BABYLON.Scene) | Look up the scene APIs for cameras, render lists, meshes and asset management. | Guides & examples | Coding / Scenes |
+| [PixiJS · Scene graph reference](https://pixijs.com/8.x/guides/concepts/scene-graph) | Read how transforms, alpha, nesting and rendering order compose in PixiJS containers. | Guides & examples | Coding / Scenes |
+| [PixiJS · Vite and TypeScript starter](https://github.com/pixijs/create-pixi) | Get the official Vite template with a PixiJS entry point, sample assets and build setup. | Guides & examples | Coding / Scenes |
+| [PlayCanvas · Official user manual](https://developer.playcanvas.com/user-manual/) | Find the official Engine and Editor references for scene setup, scripting, rendering and web publishing. | Guides & examples | Coding / Scenes / Testing / Shipping |
+| [PlayCanvas · TypeScript platformer starter](https://developer.playcanvas.com/user-manual/getting-started/start-with-create-playcanvas/) | Generate an editable Vite and TypeScript platformer starter with sprites, keyboard input and an orthographic camera. | Guides & examples | Coding / Scenes / Testing |
+| [Construct 3 · Official manual](https://www.construct.net/en/make-games/manuals/construct-3) | Look up layouts, event sheets, behaviors, and the Construct 3 editor in Scirra’s reference manual. | Guides & examples | Coding / Scenes / Testing / Shipping |
+| [Unity · Editor Manual and C# Reference](https://docs.unity.com/en-us/engine/6000.6/manual) | Look up an editor workflow and its scripting API in the same release of the Unity documentation. | Guides & examples | Planning / Coding / Scenes |
+| [Unity · Event Function Execution Order](https://docs.unity.com/en-us/engine/6000.6/manual/scripting/managing-update-order/execution-order) | Follow a frame from script initialization through physics, gameplay and late camera updates. | Guides & examples | Coding / Testing |
+| [Unity · Prefab Variants](https://docs.unity.com/en-us/engine/6000.6/manual/working-with-gameobjects/prefabs/prefab-variants) | Keep a family of enemies or props on one base prefab while giving a variant different components or property values. | Guides & examples | Coding / Scenes |
+| [Unity · The 3D Collision Layer Matrix](https://docs.unity.com/en-us/engine/6000.6/manual/physics-section/physics-overview/collision-section/collision-detection/layer-based-collision) | Choose which categories of 3D objects can collide before writing any gameplay callbacks. | Guides & examples | Coding / Testing |
+| [Unity · Read a CPU Profiler Frame](https://docs.unity.com/en-us/engine/6000.6/manual/analysis/profiler/visualizing-data/cpu/cpu) | Find which thread and call took time during a slow frame. | Guides & examples | Coding / Testing |
+| [Unity · AR Foundation Sample App](https://github.com/Unity-Technologies/arfoundation-samples/tree/6.3) | Build a sample app with individual scenes for detecting surfaces and tracking images on supported AR hardware. | Guides & examples | Scenes / Coding / Testing |
+| [Unreal Engine · Gameplay framework classes](https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-framework-in-unreal-engine) | Find which Unreal Engine class owns a character, enforces match rules or tracks a player’s state. | Guides & examples | Planning / Coding |
+| [Unreal Engine · Actor lifecycle](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-actor-lifecycle) | Trace an Actor from loading or spawning through initialization, play and cleanup. | Guides & examples | Coding / Testing |
+| [Unreal Engine · Enhanced Input and mapping contexts](https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine) | Map the same key to different actions as a player switches between movement modes. | Guides & examples | Coding |
+| [Unreal Engine · Gameplay Ability System](https://dev.epicgames.com/documentation/en-us/unreal-engine/understanding-the-unreal-engine-gameplay-ability-system) | Identify which Gameplay Ability System objects store attributes, change values and control when an ability can run. | Guides & examples | Planning / Coding |
+| [City Sample · Open a streamed city](https://dev.epicgames.com/documentation/en-us/unreal-engine/city-sample-project-unreal-engine-demonstration) | Explore how world streaming, traffic and crowds fit together in both maps from Epic’s city demo. | Guides & examples | Scenes / Coding / Testing |
+| [Unity · Rebind Controls in Play Mode](https://github.com/Unity-Technologies/InputSystem/tree/develop/Assets/Samples/RebindingUI) | Build a controls screen where players can replace a keyboard or gamepad binding while the game runs. | Guides & examples | Coding / Testing |
+| [Bevy · Switch Between Menu States](https://bevy.org/examples/games/game-menu/) | Make a menu with separate splash, settings and game screens, and keep settings as Bevy resources across transitions. | Guides & examples | Coding |
+| [Defold · Load Levels with Collection Proxies](https://defold.com/examples/collection/proxy/) | Switch from a menu to one of three levels, unload it and return to the menu using collection proxies. | Guides & examples | Coding / Scenes |
+| [Cocos Creator · Sequence and Repeat Node Movement](https://docs.cocos.com/creator/3.8/manual/en/tween/tween-example) | Move a scene node out and back, group the two movements, and repeat the whole motion a fixed number of times. | Guides & examples | Coding |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[Unreal Engine 5.9 · Official documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-documentation)**
+
+Use the version-specific landing page to reach engine setup, programming, art, rendering and platform documentation. The separately linked Epic Developer Community includes contributed tutorials and discussions.
+
+Tags: `Unreal Engine 5.9` · `Documentation` · `API reference`. Source reviewed: 2026-12-03. Further reading: [Epic Developer Community](https://dev.epicgames.com/community/unreal-engine)
 
 **[Three.js · Examples](https://threejs.org/examples/)**
 
 Provides minimal references for loaders, lighting, materials, animation, and rendering techniques to adapt into game scenes. The website and dev branch change continuously; keep source, addons, and runtime on the same release rather than mixing example versions.
 
 Tags: `Three.js` · `Official examples` · `Materials` · `Loaders` · `Runnable source`. Source reviewed: 2026-10-18. Further reading: [Example source](https://github.com/mrdoob/three.js/tree/dev/examples)
+
+**[Godot · GDScript language reference](https://docs.godotengine.org/en/4.7/tutorials/scripting/gdscript/gdscript_basics.html)**
+
+The Godot 4.7 reference covers declarations, typed collections, functions, signals and annotations. Use its annotated script to trace how a member variable, an @onready reference and a method fit into a node script.
+
+Tags: `GDScript` · `Language reference` · `Static typing`. Source reviewed: 2026-12-03. Further reading: [Static typing in GDScript](https://docs.godotengine.org/en/4.7/tutorials/scripting/gdscript/static_typing.html)
+
+**[Godot · C# editor and project setup](https://docs.godotengine.org/en/4.7/tutorials/scripting/c_sharp/c_sharp_basics.html)**
+
+The 4.7 manual identifies the .NET editor and SDK prerequisites, explains how to connect an external editor and shows what Godot generates when you attach the first C# script. Refer to the build and naming notes when comparing an example with GDScript.
+
+Tags: `C#` · `.NET` · `Editor setup`. Source reviewed: 2026-12-03. Further reading: [C# API differences from GDScript](https://docs.godotengine.org/en/4.7/tutorials/scripting/c_sharp/c_sharp_differences.html)
+
+**[Godot · Node lifecycle and processing order](https://docs.godotengine.org/en/4.7/classes/class_node.html)**
+
+Use the Godot 4.7 Node reference to compare _enter_tree(), _ready() and _exit_tree() on a parent and child. It also distinguishes the frame callback from the fixed physics callback. Those details determine when a child reference is ready and where movement code belongs.
+
+Tags: `Nodes` · `Scene tree` · `Lifecycle` · `Physics processing`. Source reviewed: 2026-12-03. Further reading: [Using the scene tree](https://docs.godotengine.org/en/4.7/tutorials/scripting/scene_tree.html)
+
+**[Godot · Resources, scenes and shared data](https://docs.godotengine.org/en/4.7/tutorials/scripting/resources.html)**
+
+The Godot 4.7 manual compares nodes with resources, built-in data with external files, and loading a resource with instantiating a PackedScene. Its custom Resource example shows how to expose editable data fields in the Inspector.
+
+Tags: `Resources` · `PackedScene` · `Inspector` · `Data assets`. Source reviewed: 2026-12-03. Further reading: [Resource class reference](https://docs.godotengine.org/en/4.7/classes/class_resource.html)
+
+**[Roblox · Script types and locations](https://create.roblox.com/docs/scripting/locations)**
+
+The Creator Hub compares Script, LocalScript and ModuleScript and explains how location and RunContext determine where code executes. Use the tables when deciding where to put entry scripts and shared modules in Studio.
+
+Tags: `Roblox Studio` · `Luau` · `Script structure`. Source reviewed: 2026-12-03.
+
+**[GameMaker · Object events reference](https://manual.gamemaker.io/lts/en/The_Asset_Editors/Object_Properties/Object_Events.htm)**
+
+The LTS manual organizes events by what initiates them and explains their execution behavior. Use it to choose a place for initialization, movement, drawing or cleanup.
+
+Tags: `GameMaker` · `GML` · `Object events`. Source reviewed: 2026-12-03.
+
+**[Defold · Collections, game objects and components](https://defold.com/manuals/building-blocks/)**
+
+The manual describes the role of collections, game objects and components. Use the examples to distinguish a resource template from an instance and understand when to group objects into a collection.
+
+Tags: `Defold` · `Collections` · `Project structure`. Source reviewed: 2026-12-03.
+
+**[GDevelop · Events reference](https://wiki.gdevelop.io/gdevelop5/events/)**
+
+The official events documentation provides definitions for conditions, actions, event types and sub-events. Use it when an action needs to affect only the instances selected by the conditions above it.
+
+Tags: `GDevelop` · `Events` · `Object selection`. Source reviewed: 2026-12-03.
+
+**[Cocos Creator · Component lifecycle](https://docs.cocos.com/creator/3.8/manual/en/scripting/life-cycle-callbacks.html)**
+
+The Creator 3.8 manual explains the order and scope of callbacks such as onLoad, start, update and onDestroy. Refer to the lifecycle chart before moving scene setup or listener cleanup between callbacks.
+
+Tags: `Cocos Creator 3.8` · `TypeScript` · `Lifecycle`. Source reviewed: 2026-12-03.
+
+**[Cocos Creator 3.8.7 · Engine feature scenes](https://github.com/cocos/cocos-test-projects/tree/v3.8.7)**
+
+The v3.8.7 branch contains the Creator project configuration, scripts and assets. Clone or download that branch and open it with the corresponding Cocos Creator series. Browse the scenes to find focused engine examples you can inspect separately.
+
+Tags: `Cocos Creator 3.8.7` · `Scenes` · `Editor project`. Source reviewed: 2026-12-03.
+
+**[Phaser 4 · Scene API reference](https://docs.phaser.io/api-documentation/class/scene)**
+
+The Phaser 4 API explains scene callbacks and documents the systems that provide the loader, renderer and input services. Use it to split loading, gameplay and UI and keep state in the appropriate scene.
+
+Tags: `Phaser 4` · `Scene API` · `JavaScript`. Source reviewed: 2026-12-03.
+
+**[Phaser 4 · Vite starter project](https://github.com/phaserjs/template-vite)**
+
+Open the official Phaser 4 template repository and download it or use the template. Inspect the package manifest to match the Phaser and Vite versions, then use the development and production tasks in the README. The example scene and local assets can be replaced with your own.
+
+Tags: `Phaser 4` · `Vite` · `JavaScript` · `Browser games`. Source reviewed: 2026-12-03. Further reading: [Official project templates](https://phaser.io/oss/docs/phaser/getting-started/project-templates)
+
+**[Bevy 0.19 · ECS reference](https://docs.rs/bevy/0.19.0/bevy/ecs/index.html)**
+
+The published 0.19 Rust documentation describes the ECS types and explains how systems access shared resources and component data through queries. Select the version that matches your Cargo manifest when interpreting examples.
+
+Tags: `Bevy 0.19` · `Rust` · `ECS` · `Queries`. Source reviewed: 2026-12-03.
+
+**[MonoGame · Game loop reference](https://docs.monogame.net/articles/getting_to_know/whatis/game_loop/)**
+
+The official manual describes the default fixed-step loop, what happens when an update falls behind and how variable timing changes the role of elapsed time in your game logic.
+
+Tags: `MonoGame` · `C#` · `Game loop`. Source reviewed: 2026-12-03.
+
+**[raylib · API reference sheet](https://www.raylib.com/cheatsheet/cheatsheet.html)**
+
+The maintainer publishes a single-page API sheet grouped by module. Use the signatures beside the raylib examples to check which handles need loading and unloading and which functions run inside the frame loop.
+
+Tags: `raylib` · `C` · `API reference`. Source reviewed: 2026-12-03.
+
+**[LÖVE · Project configuration reference](https://love2d.org/wiki/Config_Files)**
+
+The official wiki documents conf.lua and the options LÖVE reads before project startup. Use it to define window dimensions, save identity and modules in one place.
+
+Tags: `LÖVE` · `Lua` · `Configuration`. Source reviewed: 2026-12-03. Further reading: [LÖVE startup configuration source](https://github.com/love2d/love/blob/main/src/modules/love/boot.lua)
+
+**[Ren’Py · Language basics](https://www.renpy.org/doc/html/language_basics.html)**
+
+The Ren’Py manual explains how scripts are written and read. It is a starting reference for editing dialogue and branches while keeping script blocks and comments valid.
+
+Tags: `Ren’Py` · `Visual novels` · `Script reference`. Source reviewed: 2026-12-03.
+
+**[PuzzleScript · Rules and level structure](https://www.puzzlescript.net/Documentation/documentation.html)**
+
+The author’s documentation links to the object, collision layer, rule, win condition and level reference pages. Use it alongside the editor to understand how a complete plain-text project is assembled.
+
+Tags: `PuzzleScript` · `Rules` · `Level design`. Source reviewed: 2026-12-03.
+
+**[Three.js · Installation and addons](https://threejs.org/manual/pages/installation.html)**
+
+The official manual compares an npm project and a CDN import-map setup. It shows where addons such as OrbitControls and GLTFLoader come from and how to serve files for local development.
+
+Tags: `Three.js` · `JavaScript` · `Modules` · `Web rendering`. Source reviewed: 2026-12-03.
+
+**[React Three Fiber · Canvas reference](https://r3f.docs.pmnd.rs/api/canvas)**
+
+The pmndrs reference documents Canvas props and the defaults Three Fiber creates. Use the renderer and event options when embedding a scene in a React application.
+
+Tags: `React Three Fiber` · `Canvas` · `Web rendering`. Source reviewed: 2026-12-03.
+
+**[React Three Fiber · Next.js starter project](https://github.com/pmndrs/react-three-next)**
+
+The repository includes routes, scene components, configuration and a package manifest. Clone or download it, check the pinned framework dependencies and use the README to start the included scene.
+
+Tags: `React Three Fiber` · `Next.js` · `Starter project`. Source reviewed: 2026-12-03.
+
+**[Babylon.js · Scene class reference](https://doc.babylonjs.com/typedoc/classes/BABYLON.Scene)**
+
+The official TypeDoc describes public Scene methods and properties. Use it alongside Babylon.js tutorials when connecting a scene to its render loop or looking up scene-owned objects.
+
+Tags: `Babylon.js` · `Scene API` · `TypeScript`. Source reviewed: 2026-12-03.
+
+**[PixiJS · Scene graph reference](https://pixijs.com/8.x/guides/concepts/scene-graph)**
+
+The PixiJS 8 guide describes the relationship between parent and child objects. Use it to determine why a child follows its parent and where to place HUD layers that must remain over gameplay.
+
+Tags: `PixiJS 8` · `Scene graph` · `2D rendering`. Source reviewed: 2026-12-03.
+
+**[PixiJS · Vite and TypeScript starter](https://github.com/pixijs/create-pixi)**
+
+The official create-pixi scaffolder assembles the Vite and TypeScript example as a local project with build scripts, an entry point and assets. Choose bundler-vite in the tool and check the Node.js requirement in the current project README.
+
+Tags: `PixiJS` · `Vite` · `TypeScript` · `Starter project`. Source reviewed: 2026-12-03. Further reading: [PixiJS quick start](https://pixijs.com/8.x/guides/getting-started/quick-start)
+
+**[PlayCanvas · Official user manual](https://developer.playcanvas.com/user-manual/)**
+
+Use the entities and components chapters for scene structure, then consult scripting, physics, UI and publishing as the project needs them. The Engine API reference lists available classes and methods. The AI development chapter shows how to supply project context and verify changes in a browser.
+
+Tags: `PlayCanvas` · `Official documentation` · `Scenes and components` · `Web export`. Source reviewed: 2026-12-10. Further reading: [PlayCanvas API reference](https://api.playcanvas.com/) · [Official AI development guide](https://developer.playcanvas.com/user-manual/engine/developing-with-ai/)
+
+**[PlayCanvas · TypeScript platformer starter](https://developer.playcanvas.com/user-manual/getting-started/start-with-create-playcanvas/)**
+
+Use the official create-playcanvas scaffolder, select the Engine format and choose the Platformer starter. It creates a local project you can run with Vite and edit in your own code editor. Compare it with the publisher’s live preview before changing its input or sprite animation. The scaffolder repository is MIT licensed.
+
+Tags: `PlayCanvas` · `TypeScript` · `Vite` · `Starter project` · `Platformer`. Source reviewed: 2026-12-10. Further reading: [Run the platformer starter preview](https://playcanvas.github.io/create-playcanvas/engine/platformer/)
+
+**[Construct 3 · Official manual](https://www.construct.net/en/make-games/manuals/construct-3)**
+
+Use the manual to understand how layouts and objects connect to event sheets, then look up the behavior or plugin used by your project. The project-saving reference explains how to save editable .c3p files and reopen them in the editor.
+
+Tags: `Construct 3` · `Reference` · `Layouts` · `Event sheets` · `Behaviors`. Source reviewed: 2026-12-10. Further reading: [Save and open .c3p projects](https://www.construct.net/en/make-games/manuals/construct-3/overview/saving-projects)
+
+**[Unity · Editor Manual and C# Reference](https://docs.unity.com/en-us/engine/6000.6/manual)**
+
+The Unity 6.6 manual covers scenes, components, rendering, builds and supported packages. Follow its Script Reference link to inspect class members and method signatures. For example, compare the workflow for configuring a Rigidbody with the properties your movement script can change.
+
+Tags: `Unity` · `Editor manual` · `C#`. Source reviewed: 2026-12-03. Further reading: [Unity 6.6 C# reference](https://docs.unity.com/en-us/engine/6000.6/script-reference)
+
+**[Unity · Event Function Execution Order](https://docs.unity.com/en-us/engine/6000.6/manual/scripting/managing-update-order/execution-order)**
+
+Use the Unity 6.6 execution diagram to choose where a MonoBehaviour should initialize state, apply physics or follow a moving target. Log Awake, Start, FixedUpdate, Update and LateUpdate in a test scene. Notice that physics steps can occur more or less often than rendered frames.
+
+Tags: `Unity` · `C#` · `Script lifecycle`. Source reviewed: 2026-12-03.
+
+**[Unity · Prefab Variants](https://docs.unity.com/en-us/engine/6000.6/manual/working-with-gameobjects/prefabs/prefab-variants)**
+
+The Unity 6.6 manual explains what a variant inherits and which overrides it records. Create a variant of a prop, override one property, and change another property on the base. Compare both instances and inspect the Overrides menu before applying any changes back to the base.
+
+Tags: `Unity` · `Prefabs` · `Scene authoring`. Source reviewed: 2026-12-03.
+
+**[Unity · The 3D Collision Layer Matrix](https://docs.unity.com/en-us/engine/6000.6/manual/physics-section/physics-overview/collision-section/collision-detection/layer-based-collision)**
+
+Use the 3D Physics project settings in Unity 6.6 to enable or disable collisions for a pair of layers. Put a moving Rigidbody and a wall on those layers, then switch their matrix entry and repeat the same movement. Physics 2D has its own settings.
+
+Tags: `Unity` · `Collision filtering` · `3D physics`. Source reviewed: 2026-12-03.
+
+**[Unity · Read a CPU Profiler Frame](https://docs.unity.com/en-us/engine/6000.6/manual/analysis/profiler/visualizing-data/cpu/cpu)**
+
+Select a recorded frame in the Unity 6.6 CPU Usage module. Use Timeline to place work on the main, render and worker threads in time. Switch to Hierarchy to compare total time, self time and call count. These views answer different questions about the same capture.
+
+Tags: `Unity` · `CPU profiling` · `Frame time`. Source reviewed: 2026-12-03.
+
+**[Unity · AR Foundation Sample App](https://github.com/Unity-Technologies/arfoundation-samples/tree/6.3)**
+
+Clone the 6.3 branch, whose ProjectVersion.txt records Unity 6000.3.1f1. Select the appropriate ARCore or ARKit provider and build to a compatible device. Open the scenes under Assets/Scenes individually to inspect how each feature reports its results.
+
+Tags: `Unity` · `Augmented reality` · `Plane detection`. Source reviewed: 2026-12-03.
+
+**[Unreal Engine · Gameplay framework classes](https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-framework-in-unreal-engine)**
+
+Use Epic’s class overview to decide where a rule or piece of state belongs. It traces the lifetime of the Game Instance and World, separates the Pawn from its Controller, and explains the roles of Game Mode, Game State and Player State. Follow the linked class references when a value must persist across a map change.
+
+Tags: `Unreal Engine` · `Gameplay framework` · `Game Mode` · `Player State`. Source reviewed: 2026-12-03.
+
+**[Unreal Engine · Actor lifecycle](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-actor-lifecycle)**
+
+The flowchart separates Actors loaded from a map, duplicated for Play in Editor and spawned during play. Follow PostLoad or PostActorCreated into initialization and BeginPlay, then locate EndPlay on destruction or level transition. The distinctions help explain why a callback fires through one creation path only.
+
+Tags: `Unreal Engine` · `Actor lifecycle` · `BeginPlay` · `EndPlay`. Source reviewed: 2026-12-03.
+
+**[Unreal Engine · Enhanced Input and mapping contexts](https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine)**
+
+Review Input Actions, Mapping Contexts, Modifiers and Triggers in the UE5 Enhanced Input system. Epic uses walking, sprinting and vehicle controls to show how the same physical input can acquire a different meaning. The guide shows where the local player subsystem adds a context and how priorities resolve competing mappings.
+
+Tags: `Unreal Engine` · `Enhanced Input` · `Mapping contexts` · `Input actions`. Source reviewed: 2026-12-03.
+
+**[Unreal Engine · Gameplay Ability System](https://dev.epicgames.com/documentation/en-us/unreal-engine/understanding-the-unreal-engine-gameplay-ability-system)**
+
+Start with the Actor’s Ability System Component, then follow a Gameplay Ability, its resource cost and its cooldown. The overview explains how Attribute Sets store values, Gameplay Effects change them and Gameplay Tags gate or describe actions. The separate setup guide covers enabling the plugin in a project.
+
+Tags: `Unreal Engine` · `GAS` · `Gameplay Abilities` · `Gameplay Effects`. Source reviewed: 2026-12-03. Further reading: [Gameplay Ability System setup](https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-ability-system-for-unreal-engine)
+
+**[City Sample · Open a streamed city](https://dev.epicgames.com/documentation/en-us/unreal-engine/city-sample-project-unreal-engine-demonstration)**
+
+Epic’s UE5 sample includes a small and a large map. Start with Small_City_LVL to inspect World Partition and Mass crowds in the editor. Epic lists 64 GB of system memory in the recommended desktop configuration. Sign in with an Epic Games account and add the full City Sample to Fab, then create a compatible project from the Launcher.
+
+Tags: `Unreal Engine` · `World Partition` · `Mass` · `Sample project`. Source reviewed: 2026-12-03. Further reading: [Download the project on Fab](https://www.fab.com/listings/4898e707-7855-404b-af0e-a505ee690e68)
+
+**[Unity · Rebind Controls in Play Mode](https://github.com/Unity-Technologies/InputSystem/tree/develop/Assets/Samples/RebindingUI)**
+
+Import Rebinding UI from the installed Input System package’s Samples tab. Inspect RebindActionUI and its prefab, start an interactive rebind, and press a replacement control. Check that the label follows the new binding and try resetting the override. The repository also shows a stick-swap option for gamepads.
+
+Tags: `Unity` · `Input remapping` · `Gamepad`. Source reviewed: 2026-12-03. Further reading: [Input action bindings manual](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.14/manual/ActionBindings.html)
+
+**[Bevy · Switch Between Menu States](https://bevy.org/examples/games/game-menu/)**
+
+Use the browser example to change the display quality or volume, then start the game. The placeholder game shows the selected settings for five seconds before returning to the menu. In the Rust source, follow the button interaction to the state change and the setup and cleanup for each screen.
+
+Tags: `Bevy` · `Rust` · `Game menus` · `State machines`. Source reviewed: 2026-12-03. Further reading: [Project source](https://github.com/bevyengine/bevy/blob/latest/examples/showcase/game_menu.rs)
+
+**[Defold · Load Levels with Collection Proxies](https://defold.com/examples/collection/proxy/)**
+
+Read the sample’s controller.script alongside its collection tree. A menu button sends a level message to the controller, which unloads the current collection and enables the next one after it is ready. Check the input-focus setup if the new screen appears but its buttons do not respond.
+
+Tags: `Defold` · `Lua` · `Scene management`. Source reviewed: 2026-12-03. Further reading: [Collection proxy manual](https://defold.com/manuals/collection-proxy/)
+
+**[Cocos Creator · Sequence and Repeat Node Movement](https://docs.cocos.com/creator/3.8/manual/en/tween/tween-example)**
+
+Attach a TypeScript component to a node and adapt the manual’s by, reverse, union and repeat example. Mark the forward movement with an ID, reverse that action, and repeat the joined sequence three times. The overload that starts a group at a given ID requires Creator 3.8.4 or later.
+
+Tags: `Cocos Creator` · `Tweens` · `TypeScript` · `Movement`. Source reviewed: 2026-12-03.
 
 </details>
 
@@ -285,8 +758,12 @@ Tags: `Three.js` · `Official examples` · `Materials` · `Loaders` · `Runnable
 | [Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine) | A game engine for creating interactive projects with C++, Blueprints, rendering, animation, physics, and packaging workflows. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing / Shipping |
 | [Three.js](https://github.com/mrdoob/three.js) | A JavaScript 3D rendering library for browsers, with scenes, cameras, materials, and loaders. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing / Shipping |
 | [Phaser](https://www.phaser.io/oss/docs/phaser/getting-started/installation) | A JavaScript framework for building 2D browser games with scenes, animation, input, and collision systems. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing / Shipping |
+| [Cocos Creator](https://docs.cocos.com/creator/3.8/manual/en/) | Build 2D and 3D games in a visual scene editor and attach TypeScript components to nodes. | Tools & platforms | Coding / Assets / Scenes / Shipping |
+| [Defold](https://defold.com/product/) | Build 2D and 3D games with Lua scripts, reusable game objects and collections in the Defold editor. | Tools & platforms | Coding / Scenes / Shipping |
+| [GDevelop](https://gdevelop.io/features) | Create 2D and 3D games with a visual event system for object behavior and scene logic. | Tools & platforms | Coding / Assets / Scenes / Shipping |
+| [PlayCanvas](https://playcanvas.com/) | Build browser games with a WebGPU and WebGL2 engine and a collaborative visual editor. | Tools & platforms | Coding / Scenes / Testing / Shipping |
+| [Construct 3](https://www.construct.net/en/make-games/games-editor) | Build and preview 2D games in a browser with a visual layout editor, event sheets, and optional scripting. | Tools & platforms | Coding / Scenes / Testing / Shipping |
 | [FastNoise Lite](https://github.com/Auburn/FastNoiseLite) | A portable noise library for procedural terrain and material inputs. | Tools & platforms | Coding / Assets |
-| [GDevelop AI & MCP](https://gdevelop.io/features) | A visual 2D and 3D game engine with an integrated AI helper and an official MCP connection for coding agents. | Tools & platforms | Coding / Scenes / Testing / Shipping |
 | [Bevy](https://bevy.org/) | Build 2D and 3D games in Rust with Bevy’s entity-component system, renderer, and plugins. | Tools & platforms | Coding / Scenes |
 | [GameMaker](https://gamemaker.io/en) | Author 2D games with GameMaker’s room editor, GameMaker Language, and visual scripting. | Tools & platforms | Coding / Scenes / Shipping |
 | [Roblox Studio](https://create.roblox.com/docs/studio) | Build and playtest 3D Roblox games in Studio with Luau scripts and device emulation. | Tools & platforms | Coding / Scenes / Testing / Shipping |
@@ -324,17 +801,41 @@ Start a 2D browser game with the current Phaser 4 installation guide, then use t
 
 Tags: `Phaser` · `2D` · `JavaScript` · `Browser games` · `Arcade Physics`. Source reviewed: 2026-11-26. Further reading: [Framework source](https://github.com/phaserjs/phaser) · [Official documentation](https://docs.phaser.io/) · [Official Phaser 3 tutorial](https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game) · [Phaser 3 to Phaser 4 migration guide](https://phaser.io/news/2026/04/migrating-from-phaser-3-to-phaser-4-what-you-need-to-know)
 
+**[Cocos Creator](https://docs.cocos.com/creator/3.8/manual/en/)**
+
+Compose levels from nodes, components and prefabs. Use sprites and tilemaps for 2D scenes, or import models and light a 3D scene. The Creator editor previews the project and builds it for the web, native devices or supported mini-game platforms.
+
+Tags: `Game engine` · `TypeScript` · `Scene editor` · `Prefabs`. Source reviewed: 2026-12-03. Further reading: [Project source](https://github.com/cocos/cocos-engine)
+
+**[Defold](https://defold.com/product/)**
+
+Assemble a collection from game objects and components, then attach Lua scripts for gameplay. Tilemaps, sprites, models and custom render scripts share one runtime. The editor and Bob build tools package games for desktop, mobile and the web.
+
+Tags: `Game engine` · `Lua` · `Collections` · `Cross-platform`. Source reviewed: 2026-12-03. Further reading: [Project source](https://github.com/defold/defold)
+
+**[GDevelop](https://gdevelop.io/features)**
+
+Place sprites and 3D models in a scene, give objects built-in behaviors, and connect conditions to actions in event sheets. Preview the game in the editor and export it for the web, desktop or mobile. JavaScript events can extend the visual logic.
+
+Tags: `Game engine` · `Visual scripting` · `Events` · `Scene editor`. Source reviewed: 2026-12-03. Further reading: [Project source](https://github.com/4ian/GDevelop)
+
+**[PlayCanvas](https://playcanvas.com/)**
+
+Use the PlayCanvas Engine directly in JavaScript or TypeScript, or assemble scenes and publish builds with the hosted Editor. The Engine and Editor frontend have MIT-licensed repositories. The hosted Editor uses a PlayCanvas account and offers free public projects.
+
+Tags: `PlayCanvas` · `WebGPU` · `WebGL2` · `Visual editor` · `Open source`. Source reviewed: 2026-12-10. Further reading: [Engine source](https://github.com/playcanvas/engine) · [Editor frontend source](https://github.com/playcanvas/editor) · [Official documentation](https://developer.playcanvas.com/user-manual/)
+
+**[Construct 3](https://www.construct.net/en/make-games/games-editor)**
+
+Start in the browser as a guest. Scirra documents a 25-event guest limit, 40 events with an account, and 50 after verifying its email address. Use the editor to preview your game and save an editable .c3p project. The Free edition includes HTML5 and Construct Arcade publishing. Desktop and mobile publishing and commercial use require an appropriate paid plan.
+
+Tags: `Construct 3` · `Event sheets` · `Browser editor` · `Visual scripting`. Source reviewed: 2026-12-10. Further reading: [Open Construct 3](https://editor.construct.net/) · [Free edition and account limits](https://www.construct.net/en/make-games/manuals/construct-3/getting-started/using-an-account) · [Compare Construct plans](https://www.construct.net/en/make-games/buy-construct) · [Commercial-use FAQ](https://www.construct.net/en/make-games/faq/monetising)
+
 **[FastNoise Lite](https://github.com/Auburn/FastNoiseLite)**
 
 Provides 2D/3D sampling, fractals and domain warping across multiple languages under MIT. These are generation primitives: meshing, erosion, persistent world state and meaningful level design require additional systems.
 
 Tags: `Procedural generation` · `Noise` · `Terrain`. Source reviewed: 2026-10-18.
-
-**[GDevelop AI & MCP](https://gdevelop.io/features)**
-
-Turn a feature request into editable scenes, objects, behaviors and event logic, then preview the game or ask an agent to run gameplay tests. GDevelop also exports games for web, mobile and desktop. The MCP connection requires the desktop editor to remain open on the same computer; event generation and asset searches use online services and require sign-in. Review and save the changes in the editor before exporting.
-
-Tags: `GDevelop` · `Visual game editor` · `AI-assisted development` · `MCP`. Source reviewed: 2026-11-24. Further reading: [Official MCP setup and workflow](https://wiki.gdevelop.io/gdevelop5/interface/ai/mcp/) · [Engine source](https://github.com/4ian/GDevelop)
 
 **[Bevy](https://bevy.org/)**
 
@@ -356,28 +857,48 @@ Tags: `Game engine` · `Luau` · `Roblox` · `Playtesting` · `UGC`. Source revi
 
 </details>
 
-### Community
-
-| Resource | Purpose and scope | Collection | Stages |
-| --- | --- | --- | --- |
-| [Epic Developer Community · UE](https://dev.epicgames.com/community/unreal-engine) | Epic's UE community hub for author tutorials, learning materials, and version-specific discussions. | Guides & examples | Planning / Coding / Assets / Scenes / Testing |
-
-<details>
-<summary>Inputs, outputs, limitations, and further reading</summary>
-
-**[Epic Developer Community · UE](https://dev.epicgames.com/community/unreal-engine)**
-
-Useful for practical material, animation, Blueprint, and performance troubleshooting beyond official references. Check each contribution's author, date, engine version, and reproducible project; access to the hub does not establish that every post has been verified.
-
-Tags: `Unreal Engine` · `Community` · `Tutorials` · `Practical experience` · `Per-source verification`. Source reviewed: 2026-10-18.
-
-</details>
-
 ### Tutorial
 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
 | [Three.js · Instanced Crowd Engineering](https://discourse.threejs.org/t/one-draw-call-massive-crowd-performance-engineering-in-three-js/89928) · 2026 | A game author's Three.js forum write-up on a single-draw-call crowd system, instance data, LOD, and staggered updates. | Guides & examples | Coding / Scenes / Testing |
+| [Unreal Engine · Stream the Sun Temple patio](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | Use a volume to load a patio before the player rounds a corner in Epic’s Sun Temple. | Guides & examples | Scenes / Coding |
+| [Unreal Engine · Paint a heightfield with a Blueprint](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | Inspect the heightfield painter in Epic’s runnable Content Examples project to see how a Blueprint draws into a texture. | Guides & examples | Coding / Scenes |
+| [Unity · Add and unload an Addressables scene](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | Keep a base scene running while a button adds and removes another scene. | Guides & examples | Coding / Scenes |
+| [Unity URP · Apply a material to the camera color texture](https://docs.unity.com/en-us/engine/6000.6/manual/render-pipelines/universal-render-pipeline/customizing-urp/render-graph/blit) | Add a full-screen material pass to a Unity 6 URP render graph and hand the resulting texture to the next pass. | Guides & examples | Coding / Scenes |
+| [Godot · Measure what room walls can cull](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/3d/occlusion_culling_mesh_lod) | Toggle occlusion culling in a grid of rooms and compare the cost of drawing the geometry hidden behind their walls. | Guides & examples | Scenes / Testing |
+| [Godot · Use a working interface inside a 3D scene](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/viewport/gui_in_3d) | Place a working 2D control panel on a 3D surface and direct mouse and keyboard events to it. | Guides & examples | Scenes / Coding |
+| [Godot · Load an enemy scene in the background](https://docs.godotengine.org/en/stable/tutorials/io/background_loading.html) | Start loading an enemy before it is needed, then enable the spawn action when the scene is available. | Guides & examples | Coding / Scenes |
+| [Babylon.js · Place copies from one asset container](https://doc.babylonjs.com/features/featuresDeepDive/importers/assetContainers) | Use one loaded model as a template and remove a single set of instantiated meshes without emptying the scene. | Guides & examples | Assets / Coding / Scenes |
+| [Babylon.js · Place repeated meshes with thin-instance buffers](https://doc.babylonjs.com/features/featuresDeepDive/mesh/copies/thinInstances) | Draw copies of one mesh using per-instance transformation matrices and colors. | Guides & examples | Coding / Scenes |
+| [PixiJS · Load assets one screen at a time](https://pixijs.com/8.x/guides/components/assets/manifest) | Group a loading screen and a game screen into named bundles, then fetch each group when it is needed. | Guides & examples | Assets / Coding |
+| [PixiJS · Cache a sprite container as one texture](https://pixijs.com/8.x/guides/components/scene-objects/container/cache-as-texture) | Cache a group of sprites that rarely changes so later frames can draw a single texture. | Guides & examples | Coding / Testing |
+| [Three.js · Pick the visible pixel of an object](https://threejs.org/manual/pages/picking.html) | Select a textured object through an opening in another object and compare the result with raycasting. | Guides & examples | Coding / Scenes |
+| [Three.js · Render an interactive canvas in a worker](https://threejs.org/manual/pages/offscreencanvas.html) | Move a Three.js renderer off the main thread while keeping camera orbit and browser resizing functional. | Guides & examples | Coding / Testing |
+| [React Three Fiber · Stop rendering an idle scene](https://r3f.docs.pmnd.rs/advanced/scaling-performance) | Render a still model only when scene properties change or the camera moves. | Guides & examples | Coding / Testing |
+| [raylib · Give each player a separate camera view](https://github.com/raysan5/raylib/blob/master/examples/core/core_3d_camera_split_screen.c) | Render two views of the same 3D scene and place them side by side in one window. | Guides & examples | Coding / Scenes |
+| [raylib · Reload a fragment shader while it runs](https://github.com/raysan5/raylib/blob/master/examples/shaders/shaders_hot_reloading.c) | Edit a fragment shader on disk and see its effect in a running desktop window. | Guides & examples | Coding / Testing |
+| [MonoGame · Build a PNG through the content pipeline](https://docs.monogame.net/articles/tutorials/building_2d_games/05_content_pipeline/index.html) | Import the chapter’s logo into an MGCB content project, build it and draw the compiled texture in a game. | Guides & examples | Assets / Coding |
+| [MonoGame · Draw a grid into a render target](https://docs.monogame.net/articles/getting_to_know/howto/graphics/HowTo_Create_a_RenderTarget.html) | Render a supplied grid into a texture, then draw that texture back into the game window. | Guides & examples | Coding / Scenes |
+| [LÖVE · Accumulate brush strokes on a canvas](https://love2d.org/wiki/Canvas%3ArenderTo) | Draw new lines into a persistent offscreen canvas and display the accumulated picture on every frame. | Guides & examples | Coding / Scenes |
+| [LÖVE · Scroll a tile map using a sprite batch](https://www.love2d.org/wiki/Tutorial%3AEfficient_Tile-based_Scrolling) | Draw the visible portion of a scrolling map from one tileset using a SpriteBatch. | Guides & examples | Coding / Scenes / Testing |
+| [Defold · Inspect a slow frame and its loaded resources](https://defold.com/manuals/profiling/) | Capture a frame in a running Defold game, inspect its timing scopes and check which resources are loaded. | Guides & examples | Testing / Coding |
+| [Bevy · Keep the loading screen up until rendering is ready](https://bevy.org/examples/games/loading-screen/) | Wait for both asset loading and render-pipeline compilation before revealing a new Bevy scene. | Guides & examples | Coding / Scenes |
+| [Godot · Connect a button and timer with signals](https://docs.godotengine.org/en/4.7/getting_started/step_by_step/signals.html) | Make a button stop a moving sprite and a timer toggle its visibility. | Guides & examples | Coding / Scenes |
+| [Godot · Center a control as its window resizes](https://docs.godotengine.org/en/4.7/tutorials/ui/size_and_anchors.html) | Combine relative anchors with pixel offsets to keep a control centered. | Guides & examples | Scenes / Coding |
+| [Godot · Project a 3D position onto a 2D sprite](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/mono/2.5d) | Explore a working 2.5D editor and game that draw sprites from three-dimensional positions. | Guides & examples | Coding / Scenes |
+| [Godot · Drag colors between GUI controls](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/gui/drag_and_drop) | Drag a color between buttons and inspect the callbacks that accept and apply the drop. | Guides & examples | Coding / Scenes |
+| [Godot · Generate a heightmap on the GPU](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/compute/heightmap) | Compare CPU and compute-shader implementations that turn noise into an island heightmap. | Guides & examples | Coding / Assets |
+| [PlayCanvas · Build a first physics game](https://developer.playcanvas.com/user-manual/editor/getting-started/your-first-app/) | Build Can Knockdown in the browser editor and publish a playable link. | Guides & examples | Coding / Scenes / Testing / Shipping |
+| [Construct 3 · Build Spell Caster](https://www.construct.net/en/tutorials/beginners-guide-to-construct-3-1) | Follow Scirra’s beginner tutorial to build a top-down Spell Caster game in the browser editor. | Guides & examples | Coding / Scenes / Testing |
+| [Construct 3 · Platformer Abstraction project](https://www.construct.net/en/tutorials/platformer-game-2329) | Download the editable platformer-abstraction.c3p file to inspect a finished 2D platformer. | Guides & examples | Coding / Scenes / Testing |
+| [Unity Learn · Build Effects in Shader Graph](https://learn.unity.com/course/get-started-with-shader-graph/unity-version?version=6.3) | Build and compare highlight, hologram, dither and liquid materials with Unity’s node-based shader editor. | Guides & examples | Assets / Coding |
+| [Unreal Engine · Create a floating Actor in C++](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-cpp-quick-start) | Compile a native Actor and make its cube hover and rotate in the level editor. | Guides & examples | Coding / Scenes |
+| [Unreal Engine · Build a UMG player HUD](https://dev.epicgames.com/documentation/en-us/unreal-engine/umg-ui-designer-quick-start-guide-in-unreal-engine) | Display a character’s health, energy and ammo with widgets that update during play. | Guides & examples | Coding / Scenes |
+| [Unreal Engine · Replicate player health to each client](https://dev.epicgames.com/documentation/en-us/unreal-engine/multiplayer-programming-quick-start-for-unreal-engine) | Change a value on the server and observe how a RepNotify delivers the change to connected players. | Guides & examples | Coding / Testing |
+| [Godot · Save and Restore a Game](https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html) | Save selected scene objects to a player-local file and recreate them when the game restarts. | Guides & examples | Coding / Testing |
+| [Unity · Build a Character Selection Screen](https://docs.unity3d.com/6000.0/Documentation/Manual/UIE-HowTo-CreateRuntimeUI.html) | Build a two-panel character selector that updates the details panel when a player chooses a name. | Guides & examples | Coding |
+| [Roblox Studio · Save Gold Rush Player Data](https://create.roblox.com/docs/tutorials/use-case-tutorials/data-storage/save-player-data) | Retain a player’s gold and position after they leave a Roblox experience and join again. | Guides & examples | Coding / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -387,6 +908,228 @@ Tags: `Unreal Engine` · `Community` · `Tutorials` · `Practical experience` ·
 Offers explainable performance techniques, with the author's playable demo showing technical and visual tradeoffs. Frame rates are self-reported on the author's hardware, not a benchmark across devices. Measure GPU, CPU, bandwidth, and visual quality after optimization.
 
 Tags: `Three.js` · `Community experience` · `Instancing` · `LOD` · `Performance`. Source reviewed: 2026-10-18. Further reading: [Community forum](https://discourse.threejs.org/)
+
+**[Unreal Engine · Stream the Sun Temple patio](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine)**
+
+Open SunTemple_Persistent, add SunTemple_Streaming as a sublevel and associate it with a Level Streaming Volume. In Play in Editor, approach and leave the patio. The active camera triggers the volume, so test the transition with the camera position used by your game.
+
+Tags: `Unreal Engine` · `Level streaming` · `Scene management`. Source reviewed: 2026-12-03. Further reading: [Epic’s Sun Temple project](https://www.fab.com/listings/b5516e01-8511-4ff4-b658-a6efd6bc7c6f)
+
+**[Unreal Engine · Paint a heightfield with a Blueprint](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine)**
+
+Get Content Examples from Fab using an engine version supported by the listing, then open the BlueprintRenderToTarget map. Find the heightfield painter and trace the render target from its Blueprint into the material. The same map contains a texture creator and a GPU fluid surface for comparison.
+
+Tags: `Unreal Engine` · `Blueprints` · `Render targets`. Source reviewed: 2026-12-03. Further reading: [Content Examples project on Fab](https://fab.com/s/d435deb8d960)
+
+**[Unity · Add and unload an Addressables scene](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading)**
+
+The sample project records Unity 2019.4.9f1. Start in Bootstrap and move to Foundation, where the load buttons add item scenes. AddScenes.cs saves the completed SceneInstance and uses it to unload the selected scene. Watch the Hierarchy while toggling an item to identify what remains loaded.
+
+Tags: `Unity` · `Addressables` · `Additive scenes`. Source reviewed: 2026-12-03. Further reading: [Scene load and unload script](https://github.com/Unity-Technologies/Addressables-Sample/blob/master/Basic/Scene%20Loading/Assets/AddScenes.cs)
+
+**[Unity URP · Apply a material to the camera color texture](https://docs.unity.com/en-us/engine/6000.6/manual/render-pipelines/universal-render-pipeline/customizing-urp/render-graph/blit)**
+
+Use the URP Render Graph samples for your installed package. Blit With Material includes a renderer feature, a shader and a material. Follow the active camera color into a new texture, then find where the feature updates the camera color handle. Reading the camera image requires an intermediate texture.
+
+Tags: `Unity 6` · `URP` · `Render graph`. Source reviewed: 2026-12-03. Further reading: [Blit With Material sample](https://github.com/Unity-Technologies/Graphics/tree/master/Packages/com.unity.render-pipelines.universal/Samples~/URPRenderGraphSamples/BlitWithMaterial)
+
+**[Godot · Measure what room walls can cull](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/3d/occlusion_culling_mesh_lod)**
+
+Open the Godot 4.7 demo with Forward+. Its walls supply baked occluders. Keep the camera and mesh LOD setting fixed while switching occlusion culling on and off. Compare the same view on your hardware to isolate the effect of skipping hidden rooms.
+
+Tags: `Godot 4.7` · `Occlusion culling` · `Forward+`. Source reviewed: 2026-12-03. Further reading: [Occlusion culling guide](https://docs.godotengine.org/en/stable/tutorials/3d/occlusion_culling.html)
+
+**[Godot · Use a working interface inside a 3D scene](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/viewport/gui_in_3d)**
+
+Run the Godot 4.7 GUI in 3D project with the Compatibility renderer. Inspect how the SubViewport supplies the panel texture and how the script forwards input. Click a control on the displayed panel, then use the keyboard to check which control holds focus.
+
+Tags: `Godot 4.7` · `SubViewport` · `3D interface`. Source reviewed: 2026-12-03. Further reading: [Downloadable viewport demo](https://godotengine.org/asset-library/asset/2807)
+
+**[Godot · Load an enemy scene in the background](https://docs.godotengine.org/en/stable/tutorials/io/background_loading.html)**
+
+The guide queues a threaded ResourceLoader request, checks its status and obtains the PackedScene when the player presses the button. Retrieving a resource before the background task finishes can still block the main thread. Both GDScript and C# versions show where to do the readiness check.
+
+Tags: `Godot` · `ResourceLoader` · `Background loading`. Source reviewed: 2026-12-03. Further reading: [Worked GDScript and C# example](https://github.com/godotengine/godot-docs/blob/stable/tutorials/io/background_loading.rst)
+
+**[Babylon.js · Place copies from one asset container](https://doc.babylonjs.com/features/featuresDeepDive/importers/assetContainers)**
+
+Open the linked Playground and inspect the entries returned by instantiateModelsToScene. Move a copy using its root node and dispose its entries when finished. The guide also shows how to share or clone materials, which determines whether a material edit affects another copy.
+
+Tags: `Babylon.js` · `AssetContainer` · `Scene management`. Source reviewed: 2026-12-03. Further reading: [Interactive instantiation example](https://playground.babylonjs.com/#S7E00P#439)
+
+**[Babylon.js · Place repeated meshes with thin-instance buffers](https://doc.babylonjs.com/features/featuresDeepDive/mesh/copies/thinInstances)**
+
+The Playground builds a Float32Array for three transforms and a separate color buffer. Change one translation or color and inspect the matching copy. The guide explains how to mark a buffer as updateable and notify Babylon.js when its values change after creation.
+
+Tags: `Babylon.js` · `Thin instances` · `GPU buffers`. Source reviewed: 2026-12-03. Further reading: [Matrix and color buffer demo](https://playground.babylonjs.com/#217750#2)
+
+**[PixiJS · Load assets one screen at a time](https://pixijs.com/8.x/guides/components/assets/manifest)**
+
+The v8 guide defines a manifest with aliases for the background, progress bar, character and enemy textures. Initialize Assets with the manifest, request the loading-screen bundle and preload the game-screen bundle in the background. The example shows how names in the manifest become lookup keys in code.
+
+Tags: `PixiJS v8` · `Asset manifests` · `Background loading`. Source reviewed: 2026-12-03. Further reading: [Runnable manifest bundles example](https://pixijs.com/8.x/examples?example=assets_manifest_bundles)
+
+**[PixiJS · Cache a sprite container as one texture](https://pixijs.com/8.x/guides/components/scene-objects/container/cache-as-texture)**
+
+The working example fills a container with sprites from the monsters atlas. Enable cacheAsTexture, change a child and call updateCacheTexture to refresh the result. Try it on a static panel and compare with a group that changes every frame, where rebuilding the cache costs work.
+
+Tags: `PixiJS v8` · `Sprite containers` · `Rendering performance`. Source reviewed: 2026-12-03. Further reading: [Interactive caching example](https://pixijs.com/8.x/examples?example=container_cache-as-texture_optimization)
+
+**[Three.js · Pick the visible pixel of an object](https://threejs.org/manual/pages/picking.html)**
+
+The manual assigns each selectable object a unique color in a second scene and renders the pointer location into a one-pixel target. Read that pixel to recover the object ID. The paired transparent-cube examples show how texture holes can change which object should receive a click.
+
+Tags: `Three.js` · `GPU picking` · `Transparency`. Source reviewed: 2026-12-03. Further reading: [Live GPU picking example](https://threejs.org/manual/examples/picking-gpu.html)
+
+**[Three.js · Render an interactive canvas in a worker](https://threejs.org/manual/pages/offscreencanvas.html)**
+
+Follow the examples from transferring an OffscreenCanvas to forwarding size and input events from the page. The final scene runs OrbitControls through an event proxy. Resize the canvas and drag the model to check that the worker receives both kinds of updates. The guide also includes a fallback for browsers without OffscreenCanvas.
+
+Tags: `Three.js` · `OffscreenCanvas` · `Web Workers`. Source reviewed: 2026-12-03. Further reading: [Worker scene with OrbitControls](https://threejs.org/manual/examples/offscreencanvas-w-orbitcontrols.html)
+
+**[React Three Fiber · Stop rendering an idle scene](https://r3f.docs.pmnd.rs/advanced/scaling-performance)**
+
+Set the Canvas frame loop to demand and register invalidate with the controls’ change event. Open the linked example, rotate the model and let it come to rest. The guide explains why camera changes made outside React need to request a frame.
+
+Tags: `React Three Fiber` · `On-demand rendering` · `Camera controls`. Source reviewed: 2026-12-03. Further reading: [On-demand rendering demo](https://wvgxp.csb.app/) · [Guide and sample code](https://github.com/pmndrs/react-three-fiber/blob/master/docs/advanced/scaling-performance.mdx)
+
+**[raylib · Give each player a separate camera view](https://github.com/raysan5/raylib/blob/master/examples/core/core_3d_camera_split_screen.c)**
+
+The C example allocates a half-width render texture for each camera. W/S moves one view and the up/down arrows move the other. Trace the two BeginTextureMode calls and the final pair of DrawTextureRec calls to see where the scene is drawn and where the split-screen layout is assembled.
+
+Tags: `raylib` · `Split screen` · `Render textures`. Source reviewed: 2026-12-03. Further reading: [Split-screen example](https://www.raylib.com/examples/core/loader.html?name=core_3d_camera_split_screen)
+
+**[raylib · Reload a fragment shader while it runs](https://github.com/raysan5/raylib/blob/master/examples/shaders/shaders_hot_reloading.c)**
+
+Build the example for desktop OpenGL 3.3 and keep reload.fs beside the example resources. Click to reload changes or press A to watch automatically. The C code checks the file modification time, loads the replacement shader and reacquires its uniform locations.
+
+Tags: `raylib` · `GLSL` · `Shader debugging`. Source reviewed: 2026-12-03. Further reading: [Editable GLSL shader](https://github.com/raysan5/raylib/blob/master/examples/shaders/resources/shaders/glsl330/reload.fs)
+
+**[MonoGame · Build a PNG through the content pipeline](https://docs.monogame.net/articles/tutorials/building_2d_games/05_content_pipeline/index.html)**
+
+Create an images folder in the content project and add the supplied PNG. After building, locate images/logo.xnb in the game output. The C# example loads images/logo as a Texture2D using Content.Load. The asset name preserves the folder path and omits the extension.
+
+Tags: `MonoGame` · `MGCB` · `Content pipeline`. Source reviewed: 2026-12-03. Further reading: [Sample logo supplied with the chapter](https://docs.monogame.net/articles/tutorials/building_2d_games/05_content_pipeline/images/logo.png)
+
+**[MonoGame · Draw a grid into a render target](https://docs.monogame.net/articles/getting_to_know/howto/graphics/HowTo_Create_a_RenderTarget.html)**
+
+Add grid.png to the content project and create a RenderTarget2D. Set it as the active target for the first SpriteBatch, restore the back buffer, then draw the resulting image. Follow the order of these calls to see how a minimap or picture-in-picture surface can be composed.
+
+Tags: `MonoGame` · `RenderTarget2D` · `Offscreen rendering`. Source reviewed: 2026-12-03. Further reading: [Grid texture used by the example](https://docs.monogame.net/articles/getting_to_know/howto/graphics/images/grid.png)
+
+**[LÖVE · Accumulate brush strokes on a canvas](https://love2d.org/wiki/Canvas%3ArenderTo)**
+
+Use the wiki’s Lua example in main.lua. It creates one Canvas, adds random red lines through renderTo during updates, then draws the Canvas to the window. Move the initialization or change when you clear the surface to see why earlier lines remain visible.
+
+Tags: `LÖVE` · `Lua` · `Canvas`. Source reviewed: 2026-12-03. Further reading: [Canvas creation reference](https://love2d.org/wiki/love.graphics.newCanvas) · [Canvas API reference source](https://github.com/love2d-community/love-api/blob/master/modules/graphics/types/Canvas.lua)
+
+**[LÖVE · Scroll a tile map using a sprite batch](https://www.love2d.org/wiki/Tutorial%3AEfficient_Tile-based_Scrolling)**
+
+The Lua tutorial slices tileset.png into quads and allocates enough batch entries for the visible rows and columns. Follow the map update when a new tile enters view. The sample tileset and code show how screen offsets can move the view between tile boundaries without rebuilding each tile every frame.
+
+Tags: `LÖVE` · `Tile maps` · `SpriteBatch`. Source reviewed: 2026-12-03. Further reading: [SpriteBatch reference](https://love2d.org/wiki/SpriteBatch) · [SpriteBatch API reference source](https://github.com/love2d-community/love-api/blob/master/modules/graphics/types/SpriteBatch.lua)
+
+**[Defold · Inspect a slow frame and its loaded resources](https://defold.com/manuals/profiling/)**
+
+Run a desktop or mobile build with profiler support, then open the Web Profiler from the editor’s Debug menu. Pause the frame profiler and select a frame to inspect the cost of nested operations. The resource profiler shows the loaded assets, so you can also compare memory use before and after a scene change.
+
+Tags: `Defold` · `Frame profiling` · `Resource usage`. Source reviewed: 2026-12-03. Further reading: [Profiler Lua reference](https://defold.com/ref/profiler-lua/)
+
+**[Bevy · Keep the loading screen up until rendering is ready](https://bevy.org/examples/games/loading-screen/)**
+
+The Rust example tracks asset handles, including an animated fox model, and checks the renderer’s pending pipelines. Both conditions must stay ready for several frames before the loading screen disappears. Follow the two counters separately to diagnose a scene that appears before its graphics are ready.
+
+Tags: `Bevy` · `Asset loading` · `Render pipelines`. Source reviewed: 2026-12-03. Further reading: [Rust loading screen source](https://github.com/bevyengine/bevy/blob/latest/examples/showcase/loading_screen.rs)
+
+**[Godot · Connect a button and timer with signals](https://docs.godotengine.org/en/4.7/getting_started/step_by_step/signals.html)**
+
+Start with the moving sprite from Godot’s step-by-step lessons. Connect the button’s pressed signal in the editor, then connect a Timer’s timeout signal in code. Run the scene to compare the two connections. The page includes the complete script in GDScript and C#.
+
+Tags: `Signals` · `GDScript` · `C#` · `Buttons` · `Timer`. Source reviewed: 2026-12-03. Further reading: [Previous lesson and starting scene](https://docs.godotengine.org/en/4.7/getting_started/step_by_step/scripting_player_input.html)
+
+**[Godot · Center a control as its window resizes](https://docs.godotengine.org/en/4.7/tutorials/ui/size_and_anchors.html)**
+
+Follow the 4.7 manual’s centering exercise on a Control node. Put the anchors at the parent’s midpoint and offset the edges by half the control’s size. Resize the parent, then compare the result with applying an anchor preset in the editor.
+
+Tags: `Control` · `Anchors` · `Offsets` · `Responsive UI`. Source reviewed: 2026-12-03. Further reading: [Control layout properties](https://docs.godotengine.org/en/4.7/classes/class_control.html)
+
+**[Godot · Project a 3D position onto a 2D sprite](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/mono/2.5d)**
+
+Use the .NET edition of Godot 4.7. The project contains C# and a small amount of GDScript. Compare top-down, side and isometric projections, then follow Node25D and Basis25D to see how the same spatial coordinates become different 2D layouts.
+
+Tags: `Godot 4.7` · `C#` · `2.5D` · `Isometric` · `Editor plugin`. Source reviewed: 2026-12-03. Further reading: [Download the Godot 4.7 C# project](https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/mono_2.5d.zip)
+
+**[Godot · Drag colors between GUI controls](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/gui/drag_and_drop)**
+
+The Godot 4.7 Compatibility project includes the GUI scene and its GDScript. Click a button to edit its color, then drag it to another button to copy the value. Compare the drag data, preview and drop target in the script.
+
+Tags: `Godot 4.7` · `Control` · `Drag and drop` · `GDScript`. Source reviewed: 2026-12-03. Further reading: [Download the GUI project](https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/gui_drag_and_drop.zip)
+
+**[Godot · Generate a heightmap on the GPU](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/compute/heightmap)**
+
+The Godot 4.7 Mobile-renderer project includes the GLSL compute shader, a matching GDScript path and a complete scene. Use a compute-capable native renderer, change the exported Dimensions property and compare the generated maps and timings on the same machine.
+
+Tags: `Godot 4.7` · `Compute shaders` · `GLSL` · `Heightmaps` · `Mobile renderer`. Source reviewed: 2026-12-03. Further reading: [Download the compute-shader project](https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/compute_heightmap.zip)
+
+**[PlayCanvas · Build a first physics game](https://developer.playcanvas.com/user-manual/editor/getting-started/your-first-app/)**
+
+Start from an empty project, stack cans with dynamic rigid bodies and add a ball controlled by the arrow keys. Preview and tune the physical behavior through Live Link, then publish the build. The tutorial requires a free PlayCanvas account and a desktop browser. The linked demo shows the finished exercise.
+
+Tags: `PlayCanvas` · `Beginner` · `Rigid bodies` · `Web publishing`. Source reviewed: 2026-12-10. Further reading: [Play the finished Can Knockdown demo](https://playcanv.as/p/gLOk3TQH/)
+
+**[Construct 3 · Build Spell Caster](https://www.construct.net/en/tutorials/beginners-guide-to-construct-3-1)**
+
+Start from an empty project, arrange the sprites and layers, then use built-in behaviors and event sheets to make the player, monsters, and projectiles interact. Preview the layout as you work to check movement, shooting, and collisions.
+
+Tags: `Construct 3` · `Beginner` · `Top-down game` · `Behaviors` · `Event sheets`. Source reviewed: 2026-12-10. Further reading: [Open Construct 3](https://editor.construct.net/)
+
+**[Construct 3 · Platformer Abstraction project](https://www.construct.net/en/tutorials/platformer-game-2329)**
+
+Open the .c3p in Construct 3 and inspect its layouts, event sheets, and built-in Platform and Solid behaviors. Use Preview in the editor to test the level, then return to the project to change how it plays. The Free edition’s limits may affect editing or exporting examples.
+
+Tags: `Construct 3` · `Platformer` · `Editable project` · `Tilemap` · `Event sheets`. Source reviewed: 2026-12-10. Further reading: [Read the project walkthrough](https://www.construct.net/en/tutorials/platformer-game-2329) · [Download editable .c3p project](https://construct-static.com/tutorials/downloads/133686/platformer-abstraction.c3p) · [Open Construct 3](https://editor.construct.net/)
+
+**[Unity Learn · Build Effects in Shader Graph](https://learn.unity.com/course/get-started-with-shader-graph/unity-version?version=6.3)**
+
+The Unity 6.3 course groups the exercises by visible effect. Start with the highlight and X-ray lesson, then try the vertex-displacement or liquid lesson. Apply the resulting materials to scene objects and vary a graph parameter to see which part of the effect it controls.
+
+Tags: `Unity` · `Shader Graph` · `Materials`. Source reviewed: 2026-12-03.
+
+**[Unreal Engine · Create a floating Actor in C++](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-cpp-quick-start)**
+
+Create the FloatingActor class, attach a static mesh in its constructor and use DeltaTime in Tick to update height and rotation. Compile the class, place an instance in a level and inspect it in Play in Editor. The tutorial requires a C++ toolchain supported by the selected Unreal Engine version.
+
+Tags: `Unreal Engine` · `C++` · `Actor components` · `Tick`. Source reviewed: 2026-12-03. Further reading: [Actor lifecycle](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-actor-lifecycle)
+
+**[Unreal Engine · Build a UMG player HUD](https://dev.epicgames.com/documentation/en-us/unreal-engine/umg-ui-designer-quick-start-guide-in-unreal-engine)**
+
+Use Epic’s Blueprint First Person setup with Starter Content. Lay out a Widget Blueprint with progress bars and text, attach it to the viewport and connect its displayed values to the character’s variables. The tutorial also shows how to hide the ammo counter until the character is equipped.
+
+Tags: `Unreal Engine` · `UMG` · `Widget Blueprints` · `HUD`. Source reviewed: 2026-12-03.
+
+**[Unreal Engine · Replicate player health to each client](https://dev.epicgames.com/documentation/en-us/unreal-engine/multiplayer-programming-quick-start-for-unreal-engine)**
+
+Use the player-health section of Epic’s C++ multiplayer walkthrough. Mark CurrentHealth for replication and implement OnRep_CurrentHealth to update the local view. Run multiple players in the editor and compare the server and client messages after the value changes. The full guide also distinguishes replicated state from remote procedure calls.
+
+Tags: `Unreal Engine` · `Networking` · `Replication` · `RepNotify`. Source reviewed: 2026-12-03.
+
+**[Godot · Save and Restore a Game](https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html)**
+
+Give each persistent node a save method and add it to the Persist group. The Godot 4 example writes one JSON record per line under user://, then instantiates the original scenes and restores their properties. Move an object, save, and reload to check its position. Store the two coordinates separately because JSON has no Vector2 type.
+
+Tags: `Godot` · `Save games` · `Serialization`. Source reviewed: 2026-12-03. Further reading: [Serialization demo project](https://github.com/godotengine/godot-demo-projects/tree/master/loading/serialization)
+
+**[Unity · Build a Character Selection Screen](https://docs.unity3d.com/6000.0/Documentation/Manual/UIE-HowTo-CreateRuntimeUI.html)**
+
+In the Unity 6.0 UI Toolkit tutorial, lay out the screen with UXML, style the list with USS, and bind the character data in C#. Enter Play mode and select two characters to check the displayed details. The Unity repository includes the finished files for comparison.
+
+Tags: `Unity` · `UI Toolkit` · `Character selection`. Source reviewed: 2026-12-03. Further reading: [Completed character selector](https://github.com/Unity-Technologies/ui-toolkit-manual-code-examples/tree/master/create-listview-runtime-ui)
+
+**[Roblox Studio · Save Gold Rush Player Data](https://create.roblox.com/docs/tutorials/use-case-tutorials/data-storage/save-player-data)**
+
+Fork the starter place for this exercise and enable Studio access to API services on that copy. Add server scripts to save and load gold and position using DataStoreService. Collect gold, move, leave and rejoin. Compare the restored result with the completed Gold Rush place.
+
+Tags: `Roblox Studio` · `Save games` · `Server persistence`. Source reviewed: 2026-12-03. Further reading: [Gold Rush starter place](https://www.roblox.com/games/116344152904993/Gold-Rush-save-data-tutorial-Start) · [Gold Rush completed place](https://www.roblox.com/games/114290473705422/Gold-Rush-save-data-tutorial-Complete)
 
 </details>
 
@@ -411,19 +1154,70 @@ Tags: `Agent Skill` · `Sprite pipeline` · `Animation` · `Asset QA`. Source re
 
 </details>
 
+### Documentation
+
+| Resource | Purpose and scope | Collection | Stages |
+| --- | --- | --- | --- |
+| [Unity · Happy Harvest 2D Sample](https://unity.com/blog/games/happy-harvest-demo-latest-2d-techniques) | Inspect a working 2D farm scene and see how its lights and shadows change the same artwork throughout the day. | Guides & examples | Scenes / Assets |
+
+<details>
+<summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[Unity · Happy Harvest 2D Sample](https://unity.com/blog/games/happy-harvest-demo-latest-2d-techniques)**
+
+Import the Unity Asset Store project with a compatible URP editor. The listing includes Unity 6000.3.0f1 and 2022.3.29f1. Follow Unity’s scene breakdown to compare sprite lighting, shadows and the day-night cycle. Try changing one light while keeping the underlying sprites in place.
+
+Tags: `Unity` · `URP` · `2D lighting` · `Sprites`. Source reviewed: 2026-12-03. Further reading: [Download Happy Harvest](https://assetstore.unity.com/packages/templates/packs/happy-harvest-2d-sample-project-259218)
+
+</details>
+
 ### Tool
 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
+| [msdf-bmfont-xml](https://github.com/soimy/msdf-bmfont-xml) | Build a scalable bitmap font atlas for score counters, menus and localized HUD text. | Tools & platforms | Assets |
+| [Unity Sprite Editor](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/sprite/use-editor) | Slice a sprite sheet into individual frames by grid size, row and column count, or transparent gaps. | Tools & platforms | Assets |
+| [Unity Light 2D](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-index/2dlight-properties) | Light selected sprite layers in Unity URP and control how scenery blocks a moving light. | Tools & platforms | Assets / Scenes |
+| [Godot GPUParticles2D](https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html) | Author a one-shot burst of GPU particles for a pickup, landing or impact in Godot. | Tools & platforms | Assets / Scenes |
 | [PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp) | Generates pixel characters, animation, and seamless tilesets through API and MCP tools. | Tools & platforms | Assets / Scenes |
 | [Scenario](https://www.scenario.com/) | Builds consistent game art pipelines with custom style models and batch generation. | Tools & platforms | Assets / Scenes |
+| [Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | Draw pixel sprites and animate a character one frame at a time. | Tools & platforms | Assets |
+| [LDtk](https://ldtk.io/) | Build tile-based levels with auto-tiling rules and typed game entities. | Tools & platforms | Assets / Scenes |
+| [TexturePacker](https://www.codeandweb.com/texturepacker) | Pack individual sprites into a texture atlas with frame data for the target engine. | Tools & platforms | Assets / Shipping |
+| [Rive](https://rive.app/game-ui) | Animate HUDs and menus with vector artwork and state machines driven by game data. | Tools & platforms | Assets / Coding |
+| [Krita](https://krita.org/en/) | Paint hand-drawn backgrounds, effects and character frames on layered canvases. | Tools & platforms | Assets |
 | [OpenAI Image Generation](https://developers.openai.com/api/docs/guides/image-generation) | Generate and edit raster art using image endpoints or a conversational image-generation tool. | Tools & platforms | Assets |
 | [Aseprite](https://aseprite.org/) | Draw and animate pixel art, then export sprite sheets and frame metadata for 2D games. | Tools & platforms | Assets |
 | [Spine](https://esotericsoftware.com/) | Rig and animate 2D characters, then play and blend their animations in a game engine. | Tools & platforms | Assets / Scenes |
 | [Kenney Game Assets](https://kenney.nl/assets/category:2D) | Download consistent 2D game art for sprites, tiles, interfaces and fast prototypes. | Tools & platforms | Assets / Scenes |
+| [ComfyUI](https://docs.comfy.org/) | Build reusable node graphs for generating and revising 2D game concepts, icons, and textures. | Tools & platforms | Assets |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[msdf-bmfont-xml](https://github.com/soimy/msdf-bmfont-xml)**
+
+Put the characters used by your interface in a text file and pass it to the CLI with --charset-file. Load the resulting PNG and BMFont .fnt file together in a renderer that supports MSDF. Try a score with punctuation and the widest translated label at two sizes. If a glyph is missing, check both the font and the character list before increasing the atlas size.
+
+Tags: `Bitmap fonts` · `MSDF` · `Font atlases` · `Localization`. Source reviewed: 2026-12-12. Further reading: [Font atlas examples](https://soimy.github.io/msdf-bmfont-xml/) · [Generator license](https://github.com/soimy/msdf-bmfont-xml/blob/master/LICENSE.md)
+
+**[Unity Sprite Editor](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/sprite/use-editor)**
+
+For a walk cycle laid out in four columns and two rows, set Sprite Mode to Multiple. Choose Grid By Cell Count in the Slice menu and check all eight rectangles before applying. Use Automatic for irregularly spaced sprites separated by transparent pixels. If one frame splits into pieces, inspect disconnected details such as a shadow and adjust the rectangle manually.
+
+Tags: `Sprite sheets` · `Sprite slicing` · `Frame animation` · `Unity`. Source reviewed: 2026-12-12. Further reading: [Import a sprite sheet](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/sprite/import-images-sprites) · [Unity Editor software terms](https://unity.com/legal/editor-terms-of-service/software)
+
+**[Unity Light 2D](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-index/2dlight-properties)**
+
+Give a cave a dim Global light, then add a Spot light to the player. Use Target Sorting Layers to light the cave and character while leaving interface sprites alone. Add a Shadow Caster 2D to a pillar and walk around it. If the pillar casts no shadow, check the caster and shadow settings before changing the light intensity.
+
+Tags: `2D lighting` · `Sprite shadows` · `Sorting layers` · `Unity URP`. Source reviewed: 2026-12-12. Further reading: [2D shadow setup](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-index/2d-shadows/2dshadows) · [Unity Editor software terms](https://unity.com/legal/editor-terms-of-service/software)
+
+**[Godot GPUParticles2D](https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html)**
+
+Add a GPUParticles2D node with a ParticleProcessMaterial. Enable One Shot and raise Explosiveness so the particles leave together. Adjust Lifetime to let the burst clear before the next pickup. Trigger the effect at the edge of the camera. If the particles disappear while still in view, regenerate the visibility rectangle in the Particles menu.
+
+Tags: `GPU particles` · `2D effects` · `One-shot bursts` · `Godot`. Source reviewed: 2026-12-12. Further reading: [Particle settings and visibility bounds](https://docs.godotengine.org/en/stable/classes/class_gpuparticles2d.html) · [Godot Engine license](https://godotengine.org/license/)
 
 **[PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp)**
 
@@ -440,6 +1234,36 @@ Tags: `Art direction` · `Style consistency` · `Character consistency` · `Batc
 - **Demo · interactive:** [Asset generation app](https://app.scenario.com/). Hosted creative tool requiring an account; this is an asset workspace, not a playable game.
 - **Source · sdk:** [Unity integration source](https://github.com/scenario-labs/Scenario-Unity). Public Unity integration plugin; hosted model source and a complete game project are not included.
 - **Tutorial · tutorial:** [Consistent game asset pipeline](https://docs.scenario.com/get-started/documentation/integrating-with-applications-real-world-scenarios#1-game-asset-pipeline--batch-generation-with-style-consistency). Official walkthrough for custom style training, batch generation, and asset delivery.
+
+**[Pixelorama](https://github.com/Orama-Interactive/Pixelorama)**
+
+Keep idle and run cycles in separate frame tags. Export a sprite sheet, then set the same frame size and playback speed in your game so the loop matches the editor preview.
+
+Tags: `Pixel art` · `Frame animation` · `Sprite sheets` · `Open source`. Source reviewed: 2026-12-03. Further reading: [Product website](https://pixelorama.org/)
+
+**[LDtk](https://ldtk.io/)**
+
+Paint a collision grid, let rules choose the visible terrain tiles, then add spawn points and triggers as entities. The exported JSON keeps the level layout and gameplay properties together for the engine importer.
+
+Tags: `Tilemaps` · `Level editor` · `Auto-tiles` · `JSON`. Source reviewed: 2026-12-03.
+
+**[TexturePacker](https://www.codeandweb.com/texturepacker)**
+
+Import a folder of animation frames and choose the format your engine expects. Publish the packed texture and its data file together so the loader can find trimmed or rotated sprites by name.
+
+Tags: `Sprite sheets` · `Texture atlases` · `Packing`. Source reviewed: 2026-12-03. Further reading: [Texture atlas settings](https://www.codeandweb.com/texturepacker/documentation/texture-settings)
+
+**[Rive](https://rive.app/game-ui)**
+
+Build a health bar with normal and low-health states in the Rive editor. Export the .riv file and bind its state to game data with the Rive runtime for your engine.
+
+Tags: `Vector animation` · `State machines` · `HUD` · `Game UI`. Source reviewed: 2026-12-03. Further reading: [Unity runtime](https://rive.app/docs/game-runtimes/unity/unity) · [Unreal Engine runtime](https://rive.app/docs/game-runtimes/unreal/unreal)
+
+**[Krita](https://krita.org/en/)**
+
+Separate a platform backdrop into foreground and background layers for parallax, or animate a hit effect frame by frame and render transparent PNGs for your engine.
+
+Tags: `Digital painting` · `Hand-drawn animation` · `Image sequences` · `Open source`. Source reviewed: 2026-12-03. Further reading: [Render animation](https://docs.krita.org/en/reference_manual/render_animation.html)
 
 **[OpenAI Image Generation](https://developers.openai.com/api/docs/guides/image-generation)**
 
@@ -465,6 +1289,169 @@ Start with the 2D catalog and choose a pack for a small playable level or interf
 
 Tags: `Game assets` · `Sprites` · `Tilesets` · `User interface` · `Asset packs` · `CC0`. Source reviewed: 2026-11-26. Further reading: [All Kenney asset packs](https://kenney.nl/assets) · [Example CC0 pack: RPG Base](https://kenney.nl/assets/rpg-base) · [Official asset license FAQ](https://kenney.nl/support)
 
+**[ComfyUI](https://docs.comfy.org/)**
+
+Use a checkpoint, prompt nodes, and a sampler to make a small batch of concept variations. Save the workflow with the selected image and record the checkpoint, seed, and any custom nodes so a teammate can recreate the setup. ComfyUI runs locally or in the cloud. Check model and node terms separately before using an output in a shipped game.
+
+Tags: `Image generation` · `Node graph` · `Texture generation` · `Asset workflow`. Source reviewed: 2026-12-10. Further reading: [First text-to-image workflow](https://docs.comfy.org/get_started/first_generation) · [ComfyUI source and installation options](https://github.com/Comfy-Org/ComfyUI)
+
+</details>
+
+### Tutorial
+
+| Resource | Purpose and scope | Collection | Stages |
+| --- | --- | --- | --- |
+| [LDtk · Turn a painted grid into tiles](https://ldtk.io/docs/general/auto-layers/) | Paint terrain values and let a rule choose which tile appears at their edges. | Guides & examples | Assets / Scenes |
+| [LDtk · Lay out a grid of connected rooms](https://ldtk.io/docs/general/world/) | Arrange separate rooms on a shared grid and read their world positions from an LDtk project. | Guides & examples | Planning / Scenes |
+| [Tiled · Apply sewer map rules](https://doc.mapeditor.org/en/stable/manual/automapping/) | Edit a working map and see how Tiled’s rule maps turn matching patterns into finished tiles. | Guides & examples | Assets / Scenes |
+| [Defold · Resize a nine-slice panel](https://defold.com/examples/gui/slice9/) | Stretch a GUI panel to different sizes while preserving its decorated corners. | Guides & examples | Assets / Scenes |
+| [PixiJS · Render a bitmap-font label](https://pixijs.com/8.x/examples?example=text_bitmap_xml) | Load bitmap glyphs and their metrics to draw a label from a font atlas. | Guides & examples | Assets / Coding |
+| [PixiJS · Animate a graphics mask](https://pixijs.com/8.x/examples?example=graphics_mask_animation) | Reveal only the portion of a scene covered by a moving graphics mask. | Guides & examples | Assets / Coding |
+| [Godot · Weight a cutout character to bones](https://docs.godotengine.org/en/4.7/tutorials/animation/2d_skeletons.html) | Turn a supplied character sheet into cutout polygons that bend with a 2D skeleton. | Guides & examples | Assets / Scenes |
+| [Spine · Build a stretchable limb](https://esotericsoftware.com/spine-examples-stretchyman) | Study how a two-bone IK target, a path and mesh weights work together on a cartoon leg. | Guides & examples | Assets / Scenes |
+| [GDevelop · Scroll a layered background](https://gdevelop.io/game-example/free/parallax-scrolling) | Move background layers at different speeds to suggest depth in a side-scrolling scene. | Guides & examples | Assets / Scenes |
+| [Phaser · Emit particles around shape outlines](https://phaser.io/oss/examples/v4.1.0/game%20objects/particle%20emitter/view/add-emit-zone) | Make one particle emitter trace a circle, ellipse, rectangle, line and triangle. | Guides & examples | Assets / Coding |
+| [Godot · Animate a sprite with a shader](https://docs.godotengine.org/en/4.7/tutorials/shaders/your_first_shader/your_first_2d_shader.html) | Write a fragment function for a sprite’s color and a vertex function for circular movement. | Guides & examples | Assets / Coding |
+| [Bevy · Draw a star from colored vertices](https://bevy.org/examples/2d-rendering/mesh2d-manual/) | Build an indexed 2D star mesh and render colors stored on its vertices. | Guides & examples | Assets / Coding |
+| [Phaser 4 · Pack a walk cycle](https://www.codeandweb.com/texturepacker/tutorials/how-to-create-sprite-sheets-for-phaser) | Pack the supplied character frames into a sprite atlas and play a walk cycle in Phaser 4. | Guides & examples | Assets / Coding |
+| [Aseprite · Batch-export a pixel atlas](https://aseprite.org/docs/cli/#data) | Pack pixel animation frames into a PNG and write their frame rectangles and timing into JSON. | Guides & examples | Assets / Coding |
+| [Krita · Draw a walk cycle frame by frame](https://docs.krita.org/en/user_manual/animation.html) | Draw contact and passing poses, then use onion skins to fill in the steps between them. | Guides & examples | Assets |
+| [Tiled · Draw collision shapes on tiles](https://doc.mapeditor.org/en/stable/manual/editing-tilesets/#tile-collision-editor) | Author reusable collision geometry on tiles for walls, floors and slopes. | Guides & examples | Assets / Scenes |
+| [Spine · Assemble a modular avatar](https://esotericsoftware.com/spine-examples-mix-and-match) | Dress one animated skeleton with separate skins for hair, clothes and accessories. | Guides & examples | Assets / Scenes |
+| [Rive · Send pointer input to vector artwork](https://github.com/rive-app/rive-unity-examples/tree/main/getting-started) | Use a Unity sample scene to connect the pointer to listeners inside a Rive artboard. | Guides & examples | Assets / Coding |
+| [Godot · Cast shadows from 2D shapes](https://store.godotengine.org/asset/godot-foundation/lights-and-shadows-2d-demo/) | Compare how 2D lights and occluder outlines shape shadows in a working scene. | Guides & examples | Assets / Scenes |
+| [SpriteKiln · First character](https://github.com/LucasJRamos/spritekiln/blob/main/docs/tutorials/first-character.md) · 2026 | Build an animated character from a procedural description and export a pixel-art sprite sheet for your engine. | Guides & examples | Assets |
+| [ComfyUI · Save and reopen a concept-art workflow](https://docs.comfy.org/get_started/first_generation) | Build a small text-to-image workflow, generate a 512 × 512 concept sketch, and recover the graph from its PNG. | Guides & examples | Assets |
+
+<details>
+<summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[LDtk · Turn a painted grid into tiles](https://ldtk.io/docs/general/auto-layers/)**
+
+Open the AutoLayers_1_basic sample, select its IntGrid layer and inspect a rule’s neighborhood pattern. Alter the grid in the level, then change the pattern or output tile and compare the generated layer.
+
+Tags: `LDtk` · `IntGrid` · `Auto-tiles` · `Rule patterns`. Source reviewed: 2026-12-03. Further reading: [Basic auto-layer project](https://github.com/deepnight/ldtk/blob/master/app/extraFiles/samples/AutoLayers_1_basic.ldtk)
+
+**[LDtk · Lay out a grid of connected rooms](https://ldtk.io/docs/general/world/)**
+
+Open WorldMap_GridVania_layout in LDtk. Move and resize a level using the world grid as a guide, then compare its world coordinates and dimensions in the saved project. The layout documentation also illustrates free placement for irregular maps.
+
+Tags: `LDtk` · `GridVania` · `Room layout` · `World coordinates`. Source reviewed: 2026-12-03. Further reading: [GridVania world sample](https://github.com/deepnight/ldtk/blob/master/app/extraFiles/samples/WorldMap_GridVania_layout.ldtk)
+
+**[Tiled · Apply sewer map rules](https://doc.mapeditor.org/en/stable/manual/automapping/)**
+
+Download the sewer_automap example with sewers.tmx, rules.txt and its numbered rule maps. Examine an input/output pair and run AutoMap on the working map. Change one local pattern and run it again to see exactly where the rule applies.
+
+Tags: `Tiled 1.12` · `Automapping` · `Rule maps` · `Level art`. Source reviewed: 2026-12-03. Further reading: [Sewer project and rule maps](https://github.com/mapeditor/tiled/tree/master/examples/sewer_automap)
+
+**[Defold · Resize a nine-slice panel](https://defold.com/examples/gui/slice9/)**
+
+The downloadable Defold project starts with a 90 × 91 pixel image and a GUI box node. Inspect its four slice margins and run the size animation. Try changing a margin and compare the corners, borders and center as the panel expands.
+
+Tags: `Defold` · `Nine-slice` · `GUI panels` · `Responsive art`. Source reviewed: 2026-12-03. Further reading: [Download the sample project](https://github.com/defold/examples/releases/latest/download/gui_slice9.zip)
+
+**[PixiJS · Render a bitmap-font label](https://pixijs.com/8.x/examples?example=text_bitmap_xml)**
+
+Run the Bitmap XML example in the PixiJS 8 gallery. Inspect how it loads the bitmap font before constructing BitmapText, then change the text or font size. The accompanying guide explains how the font family, glyph coverage and atlas resolution affect the result.
+
+Tags: `PixiJS 8` · `Bitmap fonts` · `Glyph atlas` · `Game UI`. Source reviewed: 2026-12-03. Further reading: [Bitmap font loading and glyph coverage](https://pixijs.com/8.x/guides/components/scene-objects/text/bitmap)
+
+**[PixiJS · Animate a graphics mask](https://pixijs.com/8.x/examples?example=graphics_mask_animation)**
+
+Open the Mask animation example in the PixiJS 8 gallery and inspect the Graphics object used as the mask. Change its shape or animation, then check which parts of the underlying artwork become visible as the mask moves.
+
+Tags: `PixiJS 8` · `Graphics masks` · `2D compositing` · `Animation`. Source reviewed: 2026-12-03. Further reading: [PixiJS scene objects and masks](https://pixijs.com/8.x/guides/components/scene-objects)
+
+**[Godot · Weight a cutout character to bones](https://docs.godotengine.org/en/4.7/tutorials/animation/2d_skeletons.html)**
+
+Use the guide’s gBot pieces and assembled reference in Godot 4.7. Trace the polygons, arrange the pieces and build a Skeleton2D. Assign vertex weights and rotate a joint to see where a hard seam or a soft bend needs adjustment.
+
+Tags: `Godot 4.7` · `2D skinning` · `Polygon2D` · `Bone weights`. Source reviewed: 2026-12-03. Further reading: [Download the character parts](https://docs.godotengine.org/en/4.7/_downloads/411d24b75fb71e4ae65083a28435826d/gBot_pieces.png)
+
+**[Spine · Build a stretchable limb](https://esotericsoftware.com/spine-examples-stretchyman)**
+
+Download Stretchyman for the matching Spine Professional editor. Move the rear leg’s IK target, compare its behavior with Stretch enabled and inspect the path-constrained bones that carry the mesh. The annotated project shows how the animator controls the limb with a small set of handles.
+
+Tags: `Spine Professional` · `2D rigging` · `Path constraints` · `Stretch IK`. Source reviewed: 2026-12-03. Further reading: [Spine path constraints](https://esotericsoftware.com/spine-path-constraints)
+
+**[GDevelop · Scroll a layered background](https://gdevelop.io/game-example/free/parallax-scrolling)**
+
+Open the editable Parallax scrolling template in GDevelop and play the scene. Compare the foreground’s motion against a distant layer, then inspect the events and change one layer’s movement. Replay the same section to judge the new depth effect.
+
+Tags: `GDevelop` · `Parallax` · `Layered backgrounds` · `Side scrolling`. Source reviewed: 2026-12-03. Further reading: [Tiled sprite object](https://wiki.gdevelop.io/gdevelop5/objects/tiled_sprite/)
+
+**[Phaser · Emit particles around shape outlines](https://phaser.io/oss/examples/v4.1.0/game%20objects/particle%20emitter/view/add-emit-zone)**
+
+The editable Phaser 4.1 example gives one emitter five edge zones and a colored flare atlas. Change the number of sampled points or the dimensions of a shape, then replay the scene to compare particle spacing around each outline.
+
+Tags: `Phaser 4.1` · `Particle emitters` · `Edge zones` · `Geometry`. Source reviewed: 2026-12-03. Further reading: [Example JavaScript source](https://github.com/phaserjs/examples/blob/master/public/src/game%20objects/particle%20emitter/add%20emit%20zone.js)
+
+**[Godot · Animate a sprite with a shader](https://docs.godotengine.org/en/4.7/tutorials/shaders/your_first_shader/your_first_2d_shader.html)**
+
+Assign a ShaderMaterial to a Sprite2D in Godot 4.7. Sample the sprite texture, expose a uniform and change it from a script. Add a vertex offset driven by TIME and compare the movement with the sprite’s unchanged node transform.
+
+Tags: `Godot 4.7` · `CanvasItem shader` · `Sprite materials` · `Vertex animation`. Source reviewed: 2026-12-03. Further reading: [CanvasItem shader reference](https://docs.godotengine.org/en/4.7/tutorials/shaders/shader_reference/canvas_item_shader.html)
+
+**[Bevy · Draw a star from colored vertices](https://bevy.org/examples/2d-rendering/mesh2d-manual/)**
+
+Run Bevy’s Manual Mesh 2D example and inspect the Rust star builder. Compare its center and outline vertices, triangle indices and color buffer. Adjust a point or its color and follow the custom rendering pipeline to the final shape.
+
+Tags: `Bevy` · `2D meshes` · `Vertex color` · `Rust`. Source reviewed: 2026-12-03. Further reading: [Bevy WebGPU version](https://bevy.org/examples-webgpu/2d-rendering/mesh2d-manual/)
+
+**[Phaser 4 · Pack a walk cycle](https://www.codeandweb.com/texturepacker/tutorials/how-to-create-sprite-sheets-for-phaser)**
+
+The example project includes the city scene and individual character frames. Load the sprites folder into TexturePacker, publish the Phaser atlas image and JSON, then use the frame names to assemble the walk cycle. Compare your result with the running preview embedded in the guide.
+
+Tags: `Phaser 4` · `TexturePacker` · `Sprite sheets` · `Frame animation`. Source reviewed: 2026-12-03. Further reading: [Source repository](https://github.com/CodeAndWeb/phaser-sprite-sheet-example)
+
+**[Aseprite · Batch-export a pixel atlas](https://aseprite.org/docs/cli/#data)**
+
+Start with an animated Aseprite file. The command-line examples combine batch mode, sheet packing and data export. Inspect the JSON beside the image to locate a frame and check its duration. Include frame tags when the engine needs named animation ranges.
+
+Tags: `Pixel art` · `Sprite sheets` · `JSON` · `Batch export`. Source reviewed: 2026-12-03. Further reading: [Sprite sheet examples](https://aseprite.org/docs/sprite-sheet/)
+
+**[Krita · Draw a walk cycle frame by frame](https://docs.krita.org/en/user_manual/animation.html)**
+
+The Krita 5.3 manual starts with a blank canvas and a character sketch. Time the keyframes, keep the arms on their own animated layer and play the loop to spot a sliding foot. Render the finished frames as a numbered PNG sequence for a game artist or engine importer.
+
+Tags: `Krita 5.3` · `Hand-drawn animation` · `Onion skinning` · `PNG sequence`. Source reviewed: 2026-12-03. Further reading: [Render an image sequence](https://docs.krita.org/en/reference_manual/render_animation.html)
+
+**[Tiled · Draw collision shapes on tiles](https://doc.mapeditor.org/en/stable/manual/editing-tilesets/#tile-collision-editor)**
+
+Open a tileset in Tiled 1.12 and use the Tile Collision Editor to draw shapes on individual tiles. Add a property to a shape, then enable the collision overlay in the map view to inspect the result wherever you paint the tile. The JSON format documents how to read the exported object group.
+
+Tags: `Tiled 1.12` · `Tilesets` · `Collision shapes` · `JSON`. Source reviewed: 2026-12-03. Further reading: [Tiled JSON tile objects](https://doc.mapeditor.org/en/stable/reference/json-map-format/#tile-definition)
+
+**[Spine · Assemble a modular avatar](https://esotericsoftware.com/spine-examples-mix-and-match)**
+
+Download Esoteric Software’s Mix and Match example for your Spine Professional editor version. Pin individual skins in the Skins view and play the animation. Inspect the bag or hair to see which bones and constraints belong to an item and how they follow the shared character.
+
+Tags: `Spine Professional` · `Character customization` · `Skins` · `2D rigging`. Source reviewed: 2026-12-03. Further reading: [Working with Spine skins](https://esotericsoftware.com/spine-skins)
+
+**[Rive · Send pointer input to vector artwork](https://github.com/rive-app/rive-unity-examples/tree/main/getting-started)**
+
+Open the getting-started project in Unity 6000.0.63f1, the editor version recorded by Rive’s sample and select DrawToCameraScene. The scene draws the artboard to a camera and feeds mouse input back to it. Use EventsScene to inspect how the example receives events from the artwork.
+
+Tags: `Rive` · `Unity 6` · `Vector animation` · `Pointer input`. Source reviewed: 2026-12-03. Further reading: [Sample scene descriptions](https://github.com/rive-app/rive-unity-examples#running-locally)
+
+**[Godot · Cast shadows from 2D shapes](https://store.godotengine.org/asset/godot-foundation/lights-and-shadows-2d-demo/)**
+
+Open the browser demo or download the project for Godot 4.7. Inspect the Light2D and LightOccluder2D nodes in the scene, then move a light or edit an occluder polygon in the editor to see how the shadow changes against the background.
+
+Tags: `Godot 4.7` · `2D lighting` · `Occluders` · `Shadows`. Source reviewed: 2026-12-03. Further reading: [Play the demo](https://godotengine.github.io/godot-demo-projects/2d/lights_and_shadows/)
+
+**[SpriteKiln · First character](https://github.com/LucasJRamos/spritekiln/blob/main/docs/tutorials/first-character.md)**
+
+Start with the author's character tutorial and bundled examples. SpriteKiln renders a YAML-described model to directional frames and packs them for formats or runtimes such as Godot, Unity and MonoGame. The repository describes separate terms for sample assets and showcase characters.
+
+Tags: `pixel-art` · `sprite-animation` · `sprite-atlas` · `procedural-art`. Source reviewed: 2026-12-03. Further reading: [Source repository](https://github.com/LucasJRamos/spritekiln)
+
+**[ComfyUI · Save and reopen a concept-art workflow](https://docs.comfy.org/get_started/first_generation)**
+
+Follow the official local tutorial to connect a Stable Diffusion 1.5 checkpoint, text prompts, a sampler, and Save Image. Replace the example prompt with one for a simple game prop. Run the graph and find the PNG in the output folder. Drag that unmodified PNG onto the canvas and verify that the checkpoint, prompts, and node connections reappear. Compare two prompt variations while keeping the checkpoint and seed fixed.
+
+Tags: `ComfyUI` · `Image generation` · `Concept art` · `Workflow metadata`. Source reviewed: 2026-12-10. Further reading: [ComfyUI workspace and localization](https://docs.comfy.org/interface/overview)
+
 </details>
 
 <a id="3d"></a>
@@ -476,7 +1463,6 @@ Tags: `Game assets` · `Sprites` · `Tilesets` · `User interface` · `Asset pac
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
 | [Infinigen](https://github.com/princeton-vl/infinigen) · 2023 | Procedurally generates natural and indoor Blender scenes and synthetic data. | Tools & platforms | Assets / Scenes / Testing |
-| [Holodeck](https://github.com/allenai/Holodeck) · 2023 | Lays out and furnishes interactive 3D indoor environments from text. | Research & benchmarks | Planning / Scenes |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -486,12 +1472,6 @@ Tags: `Game assets` · `Sprites` · `Tilesets` · `User interface` · `Asset pac
 Random seeds, parameters, and asset generators produce geometry, materials, scenes, and annotations, with export documentation for OBJ, OpenUSD, and other formats. This is a procedural system rather than a language model. It can provide controllable scenes and data for AI development workflows; real-time games still need optimization, collision, and gameplay integration.
 
 Tags: `Procedural generation` · `Blender` · `Synthetic data` · `Scenes`. Source reviewed: 2026-10-18. Further reading: [Project and paper](https://infinigen.org/)
-
-**[Holodeck](https://github.com/allenai/Holodeck)**
-
-Combines language planning, asset retrieval, and spatial constraints to turn room requirements into AI2-THOR scenes, with instructions for loading them in Unity. Evaluation primarily targets embodied AI environment generation. It offers ideas for scene layout and semantic interaction, but does not establish complete game level design or commercial release readiness.
-
-Tags: `Text-to-scene` · `AI2-THOR` · `Spatial constraints` · `Embodied environments`. Source reviewed: 2026-10-18. Further reading: [Paper](https://arxiv.org/abs/2312.09067)
 
 </details>
 
@@ -512,34 +1492,27 @@ Tags: `Godot` · `Agent Skill` · `PackedScene` · `Asset QA`. Source reviewed: 
 
 </details>
 
-### Paper
+### Documentation
 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
-| [Video2Game](https://github.com/video2game/video2game) · 2024 | Reconstructs real-world video into interactive 3D environments for the browser. | Research & benchmarks | Assets / Scenes / World models |
-| [BlenderLLM / BlendNet / CADBench](https://github.com/FreedomIntelligence/BlenderLLM) · 2024 | Studies text-to-Blender scripting with a training dataset and modeling benchmark. | Research & benchmarks | Assets / Testing |
-| [WonderWorld](https://arxiv.org/abs/2406.09394) · 2024 | Builds an explorable, expandable explicit 3D scene from a single image. | Research & benchmarks | Assets / Scenes / World models |
+| [Game Animation Sample · Motion Matching project](https://dev.epicgames.com/documentation/en-us/unreal-engine/game-animation-sample-project-in-unreal-engine) | Compare running, stopping and vaulting in a complete Motion Matching character project. | Guides & examples | Assets / Scenes / Testing |
+| [Electric Dreams · Procedural forest project](https://dev.epicgames.com/documentation/en-us/unreal-engine/electric-dreams-environment-in-unreal-engine) | Inspect the procedural graphs that build a forest, from a single spline assembly to a complete environment. | Guides & examples | Assets / Scenes |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
 
-**[Video2Game](https://github.com/video2game/video2game)**
+**[Game Animation Sample · Motion Matching project](https://dev.epicgames.com/documentation/en-us/unreal-engine/game-animation-sample-project-in-unreal-engine)**
 
-Video and camera information pass through reconstruction, mesh extraction, appearance baking, and collision generation into a three.js game environment. The documented UE route recommends fully diffuse baked meshes, with the baking specular dimension set to zero. This is an explicit environment reconstruction approach with remaining manual scene setup and physics integration. It should be distinguished from interactive video world models that predict the next frame.
+Epic first released this project for UE 5.4 and documents a UE 5.8 update. Sign in with an Epic Games account, add it to your Fab library and create the version you want in the Launcher. Play through the obstacle course, then open its Animation Blueprint and Pose Search databases to inspect how it chooses movement clips.
 
-Tags: `Video-to-3D` · `Reconstruction` · `Three.js` · `Collision`. Source reviewed: 2026-10-19. Further reading: [Paper](https://arxiv.org/abs/2404.09833) · [Pinned engine-handoff recommendations](https://github.com/video2game/video2game/blob/7bcf8ae754240b9fd2de75a154eb73c75a146b79/readme.md#L256-L273)
+Tags: `Unreal Engine` · `Motion Matching` · `Pose Search` · `Sample project`. Source reviewed: 2026-12-03. Further reading: [Download the project on Fab](https://www.fab.com/listings/880e319a-a59e-4ed2-b268-b32dac7fa016) · [Epic’s UE 5.8 release notes](https://www.unrealengine.com/tech-blog/download-the-latest-game-animation-sample-project-now-updated-for-ue-5-8)
 
-**[BlenderLLM / BlendNet / CADBench](https://github.com/FreedomIntelligence/BlenderLLM)**
+**[Electric Dreams · Procedural forest project](https://dev.epicgames.com/documentation/en-us/unreal-engine/electric-dreams-environment-in-unreal-engine)**
 
-BlenderLLM generates bpy modeling scripts from user instructions. The repository and released dataset documentation report about 12K BlendNet pairs, and CADBench includes synthetic and forum-sourced tasks. Evaluation focuses on basic CAD-style modeling and instruction following. The README identifies limitations in advanced materials, multimodal input, and multi-turn collaboration; this is not a game creation benchmark.
+The project introduced UE 5.2’s Procedural Content Generation framework. Sign in with an Epic Games account, add the free environment to your Fab library and create a project for a supported editor version. Compare ElectricDreams_Env with the procedural-only ElectricDreams_PCG, then open the smaller spline example to isolate one assembly rule.
 
-Tags: `Text-to-bpy` · `CADBench` · `Dataset` · `Modeling benchmark`. Source reviewed: 2026-10-19. Further reading: [Paper](https://arxiv.org/abs/2412.14203) · [BlendNet dataset](https://huggingface.co/datasets/FreedomIntelligence/BlendNet) · [CADBench](https://huggingface.co/datasets/FreedomIntelligence/CADBench) · [Pinned release dataset description](https://github.com/FreedomIntelligence/BlenderLLM/blob/f778bfd6992ddd675f7615d0eaf965a8576f2879/README.md#L44-L50)
-
-**[WonderWorld](https://arxiv.org/abs/2406.09394)**
-
-Interactive 3D Scene Generation from a Single Image uses Fast Layered Gaussian Surfels and guided depth diffusion to connect new scenes as the camera moves and prompts change. It provides explicit spatial representation and real-time rendering, primarily addressing geometry and appearance. Interactive gameplay, physics, and persistent dynamic state still require separate implementation.
-
-Tags: `scene-generation` · `explicit-3d` · `Gaussian-surfels` · `camera-control` · `CVPR-2025`. Source reviewed: 2026-10-18. Further reading: [Project](https://kovenyu.com/WonderWorld/)
+Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`. Source reviewed: 2026-12-03. Further reading: [Download the project on Fab](https://www.fab.com/listings/d79688f5-29be-4fb2-a650-2d4a813f5306)
 
 </details>
 
@@ -547,6 +1520,15 @@ Tags: `scene-generation` · `explicit-3d` · `Gaussian-surfels` · `camera-contr
 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
+| [Instant Meshes](https://github.com/wjakob/instant-meshes) | Retopologize a dense prop by guiding the direction of its new mesh edges with a brush. | Tools & platforms | Assets |
+| [xatlas](https://github.com/jpcy/xatlas) | Generate non-overlapping UV charts and pack them into texture atlases for lightmap baking. | Tools & platforms | Assets / Coding |
+| [Blender Node Wrangler](https://github.com/blender/blender/tree/main/scripts/addons_core/node_wrangler) | Connect a set of PBR textures to a Principled BSDF shader by matching filenames in Blender. | Tools & platforms | Assets |
+| [gltfpack](https://github.com/zeux/meshoptimizer/blob/master/gltf/README.md) | Simplify a glTF mesh for a lower level of detail and compress geometry for delivery. | Tools & platforms | Assets / Shipping |
+| [Unity LOD Group](https://docs.unity.com/en-us/engine/6000.0/manual/analysis/graphics-performance-profiling/simplifying-distant-meshes-with-level-of-detail-lod/class-lodgroup) | Preview when a detailed mesh switches to a simpler one as the object shrinks on screen. | Tools & platforms | Assets / Scenes / Testing |
+| [Khronos glTF Validator](https://github.khronos.org/glTF-Validator/) | Check glTF 2.0 and GLB exports for format errors in the browser or a build pipeline. | Tools & platforms | Assets / Testing / Shipping |
+| [Khronos KTX-Software](https://github.com/KhronosGroup/KTX-Software) | Encode images as KTX2 textures and check compatibility with the glTF Basis Universal extension. | Tools & platforms | Assets / Shipping |
+| [Live Link Face](https://dev.epicgames.com/documentation/en-us/metahuman/using-a-live-link-face-source) | Stream facial motion from a supported phone to a MetaHuman in Unreal Engine. | Tools & platforms | Assets / Scenes |
+| [Unreal Engine IK Retargeter](https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-rig-animation-retargeting-in-unreal-engine) | Transfer animation between skeletons with different proportions and preview foot contact before export. | Tools & platforms | Assets / Scenes |
 | [Blender](https://github.com/blender/blender) | An open-source 3D creation suite for modeling, materials, rigging, animation, simulation, and rendering. | Tools & platforms | Assets / Scenes / Testing |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos's official Blender glTF 2.0 importer and exporter source, including validation and roundtrip tests. | Tools & platforms | Assets / Scenes / Testing / Shipping |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | Turns reference images into geometry and textures for 3D asset pipelines. | Tools & platforms | Assets |
@@ -554,6 +1536,11 @@ Tags: `scene-generation` · `explicit-3d` · `Gaussian-surfels` · `camera-contr
 | [TripoSR](https://github.com/VAST-AI-Research/TripoSR) · 2024 | Quickly reconstructs a 3D object from one image for asset prototyping. | Tools & platforms | Assets |
 | [Meshy API](https://docs.meshy.ai/en) | Connects AI model generation, humanoid rigging, and animation export for game asset workflows. | Tools & platforms | Assets / Scenes |
 | [HY-Motion 1.0](https://github.com/Tencent-Hunyuan/HY-Motion-1.0) · 2025 | Generates skeletal humanoid motion from text with public inference code and model weights. | Tools & platforms | Assets |
+| [ActorCore AccuRIG](https://actorcore.reallusion.com/auto-rig/accurig) | Fit a skeleton to a humanoid mesh and preview deformation before exporting it. | Tools & platforms | Assets |
+| [Cascadeur](https://cascadeur.com/) | Author character keyframes and clean up motion capture with physics-assisted tools. | Tools & platforms | Assets / Testing |
+| [Material Maker](https://www.materialmaker.org/) | Build tileable PBR materials from a node graph and export maps for a game engine. | Tools & platforms | Assets / Scenes |
+| [MeshLab](https://www.meshlab.net/) | Clean up scanned or generated geometry and simplify a mesh for delivery. | Tools & platforms | Assets / Shipping |
+| [Adobe Substance 3D Painter](https://www.adobe.com/products/substance3d/apps/painter.html) | Bake mesh maps and paint PBR textures directly on a game prop or character. | Tools & platforms | Assets |
 | [Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | Versioned text-to-model generation with separate geometry and texture seeds. | Tools & platforms | Assets |
 | [Adobe Mixamo](https://www.mixamo.com/) | Automatically rigs humanoid characters and transfers motion-library animations to models for game asset workflows. | Tools & platforms | Assets |
 | [Blockbench](https://blockbench.net/) | Model, texture and animate low-poly 3D props and characters in a desktop or browser editor. | Tools & platforms | Assets |
@@ -561,6 +1548,60 @@ Tags: `scene-generation` · `explicit-3d` · `Gaussian-surfels` · `camera-contr
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[Instant Meshes](https://github.com/wjakob/instant-meshes)**
+
+Load a scanned prop and solve the orientation field first. Brush along important contours such as the rim of a vase, then solve the position field and export the mesh. Compare its silhouette with the scan at gameplay distance. Inspect the inside of the rim and any narrow handles before unwrapping UVs or baking detail.
+
+Tags: `Retopology` · `Remeshing` · `Scanned meshes` · `Edge flow`. Source reviewed: 2026-12-12. Further reading: [Instant Meshes license](https://github.com/wjakob/instant-meshes/blob/master/LICENSE.txt)
+
+**[xatlas](https://github.com/jpcy/xatlas)**
+
+Add a level mesh to xatlas and call Generate to create a UV channel. Use the returned mesh when exporting. UV seams can split vertices even though the number of indices stays the same. For a second bake at a different resolution, reuse the charts with PackCharts. Check a lit corner for seams and compare texel density across adjacent walls.
+
+Tags: `UV unwrapping` · `Atlas packing` · `Lightmaps` · `UV seams`. Source reviewed: 2026-12-12. Further reading: [UV generation examples](https://github.com/jpcy/xatlas/tree/master/source/examples) · [xatlas license](https://github.com/jpcy/xatlas/blob/master/LICENSE)
+
+**[Blender Node Wrangler](https://github.com/blender/blender/tree/main/scripts/addons_core/node_wrangler)**
+
+Enable Node Wrangler and select a Principled BSDF node. Run Add Principled Texture Setup with the base color, roughness, metallic and normal maps for one prop. Check that the normal texture passes through a Normal Map node. If shiny areas look dull, inspect the filename tags and verify that a gloss map was inverted before reaching Roughness.
+
+Tags: `PBR materials` · `Texture maps` · `Normal maps` · `Shader nodes`. Source reviewed: 2026-12-12. Further reading: [Principled texture setup logic](https://github.com/blender/blender/blob/main/scripts/addons_core/node_wrangler/operators/add_principled_setup.py) · [Texture filename tags](https://raw.githubusercontent.com/blender/blender/main/scripts/addons_core/node_wrangler/preferences.py)
+
+**[gltfpack](https://github.com/zeux/meshoptimizer/blob/master/gltf/README.md)**
+
+For a trial LOD, run gltfpack -i prop.glb -o lod.glb -si 0.5. The ratio targets half the triangles. Compare the silhouette and actual count, then test a separate export with -c. The compressed version needs a loader that supports EXT_meshopt_compression. Use -kn if gameplay code moves named nodes that might otherwise be merged.
+
+Tags: `Mesh compression` · `Mesh simplification` · `LOD` · `glTF` · `meshoptimizer`. Source reviewed: 2026-12-12. Further reading: [Download gltfpack binaries](https://github.com/zeux/meshoptimizer/releases) · [meshoptimizer license](https://github.com/zeux/meshoptimizer/blob/master/LICENSE.md)
+
+**[Unity LOD Group](https://docs.unity.com/en-us/engine/6000.0/manual/analysis/graphics-performance-profiling/simplifying-distant-meshes-with-level-of-detail-lod/class-lodgroup)**
+
+Assign the detailed and simplified renderers of a tree to two LOD levels. Drag the camera icon across their boundary in the Inspector and watch the canopy in the Scene view. The threshold uses the tree’s height as a fraction of screen height. If the switch is obvious, adjust the threshold or test Cross Fade, which draws both levels during the transition.
+
+Tags: `LOD` · `Mesh switching` · `Cross-fading` · `Unity`. Source reviewed: 2026-12-12. Further reading: [Mesh LOD workflow](https://docs.unity.com/en-us/engine/6000.0/manual/analysis/graphics-performance-profiling/simplifying-distant-meshes-with-level-of-detail-lod/level-of-detail) · [Unity Editor software terms](https://unity.com/legal/editor-terms-of-service/software)
+
+**[Khronos glTF Validator](https://github.khronos.org/glTF-Validator/)**
+
+Drop a GLB into the browser validator for a local check. Use the issue codes and object paths in the report to trace errors back to the exporter. For a batch, point the CLI at the export folder and save the JSON reports. An error gives a nonzero exit code. After fixing the file, load it in the target engine to check materials and animation playback.
+
+Tags: `glTF validation` · `GLB` · `Asset validation` · `Build automation`. Source reviewed: 2026-12-12. Further reading: [Command-line validation](https://github.com/KhronosGroup/glTF-Validator) · [Validation issue codes](https://github.com/KhronosGroup/glTF-Validator/blob/main/ISSUES.md)
+
+**[Khronos KTX-Software](https://github.com/KhronosGroup/KTX-Software)**
+
+Run ktx create on the same texture with BasisLZ (ETC1S) and UASTC LDR 4×4, keeping the dimensions and mip levels fixed. Compare file sizes and look for damaged edges or highlights on the target device. For glTF, run ktx validate --gltf-basisu on the chosen file. Confirm that the target loader can transcode the texture before replacing the original.
+
+Tags: `Texture compression` · `KTX2` · `Basis Universal` · `UASTC` · `glTF`. Source reviewed: 2026-12-12. Further reading: [KTX2 encoding options](https://github.khronos.org/KTX-Software/ktxtools/ktx_create.html) · [Validate KTX2 for glTF](https://github.khronos.org/KTX-Software/ktxtools/ktx_validate.html) · [KTX component licenses](https://github.com/KhronosGroup/KTX-Software/blob/main/LICENSE.md)
+
+**[Live Link Face](https://dev.epicgames.com/documentation/en-us/metahuman/using-a-live-link-face-source)**
+
+Start Live Link Face on a compatible phone. In Unreal Engine, add a Live Link Face source, connect to the device and assign the resulting subject to the character. Test a blink and a short line of dialogue before a longer take. If the phone does not appear in discovery, check that it shares a network subnet with the computer and that the app is running.
+
+Tags: `Facial motion capture` · `Live Link` · `MetaHuman` · `Unreal Engine`. Source reviewed: 2026-12-12. Further reading: [Supported capture devices](https://dev.epicgames.com/documentation/metahuman/metahuman-animator-capture-device-requirements) · [Live Link Face for iOS](https://apps.apple.com/us/app/live-link-face/id1495370836) · [Live Link Face for Android](https://play.google.com/store/apps/details?id=com.epicgames.facelink)
+
+**[Unreal Engine IK Retargeter](https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-rig-animation-retargeting-in-unreal-engine)**
+
+Define matching leg chains on the source and target IK Rigs. Align their retarget poses, then preview a walk cycle on the target character. Pause where a foot should stay planted and advance several frames. If the foot slides or floats, inspect the chain mapping, IK goals and root offset before exporting the animation.
+
+Tags: `Animation retargeting` · `Inverse kinematics` · `Foot contact` · `Unreal Engine`. Source reviewed: 2026-12-12. Further reading: [Retarget a biped animation](https://dev.epicgames.com/documentation/en-us/unreal-engine/retargeting-bipeds-with-ik-rig-in-unreal-engine) · [Unreal Engine EULA](https://www.unrealengine.com/eula/unreal)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -612,6 +1653,36 @@ Tags: `Text-to-motion` · `Skeletal animation` · `Humanoid` · `Model weights` 
 - **Source · model:** [Motion implementation source](https://github.com/Tencent-Hunyuan/HY-Motion-1.0). Public inference and visualization implementation with separately linked weights; no complete game project.
 - **Tutorial · tutorial:** [Installation and motion workflow](https://github.com/Tencent-Hunyuan/HY-Motion-1.0/blob/master/README.md). Official setup, CLI inference, local UI, and prompting guidance. Local execution requires the documented GPU resources.
 
+**[ActorCore AccuRIG](https://actorcore.reallusion.com/auto-rig/accurig)**
+
+Place and adjust joint markers on your character, check how shoulders and fingers bend in a test pose, then export a rigged FBX for animation work in the target engine.
+
+Tags: `Character rigging` · `Skeletons` · `Skinning` · `FBX`. Source reviewed: 2026-12-03. Further reading: [Rigging and export workflow](https://www.reallusion.com/auto-rig/accurig/)
+
+**[Cascadeur](https://cascadeur.com/)**
+
+Pose a character at takeoff and landing, then inspect the center-of-mass trajectory and contacts with the ground. Use the revised animation in the game and check its timing against the character controller.
+
+Tags: `Character animation` · `Keyframes` · `Mocap cleanup` · `Physics`. Source reviewed: 2026-12-03.
+
+**[Material Maker](https://www.materialmaker.org/)**
+
+Use one pattern to drive the color, surface relief and roughness of a floor tile. Export the maps with the preset for Godot, Unity or Unreal and inspect the surface under your level lighting.
+
+Tags: `Procedural materials` · `PBR` · `Node graph` · `Open source`. Source reviewed: 2026-12-03. Further reading: [Source repository](https://github.com/RodZill4/material-maker)
+
+**[MeshLab](https://www.meshlab.net/)**
+
+Inspect an imported prop for duplicate faces or stray geometry, then make a lower-poly copy. Compare its silhouette and normals with the source before importing it into a game scene.
+
+Tags: `Mesh cleanup` · `Decimation` · `Geometry` · `Open source`. Source reviewed: 2026-12-03. Further reading: [Source repository](https://github.com/cnr-isti-vclab/meshlab)
+
+**[Adobe Substance 3D Painter](https://www.adobe.com/products/substance3d/apps/painter.html)**
+
+Bake the mesh maps for a UV-unwrapped prop, add layers for painted metal and edge wear, then export the texture set with a preset matching your engine's material inputs.
+
+Tags: `Texture painting` · `PBR` · `Mesh maps` · `Baking`. Source reviewed: 2026-12-03.
+
 **[Tripo Model Generation API](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html)**
 
 H3 text-to-model requests (v3.1-20260211 and v3.0-20250812) expose separate geometry and texture seeds plus PBR controls. Persist model_version and task ID, query with the submitting API key, and download successful output files promptly: their URLs expire after five minutes by default. Low-poly generation can fail on complex inputs. Cross-version reproducibility, output rights, cancellation endpoints and retry charges remain unverified.
@@ -643,6 +1714,26 @@ Tags: `Asset library` · `3D models` · `PBR` · `Textures` · `HDRI` · `CC0`. 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
 | [Blender Python · API Quickstart](https://github.com/blender/blender/blob/main/doc/python_api/rst/info_quickstart.rst) | Official Blender API tutorial source covering bpy data, context, operators, and Python operations. | Guides & examples | Coding / Assets / Scenes / Testing |
+| [Blender · Mark seams and unwrap a mesh](https://docs.blender.org/manual/en/5.3/modeling/meshes/uv/unwrapping/seams.html) | Choose where a mesh will split into UV islands before painting or baking a texture. | Guides & examples | Assets |
+| [Godot · Paint a level from modular meshes](https://docs.godotengine.org/en/4.7/tutorials/3d/using_gridmaps.html) | Turn reusable 3D pieces into a MeshLibrary, then paint them onto a GridMap. | Guides & examples | Assets / Scenes |
+| [Unreal · Fit collision to a chair](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-collisions-with-static-meshes-in-unreal-engine) | Build collision that blocks the chair frame while leaving the seat accessible. | Guides & examples | Assets / Scenes |
+| [Godot · Connect animation states in a graph](https://docs.godotengine.org/en/4.7/tutorials/animation/animation_tree.html) | Turn clips in an AnimationPlayer into named states with explicit transitions. | Guides & examples | Assets / Coding |
+| [Three.js · Pose a hand with an IK target](https://threejs.org/examples/webgl_animation_skinning_ik.html) | Move a target and watch a character’s arm joints solve the reach in real time. | Guides & examples | Assets / Coding |
+| [Three.js · Blend two mesh shape targets](https://threejs.org/examples/webgl_morphtargets.html) | Use independent sliders to round and twist a cube without changing its topology. | Guides & examples | Assets / Coding |
+| [Bevy · Send a custom attribute to a material](https://bevy.org/examples/shaders/custom-vertex-attribute/) | Pass an extra blend color from a cube’s vertex buffer into a WGSL material shader. | Guides & examples | Assets / Coding |
+| [Unreal · Draw a continuous Niagara ribbon](https://dev.epicgames.com/documentation/en-us/unreal-engine/how-to-create-a-ribbon-effect-in-niagara-for-unreal-engine) | Connect spawned particles with a ribbon renderer to produce a continuous trail. | Guides & examples | Assets / Scenes |
+| [Babylon.js · Bake lighting for a test level](https://doc.babylonjs.com/guidedLearning/lightmaps/) | Bake lighting onto a second UV set in Blender and inspect it on a Babylon.js level. | Guides & examples | Assets / Scenes |
+| [Three.js · Project decals onto a mesh](https://threejs.org/examples/webgl_decals.html) | Click a curved model to stamp decals that follow its surface. | Guides & examples | Assets / Coding |
+| [Blockbench · Model and animate a Bedrock robot](https://www.blockbench.net/wiki/guides/bedrock-modeling/) | Build a cube-based robot with named bones, a painted texture and its own animation. | Guides & examples | Assets / Scenes |
+| [glTF · Inspect layered materials on a toy car](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) | Compare clearcoat, transmission and sheen on a single downloadable glTF 2.0 asset. | Guides & examples | Assets / Scenes |
+| [Godot 4.5 · Import an animated GLB](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html) | Export a Blender scene as a glTF 2.0 binary and inspect the imported scene in Godot 4.5. | Guides & examples | Assets / Scenes |
+| [Three.js · Blend character animations](https://threejs.org/examples/webgl_animation_skinning_blending.html) | Use the live controls to crossfade a skinned character between idle, walk and run. | Guides & examples | Assets / Coding |
+| [Blender · Bake detail onto a low-poly mesh](https://docs.blender.org/manual/en/5.3/render/cycles/baking.html) | Transfer fine surface detail to a tangent-space normal map for a UV-unwrapped game mesh. | Guides & examples | Assets |
+| [glTF · Switch materials on one shoe model](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/MaterialsVariantsShoe) | Compare three colorways in a single GLB that shares its mesh and most textures. | Guides & examples | Assets / Scenes |
+| [Godot · Inspect mesh levels of detail](https://docs.godotengine.org/en/stable/tutorials/3d/mesh_lod.html) | Watch an imported mesh switch to fewer triangles as it gets smaller on screen. | Guides & examples | Assets / Scenes |
+| [Godot · Share animation between humanoid rigs](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html) | Build a bone map so two humanoid skeletons can play the same animation library. | Guides & examples | Assets / Scenes |
+| [Unreal · Time a dust puff to each footstep](https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-for-niagara-effects-in-unreal-engine) | Attach a Niagara particle burst to a running animation at the frame where a foot meets the ground. | Guides & examples | Assets / Scenes |
+| [Unity · Inspect a fire particle graph](https://discussions.unity.com/t/getting-started-with-the-vfx-graph-in-unity-6/1617550) | Drop a working fire prefab into a Unity 6 scene and trace the graph that spawns and renders it. | Guides & examples | Assets / Scenes |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -652,6 +1743,126 @@ Tags: `Asset library` · `3D models` · `PBR` · `Textures` · `HDRI` · `CC0`. 
 Provides authoritative guidance for asset scripts, especially the distinction between direct data access and operations that depend on the current mode, selection, or viewport. bpy.ops poll checks can fail because of context; scripts should inspect actual state and verify outputs, beyond syntax checks.
 
 Tags: `Blender` · `Python` · `bpy` · `Context` · `Automation`. Source reviewed: 2026-10-18. Further reading: [API documentation](https://docs.blender.org/api/current/)
+
+**[Blender · Mark seams and unwrap a mesh](https://docs.blender.org/manual/en/5.3/modeling/meshes/uv/unwrapping/seams.html)**
+
+In Blender 5.3 Edit Mode, select edges, mark them as seams and unwrap the faces. Inspect the islands in the UV Editor, then move a seam and unwrap again. The manual also shows how to recover seam markings from an existing island layout.
+
+Tags: `Blender 5.3` · `UV mapping` · `Seams` · `UV islands`. Source reviewed: 2026-12-03. Further reading: [UV unwrapping overview](https://docs.blender.org/manual/en/5.3/modeling/meshes/uv/unwrapping/introduction.html)
+
+**[Godot · Paint a level from modular meshes](https://docs.godotengine.org/en/4.7/tutorials/3d/using_gridmaps.html)**
+
+Download the Godot 4 starter project linked in the 4.7 guide. Inspect its mesh_library_source scene, assign collision shapes to pieces that need them and export the library. Select pieces in the GridMap palette to paint and rotate them in a level.
+
+Tags: `Godot 4.7` · `MeshLibrary` · `GridMap` · `Modular levels`. Source reviewed: 2026-12-03. Further reading: [GridMap starter project ZIP](https://github.com/godotengine/godot-docs-project-starters/releases/download/latest-4.x/gridmap_starter.zip)
+
+**[Unreal · Fit collision to a chair](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-collisions-with-static-meshes-in-unreal-engine)**
+
+In Unreal Engine 5.9, open SM_Door and SM_Chair from Starter Content in the Static Mesh Editor. Compare a simple primitive, multiple shapes and automatic convex collision. Check the result in the level, especially the empty space above the cushion.
+
+Tags: `Unreal Engine 5.9` · `Static meshes` · `Collision hulls` · `Level props`. Source reviewed: 2026-12-03. Further reading: [Simple and complex collision](https://dev.epicgames.com/documentation/en-us/unreal-engine/simple-versus-complex-collision-in-unreal-engine)
+
+**[Godot · Connect animation states in a graph](https://docs.godotengine.org/en/4.7/tutorials/animation/animation_tree.html)**
+
+Point a Godot 4.7 AnimationTree at a character’s AnimationPlayer and choose a state-machine root. Add clips, connect transitions and send the playback object to a target state with travel(). Watch which path the graph takes and tune the transition’s crossfade.
+
+Tags: `Godot 4.7` · `AnimationTree` · `State machines` · `Transitions`. Source reviewed: 2026-12-03. Further reading: [State machine playback API](https://docs.godotengine.org/en/4.7/classes/class_animationnodestatemachineplayback.html)
+
+**[Three.js · Pose a hand with an IK target](https://threejs.org/examples/webgl_animation_skinning_ik.html)**
+
+The Three.js example loads a rigged character and attaches transform controls to its left-hand target. Drag the control, toggle automatic IK updates or apply a single update, then inspect the chain passed to CCDIKSolver in the example source.
+
+Tags: `Three.js` · `CCDIKSolver` · `Skeletal animation` · `Inverse kinematics`. Source reviewed: 2026-12-03. Further reading: [Source and scene credits](https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/webgl_animation_skinning_ik.html)
+
+**[Three.js · Blend two mesh shape targets](https://threejs.org/examples/webgl_morphtargets.html)**
+
+Open the Morph Targets example and compare Spherify, Twist and both together. The source builds two alternate vertex-position arrays for one subdivided cube and assigns them to morphAttributes.position. Trace how the sliders change morphTargetInfluences.
+
+Tags: `Three.js` · `Morph targets` · `Mesh deformation` · `Vertex positions`. Source reviewed: 2026-12-03. Further reading: [Morph-target source](https://github.com/mrdoob/three.js/blob/dev/examples/webgl_morphtargets.html)
+
+**[Bevy · Send a custom attribute to a material](https://bevy.org/examples/shaders/custom-vertex-attribute/)**
+
+Run the browser example and inspect the Rust definition of ATTRIBUTE_BLEND_COLOR. Follow its format and shader location from the mesh to the material pipeline, then change the stored value and compare the cube’s shading.
+
+Tags: `Bevy` · `WGSL` · `Vertex attributes` · `Custom materials`. Source reviewed: 2026-12-03. Further reading: [Bevy WebGPU version](https://bevy.org/examples-webgpu/shaders/custom-vertex-attribute/)
+
+**[Unreal · Draw a continuous Niagara ribbon](https://dev.epicgames.com/documentation/en-us/unreal-engine/how-to-create-a-ribbon-effect-in-niagara-for-unreal-engine)**
+
+In Epic’s Unreal Engine 5.9 lesson, build a Niagara system with a ribbon renderer and the plugin’s DefaultRibbonMaterial. Set a continuous spawn rate and inspect the system in a level. Compare changes in width, color and particle lifetime against the illustrated result.
+
+Tags: `Unreal Engine 5.9` · `Niagara` · `Ribbon renderer` · `Particle trails`. Source reviewed: 2026-12-03. Further reading: [Niagara effects tutorials](https://dev.epicgames.com/documentation/en-us/unreal-engine/tutorials-for-niagara-effects-in-unreal-engine)
+
+**[Babylon.js · Bake lighting for a test level](https://doc.babylonjs.com/guidedLearning/lightmaps/)**
+
+Start with the guide’s blockout and separate the tiling material UVs from a packed lightmap layout. Bake the level lighting in Blender, then inspect the Babylon.js Playground where the lightmap is applied. Compare surface lighting across the walls and floor.
+
+Tags: `Babylon.js` · `Blender` · `Lightmaps` · `Secondary UVs`. Source reviewed: 2026-12-03. Further reading: [Finished scene in the Playground](https://playground.babylonjs.com/#SSD1Q5#1)
+
+**[Three.js · Project decals onto a mesh](https://threejs.org/examples/webgl_decals.html)**
+
+The interactive Three.js example raycasts against the Lee Perry-Smith head. Use the scale and rotation controls to compare stamps. Inspect how the surface hit position and orientation are passed to DecalGeometry, then remove the decals and repeat on another part of the mesh.
+
+Tags: `Three.js` · `DecalGeometry` · `Raycasting` · `Surface details`. Source reviewed: 2026-12-03. Further reading: [Source and model credits](https://github.com/mrdoob/three.js/blob/dev/examples/webgl_decals.html)
+
+**[Blockbench · Model and animate a Bedrock robot](https://www.blockbench.net/wiki/guides/bedrock-modeling/)**
+
+Follow the Blockbench wiki’s Minecraft Bedrock exercise. Organize the cubes under a bone hierarchy, place pivots, paint a texture template and keyframe the robot. The final section connects the animation to the entity through a Bedrock animation controller.
+
+Tags: `Blockbench` · `Minecraft Bedrock` · `Cube modeling` · `Character animation`. Source reviewed: 2026-12-03. Further reading: [Bedrock entity modeling and animation](https://learn.microsoft.com/en-us/minecraft/creator/documents/entitymodelingandanimation?view=minecraft-bedrock-stable)
+
+**[glTF · Inspect layered materials on a toy car](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar)**
+
+Open Toy Car in the Khronos sample viewer, switch among its eight cameras and inspect how the glTF materials describe the surfaces. Download the GLB or read the JSON version to locate KHR_materials_clearcoat, KHR_materials_transmission and KHR_materials_sheen.
+
+Tags: `glTF 2.0` · `PBR` · `Clearcoat` · `Transmission` · `Sheen`. Source reviewed: 2026-12-03. Further reading: [Open Toy Car in the sample viewer](https://github.khronos.org/glTF-Sample-Viewer-Release/?model=https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb)
+
+**[Godot 4.5 · Import an animated GLB](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html)**
+
+Start with a mesh and a keyed transform in Blender. Export a .glb, place it in the Godot project and preview its animation. For comparison, import Khronos’s BoxAnimated sample. Its inner box rises, flips and sinks, making a missing rotation or translation channel easy to spot.
+
+Tags: `Godot 4.5` · `Blender` · `glTF 2.0` · `Animation import`. Source reviewed: 2026-12-03. Further reading: [BoxAnimated sample asset](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BoxAnimated)
+
+**[Three.js · Blend character animations](https://threejs.org/examples/webgl_animation_skinning_blending.html)**
+
+The r187 example loads Soldier.glb, creates an AnimationMixer and assigns three actions to the same skeleton. Switch from walk to run, then change the blend duration or weights and watch the stride through the transition.
+
+Tags: `Three.js r187` · `glTF` · `Skeletal animation` · `Crossfading`. Source reviewed: 2026-12-03. Further reading: [Source code (r187)](https://github.com/mrdoob/three.js/blob/r187/examples/webgl_animation_skinning_blending.html) · [Sample asset (r187)](https://github.com/mrdoob/three.js/blob/r187/examples/models/gltf/Soldier.glb)
+
+**[Blender · Bake detail onto a low-poly mesh](https://docs.blender.org/manual/en/5.3/render/cycles/baking.html)**
+
+The Blender 5.3 Cycles manual describes normal baking from selected objects to the active mesh. Set an image texture as the low-poly target, choose tangent-space normals and bake. Inspect the resulting RGB map and apply it through a Normal Map node to compare the shading.
+
+Tags: `Blender 5.3` · `Cycles` · `Normal maps` · `Texture baking`. Source reviewed: 2026-12-03. Further reading: [Normal Map node](https://docs.blender.org/manual/en/5.3/render/shader_nodes/displacement/normal_map.html)
+
+**[glTF · Switch materials on one shoe model](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/MaterialsVariantsShoe)**
+
+Open Shopify’s Materials Variants Shoe in the Khronos sample viewer or download the model. Switch between Beach, Midnight and Street. Inspect the glTF 2.0 source to see how KHR_materials_variants maps named choices to materials on a shared mesh.
+
+Tags: `glTF 2.0` · `Material variants` · `GLB` · `Shared geometry`. Source reviewed: 2026-12-03. Further reading: [Open the model in Sample Viewer](https://github.khronos.org/glTF-Sample-Viewer-Release/?model=https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/MaterialsVariantsShoe/glTF-Binary/MaterialsVariantsShoe.glb)
+
+**[Godot · Inspect mesh levels of detail](https://docs.godotengine.org/en/stable/tutorials/3d/mesh_lod.html)**
+
+Import a 3D scene with mesh LOD generation enabled in Godot 4.7. Use the editor’s wireframe debug view and adjust the threshold in pixels. Compare the silhouette and triangle density on the same object before choosing a setting for the scene.
+
+Tags: `Godot 4.7` · `Mesh LOD` · `Wireframe` · `Asset import`. Source reviewed: 2026-12-03. Further reading: [Advanced scene import settings](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_3d_scenes/advanced_import_settings.html)
+
+**[Godot · Share animation between humanoid rigs](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html)**
+
+Use the advanced import settings in Godot 4.7 to assign a BoneMap and SkeletonProfileHumanoid. Check the rest pose and bone mapping, import the motion as an AnimationLibrary and preview it on the second character. The guide explains how position normalization affects characters of different heights.
+
+Tags: `Godot 4.7` · `Humanoid rigs` · `Retargeting` · `AnimationLibrary`. Source reviewed: 2026-12-03. Further reading: [Humanoid skeleton profile](https://docs.godotengine.org/en/stable/classes/class_skeletonprofilehumanoid.html)
+
+**[Unreal · Time a dust puff to each footstep](https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-for-niagara-effects-in-unreal-engine)**
+
+Epic’s Unreal Engine 5.9 quick start builds a dust material and a Niagara burst for the Third Person template. Tune the spawn, velocity and drag, then place animation notifies at foot contact. Play the character to judge whether the puffs appear at the right time and height.
+
+Tags: `Unreal Engine 5.9` · `Niagara` · `Particles` · `Animation notifies`. Source reviewed: 2026-12-03. Further reading: [Niagara effects overview](https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-visual-effects-in-niagara-for-unreal-engine)
+
+**[Unity · Inspect a fire particle graph](https://discussions.unity.com/t/getting-started-with-the-vfx-graph-in-unity-6/1617550)**
+
+Install Visual Effect Graph and import its Additions samples from Package Manager. Drag the fire prefab into the Hierarchy and open its graph. Compare the fire, smoke and spark prefabs to see how each effect uses different particle behavior. The linked package manual covers version 17.2.
+
+Tags: `Unity 6` · `VFX Graph 17.2` · `Fire` · `Particles`. Source reviewed: 2026-12-03. Further reading: [Visual Effect Graph 17.2 samples](https://docs.unity3d.com/Packages/com.unity.visualeffectgraph@17.2/manual/sample-content.html)
 
 </details>
 
@@ -680,10 +1891,45 @@ Tags: `Engine integration` · `Web Audio` · `JavaScript` · `Audio sprites` · 
 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
+| [Godot · Switch music with game state](https://docs.godotengine.org/en/4.7/classes/class_audiostreaminteractive.html) | Set up exploration and action clips with a transition table that controls when the music changes. | Guides & examples | Assets / Coding |
+| [Unreal · Schedule cues on the beat](https://dev.epicgames.com/documentation/en-us/unreal-engine/overview-of-quartz-in-unreal-engine) | Use a Quartz clock and a quantization boundary to launch a cue on a beat or bar. | Guides & examples | Assets / Coding |
+| [GameMaker · Attach positional audio to an object](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Audio/Audio_Emitters/audio_emitter_position.htm) | Move an emitter with an object and compare how the same effect sounds as the listener changes position. | Guides & examples | Assets / Coding |
+| [Unreal · Shape the range of a sound](https://dev.epicgames.com/documentation/en-us/unreal-engine/sound-attenuation-in-unreal-engine) | Choose a falloff shape for a localized ambience and listen at several positions in the level. | Guides & examples | Assets / Scenes |
+| [Xbox Accessibility · Design subtitles and sound captions](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/104) | Use official examples to design speaker labels, configurable text and captions for key sound effects. | Guides & examples | Assets / Shipping |
 | [Godot · Game Audio](https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html) | Route music, effects, and dialogue through Godot audio buses and configure playback in scenes. | Guides & examples | Scenes / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[Godot · Switch music with game state](https://docs.godotengine.org/en/4.7/classes/class_audiostreaminteractive.html)**
+
+Create an AudioStreamInteractive resource and set one clip as the starting point. Add a transition between two clips, choose a source exit and a destination entry, then trigger the switch through AudioStreamPlaybackInteractive. Try changing state repeatedly to hear how the timing and fades behave.
+
+Tags: `Godot 4.7` · `Adaptive music` · `Transitions` · `GDScript`. Source reviewed: 2026-12-03. Further reading: [Interactive playback API](https://docs.godotengine.org/en/4.7/classes/class_audiostreamplaybackinteractive.html)
+
+**[Unreal · Schedule cues on the beat](https://dev.epicgames.com/documentation/en-us/unreal-engine/overview-of-quartz-in-unreal-engine)**
+
+The UE 5.9 overview shows the Quartz clock, playback scheduling and Blueprint quantization events. Schedule a looping backing track and a second cue against the same clock, then move the cue from beat to bar quantization and listen to the timing change.
+
+Tags: `Unreal Engine 5.9` · `Quartz` · `Blueprint` · `Adaptive music`. Source reviewed: 2026-12-03.
+
+**[GameMaker · Attach positional audio to an object](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Audio/Audio_Emitters/audio_emitter_position.htm)**
+
+Use the LTS manual examples to create an emitter, update its coordinates from the object's position and play an effect through it. Move the listener or the emitter across the room and compare how direction changes. Destroy the emitter with its object when it is no longer used.
+
+Tags: `GameMaker` · `GML` · `Spatial audio` · `Sound effects`. Source reviewed: 2026-12-03. Further reading: [Play through an emitter](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Audio/Audio_Emitters/audio_play_sound_on.htm) · [Release the emitter](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Audio/Audio_Emitters/audio_emitter_free.htm)
+
+**[Unreal · Shape the range of a sound](https://dev.epicgames.com/documentation/en-us/unreal-engine/sound-attenuation-in-unreal-engine)**
+
+In UE 5.9, create a Sound Attenuation asset and assign it to a looping sound. Compare sphere and box shapes, adjust the inner dimensions and falloff distance, then move a listener across the boundary. Use a narrow shape for a corridor and compare it with a point-source setup.
+
+Tags: `Unreal Engine 5.9` · `Spatial audio` · `Attenuation` · `Ambience`. Source reviewed: 2026-12-03.
+
+**[Xbox Accessibility · Design subtitles and sound captions](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/104)**
+
+Compare how the examples indicate who is speaking and how they surface offscreen or non-dialogue cues. Use one scene to specify speaker identification, text size and background settings. Preview dialogue and key sound captions together with the game muted.
+
+Tags: `Xbox` · `Subtitles` · `Closed captions` · `Accessibility`. Source reviewed: 2026-12-03.
 
 **[Godot · Game Audio](https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html)**
 
@@ -697,6 +1943,7 @@ Tags: `Engine integration` · `Godot` · `Audio buses` · `Editing & mixing` · 
 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
+| [Godot AudioStreamSynchronized](https://docs.godotengine.org/en/stable/classes/class_audiostreamsynchronized.html) | Layer synchronized music stems and bring the drums forward as a game scene becomes more intense. | Tools & platforms | Assets / Scenes / Coding |
 | [ElevenLabs Sound Effects](https://elevenlabs.io/docs/overview/capabilities/sound-effects) | Generates game sound effects, Foley, and looping ambience from text through a web app or API. | Tools & platforms | Assets |
 | [Stable Audio Open 1.0](https://huggingface.co/stabilityai/stable-audio-open-1.0) · 2024 | Provides downloadable text-to-audio weights and local tools for sound effects and field recordings. | Tools & platforms | Assets |
 | [ElevenLabs Music](https://elevenlabs.io/docs/overview/capabilities/music) | Prompted music generation with composition plans, references and section editing. | Tools & platforms | Assets |
@@ -710,9 +1957,19 @@ Tags: `Engine integration` · `Godot` · `Audio buses` · `Editing & mixing` · 
 | [Piper TTS](https://github.com/OHF-Voice/piper1-gpl) | Generate placeholder narration and dialogue offline from text with downloadable voice models. | Tools & platforms | Assets |
 | [FMOD Studio](https://www.fmod.com/products/studio) | Build adaptive music and event-driven sound effects for Unity and Unreal Engine projects. | Tools & platforms | Assets / Scenes / Shipping |
 | [Audiokinetic Wwise](https://info.audiokinetic.com/wwise-product-launcher-introduction) | Implement interactive music, spatial sound, and state-driven mixing in Unity and Unreal Engine. | Tools & platforms | Assets / Scenes / Shipping |
+| [ChipTone](https://sfbgames.itch.io/chiptone) | Make short synthesized cues for menu selections, pickups and errors, then save them as WAV files. | Tools & platforms | Assets / Testing |
+| [BeepBox](https://www.beepbox.co/) | Compose a looping title theme or level track in a browser and share the editable arrangement as a link. | Tools & platforms | Assets / Testing |
+| [Unity Audio Mixer](https://docs.unity3d.com/Manual/AudioMixer.html) | Route music, dialogue and effects into separate mixer groups and store different mixes for gameplay and menus. | Tools & platforms | Assets / Scenes / Testing |
+| [Unreal Engine MetaSounds](https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-quick-start) | Drive a procedural sound from gameplay data, such as a wind layer that grows louder as the player moves faster. | Tools & platforms | Assets / Scenes / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[Godot AudioStreamSynchronized](https://docs.godotengine.org/en/stable/classes/class_audiostreamsynchronized.html)**
+
+Export a melody and drum loop with the same start and length. Add both to AudioStreamSynchronized and start playback once through AudioStreamPlayer. Raise the drum level with set_sync_stream_volume as the player approaches danger. Listen across several loop boundaries. A looping stem keeps playback alive, so check the stop behavior when the scene ends.
+
+Tags: `Adaptive music` · `Music stems` · `Synchronized playback` · `Godot`. Source reviewed: 2026-12-12. Further reading: [Background music playback](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) · [Godot Engine license](https://godotengine.org/license/)
 
 **[ElevenLabs Sound Effects](https://elevenlabs.io/docs/overview/capabilities/sound-effects)**
 
@@ -800,6 +2057,138 @@ Build Events, States, real-time parameter controls, and SoundBanks in Wwise Auth
 
 Tags: `Engine integration` · `Interactive music` · `Audio middleware` · `Spatial audio` · `Unity` · `Unreal Engine`. Source reviewed: 2026-11-26. Further reading: [Official Unity and Unreal samples](https://github.com/audiokinetic/Gyms) · [Game licensing and Indie eligibility](https://www.audiokinetic.com/en/wwise/pricing/for-games/) · [Audiokinetic Indie license overview](https://www.youtube.com/watch?v=IJ_Me34lexE)
 
+**[ChipTone](https://sfbgames.itch.io/chiptone)**
+
+Start with a preset, listen to it on a button press and adjust the pitch and duration until successive taps sound distinct. The free editor runs in a browser or as a Windows or macOS download. SFB Games releases the sounds you create under CC0.
+
+Tags: `UI sounds` · `Short cues` · `Sound synthesis` · `WAV` · `CC0`. Source reviewed: 2026-12-03. Further reading: [Browser editor and desktop downloads](https://sfbgames.itch.io/chiptone#download)
+
+**[BeepBox](https://www.beepbox.co/)**
+
+Write a short melody, add harmony and drums on separate channels, then move the loop handles to audition the transition from the last bar to the first. The song is encoded in its URL, so another musician can open the exact arrangement and revise it.
+
+Tags: `Music composition` · `Chiptune` · `Loops` · `Pattern sequencer` · `Browser`. Source reviewed: 2026-12-03. Further reading: [Editor and synthesizer source](https://github.com/johnnesky/beepbox)
+
+**[Unity Audio Mixer](https://docs.unity3d.com/Manual/AudioMixer.html)**
+
+Assign each Audio Source to a mixer group, set the group levels and save a snapshot. A quieter music mix can make dialogue clearer. Blend between snapshots during play and listen for abrupt jumps when opening or closing a menu.
+
+Tags: `Audio mixing` · `Mixer groups` · `Snapshots` · `Dialogue` · `Unity`. Source reviewed: 2026-12-03. Further reading: [Mixer groups, ducking and snapshots](https://docs.unity3d.com/Manual/AudioMixerOverview.html) · [Blend between snapshots](https://docs.unity3d.com/ScriptReference/Audio.AudioMixer.TransitionToSnapshots.html)
+
+**[Unreal Engine MetaSounds](https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-quick-start)**
+
+Epic’s quick start builds an ambient wind source in the MetaSound graph and passes the player’s speed from Blueprint. Audition the range in the editor, then run the level and compare standing still, walking and sprinting.
+
+Tags: `Procedural audio` · `Gameplay parameters` · `Ambience` · `DSP graph` · `Unreal Engine`. Source reviewed: 2026-12-03. Further reading: [MetaSound sources, patches and presets](https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-reference-guide-in-unreal-engine)
+
+</details>
+
+### Tutorial
+
+| Resource | Purpose and scope | Collection | Stages |
+| --- | --- | --- | --- |
+| [Audacity · Cut a seamless loop](https://support.audacityteam.org/music/working-with-audio-loops/making-audio-loops) | Turn an ambience recording or music passage into an audio clip that loops cleanly. | Guides & examples | Assets |
+| [Wwise 201 · Bridge two music states](https://www.youtube.com/watch?v=yFr6LiQyeSk) | Add a transition segment and choose cues and fades for a change from exploration to action music. | Guides & examples | Assets / Scenes |
+| [Defold · Tame repeated sound effects](https://defold.com/manuals/sound/) | Use a sound gate and group gain to keep rapidly repeated effects intelligible. | Guides & examples | Assets / Coding |
+| [Phaser 4 · Play sound-effect markers](https://phaser.io/oss/examples/v4.1.0/audio/Web%20Audio/view/audiosprite) | Load a single audio file and use a JSON map to play named sound effects within it. | Guides & examples | Assets / Coding |
+| [FMOD 2.04 · Play dialogue by key](https://www.fmod.com/docs/2.04/studio/working-with-instruments.html#audio-table-instruments) | Use an audio table and one event to audition and play multiple voiced lines. | Guides & examples | Assets / Coding |
+| [Unity · Swap voice clips by locale](https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/QuickStartGuideWithVariants.html#localize-audio) | Bind an AudioSource to an asset table so changing the locale selects the right clip. | Guides & examples | Assets / Coding |
+| [Ren’Py · Auto-match recorded voice lines](https://www.renpy.org/doc/html/voice.html#automatic-voice) | Name recordings with Ren’Py’s dialogue IDs and connect them to the voice channel. | Guides & examples | Assets / Coding |
+| [Unity · Switch between gameplay and pause mixes](https://docs.unity.com/en-us/engine/6000.6/manual/audio/mixer/mixer) | Create two mixer snapshots and switch to a quieter, filtered mix while the pause menu is open. | Guides & examples | Assets / Coding |
+| [MDN · Start web game audio after input](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Best_practices) | Wire a start button to the AudioContext and verify the game stays usable when playback is paused by the browser. | Guides & examples | Coding / Shipping |
+| [FMOD · Drive kart audio with RPM](https://www.fmod.com/docs/2.03/unity/integration-tutorial.html) | Make a kart engine respond to acceleration by sending a live RPM parameter from Unity to FMOD. | Guides & examples | Assets / Coding |
+| [Unreal · Generate a melody with MetaSounds](https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-procedural-music-with-metasounds) | Build a playable music graph that picks notes from a scale and synthesizes them. | Guides & examples | Assets / Scenes |
+| [Godot · Synchronize a beat to audio playback](https://store.godotengine.org/asset/godot-foundation/audio-bpm-sync-demo/) | Compare the audio clock with the system clock while a track plays at a fixed tempo. | Guides & examples | Coding / Scenes |
+| [FMOD · Explore the original Celeste mix](https://www.fmod.com/docs/2.04/studio/appendix-a-celeste.html) | Open the game’s annotated audio project and audition events or adjust them while playing. | Guides & examples | Assets / Scenes |
+| [Wwise · Audition a room’s reverb zone](https://github.com/audiokinetic/Gyms/blob/main_24.1/Documentation/Gyms/README.md#single-collision-reverb-zone-with-room-tone) | Use an interactive sample room to hear the effect of changing a reverb zone around a room tone. | Guides & examples | Assets / Scenes |
+
+<details>
+<summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[Audacity · Cut a seamless loop](https://support.audacityteam.org/music/working-with-audio-loops/making-audio-loops)**
+
+Set a loop range, audition the join and adjust its endpoints at high zoom. Copy the loop range into a new track or project before exporting it. Audition repeated playback in the target engine too, since the exported clip is what players hear.
+
+Tags: `Audacity` · `Loop points` · `Ambience` · `WAV`. Source reviewed: 2026-12-03. Further reading: [Audition loops in the editor](https://www.audacityteam.org/manual/toolbar/transport/)
+
+**[Wwise 201 · Bridge two music states](https://www.youtube.com/watch?v=yFr6LiQyeSk)**
+
+Follow Audiokinetic’s lesson on transition segments and rule priority. Reproduce the same change twice, once with a simple fade and once with a transition segment, and hear where the intervening cue resolves. The written sample also walks through auditioning transitions.
+
+Tags: `Wwise` · `Music segments` · `Adaptive music` · `Transitions`. Source reviewed: 2026-12-03. Further reading: [Written transition exercise](https://www.audiokinetic.com/download/documents/WwiseProjectAdventure_en.pdf#page=168)
+
+**[Defold · Tame repeated sound effects](https://defold.com/manuals/sound/)**
+
+Follow the sound component and sound gate examples. Trigger the same pickup cue several times, compare playback before and after gating, then use a sound group to adjust effects without changing music. The manual also shows how to retain a playback ID to control one voice.
+
+Tags: `Defold` · `Lua` · `Sound effects` · `Mixing`. Source reviewed: 2026-12-03. Further reading: [Sound API](https://defold.com/ref/sound-lua/)
+
+**[Phaser 4 · Play sound-effect markers](https://phaser.io/oss/examples/v4.1.0/audio/Web%20Audio/view/audiosprite)**
+
+Run the Phaser 4.1 example and inspect the source beside it. Match each marker to the segment recorded in the JSON and play two different effects from the same asset. Adapt one marker in your own example and check that its end does not run into the next effect.
+
+Tags: `Phaser 4` · `Audio sprites` · `Web Audio` · `Sound effects`. Source reviewed: 2026-12-03.
+
+**[FMOD 2.04 · Play dialogue by key](https://www.fmod.com/docs/2.04/studio/working-with-instruments.html#audio-table-instruments)**
+
+Add an Audio Table Instrument to a Studio event and audition it with two different keys. At runtime the game fills the event instance’s key queue. To support multiple languages, build a localized audio table and load the bank for the desired locale.
+
+Tags: `FMOD Studio 2.04` · `Voice acting` · `Audio tables` · `Localization`. Source reviewed: 2026-12-03. Further reading: [FMOD 2.04 runtime changes](https://www.fmod.com/docs/2.04/api/welcome-whats-new-204.html)
+
+**[Unity · Swap voice clips by locale](https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/QuickStartGuideWithVariants.html#localize-audio)**
+
+Follow the Localization 1.5 quick start to create locales and an asset table. Put a clip for each locale under one entry, attach a Localize Audio Clip Event to the AudioSource, and switch language in play mode to check the clip changes.
+
+Tags: `Unity` · `Localization 1.5` · `Voice acting` · `AudioSource`. Source reviewed: 2026-12-03.
+
+**[Ren’Py · Auto-match recorded voice lines](https://www.renpy.org/doc/html/voice.html#automatic-voice)**
+
+Find the identifier for each line with the script tools, put recordings under a matching path such as voice/identifier.ogg, and set the automatic voice pattern. Play a short scene and use the voice replay control to confirm that the recording matches the text.
+
+Tags: `Ren’Py` · `Voice acting` · `Visual novels` · `Dialogue`. Source reviewed: 2026-12-03.
+
+**[Unity · Switch between gameplay and pause mixes](https://docs.unity.com/en-us/engine/6000.6/manual/audio/mixer/mixer)**
+
+Route sound into mixer groups, then save separate gameplay and pause snapshots. Use the snapshot transition API to crossfade when the menu opens and closes. Compare the effect settings in each snapshot and listen while returning to gameplay.
+
+Tags: `Unity 6.6` · `Audio Mixer` · `Snapshots` · `Mixing`. Source reviewed: 2026-12-03. Further reading: [Snapshot transition API](https://docs.unity3d.com/6000.6/Documentation/ScriptReference/Audio.AudioMixerSnapshot.TransitionTo.html)
+
+**[MDN · Start web game audio after input](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Best_practices)**
+
+Use the interactive MDN sample to inspect the context state and resume audio from a click or tap. In your own build, reload, confirm that sound waits for interaction, then check the same flow inside the embed that will host the game.
+
+Tags: `Web Audio` · `Browser games` · `Autoplay` · `AudioContext`. Source reviewed: 2026-12-03. Further reading: [Browser autoplay guide](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay)
+
+**[FMOD · Drive kart audio with RPM](https://www.fmod.com/docs/2.03/unity/integration-tutorial.html)**
+
+The FMOD 2.03 tutorial uses Unity 2021.3 or earlier, the Karting Microgame template and the FMOD Studio examples project. Build the sound bank, attach the engine event and listen at a fixed RPM. Then connect the kart’s speed to the parameter and drive a lap to hear the engine change.
+
+Tags: `FMOD 2.03` · `Unity 2021.3` · `Interactive audio` · `RPM`. Source reviewed: 2026-12-03. Further reading: [Karting Microgame project](https://assetstore.unity.com/packages/templates/packs/karting-microgame-3d-sample-project-150956)
+
+**[Unreal · Generate a melody with MetaSounds](https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-procedural-music-with-metasounds)**
+
+Epic’s Unreal Engine 5.9 lesson starts with a stereo MetaSound Source. Connect the timing and melody sections, map MIDI notes to frequencies and send the result into sine oscillators. Trigger a new melody and listen to how changing the scale or timing affects the phrase.
+
+Tags: `Unreal Engine 5.9` · `MetaSounds` · `Procedural music` · `Synthesis`. Source reviewed: 2026-12-03. Further reading: [MetaSounds reference](https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-reference-guide-in-unreal-engine)
+
+**[Godot · Synchronize a beat to audio playback](https://store.godotengine.org/asset/godot-foundation/audio-bpm-sync-demo/)**
+
+Run the browser example or download the GDScript project for Godot 4.7. Switch between the two timing methods and compare the visual beat with the track. Inspect the AudioServer calls in the project before adapting the timing to a rhythm-game cue.
+
+Tags: `Godot 4.7` · `BPM` · `Audio timing` · `GDScript`. Source reviewed: 2026-12-03. Further reading: [Play the BPM synchronization demo](https://godotengine.github.io/godot-demo-projects/audio/bpm_sync/)
+
+**[FMOD · Explore the original Celeste mix](https://www.fmod.com/docs/2.04/studio/appendix-a-celeste.html)**
+
+The FMOD 2.04 manual points to the original project, which requires FMOD Studio 1.10.x and a free account to download. Read Power Up Audio’s event notes and audition the sounds in Studio. Live Update additionally requires a purchased Windows or Mac copy of Celeste. The project has its own EULA.
+
+Tags: `FMOD Studio 1.10` · `Celeste` · `Original project` · `Live Update`. Source reviewed: 2026-12-03. Further reading: [FMOD project downloads](https://www.fmod.com/download)
+
+**[Wwise · Audition a room’s reverb zone](https://github.com/audiokinetic/Gyms/blob/main_24.1/Documentation/Gyms/README.md#single-collision-reverb-zone-with-room-tone)**
+
+Use the 2024.1 branch of Audiokinetic’s Wwise Gyms. Integrate the Unity project with the matching Wwise version and generate its SoundBanks. Open the Single Collision Reverb Zone with Room Tone gym, move the listener and change the zone parameters to compare the sound.
+
+Tags: `Wwise 2024.1` · `Unity` · `Spatial audio` · `Reverb zones`. Source reviewed: 2026-12-03. Further reading: [Unity gym setup and controls](https://github.com/audiokinetic/Gyms/blob/main_24.1/Unity/README.md)
+
 </details>
 
 <a id="production"></a>
@@ -827,26 +2216,11 @@ Tags: `Browser games` · `Game Skill` · `Browser feedback` · `GameCoder-27B`. 
 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
-| [GAVEL](https://github.com/gdrtodd/gavel) · 2024 | Combines language models and quality-diversity search to create board game rules. | Research & benchmarks | Planning / Coding / Testing |
-| [Cardiverse](https://github.com/danruili/Cardiverse) · 2025 | Connects card game design, Python rule code, and playtesting in a prototype pipeline. | Research & benchmarks | Planning / Coding / Testing |
 | [3AGameFactory](https://github.com/OpenDCAI/GameFactory-3A) · 2026 | Coordinates game assets, gameplay, and UI through skills, model pipelines, and engine adapters. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing |
-| [AutoUE](https://github.com/Pluto156/AutoUE) · 2026 | Coordinates agents to build Unreal scenes, gameplay code, interactions, and playtests. | Research & benchmarks | Planning / Coding / Assets / Scenes / Testing |
-| [UniGen](https://github.com/yxwan123/UniGen) · 2025 | Plans Unity prototypes, generates scripts, assembles scenes, and supports iterative debugging. | Research & benchmarks | Planning / Coding / Scenes / Testing |
+| [Nakama](https://heroiclabs.com/docs/nakama/) | Add accounts, matchmaking, persistent player data, and multiplayer sessions to a game. | Tools & platforms | Coding / Testing / Shipping |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
-
-**[GAVEL](https://github.com/gdrtodd/gavel)**
-
-Uses Ludii game description code as its representation. A language model mutates and recombines rules, then simulation and search select games. Code, experiments, and related model and data references are public. The outputs are board games within a rule system; these results do not establish general 2D action game development ability.
-
-Tags: `Game design` · `Ludii` · `Evolutionary search` · `Rule generation`. Source reviewed: 2026-10-18. Further reading: [Paper](https://arxiv.org/abs/2407.09388)
-
-**[Cardiverse](https://github.com/danruili/Cardiverse)**
-
-Uses mechanism graphs and retrieval to generate variants and code from card game descriptions, then iteratively checks rule consistency using generated match records. The repository also includes a gameplay AI arena, but its development contribution centers on rule and code prototypes. Public substitute rule descriptions differ from the original paper inputs, which affects reproducibility.
-
-Tags: `Card games` · `Mechanism graphs` · `Code generation` · `Self-play validation`. Source reviewed: 2026-10-18. Further reading: [Paper](https://arxiv.org/abs/2502.07128)
 
 **[3AGameFactory](https://github.com/OpenDCAI/GameFactory-3A)**
 
@@ -854,25 +2228,11 @@ A coding agent routes requirements through image, 3D, motion, audio, and other p
 
 Tags: `Agent Skills` · `Asset pipelines` · `Multiple engines` · `Game generation`. Source reviewed: 2026-10-18. Further reading: [Chinese documentation](https://github.com/OpenDCAI/GameFactory-3A/blob/main/README_zh.md)
 
-**[AutoUE](https://github.com/Pluto156/AutoUE)**
+**[Nakama](https://heroiclabs.com/docs/nakama/)**
 
-A research pipeline for turning a game description into Unreal Engine scenes and C++ gameplay. Its public implementation includes setup instructions, a demonstration video, and a linked dataset of generated games and assets. Reproduction requires Unreal integrations and external model services. The video demonstrates outputs; it is not a hosted playable game. Static inspection of the pinned evaluation dispatcher shows movement commands skipped and interaction handlers called directly; completion of that script path alone does not establish player navigation success.
+Start a local Nakama server and compatible database with the official Docker Compose example. Choose a client SDK for your engine. Connect two test accounts to a single match and compare the state seen by both clients. In the relayed model, the server forwards game messages. To validate player actions on the server, implement rules in an authoritative match handler.
 
-Tags: `Unreal Engine` · `Game generation` · `Multi-agent` · `Research prototype`. Source reviewed: 2026-10-19. Further reading: [Paper](https://arxiv.org/abs/2603.07106) · [Generated games and asset dataset](https://huggingface.co/datasets/Pluto156/AutoUE_DataSet) · [Pinned evaluation dispatcher](https://github.com/Pluto156/AutoUE/blob/8686a4d51c19813f2b3368bd73f685a940db7531/PCGGen_UE/Plugins/LLMEditor/Source/LLMEditor/Private/Core/EvaluateExecutor/EvaluateExecutor.cpp#L174-L186)
-
-- **Demo · video:** [Game-generation video](https://github.com/Pluto156/AutoUE/blob/main/assets/show.mp4). Recorded demonstrations of generated Unreal games; no public browser-playable build verified.
-- **Source · pipeline-source:** [Pipeline source](https://github.com/Pluto156/AutoUE). Public framework implementation; engine setup, model services, and dataset assets remain separate requirements.
-- **Tutorial · tutorial:** [Setup and usage](https://github.com/Pluto156/AutoUE#setup-and-usage). Author instructions for dependencies, service credentials, and running the Unreal generation pipeline.
-
-**[UniGen](https://github.com/yxwan123/UniGen)**
-
-A multi-agent research workflow for Unity game creation from natural-language descriptions. The repository publishes its Python pipeline and model connector, with installation guidance and a recorded demonstration. Unity and a model-service account are required. Public pipeline code is available, but a hosted playable build and complete downloadable versions of the benchmark games were not verified.
-
-Tags: `Unity` · `Game generation` · `Scene assembly` · `Research prototype`. Source reviewed: 2026-10-18. Further reading: [Paper](https://arxiv.org/abs/2509.26161)
-
-- **Demo · video:** [Unity generation video](https://www.youtube.com/watch?v=xyJjFfnxUx0). Author-linked demonstration video, not a browser-playable game.
-- **Source · pipeline-source:** [Pipeline source](https://github.com/yxwan123/UniGen). Published generator implementation and prompts; this is not a complete release of every benchmark game.
-- **Tutorial · tutorial:** [Installation and usage](https://github.com/yxwan123/UniGen#-installation). README covers prerequisites and the local Unity generation workflow; review paths and project setup before running.
+Tags: `Multiplayer` · `Game backend` · `Matchmaking` · `Player data`. Source reviewed: 2026-12-10. Further reading: [Local Docker Compose setup](https://heroiclabs.com/docs/nakama/getting-started/docker-quickstart/) · [Relayed and authoritative multiplayer](https://heroiclabs.com/docs/nakama/concepts/multiplayer/) · [Nakama server source](https://github.com/heroiclabs/nakama) · [Server-authoritative Tic-Tac-Toe with Defold](https://defold.com/2021/03/02/Creating-online-games-using-Nakama-and-Defold/)
 
 </details>
 
@@ -897,30 +2257,6 @@ Tags: `level-design` · `skill` · `blockout` · `playtesting` · `agent-neutral
 
 </details>
 
-### Paper
-
-| Resource | Purpose and scope | Collection | Stages |
-| --- | --- | --- | --- |
-| [GameGPT](https://arxiv.org/abs/2310.08067) · 2023 | Studies automated game development through multi-agent planning and code generation. | Research & benchmarks | Planning / Coding / Testing |
-| [MarioGPT](https://github.com/shyamsn97/mario-gpt) · 2023 | Generates playable Mario-style level layouts from text with a GPT model. | Research & benchmarks | Planning / Scenes / Testing |
-
-<details>
-<summary>Inputs, outputs, limitations, and further reading</summary>
-
-**[GameGPT](https://arxiv.org/abs/2310.08067)**
-
-Planning, review, and implementation agents break down game requirements and generate code, with a focus on hallucination and redundancy. This is an early research framework for game development agents. The linked repository contains only the paper and README; it is not a verified, ready-to-deploy product.
-
-Tags: `Multi-agent` · `Task planning` · `Research prototype`. Source reviewed: 2026-10-18. Further reading: [Paper and README repository](https://github.com/leyiwo/GameGPT)
-
-**[MarioGPT](https://github.com/shyamsn97/mario-gpt)**
-
-Descriptions of enemies, pipes, and elevation become character-grid levels and previews, with an interactive simulator or A* checks available. It generates level content within existing rules and supports research on controllable procedural content generation. Its scope does not include game engines, character art, or complete gameplay code.
-
-Tags: `PCG` · `Level generation` · `Text-to-level` · `GPT-2`. Source reviewed: 2026-10-18. Further reading: [Paper](https://arxiv.org/abs/2302.05981)
-
-</details>
-
 ### Documentation
 
 | Resource | Purpose and scope | Collection | Stages |
@@ -929,6 +2265,32 @@ Tags: `PCG` · `Level generation` · `Text-to-level` · `GPT-2`. Source reviewed
 | [Unity · 2D Tech Demos](https://github.com/Unity-Technologies/2d-techdemos) | Official Unity 2D example source for Tilemaps, Scripted Tiles, brushes, and runtime map changes. | Guides & examples | Coding / Assets / Scenes / Testing |
 | [Lyra Sample Game](https://dev.epicgames.com/documentation/en-us/unreal-engine/lyra-sample-game-in-unreal-engine) | Epic's modular UE5 sample game, with gameplay plugins, abilities, animation, input, and UI. | Guides & examples | Planning / Coding / Scenes / Testing |
 | [Phaser · Examples](https://github.com/phaserjs/examples) | Official Phaser example source with runnable references for specific APIs and gameplay components. | Guides & examples | Coding / Scenes / Testing |
+| [Godot · A Player State Machine](https://github.com/godotengine/godot-demo-projects/tree/master/2d/finite_state_machine) | Switch a 2D character between movement, jumping, attacking and staggering, then watch the state stack change. | Guides & examples | Coding / Testing |
+| [raylib · Compare Five Platformer Cameras](https://github.com/raysan5/raylib/blob/master/examples/core/core_2d_camera_platformer.c) | Try the same jumps with five camera behaviors, including smooth following and vertical correction after landing. | Guides & examples | Planning / Coding |
+| [GDevelop · Health, Shields and Regeneration](https://gdevelop.io/game-example/free/health-with-shield) | Apply damage and healing to a character with a shield, then compare how its two reserves recover. | Guides & examples | Planning / Coding |
+| [Godot · A* on a 2D Grid](https://github.com/godotengine/godot-demo-projects/tree/master/2d/navigation_astar) | Send a character around blocked tiles and compare the grid path with its smoothed movement. | Guides & examples | Scenes / Coding |
+| [GDevelop · Generate a Dungeon or Cave](https://gdevelop.io/game-example/free/dungeon-generator) | Generate a fresh level from game objects when the scene starts and explore the resulting layout. | Guides & examples | Planning / Scenes / Coding |
+| [GDevelop · Move Units on a Hex Grid](https://gdevelop.io/game-example/free/tactical-game-grid-movement) | Build a tactical board where a unit travels between hexagonal cells. | Guides & examples | Planning / Scenes / Coding |
+| [Unity · Quest Steps in Chop Chop](https://github.com/UnityTechnologies/open-project-1) | Follow a quest from a conversation with an NPC through the next step in Unity’s open action-adventure demo. | Guides & examples | Planning / Coding |
+| [inkle · The Intercept Story Source](https://github.com/inkle/the-intercept) | Study the complete script of a short detective story in which earlier answers change later dialogue. | Guides & examples | Planning / Coding |
+| [Godot · Multiplayer Bomber](https://github.com/godotengine/godot-demo-projects/tree/master/networking/multiplayer_bomber) | Host a grid-arena game and join from a second instance to compare both players’ view of the same match. | Guides & examples | Coding / Testing |
+| [Godot · Split the Screen as Players Separate](https://github.com/godotengine/godot-demo-projects/tree/master/viewport/dynamic_split_screen) | Share a camera view while two players are close, then divide the screen as they travel apart. | Guides & examples | Planning / Coding |
+| [Unreal Engine · Cropout Strategy Sample](https://www.fab.com/listings/bd733d81-7c29-44fe-b53f-65b14d06a9e2) | Study how a playable farming strategy game creates a new island and interprets the player’s commands. | Guides & examples | Planning / Coding / Scenes |
+| [Bevy · Alien Cake Addict](https://bevy.org/examples/games/alien-cake-addict/) | Move across a 3D board to collect cakes and trace how timers and scores lead to a game-over screen. | Guides & examples | Planning / Coding |
+| [Phaser 4 · Card Memory Game](https://www.phaser.io/oss/examples/v4.1.0/games/card%20memory/view/card-memory) | Shuffle a grid of face-down cards and reveal pairs one turn at a time. | Guides & examples | Planning / Coding |
+| [GameMaker · Towers vs. Monsters](https://gamemaker.io/en/blog/towers-vs-monsters-template) | Place and upgrade towers, then compare how they perform against different enemies in a complete tower-defense game. | Guides & examples | Planning / Scenes / Coding |
+| [Roblox Studio · Platformer template](https://create.roblox.com/docs/resources/roblox-connect) | Open an editable platformer place with movement, coins and obstacles already wired up. | Guides & examples | Coding / Scenes |
+| [MonoGame · Platformer 2D sample solution](https://github.com/MonoGame/MonoGame.Samples/tree/3.8.4/Platformer2D) | Download a complete MonoGame project with levels, enemies and collectible items. | Guides & examples | Coding / Scenes |
+| [raylib · Game template with build files](https://github.com/raysan5/raylib-game-template) | Download the maintainer’s ready-to-build project with a minimal game loop and build configuration. | Guides & examples | Coding / Scenes |
+| [LÖVE · BYTEPATH project source](https://github.com/a327ex/BYTEPATH) | Inspect the original author’s full LÖVE project, from entry point to scenes, objects and assets. | Guides & examples | Coding / Scenes |
+| [Ren’Py · The Question sample project](https://github.com/renpy/renpy/tree/master/the_question) | Open the sample visual novel shipped with Ren’Py and trace dialogue, images and choices. | Guides & examples | Coding / Scenes |
+| [PuzzleScript · Basic crate-pushing project](https://raw.githubusercontent.com/increpare/PuzzleScript/master/src/demo/sokoban_basic.txt) | Get a complete editable PuzzleScript project with objects, push rules and levels in one file. | Guides & examples | Coding / Scenes |
+| [Babylon.js · Summer Festival project](https://github.com/BabylonJS/SummerFestival) | Download the full Summer Festival tutorial project with game logic, scenes and art assets. | Guides & examples | Coding / Scenes |
+| [Unity · Megacity Metro](https://github.com/Unity-Technologies/megacity-metro) | Open a large city driving and action game, then inspect how it predicts and synchronizes vehicles across clients. | Guides & examples | Scenes / Coding / Testing |
+| [Unity · Dragon Crashers UI Toolkit Sample](https://unity.com/blog/try-the-new-ui-toolkit-sample-now-available-on-the-asset-store) | Explore a working RPG interface with character details, inventory slots and a shop backed by sample data. | Guides & examples | Coding / Scenes |
+| [Stack O Bot · Blueprint platformer project](https://dev.epicgames.com/documentation/en-us/unreal-engine/stack-o-bot-sample-game-in-unreal-engine) | Open Epic’s complete robot platformer and study its traversal, physics puzzles and annotated Blueprints. | Guides & examples | Coding / Scenes / Testing |
+| [Unity · Boss Room Co-op RPG](https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop) | Host a dungeon with one local game instance, join with a second, and trace how movement and abilities reach both players. | Guides & examples | Coding / Testing |
+| [Bevy · Breakout in Rust](https://bevy.org/examples/games/breakout/) | Play a brick-breaker in the browser, then follow the Rust systems that move the paddle, bounce the ball and update the score. | Guides & examples | Coding |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -957,18 +2319,235 @@ Official examples for animation, cameras, input, physics, and scene transitions.
 
 Tags: `Phaser` · `Official examples` · `Runnable source` · `2D` · `Version scope`. Source reviewed: 2026-10-18.
 
+**[Godot · A Player State Machine](https://github.com/godotengine/godot-demo-projects/tree/master/2d/finite_state_machine)**
+
+Open the official GDScript project and compare the idle and moving states, which share the ground-motion code. Follow an attack or stagger from the player controller to its state script. The state display makes it possible to inspect which behavior takes over and which one resumes.
+
+Tags: `Godot` · `GDScript` · `State machines` · `Character controls`. Source reviewed: 2026-12-03. Further reading: [Download the Godot demo](https://store.godotengine.org/asset/godot-foundation/hierarchical-finite-state-machine-demo/)
+
+**[raylib · Compare Five Platformer Cameras](https://github.com/raysan5/raylib/blob/master/examples/core/core_2d_camera_platformer.c)**
+
+Move and jump in the sample, then press C to cycle the camera mode without changing the level. Read the five Camera2D update functions in the single C file. Compare a jump near the edge of the level with one at the center to see where scene bounds or a screen boundary change the framing.
+
+Tags: `raylib` · `Gameplay camera` · `Platformer`. Source reviewed: 2026-12-03. Further reading: [Run the camera demo](https://www.raylib.com/examples/core/loader.html?name=core_2d_camera_platformer)
+
+**[GDevelop · Health, Shields and Regeneration](https://gdevelop.io/game-example/free/health-with-shield)**
+
+Open VictrisGames’ editable GDevelop example. Follow the event that applies damage and inspect the Health extension settings for shielding and regeneration. Apply damage twice at different intervals and watch the values change before and after healing.
+
+Tags: `GDevelop` · `Health systems` · `Combat feedback`. Source reviewed: 2026-12-03. Further reading: [Project source](https://github.com/GDevelopApp/GDevelop-examples/tree/main/examples/health-with-shield)
+
+**[Godot · A* on a 2D Grid](https://github.com/godotengine/godot-demo-projects/tree/master/2d/navigation_astar)**
+
+Open the AStarGrid2D demo and compare pathfind_astar.gd with character.gd. The pathfinder chooses walkable cells, while steering controls how the character follows the route. Change an obstacle in the tile layout and try the same destination again.
+
+Tags: `Godot` · `Grid navigation` · `Pathfinding`. Source reviewed: 2026-12-03. Further reading: [Download the Godot demo](https://store.godotengine.org/asset/godot-foundation/grid-based-navigation-with-astargrid2d-demo/)
+
+**[GDevelop · Generate a Dungeon or Cave](https://gdevelop.io/game-example/free/dungeon-generator)**
+
+Open VictrisGames’ dungeon generator example and inspect the scene-start events. They create the dungeon or cave as objects before the player explores it. Restart the preview to compare maps, then edit the generation settings and compare the space available for movement.
+
+Tags: `GDevelop` · `Procedural levels` · `Dungeons`. Source reviewed: 2026-12-03. Further reading: [Project source](https://github.com/GDevelopApp/GDevelop-examples/tree/main/examples/dungeon-generator)
+
+**[GDevelop · Move Units on a Hex Grid](https://gdevelop.io/game-example/free/tactical-game-grid-movement)**
+
+Open D8H’s editable tactical movement example. Select a unit to reveal the cells it can reach. The events link neighboring cells, exclude occupied destinations and apply a movement cost for each terrain type. Change one cost, then select the same unit and compare its range.
+
+Tags: `GDevelop` · `Hex grids` · `Tactics`. Source reviewed: 2026-12-03. Further reading: [Project source](https://github.com/GDevelopApp/GDevelop-examples/tree/main/examples/tactical-game-grid-movement)
+
+**[Unity · Quest Steps in Chop Chop](https://github.com/UnityTechnologies/open-project-1)**
+
+Open the quest assets in UOP1_Project and compare a quest line, a quest and its individual steps. Follow StepController when a player talks to an actor and inspect how the quest manager selects the dialogue. Unity and community contributors built the archived project with Unity 2020.3 LTS.
+
+Tags: `Unity` · `Quest design` · `Dialogue`. Source reviewed: 2026-12-03. Further reading: [Quest scripts](https://github.com/UnityTechnologies/open-project-1/tree/main/UOP1_Project/Assets/Scripts/Quests)
+
+**[inkle · The Intercept Story Source](https://github.com/inkle/the-intercept)**
+
+Read TheIntercept.ink alongside the Unity project from inkle’s game jam. Follow one of the opening choices to its next knot and trace the forceful and evasive variables. Compare two routes through the interview and see where they rejoin or unlock different text. The 2016 project preserves its original Unity integration.
+
+Tags: `ink` · `Interactive fiction` · `Dialogue` · `Branching story`. Source reviewed: 2026-12-03. Further reading: [Read the complete ink story](https://github.com/inkle/the-intercept/blob/master/Assets/Ink/TheIntercept.ink)
+
+**[Godot · Multiplayer Bomber](https://github.com/godotengine/godot-demo-projects/tree/master/networking/multiplayer_bomber)**
+
+Run the GDScript project twice. Select Host in the first instance and use the host address to join from the other. Move both players, place an in-game bomb and compare the resulting changes to the arena and score. The project separates lobby, player controls, spawning and scoring into scripts.
+
+Tags: `Godot` · `Multiplayer` · `State replication`. Source reviewed: 2026-12-03. Further reading: [Download the Godot demo](https://store.godotengine.org/asset/godot-foundation/multiplayer-bomber-demo/)
+
+**[Godot · Split the Screen as Players Separate](https://github.com/godotengine/godot-demo-projects/tree/master/viewport/dynamic_split_screen)**
+
+Open the local two-player demo and move the characters apart horizontally, then diagonally. Notice how the split line follows their relative positions and disappears when they meet. The project includes both viewport cameras, the controller script and the shader that combines their images.
+
+Tags: `Godot` · `Local multiplayer` · `Split screen`. Source reviewed: 2026-12-03. Further reading: [Download the Godot demo](https://store.godotengine.org/asset/godot-foundation/dynamic-split-screen-demo/)
+
+**[Unreal Engine · Cropout Strategy Sample](https://www.fab.com/listings/bd733d81-7c29-44fe-b53f-65b14d06a9e2)**
+
+Download Epic’s UE5 Blueprint project. Start two games to compare the procedurally generated islands, then follow how Enhanced Input switches mapping contexts as the player changes mode. The sample also includes a Common UI interface for comparing the same commands across control devices.
+
+Tags: `Unreal Engine` · `RTS` · `Procedural levels`. Source reviewed: 2026-12-03.
+
+**[Bevy · Alien Cake Addict](https://bevy.org/examples/games/alien-cake-addict/)**
+
+Play the WebGL2 sample and read its Rust code on the same page. Track the character’s move cooldown and the repeating bonus-spawn timer separately. Compare collecting a cake with letting a bonus expire, then inspect how the game resets the board and score for another run.
+
+Tags: `Bevy` · `Rust` · `Timed challenges` · `Scoring`. Source reviewed: 2026-12-03.
+
+**[Phaser 4 · Card Memory Game](https://www.phaser.io/oss/examples/v4.1.0/games/card%20memory/view/card-memory)**
+
+Play the Phaser 4.1 example and compare a matching pair with a mismatch. Follow the shuffling and pair-comparison code, then watch how the flip animation fits between accepting the first choice and reopening input for the next turn.
+
+Tags: `Phaser` · `Memory game` · `Turn-based`. Source reviewed: 2026-12-03.
+
+**[GameMaker · Towers vs. Monsters](https://gamemaker.io/en/blog/towers-vs-monsters-template)**
+
+Download YoYo Games’ template in GML Code or GML Visual and run its level once. Change a tower placement or make a new level, then replay the same enemy types and observe how many get through. Both editions provide an editable project.
+
+Tags: `GameMaker` · `Tower defense` · `Level design`. Source reviewed: 2026-12-03. Further reading: [GML Visual template](https://marketplace.gamemaker.io/assets/11322/towers-vs-monsters-template-gml-visual)
+
+**[Roblox Studio · Platformer template](https://create.roblox.com/docs/resources/roblox-connect)**
+
+In Studio, create a game from the official Platformer template. The generated place includes character movement, collectible assets and configurable platforms. Use Studio’s Save to File to keep a local .rbxl copy. The template is obtained in Studio.
+
+Tags: `Roblox Studio` · `Platformer` · `Editable project`. Source reviewed: 2026-12-03. Further reading: [Place files](https://create.roblox.com/docs/projects/place-files)
+
+**[MonoGame · Platformer 2D sample solution](https://github.com/MonoGame/MonoGame.Samples/tree/3.8.4/Platformer2D)**
+
+The 3.8.4 sample tree contains the platformer solution, game code and content files. Open Platformer2D after getting the repository. MonoGame also provides it as an mg2dstartkit project template.
+
+Tags: `MonoGame 3.8.4` · `C#` · `Platformer` · `Content Pipeline`. Source reviewed: 2026-12-03. Further reading: [MonoGame samples and templates](https://docs.monogame.net/articles/samples.html)
+
+**[raylib · Game template with build files](https://github.com/raysan5/raylib-game-template)**
+
+The repository includes the game sources and IDE/build files. Choose the platform path in the README, match its raylib version and replace the starter drawing code with your own. It is useful as a starting project when a single raylib sample file is too small.
+
+Tags: `raylib` · `C` · `Starter project` · `Game loop`. Source reviewed: 2026-12-03.
+
+**[LÖVE · BYTEPATH project source](https://github.com/a327ex/BYTEPATH)**
+
+The source repository contains main.lua, assets and the code used across the author’s development series. Use the project as a reference for organizing a larger Lua game. This is an older project, so check its configuration and engine compatibility before opening it.
+
+Tags: `LÖVE` · `Lua` · `Project source`. Source reviewed: 2026-12-03.
+
+**[Ren’Py · The Question sample project](https://github.com/renpy/renpy/tree/master/the_question)**
+
+The sample’s game directory contains the scripts and presentation assets. Use The Question in the Ren’Py Launcher to open the bundled version, or review the matching project source in the engine repository.
+
+Tags: `Ren’Py` · `Visual novels` · `Branching dialogue`. Source reviewed: 2026-12-03. Further reading: [Ren’Py quickstart](https://www.renpy.org/doc/html/quickstart.html)
+
+**[PuzzleScript · Basic crate-pushing project](https://raw.githubusercontent.com/increpare/PuzzleScript/master/src/demo/sokoban_basic.txt)**
+
+The engine repository publishes the full sample script used to demonstrate basic pushing. Download the text file or open the equivalent sample in the web editor, then study how collision layers, push rules, win conditions and maps work together.
+
+Tags: `PuzzleScript` · `Editable source` · `Grid puzzles`. Source reviewed: 2026-12-03. Further reading: [PuzzleScript editor](https://www.puzzlescript.net/editor.html)
+
+**[Babylon.js · Summer Festival project](https://github.com/BabylonJS/SummerFestival)**
+
+BabylonJS publishes the tutorial’s source, public assets and package files. Its written walkthrough targets an older Babylon.js release. Reproduce the sample with the dependency versions in the repository before adapting it.
+
+Tags: `Babylon.js` · `TypeScript` · `Complete sample`. Source reviewed: 2026-12-03. Further reading: [Written game tutorial](https://doc.babylonjs.com/guidedLearning/createAGame)
+
+**[Unity · Megacity Metro](https://github.com/Unity-Technologies/megacity-metro)**
+
+Clone Unity’s project with Git LFS and use the editor version in ProjectSettings (6000.1.0f1 in the reviewed project). Open Assets/Scenes/Menu and try Single Player first. The multiplayer setup covers a dedicated server and Netcode for Entities, with prediction on the client and authority on the server.
+
+Tags: `Unity` · `ECS` · `Multiplayer` · `Vehicles`. Source reviewed: 2026-12-03. Further reading: [Megacity multiplayer setup](https://github.com/Unity-Technologies/megacity-metro/blob/master/Documentation/multiplayer-setup.md)
+
+**[Unity · Dragon Crashers UI Toolkit Sample](https://unity.com/blog/try-the-new-ui-toolkit-sample-now-available-on-the-asset-store)**
+
+Import the URP sample from the Unity Asset Store and run it in Game view. The listing includes Unity 6000.5.10f1 and 6000.0.24f1. Equip an inventory item, open the shop, then inspect its UXML templates and ScriptableObject data. The purchases are simulated inside the project.
+
+Tags: `Unity` · `UI Toolkit` · `Inventory` · `Shop UI`. Source reviewed: 2026-12-03. Further reading: [Download Dragon Crashers UI](https://marketplace.unity.com/packages/templates/packs/dragon-crashers-ui-toolkit-sample-project-231178)
+
+**[Stack O Bot · Blueprint platformer project](https://dev.epicgames.com/documentation/en-us/unreal-engine/stack-o-bot-sample-game-in-unreal-engine)**
+
+Epic rebuilt Stack O Bot for UE 5.6. Sign in to Fab with an Epic Games account, add the free project to your library and create a copy in the Launcher for a listed engine version. Play a jetpack section, then inspect its commented Blueprints and in-game developer commentary to see how the robot and level work together.
+
+Tags: `Unreal Engine` · `Platformer` · `Blueprints` · `Sample project`. Source reviewed: 2026-12-03. Further reading: [Download the project on Fab](https://www.fab.com/listings/b4dfff49-0e7d-4c4b-a6c5-8a0315831c9c)
+
+**[Unity · Boss Room Co-op RPG](https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop)**
+
+Open the Boss Room project in the Unity editor version named by its README (6000.0 LTS). The host controls game state and the clients display it. Run two builds with different profiles, choose characters and compare their positions after moving. For the online services path, link the project to Unity Gaming Services.
+
+Tags: `Unity` · `Multiplayer` · `Co-op RPG` · `State replication`. Source reviewed: 2026-12-03.
+
+**[Bevy · Breakout in Rust](https://bevy.org/examples/games/breakout/)**
+
+The example runs movement and collisions on a fixed update schedule and redraws the score in a separate system. Follow a hit from the contact check to the brick disappearing. Change the paddle speed or brick layout in the linked source and compare the result with the WebGL2 demo.
+
+Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03. Further reading: [Project source](https://github.com/bevyengine/bevy/blob/latest/examples/showcase/breakout.rs)
+
 </details>
 
 ### Tool
 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
+| [Rosebud AI](https://rosebud.ai/ai-game-creator) | Build a browser game in chat, generate its sprites or 3D models and share a playable version. | Tools & platforms | Coding / Assets / Testing / Shipping |
+| [Unity Spark](https://unity.com/spark) | Block out a 3D level with an AI assistant and refine object positions in Unity’s browser editor. | Tools & platforms | Coding / Assets / Testing / Shipping |
+| [Roblox Build](https://create.roblox.com/docs/ai/build) | Describe a Roblox game on mobile, refine it during play and invite friends to test it before publishing. | Tools & platforms | Coding / Assets / Testing / Shipping |
+| [Google AI Studio Build](https://ai.google.dev/gemini-api/docs/aistudio-build-mode) | Generate a web game with editable source, then test a turn-based match in two browser sessions. | Tools & platforms | Coding / Assets / Testing / Shipping |
+| [GDevelop AI Agent](https://gdevelop.io/blog/make-games-with-ai-agent-gdevelop-automated-prompt) | Add a feature to a GDevelop project by describing the objects, event conditions and actions you need. | Tools & platforms | Coding / Assets / Testing / Shipping |
+| [Replit AI Game Builder](https://replit.com/usecases/ai-game-builder) | Prototype a browser game from a description, play it in the workspace and keep a versioned copy of the code. | Tools & platforms | Coding / Assets / Testing / Shipping |
+| [Google Playground](https://playground.google/) | Describe a game, review its rules and assets, then play the result in a browser and refine it through chat. | Tools & platforms | Planning / Coding / Assets / Testing / Shipping |
+| [Astrocade](https://www.astrocade.com/) | Create a game from a prompt or remix a community game, then use player feedback to guide the next version. | Tools & platforms | Coding / Testing / Shipping |
 | [Agent Game Forge](https://github.com/0x0funky/agent-game-forge) | A local 2D game IDE with a scene editor for Codex and Claude Code. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing / Shipping |
-| [Text2Game](https://github.com/boltomli/t2g) | Turns long-form text into world, character, and event data for narrative prototypes. | Research & benchmarks | Planning / Coding / Scenes |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
+| [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
+| [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
+| [Machinations](https://machinations.io/games) | Simulate how quickly players earn and spend resources before changing a game’s reward or crafting rules. | Tools & platforms | Planning / Testing |
+| [PuzzleScript](https://www.puzzlescript.net/) | Prototype a turn-based puzzle by defining grid rules and drawing a small room in the browser editor. | Tools & platforms | Planning / Coding / Testing |
+| [Git LFS](https://git-lfs.com/) | Version large game assets such as source art, models, and audio alongside code in a Git project. | Tools & platforms | Coding / Assets / Shipping |
+| [Perforce P4 (Helix Core)](https://www.perforce.com/products/p4) | Manage game code and large binary assets in shared depots, with exclusive checkout for files that cannot be merged. | Tools & platforms | Coding / Assets / Shipping |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[Rosebud AI](https://rosebud.ai/ai-game-creator)**
+
+Ask for one level and one scoring rule. Save a working version before changing the art, then test whether a replacement sprite still lines up with its hitbox. Check the plan’s code download and commercial rights before committing to a release.
+
+Tags: `AI game platform` · `Text to game` · `Playtesting` · `Prototyping`. Source reviewed: 2026-12-12. Further reading: [Game creation features](https://rosebud.ai/vibe-coding-tool) · [Plans and export rights](https://rosebud.ai/pricing) · [Publish a game](https://rosebud.ai/docs/guides/publish-a-game)
+
+**[Unity Spark](https://unity.com/spark)**
+
+Start with a route the player can finish in a minute. Move a platform in the scene editor, test the jump and try the published game on a phone. Spark requires a desktop browser for authoring and limits where you can publish the build.
+
+Tags: `AI game platform` · `Text to game` · `Playtesting` · `Prototyping`. Source reviewed: 2026-12-12. Further reading: [Spark documentation](https://docs.unity.com/en-us/unity-spark) · [Editor and publishing limits](https://docs.unity.com/en-us/unity-spark/intro/limitations) · [Playtest a scene](https://docs.unity.com/en-us/unity-spark/create/test-debug/playtest)
+
+**[Roblox Build](https://create.roblox.com/docs/ai/build)**
+
+Specify the player action, the obstacle and the goal in the first request. Test touch controls on a phone and send a private playtest link to up to ten friends. Check the current account and region requirements before planning a group test.
+
+Tags: `AI game platform` · `Text to game` · `Playtesting` · `No-code`. Source reviewed: 2026-12-12. Further reading: [Roblox Build overview](https://about.roblox.com/what-is-roblox-build-ai-prompted-game-development) · [AI workflows in Roblox](https://create.roblox.com/docs/ai/accelerated-workflows)
+
+**[Google AI Studio Build](https://ai.google.dev/gemini-api/docs/aistudio-build-mode)**
+
+Follow Google’s game codelab to add sign-in and a move history. Open the same match in separate sessions and check that each move appears once and survives a refresh. Review the generated Firestore rules and remove unused cloud resources when testing ends.
+
+Tags: `AI game platform` · `Text to game` · `Playtesting` · `Prototyping`. Source reviewed: 2026-12-12. Further reading: [Turn-based web game codelab](https://codelabs.developers.google.com/codelabs/cloud-run/launch-your-web-based-video-game-with-ai?hl=en)
+
+**[GDevelop AI Agent](https://gdevelop.io/blog/make-games-with-ai-agent-gdevelop-automated-prompt)**
+
+Duplicate a scene before asking the agent to add a checkpoint. Inspect the events it creates, then try restarting both before and after reaching the checkpoint. Keep the tested events and modify respawn behavior in the visual editor.
+
+Tags: `AI game platform` · `Text to game` · `Playtesting` · `Prototyping`. Source reviewed: 2026-12-12. Further reading: [GDevelop plans and online services](https://gdevelop.io/pricing) · [GDevelop editor](https://editor.gdevelop.io/)
+
+**[Replit AI Game Builder](https://replit.com/usecases/ai-game-builder)**
+
+Describe a single movement mechanic and choose a screen size. Play the preview, change one value such as jump height, and compare keyboard and touch controls. Save the working revision in Git before asking the agent to extend the level.
+
+Tags: `AI game platform` · `Text to game` · `Playtesting` · `Prototyping`. Source reviewed: 2026-12-12. Further reading: [Git in Replit](https://docs.replit.com/features/workspace-tools/git-interface) · [Replit plans](https://replit.com/pricing)
+
+**[Google Playground](https://playground.google/)**
+
+Google’s experimental platform turns a prompt into an editable design document. Check the camera, controls and win conditions in Design Mode, then adjust sprites and audio before building. Share an unlisted link with playtesters or submit the game for public discovery. Later edits stay in a draft until you publish again.
+
+Tags: `AI game platform` · `Text to game` · `No-code` · `Playtesting`. Source reviewed: 2026-12-12. Further reading: [Explore Playground games](https://playground.google/explore) · [Design Mode and creation tips](https://playground.google/blog) · [Access, credits and sharing](https://playground.google/helpcenter)
+
+**[Astrocade](https://www.astrocade.com/)**
+
+Start in Astrocade Studio or choose a game whose creator has enabled Remix. Try adding a new mechanic or level, play through the first round and adjust one rule at a time. After publication, compare player comments with the analytics in Studio. The hosted MCP connector lets a coding assistant open the same project and save changes back to your account.
+
+Tags: `AI game platform` · `Text to game` · `Game remix` · `Creator analytics`. Source reviewed: 2026-12-12. Further reading: [Open Astrocade Studio](https://www.astrocade.com/create) · [Creator tools and analytics](https://www.astrocade.com/creators) · [Connect a coding agent](https://www.astrocade.com/create/mcp) · [Remix guidelines](https://www.astrocade.com/plagiarism-policy)
 
 **[Agent Game Forge](https://github.com/0x0funky/agent-game-forge)**
 
@@ -976,17 +2555,47 @@ Agents, asset workflows, and JSON scene data turn natural-language requests into
 
 Tags: `2D IDE` · `Canvas` · `Scene editing` · `Prototyping`. Source reviewed: 2026-10-18.
 
-**[Text2Game](https://github.com/boltomli/t2g)**
-
-Analyzes text in chunks, merges the results, and generates Twine/Chapbook HTML or Godot visual novel projects. The repository provides a Python pipeline and examples for research on turning narratives into playable prototypes. It offers no general guarantee of generating arbitrary action games.
-
-Tags: `Interactive narrative` · `Twine` · `Godot` · `Visual novels`. Source reviewed: 2026-10-18.
-
 **[Tiled](https://www.mapeditor.org/)**
 
 Draw a map and use object layers and custom properties to mark spawn points, triggers and navigation hints. Export TMX or JSON and map those objects to the target engine’s gameplay code. Verify that your importer supports the map orientation, layer features and property types you use. Tiled is a local open-source editor with command-line export.
 
 Tags: `Level design` · `Tilemap` · `Tileset` · `Isometric` · `TMX` · `JSON`. Source reviewed: 2026-11-26. Further reading: [Supported formats and export options](https://doc.mapeditor.org/en/stable/manual/export/) · [JSON map format](https://doc.mapeditor.org/en/stable/reference/json-map-format/) · [Editor source and component licenses](https://github.com/mapeditor/tiled)
+
+**[TrenchBroom](https://trenchbroom.github.io/)**
+
+Build the route at player scale, place the start and an objective, then use the configured compiler and game engine to run the map. Walking it reveals where a turn hides the destination or a doorway is too narrow.
+
+Tags: `Level design` · `3D blockout` · `Brush editing` · `Quake` · `Playtesting`. Source reviewed: 2026-12-03. Further reading: [Brush editing, map compilation and engine launch](https://trenchbroom.github.io/manual/latest/) · [Editor source and releases](https://github.com/TrenchBroom/TrenchBroom)
+
+**[ink and Inky](https://www.inklestudios.com/ink/)**
+
+Use an ink variable to remember an earlier decision, then test both routes in the editor’s play pane. Inky exports a playable web page or compiled JSON. Inkle’s small game The Intercept includes the ink script and Unity project for comparison.
+
+Tags: `Narrative design` · `Branching dialogue` · `Interactive fiction` · `Choice tracking` · `Playable web export`. Source reviewed: 2026-12-03. Further reading: [Writing and playing an ink story](https://www.inklestudios.com/ink/web-tutorial/) · [The Intercept game and ink source](https://github.com/inkle/the-intercept)
+
+**[Machinations](https://machinations.io/games)**
+
+Represent a reward as a source, the inventory as a pool and a crafting cost as a sink. Run several scenarios with different reward rates and compare how long it takes to afford the next upgrade. The game-design page includes a playable crafting economy.
+
+Tags: `Game balance` · `Economy design` · `Progression` · `Crafting` · `Simulation`. Source reviewed: 2026-12-03. Further reading: [Playable economy models](https://machinations.io/selected-models/game-economy)
+
+**[PuzzleScript](https://www.puzzlescript.net/)**
+
+Start with the included crate-pushing example. Change what happens when the player meets a crate, place a target, then play the same room to see whether the win condition still works. The editor keeps the rule text and playable level side by side.
+
+Tags: `Puzzle design` · `Playable prototype` · `Grid rules` · `Turn-based` · `Level design`. Source reviewed: 2026-12-03. Further reading: [Edit and play a puzzle](https://www.puzzlescript.net/editor.html) · [Rules and crate-pushing example](https://www.puzzlescript.net/Documentation/rules101.html)
+
+**[Git LFS](https://git-lfs.com/)**
+
+Install Git LFS on developer and build machines. Start with a narrow pattern for source assets such as *.psd, commit the shared .gitattributes file, and check that a fresh clone retrieves the binary before opening the project. Git stores a pointer and the LFS remote stores the file. Check the remote's storage and transfer terms, and plan separately for assets already committed to ordinary Git history.
+
+Tags: `Git` · `Version control` · `Binary assets` · `Asset workflow`. Source reviewed: 2026-12-10. Further reading: [Configure a repository for Git LFS](https://docs.github.com/en/repositories/working-with-files/managing-large-files/configuring-git-large-file-storage) · [GitHub LFS billing](https://docs.github.com/en/billing/concepts/product-billing/git-lfs)
+
+**[Perforce P4 (Helix Core)](https://www.perforce.com/products/p4)**
+
+Use P4V or the CLI to sync a workspace and submit project changes in changelists. For an Unreal project, ask the depot administrator to review the file typemap before adding assets. Perforce's example assigns binary+l to .uasset and .umap to prevent concurrent checkout. Confirm the rule against a disposable file before applying it to a shared depot.
+
+Tags: `Version control` · `Binary assets` · `Exclusive checkout` · `Unreal Engine`. Source reviewed: 2026-12-10. Further reading: [P4 exclusive checkout](https://help.perforce.com/helix-core/server-apps/cmdref/current/Content/P4Guide/resolve.lock.exclusive.html) · [Perforce typemap example for Unreal Engine](https://help.perforce.com/helix-core/cloud/current/Content/Cloud/admin-set-up-typemap.html)
 
 </details>
 
@@ -997,6 +2606,33 @@ Tags: `Level design` · `Tilemap` · `Tileset` · `Isometric` · `TMX` · `JSON`
 | [Codex · Create Browser-based Games](https://learn.chatgpt.com/use-cases/browser-games) | OpenAI's browser game workflow covering planning, project instructions, asset generation, and browser iteration. | Guides & examples | Planning / Coding / Assets / Testing / Shipping |
 | [GDQuest · First 2D Game](https://www.gdquest.com/library/first_2d_game_godot4_vampire_survivor/) | A GDQuest tutorial for a Godot 2D survival game, with complete scripts, a project, and troubleshooting notes. | Guides & examples | Planning / Coding / Scenes / Testing |
 | [Catlike Coding · Surface Contact](https://catlikecoding.com/unity/tutorials/movement/surface-contact/) | Jasper Flick's Unity movement tutorial explains character control through slopes, steps, and contact timing. | Guides & examples | Coding / Scenes / Testing |
+| [Unity · Ride a Moving Platform](https://github.com/Unity-Technologies/CharacterControllerSamples/blob/master/_Documentation/Tutorial/tutorial-movingplatforms.md) | Keep a character on a translating or rotating platform and let platform motion affect the character. | Guides & examples | Coding / Scenes |
+| [Defold · Tune a Platformer Jump](https://defold.com/tutorials/platformer/) | Use acceleration, gravity and an early button release to give the player control over a jump’s height. | Guides & examples | Planning / Coding |
+| [PuzzleScript · Push Multi-Cell Crates](https://www.puzzlescript.net/Documentation/rigidbodies.html) | Write a puzzle rule that moves a whole crate together or leaves it in place when part of it meets a wall. | Guides & examples | Planning / Coding |
+| [Unity 6 · Build a Turn-Based Roguelike](https://learn.unity.com/course/2d-roguelike-tutorial/unity-version?version=6.0) | Build a grid dungeon in which movement spends food and the enemies take their turns after the player. | Guides & examples | Planning / Scenes / Coding |
+| [Unreal Engine · An NPC That Patrols and Pursues](https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---quick-start-guide) | Make an NPC roam a navigation area, pursue a visible player and return to patrol after losing sight. | Guides & examples | Planning / Coding / Scenes |
+| [Roblox Studio · Interact with a Dungeon Door](https://create.roblox.com/docs/tutorials/use-case-tutorials/ui/proximity-prompts) | Set up a prompt on a lock so the player can see and trigger an action while standing near the door. | Guides & examples | Coding / Scenes |
+| [Roblox Studio · Run a Team Round](https://create.roblox.com/docs/tutorials/curriculums/gameplay-scripting/add-rounds) | Reset the scores, move players from the lobby into teams, show a result, then prepare the next round. | Guides & examples | Planning / Coding |
+| [Defold · Two-Player Tic-Tac-Toe with Nakama](https://defold.com/2021/03/02/Creating-online-games-using-Nakama-and-Defold/) | Connect two game clients to one match and let the server decide whether each board move is valid. | Guides & examples | Coding / Testing |
+| [Godot · Navigate a Menu Without a Mouse](https://docs.godotengine.org/en/stable/tutorials/ui/gui_navigation.html) | Give a menu a starting focus and control which button receives focus when a player presses a direction. | Guides & examples | Planning / Coding / Testing |
+| [Godot · Keep a follow camera outside walls](https://docs.godotengine.org/en/4.7/tutorials/3d/spring_arm.html) | Build a third-person camera rig whose spring arm retracts when scenery gets in the way. | Guides & examples | Scenes / Coding |
+| [Godot · Build the 3D Squash the Creeps game](https://docs.godotengine.org/en/4.7/getting_started/first_3d_game/index.html) | Build a complete small 3D game with jumping, enemy spawning, a score and a retry screen. | Guides & examples | Coding / Scenes |
+| [Godot · Dodge the Creeps in C#](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/mono/dodge_the_creeps) | Open the finished .NET game and trace movement, enemy spawning and scoring through its scenes. | Guides & examples | Coding / Scenes |
+| [Godot · Explore a multidirectional 3D platformer](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/3d/platformer) | Run a complete platforming level and trace directional input through acceleration, turning and jumps. | Guides & examples | Coding / Scenes |
+| [Unity Learn · Roll-a-ball](https://learn.unity.com/course/roll-a-ball/unity-version?version=6.0) | Build a small 3D arena, move a physics-driven ball, collect objects and display the score. | Guides & examples | Planning / Scenes / Coding |
+| [Unity Learn · Create with VR](https://learn.unity.com/course/create-with-vr/unity-version?version=6.2) | Create a VR space that a player can move through and fill it with objects they can grab and release. | Guides & examples | Planning / Scenes / Coding |
+| [Unity Learn · Follow and Orbit with Cinemachine](https://learn.unity.com/course/programming-interactions-with-c-scripting-in-unity/unit/module-3-cinemachine-setup?version=6.0) | Configure virtual cameras to follow and orbit a scene object as the player moves. | Guides & examples | Planning / Scenes |
+| [Unreal Engine · Build a reusable Blueprint launchpad](https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-guide-for-blueprints-visual-scripting-in-unreal-engine) | Turn a mesh and a trigger into a reusable launchpad you can place throughout a level. | Guides & examples | Scenes / Coding |
+| [Unreal Engine · Share an interaction between a lamp and a door](https://dev.epicgames.com/documentation/en-us/unreal-engine/interface-quick-start-guide-in-unreal-engine?application_version=5.6) | Make two different Actors respond to one Blueprint interface with their own behavior. | Guides & examples | Scenes / Coding |
+| [Roblox Studio · Greybox Island Jump](https://create.roblox.com/docs/tutorials/curriculums/core/building/greybox-a-playable-area) | Lay out Island Jump’s seven platform heights with simple cylinders, then check each jump in Roblox Studio before adding scenery. | Guides & examples | Planning / Scenes / Testing |
+| [Defold · Magic Link Puzzle](https://defold.com/tutorials/magic-link/) | Build a drag-to-connect puzzle in Lua. Clearing colored blocks changes where the magic blocks settle and can complete the level. | Guides & examples | Planning / Coding / Testing |
+| [GDevelop · Dialogue Trees with Yarn](https://wiki.gdevelop.io/gdevelop5/all-features/dialogue-tree/) | Give an NPC a different reply after the player finds an item, using GDevelop’s dialogue demo and its Yarn editor. | Guides & examples | Planning / Coding / Testing |
+| [Godot · Build a 3D Navigation Scene](https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_introduction_3d.html) | Bake a walkable surface and guide a 3D character to a target with a navigation mesh. | Guides & examples | Scenes / Coding |
+| [Unreal Engine · Blueprint Coin Pickup and Counter](https://dev.epicgames.com/documentation/en-us/unreal-engine/module-3-create-a-coin-pickup-with-modeling-tools-and-blueprints) | Make a coin in Unreal Editor and show a running total as the player collects copies placed in a level. | Guides & examples | Scenes / Coding |
+| [Phaser 3 · Build a Star-Collecting Platformer](https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game) | Make a browser platformer with keyboard movement, jumping, collectible stars and bombs that end the round. | Guides & examples | Coding / Scenes |
+| [GameMaker · Build a First RPG](https://gamemaker.io/en/tutorials/how-to-make-an-rpg) | Build a top-down RPG and choose a real-time or turn-based battle system from two separate project downloads. | Guides & examples | Planning / Coding |
+| [GameMaker · Build a Slot Inventory in GML](https://gamemaker.io/en/tutorials/coffee-break-tutorials-simple-inventory-gml) | Pick up items, stack quantities, select a slot with the mouse wheel and drop an item back into the room. | Guides & examples | Coding |
+| [GDevelop · Add a Two-Player Lobby](https://wiki.gdevelop.io/gdevelop5/all-features/multiplayer/) | Turn a platformer into a two-player game with a hosted lobby and a separate character for each player. | Guides & examples | Coding / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -1019,238 +2655,326 @@ The author uses test scenes to reproduce loss of ground contact, ghost collision
 
 Tags: `Unity` · `Community experience` · `Physics` · `Character control` · `Debugging`. Source reviewed: 2026-10-18. Further reading: [Complete movement series](https://catlikecoding.com/unity/tutorials/movement/) · [Shader and project tutorials](https://catlikecoding.com/unity/tutorials/)
 
-</details>
+**[Unity · Ride a Moving Platform](https://github.com/Unity-Technologies/CharacterControllerSamples/blob/master/_Documentation/Tutorial/tutorial-movingplatforms.md)**
 
-<a id="runtime"></a>
+Use the Character Controller package tutorial’s Entities subscene. Give a kinematic box a tracked transform and drive its PhysicsVelocity with the sample system. Jump onto the box, ride it, and jump off. Try changing translation amplitude or rotation speed to see how the controller handles the motion.
 
-## Runtime AI & NPCs
+Tags: `Unity` · `Moving platforms` · `Character controls`. Source reviewed: 2026-12-03. Further reading: [Character Controller sample projects](https://github.com/Unity-Technologies/CharacterControllerSamples)
 
-### Framework
+**[Defold · Tune a Platformer Jump](https://defold.com/tutorials/platformer/)**
 
-| Resource | Purpose and scope | Collection | Stages |
-| --- | --- | --- | --- |
-| [Inworld Agent Runtime](https://inworld.ai/gaming-media) | An AI orchestration toolkit with Unity and Unreal SDKs for voice-driven characters, memory and conversational NPCs. | Tools & platforms | Coding / Scenes / Runtime AI |
-| [NVIDIA ACE for Games](https://developer.nvidia.com/ace-for-games) | Integrate speech recognition, dialogue, speech synthesis and animation into in-game characters. | Tools & platforms | Coding / Runtime AI |
+Start from Defold’s Platformer template. Compare a quick tap of jump with a held press, then change acceleration and jump speed. The tutorial also compares hand-placed collision shapes with collision generated from a tile map, including how neighboring tiles meet.
 
-<details>
-<summary>Inputs, outputs, limitations, and further reading</summary>
+Tags: `Defold` · `Jump physics` · `Platformer`. Source reviewed: 2026-12-03. Further reading: [Complete platformer project](https://defold.com/assets/platformertutorial/)
 
-**[Inworld Agent Runtime](https://inworld.ai/gaming-media)**
+**[PuzzleScript · Push Multi-Cell Crates](https://www.puzzlescript.net/Documentation/rigidbodies.html)**
 
-Compose speech recognition, language models, voice synthesis and character knowledge in a runtime graph, then connect character templates to a Unity or Unreal scene. The legacy Character Studio has retired; its workflows now use the Portal and Runtime SDKs. Detailed SDK guides currently require sign-in. Configure the model services and character logic for your project, and measure dialogue latency and behavior in the target game.
+Use the Edit links in Stephen Lavelle’s guide to open each rule set in the browser. Try the same push with and without a wall behind one part of the crate. The later examples add a second player and use rigid rule groups so an obstruction can cancel the affected movement.
 
-Tags: `NPC` · `Dialogue` · `Voice` · `Unity` · `Unreal Engine`. Source reviewed: 2026-11-26. Further reading: [Unity AI Runtime SDK guide (sign-in required)](https://docs.inworld.ai/Unity/runtime/get-started) · [Unreal Agent Runtime SDK guide (sign-in required)](https://docs.inworld.ai/unreal-engine/runtime/overview) · [Unreal AI Runtime SDK announcement](https://inworld.ai/blog/introducing-unreal-ai-runtime-sdk) · [Character Studio migration and runtime templates](https://docs.inworld.ai/character-studio-deprecation)
+Tags: `PuzzleScript` · `Grid puzzles` · `Push mechanics`. Source reviewed: 2026-12-03.
 
-**[NVIDIA ACE for Games](https://developer.nvidia.com/ace-for-games)**
+**[Unity 6 · Build a Turn-Based Roguelike](https://learn.unity.com/course/2d-roguelike-tutorial/unity-version?version=6.0)**
 
-Choose cloud or on-device components for a game character. NVIDIA provides Unreal Engine 5 plugins for local speech recognition, language generation and TTS, as well as a beta C/C++ Game Agent SDK for custom engines. The game still needs to supply character state, allowable actions and fallback dialogue. Check plugin and model versions, GPU support, VRAM, and the terms of each component before release.
+Follow the Unity 6.0 course from the board and player through turn order, obstacles and win and loss conditions. Try reaching the exit with food to spare, then spend food until the losing condition triggers. The turn-system lesson separates a single player action from the rest of the board update.
 
-Tags: `NPC` · `Dialogue` · `Local inference` · `ASR` · `TTS` · `Unreal Engine` · `C++`. Source reviewed: 2026-11-26. Further reading: [Unreal Engine plugins and custom engine SDK](https://developer.nvidia.com/blog/build-on-device-ai-companions-with-the-nvidia-ace-game-agent-sdk-and-unreal-engine-5-plugins/)
+Tags: `Unity` · `Roguelike` · `Turn-based`. Source reviewed: 2026-12-03. Further reading: [Build the turn system](https://learn.unity.com/course/2d-roguelike-tutorial/tutorial/add-a-turn-system?version=6.0)
 
-</details>
+**[Unreal Engine · An NPC That Patrols and Pursues](https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---quick-start-guide)**
 
-### Tool
+Build Epic’s Behavior Tree and Blackboard in a Third Person project. Set up perception and the patrol and chase branches, then run past the NPC and out of view. Watch the active branch in the tree debugger and adjust the delay before the NPC gives up.
 
-| Resource | Purpose and scope | Collection | Stages |
-| --- | --- | --- | --- |
-| [Convai](https://convai.com/) | Adds conversational NPCs with speech, memory, emotion, and in-scene actions. | Tools & platforms | Coding / Scenes / Runtime AI |
+Tags: `Unreal Engine` · `Behavior trees` · `NPC behavior`. Source reviewed: 2026-12-03.
 
-<details>
-<summary>Inputs, outputs, limitations, and further reading</summary>
+**[Roblox Studio · Interact with a Dungeon Door](https://create.roblox.com/docs/tutorials/use-case-tutorials/ui/proximity-prompts)**
 
-**[Convai](https://convai.com/)**
+Open the Dungeon Delve reference place in Studio. Attach a ProximityPrompt to the lock, set its action text, keyboard or gamepad binding, and activation distance. Step toward and away from the lock to find the threshold. Change HoldDuration and compare a tap with a held interaction.
 
-Convai connects game characters to runtime conversation and behavior services through engine integrations. Its Unity guides cover installation, sample scenes, and character setup; public Unreal SDK source is also available. Browser experiences require an account. This provides AI behavior inside an existing game, rather than generating a complete game. Public SDKs do not include the full hosted AI service.
+Tags: `Roblox Studio` · `Interaction prompts` · `Gamepad`. Source reviewed: 2026-12-03. Further reading: [Dungeon Delve sample place](https://www.roblox.com/games/6749940622/Dungeon-Delve)
 
-Tags: `Runtime AI` · `NPC dialogue` · `Character actions` · `Unity / Unreal`. Source reviewed: 2026-10-18. Further reading: [Unity SDK documentation](https://docs.convai.com/api-docs/plugins-and-integrations/convai-unity-sdk) · [Unreal SDK source](https://github.com/Conv-AI/Convai-UnrealEngine-SDK-V4) · [Projects and experiences](https://convai.com/gallery)
+**[Roblox Studio · Run a Team Round](https://create.roblox.com/docs/tutorials/curriculums/gameplay-scripting/add-rounds)**
 
-- **Demo · interactive:** [Try character experiences](https://x.convai.com/). Account-required browser character experiences; these are conversations and role-play, not complete game-generation demos.
-- **Source · sdk:** [Unreal engine SDK source](https://github.com/Conv-AI/Convai-UnrealEngine-SDK-V4). Public engine integration source; the complete cloud conversation service is not included.
-- **Tutorial · tutorial:** [Build your first AI character](https://docs.convai.com/api-docs/plugins-and-integrations/convai-unity-sdk/getting-started). Official Unity installation, service setup, sample-scene, and custom-character walkthrough.
+Open the curriculum’s sample experience and follow startRoundLoopAsync in the server’s Rounds script. Trace team spawning, the round objective, and the win or loss screen. Adjust the round values and run another match to check that scores and spawn locations reset.
 
-</details>
+Tags: `Roblox Studio` · `Multiplayer` · `Round management`. Source reviewed: 2026-12-03. Further reading: [Team round sample place](https://www.roblox.com/games/14817965191/Gameplay-Scripting-and-UI-Design-Curriculum-Sample)
 
-<a id="testing"></a>
+**[Defold · Two-Player Tic-Tac-Toe with Nakama](https://defold.com/2021/03/02/Creating-online-games-using-Nakama-and-Defold/)**
 
-## Testing & QA
+Use Defold’s XOXO client and companion Nakama server project. Start the server and database, connect two clients, and take turns selecting squares. Follow one move from the client request to the server’s updated board, then compare both screens. The original tutorial was published in 2021 and supplies both sides of the example.
 
-### Framework
+Tags: `Defold` · `Turn-based` · `Multiplayer` · `Server authority`. Source reviewed: 2026-12-03. Further reading: [XOXO client project](https://github.com/defold/game-xoxo-nakama-client) · [XOXO server project](https://github.com/defold/game-xoxo-nakama-server) · [Official Nakama setup and SDKs](https://heroiclabs.com/docs/nakama/)
 
-| Resource | Purpose and scope | Collection | Stages |
-| --- | --- | --- | --- |
-| [GUT · Godot Unit Test](https://github.com/bitwes/Gut) | A community Godot testing framework for GDScript assertions, test doubles, and parameterized cases. | Tools & platforms | Coding / Testing |
-| [Unity Test Framework](https://docs.unity3d.com/6000.2/Documentation/Manual/test-framework/test-framework-introduction.html) | Unity's official testing framework, with Edit mode, Play mode, and command-line execution. | Tools & platforms | Coding / Testing / Shipping |
-| [Unreal · Automation Test Framework](https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine) | UE's official infrastructure for unit, functional, content stress, and screenshot comparison tests. | Tools & platforms | Coding / Scenes / Testing / Shipping |
-| [GameGen-Verifier](https://github.com/NetX-lab/GameGen-Verifier) · 2026 | Verifies generated game behavior through runtime state hooks and focused checks. | Research & benchmarks | Coding / Testing |
-| [GameCI](https://game.ci/docs/) | Community-maintained Unity build and test automation for CI, with reusable GitHub Actions and container workflows. | Tools & platforms | Coding / Testing / Shipping |
-| [GdUnit4](https://github.com/godot-gdunit-labs/gdUnit4) | A Godot testing framework for GDScript, C# and scenes, with assertions, test doubles, scene inputs and CI reports. | Tools & platforms | Coding / Scenes / Testing |
+**[Godot · Navigate a Menu Without a Mouse](https://docs.godotengine.org/en/stable/tutorials/ui/gui_navigation.html)**
 
-<details>
-<summary>Inputs, outputs, limitations, and further reading</summary>
+Build a small Control layout, call grab_focus on its first button, and set focus neighbors where the automatic order is ambiguous. Open the menu and navigate with arrow keys, Tab and a controller. Hide the focused control and check where focus goes when the menu appears again.
 
-**[GUT · Godot Unit Test](https://github.com/bitwes/Gut)**
+Tags: `Godot` · `Accessibility` · `Focus navigation` · `Gamepad`. Source reviewed: 2026-12-03.
 
-Provides a CLI and JUnit XML output for automated regression checks on generated game state, damage, inventory, and other logic. GUT and Godot versions have explicit compatibility requirements; passing logic tests still leaves visuals, controls, and scene integration to check.
+**[Godot · Keep a follow camera outside walls](https://docs.godotengine.org/en/4.7/tutorials/3d/spring_arm.html)**
 
-Tags: `Godot` · `Unit testing` · `GDScript` · `CLI` · `JUnit`. Source reviewed: 2026-10-18. Further reading: [Author documentation](https://gut.readthedocs.io/)
+In Godot 4.7, arrange a pivot, SpringArm3D and Camera3D. Set the arm length and keep the camera as its direct child so the arm can use the camera shape. Move the rig close to a wall and compare the available camera distance with open space.
 
-**[Unity Test Framework](https://docs.unity3d.com/6000.2/Documentation/Manual/test-framework/test-framework-introduction.html)**
+Tags: `SpringArm3D` · `Third-person camera` · `Collision`. Source reviewed: 2026-12-03. Further reading: [SpringArm3D reference](https://docs.godotengine.org/en/4.7/classes/class_springarm3d.html)
 
-Enables ongoing regression checks for generated scripts and scene behavior, using UnityTest across frames to check lifecycles, coroutines, and state changes. Edit mode and Play mode have different execution loops; tests should wait for real frames or conditions rather than only confirming script creation. The separately checked Test Framework 1.4.6 API returns a job GUID and documents multi-frame cancellation cleanup. Active tests become Canceled and remaining tests NotRun; do not equate cancellation with passing or assume compatibility with every Editor package version.
+**[Godot · Build the 3D Squash the Creeps game](https://docs.godotengine.org/en/4.7/getting_started/first_3d_game/index.html)**
 
-Tags: `Unity` · `Testing` · `Edit mode` · `Play mode` · `CLI`. Source reviewed: 2026-10-18. Further reading: [Package and API documentation](https://docs.unity3d.com/Packages/com.unity.test-framework@latest/) · [Versioned test-job and cancellation API](https://docs.unity3d.com/Packages/com.unity.test-framework@1.4/api/UnityEditor.TestTools.TestRunner.Api.TestRunnerApi.html)
+Work through the Godot 4.7 tutorial in order. Move a character across a floor, detect a stomp, animate the character and display the score. The matching 4.7 demo ZIP contains the finished GDScript project for comparison with your version.
 
-**[Unreal · Automation Test Framework](https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine)**
+Tags: `Godot 4.7` · `First 3D game` · `CharacterBody3D` · `Score UI`. Source reviewed: 2026-12-03. Further reading: [Download the finished GDScript project](https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/3d_squash_the_creeps.zip)
 
-Can bring Blueprint compilation, level loading, simulated input, and visual regression checks into an agent feedback loop, alongside interfaces such as Functional Testing. Tests require the appropriate plugins and state cleanup; the framework runs within the engine. ResumeRunTest reads an existing JSON report, resumes NotRun tests, and marks interrupted in-progress tests as failures. Preserve the report and distinguish compatible editor and client test contexts.
+**[Godot · Dodge the Creeps in C#](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/mono/dodge_the_creeps)**
 
-Tags: `Unreal Engine` · `Automated testing` · `Blueprint` · `Visual regression` · `Content validation`. Source reviewed: 2026-10-18. Further reading: [Command-line reports and interrupted-run resumption](https://dev.epicgames.com/documentation/en-us/unreal-engine/run-automation-tests-in-unreal-engine)
+Import the ZIP in the .NET edition of Godot 4.7. It includes project.godot, the C# project and solution, plus separate Player, Mob, HUD and Main scripts. Play a round and inspect how the HUD and game scene react when the player is hit.
 
-**[GameGen-Verifier](https://github.com/NetX-lab/GameGen-Verifier)**
+Tags: `Godot 4.7` · `C#` · `.NET` · `2D game` · `Compatibility`. Source reviewed: 2026-12-03. Further reading: [Download the Godot 4.7 C# project](https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/mono_dodge_the_creeps.zip)
 
-Breaks game requirements into independently testable checkpoints and checks functionality through browser and runtime adapters. The repository provides GGV-Harness and verifier skills for Codex and Claude. Public code does not include all generated games, run outputs, or private configurations. State hooks also provide observability beyond a purely black-box playtest.
+**[Godot · Explore a multidirectional 3D platformer](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/3d/platformer)**
 
-Tags: `Functional verification` · `Playwright` · `Runtime state` · `Verifier Skill`. Source reviewed: 2026-10-18. Further reading: [Paper](https://arxiv.org/abs/2605.07442)
+Open the Godot 4.7 Forward+ project. Its GDScript controller combines horizontal input with separate vertical velocity on CharacterBody3D. Inspect the player scene, coins, enemies and touch-screen controls while comparing ground movement with a jump.
 
-**[GameCI](https://game.ci/docs/)**
+Tags: `Godot 4.7` · `CharacterBody3D` · `3D platformer` · `Forward+`. Source reviewed: 2026-12-03. Further reading: [Download the complete platformer](https://github.com/godotengine/godot-demo-projects/releases/download/4.7-6ad6167/3d_platformer.zip)
 
-Run Unity Edit mode and Play mode tests, archive their reports, and build selected player targets from a repository. Pin the action, exact Editor version, runner OS and target toolchain; Unity activation and CI credentials must be configured separately. The reviewed unity-builder 6.0.0 and unity-test-runner 4.4.0 releases delegate to game-ci/cli, while the documentation still labels its examples v4. Check the release notes before copying an older workflow. Both action repositories declare MIT. That license does not include Unity Editor rights or hosted runner capacity. This community project is not affiliated with Unity Technologies.
+**[Unity Learn · Roll-a-ball](https://learn.unity.com/course/roll-a-ball/unity-version?version=6.0)**
 
-Tags: `Unity` · `CI` · `GitHub Actions` · `Build automation` · `Test reports`. Source reviewed: 2026-11-25. Further reading: [Unity build workflow and Editor selection](https://game.ci/docs/github/builder/) · [Unity test reports and activation](https://game.ci/docs/github/test-runner/) · [Builder 6.0.0 release and CLI migration](https://github.com/game-ci/unity-builder/releases/tag/v6.0.0) · [Test runner 4.4.0 release](https://github.com/game-ci/unity-test-runner/releases/tag/v4.4.0) · [Builder source and MIT license](https://github.com/game-ci/unity-builder#licence) · [Test runner source and MIT license](https://github.com/game-ci/unity-test-runner#license)
+Follow the Unity 6.0 course from the first scene through player input, camera movement and collectible triggers. Play one lap of the arena and check that each pickup disappears and increments the counter once. The lessons finish by building the game.
 
-**[GdUnit4](https://github.com/godot-gdunit-labs/gdUnit4)**
+Tags: `Unity` · `Rigidbody` · `Collectibles`. Source reviewed: 2026-12-03.
 
-Create a test suite for a gameplay rule or scene, drive its inputs with Scene Runner, and retain assertions and reports from editor or command-line runs. The reviewed 6.2.3 release is MIT-licensed. Its 6.2.x compatibility table lists Godot 4.5 through 4.7.1, while Godot 4.3/4.4 projects use the older 5.x line. Match the framework to the exact Godot version before installing. C# tests require the separately documented .NET setup. Scene assertions cover the conditions you write. They do not replace checking rendered appearance, controls and game feel in the target build.
+**[Unity Learn · Create with VR](https://learn.unity.com/course/create-with-vr/unity-version?version=6.2)**
 
-Tags: `Godot` · `GDScript` · `C#` · `Scene testing` · `CLI` · `JUnit`. Source reviewed: 2026-11-25. Further reading: [GdUnit4 installation and first test](https://godot-gdunit-labs.github.io/gdUnit4/latest/) · [GdUnit4 6.2.3 release](https://github.com/godot-gdunit-labs/gdUnit4/releases/tag/v6.2.3) · [Versioned Godot compatibility table](https://github.com/godot-gdunit-labs/gdUnit4/blob/v6.2.3/README.md#compatibility-overview) · [GdUnit4 6.2.3 MIT license](https://github.com/godot-gdunit-labs/gdUnit4/blob/v6.2.3/LICENSE)
+Use the Unity 6.2 setup and locomotion lessons, then configure a grabbable GameObject. Try moving through the room and picking up the object before adding more interactions. The course continues with interaction events, lighting and VR-specific optimization.
 
-</details>
+Tags: `Unity` · `Virtual reality` · `XR interaction`. Source reviewed: 2026-12-03. Further reading: [VR basics and grabbable objects](https://learn.unity.com/course/create-with-vr/unit/vr-basics?version=6.2)
 
-### Benchmark
+**[Unity Learn · Follow and Orbit with Cinemachine](https://learn.unity.com/course/programming-interactions-with-c-scripting-in-unity/unit/module-3-cinemachine-setup?version=6.0)**
 
-| Resource | Purpose and scope | Collection | Stages |
-| --- | --- | --- | --- |
-| [GameDevBench](https://github.com/waynchi/gamedevbench) · 2026 | Evaluates coding agents on development tasks in existing Godot projects. | Research & benchmarks | Coding / Scenes / Testing |
-| [GameXpert-Bench](https://arxiv.org/abs/2608.21833) · 2026 | Benchmarks game creation, bug fixing, and iterative improvement in three tracks. | Research & benchmarks | Planning / Coding / Testing |
-| [GameEngineBench](https://arxiv.org/abs/2607.03525) · 2026 | Tests agent-written C++ runtime changes in real Unreal Engine projects. | Research & benchmarks | Coding / Testing |
+Use the Cinemachine module in the Unity 6.0 C# interactions course. Set a target, compare a following view with an orbiting view, and move the target during Play mode. Work from the course’s existing scene if you are following the modules in sequence.
 
-<details>
-<summary>Inputs, outputs, limitations, and further reading</summary>
+Tags: `Unity` · `Cinemachine` · `Gameplay camera`. Source reviewed: 2026-12-03.
 
-**[GameDevBench](https://github.com/waynchi/gamedevbench)**
+**[Unreal Engine · Build a reusable Blueprint launchpad](https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-guide-for-blueprints-visual-scripting-in-unreal-engine)**
 
-The repository contains 333 tasks across 2D, 3D, UI, and gameplay logic. Agents receive an existing project and a task, then produce changes that can be checked in the engine. Comparable official runs require Godot 4.4.1 and provide image or video feedback. This measures bounded development tasks, not the quality of commercial games created from scratch.
+Assemble an Actor from a mesh and a box trigger, convert it into a Blueprint Class and connect the overlap event to character launching. Place a second instance from the Content Browser and play through both pads to check that they share the same behavior.
 
-Tags: `Development benchmark` · `Godot` · `Multimodal` · `Visual feedback`. Source reviewed: 2026-10-18. Further reading: [Paper](https://arxiv.org/abs/2602.11103)
+Tags: `Unreal Engine` · `Blueprints` · `Actor components` · `Reusable actors`. Source reviewed: 2026-12-03. Further reading: [Gameplay framework classes](https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-framework-in-unreal-engine)
 
-**[GameXpert-Bench](https://arxiv.org/abs/2608.21833)**
+**[Unreal Engine · Share an interaction between a lamp and a door](https://dev.epicgames.com/documentation/en-us/unreal-engine/interface-quick-start-guide-in-unreal-engine?application_version=5.6)**
 
-The paper introduces GameGen, GameFix, and GameOpt using complete development trajectories to study the lifecycle beyond a single generation. At review, the official repository still said data and evaluation code were being prepared for release. Treat it as a paper and protocol reference, not a ready-to-run benchmark.
+Follow the UE 5.6 version of Epic’s guide from a Third Person project. Define the Interact function in a Blueprint Interface, implement it separately on the lamp and door, then send the message from the character. Test that the lamp toggles and the door opens from the same interface call.
 
-Tags: `Development benchmark` · `Bug fixing` · `Iterative improvement` · `Full release pending`. Source reviewed: 2026-10-18. Further reading: [Repository and release status](https://github.com/Kwen-Chen/GameXpert-Bench)
+Tags: `Unreal Engine` · `Blueprint Interfaces` · `Actor communication` · `Interaction`. Source reviewed: 2026-12-03.
 
-**[GameEngineBench](https://arxiv.org/abs/2607.03525)**
+**[Roblox Studio · Greybox Island Jump](https://create.roblox.com/docs/tutorials/curriculums/core/building/greybox-a-playable-area)**
 
-Paper v2 describes 110 scoped C++ tasks from nine Unreal projects. Agents receive a buildable start, allowed files, and behavioral requirements. After compilation and Play-in-Editor listen-server tests, an LLM judge reviews the specification, test evidence, edits, and reference solution to determine success. The paper-linked repository could not be retrieved during review, so runnable-code availability remains unverified. The scope is local C++ implementation, not complete 3D game generation.
+Anchor the platforms, align their bases and cut a tunnel through one stack. In a playtest, enable UseJumpPower on the avatar’s Humanoid and raise JumpPower in steps of 30 to see which landings each upgrade unlocks. This chapter simulates the upgrades by hand. The next chapter adds the coin and jump scripts.
 
-Tags: `Development benchmark` · `Unreal Engine` · `C++` · `Behavior tests`. Source reviewed: 2026-10-18. Further reading: [Paper-linked repository (availability unverified)](https://github.com/Nitrode-Research/GameEngineBench) · [Versioned evaluation protocol](https://arxiv.org/html/2607.03525v2)
+Tags: `Roblox Studio` · `Level blockout` · `Jump progression`. Source reviewed: 2026-12-03. Further reading: [Island Jump sample level](https://www.roblox.com/games/14239096301/Island-Jump-Building)
 
-</details>
+**[Defold · Magic Link Puzzle](https://defold.com/tutorials/magic-link/)**
 
-### Documentation
+Start with an empty Defold project or open the finished game to inspect the board script. Connect blocks of one color and release them. When all the magic blocks touch through their sides, the completion dialog opens. Continue to a new board with one more magic block, or change the difficulty rule and compare two rounds.
 
-| Resource | Purpose and scope | Collection | Stages |
-| --- | --- | --- | --- |
-| [Unreal Engine · Gauntlet](https://dev.epicgames.com/documentation/unreal-engine/gauntlet-automation-framework-overview-in-unreal-engine?lang=en-US) | Orchestrates game test sessions with multiple processes, roles, devices, and collected logs. | Guides & examples | Testing / Shipping |
-| [Xbox Accessibility Guidelines](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines) | Game-specific accessibility guidance for designers, developers and test teams. | Guides & examples | Planning / Testing |
+Tags: `Defold` · `Lua` · `Puzzle progression` · `Grid puzzles`. Source reviewed: 2026-12-03. Further reading: [Project source](https://github.com/defold/defold-examples/tree/master/magic-link)
 
-<details>
-<summary>Inputs, outputs, limitations, and further reading</summary>
+**[GDevelop · Dialogue Trees with Yarn](https://wiki.gdevelop.io/gdevelop5/all-features/dialogue-tree/)**
 
-**[Unreal Engine · Gauntlet](https://dev.epicgames.com/documentation/unreal-engine/gauntlet-automation-framework-overview-in-unreal-engine?lang=en-US)**
+Open the platformer example and follow its event sheet from loading the Yarn JSON to displaying dialogue and offering choices. Add a variable when the player examines an item, then use it to change the NPC’s next line. Preview the scene twice, visiting the item before and after the NPC. The example uses GDevelop 5’s Dialogue Tree extension.
 
-Gauntlet consumes prepared cooked builds and launches configured game roles through AutomationTool. Game-specific test nodes define assertions and terminal outcomes; launching a client and server alone does not establish scenario success. Build production, device availability, process cleanup, and parallel-session port allocation remain separate responsibilities.
+Tags: `GDevelop` · `Yarn` · `Branching dialogue` · `Visual scripting`. Source reviewed: 2026-12-03. Further reading: [Playable dialogue example](https://gdevelop.io/game-example/free/dialogue-tree-with-yarn) · [Open the editable project](https://editor.gdevelop.io/?create-from-example=dialogue-tree-with-yarn)
 
-Tags: `Unreal Engine` · `AutomationTool` · `Multi-process testing` · `Cooked builds`. Source reviewed: 2026-10-18.
+**[Godot · Build a 3D Navigation Scene](https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_introduction_3d.html)**
 
-**[Xbox Accessibility Guidelines](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines)**
+Build the example floor under a NavigationRegion3D, bake its mesh, and add a NavigationAgent3D to a CharacterBody3D. Use the supplied GDScript or C# movement code and set the target after the navigation map has synchronized. Move the target and run the scene again to check the route.
 
-The guidelines cover accessible game experiences and provide criteria for review. They are best-practice guidance, not a legal compliance checklist or certification. Automated scans alone cannot replace manual assessment and testing with disabled players.
+Tags: `Godot` · `Navigation mesh` · `Level design`. Source reviewed: 2026-12-03. Further reading: [Navigation mesh baking](https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html)
 
-Tags: `Accessibility` · `QA` · `Guidelines`. Source reviewed: 2026-10-18.
+**[Unreal Engine · Blueprint Coin Pickup and Counter](https://dev.epicgames.com/documentation/en-us/unreal-engine/module-3-create-a-coin-pickup-with-modeling-tools-and-blueprints)**
 
-</details>
+This third module in Epic’s introductory Blueprint course builds on the preceding player and level setup. Create the pickup mesh and material, then follow the two counter lessons to connect it to the player Blueprint. Place several coins, play the level, and check that collecting each one increments the display.
 
-### Tool
+Tags: `Unreal Engine` · `Blueprints` · `Collectibles` · `HUD`. Source reviewed: 2026-12-03.
 
-| Resource | Purpose and scope | Collection | Stages |
-| --- | --- | --- | --- |
-| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Microsoft's browser automation MCP server for exposing page structure, interactions, and browser feedback to agents. | Tools & platforms | Testing / Shipping |
-| [Regression Games](https://github.com/Regression-Games/RGUnityBots) | Provides a public Unity SDK for gameplay recording, input replay, and regression-test reference workflows. | Tools & platforms | Testing / Shipping |
-| [modl.ai](https://modl.ai/) | Uses visual agents and natural-language tasks to test uploaded game builds. | Tools & platforms | Testing / Shipping |
-| [Playwright Test](https://playwright.dev/docs/test-snapshots) | Browser testing with DOM actions, assertions and screenshot comparisons. | Tools & platforms | Coding / Testing |
-| [Unreal Insights](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine) | Epic's Unreal Engine trace capture and analysis suite for investigating frame time, memory, networking and asset loading. | Tools & platforms | Coding / Testing / Shipping |
-| [RenderDoc](https://renderdoc.org/) | Capture and inspect a frame of a game you develop to diagnose incorrect rendering. | Tools & platforms | Testing |
-| [Google Cloud Device Run](https://docs.cloud.google.com/developer-device-platform/device-run) | Run prepared Android and iOS tests across Google Cloud’s hosted device configurations. | Tools & platforms | Testing |
+**[Phaser 3 · Build a Star-Collecting Platformer](https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game)**
 
-<details>
-<summary>Inputs, outputs, limitations, and further reading</summary>
+Serve the downloaded tutorial files locally and work through the JavaScript examples in order. Give the player a physics body, add collisions with platforms, and count stars through an overlap callback. Clear a batch of stars to see another bomb appear. The download contains a working file for each step and targets Phaser 3.
 
-**[Playwright MCP](https://github.com/microsoft/playwright-mcp)**
+Tags: `Phaser` · `JavaScript` · `Arcade physics` · `Platformer`. Source reviewed: 2026-12-03. Further reading: [Step-by-step project ZIP](https://cdn.phaser.io/tutorials/making-your-first-phaser-3-game/phaser3-tutorial-src.zip)
 
-Useful for browser game menus, HUDs, launch flows, keyboard input, and screenshots. The default interface uses accessibility trees; coordinate-based mouse tools require the optional vision capability. Neither interface automatically exposes internal Canvas or WebGL state, so game debug instrumentation may be needed. The checked README warns that the server is not a security boundary and documents browser_run_code_unsafe as arbitrary JavaScript execution in the Playwright server process. The separate Playwright CLI repository provides a CLI + Skills workflow.
+**[GameMaker · Build a First RPG](https://gamemaker.io/en/tutorials/how-to-make-an-rpg)**
 
-Tags: `Playwright` · `MCP` · `Browser testing` · `HUD` · `Canvas limitations`. Source reviewed: 2026-10-19. Further reading: [Pinned tools and security boundaries](https://github.com/microsoft/playwright-mcp/blob/b8b4183e099f136cbec0388a6088d4aa2f6b9685/README.md#security) · [Companion CLI + Skills](https://github.com/microsoft/playwright-cli)
+Start with player movement and enemies, then pick one of the two combat lessons. Later modules add character levels, stats and dialogue boxes. Open the project file for your chosen combat path and compare how a battle starts, when the player can act and how the game returns control.
 
-**[Regression Games](https://github.com/Regression-Games/RGUnityBots)**
+Tags: `GameMaker` · `RPG` · `Turn-based` · `Combat systems`. Source reviewed: 2026-12-03. Further reading: [Turn-based combat project](https://assets.gamemaker.io/Game_Maker_RPG_Turn_Based_Combat_0f1b4ca0d1.yyz)
 
-The public Unity SDK combines gameplay recording, state inspection, input playback, bot logic, and validation workflows. Its official first-test tutorial and Boss Room UI-testing project remain available in GitHub repositories. Treat this as a reference integration: the old documentation domain was unreachable during review, and current hosted-service availability and maintenance were not confirmed. SDK source is public; check compatibility and service requirements before adopting it.
+**[GameMaker · Build a Slot Inventory in GML](https://gamemaker.io/en/tutorials/coffee-break-tutorials-simple-inventory-gml)**
 
-Tags: `Unity` · `Automated playtesting` · `Input replay` · `Regression testing` · `Reference integration`. Source reviewed: 2026-10-18. Further reading: [Unity SDK](https://github.com/Regression-Games/RGUnityBots) · [Boss Room UI-testing sample](https://github.com/Regression-Games/UITest-BossRoom) · [First-test tutorial repository fallback](https://github.com/Regression-Games/RegressionDocs/blob/main/docs/getting-started/creating-your-first-automated-test.mdx)
+Open the supplied GameMaker Studio 2 starter project. Use arrays and macros to represent item types and amounts, then draw the stack count for each occupied slot. Pick up two matching items and drop one to check that the quantity changes correctly. This version of the lesson uses GML code.
 
-- **Demo · examples:** [Runnable Boss Room sample](https://github.com/Regression-Games/UITest-BossRoom). A complete Unity sample project with UI tests; download and open locally rather than playing in a browser.
-- **Source · sdk:** [Unity testing SDK source](https://github.com/Regression-Games/RGUnityBots). Public client SDK source; it does not contain the complete hosted dashboard backend.
-- **Tutorial · tutorial:** [Your first automated test](https://github.com/Regression-Games/RegressionDocs/blob/main/docs/getting-started/creating-your-first-automated-test.mdx). Official first-test walkthrough preserved in the documentation repository. The former live documentation domain was unreachable during review.
+Tags: `GameMaker` · `GML` · `Inventory`. Source reviewed: 2026-12-03. Further reading: [Inventory starter project](https://assets.gamemaker.io/legacy-tech-blog/SimpleInventory/SimpleInventoryGML.yyz)
 
-**[modl.ai](https://modl.ai/)**
+**[GDevelop · Add a Two-Player Lobby](https://wiki.gdevelop.io/gdevelop5/all-features/multiplayer/)**
 
-The current commercial service observes screens and sends simulated inputs without requiring an engine SDK. Teams upload a build, describe test tasks, and review captured sessions and bug reports. Its stated coverage includes Android and desktop; timing-critical gameplay remains limited. The vendor also describes game-specific model training using test-run data; SDK-free does not mean no game-specific preparation. The current product differs from older SDK-based documentation. Public self-service gameplay, complete product source, and an independent hands-on tutorial were not verified.
+Open the game lobbies from a menu event. When the lobby starts, give each player ownership of their character and apply the Multiplayer behavior to synchronize it. Join the same preview lobby from two clients and compare their movement. Preview and published games have separate lobbies, and players sign in to join.
 
-Tags: `Automated playtesting` · `Visual agents` · `Commercial service` · `Game QA`. Source reviewed: 2026-10-18. Further reading: [Request a product demonstration](https://modl.ai/contact)
-
-- **Demo · service:** [Book a product demo](https://modl.ai/contact). Commercial demonstration by arrangement; this is not a public playable game or instant sandbox.
-- **Source · unavailable:** Full product source unavailable. No complete source release for the current hosted testing product was verified; older public samples are not its backend.
-- **Tutorial · service:** [Workflow overview](https://modl.ai/). Official upload, task-definition, and reporting overview; detailed onboarding is provided through the service.
-
-**[Playwright Test](https://playwright.dev/docs/test-snapshots)**
-
-Screenshot assertions wait for two matching captures before comparison, but stable pixels do not prove application readiness. Record browser, fonts, viewport and capture options: animation disabling, masks and styles can alter evidence. DOM access is a different observation surface from screenshot-only control or Playwright MCP.
-
-Tags: `Browser testing` · `Visual regression` · `DOM`. Source reviewed: 2026-10-18. Further reading: [Actionability](https://playwright.dev/docs/actionability) · [Screenshot assertion API](https://playwright.dev/docs/api/class-pageassertions)
-
-**[Unreal Insights](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine)**
-
-Record a representative game or editor session, preserve its .utrace file with the engine version, build configuration and enabled trace channels, then inspect the relevant timing, memory or loading tracks. The reviewed Epic documentation is labeled Unreal Engine 5.9. Insights ships with binary engine installations or can be built as the UnrealInsights target. Tracing setup and available workflows depend on the engine build and operating system. Engine use and source access follow the Unreal Engine EULA, not a permissive open-source license. A trace identifies measured work in that session. Compare equivalent workloads and hardware before treating a timing change as a regression.
-
-Tags: `Unreal Engine` · `Performance profiling` · `Trace capture` · `Memory` · `Asset loading`. Source reviewed: 2026-11-25. Further reading: [Epic testing and performance tool directory](https://dev.epicgames.com/documentation/en-us/unreal-engine/testing-and-optimizing-your-content) · [Unreal Engine license and source-access terms](https://www.unrealengine.com/eula/unreal)
-
-**[RenderDoc](https://renderdoc.org/)**
-
-Inspect draw calls, render targets, textures, and pipeline state in a frame capture. The project documents Vulkan, Direct3D 11 and 12, OpenGL, and OpenGL ES support across its supported targets. Match the graphics API and target to the capture workflow. Use a separate profiler when you need representative frame-time measurements.
-
-Tags: `Graphics debugging` · `Frame capture` · `Vulkan` · `Direct3D` · `OpenGL`. Source reviewed: 2026-11-26. Further reading: [RenderDoc source and supported graphics APIs](https://github.com/baldurk/renderdoc) · [RenderDoc releases](https://github.com/baldurk/renderdoc/releases)
-
-**[Google Cloud Device Run](https://docs.cloud.google.com/developer-device-platform/device-run)**
-
-The Developer Device Platform preview runs Android instrumentation tests or executables and iOS XCTest suites. Submit a compatible build and tests, then collect logs and reports from Cloud Storage. Game controls and pass criteria belong in the test suite. Google has announced the Firebase Test Lab shutdown for September 30, 2027 and provides migration instructions.
-
-Tags: `Android` · `iOS` · `Mobile` · `Device farm` · `CI` · `Firebase Test Lab`. Source reviewed: 2026-11-26. Further reading: [Developer Device Platform setup](https://docs.cloud.google.com/developer-device-platform/quickstart) · [Migrate from Firebase Test Lab](https://firebase.google.com/docs/test-lab/migrate)
+Tags: `GDevelop` · `Multiplayer` · `Lobby` · `Visual scripting`. Source reviewed: 2026-12-03.
 
 </details>
 
 <a id="publishing"></a>
 
 ## Publishing
+
+### Documentation
+
+| Resource | Purpose and scope | Collection | Stages |
+| --- | --- | --- | --- |
+| [Godot 4.7 · Host a Web export](https://docs.godotengine.org/en/4.7/tutorials/export/exporting_for_web.html) | Export a playable Web build and choose an approach that fits your host’s support for threading. | Guides & examples | Shipping |
+| [Steamworks · Prepare for Steam hardware review](https://partner.steamgames.com/doc/steamhardware/compat) | Review the Steam Deck and Steam Machine compatibility criteria before delivering a build. | Guides & examples | Shipping |
+| [Unreal Engine · Localize Game Text](https://dev.epicgames.com/documentation/unreal-engine/localization-tools-in-unreal-engine) | Take a game text string through Unreal’s gather, translate and compile cycle using the Localization Dashboard. | Guides & examples | Coding / Shipping |
+| [itch.io · Publish a Playable HTML5 Build](https://itch.io/docs/creators/html5) | Package a browser game so players can launch it inside an itch.io page and load all its assets. | Guides & examples | Shipping |
+| [Steamworks · Deliver a Build with SteamPipe](https://partner.steamgames.com/doc/sdk/uploading) | Map game files to Steam depots, preview the mappings and install an uploaded build from a private beta branch. | Guides & examples | Shipping |
+
+<details>
+<summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[Godot 4.7 · Host a Web export](https://docs.godotengine.org/en/4.7/tutorials/export/exporting_for_web.html)**
+
+Use the Compatibility renderer and the Web export preset, then serve the generated files over HTTP locally. Threaded exports require cross-origin isolation and a secure context in deployment. Check the export’s first load and audio behavior on the real host.
+
+Tags: `Godot 4.7` · `Browser games` · `Web export` · `Hosting`. Source reviewed: 2026-12-03.
+
+**[Steamworks · Prepare for Steam hardware review](https://partner.steamgames.com/doc/steamhardware/compat)**
+
+Use Valve's criteria to check controller input, text readability, launch behavior and platform compatibility. Review the result and any compatibility notes in Steamworks before accepting the public rating or requesting a re-review.
+
+Tags: `Steamworks` · `Steam Deck` · `Steam Machine` · `Controller support`. Source reviewed: 2026-12-03.
+
+**[Unreal Engine · Localize Game Text](https://dev.epicgames.com/documentation/unreal-engine/localization-tools-in-unreal-engine)**
+
+Add a target culture to the Game localization target and gather the project’s text. Export a PO file, translate a visible menu label, then import and compile it. Repeat after changing the source text and inspect which entries need review. Epic also documents the Translation Editor for editing entries inside Unreal.
+
+Tags: `Unreal Engine` · `Localization` · `PO files`. Source reviewed: 2026-12-03.
+
+**[itch.io · Publish a Playable HTML5 Build](https://itch.io/docs/creators/html5)**
+
+For a multi-file build, put index.html at the root of a ZIP and keep asset references relative. Upload it to an HTML project, configure the embedded viewport or fullscreen launcher, and play through the first scene on the project page. A self-contained HTML file can also be uploaded on its own.
+
+Tags: `itch.io` · `HTML5` · `Web publishing`. Source reviewed: 2026-12-03.
+
+**[Steamworks · Deliver a Build with SteamPipe](https://partner.steamgames.com/doc/sdk/uploading)**
+
+Start with the app and depot build-script examples in Valve’s guide. Set Preview to inspect the file list locally. A Steamworks partner with the application’s build permissions can then upload the real build and assign it to a private branch. Opt into that branch in the Steam client and check the installed files before a public release.
+
+Tags: `Steamworks` · `SteamPipe` · `Release branches` · `Desktop builds`. Source reviewed: 2026-12-03. Further reading: [Set up a Steam beta branch](https://partner.steamgames.com/doc/store/application/branches)
+
+</details>
+
+### Tutorial
+
+| Resource | Purpose and scope | Collection | Stages |
+| --- | --- | --- | --- |
+| [Unity 6.6 · Deploy a compressed Web build](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/webgl/building-distribution/deploying) | Serve a gzip or Brotli build with the headers required for fast startup in the browser. | Guides & examples | Shipping |
+| [Unity 6.6 · Build and sign an iOS player](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/iphone/ios-building-and-delivering/build-process) | Generate the Xcode project from Unity and run a signed build on an Apple device. | Guides & examples | Shipping |
+| [Unreal 5.9 · Package a desktop game](https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project) | Cook project assets, select the default map and package a standalone build for desktop. | Guides & examples | Shipping |
+| [Ren’Py · Package a visual novel for desktop](https://www.renpy.org/doc/html/build.html) | Generate desktop download packages and control which project files the launcher includes. | Guides & examples | Shipping |
+| [GameCI · Produce Unity build artifacts](https://game.ci/docs/github/builder/) | Turn a Unity repository into a repeatable build that publishes a downloadable artifact. | Guides & examples | Coding / Shipping |
+| [Steamworks · Release a Steam Playtest](https://partner.steamgames.com/doc/features/playtest) | Set up a playtest app, deliver its build and control when players can join. | Guides & examples | Shipping |
+| [TestFlight · Share a beta with an external group](https://developer.apple.com/help/app-store-connect/test-a-beta-version/invite-external-testers) | Create a tester group in App Store Connect, attach a build and share the approved beta. | Guides & examples | Shipping |
+| [Google Play · Deliver a build to a test track](https://support.google.com/googleplay/android-developer/answer/9845334?hl=en) | Upload an Android App Bundle and choose a test track for the audience you want. | Guides & examples | Shipping |
+| [CrazyGames · Preview a build and enter Basic Launch](https://docs.crazygames.com/#launching-on-crazygames) | Preview a Web build in its publishing environment and prepare the first submission. | Guides & examples | Shipping |
+| [Poki · Upload a prototype and prepare for release](https://developers.poki.com/guide/adding-your-game) | Upload a Web prototype, preview the submission requirements and follow the platform’s review stages. | Guides & examples | Shipping |
+| [Roblox · Publish a start place and choose its audience](https://create.roblox.com/docs/production/publishing/publish-games-and-places) | Publish a project from Studio, then set who can access its start place. | Guides & examples | Shipping |
+| [Ren’Py · Translate dialogue, menus and fonts](https://www.renpy.org/doc/html/translation.html) | Generate translation files and test a language switch with localized text and assets. | Guides & examples | Assets / Shipping |
+| [Cocos Creator · Build a WeChat Mini Game](https://docs.cocos.com/creator/3.8/manual/en/editor/publish/publish-wechatgame.html) | Package a Cocos Creator 3.8 LTS scene as a WeChat Mini Game and open the build in WeChat DevTools for a preview. | Guides & examples | Shipping |
+| [Godot · Export an Android Game](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html) | Install a debug build on an Android device, then export a signed Android App Bundle for a Play submission. | Guides & examples | Shipping |
+
+<details>
+<summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[Unity 6.6 · Deploy a compressed Web build](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/webgl/building-distribution/deploying)**
+
+Choose a Web Player compression option and examine the resulting files. Use Unity’s server configuration samples to set matching Content-Encoding and WebAssembly response types, or enable the documented decompression fallback if your host cannot set those headers.
+
+Tags: `Unity 6.6` · `Web build` · `Brotli` · `Hosting`. Source reviewed: 2026-12-03. Further reading: [Server configuration samples](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/webgl/building-distribution/server-configuration-code-samples)
+
+**[Unity 6.6 · Build and sign an iOS player](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/iphone/ios-building-and-delivering/build-process)**
+
+Install the iOS build module, select an iOS build profile and generate the project. Configure the bundle identifier and signing team in the supported Unity/Xcode workflow, then confirm a device can install and launch the app before submitting a build.
+
+Tags: `Unity 6.6` · `iOS` · `Xcode` · `Code signing`. Source reviewed: 2026-12-03. Further reading: [iOS environment setup](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/iphone/getting-started/ios-environment-setup)
+
+**[Unreal 5.9 · Package a desktop game](https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project)**
+
+Follow the packaging tutorial for a supported desktop target. Set the Game Default Map, compare Development and Shipping configurations and launch the staged executable. Check that the built game opens the intended scene and includes the player-facing exit control.
+
+Tags: `Unreal Engine 5.9` · `Cooking` · `Shipping build` · `Desktop`. Source reviewed: 2026-12-03.
+
+**[Ren’Py · Package a visual novel for desktop](https://www.renpy.org/doc/html/build.html)**
+
+Use Build Distributions in the launcher and compare platform-specific downloads with the package designed for store delivery. Check file classification rules, use archives for assets where appropriate and launch the resulting package on its target platform.
+
+Tags: `Ren’Py 8.6` · `Visual novels` · `Packaging` · `Desktop`. Source reviewed: 2026-12-03.
+
+**[GameCI · Produce Unity build artifacts](https://game.ci/docs/github/builder/)**
+
+Start from GameCI’s builder workflow. Choose the Unity version and target platform, configure the licensed build environment, and retain the build output with an artifact upload step. Open the first successful workflow run and download its package.
+
+Tags: `GameCI` · `Unity` · `GitHub Actions` · `Build automation`. Source reviewed: 2026-12-03. Further reading: [Unity Builder source](https://github.com/game-ci/unity-builder)
+
+**[Steamworks · Release a Steam Playtest](https://partner.steamgames.com/doc/features/playtest)**
+
+Create the Playtest app associated with the main game, set up its build and store requirements, and decide between limited and open signups. Review the controls to grant more access or stop the playtest while retaining the main game's store page.
+
+Tags: `Steamworks` · `Playtest` · `PC distribution` · `Beta builds`. Source reviewed: 2026-12-03. Further reading: [Steam build and branch guide](https://partner.steamgames.com/doc/sdk/uploading)
+
+**[TestFlight · Share a beta with an external group](https://developer.apple.com/help/app-store-connect/test-a-beta-version/invite-external-testers)**
+
+Add the build and beta details to an external group, then follow the first-build TestFlight review flow. After approval, distribute through email invites or a public link and check that testers can install the intended build.
+
+Tags: `Apple` · `App Store Connect` · `TestFlight` · `Mobile distribution`. Source reviewed: 2026-12-03. Further reading: [TestFlight overview](https://developer.apple.com/testflight/)
+
+**[Google Play · Deliver a build to a test track](https://support.google.com/googleplay/android-developer/answer/9845334?hl=en)**
+
+Compare internal, closed and open tracks. For a small first group, create an internal release, assign testers and share the opt-in address. Use the Console to confirm the track and latest version available to the group.
+
+Tags: `Google Play` · `Android App Bundle` · `Release tracks` · `Mobile distribution`. Source reviewed: 2026-12-03.
+
+**[CrazyGames · Preview a build and enter Basic Launch](https://docs.crazygames.com/#launching-on-crazygames)**
+
+Open the developer preview, check desktop and mobile behavior, and prepare the description, controls and covers needed for submission. The official guide explains the Basic Launch and Full Launch stages and what developers submit at each step.
+
+Tags: `CrazyGames` · `Browser games` · `Store submission` · `Preview build`. Source reviewed: 2026-12-03. Further reading: [Game submission requirements](https://docs.crazygames.com/requirements/intro/)
+
+**[Poki · Upload a prototype and prepare for release](https://developers.poki.com/guide/adding-your-game)**
+
+Prepare a build for desktop, tablet and mobile. Follow the publisher’s upload instructions and use their Inspector before requesting the first round of player feedback. Review the stages that precede the request for global release.
+
+Tags: `Poki` · `Browser games` · `Prototype distribution` · `Store submission`. Source reviewed: 2026-12-03. Further reading: [Path from playtesting to review](https://developers.poki.com/guide/how-testing-works)
+
+**[Roblox · Publish a start place and choose its audience](https://create.roblox.com/docs/production/publishing/publish-games-and-places)**
+
+Follow the Creator Hub walkthrough to save the first place to the cloud and configure its audience. Use the publisher’s current documentation to distinguish an editor-only game, limited playtester access and a public release. Verify that permissions match the intended audience.
+
+Tags: `Roblox Studio` · `Places` · `Audience controls` · `Store submission`. Source reviewed: 2026-12-03. Further reading: [Configure games and places](https://create.roblox.com/docs/projects/configure-games)
+
+**[Ren’Py · Translate dialogue, menus and fonts](https://www.renpy.org/doc/html/translation.html)**
+
+In the Ren’Py launcher, generate one language’s files and inspect the blocks for dialogue and interface strings. Add a translated line and a locale-specific font or image, then switch language in-game and check that both the text and layout render as expected.
+
+Tags: `Ren’Py 8.6` · `Localization` · `Visual novels` · `Fonts`. Source reviewed: 2026-12-03.
+
+**[Cocos Creator · Build a WeChat Mini Game](https://docs.cocos.com/creator/3.8/manual/en/editor/publish/publish-wechatgame.html)**
+
+Use your own scene or start with the Hello World cube. Set the path to WeChat DevTools in Creator, select the WeChat Game build target and enter the mini game’s AppID. After building, check that project.config.json contains that AppID and game.json contains the selected orientation. Run the preview in DevTools. Public release goes through WeChat’s submission and review process.
+
+Tags: `Cocos Creator` · `WeChat Mini Games` · `Build configuration` · `WeChat DevTools`. Source reviewed: 2026-12-03. Further reading: [Hello World starter scene](https://docs.cocos.com/creator/3.8/manual/en/getting-started/helloworld/) · [Chinese build guide](https://docs.cocos.com/creator/3.8/manual/zh/editor/publish/publish-wechatgame.html)
+
+**[Godot · Export an Android Game](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html)**
+
+Configure the Android tools and an export preset for the project. Use an APK for the device check. For an AAB, install the Gradle build template, select the release keystore, and clear Export With Debug. The guide covers the build and signing steps. The store submission happens in Play Console.
+
+Tags: `Godot` · `Android` · `Release signing`. Source reviewed: 2026-12-03. Further reading: [Android Gradle build setup](https://docs.godotengine.org/en/stable/tutorials/export/android_gradle_build.html)
+
+</details>
 
 ### Publishing platform
 
@@ -1335,180 +3059,6 @@ Tags: `iOS` · `macOS` · `TestFlight` · `Publishing` · `Mobile games`. Source
 Prepare a desktop, mobile, and tablet web build. Use the Poki Inspector to check SDK integration and technical requirements before requesting a playtest. The initial moderation checkpoint precedes playtesting, and public release depends on Poki’s QA requirements and selection.
 
 Tags: `Browser games` · `HTML5` · `Publishing` · `Poki SDK` · `Playtesting`. Source reviewed: 2026-11-26. Further reading: [Submit a web game to Poki](https://developers.poki.com/guide/adding-your-game) · [Poki technical and quality requirements](https://developers.poki.com/guide/requirements-quality)
-
-</details>
-
-<a id="world"></a>
-
-## World models
-
-### Framework
-
-| Resource | Purpose and scope | Collection | Stages |
-| --- | --- | --- | --- |
-| [StreamRender-H3](https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/) · 2026 | A code engine maintains the world while streaming diffusion renders its semantic maps. | Research & benchmarks | Coding / Scenes / World models |
-| [Oasis: A Universe in a Transformer](https://oasis-model.github.io/) · 2024 | A neural game research release that predicts Minecraft-style frames from prior frames and actions. | Research & benchmarks | Coding / World models |
-
-<details>
-<summary>Inputs, outputs, limitations, and further reading</summary>
-
-**[StreamRender-H3](https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/)**
-
-NVIDIA Sol-Engine's Interactive Coding Worlds system uses a three.js racing game. The engine handles map, physics, collision, and input, while a two-step streaming MiniMax-H3 model renders semantic video conditioned on a first frame and prompt. Reported training and tests cover that one game and third-person view. Semantic colors identify classes rather than individual objects. Diffusion-render timings use eight GB200 GPUs; the causal decoder is measured separately on one GB200. Independent stage timings do not establish end-to-end input-to-display latency. Runtime source and a weight bundle are public, with component-specific terms.
-
-Tags: `hybrid-renderer` · `executable-state` · `streaming` · `three.js` · `MiniMax-H3` · `NVIDIA`. Source reviewed: 2026-10-19. Further reading: [Sol-Engine](https://nvlabs.github.io/Sana/Sol-Engine/) · [Agent workflow](https://nvlabs.github.io/Sana/Sol-Engine/docs/agent-workflow/) · [Pinned runtime source](https://github.com/NVlabs/Sana/tree/0527465fdcbbf27180a76419a4e73643aa1aac73/models/streamrender_h3) · [Weights and component licenses](https://huggingface.co/Efficient-Large-Model/StreamRender-H3)
-
-**[Oasis: A Universe in a Transformer](https://oasis-model.github.io/)**
-
-Oasis by Decart and Etched uses a Transformer autoencoder and latent diffusion. Its MIT-licensed inference code and 500M checkpoint are a downsized release, separate from the larger hosted demo. Hugging Face currently gates weight downloads behind agreement to share contact information. The public script generates video from an initial frame and action sequence; it does not establish a complete live game interface or training pipeline. The authors identify limits in long-term memory, precise inventory control, generalization, and object consistency.
-
-Tags: `neural-simulator` · `interactive-video` · `transformer` · `Minecraft` · `released-code`. Source reviewed: 2026-10-19. Further reading: [Inference code](https://github.com/etched-ai/open-oasis) · [500M weights, license and access](https://huggingface.co/Etched/oasis-500m)
-
-</details>
-
-### Paper
-
-| Resource | Purpose and scope | Collection | Stages |
-| --- | --- | --- | --- |
-| [SolarRenderer](https://enderfga.cn/SolarRenderer/) · 2026 | Turns engine- or agent-generated structure videos into styled final visuals. | Research & benchmarks | Coding / Scenes / World models |
-| [Code World Model: Coding Agent as World Brain](https://arxiv.org/abs/2608.25927) · 2026 | A coding agent writes executable rules and persistent state to drive a video world. | Research & benchmarks | Planning / Coding / World models |
-| [Programmable World Model](https://arxiv.org/abs/2609.10540) · 2026 | Explicit global state and programmable rules preserve entities outside the camera view. | Research & benchmarks | Coding / Testing / World models |
-| [CoDeR — Code Plans, Diffusion Renders](https://arxiv.org/abs/2609.26458) · 2026 | Collaborating agents build executable worlds, with diffusion models rendering observations. | Research & benchmarks | Planning / Coding / World models |
-| [Magpie: Real-Time World Renderer for Interactive Games](https://arxiv.org/abs/2608.27168) · 2026 | A game engine runs gameplay while a separate Render Server generates final visuals. | Research & benchmarks | Coding / Scenes / World models |
-| [SolarWM](https://arxiv.org/abs/2609.02886) · 2026 | An interactive video world model framework for open data, training, and long-horizon inference. | Research & benchmarks | Coding / Scenes / World models |
-| [WorldCoder](https://arxiv.org/abs/2402.12275) · 2024 | Induces Python world models from environment interactions, then plans within them. | Research & benchmarks | Planning / Coding / World models |
-| [GIF-MCTS / Code World Models Benchmark](https://arxiv.org/abs/2405.15383) · 2024 | Synthesizes runnable environment models through generate, improve, and fix tree search. | Research & benchmarks | Planning / Coding / Testing / World models |
-| [Code World Models for General Game Playing](https://arxiv.org/abs/2510.04542) · 2025 | Compiles natural-language game rules into verifiable simulators for MCTS planning. | Research & benchmarks | Planning / Coding / Testing / World models |
-| [PoE-World](https://arxiv.org/abs/2505.10819) · 2025 | Combines small programmatic experts to model stochastic world dynamics. | Research & benchmarks | Planning / Coding / World models |
-| [FactorSim](https://arxiv.org/abs/2409.17652) · 2024 | Generates simulation and task code from language using factorized state representations. | Research & benchmarks | Planning / Coding / Testing / World models |
-| [Genie: Generative Interactive Environments](https://arxiv.org/abs/2402.15391) · 2024 | Learns latent-action-controlled 2D worlds from videos without action labels. | Research & benchmarks | World models |
-| [GameNGen — Diffusion Models Are Real-Time Game Engines](https://arxiv.org/abs/2408.14837) · 2024 | Trains an interactive diffusion simulator from DOOM gameplay trajectories. | Research & benchmarks | Testing / World models |
-| [DIAMOND — Diffusion for World Modeling](https://arxiv.org/abs/2405.12399) · 2024 | Trains reinforcement learning agents inside diffusion world models that preserve visual detail. | Research & benchmarks | Testing / World models |
-| [GameFactory](https://arxiv.org/abs/2501.08325) · 2025 | Combines open-domain video generation with keyboard and mouse action control. | Research & benchmarks | World models |
-
-<details>
-<summary>Inputs, outputs, limitations, and further reading</summary>
-
-**[SolarRenderer](https://enderfga.cn/SolarRenderer/)**
-
-Few-Step Generative Reference Rendering conditions MiniMax-H3 on semantic maps, grayboxes, skeletons, depth, and other structures, with an optional first frame and text. Control and four-step LoRAs include a block-causal variant. Code is Apache-2.0; weights use the geographically restricted MiniMax H3 Community License, and data has component-specific terms, including noncommercial and research-only portions. Upstream programs must maintain world state and rules. Four-step sampling alone does not establish real-time consumer-hardware interaction.
-
-Tags: `hybrid-renderer` · `structure-conditioning` · `streaming` · `MiniMax-H3` · `LoRA` · `released-code`. Source reviewed: 2026-10-18. Further reading: [Code](https://github.com/Enderfga/SolarRenderer) · [Paper PDF](https://enderfga.cn/data/solarrenderer.pdf) · [Weights](https://huggingface.co/Enderfga/SolarRenderer) · [Data and evaluation](https://huggingface.co/datasets/Enderfga/SolarRenderer-Data) · [Usage guide](https://github.com/Junchao-cs/SolarWM/blob/main/docs/solar_renderer.md)
-
-**[Code World Model: Coding Agent as World Brain](https://arxiv.org/abs/2608.25927)**
-
-Separates world evolution from visual generation. An agent maintains executable state, which is compiled into controls for a fine-tuned MiniMax-H3 renderer. The released inference interface uses an RGB first-frame anchor, per-frame depth and semantic-ID controls, and per-window prompts. Inference code, LoRAs, and examples are public, but the underlying game code that generates proxies cannot be redistributed. The complete agent-to-engine pipeline cannot be reproduced unchanged from those artifacts.
-
-Tags: `code-world-model` · `coding-agent` · `executable-state` · `hybrid-renderer` · `MiniMax-H3` · `partial-release`. Source reviewed: 2026-10-18. Further reading: [Project](https://buaacyw.github.io/cwm/) · [Inference code](https://github.com/buaacyw/code-world-model) · [Reproduction scope](https://github.com/buaacyw/code-world-model/blob/main/ENVIRONMENT.md)
-
-**[Programmable World Model](https://arxiv.org/abs/2609.10540)**
-
-An agent converts instructions into entity states and state-transition programs. A lightweight engine maintains global state, then compiles stateful 3D oriented bounding boxes and camera trajectories into video model controls. The paper introduces CombatStateBench to check entity counts and irreversible states. The public repository currently centers on project documentation, which does not establish that complete inference code and weights are available.
-
-Tags: `code-world-model` · `executable-state` · `hybrid-renderer` · `persistent-state` · `CombatStateBench`. Source reviewed: 2026-10-18. Further reading: [Project and release progress](https://github.com/AlayaLab/pwm)
-
-**[CoDeR — Code Plans, Diffusion Renders](https://arxiv.org/abs/2609.26458)**
-
-Code Plans, Diffusion Renders: Open-Ended Generative World Modeling uses five collaborating roles to turn concepts into rules, code, and observations, allowing entities to keep evolving outside the current view. The paper studies long-term memory, open-ended interaction, and multi-agent worlds. Its abstract says code and weights will be released; distinguish reported results from artifacts already available.
-
-Tags: `code-world-model` · `multi-agent` · `hybrid-renderer` · `persistent-state` · `research`. Source reviewed: 2026-10-18. Further reading: [Project](https://becauseimbatman0.github.io/CoDeR)
-
-**[Magpie: Real-Time World Renderer for Interactive Games](https://arxiv.org/abs/2608.27168)**
-
-Designers define scenes and rules in a conventional game engine. At runtime, the engine processes player actions and maintains state, while a rendering service transforms engine-produced whitebox frames into final visuals. It demonstrates a division between generative rendering and reproducible gameplay, primarily reducing prototype dependence on complete art assets. The paper reports chunk-based interaction delay and remaining visual-consistency limitations; it does not establish a production-ready game renderer.
-
-Tags: `hybrid-renderer` · `executable-state` · `game-engine` · `render-server` · `research`. Source reviewed: 2026-10-19. Further reading: [Paper v1 latency and limitations](https://arxiv.org/html/2608.27168v1)
-
-**[SolarWM](https://arxiv.org/abs/2609.02886)**
-
-Unifies data, training, and inference interfaces for camera-controlled streaming video. The source matrix lists all three stages for Wan2.2-5B and MiniMax-H3, but later stages for Wan2.2-14B and LTX-2.5 remain forthcoming. Backbones require separate runtime environments. The main data release contains annotations and indexes; latent payloads are separate, and the full processed training-video corpus requires reconstruction or approved access. The main Hugging Face dataset and H3 model repositories also require agreement to share contact information. This infrastructure does not provide a code world with queryable entity state.
-
-Tags: `interactive-video` · `training-framework` · `camera-control` · `streaming` · `released-code`. Source reviewed: 2026-10-19. Further reading: [Code and documentation](https://github.com/Junchao-cs/SolarWM) · [Project](https://junchao-cs.github.io/SolarWM-Web/) · [Data access](https://huggingface.co/datasets/junchaoh-cs/SolarWM-Data) · [H3 weights and access](https://huggingface.co/junchaoh-cs/SolarWM-H3-33B)
-
-**[WorldCoder](https://arxiv.org/abs/2402.12275)**
-
-WorldCoder, a Model-Based LLM Agent represents knowledge of a world as executable Python programs. Interaction records constrain those programs, and planning searches for potential rewards. This NeurIPS 2024 work is primarily evaluated on gridworlds and task planning. It supports study of rule discovery and model repair rather than complete visual game generation.
-
-Tags: `code-world-model` · `program-synthesis` · `model-based-planning` · `gridworld` · `NeurIPS-2024`. Source reviewed: 2026-10-18.
-
-**[GIF-MCTS / Code World Models Benchmark](https://arxiv.org/abs/2405.15383)**
-
-Generating Code World Models with Large Language Models Guided by Monte Carlo Tree Search encodes transition, reward, and termination logic in Python. Trajectories and test feedback guide GIF-MCTS search. The paper also releases CWMB, covering 18 reinforcement learning environments, to evaluate model correctness and downstream planning. It is a foundational reading and evaluation reference for code world models.
-
-Tags: `code-world-model` · `program-synthesis` · `MCTS` · `benchmark` · `CWMB` · `NeurIPS-2024`. Source reviewed: 2026-10-18. Further reading: [Code and CWMB](https://github.com/nicoladainese96/code-world-models) · [Project](https://sites.google.com/view/code-world-models/home)
-
-**[Code World Models for General Game Playing](https://arxiv.org/abs/2510.04542)**
-
-Generates Python state-transition, legal-action, and termination functions from rules and game trajectories, plus heuristic value and hidden-state inference functions for planning. The paper evaluates 10 fully or partially observable games, including board and card games. Avoiding illegal actions depends on the synthesized rules being correct, so model validation remains necessary.
-
-Tags: `code-world-model` · `game-rules` · `MCTS` · `formal-simulator` · `imperfect-information`. Source reviewed: 2026-10-18.
-
-**[PoE-World](https://arxiv.org/abs/2505.10819)**
-
-Compositional World Modeling with Products of Programmatic Experts combines LLM-synthesized programs in an exponentially weighted product of experts, learning complex stochastic world models from few observations. The paper connects these models to planners in Pong and Montezuma's Revenge to demonstrate sample efficiency and generalization to new levels. This is programmatic dynamics modeling rather than an art generation tool.
-
-Tags: `code-world-model` · `program-synthesis` · `stochastic-dynamics` · `Atari` · `model-based-planning`. Source reviewed: 2026-10-18. Further reading: [Code](https://github.com/topwasu/poe-world) · [Project](https://topwasu.github.io/poe-world)
-
-**[FactorSim](https://arxiv.org/abs/2409.17652)**
-
-Generative Simulation via Factorized Representation uses a factorized POMDP representation to reduce context per generation step. It generates 2D game simulations for agent training. Its robotics experiments generate task code, including object states and reward structure, within the existing CLIPort framework. The game benchmark covers eight Pygame environments; 3D game generation is future work in the NeurIPS 2024 paper. Robotics experiments retain 3D relevance without establishing generation of a complete physics engine.
-
-Tags: `code-world-model` · `simulation-generation` · `POMDP` · `benchmark` · `NeurIPS-2024`. Source reviewed: 2026-10-19. Further reading: [Project](https://cs.stanford.edu/~sunfanyun/factorsim/) · [Paper v2 scope](https://arxiv.org/html/2409.17652v2)
-
-**[Genie: Generative Interactive Environments](https://arxiv.org/abs/2402.15391)**
-
-Combines a spatiotemporal video tokenizer, autoregressive dynamics, and a latent action model into generative interactive environments. Users can begin with an image or sketch and explore frame by frame. The ICML 2024 contribution centers on learning control without ground-truth action labels. Dynamics remain implicit in the model, without editable or queryable game rule programs.
-
-Tags: `interactive-video` · `latent-actions` · `neural-simulator` · `2D-platformer` · `ICML-2024`. Source reviewed: 2026-10-18.
-
-**[GameNGen — Diffusion Models Are Real-Time Game Engines](https://arxiv.org/abs/2408.14837)**
-
-A reinforcement learning agent first collects game trajectories. A diffusion model then predicts the next frame from visual history and actions, using conditioning noise augmentation to reduce autoregressive error. The paper demonstrates real-time DOOM simulation on a single TPU. This game-specific neural simulation does not automatically provide maintainable general game rules or an asset pipeline.
-
-Tags: `neural-simulator` · `interactive-video` · `diffusion` · `DOOM` · `ICLR-2025`. Source reviewed: 2026-10-18. Further reading: [Project](https://gamengen.github.io/)
-
-**[DIAMOND — Diffusion for World Modeling](https://arxiv.org/abs/2405.12399)**
-
-Visual Details Matter in Atari studies diffusion models as environment models in which agents learn from imagined trajectories, analyzing how visual detail affects policies. Alongside the Atari 100k evaluation, the paper trains a playable neural engine on prerecorded CS:GO gameplay. It is relevant to simulation, control, and accumulated prediction error.
-
-Tags: `neural-simulator` · `interactive-video` · `diffusion` · `Atari` · `reinforcement-learning` · `NeurIPS-2024`. Source reviewed: 2026-10-18. Further reading: [Code and playable models](https://diamond-wm.github.io/)
-
-**[GameFactory](https://arxiv.org/abs/2501.08325)**
-
-Creating New Games with Generative Interactive Videos proposes domain adapters and action-control modules for autoregressive game video. The public GF-Minecraft dataset includes action labels; the checked repository provides dataset documentation and detection/visualization utilities, without establishing a released training/inference pipeline or model weights. Visual generalization should be evaluated separately from rule correctness, item persistence, and exportable game projects.
-
-Tags: `interactive-video` · `neural-simulator` · `action-control` · `Minecraft` · `dataset` · `ICCV-2025`. Source reviewed: 2026-10-18. Further reading: [Dataset tools and documentation](https://github.com/KlingAIResearch/GameFactory) · [GF-Minecraft dataset](https://huggingface.co/datasets/KlingTeam/GameFactory-Dataset)
-
-</details>
-
-### Tool
-
-| Resource | Purpose and scope | Collection | Stages |
-| --- | --- | --- | --- |
-| [Tencent HY-World 2.0](https://github.com/Tencent-Hunyuan/HY-World-2.0) | Create navigable 3D scenes from text or images, or reconstruct scenes from photos and video. | Tools & platforms | Assets / Scenes / World models |
-| [Genie 3 / Project Genie](https://labs.google/fx/projectgenie) · 2025 | Generates interactive video worlds from prompts for real-time exploration. | Tools & platforms | Planning / World models |
-| [World Labs Atlas](https://worldlabs.ai/atlas) · 2026 | Generates and reconstructs explorable 3D environments, with tools for scene editing and splat-to-mesh conversion. | Tools & platforms | Assets / Scenes / World models |
-
-<details>
-<summary>Inputs, outputs, limitations, and further reading</summary>
-
-**[Tencent HY-World 2.0](https://github.com/Tencent-Hunyuan/HY-World-2.0)**
-
-The published pipeline produces editable meshes and Gaussian splats. World generation and reconstruction have separate workflows. The official world-generation guide recommends at least four GPUs and a separate vision-language model endpoint for trajectory planning. Import, optimize and test the resulting scene before using it as a game level. Tencent’s community license places regional limits on the model and its outputs, including exclusions for the EU, UK and South Korea.
-
-Tags: `Scene generation` · `3D reconstruction` · `Gaussian splats` · `3DGS` · `Meshes` · `World model`. Source reviewed: 2026-11-26. Further reading: [Project overview and scene examples](https://3d-models.hunyuan.tencent.com/world/) · [World generation workflow and GPU requirements](https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/main/hyworld2/worldgen/README.md) · [Community license and territorial limits](https://github.com/Tencent-Hunyuan/HY-World-2.0/blob/main/License.txt)
-
-**[Genie 3 / Project Genie](https://labs.google/fx/projectgenie)**
-
-Explore video-based generated worlds in Google Labs. Google’s help page says experience length depends on the model and experience. Eligible Ultra subscribers have access, and Pro subscribers can join a waitlist. Users must be 18 or older and daily limits apply. The product documents video downloads. Use it to study environment and camera ideas for your own game.
-
-Tags: `interactive-video` · `neural-simulator` · `text-to-world` · `Google-DeepMind` · `hosted`. Source reviewed: 2026-11-26. Further reading: [Original Genie 3 research demonstration](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) · [Project Genie access and limits](https://support.google.com/labs/answer/16875695?hl=en)
-
-**[World Labs Atlas](https://worldlabs.ai/atlas)**
-
-Atlas is the successor to World Labs Marble. Use Chisel for grayboxing, Viewfinder for reconstruction and camera paths, or the Atlas developer API for a scripted workflow. Use exported spatial assets as inputs to an engine pipeline and check scale, collisions and rendering performance in your game. World Labs has announced that Marble and its API will be discontinued on January 8, 2027.
-
-Tags: `scene-generation` · `explicit-3d` · `Gaussian-splatting` · `mesh-export` · `hosted` · `Marble`. Source reviewed: 2026-11-26. Further reading: [Atlas web app](https://atlas.worldlabs.ai/) · [Atlas API quickstart](https://docs.atlas.worldlabs.ai/quickstart) · [Legacy Marble announcement](https://www.worldlabs.ai/blog/marble-world-model)
 
 </details>
 

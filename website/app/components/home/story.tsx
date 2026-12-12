@@ -1,28 +1,25 @@
 import {
-  Fragment,
   useCallback,
   useEffect,
   useRef,
   useState,
   type CSSProperties,
-  type MouseEvent,
 } from "react";
-import { ArrowUpRight, Check, Code2, Terminal } from "lucide-react";
+import { useLocation } from "react-router";
+import {
+  ArrowUpRight,
+  Play,
+  Code2,
+  Terminal,
+  NotebookText,
+} from "lucide-react";
 import { Link, useSiteI18n } from "../../lib/i18n";
 import { publicAsset } from "../../lib/catalog";
 import { pillars, type Pillar } from "../../lib/pillars";
-import { REDUCED_MOTION, matches, watchMedia } from "../../lib/motion";
-import type { LearningMedia } from "../../../src/data/learningMedia";
-import type { MarqueeTool } from "./marquee";
+import { REDUCED_MOTION, matches } from "../../lib/motion";
+import type { HomeTool } from "./marquee";
 import { IdeaLoopCanvas } from "./idea-loop";
-
-/** Pinned chapters need motion, room and a pointer-sized screen; everything
- *  else reads as stacked chapters with their own picture. home.css lays the
- *  chapters out at their pinned height under the same query, so static HTML
- *  already has the height of the pinned story and hydration only pins the
- *  stage (no layout shift). Keep the two queries identical. */
-const LIVE_STORY =
-  "(prefers-reduced-motion: no-preference) and (min-width: 960px) and (min-height: 640px)";
+import { PixelIcon } from "./pixel-icon";
 
 type Chapter = {
   pillar: Pillar["id"];
@@ -32,22 +29,22 @@ type Chapter = {
 };
 const chapters: readonly Chapter[] = [
   {
-    pillar: "learn",
+    pillar: "games",
+    step: "Play",
+    title: "Study a working game.",
+    body: "Try a game, then follow its development notes and source code to see how the mechanics work.",
+  },
+  {
+    pillar: "research",
     step: "Idea",
-    title: "Find the smallest thing worth playing.",
-    body: "Choose a starting point, wire a small playable loop, and test a level with worked exercises and concrete checks.",
+    title: "Design a simple game loop.",
+    body: "Start with one room, one item and one exit. Explore how other projects handle navigation and rewards, then try a layout of your own.",
   },
   {
     pillar: "tools",
     step: "Build",
-    title: "Pick tools that actually ship games.",
-    body: "Coding agents, engines, MCP bridges and asset pipelines: curated, compared and linked to working code.",
-  },
-  {
-    pillar: "games",
-    step: "Play",
-    title: "Learn from games people finished.",
-    body: "Real, playable games, each with its build story and source. Play first, then read how it was made.",
+    title: "Choose your tools.",
+    body: "Pick a game engine, connect a coding agent, and bring art and sound into your project.",
   },
 ];
 const chapterId = (chapter: Chapter) => `story-${chapter.step.toLowerCase()}`;
@@ -110,7 +107,7 @@ function IdeaScene({ active }: { active: boolean }) {
   );
 }
 
-const AGENT_IDS = new Set(["claude-code", "codex", "gemini-cli"]);
+const AGENT_IDS = new Set(["claude-code", "codex", "antigravity"]);
 const ENGINE_IDS = new Set(["godot-engine", "unity-engine", "threejs"]);
 const ASSET_IDS = new Set(["blender", "meshy", "pixellab"]);
 
@@ -118,7 +115,7 @@ const ASSET_IDS = new Set(["blender", "meshy", "pixellab"]);
 const CHIP_LABELS: Record<string, string> = {
   "claude-code": "Claude Code",
   codex: "Codex",
-  "gemini-cli": "Gemini CLI",
+  antigravity: "Antigravity",
   "godot-engine": "Godot",
   "unity-engine": "Unity",
   threejs: "Three.js",
@@ -135,7 +132,7 @@ const MCP_CALLS = [
 
 const FRAME_BARS = [0.64, 0.72, 0.68, 0.78, 0.66, 0.7] as const;
 
-function BuildChip({ tool, index }: { tool: MarqueeTool; index: number }) {
+function BuildChip({ tool, index }: { tool: HomeTool; index: number }) {
   return (
     <span className="hm-build-chip" style={{ "--i": index } as CSSProperties}>
       <span className="hm-build-icon" data-background={tool.background}>
@@ -159,7 +156,7 @@ function BuildScene({
   tools,
   active,
 }: {
-  tools: readonly MarqueeTool[];
+  tools: readonly HomeTool[];
   active: boolean;
 }) {
   const { t } = useSiteI18n();
@@ -364,21 +361,16 @@ function BuildScene({
         data-hot={currentCall.stage === "output" || undefined}
       >
         <span className="hm-build-mark">
-          <svg viewBox="0 0 72 72" width="25" height="25">
-            <path
-              fill="#e53a32"
-              d="M31 3 48.3 13 35.5 20.4 31 17.8 13.5 27.9v20.2L31 58.2l17.5-10.1V43H31V30.5h30v23.9L31 71.7 1 54.4V20.3L31 3Z"
-            />
-            <path
-              fill="#9e1218"
-              d="m1 20.3 12.5 7.6v20.2L31 58.2v13.5L1 54.4V20.3Z"
-            />
-            <path fill="#e53a32" d="m61 1 8 4.6v9.2l-8 4.6-8-4.6V5.6L61 1Z" />
-          </svg>
+          <img
+            src={publicAsset("brand/gamemap-mark.svg")}
+            width="24"
+            height="24"
+            alt=""
+          />
         </span>
         <span className="hm-build-out-text">
           <b>{t("Your game")}</b>
-          <small>WEBGL2 · 60 FPS · 4.2 MB</small>
+          <small>WebGL</small>
         </span>
         <span className="hm-build-meter" aria-hidden="true">
           {FRAME_BARS.map((height, index) => (
@@ -397,124 +389,115 @@ function BuildScene({
   );
 }
 
-type StoryPlayCard = {
+type Study = {
+  id: string;
   title: string;
-  track: "2d" | "3d";
   engine: string;
-  media?: LearningMedia;
+  track: string;
+  focus: string;
+  prompt: string;
+  context: string;
+  controls: string;
+  image: string;
+  notes: string;
+  source: string;
+  url: string;
+  promptFile: boolean;
 };
 
-export type StoryPlay = StoryPlayCard & {
-  summary?: string;
-  companion?: StoryPlayCard;
-  secondary?: StoryPlayCard;
-};
-
-function PlayScene({ play }: { play: StoryPlay }) {
+function StudyNotes({ study }: { study: Study }) {
   const { t } = useSiteI18n();
   return (
-    <div className="hm-scene-canvas hm-play">
-      <div className="hm-play-stage">
-        {play.companion?.media && (
-          <div className="hm-play-back is-left">
-            <span className="hm-play-back-bar">
-              <i />
-              <span>{play.companion.title}</span>
-            </span>
-            <img
-              src={publicAsset(play.companion.media.src)}
-              alt=""
-              width={play.companion.media.width ?? 1280}
-              height={play.companion.media.height ?? 720}
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-        )}
-
-        {play.secondary?.media && (
-          <div className="hm-play-back is-right">
-            <span className="hm-play-back-bar">
-              <i />
-              <span>{play.secondary.title}</span>
-            </span>
-            <img
-              src={publicAsset(play.secondary.media.src)}
-              alt=""
-              width={play.secondary.media.width ?? 1280}
-              height={play.secondary.media.height ?? 720}
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-        )}
-
-        <div className="hm-play-screen">
-          <div className="hm-play-chrome">
-            <span className="hm-play-dots">
-              <i />
-              <i />
-              <i />
-            </span>
-            <span className="hm-play-engine">
-              {play.track.toUpperCase()} · {play.engine}
-            </span>
-            <span className="hm-play-status">
-              <i />
-              {t("Playable")}
-            </span>
-          </div>
-          <div className="hm-play-viewport">
-            {play.media && (
-              <img
-                src={publicAsset(play.media.src)}
-                alt=""
-                width={play.media.width ?? 1280}
-                height={play.media.height ?? 720}
-                loading="lazy"
-                decoding="async"
-              />
-            )}
-            <span className="hm-play-hud" aria-hidden="true">
-              60 FPS · WEBGL
-            </span>
-          </div>
-        </div>
-
-        <div className="hm-play-notes">
-          <div className="hm-play-notes-head">
-            <Code2 size={12} />
-            <span>{t("Build story")}</span>
-            <code>PROMPT.md</code>
-          </div>
-          {play.summary ? (
-            <p className="hm-play-summary">{play.summary}</p>
-          ) : null}
-          <div className="hm-play-checks">
-            <span>
-              <Check size={11} strokeWidth={2.4} />
-              {t("Playable")}
-            </span>
-            <span>
-              <Check size={11} strokeWidth={2.4} />
-              {t("Project source")}
-            </span>
-          </div>
-        </div>
+    <>
+      <div aria-live="polite" aria-atomic="true">
+        <p className="hm-focus">{t(study.focus)}</p>
+        <h3>{study.title}</h3>
+        <p className="hm-chapter-body">{t(study.prompt)}</p>
+        <p className="hm-creator-note">{t(study.context)}</p>
       </div>
+      <div className="hm-study-actions">
+        <a
+          className="button button-primary"
+          href={study.url}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <Play size={14} fill="currentColor" aria-hidden="true" />
+          {t("Play the game")}
+        </a>
+        <a href={study.source} target="_blank" rel="noopener noreferrer">
+          <Code2 size={17} aria-hidden="true" />
+          {t("Project source")}
+        </a>
+        <a href={study.notes} target="_blank" rel="noopener noreferrer">
+          <NotebookText size={16} aria-hidden="true" />
+          {t(study.promptFile ? "Creator prompt" : "Build log")}
+        </a>
+      </div>
+    </>
+  );
+}
 
-      <div className="hm-play-caption">
-        <span className="hm-play-caption-main">
-          <b>{play.title}</b>
-          <span>
-            {play.track.toUpperCase()} / {play.engine}
-          </span>
+function StudyViewer({
+  features,
+  selected,
+  onChange,
+}: {
+  features: Study[];
+  selected: number;
+  onChange: (index: number) => void;
+}) {
+  const { t } = useSiteI18n();
+  const item = features[selected];
+  return (
+    <div className="hm-study">
+      <a
+        className="hm-study-preview"
+        aria-label={t("Play {title}", { title: item.title })}
+        href={item.url}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <img
+          key={item.id}
+          loading="lazy"
+          src={item.image}
+          alt=""
+          width="1280"
+          height="720"
+        />
+        <span>
+          {item.track.toUpperCase()} · {item.engine}
         </span>
-        <span className="hm-play-reel" aria-hidden="true">
-          <i className="is-on" />
-          <i />
-          <i />
-        </span>
+        <i aria-hidden="true">
+          <Play size={21} fill="currentColor" />
+        </i>
+      </a>
+      <p className="hm-control-tip">{t(item.controls)}</p>
+      <div
+        className="hm-study-choices"
+        role="group"
+        aria-label={t("Choose a game to study")}
+      >
+        {features.map((entry, index) => (
+          <button
+            type="button"
+            key={entry.id}
+            aria-pressed={selected === index}
+            aria-controls="story-play"
+            onClick={() => onChange(index)}
+            aria-label={entry.title}
+          >
+            <img
+              src={entry.image}
+              alt=""
+              width="128"
+              height="72"
+              loading="lazy"
+            />
+            <span>{entry.title.split(/[:：]/)[0]}</span>
+          </button>
+        ))}
       </div>
     </div>
   );
@@ -523,175 +506,106 @@ function PlayScene({ play }: { play: StoryPlay }) {
 export function HomeStory({
   counts,
   tools,
-  play,
+  features,
 }: {
   counts: Record<string, number>;
-  tools: readonly MarqueeTool[];
-  play: StoryPlay;
+  tools: readonly HomeTool[];
+  features: Study[];
 }) {
   const { t } = useSiteI18n();
-  const ref = useRef<HTMLElement>(null);
-  const [live, setLive] = useState(false);
+  const { hash } = useLocation();
   const [active, setActive] = useState(0);
-  // Scene transitions start a frame after the stage is pinned, so pinning it
-  // (on hydration or on resize) never cross-fades the other scenes in place.
-  const [settled, setSettled] = useState(false);
-
+  const [selected, setSelected] = useState(0);
   useEffect(() => {
-    const update = () => setLive(matches(LIVE_STORY));
-    update();
-    return watchMedia(LIVE_STORY, update);
-  }, []);
-  useEffect(() => {
-    setSettled(false);
-    if (!live) return;
-    let frame = requestAnimationFrame(() => {
-      frame = requestAnimationFrame(() => setSettled(true));
-    });
-    return () => cancelAnimationFrame(frame);
-  }, [live]);
-  useEffect(() => {
-    const section = ref.current;
-    if (!live || !section) return;
-    let frame = 0;
-    const sync = () => {
-      frame = 0;
-      const nodes = Array.from(
-        section.querySelectorAll<HTMLElement>("[data-chapter]"),
-      );
-      if (!nodes.length) return;
-      const mid = window.innerHeight * 0.5;
-      let best = 0;
-      let bestDistance = Infinity;
-      nodes.forEach((node, index) => {
-        const rect = node.getBoundingClientRect();
-        const distance = Math.abs(rect.top + rect.height * 0.5 - mid);
-        if (distance < bestDistance) {
-          bestDistance = distance;
-          best = index;
-        }
-      });
-      setActive((current) => (current === best ? current : best));
-    };
-    const schedule = () => {
-      if (!frame) frame = requestAnimationFrame(sync);
-    };
-    sync();
-    window.addEventListener("scroll", schedule, { passive: true });
-    window.addEventListener("resize", schedule, { passive: true });
-    return () => {
-      cancelAnimationFrame(frame);
-      window.removeEventListener("scroll", schedule);
-      window.removeEventListener("resize", schedule);
-    };
-  }, [live]);
-
-  const jumpToChapter = (
-    event: MouseEvent<HTMLAnchorElement>,
-    index: number,
-  ) => {
-    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)
-      return;
-    const target = document.getElementById(chapterId(chapters[index]));
-    if (!target) return;
-    event.preventDefault();
-    setActive(index);
-    target.focus({ preventScroll: true });
-    // Pointer navigation opens the mobile chapter on its picture; keyboard
-    // navigation goes straight to the text and continues through its links.
-    const scene = target.nextElementSibling;
-    const destination =
-      event.detail > 0 && matches("(max-width: 899px)") && scene
-        ? scene
-        : target;
-    destination.scrollIntoView({
-      behavior:
-        event.detail === 0 || matches(REDUCED_MOTION, true) ? "auto" : "smooth",
-      block: "start",
-    });
-  };
-
-  const scenes = [
-    <IdeaScene key="idea" active={!live || active === 0} />,
-    <BuildScene key="build" tools={tools} active={!live || active === 1} />,
-    <PlayScene key="play" play={play} />,
-  ];
-
+    const step = chapters.findIndex(
+      (chapter) => hash === "#" + chapterId(chapter),
+    );
+    if (step >= 0) {
+      setActive(step);
+      document
+        .getElementById("hm-story-title")
+        ?.scrollIntoView({ block: "start" });
+    }
+  }, [hash]);
+  const chapter = chapters[active];
+  const study = features[selected];
   return (
-    <section
-      ref={ref}
-      className="hm-story"
-      data-mode={live ? "live" : "stacked"}
-      data-settled={settled || undefined}
-      data-active={active}
-      aria-labelledby="hm-story-title"
-    >
-      <header className="hm-story-head">
+    <section className="hm-story" aria-labelledby="hm-story-title">
+      <header className="hm-section-head">
         <h2 id="hm-story-title" className="hm-title">
-          {t("From a spark")}
-          <br />
-          <em>{t("to something playable.")}</em>
+          <PixelIcon name="flag" />
+          {t("From playing to building")}
         </h2>
       </header>
       <div className="hm-story-grid">
-        <ol className="hm-story-rail" aria-label={t("Three moves")}>
-          {chapters.map((chapter, index) => (
-            <li key={chapter.step}>
-              <a
-                href={`#${chapterId(chapter)}`}
-                aria-current={live && active === index ? "step" : undefined}
-                onClick={(event) => jumpToChapter(event, index)}
+        <div className="hm-story-content">
+          <div
+            className="hm-story-rail"
+            role="group"
+            aria-label={t("From playing to building")}
+          >
+            {chapters.map((item, index) => (
+              <button
+                key={item.step}
+                type="button"
+                aria-pressed={index === active}
+                aria-controls={chapterId(item)}
+                onClick={() => setActive(index)}
               >
                 <span>0{index + 1}</span>
-                {t(chapter.step)}
-              </a>
-            </li>
-          ))}
-        </ol>
-        {chapters.map((chapter, index) => {
-          const pillar = pillars.find((item) => item.id === chapter.pillar)!;
-          return (
-            <Fragment key={chapter.step}>
+                {t(item.step)}
+              </button>
+            ))}
+          </div>
+          {chapters.map((item, index) => {
+            const pillar = pillars.find((p) => p.id === item.pillar)!;
+            return (
               <article
-                id={chapterId(chapter)}
+                key={item.step}
+                id={chapterId(item)}
+                hidden={index !== active}
                 className="hm-chapter"
-                tabIndex={-1}
-                aria-labelledby={`${chapterId(chapter)}-title`}
-                data-chapter={index}
-                data-on={active === index}
-                style={{ "--row": index + 1 } as CSSProperties}
               >
-                <p className="hm-chapter-step">
-                  <span>0{index + 1}</span>
-                  {t(chapter.step)}
-                  <span className="hm-chapter-pillar">{t(pillar.label)}</span>
-                </p>
-                <h3 id={`${chapterId(chapter)}-title`}>{t(chapter.title)}</h3>
-                <p className="hm-chapter-body">{t(chapter.body)}</p>
-                <ul className="hm-chapter-links">
-                  {pillar.links.map((link) => (
-                    <li key={link.path}>
-                      <Link to={link.path}>
-                        <span>{t(link.title)}</span>
-                        {counts[link.path] ? <b>{counts[link.path]}</b> : null}
-                        <ArrowUpRight size={15} aria-hidden="true" />
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
+                {item.pillar === "games" && study ? (
+                  <StudyNotes study={study} />
+                ) : (
+                  <>
+                    <h3>{t(item.title)}</h3>
+                    <p className="hm-chapter-body">{t(item.body)}</p>
+                    <ul className="hm-chapter-links">
+                      {pillar.links.map((link) => (
+                        <li key={link.path}>
+                          <Link to={link.path}>
+                            <span>{t(link.title)}</span>
+                            {counts[link.path] ? (
+                              <b>{counts[link.path]}</b>
+                            ) : null}
+                            <ArrowUpRight size={15} aria-hidden="true" />
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                )}
               </article>
-              <figure
-                className="hm-scene"
-                data-scene={chapter.pillar}
-                data-on={active === index}
-                aria-hidden="true"
-                style={{ "--row": index + 1 } as CSSProperties}
-              >
-                {scenes[index]}
-              </figure>
-            </Fragment>
-          );
-        })}
+            );
+          })}
+        </div>
+        <figure
+          className="hm-scene"
+          data-scene={chapter.pillar}
+          aria-hidden={chapter.pillar === "games" ? undefined : true}
+        >
+          {chapter.pillar === "research" && <IdeaScene active />}
+          {chapter.pillar === "tools" && <BuildScene tools={tools} active />}
+          {chapter.pillar === "games" && study && (
+            <StudyViewer
+              features={features}
+              selected={selected}
+              onChange={setSelected}
+            />
+          )}
+        </figure>
       </div>
     </section>
   );

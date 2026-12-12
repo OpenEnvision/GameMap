@@ -1,81 +1,289 @@
 # Resource logo sources
 
-If you are crediting a research demo, open the entry's evidence link for the authors and affiliations. Use the original mark link to identify the artwork on the page. The [SolarRenderer](#solarrenderer) shield came from the NUS School of Computing website, while the author page lists other affiliations as well. Take the author credit from the project page and the artwork credit from the image source.
+If you are crediting a research demo, open the entry's evidence link for the authors and affiliations. Use the original mark link to identify the artwork on the page. Take the author credit from the project page and the artwork credit from the image source.
 
-School and institute marks identify a verified author affiliation, not exclusive ownership or endorsement. For collaborative research, the notes below preserve the selection rationale and other affiliations. Official project marks identify their own projects; third-party engine tools do not inherit an engine logo. Independent projects without a publicly verifiable mark show the maintainer name only. No generated logo, generic icon, default identicon, or portrait is used as a substitute.
+School and institute marks identify a verified author affiliation, not exclusive ownership or endorsement. For collaborative research, the notes below preserve the selection rationale and other affiliations. Project marks identify publishers and maintainers. In the Engine & creation MCP servers directory, the product icon identifies the tool the server works with. Independent projects without a publicly verifiable mark show the maintainer name only. No generated logo, generic icon, default identicon, or portrait is used as a substitute.
 
-Original artwork is displayed with its aspect ratio and colors intact. Wide wordmarks receive more space. Nonvisual XML declarations and external DTD headers are removed from SVG files; artwork is unchanged. Files are served locally from <code>website/public/logos/</code> and do not require a remote image request. The identity registry records the original image URL, primary affiliation evidence, and a SHA-256 checksum. Legacy files under <code>website/public/icons/</code> are not used for resource identities; their accompanying licenses remain with those files.
+Original artwork is displayed with its aspect ratio and colors intact. Wide wordmarks receive more space. Nonvisual XML declarations and external DTD headers are removed from SVG files; artwork is unchanged. Files are served locally from <code>website/public/logos/</code> and do not require a remote image request. The identity registry records the original image URL, primary affiliation evidence, and a SHA-256 checksum. Engine icons are also bundled locally. The following product marks come from the engines’ own sites or documentation repositories. [Roblox Studio](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) · [Cocos Creator](https://docs.cocos.com/creator/3.8/manual/logo.png) · [Defold](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) · [GameMaker](https://gamemaker.io/next/images/icons/apple-touch-icon.png).
 
 | Resource | Verified identity | Role | Evidence | Original mark | Local file |
 | --- | --- | --- | --- | --- | --- |
+| GPT-6.2 Sol | OpenAI | brand | [Primary source](https://developers.openai.com/api/docs/models/gpt-6.2-sol) | [Original image](https://github.com/openai.png?size=256) | <code>logos/openai-cde5d42ad75d.png</code> |
+| Claude Sonnet 5.5 | Anthropic | brand | [Primary source](https://claude.com/) | [Original image](https://claude.com/icon.svg) | <code>logos/claude-b150888bc725.svg</code> |
+| Gemini 4 Neon | Google DeepMind | brand | [Primary source](https://gemini.google.com/app) | [Original image](https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png) | <code>logos/gemini-sparkle-5e7cfecaa53f.png</code> |
 | OpenAI Codex | OpenAI | brand | [Primary source](https://github.com/openai/codex) | [Original image](https://github.com/openai.png?size=256) | <code>logos/openai-cde5d42ad75d.png</code> |
 | Claude Code | Anthropic | brand | [Primary source](https://github.com/anthropics/claude-code) | [Original image](https://github.com/anthropics.png?size=256) | <code>logos/anthropic-71c4fa5d4a22.png</code> |
 | Gemini CLI | Google Gemini | brand | [Primary source](https://github.com/google-gemini/gemini-cli) | [Original image](https://github.com/google-gemini.png?size=256) | <code>logos/google-gemini-58e971a4ea5a.jpg</code> |
 | OpenCode | OpenCode / Anomaly | brand | [Primary source](https://github.com/anomalyco/opencode) | [Original image](https://raw.githubusercontent.com/anomalyco/opencode/dev/packages/console/app/src/asset/logo-ornate-light.svg) | <code>logos/opencode-anomaly-f26c1a011686.svg</code> |
 | Cline | Cline | brand | [Primary source](https://github.com/cline/cline) | [Original image](https://raw.githubusercontent.com/cline/cline/main/assets/icons/icon.png) | <code>logos/cline-ff8f84b407d2.png</code> |
 | Aider | Aider | brand | [Primary source](https://github.com/Aider-AI/aider) | [Original image](https://aider.chat/assets/logo.svg) | <code>logos/aider-8dd7bc13afeb.svg</code> |
+| Google Antigravity | Google | brand | [Primary source](https://antigravity.google/) | [Original image](https://antigravity.google/assets/image/antigravity-logo.png) | <code>logos/antigravity-193ba1805de1.png</code> |
+| Qoder | Qoder | brand | [Primary source](https://qoder.com/en) | [Original image](https://img.alicdn.com/imgextra/i3/O1CN01r1a1zKvnpOG0cGga_%21%216000000005369-2-tps-304-304.png) | <code>logos/agent-qoder-73864c4c2013.png</code> |
+| TRAE · TraeCode | TRAE | brand | [Primary source](https://www.trae.ai/) | [Original image](https://lf16-web-neutral.traecdn.ai/obj/trae-ai-static/trae_website/favicon.png) | <code>logos/trae-49d523938a22.png</code> |
+| Kiro | Kiro | brand | [Primary source](https://kiro.dev/) | [Original image](https://kiro.dev/apple-icon.png?4cefa8c54a20b098) | <code>logos/kiro-eaf4e3a56ad0.png</code> |
+| Qwen Code | Qwen | brand | [Primary source](https://qwenlm.github.io/qwen-code-docs/en/) | [Original image](https://qwenlm.github.io/qwen-code-docs/favicon.png?v=2) | <code>logos/qwen-code-ad7aaf529ec0.png</code> |
+| Kilo Code | Kilo | brand | [Primary source](https://kilo.ai/) | [Original image](https://kilo.ai/favicon/android-chrome-192x192.png?v=3) | <code>logos/kilo-code-175ae35fa740.png</code> |
+| goose | goose / Agentic AI Foundation | brand | [Primary source](https://github.com/aaif-goose/goose) | [Original image](https://raw.githubusercontent.com/aaif-goose/goose/main/documentation/static/img/favicon.ico) | <code>logos/goose-902bebf8d1dd.ico</code> |
+| JetBrains Junie | JetBrains | brand | [Primary source](https://junie.jetbrains.com/) | [Original image](https://junie.jetbrains.com/favicons/apple-touch-icon.png) | <code>logos/junie-dabe816a7607.png</code> |
+| Devin Desktop | Cognition | brand | [Primary source](https://devin.ai/desktop) | [Original image](https://devin.ai/apple-icon.png) | <code>logos/devin-desktop-8724ba9cc5fb.png</code> |
+| Replit Agent | Replit | brand | [Primary source](https://replit.com/products/agent) | [Original image](https://replit.com/cdn-cgi/imagedelivery/3caXs657xcWBvFz04GwEnw/marketing-favicon-rb-48-png/fullsize) | <code>logos/replit-agent-6bdf95eaecac.png</code> |
 | OpenHands · Agent Canvas | OpenHands | brand | [Primary source](https://github.com/OpenHands/OpenHands) | [Original image](https://assets.openhands.dev/logo-whitebackground.png) | <code>logos/openhands-a0e4c05d7411.png</code> |
-| OpenHands Software Agent SDK | OpenHands | brand | [Primary source](https://github.com/OpenHands/OpenHands) | [Original image](https://assets.openhands.dev/logo-whitebackground.png) | <code>logos/openhands-a0e4c05d7411.png</code> |
-| Claude Agent SDK | Anthropic | brand | [Primary source](https://github.com/anthropics/claude-code) | [Original image](https://github.com/anthropics.png?size=256) | <code>logos/anthropic-71c4fa5d4a22.png</code> |
 | mini-swe-agent | mini-SWE-agent / SWE-agent | brand | [Primary source](https://github.com/SWE-agent/mini-swe-agent/blob/main/mkdocs.yml) | [Original image](https://raw.githubusercontent.com/SWE-agent/mini-swe-agent/main/docs/assets/mini_square.svg) | <code>logos/mini-swe-agent-swe-agent-bfd49ec27a1e.svg</code> |
 | AGENTS.md | Agentic AI Foundation | institution | [Primary source](https://agents.md/) | [Original image](https://cdn.sanity.io/images/4o10fa7h/production/b2a2e03cf5baa4ada47dccb4cfabb3e29c5dc1b9-2000x2000.png) | <code>logos/agentic-ai-foundation-e19aebeb3141.png</code> |
 | Agent Skills | Anthropic | creator | [Primary source](https://agentskills.io/home) | [Original image](https://github.com/anthropics.png?size=256) | <code>logos/anthropic-71c4fa5d4a22.png</code> |
-| MCP for Unity | MCP for Unity / CoplayDev | creator | [Primary source](https://github.com/CoplayDev/unity-mcp) | [Original image](https://raw.githubusercontent.com/CoplayDev/unity-mcp/beta/docs/images/logo-header-light.png) | <code>logos/mcp-for-unity-coplaydev-83f6d5fb6cb7.png</code> |
 | Unity-MCP Operator Guide | MCP for Unity / CoplayDev | creator | [Primary source](https://github.com/CoplayDev/unity-mcp) | [Original image](https://raw.githubusercontent.com/CoplayDev/unity-mcp/beta/docs/images/logo-header-light.png) | <code>logos/mcp-for-unity-coplaydev-83f6d5fb6cb7.png</code> |
-| Godot MCP · Coding-Solo | Solomon Elias / Coding-Solo | creator | [Primary source](https://github.com/Coding-Solo/godot-mcp) | No published project mark | Maintainer name only |
-| MCP for Blender | Siddharth Ahuja / ahujasid | creator | [Primary source](https://github.com/ahujasid/mcp-for-blender) | [Original image](https://www.mcp-for-blender.com/favicons/apple-touch-icon.png) | <code>logos/mcp-for-blender-b5ad1a118cfb.png</code> |
-| Unreal MCP · chongdashu | Chong-U / AI Oriented Dev | creator | [Primary source](https://github.com/chongdashu/unreal-mcp) | No published project mark | Maintainer name only |
 | Unity Agent Plugin | Unity Technologies | brand | [Primary source](https://docs.unity.com/en-us/ai/unity-plugin/about-unity-plugin) | [Original image](https://github.com/Unity-Technologies.png) | <code>logos/unity-technologies-84b30ca73d1e.png</code> |
-| MCP Unity Editor | Miguel Tomas · CoderGamester | creator | [Primary source](https://github.com/CoderGamester/mcp-unity) | No published project mark | Maintainer name only |
 | Cursor | Anysphere / Cursor | brand | [Primary source](https://cursor.com/en-US/brand) | [Original image](https://cursor.com/favicon.ico) | <code>logos/cursor-cc2a2c7610d0.ico</code> |
 | GitHub Copilot | GitHub | brand | [Primary source](https://brand.github.com/brand-identity/copilot) | [Original image](https://github.githubassets.com/favicons/favicon.svg) | <code>logos/github-copilot-639f3d7676c4.png</code> |
+| Unity CLI MCP | Unity | brand | [Primary source](https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unreal Editor MCP | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
+| Roblox Studio MCP | Roblox Corporation | brand | [Primary source](https://create.roblox.com/docs/studio/mcp) | [Original image](https://github.com/Roblox.png?size=256) | <code>logos/roblox-studio-0d832d2ea83a.png</code> |
+| Phaser Editor MCP | Phaser / Phaser Studio | brand | [Primary source](https://www.phaser.io/oss/docs/phaser-editor/ai/mcp-server) | [Original image](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| Cocos Creator MCP | harady | creator | [Primary source](https://github.com/harady/cocos-creator-mcp) | No published project mark | Maintainer name only |
+| Defold MCP | zrnge | creator | [Primary source](https://github.com/zrnge/defold-mcp) | No published project mark | Maintainer name only |
+| GMS MCP | Ampersand Game Studios | creator | [Primary source](https://github.com/Ampersand-Game-Studios/gms-mcp) | No published project mark | Maintainer name only |
+| MCP for Unity | MCP for Unity / CoplayDev | creator | [Primary source](https://github.com/CoplayDev/unity-mcp) | [Original image](https://raw.githubusercontent.com/CoplayDev/unity-mcp/beta/docs/images/logo-header-light.png) | <code>logos/mcp-for-unity-coplaydev-83f6d5fb6cb7.png</code> |
+| Godot MCP · Coding-Solo | Solomon Elias / Coding-Solo | creator | [Primary source](https://github.com/Coding-Solo/godot-mcp) | No published project mark | Maintainer name only |
+| Unreal MCP · chongdashu | Chong-U / AI Oriented Dev | creator | [Primary source](https://github.com/chongdashu/unreal-mcp) | No published project mark | Maintainer name only |
+| MCP Unity Editor | Miguel Tomas · CoderGamester | creator | [Primary source](https://github.com/CoderGamester/mcp-unity) | No published project mark | Maintainer name only |
+| GDevelop MCP | GDevelop | brand | [Primary source](https://gdevelop.io/features) | [Original image](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| MCP for Blender | Siddharth Ahuja / ahujasid | creator | [Primary source](https://github.com/ahujasid/mcp-for-blender) | [Original image](https://www.mcp-for-blender.com/favicons/apple-touch-icon.png) | <code>logos/mcp-for-blender-b5ad1a118cfb.png</code> |
+| PlayCanvas Editor MCP Server | PlayCanvas | brand | [Primary source](https://github.com/playcanvas/editor-mcp-server) | [Original image](https://developer.playcanvas.com/img/playcanvas.webp) | <code>logos/playcanvas-25e3a8736f77.webp</code> |
 | Godot Engine | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
 | Unity | Unity | brand | [Primary source](https://github.com/Unity-Technologies/2d-techdemos) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
-| Unreal Engine | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
-| Epic Developer Community · UE | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
+| Unreal Engine | Epic Games / Unreal Engine | brand | [Primary source](https://www.youtube.com/@UnrealEngine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine 5.9 · Official documentation | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-documentation) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | Three.js | Three.js | brand | [Primary source](https://github.com/mrdoob/three.js) | [Original image](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
 | Three.js · Examples | Three.js | brand | [Primary source](https://github.com/mrdoob/three.js) | [Original image](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
 | Three.js · Instanced Crowd Engineering | red-reddington | creator | [Primary source](https://discourse.threejs.org/t/one-draw-call-massive-crowd-performance-engineering-in-three-js/89928) | No published project mark | Maintainer name only |
 | React Three Fiber | Poimandres / pmndrs | creator | [Primary source](https://github.com/pmndrs/react-three-fiber) | [Original image](https://github.com/pmndrs.png?size=256) | <code>logos/poimandres-pmndrs-8f3e6d6b8c62.png</code> |
 | Phaser | Phaser / Phaser Studio | brand | [Primary source](https://github.com/phaserjs/phaser) | [Original image](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| Cocos Creator | Cocos | brand | [Primary source](https://docs.cocos.com/creator/3.8/manual/en/) | [Original image](https://docs.cocos.com/creator/3.8/manual/logo.png) | <code>logos/cocos-creator-287d9b1d90b9.png</code> |
+| Defold | Defold Foundation | brand | [Primary source](https://defold.com/product/) | [Original image](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| GDevelop | GDevelop | brand | [Primary source](https://gdevelop.io/features) | [Original image](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| Babylon.js | Babylon.js | brand | [Primary source](https://www.babylonjs.com/) | [Original image](https://raw.githubusercontent.com/BabylonJS/Brand-Toolkit/master/babylon_logo/fullColor/babylon_logo_color.svg) | <code>logos/babylonjs-a78d5e177b76.svg</code> |
+| PixiJS 2D | PixiJS | brand | [Primary source](https://pixijs.com/2d) | [Original image](https://pixijs.com/images/logo-p.svg) | <code>logos/pixijs-69658ef3a0dd.svg</code> |
+| raylib | raylib | brand | [Primary source](https://www.raylib.com/) | [Original image](https://raw.githubusercontent.com/raysan5/raylib/master/logo/raylib_256x256.png) | <code>logos/raylib-d89bf0333a7b.png</code> |
+| LÖVE | LÖVE | brand | [Primary source](https://love2d.org/) | [Original image](https://raw.githubusercontent.com/love2d/love/main/platform/xcode/Images.xcassets/OS%20X%20AppIcon.appiconset/256.png) | <code>logos/love2d-efe1bcd9f931.png</code> |
+| PlayCanvas | PlayCanvas | brand | [Primary source](https://playcanvas.com/) | [Original image](https://developer.playcanvas.com/img/playcanvas.webp) | <code>logos/playcanvas-25e3a8736f77.webp</code> |
+| Construct 3 | Scirra | brand | [Primary source](https://www.construct.net/en) | [Original image](https://editor.construct.net/r506-4/media/icon-256.png) | <code>logos/construct-3-18bb2378502d.png</code> |
+| Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unity · Add and unload an Addressables scene | Unity | brand | [Primary source](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity URP · Apply a material to the camera color texture | Unity | brand | [Primary source](https://docs.unity.com/en-us/engine/6000.6/manual/render-pipelines/universal-render-pipeline/customizing-urp/render-graph/blit) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Godot · Measure what room walls can cull | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/3d/occlusion_culling_mesh_lod) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Use a working interface inside a 3D scene | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/viewport/gui_in_3d) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Load an enemy scene in the background | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/stable/tutorials/io/background_loading.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Babylon.js · Place copies from one asset container | Babylon.js | brand | [Primary source](https://doc.babylonjs.com/features/featuresDeepDive/importers/assetContainers) | [Original image](https://raw.githubusercontent.com/BabylonJS/Brand-Toolkit/master/babylon_logo/fullColor/babylon_logo_color.svg) | <code>logos/babylonjs-a78d5e177b76.svg</code> |
+| Babylon.js · Place repeated meshes with thin-instance buffers | Babylon.js | brand | [Primary source](https://doc.babylonjs.com/features/featuresDeepDive/mesh/copies/thinInstances) | [Original image](https://raw.githubusercontent.com/BabylonJS/Brand-Toolkit/master/babylon_logo/fullColor/babylon_logo_color.svg) | <code>logos/babylonjs-a78d5e177b76.svg</code> |
+| PixiJS · Load assets one screen at a time | PixiJS | brand | [Primary source](https://pixijs.com/8.x/guides/components/assets/manifest) | [Original image](https://pixijs.com/images/logo-p.svg) | <code>logos/pixijs-69658ef3a0dd.svg</code> |
+| PixiJS · Cache a sprite container as one texture | PixiJS | brand | [Primary source](https://pixijs.com/8.x/guides/components/scene-objects/container/cache-as-texture) | [Original image](https://pixijs.com/images/logo-p.svg) | <code>logos/pixijs-69658ef3a0dd.svg</code> |
+| Three.js · Pick the visible pixel of an object | Three.js | brand | [Primary source](https://threejs.org/manual/pages/picking.html) | [Original image](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
+| Three.js · Render an interactive canvas in a worker | Three.js | brand | [Primary source](https://threejs.org/manual/pages/offscreencanvas.html) | [Original image](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
+| React Three Fiber · Stop rendering an idle scene | Poimandres / pmndrs | creator | [Primary source](https://r3f.docs.pmnd.rs/advanced/scaling-performance) | [Original image](https://github.com/pmndrs.png?size=256) | <code>logos/poimandres-pmndrs-8f3e6d6b8c62.png</code> |
+| raylib · Give each player a separate camera view | raylib | brand | [Primary source](https://github.com/raysan5/raylib/blob/master/examples/core/core_3d_camera_split_screen.c) | [Original image](https://raw.githubusercontent.com/raysan5/raylib/master/logo/raylib_256x256.png) | <code>logos/raylib-d89bf0333a7b.png</code> |
+| raylib · Reload a fragment shader while it runs | raylib | brand | [Primary source](https://github.com/raysan5/raylib/blob/master/examples/shaders/shaders_hot_reloading.c) | [Original image](https://raw.githubusercontent.com/raysan5/raylib/master/logo/raylib_256x256.png) | <code>logos/raylib-d89bf0333a7b.png</code> |
+| MonoGame · Build a PNG through the content pipeline | MonoGame Foundation | brand | [Primary source](https://docs.monogame.net/articles/tutorials/building_2d_games/05_content_pipeline/index.html) | [Original image](https://github.com/MonoGame.png?size=256) | <code>logos/monogame-cc76254c870c.png</code> |
+| MonoGame · Draw a grid into a render target | MonoGame Foundation | brand | [Primary source](https://docs.monogame.net/articles/getting_to_know/howto/graphics/HowTo_Create_a_RenderTarget.html) | [Original image](https://github.com/MonoGame.png?size=256) | <code>logos/monogame-cc76254c870c.png</code> |
+| LÖVE · Accumulate brush strokes on a canvas | LÖVE | brand | [Primary source](https://love2d.org/wiki/Canvas%3ArenderTo) | [Original image](https://raw.githubusercontent.com/love2d/love/main/platform/xcode/Images.xcassets/OS%20X%20AppIcon.appiconset/256.png) | <code>logos/love2d-efe1bcd9f931.png</code> |
+| LÖVE · Scroll a tile map using a sprite batch | LÖVE | brand | [Primary source](https://www.love2d.org/wiki/Tutorial%3AEfficient_Tile-based_Scrolling) | [Original image](https://raw.githubusercontent.com/love2d/love/main/platform/xcode/Images.xcassets/OS%20X%20AppIcon.appiconset/256.png) | <code>logos/love2d-efe1bcd9f931.png</code> |
+| Defold · Inspect a slow frame and its loaded resources | Defold Foundation | brand | [Primary source](https://defold.com/manuals/profiling/) | [Original image](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| Bevy · Keep the loading screen up until rendering is ready | Bevy | brand | [Primary source](https://bevy.org/examples/games/loading-screen/) | [Original image](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
+| Godot · GDScript language reference | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/4.7/tutorials/scripting/gdscript/gdscript_basics.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · C# editor and project setup | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/4.7/tutorials/scripting/c_sharp/c_sharp_basics.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Node lifecycle and processing order | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/4.7/classes/class_node.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Resources, scenes and shared data | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/4.7/tutorials/scripting/resources.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Connect a button and timer with signals | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/4.7/getting_started/step_by_step/signals.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Center a control as its window resizes | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/4.7/tutorials/ui/size_and_anchors.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Project a 3D position onto a 2D sprite | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/mono/2.5d) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Drag colors between GUI controls | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/gui/drag_and_drop) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Generate a heightmap on the GPU | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/compute/heightmap) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Roblox · Script types and locations | Roblox Corporation | brand | [Primary source](https://create.roblox.com/docs/scripting/locations) | [Original image](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) | <code>logos/roblox-studio-product-68d616978f46.webp</code> |
+| GameMaker · Object events reference | GameMaker / Opera | brand | [Primary source](https://manual.gamemaker.io/lts/en/The_Asset_Editors/Object_Properties/Object_Events.htm) | [Original image](https://gamemaker.io/next/images/icons/apple-touch-icon.png) | <code>logos/gamemaker-product-07d6eeefd688.png</code> |
+| Defold · Collections, game objects and components | Defold Foundation | brand | [Primary source](https://defold.com/manuals/building-blocks/) | [Original image](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| GDevelop · Events reference | GDevelop | brand | [Primary source](https://wiki.gdevelop.io/gdevelop5/events/) | [Original image](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| Cocos Creator · Component lifecycle | Cocos | brand | [Primary source](https://docs.cocos.com/creator/3.8/manual/en/scripting/life-cycle-callbacks.html) | [Original image](https://docs.cocos.com/creator/3.8/manual/logo.png) | <code>logos/cocos-creator-287d9b1d90b9.png</code> |
+| Cocos Creator 3.8.7 · Engine feature scenes | Cocos | brand | [Primary source](https://github.com/cocos/cocos-test-projects/tree/v3.8.7) | [Original image](https://docs.cocos.com/creator/3.8/manual/logo.png) | <code>logos/cocos-creator-287d9b1d90b9.png</code> |
+| Phaser 4 · Scene API reference | Phaser / Phaser Studio | brand | [Primary source](https://docs.phaser.io/api-documentation/class/scene) | [Original image](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| Phaser 4 · Vite starter project | Phaser / Phaser Studio | brand | [Primary source](https://github.com/phaserjs/template-vite) | [Original image](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| Bevy 0.19 · ECS reference | Bevy | brand | [Primary source](https://docs.rs/bevy/0.19.0/bevy/ecs/index.html) | [Original image](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
+| MonoGame · Game loop reference | MonoGame Foundation | brand | [Primary source](https://docs.monogame.net/articles/getting_to_know/whatis/game_loop/) | [Original image](https://github.com/MonoGame.png?size=256) | <code>logos/monogame-cc76254c870c.png</code> |
+| raylib · API reference sheet | raylib | brand | [Primary source](https://www.raylib.com/cheatsheet/cheatsheet.html) | [Original image](https://raw.githubusercontent.com/raysan5/raylib/master/logo/raylib_256x256.png) | <code>logos/raylib-d89bf0333a7b.png</code> |
+| LÖVE · Project configuration reference | LÖVE | brand | [Primary source](https://love2d.org/wiki/Config_Files) | [Original image](https://raw.githubusercontent.com/love2d/love/main/platform/xcode/Images.xcassets/OS%20X%20AppIcon.appiconset/256.png) | <code>logos/love2d-efe1bcd9f931.png</code> |
+| Ren’Py · Language basics | Ren’Py | brand | [Primary source](https://www.renpy.org/doc/html/language_basics.html) | [Original image](https://avatars.githubusercontent.com/u/1900740?s=200&v=4) | <code>logos/renpy-guides-f056a19c72a1.png</code> |
+| PuzzleScript · Rules and level structure | increpare | brand | [Primary source](https://www.puzzlescript.net/Documentation/documentation.html) | [Original image](https://www.puzzlescript.net/Documentation/ico/favicon.ico) | <code>logos/puzzlescript-de127e345d8f.png</code> |
+| Three.js · Installation and addons | Three.js | brand | [Primary source](https://threejs.org/manual/pages/installation.html) | [Original image](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
+| React Three Fiber · Canvas reference | Poimandres / pmndrs | creator | [Primary source](https://r3f.docs.pmnd.rs/api/canvas) | [Original image](https://github.com/pmndrs.png?size=256) | <code>logos/poimandres-pmndrs-8f3e6d6b8c62.png</code> |
+| React Three Fiber · Next.js starter project | Poimandres / pmndrs | creator | [Primary source](https://github.com/pmndrs/react-three-next) | [Original image](https://github.com/pmndrs.png?size=256) | <code>logos/poimandres-pmndrs-8f3e6d6b8c62.png</code> |
+| Babylon.js · Scene class reference | Babylon.js | brand | [Primary source](https://doc.babylonjs.com/typedoc/classes/BABYLON.Scene) | [Original image](https://raw.githubusercontent.com/BabylonJS/Brand-Toolkit/master/babylon_logo/fullColor/babylon_logo_color.svg) | <code>logos/babylonjs-a78d5e177b76.svg</code> |
+| PixiJS · Scene graph reference | PixiJS | brand | [Primary source](https://pixijs.com/8.x/guides/concepts/scene-graph) | [Original image](https://pixijs.com/images/logo-p.svg) | <code>logos/pixijs-69658ef3a0dd.svg</code> |
+| PixiJS · Vite and TypeScript starter | PixiJS | brand | [Primary source](https://github.com/pixijs/create-pixi) | [Original image](https://pixijs.com/images/logo-p.svg) | <code>logos/pixijs-69658ef3a0dd.svg</code> |
+| PlayCanvas · Official user manual | PlayCanvas | brand | [Primary source](https://developer.playcanvas.com/user-manual/) | [Original image](https://developer.playcanvas.com/img/playcanvas.webp) | <code>logos/playcanvas-25e3a8736f77.webp</code> |
+| PlayCanvas · Build a first physics game | PlayCanvas | brand | [Primary source](https://developer.playcanvas.com/user-manual/editor/getting-started/your-first-app/) | [Original image](https://developer.playcanvas.com/img/playcanvas.webp) | <code>logos/playcanvas-25e3a8736f77.webp</code> |
+| PlayCanvas · TypeScript platformer starter | PlayCanvas | brand | [Primary source](https://github.com/playcanvas/create-playcanvas) | [Original image](https://developer.playcanvas.com/img/playcanvas.webp) | <code>logos/playcanvas-25e3a8736f77.webp</code> |
+| Construct 3 · Official manual | Scirra | brand | [Primary source](https://www.construct.net/en) | [Original image](https://editor.construct.net/r506-4/media/icon-256.png) | <code>logos/construct-3-18bb2378502d.png</code> |
+| Construct 3 · Build Spell Caster | Scirra | brand | [Primary source](https://www.construct.net/en) | [Original image](https://editor.construct.net/r506-4/media/icon-256.png) | <code>logos/construct-3-18bb2378502d.png</code> |
+| Construct 3 · Platformer Abstraction project | Kyatric · Construct Tutorials | creator | [Primary source](https://www.construct.net/en/tutorials/platformer-game-2329) | [Original image](https://editor.construct.net/r506-4/media/icon-256.png) | <code>logos/construct-3-18bb2378502d.png</code> |
+| Unity · Editor Manual and C# Reference | Unity | brand | [Primary source](https://docs.unity.com/en-us/engine/6000.6/manual) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity · Event Function Execution Order | Unity | brand | [Primary source](https://docs.unity.com/en-us/engine/6000.6/manual/scripting/managing-update-order/execution-order) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity · Prefab Variants | Unity | brand | [Primary source](https://docs.unity.com/en-us/engine/6000.6/manual/working-with-gameobjects/prefabs/prefab-variants) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity · The 3D Collision Layer Matrix | Unity | brand | [Primary source](https://docs.unity.com/en-us/engine/6000.6/manual/physics-section/physics-overview/collision-section/collision-detection/layer-based-collision) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity · Read a CPU Profiler Frame | Unity | brand | [Primary source](https://docs.unity.com/en-us/engine/6000.6/manual/analysis/profiler/visualizing-data/cpu/cpu) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity Learn · Build Effects in Shader Graph | Unity | brand | [Primary source](https://learn.unity.com/course/get-started-with-shader-graph/unity-version?version=6.3) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity · AR Foundation Sample App | Unity | brand | [Primary source](https://github.com/Unity-Technologies/arfoundation-samples/tree/6.3) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unreal Engine · Gameplay framework classes | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-framework-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine · Actor lifecycle | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-actor-lifecycle) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine · Enhanced Input and mapping contexts | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine · Gameplay Ability System | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/understanding-the-unreal-engine-gameplay-ability-system) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine · Create a floating Actor in C++ | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-cpp-quick-start) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine · Build a UMG player HUD | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/umg-ui-designer-quick-start-guide-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine · Replicate player health to each client | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/multiplayer-programming-quick-start-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| City Sample · Open a streamed city | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/city-sample-project-unreal-engine-demonstration) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | FastNoise Lite | Auburn | creator | [Primary source](https://github.com/Auburn/FastNoiseLite) | No published project mark | Maintainer name only |
-| GDevelop AI & MCP | GDevelop | brand | [Primary source](https://gdevelop.io/features) | [Original image](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
 | Bevy | Bevy | brand | [Primary source](https://bevy.org/foundation/logo-policy/) | [Original image](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
-| GameMaker | GameMaker / Opera | brand | [Primary source](https://gamemaker.io/en/legal/brand) | [Original image](https://assets.gamemaker.io/Game_Makerlogo_597edcc2b5_177424495c.png) | <code>logos/gamemaker-e1eb693af863.png</code> |
-| Roblox Studio | Roblox Corporation | brand | [Primary source](https://github.com/Roblox) | [Original image](https://github.com/Roblox.png?size=256) | <code>logos/roblox-studio-0d832d2ea83a.png</code> |
+| GameMaker | GameMaker / Opera | brand | [Primary source](https://gamemaker.io/en/legal/brand) | [Original image](https://gamemaker.io/next/images/icons/apple-touch-icon.png) | <code>logos/gamemaker-product-07d6eeefd688.png</code> |
+| Roblox Studio | Roblox Corporation | brand | [Primary source](https://create.roblox.com/docs/studio) | [Original image](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) | <code>logos/roblox-studio-product-68d616978f46.webp</code> |
+| Godot · Save and Restore a Game | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/stable/tutorials/io/saving_games.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Unity · Build a Character Selection Screen | Unity | brand | [Primary source](https://docs.unity3d.com/6000.0/Documentation/Manual/UIE-HowTo-CreateRuntimeUI.html) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity · Rebind Controls in Play Mode | Unity | brand | [Primary source](https://github.com/Unity-Technologies/InputSystem/tree/develop/Assets/Samples/RebindingUI) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Bevy · Switch Between Menu States | Bevy | brand | [Primary source](https://bevy.org/examples/games/game-menu/) | [Original image](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
+| Roblox Studio · Save Gold Rush Player Data | Roblox Corporation | brand | [Primary source](https://create.roblox.com/docs/tutorials/use-case-tutorials/data-storage/save-player-data) | [Original image](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) | <code>logos/roblox-studio-product-68d616978f46.webp</code> |
+| Defold · Load Levels with Collection Proxies | Defold Foundation | brand | [Primary source](https://defold.com/examples/collection/proxy/) | [Original image](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| Cocos Creator · Sequence and Repeat Node Movement | Cocos | brand | [Primary source](https://docs.cocos.com/creator/3.8/manual/en/tween/tween-example) | [Original image](https://docs.cocos.com/creator/3.8/manual/logo.png) | <code>logos/cocos-creator-287d9b1d90b9.png</code> |
+| msdf-bmfont-xml | soimy | creator | [Primary source](https://github.com/soimy/msdf-bmfont-xml) | No published project mark | Maintainer name only |
+| Unity Sprite Editor | Unity | creator | [Primary source](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/sprite/use-editor) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity Light 2D | Unity | creator | [Primary source](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-index/2dlight-properties) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Godot GPUParticles2D | Godot Engine | creator | [Primary source](https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
 | PixelLab AI Agent Toolkit | PixelLab | brand | [Primary source](https://www.pixellab.ai/mcp) | [Original image](https://avatars.githubusercontent.com/u/151592092?v=4) | <code>logos/pixellab-c3af2d8508f8.png</code> |
 | Agent Sprite Forge | 0x0funky | creator | [Primary source](https://github.com/0x0funky/agent-sprite-forge) | No published project mark | Maintainer name only |
+| LDtk · Turn a painted grid into tiles | Deepnight Games / LDtk | brand | [Primary source](https://ldtk.io/docs/general/auto-layers/) | [Original image](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
+| LDtk · Lay out a grid of connected rooms | Deepnight Games / LDtk | brand | [Primary source](https://ldtk.io/docs/general/world/) | [Original image](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
+| Tiled · Apply sewer map rules | Tiled | brand | [Primary source](https://doc.mapeditor.org/en/stable/manual/automapping/) | [Original image](https://github.com/mapeditor.png?size=256) | <code>logos/tiled-e0d04ed07bb5.png</code> |
+| Defold · Resize a nine-slice panel | Defold Foundation | brand | [Primary source](https://defold.com/examples/gui/slice9/) | [Original image](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| PixiJS · Render a bitmap-font label | PixiJS | brand | [Primary source](https://pixijs.com/8.x/examples?example=text_bitmap_xml) | [Original image](https://pixijs.com/images/logo-p.svg) | <code>logos/pixijs-69658ef3a0dd.svg</code> |
+| PixiJS · Animate a graphics mask | PixiJS | brand | [Primary source](https://pixijs.com/8.x/examples?example=graphics_mask_animation) | [Original image](https://pixijs.com/images/logo-p.svg) | <code>logos/pixijs-69658ef3a0dd.svg</code> |
+| Godot · Weight a cutout character to bones | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/4.7/tutorials/animation/2d_skeletons.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Spine · Build a stretchable limb | Esoteric Software | brand | [Primary source](https://esotericsoftware.com/spine-examples-stretchyman) | [Original image](https://github.com/EsotericSoftware.png?size=256) | <code>logos/spine-854da635c77b.png</code> |
+| GDevelop · Scroll a layered background | GDevelop | brand | [Primary source](https://gdevelop.io/game-example/free/parallax-scrolling) | [Original image](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| Phaser · Emit particles around shape outlines | Phaser / Phaser Studio | brand | [Primary source](https://phaser.io/oss/examples/v4.1.0/game%20objects/particle%20emitter/view/add-emit-zone) | [Original image](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| Godot · Animate a sprite with a shader | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/4.7/tutorials/shaders/your_first_shader/your_first_2d_shader.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Bevy · Draw a star from colored vertices | Bevy | brand | [Primary source](https://bevy.org/examples/2d-rendering/mesh2d-manual/) | [Original image](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
+| Unity · Happy Harvest 2D Sample | Unity | brand | [Primary source](https://unity.com/blog/games/happy-harvest-demo-latest-2d-techniques) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
 | Scenario | Scenario | brand | [Primary source](https://github.com/scenario-labs/Scenario-Unity) | [Original image](https://avatars.githubusercontent.com/u/71755875?s=200&v=4) | <code>logos/scenario-69c44818c77c.png</code> |
+| Pixelorama | Orama Interactive / Pixelorama | brand | [Primary source](https://pixelorama.org/) | [Original image](https://pixelorama.org/img/favicon.ico) | <code>logos/pixelorama-bc991e5e0176.ico</code> |
+| LDtk | Deepnight Games / LDtk | brand | [Primary source](https://ldtk.io/) | [Original image](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
+| TexturePacker | CodeAndWeb / TexturePacker | brand | [Primary source](https://www.codeandweb.com/texturepacker) | [Original image](https://www.codeandweb.com/texturepacker) | <code>logos/texturepacker-d895e5bc3825.svg</code> |
+| Rive | Rive | brand | [Primary source](https://rive.app/game-ui) | [Original image](https://framerusercontent.com/images/xEFhFKE7k4k8KriW3cITTzJm1Y.png) | <code>logos/rive-888f198dd5a1.png</code> |
+| Krita | Krita | brand | [Primary source](https://krita.org/en/) | [Original image](https://krita.org/images/favicon.ico) | <code>logos/krita-06a61fd29faf.ico</code> |
+| Phaser 4 · Pack a walk cycle | CodeAndWeb / TexturePacker | brand | [Primary source](https://www.codeandweb.com/texturepacker/tutorials/how-to-create-sprite-sheets-for-phaser) | [Original image](https://www.codeandweb.com/texturepacker) | <code>logos/texturepacker-d895e5bc3825.svg</code> |
+| Aseprite · Batch-export a pixel atlas | Aseprite | brand | [Primary source](https://aseprite.org/docs/cli/#data) | [Original image](https://github.com/aseprite.png?size=256) | <code>logos/aseprite-d72c9983767c.png</code> |
+| Krita · Draw a walk cycle frame by frame | Krita | brand | [Primary source](https://docs.krita.org/en/user_manual/animation.html) | [Original image](https://krita.org/images/favicon.ico) | <code>logos/krita-06a61fd29faf.ico</code> |
+| Tiled · Draw collision shapes on tiles | Tiled | brand | [Primary source](https://doc.mapeditor.org/en/stable/manual/editing-tilesets/#tile-collision-editor) | [Original image](https://github.com/mapeditor.png?size=256) | <code>logos/tiled-e0d04ed07bb5.png</code> |
+| Spine · Assemble a modular avatar | Esoteric Software | brand | [Primary source](https://esotericsoftware.com/spine-examples-mix-and-match) | [Original image](https://github.com/EsotericSoftware.png?size=256) | <code>logos/spine-854da635c77b.png</code> |
+| Rive · Send pointer input to vector artwork | Rive | brand | [Primary source](https://github.com/rive-app/rive-unity-examples/tree/main/getting-started) | [Original image](https://framerusercontent.com/images/xEFhFKE7k4k8KriW3cITTzJm1Y.png) | <code>logos/rive-888f198dd5a1.png</code> |
+| Godot · Cast shadows from 2D shapes | Godot Engine | brand | [Primary source](https://store.godotengine.org/asset/godot-foundation/lights-and-shadows-2d-demo/) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
 | OpenAI Image Generation | OpenAI | brand | [Primary source](https://developers.openai.com/api/docs/guides/image-generation) | [Original image](https://github.com/openai.png?size=256) | <code>logos/openai-cde5d42ad75d.png</code> |
+| Neural Controlled Directional Frame Generation for Sprite Animation | Kenneth Alonso / Gustavo Patow | creator | [Primary source](https://arxiv.org/abs/2610.27253) | No published project mark | Maintainer name only |
+| SpriteKiln · First character | Lucas Ramos | creator | [Primary source](https://github.com/LucasJRamos/spritekiln) | No published project mark | Maintainer name only |
 | Aseprite | Aseprite | brand | [Primary source](https://github.com/aseprite/aseprite) | [Original image](https://github.com/aseprite.png?size=256) | <code>logos/aseprite-d72c9983767c.png</code> |
 | Spine | Esoteric Software | brand | [Primary source](https://github.com/EsotericSoftware/spine-runtimes) | [Original image](https://github.com/EsotericSoftware.png?size=256) | <code>logos/spine-854da635c77b.png</code> |
 | Kenney Game Assets | Kenney | creator | [Primary source](https://kenney.nl/support) | No published project mark | Maintainer name only |
+| ComfyUI | Comfy Org | brand | [Primary source](https://github.com/Comfy-Org/ComfyUI) | [Original image](https://docs.comfy.org/mintlify-assets/_mintlify/favicons/dripart/lS3H5I41bE6LSXEf/_generated/favicon/android-chrome-192x192.png) | <code>logos/comfyui-9b3fc30d5bc0.png</code> |
+| ComfyUI · Save and reopen a concept-art workflow | Comfy Org | brand | [Primary source](https://docs.comfy.org/get_started/first_generation) | [Original image](https://docs.comfy.org/mintlify-assets/_mintlify/favicons/dripart/lS3H5I41bE6LSXEf/_generated/favicon/android-chrome-192x192.png) | <code>logos/comfyui-9b3fc30d5bc0.png</code> |
+| Instant Meshes | Wenzel Jakob and collaborators | creator | [Primary source](https://github.com/wjakob/instant-meshes) | No published project mark | Maintainer name only |
+| xatlas | Jonathan Young | creator | [Primary source](https://github.com/jpcy/xatlas) | No published project mark | Maintainer name only |
+| Blender Node Wrangler | Blender | creator | [Primary source](https://github.com/blender/blender/tree/main/scripts/addons_core/node_wrangler) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
+| gltfpack | Arseny Kapoulkine | creator | [Primary source](https://github.com/zeux/meshoptimizer/blob/master/gltf/README.md) | No published project mark | Maintainer name only |
+| Unity LOD Group | Unity | creator | [Primary source](https://docs.unity.com/en-us/engine/6000.0/manual/analysis/graphics-performance-profiling/simplifying-distant-meshes-with-level-of-detail-lod/class-lodgroup) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Khronos glTF Validator | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Validator) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
+| Khronos KTX-Software | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/KTX-Software) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
+| Live Link Face | Epic Games / Unreal Engine | creator | [Primary source](https://dev.epicgames.com/documentation/en-us/metahuman/using-a-live-link-face-source) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine IK Retargeter | Epic Games / Unreal Engine | creator | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-rig-animation-retargeting-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
 | Godot MCP 3D Asset Builder | LuigiDeFacci | creator | [Primary source](https://github.com/LuigiDeFacci/godot-create-3d-assets) | No published project mark | Maintainer name only |
 | Hunyuan3D 2.0 | Tencent Hunyuan | brand | [Primary source](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | [Original image](https://avatars.githubusercontent.com/u/210980732?v=4) | <code>logos/tencent-hunyuan-547abf65938b.png</code> |
-| TRELLIS | Microsoft | brand | [Primary source](https://github.com/microsoft/TRELLIS) | [Original image](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Microsoft-logo_rgb_c-gray_20?wid=120&hei=120) | <code>logos/microsoft-f4a787ffde7c.jpg</code> |
+| TRELLIS | Microsoft / TRELLIS | brand | [Primary source](https://microsoft.github.io/TRELLIS/) | [Original image](https://microsoft.github.io/TRELLIS/favicon.png) | <code>logos/trellis-b75b4a2b8f29.png</code> |
 | TripoSR | Tripo AI · VAST | brand | [Primary source](https://github.com/VAST-AI-Research/TripoSR) | [Original image](https://avatars.githubusercontent.com/u/149052137?v=4) | <code>logos/tripo-ai-vast-50f52a476f35.png</code> |
-| Infinigen | Princeton University · Vision & Learning Lab | institution | [Primary source](https://github.com/princeton-vl/infinigen) | [Original image](https://pvl.cs.princeton.edu/pvl-logo-orange.png) | <code>logos/princeton-university-vision-learning-lab-acd2e0b729b5.png</code> |
+| Infinigen | Infinigen / Princeton Vision & Learning Lab | brand | [Primary source](https://infinigen.org/) | [Original image](https://infinigen.org/img/favicon.ico) | <code>logos/infinigen-f97ea9497235.png</code> |
 | Holodeck | Allen Institute for AI · Ai2 | institution | [Primary source](https://arxiv.org/html/2312.09067) | [Original image](https://allenai.org/icon.png?56c26b049606f4e5) | <code>logos/allen-institute-for-ai-ai2-c42b207f6534.png</code> |
 | Video2Game | University of Illinois Urbana-Champaign | institution | [Primary source](https://arxiv.org/html/2404.09833) | [Original image](https://cdn.brand.illinois.edu/touch-icon-180x180.png) | <code>logos/university-of-illinois-urbana-champaign-3e3bb99e394e.png</code> |
 | BlenderLLM / BlendNet / CADBench | The Chinese University of Hong Kong, Shenzhen · School of Data Science | institution | [Primary source](https://github.com/FreedomIntelligence/BlenderLLM) | [Original image](https://www.cuhk.edu.cn/sites/default/files/zh-hans_logo.png) | <code>logos/the-chinese-university-of-hong-kong-shenzhen-school-of-data--afe7ceb4b29f.png</code> |
+| Blender · Mark seams and unwrap a mesh | Blender | brand | [Primary source](https://docs.blender.org/manual/en/5.3/modeling/meshes/uv/unwrapping/seams.html) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
+| Godot · Paint a level from modular meshes | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/4.7/tutorials/3d/using_gridmaps.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Unreal · Fit collision to a chair | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-collisions-with-static-meshes-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Godot · Connect animation states in a graph | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/4.7/tutorials/animation/animation_tree.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Three.js · Pose a hand with an IK target | Three.js | brand | [Primary source](https://threejs.org/examples/webgl_animation_skinning_ik.html) | [Original image](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
+| Three.js · Blend two mesh shape targets | Three.js | brand | [Primary source](https://threejs.org/examples/webgl_morphtargets.html) | [Original image](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
+| Bevy · Send a custom attribute to a material | Bevy | brand | [Primary source](https://bevy.org/examples/shaders/custom-vertex-attribute/) | [Original image](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
+| Unreal · Draw a continuous Niagara ribbon | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/how-to-create-a-ribbon-effect-in-niagara-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Babylon.js · Bake lighting for a test level | Babylon.js | brand | [Primary source](https://doc.babylonjs.com/guidedLearning/lightmaps/) | [Original image](https://raw.githubusercontent.com/BabylonJS/Brand-Toolkit/master/babylon_logo/fullColor/babylon_logo_color.svg) | <code>logos/babylonjs-a78d5e177b76.svg</code> |
+| Three.js · Project decals onto a mesh | Three.js | brand | [Primary source](https://threejs.org/examples/webgl_decals.html) | [Original image](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
+| Blockbench · Model and animate a Bedrock robot | Blockbench | brand | [Primary source](https://www.blockbench.net/wiki/guides/bedrock-modeling/) | [Original image](https://raw.githubusercontent.com/JannisX11/blockbench/master/icon.png) | <code>logos/blockbench-662f2c356053.png</code> |
+| glTF · Inspect layered materials on a toy car | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
+| Game Animation Sample · Motion Matching project | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/game-animation-sample-project-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Electric Dreams · Procedural forest project | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/electric-dreams-environment-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Meshy API | Meshy | brand | [Primary source](https://www.meshy.ai/media-kit) | [Original image](https://cdn.meshy.ai/ti_w%3A2048%2Cq%3A75/landing-assets/media-kit/meshy-logo-general.webp) | <code>logos/meshy-a8d0b59eb31a.webp</code> |
 | HY-Motion 1.0 | Tencent Hunyuan | brand | [Primary source](https://github.com/Tencent-Hunyuan/HY-Motion-1.0) | [Original image](https://avatars.githubusercontent.com/u/210980732?v=4) | <code>logos/tencent-hunyuan-547abf65938b.png</code> |
+| ActorCore AccuRIG | Reallusion / ActorCore | brand | [Primary source](https://www.reallusion.com/auto-rig/accurig/) | [Original image](https://www.reallusion.com/auto-rig/accurig/includes/images/auto-rig/logo-accurig-atc.png) | <code>logos/accurig-1cd5c9f82764.png</code> |
+| Cascadeur | Cascadeur | brand | [Primary source](https://cascadeur.com/) | [Original image](https://cascadeur.com/favicon/favicon_192.png) | <code>logos/cascadeur-cf368c7dbc4c.png</code> |
+| Material Maker | Material Maker | brand | [Primary source](https://www.materialmaker.org/) | [Original image](https://www.materialmaker.org/favicon.ico) | <code>logos/material-maker-f8dded753646.ico</code> |
+| MeshLab | MeshLab | brand | [Primary source](https://www.meshlab.net/) | [Original image](https://www.meshlab.net/img/meshlabLogo.png) | <code>logos/meshlab-9c85b222e010.png</code> |
+| Adobe Substance 3D Painter | Adobe / Substance 3D Painter | brand | [Primary source](https://www.adobe.com/products/substance3d/apps/painter.html) | [Original image](https://www.adobe.com/cc-shared/assets/img/product-icons/svg/substance-3d-painter-64.svg) | <code>logos/substance-painter-7b7e001a8025.svg</code> |
+| Godot 4.5 · Import an animated GLB | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/4.5/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Three.js · Blend character animations | Three.js | brand | [Primary source](https://threejs.org/examples/webgl_animation_skinning_blending.html) | [Original image](https://raw.githubusercontent.com/mrdoob/three.js/dev/files/icon.svg) | <code>logos/three-js-e71c607c8ef4.svg</code> |
+| Blender · Bake detail onto a low-poly mesh | Blender | brand | [Primary source](https://docs.blender.org/manual/en/5.3/render/cycles/baking.html) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
+| glTF · Switch materials on one shoe model | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/MaterialsVariantsShoe) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
+| Godot · Inspect mesh levels of detail | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/stable/tutorials/3d/mesh_lod.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Share animation between humanoid rigs | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Unreal · Time a dust puff to each footstep | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-for-niagara-effects-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unity · Inspect a fire particle graph | Unity | brand | [Primary source](https://discussions.unity.com/t/getting-started-with-the-vfx-graph-in-unity-6/1617550) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
 | Tripo Model Generation API | Tripo AI / VAST | brand | [Primary source](https://docs.tripo3d.ai/model-generation/text-to-model-v3-0-v3-1.html) | [Original image](https://avatars.githubusercontent.com/u/149052137?v=4) | <code>logos/tripo-ai-vast-50f52a476f35.png</code> |
-| Adobe Mixamo | Adobe / Mixamo | brand | [Primary source](https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html) | [Original image](https://helpx.adobe.com/content/dam/helpx/icons/adobe-logo.svg) | <code>logos/adobe-20180a27b278.svg</code> |
+| GameAtlas | AllSpark Team / GameAtlas | brand | [Primary source](https://github.com/AllSpark-Research/GameAtlas) | [Original image](https://allspark-research.github.io/GameAtlas/favicon.svg) | <code>logos/gameatlas-research-962ee7e4aec0.svg</code> |
+| Sprint3D | Alaya Lab | brand | [Primary source](https://github.com/AlayaLab/sprint3d) | [Original image](https://alayalab.ai/assets/brand/alaya-lab-icon-dark.svg) | <code>logos/alaya-lab-5a8322ca3e48.svg</code> |
+| TRELLIS.2 | Microsoft | brand | [Primary source](https://github.com/microsoft/TRELLIS.2) | [Original image](https://avatars.githubusercontent.com/u/6154722?s=200&v=4) | <code>logos/microsoft-research-667f0dd915fa.png</code> |
+| Ink3D TextureGen | Yue Han and Ink3D coauthors | creator | [Primary source](https://github.com/YueHan99/Ink3D.TextureGen) | No published project mark | Maintainer name only |
+| MatLat | KAIST Visual AI Group | institution | [Primary source](https://github.com/KAIST-Visual-AI-Group/MatLat) | [Original image](https://avatars.githubusercontent.com/u/136315144?s=200&v=4) | <code>logos/kaist-research-81aa9b666f1a.png</code> |
+| SkinTokens / TokenRig | VAST AI Research | brand | [Primary source](https://github.com/VAST-AI-Research/SkinTokens) | [Original image](https://avatars.githubusercontent.com/u/149052137?v=4) | <code>logos/tripo-ai-vast-50f52a476f35.png</code> |
+| MoCapAnything V2 | MoCapAnything research team | creator | [Primary source](https://github.com/phongdaot/MocapAnything) | No published project mark | Maintainer name only |
+| ShapeAssembly | Brown University | institution | [Primary source](https://rkjones4.github.io/shapeAssembly.html) | [Original image](https://www.brown.edu/themes/custom/brown/static/apple-touch-icon.png) | <code>logos/shapeassembly-eececbfb7495.png</code> |
+| Adobe Mixamo | Adobe / Mixamo | brand | [Primary source](https://www.mixamo.com/) | [Original image](https://www.mixamo.com/favicon.ico) | <code>logos/mixamo-19adcbfd0f82.ico</code> |
 | Blockbench | Blockbench | brand | [Primary source](https://github.com/JannisX11/blockbench) | [Original image](https://raw.githubusercontent.com/JannisX11/blockbench/master/icon.png) | <code>logos/blockbench-662f2c356053.png</code> |
 | Poly Haven | Poly Haven | brand | [Primary source](https://github.com/Poly-Haven) | [Original image](https://github.com/Poly-Haven.png?size=256) | <code>logos/poly-haven-assets-19d28439f4e2.png</code> |
 | WonderWorld | Stanford University | institution | [Primary source](https://kovenyu.com/wonderworld/) | [Original image](https://www-media.stanford.edu/assets/favicon/apple-touch-icon-180x180.png) | <code>logos/stanford-university-28c9f9e81778.png</code> |
+| Godot AudioStreamSynchronized | Godot Engine | creator | [Primary source](https://docs.godotengine.org/en/stable/classes/class_audiostreamsynchronized.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Audacity · Cut a seamless loop | Audacity | brand | [Primary source](https://support.audacityteam.org/music/working-with-audio-loops/making-audio-loops) | [Original image](https://github.com/audacity.png?size=256) | <code>logos/audacity-5922eb2a131b.png</code> |
+| Godot · Switch music with game state | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/4.7/classes/class_audiostreaminteractive.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Wwise 201 · Bridge two music states | Audiokinetic | brand | [Primary source](https://www.youtube.com/watch?v=yFr6LiQyeSk) | [Original image](https://github.com/audiokinetic.png?size=256) | <code>logos/wwise-ed94a74801f3.png</code> |
+| Unreal · Schedule cues on the beat | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/overview-of-quartz-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| GameMaker · Attach positional audio to an object | GameMaker | brand | [Primary source](https://manual.gamemaker.io/lts/en/GameMaker_Language/GML_Reference/Asset_Management/Audio/Audio_Emitters/audio_emitter_position.htm) | [Original image](https://gamemaker.io/next/images/icons/apple-touch-icon.png) | <code>logos/gamemaker-product-07d6eeefd688.png</code> |
+| Defold · Tame repeated sound effects | Defold Foundation | brand | [Primary source](https://defold.com/manuals/sound/) | [Original image](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| Phaser 4 · Play sound-effect markers | Phaser Studio | brand | [Primary source](https://phaser.io/oss/examples/v4.1.0/audio/Web%20Audio/view/audiosprite) | [Original image](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| Unreal · Shape the range of a sound | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/sound-attenuation-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| FMOD 2.04 · Play dialogue by key | Firelight Technologies / FMOD | brand | [Primary source](https://www.fmod.com/docs/2.04/studio/working-with-instruments.html#audio-table-instruments) | [Original image](https://github.com/fmod.png?size=256) | <code>logos/fmod-studio-361a7ba6cdd6.png</code> |
+| Unity · Swap voice clips by locale | Unity | brand | [Primary source](https://docs.unity3d.com/Packages/com.unity.localization@1.5/manual/QuickStartGuideWithVariants.html#localize-audio) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Ren’Py · Auto-match recorded voice lines | Ren’Py | brand | [Primary source](https://www.renpy.org/doc/html/voice.html#automatic-voice) | [Original image](https://avatars.githubusercontent.com/u/1900740?s=200&v=4) | <code>logos/renpy-guides-f056a19c72a1.png</code> |
+| Unity · Switch between gameplay and pause mixes | Unity | brand | [Primary source](https://docs.unity.com/en-us/engine/6000.6/manual/audio/mixer/mixer) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| MDN · Start web game audio after input | Mozilla / MDN Web Docs | brand | [Primary source](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Best_practices) | [Original image](https://avatars.githubusercontent.com/u/7565578?s=200&v=4) | <code>logos/mdn-guides-c08492436b33.png</code> |
+| Xbox Accessibility · Design subtitles and sound captions | Microsoft / Xbox | brand | [Primary source](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/104) | [Original image](https://avatars.githubusercontent.com/u/6154722?s=200&v=4) | <code>logos/microsoft-research-667f0dd915fa.png</code> |
 | ElevenLabs Sound Effects | ElevenLabs | brand | [Primary source](https://github.com/elevenlabs/elevenlabs-python) | [Original image](https://github.com/elevenlabs.png?size=256) | <code>logos/elevenlabs-sfx-61d3a1f305ac.png</code> |
 | Stable Audio Open 1.0 | Stability AI | brand | [Primary source](https://stability.ai/) | [Original image](https://images.squarespace-cdn.com/content/v1/6213c340453c3f502425776e/4e38b1d7-350c-4fd8-ac08-114a3448f110/Stability-ai-logo-white-dot.png) | <code>logos/stable-audio-open-e030c46f6897.png</code> |
+| FMOD · Drive kart audio with RPM | Firelight Technologies / FMOD | brand | [Primary source](https://www.fmod.com/docs/2.03/unity/integration-tutorial.html) | [Original image](https://github.com/fmod.png?size=256) | <code>logos/fmod-studio-361a7ba6cdd6.png</code> |
+| Unreal · Generate a melody with MetaSounds | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/creating-procedural-music-with-metasounds) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Godot · Synchronize a beat to audio playback | Godot Engine | brand | [Primary source](https://store.godotengine.org/asset/godot-foundation/audio-bpm-sync-demo/) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| FMOD · Explore the original Celeste mix | Firelight Technologies / FMOD | brand | [Primary source](https://www.fmod.com/docs/2.04/studio/appendix-a-celeste.html) | [Original image](https://github.com/fmod.png?size=256) | <code>logos/fmod-studio-361a7ba6cdd6.png</code> |
+| Wwise · Audition a room’s reverb zone | Audiokinetic | brand | [Primary source](https://github.com/audiokinetic/Gyms/blob/main_24.1/Documentation/Gyms/README.md#single-collision-reverb-zone-with-room-tone) | [Original image](https://github.com/audiokinetic.png?size=256) | <code>logos/wwise-ed94a74801f3.png</code> |
 | ElevenLabs Music | ElevenLabs | brand | [Primary source](https://elevenlabs.io/docs/overview/capabilities/music) | [Original image](https://github.com/elevenlabs.png?size=256) | <code>logos/elevenlabs-sfx-61d3a1f305ac.png</code> |
 | ElevenLabs Speech Generation | ElevenLabs | brand | [Primary source](https://elevenlabs.io/docs/api-reference/text-to-speech/convert) | [Original image](https://github.com/elevenlabs.png?size=256) | <code>logos/elevenlabs-sfx-61d3a1f305ac.png</code> |
+| Woosh | Sony AI | brand | [Primary source](https://github.com/SonyResearch/Woosh) | [Original image](https://avatars.githubusercontent.com/u/23086292?s=200&v=4) | <code>logos/sony-research-78f20d8510fc.png</code> |
+| ControlFoley | Xiaomi Research | brand | [Primary source](https://github.com/xiaomi-research/controlfoley) | [Original image](https://avatars.githubusercontent.com/u/202599105?s=200&v=4) | <code>logos/xiaomi-research-1e2731b6e7c7.png</code> |
+| FlatSounds | NVIDIA Cosmos Lab | brand | [Primary source](https://research.nvidia.com/labs/cosmos-lab/flatsounds/) | [Original image](https://avatars.githubusercontent.com/u/1728152?s=200&v=4) | <code>logos/nvidia-research-cf982a397b6c.png</code> |
+| FoleyBench | Carnegie Mellon University / Sony AI | brand | [Primary source](https://gclef-cmu.org/foleybench/) | [Original image](https://avatars.githubusercontent.com/u/23086292?s=200&v=4) | <code>logos/sony-research-78f20d8510fc.png</code> |
 | Suno | Suno | brand | [Primary source](https://github.com/suno-ai) | [Original image](https://github.com/suno-ai.png?size=256) | <code>logos/suno-0f1bf086f91a.png</code> |
 | Google Lyria 3 | Google DeepMind | brand | [Primary source](https://github.com/google-deepmind) | [Original image](https://github.com/google-deepmind.png?size=256) | <code>logos/google-lyria-3-35f642e09ae9.png</code> |
 | Kenney Audio Assets | Kenney | creator | [Primary source](https://kenney.nl/support) | No published project mark | Maintainer name only |
-| Freesound | Music Technology Group (UPF) | brand | [Primary source](https://github.com/MTG/freesound) | [Original image](https://github.com/MTG.png?size=256) | <code>logos/freesound-cf4479803316.png</code> |
+| Freesound | Freesound · Music Technology Group (UPF) | brand | [Primary source](https://freesound.org/) | [Original image](https://freesound.org/apple-touch-icon.png) | <code>logos/freesound-0bfdcea6f19e.png</code> |
 | Bfxr | increpare | brand | [Primary source](https://github.com/increpare/bfxr2) | [Original image](https://raw.githubusercontent.com/increpare/bfxr2/master/favicon.svg) | <code>logos/bfxr-fda5c44e198c.png</code> |
 | Audacity | Audacity | brand | [Primary source](https://github.com/audacity/audacity) | [Original image](https://github.com/audacity.png?size=256) | <code>logos/audacity-5922eb2a131b.png</code> |
 | Piper TTS | Open Home Foundation | brand | [Primary source](https://github.com/OHF-Voice/piper1-gpl) | [Original image](https://github.com/OHF-Voice.png?size=256) | <code>logos/piper-tts-744a690630db.png</code> |
@@ -83,7 +291,17 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | howler.js | GoldFire Studios | brand | [Primary source](https://howlerjs.com/) | [Original image](https://howlerjs.com/assets/images/favicon.ico) | <code>logos/howler-js-bb93a4a901c2.ico</code> |
 | Godot · Game Audio | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
 | Audiokinetic Wwise | Audiokinetic | brand | [Primary source](https://github.com/audiokinetic) | [Original image](https://github.com/audiokinetic.png?size=256) | <code>logos/wwise-ed94a74801f3.png</code> |
+| ChipTone | SFB Games | brand | [Primary source](https://sfbgames.itch.io/chiptone) | [Original image](https://img.itch.zone/aW1nLzM3NzY2NzIucG5n/32x32%23/hQBCPK.png) | <code>logos/chiptone-59107ee454be.png</code> |
+| BeepBox | BeepBox | brand | [Primary source](https://www.beepbox.co/) | [Original image](https://www.beepbox.co/apple-touch-icon.png) | <code>logos/beepbox-2117f11fb383.png</code> |
+| Unity Audio Mixer | Unity | brand | [Primary source](https://docs.unity3d.com/Manual/AudioMixer.html) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unreal Engine MetaSounds | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-quick-start) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | Codex · Create Browser-based Games | OpenAI | brand | [Primary source](https://github.com/openai/codex) | [Original image](https://github.com/openai.png?size=256) | <code>logos/openai-cde5d42ad75d.png</code> |
+| Rosebud AI | Rosebud AI | brand | [Primary source](https://rosebud.ai/ai-game-creator) | [Original image](https://rosebud.ai/favicon.ico?favicon.14mhjy11zpd7n.ico) | <code>logos/rosebud-7d0cb32d255d.png</code> |
+| Unity Spark | Unity | brand | [Primary source](https://unity.com/spark) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Roblox Build | Roblox Corporation | brand | [Primary source](https://create.roblox.com/docs/ai/build) | [Original image](https://github.com/Roblox.png?size=256) | <code>logos/roblox-studio-0d832d2ea83a.png</code> |
+| Google AI Studio Build | Google | brand | [Primary source](https://ai.google.dev/gemini-api/docs/aistudio-build-mode) | [Original image](https://avatars.githubusercontent.com/u/43830688?s=200&v=4) | <code>logos/google-research-87403a8c3b23.png</code> |
+| GDevelop AI Agent | GDevelop | brand | [Primary source](https://gdevelop.io/blog/make-games-with-ai-agent-gdevelop-automated-prompt) | [Original image](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| Replit AI Game Builder | Replit | brand | [Primary source](https://replit.com/usecases/ai-game-builder) | [Original image](https://replit.com/cdn-cgi/imagedelivery/3caXs657xcWBvFz04GwEnw/marketing-favicon-rb-48-png/fullsize) | <code>logos/replit-agent-6bdf95eaecac.png</code> |
 | Godot Demo Projects | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
 | GDQuest · First 2D Game | GDQuest | brand | [Primary source](https://www.gdquest.com/library/first_2d_game_godot4_vampire_survivor/) | [Original image](https://github.com/GDQuest.png?size=256) | <code>logos/gdquest-9b58a051e485.png</code> |
 | Unity · 2D Tech Demos | Unity | brand | [Primary source](https://github.com/Unity-Technologies/2d-techdemos) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
@@ -91,6 +309,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Lyra Sample Game | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | Phaser · Examples | Phaser / Phaser Studio | brand | [Primary source](https://github.com/phaserjs/phaser) | [Original image](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
 | GameGPT | AutoGame Research | brand | [Primary source](https://arxiv.org/html/2310.08067) | [Original image](https://autogame.ai/images/logo.svg) | <code>logos/autogame-research-e967543b6c83.svg</code> |
+| Google Playground | Google | brand | [Primary source](https://playground.google/) | [Original image](https://avatars.githubusercontent.com/u/43830688?s=200&v=4) | <code>logos/google-research-87403a8c3b23.png</code> |
+| Astrocade | Astrocade | brand | [Primary source](https://www.astrocade.com/) | [Original image](https://www.astrocade.com/) | <code>logos/astrocade-43e5893c3f7c.svg</code> |
 | OpenGame | The Chinese University of Hong Kong · MMLab | institution | [Primary source](https://github.com/leigest519/OpenGame) | [Original image](https://www.cuhk.edu.hk/english/images/fav-icons/apple-touch-icon.png) | <code>logos/the-chinese-university-of-hong-kong-mmlab-bc9252642a5a.png</code> |
 | MarioGPT | IT University of Copenhagen | institution | [Primary source](https://arxiv.org/html/2302.05981) | [Original image](https://en.itu.dk/svg/itu/logo_en.svg) | <code>logos/it-university-of-copenhagen-a4764ab8996e.svg</code> |
 | GAVEL | New York University · Tandon School of Engineering | institution | [Primary source](https://arxiv.org/html/2407.09388) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -98,61 +318,128 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Agent Game Forge | Agent Game Forge · 0x0funky | brand | [Primary source](https://github.com/0x0funky/agent-game-forge) | [Original image](https://raw.githubusercontent.com/0x0funky/agent-game-forge/main/apps/web/public/ogf-logo-256.png) | <code>logos/agent-game-forge-0x0funky-43c95b0fa403.png</code> |
 | Text2Game | Song Li · boltomli | creator | [Primary source](https://github.com/boltomli/t2g) | No published project mark | Maintainer name only |
 | 3AGameFactory | OpenDCAI | brand | [Primary source](https://github.com/OpenDCAI/GameFactory-3A) | [Original image](https://avatars.githubusercontent.com/u/177615276?v=4) | <code>logos/opendcai-1d87e5fed141.png</code> |
+| GameCraft-Bench | GameCraft-Bench authors | brand | [Primary source](https://tongxuluo.github.io/gamecraft-bench-website/) | [Original image](https://tongxuluo.github.io/gamecraft-bench-website/static/images/favicon.png) | <code>logos/gamecraft-bench-54614a072683.png</code> |
+| UnityBench-Mini3D | Unity China | brand | [Primary source](https://github.com/Unity-China/UnityBench-Mini3D) | [Original image](https://github.com/Unity-China.png?size=256) | <code>logos/unitybench-mini3d-51c41ef5c8b3.jpg</code> |
+| GameASG-Bench | AReaL | brand | [Primary source](https://github.com/areal-project/GameASG-Bench) | [Original image](https://github.com/areal-project.png?size=256) | <code>logos/gameasg-bench-478b4fffe0f1.jpg</code> |
+| CEGame-Bench | Nanjing University | institution | [Primary source](https://arxiv.org/html/2610.26098) | [Original image](https://www.nju.edu.cn/images/favicon.png) | <code>logos/cegame-bench-a7ba0b2c7187.png</code> |
+| OpenGameEval | Roblox Corporation | brand | [Primary source](https://github.com/Roblox/open-game-eval) | [Original image](https://github.com/Roblox.png?size=256) | <code>logos/roblox-studio-0d832d2ea83a.png</code> |
+| A2Z GameSpec-Bench | KRAFTON | brand | [Primary source](https://a2z-gamespec-bench.github.io/) | [Original image](https://a2z-gamespec-bench.github.io/assets/favicon.png) | <code>logos/a2z-gamespec-bench-ac2cc44f985c.png</code> |
+| GameRecreationBench | GameRecreationBench authors | brand | [Primary source](https://gamerecreationbench.github.io/) | [Original image](https://gamerecreationbench.github.io/assets/mascot.png) | <code>logos/gamerecreationbench-ed6f1e4a0a18.png</code> |
+| PlayCraft | Weihao Cheng | creator | [Primary source](https://playcraft.cheng.website/) | No published project mark | Maintainer name only |
+| VibeGame | VibeGame authors | brand | [Primary source](https://vibegame.tettet.org/) | [Original image](https://vibegame.tettet.org/logo.svg) | <code>logos/vibegame-a579f7f74a65.svg</code> |
+| RuleSweeper | RuleSweeper authors | brand | [Primary source](https://rulesweeper.vercel.app/) | [Original image](https://rulesweeper.vercel.app/icon.svg) | <code>logos/rulesweeper-514d2a97e87b.svg</code> |
+| Mortar | Robotics, Autonomous Intelligence and Learning Lab | institution | [Primary source](https://www.raillab.org/publication/nasir-2026-mortar/) | [Original image](https://www.raillab.org/media/icon_hu0e7c9926680c85e6e3c2a042586bf509_39129_180x180_fill_lanczos_center_3.png) | <code>logos/mortar-f8110c941919.png</code> |
+| AgentOdyssey | AgentOdyssey authors | brand | [Primary source](https://agentodyssey.github.io/) | [Original image](https://agentodyssey.github.io/img/logo.png) | <code>logos/agentodyssey-8c83530a9c7f.png</code> |
+| Agentic PCG | New York University · Game Innovation Lab | institution | [Primary source](https://zehua-jiang.github.io/AgenticPCG/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
+| Procedural Content Metageneration | New York University · Game Innovation Lab | institution | [Primary source](https://matt-quant-heads-io.github.io/procedural-content-metageneration/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
+| Godot · A Player State Machine | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot-demo-projects/tree/master/2d/finite_state_machine) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Unity · Ride a Moving Platform | Unity | brand | [Primary source](https://github.com/Unity-Technologies/CharacterControllerSamples/blob/master/_Documentation/Tutorial/tutorial-movingplatforms.md) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| raylib · Compare Five Platformer Cameras | arvyy / raylib | brand | [Primary source](https://github.com/raysan5/raylib/blob/master/examples/core/core_2d_camera_platformer.c) | [Original image](https://raw.githubusercontent.com/raysan5/raylib/master/logo/raylib_256x256.png) | <code>logos/raylib-d89bf0333a7b.png</code> |
+| GDevelop · Health, Shields and Regeneration | VictrisGames / GDevelop | brand | [Primary source](https://gdevelop.io/game-example/free/health-with-shield) | [Original image](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| Defold · Tune a Platformer Jump | Defold Foundation | brand | [Primary source](https://defold.com/tutorials/platformer/) | [Original image](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| Godot · A* on a 2D Grid | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot-demo-projects/tree/master/2d/navigation_astar) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| GDevelop · Generate a Dungeon or Cave | VictrisGames / GDevelop | brand | [Primary source](https://gdevelop.io/game-example/free/dungeon-generator) | [Original image](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| GDevelop · Move Units on a Hex Grid | D8H / GDevelop | brand | [Primary source](https://gdevelop.io/game-example/free/tactical-game-grid-movement) | [Original image](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| PuzzleScript · Push Multi-Cell Crates | increpare | brand | [Primary source](https://www.puzzlescript.net/Documentation/rigidbodies.html) | [Original image](https://www.puzzlescript.net/Documentation/ico/favicon.ico) | <code>logos/puzzlescript-de127e345d8f.png</code> |
+| Unity 6 · Build a Turn-Based Roguelike | Unity | brand | [Primary source](https://learn.unity.com/course/2d-roguelike-tutorial/unity-version?version=6.0) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unreal Engine · An NPC That Patrols and Pursues | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---quick-start-guide) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unity · Quest Steps in Chop Chop | Unity | brand | [Primary source](https://github.com/UnityTechnologies/open-project-1) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| inkle · The Intercept Story Source | inkle | brand | [Primary source](https://github.com/inkle/the-intercept) | [Original image](https://www.inklestudios.com/ink/img/ink-logo.png) | <code>logos/ink-53ff661a6942.png</code> |
+| Roblox Studio · Interact with a Dungeon Door | Roblox Corporation | brand | [Primary source](https://create.roblox.com/docs/tutorials/use-case-tutorials/ui/proximity-prompts) | [Original image](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) | <code>logos/roblox-studio-product-68d616978f46.webp</code> |
+| Roblox Studio · Run a Team Round | Roblox Corporation | brand | [Primary source](https://create.roblox.com/docs/tutorials/curriculums/gameplay-scripting/add-rounds) | [Original image](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) | <code>logos/roblox-studio-product-68d616978f46.webp</code> |
+| Godot · Multiplayer Bomber | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot-demo-projects/tree/master/networking/multiplayer_bomber) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Split the Screen as Players Separate | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot-demo-projects/tree/master/viewport/dynamic_split_screen) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Defold · Two-Player Tic-Tac-Toe with Nakama | Defold Foundation | brand | [Primary source](https://defold.com/2021/03/02/Creating-online-games-using-Nakama-and-Defold/) | [Original image](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| Unreal Engine · Cropout Strategy Sample | Epic Games / Unreal Engine | brand | [Primary source](https://www.fab.com/listings/bd733d81-7c29-44fe-b53f-65b14d06a9e2) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Bevy · Alien Cake Addict | Bevy | brand | [Primary source](https://bevy.org/examples/games/alien-cake-addict/) | [Original image](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
+| Phaser 4 · Card Memory Game | Phaser / Phaser Studio | brand | [Primary source](https://www.phaser.io/oss/examples/v4.1.0/games/card%20memory/view/card-memory) | [Original image](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| Godot · Navigate a Menu Without a Mouse | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/stable/tutorials/ui/gui_navigation.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| GameMaker · Towers vs. Monsters | GameMaker / Opera | brand | [Primary source](https://gamemaker.io/en/blog/towers-vs-monsters-template) | [Original image](https://gamemaker.io/next/images/icons/apple-touch-icon.png) | <code>logos/gamemaker-product-07d6eeefd688.png</code> |
+| Godot · Keep a follow camera outside walls | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/4.7/tutorials/3d/spring_arm.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Build the 3D Squash the Creeps game | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/4.7/getting_started/first_3d_game/index.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Dodge the Creeps in C# | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/mono/dodge_the_creeps) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Godot · Explore a multidirectional 3D platformer | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot-demo-projects/tree/4.7-6ad6167/3d/platformer) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Roblox Studio · Platformer template | Roblox Corporation | brand | [Primary source](https://create.roblox.com/docs/resources/roblox-connect) | [Original image](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) | <code>logos/roblox-studio-product-68d616978f46.webp</code> |
+| MonoGame · Platformer 2D sample solution | MonoGame Foundation | brand | [Primary source](https://github.com/MonoGame/MonoGame.Samples/tree/3.8.4/Platformer2D) | [Original image](https://github.com/MonoGame.png?size=256) | <code>logos/monogame-cc76254c870c.png</code> |
+| raylib · Game template with build files | raylib | brand | [Primary source](https://github.com/raysan5/raylib-game-template) | [Original image](https://raw.githubusercontent.com/raysan5/raylib/master/logo/raylib_256x256.png) | <code>logos/raylib-d89bf0333a7b.png</code> |
+| LÖVE · BYTEPATH project source | a327ex / BYTEPATH | creator | [Primary source](https://github.com/a327ex/BYTEPATH) | No published project mark | Maintainer name only |
+| Ren’Py · The Question sample project | Ren’Py | brand | [Primary source](https://github.com/renpy/renpy/tree/master/the_question) | [Original image](https://avatars.githubusercontent.com/u/1900740?s=200&v=4) | <code>logos/renpy-guides-f056a19c72a1.png</code> |
+| PuzzleScript · Basic crate-pushing project | increpare | brand | [Primary source](https://raw.githubusercontent.com/increpare/PuzzleScript/master/src/demo/sokoban_basic.txt) | [Original image](https://www.puzzlescript.net/Documentation/ico/favicon.ico) | <code>logos/puzzlescript-de127e345d8f.png</code> |
+| Babylon.js · Summer Festival project | Babylon.js | brand | [Primary source](https://github.com/BabylonJS/SummerFestival) | [Original image](https://raw.githubusercontent.com/BabylonJS/Brand-Toolkit/master/babylon_logo/fullColor/babylon_logo_color.svg) | <code>logos/babylonjs-a78d5e177b76.svg</code> |
+| Unity Learn · Roll-a-ball | Unity | brand | [Primary source](https://learn.unity.com/course/roll-a-ball/unity-version?version=6.0) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity Learn · Create with VR | Unity | brand | [Primary source](https://learn.unity.com/course/create-with-vr/unity-version?version=6.2) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity Learn · Follow and Orbit with Cinemachine | Unity | brand | [Primary source](https://learn.unity.com/course/programming-interactions-with-c-scripting-in-unity/unit/module-3-cinemachine-setup?version=6.0) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity · Megacity Metro | Unity | brand | [Primary source](https://github.com/Unity-Technologies/megacity-metro) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity · Dragon Crashers UI Toolkit Sample | Unity | brand | [Primary source](https://unity.com/blog/try-the-new-ui-toolkit-sample-now-available-on-the-asset-store) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unreal Engine · Build a reusable Blueprint launchpad | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/quick-start-guide-for-blueprints-visual-scripting-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Unreal Engine · Share an interaction between a lamp and a door | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/interface-quick-start-guide-in-unreal-engine?application_version=5.6) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Stack O Bot · Blueprint platformer project | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/stack-o-bot-sample-game-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | AutoUE | Pluto156 | creator | [Primary source](https://github.com/Pluto156/AutoUE) | No published project mark | Maintainer name only |
 | UniGen | yxwan123 | creator | [Primary source](https://github.com/yxwan123/UniGen) | No published project mark | Maintainer name only |
+| SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
+| PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
+| PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
 | Tiled | Tiled | brand | [Primary source](https://github.com/mapeditor/tiled) | [Original image](https://github.com/mapeditor.png?size=256) | <code>logos/tiled-e0d04ed07bb5.png</code> |
+| TrenchBroom | TrenchBroom | brand | [Primary source](https://trenchbroom.github.io/) | [Original image](https://trenchbroom.github.io/images/logo.png) | <code>logos/trenchbroom-3e6fa414a1c0.png</code> |
+| ink and Inky | inkle | brand | [Primary source](https://www.inklestudios.com/ink/) | [Original image](https://www.inklestudios.com/ink/img/ink-logo.png) | <code>logos/ink-53ff661a6942.png</code> |
+| Machinations | Machinations | brand | [Primary source](https://machinations.io/games) | [Original image](https://machinations.io/icon-192.png) | <code>logos/machinations-cda70c9592a1.png</code> |
+| PuzzleScript | increpare | brand | [Primary source](https://www.puzzlescript.net/) | [Original image](https://www.puzzlescript.net/Documentation/ico/favicon.ico) | <code>logos/puzzlescript-de127e345d8f.png</code> |
+| Roblox Studio · Greybox Island Jump | Roblox Corporation | brand | [Primary source](https://create.roblox.com/docs/tutorials/curriculums/core/building/greybox-a-playable-area) | [Original image](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) | <code>logos/roblox-studio-product-68d616978f46.webp</code> |
+| Defold · Magic Link Puzzle | Defold Foundation | brand | [Primary source](https://defold.com/tutorials/magic-link/) | [Original image](https://raw.githubusercontent.com/defold/assets-defold/master/assets-defold/logo/logo-ver-classic.svg) | <code>logos/defold-fdc6d933da1c.svg</code> |
+| GDevelop · Dialogue Trees with Yarn | GDevelop | brand | [Primary source](https://wiki.gdevelop.io/gdevelop5/all-features/dialogue-tree/) | [Original image](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| Godot · Build a 3D Navigation Scene | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_introduction_3d.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Unity · Boss Room Co-op RPG | Unity | brand | [Primary source](https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unreal Engine · Blueprint Coin Pickup and Counter | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/module-3-create-a-coin-pickup-with-modeling-tools-and-blueprints) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Bevy · Breakout in Rust | Bevy | brand | [Primary source](https://bevy.org/examples/games/breakout/) | [Original image](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
+| Phaser 3 · Build a Star-Collecting Platformer | Phaser / Phaser Studio | brand | [Primary source](https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game) | [Original image](https://github.com/phaserjs.png?size=256) | <code>logos/phaser-phaser-studio-68512df3fcdf.png</code> |
+| GameMaker · Build a First RPG | GameMaker / Opera | brand | [Primary source](https://gamemaker.io/en/tutorials/how-to-make-an-rpg) | [Original image](https://gamemaker.io/next/images/icons/apple-touch-icon.png) | <code>logos/gamemaker-product-07d6eeefd688.png</code> |
+| GameMaker · Build a Slot Inventory in GML | GameMaker / Opera | brand | [Primary source](https://gamemaker.io/en/tutorials/coffee-break-tutorials-simple-inventory-gml) | [Original image](https://gamemaker.io/next/images/icons/apple-touch-icon.png) | <code>logos/gamemaker-product-07d6eeefd688.png</code> |
+| GDevelop · Add a Two-Player Lobby | GDevelop | brand | [Primary source](https://wiki.gdevelop.io/gdevelop5/all-features/multiplayer/) | [Original image](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
+| Git LFS | Git LFS project | brand | [Primary source](https://github.com/git-lfs/git-lfs) | [Original image](https://git-lfs.com/favicon.png) | <code>logos/git-lfs-f2ebeab76f79.png</code> |
+| Perforce P4 (Helix Core) | Perforce Software | brand | [Primary source](https://www.perforce.com/products/p4) | [Original image](https://www.perforce.com/themes/custom/p4base/assets/favicons/p4/android-chrome-192x192.png) | <code>logos/perforce-p4-4bc020870c10.png</code> |
+| Nakama | Heroic Labs | brand | [Primary source](https://heroiclabs.com/docs/nakama/) | [Original image](https://heroiclabs.com/images/brand/Nakama.e0f2609d288d494df7ebc78e4173c0bbbc626c31fffe00f549fb26663bc29d52.svg) | <code>logos/nakama-e0f2609d288d.svg</code> |
 | Level Design Book · unofficial design skill | The Level Design Book · unofficial adaptation | creator | [Primary source](https://book.leveldesignbook.com/appendix/about) | No published project mark | Maintainer name only |
-| Convai | Convai | brand | [Primary source](https://convai.com/) | [Original image](https://cdn.prod.website-files.com/66f6655083b0f778e338eebf/66fb9e2f3b4c9acafeeeca64_Group%20654947.png) | <code>logos/convai-da09160535bb.png</code> |
-| Inworld Agent Runtime | Inworld AI | brand | [Primary source](https://docs.inworld.ai/character-studio-deprecation) | [Original image](https://inworld.ai/) | <code>logos/inworld-ae122592c46b.svg</code> |
-| NVIDIA ACE for Games | NVIDIA | brand | [Primary source](https://developer.nvidia.com/ace-for-games) | [Original image](https://www.nvidia.com/content/nvidiaGDC/us/en_US/about-nvidia/legal-info/logo-brand-usage/_jcr_content/root/responsivegrid/nv_container_392921705/nv_container/nv_image.coreimg.svg/1776076920288/nvidia-logo-vert.svg) | <code>logos/nvidia-research-eeccd683f64c.svg</code> |
-| Playwright MCP | Microsoft / Playwright | brand | [Primary source](https://github.com/microsoft/playwright-mcp) | [Original image](https://playwright.dev/img/playwright-logo.svg) | <code>logos/microsoft-playwright-42a5ff460d7c.svg</code> |
-| GUT · Godot Unit Test | GUT / bitwes | brand | [Primary source](https://github.com/bitwes/Gut) | [Original image](https://raw.githubusercontent.com/bitwes/Gut/main/images/gut_logo_256x256.png) | <code>logos/gut-bitwes-df8cdf532c90.png</code> |
-| Unity Test Framework | Unity | brand | [Primary source](https://github.com/Unity-Technologies/2d-techdemos) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
-| Unreal · Automation Test Framework | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
-| GameDevBench | Carnegie Mellon University | institution | [Primary source](https://arxiv.org/html/2602.11103) | [Original image](https://live-cmu-brand.pantheonsite.io/sites/default/files/cmu-brand-files/inline-images/cmu-wordmark-square-w-on-r%201.png) | <code>logos/carnegie-mellon-university-c40d43eb19fa.png</code> |
-| GameXpert-Bench | Institute of Automation, Chinese Academy of Sciences | institution | [Primary source](https://arxiv.org/html/2608.21833) | [Original image](https://ia.cas.cn/images/favicon.png) | <code>logos/institute-of-automation-chinese-academy-of-sciences-1568edd09a70.png</code> |
-| GameGen-Verifier | The Chinese University of Hong Kong | institution | [Primary source](https://arxiv.org/pdf/2605.07442) | [Original image](https://www.cuhk.edu.hk/english/images/fav-icons/apple-touch-icon.png) | <code>logos/the-chinese-university-of-hong-kong-mmlab-bc9252642a5a.png</code> |
-| GameEngineBench | Nitrode | brand | [Primary source](https://arxiv.org/html/2607.03525) | [Original image](https://nitrode.com/assets/nitrode/nitrode-mark.svg) | <code>logos/nitrode-140a4ff0a205.svg</code> |
-| Regression Games | Regression Games | brand | [Primary source](https://github.com/Regression-Games) | [Original image](https://github.com/Regression-Games.png?size=256) | <code>logos/regression-games-42b84c069d79.png</code> |
-| modl.ai | modl.ai | brand | [Primary source](https://github.com/modl-ai) | [Original image](https://github.com/modl-ai.png?size=256) | <code>logos/modl-ai-5ab80a9907ac.png</code> |
-| Unreal Engine · Gauntlet | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/gauntlet-automation-framework-overview-in-unreal-engine?lang=en-US) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
-| Xbox Accessibility Guidelines | Microsoft | brand | [Primary source](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines) | [Original image](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Microsoft-logo_rgb_c-gray_20?wid=120&hei=120) | <code>logos/microsoft-f4a787ffde7c.jpg</code> |
-| Playwright Test | Microsoft / Playwright | brand | [Primary source](https://playwright.dev/docs/test-snapshots) | [Original image](https://playwright.dev/img/playwright-logo.svg) | <code>logos/microsoft-playwright-42a5ff460d7c.svg</code> |
-| GameCI | GameCI contributors | creator | [Primary source](https://github.com/game-ci/unity-builder) | [Original image](https://raw.githubusercontent.com/game-ci/documentation/main/static/assets/images/game-ci-brand-logo-wordmark-light.svg) | <code>logos/gameci-a81a25dbfbf6.svg</code> |
-| GdUnit4 | Godot GdUnit Labs / Mike Schulze | creator | [Primary source](https://github.com/godot-gdunit-labs/gdUnit4) | [Original image](https://raw.githubusercontent.com/godot-gdunit-labs/gdUnit4/v6.2.3/icon.png) | <code>logos/gdunit4-ed176306a061.png</code> |
-| Unreal Insights | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-insights-in-unreal-engine) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
-| RenderDoc | RenderDoc / Baldur Karlsson | brand | [Primary source](https://github.com/baldurk/renderdoc) | [Original image](https://raw.githubusercontent.com/baldurk/renderdoc/v1.x/qrenderdoc/Resources/icon.ico) | <code>logos/renderdoc-6ded0bb24b4f.ico</code> |
-| Google Cloud Device Run | Google Cloud | brand | [Primary source](https://github.com/GoogleCloudPlatform) | [Original image](https://avatars.githubusercontent.com/u/2810941?s=200&v=4) | <code>logos/google-cloud-device-run-7acc3f66b3c1.png</code> |
 | CrazyGames | CrazyGames | brand | [Primary source](https://developer.crazygames.com/) | [Original image](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
 | Epic Games Store | Epic Games / Epic Games Store | brand | [Primary source](https://store.epicgames.com/en-US/distribution) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | GOG | GOG | brand | [Primary source](https://www.gog.com/pressroom/press-kit/) | [Original image](https://www.gog.com/pressroom/wp-content/uploads/2025/06/GOG_LOGO_DARK.png) | <code>logos/gog-e8ee9c8c97d9.png</code> |
 | itch.io | itch.io | brand | [Primary source](https://itch.io/press-kit) | [Original image](https://static.itch.io/images/app-icon.svg) | <code>logos/itch-io-7c7c74347fbf.svg</code> |
 | Steam | Valve / Steam | brand | [Primary source](https://partner.steamgames.com/) | [Original image](https://store.fastly.steamstatic.com/public/shared/images/header/logo_steam.svg?t=962016) | <code>logos/steam-ec1098f56177.svg</code> |
+| Godot 4.7 · Host a Web export | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/4.7/tutorials/export/exporting_for_web.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Unity 6.6 · Deploy a compressed Web build | Unity | brand | [Primary source](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/webgl/building-distribution/deploying) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unity 6.6 · Build and sign an iOS player | Unity | brand | [Primary source](https://docs.unity.com/en-us/engine/6000.6/manual/platform-specific/iphone/ios-building-and-delivering/build-process) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| Unreal 5.9 · Package a desktop game | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/packaging-your-project) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Ren’Py · Package a visual novel for desktop | Ren’Py | brand | [Primary source](https://www.renpy.org/doc/html/build.html) | [Original image](https://avatars.githubusercontent.com/u/1900740?s=200&v=4) | <code>logos/renpy-guides-f056a19c72a1.png</code> |
+| GameCI · Produce Unity build artifacts | GameCI | brand | [Primary source](https://game.ci/docs/github/builder/) | [Original image](https://avatars.githubusercontent.com/u/66185740?s=200&v=4) | <code>logos/game-ci-guides-49463082483b.png</code> |
+| Steamworks · Release a Steam Playtest | Valve / Steam | brand | [Primary source](https://partner.steamgames.com/doc/features/playtest) | [Original image](https://store.fastly.steamstatic.com/public/shared/images/header/logo_steam.svg?t=962016) | <code>logos/steam-ec1098f56177.svg</code> |
+| Steamworks · Prepare for Steam hardware review | Valve / Steam | brand | [Primary source](https://partner.steamgames.com/doc/steamhardware/compat) | [Original image](https://store.fastly.steamstatic.com/public/shared/images/header/logo_steam.svg?t=962016) | <code>logos/steam-ec1098f56177.svg</code> |
+| TestFlight · Share a beta with an external group | Apple | brand | [Primary source](https://developer.apple.com/help/app-store-connect/test-a-beta-version/invite-external-testers) | [Original image](https://developer.apple.com/favicon.ico) | <code>logos/app-store-connect-ff40def61657.ico</code> |
+| Google Play · Deliver a build to a test track | Google Play | brand | [Primary source](https://support.google.com/googleplay/android-developer/answer/9845334?hl=en) | [Original image](https://play-lh.googleusercontent.com/JJzBMVRfYKzXk7cz_dUPoAzjXMpxoWp9Kuj3LLSC1Op1ytEPN2cMooJI7t6DlD4IYCAZOIKpHDLNlVAOBZqfgCE=w240-h480) | <code>logos/google-play-console-288b72849af4.png</code> |
+| CrazyGames · Preview a build and enter Basic Launch | CrazyGames | brand | [Primary source](https://docs.crazygames.com/#launching-on-crazygames) | [Original image](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
+| Poki · Upload a prototype and prepare for release | Poki | brand | [Primary source](https://developers.poki.com/guide/adding-your-game) | [Original image](https://avatars.githubusercontent.com/u/12169411?s=200&v=4) | <code>logos/poki-developers-211c0e4eecd8.png</code> |
+| Roblox · Publish a start place and choose its audience | Roblox | brand | [Primary source](https://create.roblox.com/docs/production/publishing/publish-games-and-places) | [Original image](https://media.githubusercontent.com/media/Roblox/creator-docs/main/content/en-us/assets/feeds/studio_icon.webp) | <code>logos/roblox-studio-product-68d616978f46.webp</code> |
+| Ren’Py · Translate dialogue, menus and fonts | Ren’Py | brand | [Primary source](https://www.renpy.org/doc/html/translation.html) | [Original image](https://avatars.githubusercontent.com/u/1900740?s=200&v=4) | <code>logos/renpy-guides-f056a19c72a1.png</code> |
 | Google Play Console | Google Play | brand | [Primary source](https://play.google.com/store/apps/details?id=com.google.android.apps.playconsole) | [Original image](https://play-lh.googleusercontent.com/JJzBMVRfYKzXk7cz_dUPoAzjXMpxoWp9Kuj3LLSC1Op1ytEPN2cMooJI7t6DlD4IYCAZOIKpHDLNlVAOBZqfgCE=w240-h480) | <code>logos/google-play-console-288b72849af4.png</code> |
 | App Store Connect | Apple | brand | [Primary source](https://developer.apple.com/app-store-connect/) | [Original image](https://developer.apple.com/favicon.ico) | <code>logos/app-store-connect-ff40def61657.ico</code> |
 | Poki for Developers | Poki | brand | [Primary source](https://github.com/poki) | [Original image](https://avatars.githubusercontent.com/u/12169411?s=200&v=4) | <code>logos/poki-developers-211c0e4eecd8.png</code> |
-| Tencent HY-World 2.0 | Tencent Hunyuan | brand | [Primary source](https://github.com/Tencent-Hunyuan/HY-World-2.0) | [Original image](https://avatars.githubusercontent.com/u/210980732?v=4) | <code>logos/tencent-hunyuan-547abf65938b.png</code> |
-| SolarRenderer | National University of Singapore | institution | [Primary source](https://enderfga.cn/SolarRenderer/) | [Original image](https://www.comp.nus.edu.sg/wp-content/uploads/2023/09/cropped-favicon-180x180.png) | <code>logos/national-university-of-singapore-208339f730ed.png</code> |
-| StreamRender-H3 | NVIDIA Research | brand | [Primary source](https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/) | [Original image](https://www.nvidia.com/content/nvidiaGDC/us/en_US/about-nvidia/legal-info/logo-brand-usage/_jcr_content/root/responsivegrid/nv_container_392921705/nv_container/nv_image.coreimg.svg/1776076920288/nvidia-logo-vert.svg) | <code>logos/nvidia-research-eeccd683f64c.svg</code> |
-| Code World Model: Coding Agent as World Brain | Westlake University | institution | [Primary source](https://buaacyw.github.io/cwm/) | [Original image](https://en.westlake.edu.cn/images/header_icon_color.png) | <code>logos/westlake-university-0523b293fb55.png</code> |
-| Programmable World Model | Alaya Lab | brand | [Primary source](https://alaya-lab.github.io/pwm/) | [Original image](https://alayalab.ai/assets/brand/alaya-lab-icon-dark.svg) | <code>logos/alaya-lab-5a8322ca3e48.svg</code> |
-| CoDeR — Code Plans, Diffusion Renders | University of Science and Technology of China | institution | [Primary source](https://arxiv.org/html/2609.26458v1) | [Original image](https://en.ustc.edu.cn/images/school-icon.png) | <code>logos/university-of-science-and-technology-of-china-e21fee5bdb8d.png</code> |
-| Magpie: Real-Time World Renderer for Interactive Games | Nanjing University | institution | [Primary source](https://arxiv.org/pdf/2608.27168) | [Original image](https://cs.nju.edu.cn/_upload/site/00/42/66/logo.png) | <code>logos/nanjing-university-d605e6af946b.png</code> |
-| SolarWM | The Chinese University of Hong Kong, Shenzhen | institution | [Primary source](https://junchao-cs.github.io/SolarWM-Web/) | [Original image](https://www.cuhk.edu.cn/sites/default/files/zh-hans_logo.png) | <code>logos/the-chinese-university-of-hong-kong-shenzhen-school-of-data--afe7ceb4b29f.png</code> |
-| WorldCoder | Cornell University | institution | [Primary source](https://arxiv.org/html/2402.12275v1) | [Original image](https://www.cs.cornell.edu/themes/custom/computer_science/logo.svg) | <code>logos/cornell-university-8858dc0430e1.svg</code> |
-| GIF-MCTS / Code World Models Benchmark | Aalto University | institution | [Primary source](https://sites.google.com/view/code-world-models/home) | [Original image](https://www.aalto.fi/sites/default/files/favicons/apple-touch-icon.png) | <code>logos/aalto-university-c704d8cdfabc.png</code> |
-| Code World Models for General Game Playing | Google DeepMind | brand | [Primary source](https://arxiv.org/html/2510.04542v1) | [Original image](https://avatars.githubusercontent.com/u/8596759?s=200&v=4) | <code>logos/google-deepmind-377933de024e.png</code> |
-| PoE-World | Cornell University | institution | [Primary source](https://arxiv.org/pdf/2505.10819) | [Original image](https://www.cs.cornell.edu/themes/custom/computer_science/logo.svg) | <code>logos/cornell-university-8858dc0430e1.svg</code> |
-| FactorSim | Stanford University | institution | [Primary source](https://cs.stanford.edu/~sunfanyun/factorsim/) | [Original image](https://www-media.stanford.edu/assets/favicon/apple-touch-icon-180x180.png) | <code>logos/stanford-university-28c9f9e81778.png</code> |
-| Genie: Generative Interactive Environments | Google DeepMind | brand | [Primary source](https://arxiv.org/html/2402.15391v1) | [Original image](https://avatars.githubusercontent.com/u/8596759?s=200&v=4) | <code>logos/google-deepmind-377933de024e.png</code> |
-| Genie 3 / Project Genie | Google DeepMind | brand | [Primary source](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) | [Original image](https://avatars.githubusercontent.com/u/8596759?s=200&v=4) | <code>logos/google-deepmind-377933de024e.png</code> |
-| GameNGen — Diffusion Models Are Real-Time Game Engines | Google Research | brand | [Primary source](https://gamengen.github.io/) | [Original image](https://avatars.githubusercontent.com/u/43830688?s=200&v=4) | <code>logos/google-research-87403a8c3b23.png</code> |
-| DIAMOND — Diffusion for World Modeling | University of Geneva | institution | [Primary source](https://diamond-wm.github.io/) | [Original image](https://www.unige.ch/cdn/themes/unige2016/img/unige-logo.svg) | <code>logos/university-of-geneva-1463fc8ebff6.svg</code> |
-| GameFactory | The University of Hong Kong | institution | [Primary source](https://github.com/KlingAIResearch/GameFactory) | [Original image](https://www.hku.hk/etc.clientlibs/hkucms/clientlibs/clientlib-site/resources/apple-touch-icon-180x180.png) | <code>logos/the-university-of-hong-kong-9f73767c00f9.png</code> |
-| Oasis: A Universe in a Transformer | Decart | brand | [Primary source](https://oasis-model.github.io/) | [Original image](https://cdn.prod.website-files.com/69a974f0b1fffb03644ecf2c/69ac71152873beed5390c042_footer-signet.svg) | <code>logos/decart-6ca0a89a6eb1.svg</code> |
-| World Labs Atlas | World Labs | brand | [Primary source](https://worldlabs.ai/atlas) | [Original image](https://www.worldlabs.ai/icon.svg) | <code>logos/world-labs-d497d3eca146.svg</code> |
+| Cocos Creator · Build a WeChat Mini Game | Cocos | brand | [Primary source](https://docs.cocos.com/creator/3.8/manual/en/editor/publish/publish-wechatgame.html) | [Original image](https://docs.cocos.com/creator/3.8/manual/logo.png) | <code>logos/cocos-creator-287d9b1d90b9.png</code> |
+| Godot · Export an Android Game | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| Unreal Engine · Localize Game Text | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/localization-tools-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| itch.io · Publish a Playable HTML5 Build | itch.io | brand | [Primary source](https://itch.io/docs/creators/html5) | [Original image](https://static.itch.io/images/app-icon.svg) | <code>logos/itch-io-7c7c74347fbf.svg</code> |
+| Steamworks · Deliver a Build with SteamPipe | Valve / Steam | brand | [Primary source](https://partner.steamgames.com/doc/sdk/uploading) | [Original image](https://store.fastly.steamstatic.com/public/shared/images/header/logo_steam.svg?t=962016) | <code>logos/steam-ec1098f56177.svg</code> |
 
 ## Attribution notes
+
+### GPT-6.2 Sol
+
+The OpenAI organization mark identifies the provider of GPT-6.2 Sol.
+
+### Claude Sonnet 5.5
+
+The Claude product site's SVG icon identifies the Claude model family.
+
+### Gemini 4 Neon
+
+The official Gemini app declares this four-color sparkle as its product icon.
 
 ### OpenAI Codex
 
@@ -178,17 +465,49 @@ Exact Cline project icon referenced at the top of the official README.
 
 Exact logo linked by the official project README.
 
+### Google Antigravity
+
+Google's Antigravity site publishes this product mark in its page header metadata.
+
+### Qoder
+
+The global Qoder homepage supplies the original Qoder product mark.
+
+### TRAE · TraeCode
+
+The TRAE product website references this icon on its own CDN.
+
+### Kiro
+
+The Kiro site publishes this application icon as its official touch icon.
+
+### Qwen Code
+
+The project's official Qwen Code documentation supplies this product icon.
+
+### Kilo Code
+
+This application icon is linked by the official Kilo product site.
+
+### goose
+
+The goose repository includes the icon used by the project's documentation.
+
+### JetBrains Junie
+
+Junie's own JetBrains product site publishes this touch icon.
+
+### Devin Desktop
+
+The official Devin Desktop site supplies this Devin product icon.
+
+### Replit Agent
+
+The official Replit product page serves this Replit brand mark.
+
 ### OpenHands · Agent Canvas
 
 Official OpenHands README logo; the Software Agent SDK is maintained in the same OpenHands organization.
-
-### OpenHands Software Agent SDK
-
-Official OpenHands README logo; the Software Agent SDK is maintained in the same OpenHands organization.
-
-### Claude Agent SDK
-
-Official Anthropic product and SDK. The organization avatar is an official corporate mark.
 
 ### mini-swe-agent
 
@@ -202,33 +521,13 @@ AGENTS.md explicitly states current stewardship by the Agentic AI Foundation und
 
 The official format website states Agent Skills was originally developed by Anthropic. Label as creator; the open format is adopted across the ecosystem.
 
-### MCP for Unity
-
-Exact MCP for Unity project logo from its README. Independent community integration, explicitly not affiliated with Unity Technologies. The operator guide belongs to the same repository.
-
 ### Unity-MCP Operator Guide
 
 Exact MCP for Unity project logo from its README. Independent community integration, explicitly not affiliated with Unity Technologies. The operator guide belongs to the same repository.
 
-### Godot MCP · Coding-Solo
-
-ownership is confirmed by the repository and creator profile, but no independent project graphic logo was found. The README has Godot ASCII art only. Do not use a default identicon, a personal photograph, or the Godot engine logo as creator branding.
-
-### MCP for Blender
-
-The repository credits Siddharth Ahuja and states the community project is independent of the Blender Foundation. The project site's square mark matches the branding in the repository banner and identifies MCP for Blender.
-
-### Unreal MCP · chongdashu
-
-repository ownership is chongdashu; the linked creator profile identifies AI Oriented Dev and aioriented.dev. No project/creator brand image has been confirmed. Do not use Epic/Unreal branding as an implied creator.
-
 ### Unity Agent Plugin
 
 Unity's own product documentation identifies the official plugin, with source under the Unity-Technologies organization. Use the official organization's brand image; this attribution applies to the official plugin, not independent Unity MCP bridges.
-
-### MCP Unity Editor
-
-The independent repository is maintained by CoderGamester, whose profile names Miguel Tomas. The file index has no project image mark and the README uses ASCII art and third-party badges. The maintainer avatar is a personal photograph, so it is not used as a brand logo. Do not attribute this third-party plugin to Unity or to the maintainer's employer.
 
 ### Cursor
 
@@ -237,6 +536,62 @@ Cursor’s own site icon identifies the editor. The project links to the publish
 ### GitHub Copilot
 
 The GitHub site icon identifies the publisher of Copilot. The brand toolkit documents the product lockup.
+
+### Unity CLI MCP
+
+The engine publisher documents this MCP server in its own editor documentation. The mark identifies the publisher of this integration.
+
+### Unreal Editor MCP
+
+The engine publisher documents this MCP server in its own editor documentation. The mark identifies the publisher of this integration.
+
+### Roblox Studio MCP
+
+The engine publisher documents this MCP server in its own editor documentation. The mark identifies the publisher of this integration.
+
+### Phaser Editor MCP
+
+The engine publisher documents this MCP server in its own editor documentation. The mark identifies the publisher of this integration.
+
+### Cocos Creator MCP
+
+The project repository identifies harady as its maintainer. The engine mark in the directory labels compatibility; maintainer attribution is shown as text.
+
+### Defold MCP
+
+The project repository identifies zrnge as its maintainer. The engine mark in the directory labels compatibility; maintainer attribution is shown as text.
+
+### GMS MCP
+
+The project repository identifies Ampersand Game Studios as its maintainer. The engine mark in the directory labels compatibility; maintainer attribution is shown as text.
+
+### MCP for Unity
+
+Exact MCP for Unity project logo from its README. Independent community integration, explicitly not affiliated with Unity Technologies. The operator guide belongs to the same repository.
+
+### Godot MCP · Coding-Solo
+
+ownership is confirmed by the repository and creator profile, but no independent project graphic logo was found. The README has Godot ASCII art only. Do not use a default identicon, a personal photograph, or the Godot engine logo as creator branding.
+
+### Unreal MCP · chongdashu
+
+repository ownership is chongdashu; the linked creator profile identifies AI Oriented Dev and aioriented.dev. No project/creator brand image has been confirmed. Do not use Epic/Unreal branding as an implied creator.
+
+### MCP Unity Editor
+
+The independent repository is maintained by CoderGamester, whose profile names Miguel Tomas. The file index has no project image mark and the README uses ASCII art and third-party badges. The maintainer avatar is a personal photograph, so it is not used as a brand logo. Do not attribute this third-party plugin to Unity or to the maintainer's employer.
+
+### GDevelop MCP
+
+Original GDevelop G logo (purple background).svg from GDevelop_press_kit/GDevelop - Press Kit/Logos/ in the official media archive linked by the GDevelop website. The archive identifies GDevelop Ltd as the trademark holder. Original paths, colors and aspect ratio are retained.
+
+### MCP for Blender
+
+The repository credits Siddharth Ahuja and states the community project is independent of the Blender Foundation. The project site's square mark matches the branding in the repository banner and identifies MCP for Blender.
+
+### PlayCanvas Editor MCP Server
+
+The PlayCanvas Developer Site uses this icon to identify its engine and editor documentation.
 
 ### Godot Engine
 
@@ -248,11 +603,11 @@ Official Unity editor documentation, test framework, and demos. This association
 
 ### Unreal Engine
 
-Official Epic Games documentation, automation framework, Lyra sample, and developer community. The Epic Games corporate mark is appropriate and avoids a third-party inferred association.
+The verified Unreal Engine channel links to the engine website and publishes the white circular Unreal Engine product mark on black. The documentation identifies Epic Games as the engine publisher.
 
-### Epic Developer Community · UE
+### Unreal Engine 5.9 · Official documentation
 
-Official Epic Games documentation, automation framework, Lyra sample, and developer community. The Epic Games corporate mark is appropriate and avoids a third-party inferred association.
+Epic Games publishes the versioned Unreal Engine documentation. The existing Unreal product mark identifies its publisher.
 
 ### Three.js
 
@@ -274,13 +629,333 @@ The repository belongs to the pmndrs collective. Use its real organization brand
 
 Official framework and examples organization. README explicitly attributes Phaser logo and characters to Phaser Studio Inc. The organization avatar avoids using a version-4 wordmark on Phaser-3 examples.
 
+### Cocos Creator
+
+The graphic is the Cocos Creator product mark in the official 3.8 manual header.
+
+### Defold
+
+The Defold Foundation publishes this classic, full-color mark in its official brand assets repository.
+
+### GDevelop
+
+The official GDevelop press kit supplies the G logo on a purple background.
+
+### Babylon.js
+
+The full-color Babylon.js logo comes from the project’s official Brand Toolkit.
+
+### PixiJS 2D
+
+The compact P mark is served in the project header on the official PixiJS 2D site.
+
+### raylib
+
+The square raylib logo comes from the logo directory in the project’s own source repository.
+
+### LÖVE
+
+This is the official LÖVE desktop application icon in the project’s macOS asset catalog.
+
+### PlayCanvas
+
+The PlayCanvas Developer Site uses this icon to identify its engine and editor documentation.
+
+### Construct 3
+
+The official Construct 3 browser editor declares this image as its application icon.
+
+### Unreal Engine · Stream the Sun Temple patio
+
+Epic publishes this Unreal Engine exercise and the corresponding sample project. The mark identifies Unreal Engine.
+
+### Unreal Engine · Paint a heightfield with a Blueprint
+
+Epic publishes this Unreal Engine exercise and the corresponding sample project. The mark identifies Unreal Engine.
+
+### Unity · Add and unload an Addressables scene
+
+Unity provides the tutorial or sample in its official engine documentation and repositories. The mark identifies Unity.
+
+### Unity URP · Apply a material to the camera color texture
+
+Unity provides the tutorial or sample in its official engine documentation and repositories. The mark identifies Unity.
+
+### Godot · Measure what room walls can cull
+
+Godot’s documentation and official demo repository provide the learning material. The mark identifies the engine project.
+
+### Godot · Use a working interface inside a 3D scene
+
+Godot’s documentation and official demo repository provide the learning material. The mark identifies the engine project.
+
+### Godot · Load an enemy scene in the background
+
+Godot’s documentation and official demo repository provide the learning material. The mark identifies the engine project.
+
+### Babylon.js · Place copies from one asset container
+
+The Babylon.js documentation team publishes this guide and links its interactive Playground. The mark identifies Babylon.js.
+
+### Babylon.js · Place repeated meshes with thin-instance buffers
+
+The Babylon.js documentation team publishes this guide and links its interactive Playground. The mark identifies Babylon.js.
+
+### PixiJS · Load assets one screen at a time
+
+The PixiJS team provides this v8 guide and example. The mark identifies PixiJS.
+
+### PixiJS · Cache a sprite container as one texture
+
+The PixiJS team provides this v8 guide and example. The mark identifies PixiJS.
+
+### Three.js · Pick the visible pixel of an object
+
+The Three.js manual includes this worked lesson and its browser example. The mark identifies the project.
+
+### Three.js · Render an interactive canvas in a worker
+
+The Three.js manual includes this worked lesson and its browser example. The mark identifies the project.
+
+### React Three Fiber · Stop rendering an idle scene
+
+Poimandres publishes the React Three Fiber docs. The mark identifies the project’s maintainer collective.
+
+### raylib · Give each player a separate camera view
+
+The raylib repository distributes this C example with its examples collection. The mark identifies raylib.
+
+### raylib · Reload a fragment shader while it runs
+
+The raylib repository distributes this C example with its examples collection. The mark identifies raylib.
+
+### MonoGame · Build a PNG through the content pipeline
+
+The MonoGame documentation project publishes the lesson. Its organization profile supplies the MonoGame mark.
+
+### MonoGame · Draw a grid into a render target
+
+The MonoGame documentation project publishes the lesson. Its organization profile supplies the MonoGame mark.
+
+### LÖVE · Accumulate brush strokes on a canvas
+
+The LÖVE community wiki hosts this worked Lua example. The mark identifies the game framework.
+
+### LÖVE · Scroll a tile map using a sprite batch
+
+The LÖVE community wiki hosts this worked Lua example. The mark identifies the game framework.
+
+### Defold · Inspect a slow frame and its loaded resources
+
+The Defold Foundation documents the profiler built into its engine. The mark identifies Defold.
+
+### Bevy · Keep the loading screen up until rendering is ready
+
+Bevy publishes this Rust example and its matching source. The mark identifies the engine project.
+
+### Godot · GDScript language reference
+
+Godot publishes this GDScript language reference in its official documentation.
+
+### Godot · C# editor and project setup
+
+Godot publishes this C# setup reference in its official documentation.
+
+### Godot · Node lifecycle and processing order
+
+Godot publishes this Node class reference in its official documentation.
+
+### Godot · Resources, scenes and shared data
+
+Godot publishes this resource system documentation in its official documentation.
+
+### Godot · Connect a button and timer with signals
+
+Godot publishes this button and timer signal exercise in its official documentation.
+
+### Godot · Center a control as its window resizes
+
+Godot publishes this Control anchor exercise in its official documentation.
+
+### Godot · Project a 3D position onto a 2D sprite
+
+Godot publishes this C# 2.5D projection example in its official demo repository.
+
+### Godot · Drag colors between GUI controls
+
+Godot publishes this GUI drag-and-drop sample project in its official demo repository.
+
+### Godot · Generate a heightmap on the GPU
+
+Godot publishes this compute shader heightmap sample in its official demo repository.
+
+### Roblox · Script types and locations
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies Roblox Corporation.
+
+### GameMaker · Object events reference
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies GameMaker / Opera.
+
+### Defold · Collections, game objects and components
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies Defold Foundation.
+
+### GDevelop · Events reference
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies GDevelop.
+
+### Cocos Creator · Component lifecycle
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies Cocos.
+
+### Cocos Creator 3.8.7 · Engine feature scenes
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies Cocos.
+
+### Phaser 4 · Scene API reference
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies Phaser / Phaser Studio.
+
+### Phaser 4 · Vite starter project
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies Phaser / Phaser Studio.
+
+### Bevy 0.19 · ECS reference
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies Bevy.
+
+### MonoGame · Game loop reference
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies MonoGame Foundation.
+
+### raylib · API reference sheet
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies raylib.
+
+### LÖVE · Project configuration reference
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies LÖVE.
+
+### Ren’Py · Language basics
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies Ren’Py.
+
+### PuzzleScript · Rules and level structure
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies increpare.
+
+### Three.js · Installation and addons
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies Three.js.
+
+### React Three Fiber · Canvas reference
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies Poimandres / pmndrs.
+
+### React Three Fiber · Next.js starter project
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies Poimandres / pmndrs.
+
+### Babylon.js · Scene class reference
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies Babylon.js.
+
+### PixiJS · Scene graph reference
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies PixiJS.
+
+### PixiJS · Vite and TypeScript starter
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies PixiJS.
+
+### PlayCanvas · Official user manual
+
+The PlayCanvas Developer Site uses this icon to identify its engine and editor documentation.
+
+### PlayCanvas · Build a first physics game
+
+The PlayCanvas Developer Site uses this icon to identify its engine and editor documentation.
+
+### PlayCanvas · TypeScript platformer starter
+
+The PlayCanvas Developer Site uses this icon to identify its engine and editor documentation.
+
+### Construct 3 · Official manual
+
+The official Construct 3 browser editor declares this image as its application icon.
+
+### Construct 3 · Build Spell Caster
+
+The official Construct 3 browser editor declares this image as its application icon.
+
+### Construct 3 · Platformer Abstraction project
+
+The publisher-hosted tutorial credits Kyatric and describes the downloadable project. The official editor icon identifies the required editor.
+
+### Unity · Editor Manual and C# Reference
+
+The official Unity organization avatar identifies this Unity-published documentation.
+
+### Unity · Event Function Execution Order
+
+The official Unity organization avatar identifies this Unity-published documentation.
+
+### Unity · Prefab Variants
+
+The official Unity organization avatar identifies this Unity-published documentation.
+
+### Unity · The 3D Collision Layer Matrix
+
+The official Unity organization avatar identifies this Unity-published documentation.
+
+### Unity · Read a CPU Profiler Frame
+
+The official Unity organization avatar identifies this Unity-published documentation.
+
+### Unity Learn · Build Effects in Shader Graph
+
+The official Unity organization avatar identifies this Unity-published Unity Learn course.
+
+### Unity · AR Foundation Sample App
+
+The official Unity organization avatar identifies this Unity-published sample project.
+
+### Unreal Engine · Gameplay framework classes
+
+Epic Games publishes this material in the Unreal Engine documentation. The mark identifies the engine.
+
+### Unreal Engine · Actor lifecycle
+
+Epic Games publishes this material in the Unreal Engine documentation. The mark identifies the engine.
+
+### Unreal Engine · Enhanced Input and mapping contexts
+
+Epic Games publishes this material in the Unreal Engine documentation. The mark identifies the engine.
+
+### Unreal Engine · Gameplay Ability System
+
+Epic Games publishes this material in the Unreal Engine documentation. The mark identifies the engine.
+
+### Unreal Engine · Create a floating Actor in C++
+
+Epic Games publishes this material in the Unreal Engine documentation. The mark identifies the engine.
+
+### Unreal Engine · Build a UMG player HUD
+
+Epic Games publishes this material in the Unreal Engine documentation. The mark identifies the engine.
+
+### Unreal Engine · Replicate player health to each client
+
+Epic Games publishes this material in the Unreal Engine documentation. The mark identifies the engine.
+
+### City Sample · Open a streamed city
+
+Epic Games publishes this Unreal Engine sample and provides its Fab download.
+
 ### FastNoise Lite
 
 Official project or publisher attribution is supported by the linked primary source. Independent maintainer attribution is shown as text; no unrelated image is substituted.
-
-### GDevelop AI & MCP
-
-Original GDevelop G logo (purple background).svg from GDevelop_press_kit/GDevelop - Press Kit/Logos/ in the official media archive linked by the GDevelop website. The archive identifies GDevelop Ltd as the trademark holder. Original paths, colors and aspect ratio are retained.
 
 ### Bevy
 
@@ -288,11 +963,55 @@ The official engine icon is already bundled for Bevy’s examples in the testing
 
 ### GameMaker
 
-The mark comes from GameMaker’s official brand guidelines.
+The official GameMaker brand page supplies this square application icon.
 
 ### Roblox Studio
 
-The Roblox organization avatar identifies the publisher of Roblox Studio.
+The Roblox creator documentation repository publishes this blue Studio product icon.
+
+### Godot · Save and Restore a Game
+
+The Godot project’s official organization avatar identifies its engine documentation.
+
+### Unity · Build a Character Selection Screen
+
+Unity’s official organization logo identifies this Unity-authored manual or sample project.
+
+### Unity · Rebind Controls in Play Mode
+
+Unity’s official organization logo identifies this Unity-authored manual or sample project.
+
+### Bevy · Switch Between Menu States
+
+The official Bevy engine icon identifies the Rust example maintained by the Bevy project.
+
+### Roblox Studio · Save Gold Rush Player Data
+
+The blue Studio product icon is published in the Roblox creator documentation repository.
+
+### Defold · Load Levels with Collection Proxies
+
+The Defold Foundation’s official brand repository supplies the engine mark for its collection proxy example.
+
+### Cocos Creator · Sequence and Repeat Node Movement
+
+The Cocos Creator product logo is published in the official 3.8 manual header.
+
+### msdf-bmfont-xml
+
+The soimy repository documents the BMFont generator and identifies its upstream fork. Credit the repository maintainer by name.
+
+### Unity Sprite Editor
+
+Unity’s manual identifies Sprite Editor as part of the Unity sprite workflow. The mark is the Unity publisher logo.
+
+### Unity Light 2D
+
+Unity documents the Light 2D component as a feature of its Universal Render Pipeline. The publisher mark identifies Unity.
+
+### Godot GPUParticles2D
+
+The Godot Engine class reference and particle editor guide document this built-in node. Use the verified Godot Engine logo.
 
 ### PixelLab AI Agent Toolkit
 
@@ -302,13 +1021,121 @@ The official PixelLab site describes its MCP asset service. The pixellab-code Gi
 
 Independent project maintained by 0x0funky. No separate public project logo or institutional affiliation is confirmed. The maintainer uses a custom illustrated profile avatar, which is omitted because it is not an official project or organization mark. The robot mark in Agent Game Forge belongs to a different project and is not reused here.
 
+### LDtk · Turn a painted grid into tiles
+
+Deepnight Games publishes the LDtk rule guide and its sample project.
+
+### LDtk · Lay out a grid of connected rooms
+
+Deepnight Games publishes the LDtk world-layout guide and GridVania project.
+
+### Tiled · Apply sewer map rules
+
+The Tiled project publishes the guide and maintains the sewer rule maps in its editor repository.
+
+### Defold · Resize a nine-slice panel
+
+The Defold Foundation distributes the GUI example through its official examples collection.
+
+### PixiJS · Render a bitmap-font label
+
+PixiJS hosts this bitmap font example in its version 8 gallery.
+
+### PixiJS · Animate a graphics mask
+
+PixiJS publishes the graphics mask example in its version 8 gallery.
+
+### Godot · Weight a cutout character to bones
+
+Godot publishes the 2D skeleton guide and the downloadable character-piece texture.
+
+### Spine · Build a stretchable limb
+
+Esoteric Software publishes the Stretchyman Spine project and its annotated rig.
+
+### GDevelop · Scroll a layered background
+
+GDevelop hosts this editable template on its official game examples site.
+
+### Phaser · Emit particles around shape outlines
+
+Phaser Studio publishes the example in the Phaser 4.1 gallery and links its JavaScript source.
+
+### Godot · Animate a sprite with a shader
+
+Godot documents the sprite shader exercise in its shader tutorial series.
+
+### Bevy · Draw a star from colored vertices
+
+Bevy maintains the indexed star mesh example and publishes the Rust implementation.
+
+### Unity · Happy Harvest 2D Sample
+
+The official Unity organization avatar identifies this Unity-published sample project.
+
 ### Scenario
 
 Official Scenario organization mark. The public Unity integration belongs to scenario-labs, whose organization links to scenario.com.
 
+### Pixelorama
+
+Pixelorama's official product site uses this pixel character as its application icon.
+
+### LDtk
+
+The LDtk website supplies this colored application icon.
+
+### TexturePacker
+
+This self-contained SVG is the TexturePacker product mark embedded in CodeAndWeb's official product navigation.
+
+### Rive
+
+The Rive game UI product page publishes this Rive application icon.
+
+### Krita
+
+The official Krita website supplies this application icon.
+
+### Phaser 4 · Pack a walk cycle
+
+The guide and its complete Phaser example are published by CodeAndWeb, the maker of TexturePacker. The mark identifies the author's product.
+
+### Aseprite · Batch-export a pixel atlas
+
+Aseprite documents the editor’s own command-line export.
+
+### Krita · Draw a walk cycle frame by frame
+
+Krita publishes the illustrated walk-cycle lesson and its render instructions.
+
+### Tiled · Draw collision shapes on tiles
+
+Tiled documents its tile collision editor and JSON representation.
+
+### Spine · Assemble a modular avatar
+
+Esoteric Software publishes the downloadable Spine example and its illustrated breakdown.
+
+### Rive · Send pointer input to vector artwork
+
+Rive maintains these Unity example scenes for its artboards and listeners.
+
+### Godot · Cast shadows from 2D shapes
+
+The Godot Foundation lists the official demo and Godot hosts its browser build.
+
 ### OpenAI Image Generation
 
 Official project or publisher attribution is supported by the linked primary source. The bundled mark identifies that organization or product.
+
+### Neural Controlled Directional Frame Generation for Sprite Animation
+
+The arXiv record credits the two authors of the preprint.
+
+### SpriteKiln · First character
+
+Lucas Ramos maintains the SpriteKiln repository and its worked examples.
 
 ### Aseprite
 
@@ -321,6 +1148,50 @@ The official Esoteric Software organization publishes the Spine Runtimes.
 ### Kenney Game Assets
 
 The creator publishes the asset packs and reserves its logo for official projects. Attribute the creator by name.
+
+### ComfyUI
+
+Comfy Org declares this application icon on the official ComfyUI documentation site.
+
+### ComfyUI · Save and reopen a concept-art workflow
+
+Comfy Org declares this application icon on the official ComfyUI documentation site.
+
+### Instant Meshes
+
+The wjakob project repository credits Wenzel Jakob, Daniele Panozzo, Marco Tarini and Olga Sorkine-Hornung. Use the project authors’ names.
+
+### xatlas
+
+The jpcy/xatlas repository documents the library and credits Jonathan Young in the MIT license. Use the maintainer name.
+
+### Blender Node Wrangler
+
+The official Blender source tree includes Node Wrangler as a core add-on maintained by the Blender Foundation. Use the Blender project mark.
+
+### gltfpack
+
+The meshoptimizer repository contains gltfpack and names Arseny Kapoulkine in the project license. Credit the maintainer directly.
+
+### Unity LOD Group
+
+Unity’s manual identifies LOD Group as a Unity Editor component. Use the existing Unity publisher mark.
+
+### Khronos glTF Validator
+
+Khronos Group publishes the glTF 2.0 validator and its web interface. The project uses the same verified Khronos organization mark as the glTF Blender exporter.
+
+### Khronos KTX-Software
+
+Khronos Group maintains KTX-Software and hosts the KTX tools reference. Use the verified Khronos organization mark.
+
+### Live Link Face
+
+Epic’s MetaHuman documentation describes the Live Link Face app and Unreal Engine receiver. The Unreal Engine mark identifies the integration.
+
+### Unreal Engine IK Retargeter
+
+The Epic Games engine manual documents IK Retargeter as an Unreal Engine animation tool. Reuse the Unreal Engine logo.
 
 ### Blender
 
@@ -344,7 +1215,7 @@ The official model repository is owned by Tencent-Hunyuan. That organization lin
 
 ### TRELLIS
 
-The official research repository is hosted by Microsoft's organization. The asset is from Microsoft's official brand page and identifies the organization rather than fabricating a TRELLIS project mark.
+The TRELLIS research project uses this ivy-covered T as its own mark on Microsoft's official project page.
 
 ### TripoSR
 
@@ -352,7 +1223,7 @@ The official README explicitly says TripoSR was collaboratively developed by Tri
 
 ### Infinigen
 
-The official repository is maintained by Princeton Vision & Learning Lab. The lab's official cs.princeton.edu homepage links this orange lab icon. It is the real lab identity rather than a reconstructed university seal.
+The official Infinigen project page uses this multicolor infinity mark. The original repository is maintained by Princeton Vision & Learning Lab.
 
 ### Holodeck
 
@@ -366,6 +1237,62 @@ The paper lists first author Hongchi Xia at both UIUC and Shanghai Jiao Tong Uni
 
 The official README's About section explicitly says the team is from the School of Data Science, CUHK Shenzhen. The university logo is linked on its official English homepage. CUHK Shenzhen is identified distinctly from CUHK in Hong Kong.
 
+### Blender · Mark seams and unwrap a mesh
+
+Blender documents seam marking and UV unwrapping in its version 5.3 manual.
+
+### Godot · Paint a level from modular meshes
+
+Godot publishes the GridMap guide and hosts its starter meshes in its documentation project repository.
+
+### Unreal · Fit collision to a chair
+
+Epic Games publishes this guide for collision editing with Unreal Engine Starter Content.
+
+### Godot · Connect animation states in a graph
+
+Godot publishes the animation tree guide and playback class reference.
+
+### Three.js · Pose a hand with an IK target
+
+Three.js hosts the IK example. Its source credits Aki for the Kira character and abernier for the scene.
+
+### Three.js · Blend two mesh shape targets
+
+Three.js maintains the procedural morph-target demonstration and its source.
+
+### Bevy · Send a custom attribute to a material
+
+Bevy publishes the custom vertex attribute example and its material shader.
+
+### Unreal · Draw a continuous Niagara ribbon
+
+Epic Games publishes the Niagara ribbon exercise in the Unreal Engine documentation.
+
+### Babylon.js · Bake lighting for a test level
+
+Babylon.js hosts the Blender lightmapping tutorial and its finished Playground scene.
+
+### Three.js · Project decals onto a mesh
+
+Three.js publishes the decal demonstration and credits its model on the example page.
+
+### Blockbench · Model and animate a Bedrock robot
+
+The Blockbench wiki publishes the robot tutorial. Microsoft Learn provides the accompanying Bedrock documentation.
+
+### glTF · Inspect layered materials on a toy car
+
+Khronos maintains the sample. Its credits name Guido Odendahl for the car and Eric Chadwick for the extensions and scene composition.
+
+### Game Animation Sample · Motion Matching project
+
+Epic Games publishes this Unreal Engine sample and provides its Fab download.
+
+### Electric Dreams · Procedural forest project
+
+Epic Games publishes this Unreal Engine sample and provides its Fab download.
+
 ### Meshy API
 
 Original full-color Meshy brand mark downloaded from the official media kit; artwork and aspect ratio are preserved.
@@ -374,13 +1301,97 @@ Original full-color Meshy brand mark downloaded from the official media kit; art
 
 HY-Motion is published by the official Tencent-Hunyuan organization. Reuse its verified original Tencent Hunyuan brand mark, also used for Hunyuan3D.
 
+### ActorCore AccuRIG
+
+Reallusion's official AccuRIG product page supplies this ActorCore AccuRIG wordmark.
+
+### Cascadeur
+
+Cascadeur's official site publishes this application icon.
+
+### Material Maker
+
+The Material Maker site supplies the application's purple paint mark.
+
+### MeshLab
+
+This eye-shaped MeshLab product mark is published by the official project website.
+
+### Adobe Substance 3D Painter
+
+Adobe publishes this Substance 3D Painter app icon on the official Painter product page.
+
+### Godot 4.5 · Import an animated GLB
+
+Godot publishes the Blender import guide. The separately linked reference animation is maintained by Khronos.
+
+### Three.js · Blend character animations
+
+The three.js project publishes the interactive example and release source. Its example credits the character model to Mixamo.
+
+### Blender · Bake detail onto a low-poly mesh
+
+The Blender manual documents the Cycles baking workflow and shader node.
+
+### glTF · Switch materials on one shoe model
+
+Khronos maintains the glTF sample collection and viewer. Shopify created this shoe asset.
+
+### Godot · Inspect mesh levels of detail
+
+Godot publishes the illustrated LOD generation and inspection guide.
+
+### Godot · Share animation between humanoid rigs
+
+Godot documents the engine’s humanoid profile and animation retargeting workflow.
+
+### Unreal · Time a dust puff to each footstep
+
+Epic Games publishes the Niagara guide in the Unreal Engine documentation.
+
+### Unity · Inspect a fire particle graph
+
+Unity publishes the technical article and distributes the sample through Visual Effect Graph.
+
 ### Tripo Model Generation API
 
 Official project or publisher attribution is supported by the linked primary source. The bundled mark identifies that organization or product.
 
+### GameAtlas
+
+The AllSpark Team links its GameAtlas project site from the official repository. The favicon is the mark served by that project site.
+
+### Sprint3D
+
+Alaya Lab is explicitly credited in the Sprint3D release. The mark is the favicon published by the lab on its own site.
+
+### TRELLIS.2
+
+The source is in Microsoft's official GitHub organization. The organization mark identifies the publisher.
+
+### Ink3D TextureGen
+
+The authors' repository documents the research and its public example data.
+
+### MatLat
+
+The authors publish MatLat through the official KAIST Visual AI Group GitHub organization. Its organization avatar identifies the group.
+
+### SkinTokens / TokenRig
+
+SkinTokens is published in the same VAST AI Research GitHub organization. The existing official organization image identifies the publisher.
+
+### MoCapAnything V2
+
+The team maintains the V2 release and links its official project site from the repository.
+
+### ShapeAssembly
+
+The authors’ project page lists Brown University for first author R. Kenny Jones and five coauthors, alongside collaborators at Adobe Research and UCL. The shield comes from Brown’s website.
+
 ### Adobe Mixamo
 
-Original Adobe wordmark displayed in the official Mixamo FAQ footer. It identifies Adobe as the service maintainer, rather than authorship of characters or animation assets. Original SVG paths, red color and aspect ratio are retained; only the XML declaration was removed.
+The Mixamo application publishes this orange running-figure icon. It identifies the animation service, whose publisher is Adobe.
 
 ### Blockbench
 
@@ -394,6 +1405,66 @@ The organization identifies itself as the public 3D asset library and publishes 
 
 The author page lists equal-contribution first authors Hong-Xing (Koven) Yu and Haoyi Duan at Stanford University, with MIT also represented. Select Stanford. The logo is the official touch icon linked by https://identity.stanford.edu/.
 
+### Godot AudioStreamSynchronized
+
+The Godot class reference lists AudioStreamSynchronized as an engine resource. Use the Godot Engine project mark.
+
+### Audacity · Cut a seamless loop
+
+The Audacity publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Godot · Switch music with game state
+
+The Godot Engine publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Wwise 201 · Bridge two music states
+
+The Audiokinetic publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Unreal · Schedule cues on the beat
+
+The Epic Games / Unreal Engine publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### GameMaker · Attach positional audio to an object
+
+The GameMaker publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Defold · Tame repeated sound effects
+
+The Defold Foundation publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Phaser 4 · Play sound-effect markers
+
+The Phaser Studio publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Unreal · Shape the range of a sound
+
+The Epic Games / Unreal Engine publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### FMOD 2.04 · Play dialogue by key
+
+The Firelight Technologies / FMOD publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Unity · Swap voice clips by locale
+
+The Unity publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Ren’Py · Auto-match recorded voice lines
+
+The Ren’Py publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Unity · Switch between gameplay and pause mixes
+
+The Unity publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### MDN · Start web game audio after input
+
+The Mozilla / MDN Web Docs publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Xbox Accessibility · Design subtitles and sound captions
+
+The Microsoft / Xbox publication linked here supplies this guide. The mark identifies that publisher or product.
+
 ### ElevenLabs Sound Effects
 
 The official ElevenLabs SDK organization uses the ElevenLabs double-bar mark. This is the company mark, not an audio placeholder.
@@ -402,6 +1473,26 @@ The official ElevenLabs SDK organization uses the ElevenLabs double-bar mark. Th
 
 Original Stability AI wordmark served in the official website footer; the Stable Audio Open model is published by stabilityai.
 
+### FMOD · Drive kart audio with RPM
+
+The tutorial is published by the FMOD for Unity team. Unity publishes the separately linked Karting Microgame template.
+
+### Unreal · Generate a melody with MetaSounds
+
+Epic Games publishes this MetaSounds procedural music exercise.
+
+### Godot · Synchronize a beat to audio playback
+
+Godot Foundation publishes the demo and Godot hosts its playable web build.
+
+### FMOD · Explore the original Celeste mix
+
+FMOD hosts the project guide. The game is by Maddy Makes Games, with music by Lena Raine and sound design by Power Up Audio.
+
+### Wwise · Audition a room’s reverb zone
+
+Audiokinetic maintains the Wwise Gyms and identifies the supported integrations for each scene.
+
 ### ElevenLabs Music
 
 Official project or publisher attribution is supported by the linked primary source. The bundled mark identifies that organization or product.
@@ -409,6 +1500,22 @@ Official project or publisher attribution is supported by the linked primary sou
 ### ElevenLabs Speech Generation
 
 Official project or publisher attribution is supported by the linked primary source. The bundled mark identifies that organization or product.
+
+### Woosh
+
+Sony Research hosts the release and credits Sony AI. The mark is the official Sony Research organization avatar.
+
+### ControlFoley
+
+The official Xiaomi Research repository credits Xiaomi's MiLM Plus team and collaborators. The mark is the Xiaomi Research organization avatar.
+
+### FlatSounds
+
+NVIDIA Cosmos Lab lists FlatSounds as a research project and links the authors' release. The avatar comes from NVIDIA's official GitHub organization.
+
+### FoleyBench
+
+The authors' page credits Carnegie Mellon University, Sony AI and Sony Group Corporation. The official Sony Research avatar represents one participating organization.
 
 ### Suno
 
@@ -424,7 +1531,7 @@ Kenney publishes these CC0 sound packs. The publisher asks third-party users to 
 
 ### Freesound
 
-The Music Technology Group at Universitat Pompeu Fabra maintains the official website repository. The organization mark identifies the maintainer.
+The waveform is Freesound’s own application icon, published on the Freesound homepage. The Music Technology Group at Universitat Pompeu Fabra maintains the project.
 
 ### Bfxr
 
@@ -454,9 +1561,49 @@ The bundled publisher mark identifies the Godot project whose official documenta
 
 The official Audiokinetic organization publishes the Wwise engine integrations and sample projects. Its avatar identifies the publisher.
 
+### ChipTone
+
+SFB Games publishes this ChipTone wordmark as the project icon on its itch.io page. The credits identify Adam Vian as the logo designer.
+
+### BeepBox
+
+The BeepBox editor links this touch icon in its own HTML.
+
+### Unity Audio Mixer
+
+The Audio Mixer is part of the Unity Editor. The Unity Technologies organization mark identifies the publisher of its manual.
+
+### Unreal Engine MetaSounds
+
+Epic publishes the MetaSounds editor and its Unreal Engine quick start. This is the Epic Games organization mark.
+
 ### Codex · Create Browser-based Games
 
 Official OpenAI coding agent and OpenAI-authored workflow. Use the OpenAI brand mark, not a generated substitute.
+
+### Rosebud AI
+
+The official Rosebud game creator site supplies this 48-pixel icon, preserved as a PNG.
+
+### Unity Spark
+
+The official Unity mark identifies the publisher of Unity Spark.
+
+### Roblox Build
+
+The official Roblox Corporation mark identifies the publisher of Roblox Build.
+
+### Google AI Studio Build
+
+The official Google mark identifies the publisher of Google AI Studio Build.
+
+### GDevelop AI Agent
+
+The official GDevelop mark identifies the publisher of GDevelop AI Agent.
+
+### Replit AI Game Builder
+
+The official Replit mark identifies the publisher of Replit AI Game Builder.
 
 ### Godot Demo Projects
 
@@ -486,6 +1633,14 @@ Official framework and examples organization. README explicitly attributes Phase
 
 The paper lists first author Dake Chen at AutoGame Research and uses autogame.ai email addresses for other AutoGame authors. The logo is linked by AutoGame's official homepage. Other author affiliations include X-Institute, USC, and Tsinghua; this is a representative research affiliation, not exclusive ownership or endorsement.
 
+### Google Playground
+
+The four-color G from Google Research’s official GitHub profile identifies Google as Playground’s publisher. No separate Playground product mark was verified.
+
+### Astrocade
+
+Astrocade’s homepage embeds this gradient star as its SVG favicon. The local file preserves the decoded image from the page’s icon link.
+
 ### OpenGame
 
 The official README directly identifies the author team as CUHK MMLab and lists CUHK email addresses. Uses the university's official website icon to identify that affiliation.
@@ -514,6 +1669,230 @@ The public repository is maintained under boltomli, whose GitHub profile names S
 
 The official repository is owned by the OpenDCAI organization, whose profile describes data-centric AI research. No university affiliation was established from the project or organization profile. Use only the organization's actual selected identity image; do not infer a school from the project name.
 
+### GameCraft-Bench
+
+The robot mascot is the icon on the authors’ GameCraft-Bench website.
+
+### UnityBench-Mini3D
+
+The challenge gallery is published by Unity China. Its GitHub organization supplies this cube mark.
+
+### GameASG-Bench
+
+The researchers publish GameASG-Bench under the AReaL organization. Its GitHub profile uses this bubble-tea mark.
+
+### CEGame-Bench
+
+The paper credits Nanjing University alongside four other institutions. This crest from the university website identifies a research partner.
+
+### OpenGameEval
+
+Roblox publishes the OpenGameEval code and operates the Studio evaluation service. The profile mark identifies the publisher.
+
+### A2Z GameSpec-Bench
+
+The A2Z GameSpec-Bench site uses KRAFTON’s red K. The authors list KRAFTON as their common affiliation.
+
+### GameRecreationBench
+
+The authors use this illustrated mascot in the header and as the website icon.
+
+### PlayCraft
+
+The project page identifies Weihao Cheng as the author and presents PlayCraft in plain text.
+
+### VibeGame
+
+The author site publishes this robot wizard as the VibeGame logo.
+
+### RuleSweeper
+
+The authors’ playable RuleSweeper gallery uses this mine symbol as its website icon.
+
+### Mortar
+
+The RAIL Lab lists the paper on its publications site. This mark identifies the participating research lab.
+
+### AgentOdyssey
+
+The research team uses this astronaut-and-orbit symbol in the AgentOdyssey website header.
+
+### Agentic PCG
+
+The authors credit NYU’s Game Innovation Lab and the University of Malta. This icon from NYU’s engineering school identifies the participating NYU lab.
+
+### Procedural Content Metageneration
+
+The authors credit NYU’s Game Innovation Lab and the University of Malta. This icon from NYU’s engineering school identifies the participating NYU lab.
+
+### Godot · A Player State Machine
+
+Official Godot organization avatar, used by the Godot project on its engine and examples.
+
+### Unity · Ride a Moving Platform
+
+The official Unity organization avatar identifies this Unity tutorial or sample project.
+
+### raylib · Compare Five Platformer Cameras
+
+The square logo from the official raylib repository identifies its camera example, credited to arvyy in the source.
+
+### GDevelop · Health, Shields and Regeneration
+
+The official GDevelop press-kit mark identifies the editor and example library. This template is credited to VictrisGames on GDevelop’s page.
+
+### Defold · Tune a Platformer Jump
+
+The official Defold Foundation brand repository provides the engine logo used for its game tutorial.
+
+### Godot · A* on a 2D Grid
+
+Official Godot organization avatar, used by the Godot project on its engine and examples.
+
+### GDevelop · Generate a Dungeon or Cave
+
+The official GDevelop press-kit mark identifies the editor and example library. This template is credited to VictrisGames on GDevelop’s page.
+
+### GDevelop · Move Units on a Hex Grid
+
+The official GDevelop press-kit mark identifies the editor and example library. This template is credited to D8H on GDevelop’s page.
+
+### PuzzleScript · Push Multi-Cell Crates
+
+PuzzleScript’s official documentation publishes this pixel-art project icon.
+
+### Unity 6 · Build a Turn-Based Roguelike
+
+The official Unity organization avatar identifies this Unity tutorial or sample project.
+
+### Unreal Engine · An NPC That Patrols and Pursues
+
+The official Unreal Engine product mark comes from the verified engine channel and identifies this Epic Games learning resource.
+
+### Unity · Quest Steps in Chop Chop
+
+The official Unity organization avatar identifies this Unity tutorial or sample project.
+
+### inkle · The Intercept Story Source
+
+The ink wordmark from inkle’s official language site identifies the language used for the studio’s story source.
+
+### Roblox Studio · Interact with a Dungeon Door
+
+The blue Roblox Studio app icon comes from the official creator documentation repository.
+
+### Roblox Studio · Run a Team Round
+
+The blue Roblox Studio app icon comes from the official creator documentation repository.
+
+### Godot · Multiplayer Bomber
+
+Official Godot organization avatar, used by the Godot project on its engine and examples.
+
+### Godot · Split the Screen as Players Separate
+
+Official Godot organization avatar, used by the Godot project on its engine and examples.
+
+### Defold · Two-Player Tic-Tac-Toe with Nakama
+
+The official Defold Foundation brand repository provides the engine logo used for its game tutorial.
+
+### Unreal Engine · Cropout Strategy Sample
+
+The official Unreal Engine product mark comes from the verified engine channel and identifies this Epic Games learning resource.
+
+### Bevy · Alien Cake Addict
+
+The Bevy project’s official brand icon identifies the Rust engine and its showcase game.
+
+### Phaser 4 · Card Memory Game
+
+The Phaser organization avatar identifies the official Phaser 4 examples library.
+
+### Godot · Navigate a Menu Without a Mouse
+
+Official Godot organization avatar, used by the Godot project on its engine and examples.
+
+### GameMaker · Towers vs. Monsters
+
+The official GameMaker product icon identifies the YoYo Games tower-defense template.
+
+### Godot · Keep a follow camera outside walls
+
+Godot publishes this third-person camera lesson in its official documentation.
+
+### Godot · Build the 3D Squash the Creeps game
+
+Godot publishes this first complete 3D game tutorial in its official documentation.
+
+### Godot · Dodge the Creeps in C#
+
+Godot publishes this C# edition of the Dodge the Creeps demo in its official demo repository.
+
+### Godot · Explore a multidirectional 3D platformer
+
+Godot publishes this 3D platformer demo in its official demo repository.
+
+### Roblox Studio · Platformer template
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies Roblox Corporation.
+
+### MonoGame · Platformer 2D sample solution
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies MonoGame Foundation.
+
+### raylib · Game template with build files
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies raylib.
+
+### LÖVE · BYTEPATH project source
+
+The original author’s source repository credits this project.
+
+### Ren’Py · The Question sample project
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies Ren’Py.
+
+### PuzzleScript · Basic crate-pushing project
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies increpare.
+
+### Babylon.js · Summer Festival project
+
+The linked project or documentation makes the engine affiliation explicit. The mark identifies Babylon.js.
+
+### Unity Learn · Roll-a-ball
+
+The official Unity organization avatar identifies this Unity-published Unity Learn course.
+
+### Unity Learn · Create with VR
+
+The official Unity organization avatar identifies this Unity-published Unity Learn course.
+
+### Unity Learn · Follow and Orbit with Cinemachine
+
+The official Unity organization avatar identifies this Unity-published Unity Learn course.
+
+### Unity · Megacity Metro
+
+The official Unity organization avatar identifies this Unity-published sample project.
+
+### Unity · Dragon Crashers UI Toolkit Sample
+
+The official Unity organization avatar identifies this Unity-published sample project.
+
+### Unreal Engine · Build a reusable Blueprint launchpad
+
+Epic Games publishes this material in the Unreal Engine documentation. The mark identifies the engine.
+
+### Unreal Engine · Share an interaction between a lamp and a door
+
+Epic Games publishes this material in the Unreal Engine documentation. The mark identifies the engine.
+
+### Stack O Bot · Blueprint platformer project
+
+Epic Games publishes this Unreal Engine sample and provides its Fab download.
+
 ### AutoUE
 
 The public implementation is maintained by Pluto156. No independent project mark or institutional affiliation was verified from the repository. Show the real maintainer name; do not substitute an account portrait, identicon, or engine logo.
@@ -522,97 +1901,97 @@ The public implementation is maintained by Pluto156. No independent project mark
 
 The public implementation is maintained by yxwan123. No independent project mark or institutional affiliation was verified from the repository. Show the real maintainer name; do not substitute an account portrait, identicon, or engine logo.
 
+### SWE-Game
+
+The paper credits Shanghai Jiao Tong University alongside five other institutions. This mark comes from the university website and identifies one participating institution.
+
+### PCGRL
+
+The authors display this project logo at the top of the PCGRL Gym repository.
+
+### PuzzleJAX
+
+The paper lists first author Sam Earle at New York University. NYU’s Game Innovation Lab lists him among its members. This mark is from the university’s engineering school.
+
 ### Tiled
 
 The mapeditor organization publishes the Tiled editor and links to its official site.
 
+### TrenchBroom
+
+The TrenchBroom project labels this image as its logo on the editor homepage.
+
+### ink and Inky
+
+The ink language page displays this product wordmark above the writing tools and Inky downloads.
+
+### Machinations
+
+The Machinations product site supplies this full-color application icon.
+
+### PuzzleScript
+
+The original pixel-art PuzzleScript icon is linked by the official site and included in the project repository.
+
+### Roblox Studio · Greybox Island Jump
+
+The blue Roblox Studio app icon comes from the official Roblox creator documentation repository and identifies the editor used for the Island Jump tutorial.
+
+### Defold · Magic Link Puzzle
+
+The Defold Foundation’s official brand repository provides the full-color Defold mark used for its Magic Link tutorial.
+
+### GDevelop · Dialogue Trees with Yarn
+
+The purple GDevelop logo comes from the engine’s official press kit and identifies the editor used for the dialogue example.
+
+### Godot · Build a 3D Navigation Scene
+
+The Godot project’s official organization avatar identifies its engine documentation.
+
+### Unity · Boss Room Co-op RPG
+
+Unity’s official organization logo identifies this Unity-authored manual or sample project.
+
+### Unreal Engine · Blueprint Coin Pickup and Counter
+
+The Unreal Engine product mark from its verified channel identifies Epic’s engine documentation.
+
+### Bevy · Breakout in Rust
+
+The official Bevy engine icon identifies the Rust example maintained by the Bevy project.
+
+### Phaser 3 · Build a Star-Collecting Platformer
+
+The official Phaser organization avatar identifies the Phaser Studio tutorial for version 3.
+
+### GameMaker · Build a First RPG
+
+The GameMaker brand page supplies the official square app icon for this GameMaker tutorial.
+
+### GameMaker · Build a Slot Inventory in GML
+
+The GameMaker brand page supplies the official square app icon for this GameMaker tutorial.
+
+### GDevelop · Add a Two-Player Lobby
+
+The GDevelop mark comes from the official press kit and identifies the multiplayer guide’s publisher.
+
+### Git LFS
+
+The official Git LFS site declares this project icon.
+
+### Perforce P4 (Helix Core)
+
+The Perforce P4 product site declares this P4 application icon.
+
+### Nakama
+
+Heroic Labs identifies this as the Nakama product wordmark.
+
 ### Level Design Book · unofficial design skill
 
 Original writing: Robert Yang and contributors including Andrew Yoder. GameMap distributes an unofficial operational adaptation with its original CC BY-NC-SA 4.0 license, attribution, source map, and third-party exceptions. The book authors and pi maintainers have not endorsed this package. No generated logo or maintainer portrait is used.
-
-### Convai
-
-Original Convai mark from the official website apple-touch-icon. The GitHub organization avatar is a default identicon and is deliberately not used.
-
-### Inworld Agent Runtime
-
-Original inline SVG from the official Inworld homepage header link labelled Inworld home, extracted without redrawing paths or changing colors or proportions. This is the Inworld corporate wordmark; the official migration guide identifies its Agent Runtime and engine SDKs.
-
-### NVIDIA ACE for Games
-
-NVIDIA publishes ACE for Games. Reuse the original NVIDIA publisher mark from its official brand guidance.
-
-### Playwright MCP
-
-Official Microsoft Playwright project. Use the real Playwright brand mark; it is a Microsoft-maintained MCP, unlike third-party engine bridges.
-
-### GUT · Godot Unit Test
-
-The actual GUT project logo is referenced on the first line of its official README; do not use the Godot engine mark in its place.
-
-### Unity Test Framework
-
-Official Unity editor documentation, test framework, and demos. This association is limited to official Unity resources, not third-party MCP projects.
-
-### Unreal · Automation Test Framework
-
-Official Epic Games documentation, automation framework, Lyra sample, and developer community. The Epic Games corporate mark is appropriate and avoids a third-party inferred association.
-
-### GameDevBench
-
-The paper lists first author Wayne Chi and most coauthors at Carnegie Mellon; one coauthor is at Princeton. The 900px square logo is the image displayed on CMU's official brand standards University Logo page.
-
-### GameXpert-Bench
-
-The paper lists first author Kun Chen at MAIS, Institute of Automation, Chinese Academy of Sciences. It also lists Tsinghua, HKUST, CUHK Shenzhen, Tencent Lightspeed Studios, and the Tencent Hunyuan team. The institute icon is linked by its official identity page https://ia.cas.cn/gkjj/xxbs/. Affiliation is representative, not exclusive.
-
-### GameGen-Verifier
-
-The PDF's first page assigns first author Chaobo Jia and Hong Xu to affiliation 1, CUHK. Equal contributors and coauthors also list HUST, Lionrock AI Lab, NTU, HKU, and an independent researcher. The university icon identifies one verified author affiliation, not the sole project owner.
-
-### GameEngineBench
-
-The paper lists Brian La, Sejoon Chang, and Ben Kim at Nitrode, provides research@nitrode.com, and links the Nitrode-Research repository. Other affiliations include Nexon Intelligence Labs and several universities. The paper explicitly says authors' views do not necessarily reflect employer or institutional policy. The mark is linked from Nitrode's official site.
-
-### Regression Games
-
-The official Regression Games organization links regression.gg and publishes RGUnityBots; use its original RG company mark.
-
-### modl.ai
-
-The modl-ai organization links modl.ai. Its custom black rounded-square company mark is visually verified, not a default GitHub identicon.
-
-### Unreal Engine · Gauntlet
-
-Official documentation identifies the publisher of this interface. The existing bundled mark identifies the same publisher; documented API availability does not establish a working GameMap adapter.
-
-### Xbox Accessibility Guidelines
-
-Official project or publisher attribution is supported by the linked primary source. The bundled mark identifies that organization or product.
-
-### Playwright Test
-
-Official project or publisher attribution is supported by the linked primary source. The bundled mark identifies that organization or product.
-
-### GameCI
-
-GameCI is a community-maintained project. The Unity Builder repository credits its contributors and documents its independence from Unity Technologies. The artwork is the wordmark used in the GameCI documentation navigation.
-
-### GdUnit4
-
-The GdUnit4 repository and versioned MIT license credit Mike Schulze and the contributors to this independent Godot testing framework. The icon from release v6.2.3 matches the one published in the Godot Asset Library.
-
-### Unreal Insights
-
-Epic's Unreal Engine documentation describes Unreal Insights, the bundled executable, and the source build target. The reviewed Epic Games mark identifies the publisher. The product record links the applicable engine terms.
-
-### RenderDoc
-
-Application icon from the upstream RenderDoc source tree.
-
-### Google Cloud Device Run
-
-The publisher’s official Google Cloud organization avatar identifies this cloud service.
 
 ### CrazyGames
 
@@ -634,6 +2013,62 @@ Official itch.io app icon from the publisher’s press kit. The artwork is uncha
 
 Exact Steam wordmark used by the official Steam storefront. Bundled locally with colors and aspect ratio intact; only the XML declaration and external DTD header were removed. The Steam brand identifies Valve’s distribution platform, not authorship of any listed game.
 
+### Godot 4.7 · Host a Web export
+
+The Godot Engine publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Unity 6.6 · Deploy a compressed Web build
+
+The Unity publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Unity 6.6 · Build and sign an iOS player
+
+The Unity publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Unreal 5.9 · Package a desktop game
+
+The Epic Games / Unreal Engine publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Ren’Py · Package a visual novel for desktop
+
+The Ren’Py publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### GameCI · Produce Unity build artifacts
+
+The GameCI publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Steamworks · Release a Steam Playtest
+
+The Valve / Steam publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Steamworks · Prepare for Steam hardware review
+
+The Valve / Steam publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### TestFlight · Share a beta with an external group
+
+The Apple publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Google Play · Deliver a build to a test track
+
+The Google Play publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### CrazyGames · Preview a build and enter Basic Launch
+
+The CrazyGames publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Poki · Upload a prototype and prepare for release
+
+The Poki publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Roblox · Publish a start place and choose its audience
+
+The Roblox publication linked here supplies this guide. The mark identifies that publisher or product.
+
+### Ren’Py · Translate dialogue, menus and fonts
+
+The Ren’Py publication linked here supplies this guide. The mark identifies that publisher or product.
+
 ### Google Play Console
 
 Google’s official Play Console mobile app icon identifies the product.
@@ -646,82 +2081,22 @@ The Apple Developer site icon identifies the publisher. The App Store badge is n
 
 The organization uses this avatar and verifies control of the Poki developer domain on GitHub.
 
-### Tencent HY-World 2.0
+### Cocos Creator · Build a WeChat Mini Game
 
-The official Tencent-Hunyuan organization publishes HY-World. Reuse its reviewed brand mark.
+The Cocos Creator product mark appears in the header of the official 3.8 manual that documents the WeChat Mini Game build.
 
-### SolarRenderer
+### Godot · Export an Android Game
 
-First author Guian Fang is affiliation 1 (NUS). The author page also lists LIGHTSPEED, CUHK(SZ), SLAI, and HKUST(GZ). The bundled mark is the NUS website shield icon supplied by the School of Computing website. See https://www.nus.edu.sg/identity/elements-of-the-nus-logo for the complete institutional logo. The icon source does not assign the paper to that school.
+The Godot project’s official organization avatar identifies its engine documentation.
 
-### StreamRender-H3
+### Unreal Engine · Localize Game Text
 
-The official project page footer identifies StreamRender-H3 as NVIDIA Research. The full, original vertical NVIDIA logo is supplied by the official NVIDIA Logo and Brand Guidelines page.
+The Unreal Engine product mark from its verified channel identifies Epic’s engine documentation.
 
-### Code World Model: Coding Agent as World Brain
+### itch.io · Publish a Playable HTML5 Build
 
-The author project page lists AGI Lab, Westlake University as affiliation 1 and Nanyang Technological University as affiliation 2. First author Yiwen Chen has both affiliations. Select the first listed institution. The logo URL is declared as Organization.logo in the official English university homepage JSON-LD.
+The itch.io app icon from its official press kit identifies the platform that publishes this HTML5 upload guide.
 
-### Programmable World Model
+### Steamworks · Deliver a Build with SteamPipe
 
-The official project page and repository explicitly identify Alaya Lab. The logo is the official lab favicon linked by https://alayalab.ai/. A white variant is also linked there at assets/brand/alaya-lab-icon-white.svg. No university affiliation is inferred.
-
-### CoDeR — Code Plans, Diffusion Renders
-
-The original CoDeR paper lists USTC and TongYi Lab; USTC is the first listed institutional affiliation. Select USTC while preserving TongYi Lab as a collaborator. The PNG is used as the school-icon image in the header and footer of the official English university homepage.
-
-### Magpie: Real-Time World Renderer for Interactive Games
-
-Paper page 1 identifies first author Xiaoyu Zhan with affiliations 1 and 2: Mogo AI Ltd. and Nanjing University. Select the first author’s university affiliation. Other authors also represent the University of Southampton. This logo is the official Nanjing University/Computer Science header identity from https://cs.nju.edu.cn/; an authentic Magpie project favicon is separately linked by the author site at https://zhanxy.xyz/Magpie-website/magpie-mark.png.
-
-### SolarWM
-
-First author Junchao Huang is affiliated with CUHK-SZ and SLAI. Select the first listed institution, CUHK-Shenzhen, not the separate CUHK campus. The project also lists NUS, CUHK, HKUST, HKUST-GZ, NVIDIA, UCLA, and MSRA. The logo is the Home image in the official CUHK-Shenzhen homepage HTML.
-
-### WorldCoder
-
-The original paper identifies Hao Tang, Darren Key, and Kevin Ellis with Cornell University, Department of Computer Science. The official Cornell CS homepage embeds this SVG with alt text Department of Computer Science | Cornell Bowers.
-
-### GIF-MCTS / Code World Models Benchmark
-
-The authors’ project page explicitly lists Nicola Dainese, Matteo Merler, Minttu Alakuijala, and Pekka Marttinen under Aalto University. The logo URL is the official Aalto homepage touch icon, provided and verified by the root agent.
-
-### Code World Models for General Game Playing
-
-The original paper lists Google DeepMind as the authors’ affiliation. Use the avatar embedded by the official google-deepmind organization page, https://github.com/google-deepmind; not an author portrait.
-
-### PoE-World
-
-The original paper lists Cornell University, University of Cambridge, The Alan Turing Institute, and Dalhousie University. Select Cornell, the first listed institution and the first-author institution. The SVG is the official Cornell CS homepage identity, also used for WorldCoder.
-
-### FactorSim
-
-The project page assigns the first author Fan-Yun Sun and most authors to Stanford University; NVIDIA is the second institution. The logo is an official Stanford touch icon linked by https://identity.stanford.edu/.
-
-### Genie: Generative Interactive Environments
-
-The original paper explicitly identifies the authors with Google DeepMind. Jeff Clune additionally lists the University of British Columbia. Select the main institution; use the official google-deepmind organization avatar.
-
-### Genie 3 / Project Genie
-
-Genie 3 is introduced on the official Google DeepMind blog. Use the official google-deepmind organization avatar, consistently with the original Genie paper.
-
-### GameNGen — Diffusion Models Are Real-Time Game Engines
-
-The project page lists equal-contribution authors Dani Valevski and Yaniv Leviathan at Google Research; Moab Arar at Tel Aviv University with work done while at Google Research; and Shlomi Fruchter at Google DeepMind. Select Google Research, the first listed organization. Logo is the official google-research organization avatar from https://github.com/google-research.
-
-### DIAMOND — Diffusion for World Modeling
-
-The project page lists equal-contribution first authors Eloi Alonso (University of Geneva) and Adam Jelley (University of Edinburgh), with Microsoft Research also involved. Select the first author’s first institution, Geneva. The SVG is from the official university homepage and was provided/verified by the root agent.
-
-### GameFactory
-
-The official repository lists first authors Jiwen Yu and Yiran Qin with The University of Hong Kong (affiliation 1); Kuaishou Technology is affiliation 2 and an internship host. Select HKU, not a generic Kling logo. The icon comes from the official HKU homepage, provided/verified by the root agent.
-
-### Oasis: A Universe in a Transformer
-
-The official Oasis page credits Decart and Etched and specifically credits the AI team at Decart. Select the model team’s company, Decart, while acknowledging Etched. The logo is the footer image explicitly labeled Decart signet in https://decart.ai/ HTML.
-
-### World Labs Atlas
-
-World Labs publishes Atlas. The original World Labs brand mark is the icon linked from its official website.
+The Steam wordmark is from Valve’s official storefront and identifies the distribution platform documented in this guide.

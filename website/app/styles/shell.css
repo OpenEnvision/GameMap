@@ -1,172 +1,106 @@
-/* ==========================================================================
-   Shell: a floating glass navigation pill with one panel per pillar, a
-   full-screen mobile menu, and a footer that ends in a giant wordmark.
-   The header stays in flow (sticky); immersive heroes slide underneath it
-   with a negative top margin of var(--header-h).
-   ========================================================================== */
-
+/* Keep the sticky bar and the page content on the same grid. */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 40;
   height: var(--header-h);
-  padding: 16px 16px 0;
-  border: 0;
-  background: transparent;
-  pointer-events: none;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
 }
-.site-header::after {
-  content: none;
-}
-/* Once the page scrolls, a soft frosted band behind the pill keeps content that
-   scrolls under the header (and past sticky control bars) from peeking out
-   around the pill. It fades to nothing at its lower edge. */
-.site-header::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background: linear-gradient(
-    to bottom,
-    color-mix(in srgb, var(--paper) 94%, transparent) 0%,
-    color-mix(in srgb, var(--paper) 86%, transparent) 78%,
-    transparent 100%
-  );
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
-  -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent);
-  mask-image: linear-gradient(to bottom, #000 84%, transparent);
-  opacity: 0;
-  transition: opacity var(--dur-base) var(--ease-out);
-}
-.site-header[data-scrolled]::before {
-  opacity: 1;
+.site-header[data-scrolled] {
+  box-shadow: 0 4px 18px rgb(3 6 17 / 0.09);
 }
 .nav-pill {
-  position: relative;
   display: flex;
   align-items: center;
-  gap: 12px;
-  width: max-content;
-  max-width: 100%;
-  height: var(--nav-h);
+  height: 100%;
+  gap: clamp(28px, 4.4vw, 78px);
+  width: min(var(--content-max), calc(100% - 2 * var(--gutter)));
   margin-inline: auto;
-  padding: 0 8px 0 20px;
-  border: 1px solid var(--glass-border);
-  border-radius: var(--radius-pill);
-  background: var(--glass);
-  -webkit-backdrop-filter: blur(22px) saturate(1.6);
-  backdrop-filter: blur(22px) saturate(1.6);
-  box-shadow:
-    inset 0 1px 0 var(--glass-highlight),
-    var(--shadow-1);
-  pointer-events: auto;
 }
-.site-header[data-scrolled] .nav-pill {
-  background: var(--glass-strong);
-  box-shadow:
-    inset 0 1px 0 var(--glass-highlight),
-    var(--shadow-2);
-}
-
-/* Brand. */
 .atlas-brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 9px;
   color: var(--ink);
-  font-family: var(--font-display);
-  font-size: 18px;
-  font-weight: 650;
-  letter-spacing: -0.04em;
+  font-size: 23px;
+  font-weight: 770;
+  letter-spacing: -0.05em;
   white-space: nowrap;
 }
 .atlas-brand img {
-  width: 28px;
-  height: 28px;
-  object-fit: contain;
-}
-.dark .atlas-brand img {
-  filter: drop-shadow(0 0 12px rgb(223 31 38 / 0.5));
-}
-.brand-accent {
-  color: var(--accent);
+  width: 32px;
+  height: 32px;
 }
 .nav-brand {
+  display: flex;
   flex: none;
-  border-radius: var(--radius-pill);
 }
-
-/* Pillars. */
-.desktop-navigation {
+.site-header .desktop-navigation {
   display: flex;
   align-items: center;
-  gap: 2px;
-  font-size: 14px;
+  height: 100%;
+  gap: clamp(22px, 2.35vw, 40px);
   color: var(--body);
+  font-size: 15px;
 }
 .nav-pillar {
-  position: static;
+  position: relative;
+  height: 100%;
 }
 .nav-pillar > summary,
 .nav-direct {
   position: relative;
   display: inline-flex;
   align-items: center;
-  height: 40px;
-  padding: 0 16px;
-  border-radius: var(--radius-pill);
+  gap: 5px;
+  height: 100%;
   color: var(--body);
-  font-weight: 500;
+  font-weight: 535;
   list-style: none;
   cursor: pointer;
   user-select: none;
   white-space: nowrap;
-  transition:
-    color var(--dur-fast) ease,
-    background-color var(--dur-fast) ease;
 }
 .nav-pillar > summary::-webkit-details-marker {
   display: none;
 }
+.nav-pillar[open] > summary svg {
+  rotate: 180deg;
+}
 .nav-pillar > summary:hover,
 .nav-pillar[open] > summary,
-.nav-direct:hover {
+.site-header .nav-direct:hover {
   color: var(--ink);
-  background: var(--hover);
 }
 .nav-pillar[data-active] > summary,
-.nav-direct.active {
-  color: var(--ink);
+.site-header .nav-direct.active {
+  color: var(--accent);
 }
 .nav-pillar[data-active] > summary::after,
 .nav-direct.active::after {
   content: "";
   position: absolute;
-  left: 50%;
-  bottom: 5px;
-  width: 4px;
-  height: 4px;
-  margin-left: -2px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 10px var(--glow-accent);
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 3px;
+  border-radius: 2px 2px 0 0;
+  background: var(--brand);
 }
 .nav-panel {
   position: absolute;
-  top: calc(100% + 12px);
+  top: calc(100% + 6px);
   left: 50%;
   display: grid;
   grid-template-columns: minmax(0, 0.62fr) minmax(0, 1.2fr);
   gap: 12px 20px;
-  width: min(640px, calc(100vw - 32px));
+  width: min(560px, calc(100vw - 32px));
   padding: 14px;
   translate: -50% 0;
   border: 1px solid var(--glass-border);
   border-radius: var(--radius-xl);
-  /* Nested inside the blurred pill, so it cannot blur the page itself:
-     an opaque fill keeps the page behind it out of the way. */
+
   background:
     radial-gradient(ellipse 70% 90% at 0% 0%, var(--nebula-a), transparent 70%),
     var(--panel);
@@ -243,59 +177,60 @@ html[lang="zh-CN"] .nav-panel-intro p {
   color: var(--accent);
 }
 
-/* Controls. */
 .header-controls {
   display: flex;
   align-items: center;
-  gap: 6px;
-  margin-left: 0;
+  gap: 4px;
+  margin-left: auto;
 }
 .global-search {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  height: 40px;
-  padding: 0 8px 0 14px;
+  gap: 10px;
+  margin-right: 12px;
+  height: 38px;
+  width: clamp(222px, 17vw, 280px);
   border: 1px solid var(--line);
-  border-radius: var(--radius-pill);
-  background: transparent;
+  border-radius: 9px;
+  padding: 0 9px 0 13px;
+  background: color-mix(in srgb, var(--soft) 74%, var(--paper));
   color: var(--muted);
-  font-size: 13px;
+  font-size: 13.5px;
 }
 .global-search:hover {
   color: var(--ink);
-  border-color: var(--line-strong);
   background: var(--hover);
+  border-color: var(--line-strong);
 }
 .global-search kbd {
-  margin: 0;
-  padding: 3px 7px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-pill);
-  color: var(--muted);
-  font-size: 10.5px;
-}
-.quiet-icon {
-  display: inline-grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  border: 0;
-  border-radius: var(--radius-pill);
+  font: 11px var(--font-mono);
+  white-space: nowrap;
   color: var(--body);
-  background: transparent;
+  margin: 0 0 0 auto;
+  padding: 2px 5px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
 }
-.quiet-icon:hover {
-  color: var(--ink);
-  background: var(--hover);
+.quiet-icon,
+.site-header .site-language a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 40px;
+  border-radius: 8px;
+  color: var(--body);
 }
 .site-header .site-language a {
-  min-height: 40px;
-  padding: 0 12px;
-  border-radius: var(--radius-pill);
-  color: var(--body);
-  font-size: 13px;
+  width: auto;
+  padding: 0 9px;
+  font-size: 14px;
+  font-weight: 550;
 }
+.site-header .site-language a[aria-current] {
+  display: none;
+}
+.quiet-icon:hover,
 .site-header .site-language a:hover {
   color: var(--ink);
   background: var(--hover);
@@ -333,7 +268,7 @@ html[lang="zh-CN"] .nav-panel-intro p {
   color: var(--on-action);
   background: var(--action-hover);
 }
-.mobile-navigation-button {
+.site-header .header-controls .mobile-navigation-button {
   display: none;
 }
 
@@ -344,7 +279,7 @@ html[lang="zh-CN"] .nav-panel-intro p {
   z-index: -1;
   display: grid;
   align-content: start;
-  gap: 30px;
+  gap: 20px;
   max-height: none;
   padding: calc(var(--header-h) + 24px) var(--gutter) 48px;
   overflow-y: auto;
@@ -378,11 +313,11 @@ html[lang="zh-CN"] .nav-panel-intro p {
   text-transform: uppercase;
 }
 .site-header .mobile-navigation a {
-  padding: 6px 0;
+  padding: 9px 0;
   border: 0;
   color: var(--ink);
   font-family: var(--font-display);
-  font-size: clamp(26px, 7vw, 38px);
+  font-size: clamp(21px, 5.8vw, 30px);
   font-weight: 600;
   letter-spacing: -0.035em;
   line-height: 1.15;
@@ -410,99 +345,107 @@ html[data-menu-open] {
   overflow: hidden;
 }
 
-/* Responsive shell. */
-@media (max-width: 1200px) {
-  .site-header .community-account-link span {
-    display: none;
-  }
-}
-@media (max-width: 1040px) {
-  .desktop-navigation {
-    display: none;
-  }
-  .header-controls {
-    margin-left: auto;
-  }
-  .mobile-navigation-button {
-    display: inline-grid;
-  }
-}
-@media (min-width: 1041px) {
-  .site-header .mobile-navigation {
-    display: none;
-  }
-}
-@media (max-width: 680px) {
-  :root {
-    --nav-h: 56px;
-    --header-h: 80px;
-  }
-  .site-header {
-    padding: 12px 10px 0;
-  }
-  .nav-pill {
-    gap: 2px;
-    padding: 0 4px 0 14px;
-  }
-  .atlas-brand {
-    font-size: 16px;
-    gap: 8px;
-  }
-  .atlas-brand img {
-    width: 24px;
-    height: 24px;
-  }
-  .global-search {
-    width: 40px;
-    padding: 0;
-    justify-content: center;
-    border: 0;
-  }
-  .global-search span,
-  .global-search kbd,
+@media (max-width: 1320px) {
+  .site-header .community-account-link span,
   .site-header .community-submit-link span {
     display: none;
   }
-  .site-header .community-submit-link {
-    width: 40px;
-    height: 40px;
-    padding: 0;
-    justify-content: center;
+  .site-header .nav-pill {
+    gap: 26px;
   }
-  .site-header .community-account-link {
-    width: 40px;
-    padding: 0;
-    justify-content: center;
+  .site-header .desktop-navigation {
+    gap: 20px;
+    font-size: 14px;
   }
-  .site-header .site-language a {
-    padding: 0 8px;
+  .header-controls {
+    gap: 1px;
+  }
+  .global-search {
+    margin-right: 3px;
   }
 }
-/* The narrowest phones keep the mark and drop the wordmark so every control
-   (search, language, theme, menu) fits inside the pill. */
-@media (max-width: 360px) {
-  .nav-brand .brand-wordmark {
+@media (min-width: 961px) and (max-width: 1160px), (max-width: 760px) {
+  .global-search {
+    padding: 0;
+    width: 40px;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    margin: 0;
+    color: var(--body);
+  }
+  .global-search span,
+  .global-search kbd {
     display: none;
   }
+  .global-search svg {
+    width: 19px;
+    height: 19px;
+  }
 }
-/* Submit and account live in the mobile menu on narrow screens. */
-@media (max-width: 520px) {
+@media (max-width: 960px) {
+  .site-header .desktop-navigation {
+    display: none;
+  }
+  .site-header .header-controls .mobile-navigation-button {
+    display: inline-flex;
+  }
   .site-header .community-account-link,
   .site-header .community-submit-link {
     display: none;
   }
 }
-
-/* ==========================================================================
-   Footer.
-   ========================================================================== */
+@media (min-width: 961px) {
+  .site-header .mobile-navigation {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  :root {
+    --header-h: 64px;
+  }
+  .site-header .nav-pill {
+    gap: 4px;
+  }
+  .nav-github {
+    display: none;
+  }
+  .atlas-brand {
+    font-size: 20px;
+    gap: 7px;
+  }
+  .atlas-brand img {
+    width: 27px;
+    height: 27px;
+  }
+  .site-header .site-language a {
+    padding: 0 7px;
+    font-size: 13px;
+  }
+  .header-controls .quiet-icon {
+    width: 40px;
+  }
+}
+@media (max-width: 365px) {
+  .site-header .nav-pill {
+    width: calc(100% - 24px);
+  }
+  .header-controls .quiet-icon,
+  .global-search {
+    width: 36px;
+  }
+  .atlas-brand {
+    font-size: 18px;
+    gap: 5px;
+  }
+}
 .site-footer {
   position: relative;
   isolation: isolate;
   display: block;
   max-width: none;
-  margin: clamp(80px, 10vw, 160px) 0 0;
-  padding: clamp(56px, 7vw, 96px)
+  margin: clamp(48px, 6vw, 92px) 0 0;
+  padding: clamp(36px, 4vw, 60px)
     max(var(--gutter), calc((100% - var(--content-max)) / 2)) 0;
   overflow: hidden;
   border-top: 1px solid var(--line);
@@ -515,6 +458,7 @@ html[data-menu-open] {
     transparent;
 }
 .footer-top {
+  padding-bottom: clamp(36px, 4vw, 60px);
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
   gap: clamp(40px, 6vw, 96px);
@@ -524,9 +468,9 @@ html[data-menu-open] {
   margin: 18px 0 26px;
   color: var(--body);
   font-family: var(--font-sans);
-  font-size: 26px;
+  font-size: 16px;
+  line-height: 1.6;
   font-style: normal;
-  line-height: 1.15;
 }
 html[lang="zh-CN"] .footer-intro p {
   font-family: var(--font-sans);
@@ -542,6 +486,9 @@ html[lang="zh-CN"] .footer-intro p {
   font-size: 13px;
 }
 .site-footer .footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   padding: 8px 14px;
   border: 1px solid var(--line);
   border-radius: var(--radius-pill);
@@ -553,8 +500,8 @@ html[lang="zh-CN"] .footer-intro p {
 }
 .footer-columns {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 28px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 32px);
 }
 .footer-columns h2 {
   margin: 0 0 16px;
@@ -579,77 +526,36 @@ html[lang="zh-CN"] .footer-intro p {
 .footer-columns a:hover {
   color: var(--accent);
 }
-.footer-bottom {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  margin-top: clamp(48px, 6vw, 80px);
-  padding-block: 22px;
-  border-top: 1px solid var(--line);
-}
-.site-footer .footer-friends {
-  display: flex;
-  flex-wrap: wrap;
-  flex-basis: auto;
-  align-items: center;
-  gap: 6px 16px;
-  padding: 0;
-  border: 0;
+.footer-intro small {
   color: var(--muted);
   font-size: 13px;
-}
-.site-footer .footer-friends a {
-  color: var(--ink);
-}
-.site-footer .footer-friends a:hover,
-.footer-github:hover {
-  color: var(--accent);
-}
-.footer-github {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  color: var(--body);
-  font-size: 13px;
-}
-.footer-wordmark {
-  /* Seven letters at this size stay inside the column, so the final p is not
-     clipped by the footer. The line box and padding keep its descender, and
-     the fade keeps a floor so the tail is still a letter. */
-  margin: clamp(8px, 2vw, 24px) 0 0;
-  padding-bottom: 0.18em;
-  color: transparent;
-  background: linear-gradient(
-    to bottom,
-    var(--ink) 0%,
-    color-mix(in srgb, var(--ink) 58%, transparent) 70%,
-    color-mix(in srgb, var(--ink) 36%, transparent) 100%
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  font-family: var(--font-display);
-  font-size: clamp(64px, 11.5vw, 196px);
-  font-weight: 700;
-  letter-spacing: -0.045em;
-  line-height: 1.12;
-  text-align: center;
-  white-space: nowrap;
-  user-select: none;
-  pointer-events: none;
 }
 @media (max-width: 900px) {
   .footer-top {
     grid-template-columns: minmax(0, 1fr);
   }
-  .footer-columns {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
-@media (forced-colors: active) {
-  .footer-wordmark {
-    background: none;
-    color: CanvasText;
+@media (max-width: 540px) {
+  .footer-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .footer-columns > div {
+    border-top: 1px solid var(--line);
+    padding: 16px 0 10px;
+  }
+  .footer-columns h2 {
+    margin-bottom: 4px;
+  }
+  .footer-columns ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 18px;
+  }
+  .footer-columns a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    font-size: 14px;
   }
 }

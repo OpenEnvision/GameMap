@@ -9,7 +9,7 @@ import { root } from "../lib/documents.mjs";
 const bundle = await build({
   stdin: {
     contents:
-      "export * from './website/content/research-browser'; export { researchLedger } from './website/app/lib/collection-stats'; export { researchRecordVisible } from './website/content/research-visibility'; export { collectionPage } from './website/app/lib/collection-query';",
+      "export * from './website/content/research-browser'; export { githubRepositoryIdentity, researchExampleListings } from './website/content/research-games'; export { researchLedger } from './website/app/lib/collection-stats'; export { researchRecordVisible } from './website/content/research-visibility'; export { collectionPage } from './website/app/lib/collection-query';",
     resolveDir: root,
     loader: "ts",
   },
@@ -57,10 +57,10 @@ const publicSupplemental = english.filter(
 assert.equal(all.length - supplemental.length, 254);
 assert.equal(
   english.length - publicSupplemental.length,
-  224,
+  225,
   "Keep the established public visibility boundary for the source inventory",
 );
-assert.equal(all.length - ledgerEntries.length, 14);
+assert.equal(all.length - ledgerEntries.length, 13);
 assert.equal(ledgerEntries.length - english.length, 16);
 assert.deepEqual(ids(select(english)), ids(english));
 assert.deepEqual(ids(chinese), ids(english));
@@ -116,8 +116,33 @@ for (const [repo, topic] of [
   ["snowfrogdev/nanojet", "engines"],
   ["tcm390/eliza-3d-hyperfy-starter", "agents"],
   ["whitwhoa/open-browser-fps", "tools"],
+  ["vkopitsa/browser-shooter", "shooters"],
 ])
   assert.equal(browser.researchTopicFor(entry(repo)), topic, repo);
+
+const exampleMatches = browser.researchExampleListings(
+  all,
+  ["example", "foundation", "threejs-game"].flatMap((kind) =>
+    registry.all(kind),
+  ),
+);
+assert.equal(
+  exampleMatches.get(entry("vkopitsa/browser-shooter").key)?.id,
+  "open3d-browser-shooter",
+);
+const tool = entry("MRCalderon3D/everything-game-dev-code");
+assert.equal(browser.researchTopicFor(tool), "agents");
+assert.ok(english.some(({ key }) => key === tool.key));
+assert.ok(
+  !exampleMatches.has(tool.key),
+  "A subdirectory example cannot hide its parent toolkit",
+);
+assert.equal(
+  browser.githubRepositoryIdentity(
+    "https://github.com/VKopitsa/browser-shooter/tree/main",
+  ),
+  "vkopitsa/browser-shooter",
+);
 
 // Shooter discovery must follow the repository's use across every source batch.
 for (const repo of [
@@ -171,8 +196,11 @@ assert.equal(
 );
 assert.equal(
   browser.researchReadiness(entry("whatgoodarewords/gungame")).id,
-  "scaffold",
+  "documentation",
 );
+assert.ok(browser.researchIsScaffold(entry("whatgoodarewords/gungame")));
+assert.equal(browser.researchReadiness(entry("xt4d/PlayCraft")).id, "static");
+assert.ok(options.stages.every(({ id }) => id !== "scaffold"));
 assert.equal(
   browser.researchReadiness(entry("serejaris/dust-arena")).id,
   "unavailable",
@@ -194,6 +222,19 @@ assert.ok(mit.some(({ id }) => id === "Humpalumps/Cadle"));
 assert.ok(!mit.some(({ id }) => id === "BabylonJS/Babylon.js"));
 assert.ok(!mit.some(({ id }) => id === "Redblock-Online/redblock-client"));
 assert.deepEqual(ids(select(english, "q=MIT+license")), ids(mit));
+assert.deepEqual(ids(select(english, "q=%28MIT%29%2C+license")), ids(mit));
+assert.equal(
+  browser.researchLicense(entry("az9713/pirate-adventure")).id,
+  "mit",
+);
+assert.ok(
+  select(english, "license=mit").some(
+    ({ id }) => id === "az9713/pirate-adventure",
+  ),
+);
+assert.ok(
+  !select(english, "q=CC0").some(({ id }) => id === "az9713/pirate-adventure"),
+);
 assert.equal(
   browser.researchLicense(entry("Redblock-Online/redblock-client")).id,
   "nonstandard",
@@ -223,6 +264,55 @@ assert.ok(
 );
 assert.ok(
   !select(english, "q=0BSD").some(({ id }) => id === "geckosio/geckos.io"),
+);
+assert.ok(
+  !select(english, "q=GPL-3.0").some(({ id }) => id === "mrdoob/three-doom"),
+);
+assert.ok(
+  select(english, "q=GPL-3.0-or-later").some(
+    ({ id }) => id === "ZyFou/ProceduralTerrains",
+  ),
+);
+assert.ok(
+  !select(english, "q=GPL-3.0-only").some(
+    ({ id }) => id === "ZyFou/ProceduralTerrains",
+  ),
+);
+assert.deepEqual(
+  ids(select(english, "q=Apache+License+2.0%2C")),
+  ids(select(english, "q=Apache-2.0")),
+);
+assert.ok(select(english, "q=Apache-2.0").length > 0);
+assert.deepEqual(
+  ids(select(english, "q=Mozilla+Public+License+2.0")),
+  ids(select(english, "q=MPL-2.0")),
+);
+for (const version of ["Apache-1.1", "MPL-1.1", "MIT-2.0"])
+  assert.equal(select(english, `q=${version}`).length, 0, version);
+
+for (const query of [
+  "HUMPALUMPS/cadle",
+  "https://github.com/Humpalumps/Cadle.git",
+  "https://github.com/Humpalumps/Cadle/blob/main/README.md#L12",
+  "github.com/Humpalumps/Cadle/",
+]) {
+  const params = new URLSearchParams({ q: query });
+  assert.deepEqual(ids(select(english, params)), ["Humpalumps/Cadle"]);
+  assert.deepEqual(ids(select(chinese, params)), ["Humpalumps/Cadle"]);
+}
+assert.deepEqual(ids(select(english, "q=pmndrs%2Fpostprocessing")), [
+  "vanruesc/postprocessing",
+]);
+assert.equal(select(english, "q=Humpalumps%2FCadl").length, 0);
+assert.ok(
+  select(english, "q=ai-generated").every(
+    ({ id }) => !["Hack23/blacktrigram", "comster/fps-threejs"].includes(id),
+  ),
+);
+assert.ok(
+  select(english, "q=playable").every(
+    ({ id }) => !["lawrab/the-pile", "vincenzo-afk/NIGHTFALL"].includes(id),
+  ),
 );
 
 for (const query of [
@@ -261,6 +351,82 @@ assert.deepEqual(
 assert.deepEqual(
   ids(select(english, "q=早期脚手架")),
   ids(select(english, "stage=scaffold")),
+);
+
+const facetsFor = (item) => ({
+  topic: browser.researchTopicFor(item),
+  stage: browser.researchReadiness(item).id,
+  snapshot: browser.researchSnapshot(item).id,
+  license: browser.researchLicense(item, search).id,
+  scaffold: browser.researchIsScaffold(item),
+});
+const projected = english.map(
+  ({ id, data, title, description, key, url, descriptionLanguage }) => ({
+    id,
+    key,
+    url,
+    title,
+    description,
+    descriptionLanguage,
+    data: {
+      requested_repo: data.requested_repo,
+      canonical_repo: data.canonical_repo,
+      disposition: data.disposition,
+      checked_at: data.checked_at,
+    },
+    facets: facetsFor(entry(id)),
+  }),
+);
+for (const query of [
+  "",
+  "topic=shooters",
+  "topic=shooters&license=cc0",
+  "q=codex&stage=static",
+  "stage=scaffold&license=mit",
+]) {
+  const params = filters(query);
+  const real = select(english, query);
+  assert.deepEqual(ids(select(projected, query)), ids(real), query);
+  const refinements = browser.researchFacetOptions(projected, params, search);
+  assert.deepEqual(
+    refinements,
+    browser.researchFacetOptions(english, params, search),
+    query,
+  );
+  for (const [facet, key] of [
+    ["topics", "topic"],
+    ["statuses", "status"],
+    ["stages", "stage"],
+    ["snapshots", "snapshot"],
+    ["licenses", "license"],
+  ]) {
+    assert.deepEqual(
+      refinements[facet].map(({ id }) => id),
+      options[facet].map(({ id }) => id),
+    );
+    assert.equal(
+      refinements.totals[key],
+      browser.selectResearchEntries(
+        english,
+        { ...params, [key]: "all" },
+        search,
+      ).length,
+    );
+    for (const { id, count } of refinements[facet]) {
+      assert.equal(
+        count,
+        browser.selectResearchEntries(english, { ...params, [key]: id }, search)
+          .length,
+        `${query} ${key}=${id}`,
+      );
+    }
+  }
+}
+assert.equal(
+  browser
+    .researchFacetOptions(projected, filters("topic=shooters"), search)
+    .licenses.find(({ id }) => id === "cc0").count,
+  0,
 );
 for (const query of [
   "q=ea0da62549980816a6a27e08b75808b1f56d70e7",
@@ -407,6 +573,7 @@ if (process.argv.includes("--built")) {
       : (node.childNodes || []).map(text).join("");
   const normalizedText = (node) => text(node).replace(/\s+/g, " ").trim();
   const expected = new Map(english.map((item) => [item.key, item]));
+  const defaultPagination = browser.collectionPage(null, english.length);
 
   for (const locale of ["en", "zh"]) {
     const page = locale === "en" ? "research/" : "zh/research/";
@@ -420,18 +587,18 @@ if (process.argv.includes("--built")) {
     const keys = references.map((node) => attrs(node)["data-content-ref"]);
     assert.equal(
       keys.length,
-      english.length,
-      `${page}: all public cards must be in static HTML`,
+      defaultPagination.end,
+      `${page}: static HTML must contain only the first page of cards`,
     );
     assert.equal(
       new Set(keys).size,
-      english.length,
+      defaultPagination.end,
       `${page}: duplicate research cards`,
     );
     assert.deepEqual(
-      [...keys].sort(),
-      [...expected.keys()].sort(),
-      `${page}: public record inventory changed`,
+      keys,
+      english.slice(0, defaultPagination.end).map(({ key }) => key),
+      `${page}: default card order changed`,
     );
 
     for (const card of references) {
@@ -444,21 +611,21 @@ if (process.argv.includes("--built")) {
         hasClass(node, "research-card-top"),
       );
       assert.ok(top, `${page}: ${key} is missing its topic row`);
-      const spans = top.childNodes.filter((node) => node.tagName === "span");
-      assert.ok(spans[1], `${page}: ${key} is missing its topic label`);
+      const label = top.childNodes.find((node) => node.tagName === "span");
+      assert.ok(label, `${page}: ${key} is missing its topic label`);
       const topic = browser.researchTopics.find(
         ({ id }) => id === browser.researchTopicFor(expected.get(key)),
       );
       assert.ok(topic, `${page}: ${key} has no canonical topic`);
       assert.equal(
-        normalizedText(spans[1]),
+        normalizedText(label),
         t(topic.label),
         `${page}: ${key} has a stale or untranslated topic`,
       );
     }
 
     const navs = nodes.filter(
-      (node) => node.tagName === "nav" && hasClass(node, "ix-topics"),
+      (node) => node.tagName === "nav" && hasClass(node, "research-topics"),
     );
     assert.equal(
       navs.length,
@@ -466,35 +633,80 @@ if (process.argv.includes("--built")) {
       `${page}: expected one research topic navigation`,
     );
     assert.equal(attrs(navs[0])["aria-label"], t("Research topics"));
-    const buttons = navs[0].childNodes.filter(
-      (node) => node.tagName === "button",
+    const topicLinks = elements(navs[0]).filter(
+      (node) => node.tagName === "a" && attrs(node)["data-research-topic"],
     );
-    for (const id of ["games", "shooters"]) {
-      const option = options.topics.find((item) => item.id === id);
-      const matches = buttons.filter((button) => {
-        const label = button.childNodes.find((node) => node.tagName === "span");
-        return label && normalizedText(label) === t(option.label);
-      });
-      assert.equal(
-        matches.length,
-        1,
-        `${page}: missing or duplicated ${id} topic`,
-      );
-      const spans = matches[0].childNodes.filter(
-        (node) => node.tagName === "span",
-      );
+    assert.deepEqual(
+      topicLinks.map((node) => attrs(node)["data-research-topic"]),
+      ["all", ...options.topics.map(({ id }) => id)],
+    );
+    assert.equal(attrs(topicLinks[0])["aria-current"], "true");
+    for (const [index, option] of options.topics.entries()) {
+      const link = topicLinks[index + 1];
+      const spans = link.childNodes.filter((node) => node.tagName === "span");
+      assert.equal(normalizedText(spans[0]), t(option.label));
       assert.equal(
         normalizedText(spans.at(-1)),
         String(option.count),
-        `${page}: stale ${id} topic count`,
+        `${page}: stale ${option.id} topic count`,
+      );
+      assert.equal(
+        new URL(attrs(link).href, "https://gamemap.example/").searchParams.get(
+          "topic",
+        ),
+        option.id,
       );
     }
+
+    const pickers = nodes.filter((node) =>
+      hasClass(node, "research-topic-picker"),
+    );
+    assert.equal(pickers.length, 1, `${page}: missing mobile topic picker`);
+    const picker = elements(pickers[0]).find(
+      (node) => node.tagName === "select",
+    );
+    assert.ok(picker, `${page}: mobile topic picker needs a native select`);
+    assert.deepEqual(
+      picker.childNodes
+        .filter((node) => node.tagName === "option")
+        .map((node) => attrs(node).value),
+      ["all", ...options.topics.map(({ id }) => id)],
+    );
+
+    const catalog = JSON.parse(
+      await readFile(resolve(root, "dist", page, "catalog.json"), "utf8"),
+    );
+    assert.deepEqual(
+      catalog.entries.map(({ key }) => key),
+      english.map(({ key }) => key),
+      `${page}: published catalog must cover the full public inventory in ledger order`,
+    );
+    assert.deepEqual(Object.keys(catalog.search).sort(), ids(english));
+    for (const card of catalog.entries) {
+      assert.deepEqual(
+        Object.keys(card.data).sort(),
+        ["canonical_repo", "checked_at", "disposition", "requested_repo"],
+        `${page}: ${card.key} should omit raw review evidence from the browser catalog`,
+      );
+      assert.deepEqual(card.facets, facetsFor(expected.get(card.key)));
+    }
+    assert.deepEqual(
+      ids(
+        browser.selectResearchEntries(
+          catalog.entries,
+          filters("topic=shooters&license=mit"),
+          catalog.search,
+        ),
+      ),
+      ids(select(english, "topic=shooters&license=mit")),
+    );
 
     const downloads = nodes.filter(
       (node) =>
         node.tagName === "a" &&
         Object.hasOwn(attrs(node), "download") &&
-        normalizedText(node) === t("Download full audit (JSON)"),
+        attrs(node)["aria-label"] === t("Download full audit (JSON)") &&
+        normalizedText(node) === t("Full audit (JSON)"),
     );
     assert.equal(
       downloads.length,
@@ -508,7 +720,7 @@ if (process.argv.includes("--built")) {
     );
   }
   console.log(
-    `Built research checks passed: ${english.length} unique public cards in each language, canonical topic labels, topic counts, and base-aware JSON downloads.`,
+    `Built research checks passed: ${defaultPagination.end} prerendered cards and ${english.length} catalog entries in each language, canonical topics, and base-aware JSON downloads.`,
   );
 }
 

@@ -1,4 +1,4 @@
-/* Shared record typography and document furniture. */
+/* Shared record typography. */
 .home-page .hero-search {
   margin-top: 27px;
 }
@@ -54,58 +54,6 @@
   padding-bottom: 0;
   border-bottom: 0;
 }
-article .reader-title {
-  line-height: 1.25;
-  letter-spacing: -0.035em;
-  text-wrap: balance;
-}
-article .reader-prose {
-  font-size: 15px;
-  line-height: 1.9;
-  overflow-wrap: anywhere;
-}
-article .reader-prose[lang="zh-CN"] {
-  line-height: 2;
-}
-article .reader-prose :is(h2, h3) {
-  scroll-margin-top: 104px;
-  letter-spacing: -0.02em;
-}
-article .reader-prose h2 {
-  margin-top: 2.2em;
-  padding-top: 0.65em;
-  border-top: 1px solid var(--border);
-}
-article .reader-prose code {
-  font-size: 0.86em;
-}
-article .reader-prose pre {
-  font-size: 12px;
-  line-height: 1.8;
-}
-article .reader-prose pre code {
-  font-size: inherit;
-}
-article .reader-prose table {
-  font-size: 12px;
-  line-height: 1.8;
-}
-article .reader-prose blockquote {
-  color: var(--body);
-  background: var(--soft);
-  border-radius: 0 6px 6px 0;
-  padding-block: 10px;
-}
-article .reader-prose a {
-  text-underline-offset: 4px;
-}
-article .document-information {
-  margin-top: 48px;
-  padding: 15px 18px;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  background: var(--soft);
-}
 @media (max-width: 1150px) {
   .site-header .desktop-navigation {
     gap: 18px;
@@ -122,8 +70,5 @@ article .document-information {
   }
   .content-page .record-provenance {
     padding: 17px;
-  }
-  article .reader-prose {
-    font-size: 14px;
   }
 }
