@@ -142,3 +142,10 @@ Holodeck 客厅预览仍在其资源条目旁提供，独立于早期首页展�
 录像、渲染场景及其底层角色/美术作品仍属于各自作者和权利持有人。这些是研究目录中附有链接和署名的片段。项目代码许可证不会自动授予对所有视频、游戏角色、论文图示或生成输出的使用权。OpenGame 和 OpenDCAI/3AGameFactory 仓库、Holodeck 作者页面、SolarRenderer 作者页面及 NVIDIA 项目页面均保留在相应案例旁。
 
 MarioGPT、Hunyuan3D、TRELLIS、Infinigen 和 GameNGen 的旧版研究封面仍保留在资源库中，并保留原有的作者链接和描述。GameNGen 的封面明确标注为方法图。TRELLIS 的作者发布素材被标明用于学术/研究目的。这些图片分别作为资源条目的视觉参考。
+
+## 2026 年 12 月 14 日：Game Off 截图
+
+以下均为当日目视审核的作者实机截图，不是 GameMap 采集。原图与取帧 SHA-256 如下；完整画面等比装入 WebP，不裁切。
+
+- SHIFT · Phase Walker: [来源](https://alaneve541.itch.io/shift-phase-walker), [原图](https://img.itch.zone/aW1hZ2UvNTQyMzkwMC8zMjY4MDMyOC5wbmc=/original/DSFywS.png), [WebP 预览](../../../website/public/media/learning/shift-phase-walker.webp). 原图 `9e29661e84d720b4c749ddf42310c8a3aa8bb4787510a8817a3b297e32fca9d8` · 取帧 `7f74ae0c1698cd5da5768403ab3b403d8848aa8bbc0ec1635bee66efc6e5bd56`.
+- NIGHT_SHIFT.EXE: [来源](https://goosey-games.itch.io/night-shift), [原图](https://img.itch.zone/aW1hZ2UvNTMxNDUzNC8zMTk2NjI4NC5wbmc=/original/h889c%2B.png), [WebP 预览](../../../website/public/media/learning/night-shift-exe.webp). 原图 `cf15dc992eaf33424d6edd2c0d02797f89865d95ef0636d2def7c28cf0611388` · 取帧 `9446155b4cfbb42801dafb4c2355411fabcc82cac02a49b070cc4e96fb1a982c`.

@@ -13,6 +13,8 @@ export type LearningMedia = Omit<CanonicalLearningMedia, "origin"> & {
 
 // Browser/local captures and attributed creator screenshots. See docs/reference/media-sources.md.
 export const learningMedia: Record<string, LearningMedia> = {
+  "shift-phase-walker": {"src":"media/learning/shift-phase-walker.webp","alt":"The player and a replay echo stand on a tiled platform beneath a moon.","caption":"Alaneve541’s gameplay screenshot from the WAIT FOR ME journey.","sourceUrl":"https://alaneve541.itch.io/shift-phase-walker","origin":"creator-screenshot","originalImageUrl":"https://img.itch.zone/aW1hZ2UvNTQyMzkwMC8zMjY4MDMyOC5wbmc=/original/DSFywS.png","reviewedAt":"2026-12-14","width":1280,"height":720},
+  "night-shift-exe": {"src":"media/learning/night-shift-exe.webp","alt":"A retro desktop displays a Bit Rot puzzle with two rows of bits and operation buttons.","caption":"Simon’s gameplay screenshot of an active Bit Rot puzzle.","sourceUrl":"https://goosey-games.itch.io/night-shift","origin":"creator-screenshot","originalImageUrl":"https://img.itch.zone/aW1hZ2UvNTMxNDUzNC8zMTk2NjI4NC5wbmc=/original/h889c%2B.png","reviewedAt":"2026-12-14","width":1280,"height":720},
   "ephemera-claude-code": {
     src: "media/learning/ephemera-claude-code.webp",
     alt: "A blue ocean planet rises above a cratered moon in the starry sky.",

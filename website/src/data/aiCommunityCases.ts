@@ -2,6 +2,74 @@ import type { LearningPath } from './learningTypes'
 
 export const aiCommunityCases: LearningPath[] = [
   {
+    "id": "shift-phase-walker",
+    "title": "SHIFT · Phase Walker",
+    "description": "Switch between two overlapping worlds and use a replay of your past movement to open timed gates in a platform puzzle.",
+    "engine": "HTML5 Canvas · Godot",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Alaneve541 credits Qoder with programming, level iteration, and testing assistance. The browser game's visuals are procedural; the native Windows edition separately discloses an AI-generated menu illustration.",
+    "steps": [
+      "Open the browser version and start the WAIT FOR ME journey.",
+      "Walk right and press Shift to switch worlds and leave a moving echo. Try holding the pressure plate before switching.",
+      "Compare how the Canvas and Godot source projects implement replay and door timing."
+    ],
+    "tutorial": { "label": "Read the cross-engine project notes", "url": "https://github.com/Alaneve541/shift-phase-walker#readme", "kind": "tutorial" },
+    "demo": {
+      "label": "Play SHIFT · Phase Walker",
+      "url": "https://alaneve541.itch.io/shift-phase-walker",
+      "kind": "playable",
+      "note": "Author-hosted itch.io build. The first WAIT FOR ME chapter rendered and accepted movement and a phase switch in a cloud browser on 2026-12-14. Native build not run."
+    },
+    "source": {
+      "label": "Open the complete project",
+      "url": "https://github.com/Alaneve541/shift-phase-walker",
+      "scope": "complete-project",
+      "note": "MIT-licensed project with a standalone browser version and a separate Godot implementation."
+    },
+    "evidence": {
+      "label": "Read the creator's AI disclosure",
+      "url": "https://alaneve541.itch.io/shift-phase-walker",
+      "note": "The creator names Qoder and identifies the separate native menu art in the disclosure."
+    },
+    "resourceIds": ["qoder"]
+  },
+  {
+    "id": "night-shift-exe",
+    "title": "NIGHT_SHIFT.EXE",
+    "description": "Keep a failing mainframe online and solve bit-shift puzzles inside a 1990s desktop simulation. A scripted intern fills in when no AI agent is connected.",
+    "engine": "HTML · CSS · JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Simon credits GitHub Copilot agents with implementation, tests, and documentation under his direction and review. An optional local MCP connection lets an external agent play the intern; it is not required for the browser game.",
+    "steps": [
+      "Open the browser game, clock in, and double-click PAYROLL.DAT to start a Bit Rot puzzle.",
+      "Compare the current and target bit patterns, noting which puzzle operations are local and which are delegated.",
+      "Read the source to see how the scripted intern provides a fallback without a model connection."
+    ],
+    "tutorial": { "label": "Read the creator’s gameplay and implementation guide", "url": "https://github.com/kwacky1/night-shift#readme", "kind": "tutorial" },
+    "demo": {
+      "label": "Play NIGHT_SHIFT.EXE",
+      "url": "https://goosey-games.itch.io/night-shift",
+      "kind": "playable",
+      "note": "Author-hosted itch.io build. Clocked in and opened the first Bit Rot puzzle in a cloud browser on 2026-12-14, without connecting an external agent."
+    },
+    "source": {
+      "label": "Open the complete project",
+      "url": "https://github.com/kwacky1/night-shift",
+      "scope": "complete-project",
+      "note": "MIT-licensed repository contains the browser game and the separate optional Node MCP server."
+    },
+    "evidence": {
+      "label": "Read the creator's AI disclosure",
+      "url": "https://goosey-games.itch.io/night-shift",
+      "note": "The creator describes the Copilot development workflow and human review in the itch.io disclosure."
+    },
+    "resourceIds": [
+      "github-copilot"
+    ]
+  },
+  {
     id: "otherlife-life-crossroads",
     title: "Otherlife",
     description:

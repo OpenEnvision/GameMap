@@ -81,6 +81,34 @@
       "sha256": "763e695e7b621a77308425925d7202d284711afd10844afd3c3a8ba62153da0e"
     },
     {
+      "id": "shift-phase-walker",
+      "src": "media/learning/shift-phase-walker.webp",
+      "alt": "The player and a replay echo stand on a tiled platform beneath a moon.",
+      "caption": "Alaneve541’s gameplay screenshot from the WAIT FOR ME journey.",
+      "sourceUrl": "https://alaneve541.itch.io/shift-phase-walker",
+      "origin": "creator-screenshot",
+      "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNTQyMzkwMC8zMjY4MDMyOC5wbmc=/original/DSFywS.png",
+      "reviewedAt": "2026-12-14",
+      "width": 1280,
+      "height": 720,
+      "bytes": 30942,
+      "sha256": "c74bac09d373e6de218be63e5f7672be10a123b57ba840df613383e4d2310543"
+    },
+    {
+      "id": "night-shift-exe",
+      "src": "media/learning/night-shift-exe.webp",
+      "alt": "A retro desktop displays a Bit Rot puzzle with two rows of bits and operation buttons.",
+      "caption": "Simon’s gameplay screenshot of an active Bit Rot puzzle.",
+      "sourceUrl": "https://goosey-games.itch.io/night-shift",
+      "origin": "creator-screenshot",
+      "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNTMxNDUzNC8zMTk2NjI4NC5wbmc=/original/h889c%2B.png",
+      "reviewedAt": "2026-12-14",
+      "width": 1280,
+      "height": 720,
+      "bytes": 40626,
+      "sha256": "31b1b8d8afa26b4621e495104c253f053f0e8fbf5c8bb961c77931bf12706a89"
+    },
+    {
       "id": "otherlife-life-crossroads",
       "src": "media/learning/otherlife-life-crossroads.webp",
       "alt": "Chinese pixel-art scene of a family outside a house.",

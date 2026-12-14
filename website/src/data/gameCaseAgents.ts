@@ -4,6 +4,8 @@ import { approvedImportedAgents } from './approvedImportedAgents';
 // Attribution follows the creator evidence for each game, not its related-tool links.
 // A model name alone does not establish which coding-agent client was used.
 export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
+  "shift-phase-walker": ["other"],
+  "night-shift-exe": ["copilot"],
   "ephemera-claude-code": ["claude-code"],
   "xianxia-slg-claude-code": ["claude-code"],
   "afterimage-claude-code": ["claude-code"],

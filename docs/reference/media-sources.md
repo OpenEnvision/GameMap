@@ -153,3 +153,10 @@ The recorded full-demo links point to the original author-hosted films. Those fu
 Recordings, rendered scenes, and underlying characters/artwork remain the property of their respective authors and rights holders. These are linked, credited research-directory excerpts. Project code licenses do not automatically grant rights to all video, game characters, paper figures, or generated outputs. The OpenGame and OpenDCAI/3AGameFactory repositories, Holodeck author page, SolarRenderer author page, and NVIDIA project page are retained beside the cases.
 
 Legacy research posters for MarioGPT, Hunyuan3D, TRELLIS, Infinigen, and GameNGen remain in the resource library. They keep their existing author links and descriptions. GameNGen's poster is explicitly a method figure. TRELLIS's author-published material is identified for academic/research purposes. These images serve as visual references on their resource entries.
+
+## December 14, 2026: Game Off screenshots
+
+These creator-published gameplay frames were visually reviewed on this date, not captured by GameMap. Original and decoded-frame SHA-256 are listed below. Each full frame was fitted to a WebP without cropping.
+
+- SHIFT · Phase Walker: [Source](https://alaneve541.itch.io/shift-phase-walker), [Original image](https://img.itch.zone/aW1hZ2UvNTQyMzkwMC8zMjY4MDMyOC5wbmc=/original/DSFywS.png), [WebP preview](../../website/public/media/learning/shift-phase-walker.webp). Original `9e29661e84d720b4c749ddf42310c8a3aa8bb4787510a8817a3b297e32fca9d8` · Frame `7f74ae0c1698cd5da5768403ab3b403d8848aa8bbc0ec1635bee66efc6e5bd56`.
+- NIGHT_SHIFT.EXE: [Source](https://goosey-games.itch.io/night-shift), [Original image](https://img.itch.zone/aW1hZ2UvNTMxNDUzNC8zMTk2NjI4NC5wbmc=/original/h889c%2B.png), [WebP preview](../../website/public/media/learning/night-shift-exe.webp). Original `cf15dc992eaf33424d6edd2c0d02797f89865d95ef0636d2def7c28cf0611388` · Frame `9446155b4cfbb42801dafb4c2355411fabcc82cac02a49b070cc4e96fb1a982c`.
