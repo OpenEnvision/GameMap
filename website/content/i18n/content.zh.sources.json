@@ -11490,5 +11490,30 @@
     "description": "0ca2936a34b616500251433328d6b2f9f465db8f1f19a3a984330f4a40236860",
     "aiUse": "44c63c52ab42166bee0bc6fcd47728b9675420abea0de5b38be8df035ad8f962",
     "steps": "873e6677cadfb0b41ce7e35c2317779723ed5a01528ca6eb48c431b7c9cd75dd"
+  },
+  "example:the-shifting-house": {
+    "description": "2828121143a74c8264c934e36a41e5e55925eaa274ddd83caf5dfa0c352849e0",
+    "aiUse": "2a659044f7f879ef82074d9b1a0060833b86f824f4cc5e3a9eda5c3e24f2c419",
+    "steps": "eee65fdd32e41e5722a8332c52d98b188c58ccf026f9807aa16063f117b00c97"
+  },
+  "example:the-twilight-weaver": {
+    "description": "e54c869fd6658c16511bab2e9534755086e3d0fbd17f6a5e3c7f85d4283aef8d",
+    "aiUse": "65bab382c13c90c334669c0fa83fe760e21ed4b57e05a9b0f1574e0d504bac06",
+    "steps": "afbfd8ccd48e4443105422a564532285812dd6f98b5d0e47909e1f224dceea9b"
+  },
+  "example:blue-bay": {
+    "description": "5bc5bf5c609bb2aaf87581d789c0416924ab123941091ac9f7bc1ed24bd3f509",
+    "aiUse": "6b0ed56eef3ccc1a7548c2c8b985ffb1586725fd8ec5c93d83b45404987d410b",
+    "steps": "64a849f6d804ed98ed098678b453143d3e4c690b577029b337e0553dcadab293"
+  },
+  "example:disco-shift": {
+    "description": "03f8642ca0d2b51e206ec04b69dc81a7823e0503e65dc8fa4e3d61547f7001bc",
+    "aiUse": "65e86ff725335caba88313c9400dd4ed71e9a400e89036ffe52b5d6809c7316a",
+    "steps": "079f784fca716cb8a6e7546ebb00e1a64bd2ef7753b0614e92f9d8545817d276"
+  },
+  "example:shifty-bits": {
+    "description": "e61d8aa6a107e7d5a1fdf74980e95967ef44f4887b52fda94c764ce2490f499b",
+    "aiUse": "bc89066099d7200b9b0de6a1fc59e752852affb0ff32f162507e8fb01bab9741",
+    "steps": "1de4f235e446b4d7cf360f9d134a2de5eeae1dabf720129e0e2f6ba3e9f51f5a"
   }
 }
