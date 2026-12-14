@@ -146,4 +146,9 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   'open3d-gist-minecraft': ["fable"],
   'open3d-raptor-race-fable': ["fable"],
   'open3d-readme': ["fable"],
+  "the-shifting-house": ["claude-code"],
+  "the-twilight-weaver": ["other"],
+  "blue-bay": ["claude-model"],
+  "disco-shift": ["claude-model"],
+  "shifty-bits": ["other"],
 };

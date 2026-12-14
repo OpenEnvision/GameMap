@@ -4,6 +4,16 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏实机截图：Game Off 后续批次
+
+作者发布的实机截图，审阅日期为 2026 年 12 月 14 日。并非 GameMap 截取。
+
+- The Shifting House: [来源](https://connabyss.itch.io/the-shifting-house), [原图](https://img.itch.zone/aW1hZ2UvNTM1NjMwMy8zMjU1OTU5Mi5qcGc=/original/H8EYao.jpg), [WebP 预览](../../../website/public/media/learning/the-shifting-house.webp). 原图 `7ad0f2b464cd43be4c3231cefa7af53a065810960e56f71f1bdf0c872e7d2800` · 取帧 `58f7f1b105ce84ab3413d62c982fcc8eb5c45f7d9ee9cd859f93e93ad3878c03`。
+- SHIFT: The Twilight Weaver: [来源](https://rachmatsumo.itch.io/shift-the-twilight-weaver), [原图](https://img.itch.zone/aW1hZ2UvNTQ4ODg1OC8zMzA5ODUxNy5wbmc=/original/0BhlNp.png), [WebP 预览](../../../website/public/media/learning/the-twilight-weaver.webp). 原图 `8fa30f340e548d91cafa92274b491c9e914a260e43735d3e0e3b3024f7a393a5` · 取帧 `2ef9094884a30ac94a3bce1f8b219f70b4d3e3cc1db7767d6b083b94d1f63db4`。
+- Blue Bay: [来源](https://frankhuang.itch.io/blue-bay), [原图](https://img.itch.zone/aW1hZ2UvNTM0NDg5My8zMjEzNjE0Ny5qcGc=/original/6yOdIs.jpg), [WebP 预览](../../../website/public/media/learning/blue-bay.webp). 原图 `1623ab6c6fc900d6e605172f7e78fac0e9c4f152a7591e1d9dc9310b1c6bc8bf` · 取帧 `9f314850d20802232b8ea08268cf2a1e814bb76641035a29d6edd905e3596991`。
+- Disco Shift: [来源](https://kugalab.itch.io/disco-shift), [原图](https://img.itch.zone/aW1hZ2UvNTQyOTY0OC8zMjcxNTI0NC5wbmc=/original/ebGwjm.png), [WebP 预览](../../../website/public/media/learning/disco-shift.webp). 原图 `f1226410294fe837d07534bbb9172796a3a95a3899cdc51fc3c2bd50cb699752` · 取帧 `a2c649a739ee1dce35eb1a39f41484b3c2bb173fc9db8eff0a8dd005b4d5b7e2`。
+- Shifty Bits: [来源](https://github.com/Pyrdacor/Shifty-Bits/blob/999d66146efdf4f177480270c5e3a2b5009646e2/docs/screenshots/play.png), [原图](https://raw.githubusercontent.com/Pyrdacor/Shifty-Bits/999d66146efdf4f177480270c5e3a2b5009646e2/docs/screenshots/play.png), [WebP 预览](../../../website/public/media/learning/shifty-bits.webp). 原图 `d0b7aad610f4d377eb20fe0d82dbdffbaa2e7a250783ca83059f9505e0982900` · 取帧 `702a100b4627dc97faa9b6faaf62dc2a3df4791f45f7fd243da2440c0cf52187`。
+
 ## 社区游戏截图
 
 [社区截图来源清单](../../../website/public/game-screenshot-sources.json) 记录每张已审阅的游戏图片、作者页面及原图网址或浏览器截图来源、审阅或截图日期、源画面与预览图的校验值，以及尚未解决的缺口。图片须经目视检查，确认展示实际玩法而非标题插画、Logo、加载画面或错误页，再完整等比例放入 1280 × 720 的 WebP，不裁剪源画面。
