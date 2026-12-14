@@ -5,6 +5,9 @@ import { approvedImportedAgents } from './approvedImportedAgents';
 // A model name alone does not establish which coding-agent client was used.
 export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "shift-phase-walker": ["other"],
+  "shift-change": ["claude-code"],
+  "midnight-switchline": ["codex"],
+  "angkat-rumah": ["claude-code"],
   "night-shift-exe": ["copilot"],
   "ephemera-claude-code": ["claude-code"],
   "xianxia-slg-claude-code": ["claude-code"],
