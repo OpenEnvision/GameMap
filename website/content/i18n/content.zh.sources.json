@@ -11464,5 +11464,263 @@
   "resource:godot-interactive-music": {
     "summary": "70ba8601479ff3b71cef27a56e77a680c07e3e49d3e2d2e99cc6c421165d66ef",
     "detail": "94d6dc05321df8083d73d22e5bc04f373f1e70c78c3e8104b85b58724374341c"
+  },
+  "example:inkline-town": {
+    "description": "7c45b251912ba6b6b850a0e4e17a4b6c348e396777c0c402ae523e50aa9cce51",
+    "aiUse": "8fa0dfbd9a223fe8dedfc61fe70d75b2cc0d0c064ebab6c318d8c928a482f86b",
+    "steps": "b956e19cbefcdb8c9ed927d2fa187a0747428cbce4827ba04aafbbde48976fb3"
+  },
+  "example:sakura-fantasy": {
+    "title": "03f3d28da05be881131dc3138277e83968ee8f924eb087879b81ed16b04575a7",
+    "description": "55def3b5b1007d976918eec850de8a8d9303802c7c5f8f0c1e017023df46bb33",
+    "aiUse": "2d7fe1daefc7d091f47fd4b9588b4369e30e677fe2658e49bd99cf76b098aa2e",
+    "steps": "d4f0b80ec93aff9e81805faf5006de730825158fb0d6ced7ea10f3e44b89bb86"
+  },
+  "example:halcyon-atoll": {
+    "description": "d3c6b0b0b89af172ae658b06e1bff1d601cebf8c2ac6161cc521838d7ca5e29a",
+    "aiUse": "16533f0c593ed79e97d20d23cd5affae10c4d2788f41b25725630ab4ea54a44a",
+    "steps": "3ace13b5161e28bfb6e57f19e4688522ad6382b9a3fa6bba01410fb99ba28a1d"
+  },
+  "example:felt-world": {
+    "description": "9b331a16db5f1e16956c29f8ce4d704835e2594edd7e51a63a145fceffd25167",
+    "aiUse": "2c018e836c2685be69e7a3779f5500b48a78a18329a051717e9f64d12dc09e1d",
+    "steps": "a2f1e3c6b28c3a022f6646f2f6eadf9431f18cf66a9cc04f0f578ad574e71638"
+  },
+  "example:pusula-arena": {
+    "description": "74d1660f964e775e0e184e4e89c684133bed2fb4c0048be11bae3a2ed17da02b",
+    "aiUse": "c7596315f5f9e1e284ecd5d37ad9bd8feb0ce8a98f8de705da76b971154b11a9",
+    "steps": "2140d1508e40dd74e1899e7d7441d3eb2e91625edb3ef11e955c1e656fabfc3c"
+  },
+  "example:paper-generals": {
+    "title": "d53e8362e9e9be48b7c58440abcee43c9d7cd688e900ed9473410b2e1cd4b397",
+    "description": "a2d9b83ea51b95d96083f60060987214d77e099a11045b4137c7625e18aa724d",
+    "aiUse": "3f8f755c50e373c7614ea9f3bd0127ead74a0667ec00cba86c1521f582535234",
+    "steps": "859f661a24b632ab3f2f8aec4e9c532666ce70dd52cbacfdc6fede6f5dde77e6"
+  },
+  "example:moth-hour": {
+    "description": "edc8cc717e03f73022ec0827ec0359c362e20514487775665ab64fea4af6bbed",
+    "aiUse": "5f08c82f2c435f468b19b8fc96724baef35b06dd0b796d0aa7fd0ab2eaea1ef2",
+    "steps": "01f614cc02dc1e7c0000040fc8832552cc524b9dda1e4ae4f62f794b563fa228"
+  },
+  "example:skill-lines-roguematcher": {
+    "description": "a302a09df666b20ff9784e5fcdfe0df98d896bb4ed451a8426d3dfbe96958bb9",
+    "aiUse": "9cdbc2171e1499dcbb2822df12b13e38f6f6328b24e8f865330cafbb07580dd3",
+    "steps": "c191a65b731f28454f7c355b38b2508c7fc185b5908cf5ea10da421c55c2f44c"
+  },
+  "example:next-please-clinic": {
+    "description": "c2de2abb666c81352bc61531299093ae7b5af8595d792c5727cf9ace9ebcfef6",
+    "aiUse": "d62d2758959ec3bb8706e8d8e44db042ec35390061f74b7612aa4fee9fc6d5fb",
+    "steps": "24460a144c36d35956316bfd6a4bf1395215766599ea0d86904e3771ff7477e8"
+  },
+  "example:18-floors-of-mayhem": {
+    "title": "5ad4357214ea3fe95a66ad7620d6d494e43af67eccb51a269d955f64cea784c6",
+    "description": "34e5e04f39f4a1a9c9019d14cb4b8322bf7f6a277afb5834fba5f545fbb6ce39",
+    "aiUse": "f9cf489666ddec3fb6895b973b7a1249bc227aef084fb9588f6b3de72d41786e",
+    "steps": "df9f5033168914bbdd57ec1211ba5cd0904f0fc71bab4a2310528e470053b14b"
+  },
+  "example:schichtwechsel": {
+    "description": "05df115919a32f41051ae0b099d1869d23fa5797084222f679524b17913a43f3",
+    "aiUse": "851f6e7558f637e597fe8bb910b82021b21fcaec531a5ebae4857bf4d317554f",
+    "steps": "d5a7b1a572502a4a5e5e5807f03980e69084cf758aa215851ef4a5370c01785f"
+  },
+  "example:astral-jump": {
+    "description": "217b2de1ecfa9dd06bc923c0f679f4ed6d0d9bbc65c4e27b6e85aa0e1a2ae10a",
+    "aiUse": "f71644541038a2013f5eca70c5c022182bc972a18b9d09d0a077b36bc2fa9474",
+    "steps": "29247ba8f8b8daa67c90f41f41a3ad31851fc9b74594cf0f6541fa5900a731cf"
+  },
+  "example:navigate-me": {
+    "description": "036677fb69a86364434f7dc4a5ed357467ef70806bd342e6c9ae2edb355b45cc",
+    "aiUse": "f28e241f0aae1eb5d16cdef0a14538d20aca2fc28d87a57e29dce2189a216ef4",
+    "steps": "74bf07b5a7e44a572863d5f63dd36b2e0ebd53ddf63312498e47e423228e074a"
+  },
+  "example:fable-cities": {
+    "description": "c769dc4f5782fc810b73223fb18bd1cb63bcc845b0077a9b13c03af077fe3094",
+    "aiUse": "79ed9cd715cec84a1ad005c990bd64856b842c089af8eb35d479374ff6bbb4d7",
+    "steps": "a7321b25bf71fbfac96aba662fbee05e502eb958ff3e042466cf2ed6b3d7bdee"
+  },
+  "example:utsuroi": {
+    "title": "147e0e926cc3f9eb257886a759f066bd9b65a923d53cd732426b9bf4e41a91de",
+    "description": "3ba2ebc766f660359c1b4508a63afdc2dfb2d10fdc3edcfd420fc950874c37e8",
+    "aiUse": "67ea8a0c153173a10e396f48f3983cd9e758a70d379f7ad257677ccd60787757",
+    "steps": "88995f8ef6af94f818b1fe3db93358db010722a44118f3410e9a2cfe7e7c82d7"
+  },
+  "example:ponpoko-kart": {
+    "title": "087421dc58e980937d4aef1ce4fa5575d3e35059ef13b9c5f1a04d1840d8f77e",
+    "description": "74ae8cbf1b55a4531127503cfe8d645c650a8ebd8655f62e1a4c176a4cbdecfe",
+    "aiUse": "eef8c512acacb173a72db8a53c651f62dc90069aca13cbdbf397b5a0998d5a45",
+    "steps": "27c65aeca38ca27ce2cd07049c3d7b7ebdc9750e265c1825332205b074d8f7c3"
+  },
+  "example:kalmar-wasteland": {
+    "description": "1a485688c77c91788113d329a005aa72bd715aee8300d92954ca2fc279cb49c7",
+    "aiUse": "2247173cd87ba621dd5846dd6afeda1258718ec3e8347a24bbaf39e5701d213a",
+    "steps": "ea85af77d8599c2d334dec75777aef1464aea20407ca25640fe38e9a5ee43b94"
+  },
+  "example:furnace-choir": {
+    "description": "5ae811054c184728a8766ba3d2eff00c05299467f32622c4fbe2fa7c6657a4f6",
+    "aiUse": "d6cb7d15518a9097a6080ca07a6e67f873f10102b03bde0235350b31ef1955fe",
+    "steps": "2f29730b35b35eb85371f241f52ee6d00ae243b32f2726f9e01331b962d226ae"
+  },
+  "example:deep-salvage": {
+    "description": "83336d824f54644c203b2bf4a60634381ce83a99d70d44708d05184614157d91",
+    "aiUse": "28dcc58bfd2ee8618988da9a24c36ec1253cbe2d59e92b1690c6e25692a535a9",
+    "steps": "ea1757634f65a86b63f5faede19a95b3f6cbd228e5a37b00593a8412f41bb1cf"
+  },
+  "example:channel-6-night-shift": {
+    "description": "e146a4530bef7652ed9ca8fa588263bf79aead4b8d322607552a60d3f495fdf8",
+    "aiUse": "019cd2a81b5f127d7c7b8f30c390ba277d4e06fc110f509062b71c4627a40b2a",
+    "steps": "071739128d8f4f21af3658404919f1398a0168dfe7cb0747292097c5da7b2aa8"
+  },
+  "example:storm-county-tornado": {
+    "description": "808876f9114c0119b1cebdd02e76a287852b729486dfffdc3e63f4e04668ebb2",
+    "aiUse": "730a5472121ad1562d6d745e426b5bfdea4a11db1f26c22849e796d035eb09f7",
+    "steps": "a91f5bec75f2ce5b8cab834c2ffecbbb0415ec2558c3c4f315b7ebbd7cadb42f"
+  },
+  "example:catvaders-from-mars": {
+    "description": "e1dc6ada646254325c1b8fba00eac78c287813514e73dc2bbaeca107b5c8329e",
+    "aiUse": "fe798e4e67bc436e8d76af1f651d27a48022cfe362d77f27ec0d38dd26b89b07",
+    "steps": "b66fde7d2223df89ac9ced36e39ec98b4424f95d341b00663bb0579946dfc7d9"
+  },
+  "example:echoes-of-velora": {
+    "description": "84feea840c9ef2c3b772ef4080cadebe50f4e6ac6a26aadcbcc58d207c518a71",
+    "aiUse": "303955eb0d2fc620a95231e1d9022c049da72551b55373672903892ee12c787d",
+    "steps": "18ee89901fdfb28324bef3bc1953f07dbd2703cf66f0be57d3f349da0572ad2e"
+  },
+  "example:rail-jumper": {
+    "description": "2333ae6136541655fd672cb0b17e2a93756fada0fac0d9b6674421bf637ebb5f",
+    "aiUse": "9c035be2cfee9aff58e470a546709fe8cdc56b3c82c8ec578849b0ce3742625f",
+    "steps": "182c68df544460f5a6f709631a750182a9f69172e7fe7211b750042f348dea94"
+  },
+  "example:shiftland": {
+    "description": "58579f64540397cdd0057aee9d9a3cee985b0fe54097c620fe319f08d3f7636e",
+    "aiUse": "b1b363cccf8d8e531f0de10df2fa098e0694a04b0b863b0596baf935552eeba0",
+    "steps": "b184850053aca1766d93d624b5756491081187fa49deef1859bc237546296f49"
+  },
+  "example:vroom-citadel": {
+    "description": "3174a7149a99ebea441f96683fabcf5e3fdd65bb53f5205c10a2e35fb08def53",
+    "aiUse": "37802333a3b2859350c578e0d15efc36bc04206f8cd770adf06bdd4e913bee63",
+    "steps": "bf142a5112ccad6fc88897f5ca16b7c2e8245331645f484c032e4534bbc95bc7"
+  },
+  "example:desperation-web": {
+    "description": "939222a17d364b9c7612d0cabb70bf49bc8b4e1141c6dacf47331f3b25a5d511",
+    "aiUse": "1af658e8baacf46a331919ccb42b8c6d7dd5176fe376e502743a74f228a70e39",
+    "steps": "aaff4597d592d0cd89854be395e0d4cb3838feaabe6aacb9918d04e46fa48fbf"
+  },
+  "example:zhuv": {
+    "description": "c7eaf93eaa7ea19c487163f226cd09234ced02c7c7a5c562f70a671b3cbc80ec",
+    "aiUse": "c25f765b32dd2687f8a33c5e42033deaeb07483196b964f966dea63638b15480",
+    "steps": "eee961cd33f0460d12d8d7bc6b21d875b3c335763f3ba79e5fdfef6237dc23fb"
+  },
+  "example:winter-holidays-shift": {
+    "description": "b59ed8259cc9552ceaa1920e8bd66d4581f6906a77affb084beddd549766d505",
+    "aiUse": "0ae5b898f4fbb75a7da4bb285156967891223b971566c7707b5a1d981b2c8510",
+    "steps": "3b956c01567e50c55cfc0b0b21246ae65bd5c322915d7f1b5982ac3f9ff106ce"
+  },
+  "example:leafline": {
+    "description": "cd75f483283e1cbf65a3c2fd87a3a277d7bd6334708719a97c928a56022bde43",
+    "aiUse": "bef6d2e6a34b6846083c4f038a13d5ea1332882c55f2e111ec2abad08012a2fe",
+    "steps": "4a202548bd7b75e9053460055ba3908c9a6833fd9f11df49a7d461f233a80342"
+  },
+  "example:zombi-craft": {
+    "description": "38bd0cac21c8dc59877a5f34ea70fb8976ea19b19e2a5db783a900cd367b4fd2",
+    "aiUse": "37aad6491b469416285eb3eca49dea18eee2b4bec123d25a076e5fcba95fc991",
+    "steps": "0940c175ed17c82ed51dae8ce36684e0b7c94c99d72c3f4e8cb557740db43963"
+  },
+  "example:koa-sky-zoo": {
+    "description": "29ecd92843f49f03821a579d3cce8466740a189f1c5da563d94ffac64a767809",
+    "aiUse": "9648c4b38a31b363c130a8a39cb148fd17ee0cf7b7312320270cb63d5d7e9355",
+    "steps": "1125425aa27589c30fc26670a105cbf39669b04014b92848bd0dbf4db4f99c74"
+  },
+  "example:pocket-salvage": {
+    "description": "ecc49b4ea967b13cb2c777c325c95466f4c0165b5227c3c63512e31ea21649f5",
+    "aiUse": "fca3ae2193f5bfa023fb3a6a82ac3dd0551d1d77814cee00617318adde80d734",
+    "steps": "47f30ca1156f1d67847fe3ec1cc8bb192636779030135e298a5a20a494e17e85"
+  },
+  "example:dvandva-hyde": {
+    "description": "1490e474597e3bd22697eda9ca47b16abf1cdb9c67172da8591fd294673b85ba",
+    "aiUse": "a94b68c4f94b2cba508cca9aecbc24e9b064ed4b739212369986db5dc99d0a22",
+    "steps": "86bea11a15b39de00eb291c2c76a34bd55ef7921caa9b066373e2bac5d884935"
+  },
+  "example:i-am-hell": {
+    "title": "10dc7865d1b9ef3405008d14217e8bb1e2e3e939b58542e36805263ef78d60f1",
+    "description": "ae71bd69afd69385a7db82534081f56224428fda198d3eec19696830d42a1ba4",
+    "aiUse": "66e2af153e32519a084f64aebb5706de0f2d9d1ff433b7a322626d840e8d16f0",
+    "steps": "4d86e8894b3e140cd6c364738698fe067278f8d2af6c23f5ecc1ebeccdf089b9"
+  },
+  "example:payload-protocol": {
+    "description": "f257f2385803e95b68d60c7045dd52393563188a7229c5ef26fd3da37e4d11e1",
+    "aiUse": "9fc4d0603b269e627debba862e550fb1368a38300f676900e6711218adbb5478",
+    "steps": "2089103d1b2b52fbfc13747117a02c588e95154a3da9990bb91675b60c684554"
+  },
+  "example:two-realities": {
+    "description": "1ae032c1616a0112b869865221f362db8ec6e1b1be2d61f50ad4a1b168d3856c",
+    "aiUse": "03f903d0520c7d99a0243e39dec5e8bca13d6073231e7e059bf6babbced31b17",
+    "steps": "c407f86ca49b2a866b9d3e8e9e04faad9f446592f4aac4df62c444cb6e0ebeff"
+  },
+  "example:highrise-city": {
+    "description": "4040f711b4a80a5c0f40c2558477fcd8c37287a60458fe577949c2136c76d3be",
+    "aiUse": "f9a59432260d2b64a5643a50d5027145b9de74da4da9b2fba7308ecb549a7907",
+    "steps": "14a035e3b62a65ec092eec447d27948a369d92ba06ae5393252d4b711f458a06"
+  },
+  "example:chokepoint-td": {
+    "description": "73b87d9ff3f85fe6d4533f7e97665c156c957b4dfdeb588bd5f32b03266ac3fe",
+    "aiUse": "7884fadf722f149a42107144a7632c8bc8740eba5c94d1599ace99f57087ad96",
+    "steps": "903a00b89626ea861d4261f8f57361d9c9867a473630ecebdf40260bdfb98c52"
+  },
+  "example:standoff-coop": {
+    "description": "20a8bad8ab80a947679e42a658b9d3565522330797cf3889fb6bd17d800de1a4",
+    "aiUse": "a45aac57c5a89c3c9cc8a2b7fed000a2e9edf1171bc31ed83b53fb03f17a3c1c",
+    "steps": "fc505edbb303c11b6cde8ec3c8cd8f19291fd3b3c6d6669fb6f8110c8c1008c6"
+  },
+  "example:sushi-parade": {
+    "description": "41fd9ee1519847055b7f3401f493d8dd3a38b6771fd5536ec95099dd7a0c5af4",
+    "aiUse": "818748fe475f06d230e3cbccc240269c15cecc39ec7ef665ef4eede6f2ef7fdc",
+    "steps": "5b569b51d3aaeca286ff6427229c5bfa3de100f6fb84e928e18adb7ae08e52a6"
+  },
+  "example:night-baseball": {
+    "title": "fcec69db6916bbffc10930a22b46ee2823682c6fa06a82ca198e55a55ab98386",
+    "description": "8e27a1bbf9a2eb2c3607ed720dfee053380aa7e2580ad28325127bc823a83984",
+    "aiUse": "f55afc7317d8eb1a23381add87855a44ab3892aeced9f6e943894561b313c133",
+    "steps": "5e8662499de4a3fcb9c95a91238c373dd45f38e226f96c095cf30b408130973e"
+  },
+  "example:chroma-swarm": {
+    "description": "043335f918d8315782cf3a40a90a90573ca72d6776dbf6b5d6d04e7ed34fbe82",
+    "aiUse": "db3883165ad460a392ff24cecfb334d177cbe902b5afbcc80907a92c8393ddf8",
+    "steps": "41ad9c1eadbb676f8e4f123c24b2ae8683f0620755f01599e607c13a1bc1d798"
+  },
+  "example:shift-neon-gravity": {
+    "description": "fc83a93451dc33fec370c09fa89a3423a0d5d86306612fc68b2438c511a31fd6",
+    "aiUse": "7822d535a51d0a8482db91abd8a5398772d1212cca55e1faf8cdb44780e19ae1",
+    "steps": "fed2c39d36b616fc9d1f30b0ea969d58d1a221d758a84a4d2b3ede4d0729b7fe"
+  },
+  "example:shift-echo": {
+    "description": "44f78f717b4629af3bb7d7c7ded886afeafc77e1948ba9dc86cb54687a2c66ca",
+    "aiUse": "823069145f810a4ae1c1b97f7af40f48b434ffd54fc1c2454b056a76c7fed206",
+    "steps": "0082744eeb24b50a74ec708c7c49f5bb2c9c89bc05027250c8e39090b3e49109"
+  },
+  "example:scilly-scope": {
+    "description": "7d3d42ac698791c951d9e37dddd3ac22cc9105dddb563acb8126729be37f3f94",
+    "aiUse": "122453e51fad03474537b026f2934db45907aa5bce7fc620a79c328262dd84b8",
+    "steps": "9115a6f4088855eca0aa7a65717154bd8f5155101f13d33e37344f38a68cc7e7"
+  },
+  "example:agentic-game-factory-demo": {
+    "description": "1536feced8b557549291e0ed65bea326ef71c1668e8ffbeca3e93b4140727450",
+    "aiUse": "7e6355a616ac1a65ce64413a5e1c133dcf7dd627f08502db201ca5ca5a247043",
+    "steps": "de7f1849e17712ce21a5727160816f0f5ea41cabae3b2eff4d5509c03982d50b"
+  },
+  "example:five-powers-1942": {
+    "description": "f79089db16a30ca44d3194398dd38e8fc89255da73aa66857b362ae8b2e971da",
+    "aiUse": "42c3693209f9facd5fbcf65e0f95cbcb058190b1e7a4076230439ac6bef53b2d",
+    "steps": "a573bc52e2d86c42769f40dfc5e11880735166f3ed640dfb16af4655d3d32042"
+  },
+  "example:jumi-eats-cans": {
+    "title": "228dedc3501c429939929b3fcfb1ae565de87935be20c58113eb7d97fd6562f4",
+    "description": "80b13e55395d14b3b190a205cb8576a30c913640045a1910456af3b82521544f",
+    "aiUse": "d451292b1a82be6e59784bade84f31e6c5f8e69f29f059aa18eefe3063482bf2",
+    "steps": "1dd1a630e08c87d82eb13dd1fe4cb1a2f2ed96714fa58b200d21eeb7db083d7b"
+  },
+  "example:abyssal-reel": {
+    "description": "cd9475323934d342152a9babd897d2e8e6d40d040465300aa24c898e74525c8d",
+    "aiUse": "2945d4de49cc2cd1413a659111433f94e60742235b682fdd6dc20f583c1ca83a",
+    "steps": "fa6e1f0624b532c05dd0fe86ecf5176953562d3a2fb8c40f301d4591b510a527"
   }
 }

@@ -305,4 +305,591 @@ export const learningMedia: Record<string, LearningMedia> = {
     width: 1280,
     height: 720,
   },
+  "inkline-town": {
+    src: "media/learning/inkline-town.webp",
+    alt: "An isometric 3D town rendered in thin ink lines showing houses, town hall, windmills, supply bars, and road-building controls.",
+    caption:
+      "Sandro Maglione’s gameplay screenshot of a year-6 island town with active settler, resource, and construction HUD.",
+    sourceUrl:
+      "https://github.com/SandroMaglione/inkline-town/blob/a25c36de142457239a856753424bc0f6af2c95a3/docs/screenshots/town-complete.webp",
+    origin: "creator-screenshot",
+    originalImageUrl:
+      "https://raw.githubusercontent.com/SandroMaglione/inkline-town/a25c36de142457239a856753424bc0f6af2c95a3/docs/screenshots/town-complete.webp",
+    reviewedAt: "2026-12-21",
+    width: 1280,
+    height: 720,
+  },
+  "sakura-fantasy": {
+    src: "media/learning/sakura-fantasy.webp",
+    alt: "A wooden boat gliding under an arched red bridge along a misty mountain river lined with trees and flowers.",
+    caption:
+      "Bill Chan’s real-time WebGL2 gameplay frame of the river boat passing beneath the valley bridge.",
+    sourceUrl:
+      "https://github.com/billpwchan/sakura-fantasy/blob/57637ed30997937e84e785c13b3e8e7dc72fbaed/docs/media/journey-3-bridge.jpg",
+    origin: "creator-screenshot",
+    originalImageUrl:
+      "https://raw.githubusercontent.com/billpwchan/sakura-fantasy/57637ed30997937e84e785c13b3e8e7dc72fbaed/docs/media/journey-3-bridge.jpg",
+    reviewedAt: "2026-12-21",
+    width: 1280,
+    height: 720,
+  },
+  "halcyon-atoll": {
+    src: "media/learning/halcyon-atoll.webp",
+    alt: "An aerial view of a forested tropical island peak ringed by turquoise coral shallows, white beaches, bungalows, and outer reef surf.",
+    caption:
+      "Bill Chan’s real-time Three.js screenshot overlooking the tropical atoll, coral lagoon, and pier.",
+    sourceUrl:
+      "https://github.com/billpwchan/halcyon/blob/d06d15dec5c768d45397845dc627915f17f7150b/docs/media/atoll.jpg",
+    origin: "creator-screenshot",
+    originalImageUrl:
+      "https://raw.githubusercontent.com/billpwchan/halcyon/d06d15dec5c768d45397845dc627915f17f7150b/docs/media/atoll.jpg",
+    reviewedAt: "2026-12-21",
+    width: 1280,
+    height: 720,
+  },
+  "felt-world": {
+    src: "media/learning/felt-world.webp",
+    alt: "A needle-felted bird flying above colorful felt houses, a road with cars, stitched HUD panels, and a corner minimap.",
+    caption:
+      "The creator’s in-game screenshot flying over Buttonbury as the felt bird at 73 km/h.",
+    sourceUrl:
+      "https://github.com/az9713/opus-5.5-open-world-game/blob/53adf4f7be44d0ccc653f7e43b162dfdfcf079bf/screenshots/bird-town.jpg",
+    origin: "creator-screenshot",
+    originalImageUrl:
+      "https://raw.githubusercontent.com/az9713/opus-5.5-open-world-game/53adf4f7be44d0ccc653f7e43b162dfdfcf079bf/screenshots/bird-town.jpg",
+    reviewedAt: "2026-12-21",
+    width: 1280,
+    height: 720,
+  },
+  "pusula-arena": {
+    src: "media/learning/pusula-arena.webp",
+    alt: "Cel-shaded pirate fighters squaring off on a compass-painted wooden harbor pier with health bars, wave counter, and ability icons.",
+    caption:
+      "cxkki’s gameplay screenshot of Wave 5/6 in Harbor Raid mode with special ability HUD.",
+    sourceUrl:
+      "https://github.com/cxkki/pusula-arena/blob/a94172ad9b7af03514f4b98086a5ff42a5bbbf8d/raid.png",
+    origin: "creator-screenshot",
+    originalImageUrl:
+      "https://raw.githubusercontent.com/cxkki/pusula-arena/a94172ad9b7af03514f4b98086a5ff42a5bbbf8d/raid.png",
+    reviewedAt: "2026-12-21",
+    width: 1280,
+    height: 720,
+  },
+  "paper-generals": {
+    src: "media/learning/paper-generals.webp",
+    alt: "A 3D hand-drawn notebook-paper chessboard with illustrated paper-cutout animal pieces, move list, and player controls.",
+    caption:
+      "The creator’s gameplay screenshot of a 3D notebook Chess match using the Forest Friends piece set.",
+    sourceUrl:
+      "https://github.com/hehehai/papergenerals/blob/dfb35056e587b1394fb12d0cf1b22920dbe74859/apps/web/public/press/screenshots/play-3d.jpg",
+    origin: "creator-screenshot",
+    originalImageUrl:
+      "https://raw.githubusercontent.com/hehehai/papergenerals/dfb35056e587b1394fb12d0cf1b22920dbe74859/apps/web/public/press/screenshots/play-3d.jpg",
+    reviewedAt: "2026-12-21",
+    width: 1280,
+    height: 720,
+  },
+  "moth-hour": {
+    src: "media/learning/moth-hour.webp",
+    alt: "A glowing white moth inside a luminous eclipse ring surrounded by pink and gold bullet spirals in a lantern-lit night garden.",
+    caption:
+      "oryn-dev’s gameplay screenshot of The Lantern Garden with a full moon eclipse ready to clear bullets.",
+    sourceUrl:
+      "https://github.com/oryn-dev/babylonjs-bullet-hell/blob/2bc7a8f09ac9fc4cab55a541c0b23077395d1f0f/docs/screenshot-1.jpg",
+    origin: "creator-screenshot",
+    originalImageUrl:
+      "https://raw.githubusercontent.com/oryn-dev/babylonjs-bullet-hell/2bc7a8f09ac9fc4cab55a541c0b23077395d1f0f/docs/screenshot-1.jpg",
+    reviewedAt: "2026-12-21",
+    width: 1280,
+    height: 720,
+  },
+  "skill-lines-roguematcher": {
+    src: "media/learning/skill-lines-roguematcher.webp",
+    alt: "A 9x9 puzzle board populated with illustrated nut pieces mid-match, showing a +50 combo popup, next refill preview, and skill build panel.",
+    caption:
+      "Li Game Academy’s 0.0.3 gameplay screenshot of a five-in-a-row match triggering the Row Sweeper skill.",
+    sourceUrl:
+      "https://github.com/LiGameAcademy/GodotRogueMatcher/blob/1d526f1b4258bf0c3c646c51e9ece7f6628ed7d8/docs/preview/release_0_0_3/02_five_in_a_row_chain.png",
+    origin: "creator-screenshot",
+    originalImageUrl:
+      "https://raw.githubusercontent.com/LiGameAcademy/GodotRogueMatcher/1d526f1b4258bf0c3c646c51e9ece7f6628ed7d8/docs/preview/release_0_0_3/02_five_in_a_row_chain.png",
+    reviewedAt: "2026-12-21",
+    width: 1280,
+    height: 720,
+  },
+  "next-please-clinic": {
+    src: "media/learning/next-please-clinic.webp",
+    alt: "A pixel-art 1983 clinic desk with a waiting patient, eye chart, referral slip, and an occupational health certificate stamped FIT.",
+    caption:
+      "Robert Chaba’s gameplay screenshot of the consulting room desk with a referral and stamped certificate.",
+    sourceUrl:
+      "https://github.com/robertchaba/next-please/blob/2f04bda15f0dfbe008bac9b33df3d5ec807939fa/assets/screenshots/next-please-gameplay-en.png",
+    origin: "creator-screenshot",
+    originalImageUrl:
+      "https://raw.githubusercontent.com/robertchaba/next-please/2f04bda15f0dfbe008bac9b33df3d5ec807939fa/assets/screenshots/next-please-gameplay-en.png",
+    reviewedAt: "2026-12-21",
+    width: 1280,
+    height: 720,
+  },
+  "18-floors-of-mayhem": {
+    src: "media/learning/18-floors-of-mayhem.webp",
+    alt: "A pixel-art side-scrolling boss stage on a mountain rope bridge facing an armored Monkey King boss with health and shield bars.",
+    caption:
+      "Andy Hu’s gameplay screenshot of the side-scrolling boss encounter with active score and boss health HUD.",
+    sourceUrl:
+      "https://github.com/andyhuo520/18-floors-of-mayhem/blob/99d7215966762a13b17b54d36f9ae3e3b96f98df/docs/%E5%AD%99%E6%82%9F%E7%A9%BA%E5%B9%B3%E5%8F%B0%E6%88%98.png",
+    origin: "creator-screenshot",
+    originalImageUrl:
+      "https://raw.githubusercontent.com/andyhuo520/18-floors-of-mayhem/99d7215966762a13b17b54d36f9ae3e3b96f98df/docs/%E5%AD%99%E6%82%9F%E7%A9%BA%E5%B9%B3%E5%8F%B0%E6%88%98.png",
+    reviewedAt: "2026-12-21",
+    width: 1280,
+    height: 720,
+  },
+  "schichtwechsel": {
+    src: "media/learning/schichtwechsel.webp",
+    alt: "A top-down pixel-art semiconductor cleanroom with a suited worker in a purple plasma zone, two patrolling shadow figures, and a layer 7/8 HUD.",
+    caption:
+      "Maurizio Odenwaeller’s gameplay screenshot of Layer 7 (Contacts) showing plasma chambers and shadows from the previous shift.",
+    sourceUrl:
+      "https://github.com/MauiPi82/schichtwechsel/blob/4dc9e83e0f7d76e6049e9ad15001ca425f1d6e58/docs/itch/shot-3-plasma.png",
+    origin: "creator-screenshot",
+    originalImageUrl:
+      "https://raw.githubusercontent.com/MauiPi82/schichtwechsel/4dc9e83e0f7d76e6049e9ad15001ca425f1d6e58/docs/itch/shot-3-plasma.png",
+    reviewedAt: "2026-12-21",
+    width: 1280,
+    height: 720,
+  },
+  "astral-jump": {
+    src: "media/learning/astral-jump.webp",
+    alt: "A pixel-art platforming stage where a glowing spirit floats upward tethered to its standing body inside a blue astral field, with hearts, energy bar, and stage 1-3 timer.",
+    caption:
+      "David7ce’s gameplay screenshot of Stage 1-3 showing astral projection mid-flight across platforms.",
+    sourceUrl: "https://david7ce.itch.io/astral-jump",
+    origin: "creator-screenshot",
+    originalImageUrl:
+      "https://img.itch.zone/aW1hZ2UvNTQzMTQzNi8zMzE0MDEwNi5wbmc=/original/gTzuHQ.png",
+    reviewedAt: "2026-12-21",
+    width: 1280,
+    height: 720,
+  },
+  "navigate-me": {
+    src: "media/learning/navigate-me.webp",
+    alt: "A top-down pixel-art ship inside a fog clearing following a glowing amber radio interference lane across dark water past a rocky shore.",
+    caption:
+      "Adrian Jaworek’s gameplay screenshot showing the ship tracking the constructive-interference radio lane through fog.",
+    sourceUrl: "https://kolegaliterat.itch.io/navigate-me",
+    origin: "creator-screenshot",
+    originalImageUrl:
+      "https://img.itch.zone/aW1hZ2UvNTQ3MzY5OS8zMzAwMTk0MS5wbmc=/original/aTUPCx.png",
+    reviewedAt: "2026-12-21",
+    width: 1280,
+    height: 720,
+  },
+  "fable-cities": {
+    "src": "media/learning/fable-cities.webp",
+    "alt": "An isometric 3D coastal city with skyscrapers, bridges, parks, population HUD of 11,478 citizens, and Roads, Zoning, and Services toolbar.",
+    "caption": "The creator’s gameplay screenshot of a busy coastal city with active demand gauges and construction toolbar.",
+    "sourceUrl": "https://github.com/rawprogress/fable-cities/blob/aea8b1035030952555395de0c1de14ba693a1427/assets/hero.jpg",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/rawprogress/fable-cities/aea8b1035030952555395de0c1de14ba693a1427/assets/hero.jpg",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "utsuroi": {
+    "src": "media/learning/utsuroi.webp",
+    "alt": "An eight-panel composite of real-time 3D Kyoto house and garden scenes from sunrise to dusk, including stone lanterns, tatami rooms, dry rock garden, and cedar bath.",
+    "caption": "Bill Chan’s real-time WebGL2 frames from eight chapters of the walk through the Kyoto house and garden.",
+    "sourceUrl": "https://github.com/billpwchan/utsuroi/blob/4d8754dbb023508fa0b7c20de758ce928477d19c/docs/media/walk.jpg",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/billpwchan/utsuroi/4d8754dbb023508fa0b7c20de758ce928477d19c/docs/media/walk.jpg",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "ponpoko-kart": {
+    "src": "media/learning/ponpoko-kart.webp",
+    "alt": "Animal kart racers lined up beneath a tall red torii gate on a Japanese countryside asphalt circuit with misty mountains ahead.",
+    "caption": "tanuu5’s gameplay screenshot at the red torii starting line with rival karts on the grid.",
+    "sourceUrl": "https://github.com/tanuu5/ponpoko-kart/blob/88edb72d25c2f957431cc4d12547d3138d1bca48/docs/screenshots/hero.jpg",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/tanuu5/ponpoko-kart/88edb72d25c2f957431cc4d12547d3138d1bca48/docs/screenshots/hero.jpg",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "kalmar-wasteland": {
+    "src": "media/learning/kalmar-wasteland.webp",
+    "alt": "First-person cockpit view inside a rusted V8 battle car with cracked windshield, gauges, minimap, weapon slots, and dust-hazed European city streets ahead.",
+    "caption": "The creator’s cockpit gameplay screenshot cruising Open Streets in Kalmar.",
+    "sourceUrl": "https://github.com/fltman/wasteland-builder/blob/efc1ef3b8eaba0f30554262580d18735c9738628/docs/images/kalmar-cockpit.jpg",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/fltman/wasteland-builder/efc1ef3b8eaba0f30554262580d18735c9738628/docs/images/kalmar-cockpit.jpg",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "furnace-choir": {
+    "src": "media/learning/furnace-choir.webp",
+    "alt": "First-person retro 3D view firing a glowing Bellows Shotgun at a giant mechanical spider boss named The Mainspring over a lava pit.",
+    "caption": "oryn-dev’s gameplay screenshot battling The Mainspring boss with the Bellows Shotgun.",
+    "sourceUrl": "https://github.com/oryn-dev/babylonjs-boomer-shooter/blob/954199833b4f6e57dbeb12fc9a915045842d7309/docs/screenshot-1.jpg",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/oryn-dev/babylonjs-boomer-shooter/954199833b4f6e57dbeb12fc9a915045842d7309/docs/screenshot-1.jpg",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "deep-salvage": {
+    "src": "media/learning/deep-salvage.webp",
+    "alt": "Third-person underwater view of a yellow submarine hovering over a sunlit coral seabed toward a sunken shipwreck and a marked supply crate.",
+    "caption": "oryn-dev’s gameplay screenshot diving at 14 meters near a sunken wreck and coral reef.",
+    "sourceUrl": "https://github.com/oryn-dev/babylonjs-submarine-game/blob/b49064ef7bf8c76379fd2a030bfa99b09633807a/docs/screenshot-1.jpg",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/oryn-dev/babylonjs-submarine-game/b49064ef7bf8c76379fd2a030bfa99b09633807a/docs/screenshot-1.jpg",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "channel-6-night-shift": {
+    "src": "media/learning/channel-6-night-shift.webp",
+    "alt": "A dimly lit 1987 TV station control desk with six CRT security monitors above a signal gauge, report buttons, and a broadcast lever.",
+    "caption": "oryn-dev’s gameplay screenshot at 12:09 AM watching all six TV station security monitors.",
+    "sourceUrl": "https://github.com/oryn-dev/babylonjs-horror-game/blob/9db9feefbe9b544fc2ac49d6de04936ffb86f0f9/docs/screenshot-1.jpg",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/oryn-dev/babylonjs-horror-game/9db9feefbe9b544fc2ac49d6de04936ffb86f0f9/docs/screenshot-1.jpg",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "storm-county-tornado": {
+    "src": "media/learning/storm-county-tornado.webp",
+    "alt": "An EF3 tornado swirling through a 3D rural town, lifting debris and houses into the air with damage popups and a 232 mph wind meter.",
+    "caption": "oryn-dev’s gameplay screenshot at EF3 intensity sweeping across town buildings.",
+    "sourceUrl": "https://github.com/oryn-dev/babylonjs-tornado-simulator/blob/9a64c6ed3f8216e5a6905168b5a84046566c5841/docs/screenshot-1.jpg",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/oryn-dev/babylonjs-tornado-simulator/9a64c6ed3f8216e5a6905168b5a84046566c5841/docs/screenshot-1.jpg",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "catvaders-from-mars": {
+    "src": "media/learning/catvaders-from-mars.webp",
+    "alt": "Top-down 3D portrait arcade view of pumpkin rows and farmers below a glowing UFO beam, with an Old Farmer collectible card popup and alien cat portrait HUD.",
+    "caption": "Ianis Tutunaru’s gameplay screenshot abducting a farmer over the pumpkin rows.",
+    "sourceUrl": "https://iantutunaru.itch.io/catvaders-from-mars",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNTU5OTQzNy8zMzgzMjY3Mi5wbmc=/original/qBnW28.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "echoes-of-velora": {
+    "src": "media/learning/echoes-of-velora.webp",
+    "alt": "A 3D grey cat sitting beside a brass-rimmed glowing portal on a stone rooftop plaza, with market stalls, a monorail, and another cat visible inside the portal.",
+    "caption": "Arne Franz’s gameplay screenshot showing the rooftop cat looking into the cross-era portal.",
+    "sourceUrl": "https://github.com/arnefranz-del/echoes-of-velora/blob/e90185f9d65a96bbda26e3a62dcd7455fbd74fba/public/media/copper.webp",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/arnefranz-del/echoes-of-velora/e90185f9d65a96bbda26e3a62dcd7455fbd74fba/public/media/copper.webp",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "rail-jumper": {
+    "src": "media/learning/rail-jumper.webp",
+    "alt": "A blocky 3D runner sprinting down the center railway track between two teal trains toward gold coins and a striped barrier.",
+    "caption": "David Augustat’s gameplay screenshot mid-run with score 734 and 46 coins collected.",
+    "sourceUrl": "https://github.com/davidaugustat/rail-jumper-game/blob/4bf6b7978654a0d228fe54e016f2cac799e318b2/assets/railjumper_screenshot1.png",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/davidaugustat/rail-jumper-game/4bf6b7978654a0d228fe54e016f2cac799e318b2/assets/railjumper_screenshot1.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "shiftland": {
+    "src": "media/learning/shiftland.webp",
+    "alt": "A 3D isometric ocean island split into colored sliding tectonic plates carrying a red-and-white lighthouse and buoy, with goal status chips below.",
+    "caption": "Victor’s gameplay screenshot of Level 7 (The Long Pier) showing plate slide arrows and coastal goals.",
+    "sourceUrl": "https://thechosenvictor.itch.io/shiftland",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNTMwOTAxNy8zMTg5MzkwMC5wbmc=/original/SIqNDA.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "vroom-citadel": {
+    "src": "media/learning/vroom-citadel.webp",
+    "alt": "A spiked black battle truck launching off a rain-swept bridge above a purple sea while confronting a segmented green mechanical snake boss, with speedometer and boss health bar.",
+    "caption": "Zac Acker’s gameplay screenshot mid-boss fight at 133 mph in the Citadel arena.",
+    "sourceUrl": "https://github.com/Acker-Cloud/vroom/blob/a789ac6167bf23e3f070960e939ff736813e7f0b/docs/boss-citadel.png",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/Acker-Cloud/vroom/a789ac6167bf23e3f070960e939ff736813e7f0b/docs/boss-citadel.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "desperation-web": {
+    "src": "media/learning/desperation-web.webp",
+    "alt": "First-person view down a dark tiled research facility hallway lit by a dim overhead lamp and a circular flashlight beam on the right wall.",
+    "caption": "The creator’s gameplay screenshot exploring the derelict laboratory corridor by flashlight.",
+    "sourceUrl": "https://github.com/Twen918/desperation-web/blob/5979fd30ecd496f363b4cf03bbd7e3b8e94a58d5/media/screenshot-hallway.jpg",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/Twen918/desperation-web/5979fd30ecd496f363b4cf03bbd7e3b8e94a58d5/media/screenshot-hallway.jpg",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "zhuv": {
+    "src": "media/learning/zhuv.webp",
+    "alt": "Retro low-poly 3D view of a white off-road truck parked on a dusty mountain dirt road overlooking misty pine hills and a snow ridge.",
+    "caption": "Codir’s gameplay screenshot scouting the mountain landslide terrain in the utility truck.",
+    "sourceUrl": "https://codirs.itch.io/zhuv",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNTM1NjM0OS8zMjI3NzY1Ny5wbmc=/original/gMWTpk.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "winter-holidays-shift": {
+    "src": "media/learning/winter-holidays-shift.webp",
+    "alt": "First-person 3D view of a string-lit room with overlapping red, green, and blue translucent projected snowflake objects and Shift and Space on-screen controls.",
+    "caption": "LiaOxalid’s gameplay screenshot aligning red, green, and blue projector layers inside the room.",
+    "sourceUrl": "https://github.com/LiaOxalid/Winter-Holidays-Shift-Your-vision/blob/25875dfcdeb206673eefa120d1e6c36daa6922d9/Screenshots/Shift2.png",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/LiaOxalid/Winter-Holidays-Shift-Your-vision/25875dfcdeb206673eefa120d1e6c36daa6922d9/Screenshots/Shift2.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "leafline": {
+    "src": "media/learning/leafline.webp",
+    "alt": "Third-person 3D view of a brown leafcutter ant climbing up a sunlit procedural tree trunk framed by bright green leaves against a golden sky.",
+    "caption": "InventivetalentDev’s gameplay screenshot climbing the procedural Unreal Engine 5.8 tree trunk.",
+    "sourceUrl": "https://inventivetalent.itch.io/leafline-gameoff",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNTQ3NTkwOS8zMzAzMjY3Ny5qcGc=/original/vWGsuf.jpg",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "zombi-craft": {
+    "src": "media/learning/zombi-craft.webp",
+    "alt": "First-person 3D voxel village at pink sunset with glowing-eyed zombies and a purple-aura necromancer advancing among wooden cottages.",
+    "caption": "Makar200410’s gameplay screenshot at dusk as undead attackers enter the voxel village.",
+    "sourceUrl": "https://github.com/Makar200410/Zombi_craft/blob/bb871747ea359092e44b3dd1aa905590a4597fff/public/site/night.webp",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/Makar200410/Zombi_craft/bb871747ea359092e44b3dd1aa905590a4597fff/public/site/night.webp",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "koa-sky-zoo": {
+    "src": "media/learning/koa-sky-zoo.webp",
+    "alt": "A 3D red panda standing on a mossy forest path framed inside golden camera brackets, with Koa’s koala portrait and Take Photo HUD below.",
+    "caption": "Thane Fitzgerald’s gameplay screenshot framing the red panda on Emerald Canopy.",
+    "sourceUrl": "https://github.com/tfitzgerald/KoaSkyZoo/blob/4a4960bcb34a629ee10cad8488fafd2ba7db6433/media/camera.png",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/tfitzgerald/KoaSkyZoo/4a4960bcb34a629ee10cad8488fafd2ba7db6433/media/camera.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "pocket-salvage": {
+    "src": "media/learning/pocket-salvage.webp",
+    "alt": "A moonlit pixel-art scrapyard showing a swinging overhead magnet crane, scrap piles on the left, and labeled Copper, Rubber, and Steel sorting bins on the right.",
+    "caption": "RaresKeY’s gameplay screenshot operating the magnet crane above the three scrap bins.",
+    "sourceUrl": "https://github.com/RaresKeY/pocket-salvage/blob/6c5209a48da2c265a193aa0c361fa3e3166cb39d/marketing/pocket-salvage.png",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/RaresKeY/pocket-salvage/6c5209a48da2c265a193aa0c361fa3e3166cb39d/marketing/pocket-salvage.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "dvandva-hyde": {
+    "src": "media/learning/dvandva-hyde.webp",
+    "alt": "A blue-and-magenta Victorian laboratory backdrop beside a deckbuilder shop panel offering Reason, Piety, and Balance cards and a Spirit Lamp instrument.",
+    "caption": "madki’s gameplay screenshot in The Laboratory shop before Night 2.",
+    "sourceUrl": "https://littleinfinity.itch.io/dvandva",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNTQ2NzA3Ny8zMjk1ODg5MS5qcGc=/original/t7FewJ.jpg",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "i-am-hell": {
+    "src": "media/learning/i-am-hell.webp",
+    "alt": "High-contrast black-and-cream manga speed lines bursting across a 2D platforming arena with PERFECT SHIFT +300 and stage 1-16 HUD.",
+    "caption": "lvyuchuiyi’s gameplay screenshot capturing a Perfect Shift impact frame on Stage 1-16.",
+    "sourceUrl": "https://lvyuchuiyi.itch.io/i-am-hell",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNTQyMjk0Ni8zMjc4MzM4Ni5qcGc=/original/aszpq8.jpg",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "payload-protocol": {
+    "src": "media/learning/payload-protocol.webp",
+    "alt": "A dark sci-fi spaceship cargo bay grid packed with crystals, ramen cups, coolant tubes, and red hydrants, flanked by contract cards on the left and a shop on the right.",
+    "caption": "islu’s gameplay screenshot at the station packing cargo before a downward warp shift.",
+    "sourceUrl": "https://github.com/islu/Payload-Protocol/blob/3f4c9d95ad7016da3745ff7f16285dc153b74873/docs/screenshots/2_station.png",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/islu/Payload-Protocol/3f4c9d95ad7016da3745ff7f16285dc153b74873/docs/screenshots/2_station.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "two-realities": {
+    "src": "media/learning/two-realities.webp",
+    "alt": "A minimalist warm yellow pixel platformer level showing the player block, dotted ghost platforms from the grey reality, spikes, a goal flag, and a timer HUD.",
+    "caption": "Caio Carvalho’s gameplay screenshot in the Yellow reality with dotted Grey-world geometry visible.",
+    "sourceUrl": "https://github.com/carvalhocaio/two-realities/blob/64f6af4008910ad4b090e1aaa794f85a7be34ad6/docs/itch/screenshot-3-yellow.png",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/carvalhocaio/two-realities/64f6af4008910ad4b090e1aaa794f85a7be34ad6/docs/itch/screenshot-3-yellow.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "highrise-city": {
+    "src": "media/learning/highrise-city.webp",
+    "alt": "A floating isometric green tile island in a blue sky dotted with wooden cottages and multi-story towers popping green dollar income indicators above an Expand, Build, Boost, and Next Age bar.",
+    "caption": "vectorviolet’s gameplay screenshot in Build Mode earning income across merged isometric towers.",
+    "sourceUrl": "https://github.com/vectorviolet/highrise/blob/b80545ffba6c4ae82fa7a084d64bc9a38688549e/docs/screenshots/02_build_mode.png",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/vectorviolet/highrise/b80545ffba6c4ae82fa7a084d64bc9a38688549e/docs/screenshots/02_build_mode.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "chokepoint-td": {
+    "src": "media/learning/chokepoint-td.webp",
+    "alt": "Top-down 2D tower defense map on Round 15 showing missile and cannon turrets firing at armored enemies along a grey road, with a four-slot turret shop at bottom.",
+    "caption": "vectorviolet’s gameplay screenshot defending the central choke point on Round 15.",
+    "sourceUrl": "https://github.com/vectorviolet/chokepoint/blob/7200461be2181324fff2cc648ba6df2e65c273bf/docs/screenshots/02_gameplay.png",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/vectorviolet/chokepoint/7200461be2181324fff2cc648ba6df2e65c273bf/docs/screenshots/02_gameplay.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "standoff-coop": {
+    "src": "media/learning/standoff-coop.webp",
+    "alt": "Top-down 2D arena on Wave 3 showing character Rook firing blue pistol shots at a line of zombies advancing toward a 1000-HP base.",
+    "caption": "vectorviolet’s gameplay screenshot defending the base against Wave 3 zombies.",
+    "sourceUrl": "https://github.com/vectorviolet/standoff/blob/9a839a789cfe941f062112719625f5529fcea53c/docs/screenshots/03_gameplay.png",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/vectorviolet/standoff/9a839a789cfe941f062112719625f5529fcea53c/docs/screenshots/03_gameplay.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "sushi-parade": {
+    "src": "media/learning/sushi-parade.webp",
+    "alt": "An illustrated portrait sushi bar with a mouse chef inside a moving conveyor belt serving sushi rolls to fox, raccoon, rabbit, and bear customers with order bubbles.",
+    "caption": "Ianis Tutunaru’s gameplay screenshot serving animal customers off the moving sushi belt.",
+    "sourceUrl": "https://iantutunaru.itch.io/sushi-parade",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNTUwMzg1My8zMzIyNTU5Mi5wbmc=/original/eAfni7.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "night-baseball": {
+    "src": "media/learning/night-baseball.webp",
+    "alt": "A bright Japanese stadium night baseball batting view with a chibi pitcher throwing toward a strike-zone cursor, batter and pitcher stat cards, and scoreboard HUD.",
+    "caption": "The creator’s gameplay screenshot lining up a swing in the first inning under stadium lights.",
+    "sourceUrl": "https://github.com/88ckszgp9m-netizen/night-baseball-game/blob/25b60bbab658e017ff98e9e4f9872bfbc6b5f787/docs/images/bat.jpg",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/88ckszgp9m-netizen/night-baseball-game/25b60bbab658e017ff98e9e4f9872bfbc6b5f787/docs/images/bat.jpg",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "chroma-swarm": {
+    "src": "media/learning/chroma-swarm.webp",
+    "alt": "Glowing neon wireframe enemy formations curving across a dark starfield with purple shockwave rings, score multiplier, and plasma hyperspace HUD.",
+    "caption": "Roberto Micarelli’s gameplay screenshot during Wave 7 (Assedio Cremisi) amidst neon shockwaves.",
+    "sourceUrl": "https://github.com/RobertoMicarelli/chroma-swarm/blob/948cb38c4d7982b7bb536cc975f07f43a9cd3372/schermate/03-mischia.jpg",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/RobertoMicarelli/chroma-swarm/948cb38c4d7982b7bb536cc975f07f43a9cd3372/schermate/03-mischia.jpg",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "shift-neon-gravity": {
+    "src": "media/learning/shift-neon-gravity.webp",
+    "alt": "A glowing white capsule flipping gravity with a purple ripple ring above crimson spikes on Stage 5/8 (The Long Way Round) with a speedrun timer HUD.",
+    "caption": "The creator’s gameplay screenshot mid-gravity flip on Stage 5/8.",
+    "sourceUrl": "https://github.com/AIVIETNAM-AIO-felixdoit/shift-game-off-2026/blob/f4a1a6f3432629fd3425725a7aed7018ae8937cb/media/screenshot-1.png",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/AIVIETNAM-AIO-felixdoit/shift-game-off-2026/f4a1a6f3432629fd3425725a7aed7018ae8937cb/media/screenshot-1.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "shift-echo": {
+    "src": "media/learning/shift-echo.webp",
+    "alt": "Top-down architectural puzzle floor plan on warm limestone grid showing a glowing cyan Echo holding a tile while the dark-cloaked explorer approaches the brass Exit arch.",
+    "caption": "OnlyGenreStudio’s gameplay screenshot in Room I (First Trace) with an active Echo holding the door open.",
+    "sourceUrl": "https://github.com/OnlyGenreStudio/shift-echo/blob/2bbd7869c9a7ce24b019c9f73f87d3051ccc1ad7/screenshots/demo-echo.png",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/OnlyGenreStudio/shift-echo/2bbd7869c9a7ce24b019c9f73f87d3051ccc1ad7/screenshots/demo-echo.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "scilly-scope": {
+    "src": "media/learning/scilly-scope.webp",
+    "alt": "A glowing green CRT oscilloscope screen with millisecond grid lines above Record and Play buttons and an alphabet-labeled piano keyboard.",
+    "caption": "Sarah Rosanna Busch’s gameplay screenshot of the green oscilloscope and lettered keyboard.",
+    "sourceUrl": "https://ar0se.itch.io/scillyscope",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://img.itch.zone/aW1nLzI0MzM3MzMyLnBuZw==/original/NTNhGR.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "agentic-game-factory-demo": {
+    "src": "media/learning/agentic-game-factory-demo.webp",
+    "alt": "A 16-bit pixel-art winter night platformer showing a bearded blue wizard carrying a red gift leaping over snow-covered brick ledges beneath a full moon and aurora.",
+    "caption": "hackers&wizards’ gameplay screenshot of the winter wizard platformer with shard, heart, and timer HUD.",
+    "sourceUrl": "https://github.com/hackersandwizards/agentic-game-factory/blob/38e6a50eb59114746db9890c5c64a0d43905016c/docs/gameplay.webp",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/hackersandwizards/agentic-game-factory/38e6a50eb59114746db9890c5c64a0d43905016c/docs/gameplay.webp",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "five-powers-1942": {
+    "src": "media/learning/five-powers-1942.webp",
+    "alt": "A full 1942 world strategy map split into colored territories and sea zones with unit counters, an East Indies highlight, turn phase tracker, and Player 3 purchase panel.",
+    "caption": "hayneian000’s gameplay screenshot on Round 1 showing the 1942 world board and purchase phase.",
+    "sourceUrl": "https://github.com/hayneian000/five-powers-ai/blob/b6cbab3332390d21111fdd4433a0d8a9df856d2d/docs/screenshots/board-1942.png",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/hayneian000/five-powers-ai/b6cbab3332390d21111fdd4433a0d8a9df856d2d/docs/screenshots/board-1942.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "jumi-eats-cans": {
+    "src": "media/learning/jumi-eats-cans.webp",
+    "alt": "A purple pixel-art boxing ring where an orange-and-white cat trades punches with a wheeled robot vacuum beneath health bars and virtual touch buttons.",
+    "caption": "jumi-games’ gameplay screenshot of Round 1 in the Jumi Boxing Ring against the Robot Vacuum.",
+    "sourceUrl": "https://github.com/jumi-games/Jimmy-for-fun/blob/00537bd6b9f5af2668bcc11627f1c7b3d9bf8bae/assets/readme/fight.png",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/jumi-games/Jimmy-for-fun/00537bd6b9f5af2668bcc11627f1c7b3d9bf8bae/assets/readme/fight.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
+  "abyssal-reel": {
+    "src": "media/learning/abyssal-reel.webp",
+    "alt": "An underwater blue HTML5 Canvas dive at 51 meters showing a white fishing hook descending past clownfish, purple jellyfish, and a glowing Bounty Pearl Scallop.",
+    "caption": "shihebamrii’s gameplay screenshot diving past clownfish and jellyfish on Stage 1/10.",
+    "sourceUrl": "https://github.com/shihebamrii/abyssal-reel/blob/a56a655708cfb51d461067cbc88ea19d1df011f0/screenshots/dive.png",
+    "origin": "creator-screenshot",
+    "originalImageUrl": "https://raw.githubusercontent.com/shihebamrii/abyssal-reel/a56a655708cfb51d461067cbc88ea19d1df011f0/screenshots/dive.png",
+    "reviewedAt": "2026-12-21",
+    "width": 1280,
+    "height": 720
+  },
 };
