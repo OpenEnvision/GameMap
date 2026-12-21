@@ -1,0 +1,144 @@
+[
+  {
+    "id": "dungeon-crawl-stone-soup",
+    "name": "Dungeon Crawl Stone Soup",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Flagship open-source tactical roguelike dungeon crawler playable online via browser/SSH or desktop (C++, GPLv2+).",
+    "detail": "Quality signal: One of the premier modern roguelikes with active daily development and official web-playable servers. Verified license: GPLv2+. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/crawl/crawl",
+    "tags": [
+      "cpp",
+      "lua",
+      "roguelike",
+      "tactics",
+      "gpl-2.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/crawl/crawl"
+      }
+    }
+  },
+  {
+    "id": "xonotic",
+    "name": "Xonotic",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Fast-paced open-source 3D arena first-person shooter with crisp movement and diverse weaponry (556 GitHub stars, GPLv3+).",
+    "detail": "Quality signal: 556 GitHub stars on GitHub mirror (primary home on GitLab); flagship open-source arena FPS. Verified license: GPLv3+. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/xonotic/xonotic",
+    "tags": [
+      "cpp",
+      "3d",
+      "fps",
+      "arena",
+      "multiplayer",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/xonotic/xonotic"
+      }
+    }
+  },
+  {
+    "id": "assaultcube",
+    "name": "AssaultCube",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Ultra-lightweight (~50 MB) open-source multiplayer 3D FPS based on the CUBE engine with built-in co-op map editor (1.1k GitHub stars, zlib-like).",
+    "detail": "Quality signal: 1.1k GitHub stars; classic low-latency multiplayer arena FPS with dozens of maps and bot support. Verified license: zlib-like open-source license. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/assaultcube/ac",
+    "tags": [
+      "cpp",
+      "3d",
+      "fps",
+      "multiplayer",
+      "zlib",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/assaultcube/ac"
+      }
+    }
+  }
+]

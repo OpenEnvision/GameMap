@@ -1,0 +1,149 @@
+[
+  {
+    "id": "spectral-horn-js13k-2026",
+    "name": "Spectral Horn",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Analytical 2D raytraced optics puzzle game simulating Snell's law, Cauchy dispersion, total internal reflection, and additive color mixing across 17 levels.",
+    "detail": "js13kGames 2026 #1 Overall & #1 Innovation winner (out of 317 entries) by Filip Paulu (@ingSlonik). Real-time 24-bounce analytical raytracer with Web Audio synthesis in 13 KB. Verified MIT License in README.",
+    "url": "https://github.com/js13kGames/spectral-horn",
+    "links": [
+      {
+        "label": "Play / Entry page",
+        "url": "https://js13kgames.com/2026/games/spectral-horn"
+      }
+    ],
+    "tags": [
+      "js13k-2026",
+      "winner",
+      "puzzle",
+      "physics",
+      "optics",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/js13kGames/spectral-horn"
+      }
+    }
+  },
+  {
+    "id": "catculus-js13k-2025",
+    "name": "Catculus",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Math-inspired feline puzzle game ranking #6 overall at js13kGames 2025.",
+    "detail": "js13kGames 2025 #6 Overall winner (197 entries) by Antti Haavikko. Verified MIT License in README.",
+    "url": "https://github.com/anttihaavikko/catculus",
+    "tags": [
+      "js13k-2025",
+      "winner",
+      "puzzle",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2025,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/anttihaavikko/catculus"
+      }
+    }
+  },
+  {
+    "id": "colyseus-babylonjs-hide-and-seek",
+    "name": "Babylon.js Hide and Seek",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Multiplayer 3D hide-and-seek browser game built with Babylon.js and Colyseus authoritative networking.",
+    "detail": "Verified MIT License on GitHub (20 stars). Real-time 3D multiplayer web game sample.",
+    "url": "https://github.com/colyseus/babylonjs-hide-and-seek",
+    "tags": [
+      "babylonjs",
+      "colyseus",
+      "multiplayer",
+      "3d",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2025,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/colyseus/babylonjs-hide-and-seek"
+      }
+    }
+  }
+]

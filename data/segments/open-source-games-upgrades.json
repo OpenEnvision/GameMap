@@ -1,0 +1,1735 @@
+[
+  {
+    "id": "beyond-all-reason",
+    "name": "Beyond All Reason",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Flagship open-source large-scale RTS built on the Recoil RTS Engine (4.4k GitHub stars).",
+    "detail": "Quality signal: 4.4k GitHub stars, active competitive community. Verify exact license split between engine and game assets before PR.",
+    "url": "https://github.com/beyond-all-reason/Beyond-All-Reason",
+    "tags": [
+      "lua",
+      "rts",
+      "multiplayer",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/beyond-all-reason/Beyond-All-Reason"
+      }
+    }
+  },
+  {
+    "id": "space-station-14",
+    "name": "Space Station 14",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source multiplayer space station role-playing and systems simulation game built in C# on Robust Toolbox (3.9k GitHub stars).",
+    "detail": "Quality signal: 3.9k GitHub stars; massive active multiplayer systems sim (SS13 spiritual successor; README rejects low-effort/wholesale AI-generated PRs). License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/space-wizards/space-station-14",
+    "tags": [
+      "csharp",
+      "robust-toolbox",
+      "multiplayer",
+      "simulation",
+      "roleplay",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "world",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "world"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/space-wizards/space-station-14"
+      }
+    }
+  },
+  {
+    "id": "openfrontio",
+    "name": "OpenFrontIO",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Online browser-based real-time strategy game built in TypeScript with 3,000+ GitHub stars.",
+    "detail": "Quality signal: 3k GitHub stars. Complete multiplayer RTS core loop in the browser. License and live URL to be verified directly in repo before PR.",
+    "url": "https://github.com/openfrontio/OpenFrontIO",
+    "tags": [
+      "typescript",
+      "rts",
+      "multiplayer",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/openfrontio/OpenFrontIO"
+      }
+    }
+  },
+  {
+    "id": "racing-game",
+    "name": "pmndrs Racing Game",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Community-built open-source 3D browser racing game using React Three Fiber and CC0 assets (2.2k GitHub stars).",
+    "detail": "Quality signal: 2,200 GitHub stars; polished standalone 3D racing showcase built with React Three Fiber, Three.js, and CC0 assets. License marked license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/pmndrs/racing-game",
+    "tags": [
+      "threejs",
+      "react-three-fiber",
+      "3d",
+      "racing",
+      "webgl",
+      "browser-game",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/pmndrs/racing-game"
+      }
+    }
+  },
+  {
+    "id": "snkrx",
+    "name": "SNKRX",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Acclaimed arcade shooter roguelite in Lua/LÖVE2D where you steer a snake of auto-attacking heroes (2,024 GitHub stars).",
+    "detail": "Quality signal: 2,024 GitHub stars; hit commercial indie roguelite open-sourced in Lua/LÖVE2D. License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/a327ex/SNKRX",
+    "tags": [
+      "lua",
+      "love2d",
+      "roguelite",
+      "arcade",
+      "shooter",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/a327ex/SNKRX"
+      }
+    }
+  },
+  {
+    "id": "ancient-beast",
+    "name": "AncientBeast",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Original-IP turn-based strategy eSport game built with TypeScript and Phaser (1.9k GitHub stars).",
+    "detail": "Quality signal: 1.9k GitHub stars. Complete competitive tactical game with original creatures and progression. Verify LICENSE file before PR.",
+    "url": "https://github.com/FreezingMoon/AncientBeast",
+    "tags": [
+      "phaser",
+      "typescript",
+      "strategy",
+      "turn-based",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/FreezingMoon/AncientBeast"
+      }
+    }
+  },
+  {
+    "id": "fishfolk-jumpy",
+    "name": "Jumpy",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Tactical 2D pixel-art multiplayer shooter built with Rust and Bevy by Fish Folk (1.9k GitHub stars).",
+    "detail": "Quality signal: 1.9k GitHub stars; polished tactical 2D shooter built on Bevy ECS. License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/fishfolk/jumpy",
+    "tags": [
+      "rust",
+      "bevy",
+      "2d",
+      "shooter",
+      "pixel-art",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/fishfolk/jumpy"
+      }
+    }
+  },
+  {
+    "id": "hypersomnia",
+    "name": "Hypersomnia",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Multiplayer top-down shooter built from scratch in C++ with a live browser playable build (1.7k GitHub stars).",
+    "detail": "Quality signal: 1.7k GitHub stars + live playable build (play.hypersomnia.io). High game-feel competitive shooter. Verify LICENSE before PR.",
+    "url": "https://github.com/TeamHypersomnia/Hypersomnia",
+    "links": [
+      {
+        "label": "Play in browser",
+        "url": "https://play.hypersomnia.io"
+      }
+    ],
+    "tags": [
+      "cpp",
+      "shooter",
+      "multiplayer",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/TeamHypersomnia/Hypersomnia"
+      }
+    }
+  },
+  {
+    "id": "egregoria",
+    "name": "Egregoria",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Gridless 3D city-building simulation game implemented in Rust (1.7k GitHub stars).",
+    "detail": "Quality signal: 1.7k GitHub stars; custom 3D gridless road and economy simulation in Rust. License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/Uriopass/Egregoria",
+    "tags": [
+      "rust",
+      "3d",
+      "city-builder",
+      "simulation",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d",
+      "world"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Uriopass/Egregoria"
+      }
+    }
+  },
+  {
+    "id": "angband",
+    "name": "Angband",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Historic open-source single-player roguelike dungeon explorer written in C (1.6k GitHub stars, v4.2.6).",
+    "detail": "Quality signal: 1.6k GitHub stars; foundational procedural dungeon crawler actively maintained through v4.2.6. License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/angband/angband",
+    "tags": [
+      "c",
+      "roguelike",
+      "dungeon-crawler",
+      "procedural",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/angband/angband"
+      }
+    }
+  },
+  {
+    "id": "zemeroth",
+    "name": "Zemeroth",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Minimalistic 2D turn-based hex tactical game written in Rust (1.5k GitHub stars).",
+    "detail": "Quality signal: 1.5k GitHub stars; complete turn-based tactical combat loop in Rust. License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/ozkriff/zemeroth",
+    "tags": [
+      "rust",
+      "2d",
+      "tactics",
+      "turn-based",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ozkriff/zemeroth"
+      }
+    }
+  },
+  {
+    "id": "evolve-idle",
+    "name": "Evolve Idle",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Deep civilization-evolution incremental and idle browser game spanning biology to galactic empires (1.3k GitHub stars).",
+    "detail": "Quality signal: 1.3k GitHub stars; highly rated browser incremental game with extensive tech trees and prestige layers. License marked license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/pmotschmann/Evolve",
+    "tags": [
+      "javascript",
+      "incremental",
+      "idle",
+      "browser-game",
+      "strategy",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/pmotschmann/Evolve"
+      }
+    }
+  },
+  {
+    "id": "unvanquished",
+    "name": "Unvanquished",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Free open-source FPS/RTS hybrid game powered by the Daemon engine (1.1k GitHub stars).",
+    "detail": "Quality signal: 1.1k GitHub stars. Mature long-running open-source competitive multiplayer game. Verify LICENSE and asset terms before PR.",
+    "url": "https://github.com/Unvanquished/Unvanquished",
+    "tags": [
+      "cpp",
+      "fps",
+      "rts",
+      "multiplayer",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Unvanquished/Unvanquished"
+      }
+    }
+  },
+  {
+    "id": "empty-epsilon",
+    "name": "EmptyEpsilon",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source multi-station spaceship bridge simulator built with SeriousProton and Lua scripting (876 GitHub stars).",
+    "detail": "Quality signal: 876 GitHub stars; complete multiplayer co-op bridge simulation with rich Lua mission scripting. License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/daid/EmptyEpsilon",
+    "tags": [
+      "lua",
+      "space",
+      "simulation",
+      "multiplayer",
+      "co-op",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "world",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/daid/EmptyEpsilon"
+      }
+    }
+  },
+  {
+    "id": "ddnet",
+    "name": "DDraceNetwork (DDNet)",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Popular open-source cooperative 2D platformer written in C++ (875 GitHub stars).",
+    "detail": "Quality signal: 875 GitHub stars. Active multiplayer community, level editor, and cross-platform builds. Verify LICENSE before PR.",
+    "url": "https://github.com/ddnet/ddnet",
+    "tags": [
+      "cpp",
+      "platformer",
+      "coop",
+      "multiplayer",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ddnet/ddnet"
+      }
+    }
+  },
+  {
+    "id": "kaetram-open",
+    "name": "Kaetram",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source 2D HTML5 MMORPG built in TypeScript extending BrowserQuest (764 GitHub stars).",
+    "detail": "Quality signal: 764 GitHub stars. Full-stack open-source multiplayer RPG with server, client, and map tooling. Verify LICENSE before PR.",
+    "url": "https://github.com/Kaetram/Kaetram-Open",
+    "tags": [
+      "typescript",
+      "html5",
+      "mmorpg",
+      "multiplayer",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Kaetram/Kaetram-Open"
+      }
+    }
+  },
+  {
+    "id": "barony",
+    "name": "Barony",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "First-person 3D voxel roguelike dungeon crawler open-source release (728 GitHub stars).",
+    "detail": "Quality signal: 728 GitHub stars; commercial-grade indie co-op roguelike released as open-source. License marked license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/TurningWheel/Barony",
+    "tags": [
+      "cpp",
+      "3d",
+      "roguelike",
+      "voxel",
+      "coop",
+      "dungeon-crawler",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/TurningWheel/Barony"
+      }
+    }
+  },
+  {
+    "id": "pokerth",
+    "name": "PokerTH",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source Texas Hold'em poker game written in C++ and Qt with multiplayer and tournament support (721 GitHub stars).",
+    "detail": "Quality signal: 721 GitHub stars. Mature multiplayer card game with dedicated web client ecosystem. Verify LICENSE before PR.",
+    "url": "https://github.com/pokerth/pokerth",
+    "tags": [
+      "cpp",
+      "qt",
+      "card-game",
+      "multiplayer",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/pokerth/pokerth"
+      }
+    }
+  },
+  {
+    "id": "oolite",
+    "name": "Oolite",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source 3D space trading and combat simulator expandable through Oolite Expansion Packs (686 GitHub stars).",
+    "detail": "Quality signal: 686 GitHub stars; flagship FOSS space sim with deep modding ecosystem (OXPs). License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/OoliteProject/oolite",
+    "tags": [
+      "objective-c",
+      "3d",
+      "space",
+      "trading",
+      "modding",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "world",
+      "ship"
+    ],
+    "dimensions": [
+      "3d",
+      "world"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/OoliteProject/oolite"
+      }
+    }
+  },
+  {
+    "id": "red-eclipse",
+    "name": "Red Eclipse",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Free open-source arena FPS with parkour wall-running, impulse boosts, and a real-time cooperative map editor (546 GitHub stars).",
+    "detail": "Quality signal: 546 GitHub stars; free on Steam with built-in collaborative WYSIWYG Tesseract map editor. License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/redeclipse/base",
+    "tags": [
+      "cpp",
+      "3d",
+      "fps",
+      "parkour",
+      "map-editor",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/redeclipse/base"
+      }
+    }
+  },
+  {
+    "id": "meridian59",
+    "name": "Meridian 59",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Historic 1996 3D graphical MMORPG officially released by its creators with full client, server, and Blakod compiler source code.",
+    "detail": "Maintained by Andrew and Chris Kirmse alongside community contributors, the repository includes the game engine, room editor, and server tooling (license custom; assets separate).",
+    "url": "https://github.com/Meridian59/Meridian59",
+    "tags": [
+      "mmorpg",
+      "3d",
+      "classic",
+      "cpp",
+      "multiplayer",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Meridian59/Meridian59"
+      }
+    }
+  },
+  {
+    "id": "suroi-io",
+    "name": "Suroi",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source browser 2D battle royale game built with TypeScript, PixiJS, and uWebSockets (525 GitHub stars).",
+    "detail": "Quality signal: 525 GitHub stars; active live multiplayer web game (suroi.io) demonstrating modern PixiJS + WebSocket architecture. License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/HasangerGames/suroi",
+    "tags": [
+      "typescript",
+      "pixijs",
+      "battle-royale",
+      "multiplayer",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/HasangerGames/suroi"
+      }
+    }
+  },
+  {
+    "id": "roboden-game",
+    "name": "Roboden",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Polished indirect-control real-time strategy game about robot colonies written in Go with Ebitengine (487 GitHub stars).",
+    "detail": "Quality signal: 487 GitHub stars; #1 starred original game under GitHub's Go game topic. License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/quasilyte/roboden-game",
+    "tags": [
+      "go",
+      "ebitengine",
+      "rts",
+      "strategy",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/quasilyte/roboden-game"
+      }
+    }
+  },
+  {
+    "id": "neverball",
+    "name": "Neverball",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Classic 3D physics tilt-to-roll obstacle-course arcade game written in C (459 GitHub stars).",
+    "detail": "Quality signal: 459 GitHub stars; enduring cross-platform 3D arcade game packaged across Linux distros. License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/Neverball/neverball",
+    "tags": [
+      "c",
+      "3d",
+      "physics",
+      "arcade",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Neverball/neverball"
+      }
+    }
+  },
+  {
+    "id": "endgame-singularity",
+    "name": "Endgame: Singularity",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Classic open-source Python strategy simulation where you play a newly created AI trying to survive, grow, and learn (422 GitHub stars).",
+    "detail": "Quality signal: 422 GitHub stars; beloved open-source strategy simulation in Python. License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/singularity/singularity",
+    "tags": [
+      "python",
+      "strategy",
+      "simulation",
+      "ai",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/singularity/singularity"
+      }
+    }
+  },
+  {
+    "id": "glportal",
+    "name": "GlPortal",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "GlPortal open-source game (zlib (code) / CC-BY-SA-3.0 (assets)).",
+    "detail": "Verified via SourceForge official GlPortal project page: zlib/libpng License & CC-BY-SA 3.0. Repo contains LICENSE.md.",
+    "url": "https://github.com/GlPortal/glPortal",
+    "tags": [
+      "open-source",
+      "game"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/GlPortal/glPortal"
+      }
+    }
+  },
+  {
+    "id": "space-company",
+    "name": "Space Company",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Sci-fi incremental space-mining and resource-management browser game progressing from basic mining to Dyson spheres.",
+    "detail": "Playable directly in the browser via GitHub Pages, Space Company spans solar exploration, fleet building, and faction diplomacy (license to verify in root repository).",
+    "url": "https://github.com/sparticle999/SpaceCompany",
+    "tags": [
+      "incremental",
+      "idle",
+      "space",
+      "browser",
+      "javascript",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/sparticle999/SpaceCompany"
+      }
+    }
+  },
+  {
+    "id": "burning-knight",
+    "name": "Burning Knight",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Top-down action roguelike about goblins, lanterns, and magic written in C# (343 GitHub stars).",
+    "detail": "Quality signal: 343 GitHub stars; complete indie roguelike by Egor Dorichev. License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/egordorichev/BurningKnight",
+    "tags": [
+      "csharp",
+      "2d",
+      "roguelike",
+      "action",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/egordorichev/BurningKnight"
+      }
+    }
+  },
+  {
+    "id": "aaaaxy",
+    "name": "AAAAXY",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Nonlinear 2D puzzle platformer set in non-Euclidean impossible spaces, built in Go (309 GitHub stars).",
+    "detail": "Quality signal: 309 GitHub stars; remarkably original non-Euclidean puzzle platformer. License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/divVerent/aaaaxy",
+    "tags": [
+      "go",
+      "2d",
+      "puzzle",
+      "platformer",
+      "non-euclidean",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/divVerent/aaaaxy"
+      }
+    }
+  },
+  {
+    "id": "xmoto",
+    "name": "X-Moto",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Challenging 2D physics-based motocross platformer with replays and world-record leaderboards (167 GitHub stars).",
+    "detail": "Quality signal: 167 GitHub stars; iconic FOSS physics platformer maintained since 2005 with downloadable community levels. License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/xmoto/xmoto",
+    "tags": [
+      "cpp",
+      "physics",
+      "platformer",
+      "racing",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/xmoto/xmoto"
+      }
+    }
+  },
+  {
+    "id": "a-keys-path",
+    "name": "A Key(s) Path",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Short puzzle-platformer that won GMTK Game Jam 2020 under the theme 'Out of Control'.",
+    "detail": "Quality signal: GMTK Game Jam 2020 winner with tightly designed key-control puzzle mechanics. License marked license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/geegaz/A-Key-s-Path",
+    "tags": [
+      "puzzle",
+      "platformer",
+      "gmtk",
+      "jam-winner",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/geegaz/A-Key-s-Path"
+      }
+    }
+  },
+  {
+    "id": "canabalt-hf",
+    "name": "Canabalt (HaxeFlixel)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "HaxeFlixel port of Adam Saltsman's pioneering one-button endless rooftop runner, faithfully recreating its original AS3 gameplay.",
+    "detail": "Maintained by ninjamuffin99, this repository targets modern cross-platform builds closely matching the original Flash release while referencing assets in a companion repository.",
+    "url": "https://github.com/ninjamuffin99/canabalt-hf",
+    "tags": [
+      "runner",
+      "arcade",
+      "platformer",
+      "haxe",
+      "haxeflixel",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ninjamuffin99/canabalt-hf"
+      }
+    }
+  },
+  {
+    "id": "wordwarvi",
+    "name": "Word War vi",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Retro side-scrolling shoot-'em-up themed around a tongue-in-cheek battle between vi and emacs (107 GitHub stars, license_to_verify).",
+    "detail": "Quality signal: 107 GitHub stars; classic Linux indie arcade shooter written in C. License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/smcameron/wordwarvi",
+    "tags": [
+      "c",
+      "linux",
+      "shmup",
+      "arcade",
+      "retro",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/smcameron/wordwarvi"
+      }
+    }
+  },
+  {
+    "id": "ppy-osu",
+    "name": "osu!",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Flagship open-source rhythm game client (osu!lazer) written in C# with custom audio, skinning, and beatmap systems (19.7k GitHub stars).",
+    "detail": "Quality signal: 19.7k GitHub stars; one of the largest open-source rhythm game ecosystems in the world. License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/ppy/osu",
+    "tags": [
+      "csharp",
+      "rhythm",
+      "audio",
+      "multiplayer",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ppy/osu"
+      }
+    }
+  },
+  {
+    "id": "citybound",
+    "name": "Citybound",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Ambitious open-source multiplayer city simulation game built in Rust with agent-based urban modeling (8.2k GitHub stars).",
+    "detail": "Quality signal: 8.2k GitHub stars; notable open-source Rust simulation architecture (WIP). License: license_to_verify. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/citybound/citybound",
+    "tags": [
+      "rust",
+      "simulation",
+      "city-builder",
+      "multiplayer",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "world"
+    ],
+    "dimensions": [
+      "3d",
+      "world"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/citybound/citybound"
+      }
+    }
+  },
+  {
+    "id": "gearhead-caramel",
+    "name": "GearHead Caramel",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "GearHead Caramel open-source game (Apache-2.0).",
+    "detail": "License verified as Apache-2.0.",
+    "url": "https://github.com/jwvhewitt/gearhead-caramel",
+    "tags": [
+      "open-source",
+      "game"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/jwvhewitt/gearhead-caramel"
+      }
+    }
+  },
+  {
+    "id": "opennotrium",
+    "name": "OpenNotrium",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "OpenNotrium open-source game (GPL-3.0).",
+    "detail": "License verified as GPL-3.0.",
+    "url": "https://github.com/verhoevenv/OpenNotrium",
+    "tags": [
+      "open-source",
+      "game"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/verhoevenv/OpenNotrium"
+      }
+    }
+  },
+  {
+    "id": "last-colony",
+    "name": "Last Colony",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Last Colony open-source game (GPL-2.0).",
+    "detail": "License verified as GPL-2.0.",
+    "url": "https://github.com/adityaravishankar/last-colony",
+    "tags": [
+      "open-source",
+      "game"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/adityaravishankar/last-colony"
+      }
+    }
+  }
+]

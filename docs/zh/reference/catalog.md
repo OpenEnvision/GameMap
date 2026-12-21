@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **583 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **788 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -27,10 +27,10 @@
 
 - [1. 编程智能体](#agents) — 26 项资源
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 14 项资源
-- [3. 引擎与渲染](#engines) — 101 项资源
-- [4. 2D 美术与精灵](#2d) — 201 项资源
-- [5. 3D 资产与动画](#3d) — 95 项资源
-- [6. 音频与配音](#audio) — 39 项资源
+- [3. 引擎与渲染](#engines) — 127 项资源
+- [4. 2D 美术与精灵](#2d) — 321 项资源
+- [5. 3D 资产与动画](#3d) — 153 项资源
+- [6. 音频与配音](#audio) — 40 项资源
 - [7. 游戏生成与设计](#production) — 80 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
@@ -763,6 +763,32 @@ Epic 的 UE5 工程内含大小两张城市地图。先打开 Small_City_LVL，�
 | [GDevelop](https://gdevelop.io/features) | 通过可视化事件系统组织对象行为和场景逻辑，制作 2D 与 3D 游戏。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 发布 |
 | [PlayCanvas](https://playcanvas.com/) | 使用支持 WebGPU 和 WebGL2 的引擎及协作式可视化编辑器制作网页游戏。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
 | [Construct 3](https://www.construct.net/en/make-games/games-editor) | 在浏览器里用可视化布局编辑器、事件表和可选的脚本制作并预览 2D 游戏。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
+| [Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA) · 2026 | 标志性的开源回合制末世生存 Roguelike 游戏，拥有程序化开放世界（CC-BY-SA-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Endless Sky](https://github.com/endless-sky/endless-sky) · 2026 | 使用 C++ 编写的开源太空探索、星际贸易与舰队战斗沙盒游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 美术资产 / 发布 |
+| [The Battle for Wesnoth](https://github.com/wesnoth/wesnoth) · 2026 | 经典的开源奇幻回合制战术策略游戏，含多条单人战役与在线对战（GPL-2.0+）。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 运行时 AI / 发布 |
+| [Shattered Pixel Dungeon](https://github.com/00-evan/shattered-pixel-dungeon) · 2026 | 基于《Pixel Dungeon》深度打磨的传统开源 Roguelike 地牢爬行游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 美术资产 / 发布 |
+| [SuperTuxKart](https://github.com/supertuxkart/stk-code) · 2026 | 跨平台开源 3D 街机卡丁车竞速游戏，支持在线联机对战（GPL）。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 发布 |
+| [SuperTux](https://github.com/supertux/supertux) · 2026 | 以企鹅 Tux 为主角的经典开源 2D 横版跳跃平台游戏（GPL）。 | 工具与平台 | 代码开发 / 美术资产 / 发布 |
+| [Widelands](https://github.com/widelands/widelands) · 2026 | 注重供应链经营与领土扩张的开源即时战略游戏（GPL-2.0+）。 | 工具与平台 | 代码开发 / 美术资产 / 运行时 AI / 发布 |
+| [Flare: Empyrean Campaign](https://github.com/flareteam/flare-game) · 2026 | 基于 FLARE 引擎打造的暗黑奇幻单人 2D 动作 RPG（GPL-3.0 / CC-BY-SA-3.0）。 | 工具与平台 | 代码开发 / 美术资产 / 发布 |
+| [Unknown Horizons](https://github.com/unknown-horizons/unknown-horizons) · 2025 | 受《纪元》系列启发的开源即时战略与经济殖民建造游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 美术资产 / 发布 |
+| [Pioneer Space Simulator](https://github.com/pioneerspacesim/pioneer) · 2026 | 以真实牛顿力学为基础的开源 3D 太空冒险、贸易与战斗模拟器（GPL-3.0）。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 发布 |
+| [Freeciv-web](https://github.com/freeciv/freeciv-web) · 2026 | 基于 HTML5 2D 与 Three.js 3D WebGL 的开源回合制文明策略网页游戏（GPL / AGPL）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [godot_open_star_fighter](https://github.com/teeeece/godot_open_star_fighter) · 2025 | 使用 Godot 4 开发的开源太空战机飞行射击游戏，MIT 许可（MIT）。 | 工具与平台 | 代码开发 / 场景 / 发布 |
+| [Citopia](https://github.com/Danux-Be/Citopia) · 2026 | 在 Godot 4 上重建的开源复古像素风城市建造游戏（GPL）。 | 工具与平台 | 代码开发 / 美术资产 / 发布 |
+| [iWorld Trilogy](https://github.com/xednay2025-ai/iworld-trilogy) · 2026 | 零依赖单文件 HTML/Canvas/WebAudio 制作的原创三部曲网页游戏（MIT）。 | 工具与平台 | 需求规划 / 代码开发 / 发布 |
+| [Beyond All Reason](https://github.com/beyond-all-reason/Beyond-All-Reason) · 2026 | 基于 Recoil 引擎打造的开源大规模 3D 即时战略游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 测试验证 / 发布 |
+| [Space Station 14](https://github.com/space-wizards/space-station-14) · 2026 | 受《Space Station 13》启发的开源多人协作太空站角色扮演沙盒（MIT）。 | 工具与平台 | 代码开发 / 运行时 AI / 世界模型 / 发布 |
+| [OpenFrontIO](https://github.com/openfrontio/OpenFrontIO) · 2026 | 开源实时多人网页领土扩张与大战略竞技游戏（AGPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [AncientBeast](https://github.com/FreezingMoon/AncientBeast) · 2026 | 开源在线回合制战术策略对战游戏，聚焦生物召唤与网格走位（AGPL-3.0）。 | 工具与平台 | 代码开发 / 美术资产 / 运行时 AI / 发布 |
+| [Jumpy](https://github.com/fishfolk/jumpy) · 2026 | 使用 Rust 与 Bevy 引擎打造的开源多人 2D 战术横版射击游戏（MIT OR Apache-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Hypersomnia](https://github.com/TeamHypersomnia/Hypersomnia) · 2026 | 采用 C++ 开发的开源快节奏俯视角多人竞技射击游戏（AGPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Unvanquished](https://github.com/Unvanquished/Unvanquished) · 2026 | 结合 FPS 枪战与 RTS 基地建造的开源科幻竞技射击游戏（GPL-3.0 / CC-BY-SA-2.5）。 | 工具与平台 | 代码开发 / 美术资产 / 运行时 AI / 发布 |
+| [EmptyEpsilon](https://github.com/daid/EmptyEpsilon) · 2026 | 支持多人在同一艘星舰上协同操作的开源太空舰桥模拟器（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 世界模型 / 发布 |
+| [DDraceNetwork (DDNet)](https://github.com/ddnet/ddnet) · 2026 | 基于 Teeworlds 演化的开源合作竞速平台跳跃游戏 DDraceNetwork（zlib）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Kaetram](https://github.com/Kaetram/Kaetram-Open) · 2026 | 基于 HTML5、TypeScript 与 Node.js 的开源 2D 像素 MMORPG（MPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [PokerTH](https://github.com/pokerth/pokerth) · 2026 | 跨平台开源德州扑克游戏，支持局域网、在线对战与 AI 练习（AGPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Citybound](https://github.com/citybound/citybound) · 2026 | 使用 Rust 编写的开源微观交通与城市模拟游戏项目（AGPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 世界模型 |
 | [FastNoise Lite](https://github.com/Auburn/FastNoiseLite) | 跨语言的便携噪声库，为程序化地形和材质提供基础输入。 | 工具与平台 | 代码开发 / 美术资产 |
 | [Bevy](https://bevy.org/) | 使用 Bevy 的实体组件系统、渲染器和插件，以 Rust 开发 2D 与 3D 游戏。 | 工具与平台 | 代码开发 / 场景 |
 | [GameMaker](https://gamemaker.io/en) | 用 GameMaker 的房间编辑器、GameMaker Language 和可视化脚本开发 2D 游戏。 | 工具与平台 | 代码开发 / 场景 / 发布 |
@@ -830,6 +856,266 @@ Epic 的 UE5 工程内含大小两张城市地图。先打开 Small_City_LVL，�
 可以先以访客身份打开浏览器编辑器。按 Scirra 的说明，访客每个项目最多可用 25 个事件，登录后为 40 个，验证邮箱后为 50 个。可在编辑器里预览游戏，并保存可编辑的 .c3p 工程。免费版支持发布到 HTML5 和 Construct Arcade。发布桌面版或移动版，以及用于商业用途，都需要相应的付费套餐。
 
 标签: `Construct 3` · `Event sheets` · `Browser editor` · `Visual scripting`. 资料审阅日期: 2026-12-10. 延伸阅读: [打开 Construct 3](https://editor.construct.net/) · [免费版和账号限制](https://www.construct.net/en/make-games/manuals/construct-3/getting-started/using-an-account) · [比较 Construct 套餐](https://www.construct.net/en/make-games/buy-construct) · [商用许可常见问题](https://www.construct.net/en/make-games/faq/monetising)
+
+**[Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA)**
+
+包含深度生存模拟、载具改造、基地建造、变异与丰富的社区模组生态。
+
+标签: `cpp` · `roguelike` · `survival` · `procedural` · `cc-by-sa-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/CleverRaven/Cataclysm-DDA). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Endless Sky](https://github.com/endless-sky/endless-sky)**
+
+致敬《Escape Velocity》系列，拥有多派系剧情、飞船定制与活跃 Mod 社区。
+
+标签: `cpp` · `space` · `rpg` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/endless-sky/endless-sky). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[The Battle for Wesnoth](https://github.com/wesnoth/wesnoth)**
+
+采用六边形网格与昼夜地形机制，支持丰富官方及玩家自制战役插件。
+
+标签: `cpp` · `lua` · `strategy` · `turn-based` · `gpl-2.0+` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/wesnoth/wesnoth). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Shattered Pixel Dungeon](https://github.com/00-evan/shattered-pixel-dungeon)**
+
+提供随机生成关卡、数百种道具、多种职业天赋与持续迭代的平衡性。
+
+标签: `java` · `roguelike` · `mobile` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/00-evan/shattered-pixel-dungeon). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[SuperTuxKart](https://github.com/supertuxkart/stk-code)**
+
+集合众多自由软件吉祥物角色，包含多样赛道、道具与本地分屏模式。
+
+标签: `cpp` · `racing` · `multiplayer` · `gpl` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/supertuxkart/stk-code). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[SuperTux](https://github.com/supertux/supertux)**
+
+包含多个主题世界、内置关卡编辑器与长期维护的跨平台发行版。
+
+标签: `cpp` · `platformer` · `gpl` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/supertux/supertux). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Widelands](https://github.com/widelands/widelands)**
+
+受《工人物语》启发，提供单人战役、多种部落派系与在线多人对战。
+
+标签: `cpp` · `rts` · `multiplayer` · `gpl-2.0+` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/widelands/widelands). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Flare: Empyrean Campaign](https://github.com/flareteam/flare-game)**
+
+提供完整的等距视角地牢探索、装备掉落、技能树与任务战役。
+
+标签: `cpp` · `arpg` · `gpl-3.0` · `cc-by-sa-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/flareteam/flare-game). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Unknown Horizons](https://github.com/unknown-horizons/unknown-horizons)**
+
+围绕海岛资源采集、贸易航线与居民需求升级展开策略模拟。
+
+标签: `python` · `rts` · `city-builder` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/unknown-horizons/unknown-horizons). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Pioneer Space Simulator](https://github.com/pioneerspacesim/pioneer)**
+
+拥有程序化生成的银河星系、星球无接缝着陆与多任务沙盒玩法。
+
+标签: `cpp` · `space` · `simulation` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/pioneerspacesim/pioneer). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Freeciv-web](https://github.com/freeciv/freeciv-web)**
+
+支持浏览器直接游玩多人在线帝国建设、外交与科技竞赛。
+
+标签: `threejs` · `webgl` · `html5` · `strategy` · `agpl` · `gpl`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/freeciv/freeciv-web). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[godot_open_star_fighter](https://github.com/teeeece/godot_open_star_fighter)**
+
+既可作为完整可玩星际战斗原型，也适合用作可扩展的游戏基础框架。
+
+标签: `godot` · `gdscript` · `space` · `mit` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/teeeece/godot_open_star_fighter). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Citopia](https://github.com/Danux-Be/Citopia)**
+
+作为社区 GPL 延续分支，提供网格规划、资源平衡与经典城市模拟体验。
+
+标签: `godot` · `city-builder` · `pixel-art` · `gpl` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Danux-Be/Citopia). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[iWorld Trilogy](https://github.com/xednay2025-ai/iworld-trilogy)**
+
+通过极简纯前端实现探讨科技与未来主题，打开即玩。
+
+标签: `html5` · `canvas` · `web-audio` · `ai-built` · `mit` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/xednay2025-ai/iworld-trilogy). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Beyond All Reason](https://github.com/beyond-all-reason/Beyond-All-Reason)**
+
+继承《横扫千军》精神，主打数百至上千单位同屏激战、地形物理与活跃联机竞技。
+
+标签: `lua` · `rts` · `multiplayer` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/beyond-all-reason/Beyond-All-Reason). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Space Station 14](https://github.com/space-wizards/space-station-14)**
+
+基于 Robust Toolbox 与 C# 构建，玩家扮演船员分工维持空间站运转并应对突发危机。
+
+标签: `csharp` · `robust-toolbox` · `multiplayer` · `simulation` · `roleplay` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/space-wizards/space-station-14). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[OpenFrontIO](https://github.com/openfrontio/OpenFrontIO)**
+
+采用 TypeScript 与浏览器直连架构，支持快节奏全球地图外交、结盟与军事对抗。
+
+标签: `typescript` · `rts` · `multiplayer` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/openfrontio/OpenFrontIO). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[AncientBeast](https://github.com/FreezingMoon/AncientBeast)**
+
+采用浏览器端 Web 技术实现，支持多人匹配、多样异兽技能与社区共创开发。
+
+标签: `phaser` · `typescript` · `strategy` · `turn-based` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/FreezingMoon/AncientBeast). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Jumpy](https://github.com/fishfolk/jumpy)**
+
+主打快节奏本地/联机混战、丰富道具机制与可扩展的数据驱动模组架构。
+
+标签: `rust` · `bevy` · `2d` · `shooter` · `pixel-art` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/fishfolk/jumpy). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Hypersomnia](https://github.com/TeamHypersomnia/Hypersomnia)**
+
+内置实时地图编辑器与浏览器直玩支持，提供炸弹爆破与死亡竞赛等模式。
+
+标签: `cpp` · `shooter` · `multiplayer` · `open-source`. 资料审阅日期: 2026-12-20. 延伸阅读: [浏览器试玩](https://play.hypersomnia.io)
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/TeamHypersomnia/Hypersomnia). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Unvanquished](https://github.com/Unvanquished/Unvanquished)**
+
+延续《Tremulous》非对称人类对阵异形阵营玩法，采用现代化 Daemon 引擎。
+
+标签: `cpp` · `fps` · `rts` · `multiplayer` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Unvanquished/Unvanquished). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[EmptyEpsilon](https://github.com/daid/EmptyEpsilon)**
+
+玩家分饰舰长、舵手、武器官、工程官等岗位，共同完成脚本任务与星际战斗。
+
+标签: `lua` · `space` · `simulation` · `multiplayer` · `co-op` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/daid/EmptyEpsilon). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[DDraceNetwork (DDNet)](https://github.com/ddnet/ddnet)**
+
+主打钩索物理配合、社区挑战地图、全球竞速榜单与高活跃多人服务器。
+
+标签: `cpp` · `platformer` · `coop` · `multiplayer` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/ddnet/ddnet). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Kaetram](https://github.com/Kaetram/Kaetram-Open)**
+
+受经典浏览器 RPG 启发，内置任务系统、公会副本、装备交易与开放世界地图。
+
+标签: `typescript` · `html5` · `mmorpg` · `multiplayer` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Kaetram/Kaetram-Open). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[PokerTH](https://github.com/pokerth/pokerth)**
+
+采用 C++ 与 Qt 构建，提供清晰的桌面端界面与可定制锦标赛规则。
+
+标签: `cpp` · `qt` · `card-game` · `multiplayer` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/pokerth/pokerth). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Citybound](https://github.com/citybound/citybound)**
+
+尝试以去中心化并行代理模型仿真真实城市道路生长与居民生活。
+
+标签: `rust` · `simulation` · `city-builder` · `multiplayer` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/citybound/citybound). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
 
 **[FastNoise Lite](https://github.com/Auburn/FastNoiseLite)**
 
@@ -1180,6 +1466,48 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 | [Unity Light 2D](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-index/2dlight-properties) | 在 Unity URP 中指定受光的精灵图层，控制场景物体如何遮挡移动光源。 | 工具与平台 | 美术资产 / 场景 |
 | [Godot GPUParticles2D](https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html) | 用 Godot 的 GPU 粒子制作拾取物品、落地或碰撞时短暂迸发的特效。 | 工具与平台 | 美术资产 / 场景 |
 | [PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp) | 通过 API 和 MCP 生成像素角色、动画及无缝瓦片集的资产工具。 | 工具与平台 | 美术资产 / 场景 |
+| [Cavern](https://github.com/challacade/cavern) · 2026 | 使用 Lua 与 LÖVE2D 制作的完整 2D 冒险游戏，支持浏览器游玩（MIT / CC-BY-NC-ND-4.0）。 | 工具与平台 | 代码开发 / 美术资产 / 运行时 AI / 发布 |
+| [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) · 2026 | 历史悠久的旗舰级开源战术 Roguelike 地牢游戏，支持浏览器/SSH 在线与桌面端（GPLv2+）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [A Dark Room](https://github.com/doublespeakgames/adarkroom) · 2026 | 标志性的极简浏览器文字冒险与增量 RPG 网页游戏（MPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [The Powder Toy](https://github.com/The-Powder-Toy/The-Powder-Toy) · 2026 | 使用 C++/SDL 开发的旗舰级落沙物理沙盒，模拟气压、速度、热力学与化学反应（GPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Bitburner](https://github.com/bitburner-official/bitburner-src) · 2026 | 使用 TypeScript 开发的赛博朋克编程题材增量 RPG 游戏（Apache-2.0 with Commons Clause）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [TripleA](https://github.com/triplea-game/triplea) · 2026 | 使用 Java 开发的开源回合制大战略与战棋游戏，配备活跃联机大厅（GPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [C-Dogs SDL](https://github.com/cxong/cdogs-sdl) · 2026 | 经典俯视角跑轰动作射击游戏，支持 4 人合作、死斗与上百个自定义战役（GPL-2.0 / BSD-2-Clause）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [FreeCol](https://github.com/FreeCol/freecol) · 2026 | 使用 Java 编写的开源回合制殖民策略游戏，支持多人联机与持续更新（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Stendhal](https://github.com/arianne/stendhal) · 2026 | 支持浏览器、Android 与桌面端的开源多人在线冒险 RPG（GPL-2.0+）。 | 工具与平台 | 代码开发 / 运行时 AI / 世界模型 / 发布 |
+| [LinCity-NG](https://github.com/lincity-ng/lincity-ng) · 2026 | 主打可持续经济或飞船撤离双胜利路线的开源城市模拟游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Hedgewars](https://github.com/hedgewars/hw) · 2026 | 具备可破坏地形与在线多人对战的搞笑回合制炮击策略游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [OpenClonk](https://github.com/openclonk/openclonk) · 2026 | 融合挖掘、物理沙盒建造与多人对抗的 2D 动作游戏（ISC / CC-BY-SA）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Wyrmsun](https://github.com/andrettin/wyrmsun) · 2026 | 融合历史、神话与奇幻设定的深度开源即时战略游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Pingus](https://github.com/PIngus/pingus) · 2026 | 使用 C++23 与 SDL3 开发的开源企鹅救援益智平台游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Enigma](https://github.com/enigma-game/enigma) · 2026 | 受 Oxyd 启发的物理弹珠解谜游戏，内置超过 1,000 个原创手工关卡（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Frozen Bubble (Android)](https://github.com/videogameboy76/frozenbubbleandroid) · 2026 | 经典消除街机游戏《Frozen Bubble》的开源 Android 官方版本（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [FreeOrion](https://github.com/freeorion/freeorion) · 2026 | 开源回合制 4X 太空帝国与银河征服策略游戏（GPLv2 / CC-BY-SA-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 世界模型 / 发布 |
+| [HyperRogue](https://github.com/zenorogue/hyperrogue) · 2026 | 屡获殊荣的非欧几里得双曲几何世界 Roguelike 游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 世界模型 / 发布 |
+| [Pixel Dungeon](https://github.com/watabou/pixel-dungeon) · 2026 | Watabou 创作的经典 Java/libGDX 像素风开源 Roguelike 地牢游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [StepMania](https://github.com/stepmania/stepmania) · 2026 | 适用于家用与街机场景的跨平台开源舞蹈与节奏游戏（MIT）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Athena Crisis](https://github.com/nkzw-tech/athena-crisis) · 2026 | 使用 TypeScript 开发的现代复古回合制战术策略游戏，采用开放核心许可（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Freeciv](https://github.com/freeciv/freeciv) · 2026 | 历史悠久的自由开源帝国建造回合制策略游戏桌面主仓（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Cataclysm: Bright Nights](https://github.com/cataclysmbn/Cataclysm-BN) · 2026 | Cataclysm 系列中更侧重流畅科幻玩法与精选模组生态的生存 Roguelike 分支（CC-BY-SA-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 世界模型 |
+| [OpenHV](https://github.com/OpenHV/OpenHV) · 2026 | 基于 OpenRA 引擎构建的原创像素科幻即时战略游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Performous](https://github.com/performous/performous) · 2026 | 支持卡拉 OK、乐队演奏与舞蹈的多格式开源节奏游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Dust Racing 2D](https://github.com/juzzlin/DustRacing2D) · 2026 | 使用 Qt6/C++/OpenGL 编写的跨平台俯视角瓦片赛车游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [ITGmania](https://github.com/itgmania/itgmania) · 2026 | 面向街机与家用舞踏场景优化的 StepMania 5.1 社区分支（GPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Blobby Volley 2](https://github.com/danielknobe/blobbyvolley2) · 2026 | 经典街机排球游戏《Blobby Volley》的官方开源延续版，支持网络对战（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Astro Loop](https://github.com/PubDeer/astro-loop) · 2026 | 上架 F-Droid 的离线无广告 Android 开源 Roguelike 太空射击游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Simutrans](https://github.com/simutrans/simutrans) · 2026 | 跨平台开源交通运输与物流网络模拟经营游戏，已上架 Steam（Artistic-1.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Dead Ascend](https://github.com/larpon/DeadAscend) · 2026 | 使用 Qt/QML 与 JS 打造的手绘 2D 丧尸密室逃脱点击解谜冒险（MIT）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [OpenSoldat (Soldat 1.8 Remastered)](https://github.com/soldat/soldat) · 2026 | 由原作者开源释出的经典 2D 横版多人动作射击游戏（MIT）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [LBreakoutHD](https://github.com/midzer/lbreakouthd) · 2026 | 支持 16:9 缩放并已移植至 WebAssembly 浏览器的开源打砖块街机游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [SnappyFrog](https://github.com/pierotofy/snappyfrog) · 2026 | 使用 Java/libGDX 打造的跨平台 8 位街机风格游戏（Apache-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [2048](https://github.com/gabrielecirulli/2048) · 2026 | Gabriele Cirulli 创作的标志性浏览器滑动数字合成益智游戏（MIT）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Hextris](https://github.com/Hextris/hextris) · 2026 | 快节奏六边形旋转消除 HTML5 浏览器益智游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [UltraStar Deluxe](https://github.com/UltraStar-Deluxe/USDX) · 2026 | 支持最多六人同时欢唱的跨平台开源卡拉 OK 音乐游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [WarMUX](https://github.com/yeKcim/warmux) · 2026 | 以自由软件吉祥物为主角的经典 2D 回合制炮击策略游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Kobo Deluxe](https://github.com/olofson/kobodeluxe) · 2026 | 经典卷轴街机射击游戏 XKobo 的增强型 SDL/OpenGL 跨平台移植版（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Rocks'n'Diamonds](https://github.com/ArtsoftEntertainment/rocksndiamonds) · 2026 | 长期活跃的跨平台街机瓦片解谜游戏，支持多种经典引擎与 WebAssembly（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Tales of Maj'Eyal (T-Engine4)](https://github.com/pakoito/ToME---t-engine4) · 2026 | 驱动知名战术奇幻 Roguelike《马基埃亚尔的传说》的开源游戏与引擎（GPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Chromium B.S.U. (Web/WASM)](https://github.com/midzer/chromium-bsu) · 2026 | 移植至 WebAssembly 的快节奏街机纵版太空射击游戏（Artistic-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
 | [Lichess (lila)](https://github.com/lichess-org/lila) · 2026 | 免费无广告的开源在线国际象棋平台与可玩网页游戏（AGPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
 | [BrowserQuest](https://github.com/mozilla/browserquest) · 2026 | Mozilla 打造的经典 HTML5/JavaScript 多人动作角色扮演网页游戏（MPL-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
 | [Sandspiel](https://github.com/maxbittker/sandspiel) · 2026 | 基于 Rust/WASM 与 WebGL 的创意元胞自动机落沙物理沙盒游戏（MIT）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
@@ -1342,6 +1670,84 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 | [Remixed Dungeon](https://github.com/NYRDS/remixed-dungeon) · 2026 | 基于《Pixel Dungeon》扩充的开源 Roguelike RPG，新增英雄职业与多层迷宫（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
 | [Alien Invasion](https://github.com/cykod/AlienInvasion) · 2026 | 支持桌面与移动端触控的经典 HTML5 Canvas 纵版太空射击游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
 | [Open Flood](https://github.com/GunshipPenguin/open_flood) · 2026 | 无广告的清爽开源 Android 色彩填充益智游戏，支持自定义棋盘大小与配色（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Legend of Lua](https://github.com/challacade/legend-of-lua) · 2026 | 使用 Lua 与 LÖVE2D 构建的轻量级开源 2D 动作冒险 RPG（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [DynaDungeons](https://github.com/akien-mga/dynadungeons) · 2026 | 基于 Godot 引擎制作的开源经典炸弹人风格多人竞技游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Towns](https://github.com/supermalparit/Towns) · 2026 | 结合城镇经营与地下城冒险元素的开源沙盒模拟游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Dolphin Island 2](https://github.com/janmarcano/Dolphin-Island-2) · 2026 | 画风清新的开源 2D 横版跳跃冒险游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Frozen Bubble](https://github.com/kthakore/frozen-bubble) · 2026 | 经典的开源泡泡龙街机消除游戏，支持双人对抗与联机（GPL-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Bintris](https://github.com/Lallassu/bintris) · 2026 | 将俄罗斯方块与二进制数字解谜相结合的开源创意益智游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Madness Interactive Reloaded](https://github.com/studio-minus/madness-interactive-reloaded) · 2026 | 致敬经典 Flash 火柴人射击的开源现代化重制与扩展项目（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [1255 Burgomaster](https://github.com/Areso/1255-burgomaster) · 2026 | 中世纪题材开源文字与面板策略城镇经营游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Ending](https://github.com/st33d/Ending) · 2026 | 极简硬核的开源回合制地牢解谜 Roguelike 游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Mountaincore](https://github.com/rossturner/mountaincore) · 2026 | 受《矮人要塞》启发的开源等距视角殖民地建设模拟游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [SDL Sopwith](https://github.com/fragglet/sdl-sopwith) · 2026 | 经典复古双翼机横向卷轴空战射击游戏的 SDL 开源移植版（GPL-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Shadow of the Wyrm](https://github.com/prolog/shadow-of-the-wyrm) · 2026 | 拥有丰富职业、法术与世界观设定的开源传统 Roguelike RPG（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [l'Abbaye des Morts](https://github.com/nevat/abbayedesmorts-gpl) · 2026 | 致敬 ZX Spectrum 黄金时代的开源复古 8-bit 横版平台动作游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Mr. Snuggles Dungeon Adventure](https://github.com/unklnik/mr_snuggles_dungeon_adventure) · 2026 | 轻松可爱的开源 2D 像素地牢探险与动作解谜游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Planet Blupi](https://github.com/blupi-games/planetblupi) · 2026 | 经典的开源等距视角益智策略与村庄建造游戏《Planet Blupi》（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Steam Sky](https://github.com/thindil/steamsky) · 2026 | 蒸汽朋克题材开源飞艇探索、贸易与战术 Roguelike 游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [TECHMANIA](https://github.com/techmania-team/techmania) · 2026 | 使用 Unity 打造的开源跨平台下落与扫描线节奏音游（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [City of the Damned](https://github.com/gwathlobal/CotD) · 2026 | 暗黑哥特风开源回合制生存恐怖 Roguelike 游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Bitty Knight](https://github.com/unklnik/bitty_knight) · 2026 | 精致迷你像素风的开源动作平台闯关小游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Half-Earth Socialism](https://github.com/frnsys/half_earth) · 2026 | 基于全球气候与经济模型的开源生态政策策略模拟网页游戏（AGPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [.Forty-Five](https://github.com/blueUserRed/forty-five) · 2026 | 西部牛仔主题开源回合制卡牌构筑与左轮装弹战术游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Curvytron](https://github.com/Curvytron/curvytron) · 2026 | 支持多人在同一屏幕或在线对战的开源 HTML5 曲线贪吃蛇竞技游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Death and Taxes](https://github.com/oakwarrior/DeathAndTaxes) · 2026 | 扮演死神审核生死簿决定命运走向的开源叙事模拟游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Stealth Roguelike (kiedtl)](https://github.com/kiedtl/roguelike) · 2026 | 注重潜行视野与回合制战术规避的开源极简风 Roguelike（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Gooboo](https://github.com/Tendsty/gooboo) · 2026 | 涵盖采矿、农业、炼金与战斗等多系统的开源浏览器深度放置游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Shmup (Phaser)](https://github.com/Chmood/shmup) · 2026 | 基于 Phaser 框架打造的开源横版弹幕飞行射击网页游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Bitfighter](https://github.com/bitfighter/bitfighter) · 2026 | 快节奏开源 2D 太空飞船多人竞技动作射击游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Stuntcat](https://github.com/pygame/stuntcat) · 2026 | 由 Pygame 社区联合开发的开源街机杂技表演小游戏（LGPL-2.1）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Children of Ur](https://github.com/ChildrenOfUr/coUclient) · 2026 | 基于已关停经典网游《Glitch》遗产复活的开源 2D 社交探索 MMORPG（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [CivClicker](https://github.com/deathraygames/civ-clicker) · 2026 | 早期经典的开源文明发展点击与资源管理网页增量游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Azimuth](https://github.com/mdsteele/azimuth) · 2026 | 以深海探索与非线性大地图为核心的开源类银河战士恶魔城射击游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Enchanted Fortress](https://github.com/subchannel13/EnchantedFortress) · 2026 | 结合塔防与回合制战棋元素的开源奇幻策略游戏（LGPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Maelstrom](https://github.com/libsdl-org/Maelstrom) · 2026 | 经典小行星避障射击游戏《Maelstrom》的官方 SDL 开源移植版本（GPL-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Shark Game](https://github.com/Cirrial/SharkGame) · 2026 | 海洋题材开源文字增量与水下生态帝国模拟网页游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Epicinium](https://github.com/abunchofhacks/Epicinium) · 2026 | 强调环境破坏代价的开源回合制策略战争游戏（AGPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Savage Wheels](https://github.com/kenamick/savagewheels) · 2026 | 俯视角复古风格开源 2D 载具碰撞与竞速战斗游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Ardentryst](https://github.com/ardentryst/ardentryst) · 2026 | 采用独特手绘美术风格与回合制战斗的开源奇幻动作 RPG（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Li-Ri](https://github.com/petitlapin/Li-Ri) · 2026 | 以收集木制小火车车厢为核心的开源益智街机游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Hurrican](https://github.com/NebuPookins/hurrican) · 2026 | 受《Turrican》系列启发的经典开源横版跑轰平台射击游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Deer Portal](https://github.com/deerportal/deerportal) · 2026 | 融合四季循环、骰子运气与网格探索的开源独立桌面策略电子游戏（zlib）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Argentum Online Web](https://github.com/dcatanzaro/argentumonlineweb-servidor) · 2026 | 拉美经典 MMORPG《Argentum Online》的开源网页版服务端与生态项目（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Liquid War 5](https://github.com/ufoot/liquidwar5) · 2026 | 玩家操控数千流体粒子群实时涌动吞噬对手的开源创意战略游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Isleward](https://github.com/hayate891/isleward) · 2026 | 开源浏览器端 Roguelike 多人在线角色扮演游戏（AGPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Me and My Shadow](https://github.com/acmepjz/meandmyshadow) · 2026 | 通过录制并回放影子行动协同机关解谜的开源 2D 平台游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Zanthor](https://github.com/pygame/zanthor) · 2026 | 操控蒸汽朋克巨型机器人横扫城堡的开源 2D 破坏动作游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [PlanetCon](https://github.com/dftec-es/planetcon) · 2026 | 极简风开源星球占领与舰队调配即时战略小游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Peg-E](https://github.com/gottcode/peg-e) · 2026 | 经典的开源桌面单人跳棋（孔明棋）逻辑益智游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Spectral Horn](https://github.com/js13kGames/spectral-horn) · 2026 | 参与 js13kGames 2026 的开源 13KB 极简网页游戏《Spectral Horn》（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Catculus](https://github.com/anttihaavikko/catculus) · 2025 | js13kGames 2025 参赛开源网页解谜小游戏《Catculus》（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Bevy Jam 5 Bullet Heaven](https://github.com/robertdodd/bevy_jam_5) · 2024 | 参与 Bevy Jam 5 的开源幸存者风格弹幕割草游戏（MIT OR Apache-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [GGJ2026 (Cynichill)](https://github.com/Cynichill/GGJ2026) · 2026 | Global Game Jam 2026 参赛开源独立游戏作品（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [The Stopbuck (GMTK 2025)](https://github.com/elliotfontaine/gmtk-2025-submission) · 2025 | GMTK Game Jam 2025 参赛开源游戏《The Stopbuck》（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [LD57-Game (HugoEnzo)](https://github.com/HugoEnzo/LD57-Game) · 2025 | Ludum Dare 57 参赛开源独立游戏作品（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Algorithm Tower](https://github.com/Obidoe/GameOff2025) · 2025 | GitHub Game Off 2025 参赛开源策略/塔防游戏《Algorithm Tower》（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Godot Wild Jam 26: Bloodbath (leovct/games)](https://github.com/leovct/games) · 2024 | 使用 Godot 开发的 Godot Wild Jam 26 开源动作游戏《Bloodbath》（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Quiet Grid](https://github.com/lendl/quiet-grid) · 2026 | 极简安静风格的开源网格逻辑解谜游戏《Quiet Grid》（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Solaris](https://github.com/solaris-games/solaris) · 2024 | 开源浏览器端慢节奏异步多人 4X 太空大战略游戏《Solaris》（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Fields of Everplast](https://github.com/WraithWinterly/Fields-of-Everplast) · 2022 | 开源奇幻题材策略/模拟独立游戏《Fields of Everplast》（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Rider From Outer Space](https://github.com/juan-burtet/RiderFromOuterSpace) · 2024 | 复古太空题材开源横版/街机冒险射击游戏《Rider From Outer Space》（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Tiny Crate](https://github.com/HarmonyHoney/tiny_crate) | 使用 Godot 3.6 开发的公有领域精准投箱解谜平台游戏（Unlicense）。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 运行时 AI / 发布 |
+| [SNKRX](https://github.com/a327ex/SNKRX) · 2026 | 融合贪吃蛇编队与自动走棋构筑的快节奏开源街机 Roguelite（MIT）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Angband](https://github.com/angband/angband) · 2026 | 历史悠久的开源传统回合制地牢爬行 Roguelike 游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Zemeroth](https://github.com/ozkriff/zemeroth) · 2026 | 使用 Rust 开发的极简风开源回合制六边形战术策略游戏（MIT OR Apache-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Evolve Idle](https://github.com/pmotschmann/Evolve) · 2026 | 基于浏览器的深度开源文明演化与增量放置策略游戏（MPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Suroi](https://github.com/HasangerGames/suroi) · 2026 | 使用 TypeScript 构建的开源浏览器 2D 俯视角大逃杀射击游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Roboden](https://github.com/quasilyte/roboden-game) · 2026 | 使用 Go 与 Ebitengine 打造的开源非传统即时战略游戏（MIT）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Endgame: Singularity](https://github.com/singularity/singularity) · 2026 | 扮演初生人工智能躲避人类侦测并实现进化的开源策略模拟游戏（GPL-2.0+ / CC-BY-SA-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Space Company](https://github.com/sparticle999/SpaceCompany) · 2026 | 基于浏览器的开源太空题材增量资源管理与星际建设游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Burning Knight](https://github.com/egordorichev/BurningKnight) · 2026 | 快节奏像素风开源动作 Roguelike 地牢游戏（MIT）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [AAAAXY](https://github.com/divVerent/aaaaxy) · 2026 | 采用非线性非欧几里得空间设计的开源 2D 精准平台解谜游戏（Apache-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [X-Moto](https://github.com/xmoto/xmoto) · 2026 | 经典的开源 2D 物理横版越野摩托特技挑战游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [A Key(s) Path](https://github.com/geegaz/A-Key-s-Path) · 2026 | 围绕钥匙与逻辑门互动展开的开源极简风益智解谜游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Canabalt (HaxeFlixel)](https://github.com/ninjamuffin99/canabalt-hf) · 2026 | 经典一鍵跑酷游戏《Canabalt》的 HaxeFlixel 开源移植版本（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Word War vi](https://github.com/smcameron/wordwarvi) · 2026 | 致敬复古街机的开源横向卷轴太空射击游戏（GPL-2.0+ / CC-BY）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [osu!](https://github.com/ppy/osu) · 2026 | 全球知名的开源免费音乐节奏游戏《osu!》现代 Lazer 客户端（MIT）。 | 工具与平台 | 代码开发 / 美术资产 / 运行时 AI / 发布 |
+| [GearHead Caramel](https://github.com/jwvhewitt/gearhead-caramel) | 开源机甲题材回合制 Roguelike 角色扮演游戏《GearHead》续作（Apache-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [OpenNotrium](https://github.com/verhoevenv/OpenNotrium) | 开源俯视角科幻荒岛生存动作 RPG《Notrium》延续版本（GPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Last Colony](https://github.com/adityaravishankar/last-colony) | 使用纯 HTML5 Canvas 与 JavaScript 打造的开源网页即时战略游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
 | [Scenario](https://www.scenario.com/) | 用定制风格模型与批量生成，构建一致的游戏美术流程。 | 工具与平台 | 美术资产 / 场景 |
 | [Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | 绘制像素精灵，逐帧制作角色动作。 | 工具与平台 | 美术资产 |
 | [LDtk](https://ldtk.io/) | 用自动铺砖规则搭建图块关卡，并为实体设置带类型的属性。 | 工具与平台 | 美术资产 / 场景 |
@@ -1386,6 +1792,426 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 根据角色描述、朝向、动作与地形条件生成像素资产，包括四向、八向角色，以及侧视或俯视瓦片集。它是商业资产服务；MCP 连接资产工具与编程代理，游戏规则、碰撞和资产导入仍需项目流程实现。
 
 标签: `Pixel art` · `Sprite` · `Tileset` · `MCP` · `Commercial service`. 资料审阅日期: 2026-10-18. 延伸阅读: [文档](https://www.pixellab.ai/docs)
+
+**[Cavern](https://github.com/challacade/cavern)**
+
+包含紧凑的探索关卡、动作机制与清爽的开源项目结构。
+
+标签: `lua` · `love2d` · `2d` · `adventure` · `mit` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/challacade/cavern). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Dungeon Crawl Stone Soup](https://github.com/crawl/crawl)**
+
+拥有数十种职业与神明信仰体系，强调公平透明的策略深度。
+
+标签: `cpp` · `lua` · `roguelike` · `tactics` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/crawl/crawl). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[A Dark Room](https://github.com/doublespeakgames/adarkroom)**
+
+从点燃小屋火堆起步，逐步展开村庄经营、荒野探索与引人深思的叙事。
+
+标签: `javascript` · `html5` · `text-adventure` · `minimalist` · `mpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/doublespeakgames/adarkroom). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[The Powder Toy](https://github.com/The-Powder-Toy/The-Powder-Toy)**
+
+支持玩家自由搭建电路、爆破装置与生态循环并在线分享作品。
+
+标签: `cpp` · `sdl` · `lua` · `physics` · `sandbox` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/The-Powder-Toy/The-Powder-Toy). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Bitburner](https://github.com/bitburner-official/bitburner-src)**
+
+玩家通过编写真实 JavaScript 脚本自动化黑客入侵、股票交易与帮派管理。
+
+标签: `typescript` · `programming-game` · `incremental` · `rpg` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/bitburner-official/bitburner-src). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[TripleA](https://github.com/triplea-game/triplea)**
+
+内置丰富地图与规则变体，支持单人对抗 AI 及全球异步多人对局。
+
+标签: `java` · `strategy` · `board-game` · `multiplayer` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/triplea-game/triplea). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[C-Dogs SDL](https://github.com/cxong/cdogs-sdl)**
+
+保留复古像素手感，并加入现代分辨率支持与内置任务编辑器。
+
+标签: `c` · `sdl2` · `2d` · `shooter` · `co-op` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/cxong/cdogs-sdl). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[FreeCol](https://github.com/FreeCol/freecol)**
+
+玩家经营新大陆定居点、发展贸易、周旋外交并最终争取独立。
+
+标签: `java` · `strategy` · `turn-based` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/FreeCol/freecol). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Stendhal](https://github.com/arianne/stendhal)**
+
+采用 2D 像素世界与丰富的任务线、社交公会和持续扩充的地图内容。
+
+标签: `java` · `javascript` · `mmorpg` · `adventure` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/arianne/stendhal). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[LinCity-NG](https://github.com/lincity-ng/lincity-ng)**
+
+提供等距视角界面与能源、水资源、交通、环保等多维模拟指标。
+
+标签: `cpp` · `city-builder` · `simulation` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/lincity-ng/lincity-ng). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Hedgewars](https://github.com/hedgewars/hw)**
+
+刺猬小队搭配丰富的创意武器与物理抛物线机制，娱乐性极强。
+
+标签: `cpp` · `pascal` · `2d` · `artillery` · `multiplayer` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/hedgewars/hw). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[OpenClonk](https://github.com/openclonk/openclonk)**
+
+玩家操控敏捷的 Clonk 角色在可破坏地下世界中采集矿产与决斗。
+
+标签: `cpp` · `2d` · `multiplayer` · `sandbox` · `isc` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/openclonk/openclonk). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Wyrmsun](https://github.com/andrettin/wyrmsun)**
+
+引入英雄特质、王朝更迭、地下洞穴地图与详实的百科背景。
+
+标签: `cpp` · `strategy` · `historical` · `modding` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/andrettin/wyrmsun). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Pingus](https://github.com/PIngus/pingus)**
+
+受《旅鼠》启发，玩家为行进中的企鹅分配挖掘、搭建等技能以抵达终点。
+
+标签: `cpp` · `sdl3` · `2d` · `puzzle` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/PIngus/pingus). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Enigma](https://github.com/enigma-game/enigma)**
+
+利用惯性、磁力与机关互动寻找并配对相同颜色的石块。
+
+标签: `cpp` · `puzzle` · `physics` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/enigma-game/enigma). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Frozen Bubble (Android)](https://github.com/videogameboy76/frozenbubbleandroid)**
+
+提供离线单人关卡挑战、物理瞄准与清爽的移动端触控体验。
+
+标签: `java` · `android` · `puzzle` · `arcade` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/videogameboy76/frozenbubbleandroid). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[FreeOrion](https://github.com/freeorion/freeorion)**
+
+涵盖星系探索、星球殖民、科技树研发、飞船设计与外交博弈。
+
+标签: `cpp` · `python` · `4x` · `space` · `strategy` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/freeorion/freeorion). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[HyperRogue](https://github.com/zenorogue/hyperrogue)**
+
+在奇特的双曲平面空间中结合解谜式战术走位与数十种生态区域。
+
+标签: `cpp` · `sdl` · `roguelike` · `non-euclidean` · `geometry` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/zenorogue/hyperrogue). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Pixel Dungeon](https://github.com/watabou/pixel-dungeon)**
+
+启发了众多活跃分支作品，包含完整的回合制地牢探索与装备系统。
+
+标签: `java` · `libgdx` · `roguelike` · `pixel-art` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/watabou/pixel-dungeon). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[StepMania](https://github.com/stepmania/stepmania)**
+
+长期支撑庞大的社区谱面、主题皮肤与外设跳舞毯生态。
+
+标签: `cpp` · `lua` · `rhythm` · `arcade` · `mit` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/stepmania/stepmania). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Athena Crisis](https://github.com/nkzw-tech/athena-crisis)**
+
+支持多平台在线对战、战役编辑器与精致的像素战场表现。
+
+标签: `typescript` · `tactical-strategy` · `turn-based` · `open-core` · `mit` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/nkzw-tech/athena-crisis). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Freeciv](https://github.com/freeciv/freeciv)**
+
+提供丰富的规则集定制、单人 AI 对局与全球在线多人匹配。
+
+标签: `c` · `strategy` · `4x` · `turn-based` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/freeciv/freeciv). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Cataclysm: Bright Nights](https://github.com/cataclysmbn/Cataclysm-BN)**
+
+在保留高自由度末日探索的同时精简冗余微操并强化爽快体验。
+
+标签: `cpp` · `roguelike` · `survival` · `sci-fi` · `cc-by-sa-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/cataclysmbn/Cataclysm-BN). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[OpenHV](https://github.com/OpenHV/OpenHV)**
+
+拥有独立原创美术与阵营设计，支持现代多人联机与地图编辑。
+
+标签: `csharp` · `openra` · `rts` · `pixel-art` · `sci-fi` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/OpenHV/OpenHV). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Performous](https://github.com/performous/performous)**
+
+兼容多种常见音游谱面与麦克风音高检测，适合聚会多人同乐。
+
+标签: `cpp` · `rhythm` · `karaoke` · `music` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/performous/performous). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Dust Racing 2D](https://github.com/juzzlin/DustRacing2D)**
+
+内置赛道编辑器，支持本地多人分屏与多种物理摩擦地形。
+
+标签: `cpp` · `qt` · `opengl` · `racing` · `level-editor` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/juzzlin/DustRacing2D). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[ITGmania](https://github.com/itgmania/itgmania)**
+
+强化判定精准度、成绩统计与现代竞赛主题支持。
+
+标签: `cpp` · `lua` · `rhythm` · `dance-game` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/itgmania/itgmania). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Blobby Volley 2](https://github.com/danielknobe/blobbyvolley2)**
+
+以极简双键物理击球带来轻松有趣的竞技体验。
+
+标签: `cpp` · `sdl2` · `arcade` · `multiplayer` · `sports` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/danielknobe/blobbyvolley2). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Astro Loop](https://github.com/PubDeer/astro-loop)**
+
+融合随机升级、波次敌袭与适合移动端的直观操控。
+
+标签: `android` · `roguelike` · `shooter` · `f-droid` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/PubDeer/astro-loop). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Simutrans](https://github.com/simutrans/simutrans)**
+
+支持公路、铁路、水运与航空多式联运规划及经济供应链模拟。
+
+标签: `cpp` · `simulation` · `tycoon` · `transport` · `artistic-1.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/simutrans/simutrans). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Dead Ascend](https://github.com/larpon/DeadAscend)**
+
+具备原创插画氛围、物品组合谜题与跨平台桌面/移动支持。
+
+标签: `qml` · `javascript` · `adventure` · `puzzle` · `mit` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/larpon/DeadAscend). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[OpenSoldat (Soldat 1.8 Remastered)](https://github.com/soldat/soldat)**
+
+以喷气背包机动、物理手雷与快节奏竞技对战闻名。
+
+标签: `pascal` · `sdl2` · `2d` · `multiplayer` · `shooter` · `mit` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/soldat/soldat). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[LBreakoutHD](https://github.com/midzer/lbreakouthd)**
+
+保留经典关卡与丰富道具机制，兼容桌面与网页即时游玩。
+
+标签: `c` · `wasm` · `arcade` · `breakout` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/midzer/lbreakouthd). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[SnappyFrog](https://github.com/pierotofy/snappyfrog)**
+
+适配桌面、Android、iOS 与电视端，呈现轻松明快的像素跳跃体验。
+
+标签: `java` · `libgdx` · `arcade` · `8-bit` · `apache-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/pierotofy/snappyfrog). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[2048](https://github.com/gabrielecirulli/2048)**
+
+规则极简却极具上瘾性，是现代休闲网页益智游戏的代表作。
+
+标签: `javascript` · `html5` · `puzzle` · `browser-game` · `mit` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/gabrielecirulli/2048). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Hextris](https://github.com/Hextris/hextris)**
+
+结合下落方块与六边几何匹配，适合碎片时间挑战高分。
+
+标签: `javascript` · `html5` · `puzzle` · `browser-game` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Hextris/hextris). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[UltraStar Deluxe](https://github.com/UltraStar-Deluxe/USDX)**
+
+内置实时音高评分、歌曲编辑器与活跃的社区曲库格式支持。
+
+标签: `pascal` · `rhythm` · `karaoke` · `music` · `party-game` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/UltraStar-Deluxe/USDX). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[WarMUX](https://github.com/yeKcim/warmux)**
+
+支持多平台本地与联机对战，提供丰富地形与创意武器。
+
+标签: `cpp` · `sdl` · `2d` · `artillery` · `turn-based` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/yeKcim/warmux). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Kobo Deluxe](https://github.com/olofson/kobodeluxe)**
+
+保留紧凑的高速太空要塞爆破体验并改进音效与画面表现。
+
+标签: `c` · `cpp` · `sdl` · `arcade` · `shmup` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/olofson/kobodeluxe). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Rocks'n'Diamonds](https://github.com/ArtsoftEntertainment/rocksndiamonds)**
+
+内置丰富关卡集与强大的自定义地图及规则编辑器。
+
+标签: `c` · `sdl` · `emscripten` · `puzzle` · `arcade` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/ArtsoftEntertainment/rocksndiamonds). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Tales of Maj'Eyal (T-Engine4)](https://github.com/pakoito/ToME---t-engine4)**
+
+提供深度的职业技能协同、无消耗资源冷却战斗与活跃模组生态。
+
+标签: `c` · `lua` · `roguelike` · `rpg` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/pakoito/ToME---t-engine4). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Chromium B.S.U. (Web/WASM)](https://github.com/midzer/chromium-bsu)**
+
+以极高弹幕密度、强力自爆机制与直观操作著称。
+
+标签: `cpp` · `wasm` · `arcade` · `shmup` · `artistic-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/midzer/chromium-bsu). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
 
 **[Lichess (lila)](https://github.com/lichess-org/lila)**
 
@@ -3007,6 +3833,786 @@ Space Station 13 历史最悠久且最具特色的社区分支之一，在 GitHu
 - **源码 · 完整源码:** [源码](https://github.com/GunshipPenguin/open_flood). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
 - **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
 
+**[Legend of Lua](https://github.com/challacade/legend-of-lua)**
+
+结构清晰易读，适合作为独立 2D 冒险游戏开发与学习范例。
+
+标签: `action-adventure` · `love2d` · `lua` · `web` · `2d` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/challacade/legend-of-lua). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[DynaDungeons](https://github.com/akien-mga/dynadungeons)**
+
+支持本地多人对战与多种地图道具，也是早期 Godot 完整示例之一。
+
+标签: `action` · `arcade` · `multiplayer` · `godot` · `gdscript` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/akien-mga/dynadungeons). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Towns](https://github.com/supermalparit/Towns)**
+
+社区维护开源版本，玩家建设地表村镇吸引英雄深入地底探索。
+
+标签: `city-builder` · `rpg` · `colony-sim` · `steam` · `indie` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/supermalparit/Towns). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Dolphin Island 2](https://github.com/janmarcano/Dolphin-Island-2)**
+
+主打轻快探索与海岛主题关卡，代码简洁便于二次创作。
+
+标签: `platformer` · `pixel-art` · `godot` · `indie` · `2d` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/janmarcano/Dolphin-Island-2). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Frozen Bubble](https://github.com/kthakore/frozen-bubble)**
+
+以企鹅发射彩色冰球与欢快音效成为 Linux 桌面代表作之一。
+
+标签: `arcade` · `puzzle` · `multiplayer` · `classic` · `linux` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/kthakore/frozen-bubble). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Bintris](https://github.com/Lallassu/bintris)**
+
+适合喜爱逻辑推理与经典下落式消除的玩家。
+
+标签: `puzzle` · `arcade` · `go` · `opengl` · `android` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Lallassu/bintris). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Madness Interactive Reloaded](https://github.com/studio-minus/madness-interactive-reloaded)**
+
+提供流畅的慢动作枪战、物理交互、布娃娃系统与模组支持。
+
+标签: `shooter` · `action` · `moddable` · `csharp` · `2d` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/studio-minus/madness-interactive-reloaded). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[1255 Burgomaster](https://github.com/Areso/1255-burgomaster)**
+
+玩家扮演市长平衡财政、民意、贸易与防御，抵御外敌与灾害。
+
+标签: `city-builder` · `idle` · `browser` · `strategy` · `medieval` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Areso/1255-burgomaster). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Ending](https://github.com/st33d/Ending)**
+
+将每一步移动化为精准的棋盘推演，兼具短局爽感与策略深度。
+
+标签: `puzzle` · `roguelike` · `turn-based` · `minimalist` · `2d` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/st33d/Ending). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Mountaincore](https://github.com/rossturner/mountaincore)**
+
+聚焦地形开凿、工匠生产链、防御布局与市民需求管理。
+
+标签: `colony-sim` · `management` · `java` · `libgdx` · `steam` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/rossturner/mountaincore). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[SDL Sopwith](https://github.com/fragglet/sdl-sopwith)**
+
+完整保留 1980 年代原版快节奏投弹与格斗空战手感。
+
+标签: `arcade` · `shooter` · `classic` · `sdl` · `c` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/fragglet/sdl-sopwith). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Shadow of the Wyrm](https://github.com/prolog/shadow-of-the-wyrm)**
+
+采用经典的 ASCII/图块探索模式，强调深度角色养成与探索发现。
+
+标签: `roguelike` · `rpg` · `cpp` · `lua` · `terminal` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/prolog/shadow-of-the-wyrm). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[l'Abbaye des Morts](https://github.com/nevat/abbayedesmorts-gpl)**
+
+以宗教历史逃亡为背景，提供精准跳跃与经典像素配乐。
+
+标签: `platformer` · `retro` · `pixel-art` · `c` · `sdl2` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/nevat/abbayedesmorts-gpl). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Mr. Snuggles Dungeon Adventure](https://github.com/unklnik/mr_snuggles_dungeon_adventure)**
+
+以紧凑的关卡节奏和友好的上手难度带来复古冒险乐趣。
+
+标签: `roguelite` · `action` · `go` · `raylib` · `steam` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/unklnik/mr_snuggles_dungeon_adventure). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Planet Blupi](https://github.com/blupi-games/planetblupi)**
+
+控制小黄人 Blupi 伐木、采矿、修建房屋并破解数十个趣味关卡。
+
+标签: `strategy` · `puzzle` · `isometric` · `classic` · `cpp` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/blupi-games/planetblupi). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Steam Sky](https://github.com/thindil/steamsky)**
+
+使用 Ada 编写，驾驶定制飞艇穿梭浮空群岛并管理船员士气。
+
+标签: `roguelike` · `steampunk` · `nim` · `sdl2` · `survival` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/thindil/steamsky). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[TECHMANIA](https://github.com/techmania-team/techmania)**
+
+支持丰富自定义谱面、音效与主题皮肤，社区活跃度高。
+
+标签: `rhythm` · `music` · `unity` · `csharp` · `editor` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/techmania-team/techmania). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[City of the Damned](https://github.com/gwathlobal/CotD)**
+
+在被丧尸与恶魔侵蚀的城市中搜索物资并艰难求生。
+
+标签: `roguelike` · `turn-based` · `common-lisp` · `ascii` · `sdl2` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/gwathlobal/CotD). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Bitty Knight](https://github.com/unklnik/bitty_knight)**
+
+以短小精悍的骑士冒险关卡展示经典复古动作手感。
+
+标签: `action` · `arcade` · `go` · `raylib` · `steam` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/unklnik/bitty_knight). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Half-Earth Socialism](https://github.com/frnsys/half_earth)**
+
+玩家统筹能源、农业与生态保护决策，在百年尺度上应对气候危机。
+
+标签: `strategy` · `simulation` · `web` · `climate` · `indie` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/frnsys/half_earth). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[.Forty-Five](https://github.com/blueUserRed/forty-five)**
+
+将弹巢旋转装填机制巧妙融入回合制策略对战。
+
+标签: `deckbuilder` · `roguelite` · `kotlin` · `libgdx` · `steam` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/blueUserRed/forty-five). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Curvytron](https://github.com/Curvytron/curvytron)**
+
+玩法致敬《Achtung, die Kurve!》，节奏紧凑且派对互动性强。
+
+标签: `multiplayer` · `browser` · `arcade` · `html5` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Curvytron/curvytron). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Death and Taxes](https://github.com/oakwarrior/DeathAndTaxes)**
+
+融合手绘美术、道德抉择与多结局分支故事线。
+
+标签: `narrative` · `simulation` · `unity` · `steam` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/oakwarrior/DeathAndTaxes). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Stealth Roguelike (kiedtl)](https://github.com/kiedtl/roguelike)**
+
+在 ASCII 网格地牢中利用光线、地形与沉默策略突破敌人封锁。
+
+标签: `roguelike` · `stealth` · `terminal` · `ascii` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/kiedtl/roguelike). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Gooboo](https://github.com/Tendsty/gooboo)**
+
+通过 Vue 构建，拥有长期推进的养成曲线与模块化玩法子系统。
+
+标签: `idle` · `incremental` · `browser` · `strategy` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Tendsty/gooboo). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Shmup (Phaser)](https://github.com/Chmood/shmup)**
+
+代码简洁清晰，展示了浏览器端 2D 射击的敌机波次与碰撞系统。
+
+标签: `shmup` · `roguelike` · `phaser` · `browser` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Chmood/shmup). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Bitfighter](https://github.com/bitfighter/bitfighter)**
+
+包含夺旗、足球、护航等丰富模式以及内置关卡编辑器与机器人脚本。
+
+标签: `shooter` · `multiplayer` · `space` · `sdl2` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/bitfighter/bitfighter). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Stuntcat](https://github.com/pygame/stuntcat)**
+
+玩家操控踩在独轮车上的猫咪平衡抛接道具并躲避台下干扰。
+
+标签: `arcade` · `pygame` · `python` · `community` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/pygame/stuntcat). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Children of Ur](https://github.com/ChildrenOfUr/coUclient)**
+
+保留奇特的手绘美术风格、收集制造玩法与轻松友善的社区氛围。
+
+标签: `mmorpg` · `social` · `browser` · `dart` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/ChildrenOfUr/coUclient). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[CivClicker](https://github.com/deathraygames/civ-clicker)**
+
+通过轻量网页界面演绎人口分工、宗教、军事与奇观建设。
+
+标签: `incremental` · `idle` · `civilization` · `browser` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/deathraygames/civ-clicker). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Azimuth](https://github.com/mdsteele/azimuth)**
+
+使用 C++ 与 OpenGL 构建，拥有复古矢量美术与大气配乐。
+
+标签: `metroidvania` · `action` · `vector` · `sdl2` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/mdsteele/azimuth). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Enchanted Fortress](https://github.com/subchannel13/EnchantedFortress)**
+
+玩家布置防御建筑与兵力抵御多波次魔物围攻。
+
+标签: `strategy` · `android` · `f-droid` · `java` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/subchannel13/EnchantedFortress). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Maelstrom](https://github.com/libsdl-org/Maelstrom)**
+
+完整传承街机时代高速旋转射击手感与复古音效。
+
+标签: `arcade` · `shooter` · `sdl` · `steam` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/libsdl-org/Maelstrom). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Shark Game](https://github.com/Cirrial/SharkGame)**
+
+从一只鲨鱼出发逐步建立涵盖多物种与跨维度海洋的繁荣文明。
+
+标签: `idle` · `incremental` · `browser` · `html5` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Cirrial/SharkGame). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Epicinium](https://github.com/abunchofhacks/Epicinium)**
+
+支持多人异步对局，每场战斗留下的污染与废墟都会持久改变地图。
+
+标签: `strategy` · `turn-based` · `multiplayer` · `steam` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/abunchofhacks/Epicinium). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Savage Wheels](https://github.com/kenamick/savagewheels)**
+
+支持本地多人分屏对抗，带来轻松爽快的街机撞车竞技。
+
+标签: `racing` · `arcade` · `demolition` · `multiplayer` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/kenamick/savagewheels). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Ardentryst](https://github.com/ardentryst/ardentryst)**
+
+使用 Python/Pygame 编写，融合平台探索与剧情章节推进。
+
+标签: `rpg` · `platformer` · `pygame` · `python` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/ardentryst/ardentryst). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Li-Ri](https://github.com/petitlapin/Li-Ri)**
+
+类似火车版贪吃蛇，适合全年龄段玩家轻松游玩。
+
+标签: `arcade` · `casual` · `family` · `cross-platform` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/petitlapin/Li-Ri). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Hurrican](https://github.com/NebuPookins/hurrican)**
+
+提供华丽弹幕、多武器切换与流畅的高帧率复古动作体验。
+
+标签: `platformer` · `run-and-gun` · `action` · `sdl` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/NebuPookins/hurrican). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Deer Portal](https://github.com/deerportal/deerportal)**
+
+支持本地多人对战，美术风格受自然生态与几何插画启发。
+
+标签: `board-game` · `card-game` · `strategy` · `sfml` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/deerportal/deerportal). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Argentum Online Web](https://github.com/dcatanzaro/argentumonlineweb-servidor)**
+
+将传统 2D 在线角色扮演游戏带入现代浏览器架构。
+
+标签: `mmorpg` · `rpg` · `browser` · `server` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/dcatanzaro/argentumonlineweb-servidor). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Liquid War 5](https://github.com/ufoot/liquidwar5)**
+
+采用独创的流体寻路算法，带来前所未有的大规模群体竞技手感。
+
+标签: `strategy` · `arcade` · `multiplayer` · `original` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/ufoot/liquidwar5). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Isleward](https://github.com/hayate891/isleward)**
+
+主打可扩展插件系统、像素网格实时组队刷宝与轻量社区互动。
+
+标签: `roguelike` · `mmo` · `browser` · `javascript` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/hayate891/isleward). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Me and My Shadow](https://github.com/acmepjz/meandmyshadow)**
+
+内置丰富关卡包与编辑器，是时间克隆解谜机制的代表作。
+
+标签: `puzzle` · `platformer` · `level-editor` · `sdl2` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/acmepjz/meandmyshadow). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Zanthor](https://github.com/pygame/zanthor)**
+
+由 Pygame 社区成员打造，主打物理摧毁与幽默复古风格。
+
+标签: `action` · `pygame` · `python` · `pyweek` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/pygame/zanthor). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[PlanetCon](https://github.com/dftec-es/planetcon)**
+
+通过简洁操作体验多星系兵力分配与扩地对抗节奏。
+
+标签: `strategy` · `turn-based` · `android` · `space` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/dftec-es/planetcon). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Peg-E](https://github.com/gottcode/peg-e)**
+
+基于 Qt 打造，自动生成可解棋盘关卡并记录历史步数。
+
+标签: `puzzle` · `qt` · `desktop` · `casual` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/gottcode/peg-e). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Spectral Horn](https://github.com/js13kGames/spectral-horn)**
+
+在严苛体积限制下实现完整可玩的浏览器端视觉与交互设计。
+
+标签: `js13k-2026` · `winner` · `puzzle` · `physics` · `optics` · `mit` · `open-source`. 资料审阅日期: 2026-12-21. 延伸阅读: [Play / Entry page](https://js13kgames.com/2026/games/spectral-horn)
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/js13kGames/spectral-horn). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Catculus](https://github.com/anttihaavikko/catculus)**
+
+以趣味猫咪与数学计算为主题，展示轻巧创意的纯前端实现。
+
+标签: `js13k-2025` · `winner` · `puzzle` · `mit` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/anttihaavikko/catculus). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Bevy Jam 5 Bullet Heaven](https://github.com/robertdodd/bevy_jam_5)**
+
+基于 Rust 与 Bevy ECS 架构构建，展现流畅的大规模敌潮与升级反馈。
+
+标签: `bevy` · `rust` · `bevy-jam-5` · `bullet-heaven` · `mit` · `apache-2` · `cc0` · `open-source`. 资料审阅日期: 2026-12-21. 延伸阅读: [Play / Entry page](https://robertdodd.itch.io/bevy-jam-5-reverse-bullet-hell)
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/robertdodd/bevy_jam_5). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[GGJ2026 (Cynichill)](https://github.com/Cynichill/GGJ2026)**
+
+完整保留 48 小时极限开发原型源码，适合研究快节奏玩法迭代。
+
+标签: `ggj-2026` · `global-game-jam` · `mit` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Cynichill/GGJ2026). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[The Stopbuck (GMTK 2025)](https://github.com/elliotfontaine/gmtk-2025-submission)**
+
+围绕赛事主题打造紧凑有趣的创意机制与完整可玩流程。
+
+标签: `gmtk-2025` · `gamejam` · `mit` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/elliotfontaine/gmtk-2025-submission). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[LD57-Game (HugoEnzo)](https://github.com/HugoEnzo/LD57-Game)**
+
+以限时 Game Jam 形态呈现清晰的玩法循环与可复用工程结构。
+
+标签: `ludum-dare` · `ld57` · `mit` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/HugoEnzo/LD57-Game). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Algorithm Tower](https://github.com/Obidoe/GameOff2025)**
+
+将算法逻辑元素融入攀塔与防御决策体验。
+
+标签: `game-off-2025` · `python` · `pygame-ce` · `gpl-3` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Obidoe/GameOff2025). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Godot Wild Jam 26: Bloodbath (leovct/games)](https://github.com/leovct/games)**
+
+呈现爽快的短局战斗节奏与清晰的 Godot 场景组织方式。
+
+标签: `godot` · `godot-wild-jam` · `mit` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/leovct/games). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Quiet Grid](https://github.com/lendl/quiet-grid)**
+
+专注纯粹的规则推演与舒缓无压力的益智游玩体验。
+
+标签: `puzzle` · `kotlin` · `compose-multiplatform` · `offline` · `gpl-3` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/lendl/quiet-grid). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Solaris](https://github.com/solaris-games/solaris)**
+
+受《Neptune's Pride》启发，主打长周期外交结盟、星系经济与舰队调度。
+
+标签: `strategy` · `space` · `multiplayer` · `steam` · `gpl-3` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/solaris-games/solaris). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Fields of Everplast](https://github.com/WraithWinterly/Fields-of-Everplast)**
+
+拥有清晰的项目结构与可扩展的游戏玩法系统。
+
+标签: `platformer` · `godot` · `speedrun` · `steam` · `mit` · `cc0` · `open-source`. 资料审阅日期: 2026-12-21. 延伸阅读: [Website / Store / Demo](https://store.steampowered.com/app/1896630/Everplast/)
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/WraithWinterly/Fields-of-Everplast). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Rider From Outer Space](https://github.com/juan-burtet/RiderFromOuterSpace)**
+
+呈现经典的科幻街机手感与明快的关卡节奏。
+
+标签: `run-and-gun` · `action` · `godot` · `gpl-3` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/juan-burtet/RiderFromOuterSpace). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Tiny Crate](https://github.com/HarmonyHoney/tiny_crate)**
+
+玩家举起、抛掷并堆叠木箱跨越紧绷的关卡障碍，画面清新、手感扎实。
+
+标签: `godot` · `puzzle` · `platformer` · `unlicense` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/HarmonyHoney/tiny_crate). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[SNKRX](https://github.com/a327ex/SNKRX)**
+
+使用 Lua 与 LÖVE2D 开发，通过英雄职业羁绊与走位躲避应对不断升级的敌潮。
+
+标签: `lua` · `love2d` · `roguelite` · `arcade` · `shooter` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/a327ex/SNKRX). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Angband](https://github.com/angband/angband)**
+
+受托尔金奇幻设定启发，拥有随机生成的深层地牢、职业种族搭配与高重玩价值。
+
+标签: `c` · `roguelike` · `dungeon-crawler` · `procedural` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/angband/angband). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Zemeroth](https://github.com/ozkriff/zemeroth)**
+
+强调紧凑的小队战术、地形互动与清爽直观的视觉反馈。
+
+标签: `rust` · `2d` · `tactics` · `turn-based` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/ozkriff/zemeroth). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Evolve Idle](https://github.com/pmotschmann/Evolve)**
+
+从单细胞生命演进到星际帝国，包含多物种特性、科技树与转生机制。
+
+标签: `javascript` · `incremental` · `idle` · `browser-game` · `strategy` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/pmotschmann/Evolve). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Suroi](https://github.com/HasangerGames/suroi)**
+
+致敬 Surviv.io，支持快速匹配、随机地形掩体与丰富的枪械道具组合。
+
+标签: `typescript` · `pixijs` · `battle-royale` · `multiplayer` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/HasangerGames/suroi). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Roboden](https://github.com/quasilyte/roboden-game)**
+
+玩家通过间接指令调控无人机殖民地采集、防御与进化，兼具策略性与轻快节奏。
+
+标签: `go` · `ebitengine` · `rts` · `strategy` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/quasilyte/roboden-game). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Endgame: Singularity](https://github.com/singularity/singularity)**
+
+聚焦算力基地分配、科技研发与隐蔽度风险管理。
+
+标签: `python` · `strategy` · `simulation` · `ai` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/singularity/singularity). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Space Company](https://github.com/sparticle999/SpaceCompany)**
+
+玩家从地球资源采集一路发展到戴森球工程与星系扩张。
+
+标签: `incremental` · `idle` · `space` · `browser` · `javascript` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/sparticle999/SpaceCompany). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Burning Knight](https://github.com/egordorichev/BurningKnight)**
+
+主打“诅咒越多奖励越丰厚”的贪婪风险回报机制与随机道具协同。
+
+标签: `csharp` · `2d` · `roguelike` · `action` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/egordorichev/BurningKnight). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[AAAAXY](https://github.com/divVerent/aaaaxy)**
+
+使用 Go 与 Ebitengine 开发，通过错位传送与重力翻转构建精妙地图。
+
+标签: `go` · `2d` · `puzzle` · `platformer` · `non-euclidean` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/divVerent/aaaaxy). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[X-Moto](https://github.com/xmoto/xmoto)**
+
+强调重心平衡与微操技巧，拥有庞大的社区自制高难赛道库。
+
+标签: `cpp` · `physics` · `platformer` · `racing` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/xmoto/xmoto). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[A Key(s) Path](https://github.com/geegaz/A-Key-s-Path)**
+
+关卡结构紧凑递进，适合体验纯正的机制型解谜设计。
+
+标签: `puzzle` · `platformer` · `gmtk` · `jam-winner` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/geegaz/A-Key-s-Path). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Canabalt (HaxeFlixel)](https://github.com/ninjamuffin99/canabalt-hf)**
+
+以极简黑白灰末日天际线与动感节奏展现横版无尽跑酷魅力。
+
+标签: `runner` · `arcade` · `platformer` · `haxe` · `haxeflixel` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/ninjamuffin99/canabalt-hf). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Word War vi](https://github.com/smcameron/wordwarvi)**
+
+幽默融入“Vim 对战 Emacs”文化梗，并采用手绘矢量线条美学。
+
+标签: `c` · `linux` · `shmup` · `arcade` · `retro` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/smcameron/wordwarvi). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[osu!](https://github.com/ppy/osu)**
+
+基于 C# 与 osu!framework 构建，支持多种音游模式、活跃谱面社区与自定义皮肤。
+
+标签: `csharp` · `rhythm` · `audio` · `multiplayer` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/ppy/osu). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[GearHead Caramel](https://github.com/jwvhewitt/gearhead-caramel)**
+
+融合机甲武装定制、随机任务剧情与复古战术格斗体验。
+
+标签: `open-source` · `game`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/jwvhewitt/gearhead-caramel). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[OpenNotrium](https://github.com/verhoevenv/OpenNotrium)**
+
+支持多外星种族开局、道具合成、温湿度生存与昼夜异星威胁。
+
+标签: `open-source` · `game`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/verhoevenv/OpenNotrium). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Last Colony](https://github.com/adityaravishankar/last-colony)**
+
+展示零插件浏览器端 RTS 单位寻路、战争迷雾、资源采集与战役脚本。
+
+标签: `open-source` · `game`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/adityaravishankar/last-colony). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
 **[Scenario](https://www.scenario.com/)**
 
 提供托管的图像、视频、3D、音频生成、自定义模型训练、REST API 及官方 beta MCP 接口。提交前检查每个模型的 schema；MCP model_run 可能返回未完成任务而非资产，文档中的 job_cancel 不能取消 model_run 或 workflow_run 创建的任务。公开集成示例不包含完整托管服务或完整游戏。
@@ -3316,6 +4922,41 @@ Krita 5.3 手册从空画布和角色草稿开始。调整关键帧间隔，把�
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
 | [TRELLIS](https://github.com/microsoft/TRELLIS) · 2024 | 通过结构化潜在表示，生成网格、高斯和辐射场等 3D 输出。 | 工具与平台 | 美术资产 |
 | [TripoSR](https://github.com/VAST-AI-Research/TripoSR) · 2024 | 从单张图像快速重建 3D 物体，适合资产原型制作。 | 工具与平台 | 美术资产 |
+| [Rigs of Rods](https://github.com/RigsOfRods/rigs-of-rods) · 2026 | 基于 C++ 的开源软体物理载具沙盒模拟器，支持多人联机与 AngelScript 模组（GPL-3.0+）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Xonotic](https://github.com/xonotic/xonotic) · 2026 | 快节奏开源 3D 竞技场第一人称射击游戏，主打流畅身法与多样武器（GPLv3+）。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 运行时 AI / 发布 |
+| [AssaultCube](https://github.com/assaultcube/ac) · 2026 | 超轻量级（约 50MB）开源多人 3D FPS，内置实时地图编辑器（zlib-like）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Terasology](https://github.com/movingblocks/terasology) · 2026 | 基于 Java 与 OpenGL 3.3 的模块化开源体素世界沙盒游戏（Apache-2.0 / CC-BY-4.0）。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 运行时 AI / 世界模型 |
+| [0 A.D.](https://github.com/0ad/0ad) · 2026 | 知名的开源古代战争 3D 即时战略游戏《公元零年》（MIT 镜像）。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 运行时 AI / 发布 |
+| [Colobot: Gold Edition](https://github.com/colobot/colobot) · 2026 | 融合机器人编程与太空殖民经营的开源 3D 教育向即时战略游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Stunt Rally 2](https://github.com/stuntrally/stuntrally) · 2026 | 基于 VDrift 与 OGRE 的 3D 拉力与特技竞速游戏，含 202 条赛道与 37 种场景（GPL-3.0）。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 运行时 AI / 发布 |
+| [OpenDungeons](https://github.com/OpenDungeons/OpenDungeons) · 2026 | 基于 C++ 与 OGRE 的开源 3D 地下城管理即时战略游戏（GPL-3.0 / CC-BY-SA-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI |
+| [VDrift](https://github.com/VDrift/vdrift) · 2026 | 使用 C++ 构建的跨平台开源 3D 驾驶与漂移赛车模拟器（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Stunt Rally 3](https://github.com/stuntrally/stuntrally3) · 2026 | 基于 Ogre-Next 3.0 与 Vulkan 的现代科幻 3D 拉力特技竞速游戏，含 232 条赛道（GPL-3.0）。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 运行时 AI / 发布 |
+| [Armagetron Advanced (Retrocycles)](https://github.com/ArmagetronAd/armagetronad) · 2026 | 经典 3D 多人光轮摩托竞技场竞速游戏，亦在 Steam 以 Retrocycles 发行（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Lugaru HD](https://github.com/WolfireGames/lugaru) · 2026 | Wolfire Games 官方开源的 3D 第三人称武术动作冒险游戏（GPLv2+ / CC-BY-SA）。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 运行时 AI / 发布 |
+| [Speed Dreams](https://github.com/argos-research/speed-dreams) · 2026 | 具备拟真赛车物理与 AI 车手架构的开源 3D 赛车模拟器（GPL-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI |
+| [Overgrowth](https://github.com/WolfireGames/overgrowth) · 2026 | Wolfire Games 官方开源的 3D 武术动作游戏 C++ 源码仓库（Apache-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI |
+| [FlightGear](https://github.com/FlightGear/flightgear) · 2026 | 基于 C++ 的开源飞行模拟器，具备全球地形场景与拟真空气动力学（GPL-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 世界模型 |
+| [Trigger Rally Online Edition](https://github.com/CodeArtemis/TriggerRally) · 2026 | 基于浏览器端与 IndexedDB 本地存储的快节奏街机拉力赛车网页游戏（MIT）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Vega Strike](https://github.com/vegastrike/Vega-Strike-Engine-Source) · 2026 | 拥有动态宇宙的开源 3D 太空飞行、星际贸易与战斗模拟器（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 世界模型 |
+| [BZFlag](https://github.com/BZFlag-Dev/bzflag) · 2026 | 经典的跨平台 3D 多人坦克竞技对战游戏（LGPL-2.1/MPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [AstroMenace](https://github.com/viewizard/astromenace) · 2026 | 主打硬核弹幕与飞船武器升级的 3D 纵向卷轴太空射击游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Warfork (Qfusion Engine)](https://github.com/TeamForbiddenLLC/warfork-qfusion) · 2026 | 基于 Qfusion（id Tech 2 分支）驱动的快节奏 3D 竞技场 FPS（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Smokin' Guns](https://github.com/smokin-guns/SmokinGuns) · 2026 | 基于独立 ioquake3 引擎打造的西部题材多人第一人称射击游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Standard of Iron](https://github.com/djeada/Standard-of-Iron) · 2026 | 基于 C++20/Qt6/OpenGL 的第二次布匿战争阵型指挥即时战略游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI |
+| [HexGL](https://github.com/BKcore/HexGL) · 2026 | Thibaut Despoulain 打造的未来感 WebGL/HTML5 反重力竞速游戏（MIT）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Nanosaur (Source Port)](https://github.com/jorio/nanosaur) · 2026 | Pangea Software 经典 1998 年 3D 恐龙动作游戏的现代桌面开源移植版（CC-BY-NC-SA-4.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Cro-Mag Rally (Source Port)](https://github.com/jorio/CroMagRally) · 2026 | Pangea Software 史前题材 3D 卡丁车竞速游戏，支持 4 人分屏（CC-BY-NC-SA-4.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [UFO: Alien Invasion](https://github.com/ufoaiorg/ufoai) · 2026 | 开源战术回合制小队策略与全球防卫经营游戏《UFO: Alien Invasion》（GPL-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Nemesis](https://github.com/IceCreamYou/Nemesis) · 2026 | 基于 Three.js 与 HTML5/WebGL 打造的浏览器第一人称射击游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Nanosaur II: Hatchling (Source Port)](https://github.com/jorio/Nanosaur2) · 2026 | Pangea Software 3D 飞行恐龙动作游戏《Nanosaur II》的现代 SDL3 移植版（CC-BY-NC-SA-4.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Bugdom (Source Port)](https://github.com/jorio/bugdom) · 2026 | Pangea Software 1999 年经典 3D 冒险平台游戏《Bugdom》现代移植版（CC-BY-NC-SA-4.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Otto Matic (Source Port)](https://github.com/jorio/OttoMatic) · 2026 | Pangea Software 2001 年科幻 3D 动作平台游戏《Otto Matic》现代移植版（CC-BY-NC-SA-4.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [TORCS (The Open Racing Car Simulator)](https://github.com/jeremybennett/torcs) · 2026 | 广泛应用于 AI 驾驶研究的经典开源 3D 赛车模拟器《TORCS》（GPL）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Nexuiz Classic](https://github.com/smlinux/nexuiz) · 2026 | Xonotic 的历史前身，经典的开源 3D 竞技场第一人称射击游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Extreme Tux Racer](https://github.com/drodin/extremetuxracer) · 2026 | 以企鹅滑雪竞速为核心玩法的经典开源 3D 竞速游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [Angband 3D / YASD 3D](https://github.com/ThunderbearStudios/angband3d) · 2026 | 将 Angband、Sil 等九大经典 Roguelike 世界解耦呈现的 3D Web/PWA 前端（GPL-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI |
+| [Resseract](https://github.com/mbitsnbites/resseract) · 2026 | 基于 Tesseract 与 Cube 2 现代化重构的一击必杀及夺旗 3D 竞技场 FPS（Zlib）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI |
 | [Orbiter Space Flight Simulator](https://github.com/orbitersim/orbiter) · 2026 | 以牛顿力学为核心的太阳系硬核太空飞行模拟游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
 | [Bugdom 2](https://github.com/jorio/Bugdom2) · 2026 | Pangea Software 经典 3D 动作平台游戏《Bugdom 2》的现代 SDL3 跨平台移植版（CC-BY-NC-SA-4.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
 | [Pink Pony](https://github.com/ginkgo/pink-pony) · 2026 | 风格奇趣的 3D 光轮摩托竞速对战游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
@@ -3361,6 +5002,29 @@ Krita 5.3 手册从空画布和角色草稿开始。调整关键帧间隔，把�
 | [Aleph One (Marathon)](https://github.com/Aleph-One-Marathon/alephone) · 2026 | Bungie 经典科幻 FPS《Marathon》三部曲的官方开源延续引擎与发行版（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
 | [Skin Deep](https://github.com/blendogames/SkinDeep) · 2026 | Blendo Games 发售于 Steam 的第一人称沉浸式模拟潜行游戏开源仓库（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
 | [BetterSpades](https://github.com/xtreme8000/BetterSpades) · 2026 | 兼容 Ace of Spades 0.75 服务器的净室开源体素 FPS 客户端（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Helium Rain](https://github.com/strangergwenn/HeliumRain) · 2026 | 使用虚幻引擎 4 开发的开源硬核太空贸易与舰队管理模拟游戏（BSD-3-Clause）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [SCP - Containment Breach](https://github.com/Regalis11/scpcb) · 2026 | 基于 SCP 基金会共享宇宙的经典开源第一人称生存恐怖游戏（CC-BY-SA-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Emergence](https://github.com/Leafwing-Studios/Emergence) · 2026 | 使用 Rust 与 Bevy 引擎开发的开源自然生态与蚁群策略建造游戏（MIT OR Apache-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Tribal Trouble](https://github.com/sunenielsen/tribaltrouble) · 2026 | 维京题材开源 3D 即时战略游戏，含搞笑剧情战役与海战玩法（GPL-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Hotfix](https://github.com/sdrdis/hotfix) · 2026 | 快节奏开源复古像素风平台动作解谜网页游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Astral Shipwright](https://github.com/strangergwenn/AstralShipwright) · 2026 | 围绕模块化飞船设计与物理航行的开源 3D 太空建造模拟游戏（BSD-3-Clause）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [TabletopTavern](https://github.com/Memori-Studios/TabletopTavern) · 2026 | 面向跑团与桌面战棋的开源虚拟桌面（VTT）与角色扮演工具游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Allegiance](https://github.com/FreeAllegiance/Allegiance) · 2026 | 融合 3D 太空空战与 RTS 指挥官视角的经典开源多人竞技游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Samogonki (Moonshine Runners)](https://github.com/KD-lab-Open-Source/Samogonki) · 2026 | 经典怪诞科幻风格的开源 3D 竞速与载具战斗游戏《Moonshine Runners》（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Anarch](https://github.com/szymor/anarch) · 2026 | 极度精简且完全公有领域（CC0-1.0）的开源复古 3D 伪射线投射 FPS。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Cylindrix](https://github.com/hyperlogic/cylindrix) · 2026 | 在封闭圆柱体内部展开 3D 零重力空战的经典开源竞技游戏（LGPL-2.1）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [PewPew3D](https://github.com/tsoding/pewpew3d) · 2026 | 由开发者 Tsoding 制作的开源极简主义 3D 街机飞行射击游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Babylon.js Hide and Seek](https://github.com/colyseus/babylonjs-hide-and-seek) · 2025 | 使用 Babylon.js 与 Colyseus 打造的开源多人 3D 捉迷藏联机游戏示例（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Deserted Island Demo (WebGPU)](https://github.com/SamG-Coder/DesertedIslandDemo) · 2025 | 基于原生 WebGPU 开发的开源 3D 荒岛探索交互演示游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Spookyball](https://github.com/toji/spookyball) | 万圣节主题开源 WebGPU 打砖块街机网页游戏（MIT）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
+| [pmndrs Racing Game](https://github.com/pmndrs/racing-game) · 2026 | 由 Poimandres 社区打造的开源 Three.js / React Three Fiber 3D 赛车游戏（MIT）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Egregoria](https://github.com/Uriopass/Egregoria) · 2026 | 使用 Rust 编写的开源低多边形 3D 城市建造与交通模拟游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI |
+| [Barony](https://github.com/TurningWheel/Barony) · 2026 | 第一人称开源 3D 像素合作 Roguelike 地牢动作 RPG（BSD-2-Clause）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Oolite](https://github.com/OoliteProject/oolite) · 2026 | 受经典《Elite》启发的开源 3D 太空贸易、探索与空战模拟游戏（GPL-2.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 世界模型 / 发布 |
+| [Red Eclipse](https://github.com/redeclipse/base) · 2026 | 基于 Cube 2 引擎的开源快节奏 3D 跑酷竞技 FPS 游戏（zlib / CC-BY-SA-4.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Meridian 59](https://github.com/Meridian59/Meridian59) · 2026 | 史上最早的商业 3D MMORPG 之一，现以开源社区项目持续维护（GPL-2.0）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [Neverball](https://github.com/Neverball/neverball) · 2026 | 通过倾斜地板操控滚球收集硬币并抵达终点的开源 3D 平衡街机游戏（GPL-2.0-or-later）。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 发布 |
+| [GlPortal](https://github.com/GlPortal/glPortal) | 以传送门空间解谜为核心的开源 3D 第一人称解谜游戏（zlib / CC-BY-SA-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
 | [Meshy API](https://docs.meshy.ai/en) | 将 AI 模型生成、人形绑定和动画导出接入游戏资产流程的 API。 | 工具与平台 | 美术资产 / 场景 |
 | [HY-Motion 1.0](https://github.com/Tencent-Hunyuan/HY-Motion-1.0) · 2025 | 从文本生成人形骨骼动作，公开推理代码与模型权重。 | 工具与平台 | 美术资产 |
 | [ActorCore AccuRIG](https://actorcore.reallusion.com/auto-rig/accurig) | 为人形网格绑定骨架，导出前可以预览弯曲变形。 | 工具与平台 | 美术资产 |
@@ -3459,6 +5123,356 @@ Krita 5.3 手册从空画布和角色草稿开始。调整关键帧间隔，把�
 使用 LRM 风格的前馈重建，公开代码、预训练模型与演示，将图像转为可导出的物体网格。重点是单个物体，隐藏表面、拓扑和游戏性能需后续处理，不是完整场景或可玩游戏生成器。
 
 标签: `Image-to-3D` · `Reconstruction` · `Mesh` · `Prototype assets`. 资料审阅日期: 2026-10-18.
+
+**[Rigs of Rods](https://github.com/RigsOfRods/rigs-of-rods)**
+
+模拟卡车、飞机、船只等载具的实时结构形变与物理受力。
+
+标签: `cpp` · `physics` · `soft-body` · `sandbox` · `multiplayer` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/RigsOfRods/rigs-of-rods). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Xonotic](https://github.com/xonotic/xonotic)**
+
+基于 DarkPlaces 引擎打造，提供多种经典与创新多人竞技模式。
+
+标签: `cpp` · `3d` · `fps` · `arena` · `multiplayer` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/xonotic/xonotic). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[AssaultCube](https://github.com/assaultcube/ac)**
+
+基于 CUBE 引擎构建，在低配设备上仍可流畅运行快节奏战术枪战。
+
+标签: `cpp` · `3d` · `fps` · `multiplayer` · `zlib` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/assaultcube/ac). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Terasology](https://github.com/movingblocks/terasology)**
+
+支持可插拔玩法模块，涵盖生存、建造、解谜与奇幻冒险模式。
+
+标签: `java` · `3d` · `voxel` · `sandbox` · `apache-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/movingblocks/terasology). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[0 A.D.](https://github.com/0ad/0ad)**
+
+精细还原多个古代文明的建筑、兵种、海陆作战与经济采集循环。
+
+标签: `cpp` · `javascript` · `3d` · `rts` · `historical` · `mit` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/0ad/0ad). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Colobot: Gold Edition](https://github.com/colobot/colobot)**
+
+玩家使用类 C++/Java 语言为殖民机器人编写采矿、防御与探索程序。
+
+标签: `cpp` · `3d` · `rts` · `programming-game` · `educational` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/colobot/colobot). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Stunt Rally 2](https://github.com/stuntrally/stuntrally)**
+
+内置轨道编辑器，支持分屏多人与多种地形驾驶物理挑战。
+
+标签: `cpp` · `ogre` · `3d` · `racing` · `track-editor` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/stuntrally/stuntrally). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[OpenDungeons](https://github.com/OpenDungeons/OpenDungeons)**
+
+玩家挖掘巢穴、布置陷阱并指挥地下生物抵御入侵的英雄。
+
+标签: `cpp` · `ogre` · `3d` · `rts` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/OpenDungeons/OpenDungeons). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[VDrift](https://github.com/VDrift/vdrift)**
+
+主打拟真车辆动力学、多种路面附着力与社区自制车辆和赛道。
+
+标签: `cpp` · `3d` · `racing` · `simulation` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/VDrift/vdrift). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Stunt Rally 3](https://github.com/stuntrally/stuntrally3)**
+
+在二代基础上全面升级渲染管线、地形系统与 40 种外星地貌。
+
+标签: `cpp` · `ogre-next` · `vulkan` · `3d` · `racing` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/stuntrally/stuntrally3). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Armagetron Advanced (Retrocycles)](https://github.com/ArmagetronAd/armagetronad)**
+
+围绕高速光墙围堵与急转策略展开紧张刺激的在线对抗。
+
+标签: `cpp` · `3d` · `multiplayer` · `arcade` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/ArmagetronAd/armagetronad). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Lugaru HD](https://github.com/WolfireGames/lugaru)**
+
+以兔子战士为核心，展现流畅的格斗反击系统与立体地形战斗。
+
+标签: `cpp` · `3d` · `action` · `combat` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/WolfireGames/lugaru). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Speed Dreams](https://github.com/argos-research/speed-dreams)**
+
+从 TORCS 演化而来，广泛用于个人竞速体验与自动驾驶算法研究。
+
+标签: `cpp` · `3d` · `racing` · `simulation` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/argos-research/speed-dreams). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Overgrowth](https://github.com/WolfireGames/overgrowth)**
+
+以物理驱动的流畅近战、跑酷机动与程序化动画系统著称。
+
+标签: `cpp` · `3d` · `action` · `martial-arts` · `apache-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/WolfireGames/overgrowth). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[FlightGear](https://github.com/FlightGear/flightgear)**
+
+支持数百款开源机型、实时气象模拟与跨平台桌面飞行体验。
+
+标签: `cpp` · `3d` · `flight-simulator` · `simulation` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/FlightGear/flightgear). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Trigger Rally Online Edition](https://github.com/CodeArtemis/TriggerRally)**
+
+无需安装即可在网页端驰骋多条赛道并保存自定义成绩。
+
+标签: `javascript` · `html5` · `racing` · `arcade` · `mit` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/CodeArtemis/TriggerRally). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Vega Strike](https://github.com/vegastrike/Vega-Strike-Engine-Source)**
+
+支持多派系经济演进、飞船升级与自由沙盒任务探索。
+
+标签: `cpp` · `opengl` · `space-sim` · `3d` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/vegastrike/Vega-Strike-Engine-Source). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[BZFlag](https://github.com/BZFlag-Dev/bzflag)**
+
+主打夺旗、团队死斗与丰富的特殊能力旗帜道具机制。
+
+标签: `cpp` · `opengl` · `3d` · `multiplayer` · `tank` · `lgpl-2.1` · `mpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/BZFlag-Dev/bzflag). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[AstroMenace](https://github.com/viewizard/astromenace)**
+
+玩家在关卡间自由定制护盾、推进器与多类型武器阵列。
+
+标签: `cpp` · `sdl2` · `3d` · `shmup` · `space` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/viewizard/astromenace). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Warfork (Qfusion Engine)](https://github.com/TeamForbiddenLLC/warfork-qfusion)**
+
+注重连跳机动与精准枪法，并在 Steam 平台持续运营社区服。
+
+标签: `cpp` · `3d` · `fps` · `arena-shooter` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/TeamForbiddenLLC/warfork-qfusion). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Smokin' Guns](https://github.com/smokin-guns/SmokinGuns)**
+
+融合银行劫案、牛仔决斗与经典复古武器换弹手感。
+
+标签: `c` · `ioquake3` · `3d` · `fps` · `western` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/smokin-guns/SmokinGuns). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Standard of Iron](https://github.com/djeada/Standard-of-Iron)**
+
+聚焦古代冷兵器军阵调度、士气系统与历史战役推演。
+
+标签: `cpp` · `qt6` · `opengl` · `rts` · `historical` · `mit` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/djeada/Standard-of-Iron). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[HexGL](https://github.com/BKcore/HexGL)**
+
+展现早期现代网页 3D 渲染与高速飞驰的视觉张力。
+
+标签: `javascript` · `webgl` · `threejs` · `racing` · `3d` · `browser-game` · `mit` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/BKcore/HexGL). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Nanosaur (Source Port)](https://github.com/jorio/nanosaur)**
+
+官方源码公开后适配现代系统，保留经典的恐龙蛋救援任务。
+
+标签: `c` · `sdl` · `3d` · `action` · `classic` · `pangea` · `cc-by-nc-sa-4.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/jorio/nanosaur). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Cro-Mag Rally (Source Port)](https://github.com/jorio/CroMagRally)**
+
+现代跨平台移植版完整还原搞笑武器道具与复古赛道风格。
+
+标签: `c` · `sdl` · `3d` · `racing` · `kart` · `split-screen` · `cc-by-nc-sa-4.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/jorio/CroMagRally). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[UFO: Alien Invasion](https://github.com/ufoaiorg/ufoai)**
+
+融合基地建设、科技逆向研究与网格化外星人清剿战斗。
+
+标签: `c` · `cpp` · `3d` · `tactical-strategy` · `turn-based` · `sci-fi` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/ufoaiorg/ufoai). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Nemesis](https://github.com/IceCreamYou/Nemesis)**
+
+在网页端实现即开即玩的 3D 场景移动与射击对抗。
+
+标签: `javascript` · `threejs` · `webgl` · `3d` · `fps` · `browser-game` · `gpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/IceCreamYou/Nemesis). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Nanosaur II: Hatchling (Source Port)](https://github.com/jorio/Nanosaur2)**
+
+修复现代操作系统兼容性，保留流畅空战与收集玩法。
+
+标签: `c` · `sdl3` · `3d` · `action` · `split-screen` · `cc-by-nc-sa-4.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/jorio/Nanosaur2). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Bugdom (Source Port)](https://github.com/jorio/bugdom)**
+
+以昆虫微观世界为舞台，融合探索、跳跃与解谜动作体验。
+
+标签: `c` · `sdl` · `3d` · `platformer` · `adventure` · `pangea` · `cc-by-nc-sa-4.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/jorio/bugdom). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Otto Matic (Source Port)](https://github.com/jorio/OttoMatic)**
+
+适配 macOS、Windows 与 Linux，重现经典的复古外星拯救冒险。
+
+标签: `c` · `sdl` · `3d` · `platformer` · `sci-fi` · `pangea` · `cc-by-nc-sa-4.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/jorio/OttoMatic). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[TORCS (The Open Racing Car Simulator)](https://github.com/jeremybennett/torcs)**
+
+兼顾可玩赛道竞速与机器人车手 API 接口扩展。
+
+标签: `cpp` · `3d` · `racing` · `simulator` · `ai-bots` · `gpl` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/jeremybennett/torcs). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Nexuiz Classic](https://github.com/smlinux/nexuiz)**
+
+基于 DarkPlaces 引擎构建，在开源 FPS 发展史上具有重要地位。
+
+标签: `c` · `3d` · `fps` · `arena-shooter` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/smlinux/nexuiz). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Extreme Tux Racer](https://github.com/drodin/extremetuxracer)**
+
+主打冰道漂移、鱼类收集与多地形计时挑战。
+
+标签: `cpp` · `3d` · `racing` · `arcade` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/drodin/extremetuxracer). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Angband 3D / YASD 3D](https://github.com/ThunderbearStudios/angband3d)**
+
+在浏览器中以立体视角重塑传统回合制地牢探险体验。
+
+标签: `web` · `pwa` · `3d` · `roguelike` · `angband` · `gpl-2.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/ThunderbearStudios/angband3d). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Resseract](https://github.com/mbitsnbites/resseract)**
+
+采用 CMake 构建管线，主打高速身法与社区地图对战。
+
+标签: `cpp` · `sdl2` · `opengl` · `3d` · `fps` · `map-editor` · `zlib` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/mbitsnbites/resseract). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
 
 **[Orbiter Space Flight Simulator](https://github.com/orbitersim/orbiter)**
 
@@ -3910,6 +5924,236 @@ Krita 5.3 手册从空画布和角色草稿开始。调整关键帧间隔，把�
 - **源码 · 完整源码:** [源码](https://github.com/xtreme8000/BetterSpades). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
 - **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
 
+**[Helium Rain](https://github.com/strangergwenn/HeliumRain)**
+
+玩家在星系间经营船队、规划航线并指挥实时 3D 太空海战。
+
+标签: `space-sim` · `trading` · `combat` · `ue4` · `steam` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/strangergwenn/HeliumRain). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[SCP - Containment Breach](https://github.com/Regalis11/scpcb)**
+
+在程序化收容设施中躲避异常收容物并结合眨眼机制制造紧张压迫感。
+
+标签: `horror` · `survival` · `procedural` · `blitz3d` · `first-person` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Regalis11/scpcb). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Emergence](https://github.com/Leafwing-Studios/Emergence)**
+
+围绕信息素路径、生物协作与有机生态循环展开模拟。
+
+标签: `strategy` · `factory-builder` · `rust` · `bevy` · `simulation` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Leafwing-Studios/Emergence). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Tribal Trouble](https://github.com/sunenielsen/tribaltrouble)**
+
+提供幽默轻松的美术风格与经典的采集建造作战循环。
+
+标签: `rts` · `strategy` · `3d` · `java` · `classic` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/sunenielsen/tribaltrouble). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Hotfix](https://github.com/sdrdis/hotfix)**
+
+以极简机制和紧凑关卡呈现流畅的网页端独立游戏体验。
+
+标签: `action` · `unity` · `csharp` · `game-off-winner` · `3d` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/sdrdis/hotfix). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Astral Shipwright](https://github.com/strangergwenn/AstralShipwright)**
+
+由《Helium Rain》作者推出，强调船体拼装与牛顿力学驾驶。
+
+标签: `space-sim` · `shipbuilding` · `ue5` · `steam` · `simulation` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/strangergwenn/AstralShipwright). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[TabletopTavern](https://github.com/Memori-Studios/TabletopTavern)**
+
+提供地图展示、棋子交互与轻量在线联机体验。
+
+标签: `indie` · `unity` · `csharp` · `tabletop` · `3d` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Memori-Studios/TabletopTavern). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Allegiance](https://github.com/FreeAllegiance/Allegiance)**
+
+由微软开源、社区长期维护，强调团队战术协同与基地推进。
+
+标签: `rts` · `space-sim` · `multiplayer` · `3d` · `classic` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/FreeAllegiance/Allegiance). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Samogonki (Moonshine Runners)](https://github.com/KD-lab-Open-Source/Samogonki)**
+
+由 K-D Lab 开源，提供独特的异星赛道美学与武器对抗机制。
+
+标签: `racing` · `arcade` · `combat` · `sdl3` · `steam` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/KD-lab-Open-Source/Samogonki). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Anarch](https://github.com/szymor/anarch)**
+
+零外部依赖、纯 C 语言实现，可在极低配置设备甚至浏览器上流畅运行。
+
+标签: `fps` · `raycasting` · `cc0` · `retro` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/szymor/anarch). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Cylindrix](https://github.com/hyperlogic/cylindrix)**
+
+独特的曲面空间视角与快节奏团队攻防玩法极具辨识度。
+
+标签: `3d` · `combat` · `arcade` · `retro` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/hyperlogic/cylindrix). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[PewPew3D](https://github.com/tsoding/pewpew3d)**
+
+以清爽几何渲染与轻量级源码展示原生 3D 游戏开发过程。
+
+标签: `3d` · `shooter` · `raylib` · `arcade` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/tsoding/pewpew3d). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Babylon.js Hide and Seek](https://github.com/colyseus/babylonjs-hide-and-seek)**
+
+完整演示权威服务端状态同步、3D 角色控制与浏览器多人大厅。
+
+标签: `babylonjs` · `colyseus` · `multiplayer` · `3d` · `mit` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/colyseus/babylonjs-hide-and-seek). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Deserted Island Demo (WebGPU)](https://github.com/SamG-Coder/DesertedIslandDemo)**
+
+展示浏览器下一代图形 API 的水面、光照、地形与实时渲染能力。
+
+标签: `webgpu` · `3d` · `first-person` · `mit` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/SamG-Coder/DesertedIslandDemo). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Spookyball](https://github.com/toji/spookyball)**
+
+由 toji 打造，展示现代 WebGPU 光影、粒子渲染与流畅的浏览器物理反馈。
+
+标签: `webgpu` · `breakout` · `arcade` · `browser` · `mit` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/toji/spookyball). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[pmndrs Racing Game](https://github.com/pmndrs/racing-game)**
+
+展示现代 WebGL 物理驾驶、车辆悬架调校与高质量浏览器 3D 渲染管线。
+
+标签: `threejs` · `react-three-fiber` · `3d` · `racing` · `webgl` · `browser-game` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/pmndrs/racing-game). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Egregoria](https://github.com/Uriopass/Egregoria)**
+
+注重流畅的道路规划、物流供应链与大规模市民日常出行模拟。
+
+标签: `rust` · `3d` · `city-builder` · `simulation` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Uriopass/Egregoria). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Barony](https://github.com/TurningWheel/Barony)**
+
+融合潜行、魔法、近战格挡与硬核陷阱机制，支持单人与多人联机探险。
+
+标签: `cpp` · `3d` · `roguelike` · `voxel` · `coop` · `dungeon-crawler` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/TurningWheel/Barony). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Oolite](https://github.com/OoliteProject/oolite)**
+
+拥有庞大的扩展包（OXP）生态，可在跨平台桌面端自由驰骋银河系。
+
+标签: `objective-c` · `3d` · `space` · `trading` · `modding` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/OoliteProject/oolite). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Red Eclipse](https://github.com/redeclipse/base)**
+
+主打飞檐走壁、喷气滑行机动与内置多人协同实时关卡编辑器。
+
+标签: `cpp` · `3d` · `fps` · `parkour` · `map-editor` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/redeclipse/base). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Meridian 59](https://github.com/Meridian59/Meridian59)**
+
+保留经典奇幻网游社交、派系政治与法术系统，并支持现代硬件运行。
+
+标签: `mmorpg` · `3d` · `classic` · `cpp` · `multiplayer` · `open-source`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Meridian59/Meridian59). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[Neverball](https://github.com/Neverball/neverball)**
+
+内置上百个挑战关卡与同引擎迷你高尔夫模式 Neverputt。
+
+标签: `c` · `3d` · `physics` · `arcade` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/Neverball/neverball). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
+**[GlPortal](https://github.com/GlPortal/glPortal)**
+
+基于现代 C++ 与 OpenGL 构建，探索物理动量传递与关卡设计。
+
+标签: `open-source` · `game`. 资料审阅日期: 2026-12-21.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/GlPortal/glPortal). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
+
 **[Meshy API](https://docs.meshy.ai/en)**
 
 官方动画角色流程把参考图转成带纹理、骨骼和待机、跳跃、攻击片段的角色，输出 GLB 和 FBX；动画阶段使用 Meshy 动作库。API 绑定更适合肢体清晰分离的标准带纹理双足角色。生成资产仍需引擎导入、碰撞、控制与性能检查；公开 cookbook 提供的是资产示例，而非完整玩法。
@@ -4221,6 +6465,7 @@ UE 5.9 文档介绍 Quartz 时钟、播放调度和蓝图量化事件。把循�
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
 | [Godot AudioStreamSynchronized](https://docs.godotengine.org/en/stable/classes/class_audiostreamsynchronized.html) | 同步播放音乐分轨，在场景气氛变紧张时逐渐突出鼓声。 | 工具与平台 | 美术资产 / 场景 / 代码开发 |
+| [Bemuse](https://github.com/bemusic/bemuse) · 2026 | 基于 React、Redux 与 PixiJS 的浏览器在线节奏音游（AGPL-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
 | [ElevenLabs Sound Effects](https://elevenlabs.io/docs/overview/capabilities/sound-effects) | 通过网页或 API，从文本生成游戏音效、拟音与循环环境声。 | 工具与平台 | 美术资产 |
 | [Stable Audio Open 1.0](https://huggingface.co/stabilityai/stable-audio-open-1.0) · 2024 | 提供可下载的文生音频权重与本地工具，面向音效和现场录音。 | 工具与平台 | 美术资产 |
 | [ElevenLabs Music](https://elevenlabs.io/docs/overview/capabilities/music) | 支持编曲计划、参考音频和分段编辑的提示式音乐生成。 | 工具与平台 | 美术资产 |
@@ -4247,6 +6492,16 @@ UE 5.9 文档介绍 Quartz 时钟、播放调度和蓝图量化事件。把循�
 导出起点和时长相同的旋律与鼓点循环，放入同一个 AudioStreamSynchronized 资源。用 AudioStreamPlayer 一次启动两轨，玩家接近危险区域时通过 set_sync_stream_volume 提高鼓轨音量。连续试听几次循环接缝。只要有分轨在循环，播放就会继续，因此还要检查场景结束时音乐能否按时停止。
 
 标签: `Adaptive music` · `Music stems` · `Synchronized playback` · `Godot`. 资料审阅日期: 2026-12-12. 延伸阅读: [播放背景音乐](https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html) · [Godot 引擎许可协议](https://godotengine.org/license/)
+
+**[Bemuse](https://github.com/bemusic/bemuse)**
+
+兼容 BMS 谱面格式，提供高精度音频同步与多人竞技房间。
+
+标签: `javascript` · `pixijs` · `react` · `rhythm` · `audio` · `agpl-3.0` · `open-source`. 资料审阅日期: 2026-12-20.
+
+- **演示 · 不可用:** 演示. 未单独收录在线可玩演示链接；请从源码仓库构建或运行。
+- **源码 · 完整源码:** [源码](https://github.com/bemusic/bemuse). 开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。
+- **教程 · 不可用:** 教程. 未单独收录官方教程链接；请参阅仓库 README。
 
 **[ElevenLabs Sound Effects](https://elevenlabs.io/docs/overview/capabilities/sound-effects)**
 

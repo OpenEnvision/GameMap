@@ -1,0 +1,1383 @@
+[
+  {
+    "id": "curvytron",
+    "name": "Curvytron",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Multiplayer browser curve-arena game inspired by light-cycle trails with local and online play.",
+    "detail": "Curvytron is a fast-paced multiplayer HTML5/Canvas curve game where players steer glowing trails through tight gaps and dodge opponents across curvytron.com; MIT licensed.",
+    "url": "https://github.com/Curvytron/curvytron",
+    "tags": [
+      "multiplayer",
+      "browser",
+      "arcade",
+      "html5",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Curvytron/curvytron"
+      }
+    }
+  },
+  {
+    "id": "death-and-taxes",
+    "name": "Death and Taxes",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Narrative choice-driven desk job game released commercially on Steam by Placeholder Gameworks.",
+    "detail": "Death and Taxes casts you as a Grim Reaper deciding who lives and dies each day, balancing corporate quotas against the fate of humanity; debut Unity commercial hit (26k+ copies sold at source release) open-sourced under MIT (code only).",
+    "url": "https://github.com/oakwarrior/DeathAndTaxes",
+    "tags": [
+      "narrative",
+      "simulation",
+      "unity",
+      "steam",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/oakwarrior/DeathAndTaxes"
+      }
+    }
+  },
+  {
+    "id": "kiedtl-roguelike",
+    "name": "Stealth Roguelike (kiedtl)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Terminal-based stealth roguelike built with termbox and focused on tactical line-of-sight play.",
+    "detail": "A compact open-source ASCII stealth roguelike designed for terminal play under GPL-3.0, emphasizing evasion, positioning, and turn-based dungeon exploration.",
+    "url": "https://github.com/kiedtl/roguelike",
+    "tags": [
+      "roguelike",
+      "stealth",
+      "terminal",
+      "ascii",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/kiedtl/roguelike"
+      }
+    }
+  },
+  {
+    "id": "gooboo",
+    "name": "Gooboo",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Multi-feature browser idle and incremental game spanning mining, village building, hordes, and farming.",
+    "detail": "Gooboo is an actively developed open-source web incremental game combining interconnected progression loops with prestige systems and long-term optimization under GPL-3.0.",
+    "url": "https://github.com/Tendsty/gooboo",
+    "tags": [
+      "idle",
+      "incremental",
+      "browser",
+      "strategy",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Tendsty/gooboo"
+      }
+    }
+  },
+  {
+    "id": "chmood-shmup",
+    "name": "Shmup (Phaser)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "RPG roguelike retro shoot-'em-up with procedural terrain and rich enemy bullet patterns.",
+    "detail": "Built in JavaScript with the Phaser framework, Chmood's Shmup pairs procedurally generated scrolling terrain with varied enemy attack salvos under the MIT license.",
+    "url": "https://github.com/Chmood/shmup",
+    "tags": [
+      "shmup",
+      "roguelike",
+      "phaser",
+      "browser",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Chmood/shmup"
+      }
+    }
+  },
+  {
+    "id": "samogonki",
+    "name": "Samogonki (Moonshine Runners)",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Cult arcade combat racing game by K-D Lab restored with an SDL3 GPU renderer and released on Steam.",
+    "detail": "Samogonki (Moonshine Runners) is K-D Lab's quirky combat racer featuring stylized planets, weaponized vehicles, and active open-source maintenance under GPL-3.0.",
+    "url": "https://github.com/KD-lab-Open-Source/Samogonki",
+    "tags": [
+      "racing",
+      "arcade",
+      "combat",
+      "sdl3",
+      "steam",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/KD-lab-Open-Source/Samogonki"
+      }
+    }
+  },
+  {
+    "id": "bitfighter",
+    "name": "Bitfighter",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Long-running team-based outer-space multiplayer arcade shooter with LuaJIT level scripting.",
+    "detail": "Bitfighter is an active cross-platform C++/SDL2 arena shooter featuring Capture the Flag, Rabbit, Nexus, custom zones, bot AI, and an integrated level editor under GPL-2.0.",
+    "url": "https://github.com/bitfighter/bitfighter",
+    "tags": [
+      "shooter",
+      "multiplayer",
+      "space",
+      "sdl2",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/bitfighter/bitfighter"
+      }
+    }
+  },
+  {
+    "id": "stuntcat",
+    "name": "Stuntcat",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "First official Pygame 2 community game featuring acrobatic cat stunts and tightrope balancing.",
+    "detail": "Stuntcat was built collaboratively by the Pygame community to showcase Pygame 2 across Windows, Linux, and macOS under LGPL-2.1.",
+    "url": "https://github.com/pygame/stuntcat",
+    "tags": [
+      "arcade",
+      "pygame",
+      "python",
+      "community",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/pygame/stuntcat"
+      }
+    }
+  },
+  {
+    "id": "children-of-ur",
+    "name": "Children of Ur",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Community open-source Dart/JS MMORPG client continuing the hand-drawn Glitch world.",
+    "detail": "Children of Ur is a multiplayer browser game reviving the whimsical social crafting world of Glitch with open-source client code under the MIT license (archived repo).",
+    "url": "https://github.com/ChildrenOfUr/coUclient",
+    "tags": [
+      "mmorpg",
+      "social",
+      "browser",
+      "dart",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ChildrenOfUr/coUclient"
+      }
+    }
+  },
+  {
+    "id": "anarch",
+    "name": "Anarch",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Minimalist suckless raycasted first-person shooter released completely into the public domain.",
+    "detail": "Anarch is drummyfish's ultra-portable C raycasting FPS engineered with zero bloat, fixed-point math, and original retro artwork under CC0-1.0.",
+    "url": "https://github.com/szymor/anarch",
+    "tags": [
+      "fps",
+      "raycasting",
+      "cc0",
+      "retro",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/szymor/anarch"
+      }
+    }
+  },
+  {
+    "id": "civ-clicker",
+    "name": "CivClicker",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Classic browser incremental civilization-builder managing population, resources, and conquest.",
+    "detail": "CivClicker (maintained by deathraygames from Katherine Stark & Scott A. Colcord's original) is a foundational open-source idle strategy game under GPL-3.0.",
+    "url": "https://github.com/deathraygames/civ-clicker",
+    "tags": [
+      "incremental",
+      "idle",
+      "civilization",
+      "browser",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/deathraygames/civ-clicker"
+      }
+    }
+  },
+  {
+    "id": "azimuth",
+    "name": "Azimuth",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Polished vector-graphics Metroidvania adventure with interconnected caverns and upgrades.",
+    "detail": "Azimuth is a complete C/SDL2/OpenGL exploration action-adventure inspired by classic Metroidvanias, featuring crisp vector art, bosses, and CC-BY 4.0 music under GPL-3.0.",
+    "url": "https://github.com/mdsteele/azimuth",
+    "tags": [
+      "metroidvania",
+      "action",
+      "vector",
+      "sdl2",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/mdsteele/azimuth"
+      }
+    }
+  },
+  {
+    "id": "enchanted-fortress",
+    "name": "Enchanted Fortress",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source Android strategy and defense game distributed on F-Droid.",
+    "detail": "Enchanted Fortress is a Java/Android tactical game combining fortress building with spell-assisted defense under LGPL-3.0.",
+    "url": "https://github.com/subchannel13/EnchantedFortress",
+    "tags": [
+      "strategy",
+      "android",
+      "f-droid",
+      "java",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/subchannel13/EnchantedFortress"
+      }
+    }
+  },
+  {
+    "id": "maelstrom-sdl",
+    "name": "Maelstrom",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Classic arcade asteroid shooter modernized with SDL2/SDL3 by Sam Lantinga and released free on Steam.",
+    "detail": "Maelstrom is Ambrosia Software's iconic fast-paced arcade shooter, maintained as an open-source cross-platform title under GPL-2.0 (artwork CC BY 3.0) across Steam, mobile, and Web.",
+    "url": "https://github.com/libsdl-org/Maelstrom",
+    "tags": [
+      "arcade",
+      "shooter",
+      "sdl",
+      "steam",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/libsdl-org/Maelstrom"
+      }
+    }
+  },
+  {
+    "id": "shark-game",
+    "name": "Shark Game",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Classic browser idle incremental game exploring marine ecosystems, resources, and worlds.",
+    "detail": "Shark Game is a beloved HTML/CSS/JS incremental adventure with deep aquatic progression trees and multiple biomes under the MIT license (archived Sep 2025).",
+    "url": "https://github.com/Cirrial/SharkGame",
+    "tags": [
+      "idle",
+      "incremental",
+      "browser",
+      "html5",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Cirrial/SharkGame"
+      }
+    }
+  },
+  {
+    "id": "epicinium",
+    "name": "Epicinium",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Simultaneous-turn strategy game where nature is a finite resource, released free on Steam.",
+    "detail": "Developed by Dutch worker cooperative A Bunch of Hacks, Epicinium blends simultaneous turn resolution with ecological warfare and open-source code under AGPL-3.0.",
+    "url": "https://github.com/abunchofhacks/Epicinium",
+    "tags": [
+      "strategy",
+      "turn-based",
+      "multiplayer",
+      "steam",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/abunchofhacks/Epicinium"
+      }
+    }
+  },
+  {
+    "id": "savage-wheels",
+    "name": "Savage Wheels",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Retro 2D demolition-derby car-crashing arcade game with campaign and hotseat modes.",
+    "detail": "Savage Wheels features selectable vehicles, driver backstories, AI melee battles, and local 2-player hotseat destruction built in C++/SDL under the MIT license.",
+    "url": "https://github.com/kenamick/savagewheels",
+    "tags": [
+      "racing",
+      "arcade",
+      "demolition",
+      "multiplayer",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/kenamick/savagewheels"
+      }
+    }
+  },
+  {
+    "id": "ardentryst",
+    "name": "Ardentryst",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Story-driven 2D action RPG platformer created in Python and Pygame by Elle Trudgett.",
+    "detail": "Ardentryst pairs hand-painted fantasy art, two playable protagonists, spellcasting, and platforming combat under GPL-3.0 (media under Creative Commons).",
+    "url": "https://github.com/ardentryst/ardentryst",
+    "tags": [
+      "rpg",
+      "platformer",
+      "pygame",
+      "python",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ardentryst/ardentryst"
+      }
+    }
+  },
+  {
+    "id": "li-ri",
+    "name": "Li-Ri",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Family-friendly arcade game where you steer a toy wooden train collecting wagons across levels.",
+    "detail": "Li-Ri is a cross-platform fork of Ri-li bringing the classic wooden train arcade game to Windows, Linux, macOS, and Android under GPL-3.0.",
+    "url": "https://github.com/petitlapin/Li-Ri",
+    "tags": [
+      "arcade",
+      "casual",
+      "family",
+      "cross-platform",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/petitlapin/Li-Ri"
+      }
+    }
+  },
+  {
+    "id": "hurrican",
+    "name": "Hurrican",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Freeware run-and-gun jump-and-shoot platformer across nine action-packed levels.",
+    "detail": "Hurrican (SDL/OpenGL-ES port of Poke53280's freeware hit) delivers tight classic run-and-gun action with weapons, power-ups, and a level editor under the MIT license.",
+    "url": "https://github.com/NebuPookins/hurrican",
+    "tags": [
+      "platformer",
+      "run-and-gun",
+      "action",
+      "sdl",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/NebuPookins/hurrican"
+      }
+    }
+  },
+  {
+    "id": "deer-portal",
+    "name": "Deer Portal",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Hybrid board-and-card strategy game driven by four classical elements and the Deer God.",
+    "detail": "Deer Portal is an actively maintained C++17/SFML 3.0 game featuring 0-4 player modes, dynamic seasons, AI opponents, and Debian packaging under zlib.",
+    "url": "https://github.com/deerportal/deerportal",
+    "tags": [
+      "board-game",
+      "card-game",
+      "strategy",
+      "sfml",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/deerportal/deerportal"
+      }
+    }
+  },
+  {
+    "id": "argentum-online-web",
+    "name": "Argentum Online Web",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Web server for Argentum Online, one of the earliest open-source 2D fantasy MMORPGs.",
+    "detail": "Argentum Online Web continues Argentina's classic 1999 open-source MMORPG lineage with GPL-3.0 server code powering browser-accessible online play.",
+    "url": "https://github.com/dcatanzaro/argentumonlineweb-servidor",
+    "tags": [
+      "mmorpg",
+      "rpg",
+      "browser",
+      "server",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/dcatanzaro/argentumonlineweb-servidor"
+      }
+    }
+  },
+  {
+    "id": "liquid-war-5",
+    "name": "Liquid War 5",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unique multiplayer wargame where you command an army of liquid particles to engulf rivals.",
+    "detail": "Invented by Thomas Colcombet and maintained by ufoot, Liquid War 5 is a Debian-packaged original-rules strategy arcade game with network play under GPL-2.0.",
+    "url": "https://github.com/ufoot/liquidwar5",
+    "tags": [
+      "strategy",
+      "arcade",
+      "multiplayer",
+      "original",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ufoot/liquidwar5"
+      }
+    }
+  },
+  {
+    "id": "isleward",
+    "name": "Isleward",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Moddable open-source multiplayer roguelike MMO playable directly in the browser.",
+    "detail": "Isleward blends traditional turn-based roguelike exploration with persistent online parties, loot, and community plugins under AGPL-3.0.",
+    "url": "https://github.com/hayate891/isleward",
+    "tags": [
+      "roguelike",
+      "mmo",
+      "browser",
+      "javascript",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/hayate891/isleward"
+      }
+    }
+  },
+  {
+    "id": "cylindrix",
+    "name": "Cylindrix",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source 3D vehicular combat arena game fought inside a hollow cylinder.",
+    "detail": "Cylindrix is a classic 3D arcade combat game where squads battle in zero-gravity cylindrical arenas using lasers, missiles, and radar under LGPL-2.1.",
+    "url": "https://github.com/hyperlogic/cylindrix",
+    "tags": [
+      "3d",
+      "combat",
+      "arcade",
+      "retro",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/hyperlogic/cylindrix"
+      }
+    }
+  },
+  {
+    "id": "me-and-my-shadow",
+    "name": "Me and My Shadow",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Puzzle platformer where you record moves for a shadow double to cooperate on switches.",
+    "detail": "Me and My Shadow includes 40+ levels across two packs, 18 block types, a built-in level editor, and original music under GPL-3.0 (archived Mar 2025).",
+    "url": "https://github.com/acmepjz/meandmyshadow",
+    "tags": [
+      "puzzle",
+      "platformer",
+      "level-editor",
+      "sdl2",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/acmepjz/meandmyshadow"
+      }
+    }
+  },
+  {
+    "id": "zanthor",
+    "name": "Zanthor",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "PyWeek action game where you pilot a steam-powered evil robot castle across medieval lands.",
+    "detail": "Hosted under the official pygame GitHub organization, Zanthor blends quirky castle-siege action with Python/Pygame physics under GPL-2.0.",
+    "url": "https://github.com/pygame/zanthor",
+    "tags": [
+      "action",
+      "pygame",
+      "python",
+      "pyweek",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/pygame/zanthor"
+      }
+    }
+  },
+  {
+    "id": "pewpew3d",
+    "name": "PewPew3D",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Compact 3D arcade shooter experiment built in C with raylib.",
+    "detail": "Created by Tsoding, PewPew3D is a standalone, clean-code 3D raylib game project distributed under the MIT license.",
+    "url": "https://github.com/tsoding/pewpew3d",
+    "tags": [
+      "3d",
+      "shooter",
+      "raylib",
+      "arcade",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/tsoding/pewpew3d"
+      }
+    }
+  },
+  {
+    "id": "planetcon",
+    "name": "PlanetCon",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Turn-based planetary conquest strategy game designed for Android.",
+    "detail": "PlanetCon is a lightweight standalone Android TBS game focusing on fleet expansion and tactical planet capture under GPL-3.0.",
+    "url": "https://github.com/dftec-es/planetcon",
+    "tags": [
+      "strategy",
+      "turn-based",
+      "android",
+      "space",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/dftec-es/planetcon"
+      }
+    }
+  },
+  {
+    "id": "peg-e",
+    "name": "Peg-E",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Clean cross-platform Qt peg-solitaire puzzle game with arbitrary board generation.",
+    "detail": "Created by Graeme Gott, Peg-E is a polished, mature desktop puzzle game with undo/redo, custom themes, and procedural solvable boards under GPL-3.0.",
+    "url": "https://github.com/gottcode/peg-e",
+    "tags": [
+      "puzzle",
+      "qt",
+      "desktop",
+      "casual",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/gottcode/peg-e"
+      }
+    }
+  }
+]
