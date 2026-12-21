@@ -20,6 +20,7 @@ import { fable52Games } from './fable52Games'
 import { threejsaiGames } from './threejsaiGames'
 import { approvedImportedCases } from './approvedImportedCases'
 import { enginePracticeGames } from './enginePracticeGames'
+import { highCraftShowcaseGames } from './highCraftShowcaseGames'
 export { communityCollections } from './communityResearch'
 export type { LearningPath } from './learningTypes'
 
@@ -31,6 +32,7 @@ export const learningPaths:LearningPath[] = [
   ...community3dExpansion, ...community2dExpansion, ...diverseCommunityCases,
   ...jamGames, ...open3dGames, ...open3dRound2Games, ...open3dRound3Games, ...itch3dGames, ...open3dRound4Games, ...browserPortGames, ...open3dRound5Games, ...fable52Games, ...threejsaiGames, ...approvedImportedCases,
   ...enginePracticeGames,
+  ...highCraftShowcaseGames,
 ]
 
 export const foundationPaths: PayloadModels['foundation'][] = [

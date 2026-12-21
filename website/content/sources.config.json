@@ -891,5 +891,13 @@
         "kind": "resource"
       }
     }
+  },
+  "website/src/data/highCraftShowcaseGames.ts": {
+    "exports": {
+      "highCraftShowcaseGames": {
+        "shape": "array",
+        "kind": "example"
+      }
+    }
   }
 }
