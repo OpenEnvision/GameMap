@@ -423,5 +423,463 @@
   },
   "collection:prompt-arcade-gemini-games": {
     "description": "收录公开注明使用 Gemini 的浏览器游戏，每个条目说明玩法和试玩入口。"
+  },
+  "example:inkline-town": {
+    "description": "铺设道路、安置居民并搭起产业链，在一个市长任期内把海岛村落建成城镇，全场景以细线条 3D 墨线实时渲染。",
+    "aiUse": "Sandro Maglione 说明，代码库和 Blender 建模脚本均由 Claude Code（Claude Opus 5.5）与 Codex 编写，作者负责设计把关与实机测试；仓库提交记录中也包含 Claude Opus 5.5 的共同署名。",
+    "steps": [
+      "打开网页版，在海岛网格上铺设道路、建造民居和基础生产建筑。",
+      "随着任期推进，观察民意、人口数量与物资供应条的变化。",
+      "阅读玩法文档，查看 Ritmo ECS 如何将模拟逻辑与 Three.js 墨线渲染解耦。"
+    ]
+  },
+  "example:sakura-fantasy": {
+    "title": "Sakura Fantasy / 桜幻想",
+    "description": "乘一叶木舟顺雾气缭绕的日本河谷漂流，从春日樱花一路驶过四季直至冬夜灯火，仅用原生 Three.js 与 WebGL2 渲染。",
+    "aiUse": "Bill Chan 注明，场景代码、着色器、程序化音频与 Blender 资产脚本均由 Claude Code 编写，作者负责美术方向，并依据截图和真机 GPU 帧耗时逐轮审查。",
+    "steps": [
+      "在浏览器开启河谷航程，观察水面与山林随季节和桥梁推进的变化。",
+      "接管镜头细看水面倒影、植被层次与河岸灯笼光影。",
+      "阅读仓库技术说明，了解约一万行纯 Three.js 代码如何在无外置引擎下运行。"
+    ]
+  },
+  "example:halcyon-atoll": {
+    "description": "在 3D 热带环礁上步行、游泳、扬帆或飞越山峰，从破晓一路体验到荧光之夜，包含拍打礁盘的 FFT 海洋和实时 Web Audio 环境音。",
+    "aiUse": "Bill Chan 披露，运行 Claude Opus 5.5 的 Claude Code 编写了全部 JavaScript、自定义 GLSL 着色器和资产管线脚本，作者负责视觉指导与帧耗时基准审查。",
+    "steps": [
+      "打开环礁网页版，切换海滩漫步、潟湖航行与高空飞越火山峰。",
+      "切换时间段，对比晴日碧海珊瑚礁与夜间光影氛围。",
+      "查看 README 中的性能测试、分辨率调控器与着色器管线说明。"
+    ]
+  },
+  "example:felt-world": {
+    "description": "在单个 HTML 文件里打造的 3D 针毡与毛线开放世界：开车穿行小镇、化身毡鸟飞翔、潜入海底探险，全程不含任何外部图片或音频文件。",
+    "aiUse": "作者说明，运行 Opus 5.5 模型的 Claude Code 编写了全部代码，所有毛毡与毛线贴图均由 Canvas 程序绘制，所有音效均通过 Web Audio 合成。",
+    "steps": [
+      "在浏览器点击 Start，按 H 键查看驾车、飞行和潜水操作。",
+      "在 Buttonbury 小镇开车、化身毛毡鸟低空飞越城镇，再下潜至海底探索。",
+      "查看配套的技术栈与物理测试页，了解程序化材质和碰撞验证方式。"
+    ]
+  },
+  "example:pusula-arena": {
+    "description": "挑选海盗船长，在卡通渲染的 3D 码头竞技场上迎战六波突袭，或与好友在同一键盘上进行三局两胜本地对决。",
+    "aiUse": "作者 cxkki 负责功能规划与试玩反馈，OpenAI Codex 与 ChatGPT 全程辅助开发，完成 JavaScript 战斗逻辑、Blender Python 资产脚本、SVG 美术、多语言界面、测试与文档。",
+    "steps": [
+      "选择一名海盗船长，进入港口突袭模式或同键盘双人对决。",
+      "组合移动、跳跃、冲刺与 Q/E/R 技能，击退码头上的多波敌人。",
+      "阅读 MAKING-OF.md，了解多个 Codex 智能体如何协作处理招式判定、Blender 生成器与自动化检查。"
+    ]
+  },
+  "example:paper-generals": {
+    "title": "Paper Generals / 纸上谈兵",
+    "description": "在手绘 3D/2D 笔记本棋盘上玩国际象棋与中国象棋，支持内置引擎对战、发链接邀好友联机、820 道每日残局与自定义棋子工坊。",
+    "aiUse": "作者公开说明，网站大部分代码、彩铅风格棋子绘制代码、贴纸与历史插画均在 AI（Claude、Gemini、Codex）辅助下生成，并由人工整理把关。",
+    "steps": [
+      "在 3D 笔记本棋盘上开启一局国际象棋或中国象棋人机对战。",
+      "切换 3D 与 2D 视图，或打开棋子工坊体验 12 套角色棋子与自由绘板。",
+      "查看仓库 README，了解 Apache 2.0 源码划分与 CC BY 4.0 森林伙伴 SVG 棋子包。"
+    ]
+  },
+  "example:moth-hour": {
+    "description": "在 Babylon.js 弹幕射击游戏中操控发光飞蛾穿行于夜园灯火之间，擦弹充能满月，释放月蚀将满屏光弹化为星尘。",
+    "aiUse": "作者 Lukas（oryn-dev）说明，本作使用基于 Babylon.js 的 AI 游戏平台 Oryn 制作，由 AI 生成游戏代码与内容。",
+    "steps": [
+      "在浏览器启动 Moth Hour，在开局灯笼弹幕中熟悉走位与判定。",
+      "贴近光弹擦弹蓄满月亮槽，按空格键触发月蚀清除周围弹幕。",
+      "浏览仓库源码，查看 Babylon.js 场景搭建、输入系统与弹幕模块。"
+    ]
+  },
+  "example:skill-lines-roguematcher": {
+    "description": "在 9×9 棋盘上移动坚果棋子连成五子及以上消除，随着关卡目标分与棋盘压力攀升，从 32 种肉鸽技能中构筑连锁流派。",
+    "aiUse": "Li Game Academy 将本作作为开源 AI 辅助编程教学项目发布，在人工主导设计、测试与迭代下配合 Cursor、OpenAI Codex 与 ChatGPT 完成开发。",
+    "steps": [
+      "在 itch.io 开启关卡挑战或经典无尽模式，完成一次五子连消。",
+      "从三选一技能卡中挑选清行或核心构筑，尝试打出连锁高分。",
+      "查阅 Godot 4.7 仓库源码、自动化测试与视觉验收记录。"
+    ]
+  },
+  "example:next-please-clinic": {
+    "description": "坐镇 1983 年的职业健康诊所办公桌，在层层官僚规定与现实压力下核对病人转诊单，为上岗体检证明盖下合格或不合格印章。",
+    "aiUse": "Robert Chaba 公开说明，所有原创项目代码均在其指导下由 OpenAI Codex 生成，并在 docs/devlog.md 中完整记录提交历史、美术提示词与 Suno 配乐来源。",
+    "steps": [
+      "在桌面浏览器打开诊室，按桌铃叫进第一位受检者。",
+      "逐项核对转诊单与诊所规定，再为体检证明盖章签发。",
+      "阅读 docs/devlog.md，追踪从首个原型到正式版的 Codex 开发日志、美术规范与音乐溯源。"
+    ]
+  },
+  "example:18-floors-of-mayhem": {
+    "title": "18 Floors of Mayhem / 真男人就下 18 层",
+    "description": "复古像素风无底洞下落动作游戏：边躲避陷阱、抢夺道具一路下潜，抵达特定深度后转入横版 Boss 战，支持单人、人机与好友联机。",
+    "aiUse": "作者 Andy Hu 说明，项目使用 Codex 与 Combos CLI 反复迭代开发，并在仓库中公开了美术生成提示词记录、素材署名和完整开发历史。",
+    "steps": [
+      "打开网页版选择角色，开启单人挑战、人机对战或好友房间联机。",
+      "在移动平台间持续下落避险，抵达指定层数迎战横版 Boss。",
+      "查看仓库中的 docs/DEVELOPMENT_HISTORY.md、联机房间逻辑与 art-jobs/ 生成提示词记录。"
+    ]
+  },
+  "example:schichtwechsel": {
+    "description": "在马焦雷湖畔的芯片晶圆厂值诡异夜班，按 Shift 键在明亮洁净室与荒废的上一班次之间切换，顶着巡逻暗影按真实工艺顺序推进 4471 号晶圆。",
+    "aiUse": "Maurizio Odenwaeller 披露，代码、关卡设计、文案、程序化像素画与合成音效均在其指导下由 Claude Code（Anthropic Claude）生成。",
+    "steps": [
+      "在 itch.io 进入 22:00 交接班关卡，从交接车取走 4471 号加急晶圆。",
+      "按 Shift 切换班次穿过墙壁，同时避开上一班次在暗处巡逻的身影。",
+      "阅读 README 工艺表，对照八个班次关卡背后的真实半导体物理流程。"
+    ]
+  },
+  "example:astral-jump": {
+    "description": "在寂静钟楼中按住 Shift 灵魂出窍，让时间放缓并以光丝牵引穿过石墙，在 13 个像素平台房间中完成解谜与跳跃。",
+    "aiUse": "David7ce 说明，代码、程序化像素美术与合成音频由 OpenCode 和 Claude Code（调用 DeepSeek、GPT 与 Claude 模型）在作者的美术规范与色板指导下完成。",
+    "steps": [
+      "在 itch.io 体验开场交互教程，按住 Shift 离开躯体穿墙探索。",
+      "在出窍状态双击跳跃施展星界跳，在能量槽耗尽前越过障碍。",
+      "查看仓库中的 Phaser TypeScript 模块，了解纯逻辑状态系统如何与场景渲染分离。"
+    ]
+  },
+  "example:navigate-me": {
+    "description": "浓雾笼罩的夜班港口中无法直接操舵：通过微调两座无线电灯塔的相位差，让相长干涉在海面划出明亮航道，引导船只绕过暗礁与风暴。",
+    "aiUse": "Adrian Jaworek 在仓库致谢中注明由 Claude Code 与 Cursor 负责程序编写，并披露部分附加美术采用 AI 辅助创作，游戏设计由作者本人完成。",
+    "steps": [
+      "在 itch.io 开始夜班值守，用 A/D、方向键或鼠标滚轮调整灯塔相位。",
+      "让船只顺着最亮的干涉亮带航行，躲开暗礁、漩涡与洋流。",
+      "阅读 docs/GENERATOR.md，了解纯 Lua 海岸线生成器如何用模拟船长检验关卡公平性。"
+    ]
+  },
+  "example:fable-cities": {
+    "description": "在浏览器标签页中直接运行的 3D 城市建造游戏：规划道路、划分功能区并配置公共服务，实时观察人口、财政与需求变化。",
+    "aiUse": "仓库说明本作由 Claude Code 驱动多智能体团队协同构建与自查，仅基于原生 Three.js 与 CC0 素材，未使用传统商业游戏引擎。",
+    "steps": [
+      "打开网页版，沿海岸与河谷铺设初始干道。",
+      "划分住宅、商业与工业区，观察需求条、财政收支与人口增长。",
+      "查看仓库源码，了解模拟网格与 Three.js 渲染如何在无外部引擎下协作。"
+    ]
+  },
+  "example:utsuroi": {
+    "title": "Utsuroi / 移ろい",
+    "description": "从破晓走到黄昏，在 14 个章节中漫步京都传统木造宅院与庭园；滑动即拨动日光与四季流转，由原生 Three.js WebGL2 实时渲染。",
+    "aiUse": "Bill Chan 说明，运行 Claude Opus 5.5 的 Claude Code 编写了全部 Three.js 场景与着色器代码，作者把控美术方向并依截图和真机 GPU 帧耗时逐轮审查。",
+    "steps": [
+      "在浏览器步入京都宅院，通过滚动沿露地、走廊与室内空间穿行。",
+      "切换季节或推进时间，观察阳光拂过榻榻米、枯山水与桧木浴殿的光影变化。",
+      "阅读 README，了解 MeshStandardMaterial 着色器扩展与扫描材质管线。"
+    ]
+  },
+  "example:ponpoko-kart": {
+    "title": "Ponpoko Kart / ぽんぽこカート",
+    "description": "驾驶可爱动物卡丁车驰骋日本乡间赛道；地形、角色、车辆与背景音效全部由 Three.js 和 Web Audio 代码实时生成，零外部图片与音频文件。",
+    "aiUse": "作者 tanuu5 公开记录，本作使用 Claude Code 配合 Claude Opus 5.5 单次需求约 1 小时 55 分钟完成，并在 README 中公布了制作过程与 token 消耗。",
+    "steps": [
+      "打开 GitHub Pages 网页版，选择车手并在红色鸟居起跑线发车。",
+      "在乡间弯道漂移加速、体验滑翔路段，并与对手卡丁车竞速。",
+      "查看 MIT 开源仓库中的制作说明与程序化建模及音频代码。"
+    ]
+  },
+  "example:kalmar-wasteland": {
+    "description": "驾驶 V8 装甲拦截车穿梭在根据真实 OpenStreetMap 街道重建的末世卡尔马城中，在 Three.js 浏览器战场里迎击掠夺者。",
+    "aiUse": "Wasteland Builder 仓库说明，项目由 Claude Code 或 Codex 等 AI 编程智能体驱动，将真实城市地图与 Blender 建筑转换为可玩的 Three.js 战车游戏，并注明了 Suno 音频来源。",
+    "steps": [
+      "在浏览器打开 Kalmar Wasteland，在老城街道中开启自由漫游或战斗。",
+      "切换第一人称驾驶舱与追尾视角，体验机枪、火箭、氮气加速与小地图导航。",
+      "阅读 Wasteland Builder 仓库，了解 OpenStreetMap 数据转为 3D 战场的自动化流程。"
+    ]
+  },
+  "example:furnace-choir": {
+    "description": "基于 Babylon.js 与 TypeScript 打造的复古第一人称快节奏射击游戏：端起风箱霰弹枪杀入熔炉铸造厂，迎战巨型机械首领。",
+    "aiUse": "由 oryn-dev 开源发布，使用基于 Babylon.js 的 AI 游戏创作平台 Oryn 制作，由 AI 生成游戏代码与内容。",
+    "steps": [
+      "在浏览器打开 Furnace Choir，突破熔炉厂前期房间。",
+      "留意风箱霰弹枪的过热条，在熔岩池旁周旋并击败首领 The Mainspring。",
+      "查看 MIT 仓库源码，研究 Babylon.js 第一人称移动、复古贴图与敌人状态机。"
+    ]
+  },
+  "example:deep-salvage": {
+    "description": "在 Babylon.js 构建的阳光海底驾驶黄色微型潜艇，穿梭珊瑚礁与沉船残骸，用声呐搜寻补给箱并把打捞物资运回灯笼站。",
+    "aiUse": "由 oryn-dev 开源发布，基于 Babylon.js 的 AI 游戏平台 Oryn 构建，由 AI 生成核心场景代码与玩法逻辑。",
+    "steps": [
+      "在浏览器启动 Deep Salvage，使用 WASD 驾驶潜艇下潜至珊瑚海床。",
+      "沿航点搜寻补给箱与沉船，同时留意深度、电量与船体耐久表。",
+      "查看 MIT 仓库，了解水下雾效、光线与潜艇操控在 Babylon.js 中的实现。"
+    ]
+  },
+  "example:channel-6-night-shift": {
+    "description": "在 1987 年的地方电视台值夜班，盯紧面前的六台 CRT 监控屏幕，发现大厅、演播室与天台的诡异异常并在控制台及时上报。",
+    "aiUse": "由 oryn-dev 开源发布，通过基于 Babylon.js 的 AI 游戏平台 Oryn 制作，由 AI 生成 TypeScript 监控与异常系统。",
+    "steps": [
+      "在浏览器开始午夜值守，逐一检查从大厅到天台的六个监控画面。",
+      "发现物体移动、消失或出现异人时，在控制台选定位置与异常类型并按 Send 上报。",
+      "查看 MIT 仓库，学习 Babylon.js 多相机渲染纹理如何驱动 3D 控制室桌面。"
+    ]
+  },
+  "example:storm-county-tornado": {
+    "description": "化身龙卷风席卷 3D 乡村小镇：从农田上的细弱 EF0 漏斗起步，一路吞噬车辆与房屋壮大至 EF5 级超级风暴。",
+    "aiUse": "由 oryn-dev 开源发布，使用基于 Babylon.js 的 AI 游戏平台 Oryn 制作，由 AI 生成涡流物理、破坏表现与界面代码。",
+    "steps": [
+      "在浏览器打开 Storm County，操控初生龙卷风扫过农田、围栏与车辆。",
+      "升级至 EF3 以上并按空格触发 Surge 爆发，卷起整片街区建筑刷高破坏额。",
+      "查看 MIT 仓库，参考 Babylon.js 涡流受力与可破坏网格的实现方式。"
+    ]
+  },
+  "example:catvaders-from-mars": {
+    "description": "扮演外星猫驾驶飞碟掠过 3D 南瓜农场，用牵引光束吸走农夫、作物与谷仓不断壮大飞碟，横跨 20 个竖屏快节奏街机关卡。",
+    "aiUse": "作者 Ianis Tutunaru 公开记录，本作耗时 7 天完成：由 Claude Code 按任务单逐条编写全部代码、Blender 转换脚本与文档，并配合本地图像模型制作界面美术。",
+    "steps": [
+      "在 itch.io 打开网页版，拖动操控飞碟飞过农田。",
+      "先吸取南瓜与农夫蓄满成长槽，解锁更大体积的农场目标。",
+      "阅读仓库 README，了解作者 7 天按单驱动 Claude Code 与 Blender 管线的经验。"
+    ]
+  },
+  "example:echoes-of-velora": {
+    "description": "操控身处同一座阳光屋顶广场、却相隔两个世纪的两只猫，借助地面的发光时空镜面联动解开 3D 场景谜题。",
+    "aiUse": "由 Arne Franz 构思并主导方向，仓库公开说明大部分 TypeScript、Three.js 与 Web Audio 代码均由 OpenAI Codex 编写，并附带完整构建与测试记录。",
+    "steps": [
+      "打开网页版，在布满市集摊位与单轨列车的屋顶广场中走近发光传送镜。",
+      "在两个时代之间切换协作，让一侧屋顶的变化为另一侧打开通路。",
+      "阅读 MIT 开源仓库中的构建文档，了解 OpenAI Codex 参与 3D 解谜开发的实践。"
+    ]
+  },
+  "example:rail-jumper": {
+    "description": "低多边形 3D 铁轨无尽跑酷游戏：在三条并行铁路间闪转腾挪，躲开迎面驶来的列车、跃过路障并沿途收集金币。",
+    "aiUse": "作者 David Augustat 在 README 中明确注明，本作完全由 OpenAI Codex（GPT-6 Astra 与 GPT-5.6）以 vibe coding 方式编写完成。",
+    "steps": [
+      "打开 GitHub Pages 网页版，使用方向键或滑动在三条铁轨间快速变道。",
+      "跃过路障并冲上斜坡列车车顶，在车速提升时连吃金币。",
+      "查看 MIT 开源的 TypeScript + Three.js 代码，了解程序化轨道生成与碰撞判定。"
+    ]
+  },
+  "example:shiftland": {
+    "description": "3D 板块构造解谜游戏：沿轨道推拉彩色海岛板块，挤压隆起山峰供山羊栖息，拉开注入海水满足灯塔与浮标的靠海条件。",
+    "aiUse": "作者 Victor 说明，本作由 AI 编程智能体（Claude）负责方案设计与代码编写，作者负责选题、逐关试玩与审查把关。",
+    "steps": [
+      "在 itch.io 打开 Shiftland，沿轨道滑动彩色海岛板块。",
+      "利用板块碰撞隆起与拉开成海的规则，在标准步数内让所有地标达成条件。",
+      "查看仓库 README，了解 Game Off 2026 主题拆解与人机协作流程。"
+    ]
+  },
+  "example:vroom-citadel": {
+    "description": "驾驶尖刺战车在雷雨倾盆的悬浮高架桥上疾驰，冲过加速带并与巨型机械首领展开 3D 街机对决，美术与音效全由代码程序化生成。",
+    "aiUse": "Zac Acker 说明由本人设计并执导，借助 Claude Code 启动五个并行构建代理完成代码、原创程序化美术与音效开发。",
+    "steps": [
+      "打开 GitHub Pages 网页版，在车库挑选战车驶入赛道。",
+      "踩上高架桥加速带，收集星星并与机械巨蛇首领周旋。",
+      "查看 MIT 仓库中的 SPEC.md 与版本记录，了解五代理并行开发 Claude Code 的流程。"
+    ]
+  },
+  "example:desperation-web": {
+    "description": "由虚幻 5 课程关卡重制而来的 Three.js 第一人称潜行恐怖网页降维版：举着手电筒潜入废弃军事研究所，恢复电力、寻找门禁卡并悄然逃生。",
+    "aiUse": "作者在 README 中明确注明，这款浏览器降维版使用 Claude Code 构建，按原虚幻 5 关卡布局在网页中还原了房间、柜子与拾取物。",
+    "steps": [
+      "在 itch.io 打开网页版，借手电筒微光探索昏暗的研究所走廊。",
+      "寻找电源开关与门禁卡，利用储物柜躲避黑暗中的未知生物。",
+      "查看仓库 js/ 源码与单文件打包脚本，了解 3D 场景如何轻量化迁移至浏览器。"
+    ]
+  },
+  "example:zhuv": {
+    "description": "基于 Godot 4.7 与 Jolt 物理的 3D 越野筑路救援游戏：洪水与滑坡切断了山村道路，驾驶工程车勘探地形、使用绞盘脱困、铺路架桥打通生命线。",
+    "aiUse": "作者在仓库说明中披露，代码、文本与程序化 3D 美术由 Claude Code 编写，音效采用 CC0 素材。",
+    "steps": [
+      "在 itch.io 打开网页版，从铁路站点出发勘察被洪水冲毁的山路。",
+      "使用鼠标瞄准的绞盘（F 键）与修路工具清理滑坡、铺设碎石并搭建桥梁。",
+      "查看 Godot 4.7 仓库，研究程序化山地地形与 Jolt 车辆物理配置。"
+    ]
+  },
+  "example:winter-holidays-shift": {
+    "description": "在 3D Godot 4.7 房间中操控神奇的 RGB 显像管投影仪，切换红绿蓝色彩波段对齐重叠幻影，将杂乱房间点缀成新年节日空间。",
+    "aiUse": "作者 LiaOxalid 在 README 中注明，GDScript 代码在 Claude（Anthropic）协助下编写，并由作者亲自修改完善。",
+    "steps": [
+      "在 itch.io 启动网页版，环顾挂满彩灯的冬季房间。",
+      "按 Shift 切换红、绿、蓝投影通道，对齐隐藏物件并聆听随操作变化的配乐。",
+      "查看 MIT 开源 Godot 4.7 工程，了解分色通道视觉切换与场景逻辑。"
+    ]
+  },
+  "example:leafline": {
+    "description": "基于虚幻引擎 5.8 与 C++ 打造的 3D 切叶蚁攀树冒险：树干、枝叶、风场与气味路径全部由 C++ 程序化网格与着色器生成，不含任何贴图文件。",
+    "aiUse": "作者 InventivetalentDev 在仓库 AI 说明中披露，由单人统筹并指导 AI 编程智能体（Claude、Codex）编写了绝大部分 C++ 代码，概念图与主视觉亦由 AI 辅助生成。",
+    "steps": [
+      "前往 itch.io 下载 Game Off 2026 版本，扮演切叶蚁沿巨树主干向上攀爬。",
+      "循着气味路径穿梭枝叶，在阳光与风势变化中探索树冠。",
+      "浏览 MIT 开源的虚幻 5.8 C++ 源码，研究零贴图 ProceduralMeshComponent 程序化生态构建。"
+    ]
+  },
+  "example:zombi-craft": {
+    "description": "在 Three.js 打造的 3D 体素村庄中建造并守卫城墙：网页版支持单人游玩，Windows 与 Android 端还可局域网联机，由一方筑防、一方率领亡灵进攻。",
+    "aiUse": "作者 Makar200410 在提交记录中披露，游戏本体使用 Claude Code 开发，配套网站与分发工具使用 OpenAI Codex 完成。",
+    "steps": [
+      "打开网页版进入体素村庄单人模式。",
+      "采集方块并加固村落围墙，迎战黄昏后涌来的僵尸与紫光死灵法师。",
+      "查看仓库源码，了解 Three.js 体素渲染与局域网联机房间的实现方式。"
+    ]
+  },
+  "example:koa-sky-zoo": {
+    "description": "驾驶热气球往返浮空岛屿的 3D Godot 奇幻生态摄影游戏：用取景框拍摄小熊猫与海底生物，再回到村落电影院放映你的生态短片。",
+    "aiUse": "制作人 Thane Fitzgerald 在 itch.io 与 GitHub 公开披露，应用代码、图像、音效与文案均在其指导下使用 ChatGPT 与 Codex 等 AI 工具生成。",
+    "steps": [
+      "从 itch.io 下载免费 Windows 11 测试版，驾驶热气球飞向 Emerald Canopy。",
+      "将小熊猫套入金色对焦框内拍照并录制生态短片。",
+      "飞回 Mistvale 村落影院放映作品，并查阅公开 Godot 仓库了解工程结构。"
+    ]
+  },
+  "example:pocket-salvage": {
+    "description": "在像素风 Godot 废料场操控摇摆行车吊臂，在工具台切换电磁铁与机械爪，趁倒计时结束前把铜、橡胶和钢铁废料精准分拣入箱。",
+    "aiUse": "作者 RaresKeY 与 Dale Mooney 披露使用 Claude 和 Codex 编写 Godot 游戏代码，并配合自研工具 Bitwright 制作像素美术，提示词与提交记录均公开在仓库中。",
+    "steps": [
+      "打开网页版点击 Start 启用音效，操控磁铁吊臂吊起钢铁废料。",
+      "前往左侧工具台切换抓爪，将铜件与橡胶分别投入对应颜色料箱。",
+      "查看公开 Godot 仓库中的提示词、吊绳物理与桌面端发布包。"
+    ]
+  },
+  "example:dvandva-hyde": {
+    "description": "维多利亚哥特风 Godot 4.7 卡牌构筑游戏：每个夜晚都在杰基尔博士的实验室与海德先生的暗巷间撕裂，权衡牌组、墨渍侵蚀与炼金器具。",
+    "aiUse": "作者 madki 在仓库 README 中明确说明本作采用 Claude Code 辅助 Godot 开发，并记录了相应的工程配置。",
+    "steps": [
+      "在 itch.io 打开 Dvandva，完成三回合夜晚对局，体会双重人格切换。",
+      "黎明进入实验室商店，购买 Reason、Piety、Balance 卡牌与酒精灯等器具。",
+      "查看 Godot 4.7 仓库，了解牌组规则、双面状态机与 Web 导出配置。"
+    ]
+  },
+  "example:i-am-hell": {
+    "title": "I Am Hell / 我即是地狱",
+    "description": "没有任何直接攻击手段的 2D 横版动作平台游戏：主动诱敌出手，在攻击命中的瞬间按 Shift 互换位置，借敌之矛攻敌之盾。",
+    "aiUse": "作者 lvyuchuiyi 在 AI 披露章节注明，使用 OpenAI Codex 辅助代码审查、缺陷诊断、修复落地与文档编写，玩法与关卡设计由作者独立主导。",
+    "steps": [
+      "在 itch.io 启动游戏，用 A/D、空格与鼠标瞄准引诱敌人发起攻击。",
+      "在攻击落身瞬间按下 Shift 或鼠标左键触发 Perfect Shift 完美换位。",
+      "查阅 Godot 4.7 仓库，了解换位顿帧、黑白漫画冲击帧与单屏关卡结构。"
+    ]
+  },
+  "example:payload-protocol": {
+    "description": "Godot 4.7 太空货舱装箱策略解谜游戏：接下运输合约并把易碎晶体、冷却管与危险品码进货舱，提前预判跃迁惯性滑移以免碰撞炸舱。",
+    "aiUse": "作者在 itch.io 官方页面明确披露代码与文本使用了 AI 辅助，并在代码仓库中公开了 CLAUDE.md 架构规范。",
+    "steps": [
+      "在 itch.io 打开游戏，在左侧接取运输合约并将货物拖入货舱网格。",
+      "观察货舱上方的跃迁滑移方向，购置夹具或防震海绵后点击 Launch 起航。",
+      "查看 Godot 4.7 仓库与 CLAUDE.md，了解货物滑移结算与合约经济逻辑。"
+    ]
+  },
+  "example:two-realities": {
+    "description": "使用 Go 与 Ebitengine 编写的双重世界节奏平台游戏：在温暖的黄色世界与冰冷的灰色世界间切换，收集碎片归来并挑战 13 个手工关卡与最终首领。",
+    "aiUse": "作者 Caio Carvalho 在 README 的 AI 使用说明中披露，本作由 Claude Code 协助开发，未使用任何 AI 图像或音频生成模型，画面与合成配乐均由 Go 代码生成。",
+    "steps": [
+      "在 itch.io 启动 WebAssembly 网页版，体验黄色世界的基础移动与跳跃。",
+      "切换至灰色世界跨越虚线平台，拾取黄色碎片以便切回原世界。",
+      "浏览仓库 internal/ 下的纯 Go 模块，学习物理、节拍时钟与合成器音乐实现。"
+    ]
+  },
+  "example:highrise-city": {
+    "description": "Python 与 pygame-ce 打造的浮空岛等距 2048 城市建造游戏：合并同级木屋与高楼，赚取金币、扩张地块并迈向下一个时代。",
+    "aiUse": "作者 vectorviolet 披露使用 Claude Code 辅助编程，并使用 OpenAI Codex 生成建筑、道具与地砖美术（经后期处理并以 MIT 协议开源）。",
+    "steps": [
+      "从 itch.io 或 GitHub Releases 下载客户端，在绿地浮空岛上放置初始小屋。",
+      "合并相同等级的建筑建造高塔，使用扩张与加速按钮升级城镇。",
+      "查看带 CI 与测试覆盖率的 MIT 开源 Python + pygame-ce 代码库。"
+    ]
+  },
+  "example:chokepoint-td": {
+    "description": "Python 与 pygame-ce 开发的 2D 塔防游戏：沿蜿蜒通道布设并升级机枪、导弹与激光炮塔，守住 25 波递进敌军并挑战无尽模式。",
+    "aiUse": "作者 vectorviolet 说明使用 Claude Code 作为编程助手，由本人负责玩法设计、美术把关、实机试玩与代码审查。",
+    "steps": [
+      "前往 itch.io 获取游戏，在道路拐角部署初始防御塔。",
+      "利用每波赏金升级炮塔并调用空袭支援，守过 25 波敌袭。",
+      "查看 MIT 开源 Python 仓库，研究寻路、索敌与单元测试实现。"
+    ]
+  },
+  "example:standoff-coop": {
+    "description": "支持单人或最多 4 人联机的俯视角丧尸射击游戏：选购步枪、霰弹枪并布设路障，在 Python + pygame-ce 战场上守卫基地抵御尸潮。",
+    "aiUse": "作者 vectorviolet 披露采用 Claude Code 辅助编写代码，商店封面使用 Google Gemini 生成并以 MIT 开源，场景与角色素材来自 Kenney。",
+    "steps": [
+      "从 itch.io 下载游戏，挑选八名角色之一开启单人离线或联机房间。",
+      "迎战丧尸波次，购买强力武器并按 E 键预览与放置防御路障。",
+      "查阅 MIT 开源 Python 仓库，了解多人联机房间与波次刷怪逻辑。"
+    ]
+  },
+  "example:sushi-parade": {
+    "description": "Phaser 与 TypeScript 制作的一键回转寿司益智小店：看准狐狸、浣熊、兔子与小熊食客的点单气泡，在传送带滑过时精准出餐。",
+    "aiUse": "作者 Ianis Tutunaru 公开记录，本作 4 天内由 Claude Code 按任务单编写全部代码、工具与文档，精灵图与配乐则由本地 ComfyUI 图像和音乐模型生成。",
+    "steps": [
+      "在 itch.io 打开网页版，观察吧台前动物食客头顶的点单需求。",
+      "趁寿司盘滑过传送带时一键点选对应菜品，避免进度条爆满。",
+      "查看仓库中的 Phaser 源码以及 art/ 目录下附带的 ComfyUI 资产工作流。"
+    ]
+  },
+  "example:night-baseball": {
+    "title": "Night Baseball / 熱闘ナイター・ベースボール",
+    "description": "零外部依赖的日系 Q 版夜间棒球网页游戏：在好球带内瞄准来球挥棒、强振或触击，画面与配音全由原生 Canvas 2D 与 Web Audio 实现。",
+    "aiUse": "作者在 README 中明确注明使用 Claude Code 完成 AI 辅助开发，并专设章节记录开发心得，全程不含任何外部库、图片或音频文件。",
+    "steps": [
+      "打开 GitHub Pages 网页版，移动黄色击球光标瞄准好球带内的来球。",
+      "抓住投球过垒的瞬间按空格或点击挥棒，也可按 X 强振或 B 触击。",
+      "阅读 README 中的 Claude Code 开发说明，查看零依赖 Canvas 2D 代码。"
+    ]
+  },
+  "example:chroma-swarm": {
+    "description": "融合太空侵略者、小蜜蜂与小行星玩法的霓虹矢量街机射击游戏：在零依赖原生 Canvas 2D 星空中连击刷倍率、跃迁超空间并挑战波次首领。",
+    "aiUse": "作者 Roberto Micarelli 说明，本作完全使用 Claude Code（主要通过多智能体并行协作）构建，无任何 npm 依赖或外部素材文件。",
+    "steps": [
+      "打开 Vercel 网页版，驾驶霓虹战机穿梭在敌机编队之间。",
+      "持续连杀拉高得分倍率，权衡超空间跃迁风险并击破波次首领。",
+      "查看 MIT 开源仓库中的原生 ES 模块源码与多代理开发说明。"
+    ]
+  },
+  "example:shift-neon-gravity": {
+    "description": "霓虹极简重力翻转平台动作游戏：在 8 个布满尖刺的霓虹密室中随时颠倒重力，每次翻转都会让 Web Audio 合成芯片配乐实时升高八度。",
+    "aiUse": "作者在 README 中说明，游戏代码与文本在 Claude（Anthropic）协助下完成，所有霓虹画面与音乐均在运行时由代码生成。",
+    "steps": [
+      "在 itch.io 启动游戏，按 Shift 或空格在天花板与地面之间翻转重力。",
+      "沿途收集金色棱晶、规避尖刺通道，并刷新 8 个关卡的速通计时。",
+      "查看 MIT 开源仓库，了解重力翻转如何实时联动 Web Audio 八度音调变化。"
+    ]
+  },
+  "example:shift-echo": {
+    "description": "零依赖 Canvas 2D 建筑空间解谜游戏：穿行于重叠现实的废弃档案馆，按下 Shift 让刚刚走过的轨迹化作“回声”替身，踩住机关并打开黄铜拱门。",
+    "aiUse": "OnlyGenreStudio 在 README 中明确披露本作采用 AI 辅助制作管线开发，使用自研零依赖 Canvas 2D 与 Web Audio 引擎。",
+    "steps": [
+      "在 itch.io 打开游戏，在石灰岩网格档案室中走动以录制行动轨迹。",
+      "按下 Shift 召唤青色 Echo 复现你的脚步踩住机关，趁门开启时走向出口拱门。",
+      "查看 MIT 静态仓库，研究双层现实平面渲染与路径回放器的实现。"
+    ]
+  },
+  "example:scilly-scope": {
+    "description": "面向 GitHub Game Off 2025 的 Web Audio 示波器听音解谜游戏：一边聆听旋律一边观察绿色示波器波形，用字母钢琴键盘还原隐藏的俳句诗篇。",
+    "aiUse": "作者 Sarah Rosanna Busch 在 README 的 About 部分说明，本作由单人使用纯 HTML/CSS/JS 并借助 GitHub Copilot 加速开发完成。",
+    "steps": [
+      "在 itch.io 打开游戏，点击 Play Hidden Haiku 聆听整首隐藏俳句的音高旋律。",
+      "任选一个隐藏单词，用字母键盘录制相同频率的音符并对照示波器波形验证。",
+      "查看公开仓库，了解 Web Audio 振荡器与实时 Canvas 示波器的接线方式。"
+    ]
+  },
+  "example:agentic-game-factory-demo": {
+    "description": "Agentic Game Factory 开源教程配套的 16-bit 像素冬夜平台游戏：操控手捧礼物的蓝胡子法师在极光与圆月下跃过雪屋与松林，收集水晶碎片。",
+    "aiUse": "hackers&wizards 在仓库中完整公开了使用 Claude Code 或 Codex 进行规划、分步实现与自动验收的 CLAUDE.md 规则、技能集和可玩示例。",
+    "steps": [
+      "打开 GitHub Pages 网页版，操控冬日法师跃过积雪平台收集水晶。",
+      "查看仓库中的 CLAUDE.md、规则文件与自动测试命令。",
+      "对照示例游戏源码与智能体评审流程，了解如何让代理自测并打磨玩法。"
+    ]
+  },
+  "example:five-powers-1942": {
+    "description": "致敬《轴心国与同盟国》的浏览器二战大战略桌游：在 1942 世界地图上采购部队、筹划海陆战役并推进回合，还支持自备密钥与会谈判的 LLM 指挥官对弈。",
+    "aiUse": "作者 hayneian000 在提交说明中披露，大部分 TypeScript 代码由基于 Muse Spark 的 AI 编程代理通过多轮 PR 编写，并由作者逐一审查合入。",
+    "steps": [
+      "打开 GitHub Pages 棋盘，在 1942 世界地图的采购阶段花费 IPC 购置部队。",
+      "依次推进进攻、战斗结算、调度与部署阶段，争夺关键陆海战区。",
+      "查看 MIT 开源 TypeScript 仓库及 PR 历史，了解规则引擎与 LLM 指挥官接口。"
+    ]
+  },
+  "example:jumi-eats-cans": {
+    "title": "Jumi Games / 焗米吃罐头与拳击场",
+    "description": "围绕橘白猫“焗米”打造的免费像素网页小游戏合集：在像素世界里抢罐头、改写芯片，还能站上拳击台单挑扫地机器人与水枪怪。",
+    "aiUse": "jumi-games 维护者在提交说明中披露，几乎全部原生 JavaScript 与代码绘制像素精灵均由 AI 智能体团队与 GitHub Copilot 编写。",
+    "steps": [
+      "打开网页版，用键盘或屏幕虚拟按钮操控橘白猫焗米行动。",
+      "体验吃罐头探索以及拳击场对抗扫地机器人的轻重击与必杀连招。",
+      "查看 MIT 开源仓库，了解纯代码像素绘图与配套 MCP 服务接入。"
+    ]
+  },
+  "example:abyssal-reel": {
+    "description": "HTML5 Canvas 深海垂钓街机游戏：将发光鱼钩从阳光海港一路下放至 320 米以上的无尽深渊，避开水母、捕捉悬赏珍珠扇贝，解锁 6 艘船只与 16 种鱼类图鉴。",
+    "aiUse": "作者 shihebamrii 在提交记录中明确说明本作使用 Gemini 基于 HTML5 Canvas 构建，并在仓库中完整公开了 TypeScript 源码、测试与素材溯源。",
+    "steps": [
+      "在浏览器打开 Abyssal Reel，于阳光海港抛竿冲刺 40 米目标深度。",
+      "操控下沉鱼钩绕开水母，瞄准发光珍珠扇贝等悬赏目标并收线入账。",
+      "查看 MIT 开源 TypeScript 仓库，了解深度合约、鱼群图鉴与测试脚本。"
+    ]
   }
 }
