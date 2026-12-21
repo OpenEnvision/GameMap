@@ -169,6 +169,39 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Godot · Animate a sprite with a shader | Godot Engine | brand | [Primary source](https://docs.godotengine.org/en/4.7/tutorials/shaders/your_first_shader/your_first_2d_shader.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
 | Bevy · Draw a star from colored vertices | Bevy | brand | [Primary source](https://bevy.org/examples/2d-rendering/mesh2d-manual/) | [Original image](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
 | Unity · Happy Harvest 2D Sample | Unity | brand | [Primary source](https://unity.com/blog/games/happy-harvest-demo-latest-2d-techniques) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
+| The Evolution of Trust | ncase | creator | [Primary source](https://github.com/ncase/trust) | No published project mark | Maintainer name only |
+| Duelyst (Open Source) | open-duelyst | creator | [Primary source](https://github.com/open-duelyst/duelyst) | No published project mark | Maintainer name only |
+| Friday Night Funkin' | FunkinCrew | creator | [Primary source](https://github.com/FunkinCrew/Funkin) | No published project mark | Maintainer name only |
+| We Become What We Behold | ncase | creator | [Primary source](https://github.com/ncase/wbwwb) | No published project mark | Maintainer name only |
+| Parable of the Polygons | ncase | creator | [Primary source](https://github.com/ncase/polygons) | No published project mark | Maintainer name only |
+| Tanks of Freedom | w84death | creator | [Primary source](https://github.com/w84death/Tanks-of-Freedom) | No published project mark | Maintainer name only |
+| Nothing To Hide | ncase | creator | [Primary source](https://github.com/ncase/nothing-to-hide) | No published project mark | Maintainer name only |
+| Unitystation | unitystation | creator | [Primary source](https://github.com/unitystation/unitystation) | No published project mark | Maintainer name only |
+| Starship Olympics | notapixelstudio | creator | [Primary source](https://github.com/notapixelstudio/starship-olympics) | No published project mark | Maintainer name only |
+| Baystation 12 | Baystation12 | creator | [Primary source](https://github.com/Baystation12/Baystation12) | No published project mark | Maintainer name only |
+| Goonstation | goonstation | creator | [Primary source](https://github.com/goonstation/goonstation) | No published project mark | Maintainer name only |
+| Synergism | Pseudo-Corp | creator | [Primary source](https://github.com/Pseudo-Corp/SynergismOfficial) | No published project mark | Maintainer name only |
+| Gish (Open Source) | blinry | creator | [Primary source](https://github.com/blinry/gish) | No published project mark | Maintainer name only |
+| ROTA: Bend Gravity | HarmonyHoney | creator | [Primary source](https://github.com/HarmonyHoney/ROTA) | No published project mark | Maintainer name only |
+| Coming Out Simulator 2014 | ncase | creator | [Primary source](https://github.com/ncase/coming-out-simulator-2014) | No published project mark | Maintainer name only |
+| Worlds Upon The Wind | max99x | creator | [Primary source](https://github.com/max99x/wutw-public) | No published project mark | Maintainer name only |
+| Abuse (1996 SDL2 Port) | antrad | creator | [Primary source](https://github.com/antrad/Abuse_1996) | No published project mark | Maintainer name only |
+| 0h n0 | Q42 | creator | [Primary source](https://github.com/Q42/0hn0) | No published project mark | Maintainer name only |
+| Minilens | KOBUGE-Games | creator | [Primary source](https://github.com/KOBUGE-Games/minilens) | No published project mark | Maintainer name only |
+| A/B Street | a-b-street | creator | [Primary source](https://github.com/a-b-street/abstreet) | No published project mark | Maintainer name only |
+| Robocode | robo-code | creator | [Primary source](https://github.com/robo-code/robocode) | No published project mark | Maintainer name only |
+| Wolfcha | oil-oil | creator | [Primary source](https://github.com/oil-oil/wolfcha) | No published project mark | Maintainer name only |
+| Habitat | Museum-of-Art-and-Digital-Entertainment | creator | [Primary source](https://github.com/Museum-of-Art-and-Digital-Entertainment/habitat) | No published project mark | Maintainer name only |
+| orb.farm | MaxBittker | creator | [Primary source](https://github.com/MaxBittker/orb.farm) | No published project mark | Maintainer name only |
+| Mr. Rescue | SimonLarsen | creator | [Primary source](https://github.com/SimonLarsen/mrrescue) | No published project mark | Maintainer name only |
+| Cortex Command Community Project | cortex-command-community | creator | [Primary source](https://github.com/cortex-command-community/Cortex-Command-Community-Project) | No published project mark | Maintainer name only |
+| Robocode Tank Royale | robocode-dev | creator | [Primary source](https://github.com/robocode-dev/tank-royale) | No published project mark | Maintainer name only |
+| Emberwind | operasoftware | creator | [Primary source](https://github.com/operasoftware/Emberwind) | No published project mark | Maintainer name only |
+| Anuto | mjaun | creator | [Primary source](https://github.com/mjaun/android-anuto) | No published project mark | Maintainer name only |
+| Galaxy of Drones | galaxyofdrones | creator | [Primary source](https://github.com/galaxyofdrones/galaxyofdrones) | No published project mark | Maintainer name only |
+| Classic Blades of Exile | calref | creator | [Primary source](https://github.com/calref/cboe) | No published project mark | Maintainer name only |
+| Open Realm of Stars | tuomount | creator | [Primary source](https://github.com/tuomount/Open-Realms-of-Stars) | No published project mark | Maintainer name only |
+| ArchaicQuest II | ArchaicQuest | creator | [Primary source](https://github.com/ArchaicQuest/ArchaicQuest-II) | No published project mark | Maintainer name only |
 | Scenario | Scenario | brand | [Primary source](https://github.com/scenario-labs/Scenario-Unity) | [Original image](https://avatars.githubusercontent.com/u/71755875?s=200&v=4) | <code>logos/scenario-69c44818c77c.png</code> |
 | Pixelorama | Orama Interactive / Pixelorama | brand | [Primary source](https://pixelorama.org/) | [Original image](https://pixelorama.org/img/favicon.ico) | <code>logos/pixelorama-bc991e5e0176.ico</code> |
 | LDtk | Deepnight Games / LDtk | brand | [Primary source](https://ldtk.io/) | [Original image](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
@@ -224,6 +257,23 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | glTF · Inspect layered materials on a toy car | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
 | Game Animation Sample · Motion Matching project | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/game-animation-sample-project-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Electric Dreams · Procedural forest project | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/electric-dreams-environment-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| Amnesia: A Machine for Pigs | FrictionalGames | creator | [Primary source](https://github.com/FrictionalGames/AmnesiaAMachineForPigs) | No published project mark | Maintainer name only |
+| Koil | tsoding | creator | [Primary source](https://github.com/tsoding/koil) | No published project mark | Maintainer name only |
+| Gameplay Football | BazkieBumpercar | creator | [Primary source](https://github.com/BazkieBumpercar/GameplayFootball) | No published project mark | Maintainer name only |
+| Rhythia | Rhythia | creator | [Primary source](https://github.com/Rhythia/Client) | No published project mark | Maintainer name only |
+| Server Survival | pshenok | creator | [Primary source](https://github.com/pshenok/server-survival) | No published project mark | Maintainer name only |
+| Delver | Interrupt | creator | [Primary source](https://github.com/Interrupt/delverengine) | No published project mark | Maintainer name only |
+| Vangers | KranX | creator | [Primary source](https://github.com/KranX/Vangers) | No published project mark | Maintainer name only |
+| Backdooms | Kuberwastaken | creator | [Primary source](https://github.com/Kuberwastaken/backdooms) | No published project mark | Maintainer name only |
+| Perimeter | KD-lab-Open-Source | creator | [Primary source](https://github.com/KD-lab-Open-Source/Perimeter) | No published project mark | Maintainer name only |
+| Chase Whisply | tvbarthel | creator | [Primary source](https://github.com/tvbarthel/ChaseWhisplyProject) | No published project mark | Maintainer name only |
+| 3D Hartwig Chess Set | juliangarnier | creator | [Primary source](https://github.com/juliangarnier/3d-hartwig-chess-set) | No published project mark | Maintainer name only |
+| Little Big Adventure 2 Classic | 2point21 | creator | [Primary source](https://github.com/2point21/lba2-classic) | No published project mark | Maintainer name only |
+| MechaHamster | google | creator | [Primary source](https://github.com/google/mechahamster) | No published project mark | Maintainer name only |
+| Little Big Adventure 1 Classic | 2point21 | creator | [Primary source](https://github.com/2point21/lba1-classic) | No published project mark | Maintainer name only |
+| Pie Noon | google | creator | [Primary source](https://github.com/google/pienoon) | No published project mark | Maintainer name only |
+| Zooshi | google | creator | [Primary source](https://github.com/google/zooshi) | No published project mark | Maintainer name only |
+| Captain Blood | storm-devs | creator | [Primary source](https://github.com/storm-devs/captain-blood) | No published project mark | Maintainer name only |
 | Meshy API | Meshy | brand | [Primary source](https://www.meshy.ai/media-kit) | [Original image](https://cdn.meshy.ai/ti_w%3A2048%2Cq%3A75/landing-assets/media-kit/meshy-logo-general.webp) | <code>logos/meshy-a8d0b59eb31a.webp</code> |
 | HY-Motion 1.0 | Tencent Hunyuan | brand | [Primary source](https://github.com/Tencent-Hunyuan/HY-Motion-1.0) | [Original image](https://avatars.githubusercontent.com/u/210980732?v=4) | <code>logos/tencent-hunyuan-547abf65938b.png</code> |
 | ActorCore AccuRIG | Reallusion / ActorCore | brand | [Primary source](https://www.reallusion.com/auto-rig/accurig/) | [Original image](https://www.reallusion.com/auto-rig/accurig/includes/images/auto-rig/logo-accurig-atc.png) | <code>logos/accurig-1cd5c9f82764.png</code> |
@@ -1073,6 +1123,138 @@ Bevy maintains the indexed star mesh example and publishes the Rust implementati
 
 The official Unity organization avatar identifies this Unity-published sample project.
 
+### The Evolution of Trust
+
+Open-source game repository maintained by ncase. No generated logo or maintainer portrait is used.
+
+### Duelyst (Open Source)
+
+Open-source game repository maintained by open-duelyst. No generated logo or maintainer portrait is used.
+
+### Friday Night Funkin'
+
+Open-source game repository maintained by FunkinCrew. No generated logo or maintainer portrait is used.
+
+### We Become What We Behold
+
+Open-source game repository maintained by ncase. No generated logo or maintainer portrait is used.
+
+### Parable of the Polygons
+
+Open-source game repository maintained by ncase. No generated logo or maintainer portrait is used.
+
+### Tanks of Freedom
+
+Open-source game repository maintained by w84death. No generated logo or maintainer portrait is used.
+
+### Nothing To Hide
+
+Open-source game repository maintained by ncase. No generated logo or maintainer portrait is used.
+
+### Unitystation
+
+Open-source game repository maintained by unitystation. No generated logo or maintainer portrait is used.
+
+### Starship Olympics
+
+Open-source game repository maintained by notapixelstudio. No generated logo or maintainer portrait is used.
+
+### Baystation 12
+
+Open-source game repository maintained by Baystation12. No generated logo or maintainer portrait is used.
+
+### Goonstation
+
+Open-source game repository maintained by goonstation. No generated logo or maintainer portrait is used.
+
+### Synergism
+
+Open-source game repository maintained by Pseudo-Corp. No generated logo or maintainer portrait is used.
+
+### Gish (Open Source)
+
+Open-source game repository maintained by blinry. No generated logo or maintainer portrait is used.
+
+### ROTA: Bend Gravity
+
+Open-source game repository maintained by HarmonyHoney. No generated logo or maintainer portrait is used.
+
+### Coming Out Simulator 2014
+
+Open-source game repository maintained by ncase. No generated logo or maintainer portrait is used.
+
+### Worlds Upon The Wind
+
+Open-source game repository maintained by max99x. No generated logo or maintainer portrait is used.
+
+### Abuse (1996 SDL2 Port)
+
+Open-source game repository maintained by antrad. No generated logo or maintainer portrait is used.
+
+### 0h n0
+
+Open-source game repository maintained by Q42. No generated logo or maintainer portrait is used.
+
+### Minilens
+
+Open-source game repository maintained by KOBUGE-Games. No generated logo or maintainer portrait is used.
+
+### A/B Street
+
+Open-source game repository maintained by a-b-street. No generated logo or maintainer portrait is used.
+
+### Robocode
+
+Open-source game repository maintained by robo-code. No generated logo or maintainer portrait is used.
+
+### Wolfcha
+
+Open-source game repository maintained by oil-oil. No generated logo or maintainer portrait is used.
+
+### Habitat
+
+Open-source game repository maintained by Museum-of-Art-and-Digital-Entertainment. No generated logo or maintainer portrait is used.
+
+### orb.farm
+
+Open-source game repository maintained by MaxBittker. No generated logo or maintainer portrait is used.
+
+### Mr. Rescue
+
+Open-source game repository maintained by SimonLarsen. No generated logo or maintainer portrait is used.
+
+### Cortex Command Community Project
+
+Open-source game repository maintained by cortex-command-community. No generated logo or maintainer portrait is used.
+
+### Robocode Tank Royale
+
+Open-source game repository maintained by robocode-dev. No generated logo or maintainer portrait is used.
+
+### Emberwind
+
+Open-source game repository maintained by operasoftware. No generated logo or maintainer portrait is used.
+
+### Anuto
+
+Open-source game repository maintained by mjaun. No generated logo or maintainer portrait is used.
+
+### Galaxy of Drones
+
+Open-source game repository maintained by galaxyofdrones. No generated logo or maintainer portrait is used.
+
+### Classic Blades of Exile
+
+Open-source game repository maintained by calref. No generated logo or maintainer portrait is used.
+
+### Open Realm of Stars
+
+Open-source game repository maintained by tuomount. No generated logo or maintainer portrait is used.
+
+### ArchaicQuest II
+
+Open-source game repository maintained by ArchaicQuest. No generated logo or maintainer portrait is used.
+
 ### Scenario
 
 Official Scenario organization mark. The public Unity integration belongs to scenario-labs, whose organization links to scenario.com.
@@ -1292,6 +1474,74 @@ Epic Games publishes this Unreal Engine sample and provides its Fab download.
 ### Electric Dreams · Procedural forest project
 
 Epic Games publishes this Unreal Engine sample and provides its Fab download.
+
+### Amnesia: A Machine for Pigs
+
+Open-source game repository maintained by FrictionalGames. No generated logo or maintainer portrait is used.
+
+### Koil
+
+Open-source game repository maintained by tsoding. No generated logo or maintainer portrait is used.
+
+### Gameplay Football
+
+Open-source game repository maintained by BazkieBumpercar. No generated logo or maintainer portrait is used.
+
+### Rhythia
+
+Open-source game repository maintained by Rhythia. No generated logo or maintainer portrait is used.
+
+### Server Survival
+
+Open-source game repository maintained by pshenok. No generated logo or maintainer portrait is used.
+
+### Delver
+
+Open-source game repository maintained by Interrupt. No generated logo or maintainer portrait is used.
+
+### Vangers
+
+Open-source game repository maintained by KranX. No generated logo or maintainer portrait is used.
+
+### Backdooms
+
+Open-source game repository maintained by Kuberwastaken. No generated logo or maintainer portrait is used.
+
+### Perimeter
+
+Open-source game repository maintained by KD-lab-Open-Source. No generated logo or maintainer portrait is used.
+
+### Chase Whisply
+
+Open-source game repository maintained by tvbarthel. No generated logo or maintainer portrait is used.
+
+### 3D Hartwig Chess Set
+
+Open-source game repository maintained by juliangarnier. No generated logo or maintainer portrait is used.
+
+### Little Big Adventure 2 Classic
+
+Open-source game repository maintained by 2point21. No generated logo or maintainer portrait is used.
+
+### MechaHamster
+
+Open-source game repository maintained by google. No generated logo or maintainer portrait is used.
+
+### Little Big Adventure 1 Classic
+
+Open-source game repository maintained by 2point21. No generated logo or maintainer portrait is used.
+
+### Pie Noon
+
+Open-source game repository maintained by google. No generated logo or maintainer portrait is used.
+
+### Zooshi
+
+Open-source game repository maintained by google. No generated logo or maintainer portrait is used.
+
+### Captain Blood
+
+Open-source game repository maintained by storm-devs. No generated logo or maintainer portrait is used.
 
 ### Meshy API
 

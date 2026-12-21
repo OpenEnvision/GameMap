@@ -1867,5 +1867,205 @@
   "resource:godot-interactive-music": {
     "summary": "同步播放音乐分轨，在场景气氛变紧张时逐渐突出鼓声。",
     "detail": "导出起点和时长相同的旋律与鼓点循环，放入同一个 AudioStreamSynchronized 资源。用 AudioStreamPlayer 一次启动两轨，玩家接近危险区域时通过 set_sync_stream_volume 提高鼓轨音量。连续试听几次循环接缝。只要有分轨在循环，播放就会继续，因此还要检查场景结束时音乐能否按时停止。"
+  },
+  "resource:ncase-trust": {
+    "summary": "屡获殊荣的交互式博弈论游戏体验，通过可玩的重复囚徒困境回合探索合作、背叛与信任。",
+    "detail": "由 Nicky Case 使用 PixiJS 和 Howler.js 创作，将叙事节奏、AI 锦标赛模拟与沙盒控件融合于一款公有领域浏览器游戏中。"
+  },
+  "resource:open-duelyst": {
+    "summary": "开源战术数字集换式卡牌游戏，结合网格回合制小队战斗与深度卡组构筑。",
+    "detail": "原由 Counterplay Games 开发并以 CC0-1.0 释放至公有领域，包含完整客户端/服务端代码、手工像素精灵和竞技战术玩法。"
+  },
+  "resource:funkin": {
+    "summary": "源自 Ludum Dare 47 的原创节奏游戏，拥有鲜活手绘动画、每周音乐对决与庞大 Mod 生态。",
+    "detail": "由 The Funkin' Crew 基于 HaxeFlixel 开发，支持 Web、桌面与移动端，并拥有活跃的自定义曲目与模组社区（代码为 Apache-2.0，资产许可另计）。"
+  },
+  "resource:amnesia-amfp": {
+    "summary": "由 Frictional Games 与初代 Amnesia 代码库一同开源的氛围感第一人称恐怖冒险游戏。",
+    "detail": "基于 HPL2 引擎并以 CMake 支持 Linux、macOS 与 Windows，官方仓库以 GPL-3.0 发布完整游戏源码（需自备商业版资产）。"
+  },
+  "resource:ncase-wbwwb": {
+    "summary": "短小精悍的讽刺向浏览器游戏，通过实时镜头捕捉新闻周期、病毒式愤怒与社会反馈循环。",
+    "detail": "由 Nicky Case 使用 PixiJS 和 Howler.js 制作，代码与原创美术均以 CC0-1.0 释放至公有领域，适合二次创作与教学研究。"
+  },
+  "resource:ncase-polygons": {
+    "summary": "可玩的交互式模拟，展示微小的个体偏好如何演化出大规模群体隔离现象。",
+    "detail": "由 Vi Hart 与 Nicky Case 联合创作，结合拖拽交互玩法与实时人口分布图表，采用 CC0-1.0 许可。"
+  },
+  "resource:tanks-of-freedom": {
+    "summary": "独立等距像素风回合制策略游戏，包含 32 色手工精灵、战役地图与内置地图编辑器。",
+    "detail": "由 P1X 基于 Godot 2.1 开发，提供跨平台战术遭遇战与手柄支持，代码和美术采用 MIT 许可（音频为 CC-BY-SA 4.0）。"
+  },
+  "resource:ncase-nothing-to-hide": {
+    "summary": "公有领域潜行原型与叙事游戏，玩家通过操控监控摄像头视线来推进关卡。",
+    "detail": "由 Nicky Case 以 CC0-1.0 发布，仓库保留了完整可玩的浏览器原型、关卡设计资产与源代码。"
+  },
+  "resource:unitystation": {
+    "summary": "社区驱动的独立多人科幻空间站角色扮演游戏，在 Unity 中重构经典 Space Station 13 玩法。",
+    "detail": "跨平台并以 AGPL-3.0 开源，摆脱了对 BYOND 的依赖，支持联机职业分工、空间站灾难与社区服务器。"
+  },
+  "resource:starship-olympics": {
+    "summary": "快节奏 1–4 人本地派对游戏，飞船在 20 余个俯视角竞技小游戏中用单键操作展开对决。",
+    "detail": "由 notapixelstudio 基于 Godot 4 开发，支持对战、合作与单人模式，源码采用 MIT 许可（资产为 CC-BY-NC-SA）。"
+  },
+  "resource:baystation12": {
+    "summary": "长期维护的重度角色扮演科幻飞船模拟分支，拥有深度的医疗、工程与大气系统。",
+    "detail": "在 GitHub 上以 AGPL-3.0 活跃维护，围绕大型科研飞船运行复杂的涌现式多人故事。"
+  },
+  "resource:goonstation": {
+    "summary": "喜剧风格突出的多人太空站沙盒游戏，以精巧的化学系统、街机彩蛋与混乱涌现玩法闻名。",
+    "detail": "Space Station 13 历史最悠久且最具特色的社区分支之一，在 GitHub 上以 CC-BY-NC-SA 发布，包含丰富的脚本与自定义机制。"
+  },
+  "resource:koil": {
+    "summary": "在 HTML5 2D Canvas 上通过纯软件光线投射渲染的在线多人浏览器射击游戏，无需硬件加速。",
+    "detail": "由 Tsoding 使用 C3、TypeScript 和 Node.js 制作，以 MIT 许可探索经典伪 3D 渲染性能与自定义多人网络。"
+  },
+  "resource:synergism": {
+    "summary": "层次丰富的增量放置游戏，拥有复合声望系统、挑战模式与严密的数学成长曲线。",
+    "detail": "基于 TypeScript 开发并以 MIT 许可开源，凭借复杂的后期机制积累了忠实玩家社区。"
+  },
+  "resource:blinry-gish": {
+    "summary": "以一团软体沥青球为主角的获奖物理平台跳跃游戏，原由 Cryptic Sea 与 Edmund McMillen 创作。",
+    "detail": "以 GPL-2.0 发布并提供对社区友好的打包与入门资产，开创了 2D 软体物理谜题与动量战斗玩法。"
+  },
+  "resource:rota": {
+    "summary": "重力翻转方块解谜平台游戏，已登陆 Steam、itch.io、Flatpak、Android 与 Web。",
+    "detail": "由 HarmonyHoney 使用 Godot 3.6 制作，核心游戏代码与美术以 Unlicense 释出至公有领域（不含第三方插件）。"
+  },
+  "resource:coming-out-simulator-2014": {
+    "summary": "半自传体叙事对话游戏，每一次对话选择都会被记住并改写后续剧情。",
+    "detail": "由 Nicky Case 创作并基于 Unlicense/CC0 释出至公有领域，包含分支对话树与 CC0 音效。"
+  },
+  "resource:worlds-upon-the-wind": {
+    "summary": "融入日本古典美术风格的和平向 Roguelite 卡牌构筑游戏，以 CC0-1.0 释出至公有领域。",
+    "detail": "基于 Godot 4 与用于地图生成的 C++ GDExtension 构建，仓库包含完整 GDScript 代码、SVG/PSD 美术源文件及 Steam 构建脚本（因第三方许可不含音频）。"
+  },
+  "resource:gameplay-football": {
+    "summary": "用 C++ 编写的原创 3D 足球模拟游戏，具备拟真球体物理与球队 AI。",
+    "detail": "以 Unlicense 释出至公有领域，支持自定义阵型、流畅的角色动画混合与本地多人对战。"
+  },
+  "resource:rhythia": {
+    "summary": "基于 Godot 4 和 C# 构建的开源瞄准型 3D 节奏游戏，玩家在 3×3 网格中追踪音符。",
+    "detail": "作为 Sound Space Plus 的活跃重写版本，Rhythia 以 AGPL-3.0 提供自定义谱面、高精度输入追踪与跨平台桌面支持。"
+  },
+  "resource:abuse-1996": {
+    "summary": "Crack dot Com 于 1996 年推出的经典横版鼠标瞄准射击动作游戏，已移植至 SDL2 与 OpenGL。",
+    "detail": "源码原以 GPL-2.0 发布，这一现代 SDL2 移植版增加了自定义分辨率、垂直同步、手柄支持与资产提取工具。"
+  },
+  "resource:0hn0": {
+    "summary": "由 Q42 开发的极简风格浏览器逻辑解谜游戏，带数字的蓝点必须看到对应数量的同色格子。",
+    "detail": "作为 0h h1 的姊妹作，使用原生 JavaScript 与 HTML5 编写，提供清爽的移动端友好体验与程序化关卡生成。"
+  },
+  "resource:minilens": {
+    "summary": "可爱的解谜平台游戏，主角是一台在末世地球清理放射性桶并收集植物的清洁机器人。",
+    "detail": "由 KOBUGE Games 基于 Godot 引擎开发并以 GPL-3.0 开源，将“无法跳跃”的简单限制转化为巧妙的环境谜题。"
+  },
+  "resource:a-b-street": {
+    "summary": "基于真实 OpenStreetMap 城市数据的城市规划与交通模拟游戏，可重新设计自行车道、公交与步行街道。",
+    "detail": "使用 Rust 编写，玩家可在真实街区中编辑车道、路口与信号灯，并模拟基于智能体的交通影响。"
+  },
+  "resource:server-survival": {
+    "summary": "基于浏览器的 3D 塔防游戏，玩家需构建、扩展并防御高弹性云基础设施以抵御流量洪峰。",
+    "detail": "使用 Three.js 开发，将负载均衡、数据库、缓存与防火墙防御机制转化为互动式 3D 策略玩法。"
+  },
+  "resource:delver-engine": {
+    "summary": "使用 Java 与 libGDX 构建的第一人称体素加精灵风格 Roguelike 地牢探险游戏。",
+    "detail": "结合随机地下城、永久死亡搜刮与快节奏复古近战/魔法战斗；代码以 zlib 开源，商业资产仍为专有。"
+  },
+  "resource:robocode-classic": {
+    "summary": "经典编程对战游戏，玩家使用 Java 或 Kotlin 编写自主机器人坦克在实时竞技场中作战。",
+    "detail": "长期活跃的竞技 AI 游戏，涵盖雷达扫描、能量管理、炮塔瞄准与社区赛事，采用 Eclipse Public License v1.0 许可。"
+  },
+  "resource:wolfcha-ai-werewolf": {
+    "summary": "AI 原生狼人杀社交推理游戏，1 名人类玩家可与 8–12 位由 LLM 驱动、带记忆与欺骗能力的角色同桌对局。",
+    "detail": "诞生于 Watcha x ModelScope 全球黑客松，包含预言家、女巫、猎人、守卫等身份、昼夜切换、口型同步动画与实时投票。"
+  },
+  "resource:vangers-kranx": {
+    "summary": "K-D Lab 于 1998 年开发的超现实体素地形竞速与动作 RPG 混合游戏，以可破坏世界和怪诞外星派系著称。",
+    "detail": "由 KranX 维护的官方 GPL-3.0 源码发布版本；包含 CC-BY-SA-4.0 的 Fostral 世界数据，完整游戏数据需配合商业版使用。"
+  },
+  "resource:backdooms-qr": {
+    "summary": "受阈限空间 Backrooms 探索启发的超紧凑 3D 第一人称射击游戏，体积小到可放入一枚二维码。",
+    "detail": "自包含的开源网页游戏，以 MIT 许可探索极限压缩与程序化光线投射技术。"
+  },
+  "resource:perimeter-rts": {
+    "summary": "K-D Lab 于 2004 年推出的原创科幻即时战略游戏，核心围绕动态地形改造、能源网络与护盾防线。",
+    "detail": "以 GPL-3.0 开源并由社区持续维护，提供面向现代系统的跨平台构建。"
+  },
+  "resource:chase-whisply": {
+    "summary": "面向 Android 的增强现实捉鬼第一人称射击游戏，调用设备摄像头、指南针与加速度传感器。",
+    "detail": "包含任务、排行、战利品掉落、合成、背包与成就系统，以 Beerware 许可发布的早期移动端 AR 动作游戏。"
+  },
+  "resource:3d-hartwig-chess-set": {
+    "summary": "灵感源自 Josef Hartwig 现代主义棋具的 3D 浏览器国际象棋游戏，采用 HTML、CSS 3D 变换与 JavaScript 打造。",
+    "detail": "无需厚重的 WebGL 框架，即可呈现流畅的旋转棋盘视角与克制的极简美学。"
+  },
+  "resource:little-big-adventure-2": {
+    "summary": "Adeline Software 1997 年经典动作冒险游戏《Little Big Adventure 2》（Twinsen's Odyssey）的官方 GPL-2.0 引擎源码。",
+    "detail": "由 2point21 发布以保存这一经典科幻/奇幻冒险引擎；原始游戏资产仍为专有版权。"
+  },
+  "resource:lucasfilm-habitat": {
+    "summary": "1986 年 Lucasfilm Games 为 Commodore 64 与 QuantumLink 打造的开创性图形 MMORPG，现已作为开源项目修复保存。",
+    "detail": "由艺术与数字娱乐博物馆（The MADE）修复，难得地展示了最早商业化虚拟世界的系统架构。"
+  },
+  "resource:google-mechahamster": {
+    "summary": "3D 滚球迷宫游戏，玩家引导未来感仓鼠穿越危险太空赛道并构建/分享自定义关卡。",
+    "detail": "由 Google 基于 Unity 开发，支持移动端与 Daydream VR、云端关卡分享和排行榜，采用 Apache-2.0 许可（已于 2023 年 2 月归档）。"
+  },
+  "resource:maxbittker-orb-farm": {
+    "summary": "基于浏览器的封闭水生生态模拟游戏，玩家在玻璃瓶中平衡沙子、水、藻类、水草、水蚤、细菌与金鱼。",
+    "detail": "由 Max Bittker 创作，实时模拟光照、氧气与二氧化碳循环的元胞生态。"
+  },
+  "resource:little-big-adventure-1": {
+    "summary": "Adeline Software 1994 年等距动作冒险经典《Little Big Adventure》（Relentless）的官方 GPL-2.0 引擎源码。",
+    "detail": "由 2point21 与 LBA2 一同发布，用于游戏保存与现代社区移植；原始游戏资产仍为专有版权。"
+  },
+  "resource:google-pie-noon": {
+    "summary": "快节奏 3D 多人派对游戏，玩家在客厅竞技场中互相投掷馅饼。",
+    "detail": "由 Google Fun Propulsion Labs 用 C++ 开发，支持 Android、Android TV 与桌面端，采用 Apache-2.0 许可（已于 2022 年 7 月归档）。"
+  },
+  "resource:mr-rescue": {
+    "summary": "街机风格 2D 消防动作游戏，玩家冲入燃烧建筑扑灭火焰并营救受困平民。",
+    "detail": "由 Tangram Games 基于 LÖVE（Lua）制作，拥有爽快的水枪机制、道具与像素美术（代码为 zlib，资产为 CC-BY-SA-3.0）。"
+  },
+  "resource:cortex-command-community": {
+    "summary": "社区维护的《Cortex Command》整合版，是一款物理驱动的 2D 科幻战术射击与可破坏地形沙盒游戏。",
+    "detail": "将开源引擎与游戏数据合并为活跃维护的 AGPL-3.0 仓库，持续带来漏洞修复、Mod 支持与性能提升。"
+  },
+  "resource:google-zooshi": {
+    "summary": "3D 漂流街机游戏，玩家沿无尽河流向盛装打扮的动物顾客口中投掷寿司。",
+    "detail": "由 Google 使用 C++ 开发，支持 Android 与 Google Cardboard VR，采用 Apache-2.0 许可（已于 2022 年 9 月归档）。"
+  },
+  "resource:captain-blood-open": {
+    "summary": "原由 1C: Seawolf Studio 开发的开源海盗题材动作冒险与砍杀游戏。",
+    "detail": "由 Storm Devs 于 2022 年 11 月以 GPL-3.0 发布引擎源码，包含剑术近战与海战玩法。"
+  },
+  "resource:robocode-tank-royale": {
+    "summary": "Robocode 的新一代多语言继任者，允许用 Java、Python、C# 等语言编写的机器人在实时竞技场对战。",
+    "detail": "基于 Kotlin 与 WebSocket 协议构建，提供现代跨平台图形界面、锦标赛运行器与可扩展 API，采用 Apache-2.0 许可。"
+  },
+  "resource:emberwind-html5": {
+    "summary": "TimeTrap AB 奇幻独立平台跳跃游戏《Emberwind》的官方 HTML5/Canvas 浏览器移植版。",
+    "detail": "由 Opera Software 以 BSD-3-Clause 发布，将精美的手绘 2D 平台关卡与物理效果直接带入浏览器。"
+  },
+  "resource:anuto-td": {
+    "summary": "面向 Android 的手绘风开源塔防游戏，具备深度的升级树、索敌策略与提前刷波奖励。",
+    "detail": "提供纯净无广告的战术塔防体验，支持拖拽建造、强化、阶梯升级与多张地图。"
+  },
+  "resource:galaxy-of-drones": {
+    "summary": "开源多人浏览器太空策略游戏，结合星球资源管理、贸易与舰队战争。",
+    "detail": "基于 Laravel 和 Vue.js 开发，代码采用 MIT 许可（美术为 CC-BY-NC-SA-4.0；已于 2021 年 3 月归档），包含程序化星系与经济系统。"
+  },
+  "resource:classic-blades-of-exile": {
+    "summary": "Spiderweb Software 1997 年经典回合制奇幻 RPG 与剧本编辑器《Blades of Exile》的社区维护开源版。",
+    "detail": "基于 GPL-2.0 源码构建并适配现代平台（GitHub 仓库于 2026 年 6 月归档，后续开发迁移至 Codeberg）。"
+  },
+  "resource:open-realms-of-stars": {
+    "summary": "回合制 4X 太空策略游戏，包含星舰设计、行星殖民、外交与战术舰队战斗。",
+    "detail": "采用 Java 编写，代码为 GPL-2.0、资产为 CC-BY-SA-3.0，提供丰富的 AI 对手与深度星际帝国管理体验。"
+  },
+  "resource:archaicquest-ii": {
+    "summary": "可在浏览器中游玩的多人文字 RPG/MUD 游戏，基于 C#/.NET 与 Angular 构建，支持任务、战斗、合成与世界建造。",
+    "detail": "将经典 MUD 深度与现代 Web 界面结合，提供实时 WebSocket 聊天/战斗及内置管理建造器，采用 MIT 许可。"
   }
 }
