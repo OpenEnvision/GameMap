@@ -1,0 +1,743 @@
+[
+  {
+    "id": "openskyscraper",
+    "name": "OpenSkyscraper",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source C++ tower and skyscraper simulation game (569 GitHub stars, GPL-2.0).",
+    "detail": "Quality signal: 569 GitHub stars; standalone open-source tower simulation game written in C++. Verified license: GPL-2.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/fabianschuiki/OpenSkyscraper",
+    "tags": [
+      "cpp",
+      "simulation",
+      "city-builder",
+      "tower-sim",
+      "gpl-2.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/fabianschuiki/OpenSkyscraper"
+      }
+    }
+  },
+  {
+    "id": "choch",
+    "name": "CHOCH",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2020 #3 Winner: CRT/shader stealth crawler navigating server intrusion systems (85 GitHub stars, WTFPL).",
+    "detail": "Quality signal: 85 GitHub stars AND verified js13kGames 2020 #3 Overall Winner (theme: 404). Graphics driven by a single shader program plus post-processing. Verified license: WTFPL. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/kostik1337/CHOCH",
+    "tags": [
+      "javascript",
+      "shaders",
+      "webgl",
+      "stealth",
+      "js13k",
+      "award-winner",
+      "2020",
+      "wtfpl",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/kostik1337/CHOCH"
+      }
+    }
+  },
+  {
+    "id": "stolen-sword",
+    "name": "Stolen Sword",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2020 #5 Winner: one-finger action platformer playable on desktop and mobile (72 GitHub stars, MIT).",
+    "detail": "Quality signal: 72 GitHub stars AND verified js13kGames 2020 #5 Overall Winner (theme: 404); later evolved into commercial mobile game Wild Wind. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/chiaogu/stolen-sword",
+    "tags": [
+      "javascript",
+      "action",
+      "platformer",
+      "mobile-friendly",
+      "js13k",
+      "award-winner",
+      "2020",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/chiaogu/stolen-sword"
+      }
+    }
+  },
+  {
+    "id": "the-last-spartan",
+    "name": "The Last Spartan",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2020 #6 Winner: arcade hack-and-slash survival game set in ancient Sparta (83 GitHub stars, MIT).",
+    "detail": "Quality signal: 83 GitHub stars AND verified js13kGames 2020 #6 Overall Winner (theme: 404). Features procedural battlefields, blocking, charging, and ZzFX audio. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/ferronsays/js13k-TheLastSpartan",
+    "tags": [
+      "javascript",
+      "action",
+      "hack-and-slash",
+      "survival",
+      "js13k",
+      "award-winner",
+      "2020",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ferronsays/js13k-TheLastSpartan"
+      }
+    }
+  },
+  {
+    "id": "fourfold",
+    "name": "FOURFOLD",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2020 #7 Winner: minimalist puzzle platformer with procedural starfield shader and ZzFXM audio (35 GitHub stars, MIT).",
+    "detail": "Quality signal: 35 GitHub stars AND verified js13kGames 2020 #7 Overall Winner (theme: 404). Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/rottencandy/js13k2020",
+    "tags": [
+      "javascript",
+      "puzzle",
+      "platformer",
+      "js13k",
+      "award-winner",
+      "2020",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/rottencandy/js13k2020"
+      }
+    }
+  },
+  {
+    "id": "highway-404",
+    "name": "Highway 404",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2020 #9 Winner: SpyHunter-style arcade highway racer themed around HTTP status codes (37 GitHub stars, MIT).",
+    "detail": "Quality signal: 37 GitHub stars AND verified js13kGames 2020 #9 Overall Winner (theme: 404). Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/herebefrogs/highway-404",
+    "tags": [
+      "javascript",
+      "racing",
+      "arcade",
+      "js13k",
+      "award-winner",
+      "2020",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/herebefrogs/highway-404"
+      }
+    }
+  },
+  {
+    "id": "minipunk",
+    "name": "MINIPUNK",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2020 #10 Winner: neon-lit 3D voxel cyberpunk action game by Cody Ebberson (MIT).",
+    "detail": "Quality signal: Verified js13kGames 2020 #10 Overall Winner (theme: 404; org mirror repo shows 2 stars). Features a custom 4x4x1 voxel engine and WebGL bloom. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/js13kGames/minipunk",
+    "tags": [
+      "javascript",
+      "3d",
+      "voxel",
+      "action",
+      "cyberpunk",
+      "js13k",
+      "award-winner",
+      "2020",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/js13kGames/minipunk"
+      }
+    }
+  },
+  {
+    "id": "404kph",
+    "name": "404kph",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2020 #15 Winner: GLSL-powered Trackmania-like 3D racer by Jaburns (20 GitHub stars, MIT).",
+    "detail": "Quality signal: 20 GitHub stars AND verified js13kGames 2020 #15 Overall Winner (theme: 404). Built with TypeScript and GLSL shaders. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/jaburns/js13k2020",
+    "tags": [
+      "typescript",
+      "glsl",
+      "3d",
+      "racing",
+      "js13k",
+      "award-winner",
+      "2020",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/jaburns/js13k2020"
+      }
+    }
+  },
+  {
+    "id": "connection-js13k",
+    "name": "Connection",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2020 #17 Winner: pattern-matching tile puzzle game with arcade mode by Federico Tibaldo (7 GitHub stars, GPL-3.0).",
+    "detail": "Quality signal: 7 GitHub stars AND verified js13kGames 2020 #17 Overall Winner (theme: 404). Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/fedetibaldo/connection-js13kgames2020",
+    "tags": [
+      "javascript",
+      "puzzle",
+      "js13k",
+      "award-winner",
+      "2020",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/fedetibaldo/connection-js13kgames2020"
+      }
+    }
+  },
+  {
+    "id": "sojuz-404",
+    "name": "Sojuz 404",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2020 #18 Winner: point-and-click space adventure by Markus Fisch (9 GitHub stars, Unlicense).",
+    "detail": "Quality signal: 9 GitHub stars AND verified js13kGames 2020 #18 Overall Winner (theme: 404). Touch-friendly mobile and desktop adventure. Verified license: Unlicense. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/markusfisch/Sojuz404",
+    "tags": [
+      "javascript",
+      "adventure",
+      "point-and-click",
+      "space",
+      "js13k",
+      "award-winner",
+      "2020",
+      "unlicense",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/markusfisch/Sojuz404"
+      }
+    }
+  },
+  {
+    "id": "norman-the-necromancer",
+    "name": "Norman the Necromancer",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2022 #3 Winner: tactical necromancy battler with boss fights in TypeScript (200 GitHub stars, Unlicense).",
+    "detail": "Quality signal: 200 GitHub stars AND verified js13kGames 2022 #3 Overall Winner (theme: Death). Verified license: Unlicense. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/danprince/norman-the-necromancer",
+    "tags": [
+      "typescript",
+      "tactics",
+      "boss-battles",
+      "js13k",
+      "award-winner",
+      "2022",
+      "unlicense",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/danprince/norman-the-necromancer"
+      }
+    }
+  },
+  {
+    "id": "infernal-throne",
+    "name": "Infernal Throne",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2022 #8 Winner: polished mini Metroidvania action platformer with gamepad support (MIT).",
+    "detail": "Quality signal: Verified js13kGames 2022 #8 Overall Winner (theme: Death; org mirror repo shows 2 stars). Features coyote time, upgrades, levers, and map screen. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/js13kGames/infernal-throne",
+    "tags": [
+      "javascript",
+      "metroidvania",
+      "platformer",
+      "js13k",
+      "award-winner",
+      "2022",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/js13kGames/infernal-throne"
+      }
+    }
+  },
+  {
+    "id": "the-raising-fighting-spirits",
+    "name": "The Raising Fighting Spirits",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2022 #12 Winner: strategy card battler against the Grim Reaper (17 GitHub stars, ISC).",
+    "detail": "Quality signal: 17 GitHub stars AND verified js13kGames 2022 #12 Overall Winner (theme: Death). Verified license: ISC (per package.json). Sources checked; full reproduction not performed.",
+    "url": "https://github.com/IgorFIE/theraisingfightingspirits",
+    "tags": [
+      "javascript",
+      "card-game",
+      "strategy",
+      "js13k",
+      "award-winner",
+      "2022",
+      "isc",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/IgorFIE/theraisingfightingspirits"
+      }
+    }
+  },
+  {
+    "id": "merlin-vs-alfonso",
+    "name": "Merlin vs Alfonso",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2023 #2 Winner: isometric chess-inspired medieval puzzle strategy game (MIT).",
+    "detail": "Quality signal: Verified js13kGames 2023 #2 Overall Winner (theme: 13th Century; org mirror repo shows 2 stars). Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/js13kGames/merlin-vs-alfonso",
+    "tags": [
+      "javascript",
+      "strategy",
+      "puzzle",
+      "isometric",
+      "js13k",
+      "award-winner",
+      "2023",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/js13kGames/merlin-vs-alfonso"
+      }
+    }
+  },
+  {
+    "id": "tiny-yurts",
+    "name": "Tiny Yurts",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2023 #4 Winner: SVG path-building strategy game inspired by Mini Motorways (62 GitHub stars, MIT).",
+    "detail": "Quality signal: 62 GitHub stars AND verified js13kGames 2023 #4 Overall Winner (theme: 13th Century). Pure HTML/CSS/SVG-in-JS with Karplus-Strong Web Audio. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/burntcustard/tiny-yurts",
+    "tags": [
+      "javascript",
+      "svg",
+      "strategy",
+      "path-building",
+      "js13k",
+      "award-winner",
+      "2023",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/burntcustard/tiny-yurts"
+      }
+    }
+  }
+]
