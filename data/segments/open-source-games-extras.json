@@ -1,0 +1,93 @@
+[
+  {
+    "id": "spookyball",
+    "name": "Spookyball",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Halloween-themed WebGPU breakout game built in TypeScript and JavaScript (MIT).",
+    "detail": "Open-source WebGPU showcase game demonstrating modern browser GPU rendering, lighting, and arcade breakout physics.",
+    "url": "https://github.com/toji/spookyball",
+    "tags": [
+      "webgpu",
+      "breakout",
+      "arcade",
+      "browser",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/toji/spookyball"
+      }
+    }
+  },
+  {
+    "id": "tiny-crate",
+    "name": "Tiny Crate",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Crate-chucking precision puzzle platformer built with Godot 3.6 (Unlicense).",
+    "detail": "Public-domain Godot platformer where players lift, throw, and stack crates to solve tight precision levels.",
+    "url": "https://github.com/HarmonyHoney/tiny_crate",
+    "tags": [
+      "godot",
+      "puzzle",
+      "platformer",
+      "unlicense",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/HarmonyHoney/tiny_crate"
+      }
+    }
+  }
+]

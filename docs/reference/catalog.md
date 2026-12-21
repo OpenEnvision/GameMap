@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **675 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **788 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -27,9 +27,9 @@ This catalog lists **675 resources** across game engines, assets, coding agents,
 
 - [1. Coding agents](#agents) — 26 resources
 - [2. Engine & creation MCP servers](#engine-mcp) — 14 resources
-- [3. Engines & rendering](#engines) — 115 resources
-- [4. 2D art & sprites](#2d) — 243 resources
-- [5. 3D assets & animation](#3d) — 130 resources
+- [3. Engines & rendering](#engines) — 127 resources
+- [4. 2D art & sprites](#2d) — 321 resources
+- [5. 3D assets & animation](#3d) — 153 resources
 - [6. Audio & voice](#audio) — 40 resources
 - [7. Game creation & design](#production) — 80 resources
 - [8. Publishing](#publishing) — 27 resources
@@ -777,6 +777,18 @@ Tags: `Cocos Creator` · `Tweens` · `TypeScript` · `Movement`. Source reviewed
 | [godot_open_star_fighter](https://github.com/teeeece/godot_open_star_fighter) · 2025 | MIT-licensed Godot 4 star-fighter pilot game designed as an extensible open-source foundation (36 GitHub stars). | Tools & platforms | Coding / Scenes / Shipping |
 | [Citopia](https://github.com/Danux-Be/Citopia) · 2026 | Open-source retro pixel-art city-building game rebuilt on Godot 4 as community GPL continuation of Cytopia. | Tools & platforms | Coding / Assets / Shipping |
 | [iWorld Trilogy](https://github.com/xednay2025-ai/iworld-trilogy) · 2026 | MIT-licensed trilogy of zero-dependency single-file HTML/Canvas/WebAudio games exploring technological autonomy vs. surveillance (Qwen AI disclosure). | Tools & platforms | Planning / Coding / Shipping |
+| [Beyond All Reason](https://github.com/beyond-all-reason/Beyond-All-Reason) · 2026 | Flagship open-source large-scale RTS built on the Recoil RTS Engine (4.4k GitHub stars). | Tools & platforms | Coding / Runtime AI / Testing / Shipping |
+| [Space Station 14](https://github.com/space-wizards/space-station-14) · 2026 | Open-source multiplayer space station role-playing and systems simulation game built in C# on Robust Toolbox (3.9k GitHub stars). | Tools & platforms | Coding / Runtime AI / World models / Shipping |
+| [OpenFrontIO](https://github.com/openfrontio/OpenFrontIO) · 2026 | Online browser-based real-time strategy game built in TypeScript with 3,000+ GitHub stars. | Tools & platforms | Coding / Runtime AI / Shipping |
+| [AncientBeast](https://github.com/FreezingMoon/AncientBeast) · 2026 | Original-IP turn-based strategy eSport game built with TypeScript and Phaser (1.9k GitHub stars). | Tools & platforms | Coding / Assets / Runtime AI / Shipping |
+| [Jumpy](https://github.com/fishfolk/jumpy) · 2026 | Tactical 2D pixel-art multiplayer shooter built with Rust and Bevy by Fish Folk (1.9k GitHub stars). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [Hypersomnia](https://github.com/TeamHypersomnia/Hypersomnia) · 2026 | Multiplayer top-down shooter built from scratch in C++ with a live browser playable build (1.7k GitHub stars). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [Unvanquished](https://github.com/Unvanquished/Unvanquished) · 2026 | Free open-source FPS/RTS hybrid game powered by the Daemon engine (1.1k GitHub stars). | Tools & platforms | Coding / Assets / Runtime AI / Shipping |
+| [EmptyEpsilon](https://github.com/daid/EmptyEpsilon) · 2026 | Open-source multi-station spaceship bridge simulator built with SeriousProton and Lua scripting (876 GitHub stars). | Tools & platforms | Coding / Runtime AI / World models / Shipping |
+| [DDraceNetwork (DDNet)](https://github.com/ddnet/ddnet) · 2026 | Popular open-source cooperative 2D platformer written in C++ (875 GitHub stars). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [Kaetram](https://github.com/Kaetram/Kaetram-Open) · 2026 | Open-source 2D HTML5 MMORPG built in TypeScript extending BrowserQuest (764 GitHub stars). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [PokerTH](https://github.com/pokerth/pokerth) · 2026 | Open-source Texas Hold'em poker game written in C++ and Qt with multiplayer and tournament support (721 GitHub stars). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [Citybound](https://github.com/citybound/citybound) · 2026 | Ambitious open-source multiplayer city simulation game built in Rust with agent-based urban modeling (8.2k GitHub stars). | Tools & platforms | Coding / Runtime AI / World models |
 | [FastNoise Lite](https://github.com/Auburn/FastNoiseLite) | A portable noise library for procedural terrain and material inputs. | Tools & platforms | Coding / Assets |
 | [Bevy](https://bevy.org/) | Build 2D and 3D games in Rust with Bevy’s entity-component system, renderer, and plugins. | Tools & platforms | Coding / Scenes |
 | [GameMaker](https://gamemaker.io/en) | Author 2D games with GameMaker’s room editor, GameMaker Language, and visual scripting. | Tools & platforms | Coding / Scenes / Shipping |
@@ -983,6 +995,126 @@ Tags: `html5` · `canvas` · `web-audio` · `ai-built` · `mit` · `open-source`
 
 - **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
 - **Source · full-source:** [Source](https://github.com/xednay2025-ai/iworld-trilogy). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Beyond All Reason](https://github.com/beyond-all-reason/Beyond-All-Reason)**
+
+Quality signal: 4.4k GitHub stars, active competitive community. Verify exact license split between engine and game assets before PR.
+
+Tags: `lua` · `rts` · `multiplayer` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/beyond-all-reason/Beyond-All-Reason). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Space Station 14](https://github.com/space-wizards/space-station-14)**
+
+Quality signal: 3.9k GitHub stars; massive active multiplayer systems sim (SS13 spiritual successor; README rejects low-effort/wholesale AI-generated PRs). License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `csharp` · `robust-toolbox` · `multiplayer` · `simulation` · `roleplay` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/space-wizards/space-station-14). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[OpenFrontIO](https://github.com/openfrontio/OpenFrontIO)**
+
+Quality signal: 3k GitHub stars. Complete multiplayer RTS core loop in the browser. License and live URL to be verified directly in repo before PR.
+
+Tags: `typescript` · `rts` · `multiplayer` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/openfrontio/OpenFrontIO). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[AncientBeast](https://github.com/FreezingMoon/AncientBeast)**
+
+Quality signal: 1.9k GitHub stars. Complete competitive tactical game with original creatures and progression. Verify LICENSE file before PR.
+
+Tags: `phaser` · `typescript` · `strategy` · `turn-based` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/FreezingMoon/AncientBeast). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Jumpy](https://github.com/fishfolk/jumpy)**
+
+Quality signal: 1.9k GitHub stars; polished tactical 2D shooter built on Bevy ECS. License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `rust` · `bevy` · `2d` · `shooter` · `pixel-art` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/fishfolk/jumpy). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Hypersomnia](https://github.com/TeamHypersomnia/Hypersomnia)**
+
+Quality signal: 1.7k GitHub stars + live playable build (play.hypersomnia.io). High game-feel competitive shooter. Verify LICENSE before PR.
+
+Tags: `cpp` · `shooter` · `multiplayer` · `open-source`. Source reviewed: 2026-12-20. Further reading: [Play in browser](https://play.hypersomnia.io)
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/TeamHypersomnia/Hypersomnia). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Unvanquished](https://github.com/Unvanquished/Unvanquished)**
+
+Quality signal: 1.1k GitHub stars. Mature long-running open-source competitive multiplayer game. Verify LICENSE and asset terms before PR.
+
+Tags: `cpp` · `fps` · `rts` · `multiplayer` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/Unvanquished/Unvanquished). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[EmptyEpsilon](https://github.com/daid/EmptyEpsilon)**
+
+Quality signal: 876 GitHub stars; complete multiplayer co-op bridge simulation with rich Lua mission scripting. License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `lua` · `space` · `simulation` · `multiplayer` · `co-op` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/daid/EmptyEpsilon). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[DDraceNetwork (DDNet)](https://github.com/ddnet/ddnet)**
+
+Quality signal: 875 GitHub stars. Active multiplayer community, level editor, and cross-platform builds. Verify LICENSE before PR.
+
+Tags: `cpp` · `platformer` · `coop` · `multiplayer` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/ddnet/ddnet). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Kaetram](https://github.com/Kaetram/Kaetram-Open)**
+
+Quality signal: 764 GitHub stars. Full-stack open-source multiplayer RPG with server, client, and map tooling. Verify LICENSE before PR.
+
+Tags: `typescript` · `html5` · `mmorpg` · `multiplayer` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/Kaetram/Kaetram-Open). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[PokerTH](https://github.com/pokerth/pokerth)**
+
+Quality signal: 721 GitHub stars. Mature multiplayer card game with dedicated web client ecosystem. Verify LICENSE before PR.
+
+Tags: `cpp` · `qt` · `card-game` · `multiplayer` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/pokerth/pokerth). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Citybound](https://github.com/citybound/citybound)**
+
+Quality signal: 8.2k GitHub stars; notable open-source Rust simulation architecture (WIP). License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `rust` · `simulation` · `city-builder` · `multiplayer` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/citybound/citybound). Open-source game repository; check README for build instructions and separate asset licenses where noted.
 - **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
 
 **[FastNoise Lite](https://github.com/Auburn/FastNoiseLite)**
@@ -1538,6 +1670,84 @@ Tags: `Unity` · `URP` · `2D lighting` · `Sprites`. Source reviewed: 2026-12-0
 | [Remixed Dungeon](https://github.com/NYRDS/remixed-dungeon) · 2026 | Expanded open-source roguelike RPG forked from Pixel Dungeon adding new hero classes, multi-floor dungeons, boss encounters, and deep modding. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
 | [Alien Invasion](https://github.com/cykod/AlienInvasion) · 2026 | Classic HTML5 Canvas vertical space shooter built for desktop and mobile browsers with touch controls, enemy wave scripts, and dual MIT/GPL licensing. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
 | [Open Flood](https://github.com/GunshipPenguin/open_flood) · 2026 | Clean, ad-free open-source Android color-flooding puzzle game with customizable board sizes, colorblind-friendly palettes, and move limits. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Legend of Lua](https://github.com/challacade/legend-of-lua) · 2026 | Open-source LÖVE2D action-adventure game with browser playability via love.js. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [DynaDungeons](https://github.com/akien-mga/dynadungeons) · 2026 | Multiplayer top-down arena action game built with Godot Engine featuring destructible dungeons and bombs. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Towns](https://github.com/supermalparit/Towns) · 2026 | Classic indie city-builder and dungeon-crawling RPG originally released on Steam. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Dolphin Island 2](https://github.com/janmarcano/Dolphin-Island-2) · 2026 | Retro pixel-art 2D platformer created in Godot Engine by Jan Marcano and James T. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Frozen Bubble](https://github.com/kthakore/frozen-bubble) · 2026 | Classic Linux arcade bubble-shooter puzzle game featuring animated penguins and multiplayer modes. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Bintris](https://github.com/Lallassu/bintris) · 2026 | Fast-paced falling-block binary math puzzle game written in Go with OpenGL and OpenAL. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Madness Interactive Reloaded](https://github.com/studio-minus/madness-interactive-reloaded) · 2026 | Highly moddable 2D physics-driven action shooter written in C#. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [1255 Burgomaster](https://github.com/Areso/1255-burgomaster) · 2026 | Medieval idle city-builder and resource-management browser game. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Ending](https://github.com/st33d/Ending) · 2026 | Minimalist turn-based roguelike puzzle game about movement and death by Aaron Steed. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Mountaincore](https://github.com/rossturner/mountaincore) · 2026 | Free-to-play Steam dwarf colony simulation game built in Java with LibGDX. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [SDL Sopwith](https://github.com/fragglet/sdl-sopwith) · 2026 | Modern SDL port of the classic 1984 biplane side-scrolling action shooter Sopwith. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Shadow of the Wyrm](https://github.com/prolog/shadow-of-the-wyrm) · 2026 | Traditional roguelike RPG written in C++ and Lua in the spirit of ADOM and Omega. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [l'Abbaye des Morts](https://github.com/nevat/abbayedesmorts-gpl) · 2026 | Retro 8-bit-style gothic platformer originally by Locomalito, ported to C and SDL2. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Mr. Snuggles Dungeon Adventure](https://github.com/unklnik/mr_snuggles_dungeon_adventure) · 2026 | Action roguelite game built in Go and Raylib, released commercially on Steam. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Planet Blupi](https://github.com/blupi-games/planetblupi) · 2026 | Classic isometric strategy and adventure game originally created by Epsitec SA in 1997. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Steam Sky](https://github.com/thindil/steamsky) · 2026 | Steampunk sky-ship roguelike where players command a flying vessel across floating islands. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [TECHMANIA](https://github.com/techmania-team/techmania) · 2026 | Open-source Unity rhythm game playable with mouse/keyboard or touchscreen, including a built-in pattern editor. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [City of the Damned](https://github.com/gwathlobal/CotD) · 2026 | Traditional turn-based roguelike about angels and demons warring across a human city, written in Common Lisp. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Bitty Knight](https://github.com/unklnik/bitty_knight) · 2026 | Free-to-play Steam action game created with Go and Raylib. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Half-Earth Socialism](https://github.com/frnsys/half_earth) · 2026 | Ecological planning and climate-strategy simulation game. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [.Forty-Five](https://github.com/blueUserRed/forty-five) · 2026 | Wild West roguelite deckbuilding card game featuring revolver-chamber rotation mechanics and Steam release. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Curvytron](https://github.com/Curvytron/curvytron) · 2026 | Multiplayer browser curve-arena game inspired by light-cycle trails with local and online play. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Death and Taxes](https://github.com/oakwarrior/DeathAndTaxes) · 2026 | Narrative choice-driven desk job game released commercially on Steam by Placeholder Gameworks. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Stealth Roguelike (kiedtl)](https://github.com/kiedtl/roguelike) · 2026 | Terminal-based stealth roguelike built with termbox and focused on tactical line-of-sight play. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Gooboo](https://github.com/Tendsty/gooboo) · 2026 | Multi-feature browser idle and incremental game spanning mining, village building, hordes, and farming. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Shmup (Phaser)](https://github.com/Chmood/shmup) · 2026 | RPG roguelike retro shoot-'em-up with procedural terrain and rich enemy bullet patterns. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Bitfighter](https://github.com/bitfighter/bitfighter) · 2026 | Long-running team-based outer-space multiplayer arcade shooter with LuaJIT level scripting. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Stuntcat](https://github.com/pygame/stuntcat) · 2026 | First official Pygame 2 community game featuring acrobatic cat stunts and tightrope balancing. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Children of Ur](https://github.com/ChildrenOfUr/coUclient) · 2026 | Community open-source Dart/JS MMORPG client continuing the hand-drawn Glitch world. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [CivClicker](https://github.com/deathraygames/civ-clicker) · 2026 | Classic browser incremental civilization-builder managing population, resources, and conquest. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Azimuth](https://github.com/mdsteele/azimuth) · 2026 | Polished vector-graphics Metroidvania adventure with interconnected caverns and upgrades. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Enchanted Fortress](https://github.com/subchannel13/EnchantedFortress) · 2026 | Open-source Android strategy and defense game distributed on F-Droid. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Maelstrom](https://github.com/libsdl-org/Maelstrom) · 2026 | Classic arcade asteroid shooter modernized with SDL2/SDL3 by Sam Lantinga and released free on Steam. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Shark Game](https://github.com/Cirrial/SharkGame) · 2026 | Classic browser idle incremental game exploring marine ecosystems, resources, and worlds. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Epicinium](https://github.com/abunchofhacks/Epicinium) · 2026 | Simultaneous-turn strategy game where nature is a finite resource, released free on Steam. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Savage Wheels](https://github.com/kenamick/savagewheels) · 2026 | Retro 2D demolition-derby car-crashing arcade game with campaign and hotseat modes. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Ardentryst](https://github.com/ardentryst/ardentryst) · 2026 | Story-driven 2D action RPG platformer created in Python and Pygame by Elle Trudgett. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Li-Ri](https://github.com/petitlapin/Li-Ri) · 2026 | Family-friendly arcade game where you steer a toy wooden train collecting wagons across levels. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Hurrican](https://github.com/NebuPookins/hurrican) · 2026 | Freeware run-and-gun jump-and-shoot platformer across nine action-packed levels. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Deer Portal](https://github.com/deerportal/deerportal) · 2026 | Hybrid board-and-card strategy game driven by four classical elements and the Deer God. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Argentum Online Web](https://github.com/dcatanzaro/argentumonlineweb-servidor) · 2026 | Web server for Argentum Online, one of the earliest open-source 2D fantasy MMORPGs. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Liquid War 5](https://github.com/ufoot/liquidwar5) · 2026 | Unique multiplayer wargame where you command an army of liquid particles to engulf rivals. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Isleward](https://github.com/hayate891/isleward) · 2026 | Moddable open-source multiplayer roguelike MMO playable directly in the browser. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Me and My Shadow](https://github.com/acmepjz/meandmyshadow) · 2026 | Puzzle platformer where you record moves for a shadow double to cooperate on switches. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Zanthor](https://github.com/pygame/zanthor) · 2026 | PyWeek action game where you pilot a steam-powered evil robot castle across medieval lands. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [PlanetCon](https://github.com/dftec-es/planetcon) · 2026 | Turn-based planetary conquest strategy game designed for Android. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Peg-E](https://github.com/gottcode/peg-e) · 2026 | Clean cross-platform Qt peg-solitaire puzzle game with arbitrary board generation. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Spectral Horn](https://github.com/js13kGames/spectral-horn) · 2026 | Analytical 2D raytraced optics puzzle game simulating Snell's law, Cauchy dispersion, total internal reflection, and additive color mixing across 17 levels. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Catculus](https://github.com/anttihaavikko/catculus) · 2025 | Math-inspired feline puzzle game ranking #6 overall at js13kGames 2025. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Bevy Jam 5 Bullet Heaven](https://github.com/robertdodd/bevy_jam_5) · 2024 | Reverse bullet-hell game in Rust and Bevy where you survive escalating attack cycles on a cyclical planet with level-up upgrades. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [GGJ2026 (Cynichill)](https://github.com/Cynichill/GGJ2026) · 2026 | Original Global Game Jam 2026 standalone game project released under the MIT License. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [The Stopbuck (GMTK 2025)](https://github.com/elliotfontaine/gmtk-2025-submission) · 2025 | Original game jam submission created for GMTK Game Jam 2025 ('Loop' theme). | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [LD57-Game (HugoEnzo)](https://github.com/HugoEnzo/LD57-Game) · 2025 | MIT-licensed standalone game built for Ludum Dare 57. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Algorithm Tower](https://github.com/Obidoe/GameOff2025) · 2025 | GPL-3.0 Python game built with pygame-ce for GitHub Game Off 2025. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Godot Wild Jam 26: Bloodbath (leovct/games)](https://github.com/leovct/games) · 2024 | MIT-licensed Godot game collection featuring Godot Wild Jam 26 entry Bloodbath alongside playable arcade prototypes. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Quiet Grid](https://github.com/lendl/quiet-grid) · 2026 | Offline-first, zero-ad logic and word puzzle suite in Kotlin Compose Multiplatform (Android/iOS/iPadOS) with 20+ classic and spatial puzzles. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Solaris](https://github.com/solaris-games/solaris) · 2024 | Slow-burning multiplayer space strategy game of conquest, diplomacy, alliances, and subterfuge (Steam & web). | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Fields of Everplast](https://github.com/WraithWinterly/Fields-of-Everplast) · 2022 | Original Godot 2D speedrun platformer prototype for the Steam indie game Everplast. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Rider From Outer Space](https://github.com/juan-burtet/RiderFromOuterSpace) · 2024 | Run-and-gun action game built with Godot Engine under GPL-3.0. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Tiny Crate](https://github.com/HarmonyHoney/tiny_crate) | Crate-chucking precision puzzle platformer built with Godot 3.6 (Unlicense). | Tools & platforms | Coding / Assets / Scenes / Runtime AI / Shipping |
+| [SNKRX](https://github.com/a327ex/SNKRX) · 2026 | Acclaimed arcade shooter roguelite in Lua/LÖVE2D where you steer a snake of auto-attacking heroes (2,024 GitHub stars). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [Angband](https://github.com/angband/angband) · 2026 | Historic open-source single-player roguelike dungeon explorer written in C (1.6k GitHub stars, v4.2.6). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [Zemeroth](https://github.com/ozkriff/zemeroth) · 2026 | Minimalistic 2D turn-based hex tactical game written in Rust (1.5k GitHub stars). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [Evolve Idle](https://github.com/pmotschmann/Evolve) · 2026 | Deep civilization-evolution incremental and idle browser game spanning biology to galactic empires (1.3k GitHub stars). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [Suroi](https://github.com/HasangerGames/suroi) · 2026 | Open-source browser 2D battle royale game built with TypeScript, PixiJS, and uWebSockets (525 GitHub stars). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [Roboden](https://github.com/quasilyte/roboden-game) · 2026 | Polished indirect-control real-time strategy game about robot colonies written in Go with Ebitengine (487 GitHub stars). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [Endgame: Singularity](https://github.com/singularity/singularity) · 2026 | Classic open-source Python strategy simulation where you play a newly created AI trying to survive, grow, and learn (422 GitHub stars). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [Space Company](https://github.com/sparticle999/SpaceCompany) · 2026 | Sci-fi incremental space-mining and resource-management browser game progressing from basic mining to Dyson spheres. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Burning Knight](https://github.com/egordorichev/BurningKnight) · 2026 | Top-down action roguelike about goblins, lanterns, and magic written in C# (343 GitHub stars). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [AAAAXY](https://github.com/divVerent/aaaaxy) · 2026 | Nonlinear 2D puzzle platformer set in non-Euclidean impossible spaces, built in Go (309 GitHub stars). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [X-Moto](https://github.com/xmoto/xmoto) · 2026 | Challenging 2D physics-based motocross platformer with replays and world-record leaderboards (167 GitHub stars). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [A Key(s) Path](https://github.com/geegaz/A-Key-s-Path) · 2026 | Short puzzle-platformer that won GMTK Game Jam 2020 under the theme 'Out of Control'. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Canabalt (HaxeFlixel)](https://github.com/ninjamuffin99/canabalt-hf) · 2026 | HaxeFlixel port of Adam Saltsman's pioneering one-button endless rooftop runner, faithfully recreating its original AS3 gameplay. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Word War vi](https://github.com/smcameron/wordwarvi) · 2026 | Retro side-scrolling shoot-'em-up themed around a tongue-in-cheek battle between vi and emacs (107 GitHub stars, license_to_verify). | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [osu!](https://github.com/ppy/osu) · 2026 | Flagship open-source rhythm game client (osu!lazer) written in C# with custom audio, skinning, and beatmap systems (19.7k GitHub stars). | Tools & platforms | Coding / Assets / Runtime AI / Shipping |
+| [GearHead Caramel](https://github.com/jwvhewitt/gearhead-caramel) | GearHead Caramel open-source game (Apache-2.0). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [OpenNotrium](https://github.com/verhoevenv/OpenNotrium) | OpenNotrium open-source game (GPL-3.0). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [Last Colony](https://github.com/adityaravishankar/last-colony) | Last Colony open-source game (GPL-2.0). | Tools & platforms | Coding / Runtime AI / Shipping |
 | [Scenario](https://www.scenario.com/) | Builds consistent game art pipelines with custom style models and batch generation. | Tools & platforms | Assets / Scenes |
 | [Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | Draw pixel sprites and animate a character one frame at a time. | Tools & platforms | Assets |
 | [LDtk](https://ldtk.io/) | Build tile-based levels with auto-tiling rules and typed game entities. | Tools & platforms | Assets / Scenes |
@@ -3623,6 +3833,786 @@ Tags: `puzzle` · `casual` · `android` · `java` · `f-droid` · `open-source`.
 - **Source · full-source:** [Source](https://github.com/GunshipPenguin/open_flood). Open-source game repository; check README for build instructions and separate asset licenses where noted.
 - **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
 
+**[Legend of Lua](https://github.com/challacade/legend-of-lua)**
+
+Developed by challacade in Lua using the LÖVE2D framework, Legend of Lua provides a complete, readable action-adventure codebase with cross-platform desktop and web builds.
+
+Tags: `action-adventure` · `love2d` · `lua` · `web` · `2d` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/challacade/legend-of-lua). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[DynaDungeons](https://github.com/akien-mga/dynadungeons)**
+
+Maintained by Rémi Verschelde (Akien), DynaDungeons showcases Godot's 2D tilemaps, animations, and local multiplayer gameplay with full GPL-3.0 source and open assets.
+
+Tags: `action` · `arcade` · `multiplayer` · `godot` · `gdscript` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/akien-mga/dynadungeons). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Towns](https://github.com/supermalparit/Towns)**
+
+Towns blends town management with underground adventuring and hero provisioning; its source code is available under GPL-3.0 (original game assets remain proprietary).
+
+Tags: `city-builder` · `rpg` · `colony-sim` · `steam` · `indie` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/supermalparit/Towns). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Dolphin Island 2](https://github.com/janmarcano/Dolphin-Island-2)**
+
+Built with Godot 2.1, Dolphin Island 2 delivers classic side-scrolling platforming levels, custom pixel art, and complete MIT-licensed game source code.
+
+Tags: `platformer` · `pixel-art` · `godot` · `indie` · `2d` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/janmarcano/Dolphin-Island-2). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Frozen Bubble](https://github.com/kthakore/frozen-bubble)**
+
+One of the most recognizable open-source desktop games of the 2000s, Frozen Bubble supports solo puzzle packs, two-player local battles, and networked multiplayer under GPL-2.0.
+
+Tags: `arcade` · `puzzle` · `multiplayer` · `classic` · `linux` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/kthakore/frozen-bubble). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Bintris](https://github.com/Lallassu/bintris)**
+
+Developed by Lallassu for Linux and Android, Bintris fuses falling-block reflexes with binary arithmetic scoring in a compact GPL-3.0 Go codebase.
+
+Tags: `puzzle` · `arcade` · `go` · `opengl` · `android` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/Lallassu/bintris). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Madness Interactive Reloaded](https://github.com/studio-minus/madness-interactive-reloaded)**
+
+Built by Studio Minus with extensible JSON/C# modding support, Madness Interactive Reloaded combines ragdoll combat, custom weapons, and full GPL-3.0 source (assets CC BY 3.0).
+
+Tags: `shooter` · `action` · `moddable` · `csharp` · `2d` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/studio-minus/madness-interactive-reloaded). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[1255 Burgomaster](https://github.com/Areso/1255-burgomaster)**
+
+Developed by Areso, 1255 Burgomaster challenges players to grow a medieval settlement into a thriving town through taxation, construction, and random events under GPL-3.0.
+
+Tags: `city-builder` · `idle` · `browser` · `strategy` · `medieval` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/Areso/1255-burgomaster). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Ending](https://github.com/st33d/Ending)**
+
+Originally built by st33d and distributed on itch.io, Ending distills dungeon-crawling tactics into crisp grid-based puzzles with clean GPL-2.0 source code.
+
+Tags: `puzzle` · `roguelike` · `turn-based` · `minimalist` · `2d` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/st33d/Ending). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Mountaincore](https://github.com/rossturner/mountaincore)**
+
+Created by Ross Turner, Mountaincore features subterranean digging, crafting chains, settler AI, and seasonal survival mechanics released under the MIT license.
+
+Tags: `colony-sim` · `management` · `java` · `libgdx` · `steam` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/rossturner/mountaincore). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[SDL Sopwith](https://github.com/fragglet/sdl-sopwith)**
+
+Maintained by Simon Howard (fragglet), SDL Sopwith preserves the classic dogfighting, bombing runs, and retro arcade feel of Sopwith under GPL-2.0.
+
+Tags: `arcade` · `shooter` · `classic` · `sdl` · `c` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/fragglet/sdl-sopwith). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Shadow of the Wyrm](https://github.com/prolog/shadow-of-the-wyrm)**
+
+Actively developed with SDL2 and terminal/SSH support, Shadow of the Wyrm features an expansive overworld, procedural dungeons, deep character creation, and MIT-licensed code.
+
+Tags: `roguelike` · `rpg` · `cpp` · `lua` · `terminal` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/prolog/shadow-of-the-wyrm). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[l'Abbaye des Morts](https://github.com/nevat/abbayedesmorts-gpl)**
+
+Maintained by nevat, this cross-platform GPL-3.0 port (with CC-BY-3.0 assets) brings the tightly designed 13th-century Cathar church platformer to Linux, Windows, and macOS.
+
+Tags: `platformer` · `retro` · `pixel-art` · `c` · `sdl2` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/nevat/abbayedesmorts-gpl). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Mr. Snuggles Dungeon Adventure](https://github.com/unklnik/mr_snuggles_dungeon_adventure)**
+
+Developed by unklnik using raylib-go, Mr. Snuggles Dungeon Adventure ships a complete, readable Go roguelite codebase alongside its live Steam demo and full game release.
+
+Tags: `roguelite` · `action` · `go` · `raylib` · `steam` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/unklnik/mr_snuggles_dungeon_adventure). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Planet Blupi](https://github.com/blupi-games/planetblupi)**
+
+Restored and open-sourced in 2017 under GPL-3.0, Planet Blupi lets players guide yellow robot-like Blupis through puzzle-laden missions involving farming, building, and defense.
+
+Tags: `strategy` · `puzzle` · `isometric` · `classic` · `cpp` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/blupi-games/planetblupi). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Steam Sky](https://github.com/thindil/steamsky)**
+
+Written in Nim with SDL2 by Bartek Jasicki (thindil), Steam Sky combines crew management, aerial combat, trading, crafting, and open-ended survival under GPL-3.0.
+
+Tags: `roguelike` · `steampunk` · `nim` · `sdl2` · `survival` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/thindil/steamsky). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[TECHMANIA](https://github.com/techmania-team/techmania)**
+
+Actively maintained on Windows and iOS/iPadOS, TECHMANIA supports custom skins, community tracks, and full pattern authoring under the MIT license (some bundled sound assets/tracks carry separate terms).
+
+Tags: `rhythm` · `music` · `unity` · `csharp` · `editor` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/techmania-team/techmania). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[City of the Damned](https://github.com/gwathlobal/CotD)**
+
+Developed over nine years by gwathlobal as a continuation of a 7DRL entry, City of the Damned features 13 distinct character classes, 12 mission types, and a dynamic faction campaign under GPL-3.0.
+
+Tags: `roguelike` · `turn-based` · `common-lisp` · `ascii` · `sdl2` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/gwathlobal/CotD). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Bitty Knight](https://github.com/unklnik/bitty_knight)**
+
+Built by unklnik using raylib-go, Bitty Knight offers a compact, complete MIT-licensed codebase for an indie arcade action game released on Steam.
+
+Tags: `action` · `arcade` · `go` · `raylib` · `steam` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/unklnik/bitty_knight). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Half-Earth Socialism](https://github.com/frnsys/half_earth)**
+
+Companion game to the book Half-Earth Socialism, built as an open-source playable strategy sim where players balance energy, agriculture, biodiversity, and politics under AGPL-3.0.
+
+Tags: `strategy` · `simulation` · `web` · `climate` · `indie` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/frnsys/half_earth). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[.Forty-Five](https://github.com/blueUserRed/forty-five)**
+
+Developed in Kotlin and LibGDX with 100% hand-drawn art, .Forty-Five features over 50 unique bullet cards, procedural biomes, and zero microtransactions under GPL-3.0.
+
+Tags: `deckbuilder` · `roguelite` · `kotlin` · `libgdx` · `steam` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/blueUserRed/forty-five). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Curvytron](https://github.com/Curvytron/curvytron)**
+
+Curvytron is a fast-paced multiplayer HTML5/Canvas curve game where players steer glowing trails through tight gaps and dodge opponents across curvytron.com; MIT licensed.
+
+Tags: `multiplayer` · `browser` · `arcade` · `html5` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/Curvytron/curvytron). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Death and Taxes](https://github.com/oakwarrior/DeathAndTaxes)**
+
+Death and Taxes casts you as a Grim Reaper deciding who lives and dies each day, balancing corporate quotas against the fate of humanity; debut Unity commercial hit (26k+ copies sold at source release) open-sourced under MIT (code only).
+
+Tags: `narrative` · `simulation` · `unity` · `steam` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/oakwarrior/DeathAndTaxes). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Stealth Roguelike (kiedtl)](https://github.com/kiedtl/roguelike)**
+
+A compact open-source ASCII stealth roguelike designed for terminal play under GPL-3.0, emphasizing evasion, positioning, and turn-based dungeon exploration.
+
+Tags: `roguelike` · `stealth` · `terminal` · `ascii` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/kiedtl/roguelike). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Gooboo](https://github.com/Tendsty/gooboo)**
+
+Gooboo is an actively developed open-source web incremental game combining interconnected progression loops with prestige systems and long-term optimization under GPL-3.0.
+
+Tags: `idle` · `incremental` · `browser` · `strategy` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/Tendsty/gooboo). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Shmup (Phaser)](https://github.com/Chmood/shmup)**
+
+Built in JavaScript with the Phaser framework, Chmood's Shmup pairs procedurally generated scrolling terrain with varied enemy attack salvos under the MIT license.
+
+Tags: `shmup` · `roguelike` · `phaser` · `browser` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/Chmood/shmup). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Bitfighter](https://github.com/bitfighter/bitfighter)**
+
+Bitfighter is an active cross-platform C++/SDL2 arena shooter featuring Capture the Flag, Rabbit, Nexus, custom zones, bot AI, and an integrated level editor under GPL-2.0.
+
+Tags: `shooter` · `multiplayer` · `space` · `sdl2` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/bitfighter/bitfighter). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Stuntcat](https://github.com/pygame/stuntcat)**
+
+Stuntcat was built collaboratively by the Pygame community to showcase Pygame 2 across Windows, Linux, and macOS under LGPL-2.1.
+
+Tags: `arcade` · `pygame` · `python` · `community` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/pygame/stuntcat). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Children of Ur](https://github.com/ChildrenOfUr/coUclient)**
+
+Children of Ur is a multiplayer browser game reviving the whimsical social crafting world of Glitch with open-source client code under the MIT license (archived repo).
+
+Tags: `mmorpg` · `social` · `browser` · `dart` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/ChildrenOfUr/coUclient). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[CivClicker](https://github.com/deathraygames/civ-clicker)**
+
+CivClicker (maintained by deathraygames from Katherine Stark & Scott A. Colcord's original) is a foundational open-source idle strategy game under GPL-3.0.
+
+Tags: `incremental` · `idle` · `civilization` · `browser` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/deathraygames/civ-clicker). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Azimuth](https://github.com/mdsteele/azimuth)**
+
+Azimuth is a complete C/SDL2/OpenGL exploration action-adventure inspired by classic Metroidvanias, featuring crisp vector art, bosses, and CC-BY 4.0 music under GPL-3.0.
+
+Tags: `metroidvania` · `action` · `vector` · `sdl2` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/mdsteele/azimuth). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Enchanted Fortress](https://github.com/subchannel13/EnchantedFortress)**
+
+Enchanted Fortress is a Java/Android tactical game combining fortress building with spell-assisted defense under LGPL-3.0.
+
+Tags: `strategy` · `android` · `f-droid` · `java` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/subchannel13/EnchantedFortress). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Maelstrom](https://github.com/libsdl-org/Maelstrom)**
+
+Maelstrom is Ambrosia Software's iconic fast-paced arcade shooter, maintained as an open-source cross-platform title under GPL-2.0 (artwork CC BY 3.0) across Steam, mobile, and Web.
+
+Tags: `arcade` · `shooter` · `sdl` · `steam` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/libsdl-org/Maelstrom). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Shark Game](https://github.com/Cirrial/SharkGame)**
+
+Shark Game is a beloved HTML/CSS/JS incremental adventure with deep aquatic progression trees and multiple biomes under the MIT license (archived Sep 2025).
+
+Tags: `idle` · `incremental` · `browser` · `html5` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/Cirrial/SharkGame). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Epicinium](https://github.com/abunchofhacks/Epicinium)**
+
+Developed by Dutch worker cooperative A Bunch of Hacks, Epicinium blends simultaneous turn resolution with ecological warfare and open-source code under AGPL-3.0.
+
+Tags: `strategy` · `turn-based` · `multiplayer` · `steam` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/abunchofhacks/Epicinium). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Savage Wheels](https://github.com/kenamick/savagewheels)**
+
+Savage Wheels features selectable vehicles, driver backstories, AI melee battles, and local 2-player hotseat destruction built in C++/SDL under the MIT license.
+
+Tags: `racing` · `arcade` · `demolition` · `multiplayer` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/kenamick/savagewheels). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Ardentryst](https://github.com/ardentryst/ardentryst)**
+
+Ardentryst pairs hand-painted fantasy art, two playable protagonists, spellcasting, and platforming combat under GPL-3.0 (media under Creative Commons).
+
+Tags: `rpg` · `platformer` · `pygame` · `python` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/ardentryst/ardentryst). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Li-Ri](https://github.com/petitlapin/Li-Ri)**
+
+Li-Ri is a cross-platform fork of Ri-li bringing the classic wooden train arcade game to Windows, Linux, macOS, and Android under GPL-3.0.
+
+Tags: `arcade` · `casual` · `family` · `cross-platform` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/petitlapin/Li-Ri). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Hurrican](https://github.com/NebuPookins/hurrican)**
+
+Hurrican (SDL/OpenGL-ES port of Poke53280's freeware hit) delivers tight classic run-and-gun action with weapons, power-ups, and a level editor under the MIT license.
+
+Tags: `platformer` · `run-and-gun` · `action` · `sdl` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/NebuPookins/hurrican). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Deer Portal](https://github.com/deerportal/deerportal)**
+
+Deer Portal is an actively maintained C++17/SFML 3.0 game featuring 0-4 player modes, dynamic seasons, AI opponents, and Debian packaging under zlib.
+
+Tags: `board-game` · `card-game` · `strategy` · `sfml` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/deerportal/deerportal). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Argentum Online Web](https://github.com/dcatanzaro/argentumonlineweb-servidor)**
+
+Argentum Online Web continues Argentina's classic 1999 open-source MMORPG lineage with GPL-3.0 server code powering browser-accessible online play.
+
+Tags: `mmorpg` · `rpg` · `browser` · `server` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/dcatanzaro/argentumonlineweb-servidor). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Liquid War 5](https://github.com/ufoot/liquidwar5)**
+
+Invented by Thomas Colcombet and maintained by ufoot, Liquid War 5 is a Debian-packaged original-rules strategy arcade game with network play under GPL-2.0.
+
+Tags: `strategy` · `arcade` · `multiplayer` · `original` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/ufoot/liquidwar5). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Isleward](https://github.com/hayate891/isleward)**
+
+Isleward blends traditional turn-based roguelike exploration with persistent online parties, loot, and community plugins under AGPL-3.0.
+
+Tags: `roguelike` · `mmo` · `browser` · `javascript` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/hayate891/isleward). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Me and My Shadow](https://github.com/acmepjz/meandmyshadow)**
+
+Me and My Shadow includes 40+ levels across two packs, 18 block types, a built-in level editor, and original music under GPL-3.0 (archived Mar 2025).
+
+Tags: `puzzle` · `platformer` · `level-editor` · `sdl2` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/acmepjz/meandmyshadow). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Zanthor](https://github.com/pygame/zanthor)**
+
+Hosted under the official pygame GitHub organization, Zanthor blends quirky castle-siege action with Python/Pygame physics under GPL-2.0.
+
+Tags: `action` · `pygame` · `python` · `pyweek` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/pygame/zanthor). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[PlanetCon](https://github.com/dftec-es/planetcon)**
+
+PlanetCon is a lightweight standalone Android TBS game focusing on fleet expansion and tactical planet capture under GPL-3.0.
+
+Tags: `strategy` · `turn-based` · `android` · `space` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/dftec-es/planetcon). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Peg-E](https://github.com/gottcode/peg-e)**
+
+Created by Graeme Gott, Peg-E is a polished, mature desktop puzzle game with undo/redo, custom themes, and procedural solvable boards under GPL-3.0.
+
+Tags: `puzzle` · `qt` · `desktop` · `casual` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/gottcode/peg-e). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Spectral Horn](https://github.com/js13kGames/spectral-horn)**
+
+js13kGames 2026 #1 Overall & #1 Innovation winner (out of 317 entries) by Filip Paulu (@ingSlonik). Real-time 24-bounce analytical raytracer with Web Audio synthesis in 13 KB. Verified MIT License in README.
+
+Tags: `js13k-2026` · `winner` · `puzzle` · `physics` · `optics` · `mit` · `open-source`. Source reviewed: 2026-12-21. Further reading: [Play / Entry page](https://js13kgames.com/2026/games/spectral-horn)
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/js13kGames/spectral-horn). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Catculus](https://github.com/anttihaavikko/catculus)**
+
+js13kGames 2025 #6 Overall winner (197 entries) by Antti Haavikko. Verified MIT License in README.
+
+Tags: `js13k-2025` · `winner` · `puzzle` · `mit` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/anttihaavikko/catculus). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Bevy Jam 5 Bullet Heaven](https://github.com/robertdodd/bevy_jam_5)**
+
+Bevy Jam #5 submission (July 2024) by @robertdodd. Multi-licensed Apache-2.0, MIT, and CC0-1.0 verified via GitHub license badges.
+
+Tags: `bevy` · `rust` · `bevy-jam-5` · `bullet-heaven` · `mit` · `apache-2` · `cc0` · `open-source`. Source reviewed: 2026-12-21. Further reading: [Play / Entry page](https://robertdodd.itch.io/bevy-jam-5-reverse-bullet-hell)
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/robertdodd/bevy_jam_5). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[GGJ2026 (Cynichill)](https://github.com/Cynichill/GGJ2026)**
+
+Global Game Jam 2026 entry by @Cynichill. Verified MIT License (Copyright 2026 Cynichill).
+
+Tags: `ggj-2026` · `global-game-jam` · `mit` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/Cynichill/GGJ2026). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[The Stopbuck (GMTK 2025)](https://github.com/elliotfontaine/gmtk-2025-submission)**
+
+GMTK Game Jam 2025 submission by @elliotfontaine. Code explicitly verified MIT License in README.
+
+Tags: `gmtk-2025` · `gamejam` · `mit` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/elliotfontaine/gmtk-2025-submission). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[LD57-Game (HugoEnzo)](https://github.com/HugoEnzo/LD57-Game)**
+
+Ludum Dare 57 submission by @HugoEnzo. Verified MIT License badge on GitHub.
+
+Tags: `ludum-dare` · `ld57` · `mit` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/HugoEnzo/LD57-Game). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Algorithm Tower](https://github.com/Obidoe/GameOff2025)**
+
+GitHub Game Off 2025 submission by @Obidoe. Verified GPL-3.0 License badge on GitHub.
+
+Tags: `game-off-2025` · `python` · `pygame-ce` · `gpl-3` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/Obidoe/GameOff2025). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Godot Wild Jam 26: Bloodbath (leovct/games)](https://github.com/leovct/games)**
+
+Published by @leovct (4 stars), verified MIT license badge on GitHub. Note: multi-prototype repo included only as low-priority reference.
+
+Tags: `godot` · `godot-wild-jam` · `mit` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/leovct/games). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Quiet Grid](https://github.com/lendl/quiet-grid)**
+
+Updated Dec 2026 (60 stars noted in awesome-android-games). Verified GPL-3.0 license in directory.
+
+Tags: `puzzle` · `kotlin` · `compose-multiplatform` · `offline` · `gpl-3` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/lendl/quiet-grid). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Solaris](https://github.com/solaris-games/solaris)**
+
+Verified directly from LICENSE: GNU GPL-3.0.
+
+Tags: `strategy` · `space` · `multiplayer` · `steam` · `gpl-3` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/solaris-games/solaris). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Fields of Everplast](https://github.com/WraithWinterly/Fields-of-Everplast)**
+
+Verified MIT License for scripts/art; sounds/music CC0 / Public Domain.
+
+Tags: `platformer` · `godot` · `speedrun` · `steam` · `mit` · `cc0` · `open-source`. Source reviewed: 2026-12-21. Further reading: [Website / Store / Demo](https://store.steampowered.com/app/1896630/Everplast/)
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/WraithWinterly/Fields-of-Everplast). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Rider From Outer Space](https://github.com/juan-burtet/RiderFromOuterSpace)**
+
+Verified GPL-3.0 license badge on GitHub.
+
+Tags: `run-and-gun` · `action` · `godot` · `gpl-3` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/juan-burtet/RiderFromOuterSpace). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Tiny Crate](https://github.com/HarmonyHoney/tiny_crate)**
+
+Public-domain Godot platformer where players lift, throw, and stack crates to solve tight precision levels.
+
+Tags: `godot` · `puzzle` · `platformer` · `unlicense` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/HarmonyHoney/tiny_crate). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[SNKRX](https://github.com/a327ex/SNKRX)**
+
+Quality signal: 2,024 GitHub stars; hit commercial indie roguelite open-sourced in Lua/LÖVE2D. License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `lua` · `love2d` · `roguelite` · `arcade` · `shooter` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/a327ex/SNKRX). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Angband](https://github.com/angband/angband)**
+
+Quality signal: 1.6k GitHub stars; foundational procedural dungeon crawler actively maintained through v4.2.6. License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `c` · `roguelike` · `dungeon-crawler` · `procedural` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/angband/angband). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Zemeroth](https://github.com/ozkriff/zemeroth)**
+
+Quality signal: 1.5k GitHub stars; complete turn-based tactical combat loop in Rust. License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `rust` · `2d` · `tactics` · `turn-based` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/ozkriff/zemeroth). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Evolve Idle](https://github.com/pmotschmann/Evolve)**
+
+Quality signal: 1.3k GitHub stars; highly rated browser incremental game with extensive tech trees and prestige layers. License marked license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `javascript` · `incremental` · `idle` · `browser-game` · `strategy` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/pmotschmann/Evolve). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Suroi](https://github.com/HasangerGames/suroi)**
+
+Quality signal: 525 GitHub stars; active live multiplayer web game (suroi.io) demonstrating modern PixiJS + WebSocket architecture. License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `typescript` · `pixijs` · `battle-royale` · `multiplayer` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/HasangerGames/suroi). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Roboden](https://github.com/quasilyte/roboden-game)**
+
+Quality signal: 487 GitHub stars; #1 starred original game under GitHub's Go game topic. License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `go` · `ebitengine` · `rts` · `strategy` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/quasilyte/roboden-game). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Endgame: Singularity](https://github.com/singularity/singularity)**
+
+Quality signal: 422 GitHub stars; beloved open-source strategy simulation in Python. License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `python` · `strategy` · `simulation` · `ai` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/singularity/singularity). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Space Company](https://github.com/sparticle999/SpaceCompany)**
+
+Playable directly in the browser via GitHub Pages, Space Company spans solar exploration, fleet building, and faction diplomacy (license to verify in root repository).
+
+Tags: `incremental` · `idle` · `space` · `browser` · `javascript` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/sparticle999/SpaceCompany). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Burning Knight](https://github.com/egordorichev/BurningKnight)**
+
+Quality signal: 343 GitHub stars; complete indie roguelike by Egor Dorichev. License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `csharp` · `2d` · `roguelike` · `action` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/egordorichev/BurningKnight). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[AAAAXY](https://github.com/divVerent/aaaaxy)**
+
+Quality signal: 309 GitHub stars; remarkably original non-Euclidean puzzle platformer. License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `go` · `2d` · `puzzle` · `platformer` · `non-euclidean` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/divVerent/aaaaxy). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[X-Moto](https://github.com/xmoto/xmoto)**
+
+Quality signal: 167 GitHub stars; iconic FOSS physics platformer maintained since 2005 with downloadable community levels. License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `cpp` · `physics` · `platformer` · `racing` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/xmoto/xmoto). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[A Key(s) Path](https://github.com/geegaz/A-Key-s-Path)**
+
+Quality signal: GMTK Game Jam 2020 winner with tightly designed key-control puzzle mechanics. License marked license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `puzzle` · `platformer` · `gmtk` · `jam-winner` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/geegaz/A-Key-s-Path). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Canabalt (HaxeFlixel)](https://github.com/ninjamuffin99/canabalt-hf)**
+
+Maintained by ninjamuffin99, this repository targets modern cross-platform builds closely matching the original Flash release while referencing assets in a companion repository.
+
+Tags: `runner` · `arcade` · `platformer` · `haxe` · `haxeflixel` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/ninjamuffin99/canabalt-hf). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Word War vi](https://github.com/smcameron/wordwarvi)**
+
+Quality signal: 107 GitHub stars; classic Linux indie arcade shooter written in C. License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `c` · `linux` · `shmup` · `arcade` · `retro` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/smcameron/wordwarvi). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[osu!](https://github.com/ppy/osu)**
+
+Quality signal: 19.7k GitHub stars; one of the largest open-source rhythm game ecosystems in the world. License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `csharp` · `rhythm` · `audio` · `multiplayer` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/ppy/osu). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[GearHead Caramel](https://github.com/jwvhewitt/gearhead-caramel)**
+
+License verified as Apache-2.0.
+
+Tags: `open-source` · `game`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/jwvhewitt/gearhead-caramel). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[OpenNotrium](https://github.com/verhoevenv/OpenNotrium)**
+
+License verified as GPL-3.0.
+
+Tags: `open-source` · `game`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/verhoevenv/OpenNotrium). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Last Colony](https://github.com/adityaravishankar/last-colony)**
+
+License verified as GPL-2.0.
+
+Tags: `open-source` · `game`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/adityaravishankar/last-colony). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
 **[Scenario](https://www.scenario.com/)**
 
 Scenario provides hosted image, video, 3D and audio workflows, custom-model training, a REST API and an official beta MCP interface. Inspect each model schema before submission; MCP model_run can return an unfinished job rather than output assets. The documented job_cancel cannot cancel jobs created by model_run or workflow_run. Integration examples do not include the full hosted service or a complete game project.
@@ -4012,6 +5002,29 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [Aleph One (Marathon)](https://github.com/Aleph-One-Marathon/alephone) · 2026 | Official open-source continuation of Bungie's classic sci-fi FPS trilogy (Marathon, Marathon 2: Durandal, and Marathon Infinity). | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
 | [Skin Deep](https://github.com/blendogames/SkinDeep) · 2026 | First-person immersive sim on Steam by Blendo Games featuring systemic stealth, zero-gravity spaceship infiltration, and comedic hazards. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
 | [BetterSpades](https://github.com/xtreme8000/BetterSpades) · 2026 | Clean-room open-source voxel FPS client compatible with Ace of Spades 0.75 servers, engineered to run smoothly even on OpenGL 1.1 hardware. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Helium Rain](https://github.com/strangergwenn/HeliumRain) · 2026 | Single-player space opera, trading, station-building, and Newtonian combat simulator released on Steam. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [SCP - Containment Breach](https://github.com/Regalis11/scpcb) · 2026 | First-person survival horror game set inside a compromised subterranean containment facility based on the SCP Foundation wiki. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Emergence](https://github.com/Leafwing-Studios/Emergence) · 2026 | Organic factory-building strategy game written in Rust and Bevy about adapting to a shifting alien ecosystem. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Tribal Trouble](https://github.com/sunenielsen/tribaltrouble) · 2026 | 3D real-time strategy game pitting Vikings against island tribes, originally released by Oddlabs in 2004. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Hotfix](https://github.com/sdrdis/hotfix) · 2026 | GitHub Game Off 2012 winning action game built in Unity3D and C#. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Astral Shipwright](https://github.com/strangergwenn/AstralShipwright) · 2026 | Spacecraft design, assembly, and orbital flight simulation game released on Steam. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [TabletopTavern](https://github.com/Memori-Studios/TabletopTavern) · 2026 | Solo indie tabletop tavern game developed in Unity and C#. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Allegiance](https://github.com/FreeAllegiance/Allegiance) · 2026 | Microsoft's 2000 hybrid real-time strategy and space-combat simulation game, open-sourced in 2017. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Samogonki (Moonshine Runners)](https://github.com/KD-lab-Open-Source/Samogonki) · 2026 | Cult arcade combat racing game by K-D Lab restored with an SDL3 GPU renderer and released on Steam. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Anarch](https://github.com/szymor/anarch) · 2026 | Minimalist suckless raycasted first-person shooter released completely into the public domain. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Cylindrix](https://github.com/hyperlogic/cylindrix) · 2026 | Open-source 3D vehicular combat arena game fought inside a hollow cylinder. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [PewPew3D](https://github.com/tsoding/pewpew3d) · 2026 | Compact 3D arcade shooter experiment built in C with raylib. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Babylon.js Hide and Seek](https://github.com/colyseus/babylonjs-hide-and-seek) · 2025 | Multiplayer 3D hide-and-seek browser game built with Babylon.js and Colyseus authoritative networking. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Deserted Island Demo (WebGPU)](https://github.com/SamG-Coder/DesertedIslandDemo) · 2025 | First-person deserted island exploration demo powered by WebGPU for ThreeBrowser Runtime and GitHub Pages. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Spookyball](https://github.com/toji/spookyball) | Halloween-themed WebGPU breakout game built in TypeScript and JavaScript (MIT). | Tools & platforms | Coding / Runtime AI / Shipping |
+| [pmndrs Racing Game](https://github.com/pmndrs/racing-game) · 2026 | Community-built open-source 3D browser racing game using React Three Fiber and CC0 assets (2.2k GitHub stars). | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Egregoria](https://github.com/Uriopass/Egregoria) · 2026 | Gridless 3D city-building simulation game implemented in Rust (1.7k GitHub stars). | Tools & platforms | Coding / Scenes / Runtime AI |
+| [Barony](https://github.com/TurningWheel/Barony) · 2026 | First-person 3D voxel roguelike dungeon crawler open-source release (728 GitHub stars). | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Oolite](https://github.com/OoliteProject/oolite) · 2026 | Open-source 3D space trading and combat simulator expandable through Oolite Expansion Packs (686 GitHub stars). | Tools & platforms | Coding / Runtime AI / World models / Shipping |
+| [Red Eclipse](https://github.com/redeclipse/base) · 2026 | Free open-source arena FPS with parkour wall-running, impulse boosts, and a real-time cooperative map editor (546 GitHub stars). | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Meridian 59](https://github.com/Meridian59/Meridian59) · 2026 | Historic 1996 3D graphical MMORPG officially released by its creators with full client, server, and Blakod compiler source code. | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [Neverball](https://github.com/Neverball/neverball) · 2026 | Classic 3D physics tilt-to-roll obstacle-course arcade game written in C (459 GitHub stars). | Tools & platforms | Coding / Scenes / Runtime AI / Shipping |
+| [GlPortal](https://github.com/GlPortal/glPortal) | GlPortal open-source game (zlib (code) / CC-BY-SA-3.0 (assets)). | Tools & platforms | Coding / Runtime AI / Shipping |
 | [Meshy API](https://docs.meshy.ai/en) | Connects AI model generation, humanoid rigging, and animation export for game asset workflows. | Tools & platforms | Assets / Scenes |
 | [HY-Motion 1.0](https://github.com/Tencent-Hunyuan/HY-Motion-1.0) · 2025 | Generates skeletal humanoid motion from text with public inference code and model weights. | Tools & platforms | Assets |
 | [ActorCore AccuRIG](https://actorcore.reallusion.com/auto-rig/accurig) | Fit a skeleton to a humanoid mesh and preview deformation before exporting it. | Tools & platforms | Assets |
@@ -4909,6 +5922,236 @@ Tags: `fps` · `voxel` · `multiplayer` · `c` · `opengl` · `open-source`. Sou
 
 - **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
 - **Source · full-source:** [Source](https://github.com/xtreme8000/BetterSpades). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Helium Rain](https://github.com/strangergwenn/HeliumRain)**
+
+Built in Unreal Engine 4 by Gwennael Arbona (Deimos Games), Helium Rain pairs a dynamic galactic economy with realistic orbital flight and fleet battles; source code is BSD-3-Clause (assets proprietary).
+
+Tags: `space-sim` · `trading` · `combat` · `ue4` · `steam` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/strangergwenn/HeliumRain). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[SCP - Containment Breach](https://github.com/Regalis11/scpcb)**
+
+Created in Blitz3D by Regalis11, the game pioneered procedural facility generation, blink-meter tension mechanics, and an active modding community under CC-BY-SA-3.0.
+
+Tags: `horror` · `survival` · `procedural` · `blitz3d` · `first-person` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/Regalis11/scpcb). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Emergence](https://github.com/Leafwing-Studios/Emergence)**
+
+Created by Leafwing Studios, Emergence simulates living ecosystems, resource chains, and environmental adaptation on hexagonal tiles with dual MIT/Apache-2.0 licensing.
+
+Tags: `strategy` · `factory-builder` · `rust` · `bevy` · `simulation` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/Leafwing-Studios/Emergence). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Tribal Trouble](https://github.com/sunenielsen/tribaltrouble)**
+
+Open-sourced by Oddlabs in 2014 under GPL-2.0, Tribal Trouble is a complete Java 3D RTS featuring procedural island maps, single-player campaigns, and multiplayer skirmishes.
+
+Tags: `rts` · `strategy` · `3d` · `java` · `classic` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/sunenielsen/tribaltrouble). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Hotfix](https://github.com/sdrdis/hotfix)**
+
+Created by sdrdis for the inaugural GitHub Game Off competition, Hotfix is a fast-paced 3D action game available in full source under the MIT license.
+
+Tags: `action` · `unity` · `csharp` · `game-off-winner` · `3d` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/sdrdis/hotfix). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Astral Shipwright](https://github.com/strangergwenn/AstralShipwright)**
+
+Built in Unreal Engine 5 by Gwennael Arbona (Deimos Games), Astral Shipwright focuses on modular shipbuilding and physical flight mechanics; source code is BSD-3-Clause (assets proprietary).
+
+Tags: `space-sim` · `shipbuilding` · `ue5` · `steam` · `simulation` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/strangergwenn/AstralShipwright). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[TabletopTavern](https://github.com/Memori-Studios/TabletopTavern)**
+
+Created by Memori Studios, TabletopTavern provides a complete MIT-licensed Unity project for a cozy tabletop-inspired 3D game.
+
+Tags: `indie` · `unity` · `csharp` · `tabletop` · `3d` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/Memori-Studios/TabletopTavern). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Allegiance](https://github.com/FreeAllegiance/Allegiance)**
+
+Originally developed by Microsoft Research, Allegiance combines team-based commander RTS strategy with 3D cockpit dogfighting and lives on as a community-maintained MIT project.
+
+Tags: `rts` · `space-sim` · `multiplayer` · `3d` · `classic` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/FreeAllegiance/Allegiance). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Samogonki (Moonshine Runners)](https://github.com/KD-lab-Open-Source/Samogonki)**
+
+Samogonki (Moonshine Runners) is K-D Lab's quirky combat racer featuring stylized planets, weaponized vehicles, and active open-source maintenance under GPL-3.0.
+
+Tags: `racing` · `arcade` · `combat` · `sdl3` · `steam` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/KD-lab-Open-Source/Samogonki). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Anarch](https://github.com/szymor/anarch)**
+
+Anarch is drummyfish's ultra-portable C raycasting FPS engineered with zero bloat, fixed-point math, and original retro artwork under CC0-1.0.
+
+Tags: `fps` · `raycasting` · `cc0` · `retro` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/szymor/anarch). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Cylindrix](https://github.com/hyperlogic/cylindrix)**
+
+Cylindrix is a classic 3D arcade combat game where squads battle in zero-gravity cylindrical arenas using lasers, missiles, and radar under LGPL-2.1.
+
+Tags: `3d` · `combat` · `arcade` · `retro` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/hyperlogic/cylindrix). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[PewPew3D](https://github.com/tsoding/pewpew3d)**
+
+Created by Tsoding, PewPew3D is a standalone, clean-code 3D raylib game project distributed under the MIT license.
+
+Tags: `3d` · `shooter` · `raylib` · `arcade` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/tsoding/pewpew3d). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Babylon.js Hide and Seek](https://github.com/colyseus/babylonjs-hide-and-seek)**
+
+Verified MIT License on GitHub (20 stars). Real-time 3D multiplayer web game sample.
+
+Tags: `babylonjs` · `colyseus` · `multiplayer` · `3d` · `mit` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/colyseus/babylonjs-hide-and-seek). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Deserted Island Demo (WebGPU)](https://github.com/SamG-Coder/DesertedIslandDemo)**
+
+Explicitly verified MIT License in README ('Deserted Island is MIT').
+
+Tags: `webgpu` · `3d` · `first-person` · `mit` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/SamG-Coder/DesertedIslandDemo). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Spookyball](https://github.com/toji/spookyball)**
+
+Open-source WebGPU showcase game demonstrating modern browser GPU rendering, lighting, and arcade breakout physics.
+
+Tags: `webgpu` · `breakout` · `arcade` · `browser` · `mit` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/toji/spookyball). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[pmndrs Racing Game](https://github.com/pmndrs/racing-game)**
+
+Quality signal: 2,200 GitHub stars; polished standalone 3D racing showcase built with React Three Fiber, Three.js, and CC0 assets. License marked license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `threejs` · `react-three-fiber` · `3d` · `racing` · `webgl` · `browser-game` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/pmndrs/racing-game). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Egregoria](https://github.com/Uriopass/Egregoria)**
+
+Quality signal: 1.7k GitHub stars; custom 3D gridless road and economy simulation in Rust. License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `rust` · `3d` · `city-builder` · `simulation` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/Uriopass/Egregoria). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Barony](https://github.com/TurningWheel/Barony)**
+
+Quality signal: 728 GitHub stars; commercial-grade indie co-op roguelike released as open-source. License marked license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `cpp` · `3d` · `roguelike` · `voxel` · `coop` · `dungeon-crawler` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/TurningWheel/Barony). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Oolite](https://github.com/OoliteProject/oolite)**
+
+Quality signal: 686 GitHub stars; flagship FOSS space sim with deep modding ecosystem (OXPs). License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `objective-c` · `3d` · `space` · `trading` · `modding` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/OoliteProject/oolite). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Red Eclipse](https://github.com/redeclipse/base)**
+
+Quality signal: 546 GitHub stars; free on Steam with built-in collaborative WYSIWYG Tesseract map editor. License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `cpp` · `3d` · `fps` · `parkour` · `map-editor` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/redeclipse/base). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Meridian 59](https://github.com/Meridian59/Meridian59)**
+
+Maintained by Andrew and Chris Kirmse alongside community contributors, the repository includes the game engine, room editor, and server tooling (license custom; assets separate).
+
+Tags: `mmorpg` · `3d` · `classic` · `cpp` · `multiplayer` · `open-source`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/Meridian59/Meridian59). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[Neverball](https://github.com/Neverball/neverball)**
+
+Quality signal: 459 GitHub stars; enduring cross-platform 3D arcade game packaged across Linux distros. License: license_to_verify. Sources checked; full reproduction not performed.
+
+Tags: `c` · `3d` · `physics` · `arcade` · `open-source`. Source reviewed: 2026-12-20.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/Neverball/neverball). Open-source game repository; check README for build instructions and separate asset licenses where noted.
+- **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
+
+**[GlPortal](https://github.com/GlPortal/glPortal)**
+
+Verified via SourceForge official GlPortal project page: zlib/libpng License & CC-BY-SA 3.0. Repo contains LICENSE.md.
+
+Tags: `open-source` · `game`. Source reviewed: 2026-12-21.
+
+- **Demo · unavailable:** Demo. No hosted playable demo link recorded; build or run from the source repository.
+- **Source · full-source:** [Source](https://github.com/GlPortal/glPortal). Open-source game repository; check README for build instructions and separate asset licenses where noted.
 - **Tutorial · unavailable:** Tutorial. No separate official tutorial link recorded; refer to the repository README.
 
 **[Meshy API](https://docs.meshy.ai/en)**

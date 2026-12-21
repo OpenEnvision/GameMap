@@ -1,0 +1,195 @@
+[
+  {
+    "id": "solaris-space-strategy",
+    "name": "Solaris",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Slow-burning multiplayer space strategy game of conquest, diplomacy, alliances, and subterfuge (Steam & web).",
+    "detail": "Verified directly from LICENSE: GNU GPL-3.0.",
+    "url": "https://github.com/solaris-games/solaris",
+    "tags": [
+      "strategy",
+      "space",
+      "multiplayer",
+      "steam",
+      "gpl-3",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2024,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/solaris-games/solaris"
+      }
+    }
+  },
+  {
+    "id": "fields-of-everplast",
+    "name": "Fields of Everplast",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Original Godot 2D speedrun platformer prototype for the Steam indie game Everplast.",
+    "detail": "Verified MIT License for scripts/art; sounds/music CC0 / Public Domain.",
+    "url": "https://github.com/WraithWinterly/Fields-of-Everplast",
+    "links": [
+      {
+        "label": "Website / Store / Demo",
+        "url": "https://store.steampowered.com/app/1896630/Everplast/"
+      }
+    ],
+    "tags": [
+      "platformer",
+      "godot",
+      "speedrun",
+      "steam",
+      "mit",
+      "cc0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2022,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/WraithWinterly/Fields-of-Everplast"
+      }
+    }
+  },
+  {
+    "id": "rider-from-outer-space",
+    "name": "Rider From Outer Space",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Run-and-gun action game built with Godot Engine under GPL-3.0.",
+    "detail": "Verified GPL-3.0 license badge on GitHub.",
+    "url": "https://github.com/juan-burtet/RiderFromOuterSpace",
+    "tags": [
+      "run-and-gun",
+      "action",
+      "godot",
+      "gpl-3",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2024,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/juan-burtet/RiderFromOuterSpace"
+      }
+    }
+  },
+  {
+    "id": "deserted-island-webgpu",
+    "name": "Deserted Island Demo (WebGPU)",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "First-person deserted island exploration demo powered by WebGPU for ThreeBrowser Runtime and GitHub Pages.",
+    "detail": "Explicitly verified MIT License in README ('Deserted Island is MIT').",
+    "url": "https://github.com/SamG-Coder/DesertedIslandDemo",
+    "tags": [
+      "webgpu",
+      "3d",
+      "first-person",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2025,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/SamG-Coder/DesertedIslandDemo"
+      }
+    }
+  }
+]

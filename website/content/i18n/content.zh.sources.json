@@ -12918,5 +12918,457 @@
   "resource:chromium-bsu": {
     "summary": "aa135e06465d236225817e2d482b5be185f15c2cba098d863e28687f8a13b877",
     "detail": "1a222adb24a9b64052e492135c8cada8f77370c3e90e8bf260fca43187c771d2"
+  },
+  "resource:beyond-all-reason": {
+    "summary": "7f933ef1bfba4cd2edc53b84266ea8cda04ae402a6bc102ce87a9905e0c75ba5",
+    "detail": "6bcd00af06b3c05a688597b07692a9db80b58f53d95df9195c2ea3981ff86bda"
+  },
+  "resource:space-station-14": {
+    "summary": "ba24484fb664e723c97575e1bc46cc937e3b3757201dc7832d5c1902ed80bc9f",
+    "detail": "c0aff8d1d3b8bdc0b159f88d9731b4c81679dcdf6819c7088e6ea16d049d7141"
+  },
+  "resource:openfrontio": {
+    "summary": "c1fa3f9939b0c3adb3ef50115d76fced6ebcdce0425df90ece0b66b3975e6c1a",
+    "detail": "508dc72261e46792f6080242ec5737bb8c570d4b1605344284a4411f99f618d3"
+  },
+  "resource:racing-game": {
+    "summary": "c56062a84e24abc281717bd533f043a6d2e243bf8e4f101ff5799b4085c9c6af",
+    "detail": "d4b3129f7d82005a2d755cd48281a165800643ad7c68d8fb7b6e20a5f4355b58"
+  },
+  "resource:snkrx": {
+    "summary": "f62d1e978a5fa49cd33b0dd5e9ed1a53fa1700358f9d9bacf48d84b8563750cf",
+    "detail": "9f23b2ed195ad03d81c04cb89be611f620fde8ddfc6c5b26fb8090e2a0cf1a3f"
+  },
+  "resource:ancient-beast": {
+    "summary": "359fa09769207f9455151bd2321842196e9db306f3dd96abe4e517b3518574e1",
+    "detail": "0e1aa64079b3d0f828e8d6011decdf8a35ecd620e59ac3769f69b38927a31167"
+  },
+  "resource:fishfolk-jumpy": {
+    "summary": "0531c2b8dc3866eb9de6c07d711dd9793c7ca2ea8e7826304906025faaad124d",
+    "detail": "8508d3072fa2ac71c0e3be213a4584a1d93fc58319409a471684fe8d00018076"
+  },
+  "resource:hypersomnia": {
+    "summary": "18ca1c01ab29b03bb6bb0b91de76e574eb42b756f6fad9b52ea0c3f981101f84",
+    "detail": "242350b9f3a60cb6498f58b4213430e0e07de3848639052b36f38adeeccb786c"
+  },
+  "resource:egregoria": {
+    "summary": "e3e60cd0baea6469d074614e5b561b4fdfe0e8688343192862b7a31d15ed0138",
+    "detail": "20ae7a304723e5d79b0534ba4221bd39a88f28484ebd9ce806f751a349b33848"
+  },
+  "resource:angband": {
+    "summary": "e32de04d58e900fd2eb4093987f54abc89807ba040de36c251b85ddc2c849d16",
+    "detail": "07fedb088797fbd2a4168c7aa9ce9ac04123e9b41eab8595bc8e8025b0b3ea0a"
+  },
+  "resource:zemeroth": {
+    "summary": "2213ad6df2ed601a7a4284f1989d28964d6128daf5afe2192a92adebe4f8462c",
+    "detail": "e3c4eef512601c83e9ce44348e44a51560f5723e50524b5eecd33d21b47e3d32"
+  },
+  "resource:evolve-idle": {
+    "summary": "1be31dcff258dc6a79c80dd75db3720bfe44177802b785d65118ae92d0756a4f",
+    "detail": "efb99bd2acfac252af01aa681950c6b71328de09e7f974a6f7a416fe07c28cc2"
+  },
+  "resource:unvanquished": {
+    "summary": "3bf87b120d4dfeb452641c2ac67bc3400982304a63dd333f8316730b8c9d002d",
+    "detail": "28e6de2e4df819db955ba3f99b93c1ab9f20e9a8beba972758561b850d5b6a43"
+  },
+  "resource:empty-epsilon": {
+    "summary": "09e6a97283f54f89dce02e647bb42c37359986b02a86863accf39616239b67ff",
+    "detail": "b502e4acc0e05c54e83d659fc24c8259744952665675f54f743b1f9727d3b50c"
+  },
+  "resource:ddnet": {
+    "summary": "0e996b279e564ee48ba842ec5f08cce8644b71b994369b801a66b5462b1bf941",
+    "detail": "fee2c8e74b747e87de556bd4acf5f7c5dbc3683f2eaeb0189101ef793079ea5a"
+  },
+  "resource:kaetram-open": {
+    "summary": "4ce994a870ecc275e9be8df726c66fd6e5502d6e3e07b531258771e57191de28",
+    "detail": "bab851b1cc350346864039d3795ecfe0d8a13eb261a239784e858559c2a46803"
+  },
+  "resource:barony": {
+    "summary": "132bc849174cb2a1e7cf903f63687deb6e8140446c9ef3a52c3d02da4324783e",
+    "detail": "0ba515e816908247b41d03f002f16010a6b5fc230f3f5f4e9c3ec926a4eb7e63"
+  },
+  "resource:pokerth": {
+    "summary": "e2fef7a1565093b64acf92ce7182bd7a76b7101dc014afc49a29a67b24c9cf95",
+    "detail": "64eb58e2f393fde74ed4642c46ff56c63190bcb019f9dc01235a32beac457ec9"
+  },
+  "resource:oolite": {
+    "summary": "e1bcf36013e30f67b7b0b8c6172e469a5ff9dc694213c3e00f49ee88013b9939",
+    "detail": "10f8972f9ef57c8199b5130eb0836e75a32b58eb73e53dd200fa08eb1d6ddee8"
+  },
+  "resource:red-eclipse": {
+    "summary": "21368f9d7e4e4d0065f19709b7234c823631183efb5fbea36ad390913fd03e90",
+    "detail": "90afdf133910561b4c3176f445adc60c47ac0ec9fa085b126b11486b25ced99a"
+  },
+  "resource:meridian59": {
+    "summary": "9acd670ea770500641a5f7147bbe9c2891eafb1406c2fae00ca85afbb755971f",
+    "detail": "a7c44b8778ef87275a6e391dcd32559a33febb5caec92fb1f862b9c1b8119c06"
+  },
+  "resource:suroi-io": {
+    "summary": "9d22c240456993b61a4bd3671cbf7f15a0c427d3ebb7168074392cad217c5c82",
+    "detail": "96ee9f583e3bfaaf7511da672869a3d438bbbbcc92af0eec7b028ff5fa108ed7"
+  },
+  "resource:roboden-game": {
+    "summary": "2e2c8067a7a0d31caa767134d549c0ddd579b3d1692300557c91d1dfa9f63422",
+    "detail": "dc0ca06760690c30cfeca2963ff705f938c6c1734b7f051f6d3b1d4c6f646448"
+  },
+  "resource:neverball": {
+    "summary": "f4d2989305b76695010ce58ffaa4a1d07ea0d726b7bf169eb398a5f7944955a1",
+    "detail": "181ff8a4c23e2159c6bbf637d395dadcef2134030ad343fa7e70a8d1337fb2f9"
+  },
+  "resource:endgame-singularity": {
+    "summary": "704035c8b355816632709612ace7f6dc6f69179ed67607773e703e80296436dc",
+    "detail": "7e70ddbc4611f2865bea5706709d1417d174963549e367d4fe910e605058b253"
+  },
+  "resource:glportal": {
+    "summary": "20e7b2533886fe50db77c222fabcf3605a9f512da151c73572db9a350b47c4d1",
+    "detail": "555cfe24d62266e42d54232d964be9cd033744fdaac91059730204fb95b7bbc1"
+  },
+  "resource:space-company": {
+    "summary": "f0024180cc8f97de25916217d3152274ae5e17aa54e1add097850da0d3fd7dc8",
+    "detail": "5d2ab87ed3c8e1ca33fa10c0f5505c9ff66d1dd4d169f18b517b9b1d974f2aa1"
+  },
+  "resource:burning-knight": {
+    "summary": "20b843529b817d35572292c5a2a4a8371c332d536520b4ffa82d3cc09f891cb3",
+    "detail": "4235fdcde51decac44b636e4e36ec3074a9b65cc117d28ab59067fad9b00014b"
+  },
+  "resource:aaaaxy": {
+    "summary": "f711947376b2aaf8512355b233aeb5f0a5764d024480757be086cf8783aa8338",
+    "detail": "01a0bd288bdbb43f2217183a02c9ade97ec5165c92fb052b74f97febabb95419"
+  },
+  "resource:xmoto": {
+    "summary": "7a2d194e018619dd02e7b5ed51b519efa737449d7a59ff36fa1dd4b55f91ebe8",
+    "detail": "f5a5411149111e48fd4269291aa0d1d0dbba7e8b679f9c5ea09e8b8c12dac5c8"
+  },
+  "resource:a-keys-path": {
+    "summary": "a0fa3d24c6955b1fbe51033f7e901f2fa337cc85fee481106bf8604bc80e72bf",
+    "detail": "10976764904767abfe6ee6370dd74e9dee86f9173f6188a0b0650223f525769e"
+  },
+  "resource:canabalt-hf": {
+    "summary": "2f5b0b53d82b29c47bab296317f39a1d2a273a75911544ab59bd494d9a5761b5",
+    "detail": "35e29734afe86bdf91ccef09a42051827ff9e2d76df17272e8473acf525c021b"
+  },
+  "resource:wordwarvi": {
+    "summary": "5372d3e75b3afe0316958ccb392f1346aab3248baa3c5457732f51fcc5be48e6",
+    "detail": "ff56b62f9ebca434e07e84fcb2e3209d0be41e65938f6955f8a3d74eafcc4d72"
+  },
+  "resource:ppy-osu": {
+    "summary": "f4f2ad1c02c150882755b6c60362cde0f88205243245c8b3484ee14c4d88c0a6",
+    "detail": "0d6ab900c67a204a0fce7fd4f24657956d3a9a4a1854f5c327c7b6eccebb56d2"
+  },
+  "resource:citybound": {
+    "summary": "fc84a275611305f15da04f7bb643e036907ce4c1700801bd28fc77a58e130e30",
+    "detail": "013c13b50935d509e8166dd5ac1d33587edf35f1755497b835da5e1bc5b95d2f"
+  },
+  "resource:gearhead-caramel": {
+    "summary": "e7ac4de516ceebf464ee970e0a9962bee81167440aeada29ab6baa37f8365015",
+    "detail": "56e3f956c7926bf60b835c84d32dadbe0546ef5265ba3c04a0a395eb545bcb37"
+  },
+  "resource:opennotrium": {
+    "summary": "a9e92fb7c53b60158514c2d533f596fac48962b20813231e3809e5fab45f1a10",
+    "detail": "aa4255304f3ebdd3d79836bd1e6b09de1c4b8fb9f141b1b7b68e2f1abe29d0f3"
+  },
+  "resource:last-colony": {
+    "summary": "d95bf284671f26fd8497dfa66aa0f1f2bcc71025542621f2ef6e4c7e4def2a4d",
+    "detail": "68f24ad9f016ca8b15e72362f3dc203fdf793e931f5b564952df347ec939d6aa"
+  },
+  "resource:helium-rain": {
+    "summary": "ff47d3928b87fc0f1bb86c82198518ab86057c95554a8a301d8d202ae9cb7295",
+    "detail": "41e9a98e0b2e987cccbf6562af3cc09727fe6bd88431424f7d702b478c0de04c"
+  },
+  "resource:scp-containment-breach": {
+    "summary": "c11914b5a19ab99ad39d1f5b884914c47a4eb078baceb17212fe957446764c31",
+    "detail": "c7476acb557eb9b03b8a51f57432946443fac2aff5c3f9cc15c0b8de2bf7e5bf"
+  },
+  "resource:legend-of-lua": {
+    "summary": "5f939058890063470bf5be6d911ff71dd33fcb2a410ae5cb8c42b1c0edf783ea",
+    "detail": "39aa693b27884b46d0f76ba5aeb04211d06557526f25b5d5382adb6dc9c51de5"
+  },
+  "resource:emergence": {
+    "summary": "d3c884207d979dc1a9ae18a77c755c670d4093fdd205cfcd5ff2025f02868337",
+    "detail": "83f33b1389d882d7c82a74def6403ef6ec98a9686232e8b5238dad662c9dd92f"
+  },
+  "resource:dynadungeons": {
+    "summary": "6953ce5275bbe72785c57b0dc18caf15213e1d087cfcf3c2ff0cea3b5e3e8361",
+    "detail": "f88cf210e2665128206095747e3b73aff31ff05c39b908a98ff449e018fada99"
+  },
+  "resource:towns": {
+    "summary": "77b819b63678043e5e6ff9d8b3a64082b5390b7dcff90421c8ca6ea7a0be5b6d",
+    "detail": "5cb5e2ed2bb808e964fda449281337a616d5d984b8a7f773fcecd891f09093b3"
+  },
+  "resource:tribal-trouble": {
+    "summary": "fb215da60efd9ffcd99a0a1ff4e4ef738ca22260aad9c530ba1b5accd8ae3246",
+    "detail": "e09548ac23c456b7acd4c4a43bd0d1b4fe7ddec618c8d68128a1941a571394c0"
+  },
+  "resource:hotfix": {
+    "summary": "9424bb4710510305b6a86203245cd2a93dbde125461ecdf66243d24bfcef2c15",
+    "detail": "6dcdf2150550ca6991b7ce52377378d29635a55265c50219d53de7fce1681363"
+  },
+  "resource:dolphin-island-2": {
+    "summary": "bb5d72d8419024d672ca5bd65de80e9c13e1d9836646c04111208354e703d2af",
+    "detail": "34a594d6deaf452fbc81ba28777d4e3e488cd18a123221b2ddfb655d6f867683"
+  },
+  "resource:astral-shipwright": {
+    "summary": "c2e2933cca63fb28f25c9c8b2af4d59df9e3144948012a3360cdc66ba4f23ed9",
+    "detail": "57be03d1b4b941a37bf7a97bb032c6ba2982cc7fc21f7feb67e18a5a39c74c6b"
+  },
+  "resource:frozen-bubble": {
+    "summary": "88d8fda55d514fb28bef5a2cab55a031e66ad38a93f3fce4afbff83f5ebe3602",
+    "detail": "1d7fc590385754e1ccd14d7988bcd3b51699b7c1480dffd672ac1e57ce89cbf7"
+  },
+  "resource:bintris": {
+    "summary": "f2cbd3e53106a8d148f3e7b04c11023ee658a3702339351e36c1fcebdba2afff",
+    "detail": "8b315eb15e3fb1dbfbcc4d54c424c18f17ce7ad1e9685e93c49e2d33cf4aa45f"
+  },
+  "resource:madness-interactive-reloaded": {
+    "summary": "dae6786e2e0eaec3369c1841229b794cc356434cd4081e7835eda23251a5d0f8",
+    "detail": "e5130abc0fe17b138e6e452175aa515cbb0c7ff0f2343e8788ae5992916689fe"
+  },
+  "resource:1255-burgomaster": {
+    "summary": "461cf5bd9b76319a3d6f394ce651ee1d072a7c7cb3b79d0a3959f191feb0eade",
+    "detail": "ee32ab6f63a90a443116ad170d7927b19b5ab9656b16a04ad4fb2bb45e15f2bf"
+  },
+  "resource:ending": {
+    "summary": "26ba58d8ddbbc891cfe597a300997d2643848aff13d76a5cfb63f4b0894df567",
+    "detail": "99574968b594cd5a18b920aba736750e9dbbb904efe515e94b66fce467d1dcfe"
+  },
+  "resource:mountaincore": {
+    "summary": "6d2085b44bcb35d18ff9ff599c4c223b2b215be8502e807d2f41f32e01f5c714",
+    "detail": "abfb1fad96ea2dfdea133f976d9d5c9d84829103093d377085bbc3c03b1b4f74"
+  },
+  "resource:tabletop-tavern": {
+    "summary": "27db7b9bff04ba66a19b0729afdf943d765d1389f38bfc975d777ebdebe8f8e5",
+    "detail": "566163e54c06366614b6b1c051e36fbf558d10fc229f870c30e8840656582f14"
+  },
+  "resource:sdl-sopwith": {
+    "summary": "ae5c0eee69be99f0fbe0aeca891bc50160373260e9110e9be3a5f4341c45d29d",
+    "detail": "b20896db84b0174ccbbf5d3219b0381df6ddcdee6cf1d98ce2e946df53fef94d"
+  },
+  "resource:shadow-of-the-wyrm": {
+    "summary": "ca615c13e2ca15864ae828dc16abaf97b1ad8b182a37a44c688384541de294e1",
+    "detail": "8b5a96c7c17cd7920ccf1334a5ed6bda8230634e1705d6b610ea95f8c99471b6"
+  },
+  "resource:abbaye-des-morts": {
+    "summary": "9f4907904ab4ac255c497893f04c31ba9fa94aeaac729af4967b93b128d819a3",
+    "detail": "386d30f30ecb026ea36b1a343c73557d0116bf7b3fced75631ce0cea586ea3d6"
+  },
+  "resource:mr-snuggles-dungeon-adventure": {
+    "summary": "62c2ef0325f752683375327720ecb0a223d8fafb683233f91ed1c74dd820d57c",
+    "detail": "83f78f541d59231974612092f0ba51bfddc01cb07008b0524dd7ad4c346e4da4"
+  },
+  "resource:planet-blupi": {
+    "summary": "5d39f1ebcf85603d0e8e0f2a81ba40f36e39510147bb7e97d57ebd4007258001",
+    "detail": "483ae09a017f6caf2c9f1e209d6f598612794ed9c492cf1d61d847675fd0114a"
+  },
+  "resource:allegiance": {
+    "summary": "dac2c4d00823c4c10c9c25b83025f5e1a8df440d579f345cb3fdd5ff08e88fbf",
+    "detail": "e05e6b5b3c25a348e8b1abbe95ae86b092c7f20e7aac1be2049a1a7166dc0ea7"
+  },
+  "resource:steam-sky": {
+    "summary": "6fb5bc2da23285b68182cba6fb6c6427755f6a1f53df851eab2c212cd80ad903",
+    "detail": "5ba66f18847c98f465ed24e59234ce80191db542ab81912df6889db036feb5fc"
+  },
+  "resource:techmania": {
+    "summary": "803d8393affb016203ec64f11fae43c4d7f95f734f96488c8b6664daabe93eab",
+    "detail": "1186380986f2ab8dd548868bc6c43c70cbd0f276b949b5c5340fc525080ab347"
+  },
+  "resource:city-of-the-damned": {
+    "summary": "bd4b2885558baa5cc814a2443fed30591689fb32ee43ad3cd59551615d994b07",
+    "detail": "e3b0a9702eaebda68719ae7d1a4c8a5e426c7e8dc5a4efde57c6355930245eeb"
+  },
+  "resource:bitty-knight": {
+    "summary": "1f35a99fb74ed13c884b51cdfd3c9901b2930296a92b0de47ce21ec956761da3",
+    "detail": "bb9251df95139ec02907224326cda7ceea0b1ad439dd5d598c3ca88104e7dd89"
+  },
+  "resource:half-earth-socialism": {
+    "summary": "1c17a34bd49971e5e8dc36f79184c0b99f9a455e3f4dae9dcb87de4315218748",
+    "detail": "27ccb234312937aab346d1fd5355081d52a126b9781541cd655ebecc141c9e9d"
+  },
+  "resource:forty-five": {
+    "summary": "134e758a013ca644e196a71079d589c557db5d06fb3416aa0a87ff67687605d1",
+    "detail": "08d06de378ecd73c3fb8b7e58574f55b01ed8eb5d4c9fcab0ba693c1b81efd2a"
+  },
+  "resource:curvytron": {
+    "summary": "3f16d77eef607793eb70c1cb452e77fa7f3eaf5e57f54ca11482ad66219316e9",
+    "detail": "2508250d54297560adcbf041e544161ef2153eb20804d80fc5615d76b4435e4d"
+  },
+  "resource:death-and-taxes": {
+    "summary": "856d54cb23e497c3f42b83bce91ba85519ad62a0fba5e557b73c8f6f9028f80b",
+    "detail": "7483a175f1e867a93ca9e4d1c1c710347a4b784a1443b5584dc09c1e94ec373f"
+  },
+  "resource:kiedtl-roguelike": {
+    "summary": "d4adce74096330fa6412f859e406f520762171d393a31d27df3c027ff0fb90b5",
+    "detail": "0eb8a959da61b60d80e352bb0b73fc14d271882607b3faad1a9404d07888248b"
+  },
+  "resource:gooboo": {
+    "summary": "05811a5e5702781845cdaef94ea5fee4ffd600faf7c35a6d2f5b2c9f02bc7193",
+    "detail": "f37a08ee433f91d05166f2aa80b187421cf85490ad70bf6863d9fa559886ea85"
+  },
+  "resource:chmood-shmup": {
+    "summary": "1e3f3eaeab09503bef0510eaed5ed777e09b8e949cd355f6c9f2a897177e3852",
+    "detail": "d1e21403b0d0a30e445ea9555bfd8ee6a534d9ce4b9fe206d87d27ca8c13b5f8"
+  },
+  "resource:samogonki": {
+    "summary": "307b6b43b4d635c8524ac4efb06fbd42e978d63379c140e777370f97e9d3589c",
+    "detail": "712aeab5939674e141e4a3a6908638dfe37ea6b265f0fb3fb7cf56435984801a"
+  },
+  "resource:bitfighter": {
+    "summary": "7ebd506226252532a5e7265ac02273f5b6900b11c00f7377fcafb3b7578f31ef",
+    "detail": "afc4c2382edc46048c6e24904a0f12c01dfaba566a38fde99c6f5a48d8a90dd8"
+  },
+  "resource:stuntcat": {
+    "summary": "9209e4520f37d53cd786b7326cbf273cad55b8afd44a15a56e385448385a70dd",
+    "detail": "ab6b57cf06e4184df5b4d10445bc10b7ee7022b35e90300c0f00191c2ffa9e64"
+  },
+  "resource:children-of-ur": {
+    "summary": "0842e362ee0cba0da5ef10e422e91bc18e63584d9cd2ccb4840abf20c6d0ad37",
+    "detail": "fa7c1458b381d4942c8da15ed32b30d7b84db6e272084e2a40c0312daf3c615b"
+  },
+  "resource:anarch": {
+    "summary": "6fc0fc2a3cd09c341d43dc79a584bb6a6b369a239778f57458d6f437b57f9970",
+    "detail": "bb84b2f0456fba1dc58819a352a27a39530fab95ab92643be2ed0accb151c039"
+  },
+  "resource:civ-clicker": {
+    "summary": "dec8af3db96494f3c1429580289e2c402892a15dc240f0e5cb8f9973e42c854c",
+    "detail": "b5de71f17a7704a497f82172347d470433ade160172f2ad86e1272f44df0fb72"
+  },
+  "resource:azimuth": {
+    "summary": "5d5c74f83d50da4466116e902d4938e42e3558b54bbc8dc5492008c3739db0e3",
+    "detail": "b0dd04b010fe57b2fa0f1ad4b692476f4015ac30093708733a629754d37a9fa8"
+  },
+  "resource:enchanted-fortress": {
+    "summary": "08039747dc5db9a78c9edfa8c60ade3874f4448e4bc8d1c138a7212ea14b63ae",
+    "detail": "9f3a221fbbf3f3bd62dc79e5a05894372d95c8b08784e257c4b6d396ce166101"
+  },
+  "resource:maelstrom-sdl": {
+    "summary": "469a281b4cb149e5a41597539d9a44d4aeadd2cc7943ba7e8eed9c23d5e06c72",
+    "detail": "7d399a995dd20d2f6cad86bc5a1e5ce1e6ba142d3aff3c203140e05e57cc7634"
+  },
+  "resource:shark-game": {
+    "summary": "6245ce6f9bc0969407889cc03f22766f085ed2a36f62eeef557c9f148e5366b5",
+    "detail": "ee36bb7a4ffed8d0d7113f59f74f4fac7558b384ea7efde0ff375355f3d2eed8"
+  },
+  "resource:epicinium": {
+    "summary": "aa13a91ed6277bccc63e2a728faf423466652861d0fc57d4b400a960ed1fddd6",
+    "detail": "0206a562f30e7723e641bbbe7acc352eb2d8665cb757fff79c8116787335178f"
+  },
+  "resource:savage-wheels": {
+    "summary": "2fbf5e973704467395239fc3b722f77e08612266d7327c58b3e3b0fc7015c50e",
+    "detail": "2ba57aa40211c1dacb5e68456c57dd884b60d481f3b2c05266a7dedaeea9d265"
+  },
+  "resource:ardentryst": {
+    "summary": "c1eb2e7135034cbe93da6b703321c7aca179d417d90b73c63d50abc88235dbe6",
+    "detail": "f217c7860871064e1c7ecfc5dc1b3b98926d686fc7221a5725c54d30096741db"
+  },
+  "resource:li-ri": {
+    "summary": "a9e5c5d6560451740ff456cd00e6bddb384ca0695af3cf8eec74f37dd4250f37",
+    "detail": "5dba4578b2aa03daca0e5a81902f2088f98f202a14695a523dccf0e53d13cf96"
+  },
+  "resource:hurrican": {
+    "summary": "bb1013fb8816a75c99cb3b500f89dbf804eedd8151f85b5ab09198ab6aee90f5",
+    "detail": "fc7faab862556f703374b3144a041a2991cbfcb555ec5177c74b9f7991f8bb41"
+  },
+  "resource:deer-portal": {
+    "summary": "0c247c80a18154bf8bd35b6c4efbc56660b2483f5604ebb03aac93619274d16a",
+    "detail": "802d59551ff9e078e4063fc858567bcca7c2f959ea32026741bbd3966b60ed0c"
+  },
+  "resource:argentum-online-web": {
+    "summary": "07f47641d4f1dc77f0456891b6c30ad3b3d522ba2bd435bcdfc2860b6af31967",
+    "detail": "3f4c5477c4c79f3c9a5523acc9d7bea31ac20b1e9378b1e11511f3116c7c8659"
+  },
+  "resource:liquid-war-5": {
+    "summary": "458df90e8c6c0ce89824a9bf7746fcbbe644f1cde5f2eaed3abdf5c00c615ca7",
+    "detail": "3d1e523953ebcfa3acedc7a25310bc42802861a343312ce36cdd83e3a4d2420f"
+  },
+  "resource:isleward": {
+    "summary": "e562f682efec0b330acc5672344ebe825c77df0aa31a400eff92592ba8a38109",
+    "detail": "64c5ca7f385b4a3821b2c697ca4178719c7c158a44f2de0ea3154a6145c0e94f"
+  },
+  "resource:cylindrix": {
+    "summary": "ed294498baafe2effbadc60f0a4cf006e38eb34bf0e20bea252724740a5dc7c2",
+    "detail": "c8c3a4124f6a5bdabbb0968225e78d50f9f6b6f1b3fd893cd2258d109d610515"
+  },
+  "resource:me-and-my-shadow": {
+    "summary": "a75caf8d7261c03faf7b54966436b1101875f73b6ca3dd69b2fb59c1fbd0c871",
+    "detail": "d8fe5110995319416e9da9de89fda5cec646d5dd3964f059a912d5c35dc9ae0a"
+  },
+  "resource:zanthor": {
+    "summary": "f13949dc36464a84ae7ea94b8e9bf3a47943f07a06015bfb62c6670a8fa5df29",
+    "detail": "b5125cf57b21a513758cc7c374158c887dfa52faecf20ca11ff8bb6908de7ced"
+  },
+  "resource:pewpew3d": {
+    "summary": "4b4500a88480311d13d62c9420c96f50c763569258c5d7bb12f9d54ac52b26ef",
+    "detail": "cf4ee0d73f844be65cb0d048dbe6308bf28158c1fcde4439bf951763e839a555"
+  },
+  "resource:planetcon": {
+    "summary": "1412ae6913153d8a6acb1f88cb4dfa21716714ced6a328a1d24cdeb612220e35",
+    "detail": "e89f156354b6b5206f0eabc6439c097e22002bd15d75b44e065a256842f8313b"
+  },
+  "resource:peg-e": {
+    "summary": "3fed2624ace010971e08bd4a1bad86c1949f7285d5cad61910588e11998b63ce",
+    "detail": "72d8a0a362b8e43cfbb6baf959bfe8178e35d78fc59d57be0eb77c2dbd0f16d7"
+  },
+  "resource:spectral-horn-js13k-2026": {
+    "summary": "f3dca0a6df39cd9405b1d41ab1706b5987f02ec3acb4e94215c2c08947cfbced",
+    "detail": "4ac447ba65f7eec378af8b96bdbd5d766ed348ed8ec78bdccc46dd4779e5369d"
+  },
+  "resource:catculus-js13k-2025": {
+    "summary": "969fed6c91d5e4dd61db185effa3f3b6353887adcc5099aee193201c24c679f4",
+    "detail": "7af48fc175674a932550ffd2566737a9a228155c0db74bcf7070f586e598bafb"
+  },
+  "resource:colyseus-babylonjs-hide-and-seek": {
+    "summary": "52b0578495b3509bec6e8b57fced1fe7afdbfde667c925bb5331074136eca576",
+    "detail": "9c4b44012727a73e645a5e5c56494badfa61f192d52d4cf095c118b558ed1dbb"
+  },
+  "resource:bevy-jam-5-bullet-heaven": {
+    "summary": "f30208cc3da324bf9a74f01aa752c980c767d224e91350388a3341e1393ed5a0",
+    "detail": "6e63318ecd3567979a88f7cfa0042be2b9e9090962b97c1f1944c981603d2b71"
+  },
+  "resource:ggj-2026-cynichill": {
+    "summary": "a37c4fadadff662a17341988fa7862601fa104a16fe5eac2baf3f06f38d89946",
+    "detail": "f3463f0e8785f76143697e47b413ac642a00f597c947083bc68f21de17ab56de"
+  },
+  "resource:gmtk-2025-elliotfontaine": {
+    "summary": "5f5587f821261ce7a2caf0a9dc2fda21476bb16f01d7d8f432b1d2596daccce9",
+    "detail": "90bf249c7bcf317c395b64cb817ad3d68c02f21a71ac3f2430fa7bd43c40aacc"
+  },
+  "resource:ld57-hugo-enzo": {
+    "summary": "27d2b451e0da87bbed494d7d421440aecd24abbc8d26d1aa7baa16e9e0b767e0",
+    "detail": "5f114c37f8f6a69aaa4d912e162e84c6f800aee55269465869c9ae4a95428eb9"
+  },
+  "resource:algorithm-tower-gameoff-2025": {
+    "summary": "84f9d93b7b717133d1b3e9824ebd45b604cfe435568f9efcfcddc6b8a6839fb9",
+    "detail": "ca8b4692b626176b4a57d331411edab84a5c7fc117b140154251022ae5ee7a12"
+  },
+  "resource:godot-wild-jam-26-bloodbath": {
+    "summary": "9913e8774ded97df71df01955306fa0a0a67414149be482f666c9c1705b96e33",
+    "detail": "31c139db175a1b1da8e5fa0f3aeac9ffb162aaf4bd06621348c75b0a051da27c"
+  },
+  "resource:quiet-grid-puzzle": {
+    "summary": "9b4fa5e7ac4a456f1fefa613bb869fb258d8d7f397f9cf62939af91aea1ba464",
+    "detail": "00d32cb5691fa0ca2ddbe3936ac95521b120302bc637be8b0d7916bb9caece43"
+  },
+  "resource:solaris-space-strategy": {
+    "summary": "f43a49af81b12f2164fa00f6bf371085881b625a73aab3aa4a32bff3edf04b9f",
+    "detail": "5dc194c4aa1c3c2739890a9d5b55a0a6ac776f27ba1a6b85ed7c59f7a6874edd"
+  },
+  "resource:fields-of-everplast": {
+    "summary": "8d5f3c06148a0cb121d07f293e71b1be7ab84868cb84642c0f7157c1e701e2bb",
+    "detail": "db5e5276a3ef1e65ec21392d77a190e17e52fe0fb9e5746973d36c8929c3bff3"
+  },
+  "resource:rider-from-outer-space": {
+    "summary": "4de37378e5af7f84dcd2bd5498ac68df6864fab4a4e0c271cbdba2a14fa3307a",
+    "detail": "db5887db0761cf057f157bb5ef768452deb4e89c96cd1dc9677dba4bc9a39cf6"
+  },
+  "resource:deserted-island-webgpu": {
+    "summary": "ec1cc6e4d009d65d00e7b32451da3bc5603ae63a1751dda370fe5c9206a31ddb",
+    "detail": "99941a83ce2c4f209a1ad7192764fcba678425f085017fda80793c882a5a38fc"
+  },
+  "resource:spookyball": {
+    "summary": "31b8d0952d0d993cc15658ce6a36cd01c2e50a2f6fec7792b99ffdb64aeae63c",
+    "detail": "5a4a1fe479003eef04152a9941ebef4e2895f5e21e9d9be809222fcb20499814"
+  },
+  "resource:tiny-crate": {
+    "summary": "cd754bd0457ead844aa937122dee4536f700fd2d4dad17242e2e3d909c4f98cf",
+    "detail": "8b1924f4a23ca6da3ebc3fd861a79e550c61b8093798c869a2f52f21f6b91aec"
   }
 }

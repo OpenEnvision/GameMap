@@ -153,6 +153,18 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | godot_open_star_fighter | teeeece | creator | [Primary source](https://github.com/teeeece/godot_open_star_fighter) | No published project mark | Maintainer name only |
 | Citopia | Danux-Be | creator | [Primary source](https://github.com/Danux-Be/Citopia) | No published project mark | Maintainer name only |
 | iWorld Trilogy | xednay2025-ai | creator | [Primary source](https://github.com/xednay2025-ai/iworld-trilogy) | No published project mark | Maintainer name only |
+| Beyond All Reason | beyond-all-reason | creator | [Primary source](https://github.com/beyond-all-reason/Beyond-All-Reason) | No published project mark | Maintainer name only |
+| Space Station 14 | space-wizards | creator | [Primary source](https://github.com/space-wizards/space-station-14) | No published project mark | Maintainer name only |
+| OpenFrontIO | openfrontio | creator | [Primary source](https://github.com/openfrontio/OpenFrontIO) | No published project mark | Maintainer name only |
+| AncientBeast | FreezingMoon | creator | [Primary source](https://github.com/FreezingMoon/AncientBeast) | No published project mark | Maintainer name only |
+| Jumpy | fishfolk | creator | [Primary source](https://github.com/fishfolk/jumpy) | No published project mark | Maintainer name only |
+| Hypersomnia | TeamHypersomnia | creator | [Primary source](https://github.com/TeamHypersomnia/Hypersomnia) | No published project mark | Maintainer name only |
+| Unvanquished | Unvanquished | creator | [Primary source](https://github.com/Unvanquished/Unvanquished) | No published project mark | Maintainer name only |
+| EmptyEpsilon | daid | creator | [Primary source](https://github.com/daid/EmptyEpsilon) | No published project mark | Maintainer name only |
+| DDraceNetwork (DDNet) | ddnet | creator | [Primary source](https://github.com/ddnet/ddnet) | No published project mark | Maintainer name only |
+| Kaetram | Kaetram | creator | [Primary source](https://github.com/Kaetram/Kaetram-Open) | No published project mark | Maintainer name only |
+| PokerTH | pokerth | creator | [Primary source](https://github.com/pokerth/pokerth) | No published project mark | Maintainer name only |
+| Citybound | citybound | creator | [Primary source](https://github.com/citybound/citybound) | No published project mark | Maintainer name only |
 | FastNoise Lite | Auburn | creator | [Primary source](https://github.com/Auburn/FastNoiseLite) | No published project mark | Maintainer name only |
 | Bevy | Bevy | brand | [Primary source](https://bevy.org/foundation/logo-policy/) | [Original image](https://raw.githubusercontent.com/bevyengine/bevy/main/assets/branding/icon.svg) | <code>logos/testing-bevy-b5bbd0ddf88b.svg</code> |
 | GameMaker | GameMaker / Opera | brand | [Primary source](https://gamemaker.io/en/legal/brand) | [Original image](https://gamemaker.io/next/images/icons/apple-touch-icon.png) | <code>logos/gamemaker-product-07d6eeefd688.png</code> |
@@ -387,6 +399,84 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Remixed Dungeon | NYRDS | creator | [Primary source](https://github.com/NYRDS/remixed-dungeon) | No published project mark | Maintainer name only |
 | Alien Invasion | cykod | creator | [Primary source](https://github.com/cykod/AlienInvasion) | No published project mark | Maintainer name only |
 | Open Flood | GunshipPenguin | creator | [Primary source](https://github.com/GunshipPenguin/open_flood) | No published project mark | Maintainer name only |
+| Legend of Lua | challacade | creator | [Primary source](https://github.com/challacade/legend-of-lua) | No published project mark | Maintainer name only |
+| DynaDungeons | akien-mga | creator | [Primary source](https://github.com/akien-mga/dynadungeons) | No published project mark | Maintainer name only |
+| Towns | supermalparit | creator | [Primary source](https://github.com/supermalparit/Towns) | No published project mark | Maintainer name only |
+| Dolphin Island 2 | janmarcano | creator | [Primary source](https://github.com/janmarcano/Dolphin-Island-2) | No published project mark | Maintainer name only |
+| Frozen Bubble | kthakore | creator | [Primary source](https://github.com/kthakore/frozen-bubble) | No published project mark | Maintainer name only |
+| Bintris | Lallassu | creator | [Primary source](https://github.com/Lallassu/bintris) | No published project mark | Maintainer name only |
+| Madness Interactive Reloaded | studio-minus | creator | [Primary source](https://github.com/studio-minus/madness-interactive-reloaded) | No published project mark | Maintainer name only |
+| 1255 Burgomaster | Areso | creator | [Primary source](https://github.com/Areso/1255-burgomaster) | No published project mark | Maintainer name only |
+| Ending | st33d | creator | [Primary source](https://github.com/st33d/Ending) | No published project mark | Maintainer name only |
+| Mountaincore | rossturner | creator | [Primary source](https://github.com/rossturner/mountaincore) | No published project mark | Maintainer name only |
+| SDL Sopwith | fragglet | creator | [Primary source](https://github.com/fragglet/sdl-sopwith) | No published project mark | Maintainer name only |
+| Shadow of the Wyrm | prolog | creator | [Primary source](https://github.com/prolog/shadow-of-the-wyrm) | No published project mark | Maintainer name only |
+| l'Abbaye des Morts | nevat | creator | [Primary source](https://github.com/nevat/abbayedesmorts-gpl) | No published project mark | Maintainer name only |
+| Mr. Snuggles Dungeon Adventure | unklnik | creator | [Primary source](https://github.com/unklnik/mr_snuggles_dungeon_adventure) | No published project mark | Maintainer name only |
+| Planet Blupi | blupi-games | creator | [Primary source](https://github.com/blupi-games/planetblupi) | No published project mark | Maintainer name only |
+| Steam Sky | thindil | creator | [Primary source](https://github.com/thindil/steamsky) | No published project mark | Maintainer name only |
+| TECHMANIA | techmania-team | creator | [Primary source](https://github.com/techmania-team/techmania) | No published project mark | Maintainer name only |
+| City of the Damned | gwathlobal | creator | [Primary source](https://github.com/gwathlobal/CotD) | No published project mark | Maintainer name only |
+| Bitty Knight | unklnik | creator | [Primary source](https://github.com/unklnik/bitty_knight) | No published project mark | Maintainer name only |
+| Half-Earth Socialism | frnsys | creator | [Primary source](https://github.com/frnsys/half_earth) | No published project mark | Maintainer name only |
+| .Forty-Five | blueUserRed | creator | [Primary source](https://github.com/blueUserRed/forty-five) | No published project mark | Maintainer name only |
+| Curvytron | Curvytron | creator | [Primary source](https://github.com/Curvytron/curvytron) | No published project mark | Maintainer name only |
+| Death and Taxes | oakwarrior | creator | [Primary source](https://github.com/oakwarrior/DeathAndTaxes) | No published project mark | Maintainer name only |
+| Stealth Roguelike (kiedtl) | kiedtl | creator | [Primary source](https://github.com/kiedtl/roguelike) | No published project mark | Maintainer name only |
+| Gooboo | Tendsty | creator | [Primary source](https://github.com/Tendsty/gooboo) | No published project mark | Maintainer name only |
+| Shmup (Phaser) | Chmood | creator | [Primary source](https://github.com/Chmood/shmup) | No published project mark | Maintainer name only |
+| Bitfighter | bitfighter | creator | [Primary source](https://github.com/bitfighter/bitfighter) | No published project mark | Maintainer name only |
+| Stuntcat | pygame | creator | [Primary source](https://github.com/pygame/stuntcat) | No published project mark | Maintainer name only |
+| Children of Ur | ChildrenOfUr | creator | [Primary source](https://github.com/ChildrenOfUr/coUclient) | No published project mark | Maintainer name only |
+| CivClicker | deathraygames | creator | [Primary source](https://github.com/deathraygames/civ-clicker) | No published project mark | Maintainer name only |
+| Azimuth | mdsteele | creator | [Primary source](https://github.com/mdsteele/azimuth) | No published project mark | Maintainer name only |
+| Enchanted Fortress | subchannel13 | creator | [Primary source](https://github.com/subchannel13/EnchantedFortress) | No published project mark | Maintainer name only |
+| Maelstrom | libsdl-org | creator | [Primary source](https://github.com/libsdl-org/Maelstrom) | No published project mark | Maintainer name only |
+| Shark Game | Cirrial | creator | [Primary source](https://github.com/Cirrial/SharkGame) | No published project mark | Maintainer name only |
+| Epicinium | abunchofhacks | creator | [Primary source](https://github.com/abunchofhacks/Epicinium) | No published project mark | Maintainer name only |
+| Savage Wheels | kenamick | creator | [Primary source](https://github.com/kenamick/savagewheels) | No published project mark | Maintainer name only |
+| Ardentryst | ardentryst | creator | [Primary source](https://github.com/ardentryst/ardentryst) | No published project mark | Maintainer name only |
+| Li-Ri | petitlapin | creator | [Primary source](https://github.com/petitlapin/Li-Ri) | No published project mark | Maintainer name only |
+| Hurrican | NebuPookins | creator | [Primary source](https://github.com/NebuPookins/hurrican) | No published project mark | Maintainer name only |
+| Deer Portal | deerportal | creator | [Primary source](https://github.com/deerportal/deerportal) | No published project mark | Maintainer name only |
+| Argentum Online Web | dcatanzaro | creator | [Primary source](https://github.com/dcatanzaro/argentumonlineweb-servidor) | No published project mark | Maintainer name only |
+| Liquid War 5 | ufoot | creator | [Primary source](https://github.com/ufoot/liquidwar5) | No published project mark | Maintainer name only |
+| Isleward | hayate891 | creator | [Primary source](https://github.com/hayate891/isleward) | No published project mark | Maintainer name only |
+| Me and My Shadow | acmepjz | creator | [Primary source](https://github.com/acmepjz/meandmyshadow) | No published project mark | Maintainer name only |
+| Zanthor | pygame | creator | [Primary source](https://github.com/pygame/zanthor) | No published project mark | Maintainer name only |
+| PlanetCon | dftec-es | creator | [Primary source](https://github.com/dftec-es/planetcon) | No published project mark | Maintainer name only |
+| Peg-E | gottcode | creator | [Primary source](https://github.com/gottcode/peg-e) | No published project mark | Maintainer name only |
+| Spectral Horn | js13kGames | creator | [Primary source](https://github.com/js13kGames/spectral-horn) | No published project mark | Maintainer name only |
+| Catculus | anttihaavikko | creator | [Primary source](https://github.com/anttihaavikko/catculus) | No published project mark | Maintainer name only |
+| Bevy Jam 5 Bullet Heaven | robertdodd | creator | [Primary source](https://github.com/robertdodd/bevy_jam_5) | No published project mark | Maintainer name only |
+| GGJ2026 (Cynichill) | Cynichill | creator | [Primary source](https://github.com/Cynichill/GGJ2026) | No published project mark | Maintainer name only |
+| The Stopbuck (GMTK 2025) | elliotfontaine | creator | [Primary source](https://github.com/elliotfontaine/gmtk-2025-submission) | No published project mark | Maintainer name only |
+| LD57-Game (HugoEnzo) | HugoEnzo | creator | [Primary source](https://github.com/HugoEnzo/LD57-Game) | No published project mark | Maintainer name only |
+| Algorithm Tower | Obidoe | creator | [Primary source](https://github.com/Obidoe/GameOff2025) | No published project mark | Maintainer name only |
+| Godot Wild Jam 26: Bloodbath (leovct/games) | leovct | creator | [Primary source](https://github.com/leovct/games) | No published project mark | Maintainer name only |
+| Quiet Grid | lendl | creator | [Primary source](https://github.com/lendl/quiet-grid) | No published project mark | Maintainer name only |
+| Solaris | solaris-games | creator | [Primary source](https://github.com/solaris-games/solaris) | No published project mark | Maintainer name only |
+| Fields of Everplast | WraithWinterly | creator | [Primary source](https://github.com/WraithWinterly/Fields-of-Everplast) | No published project mark | Maintainer name only |
+| Rider From Outer Space | juan-burtet | creator | [Primary source](https://github.com/juan-burtet/RiderFromOuterSpace) | No published project mark | Maintainer name only |
+| Tiny Crate | HarmonyHoney | creator | [Primary source](https://github.com/HarmonyHoney/tiny_crate) | No published project mark | Maintainer name only |
+| SNKRX | a327ex | creator | [Primary source](https://github.com/a327ex/SNKRX) | No published project mark | Maintainer name only |
+| Angband | angband | creator | [Primary source](https://github.com/angband/angband) | No published project mark | Maintainer name only |
+| Zemeroth | ozkriff | creator | [Primary source](https://github.com/ozkriff/zemeroth) | No published project mark | Maintainer name only |
+| Evolve Idle | pmotschmann | creator | [Primary source](https://github.com/pmotschmann/Evolve) | No published project mark | Maintainer name only |
+| Suroi | HasangerGames | creator | [Primary source](https://github.com/HasangerGames/suroi) | No published project mark | Maintainer name only |
+| Roboden | quasilyte | creator | [Primary source](https://github.com/quasilyte/roboden-game) | No published project mark | Maintainer name only |
+| Endgame: Singularity | singularity | creator | [Primary source](https://github.com/singularity/singularity) | No published project mark | Maintainer name only |
+| Space Company | sparticle999 | creator | [Primary source](https://github.com/sparticle999/SpaceCompany) | No published project mark | Maintainer name only |
+| Burning Knight | egordorichev | creator | [Primary source](https://github.com/egordorichev/BurningKnight) | No published project mark | Maintainer name only |
+| AAAAXY | divVerent | creator | [Primary source](https://github.com/divVerent/aaaaxy) | No published project mark | Maintainer name only |
+| X-Moto | xmoto | creator | [Primary source](https://github.com/xmoto/xmoto) | No published project mark | Maintainer name only |
+| A Key(s) Path | geegaz | creator | [Primary source](https://github.com/geegaz/A-Key-s-Path) | No published project mark | Maintainer name only |
+| Canabalt (HaxeFlixel) | ninjamuffin99 | creator | [Primary source](https://github.com/ninjamuffin99/canabalt-hf) | No published project mark | Maintainer name only |
+| Word War vi | smcameron | creator | [Primary source](https://github.com/smcameron/wordwarvi) | No published project mark | Maintainer name only |
+| osu! | ppy | creator | [Primary source](https://github.com/ppy/osu) | No published project mark | Maintainer name only |
+| GearHead Caramel | jwvhewitt | creator | [Primary source](https://github.com/jwvhewitt/gearhead-caramel) | No published project mark | Maintainer name only |
+| OpenNotrium | verhoevenv | creator | [Primary source](https://github.com/verhoevenv/OpenNotrium) | No published project mark | Maintainer name only |
+| Last Colony | adityaravishankar | creator | [Primary source](https://github.com/adityaravishankar/last-colony) | No published project mark | Maintainer name only |
 | Scenario | Scenario | brand | [Primary source](https://github.com/scenario-labs/Scenario-Unity) | [Original image](https://avatars.githubusercontent.com/u/71755875?s=200&v=4) | <code>logos/scenario-69c44818c77c.png</code> |
 | Pixelorama | Orama Interactive / Pixelorama | brand | [Primary source](https://pixelorama.org/) | [Original image](https://pixelorama.org/img/favicon.ico) | <code>logos/pixelorama-bc991e5e0176.ico</code> |
 | LDtk | Deepnight Games / LDtk | brand | [Primary source](https://ldtk.io/) | [Original image](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
@@ -522,6 +612,29 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Aleph One (Marathon) | Aleph-One-Marathon | creator | [Primary source](https://github.com/Aleph-One-Marathon/alephone) | No published project mark | Maintainer name only |
 | Skin Deep | blendogames | creator | [Primary source](https://github.com/blendogames/SkinDeep) | No published project mark | Maintainer name only |
 | BetterSpades | xtreme8000 | creator | [Primary source](https://github.com/xtreme8000/BetterSpades) | No published project mark | Maintainer name only |
+| Helium Rain | strangergwenn | creator | [Primary source](https://github.com/strangergwenn/HeliumRain) | No published project mark | Maintainer name only |
+| SCP - Containment Breach | Regalis11 | creator | [Primary source](https://github.com/Regalis11/scpcb) | No published project mark | Maintainer name only |
+| Emergence | Leafwing-Studios | creator | [Primary source](https://github.com/Leafwing-Studios/Emergence) | No published project mark | Maintainer name only |
+| Tribal Trouble | sunenielsen | creator | [Primary source](https://github.com/sunenielsen/tribaltrouble) | No published project mark | Maintainer name only |
+| Hotfix | sdrdis | creator | [Primary source](https://github.com/sdrdis/hotfix) | No published project mark | Maintainer name only |
+| Astral Shipwright | strangergwenn | creator | [Primary source](https://github.com/strangergwenn/AstralShipwright) | No published project mark | Maintainer name only |
+| TabletopTavern | Memori-Studios | creator | [Primary source](https://github.com/Memori-Studios/TabletopTavern) | No published project mark | Maintainer name only |
+| Allegiance | FreeAllegiance | creator | [Primary source](https://github.com/FreeAllegiance/Allegiance) | No published project mark | Maintainer name only |
+| Samogonki (Moonshine Runners) | KD-lab-Open-Source | creator | [Primary source](https://github.com/KD-lab-Open-Source/Samogonki) | No published project mark | Maintainer name only |
+| Anarch | szymor | creator | [Primary source](https://github.com/szymor/anarch) | No published project mark | Maintainer name only |
+| Cylindrix | hyperlogic | creator | [Primary source](https://github.com/hyperlogic/cylindrix) | No published project mark | Maintainer name only |
+| PewPew3D | tsoding | creator | [Primary source](https://github.com/tsoding/pewpew3d) | No published project mark | Maintainer name only |
+| Babylon.js Hide and Seek | colyseus | creator | [Primary source](https://github.com/colyseus/babylonjs-hide-and-seek) | No published project mark | Maintainer name only |
+| Deserted Island Demo (WebGPU) | SamG-Coder | creator | [Primary source](https://github.com/SamG-Coder/DesertedIslandDemo) | No published project mark | Maintainer name only |
+| Spookyball | toji | creator | [Primary source](https://github.com/toji/spookyball) | No published project mark | Maintainer name only |
+| pmndrs Racing Game | pmndrs | creator | [Primary source](https://github.com/pmndrs/racing-game) | No published project mark | Maintainer name only |
+| Egregoria | Uriopass | creator | [Primary source](https://github.com/Uriopass/Egregoria) | No published project mark | Maintainer name only |
+| Barony | TurningWheel | creator | [Primary source](https://github.com/TurningWheel/Barony) | No published project mark | Maintainer name only |
+| Oolite | OoliteProject | creator | [Primary source](https://github.com/OoliteProject/oolite) | No published project mark | Maintainer name only |
+| Red Eclipse | redeclipse | creator | [Primary source](https://github.com/redeclipse/base) | No published project mark | Maintainer name only |
+| Meridian 59 | Meridian59 | creator | [Primary source](https://github.com/Meridian59/Meridian59) | No published project mark | Maintainer name only |
+| Neverball | Neverball | creator | [Primary source](https://github.com/Neverball/neverball) | No published project mark | Maintainer name only |
+| GlPortal | GlPortal | creator | [Primary source](https://github.com/GlPortal/glPortal) | No published project mark | Maintainer name only |
 | Meshy API | Meshy | brand | [Primary source](https://www.meshy.ai/media-kit) | [Original image](https://cdn.meshy.ai/ti_w%3A2048%2Cq%3A75/landing-assets/media-kit/meshy-logo-general.webp) | <code>logos/meshy-a8d0b59eb31a.webp</code> |
 | HY-Motion 1.0 | Tencent Hunyuan | brand | [Primary source](https://github.com/Tencent-Hunyuan/HY-Motion-1.0) | [Original image](https://avatars.githubusercontent.com/u/210980732?v=4) | <code>logos/tencent-hunyuan-547abf65938b.png</code> |
 | ActorCore AccuRIG | Reallusion / ActorCore | brand | [Primary source](https://www.reallusion.com/auto-rig/accurig/) | [Original image](https://www.reallusion.com/auto-rig/accurig/includes/images/auto-rig/logo-accurig-atc.png) | <code>logos/accurig-1cd5c9f82764.png</code> |
@@ -1307,6 +1420,54 @@ Open-source game repository maintained by Danux-Be. No generated logo or maintai
 ### iWorld Trilogy
 
 Open-source game repository maintained by xednay2025-ai. No generated logo or maintainer portrait is used.
+
+### Beyond All Reason
+
+Open-source game repository maintained by beyond-all-reason. No generated logo or maintainer portrait is used.
+
+### Space Station 14
+
+Open-source game repository maintained by space-wizards. No generated logo or maintainer portrait is used.
+
+### OpenFrontIO
+
+Open-source game repository maintained by openfrontio. No generated logo or maintainer portrait is used.
+
+### AncientBeast
+
+Open-source game repository maintained by FreezingMoon. No generated logo or maintainer portrait is used.
+
+### Jumpy
+
+Open-source game repository maintained by fishfolk. No generated logo or maintainer portrait is used.
+
+### Hypersomnia
+
+Open-source game repository maintained by TeamHypersomnia. No generated logo or maintainer portrait is used.
+
+### Unvanquished
+
+Open-source game repository maintained by Unvanquished. No generated logo or maintainer portrait is used.
+
+### EmptyEpsilon
+
+Open-source game repository maintained by daid. No generated logo or maintainer portrait is used.
+
+### DDraceNetwork (DDNet)
+
+Open-source game repository maintained by ddnet. No generated logo or maintainer portrait is used.
+
+### Kaetram
+
+Open-source game repository maintained by Kaetram. No generated logo or maintainer portrait is used.
+
+### PokerTH
+
+Open-source game repository maintained by pokerth. No generated logo or maintainer portrait is used.
+
+### Citybound
+
+Open-source game repository maintained by citybound. No generated logo or maintainer portrait is used.
 
 ### FastNoise Lite
 
@@ -2244,6 +2405,318 @@ Open-source game repository maintained by cykod. No generated logo or maintainer
 
 Open-source game repository maintained by GunshipPenguin. No generated logo or maintainer portrait is used.
 
+### Legend of Lua
+
+Open-source game repository maintained by challacade. No generated logo or maintainer portrait is used.
+
+### DynaDungeons
+
+Open-source game repository maintained by akien-mga. No generated logo or maintainer portrait is used.
+
+### Towns
+
+Open-source game repository maintained by supermalparit. No generated logo or maintainer portrait is used.
+
+### Dolphin Island 2
+
+Open-source game repository maintained by janmarcano. No generated logo or maintainer portrait is used.
+
+### Frozen Bubble
+
+Open-source game repository maintained by kthakore. No generated logo or maintainer portrait is used.
+
+### Bintris
+
+Open-source game repository maintained by Lallassu. No generated logo or maintainer portrait is used.
+
+### Madness Interactive Reloaded
+
+Open-source game repository maintained by studio-minus. No generated logo or maintainer portrait is used.
+
+### 1255 Burgomaster
+
+Open-source game repository maintained by Areso. No generated logo or maintainer portrait is used.
+
+### Ending
+
+Open-source game repository maintained by st33d. No generated logo or maintainer portrait is used.
+
+### Mountaincore
+
+Open-source game repository maintained by rossturner. No generated logo or maintainer portrait is used.
+
+### SDL Sopwith
+
+Open-source game repository maintained by fragglet. No generated logo or maintainer portrait is used.
+
+### Shadow of the Wyrm
+
+Open-source game repository maintained by prolog. No generated logo or maintainer portrait is used.
+
+### l'Abbaye des Morts
+
+Open-source game repository maintained by nevat. No generated logo or maintainer portrait is used.
+
+### Mr. Snuggles Dungeon Adventure
+
+Open-source game repository maintained by unklnik. No generated logo or maintainer portrait is used.
+
+### Planet Blupi
+
+Open-source game repository maintained by blupi-games. No generated logo or maintainer portrait is used.
+
+### Steam Sky
+
+Open-source game repository maintained by thindil. No generated logo or maintainer portrait is used.
+
+### TECHMANIA
+
+Open-source game repository maintained by techmania-team. No generated logo or maintainer portrait is used.
+
+### City of the Damned
+
+Open-source game repository maintained by gwathlobal. No generated logo or maintainer portrait is used.
+
+### Bitty Knight
+
+Open-source game repository maintained by unklnik. No generated logo or maintainer portrait is used.
+
+### Half-Earth Socialism
+
+Open-source game repository maintained by frnsys. No generated logo or maintainer portrait is used.
+
+### .Forty-Five
+
+Open-source game repository maintained by blueUserRed. No generated logo or maintainer portrait is used.
+
+### Curvytron
+
+Open-source game repository maintained by Curvytron. No generated logo or maintainer portrait is used.
+
+### Death and Taxes
+
+Open-source game repository maintained by oakwarrior. No generated logo or maintainer portrait is used.
+
+### Stealth Roguelike (kiedtl)
+
+Open-source game repository maintained by kiedtl. No generated logo or maintainer portrait is used.
+
+### Gooboo
+
+Open-source game repository maintained by Tendsty. No generated logo or maintainer portrait is used.
+
+### Shmup (Phaser)
+
+Open-source game repository maintained by Chmood. No generated logo or maintainer portrait is used.
+
+### Bitfighter
+
+Open-source game repository maintained by bitfighter. No generated logo or maintainer portrait is used.
+
+### Stuntcat
+
+Open-source game repository maintained by pygame. No generated logo or maintainer portrait is used.
+
+### Children of Ur
+
+Open-source game repository maintained by ChildrenOfUr. No generated logo or maintainer portrait is used.
+
+### CivClicker
+
+Open-source game repository maintained by deathraygames. No generated logo or maintainer portrait is used.
+
+### Azimuth
+
+Open-source game repository maintained by mdsteele. No generated logo or maintainer portrait is used.
+
+### Enchanted Fortress
+
+Open-source game repository maintained by subchannel13. No generated logo or maintainer portrait is used.
+
+### Maelstrom
+
+Open-source game repository maintained by libsdl-org. No generated logo or maintainer portrait is used.
+
+### Shark Game
+
+Open-source game repository maintained by Cirrial. No generated logo or maintainer portrait is used.
+
+### Epicinium
+
+Open-source game repository maintained by abunchofhacks. No generated logo or maintainer portrait is used.
+
+### Savage Wheels
+
+Open-source game repository maintained by kenamick. No generated logo or maintainer portrait is used.
+
+### Ardentryst
+
+Open-source game repository maintained by ardentryst. No generated logo or maintainer portrait is used.
+
+### Li-Ri
+
+Open-source game repository maintained by petitlapin. No generated logo or maintainer portrait is used.
+
+### Hurrican
+
+Open-source game repository maintained by NebuPookins. No generated logo or maintainer portrait is used.
+
+### Deer Portal
+
+Open-source game repository maintained by deerportal. No generated logo or maintainer portrait is used.
+
+### Argentum Online Web
+
+Open-source game repository maintained by dcatanzaro. No generated logo or maintainer portrait is used.
+
+### Liquid War 5
+
+Open-source game repository maintained by ufoot. No generated logo or maintainer portrait is used.
+
+### Isleward
+
+Open-source game repository maintained by hayate891. No generated logo or maintainer portrait is used.
+
+### Me and My Shadow
+
+Open-source game repository maintained by acmepjz. No generated logo or maintainer portrait is used.
+
+### Zanthor
+
+Open-source game repository maintained by pygame. No generated logo or maintainer portrait is used.
+
+### PlanetCon
+
+Open-source game repository maintained by dftec-es. No generated logo or maintainer portrait is used.
+
+### Peg-E
+
+Open-source game repository maintained by gottcode. No generated logo or maintainer portrait is used.
+
+### Spectral Horn
+
+Open-source game repository maintained by js13kGames. No generated logo or maintainer portrait is used.
+
+### Catculus
+
+Open-source game repository maintained by anttihaavikko. No generated logo or maintainer portrait is used.
+
+### Bevy Jam 5 Bullet Heaven
+
+Open-source game repository maintained by robertdodd. No generated logo or maintainer portrait is used.
+
+### GGJ2026 (Cynichill)
+
+Open-source game repository maintained by Cynichill. No generated logo or maintainer portrait is used.
+
+### The Stopbuck (GMTK 2025)
+
+Open-source game repository maintained by elliotfontaine. No generated logo or maintainer portrait is used.
+
+### LD57-Game (HugoEnzo)
+
+Open-source game repository maintained by HugoEnzo. No generated logo or maintainer portrait is used.
+
+### Algorithm Tower
+
+Open-source game repository maintained by Obidoe. No generated logo or maintainer portrait is used.
+
+### Godot Wild Jam 26: Bloodbath (leovct/games)
+
+Open-source game repository maintained by leovct. No generated logo or maintainer portrait is used.
+
+### Quiet Grid
+
+Open-source game repository maintained by lendl. No generated logo or maintainer portrait is used.
+
+### Solaris
+
+Open-source game repository maintained by solaris-games. No generated logo or maintainer portrait is used.
+
+### Fields of Everplast
+
+Open-source game repository maintained by WraithWinterly. No generated logo or maintainer portrait is used.
+
+### Rider From Outer Space
+
+Open-source game repository maintained by juan-burtet. No generated logo or maintainer portrait is used.
+
+### Tiny Crate
+
+Open-source game repository maintained by HarmonyHoney. No generated logo or maintainer portrait is used.
+
+### SNKRX
+
+Open-source game repository maintained by a327ex. No generated logo or maintainer portrait is used.
+
+### Angband
+
+Open-source game repository maintained by angband. No generated logo or maintainer portrait is used.
+
+### Zemeroth
+
+Open-source game repository maintained by ozkriff. No generated logo or maintainer portrait is used.
+
+### Evolve Idle
+
+Open-source game repository maintained by pmotschmann. No generated logo or maintainer portrait is used.
+
+### Suroi
+
+Open-source game repository maintained by HasangerGames. No generated logo or maintainer portrait is used.
+
+### Roboden
+
+Open-source game repository maintained by quasilyte. No generated logo or maintainer portrait is used.
+
+### Endgame: Singularity
+
+Open-source game repository maintained by singularity. No generated logo or maintainer portrait is used.
+
+### Space Company
+
+Open-source game repository maintained by sparticle999. No generated logo or maintainer portrait is used.
+
+### Burning Knight
+
+Open-source game repository maintained by egordorichev. No generated logo or maintainer portrait is used.
+
+### AAAAXY
+
+Open-source game repository maintained by divVerent. No generated logo or maintainer portrait is used.
+
+### X-Moto
+
+Open-source game repository maintained by xmoto. No generated logo or maintainer portrait is used.
+
+### A Key(s) Path
+
+Open-source game repository maintained by geegaz. No generated logo or maintainer portrait is used.
+
+### Canabalt (HaxeFlixel)
+
+Open-source game repository maintained by ninjamuffin99. No generated logo or maintainer portrait is used.
+
+### Word War vi
+
+Open-source game repository maintained by smcameron. No generated logo or maintainer portrait is used.
+
+### osu!
+
+Open-source game repository maintained by ppy. No generated logo or maintainer portrait is used.
+
+### GearHead Caramel
+
+Open-source game repository maintained by jwvhewitt. No generated logo or maintainer portrait is used.
+
+### OpenNotrium
+
+Open-source game repository maintained by verhoevenv. No generated logo or maintainer portrait is used.
+
+### Last Colony
+
+Open-source game repository maintained by adityaravishankar. No generated logo or maintainer portrait is used.
+
 ### Scenario
 
 Official Scenario organization mark. The public Unity integration belongs to scenario-labs, whose organization links to scenario.com.
@@ -2783,6 +3256,98 @@ Open-source game repository maintained by blendogames. No generated logo or main
 ### BetterSpades
 
 Open-source game repository maintained by xtreme8000. No generated logo or maintainer portrait is used.
+
+### Helium Rain
+
+Open-source game repository maintained by strangergwenn. No generated logo or maintainer portrait is used.
+
+### SCP - Containment Breach
+
+Open-source game repository maintained by Regalis11. No generated logo or maintainer portrait is used.
+
+### Emergence
+
+Open-source game repository maintained by Leafwing-Studios. No generated logo or maintainer portrait is used.
+
+### Tribal Trouble
+
+Open-source game repository maintained by sunenielsen. No generated logo or maintainer portrait is used.
+
+### Hotfix
+
+Open-source game repository maintained by sdrdis. No generated logo or maintainer portrait is used.
+
+### Astral Shipwright
+
+Open-source game repository maintained by strangergwenn. No generated logo or maintainer portrait is used.
+
+### TabletopTavern
+
+Open-source game repository maintained by Memori-Studios. No generated logo or maintainer portrait is used.
+
+### Allegiance
+
+Open-source game repository maintained by FreeAllegiance. No generated logo or maintainer portrait is used.
+
+### Samogonki (Moonshine Runners)
+
+Open-source game repository maintained by KD-lab-Open-Source. No generated logo or maintainer portrait is used.
+
+### Anarch
+
+Open-source game repository maintained by szymor. No generated logo or maintainer portrait is used.
+
+### Cylindrix
+
+Open-source game repository maintained by hyperlogic. No generated logo or maintainer portrait is used.
+
+### PewPew3D
+
+Open-source game repository maintained by tsoding. No generated logo or maintainer portrait is used.
+
+### Babylon.js Hide and Seek
+
+Open-source game repository maintained by colyseus. No generated logo or maintainer portrait is used.
+
+### Deserted Island Demo (WebGPU)
+
+Open-source game repository maintained by SamG-Coder. No generated logo or maintainer portrait is used.
+
+### Spookyball
+
+Open-source game repository maintained by toji. No generated logo or maintainer portrait is used.
+
+### pmndrs Racing Game
+
+Open-source game repository maintained by pmndrs. No generated logo or maintainer portrait is used.
+
+### Egregoria
+
+Open-source game repository maintained by Uriopass. No generated logo or maintainer portrait is used.
+
+### Barony
+
+Open-source game repository maintained by TurningWheel. No generated logo or maintainer portrait is used.
+
+### Oolite
+
+Open-source game repository maintained by OoliteProject. No generated logo or maintainer portrait is used.
+
+### Red Eclipse
+
+Open-source game repository maintained by redeclipse. No generated logo or maintainer portrait is used.
+
+### Meridian 59
+
+Open-source game repository maintained by Meridian59. No generated logo or maintainer portrait is used.
+
+### Neverball
+
+Open-source game repository maintained by Neverball. No generated logo or maintainer portrait is used.
+
+### GlPortal
+
+Open-source game repository maintained by GlPortal. No generated logo or maintainer portrait is used.
 
 ### Meshy API
 
