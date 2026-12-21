@@ -4,10 +4,10 @@
 
 This catalog lists **376 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
-- [Interactive GameMap website — GitHub Pages](https://openenvision.github.io/GameMap/)
+- [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
 - [Production research: interfaces, evidence and generative-service boundaries](../production/overview.md)
-- [Game examples: playable builds and creator sources](https://openenvision.github.io/GameMap/examples/)
+- [Game examples: playable builds and creator sources](https://openenvision.org/GameMap/examples/)
 - [Coding agents: skills, engine bridges, and evaluations](../ecosystem/agents.md)
 - [Testing library: games, AI environments, assets, rigs, and motion data](testing-library.md)
 - [Structured JSON](../../data/resources.json)

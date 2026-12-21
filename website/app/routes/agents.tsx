@@ -150,7 +150,9 @@ const facetLabels = {
 type Facet = keyof typeof facetLabels;
 
 export function loader({ request }: LoaderFunctionArgs) {
-  const tools = agentToolkitEntries(contentFor(request).all("agent"));
+  const tools = agentToolkitEntries(contentFor(request).all("agent")).map(
+    (entry) => ({ ...entry, blocks: entry.blocks.slice(0, 0) }),
+  );
   const searchText = agentSearchText();
   return {
     tools,

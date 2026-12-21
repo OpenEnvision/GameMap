@@ -170,6 +170,16 @@ export function createDirectCommunityClient({
   const cleanUrl = supabaseUrl.replace(/\/+$/, "");
   const cleanBase = basePath.endsWith("/") ? basePath : basePath + "/";
   const blobUrlCache = new Map<string, string>();
+  let refreshPromise: Promise<DirectSessionRecord | null> | null = null;
+
+  const revokeCachedBlobUrls = () => {
+    if (typeof URL.revokeObjectURL === "function") {
+      for (const objectUrl of blobUrlCache.values()) {
+        URL.revokeObjectURL(objectUrl);
+      }
+    }
+    blobUrlCache.clear();
+  };
 
   const readStoredSession = (): DirectSessionRecord | null => {
     const raw = storage.getItem(SESSION_KEY);
@@ -254,19 +264,31 @@ export function createDirectCommunityClient({
     const current = readStoredSession();
     if (!current) return null;
     if (current.expiresAt - Date.now() > 30_000) return current;
-    const response = await fetcher(
-      `${cleanUrl}/auth/v1/token?grant_type=refresh_token`,
-      {
-        method: "POST",
-        headers: authHeaders(undefined, { "Content-Type": "application/json" }),
-        body: JSON.stringify({ refresh_token: current.refreshToken }),
-      },
-    );
-    if (!response.ok) {
-      clearStoredSession();
-      return null;
-    }
-    return writeStoredSession(await response.json());
+    if (refreshPromise) return refreshPromise;
+    refreshPromise = (async () => {
+      try {
+        const response = await fetcher(
+          `${cleanUrl}/auth/v1/token?grant_type=refresh_token`,
+          {
+            method: "POST",
+            headers: authHeaders(undefined, {
+              "Content-Type": "application/json",
+            }),
+            body: JSON.stringify({ refresh_token: current.refreshToken }),
+          },
+        );
+        if (!response.ok) {
+          clearStoredSession();
+          return null;
+        }
+        return writeStoredSession(await response.json());
+      } catch {
+        return null;
+      } finally {
+        refreshPromise = null;
+      }
+    })();
+    return refreshPromise;
   };
 
   const exchangeUrlAuthCallbackIfPresent = async (): Promise<void> => {
@@ -276,9 +298,14 @@ export function createDirectCommunityClient({
     if (code) {
       const rawPkce = storage.getItem(PKCE_KEY);
       storage.removeItem(PKCE_KEY);
-      const pkce = rawPkce
-        ? (JSON.parse(rawPkce) as { verifier?: string })
-        : null;
+      let pkce: { verifier?: string } | null = null;
+      if (rawPkce) {
+        try {
+          pkce = JSON.parse(rawPkce) as { verifier?: string };
+        } catch {
+          pkce = null;
+        }
+      }
       if (pkce?.verifier) {
         const res = await fetcher(`${cleanUrl}/auth/v1/token?grant_type=pkce`, {
           method: "POST",
@@ -405,9 +432,12 @@ export function createDirectCommunityClient({
     return publicMediaUrl(id);
   };
 
-  const promoteScreenshotsToPublicBucket = async (screenshots: string[]) => {
+  const promoteScreenshotsToPublicBucket = async (
+    screenshots: string[],
+  ): Promise<string[]> => {
     const session = await getValidSession();
     if (!session) throw new Error("Moderator session required");
+    const promoted: string[] = [];
     for (const id of screenshots) {
       const ownerId = await rpc<string | null>(
         "community_direct_upload_owner",
@@ -440,7 +470,25 @@ export function createDirectCommunityClient({
           "Failed to publish approved screenshot to public storage",
         );
       }
+      promoted.push(id);
     }
+    return promoted;
+  };
+
+  const removePublicScreenshots = async (screenshots: string[]) => {
+    const session = await getValidSession();
+    if (!session || !screenshots.length) return;
+    await Promise.all(
+      screenshots.map((id) =>
+        fetcher(
+          `${cleanUrl}/storage/v1/object/community-media-public/${id}.webp`,
+          {
+            method: "DELETE",
+            headers: authHeaders(session.accessToken),
+          },
+        ).catch(() => {}),
+      ),
+    );
   };
 
   const request = async <T>(
@@ -597,6 +645,7 @@ export function createDirectCommunityClient({
     if (path === "/auth/logout" && method === "POST") {
       const session = readStoredSession();
       clearStoredSession();
+      revokeCachedBlobUrls();
       if (session) {
         await fetcher(`${cleanUrl}/auth/v1/logout`, {
           method: "POST",
@@ -766,21 +815,27 @@ export function createDirectCommunityClient({
 
     if (path === "/moderation/review" && method === "POST") {
       const approve = Boolean(body.approve);
+      let promoted: string[] = [];
       if (approve && Array.isArray(body.screenshots)) {
-        await promoteScreenshotsToPublicBucket(
+        promoted = await promoteScreenshotsToPublicBucket(
           body.screenshots.map((x) => String(x)),
         );
       }
-      await rpc(
-        "community_review",
-        {
-          p_id: String(body.id || ""),
-          p_revision: Number(body.revision),
-          p_approve: approve,
-          p_note: String(body.note || ""),
-        },
-        true,
-      );
+      try {
+        await rpc(
+          "community_review",
+          {
+            p_id: String(body.id || ""),
+            p_revision: Number(body.revision),
+            p_approve: approve,
+            p_note: String(body.note || ""),
+          },
+          true,
+        );
+      } catch (error) {
+        await removePublicScreenshots(promoted);
+        throw error;
+      }
       return { ok: true } as T;
     }
 
@@ -814,30 +869,40 @@ export function createDirectCommunityClient({
         | Array<{ key: string; payload: { title: string; url: string } }>
         | undefined;
       if (!games) {
-        const manifestRes = await fetcher(`${cleanBase}content-manifest.json`);
-        if (!manifestRes.ok) {
-          throw new Error("Could not load static content-manifest.json");
-        }
-        const manifest = (await manifestRes.json()) as {
-          records: Array<{
+        const compactRes = await fetcher(`${cleanBase}community-games.json`);
+        if (compactRes.ok) {
+          games = (await compactRes.json()) as Array<{
             key: string;
-            kind: string;
-            title: string;
-            url: string;
+            payload: { title: string; url: string };
           }>;
-        };
-        const ratable = new Set([
-          "example",
-          "foundation",
-          "threejs-game",
-          "repository-research",
-        ]);
-        games = (manifest.records || [])
-          .filter((r) => ratable.has(r.kind))
-          .map((r) => ({
-            key: r.key,
-            payload: { title: r.title, url: r.url },
-          }));
+        } else {
+          const manifestRes = await fetcher(
+            `${cleanBase}content-manifest.json`,
+          );
+          if (!manifestRes.ok) {
+            throw new Error("Could not load static community game index");
+          }
+          const manifest = (await manifestRes.json()) as {
+            records: Array<{
+              key: string;
+              kind: string;
+              title: string;
+              url: string;
+            }>;
+          };
+          const ratable = new Set([
+            "example",
+            "foundation",
+            "threejs-game",
+            "repository-research",
+          ]);
+          games = (manifest.records || [])
+            .filter((r) => ratable.has(r.kind))
+            .map((r) => ({
+              key: r.key,
+              payload: { title: r.title, url: r.url },
+            }));
+        }
       }
       return await rpc<T>(
         "community_direct_sync_games",

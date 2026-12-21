@@ -5,6 +5,7 @@ import {
   gameCatalogRoute,
   gameSearchRoute,
   paperCatalogRoute,
+  resourceCatalogRoute,
   researchCatalogRoute,
   searchIndexRoutes,
 } from "./website/content/site";
@@ -39,6 +40,7 @@ export default {
         gameCatalogRoute,
         gameSearchRoute,
         paperCatalogRoute,
+        resourceCatalogRoute,
         researchCatalogRoute,
       ].flatMap(({ path }) => [path, `/zh${path}`]),
     ];

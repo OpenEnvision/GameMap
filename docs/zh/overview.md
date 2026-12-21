@@ -8,7 +8,7 @@
 
 收录 AI 游戏、开发工具、研究论文与项目原始资料。
 
-[网站](https://openenvision.org/GameMap/) · [资源目录](reference/catalog.md) · [游戏](https://openenvision.github.io/GameMap/zh/examples/) · [论文](https://openenvision.github.io/GameMap/zh/papers/)
+[网站](https://openenvision.org/GameMap/) · [资源目录](reference/catalog.md) · [游戏](https://openenvision.org/GameMap/zh/examples/) · [论文](https://openenvision.org/GameMap/zh/papers/)
 
 </div>
 
@@ -98,9 +98,9 @@ GameMap 不是：
 | 支柱 | 收录内容 | 入口 |
 | --- | --- | --- |
 | 资源目录 | 可检索、可筛选的工具、框架、基准、论文与文档条目。 | [完整资源目录](reference/catalog.md) |
-| 游戏与工作流 | 浏览器与桌面可玩项目、创作者构建证据与完整游戏源码。 | [游戏案例](https://openenvision.github.io/GameMap/zh/examples/) |
+| 游戏与工作流 | 浏览器与桌面可玩项目、创作者构建证据与完整游戏源码。 | [游戏案例](https://openenvision.org/GameMap/zh/examples/) |
 | 生产与测试 | 实用引擎接口、评估方法、测试起步套件与证据边界。 | [测试参考库](reference/testing-library.md) |
-| 仓库研究 | 覆盖游戏、引擎、智能体、工具和研究的仓库证据，附核查范围和许可状态。 | [仓库研究](https://openenvision.github.io/GameMap/zh/research/) |
+| 仓库研究 | 覆盖游戏、引擎、智能体、工具和研究的仓库证据，附核查范围和许可状态。 | [仓库研究](https://openenvision.org/GameMap/zh/research/) |
 | 关卡设计技能 | 包含空间布局参考资料与可复用评审模板的完整技能包。 | [关卡设计指南](guides/level-design.md) |
 
 <a name="editorial-standard"></a>
@@ -207,7 +207,7 @@ GameMap 通过 `.github/workflows/deploy-pages.yml` 直接部署到 **GitHub Pag
 | 模式 | 配置方式 | 能力 |
 | --- | --- | --- |
 | 纯静态 GitHub Pages | 默认 `npm run build` | 中英双语预渲染站点、离线搜索、可下载 JSON 目录，零后端。 |
-| 零服务器混合社区模式 | `npm run build:community-direct` + `supabase/direct-mode/enable-supabase-direct.sql` | 借助 Supabase Cloud 启用邮箱/GitHub 登录、五星评分、评论、举报、截图投稿与浏览器端审核。 |
+| 零服务器混合社区模式 | `npm run build:community-direct` + `supabase/direct-mode/schema.sql` 与 `enable-supabase-direct.sql` | 借助 Supabase Cloud 启用邮箱/GitHub 登录、五星评分、评论、举报、截图投稿与浏览器端审核。 |
 
 GitHub 仓库的 Pages 发布设置路径：
 
@@ -215,7 +215,7 @@ GitHub 仓库的 Pages 发布设置路径：
 Settings -> Pages -> Build and deployment -> Source -> GitHub Actions
 ```
 
-使用 `npm run community:direct-sql` 生成 Supabase 直连模式的 SQL。可选的 GitHub Actions 仓库变量包括 `GAMEMAP_SUPABASE_URL`、`GAMEMAP_SUPABASE_PUBLISHABLE_KEY`。
+运行 `npm run community:direct-sql -- --admin-email you@example.com --with-games --out .build/setup.sql` 可生成自包含的 Supabase 直连模式初始化脚本；本地构建可参考 `.env.example`，线上部署请在 GitHub Actions 仓库变量中配置 `GAMEMAP_SUPABASE_URL` 与 `GAMEMAP_SUPABASE_PUBLISHABLE_KEY`。未配置这两个变量时，Pages 会默认发布纯静态站点。
 
 <a name="quality-assurance"></a>
 
@@ -237,7 +237,7 @@ Settings -> Pages -> Build and deployment -> Source -> GitHub Actions
 
 ## 署名与复用
 
-仓库代码及 GameMap 自编文档采用 **MIT 许可证** （`LICENSE`）。原始项目、品牌标志与第三方媒体归各自权利人所有。
+仓库代码及 GameMap 自编文档采用 **MIT 许可证** （`LICENSE`）。第三方独立条款见 `NOTICE`；原始项目、品牌标志与第三方媒体归各自权利人所有。
 
 随附的关卡设计改编内容采用 **CC BY-NC-SA 4.0** ，带有非商业使用和相同方式共享条件。复用前请阅读其[署名与许可证](skills/level-design/LICENSE.md)。
 

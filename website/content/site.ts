@@ -1,6 +1,6 @@
 import type { Dimension } from "../src/types";
 
-export const siteOrigin = "https://openenvision.github.io";
+export const siteOrigin = "https://openenvision.org";
 /** Old Three.js addresses and their Examples targets identify the same game. */
 export function canonicalGamePath(path: string) {
   return path.replace(/^\/(zh\/)?threejs-games(?=\/|$)/, "/$1examples");
@@ -150,6 +150,11 @@ export const paperCatalogRoute = {
   path: "/papers/catalog.json",
   module: "routes/paper-catalog-data.ts",
 } as const;
+export const resourceCatalogRoute = {
+  id: "resource-catalog-data",
+  path: "/resources/catalog.json",
+  module: "routes/resource-catalog-data.ts",
+} as const;
 export const researchCatalogRoute = {
   id: "research-catalog-data",
   path: "/research/catalog.json",
@@ -160,6 +165,7 @@ export const systemRoutes = [
   gameCatalogRoute,
   gameSearchRoute,
   paperCatalogRoute,
+  resourceCatalogRoute,
   researchCatalogRoute,
   { id: "not-found", path: "*", module: "routes/not-found.tsx" },
 ] as const;

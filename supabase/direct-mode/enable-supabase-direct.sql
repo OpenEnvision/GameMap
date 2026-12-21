@@ -1,10 +1,10 @@
 -- BlogrXiv-style Zero-Server Hybrid Mode for GameMap Community (GitHub Pages + Supabase Cloud Free Tier).
--- Run this script in the Supabase SQL Editor AFTER applying standard migrations 0001..0031.
--- It is intentionally kept outside supabase/migrations/ so BFF deployments retain 0024's strict BFF-only write lock by default.
+-- Run after supabase/direct-mode/schema.sql on a fresh Supabase project, or after legacy migrations 0001..0031.
+-- Use `npm run community:direct-sql` to generate a single combined, idempotent setup script.
 
 begin;
 
--- 1. Allow moderator authorization via either catalog.memberships OR BlogrXiv-style auth.users app_metadata.role ('admin' / 'reviewer').
+-- 1. Allow moderator authorization via either catalog.memberships (when installed) OR auth.users app_metadata.role ('admin' / 'reviewer').
 create or replace function public.community_direct_is_moderator() returns boolean
 language plpgsql stable security definer set search_path = '' as $$
 declare
@@ -13,15 +13,18 @@ declare
     current_setting('request.jwt.claims', true)::jsonb -> 'app_metadata' ->> 'role',
     ''
   );
+  has_membership boolean := false;
 begin
   if actor is null then
     return false;
   end if;
-  if exists (
-    select 1 from catalog.memberships
-    where user_id = actor and role in ('reviewer', 'admin')
-  ) then
-    return true;
+  if to_regclass('catalog.memberships') is not null then
+    execute 'select exists (select 1 from catalog.memberships where user_id = $1 and role in (''reviewer'', ''admin''))'
+      into has_membership
+      using actor;
+    if has_membership then
+      return true;
+    end if;
   end if;
   if jwt_role in ('reviewer', 'admin') then
     return true;

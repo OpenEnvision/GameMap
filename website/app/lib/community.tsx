@@ -15,14 +15,21 @@ import { createDirectCommunityClient } from "./community-direct";
  * (VITE_GAMEMAP_COMMUNITY=1 + VITE_GAMEMAP_COMMUNITY_MODE=supabase-direct +
  * VITE_SUPABASE_URL + VITE_SUPABASE_PUBLISHABLE_KEY). Plain static builds leave
  * VITE_GAMEMAP_COMMUNITY unset so no community request is made. */
-export const defaultDirectSupabaseUrl =
-  "https://ckewjnufjwgwbcuapxiw.supabase.co";
-export const defaultDirectPublishableKey =
-  "sb_publishable_MhGapjdqxzzxgbWXyaUrRA_-x2CO2aC";
+const directSupabaseUrl = String(
+  import.meta.env?.VITE_SUPABASE_URL || "",
+).trim();
+const directPublishableKey = String(
+  import.meta.env?.VITE_SUPABASE_PUBLISHABLE_KEY || "",
+).trim();
 export const communityDirectMode =
   import.meta.env?.VITE_GAMEMAP_COMMUNITY === "1" &&
   import.meta.env?.VITE_GAMEMAP_COMMUNITY_MODE === "supabase-direct";
-export const communityEnabled = import.meta.env?.VITE_GAMEMAP_COMMUNITY === "1";
+export const communityDirectConfigured = Boolean(
+  communityDirectMode && directSupabaseUrl && directPublishableKey,
+);
+export const communityEnabled =
+  import.meta.env?.VITE_GAMEMAP_COMMUNITY === "1" &&
+  (!communityDirectMode || communityDirectConfigured);
 export type CommunityUser = {
   id: string;
   email: string;
@@ -121,15 +128,10 @@ function ActiveCommunityProvider({ children }: { children: ReactNode }) {
     active = useRef(true);
   const directClient = useMemo(
     () =>
-      communityDirectMode
+      communityDirectConfigured
         ? createDirectCommunityClient({
-            supabaseUrl: String(
-              import.meta.env?.VITE_SUPABASE_URL || defaultDirectSupabaseUrl,
-            ),
-            publishableKey: String(
-              import.meta.env?.VITE_SUPABASE_PUBLISHABLE_KEY ||
-                defaultDirectPublishableKey,
-            ),
+            supabaseUrl: directSupabaseUrl,
+            publishableKey: directPublishableKey,
             basePath: String(import.meta.env?.BASE_URL || "/"),
           })
         : null,

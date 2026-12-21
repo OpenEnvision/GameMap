@@ -213,11 +213,18 @@ export async function readDocuments() {
 const appRoutePath =
   /^\/(?:(?:docs|resources|examples|agents|testing|papers|research|paths|showcase|explore|threejs-games|account|submit|zh)(?:\/|$)|$)/;
 
-export const publishedDocumentSite = "https://openenvision.github.io/GameMap";
+export const publishedDocumentSite = "https://openenvision.org/GameMap";
+const publishedDocumentSites = [
+  publishedDocumentSite,
+  "https://openenvision.github.io/GameMap",
+];
 
 export function publishedDocumentRoute(url) {
-  if (!url.startsWith(publishedDocumentSite + "/")) return undefined;
-  const route = url.slice(publishedDocumentSite.length);
+  const site = publishedDocumentSites.find((origin) =>
+    url.startsWith(origin + "/"),
+  );
+  if (!site) return undefined;
+  const route = url.slice(site.length);
   const path = route.split(/[?#]/, 1)[0];
   return path !== "/" && appRoutePath.test(path) ? route : undefined;
 }

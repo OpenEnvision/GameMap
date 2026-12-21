@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
+import { useNavigate as useRouterNavigate } from "react-router";
 import {
   GitBranch,
   KeyRound,
@@ -14,6 +15,18 @@ import {
   type CommunityWork,
 } from "../lib/community";
 import { CommunityUnavailable } from "../components/community-unavailable";
+
+function safeExternalUrl(value: string | undefined): string | null {
+  if (!value) return null;
+  try {
+    const parsed = new URL(value);
+    return parsed.protocol === "https:" || parsed.protocol === "http:"
+      ? parsed.href
+      : null;
+  } catch {
+    return null;
+  }
+}
 
 type ModerationQueue = {
   submissions: Array<{
@@ -142,9 +155,17 @@ function DirectModerationPanel() {
                 </h4>
                 <p>{item.payload.description}</p>
                 <p>
-                  <a href={item.payload.url} target="_blank" rel="noreferrer">
-                    {item.payload.url}
-                  </a>
+                  {safeExternalUrl(item.payload.url) ? (
+                    <a
+                      href={safeExternalUrl(item.payload.url)!}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {item.payload.url}
+                    </a>
+                  ) : (
+                    <span>{item.payload.url}</span>
+                  )}
                 </p>
                 <div className="community-upload-previews">
                   {(item.payload.screenshots || []).map((sid) => (
@@ -353,30 +374,56 @@ function DirectModerationPanel() {
 export default function Account() {
   const community = useCommunity(),
     { locale, t } = useSiteI18n(),
-    [params] = useClientQuery();
+    [params] = useClientQuery(),
+    routerNavigate = useRouterNavigate();
   const [mode, setMode] = useState<"login" | "signup" | "magic">("login"),
     [busy, setBusy] = useState(false),
     [error, setError] = useState(""),
     [notice, setNotice] = useState(""),
     [displayName, setDisplayName] = useState<string | null>(null);
   const fallback = locale === "zh" ? "/zh/examples/" : "/examples/";
+  const rawReturnTo = params.get("returnTo");
   const returnTo = (() => {
     try {
-      const base =
+      const origin =
           typeof window === "undefined"
             ? "http://localhost"
             : window.location.origin,
-        url = new URL(params.get("returnTo") || fallback, base);
-      return url.origin === base &&
-        /^\/(?:zh\/)?(?:examples|cases|research|submit|account|works)(?:\/|$)/.test(
-          url.pathname,
-        )
-        ? url.pathname + url.search + url.hash
+        url = new URL(rawReturnTo || fallback, origin);
+      if (url.origin !== origin) return fallback;
+      const basePrefix = String(import.meta.env?.BASE_URL || "/").replace(
+        /\/$/,
+        "",
+      );
+      const pathname =
+        basePrefix && url.pathname.startsWith(basePrefix + "/")
+          ? url.pathname.slice(basePrefix.length)
+          : url.pathname;
+      return /^\/(?:zh\/)?(?:examples|cases|research|submit|account|works)(?:\/|$)/.test(
+        pathname,
+      )
+        ? pathname + url.search + url.hash
         : fallback;
     } catch {
       return fallback;
     }
   })();
+  useEffect(() => {
+    if (
+      community?.ready &&
+      community.user &&
+      rawReturnTo &&
+      !/^\/(?:zh\/)?account(?:\/|$)/.test(returnTo)
+    ) {
+      void routerNavigate(returnTo, { replace: true });
+    }
+  }, [
+    community?.ready,
+    community?.user,
+    rawReturnTo,
+    returnTo,
+    routerNavigate,
+  ]);
   const action = async (work: () => Promise<void>) => {
     setBusy(true);
     setError("");
@@ -551,7 +598,7 @@ export default function Account() {
                         body: { email, password },
                       });
                       await community.refreshSession();
-                      window.location.assign(returnTo);
+                      void routerNavigate(returnTo, { replace: true });
                     } else if (mode === "signup") {
                       const result = await community.request<{
                         verificationRequired: boolean;
@@ -566,7 +613,7 @@ export default function Account() {
                       });
                       if (!result.verificationRequired) {
                         await community.refreshSession();
-                        window.location.assign(returnTo);
+                        void routerNavigate(returnTo, { replace: true });
                       } else
                         setNotice(
                           t(

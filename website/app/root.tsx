@@ -67,6 +67,7 @@ export function Layout({ children }: { children: ReactNode }) {
   const base = import.meta.env.BASE_URL.replace(/\/$/, "");
   const absolute = (path: string) => siteOrigin + base + path;
   const canonical = alternates[locale] || alternates.en || alternates.zh;
+  const socialImage = absolute("/brand/sunset-valley.webp");
   return (
     <html
       lang={locale === "zh" ? "zh-CN" : "en"}
@@ -77,6 +78,16 @@ export function Layout({ children }: { children: ReactNode }) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#0d0f19" />
+        <meta property="og:site_name" content="GameMap" />
+        <meta property="og:type" content="website" />
+        <meta
+          property="og:locale"
+          content={locale === "zh" ? "zh_CN" : "en_US"}
+        />
+        {canonical && <meta property="og:url" content={absolute(canonical)} />}
+        <meta property="og:image" content={socialImage} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:image" content={socialImage} />
         <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} />
         <Meta />
         {canonical && <link rel="canonical" href={absolute(canonical)} />}
