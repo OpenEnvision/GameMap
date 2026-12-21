@@ -1867,5 +1867,833 @@
   "resource:godot-interactive-music": {
     "summary": "同步播放音乐分轨，在场景气氛变紧张时逐渐突出鼓声。",
     "detail": "导出起点和时长相同的旋律与鼓点循环，放入同一个 AudioStreamSynchronized 资源。用 AudioStreamPlayer 一次启动两轨，玩家接近危险区域时通过 set_sync_stream_volume 提高鼓轨音量。连续试听几次循环接缝。只要有分轨在循环，播放就会继续，因此还要检查场景结束时音乐能否按时停止。"
+  },
+  "resource:ncase-trust": {
+    "summary": "屡获殊荣的交互式博弈论游戏体验，通过可玩的重复囚徒困境回合探索合作、背叛与信任。",
+    "detail": "由 Nicky Case 使用 PixiJS 和 Howler.js 创作，将叙事节奏、AI 锦标赛模拟与沙盒控件融合于一款公有领域浏览器游戏中。"
+  },
+  "resource:open-duelyst": {
+    "summary": "开源战术数字集换式卡牌游戏，结合网格回合制小队战斗与深度卡组构筑。",
+    "detail": "原由 Counterplay Games 开发并以 CC0-1.0 释放至公有领域，包含完整客户端/服务端代码、手工像素精灵和竞技战术玩法。"
+  },
+  "resource:funkin": {
+    "summary": "源自 Ludum Dare 47 的原创节奏游戏，拥有鲜活手绘动画、每周音乐对决与庞大 Mod 生态。",
+    "detail": "由 The Funkin' Crew 基于 HaxeFlixel 开发，支持 Web、桌面与移动端，并拥有活跃的自定义曲目与模组社区（代码为 Apache-2.0，资产许可另计）。"
+  },
+  "resource:amnesia-amfp": {
+    "summary": "由 Frictional Games 与初代 Amnesia 代码库一同开源的氛围感第一人称恐怖冒险游戏。",
+    "detail": "基于 HPL2 引擎并以 CMake 支持 Linux、macOS 与 Windows，官方仓库以 GPL-3.0 发布完整游戏源码（需自备商业版资产）。"
+  },
+  "resource:ncase-wbwwb": {
+    "summary": "短小精悍的讽刺向浏览器游戏，通过实时镜头捕捉新闻周期、病毒式愤怒与社会反馈循环。",
+    "detail": "由 Nicky Case 使用 PixiJS 和 Howler.js 制作，代码与原创美术均以 CC0-1.0 释放至公有领域，适合二次创作与教学研究。"
+  },
+  "resource:ncase-polygons": {
+    "summary": "可玩的交互式模拟，展示微小的个体偏好如何演化出大规模群体隔离现象。",
+    "detail": "由 Vi Hart 与 Nicky Case 联合创作，结合拖拽交互玩法与实时人口分布图表，采用 CC0-1.0 许可。"
+  },
+  "resource:tanks-of-freedom": {
+    "summary": "独立等距像素风回合制策略游戏，包含 32 色手工精灵、战役地图与内置地图编辑器。",
+    "detail": "由 P1X 基于 Godot 2.1 开发，提供跨平台战术遭遇战与手柄支持，代码和美术采用 MIT 许可（音频为 CC-BY-SA 4.0）。"
+  },
+  "resource:ncase-nothing-to-hide": {
+    "summary": "公有领域潜行原型与叙事游戏，玩家通过操控监控摄像头视线来推进关卡。",
+    "detail": "由 Nicky Case 以 CC0-1.0 发布，仓库保留了完整可玩的浏览器原型、关卡设计资产与源代码。"
+  },
+  "resource:unitystation": {
+    "summary": "社区驱动的独立多人科幻空间站角色扮演游戏，在 Unity 中重构经典 Space Station 13 玩法。",
+    "detail": "跨平台并以 AGPL-3.0 开源，摆脱了对 BYOND 的依赖，支持联机职业分工、空间站灾难与社区服务器。"
+  },
+  "resource:starship-olympics": {
+    "summary": "快节奏 1–4 人本地派对游戏，飞船在 20 余个俯视角竞技小游戏中用单键操作展开对决。",
+    "detail": "由 notapixelstudio 基于 Godot 4 开发，支持对战、合作与单人模式，源码采用 MIT 许可（资产为 CC-BY-NC-SA）。"
+  },
+  "resource:baystation12": {
+    "summary": "长期维护的重度角色扮演科幻飞船模拟分支，拥有深度的医疗、工程与大气系统。",
+    "detail": "在 GitHub 上以 AGPL-3.0 活跃维护，围绕大型科研飞船运行复杂的涌现式多人故事。"
+  },
+  "resource:goonstation": {
+    "summary": "喜剧风格突出的多人太空站沙盒游戏，以精巧的化学系统、街机彩蛋与混乱涌现玩法闻名。",
+    "detail": "Space Station 13 历史最悠久且最具特色的社区分支之一，在 GitHub 上以 CC-BY-NC-SA 发布，包含丰富的脚本与自定义机制。"
+  },
+  "resource:koil": {
+    "summary": "在 HTML5 2D Canvas 上通过纯软件光线投射渲染的在线多人浏览器射击游戏，无需硬件加速。",
+    "detail": "由 Tsoding 使用 C3、TypeScript 和 Node.js 制作，以 MIT 许可探索经典伪 3D 渲染性能与自定义多人网络。"
+  },
+  "resource:synergism": {
+    "summary": "层次丰富的增量放置游戏，拥有复合声望系统、挑战模式与严密的数学成长曲线。",
+    "detail": "基于 TypeScript 开发并以 MIT 许可开源，凭借复杂的后期机制积累了忠实玩家社区。"
+  },
+  "resource:blinry-gish": {
+    "summary": "以一团软体沥青球为主角的获奖物理平台跳跃游戏，原由 Cryptic Sea 与 Edmund McMillen 创作。",
+    "detail": "以 GPL-2.0 发布并提供对社区友好的打包与入门资产，开创了 2D 软体物理谜题与动量战斗玩法。"
+  },
+  "resource:rota": {
+    "summary": "重力翻转方块解谜平台游戏，已登陆 Steam、itch.io、Flatpak、Android 与 Web。",
+    "detail": "由 HarmonyHoney 使用 Godot 3.6 制作，核心游戏代码与美术以 Unlicense 释出至公有领域（不含第三方插件）。"
+  },
+  "resource:coming-out-simulator-2014": {
+    "summary": "半自传体叙事对话游戏，每一次对话选择都会被记住并改写后续剧情。",
+    "detail": "由 Nicky Case 创作并基于 Unlicense/CC0 释出至公有领域，包含分支对话树与 CC0 音效。"
+  },
+  "resource:worlds-upon-the-wind": {
+    "summary": "融入日本古典美术风格的和平向 Roguelite 卡牌构筑游戏，以 CC0-1.0 释出至公有领域。",
+    "detail": "基于 Godot 4 与用于地图生成的 C++ GDExtension 构建，仓库包含完整 GDScript 代码、SVG/PSD 美术源文件及 Steam 构建脚本（因第三方许可不含音频）。"
+  },
+  "resource:gameplay-football": {
+    "summary": "用 C++ 编写的原创 3D 足球模拟游戏，具备拟真球体物理与球队 AI。",
+    "detail": "以 Unlicense 释出至公有领域，支持自定义阵型、流畅的角色动画混合与本地多人对战。"
+  },
+  "resource:rhythia": {
+    "summary": "基于 Godot 4 和 C# 构建的开源瞄准型 3D 节奏游戏，玩家在 3×3 网格中追踪音符。",
+    "detail": "作为 Sound Space Plus 的活跃重写版本，Rhythia 以 AGPL-3.0 提供自定义谱面、高精度输入追踪与跨平台桌面支持。"
+  },
+  "resource:abuse-1996": {
+    "summary": "Crack dot Com 于 1996 年推出的经典横版鼠标瞄准射击动作游戏，已移植至 SDL2 与 OpenGL。",
+    "detail": "源码原以 GPL-2.0 发布，这一现代 SDL2 移植版增加了自定义分辨率、垂直同步、手柄支持与资产提取工具。"
+  },
+  "resource:0hn0": {
+    "summary": "由 Q42 开发的极简风格浏览器逻辑解谜游戏，带数字的蓝点必须看到对应数量的同色格子。",
+    "detail": "作为 0h h1 的姊妹作，使用原生 JavaScript 与 HTML5 编写，提供清爽的移动端友好体验与程序化关卡生成。"
+  },
+  "resource:minilens": {
+    "summary": "可爱的解谜平台游戏，主角是一台在末世地球清理放射性桶并收集植物的清洁机器人。",
+    "detail": "由 KOBUGE Games 基于 Godot 引擎开发并以 GPL-3.0 开源，将“无法跳跃”的简单限制转化为巧妙的环境谜题。"
+  },
+  "resource:a-b-street": {
+    "summary": "基于真实 OpenStreetMap 城市数据的城市规划与交通模拟游戏，可重新设计自行车道、公交与步行街道。",
+    "detail": "使用 Rust 编写，玩家可在真实街区中编辑车道、路口与信号灯，并模拟基于智能体的交通影响。"
+  },
+  "resource:server-survival": {
+    "summary": "基于浏览器的 3D 塔防游戏，玩家需构建、扩展并防御高弹性云基础设施以抵御流量洪峰。",
+    "detail": "使用 Three.js 开发，将负载均衡、数据库、缓存与防火墙防御机制转化为互动式 3D 策略玩法。"
+  },
+  "resource:delver-engine": {
+    "summary": "使用 Java 与 libGDX 构建的第一人称体素加精灵风格 Roguelike 地牢探险游戏。",
+    "detail": "结合随机地下城、永久死亡搜刮与快节奏复古近战/魔法战斗；代码以 zlib 开源，商业资产仍为专有。"
+  },
+  "resource:robocode-classic": {
+    "summary": "经典编程对战游戏，玩家使用 Java 或 Kotlin 编写自主机器人坦克在实时竞技场中作战。",
+    "detail": "长期活跃的竞技 AI 游戏，涵盖雷达扫描、能量管理、炮塔瞄准与社区赛事，采用 Eclipse Public License v1.0 许可。"
+  },
+  "resource:wolfcha-ai-werewolf": {
+    "summary": "AI 原生狼人杀社交推理游戏，1 名人类玩家可与 8–12 位由 LLM 驱动、带记忆与欺骗能力的角色同桌对局。",
+    "detail": "诞生于 Watcha x ModelScope 全球黑客松，包含预言家、女巫、猎人、守卫等身份、昼夜切换、口型同步动画与实时投票。"
+  },
+  "resource:vangers-kranx": {
+    "summary": "K-D Lab 于 1998 年开发的超现实体素地形竞速与动作 RPG 混合游戏，以可破坏世界和怪诞外星派系著称。",
+    "detail": "由 KranX 维护的官方 GPL-3.0 源码发布版本；包含 CC-BY-SA-4.0 的 Fostral 世界数据，完整游戏数据需配合商业版使用。"
+  },
+  "resource:backdooms-qr": {
+    "summary": "受阈限空间 Backrooms 探索启发的超紧凑 3D 第一人称射击游戏，体积小到可放入一枚二维码。",
+    "detail": "自包含的开源网页游戏，以 MIT 许可探索极限压缩与程序化光线投射技术。"
+  },
+  "resource:perimeter-rts": {
+    "summary": "K-D Lab 于 2004 年推出的原创科幻即时战略游戏，核心围绕动态地形改造、能源网络与护盾防线。",
+    "detail": "以 GPL-3.0 开源并由社区持续维护，提供面向现代系统的跨平台构建。"
+  },
+  "resource:chase-whisply": {
+    "summary": "面向 Android 的增强现实捉鬼第一人称射击游戏，调用设备摄像头、指南针与加速度传感器。",
+    "detail": "包含任务、排行、战利品掉落、合成、背包与成就系统，以 Beerware 许可发布的早期移动端 AR 动作游戏。"
+  },
+  "resource:3d-hartwig-chess-set": {
+    "summary": "灵感源自 Josef Hartwig 现代主义棋具的 3D 浏览器国际象棋游戏，采用 HTML、CSS 3D 变换与 JavaScript 打造。",
+    "detail": "无需厚重的 WebGL 框架，即可呈现流畅的旋转棋盘视角与克制的极简美学。"
+  },
+  "resource:little-big-adventure-2": {
+    "summary": "Adeline Software 1997 年经典动作冒险游戏《Little Big Adventure 2》（Twinsen's Odyssey）的官方 GPL-2.0 引擎源码。",
+    "detail": "由 2point21 发布以保存这一经典科幻/奇幻冒险引擎；原始游戏资产仍为专有版权。"
+  },
+  "resource:lucasfilm-habitat": {
+    "summary": "1986 年 Lucasfilm Games 为 Commodore 64 与 QuantumLink 打造的开创性图形 MMORPG，现已作为开源项目修复保存。",
+    "detail": "由艺术与数字娱乐博物馆（The MADE）修复，难得地展示了最早商业化虚拟世界的系统架构。"
+  },
+  "resource:google-mechahamster": {
+    "summary": "3D 滚球迷宫游戏，玩家引导未来感仓鼠穿越危险太空赛道并构建/分享自定义关卡。",
+    "detail": "由 Google 基于 Unity 开发，支持移动端与 Daydream VR、云端关卡分享和排行榜，采用 Apache-2.0 许可（已于 2023 年 2 月归档）。"
+  },
+  "resource:maxbittker-orb-farm": {
+    "summary": "基于浏览器的封闭水生生态模拟游戏，玩家在玻璃瓶中平衡沙子、水、藻类、水草、水蚤、细菌与金鱼。",
+    "detail": "由 Max Bittker 创作，实时模拟光照、氧气与二氧化碳循环的元胞生态。"
+  },
+  "resource:little-big-adventure-1": {
+    "summary": "Adeline Software 1994 年等距动作冒险经典《Little Big Adventure》（Relentless）的官方 GPL-2.0 引擎源码。",
+    "detail": "由 2point21 与 LBA2 一同发布，用于游戏保存与现代社区移植；原始游戏资产仍为专有版权。"
+  },
+  "resource:google-pie-noon": {
+    "summary": "快节奏 3D 多人派对游戏，玩家在客厅竞技场中互相投掷馅饼。",
+    "detail": "由 Google Fun Propulsion Labs 用 C++ 开发，支持 Android、Android TV 与桌面端，采用 Apache-2.0 许可（已于 2022 年 7 月归档）。"
+  },
+  "resource:mr-rescue": {
+    "summary": "街机风格 2D 消防动作游戏，玩家冲入燃烧建筑扑灭火焰并营救受困平民。",
+    "detail": "由 Tangram Games 基于 LÖVE（Lua）制作，拥有爽快的水枪机制、道具与像素美术（代码为 zlib，资产为 CC-BY-SA-3.0）。"
+  },
+  "resource:cortex-command-community": {
+    "summary": "社区维护的《Cortex Command》整合版，是一款物理驱动的 2D 科幻战术射击与可破坏地形沙盒游戏。",
+    "detail": "将开源引擎与游戏数据合并为活跃维护的 AGPL-3.0 仓库，持续带来漏洞修复、Mod 支持与性能提升。"
+  },
+  "resource:google-zooshi": {
+    "summary": "3D 漂流街机游戏，玩家沿无尽河流向盛装打扮的动物顾客口中投掷寿司。",
+    "detail": "由 Google 使用 C++ 开发，支持 Android 与 Google Cardboard VR，采用 Apache-2.0 许可（已于 2022 年 9 月归档）。"
+  },
+  "resource:captain-blood-open": {
+    "summary": "原由 1C: Seawolf Studio 开发的开源海盗题材动作冒险与砍杀游戏。",
+    "detail": "由 Storm Devs 于 2022 年 11 月以 GPL-3.0 发布引擎源码，包含剑术近战与海战玩法。"
+  },
+  "resource:robocode-tank-royale": {
+    "summary": "Robocode 的新一代多语言继任者，允许用 Java、Python、C# 等语言编写的机器人在实时竞技场对战。",
+    "detail": "基于 Kotlin 与 WebSocket 协议构建，提供现代跨平台图形界面、锦标赛运行器与可扩展 API，采用 Apache-2.0 许可。"
+  },
+  "resource:emberwind-html5": {
+    "summary": "TimeTrap AB 奇幻独立平台跳跃游戏《Emberwind》的官方 HTML5/Canvas 浏览器移植版。",
+    "detail": "由 Opera Software 以 BSD-3-Clause 发布，将精美的手绘 2D 平台关卡与物理效果直接带入浏览器。"
+  },
+  "resource:anuto-td": {
+    "summary": "面向 Android 的手绘风开源塔防游戏，具备深度的升级树、索敌策略与提前刷波奖励。",
+    "detail": "提供纯净无广告的战术塔防体验，支持拖拽建造、强化、阶梯升级与多张地图。"
+  },
+  "resource:galaxy-of-drones": {
+    "summary": "开源多人浏览器太空策略游戏，结合星球资源管理、贸易与舰队战争。",
+    "detail": "基于 Laravel 和 Vue.js 开发，代码采用 MIT 许可（美术为 CC-BY-NC-SA-4.0；已于 2021 年 3 月归档），包含程序化星系与经济系统。"
+  },
+  "resource:classic-blades-of-exile": {
+    "summary": "Spiderweb Software 1997 年经典回合制奇幻 RPG 与剧本编辑器《Blades of Exile》的社区维护开源版。",
+    "detail": "基于 GPL-2.0 源码构建并适配现代平台（GitHub 仓库于 2026 年 6 月归档，后续开发迁移至 Codeberg）。"
+  },
+  "resource:open-realms-of-stars": {
+    "summary": "回合制 4X 太空策略游戏，包含星舰设计、行星殖民、外交与战术舰队战斗。",
+    "detail": "采用 Java 编写，代码为 GPL-2.0、资产为 CC-BY-SA-3.0，提供丰富的 AI 对手与深度星际帝国管理体验。"
+  },
+  "resource:archaicquest-ii": {
+    "summary": "可在浏览器中游玩的多人文字 RPG/MUD 游戏，基于 C#/.NET 与 Angular 构建，支持任务、战斗、合成与世界建造。",
+    "detail": "将经典 MUD 深度与现代 Web 界面结合，提供实时 WebSocket 聊天/战斗及内置管理建造器，采用 MIT 许可。"
+  },
+  "resource:lila": {
+    "summary": "免费无广告的开源在线国际象棋平台与可玩网页游戏（AGPL-3.0）。",
+    "detail": "驱动 Lichess.org 的核心 Scala/TypeScript 代码库，支持实时对局、战术谜题、棋局分析与全球联机。"
+  },
+  "resource:browserquest": {
+    "summary": "Mozilla 打造的经典 HTML5/JavaScript 多人动作角色扮演网页游戏（MPL-2.0）。",
+    "detail": "基于 WebSocket 实现轻量级多人地牢探索、装备收集与像素风世界交互。"
+  },
+  "resource:sandspiel": {
+    "summary": "基于 Rust/WASM 与 WebGL 的创意元胞自动机落沙物理沙盒游戏（MIT）。",
+    "detail": "玩家可自由组合沙、水、火、植物等元素观察真实物理化学反应与连锁生态。"
+  },
+  "resource:cytopia": {
+    "summary": "使用 C++ 与 SDL2 编写的复古像素等距视角城市建造游戏（GPL-3.0）。",
+    "detail": "支持多平台桌面运行、自定义建筑扩展与社区模组生态。"
+  },
+  "resource:orbiter": {
+    "summary": "以牛顿力学为核心的太阳系硬核太空飞行模拟游戏（MIT）。",
+    "detail": "支持真实轨道力学、星际航行任务与丰富的社区航天器插件。"
+  },
+  "resource:tgstation": {
+    "summary": "长期维护的开源多人科幻空间站角色扮演模拟分支（AGPL-3.0）。",
+    "detail": "围绕 Space Station 13 架构演化出丰富的职业分工、科研、工程与涌现式多人事件。"
+  },
+  "resource:opensurge": {
+    "summary": "以兔子 Surge 为主角的复古 2D 平台跳跃游戏，内置 SurgeScript 模组系统（GPL-3.0）。",
+    "detail": "支持关卡编辑、脚本扩展与跨平台桌面游玩。"
+  },
+  "resource:antimatter-dimensions": {
+    "summary": "广受好评的浏览器增量放置游戏，拥有多层声望重置与数学成长体系（MIT）。",
+    "detail": "以指数级数值扩张与深度策略解锁循环著称，适合长期游玩与数值设计研究。"
+  },
+  "resource:curseofwar": {
+    "summary": "支持终端（ncurses）与 SDL 界面游玩的快节奏即时战略游戏（GPL-3.0）。",
+    "detail": "采用简洁的领土扩张与兵力调度机制，主打高频战术决策。"
+  },
+  "resource:chirperjax": {
+    "summary": "使用 Rust 编写并编译为 WebAssembly/WebGL 的可玩 2D 平台跳跃游戏（GPL-3.0）。",
+    "detail": "展示 Rust + WASM 在浏览器端构建流畅像素动作游戏的完整实践。"
+  },
+  "resource:trimps": {
+    "summary": "长期运营的浏览器策略放置与增量 RPG，融合资源管理与战斗推进（GPL-2.0）。",
+    "detail": "提供丰富的建筑树、装备升级、挑战模式与长期成长曲线。"
+  },
+  "resource:7kaa": {
+    "summary": "开源经典即时战略游戏《七大王国：古代敌手》，结合王国经营、谍报与战争（GPL-2.0）。",
+    "detail": "原版商业作品释出后由社区长期维护，支持现代分辨率与跨平台编译。"
+  },
+  "resource:react-phaser-three-game": {
+    "summary": "结合 React 界面、PhaserJS 渲染与 Three.js 特效的混合架构浏览器合成放置游戏（MIT）。",
+    "detail": "展示了多前端图形栈协同构建轻度休闲网页游戏的工程结构。"
+  },
+  "resource:bugdom2": {
+    "summary": "Pangea Software 经典 3D 动作平台游戏《Bugdom 2》的现代 SDL3 跨平台移植版（CC-BY-NC-SA-4.0）。",
+    "detail": "保留原作关卡与角色魅力，并适配现代桌面系统与图形后端。"
+  },
+  "resource:the-mana-world": {
+    "summary": "历史悠久的开源 2D 奇幻 MMORPG 游戏世界与客户端数据仓库（GPL-2.0）。",
+    "detail": "包含完整的像素地图、任务脚本、怪物设定与社区协作管线。"
+  },
+  "resource:pink-pony": {
+    "summary": "风格奇趣的 3D 光轮摩托竞速对战游戏（GPL-3.0）。",
+    "detail": "采用类似 Tron 的轨迹围堵规则，支持本地多人竞技与自定义地图。"
+  },
+  "resource:orthorobot": {
+    "summary": "融合 2D 与 3D 正交视角切换的原创 LÖVE2D 解谜游戏（MIT）。",
+    "detail": "玩家通过改变观察角度打通看似断开的路径，完成空间错觉谜题。"
+  },
+  "resource:moonlit-moat": {
+    "summary": "基于 Three.js 与 3D 转 ASCII 着色器的浏览器无尽动作 RPG（MIT）。",
+    "detail": "结合现代 WebGL 管线与复古字符视觉风格，提供轻量即开即玩的战斗体验。"
+  },
+  "resource:candybox2": {
+    "summary": "标志性的 ASCII 字符界面浏览器冒险与增量 RPG，充满隐藏彩蛋（GPL-3.0-or-later）。",
+    "detail": "从简单的糖果计数逐步展开为包含探索、任务、魔法与 Boss 战的奇幻世界。"
+  },
+  "resource:billy-frontier": {
+    "summary": "Pangea Software 科幻西部主题 3D 街机游戏《Billy Frontier》的现代跨平台移植版（CC-BY-NC-SA-4.0）。",
+    "detail": "基于现代图形与音频接口重新构建，支持多操作系统运行。"
+  },
+  "resource:mighty-mike": {
+    "summary": "Pangea Software 经典俯视角动作游戏《Mighty Mike》的现代跨平台移植版（CC-BY-NC-SA-4.0）。",
+    "detail": "修复了现代平台兼容性问题，完整还原原作街机射击与关卡玩法。"
+  },
+  "resource:boswars": {
+    "summary": "采用动态速率经济系统的未来科幻即时战略游戏（GPL-2.0）。",
+    "detail": "以持续采集与即时消耗的节奏驱动快节奏对战，内置地图编辑器。"
+  },
+  "resource:pixelwheels": {
+    "summary": "打磨精致的复古俯视角街机赛车游戏，支持 PC 与 Android/F-Droid（GPL-3.0）。",
+    "detail": "使用 libGDX 构建，包含多条赛道、道具系统、AI 对手与本地分屏对战。"
+  },
+  "resource:tuxfootball": {
+    "summary": "受经典俯视角足球游戏启发的 2D SDL 街机足球游戏（GPL-3.0）。",
+    "detail": "操作简洁流畅，支持单人对抗电脑及双人本地联机。"
+  },
+  "resource:smashfrnds": {
+    "summary": "基于 Godot 4.3 开发的原创 2.5D 平台格斗游戏，含 20 名角色与 5 个竞技场（GPL-3.0-only）。",
+    "detail": "支持本地与局域网多人对战，拥有完整的连招、击飞与场地互动机制。"
+  },
+  "resource:isocity": {
+    "summary": "纯 JavaScript 打造的清爽等距视角城市建造沙盒网页游戏（MIT）。",
+    "detail": "打开浏览器即可直接规划道路、住宅、商业与工业分区并实时观察城市生长。"
+  },
+  "resource:etterna": {
+    "summary": "基于 StepMania 5 持续演进的跨平台社区键盘音游（MIT）。",
+    "detail": "主打高精度判定、难度评分算法、回放分析与海量自制谱面支持。"
+  },
+  "resource:cataclysm-tlg": {
+    "summary": "Cataclysm: DDA 的活跃分支，末世回合制生存 Roguelike 游戏（CC-BY-SA-3.0）。",
+    "detail": "强调精细的生存模拟、载具改造、基地建造与高自由度末日探索。"
+  },
+  "resource:freerct": {
+    "summary": "使用 C++ 开发的开源游乐园经营与过山车模拟游戏（GPL-2.0）。",
+    "detail": "支持自定义轨道设计、园区路径规划、游客模拟与财政管理。"
+  },
+  "resource:project-outfox": {
+    "summary": "跨平台多模式节奏与音乐模拟游戏，涵盖 17 种游玩模式（Apache-2.0）。",
+    "detail": "兼容多种经典音游谱面格式，持续优化渲染性能与输入延迟。"
+  },
+  "resource:two-hours-one-life": {
+    "summary": "多人文明建造生存游戏，每代玩家在两小时生命周期内接力合作（Public-Domain）。",
+    "detail": "从《One Hour One Life》分支而来，放宽生命周期并强化部落发展体验。"
+  },
+  "resource:roguelike-flend": {
+    "summary": "包含 DDRogue、PrincessRL 与 TraumaRL 三款原创开源 Roguelike 的合集仓库（GPL-3.0）。",
+    "detail": "展示不同美术与战斗机制设计的轻量化回合制地牢探索实现。"
+  },
+  "resource:clockwork-cat": {
+    "summary": "Ludum Dare 27 第二名作品，精巧的 2D 解谜平台跳跃游戏（MIT）。",
+    "detail": "围绕发条机械与时机把握设计紧凑关卡，适合学习 Game Jam 作品结构。"
+  },
+  "resource:mignosaurus": {
+    "summary": "使用 Rust 编写并编译至 WebAssembly 的原创可玩小游戏（MIT）。",
+    "detail": "展示了 Rust/WASM 极简网页游戏的构建管线与运行方式。"
+  },
+  "resource:triplematch": {
+    "summary": "极简风格的开源 3D 方块三消益智游戏（GPL-3.0）。",
+    "detail": "提供立体空间视角下的匹配消除玩法与简洁源码结构。"
+  },
+  "resource:yarg": {
+    "summary": "免费开源的 3D 乐队节奏游戏，支持吉他、鼓组、主唱与专业键盘（LGPL-3.0）。",
+    "detail": "采用 Unity 开发并支持多种外设控制器与自定义歌曲引擎。"
+  },
+  "resource:umoria": {
+    "summary": "启发了 Angband 与暗黑破坏神的历史级单人地牢 Roguelike《莫瑞亚地牢》（GPL-3.0）。",
+    "detail": "社区维护的现代移植版本，完整保留经典终端回合制探险体验。"
+  },
+  "resource:one-hour-one-life": {
+    "summary": "Jason Rohrer 创作的知名多人生存与代际文明建造游戏（Public-Domain）。",
+    "detail": "玩家在 60 分钟的一生中养育后代、发展科技并为后世留下真实遗迹。"
+  },
+  "resource:raceintospace": {
+    "summary": "开源经典太空竞赛策略游戏，重现美苏登月竞争历史（GPL-2.0）。",
+    "detail": "玩家统筹研发预算、航天员训练、发射窗口与航天器可靠性。"
+  },
+  "resource:ld56-my-keyboard-is-full-of-ants": {
+    "summary": "Ludum Dare 56 综合第一名作品，在键盘键帽上展开的创意打字动作游戏（MIT）。",
+    "detail": "将实体键盘布局直接转化为游戏场地与敌人路径，机制极具新意。"
+  },
+  "resource:numptyphysics": {
+    "summary": "基于 Box2D 的蜡笔手绘物理涂鸦解谜游戏，内置关卡编辑器（GPL-3.0）。",
+    "detail": "玩家通过手绘几何图形驱动物理机关并引导目标完成接触。"
+  },
+  "resource:micropolis": {
+    "summary": "经典城市模拟游戏初代源码的开源释出版《Micropolis》（GPL）。",
+    "detail": "奠定了现代城市建造品类的底层模拟算法与网格经济模型。"
+  },
+  "resource:allostasis-game": {
+    "summary": "SandboxNU 开发的开源生存与系统平衡主题浏览器游戏（GPL-3.0）。",
+    "detail": "玩家需要在动态变化的环境压力下维持内部关键指标稳定。"
+  },
+  "resource:platform-game-phaser3": {
+    "summary": "基于 Phaser 3 构建并托管于 GitHub Pages 的可玩 2D 浏览器平台游戏（MIT）。",
+    "detail": "源码结构清晰，适合作为 Phaser 3 平台跳跃项目的入门参考。"
+  },
+  "resource:warsow": {
+    "summary": "注重连跳与高速身法的卡通渲染竞技 3D 射击游戏（GPL-2.0+）。",
+    "detail": "基于 Qfusion 引擎开发，以极限机动技巧与竞技节奏闻名。"
+  },
+  "resource:vvvvvv": {
+    "summary": "Terry Cavanagh 打造的标志性独立重力翻转解谜平台游戏开源版（Custom-NC）。",
+    "detail": "官方公开完整 C++ 源码，以“无法跳跃、只能翻转重力”的核心机制塑造经典关卡。"
+  },
+  "resource:godot-open-rpg": {
+    "summary": "GDQuest 基于 Godot 打造的完整可玩回合制 JRPG 开源项目（MIT）。",
+    "detail": "涵盖地图探索、队伍战斗、技能系统、对话与界面架构，兼顾游玩与工程示范。"
+  },
+  "resource:celeste64": {
+    "summary": "Extremely OK Games 为《蔚蓝》六周年制作的官方开源 3D 平台游戏（MIT）。",
+    "detail": "采用 C# 与复古低模美术风格，短小精悍且手感扎实，完整开放源码。"
+  },
+  "resource:javascript-racer": {
+    "summary": "Jake Gordon 使用 HTML5 Canvas 打造的 OutRun 风格伪 3D 街机赛车游戏（MIT）。",
+    "detail": "经典网页伪 3D 透视道路渲染范例，直接可在浏览器中高速驰骋。"
+  },
+  "resource:particle-clicker": {
+    "summary": "CERN Webfest 2014 诞生的粒子物理题材增量浏览器游戏（MIT）。",
+    "detail": "以轻松的放置升级玩法介绍探测器工程、实验数据采集与物理学发现。"
+  },
+  "resource:godot-2d-builder": {
+    "summary": "GDQuest 基于 Godot 制作的可玩 2D 工厂自动化与基地建造模拟游戏（MIT）。",
+    "detail": "展示传送带物流、电力网络、机器运作与网格建造系统的清晰代码结构。"
+  },
+  "resource:html5-asteroids": {
+    "summary": "Doug McInnes 使用纯 JavaScript Canvas 制作的矢量太空街机射击游戏（MIT）。",
+    "detail": "拥有干脆利落的惯性物理与粒子特效，零外部依赖即可在浏览器游玩。"
+  },
+  "resource:aquaria": {
+    "summary": "IGF 大奖获奖水下探索动作冒险游戏《Aquaria》的社区强化开源版（GPL-2.0）。",
+    "detail": "结合歌声魔法、自由潜水探索与手绘海洋世界，源码由社区持续适配现代平台。"
+  },
+  "resource:classic-pool-game": {
+    "summary": "基于 HTML5 Canvas 的 8 球台球游戏，支持本地双人对战与 AI 陪练（MIT）。",
+    "detail": "内置拟真球体碰撞与摩擦物理，界面直观易上手。"
+  },
+  "resource:valyriatear": {
+    "summary": "受 16 位时代经典启发的开源 2D JRPG，采用战术 ATB 战斗与原创剧情（GPL-2.0）。",
+    "detail": "具备完整的城镇、迷宫、任务线与精美的手绘像素风场景。"
+  },
+  "resource:the-house-game": {
+    "summary": "HTML5/JavaScript 开发的浏览器点击解谜冒险游戏（MIT）。",
+    "detail": "通过插画风房间探索、线索收集与物品交互推进谜题进程。"
+  },
+  "resource:room-for-change": {
+    "summary": "GitHub Game Off 2013 参赛 Java 作品，主打地牢房间旋转移位的解谜动作游戏（Apache-2.0）。",
+    "detail": "将环境空间重组融入即时战斗，展现简洁巧妙的机制创新。"
+  },
+  "resource:freegish": {
+    "summary": "软体物理平台解谜游戏《Gish》的自由开源 SDL2 版本（GPL-2.0）。",
+    "detail": "社区维护的跨平台移植版，保留独特的黏液软体运动与动量谜题。"
+  },
+  "resource:missile-game": {
+    "summary": "使用 SVG 与 JavaScript 渲染的快节奏 3D 隧道穿梭反应游戏（AGPL-3.0）。",
+    "detail": "考验高速飞行中的障碍预判与瞬时转向控制。"
+  },
+  "resource:manaplus": {
+    "summary": "支持 Evol Online、The Mana World 等多款开源 2D MMORPG 的高级游戏客户端（GPL-2.0+）。",
+    "detail": "提供丰富的界面定制、社交功能、控制器支持与跨平台构建。"
+  },
+  "resource:dead-valley": {
+    "summary": "Doug McInnes 制作的 HTML5 俯视角沙漠漂移驾驶动作沙盒（CC-BY-NC-4.0）。",
+    "detail": "包含漂移物理、坡道飞跃与开放式地形探索。"
+  },
+  "resource:sourceoftales": {
+    "summary": "使用 Lua 脚本与手工像素美术打造的 2D 开源奇幻 RPG（GPL-3.0）。",
+    "detail": "支持合作探索、任务剧情与社区内容扩展。"
+  },
+  "resource:jskat": {
+    "summary": "传统德国吃墩卡牌游戏 Skat 的全功能开源实现（GPL-3.0）。",
+    "detail": "提供规则完整的单机 AI 对战与局域网/在线牌局支持。"
+  },
+  "resource:corebreach": {
+    "summary": "配备武器系统与自定义着色器的 3D 未来反重力高速竞速游戏（GPL-2.0）。",
+    "detail": "包含多条高差起伏的科幻赛道与流畅的速度感表现。"
+  },
+  "resource:laserkombat": {
+    "summary": "以激光反射与镜面布局为核心的网格战术解谜游戏（GPL-3.0）。",
+    "detail": "玩家需精确规划彩色光束路径以达成关卡目标。"
+  },
+  "resource:znax": {
+    "summary": "使用 C++ 编写的街机矩形匹配消除益智游戏（MIT）。",
+    "detail": "主打快速连锁反应与高分挑战节奏。"
+  },
+  "resource:starmines-tng": {
+    "summary": "使用 Scala 开发的太空雷区街机游戏，结合推力物理与排雷挑战（GPL-3.0）。",
+    "detail": "玩家需在惯性漂移中精准规避并清除危险地雷。"
+  },
+  "resource:blackshades": {
+    "summary": "David Rosen 2002 年 uDevGame 获奖 3D 射击游戏的 SDL3/OpenAL 现代更新版（GPL-3.0）。",
+    "detail": "玩家扮演拥有超能力的保镖，在低模都市中实时保护目标。"
+  },
+  "resource:uncaved-gmtk": {
+    "summary": "GMTK Game Jam 独立参赛游戏作品，开放 MIT 许可玩法源码（MIT）。",
+    "detail": "轻量级可玩原型，展示有限开发周期内的核心循环实现。"
+  },
+  "resource:secretchronicles-tsc": {
+    "summary": "开源 2D 横版卷轴平台跳跃游戏，内置脚本化关卡编辑器（GPL-3.0）。",
+    "detail": "包含大量社区关卡与可扩展的机关、敌人和剧情脚本。"
+  },
+  "resource:mewsterpiece": {
+    "summary": "js13kGames 2025 参赛休闲浏览器游戏，在严格 13KB 体积内构建完整体验（MIT）。",
+    "detail": "展示了极致代码压缩与轻量网页图形渲染技巧。"
+  },
+  "resource:unknown-horizons-godot": {
+    "summary": "使用 Godot 重写的开源等距视角经济殖民与即时战略游戏（GPL-2.0）。",
+    "detail": "围绕海岛资源采集、供应链贸易与殖民地扩张构建经典策略循环。"
+  },
+  "resource:pychess": {
+    "summary": "功能丰富的跨平台桌面国际象棋游戏，内置引擎与在线对弈支持（GPL-3.0）。",
+    "detail": "支持 FICS 联机、残局谜题、棋局分析与多种棋盘主题。"
+  },
+  "resource:antimine": {
+    "summary": "面向 Android 的极简现代风格扫雷逻辑解谜游戏（GPL-3.0）。",
+    "detail": "提供无猜模式、Material 界面设计与舒适的手势操作体验。"
+  },
+  "resource:pychess-variants": {
+    "summary": "支持将棋、象棋、Crazyhouse、Makruk 等多种棋类变体的开源在线平台（AGPL-3.0）。",
+    "detail": "基于 Web 提供多变体实时匹配、战术训练与锦标赛功能。"
+  },
+  "resource:hypnagonia": {
+    "summary": "受《杀戮尖塔》启发的梦境题材 Roguelite 卡牌构筑游戏（AGPL-3.0）。",
+    "detail": "结合心理状态机制与层层深入的牌组协同构筑策略。"
+  },
+  "resource:bounce-back": {
+    "summary": "js13kGames 2019 亚军作品，回旋镖动作 Roguelite 游戏（GPL-2.0）。",
+    "detail": "在 13KB 限制内实现程序化地牢、商店、多种武器与爽快打击感。"
+  },
+  "resource:xx142-b2exe": {
+    "summary": "js13kGames 2019 WebGL 解谜动作游戏，操控 AI 病毒潜入外星网络（MIT）。",
+    "detail": "结合光影氛围渲染与空间机关破解，展现高质量 WebGL 微型作品。"
+  },
+  "resource:the-neatness": {
+    "summary": "js13kGames 2022 Top 13 获奖作品，采用 DDA 光线投射的画线解谜冒险（GPL-3.0）。",
+    "detail": "以极具艺术感的极简线条与氛围音效构建独特空间探索。"
+  },
+  "resource:super-castle-game": {
+    "summary": "js13kGames 2023 Top 13 获奖作品，13 世纪中世纪城堡建造管理益智游戏（GPL-3.0）。",
+    "detail": "兼顾触摸交互与紧凑的资源布局策略挑战。"
+  },
+  "resource:robin-of-thirteensley": {
+    "summary": "js13kGames 2023 Top 13 获奖作品，复古卡带风 Canvas 2D + WebGL 滤镜冒险游戏（ISC）。",
+    "detail": "凭借细腻的复古视觉滤镜与流畅探索体验在微型赛事中脱颖而出。"
+  },
+  "resource:erase-the-secret": {
+    "summary": "GitHub Game Off 2024 荣誉提名作品，主打瞬移冲刺的特工动作游戏（MIT）。",
+    "detail": "以高速位移潜行与紧凑关卡节奏为核心玩法。"
+  },
+  "resource:polygone-trust-not-found": {
+    "summary": "js13kGames 2020 官方参赛作品，在 13KB 内探索信任与网络谜题（GPL-3.0）。",
+    "detail": "由 @Ryuno-Ki 创作，呈现轻量级概念解谜与简洁交互设计。"
+  },
+  "resource:hauberk": {
+    "summary": "使用 Dart 编写的浏览器 ASCII 风格 Roguelike 地牢探索游戏（MIT）。",
+    "detail": "拥有精致的程序化地牢生成算法、流畅照明渲染与深度装备系统。"
+  },
+  "resource:space-shooter-c": {
+    "summary": "仅用平台原生库与 WebGL/OpenGL、以 C11 编写的跨平台俯视角太空射击游戏（MIT）。",
+    "detail": "零臃肿引擎依赖，直接编译至桌面与 Web，兼具游玩与底层教学价值。"
+  },
+  "resource:tuxemon": {
+    "summary": "开源 2D 怪物对战 RPG，内置 393 种怪物、274 种技能与 Tiled 地图（GPL-3.0）。",
+    "detail": "支持剧情冒险、回合制属性克制战斗与高度可扩展的模组数据管线。"
+  },
+  "resource:2048-android": {
+    "summary": "广受欢迎的离线开源 Android 版 2048 数字合成益智游戏（MIT）。",
+    "detail": "无广告、轻量流畅，提供简洁的移动端触控与撤回体验。"
+  },
+  "resource:openciv3": {
+    "summary": "基于 C# 与 Godot 开发的开源回合制文明策略游戏（MIT）。",
+    "detail": "致力于在现代跨平台引擎上还原经典 4X 帝国发展、外交与战争体验。"
+  },
+  "resource:lambdahack": {
+    "summary": "使用 Haskell 编写的战术 ASCII Roguelike 地牢游戏，支持桌面与 Web（BSD-3-Clause）。",
+    "detail": "强调小队战术指挥、纯函数式架构与高度可复用的游戏规则引擎。"
+  },
+  "resource:projectporcupine": {
+    "summary": "使用 C# 与 Lua 打造的开源 2D 空间站基地建造模拟游戏（GPL-3.0）。",
+    "detail": "支持舱室建设、氧气/电力管理、宇航员任务调度与脚本化内容扩展。"
+  },
+  "resource:witchblast": {
+    "summary": "快节奏 2D Roguelite 地牢射击游戏，包含程序化房间与法术组合（GPL-3.0）。",
+    "detail": "融合走位弹幕闪避、随机道具协同与多阶段 Boss 战斗。"
+  },
+  "resource:smc": {
+    "summary": "经典开源 2D OpenGL 平台跳跃游戏，含丰富关卡、道具与内置编辑器（GPL-3.0）。",
+    "detail": "《Secret Maryo Chronicles》社区版，保留经典的横版动作手感。"
+  },
+  "resource:retrohaunt": {
+    "summary": "js13kGames 2019 综合第三名作品，时间循环题材侦探解谜冒险（MIT）。",
+    "detail": "由 Dennis Bengs 制作，在 13KB 内打造出富有悬疑感的叙事与机制。"
+  },
+  "resource:dwarfs-there-and-back-again": {
+    "summary": "js13kGames 2019 第八名获奖作品，精巧的浏览器冒险策略游戏（MIT）。",
+    "detail": "由 @mvasilkov 创作，融合矮人寻宝与轻策略规划。"
+  },
+  "resource:nano-wirebot": {
+    "summary": "js13kGames 2019 第九名获奖作品，紧凑的浏览器解谜动作游戏（ISC）。",
+    "detail": "在微型体积下实现灵敏操作与巧妙关卡推进。"
+  },
+  "resource:packabunchas": {
+    "summary": "js13kGames 2021 综合第六名作品，画风可爱的太空装箱空间解谜游戏（MIT）。",
+    "detail": "由 Mattia Fortunati 创作，考验几何拼接与空间利用率规划。"
+  },
+  "resource:black-hole-square": {
+    "summary": "js13kGames 2021 综合第九名作品，支持触控的 PWA 太空益智游戏（MIT）。",
+    "detail": "围绕引力与方块移动设计简洁烧脑的关卡挑战。"
+  },
+  "resource:shuttledeck": {
+    "summary": "js13kGames 2021 综合第十一名作品，太空题材浏览器卡牌构筑游戏（MIT）。",
+    "detail": "在极小体积中实现完整的回合制出牌策略与资源权衡。"
+  },
+  "resource:first-contact": {
+    "summary": "js13kGames 2021 综合第十二名作品，太空叙事浏览器游戏（GPL-3.0）。",
+    "detail": "通过文字与视觉交互呈现与未知文明首次接触的悬疑氛围。"
+  },
+  "resource:openskyscraper": {
+    "summary": "使用 C++ 编写的开源摩天大楼建造与垂直模拟经营游戏（GPL-2.0）。",
+    "detail": "支持楼层功能规划、电梯交通调度、租户需求与经济收支平衡。"
+  },
+  "resource:choch": {
+    "summary": "js13kGames 2020 季军作品，CRT 着色器风格的服务器潜行入侵游戏（WTFPL）。",
+    "detail": "凭借浓郁的复古终端视觉与紧张的潜行机制获得高度评价。"
+  },
+  "resource:stolen-sword": {
+    "summary": "js13kGames 2020 第五名作品，支持桌面与移动端的单指操作动作平台游戏（MIT）。",
+    "detail": "用极简交互承载精准的跳跃、攻击与节奏躲避。"
+  },
+  "resource:the-last-spartan": {
+    "summary": "js13kGames 2020 第六名作品，古斯巴达题材街机砍杀生存游戏（MIT）。",
+    "detail": "主打爽快近战反馈、波次防守与高分挑战。"
+  },
+  "resource:fourfold": {
+    "summary": "js13kGames 2020 第七名作品，配备程序化星空着色器与 ZzFX 音效的极简解谜平台（MIT）。",
+    "detail": "将视觉美感、空间逻辑与即时生成的声音反馈紧密结合。"
+  },
+  "resource:highway-404": {
+    "summary": "js13kGames 2020 第九名作品，以 HTTP 状态码为主题的间谍车高速竞速游戏（MIT）。",
+    "detail": "致敬 SpyHunter 经典街机玩法，融入幽默的互联网故障梗。"
+  },
+  "resource:minipunk": {
+    "summary": "js13kGames 2020 第十名作品，霓虹赛博朋克风 3D 体素动作游戏（MIT）。",
+    "detail": "由 Cody Ebberson 在 13KB 限制内构建流畅的 3D 城市场景与战斗。"
+  },
+  "resource:404kph": {
+    "summary": "js13kGames 2020 第十五名作品，基于 GLSL 着色器的 Trackmania 风格 3D 竞速游戏（MIT）。",
+    "detail": "以极少代码实现高速弯道漂移、视觉冲击与赛道计时挑战。"
+  },
+  "resource:connection-js13k": {
+    "summary": "js13kGames 2020 第十七名作品，含街机模式的图案匹配瓷砖解谜游戏（GPL-3.0）。",
+    "detail": "操作直觉化，节奏逐步升级，适合碎片时间游玩。"
+  },
+  "resource:sojuz-404": {
+    "summary": "js13kGames 2020 第十八名作品，复古太空题材点击解谜冒险游戏（Unlicense）。",
+    "detail": "通过精细的像素/矢量构图与环境叙事营造孤寂宇宙氛围。"
+  },
+  "resource:norman-the-necromancer": {
+    "summary": "js13kGames 2022 季军作品，基于 TypeScript 的死灵法术战术对战与 Boss 战游戏（Unlicense）。",
+    "detail": "支持召唤物协同、资源管理与多阶段强敌攻略。"
+  },
+  "resource:infernal-throne": {
+    "summary": "js13kGames 2022 第八名作品，打磨精致且支持手柄的迷你类银河恶魔城动作平台（MIT）。",
+    "detail": "在微型体积内实现能力解锁、地图回溯与紧凑 Boss 战斗。"
+  },
+  "resource:the-raising-fighting-spirits": {
+    "summary": "js13kGames 2022 第十二名作品，与死神交锋的策略卡牌对战游戏（ISC）。",
+    "detail": "结合暗黑童话气质与简洁而富有深度的回合制出牌博弈。"
+  },
+  "resource:merlin-vs-alfonso": {
+    "summary": "js13kGames 2023 亚军作品，等距视角国际象棋灵感中世纪解谜策略游戏（MIT）。",
+    "detail": "巧妙改编棋子走法与战场地形，带来烧脑的回合制战术谜题。"
+  },
+  "resource:tiny-yurts": {
+    "summary": "js13kGames 2023 第四名作品，受《迷你高速》启发的 SVG 路径规划策略游戏（MIT）。",
+    "detail": "使用清爽矢量画面描绘草原蒙古包间的交通网络调度。"
+  },
+  "resource:celestia": {
+    "summary": "实时 3D 宇宙太空模拟软件，支持在恒星、行星与星系间无缝穿梭（GPL-2.0）。",
+    "detail": "结合真实天体星表与高自由度镜头导航，兼顾天文探索与科普展示。"
+  },
+  "resource:open-golf": {
+    "summary": "使用 C 语言编写、内置烘焙光照贴图与清爽物理的跨平台 3D 迷你高尔夫游戏（MIT）。",
+    "detail": "代码精简依赖少，同时支持桌面与 Web 平台流畅击球。"
+  },
+  "resource:cockatrice": {
+    "summary": "跨平台开源虚拟桌面平台，用于在线游玩多人集换式卡牌游戏（GPL-2.0）。",
+    "detail": "提供牌库编辑、对局室管理、规则无关的自由桌面操作与回放功能。"
+  },
+  "resource:vpinball": {
+    "summary": "开源弹珠台模拟器与实时 3D 编辑器，支持桌面、机台、触控与 VR（GPL-3.0）。",
+    "detail": "拥有活跃的社区原创弹珠台生态与拟真物理引擎。"
+  },
+  "resource:keeperrl": {
+    "summary": "结合地下城建造、部下指挥与回合制地牢探索的原创 Roguelike RPG（GPL-2.0）。",
+    "detail": "既可扮演地下城领主经营巢穴，也可直接控制小队深入敌境突袭。"
+  },
+  "resource:techmino": {
+    "summary": "原创功能丰富的下落式方块益智游戏，支持自定义旋转系统与多种模式（LGPL-3.0）。",
+    "detail": "由 26F Studio 打造，提供精细手感调校、训练工具与竞技体验。"
+  },
+  "resource:beatoraja": {
+    "summary": "使用 Java 与 libGDX 构建的跨平台开源 BMS/bmson 音游（GPL-3.0）。",
+    "detail": "支持高刷新率、自定义皮肤、多键位模式与精准判定统计。"
+  },
+  "resource:kandria": {
+    "summary": "使用 Common Lisp 开发并已在 Steam 商业发行的原创末世 2D 动作 RPG（Zlib）。",
+    "detail": "具备流畅跑酷战斗、支线任务系统与完整开放的游戏源代码。"
+  },
+  "resource:pysolfc": {
+    "summary": "收录超过 1,000 种纸牌接龙与耐心游戏玩法的开源综合合集（GPL-3.0）。",
+    "detail": "跨平台支持自定义卡背、音效、撤销步数与详细对局统计。"
+  },
+  "resource:swarm-simulator": {
+    "summary": "以培育庞大虫群跨星际扩张为主题的原创浏览器增量策略游戏（GPL-3.0）。",
+    "detail": "拥有清晰的数值分层与长期升级目标，是经典网页放置代表作。"
+  },
+  "resource:massivedecks": {
+    "summary": "支持 PC、移动端与 Chromecast 浏览器游玩的开源在线喜剧派对卡牌游戏（AGPL-3.0）。",
+    "detail": "内置自定义卡组导入与多人房间同步，适合朋友聚会开黑。"
+  },
+  "resource:fofix": {
+    "summary": "支持吉他、贝斯、鼓组与主唱最多多人协作的开源音乐节奏游戏（GPL-2.0）。",
+    "detail": "可高度定制主题与难度，兼容广泛的社区自制曲谱格式。"
+  },
+  "resource:pooltool": {
+    "summary": "基于 Panda3D 与 Python 构建的物理向 3D 沙盒台球与斯诺克模拟游戏（Apache-2.0）。",
+    "detail": "强调刚体旋转、击球杆法与台呢摩擦的精细物理建模。"
+  },
+  "resource:ivan-roguelike": {
+    "summary": "以深度身体部位模拟、材质物理与黑色幽默闻名的图形化 Roguelike RPG（GPL-2.0）。",
+    "detail": "支持断肢替换、材质腐蚀与充满意外惊喜的涌现式冒险。"
+  },
+  "resource:citysim-threejs": {
+    "summary": "基于 Three.js 打造的浏览器 3D 等距城市建造游戏，含分区、道路与电力系统（MIT）。",
+    "detail": "直接打开网页即可体验交互式 3D 规划建造与实时模拟反馈。"
+  },
+  "resource:glider-pro": {
+    "summary": "John Calhoun 打造的经典横版纸飞机街机游戏，乘着出风口气流穿梭房间（GPL-2.0）。",
+    "detail": "原版 Mac 经典作品开源释出，包含丰富关卡机关与轻巧优雅的飞行物理。"
+  },
+  "resource:system-shock-shockmac": {
+    "summary": "1994 年开创性科幻沉浸式模拟名作《网络奇兵》PowerMac GPL 官方源码（GPL-3.0）。",
+    "detail": "包含完整的历史级引擎与关卡交互代码，具有重要游戏史研究价值。"
+  },
+  "resource:cendric": {
+    "summary": "融合法术构筑平台跳跃、分支 NPC 任务与背包系统的 2D RPG 平台游戏（MIT）。",
+    "detail": "使用 C++ 与 SFML 开发，兼顾动作探索与角色成长深度。"
+  },
+  "resource:wisdom-madness-crowds": {
+    "summary": "Nicky Case 创作的交互式浏览器游戏与网络科学模拟，探索传播、从众与群体智慧（CC0-1.0）。",
+    "detail": "将复杂社会网络理论转化为直观可玩的节点实验与叙事体验。"
+  },
+  "resource:dungeon-rush": {
+    "summary": "使用 C 与 SDL2 编写的贪吃蛇灵感快节奏地牢街机游戏，支持本地多人（GPL-3.0）。",
+    "detail": "将经典贪吃蛇队列机制与地牢打怪、道具收集和 Boss 战巧妙融合。"
+  },
+  "resource:tetraforce": {
+    "summary": "使用 Godot 与 GDScript 构建的 2D 多人动作冒险 RPG（MIT）。",
+    "detail": "支持地牢探索、联机合作与清爽像素风冒险体验。"
+  },
+  "resource:koi-farm": {
+    "summary": "使用 JavaScript 打造的舒缓程序化锦鲤繁育与池塘模拟游戏（Apache-2.0）。",
+    "detail": "通过遗传杂交培育独特花纹锦鲤，配合有机游动动画带来治愈体验。"
+  },
+  "resource:2d-platformer-hunter": {
+    "summary": "使用 C++ 编写的 2D 探索与战斗平台跳跃游戏，操作响应灵敏（MIT）。",
+    "detail": "致敬经典动作平台游戏，具备流畅的跳跃、冲刺与敌人交互手感。"
+  },
+  "resource:godot-2d-space-game": {
+    "summary": "GDQuest 基于 Godot 开发的完整 2D 太空探索、采矿与飞船升级游戏（MIT）。",
+    "detail": "包含程序化星区、飞船物理与清晰模块化的 GDScript 架构。"
+  },
+  "resource:brainout": {
+    "summary": "已在 Steam 上线的免费 2D 多人军事射击游戏，支持武器配置与可破坏场景（MIT）。",
+    "detail": "开放客户端与服务端核心源码，涵盖联机同步、地图与战斗系统。"
+  },
+  "resource:destination-sol": {
+    "summary": "基于 Java 与 libGDX 的快节奏 2D 街机太空射击与行星探索游戏（Apache-2.0）。",
+    "detail": "支持无接缝星球着陆、飞船装配升级与派系空战。"
+  },
+  "resource:liberation-circuit": {
+    "summary": "Linley Henzell 打造的即时战略与编程游戏，玩家设计战斗单位并编写行为脚本（GPL-3.0）。",
+    "detail": "内置精巧的虚拟处理器与图形化编辑器，将硬核编程融入舰队对抗。"
+  },
+  "resource:lexica": {
+    "summary": "上架 F-Droid 与 Google Play 的开源 Android 单词拼图解谜游戏（GPL-3.0）。",
+    "detail": "支持多语言词库、离线游玩与清爽可定制的界面。"
+  },
+  "resource:ballistica-bombsquad": {
+    "summary": "驱动跨平台热门聚会游戏《BombSquad》的 C++ 与 Python 物理乱斗框架与游戏源码（MIT）。",
+    "detail": "提供高辨识度的布娃娃物理爆破玩法、本地/网络联机与模组支持。"
+  },
+  "resource:aleph-one-marathon": {
+    "summary": "Bungie 经典科幻 FPS《Marathon》三部曲的官方开源延续引擎与发行版（GPL-3.0）。",
+    "detail": "支持高分辨率渲染、宽屏适配、联机对战与大量社区原创战役。"
+  },
+  "resource:mars-ridiculous-shooter": {
+    "summary": "拥有绚丽粒子特效与引力异常机制的快节奏 2D 物理太空射击游戏（GPL-3.0）。",
+    "detail": "支持多种飞船、武器模式与本地多人激战。"
+  },
+  "resource:andors-trail": {
+    "summary": "面向 Android 的任务驱动单人奇幻 Roguelike 地牢探索 RPG（GPL-2.0）。",
+    "detail": "拥有庞大的手工地图、分支任务线与耐玩的回合制战斗系统。"
+  },
+  "resource:skin-deep": {
+    "summary": "Blendo Games 发售于 Steam 的第一人称沉浸式模拟潜行游戏开源仓库（GPL-3.0）。",
+    "detail": "以系统化潜行、零重力飞船救援与幽默细节著称。"
+  },
+  "resource:principia": {
+    "summary": "融合电子电路、机械传动、机器人编程与解谜的 2D 物理沙盒建造游戏（BSD-3-Clause）。",
+    "detail": "支持高度自由的机关设计与社区关卡分享。"
+  },
+  "resource:lix": {
+    "summary": "受《旅鼠》启发的多人益智游戏，内置 700 余个单人关卡与关卡编辑器（CC0-1.0）。",
+    "detail": "代码与核心资源以公有领域释出，支持联机对抗与高自定义操作。"
+  },
+  "resource:cataclysm-original": {
+    "summary": "Whales 创作的原版末世生存 Roguelike《Cataclysm》，是 CDDA 与众多分支的源头（CC-BY-SA-3.0）。",
+    "detail": "奠定了自由建造、深度生存系统与新英格兰末日世界观。"
+  },
+  "resource:bastet": {
+    "summary": "用 C++ 编写的“恶意”下落方块游戏，会通过算法专门挑选最不利于你的方块（GPL-3.0）。",
+    "detail": "将经典规则与对抗性评估函数结合，带来极具挑战性的益智体验。"
+  },
+  "resource:open-hexagon": {
+    "summary": "上架 Steam 且支持 Lua 脚本自定义关卡的高速街机反应躲避游戏（AFL-3.0）。",
+    "detail": "围绕几何脉冲躲避与动感电子乐打造极致肾上腺素节奏。"
+  },
+  "resource:wagic": {
+    "summary": "跨平台 C++ 可定制集换式卡牌游戏与 AI 对手，支持 Android、iOS、PSP 与桌面（GPL-3.0）。",
+    "detail": "拥有庞大的卡牌规则脚本引擎与活跃的社区自制扩展包。"
+  },
+  "resource:remixed-dungeon": {
+    "summary": "基于《Pixel Dungeon》扩充的开源 Roguelike RPG，新增英雄职业与多层迷宫（GPL-3.0）。",
+    "detail": "支持丰富模组、多语言本地化与移动端友好触控。"
+  },
+  "resource:betterspades": {
+    "summary": "兼容 Ace of Spades 0.75 服务器的净室开源体素 FPS 客户端（GPL-3.0）。",
+    "detail": "使用 C 语言打造轻量化体素地形破坏与团队夺旗射击体验。"
+  },
+  "resource:alien-invasion-html5": {
+    "summary": "支持桌面与移动端触控的经典 HTML5 Canvas 纵版太空射击游戏（MIT）。",
+    "detail": "结构精炼、开箱即玩，非常适合作为 2D 网页射击参考。"
+  },
+  "resource:open-flood": {
+    "summary": "无广告的清爽开源 Android 色彩填充益智游戏，支持自定义棋盘大小与配色（MIT）。",
+    "detail": "规则直观、节奏轻松，提供多难度步数挑战与色盲友好主题。"
   }
 }

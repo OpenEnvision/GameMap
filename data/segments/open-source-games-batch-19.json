@@ -1,0 +1,1083 @@
+[
+  {
+    "id": "ncase-trust",
+    "name": "The Evolution of Trust",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Award-winning interactive game theory experience exploring cooperation, betrayal, and trust through playable iterated Prisoner's Dilemma rounds.",
+    "detail": "Created by Nicky Case with PixiJS and Howler.js, The Evolution of Trust blends narrative pacing, AI tournament simulations, and sandbox controls in a public-domain browser game.",
+    "url": "https://github.com/ncase/trust",
+    "tags": [
+      "game-theory",
+      "narrative",
+      "simulation",
+      "browser",
+      "javascript",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ncase/trust"
+      }
+    }
+  },
+  {
+    "id": "open-duelyst",
+    "name": "Duelyst (Open Source)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-sourced tactical digital collectible card game combining grid-based turn-based squad combat with deep deckbuilding.",
+    "detail": "Originally developed by Counterplay Games and released into the public domain under CC0-1.0, Duelyst includes full client/server code, handcrafted pixel-art sprites, and competitive tactical gameplay.",
+    "url": "https://github.com/open-duelyst/duelyst",
+    "tags": [
+      "ccg",
+      "tactics",
+      "turn-based",
+      "strategy",
+      "javascript",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/open-duelyst/duelyst"
+      }
+    }
+  },
+  {
+    "id": "funkin",
+    "name": "Friday Night Funkin'",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Breakout original rhythm game originating from Ludum Dare 47 featuring expressive hand-drawn animation, weekly musical battles, and deep modding.",
+    "detail": "Built with HaxeFlixel by The Funkin' Crew, the game supports cross-platform play across Web, desktop, and mobile with a huge community custom-song and mod ecosystem (code Apache-2.0; assets separate).",
+    "url": "https://github.com/FunkinCrew/Funkin",
+    "tags": [
+      "rhythm",
+      "music",
+      "haxe",
+      "haxeflixel",
+      "moddable",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/FunkinCrew/Funkin"
+      }
+    }
+  },
+  {
+    "id": "amnesia-amfp",
+    "name": "Amnesia: A Machine for Pigs",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Atmospheric first-person horror adventure open-sourced by Frictional Games alongside its sibling Amnesia codebase.",
+    "detail": "Built on the HPL2 engine with CMake support for Linux, macOS, and Windows, the official repository releases the full game source code under GPL-3.0 (commercial assets required).",
+    "url": "https://github.com/FrictionalGames/AmnesiaAMachineForPigs",
+    "tags": [
+      "horror",
+      "adventure",
+      "first-person",
+      "3d",
+      "cpp",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/FrictionalGames/AmnesiaAMachineForPigs"
+      }
+    }
+  },
+  {
+    "id": "ncase-wbwwb",
+    "name": "We Become What We Behold",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Short satirical browser game about news cycles, viral outrage, and social feedback loops captured through a live camera lens.",
+    "detail": "Created by Nicky Case with PixiJS and Howler.js, both code and original art are released to the public domain under CC0-1.0 for remixing and classroom or indie study.",
+    "url": "https://github.com/ncase/wbwwb",
+    "tags": [
+      "satire",
+      "narrative",
+      "browser",
+      "javascript",
+      "pixijs",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ncase/wbwwb"
+      }
+    }
+  },
+  {
+    "id": "ncase-polygons",
+    "name": "Parable of the Polygons",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Interactive playable exploration of how small individual biases can produce large-scale emergent segregation patterns.",
+    "detail": "Co-created by Vi Hart and Nicky Case, this browser simulation combines tactile drag-and-drop gameplay with live demographic graphs under CC0-1.0.",
+    "url": "https://github.com/ncase/polygons",
+    "tags": [
+      "simulation",
+      "interactive",
+      "browser",
+      "javascript",
+      "puzzle",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ncase/polygons"
+      }
+    }
+  },
+  {
+    "id": "tanks-of-freedom",
+    "name": "Tanks of Freedom",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Indie isometric pixel-art turn-based strategy game featuring handcrafted 32-color sprites, campaign maps, and a built-in map editor.",
+    "detail": "Built with Godot 2.1 by P1X, Tanks of Freedom delivers cross-platform tactical skirmishes, controller support, and MIT-licensed code and graphics (audio under CC-BY-SA 4.0).",
+    "url": "https://github.com/w84death/Tanks-of-Freedom",
+    "tags": [
+      "turn-based",
+      "strategy",
+      "isometric",
+      "pixel-art",
+      "godot",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/w84death/Tanks-of-Freedom"
+      }
+    }
+  },
+  {
+    "id": "ncase-nothing-to-hide",
+    "name": "Nothing To Hide",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Public-domain stealth prototype and narrative game exploring surveillance where players manipulate line-of-sight cameras to progress.",
+    "detail": "Released by Nicky Case under CC0-1.0, the repository preserves the full playable browser prototype, level design assets, and source code.",
+    "url": "https://github.com/ncase/nothing-to-hide",
+    "tags": [
+      "stealth",
+      "puzzle",
+      "browser",
+      "javascript",
+      "prototype",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ncase/nothing-to-hide"
+      }
+    }
+  },
+  {
+    "id": "unitystation",
+    "name": "Unitystation",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Community-driven standalone multiplayer sci-fi station roleplay game rebuilding classic Space Station 13 gameplay in Unity.",
+    "detail": "Cross-platform and open source under AGPL-3.0, Unitystation eliminates BYOND requirements while supporting networked roles, station disasters, and community servers.",
+    "url": "https://github.com/unitystation/unitystation",
+    "tags": [
+      "multiplayer",
+      "roleplay",
+      "sci-fi",
+      "unity",
+      "csharp",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/unitystation/unitystation"
+      }
+    }
+  },
+  {
+    "id": "starship-olympics",
+    "name": "Starship Olympics",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Fast-paced 1–4 player local party game where starships compete across 20+ top-down arena minigames with one-button controls.",
+    "detail": "Developed in Godot 4 by notapixelstudio, Starship Olympics includes versus, co-op, and solo modes with MIT-licensed source code (assets under CC-BY-NC-SA).",
+    "url": "https://github.com/notapixelstudio/starship-olympics",
+    "tags": [
+      "party",
+      "local-multiplayer",
+      "arcade",
+      "space",
+      "godot",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/notapixelstudio/starship-olympics"
+      }
+    }
+  },
+  {
+    "id": "baystation12",
+    "name": "Baystation 12",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Long-running heavy-roleplay sci-fi spaceship simulation branch featuring deep medical, engineering, and atmospheric systems.",
+    "detail": "Actively maintained on GitHub under AGPL-3.0, Baystation 12 runs complex emergent multiplayer stories aboard a massive research vessel.",
+    "url": "https://github.com/Baystation12/Baystation12",
+    "tags": [
+      "roleplay",
+      "sci-fi",
+      "multiplayer",
+      "simulation",
+      "dreammaker",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Baystation12/Baystation12"
+      }
+    }
+  },
+  {
+    "id": "goonstation",
+    "name": "Goonstation",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Comedy-forward multiplayer space station sandbox known for elaborate chemistry, arcade secrets, and chaotic emergent gameplay.",
+    "detail": "One of the oldest and most distinctive community branches of Space Station 13, published on GitHub under CC-BY-NC-SA with rich scripting and custom mechanics.",
+    "url": "https://github.com/goonstation/goonstation",
+    "tags": [
+      "multiplayer",
+      "sandbox",
+      "sci-fi",
+      "roleplay",
+      "dreammaker",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/goonstation/goonstation"
+      }
+    }
+  },
+  {
+    "id": "koil",
+    "name": "Koil",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Online multiplayer browser shooter rendered via pure software raycasting on HTML5 2D Canvas without hardware acceleration.",
+    "detail": "Created by Tsoding using C3, TypeScript, and Node.js, Koil experiments with classic pseudo-3D rendering performance and custom multiplayer networking under the MIT license.",
+    "url": "https://github.com/tsoding/koil",
+    "tags": [
+      "raycasting",
+      "multiplayer",
+      "browser",
+      "typescript",
+      "c3",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/tsoding/koil"
+      }
+    }
+  },
+  {
+    "id": "synergism",
+    "name": "Synergism",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Deep, multi-layered incremental and idle game featuring compounding prestige systems, challenges, and mathematical progression.",
+    "detail": "Maintained as an open-source TypeScript web game under the MIT license, Synergism has earned a dedicated community for its intricate late-game mechanics.",
+    "url": "https://github.com/Pseudo-Corp/SynergismOfficial",
+    "tags": [
+      "incremental",
+      "idle",
+      "browser",
+      "typescript",
+      "strategy",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Pseudo-Corp/SynergismOfficial"
+      }
+    }
+  },
+  {
+    "id": "blinry-gish",
+    "name": "Gish (Open Source)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Award-winning physics platformer starring a squishy ball of tar, originally created by Cryptic Sea and Edmund McMillen.",
+    "detail": "Released under GPL-2.0 with community-friendly packaging and included starter assets, Gish pioneered soft-body 2D platforming puzzles and momentum combat.",
+    "url": "https://github.com/blinry/gish",
+    "tags": [
+      "physics",
+      "platformer",
+      "indie",
+      "c",
+      "classic",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/blinry/gish"
+      }
+    }
+  },
+  {
+    "id": "rota",
+    "name": "ROTA: Bend Gravity",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Gravity-bending block puzzle platformer released across Steam, itch.io, Flatpak, Android, and Web.",
+    "detail": "Built with Godot 3.6 by HarmonyHoney, ROTA places its core game code and art in the public domain under The Unlicense (excluding third-party addons).",
+    "url": "https://github.com/HarmonyHoney/ROTA",
+    "tags": [
+      "puzzle",
+      "platformer",
+      "gravity",
+      "godot",
+      "cross-platform",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/HarmonyHoney/ROTA"
+      }
+    }
+  },
+  {
+    "id": "coming-out-simulator-2014",
+    "name": "Coming Out Simulator 2014",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Semi-autobiographical narrative conversation game where every dialogue choice is remembered and reshapes the story.",
+    "detail": "Created by Nicky Case and dedicated to the public domain under Unlicense/CC0, featuring branching dialogue trees and CC0 sound effects.",
+    "url": "https://github.com/ncase/coming-out-simulator-2014",
+    "tags": [
+      "narrative",
+      "visual-novel",
+      "browser",
+      "javascript",
+      "indie",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ncase/coming-out-simulator-2014"
+      }
+    }
+  },
+  {
+    "id": "worlds-upon-the-wind",
+    "name": "Worlds Upon The Wind",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Commercial peaceful roguelite deckbuilder featuring classical Japanese art, released into the public domain under CC0-1.0.",
+    "detail": "Built in Godot 4 with a C++ GDExtension for map generation, the repo includes full GDScript code, SVG/PSD art sources, and Steam build scripts (audio excluded due to third-party licenses).",
+    "url": "https://github.com/max99x/wutw-public",
+    "tags": [
+      "roguelite",
+      "deckbuilder",
+      "card-game",
+      "godot",
+      "cpp",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/max99x/wutw-public"
+      }
+    }
+  },
+  {
+    "id": "gameplay-football",
+    "name": "Gameplay Football",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Original 3D association football (soccer) simulation game written in C++ with realistic ball physics and team AI.",
+    "detail": "Dedicated to the public domain under The Unlicense, Gameplay Football features customizable formations, fluid player animation blending, and local multiplayer matches.",
+    "url": "https://github.com/BazkieBumpercar/GameplayFootball",
+    "tags": [
+      "sports",
+      "soccer",
+      "simulation",
+      "3d",
+      "cpp",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/BazkieBumpercar/GameplayFootball"
+      }
+    }
+  },
+  {
+    "id": "rhythia",
+    "name": "Rhythia",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source aim-based 3D rhythm game built in Godot 4 and C# where players track notes across a 3x3 grid.",
+    "detail": "The active rewrite of Sound Space Plus, Rhythia features customizable beatmaps, high-precision input tracking, and cross-platform desktop support under AGPL-3.0.",
+    "url": "https://github.com/Rhythia/Client",
+    "tags": [
+      "rhythm",
+      "aim",
+      "3d",
+      "godot",
+      "csharp",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Rhythia/Client"
+      }
+    }
+  },
+  {
+    "id": "abuse-1996",
+    "name": "Abuse (1996 SDL2 Port)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Classic 1996 side-scrolling run-and-gun action game by Crack dot Com with mouse-aimed shooting, ported to SDL2 and OpenGL.",
+    "detail": "Originally released under GPL-2.0 for source code, this modern SDL2 port adds custom resolutions, vsync, controller support, and asset extraction tooling.",
+    "url": "https://github.com/antrad/Abuse_1996",
+    "tags": [
+      "run-and-gun",
+      "action",
+      "platformer",
+      "classic",
+      "sdl2",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/antrad/Abuse_1996"
+      }
+    }
+  },
+  {
+    "id": "0hn0",
+    "name": "0h n0",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Clean, minimalist browser logic puzzle game by Q42 where numbered blue dots must see exact lines of matching tiles.",
+    "detail": "Companion title to 0h h1, built in vanilla JavaScript and HTML5 as a crisp mobile-friendly logic puzzle with clean procedural board generation.",
+    "url": "https://github.com/Q42/0hn0",
+    "tags": [
+      "puzzle",
+      "logic",
+      "browser",
+      "javascript",
+      "minimalist",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Q42/0hn0"
+      }
+    }
+  },
+  {
+    "id": "minilens",
+    "name": "Minilens",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Charming puzzle platformer starring a cleaning robot restoring post-apocalyptic Earth by destroying radioactive barrels and collecting flora.",
+    "detail": "Created in Godot Engine by KOBUGE Games under GPL-3.0, Minilens turns a simple non-jumping movement constraint into clever environmental puzzles.",
+    "url": "https://github.com/KOBUGE-Games/minilens",
+    "tags": [
+      "puzzle",
+      "platformer",
+      "godot",
+      "sci-fi",
+      "indie",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/KOBUGE-Games/minilens"
+      }
+    }
+  }
+]
