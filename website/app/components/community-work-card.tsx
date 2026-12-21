@@ -33,11 +33,23 @@ export function useCommunityWorks() {
   }, [refresh]);
   return { works, error, refresh };
 }
+function safeHttpUrl(value: string | undefined): string | undefined {
+  if (!value) return undefined;
+  try {
+    const parsed = new URL(value);
+    return parsed.protocol === "https:" || parsed.protocol === "http:"
+      ? parsed.href
+      : undefined;
+  } catch {
+    return undefined;
+  }
+}
 export function CommunityWorkCard({ work }: { work: CommunityWork }) {
   const { t } = useSiteI18n(),
     community = useCommunity(),
     first = work.screenshots[0];
-  const gameLink = { url: work.url, kind: work.accessKind };
+  const safeUrl = safeHttpUrl(work.url) || "#";
+  const gameLink = { url: safeUrl, kind: work.accessKind };
   return (
     <GameCard
       contentKey={work.key}
@@ -47,7 +59,7 @@ export function CommunityWorkCard({ work }: { work: CommunityWork }) {
       engine={work.engine}
       demo={gameLink}
       gameLink={gameLink}
-      sourceUrl={work.sourceUrl || undefined}
+      sourceUrl={safeHttpUrl(work.sourceUrl)}
       media={
         first
           ? {

@@ -7,9 +7,10 @@ import { loadContent } from "./lib/content.mjs";
 import { root } from "./lib/documents.mjs";
 
 const help = `BlogrXiv-style zero-server Supabase Direct Mode SQL generator
-  npm run community:direct-sql -- [--admin-email EMAIL] [--with-games] [--out SQL_FILE]
+  npm run community:direct-sql -- [--upgrade-only] [--admin-email EMAIL] [--with-games] [--out SQL_FILE]
 
 Options:
+  --upgrade-only        Omit standalone community schema.sql (for instances already migrated with 0001..0031)
   --admin-email EMAIL   Include SQL granting moderator/admin role to this Supabase Auth email
   --with-games          Include SQL syncing all current Git catalog games into community.games
   --out SQL_FILE        Write the generated SQL to a file instead of stdout
@@ -38,12 +39,21 @@ export async function collectGitCatalogGames() {
 export async function renderDirectModeSQL({
   adminEmail = null,
   withGames = false,
+  upgradeOnly = false,
 } = {}) {
+  const parts = [];
+  if (!upgradeOnly) {
+    const schemaSQL = await readFile(
+      resolve(root, "supabase/direct-mode/schema.sql"),
+      "utf8",
+    );
+    parts.push(schemaSQL.trim());
+  }
   const baseSQL = await readFile(
     resolve(root, "supabase/direct-mode/enable-supabase-direct.sql"),
     "utf8",
   );
-  const parts = [baseSQL.trim()];
+  parts.push(baseSQL.trim());
   if (adminEmail) {
     assert.match(
       adminEmail,
@@ -53,14 +63,16 @@ export async function renderDirectModeSQL({
     const escaped = adminEmail.replaceAll("'", "''");
     parts.push(
       [
-        "-- Grant BlogrXiv-style admin app_metadata and catalog reviewer/admin membership.",
+        "-- Grant admin app_metadata (and catalog.memberships when installed).",
         "begin;",
         `update auth.users`,
         `set raw_app_meta_data = coalesce(raw_app_meta_data, '{}'::jsonb) || '{"role":"admin"}'::jsonb`,
         `where lower(email) = lower('${escaped}');`,
-        `insert into catalog.memberships (user_id, role)`,
-        `select id, 'admin' from auth.users where lower(email) = lower('${escaped}')`,
-        `on conflict (user_id) do update set role = 'admin';`,
+        `do $$ begin`,
+        `  if to_regclass('catalog.memberships') is not null then`,
+        `    execute $m$insert into catalog.memberships (user_id, role) select id, 'admin' from auth.users where lower(email) = lower('${escaped}') on conflict (user_id) do update set role = 'admin'$m$;`,
+        `  end if;`,
+        `end $$;`,
         "commit;",
       ].join("\n"),
     );
@@ -85,11 +97,16 @@ async function main() {
   if (args.includes("--help")) return console.log(help);
   let adminEmail = null;
   let withGames = false;
+  let upgradeOnly = false;
   let out = null;
   for (let i = 0; i < args.length; i++) {
     const arg = args[i];
     if (arg === "--with-games") {
       withGames = true;
+      continue;
+    }
+    if (arg === "--upgrade-only") {
+      upgradeOnly = true;
       continue;
     }
     if (arg === "--admin-email") {
@@ -104,7 +121,7 @@ async function main() {
     }
     throw new Error(help);
   }
-  const sql = await renderDirectModeSQL({ adminEmail, withGames });
+  const sql = await renderDirectModeSQL({ adminEmail, withGames, upgradeOnly });
   if (out) {
     const dest = resolve(out);
     await mkdir(dirname(dest), { recursive: true });

@@ -4,10 +4,10 @@
 
 这份目录收录 **376 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
-- [交互式 GameMap 网站——GitHub Pages](https://openenvision.github.io/GameMap/)
+- [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
 - [制作研究：接口、证据与生成服务边界](../production/overview.md)
-- [游戏案例：可玩版本与创作者来源](https://openenvision.github.io/GameMap/zh/examples/)
+- [游戏案例：可玩版本与创作者来源](https://openenvision.org/GameMap/zh/examples/)
 - [编程智能体：技能、引擎桥接与评估](../ecosystem/agents.md)
 - [测试资源库：游戏、AI 环境、资产、绑定与动作数据](testing-library.md)
 - [结构化 JSON](../../../data/resources.json)

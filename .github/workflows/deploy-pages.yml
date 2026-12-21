@@ -1,9 +1,11 @@
 name: Deploy GameMap to GitHub Pages
 
-# Deploys the static GameMap site with BlogrXiv-style zero-server Supabase Direct Community mode.
-# Optionally override public Repository Variables in GitHub Settings -> Secrets and variables -> Actions -> Variables:
+# Deploys the static GameMap site.
+# To enable zero-server Supabase Direct Community mode, set both Repository Variables in
+# GitHub Settings -> Secrets and variables -> Actions -> Variables:
 #   GAMEMAP_SUPABASE_URL
 #   GAMEMAP_SUPABASE_PUBLISHABLE_KEY
+# When unset (for example on forks), the workflow deploys a clean static build.
 
 on:
   push:
@@ -44,14 +46,19 @@ jobs:
         run: |
           node scripts/build/generate.mjs
           git diff --exit-code -- data/resources.json website/src/data/resources.json website/public docs
-      - name: Build static website with Supabase Direct Community mode
-        run: npm run build
+      - name: Validate source catalog, translations, and unit tests
+        run: npm run check
+      - name: Build static website
+        run: |
+          if [ -n "${VITE_SUPABASE_URL}" ] && [ -n "${VITE_SUPABASE_PUBLISHABLE_KEY}" ]; then
+            export VITE_GAMEMAP_COMMUNITY="1"
+            export VITE_GAMEMAP_COMMUNITY_MODE="supabase-direct"
+          fi
+          npm run build
         env:
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
-          VITE_GAMEMAP_COMMUNITY: "1"
-          VITE_GAMEMAP_COMMUNITY_MODE: "supabase-direct"
-          VITE_SUPABASE_URL: ${{ vars.GAMEMAP_SUPABASE_URL || 'https://ckewjnufjwgwbcuapxiw.supabase.co' }}
-          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.GAMEMAP_SUPABASE_PUBLISHABLE_KEY || 'sb_publishable_MhGapjdqxzzxgbWXyaUrRA_-x2CO2aC' }}
+          VITE_SUPABASE_URL: ${{ vars.GAMEMAP_SUPABASE_URL }}
+          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.GAMEMAP_SUPABASE_PUBLISHABLE_KEY }}
       - name: Validate built website
         run: npm run check:build
       - name: Upload GitHub Pages artifact

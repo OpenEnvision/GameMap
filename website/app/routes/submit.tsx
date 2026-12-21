@@ -39,9 +39,21 @@ const empty: Payload = {
   screenshots: [],
   rightsConfirmed: false,
 };
+function safeExternalUrl(value: string | undefined): string | null {
+  if (!value) return null;
+  try {
+    const parsed = new URL(value);
+    return parsed.protocol === "https:" || parsed.protocol === "http:"
+      ? parsed.href
+      : null;
+  } catch {
+    return null;
+  }
+}
+
 export default function Submit() {
   const community = useCommunity(),
-    { t } = useSiteI18n(),
+    { locale, t } = useSiteI18n(),
     request = community?.request,
     userId = community?.user?.id;
   const [payload, setPayload] = useState<Payload>({ ...empty }),
@@ -111,7 +123,11 @@ export default function Submit() {
               </p>
               <Link
                 className="button button-primary"
-                to="/account/?returnTo=/submit/"
+                to={
+                  locale === "zh"
+                    ? "/account/?returnTo=/zh/submit/"
+                    : "/account/?returnTo=/submit/"
+                }
               >
                 {t("Sign in or create an account")}
               </Link>
@@ -460,11 +476,11 @@ export default function Submit() {
                       <p>{t("Review note: {note}", { note: item.note })}</p>
                     )}
                     <div className="community-submission-actions">
-                      {item.published && (
+                      {item.published && safeExternalUrl(item.payload.url) && (
                         <a
-                          href={item.payload.url}
+                          href={safeExternalUrl(item.payload.url)!}
                           target="_blank"
-                          rel="noreferrer"
+                          rel="noopener noreferrer"
                         >
                           {item.payload.accessKind === "playable"
                             ? t("Play the game")

@@ -2962,5 +2962,7 @@
   "Synchronized playback": "同步播放",
   "Background music playback": "播放背景音乐",
   "Godot 4 · AudioStreamPlayer and aligned stems": "Godot 4 · AudioStreamPlayer 和已对齐的分轨",
-  "MIT engine · Check music rights separately": "引擎采用 MIT 许可 · 音乐授权须单独核对"
+  "MIT engine · Check music rights separately": "引擎采用 MIT 许可 · 音乐授权须单独核对",
+  "Loading resources…": "正在加载资源目录…",
+  "Resource index unavailable": "资源索引暂时不可用"
 }
