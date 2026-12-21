@@ -246,6 +246,9 @@
     "Official guide to project information, uploads, classification, publishing, and updates.": "官方指南，涵盖项目信息、上传、分类、发布和更新。",
     "Game storefront. Check each product's release status, supported systems, and acquisition requirements; this is not an embedded browser demo.": "游戏商店页面。请查看各产品的发布状态、支持系统和获取要求；这不是嵌入式浏览器演示。",
     "Complete source must be verified separately for each game; a Steam listing does not supply it.": "每款游戏的完整源码都必须单独核实；Steam 页面本身不提供源码。",
-    "Official publishing workflow covering partner setup, builds, store presence, and release review.": "官方发布工作流，涵盖合作伙伴配置、构建、商店展示与发布审核。"
+    "Official publishing workflow covering partner setup, builds, store presence, and release review.": "官方发布工作流，涵盖合作伙伴配置、构建、商店展示与发布审核。",
+    "Open-source game repository; check README for build instructions and separate asset licenses where noted.": "开源游戏仓库；请查阅 README 获取构建说明，并在有说明时留意独立资产许可。",
+    "No separate official tutorial link recorded; refer to the repository README.": "未单独收录官方教程链接；请参阅仓库 README。",
+    "No hosted playable demo link recorded; build or run from the source repository.": "未单独收录在线可玩演示链接；请从源码仓库构建或运行。"
   }
 }

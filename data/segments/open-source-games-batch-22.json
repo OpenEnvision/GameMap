@@ -1,0 +1,1365 @@
+[
+  {
+    "id": "helium-rain",
+    "name": "Helium Rain",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Single-player space opera, trading, station-building, and Newtonian combat simulator released on Steam.",
+    "detail": "Built in Unreal Engine 4 by Gwennael Arbona (Deimos Games), Helium Rain pairs a dynamic galactic economy with realistic orbital flight and fleet battles; source code is BSD-3-Clause (assets proprietary).",
+    "url": "https://github.com/strangergwenn/HeliumRain",
+    "tags": [
+      "space-sim",
+      "trading",
+      "combat",
+      "ue4",
+      "steam",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/strangergwenn/HeliumRain"
+      }
+    }
+  },
+  {
+    "id": "scp-containment-breach",
+    "name": "SCP - Containment Breach",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "First-person survival horror game set inside a compromised subterranean containment facility based on the SCP Foundation wiki.",
+    "detail": "Created in Blitz3D by Regalis11, the game pioneered procedural facility generation, blink-meter tension mechanics, and an active modding community under CC-BY-SA-3.0.",
+    "url": "https://github.com/Regalis11/scpcb",
+    "tags": [
+      "horror",
+      "survival",
+      "procedural",
+      "blitz3d",
+      "first-person",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Regalis11/scpcb"
+      }
+    }
+  },
+  {
+    "id": "legend-of-lua",
+    "name": "Legend of Lua",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source LÖVE2D action-adventure game with browser playability via love.js.",
+    "detail": "Developed by challacade in Lua using the LÖVE2D framework, Legend of Lua provides a complete, readable action-adventure codebase with cross-platform desktop and web builds.",
+    "url": "https://github.com/challacade/legend-of-lua",
+    "tags": [
+      "action-adventure",
+      "love2d",
+      "lua",
+      "web",
+      "2d",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/challacade/legend-of-lua"
+      }
+    }
+  },
+  {
+    "id": "emergence",
+    "name": "Emergence",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Organic factory-building strategy game written in Rust and Bevy about adapting to a shifting alien ecosystem.",
+    "detail": "Created by Leafwing Studios, Emergence simulates living ecosystems, resource chains, and environmental adaptation on hexagonal tiles with dual MIT/Apache-2.0 licensing.",
+    "url": "https://github.com/Leafwing-Studios/Emergence",
+    "tags": [
+      "strategy",
+      "factory-builder",
+      "rust",
+      "bevy",
+      "simulation",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Leafwing-Studios/Emergence"
+      }
+    }
+  },
+  {
+    "id": "dynadungeons",
+    "name": "DynaDungeons",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Multiplayer top-down arena action game built with Godot Engine featuring destructible dungeons and bombs.",
+    "detail": "Maintained by Rémi Verschelde (Akien), DynaDungeons showcases Godot's 2D tilemaps, animations, and local multiplayer gameplay with full GPL-3.0 source and open assets.",
+    "url": "https://github.com/akien-mga/dynadungeons",
+    "tags": [
+      "action",
+      "arcade",
+      "multiplayer",
+      "godot",
+      "gdscript",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/akien-mga/dynadungeons"
+      }
+    }
+  },
+  {
+    "id": "towns",
+    "name": "Towns",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Classic indie city-builder and dungeon-crawling RPG originally released on Steam.",
+    "detail": "Towns blends town management with underground adventuring and hero provisioning; its source code is available under GPL-3.0 (original game assets remain proprietary).",
+    "url": "https://github.com/supermalparit/Towns",
+    "tags": [
+      "city-builder",
+      "rpg",
+      "colony-sim",
+      "steam",
+      "indie",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/supermalparit/Towns"
+      }
+    }
+  },
+  {
+    "id": "tribal-trouble",
+    "name": "Tribal Trouble",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "3D real-time strategy game pitting Vikings against island tribes, originally released by Oddlabs in 2004.",
+    "detail": "Open-sourced by Oddlabs in 2014 under GPL-2.0, Tribal Trouble is a complete Java 3D RTS featuring procedural island maps, single-player campaigns, and multiplayer skirmishes.",
+    "url": "https://github.com/sunenielsen/tribaltrouble",
+    "tags": [
+      "rts",
+      "strategy",
+      "3d",
+      "java",
+      "classic",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/sunenielsen/tribaltrouble"
+      }
+    }
+  },
+  {
+    "id": "hotfix",
+    "name": "Hotfix",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "GitHub Game Off 2012 winning action game built in Unity3D and C#.",
+    "detail": "Created by sdrdis for the inaugural GitHub Game Off competition, Hotfix is a fast-paced 3D action game available in full source under the MIT license.",
+    "url": "https://github.com/sdrdis/hotfix",
+    "tags": [
+      "action",
+      "unity",
+      "csharp",
+      "game-off-winner",
+      "3d",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/sdrdis/hotfix"
+      }
+    }
+  },
+  {
+    "id": "dolphin-island-2",
+    "name": "Dolphin Island 2",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Retro pixel-art 2D platformer created in Godot Engine by Jan Marcano and James T.",
+    "detail": "Built with Godot 2.1, Dolphin Island 2 delivers classic side-scrolling platforming levels, custom pixel art, and complete MIT-licensed game source code.",
+    "url": "https://github.com/janmarcano/Dolphin-Island-2",
+    "tags": [
+      "platformer",
+      "pixel-art",
+      "godot",
+      "indie",
+      "2d",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/janmarcano/Dolphin-Island-2"
+      }
+    }
+  },
+  {
+    "id": "astral-shipwright",
+    "name": "Astral Shipwright",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Spacecraft design, assembly, and orbital flight simulation game released on Steam.",
+    "detail": "Built in Unreal Engine 5 by Gwennael Arbona (Deimos Games), Astral Shipwright focuses on modular shipbuilding and physical flight mechanics; source code is BSD-3-Clause (assets proprietary).",
+    "url": "https://github.com/strangergwenn/AstralShipwright",
+    "tags": [
+      "space-sim",
+      "shipbuilding",
+      "ue5",
+      "steam",
+      "simulation",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/strangergwenn/AstralShipwright"
+      }
+    }
+  },
+  {
+    "id": "frozen-bubble",
+    "name": "Frozen Bubble",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Classic Linux arcade bubble-shooter puzzle game featuring animated penguins and multiplayer modes.",
+    "detail": "One of the most recognizable open-source desktop games of the 2000s, Frozen Bubble supports solo puzzle packs, two-player local battles, and networked multiplayer under GPL-2.0.",
+    "url": "https://github.com/kthakore/frozen-bubble",
+    "tags": [
+      "arcade",
+      "puzzle",
+      "multiplayer",
+      "classic",
+      "linux",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/kthakore/frozen-bubble"
+      }
+    }
+  },
+  {
+    "id": "bintris",
+    "name": "Bintris",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Fast-paced falling-block binary math puzzle game written in Go with OpenGL and OpenAL.",
+    "detail": "Developed by Lallassu for Linux and Android, Bintris fuses falling-block reflexes with binary arithmetic scoring in a compact GPL-3.0 Go codebase.",
+    "url": "https://github.com/Lallassu/bintris",
+    "tags": [
+      "puzzle",
+      "arcade",
+      "go",
+      "opengl",
+      "android",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Lallassu/bintris"
+      }
+    }
+  },
+  {
+    "id": "madness-interactive-reloaded",
+    "name": "Madness Interactive Reloaded",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Highly moddable 2D physics-driven action shooter written in C#.",
+    "detail": "Built by Studio Minus with extensible JSON/C# modding support, Madness Interactive Reloaded combines ragdoll combat, custom weapons, and full GPL-3.0 source (assets CC BY 3.0).",
+    "url": "https://github.com/studio-minus/madness-interactive-reloaded",
+    "tags": [
+      "shooter",
+      "action",
+      "moddable",
+      "csharp",
+      "2d",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/studio-minus/madness-interactive-reloaded"
+      }
+    }
+  },
+  {
+    "id": "1255-burgomaster",
+    "name": "1255 Burgomaster",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Medieval idle city-builder and resource-management browser game.",
+    "detail": "Developed by Areso, 1255 Burgomaster challenges players to grow a medieval settlement into a thriving town through taxation, construction, and random events under GPL-3.0.",
+    "url": "https://github.com/Areso/1255-burgomaster",
+    "tags": [
+      "city-builder",
+      "idle",
+      "browser",
+      "strategy",
+      "medieval",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Areso/1255-burgomaster"
+      }
+    }
+  },
+  {
+    "id": "ending",
+    "name": "Ending",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Minimalist turn-based roguelike puzzle game about movement and death by Aaron Steed.",
+    "detail": "Originally built by st33d and distributed on itch.io, Ending distills dungeon-crawling tactics into crisp grid-based puzzles with clean GPL-2.0 source code.",
+    "url": "https://github.com/st33d/Ending",
+    "tags": [
+      "puzzle",
+      "roguelike",
+      "turn-based",
+      "minimalist",
+      "2d",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/st33d/Ending"
+      }
+    }
+  },
+  {
+    "id": "mountaincore",
+    "name": "Mountaincore",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Free-to-play Steam dwarf colony simulation game built in Java with LibGDX.",
+    "detail": "Created by Ross Turner, Mountaincore features subterranean digging, crafting chains, settler AI, and seasonal survival mechanics released under the MIT license.",
+    "url": "https://github.com/rossturner/mountaincore",
+    "tags": [
+      "colony-sim",
+      "management",
+      "java",
+      "libgdx",
+      "steam",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/rossturner/mountaincore"
+      }
+    }
+  },
+  {
+    "id": "tabletop-tavern",
+    "name": "TabletopTavern",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Solo indie tabletop tavern game developed in Unity and C#.",
+    "detail": "Created by Memori Studios, TabletopTavern provides a complete MIT-licensed Unity project for a cozy tabletop-inspired 3D game.",
+    "url": "https://github.com/Memori-Studios/TabletopTavern",
+    "tags": [
+      "indie",
+      "unity",
+      "csharp",
+      "tabletop",
+      "3d",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Memori-Studios/TabletopTavern"
+      }
+    }
+  },
+  {
+    "id": "sdl-sopwith",
+    "name": "SDL Sopwith",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Modern SDL port of the classic 1984 biplane side-scrolling action shooter Sopwith.",
+    "detail": "Maintained by Simon Howard (fragglet), SDL Sopwith preserves the classic dogfighting, bombing runs, and retro arcade feel of Sopwith under GPL-2.0.",
+    "url": "https://github.com/fragglet/sdl-sopwith",
+    "tags": [
+      "arcade",
+      "shooter",
+      "classic",
+      "sdl",
+      "c",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/fragglet/sdl-sopwith"
+      }
+    }
+  },
+  {
+    "id": "shadow-of-the-wyrm",
+    "name": "Shadow of the Wyrm",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Traditional roguelike RPG written in C++ and Lua in the spirit of ADOM and Omega.",
+    "detail": "Actively developed with SDL2 and terminal/SSH support, Shadow of the Wyrm features an expansive overworld, procedural dungeons, deep character creation, and MIT-licensed code.",
+    "url": "https://github.com/prolog/shadow-of-the-wyrm",
+    "tags": [
+      "roguelike",
+      "rpg",
+      "cpp",
+      "lua",
+      "terminal",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/prolog/shadow-of-the-wyrm"
+      }
+    }
+  },
+  {
+    "id": "abbaye-des-morts",
+    "name": "l'Abbaye des Morts",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Retro 8-bit-style gothic platformer originally by Locomalito, ported to C and SDL2.",
+    "detail": "Maintained by nevat, this cross-platform GPL-3.0 port (with CC-BY-3.0 assets) brings the tightly designed 13th-century Cathar church platformer to Linux, Windows, and macOS.",
+    "url": "https://github.com/nevat/abbayedesmorts-gpl",
+    "tags": [
+      "platformer",
+      "retro",
+      "pixel-art",
+      "c",
+      "sdl2",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/nevat/abbayedesmorts-gpl"
+      }
+    }
+  },
+  {
+    "id": "mr-snuggles-dungeon-adventure",
+    "name": "Mr. Snuggles Dungeon Adventure",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Action roguelite game built in Go and Raylib, released commercially on Steam.",
+    "detail": "Developed by unklnik using raylib-go, Mr. Snuggles Dungeon Adventure ships a complete, readable Go roguelite codebase alongside its live Steam demo and full game release.",
+    "url": "https://github.com/unklnik/mr_snuggles_dungeon_adventure",
+    "tags": [
+      "roguelite",
+      "action",
+      "go",
+      "raylib",
+      "steam",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/unklnik/mr_snuggles_dungeon_adventure"
+      }
+    }
+  },
+  {
+    "id": "planet-blupi",
+    "name": "Planet Blupi",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Classic isometric strategy and adventure game originally created by Epsitec SA in 1997.",
+    "detail": "Restored and open-sourced in 2017 under GPL-3.0, Planet Blupi lets players guide yellow robot-like Blupis through puzzle-laden missions involving farming, building, and defense.",
+    "url": "https://github.com/blupi-games/planetblupi",
+    "tags": [
+      "strategy",
+      "puzzle",
+      "isometric",
+      "classic",
+      "cpp",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/blupi-games/planetblupi"
+      }
+    }
+  },
+  {
+    "id": "allegiance",
+    "name": "Allegiance",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Microsoft's 2000 hybrid real-time strategy and space-combat simulation game, open-sourced in 2017.",
+    "detail": "Originally developed by Microsoft Research, Allegiance combines team-based commander RTS strategy with 3D cockpit dogfighting and lives on as a community-maintained MIT project.",
+    "url": "https://github.com/FreeAllegiance/Allegiance",
+    "tags": [
+      "rts",
+      "space-sim",
+      "multiplayer",
+      "3d",
+      "classic",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/FreeAllegiance/Allegiance"
+      }
+    }
+  },
+  {
+    "id": "steam-sky",
+    "name": "Steam Sky",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Steampunk sky-ship roguelike where players command a flying vessel across floating islands.",
+    "detail": "Written in Nim with SDL2 by Bartek Jasicki (thindil), Steam Sky combines crew management, aerial combat, trading, crafting, and open-ended survival under GPL-3.0.",
+    "url": "https://github.com/thindil/steamsky",
+    "tags": [
+      "roguelike",
+      "steampunk",
+      "nim",
+      "sdl2",
+      "survival",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/thindil/steamsky"
+      }
+    }
+  },
+  {
+    "id": "techmania",
+    "name": "TECHMANIA",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source Unity rhythm game playable with mouse/keyboard or touchscreen, including a built-in pattern editor.",
+    "detail": "Actively maintained on Windows and iOS/iPadOS, TECHMANIA supports custom skins, community tracks, and full pattern authoring under the MIT license (some bundled sound assets/tracks carry separate terms).",
+    "url": "https://github.com/techmania-team/techmania",
+    "tags": [
+      "rhythm",
+      "music",
+      "unity",
+      "csharp",
+      "editor",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/techmania-team/techmania"
+      }
+    }
+  },
+  {
+    "id": "city-of-the-damned",
+    "name": "City of the Damned",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Traditional turn-based roguelike about angels and demons warring across a human city, written in Common Lisp.",
+    "detail": "Developed over nine years by gwathlobal as a continuation of a 7DRL entry, City of the Damned features 13 distinct character classes, 12 mission types, and a dynamic faction campaign under GPL-3.0.",
+    "url": "https://github.com/gwathlobal/CotD",
+    "tags": [
+      "roguelike",
+      "turn-based",
+      "common-lisp",
+      "ascii",
+      "sdl2",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/gwathlobal/CotD"
+      }
+    }
+  },
+  {
+    "id": "bitty-knight",
+    "name": "Bitty Knight",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Free-to-play Steam action game created with Go and Raylib.",
+    "detail": "Built by unklnik using raylib-go, Bitty Knight offers a compact, complete MIT-licensed codebase for an indie arcade action game released on Steam.",
+    "url": "https://github.com/unklnik/bitty_knight",
+    "tags": [
+      "action",
+      "arcade",
+      "go",
+      "raylib",
+      "steam",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/unklnik/bitty_knight"
+      }
+    }
+  },
+  {
+    "id": "half-earth-socialism",
+    "name": "Half-Earth Socialism",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Ecological planning and climate-strategy simulation game.",
+    "detail": "Companion game to the book Half-Earth Socialism, built as an open-source playable strategy sim where players balance energy, agriculture, biodiversity, and politics under AGPL-3.0.",
+    "url": "https://github.com/frnsys/half_earth",
+    "tags": [
+      "strategy",
+      "simulation",
+      "web",
+      "climate",
+      "indie",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/frnsys/half_earth"
+      }
+    }
+  },
+  {
+    "id": "forty-five",
+    "name": ".Forty-Five",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Wild West roguelite deckbuilding card game featuring revolver-chamber rotation mechanics and Steam release.",
+    "detail": "Developed in Kotlin and LibGDX with 100% hand-drawn art, .Forty-Five features over 50 unique bullet cards, procedural biomes, and zero microtransactions under GPL-3.0.",
+    "url": "https://github.com/blueUserRed/forty-five",
+    "tags": [
+      "deckbuilder",
+      "roguelite",
+      "kotlin",
+      "libgdx",
+      "steam",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/blueUserRed/forty-five"
+      }
+    }
+  }
+]

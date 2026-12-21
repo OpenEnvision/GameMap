@@ -1,0 +1,49 @@
+[
+  {
+    "id": "challacade-cavern",
+    "name": "Cavern",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Complete 2D adventure game in Lua and LÖVE2D with browser playability (149 GitHub stars; MIT code license).",
+    "detail": "Quality signal: 149 GitHub stars; complete educational LÖVE2D adventure game playable in browser. Verified license: MIT for code (assets CC BY-NC-ND 4.0). Sources checked; full reproduction not performed.",
+    "url": "https://github.com/challacade/cavern",
+    "tags": [
+      "lua",
+      "love2d",
+      "2d",
+      "adventure",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/challacade/cavern"
+      }
+    }
+  }
+]
