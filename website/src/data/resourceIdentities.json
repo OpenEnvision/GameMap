@@ -6393,5 +6393,833 @@
     "logoSourceUrl": null,
     "notes": "Open-source game repository maintained by GunshipPenguin. No generated logo or maintainer portrait is used.",
     "sha256": null
+  },
+  "cataclysm-dda": {
+    "organization": "CleverRaven",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/CleverRaven/Cataclysm-DDA",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by CleverRaven. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "endless-sky": {
+    "organization": "endless-sky",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/endless-sky/endless-sky",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by endless-sky. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "battle-for-wesnoth": {
+    "organization": "wesnoth",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/wesnoth/wesnoth",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by wesnoth. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "shattered-pixel-dungeon": {
+    "organization": "00-evan",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/00-evan/shattered-pixel-dungeon",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by 00-evan. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "supertuxkart": {
+    "organization": "supertuxkart",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/supertuxkart/stk-code",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by supertuxkart. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "supertux": {
+    "organization": "supertux",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/supertux/supertux",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by supertux. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "widelands": {
+    "organization": "widelands",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/widelands/widelands",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by widelands. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "flare-empyrean-campaign": {
+    "organization": "flareteam",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/flareteam/flare-game",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by flareteam. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "unknown-horizons": {
+    "organization": "unknown-horizons",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/unknown-horizons/unknown-horizons",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by unknown-horizons. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "pioneer-space-sim": {
+    "organization": "pioneerspacesim",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/pioneerspacesim/pioneer",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by pioneerspacesim. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "freeciv-web": {
+    "organization": "freeciv",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/freeciv/freeciv-web",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by freeciv. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "godot-open-star-fighter": {
+    "organization": "teeeece",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/teeeece/godot_open_star_fighter",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by teeeece. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "citopia-godot4": {
+    "organization": "Danux-Be",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Danux-Be/Citopia",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by Danux-Be. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "iworld-trilogy": {
+    "organization": "xednay2025-ai",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/xednay2025-ai/iworld-trilogy",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by xednay2025-ai. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "rigs-of-rods": {
+    "organization": "RigsOfRods",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/RigsOfRods/rigs-of-rods",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by RigsOfRods. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "challacade-cavern": {
+    "organization": "challacade",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/challacade/cavern",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by challacade. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "dungeon-crawl-stone-soup": {
+    "organization": "crawl",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/crawl/crawl",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by crawl. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "xonotic": {
+    "organization": "xonotic",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/xonotic/xonotic",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by xonotic. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "assaultcube": {
+    "organization": "assaultcube",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/assaultcube/ac",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by assaultcube. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "a-dark-room": {
+    "organization": "doublespeakgames",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/doublespeakgames/adarkroom",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by doublespeakgames. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "the-powder-toy": {
+    "organization": "The-Powder-Toy",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/The-Powder-Toy/The-Powder-Toy",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by The-Powder-Toy. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "terasology": {
+    "organization": "movingblocks",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/movingblocks/terasology",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by movingblocks. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "zero-ad": {
+    "organization": "0ad",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/0ad/0ad",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by 0ad. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "bitburner": {
+    "organization": "bitburner-official",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/bitburner-official/bitburner-src",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by bitburner-official. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "triplea": {
+    "organization": "triplea-game",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/triplea-game/triplea",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by triplea-game. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "bemuse": {
+    "organization": "bemusic",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/bemusic/bemuse",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by bemusic. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "colobot-gold": {
+    "organization": "colobot",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/colobot/colobot",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by colobot. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "cdogs-sdl": {
+    "organization": "cxong",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/cxong/cdogs-sdl",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by cxong. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "freecol": {
+    "organization": "FreeCol",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/FreeCol/freecol",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by FreeCol. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "stendhal-morpg": {
+    "organization": "arianne",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/arianne/stendhal",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by arianne. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "lincity-ng": {
+    "organization": "lincity-ng",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/lincity-ng/lincity-ng",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by lincity-ng. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "stunt-rally-2": {
+    "organization": "stuntrally",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/stuntrally/stuntrally",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by stuntrally. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "hedgewars": {
+    "organization": "hedgewars",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/hedgewars/hw",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by hedgewars. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "opendungeons": {
+    "organization": "OpenDungeons",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/OpenDungeons/OpenDungeons",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by OpenDungeons. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "vdrift": {
+    "organization": "VDrift",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/VDrift/vdrift",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by VDrift. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "openclonk": {
+    "organization": "openclonk",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/openclonk/openclonk",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by openclonk. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "wyrmsun": {
+    "organization": "andrettin",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/andrettin/wyrmsun",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by andrettin. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "stunt-rally-3": {
+    "organization": "stuntrally",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/stuntrally/stuntrally3",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by stuntrally. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "pingus": {
+    "organization": "PIngus",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/PIngus/pingus",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by PIngus. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "enigma-puzzle": {
+    "organization": "enigma-game",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/enigma-game/enigma",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by enigma-game. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "frozen-bubble-android": {
+    "organization": "videogameboy76",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/videogameboy76/frozenbubbleandroid",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by videogameboy76. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "armagetron-advanced": {
+    "organization": "ArmagetronAd",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ArmagetronAd/armagetronad",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by ArmagetronAd. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "lugaru-hd": {
+    "organization": "WolfireGames",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/WolfireGames/lugaru",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by WolfireGames. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "speed-dreams-research": {
+    "organization": "argos-research",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/argos-research/speed-dreams",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by argos-research. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "freeorion": {
+    "organization": "freeorion",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/freeorion/freeorion",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by freeorion. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "hyperrogue": {
+    "organization": "zenorogue",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/zenorogue/hyperrogue",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by zenorogue. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "overgrowth": {
+    "organization": "WolfireGames",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/WolfireGames/overgrowth",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by WolfireGames. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "pixel-dungeon": {
+    "organization": "watabou",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/watabou/pixel-dungeon",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by watabou. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "stepmania": {
+    "organization": "stepmania",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/stepmania/stepmania",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by stepmania. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "athena-crisis": {
+    "organization": "nkzw-tech",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/nkzw-tech/athena-crisis",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by nkzw-tech. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "freeciv": {
+    "organization": "freeciv",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/freeciv/freeciv",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by freeciv. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "cataclysm-bn": {
+    "organization": "cataclysmbn",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/cataclysmbn/Cataclysm-BN",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by cataclysmbn. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "openhv": {
+    "organization": "OpenHV",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/OpenHV/OpenHV",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by OpenHV. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "flightgear": {
+    "organization": "FlightGear",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/FlightGear/flightgear",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by FlightGear. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "performous": {
+    "organization": "performous",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/performous/performous",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by performous. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "trigger-rally-online": {
+    "organization": "CodeArtemis",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/CodeArtemis/TriggerRally",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by CodeArtemis. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "vega-strike": {
+    "organization": "vegastrike",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/vegastrike/Vega-Strike-Engine-Source",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by vegastrike. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "dustracing2d": {
+    "organization": "juzzlin",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/juzzlin/DustRacing2D",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by juzzlin. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "bzflag": {
+    "organization": "BZFlag-Dev",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/BZFlag-Dev/bzflag",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by BZFlag-Dev. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "itgmania": {
+    "organization": "itgmania",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/itgmania/itgmania",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by itgmania. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "astromenace": {
+    "organization": "viewizard",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/viewizard/astromenace",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by viewizard. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "blobbyvolley2": {
+    "organization": "danielknobe",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/danielknobe/blobbyvolley2",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by danielknobe. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "astro-loop": {
+    "organization": "PubDeer",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/PubDeer/astro-loop",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by PubDeer. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "warfork-qfusion": {
+    "organization": "TeamForbiddenLLC",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/TeamForbiddenLLC/warfork-qfusion",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by TeamForbiddenLLC. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "simutrans": {
+    "organization": "simutrans",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/simutrans/simutrans",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by simutrans. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "smokin-guns": {
+    "organization": "smokin-guns",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/smokin-guns/SmokinGuns",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by smokin-guns. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "dead-ascend": {
+    "organization": "larpon",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/larpon/DeadAscend",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by larpon. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "opensoldat": {
+    "organization": "soldat",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/soldat/soldat",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by soldat. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "standard-of-iron": {
+    "organization": "djeada",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/djeada/Standard-of-Iron",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by djeada. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "lbreakouthd": {
+    "organization": "midzer",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/midzer/lbreakouthd",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by midzer. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "snappyfrog": {
+    "organization": "pierotofy",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/pierotofy/snappyfrog",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by pierotofy. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "2048-game": {
+    "organization": "gabrielecirulli",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/gabrielecirulli/2048",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by gabrielecirulli. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "hextris": {
+    "organization": "Hextris",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Hextris/hextris",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by Hextris. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "hexgl": {
+    "organization": "BKcore",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/BKcore/HexGL",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by BKcore. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "ultrastar-deluxe": {
+    "organization": "UltraStar-Deluxe",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/UltraStar-Deluxe/USDX",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by UltraStar-Deluxe. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "nanosaur": {
+    "organization": "jorio",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/jorio/nanosaur",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by jorio. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "cromag-rally": {
+    "organization": "jorio",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/jorio/CroMagRally",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by jorio. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "ufoai": {
+    "organization": "ufoaiorg",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ufoaiorg/ufoai",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by ufoaiorg. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "warmux": {
+    "organization": "yeKcim",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/yeKcim/warmux",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by yeKcim. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "nemesis-webgl": {
+    "organization": "IceCreamYou",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/IceCreamYou/Nemesis",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by IceCreamYou. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "nanosaur2": {
+    "organization": "jorio",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/jorio/Nanosaur2",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by jorio. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "bugdom": {
+    "organization": "jorio",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/jorio/bugdom",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by jorio. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "ottomatic": {
+    "organization": "jorio",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/jorio/OttoMatic",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by jorio. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "torcs": {
+    "organization": "jeremybennett",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/jeremybennett/torcs",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by jeremybennett. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "nexuiz": {
+    "organization": "smlinux",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/smlinux/nexuiz",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by smlinux. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "kobodeluxe": {
+    "organization": "olofson",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/olofson/kobodeluxe",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by olofson. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "extremetuxracer": {
+    "organization": "drodin",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/drodin/extremetuxracer",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by drodin. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "angband3d": {
+    "organization": "ThunderbearStudios",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ThunderbearStudios/angband3d",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by ThunderbearStudios. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "resseract": {
+    "organization": "mbitsnbites",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/mbitsnbites/resseract",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by mbitsnbites. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "rocksndiamonds": {
+    "organization": "ArtsoftEntertainment",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ArtsoftEntertainment/rocksndiamonds",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by ArtsoftEntertainment. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "t-engine4": {
+    "organization": "pakoito",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/pakoito/ToME---t-engine4",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by pakoito. No generated logo or maintainer portrait is used.",
+    "sha256": null
+  },
+  "chromium-bsu": {
+    "organization": "midzer",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/midzer/chromium-bsu",
+    "logoSourceUrl": null,
+    "notes": "Open-source game repository maintained by midzer. No generated logo or maintainer portrait is used.",
+    "sha256": null
   }
 }

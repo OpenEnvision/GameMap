@@ -971,5 +971,61 @@
         "kind": "resource"
       }
     }
+  },
+  "data/segments/open-source-games-batch-05.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-06.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-07.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-08.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-09.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-10.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-11.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
   }
 }

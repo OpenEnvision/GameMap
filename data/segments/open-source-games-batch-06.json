@@ -1,0 +1,51 @@
+[
+  {
+    "id": "rigs-of-rods",
+    "name": "Rigs of Rods",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source C++ soft-body physics vehicle sandbox with multiplayer and AngelScript modding (GPL-3.0+).",
+    "detail": "Quality signal: Verified GPL-3.0+ license; landmark open-source soft-body physics simulator supporting land, air, and sea vehicles. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/RigsOfRods/rigs-of-rods",
+    "tags": [
+      "cpp",
+      "physics",
+      "soft-body",
+      "sandbox",
+      "multiplayer",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d",
+      "world"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/RigsOfRods/rigs-of-rods"
+      }
+    }
+  }
+]
