@@ -61,10 +61,13 @@ npm run preview
 
 ## Supabase 直连社区模式
 
-GameMap 支持通过 Supabase Cloud 在静态站点中直接启用零服务器社区互动（邮箱/GitHub 登录、评分、评论、举报、截图投稿与浏览器端审核）。
+GameMap 支持通过 Supabase Cloud 在静态站点中直接启用零服务器社区互动（邮箱、Google、GitHub 与 Hugging Face 登录、评分、评论、举报、截图投稿与浏览器端审核）。
 
 - 运行 `npm run community:direct-sql -- --admin-email you@example.com --with-games --out .build/setup.sql` 可生成单份幂等 SQL 脚本，整合独立的 `supabase/direct-mode/schema.sql` 底座、`supabase/direct-mode/enable-supabase-direct.sql`、管理员赋权以及目录游戏同步。若目标实例已应用过旧版 `0001` 至 `0031` 迁移，可传入 `--upgrade-only`。
 - 本地构建可参考 `.env.example` 设置 `VITE_GAMEMAP_COMMUNITY=1`、`VITE_GAMEMAP_COMMUNITY_MODE=supabase-direct`、`VITE_SUPABASE_URL` 与 `VITE_SUPABASE_PUBLISHABLE_KEY`，或在 GitHub Actions 仓库变量中配置 `GAMEMAP_SUPABASE_URL` 和 `GAMEMAP_SUPABASE_PUBLISHABLE_KEY`。未配置这两个变量时，Pages 工作流会发布纯静态构建。
+- **第三方 OAuth 登录配置（Google / GitHub / Hugging Face）：** 在 Supabase **Authentication → URL Configuration** 将 `https://<你的域名>/GameMap/account/` 加入 **Redirect URLs**，并在各平台 OAuth 应用中将回调地址设为 `https://<project-ref>.supabase.co/auth/v1/callback`：
+  - **Google 与 GitHub**：直接在 Supabase **Authentication → Sign In / Providers** 开启对应内置提供商，站点会通过 `/auth/v1/settings` 自动识别启用。
+  - **Hugging Face**：在 Supabase Auth 新增 **Custom OIDC** 提供商，标识符填写 `custom:huggingface`，Issuer URL 填写 `https://huggingface.co`，Scope 填写 `openid profile email`。执行新版 `enable-supabase-direct.sql` 后，站点会通过 `community_direct_oauth_providers()` 自动识别；也可在 GitHub Actions 变量中设置可选的 `GAMEMAP_SUPABASE_HUGGINGFACE_PROVIDER=custom:huggingface`。
 
 ## GitHub Pages 设置
 

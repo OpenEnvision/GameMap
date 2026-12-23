@@ -154,12 +154,34 @@ language plpgsql security definer set search_path = '' as $$
 declare
   actor uuid := community.require_user();
   profile community.profiles;
+  default_name text;
 begin
   if p_name is not null and (length(trim(p_name)) not between 1 and 40 or p_name ~ '[[:cntrl:]]') then
     raise exception 'Invalid display name';
   end if;
+  select left(
+    trim(
+      regexp_replace(
+        coalesce(
+          nullif(trim(u.raw_user_meta_data ->> 'display_name'), ''),
+          nullif(trim(u.raw_user_meta_data ->> 'full_name'), ''),
+          nullif(trim(u.raw_user_meta_data ->> 'name'), ''),
+          nullif(trim(u.raw_user_meta_data ->> 'preferred_username'), ''),
+          nullif(trim(u.raw_user_meta_data ->> 'user_name'), ''),
+          'Player'
+        ),
+        '[[:cntrl:]]+',
+        '',
+        'g'
+      )
+    ),
+    40
+  )
+  into default_name
+  from auth.users u
+  where u.id = actor;
   insert into community.profiles (user_id, display_name)
-  values (actor, coalesce(nullif(trim(p_name), ''), 'Player'))
+  values (actor, coalesce(nullif(trim(p_name), ''), nullif(default_name, ''), 'Player'))
   on conflict (user_id) do nothing;
   if p_name is not null then
     update community.profiles set display_name = trim(p_name) where user_id = actor;

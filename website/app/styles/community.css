@@ -711,9 +711,17 @@ html[lang="zh-CN"] .community-page .page-heading h1 {
   height: 1px;
   background: var(--line);
 }
-.community-github {
+.community-oauth-list {
+  display: grid;
+  gap: 10px;
+}
+.community-github,
+.community-oauth-button {
   width: 100%;
   justify-content: center;
+}
+.community-oauth-icon {
+  flex: none;
 }
 .community-profile-heading {
   display: flex;

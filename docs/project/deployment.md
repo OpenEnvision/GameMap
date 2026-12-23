@@ -61,10 +61,13 @@ In that preview, open a changed article by URL, refresh it, switch languages, an
 
 ## Supabase Direct community mode
 
-GameMap supports optional zero-server community interactions (email/GitHub sign-in, ratings, comments, reports, screenshot submissions, and browser moderation) using Supabase Cloud directly from the static site.
+GameMap supports optional zero-server community interactions (email, Google, GitHub, and Hugging Face sign-in, ratings, comments, reports, screenshot submissions, and browser moderation) using Supabase Cloud directly from the static site.
 
 - Run `npm run community:direct-sql -- --admin-email you@example.com --with-games --out .build/setup.sql` to generate a single idempotent SQL script combining the standalone `supabase/direct-mode/schema.sql` base schema, `supabase/direct-mode/enable-supabase-direct.sql`, moderator setup, and catalog game sync. Pass `--upgrade-only` when upgrading an instance that already applied legacy migrations `0001` through `0031`.
 - Copy `.env.example` for local builds with `VITE_GAMEMAP_COMMUNITY=1`, `VITE_GAMEMAP_COMMUNITY_MODE=supabase-direct`, `VITE_SUPABASE_URL`, and `VITE_SUPABASE_PUBLISHABLE_KEY`, or configure `GAMEMAP_SUPABASE_URL` and `GAMEMAP_SUPABASE_PUBLISHABLE_KEY` as GitHub Actions repository variables. When those variables are unset, the Pages workflow deploys a clean static build.
+- **OAuth sign-in providers (Google, GitHub, Hugging Face):** In Supabase **Authentication → URL Configuration**, add `https://<your-host>/GameMap/account/` to **Redirect URLs** and register `https://<project-ref>.supabase.co/auth/v1/callback` in each OAuth app:
+  - **Google & GitHub:** Enable the built-in providers under **Authentication → Sign In / Providers**; GameMap detects them automatically from `/auth/v1/settings`.
+  - **Hugging Face:** Create a **Custom OIDC** provider in Supabase Auth with identifier `custom:huggingface`, Issuer URL `https://huggingface.co`, and scopes `openid profile email`. After applying `enable-supabase-direct.sql`, GameMap auto-detects `custom:huggingface` via `community_direct_oauth_providers()` (or set optional `GAMEMAP_SUPABASE_HUGGINGFACE_PROVIDER=custom:huggingface` in GitHub Actions variables).
 
 ## GitHub Pages setup
 
