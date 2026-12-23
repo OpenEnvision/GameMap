@@ -46,10 +46,9 @@ export const community3dExpansion: LearningPath[] = [
     engine: 'Three.js · Browser', track: '3d', category: 'ai-generated',
     aiUse: 'The creator publishes the Japanese brief and explains Claude Code’s implementation, two parallel audio/portrait agents, and automated full-run checks.',
     steps: [
-      'Play a mission and try charge shots, rolls, and bombs.',
-      'Read the original request and development account.',
-      'Trace stage events, weapons, and boss phases in the source.',
-      'Study the frame-step and autopilot testing hooks.',
+      'Inspect src/main.js for the __step, __bot, and __seed frame-step and autopilot testing hooks used for headless full-run verification.',
+      'Compare src/audio.js and src/portraits.js to see the procedural synth audio and SVG radio portraits built in parallel by two subagents.',
+      'Check tools/build.mjs alongside src/boss.js and src/level.js to see how stage events, boss phases, and Three.js bundle into a single standalone index.html.',
     ],
     tutorial: { label: 'Read the original brief and build account', url: 'https://github.com/tanuu5/nova-lancer#%E5%88%B6%E4%BD%9C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6', kind: 'build-log' },
     demo: { label: 'Play NOVA LANCER', url: 'https://tanuu5.github.io/nova-lancer/', kind: 'playable', note: 'WASD/arrows move; Space/J shoots, K bombs, Q/E rolls. Gamepad and touch controls are included.' },

@@ -173,7 +173,13 @@ if (process.argv.includes("--built")) {
       ),
       "utf8",
     );
-  const result = await assertRenderedCoverage(zh, readPage, site.base, "/zh/");
+  const result = await assertRenderedCoverage(
+    zh,
+    readPage,
+    site.base,
+    "/zh/",
+    registry,
+  );
   for (const entry of publicEntries(zh)) {
     const html = await readPage(entry.url),
       page = parsePage(html),

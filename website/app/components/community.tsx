@@ -101,6 +101,7 @@ export function CommunityPanel({
     [notice, setNotice] = useState("");
   const [hasMore, setHasMore] = useState(false);
   const [body, setBody] = useState(""),
+    [composerOpen, setComposerOpen] = useState(false),
     [reportId, setReportId] = useState(""),
     [reason, setReason] = useState(""),
     [pendingScore, setPendingScore] = useState(0);
@@ -128,6 +129,7 @@ export function CommunityPanel({
   useEffect(() => {
     setLoading(true);
     setDiscussion(null);
+    setComposerOpen(false);
     void reload();
   }, [reload, userId]);
   const action = async (work: () => Promise<void>) => {
@@ -152,7 +154,132 @@ export function CommunityPanel({
     );
   if (!community) return null;
   const rated = Boolean(score?.count);
+  const hasComments = Boolean(discussion?.comments.length);
+  const showThread = hasComments || composerOpen;
+  const compactBar = !rated && !showThread;
   const activeScore = pendingScore || score?.mine || 0;
+  const ratingStars = (inline = false) => (
+    <fieldset
+      className={`community-stars${inline ? " is-inline" : ""}`}
+      disabled={busy}
+      onMouseLeave={() => setPendingScore(0)}
+    >
+      <legend className={inline ? "sr-only" : undefined}>
+        {t("Your rating · you can change it")}
+      </legend>
+      {[1, 2, 3, 4, 5].map((value) => (
+        <label
+          key={value}
+          className={activeScore >= value ? "is-lit" : undefined}
+          title={t("{count} stars", { count: value })}
+          onMouseEnter={() => setPendingScore(value)}
+        >
+          <input
+            type="radio"
+            name={`rating-${gameKey}`}
+            aria-label={t("{count} stars", { count: value })}
+            checked={score?.mine === value}
+            onChange={() =>
+              void action(async () => {
+                const next = await request!<GameStats>(
+                  "/games/" + encodeURIComponent(gameKey) + "/rating",
+                  { method: "POST", body: { score: value } },
+                );
+                setDiscussion((old) => (old ? { ...old, stats: next } : old));
+                updateStats?.(gameKey, next);
+                setNotice(t("Rating saved"));
+                setPendingScore(0);
+              })
+            }
+          />
+          <Star
+            size={inline ? 16 : 18}
+            fill={activeScore >= value ? "currentColor" : "none"}
+            aria-hidden="true"
+          />
+        </label>
+      ))}
+    </fieldset>
+  );
+
+  if (compactBar) {
+    return (
+      <section
+        id="community"
+        className="community-panel is-compact"
+        aria-labelledby="community-heading"
+      >
+        <div className="community-compact-bar">
+          <div className="community-compact-lead">
+            {sectionIndex ? (
+              <span className="game-section-index" aria-hidden="true">
+                {String(sectionIndex).padStart(2, "0")}
+              </span>
+            ) : null}
+            <h2 id="community-heading" className="community-compact-heading">
+              {t("Ratings & discussion")}
+            </h2>
+            {loading && !discussion ? (
+              <span className="community-compact-status" role="status">
+                {t("Loading discussion…")}
+              </span>
+            ) : discussion ? (
+              <span className="community-compact-status">
+                {t("Not rated yet")}
+              </span>
+            ) : null}
+          </div>
+
+          {discussion && (
+            <div className="community-compact-actions">
+              {community.user ? (
+                <>
+                  {ratingStars(true)}
+                  <button
+                    type="button"
+                    className="community-text-button"
+                    onClick={() => setComposerOpen(true)}
+                  >
+                    {t("Write a comment")}
+                  </button>
+                </>
+              ) : (
+                <Link to={loginURL} className="community-login-prompt">
+                  {t("Sign in to rate or comment")}
+                </Link>
+              )}
+            </div>
+          )}
+        </div>
+        <noscript>
+          <p className="community-compact-noscript">
+            {t(
+              "Enable JavaScript to sign in, rate and comment. Game information remains readable without it.",
+            )}
+          </p>
+        </noscript>
+        {error && (
+          <p className="community-error" role="alert">
+            {t(error)}{" "}
+            <button
+              type="button"
+              className="community-text-button"
+              onClick={() => void reload()}
+              disabled={busy || loading}
+            >
+              {t("Retry")}
+            </button>
+          </p>
+        )}
+        {notice && (
+          <p className="community-notice" role="status">
+            {notice}
+          </p>
+        )}
+      </section>
+    );
+  }
+
   return (
     <section
       id="community"
@@ -178,14 +305,17 @@ export function CommunityPanel({
           )}
         </p>
       </noscript>
-      {loading && !discussion && (
-        <p className="community-status" role="status">
-          {t("Loading discussion…")}
-        </p>
-      )}
       {error && (
         <p className="community-error" role="alert">
-          {t(error)}
+          {t(error)}{" "}
+          <button
+            type="button"
+            className="community-text-button"
+            onClick={() => void reload()}
+            disabled={busy || loading}
+          >
+            {t("Retry")}
+          </button>
         </p>
       )}
       {notice && (
@@ -210,59 +340,18 @@ export function CommunityPanel({
                     ? t("{count} player ratings", { count: score?.count || 0 })
                     : t("Not rated yet")}
                 </span>
-                <button
-                  type="button"
-                  className="community-text-button"
-                  onClick={() => void reload()}
-                  disabled={busy || loading}
-                >
-                  {t("Refresh")}
-                </button>
+                {community.user && !showThread && (
+                  <button
+                    type="button"
+                    className="community-text-button"
+                    onClick={() => setComposerOpen(true)}
+                  >
+                    {t("Write a comment")}
+                  </button>
+                )}
               </p>
               {community.user ? (
-                <fieldset
-                  className="community-stars"
-                  disabled={busy}
-                  onMouseLeave={() => setPendingScore(0)}
-                >
-                  <legend>{t("Your rating · you can change it")}</legend>
-                  {[1, 2, 3, 4, 5].map((value) => (
-                    <label
-                      key={value}
-                      className={activeScore >= value ? "is-lit" : undefined}
-                      title={t("{count} stars", { count: value })}
-                      onMouseEnter={() => setPendingScore(value)}
-                    >
-                      <input
-                        type="radio"
-                        name={`rating-${gameKey}`}
-                        aria-label={t("{count} stars", { count: value })}
-                        checked={score?.mine === value}
-                        onChange={() =>
-                          void action(async () => {
-                            const next = await request!<GameStats>(
-                              "/games/" +
-                                encodeURIComponent(gameKey) +
-                                "/rating",
-                              { method: "POST", body: { score: value } },
-                            );
-                            setDiscussion((old) =>
-                              old ? { ...old, stats: next } : old,
-                            );
-                            updateStats?.(gameKey, next);
-                            setNotice(t("Rating saved"));
-                            setPendingScore(0);
-                          })
-                        }
-                      />
-                      <Star
-                        size={18}
-                        fill={activeScore >= value ? "currentColor" : "none"}
-                        aria-hidden="true"
-                      />
-                    </label>
-                  ))}
-                </fieldset>
+                ratingStars(false)
               ) : (
                 <Link to={loginURL} className="community-login-prompt">
                   {t("Sign in to rate or comment")}
@@ -270,187 +359,197 @@ export function CommunityPanel({
               )}
             </div>
           </section>
-          <section className="content-field">
-            <h3>
-              {t("Comments")}
-              {(score?.comments || 0) > 0 && (
-                <span className="community-count">{score?.comments}</span>
-              )}
-            </h3>
-            <div className="community-thread">
-              {community.user && (
-                <form
-                  method="post"
-                  className="community-comment-form"
-                  onSubmit={(event) => {
-                    event.preventDefault();
-                    void action(async () => {
-                      await request!(
-                        "/games/" + encodeURIComponent(gameKey) + "/comments",
-                        { method: "POST", body: { body } },
-                      );
-                      setBody("");
-                      await reload();
-                      setNotice(t("Comment published"));
-                    });
-                  }}
-                >
-                  <label htmlFor="new-game-comment">
-                    {t("Be constructive and respectful.")}
-                  </label>
-                  <textarea
-                    id="new-game-comment"
-                    value={body}
-                    onChange={(event) => setBody(event.target.value)}
-                    minLength={1}
-                    maxLength={2000}
-                    rows={3}
-                    required
-                    placeholder={t(
-                      "What did you enjoy? What could be improved?",
-                    )}
-                  />
-                  <div>
-                    <small>{body.length} / 2000</small>
-                    <button
-                      className="button button-primary"
-                      disabled={busy || !body.trim()}
-                    >
-                      {busy ? t("Sending…") : t("Post comment")}
-                    </button>
-                  </div>
-                </form>
-              )}
-              {!discussion.comments.length && !community.user && (
-                <p className="community-thread-empty">
-                  {t("No comments yet.")}
-                </p>
-              )}
-              <div className="community-comment-list">
-                {discussion.comments.map((comment) => (
-                  <article
-                    key={comment.id}
-                    className="community-comment"
-                    data-comment-id={comment.id}
+          {showThread && (
+            <section className="content-field">
+              <h3>
+                {t("Comments")}
+                {(score?.comments || 0) > 0 && (
+                  <span className="community-count">{score?.comments}</span>
+                )}
+              </h3>
+              <div className="community-thread">
+                {community.user && (
+                  <form
+                    method="post"
+                    className="community-comment-form"
+                    onSubmit={(event) => {
+                      event.preventDefault();
+                      void action(async () => {
+                        await request!(
+                          "/games/" + encodeURIComponent(gameKey) + "/comments",
+                          { method: "POST", body: { body } },
+                        );
+                        setBody("");
+                        await reload();
+                        setNotice(t("Comment published"));
+                      });
+                    }}
                   >
+                    <label htmlFor="new-game-comment">
+                      {t("Be constructive and respectful.")}
+                    </label>
+                    <textarea
+                      id="new-game-comment"
+                      value={body}
+                      onChange={(event) => setBody(event.target.value)}
+                      minLength={1}
+                      maxLength={2000}
+                      rows={3}
+                      required
+                      placeholder={t(
+                        "What did you enjoy? What could be improved?",
+                      )}
+                    />
                     <div>
-                      <span className="community-avatar" aria-hidden="true">
-                        {comment.author.slice(0, 1).toUpperCase()}
-                      </span>
-                      <strong>{comment.author}</strong>
-                      <time dateTime={comment.createdAt}>
-                        {new Intl.DateTimeFormat(
-                          locale === "zh" ? "zh-CN" : "en",
-                          {
-                            dateStyle: "medium",
-                            timeStyle: "short",
-                          },
-                        ).format(new Date(comment.createdAt))}
-                      </time>
-                    </div>
-                    <p>{comment.body}</p>
-                    {community?.user && (
-                      <div className="community-comment-actions">
-                        {comment.mine ? (
+                      <small>{body.length} / 2000</small>
+                      <div className="community-comment-form-actions">
+                        {!hasComments && (
                           <button
-                            disabled={busy}
-                            onClick={() => {
-                              if (window.confirm(t("Delete your comment?")))
-                                void action(async () => {
-                                  await request!("/comments/" + comment.id, {
-                                    method: "DELETE",
-                                  });
-                                  await reload();
-                                });
-                            }}
+                            type="button"
+                            className="community-text-button"
+                            onClick={() => setComposerOpen(false)}
                           >
-                            {t("Delete")}
-                          </button>
-                        ) : (
-                          <button
-                            onClick={() => {
-                              setReportId(
-                                reportId === comment.id ? "" : comment.id,
-                              );
-                              setReason("");
-                            }}
-                          >
-                            {t("Report")}
+                            {t("Cancel")}
                           </button>
                         )}
-                      </div>
-                    )}
-                    {reportId === comment.id && (
-                      <form
-                        method="post"
-                        className="community-report"
-                        onSubmit={(event) => {
-                          event.preventDefault();
-                          void action(async () => {
-                            await request!(
-                              "/comments/" + comment.id + "/report",
-                              {
-                                method: "POST",
-                                body: { reason },
-                              },
-                            );
-                            setReportId("");
-                            setNotice(t("Report sent to moderators"));
-                          });
-                        }}
-                      >
-                        <label>
-                          {t("Reason for reporting")}
-                          <textarea
-                            minLength={5}
-                            maxLength={1000}
-                            value={reason}
-                            onChange={(event) => setReason(event.target.value)}
-                            required
-                          />
-                        </label>
                         <button
-                          className="button button-secondary"
-                          disabled={busy}
+                          className="button button-primary"
+                          disabled={busy || !body.trim()}
                         >
-                          {t("Submit report")}
+                          {busy ? t("Sending…") : t("Post comment")}
                         </button>
-                      </form>
-                    )}
-                  </article>
-                ))}
+                      </div>
+                    </div>
+                  </form>
+                )}
+                <div className="community-comment-list">
+                  {discussion.comments.map((comment) => (
+                    <article
+                      key={comment.id}
+                      className="community-comment"
+                      data-comment-id={comment.id}
+                    >
+                      <div>
+                        <span className="community-avatar" aria-hidden="true">
+                          {comment.author.slice(0, 1).toUpperCase()}
+                        </span>
+                        <strong>{comment.author}</strong>
+                        <time dateTime={comment.createdAt}>
+                          {new Intl.DateTimeFormat(
+                            locale === "zh" ? "zh-CN" : "en",
+                            {
+                              dateStyle: "medium",
+                              timeStyle: "short",
+                            },
+                          ).format(new Date(comment.createdAt))}
+                        </time>
+                      </div>
+                      <p>{comment.body}</p>
+                      {community?.user && (
+                        <div className="community-comment-actions">
+                          {comment.mine ? (
+                            <button
+                              disabled={busy}
+                              onClick={() => {
+                                if (window.confirm(t("Delete your comment?")))
+                                  void action(async () => {
+                                    await request!("/comments/" + comment.id, {
+                                      method: "DELETE",
+                                    });
+                                    await reload();
+                                  });
+                              }}
+                            >
+                              {t("Delete")}
+                            </button>
+                          ) : (
+                            <button
+                              onClick={() => {
+                                setReportId(
+                                  reportId === comment.id ? "" : comment.id,
+                                );
+                                setReason("");
+                              }}
+                            >
+                              {t("Report")}
+                            </button>
+                          )}
+                        </div>
+                      )}
+                      {reportId === comment.id && (
+                        <form
+                          method="post"
+                          className="community-report"
+                          onSubmit={(event) => {
+                            event.preventDefault();
+                            void action(async () => {
+                              await request!(
+                                "/comments/" + comment.id + "/report",
+                                {
+                                  method: "POST",
+                                  body: { reason },
+                                },
+                              );
+                              setReportId("");
+                              setNotice(t("Report sent to moderators"));
+                            });
+                          }}
+                        >
+                          <label>
+                            {t("Reason for reporting")}
+                            <textarea
+                              minLength={5}
+                              maxLength={1000}
+                              value={reason}
+                              onChange={(event) =>
+                                setReason(event.target.value)
+                              }
+                              required
+                            />
+                          </label>
+                          <button
+                            className="button button-secondary"
+                            disabled={busy}
+                          >
+                            {t("Submit report")}
+                          </button>
+                        </form>
+                      )}
+                    </article>
+                  ))}
+                </div>
+                {hasMore && (
+                  <button
+                    type="button"
+                    className="community-text-button"
+                    disabled={busy}
+                    onClick={() =>
+                      void action(async () => {
+                        const before = discussion.comments.at(-1)!.createdAt;
+                        const next = await request!<Discussion>(
+                          "/games/" +
+                            encodeURIComponent(gameKey) +
+                            "?before=" +
+                            encodeURIComponent(before),
+                        );
+                        setDiscussion((old) =>
+                          old
+                            ? {
+                                ...old,
+                                comments: [...old.comments, ...next.comments],
+                              }
+                            : old,
+                        );
+                        setHasMore(next.comments.length === 30);
+                      })
+                    }
+                  >
+                    {t("Load earlier comments")}
+                  </button>
+                )}
               </div>
-              {hasMore && (
-                <button
-                  type="button"
-                  className="community-text-button"
-                  disabled={busy}
-                  onClick={() =>
-                    void action(async () => {
-                      const before = discussion.comments.at(-1)!.createdAt;
-                      const next = await request!<Discussion>(
-                        "/games/" +
-                          encodeURIComponent(gameKey) +
-                          "?before=" +
-                          encodeURIComponent(before),
-                      );
-                      setDiscussion((old) =>
-                        old
-                          ? {
-                              ...old,
-                              comments: [...old.comments, ...next.comments],
-                            }
-                          : old,
-                      );
-                      setHasMore(next.comments.length === 30);
-                    })
-                  }
-                >
-                  {t("Load earlier comments")}
-                </button>
-              )}
-            </div>
-          </section>
+            </section>
+          )}
         </>
       )}
     </section>

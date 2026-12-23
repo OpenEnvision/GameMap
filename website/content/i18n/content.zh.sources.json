@@ -523,7 +523,8 @@
   },
   "example:nova-lancer-claude": {
     "description": "c825bcd4e2b7458259c92be3ed6ffe5d4182789696f0ee21018db73611f7688a",
-    "aiUse": "7561e59bae5c977d280fe80e68b4f77795c53bdfe3407a89d9d3c95ad146c6c3"
+    "aiUse": "7561e59bae5c977d280fe80e68b4f77795c53bdfe3407a89d9d3c95ad146c6c3",
+    "steps": "2781c88e05ee596cb30731ef23eab16d007d04a036b2d525b3d5f215c71beb95"
   },
   "example:orb-shooter-ai": {
     "description": "bfb201c5690506e1ad69926bf9710ab9b926bcbb291ca1fa527eb65782c2a8ce",

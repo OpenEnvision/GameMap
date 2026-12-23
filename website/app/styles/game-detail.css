@@ -424,6 +424,13 @@ html[lang="zh-CN"] .game-lead {
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
 }
+.game-cta-note {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
 .game-console-specs {
   display: grid;
   gap: 10px;
@@ -445,33 +452,6 @@ html[lang="zh-CN"] .game-lead {
   letter-spacing: 0.08em;
   line-height: 1.4;
   text-transform: uppercase;
-}
-.game-console-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 8px;
-}
-.game-status-pill {
-  display: inline-flex;
-  padding: 3px 8px;
-  border-radius: var(--radius-xs);
-  background: var(--soft);
-  align-items: center;
-  gap: 6px;
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.5;
-}
-.game-status-pill.is-playable {
-  background: var(--accent-soft);
-  color: var(--accent);
-}
-.game-status-pill.is-playable::before {
-  content: "";
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: currentColor;
 }
 .game-spec-list {
   margin: 0;
@@ -505,6 +485,17 @@ html[lang="zh-CN"] .game-spec-row {
   line-height: 1.65;
   overflow-wrap: anywhere;
 }
+.game-spec-engine-link a,
+.game-spec-chips a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 38%, transparent);
+  text-underline-offset: 3px;
+}
+.game-spec-engine-link a:hover,
+.game-spec-chips a:hover {
+  text-decoration-color: currentColor;
+}
 .game-spec-chips {
   display: flex;
   flex-wrap: wrap;
@@ -512,32 +503,6 @@ html[lang="zh-CN"] .game-spec-row {
   margin: 0;
   padding: 0;
   list-style: none;
-}
-.game-spec-chips a {
-  color: var(--accent);
-  text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, currentColor 38%, transparent);
-  text-underline-offset: 3px;
-}
-.game-spec-chips a:hover {
-  text-decoration-color: currentColor;
-}
-.game-console-foot {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px 18px;
-}
-.game-console-jump {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 36px;
-  color: var(--accent);
-  font-size: 13px;
-}
-.game-console-jump:hover {
-  text-decoration: underline;
-  text-underline-offset: 4px;
 }
 
 /* Underlined section navigation */
@@ -601,32 +566,6 @@ html[lang="zh-CN"] .game-spec-row {
 }
 .game-subnav-link.is-active .game-subnav-num {
   color: var(--accent);
-}
-.game-subnav-cta {
-  display: flex;
-  align-items: center;
-  flex: none;
-  gap: 12px;
-  visibility: hidden;
-  opacity: 0;
-}
-.game-subnav.is-stuck .game-subnav-cta {
-  visibility: visible;
-  opacity: 1;
-}
-.game-subnav-title {
-  max-width: 20ch;
-  overflow: hidden;
-  color: var(--muted);
-  font-size: 12px;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-.game-subnav-button {
-  min-height: 36px;
-  padding: 7px 15px;
-  font-size: 12px;
-  box-shadow: none;
 }
 
 /* Reading sections */
@@ -731,23 +670,23 @@ html[lang="zh-CN"]
   background: none;
 }
 
-/* Destinations form a link directory, rather than three competing panels. */
-.game-destination-grid {
+/* Unified editorial ledger for build notes, technical highlights, and links. */
+.game-ledger {
   border-top: 1px solid var(--line-strong);
 }
 .game-dest-card {
   display: grid;
   grid-template-columns: minmax(160px, 0.28fr) minmax(0, 1fr);
-  gap: 24px 48px;
+  gap: 20px 48px;
   min-width: 0;
-  padding-block: 26px;
+  padding-block: 24px;
   border-bottom: 1px solid var(--line);
 }
 .game-dest-head {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 9px;
+  gap: 8px;
 }
 .game-dest-kicker {
   display: inline-flex;
@@ -767,31 +706,57 @@ html[lang="zh-CN"] .game-dest-kicker {
   font-size: 12px;
   letter-spacing: 0.04em;
 }
-.game-dest-card.is-playable .game-dest-kicker svg {
-  color: var(--accent);
+.game-narrative-copy {
+  max-width: 74ch;
+  margin: 0;
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
 }
-.game-dest-badges {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 12px;
-}
-.game-dest-badge {
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.6;
-}
-.game-dest-badge.is-live {
-  color: var(--accent);
-}
-.game-dest-links {
+.game-highlights-list {
   display: grid;
-  gap: 20px;
-  min-width: 0;
+  gap: 12px;
+  max-width: 76ch;
   margin: 0;
   padding: 0;
   list-style: none;
 }
-.game-dest-links > li {
+.game-highlights-list li {
+  position: relative;
+  padding-left: 18px;
+  color: var(--body);
+  font-size: 15px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+.game-highlights-list li::before {
+  content: "";
+  position: absolute;
+  top: 0.72em;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.game-step-file-link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 38%, transparent);
+  text-underline-offset: 3px;
+}
+.game-step-file-link:hover {
+  text-decoration-color: currentColor;
+}
+.game-step-file-link code {
+  padding: 1px 5px;
+  border-radius: var(--radius-xs);
+  background: var(--soft);
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+}
+.game-dest-links {
   display: grid;
   gap: 9px;
   min-width: 0;
@@ -835,82 +800,12 @@ html[lang="zh-CN"] .game-dest-kicker {
   overflow-wrap: anywhere;
 }
 .game-dest-note {
-  max-width: 78ch;
+  max-width: 76ch;
   margin: 0;
   color: var(--body);
   font-size: 15px;
   line-height: 1.75;
   overflow-wrap: anywhere;
-}
-.game-resources-strip {
-  margin-top: 32px;
-}
-.game-resources-head {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 20px;
-}
-.game-resources-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px 48px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.game-resources-grid > li {
-  min-width: 0;
-}
-.game-resources-grid > li > a {
-  display: block;
-}
-.game-resource-tile {
-  display: flex;
-  align-items: flex-start;
-  gap: 14px;
-  min-width: 0;
-}
-.game-resource-tile .resource-icon {
-  border-radius: 8px;
-}
-.game-resource-fallback {
-  display: inline-grid;
-  flex: none;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  color: var(--muted);
-}
-.game-resource-body {
-  display: grid;
-  flex: 1 1 auto;
-  gap: 5px;
-  min-width: 0;
-}
-.game-resource-title {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  color: var(--ink);
-  font-size: 15px;
-  font-weight: 550;
-  line-height: 1.4;
-}
-.game-resource-title svg {
-  flex: none;
-  color: var(--muted);
-}
-.game-resources-grid
-  a:hover
-  :is(.game-resource-title, .game-resource-title svg) {
-  color: var(--accent);
-}
-.game-resource-summary {
-  max-width: 64ch;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.65;
 }
 
 /* Source notes and technical facts */
@@ -1290,9 +1185,6 @@ body:has(.game-lightbox[open]) {
 
 /* Responsive reading and gallery density */
 @media (max-width: 1200px) {
-  .game-subnav-title {
-    display: none;
-  }
   .game-more-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
@@ -1310,16 +1202,9 @@ body:has(.game-lightbox[open]) {
     padding-top: 0;
     border-top: 0;
   }
-  .game-console-foot {
-    padding-top: 12px;
-    border-top: 1px solid var(--line);
-  }
   .game-dest-card {
     grid-template-columns: 170px minmax(0, 1fr);
     gap: 28px;
-  }
-  .game-subnav-cta {
-    display: none;
   }
   .game-more-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1409,20 +1294,13 @@ body:has(.game-lightbox[open]) {
   }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .game-subnav-cta {
-    transition: opacity var(--dur-fast) ease;
-  }
-}
 @media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
   .game-dest-link-row a svg,
-  .game-resource-title svg,
   .game-cta-arrow,
   .game-more-body h3 svg {
     transition: translate var(--dur-fast) var(--ease-out);
   }
   .game-dest-link-row a:hover svg,
-  .game-resources-grid a:hover .game-resource-title svg,
   .game-cta-primary:hover .game-cta-arrow,
   .game-cta-secondary:hover .game-cta-arrow {
     translate: 2px -2px;

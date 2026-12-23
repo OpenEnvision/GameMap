@@ -1,6 +1,10 @@
 import assert from "node:assert/strict";
 import { parse } from "parse5";
 import resourceTaxonomy from "../../website/content/taxonomy.json" with { type: "json" };
+import {
+  normalizeGameUrl,
+  selectWorkflowHighlightIndices,
+} from "../../website/content/game-detail.ts";
 
 export const attributes = (node) =>
   Object.fromEntries((node.attrs || []).map((attr) => [attr.name, attr.value]));
@@ -138,6 +142,14 @@ export const isMakingOf = (entry) =>
       entry.blocks.some((block) => block.field === "attribution")));
 const gamePageOmission = new Set(["category", "aiUse", "steps"]);
 const gamePageKinds = new Set(["example", "foundation", "threejs-game"]);
+const gameDeduplicatedLinkFields = new Set([
+  "demo",
+  "source",
+  "tutorial",
+  "evidence",
+  "distribution",
+  "resourceIds",
+]);
 const gamePageOmits = (entry, block) =>
   !isMakingOf(entry) &&
   gamePageKinds.has(entry.kind) &&
@@ -154,6 +166,24 @@ function visibleText(node) {
   if (visibilityProblem(node)) return "";
   if (node.nodeName === "#text") return node.value;
   return (node.childNodes || []).map(visibleText).join("");
+}
+
+function insideSection(node, sectionId) {
+  for (let parent = node; parent; parent = parent.parentNode) {
+    if (attributes(parent).id === sectionId) return true;
+  }
+  return false;
+}
+
+function hasClassName(node, name) {
+  return (attributes(node).class || "").split(/\s+/).includes(name);
+}
+
+function insideClass(node, name) {
+  for (let parent = node; parent; parent = parent.parentNode) {
+    if (hasClassName(parent, name)) return true;
+  }
+  return false;
 }
 
 function agentLinkProof(item, links, context, base, page) {
@@ -173,9 +203,30 @@ function agentLinkProof(item, links, context, base, page) {
     );
 }
 
-export function assertRecordFields(entry, record, base = "/") {
+function gameLinkProof(item, links, recordText, context, base, page) {
+  const destination = normalizeGameUrl(address(item.url, base, page));
+  const matches = links.filter(
+    (link) =>
+      normalizeGameUrl(address(attributes(link).href, base, page)) ===
+      destination,
+  );
+  assert.ok(matches.length, `${context}: missing visible link to ${item.url}`);
+  if (item.note)
+    assert.ok(
+      recordText.includes(normalizeText(item.note)),
+      `${context}: missing visible note for ${item.url}`,
+    );
+}
+
+export function assertRecordFields(
+  entry,
+  record,
+  base = "/",
+  englishEntry = entry,
+) {
   visible(record, entry.key);
   const nodes = elements(record);
+  const isGamePage = gamePageKinds.has(entry.kind);
   // Agent links can move into the hero or share a single action with another field.
   const agentLinks =
     entry.kind === "agent"
@@ -186,6 +237,46 @@ export function assertRecordFields(entry, record, base = "/") {
             normalizeText(visibleText(node)),
         )
       : undefined;
+  // Game detail pages deduplicate links across Hero, At a glance, and the unified build ledger.
+  const gameLinks = isGamePage
+    ? nodes.filter(
+        (node) =>
+          node.tagName === "a" &&
+          attributes(node).href &&
+          !insideSection(node, "record-related") &&
+          normalizeText(visibleText(node)),
+      )
+    : undefined;
+  const gameRecordText = isGamePage
+    ? normalizeText(
+        nodes
+          .filter(
+            (node) =>
+              node.tagName !== "section" &&
+              !insideSection(node, "record-related"),
+          )
+          .map(visibleText)
+          .join(" "),
+      )
+    : "";
+  if (isGamePage && gameLinks) {
+    const primaryAndLedgerLinks = gameLinks.filter(
+      (link) =>
+        (insideClass(link, "game-console-actions") ||
+          insideClass(link, "game-ledger")) &&
+        !hasClassName(link, "game-step-file-link") &&
+        /^https?:\/\//i.test(attributes(link).href),
+    );
+    const seenExternal = new Set();
+    for (const link of primaryAndLedgerLinks) {
+      const key = normalizeGameUrl(attributes(link).href);
+      assert.ok(
+        !seenExternal.has(key),
+        `${entry.key}: duplicate external link in hero/body ledger (${attributes(link).href})`,
+      );
+      seenExternal.add(key);
+    }
+  }
   for (const block of entry.blocks) {
     if (block.section === "metadata") continue; // Source-only fields remain in the manifest, not the reader interface.
     if (gamePageOmits(entry, block)) continue;
@@ -193,6 +284,22 @@ export function assertRecordFields(entry, record, base = "/") {
     if (agentLinks && block.type === "links") {
       for (const item of block.items)
         agentLinkProof(item, agentLinks, context, base, entry.url);
+      continue;
+    }
+    if (
+      gameLinks &&
+      block.type === "links" &&
+      gameDeduplicatedLinkFields.has(block.field)
+    ) {
+      for (const item of block.items)
+        gameLinkProof(
+          item,
+          gameLinks,
+          gameRecordText,
+          context,
+          base,
+          entry.url,
+        );
       continue;
     }
     const fields = nodes.filter(
@@ -228,9 +335,24 @@ export function assertRecordFields(entry, record, base = "/") {
       case "text":
         containsText(fields, block.value, context);
         break;
-      case "list":
-        block.items.forEach((value) => containsText(fields, value, context));
+      case "list": {
+        const expectedItems =
+          isGamePage && block.field === "steps"
+            ? (() => {
+                const canonical = englishEntry?.data?.steps;
+                const source =
+                  Array.isArray(canonical) &&
+                  canonical.length === block.items.length
+                    ? canonical
+                    : block.items;
+                return selectWorkflowHighlightIndices(source).map(
+                  (index) => block.items[index],
+                );
+              })()
+            : block.items;
+        expectedItems.forEach((value) => containsText(fields, value, context));
         break;
+      }
       case "links":
         for (const item of block.items) {
           containsText(fields, item.label, context);
@@ -356,6 +478,7 @@ export async function assertRenderedCoverage(
   readPage,
   base = "/",
   indexUrl = "/",
+  englishRegistry = registry,
 ) {
   const entries = publicEntries(registry);
   const hits = new Map();
@@ -501,7 +624,12 @@ export async function assertRenderedCoverage(
             ),
             `${entry.key}: missing canonical anchor ${anchor}`,
           );
-        assertRecordFields(entry, records[0], base);
+        assertRecordFields(
+          entry,
+          records[0],
+          base,
+          englishRegistry?.byKey?.(entry.key) ?? entry,
+        );
       }
     }
     // Canonical links still resolve for records outside the public collections.

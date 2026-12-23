@@ -1,4 +1,5 @@
 import {
+  Fragment,
   cloneElement,
   isValidElement,
   useEffect,
@@ -9,7 +10,6 @@ import {
   type ReactNode,
 } from "react";
 import {
-  ArrowDown,
   ArrowLeft,
   ArrowRight,
   ArrowUp,
@@ -27,12 +27,21 @@ import {
   displayedGameDemo,
   hasGameMakingOf,
 } from "../../content/models";
+import {
+  deduplicateGameLinks,
+  linkEngineResources,
+  normalizeGameUrl,
+  selectWorkflowHighlightIndices,
+  tokenizeStepWithSourceLinks,
+  type GameReferenceInput,
+  type InlineResourceTarget,
+  type MergedGameReference,
+} from "../../content/game-detail";
 import { pages } from "../../content/site";
 import { creatorScreenshots } from "../../content/creator-screenshots";
 import { publicAsset } from "../../src/publicAsset";
 import type { Resource } from "../../src/types";
 import type { ResourceIdentity } from "../../src/data/resourceIdentities";
-import ResourceIcon from "../../src/components/ResourceIcon";
 import {
   ActionGlyph,
   ActionLink,
@@ -44,9 +53,7 @@ import {
   catalogueCode,
   englishSource,
   heroActions,
-  sectionOf,
   titleScale,
-  type ActionIcon,
   type RecordOutlineItem,
 } from "./content";
 
@@ -112,111 +119,100 @@ type TextContentBlock = Extract<
   { type: "title" | "lead" | "text" }
 >;
 
-/** A destination row keeps the access kind and source scope beside its links. */
-function GameDestination({
-  field,
-  blocks,
-  demoIcon,
-  featured = false,
-}: {
-  field: "demo" | "source" | "tutorial";
-  blocks: ContentBlock[];
-  demoIcon: ActionIcon;
-  featured?: boolean;
-}) {
-  const { t } = useSiteI18n();
-  const linkBlocks = blocks.filter(
-    (block): block is Extract<ContentBlock, { type: "links" }> =>
-      block.type === "links",
-  );
-  const textBlocks = blocks.filter(
-    (block): block is TextContentBlock => block.type === "text",
-  );
-  const primary = linkBlocks[0];
-  const fallbackText = !primary ? textBlocks[0] : undefined;
-  const badges = primary ? textBlocks : textBlocks.slice(1);
-  const headingLabel = primary?.label || fallbackText?.label || "";
-  const isPlayable =
-    field === "demo" && (demoIcon === "play" || demoIcon === "download");
+function referenceHeadingFor(
+  field: GameReferenceInput["field"],
+  blockLabel: string,
+): string {
+  switch (field) {
+    case "tutorial":
+      return blockLabel === "Project reference"
+        ? "Project reference"
+        : "Build story";
+    case "evidence":
+      return "Creator evidence";
+    case "source":
+      return blockLabel || "Project source";
+    case "distribution":
+      return "Distribution";
+    case "demo":
+      return blockLabel || "Play or run";
+  }
+}
 
+function GameReferenceRow({ item }: { item: MergedGameReference }) {
+  const { t } = useSiteI18n();
+  const host = hostLabel(item.url);
   return (
     <section
-      className={`game-dest-card is-${field}${featured && isPlayable ? " is-playable" : ""}`}
-      data-content-field={field}
+      className={`game-dest-card is-${item.fields[0]}`}
+      data-content-field={item.fields[0]}
     >
       <div className="game-dest-head">
         <h3 className="game-dest-kicker">
-          <ActionGlyph
-            icon={
-              field === "demo" ? demoIcon : field === "source" ? "code" : "book"
-            }
-          />
-          <span>{t(headingLabel)}</span>
+          <ActionGlyph icon={item.icon} />
+          <span>{t(item.heading)}</span>
         </h3>
-        {badges.length > 0 && (
-          <span className="game-dest-badges">
-            {badges.map((badge, index) => (
-              <span
-                key={`${badge.field}-badge-${index}`}
-                className={`game-dest-badge${isPlayable && index === 0 ? " is-live" : ""}`}
-                lang={badge.language === "en" ? "en" : undefined}
-              >
-                {t(badge.value)}
-              </span>
-            ))}
-          </span>
-        )}
       </div>
 
-      {linkBlocks.length > 0 ? (
-        <ul className="game-dest-links">
-          {linkBlocks.flatMap((block, blockIndex) =>
-            block.items.map((item, itemIndex) => {
-              const host = hostLabel(item.url);
-              const note = item.note && t(item.note);
-              return (
-                <li key={`${blockIndex}-${itemIndex}-${item.url}`}>
-                  <div className="game-dest-link-row">
-                    <ContentLink href={item.url}>
-                      <span className="game-dest-link-text">
-                        {t(item.label)}
-                      </span>
-                      <ArrowUpRight size={16} aria-hidden="true" />
-                    </ContentLink>
-                    {host && (
-                      <span className="game-dest-host" translate="no">
-                        {host}
-                      </span>
-                    )}
-                  </div>
-                  {note && (
-                    <p
-                      className="game-dest-note"
-                      lang={
-                        item.noteLanguage === "zh" || note !== item.note
-                          ? undefined
-                          : "en"
-                      }
-                    >
-                      {note}
-                    </p>
-                  )}
-                </li>
-              );
-            }),
+      <div className="game-dest-links">
+        <div className="game-dest-link-row">
+          <ContentLink href={item.url}>
+            <span className="game-dest-link-text">{t(item.label)}</span>
+            <ArrowUpRight size={16} aria-hidden="true" />
+          </ContentLink>
+          {host && (
+            <span className="game-dest-host" translate="no">
+              {host}
+            </span>
           )}
-        </ul>
-      ) : (
-        fallbackText && (
-          <p
-            className="game-dest-note"
-            lang={fallbackText.language === "en" ? "en" : undefined}
-          >
-            {t(fallbackText.value)}
-          </p>
-        )
-      )}
+        </div>
+        {item.notes.map((note, index) => {
+          const rendered = t(note.text);
+          return (
+            <p
+              key={`${item.key}-note-${index}`}
+              className="game-dest-note"
+              lang={
+                note.language === "zh" || rendered !== note.text
+                  ? undefined
+                  : "en"
+              }
+            >
+              {rendered}
+            </p>
+          );
+        })}
+      </div>
     </section>
+  );
+}
+
+function StepHighlightItem({
+  text,
+  sourceUrl,
+}: {
+  text: string;
+  sourceUrl?: string;
+}) {
+  const segments = tokenizeStepWithSourceLinks(text, sourceUrl);
+  return (
+    <li>
+      {segments.map((segment, index) =>
+        segment.type === "file" ? (
+          <a
+            key={`${index}-${segment.text}`}
+            className="game-step-file-link"
+            href={segment.href}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <code>{segment.text}</code>
+          </a>
+        ) : (
+          <Fragment key={index}>{segment.text}</Fragment>
+        ),
+      )}
+    </li>
   );
 }
 
@@ -284,6 +280,7 @@ function GameSectionHeader({
 
 export function GameDocument({
   entry,
+  englishSteps = [],
   linkedResources = {},
   attributionTargets = [],
   relatedGames = [],
@@ -291,6 +288,7 @@ export function GameDocument({
   children,
 }: {
   entry: GameEntry;
+  englishSteps?: string[];
   linkedResources?: Record<string, LinkedResourceInfo>;
   attributionTargets?: string[];
   relatedGames?: RelatedGameCard[];
@@ -327,7 +325,7 @@ export function GameDocument({
   const headingText =
     titleBlock?.type === "title" ? titleBlock.value : entry.title;
 
-  // 2. Media + direct screenshot provenance (captured date, reviewed date, original image)
+  // 2. Media + direct screenshot provenance
   const mediaBlocks = take(
     (block) => block.type === "image" || block.type === "video",
   );
@@ -370,49 +368,62 @@ export function GameDocument({
     ),
   );
 
-  // Imported source records can contain generic directory notes in these
-  // fields. Authored cases have individual production accounts and steps.
-  if (!makingOf)
+  // Imported records repeat survey boilerplate in these fields; authored cases publish their own.
+  if (!makingOf) {
     take(
       (block) =>
         block.field === "aiUse" ||
         block.field === "steps" ||
         block.field === "category",
     );
+  }
 
-  // 5. Destinations (demo, source, tutorial; Three.js facts stay in the ledger)
-  const destOrder = ["demo", "source", "tutorial"] as const;
-  const destinations = destOrder
-    .map((field) => ({
+  // 4. Making-of build narrative & workflow highlights
+  const aiUseBlock = take(
+    (block) => block.field === "aiUse" && block.type === "text",
+  )[0];
+  const stepsBlock = take(
+    (block) => block.field === "steps" && block.type === "list",
+  )[0];
+
+  // 5. External reference links (demo, source, tutorial, evidence, distribution)
+  const linkFields = [
+    "source",
+    "tutorial",
+    "evidence",
+    "distribution",
+    "demo",
+  ] as const;
+  const linkBlocksByField = new Map<
+    (typeof linkFields)[number],
+    ContentBlock[]
+  >();
+  for (const field of linkFields) {
+    linkBlocksByField.set(
       field,
-      blocks: take(
+      take(
         (block) =>
           block.field === field &&
           (block.type === "links" ||
             (block.type === "text" && entry.kind !== "threejs-game")),
       ),
-    }))
-    .filter((group) => group.blocks.length > 0);
+    );
+  }
 
-  // 6. Related resources strip (resourceIds)
+  // 6. Related resources fold cleanly into At a glance (Engine inline links + compact Tools chips)
   const resourceIdsBlock = take(
     (block) => block.field === "resourceIds" && block.type === "links",
   )[0];
 
-  // Remaining blocks for access and record-specific details (distribution links
-  // join Play & source; Three.js technical facts and page-cover provenance join Details).
-  const remainingResources = take(
-    (block) =>
-      sectionOf(block) === "resources" || block.field === "distribution",
-  );
-  const remainingGuidance = take(() => true);
+  // Remaining structured blocks (primarily Three.js technical facts)
+  const remainingBlocks = take(() => true);
 
-  // Access icons follow structured metadata in every language.
+  // Primary Hero CTA only — secondary external links stay once in the body below.
   const demoIcon =
     entry.kind === "threejs-game"
       ? "play"
       : gameAccessIcons[displayedGameDemo(entry.data.demo).kind];
-  const actions = heroActions(entry, t).map((action) =>
+  const allHeroActions = heroActions(entry, t).map((action) =>
     entry.kind !== "threejs-game" && action.href === entry.data.demo.url
       ? { ...action, icon: demoIcon }
       : action,
@@ -421,60 +432,125 @@ export function GameDocument({
     const playFirst =
       entry.kind !== "threejs-game" &&
       entry.data.demo.kind === "playable" &&
-      actions[0]?.href === entry.data.demo.url;
-    actions.splice(playFirst ? 1 : 0, 0, {
+      allHeroActions[0]?.href === entry.data.demo.url;
+    allHeroActions.splice(playFirst ? 1 : 0, 0, {
       href: "#record-media-stage",
       label: t("Watch the recording"),
       icon: "play",
     });
   }
-  const primaryAction = actions[0];
-  const secondaryActions = actions.slice(1, 3);
+  const primaryAction = allHeroActions[0];
+  const recordingAction =
+    primaryVideo && primaryAction?.href !== "#record-media-stage"
+      ? allHeroActions.find((action) => action.href === "#record-media-stage")
+      : undefined;
 
-  // Access summary; canonical data-content-field values live in destinations.
-  const demoKindBadge = destinations
-    .find((item) => item.field === "demo")
-    ?.blocks.find((block) => block.type === "text");
-  const sourceScopeBadge = destinations
-    .find((item) => item.field === "source")
-    ?.blocks.find((block) => block.type === "text");
-
-  // Sections present on this record
-  const hasWorkflow = remainingGuidance.length > 0;
-  const hasAccess = Boolean(
-    destinations.length > 0 ||
-    resourceIdsBlock ||
-    remainingResources.length > 0,
+  // Deduplicate all external links across Hero + Body so every URL appears once.
+  const referenceInputs: GameReferenceInput[] = [];
+  const textOnlyReferences: TextContentBlock[] = [];
+  for (const field of linkFields) {
+    const blocks = linkBlocksByField.get(field) || [];
+    for (const block of blocks) {
+      if (block.type === "links") {
+        const icon =
+          field === "demo"
+            ? demoIcon
+            : field === "source"
+              ? "code"
+              : field === "distribution"
+                ? "link"
+                : "book";
+        for (const item of block.items) {
+          referenceInputs.push({
+            field,
+            heading: referenceHeadingFor(field, block.label),
+            label: item.label,
+            url: item.url,
+            note: item.note,
+            noteLanguage: item.noteLanguage,
+            icon,
+          });
+        }
+      } else if (block.type === "text") {
+        textOnlyReferences.push(block);
+      }
+    }
+  }
+  const { heroNotes, references: uniqueReferences } = deduplicateGameLinks(
+    primaryAction?.href,
+    referenceInputs,
   );
-  // Section numbers and outline navigation
+
+  // Resource links fold into At a glance: skip items already linked by attribution,
+  // auto-link matching engines inside Engine, and keep any extra tools as compact chips.
+  const attributionResourceIds = new Set(
+    attributionTargets
+      .filter((href) => href.includes("/resources/"))
+      .map(resourceIdFromUrl),
+  );
+  const allResourceItems: InlineResourceTarget[] =
+    resourceIdsBlock?.type === "links"
+      ? resourceIdsBlock.items.map((item) => {
+          const id = resourceIdFromUrl(item.url);
+          return {
+            id,
+            label: item.label,
+            url: item.url,
+            name: linkedResources[id]?.name,
+          };
+        })
+      : [];
+  const resourceCandidates = allResourceItems.filter(
+    (item) => !attributionResourceIds.has(item.id),
+  );
+  const engineBlock = heroSpecBlocks.find(
+    (block): block is TextContentBlock =>
+      block.field === "engine" && block.type === "text",
+  );
+  const engineLinkResult = linkEngineResources(
+    engineBlock?.value || "",
+    resourceCandidates,
+  );
+  const extraToolResources = resourceCandidates.filter(
+    (item) => !engineLinkResult.linkedUrls.has(normalizeGameUrl(item.url)),
+  );
+
+  // Filter workflow steps to high-signal highlights using canonical English indices
+  const highlightSteps =
+    stepsBlock?.type === "list"
+      ? selectWorkflowHighlightIndices(
+          englishSteps.length === stepsBlock.items.length
+            ? englishSteps
+            : stepsBlock.items,
+        ).map((index) => stepsBlock.items[index])
+      : [];
+  const sourceRepoUrl =
+    entry.kind === "threejs-game"
+      ? entry.data.repository_url
+      : entry.data.source.url;
+
+  const hasBodyDetails = Boolean(
+    aiUseBlock ||
+    highlightSteps.length > 0 ||
+    uniqueReferences.length > 0 ||
+    textOnlyReferences.length > 0 ||
+    remainingBlocks.length > 0,
+  );
+  const bodySectionTitle = makingOf
+    ? t("How it was built")
+    : entry.kind === "threejs-game"
+      ? t("Details")
+      : t("Links & source");
+
+  // Consolidated section numbers: 01 Build / Details, 02 Ratings & discussion
   let sectionNo = 0;
-  const workflowNo = hasWorkflow ? ++sectionNo : 0;
-  const accessNo = hasAccess ? ++sectionNo : 0;
+  const detailsNo = hasBodyDetails ? ++sectionNo : 0;
   const communityNo = hasCommunity ? ++sectionNo : 0;
 
   const outline: RecordOutlineItem[] = [
     { id: "record-intro", label: t("Overview") },
-    ...(hasWorkflow
-      ? [
-          {
-            id: "record-guidance",
-            label: t(
-              entry.kind === "threejs-game" ? "Details" : "How it was built",
-            ),
-          },
-        ]
-      : []),
-    ...(hasAccess
-      ? [
-          {
-            id: "record-resources",
-            label: t(
-              entry.kind === "threejs-game"
-                ? "Links & resources"
-                : "Play & source",
-            ),
-          },
-        ]
+    ...(hasBodyDetails
+      ? [{ id: "record-guidance", label: bodySectionTitle }]
       : []),
     ...(hasCommunity
       ? [{ id: "community", label: t("Ratings & discussion") }]
@@ -484,7 +560,7 @@ export function GameDocument({
       : []),
   ];
 
-  // Scroll spy & sticky subnav CTA visibility
+  // Scroll spy for section navigation
   const outlineKey = outline.map((item) => item.id).join(" ");
   const [active, setActive] = useState<string>("record-intro");
   const [heroPast, setHeroPast] = useState(false);
@@ -528,7 +604,6 @@ export function GameDocument({
     };
   }, [outlineKey]);
 
-  // Keep the selected section visible inside a horizontally scrolling tab bar.
   useEffect(() => {
     const nav = subnavRef.current;
     const tab = nav?.querySelector('[aria-current="location"]');
@@ -545,10 +620,7 @@ export function GameDocument({
     if (lightboxOpen) lightboxRef.current?.showModal();
   }, [lightboxOpen]);
 
-  const engineText = heroSpecBlocks.find(
-    (block): block is TextContentBlock =>
-      block.field === "engine" && block.type === "text",
-  )?.value;
+  const engineText = engineBlock?.value;
 
   return (
     <article
@@ -564,7 +636,6 @@ export function GameDocument({
         className="game-hero"
         data-has-media={primaryImage || primaryVideo ? "true" : "false"}
       >
-        {/* Subtle ambient color bleed derived from the real game screenshot */}
         <div className="game-hero-backdrop" aria-hidden="true">
           {primaryImage ? (
             <img
@@ -579,7 +650,6 @@ export function GameDocument({
         </div>
 
         <div className="game-wrap game-hero-inner">
-          {/* Breadcrumb and catalogue metadata */}
           <div className="game-hero-bar">
             <nav
               className="content-breadcrumb game-breadcrumb"
@@ -604,7 +674,6 @@ export function GameDocument({
             </div>
           </div>
 
-          {/* Editorial Masthead */}
           <div className="game-masthead">
             <h1
               className={`content-title game-title ${titleScale(headingText)}`}
@@ -625,7 +694,6 @@ export function GameDocument({
             ))}
           </div>
 
-          {/* Media with an adjacent action and fact rail */}
           <div className="game-stage" id="record-media-stage">
             <div className="game-stage-media">
               {primaryImage ? (
@@ -719,7 +787,6 @@ export function GameDocument({
                 </div>
               )}
 
-              {/* Direct screenshot metadata strip (capture date, review date, original creator image) */}
               {mediaMetaBlocks.length > 0 && (
                 <div className="game-media-meta">
                   {mediaMetaBlocks.map((block, index) =>
@@ -761,7 +828,6 @@ export function GameDocument({
                 </div>
               )}
 
-              {/* Any secondary screenshots/videos */}
               {extraMedia.length > 0 && (
                 <div className="game-extra-media">
                   {extraMedia.map((block, index) => (
@@ -775,44 +841,48 @@ export function GameDocument({
               )}
             </div>
 
-            {/* Actions and at-a-glance facts */}
+            {/* Single primary action + At-a-glance specs with integrated tool links */}
             <aside className="game-console" aria-labelledby={specHeadingId}>
               <div className="game-console-top">
-                {actions.length > 0 && (
+                {primaryAction && (
                   <div className="game-console-actions">
-                    {primaryAction && (
+                    <ActionLink
+                      href={primaryAction.href}
+                      className="button button-primary game-cta-primary"
+                    >
+                      <ActionGlyph icon={primaryAction.icon} />
+                      <span>{primaryAction.label}</span>
+                      <ArrowUpRight
+                        size={16}
+                        className="game-cta-arrow"
+                        aria-hidden="true"
+                      />
+                    </ActionLink>
+                    {recordingAction && (
                       <ActionLink
-                        href={primaryAction.href}
-                        className="button button-primary game-cta-primary"
+                        href={recordingAction.href}
+                        className="game-cta-secondary"
                       >
-                        <ActionGlyph icon={primaryAction.icon} />
-                        <span>{primaryAction.label}</span>
-                        <ArrowUpRight
-                          size={16}
-                          className="game-cta-arrow"
-                          aria-hidden="true"
-                        />
+                        <ActionGlyph icon={recordingAction.icon} />
+                        <span>{recordingAction.label}</span>
                       </ActionLink>
                     )}
-                    {secondaryActions.length > 0 && (
-                      <div className="game-cta-secondary-list">
-                        {secondaryActions.map((action) => (
-                          <ActionLink
-                            key={action.href}
-                            href={action.href}
-                            className="game-cta-secondary"
-                          >
-                            <ActionGlyph icon={action.icon} />
-                            <span>{action.label}</span>
-                            <ArrowUpRight
-                              size={14}
-                              className="game-cta-arrow"
-                              aria-hidden="true"
-                            />
-                          </ActionLink>
-                        ))}
-                      </div>
-                    )}
+                    {heroNotes.map((note, index) => {
+                      const rendered = t(note.text);
+                      return (
+                        <p
+                          key={`hero-note-${index}`}
+                          className="game-cta-note"
+                          lang={
+                            note.language === "zh" || rendered !== note.text
+                              ? undefined
+                              : "en"
+                          }
+                        >
+                          {rendered}
+                        </p>
+                      );
+                    })}
                   </div>
                 )}
 
@@ -821,22 +891,6 @@ export function GameDocument({
                     <h2 id={specHeadingId} className="game-console-label">
                       {t("At a glance")}
                     </h2>
-                    {(demoKindBadge || sourceScopeBadge) && (
-                      <div className="game-console-pills" aria-hidden="true">
-                        {demoKindBadge?.type === "text" && (
-                          <span
-                            className={`game-status-pill${primaryAction?.icon === "play" ? " is-playable" : ""}`}
-                          >
-                            {t(demoKindBadge.value)}
-                          </span>
-                        )}
-                        {sourceScopeBadge?.type === "text" && (
-                          <span className="game-status-pill">
-                            {t(sourceScopeBadge.value)}
-                          </span>
-                        )}
-                      </div>
-                    )}
                   </div>
 
                   <dl className="game-spec-list">
@@ -848,7 +902,24 @@ export function GameDocument({
                       >
                         <dt>{t(block.label || "")}</dt>
                         <dd lang={block.language === "en" ? "en" : undefined}>
-                          {block.type === "list" ? (
+                          {block.field === "engine" && block.type === "text" ? (
+                            engineLinkResult.segments.map((segment, segIdx) =>
+                              segment.type === "link" ? (
+                                <span
+                                  key={`${segIdx}-${segment.url}`}
+                                  className="game-spec-engine-link"
+                                >
+                                  <ContentLink href={segment.url}>
+                                    {segment.text}
+                                  </ContentLink>
+                                </span>
+                              ) : (
+                                <Fragment key={segIdx}>
+                                  {t(segment.text)}
+                                </Fragment>
+                              ),
+                            )
+                          ) : block.type === "list" ? (
                             <ul className="game-spec-chips">
                               {block.items.map((item, itemIndex) => {
                                 const to =
@@ -871,6 +942,25 @@ export function GameDocument({
                         </dd>
                       </div>
                     ))}
+                    {extraToolResources.length > 0 && (
+                      <div
+                        className="game-spec-row is-list"
+                        data-content-field="resourceIds"
+                      >
+                        <dt>{t("Tools")}</dt>
+                        <dd>
+                          <ul className="game-spec-chips">
+                            {extraToolResources.map((item) => (
+                              <li key={item.id}>
+                                <ContentLink href={item.url}>
+                                  {t(item.label)}
+                                </ContentLink>
+                              </li>
+                            ))}
+                          </ul>
+                        </dd>
+                      </div>
+                    )}
                     {track && entry.kind !== "threejs-game" && (
                       <div className="game-spec-row is-track">
                         <dt>{t("Track")}</dt>
@@ -880,29 +970,12 @@ export function GameDocument({
                   </dl>
                 </div>
               </div>
-
-              {(hasAccess || hasCommunity) && (
-                <div className="game-console-foot">
-                  {hasAccess && (
-                    <a href="#record-resources" className="game-console-jump">
-                      <span>{t("Jump to links & controls")}</span>
-                      <ArrowDown size={13} aria-hidden="true" />
-                    </a>
-                  )}
-                  {hasCommunity && (
-                    <a href="#community" className="game-console-jump">
-                      <span>{t("Skip to ratings")}</span>
-                      <ArrowDown size={13} aria-hidden="true" />
-                    </a>
-                  )}
-                </div>
-              )}
             </aside>
           </div>
         </div>
       </header>
 
-      {/* Section navigation */}
+      {/* Slim section navigation (no duplicate Play button) */}
       {outline.length > 1 && (
         <div
           className={`game-subnav${heroPast ? " is-stuck" : ""}`}
@@ -938,52 +1011,103 @@ export function GameDocument({
                 );
               })}
             </nav>
-
-            {primaryAction && (
-              <div className="game-subnav-cta">
-                <span className="game-subnav-title">{headingText}</span>
-                <ActionLink
-                  href={primaryAction.href}
-                  className="button button-primary game-subnav-button"
-                >
-                  <ActionGlyph icon={primaryAction.icon} />
-                  <span>
-                    {primaryAction.icon === "play"
-                      ? t("Play")
-                      : primaryAction.icon === "download"
-                        ? t("Download")
-                        : primaryAction.icon === "code"
-                          ? t("Source")
-                          : t("Open")}
-                  </span>
-                </ActionLink>
-              </div>
-            )}
           </div>
         </div>
       )}
 
-      {/* Reading sections */}
+      {/* Consolidated reading sections */}
       <div className="game-wrap game-sections">
-        {/* SECTION 01: Record-specific details (Three.js technical facts) */}
-        {hasWorkflow && (
+        {/* SECTION 01: Build notes, unique highlights, and deduplicated links */}
+        {hasBodyDetails && (
           <section
             className="game-section game-workflow record-section record-guidance"
             id="record-guidance"
             aria-labelledby="game-workflow-heading"
           >
             <GameSectionHeader
-              index={workflowNo}
+              index={detailsNo}
               id="game-workflow-heading"
-              title={t(
-                entry.kind === "threejs-game" ? "Details" : "How it was built",
-              )}
+              title={bodySectionTitle}
             />
 
-            {/* Technical facts, primarily for Three.js records */}
-            {remainingGuidance.length > 0 && (
+            {(aiUseBlock ||
+              highlightSteps.length > 0 ||
+              uniqueReferences.length > 0 ||
+              textOnlyReferences.length > 0) && (
+              <div className="game-ledger">
+                {aiUseBlock && aiUseBlock.type === "text" && (
+                  <section
+                    className="game-dest-card is-narrative"
+                    data-content-field={aiUseBlock.field}
+                  >
+                    <div className="game-dest-head">
+                      <h3 className="game-dest-kicker">
+                        <span>{t(aiUseBlock.label || "")}</span>
+                      </h3>
+                    </div>
+                    <p
+                      className="game-narrative-copy"
+                      lang={aiUseBlock.language === "en" ? "en" : undefined}
+                    >
+                      {t(aiUseBlock.value)}
+                    </p>
+                  </section>
+                )}
+
+                {highlightSteps.length > 0 && (
+                  <section
+                    className="game-dest-card is-highlights"
+                    data-content-field="steps"
+                  >
+                    <div className="game-dest-head">
+                      <h3 className="game-dest-kicker">
+                        <span>{t("What’s worth inspecting")}</span>
+                      </h3>
+                    </div>
+                    <ul
+                      className="game-highlights-list"
+                      lang={stepsBlock?.language === "en" ? "en" : undefined}
+                    >
+                      {highlightSteps.map((step, index) => (
+                        <StepHighlightItem
+                          key={`${index}-${step}`}
+                          text={t(step)}
+                          sourceUrl={sourceRepoUrl}
+                        />
+                      ))}
+                    </ul>
+                  </section>
+                )}
+
+                {uniqueReferences.map((item) => (
+                  <GameReferenceRow key={item.key} item={item} />
+                ))}
+
+                {textOnlyReferences.map((block, index) => (
+                  <section
+                    key={`${block.field}-text-${index}`}
+                    className={`game-dest-card is-${block.field}`}
+                    data-content-field={block.field}
+                  >
+                    <div className="game-dest-head">
+                      <h3 className="game-dest-kicker">
+                        <span>{t(block.label || "")}</span>
+                      </h3>
+                    </div>
+                    <p
+                      className="game-dest-note"
+                      lang={block.language === "en" ? "en" : undefined}
+                    >
+                      {t(block.value)}
+                    </p>
+                  </section>
+                ))}
+              </div>
+            )}
+
+            {remainingBlocks.length > 0 && (
               <div className="game-tech-grid">
-                {remainingGuidance.map((block, index) =>
+                {remainingBlocks.map((block, index) =>
                   block.type === "facts" ? (
                     <section
                       key={`${block.field}-${index}`}
@@ -1007,124 +1131,14 @@ export function GameDocument({
           </section>
         )}
 
-        {/* SECTION 02: PLAY, SOURCE & RELATED RESOURCES */}
-        {hasAccess && (
-          <section
-            className="game-section game-access record-section record-resources"
-            id="record-resources"
-            aria-labelledby="game-access-heading"
-          >
-            <GameSectionHeader
-              index={accessNo}
-              id="game-access-heading"
-              title={t(
-                entry.kind === "threejs-game"
-                  ? "Links & resources"
-                  : "Play & source",
-              )}
-            />
-
-            {destinations.length > 0 && (
-              <div className="game-destination-grid">
-                {destinations.map((dest, index) => (
-                  <GameDestination
-                    key={dest.field}
-                    field={dest.field}
-                    blocks={dest.blocks}
-                    demoIcon={demoIcon}
-                    featured={index === 0}
-                  />
-                ))}
-              </div>
-            )}
-
-            {resourceIdsBlock && resourceIdsBlock.type === "links" && (
-              <section
-                className="game-resources-strip"
-                data-content-field={resourceIdsBlock.field}
-              >
-                <div className="game-resources-head">
-                  <h3>{t(resourceIdsBlock.label)}</h3>
-                  <span className="game-count">
-                    {resourceIdsBlock.items.length}
-                  </span>
-                </div>
-                <ul className="game-resources-grid">
-                  {resourceIdsBlock.items.map((item, index) => {
-                    const id = resourceIdFromUrl(item.url);
-                    const info = linkedResources[id];
-                    return (
-                      <li key={`${index}-${item.url}`}>
-                        <ContentLink href={item.url}>
-                          <span className="game-resource-tile">
-                            {info?.identity?.asset ? (
-                              <ResourceIcon
-                                resourceId={info.resource.id}
-                                identity={info.identity}
-                                size={36}
-                              />
-                            ) : (
-                              <span
-                                className="game-resource-fallback"
-                                aria-hidden="true"
-                              >
-                                <Layers size={18} />
-                              </span>
-                            )}
-                            <span className="game-resource-body">
-                              <span className="game-resource-title">
-                                <span>{t(item.label)}</span>
-                                <ArrowUpRight size={14} aria-hidden="true" />
-                              </span>
-                              {info?.summary && (
-                                <span className="game-resource-summary">
-                                  {info.summary}
-                                </span>
-                              )}
-                            </span>
-                          </span>
-                        </ContentLink>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </section>
-            )}
-
-            {remainingResources.length > 0 && (
-              <div className="game-tech-grid">
-                {remainingResources.map((block, index) =>
-                  block.type === "facts" ? (
-                    <section
-                      key={`${block.field}-${index}`}
-                      className="game-tech-card"
-                      data-content-field={block.field}
-                    >
-                      <h3 className="game-card-title">{t(block.label)}</h3>
-                      <ProvenanceFacts items={block.items} />
-                    </section>
-                  ) : (
-                    <div
-                      key={`${block.field}-${index}`}
-                      className="game-tech-card"
-                    >
-                      <ContentBlockView block={block} heading="h2" />
-                    </div>
-                  ),
-                )}
-              </div>
-            )}
-          </section>
-        )}
-
-        {/* SECTION 04: COMMUNITY RATINGS & DISCUSSION */}
+        {/* SECTION 02: Compact Ratings & Discussion */}
         {isValidElement(children)
           ? cloneElement(children as ReactElement<{ sectionIndex?: number }>, {
               sectionIndex: communityNo || undefined,
             })
           : children}
 
-        {/* SECTION 05: KEEP EXPLORING — RELATED GAMES */}
+        {/* KEEP EXPLORING — RELATED GAMES */}
         {relatedGames.length > 0 && (
           <section
             id="record-related"
@@ -1191,7 +1205,6 @@ export function GameDocument({
         )}
       </div>
 
-      {/* Native modal keeps focus with the screenshot until it closes. */}
       {lightboxOpen && primaryImage && (
         <dialog
           ref={lightboxRef}
