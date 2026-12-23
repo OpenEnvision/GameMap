@@ -15,6 +15,12 @@ export const pages = {
     title: "My account",
     nav: "hidden",
   },
+  privacy: {
+    path: "/privacy/",
+    module: "routes/privacy.tsx",
+    title: "Privacy Policy",
+    nav: "hidden",
+  },
   submit: {
     path: "/submit/",
     module: "routes/submit.tsx",

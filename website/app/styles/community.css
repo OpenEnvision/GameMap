@@ -723,6 +723,61 @@ html[lang="zh-CN"] .community-page .page-heading h1 {
 .community-oauth-icon {
   flex: none;
 }
+.legal-page {
+  max-width: 760px;
+  padding: clamp(32px, 5vw, 72px) 0 clamp(80px, 10vw, 140px);
+}
+.legal-eyebrow {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+.legal-sections {
+  display: grid;
+  gap: 28px;
+  margin-top: 32px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+.legal-sections h2 {
+  margin: 0 0 10px;
+  font-size: clamp(19px, 2vw, 23px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.legal-sections p,
+.legal-sections li {
+  color: var(--body);
+  font-size: 15px;
+  line-height: 1.75;
+}
+.legal-sections p + p {
+  margin-top: 10px;
+}
+.legal-sections ul {
+  display: grid;
+  gap: 10px;
+  margin: 12px 0 0;
+  padding-left: 20px;
+}
+.legal-sections a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.legal-sections a:hover {
+  color: var(--accent);
+}
+.legal-back {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
 .community-profile-heading {
   display: flex;
   align-items: center;

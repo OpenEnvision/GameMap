@@ -389,6 +389,7 @@ export function SiteFooter() {
             <small>OpenEnvision X Tencent</small>
           </p>
           <div className="footer-links">
+            <Link to="/privacy/">{t("Privacy Policy")}</Link>
             <a
               href="https://github.com/OpenEnvision/GameMap/blob/main/docs/reference/media-sources.md"
               target="_blank"
