@@ -207,7 +207,7 @@ GameMap deploys directly to **GitHub Pages** via `.github/workflows/deploy-pages
 | Mode | Configuration | Capabilities |
 | --- | --- | --- |
 | Static GitHub Pages | Default `npm run build` | Pre-rendered EN/ZH site, offline search, downloadable JSON catalogs, zero backend. |
-| Zero-server hybrid community | `npm run build:community-direct` + `supabase/direct-mode/schema.sql` and `enable-supabase-direct.sql` | Adds email/GitHub sign-in, 5-star ratings, comments, reports, screenshot submissions, and browser moderation via Supabase Cloud. |
+| Zero-server hybrid community | `npm run build:community-direct` + `supabase/direct-mode/schema.sql` and `enable-supabase-direct.sql` | Adds email, Google, GitHub, and Hugging Face sign-in, 5-star ratings, comments, reports, screenshot submissions, and browser moderation via Supabase Cloud. |
 
 GitHub repository settings for Pages publishing:
 

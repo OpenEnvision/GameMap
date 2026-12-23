@@ -5,6 +5,9 @@ name: Deploy GameMap to GitHub Pages
 # GitHub Settings -> Secrets and variables -> Actions -> Variables:
 #   GAMEMAP_SUPABASE_URL
 #   GAMEMAP_SUPABASE_PUBLISHABLE_KEY
+# Optional Repository Variable for Hugging Face Custom OIDC sign-in (auto-detected if
+# community_direct_oauth_providers() is installed and custom:huggingface is enabled):
+#   GAMEMAP_SUPABASE_HUGGINGFACE_PROVIDER
 # When unset (for example on forks), the workflow deploys a clean static build.
 
 on:
@@ -59,6 +62,7 @@ jobs:
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
           VITE_SUPABASE_URL: ${{ vars.GAMEMAP_SUPABASE_URL }}
           VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.GAMEMAP_SUPABASE_PUBLISHABLE_KEY }}
+          VITE_SUPABASE_HUGGINGFACE_PROVIDER: ${{ vars.GAMEMAP_SUPABASE_HUGGINGFACE_PROVIDER }}
       - name: Validate built website
         run: npm run check:build
       - name: Upload GitHub Pages artifact

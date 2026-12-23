@@ -207,7 +207,7 @@ GameMap 通过 `.github/workflows/deploy-pages.yml` 直接部署到 **GitHub Pag
 | 模式 | 配置方式 | 能力 |
 | --- | --- | --- |
 | 纯静态 GitHub Pages | 默认 `npm run build` | 中英双语预渲染站点、离线搜索、可下载 JSON 目录，零后端。 |
-| 零服务器混合社区模式 | `npm run build:community-direct` + `supabase/direct-mode/schema.sql` 与 `enable-supabase-direct.sql` | 借助 Supabase Cloud 启用邮箱/GitHub 登录、五星评分、评论、举报、截图投稿与浏览器端审核。 |
+| 零服务器混合社区模式 | `npm run build:community-direct` + `supabase/direct-mode/schema.sql` 与 `enable-supabase-direct.sql` | 借助 Supabase Cloud 启用邮箱、Google、GitHub 与 Hugging Face 登录、五星评分、评论、举报、截图投稿与浏览器端审核。 |
 
 GitHub 仓库的 Pages 发布设置路径：
 

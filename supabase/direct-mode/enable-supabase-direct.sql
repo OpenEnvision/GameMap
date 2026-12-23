@@ -132,15 +132,76 @@ begin
   return jsonb_build_object('synced', jsonb_array_length(p_games));
 end $$;
 
+-- 3b. Public read-only discovery of enabled Supabase Custom OAuth / OIDC provider identifiers
+--     (e.g. 'custom:huggingface'), since /auth/v1/settings only reports built-in providers.
+create or replace function public.community_direct_oauth_providers() returns text[]
+language plpgsql stable security definer set search_path = '' as $$
+declare
+  providers text[] := '{}'::text[];
+begin
+  if to_regclass('auth.custom_oauth_providers') is not null then
+    execute 'select coalesce(array_agg(lower(identifier) order by identifier), ''{}''::text[]) from auth.custom_oauth_providers where enabled = true'
+      into providers;
+  end if;
+  return coalesce(providers, '{}'::text[]);
+end $$;
+
+-- 3c. Derive initial display_name for new OAuth users (Google / GitHub / Hugging Face) from auth metadata
+--     without overwriting existing customized profiles.
+create or replace function public.community_profile(p_name text default null) returns jsonb
+language plpgsql security definer set search_path = '' as $$
+declare
+  actor uuid := community.require_user();
+  profile community.profiles;
+  default_name text;
+begin
+  if p_name is not null and (length(trim(p_name)) not between 1 and 40 or p_name ~ '[[:cntrl:]]') then
+    raise exception 'Invalid display name';
+  end if;
+  select left(
+    trim(
+      regexp_replace(
+        coalesce(
+          nullif(trim(u.raw_user_meta_data ->> 'display_name'), ''),
+          nullif(trim(u.raw_user_meta_data ->> 'full_name'), ''),
+          nullif(trim(u.raw_user_meta_data ->> 'name'), ''),
+          nullif(trim(u.raw_user_meta_data ->> 'preferred_username'), ''),
+          nullif(trim(u.raw_user_meta_data ->> 'user_name'), ''),
+          'Player'
+        ),
+        '[[:cntrl:]]+',
+        '',
+        'g'
+      )
+    ),
+    40
+  )
+  into default_name
+  from auth.users u
+  where u.id = actor;
+  insert into community.profiles (user_id, display_name)
+  values (actor, coalesce(nullif(trim(p_name), ''), nullif(default_name, ''), 'Player'))
+  on conflict (user_id) do nothing;
+  if p_name is not null then
+    update community.profiles set display_name = trim(p_name) where user_id = actor;
+  end if;
+  select * into profile from community.profiles where user_id = actor;
+  return jsonb_build_object('id', actor, 'displayName', profile.display_name);
+end $$;
+
 -- 4. Grant browser-callable RPC execution to authenticated users (protected by require_user() + advisory-lock quotas).
 revoke all on function
   public.community_direct_is_moderator(),
+  public.community_direct_oauth_providers(),
   public.community_direct_register_upload(text, bigint, integer, integer),
   public.community_direct_upload_owner(text),
   public.community_direct_sync_games(jsonb)
 from public, anon, authenticated;
 
-grant execute on function public.community_direct_is_moderator() to anon, authenticated;
+grant execute on function
+  public.community_direct_is_moderator(),
+  public.community_direct_oauth_providers()
+to anon, authenticated;
 
 grant execute on function
   public.community_profile(text),

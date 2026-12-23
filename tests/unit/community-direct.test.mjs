@@ -41,10 +41,17 @@ test("renderDirectModeSQL includes standalone schema by default and guards catal
     /create or replace function public\.community_direct_is_moderator/i,
   );
   assert.match(fresh, /to_regclass\('catalog\.memberships'\)/i);
+  assert.match(
+    fresh,
+    /create or replace function public\.community_direct_oauth_providers/i,
+  );
+  assert.match(fresh, /to_regclass\('auth\.custom_oauth_providers'\)/i);
+  assert.match(fresh, /raw_user_meta_data ->> 'preferred_username'/i);
 
   const upgrade = await renderDirectModeSQL({ upgradeOnly: true });
   assert.doesNotMatch(upgrade, /create schema if not exists community/i);
   assert.match(upgrade, /community_direct_register_upload/i);
+  assert.match(upgrade, /community_direct_oauth_providers/i);
 });
 
 test("direct client deduplicates concurrent token refreshes", async () => {
@@ -191,4 +198,142 @@ test("direct client syncs games from compact community-games.json before falling
   assert.deepEqual(result, { synced: 1 });
   assert.ok(requestedUrls.includes("/GameMap/community-games.json"));
   assert.ok(!requestedUrls.some((u) => u.includes("content-manifest.json")));
+});
+
+test("direct client detects Google, GitHub, and custom Hugging Face OIDC providers and builds PKCE authorize URLs", async () => {
+  const { createDirectCommunityClient } = await loadDirectClient();
+  const storage = memoryStorage();
+  const fetcher = async (url) => {
+    const target = String(url);
+    if (target.endsWith("/auth/v1/settings")) {
+      return new Response(
+        JSON.stringify({
+          external: { google: true, github: true },
+          disable_signup: false,
+        }),
+        { status: 200 },
+      );
+    }
+    if (target.endsWith("/rpc/community_direct_oauth_providers")) {
+      return new Response(JSON.stringify(["custom:hf"]), { status: 200 });
+    }
+    return new Response("{}", { status: 404 });
+  };
+  const client = createDirectCommunityClient({
+    supabaseUrl: "https://example.supabase.co",
+    publishableKey: "sb_publishable_test",
+    basePath: "/GameMap/",
+    fetcher,
+    storage,
+  });
+
+  const config = await client.request("/config");
+  assert.deepEqual(config, {
+    configured: true,
+    google: true,
+    github: true,
+    huggingface: true,
+    signup: true,
+  });
+
+  const googleUrl = new URL(
+    await client.startOAuthLogin("google", "/examples/"),
+  );
+  assert.equal(googleUrl.pathname, "/auth/v1/authorize");
+  assert.equal(googleUrl.searchParams.get("provider"), "google");
+  assert.equal(googleUrl.searchParams.get("code_challenge_method"), "s256");
+  assert.ok(googleUrl.searchParams.get("code_challenge"));
+
+  const githubUrl = new URL(
+    await client.startOAuthLogin("github", "/examples/"),
+  );
+  assert.equal(githubUrl.searchParams.get("provider"), "github");
+
+  const hfUrl = new URL(
+    await client.startOAuthLogin("huggingface", "/examples/"),
+  );
+  assert.equal(hfUrl.searchParams.get("provider"), "custom:hf");
+  const storedPkce = JSON.parse(
+    storage.getItem("gamemap.community.direct.pkce.v1"),
+  );
+  assert.equal(storedPkce.provider, "huggingface");
+  assert.ok(storedPkce.verifier);
+});
+
+test("direct client respects explicit huggingFaceProvider override even when RPC is unavailable", async () => {
+  const { createDirectCommunityClient } = await loadDirectClient();
+  const fetcher = async (url) => {
+    const target = String(url);
+    if (target.endsWith("/auth/v1/settings")) {
+      return new Response(
+        JSON.stringify({
+          external: { google: false, github: true },
+          disable_signup: false,
+        }),
+        { status: 200 },
+      );
+    }
+    return new Response(JSON.stringify({ message: "Not found" }), {
+      status: 404,
+    });
+  };
+  const client = createDirectCommunityClient({
+    supabaseUrl: "https://example.supabase.co",
+    publishableKey: "sb_publishable_test",
+    basePath: "/GameMap/",
+    huggingFaceProvider: "custom:huggingface",
+    fetcher,
+    storage: memoryStorage(),
+  });
+
+  const config = await client.request("/config");
+  assert.deepEqual(config, {
+    configured: true,
+    google: false,
+    github: true,
+    huggingface: true,
+    signup: true,
+  });
+
+  const hfUrl = new URL(
+    await client.startOAuthLogin("huggingface", "/submit/"),
+  );
+  assert.equal(hfUrl.searchParams.get("provider"), "custom:huggingface");
+});
+
+test("direct client surfaces OAuth callback errors and cleans error query parameters", async () => {
+  const { createDirectCommunityClient } = await loadDirectClient();
+  let replacedUrl = null;
+  const originalWindow = globalThis.window;
+  globalThis.window = {
+    location: {
+      href: "https://openenvision.org/GameMap/account/?error=access_denied&error_description=User+cancelled+login&returnTo=%2Fexamples%2F",
+      origin: "https://openenvision.org",
+      assign: () => {},
+    },
+    history: {
+      replaceState: (_state, _title, nextUrl) => {
+        replacedUrl = nextUrl;
+      },
+    },
+  };
+  try {
+    const client = createDirectCommunityClient({
+      supabaseUrl: "https://example.supabase.co",
+      publishableKey: "sb_publishable_test",
+      basePath: "/GameMap/",
+      fetcher: async () => new Response("{}", { status: 200 }),
+      storage: memoryStorage(),
+    });
+    const session = await client.request("/session");
+    assert.deepEqual(session, {
+      user: null,
+      configured: true,
+      authError: "User cancelled login",
+    });
+    assert.equal(replacedUrl, "/GameMap/account/?returnTo=%2Fexamples%2F");
+  } finally {
+    if (originalWindow === undefined) delete globalThis.window;
+    else globalThis.window = originalWindow;
+  }
 });
