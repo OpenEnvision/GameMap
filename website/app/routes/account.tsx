@@ -871,6 +871,10 @@ export default function Account() {
                   )}
                 </p>
               )}
+              <p className="community-muted">
+                {t("Read how account and OAuth data are handled in our")}{" "}
+                <Link to="/privacy/">{t("Privacy Policy")}</Link>.
+              </p>
             </>
           )}
           {activeError && (
