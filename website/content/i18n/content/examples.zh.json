@@ -1381,5 +1381,335 @@
       "追踪地面隐藏的发光全息异常点，同时警惕昏暗大厅中潜行的黑影实体。",
       "阅读作者的 itch.io 开发日志，了解使用 Claude 搭建 Three.js 恐怖游戏循环的具体过程。"
     ]
+  },
+  "example:tailfin-flight-sim": {
+    "title": "Tailfin（浏览器全球飞行模拟器）",
+    "description": "一款基于 Three.js 与 WebGPU 的开源浏览器全球飞行模拟器：内置程序化地形、体积云、空气动力操控与空中航拍模式，打开浏览器即可飞跃世界各地。",
+    "aiUse": "作者 @gofelixpy 在 X 的 GPT-6.3 Astra 展示帖中公开本作，开源仓库同时包含 Codex 协作分支与编码代理工作流说明（MIT 协议，2026 年 12 月 23 日核验）。",
+    "steps": [
+      "在桌面浏览器中打开在线 WebGPU 飞行版，选择瑞士阿尔卑斯或罗弗敦群岛等风景航线起飞。",
+      "测试油门、俯仰、滚转与航拍视角，体验穿越体积云层与山地地形的飞行手感。",
+      "查阅 MIT 开源 TypeScript 仓库，研究地形流式加载、飞行物理与 WebGPU 着色器的模块结构。"
+    ]
+  },
+  "example:koenji-station-tokyo-platform": {
+    "title": "Kōenji Station（东京高圆寺站 2026/2126 漫游）",
+    "description": "以第一或第三人称漫步东京高圆寺站黄昏月台：细看 2026 年的自动贩卖机、站台门与站牌细节，并一键穿越至一百年后的 2126 年夏日未来月台。",
+    "aiUse": "作者 @norio 在 X 上作为 GPT-6.3 Astra 案例发布了这座 Three.js 东京车站漫游项目，并在 GitHub 以 MIT 协议开源完整 TypeScript 源码（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开 GitHub Pages 在线版本，使用 WASD 与鼠标在 2026 年黄昏月台上自由漫步。",
+      "按 T 键在 2026 与 2126 两个时代间切换，对比光照、站牌与站台建筑的变化。",
+      "阅读 MIT 开源 TypeScript 仓库，了解车站道具建模、黄昏光影与 VRM 角色切换的实现方式。"
+    ]
+  },
+  "example:cdmx-eagle-tenochtitlan": {
+    "title": "CDMX Eagle（1519 特诺奇蒂特兰雄鹰飞行）",
+    "description": "化身雄鹰翱翔在 1519 年的特诺奇蒂特兰上空：贴着阳光映照的运河滑翔、穿梭街巷、用利爪蹬墙借力，并拉升越过湖中神庙金字塔与远方群山。",
+    "aiUse": "作者 @eminimnim 在 X 上分享了这款由 GPT-6.3 Astra 构建的 WebGPU 雄鹰飞行游戏，并在 GitHub 以 MIT 协议公开源码、美术素材与设计提示词（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开 GitHub Pages 在线版，沿主运河贴水滑翔并体验振翅、俯冲与蹬墙腾跃操作。",
+      "尝试拟真飞行模式（?flight=realistic），拉升越过中央神庙俯瞰整个湖盆与城邦全景。",
+      "查看 MIT 仓库中的飞行控制代码与设计提示词文件，了解程序化古城与操控手感的构建过程。"
+    ]
+  },
+  "example:gensokyo-3d-skywalk": {
+    "title": "幻想乡 3D · Gensokyo 3D（33 区域实时漫游）",
+    "description": "零手捏模型、纯代码生成的完整 3D 东方幻想乡：无缝连通博丽神社、人间之里、红魔馆至月之都等 33 处区域与 2,863 间可进入室内，提供开源 C++/D3D11 Windows 实时漫游版与 35 个 Blender 工程。",
+    "aiUse": "仓库 README 明确说明：前期仅用概念图定调后，全部程序化建模脚本、C++/D3D11 实时漫游引擎与 76 个镜头运镜代码均由 GPT-6.3 Astra 编写，贴图与环境球来自 Poly Haven（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "从 GitHub Releases 下载 Windows 实时漫游版（Play-Gensokyo.exe），在 33 处无缝连通区域间自由飞行探索。",
+      "查阅仓库中 MIT 开源的 C++/D3D11 渲染引擎源码与 35 个程序化 Blender 场景脚本。",
+      "对比程序化建筑生成脚本与原生实时渲染器的分层设计方式。"
+    ]
+  },
+  "example:tokyo-subway-simulator-13": {
+    "title": "Tokyo Subway Simulator（东京地铁全 13 线模拟器）",
+    "description": "在浏览器中乘车或亲自驾驶东京地铁全 13 条线路：基于真实地理轨迹建模，内置模拟时刻表调度、驾驶台仪表、指差确认提示与 Web Audio 合成音效。",
+    "aiUse": "仓库 README 明确说明本作使用 Codex、TypeScript、Three.js 与 Web Audio 构建，并被多个 GPT-6.3 Astra 案例榜单作为代表性模拟器收录（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开在线版本，在东京 13 条地铁线路中任选一条体验乘客视角或司机驾驶台模式。",
+      "操作加速与制动按时刻表停靠站台，体验快速列车班次与 1×/2×/4× 时间倍速。",
+      "查阅 MIT 开源 TypeScript 仓库，了解地理轨道样条生成、驾驶台仪表与站台标识系统的实现。"
+    ]
+  },
+  "example:salmon-run-webgpu": {
+    "title": "Salmon Run（三文鱼片逆流 WebGPU）",
+    "description": "灵感来自“三文鱼片逆流而上”梗图的 WebGPU 创意动作游戏：扮演一片鲜活三文鱼片在森林溪流中逆流冲刺，潜过倒木、跃出水面并挑战急流障碍。",
+    "aiUse": "作者 @petergostev 在 README 中明确注明本作由 GPT-6.3 Astra 在 Codex 中完成，并在 DEVELOPMENT.md 公开了完整的开发与 API 成本账单（约 193 美元 API 等价成本，2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开在线试玩版，操控三文鱼片逆流而上，掌握时机跃过倒木或下潜避开水面障碍。",
+      "按 G 键切换画质预设，观察水面上下分割折射与动态水花着色效果。",
+      "阅读 MIT 仓库中的 DEVELOPMENT.md，查看 GPT-6.3 Astra + Codex 的详细迭代与成本记录。"
+    ]
+  },
+  "example:mossmere-astra": {
+    "title": "Mossmere（云端鲸背奇幻微缩城）",
+    "description": "漫游一座悬浮于微风之上的奇幻微缩世界：在托起露台村落的飞天巨鲸、黄昏海港、旅馆与合唱大厅间自由穿行，体验多幕探索故事。",
+    "aiUse": "作者 Ethan Mollick（@emollick）在 X 上发布了这款由 GPT-6.3 Astra 生成的互动奇幻世界，并在 GitHub 以 MIT 协议开源完整代码（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开 GitHub Pages 在线版，在云端奇幻微缩城中自由旋转视角或步行游览。",
+      "尝试直接跳转至飞天巨鲸（?saga=clouds）或黄昏场景（?scene=twilight）等特色章节。",
+      "浏览 MIT 开源仓库，研究程序化微缩生态场景与多场景书签的组织架构。"
+    ]
+  },
+  "example:storm-run-lighthouse": {
+    "title": "Storm Run（暴风雨夜木船返航）",
+    "description": "在电闪雷鸣与滔天巨浪中掌舵木质渔船 Mairi：顶着狂风暴雨调整航向、迎浪稳船，穿越暗夜怒海驶向远方的灯塔海港。",
+    "aiUse": "作者 @prasenx（StarKnightt）在 X 上分享了这款由 GPT-6.3 Astra 按单一目标打造的暴风雨航海游戏，并在 GitHub 公开完整浏览器源码（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开 GitHub Pages 在线版，盯紧远处灯塔光束，在翻涌巨浪中掌控木船航向。",
+      "观察实时海浪高度场、雨幕、闪电照明与船体浮力摇摆之间的联动效果。",
+      "阅读 GitHub 仓库中的海洋着色器与船体物理代码。"
+    ]
+  },
+  "example:barovia-astra-fpv": {
+    "title": "BaroviAstra（巴洛维亚迷雾 3D 无人机漫游）",
+    "description": "在 WebGL 2 浏览器中操控第一人称无人机或开启导览航线，飞跃大雾弥漫的哥特风格巴洛维亚雪峰与拉文洛夫特城堡。",
+    "aiUse": "作者 @theLazyLuigi 在 X 上以 GPT-6.3 Astra 作品发布了这款哥特城堡 3D 航拍模拟器，并在 GitHub 公开完整 TypeScript/WebGL 2 源码（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开 GitHub Pages 在线版，体验自由无人机第一人称飞行与自动导览航线（如 ?route=13）。",
+      "环绕白雪覆盖的拉文洛夫特城堡尖塔飞行，观察哥特雾气与远景层次渲染。",
+      "查阅 TypeScript 开源仓库，了解大型地标建模与样条飞行路径的组装方式。"
+    ]
+  },
+  "example:breakwater-relay-fps": {
+    "title": "BREAKWATER（北大西洋风暴中继站 FPS）",
+    "description": "开源 Godot 单人第一人称射击游戏：置身风暴肆虐的北大西洋海上中继站，在雷达塔与钢铁平台间迎战来袭无人机，同时提供浏览器在线版与 Windows 原生包。",
+    "aiUse": "作者 @RezAIT00 在 X 上以 GPT-6.3 Astra 提示词挑战发布本作，并在 GitHub 公开完整 Godot 工程、Web 导出与 Windows 版本（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开浏览器 WebAssembly 在线版（或下载 Windows v1.0 发行包），踏入暴雨中的海上中继站甲板。",
+      "在吊车与雷达天线间利用掩体迎战巡逻无人机，测试射击与受击反馈。",
+      "查阅 GitHub 上的完整 GDScript 工程，学习 Godot 3D 光照、无人机 AI 与网页导出配置。"
+    ]
+  },
+  "example:fruit-blade-pass": {
+    "title": "Fruit Blade 4.0（雨夜鸟居山道切水果）",
+    "description": "基于 Three.js 的第一人称街机动作游戏：在细雨绵绵、红鸟居林立的日本群马山道上奔袭，听风辨位挥舞武士刀斩碎迎面飞来的水果并冲击连击高分。",
+    "aiUse": "仓库 README 明确说明作者使用 GPT-6.3 Astra 与 Three.js 打造了这款无尽第一人称街机游戏，并公开了完整源码（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "在电脑或手机浏览器中打开在线版（支持英/俄双语），滑动鼠标或触屏挥刀切开飞来的水果。",
+      "穿行鸟居冲击连击与慢动作特效，并体验山道自由漫游模式。",
+      "查看 JavaScript 开源仓库，了解刀光挥砍判定、水果切面网格与空间音效提示的实现。"
+    ]
+  },
+  "example:windart-interactive-collection": {
+    "title": "WindArt（15 款 GPT-6.3 Astra 网页互动作品集）",
+    "description": "收录 15 件由 GPT-6.3 Astra 生成的浏览器互动小游戏与创意玩具：可以沿海岸追落日飙车、拉坯烧陶、铺设小岛铁轨、转动光影雕塑，或培育花朵寄出四季邮票。",
+    "aiUse": "GitHub 仓库简介明确注明 WindArt 收录了作者使用 GPT-6.3-Astra 生成的网页互动作品，全部代码开源并提供在线体验（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开 GitHub Pages 主页，依次试玩棕榈海湾追落日、光影雕塑馆、拉坯烧陶等不同风格的互动作品。",
+      "切换中英文界面或点击“随机打开”按钮探索全部 15 件网页小游戏与创意装置。",
+      "查阅仓库目录，对比各独立作品在 3D 渲染、着色器与键鼠/触屏交互上的实现方式。"
+    ]
+  },
+  "example:pelican-post-shinjuku": {
+    "title": "Pelican Post · 新宿スカイ便（鹈鹕邮差畅游新宿）",
+    "description": "化身元气满满的鹈鹕邮差，在以 JR 新宿站为中心约 2.87 × 2.94 平方公里的 Three.js 开放街区中自由步行、骑单车穿梭甲州街道，或展翅飞跃歌舞伎町与摩天楼顶。",
+    "aiUse": "仓库命名（pelican-bike-astra63）与 awesome-gpt-6-3-astra 核验记录显示，本作由作者通过 Responses API 最高推理档调用 gpt-6.3-astra 生成，完整 Three.js 代码已公开（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "在 GitHub Pages 从 JR 新宿站南口出发，操控鹈鹕邮差骑上蓝色自行车沿街道巡游。",
+      "在步行、骑行与飞行三种模式间自由切换，飞上新宿摩天楼顶或穿行歌舞伎町门楼。",
+      "查看开源 JavaScript 仓库，了解大尺度城市路网、小地图与多移动状态机的实现代码。"
+    ]
+  },
+  "example:zipper-alps-village": {
+    "title": "The Zipper Alps（拉开毛线雪山的圣诞村）",
+    "description": "创意十足的 Three.js 交互式 3D 童话场景：向下拉开针织毛线雪山正中的巨型金属拉链，即可揭开山腹内灯火温暖的圣诞小镇，同时欣赏极光夜空下飞过的圣诞雪橇。",
+    "aiUse": "仓库 README 明确写明由 Will Decker 使用 GPT-6.3 Astra 为 Astra Worlds 打造，结合 Three.js（WebGL 2）、Blender 程序化建模与 Web Audio 合成音景（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开 Vercel 在线版，向下拖动雪山中央的拉链头，观察针织山坡向两侧翻开并点亮圣诞小镇。",
+      "旋转视角近距离欣赏木屋、圣诞树与极光夜空，同时聆听 Web Audio 合成氛围音效。",
+      "查阅 GitHub 仓库的 src/ 与 tools/ 目录，学习毛线织物质感、拉链形变与 Blender 生成脚本。"
+    ]
+  },
+  "example:box-starlight-town": {
+    "title": "盒里有个镇 · 星夜长卷（3D 绘本送信游戏）",
+    "description": "打开月夜窗台上的玻璃罩微缩小镇，在午夜到来前穿行五大街区与双殿堂送完四封信——一款结合 GPT-6.3 Astra、Meshy 7.5 与 Three.js 打造的 3D 绘本风小游戏。",
+    "aiUse": "GitHub 仓库简介明确标注本作由「GPT-6.3 Astra × Meshy 7.5 × Three.js」联合制作，并在 awesome-astra-3d 案例库收录（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开 GitHub Pages 在线试玩，点击开启玻璃罩步入星夜微缩小镇。",
+      "探索五大街区与双殿堂，在午夜前完成四封信件的投递旅程。",
+      "查阅仓库 HTML/Three.js 源码，研究绘本光影、微缩镜头切换与 Meshy 3D 资产的集成方式。"
+    ]
+  },
+  "example:powder-line-snowboard": {
+    "title": "Powder Line（零素材 668KB 高山单板滑雪）",
+    "description": "全包仅 668 KB、零外部美术素材文件的 Three.js 高山单板滑雪游戏：雪峰、松林、粉雪飞沫、雪崩与风雪音效全部由纯代码实时生成，开箱即滑。",
+    "aiUse": "仓库 README 详细记录了分工：GPT-6.3 Astra（Codex）在 T3 Code 中编写了全部游戏代码并通过 Playwright 截图自检，Claude 负责撰写指令、审阅帧画面并完成移动端最终修复（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开 Vercel 在线版，按空格键跃入高山粉雪雪道开始高速滑降。",
+      "在松林与岩石间压刃回转，感受代码生成的粉雪烟尘、速度镜头与风雪音效反馈。",
+      "浏览开源 JavaScript 仓库，研究如何在 668 KB 零素材限制下完成地形、滑雪物理与音频合成。"
+    ]
+  },
+  "example:nadir-sector-07-fps": {
+    "title": "NADIR · Sector 07（Godot 单人战役与局域网 FPS）",
+    "description": "开源 Godot 第一人称科幻射击游戏：在轨道空间站迎战无人机与敌军小队，内置单人战役、10 张风格迥异的地图、三种单人模式、局域网多人联机与 21 国语言支持。",
+    "aiUse": "仓库 README 明确说明 NADIR 旨在展示模型能力，初代版本由 GPT-6.3 Astra 单次提示词生成，并持续迭代发布了完整安装包与开源 GDScript 工程（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "从 GitHub Releases 下载 Windows x64 安装版或绿色便携版（v1.5.0）。",
+      "体验 10 波次生存模式，或在 10 张轨道站地图中进行单人战役与局域网联机对战。",
+      "查阅仓库内完整的 GDScript 源码，了解武器系统、敌军波次 AI 与多语言本地化结构。"
+    ]
+  },
+  "example:pelagia-jellyfish-ocean": {
+    "title": "Pelagia（深海发光水母音乐互动体验）",
+    "description": "在幽蓝深海中引导一只半透明发光水母游弋，并通过拨动飘逸触须实时演奏 Web Audio 治愈音阶——一款由 GPT-6.3 Astra Extra High 一键生成的视听互动作品。",
+    "aiUse": "仓库 README 开发者说明明确记载：「Pelagia 是一次使用 GPT-6.3 Astra : Extra High 的 one-shot 实验」，完整 TypeScript/WebGL 源码已公开（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开在线版，用鼠标或触屏引导发光水母在深海洋流中优雅游动。",
+      "拨动飘荡的发光触须奏出和声音阶，并切换不同深海主题配色。",
+      "查阅开源 TypeScript 仓库，学习生物发光着色器、触须柔体物理与 Web Audio 合成器实现。"
+    ]
+  },
+  "example:the-bell-that-forgot-the-sea": {
+    "title": "遗忘大海之钟（浮空海岛 3D 小队 RPG）",
+    "description": "原创浮空海岛 3D 小队 RPG：带领 Nagi、Ren 与 Mio 三位旅人循着十年前的漂流信件走过风筝码头、玻璃苇道与空心钟楼，融合即时战斗、战术暂停与四重结局。",
+    "aiUse": "仓库 README 明确披露开发团队通过 ChatGPT 协作子代理在高推理档位调用 GPT-6.3 Astra（并由 GPT-6 Astra Pro 统筹），原创完成了 3D 角色模型、地图、战斗系统与配乐（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开 GitHub Pages 在线版，与三位旅人从风筝码头开启浮空岛冒险章节。",
+      "探索玻璃苇道、沉没驿站与空心钟楼，体验即时战斗与战术暂停指令切换。",
+      "查阅开源 TypeScript 仓库与角色画廊，了解 Three.js 原创角色模型与四结局分支逻辑。"
+    ]
+  },
+  "example:magic-circle-unicorn": {
+    "title": "Magic Circle Unicorn（魔方阵独角兽 2.5D 弹幕射击）",
+    "description": "MIT 开源 2.5D 奇幻弹幕射击游戏：在倾斜的魔法棋盘上操控见习魔女与独角兽，灵活运用跳跃、冲刺与擦弹躲避绚丽花瓣弹幕，附带完整英/日双语设计文档。",
+    "aiUse": "被 momozi1996/awesome-gpt-6.3-astra-games 归类收录为 GPT-6.3 Astra 开源弹幕游戏作品，仓库提供完整 MIT 源码、一键离线游玩包与英日双语设计书（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "从仓库下载 MIT 同捆游戏压缩包并在桌面浏览器中直接打开运行。",
+      "挑战第一关及 Bloom Boss 战，熟练运用跳跃、冲刺与低速躲避密集花瓣弹幕。",
+      "查阅 MIT 开源仓库中的精简弹幕引擎代码与 PLAN.pdf 设计文档。"
+    ]
+  },
+  "example:seoraksan-trails-3d": {
+    "title": "雪岳山 · Seoraksan（韩国名山 3D 徒步模拟）",
+    "description": "基于真实区域高程网格与 C++/WebAssembly 体力步态模拟的 3D 登山徒步游戏：沿三条经典路线攀登韩国雪岳山大青峰，在石阶、峭壁安全绳与破晓日出间感受真实山野节奏。",
+    "aiUse": "仓库 README 明确说明本作由 GPT-6.3 Astra 构建，结合每米采样的区域高程网格与编译为 WebAssembly 的 C++ 物理/体力模拟引擎（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开 GitHub Pages 在线版，选择五色路线或恐龙棱线黎明徒步开启登山旅程。",
+      "使用 WASD 或自动行走（F 键）调节步频，按 Esc 切换英文操作说明，按 G 键在山顶拍照留念。",
+      "查阅开源仓库中的 C++/WASM 模拟代码与 Three.js 地形渲染逻辑，了解坡度与体力消耗的联动设计。"
+    ]
+  },
+  "example:jelly-baby-tabletop": {
+    "title": "Jelly Baby（果冻宝宝 3D 桌面物理游乐场）",
+    "description": "阳光木桌上的治愈系 3D 柔体物理玩具游戏：拉扯晶莹Q弹的绿色小果冻、让它荡秋千或蹦床弹跳，近距离观察果冻表面高光、表情变化与弹性晃动物理。",
+    "aiUse": "作者 Scott（@scottstts）在 X 上说明本作使用 GPT-6 Astra 开发，并以 GPL-3.0 协议在 GitHub 开源了完整 TypeScript/Three.js 项目（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "在支持 WebGPU 的桌面浏览器中打开在线版，拖拽或轻弹木桌上的 Q 弹果冻小家伙。",
+      "带它玩耍秋千与蹦床，观察柔体形变、折射高光与俏皮表情动画。",
+      "查阅 GPL-3.0 开源 TypeScript 仓库，学习次表面果冻材质与弹簧柔体物理的实现细节。"
+    ]
+  },
+  "example:abyssal-living-deep": {
+    "title": "ABYSSAL：活力深海（程序化珊瑚礁海洋世界）",
+    "description": "在 Three.js 浏览器中从海面波涛潜入纯程序化生成的深海生态世界：探索随机种子生成的珊瑚圣殿、摇曳海藻林与成群游弋的海洋生物。",
+    "aiUse": "作者 Ethan Mollick（@emollick）在 X 上说明使用 GPT-6 Astra 扩展开源海洋项目 ABYSSAL，打造出完整的程序化海底珊瑚礁与海洋生物群落，并以 MIT 协议开源（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开 Netlify 在线版，从海面下潜探索阳光穿透的珊瑚圣殿与摇曳海藻林。",
+      "追踪鱼群与海底生物活动轨迹，感受不同水深下的光线衰减与氛围变化。",
+      "阅读 MIT 开源 JavaScript 仓库，研究程序化珊瑚礁种子生成与鱼群集群行为代码。"
+    ]
+  },
+  "example:the-free-game-medieval": {
+    "title": "The Free Game（Godot 中世纪村庄建造）",
+    "description": "使用 Godot 4.7.2 与 GDScript 打造的开源中世纪村庄建造游戏：规划道路与建筑、培训工匠与农夫，观看村民自主采集建造并发展繁荣领地，支持浏览器直接游玩。",
+    "aiUse": "作者 Lucas Marques（@LucasMarquesSv）在 X 上分享了使用 GPT-6 Astra 开发这款 Godot 中世纪村庄建造游戏的经过，并以 MIT 协议在 GitHub 开源全部工程（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开在线 Godot 网页版，先用道路将市政广场与教学院连通，再建设伐木场与菜园。",
+      "调节 1×/2×/4× 模拟倍速，观察自主村民采集木材、石料与粮食并逐步扩建村落。",
+      "查阅 MIT 开源 Godot 4.7 GDScript 仓库，研究建造网格、寻路与村民职业调度 AI。"
+    ]
+  },
+  "example:blackwater-silent-harbor": {
+    "title": "BLACKWATER · 静默港口（雨夜航站楼战术 FPS）",
+    "description": "开源 Three.js + React + TypeScript 雨夜战术第一人称射击游戏：潜入暴雨倾盆的货运码头，使用纯代码生成的武器与音效清除 9 名敌军巡逻并抵达琥珀色撤离信标。",
+    "aiUse": "作者 hiraeth（@WoahWurdz）在 X 上发布了这款由 GPT-6 Astra 开发的战术 FPS，全部美术与音效均由代码程序化生成，并以 MIT 协议开源完整 TypeScript/Three.js 代码（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "在桌面浏览器中打开 Vercel 在线版，点击 Begin Operation 潜入暴雨集装箱货运码头。",
+      "利用集装箱掩体规避火力并回复生命，清除 9 名敌方目标后前往远处琥珀色撤离信标。",
+      "查阅 MIT 开源 TypeScript 仓库，学习程序化步枪模型、敌方巡逻 AI 与雨夜港口光照实现。"
+    ]
+  },
+  "example:open-city-maker-2048": {
+    "title": "OpenCityMaker（3D 城市建筑合成 2048）",
+    "description": "把 2048 玩法搬进 3D 城市街区的开源 Three.js 益智游戏：在 4×4 地块上滑动合并相同建筑，在 12 座世界名城中解锁多达 132 座纯代码程序化建模的标志性建筑。",
+    "aiUse": "作者 Derek Wang 在 docs/CREATION.md 中详细记录了借助 GPT-6 Astra 通过多视角参考、轮廓体块迭代与截图验证流程生成全部 132 座程序化 3D 建筑模型的开发实践（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开在线版并选择香港等任意世界城市，用方向键或滑动手势合并相同 3D 建筑逐步升级。",
+      "切换 12 座不同城市主题并浏览图鉴面板，近距离欣赏每级建筑细节。",
+      "阅读 MIT 仓库中的 docs/CREATION.md 与 QA.md，学习作者总结的 GPT-6 Astra 程序化建模与质检工作流。"
+    ]
+  },
+  "example:sandline-threejs-fps": {
+    "title": "沙线行动 · SANDLINE（Three.js 战术射击）",
+    "description": "基于 Three.js、TypeScript、Vite 与 Rapier 物理引擎的开源浏览器战术 FPS：支持 5 张对战地图、机器人小队对抗、赏金回合以及电脑与手机横屏触控操作。",
+    "aiUse": "作者 xilinnihao-afk 在 awesome-gpt-6-astra Issue #109 与开发文章中说明借助 GPT-6 Astra 迭代完成了 Three.js 实现、枪械反馈、动画音效与调试优化，并以 MIT 协议开源（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "在电脑或手机横屏浏览器中打开在线版，在沙漠旧城地图中开启一场机器人小队战术对战。",
+      "体验切换武器、后坐力反馈、爆破点攻防与多地图赏金回合玩法。",
+      "阅读 MIT 仓库中的 DEVLOG.md 与 ASSETS.md，了解 Rapier 物理碰撞配置与素材授权说明。"
+    ]
+  },
+  "example:toy2game-tabletop-3d": {
+    "title": "Toy2Game · 在线玩具箱（3D 实物桌游合集）",
+    "description": "把实体益智玩具搬进浏览器的开源 3D 网页桌游合集：现已包含企鹅敲冰、平衡太空人、小兔闯关、华容道移车等 7 款 3D 游戏，支持单人解谜、人机对战与 2–4 人同屏聚会。",
+    "aiUse": "作者 asmoyou 在 awesome-gpt-6-astra Issue #24 中介绍由 GPT-6 Astra 根据实物玩具描述与玩法需求完成多款 3D 网页游戏的实现与测试，源码已公开（非商用免费，2026 年 12 月 23 日核验）。",
+    "steps": [
+      "在平板、手机或电脑浏览器中打开在线玩具箱，任选企鹅敲冰块、平衡太空人或移车解谜开玩。",
+      "体验 2–4 人同屏轮流对战或挑战内置电脑对手。",
+      "查阅开源 TypeScript 仓库，了解多款 3D 桌游如何复用公共棋盘渲染与物理交互模块。"
+    ]
+  },
+  "example:last-beacon-tower-defense": {
+    "title": "最后的灯塔 · Last Beacon（海岛电网塔防）",
+    "description": "原创中英双语等距海岛电网塔防游戏：在阳光微缩海岛上规划输电线路、建造并升级防御塔，在有限电力配额下迎战十波海怪与最终 Boss，守护最后的灯塔光芒。",
+    "aiUse": "仓库 README 与 docs/CREATION.md 明确说明由 stackloomdev 在 Codex 中与 GPT-6 Astra 迭代完成玩法规则、程序化美术、代码、测试与文档，并经过独立审阅与浏览器验证（MIT 协议，2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开双语在线试玩版，先布设继电器连通海岛电网并部署初始防御塔。",
+      "在有限电力约束下动态调整供电分配与塔防升级，抵御十波进攻与最终 Boss。",
+      "阅读 MIT 仓库中的 docs/CREATION.md 与源码，了解电网拓扑计算、Canvas 渲染与 Web Audio 音效合成。"
+    ]
+  },
+  "example:amagiri-shrine-blade": {
+    "title": "雨切 · AMAGIRI（雨夜神社单文件 2D 剑斗）",
+    "description": "零外部依赖的单文件 HTML 2D 剑戟动作游戏：置身雨夜古社展开一刀生死的凌厉对决，结合左键斩击、右键弹反、冲刺与蓄力「无月」终结技体验纯粹冷兵器节奏。",
+    "aiUse": "作者 murphy（mafeis）在 awesome-gpt-6-astra Issue #137 提交本作，展示了 GPT-6 Astra 构建的无依赖单文件 Canvas 2D + Web Audio 动作剑斗游戏（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "在桌面浏览器中打开 GitHub Pages 在线版，使用键鼠步入雨夜神社开启剑斗。",
+      "练习 WASD 走位、左键斩击、右键精准弹反、空格冲刺与 Q 键「无月」必杀技。",
+      "直接阅读 GitHub 上的单文件 HTML 源码，学习零依赖 2D 战斗判定与内联音效合成。"
+    ]
+  },
+  "example:bubble-wrap-simulator-3d": {
+    "title": "Bubble Wrap Simulator（43,000 颗泡泡纸 3D 物理解压室）",
+    "description": "铺满超过 43,000 颗实例化气泡的 3D 第一人称解压游乐场：搭载 React、Three.js 与 60 Hz Rapier 刚体物理引擎，可用手套、木槌、保龄球乃至火箭筒等 9 种工具尽情爆破泡泡纸与移动靶标。",
+    "aiUse": "作者 @crtvTeknologist 在 X 上注明使用 GPT-6 Astra 与 Three.js 打造本作，并在 GitHub 公开了完整 TypeScript/Rapier 物理源码、Blender 工具脚本与 49 项自动化测试（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开 Vercel 在线版，按数字键 1–9 或滚轮切换九种工具，体验爆破满屋 43,000 颗泡泡纸的爽快反馈。",
+      "长按蓄力投掷保龄球或发射火箭筒轰击三个移动气泡靶标。",
+      "查阅仓库的 lib/game/ 与 tools/blender/ 目录，研究实例化塑料气泡着色器、Rapier 物理与 49 项自动化测试。"
+    ]
+  },
+  "example:dual-realms-old-town": {
+    "title": "旧城区·放学路 · Dual Realms（双女主横版动作冒险）",
+    "description": "清爽像素手绘风格的 HTML 双女主横版动作冒险游戏：放学后穿梭于旧城区商铺与屋顶之间，实时切换两位角色、二段跳、连段出招与闪避敌人，内置完整关卡与本地存档。",
+    "aiUse": "作者 serein（@you1873118）在 X 上作为 GPT-6 Astra 作品发布了这款双女主横版动作游戏，并在 GitHub 公开完整 HTML5 源码与在线试玩（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开 GitHub Pages 在线版，使用键盘或屏幕按键体验第一关旧城区放学路战斗。",
+      "练习战斗中切换双女主、衔接连击并二段跳跃上街边商铺屋顶。",
+      "浏览开源 HTML/JavaScript 仓库，了解双角色切换状态机、关卡推进与本地存档实现。"
+    ]
+  },
+  "example:within-3d-art-gallery": {
+    "title": "入画 · WITHIN（18 个可步入的 3D 风景画世界）",
+    "description": "一座可以真正走进去的三维数字画馆：开源 React + Three.js + TypeScript 作品，内置汴京虹桥市井、青绿山水、樱花河谷与未来街区等 18 个可自由步行游览的 3D 世界。",
+    "aiUse": "作者 fatasia 在 awesome-gpt-6-astra Issue #126 中详述了使用 GPT-6 Astra（中/高推理档）迭代打造 18 个 3D 场景、材质、动画、镜头巡游与界面测试的全过程，并以 MIT 协议开源（2026 年 12 月 23 日核验）。",
+    "steps": [
+      "打开在线三维画馆，选择清明上河虹桥等任意画作点击「走进画中」步入 3D 场景。",
+      "使用 WASD/Shift（或手机摇杆）自由漫步，对比自动镜头导览与亲身探索视角。",
+      "查阅 MIT 开源 TypeScript 仓库与 docs/ORIGINALS.md，了解多世界场景架构与原作致谢说明。"
+    ]
   }
 }

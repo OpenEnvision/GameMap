@@ -1091,5 +1091,13 @@
         "kind": "resource"
       }
     }
+  },
+  "website/src/data/gptAstraShowcaseGames.ts": {
+    "exports": {
+      "gptAstraShowcaseGames": {
+        "shape": "array",
+        "kind": "example"
+      }
+    }
   }
 }

@@ -13670,5 +13670,203 @@
   "resource:tiny-crate": {
     "summary": "cd754bd0457ead844aa937122dee4536f700fd2d4dad17242e2e3d909c4f98cf",
     "detail": "8b1924f4a23ca6da3ebc3fd861a79e550c61b8093798c869a2f52f21f6b91aec"
+  },
+  "example:tailfin-flight-sim": {
+    "title": "dc3b4724b3f926607b2ac4185946eb53d49e3e884f74c931c9963b9bf73ffe41",
+    "description": "a828e66e2ff2a09886888af7aedbe8faee079814fb84b7dcb19ed07c3f47a6ba",
+    "aiUse": "c34d1934ddfe8debc566e7e0ff7a729abdf8ceeac55acdb3791a27a46314a354",
+    "steps": "852875260baac988813f2aa76e5251fce01bbd43f81f7a2fb489c52306c91892"
+  },
+  "example:koenji-station-tokyo-platform": {
+    "title": "31b45a14358c8718df0c786de03ba96c123431012cfe5a75c913971b5a36f1a6",
+    "description": "214b33ee3f1acd53ef9815e5a8a8684ae3de6deaf86c3a157d95496c3d3cfadb",
+    "aiUse": "8c27f97317d253cbbac5c06949badd5ed9fdec22d667fa84d755f568bc0295be",
+    "steps": "a975095cb86e292629088f7b41af5b5fbf5c0aa5cbc998f948a470dd772615b8"
+  },
+  "example:cdmx-eagle-tenochtitlan": {
+    "title": "8ced58c2feea778076c4720d855bf066a341ff79b3c076003d4582b98ba00a81",
+    "description": "451423a77edfe0e36d432499c0bcf7cfb6f3f3f8abf08aea596f6ee060fcf0c3",
+    "aiUse": "0eac28334ae481db4760be83f1e36052979132f7738c330d632749c91c300a93",
+    "steps": "4b1c21be9191e57345ed8d23a17e10c357e0a34981a6d76a6fe168ac6afd752d"
+  },
+  "example:gensokyo-3d-skywalk": {
+    "title": "8132321930f409b3599bde7213698c3203f2448073ae26cbd81728671a7ff717",
+    "description": "3aed2c63fd10cae2a3180caa289f4494fcc5518341add7de72aa9ff393252c51",
+    "aiUse": "84b7db87e68112498e8f0521c72df44192cac170b42c858a8094ee6e999683ce",
+    "steps": "68c3c324bd04f5f1c6fdb17358f293462dc9018643d752326d9cfee1d14b7d8a"
+  },
+  "example:tokyo-subway-simulator-13": {
+    "title": "15c0f70d7ba47a97ba548800854866597669b1dceaffac74b7f11a107bbe84e6",
+    "description": "1b0eade9d6ccd17abcb4d60cb73f643d8d399266eacdd6289dcf33c3ea144d2d",
+    "aiUse": "e6ce615737f72746289c357d2db08b079dafb997066ff449d19d081c5a64da9d",
+    "steps": "93fb6adf1e01d9a38a4305498173d42a3c7a1d35b1b238fcc7886191ae39eff1"
+  },
+  "example:salmon-run-webgpu": {
+    "title": "7bb3e6d36e8c8964082f107e74a14752ab784aba93dd3ceb51739b08af8502c3",
+    "description": "2cec3fa40044003a4aa4a50cdfe16e4c0da3f42f94212231e83e0583e997e48b",
+    "aiUse": "152708a1e17e5307951cab8dd30e69747c93b4c9b3f09bf25ceec8653e9e58e1",
+    "steps": "fb225425053c09ec049a0bf58c8218d4635c3f6ebcacce6b9dbb5a221b511f78"
+  },
+  "example:mossmere-astra": {
+    "title": "1ee51bfeefc5db5f19e19a010fcf217b34053c4b3a4105019858cc5237daa939",
+    "description": "ce1569e9eda4af0fa259e9c520ad7a29f1031cd614fd0b925c7cf4a5194e5cba",
+    "aiUse": "1da784b2e7fd06f0af9e7a003fb202f1887aab3e2bd23f3d3cd52b3b505b8fe0",
+    "steps": "a3a00c77f55b479a9f25c2bbb37864e4bec92703f457a08d241babeda3a68148"
+  },
+  "example:storm-run-lighthouse": {
+    "title": "771c6d9e893fb731776b3fcdd1f7d2dbf5a59b4f6fdd45fb62c12a5ba2936198",
+    "description": "533518e205a106c9a6ad07a6ba8626e2d798491e99c332299aca630edd9523b0",
+    "aiUse": "38cd94abdfa16b69c884e8910caa8a209b88af39b10f81a478410242a6c7f0d1",
+    "steps": "1e8b44a87d19cab0ba425fd722b6c6fe3efbfc9a43b06214cae0a974fd5bf4d9"
+  },
+  "example:barovia-astra-fpv": {
+    "title": "dd5b1cbadbfc2235f95494221baa68444a2bf72ba20119e6886aae4466e792f5",
+    "description": "bedaa6ce58db9c92de26460be901d3817b177414b8646f0cb9dcf79f85cc0690",
+    "aiUse": "a5b6884e6cabf159288e9f1b9f0c1da3fe6798dd42af4a9bfb0dc9b150764a62",
+    "steps": "5ecdac38764d545256be771bad9b76f29853a02991ed95c7d8834157c05a6976"
+  },
+  "example:breakwater-relay-fps": {
+    "title": "711e738e16d37c80dec6ecc0ffe0d3aa29837c566c15e07e7e5d68e1da14fe75",
+    "description": "fe514501a43fd5fe9f9387a91cd3bc6423e9c0237f7a2f9e7d933004fae4782e",
+    "aiUse": "b09cd3425ddb2aa2c6a969dc26aa7e25bd9aa7ea4575968daf38c10094c11655",
+    "steps": "b65f0ffa9723441ecef294004345c4aa616f01ca49f44b3e0c5a981a6aefad63"
+  },
+  "example:fruit-blade-pass": {
+    "title": "5320cc0151c3fd636c3536117f3ffdccc4820857e6f75906ad9cd91c7601e5d3",
+    "description": "0d92f748164f77ab7f581a520251bf5449a86b969b97ea8e9ff7d6eaceac44bb",
+    "aiUse": "c240a5bf105047f1c7f2ec0c62864e3791ef99f8e38439227c622fd076b478b5",
+    "steps": "0d881a477b0ebaeb8856649177635124ce34c950d4db904e7fde245d341d609e"
+  },
+  "example:windart-interactive-collection": {
+    "title": "528697a720d1c0a34a8cf7838baba8e7500097fbdcabb2b36f1673eaea42ad2e",
+    "description": "372d5aa7ed2a9a1e3f80deb20b94f6efda48cd41c4eba237397258fffa6c38b2",
+    "aiUse": "06aa65923f6e5667a573d71f2296ec360df96a9ba633ec829b5da15252d2bbaf",
+    "steps": "d0684f67e873492485daeefc9e05c0e2f1bd61272fcff1f697d28246dbae442d"
+  },
+  "example:pelican-post-shinjuku": {
+    "title": "0ad803d8d3741b5b94bcb678266a69d740893e27cfcdb95f5f61eef6171db1af",
+    "description": "a0db8913f3a6dc334db8effa5b3f601526a14539aae67f0c8cdca78be201b6eb",
+    "aiUse": "f270d89711875cc7941850ee83a0f7168c60e96053d2a0c64c5c0e8478c762ca",
+    "steps": "05292a3095be6e860e49623f8f7d0aca977bfbe0f40331ecb590fd33c23a95b2"
+  },
+  "example:zipper-alps-village": {
+    "title": "c247e460e5811f9ee290459bf7779d275df13bb3fd4ca24b8d8b6f18491792dc",
+    "description": "99a4f39879e7639f002829141f3d6d32a43fb87f62f37991558e956926df9e49",
+    "aiUse": "0e5c4424626788beafa05cdbcdcc8c03283b0ffbd117e17f0aa340f78a91806c",
+    "steps": "d4ec7fc6323e247c1246527a0f28a404bfc77ace9b4ecd3988b256545735b699"
+  },
+  "example:box-starlight-town": {
+    "title": "309d82b96aad74db62c86d0fd764cefc7c51ff253122fbd9420590dc84e67c65",
+    "description": "cc4cf249b6e134700e687d72722b627d113d6eac6b564e46f47d81a5218d61d9",
+    "aiUse": "eedfd7eb1cc1b7be6d1880e727e7e3355f73e0018e35124b1bacfc635de3f995",
+    "steps": "40a1cf3c4a0ffbbdc6deb82e895caf9c164afa1253889269db3904e1e883c191"
+  },
+  "example:powder-line-snowboard": {
+    "title": "95f9e5f1d4a3f5c22ba8c0266a15d3e187094acbc1adc2efe4e93b7cfee768a0",
+    "description": "b8e36f9b0b647e6195105d3462fab769bf31ce14fe5f2ae2d0aba3c2133194fb",
+    "aiUse": "15b8031ec0a2439504e84293bd5c461ec95ef119f4ca211e130b29b2c0c47ccb",
+    "steps": "5ee6edeeaa052ebf66b5a206d4449eb53a36c4ab67dadb113be4d993d4749d1a"
+  },
+  "example:nadir-sector-07-fps": {
+    "title": "4b00948cf4833ca9a5f29d7e1684813bc1513afd9b3093b7821e9afadfd2d73c",
+    "description": "b784c16427cd7ec47e88dea09431738ae9d33f876c35f22317c457c96a893dad",
+    "aiUse": "9592da7fa5ba02ee984f13dcc3a3715075fc64c934ac727efbe50eb4e65f183c",
+    "steps": "513d59a695c7e5d83bd3fb917e035785713a8cd0fd1e5b159d851eb3d118baa7"
+  },
+  "example:pelagia-jellyfish-ocean": {
+    "title": "573034726357a89f64037329971d36235e042aaf605b78691d74f8c8d9f26d5f",
+    "description": "82fe27db85b48b2035d520fe5a01c57c285fc4cd4337ebe235a5e129c9109bdc",
+    "aiUse": "20e87333791889482f193300b5d47ed010ee64e929e55cd3e85c7c19570eba06",
+    "steps": "b816b075bd77f462b7776b803acac9df9fcb29d71ac5bed15c6c0ae0674cf95e"
+  },
+  "example:the-bell-that-forgot-the-sea": {
+    "title": "7180510ec7126b41cf7130050bda4b39be4af46e92d519d0dec20ce7a73ca7ec",
+    "description": "c8eb0f0756f97b688133dedd84752e305942e99ac802b93207003962f7f41086",
+    "aiUse": "7d06bcf70d58534321fcf6bab7698fe899b978fd2127f4819980e8af6d4e9de3",
+    "steps": "f3e7a48e7cb25376f9474f9d073319f71d370354d4ad6194a0409f601ff87895"
+  },
+  "example:magic-circle-unicorn": {
+    "title": "1482993ed17d71879d1abb1b5c13c27bf66e68ba978375c10da93140d69d9eec",
+    "description": "bfe3ee98be7c9cde57ed7fb355f73e6deb7ca5e0883a2dac81fa64c19d29ab7e",
+    "aiUse": "6117cb838f7a6815534c69fa64711cf360f8c9ef609de1c0ba7c296c49d13f29",
+    "steps": "b5e60630cb8c5375ab97176c4d2baf4f414b2089b912e5fe58c6472e160947d3"
+  },
+  "example:seoraksan-trails-3d": {
+    "title": "0d2afdb5174d66054dbb63e0c839a48b0e1e9d8744781674c1b41f78d7dacb9e",
+    "description": "b29174d6c3e1136685320402d429d39b5f1d444c91b8aaf330a95659ee08d34e",
+    "aiUse": "5cff076a64e3ec21b61f91065df4938c20b918a153d392ab9a2521d982f4a67d",
+    "steps": "153d27551477f62226567c187e4bf925cc7692e65c7344cf7c4108802289a5a7"
+  },
+  "example:jelly-baby-tabletop": {
+    "title": "a1d684250e93529948acf8b64b79ec2fc73c912f3fc9c40631ff96785ebd42b1",
+    "description": "3ffb0927b5d1c701910337a62c53c2bf9c911bc32129664ee7d6208283930b69",
+    "aiUse": "97e226e96e7c220ab1def1904bdf8a67698d6d4e8d10b103c3e838b69e86cb5d",
+    "steps": "cf032ee14fd43cd72bd5f73ddaacb7402cab1b5e7a5a9ae387f8e23403211f67"
+  },
+  "example:abyssal-living-deep": {
+    "title": "254d72791814c469663359ec56e83bb940e179c9f4121b0993fe1b096e28f3de",
+    "description": "35eda644191476fe67a4893fcbf4bb1acddc8f889e5ddc81d4532821d995602c",
+    "aiUse": "a1fc5bcaec58683a55dbf68173e1d35e679767d4846735fe5b8d069a1f839b08",
+    "steps": "e0198169ba92c1ffc82e314fd06e0c48bbc6820b9a29c5dca1841ad8c4443fef"
+  },
+  "example:the-free-game-medieval": {
+    "title": "dc4dcd83547f3206e188ba66ecaf5b4a5609354c528ed10afe1d54d16f4bf230",
+    "description": "cdc9f0b8475f8c2c4a54cfa562dbcf12cabc1c922fa99b7600676c1aee19288a",
+    "aiUse": "f910424cdbbcb00cca80026cabeaba2ce700c0f884aa2c296b348696d2f6353f",
+    "steps": "a2530c83103adc8c5860adfee4258aaae9ea8676d9d4d3ae35c2658a015475e3"
+  },
+  "example:blackwater-silent-harbor": {
+    "title": "cf8b0e7fcb1f2a40232c16e56c9ff7b2cb54db7c5030a6f828e022ebe24738b9",
+    "description": "30b8dad9b0b1d697ef88e24b36612ce596d7a2cf5d09252113da0ccad6b79142",
+    "aiUse": "89a7db0d78dda06d663ff07a23807538d2e3b506616a63afe53b6b54a7541173",
+    "steps": "f1b1851e8c6447708beabe6ff825f9024094d104e78b235ed260dcb07dcbd899"
+  },
+  "example:open-city-maker-2048": {
+    "title": "4f42bcfa339408a97909be2ec48bcff82634a589d18683c2695dd55c88650b65",
+    "description": "f9b1a6ac5f907456ce81853c3ef7b8360d5b214239f9c026665a728725ed996a",
+    "aiUse": "4ad2edcc723205575c7af7754cf0bd1205a7181f3a84d13441aab071b7221f32",
+    "steps": "47f583fa2c0f1e2a7770536f12a5beeb776c7a9bbcba22462d779f7488c33399"
+  },
+  "example:sandline-threejs-fps": {
+    "title": "4b2fc60ba299c4faf59a7c04324332874df0b608e0339d22c892bec31cfbdd2b",
+    "description": "5f810efb8c7703ed813cb31f492aad62f401c06fcd3bb941eb8b720f8880910c",
+    "aiUse": "d1d39e5297b7e6bb7a8f5d4a3fc5fd9e5f669d9b1b85487b2139b8782b4184f8",
+    "steps": "32420e6253e41f4c19afc9e16e020495af6be0e9a211e0d7edb76fb3ba2e0119"
+  },
+  "example:toy2game-tabletop-3d": {
+    "title": "63cd7fcf23957027c679e76c4050022c9638463a0f5c9f262bd00f35d231cd7a",
+    "description": "e7956cb33484ba68f160d96d60c18c91b0ca191456910a64bff3609a8a792cad",
+    "aiUse": "d15f851b547aa6b0b1b4af69b91745d1f7a35c04bb17d87bd9674d3493915cc8",
+    "steps": "b904ef62abcafc4321fc966e7c65f89e167a602c08d45566e4673911be725bb2"
+  },
+  "example:last-beacon-tower-defense": {
+    "title": "a04eb7db200593a7bc5450125203dfe3282ddc125c0637dae542fa230d97a273",
+    "description": "02101e66dd31944082b58d323269a423dd0c5921ca031b3a3925467f79876615",
+    "aiUse": "5c031741276fcebc987c12586a51c89977e97e710c131460371052aa368c4584",
+    "steps": "74bab7f606c775d46c6685161876e49e96f9c3ba2f9bd9be3d0d5b13f358ad9c"
+  },
+  "example:amagiri-shrine-blade": {
+    "title": "f8e87e3e8a4483432322b7097393797a478660574f836844bdd4b1e2cab48bed",
+    "description": "81ae164380cbc3394481cf5a0117fb45671c92a8214950b0b2a8db1c762a94c6",
+    "aiUse": "6d76f04f496d13ac5b0259067458f67d704aa5ce7028f5a3e7f36de8768467ea",
+    "steps": "582384aaad6f8798804cee1b9944054c959a3d56f64d52802ad9c0f9e80e6e65"
+  },
+  "example:bubble-wrap-simulator-3d": {
+    "title": "4dfee798d6dd54af49d9633126e4b15f5f59bf76aea087a3793610de9228d8c2",
+    "description": "947435ea4e0f3af4bd05a96574692682af3ddf37dcea10a46b9260e09cfc5179",
+    "aiUse": "2c03ae1701b9e9c44ba224aef7fee551ff65b29eab3527c7dac385c6d4a09c06",
+    "steps": "d264d0d4b85591461a9eeb858c97e91e0da9bd0ea6873de85aac0974c7d93db7"
+  },
+  "example:dual-realms-old-town": {
+    "title": "e52c848e64996e179f6368331ffe6d295ef064558975e5131990b347af9ddc45",
+    "description": "6c05047deddefdfe2bbb0c43e9545f23f11c0660778644a336227d91b2287c54",
+    "aiUse": "daf2921771230b82c15b3ded72fb820dfa7bfa77716ac5525398689f041fb485",
+    "steps": "f195e3d3e97fa538eb26059724fccaae422c29f8b8bfdf12d0626f3136f1fcb8"
+  },
+  "example:within-3d-art-gallery": {
+    "title": "97656e2b03fc46f38b9ae53b4a16d803cb62a09fa45fbd635e0e2442ca9027c8",
+    "description": "62705e2d24a49ef963568e9a2a548cc821641c1fe95dc7205008fd2de439fee5",
+    "aiUse": "fa87800e7d9af0e50e1f31904a2e59b4db5a10c38532181489c840febb3396f3",
+    "steps": "133770bda866b05849c14a8207e61766872459aa1a016d3bf9ebb3a5f67b204f"
   }
 }
