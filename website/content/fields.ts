@@ -199,9 +199,10 @@ function describedLink(
     scope?: string;
   },
   keys: object,
-): BlockValue[] {
+  options?: { metadataTags?: boolean },
+): (BlockValue & { section?: ContentSection })[] {
   assertKeys(item, keys, label);
-  const blocks: BlockValue[] = [];
+  const blocks: (BlockValue & { section?: ContentSection })[] = [];
   if (item.url)
     blocks.push({
       type: "links",
@@ -214,17 +215,20 @@ function describedLink(
       label,
       value: item.label + (item.note ? ` — ${item.note}` : ""),
     });
+  const tagSection = options?.metadataTags ? ("metadata" as const) : undefined;
   if (item.kind)
     blocks.push({
       type: "text",
       label: `${label} kind`,
       value: item.kind.replaceAll("-", " "),
+      section: tagSection,
     });
   if (item.scope)
     blocks.push({
       type: "text",
       label: `${label} source scope`,
       value: item.scope.replaceAll("-", " "),
+      section: tagSection,
     });
   return blocks;
 }
@@ -321,7 +325,9 @@ export const exampleFields: FieldRules<ContentModels["example"]> = {
     section: "provenance",
     present: (values) =>
       (values ?? []).flatMap(({ platform, ...item }) =>
-        describedLink("Distribution", { label: platform, ...item }, demoKeys),
+        describedLink("Distribution", { label: platform, ...item }, demoKeys, {
+          metadataTags: true,
+        }),
       ),
   },
   steps: list("Study this workflow", true),
@@ -333,7 +339,9 @@ export const exampleFields: FieldRules<ContentModels["example"]> = {
           { label: value.label, url: value.url },
         ]);
       }
-      return describedLink("Build story / tutorial", value, tutorialKeys);
+      return describedLink("Build story / tutorial", value, tutorialKeys, {
+        metadataTags: true,
+      });
     },
   },
   demo: {
@@ -347,6 +355,7 @@ export const exampleFields: FieldRules<ContentModels["example"]> = {
             : "Play or run",
         value,
         demoKeys,
+        { metadataTags: true },
       );
     },
   },
@@ -358,6 +367,7 @@ export const exampleFields: FieldRules<ContentModels["example"]> = {
           : "Project source",
         value,
         sourceKeys,
+        { metadataTags: true },
       ),
   },
   evidence: {
