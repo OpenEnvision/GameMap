@@ -1,0 +1,1077 @@
+{
+  "social-post:levelsio-fly-pieter-x": {
+    "title": "Pieter.com 飞行模拟器 — Cursor + Three.js 首发推文",
+    "summary": "Pieter Levels 在 X 上直播记录了用 Cursor 对话迭代、纯原生 HTML/JS 与 Three.js 做出浏览器 3D 飞行模拟器的过程，掀起了网页 AI 编程做游戏的热潮。"
+  },
+  "social-post:felixrieseberg-saltline-x": {
+    "title": "Saltline — 8 小时单次生成 3D 网页游戏演示帖",
+    "summary": "Felix Rieseberg 分享了 Saltline 的实机片段与 token/费用账单：无人工介入连续运行 8 小时，从零生成模型、贴图与音效的 3D 网页游戏。"
+  },
+  "social-post:louis-desimone-claude-unity-3d-yt": {
+    "title": "用 Claude Code + Unity 从空工程做出并发布 3D 射击游戏",
+    "summary": "完整实录演示如何通过语音提示与 Claude Code，把空白 Unity 项目一步步迭代为可发布的 3D 双摇杆射击游戏。"
+  },
+  "social-post:hustlai-cursor-claude-roguelike-yt": {
+    "title": "Cursor + Claude Code 制作 3D 肉鸽游戏：哪些工作仍需人工把关",
+    "summary": "拆解 Cursor 与 Claude Code 在 3D Roguelike 原型中的协作分工，并总结美术方向、实机试玩和系统边界仍离不开开发者主导。"
+  },
+  "social-post:deep-vector-claude-threejs-rapier-yt": {
+    "title": "Claude Code 实战：Three.js + Rapier 物理引擎 3D 网页游戏",
+    "summary": "演示使用 Claude Code 搭建结合 Three.js 渲染、Rapier 刚体物理与自定义程序化着色器的 3D 浏览器游戏。"
+  },
+  "social-post:fal-claude-code-3d-1hr-yt": {
+    "title": "Claude Code + fal MCP：1 小时做出你的第一款 3D 游戏",
+    "summary": "fal 官方实战演示，将 Claude Code 与 fal MCP 结合生成 3D 资产，并在一小时内组装出可运行的 3D 游戏原型。"
+  },
+  "social-post:outright-codex-macos-3d-game-yt": {
+    "title": "用 Codex macOS 应用消耗 700 万 Token 打造 3D 游戏",
+    "summary": "长流程实录展示通过 Codex macOS 应用从零构建与调试浏览器 3D 游戏的提示词节奏与多轮迭代过程。"
+  },
+  "social-post:akinyemi-cursor-codex-space-game-yt": {
+    "title": "Cursor + Codex 协作开发 3D 太空飞行游戏实录",
+    "summary": "创作者演示结合 Cursor 与 Codex CLI 实现飞船操控、行星探索与太空战斗系统的 3D 网页游戏。"
+  },
+  "social-post:youngzi-15h-ai-game-demo-bili": {
+    "title": "15 小时用 AI 做一个游戏 Demo（打工模拟器实录）",
+    "summary": "B 站 UP 主阳子YoungZi 实录 15 小时内综合使用 Claude Opus 5.5、GPT、Kimi、DeepSeek 做出可玩游戏 Demo 的全过程与真实花费复盘。",
+    "creator": "阳子YoungZi"
+  },
+  "social-post:tommeow-ai-full-game-workflow-bili": {
+    "title": "用 AI 做游戏，搞定游戏开发全流程",
+    "summary": "B 站 UP 主汤姆喵喵AI 演示单人借助 AI 打通策划、美术资产到游戏原型落地的全流程实战。",
+    "creator": "汤姆喵喵AI"
+  },
+  "social-post:fishc-claude4-7h-3d-game-bili": {
+    "title": "Claude 4 连续编程 7 小时与 3D 游戏实战演示",
+    "summary": "B 站 UP 主鱼C-小甲鱼实测与盘点 Claude 4 长时自主编程表现及社区早期 3D 网页游戏演示案例。",
+    "creator": "鱼C-小甲鱼"
+  },
+  "social-post:aigamedev-worldkeeper-claude-reddit": {
+    "title": "Worldkeeper — 用 Claude Code 制作的 20 分钟 3D 浏览器游戏",
+    "summary": "r/aigamedev 创作者分享使用 Claude Code、Three.js 与 Blender 程序化脚本完成 3D 模拟游戏的过程，并总结人工试玩纠错的真实经验。"
+  },
+  "social-post:aigamedev-claude-tank-game-reddit": {
+    "title": "Claude Code 开发的多人 Three.js 3D 坦克对战演示",
+    "summary": "r/aigamedev 演示帖，展示由 Claude Code 多轮迭代完成的浏览器多人坦克游戏，包含程序化载具、物理模拟与模块命中判定。"
+  },
+  "social-post:aigamedev-claude-threejs-rapier-reddit": {
+    "title": "Claude + Three.js + Rapier 实时破坏物理沙盒演示",
+    "summary": "r/aigamedev 热门片段，展示通过提示词迭代完成的实时建筑破坏物理沙盒，引发社区对 AI 驱动物理原型开发的讨论。"
+  },
+  "social-post:elevencreative-longstride-x": {
+    "title": "Longstride — 纯代码构建的 3D 鸵鸟竞速浏览器游戏",
+    "summary": "ElevenCreative 展示的 3D 鸵鸟竞速网页游戏，完全由 Claude Opus 5.6 结合 ElevenCreative MCP 纯代码生成。"
+  },
+  "social-post:adidotdev-coastal-longboard-x": {
+    "title": "Coastal Longboard — 原生 WebGPU 海岸长板速降赛车",
+    "summary": "使用 Claude Opus 5.6 直接基于原生 WebGPU 编写的浏览器海岸长板速降竞速原型。"
+  },
+  "social-post:marginsystems-spider-simulator-x": {
+    "title": "Spider Simulator — Three.js 第三人称跳蛛攀爬游戏",
+    "summary": "由 Claude Opus 5.6 协助完成的 Three.js 第三人称跳蛛攀爬与跳跃探索游戏，获 Three.js 官方账号转发推荐。"
+  },
+  "social-post:localhost4173-suneater-x": {
+    "title": "SUNEATER — 50 分钟打造的沙漠悬浮摩托原型",
+    "summary": "创作者使用 Claude Opus 5.6 在 50 分钟内完成的 Three.js 沙漠悬浮摩托高速驰骋原型，呈现风格化沙丘与高速操控感。"
+  },
+  "social-post:claudeyslav-high-rinse-x": {
+    "title": "High Rinse — 卡通风格屋顶绳降攀爬 3D 游戏",
+    "summary": "基于 Claude Opus 5.6 与 Three.js 开发的卡通第三人称都市屋顶绳降攀爬网页游戏。"
+  },
+  "social-post:aryagm01-sorpasso-x": {
+    "title": "Sorpasso — Three.js + WebGPU 程序化无尽高速竞速",
+    "summary": "结合 Three.js 与 WebGPU 光照打造的程序化无尽公路赛车演示，展现高速车流穿梭体验。"
+  },
+  "social-post:vibecreai-opus56-vs-astra63-x": {
+    "title": "Claude Opus 5.6 对比 GPT-6.3 Astra — 单提示词 3D 战斗实测",
+    "summary": "零预设外部资产条件下的单提示词同屏对比实测，直观呈现 Claude Opus 5.6 与 GPT-6.3 Astra 生成 3D 网页战斗原型的表现差异。"
+  },
+  "social-post:dummerspast39-blackout-district-x": {
+    "title": "Blackout District — 20 个子智能体 44 分钟完成的写实网页 FPS",
+    "summary": "编排 20 个 Claude Opus 5.6 并行子智能体，在 44 分钟内构建出的写实风格第一人称浏览器射击游戏演示。"
+  },
+  "social-post:hakimieiqbal-slop-heaven-x": {
+    "title": "SLOP HEAVEN: ASCENSION — 二次元风格 3D 网页动作演示",
+    "summary": "使用 GPT-6.3 Astra 与 Three.js 打造的二次元赛璐璐风格浏览器 3D 竞技场动作游戏。"
+  },
+  "social-post:boxo-cinderglass-x": {
+    "title": "Cinderglass — Three.js 霓虹都市高速飞行动作演示",
+    "summary": "Three.js 霓虹摩天都市飞行动作片段，展示体积感城市夜景光照与灵动空中机动手感。"
+  },
+  "social-post:kenwheeler-gnar-cart-x": {
+    "title": "GNAR: The Shopping Cart Tapes — 3D 街区购物车特技竞速",
+    "summary": "基于 Three.js 的浏览器 3D 街区购物车速降特技游戏，主打轻松街机物理与风格化社区场景。"
+  },
+  "social-post:nybobs-voyage-x": {
+    "title": "Voyage — 含大气云层着色器的 Three.js 太空探索游戏",
+    "summary": "借助 GPT-6.3 Astra 与 Three.js 实现的太空探索演示，融合星球大气云层着色器与程序化地形。"
+  },
+  "social-post:rionaifantasy-20k-leagues-x": {
+    "title": "《海底两万里》— 17 天完成的 Three.js 3D 叙事网页游戏",
+    "summary": "Rion Wu 分享用 GPT-6.3 Astra 历时 17 天改编儒勒·凡尔纳名著的 Three.js 3D 潜艇剧情网页游戏开发记录。"
+  },
+  "social-post:threejs-wishcraft-x": {
+    "title": "Wishcraft — 风格化开放世界地形塑形 3D 冒险",
+    "summary": "Three.js 浏览器开放世界 3D 冒险原型，支持实时地形塑形与手绘质感环境光影。"
+  },
+  "social-post:threejs-umbo-platformer-x": {
+    "title": "Umbo — 暗黑蘑菇森林 2.5D 网页平台跳跃游戏",
+    "summary": "Three.js 打造的暗黑风格蘑菇森林 2.5D 平台跳跃原型，具备柔和荧光氛围与前景视差层次。"
+  },
+  "social-post:split82-no-flat-ground-x": {
+    "title": "No Flat Ground — 第一人称都市速降山地车演示",
+    "summary": "Three.js 第一人称城市山地车速降原型，聚焦陡峭阶梯飞跃路线与干脆的操控反馈。"
+  },
+  "social-post:frethoai-kinmel-hall-x": {
+    "title": "Kinmel Hall — WebGPU + Three.js 历史古宅交互漫游",
+    "summary": "Fredrick Thorsen 使用 GPT-6.3 Astra 结合 WebGPU 与 Three.js 复原历史庄园大厅的浏览器交互漫游演示。"
+  },
+  "social-post:dimillian-la-nocturne-x": {
+    "title": "La Nocturne — 雨夜 3D 泳池光影交互场景",
+    "summary": "结合 GPT-6.3 Astra 与 Three.js 水面反射着色器打造的雨夜 3D 泳池氛围演示。"
+  },
+  "social-post:takjohn-rolling-start-x": {
+    "title": "Rolling Start — 40 车同屏 Three.js 街机房车赛",
+    "summary": "支持 40 辆赛车同屏竞逐的 Three.js 浏览器复古房车赛，展现尾流吸风、倾斜弯道与密集碰撞表现。"
+  },
+  "social-post:jav-hellrally-x": {
+    "title": "HELLRALLY — 90 年代重金属风格 3D 战斗赛车",
+    "summary": "使用 GPT-6.3 Astra 与 Three.js 制作的 90 年代重金属风格战斗竞速游戏，融合硬核街机驾驶与工业风赛道。"
+  },
+  "social-post:kyel-ok-jurassim-park-x": {
+    "title": "JurasSIM Park — 自主演化的 3D 恐龙生态模拟",
+    "summary": "Three.js 浏览器自主演化恐龙生态系统演示，AI 驱动的恐龙群体在实时岛屿中自行觅食、狩猎与适应环境。"
+  },
+  "social-post:blurspline-slop-singapore-x": {
+    "title": "Slop Singapore — 实时地理映射的新加坡 3D 街景模拟",
+    "summary": "基于 Three.js 实时渲染的新加坡城市街区 3D 交互模拟，包含程序化地标建筑与城市车流。"
+  },
+  "social-post:samgcoder-16km-webgpu-voxel-x": {
+    "title": "16 平方公里 WebGPU 体素开放世界与缓存 HLOD 演示",
+    "summary": "在浏览器内运行 GPU 烘焙林地光照与缓存 HLOD 的 16km² 开放世界体素地形技术演示。"
+  },
+  "social-post:thebuggeddev-3d-snakeboard-x": {
+    "title": "Claude Opus 5.5 打造的 60 帧 3D 蛇形滑板游戏",
+    "summary": "使用 Claude Opus 5.5 构建的 60fps 浏览器 3D 滑板游戏，支持在沙地、浅水与起伏地形间流畅滑行与特技动作。"
+  },
+  "social-post:bubustd-qingming-river-x": {
+    "title": "《清明上河图》— GPT-6 Astra 驱动的交互式 3D 画卷漫游",
+    "summary": "借助 GPT-6 Astra 与 Three.js 将经典宋代名画转化为可沉浸漫步的 3D 浏览器交互场景。"
+  },
+  "social-post:skai-claude-threejs-last-delivery-yt": {
+    "title": "用 Claude + Three.js 制作 AI 3D 游戏全解析（The Last Delivery）",
+    "summary": "完整复盘使用 Claude 与 Three.js 开发 3D 网页游戏《The Last Delivery》的提示词架构、资产迭代与玩法打磨过程。"
+  },
+  "social-post:mrwonderhow-claude-godot-playtest-yt": {
+    "title": "通过运行时 MCP 让 Claude 自动试玩并修复你的 Godot 游戏",
+    "summary": "演示将 Claude 接入 Godot 运行时 MCP，让智能体自动启动游戏、读取运行状态、试玩复现 Bug 并自动修改 GDScript。"
+  },
+  "social-post:flockbay-claude-code-godot-mcp-yt": {
+    "title": "如何将 Claude Code 接入 Godot 编辑器（MCP 配置指南）",
+    "summary": "手把手演示 Claude Code 与 Godot MCP 的连接配置，实现节点检查、场景调整与脚本迭代协作。"
+  },
+  "social-post:arghanion-claude-ue58-mcp-yt": {
+    "title": "Claude Code + 虚幻引擎 5.8：完整 MCP 配置与工作流实战",
+    "summary": "深度演示虚幻引擎 5.8 接入 Claude Code MCP 的完整工作流，涵盖关卡搭建、Actor 操控以及蓝图与 C++ 迭代。"
+  },
+  "social-post:smallzero-vibe-code-threejs-3h-yt": {
+    "title": "3 小时 Vibe Coding 做出 3D Three.js 钓鱼游戏（Claude + ComfyUI + Tripo）",
+    "summary": "三小时开发实录，组合 Claude 写代码、ComfyUI 生成贴图与 Tripo 生成 3D 模型，从零完成治愈系浏览器钓鱼游戏。"
+  },
+  "social-post:flopperam-unreal-mcp-multiagent-yt": {
+    "title": "虚幻引擎 MCP 多工具配置：Claude Code / Cursor / Codex / Gemini",
+    "summary": "横向演示将 Claude Code、Cursor、Codex 与 Gemini CLI 接入 Unreal Engine MCP 驱动实时编辑器场景的配置方法。"
+  },
+  "social-post:synty-claude-unity-mcp-workflow-yt": {
+    "title": "Synty Studios 实战：Claude AI + Unity MCP 完整配置与开发流",
+    "summary": "Synty Studios 演示如何安装 Unity MCP 并让 Claude 直接在 Unity 编辑器内编写脚本、调整组件并搭建 3D 场景。"
+  },
+  "social-post:sunnyvalley-unity-mcp-platformer-yt": {
+    "title": "用 Unity MCP + Claude Code 打造 3D 平台跳跃游戏",
+    "summary": "Sunny Valley Studio 演示借助 Unity MCP 让 Claude Code 参与角色运动控制器、动画状态机连线与脚本重构的 3D 平台游戏原型开发。"
+  },
+  "social-post:redstapler-vibe-coded-3d-fps-1h-yt": {
+    "title": "1 小时从零 Vibe Coding 做出 3D 射击游戏（Orb Shooter 制作实录）",
+    "summary": "Red Stapler 记录了 1 小时内用 AI 编程代理与 Three.js 做出浏览器 3D FPS《Orb Shooter》的经过，涵盖人工选材、HDR 光照与手感调优。"
+  },
+  "social-post:jc-buenaventura-godot-mcp-smash-yt": {
+    "title": "Godot MCP 对决：Claude Code vs Gemini Antigravity 挑战任天堂大乱斗",
+    "summary": "在同一套 Godot MCP 环境下正面对比 Claude Code 与 Gemini Antigravity 构建平台格斗游戏原型的全过程。"
+  },
+  "social-post:annuo-ai-oc-game-bili": {
+    "title": "使用 AI 为自己的 OC 制作游戏",
+    "summary": "B 站 UP 主持花不是安诺记录耗时一周多、借助 AI 将原创角色设定落地为可玩游戏原型的个人实战体验。",
+    "creator": "持花不是安诺"
+  },
+  "social-post:voidmatrix-godot-mcp-guide-bili": {
+    "title": "Godot MCP 保姆级教程：让 AI 直接帮你开发游戏",
+    "summary": "B 站 UP 主 Voidmatrix 分享的高播放量 Godot MCP 实操指南，演示让 AI 代理直接读写 Godot 场景树并编写游戏逻辑。",
+    "creator": "Voidmatrix"
+  },
+  "social-post:laoliu-ai-steam-game-cost-bili": {
+    "title": "用 AI 做一款上架 Steam 的游戏，我花了多少钱？",
+    "summary": "独立开发者坦诚复盘单人借助 AI 开发并上架 Steam 游戏过程中的真实 Token、工具订阅与制作成本账单。",
+    "creator": "老刘用AI做游戏"
+  },
+  "social-post:heijing-cursor-xianxia-game-bili": {
+    "title": "90 分钟全流程教程：0 基础用 Cursor + AI 开发修仙游戏",
+    "summary": "90 分钟完整实战课，涵盖 Vibe Coding 思路、Cursor 编程协作、AI 绘图与视频生成以及修仙游戏系统搭建全流程。",
+    "creator": "黑鲸同学"
+  },
+  "social-post:cye-3day-ai-roguelike-bili": {
+    "title": "AI 三天搓出魔兽 RPG 风格移动端肉鸽游戏",
+    "summary": "展示三天内借助 AI 快速拼装出魔兽 RPG 风格的移动端 Roguelike 玩法原型与实机演示。",
+    "creator": "C爺666"
+  },
+  "social-post:huaihuaimao-35day-ai-game-bili": {
+    "title": "萌新结合 AI 三十五天做出一款独立游戏",
+    "summary": "独立游戏新手记录历时 35 天结合 AI 辅助编程与美术素材，将创意一步步打磨成完整游戏项目的过程。",
+    "creator": "好好是只坏坏猫"
+  },
+  "social-post:xiamu-full-ai-game-visuals-bili": {
+    "title": "全用 AI 制作的游戏画面与场景实机演示",
+    "summary": "展示采用全 AI 生成管线搭建实时游戏画面与场景氛围的视觉表现效果。",
+    "creator": "夏目贵志lth"
+  },
+  "social-post:yingxiong-10m-nezha-vs-zombies-bili": {
+    "title": "10 分钟 AI 游戏速成课 — 哪吒大战僵尸",
+    "summary": "百万播放 B 站零基础入门演示，从选定语言到分步提问 AI，完整跑通一款《哪吒大战僵尸》塔防小游戏的制作流程。",
+    "creator": "英雄哪里出来"
+  },
+  "social-post:peanut-deepseek-real-game-dev-bili": {
+    "title": "DeepSeek 开发游戏真实水平（全流程实录）",
+    "summary": "B 站 UP 主做游戏的花生全程无剪辑实测完全使用 DeepSeek 开发游戏的真实上限与完整流程表现。",
+    "creator": "做游戏的花生"
+  },
+  "social-post:trigger-deepseek-unity-3d-bili": {
+    "title": "1 小时入门 DeepSeek + Unity 3D 冒险游戏开发",
+    "summary": "面向初学者的 Unity 实战教程，演示如何结合 DeepSeek 生成 C# 脚本并完成一款 3D 冒险小游戏。",
+    "creator": "我是Trigger呀"
+  },
+  "social-post:fange-deepseek-shooter-bili": {
+    "title": "实测用 DeepSeek 制作街机射击游戏",
+    "summary": "155 万播放实测视频，记录让 DeepSeek 从零写出可玩射击游戏并不断微调弹幕与爽感的过程。",
+    "creator": "AI研究室-帆哥"
+  },
+  "social-post:weishengai-cursor-30m-web-game-bili": {
+    "title": "用 Cursor 30 分钟复刻月访问量 660 万的画圆网页小游戏",
+    "summary": "零手写代码实录，演示通过 Cursor 对话在 30 分钟内复刻热门徒手画圆网页小游戏并部署上线。",
+    "creator": "未生AI"
+  },
+  "social-post:aigamedev-morbo-webgpu-horror-reddit": {
+    "title": "MORBO — 用 Claude Opus 5.6 两天完成的 Three.js + WebGPU 恐怖游戏演示",
+    "summary": "r/aigamedev 深度分享：采用 Three.js、WebGPU、Rapier 物理与 Blender 脚本，经多轮 Claude Opus 5.6 迭代打造的多层第一人称浏览器恐怖关卡。",
+    "creator": "u/daniele93cc · r/aigamedev"
+  },
+  "social-post:aigamedev-khalsa-godot-multiagent-reddit": {
+    "title": "Khalsa — 用 Claude + Codex 双代理在 Godot 做出两小时动作冒险 Demo",
+    "summary": "r/aigamedev 开发者复盘同时协作使用 Claude 与 Codex 两个 AI 智能体，在 Godot 中打造两小时俯视角动作冒险试玩版的真实经验。",
+    "creator": "u/SolGuy · r/aigamedev"
+  },
+  "social-post:aigamedev-outwisp-adaptive-enemies-reddit": {
+    "title": "Outwisp — Claude Code 3 天打造的自适应学习敌人浏览器游戏",
+    "summary": "r/aigamedev 工作流拆解：3 天内用 Claude Code 开发的网页街机游戏，敌人会学习玩家闪避习惯，并配套无头自动化 Bot 试玩调参。",
+    "creator": "u/TinkerwispGames · r/aigamedev"
+  },
+  "social-post:aigamedev-claude-3d-strategy-reddit": {
+    "title": "仅 1.4 MB 的纯程序化 3D 策略游戏（Claude + Three.js）",
+    "summary": "r/aigamedev 演示帖，展示由 Claude 与 Three.js 打造的轻量级 3D 策略游戏，载具、城市、音效与配乐均在运行时程序化生成。"
+  },
+  "social-post:aigamedev-threejs-zen-garden-reddit": {
+    "title": "零编程经验 Vibe Coding 做出 3D Three.js 日式枯山水庭院",
+    "summary": "r/aigamedev 零基础创作者分享通过自然语言多轮迭代搭建 3D 枯山水氛围网页场景的完整体验。"
+  },
+  "social-post:aigamedev-claude-showcase-megathread-reddit": {
+    "title": "Built with Claude — r/aigamedev 社区游戏作品合集贴",
+    "summary": "r/aigamedev 社区汇总贴，集中展示开发者使用 Claude 制作的浏览器、Godot 与 Unity 可玩游戏原型及工作流心得。"
+  },
+  "social-post:aigamedev-first-vibecoded-godot-reddit": {
+    "title": "首个 Vibe Coding 完成的 Godot 超现实多阶段冒险原型",
+    "summary": "r/aigamedev 开发中实机视频，展示创作者借助 AI 辅助脚本在 Godot 中完成的超现实风格多关卡冒险游戏雏形。"
+  },
+  "social-post:aigamedev-threejs-vs-unity-reddit": {
+    "title": "Three.js + AI 浏览器 3D 原型演示与传统重型引擎对比讨论",
+    "summary": "r/aigamedev 热门片段与讨论帖，对比轻量级浏览器原生 Three.js + AI 快速原型与传统重型游戏引擎搭建门槛。"
+  },
+  "social-post:asadbek-ride-around-sf-x": {
+    "title": "Ride Around SF — 69 个 Opus 5.6 智能体协作打造的 3D 旧金山骑行",
+    "summary": "由 69 个并行 Claude Opus 5.6 编程智能体协同构建的 Three.js 浏览器 3D 旧金山电动骑行探索体验。"
+  },
+  "social-post:supahfunk-falene-webgpu-x": {
+    "title": "Falene — Opus 5.6 生成的 56 KB 原生 WebGPU 飞蛾群落模拟",
+    "summary": "Fabio Ottaviani 用 Claude Opus 5.6 仅以 56 KB 原生 JS 与 WGSL 着色器打造的 300 只飞蛾交互式 WebGPU 生态演示。"
+  },
+  "social-post:anmoltukrel-bike-around-nyc-x": {
+    "title": "Bike Around NYC — 超百个 Opus 5.6 智能体纯代码复原 3D 纽约",
+    "summary": "由超过 100 个 Claude Opus 5.6 智能体协作生成的 Three.js 3D 纽约城骑行与空中漫游体验，获 Three.js 官方转发。"
+  },
+  "social-post:alexfredo87-mimic-facial-x": {
+    "title": "Mimic — 受《黑色洛城》启发的 Astra 3D 实时面部动画演示",
+    "summary": "使用 Three.js 与 GPT-6.3 Astra 制作的浏览器实时 3D 面部微表情动画原型。"
+  },
+  "social-post:3merillon-mote-webgpu-splat-x": {
+    "title": "Mote — 开源 WebGPU 程序化高斯泼溅星球引擎",
+    "summary": "MIT 开源 WebGPU 渲染器，无需网格模型或训练，直接由密度场在 GPU 上实时生成整颗可探索高斯泼溅星球。"
+  },
+  "social-post:softengineer-auge-observatory-x": {
+    "title": "Auge 高山天文台 — 浏览器实时 WebGPU 雪山场景",
+    "summary": "Alex Goldring 打造的浏览器实时 WebGPU 渲染演示，细腻呈现雪域山顶天文台与大气光影。"
+  },
+  "social-post:echohive-maximum-suspension-x": {
+    "title": "Maximum Suspension — 支持 24 人联机的 Three.js 越野赛车",
+    "summary": "Echohive 开发的浏览器多人 3D 越野竞速与自由漫游游戏，支持 24 名车手在六条崎岖赛道同场竞技。"
+  },
+  "social-post:azakhary-humanoit-character-editor-x": {
+    "title": "Humanoit — 用 GPT-6.3 Astra 打造的开源 3D 角色捏脸编辑器",
+    "summary": "Avetis 开源的浏览器端 3D 角色编辑工具，结合 Three.js 与 GPT-6.3 Astra 实现体态塑形与服装定制。"
+  },
+  "social-post:felixyang-tailfin-flight-sim-x": {
+    "title": "Tailfin — 接入实时卫星地图的开源 WebGPU 飞行模拟器",
+    "summary": "Felix Yang 借助 GPT-6.3 Astra、Three.js 与 TSL 着色器打造的开源 WebGPU 飞行模拟游戏，支持流式加载全球卫星地形。"
+  },
+  "social-post:geyzson-till-thursday-horror-x": {
+    "title": "Till Thursday — GPT-6.3 Astra 打造的海上钻井平台 3D 恐怖试玩",
+    "summary": "Geyzson Kristoffer 使用 Astra 6.3 与 Three.js 制作的暗黑风暴海域钻井平台第一人称恐怖试玩演示。"
+  },
+  "social-post:briangruber-tideline-ocean-x": {
+    "title": "Tideline — Astra 6.3 实现的实时海岸浪涌物理模拟",
+    "summary": "Brian Gruber 借助 Three.js 与 GPT-6.3 Astra 在浏览器内实时渲染的海岸波浪与潮汐模拟演示。"
+  },
+  "social-post:charlsy-woolgathering-meadow-x": {
+    "title": "Woolgathering — Three.js 风格化阳光草甸 3D 探索场景",
+    "summary": "Charlsy 创作的浏览器交互式 3D 田园草甸场景，呈现温暖阳光氛围与风格化植被着色器。"
+  },
+  "social-post:morax-meridian-single-html-x": {
+    "title": "Meridian — GPT-6.3 Astra 打包进单个 51MB HTML 的 3D 驾驶游戏",
+    "summary": "Morax 使用 GPT-6.3 Astra 与 Three.js 制作的浏览器 3D 公路驾驶游戏，所有资产与代码打包于单个 HTML 文件中。"
+  },
+  "social-post:softengineer-webgpu-bistro-gi-x": {
+    "title": "WebGPU 127 动态光源实时全局光照 Bistro 场景演示",
+    "summary": "Alex Goldring 展示基于 meep 引擎的浏览器 WebGPU 全局光照演示，在经典 Bistro 街景中实时驱动 127 盏动态光源。"
+  },
+  "social-post:blizzardfan-sheepift-gameoff-x": {
+    "title": "Sheepift — GitHub Game Off 纸艺风 3D 牧羊模拟游戏",
+    "summary": "Blizzardfan 与 Daria 参加 GitHub Game Off 2026 的 Three.js 纸艺美术风格牧羊模拟浏览器游戏。"
+  },
+  "social-post:scottstts-nedo-webgpu-physics-x": {
+    "title": "NeDO Web Sim — 开源 WebGPU 神经软体形变物理库",
+    "summary": "Scott 开源的浏览器 3D 软体形变物理模拟库，采用手写 WGSL WebGPU 计算着色器驱动实时弹性交互。"
+  },
+  "social-post:techartist-stained-glass-vfx-x": {
+    "title": "彩色玻璃技能特效 — 开源 Three.js WebGPU + TSL 着色器演示",
+    "summary": "Techartist 开源的浏览器实时游戏技能特效序列，基于 Three.js WebGPU 与 TSL 着色器并兼容 WebGL 2 回退。"
+  },
+  "social-post:frostpunch-rainy-corner-splat-x": {
+    "title": "Rainy Corner — Three.js 程序化高斯泼溅雨夜街角游戏",
+    "summary": "FrostPunchGames 制作的浏览器探索游戏，结合 Three.js 与程序化高斯泼溅呈现复古雨夜街景。"
+  },
+  "social-post:andersonmancini-ravenhush-horror-x": {
+    "title": "Ravenhush — 历时半年打造的 Three.js + WebGPU 生存恐怖解谜试玩",
+    "summary": "Anderson Mancini 发布 3D 生存恐怖解谜游戏《Ravenhush》网页 Beta 版，展示高氛围 WebGPU 光影与谜题探索。"
+  },
+  "social-post:scottstts-exponential-spaceship-x": {
+    "title": "Exponential — 多模型协同生成的程序化 3D 太空飞船体验",
+    "summary": "Scott 综合运用 Claude Fable 5.2、Opus 5.5 与 Gemini 4 Neon 在 Three.js 中打造的程序化交互式宇宙飞船场景。"
+  },
+  "social-post:chirovisuals-elemental-sandbox-x": {
+    "title": "Elemental Sandbox — 10 种实时元素法术 Three.js 特效沙盒",
+    "summary": "Chiro Visuals 制作的浏览器实时游戏特效沙盒，内置 10 种可自定义元素魔法与 WebGPU 粒子模拟。"
+  },
+  "social-post:blendi-quarantine-zombie-x": {
+    "title": "Quarantine — 执法记录仪视角多人 Three.js 丧尸生存射击",
+    "summary": "Blendi 打造的浏览器多人/单人丧尸生存射击游戏，采用写实执法记录仪第一人称镜头。"
+  },
+  "social-post:chirovisuals-facade-crafter-x": {
+    "title": "Facade Crafter — 开源 Three.js WebGPU 程序化街景建筑生成器",
+    "summary": "chirovisuals 开源的实时建筑生成工具，在左侧绘制基础体块即可在右侧即时生成细节丰富的程序化街面立面。"
+  },
+  "social-post:deepmind-mont-blanc-ski-neon-x": {
+    "title": "勃朗峰滑雪模拟器 — Google DeepMind 用 Gemini 4 Neon 在 Antigravity 生成",
+    "summary": "Google DeepMind 官方展示的实时浏览器滑雪模拟演示，由 Gemini 4 Neon 在 Antigravity 中编写程序化雪面刻滑物理。"
+  },
+  "social-post:chrisjdimarco-baseboard-fable-x": {
+    "title": "Baseboard — Claude Fable 5.2 打造的公寓老鼠生存对抗游戏",
+    "summary": "Christopher J. DiMarco 使用 Claude Fable 5.2 制作的微缩视角浏览器游戏，在四居室公寓中扮演搜寻物资的老鼠并与对手竞争。"
+  },
+  "social-post:apekshik-three-nanite-x": {
+    "title": "three-nanite — 为 Three.js 带来虚幻 Nanite 级虚拟微多边形几何",
+    "summary": "开源 Three.js 虚拟几何渲染实现，在浏览器内复现无缝 LOD 切换与数百万三角形实时渲染。"
+  },
+  "social-post:levelsio-video-to-3d-scene-x": {
+    "title": "几分钟把实拍走动视频转化为可交互 Three.js 3D 场景",
+    "summary": "Pieter Levels 演示结合光照探针与空间重建管线，把普通手持漫游视频快速变成浏览器 3D 场景。"
+  },
+  "social-post:andreiprovkin-rage-garage-x": {
+    "title": "Rage Garage — 六种物理方式破坏超跑的 Three.js 破坏沙盒",
+    "summary": "Andrei Provkin 打造的浏览器物理破坏游戏，提供凹陷变形、粉碎、冰冻与激光切割六种解压玩法。"
+  },
+  "social-post:finiyang-voxel-game-studio-x": {
+    "title": "开源 Web 游戏工坊 — 内置 Three.js 体素模板支持一句话出玩法",
+    "summary": "开源浏览器游戏创作工具，提供俯视角与 3D 体素模板，帮助开发者用单句提示快速生成可玩机制。"
+  },
+  "social-post:threejs-spike-gp-volleyball-x": {
+    "title": "Spike GP — 岩浆地板上的赛车排球 3D 竞技游戏",
+    "summary": "Three.js 官方推荐的街机赛车排球游戏：封闭岩浆球场中两队隔网击球，考验空中控车与配合。"
+  },
+  "social-post:odinlovis-video2game-claude-x": {
+    "title": "Video2Game — 先生成实机概念视频，再由 Claude 还原为 Three.js 游戏",
+    "summary": "Lovis Odin 演示先用视频模型生成理想玩法录像，再交给 Claude 将其完整转化为可运行 Three.js 网页游戏的创新工作流。"
+  },
+  "social-post:icebakbum-thousand-armors-x": {
+    "title": "Thousand Armors — 浏览器 3D 动作游戏弓手幻影分身技能实录",
+    "summary": "独立开发者 icebakbum 分享网页 3D 动作游戏《Thousand Armors》战斗开发日志，展示华丽的弓箭手分身连招。"
+  },
+  "social-post:morlight-elderwake-kaiju-x": {
+    "title": "Elderwake — 曼哈顿机甲大战巨兽 3D 城市防卫游戏",
+    "summary": "Morlight 制作的电影感 Three.js 浏览器动作游戏，驾驶突击机甲在曼哈顿街区迎战巨型怪兽。"
+  },
+  "social-post:agargaro-250k-asteroids-webgpu-x": {
+    "title": "InstancedMesh2 WebGPU 演示 — 极少 Draw Call 穿越 25 万颗小行星",
+    "summary": "Andrea Gargaro 展示 InstancedMesh2 接入 Three.js WebGPU 渲染器，在极低绘制调用下流畅穿梭 25 万颗小行星带。"
+  },
+  "social-post:threejs-flying-car-manhattan-x": {
+    "title": "Flying Car Simulator — 驾驶飞行跑车穿梭曼哈顿地标",
+    "summary": "免费浏览器 3D 飞行驾驶沙盒，可在纽约街头飞驰并随时切换飞行模式俯瞰曼哈顿天际线。"
+  },
+  "social-post:threejs-eastside-drift-x": {
+    "title": "Eastside Drift — 在奥克兰真实街区漂移的 3D 赛车游戏",
+    "summary": "以新西兰奥克兰 Flat Bush 真实路网为赛道构建的 Three.js 浏览器街头漂移游戏。"
+  },
+  "social-post:threejs-kid-goku-clouds-x": {
+    "title": "Kid Goku: Beyond the Clouds — 风格化 3D 网页同人冒险演示",
+    "summary": "采用 Three.js 打造的卡通渲染 3D 冒险同人作品，重现包子山奔跑与公路驰骋的爽快体验。"
+  },
+  "social-post:meticulai-party-bash-x": {
+    "title": "Party Bash — 搭载硬核 AI 对手的 Three.js 派对竞技游戏",
+    "summary": "MeticulAi 上线 Wavedash 的免费浏览器 3D 派对乱斗游戏，以极具挑战性的 AI 对手走红社区。"
+  },
+  "social-post:pissang1-webgpu-pathtracer-x": {
+    "title": "MIT 开源 WebGPU 物理路径追踪渲染器",
+    "summary": "pissang1 开源的浏览器端 WebGPU 计算着色器路径追踪器，直接在网页内运行基于物理的全局光影渲染。"
+  },
+  "social-post:gamefoundry-planetary-defender-x": {
+    "title": "Planetary Defender: Nuke Edition — 3D 街机导弹防御游戏",
+    "summary": "GameFoundry 制作的 Three.js 街机防卫游戏，操控单座炮台抵御外星母舰无尽波次、守护六座城市。"
+  },
+  "social-post:threejs-no-time-to-waste-x": {
+    "title": "No Time To Waste — 街头单车快递限时竞速",
+    "summary": "Three.js 浏览器限时送货竞速游戏，通过贴车擦身、加速链与捷径冲刺在倒计时前送达包裹。"
+  },
+  "social-post:threejs-midnight-apex-x": {
+    "title": "Midnight Apex — 霓虹雨夜 3D 城市街道竞速",
+    "summary": "雨夜霓虹反射氛围的 Three.js 城市赛车游戏，驾驶中置引擎超跑在 2.9 公里赛道与四名 AI 车手竞逐三圈。"
+  },
+  "social-post:zavrenn-stillwater-lake-world-x": {
+    "title": "Stillwater — 治愈系雨夜湖畔小船 3D 世界开发中演示",
+    "summary": "zavrenn 分享的宁静雨景 3D 探索世界原型，划船归岸、点亮老水磨坊，氛围感十足。"
+  },
+  "social-post:0xrhinox-avatar-asset-free-x": {
+    "title": "零外部素材《阿凡达》风格浮空山飞行游戏（Claude Opus 5.5）",
+    "summary": "严格限制零外部美术资产，由 Claude Opus 5.5 纯代码生成浮空群山、六名骑士、圆环竞速与风暴天气的浏览器 3D 游戏。"
+  },
+  "social-post:chrisfirst-new-rad-city-x": {
+    "title": "New Rad City — 1989 核爆后曼哈顿 3D 开放世界网页 RPG",
+    "summary": "Chris First 基于 Three.js 打造的末日废土风开放世界浏览器 RPG，背景设定在 1989 年曼哈顿废墟。"
+  },
+  "social-post:endel-freeskater-io-x": {
+    "title": "Freeskater.io — 多人在线 3D 动物滑板公园游戏",
+    "summary": "Endel 致敬《托尼霍克滑板》的多人浏览器 3D 滑板游戏，支持多人同场联机做花式连招。"
+  },
+  "social-post:kulkarni-isometric-city-opus55-x": {
+    "title": "Claude Opus 5.5 打造的等距视角动态城市模拟",
+    "summary": "具备真实红绿灯、公交、行人、地铁列车甚至地下管网透视层的 Three.js 等距城市模拟演示。"
+  },
+  "social-post:threejs-glassjaw-kickboxing-x": {
+    "title": "GlassJaw — 支持本地存档导出的 3D 网页自由搏击游戏",
+    "summary": "Three.js 官方分享的浏览器 3D 踢拳格斗游戏，支持跨浏览器导出与导入生涯进度。"
+  },
+  "social-post:lcb-meatsport-monster-builder-x": {
+    "title": "MEATSPORT — 自由拼装肢体怪兽的 3D 物理角斗场",
+    "summary": "LCB Game Studio 开发的创意物理竞技游戏，把肢体、利刃与巨颚拼接到怪物身上并投入角斗场混战。"
+  },
+  "social-post:lcb-kingbots-walking-castle-x": {
+    "title": "Kingbots — 把中世纪城堡变形成巨型步行机甲的 3D 动作游戏",
+    "summary": "LCB Games 推出的浏览器动作策略游戏，指挥可变形的巨型步行城堡踩碎怪兽群并重建王国。"
+  },
+  "social-post:asobodesign-gyoko-drift-x": {
+    "title": "Gyoko Drift — 日本鱼市小推车 3D 漂移赛车",
+    "summary": "asobodesign 制作的趣味浏览器竞速游戏，驾驶满载鲜鱼的鱼市搬运车在市场过道漂移过弯且不能甩飞鱼货。"
+  },
+  "social-post:scrubghetti-crazy-clankers-x": {
+    "title": "Crazy Clankers — 一天 Vibe Coding 做出的《疯狂出租车》致敬版",
+    "summary": "创作者一天内用 Three.js 与 AI 编程完成的疯狂出租车风街机驾驶游戏，配合 AVIF 压缩仅约 8 MB。"
+  },
+  "social-post:candlecontext-insel-fever-opus55-x": {
+    "title": "Insel Fever — Claude Opus 5.5 两小时搭建的热带海岛 3D 演示",
+    "summary": "两小时内借助 Claude Opus 5.5 与 Three.js 完成的热带海岛交互场景，包含椰林、木栈道与清澈海水。"
+  },
+  "social-post:portner-mice-hockey-wavedash-x": {
+    "title": "Mice Hockey — 即开即玩的 3v3 小老鼠 3D 街机冰球",
+    "summary": "portner 在 Wavedash 发布的 Three.js 3v3 街机冰球游戏，手感轻快、免下载即可开局。"
+  },
+  "social-post:somoracz-hitch-and-park-x": {
+    "title": "Hitch & Park — 支持手柄的 3D 挂车倒车入库物理模拟器",
+    "summary": "Krisztian Somoracz 打造的免费浏览器 3D 拖挂车倒库物理游戏，全面适配键鼠、触屏与手柄。"
+  },
+  "social-post:nybobs-teardown-voxel-destruction-x": {
+    "title": "致敬《拆迁》的 Three.js 浏览器体素物理破坏沙盒",
+    "summary": "nybobs 推出的体素破坏游乐场，在浏览器中实现可全面轰塌的工业建筑群与竞速赛道。"
+  },
+  "social-post:lexnlin-monolith-wilds-opus55-x": {
+    "title": "Monolith Wilds — Opus 5.5 单提示词 8 小时生成的巨石旷野 3D 世界",
+    "summary": "Leon Lin 展示仅凭一条提示词在 8 小时内由 Opus 5.5 生成的奇异巨石遗迹可探索 3D 世界。"
+  },
+  "social-post:genex-opus55-basketball-x": {
+    "title": "Opus 5.5 + 智能体工具链打造的 3D 网页篮球游戏",
+    "summary": "Genex 演示借助 Claude Opus 5.5 与智能体游戏工具链制作的 Three.js 篮球游戏，支持运球、上篮与扣篮。"
+  },
+  "social-post:mindblown-emberglass-rts-fable-x": {
+    "title": "Emberglass — Fable 5.1 打造的《泰伯利亚之日》风网页 RTS",
+    "summary": "结合 Three.js、ElevenLabs 配音与 Claude Fable 5.1 制作的经典命令与征服风格 3D 浏览器即时战略游戏。"
+  },
+  "social-post:ingel81-3dtd-real-streets-x": {
+    "title": "3DTD — 在你家真实街道上开打的 3D 地理塔防游戏",
+    "summary": "Ingel81 基于 3DTilesRendererJS 与 OpenStreetMap 实景地图数据打造的浏览器塔防，可在全球任意街区排兵布阵。"
+  },
+  "social-post:mindblown-golden-hour-gp-astra-x": {
+    "title": "Golden Hour GP — GPT-6 Astra 制作的落日余晖 3D 网页赛车",
+    "summary": "使用 GPT-6 Astra 与 Three.js / WebGL2 构建的黄金时刻公路竞速演示，光影氛围出众。"
+  },
+  "social-post:petergostev-vangogh-town-astra-x": {
+    "title": "梵高小镇 — GPT-6 Astra 将六幅名画融合成可漫游 3D 世界",
+    "summary": "Peter Gostev 分享的 GPT-6 Astra Max 作品，把六幅梵高经典画作无缝编织成一座可在浏览器漫步的油画小镇。"
+  },
+  "social-post:fihraw-polyverse-arena-x": {
+    "title": "Polyverse: Arena — 几何风 3D 弹幕肉鸽竞技场",
+    "summary": "PolyverseDev 制作的快节奏 Three.js 几何弹幕幸存者游戏，支持自定义武器构筑并已登陆 itch.io。"
+  },
+  "social-post:threejs-survive-10-waves-x": {
+    "title": "SURVIVE 10 WAVES — 场地逐步收缩的 10 波次 3D 竞技射击",
+    "summary": "Three.js 官方分享的紧凑型波次射击游戏，随着十轮进攻推进场地不断缩圈，需边战边升级装备。"
+  },
+  "social-post:tjshibata-robot-olympics-mediapipe-x": {
+    "title": "Robot Olympics — 结合摄像头与 MediaPipe 体感操控的机器人短跑",
+    "summary": "Tyler 结合 Three.js 与 MediaPipe 手部追踪打造的创意体感网页游戏，挥动手臂加速狂奔直到零件散架。"
+  },
+  "social-post:bubustd-vibe-basketball-x": {
+    "title": "Vibe Basketball — 夜色街头 1v1 与四人三分大赛",
+    "summary": "Bubu Studio 开发的夜场街头 3D 篮球网页游戏，支持 1v1 单挑以及最多四人本地三分球大赛。"
+  },
+  "social-post:filipz-frontier-voxel-shooter-x": {
+    "title": "FRONTIER — 获 Codrops 推荐的 3D 体素防线波次射击",
+    "summary": "filipz 创作、获 Codrops 专题推荐的 Three.js 体素风波次防守射击游戏。"
+  },
+  "social-post:kevinliu-claude-of-tanks-x": {
+    "title": "Claude of Tanks — 内置 311 款载具与 33 张战场的网页坦克大战",
+    "summary": "Kevin Liu 借助 Claude 与 Three.js 打造的浏览器装甲对战游戏，涵盖 311 辆坦克、33 张地图及多人/人机对战。"
+  },
+  "social-post:cosmoarena-pvp-space-claude-code-x": {
+    "title": "Cosmo Arena — 纯 Claude Code 开发的 6v6 太空战舰 PvP 对战",
+    "summary": "全程使用 Claude Code 与 Three.js 打造的实时多人太空主力舰 3v3/6v6 永久死亡竞技游戏。"
+  },
+  "social-post:theshanergy-off-road-earth-x": {
+    "title": "Off Road Earth — 基于真实地形高程的开放世界 4x4 越野模拟",
+    "summary": "免费浏览器开放世界越野游戏，支持驾驶改装四驱越野车与山地车驰骋真实地球地形。"
+  },
+  "social-post:alexstlouis-dirtline-trials-x": {
+    "title": "DIRTLINE — 讲究重心控制的浏览器 3D 特技摩托攀爬",
+    "summary": "Alex St. Louis 打造的 Three.js 特技摩托障碍赛游戏，通过油门、刹车与重心前倾后仰飞跃障碍。"
+  },
+  "social-post:milichab-metropolis-ai-city-x": {
+    "title": "Metropolis — 跨越九个月的 AI 城市建造游戏进化实测对比",
+    "summary": "Andrew Milich 同屏对比 2025 年底与 2026 年 8 月用前沿模型构建的 3D 城市建造游戏，直观展现 AI 游戏生成代差。"
+  },
+  "social-post:threejs-skate-dog-x": {
+    "title": "Skate Dog — 骑着腊肠犬穿梭糖果色滑板公园的 3D 小游戏",
+    "summary": "Three.js 官方分享的轻松程序化网页游戏，在柔和粉彩色滑板公园里骑腊肠犬飞跃坡道。"
+  },
+  "social-post:nehekhaara-opus-podracer-x": {
+    "title": "Claude Opus 逐件雕塑的可驾驶飞梭赛车演示",
+    "summary": "Sim 让 Claude Opus 借助 antics-modelkit 逐零件搭建飞梭赛车模型，并搭配粒子特效在 Three.js 中可试飞。"
+  },
+  "social-post:sidriff-spacefleet-3d-x": {
+    "title": "Spacefleet 3D — 电影感星际舰队自动战棋演示",
+    "summary": "sid riff 在 Grok Build 测试中用 Three.js 打造的太空舰队自走棋，双方舰队跃迁入场并展开齐射交火。"
+  },
+  "social-post:planb-herbal-space-program-x": {
+    "title": "Herbal Space Program — 浏览器 WebGPU 坎巴拉风格火箭模拟",
+    "summary": "Simon 使用 Three.js 与 WebGPU 制作的致敬《坎巴拉太空计划》网页火箭发射模拟游戏。"
+  },
+  "social-post:nicosai-earth-flight-sim-claude-x": {
+    "title": "Claude Code 打造的全球真实地形网页飞行模拟器",
+    "summary": "展示使用 Claude Code 构建的浏览器全球飞行模拟器，可加载真实地球地形并飞往世界各地。"
+  },
+  "social-post:kengoworks-mecha-redline-x": {
+    "title": "MECHA REDLINE — PS1 与 90 年代动画风 3D 机甲空战",
+    "summary": "kengoworks 制作的复古 PS1 美学高速机甲动作游戏，已在 itch.io 提供 Three.js 网页试玩。"
+  },
+  "social-post:threejs-barnyard-defenders-x": {
+    "title": "Barnyard Defenders — 风格化 3D 农场动物防卫战",
+    "summary": "免安装即玩的 Three.js 浏览器农场塔防游戏，指挥农场动物守卫庄稼抵御入侵波次。"
+  },
+  "social-post:0xrishi-modern-claudefare-opus5-x": {
+    "title": "Modern Claudefare — Claude Opus 5 打造的网页现代战争 FPS",
+    "summary": "Rishi 用 Claude Opus 5 开发的浏览器第一人称射击游戏，内置团队死斗、混战模式与四张地图。"
+  },
+  "social-post:threejs-pileup-100k-bugs-x": {
+    "title": "PILEUP — 天台对抗 10 万只虫群的 90 秒极限生存射击",
+    "summary": "虫尸会真实堆叠成可攀爬高墙的 Three.js 浏览器割草射击演示，同屏渲染高达 10 万级虫群。"
+  },
+  "social-post:threejs-king-torchlit-chess-x": {
+    "title": "King — 火把古堡大厅里的电影感 3D 国际象棋",
+    "summary": "Three.js 打造的暗调古堡火光氛围 3D 国际象棋，支持与 AI 引擎或好友在线对弈。"
+  },
+  "social-post:rahil-speedracer-horizon-opus5-x": {
+    "title": "SPEEDRACER Horizon — Opus 5 生成的动态天气 3D 赛车",
+    "summary": "Rahil Bhansali 使用 Claude Opus 5 打造的 Three.js 赛车游戏，支持实时切换天气与光照氛围。"
+  },
+  "social-post:ryancampbell-kart-royale-opus5-x": {
+    "title": "Kart Royale — Opus 5 打造的阳光海滨卡丁车竞速",
+    "summary": "Ryan Campbell 用 Claude Opus 5 与 Three.js 完成的海滨赛道卡丁车游戏，支持漂移蓄力氮气加速与全编队竞速。"
+  },
+  "social-post:mikeluan-starfall-rts-opus5-x": {
+    "title": "Starfall — Opus 5 编写的《家园》风格 3D 太空即时战略游戏",
+    "summary": "致敬《家园》的浏览器 3D 太空舰队 RTS，由 Claude Opus 5 编写，涵盖 13 种舰级与程序化船体星球。"
+  },
+  "social-post:mengto-threejs-arpg-skills-x": {
+    "title": "开源 Three.js 等距动作 RPG 智能体技能包（Meng To）",
+    "summary": "Meng To 开源的 Three.js 游戏开发 Agent Skills，封装等距 ARPG 相机控制、特效、音效、怪物与战斗系统规范。"
+  },
+  "social-post:llmjunky-rocket-arena-opus5-x": {
+    "title": "Rocket Arena — Claude Opus 5 打造的网页版《火箭联盟》",
+    "summary": "am.will 展示由 Claude Opus 5 生成的 3D 浏览器赛车足球游戏，具备完整物理碰撞与音效。"
+  },
+  "social-post:lucasmartinic-llama-rally-oneshot-x": {
+    "title": "Llama Rally — 单提示词一次生成挑战赛拉力赛车作品",
+    "summary": "Lucas Martinic 主办的 101 人单提示词 AI 做游戏挑战赛代表作，一次生成即可直接跑圈的 3D 拉力赛车。"
+  },
+  "social-post:monodig-voidfall-space-shooter-x": {
+    "title": "Voidfall — Three.js 网页 3D 太空射击独立原型",
+    "summary": "Nick van Urk 分享的浏览器 3D 太空射击独立作品，主打干净利落的街机空战手感。"
+  },
+  "social-post:threejs-clanker-wars-robot-arena-x": {
+    "title": "Clanker Wars — 组装机器人并录屏分享的 90 秒 3D 竞技场",
+    "summary": "灵感源自 mrdoob 实验作品的 Three.js 机器人拼装格斗游戏，支持 90 秒对战与录像分享。"
+  },
+  "social-post:spt4d-gameblocks-coding-agents-x": {
+    "title": "GameBlocks — 专为 AI 编程智能体设计的开源 Three.js 3D 模块库",
+    "summary": "将自然语言难以精确描述的 3D 行为封装为可组合积木，帮助 AI 编程代理高效稳定地搭建 3D 网页游戏。"
+  },
+  "social-post:voidmode-taken-ufo-horror-x": {
+    "title": "TAKEN — 白天种田夜晚防外星人的 3D 农场恐怖生存游戏",
+    "summary": "Andre 制作的免费浏览器第一人称 UFO 恐怖游戏：白天经营蒙大拿农场，入夜面对诡异外星袭击。"
+  },
+  "social-post:alonslife-grok-3d-mmo-x": {
+    "title": "Alons.life — 用 Grok Build 打造的多人在线 3D 网页世界",
+    "summary": "不依赖 Unity 或虚幻客户端，使用 Grok Build 与 Three.js 直接在浏览器运行的多人 3D 在线世界。"
+  },
+  "social-post:levelsio-beetlejump-vibejam-x": {
+    "title": "BeetleJump — levelsio Vibe Jam 高分入围 3D 登顶竞速游戏",
+    "summary": "Pieter Levels 举办的 Vibe Coding 游戏黑客松热门入围作，一路攀登云端阶梯争夺山顶王座并展开空中追逐。"
+  },
+  "social-post:threejs-putt-day-minigolf-x": {
+    "title": "putt.day — 全球同题的每日一洞 3D 网页迷你高尔夫",
+    "summary": "Three.js 官方分享的每日挑战小游戏，每天向全球玩家开放同一座精心设计的迷你高尔夫球洞。"
+  },
+  "social-post:voidmode-shellbound-fable-x": {
+    "title": "ShellBound — Claude Fable 开发的《疯狂坦克》风弹道对战游戏",
+    "summary": "Andre 用 Claude Fable 编写核心弹道对战逻辑、结合 ChatGPT 生成角色与场景美术的经典炮战游戏。"
+  },
+  "social-post:majid-starship-dogfight-fable5-x": {
+    "title": "Starship Dogfight Arena — Fable 5 + Tripo + ElevenLabs 太空狗斗",
+    "summary": "Majid Manzarpour 组合游戏导演智能体、Claude Fable 5、Tripo 3D 建模与 ElevenLabs 音效管线完成的星际缠斗游戏。"
+  },
+  "social-post:klattkev-xarena-fable-fps-x": {
+    "title": "xArena — Claude Fable 一次生成的使命召唤风网页竞技场 FPS",
+    "summary": "Kevin Klatt 演示的即开即排浏览器竞技场射击游戏，支持好友开黑与靶场练枪。"
+  },
+  "social-post:xavii-hotlap-f1-browser-x": {
+    "title": "Hotlap — 零 3D 基础创作者打造的 F1 方程式网页赛车",
+    "summary": "毫无 3D 与游戏开发经验的创作者借助 AI 辅助编程在浏览器中完成的 F1 赛道竞速游戏。"
+  },
+  "social-post:garysimon-lasernuke-claude-code-x": {
+    "title": "LaserNuke — 用 Claude Code 一周完成的多人战术打击游戏",
+    "summary": "Gary Simon 历时一周结合 Claude Code 与 Three.js 打造的多人联机战术网页游戏，支持公开房间实时对战。"
+  },
+  "social-post:evilrabbit-flying-delorean-x": {
+    "title": "Flying Car — 可悬浮竞速的 1981 DeLorean 3D 网页场景",
+    "summary": "Evil Rabbit 打造的悬浮德罗宁跑车 3D 交互演示，支持流畅悬浮物理操控与竞速试驾。"
+  },
+  "social-post:threejs-darkstar-fury-synthwave-x": {
+    "title": "Darkstar Fury: Evo I — 合成波风格太空武士 3D 射击",
+    "summary": "Patrick Heintzmann 开发的霓虹合成波太空射击游戏，融合锁定激光炮与街机快节奏战斗。"
+  },
+  "social-post:mrdoob-threejs-doom-claude-x": {
+    "title": "Three.js Doom — Three.js 作者 mrdoob 让 Claude 逐帧对齐原版逻辑",
+    "summary": "Three.js 创始人 mrdoob 分享将经典《毁灭战士》移植至 Three.js 的实战：让 Claude 连续调试四小时直至录像回放与 chocolate-doom 逐 tic 吻合。"
+  },
+  "social-post:jasonkneen-tiny-world-builder-x": {
+    "title": "Tiny World Builder — 可自由拼搭与飞行的微缩体素世界编辑器",
+    "summary": "Jason Kneen 开发的浏览器体素世界创作工具，支持搭建、二次改编、低空飞行浏览与一键分享。"
+  },
+  "social-post:akiraxtwo-sakura-musou-x": {
+    "title": "Sakura Musou — Three.js 打造的三国无双 3D 割草动作游戏",
+    "summary": "Akiraxtwo 制作的浏览器 3D 无双动作游戏，包含战役路线图、小地图与据点攻防战。"
+  },
+  "social-post:dammafra-a-little-loco-x": {
+    "title": "A Little Loco — Three.js Journey 火车挑战赛冠军调车解谜游戏",
+    "summary": "Francesco 制作的精致微型铁道调车解谜游戏，斩获 Bruno Simon 举办的 Three.js 火车主题挑战赛冠军。"
+  },
+  "social-post:threejs-floppy-brawler-ragdoll-x": {
+    "title": "Floppy Brawler — 四人乱斗 3D 布娃娃物理格斗游戏",
+    "summary": "支持四人同屏挥拳、抓取与扔出场外的欢乐布娃娃物理格斗网页游戏，并附带完整开发教程。"
+  },
+  "social-post:artcreativecode-wagon-rush-x": {
+    "title": "Wagon Rush — 实时铺轨的 3D 木质小火车贪吃蛇",
+    "summary": "Artem Korenevych 参赛 Three.js 挑战赛的创意小品，边行进边铺设轨道的微型玩具火车版贪吃蛇。"
+  },
+  "social-post:lucastex-effective-immediately-vibejam-x": {
+    "title": "Effective Immediately — #vibejam 浏览器 3D 原型作品",
+    "summary": "参与 #vibejam 的浏览器 3D 交互原型演示，展现 AI 辅助快速从创意落地的敏捷节奏。"
+  },
+  "social-post:failurepoint-astra-claude-vs-blender-yt": {
+    "title": "GPT-6.3 Astra 与 Claude 结合 Three.js 程序化建模实测对比",
+    "summary": "实测分析 GPT-6.3 Astra 与 Claude 生成程序化 Three.js 3D 资产的实际表现，探讨其在网页游戏管线中与 Blender 的分工边界。"
+  },
+  "social-post:nikandr-threejs-claude-crazy-good-yt": {
+    "title": "36 万播放实战：为什么 Three.js + Claude 是网页 3D 游戏黄金组合",
+    "summary": "Nikandr Surkov 演示并拆解 Claude 结合 Three.js 打造高质感交互式 3D 游戏与场景的核心技巧与迭代流。"
+  },
+  "social-post:tedmakes-opus55-blender-godot-yt": {
+    "title": "Claude Opus 5.5 + Blender + Godot 完整 3D 游戏美术管线教程",
+    "summary": "Ted Makes 完整演示让 Claude Opus 5.5 编写 Blender Python 脚本生成风格化 3D 资产并无缝导入 Godot 引擎。"
+  },
+  "social-post:aiguidepath-claude-game-2026-yt": {
+    "title": "用 Claude AI 从零打造完整游戏：入门到进阶系统指南",
+    "summary": "面向新手的系统教程，梳理使用 Claude 从首条提示词、项目架构拆解到多轮调试发布可玩游戏的完整流程。"
+  },
+  "social-post:datacamaraderie-2d-racing-cursor-yt": {
+    "title": "用 Cursor AI 从零 Vibe Coding 制作 2D 网页赛车游戏",
+    "summary": "适合入门者的完整实操演示，通过 Cursor AI 对话与排错把创意落地为可玩 2D 赛车网页游戏。"
+  },
+  "social-post:outright-claude-blender-mcp-yt": {
+    "title": "Claude + Blender MCP 实战：自动化建模、材质与场景搭建",
+    "summary": "Outright Systems 详细演示如何安装配置 Blender MCP，让 Claude 直接驱动建模、材质与布光流程。"
+  },
+  "social-post:tomazella-godot-mcp-beginners-yt": {
+    "title": "Godot MCP 新手完整配置指南（Tomazella Games）",
+    "summary": "清晰演示 Godot MCP 插件、Node.js 与编辑器的完整联调配置，帮助独立开发者快速开启 AI 辅助 Godot 开发。"
+  },
+  "social-post:sunnyvalley-claude-code-2d-unity-yt": {
+    "title": "让 Claude Code 通过 Unity MCP 搭建 2D 像素游戏原型",
+    "summary": "Sunny Valley Studio 实测演示 Claude Code 驱动 Unity MCP 处理像素图导入设置、瓦片地图拼接与核心玩法脚本。"
+  },
+  "social-post:chongu-codex-phaser-beatemup-yt": {
+    "title": "Codex + Phaser 从零 Vibe Coding 打造完整 2D 横版清关动作游戏",
+    "summary": "Chong-U 完整教学如何结合 Codex、Phaser 引擎与 AI 精灵资产，从零做出可玩 2D 横版清关动作游戏。"
+  },
+  "social-post:realworlddevs-unity-claude-free-yt": {
+    "title": "用 Claude Code 零成本打造 Unity 游戏全流程教程",
+    "summary": "Real World Devs 分享结合 Claude Code 搭建工程结构、管理提示词上下文并迭代 Unity C# 玩法的完整教程。"
+  },
+  "social-post:mrwonderhow-cursor-blender-mcp-island-yt": {
+    "title": "Cursor AI + Blender MCP 实战：用提示词做出完整动态 3D 小岛场景",
+    "summary": "MrWonderHow 演示接入 Blender MCP 后，用 Cursor AI 通过自然语言逐步构建并驱动低多边形 3D 岛屿动画场景。"
+  },
+  "social-post:martygamestudio-unity-cursor-mcp-2d-yt": {
+    "title": "Unity + Cursor AI + MCP 零手写代码打造 2D 平台跳跃游戏",
+    "summary": "Marty Game Studio 演示通过 Unity MCP 将 Cursor AI 直接连入编辑器，从零搭建并调试 2D 平台跳跃原型。"
+  },
+  "social-post:creauctopus-unity-verdent-3d-yt": {
+    "title": "多智能体并行在 Unity 中 Vibe Coding 打造 3D 策略塔防游戏",
+    "summary": "Creauctopus 演示借助多代理并行开发流在 Unity 中快速搭建 3D 策略防卫游戏原型的全流程。"
+  },
+  "social-post:chongu-vibejam-10step-yt": {
+    "title": "10 步攻略：如何用 AI 做出你的第一款 Vibe Jam 参赛游戏",
+    "summary": "Chong-U 总结 10 步黑客松实战心法，结合 Codex、Claude Code 与 Cursor 打磨战斗手感、粒子特效与自定义关卡编辑器。"
+  },
+  "social-post:chongu-ditch-unity-vibe-3d-yt": {
+    "title": "9.4 万播放教程：放弃重型引擎，用 Three.js + AI 打造 3D 网页游戏",
+    "summary": "Chong-U 完整演示结合 Three.js、Meshy、Codex CLI、Claude Code 与 Cursor 高效开发跨端 3D 网页游戏的工作流。"
+  },
+  "social-post:chongu-claude-code-2d-agent-skills-yt": {
+    "title": "23 万播放爆款教程：用 Claude Code + Agent Skills 开发 2D 游戏",
+    "summary": "Chong-U 深度演示如何配置 Phaser 游戏开发 Agent Skills，并引入 Playwright 自动化试玩闭环迭代 2D 游戏。"
+  },
+  "social-post:ivanmurzak-cursor-unity-tutorial-yt": {
+    "title": "Unity-MCP 作者亲授：将 Cursor AI 接入 Unity 引擎实战教程",
+    "summary": "Unity-MCP 开源作者 Ivan Murzak 演示把 Cursor AI 直接接入 Unity 编辑器，实现场景操控、组件编辑与 C# 代码协同。"
+  },
+  "social-post:barebones-godot4-cursor-workflow-yt": {
+    "title": "Godot 4 + Cursor AI 独立游戏开发工作流深度测评",
+    "summary": "Barebones Code 实测评估 Godot 4 搭配 Cursor AI 在 GDScript 编写、场景树协作与调试排错上的真实体验。"
+  },
+  "social-post:worldlabs-introducing-marble-yt": {
+    "title": "World Labs 官方发布 Marble — 多模态持久 3D 世界模型",
+    "summary": "李飞飞团队 World Labs 官方发布演示，展示多模态空间世界模型 Marble 生成可持久漫游 3D 场景的能力。"
+  },
+  "social-post:viverse-ai-made-first-unity-game-yt": {
+    "title": "零手写代码实录：用 Unity + Cursor 让 AI 完成我的第一款游戏",
+    "summary": "VIVERSE 推出的 6 万播放实战视频，演示通过自然语言指挥 Cursor 在 Unity 中一步步构建并跑通可玩游戏。"
+  },
+  "social-post:ivanmurzak-unity-mcp-bowling-yt": {
+    "title": "Unity-MCP + Cursor 实机演示：从零搭建 3D 保龄球小游戏",
+    "summary": "Ivan Murzak 现场演示借助开源 Unity-MCP 让 Cursor 自动搭建球道、物理球瓶与计分逻辑的完整过程。"
+  },
+  "social-post:abv-decart-oasis2-world-demo-yt": {
+    "title": "Decart Oasis 2.0 实时交互式 AI 世界模型实机演示",
+    "summary": "实机展示 Decart Oasis 2.0 实时神经渲染世界模型响应玩家键鼠操作并动态重绘开放世界画面的效果。"
+  },
+  "social-post:deepmind-genie3-podcast-yt": {
+    "title": "Google DeepMind 深度访谈：Genie 3 无限交互世界模型原理",
+    "summary": "Genie 3 负责人 Shlomi Fruchter 与 Jack Parker-Holder 详解实时 24fps 交互世界生成、物理一致性与长期空间记忆。"
+  },
+  "social-post:deepmind-genie3-launch-yt": {
+    "title": "Google DeepMind 官方发布 Genie 3：实时可漫游动态世界模型",
+    "summary": "73 万播放官方首发视频，展示 Genie 3 从文本提示实时生成 720p 24fps 可交互物理世界的多场景演示。"
+  },
+  "social-post:allaboutai-vibecoding-mp-fps-yt": {
+    "title": "Vibe Coding 实战：用 Three.js 打造多人联机 3D 射击游戏",
+    "summary": "All About AI 分享借助 AI 编程代理搭建浏览器多人 3D FPS 的提示词策略、联机同步与迭代经验。"
+  },
+  "social-post:heziji-deepseek-astra-dragon-bili": {
+    "title": "龙骑士大赛：无限 Token 让 DeepSeek 指挥 GPT-6.3 Astra 做游戏",
+    "summary": "31 万播放硬核实验：让不同大模型担任游戏导演指挥 Astra 6.3 写代码，比拼谁能做出最好玩的作品并公开试玩包。",
+    "creator": "盒子姬"
+  },
+  "social-post:mingtian-astra-physics-destruction-bili": {
+    "title": "GPT-6.3 Astra 自主开发实时物理破坏游戏过程实录",
+    "summary": "31 万播放实录视频，记录 GPT-6.3 Astra 自主规划并持续迭代实时物理破坏玩法的过程输出与实机效果。",
+    "creator": "明天就发布"
+  },
+  "social-post:pangxie-astra-aotai-sim-bili": {
+    "title": "不到 2MB！用 GPT-6.3 Astra 打造硬核《鳌太线模拟器》",
+    "summary": "73 万播放爆款演示：使用 GPT-6.3 Astra 在 2MB 体积内还原真实户外生存抉择，已上线 Bilibili Toy 可直接游玩。",
+    "creator": "胖蟹工坊"
+  },
+  "social-post:ue5-astra-blender-battlefield-bili": {
+    "title": "GPT-6.3 Astra + Blender + 虚幻引擎 5 制作 3D 战场游戏实测",
+    "summary": "28 万播放实战演示：三轮提示词驱动 GPT-6.3 Astra 调用 Blender 建模、生成贴图并在 UE5 中完成光影战场场景。",
+    "creator": "怎么起名字嗄"
+  },
+  "social-post:zhiwei-astra-spiderverse-bili": {
+    "title": "GPT-6.3 Astra 做出《蜘蛛侠：平行宇宙》2.5D 手绘画风可玩游戏",
+    "summary": "34 万播放爆款实机：用 Astra 6.3 还原《蜘蛛侠：平行宇宙》风格化手绘质感与纽约街头荡蛛丝玩法。",
+    "creator": "知微-见著"
+  },
+  "social-post:eddieliugd-astra-6h-mech-flight-bili": {
+    "title": "GPT-6.3 Astra 连续跑 6 小时：纯代码零素材无限地图机甲飞行游戏",
+    "summary": "26 万播放实录：不导入任何外部模型与 Blender 资产，持续运行 6 小时纯代码生成可自定义机甲与无限程序化地图。",
+    "creator": "eddieliugd"
+  },
+  "social-post:heziji-astra-gamedev-deep-test-bili": {
+    "title": "GPT-6.3 Astra 游戏开发深度实测（40 万播放）",
+    "summary": "40 万播放实测视频，全面检验 GPT-6.3 Astra 在多类型游戏原型、3D 画面表现与交互完成度上的真实能力。",
+    "creator": "盒子姬"
+  },
+  "social-post:eddieliugd-astra-15mb-single-html-bili": {
+    "title": "GPT-6.3 Astra 71 分钟做出 15MB 单文件 HTML 3D 世界（附试玩体验）",
+    "summary": "22 万播放实测：不依赖任何外部素材，71 分钟生成不到 15MB 的单文件浏览器 3D 世界，并客观剖析当前 AI Demo 的边界。",
+    "creator": "eddieliugd"
+  },
+  "social-post:baozixiaofeng-astra-1h-moba-bili": {
+    "title": "不到一小时用 GPT-6.3 Astra 做出可玩 MOBA 游戏原型",
+    "summary": "18 万播放实测：仅耗时不到一小时与少量额度，利用 GPT-6.3 Astra 搭建带兵线与技能机制的 MOBA 试玩原型。",
+    "creator": "包子小枫"
+  },
+  "social-post:xiaofolanyang-7ai-cities-skylines-bili": {
+    "title": "AI 游戏开发大赛：七家大模型同台复刻《都市：天际线》",
+    "summary": "15 万播放横评擂台：在统一赛题下对比七款主流大模型构建 3D 城市建造 Demo 的完成度与工程表现。",
+    "creator": "小佛懒羊"
+  },
+  "social-post:aipixelarena-10ai-saltline-challenge-bili": {
+    "title": "一句话做 3A 射击：十家大模型离线两小时同题挑战 Saltline 提示词",
+    "summary": "17 万播放横向实测：将 Felix 制作《Saltline》的原版提示词一字不改交给十家大模型，每家离线两小时单 HTML 交卷并逐一实机测评。",
+    "creator": "AI像素擂台"
+  },
+  "social-post:oulemeda-meme-ai-game-toy-bili": {
+    "title": "223 万播放爆款：B 站 AI 创造公开赛高人气可玩脑洞小游戏",
+    "summary": "B 站 AI 创造公开赛现象级参赛作品，将热梗创意做成可直接打开游玩的 Bilibili Toy 互动游戏。",
+    "creator": "欧了么哒"
+  },
+  "social-post:snowsalt-ai-gamedev-basics-bili": {
+    "title": "一口气看完 AI 制作游戏基础全套教程",
+    "summary": "10 万播放系统入门课，一次性讲清使用 AI 辅助策划、美术与编程做出完整游戏原型的核心基础。",
+    "creator": "SnowSalt落雪余盐"
+  },
+  "social-post:sacbeflame-little-prince-opus55-bili": {
+    "title": "耗时 16 天用 Opus 5.5 将《小王子》做成可探索 3D 剧情游戏",
+    "summary": "17 万播放治愈系佳作：将《小王子》里的每一颗星球打造成可探索的 3D 剧情场景，并计划开源供社区二创。",
+    "creator": "Sac_beflame"
+  },
+  "social-post:xiaoliangzi-claude-20day-game-bili": {
+    "title": "使用 Claude 历时二十天打磨出的独立游戏实机演示",
+    "summary": "11 万播放实机分享，展示独立创作者持续二十天与 Claude 协作打磨出的完整玩法与画面效果。",
+    "creator": "小量子owo"
+  },
+  "social-post:heziji-uebox-12ai-unreal-ladder-bili": {
+    "title": "虚幻引擎 AI 天梯：12 家大模型驱动开源 UEBox 做同一款游戏",
+    "summary": "22 万播放硬核横评：通过开源 UE5 编辑器智能体 UEBox，实测 12 家大模型在虚幻引擎中独立完成同一款游戏的表现。",
+    "creator": "盒子姬"
+  },
+  "social-post:voidmatrix-11ai-33games-benchmark-bili": {
+    "title": "53 万播放大横评：让 11 家 AI 制作 33 款游戏，谁是游戏开发之王？",
+    "summary": "Voidmatrix 打造的 33 款多类型游戏大横评，直观展示 11 款主流模型在核心玩法、物理细节与可玩完成度上的差异。",
+    "creator": "Voidmatrix"
+  },
+  "social-post:hashu-ai-battlefield-toy-bili": {
+    "title": "用 AI 打造的可联机战地风格网页游戏（Bilibili Toy）",
+    "summary": "32 万播放实机展示，创作者借助 AI 制作的浏览器战地风格联机射击作品，已上线 Bilibili Toy 平台。",
+    "creator": "哈薯前线_WIFIorDie"
+  },
+  "social-post:laoliu-steam-nextfest-solo-ai-bili": {
+    "title": "单人用 AI 做游戏：Steam 新品节数据复盘与实战经验",
+    "summary": "12 万播放独立开发者复盘，分享单人借助 AI 开发作品参加 Steam 新品节的愿望单转化与试玩留存数据。",
+    "creator": "老刘用AI做游戏"
+  },
+  "social-post:diankao-world-gate-ai-bili": {
+    "title": "233 万播放爆款《世界之门》：人人都能创造世界的 AI 原生游戏",
+    "summary": "B 站 AI 创造公开赛高人气佳作，打造支持玩家自由生成、探索并导入分享自定义世界的 AI 原生沙盒玩法。",
+    "creator": "电烤皇带鱼"
+  },
+  "social-post:nenly-vibecoding-steam-survivor-bili": {
+    "title": "零代码基础三个月 Vibe Coding：《群侠传：幸存者》成功上架 Steam",
+    "summary": "10 万播放励志实录：此前未写过一行代码、未碰过引擎的创作者，靠 Vibe Coding 将武侠幸存者游戏免费发布至 Steam。",
+    "creator": "Nenly同学"
+  },
+  "social-post:erer-hd2d-15day-ai-game-bili": {
+    "title": "不会代码、全用 AI：半个月做出的 HD-2D 像素光影游戏长啥样？",
+    "summary": "9.9 万播放高颜值实录：用两周跑通 AI 美术、编程、UI、场景、特效与音效全链路，呈现出类八方旅人质感的 HD-2D 原型。",
+    "creator": "二二的石头"
+  },
+  "social-post:qinwuxie-ai-agent-rhythm-game-bili": {
+    "title": "31 万播放深度实测：用 AI 智能体做出跨平台音游《节奏骨点》",
+    "summary": "秦无邪OvO 结合跨平台可玩 Demo《节奏骨点》，客观探讨 AI 智能体时代独立游戏开发的真实上限与体验。",
+    "creator": "秦无邪OvO"
+  },
+  "social-post:yeshen-24h-glm51-slay-spire-bili": {
+    "title": "24 小时极限挑战：烧掉 3.2 亿 Token 用 GLM-5.1 做出《杀戮尖塔》",
+    "summary": "22 万播放极限实录：夜神连续 24 小时依托智谱 GLM-5.1 长程编程能力构建完整卡牌肉鸽玩法，参赛 B 站 AI 游戏赛道。",
+    "creator": "夜神不说话"
+  },
+  "social-post:ganzao-rika-ai-pixel-animation-bili": {
+    "title": "独立游戏福音：生产级 AI 像素角色帧动画工具实战（Rika AI）",
+    "summary": "13 万播放美术干货：演示从单张 64×64 至 256×256 像素角色图直接生成干净精准帧动画的独立游戏工作流。",
+    "creator": "干燥小镰刀"
+  },
+  "social-post:wangyuchen-1h-ai-clone-game-bili": {
+    "title": "给 AI 一小时极限复刻游戏：实测到底能做成什么样？",
+    "summary": "17 万播放限时挑战视频，真实记录 AI 在 60 分钟内复刻经典游戏玩法循环的成败与踩坑细节。",
+    "creator": "王宇辰-我和AI的一天"
+  },
+  "social-post:gamedev-gpt51-vs-gemini3-pvz-bili": {
+    "title": "24 万播放对比实测：ChatGPT 5.1 vs Gemini 3 Pro 从零做《植物大战僵尸》",
+    "summary": "同屏对比 ChatGPT 5.1 与 Gemini 3 Pro 从零编写《植物大战僵尸》逻辑、动画与关卡可玩性的真实表现。",
+    "creator": "游戏开发-"
+  },
+  "social-post:yezi-mirage-realtime-ai-gta-bili": {
+    "title": "48 万播放实测：AI 世界模型实时生成的 GTA 玩法体验如何？",
+    "summary": "上手实测 Dynamics Lab 推出的实时世界模型 UGC 游戏引擎 Mirage，体验纯神经渲染交互式都市驾驶。",
+    "creator": "叶子带帅比"
+  },
+  "social-post:aitechreview-world-engine-3d-bili": {
+    "title": "AI 世界引擎实时生成可交互 3D 游戏世界深度体验",
+    "summary": "21 万播放技术解析，实机展示实时生成式世界模型驱动可操作 3D 游戏画面的前沿进展。",
+    "creator": "AI科技评论"
+  },
+  "social-post:fange-deepseek-fighting-game-bili": {
+    "title": "22 万播放实战：用 DeepSeek 两天半打造可玩格斗游戏（思路拆解）",
+    "summary": "AI研究室-帆哥分享用 DeepSeek 实现出招判定、受击反馈与对战循环的格斗小游戏完整开发思路。",
+    "creator": "AI研究室-帆哥"
+  },
+  "social-post:fange-deepseek-racing-game-bili": {
+    "title": "72 万播放实录：用 DeepSeek 一天半做出可玩赛车游戏",
+    "summary": "AI研究室-帆哥耗时一天半打造并公开代码的 DeepSeek 赛车小游戏全流程拆解与迭代心得。",
+    "creator": "AI研究室-帆哥"
+  },
+  "social-post:caoxiaocao-deepseek-roguelike-shmup-bili": {
+    "title": "基于 DeepSeek 开发的肉鸽版飞机大战小游戏",
+    "summary": "17 万播放社区原型，借助 DeepSeek 快速做出带随机强化词条的浏览器肉鸽弹幕射击游戏。",
+    "creator": "曹小草"
+  },
+  "social-post:claudegamedev-cat-demo-before-after-reddit": {
+    "title": "社区反馈前后对比：用 Claude Code 打磨猫咪平台跳跃游戏 Demo",
+    "summary": "r/ClaudeGameDev 开发者分享根据玩家试玩差评，借助 Claude Code 快速重做手感与视觉表现的前后实机对比。",
+    "creator": "u/Zealousideal_Ice_583 · r/ClaudeGameDev"
+  },
+  "social-post:vibecoding-unity-blender-mcp-6days-reddit": {
+    "title": "用 MCP 打通 Claude + Unity + Blender：6 天 527 次提示零手写代码实录",
+    "summary": "r/vibecoding 深度复盘：通过 MCP 同时连接 Unity 与 Blender，在 6 天、527 轮提示词内打造完整 3D 游戏原型的实战经验。",
+    "creator": "u/Xrenomonster · r/vibecoding"
+  },
+  "social-post:claudegamedev-14mo-godot-roguelite-reddit": {
+    "title": "14 个月长跑对比：用 Godot + Claude Code 打造 3D 太空肉鸽游戏",
+    "summary": "r/ClaudeGameDev 长期开发记录，展示历时 14 个月在 Godot 中用 Claude Code 迭代 3D 太空肉鸽从雏形到成品的演进。",
+    "creator": "u/Ill_Contest_8291 · r/ClaudeGameDev"
+  },
+  "social-post:aigamedev-godot-beatemup-rpg-demo-reddit": {
+    "title": "Godot + Claude Code 打造的横版清关 RPG 免费试玩版发布",
+    "summary": "r/aigamedev 独立开发者分享采用 Godot 与 Claude Code 完成的清关动作 RPG 免费 Demo 及战斗系统开发心得。",
+    "creator": "u/Final_Huckleberry408 · r/aigamedev"
+  },
+  "social-post:claudegamedev-godot-1100-tests-reddit": {
+    "title": "用 1,100 条自动化测试与工单流管好 Claude Code + Godot 回合制太空游戏",
+    "summary": "r/ClaudeGameDev 工程化最佳实践分享：通过严密工单拆分与上千条单元测试，长期稳定维护 AI 参与开发的 Godot 策略游戏。",
+    "creator": "u/reodan78 · r/ClaudeGameDev"
+  },
+  "social-post:claudegamedev-unity-2d-roguelike-reddit": {
+    "title": "用 Claude Code 在 Unity 中开发 2D 肉鸽地牢游戏实录",
+    "summary": "r/ClaudeGameDev 展示结合 Claude Code 在 Unity 内搭建 2D Roguelike 角色动画管线、战斗循环与状态机的开发进展。",
+    "creator": "u/Excellent_Sorbet_731 · r/ClaudeGameDev"
+  },
+  "social-post:mcp-pixel-native-spritesheet-reddit": {
+    "title": "MIT 开源像素原生 MCP 服务器：让 AI 生成无模糊 1:1 精灵图集",
+    "summary": "r/mcp 开源发布：专为 Claude Code 与 Cursor 打造的像素级 MCP 工具，可直接输出适配 Godot、Unity 与 Phaser 的清晰精灵表。",
+    "creator": "u/Gabfine · r/mcp"
+  },
+  "social-post:claudecode-4900-commits-unity-reddit": {
+    "title": "用 Claude Code 提交 4,900 次做 Unity 游戏：仓库记忆比提示词更关键",
+    "summary": "r/ClaudeCode 高赞长文复盘：历经 4,900 次提交后总结大型 Unity 项目里文档规范与上下文治理对 AI 编程的核心价值。",
+    "creator": "u/godstodustgame · r/ClaudeCode"
+  },
+  "social-post:claudeai-12-webgpu-worlds-reddit": {
+    "title": "不用游戏引擎！用 Claude Code 打造 12 个可探索原生 WebGPU 世界",
+    "summary": "r/ClaudeAI 惊艳作品：完全手写原生 WebGPU 着色器与程序化配乐，在浏览器中呈现 12 座风格迥异的可探索世界。",
+    "creator": "u/aladix02 · r/ClaudeAI"
+  },
+  "social-post:aigamedev-claude-threejs-rally-reddit": {
+    "title": "用 Claude + Three.js 做出 3D 拉力赛车后，是否该迁移到传统引擎？",
+    "summary": "r/aigamedev 创作者展示用 Claude 与 Three.js 完成的 3D 拉力赛车原型，引发关于网页直出与迁移 Godot/Unity 权衡的热议。",
+    "creator": "u/Conscious-Desk6823 · r/aigamedev"
+  },
+  "social-post:aigamedev-itch-remaster-claude-suno-reddit": {
+    "title": "重制 Claude 编写的网页游戏登陆 itch.io：GPT 美术与 Suno 配乐复盘",
+    "summary": "r/aigamedev 创作者分享将 Claude 开发的网页小游戏升级美术与 Suno 配乐并发布至 itch.io 的打磨经验。",
+    "creator": "u/yukajii · r/aigamedev"
+  },
+  "social-post:claudegamedev-liveloop-threejs-playtest-reddit": {
+    "title": "LiveLoop — 让 Claude 实时看见、操控并热修运行中的 Three.js 游戏",
+    "summary": "r/ClaudeGameDev 技术演示：搭建免重启视觉与输入回环，让 Claude Code 边看运行画面边发指令试玩并热更新代码。",
+    "creator": "u/Beneficial-Cow-7408 · r/ClaudeGameDev"
+  },
+  "social-post:accelerate-worldlabs-atlas-reddit": {
+    "title": "World Labs 发布 Atlas — 支持像素级运镜与 3D 重建的多模态世界模型",
+    "summary": "社区解析 World Labs 新一代空间世界模型 Atlas 的精准相机控制与实时 3D 场景重建演示。",
+    "creator": "u/procgen · r/accelerate"
+  },
+  "social-post:aigamedev-gamejam-2nd-claude-code-reddit": {
+    "title": "用 Claude Code 拿下 Game Jam 亚军的作品即将发布正式试玩版",
+    "summary": "r/aigamedev 开发者分享将 Claude Code 黑客松获奖原型继续打磨为正式公开 Demo 的过程与片段。",
+    "creator": "u/ArchiusDev · r/aigamedev"
+  },
+  "social-post:vibecoding-veteran-first-ai-game-reddit": {
+    "title": "多年老兵的第一次全 AI 开发游戏完整复盘",
+    "summary": "拥有多年传统游戏开发经验的开发者在 r/vibecoding 分享首次几乎全程由 AI 完成整款游戏的真实体感与经验。",
+    "creator": "u/KiddoDev · r/vibecoding"
+  },
+  "social-post:godot-ai-playtest-mcp-server-reddit": {
+    "title": "开源 Godot 运行时 MCP 服务器：让 AI 真正上手试玩你的游戏",
+    "summary": "r/godot 开发者开源运行时桥接 MCP 工具，让 AI 不仅能改脚本，还能直接启动、操作并视觉验收 Godot 游戏。",
+    "creator": "u/EEroden · r/godot"
+  },
+  "social-post:stablediffusion-decart-oasis-launch-reddit": {
+    "title": "Oasis — 首个可实时操控游玩的开放世界 AI 生成模型首发讨论",
+    "summary": "r/StableDiffusion 里程碑热帖，记录 Decart 推出首个可在浏览器内实时键鼠游玩的类《我的世界》扩散世界模型 Oasis。",
+    "creator": "u/Targed1 · r/StableDiffusion"
+  }
+}

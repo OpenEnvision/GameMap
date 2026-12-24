@@ -112,7 +112,12 @@
   },
   "example:nova-lancer-claude": {
     "description": "穿越海洋、峡谷和要塞的轨道射击游戏，最终挑战机械海龙首领。",
-    "aiUse": "创作者公开日文简报，说明 Claude Code 的实现、两个并行音频与头像代理，以及自动化全流程检查。"
+    "aiUse": "创作者公开日文简报，说明 Claude Code 的实现、两个并行音频与头像代理，以及自动化全流程检查。",
+    "steps": [
+      "查看 src/main.js 中的 __step、__bot 和 __seed 逐帧步进与自动操纵测试钩子，用于无头全流程验证。",
+      "对比 src/audio.js 与 src/portraits.js，查看由两个并行子代理生成的程序化合成音频与 SVG 无线电头像。",
+      "结合 tools/build.mjs、src/boss.js 和 src/level.js，查看关卡事件、首领阶段与 Three.js 如何打包为单个独立 index.html。"
+    ]
   },
   "example:orb-shooter-ai": {
     "description": "小型第一人称射击游戏，将代理编写的机制与随项目提供的仓库、武器和敌人模型组合起来。",

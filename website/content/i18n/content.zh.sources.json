@@ -523,7 +523,8 @@
   },
   "example:nova-lancer-claude": {
     "description": "c825bcd4e2b7458259c92be3ed6ffe5d4182789696f0ee21018db73611f7688a",
-    "aiUse": "7561e59bae5c977d280fe80e68b4f77795c53bdfe3407a89d9d3c95ad146c6c3"
+    "aiUse": "7561e59bae5c977d280fe80e68b4f77795c53bdfe3407a89d9d3c95ad146c6c3",
+    "steps": "2781c88e05ee596cb30731ef23eab16d007d04a036b2d525b3d5f215c71beb95"
   },
   "example:orb-shooter-ai": {
     "description": "bfb201c5690506e1ad69926bf9710ab9b926bcbb291ca1fa527eb65782c2a8ce",
@@ -13868,6 +13869,1081 @@
     "description": "62705e2d24a49ef963568e9a2a548cc821641c1fe95dc7205008fd2de439fee5",
     "aiUse": "fa87800e7d9af0e50e1f31904a2e59b4db5a10c38532181489c840febb3396f3",
     "steps": "133770bda866b05849c14a8207e61766872459aa1a016d3bf9ebb3a5f67b204f"
+  },
+  "social-post:levelsio-fly-pieter-x": {
+    "title": "18b8ff0d698ac03a813c36fae495c40e58b32ffa8c0d72fd7e75d3c76beaf528",
+    "summary": "08166a578938c1628e46fedd25b4a814c954b8f34cd791ee6d5934d732d7c5c1"
+  },
+  "social-post:felixrieseberg-saltline-x": {
+    "title": "d52640f9df32a849297d03e7e386d60d203a1c8ef0c2be30b6d04205783c5d0c",
+    "summary": "c0be70065bff0c39f94ea1f9f65008d0873c87ec45bb7c376c86b8e734282832"
+  },
+  "social-post:louis-desimone-claude-unity-3d-yt": {
+    "title": "71890872aef36630ebe978da12a643d873600420dbffbbdb02c301576cf0b63d",
+    "summary": "87d4d914651aa43915322fd6d4e317cdf602b18cb4a607185407e77efe428697"
+  },
+  "social-post:hustlai-cursor-claude-roguelike-yt": {
+    "title": "967c4029081efaa89eed45ca2559ebd21c2e4f97841c6603a808d68aadee23d6",
+    "summary": "a3969b7e4712e02de0d22d0f94d5f61f51734374e7a52e6b69436bbb6aed64b7"
+  },
+  "social-post:deep-vector-claude-threejs-rapier-yt": {
+    "title": "bcf14c5bc1d23dfb3eadf2ff50f494fd3b39b734d8e4025315413612a97cc23c",
+    "summary": "f11bf83d015a8d41f328de3b423dc785cfad51deca92d3820718421cc20bfb72"
+  },
+  "social-post:fal-claude-code-3d-1hr-yt": {
+    "title": "15f30b4226bfbf8550193a9fbfe21baba7d2f885f3527f4d2f18c16af093644e",
+    "summary": "0827aa5bb7c3d6fed23fe137d242c7001b259b048c8add0b6a848aefdee844a1"
+  },
+  "social-post:outright-codex-macos-3d-game-yt": {
+    "title": "5ffb9d4edec906c2dada6ed4483ce182f37ce62a25bb06d584c5c4d5ac6b08d3",
+    "summary": "6b5bbc87ab47b2122cc351a7c40e6eba8eb5fb760590b022deb171919e459aa6"
+  },
+  "social-post:akinyemi-cursor-codex-space-game-yt": {
+    "title": "1a114dd212e7676ca712e882bc252d8dc055b40503cba150a77a9e3e3139b07f",
+    "summary": "d2146c2baaf17407785d86f87e620d0d6a12448e6892cbbf6daf4f436073cd4a"
+  },
+  "social-post:youngzi-15h-ai-game-demo-bili": {
+    "title": "4b48f7b1e153f178a75bf32bb0dcdb3265e394063944f4cef9930809ddd7c934",
+    "summary": "38128db754ad40fd086c09b889ac225abe784ed3e8999104c8e5315d019ffd39",
+    "creator": "799b732f5ac2de0d3ab87aa2031426c84089cb9060adc791d78b5946085411d3"
+  },
+  "social-post:tommeow-ai-full-game-workflow-bili": {
+    "title": "774636e2b3c533c77951ef8c9d33fd82e836f4e6e42323796d03e62755571254",
+    "summary": "5acd6b18ae324cc998edfe568cdfcd80b8b096e9efa9562d929f0977a7bbf6e9",
+    "creator": "6f3afc6d9ffb98b69ad93d8d2c814844e048ec5f9bec86bb47468a7cc6409810"
+  },
+  "social-post:fishc-claude4-7h-3d-game-bili": {
+    "title": "f1a1964d2f914118d780ed4e28f238e2d6c258f3a3b91ecfa9a5056644e862c2",
+    "summary": "56c7018a3bb2b87ab784d7bb9c8cc6f4556c0e1b92ded679b8be2731ffe649f0",
+    "creator": "be1673c7aa193c22147201b7a7bd818922eab90e1d6b10260a5f8545f32e8e66"
+  },
+  "social-post:aigamedev-worldkeeper-claude-reddit": {
+    "title": "20be90b0e9f1def7923509c210485d5febff9f5acb636942a04fb83bb7b99397",
+    "summary": "c0cb826690633a9cfac52d2284707b80e4bdfa62e0669671ae41f0ce4f9be53d"
+  },
+  "social-post:aigamedev-claude-tank-game-reddit": {
+    "title": "27f6fa1142d6cb76736b3f7be0d00ea2077d018c82a2e6fc2ce3fa43209446f9",
+    "summary": "f942ef3f2b183b237073f6d9a8f8907e1478d1b434249a01a6afcbee111ada62"
+  },
+  "social-post:aigamedev-claude-threejs-rapier-reddit": {
+    "title": "6da7aa44810f1141aa4fde735249379e067d355321b7e10ae9c68f251ab81fe2",
+    "summary": "9c19cf1604551bc70b4788f0152afe587a7218efca7c55dfc4789e0aa29488b7"
+  },
+  "social-post:elevencreative-longstride-x": {
+    "title": "b9c9b19a5c5aa80f421565a2019353fe8711846189a0d1642d6af3fae54a1704",
+    "summary": "bcc8b0d06d2d59c77ae36d571250042e8d530ed94b6770ac77af6bbf39fdcd4f"
+  },
+  "social-post:adidotdev-coastal-longboard-x": {
+    "title": "479039965848ea6a622bf84fc1ecd6ef185cd33f124eac70e3710781bf9442c4",
+    "summary": "f1e86930eda15ff587df97b001cffe980175ca1a95bc6fc5be0f744f6e181950"
+  },
+  "social-post:marginsystems-spider-simulator-x": {
+    "title": "ee41a14994edddf51bb0a68657e6d420b0b41160cb7176d264d409ac801ba763",
+    "summary": "38757350053335414961ce27416169131ca2bbfbb3a6520a8254f279073e3458"
+  },
+  "social-post:localhost4173-suneater-x": {
+    "title": "b0226da08b451aaccbb0ec2c49f29adc9c98d3fd4c2ef2bec3f91f59aa37c254",
+    "summary": "008d7a9ea5b44d300f9ab5c0b3456561e46d79783f96223af6167afcc12ed70e"
+  },
+  "social-post:claudeyslav-high-rinse-x": {
+    "title": "90e00f52203043fc04c6950dbb6d65c096515b13a6bd08d8406ef666d344ae50",
+    "summary": "110eae1d5b5779304d729731ac6a33122ac56940ced7e391247abb9e200c373a"
+  },
+  "social-post:aryagm01-sorpasso-x": {
+    "title": "88da36b11706c074db579765bdc216469a0a029e0100baa93797953528cfcab1",
+    "summary": "c6b1b3e5f9b08a075887f0b1f6280eebcd9821a90eefd7f447f5be4f9e3f1c04"
+  },
+  "social-post:vibecreai-opus56-vs-astra63-x": {
+    "title": "94381f16181e6248fa80e788dd6a3a42a1d80cda1b5723497e2da68985c08a74",
+    "summary": "8274234ae215e600b992390121bf20dc16872bd0a27e63ed260912882e67804a"
+  },
+  "social-post:dummerspast39-blackout-district-x": {
+    "title": "f969cfe7b068d320ac2484360c2eab54cff411a8df823159e09b484528514536",
+    "summary": "2bf8a5fc5db5d8a815b2490c14f3bffe19733893c2fe073ec21074dca0b00de8"
+  },
+  "social-post:hakimieiqbal-slop-heaven-x": {
+    "title": "fa1518dbab9f69ce7d9fcb7e7fd100dedaf5867370747d87dd91a82c2dce1277",
+    "summary": "0627b783a516856017cb2bc51df2319f1cfe9935b5b9f936cdf03ceeb5a4a64f"
+  },
+  "social-post:boxo-cinderglass-x": {
+    "title": "1ad727bd5c6b7e7d6e314ea36cf4ddb44b9cc97b61b7ca80755a1ab278da7cbc",
+    "summary": "1a8a4b32ea91390f45e72439efdac32032e60477b171dfad0bc4bfa12a9e7828"
+  },
+  "social-post:kenwheeler-gnar-cart-x": {
+    "title": "77e0c365b4d72b597318104adcfb926444eaef53175251ebdec22a0889a259dd",
+    "summary": "40175e7876bbfb99dd5cca2886c9d65d27608be8b5134b9ca262bc4f4da0ea2d"
+  },
+  "social-post:nybobs-voyage-x": {
+    "title": "d53e73d208d039ef80491dc5198c03270d5b43e053af0072ce1d2871134387ae",
+    "summary": "53ac7121ec80c881407019c585711403981c13dddb5270a41d78cce6f3c3341e"
+  },
+  "social-post:rionaifantasy-20k-leagues-x": {
+    "title": "51e1a2949f3070a6ed29bfbf0947efc29f2d9496a2536429c15cd8ef435981a4",
+    "summary": "2bcda25e8c3f754ebd4d58cef7fd49fb2f79aa0081862361ef0c10b2ae32fcef"
+  },
+  "social-post:threejs-wishcraft-x": {
+    "title": "71e9b1b983c4bf15e27afcda9db891d859292654410621cff2a9de7c48416f49",
+    "summary": "914a7e7fbc936679336098d0cd8921d2268dad7411b6756f219c19a511d4ea99"
+  },
+  "social-post:threejs-umbo-platformer-x": {
+    "title": "3659d46960dda3481f403af6debd73698681d9ac7efc8e42b0240193fc399337",
+    "summary": "a378a98f70495a7749ea860e954066f98cdbdef2bb4f6c4aea2a940170a03123"
+  },
+  "social-post:split82-no-flat-ground-x": {
+    "title": "a149915b1b2611dd32d4db11908fc853301402b2e05e0d1b040a70d668faf497",
+    "summary": "eb2593ecaab134c6a2a956762576c70fced33091d5559fea273d788a1dd2386b"
+  },
+  "social-post:frethoai-kinmel-hall-x": {
+    "title": "9160404f7e3216c9a7ed43650c3b3ce9ad39fffe1df78e275f7936bc1246e3c7",
+    "summary": "8462c01d493e66542641d3ec7de22e96fd3c82826f2872151e414ee834d40420"
+  },
+  "social-post:dimillian-la-nocturne-x": {
+    "title": "351b7282c89806c4711ca5e9c8d47ea68adcbc22c4f293a8abcd9a17af094f5f",
+    "summary": "12cf1b0dacf1673c1c34171d43c8b1b396a83611040b23abddf1f66167f4b909"
+  },
+  "social-post:takjohn-rolling-start-x": {
+    "title": "d5df557d7cd72e0f396eabb48bdcb587f51d4c5150cdda1f244823da137702dc",
+    "summary": "a49a93406c487e88577ae723778aa570f2a02ccf923dbf159ca3cb4476dacdde"
+  },
+  "social-post:jav-hellrally-x": {
+    "title": "064d2585f3588aaa12e5841d4b2d5a93cbc84395d8a96b6a01908285cd9d7ea7",
+    "summary": "4efe9a39499ad37898beab7ef112c7d2b190efa7b7983bdae90d330ce528d66b"
+  },
+  "social-post:kyel-ok-jurassim-park-x": {
+    "title": "7ef4adb881bae53dd9ed3dc281698e4bbea47d026fb9ddc6a27cf4d4fb4f37e4",
+    "summary": "80c80e6e3da48863d1f02fef7538deb35c48d10e1ccd546a519d62db95779d15"
+  },
+  "social-post:blurspline-slop-singapore-x": {
+    "title": "e0d6f4d7d09a0b623e561e29b42a1b47beba53689de3f074df31769b531dc6df",
+    "summary": "f56d4f0c0bc0911af644a6938c9faeb3ba22f81bb2c1b570c42393bc0317df8d"
+  },
+  "social-post:samgcoder-16km-webgpu-voxel-x": {
+    "title": "8589e82aeb5b3fbab3d37dde27d0abf7b87093c84d6716608b6ca7805daf6000",
+    "summary": "7e953ac8a3157ee534d0f0878b8ebaecd14dc1dbc908fb5d2ee88dbaa2220ec6"
+  },
+  "social-post:thebuggeddev-3d-snakeboard-x": {
+    "title": "1f155e820d90568ce558eac4841356e0f3df1a831e9dcbd81653ec4091084bc5",
+    "summary": "8fc692ce514f6f904a3fb7429bcdff68814534b9faf2f5d6feb34c9ec2ee236d"
+  },
+  "social-post:bubustd-qingming-river-x": {
+    "title": "2cb65e5c36419f466debe9f6cb60ff9cb3f08d9009a3d9f2ba00c885656ca48b",
+    "summary": "dca640888c93bae1a090cc4d753180c1b923f4060fd2ec9712be0b87f145d9ed"
+  },
+  "social-post:skai-claude-threejs-last-delivery-yt": {
+    "title": "87307d7c7883fe44564fd52fe800cfb8cbd3a80aaa4de4a01e6c25d32b433d6f",
+    "summary": "2cccbef82b92a1af2556191eef7a1b05c4bb3c2405ca6e4700ed957f333ae379"
+  },
+  "social-post:mrwonderhow-claude-godot-playtest-yt": {
+    "title": "739bb84cdd3c8811ee9af3d43ab240a8de7ac65499d41b3caa944b267832c68f",
+    "summary": "dad151abc0e257c6baac5ee608fc4eab4356c9646928b365149dbfb814135ec0"
+  },
+  "social-post:flockbay-claude-code-godot-mcp-yt": {
+    "title": "f3b34d343152c9376655456c9dfa0ccf48747dfc89acdcbe5814234dd79bfbcd",
+    "summary": "94c9f1ade804d7c1f2c4b4bfb9ccf9d9a107ca36fd07885da90f4aed8d90d940"
+  },
+  "social-post:arghanion-claude-ue58-mcp-yt": {
+    "title": "94a4ef5ccf81f3d6224c3316e0327ff24b25fae5bde23f4029bfacd5e536ee0d",
+    "summary": "d6f40878a0c4e30a768aced2255e4f509c5aad6d3e76511bff7730177e4ab499"
+  },
+  "social-post:smallzero-vibe-code-threejs-3h-yt": {
+    "title": "a1d52bf79a57606d30c4e7e493e94c24b667e2d36111a0e30b1d9882600f0a80",
+    "summary": "e2bcfe7bf16bd43870a20402d63c5c336730d1be47e627781d64941670c2611f"
+  },
+  "social-post:flopperam-unreal-mcp-multiagent-yt": {
+    "title": "78f1c319c3ba0cf0bf74438870c8ecc6e3ef5b3c2cb91bdbeadf5891dbbe72b1",
+    "summary": "1b2e4a1e0796648014f8d51b89f2e97da8d931ec17a8a8c8da37f97505536aec"
+  },
+  "social-post:synty-claude-unity-mcp-workflow-yt": {
+    "title": "b195e45bae1f879157b5b8b1e6db4033f1edbff8f3b596f300eb5caa632554b5",
+    "summary": "cced74062e8fe917a6c913ea843ab90759322b0b8b0c9458094c7d574124053f"
+  },
+  "social-post:sunnyvalley-unity-mcp-platformer-yt": {
+    "title": "b3a327c4f4c1fcfba34f68076b96d0e92ed0599cebf7e483438ed5d43d04dc69",
+    "summary": "8a11af19f5fd196799b9843353752bab6312437245f61cbf725c53abc7cc9d2d"
+  },
+  "social-post:redstapler-vibe-coded-3d-fps-1h-yt": {
+    "title": "4d68f07b43ebfa22367088ae495269eab7119cf04d628432d46c6625fc2440f6",
+    "summary": "4181f531201eb09c5dc869fe8a75daab6b45d1ac2eeaa893fc453077119275ab"
+  },
+  "social-post:jc-buenaventura-godot-mcp-smash-yt": {
+    "title": "23119d1d28521fc59fc1fe0f613f8e67c54282a43f9f5229d93b8ef93d57c974",
+    "summary": "7a13ebf7ca098907a6a565670c7e6bee63f78514a0b8183c7a63aeae3827cd29"
+  },
+  "social-post:annuo-ai-oc-game-bili": {
+    "title": "40eb255e8c5dabc328597a0ff35f4d3e37856d72efde86794886daa9d9bb68a9",
+    "summary": "53069a3768bf5c096b385bcf04c3062cbfa502db95e0b92c2b8cf7d676e6d22b",
+    "creator": "098fa991ffb2a1d96e072e6e6b26c453b48c7012ca00c9ef5dcebc568616f6b8"
+  },
+  "social-post:voidmatrix-godot-mcp-guide-bili": {
+    "title": "7751dd3260e0264a9e85870c983d179260c125cd7672e5558237cd5d43a0a67f",
+    "summary": "09899baac0f53a3477b98675c8037fcbabeb060275d1e613b1bed85802461dfa",
+    "creator": "46b1b0889dd47a52c6cd05711c13c97602df15418e5b2a4f877b18e14ed78b20"
+  },
+  "social-post:laoliu-ai-steam-game-cost-bili": {
+    "title": "624845ee2843223d4f8547038af73f35e38dd7bc427ca5fe7ec747f824a03be4",
+    "summary": "526a7beb9cac2a81351c322dd18203fa8381421ce0b27bb6062f880c7d01ae03",
+    "creator": "72ca52368edfe07effb6da02f32a663dbc3da5951f8e4da1a5b9d4aae90751df"
+  },
+  "social-post:heijing-cursor-xianxia-game-bili": {
+    "title": "597c41be59c06c7e7cca2be2a78ca5b7a4d9984d0dd0dc262fdc9991de847b56",
+    "summary": "be991c312c4025c76da081b704fd15fac653f08855ded67fc6e815d087f80505",
+    "creator": "08c12485adb0f0c1ac99849f83f92762c7a36dc10e553eacba667696f3fdca9c"
+  },
+  "social-post:cye-3day-ai-roguelike-bili": {
+    "title": "3711467664e4d33618ce0d40c18a72a028b79a9f4a3216f5a8ae0764ec5e91c4",
+    "summary": "959a5ec6902c935435c7404d503a9682e297648d804d429749a7ba85a7f303be",
+    "creator": "0dc1f09be51e28ed0542063a1da90619ffc5f4981b63a8dae889f9df8767a249"
+  },
+  "social-post:huaihuaimao-35day-ai-game-bili": {
+    "title": "404362607384b2f778e1bf8f4e982bc7a626c347a58cb9eb928b045e3d51d760",
+    "summary": "9f885014bb1143a18767f0da64b55a2b267bedd437fd498c59c3a4d2b87a999c",
+    "creator": "c8b18e2c5ffbb0cec762eac79d9b7dc5f898a3a7978707b86a85487ae2c5d66d"
+  },
+  "social-post:xiamu-full-ai-game-visuals-bili": {
+    "title": "16dd11eecbdd212367d5f5e97aeb0265073b3565686b612785f60451a8b451cc",
+    "summary": "2e353595727d6cdec87056e18d9f2e645c635f840c2dff6b10d6084f87c5856b",
+    "creator": "d1ac7d53b16a64b5df65e35c9c5d61c031c459a6680c48652f622ecfeffb8da3"
+  },
+  "social-post:yingxiong-10m-nezha-vs-zombies-bili": {
+    "title": "37c9ec0824ab3e1e04169219f522752b334a5bb76597ae3978438a39eafdb749",
+    "summary": "2f2455703a306fcdcd65f6e6da963f9881e4c539a590664a54aeff94247ae198",
+    "creator": "58141c67160ab6093fa5c6eae641f6f890211d613c71149078118238f404ec0d"
+  },
+  "social-post:peanut-deepseek-real-game-dev-bili": {
+    "title": "f64f7e714bac0720c9dcc6cf19d8010339e6196a4d5a09efa293bb3002f68c59",
+    "summary": "c621607699161ac8005b78d759b084cdefe2009fba5f7ae60c29c2ff948c01b7",
+    "creator": "bffd5111cfb2b87df858a843890652231dde1e14594913bc7c84dea3b9319fcd"
+  },
+  "social-post:trigger-deepseek-unity-3d-bili": {
+    "title": "d1a3c0b293d862465b5ecabf350389249d0a9b4b8320f52615743975d1188127",
+    "summary": "977459011533c485ed516c4bb6c631a3937a5968ea83eeea623e010fcfe1a43b",
+    "creator": "c78a66693eabf98257c24ef343a9bedd64a1c7aca2bd4accb43f48aa65a64e1d"
+  },
+  "social-post:fange-deepseek-shooter-bili": {
+    "title": "9e800df4edac5d062f17ae14cef6cae6f5eca64bf29fe20cc14745f33f48dcd6",
+    "summary": "efb35297de316f20e6eac58b78b94d2d7fc237d260bdf49c0110efd6468b4b43",
+    "creator": "6fb5c9e9165efb5a5d551c65e4d45842631aead39919c08b802ba4ad2ba17c8e"
+  },
+  "social-post:weishengai-cursor-30m-web-game-bili": {
+    "title": "eba40f0ad72cc1b57d039286b1951a18bd2dc0169b0ccac8a0358fe5b5de5d1c",
+    "summary": "f4b849cd3fb95d7ca28edc752a7f1da79bb77668bbcf51e7c71e5cb50b4be0b5",
+    "creator": "dd7394e80621044d5d5cde9dbddf0fe6cee42aa7ac8301d8752ac4bde170bb7c"
+  },
+  "social-post:aigamedev-morbo-webgpu-horror-reddit": {
+    "title": "db7c6d65def94ef1ebf039898d27c47cee0c0ff5bfcf86aaedbfbd0edcff6581",
+    "summary": "7119f118609984ea2ef78969f175b1b8feded1a5924eb9cc64769be25e21dd02",
+    "creator": "48d43834dcdf31308543f01e25eeeb483556d039e81feedcb3ede3307c41e2e3"
+  },
+  "social-post:aigamedev-khalsa-godot-multiagent-reddit": {
+    "title": "8a85544b50b8afca3b276ee3023763ffe2bcf3fac911885d5f026c95cc581122",
+    "summary": "292e465318d0ffe4776d257596775aa2b0139f4fcd54a9dd46c5f53d5ca7bed9",
+    "creator": "cd7b6bb528d5826895008e2f3329396475b94a5bc8ad0837c3c994144cedc477"
+  },
+  "social-post:aigamedev-outwisp-adaptive-enemies-reddit": {
+    "title": "ccbe654e6930ec269f4c335de9e194f88c82af6621b666c93f3589704bc0e248",
+    "summary": "4eaf35e679f42fba99ca2b0833a33fa3256481735feea8e9064dc40cb4da2da4",
+    "creator": "ab506102ce7bfe024dba22f1e2c092e8530d8d5706c3eaded4c341e5bdd27a14"
+  },
+  "social-post:aigamedev-claude-3d-strategy-reddit": {
+    "title": "4bdbb2302c844bddaaae74b64728f630ef69377b8f78a7fd49d4784c7b12352f",
+    "summary": "fe1c6b3846786d09727402007d3203d4a2477cd18f89d5ad1ab5b2e144f1797e"
+  },
+  "social-post:aigamedev-threejs-zen-garden-reddit": {
+    "title": "411dfc538b315ccafb68bca045333ad1c4e4e701d5a8e972b3d69fdd72195907",
+    "summary": "34e900f122f3f835bc76a6e982f0ce7806f2f37828bb28cfe53df53232ccfb7d"
+  },
+  "social-post:aigamedev-claude-showcase-megathread-reddit": {
+    "title": "ed3d11252323de867cb8948e2e914db4e9fd226e5677fbcbd1d2574ce8379ff0",
+    "summary": "4892b89acbcf4b6e70960f1b61b7e92bb1f2dbf99660f17a725ac6a35c9c121c"
+  },
+  "social-post:aigamedev-first-vibecoded-godot-reddit": {
+    "title": "eef36c65c6d47b666bfcc29f9e174e4eb8246ff1df142c21668a68bf7b85fe90",
+    "summary": "0c10ed9d812f54f165af40c484a6a7952666540f6e066346219f64e7b7d5a9e5"
+  },
+  "social-post:aigamedev-threejs-vs-unity-reddit": {
+    "title": "3dfee3b96247a5b3a6da04391652226b776623e8eb21d8ae21f817b1817f2260",
+    "summary": "67b3a23b7b16754b7ae7d9211e6204ad9c5ed5dccca3e01dd679b89ef822d4f7"
+  },
+  "social-post:asadbek-ride-around-sf-x": {
+    "title": "3c8dab3526d7ac6482b87b31ce1c7dd9d43746c5ad39b2385145979e0eaf0430",
+    "summary": "f3ead319d5e8be26415cee4c37b29811537f384c86aceff95db2b446fd6d941d"
+  },
+  "social-post:supahfunk-falene-webgpu-x": {
+    "title": "71b6792daae62674c6dbc66c70e1487c95c0bf41dda6dca75da4c073a8f05d73",
+    "summary": "62797df6faacd7370a7a8c65a7cbbd0bcb0c4dfa9ee4be3f0ba0882ba94fb016"
+  },
+  "social-post:anmoltukrel-bike-around-nyc-x": {
+    "title": "707b7daff2d1974a7bd7cd29f4efdd9ab13d2e04e57e167e9616d2a742d79b0b",
+    "summary": "7b5a0bbd9013b7b73fbda90d32e740992210f29c232f955b4c0b85fb950cf471"
+  },
+  "social-post:alexfredo87-mimic-facial-x": {
+    "title": "d7e5630f4723c096e245e12f195a6ad406348e4821b309d2f7757189605752f8",
+    "summary": "f03207d4388f8a6cdd9375f39324795dc9066c89a9db44456cf461a1708d51f9"
+  },
+  "social-post:3merillon-mote-webgpu-splat-x": {
+    "title": "d03db417a9ac0e40c229efc3609f4267987a480fe6dc3b104502cb854cb8cf96",
+    "summary": "996d6bb963749cc78e26056a4e055583db50ec925a62c6c18a28794794745556"
+  },
+  "social-post:softengineer-auge-observatory-x": {
+    "title": "6754c96e3807d8fa98a7645611ed476a57ee045d002a5b2357e94a9fdf61019b",
+    "summary": "e8482eff7d6051ecd853df78b754122e5f0ade47b1541c0aa164ea3cffc07ad2"
+  },
+  "social-post:echohive-maximum-suspension-x": {
+    "title": "cc5ade05e02a2bf5776d7133a03d44528245090c5c9b53b6d80b796d0fe05b3c",
+    "summary": "50ac2618f94e7d621050a1aa6e3a087d3a8c4820c70b8e948d22eae637f98269"
+  },
+  "social-post:azakhary-humanoit-character-editor-x": {
+    "title": "472d8c54c281bf3ace88b009869b3b33c5f2b511104a3fc3fe3f1e75c09842b5",
+    "summary": "369b7268cb96704d0594e3749945cf1ee68d7d4294e3a654519898fc030a43ad"
+  },
+  "social-post:felixyang-tailfin-flight-sim-x": {
+    "title": "4499eae6cded2992a70da58420489e9ecdb6ef51e2c81e5bd295ea63c7bc7b23",
+    "summary": "1845a9e32bbc11e5e7cf639dbff09d1b16a0dd07d8630a41d68952f25c81eede"
+  },
+  "social-post:geyzson-till-thursday-horror-x": {
+    "title": "ee6727c7a2c9dd5b2787c13a44552660a195bde73457f3eff55647a8ec3bf318",
+    "summary": "fdc429d8dc4370b726c17ff489995a2baa03a95faab4be2be475fdad63ca3b41"
+  },
+  "social-post:briangruber-tideline-ocean-x": {
+    "title": "19d8bcbd69926f6c29b708752912e5d4a407f855dfb0705fe2d3709b61670225",
+    "summary": "7b6ae546ee6bf522455f00588d4cd44977eee5da4450743a502270062ed9a507"
+  },
+  "social-post:charlsy-woolgathering-meadow-x": {
+    "title": "198839f95bbeea16192c64c6d13830544c7e1e75cf0539121186001cb9388d8c",
+    "summary": "bd2da2889be0bbc7990dfadf0bba857eef6d2152d91c7774b35a33775694f189"
+  },
+  "social-post:morax-meridian-single-html-x": {
+    "title": "a30c22cfa63bf75ff9f10b211b76da977decd416e4863961efb994c7b805f882",
+    "summary": "641dba84fb3c3f33c3cf2434516ed48b3448bb6a40786e7fd421ee13541e7890"
+  },
+  "social-post:softengineer-webgpu-bistro-gi-x": {
+    "title": "274aca55c47ffacd8f7e4accb11d8d3bf36c2d66fd94cb692d183f76e20b6067",
+    "summary": "7e9771c091c698117e507573c9290cb8b364672d00c6c323ccf4a5fce6d73b72"
+  },
+  "social-post:blizzardfan-sheepift-gameoff-x": {
+    "title": "685944cddf6a0fca44f58c68f2ccf65df2c19d9aca1567b1c48f7e3c1857ddc2",
+    "summary": "925c70f3ddc45062f3dfb7c3d8a5ea25dc749fa2af1d7e71696f0998165e3436"
+  },
+  "social-post:scottstts-nedo-webgpu-physics-x": {
+    "title": "6722d5f4973f38334511d62e7b7b9e4cda1ebeb1f40c63834ca34046adc6056f",
+    "summary": "b892d3bd3488e8bec94bd68c55c41ac0b0ecf115780db6486acde071b8e18eb5"
+  },
+  "social-post:techartist-stained-glass-vfx-x": {
+    "title": "cf363dad0a318260a6f7b0524f6b4bff107911018684777801da4f7387840e7a",
+    "summary": "10a87d9ffb1de28fe5a63fa0071bee37c89cb32748ea181da45a2bdd87644263"
+  },
+  "social-post:frostpunch-rainy-corner-splat-x": {
+    "title": "b829aa6e49b053a3f1e1d8da7cf8d064a4890dbae63af33a50cc17d3d9d23c82",
+    "summary": "ef1e70f95ee32a780fdf9e49e4e8568310478a1ab0a4e0a20c642c4b69ae33d5"
+  },
+  "social-post:andersonmancini-ravenhush-horror-x": {
+    "title": "0695d77b618eb74e1e17dc8d9ffbde49152b2a8b676b01414fcf0651012d61c7",
+    "summary": "7bd8d51b8f222263377f798c1fb22586744c0d75cb19cfd9cdc0c27e3cadcd45"
+  },
+  "social-post:scottstts-exponential-spaceship-x": {
+    "title": "1c34014091a4d7a48182bc98ceff3d8f40d9f02f06671f8371f9469115b3a3d1",
+    "summary": "21469000c4e96f9160e5fbf76b8765f1c48017ee862e2e9c667a427e8b4cb0fe"
+  },
+  "social-post:chirovisuals-elemental-sandbox-x": {
+    "title": "baade4ea4791eebd5e2599cb8c04aefe13d6bd4323cbc86ab9a403a66e9d592d",
+    "summary": "be85c4bced1de5748127fa8d725b465330eaa6cc2b2f345df593897bec265f8e"
+  },
+  "social-post:blendi-quarantine-zombie-x": {
+    "title": "40d7e33b90823d7acbffc2efd0b43e0ae95e9480b1b325f2c3fb2940111acf66",
+    "summary": "f5d361beb3992de1555334a79fcc56edc718bd7f20aad93c86c8d86f7c48c788"
+  },
+  "social-post:chirovisuals-facade-crafter-x": {
+    "title": "475325ec525e44d858fb42798b5f16fb415c6e218f7f45ede28f5b4f83976908",
+    "summary": "241787f56c813e6461bd4b114f401a5aba30285a6dbda8f753b666676f6566ec"
+  },
+  "social-post:deepmind-mont-blanc-ski-neon-x": {
+    "title": "73a151f4f688cef1f46e476a2a01523d3173287cfbe97f8b62e8d3a24d3b1feb",
+    "summary": "66e3faf0d67c38d85111efa2058ee166c5f8d3d0a3db62498e780941cc1b9594"
+  },
+  "social-post:chrisjdimarco-baseboard-fable-x": {
+    "title": "3561391d6c7b642ed0d0fbc62bf2458b84f7b676170403c2b05938bd2c48151b",
+    "summary": "5392125a149c1c72975ac8c550a344922060a4cd845bdef387c966799b12e1cc"
+  },
+  "social-post:apekshik-three-nanite-x": {
+    "title": "128d9fc19d88c89af52dfcaab55d672825e3d381e444f1000fd4d9881c4d8b14",
+    "summary": "9322f7c3425fee96ade70dcba4e10c090b16617ae6455da3ea39bbd1a7061029"
+  },
+  "social-post:levelsio-video-to-3d-scene-x": {
+    "title": "7bd31161a6097cc4793a4252cd23d8bc264d1c0c6781807847efb4ac2aa56181",
+    "summary": "3c89df140d9965d392f2396ae6e42ef2e2601a8cc094703399554b5e3513b47a"
+  },
+  "social-post:andreiprovkin-rage-garage-x": {
+    "title": "51c2ded5b917466e9a20c81abca402765a4167685315f2728b6c5d3e89d7b203",
+    "summary": "95218b4a71895c8f7a8d8142301880c8eba973455efedad443b376253a9b2c42"
+  },
+  "social-post:finiyang-voxel-game-studio-x": {
+    "title": "5f77b2b591ce777ab9b20d2141f33b9a92dc395657b2ab079412793914b9e35d",
+    "summary": "0093873d1d3548609687b71cdde149d8fdbfd29ebf3a55ce9ed7185b1bff29a8"
+  },
+  "social-post:threejs-spike-gp-volleyball-x": {
+    "title": "e89bb974011c44e2f561379e6a939cde2eab8904de7e37d4c6e0fc1f8548b813",
+    "summary": "80d6ab5cadf67bf511a637d6342724620e96ee8e0375e7d8e5bf7da3557093d5"
+  },
+  "social-post:odinlovis-video2game-claude-x": {
+    "title": "513aa2e3f58978c9a4d2079a60dfab397ba6925b09bf66ff1744432cbd60d57b",
+    "summary": "d0882337579fb909725b1aa391ff5d19453c40bcf166ad27ff5a9f50d83bef34"
+  },
+  "social-post:icebakbum-thousand-armors-x": {
+    "title": "7acdb577eba361d9f1c5fceb6d81e6efd4a0028193897c06c7585f81ae7e5373",
+    "summary": "5db966be510dff063a2d9647ed9fbad386f17db17f25ab74daf2bed0fffe6ea1"
+  },
+  "social-post:morlight-elderwake-kaiju-x": {
+    "title": "4d1d83b80553301a23943889e8ad4a542c9573f2e2db15b4d12cfb60f82de8bc",
+    "summary": "b76ae2e168eb01cf06124766a50b49cd17f80f41675cb393d286b95af64aba93"
+  },
+  "social-post:agargaro-250k-asteroids-webgpu-x": {
+    "title": "8303e3c7a30cfb5c5b14eff1641617340c9d252a726d36505558d39a96773b57",
+    "summary": "3052bead8a6e8375827e2f270f0f06c19b3d6598d477e1e0f67872e0b0352fab"
+  },
+  "social-post:threejs-flying-car-manhattan-x": {
+    "title": "f0c943ec14cbdc34438e5eafd586bd4f3508d7f40f52bc0bc66499f5ac2e7d3d",
+    "summary": "e3c6535c199d5d65c93e95f6a435ff32039f1a6a0ce50a187e0cac4046bfbbf9"
+  },
+  "social-post:threejs-eastside-drift-x": {
+    "title": "a08110bc6a369ef1dcafe60c7eac3efff5ef23d5f66dd7e2a9ed18faa0069a3e",
+    "summary": "42a375b5429a480f0a5b557c46675dbfe7782ef8227f94ae0ed6603f7729af91"
+  },
+  "social-post:threejs-kid-goku-clouds-x": {
+    "title": "1449a6aecbe661d9c4128a0968cd7a0680176650ee672e73c696fe67656d6248",
+    "summary": "b178b35bc3a38f2ef47d5e8792c92b15ba86709364fa4650085fcd600120a335"
+  },
+  "social-post:meticulai-party-bash-x": {
+    "title": "9c95fed68bbe0e9b6d82d822897feed53e6a76745a53b2fddde5e7ee41290eec",
+    "summary": "020cfddb619ccf54d8a9270fc889f6494b1700ed4d996a77c5eeea4895b89ac8"
+  },
+  "social-post:pissang1-webgpu-pathtracer-x": {
+    "title": "64fb5ceb98eb8b50fd34f4771c28876059ee1ac6b9c8e45fdef66d4c5947e825",
+    "summary": "6b1e668296641aa7c9bfff1fc0b1c08e506f13f5c42098f9b220008130c8afb2"
+  },
+  "social-post:gamefoundry-planetary-defender-x": {
+    "title": "9713d8a817422ccd60346f0feb5827a27cf0227b97558540a727b428defe9cba",
+    "summary": "6cfbf5bdafe9d54877d223872cee5e16e7dac346db43b24c640ffa789db7fbaf"
+  },
+  "social-post:threejs-no-time-to-waste-x": {
+    "title": "4b17eb25aa67c7b5e216a66a5648e193d0c68862042b203c64c22f242d15ebec",
+    "summary": "b7eaa15d01c950742920e7ed5d0dcd4cb6f8089191e9d1ee2961276d82daa59b"
+  },
+  "social-post:threejs-midnight-apex-x": {
+    "title": "1888ac4977b9797a18e2400d9b3db86a2fe95bafc1218014564bfc014cb288d6",
+    "summary": "1215c797383a25f0d13a8938a5e41b1df2d71a282134d9ab914c91fe8ba02501"
+  },
+  "social-post:zavrenn-stillwater-lake-world-x": {
+    "title": "ab716eca6e4ebd8ecceb6d48a769678da1969bf5e963e20eb25d97cc00834520",
+    "summary": "a6e205d06b410b05ab14b77be280295e4ea6070a3e15ffd65287f523b28805b3"
+  },
+  "social-post:0xrhinox-avatar-asset-free-x": {
+    "title": "f234fd6e1a6b97aefe28484b5c3210b90dd97dd689ccab6e8c90c306fac3633d",
+    "summary": "4061834c4d27e059ed37d5f0532bd8a50377b1b15da8c04e5127fe3189803fb5"
+  },
+  "social-post:chrisfirst-new-rad-city-x": {
+    "title": "f8e4960c16e014a7163119bca3e76db442adc82c39471ae5d968e9d7af95e972",
+    "summary": "de6dc16a7de6fbab46b97a65a1d66e16cede77f1f53d33404b03ae8e541c96bb"
+  },
+  "social-post:endel-freeskater-io-x": {
+    "title": "14781f9950168095951a12ae37fa318824aaf996e20a938beb3e897a6e4342c5",
+    "summary": "41b2389e88c163a39e29e1d031c9bd4ef322aadeac6066c465f1b3e7c86ffa17"
+  },
+  "social-post:kulkarni-isometric-city-opus55-x": {
+    "title": "be5f86abfa2bd8be0090539ce79c9b9f43706fbfdb02690569b760a0391945c7",
+    "summary": "b48374a87d711585353d84757e331a75538f9290b9e43945ba432c8012fb8192"
+  },
+  "social-post:threejs-glassjaw-kickboxing-x": {
+    "title": "c59b7e8b38ab02091cc89e6287fe3a8f99a989f7c3105b081739159269dbbc2b",
+    "summary": "2e98ae6692b027009f00afb0d82558d1747b62b82b2761cecb7e18c8b195408f"
+  },
+  "social-post:lcb-meatsport-monster-builder-x": {
+    "title": "d32999fae4c0eeefb4200b62d2d84bd4b455a9b5710da22105bac8bd170ccc67",
+    "summary": "3bc2fe168bf323e5a455a405793014e519118877706266ec0c1e7ba374c8df1d"
+  },
+  "social-post:lcb-kingbots-walking-castle-x": {
+    "title": "c9caf93fc0259e2e47272d09392acf6efbddbeca34b2787324d62a1ef2d518b1",
+    "summary": "06f293d75fdc3db62709ab3aa27a31dab3a5c1e36edd96ac2fbaa089b807602f"
+  },
+  "social-post:asobodesign-gyoko-drift-x": {
+    "title": "a224f312e946496b786c1e0fdf4afc8ff7c7ca62c5c7dfc22fad7a47ac0ff6e8",
+    "summary": "011f895002917d78d3557fce368e0b95d7e0ccee77da7e9360acac9d5f8e4b57"
+  },
+  "social-post:scrubghetti-crazy-clankers-x": {
+    "title": "fbf76353aeee32ae52bc9c83cfb99fa35f707d4f629d3cb36127558bec8b53bb",
+    "summary": "ba7c47ceffc5243122a57f66980a1dfefb82388fae71d86767520250b699c647"
+  },
+  "social-post:candlecontext-insel-fever-opus55-x": {
+    "title": "f76f7c5021f58dd6dd40a2c0da250594fc3c0a0da473f29f68253b3be781fa44",
+    "summary": "40455ddc5ed5a2039c65090cde78a620c526bc3a441b52abaf36bbb4747bd416"
+  },
+  "social-post:portner-mice-hockey-wavedash-x": {
+    "title": "7a71abba9fd35aef08ad71e3c0c4afe1d3c886fac42e616f08887b1b8b804886",
+    "summary": "44249212623a9d104f827fb8d3ed077d59d532c30da5a00c7e0cbb7593063c34"
+  },
+  "social-post:somoracz-hitch-and-park-x": {
+    "title": "cb91ff4bdcbe5db80351179fa43a3cb4b85d160da1d1dfe82f709f72796b1e83",
+    "summary": "d56a04b1d702bff0332881dfcdc47f982ee511a42a39358ad1d21cc385cb76a5"
+  },
+  "social-post:nybobs-teardown-voxel-destruction-x": {
+    "title": "b9e98484396b50304da83b671b874fc2c8ff47e66694cf265941d0a9822c38fc",
+    "summary": "6469e12aed2d0398896596fcc55108f32098e60d8b2022d57248f55608270105"
+  },
+  "social-post:lexnlin-monolith-wilds-opus55-x": {
+    "title": "aa5bbe00e61a7ec1f739e547212a185fd46d5a62388421439b3de088285383dd",
+    "summary": "7d3626a1e757ab97ec5c3066dab353c38b419316b1553fc142a97886f5db6e86"
+  },
+  "social-post:genex-opus55-basketball-x": {
+    "title": "46df55d668073842067b85c2012d8804c8be7e1e7334c01e06ac29dc0a30ef54",
+    "summary": "8f2c98449f77731693dea1cd2f049e2cd170bcd0504cdc2ee0729ad24c510d09"
+  },
+  "social-post:mindblown-emberglass-rts-fable-x": {
+    "title": "13f3125e6d6436517f81e91ea44fb5164e211986faf5b140d5387f62abc38fd0",
+    "summary": "ff537660549926912237bbedd30cb51d612c88d84b9331bd4473fc01a5eee994"
+  },
+  "social-post:ingel81-3dtd-real-streets-x": {
+    "title": "3d7ef2d562e88de864e0dc2271d31211499403abfb115d5f7d41963d3edf3a06",
+    "summary": "5e294aee9815a6a8982249ca06f7b4373bc7af27dfb00f651a8eff60eee3db00"
+  },
+  "social-post:mindblown-golden-hour-gp-astra-x": {
+    "title": "19867640e7067ec056abad717402201bb94276e1b98aa5c731cbe735f7a24046",
+    "summary": "21d3dbe48064b927b0e3234a52febf58e240b99736a945ebff758863244768ac"
+  },
+  "social-post:petergostev-vangogh-town-astra-x": {
+    "title": "1cf8969198ddccee57d7161b77ad79dc8425a4e1c1715bb2f2acc26b0ebd9d3c",
+    "summary": "74ae318f08b404e3660568ca8545544c89a9771bfbd28ceb75873037cbc6c503"
+  },
+  "social-post:fihraw-polyverse-arena-x": {
+    "title": "46e3cb15f49fcc19bf8fb8a3267852185644f7c78e70403a700aafd30ac4f338",
+    "summary": "0fc9113d3ccdd6543352d133014e5f3dac3522020e6d8db8246ac241b954b375"
+  },
+  "social-post:threejs-survive-10-waves-x": {
+    "title": "55c080be682cb005e68c44e8c6647ebcef907231f1da346ea6c6cd406bde61cd",
+    "summary": "2651e041958142b4b8146b649949d2044a88ec8b290c6ac9c97bea46d1642cfe"
+  },
+  "social-post:tjshibata-robot-olympics-mediapipe-x": {
+    "title": "529d6a16d9f201c24c3cbe74766db7defcc4366a95bfe2713777f941807ae1a8",
+    "summary": "fd31cf29ba686b6ffd0dabb8ace7bed15fddb635ff1033fa2b42125a4bbaceb8"
+  },
+  "social-post:bubustd-vibe-basketball-x": {
+    "title": "a83126551e0db63449bc62879c93926d3d6254bdec39d124202c1c1f2e2acc69",
+    "summary": "dea41a2db722b247c06d8f9c1d87bc27ee9018bac596c8527163f4232bafaf23"
+  },
+  "social-post:filipz-frontier-voxel-shooter-x": {
+    "title": "13f14f51d66b7051eb7adc21e55d66c1601d084d679eff1c1cdeb1b2e572da1d",
+    "summary": "0eee5b7ac9aabcf47e452041043162f7e12ae879cb81725b5d75ce40f22f1e8b"
+  },
+  "social-post:kevinliu-claude-of-tanks-x": {
+    "title": "124f7c915d60f3c912ee9acb6de211a0752822c2ee0b1f4e0f300b4bf8c125c0",
+    "summary": "58fcafc07df74d1fd37acaf4ce47eef46f80dfe6e748a64b7b309cc2d64126dd"
+  },
+  "social-post:cosmoarena-pvp-space-claude-code-x": {
+    "title": "357de2cb5831d0cdff9788235c515a6fe39d13978c34d4fbd519a980b4da14a4",
+    "summary": "906487097e7ab1a4a9b3cdf48cbedbad98e9095c6c60c87ba35466395758d2a7"
+  },
+  "social-post:theshanergy-off-road-earth-x": {
+    "title": "73a5cfecef2370a79ece44cc313f5dbe8fe56673ba9d4dc9c45459f075bdce51",
+    "summary": "a79956271243e4ff4941718d699fd239afe95666e551715121b606f3297fc986"
+  },
+  "social-post:alexstlouis-dirtline-trials-x": {
+    "title": "ad8f88303f6392c71ac7bb7e6031c2fa0d616e6d081e092746b269cf3e46fb31",
+    "summary": "8233bb8fd4bef7a2db7ca2af2d97793dbd18f01d4bc7a94834047443f6dcb67b"
+  },
+  "social-post:milichab-metropolis-ai-city-x": {
+    "title": "9ad451257b837589a2c1e6a7167e7b37cccab930f68064329b45f1927b567f0b",
+    "summary": "23e3dcea9d21fba9efe79c334377c37a5fbaf6c57ad561c2838c5126f076b749"
+  },
+  "social-post:threejs-skate-dog-x": {
+    "title": "58e30280bc26356632bc20b8a29f2fb245b4a1d2c99a44fb167d4eef57e3ba95",
+    "summary": "961e456d65a6ecb89f023c1f06d62a51156ce7f0a644770cc09d10b972853248"
+  },
+  "social-post:nehekhaara-opus-podracer-x": {
+    "title": "da56ea8dd4350df5b0f10d4ead2f4830b9523259f20e25daef788cc4dcec8f9d",
+    "summary": "98557c1621608b93d66d35e45bb91adf22273e6fb1fc89237400abb7f1fe001f"
+  },
+  "social-post:sidriff-spacefleet-3d-x": {
+    "title": "8d11710976a5d43acad47d6b2996f196253c62d892abf1d0d998574c4d3265e7",
+    "summary": "c057849354e98f539a66181a41a8927740f1210e255f1fac9ee23c2cae4fd345"
+  },
+  "social-post:planb-herbal-space-program-x": {
+    "title": "7b9fe5bb50ed0c22c735234fb701454db994cd8c27e715b9dec04c79b404477b",
+    "summary": "e4c31e3aba99de4e45ebe046af8fc0b98a967fba4dab02bb979ebf4b204612ec"
+  },
+  "social-post:nicosai-earth-flight-sim-claude-x": {
+    "title": "c152f242fd6f6da3f0b03ff00afb84322c47207e30a1f16a0846279c54f58462",
+    "summary": "46618ed7bab5f70ea20d4f68a76369158bd5ffb824b3e3bbc00dbc1763ee7a1c"
+  },
+  "social-post:kengoworks-mecha-redline-x": {
+    "title": "8b8c0f8bbf118f02d6b9c2e7b0f54877c2b8e7be95453b39d72d404ed7f8a638",
+    "summary": "7e5140ce749dde5cd74b96da0ef0cdf17f7721013a6348e4561935852b10c8b5"
+  },
+  "social-post:threejs-barnyard-defenders-x": {
+    "title": "2f913717b1f350a00b2ad7a7459b8dc8048a84f756e253716af3b2bc106a3882",
+    "summary": "e8c79ddec8f79171e3da27fb640b36e454daf00431c69667b06efc789791d48e"
+  },
+  "social-post:0xrishi-modern-claudefare-opus5-x": {
+    "title": "01f7f1bde215fea9661bffca4214f1d7c69919db0ecc314c1e02ba4bd93611c7",
+    "summary": "dd24dda31c53ac352b409b5180bfce324c368d8e907c3f8f432eef9f7ce8c8f7"
+  },
+  "social-post:threejs-pileup-100k-bugs-x": {
+    "title": "fe387fa2a9ee818eefdb65055e5a7e274c3714f7474444740fe33cf8833b4765",
+    "summary": "69cea54b01fbeaa4c866374d7d75001a45cb78f06265f0fb55617a9401ddc1c4"
+  },
+  "social-post:threejs-king-torchlit-chess-x": {
+    "title": "ffd8858299a7808fde01802bbad86e445fc64fd344b99543e51ac6d363097a03",
+    "summary": "f69bfb34f78cc1b6dcdaf377a1f1ab7d9d6d34b8ffbd978e17fbf77c1981dd08"
+  },
+  "social-post:rahil-speedracer-horizon-opus5-x": {
+    "title": "393611a75e32fb12c9d425dae5bf7c6589388099bdd31556ccd45e8739b6e265",
+    "summary": "6714fac454acf710440279e2b8b64feda6169ef8722b97485adc9a9950be2108"
+  },
+  "social-post:ryancampbell-kart-royale-opus5-x": {
+    "title": "c410b7f3ac4d39cf71f45f8052ccb76077c1aaa2cb77d887d3eaa40f09beadc9",
+    "summary": "813dbbcc162aee9a48b774b43affb810044df1954d8a17fd1141f4330792d454"
+  },
+  "social-post:mikeluan-starfall-rts-opus5-x": {
+    "title": "9ea7f88bbcd6246d80abaf754ed4fd44c9f8209aa93c27c92790c133dc10c6d9",
+    "summary": "40d33cf76a36bee32004d42ace88f869e94ccfd26feffd700f7e7d135089c78f"
+  },
+  "social-post:mengto-threejs-arpg-skills-x": {
+    "title": "b1fe2ccf0e287d460bb71aac74419352ef64983f8a4275956ebfb8731093fdee",
+    "summary": "f0036a2535c5c1be2ce0e0eaa7189a4c9baccc79a2704609c172c806bd48ef98"
+  },
+  "social-post:llmjunky-rocket-arena-opus5-x": {
+    "title": "2f15de6703602b57253efedf5625480f172f0d2db1a3bab0d85656429416595a",
+    "summary": "6f7b937cc1fe85573c18ac04a319d3140c3dd4c6462cb668ce280804d2435e42"
+  },
+  "social-post:lucasmartinic-llama-rally-oneshot-x": {
+    "title": "b4d8f0c1c28f810cb41623965fd69360e05bc3bf6458ea19be55d2ceb3349047",
+    "summary": "631ffd72a4876b2e2b2b9d60e0c383afae9142781f49943d8b791fd7e54bda1a"
+  },
+  "social-post:monodig-voidfall-space-shooter-x": {
+    "title": "dc845b3f26c7d0b7604607d0e0853cbae77306824fa0b9186511c4b78637fb10",
+    "summary": "7d7009f3df7db1ae77f7f6c3ccc1c0d55a81c5765449d52b2dc3501075c380e8"
+  },
+  "social-post:threejs-clanker-wars-robot-arena-x": {
+    "title": "b5aeddb98f08da77ab72c687c4731f8d9f00e8e214a8cc47b8ef0271aaf5cb6f",
+    "summary": "7495a2923c5a4759d727f5b194657cd0b91cae3ef8dcc1c7abbaf1e6d9fcadd0"
+  },
+  "social-post:spt4d-gameblocks-coding-agents-x": {
+    "title": "f794934f950afc2612648c916f4c08e9d7eac90d8343c2318c6fc1ccdd959f91",
+    "summary": "bcbda1d70302e70a8017b7cdf1e5ee028883510c40cc2d4e5b18ab0ad154400b"
+  },
+  "social-post:voidmode-taken-ufo-horror-x": {
+    "title": "519056ced32d1c02e7ad2c0f760ee950e2feb4b5ccc035031529a2614031334c",
+    "summary": "f64e17eee85e5a308445527263a124cb412dbb62d14a0c5c9e5c97bbe6c8772b"
+  },
+  "social-post:alonslife-grok-3d-mmo-x": {
+    "title": "c057d6fb087c0add84b03033045e5dc05fd465bb9d00f455901a0594cfb1152d",
+    "summary": "1d864a2cebfe6b0b3d57a8e02cbd2bc31912322e4f8afab4867e9a5b1923dd3f"
+  },
+  "social-post:levelsio-beetlejump-vibejam-x": {
+    "title": "ca329cf13d510e79c896e695bc1e790716f80b5af8caaeee3418941b5acb0205",
+    "summary": "63bcc2db5db8c1eaf5803dd3dd8a305e8a862efc9d7cff6753835fea0f64c441"
+  },
+  "social-post:threejs-putt-day-minigolf-x": {
+    "title": "6496e832ce896da96bb1ac6e063b72894884b18a33a0d70751a3eb0cd527e3da",
+    "summary": "02d1a984e7966c55077ba2c55e75f7261481c212a7edb607be61629be9b9644c"
+  },
+  "social-post:voidmode-shellbound-fable-x": {
+    "title": "970a6897376e5e6d914d1ab8dd34748042feef901ae96a96c2e2ffde4a4bff6f",
+    "summary": "c8befec764bb2e7316ac166aa71df469f18e1e0471634db706ffb7e36abfa070"
+  },
+  "social-post:majid-starship-dogfight-fable5-x": {
+    "title": "6024c8b970f2c226444e6eb1a1f277c689b8be66d04b6656995b0ed6858cb1ac",
+    "summary": "ee24e0a0b6d554c10df3c5e3ed1f0cacc1b8721f4e40ef5b49614a983bb63968"
+  },
+  "social-post:klattkev-xarena-fable-fps-x": {
+    "title": "4234d6756259f195ed3826d447a08cd1294a3fea5fa47fa393f8c03e6cdb317f",
+    "summary": "14828453a833263f9cfc8ab8e5ede9bef7487e0b6a34631dbe36ef177691b302"
+  },
+  "social-post:xavii-hotlap-f1-browser-x": {
+    "title": "37e45ad7d65405debd2d47604a62218032180e89c244fdaa49b8d63857fc935c",
+    "summary": "b90b189c4c47c5ac7c3f2f71dbbe481a4574dfe111933992a0d8135add871997"
+  },
+  "social-post:garysimon-lasernuke-claude-code-x": {
+    "title": "8709778719bc5d9773fa8297459e770f64dedb88d30245028b8de023e16c8182",
+    "summary": "6077d011a3c9f332ff8820e71fbee3b58bb056cdc5a50bb0044f0bd9b0ae7a3f"
+  },
+  "social-post:evilrabbit-flying-delorean-x": {
+    "title": "16cea53afedf1798eae6cda7f68a7b2a73f35e597498a20c57b37a388eb0aa75",
+    "summary": "bad6a737984034bb32d242d3b00d98f8dce462fcec4f2676bd3b16992fac15d2"
+  },
+  "social-post:threejs-darkstar-fury-synthwave-x": {
+    "title": "21b8c4a7380eaa51f18039e90e4644cb7c1630171efda87ebf7bccfbf1373bb3",
+    "summary": "1b6c8551740982958a8ec7710b59b423f39a2fca4953d8936cc8518ec4d6d168"
+  },
+  "social-post:mrdoob-threejs-doom-claude-x": {
+    "title": "9cb38c908a6ca175f783aab7c397eaa508aa118843690f8c9725653f938fb4a9",
+    "summary": "0a125e1c5a76df4fb917e8e9909d48981aecc8639eb3902c44b1e30530914678"
+  },
+  "social-post:jasonkneen-tiny-world-builder-x": {
+    "title": "f7add2ca8e4fc501c8b7bfbb62e273c4eeebe03daa3156d70721487fa60e8af6",
+    "summary": "ec8b93e7788559cc1bf842cea3e1b9f7fef7b39f9038387e630f20427e1dcae0"
+  },
+  "social-post:akiraxtwo-sakura-musou-x": {
+    "title": "a9c5d03f5c3a020bddafe0e3b654d451bffe896d18dce30a9982312b09038a9b",
+    "summary": "8ba379bf457f0e4557d9434ec985528e60385bc8ff69f4b18acf643466680759"
+  },
+  "social-post:dammafra-a-little-loco-x": {
+    "title": "9ac777e50459905bfdb06735fdda672b83c38632bf29a2f3324acfe58db92591",
+    "summary": "3ba6f13ba1180f5af5e48c1d8631ac94296864403f31e9105bd07ac72e5b0cbd"
+  },
+  "social-post:threejs-floppy-brawler-ragdoll-x": {
+    "title": "476d39322fec4c73cfeedd319bbcf22208c046da4b73112793b30b4002f11aa8",
+    "summary": "16bbef5560b5d0857e774321bac23d36c47620eb74ed299fda9ecbb8c9e1c8a2"
+  },
+  "social-post:artcreativecode-wagon-rush-x": {
+    "title": "d8b93461684baf46e49b00b9eee6d2592c4656a15acecca3a305d21970e6b888",
+    "summary": "6eba25a87717b35c41385c2cf5e154f080a5b4685ebb9eda8c769b6cf4c140bb"
+  },
+  "social-post:lucastex-effective-immediately-vibejam-x": {
+    "title": "cb6230f6bb7e8f64004a7ced872f03ccf41ca9efb3dbb9da46ae044b416f0140",
+    "summary": "a91c434e4e85b32f2ac19ea83ed173b0fd43e780bbcf906d5bfc682ed072671d"
+  },
+  "social-post:failurepoint-astra-claude-vs-blender-yt": {
+    "title": "15539da02b7e017333fbb1bac8ccf132e185472054ee4a3c4edd194714590f76",
+    "summary": "0eb198e5281c5dac49acb5f414c34f55f5def1a853843c2c18a4e37e7fd62c13"
+  },
+  "social-post:nikandr-threejs-claude-crazy-good-yt": {
+    "title": "eeb92fc959328c5c506592777fa532671e82cf2354cfeeea7576f38a694d9e0a",
+    "summary": "853a169245157d8597c88c49d0090000854934add7d92d8d1eb0c90a92056dbc"
+  },
+  "social-post:tedmakes-opus55-blender-godot-yt": {
+    "title": "2d29f80021163757c0660f50a098b7017bb162a3d777a021ae217633b6468c79",
+    "summary": "bee324cdaa1beea289b93f595c5265603c2f5f830bce9d02426e05cfa5ab976a"
+  },
+  "social-post:aiguidepath-claude-game-2026-yt": {
+    "title": "773f1e1dd8cdeec853f3c86bd294efcdd8ee745bbe11eb01a1cd3d0e51fb4f81",
+    "summary": "57c4ec6fd1645644e0d61ace172f43e96107d21ac967ceedae1e5c92797f8528"
+  },
+  "social-post:datacamaraderie-2d-racing-cursor-yt": {
+    "title": "c86d988c0108e528f0fbe049832c643e849b4ca50a15f18de190fcd778b735b1",
+    "summary": "45596a1b8730733779a53b25972ecb8e7718454dd4c15c71a97aae16c4f2ffb2"
+  },
+  "social-post:outright-claude-blender-mcp-yt": {
+    "title": "a4b0182c10015942e0307e84807015e1a589c82e3c6734f8439dd9c34c647886",
+    "summary": "d4ed93d6ee2779464995c502ab653014dcb17864b029b4d771f306994b99641f"
+  },
+  "social-post:tomazella-godot-mcp-beginners-yt": {
+    "title": "3bdb881d6302c61769b5382238adeb75f3a266abadce79a0ce7f841ed866e950",
+    "summary": "b47f77b0c0ebcf7a2c4802a04a713397f5ae5437675bf4c47f6aacb8398abf9b"
+  },
+  "social-post:sunnyvalley-claude-code-2d-unity-yt": {
+    "title": "2f97b10c2a4b71fb18dd6f5ff93697f2aadc6d3c165a887621d39f1d76093abe",
+    "summary": "1823a3cea9d8aa4c263d2ca8bc1bc1fdf117a86845993a45625f698885174615"
+  },
+  "social-post:chongu-codex-phaser-beatemup-yt": {
+    "title": "9146664ce19ec62f864d99a3c9bdf02833550a1128276da2edcb712500e87dc6",
+    "summary": "286db570c319a14965b29ee0cd902f91f8903ae47daf49e8242eb0ef351b5a2a"
+  },
+  "social-post:realworlddevs-unity-claude-free-yt": {
+    "title": "7e8086bc3fefca22b0deee37659c369bc4aa0d0c6fd8c378c8e4f34012fa72fd",
+    "summary": "409a398404f2af9af765621b240e1f878bcb21df4ba45c322b0d6a5bba30443d"
+  },
+  "social-post:mrwonderhow-cursor-blender-mcp-island-yt": {
+    "title": "88a4ce239611c128bac1b5622882a6eef0f34d0061247bb92a21b617f84fbec6",
+    "summary": "97b05a90d7147c441df04d768180b3b60219e930cc6e5a200fba1ec8f165d4e2"
+  },
+  "social-post:martygamestudio-unity-cursor-mcp-2d-yt": {
+    "title": "4f0d1265aca074cab05205929450a87a1f73718f7b7af2ad1396800db75b51b2",
+    "summary": "c6d93f0b292ca8e9ff5849bbe3dcfde2c1c4c67e283c6f651250e752f2075353"
+  },
+  "social-post:creauctopus-unity-verdent-3d-yt": {
+    "title": "cdd87e0151f5b9a34631794fcf850c1082bc58344cb86160a83108cbba52b2bd",
+    "summary": "d7a5e34652d398d3acecc81fdd6a66cfb992ee61eac51fe9b71e45a49d919f03"
+  },
+  "social-post:chongu-vibejam-10step-yt": {
+    "title": "a8886eb0ffb3f6e944db086d88dcb5ef7c00493e0c7fe1236b4fdc9956272ec4",
+    "summary": "d339c96515487c13f44139d2e075a381cb2ef4d26a93b8633bb07aa6399253f8"
+  },
+  "social-post:chongu-ditch-unity-vibe-3d-yt": {
+    "title": "c5c9b0aaa7fb826fb6b2906d0ce332f777ce01740e1e5cc00d964fdeabeb42d8",
+    "summary": "9f0371e68018925a07a5c00a59e3ca7cdf707bdf2a6f96e0065e68bb0762dbca"
+  },
+  "social-post:chongu-claude-code-2d-agent-skills-yt": {
+    "title": "a339ced9dd76b07d00e3a796b403ba05543fe8f1197a9dae0722fe96a63ac2d0",
+    "summary": "096352f7264500bbdea8b1260f15cdadc077d82f5e6383115670286efc1eb6fd"
+  },
+  "social-post:ivanmurzak-cursor-unity-tutorial-yt": {
+    "title": "56e145302d68ad2ebf9e202e76215af5abe67e3abf00de966647933dcbc13fec",
+    "summary": "55c60b1ca7948b89567beccf818a33ff40b38e68e4729e3181c30fcbbb15d7c8"
+  },
+  "social-post:barebones-godot4-cursor-workflow-yt": {
+    "title": "95f81ec22bef638f0b87f57593f4c168e4f8336f2153e1912d34ebda2553fe17",
+    "summary": "7baa0f8f4e2f9ce0c91b8ed66839af80d7162e5ee53498b6450164250e5ef9aa"
+  },
+  "social-post:worldlabs-introducing-marble-yt": {
+    "title": "3d1891fa75d5c7df29bcf2c161046611d08e2363be9f65a45e627a91514898db",
+    "summary": "7366ffbed8775e6dbd3a61b2e10ddb4d9461c5a42e15876a769384d3f954668f"
+  },
+  "social-post:viverse-ai-made-first-unity-game-yt": {
+    "title": "c1b4f4f70840492728fcf39256fb3dc564ddc170de1a2cc6ca71510c58bb1958",
+    "summary": "5267fb730f367cd1594d2601036d4c97ad08e9531117b863c9697b8618188c93"
+  },
+  "social-post:ivanmurzak-unity-mcp-bowling-yt": {
+    "title": "cb5434f5119ec0ad5b930b68aa9a20d955cfca95293b0764637d99cf24aa9745",
+    "summary": "c047a7b0638a74c0b8bd306459c16b25f60043912b698b9e884e342f84e71a67"
+  },
+  "social-post:abv-decart-oasis2-world-demo-yt": {
+    "title": "06eed14ee0867b8e498ede1230b91cc09da2742e3aa0beaff1e4cfe8fb49b101",
+    "summary": "6e4f02308355e04a7b4fd0f3afe5dbc234d6167427cccca96f633c81a75edf9a"
+  },
+  "social-post:deepmind-genie3-podcast-yt": {
+    "title": "9c7ffc3fb9c914a365dd9351af52494cfa8bdae40b34c432618c86e294efc164",
+    "summary": "10b00ae7a51c2f6229dc7cf8a6ddf34ddc7c2548bcfa9e5eec968a78dad9327e"
+  },
+  "social-post:deepmind-genie3-launch-yt": {
+    "title": "bd7e7ef895f05896860762672661d89795dc1724ec5beb9614e09532d9e21d0d",
+    "summary": "463badcba80418f3e8bf9474c80c444cc768b87f210ed669274be3dc9f3d040d"
+  },
+  "social-post:allaboutai-vibecoding-mp-fps-yt": {
+    "title": "e9ac8d1a9e5701e4d9b2952e072f25bb29ed596d52b3e81a1f80d626939bdaa3",
+    "summary": "563ccee218d1eaa11ec22e3ece72588bd25183bdbc623c3e5c9f0491d1101112"
+  },
+  "social-post:heziji-deepseek-astra-dragon-bili": {
+    "title": "91d78a8fbfc8d6af10ae1a2f851e630086f2ccf4df16356d2293b47c4a3e9dca",
+    "summary": "9335db4a5d8149b553e9893990ed168cb3bd9e48c1b960e3cfef6733e030374b",
+    "creator": "576ad904faed18d73b0b3f03d6a2ee0cf40b39074f7b041356f16bcbf8a5a28e"
+  },
+  "social-post:mingtian-astra-physics-destruction-bili": {
+    "title": "3d0814f1181d2cfd56aeeb529ce4ea6754a319e1faabb3636db87b5f68be2580",
+    "summary": "47d5a47a7689c7c38b68d13255fa7bfc8124c689562aa37695d278f4417c29a1",
+    "creator": "f707850788aec5eb65740a99ffdb0883039332dba5000ff1c4716f87de22d612"
+  },
+  "social-post:pangxie-astra-aotai-sim-bili": {
+    "title": "53578da4bef44eb02932a89127b6af6732b6f9cb224523fd06d1442eb4e0b373",
+    "summary": "c339c313aab3fea33680e3669bbdef83b0b71e182265cb4f1bba98f690570794",
+    "creator": "2ae36a48f2d2f3342517c3027a91951531bedec874d587c030a76ed763400ae8"
+  },
+  "social-post:ue5-astra-blender-battlefield-bili": {
+    "title": "817feb079a95134beb111d00d7d4d72e769a77b76f57f4a53bb7a191bc4d0a96",
+    "summary": "1d0fd10c7f0538923af7c133c6ffec64d76b22bcb1363c1ee081f2ad7e5f0937",
+    "creator": "335bdd0013991884246c88b3fecd6d528f0ac692b69f2137292fef0dab822f57"
+  },
+  "social-post:zhiwei-astra-spiderverse-bili": {
+    "title": "223d6c99649842f76c745c0baf1be3f9502c51a0445dd7256294609631657e97",
+    "summary": "7141774b163d5846a42327410361904172e8ed0a4fc6644afc711f3200583455",
+    "creator": "363dce59d78e2ad19a01c64cbab815f8d381093cd506801e9ab0e6bd73e52ba2"
+  },
+  "social-post:eddieliugd-astra-6h-mech-flight-bili": {
+    "title": "df6491d1624c9bc85b7d909824bd25a13de371285c0f7522a2bc1f41711f4383",
+    "summary": "42154dc8cfad55533f6433d7b3f58a6aa5da4dc9ab5e70ea62627c09a8ed01ce",
+    "creator": "7bc33f34aa7bb7c378042d7d44e6ac8f7291c9536e58dded8b76cb6f48477ff0"
+  },
+  "social-post:heziji-astra-gamedev-deep-test-bili": {
+    "title": "b8da84281c60019053d9beb4af7bf694c25bfd36b3bc7f3f2f582baf40d9f936",
+    "summary": "adeda1bb141a707846c11551bf2ed91e667d0b58f21f37a743cf0d3ac83db23e",
+    "creator": "576ad904faed18d73b0b3f03d6a2ee0cf40b39074f7b041356f16bcbf8a5a28e"
+  },
+  "social-post:eddieliugd-astra-15mb-single-html-bili": {
+    "title": "f16c09f0a1351bd91b5eb8ac4a791bdd02fe1bd042ad0607ba7664b4bba235e1",
+    "summary": "6e590a5363d085175ec10abc5000b82810f122440dbb99aa804ae5346fc6d8e1",
+    "creator": "7bc33f34aa7bb7c378042d7d44e6ac8f7291c9536e58dded8b76cb6f48477ff0"
+  },
+  "social-post:baozixiaofeng-astra-1h-moba-bili": {
+    "title": "d0613e62a8ea926bc1aaf94123bfac8c14e9c4c3336f02949792dd38325b9762",
+    "summary": "1c8b6fe0bb31ea66ff1fde98785fbbebccfa71017652dc8a5400220dd0379115",
+    "creator": "e0747ed0742a3fbe8859b3cf6da9eaa6366bc284c60f7645a1d6c6f185141617"
+  },
+  "social-post:xiaofolanyang-7ai-cities-skylines-bili": {
+    "title": "5f98c20fcd34ccd55dcb12f6bb4217dc6519d2ef398596ccdeac5943c63671f0",
+    "summary": "333c432a0515be76199c8fc5c9af4e8a2108da92513821a1eb9dda302237b1fd",
+    "creator": "10d08a1499f6023bfbf5902978aec7f4b09a91e99e72142c27f6d78551217455"
+  },
+  "social-post:aipixelarena-10ai-saltline-challenge-bili": {
+    "title": "1ce94148becb79abcabb6e420325513a2e8786135b1a121e005980cc1befe4bf",
+    "summary": "57d7e03fb6ccd4255759b8ed2628c5401f8bb2768816c111b37c48e4e3b69fff",
+    "creator": "bd9506179db79f11374fde9e04e117a5a79996a25e162a4a7280bed3b6551ca0"
+  },
+  "social-post:oulemeda-meme-ai-game-toy-bili": {
+    "title": "39b8d1cfe0da203f0bcbc76e1ce68ba75edf6b13538677f28efa641eb0771092",
+    "summary": "414e146b161c4e35e94c135c4127694b10a834487b62edcfc7776257113dfa8a",
+    "creator": "882c4bda3392ed6a1c1f8d1606bc6f4538575eccb802ff0ce5528f80ee0af8c4"
+  },
+  "social-post:snowsalt-ai-gamedev-basics-bili": {
+    "title": "f8c137ea8a79089b2369be37374c428a3a5cf65016492a92b905e8ffcad0d09f",
+    "summary": "464c89d33b1b0a2bc18d14d63c9140ffd9af7dfa53b413a102ea2b8382e59c6e",
+    "creator": "a2e6cf13f14e4bd21b6d8dc824df3eec541a2cada9bc6e385fccb3c06ce49b49"
+  },
+  "social-post:sacbeflame-little-prince-opus55-bili": {
+    "title": "678af52b32fdbf6a39d3aeed95868cbbb54aac63c309bd9c2955429e8a6f1f48",
+    "summary": "12c0c161a49eec597830a3167126849cf47fad850fd8f050b0b372a56e7da255",
+    "creator": "b565076ae5e1cc29414ae7f69352594a6acf3ae1dac4714c97c84d4ae0cb8cbb"
+  },
+  "social-post:xiaoliangzi-claude-20day-game-bili": {
+    "title": "8c66f6b206671787794419839f18af85b3b4f2bc8aed181d180d1b7a3c675741",
+    "summary": "9b5024b2a1827e034f885f1e828353e0d140ffbb952dcd32596df349b37d9ea7",
+    "creator": "f591f3333a3ad14110548a9249e3018c39aa4faedb006c84943700c4db2c5266"
+  },
+  "social-post:heziji-uebox-12ai-unreal-ladder-bili": {
+    "title": "7b924cca1f94cca9bc0dc50adb7da9746dc8c5a1582bbf6024754de8dd3ec8ad",
+    "summary": "6e5874a4f78719bd56ff2a24dc7014d1d4b3b949dc4f352a88d400e46343f734",
+    "creator": "576ad904faed18d73b0b3f03d6a2ee0cf40b39074f7b041356f16bcbf8a5a28e"
+  },
+  "social-post:voidmatrix-11ai-33games-benchmark-bili": {
+    "title": "51d155b584f22d8e467f70ec2aaad4b75d8c84d12e4d39fa133a03db2c899f01",
+    "summary": "23018218a5b11aa60f947ee92babbbe5793a0d829ab2e9d5039d5ebe555a1f9f",
+    "creator": "46b1b0889dd47a52c6cd05711c13c97602df15418e5b2a4f877b18e14ed78b20"
+  },
+  "social-post:hashu-ai-battlefield-toy-bili": {
+    "title": "2d54bef8246db0cdef97b7f13617249f553ffcc63c9bc232a2c1e44b36aa98f1",
+    "summary": "ae63489c24f9c27d1fa1cc50bd8e1597605cde7ab0e4092d20e004163f8580ec",
+    "creator": "a1416b09f3199316cc27e5ae04ca1516e6352f0b344ffa20944b0da6930cee70"
+  },
+  "social-post:laoliu-steam-nextfest-solo-ai-bili": {
+    "title": "ca0c8a9420836d9fc8a57540afc73e97c90d09b2698ece1b6c5cc043e2b0a8ae",
+    "summary": "cc529c9ae3c29aaa59702a799d44fbb398404a12ef476a7f21afe6c66909e8fa",
+    "creator": "72ca52368edfe07effb6da02f32a663dbc3da5951f8e4da1a5b9d4aae90751df"
+  },
+  "social-post:diankao-world-gate-ai-bili": {
+    "title": "86fd0c82d1816b30fdfde7572fd6c84c51add5fe2c9ad701f627e2ccc0c858df",
+    "summary": "d3025c90a2b02ff9ed7b5d7735692659a7f4927f211ceb519ceae047832700d0",
+    "creator": "1c3595749a97337cd0b7d56884cac1812c3419c3e068c288d6ccb05d95216ebb"
+  },
+  "social-post:nenly-vibecoding-steam-survivor-bili": {
+    "title": "61a3bdef5a8044d23b1614a542922a49af2cffc450b67253f608bf8d54ba6dbe",
+    "summary": "e712a2d0c682c5ef3f6f9e9733f7c17ad6bd8e9c0db19efdf1d31cf9b1343381",
+    "creator": "13c4fab13f3ded239db2d02390f471619d7ee618b90c4435950f84caa1569fe7"
+  },
+  "social-post:erer-hd2d-15day-ai-game-bili": {
+    "title": "2b77255928a8e9f64ca98153b8d440155f228b645a6b240ffff832ddeb0c2d91",
+    "summary": "ca383b5d024cafcbe0cdb113e6e4a1b582780b60ce914b23ae39604708f98aae",
+    "creator": "f3b06d59d36eeb24ce4a9f2cb2e7e029137432238d38d8a505a63a03cd13317d"
+  },
+  "social-post:qinwuxie-ai-agent-rhythm-game-bili": {
+    "title": "53389340834da0bf9f04840957dc4ad0901683a3c086474fcde868f11fec8ade",
+    "summary": "8a6354b58a73d9e0afb0c8f75f7378d4c469b082588f26bb0798d93c0590c4eb",
+    "creator": "5d52758f4bfb9bf1843984fdb0b513df6ae8a7e5b7c2486201066c2d5c7a2db0"
+  },
+  "social-post:yeshen-24h-glm51-slay-spire-bili": {
+    "title": "3d4bfb04e9fd6d1a69d8fea65c4d31b822ca7ed1b3dbb50462627b0a2e5ccad3",
+    "summary": "b5ae480de6c0dc44d625e492e4869cbb4455b91bb57431c3678c0755b7bc3806",
+    "creator": "7455002c0dfbd9a07e3033fcb6d273ffbebd8a45b1d8fd3f8e1249c91efc6a49"
+  },
+  "social-post:ganzao-rika-ai-pixel-animation-bili": {
+    "title": "75697d1991b60cda349ae3ee067aa2b444c51ae80d7ff7e69e327dab53d15b82",
+    "summary": "d1fab576ca67416ac02bca83e171db2d1e88f252b4b5a8569ee5bb78457846ed",
+    "creator": "41bffd8b7e78d57b0bebe39065cdb34fdd0220fcfa8cd21af5f0815aa19a647e"
+  },
+  "social-post:wangyuchen-1h-ai-clone-game-bili": {
+    "title": "2232b1bcaa43ef14ab0cbbbfd4b764aecb444a04f3dff111ae575cf3f1cc9ee9",
+    "summary": "987827c7454e78b4a640ad6a8a4c507a0cd5cbd2a1f563405968fe169307c2c2",
+    "creator": "ed6a33c69d107b0931168d2d9e4a6c3b70cef8d25c2bbbc1068154cb5ac37b0d"
+  },
+  "social-post:gamedev-gpt51-vs-gemini3-pvz-bili": {
+    "title": "349c7442eff39c670e3e8f16efa7fb03d6f736031d5e8d245e43f668bebe78d4",
+    "summary": "8476f30fdcc2e3b7b4c417489d62d698d0e35debfa9dce239a8ceb395c097f1d",
+    "creator": "48b8dd6eb2d7d2e2eda398318bff3a8d247e83eba7681ed88669c27c2e16170a"
+  },
+  "social-post:yezi-mirage-realtime-ai-gta-bili": {
+    "title": "e6cd20cfe798bd8ce2348d4b22d3ed5d146ea769f044226690c99fedfa1fb4e4",
+    "summary": "69fcc0621680d313fc6c077cfae560a5cdac9879f847b4b02ea257d567bf0369",
+    "creator": "afc6e2c5917802351ceb2719da8534dad954ffb414c32888912262b423166d6d"
+  },
+  "social-post:aitechreview-world-engine-3d-bili": {
+    "title": "eefcced97e71e8c7ae5674c943ae59d68ee6cdadc602f051b171a1cca77c8cc7",
+    "summary": "da7a6b868afc5d88388aa2747518276c002f280ec2757e19255c4a9956df724b",
+    "creator": "8551a1c3a4ff815b76b358437617994b2ca4cc7555ad2815ced1d735de7d8052"
+  },
+  "social-post:fange-deepseek-fighting-game-bili": {
+    "title": "bed576787a2a69f8050da92d9db0b54878080e3420f02c77c4e18c12ef8afc13",
+    "summary": "99373e0fa3fe1ec039925ed77638f52307723a2ae367c11f85351a3fbb09c0f4",
+    "creator": "6fb5c9e9165efb5a5d551c65e4d45842631aead39919c08b802ba4ad2ba17c8e"
+  },
+  "social-post:fange-deepseek-racing-game-bili": {
+    "title": "283420c1803d0403a5c60f7937bc195d953b1f80e5bda548d3c04818df235a71",
+    "summary": "ff0da7a43d60136045bcd696c8899a250a2177b99f2146e50726bd8efc9c4198",
+    "creator": "6fb5c9e9165efb5a5d551c65e4d45842631aead39919c08b802ba4ad2ba17c8e"
+  },
+  "social-post:caoxiaocao-deepseek-roguelike-shmup-bili": {
+    "title": "1dfc2fc4b17baa76f4f5a6a37929c2d1ac59634547c9ab12f8208623ed4f0b8f",
+    "summary": "fdcd3ab343676c0ee6809ab0475ff107a90a1a8ec9dd27c1f36a6b4f3afba9f8",
+    "creator": "1c4a9baad2c00fb05769ae7a21679371896f65b95b9f7319b7c451638aa66de0"
+  },
+  "social-post:claudegamedev-cat-demo-before-after-reddit": {
+    "title": "a8d46ee2201ab32c04aa269fb19bcbc3ab1590673c2be7a5080727447b0bbb86",
+    "summary": "74ecbd9acba54a6dc01af292b45a4560df147c2913bec8485a23cc6b41012822",
+    "creator": "d384c45035e449fc96965f9077814318e876847365234768938b2fd44d55e86c"
+  },
+  "social-post:vibecoding-unity-blender-mcp-6days-reddit": {
+    "title": "9a3c63e2a6983e0c2d70c88d3a174e1211a6f5af170c268e6e10cae367149c1e",
+    "summary": "577b7ce572c12ad2eb6f663688f8c61dbaf374db144105e7dc31a523db4ffd16",
+    "creator": "7893e2650611994a54e2f46f358d9d5bd77bdf66a1f37d348a7f1658122fa7b7"
+  },
+  "social-post:claudegamedev-14mo-godot-roguelite-reddit": {
+    "title": "82b30912ef7d1aa7711c7fc6c595c2f86c11820f2ac117f4982745450a04be13",
+    "summary": "647a50718cc8a04ca3884ae0042cdded69fea66b098cf9042560772fe8bca2e2",
+    "creator": "d2de04db000fd91550ce0120335362cbb49fbc6ef57051511c884f2f391cf797"
+  },
+  "social-post:aigamedev-godot-beatemup-rpg-demo-reddit": {
+    "title": "0b29ab4080a16ccfee1ebbc4a5cc155bf905e24512a4d3cb72c03512627771a4",
+    "summary": "478549501553eb762994ad4b56b82906b8fc50da64d7842e9033d72bfa0b6c8d",
+    "creator": "56f41ae21986af5bc09b4f82117393ab47f8fd697d711ac78a2856ba948ff82f"
+  },
+  "social-post:claudegamedev-godot-1100-tests-reddit": {
+    "title": "bb4c0a6cd0ab4ef4868ccfa431aa8fbc5976d31ec631102da00dd1ce0d86c846",
+    "summary": "ce396f15c16a3ec9b33dcd1af5b2b49975eca76629f4456fb7f986803c4a2daf",
+    "creator": "7eb45d09cb04d7a4a2a071694eebc5f31af4876fed72e5adaf806196b7b2d5e5"
+  },
+  "social-post:claudegamedev-unity-2d-roguelike-reddit": {
+    "title": "900f5ee173c4b0e550ffd4cad58944142871a33771c987161d50991f2702befd",
+    "summary": "de88cee49989bf38dc719f513154defb65a7f20a402e2f44569d07a4cc1f5a8f",
+    "creator": "ab2721ddad6b72863bf8c6ca78381c2540e3799f48f81340f126ef481dfc9670"
+  },
+  "social-post:mcp-pixel-native-spritesheet-reddit": {
+    "title": "10b99b76c7b64b7448b3b5bfdd0678e256bbb80bc80b7760498217e1091449b9",
+    "summary": "eda2e607fac7c155fed599cab02d4943df9e649d30348ea6e35f84cf81162595",
+    "creator": "a01262ba3e5a30b3fad5dc571f1eb66a0b018960f7ddabbbe8a558313466166e"
+  },
+  "social-post:claudecode-4900-commits-unity-reddit": {
+    "title": "3924e4e88ad0d28622a2604a76cd1718d561ca0f0f83801d89cb0f9e67aa09de",
+    "summary": "32cf0e8fe1c844a910d148f4b62dabad8075dea982081d7da3b4ab8bbcddc25a",
+    "creator": "a3fa791c52ff876eb9ff18485d061633b83c93d40ee695f7b18b2a77535bc127"
+  },
+  "social-post:claudeai-12-webgpu-worlds-reddit": {
+    "title": "3e140a7db328865bba271396d2810e5d11560dd68487d51092329049103a770c",
+    "summary": "c9b794a451d74b4083c57bbb2acea6cf31bf96b9375995c4f2c4e80efd09368d",
+    "creator": "827106872bfcdff5fe50cb0d73671a6f37ce1e5e6f6f14f39ebe44e8ab381071"
+  },
+  "social-post:aigamedev-claude-threejs-rally-reddit": {
+    "title": "87307ee20f1f40861f25f3cf157e2079d22c6dc1620263619cf69e82af96e5ac",
+    "summary": "7088b8d9fca2e8bbe2ecfa2342efe0012e4c0fbb3898bc12d6991d2afb0d5135",
+    "creator": "dd9167025ddc80399eedc76aa75d161c46988ee783c4b46d5d50f08878950d99"
+  },
+  "social-post:aigamedev-itch-remaster-claude-suno-reddit": {
+    "title": "b330449bf6626000f2024ce6b4bb0c4182352a4363b972227f62e89dc46eb0d9",
+    "summary": "615c020cf94af8dccce052b7301a9bb25db295d17cfefaf4905d5f104fb363c5",
+    "creator": "1e0c72046b49001b2a87d029909c6178c9d5333e95bbc64d481a324c71c71d00"
+  },
+  "social-post:claudegamedev-liveloop-threejs-playtest-reddit": {
+    "title": "a3cbcd0cbab373e3d30a7f3d5ef4e7543ff89563a3175e3ee8f3c9403871f502",
+    "summary": "26c52e0639b12c5fac3ff7a5997087c3da849dbc436b813dd3176ecf35436035",
+    "creator": "e009d0cd7cd4f69ada8e63989fb23c9f3dfaedec58c6135c6bd2923800f1ed4a"
+  },
+  "social-post:accelerate-worldlabs-atlas-reddit": {
+    "title": "8dbea158e73f1a6b6076547e552c5e5616e8ebaae80734b0dff1358d93d3b87f",
+    "summary": "3e1d2541d2d4076d213f128443d2d50985ebd3850ee1ac0da1fb166f00686ffa",
+    "creator": "8310f9d2770d323b834d092820419ce38d86eebe9993bf05fbf25cee52093d7e"
+  },
+  "social-post:aigamedev-gamejam-2nd-claude-code-reddit": {
+    "title": "fb18cb50871df77d8934a4dcf564d29ccec4fdcc0e531eee1097081bff594c71",
+    "summary": "373b6cdbda75b6ed9058975cabcaf33845046c4f957f99b281f44a9f72d22195",
+    "creator": "42bb35c8730e2abba0857c730e23c37788a30440e930365fa31ca9e8baba0fbf"
+  },
+  "social-post:vibecoding-veteran-first-ai-game-reddit": {
+    "title": "84799a64478f15702600d0c299b8dfb2568869d6ebeee6e1c762e5aab49e7bac",
+    "summary": "19ae6dc2424ad2ed77f053034fc29a45a33b92f59500ccb8d9f3cd05266024bb",
+    "creator": "49d8e6b8219d023dc278e08fe55efaa325d9027d63542940affc5684b517fc64"
+  },
+  "social-post:godot-ai-playtest-mcp-server-reddit": {
+    "title": "f084301961ff9f2327c519c2917246318280c92ea899efefbef779f03a6009b0",
+    "summary": "754e950037c717f95de8d3dcd6aace36a78a672b79422f46001adf4703f1d898",
+    "creator": "8030f66bdd61ae9714eb64b16b17100ddf7f88f0ed4b113b830dfaa3a7d2ce18"
+  },
+  "social-post:stablediffusion-decart-oasis-launch-reddit": {
+    "title": "e20cae2e9c87dd5534d06363acfebbbde47e78e99ca10bae89c78829e165c5f2",
+    "summary": "ed849efc13d2c1260f4ed9c6dc9e331b7d241ea505b43b4844190b92af79ca39",
+    "creator": "fbada6bd20c9cb428826939405f4d0e08e8aea0c1e437ee9cc16cbb15c31ea79"
   },
   "example:shift-phase-walker": {
     "title": "3c21b91af96e364fdd7cb0f7adfbc959d83fed56ff7675112d7377275f41907b",

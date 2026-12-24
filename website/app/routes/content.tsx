@@ -8,7 +8,11 @@ import { Link, useSiteI18n } from "../lib/i18n";
 import { gamePlatforms } from "../../content/game-platforms";
 import { PlatformFacts } from "../components/platform-facts";
 import { useHydrated } from "../lib/client-query";
-import { contentFor, sources } from "../../content/registry.server";
+import {
+  content as englishContent,
+  contentFor,
+  sources,
+} from "../../content/registry.server";
 import type { ContentEntry } from "../../content/models";
 import { researchRecordVisible } from "../../content/research-visibility";
 import { isCatalogResource } from "../../src/types";
@@ -188,8 +192,14 @@ export function loader({ params, request }: LoaderFunctionArgs) {
       ? content.get("resource", entry.data.catalogResourceId)
       : undefined;
 
+  const canonicalEntry =
+    entry.kind === "example" || entry.kind === "foundation"
+      ? englishContent.get(entry.kind, entry.id)
+      : undefined;
+
   return {
     entry,
+    englishSteps: canonicalEntry?.data.steps ?? [],
     agentResourceTitle: agentResource?.title,
     identity:
       entry.kind === "resource"
@@ -268,6 +278,7 @@ export default function ContentPage() {
         <meta name="description" content={entry.description} />
         <GameDocument
           entry={entry}
+          englishSteps={data.englishSteps}
           linkedResources={linkedResources}
           attributionTargets={data.attributionTargets}
           relatedGames={relatedGames}

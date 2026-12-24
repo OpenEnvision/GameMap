@@ -104,6 +104,7 @@ export function assembleSources(
     learningPaths: [],
     foundationPaths: [],
     communityCollections: [],
+    socialPosts: [],
     agentGameResources: [],
     gameCaseAgents: {},
     agentLabels: configuration.agentLabels,
@@ -223,6 +224,9 @@ export function assembleSources(
         sources.communityCollections.push(
           data as ContentSources["communityCollections"][number],
         );
+        break;
+      case "social-post":
+        sources.socialPosts.push(data as ContentSources["socialPosts"][number]);
         break;
       case "step": {
         const { track, ...node } = data as ContentEntry<"step">["data"];

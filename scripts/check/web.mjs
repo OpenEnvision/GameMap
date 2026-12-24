@@ -428,6 +428,52 @@ async function assertGameGallery(tree, path) {
   }
 }
 
+function assertSocialShowcase(tree, path) {
+  const platformButtons = tree.filter(
+    (node) =>
+      node.tagName === "button" &&
+      hasClass(node, "social-platform-pill") &&
+      attribute(node, "aria-controls") === "social-showcase-results",
+  );
+  assert.deepEqual(
+    platformButtons.map((node) => attribute(node, "data-platform")),
+    ["all", "x", "youtube", "bilibili", "reddit"],
+    `${path}: expose all four social platform filters`,
+  );
+  const results = tree.find(
+    (node) => attribute(node, "id") === "social-showcase-results",
+  );
+  assert.ok(results, `${path}: missing social showcase results`);
+  const cards = elements(results).filter(
+    (node) => node.tagName === "article" && hasClass(node, "social-card"),
+  );
+  const standaloneKeys = cards
+    .map((card) => attribute(card, "data-content-key"))
+    .filter((key) => key?.startsWith("social-post:"))
+    .sort();
+  assert.deepEqual(
+    standaloneKeys,
+    registry
+      .all("social-post")
+      .map((entry) => entry.key)
+      .sort(),
+    `${path}: render every standalone social-post record once`,
+  );
+  assert.ok(
+    cards.length > standaloneKeys.length,
+    `${path}: include existing games with verified social launch posts`,
+  );
+  const platformsPresent = new Set(
+    cards.map((card) => attribute(card, "data-platform")),
+  );
+  for (const platform of ["x", "youtube", "bilibili", "reddit"]) {
+    assert.ok(
+      platformsPresent.has(platform),
+      `${path}: expected showcase cards for platform ${platform}`,
+    );
+  }
+}
+
 function assertHomeAbout(tree, path) {
   const locale = path.startsWith("zh/") ? "zh" : "en";
   const [section] = tree.filter((node) => attribute(node, "id") === "about");
@@ -442,7 +488,17 @@ function assertHomeAbout(tree, path) {
   const links = elements(nav).filter((node) => hasClass(node, "nav-direct"));
   assert.equal(textContent(links[1]).trim(), translate(locale, "About"));
   assert.equal(attribute(links[1], "href"), site.base + path + "#about");
-  assert.equal(attribute(links[2], "data-pillar"), "games");
+  const gamesPillar = elements(nav).find(
+    (node) => attribute(node, "data-pillar") === "games",
+  );
+  assert.ok(gamesPillar, `${path}: games navigation pillar`);
+  assert.deepEqual(
+    elements(gamesPillar)
+      .filter((node) => node.tagName === "a")
+      .map((node) => attribute(node, "href")),
+    [`${site.base}${path}examples/`, `${site.base}${path}posts/`],
+    `${path}: games pillar links to Game examples and Social showcase`,
+  );
   assert.deepEqual(
     elements(nav)
       .map((node) => attribute(node, "data-pillar"))
@@ -696,6 +752,8 @@ for (const path of site.pages) {
   }
   if (path === "examples/" || path === "zh/examples/")
     await assertGameGallery(tree, path);
+  if (path === "posts/" || path === "zh/posts/")
+    assertSocialShowcase(tree, path);
   if (path === "agents/" || path === "zh/agents/")
     assertAgentToolkit(tree, path);
   for (const node of tree) {

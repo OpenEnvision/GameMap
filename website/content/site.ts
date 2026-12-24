@@ -46,6 +46,12 @@ export const pages = {
     title: "Game examples",
     nav: "primary",
   },
+  posts: {
+    path: "/posts/",
+    module: "routes/posts.tsx",
+    title: "Social showcase",
+    nav: "primary",
+  },
   papers: {
     path: "/papers/",
     module: "routes/papers.tsx",
@@ -195,6 +201,7 @@ export const url = {
     `/paths/${encodeURIComponent(track)}/#${encodeURIComponent(id)}`,
   collection: (id: string) =>
     `${pages.examples.path}#collection-${encodeURIComponent(id)}`,
+  socialPost: (id: string) => `${pages.posts.path}#${encodeURIComponent(id)}`,
   research: (repository: string) =>
     `${pages.research.path}${repository.split("/").map(encodeURIComponent).join("/")}/`,
 };

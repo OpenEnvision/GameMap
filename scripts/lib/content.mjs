@@ -25,7 +25,7 @@ export async function loadContentRuntime(base = "/", contracts) {
     .join(",");
   const result = await build({
     stdin: {
-      contents: `${imports.join("\n")}\nexport const sourceModules = {${moduleMap}}; export * from './website/content/registry-core'; export * from './website/content/site'; export * from './website/content/models'; export * from './website/content/contracts'; export { default as runtimeTaxonomy } from './website/content/taxonomy.json'; export * from './website/content/assembly'; export * from './website/content/matching'; export * from './website/content/locale'; export * from './website/content/localization.server'; export * from './website/content/resource-search'; export { blockText, searchableBlocks, searchFields, searchableText } from './website/content/search'; ${contracts ? "export { sources } from './website/content/git-sources.server';" : ""}`,
+      contents: `${imports.join("\n")}\nexport const sourceModules = {${moduleMap}}; export * from './website/content/registry-core'; export * from './website/content/site'; export * from './website/content/models'; export * from './website/content/contracts'; export { default as runtimeTaxonomy } from './website/content/taxonomy.json'; export * from './website/content/assembly'; export * from './website/content/matching'; export * from './website/content/locale'; export * from './website/content/localization.server'; export * from './website/content/resource-search'; export * from './website/content/social-showcase'; export { blockText, searchableBlocks, searchFields, searchableText } from './website/content/search'; ${contracts ? "export { sources } from './website/content/git-sources.server';" : ""}`,
       resolveDir: root,
       loader: "ts",
     },

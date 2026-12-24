@@ -21,6 +21,14 @@ const emblems = {
       <path fill="#6854ce" d="M9 7h2v2H9z" />
     </>
   ),
+  posts: (
+    <>
+      <path d="M1 2h14v1h1v9h-1v1H6v1H5v1H3v-2H1v-1H0V3h1z" />
+      <path fill="#ff7658" d="M1 3h14v9H5v1H4v-1H1z" />
+      <path fill="#fff3ee" d="M2 4h12v7H5v1H4v-1H2z" />
+      <path fill="#191a2b" d="M6 5h1v5H6zM7 6h1v3H7zM8 7h2v1H8z" />
+    </>
+  ),
   resources: (
     <>
       <path d="M2 2h12v1h1v1h1v10H0V4h1V3h1z" />
@@ -110,6 +118,7 @@ export function IndexTitle({
 const directoryArt: Record<Chapter, string> = {
   resources: "workshop",
   games: "sunset-valley",
+  posts: "sunset-valley",
   agents: "machines",
   papers: "observatory",
   research: "archive",
