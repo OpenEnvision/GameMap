@@ -10,7 +10,7 @@ export type SearchScope = (typeof searchScopes)[number][0];
 
 const kindsByScope: Record<Exclude<SearchScope, "all">, readonly string[]> = {
   tools: ["resource", "agent", "testing", "testing-pack", "demo"],
-  games: ["example", "foundation", "threejs-game", "collection"],
+  games: ["example", "foundation", "threejs-game", "collection", "social-post"],
   papers: ["paper"],
   repositories: ["repository-research"],
 };

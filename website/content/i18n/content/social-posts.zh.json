@@ -1,0 +1,61 @@
+{
+  "social-post:levelsio-fly-pieter-x": {
+    "title": "Pieter.com 飞行模拟器 — Cursor + Three.js 首发推文",
+    "summary": "Pieter Levels 在 X 上直播记录了用 Cursor 对话迭代、纯原生 HTML/JS 与 Three.js 做出浏览器 3D 飞行模拟器的过程，掀起了网页 AI 编程做游戏的热潮。"
+  },
+  "social-post:felixrieseberg-saltline-x": {
+    "title": "Saltline — 8 小时单次生成 3D 网页游戏演示帖",
+    "summary": "Felix Rieseberg 分享了 Saltline 的实机片段与 token/费用账单：无人工介入连续运行 8 小时，从零生成模型、贴图与音效的 3D 网页游戏。"
+  },
+  "social-post:louis-desimone-claude-unity-3d-yt": {
+    "title": "用 Claude Code + Unity 从空工程做出并发布 3D 射击游戏",
+    "summary": "完整实录演示如何通过语音提示与 Claude Code，把空白 Unity 项目一步步迭代为可发布的 3D 双摇杆射击游戏。"
+  },
+  "social-post:hustlai-cursor-claude-roguelike-yt": {
+    "title": "Cursor + Claude Code 制作 3D 肉鸽游戏：哪些工作仍需人工把关",
+    "summary": "拆解 Cursor 与 Claude Code 在 3D Roguelike 原型中的协作分工，并总结美术方向、实机试玩和系统边界仍离不开开发者主导。"
+  },
+  "social-post:deep-vector-claude-threejs-rapier-yt": {
+    "title": "Claude Code 实战：Three.js + Rapier 物理引擎 3D 网页游戏",
+    "summary": "演示使用 Claude Code 搭建结合 Three.js 渲染、Rapier 刚体物理与自定义程序化着色器的 3D 浏览器游戏。"
+  },
+  "social-post:fal-claude-code-3d-1hr-yt": {
+    "title": "Claude Code + fal MCP：1 小时做出你的第一款 3D 游戏",
+    "summary": "fal 官方实战演示，将 Claude Code 与 fal MCP 结合生成 3D 资产，并在一小时内组装出可运行的 3D 游戏原型。"
+  },
+  "social-post:outright-codex-macos-3d-game-yt": {
+    "title": "用 Codex macOS 应用消耗 700 万 Token 打造 3D 游戏",
+    "summary": "长流程实录展示通过 Codex macOS 应用从零构建与调试浏览器 3D 游戏的提示词节奏与多轮迭代过程。"
+  },
+  "social-post:akinyemi-cursor-codex-space-game-yt": {
+    "title": "Cursor + Codex 协作开发 3D 太空飞行游戏实录",
+    "summary": "创作者演示结合 Cursor 与 Codex CLI 实现飞船操控、行星探索与太空战斗系统的 3D 网页游戏。"
+  },
+  "social-post:youngzi-15h-ai-game-demo-bili": {
+    "title": "15 小时用 AI 做一个游戏 Demo（打工模拟器实录）",
+    "summary": "B 站 UP 主阳子YoungZi 实录 15 小时内综合使用 Claude Opus 5.5、GPT、Kimi、DeepSeek 做出可玩游戏 Demo 的全过程与真实花费复盘。",
+    "creator": "阳子YoungZi"
+  },
+  "social-post:tommeow-ai-full-game-workflow-bili": {
+    "title": "用 AI 做游戏，搞定游戏开发全流程",
+    "summary": "B 站 UP 主汤姆喵喵AI 演示单人借助 AI 打通策划、美术资产到游戏原型落地的全流程实战。",
+    "creator": "汤姆喵喵AI"
+  },
+  "social-post:fishc-claude4-7h-3d-game-bili": {
+    "title": "Claude 4 连续编程 7 小时与 3D 游戏实战演示",
+    "summary": "B 站 UP 主鱼C-小甲鱼实测与盘点 Claude 4 长时自主编程表现及社区早期 3D 网页游戏演示案例。",
+    "creator": "鱼C-小甲鱼"
+  },
+  "social-post:aigamedev-worldkeeper-claude-reddit": {
+    "title": "Worldkeeper — 用 Claude Code 制作的 20 分钟 3D 浏览器游戏",
+    "summary": "r/aigamedev 创作者分享使用 Claude Code、Three.js 与 Blender 程序化脚本完成 3D 模拟游戏的过程，并总结人工试玩纠错的真实经验。"
+  },
+  "social-post:aigamedev-claude-tank-game-reddit": {
+    "title": "Claude Code 开发的多人 Three.js 3D 坦克对战演示",
+    "summary": "r/aigamedev 演示帖，展示由 Claude Code 多轮迭代完成的浏览器多人坦克游戏，包含程序化载具、物理模拟与模块命中判定。"
+  },
+  "social-post:aigamedev-claude-threejs-rapier-reddit": {
+    "title": "Claude + Three.js + Rapier 实时破坏物理沙盒演示",
+    "summary": "r/aigamedev 热门片段，展示通过提示词迭代完成的实时建筑破坏物理沙盒，引发社区对 AI 驱动物理原型开发的讨论。"
+  }
+}

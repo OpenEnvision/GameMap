@@ -13,6 +13,10 @@ import {
   testingUses,
   testingTerms,
 } from "../src/data/testingTypes";
+import {
+  socialPlatforms,
+  socialMediaFormats,
+} from "../src/data/socialPostTypes";
 
 const keys = <T extends Record<string, unknown>>(value: T) =>
   Object.keys(value) as [keyof T & string, ...(keyof T & string)[]];
@@ -233,6 +237,23 @@ const collectionV1 = z.strictObject({
   title: text,
   url,
   description: text,
+});
+const socialPostV1 = z.strictObject({
+  id: identifier,
+  title: text,
+  summary: text,
+  platform: z.enum(keys(socialPlatforms)),
+  postUrl: url,
+  creator: text,
+  creatorUrl: url.optional(),
+  engine: text,
+  track: dimension,
+  tools: unique(text).min(1),
+  mediaFormat: z.enum(keys(socialMediaFormats)),
+  publishedAt: date,
+  reviewed: date,
+  relatedExampleId: identifier.optional(),
+  resourceIds: unique(identifier).optional(),
 });
 const documentV1 = z.strictObject({
   slug: text.regex(/^[A-Za-z0-9_-]+(?:\/[A-Za-z0-9_-]+)*$/),
@@ -503,6 +524,7 @@ export const payloadSchemas = {
   step: stepV2,
   demo: demoV2,
   collection: collectionV1,
+  "social-post": socialPostV1,
   document: documentV1,
 };
 export type PayloadModels = {
@@ -688,6 +710,7 @@ const attachmentSchemasV1 = {
     }),
   }),
   collection: noAttachments,
+  "social-post": noAttachments,
   document: noAttachments,
 };
 const exampleAttachmentsV2 = attachmentSchemasV1.example.extend({
@@ -764,6 +787,7 @@ export const identityFields: Record<keyof PayloadModels, readonly string[]> = {
   step: ["track", "id"],
   demo: ["id"],
   collection: ["id"],
+  "social-post": ["id"],
   document: ["slug"],
 };
 export const textFields = {
@@ -780,6 +804,7 @@ export const textFields = {
   step: ["title", "description"],
   demo: ["title", "description"],
   collection: ["title", "description"],
+  "social-post": ["title", "summary"],
   document: ["title", "description"],
 } as const;
 
@@ -888,6 +913,13 @@ export const versionedContracts: Record<
       "gamemap.collection",
       collectionV1,
       attachmentSchemasV1.collection,
+    ),
+  },
+  "social-post": {
+    1: handler(
+      "gamemap.social-post",
+      socialPostV1,
+      attachmentSchemasV1["social-post"],
     ),
   },
   document: {

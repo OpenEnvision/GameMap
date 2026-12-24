@@ -25,6 +25,7 @@ import {
   testingUses,
   testingTerms,
 } from "../src/data/testingResources";
+import { socialPosts } from "../src/data/socialPosts";
 import { plans } from "../src/data/plans";
 import { showcaseByTrack } from "../src/data/showcase";
 import { recordings } from "../src/data/recordings";
@@ -51,6 +52,7 @@ export const sources = {
   communityCollections: [
     ...communityCollections,
   ] as ContentModels["collection"][],
+  socialPosts,
   agentGameResources,
   gameCaseAgents,
   agentLabels,

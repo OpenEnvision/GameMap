@@ -17,6 +17,7 @@ import papers from "./i18n/content/papers.zh.json";
 import research from "./i18n/content/research.zh.json";
 import approvedImportedCases from "./i18n/content/approved-imported-cases.zh.json";
 import enginePracticeGames from "./i18n/content/engine-practice-games.zh.json";
+import socialPostsZh from "./i18n/content/social-posts.zh.json";
 import fingerprints from "./i18n/content.zh.sources.json";
 import type {
   ContentEntry,
@@ -66,6 +67,7 @@ for (const group of [
   research,
   approvedImportedCases,
   enginePracticeGames,
+  socialPostsZh,
 ])
   for (const [key, fields] of Object.entries(group)) {
     if (chineseContent[key])
@@ -144,6 +146,10 @@ const structural = new Set([
   "demoType",
   "exampleId",
   "testingIds",
+  "platform",
+  "mediaFormat",
+  "relatedExampleId",
+  "publishedAt",
 ]);
 export function canTranslate(
   entry: Pick<ContentEntry, "blocks" | "data">,

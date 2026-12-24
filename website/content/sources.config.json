@@ -1099,5 +1099,27 @@
         "kind": "example"
       }
     }
+  },
+  "website/src/data/socialPostTypes.ts": {
+    "exports": {
+      "socialPlatforms": {
+        "shape": "metadata",
+        "kind": "social-post",
+        "reason": "Typed platform labels shared by social showcase filters and cards."
+      },
+      "socialMediaFormats": {
+        "shape": "metadata",
+        "kind": "social-post",
+        "reason": "Typed format labels for social showcase posts."
+      }
+    }
+  },
+  "website/src/data/socialPosts.ts": {
+    "exports": {
+      "socialPosts": {
+        "shape": "array",
+        "kind": "social-post"
+      }
+    }
   }
 }

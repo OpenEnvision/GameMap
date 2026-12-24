@@ -13869,5 +13869,64 @@
     "description": "62705e2d24a49ef963568e9a2a548cc821641c1fe95dc7205008fd2de439fee5",
     "aiUse": "fa87800e7d9af0e50e1f31904a2e59b4db5a10c38532181489c840febb3396f3",
     "steps": "133770bda866b05849c14a8207e61766872459aa1a016d3bf9ebb3a5f67b204f"
+  },
+  "social-post:levelsio-fly-pieter-x": {
+    "title": "18b8ff0d698ac03a813c36fae495c40e58b32ffa8c0d72fd7e75d3c76beaf528",
+    "summary": "08166a578938c1628e46fedd25b4a814c954b8f34cd791ee6d5934d732d7c5c1"
+  },
+  "social-post:felixrieseberg-saltline-x": {
+    "title": "d52640f9df32a849297d03e7e386d60d203a1c8ef0c2be30b6d04205783c5d0c",
+    "summary": "c0be70065bff0c39f94ea1f9f65008d0873c87ec45bb7c376c86b8e734282832"
+  },
+  "social-post:louis-desimone-claude-unity-3d-yt": {
+    "title": "71890872aef36630ebe978da12a643d873600420dbffbbdb02c301576cf0b63d",
+    "summary": "87d4d914651aa43915322fd6d4e317cdf602b18cb4a607185407e77efe428697"
+  },
+  "social-post:hustlai-cursor-claude-roguelike-yt": {
+    "title": "967c4029081efaa89eed45ca2559ebd21c2e4f97841c6603a808d68aadee23d6",
+    "summary": "a3969b7e4712e02de0d22d0f94d5f61f51734374e7a52e6b69436bbb6aed64b7"
+  },
+  "social-post:deep-vector-claude-threejs-rapier-yt": {
+    "title": "bcf14c5bc1d23dfb3eadf2ff50f494fd3b39b734d8e4025315413612a97cc23c",
+    "summary": "f11bf83d015a8d41f328de3b423dc785cfad51deca92d3820718421cc20bfb72"
+  },
+  "social-post:fal-claude-code-3d-1hr-yt": {
+    "title": "15f30b4226bfbf8550193a9fbfe21baba7d2f885f3527f4d2f18c16af093644e",
+    "summary": "0827aa5bb7c3d6fed23fe137d242c7001b259b048c8add0b6a848aefdee844a1"
+  },
+  "social-post:outright-codex-macos-3d-game-yt": {
+    "title": "5ffb9d4edec906c2dada6ed4483ce182f37ce62a25bb06d584c5c4d5ac6b08d3",
+    "summary": "6b5bbc87ab47b2122cc351a7c40e6eba8eb5fb760590b022deb171919e459aa6"
+  },
+  "social-post:akinyemi-cursor-codex-space-game-yt": {
+    "title": "1a114dd212e7676ca712e882bc252d8dc055b40503cba150a77a9e3e3139b07f",
+    "summary": "d2146c2baaf17407785d86f87e620d0d6a12448e6892cbbf6daf4f436073cd4a"
+  },
+  "social-post:youngzi-15h-ai-game-demo-bili": {
+    "title": "4b48f7b1e153f178a75bf32bb0dcdb3265e394063944f4cef9930809ddd7c934",
+    "summary": "38128db754ad40fd086c09b889ac225abe784ed3e8999104c8e5315d019ffd39",
+    "creator": "799b732f5ac2de0d3ab87aa2031426c84089cb9060adc791d78b5946085411d3"
+  },
+  "social-post:tommeow-ai-full-game-workflow-bili": {
+    "title": "774636e2b3c533c77951ef8c9d33fd82e836f4e6e42323796d03e62755571254",
+    "summary": "5acd6b18ae324cc998edfe568cdfcd80b8b096e9efa9562d929f0977a7bbf6e9",
+    "creator": "6f3afc6d9ffb98b69ad93d8d2c814844e048ec5f9bec86bb47468a7cc6409810"
+  },
+  "social-post:fishc-claude4-7h-3d-game-bili": {
+    "title": "f1a1964d2f914118d780ed4e28f238e2d6c258f3a3b91ecfa9a5056644e862c2",
+    "summary": "56c7018a3bb2b87ab784d7bb9c8cc6f4556c0e1b92ded679b8be2731ffe649f0",
+    "creator": "be1673c7aa193c22147201b7a7bd818922eab90e1d6b10260a5f8545f32e8e66"
+  },
+  "social-post:aigamedev-worldkeeper-claude-reddit": {
+    "title": "20be90b0e9f1def7923509c210485d5febff9f5acb636942a04fb83bb7b99397",
+    "summary": "c0cb826690633a9cfac52d2284707b80e4bdfa62e0669671ae41f0ce4f9be53d"
+  },
+  "social-post:aigamedev-claude-tank-game-reddit": {
+    "title": "27f6fa1142d6cb76736b3f7be0d00ea2077d018c82a2e6fc2ce3fa43209446f9",
+    "summary": "f942ef3f2b183b237073f6d9a8f8907e1478d1b434249a01a6afcbee111ada62"
+  },
+  "social-post:aigamedev-claude-threejs-rapier-reddit": {
+    "title": "6da7aa44810f1141aa4fde735249379e067d355321b7e10ae9c68f251ab81fe2",
+    "summary": "9c19cf1604551bc70b4788f0152afe587a7218efca7c55dfc4789e0aa29488b7"
   }
 }

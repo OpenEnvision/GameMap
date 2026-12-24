@@ -128,6 +128,14 @@ export const contentKinds = {
     schemaVersion: 1,
     validatorKey: "gamemap.collection",
   },
+  "social-post": {
+    label: "Social showcase",
+    plural: "Social showcase",
+    page: "posts",
+    owner: "git",
+    schemaVersion: 1,
+    validatorKey: "gamemap.social-post",
+  },
 } as const satisfies Record<ContentKind, ContentKindDefinition>;
 
 type TextBlock = {
