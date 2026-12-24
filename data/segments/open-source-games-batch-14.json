@@ -1,0 +1,1238 @@
+[
+  {
+    "id": "vvvvvv",
+    "name": "VVVVVV",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Iconic indie gravity-flipping puzzle platformer by Terry Cavanagh, open-sourced with its full C++/SDL codebase (8.1k GitHub stars, Custom-NC).",
+    "detail": "Quality signal: 8.1k GitHub stars; acclaimed indie classic playable across desktop and mobile. Verified license: Custom-NC (source-available LICENSE.md). Sources checked; full reproduction not performed.",
+    "url": "https://github.com/TerryCavanagh/VVVVVV",
+    "tags": [
+      "cpp",
+      "sdl",
+      "platformer",
+      "puzzle",
+      "indie",
+      "custom-nc",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/TerryCavanagh/VVVVVV"
+      }
+    }
+  },
+  {
+    "id": "godot-open-rpg",
+    "name": "Godot Open RPG",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Complete playable turn-based JRPG built in Godot by GDQuest featuring exploration, party combat, and inventory systems (3,116 GitHub stars, MIT).",
+    "detail": "Quality signal: 3,116 GitHub stars; well-structured full RPG implementation in Godot. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/gdquest-demos/godot-open-rpg",
+    "tags": [
+      "godot",
+      "gdscript",
+      "rpg",
+      "turn-based",
+      "jrpg",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/gdquest-demos/godot-open-rpg"
+      }
+    }
+  },
+  {
+    "id": "celeste64",
+    "name": "Celeste 64: Fragments of the Mountain",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Official 3D platformer celebrating Celeste's sixth anniversary by Extremely OK Games, released with full C# source (2.1k GitHub stars, MIT).",
+    "detail": "Quality signal: 2.1k GitHub stars; official standalone 3D platformer from the creators of Celeste. Verified license: MIT (Source folder). Sources checked; full reproduction not performed.",
+    "url": "https://github.com/EXOK/Celeste64",
+    "tags": [
+      "csharp",
+      "3d-platformer",
+      "indie",
+      "exok",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/EXOK/Celeste64"
+      }
+    }
+  },
+  {
+    "id": "javascript-racer",
+    "name": "Javascript Racer",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Classic OutRun-style pseudo-3D arcade racing game in HTML5 Canvas and JavaScript by Jake Gordon (1.2k GitHub stars, MIT).",
+    "detail": "Quality signal: 1.2k GitHub stars; widely acclaimed standalone pseudo-3D browser racer with smooth sprite scaling and hills. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/jakesgordon/javascript-racer",
+    "tags": [
+      "javascript",
+      "html5",
+      "canvas",
+      "racing",
+      "pseudo-3d",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/jakesgordon/javascript-racer"
+      }
+    }
+  },
+  {
+    "id": "particle-clicker",
+    "name": "Particle Clicker",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "CERN Webfest 2014 particle-physics incremental browser game teaching detector engineering and discoveries (692 GitHub stars, MIT).",
+    "detail": "Quality signal: 692 GitHub stars; CERN Webfest 2014 creation combining educational physics progression with addictive clicker loops. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/particle-clicker/particle-clicker",
+    "tags": [
+      "javascript",
+      "html5",
+      "incremental",
+      "physics",
+      "educational",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/particle-clicker/particle-clicker"
+      }
+    }
+  },
+  {
+    "id": "godot-2d-builder",
+    "name": "Godot 2D Builder",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Playable 2D factory automation and base-building simulation game built in Godot by GDQuest (579 GitHub stars, MIT).",
+    "detail": "Quality signal: 579 GitHub stars; polished standalone automation builder with power networks and item logistics. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/gdquest-demos/godot-2d-builder",
+    "tags": [
+      "godot",
+      "gdscript",
+      "automation",
+      "factory",
+      "simulation",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/gdquest-demos/godot-2d-builder"
+      }
+    }
+  },
+  {
+    "id": "html5-asteroids",
+    "name": "HTML5 Asteroids",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Pure-JavaScript Canvas arcade space shooter by Doug McInnes featuring crisp vector physics and responsive controls (355 GitHub stars, MIT).",
+    "detail": "Quality signal: 355 GitHub stars; classic lightweight standalone browser arcade game. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/dmcinnes/HTML5-Asteroids",
+    "tags": [
+      "javascript",
+      "html5",
+      "canvas",
+      "arcade",
+      "shooter",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/dmcinnes/HTML5-Asteroids"
+      }
+    }
+  },
+  {
+    "id": "aquaria",
+    "name": "Aquaria (Open Source Edition)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Community-enhanced open-source edition of the IGF Grand Prize-winning underwater exploration action-adventure Aquaria (333 GitHub stars, GPL-2.0).",
+    "detail": "Quality signal: 333 GitHub stars; open-source code release of the IGF Grand Prize winner Aquaria with modern SDL fixes. Verified license: GPL-2.0 (code). Sources checked; full reproduction not performed.",
+    "url": "https://github.com/AquariaOSE/Aquaria",
+    "tags": [
+      "cpp",
+      "sdl",
+      "action-adventure",
+      "metroidvania",
+      "underwater",
+      "gpl-2.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/AquariaOSE/Aquaria"
+      }
+    }
+  },
+  {
+    "id": "classic-pool-game",
+    "name": "Classic Pool Game",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "HTML5 Canvas 8-ball pool game supporting two-player local matches and AI opponents with realistic cue physics (292 GitHub stars, MIT).",
+    "detail": "Quality signal: 292 GitHub stars; complete browser billiards game with spin/collision physics. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/henshmi/Classic-Pool-Game",
+    "tags": [
+      "javascript",
+      "html5",
+      "canvas",
+      "sports",
+      "billiards",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/henshmi/Classic-Pool-Game"
+      }
+    }
+  },
+  {
+    "id": "valyriatear",
+    "name": "Valyria Tear",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Classic 2D open-source JRPG inspired by 16-bit SNES greats with tactical ATB combat, original story, and hand-drawn art (258 GitHub stars, GPL-2.0).",
+    "detail": "Quality signal: 258 GitHub stars; full-featured standalone open-source RPG. Verified license: GPL-2.0 (code) / CC-BY-SA-3.0 (assets). Sources checked; full reproduction not performed.",
+    "url": "https://github.com/ValyriaTear/ValyriaTear",
+    "tags": [
+      "cpp",
+      "lua",
+      "jrpg",
+      "rpg",
+      "pixel-art",
+      "gpl-2.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ValyriaTear/ValyriaTear"
+      }
+    }
+  },
+  {
+    "id": "the-house-game",
+    "name": "The House Game",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Browser-based point-and-click puzzle adventure built in HTML5/JavaScript with illustrated rooms and inventory puzzles (218 GitHub stars, MIT).",
+    "detail": "Quality signal: 218 GitHub stars; charming standalone web adventure game. Verified license: MIT (code) / CC-BY-3.0 (art). Sources checked; full reproduction not performed.",
+    "url": "https://github.com/arturkot/the-house-game",
+    "tags": [
+      "javascript",
+      "html5",
+      "point-and-click",
+      "adventure",
+      "puzzle",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/arturkot/the-house-game"
+      }
+    }
+  },
+  {
+    "id": "room-for-change",
+    "name": "Room for Change",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "GitHub Game Off 2013 entry written in Java featuring dungeon-room shifting puzzle-action mechanics (145 GitHub stars, Apache-2.0).",
+    "detail": "Quality signal: 145 GitHub stars; GitHub Game Off 2013 standalone game. Verified license: Apache-2.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/antionio/game-off-2013",
+    "tags": [
+      "java",
+      "game-off",
+      "puzzle",
+      "action",
+      "apache-2.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/antionio/game-off-2013"
+      }
+    }
+  },
+  {
+    "id": "freegish",
+    "name": "FreeGish",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Free open-source SDL2 version of the indie physics puzzle platformer Gish featuring squishy-body tar-ball mechanics (93 GitHub stars, GPL-2.0).",
+    "detail": "Quality signal: 93 GitHub stars; faithful open-source release of the acclaimed IGF-winning physics platformer Gish. Verified license: GPL-2.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/freegish/freegish",
+    "tags": [
+      "c",
+      "sdl2",
+      "physics",
+      "platformer",
+      "puzzle",
+      "gpl-2.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/freegish/freegish"
+      }
+    }
+  },
+  {
+    "id": "missile-game",
+    "name": "Missile Game",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Fast-paced 3D tunnel-flying reflex browser game rendered with SVG and JavaScript (86 GitHub stars, AGPL-3.0).",
+    "detail": "Quality signal: 86 GitHub stars; crisp standalone 3D web reflex game. Verified license: AGPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/bwhmather/missile-game",
+    "tags": [
+      "javascript",
+      "svg",
+      "3d",
+      "arcade",
+      "reflex",
+      "agpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/bwhmather/missile-game"
+      }
+    }
+  },
+  {
+    "id": "manaplus",
+    "name": "ManaPlus",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Advanced open-source 2D MMORPG game client supporting Evol Online, The Mana World, and related indie worlds (74 GitHub stars, GPL-2.0+).",
+    "detail": "Quality signal: 74 GitHub stars; mature cross-platform 2D MMORPG game software. Verified license: GPL-2.0+. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/ManaPlus/ManaPlus",
+    "tags": [
+      "cpp",
+      "sdl",
+      "mmorpg",
+      "rpg",
+      "multiplayer",
+      "gpl-2.0+",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ManaPlus/ManaPlus"
+      }
+    }
+  },
+  {
+    "id": "dead-valley",
+    "name": "Dead Valley",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "HTML5 top-down driving action sandbox with drifting physics, ramps, and desert terrain by Doug McInnes (67 GitHub stars, CC-BY-NC-4.0).",
+    "detail": "Quality signal: 67 GitHub stars; playful standalone browser driving game. Verified license: CC-BY-NC-4.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/dmcinnes/dead-valley",
+    "tags": [
+      "javascript",
+      "html5",
+      "driving",
+      "sandbox",
+      "top-down",
+      "cc-by-nc-4.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/dmcinnes/dead-valley"
+      }
+    }
+  },
+  {
+    "id": "sourceoftales",
+    "name": "Source of Tales",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "2D open-source fantasy RPG scripted in Lua with handcrafted pixel-art worlds and cooperative exploration (59 GitHub stars, GPL-3.0).",
+    "detail": "Quality signal: 59 GitHub stars; original community RPG project from The Mana World ecosystem. Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/tales/sourceoftales",
+    "tags": [
+      "lua",
+      "rpg",
+      "fantasy",
+      "pixel-art",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/tales/sourceoftales"
+      }
+    }
+  },
+  {
+    "id": "jskat",
+    "name": "JSkat",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Full-featured open-source implementation of the traditional German trick-taking card game Skat with AI opponents and online play (44 GitHub stars, GPL-3.0).",
+    "detail": "Quality signal: 44 GitHub stars; mature desktop card game implementation. Verified license: GPL-3.0 (GUI) / Apache-2.0 (base). Sources checked; full reproduction not performed.",
+    "url": "https://github.com/b0n541/jskat",
+    "tags": [
+      "java",
+      "card-game",
+      "skat",
+      "strategy",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/b0n541/jskat"
+      }
+    }
+  },
+  {
+    "id": "corebreach",
+    "name": "CoreBreach",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "3D futuristic anti-gravity racing game featuring high-speed tracks, weapons, and custom shaders (35 GitHub stars, GPL-2.0).",
+    "detail": "Quality signal: 35 GitHub stars; standalone anti-gravity arcade racer open-sourced by CoreCode. Verified license: GPL-2.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/core-code/CoreBreach",
+    "tags": [
+      "objective-c",
+      "c",
+      "3d",
+      "racing",
+      "anti-gravity",
+      "gpl-2.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/core-code/CoreBreach"
+      }
+    }
+  },
+  {
+    "id": "laserkombat",
+    "name": "LaserKombat",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Laser-and-mirror grid puzzle game where players route colored beams to complete tactical objectives (18 GitHub stars, GPL-3.0).",
+    "detail": "Quality signal: 18 GitHub stars; clean standalone logic puzzle game. Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/sharkwouter/laserkombat",
+    "tags": [
+      "cpp",
+      "puzzle",
+      "logic",
+      "grid",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/sharkwouter/laserkombat"
+      }
+    }
+  },
+  {
+    "id": "znax",
+    "name": "Znax",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Arcade rectangle-matching puzzle game in C++ focused on fast chain reactions and high-score play (6 GitHub stars, MIT).",
+    "detail": "Quality signal: 6 GitHub stars; complete retro arcade puzzle game. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/joyrider3774/Znax",
+    "tags": [
+      "cpp",
+      "arcade",
+      "puzzle",
+      "retro",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/joyrider3774/Znax"
+      }
+    }
+  },
+  {
+    "id": "starmines-tng",
+    "name": "StarMines: The Next Generation",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Scala-based space minefield arcade game blending directional thrust physics with hazard clearing (4 GitHub stars, GPL-3.0).",
+    "detail": "Quality signal: 4 GitHub stars; original standalone space arcade game written in Scala. Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/jkarjala/starmines-tng",
+    "tags": [
+      "scala",
+      "space",
+      "arcade",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/jkarjala/starmines-tng"
+      }
+    }
+  },
+  {
+    "id": "blackshades",
+    "name": "Black Shades",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "David Rosen's 2002 uDevGame psychic-bodyguard 3D shooter updated to SDL3, OpenAL Soft, and modern desktop/Steam Deck targets (4 GitHub stars, GPL-3.0).",
+    "detail": "Quality signal: 4 GitHub stars; modernized port of Wolfire's original 2002 uDevGame award entry with SDL3 support. Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/dlh/blackshades",
+    "tags": [
+      "cpp",
+      "sdl3",
+      "opengl",
+      "3d-shooter",
+      "udevgame",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/dlh/blackshades"
+      }
+    }
+  },
+  {
+    "id": "uncaved-gmtk",
+    "name": "Uncaved (GMTK Game Jam)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Standalone GMTK Game Jam entry built with clean MIT-licensed gameplay source code (0 GitHub stars, MIT).",
+    "detail": "Quality signal: GMTK Game Jam submission with verified open-source code. Verified license: MIT (code). Sources checked; full reproduction not performed.",
+    "url": "https://github.com/rbaltrusch/uncaved-gmtk",
+    "tags": [
+      "gmtk",
+      "game-jam",
+      "indie",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/rbaltrusch/uncaved-gmtk"
+      }
+    }
+  },
+  {
+    "id": "secretchronicles-tsc",
+    "name": "The Secret Chronicles of Dr. M.",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source 2D side-scrolling platformer with a built-in scripted level editor and rich community campaigns (stars unverified, GPL-3.0).",
+    "detail": "Quality signal: mature long-running 2D platformer with integrated editor and full campaign content. Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/Secretchronicles/TSC",
+    "tags": [
+      "cpp",
+      "ruby",
+      "platformer",
+      "level-editor",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Secretchronicles/TSC"
+      }
+    }
+  },
+  {
+    "id": "mewsterpiece",
+    "name": "Mewsterpiece",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Official js13kGames 2025 casual browser game built within the strict 13KB size constraint (stars unverified, MIT).",
+    "detail": "Quality signal: official js13kGames 2025 competition entry. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/js13kGames/mewsterpiece",
+    "tags": [
+      "javascript",
+      "js13k",
+      "casual",
+      "browser-game",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/js13kGames/mewsterpiece"
+      }
+    }
+  }
+]

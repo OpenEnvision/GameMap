@@ -13,7 +13,7 @@
 - `docs/reference/catalog.md`
 - `data/resources.json`
 - `website/src/data/resources.json`
-- `website/public/awesome-list.md`
+- `website/public/resources.json`
 
 修改数据后，在仓库根目录依次运行以下命令：
 
@@ -24,7 +24,7 @@ npm run build
 npm run check:build
 ```
 
-生成器会同步 Awesome List、网站数据与可下载目录。`npm run check` 无需构建网站，即可验证源数据、公共源媒体及生成的编辑文件。`npm run build` 会生成数据和可部署的 `dist/` 目录，其中包含预渲染的 Fumadocs 文章。`npm run check:build` 还会验证构建后的下载文件、部署媒体、渲染文档、静态搜索及内部链接；务必在构建后运行。这些检查不会安装、训练或游玩所列项目。目前未配置自动抓取或定期更新；条目通过人工阅读来源来维护。
+生成器会同步 Awesome List、网站数据与可下载目录。`npm run check` 无需构建网站，即可验证源数据、公共源媒体、生成的编辑文件、单元测试及代码格式。`npm run build` 会生成数据和可部署的 `dist/` 目录，其中包含预渲染的中英文目录路由。`npm run check:build` 还会验证构建后的下载文件、部署媒体、渲染覆盖率、静态搜索及内部链接；务必在构建后运行。这些检查不会安装、训练或游玩所列项目。目前未配置自动抓取或定期更新；条目通过人工阅读来源来维护。
 
 <a name="what-belongs-in-git"></a>
 
@@ -32,7 +32,7 @@ npm run check:build
 
 应用源代码 `website/app/`、目录和案例数据 `website/src/`、`package-lock.json`、`data/`、`docs/`，以及 `website/public/` 下的源资产与下载文件都应纳入版本控制。生成的编辑文件也应提交，以便审阅者检查目录和文档变更；CI 会检查其一致性。
 
-不要提交依赖、`dist/` 或 `website/dist/`、旧版根目录预览、`.build/`、`.react-router/`、`website/.content/` 中准备好的文档、复制的 `website/public/docs-assets/`、TypeScript/Vite/lint 缓存、覆盖率与浏览器测试报告、智能体轨迹、日志、临时文件、本地环境机密，或特定机器的编辑器及操作系统文件。构建产物会在 CI 中重新生成，且只有 `dist/` 会发布到 GitHub Pages。可共享的环境配置应放在 `.env.example`、`.env.sample` 或 `.env.template` 中，且不得包含机密。`.gitignore` 有意不隐藏源媒体、锁文件、共享的 VS Code 配置或环境模板。
+不要提交依赖、`dist/` 或 `website/dist/`、旧版根目录预览、`.build/`、`.react-router/`、`website/.content/` 中生成的路由清单、TypeScript/Vite/lint 缓存、覆盖率与浏览器测试报告、智能体轨迹、日志、临时文件、本地环境机密，或特定机器的编辑器及操作系统文件。构建产物会在 CI 中重新生成，且只有 `dist/` 会发布到 GitHub Pages。可共享的环境配置应放在 `.env.example`、`.env.sample` 或 `.env.template` 中，且不得包含机密。`.gitignore` 有意不隐藏源媒体、锁文件、共享的 VS Code 配置或环境模板。
 
 类 Cadle 的研究清单维护在 `data/segments/repository-research.json` 中。其完整来源候选成员及审阅状态会接受验证；生成的 `docs/cadle-repositories.md` 指向仓库研究目录，完整台账保存在公开 JSON 下载中。这些研究行不会自动成为资源卡片或精选可玩案例。
 

@@ -21,7 +21,10 @@ const platformIds = [
 ];
 type Directory = Map<string, { data: Resource }>;
 
-export function useComparison(directory: Directory) {
+export function useComparison(
+  directory: Directory,
+  knownIds?: ReadonlySet<string>,
+) {
   const [ids, setIds] = useState<string[]>([]);
   const [example, setExample] = useState<boolean | "platforms">(false);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -33,7 +36,7 @@ export function useComparison(directory: Directory) {
       if (Array.isArray(saved))
         setIds(
           [...new Set<string>(saved)]
-            .filter((id) => directory.has(id))
+            .filter((id) => (knownIds ? knownIds.has(id) : directory.has(id)))
             .slice(0, limit),
         );
     } catch {
@@ -62,6 +65,7 @@ export function useComparison(directory: Directory) {
   const selected = items(ids);
   const engines = items(engineIds);
   return {
+    selectedIds: ids,
     selected,
     toggle,
     full: ids.length === limit,

@@ -11,27 +11,27 @@ npm ci
 npm run dev
 ```
 
-`npm run dev` generates derived catalog files, prepares Markdown documents, watches source changes, and starts the local React Router development server.
+`npm run dev` generates derived catalog files, prepares the static route inventory, watches source changes, and starts the local React Router development server.
 
 Open the URL printed by React Router. The main routes are:
 
 - `/` — overview and featured game examples.
 - `/resources/` — searchable, filterable resources and browser-local collections.
 - `/examples/` — playable games with creator evidence and project source.
+- `/agents/` — coding agents, MCP bridges, and game-development skill toolkits.
 - `/testing/` — projects, environments, assets, and motion-data references.
-- `/docs/` — GameMap documentation, examples and project information.
 - `/papers/` — publications indexed by research topic.
 - `/research/` — repository records with source and review information.
 
 The application lives in `website/app/`. Structured catalog data lives in `data/segments/` and `website/src/data/`; public source assets remain in `website/public/`.
 
-## Documents and internal links
+## Archived guides and static route inventory
 
-Markdown under `docs/` (including `docs/reference/catalog.md`), plus `README.md` and `CONTRIBUTING.md`, is rendered at build time; the folder indexes `docs/README.md` and `docs/zh/README.md` are for repository readers only. Articles include navigation, a table of contents, highlighted code, heading links, and full-text search.
+Markdown guides under `docs/` (including `docs/reference/catalog.md` and `docs/zh/`) remain versioned in the repository and are checked by `npm run check:docs`, but the public website no longer renders `/docs/` pages.
 
-`scripts/build/prepare-docs.mjs` creates disposable copies in `website/.content/`. It derives titles, rewrites internal Markdown links to document routes, and stages local documentation images in the ignored `website/public/docs-assets/` directory. Original research text is not rewritten. `website/docs.config.json` controls navigation groups and short labels; ungrouped articles remain available under More notes.
+`scripts/build/prepare-content.mjs` writes the disposable route inventory in `website/.content/routes.json` from the typed catalog registry so React Router pre-renders every public English and Chinese page into `dist/`.
 
-The document source uses Fumadocs MDX's Vite integration in Markdown-only mode; catalog prose cannot execute MDX expressions or imports. Article bodies are lazy-loaded on client navigation, but every document also ships as complete HTML, so direct links and reading without JavaScript work. Full-text search loads a static index into the browser; there is no `/api/search` server in production.
+Every public catalog page ships as complete static HTML with lazy-loaded JSON indexes (`/resources/catalog.json`, `/examples/catalog.json`, `/papers/catalog.json`, `/research/catalog.json`) and browser-side search indexes (`search-quick-index.json`, `search-index.json`); there is no `/api/search` server in production.
 
 ## Build and validate
 
@@ -61,10 +61,13 @@ In that preview, open a changed article by URL, refresh it, switch languages, an
 
 ## Supabase Direct community mode
 
-GameMap supports optional zero-server community interactions (email/GitHub sign-in, ratings, comments, reports, screenshot submissions, and browser moderation) using Supabase Cloud directly from the static site.
+GameMap supports optional zero-server community interactions (email, Google, GitHub, and Hugging Face sign-in, ratings, comments, reports, screenshot submissions, and browser moderation) using Supabase Cloud directly from the static site.
 
-- The checked-in `supabase/direct-mode/enable-supabase-direct.sql` extends an existing Supabase schema. It requires migrations `0001` through `0031`, which are absent from this checkout. On an already migrated instance, `npm run community:direct-sql -- --with-games --out .build/setup.sql` generates the extension and a call to the existing game-sync function. For a fresh checkout without those migrations, use the default static build.
-- Set `VITE_GAMEMAP_COMMUNITY=1`, `VITE_GAMEMAP_COMMUNITY_MODE=supabase-direct`, `VITE_SUPABASE_URL`, and `VITE_SUPABASE_PUBLISHABLE_KEY` at build time, or configure `GAMEMAP_SUPABASE_URL` and `GAMEMAP_SUPABASE_PUBLISHABLE_KEY` as GitHub Actions repository variables.
+- Run `npm run community:direct-sql -- --admin-email you@example.com --with-games --out .build/setup.sql` to generate a single idempotent SQL script combining the standalone `supabase/direct-mode/schema.sql` base schema, `supabase/direct-mode/enable-supabase-direct.sql`, moderator setup, and catalog game sync. Pass `--upgrade-only` when upgrading an instance that already applied legacy migrations `0001` through `0031`.
+- Copy `.env.example` for local builds with `VITE_GAMEMAP_COMMUNITY=1`, `VITE_GAMEMAP_COMMUNITY_MODE=supabase-direct`, `VITE_SUPABASE_URL`, and `VITE_SUPABASE_PUBLISHABLE_KEY`, or configure `GAMEMAP_SUPABASE_URL` and `GAMEMAP_SUPABASE_PUBLISHABLE_KEY` as GitHub Actions repository variables. When those variables are unset, the Pages workflow deploys a clean static build.
+- **OAuth sign-in providers (Google, GitHub, Hugging Face):** In Supabase **Authentication → URL Configuration**, add `https://<your-host>/GameMap/account/` to **Redirect URLs** and register `https://<project-ref>.supabase.co/auth/v1/callback` in each OAuth app:
+  - **Google & GitHub:** Enable the built-in providers under **Authentication → Sign In / Providers**; GameMap detects them automatically from `/auth/v1/settings`.
+  - **Hugging Face:** Create a **Custom OIDC** provider in Supabase Auth with identifier `custom:huggingface`, Issuer URL `https://huggingface.co`, and scopes `openid profile email`. After applying `enable-supabase-direct.sql`, GameMap auto-detects `custom:huggingface` via `community_direct_oauth_providers()` (or set optional `GAMEMAP_SUPABASE_HUGGINGFACE_PROVIDER=custom:huggingface` in GitHub Actions variables).
 
 ## GitHub Pages setup
 
@@ -78,8 +81,8 @@ The URL serves this site only after Pages is enabled and deployment succeeds. Ne
 
 ## Deployment workflow
 
-- `.github/workflows/catalog.yml` validates generated content, runs `npm run check`, builds with the `/GameMap/` base, and runs `npm run check:build` on pull requests. It does not publish.
-- `.github/workflows/deploy-pages.yml` builds and validates on `main` with Supabase Direct community enabled, uploads only `dist/`, and publishes with official SHA-pinned Pages actions. Pages/OIDC write permissions are scoped to the deploy job.
+- `.github/workflows/catalog.yml` validates generated content, runs `npm run check` and the direct-mode SQL generator, builds with the `/GameMap/` base, and runs `npm run check:build` on pull requests. It does not publish.
+- `.github/workflows/deploy-pages.yml` validates and builds on `main` (enabling Supabase Direct community mode automatically when repository variables are set), uploads only `dist/`, and publishes with official SHA-pinned Pages actions. Pages/OIDC write permissions are scoped to the deploy job.
 - The publishing build sets `PAGES_BASE_PATH` from Pages metadata. React Router uses the same basename; build finalization flattens pre-rendered routes so the published directory is not nested under a second `GameMap/`.
 - All application and document routes are pre-rendered. Initial route discovery is embedded, so client navigation never depends on a server-side route-manifest API. Unknown paths receive a real 404 page.
 

@@ -1,5 +1,12 @@
-import { useRef, type CSSProperties } from "react";
 import {
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type CSSProperties,
+} from "react";
+import {
+  useHref,
   useLocation,
   useLoaderData,
   type LoaderFunctionArgs,
@@ -21,22 +28,18 @@ import {
 } from "lucide-react";
 import { Link, useNavigate, useSiteI18n, SourceLanguage } from "../lib/i18n";
 import {
-  content,
-  contentFor,
-  contentIn,
-  sources,
-} from "../../content/registry.server";
+  initialResourcePageFor,
+  type ResourceCatalogPayload,
+} from "../lib/resource-catalog.server";
 import { matchesSearch } from "../../content/matching";
 import {
   compareDirectoryTitles,
   parseDirectorySearchQuery,
 } from "../../content/directory-search";
-import { resourceSearchText } from "../../content/resource-search.server";
 import {
   compareResourceSearchResults,
   matchesResourceSearch,
 } from "../../content/resource-search";
-import { localeFromPath } from "../../content/locale";
 import {
   audioResourceUses,
   type AudioResourceUse,
@@ -56,7 +59,6 @@ import {
 import {
   catalogStages,
   catalogTracks,
-  isCatalogResource,
   listedResourceCategories as categories,
   listedResourceCollections as resourceCollections,
   type Category,
@@ -70,7 +72,7 @@ import {
   ComparisonPanel,
 } from "../components/resource-compare";
 import { ResourceDetail } from "../components/resource-detail";
-import { url } from "../../content/site";
+import { resourceCatalogRoute, url } from "../../content/site";
 import { useClientQuery } from "../lib/client-query";
 import { CatalogSearchInput } from "../components/catalog-search-input";
 import {
@@ -102,59 +104,114 @@ const agentGroupLabels = {
 };
 const resourcePageSize = 24;
 
+const catalogRequests = new Map<string, Promise<ResourceCatalogPayload>>();
+
+function fetchResourceCatalog(href: string) {
+  const cached = catalogRequests.get(href);
+  if (cached) return cached;
+  const request = fetch(href)
+    .then(async (response) => {
+      if (!response.ok) throw new Error("Resource index unavailable");
+      const catalog = (await response.json()) as ResourceCatalogPayload;
+      if (!Array.isArray(catalog.entries))
+        throw new Error("Invalid resource index");
+      return catalog;
+    })
+    .catch((error: unknown) => {
+      catalogRequests.delete(href);
+      throw error;
+    });
+  catalogRequests.set(href, request);
+  return request;
+}
+
 export function loader({ request }: LoaderFunctionArgs) {
-  const local = contentFor(request);
-  const chinese = contentIn("zh");
-  const entries = local
-    .all("resource")
-    .filter(({ data }) => isCatalogResource(data));
-  const searchText = resourceSearchText();
-  const locale = localeFromPath(
-    new URL(request.url).pathname,
-    import.meta.env.BASE_URL,
-  );
-  const collator = new Intl.Collator(locale === "zh" ? "zh-Hans" : "en", {
-    numeric: true,
-  });
-  const alphabet = Object.fromEntries(
-    [...entries]
-      .sort(
-        (a, b) =>
-          collator.compare(a.title, b.title) || a.id.localeCompare(b.id, "en"),
-      )
-      .map(({ id }, index) => [id, index]),
-  );
-  return {
-    entries,
-    alphabet,
-    demos: local.all("demo"),
-    identities: sources.identities,
-    resourceSearch: Object.fromEntries(
-      entries.map(({ id }) => [id, searchText[id]]),
-    ),
-    testingLinks: local.all("testing").map((entry) => ({
-      title: entry.title,
-      url: entry.url,
-      search: [
-        content.require("testing", entry.id).title,
-        chinese.require("testing", entry.id).title,
-        entry.id.replaceAll("-", " "),
-      ].join(" "),
-    })),
-  };
+  return initialResourcePageFor(request, resourcePageSize);
 }
 export default function Resources() {
-  const { t } = useSiteI18n(),
-    { entries, alphabet, demos, identities, resourceSearch, testingLinks } =
-      useLoaderData<typeof loader>();
-  const resources = entries.map((entry) => entry.data),
-    entryById = new Map(entries.map((entry) => [entry.id, entry]));
-  const comparison = useComparison(entryById);
+  const { t, href } = useSiteI18n(),
+    initial = useLoaderData<typeof loader>();
+  const dataUrl = useHref(href(resourceCatalogRoute.path));
+  const [download, setDownload] = useState<{
+    href: string;
+    data: ResourceCatalogPayload;
+  }>();
+  const [catalogRequested, setCatalogRequested] = useState(false);
+  const [catalogFailed, setCatalogFailed] = useState<string>();
+  const [catalogRetry, setCatalogRetry] = useState(0);
+  const fullCatalog = download?.href === dataUrl ? download.data : undefined;
+  const entries = fullCatalog?.entries ?? initial.entries;
+  const alphabet = fullCatalog?.alphabet ?? initial.alphabet;
+  const demos = fullCatalog?.demos ?? [];
+  const identities = fullCatalog?.identities ?? initial.identities;
+  const resourceSearch = fullCatalog?.resourceSearch ?? {};
+  const testingLinks = fullCatalog?.testingLinks ?? [];
+  const entryById = useMemo(
+    () => new Map(entries.map((entry) => [entry.id, entry])),
+    [entries],
+  );
+  const directoryKeyById = useMemo(
+    () => new Map(initial.directory.map((item) => [item.id, item.key])),
+    [initial.directory],
+  );
+  const knownIds = useMemo(
+    () => new Set(initial.directory.map((item) => item.id)),
+    [initial.directory],
+  );
+  const resources: Resource[] = useMemo(
+    () =>
+      fullCatalog
+        ? fullCatalog.entries.map((entry) => entry.data)
+        : initial.directory.map((item) => {
+            const loaded = entryById.get(item.id)?.data;
+            return (
+              loaded ?? {
+                ...item,
+                summary: "",
+                detail: "",
+                url: "",
+                verified: "",
+              }
+            );
+          }),
+    [fullCatalog, initial.directory, entryById],
+  );
+  const comparison = useComparison(entryById, knownIds);
   const [rawParams, , hydrated] = useClientQuery(),
     location = useLocation(),
     navigate = useNavigate();
   const urlParams = resourceQuery(rawParams);
   const savedOnly = urlParams.get("saved") === "1";
+  const hasActiveQuery = hydrated && urlParams.toString() !== "";
+  const hasHashDialog = hydrated && location.hash.startsWith("#resource/");
+  const needsFullCatalog =
+    hasActiveQuery ||
+    hasHashDialog ||
+    catalogRequested ||
+    comparison.selectedIds.some((id) => !entryById.has(id));
+  const catalogReady = !needsFullCatalog || Boolean(fullCatalog);
+  const catalogLoadFailed = !catalogReady && catalogFailed === dataUrl;
+  useEffect(() => {
+    if (!needsFullCatalog || fullCatalog) return;
+    let mounted = true;
+    void fetchResourceCatalog(dataUrl).then(
+      (data) => {
+        if (mounted) {
+          setDownload({ href: dataUrl, data });
+          setCatalogFailed(undefined);
+        }
+      },
+      () => {
+        if (mounted) setCatalogFailed(dataUrl);
+      },
+    );
+    return () => {
+      mounted = false;
+    };
+  }, [needsFullCatalog, fullCatalog, dataUrl, catalogRetry]);
+  const warmCatalog = () => {
+    if (!fullCatalog) setCatalogRequested(true);
+  };
   const params = savedOnly
     ? new URLSearchParams(
         [...urlParams.entries()]
@@ -312,9 +369,12 @@ export default function Resources() {
   } catch {
     /* Ignore malformed shared links. */
   }
-  const active = resources.find((resource) => resource.id === activeId);
-  const openResource = (id: string) =>
-    navigate(
+  const active = fullCatalog
+    ? fullCatalog.entries.find((entry) => entry.id === activeId)?.data
+    : undefined;
+  const openResource = (id: string) => {
+    warmCatalog();
+    return navigate(
       {
         pathname: location.pathname,
         search: location.search,
@@ -322,6 +382,7 @@ export default function Resources() {
       },
       { state: { resourceDialog: id }, preventScrollReset: true },
     );
+  };
   const closeResource = () => {
     if (location.state?.resourceDialog === activeId) {
       void navigate(-1);
@@ -579,9 +640,10 @@ export default function Resources() {
   const renderGrid = (items: Resource[], CardTitle: "h2" | "h3" | "h4") => (
     <div className="resource-grid">
       {items.map((resource) => {
-        const entry = entryById.get(resource.id)!,
-          identity = identities[resource.id as keyof typeof identities],
-          isSaved = saved.has(resource.id),
+        const entry = entryById.get(resource.id);
+        const identity = identities[resource.id as keyof typeof identities];
+        if (!entry || !identity) return null;
+        const isSaved = saved.has(resource.id),
           engine = engineMcpTargets[resource.id]?.name;
         const [primary] = resourceActions(resource);
         const interfaces = agentInterfaces.filter((item) =>
@@ -731,7 +793,7 @@ export default function Resources() {
         </div>
       </IndexHero>
       <div className="ix-wrap">
-        <div className="resource-search">
+        <div className="resource-search" onFocusCapture={warmCatalog}>
           <label className="ix-search">
             <Search size={18} aria-hidden="true" />
             <CatalogSearchInput
@@ -1198,7 +1260,27 @@ export default function Resources() {
               .join(" · ") || t("All resources")}
           </span>
         </div>
-        {filtered.length ? (
+        {!catalogReady ? (
+          <p className="inline-notice" role="status">
+            {catalogLoadFailed ? (
+              <>
+                {t("Resource index unavailable")}{" "}
+                <button
+                  type="button"
+                  className="button button-secondary"
+                  onClick={() => {
+                    setCatalogFailed(undefined);
+                    setCatalogRetry((value) => value + 1);
+                  }}
+                >
+                  {t("Try again")}
+                </button>
+              </>
+            ) : (
+              t("Loading resources…")
+            )}
+          </p>
+        ) : filtered.length ? (
           groupByGuide ? (
             engineSections.map(({ engine, label, formats }) => (
               <section
@@ -1311,7 +1393,7 @@ export default function Resources() {
                     .map((resource) => (
                       <li
                         key={resource.id}
-                        data-content-ref={entryById.get(resource.id)!.key}
+                        data-content-ref={directoryKeyById.get(resource.id)!}
                       >
                         <Link
                           to={url.resource(resource.id)}

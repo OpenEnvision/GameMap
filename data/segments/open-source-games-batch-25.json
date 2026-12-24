@@ -1,0 +1,330 @@
+[
+  {
+    "id": "bevy-jam-5-bullet-heaven",
+    "name": "Bevy Jam 5 Bullet Heaven",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Reverse bullet-hell game in Rust and Bevy where you survive escalating attack cycles on a cyclical planet with level-up upgrades.",
+    "detail": "Bevy Jam #5 submission (July 2024) by @robertdodd. Multi-licensed Apache-2.0, MIT, and CC0-1.0 verified via GitHub license badges.",
+    "url": "https://github.com/robertdodd/bevy_jam_5",
+    "links": [
+      {
+        "label": "Play / Entry page",
+        "url": "https://robertdodd.itch.io/bevy-jam-5-reverse-bullet-hell"
+      }
+    ],
+    "tags": [
+      "bevy",
+      "rust",
+      "bevy-jam-5",
+      "bullet-heaven",
+      "mit",
+      "apache-2",
+      "cc0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2024,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/robertdodd/bevy_jam_5"
+      }
+    }
+  },
+  {
+    "id": "ggj-2026-cynichill",
+    "name": "GGJ2026 (Cynichill)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Original Global Game Jam 2026 standalone game project released under the MIT License.",
+    "detail": "Global Game Jam 2026 entry by @Cynichill. Verified MIT License (Copyright 2026 Cynichill).",
+    "url": "https://github.com/Cynichill/GGJ2026",
+    "tags": [
+      "ggj-2026",
+      "global-game-jam",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Cynichill/GGJ2026"
+      }
+    }
+  },
+  {
+    "id": "gmtk-2025-elliotfontaine",
+    "name": "The Stopbuck (GMTK 2025)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Original game jam submission created for GMTK Game Jam 2025 ('Loop' theme).",
+    "detail": "GMTK Game Jam 2025 submission by @elliotfontaine. Code explicitly verified MIT License in README.",
+    "url": "https://github.com/elliotfontaine/gmtk-2025-submission",
+    "tags": [
+      "gmtk-2025",
+      "gamejam",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2025,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/elliotfontaine/gmtk-2025-submission"
+      }
+    }
+  },
+  {
+    "id": "ld57-hugo-enzo",
+    "name": "LD57-Game (HugoEnzo)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "MIT-licensed standalone game built for Ludum Dare 57.",
+    "detail": "Ludum Dare 57 submission by @HugoEnzo. Verified MIT License badge on GitHub.",
+    "url": "https://github.com/HugoEnzo/LD57-Game",
+    "tags": [
+      "ludum-dare",
+      "ld57",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2025,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/HugoEnzo/LD57-Game"
+      }
+    }
+  },
+  {
+    "id": "algorithm-tower-gameoff-2025",
+    "name": "Algorithm Tower",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "GPL-3.0 Python game built with pygame-ce for GitHub Game Off 2025.",
+    "detail": "GitHub Game Off 2025 submission by @Obidoe. Verified GPL-3.0 License badge on GitHub.",
+    "url": "https://github.com/Obidoe/GameOff2025",
+    "tags": [
+      "game-off-2025",
+      "python",
+      "pygame-ce",
+      "gpl-3",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2025,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Obidoe/GameOff2025"
+      }
+    }
+  },
+  {
+    "id": "godot-wild-jam-26-bloodbath",
+    "name": "Godot Wild Jam 26: Bloodbath (leovct/games)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "MIT-licensed Godot game collection featuring Godot Wild Jam 26 entry Bloodbath alongside playable arcade prototypes.",
+    "detail": "Published by @leovct (4 stars), verified MIT license badge on GitHub. Note: multi-prototype repo included only as low-priority reference.",
+    "url": "https://github.com/leovct/games",
+    "tags": [
+      "godot",
+      "godot-wild-jam",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2024,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/leovct/games"
+      }
+    }
+  },
+  {
+    "id": "quiet-grid-puzzle",
+    "name": "Quiet Grid",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Offline-first, zero-ad logic and word puzzle suite in Kotlin Compose Multiplatform (Android/iOS/iPadOS) with 20+ classic and spatial puzzles.",
+    "detail": "Updated Dec 2026 (60 stars noted in awesome-android-games). Verified GPL-3.0 license in directory.",
+    "url": "https://github.com/lendl/quiet-grid",
+    "tags": [
+      "puzzle",
+      "kotlin",
+      "compose-multiplatform",
+      "offline",
+      "gpl-3",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/lendl/quiet-grid"
+      }
+    }
+  }
+]

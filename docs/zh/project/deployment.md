@@ -11,27 +11,27 @@ npm ci
 npm run dev
 ```
 
-`npm run dev` 会生成派生目录文件、准备 Markdown 文档、监听源文件变更，并启动本地 React Router 开发服务器。
+`npm run dev` 会生成派生目录文件、准备静态路由清单、监听源文件变更，并启动本地 React Router 开发服务器。
 
 打开 React Router 输出的 URL。主要路由包括：
 
 - `/` — 概览与精选游戏示例。
 - `/resources/` — 可搜索、可筛选的资源及浏览器本地收藏。
 - `/examples/` — 附有创作者证据和项目源码的可玩游戏。
+- `/agents/` — 编码智能体、MCP 桥接与游戏开发技能工具包。
 - `/testing/` — 项目、环境、资产及动作数据参考资料。
-- `/docs/` — GameMap 开发文档、示例与项目说明。
 - `/papers/` — 按研究主题组织的论文。
 - `/research/` — 仓库条目及其来源和核查记录。
 
 应用位于 `website/app/`。结构化目录数据位于 `data/segments/` 和 `website/src/data/`；公共源资产保留在 `website/public/` 中。
 
-## 文档与内部链接
+## 归档指南与静态路由清单
 
-`docs/` 下的 Markdown（包括 `docs/reference/catalog.md`）以及 `README.md` 和 `CONTRIBUTING.md`，都会在构建时渲染；文件夹索引 `docs/README.md` 和 `docs/zh/README.md` 仅供在代码仓库中阅读。文章包含导航、目录、代码高亮、标题链接和全文搜索。
+`docs/` 下的 Markdown 指南（包括 `docs/reference/catalog.md` 和 `docs/zh/`）保留在代码仓库中，并由 `npm run check:docs` 校验，但公共网站不再渲染 `/docs/` 页面。
 
-`scripts/build/prepare-docs.mjs` 会在 `website/.content/` 中创建可丢弃的副本。它会推导标题、将内部 Markdown 链接改写为文档路由，并将本地文档图片暂存到被忽略的 `website/public/docs-assets/` 目录。原始研究文本不会被改写。`website/docs.config.json` 控制导航分组和短标签；未分组文章仍可在“更多笔记”下访问。
+`scripts/build/prepare-content.mjs` 会根据类型化目录注册表在 `website/.content/routes.json` 中写入可丢弃的路由清单，供 React Router 将全部公开中英文页面预渲染到 `dist/`。
 
-文档源使用 Fumadocs MDX 的 Vite 集成，并以纯 Markdown 模式运行；目录正文无法执行 MDX 表达式或导入。客户端导航时按需加载文章正文，但每篇文档也会提供完整 HTML，因此直接链接及禁用 JavaScript 的阅读均可正常使用。全文搜索会将静态索引加载到浏览器中；生产环境没有 `/api/search` 服务器。
+每个公开目录页都以完整静态 HTML 发布，搭配按需加载的 JSON 索引（`/resources/catalog.json`、`/examples/catalog.json`、`/papers/catalog.json`、`/research/catalog.json`）与浏览器端搜索索引（`search-quick-index.json`、`search-index.json`）；生产环境没有 `/api/search` 服务器。
 
 ## 构建与验证
 
@@ -61,10 +61,13 @@ npm run preview
 
 ## Supabase 直连社区模式
 
-GameMap 支持通过 Supabase Cloud 在静态站点中直接启用零服务器社区互动（邮箱/GitHub 登录、评分、评论、举报、截图投稿与浏览器端审核）。
+GameMap 支持通过 Supabase Cloud 在静态站点中直接启用零服务器社区互动（邮箱、Google、GitHub 与 Hugging Face 登录、评分、评论、举报、截图投稿与浏览器端审核）。
 
-- 仓库中的 `supabase/direct-mode/enable-supabase-direct.sql` 用于扩展已有的 Supabase 模式。它需要先应用 `0001` 至 `0031` 号迁移，而当前工作副本没有这些迁移。对于已迁移的实例，运行 `npm run community:direct-sql -- --with-games --out .build/setup.sql` 生成扩展 SQL 和对现有游戏同步函数的调用。缺少前置迁移时，请使用默认静态构建。
-- 构建时设置 `VITE_GAMEMAP_COMMUNITY=1`、`VITE_GAMEMAP_COMMUNITY_MODE=supabase-direct`、`VITE_SUPABASE_URL` 与 `VITE_SUPABASE_PUBLISHABLE_KEY`，或在 GitHub Actions 仓库变量中配置 `GAMEMAP_SUPABASE_URL` 和 `GAMEMAP_SUPABASE_PUBLISHABLE_KEY`。
+- 运行 `npm run community:direct-sql -- --admin-email you@example.com --with-games --out .build/setup.sql` 可生成单份幂等 SQL 脚本，整合独立的 `supabase/direct-mode/schema.sql` 底座、`supabase/direct-mode/enable-supabase-direct.sql`、管理员赋权以及目录游戏同步。若目标实例已应用过旧版 `0001` 至 `0031` 迁移，可传入 `--upgrade-only`。
+- 本地构建可参考 `.env.example` 设置 `VITE_GAMEMAP_COMMUNITY=1`、`VITE_GAMEMAP_COMMUNITY_MODE=supabase-direct`、`VITE_SUPABASE_URL` 与 `VITE_SUPABASE_PUBLISHABLE_KEY`，或在 GitHub Actions 仓库变量中配置 `GAMEMAP_SUPABASE_URL` 和 `GAMEMAP_SUPABASE_PUBLISHABLE_KEY`。未配置这两个变量时，Pages 工作流会发布纯静态构建。
+- **第三方 OAuth 登录配置（Google / GitHub / Hugging Face）：** 在 Supabase **Authentication → URL Configuration** 将 `https://<你的域名>/GameMap/account/` 加入 **Redirect URLs**，并在各平台 OAuth 应用中将回调地址设为 `https://<project-ref>.supabase.co/auth/v1/callback`：
+  - **Google 与 GitHub**：直接在 Supabase **Authentication → Sign In / Providers** 开启对应内置提供商，站点会通过 `/auth/v1/settings` 自动识别启用。
+  - **Hugging Face**：在 Supabase Auth 新增 **Custom OIDC** 提供商，标识符填写 `custom:huggingface`，Issuer URL 填写 `https://huggingface.co`，Scope 填写 `openid profile email`。执行新版 `enable-supabase-direct.sql` 后，站点会通过 `community_direct_oauth_providers()` 自动识别；也可在 GitHub Actions 变量中设置可选的 `GAMEMAP_SUPABASE_HUGGINGFACE_PROVIDER=custom:huggingface`。
 
 ## GitHub Pages 设置
 
@@ -78,8 +81,8 @@ GameMap 支持通过 Supabase Cloud 在静态站点中直接启用零服务器�
 
 ## 部署工作流
 
-- `.github/workflows/catalog.yml` 在拉取请求上验证生成内容、运行 `npm run check`、以 `/GameMap/` 基础路径构建并运行 `npm run check:build`。它不会发布。
-- `.github/workflows/deploy-pages.yml` 在 `main` 上以 Supabase 直连社区模式构建和验证，仅上传 `dist/`，并使用官方、固定到 SHA 的 Pages actions 发布。Pages/OIDC 写权限仅限部署作业。
+- `.github/workflows/catalog.yml` 在拉取请求上验证生成内容、运行 `npm run check` 与直连模式 SQL 生成器、以 `/GameMap/` 基础路径构建并运行 `npm run check:build`。它不会发布。
+- `.github/workflows/deploy-pages.yml` 在 `main` 上执行校验并构建（配置仓库变量时自动启用 Supabase 直连社区模式），仅上传 `dist/`，并使用官方、固定到 SHA 的 Pages actions 发布。Pages/OIDC 写权限仅限部署作业。
 - 发布构建从 Pages 元数据设置 `PAGES_BASE_PATH`。React Router 使用相同的 basename；构建收尾步骤会展平预渲染路由，避免发布目录嵌套在第二层 `GameMap/` 下。
 - 所有应用和文档路由都会预渲染。初始路由发现信息已嵌入，因此客户端导航从不依赖服务端路由清单 API。未知路径会收到真正的 404 页面。
 

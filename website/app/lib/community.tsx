@@ -8,21 +8,35 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { createDirectCommunityClient } from "./community-direct";
+import {
+  createDirectCommunityClient,
+  type CommunityOAuthProvider,
+} from "./community-direct";
+export type { CommunityOAuthProvider };
 /** Community accounts, ratings, comments and submissions work either with the
  * Node BFF (/api/community, VITE_GAMEMAP_COMMUNITY=1) or in BlogrXiv-style
  * zero-server Supabase Direct Mode on GitHub Pages
  * (VITE_GAMEMAP_COMMUNITY=1 + VITE_GAMEMAP_COMMUNITY_MODE=supabase-direct +
  * VITE_SUPABASE_URL + VITE_SUPABASE_PUBLISHABLE_KEY). Plain static builds leave
  * VITE_GAMEMAP_COMMUNITY unset so no community request is made. */
-export const defaultDirectSupabaseUrl =
-  "https://ckewjnufjwgwbcuapxiw.supabase.co";
-export const defaultDirectPublishableKey =
-  "sb_publishable_MhGapjdqxzzxgbWXyaUrRA_-x2CO2aC";
+const directSupabaseUrl = String(
+  import.meta.env?.VITE_SUPABASE_URL || "",
+).trim();
+const directPublishableKey = String(
+  import.meta.env?.VITE_SUPABASE_PUBLISHABLE_KEY || "",
+).trim();
+const directHuggingFaceProvider = String(
+  import.meta.env?.VITE_SUPABASE_HUGGINGFACE_PROVIDER || "",
+).trim();
 export const communityDirectMode =
   import.meta.env?.VITE_GAMEMAP_COMMUNITY === "1" &&
   import.meta.env?.VITE_GAMEMAP_COMMUNITY_MODE === "supabase-direct";
-export const communityEnabled = import.meta.env?.VITE_GAMEMAP_COMMUNITY === "1";
+export const communityDirectConfigured = Boolean(
+  communityDirectMode && directSupabaseUrl && directPublishableKey,
+);
+export const communityEnabled =
+  import.meta.env?.VITE_GAMEMAP_COMMUNITY === "1" &&
+  (!communityDirectMode || communityDirectConfigured);
 export type CommunityUser = {
   id: string;
   email: string;
@@ -51,7 +65,13 @@ export type CommunityWork = {
   aiUse: string;
   preview?: { width: number; height: number };
 };
-type Settings = { configured: boolean; github?: boolean; signup?: boolean };
+type Settings = {
+  configured: boolean;
+  google?: boolean;
+  github?: boolean;
+  huggingface?: boolean;
+  signup?: boolean;
+};
 type State = {
   user: CommunityUser | null;
   ready: boolean;
@@ -60,6 +80,8 @@ type State = {
   stats: Record<string, GameStats>;
   unavailable: boolean;
   directMode: boolean;
+  authError: string;
+  clearAuthError: () => void;
   request: <T>(
     path: string,
     options?: { method?: string; body?: unknown; file?: File },
@@ -69,6 +91,10 @@ type State = {
   updateStats: (key: string, stats: GameStats) => void;
   mediaUrl: (id: string) => string;
   resolveMediaUrl: (id: string) => Promise<string>;
+  startOAuthLogin?: (
+    provider: CommunityOAuthProvider,
+    returnTo: string,
+  ) => Promise<string>;
   startGitHubLogin?: (returnTo: string) => Promise<string>;
 };
 const Context = createContext<State | null>(null);
@@ -112,6 +138,7 @@ function ActiveCommunityProvider({ children }: { children: ReactNode }) {
     [settings, setSettings] = useState<Settings>({ configured: false });
   const [stats, setStats] = useState<Record<string, GameStats>>({}),
     [unavailable, setUnavailable] = useState(false),
+    [authError, setAuthError] = useState(""),
     [version, setVersion] = useState(0);
   const epoch = useRef(0);
   const csrf = useRef(""),
@@ -121,20 +148,17 @@ function ActiveCommunityProvider({ children }: { children: ReactNode }) {
     active = useRef(true);
   const directClient = useMemo(
     () =>
-      communityDirectMode
+      communityDirectConfigured
         ? createDirectCommunityClient({
-            supabaseUrl: String(
-              import.meta.env?.VITE_SUPABASE_URL || defaultDirectSupabaseUrl,
-            ),
-            publishableKey: String(
-              import.meta.env?.VITE_SUPABASE_PUBLISHABLE_KEY ||
-                defaultDirectPublishableKey,
-            ),
+            supabaseUrl: directSupabaseUrl,
+            publishableKey: directPublishableKey,
             basePath: String(import.meta.env?.BASE_URL || "/"),
+            huggingFaceProvider: directHuggingFaceProvider || undefined,
           })
         : null,
     [],
   );
+  const clearAuthError = useCallback(() => setAuthError(""), []);
   const request = useCallback(
     async <T,>(
       path: string,
@@ -200,10 +224,12 @@ function ActiveCommunityProvider({ children }: { children: ReactNode }) {
         user: CommunityUser | null;
         csrf?: string;
         configured: boolean;
+        authError?: string;
       }>("/session");
       if (!active.current) return;
       csrf.current = value.csrf || "";
       setUser(value.user);
+      setAuthError(value.user ? "" : value.authError || "");
       setUnavailable(!value.configured);
       setSettings((old) => ({ ...old, configured: value.configured }));
       epoch.current++;
@@ -285,12 +311,15 @@ function ActiveCommunityProvider({ children }: { children: ReactNode }) {
       stats,
       unavailable,
       directMode: Boolean(directClient),
+      authError,
+      clearAuthError,
       request,
       refreshSession,
       loadStats,
       updateStats,
       mediaUrl,
       resolveMediaUrl,
+      startOAuthLogin: directClient?.startOAuthLogin,
       startGitHubLogin: directClient?.startGitHubLogin,
     }),
     [
@@ -301,6 +330,8 @@ function ActiveCommunityProvider({ children }: { children: ReactNode }) {
       stats,
       unavailable,
       directClient,
+      authError,
+      clearAuthError,
       request,
       refreshSession,
       loadStats,

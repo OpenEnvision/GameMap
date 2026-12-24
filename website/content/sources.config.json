@@ -891,5 +891,213 @@
         "kind": "resource"
       }
     }
+  },
+  "website/src/data/highCraftShowcaseGames.ts": {
+    "exports": {
+      "highCraftShowcaseGames": {
+        "shape": "array",
+        "kind": "example"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-19.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-20.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-12.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-13.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-14.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-15.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-16.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-17.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-18.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-21.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-05.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-06.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-07.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-08.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-09.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-10.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-11.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-22.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-23.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-24.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-25.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-batch-26.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-extras.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "data/segments/open-source-games-upgrades.json": {
+    "exports": {
+      "default": {
+        "shape": "array",
+        "kind": "resource"
+      }
+    }
+  },
+  "website/src/data/gptAstraShowcaseGames.ts": {
+    "exports": {
+      "gptAstraShowcaseGames": {
+        "shape": "array",
+        "kind": "example"
+      }
+    }
   }
 }
