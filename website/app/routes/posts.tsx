@@ -2,6 +2,7 @@ import "../styles/social-showcase.css";
 import { useLoaderData, type LoaderFunctionArgs } from "react-router";
 import { ArrowRight, ArrowUpRight, Search, X } from "lucide-react";
 import { Link, SourceLanguage, useNavigate, useSiteI18n } from "../lib/i18n";
+import { localeFromPath } from "../../content/locale";
 import { contentFor, contentIn } from "../../content/registry.server";
 import {
   collectSocialShowcaseItems,
@@ -72,9 +73,9 @@ function PlatformIcon({ platform }: { platform: SocialPlatform }) {
 }
 
 export function loader({ request }: LoaderFunctionArgs) {
+  const locale = localeFromPath(new URL(request.url).pathname);
   const localized = contentFor(request);
-  const counterpart =
-    localized.entries[0]?.locale === "zh" ? contentIn("en") : contentIn("zh");
+  const counterpart = contentIn(locale === "zh" ? "en" : "zh");
   const items = collectSocialShowcaseItems(localized, counterpart);
   return { items };
 }
@@ -314,8 +315,9 @@ export default function SocialShowcasePage() {
 
   const update = (key: "platform" | "scope" | "track" | "q", value: string) => {
     const next = new URLSearchParams(window.location.search);
-    if (!value || (key !== "q" && value === "all")) next.delete(key);
-    else next.set(key, value);
+    const clean = key === "q" ? value.trim() : value;
+    if (!clean || (key !== "q" && clean === "all")) next.delete(key);
+    else next.set(key, clean);
     return applyFilters(next);
   };
 
@@ -472,11 +474,30 @@ export default function SocialShowcasePage() {
           aria-label={t("Social showcase posts")}
         >
           {filtered.length > 0 ? (
-            <div className="social-grid">
-              {filtered.map((item) => (
-                <SocialPostCard key={item.id} item={item} />
-              ))}
-            </div>
+            (() => {
+              const coverItems = filtered.filter((item) =>
+                Boolean(item.imageSrc),
+              );
+              const textItems = filtered.filter((item) => !item.imageSrc);
+              return (
+                <>
+                  {coverItems.length > 0 && (
+                    <div className="social-grid">
+                      {coverItems.map((item) => (
+                        <SocialPostCard key={item.id} item={item} />
+                      ))}
+                    </div>
+                  )}
+                  {textItems.length > 0 && (
+                    <div className="social-grid">
+                      {textItems.map((item) => (
+                        <SocialPostCard key={item.id} item={item} />
+                      ))}
+                    </div>
+                  )}
+                </>
+              );
+            })()
           ) : (
             <IndexEmpty
               title={t("No matching showcase posts")}

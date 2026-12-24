@@ -53,7 +53,10 @@ export function detectSocialPlatform(href: string): SocialPlatform | null {
     const parsed = new URL(href);
     const host = parsed.hostname.replace(/^www\./, "").toLowerCase();
     if (
-      (host === "x.com" || host === "twitter.com") &&
+      (host === "x.com" ||
+        host === "mobile.x.com" ||
+        host === "twitter.com" ||
+        host === "mobile.twitter.com") &&
       /\/status\/\d+/.test(parsed.pathname)
     ) {
       return "x";
@@ -77,7 +80,9 @@ export function detectSocialPlatform(href: string): SocialPlatform | null {
       return "bilibili";
     }
     if (
-      (host === "reddit.com" || host === "old.reddit.com") &&
+      (host === "reddit.com" ||
+        host === "old.reddit.com" ||
+        host === "m.reddit.com") &&
       /\/comments\//.test(parsed.pathname)
     ) {
       return "reddit";
@@ -86,6 +91,40 @@ export function detectSocialPlatform(href: string): SocialPlatform | null {
     return null;
   }
   return null;
+}
+
+export function canonicalSocialPostKey(
+  href: string,
+  platform?: SocialPlatform | null,
+): string {
+  const detected = platform ?? detectSocialPlatform(href);
+  try {
+    const parsed = new URL(href);
+    if (detected === "x") {
+      const match = parsed.pathname.match(/\/status\/(\d+)/);
+      if (match) return `x:${match[1]}`;
+    } else if (detected === "youtube") {
+      const host = parsed.hostname.replace(/^www\./, "").toLowerCase();
+      const id =
+        host === "youtu.be"
+          ? parsed.pathname.slice(1).split("/")[0]
+          : parsed.pathname.startsWith("/shorts/")
+            ? parsed.pathname.split("/")[2]
+            : parsed.searchParams.get("v");
+      if (id) return `youtube:${id}`;
+    } else if (detected === "bilibili") {
+      const bv = parsed.pathname.match(/\/video\/(BV[0-9A-Za-z]+)/i);
+      if (bv) return `bilibili:${bv[1].toUpperCase()}`;
+      const av = parsed.pathname.match(/\/video\/(av\d+)/i);
+      if (av) return `bilibili:${av[1].toLowerCase()}`;
+    } else if (detected === "reddit") {
+      const post = parsed.pathname.match(/\/comments\/([a-z0-9]+)/i);
+      if (post) return `reddit:${post[1].toLowerCase()}`;
+    }
+  } catch {
+    // Fall back to generic URL normalization.
+  }
+  return normalizeGameUrl(href);
 }
 
 export function decodeXSnowflakeDate(href: string): string | undefined {
@@ -258,8 +297,8 @@ export function collectSocialShowcaseItems(
   for (const entry of registry.all("social-post")) {
     const data = entry.data;
     const alt = counterpart?.get("social-post", entry.id);
-    const normalizedUrl = normalizeGameUrl(data.postUrl);
-    seenUrls.add(normalizedUrl);
+    const canonicalKey = canonicalSocialPostKey(data.postUrl, data.platform);
+    seenUrls.add(canonicalKey);
     const related = data.relatedExampleId
       ? registry.get("example", data.relatedExampleId)
       : undefined;
@@ -312,9 +351,9 @@ export function collectSocialShowcaseItems(
     if (seenExampleIds.has(entry.id)) continue;
     const social = findGameSocialPost(entry);
     if (!social) continue;
-    const normalizedUrl = normalizeGameUrl(social.url);
-    if (seenUrls.has(normalizedUrl)) continue;
-    seenUrls.add(normalizedUrl);
+    const canonicalKey = canonicalSocialPostKey(social.url, social.platform);
+    if (seenUrls.has(canonicalKey)) continue;
+    seenUrls.add(canonicalKey);
 
     const alt = counterpart?.byKey(entry.key);
     const { creator, creatorUrl } = extractSocialCreator(

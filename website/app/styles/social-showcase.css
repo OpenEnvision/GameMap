@@ -140,6 +140,10 @@
   align-items: stretch;
 }
 
+.social-grid + .social-grid {
+  margin-top: 20px;
+}
+
 @media (min-width: 600px) {
   .social-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -169,8 +173,6 @@
   border-radius: var(--radius-md);
   background: var(--panel);
   scroll-margin-top: calc(var(--header-h) + 24px);
-  content-visibility: auto;
-  contain-intrinsic-size: auto 340px;
 }
 
 .social-card:target {
@@ -204,22 +206,25 @@
 
 .social-card-top {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
-  gap: 6px 8px;
+  gap: 5px;
+  min-width: 0;
 }
 
 .social-platform-badge {
   display: inline-flex;
+  flex: none;
   align-items: center;
-  gap: 5px;
-  padding: 3px 8px;
+  gap: 4px;
+  padding: 2px 6px;
   border-radius: var(--radius-xs);
   background: var(--soft);
   color: var(--ink);
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 600;
   line-height: 1.4;
+  white-space: nowrap;
 }
 
 .social-platform-badge.is-youtube {
@@ -250,11 +255,15 @@
 }
 
 .social-scope-pill {
-  padding: 3px 8px;
+  min-width: 0;
+  padding: 2px 6px;
+  overflow: hidden;
   border-radius: var(--radius-xs);
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 520;
   line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .social-scope-pill.is-social-only {
@@ -268,11 +277,13 @@
 }
 
 .social-card-date {
+  flex: none;
   margin-inline-start: auto;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 10px;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
 .social-card-title {
@@ -362,11 +373,11 @@ html[lang="zh-CN"] .social-card-title {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 10px 14px;
+  gap: 6px 8px;
   margin-top: auto;
   padding-top: 12px;
   border-top: 1px solid var(--line);
-  font-size: 12px;
+  font-size: 11.5px;
   font-weight: 560;
 }
 
@@ -394,8 +405,33 @@ html[lang="zh-CN"] .social-card-title {
 }
 
 @media (max-width: 720px) {
+  .social-filters .ix-search {
+    flex: 0 0 auto;
+    height: 44px;
+  }
+
+  .social-filters .ix-bar-selects {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+
   .social-scope-tabs {
+    display: flex;
+    flex-wrap: wrap;
     width: 100%;
-    overflow-x: auto;
+    max-width: 100%;
+  }
+
+  .social-scope-tabs button {
+    flex: 1 1 auto;
+    justify-content: center;
+    padding: 5px 8px;
+    font-size: 11.5px;
+  }
+
+  .social-clear-button {
+    justify-content: center;
   }
 }

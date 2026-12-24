@@ -325,10 +325,6 @@
     "title": "Humanoit — 用 GPT-6.3 Astra 打造的开源 3D 角色捏脸编辑器",
     "summary": "Avetis 开源的浏览器端 3D 角色编辑工具，结合 Three.js 与 GPT-6.3 Astra 实现体态塑形与服装定制。"
   },
-  "social-post:felixyang-tailfin-flight-sim-x": {
-    "title": "Tailfin — 接入实时卫星地图的开源 WebGPU 飞行模拟器",
-    "summary": "Felix Yang 借助 GPT-6.3 Astra、Three.js 与 TSL 着色器打造的开源 WebGPU 飞行模拟游戏，支持流式加载全球卫星地形。"
-  },
   "social-post:geyzson-till-thursday-horror-x": {
     "title": "Till Thursday — GPT-6.3 Astra 打造的海上钻井平台 3D 恐怖试玩",
     "summary": "Geyzson Kristoffer 使用 Astra 6.3 与 Three.js 制作的暗黑风暴海域钻井平台第一人称恐怖试玩演示。"
