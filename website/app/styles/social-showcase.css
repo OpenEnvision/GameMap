@@ -46,6 +46,10 @@
   color: var(--accent);
 }
 
+.social-filters .ix-search {
+  flex: 1 1 240px;
+}
+
 .social-scope-tabs {
   display: inline-flex;
   align-items: center;

@@ -15,6 +15,7 @@ import {
   socialPlatforms,
   type SocialPlatform,
 } from "../../src/data/socialPostTypes";
+import type { Dimension } from "../../src/types";
 import { useClientQuery } from "../lib/client-query";
 import { CatalogSearchInput } from "../components/catalog-search-input";
 import { IndexEmpty, IndexHero } from "../components/catalog-browser";
@@ -270,6 +271,34 @@ export default function SocialShowcasePage() {
     (item) => item.scope === "with-game",
   ).length;
 
+  // Counts for track buttons respect current platform, scope, and query.
+  const trackBase = filterSocialShowcaseItems(items, {
+    ...filters,
+    track: "all",
+  });
+  const trackOptions: {
+    id: Dimension | "all";
+    label: string;
+    count: number;
+  }[] = [
+    { id: "all", label: "All tracks", count: trackBase.length },
+    {
+      id: "3d",
+      label: "3D",
+      count: trackBase.filter((item) => item.track === "3d").length,
+    },
+    {
+      id: "2d",
+      label: "2D",
+      count: trackBase.filter((item) => item.track === "2d").length,
+    },
+    {
+      id: "world",
+      label: "World",
+      count: trackBase.filter((item) => item.track === "world").length,
+    },
+  ];
+
   const active = Boolean(
     filters.q ||
     filters.platform !== "all" ||
@@ -392,18 +421,24 @@ export default function SocialShowcasePage() {
               ))}
             </div>
 
-            <label className="ix-select">
-              <select
-                aria-label={t("Track")}
-                value={filters.track}
-                onChange={(event) => update("track", event.target.value)}
-              >
-                <option value="all">{t("All tracks")}</option>
-                <option value="3d">{t("3D")}</option>
-                <option value="2d">{t("2D")}</option>
-                <option value="world">{t("World")}</option>
-              </select>
-            </label>
+            <div
+              className="social-scope-tabs social-track-tabs"
+              role="group"
+              aria-label={t("Track")}
+            >
+              {trackOptions.map((option) => (
+                <button
+                  key={option.id}
+                  type="button"
+                  aria-pressed={filters.track === option.id}
+                  aria-controls="social-showcase-results"
+                  onClick={() => update("track", option.id)}
+                >
+                  <span>{t(option.label)}</span>
+                  <small>{option.count}</small>
+                </button>
+              ))}
+            </div>
 
             {active && (
               <button
