@@ -1,0 +1,1198 @@
+[
+  {
+    "id": "lila",
+    "name": "Lichess (lila)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Free, ad-free open-source online chess platform and playable web game (19.2k GitHub stars, AGPL-3.0).",
+    "detail": "Quality signal: 19.2k GitHub stars; flagship open-source multiplayer chess server and client powering lichess.org. Verified license: AGPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/lichess-org/lila",
+    "tags": [
+      "scala",
+      "typescript",
+      "chess",
+      "multiplayer",
+      "browser-game",
+      "agpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/lichess-org/lila"
+      }
+    }
+  },
+  {
+    "id": "browserquest",
+    "name": "BrowserQuest",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Mozilla's classic HTML5/JavaScript multiplayer action RPG experiment (9.4k GitHub stars, MPL-2.0).",
+    "detail": "Quality signal: 9.4k GitHub stars; landmark open-source browser MMORPG demonstration by Mozilla (archived). Verified license: MPL-2.0 (code) / CC-BY-SA-3.0 (content). Sources checked; full reproduction not performed.",
+    "url": "https://github.com/mozilla/browserquest",
+    "tags": [
+      "javascript",
+      "html5",
+      "mmorpg",
+      "multiplayer",
+      "browser-game",
+      "mpl-2.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/mozilla/browserquest"
+      }
+    }
+  },
+  {
+    "id": "sandspiel",
+    "name": "Sandspiel",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Creative cellular automata falling-sand physics game built with Rust/WASM and WebGL (3.2k GitHub stars, MIT).",
+    "detail": "Quality signal: 3.2k GitHub stars; acclaimed browser physics toy and creative element simulator. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/maxbittker/sandspiel",
+    "tags": [
+      "rust",
+      "wasm",
+      "webgl",
+      "falling-sand",
+      "physics",
+      "browser-game",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/maxbittker/sandspiel"
+      }
+    }
+  },
+  {
+    "id": "cytopia",
+    "name": "Cytopia",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Retro pixel-art isometric city-building game written in C++ and SDL2 (2.2k GitHub stars, GPL-3.0).",
+    "detail": "Quality signal: 2.2k GitHub stars; active open-source isometric city builder with custom pixel art and moddability. Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/CytopiaTeam/Cytopia",
+    "tags": [
+      "cpp",
+      "sdl2",
+      "city-builder",
+      "isometric",
+      "pixel-art",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/CytopiaTeam/Cytopia"
+      }
+    }
+  },
+  {
+    "id": "orbiter",
+    "name": "Orbiter Space Flight Simulator",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Hardcore Newtonian spaceflight simulator across our solar system (2k GitHub stars, MIT).",
+    "detail": "Quality signal: 2k GitHub stars; renowned orbital mechanics and spacecraft simulator with realistic physics. Verified license: MIT (core) / LGPL (D3D9Client). Sources checked; full reproduction not performed.",
+    "url": "https://github.com/orbitersim/orbiter",
+    "tags": [
+      "cpp",
+      "3d",
+      "space-sim",
+      "orbital-mechanics",
+      "simulation",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/orbitersim/orbiter"
+      }
+    }
+  },
+  {
+    "id": "tgstation",
+    "name": "/tg/station (Space Station 13)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Long-running open-source multiplayer sci-fi roleplay simulation branch of Space Station 13 (1.9k GitHub stars, AGPL-3.0).",
+    "detail": "Quality signal: 1.9k GitHub stars; massive community-maintained systems simulation game with deep emergent gameplay. Verified license: AGPL-3.0 (post-2014) / GPL-3.0 (pre-2014). Sources checked; full reproduction not performed.",
+    "url": "https://github.com/tgstation/tgstation",
+    "tags": [
+      "byond",
+      "multiplayer",
+      "sci-fi",
+      "roleplay",
+      "simulation",
+      "agpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/tgstation/tgstation"
+      }
+    }
+  },
+  {
+    "id": "opensurge",
+    "name": "Open Surge",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Retro 2D platformer game featuring Surge the Rabbit with built-in SurgeScript modding (482 GitHub stars, GPL-3.0).",
+    "detail": "Quality signal: 482 GitHub stars; complete, colorful cross-platform 2D platformer game. Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/alemart/opensurge",
+    "tags": [
+      "c",
+      "2d",
+      "platformer",
+      "retro",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/alemart/opensurge"
+      }
+    }
+  },
+  {
+    "id": "antimatter-dimensions",
+    "name": "Antimatter Dimensions",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Widely acclaimed browser incremental/idle game with multi-layered prestige mechanics (426 GitHub stars, MIT).",
+    "detail": "Quality signal: 426 GitHub stars; standout browser idle game with deep mathematical progression. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/IvarK/AntimatterDimensionsSourceCode",
+    "tags": [
+      "javascript",
+      "vue",
+      "incremental",
+      "idle",
+      "browser-game",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/IvarK/AntimatterDimensionsSourceCode"
+      }
+    }
+  },
+  {
+    "id": "curseofwar",
+    "name": "Curse of War",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Fast-paced real-time strategy game playable in terminal (ncurses) and SDL (365 GitHub stars, GPL-3.0).",
+    "detail": "Quality signal: 365 GitHub stars; clever minimalist RTS with crisp tactical territory control. Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/a-nikolaev/curseofwar",
+    "tags": [
+      "c",
+      "rts",
+      "strategy",
+      "ncurses",
+      "sdl",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/a-nikolaev/curseofwar"
+      }
+    }
+  },
+  {
+    "id": "chirperjax",
+    "name": "Chirperjax",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Playable 2D platformer written in Rust and compiled to WebAssembly/WebGL (293 GitHub stars, GPL-3.0).",
+    "detail": "Quality signal: 293 GitHub stars; complete browser-playable Rust/WASM platformer with CC-BY-NC-SA-4.0 assets. Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/SergiusIW/chirperjax",
+    "tags": [
+      "rust",
+      "wasm",
+      "webgl",
+      "2d",
+      "platformer",
+      "browser-game",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/SergiusIW/chirperjax"
+      }
+    }
+  },
+  {
+    "id": "trimps",
+    "name": "Trimps",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Long-running browser idle and incremental RPG with rich strategy and combat loops (288 GitHub stars, GPL-2.0).",
+    "detail": "Quality signal: 288 GitHub stars; beloved community-favorite web incremental game actively maintained for years. Verified license: GPL-2.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/Trimps/Trimps.github.io",
+    "tags": [
+      "javascript",
+      "incremental",
+      "idle",
+      "rpg",
+      "browser-game",
+      "gpl-2.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Trimps/Trimps.github.io"
+      }
+    }
+  },
+  {
+    "id": "7kaa",
+    "name": "Seven Kingdoms: Ancient Adversaries (7kaa)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-sourced classic real-time strategy game blending kingdom management, espionage, and warfare (267 GitHub stars, GPL-2.0).",
+    "detail": "Quality signal: 267 GitHub stars; complete open-source RTS game maintained by the 7kfans community. Verified license: GPL-2.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/the3dfxdude/7kaa",
+    "tags": [
+      "cpp",
+      "rts",
+      "strategy",
+      "classic",
+      "gpl-2.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/the3dfxdude/7kaa"
+      }
+    }
+  },
+  {
+    "id": "react-phaser-three-game",
+    "name": "React Phaser Three Game",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Hybrid browser idle/merger game combining React UI, PhaserJS rendering, and Three.js effects (81 GitHub stars, MIT).",
+    "detail": "Quality signal: 81 GitHub stars; clean open-source showcase blending React, Phaser, and React Three Fiber in a playable game. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/Aristona/react-phaser-three-game",
+    "tags": [
+      "javascript",
+      "react",
+      "phaser",
+      "threejs",
+      "idle",
+      "browser-game",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Aristona/react-phaser-three-game"
+      }
+    }
+  },
+  {
+    "id": "bugdom2",
+    "name": "Bugdom 2",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Modern SDL3 cross-platform port of Pangea Software's classic 3D action-platformer Bugdom 2 (76 GitHub stars, CC-BY-NC-SA-4.0).",
+    "detail": "Quality signal: 76 GitHub stars; official modern port preserving original 3D gameplay across macOS/Windows/Linux. Verified license: CC-BY-NC-SA-4.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/jorio/Bugdom2",
+    "tags": [
+      "c",
+      "sdl3",
+      "3d",
+      "platformer",
+      "action",
+      "cc-by-nc-sa-4.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/jorio/Bugdom2"
+      }
+    }
+  },
+  {
+    "id": "the-mana-world",
+    "name": "The Mana World",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Long-running open-source 2D fantasy MMORPG client data and game world (52 GitHub stars, GPL-2.0).",
+    "detail": "Quality signal: 52 GitHub stars; pioneering community-driven 2D MMORPG with GPL-2.0 and CC-BY-SA-3.0/CC0 assets. Verified license: GPL-2.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/themanaworld/tmwa-client-data",
+    "tags": [
+      "2d",
+      "mmorpg",
+      "pixel-art",
+      "rpg",
+      "gpl-2.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/themanaworld/tmwa-client-data"
+      }
+    }
+  },
+  {
+    "id": "pink-pony",
+    "name": "Pink Pony",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Quirky 3D Tron-like lightcycle racing game starring colorful ponies (41 GitHub stars, GPL-3.0).",
+    "detail": "Quality signal: 41 GitHub stars; beloved Linux/indie open-source 3D arcade multiplayer racer. Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/ginkgo/pink-pony",
+    "tags": [
+      "cpp",
+      "opengl",
+      "3d",
+      "racing",
+      "arcade",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ginkgo/pink-pony"
+      }
+    }
+  },
+  {
+    "id": "orthorobot",
+    "name": "OrthoRobot",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Original LÖVE2D puzzle game blending 2D and 3D orthographic perspective manipulation (18 GitHub stars, MIT).",
+    "detail": "Quality signal: 18 GitHub stars; clever original perspective-puzzle game from Stabyourself. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/Stabyourself/orthorobot",
+    "tags": [
+      "lua",
+      "love2d",
+      "puzzle",
+      "orthographic",
+      "3d",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Stabyourself/orthorobot"
+      }
+    }
+  },
+  {
+    "id": "moonlit-moat",
+    "name": "Moonlit Moat",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Endless 3D-to-ASCII shader-rendered action RPG for the browser built with Three.js and AI-agent workflows (MIT).",
+    "detail": "Quality signal: Live playable at play.waysel.com; original WebGL/Three.js ASCII post-processing shader RPG with documented lore and multi-agent contributor workflow (0 GitHub stars, newly launched). Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/WaySel-org/moonlit-moat",
+    "tags": [
+      "javascript",
+      "threejs",
+      "webgl",
+      "ascii",
+      "rpg",
+      "browser-game",
+      "ai-built",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/WaySel-org/moonlit-moat"
+      }
+    }
+  },
+  {
+    "id": "candybox2",
+    "name": "Candy Box 2",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Iconic ASCII/text-based browser adventure and incremental RPG with hidden secrets (GPL-3.0-or-later).",
+    "detail": "Quality signal: Cult-classic web game combining idle mechanics with ASCII dungeon adventures and puzzles. Verified license: GPL-3.0-or-later. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/candybox2/candybox2.github.io",
+    "tags": [
+      "typescript",
+      "ascii",
+      "incremental",
+      "rpg",
+      "browser-game",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/candybox2/candybox2.github.io"
+      }
+    }
+  },
+  {
+    "id": "billy-frontier",
+    "name": "Billy Frontier",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Modern cross-platform port of Pangea Software's sci-fi western 3D arcade game Billy Frontier (CC-BY-NC-SA-4.0).",
+    "detail": "Quality signal: Official modern open-source port by jorio preserving Pangea Software's 3D arcade shooter. Verified license: CC-BY-NC-SA-4.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/jorio/BillyFrontier",
+    "tags": [
+      "c",
+      "sdl",
+      "3d",
+      "arcade",
+      "western",
+      "cc-by-nc-sa-4.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/jorio/BillyFrontier"
+      }
+    }
+  },
+  {
+    "id": "mighty-mike",
+    "name": "Mighty Mike (Power Pete)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Modern cross-platform port of Pangea Software's classic top-down action game Mighty Mike (CC-BY-NC-SA-4.0).",
+    "detail": "Quality signal: Official modern open-source port by jorio preserving retro 2D action gameplay. Verified license: CC-BY-NC-SA-4.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/jorio/mightymike",
+    "tags": [
+      "c",
+      "sdl",
+      "2d",
+      "action",
+      "retro",
+      "cc-by-nc-sa-4.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/jorio/mightymike"
+      }
+    }
+  },
+  {
+    "id": "boswars",
+    "name": "Bos Wars",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Futuristic real-time strategy game featuring a dynamic rate-based economy (GPL-2.0).",
+    "detail": "Quality signal: Complete classic open-source RTS built on SDL and Lua scripting. Verified license: GPL-2.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/OS2World/GAME-SDL-STRATEGY-BosWars",
+    "tags": [
+      "cpp",
+      "sdl",
+      "rts",
+      "strategy",
+      "gpl-2.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/OS2World/GAME-SDL-STRATEGY-BosWars"
+      }
+    }
+  },
+  {
+    "id": "pixelwheels",
+    "name": "Pixel Wheels",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Polished retro top-down arcade racing game for PC and Android/F-Droid (GPL-3.0).",
+    "detail": "Quality signal: Complete indie racer featuring tracks, weapons, and championships. Verified license: GPL-3.0 (game logic) / Apache-2.0 (utils) / CC-BY-SA-4.0 (assets). Sources checked; full reproduction not performed.",
+    "url": "https://github.com/agateau/pixelwheels",
+    "tags": [
+      "java",
+      "libgdx",
+      "2d",
+      "racing",
+      "arcade",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/agateau/pixelwheels"
+      }
+    }
+  },
+  {
+    "id": "tuxfootball",
+    "name": "Tux Football",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Classic 2D SDL arcade soccer game inspired by classic overhead football titles (GPL-3.0).",
+    "detail": "Quality signal: Complete standalone open-source sports arcade game for Linux and desktop. Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/P-EO/TuxFootball",
+    "tags": [
+      "cpp",
+      "sdl",
+      "2d",
+      "sports",
+      "soccer",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/P-EO/TuxFootball"
+      }
+    }
+  },
+  {
+    "id": "smashfrnds",
+    "name": "Smash Friends (2.5D Platform Fighter)",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Original Godot 4.3 2.5D platform fighting game with 20 fighters, 5 arenas, and local/LAN multiplayer (GPL-3.0-only).",
+    "detail": "Quality signal: Complete playable original Godot 4.3 fighter with automated smoke tests, CPU/local/Wi-Fi 1v1 modes, and 20 playable characters. Verified license: GPL-3.0-only. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/TahashiburRahman/2.5D-smashfrnds-game",
+    "tags": [
+      "gdscript",
+      "godot",
+      "2.5d",
+      "fighting",
+      "multiplayer",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/TahashiburRahman/2.5D-smashfrnds-game"
+      }
+    }
+  }
+]

@@ -1,5 +1,7 @@
 import type { CommunityUser, CommunityWork } from "./community";
 
+export type CommunityOAuthProvider = "google" | "github" | "huggingface";
+
 export type DirectSessionRecord = {
   accessToken: string;
   refreshToken: string;
@@ -25,6 +27,39 @@ export type StorageLike = {
 
 const SESSION_KEY = "gamemap.community.direct.session.v1";
 const PKCE_KEY = "gamemap.community.direct.pkce.v1";
+const DEFAULT_HUGGINGFACE_PROVIDER = "custom:huggingface";
+const HUGGINGFACE_PROVIDER_CANDIDATES = [
+  "custom:huggingface",
+  "custom:hugging-face",
+  "custom:hf",
+] as const;
+
+function normalizeHuggingFaceProvider(value?: string): string {
+  const cleaned = String(value || "")
+    .trim()
+    .toLowerCase();
+  if (!cleaned) return "";
+  if (cleaned === "huggingface" || cleaned.startsWith("custom:")) {
+    return cleaned;
+  }
+  return `custom:${cleaned}`;
+}
+
+function matchHuggingFaceProvider(
+  enabledCustomProviders: string[],
+  configuredProvider: string,
+): string | null {
+  const normalized = new Set(
+    enabledCustomProviders.map((item) => String(item).trim().toLowerCase()),
+  );
+  if (configuredProvider) {
+    return normalized.has(configuredProvider) ? configuredProvider : null;
+  }
+  for (const candidate of HUGGINGFACE_PROVIDER_CANDIDATES) {
+    if (normalized.has(candidate)) return candidate;
+  }
+  return null;
+}
 
 function toBase64Url(bytes: Uint8Array): string {
   let binary = "";
@@ -156,6 +191,7 @@ export function createDirectCommunityClient({
   supabaseUrl,
   publishableKey,
   basePath = "/",
+  huggingFaceProvider,
   fetcher = globalThis.fetch,
   storage = defaultStorage(),
   normalizeImage = normalizeBrowserImageToWebp,
@@ -163,13 +199,28 @@ export function createDirectCommunityClient({
   supabaseUrl: string;
   publishableKey: string;
   basePath?: string;
+  huggingFaceProvider?: string;
   fetcher?: typeof globalThis.fetch;
   storage?: StorageLike;
   normalizeImage?: (file: File) => Promise<NormalizedBrowserImage>;
 }) {
   const cleanUrl = supabaseUrl.replace(/\/+$/, "");
   const cleanBase = basePath.endsWith("/") ? basePath : basePath + "/";
+  const explicitHuggingFaceProvider =
+    normalizeHuggingFaceProvider(huggingFaceProvider);
+  let activeHuggingFaceProvider =
+    explicitHuggingFaceProvider || DEFAULT_HUGGINGFACE_PROVIDER;
   const blobUrlCache = new Map<string, string>();
+  let refreshPromise: Promise<DirectSessionRecord | null> | null = null;
+
+  const revokeCachedBlobUrls = () => {
+    if (typeof URL.revokeObjectURL === "function") {
+      for (const objectUrl of blobUrlCache.values()) {
+        URL.revokeObjectURL(objectUrl);
+      }
+    }
+    blobUrlCache.clear();
+  };
 
   const readStoredSession = (): DirectSessionRecord | null => {
     const raw = storage.getItem(SESSION_KEY);
@@ -254,31 +305,76 @@ export function createDirectCommunityClient({
     const current = readStoredSession();
     if (!current) return null;
     if (current.expiresAt - Date.now() > 30_000) return current;
-    const response = await fetcher(
-      `${cleanUrl}/auth/v1/token?grant_type=refresh_token`,
-      {
-        method: "POST",
-        headers: authHeaders(undefined, { "Content-Type": "application/json" }),
-        body: JSON.stringify({ refresh_token: current.refreshToken }),
-      },
-    );
-    if (!response.ok) {
-      clearStoredSession();
-      return null;
-    }
-    return writeStoredSession(await response.json());
+    if (refreshPromise) return refreshPromise;
+    refreshPromise = (async () => {
+      try {
+        const response = await fetcher(
+          `${cleanUrl}/auth/v1/token?grant_type=refresh_token`,
+          {
+            method: "POST",
+            headers: authHeaders(undefined, {
+              "Content-Type": "application/json",
+            }),
+            body: JSON.stringify({ refresh_token: current.refreshToken }),
+          },
+        );
+        if (!response.ok) {
+          clearStoredSession();
+          return null;
+        }
+        return writeStoredSession(await response.json());
+      } catch {
+        return null;
+      } finally {
+        refreshPromise = null;
+      }
+    })();
+    return refreshPromise;
   };
 
-  const exchangeUrlAuthCallbackIfPresent = async (): Promise<void> => {
-    if (typeof window === "undefined") return;
+  const exchangeUrlAuthCallbackIfPresent = async (): Promise<{
+    completed: boolean;
+    error: string | null;
+  }> => {
+    if (typeof window === "undefined") {
+      return { completed: false, error: null };
+    }
     const url = new URL(window.location.href);
+    const hashParams = new URLSearchParams(url.hash.replace(/^#/, ""));
+    const callbackError =
+      url.searchParams.get("error_description") ||
+      hashParams.get("error_description") ||
+      url.searchParams.get("error") ||
+      hashParams.get("error");
+    if (callbackError && callbackError !== "invalid_link") {
+      url.searchParams.delete("error");
+      url.searchParams.delete("error_code");
+      url.searchParams.delete("error_description");
+      const cleanHash =
+        hashParams.has("error") || hashParams.has("error_description")
+          ? ""
+          : url.hash;
+      window.history.replaceState(
+        {},
+        "",
+        url.pathname + url.search + cleanHash,
+      );
+      return { completed: false, error: callbackError };
+    }
     const code = url.searchParams.get("code");
     if (code) {
       const rawPkce = storage.getItem(PKCE_KEY);
       storage.removeItem(PKCE_KEY);
-      const pkce = rawPkce
-        ? (JSON.parse(rawPkce) as { verifier?: string })
-        : null;
+      let pkce: { verifier?: string } | null = null;
+      if (rawPkce) {
+        try {
+          pkce = JSON.parse(rawPkce) as { verifier?: string };
+        } catch {
+          pkce = null;
+        }
+      }
+      let exchangeError: string | null = null;
+      let completed = false;
       if (pkce?.verifier) {
         const res = await fetcher(`${cleanUrl}/auth/v1/token?grant_type=pkce`, {
           method: "POST",
@@ -292,17 +388,24 @@ export function createDirectCommunityClient({
         });
         if (res.ok) {
           writeStoredSession(await res.json());
+          completed = true;
+        } else {
+          exchangeError = (await parseError(res, "Sign-in failed")).message;
         }
+      } else {
+        exchangeError =
+          "This sign-in link expired or belongs to another browser.";
       }
       url.searchParams.delete("code");
       window.history.replaceState({}, "", url.pathname + url.search + url.hash);
-      return;
+      return { completed, error: exchangeError };
     }
     if (url.hash.includes("access_token=")) {
-      const hashParams = new URLSearchParams(url.hash.replace(/^#/, ""));
       const accessToken = hashParams.get("access_token");
       const refreshToken = hashParams.get("refresh_token");
       const expiresIn = Number(hashParams.get("expires_in") || "3600");
+      let completed = false;
+      let exchangeError: string | null = null;
       if (accessToken && refreshToken) {
         const userRes = await fetcher(`${cleanUrl}/auth/v1/user`, {
           headers: authHeaders(accessToken),
@@ -315,10 +418,15 @@ export function createDirectCommunityClient({
             expires_in: expiresIn,
             user,
           });
+          completed = true;
+        } else {
+          exchangeError = (await parseError(userRes, "Sign-in failed")).message;
         }
       }
       window.history.replaceState({}, "", url.pathname + url.search);
+      return { completed, error: exchangeError };
     }
+    return { completed: false, error: null };
   };
 
   const rpc = async <T>(
@@ -353,14 +461,26 @@ export function createDirectCommunityClient({
     return target.href;
   };
 
-  const startGitHubLogin = async (returnTo?: string) => {
+  const resolveSupabaseProvider = (
+    provider: CommunityOAuthProvider,
+  ): string => {
+    if (provider === "huggingface") {
+      return activeHuggingFaceProvider;
+    }
+    return provider;
+  };
+
+  const startOAuthLogin = async (
+    provider: CommunityOAuthProvider,
+    returnTo?: string,
+  ) => {
     const pkce = await createPkcePair();
     storage.setItem(
       PKCE_KEY,
-      JSON.stringify({ verifier: pkce.verifier, returnTo }),
+      JSON.stringify({ verifier: pkce.verifier, returnTo, provider }),
     );
     const authorize = new URL(`${cleanUrl}/auth/v1/authorize`);
-    authorize.searchParams.set("provider", "github");
+    authorize.searchParams.set("provider", resolveSupabaseProvider(provider));
     authorize.searchParams.set("redirect_to", accountCallbackUrl(returnTo));
     authorize.searchParams.set("code_challenge", pkce.challenge);
     authorize.searchParams.set("code_challenge_method", "s256");
@@ -369,6 +489,9 @@ export function createDirectCommunityClient({
     }
     return authorize.href;
   };
+
+  const startGitHubLogin = async (returnTo?: string) =>
+    startOAuthLogin("github", returnTo);
 
   const publicMediaUrl = (id: string) =>
     `${cleanUrl}/storage/v1/object/public/community-media-public/${id}.webp`;
@@ -405,9 +528,12 @@ export function createDirectCommunityClient({
     return publicMediaUrl(id);
   };
 
-  const promoteScreenshotsToPublicBucket = async (screenshots: string[]) => {
+  const promoteScreenshotsToPublicBucket = async (
+    screenshots: string[],
+  ): Promise<string[]> => {
     const session = await getValidSession();
     if (!session) throw new Error("Moderator session required");
+    const promoted: string[] = [];
     for (const id of screenshots) {
       const ownerId = await rpc<string | null>(
         "community_direct_upload_owner",
@@ -440,7 +566,25 @@ export function createDirectCommunityClient({
           "Failed to publish approved screenshot to public storage",
         );
       }
+      promoted.push(id);
     }
+    return promoted;
+  };
+
+  const removePublicScreenshots = async (screenshots: string[]) => {
+    const session = await getValidSession();
+    if (!session || !screenshots.length) return;
+    await Promise.all(
+      screenshots.map((id) =>
+        fetcher(
+          `${cleanUrl}/storage/v1/object/community-media-public/${id}.webp`,
+          {
+            method: "DELETE",
+            headers: authHeaders(session.accessToken),
+          },
+        ).catch(() => {}),
+      ),
+    );
   };
 
   const request = async <T>(
@@ -451,38 +595,75 @@ export function createDirectCommunityClient({
     const body = (options.body || {}) as Record<string, unknown>;
 
     if (path === "/config" && method === "GET") {
-      const res = await fetcher(`${cleanUrl}/auth/v1/settings`, {
-        headers: authHeaders(),
-      });
-      if (!res.ok) {
-        return { configured: true, github: false, signup: true } as T;
+      const [settingsRes, customProviders] = await Promise.all([
+        fetcher(`${cleanUrl}/auth/v1/settings`, {
+          headers: authHeaders(),
+        }).catch(() => null),
+        rpc<string[]>("community_direct_oauth_providers").catch(() => []),
+      ]);
+      const settings =
+        settingsRes && settingsRes.ok ? await settingsRes.json() : null;
+      const external = (settings?.external || {}) as Record<string, unknown>;
+      const detectedCustomHf = matchHuggingFaceProvider(
+        Array.isArray(customProviders) ? customProviders : [],
+        explicitHuggingFaceProvider,
+      );
+      if (detectedCustomHf) {
+        activeHuggingFaceProvider = detectedCustomHf;
+      } else if (explicitHuggingFaceProvider) {
+        activeHuggingFaceProvider = explicitHuggingFaceProvider;
       }
-      const settings = await res.json();
+      const hfEnabledFromSettings = Boolean(
+        external[activeHuggingFaceProvider] || external.huggingface,
+      );
+      const huggingface = Boolean(
+        detectedCustomHf ||
+        hfEnabledFromSettings ||
+        explicitHuggingFaceProvider,
+      );
       return {
         configured: true,
-        github: Boolean(settings?.external?.github),
-        signup: !settings?.disable_signup,
+        google: Boolean(external.google),
+        github: Boolean(external.github),
+        huggingface,
+        signup: settings ? !settings.disable_signup : true,
       } as T;
     }
 
     if (path === "/session" && method === "GET") {
-      await exchangeUrlAuthCallbackIfPresent();
+      const callback = await exchangeUrlAuthCallbackIfPresent();
       const session = await getValidSession();
       if (!session) {
-        return { user: null, configured: true } as T;
+        return {
+          user: null,
+          configured: true,
+          ...(callback.error ? { authError: callback.error } : {}),
+        } as T;
       }
       const userRes = await fetcher(`${cleanUrl}/auth/v1/user`, {
         headers: authHeaders(session.accessToken),
       });
       if (!userRes.ok) {
         clearStoredSession();
-        return { user: null, configured: true } as T;
+        return {
+          user: null,
+          configured: true,
+          ...(callback.error ? { authError: callback.error } : {}),
+        } as T;
       }
       const authUser = await userRes.json();
       const confirmed = Boolean(
         authUser?.email_confirmed_at || authUser?.confirmed_at,
       );
       if (!confirmed) {
+        if (callback.completed) {
+          clearStoredSession();
+          return {
+            user: null,
+            configured: true,
+            authError: "A verified email account is required",
+          } as T;
+        }
         return { user: null, configured: true } as T;
       }
       const profile = await rpc<{ id: string; displayName: string }>(
@@ -597,6 +778,7 @@ export function createDirectCommunityClient({
     if (path === "/auth/logout" && method === "POST") {
       const session = readStoredSession();
       clearStoredSession();
+      revokeCachedBlobUrls();
       if (session) {
         await fetcher(`${cleanUrl}/auth/v1/logout`, {
           method: "POST",
@@ -766,21 +948,27 @@ export function createDirectCommunityClient({
 
     if (path === "/moderation/review" && method === "POST") {
       const approve = Boolean(body.approve);
+      let promoted: string[] = [];
       if (approve && Array.isArray(body.screenshots)) {
-        await promoteScreenshotsToPublicBucket(
+        promoted = await promoteScreenshotsToPublicBucket(
           body.screenshots.map((x) => String(x)),
         );
       }
-      await rpc(
-        "community_review",
-        {
-          p_id: String(body.id || ""),
-          p_revision: Number(body.revision),
-          p_approve: approve,
-          p_note: String(body.note || ""),
-        },
-        true,
-      );
+      try {
+        await rpc(
+          "community_review",
+          {
+            p_id: String(body.id || ""),
+            p_revision: Number(body.revision),
+            p_approve: approve,
+            p_note: String(body.note || ""),
+          },
+          true,
+        );
+      } catch (error) {
+        await removePublicScreenshots(promoted);
+        throw error;
+      }
       return { ok: true } as T;
     }
 
@@ -814,30 +1002,40 @@ export function createDirectCommunityClient({
         | Array<{ key: string; payload: { title: string; url: string } }>
         | undefined;
       if (!games) {
-        const manifestRes = await fetcher(`${cleanBase}content-manifest.json`);
-        if (!manifestRes.ok) {
-          throw new Error("Could not load static content-manifest.json");
-        }
-        const manifest = (await manifestRes.json()) as {
-          records: Array<{
+        const compactRes = await fetcher(`${cleanBase}community-games.json`);
+        if (compactRes.ok) {
+          games = (await compactRes.json()) as Array<{
             key: string;
-            kind: string;
-            title: string;
-            url: string;
+            payload: { title: string; url: string };
           }>;
-        };
-        const ratable = new Set([
-          "example",
-          "foundation",
-          "threejs-game",
-          "repository-research",
-        ]);
-        games = (manifest.records || [])
-          .filter((r) => ratable.has(r.kind))
-          .map((r) => ({
-            key: r.key,
-            payload: { title: r.title, url: r.url },
-          }));
+        } else {
+          const manifestRes = await fetcher(
+            `${cleanBase}content-manifest.json`,
+          );
+          if (!manifestRes.ok) {
+            throw new Error("Could not load static community game index");
+          }
+          const manifest = (await manifestRes.json()) as {
+            records: Array<{
+              key: string;
+              kind: string;
+              title: string;
+              url: string;
+            }>;
+          };
+          const ratable = new Set([
+            "example",
+            "foundation",
+            "threejs-game",
+            "repository-research",
+          ]);
+          games = (manifest.records || [])
+            .filter((r) => ratable.has(r.kind))
+            .map((r) => ({
+              key: r.key,
+              payload: { title: r.title, url: r.url },
+            }));
+        }
       }
       return await rpc<T>(
         "community_direct_sync_games",
@@ -851,6 +1049,7 @@ export function createDirectCommunityClient({
 
   return {
     request,
+    startOAuthLogin,
     startGitHubLogin,
     publicMediaUrl,
     resolvePrivateMediaUrl,

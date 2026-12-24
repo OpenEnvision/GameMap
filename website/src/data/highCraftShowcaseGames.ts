@@ -1,0 +1,1995 @@
+import type { LearningPath } from "./learningTypes";
+
+// High-craft curated AI showcase games (Vibe Arcade, Vibe Jam award winners, flagship 3D web sims, and polished itch.io indies).
+export const highCraftShowcaseGames: LearningPath[] = [
+  {
+    "id": "starry-night-rider",
+    "title": "Starry Night Rider",
+    "description": "Ride across a swirling 3D painterly reinterpretation of Van Gogh's Starry Night, complete with glowing impasto skies, cypress silhouettes, and moonlit hillside roads in the browser.",
+    "engine": "Three.js · procedural WebGL · browser",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @ebbyamir shared this browser showcase on X and the Vibe Arcade catalog attributes it to Claude Fable 5.2 (checked 2026-12-21; 17,904 likes recorded in the catalog). This is creator and catalog attribution rather than an independent code audit.",
+    "steps": [
+      "Open the live build and steer along the hillside paths to observe how swirling sky shaders and painterly brushwork react to camera motion.",
+      "Compare the visual density of the procedural terrain and foliage against standard low-poly WebGL scenes.",
+      "Inspect the creator's X post linked in the evidence record for original context before referencing or cloning the visual style."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2120284261089673376",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Starry Night Rider",
+      "url": "https://starrynightrider.com",
+      "kind": "playable",
+      "note": "Live standalone HTTPS browser build verified HTTP 200 on 2026-12-21. Requires a WebGL-capable browser."
+    },
+    "source": {
+      "label": "Open Vibe Arcade catalog entry",
+      "url": "https://github.com/yldm-ai/awesome-vibe-games/blob/4917ef245c0fde365e4d108321e177291967d296/packages/data/src/games.json",
+      "scope": "unverified-project",
+      "note": "Hosted web showcase without a separate public source repository linked from the showcase post. GameMap verified HTTP 200 availability and visually inspected the published gameplay frame."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2120284261089673376",
+      "note": "Creator @ebbyamir's X post showcasing Starry Night Rider; indexed in yldm-ai/awesome-vibe-games under Claude Fable 5.2 (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "mirror-earth-spawn",
+    "title": "Mirror Earth",
+    "description": "Pilot a 3D helicopter over a sunlit destructible voxel metropolis linked to a planetary sandbox whose live weather mirrors real Earth conditions.",
+    "engine": "WebGL · Spawn browser runtime · 3D voxel",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @mattshumer_ published Mirror Earth on Spawn and X; the Vibe Arcade index attributes the build to Claude Fable 5.2 (checked 2026-12-21; 2,413 likes recorded). GameMap did not inspect closed-source server code.",
+    "steps": [
+      "Launch the public Spawn build in a desktop browser and fly the helicopter between city towers and shoreline blocks.",
+      "Observe how destructible voxel geometry, sunlight, and live weather cues work together in a browser scene.",
+      "Review the creator's X post for notes on the single-creator AI generation workflow on Spawn."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2119877065701036047",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Mirror Earth on Spawn",
+      "url": "https://www.spawn.co/@mattshumer/earth",
+      "kind": "playable",
+      "note": "Hosted Spawn browser build verified HTTP 200 with guest access on 2026-12-21."
+    },
+    "source": {
+      "label": "Open Spawn project page",
+      "url": "https://www.spawn.co/@mattshumer/earth",
+      "scope": "unverified-project",
+      "note": "Hosted Spawn showcase without a separate open-source repository. GameMap checked public page availability and visually reviewed the gameplay frame."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2119877065701036047",
+      "note": "Creator @mattshumer_'s X post introducing Mirror Earth; attributed to Claude Fable 5.2 in yldm-ai/awesome-vibe-games (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "portals-endless-worlds",
+    "title": "Portals: Endless Worlds",
+    "description": "Step through linked portals across more than 450 pure-code 3D worlds, from a sunset Pharos lighthouse harbor with drifting boats to surreal procedural landscapes.",
+    "engine": "Three.js · procedural WebGL · browser",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @emollick published this multi-world portal showcase on X describing 450+ code-only 3D worlds generated by Claude Fable 5.2 agent runs (checked 2026-12-21; 1,969 likes recorded). GameMap verified the live Netlify deployment without auditing the generation pipeline.",
+    "steps": [
+      "Open the Netlify build and explore the starting sunset harbor before stepping into a glowing portal.",
+      "Visit several linked worlds to compare how pure-code geometry, lighting, and shaders vary across generated rooms.",
+      "Read @emollick's X post for context on large-scale agentic world generation."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2119918307457577163",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Portals: Endless Worlds",
+      "url": "https://portals-endless-worlds.netlify.app/",
+      "kind": "playable",
+      "note": "Live Netlify HTTPS build verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted Netlify deployment",
+      "url": "https://portals-endless-worlds.netlify.app/",
+      "scope": "unverified-project",
+      "note": "Hosted browser showcase without a public GitHub repository linked from the release post. GameMap verified HTTP 200 and visually inspected the gameplay frame."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2119918307457577163",
+      "note": "Creator @emollick's X post describing 450+ code-only 3D worlds generated with Claude Fable 5.2 (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "voxel-engine-spawn",
+    "title": "Voxel Engine",
+    "description": "A first-person destructible 3D voxel town featuring a fuel station, water tower, physics debris, synthesized sound effects, and a 10-slot tool hotbar built from a single prompt.",
+    "engine": "WebGL · Spawn browser runtime · 3D voxel",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @mattshumer_ published this voxel sandbox on Spawn and X describing it as generated from a single prompt with Claude Fable 5.2 (checked 2026-12-21; 746 likes recorded).",
+    "steps": [
+      "Launch the Spawn page and walk around the voxel fuel station and water tower.",
+      "Switch across the 10-slot hotbar tools to test block destruction, debris physics, and procedural audio feedback.",
+      "Check the creator's X post for original prompting context."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2119870965106483384",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Voxel Engine on Spawn",
+      "url": "https://www.spawn.co/@mattshumer/voxel-engine",
+      "kind": "playable",
+      "note": "Hosted Spawn browser build verified HTTP 200 with guest access on 2026-12-21."
+    },
+    "source": {
+      "label": "Open Spawn project page",
+      "url": "https://www.spawn.co/@mattshumer/voxel-engine",
+      "scope": "unverified-project",
+      "note": "Hosted Spawn showcase; no standalone GitHub repository is linked. GameMap verified HTTP 200 and visually reviewed the gameplay frame."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2119870965106483384",
+      "note": "Creator @mattshumer_'s X post for Voxel Engine; attributed to Claude Fable 5.2 in yldm-ai/awesome-vibe-games (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "patchwork-quilt-3d",
+    "title": "Patchwork Quilt",
+    "description": "Explore a tactile stitched-fabric 3D diorama resting on a green sewing cutting mat, complete with giant crafting scissors, fabric trees, and a straw-hat protagonist in stop-motion style.",
+    "engine": "WebGL · Patch browser runtime · 3D diorama",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @BlendiByl shared this quilted toy-world showcase on X and Patch; the Vibe Arcade index attributes it to Claude Fable 5.2 (checked 2026-12-21; 669 likes recorded).",
+    "steps": [
+      "Open the Patch build and steer the straw-hat character across the quilted meadow tiles.",
+      "Study how stitching patterns, cloth shading, and oversized craft-desk props create a cohesive stop-motion miniature aesthetic.",
+      "Visit the creator's X post for release notes and community feedback."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2120746541636047347",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Patchwork Quilt on Patch",
+      "url": "https://patch.gg/blendi/patchwork-quilt",
+      "kind": "playable",
+      "note": "Hosted Patch browser build verified HTTP 200 with guest access on 2026-12-21."
+    },
+    "source": {
+      "label": "Open Patch project page",
+      "url": "https://patch.gg/blendi/patchwork-quilt",
+      "scope": "unverified-project",
+      "note": "Hosted browser build on patch.gg without a separate GitHub repository. GameMap verified HTTP 200 and visually reviewed the gameplay frame."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2120746541636047347",
+      "note": "Creator @BlendiByl's X post for Patchwork Quilt; attributed to Claude Fable 5.2 in yldm-ai/awesome-vibe-games (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "siege-wing",
+    "title": "Siege Wing",
+    "description": "Pilot a modern attack helicopter straight into a medieval battlefield, unleashing cannons, rockets, and guided missiles against ranked infantry formations, ballistas, and stone fortresses.",
+    "engine": "Three.js · WebGL · itch.io HTML5",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @builderjaydub published Siege Wing on itch.io and X; the Vibe Arcade index attributes the build to Claude Fable 5.2 (checked 2026-12-21; 576 likes recorded).",
+    "steps": [
+      "Launch Siege Wing in the browser on itch.io and practice banking and hovering over the medieval field.",
+      "Switch between chain gun, rocket pods, and missiles while tracking enemy formations on the radar HUD.",
+      "Inspect the creator's X post and itch.io page for updates and design context."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2120223731520040966",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Siege Wing on itch.io",
+      "url": "https://bannerfall.itch.io/siege-wing",
+      "kind": "playable",
+      "note": "Live itch.io browser build verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open itch.io release page",
+      "url": "https://bannerfall.itch.io/siege-wing",
+      "scope": "unverified-project",
+      "note": "Hosted itch.io release without a public source repository. GameMap verified HTTP 200 and visually inspected the gameplay frame."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2120223731520040966",
+      "note": "Creator @builderjaydub's X post introducing Siege Wing; attributed to Claude Fable 5.2 in yldm-ai/awesome-vibe-games (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs",
+      "itch-io"
+    ]
+  },
+  {
+    "id": "gotten-away-grimsby-manor",
+    "title": "I Would Have Gotten Away With It",
+    "description": "A cel-shaded reverse Scooby-Doo mystery set inside spooky Grimsby Manor: play as the costumed villain setting traps and scaring off the meddling teen sleuths before they unmask you.",
+    "engine": "Three.js · cel-shaded WebGL · browser",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @emollick published this cel-shaded browser game on X and Netlify; the Vibe Arcade index attributes it to Claude Fable 5.2 (checked 2026-12-21; 518 likes recorded).",
+    "steps": [
+      "Open the Netlify build and explore the grounds and halls of Grimsby Manor.",
+      "Trigger spooky props and chase patterns to frighten the visiting investigators before they expose your disguise.",
+      "Check @emollick's X post for notes on designing a playable genre inversion with AI."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2119876449494540554",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play I Would Have Gotten Away With It",
+      "url": "https://i-would-have-gotten-away-with-it.netlify.app/",
+      "kind": "playable",
+      "note": "Live Netlify HTTPS build verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted Netlify deployment",
+      "url": "https://i-would-have-gotten-away-with-it.netlify.app/",
+      "scope": "unverified-project",
+      "note": "Hosted browser build without a public GitHub repository. GameMap verified HTTP 200 and visually inspected the gameplay frame."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2119876449494540554",
+      "note": "Creator @emollick's X post for I Would Have Gotten Away With It; attributed to Claude Fable 5.2 in yldm-ai/awesome-vibe-games (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "childhood-rug-racer",
+    "title": "Childhood Rug Racer",
+    "description": "Race brick-built toy cars and miniature vans across a nostalgic printed play-rug town lined with wooden block towers, boost pads, lap timers, and an overhead rug minimap.",
+    "engine": "Three.js · WebGL · Cloudflare Pages",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @noclipepe shared this play-rug racer on X as a direct GPT-6.2 Sol vs Claude Fable 5.2 build showcase (checked 2026-12-21; 428 likes recorded in Vibe Arcade).",
+    "steps": [
+      "Open the live Cloudflare Pages demo, choose a track or car skin, and press Enter to start a 3-lap race.",
+      "Steer through the painted rug intersections, trigger boosts when the meter fills, and track rival toy cars on the corner rug minimap.",
+      "Read @noclipepe's X thread comparing how different frontier models built the same concept."
+    ],
+    "tutorial": {
+      "label": "Read creator X comparison post",
+      "url": "https://x.com/i/status/2119728047754547326",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Childhood Rug Racer",
+      "url": "https://noclipepe.pages.dev/rug/",
+      "kind": "playable",
+      "note": "Live Cloudflare Pages build verified HTTP 200 and browser-captured in active race countdown on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted Cloudflare Pages build",
+      "url": "https://noclipepe.pages.dev/rug/",
+      "scope": "unverified-project",
+      "note": "Hosted web build without a linked public source repository. GameMap captured an in-race browser frame and checked HTTP 200."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2119728047754547326",
+      "note": "Creator @noclipepe's X post comparing GPT-6.2 Sol and Claude Fable 5.2 builds of Childhood Rug Racer (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "cloud-stunt-3d",
+    "title": "Cloud Stunt 3D",
+    "description": "A playful cel-shaded WebGL 3D sky stunt showcase where a pelican pedals a bicycle atop the wing of a speeding biplane above rolling clouds alongside quirky animal passengers.",
+    "engine": "Three.js · WebGL · GitHub Pages",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @jev_chat shared Cloud Stunt 3D on X stating it was generated in 30 minutes with Claude Fable 5.2 (checked 2026-12-21; 327 likes recorded), and published the public GitHub Pages repository.",
+    "steps": [
+      "Open the GitHub Pages demo to watch and interact with the cel-shaded biplane wing-walking stunt scene.",
+      "Inspect the public GitHub repository to study how procedural 3D characters, outlines, and animations are assembled.",
+      "Check license terms before reusing code, as no explicit SPDX license file was detected on GitHub on 2026-12-21."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2120015641151426838",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Cloud Stunt 3D",
+      "url": "https://finderchangchang.github.io/cloud-stunt-3d/",
+      "kind": "playable",
+      "note": "Live GitHub Pages deployment verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open GitHub repository",
+      "url": "https://github.com/finderchangchang/cloud-stunt-3d",
+      "scope": "unverified-project",
+      "note": "Public GitHub repository verified on 2026-12-21 (no explicit license file detected; default copyright applies unless clarified). GameMap did not build locally."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2120015641151426838",
+      "note": "Creator @jev_chat's X post for Cloud Stunt 3D; attributed to Claude Fable 5.2 in yldm-ai/awesome-vibe-games (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "hogwarts-royale-spawn",
+    "title": "Hogwarts Royale",
+    "description": "Sprint and cast spells atop a speeding red steam express thundering across a dramatic cliffside stone viaduct in a 3D wizard-school battle royale built from a one-line prompt.",
+    "engine": "WebGL · Spawn browser runtime · 3D action",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @mattshumer_ shared Hogwarts Royale on Spawn and X as a one-line prompt build attributed to Claude Fable 5.2 in Vibe Arcade (checked 2026-12-21; 311 likes recorded).",
+    "steps": [
+      "Open the Spawn build and run along the roof of the moving express train.",
+      "Observe how scrolling viaduct scenery, spell effects, and moving-train physics create high-energy 3D set pieces.",
+      "Review the creator's X post for prompt background."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2119872098306810226",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Hogwarts Royale on Spawn",
+      "url": "https://www.spawn.co/@mattshumer/hogwarts-royale",
+      "kind": "playable",
+      "note": "Hosted Spawn browser build verified HTTP 200 with guest access on 2026-12-21."
+    },
+    "source": {
+      "label": "Open Spawn project page",
+      "url": "https://www.spawn.co/@mattshumer/hogwarts-royale",
+      "scope": "unverified-project",
+      "note": "Hosted Spawn build without a separate public repository. GameMap verified HTTP 200 and visually inspected the gameplay frame."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2119872098306810226",
+      "note": "Creator @mattshumer_'s X post introducing Hogwarts Royale; attributed to Claude Fable 5.2 in yldm-ai/awesome-vibe-games (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "maad-maxxing",
+    "title": "Maad Maxxing",
+    "description": "High-octane desert wasteland vehicular combat across three playable stages built with 100% procedural code and zero external 3D models or textures using Three.js and WebGPU.",
+    "engine": "Three.js · WebGPU · procedural 3D",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @Andrew_Blumson showcased Maad Maxxing on X as a 100%-code, zero-asset Three.js + WebGPU build; Vibe Arcade attributes it to Claude Fable 5.2 (checked 2026-12-21; 249 likes recorded).",
+    "steps": [
+      "Open the Vercel deployment in a WebGPU-capable browser and drive through the opening wasteland convoy stages.",
+      "Pay attention to procedural vehicle meshes, dust plumes, and mid-air explosion debris generated without external asset files.",
+      "Read the creator's X post for notes on combining Three.js WebGPU rendering with AI code generation."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2120599812512833557",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Maad Maxxing",
+      "url": "https://maad-maxxing.vercel.app",
+      "kind": "playable",
+      "note": "Live Vercel HTTPS build verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted Vercel build",
+      "url": "https://maad-maxxing.vercel.app",
+      "scope": "unverified-project",
+      "note": "Hosted browser release without a public GitHub repository linked from the post. GameMap verified HTTP 200 and visually inspected the gameplay frame."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2120599812512833557",
+      "note": "Creator @Andrew_Blumson's X post for Maad Maxxing; attributed to Claude Fable 5.2 in yldm-ai/awesome-vibe-games (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "rambo-dino",
+    "title": "Rambo Dino",
+    "description": "Reimagines the classic Chrome offline T-Rex runner as a crisp 3D desert action game featuring a red-bandana dinosaur, dynamic ground shadows, cacti obstacles, and action combat.",
+    "engine": "Three.js · WebGL · browser",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @noclipepe shared Rambo Dino on X; Vibe Arcade attributes this 3D action remake to Claude Fable 5.2 (checked 2026-12-21; 180 likes recorded).",
+    "steps": [
+      "Open the live web build and sprint across the sunlit 3D desert avoiding cacti and incoming hazards.",
+      "Compare how third-person 3D depth, cast shadows, and combat actions elevate the familiar side-scrolling runner loop.",
+      "Check @noclipepe's X post for creation notes and follow-up experiments."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2119927838321328577",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Rambo Dino",
+      "url": "https://noclipepe.com/dino/",
+      "kind": "playable",
+      "note": "Live HTTPS browser build verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted game page",
+      "url": "https://noclipepe.com/dino/",
+      "scope": "unverified-project",
+      "note": "Hosted browser release without a public GitHub repository. GameMap verified HTTP 200 and visually inspected the gameplay frame."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2119927838321328577",
+      "note": "Creator @noclipepe's X post showcasing Rambo Dino; attributed to Claude Fable 5.2 in yldm-ai/awesome-vibe-games (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "skyflare-alpine",
+    "title": "Skyflare",
+    "description": "High-speed 3D fighter-jet air combat above snow-capped Alpine peaks, equipped with missile lock-on reticles, radar tracking, scatter swarms, afterburners, and bomber-intercept missions.",
+    "engine": "Three.js · WebGL · Vercel",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @AugustCastilIo published Skyflare on X noting it was built in three hours with Claude Fable 5.2 (checked 2026-12-21; 128 likes recorded in Vibe Arcade).",
+    "steps": [
+      "Open the Vercel demo, bank across the snowy mountain ridges, and intercept the five incoming bombers.",
+      "Watch how missile lock boxes, radar bearings, and afterburner trails communicate 3D target position at high speed.",
+      "Read @AugustCastilIo's X post for notes on the three-hour AI game build."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2120290751502581879",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Skyflare",
+      "url": "https://skyflare-game.vercel.app",
+      "kind": "playable",
+      "note": "Live Vercel HTTPS build verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted Vercel build",
+      "url": "https://skyflare-game.vercel.app",
+      "scope": "unverified-project",
+      "note": "Hosted browser release without a public GitHub repository. GameMap verified HTTP 200 and visually inspected the gameplay frame."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2120290751502581879",
+      "note": "Creator @AugustCastilIo's X post for Skyflare; attributed to Claude Fable 5.2 in yldm-ai/awesome-vibe-games (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "feed-the-backrooms",
+    "title": "Feed the Backrooms",
+    "description": "A reverse first-person 3D horror game set in dimly lit Backrooms corridors where you stalk human explorers as the clawed monster, managing stamina and ambushes.",
+    "engine": "Three.js · WebGL · Vercel",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @LexnLin posted Feed the Backrooms on X; Vibe Arcade attributes this browser horror game to Claude Fable 5.2 (checked 2026-12-21; 96 likes recorded).",
+    "steps": [
+      "Open the Vercel demo and navigate the yellowed fluorescent corridors from the monster's first-person view.",
+      "Track lost explorers through hallways while balancing stamina and ambush timing.",
+      "Check @LexnLin's X post for original release details."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2119966127149429093",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Feed the Backrooms",
+      "url": "https://feed-backrooms.vercel.app",
+      "kind": "playable",
+      "note": "Live Vercel HTTPS build verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted Vercel build",
+      "url": "https://feed-backrooms.vercel.app",
+      "scope": "unverified-project",
+      "note": "Hosted browser release without a public GitHub repository. GameMap verified HTTP 200 and visually inspected the gameplay frame."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2119966127149429093",
+      "note": "Creator @LexnLin's X post for Feed the Backrooms; attributed to Claude Fable 5.2 in yldm-ai/awesome-vibe-games (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "tilt-labyrinth",
+    "title": "Tilt Labyrinth",
+    "description": "A tactile walnut-and-oak 3D wooden marble labyrinth with brass tilt knobs, realistic grain shading, spirit-level indicator, and precise steel-ball rolling physics built in roughly 2,000 lines of Three.js.",
+    "engine": "Three.js · WebGL · custom physics",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @mylifcc shared Tilt Labyrinth on X describing it as roughly 2,000 lines of Three.js; Vibe Arcade attributes it to Claude Fable 5.2 (checked 2026-12-21).",
+    "steps": [
+      "Open the hosted browser build and tilt the wooden tray with your mouse or mobile accelerometer to guide the chrome ball past every pitfall.",
+      "Watch the animated brass control knobs and corner bubble level respond in real time to your board tilt.",
+      "Check @mylifcc's X post for notes on the compact Three.js material and physics implementation."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2120054646282870910",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Tilt Labyrinth",
+      "url": "https://blog.silencestar.com/posts/tilt-labyrinth/play/",
+      "kind": "playable",
+      "note": "Live HTTPS browser build verified HTTP 200 and browser-captured in active Level 1 play on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted creator play page",
+      "url": "https://blog.silencestar.com/posts/tilt-labyrinth/play/",
+      "scope": "unverified-project",
+      "note": "Creator-hosted web build without a separate public GitHub repo linked. GameMap captured an active gameplay frame via headless Chrome."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2120054646282870910",
+      "note": "Creator @mylifcc's X post for Tilt Labyrinth; attributed to Claude Fable 5.2 in yldm-ai/awesome-vibe-games (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "the-vast-horizon",
+    "title": "The Vast Horizon",
+    "description": "A painterly shared-world multiplayer surfing experience on a vast sky-mirror lake dotted with ancient stone pillars, where typing a single word reshapes the shared atmosphere for every surfer.",
+    "engine": "Three.js · multiplayer WebGL · Vercel",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @OdinLovis shared The Vast Horizon on X; Vibe Arcade attributes this multiplayer browser world to Claude Fable 5.2 (checked 2026-12-21).",
+    "steps": [
+      "Open the Vercel build and glide across the mirror-like lake alongside other live surfers.",
+      "Type a word prompt in-game to see how shared lighting, weather, and lake mood transform dynamically.",
+      "Read @OdinLovis's X post for context on the shared-world architecture."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2120198469755503091",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play The Vast Horizon",
+      "url": "https://the-vast-horizon.vercel.app",
+      "kind": "playable",
+      "note": "Live Vercel HTTPS build verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted Vercel build",
+      "url": "https://the-vast-horizon.vercel.app",
+      "scope": "unverified-project",
+      "note": "Hosted browser release without a linked public source repository. GameMap verified HTTP 200 and visually inspected the gameplay frame."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2120198469755503091",
+      "note": "Creator @OdinLovis's X post for The Vast Horizon; attributed to Claude Fable 5.2 in yldm-ai/awesome-vibe-games (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "dead-headway",
+    "title": "Dead Headway",
+    "description": "A gritty first-person 3D survival-horror shooter built for speedrunning through a flooded, abandoned transit relay wing with wet tile reflections, compass objectives, and weapon combat.",
+    "engine": "Three.js · WebGL · Vercel",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @AugustCastilIo published Dead Headway on X; Vibe Arcade attributes this browser FPS to Claude Fable 5.2 (checked 2026-12-21).",
+    "steps": [
+      "Open the Vercel demo and navigate the north service wing to restore traction power.",
+      "Use the top compass, radar minimap, and firearm loadout to clear rooms quickly for speedrun times.",
+      "Inspect @AugustCastilIo's X post for creator notes on atmosphere and pacing."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2120628693420904489",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Dead Headway",
+      "url": "https://dead-headway.vercel.app",
+      "kind": "playable",
+      "note": "Live Vercel HTTPS build verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted Vercel build",
+      "url": "https://dead-headway.vercel.app",
+      "scope": "unverified-project",
+      "note": "Hosted browser release without a linked public GitHub repository. GameMap verified HTTP 200 and visually inspected the gameplay frame."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2120628693420904489",
+      "note": "Creator @AugustCastilIo's X post for Dead Headway; attributed to Claude Fable 5.2 in yldm-ai/awesome-vibe-games (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "vippi-tactical-fps",
+    "title": "Vippi",
+    "description": "Fast-paced rainy-night tactical 3D arcade FPS in the browser featuring holographic aim-down-sights optics, wet asphalt neon reflections, streak bonuses, killfeeds, and a tactical minimap.",
+    "engine": "Three.js · WebGL · Vercel",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @Shrit1401 showcased Vippi on X; Vibe Arcade attributes this browser tactical shooter to Claude Fable 5.2 (checked 2026-12-21).",
+    "steps": [
+      "Open the Vercel build and engage enemy waves across the rain-slicked street arena.",
+      "Test holographic aim-down-sights shooting, headshot streaks, and radar awareness.",
+      "Check @Shrit1401's X post for original release notes."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2120060593763926314",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Vippi",
+      "url": "https://vippi.vercel.app/",
+      "kind": "playable",
+      "note": "Live Vercel HTTPS build verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted Vercel build",
+      "url": "https://vippi.vercel.app/",
+      "scope": "unverified-project",
+      "note": "Hosted browser release without a public GitHub repository. GameMap verified HTTP 200 and visually inspected the gameplay frame."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2120060593763926314",
+      "note": "Creator @Shrit1401's X post for Vippi; attributed to Claude Fable 5.2 in yldm-ai/awesome-vibe-games (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "stonehenge-solstice",
+    "title": "Stonehenge Solstice",
+    "description": "An interactive single-file Three.js 3D simulation of Stonehenge where you scrub the sun across the sky to watch swaying grass, real-time megalith shadows, and midsummer solstice alignments.",
+    "engine": "Three.js · single-file HTML · MIT",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @MeltTheManual published this single-file Three.js scene on GitHub (MIT) and X; Vibe Arcade attributes it to Claude Fable 5.2 (checked 2026-12-21).",
+    "steps": [
+      "Open the GitHub Pages demo and toggle between Midday, Sunset, and free orbit views around the stone circle.",
+      "Observe how instanced grass, atmospheric sky light, and long shadows align with the Heel Stone axis.",
+      "Inspect the MIT-licensed single-file HTML source on GitHub to study compact procedural 3D environment techniques."
+    ],
+    "tutorial": {
+      "label": "Read creator X showcase post",
+      "url": "https://x.com/i/status/2119926820963532984",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Stonehenge Solstice",
+      "url": "https://meltthemanual.github.io/stonehenge-solstice/",
+      "kind": "playable",
+      "note": "Live GitHub Pages deployment verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open MIT GitHub repository",
+      "url": "https://github.com/meltthemanual/stonehenge-solstice",
+      "scope": "unverified-project",
+      "note": "MIT-licensed public GitHub repository verified on 2026-12-21. GameMap verified repository metadata and live deployment without running a local build."
+    },
+    "evidence": {
+      "label": "Inspect creator X post",
+      "url": "https://x.com/i/status/2119926820963532984",
+      "note": "Creator @MeltTheManual's X post for Stonehenge Solstice; attributed to Claude Fable 5.2 in yldm-ai/awesome-vibe-games (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "tiny-skies-vibejam",
+    "title": "Tiny Skies",
+    "description": "Vibe Jam 2026 Most Polished award winner: explore a vibrant miniature spherical planet by biplane, magic carpet, or boat alongside other online flyers, soaring past hot-air balloons and island lighthouses.",
+    "engine": "Three.js · multiplayer WebGL · Vercel",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The live title screen on tinyskies.vercel.app explicitly discloses: 'Built with Cursor, Music by Suno, SFX by ElevenLabs, 3D Assets by Tripo3D.' Winner of the Vibe Jam 2026 Most Polished award (21,068 portal visits recorded on vibejam.com; checked 2026-12-21).",
+    "steps": [
+      "Open Tiny Skies, click GO! to launch the biplane, and bank around the curved miniature planet.",
+      "Pass through checkered sky rings and discover villages, volcanoes, and fellow multiplayer pilots.",
+      "Note how Cursor code, Tripo3D props, Suno music, and ElevenLabs audio combine into a cohesive cozy art direction."
+    ],
+    "tutorial": {
+      "label": "View Vibe Jam 2026 official showcase",
+      "url": "https://vibejam.com/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Tiny Skies",
+      "url": "https://tinyskies.vercel.app/",
+      "kind": "playable",
+      "note": "Live Vercel HTTPS build verified HTTP 200 and browser-captured in active flight on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted game page",
+      "url": "https://tinyskies.vercel.app/",
+      "scope": "unverified-project",
+      "note": "Hosted Vibe Jam 2026 release; source repository is not publicly linked. GameMap captured an active gameplay frame via headless Chrome."
+    },
+    "evidence": {
+      "label": "Inspect on-page AI credits and Vibe Jam record",
+      "url": "https://tinyskies.vercel.app/",
+      "note": "On-page footer directly credits Cursor, Suno, ElevenLabs, and Tripo3D; listed on vibejam.com with 21,068 portal entries and cited as Vibe Jam 2026 Most Polished winner (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs",
+      "cursor",
+      "suno",
+      "elevenlabs-sfx",
+      "tripo-generation-api"
+    ]
+  },
+  {
+    "id": "eyrie-vibejam",
+    "title": "Eyrie",
+    "description": "Vibe Jam 2026 Most Atmospheric award winner by slow chaz: a drop-in co-op 3D wave roguelike with striking hand-inked Moebius-inspired cel shading where players catch spirits, feed the shrine, and confront the obelisk.",
+    "engine": "Three.js · inked cel-shaded WebGL · browser",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Submitted to Vibe Jam 2026 (where AI must write most of the code) and awarded Most Atmospheric; listed on vibejam.com (1,024 portal visits) and awesome-ai-built-games (checked 2026-12-21). Specific AI coding client is not separately named on the game page.",
+    "steps": [
+      "Open Eyrie, enter a callsign, and press Enter to spawn above the hand-inked desert shrine.",
+      "Explore the plateau, talk to the keeper, and begin a co-op wave run defending the shrine.",
+      "Study how bold ink outlines, warm ochre terrain, and a clean pastel sky achieve standout atmosphere without heavy PBR textures."
+    ],
+    "tutorial": {
+      "label": "View Vibe Jam 2026 official showcase",
+      "url": "https://vibejam.com/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Eyrie",
+      "url": "https://playeyrie.com/",
+      "kind": "playable",
+      "note": "Live HTTPS build verified HTTP 200 and browser-captured in-world on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted game page",
+      "url": "https://playeyrie.com/",
+      "scope": "unverified-project",
+      "note": "Hosted Vibe Jam 2026 build without a public source repository. GameMap captured an in-world gameplay frame via headless Chrome."
+    },
+    "evidence": {
+      "label": "Inspect Vibe Jam 2026 official showcase",
+      "url": "https://vibejam.com/",
+      "note": "Official Vibe Jam 2026 entry (playeyrie.com listed on vibejam.com with 1,024 portal entries; Vibe Jam requires AI-built code; checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "kanso-bonsai",
+    "title": "Kanso",
+    "description": "Vibe Jam 2026 Most Zen award winner by skelly: cultivate living digital bonsai trees in a misty raked-gravel Japanese Zen garden with watering, pruning, trimming, wiring, and stone decorations.",
+    "engine": "Three.js · WebGL · browser",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Submitted to Vibe Jam 2026 (AI-built game jam) and awarded Most Zen; listed on vibejam.com (803 portal visits) and awesome-ai-built-games (checked 2026-12-21). Specific AI coding model is not separately named on the site.",
+    "steps": [
+      "Open Kanso, pick a tree species such as Ame Pine or Cherry Blossom, and place it in the Zen Garden.",
+      "Use the bottom Water, Prune, Trim, Wire, and Decorate tools while orbiting the raked-sand courtyard.",
+      "Switch lighting moods along the top bar and advance days to watch your bonsai grow."
+    ],
+    "tutorial": {
+      "label": "View Vibe Jam 2026 official showcase",
+      "url": "https://vibejam.com/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Kanso",
+      "url": "https://www.kansogame.com/",
+      "kind": "playable",
+      "note": "Live HTTPS build verified HTTP 200 and browser-captured in active Zen Garden mode on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted game page",
+      "url": "https://www.kansogame.com/",
+      "scope": "unverified-project",
+      "note": "Hosted Vibe Jam 2026 build without a public source repository. GameMap captured an active Zen Garden frame via headless Chrome."
+    },
+    "evidence": {
+      "label": "Inspect Vibe Jam 2026 official showcase",
+      "url": "https://vibejam.com/",
+      "note": "Official Vibe Jam 2026 entry (kansogame.com listed on vibejam.com with 803 portal entries; Vibe Jam requires AI-built code; checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "undersphere-vibejam",
+    "title": "Undersphere",
+    "description": "Vibe Jam 2026 Unique Concept award winner: a stylized monochrome comic-ink multiplayer 3D FPS fought on the curved inner surface of a hollow sphere where gravity wraps around the horizon.",
+    "engine": "Three.js · comic-ink WebGL · multiplayer",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Official Vibe Jam 2026 entry (AI-built game jam) awarded Unique Concept; listed on vibejam.com (1,264 portal visits) and awesome-ai-built-games (checked 2026-12-21). Specific AI coding client is not separately named on the site.",
+    "steps": [
+      "Open Undersphere and look upward to see the rest of the arena curving overhead across the hollow sphere.",
+      "Test movement, rifle aiming, and line-of-sight combat across inverted spherical gravity.",
+      "Note how high-contrast monochrome ink shaders keep inverted-world depth readable at a glance."
+    ],
+    "tutorial": {
+      "label": "View Vibe Jam 2026 official showcase",
+      "url": "https://vibejam.com/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Undersphere",
+      "url": "https://playundersphere.com/",
+      "kind": "playable",
+      "note": "Live HTTPS build verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted game page",
+      "url": "https://playundersphere.com/",
+      "scope": "unverified-project",
+      "note": "Hosted Vibe Jam 2026 build without a public source repository. GameMap verified HTTP 200 and visually inspected the creator's gameplay screenshot."
+    },
+    "evidence": {
+      "label": "Inspect Vibe Jam 2026 official showcase",
+      "url": "https://vibejam.com/",
+      "note": "Official Vibe Jam 2026 entry (playundersphere.com listed on vibejam.com with 1,264 portal entries; checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs"
+    ]
+  },
+  {
+    "id": "full-send-vibejam",
+    "title": "FULL SEND",
+    "description": "Vibe Jam 2026 Most Portal Transfers award winner by @dvassallo: an instant-loading top-down multiplayer racer using OpenStreetMap road scenery, live ghost rivals, skid physics, and millisecond lap leaderboards.",
+    "engine": "HTML5 Canvas · OpenStreetMap · multiplayer",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Official Vibe Jam 2026 entry (53,256 portal transfers recorded on vibejam.com — highest in the jam) awarded Most Portal Transfers (checked 2026-12-21). Specific AI coding client is not separately listed on the play page.",
+    "steps": [
+      "Open fullsend.game and accelerate immediately around the OpenStreetMap circuit against live ghost cars.",
+      "Monitor speed (MPH), 8-speed gear shifts, drift marks, and millisecond sector splits on the leaderboard.",
+      "Observe how instant load time and synchronous ghost racing drive high repeat replayability."
+    ],
+    "tutorial": {
+      "label": "View Vibe Jam 2026 official showcase",
+      "url": "https://vibejam.com/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play FULL SEND",
+      "url": "https://fullsend.game/",
+      "kind": "playable",
+      "note": "Live HTTPS build verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted game page",
+      "url": "https://fullsend.game/",
+      "scope": "unverified-project",
+      "note": "Hosted Vibe Jam 2026 release without a public source repository. GameMap verified HTTP 200 and visually inspected the creator's gameplay screenshot."
+    },
+    "evidence": {
+      "label": "Inspect Vibe Jam 2026 official showcase",
+      "url": "https://vibejam.com/",
+      "note": "Official Vibe Jam 2026 entry (fullsend.game listed on vibejam.com with 53,256 portal transfers; checked 2026-12-21)."
+    },
+    "resourceIds": []
+  },
+  {
+    "id": "great-taxi-assignment",
+    "title": "The Great Taxi Assignment",
+    "description": "Vibe Jam 2025 winner by Tomas Bencko: a sunset GTA-style 3D taxi game across palm-lined Vibe City with custom radio stations, satirical roadside billboards, radar minimap, and timed passenger fares.",
+    "engine": "Three.js · WebGL · Netlify",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "The in-game welcome screen explicitly discloses: '99% of code was AI generated (Cursor AI + Claude Sonnet 3.7). 2D art was created using GPT-4o. Music was created using Suno AI. Sound effects were created using ElevenLabs. Created by Tomas Bencko during Vibe Jam 2025 in 60 hours.' (checked 2026-12-21).",
+    "steps": [
+      "Open the Netlify build, read the on-screen 60-hour AI tool breakdown, and click Start playing!.",
+      "Drive down sunset Vibe City using WASD, tune the in-car radio, and follow blue passenger dots on the radar minimap.",
+      "Examine how a multi-model pipeline (Cursor + Claude code, GPT-4o billboards, Suno radio tracks, ElevenLabs SFX) fits together."
+    ],
+    "tutorial": {
+      "label": "Read in-game AI disclosure",
+      "url": "https://great-taxi-assignment.netlify.app/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play The Great Taxi Assignment",
+      "url": "https://great-taxi-assignment.netlify.app/",
+      "kind": "playable",
+      "note": "Live Netlify HTTPS build verified HTTP 200 and browser-captured while driving at 55 km/h on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted Netlify deployment",
+      "url": "https://great-taxi-assignment.netlify.app/",
+      "scope": "unverified-project",
+      "note": "Hosted Vibe Jam 2025 release without a public GitHub repository. GameMap captured an active driving frame via headless Chrome."
+    },
+    "evidence": {
+      "label": "Inspect on-page AI workflow disclosure",
+      "url": "https://great-taxi-assignment.netlify.app/",
+      "note": "Creator Tomas Bencko's in-game modal directly credits Cursor AI, Claude Sonnet 3.7, GPT-4o, Suno AI, and ElevenLabs during Vibe Jam 2025 (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs",
+      "cursor",
+      "suno",
+      "elevenlabs-sfx"
+    ]
+  },
+  {
+    "id": "vector-tango-atc",
+    "title": "Vector Tango",
+    "description": "Vibe Jam 2025 3rd place winner: a crisp 3D island air-traffic control simulator where you guide approaching aircraft onto color-coded runways while monitoring a rotating radar scope and airspace rings.",
+    "engine": "Three.js · WebGL · browser",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The play page metadata directly references Cursor and Vibe Jam 2025, where Vector Tango placed 3rd overall (checked 2026-12-21).",
+    "steps": [
+      "Open Vector Tango and click START GAME to enter the 3D island airspace.",
+      "Toggle Overlays, Radar, and Speed controls while guiding incoming aircraft into the blue, red, and yellow landing cones.",
+      "Study how a live 2D radar scope pairs with a 3D terrain diorama for clean spatial awareness."
+    ],
+    "tutorial": {
+      "label": "Open hosted build and jam badge",
+      "url": "https://www.vector-tango.com/play/",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Vector Tango",
+      "url": "https://www.vector-tango.com/play/",
+      "kind": "playable",
+      "note": "Live HTTPS build verified HTTP 200 and browser-captured in active ATC play on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted game page",
+      "url": "https://www.vector-tango.com/play/",
+      "scope": "unverified-project",
+      "note": "Hosted Vibe Jam 2025 release without a linked public GitHub repository. GameMap captured an active gameplay frame via headless Chrome."
+    },
+    "evidence": {
+      "label": "Inspect Vibe Jam 2025 game page",
+      "url": "https://www.vector-tango.com/play/",
+      "note": "Play page displays the Vibe Jam 2025 badge and references Cursor in page metadata (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs",
+      "cursor"
+    ]
+  },
+  {
+    "id": "openaero-dfw",
+    "title": "OpenAero DFW",
+    "description": "Real-world Dallas-Fort Worth Three.js flight simulator built and maintained by scheduled Claude Code routines, featuring real satellite imagery, PAPI glideslope coaching, live METAR wind, and a full pitch-ladder HUD.",
+    "engine": "Three.js · WebGL · MIT open source",
+    "track": "3d",
+    "category": "ai-generated",
+    "aiUse": "Creator @mutaaf documents in the public MIT repository README (#built-and-run-by-agents) and awesome-ai-built-games PR #136 that OpenAero DFW is developed and groomed by three scheduled Claude Code routines whose prompts are versioned in agents/prompts (checked 2026-12-21).",
+    "steps": [
+      "Open OpenAero DFW and fly a final approach into Dallas-Fort Worth using the HUD pitch ladder and PAPI lights.",
+      "Inspect the MIT GitHub repository's agents/prompts directory to study how scheduled autonomous Claude Code routines maintain a live 3D sim.",
+      "Review how real-world terrain tiles and aviation instrumentation are structured cleanly in Three.js."
+    ],
+    "tutorial": {
+      "label": "Read agent prompts and build docs",
+      "url": "https://github.com/mutaaf/openaero-dfw#built-and-run-by-agents",
+      "kind": "build-log"
+    },
+    "demo": {
+      "label": "Play OpenAero DFW",
+      "url": "https://mutaafaziz.com/openaero/",
+      "kind": "playable",
+      "note": "Live HTTPS browser build verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open MIT GitHub repository",
+      "url": "https://github.com/mutaaf/openaero-dfw",
+      "scope": "unverified-project",
+      "note": "MIT-licensed public repository verified on 2026-12-21. GameMap verified repo metadata and live URL without compiling locally."
+    },
+    "evidence": {
+      "label": "Inspect creator PR #136 and README",
+      "url": "https://github.com/mutaaf/openaero-dfw#built-and-run-by-agents",
+      "note": "Creator @mutaaf's README section and versioned agents/prompts directory documenting three scheduled Claude Code routines (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs",
+      "claude-code"
+    ]
+  },
+  {
+    "id": "concordia-space-city",
+    "title": "Concordia",
+    "description": "Explore the curved interior of a rotating Kalpana One O'Neill cylinder space habitat in Three.js, walking along sandy beaches and lakes while the opposite skyline arches overhead.",
+    "engine": "Three.js · WebGL · browser",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Documented in the public Concordia site repository and awesome-ai-built-games PR #85 (submitted in #84) as built with Claude Code and Three.js (checked 2026-12-21).",
+    "steps": [
+      "Open the Concordia Explorer build and walk across the cylinder's beach shoreline.",
+      "Tilt the camera upward to inspect the curved cylindrical city skyline wrapping 360 degrees overhead.",
+      "Browse the public GitHub site repository for press notes and architectural design details."
+    ],
+    "tutorial": {
+      "label": "Read project repository and press notes",
+      "url": "https://github.com/DavidVeksler/concordia",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Explore Concordia",
+      "url": "https://concordia.davidveksler.com/explore/",
+      "kind": "playable",
+      "note": "Live HTTPS browser build verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open public site repository",
+      "url": "https://github.com/DavidVeksler/concordia",
+      "scope": "unverified-project",
+      "note": "Public site and issue-tracker repository verified on 2026-12-21 (custom license). GameMap checked live URL and visually inspected the creator's scene image."
+    },
+    "evidence": {
+      "label": "Inspect awesome-ai-built-games PR #85",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/pull/85",
+      "note": "Documents Concordia's press-page AI build disclosure and Claude Code / Three.js stack (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs",
+      "claude-code"
+    ]
+  },
+  {
+    "id": "lift-and-coast-f1",
+    "title": "Lift & Coast",
+    "description": "A feature-rich Three.js Formula 1 racing simulator featuring 20-car grids on Silverstone Circuit, tyre wear and temperature telemetry, downforce/overtake energy modes, Grand Prix, and Driving School.",
+    "engine": "Three.js · WebGL · Vercel",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator @Hussain004 published the source repository on GitHub and documented building Lift & Coast with Claude Code on Show HN (linked in awesome-ai-built-games PR #54; checked 2026-12-21).",
+    "steps": [
+      "Open Lift & Coast, press Enter on Quick Race, and launch off the Silverstone starting gantry lights.",
+      "Manage tyre temperature, grip percentage, braking zones, and Overtake energy through 3 laps against 19 rivals.",
+      "Inspect the public GitHub repository and Show HN thread for physics and race-HUD implementation details."
+    ],
+    "tutorial": {
+      "label": "Read creator Show HN launch post",
+      "url": "https://news.ycombinator.com/item?id=49840734",
+      "kind": "build-log"
+    },
+    "demo": {
+      "label": "Play Lift & Coast",
+      "url": "https://lift-and-coast.vercel.app/",
+      "kind": "playable",
+      "note": "Live Vercel HTTPS build verified HTTP 200 and browser-captured on the Silverstone starting grid on 2026-12-21."
+    },
+    "source": {
+      "label": "Open GitHub repository",
+      "url": "https://github.com/Hussain004/lift-and-coast",
+      "scope": "unverified-project",
+      "note": "Public GitHub repository verified on 2026-12-21 (no explicit license file detected). GameMap captured an active race grid frame via headless Chrome."
+    },
+    "evidence": {
+      "label": "Inspect creator Show HN post",
+      "url": "https://news.ycombinator.com/item?id=49840734",
+      "note": "Creator's Show HN launch post and awesome-ai-built-games PR #54 documenting Claude Code + Three.js development (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs",
+      "claude-code"
+    ]
+  },
+  {
+    "id": "kart-rush-3d",
+    "title": "Kart Rush",
+    "description": "Low-poly 3D arcade kart racer powered by Three.js and cannon-es physics: race animal drivers against five AI rivals across seven tracks with boost pads, a live rear-view mirror, and Grand Prix mode.",
+    "engine": "Three.js · cannon-es · GitHub Pages",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator @stevkazt self-submitted Kart Rush in awesome-ai-built-games PR #148, disclosing development with Claude Code and Three.js + cannon-es alongside the public GitHub repository (checked 2026-12-21).",
+    "steps": [
+      "Open Kart Rush, enter a racer name, pick Single Race or Grand Prix, and accelerate through the Green Valley start banner.",
+      "Use the rear-view mirror, track minimap, and boost pads while battling five AI kart drivers.",
+      "Browse the public GitHub repository to inspect how Three.js rendering pairs with cannon-es vehicle physics."
+    ],
+    "tutorial": {
+      "label": "Read creator PR #148 submission",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/pull/148",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Kart Rush",
+      "url": "https://stevkazt.github.io/kart-rush/",
+      "kind": "playable",
+      "note": "Live GitHub Pages build verified HTTP 200 and browser-captured in active Lap 1 racing on 2026-12-21."
+    },
+    "source": {
+      "label": "Open GitHub repository",
+      "url": "https://github.com/stevkazt/kart-rush",
+      "scope": "unverified-project",
+      "note": "Public GitHub repository verified on 2026-12-21 (no explicit license file detected). GameMap captured an active race frame via headless Chrome."
+    },
+    "evidence": {
+      "label": "Inspect creator PR #148 disclosure",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/pull/148",
+      "note": "Creator @stevkazt's submission disclosing Claude Code development with Three.js and cannon-es (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs",
+      "claude-code"
+    ]
+  },
+  {
+    "id": "rookie-pool-3d",
+    "title": "Rookie Pool",
+    "description": "Photorealistic 3D American 8-ball, snooker, and Pocket Run billiards in Meridian Arena, combining Babylon.js PBR rendering, React UI, and a Rust/WebAssembly shot solver.",
+    "engine": "Babylon.js · React · Rust/WebAssembly",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator Dijedon Tahiri (@dijedontahiri) self-submitted Rookie Pool in awesome-ai-built-games issue #208, explicitly stating: 'I vibecoded the game with OpenAI Codex' using Babylon.js, React, and a Rust/WebAssembly shot solver (checked 2026-12-21).",
+    "steps": [
+      "Open Rookie Pool, click Enter clubhouse, select American 8-ball in Meridian Arena, and start a match.",
+      "Line up your break shot with the aiming line, adjust power percentage, and press Space to strike.",
+      "Try both 8-ball and Snooker modes to appreciate the crisp Babylon.js table lighting and Rust/WASM ball physics."
+    ],
+    "tutorial": {
+      "label": "Read creator issue #208 disclosure",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/issues/208",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Rookie Pool",
+      "url": "https://rookie-pool.pages.dev/",
+      "kind": "playable",
+      "note": "Live Cloudflare Pages build verified HTTP 200 and browser-captured on the Meridian Arena break shot on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted Cloudflare Pages build",
+      "url": "https://rookie-pool.pages.dev/",
+      "scope": "unverified-project",
+      "note": "Hosted web release; the GitHub repository URL referenced in issue #208 returned 404 on 2026-12-21, so source scope remains unverified-project. GameMap captured an active 8-ball table frame via headless Chrome."
+    },
+    "evidence": {
+      "label": "Inspect creator issue #208",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/issues/208",
+      "note": "Creator @dijedontahiri explicitly states building Rookie Pool with OpenAI Codex, Babylon.js, React, and Rust/WebAssembly (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "babylonjs",
+      "codex"
+    ]
+  },
+  {
+    "id": "vybeciv-4x",
+    "title": "VybeCiv",
+    "description": "A multi-scale PixiJS turn-based 4X civilization strategy game where you found cities and research tech on a hexagonal Earth until the entire planet zooms out to become a single tile of the Solar System and Galaxy.",
+    "engine": "PixiJS · HTML5 · browser",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator @albertsimondev self-submitted VybeCiv in awesome-ai-built-games issue #117 and published an itch.io devlog documenting Claude Code, Grok, PixiJS, and Suno music production (checked 2026-12-21).",
+    "steps": [
+      "Open VybeCiv and click Begin Empire to enter Turn 1 with your starting Settler and Scout on the hex map.",
+      "Found your first city, choose among 31 available technologies, and progress along The Road to Space toward the Solar System layer.",
+      "Read the creator's itch.io devlog on designing a 4X map that zooms smoothly from planetary tiles to galactic scale."
+    ],
+    "tutorial": {
+      "label": "Read creator itch.io devlog",
+      "url": "https://albertsimon.itch.io/vybeciv/devlog/1716073/making-a-4x-where-the-map-keeps-getting-bigger",
+      "kind": "build-log"
+    },
+    "demo": {
+      "label": "Play VybeCiv",
+      "url": "https://vaigames.com/vybeciv/",
+      "kind": "playable",
+      "note": "Live HTTPS build verified HTTP 200 and browser-captured on Turn 1 hex gameplay on 2026-12-21."
+    },
+    "source": {
+      "label": "Open itch.io project page",
+      "url": "https://albertsimon.itch.io/vybeciv",
+      "scope": "unverified-project",
+      "note": "Hosted web and itch.io release without a public source repository. GameMap captured an active Turn 1 gameplay frame via headless Chrome."
+    },
+    "evidence": {
+      "label": "Inspect creator issue #117 disclosure",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/issues/117",
+      "note": "Creator @albertsimondev documents Claude Code, Grok, PixiJS, and Suno in issue #117 and the linked devlog (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "pixijs",
+      "claude-code",
+      "suno"
+    ]
+  },
+  {
+    "id": "expo-tycoon-3d",
+    "title": "Expo Tycoon",
+    "description": "Grow an empty convention venue from a single booth table into a bustling 3D trade show with attendees, badge desks, coffee stands, and shared seasonal events in Three.js.",
+    "engine": "Three.js · WebGL · browser",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator @MrBeeLive self-submitted Expo Tycoon in awesome-ai-built-games issue #102, disclosing development with Claude Code and Three.js (checked 2026-12-21).",
+    "steps": [
+      "Open Expo Tycoon, click PLAY, and walk your manager across the red carpet to unlock your first exhibition table.",
+      "Expand booths, badge counters, and visitor amenities as foot traffic grows across the convention hall.",
+      "Review issue #102 for creator notes on browser-based 3D idle tycoon design."
+    ],
+    "tutorial": {
+      "label": "Read creator issue #102 submission",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/issues/102",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Expo Tycoon",
+      "url": "https://expotycoon.com/",
+      "kind": "playable",
+      "note": "Live HTTPS build verified HTTP 200 and browser-captured in active hall setup on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted game page",
+      "url": "https://expotycoon.com/",
+      "scope": "unverified-project",
+      "note": "Hosted browser release without a public source repository. GameMap captured an active gameplay frame via headless Chrome."
+    },
+    "evidence": {
+      "label": "Inspect creator issue #102",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/issues/102",
+      "note": "Creator @MrBeeLive's self-submission documenting Claude Code and Three.js (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs",
+      "claude-code"
+    ]
+  },
+  {
+    "id": "bear-wars-artillery",
+    "title": "Bear Wars",
+    "description": "A turn-based 2D artillery tactics game built with Phaser and Claude Code where squads of armed bears battle across destructible taiga cliffs and pine forests under shifting wind.",
+    "engine": "Phaser · HTML5 Canvas · multiplayer",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator @aaapi-net submitted Bear Wars in awesome-ai-built-games PR #242 stating that most of the code was written with AI coding tools (Claude Code) using Phaser (checked 2026-12-21).",
+    "steps": [
+      "Open Bear Wars, choose VS AI or local pass-and-play, and pick a taiga map such as Pine Pass.",
+      "Factor wind speed and terrain slopes into each 30-second turn as you select weapons and blast rival bears.",
+      "Check PR #242 and the VibeGamer listing for creator background."
+    ],
+    "tutorial": {
+      "label": "Read creator PR #242 submission",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/pull/242",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Bear Wars",
+      "url": "https://bearwars.org/",
+      "kind": "playable",
+      "note": "Live HTTPS build verified HTTP 200 and browser-captured in active VS AI match on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted game page",
+      "url": "https://bearwars.org/",
+      "scope": "unverified-project",
+      "note": "Hosted browser release without a public GitHub repository. GameMap captured an active battle frame via headless Chrome."
+    },
+    "evidence": {
+      "label": "Inspect creator PR #242 disclosure",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/pull/242",
+      "note": "Creator @aaapi-net states in PR #242 that most of Bear Wars was written with Claude Code and Phaser (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "phaser",
+      "claude-code"
+    ]
+  },
+  {
+    "id": "gravity-blackhole",
+    "title": "Gravity",
+    "description": "Start as a tiny pebble drifting through stardust, pull in smaller asteroids with radial gravity wells, and absorb mass across deep space until you grow into a black hole.",
+    "engine": "HTML5 Canvas · WebGL · browser",
+    "track": "2d",
+    "category": "ai-generated",
+    "aiUse": "Creator @jaydenhertz self-submitted Gravity in awesome-ai-built-games PR #152 explicitly stating that Claude Code wrote all of the code and that the title screen credits Claude Code (checked 2026-12-21).",
+    "steps": [
+      "Open Gravity, click PLAY, and steer your orbiting body with mouse or WASD across Level 1 Stardust.",
+      "Hold Space to trigger gravitational pull on smaller gravel and asteroids while avoiding larger bodies.",
+      "Watch mass thresholds and orbital rings scale smoothly from pebble to planet and black hole."
+    ],
+    "tutorial": {
+      "label": "Read creator PR #152 submission",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/pull/152",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Gravity",
+      "url": "https://gravity.hertzmc.com/",
+      "kind": "playable",
+      "note": "Live HTTPS build verified HTTP 200 and browser-captured in active Level 1 Stardust play on 2026-12-21."
+    },
+    "source": {
+      "label": "Open hosted game page",
+      "url": "https://gravity.hertzmc.com/",
+      "scope": "unverified-project",
+      "note": "Closed-source hosted browser game per creator PR #152. GameMap captured an active gameplay frame via headless Chrome."
+    },
+    "evidence": {
+      "label": "Inspect creator PR #152 disclosure",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/pull/152",
+      "note": "Creator @jaydenhertz explicitly discloses in PR #152 that Claude Code wrote all of the code (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "claude-code"
+    ]
+  },
+  {
+    "id": "ferro-magnetic-puzzle",
+    "title": "Ferro",
+    "description": "A tactile magnetic-field physics puzzle where you shepherd thousands of shimmering golden iron filings into target molds with a cursor magnet — move too fast and the filings scatter.",
+    "engine": "HTML5 Canvas · particle physics · GitHub Pages",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator @ShabSand self-submitted Ferro in awesome-ai-built-games issue #228, linking the public GitHub Pages commit history and disclosing Claude Code development (checked 2026-12-21).",
+    "steps": [
+      "Open Ferro and drag the magnetic cursor slowly near the circular chamber to align the golden iron filings.",
+      "Feel the inertia threshold where steady sweeps guide the swarm cleanly while sudden jerks break the pattern.",
+      "Check the public GitHub Pages repository commits linked in issue #228 to inspect the build history."
+    ],
+    "tutorial": {
+      "label": "Read creator issue #228 disclosure",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/issues/228",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Ferro",
+      "url": "https://shabsand.github.io/ferro/play/",
+      "kind": "playable",
+      "note": "Live GitHub Pages build verified HTTP 200 on 2026-12-21."
+    },
+    "source": {
+      "label": "Open GitHub Pages repository",
+      "url": "https://github.com/ShabSand/shabsand.github.io",
+      "scope": "unverified-project",
+      "note": "Public GitHub Pages repository verified on 2026-12-21 (no explicit license file detected). GameMap verified HTTP 200 and visually inspected the creator's gameplay image."
+    },
+    "evidence": {
+      "label": "Inspect creator issue #228",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/issues/228",
+      "note": "Creator @ShabSand's submission disclosing Claude Code development and commit provenance (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "claude-code"
+    ]
+  },
+  {
+    "id": "dou-dizhu-pocketplay",
+    "title": "Dou Dizhu (Fight the Landlord)",
+    "description": "A crisp, zero-dependency JavaScript implementation of classic three-player Chinese Dou Dizhu supporting online matchmaking, private rooms, and smart computer opponents with MIT-licensed open-source rules engines.",
+    "engine": "JavaScript · HTML5 · MIT open source",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator @bigerbigernerd self-submitted Dou Dizhu in awesome-ai-built-games issue #144, linking the MIT-licensed chinese-table-games repository and Claude Code commit history (checked 2026-12-21).",
+    "steps": [
+      "Open Dou Dizhu, choose Play the computer or Play online, and bid to become the Landlord.",
+      "Play combinations against the two AI rivals and toggle English/Chinese UI right from the top bar.",
+      "Inspect the MIT-licensed GitHub repository to study the dependency-free card-game rules and bot evaluator."
+    ],
+    "tutorial": {
+      "label": "Read creator issue #144 and commit",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/issues/144",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Dou Dizhu",
+      "url": "https://doudizhu.pocketplay.win/",
+      "kind": "playable",
+      "note": "Live HTTPS build verified HTTP 200 and browser-captured during active bidding against CPU opponents on 2026-12-21."
+    },
+    "source": {
+      "label": "Open MIT GitHub repository",
+      "url": "https://github.com/bigerbigernerd/chinese-table-games",
+      "scope": "unverified-project",
+      "note": "MIT-licensed public repository verified on 2026-12-21. GameMap captured an active game table frame via headless Chrome."
+    },
+    "evidence": {
+      "label": "Inspect creator commit and issue #144",
+      "url": "https://github.com/bigerbigernerd/chinese-table-games/commit/b74fcaff507d5905094387b08e1efe2b8f572e3d",
+      "note": "Creator @bigerbigernerd's commit and issue #144 documenting Claude Code development (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "claude-code"
+    ]
+  },
+  {
+    "id": "magical-exe-terminal",
+    "title": "MAGICAL.EXE",
+    "description": "A cozy purple-glow terminal RPG by Shirley Leng where you answer a mysterious distress call on your walk home and embark on a tactical text-MUD adventure to lift corruption from your city.",
+    "engine": "JavaScript · HTML5 terminal UI · browser",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Awesome-ai-built-games PR #79 documents that the public shirleyleng/magical-exe repository contains 50 Claude co-authored commits and a docs/CLAUDE.md context file for Claude Code, alongside Suno background music (checked 2026-12-21).",
+    "steps": [
+      "Open MAGICAL.EXE in your browser, enter your character name into the terminal prompt, and follow the opening encounter.",
+      "Explore commands, turn-based tactical encounters, and ambient soundtrack controls in the sleek terminal window.",
+      "Browse the public GitHub repository and docs/CLAUDE.md to study how a solo creator structured a narrative RPG with Claude Code."
+    ],
+    "tutorial": {
+      "label": "Read PR #79 and repository README",
+      "url": "https://github.com/shirleyleng/magical-exe",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play MAGICAL.EXE",
+      "url": "https://magical-exe.redmint.studio/",
+      "kind": "playable",
+      "note": "Live HTTPS build verified HTTP 200 and browser-captured in active opening play on 2026-12-21."
+    },
+    "source": {
+      "label": "Open GitHub repository",
+      "url": "https://github.com/shirleyleng/magical-exe",
+      "scope": "unverified-project",
+      "note": "Public GitHub repository verified on 2026-12-21 (no explicit license file detected). GameMap captured an active terminal frame via headless Chrome."
+    },
+    "evidence": {
+      "label": "Inspect awesome-ai-built-games PR #79",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/pull/79",
+      "note": "Cites 50 Claude co-authored commits and docs/CLAUDE.md in shirleyleng/magical-exe (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "claude-code",
+      "suno"
+    ]
+  },
+  {
+    "id": "cookiesaner-demo",
+    "title": "Cookiesaner",
+    "description": "A charming hand-illustrated Godot arena action survivor starring a fluffy pup dashing through Bosnian parks and Sarajevo's Baščaršija square, unleashing Belly Bounce, Sharp Teeth, and God Mode combos against waves of cheeky cats.",
+    "engine": "Godot · HTML5 WebAssembly · itch.io",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator @Denzelbc declares AI Assisted (Code, Graphics, Sounds) on itch.io and documents building Cookiesaner with Godot, Claude Code, Gemini, and Suno in awesome-ai-built-games issue #128 (checked 2026-12-21).",
+    "steps": [
+      "Launch the free browser demo on itch.io and battle waves of cats across the illustrated park and courtyard arenas.",
+      "Chain dashes, upgrades like Rolling Thunder and Sharp Teeth, and God Mode bursts to survive escalating rounds.",
+      "Compare the itch.io web demo with the linked Steam store page and issue #128 tool breakdown."
+    ],
+    "tutorial": {
+      "label": "Read creator issue #128 disclosure",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/issues/128",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Cookiesaner Demo on itch.io",
+      "url": "https://cookiesaner.itch.io/demo",
+      "kind": "playable",
+      "note": "Free itch.io browser demo verified HTTP 200 with web embed on 2026-12-21."
+    },
+    "source": {
+      "label": "Open itch.io release page",
+      "url": "https://cookiesaner.itch.io/demo",
+      "scope": "unverified-project",
+      "note": "Commercial-track indie demo (also listed on Steam) without a public source repo. GameMap verified HTTP 200 and visually inspected the creator's gallery screenshot."
+    },
+    "evidence": {
+      "label": "Inspect itch.io AI Disclosure and issue #128",
+      "url": "https://cookiesaner.itch.io/demo",
+      "note": "Official itch.io AI Disclosure (Code, Graphics, Sounds) corroborated by creator @Denzelbc in awesome-ai-built-games #128 (Godot, Claude Code, Gemini, Suno; checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "godot-engine",
+      "claude-code",
+      "suno",
+      "itch-io"
+    ]
+  },
+  {
+    "id": "ram-man-half-goat-half-god",
+    "title": "Ram Man: Half Goat, Half God",
+    "description": "AI Game Awards Jam 2026 entry: a wild 3D neon-city action brawler in Three.js where a muscular mythic half-goat demigod slams shockwaves across rain-slicked streets outside Olympus Bar & Arcade.",
+    "engine": "Three.js · WebGL · itch.io HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator @iaz54 declares AI Assisted (Code, Graphics, Sounds, Text) on itch.io and discloses Claude, Meshy 3D assets, and Three.js in awesome-ai-built-games issue #142 (checked 2026-12-21).",
+    "steps": [
+      "Launch Ram Man in the browser on itch.io and brawl through neon-lit streets lined with wet asphalt reflections.",
+      "Unleash shockwave slams and horn charges to send waves of street thugs flying into the rain.",
+      "Inspect issue #142 and the AI Game Awards Jam 2026 entry page for details on combining Claude code with Meshy 3D models."
+    ],
+    "tutorial": {
+      "label": "Read creator issue #142 disclosure",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/issues/142",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Ram Man on itch.io",
+      "url": "https://azreal-the-fallen.itch.io/ram-man",
+      "kind": "playable",
+      "note": "Free itch.io browser build verified HTTP 200 with web embed on 2026-12-21."
+    },
+    "source": {
+      "label": "Open itch.io release page",
+      "url": "https://azreal-the-fallen.itch.io/ram-man",
+      "scope": "unverified-project",
+      "note": "Hosted itch.io release without a public GitHub source repo. GameMap verified HTTP 200 and visually inspected the creator's gallery screenshot."
+    },
+    "evidence": {
+      "label": "Inspect itch.io AI Disclosure and jam entry",
+      "url": "https://azreal-the-fallen.itch.io/ram-man",
+      "note": "Official itch.io AI Disclosure and creator @iaz54's issue #142 (Claude + Meshy + Three.js; AI Game Awards Jam 2026; checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs",
+      "meshy",
+      "itch-io"
+    ]
+  },
+  {
+    "id": "rose-and-blade",
+    "title": "Rose & Blade",
+    "description": "AI Browser Game Jam 5 entry by DanielV8: a gritty third-person 3D medieval tournament sword-and-shield dueling game set in muddy arena lists surrounded by cheering spectators and heraldic rose banners.",
+    "engine": "Three.js · WebGL · itch.io HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator @DanielV8 declares AI Assisted (Code, Graphics, Sounds, Text) on itch.io and details using Claude Code, Claude Opus, ChatGPT, ElevenLabs, and Three.js in awesome-ai-built-games issue #123 and the itch.io devlog (checked 2026-12-21).",
+    "steps": [
+      "Open Rose & Blade on itch.io and step into the muddy medieval tournament lists.",
+      "Time sword swings, shield blocks, and footwork against named rival knights.",
+      "Read the creator's itch.io devlog for ongoing updates on 3D combat animation and browser audio."
+    ],
+    "tutorial": {
+      "label": "Read creator itch.io devlog",
+      "url": "https://danielv8.itch.io/rose-and-blade/devlog",
+      "kind": "build-log"
+    },
+    "demo": {
+      "label": "Play Rose & Blade on itch.io",
+      "url": "https://danielv8.itch.io/rose-and-blade",
+      "kind": "playable",
+      "note": "Free itch.io browser build verified HTTP 200 with web embed on 2026-12-21."
+    },
+    "source": {
+      "label": "Open itch.io release page",
+      "url": "https://danielv8.itch.io/rose-and-blade",
+      "scope": "unverified-project",
+      "note": "Hosted itch.io release without a public GitHub game-source repository. GameMap verified HTTP 200 and visually inspected the creator's gallery screenshot."
+    },
+    "evidence": {
+      "label": "Inspect itch.io AI Disclosure and issue #123",
+      "url": "https://danielv8.itch.io/rose-and-blade",
+      "note": "Official itch.io AI Disclosure and creator @DanielV8's issue #123 (Claude Code, Claude Opus, ChatGPT, ElevenLabs, Three.js; checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs",
+      "claude-code",
+      "elevenlabs-sfx",
+      "itch-io"
+    ]
+  },
+  {
+    "id": "tabletop-arena-web",
+    "title": "Tabletop Arena",
+    "description": "A rich 3D Godot tabletop miniatures wargame played on gridded coastal maps atop a wooden gaming table, complete with rotating HeroClix-style stat dials on every figure base, story campaigns, and custom team builders.",
+    "engine": "Godot · 3D WebGL · itch.io HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator @OblivionK declares AI Assisted (Code, Graphics, Sounds, Text) on itch.io ('Concept and design direction by me; code, writing, art, 3D models...') and documents Godot + Claude Code + Claude Opus + ChatGPT in awesome-ai-built-games PR #177 (checked 2026-12-21).",
+    "steps": [
+      "Open Tabletop Arena on itch.io and launch a Free Play skirmish or Story Mode battle on the gridded coastal board.",
+      "Inspect the rotating base stat dials, terrain cover tiles, and printed unit cards laid beside the playmat.",
+      "Review PR #177 for notes on human design direction paired with AI-assisted Godot 3D production."
+    ],
+    "tutorial": {
+      "label": "Read creator PR #177 submission",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/pull/177",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Tabletop Arena on itch.io",
+      "url": "https://oblivionknight117.itch.io/tabletop-arena-web",
+      "kind": "playable",
+      "note": "Free itch.io browser build verified HTTP 200 with web embed on 2026-12-21."
+    },
+    "source": {
+      "label": "Open itch.io release page",
+      "url": "https://oblivionknight117.itch.io/tabletop-arena-web",
+      "scope": "unverified-project",
+      "note": "Hosted itch.io release without a public source repo. GameMap verified HTTP 200 and visually inspected the creator's gallery screenshot."
+    },
+    "evidence": {
+      "label": "Inspect itch.io AI Disclosure and PR #177",
+      "url": "https://oblivionknight117.itch.io/tabletop-arena-web",
+      "note": "Official itch.io AI Disclosure and creator @OblivionK's PR #177 (Godot, Claude Code, Claude Opus, ChatGPT; checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "godot-engine",
+      "claude-code",
+      "itch-io"
+    ]
+  },
+  {
+    "id": "a-guilda-rpg",
+    "title": "A Guilda (The Guild)",
+    "description": "A cozy pixel-art Godot guild management RPG where you run The Grey Raven Guild: post notice-board bounties, assign your party roster, infuse equipment at the workbench, and grow your tavern headquarters.",
+    "engine": "Godot · HTML5 WebAssembly · itch.io",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator @labiel1jr declares AI Assisted (Code, Graphics, Text) on itch.io and details building A Guilda in Godot with Claude Code, Codex, ChatGPT, and Gemini in awesome-ai-built-games issue #134 (checked 2026-12-21).",
+    "steps": [
+      "Play A Guilda in the browser (or download free builds) on itch.io and step into The Grey Raven Guild hall.",
+      "Check the Notice Board for quests like Wolves on the Vaurel Road, manage your six-hero roster, and infuse gear at the workbench.",
+      "Review issue #134 for the multi-tool AI workflow used across Godot scripting and pixel-art integration."
+    ],
+    "tutorial": {
+      "label": "Read creator issue #134 disclosure",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/issues/134",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play A Guilda on itch.io",
+      "url": "https://labiel1.itch.io/a-guilda",
+      "kind": "playable",
+      "note": "Free itch.io browser build verified HTTP 200 with web embed and free downloads on 2026-12-21."
+    },
+    "source": {
+      "label": "Open itch.io release page",
+      "url": "https://labiel1.itch.io/a-guilda",
+      "scope": "unverified-project",
+      "note": "Hosted itch.io release without a public GitHub source repo. GameMap verified HTTP 200 and visually inspected the creator's gallery screenshot."
+    },
+    "evidence": {
+      "label": "Inspect itch.io AI Disclosure and issue #134",
+      "url": "https://labiel1.itch.io/a-guilda",
+      "note": "Official itch.io AI Disclosure and creator @labiel1jr's issue #134 (Godot, Claude Code, Codex, ChatGPT, Gemini; checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "godot-engine",
+      "claude-code",
+      "codex",
+      "itch-io"
+    ]
+  },
+  {
+    "id": "dilly-armadillo-rain-bell",
+    "title": "Dilly Armadillo and the Rusted Rain Bell",
+    "description": "A charming hand-drawn Western point-and-click detective adventure set in Prickly Gulch: step into Deputy Dilly Armadillo's boots to question quirky desert townsfolk, inspect clues, and solve the mystery of the rusted rain bell.",
+    "engine": "HTML5 · point-and-click · itch.io",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator Lost Rabbit Digital explicitly declares AI Assisted (Code, Sounds) in the official itch.io AI Disclosure section (checked 2026-12-21). Specific coding model is not named on the release page.",
+    "steps": [
+      "Open the free browser build on itch.io and explore the Sheriff's office and General Store along Prickly Gulch.",
+      "Click characters and props to gather inventory items, unlock dialogue clues, and complete each chapter.",
+      "Notice how clean UI layout and expressive 2D character art bring classic adventure-game warmth to a browser build."
+    ],
+    "tutorial": {
+      "label": "Read itch.io page and AI disclosure",
+      "url": "https://lost-rabbit-digital.itch.io/dilly-armadillo-and-the-rusted-rain-bell",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Dilly Armadillo on itch.io",
+      "url": "https://lost-rabbit-digital.itch.io/dilly-armadillo-and-the-rusted-rain-bell",
+      "kind": "playable",
+      "note": "Free itch.io browser build verified HTTP 200 with web embed on 2026-12-21."
+    },
+    "source": {
+      "label": "Open itch.io release page",
+      "url": "https://lost-rabbit-digital.itch.io/dilly-armadillo-and-the-rusted-rain-bell",
+      "scope": "unverified-project",
+      "note": "Hosted itch.io release without a public GitHub source repo. GameMap verified HTTP 200 and visually inspected the creator's gallery screenshot."
+    },
+    "evidence": {
+      "label": "Inspect itch.io AI Disclosure",
+      "url": "https://lost-rabbit-digital.itch.io/dilly-armadillo-and-the-rusted-rain-bell",
+      "note": "Official itch.io AI Disclosure (AI Assisted: Code, Sounds) published by Lost Rabbit Digital (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "itch-io"
+    ]
+  },
+  {
+    "id": "after-hours-room-214",
+    "title": "After Hours: The Call from Room 214",
+    "description": "An atmospheric two-player asymmetric co-op mystery puzzle set at a rainy night desk: one player inspects the Alder House internal switchboard while their partner cross-references the workshop patch sheet to trace an impossible call.",
+    "engine": "HTML5 · asymmetric web co-op · itch.io",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator Tandem Casebook states on itch.io: 'AI disclosure: This game uses AI-assisted/generated text, art and code.' Awesome-ai-built-games PR #68 and the creator's X post attribute development to Claude Code and Codex (checked 2026-12-21).",
+    "steps": [
+      "Open After Hours: The Call from Room 214 with a partner in two browser tabs or devices.",
+      "Compare asymmetric clues between the Night Switchboard sockets and your partner's patch sheet to patch the live line.",
+      "Study how clean editorial typography and atmospheric UI craft sustain suspense without heavy 3D rendering."
+    ],
+    "tutorial": {
+      "label": "Read creator X post and PR #68",
+      "url": "https://x.com/hghj75/status/2108645777094656402",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play After Hours on itch.io",
+      "url": "https://tandemcasebook.itch.io/after-hours-room-214",
+      "kind": "playable",
+      "note": "Free itch.io browser build verified HTTP 200 with web embed on 2026-12-21."
+    },
+    "source": {
+      "label": "Open itch.io release page",
+      "url": "https://tandemcasebook.itch.io/after-hours-room-214",
+      "scope": "unverified-project",
+      "note": "Hosted itch.io release without a public GitHub source repo. GameMap verified HTTP 200 and visually inspected the creator's gallery screenshot."
+    },
+    "evidence": {
+      "label": "Inspect itch.io AI disclosure and PR #68",
+      "url": "https://tandemcasebook.itch.io/after-hours-room-214",
+      "note": "Explicit itch.io AI disclosure corroborated by creator X post and awesome-ai-built-games PR #68 (Claude Code + Codex; checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "claude-code",
+      "codex",
+      "itch-io"
+    ]
+  },
+  {
+    "id": "orbit-foundry",
+    "title": "Orbit Foundry",
+    "description": "A sleek sci-fi stellar-engineering incremental game where you encircle a glowing Resonant Core with automated orbital Extractors, Collectors, and Solar Sails, triggering overdrive pulses and prestige reforges.",
+    "engine": "HTML5 Canvas · React · itch.io",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator Kimchistan declares AI Assisted (Code, Text) on itch.io and awesome-ai-built-games PR #95 documents Claude Code development (checked 2026-12-21).",
+    "steps": [
+      "Launch Orbit Foundry on itch.io and harvest Stardust and Alloy around your glowing stellar core.",
+      "Expand rings of Extractors, Collectors, and Solar Sails, then unlock Alloy Research and Core Reforge prestige tiers.",
+      "Observe how crisp telemetry typography and concentric orbital rings make incremental progression visually satisfying."
+    ],
+    "tutorial": {
+      "label": "Read PR #95 and itch.io devlog",
+      "url": "https://github.com/lappemic/awesome-ai-built-games/pull/95",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Orbit Foundry on itch.io",
+      "url": "https://kimchistan.itch.io/orbit-foundry",
+      "kind": "playable",
+      "note": "Free itch.io browser build verified HTTP 200 with web embed on 2026-12-21."
+    },
+    "source": {
+      "label": "Open itch.io release page",
+      "url": "https://kimchistan.itch.io/orbit-foundry",
+      "scope": "unverified-project",
+      "note": "Hosted itch.io release (with Steam wishlist) without a public source repo. GameMap verified HTTP 200 and visually inspected the creator's gallery screenshot."
+    },
+    "evidence": {
+      "label": "Inspect itch.io AI Disclosure and PR #95",
+      "url": "https://kimchistan.itch.io/orbit-foundry",
+      "note": "Official itch.io AI Disclosure (Code, Text) corroborated by awesome-ai-built-games PR #95 (Claude Code; checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "claude-code",
+      "itch-io"
+    ]
+  },
+  {
+    "id": "forge-mine-idle",
+    "title": "Forge Mine Idle",
+    "description": "A dense pixel-art underground mining incremental by Lost Rabbit Digital: descend past 2,000 meters into the Magma Core as flying enchanted pickaxes smash ore veins, detonate TNT blocks, and crack treasure chests.",
+    "engine": "HTML5 · pixel-art · itch.io",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator Lost Rabbit Digital declares AI Assisted (Code) in the official itch.io AI Disclosure section (checked 2026-12-21). Specific AI coding model is not separately named.",
+    "steps": [
+      "Launch the free embedded browser build on itch.io and send flying pickaxes into subterranean strata.",
+      "Trigger TNT chain blasts, gather gems and ore drops, and upgrade pickaxe speed, strength, and depth milestones.",
+      "Note how juicy screen feedback, ore-color coding, and crisp pixel sprites keep the mining loop immediately readable."
+    ],
+    "tutorial": {
+      "label": "Read itch.io page and AI disclosure",
+      "url": "https://lost-rabbit-digital.itch.io/forge-mine-idle",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "Play Forge Mine Idle on itch.io",
+      "url": "https://lost-rabbit-digital.itch.io/forge-mine-idle",
+      "kind": "playable",
+      "note": "Free itch.io HTML5 web embed verified HTTP 200 on 2026-12-21 (optional paid desktop download also listed on the same page)."
+    },
+    "source": {
+      "label": "Open itch.io release page",
+      "url": "https://lost-rabbit-digital.itch.io/forge-mine-idle",
+      "scope": "unverified-project",
+      "note": "Hosted itch.io release without a public GitHub source repo. GameMap verified free web embed availability and visually inspected the creator's gallery screenshot."
+    },
+    "evidence": {
+      "label": "Inspect itch.io AI Disclosure",
+      "url": "https://lost-rabbit-digital.itch.io/forge-mine-idle",
+      "note": "Official itch.io AI Disclosure (AI Assisted: Code) published by Lost Rabbit Digital (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "itch-io"
+    ]
+  },
+  {
+    "id": "creams-cozy-cottage",
+    "title": "Cream's Cozy Cottage",
+    "description": "A warm hand-drawn Godot cozy cat cottage and garden merge game where you tend growing flower and treat patches, merge charming items, and decorate a sunlit cottage for your feline companion Cream.",
+    "engine": "Godot · HTML5 WebAssembly · itch.io",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator @colalee616-oss explicitly discloses on itch.io: 'Artwork and development were assisted by generative AI, including OpenAI image generation and Codex,' corroborated in awesome-ai-built-games issue #113 (Godot + Codex; checked 2026-12-21).",
+    "steps": [
+      "Open the free English browser demo on itch.io and tend your first growing patches in the garden.",
+      "Harvest ingredients, switch into the Merge board to craft treats for Cream, and step inside the cottage.",
+      "Read the creator's itch.io devlog guide for notes on building a cozy Godot web demo with Codex."
+    ],
+    "tutorial": {
+      "label": "Read creator itch.io devlog guide",
+      "url": "https://creamcozycottage.itch.io/creams-cozy-cottage/devlog/1727733/your-first-treat-for-cream-a-short-guide-to-the-english-demo",
+      "kind": "build-log"
+    },
+    "demo": {
+      "label": "Play Cream's Cozy Cottage on itch.io",
+      "url": "https://creamcozycottage.itch.io/creams-cozy-cottage",
+      "kind": "playable",
+      "note": "Free itch.io browser build verified HTTP 200 with web embed on 2026-12-21."
+    },
+    "source": {
+      "label": "Open itch.io release page",
+      "url": "https://creamcozycottage.itch.io/creams-cozy-cottage",
+      "scope": "unverified-project",
+      "note": "Hosted itch.io release without a public GitHub source repo. GameMap verified HTTP 200 and visually inspected the creator's gallery screenshot."
+    },
+    "evidence": {
+      "label": "Inspect itch.io AI disclosure and issue #113",
+      "url": "https://creamcozycottage.itch.io/creams-cozy-cottage",
+      "note": "On-page AI disclosure explicitly credits OpenAI image generation and Codex, corroborated by creator @colalee616-oss in awesome-ai-built-games #113 (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "godot-engine",
+      "codex",
+      "openai-image-api",
+      "itch-io"
+    ]
+  },
+  {
+    "id": "second-tail-coop",
+    "title": "Second Tail",
+    "description": "A quirky 2.5D Unity co-op platformer where two stylish rats in a yellow hard hat and sunglasses fedora leap across wooden beams, collect floating cheese wedges, and dodge crabs in front of a reflected neoclassical colonnade.",
+    "engine": "Unity · WebGL · itch.io HTML5",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator @para1992 declares AI Assisted (Code, Graphics, Sounds, Text) on itch.io and published a detailed build post on r/ClaudeGameDev plus awesome-ai-built-games issue #115 documenting Unity, Claude Code, and Codex (checked 2026-12-21).",
+    "steps": [
+      "Open Second Tail on itch.io and guide the hard-hat and fedora rats across platforms to collect cheese wedges.",
+      "Time jumps past patrolling crabs while noticing the 3D neoclassical park colonnade and water reflection backdrop.",
+      "Read the creator's Reddit build post linked in the tutorial field to learn how a first-time developer shipped a Unity WebGL game with AI agents."
+    ],
+    "tutorial": {
+      "label": "Read creator Reddit build log",
+      "url": "https://www.reddit.com/r/ClaudeGameDev/comments/1xf6nuh/second_tail_my_first_game_built_by_me_plus_up_to/",
+      "kind": "build-log"
+    },
+    "demo": {
+      "label": "Play Second Tail on itch.io",
+      "url": "https://para1992.itch.io/second-tail",
+      "kind": "playable",
+      "note": "Free itch.io Unity WebGL build verified HTTP 200 with web embed on 2026-12-21."
+    },
+    "source": {
+      "label": "Open itch.io release page",
+      "url": "https://para1992.itch.io/second-tail",
+      "scope": "unverified-project",
+      "note": "Hosted itch.io release without a public GitHub source repo. GameMap verified HTTP 200 and visually inspected the creator's gallery screenshot."
+    },
+    "evidence": {
+      "label": "Inspect itch.io AI Disclosure and issue #115",
+      "url": "https://para1992.itch.io/second-tail",
+      "note": "Official itch.io AI Disclosure corroborated by creator @para1992 in issue #115 and r/ClaudeGameDev (Unity, Claude Code, Codex; checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "unity-engine",
+      "claude-code",
+      "codex",
+      "itch-io"
+    ]
+  },
+  {
+    "id": "monolith-anomaly",
+    "title": "MONOLITH",
+    "description": "A tense first-person 3D Three.js sci-fi horror game built with Claude where you sweep a concrete research warehouse with a handheld anomaly scanner to uncover glowing holographic fractures while avoiding stalking shadows.",
+    "engine": "Three.js · WebGL · itch.io HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator Monolith Game Dev declares AI Assisted (Code, Text) on itch.io, published the devlog 'How I Built MONOLITH with Claude', and submitted the game in awesome-ai-built-games PR #244 (checked 2026-12-21).",
+    "steps": [
+      "Launch MONOLITH in the browser on itch.io and sweep the warehouse with your handheld 68%-charge scanner.",
+      "Locate glowing floor anomalies while listening and watching for dark stalking entities in the concrete halls.",
+      "Read the creator's itch.io devlog explaining how they built the Three.js horror loop with Claude."
+    ],
+    "tutorial": {
+      "label": "Read 'How I Built MONOLITH with Claude'",
+      "url": "https://monolith-game-dev.itch.io/monolith/devlog/1855935/how-i-built-monolith-with-claude",
+      "kind": "build-log"
+    },
+    "demo": {
+      "label": "Play MONOLITH on itch.io",
+      "url": "https://monolith-game-dev.itch.io/monolith",
+      "kind": "playable",
+      "note": "Free itch.io browser build verified HTTP 200 with web embed on 2026-12-21."
+    },
+    "source": {
+      "label": "Open itch.io release page",
+      "url": "https://monolith-game-dev.itch.io/monolith",
+      "scope": "unverified-project",
+      "note": "Hosted itch.io release without a public GitHub source repo. GameMap verified HTTP 200 and visually inspected the creator's gallery screenshot."
+    },
+    "evidence": {
+      "label": "Inspect itch.io AI Disclosure and build devlog",
+      "url": "https://monolith-game-dev.itch.io/monolith/devlog/1855935/how-i-built-monolith-with-claude",
+      "note": "Creator's official itch.io AI Disclosure, Claude build devlog, and awesome-ai-built-games PR #244 (checked 2026-12-21)."
+    },
+    "resourceIds": [
+      "threejs",
+      "itch-io"
+    ]
+  }
+];

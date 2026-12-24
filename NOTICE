@@ -1,0 +1,19 @@
+# Third-Party Notices and Separate Licenses
+
+Repository code and GameMap-authored documentation are licensed under the MIT
+License (see `LICENSE`). The following bundled materials and external references
+carry separate terms:
+
+- **Level-design skill adaptation** (`docs/skills/level-design/` and
+  `docs/zh/skills/level-design/`): licensed under **CC BY-NC-SA 4.0**
+  (noncommercial, share-alike). See `docs/skills/level-design/LICENSE.md` before
+  reuse.
+- **Third-party icon packs** (`website/public/icons/`): retain their respective
+  upstream licenses. See `website/public/icons/LICENSE-*.txt` and
+  `website/public/icons/DISCLAIMER-simple-icons.md`.
+- **External games, papers, tools, brand marks, screenshots, and linked
+  recordings**: remain the property of their respective rights holders. See
+  `docs/reference/media-sources.md` and `docs/reference/logo-sources.md` for
+  provenance.
+- **Bundled web runtime dependencies and fonts**: upstream notices are collected
+  into `dist/THIRD-PARTY-NOTICES.txt` during `npm run build`.

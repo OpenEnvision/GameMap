@@ -36,9 +36,45 @@ const engineIcons = {
 
 export function loader({ request }: LoaderFunctionArgs) {
   const localized = contentFor(request);
+  const entries = localized.all("testing").map((entry) => {
+    const blocks: typeof entry.blocks = [];
+    for (const block of entry.blocks) {
+      if (block.section === "metadata") continue;
+      if (block.type === "links") {
+        if (
+          block.items.some((item) => item.note && item.noteLanguage === "en")
+        ) {
+          blocks.push({
+            ...block,
+            items: [{ label: "", url: "", note: "x", noteLanguage: "en" }],
+          });
+        }
+        continue;
+      }
+      if ("language" in block && block.language === "en") {
+        if (block.type === "text") {
+          blocks.push({
+            ...block,
+            value: block.value.length > 60 ? "x".repeat(61) : "",
+          });
+        } else if (block.type === "list") {
+          blocks.push({
+            ...block,
+            items: block.items.some((item) => item.length > 60)
+              ? ["x".repeat(61)]
+              : [],
+          });
+        }
+      }
+    }
+    return { ...entry, blocks };
+  });
+  const packs = localized
+    .all("testing-pack")
+    .map((entry) => ({ ...entry, blocks: entry.blocks.slice(0, 0) }));
   return {
-    entries: localized.all("testing"),
-    packs: localized.all("testing-pack"),
+    entries,
+    packs,
     options: testingBrowserOptions(content.all("testing")),
     searchText: testingSearchText(),
   };

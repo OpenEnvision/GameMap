@@ -1,0 +1,579 @@
+[
+  {
+    "id": "unknown-horizons-godot",
+    "name": "Unknown Horizons (Godot Port)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source isometric economy, colony-building, and real-time strategy game rewritten in Godot and GDScript (912 GitHub stars, GPL-2.0).",
+    "detail": "Quality signal: 912 GitHub stars; modern Godot-powered edition of the classic FOSS colony strategy game Unknown Horizons. Verified license: GPL-2.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/unknown-horizons/godot-port",
+    "tags": [
+      "godot",
+      "gdscript",
+      "rts",
+      "city-builder",
+      "economy",
+      "gpl-2.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/unknown-horizons/godot-port"
+      }
+    }
+  },
+  {
+    "id": "pychess",
+    "name": "PyChess",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Feature-rich cross-platform desktop chess game featuring a built-in engine, FICS online play, puzzles, and variants (824 GitHub stars, GPL-3.0).",
+    "detail": "Quality signal: 824 GitHub stars; mature standalone open-source desktop chess game in Python. Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/pychess/pychess",
+    "tags": [
+      "python",
+      "chess",
+      "board-game",
+      "strategy",
+      "multiplayer",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/pychess/pychess"
+      }
+    }
+  },
+  {
+    "id": "antimine",
+    "name": "Anti-mine",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Modern minimalist Minesweeper-inspired logic puzzle game for Android with clean Material UI and zero ads (816 GitHub stars, GPL-3.0).",
+    "detail": "Quality signal: 816 GitHub stars; popular open-source Android puzzle game in Kotlin. Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/lucasnlm/antimine-android",
+    "tags": [
+      "kotlin",
+      "android",
+      "puzzle",
+      "logic",
+      "minesweeper",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/lucasnlm/antimine-android"
+      }
+    }
+  },
+  {
+    "id": "pychess-variants",
+    "name": "PyChess Variants",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Online open-source chess variants game server supporting Shogi, Xiangqi, Crazyhouse, Makruk, and dozens of regional boards (316 GitHub stars, AGPL-3.0).",
+    "detail": "Quality signal: 316 GitHub stars; active community multiplayer variants game. Verified license: AGPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/pychess/pychess-variants",
+    "tags": [
+      "python",
+      "board-game",
+      "chess",
+      "shogi",
+      "xiangqi",
+      "multiplayer",
+      "agpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/pychess/pychess-variants"
+      }
+    }
+  },
+  {
+    "id": "hypnagonia",
+    "name": "Hypnagonia",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Spire-like roguelite deckbuilder card game set inside recurring nightmares with psychological survival mechanics (114 GitHub stars, AGPL-3.0).",
+    "detail": "Quality signal: 114 GitHub stars; original open-source indie deckbuilder highlighted in awesome-foss-games. Verified license: AGPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/db0/hypnagonia",
+    "tags": [
+      "deckbuilder",
+      "roguelite",
+      "card-game",
+      "indie",
+      "agpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/db0/hypnagonia"
+      }
+    }
+  },
+  {
+    "id": "bounce-back",
+    "name": "Bounce Back",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2019 2nd Place winner: boomerang roguelite action game with procedural dungeons, shops, bosses, and ZzFX audio in 13KB (GPL-2.0).",
+    "detail": "Quality signal: Verified js13kGames 2019 2nd Place Winner (GitHub Blog highlight) by Frank Force (KilledByAPixel). Verified license: GPL-2.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/js13kGames/bounce-back",
+    "tags": [
+      "javascript",
+      "js13k",
+      "roguelite",
+      "action",
+      "award-winner",
+      "gpl-2.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/js13kGames/bounce-back"
+      }
+    }
+  },
+  {
+    "id": "xx142-b2exe",
+    "name": "xx142-b2.exe",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2019 WebGL puzzle-action game where an AI virus infiltrates an alien network using 13-second time-loop backtraces (MIT).",
+    "detail": "Quality signal: Verified js13kGames 2019 featured award entry by @bencoder and @SalvatorePreviti. Verified license: MIT. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/js13kGames/xx142-b2exe",
+    "tags": [
+      "javascript",
+      "webgl",
+      "js13k",
+      "puzzle",
+      "action",
+      "award-winner",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/js13kGames/xx142-b2exe"
+      }
+    }
+  },
+  {
+    "id": "the-neatness",
+    "name": "The Neatness",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2022 Top 13 Winner: contemplative line-drawing puzzle adventure using DDA raycasting and flood-fill in 13KB (GPL-3.0).",
+    "detail": "Quality signal: Verified js13kGames 2022 Top 13 Winner (GitHub Blog) by Mark Vasilkov. Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/js13kGames/the-neatness",
+    "tags": [
+      "javascript",
+      "js13k",
+      "puzzle",
+      "adventure",
+      "award-winner",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/js13kGames/the-neatness"
+      }
+    }
+  },
+  {
+    "id": "super-castle-game",
+    "name": "Super Castle Game",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2023 Top 13 Winner: medieval 13th-century castle-building management puzzle with touch and gamepad support (GPL-3.0).",
+    "detail": "Quality signal: Verified js13kGames 2023 Top 13 Winner (GitHub Blog) by Mark Vasilkov. Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/js13kGames/super-castle-game",
+    "tags": [
+      "javascript",
+      "js13k",
+      "management",
+      "sandbox",
+      "award-winner",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/js13kGames/super-castle-game"
+      }
+    }
+  },
+  {
+    "id": "robin-of-thirteensley",
+    "name": "Robin of Thirteensley",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2023 Top 13 Winner: nostalgic vintage cartridge adventure with Canvas 2D, WebGL filters, and AudioWorker sound (ISC).",
+    "detail": "Quality signal: Verified js13kGames 2023 Top 13 Winner (GitHub Blog). Verified license: ISC (package.json). Sources checked; full reproduction not performed.",
+    "url": "https://github.com/js13kGames/robin-of-thirteensley",
+    "tags": [
+      "typescript",
+      "webgl",
+      "js13k",
+      "adventure",
+      "retro",
+      "award-winner",
+      "isc",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/js13kGames/robin-of-thirteensley"
+      }
+    }
+  },
+  {
+    "id": "erase-the-secret",
+    "name": "Erase the Secret",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "GitHub Game Off 2024 Honorable Mention: fast-paced teleport-dashing secret-agent action game built in Godot GDScript (MIT).",
+    "detail": "Quality signal: Verified GitHub Game Off 2024 Honorable Mention (GitHub Blog feature) by Luke Parker. Verified license: MIT (godotengine.org/license). Sources checked; full reproduction not performed.",
+    "url": "https://github.com/Luke-Parker1/Game-Off-2024",
+    "tags": [
+      "godot",
+      "gdscript",
+      "game-off",
+      "action",
+      "stealth",
+      "award-winner",
+      "mit",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Luke-Parker1/Game-Off-2024"
+      }
+    }
+  },
+  {
+    "id": "polygone-trust-not-found",
+    "name": "Polygone - Trust Not Found",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "js13kGames 2020 official entry by @Ryuno-Ki exploring trust and network puzzles in under 13KB (GPL-3.0).",
+    "detail": "Quality signal: Official js13kGames 2020 competition entry with verified GPL-3.0 license. Verified license: GPL-3.0. Sources checked; full reproduction not performed.",
+    "url": "https://github.com/js13kGames/polygone-trust-not-found",
+    "tags": [
+      "javascript",
+      "js13k",
+      "puzzle",
+      "gpl-3.0",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-20",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/js13kGames/polygone-trust-not-found"
+      }
+    }
+  }
+]

@@ -66,29 +66,42 @@ await writeFile(
 );
 await writeFile(
   "dist/content-manifest.json",
-  JSON.stringify(
-    {
-      version: 1,
-      source: context.siteSource || { mode: "git" },
-      sourceDigest: contentDigest({ sources, documents: docs }),
-      localizationDigest: contentDigest(context.localizationSnapshot),
-      locales: context.locales,
-      contentDigest: contentDigest(records),
-      counts: Object.fromEntries(
-        Object.entries(Object.groupBy(records, (record) => record.kind)).map(
-          ([kind, entries]) => [kind, entries.length],
-        ),
+  JSON.stringify({
+    version: 1,
+    source: context.siteSource || { mode: "git" },
+    sourceDigest: contentDigest({ sources, documents: docs }),
+    localizationDigest: contentDigest(context.localizationSnapshot),
+    locales: context.locales,
+    contentDigest: contentDigest(records),
+    counts: Object.fromEntries(
+      Object.entries(Object.groupBy(records, (record) => record.kind)).map(
+        ([kind, entries]) => [kind, entries.length],
       ),
-      totalRecords: records.length,
-      recordings: sources.recordings.map((recording) => ({
-        id: recording.id,
-        originalUrl: recording.originalUrl,
-        views: recording.views.map((view) => view.id),
+    ),
+    totalRecords: records.length,
+    recordings: sources.recordings.map((recording) => ({
+      id: recording.id,
+      originalUrl: recording.originalUrl,
+      views: recording.views.map((view) => view.id),
+    })),
+    records,
+  }) + "\n",
+);
+const ratableKinds = new Set([
+  "example",
+  "foundation",
+  "threejs-game",
+  "repository-research",
+]);
+await writeFile(
+  "dist/community-games.json",
+  JSON.stringify(
+    records
+      .filter((record) => ratableKinds.has(record.kind))
+      .map((record) => ({
+        key: record.key,
+        payload: { title: record.title, url: record.url },
       })),
-      records,
-    },
-    null,
-    2,
   ) + "\n",
 );
 // Carry upstream license notices alongside distributed JavaScript and fonts.
@@ -136,11 +149,33 @@ const gameRedirects = new Set(
     .flatMap((url) => [url, context.localizedPath(url, "zh")])
     .map((path) => path.slice(1)),
 );
+const sitemapExcluded = new Set([
+  "zh/404/",
+  "account/",
+  "zh/account/",
+  "submit/",
+  "zh/submit/",
+  "threejs-games/",
+  "zh/threejs-games/",
+]);
+const isSitemapExcluded = (path) =>
+  sitemapExcluded.has(path) ||
+  /^(?:zh\/)?threejs-games\//.test(path) ||
+  gameRedirects.has(path);
+const xmlEscape = (value) =>
+  value
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&apos;");
 await writeFile(
   "dist/sitemap.xml",
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${pages
-    .filter((path) => path !== "zh/404/" && !gameRedirects.has(path))
-    .map((path) => `<url><loc>${site}${base}${path}</loc></url>`)
+    .filter((path) => !isSitemapExcluded(path))
+    .map(
+      (path) => `<url><loc>${xmlEscape(`${site}${base}${path}`)}</loc></url>`,
+    )
     .join("")}</urlset>\n`,
 );
 await writeFile(

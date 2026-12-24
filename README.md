@@ -8,7 +8,7 @@
 
 Explore AI games, development tools, research papers, and the source material behind each project.
 
-[Website](https://openenvision.org/GameMap/) · [Resource catalog](docs/reference/catalog.md) · [Games](https://openenvision.github.io/GameMap/examples/) · [Papers](https://openenvision.github.io/GameMap/papers/)
+[Website](https://openenvision.org/GameMap/) · [Resource catalog](docs/reference/catalog.md) · [Games](https://openenvision.org/GameMap/examples/) · [Papers](https://openenvision.org/GameMap/papers/)
 
 </div>
 
@@ -98,9 +98,9 @@ Beyond the resource catalog, GameMap maintains dedicated collections and long-fo
 | Pillar | What it covers | Starting point |
 | --- | --- | --- |
 | Resource catalog | Searchable tools, frameworks, benchmarks, papers, and documentation entries. | [Full resource catalog](docs/reference/catalog.md) |
-| Games and workflows | Playable browser and desktop projects, creator build evidence, and complete game source. | [Game examples](https://openenvision.github.io/GameMap/examples/) |
+| Games and workflows | Playable browser and desktop projects, creator build evidence, and complete game source. | [Game examples](https://openenvision.org/GameMap/examples/) |
 | Production and testing | Practical engine interfaces, evaluation methods, testing starters, and evidence boundaries. | [Testing library](docs/reference/testing-library.md) |
-| Repository research | Repository evidence for games, engines, agents, tools, and research, with review scope and license status. | [Repository research](https://openenvision.github.io/GameMap/research/) |
+| Repository research | Repository evidence for games, engines, agents, tools, and research, with review scope and license status. | [Repository research](https://openenvision.org/GameMap/research/) |
 | Level design skill | A complete skill package with spatial layout references and reusable review templates. | [Level design guide](docs/guides/level-design.md) |
 
 <a name="editorial-standard"></a>
@@ -207,7 +207,7 @@ GameMap deploys directly to **GitHub Pages** via `.github/workflows/deploy-pages
 | Mode | Configuration | Capabilities |
 | --- | --- | --- |
 | Static GitHub Pages | Default `npm run build` | Pre-rendered EN/ZH site, offline search, downloadable JSON catalogs, zero backend. |
-| Zero-server hybrid community | `npm run build:community-direct` + `supabase/direct-mode/enable-supabase-direct.sql` | Adds email/GitHub sign-in, 5-star ratings, comments, reports, screenshot submissions, and browser moderation via Supabase Cloud. |
+| Zero-server hybrid community | `npm run build:community-direct` + `supabase/direct-mode/schema.sql` and `enable-supabase-direct.sql` | Adds email, Google, GitHub, and Hugging Face sign-in, 5-star ratings, comments, reports, screenshot submissions, and browser moderation via Supabase Cloud. |
 
 GitHub repository settings for Pages publishing:
 
@@ -215,7 +215,7 @@ GitHub repository settings for Pages publishing:
 Settings -> Pages -> Build and deployment -> Source -> GitHub Actions
 ```
 
-Generate the Supabase direct-mode SQL with `npm run community:direct-sql` and configure the optional GitHub Actions repository variables (`GAMEMAP_SUPABASE_URL`, `GAMEMAP_SUPABASE_PUBLISHABLE_KEY`).
+Generate a self-contained Supabase direct-mode setup script with `npm run community:direct-sql -- --admin-email you@example.com --with-games --out .build/setup.sql`, copy `.env.example` for local builds, and configure the GitHub Actions repository variables (`GAMEMAP_SUPABASE_URL`, `GAMEMAP_SUPABASE_PUBLISHABLE_KEY`). When those variables are unset, Pages deploys a clean static site.
 
 <a name="quality-assurance"></a>
 
@@ -237,7 +237,7 @@ These automated checks verify internal consistency, translation completeness, an
 
 ## Attribution and Reuse
 
-Repository code and GameMap-authored documentation are licensed under the **MIT License** (`LICENSE`). Original projects, brand marks, and third-party media remain with their respective rights holders.
+Repository code and GameMap-authored documentation are licensed under the **MIT License** (`LICENSE`). See `NOTICE` for separate third-party terms; original projects, brand marks, and third-party media remain with their respective rights holders.
 
 The bundled level-design adaptation is **CC BY-NC-SA 4.0**, with noncommercial and share-alike conditions. Read its [attribution and license](docs/skills/level-design/LICENSE.md) before reuse.
 

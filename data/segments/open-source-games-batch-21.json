@@ -1,0 +1,1325 @@
+[
+  {
+    "id": "glider-pro",
+    "name": "Glider PRO",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Classic side-scrolling paper-airplane arcade game by John Calhoun where players ride air vents through multi-room houses while dodging hazards.",
+    "detail": "Originally released for classic Macintosh and later open-sourced by Soft Dorothy, Glider PRO includes the full source code for its level-based physics, air-current navigation, and room editor.",
+    "url": "https://github.com/softdorothy/GliderPRO",
+    "tags": [
+      "arcade",
+      "platformer",
+      "classic",
+      "mac",
+      "c",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/softdorothy/GliderPRO"
+      }
+    }
+  },
+  {
+    "id": "system-shock-shockmac",
+    "name": "System Shock (PowerMac GPL Source)",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Official PowerMac GPL source code release of the seminal 1994 sci-fi immersive sim System Shock, published by Night Dive Studios.",
+    "detail": "Released directly by Night Dive Studios under GPL-3.0, this repository preserves the historic 3D dungeon-crawling, hacking, and physics-based immersive sim codebase.",
+    "url": "https://github.com/NightDive-Studio/shockmac",
+    "tags": [
+      "immersive-sim",
+      "fps",
+      "rpg",
+      "sci-fi",
+      "c",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/NightDive-Studio/shockmac"
+      }
+    }
+  },
+  {
+    "id": "cendric",
+    "name": "Cendric",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "2D RPG-platformer combining spell-crafting platforming levels, branching NPC quests, inventory management, and boss fights.",
+    "detail": "Released on Steam and itch.io, Cendric separates its RPG overworld and dungeon-style platformer stages with customizable elemental spells. Code is MIT; artwork uses CC BY-NC-SA 4.0.",
+    "url": "https://github.com/tizian/Cendric2",
+    "tags": [
+      "rpg",
+      "platformer",
+      "action",
+      "indie",
+      "cpp",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/tizian/Cendric2"
+      }
+    }
+  },
+  {
+    "id": "wisdom-madness-crowds",
+    "name": "The Wisdom and/or Madness of the Crowds",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Interactive browser game and network-science simulation by Nicky Case exploring contagion, peer pressure, and collective behavior.",
+    "detail": "Built with lightweight web technologies under CC0-1.0, players rewire social networks to observe how simple local rules produce wisdom or madness in crowds.",
+    "url": "https://github.com/ncase/crowds",
+    "tags": [
+      "simulation",
+      "interactive",
+      "puzzle",
+      "web",
+      "javascript",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ncase/crowds"
+      }
+    }
+  },
+  {
+    "id": "dungeon-rush",
+    "name": "DungeonRush",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Fast-paced snake-inspired dungeon crawler arcade game written in C and SDL2 with local multiplayer and pixel-art heroes.",
+    "detail": "Instead of growing a single snake, players recruit a trailing party of heroes with distinct weapons and abilities to survive escalating dungeon waves and bosses.",
+    "url": "https://github.com/rapiz1/DungeonRush",
+    "tags": [
+      "arcade",
+      "roguelike",
+      "dungeon",
+      "snake",
+      "c",
+      "sdl2",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/rapiz1/DungeonRush"
+      }
+    }
+  },
+  {
+    "id": "tetraforce",
+    "name": "TetraForce",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "2D multiplayer action-adventure RPG built in Godot and GDScript with dungeon exploration, co-op combat, and pixel-art towns.",
+    "detail": "TetraForce features synchronized multiplayer zones, enemy AI, item systems, and clean Godot project structure released under the MIT license.",
+    "url": "https://github.com/loudsmilestudios/TetraForce",
+    "tags": [
+      "rpg",
+      "action-adventure",
+      "multiplayer",
+      "godot",
+      "gdscript",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/loudsmilestudios/TetraForce"
+      }
+    }
+  },
+  {
+    "id": "koi-farm",
+    "name": "Koi Farm",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Relaxing procedural koi breeding and pond simulation game written in JavaScript with organic swimming animation and genetics.",
+    "detail": "Players cross-breed koi fish to discover new color patterns and fin markings, store favorites as cards, and curate calm ponds. Distributed under Apache-2.0 with non-commercial asset terms noted in repo.",
+    "url": "https://github.com/jobtalle/Koi",
+    "tags": [
+      "simulation",
+      "casual",
+      "procedural",
+      "web",
+      "javascript",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/jobtalle/Koi"
+      }
+    }
+  },
+  {
+    "id": "2d-platformer-hunter",
+    "name": "2D Platformer Hunter",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "C++ 2D exploration and combat platformer inspired by classic action-platformers with responsive movement and level progression.",
+    "detail": "Built with C++ and SDL, this standalone project delivers complete player movement physics, enemy encounters, and stage traversal under the MIT license.",
+    "url": "https://github.com/ta-david-yu/2D-Platformer-Hunter",
+    "tags": [
+      "platformer",
+      "action",
+      "indie",
+      "cpp",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ta-david-yu/2D-Platformer-Hunter"
+      }
+    }
+  },
+  {
+    "id": "godot-2d-space-game",
+    "name": "Godot 2D Space Game",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Complete 2D space exploration, mining, and ship-upgrade game built in Godot featuring procedural star systems and physics flight.",
+    "detail": "Created by GDQuest as a playable open-source space game with steering AI, docking, resource harvesting, and modular upgrades. Code is MIT; artwork is CC-BY-NC-SA-4.0.",
+    "url": "https://github.com/gdquest-demos/godot-2d-space-game",
+    "tags": [
+      "space",
+      "exploration",
+      "action",
+      "godot",
+      "gdscript",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/gdquest-demos/godot-2d-space-game"
+      }
+    }
+  },
+  {
+    "id": "brainout",
+    "name": "Brain/Out",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Free-to-play 2D multiplayer military shooter on Steam with dynamic weapon loadouts, destructible cover, and competitive game modes.",
+    "detail": "Developed in Java, Brain/Out supports real-time online matches, weapon customization, and persistent progression across PC platforms.",
+    "url": "https://github.com/desertkun/brainout",
+    "tags": [
+      "shooter",
+      "multiplayer",
+      "action",
+      "steam",
+      "java",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/desertkun/brainout"
+      }
+    }
+  },
+  {
+    "id": "destination-sol",
+    "name": "Destination Sol",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Fast-paced 2D arcade space shooter and planetary exploration game built in Java with libGDX, featuring ship customization and faction wars.",
+    "detail": "Players land seamlessly on planets, mine asteroids, trade, fight rival factions, and upgrade hulls and weapons. Code is Apache-2.0 with CC-BY-4.0 sprites.",
+    "url": "https://github.com/MovingBlocks/DestinationSol",
+    "tags": [
+      "space",
+      "shooter",
+      "arcade",
+      "rpg",
+      "java",
+      "libgdx",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/MovingBlocks/DestinationSol"
+      }
+    }
+  },
+  {
+    "id": "liberation-circuit",
+    "name": "Liberation Circuit",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Real-time strategy and programming game by Linley Henzell where players design combat units and write custom AI scripts inside a live battle.",
+    "detail": "Written in C with Allegro 5, Liberation Circuit lets players either command units directly or automate harvesting, construction, and fleet tactics with an embedded compiler.",
+    "url": "https://github.com/linleyh/liberation-circuit",
+    "tags": [
+      "rts",
+      "programming",
+      "strategy",
+      "sci-fi",
+      "c",
+      "allegro",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/linleyh/liberation-circuit"
+      }
+    }
+  },
+  {
+    "id": "lexica",
+    "name": "Lexica",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Polished open-source Android word puzzle game distributed on F-Droid and Google Play with multiple dictionaries and timed grid challenges.",
+    "detail": "Lexica challenges players to chain adjacent letter tiles on customizable grids across dozens of languages with clean offline play and scoring.",
+    "url": "https://github.com/lexica/lexica",
+    "tags": [
+      "puzzle",
+      "word-game",
+      "android",
+      "java",
+      "f-droid",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/lexica/lexica"
+      }
+    }
+  },
+  {
+    "id": "ballistica-bombsquad",
+    "name": "Ballistica (BombSquad)",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "C++ and Python physics-based multiplayer party and arcade brawler powering the hit cross-platform game BombSquad.",
+    "detail": "Features ragdoll-physics boxing, explosive power-ups, capture-the-flag, and up to 8-player local/online party mini-games. Core code is MIT; prebuilt assets remain proprietary.",
+    "url": "https://github.com/efroemling/ballistica",
+    "tags": [
+      "party",
+      "physics",
+      "multiplayer",
+      "3d",
+      "cpp",
+      "python",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/efroemling/ballistica"
+      }
+    }
+  },
+  {
+    "id": "aleph-one-marathon",
+    "name": "Aleph One (Marathon)",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Official open-source continuation of Bungie's classic sci-fi FPS trilogy (Marathon, Marathon 2: Durandal, and Marathon Infinity).",
+    "detail": "Actively maintained in C++ and Lua, Aleph One brings widescreen OpenGL rendering, modern mouse-look controls, and online multiplayer to the entire Marathon trilogy.",
+    "url": "https://github.com/Aleph-One-Marathon/alephone",
+    "tags": [
+      "fps",
+      "sci-fi",
+      "classic",
+      "multiplayer",
+      "cpp",
+      "lua",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Aleph-One-Marathon/alephone"
+      }
+    }
+  },
+  {
+    "id": "mars-ridiculous-shooter",
+    "name": "M.A.R.S. - a ridiculous shooter",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Fast-paced 2D physics space shooter featuring vibrant particle effects, gravity anomalies, and local multiplayer dogfights.",
+    "detail": "Written in C++ with SFML and OpenGL, M.A.R.S. delivers intense split-screen and bot-supported arena battles across varied sci-fi maps.",
+    "url": "https://github.com/thelaui/M.A.R.S.",
+    "tags": [
+      "shooter",
+      "space",
+      "multiplayer",
+      "arcade",
+      "cpp",
+      "sfml",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/thelaui/M.A.R.S."
+      }
+    }
+  },
+  {
+    "id": "andors-trail",
+    "name": "Andor's Trail",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Quest-driven single-player fantasy roguelike dungeon-crawler RPG for Android with deep exploration, dialogue, and turn-based combat.",
+    "detail": "Actively maintained on GitHub and F-Droid, Andor's Trail offers hundreds of maps, branching quests, character skill progression, and rich itemization completely offline.",
+    "url": "https://github.com/AndorsTrailRelease/andors-trail",
+    "tags": [
+      "rpg",
+      "roguelike",
+      "fantasy",
+      "android",
+      "java",
+      "f-droid",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/AndorsTrailRelease/andors-trail"
+      }
+    }
+  },
+  {
+    "id": "skin-deep",
+    "name": "Skin Deep",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "First-person immersive sim on Steam by Blendo Games featuring systemic stealth, zero-gravity spaceship infiltration, and comedic hazards.",
+    "detail": "Built atop dhewm3/idTech4 and released under GPL-3.0, Skin Deep lets players hijack starships, sneak through vents, sneeze to distract guards, and rescue cats. Code is GPL-3.0; commercial assets remain proprietary.",
+    "url": "https://github.com/blendogames/SkinDeep",
+    "tags": [
+      "immersive-sim",
+      "stealth",
+      "fps",
+      "3d",
+      "steam",
+      "cpp",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/blendogames/SkinDeep"
+      }
+    }
+  },
+  {
+    "id": "principia",
+    "name": "Principia",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Physics-based sandbox building game with electronic circuitry, mechanics, robots, puzzles, and Lua scripting across desktop and Android.",
+    "detail": "Originally released commercially in 2013 as the successor to Apparatus and open-sourced by Bithack AB in 2022 under BSD-3-Clause, Principia is actively maintained by the community.",
+    "url": "https://github.com/Bithack/principia",
+    "tags": [
+      "sandbox",
+      "physics",
+      "puzzle",
+      "circuitry",
+      "cpp",
+      "lua",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Bithack/principia"
+      }
+    }
+  },
+  {
+    "id": "lix",
+    "name": "Lix",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Multiplayer puzzle game inspired by Lemmings featuring over 700 singleplayer levels, an integrated level editor, and 2–8 player online matches.",
+    "detail": "Written in D with Allegro 5 and ENet, Lix releases its code, sprites, levels, and sound effects into the public domain via CC0-1.0.",
+    "url": "https://github.com/SimonN/LixD",
+    "tags": [
+      "puzzle",
+      "multiplayer",
+      "level-editor",
+      "dlang",
+      "allegro",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/SimonN/LixD"
+      }
+    }
+  },
+  {
+    "id": "cataclysm-original",
+    "name": "Cataclysm (original)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Original post-apocalyptic survival roguelike by Whales set in monster-overrun New England, the historic progenitor of Cataclysm: Dark Days Ahead.",
+    "detail": "Open-sourced in C++ under CC-BY-SA-3.0, this foundational roguelike established the crafting, survival, and open-world exploration loop later expanded by the CDDA community.",
+    "url": "https://github.com/Whales/Cataclysm",
+    "tags": [
+      "roguelike",
+      "survival",
+      "post-apocalyptic",
+      "cpp",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Whales/Cataclysm"
+      }
+    }
+  },
+  {
+    "id": "bastet",
+    "name": "Bastet",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Adversarial falling-block puzzle game written in C++ that algorithmically selects the worst possible next piece for the player.",
+    "detail": "Known as the 'bastard' twist on falling-block puzzles, Bastet evaluates possible placements every turn to maximize difficulty while remaining fully playable in terminals.",
+    "url": "https://github.com/fph/bastet",
+    "tags": [
+      "puzzle",
+      "arcade",
+      "terminal",
+      "cpp",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/fph/bastet"
+      }
+    }
+  },
+  {
+    "id": "open-hexagon",
+    "name": "Open Hexagon",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "High-speed arcade reflex and pattern-dodging game on Steam with Lua-scriptable levels, endorsed by the creator of Super Hexagon.",
+    "detail": "Built in C++ with Lua modding support and custom level packs, Open Hexagon offers extreme rhythm-synced difficulty and a rich community level ecosystem.",
+    "url": "https://github.com/vittorioromeo/SSVOpenHexagon",
+    "tags": [
+      "arcade",
+      "reflex",
+      "rhythm",
+      "steam",
+      "cpp",
+      "lua",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/vittorioromeo/SSVOpenHexagon"
+      }
+    }
+  },
+  {
+    "id": "wagic",
+    "name": "Wagic, the Homebrew",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Cross-platform C++ customizable card game and AI opponent supporting Android, iOS, PSP, Windows, macOS, and Linux.",
+    "detail": "Originally famous on Sony PSP homebrew, Wagic lets players battle an AI, tweak rulesets, author custom cards, and install community themes offline.",
+    "url": "https://github.com/WagicProject/wagic",
+    "tags": [
+      "card-game",
+      "strategy",
+      "ai",
+      "cross-platform",
+      "cpp",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/WagicProject/wagic"
+      }
+    }
+  },
+  {
+    "id": "remixed-dungeon",
+    "name": "Remixed Dungeon",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Expanded open-source roguelike RPG forked from Pixel Dungeon adding new hero classes, multi-floor dungeons, boss encounters, and deep modding.",
+    "detail": "Available across Android and desktop, Remixed Dungeon features a Lua-based modding framework, localized UI, and hundreds of custom items and monsters.",
+    "url": "https://github.com/NYRDS/remixed-dungeon",
+    "tags": [
+      "roguelike",
+      "rpg",
+      "dungeon",
+      "android",
+      "java",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/NYRDS/remixed-dungeon"
+      }
+    }
+  },
+  {
+    "id": "betterspades",
+    "name": "BetterSpades",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Clean-room open-source voxel FPS client compatible with Ace of Spades 0.75 servers, engineered to run smoothly even on OpenGL 1.1 hardware.",
+    "detail": "Written in C under GPL-3.0, BetterSpades delivers destructible voxel battlefields, low-spec performance down to embedded hardware, and cross-platform multiplayer.",
+    "url": "https://github.com/xtreme8000/BetterSpades",
+    "tags": [
+      "fps",
+      "voxel",
+      "multiplayer",
+      "c",
+      "opengl",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/xtreme8000/BetterSpades"
+      }
+    }
+  },
+  {
+    "id": "alien-invasion-html5",
+    "name": "Alien Invasion",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Classic HTML5 Canvas vertical space shooter built for desktop and mobile browsers with touch controls, enemy wave scripts, and dual MIT/GPL licensing.",
+    "detail": "Created by Pascal Rettig as a clean, playable browser arcade shooter with zero external engine dependencies, sprite sheets, and responsive scaling.",
+    "url": "https://github.com/cykod/AlienInvasion",
+    "tags": [
+      "arcade",
+      "shooter",
+      "space",
+      "html5",
+      "javascript",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/cykod/AlienInvasion"
+      }
+    }
+  },
+  {
+    "id": "open-flood",
+    "name": "Open Flood",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Clean, ad-free open-source Android color-flooding puzzle game with customizable board sizes, colorblind-friendly palettes, and move limits.",
+    "detail": "Distributed on F-Droid under the MIT license, Open Flood provides minimalist, fast-loading turn-based puzzle gameplay with high-score tracking.",
+    "url": "https://github.com/GunshipPenguin/open_flood",
+    "tags": [
+      "puzzle",
+      "casual",
+      "android",
+      "java",
+      "f-droid",
+      "open-source"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/GunshipPenguin/open_flood"
+      }
+    }
+  }
+]

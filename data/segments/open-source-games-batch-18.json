@@ -1,0 +1,700 @@
+[
+  {
+    "id": "celestia",
+    "name": "Celestia",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Real-time 3D space simulation allowing users to explore our universe seamlessly across stars, planets, and spacecraft.",
+    "detail": "Written in C++ with OpenGL, Celestia renders scientifically cataloged star systems, galaxies, nebulae, and spacecraft trajectories with support for custom add-ons and fictional catalogs.",
+    "url": "https://github.com/CelestiaProject/Celestia",
+    "tags": [
+      "3d",
+      "space",
+      "simulation",
+      "opengl",
+      "cpp",
+      "astronomy"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/CelestiaProject/Celestia"
+      }
+    }
+  },
+  {
+    "id": "open-golf",
+    "name": "Open Golf",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Original cross-platform 3D minigolf game written in C with baked lightmaps and clean arcade physics.",
+    "detail": "Supports Windows, Linux, macOS, iOS, Android, and HTML5/WebAssembly, featuring custom course lightmapping via Lightmapper and xatlas.",
+    "url": "https://github.com/mgerdes/Open-Golf",
+    "tags": [
+      "3d",
+      "sports",
+      "golf",
+      "c",
+      "cross-platform",
+      "original"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/mgerdes/Open-Golf"
+      }
+    }
+  },
+  {
+    "id": "cockatrice",
+    "name": "Cockatrice",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Cross-platform open-source virtual tabletop for playing multiplayer collectible card games online and offline.",
+    "detail": "Built with C++ and Qt, Cockatrice pairs a cheat-resistant server client with offline deck brewing, replay support, and community-driven card database integration.",
+    "url": "https://github.com/Cockatrice/Cockatrice",
+    "tags": [
+      "card-game",
+      "tabletop",
+      "multiplayer",
+      "cpp",
+      "qt"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Cockatrice/Cockatrice"
+      }
+    }
+  },
+  {
+    "id": "vpinball",
+    "name": "Visual Pinball",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source pinball table simulator and live 3D editor supporting desktop, cabinet, touch, VR, and WebAssembly.",
+    "detail": "Renders via bgfx (Vulkan, Metal, DirectX 11/12, OpenGL/ES, WebGPU) with realistic table physics, VBScript rules, plugin displays, and thousands of original and recreated tables.",
+    "url": "https://github.com/vpinball/vpinball",
+    "tags": [
+      "3d",
+      "pinball",
+      "simulation",
+      "vr",
+      "cpp",
+      "editor"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/vpinball/vpinball"
+      }
+    }
+  },
+  {
+    "id": "keeperrl",
+    "name": "KeeperRL",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Original dungeon-building roguelike RPG blending base management, minion control, and turn-based adventuring.",
+    "detail": "Developed in C++ and also released on Steam, KeeperRL combines villain-side dungeon construction with traditional roguelike raids, modding support, and procedural campaigns.",
+    "url": "https://github.com/miki151/keeperrl",
+    "tags": [
+      "roguelike",
+      "rpg",
+      "dungeon",
+      "strategy",
+      "cpp",
+      "original"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/miki151/keeperrl"
+      }
+    }
+  },
+  {
+    "id": "techmino",
+    "name": "Techmino",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Original feature-rich falling-block puzzle game with customizable rotation systems, modes, and polished visuals.",
+    "detail": "Developed by 26F-Studio under LGPL-3.0, Techmino offers diverse competitive and experimental block-stacking modes with refined controls and visual feedback.",
+    "url": "https://github.com/26F-Studio/Techmino",
+    "tags": [
+      "puzzle",
+      "arcade",
+      "tetris-like",
+      "original",
+      "cross-platform"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/26F-Studio/Techmino"
+      }
+    }
+  },
+  {
+    "id": "beatoraja",
+    "name": "beatoraja",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Cross-platform open-source BMS/bmson rhythm game built with Java and libGDX.",
+    "detail": "Supports custom skins, high-precision audio timing, extensive chart formats, and competitive scoring for arcade-style vertical-scrolling rhythm play.",
+    "url": "https://github.com/exch-bms2/beatoraja",
+    "tags": [
+      "rhythm",
+      "music",
+      "java",
+      "libgdx",
+      "bms"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/exch-bms2/beatoraja"
+      }
+    }
+  },
+  {
+    "id": "kandria",
+    "name": "Kandria",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Original post-apocalyptic 2D action RPG built in Common Lisp and released commercially on Steam.",
+    "detail": "Built on the Trial engine under the Zlib license, Kandria features fluid platforming combat, rich narrative quests, fishing, and stylized hand-crafted pixel environments.",
+    "url": "https://github.com/Shirakumo/kandria",
+    "tags": [
+      "action-rpg",
+      "platformer",
+      "indie",
+      "lisp",
+      "original",
+      "steam"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Shirakumo/kandria"
+      }
+    }
+  },
+  {
+    "id": "pysolfc",
+    "name": "PySolFC",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Comprehensive open-source collection of over 1,000 solitaire and patience card games.",
+    "detail": "Maintained in Python with Tkinter and optional Kivy/PyGame support, PySolFC includes integrated Freecell/Black Hole solvers, cardsets, sound, and cross-platform portability.",
+    "url": "https://github.com/PySolFC/PySolFC",
+    "tags": [
+      "card-game",
+      "solitaire",
+      "python",
+      "puzzle",
+      "cross-platform"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/PySolFC/PySolFC"
+      }
+    }
+  },
+  {
+    "id": "swarm-simulator",
+    "name": "Swarm Simulator",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Original browser-based incremental strategy game about breeding a massive insect swarm across cosmic scales.",
+    "detail": "Built in CoffeeScript/AngularJS under GPL-3.0, Swarm Simulator popularized deep exponential progression, prestige loops, and transparent spreadsheet-driven balancing.",
+    "url": "https://github.com/swarmsim/swarm",
+    "tags": [
+      "incremental",
+      "idle",
+      "browser",
+      "strategy",
+      "original"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/swarmsim/swarm"
+      }
+    }
+  },
+  {
+    "id": "massivedecks",
+    "name": "Massive Decks",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Open-source online comedy party card game playable across PC, mobile, and Chromecast browsers.",
+    "detail": "Written in Elm (client) and TypeScript (backend) under AGPL-3.0, it supports custom decks, house rules, AI bots, spectators, private rooms, and community translations.",
+    "url": "https://github.com/Lattyware/massivedecks",
+    "tags": [
+      "card-game",
+      "party",
+      "multiplayer",
+      "browser",
+      "elm",
+      "typescript"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Lattyware/massivedecks"
+      }
+    }
+  },
+  {
+    "id": "fofix",
+    "name": "FoFiX (Frets on Fire X)",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Customizable open-source rhythm game supporting guitar, bass, drum, and vocal gameplay for up to four players.",
+    "detail": "Written in Python under GPL-2.0, FoFiX expands the classic Frets on Fire formula with multi-instrument local multiplayer, custom themes, and broad chart compatibility.",
+    "url": "https://github.com/fofix/fofix",
+    "tags": [
+      "rhythm",
+      "music",
+      "multiplayer",
+      "python",
+      "3d"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/fofix/fofix"
+      }
+    }
+  },
+  {
+    "id": "pooltool",
+    "name": "pooltool",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Physics-focused 3D sandbox billiards and snooker game built with Panda3D and Python.",
+    "detail": "Simulates realistic 3D shot trajectories, elevated jump cues, cushion collisions, and 2D/3D table modes; peer-reviewed in JOSS under Apache-2.0.",
+    "url": "https://github.com/ekiefl/pooltool",
+    "tags": [
+      "3d",
+      "billiards",
+      "physics",
+      "simulation",
+      "python",
+      "original"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/ekiefl/pooltool"
+      }
+    }
+  },
+  {
+    "id": "ivan-roguelike",
+    "name": "IVAN (Iter Vehemens ad Necem)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Graphical roguelike RPG renowned for deep bodypart simulation, material physics, and dark humor.",
+    "detail": "Community-maintained C++ continuation running on Windows, Linux, macOS, DOS, and WebAssembly with multi-colored lighting and richly emergent survival mechanics.",
+    "url": "https://github.com/Attnam/ivan",
+    "tags": [
+      "roguelike",
+      "rpg",
+      "simulation",
+      "cpp",
+      "original"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/Attnam/ivan"
+      }
+    }
+  },
+  {
+    "id": "citysim-threejs",
+    "name": "CitySim.js",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Browser-based 3D isometric city builder built with Three.js featuring zoning, roads, and power simulation.",
+    "detail": "Released under MIT, this lightweight WebGL city-building game runs directly in desktop browsers with Vite-powered development and clean Three.js architecture.",
+    "url": "https://github.com/dgreenheck/simcity-threejs-clone",
+    "tags": [
+      "3d",
+      "city-builder",
+      "threejs",
+      "webgl",
+      "browser",
+      "mit"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-21",
+    "access": {
+      "tutorial": {
+        "label": "Tutorial",
+        "kind": "unavailable",
+        "note": "No separate official tutorial link recorded; refer to the repository README."
+      },
+      "demo": {
+        "label": "Demo",
+        "kind": "unavailable",
+        "note": "No hosted playable demo link recorded; build or run from the source repository."
+      },
+      "source": {
+        "label": "Source",
+        "kind": "full-source",
+        "note": "Open-source game repository; check README for build instructions and separate asset licenses where noted.",
+        "url": "https://github.com/dgreenheck/simcity-threejs-clone"
+      }
+    }
+  }
+]

@@ -13,7 +13,7 @@ Edit resource entries only in `data/segments/*.json`. Do not edit these generate
 - `docs/reference/catalog.md`
 - `data/resources.json`
 - `website/src/data/resources.json`
-- `website/public/awesome-list.md`
+- `website/public/resources.json`
 
 After changing data, run these commands from the repository root in order:
 
@@ -24,7 +24,7 @@ npm run build
 npm run check:build
 ```
 
-The generator synchronizes the Awesome List, website data, and downloadable directory. `npm run check` validates source data, public source media, and generated editorial files without requiring a built website. `npm run build` generates the data and the deployable `dist/` directory, including pre-rendered Fumadocs articles. `npm run check:build` additionally validates built downloads, deployed media, rendered documents, static search, and internal links; always run it after building. These checks do not install, train, or play the listed projects. No automated scraping or scheduled updates are configured; entries are maintained by reading sources manually.
+The generator synchronizes the Awesome List, website data, and downloadable directory. `npm run check` validates source data, public source media, generated editorial files, unit tests, and formatting without requiring a built website. `npm run build` generates the data and the deployable `dist/` directory, including pre-rendered English and Chinese catalog routes. `npm run check:build` additionally validates built downloads, deployed media, rendered coverage, static search, and internal links; always run it after building. These checks do not install, train, or play the listed projects. No automated scraping or scheduled updates are configured; entries are maintained by reading sources manually.
 
 <a name="what-belongs-in-git"></a>
 
@@ -32,7 +32,7 @@ The generator synchronizes the Awesome List, website data, and downloadable dire
 
 Keep application source in `website/app/`, catalog/case data in `website/src/`, `package-lock.json`, `data/`, `docs/`, and source assets/downloads under `website/public/` versioned. Generated editorial files stay committed so reviewers can inspect catalog and documentation changes; CI checks their consistency.
 
-Do not commit dependencies, `dist/` or `website/dist/`, legacy root previews, `.build/`, `.react-router/`, prepared documents in `website/.content/`, copied `website/public/docs-assets/`, TypeScript/Vite/lint caches, coverage and browser-test reports, agent traces, logs, temporary files, local environment secrets, or machine-specific editor/OS files. Build outputs are regenerated in CI and only `dist/` is published to GitHub Pages. Keep shareable environment configuration in `.env.example`, `.env.sample`, or `.env.template`, without secrets. The `.gitignore` deliberately does not hide source media, lockfiles, shared VS Code configuration, or environment templates.
+Do not commit dependencies, `dist/` or `website/dist/`, legacy root previews, `.build/`, `.react-router/`, prepared route inventories in `website/.content/`, TypeScript/Vite/lint caches, coverage and browser-test reports, agent traces, logs, temporary files, local environment secrets, or machine-specific editor/OS files. Build outputs are regenerated in CI and only `dist/` is published to GitHub Pages. Keep shareable environment configuration in `.env.example`, `.env.sample`, or `.env.template`, without secrets. The `.gitignore` deliberately does not hide source media, lockfiles, shared VS Code configuration, or environment templates.
 
 The Cadle-like research inventory is maintained in `data/segments/repository-research.json`. Its complete source-candidate membership and review statuses are validated; the generated `docs/cadle-repositories.md` points readers to the repository research directory, and the public JSON download retains the full ledger. These research rows do not automatically become resource cards or featured playable cases.
 
