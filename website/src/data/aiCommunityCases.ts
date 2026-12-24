@@ -2308,4 +2308,191 @@ export const aiCommunityCases: LearningPath[] = [
       "claude-code"
     ]
   },
+  {
+    "id": "the-shifting-house",
+    "title": "The Shifting House",
+    "description": "Escape a dollhouse by editing its assembly instructions. A single edit can move an entire row or column of rooms.",
+    "engine": "HTML5 Canvas · JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code for code, story and sound under their direction. Room imagery was rendered from credited CC0 scans and textures.",
+    "steps": [
+      "Begin Floor 1 and walk from the Kitchen into the Parlor.",
+      "Preview a checkbox on the assembly sheet to see which destinations become reachable.",
+      "Read the project notes for the room-graph rules and solver."
+    ],
+    "tutorial": {
+      "label": "Read the project documentation",
+      "url": "https://github.com/connabyss/shift-change/blob/36e4ea6d75321a26d80008ba3f0a148e8162b2bc/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Play The Shifting House",
+      "url": "https://connabyss.itch.io/the-shifting-house",
+      "kind": "playable",
+      "note": "Author-published browser build verified in a sandbox on 2026-12-14. Opened Floor 1, checked an attempted blocked route, and walked from the Kitchen into the Parlor in a sandboxed cloud browser."
+    },
+    "source": {
+      "label": "View the project source",
+      "scope": "unverified-project",
+      "url": "https://github.com/connabyss/shift-change",
+      "note": "Public project source and CC0 asset credits; no separate code reuse license was confirmed."
+    },
+    "evidence": {
+      "label": "Read the creator’s AI disclosure",
+      "url": "https://connabyss.itch.io/the-shifting-house",
+      "note": "AI assistance disclosed by the creator on the project page."
+    },
+    "resourceIds": [
+      "claude-code"
+    ]
+  },
+  {
+    "id": "the-twilight-weaver",
+    "title": "SHIFT: The Twilight Weaver",
+    "description": "Switch between day and night to change the platforms and reach a crystal before taking the exit.",
+    "engine": "HTML5 Canvas · JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses generative AI assistance for in-game backgrounds, comic panels and boss artwork. The creator describes the engine and level layouts as handcrafted.",
+    "steps": [
+      "Start Night Bridge on the author's site.",
+      "Press E to switch realms and compare the bridge above the spikes.",
+      "Read the README for platform behavior, physics and asset disclosures."
+    ],
+    "tutorial": {
+      "label": "Read the project documentation",
+      "url": "https://github.com/rachmatsumo/shift-game/blob/22c5a3423e04cf7865d2d106256292953e060817/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Play SHIFT: The Twilight Weaver",
+      "url": "https://shift.webkuy.com/",
+      "kind": "playable",
+      "note": "Author-published browser build verified in a sandbox on 2026-12-14. Opened Night Bridge and switched between night and day, observing that the bridge over the spikes appeared at night and disappeared by day."
+    },
+    "source": {
+      "label": "View the project source",
+      "scope": "unverified-project",
+      "url": "https://github.com/rachmatsumo/shift-game",
+      "note": "The repository includes an MIT license; see the creator's separate asset disclosure and credits."
+    },
+    "evidence": {
+      "label": "Read the creator’s AI disclosure",
+      "url": "https://rachmatsumo.itch.io/shift-the-twilight-weaver",
+      "note": "AI assistance disclosed by the creator on the project page."
+    },
+    "resourceIds": []
+  },
+  {
+    "id": "blue-bay",
+    "title": "Blue Bay",
+    "description": "Buy cargo in one Mediterranean port and sell it in another. As the trading business grows, delegate deliveries to other ships.",
+    "engine": "HTML5 Canvas · JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "FrankHuang credits Claude for code, in-game text and translation, Jimeng for artwork, and Suno for music and effects.",
+    "steps": [
+      "Buy a crate of wine at Marseille's market.",
+      "Sail to Genoa and compare the sale price, stock and cargo count.",
+      "Read the project notes to see how the trading loop leads to helper ships."
+    ],
+    "tutorial": {
+      "label": "Read the project documentation",
+      "url": "https://github.com/Hangzhou-Star-Vision-Technology-Co-Ltd/game-off-2026-shift-research/blob/88d1e32d07302340b05aaa05a15957019d83b54e/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Play Blue Bay",
+      "url": "https://frankhuang.itch.io/blue-bay",
+      "kind": "playable",
+      "note": "Author-published browser build verified in a sandbox on 2026-12-14. Bought one crate of wine in Marseille, sailed to Genoa and observed the cargo hold return to empty after selling it."
+    },
+    "source": {
+      "label": "View the project source",
+      "scope": "unverified-project",
+      "url": "https://github.com/Hangzhou-Star-Vision-Technology-Co-Ltd/game-off-2026-shift-research",
+      "note": "Public source for review. The creator explicitly does not grant an open-source license for the code or assets."
+    },
+    "evidence": {
+      "label": "Read the creator’s AI disclosure",
+      "url": "https://frankhuang.itch.io/blue-bay",
+      "note": "AI assistance disclosed by the creator on the project page."
+    },
+    "resourceIds": []
+  },
+  {
+    "id": "disco-shift",
+    "title": "Disco Shift",
+    "description": "Repair a distorted song through two-button puzzles that change its waveform, tempo and other effects.",
+    "engine": "HTML5 Canvas · Web Audio",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Kuga Lab credits Claude for code, ChatGPT for edited character poses and Suno for the song. The creator designed and tested the rules.",
+    "steps": [
+      "Open the first tuning stage after the tutorials.",
+      "Tap left or right to change the outline width; hold to change its height.",
+      "Read the project notes for the audio processing and the distinction between code and media licenses."
+    ],
+    "tutorial": {
+      "label": "Read the project documentation",
+      "url": "https://github.com/kugavob-coder/disco-shift/blob/716d2ee6f37a8bef4e8041bf586de5f8e76bee02/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Play Disco Shift",
+      "url": "https://kugalab.itch.io/disco-shift",
+      "kind": "playable",
+      "note": "Author-published browser build verified in a sandbox on 2026-12-14. Passed the onboarding and opened the waveform-tuning stage. The controls and moving waveform rendered in a sandboxed cloud browser."
+    },
+    "source": {
+      "label": "View the project source",
+      "scope": "unverified-project",
+      "url": "https://github.com/kugavob-coder/disco-shift",
+      "note": "MIT for code only. The repository distinguishes the music and character artwork from the code license."
+    },
+    "evidence": {
+      "label": "Read the creator’s AI disclosure",
+      "url": "https://kugalab.itch.io/disco-shift",
+      "note": "AI assistance disclosed by the creator on the project page."
+    },
+    "resourceIds": []
+  },
+  {
+    "id": "shifty-bits",
+    "title": "Shifty Bits",
+    "description": "Shift bits inside falling blocks without rotating their shape. Match four or more identical bits to clear them and trigger chains.",
+    "engine": "CShift · WebAssembly",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pyrdacor credits AI for implementing the creator's rules in their CShift language and for building procedural audiovisual tools.",
+    "steps": [
+      "Skip the intro and open Normal mode.",
+      "Use A or D on a block containing both bit values, then press Space to drop it.",
+      "Read the pinned project documentation for seeded repeats and the shared game rules."
+    ],
+    "tutorial": {
+      "label": "Read the project documentation",
+      "url": "https://github.com/Pyrdacor/Shifty-Bits/blob/999d66146efdf4f177480270c5e3a2b5009646e2/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Play Shifty Bits",
+      "url": "https://pyrdacor.itch.io/shifty-bits",
+      "kind": "playable",
+      "note": "Author-published browser build verified in a sandbox on 2026-12-14. The author's v1.4 browser build rendered Normal mode. D cycled an active two-cell block from 10 to 01; a subsequent hard-drop increased the score without a line clear."
+    },
+    "source": {
+      "label": "View the project source",
+      "scope": "unverified-project",
+      "url": "https://github.com/Pyrdacor/Shifty-Bits",
+      "note": "Public CShift source and third-party notices. No reuse license for the game as a whole was confirmed."
+    },
+    "evidence": {
+      "label": "Read the creator’s AI disclosure",
+      "url": "https://pyrdacor.itch.io/shifty-bits",
+      "note": "AI assistance disclosed by the creator on the project page."
+    },
+    "resourceIds": []
+  },
 ]

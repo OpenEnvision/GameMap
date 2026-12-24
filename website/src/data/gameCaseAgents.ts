@@ -279,4 +279,9 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "shift-change": ["claude-code"],
   "midnight-switchline": ["codex"],
   "angkat-rumah": ["claude-code"],
+  "the-shifting-house": ["claude-code"],
+  "the-twilight-weaver": ["other"],
+  "blue-bay": ["claude-model"],
+  "disco-shift": ["claude-model"],
+  "shifty-bits": ["other"],
 };
