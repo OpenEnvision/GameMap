@@ -41,6 +41,10 @@ export const pillars: readonly Pillar[] = [
         "examples",
         "Playable starting points with source and build stories.",
       ),
+      collection(
+        "posts",
+        "Creator demo videos and launch posts from X, YouTube, Bilibili, and Reddit.",
+      ),
     ],
   },
   {

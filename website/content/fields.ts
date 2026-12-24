@@ -28,6 +28,10 @@ import {
   testingUses,
   testingTerms,
 } from "../src/data/testingTypes";
+import {
+  socialPlatforms,
+  socialMediaFormats,
+} from "../src/data/socialPostTypes";
 
 export function assertKeys(value: object, fields: object, name: string) {
   for (const key of Object.keys(value))
@@ -1262,6 +1266,78 @@ const threejsGameFields: FieldRules<ContentModels["threejs-game"]> = {
   verification: nativeFacts("Source review"),
   limitations: { ...list("Limitations"), section: "provenance" },
 };
+const socialPlatformActionLabels = {
+  x: "View on X",
+  youtube: "Watch on YouTube",
+  bilibili: "Watch on Bilibili",
+  reddit: "Read on Reddit",
+} as const;
+const socialPostFields: FieldRules<ContentModels["social-post"]> = {
+  id: skip("Stable identity is included in the content key and anchor URL."),
+  title,
+  summary: lead,
+  platform: mapped("Platform", socialPlatforms, "guidance"),
+  postUrl: {
+    present: (value, record) => [
+      {
+        type: "links",
+        label: "Original post",
+        items: [
+          {
+            label: socialPlatformActionLabels[record.platform],
+            url: value,
+          },
+        ],
+      },
+    ],
+  },
+  creator: text("Creator"),
+  creatorUrl: {
+    section: "metadata",
+    present: (value) =>
+      value
+        ? [
+            {
+              type: "links",
+              label: "Creator profile",
+              items: [{ label: "Creator profile", url: value }],
+            },
+          ]
+        : [],
+  },
+  engine: text("Engine"),
+  track: mapped("Track", dimensions, "guidance"),
+  tools: list("Tools & models"),
+  mediaFormat: mapped("Format", socialMediaFormats, "metadata"),
+  publishedAt: text("Published", "guidance"),
+  reviewed: text("Source reviewed", "metadata"),
+  relatedExampleId: {
+    section: "metadata",
+    present: (value) =>
+      value
+        ? [
+            {
+              type: "links",
+              label: "Related game",
+              items: [{ label: value, url: url.example(value) }],
+            },
+          ]
+        : [],
+  },
+  resourceIds: {
+    section: "metadata",
+    present: (value) =>
+      value?.length
+        ? [
+            {
+              type: "links",
+              label: "Related resources",
+              items: value.map((id) => ({ label: id, url: url.resource(id) })),
+            },
+          ]
+        : [],
+  },
+};
 export const fieldRules: {
   [K in keyof ContentModels]: FieldRules<ContentModels[K]>;
 } = {
@@ -1278,4 +1354,5 @@ export const fieldRules: {
   step: stepFields,
   demo: demoFields,
   collection: collectionFields,
+  "social-post": socialPostFields,
 };

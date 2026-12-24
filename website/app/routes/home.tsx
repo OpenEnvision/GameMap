@@ -23,6 +23,7 @@ import {
   gameStats,
   researchLedger,
 } from "../lib/collection-stats";
+import { collectSocialShowcaseItems } from "../../content/social-showcase";
 import { researchRecordVisible } from "../../content/research-visibility";
 import { PixelIcon } from "../components/home/pixel-icon";
 import { HomeStory } from "../components/home/story";
@@ -205,6 +206,7 @@ export function loader({ request }: LoaderFunctionArgs) {
   };
   const counts: Record<string, number> = {
     "/examples/": gameFigures.total,
+    "/posts/": collectSocialShowcaseItems(content).length,
     "/resources/": countResourcesAt("/resources/"),
     [allResourcesDirectory]: countResourcesAt(allResourcesDirectory),
     "/agents/": agentToolkitEntries(content.all("agent")).length,

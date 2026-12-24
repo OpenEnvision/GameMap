@@ -77,6 +77,7 @@ const sourcePaths: Record<ContentKind, string> = {
   step: "website/src/data/plans.ts",
   demo: "website/src/data/recordings.ts",
   collection: "website/src/data/communityResearch.ts",
+  "social-post": "website/src/data/socialPosts.ts",
 };
 function check(condition: unknown, message: string): asserts condition {
   if (!condition) throw new Error(message);
@@ -465,6 +466,19 @@ export function createRegistry(sources: ContentSources): ContentRegistry {
   }
   for (const item of sources.communityCollections)
     add("collection", item.id, item, url.collection(item.id));
+  for (const item of sources.socialPosts || []) {
+    if (item.relatedExampleId)
+      check(
+        caseIds.has(item.relatedExampleId),
+        `Social post ${item.id} refers to missing example ${item.relatedExampleId}`,
+      );
+    for (const id of item.resourceIds || [])
+      check(
+        resourceIds.has(id),
+        `Social post ${item.id} refers to missing resource ${id}`,
+      );
+    add("social-post", item.id, item, url.socialPost(item.id));
+  }
   for (const [key, value] of Object.entries(
     sources.gameplayScreenshots || {},
   )) {
@@ -687,6 +701,7 @@ export function expectedContentKeys(sources: ContentSources) {
       .filter(({ resourceId }) => !retired.has(resourceId))
       .flatMap((recording) => recording.views.map((view) => `demo:${view.id}`)),
     ...sources.communityCollections.map((item) => `collection:${item.id}`),
+    ...(sources.socialPosts || []).map((item) => `social-post:${item.id}`),
   ];
 }
 export function assertRegistryCoverage(
@@ -719,7 +734,11 @@ export function assertRegistryCoverage(
       );
       continue;
     }
-    if (["step", "path", "collection", "testing-pack"].includes(entry.kind))
+    if (
+      ["step", "path", "collection", "testing-pack", "social-post"].includes(
+        entry.kind,
+      )
+    )
       continue;
     check(
       detailRoutes.some(
