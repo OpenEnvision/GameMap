@@ -1314,28 +1314,6 @@ export const socialPosts: SocialPost[] = [
     ]
   },
   {
-    "id": "felixyang-tailfin-flight-sim-x",
-    "title": "Tailfin — Open-Source WebGPU Flight Sim with Live Satellite Maps",
-    "summary": "Open-source browser WebGPU flight simulator built by Felix Yang using GPT-6.3 Astra, Three.js, and TSL shaders with streamed global satellite terrain.",
-    "platform": "x",
-    "postUrl": "https://x.com/threejs/status/2132711457766945229",
-    "creator": "@threejs (by Felix Yang)",
-    "creatorUrl": "https://x.com/threejs",
-    "engine": "Three.js · WebGPU · TSL",
-    "track": "3d",
-    "tools": [
-      "GPT-6.3 Astra",
-      "Three.js",
-      "WebGPU"
-    ],
-    "mediaFormat": "clip",
-    "publishedAt": "2026-12-15",
-    "reviewed": "2026-12-25",
-    "resourceIds": [
-      "threejs"
-    ]
-  },
-  {
     "id": "geyzson-till-thursday-horror-x",
     "title": "Till Thursday — 3D Offshore Rig Horror Demo Built with Astra 6.3",
     "summary": "Atmospheric first-person browser horror demo set on a stormy offshore oil rig, built by Geyzson Kristoffer using GPT-6.3 Astra and Three.js.",
@@ -4117,8 +4095,7 @@ export const socialPosts: SocialPost[] = [
     ],
     "mediaFormat": "video",
     "publishedAt": "2026-11-13",
-    "reviewed": "2026-12-25",
-    "relatedExampleId": "open3d-saltline-fable-5-2"
+    "reviewed": "2026-12-25"
   },
   {
     "id": "oulemeda-meme-ai-game-toy-bili",
