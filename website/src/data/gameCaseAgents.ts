@@ -274,4 +274,9 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   'bubble-wrap-simulator-3d': ["other"],
   'dual-realms-old-town': ["other"],
   'within-3d-art-gallery': ["other"],
+  "shift-phase-walker": ["other"],
+  "night-shift-exe": ["copilot"],
+  "shift-change": ["claude-code"],
+  "midnight-switchline": ["codex"],
+  "angkat-rumah": ["claude-code"],
 };

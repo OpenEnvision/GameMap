@@ -301,3 +301,13 @@ Holodeck 客厅预览仍在其资源条目旁提供，独立于早期首页展�
 录像、渲染场景及其底层角色/美术作品仍属于各自作者和权利持有人。这些是研究目录中附有链接和署名的片段。项目代码许可证不会自动授予对所有视频、游戏角色、论文图示或生成输出的使用权。OpenGame 和 OpenDCAI/3AGameFactory 仓库、Holodeck 作者页面、SolarRenderer 作者页面及 NVIDIA 项目页面均保留在相应案例旁。
 
 MarioGPT、Hunyuan3D、TRELLIS、Infinigen 和 GameNGen 的旧版研究封面仍保留在资源库中，并保留原有的作者链接和描述。GameNGen 的封面明确标注为方法图。TRELLIS 的作者发布素材被标明用于学术/研究目的。这些图片分别作为资源条目的视觉参考。
+
+## 2026 年 12 月 14 日：Game Off 截图
+
+以下均为当日目视审核的作者实机截图，不是 GameMap 采集。原图与取帧 SHA-256 如下；完整画面等比装入 WebP，不裁切。
+
+- SHIFT · Phase Walker: [来源](https://alaneve541.itch.io/shift-phase-walker), [原图](https://img.itch.zone/aW1hZ2UvNTQyMzkwMC8zMjY4MDMyOC5wbmc=/original/DSFywS.png), [WebP 预览](../../../website/public/media/learning/shift-phase-walker.webp). 原图 `9e29661e84d720b4c749ddf42310c8a3aa8bb4787510a8817a3b297e32fca9d8` · 取帧 `7f74ae0c1698cd5da5768403ab3b403d8848aa8bbc0ec1635bee66efc6e5bd56`.
+- NIGHT_SHIFT.EXE: [来源](https://goosey-games.itch.io/night-shift), [原图](https://img.itch.zone/aW1hZ2UvNTMxNDUzNC8zMTk2NjI4NC5wbmc=/original/h889c%2B.png), [WebP 预览](../../../website/public/media/learning/night-shift-exe.webp). 原图 `cf15dc992eaf33424d6edd2c0d02797f89865d95ef0636d2def7c28cf0611388` · 取帧 `9446155b4cfbb42801dafb4c2355411fabcc82cac02a49b070cc4e96fb1a982c`.
+- Shift Change: [来源](https://jerrykimo.itch.io/shift-change), [原图](https://img.itch.zone/aW1hZ2UvNTQ4MTQ4Ni8zMzA1MDYyMS5wbmc=/original/GZ43RK.png), [WebP 预览](../../../website/public/media/learning/shift-change.webp). 原图 `4ca49948e2acb22d2e39a14bfea365465a9f446c897ef67b2723f0f69dd7b2f1` · 取帧 `7801065ec1301098a4e86d3392426f1e86c36ec53d2cd3a606f2a3b47db2d579`。
+- Midnight Switchline: [来源](https://wutongye.itch.io/midnight-switchline), [原图](https://img.itch.zone/aW1hZ2UvNTQxOTk3Ni8zMjY1MjEwMS5wbmc=/original/R41gdr.png), [WebP 预览](../../../website/public/media/learning/midnight-switchline.webp). 原图 `c692a7dca1d31879acc4036ab9bc0d863414c8ce6247280448f94bdc4582db95` · 取帧 `561d772c8c5f398a4b0dfd35c652146fc33a90972687e06f1553724eee45dbc8`。
+- Angkat Rumah: [来源](https://github.com/aimanmalib/angkat-rumah/blob/d351ce41309a98be84ceb4398ab511096050ae1e/docs/media/shot-7-level-19.png), [原图](https://raw.githubusercontent.com/aimanmalib/angkat-rumah/d351ce41309a98be84ceb4398ab511096050ae1e/docs/media/shot-7-level-19.png), [WebP 预览](../../../website/public/media/learning/angkat-rumah.webp). 原图 `0d7fd0f6e4e4ec14de260f4cdf457bf365511361c082222ea2c472c4ff202c84` · 取帧 `89f5a75e31e58396d2981975f5e38fe21a360d831d57f81a06a8665cb5f79b88`。

@@ -14944,5 +14944,31 @@
     "title": "e20cae2e9c87dd5534d06363acfebbbde47e78e99ca10bae89c78829e165c5f2",
     "summary": "ed849efc13d2c1260f4ed9c6dc9e331b7d241ea505b43b4844190b92af79ca39",
     "creator": "fbada6bd20c9cb428826939405f4d0e08e8aea0c1e437ee9cc16cbb15c31ea79"
+  },
+  "example:shift-phase-walker": {
+    "title": "3c21b91af96e364fdd7cb0f7adfbc959d83fed56ff7675112d7377275f41907b",
+    "description": "fb9924b715a5107cabb0a5c25ea030851894b61d2b0669986717f9f336100ff9",
+    "aiUse": "2325150790a08bd45522e913d60ac45bf97c69defd838f57d1c25ec0419ac147",
+    "steps": "605181f4a7e6c1195085adc123b2d705ae23235289711169654168d348b03248"
+  },
+  "example:night-shift-exe": {
+    "description": "60ef66b90b1f6ef0a90eee9d09bfc28004813339581cb13fe34d2a6845135d95",
+    "aiUse": "61f610945142a758a07e00e4fe3a1bcf20017e81b9f70740e3b809e89cf7fbb5",
+    "steps": "5632554b421f0068049f6394c923fd3761aaf72f4cf9cc9fb08f19b934f8fad8"
+  },
+  "example:shift-change": {
+    "description": "5e5a0c207996b877912b7c2fc378b3dbe80e84cf89bcb80fcd5bb844f17487ca",
+    "aiUse": "692491a24e0d99e6aeb07ded4f281127b2eff34aa43ea6c2984bbda3721ebd62",
+    "steps": "22a9b63b69a34b4630fe1b98d62f89c79b0a2a2391413c2c569ddb3d7dd7dab4"
+  },
+  "example:midnight-switchline": {
+    "description": "4f6952f53e47f3243411bc0586bf6764ecf0e23fe5d5a56697be668515e784e6",
+    "aiUse": "46b86de6a80c476cc14af6b7564845d47af7d23e78087b55b99bc54c753d262b",
+    "steps": "7eacfa283637659f53263773dbb0b4c6bd1349c6bd0104ffc3d661a1bf107459"
+  },
+  "example:angkat-rumah": {
+    "description": "0ca2936a34b616500251433328d6b2f9f465db8f1f19a3a984330f4a40236860",
+    "aiUse": "44c63c52ab42166bee0bc6fcd47728b9675420abea0de5b38be8df035ad8f962",
+    "steps": "873e6677cadfb0b41ce7e35c2317779723ed5a01528ca6eb48c431b7c9cd75dd"
   }
 }
