@@ -216,6 +216,31 @@ summary,
 select {
   cursor: pointer;
 }
+:is(
+    .gallery-select,
+    .ix-select,
+    .collection-select,
+    .paper-order,
+    .paper-category-picker,
+    .research-topic-picker,
+    .community-form
+  )
+  select {
+  white-space: nowrap;
+  align-items: center;
+}
+:is(
+    .gallery-select,
+    .ix-select,
+    .collection-select,
+    .paper-order,
+    .paper-category-picker,
+    .research-topic-picker,
+    .community-form
+  )
+  select::picker-icon {
+  display: none;
+}
 button:disabled {
   cursor: not-allowed;
   opacity: 0.5;

@@ -1,4 +1,6 @@
 import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
 import test from "node:test";
 import { loadContent } from "../../scripts/lib/content.mjs";
 
@@ -6,6 +8,7 @@ const content = await loadContent("/");
 const {
   registry,
   localizedRegistry,
+  canonicalSocialPostKey,
   collectSocialShowcaseItems,
   decodeXSnowflakeDate,
   detectSocialPlatform,
@@ -39,6 +42,32 @@ test("detectSocialPlatform recognizes X, YouTube, Bilibili, and Reddit post URLs
       "https://www.reddit.com/r/aigamedev/comments/1ys90s9/i_made_a_20minute_browser_game_with_claude_code/",
     ),
     "reddit",
+  );
+  assert.equal(
+    detectSocialPlatform(
+      "https://mobile.x.com/levelsio/status/1893350391158292550?s=20",
+    ),
+    "x",
+  );
+  assert.equal(
+    detectSocialPlatform(
+      "https://m.reddit.com/r/aigamedev/comments/1ys90s9/sample/",
+    ),
+    "reddit",
+  );
+  assert.equal(
+    canonicalSocialPostKey(
+      "https://twitter.com/levelsio/status/1893350391158292550?s=20",
+    ),
+    canonicalSocialPostKey("https://x.com/levelsio/status/1893350391158292550"),
+  );
+  assert.equal(
+    canonicalSocialPostKey("https://youtu.be/PWJ1KaR_A70?t=12"),
+    canonicalSocialPostKey("https://www.youtube.com/watch?v=PWJ1KaR_A70"),
+  );
+  assert.equal(
+    canonicalSocialPostKey("https://www.bilibili.com/video/BV1RiHk6PECZ/?p=1"),
+    canonicalSocialPostKey("https://www.bilibili.com/video/bv1rihk6pecz"),
   );
   // Profiles and non-video pages should not be misclassified as posts.
   assert.equal(detectSocialPlatform("https://x.com/levelsio"), null);
@@ -95,11 +124,18 @@ test("collectSocialShowcaseItems merges standalone posts and existing games with
     `Expected >=70 showcase posts, got ${enItems.length}`,
   );
 
-  // Zero duplicate normalized post URLs
-  const urls = enItems.map((item) =>
-    item.postUrl.toLowerCase().replace(/\/$/, ""),
+  // Zero duplicate canonical post IDs across domains and tracking params
+  const canonicalKeys = enItems.map((item) =>
+    canonicalSocialPostKey(item.postUrl, item.platform),
   );
-  assert.equal(new Set(urls).size, urls.length);
+  assert.equal(new Set(canonicalKeys).size, canonicalKeys.length);
+
+  // Zero shared relatedExampleId collisions across standalone posts
+  const relatedIds = registry
+    .all("social-post")
+    .map((entry) => entry.data.relatedExampleId)
+    .filter(Boolean);
+  assert.equal(new Set(relatedIds).size, relatedIds.length);
 
   // Every platform has at least one verified post
   for (const platform of ["x", "youtube", "bilibili", "reddit"]) {
@@ -118,6 +154,20 @@ test("collectSocialShowcaseItems merges standalone posts and existing games with
   );
   assert.ok(socialOnly.length >= 10);
   assert.ok(withGame.length >= 50);
+
+  // Real archived 16:9 covers exist on disk for the vast majority of posts
+  const withImage = enItems.filter((item) => Boolean(item.imageSrc));
+  assert.ok(
+    withImage.length >= 280,
+    `Expected >=280 social showcase posts with local covers, got ${withImage.length}`,
+  );
+  for (const item of withImage) {
+    const file = path.join(process.cwd(), "website/public", item.imageSrc);
+    assert.ok(
+      fs.existsSync(file),
+      `Missing local cover file for ${item.id}: ${item.imageSrc}`,
+    );
+  }
 
   // Bilingual search matches Chinese Bilibili title even from EN or ZH filters
   const biliMatches = filterSocialShowcaseItems(

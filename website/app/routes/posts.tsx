@@ -2,6 +2,7 @@ import "../styles/social-showcase.css";
 import { useLoaderData, type LoaderFunctionArgs } from "react-router";
 import { ArrowRight, ArrowUpRight, Search, X } from "lucide-react";
 import { Link, SourceLanguage, useNavigate, useSiteI18n } from "../lib/i18n";
+import { localeFromPath } from "../../content/locale";
 import { contentFor, contentIn } from "../../content/registry.server";
 import {
   collectSocialShowcaseItems,
@@ -72,9 +73,9 @@ function PlatformIcon({ platform }: { platform: SocialPlatform }) {
 }
 
 export function loader({ request }: LoaderFunctionArgs) {
+  const locale = localeFromPath(new URL(request.url).pathname);
   const localized = contentFor(request);
-  const counterpart =
-    localized.entries[0]?.locale === "zh" ? contentIn("en") : contentIn("zh");
+  const counterpart = contentIn(locale === "zh" ? "en" : "zh");
   const items = collectSocialShowcaseItems(localized, counterpart);
   return { items };
 }
@@ -90,14 +91,14 @@ function SocialPostCard({ item }: { item: SocialShowcaseItem }) {
   return (
     <article
       id={item.anchorId}
-      className={`social-card${item.imageSrc ? " has-cover" : ""}`}
+      className={`social-card has-cover${item.imageSrc ? "" : " is-editorial-cover"}`}
       data-content-key={item.recordKey}
       data-content-kind={isStandaloneRecord ? "social-post" : undefined}
       data-content-ref={item.sourceRefKey}
       data-platform={item.platform}
       data-scope={item.scope}
     >
-      {item.imageSrc && (
+      {item.imageSrc ? (
         <a
           className="social-card-media"
           href={item.postUrl}
@@ -114,6 +115,25 @@ function SocialPostCard({ item }: { item: SocialShowcaseItem }) {
             loading="lazy"
             decoding="async"
           />
+        </a>
+      ) : (
+        <a
+          className={`social-card-media is-editorial is-${item.platform}`}
+          href={item.postUrl}
+          target="_blank"
+          rel="noreferrer"
+          tabIndex={-1}
+          aria-hidden="true"
+        >
+          <span className="social-editorial-top">
+            <span className="social-editorial-platform">
+              <PlatformIcon platform={item.platform} />
+              <span>{item.creator}</span>
+            </span>
+            <span className="social-editorial-track">{t(trackLabel)}</span>
+          </span>
+          <span className="social-editorial-headline">{item.title}</span>
+          <span className="social-editorial-meta">{item.engine}</span>
         </a>
       )}
 
@@ -314,8 +334,9 @@ export default function SocialShowcasePage() {
 
   const update = (key: "platform" | "scope" | "track" | "q", value: string) => {
     const next = new URLSearchParams(window.location.search);
-    if (!value || (key !== "q" && value === "all")) next.delete(key);
-    else next.set(key, value);
+    const clean = key === "q" ? value.trim() : value;
+    if (!clean || (key !== "q" && clean === "all")) next.delete(key);
+    else next.set(key, clean);
     return applyFilters(next);
   };
 

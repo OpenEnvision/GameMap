@@ -6,6 +6,7 @@ import {
   type SocialMediaFormat,
   type SocialPlatform,
 } from "../src/data/socialPostTypes";
+import { socialMedia } from "../src/data/socialMedia";
 import { normalizeGameUrl } from "./game-detail";
 import { matchesSearch } from "./matching";
 
@@ -53,7 +54,10 @@ export function detectSocialPlatform(href: string): SocialPlatform | null {
     const parsed = new URL(href);
     const host = parsed.hostname.replace(/^www\./, "").toLowerCase();
     if (
-      (host === "x.com" || host === "twitter.com") &&
+      (host === "x.com" ||
+        host === "mobile.x.com" ||
+        host === "twitter.com" ||
+        host === "mobile.twitter.com") &&
       /\/status\/\d+/.test(parsed.pathname)
     ) {
       return "x";
@@ -77,7 +81,9 @@ export function detectSocialPlatform(href: string): SocialPlatform | null {
       return "bilibili";
     }
     if (
-      (host === "reddit.com" || host === "old.reddit.com") &&
+      (host === "reddit.com" ||
+        host === "old.reddit.com" ||
+        host === "m.reddit.com") &&
       /\/comments\//.test(parsed.pathname)
     ) {
       return "reddit";
@@ -86,6 +92,40 @@ export function detectSocialPlatform(href: string): SocialPlatform | null {
     return null;
   }
   return null;
+}
+
+export function canonicalSocialPostKey(
+  href: string,
+  platform?: SocialPlatform | null,
+): string {
+  const detected = platform ?? detectSocialPlatform(href);
+  try {
+    const parsed = new URL(href);
+    if (detected === "x") {
+      const match = parsed.pathname.match(/\/status\/(\d+)/);
+      if (match) return `x:${match[1]}`;
+    } else if (detected === "youtube") {
+      const host = parsed.hostname.replace(/^www\./, "").toLowerCase();
+      const id =
+        host === "youtu.be"
+          ? parsed.pathname.slice(1).split("/")[0]
+          : parsed.pathname.startsWith("/shorts/")
+            ? parsed.pathname.split("/")[2]
+            : parsed.searchParams.get("v");
+      if (id) return `youtube:${id}`;
+    } else if (detected === "bilibili") {
+      const bv = parsed.pathname.match(/\/video\/(BV[0-9A-Za-z]+)/i);
+      if (bv) return `bilibili:${bv[1].toUpperCase()}`;
+      const av = parsed.pathname.match(/\/video\/(av\d+)/i);
+      if (av) return `bilibili:${av[1].toLowerCase()}`;
+    } else if (detected === "reddit") {
+      const post = parsed.pathname.match(/\/comments\/([a-z0-9]+)/i);
+      if (post) return `reddit:${post[1].toLowerCase()}`;
+    }
+  } catch {
+    // Fall back to generic URL normalization.
+  }
+  return normalizeGameUrl(href);
 }
 
 export function decodeXSnowflakeDate(href: string): string | undefined {
@@ -199,6 +239,23 @@ function imageFromEntry(entry?: ContentEntry) {
   };
 }
 
+function resolveShowcaseImage(
+  itemId: string,
+  title: string,
+  entry?: ContentEntry,
+) {
+  const existing = imageFromEntry(entry);
+  if (existing.imageSrc) return existing;
+  const archived = socialMedia[itemId];
+  if (!archived) return {};
+  return {
+    imageSrc: archived.src,
+    imageAlt: title,
+    imageWidth: archived.width,
+    imageHeight: archived.height,
+  };
+}
+
 function dateFromGameEntry(
   entry: ContentEntry<"example"> | ContentEntry<"foundation">,
   postUrl: string,
@@ -258,14 +315,14 @@ export function collectSocialShowcaseItems(
   for (const entry of registry.all("social-post")) {
     const data = entry.data;
     const alt = counterpart?.get("social-post", entry.id);
-    const normalizedUrl = normalizeGameUrl(data.postUrl);
-    seenUrls.add(normalizedUrl);
+    const canonicalKey = canonicalSocialPostKey(data.postUrl, data.platform);
+    seenUrls.add(canonicalKey);
     const related = data.relatedExampleId
       ? registry.get("example", data.relatedExampleId)
       : undefined;
     if (data.relatedExampleId) seenExampleIds.add(data.relatedExampleId);
     const action = related ? gameActionTarget(registry, related) : {};
-    const image = related ? imageFromEntry(related) : {};
+    const image = resolveShowcaseImage(entry.id, entry.title, related);
     items.push({
       id: entry.id,
       recordKey: entry.key,
@@ -312,9 +369,9 @@ export function collectSocialShowcaseItems(
     if (seenExampleIds.has(entry.id)) continue;
     const social = findGameSocialPost(entry);
     if (!social) continue;
-    const normalizedUrl = normalizeGameUrl(social.url);
-    if (seenUrls.has(normalizedUrl)) continue;
-    seenUrls.add(normalizedUrl);
+    const canonicalKey = canonicalSocialPostKey(social.url, social.platform);
+    if (seenUrls.has(canonicalKey)) continue;
+    seenUrls.add(canonicalKey);
 
     const alt = counterpart?.byKey(entry.key);
     const { creator, creatorUrl } = extractSocialCreator(
@@ -324,12 +381,13 @@ export function collectSocialShowcaseItems(
     const tools = gameTools(entry);
     const publishedAt = dateFromGameEntry(entry, social.url, social.platform);
     const action = gameActionTarget(registry, entry);
-    const image = imageFromEntry(entry);
+    const itemId = `game-${entry.id}`;
+    const image = resolveShowcaseImage(itemId, entry.title, entry);
 
     items.push({
-      id: `game-${entry.id}`,
+      id: itemId,
       sourceRefKey: entry.key,
-      anchorId: `game-${entry.id}`,
+      anchorId: itemId,
       scope: "with-game",
       platform: social.platform,
       title: entry.title,
@@ -363,10 +421,10 @@ export function collectSocialShowcaseItems(
   }
 
   items.sort((a, b) => {
-    const imgCmp = Number(Boolean(b.imageSrc)) - Number(Boolean(a.imageSrc));
-    if (imgCmp !== 0) return imgCmp;
     const dateCmp = (b.publishedAt || "").localeCompare(a.publishedAt || "");
     if (dateCmp !== 0) return dateCmp;
+    const imgCmp = Number(Boolean(b.imageSrc)) - Number(Boolean(a.imageSrc));
+    if (imgCmp !== 0) return imgCmp;
     const standaloneCmp =
       Number(Boolean(b.recordKey)) - Number(Boolean(a.recordKey));
     if (standaloneCmp !== 0) return standaloneCmp;
