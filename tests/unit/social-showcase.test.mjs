@@ -1,4 +1,6 @@
 import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
 import test from "node:test";
 import { loadContent } from "../../scripts/lib/content.mjs";
 
@@ -152,6 +154,20 @@ test("collectSocialShowcaseItems merges standalone posts and existing games with
   );
   assert.ok(socialOnly.length >= 10);
   assert.ok(withGame.length >= 50);
+
+  // Real archived 16:9 covers exist on disk for the vast majority of posts
+  const withImage = enItems.filter((item) => Boolean(item.imageSrc));
+  assert.ok(
+    withImage.length >= 280,
+    `Expected >=280 social showcase posts with local covers, got ${withImage.length}`,
+  );
+  for (const item of withImage) {
+    const file = path.join(process.cwd(), "website/public", item.imageSrc);
+    assert.ok(
+      fs.existsSync(file),
+      `Missing local cover file for ${item.id}: ${item.imageSrc}`,
+    );
+  }
 
   // Bilingual search matches Chinese Bilibili title even from EN or ZH filters
   const biliMatches = filterSocialShowcaseItems(

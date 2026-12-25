@@ -91,14 +91,14 @@ function SocialPostCard({ item }: { item: SocialShowcaseItem }) {
   return (
     <article
       id={item.anchorId}
-      className={`social-card${item.imageSrc ? " has-cover" : ""}`}
+      className={`social-card has-cover${item.imageSrc ? "" : " is-editorial-cover"}`}
       data-content-key={item.recordKey}
       data-content-kind={isStandaloneRecord ? "social-post" : undefined}
       data-content-ref={item.sourceRefKey}
       data-platform={item.platform}
       data-scope={item.scope}
     >
-      {item.imageSrc && (
+      {item.imageSrc ? (
         <a
           className="social-card-media"
           href={item.postUrl}
@@ -115,6 +115,25 @@ function SocialPostCard({ item }: { item: SocialShowcaseItem }) {
             loading="lazy"
             decoding="async"
           />
+        </a>
+      ) : (
+        <a
+          className={`social-card-media is-editorial is-${item.platform}`}
+          href={item.postUrl}
+          target="_blank"
+          rel="noreferrer"
+          tabIndex={-1}
+          aria-hidden="true"
+        >
+          <span className="social-editorial-top">
+            <span className="social-editorial-platform">
+              <PlatformIcon platform={item.platform} />
+              <span>{item.creator}</span>
+            </span>
+            <span className="social-editorial-track">{t(trackLabel)}</span>
+          </span>
+          <span className="social-editorial-headline">{item.title}</span>
+          <span className="social-editorial-meta">{item.engine}</span>
         </a>
       )}
 
@@ -474,30 +493,11 @@ export default function SocialShowcasePage() {
           aria-label={t("Social showcase posts")}
         >
           {filtered.length > 0 ? (
-            (() => {
-              const coverItems = filtered.filter((item) =>
-                Boolean(item.imageSrc),
-              );
-              const textItems = filtered.filter((item) => !item.imageSrc);
-              return (
-                <>
-                  {coverItems.length > 0 && (
-                    <div className="social-grid">
-                      {coverItems.map((item) => (
-                        <SocialPostCard key={item.id} item={item} />
-                      ))}
-                    </div>
-                  )}
-                  {textItems.length > 0 && (
-                    <div className="social-grid">
-                      {textItems.map((item) => (
-                        <SocialPostCard key={item.id} item={item} />
-                      ))}
-                    </div>
-                  )}
-                </>
-              );
-            })()
+            <div className="social-grid">
+              {filtered.map((item) => (
+                <SocialPostCard key={item.id} item={item} />
+              ))}
+            </div>
           ) : (
             <IndexEmpty
               title={t("No matching showcase posts")}

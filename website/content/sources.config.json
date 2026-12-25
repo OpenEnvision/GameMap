@@ -1114,6 +1114,15 @@
       }
     }
   },
+  "website/src/data/socialMedia.ts": {
+    "exports": {
+      "socialMedia": {
+        "shape": "metadata",
+        "kind": "social-post",
+        "reason": "Archived local 16:9 WebP cover thumbnails for social showcase posts."
+      }
+    }
+  },
   "website/src/data/socialPosts.ts": {
     "exports": {
       "socialPosts": {

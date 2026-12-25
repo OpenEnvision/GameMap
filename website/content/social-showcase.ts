@@ -6,6 +6,7 @@ import {
   type SocialMediaFormat,
   type SocialPlatform,
 } from "../src/data/socialPostTypes";
+import { socialMedia } from "../src/data/socialMedia";
 import { normalizeGameUrl } from "./game-detail";
 import { matchesSearch } from "./matching";
 
@@ -238,6 +239,23 @@ function imageFromEntry(entry?: ContentEntry) {
   };
 }
 
+function resolveShowcaseImage(
+  itemId: string,
+  title: string,
+  entry?: ContentEntry,
+) {
+  const existing = imageFromEntry(entry);
+  if (existing.imageSrc) return existing;
+  const archived = socialMedia[itemId];
+  if (!archived) return {};
+  return {
+    imageSrc: archived.src,
+    imageAlt: title,
+    imageWidth: archived.width,
+    imageHeight: archived.height,
+  };
+}
+
 function dateFromGameEntry(
   entry: ContentEntry<"example"> | ContentEntry<"foundation">,
   postUrl: string,
@@ -304,7 +322,7 @@ export function collectSocialShowcaseItems(
       : undefined;
     if (data.relatedExampleId) seenExampleIds.add(data.relatedExampleId);
     const action = related ? gameActionTarget(registry, related) : {};
-    const image = related ? imageFromEntry(related) : {};
+    const image = resolveShowcaseImage(entry.id, entry.title, related);
     items.push({
       id: entry.id,
       recordKey: entry.key,
@@ -363,12 +381,13 @@ export function collectSocialShowcaseItems(
     const tools = gameTools(entry);
     const publishedAt = dateFromGameEntry(entry, social.url, social.platform);
     const action = gameActionTarget(registry, entry);
-    const image = imageFromEntry(entry);
+    const itemId = `game-${entry.id}`;
+    const image = resolveShowcaseImage(itemId, entry.title, entry);
 
     items.push({
-      id: `game-${entry.id}`,
+      id: itemId,
       sourceRefKey: entry.key,
-      anchorId: `game-${entry.id}`,
+      anchorId: itemId,
       scope: "with-game",
       platform: social.platform,
       title: entry.title,
@@ -402,10 +421,10 @@ export function collectSocialShowcaseItems(
   }
 
   items.sort((a, b) => {
-    const imgCmp = Number(Boolean(b.imageSrc)) - Number(Boolean(a.imageSrc));
-    if (imgCmp !== 0) return imgCmp;
     const dateCmp = (b.publishedAt || "").localeCompare(a.publishedAt || "");
     if (dateCmp !== 0) return dateCmp;
+    const imgCmp = Number(Boolean(b.imageSrc)) - Number(Boolean(a.imageSrc));
+    if (imgCmp !== 0) return imgCmp;
     const standaloneCmp =
       Number(Boolean(b.recordKey)) - Number(Boolean(a.recordKey));
     if (standaloneCmp !== 0) return standaloneCmp;
