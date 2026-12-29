@@ -113,5 +113,127 @@
     ],
     "year": 2025,
     "verified": "2026-10-18"
+  },
+  {
+    "id": "godot-stagehand",
+    "name": "Godot Stagehand",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Playwright-style Godot runtime automation with a command-line scenario runner and MCP bridge.",
+    "detail": "MIT source v0.5.3 includes a Go runner and Godot addon for player input, node queries, assertions and frame comparisons. The pinned engine smoke test requires an actual Godot binary, checks nonempty JUnit and RPC evidence, and requires a deliberately incorrect assertion to return the assertion-failure exit code. These tests cover a fixture rather than arbitrary game semantics; no test or prebuilt binary was independently run.",
+    "url": "https://github.com/mrf/godot-stagehand",
+    "links": [
+      {
+        "label": "Reviewed release commit",
+        "url": "https://github.com/mrf/godot-stagehand/commit/97387c01cbaf3843c1712a7ed47c7d823755e910"
+      },
+      {
+        "label": "MIT license",
+        "url": "https://github.com/mrf/godot-stagehand/blob/v0.5.3/LICENSE"
+      },
+      {
+        "label": "Positive and negative runner tests",
+        "url": "https://github.com/mrf/godot-stagehand/blob/v0.5.3/scenario_smoke_godot_test.go"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Playtesting",
+      "MCP",
+      "Scenario tests",
+      "JUnit"
+    ],
+    "stages": [
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
+    "id": "godot-playtest-freeze",
+    "name": "godot-playtest",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Record verified Godot agent playtest sessions and freeze them into standalone headless regressions.",
+    "detail": "MIT addon and MCP server connect over a loopback JSON-lines bridge and record a scenario for conversion into GDScript tests that no longer need the model or bridge. Source runner handles missing, invalid and out-of-budget cases, but an empty suite can succeed and window-only cases skip in headless mode. Author CI reports fixture success and a separate package-release failure. No independent replay or package installation.",
+    "url": "https://github.com/64ix/godot-playtest",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/64ix/godot-playtest/tree/596bd18c4086f8c929548984d6c085012c2ec93d"
+      },
+      {
+        "label": "MIT license",
+        "url": "https://github.com/64ix/godot-playtest/blob/596bd18c4086f8c929548984d6c085012c2ec93d/LICENSE"
+      },
+      {
+        "label": "Pinned frozen regression runner",
+        "url": "https://github.com/64ix/godot-playtest/blob/596bd18c4086f8c929548984d6c085012c2ec93d/addons/playtest/runner.gd"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "MCP",
+      "Frozen regression",
+      "Deterministic replay"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
+    "id": "godot-game-qa",
+    "name": "Godot Game QA",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Static collision and reachability checks with bounded Godot input and evidence assertions.",
+    "detail": "MIT v0.1.0 author tests include a thin-wall shape sweep, reachable-cell checks, missing-evidence detection and input-release or timeout assertions. The static four-neighbor rectangle model does not cover Areas, jumps or real character-controller behavior; injected engine input is not OS-level input. Author CI reported successful Linux engine-backed fixture tests, not a comprehensive game oracle. No independent test or native program run.",
+    "url": "https://github.com/zhang1226578959-prog/godot-game-qa",
+    "links": [
+      {
+        "label": "Reviewed source revision",
+        "url": "https://github.com/zhang1226578959-prog/godot-game-qa/tree/4a7d15b6940fd98442c9c67fe674c7aa68308b3b"
+      },
+      {
+        "label": "MIT license",
+        "url": "https://github.com/zhang1226578959-prog/godot-game-qa/blob/4a7d15b6940fd98442c9c67fe674c7aa68308b3b/LICENSE"
+      },
+      {
+        "label": "Author CI run",
+        "url": "https://github.com/zhang1226578959-prog/godot-game-qa/actions/runs/51400286388"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Reachability",
+      "Collision checks",
+      "QA",
+      "Runtime evidence"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
   }
 ]

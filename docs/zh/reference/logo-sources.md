@@ -409,6 +409,12 @@
 | Unreal Engine · Localize Game Text | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/unreal-engine/localization-tools-in-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | itch.io · Publish a Playable HTML5 Build | itch.io | 品牌 | [一手来源](https://itch.io/docs/creators/html5) | [原图](https://static.itch.io/images/app-icon.svg) | <code>logos/itch-io-7c7c74347fbf.svg</code> |
 | Steamworks · Deliver a Build with SteamPipe | Valve / Steam | 品牌 | [一手来源](https://partner.steamgames.com/doc/sdk/uploading) | [原图](https://store.fastly.steamstatic.com/public/shared/images/header/logo_steam.svg?t=962016) | <code>logos/steam-ec1098f56177.svg</code> |
+| Godot Stagehand | mrf | 维护者 | [一手来源](https://github.com/mrf/godot-stagehand/blob/v0.5.3/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| godot-playtest | 64ix | 维护者 | [一手来源](https://github.com/64ix/godot-playtest/blob/596bd18c4086f8c929548984d6c085012c2ec93d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender Asset Forge | ahmetcakr | 维护者 | [一手来源](https://github.com/ahmetcakr/blender-asset-forge/blob/v0.4.0/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Game QA | zhang1226578959-prog | 维护者 | [一手来源](https://github.com/zhang1226578959-prog/godot-game-qa/blob/4a7d15b6940fd98442c9c67fe674c7aa68308b3b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| BlenderArena | BlenderArena authors / SeeleAI | 维护者 | [一手来源](https://github.com/SeeleAI/BlenderArena/blob/v1.0/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| 3DSceneBench | Prana Labs | 维护者 | [一手来源](https://github.com/PranaLabs/3DSceneBench/blob/d5345dd88f51f3e9651236f8b1de04c9fc43c278/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2015,3 +2021,27 @@ itch.io 应用图标来自官方媒体包，标识发布 HTML5 游戏上传指�
 ### Steamworks · Deliver a Build with SteamPipe
 
 Steam 字标取自 Valve 官方商店页面，标识本指南介绍的游戏分发平台。
+
+### Godot Stagehand
+
+依据作者仓库与发布版本许可证署名维护者；不采用未核实的项目标识。
+
+### godot-playtest
+
+依据固定作者许可证署名维护者；不采用未经独立核实的标志或生成图。
+
+### Blender Asset Forge
+
+依据发布版本仓库许可证署名维护者；不将演示图像或资产用作标识。
+
+### Godot Game QA
+
+依据固定作者仓库与源码许可证署名维护者；不使用未核实的项目标志。
+
+### BlenderArena
+
+依据作者基准仓库与代码许可证署名维护者；数据集与第三方资产声明另行区分，不采用未核实的标志。
+
+### 3DSceneBench
+
+依据作者源码仓库署名维护者；模型和数据条款另行区分，不采用项目标志或展示图片。

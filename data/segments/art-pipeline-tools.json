@@ -573,5 +573,45 @@
     ],
     "year": 2026,
     "verified": "2026-12-29"
+  },
+  {
+    "id": "blender-asset-forge",
+    "name": "Blender Asset Forge",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Headless Blender asset recipes with previews, mesh inspection, and explicit size and topology budgets.",
+    "detail": "MIT v0.4.0 builds GLB files from Python recipes and measures dimensions, triangles, vertices, materials and rig-related counts. Pinned CLI code propagates Blender failures and can return a failed budget check; it also treats an empty check list as success, so a declared nonempty budget is essential. Renders and passes do not establish artistic fidelity, engine compatibility or deformation correctness. No native Blender process or reference asset was run.",
+    "url": "https://github.com/ahmetcakr/blender-asset-forge",
+    "links": [
+      {
+        "label": "Reviewed source release",
+        "url": "https://github.com/ahmetcakr/blender-asset-forge/commit/e5f6969e5291ee00e314d4b70d37a98c12e194f0"
+      },
+      {
+        "label": "MIT license",
+        "url": "https://github.com/ahmetcakr/blender-asset-forge/blob/v0.4.0/LICENSE"
+      },
+      {
+        "label": "Budget-check CLI source",
+        "url": "https://github.com/ahmetcakr/blender-asset-forge/blob/v0.4.0/blender_asset_forge/cli.py"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Procedural assets",
+      "GLB",
+      "Mesh budget",
+      "Asset QA"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
   }
 ]

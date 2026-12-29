@@ -563,5 +563,96 @@
     ],
     "year": 2026,
     "verified": "2026-12-03"
+  },
+  {
+    "id": "blenderarena",
+    "name": "BlenderArena",
+    "category": "3d",
+    "type": "benchmark",
+    "collection": "research",
+    "summary": "Technical-art benchmark for final Blender asset handoffs across 202 tasks.",
+    "detail": "Author v1.0 code and evaluators are Apache-2.0; the public dataset lists 202 tasks and original content under CC BY 4.0, with separate third-party terms. It evaluates modeling, repair, UVs, layout, rigging, retargeting and production QA. Human-verifier calibration was a 32-task subset, and grading failures are excluded from score averages. Container, GPU and optional judge requirements apply. No dataset, container or asset independently executed or downloaded.",
+    "url": "https://github.com/SeeleAI/BlenderArena",
+    "links": [
+      {
+        "label": "Pinned v1.0 source revision",
+        "url": "https://github.com/SeeleAI/BlenderArena/tree/18b57e4f300c7f752ca650b1fce75c0326ed37c4"
+      },
+      {
+        "label": "Versioned author license",
+        "url": "https://github.com/SeeleAI/BlenderArena/blob/v1.0/LICENSE"
+      },
+      {
+        "label": "Author dataset and terms",
+        "url": "https://huggingface.co/datasets/SEELE-AI/BlenderArena"
+      },
+      {
+        "label": "Asset notices",
+        "url": "https://github.com/SeeleAI/BlenderArena/blob/18b57e4f300c7f752ca650b1fce75c0326ed37c4/NOTICE"
+      },
+      {
+        "label": "Paper v1",
+        "url": "https://arxiv.org/abs/2612.19785v1"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Technical art",
+      "Asset QA",
+      "Benchmark"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
+    "id": "3dscenebench",
+    "name": "3DSceneBench",
+    "category": "3d",
+    "type": "benchmark",
+    "collection": "research",
+    "summary": "Reference-world benchmark that checks whether one simulated room supports multiple activities.",
+    "detail": "The author repository uses Apache-2.0 for code, with a separately licensed judge template. Harbor mini release 4.0.0 revision 5 provides seven public scenes; the paper's 49-scene roster is larger. MuJoCo grading compares appearance, geometry and interaction against reference worlds. DINOv3 and dataset asset terms remain separate, and the author score is not real-world transfer or task completion. No container, model or scene was downloaded or run.",
+    "url": "https://github.com/PranaLabs/3DSceneBench",
+    "links": [
+      {
+        "label": "Pinned source revision",
+        "url": "https://github.com/PranaLabs/3DSceneBench/tree/d5345dd88f51f3e9651236f8b1de04c9fc43c278"
+      },
+      {
+        "label": "Author code license",
+        "url": "https://github.com/PranaLabs/3DSceneBench/blob/d5345dd88f51f3e9651236f8b1de04c9fc43c278/LICENSE"
+      },
+      {
+        "label": "Public mini release and revision",
+        "url": "https://hub.harborframework.com/orgs/pranalabs-ai-team/datasets/3dscenebench-mini"
+      },
+      {
+        "label": "Paper v1",
+        "url": "https://arxiv.org/abs/2612.25847v1"
+      }
+    ],
+    "tags": [
+      "3D scenes",
+      "Simulation",
+      "Behavioral testing",
+      "Benchmark"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
   }
 ]

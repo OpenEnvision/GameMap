@@ -72670,7 +72670,9 @@
     "url": "https://arxiv.org/abs/2612.25847",
     "arxivId": "2612.25847",
     "pdfUrl": "https://arxiv.org/pdf/2612.25847v1",
-    "resourceIds": [],
+    "resourceIds": [
+      "3dscenebench"
+    ],
     "origins": [
       {
         "label": "Versioned arXiv submission",
@@ -72885,7 +72887,9 @@
     ],
     "url": "https://arxiv.org/abs/2612.19785v1",
     "arxivId": "2612.19785",
-    "resourceIds": [],
+    "resourceIds": [
+      "blenderarena"
+    ],
     "origins": [
       {
         "label": "Author publication",
