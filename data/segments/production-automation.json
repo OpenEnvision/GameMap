@@ -275,5 +275,43 @@
     ],
     "year": 2026,
     "verified": "2026-12-29"
+  },
+  {
+    "id": "dialogue-qa-evaluator",
+    "name": "Dialogue QA Evaluator",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Deterministic dialogue localization and branching-data checks.",
+    "detail": "MIT v0.4.0 alpha source checks identifiers, repeated placeholders, translations, glossary and graph reachability or dead ends. Sink-only rules do not prove absence of cycles, and reported label-set F1 is not a mandatory threshold. Exact author Python 3.10–3.12 CI passed; optional local Ollama semantic review is not independently verified. No software, model or dialogue data was run.",
+    "url": "https://github.com/CD-Portfolio/dialogue-qa-evaluator",
+    "links": [
+      {
+        "label": "Pinned source",
+        "url": "https://github.com/CD-Portfolio/dialogue-qa-evaluator/tree/42fd69e1b6ee83d98606796e2a1738d48bdd55e3"
+      },
+      {
+        "label": "MIT code license",
+        "url": "https://github.com/CD-Portfolio/dialogue-qa-evaluator/blob/42fd69e1b6ee83d98606796e2a1738d48bdd55e3/LICENSE"
+      },
+      {
+        "label": "Author CI",
+        "url": "https://github.com/CD-Portfolio/dialogue-qa-evaluator/actions/runs/52259968193"
+      }
+    ],
+    "tags": [
+      "Localization",
+      "Dialogue",
+      "QA"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
   }
 ]

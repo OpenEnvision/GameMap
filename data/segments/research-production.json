@@ -168,5 +168,60 @@
     ],
     "year": 2020,
     "verified": "2026-12-03"
+  },
+  {
+    "id": "caesr-bench",
+    "name": "CAESR-Bench",
+    "category": "production",
+    "type": "benchmark",
+    "collection": "research",
+    "summary": "Evaluate agents on executable scene reconstruction, simulation, control and diagnosis.",
+    "detail": "The official MIT benchmark repository provides task definitions, scoring and a containerized development/evaluation harness. There are 60 tasks; materials for 55 are publicly available and five require access approval. The README specifies two NVIDIA GPUs per task and Docker or Podman. Useful for interactive scene verification, but not a game-specific production benchmark. No task materials or evaluation were run. Code terms do not establish dataset or asset redistribution rights; published leaderboard counts may differ from the manuscript cohort.",
+    "url": "https://github.com/lzhangbj/CAESR-Bench",
+    "links": [
+      {
+        "label": "Pinned source",
+        "url": "https://github.com/lzhangbj/CAESR-Bench/tree/4fc51f3b66c6c48cb4fabd1ce7436fc5f1ca56ca"
+      },
+      {
+        "label": "MIT code license",
+        "url": "https://github.com/lzhangbj/CAESR-Bench/blob/4fc51f3b66c6c48cb4fabd1ce7436fc5f1ca56ca/LICENSE"
+      },
+      {
+        "label": "Project page",
+        "url": "https://caesr-bench.github.io/"
+      },
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2612.19738"
+      },
+      {
+        "label": "Task definitions",
+        "url": "https://github.com/lzhangbj/CAESR-Bench/blob/main/docs/TASKS.md"
+      },
+      {
+        "label": "Public task materials",
+        "url": "https://huggingface.co/datasets/Linz99/CAESR-Bench"
+      },
+      {
+        "label": "Restricted task materials",
+        "url": "https://huggingface.co/datasets/Linz99/CAESR-Bench-restricted"
+      }
+    ],
+    "tags": [
+      "Executable scene replication",
+      "Simulation verification",
+      "Benchmark",
+      "Container isolation"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
   }
 ]

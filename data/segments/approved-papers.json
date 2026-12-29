@@ -71854,7 +71854,9 @@
     "url": "https://arxiv.org/abs/2612.19738",
     "arxivId": "2612.19738",
     "pdfUrl": "https://arxiv.org/pdf/2612.19738v1",
-    "resourceIds": [],
+    "resourceIds": [
+      "caesr-bench"
+    ],
     "origins": [
       {
         "label": "arXiv submission",
@@ -73478,6 +73480,233 @@
         "The author manuscript was reviewed; no public implementation was verified. No independent run was performed.",
         "No independent execution, asset, model or dataset retrieval was performed.",
         "Paper CC BY 4.0. The authors report one human participant at 76.7% native GUI task completion versus best model 68.9%; text best models 87.8% versus human 81.1%. The paired interface can change which tasks succeed and model rankings. One participant is not a population-wide human baseline."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2610-23986",
+    "title": "BlenderWorld: Benchmarking Visual Agents for 3D Creation from Real-World References",
+    "description": "Benchmarks creation of editable Blender projects using text and visual references, with held-out structural and visual grading.",
+    "authors": "Xinyu Fang, Yuchi Wang, Weihao Yu, Rongyao Fang, Zhaohai Li, Zhixun Li, Tiancheng Gu, Xilin Wei, Yuhang Zang, Hongsheng Li, Dahua Lin, Guofeng Zhang, Shuai Bai, Zhibo Yang, Dayiheng Liu",
+    "year": 2026,
+    "publication": "arXiv preprint version 1 (2026)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "3D creation",
+      "Asset verification",
+      "Visual grading"
+    ],
+    "url": "https://arxiv.org/abs/2610.23986v1",
+    "arxivId": "2610.23986",
+    "pdfUrl": "https://arxiv.org/pdf/2610.23986v1",
+    "resourceIds": [
+      "blenderworld-benchmark"
+    ],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2610.23986v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2610.23986v1"
+      }
+    ],
+    "classification": "Technical-art benchmark, not a native game-generation benchmark.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author benchmark code",
+          "url": "https://github.com/QwenLM/BlenderWorld",
+          "kind": "benchmark",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/QwenLM/BlenderWorld/blob/dd4f3571faed4ed45cc720ac94835534b9f67836/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://blenderworld.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2610.23986v1"
+        },
+        {
+          "label": "Author repository",
+          "url": "https://github.com/QwenLM/BlenderWorld"
+        },
+        {
+          "label": "Author project",
+          "url": "https://blenderworld.github.io/"
+        }
+      ],
+      "notes": [
+        "Paper arXiv non-exclusive distribution license. Authors report 223 tasks and 2,651 rubric items. Fused score 79.9 is not the 42.2% full-rubric task rate. Main automatic judge agrees with 122/147 eligible human preference pairs; three excluded. Curated showcases are not representative. Code MIT and dataset card MIT are separate from individual reference-media rights. No independent run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-41733",
+    "title": "GameRecreationBench: Can Multimodal Coding Agents Recreate Games through Interactive Play?",
+    "description": "Separates exploration of reference games from frozen Godot recreation and independent video-based evaluation.",
+    "authors": "Lidong Lu, Lidong Zou, Tong Lu, Guo Chen",
+    "year": 2026,
+    "publication": "arXiv preprint version 1 (2026)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build",
+      "play"
+    ],
+    "topics": [
+      "Game recreation",
+      "Exploration",
+      "Frozen submissions"
+    ],
+    "url": "https://arxiv.org/abs/2611.41733v1",
+    "arxivId": "2611.41733",
+    "pdfUrl": "https://arxiv.org/pdf/2611.41733v1",
+    "resourceIds": [
+      "gamerecreationbench"
+    ],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2611.41733v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2611.41733v1"
+      }
+    ],
+    "classification": "Game recreation benchmark; linked existing resource rather than re-adding it.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Author benchmark code",
+          "url": "https://github.com/GameRecreationBench/GameRecreationBench/tree/bfb6b3bd8f462979cd0c05698fde62bc1949e5b9",
+          "kind": "benchmark",
+          "license": {
+            "status": "unspecified",
+            "name": "Repository license not confirmed"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://gamerecreationbench.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2611.41733v1"
+        },
+        {
+          "label": "Author repository",
+          "url": "https://github.com/GameRecreationBench/GameRecreationBench/tree/bfb6b3bd8f462979cd0c05698fde62bc1949e5b9"
+        },
+        {
+          "label": "Author project",
+          "url": "https://gamerecreationbench.github.io/"
+        }
+      ],
+      "notes": [
+        "Paper arXiv non-exclusive distribution license. Authors report 100 game references, 48 3D, 836 scenarios and 10,630 criteria. Best model 55.12/100, opening 69.9% vs later 45.7%; roughly 90% reconstruction rate conditional on discovered gameplay, not overall coverage. Public source repository has no verified root code license; individual games and assets retain upstream licenses. No reference game, media, verifier or model downloaded or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-wharton-pre-obsoleted-report-1",
+    "title": "Pre-Obsoleted Report 1: Lessons from Six Months of Building Games with AI",
+    "description": "A practitioner report on AI-assisted game production and the limits of delegating creative and iterative decisions. The accompanying skillset structures development from vision and graybox through content, visuals, polish and handoff.",
+    "authors": "Utkarsh Dwivedi, Lennart Meincke, Lilach Mollick, Ethan Mollick",
+    "year": 2026,
+    "publication": "Wharton Generative AI Labs, December 7, 2026.",
+    "referenceType": "technical-report",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "design"
+    ],
+    "topics": [
+      "Game production workflow",
+      "Playtesting",
+      "Agent skills"
+    ],
+    "url": "https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/",
+    "pdfUrl": "https://gail.wharton.upenn.edu/wp-content/uploads/2026/12/building_games_with_ai_wharton_gail.pdf",
+    "resourceIds": [
+      "wharton-gamedev-skillset"
+    ],
+    "origins": [
+      {
+        "label": "Author publication",
+        "url": "https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/"
+      }
+    ],
+    "citedSections": [],
+    "classification": "The institutional report and accompanying MIT-licensed skill repository were reviewed. The report is practical guidance, not a controlled benchmark.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Accompanying author skillset",
+          "url": "https://github.com/wharton-generative-ai-labs/gamedev-skillset",
+          "kind": "materials",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/wharton-generative-ai-labs/gamedev-skillset/blob/2efa534f44d5fa8c7fd8d2b5abf4560cf89aa4f9/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Author publication",
+          "url": "https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/"
+        },
+        {
+          "label": "Accompanying author skillset",
+          "url": "https://github.com/wharton-generative-ai-labs/gamedev-skillset"
+        },
+        {
+          "label": "Pinned skill source",
+          "url": "https://github.com/wharton-generative-ai-labs/gamedev-skillset/tree/2efa534f44d5fa8c7fd8d2b5abf4560cf89aa4f9"
+        }
+      ],
+      "notes": [
+        "Accompanying MIT skill source was reviewed. The report is practitioner guidance rather than a controlled benchmark; no independent workflow run.",
+        "Report reuse license not established; cite it without reproducing it. Skillset v1.0.0 source is separately MIT; no workflow or model service was run."
       ]
     }
   }
