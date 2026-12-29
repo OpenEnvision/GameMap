@@ -4,6 +4,50 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：12 月 29 日审阅的 Head Soccer course project 作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Head Soccer (Unity 6 course project)：[来源](https://github.com/GuyYad00/Head-Soccer/blob/3bf430c1196f061fe116d34a21cbb2c7a8031083/README.md)，[原图](https://raw.githubusercontent.com/GuyYad00/Head-Soccer/3bf430c1196f061fe116d34a21cbb2c7a8031083/Docs/images/exe-match-kim-3-yossi-2-ads.jpg), 审阅日期 2026-12-29。设计、代码及美术方向署名 Guy Yad Shalom 与 Tomer Yad Shalom；作者注明 ChatGPT 为本项目生成角色绘画及明确虚构的广告。未确认项目整体许可；Oswald 字体 OFL，其他素材另遵循作者列出的条款。作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权或音频复用。[WebP 预览](../../../website/public/media/learning/head-soccer-guyyad00.webp)。原图 SHA-256 `bed2b7a36aee509a57e3484ed74a9d64f73dfb07fedbb20f608fc067e1106382`；审核帧 SHA-256 `b2d4efe2065f79c10e613305403bde3836445844be96c6147c01b7be0f4c2bc7`。
+
+## 游戏截图：12 月 29 日审阅的 Little Woodland 作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Little Woodland / Woodland Post：[来源](https://github.com/talia-protasova/little-woodland/blob/1c93fa4b6f7bd662fdff84670d636527e38cd1f9/README.md)，[原图](https://raw.githubusercontent.com/talia-protasova/little-woodland/1c93fa4b6f7bd662fdff84670d636527e38cd1f9/media/screenshots/gameplay.jpg), 审阅日期 2026-12-29。作者原图归属原作者；未确认项目整体许可。作者说明 AI 协助插画精灵及独立第三方依赖、字体与音频署名。作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/little-woodland.webp)。原图 SHA-256 `6efeb1249d37ec8a4d40731f0d940ec9f00e774b8214964c3cbdccb3a27cfd12`；审核帧 SHA-256 `6dd9b6fba275d1f168c508358f35f4f5460958aa7dbeaa1c4173d64610fd905c`。
+
+## 游戏截图：12 月 29 日审阅的 Vigil of Ash 作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Vigil of Ash：[来源](https://github.com/JayDev-27/vigil-of-ash/blob/fb34dd9fad5d3f7ab849d804844c1d882ecf1624/README.md)，[原图](https://raw.githubusercontent.com/JayDev-27/vigil-of-ash/fb34dd9fad5d3f7ab849d804844c1d882ecf1624/assets/mobile-gate.jpg), 审阅日期 2026-12-29。[作者素材署名](https://github.com/JayDev-27/vigil-of-ash/blob/fb34dd9fad5d3f7ab849d804844c1d882ecf1624/public/ART-CREDITS.txt)：经裁剪重塑并调整着色与眼部渲染的 Lee Perry-Smith Infinite-Realities 头部扫描（此背影视角未显示面部），[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)，来源 [Three.js examples](https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/LeePerrySmith)。[Poly Haven CC0](https://polyhaven.com/license)：Castle Brick 01 和 Mossy Rock（Rob Tuytel）；Monastery Stone Floor（Amal Kumar）；Belfast Sunset Pure Sky（Dimitrios Savva、Greg Zaal、Jarod Guest）；Withered Grass（Charlotte Baglioni）；Stony Dirt Path（eye-candy.xyz）；Rock Face 03（Dario Barresi、Rico Cilliers）。Three.js MIT 与 Cinzel/Lora OFL 分开记录。未确认项目整体许可。作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/vigil-of-ash.webp)。原图 SHA-256 `b15511572d2b92886b0cf176af767909c62e87f10434caae673ace3e4d95fab2`；审核帧 SHA-256 `c60c96611eaa97e83821a69d914cd3ba025a148c76048431a31f8e2655c9d33d`。
+
+## 游戏截图：12 月 29 日审阅的 Crownwind 作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Crownwind (working title)：[来源](https://github.com/minitheguitarist/crownwind-game/blob/efa6dd5c3781b04e4f80709c32626a3330a6851e/crates/game_app/M2_VISUAL_SCALE_REPORT.md)，[原图](https://raw.githubusercontent.com/minitheguitarist/crownwind-game/efa6dd5c3781b04e4f80709c32626a3330a6851e/crates/game_app/screenshots/m2/game_start.png), 审阅日期 2026-12-29。[MIT Rust 源码](https://github.com/minitheguitarist/crownwind-game/blob/efa6dd5c3781b04e4f80709c32626a3330a6851e/LICENSE)；[素材来源](https://github.com/minitheguitarist/crownwind-game/blob/efa6dd5c3781b04e4f80709c32626a3330a6851e/assets/ASSET_PROVENANCE.md) 记录 MIT 原创 M2 像素素材与地形，后续 PixelLab 条款单列。作者原图等比完整归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/crownwind-game.webp)。原图 SHA-256 `92c8b41776bfc0fe169ea5afbe100b16862a6049562a1705f91b37d8ab88a4a3`；审核帧 SHA-256 `783e6fea43be3f18f340cab0cd23d078081b0543f1dba2e53432405e66b72a8a`。
+
+## 游戏截图：12 月 29 日审阅的 Tail Trails 作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Tail Trails：[来源](https://github.com/Qialet/tail-trails/blob/ae126a8bfef3b28afbfb4344152f515aaa161d92/README.md)，[原图](https://raw.githubusercontent.com/Qialet/tail-trails/ae126a8bfef3b28afbfb4344152f515aaa161d92/screenshots/photo-2.jpg), 审阅日期 2026-12-29。[MIT 源码](https://github.com/Qialet/tail-trails/blob/ae126a8bfef3b28afbfb4344152f515aaa161d92/LICENSE)；作者另列其他素材许可。仅核实官方 Windows 发布元数据，不获取或运行安装包及音频。作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/tail-trails.webp)。原图 SHA-256 `00cb4ff560eae03add5646e31aa1b597c2c75d78bff6a640b23c5f63da965252`；审核帧 SHA-256 `b48ba99d016acc7804f54ea6aaeb26f68729017880f5b1a3663da7c91a943421`。
+
+## 游戏截图：12 月 29 日审阅的 Parcel Pilot 作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Parcel Pilot：[来源](https://github.com/Samizdat-Publications/parcel-pilot/blob/9946948f62f75bcb10c79adbd1f14dde83106c02/README.md)，[原图](https://raw.githubusercontent.com/Samizdat-Publications/parcel-pilot/9946948f62f75bcb10c79adbd1f14dde83106c02/docs/devlog/m4/04_delivered.png), 审阅日期 2026-12-29。[MIT 代码](https://github.com/Samizdat-Publications/parcel-pilot/blob/9946948f62f75bcb10c79adbd1f14dde83106c02/LICENSE)；作者说明原创程序化素材，第三方组件单独许可。作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/parcel-pilot.webp)。原图 SHA-256 `1ab4735176dcc0ae0dbd714434ef0c2b10295b38b52669595cf555c213653dd2`；审核帧 SHA-256 `8fd2d01fea18c84ca3089bdcd3221257daf85c9c81f9aadf3fa525704e787a15`。
+
+## 游戏截图：12 月 29 日审阅的三款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Zoomie Zoe：[来源](https://github.com/vinayavc/zoomie-zoe/blob/b2cd98d04c82d9e186a29973e78fe05d2549bf4c/README.md)，[原图](https://raw.githubusercontent.com/vinayavc/zoomie-zoe/b2cd98d04c82d9e186a29973e78fe05d2549bf4c/store/screenshots/bedroom-phone.png), 审阅日期 2026-12-29。作者原图归属原作者；未确认项目整体许可，作者说明原创代码及美术。作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/zoomie-zoe.webp)。原图 SHA-256 `88fb7e07972a2e801f4b8dccfa48c731f6ce84aeb65d8c5680fe817d65aee6cb`；审核帧 SHA-256 `1d2eb576a2c9ed5bcb21d58f25dabbfd9a0fadcf90d7467fe1bc4f3d6317582a`。
+- Tubby Springs：[来源](https://github.com/YitongHuGpm20/Tubby-Springs/blob/84cf6473ca6f4c5c02a5ab34511639523182226f/CREDITS.md)，[原图](https://raw.githubusercontent.com/YitongHuGpm20/Tubby-Springs/84cf6473ca6f4c5c02a5ab34511639523182226f/docs/preview-desktop.png), 审阅日期 2026-12-29。依据固定作者素材登记保留作者归属及服务条款限制；未确认项目整体许可，不声称 CC0 或广泛复用。字体另遵循 SIL Open Font License。作者原图完整等比归一至 1280×720，不裁切。[WebP 预览](../../../website/public/media/learning/tubby-springs.webp)。原图 SHA-256 `96103a37cbe122e3554b777eaefa2b4a90e7cc840ebeff83651d65fbff984e09`；审核帧 SHA-256 `50041ddc12a98c57b92ff9fc62ee80ef384c622ed1e5e1708800d114bcf10ba9`。
+- Deep Glow：[来源](https://github.com/oyekamal/deep-glow/blob/620307969e1cabf35193b365744ce810db609d18/PROGRESS.md)，[原图](https://raw.githubusercontent.com/oyekamal/deep-glow/620307969e1cabf35193b365744ce810db609d18/screenshots/gameplay-1.png), 审阅日期 2026-12-29。作者原图归属原作者；未确认项目整体许可，作者另列字体及组件许可。作者原图完整等比归一至 1280×720，不裁切。未暗示其他复用权。[WebP 预览](../../../website/public/media/learning/deep-glow-oyekamal.webp)。原图 SHA-256 `20b10996eb62162757212968f1dc929d06ace8ac2011a27265b186c465495394`；审核帧 SHA-256 `12de847dff7c979d48d46a011712b0f8fe3dc6c6e063e92197d6e507d2e6cc1a`。
+
 ## 游戏截图：12 月 29 日审阅的 Circuit Bloom 作者截图
 
 作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
