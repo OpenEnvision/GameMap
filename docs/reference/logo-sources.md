@@ -67,6 +67,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | LÖVE | LÖVE | brand | [Primary source](https://love2d.org/) | [Original image](https://raw.githubusercontent.com/love2d/love/main/platform/xcode/Images.xcassets/OS%20X%20AppIcon.appiconset/256.png) | <code>logos/love2d-efe1bcd9f931.png</code> |
 | PlayCanvas | PlayCanvas | brand | [Primary source](https://playcanvas.com/) | [Original image](https://developer.playcanvas.com/img/playcanvas.webp) | <code>logos/playcanvas-25e3a8736f77.webp</code> |
 | Construct 3 | Scirra | brand | [Primary source](https://www.construct.net/en) | [Original image](https://editor.construct.net/r506-4/media/icon-256.png) | <code>logos/construct-3-18bb2378502d.png</code> |
+| Graze | Trysten / MidsizeCow | creator | [Primary source](https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/LICENSE) | No published project mark | Maintainer name only |
+| Residen3d | palamudin | creator | [Primary source](https://github.com/palamudin/Residen3d/blob/6a17557a45cd9ab417041ac01cf031de119178c1/LICENSE) | No published project mark | Maintainer name only |
 | Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Add and unload an Addressables scene | Unity | brand | [Primary source](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
@@ -507,6 +509,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Khronos KTX-Software | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/KTX-Software) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
 | Live Link Face | Epic Games / Unreal Engine | creator | [Primary source](https://dev.epicgames.com/documentation/en-us/metahuman/using-a-live-link-face-source) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unreal Engine IK Retargeter | Epic Games / Unreal Engine | creator | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-rig-animation-retargeting-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
+| stylized-3d | ShawnLYZ | creator | [Primary source](https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/LICENSE) | No published project mark | Maintainer name only |
+| Blender Game | cgrgurz | creator | [Primary source](https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/LICENSE) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -744,6 +748,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | AgentOdyssey | AgentOdyssey authors | brand | [Primary source](https://agentodyssey.github.io/) | [Original image](https://agentodyssey.github.io/img/logo.png) | <code>logos/agentodyssey-8c83530a9c7f.png</code> |
 | Agentic PCG | New York University · Game Innovation Lab | institution | [Primary source](https://zehua-jiang.github.io/AgenticPCG/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
 | Procedural Content Metageneration | New York University · Game Innovation Lab | institution | [Primary source](https://matt-quant-heads-io.github.io/procedural-content-metageneration/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
+| Kiln | Hin Lam / cozy99999 | creator | [Primary source](https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/LICENSE) | No published project mark | Maintainer name only |
 | Godot · A Player State Machine | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot-demo-projects/tree/master/2d/finite_state_machine) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
 | Unity · Ride a Moving Platform | Unity | brand | [Primary source](https://github.com/Unity-Technologies/CharacterControllerSamples/blob/master/_Documentation/Tutorial/tutorial-movingplatforms.md) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
 | raylib · Compare Five Platformer Cameras | arvyy / raylib | brand | [Primary source](https://github.com/raysan5/raylib/blob/master/examples/core/core_2d_camera_platformer.c) | [Original image](https://raw.githubusercontent.com/raysan5/raylib/master/logo/raylib_256x256.png) | <code>logos/raylib-d89bf0333a7b.png</code> |
@@ -1076,6 +1081,14 @@ The PlayCanvas Developer Site uses this icon to identify its engine and editor d
 ### Construct 3
 
 The official Construct 3 browser editor declares this image as its application icon.
+
+### Graze
+
+The MIT LICENSE identifies Trysten and the project case study credits the author. Display the maintainer name, without adopting demo artwork.
+
+### Residen3d
+
+The MIT LICENSE identifies palamudin. Display the maintainer name without adopting benchmark infographic or sample artwork.
 
 ### Unreal Engine · Stream the Sun Temple patio
 
@@ -2837,6 +2850,14 @@ Epic’s MetaHuman documentation describes the Live Link Face app and Unreal Eng
 
 The Epic Games engine manual documents IK Retargeter as an Unreal Engine animation tool. Reuse the Unreal Engine logo.
 
+### stylized-3d
+
+The MIT LICENSE identifies ShawnLYZ. The repository shows a project logo, but no artwork has been selected for this name-only maintainer identity.
+
+### Blender Game
+
+The MIT LICENSE identifies cgrgurz. Display the maintainer name rather than adopting a Blender brand mark or example image.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -3784,6 +3805,10 @@ The authors credit NYU’s Game Innovation Lab and the University of Malta. This
 ### Procedural Content Metageneration
 
 The authors credit NYU’s Game Innovation Lab and the University of Malta. This icon from NYU’s engineering school identifies the participating NYU lab.
+
+### Kiln
+
+The MIT LICENSE identifies Hin Lam and the repository is maintained by cozy99999. Original screenshots are not adopted as identity artwork.
 
 ### Godot · A Player State Machine
 

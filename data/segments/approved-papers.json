@@ -71409,5 +71409,291 @@
         "Review scores describe associations in the sampled games. The paper’s thematic findings reflect a purposively analyzed subset of comments."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2603-14587",
+    "title": "Texel Splatting: Perspective-Stable 3D Pixel Art",
+    "description": "Uses static world-grid cubemap probes and world-space quads to keep perspective pixel art stable within a cell, with an eye probe filling newly visible geometry.",
+    "authors": "Dylan Ebert",
+    "year": 2026,
+    "publication": "arXiv preprint, version 1",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "runtime"
+    ],
+    "topics": [
+      "Pixel art",
+      "Rendering",
+      "Texel splatting"
+    ],
+    "url": "https://arxiv.org/abs/2603.14587",
+    "arxivId": "2603.14587",
+    "doi": "10.48550/arXiv.2603.14587",
+    "pdfUrl": "https://arxiv.org/pdf/2603.14587v1",
+    "resourceIds": [
+      "graze-texel-renderer"
+    ],
+    "origins": [
+      {
+        "label": "arXiv paper",
+        "url": "https://arxiv.org/abs/2603.14587v1"
+      }
+    ],
+    "citedSections": [],
+    "classification": "A practical rendering technique relevant to stylized 3D game engines.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author source repository",
+          "url": "https://github.com/dylanebert/texel-splatting",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/dylanebert/texel-splatting/blob/dc227272649cacea5c222a968217284c844151cd/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Pinned paper text",
+          "url": "https://arxiv.org/html/2603.14587v1"
+        },
+        {
+          "label": "Reviewed author source revision",
+          "url": "https://github.com/dylanebert/texel-splatting/tree/dc227272649cacea5c222a968217284c844151cd"
+        },
+        {
+          "label": "Paper-version source tag",
+          "url": "https://github.com/dylanebert/texel-splatting/tree/arxiv-2603.14587"
+        },
+        {
+          "label": "Independent Godot implementation",
+          "url": "https://github.com/MidsizeCow/Graze/tree/ff85b87934f17a10215ba3f1ff257abe53f86265"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0; code MIT. Author measured one scene with 384×384 texels per face on iPhone 15 and RTX 4090. The moving eye probe can shimmer at disocclusions; animated geometry, specular materials and adaptive placement remain open. No independent rendering test. Graze is a separate implementation, not the paper’s code."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-30013",
+    "title": "3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets",
+    "description": "Studies diverse 3D rigging and multi-phase motion tasks with compact agent-written controls and a deterministic kinematic executor. DivDynBench includes 50 assets and 850 task specifications.",
+    "authors": "Bohan Zeng, Kaixin Zhu, Yifan Yang, Dongge Yu, Zihao Wu, Yifan Dai, Zhou Liu, Junbo Niu, Xiaochen Ma, Shiran Ge, Zimo Meng, Junzhu Liang, Huanyao Zhang, Jinhang Liu, Tianqi Xiao, Jinhao Zhang, Tianyi Bai, Zhixiong Zeng, Penghao Zhao, Yuanbo Peng, Key Zhang, Wentao Zhang",
+    "year": 2026,
+    "publication": "arXiv preprint, version 1",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Animation",
+      "Rigging",
+      "Motion generation",
+      "Benchmark"
+    ],
+    "url": "https://arxiv.org/abs/2611.30013",
+    "arxivId": "2611.30013",
+    "doi": "10.48550/arXiv.2611.30013",
+    "pdfUrl": "https://arxiv.org/pdf/2611.30013v1",
+    "resourceIds": [
+      "gamefactory-3a"
+    ],
+    "origins": [
+      {
+        "label": "arXiv paper",
+        "url": "https://arxiv.org/abs/2611.30013v1"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Agent-driven rigging and motion generation with separate rig and motion evaluation.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author source repository",
+          "url": "https://github.com/OpenDCAI/GameFactory-3A",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/OpenDCAI/GameFactory-3A/blob/c380805eef2c6dc601188863501dd6dbb378b363/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Pinned paper text",
+          "url": "https://arxiv.org/html/2611.30013v1"
+        },
+        {
+          "label": "Reviewed author source revision",
+          "url": "https://github.com/OpenDCAI/GameFactory-3A/tree/c380805eef2c6dc601188863501dd6dbb378b363"
+        },
+        {
+          "label": "Author motion documentation",
+          "url": "https://github.com/OpenDCAI/GameFactory-3A/blob/c380805eef2c6dc601188863501dd6dbb378b363/docs/papers/GameFactory3A-Motion.md"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0; related code Apache-2.0, with third-party components and assets under separate terms. Main motion evaluation uses provided reference rigs; predicted-rig end-to-end results cover three categories only. Author-reported accuracy, cost and fidelity are not independent results. The linked DivDynBench dataset card could not be read; its license and contents are not asserted."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-03822",
+    "title": "3AGameFactory-VFX: Recovering Executable Effect Trees from Text and Video",
+    "description": "Recovers editable effect trees from text and optional reference frames, then compiles them to native UE, Unity and Godot effects. VFX-Bench scores rendered clips against fixed checklists.",
+    "authors": "Dongge Yu, Yuran Wang, Bohan Zeng, Kaixin Zhu, Sheng Zhang, Yifan Yang, Zhou Liu, Daili Hua, Yifan Dai, Bozhou Li, Zihao Wu, Chengzhuo Tong, Kai Zeng, Ruichuan An, Xinlong Chen, Yang Shi, Yue Ding, Yiyan Ji, Heng Chang, Yuanxing Zhang, Wentao Zhang",
+    "year": 2026,
+    "publication": "arXiv preprint, version 2",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Visual effects",
+      "Game engines",
+      "Structured generation",
+      "Benchmark"
+    ],
+    "url": "https://arxiv.org/abs/2612.03822",
+    "arxivId": "2612.03822",
+    "doi": "10.48550/arXiv.2612.03822",
+    "pdfUrl": "https://arxiv.org/pdf/2612.03822v2",
+    "resourceIds": [
+      "gamefactory-3a"
+    ],
+    "origins": [
+      {
+        "label": "arXiv paper",
+        "url": "https://arxiv.org/abs/2612.03822v2"
+      }
+    ],
+    "citedSections": [],
+    "classification": "Engine-executable effect generation and render-grounded evaluation.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author source repository",
+          "url": "https://github.com/OpenDCAI/GameFactory-3A",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/OpenDCAI/GameFactory-3A/blob/c380805eef2c6dc601188863501dd6dbb378b363/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Pinned paper text",
+          "url": "https://arxiv.org/html/2612.03822v2"
+        },
+        {
+          "label": "Reviewed author source revision",
+          "url": "https://github.com/OpenDCAI/GameFactory-3A/tree/c380805eef2c6dc601188863501dd6dbb378b363"
+        },
+        {
+          "label": "Author VFX documentation",
+          "url": "https://github.com/OpenDCAI/GameFactory-3A/blob/c380805eef2c6dc601188863501dd6dbb378b363/docs/papers/GameFactory3A-VFX.md"
+        },
+        {
+          "label": "Author dataset card",
+          "url": "https://huggingface.co/datasets/dongyu2005/Inverse-VFX"
+        }
+      ],
+      "notes": [
+        "Paper has the arXiv non-exclusive license; related code Apache-2.0. The author reports 486 prompts, 6,001 checklist items, a 144-prompt main subset, and 14,064 training trees. Compilation and video score do not establish engine integration or gameplay; cross-engine evaluations are limited. The dataset card lists CC BY 4.0 and MIT components, with third-party rendering assets excluded; benchmark stage not yet released. No data or render was downloaded or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-01249",
+    "title": "Code World Models: Architectures, Capabilities, and Evaluation",
+    "description": "Reviews 20 executable-world and generative-video architectures, organizing code responsibilities into rules and state, physics, scene proxies, verification, persistence, and authoring. Uses task-dependent evidence and BoxWorld comparisons to discuss design and evaluation trade-offs.",
+    "authors": "Yuqi Li, Zike Wu, Junming Liu, Huiran Duan, Jizhong Xiao, Renjie Liao, Yingli Tian, Hao Wu",
+    "year": 2026,
+    "publication": "arXiv preprint, version 1 (December 2026)",
+    "referenceType": "survey",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "foundation",
+      "runtime",
+      "test",
+      "build",
+      "design"
+    ],
+    "topics": [
+      "Code world models",
+      "Executable rules",
+      "Physical simulation",
+      "Scene proxies",
+      "Verification and gating",
+      "Persistence and memory",
+      "World authoring"
+    ],
+    "url": "https://arxiv.org/abs/2612.01249",
+    "arxivId": "2612.01249",
+    "pdfUrl": "https://arxiv.org/pdf/2612.01249v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv survey version 1",
+        "url": "https://arxiv.org/abs/2612.01249v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "BoxWorld, the original PairedStateBench study",
+        "url": "https://arxiv.org/abs/2610.36371v1"
+      }
+    ],
+    "classification": "Survey of executable state and generative rendering responsibilities, useful for designing and testing interactive world architectures.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Full survey text, including Sections 3 and 5",
+          "url": "https://arxiv.org/html/2612.01249v1"
+        },
+        {
+          "label": "BoxWorld original study, including Table 1 and Appendix C.2",
+          "url": "https://arxiv.org/html/2610.36371v1"
+        }
+      ],
+      "notes": [
+        "This representative survey uses a literature snapshot through November 25, 2026, with selected subsequent supporting sources; it is not an exhaustive review or independent replication. The survey uses the arXiv perpetual non-exclusive license. No standalone implementation or benchmark release for the survey was located.",
+        "PairedStateBench includes 87 cases in 16 families and 37 branch pairs. The survey cites BoxWorld’s author-reported 97.3% paired outcome score and 83.9% full-task score; these use different units, not one success rate. The reported 20.7 FPS is rendering throughput, not action-response latency. A matched backbone text-conditioning control differs in representation and training; the comparison does not isolate either alone or establish universal superiority. No data, model or executable was independently run."
+      ]
+    }
   }
 ]

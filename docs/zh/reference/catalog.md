@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **788 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **792 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -27,11 +27,11 @@
 
 - [1. 编程智能体](#agents) — 26 项资源
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 14 项资源
-- [3. 引擎与渲染](#engines) — 127 项资源
+- [3. 引擎与渲染](#engines) — 128 项资源
 - [4. 2D 美术与精灵](#2d) — 321 项资源
-- [5. 3D 资产与动画](#3d) — 153 项资源
+- [5. 3D 资产与动画](#3d) — 155 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 80 项资源
+- [7. 游戏生成与设计](#production) — 81 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -763,6 +763,7 @@ Epic 的 UE5 工程内含大小两张城市地图。先打开 Small_City_LVL，�
 | [GDevelop](https://gdevelop.io/features) | 通过可视化事件系统组织对象行为和场景逻辑，制作 2D 与 3D 游戏。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 发布 |
 | [PlayCanvas](https://playcanvas.com/) | 使用支持 WebGPU 和 WebGL2 的引擎及协作式可视化编辑器制作网页游戏。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
 | [Construct 3](https://www.construct.net/en/make-games/games-editor) | 在浏览器里用可视化布局编辑器、事件表和可选的脚本制作并预览 2D 游戏。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
+| [Graze](https://github.com/MidsizeCow/Graze) · 2026 | Godot 4.7 Forward+ 插件，将像素风格绑定到三维世界，并在运行时绘制动态物体。 | 工具与平台 | 场景 / 测试验证 |
 | [Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA) · 2026 | 标志性的开源回合制末世生存 Roguelike 游戏，拥有程序化开放世界（CC-BY-SA-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
 | [Endless Sky](https://github.com/endless-sky/endless-sky) · 2026 | 使用 C++ 编写的开源太空探索、星际贸易与舰队战斗沙盒游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 美术资产 / 发布 |
 | [The Battle for Wesnoth](https://github.com/wesnoth/wesnoth) · 2026 | 经典的开源奇幻回合制战术策略游戏，含多条单人战役与在线对战（GPL-2.0+）。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 运行时 AI / 发布 |
@@ -856,6 +857,12 @@ Epic 的 UE5 工程内含大小两张城市地图。先打开 Small_City_LVL，�
 可以先以访客身份打开浏览器编辑器。按 Scirra 的说明，访客每个项目最多可用 25 个事件，登录后为 40 个，验证邮箱后为 50 个。可在编辑器里预览游戏，并保存可编辑的 .c3p 工程。免费版支持发布到 HTML5 和 Construct Arcade。发布桌面版或移动版，以及用于商业用途，都需要相应的付费套餐。
 
 标签: `Construct 3` · `Event sheets` · `Browser editor` · `Visual scripting`. 资料审阅日期: 2026-12-10. 延伸阅读: [打开 Construct 3](https://editor.construct.net/) · [免费版和账号限制](https://www.construct.net/en/make-games/manuals/construct-3/getting-started/using-an-account) · [比较 Construct 套餐](https://www.construct.net/en/make-games/buy-construct) · [商用许可常见问题](https://www.construct.net/en/make-games/faq/monetising)
+
+**[Graze](https://github.com/MidsizeCow/Graze)**
+
+基于 Ebert 的 texel splatting 方法独立实现，MIT 许可。通过网格、上一帧、视点、道具及远景探针融合静态捕捉与实时几何。作者说明固定 2.5 厘米世界像素、探针诊断和截图回归，包括遮挡新显现处的接缝、闪烁及显存代价。测试脚本检查控制台标记，本目录未复跑。示例资产另附 CC0 许可。
+
+标签: `Godot` · `Texel splatting` · `Pixel art` · `Rendering QA`. 资料审阅日期: 2026-12-29. 延伸阅读: [Reviewed source revision](https://github.com/MidsizeCow/Graze/tree/ff85b87934f17a10215ba3f1ff257abe53f86265) · [许可协议](https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/LICENSE) · [Design and limits](https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/docs/design.md) · [Author case study](https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/docs/case-study.md) · [Test runner](https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/tests/run_all.sh) · [第三方声明](https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/THIRD_PARTY_NOTICES.md)
 
 **[Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA)**
 
@@ -4867,10 +4874,24 @@ Krita 5.3 手册从空画布和角色草稿开始。调整关键帧间隔，把�
 
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
+| [stylized-3d](https://github.com/ShawnLYZ/stylized-3d) · 2026 | 面向 Three.js 与 React Three Fiber 场景的智能体风格化渲染技能。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Blender Game](https://github.com/cgrgurz/blender-game) · 2026 | 面向 Blender 游戏资产制作的技能，附静态网格、变换、权重与材质检查器。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets) | 用 Godot 几何与验证流程构建可复用的风格化 3D 资产。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
+
+**[stylized-3d](https://github.com/ShawnLYZ/stylized-3d)**
+
+MIT 源码提供 WebGL/WebGPU 风格方案，覆盖光色、线条、纹理、形体及运动等。look 工具记录图像与场景诊断，三项评测任务规定原功能保留和视觉目标。告警并非硬性验收门槛，首次调用会安装版本范围内的浏览器依赖。作者示例和任务不等于独立测试结果。
+
+标签: `Three.js` · `React Three Fiber` · `Art direction` · `Stylization` · `Agent skill`. 资料审阅日期: 2026-12-29. 延伸阅读: [Reviewed source revision](https://github.com/ShawnLYZ/stylized-3d/tree/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74) · [许可协议](https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/LICENSE) · [README and compatibility](https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/README.md) · [Visual diagnostic helper](https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/skills/stylized-3d/scripts/look.mjs) · [Authored evaluation tasks](https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/skills/stylized-3d/evals/evals.json)
+
+**[Blender Game](https://github.com/cgrgurz/blender-game)**
+
+MIT 工具提供草模、细节、贴图流程。检查器读取选中或可见的计算后网格，报告变换、拓扑、法线、轴心、材质、UV 与蒙皮权重问题。超过 30 万三角面会跳过物体间相交检查，不保证不存在自相交、变形问题或导出引擎兼容问题；有问题时会报告而非全部以非零退出码阻断流程。作者测试版本为 Blender 5.3.1，本目录未独立运行。
+
+标签: `Blender` · `Mesh validation` · `Rigging` · `Asset pipeline` · `Agent skill`. 资料审阅日期: 2026-12-29. 延伸阅读: [Reviewed source revision](https://github.com/cgrgurz/blender-game/tree/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01) · [许可协议](https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/LICENSE) · [README](https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/README.md) · [Model checker source](https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/blender-game/scripts/check.py)
 
 **[Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets)**
 
@@ -6749,6 +6770,7 @@ FMOD 2.04 手册提供原始工程的下载说明。下载需免费账户，打�
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
 | [3AGameFactory](https://github.com/OpenDCAI/GameFactory-3A) · 2026 | 通过技能包、模型流程和引擎适配器，协调游戏资产、玩法与 UI 制作。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 |
+| [Kiln](https://github.com/cozy99999/kiln) · 2026 | 面向智能体的小型 Three.js 引擎，提供无界面规则模拟与脚本化截图工具。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Nakama](https://heroiclabs.com/docs/nakama/) | 为游戏接入玩家账号、匹配、持久化数据和多人会话。 | 工具与平台 | 代码开发 / 测试验证 / 发布 |
 
 <details>
@@ -6759,6 +6781,12 @@ FMOD 2.04 手册提供原始工程的下载说明。下载需免费账户，打�
 编程代理将需求分流到图像、3D、动作、音频等流程，产出资产与引擎原生代码，提供 UE5、Unity、Godot、Blender 和 three.js 的相关上下文。演示混合使用生成与已有资源，名称中的 3A 并非经过验证的商业质量评级。它与可灵的 GameFactory 视频世界模型是不同项目。
 
 标签: `Agent Skills` · `Asset pipelines` · `Multiple engines` · `Game generation`. 资料审阅日期: 2026-10-18. 延伸阅读: [中文文档](https://github.com/OpenDCAI/GameFactory-3A/blob/main/README_zh.md)
+
+**[Kiln](https://github.com/cozy99999/kiln)**
+
+MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面测试按声明检查不变量、目标和相同种子的哈希；截图工具推进模拟时钟，并可直接赋值模拟状态。测试约束不足会留下覆盖缺口，脚本化截图不能证明正常操作与输入响应。作者报告特定平台检查，本目录未独立运行测试、安装器、游戏媒体或原生导出。
+
+标签: `Three.js` · `Rapier` · `Deterministic simulation` · `Agent game engine` · `QA`. 资料审阅日期: 2026-12-29. 延伸阅读: [Reviewed source revision](https://github.com/cozy99999/kiln/tree/c37537808a50f42a90d6aef4d14b7d95a21ec53b) · [许可协议](https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/LICENSE) · [第三方声明](https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/THIRD_PARTY.md) · [Headless test source](https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/tools/test.mjs) · [Scripted screenshot source](https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/tools/shot.mjs)
 
 **[Nakama](https://heroiclabs.com/docs/nakama/)**
 

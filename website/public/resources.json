@@ -1941,6 +1941,57 @@
     "verified": "2026-12-10"
   },
   {
+    "id": "graze-texel-renderer",
+    "name": "Graze",
+    "category": "engines",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "A Godot 4.7 Forward+ plugin for world-anchored pixel-art rendering with live dynamic objects.",
+    "detail": "An independent MIT implementation of Ebert’s texel-splatting method. Grid, previous, eye, prop and far probes merge static captures with live geometry. The author describes fixed 2.5 cm world texels, probe diagnostics and screenshot regression checks, alongside disocclusion seams, shimmer and memory costs. The local test runner checks console markers; these tests have not been rerun for this catalog. Demo assets have separate CC0 notices.",
+    "url": "https://github.com/MidsizeCow/Graze",
+    "links": [
+      {
+        "label": "Reviewed source revision",
+        "url": "https://github.com/MidsizeCow/Graze/tree/ff85b87934f17a10215ba3f1ff257abe53f86265"
+      },
+      {
+        "label": "License",
+        "url": "https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/LICENSE"
+      },
+      {
+        "label": "Design and limits",
+        "url": "https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/docs/design.md"
+      },
+      {
+        "label": "Author case study",
+        "url": "https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/docs/case-study.md"
+      },
+      {
+        "label": "Test runner",
+        "url": "https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/tests/run_all.sh"
+      },
+      {
+        "label": "Third-party notices",
+        "url": "https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/THIRD_PARTY_NOTICES.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Texel splatting",
+      "Pixel art",
+      "Rendering QA"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
     "id": "unreal-sun-temple-streaming",
     "name": "Unreal Engine · Stream the Sun Temple patio",
     "category": "engines",
@@ -20311,6 +20362,99 @@
     "verified": "2026-12-12"
   },
   {
+    "id": "stylized-3d-agent-skill",
+    "name": "stylized-3d",
+    "category": "3d",
+    "collection": "tools",
+    "type": "skill",
+    "summary": "An agent skill for applying coherent stylized rendering to Three.js and React Three Fiber scenes.",
+    "detail": "MIT source includes WebGL and WebGPU style recipes for light, color, lines, texture, shape and motion. The look helper records image and scene diagnostics; three supplied evaluation tasks specify preservation and appearance goals. Its warnings are not hard acceptance gates, and it installs a version-range browser dependency on first use. Author examples and evaluations are not independent test results.",
+    "url": "https://github.com/ShawnLYZ/stylized-3d",
+    "links": [
+      {
+        "label": "Reviewed source revision",
+        "url": "https://github.com/ShawnLYZ/stylized-3d/tree/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74"
+      },
+      {
+        "label": "License",
+        "url": "https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/LICENSE"
+      },
+      {
+        "label": "README and compatibility",
+        "url": "https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/README.md"
+      },
+      {
+        "label": "Visual diagnostic helper",
+        "url": "https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/skills/stylized-3d/scripts/look.mjs"
+      },
+      {
+        "label": "Authored evaluation tasks",
+        "url": "https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/skills/stylized-3d/evals/evals.json"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "React Three Fiber",
+      "Art direction",
+      "Stylization",
+      "Agent skill"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
+    "id": "blender-game-asset-skill",
+    "name": "Blender Game",
+    "category": "3d",
+    "collection": "tools",
+    "type": "skill",
+    "summary": "A Blender asset-authoring skill with a static mesh, transform, weight and material checker.",
+    "detail": "The MIT tool documents a blockout, detail and texture workflow for game assets. Its checker reads evaluated visible or selected meshes and reports transform, topology, normals, pivot, material, UV and skin-weight findings. Pairwise mesh intersection checking is skipped above 300,000 triangles; it does not establish self-intersection freedom, deformation quality or exported-engine compatibility, and it reports rather than failing a process on every finding. Blender 5.3.1 is the author-tested version, not an independently verified run.",
+    "url": "https://github.com/cgrgurz/blender-game",
+    "links": [
+      {
+        "label": "Reviewed source revision",
+        "url": "https://github.com/cgrgurz/blender-game/tree/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01"
+      },
+      {
+        "label": "License",
+        "url": "https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/LICENSE"
+      },
+      {
+        "label": "README",
+        "url": "https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/README.md"
+      },
+      {
+        "label": "Model checker source",
+        "url": "https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/blender-game/scripts/check.py"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Mesh validation",
+      "Rigging",
+      "Asset pipeline",
+      "Agent skill"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
     "id": "blender",
     "name": "Blender",
     "category": "3d",
@@ -28481,6 +28625,55 @@
     ],
     "year": 2026,
     "verified": "2026-10-18"
+  },
+  {
+    "id": "kiln-agent-game-engine",
+    "name": "Kiln",
+    "category": "production",
+    "collection": "tools",
+    "type": "framework",
+    "summary": "A small agent-oriented Three.js engine with headless rule simulation and scripted browser capture tooling.",
+    "detail": "MIT code and original art with separately licensed dependencies and assets. Its headless harness checks declared invariants, goals and same-seed hashes; the screenshot harness advances ticks and may directly assign simulation state. Missing or weak test contracts can yield incomplete coverage, and scripted captures do not prove ordinary gameplay or responsive input. The author reports platform-specific checks; no test, installer, game media or native export was independently run.",
+    "url": "https://github.com/cozy99999/kiln",
+    "links": [
+      {
+        "label": "Reviewed source revision",
+        "url": "https://github.com/cozy99999/kiln/tree/c37537808a50f42a90d6aef4d14b7d95a21ec53b"
+      },
+      {
+        "label": "License",
+        "url": "https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/LICENSE"
+      },
+      {
+        "label": "Third-party notices",
+        "url": "https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/THIRD_PARTY.md"
+      },
+      {
+        "label": "Headless test source",
+        "url": "https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/tools/test.mjs"
+      },
+      {
+        "label": "Scripted screenshot source",
+        "url": "https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/tools/shot.mjs"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "Rapier",
+      "Deterministic simulation",
+      "Agent game engine",
+      "QA"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
   },
   {
     "id": "godot-player-state-machine",

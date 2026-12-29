@@ -8238,5 +8238,50 @@
     "logoSourceUrl": null,
     "notes": "Open-source game repository maintained by HarmonyHoney. No generated logo or maintainer portrait is used.",
     "sha256": null
+  },
+  "graze-texel-renderer": {
+    "organization": "Trysten / MidsizeCow",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "The MIT LICENSE identifies Trysten and the project case study credits the author. Display the maintainer name, without adopting demo artwork.",
+    "sha256": null
+  },
+  "stylized-3d-agent-skill": {
+    "organization": "ShawnLYZ",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "The MIT LICENSE identifies ShawnLYZ. The repository shows a project logo, but no artwork has been selected for this name-only maintainer identity.",
+    "sha256": null
+  },
+  "blender-game-asset-skill": {
+    "organization": "cgrgurz",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "The MIT LICENSE identifies cgrgurz. Display the maintainer name rather than adopting a Blender brand mark or example image.",
+    "sha256": null
+  },
+  "residen3d-rendering-benchmark": {
+    "organization": "palamudin",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/palamudin/Residen3d/blob/6a17557a45cd9ab417041ac01cf031de119178c1/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "The MIT LICENSE identifies palamudin. Display the maintainer name without adopting benchmark infographic or sample artwork.",
+    "sha256": null
+  },
+  "kiln-agent-game-engine": {
+    "organization": "Hin Lam / cozy99999",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "The MIT LICENSE identifies Hin Lam and the repository is maintained by cozy99999. Original screenshots are not adopted as identity artwork.",
+    "sha256": null
   }
 }

@@ -19282,5 +19282,45 @@
     "description": "4504018d807f9facdebe9d7a51b47c85fa6ed6960094e011c51dd5bdb7f2d054",
     "aiUse": "05ee46bfb2156fa40c74d838a96fdd59fda7518f821288128796abf156b2c6f5",
     "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "resource:graze-texel-renderer": {
+    "summary": "aea85f19c8ab1947351ada289cedc991aae4430ae3ecb00a66b1d526d8df15ff",
+    "detail": "f72c24ecede188f538b16d014bfcf75b2cbffc7006c8c817ed2d5836af2e739d"
+  },
+  "resource:stylized-3d-agent-skill": {
+    "summary": "b4bb09062a84ae34c6751d023556cb4c0ff8c835aa3e0bb456150d11d6528ba4",
+    "detail": "b1b69ddfe2124d9841dc1cfbf8d3b3eaff98a2fafdb5f1e12e8f7c062975bfbc"
+  },
+  "resource:blender-game-asset-skill": {
+    "summary": "3cec58d33b4c9d0ba03b2d398800e02f5101180a1679aa6382f8bcad072bebfa",
+    "detail": "f338c826101eb86943202cd3ff809d0ba0db3500ec5f2e8f23e002b290e60fd6"
+  },
+  "resource:residen3d-rendering-benchmark": {
+    "summary": "b49ccecf35b65f349d791bab1c10e1e44b469d4325d576930dd662613c0d6f9a",
+    "detail": "52e92b85cf4ab0e8830a350282487ce90caab6a7909d474c1b72e74a350bdce9"
+  },
+  "resource:kiln-agent-game-engine": {
+    "summary": "5a246006da3d9d5f9514cab8803da764b675730de192bf16bd25710dde29df85",
+    "detail": "e23b460c359e1d02eec8e3601802518fef7e25a20073ef3ae1759882e6a82600"
+  },
+  "paper:paper-arxiv-2603-14587": {
+    "description": "6226ae69ec27d38ab527cbfd0ae0504c3aced6a1aac67c5ca291bdae1dbbd994",
+    "classification": "f0c9cfa415c3eda236067756f536a747c870bda24367239661288a5d51f8d311",
+    "topics": "84463c0800ef34affb75f12aaa623dd02159c7962a90f35b36bbee6906bd9014"
+  },
+  "paper:paper-arxiv-2611-30013": {
+    "description": "85f3a2351930ce060957ba4b184357eed8341ddb2bb931010023a8f8559b9869",
+    "classification": "79bb7b2fa324fccabd6368fca11c1be49c2805d5f27f4bac739304b51a97515d",
+    "topics": "4ed8c27548163d414b753459bb9f521633d28234b1eb33df40bedaaa05684843"
+  },
+  "paper:paper-arxiv-2612-03822": {
+    "description": "6ab05c3ae36ea8071e3005d48ce3c3f6501e58216e2e8feec6e5bc97c1c6f20f",
+    "classification": "fe5dc5cf8ecba4b0287d6880c543f3e0177a39d0fdcec700e9818cbcb568955f",
+    "topics": "e54bd01d3e57d9885886e8c0d7984552380ebbaf529f2bf65a322b1e057a94fe"
+  },
+  "paper:paper-arxiv-2612-01249": {
+    "description": "10a1f7db881fc75dd76d1e208881a99b205e88d58b78f76019438c8c1ef7d259",
+    "classification": "02caa444b051ffc7ac8ba2afc877cb6ff120a985ee5746c7249f21f5cbe8d409",
+    "topics": "d43404046ab35617fbf3ae472b42ba36b5b8152d46700326a3dc4c20dc7a017a"
   }
 }

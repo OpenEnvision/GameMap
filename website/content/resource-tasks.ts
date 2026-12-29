@@ -236,6 +236,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
         label: "Model & texture",
         resources: [
           "blender-node-wrangler",
+          "blender-game-asset-skill",
+          "stylized-3d-agent-skill",
           "blender",
           "blockbench",
           "meshy",
