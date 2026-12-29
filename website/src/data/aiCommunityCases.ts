@@ -31404,4 +31404,645 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "tide-lights",
+    "title": "Tide Lights (Feux de marée)",
+    "description": "A compact retro night-dock maze from the author’s original Game Boy Color anthology. The initial gameplay frame contains the avatar, three spark actors, lighthouse entrance, and embedded objective text.",
+    "engine": "GB Studio 4.3.2 / Game Boy Color",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned Chromatic Game Club README credits Codex for original Game Boy Color games. Game-specific author Le PLOUTOS and commit 32a3402fb46b02daf1b67d75f0a9c8ce2139eb75 are recorded. Emulator testing is the author’s report only.",
+    "steps": [
+      "Review the pinned game-specific README and original gameplay image.",
+      "Observe the native 160×144 initial maze frame without running a ROM, emulator or console."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Gauthier-Huguenin/chromatic-game-club/blob/d68d05739ed4379e60601cfe73dbc135d327611d/games/feux-de-maree/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Tide Lights (Feux de marée)",
+      "url": "https://github.com/Gauthier-Huguenin/chromatic-game-club",
+      "kind": "source",
+      "note": "Genuine creator-published first playable night-dock maze frame; title and objective text are embedded in the actual playable stage, with visible avatar and objective actors. Exact capture input and date unknown. No independent ROM/emulator/physical console run, no completion or real navigation advice. One representative from the anthology; source only."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Gauthier-Huguenin/chromatic-game-club",
+      "scope": "unverified-project",
+      "note": "Game-specific MIT copyright 2026 Le PLOUTOS, separate template/engine third-party notices. Source anthology root; pinned game-specific README and creator image."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Gauthier-Huguenin/chromatic-game-club/blob/d68d05739ed4379e60601cfe73dbc135d327611d/games/feux-de-maree/README.md",
+      "note": "Pinned Chromatic Game Club README credits Codex for original Game Boy Color games. Game-specific author Le PLOUTOS and commit 32a3402fb46b02daf1b67d75f0a9c8ce2139eb75 are recorded. Emulator testing is the author’s report only."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "tide-lights",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "a209c65eee6bfa38eeb71a1e591d1f9d8a04e55fdc6dd3f4e65804344a13c1cb",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "lanternwake",
+    "title": "Lanternwake",
+    "description": "A snowy courtyard tile puzzle in which a ghost echo accompanies the lantern bearer. The creator frame shows Room 01 A little company, Beat 03/16, one echo and the ordinary rewind/wait/undo controls.",
+    "engine": "TypeScript / Web",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author documentation discloses AI-generated in-game art, no franchise or stock characters. Substantive renderer commit 7d13e19d46cc1fbdcb44450f13fe9463a0058076 credits Claude Opus5.6; win behavior commit 0b9be0aa678e9e0f7d6238e8a9c31a663d4af3bb is source evidence.",
+    "steps": [
+      "Review the pinned author README and first-echo gameplay image.",
+      "Observe the actual game state and HUD without independently running or solving it."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/aranlucas/lanternwake/blob/503d6e6cff5e3f0902d63c3aea2148aee58410b5/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Lanternwake",
+      "url": "https://github.com/aranlucas/lanternwake",
+      "kind": "source",
+      "note": "Genuine author first-echo screenshot linked in pinned README. Actual Room 01 with one echo, timer-like step counter and native mute icon; capture input and historical capture date unknown, no affirmative fixture evidence. AI-generated in-game visuals disclosed. No independent runtime, puzzle solution or completion. Gameplay clips/recordings were not requested or played. Source only."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/aranlucas/lanternwake",
+      "scope": "unverified-project",
+      "note": "Author-documented AI-generated in-game artwork, no general project LICENSE or broad visual reuse grant confirmed. No audio or video reused."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/aranlucas/lanternwake/blob/503d6e6cff5e3f0902d63c3aea2148aee58410b5/README.md",
+      "note": "Pinned author documentation discloses AI-generated in-game art, no franchise or stock characters. Substantive renderer commit 7d13e19d46cc1fbdcb44450f13fe9463a0058076 credits Claude Opus5.6; win behavior commit 0b9be0aa678e9e0f7d6238e8a9c31a663d4af3bb is source evidence."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "lanternwake",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "a209c65eee6bfa38eeb71a1e591d1f9d8a04e55fdc6dd3f4e65804344a13c1cb",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "per-my-last-email",
+    "title": "Per My Last Email",
+    "description": "A fictional office satire with branching narrative choices and game metrics. The creator’s Week 5/12 midgame portrait frame shows a cartoon office, three status bars and two decision buttons.",
+    "engine": "JavaScript / SVG",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author README and JOURNEY document Claude Code participation in design, engine, UI, SVG and events. Core commit f7c60d9fc9f2b714ac53b48b9db34e836b5ca978 credits Claude Opus5.5. All characters and companies are fictional.",
+    "steps": [
+      "Review the creator document and published midgame image.",
+      "Observe the fictional narrative choices and HUD without playing or treating the game as real-world workplace advice."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/pinpingpong/per-my-last-email/blob/693cfe01e21f76a1115e34da1f0543a6fb8e07a5/docs/JOURNEY.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Per My Last Email",
+      "url": "https://github.com/pinpingpong/per-my-last-email",
+      "kind": "source",
+      "note": "Author capture script clears localStorage before ordinary New Game and proceeds by visible choice or next controls to selected Week 5 midgame image. Later injected-state minigame capture excluded. No independent run, historical manual input/date or completion claim. Fictional characters and companies explicit, no actual workplace or personal-data inference. Source only."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/pinpingpong/per-my-last-email",
+      "scope": "unverified-project",
+      "note": "Creator-documented SVG art and fictional narrative; no general project license or blanket screenshot reuse grant verified."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/pinpingpong/per-my-last-email/blob/693cfe01e21f76a1115e34da1f0543a6fb8e07a5/docs/JOURNEY.md",
+      "note": "Pinned author README and JOURNEY document Claude Code participation in design, engine, UI, SVG and events. Core commit f7c60d9fc9f2b714ac53b48b9db34e836b5ca978 credits Claude Opus5.5. All characters and companies are fictional."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "per-my-last-email",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "a209c65eee6bfa38eeb71a1e591d1f9d8a04e55fdc6dd3f4e65804344a13c1cb",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "pocket-racer-babylon-lite",
+    "title": "Pocket Racer (Babylon Lite)",
+    "description": "Stylized miniature racing with procedural 3D scenery and a 2D-style overhead race. The actual portrait race image shows four toy cars, timed progress and virtual controls. Source title Pocket Racer; in-game HUD Pocket Rally.",
+    "engine": "TypeScript / Babylon Lite 1.27.0",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README credits OpenAI Codex for agent-assisted implementation and verification, with Babylon Lite rendering and shared race-state simulation.",
+    "steps": [
+      "Review the pinned creator README, verification evidence and original race screenshot.",
+      "Observe the fictional race HUD without independently running the game or applying real driving instructions."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/SamuelAsherRivello-com-ai/babylon-light-pocket-racer/blob/2a4275d5ed88ae483f681ca687286f00ba7ac56d/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Pocket Racer (Babylon Lite)",
+      "url": "https://github.com/SamuelAsherRivello-com-ai/babylon-light-pocket-racer",
+      "kind": "source",
+      "note": "Author-published actual gameplay screenshot confirmed by pinned VERIFICATION.md. Source title Pocket Racer, HUD Pocket Rally. Historical capture input unknown; no independently verified race, completion or real driving advice. Static frame shows Sound On, but no audio or game runtime was requested or played. Source only."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/SamuelAsherRivello-com-ai/babylon-light-pocket-racer",
+      "scope": "unverified-project",
+      "note": "MIT project, creator-described procedural 3D art. Distinct from the same-name Three.js/Cannon project by inabako06 (different author, repository and engine); no duplication or broad media reuse claim."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/SamuelAsherRivello-com-ai/babylon-light-pocket-racer/blob/2a4275d5ed88ae483f681ca687286f00ba7ac56d/README.md",
+      "note": "Pinned creator README credits OpenAI Codex for agent-assisted implementation and verification, with Babylon Lite rendering and shared race-state simulation."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "pocket-racer-babylon-lite",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "3e69422c0975845ed0cd881129c64dccbdb2c7db5fdeb518123655b4539fc9b3",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "escape-from-barnacle-bay-c64",
+    "title": "Escape from Barnacle Bay (Commodore 64)",
+    "description": "A retro point-and-click adventure port for Commodore 64. The actual author-published opening beach frame has a cartoon avatar, twilight sea and palm, contextual interaction prompt and C64 verb controls.",
+    "engine": "C / Commodore 64 / VICE",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README states that the original web adventure was built with Claude Code and the C64 port took shape over two weeks of playtesting and revisions with Codex. This entry represents the author-published C64 version only.",
+    "steps": [
+      "Review the pinned author C64 guide and gameplay image.",
+      "Observe the genuine rendered beach scene without independently running the cartridge, emulator or real hardware."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/zsombornagy/escape-from-barnacle-bay-c64/blob/ba4c9f9201224b15753f6195732d010606a32f0f/docs/guide/01-screen.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Escape from Barnacle Bay (Commodore 64)",
+      "url": "https://github.com/zsombornagy/escape-from-barnacle-bay-c64",
+      "kind": "source",
+      "note": "Actual creator guide screenshot captured by author script docs/tools/guide_art.py using ordinary VICE monitor input and frame/animation waits for the opening stage. The author cropped the active 320×200 raster from the emulator screenshot and enlarged it 3× with nearest-neighbour scaling; no further crop by reviewers. Scripted historical emulator input and clock, not our run or proof on physical C64. No cartridge/ROM/audio accessed, no completion. Source only."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/zsombornagy/escape-from-barnacle-bay-c64",
+      "scope": "unverified-project",
+      "note": "MIT project; original web game separately credited as Claude Code-assisted, C64 port author-documented Codex development. No broader reuse of unverified assets claimed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/zsombornagy/escape-from-barnacle-bay-c64/blob/ba4c9f9201224b15753f6195732d010606a32f0f/docs/guide/01-screen.md",
+      "note": "Pinned creator README states that the original web adventure was built with Claude Code and the C64 port took shape over two weeks of playtesting and revisions with Codex. This entry represents the author-published C64 version only."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "escape-from-barnacle-bay-c64",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "3e69422c0975845ed0cd881129c64dccbdb2c7db5fdeb518123655b4539fc9b3",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "bathukamma-bloom",
+    "title": "Bathukamma Bloom",
+    "description": "A timed virtual flower-arrangement puzzle inspired by the Bathukamma festival. The creator gameplay frame shows a partly filled colourful ring, empty slots, Tier 2/5 and game score 110, with current and next flower and basket controls.",
+    "engine": "JavaScript / SVG",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README acknowledges help from Claude during development; no claim that all code or assets were AI-generated. Creator describes original SVG art and separate rules and rendering modules.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional arrangement puzzle and HUD without independently running or treating it as a real ritual procedure."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/madhav04-web/bathukamma-bloom/blob/f326a9477a1adad1a4a75f49ab855821edb5ad5d/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Bathukamma Bloom",
+      "url": "https://github.com/madhav04-web/bathukamma-bloom",
+      "kind": "source",
+      "note": "Genuine author-published actual in-game screenshot showing an incomplete flower ring and active Tier 2/5 status. Historical capture input and date unknown; no affirmative fixture evidence. No independent run, completion, ritual or cultural procedure advice. No audio requested or played. Source only."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/madhav04-web/bathukamma-bloom",
+      "scope": "unverified-project",
+      "note": "MIT project copyright 2026 Venu Madhav. Creator-documented original SVG visuals, no independent review of all asset rights; no audio reuse implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/madhav04-web/bathukamma-bloom/blob/f326a9477a1adad1a4a75f49ab855821edb5ad5d/README.md",
+      "note": "Pinned creator README acknowledges help from Claude during development; no claim that all code or assets were AI-generated. Creator describes original SVG art and separate rules and rendering modules."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "bathukamma-bloom",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "41e54c434ecff8797995c53e7947217d5b48cadbd46480617b5863d16389bde2",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "prismara-the-last-light",
+    "title": "PRISMARA — The Last Light",
+    "description": "An original island creature-collecting RPG with procedural 3D environments. The author’s historic overworld gameplay frame shows Emberleaf Town, Chapter 1, generic cartoon avatars, stylized buildings, and a game objective HUD with zero of six trophies.",
+    "engine": "TypeScript / Phaser 3 / Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author initial import ba5fcb8aef79ab4014d1cba72954d556fe543b0a explicitly credits Claude Opus5.5; substantive NPC implementation commit 2245da01b1fb1cd8e4fad741fd53bd596526503d further documents development. No independent model evaluation.",
+    "steps": [
+      "Review the pinned author README and original historical overworld image.",
+      "Observe the actual 3D town and game HUD without independently running, progressing or completing the game."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/prakky10/prismara/blob/3f6505f356810cbf906e123148f1f8dd02c49154/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: PRISMARA — The Last Light",
+      "url": "https://github.com/prakky10/prismara",
+      "kind": "source",
+      "note": "Genuine author gameplay screenshot of the opening town, retained from the initial import at the pinned source. Original file is JPEG/JFIF despite its .png path. Historical capture inputs and time unknown, no affirmative fixture evidence. The image is not a current-pin runtime reproduction, nor independent run or completion. No game, audio or battle footage fetched or executed. Source only."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/prakky10/prismara",
+      "scope": "unverified-project",
+      "note": "MIT for the project’s own repository content; separate dependencies/fonts per author THIRD_PARTY.md. Author-described original creature-collecting genre game and procedural environments; no blanket dependency or third-party asset reuse claim."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/prakky10/prismara/blob/3f6505f356810cbf906e123148f1f8dd02c49154/README.md",
+      "note": "Author initial import ba5fcb8aef79ab4014d1cba72954d556fe543b0a explicitly credits Claude Opus5.5; substantive NPC implementation commit 2245da01b1fb1cd8e4fad741fd53bd596526503d further documents development. No independent model evaluation."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "prismara-the-last-light",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "4d69eaeb52c8b6d766bbb220889bbef8d35f65ddbfb668eed4c7bcb4334a43ef",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "cosmo-blue-64",
+    "title": "Cosmo Blue 64",
+    "description": "A C64 port of the creator’s independently handmade Godot adventure. The author’s actual isometric living-room gameplay image shows a green cartoon avatar partially behind the TV and armchair, with a pointer and inventory slots.",
+    "engine": "6502 Assembly / Commodore 64",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned README explicitly credits Claude Code, Claude Opus 5.5, for this port’s 6502 engine, conversion tools and reworked C64 graphics. The original Godot story, code, room designs and artwork were manually authored by René Ruppert; the original is not counted as an AI-built game.",
+    "steps": [
+      "Review the pinned author C64 README and original living-room gameplay frame.",
+      "Observe the actual room and sprite occlusion without independently running a cartridge, emulator or physical C64."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Krumelur/CosmoBlue-C64/blob/060c1384bb5beab5ae0c1ca2baaa9b1846edd0f7/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Cosmo Blue 64",
+      "url": "https://github.com/Krumelur/CosmoBlue-C64",
+      "kind": "source",
+      "note": "Genuine author-published C64 gameplay screenshot captioned as the player behind the TV and armchair. Author commit e345194271fea4ba2c7dfaa524fda3be924d5b05 documents actual walking; capture hardware, emulator, particular input and date unknown. No independent release parity, game run or completion claim. No ROM, recording or audio accessed. Source-only C64 port, not original Godot game."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Krumelur/CosmoBlue-C64",
+      "scope": "unverified-project",
+      "note": "MIT port code; creator-derived graphics expressly CC BY 4.0 credited to René Ruppert. Original Godot project license and third-party notices separate. No audio reuse implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Krumelur/CosmoBlue-C64/blob/060c1384bb5beab5ae0c1ca2baaa9b1846edd0f7/README.md",
+      "note": "Pinned README explicitly credits Claude Code, Claude Opus 5.5, for this port’s 6502 engine, conversion tools and reworked C64 graphics. The original Godot story, code, room designs and artwork were manually authored by René Ruppert; the original is not counted as an AI-built game."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "cosmo-blue-64",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "32e6e91f2475b70eb84b02e59d49c14b961c4743e0057984ec171ba57a26af6c",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "tic-tac-boom-andmangames",
+    "title": "Tic Tac Boom",
+    "description": "An expanded tic-tac-toe variant with scoring lines, turn timers and abstract strategy cards. The author's historical original-build screenshot shows a 7×7 Boom Mode board on turn 18, Player O active and a five-second timer.",
+    "engine": "TypeScript / Vite",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author origin documentation explicitly credits GPT-6.3 Astra for two detailed design-and-build passes with a human playtest in between. The screenshots were saved from the original archived build, not claimed to be the current head.",
+    "steps": [
+      "Review the pinned creator origin documentation and the historical original-build gameplay frame.",
+      "Observe the expanded board, turn indicator and abstract strategy cards; no independent browser run, input replay or completion is claimed."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/AndManGames/tic-tac-boom/blob/59982fc25e5330d50fe4e1b6d8bc0be506afb563/docs/origin.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Tic Tac Boom",
+      "url": "https://github.com/AndManGames/tic-tac-boom",
+      "kind": "source",
+      "note": "Genuine creator screenshot saved from the historic original build (archive tag commit 1b36df71f5233fd6955931a1e21bb4f36993f5d8); the author documents original gameplay footage in commit 44f55ba779bfa7f0edc1e45ebedd6a2d706406fc. The specific capture input and timing are unknown. Author reports human playtesting between the two original development passes, not a proof of the screenshot input. No independent run or current-release parity, autoplay, completion, sharing or audio claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/AndManGames/tic-tac-boom",
+      "scope": "unverified-project",
+      "note": "MIT code and documentation; separate author branding policy expressly permits reproducing the unaltered official logo in project screenshots and documentation. Font licenses remain separate. No general reuse or endorsement implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/AndManGames/tic-tac-boom/blob/59982fc25e5330d50fe4e1b6d8bc0be506afb563/docs/origin.md",
+      "note": "Pinned author origin documentation explicitly credits GPT-6.3 Astra for two detailed design-and-build passes with a human playtest in between. The screenshots were saved from the original archived build, not claimed to be the current head."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "tic-tac-boom-andmangames",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "a159a3d79350f75b48aee9f2f42a975f65878aeedce667a07520c2d789787f11",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "jimi-aurora-community-edition",
+    "title": "Jimi Aurora — Community Edition",
+    "description": "An offline cat-merging arcade game with combining abilities, modular progression and a deterministic simulation. The author's public Community Edition gameplay frame shows wave one, a 64-second counter, score 2,266, and cartoon cats over the aurora cityscape.",
+    "engine": "JavaScript / Browser APIs",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author README explicitly credits iterative Codex-assisted development and author-led game design. The public Community Edition is distinguished from the original development build and its separately excluded promotional images.",
+    "steps": [
+      "Review the pinned creator README, public Community Edition gameplay image and asset provenance.",
+      "Observe the virtual cat-merging game state, counters and ability controls; no independent run, replay or completion is claimed."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/overstromhandlyjb186-rgb/jimi-aurora/blob/4fd38ab1b21a4785c9cbd61a9a6a8c1d8c8f6b19/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Jimi Aurora — Community Edition",
+      "url": "https://github.com/overstromhandlyjb186-rgb/jimi-aurora",
+      "kind": "source",
+      "note": "The pinned README explicitly labels this image as actual gameplay from the public Community Edition; the author's notice separates original development-build images from the public edition. Specific capture input, time and current-build parity are unknown. No independent game run, archive download or completion is claimed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/overstromhandlyjb186-rgb/jimi-aurora",
+      "scope": "unverified-project",
+      "note": "MIT Community Edition source; author asset-provenance statement describes original code-generated SVG artwork and excludes third-party images or recordings. The original development-build screenshots are not part of the MIT source archive. No broader reuse or audio claim."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/overstromhandlyjb186-rgb/jimi-aurora/blob/4fd38ab1b21a4785c9cbd61a9a6a8c1d8c8f6b19/README.md",
+      "note": "Pinned author README explicitly credits iterative Codex-assisted development and author-led game design. The public Community Edition is distinguished from the original development build and its separately excluded promotional images."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "jimi-aurora-community-edition",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "36d8af66c010eb00a70a87f255c8d0db9005ece8845683333cafc50012489137",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "undersong-zodly",
+    "title": "Undersong",
+    "description": "An atmospheric fictional narrative puzzle built around a station desk, paper records and a notebook. The author's actual Night 1 image shows a snowy exterior, paper shapes, notebook and interface controls.",
+    "engine": "Plain JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author README explicitly credits Claude Code. Initial author commit a57159a8ba77a7bc4bbdd78e0d654520da764c40 co-credits Claude Opus 5.6. No further model or client inference is made.",
+    "steps": [
+      "Review the pinned author README and original fictional station-desk gameplay screenshot.",
+      "Observe the paper shapes, notebook and game interface without interpreting them as real acoustic measurements or independently accessing game audio."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Zodly/undersong/blob/d7a8303a8f4e2b6ff02b45f8d9c45eeafb7d2d24/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Undersong",
+      "url": "https://github.com/Zodly/undersong",
+      "kind": "source",
+      "note": "Author's README directly embeds the desk screenshot with its recorder, notebook and keyer caption. Capture input, date and current-build parity are unknown; no independent runtime, completion, game audio or acoustic procedure is claimed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Zodly/undersong",
+      "scope": "unverified-project",
+      "note": "Project-wide license not established during this author-source review. Author states pictures are made in code; bundled fonts use separate SIL Open Font Licenses. Creator screenshot remains attributed to the author; no reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Zodly/undersong/blob/d7a8303a8f4e2b6ff02b45f8d9c45eeafb7d2d24/README.md",
+      "note": "Pinned author README explicitly credits Claude Code. Initial author commit a57159a8ba77a7bc4bbdd78e0d654520da764c40 co-credits Claude Opus 5.6. No further model or client inference is made."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "undersong-zodly",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "36d8af66c010eb00a70a87f255c8d0db9005ece8845683333cafc50012489137",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "inverse-causality-sisyphus-usiy",
+    "title": "Inverse Causality",
+    "description": "An open-world fantasy exploration game with time rewind and recorded echoes. The author's actual Vesper Gardens gameplay image shows a fictional avatar and translucent echo beside flower seals, with the minimap and rewind interface.",
+    "engine": "JavaScript / Three.js r160 / WebGL 2",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned README explicitly describes the author's original project as AI-assisted for a make.fun open-world bounty; the model and client are not identified and are not inferred.",
+    "steps": [
+      "Review the pinned creator README and actual gameplay capture from Vesper Gardens.",
+      "Observe the fictional avatar, echo, flower seals and navigation HUD; no independent play or timeline completion is claimed."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Sisyphus-usiy/Inverse-Causality/blob/a6e4d3981fd9b05df8f22bebc97f73085329ff6f/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Inverse Causality",
+      "url": "https://github.com/Sisyphus-usiy/Inverse-Causality",
+      "kind": "source",
+      "note": "Pinned creator README embeds the Vesper Gardens echo frame. The author documents offline gameplay capture in commit fc3a39c8e40caa0bf52963567546df3b1a52f4a9; specific capture input and current-build parity unknown. No independent game run, archive download or audio access claimed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Sisyphus-usiy/Inverse-Causality",
+      "scope": "unverified-project",
+      "note": "Pinned README describes original code, procedural code-generated art and prose under MIT; Three.js, local fonts and bundled starter helper are separately licensed. No broader reuse or audio claim."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Sisyphus-usiy/Inverse-Causality/blob/a6e4d3981fd9b05df8f22bebc97f73085329ff6f/README.md",
+      "note": "Pinned README explicitly describes the author's original project as AI-assisted for a make.fun open-world bounty; the model and client are not identified and are not inferred."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "inverse-causality-sisyphus-usiy",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "36d8af66c010eb00a70a87f255c8d0db9005ece8845683333cafc50012489137",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "skybound-sankranti",
+    "title": "Skybound Sankranti",
+    "description": "A virtual 3D kite-festival arcade game with colorful kites above stylized rooftops. The author's actual gameplay screenshot shows rank eight of eight, a 2:57 match timer and competing virtual kites.",
+    "engine": "JavaScript ES Modules / Three.js 0.170.0 / WebGL",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README explicitly credits AI-assisted software engineering tools. The model and client are not identified, and are not inferred.",
+    "steps": [
+      "Review the pinned creator README and actual virtual rooftop gameplay screenshot.",
+      "Observe the stylized kite festival scene and the arcade game HUD; no independent play or real-world kite advice is claimed."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/vegeshreddy38/skybound-sankranti/blob/36eb11a2fcdd6d95a0b36061a35f017bce3b015b/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Skybound Sankranti",
+      "url": "https://github.com/vegeshreddy38/skybound-sankranti",
+      "kind": "source",
+      "note": "Genuine author screenshot linked from the pinned README gameplay row; the image shows an active virtual game state rather than a title, promotional composition or loading screen. Exact capture input, date and current-build parity are unknown. The standing labels represent fictional game opponents per author description, not actual player identities. No independent run or completion claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/vegeshreddy38/skybound-sankranti",
+      "scope": "unverified-project",
+      "note": "MIT source; author describes original procedural 3D work and no copyrighted third-party media. Author screenshot attributed to the creator; no broader reuse rights implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/vegeshreddy38/skybound-sankranti/blob/36eb11a2fcdd6d95a0b36061a35f017bce3b015b/README.md",
+      "note": "Pinned creator README explicitly credits AI-assisted software engineering tools. The model and client are not identified, and are not inferred."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "skybound-sankranti",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "fef61812dcaa02eccc7fabfbe5aee46edc87e25b0e0b9278dc0e11b76e6932cc",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "circuit-bloom-pixijs",
+    "title": "Circuit Bloom",
+    "description": "A botanical logic puzzle with a connected four-by-four garden of illuminated flowers. The author’s genuine initial-state desktop frame shows the First light garden, 0 moves, and 10 of 16 flowers in bloom.",
+    "engine": "TypeScript / PixiJS / Vite",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README states that a Codex coordinator integrated the game, reviewed the visual result and ran final checks, while two GPT-6 Luna workers implemented bounded rules/tests and rendering modules. The author supplied portfolio direction and approved implementation scope.",
+    "steps": [
+      "Review the pinned creator README, QA description and original desktop puzzle gameplay screenshot.",
+      "Observe the first interactive garden, move counter and bloom count; do not claim independent runtime, input replay or completion."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/matsaraiva/circuit-bloom-pixijs/blob/15473d7fd48d3014a3a7ae95aa109b555ae878c0/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Circuit Bloom",
+      "url": "https://github.com/matsaraiva/circuit-bloom-pixijs",
+      "kind": "source",
+      "note": "Creator-published desktop screenshot from the published production build according to the pinned README and QA receipt. Author QA reports normal mouse, keyboard and touch input tests without direct game-state writes; the selected initial-state capture’s specific input is unknown. Author Pages workflow 38607659435 succeeded and the author HTTPS page responded 200; independently isolated browser runtime unavailable, so source only and no independent run or completion claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/matsaraiva/circuit-bloom-pixijs",
+      "scope": "unverified-project",
+      "note": "MIT original code and creator-described procedural flower/circuit artwork; DM Sans and Playfair Display separately SIL Open Font License. Creator screenshot attribution only, no broader reuse rights implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/matsaraiva/circuit-bloom-pixijs/blob/15473d7fd48d3014a3a7ae95aa109b555ae878c0/README.md",
+      "note": "Pinned creator README states that a Codex coordinator integrated the game, reviewed the visual result and ran final checks, while two GPT-6 Luna workers implemented bounded rules/tests and rendering modules. The author supplied portfolio direction and approved implementation scope."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "circuit-bloom-pixijs",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "74c872ba20901ceeadf0ded3a836b2bd946a223e8324992b0caf4bdc090ff907",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

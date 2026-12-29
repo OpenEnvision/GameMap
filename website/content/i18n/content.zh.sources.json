@@ -18932,5 +18932,75 @@
     "description": "dc5c47f390e24e0560de6448003d8f89a2978912a9d3fa175a10e5aaad7c04fe",
     "aiUse": "a485f2a3ee30f1ea3e1987ced00a4d68eeb53a8c29bb65e38a3cd3c2089fe049",
     "steps": "691b955386f5b081c6dd39724188e569d8e4690298d7f24dd56b8ae3c154ce08"
+  },
+  "example:tide-lights": {
+    "description": "99c319df872bdd7b0efcf321c2ed16223e4c817a2735afb7b9791b66facd6b99",
+    "aiUse": "d56de0d41d1a6856a773589670eb403614cd55be48e8d401cca0612125cc436a",
+    "steps": "801fad83c0a31ab64e382b85e2c934ba70f961ed1307200d6897c839d8ed7e50"
+  },
+  "example:lanternwake": {
+    "description": "0f38d1b1cb8f5c7959817d36706fe159f687d1ce044bda36c9ca9cbe6ba3324d",
+    "aiUse": "8d82ab8958f38e3b7eb90df305c48845d07cbf30327bd93f7566eeed04cb5f08",
+    "steps": "6998950745514383fe38a18c64cf3c13b333f83cd41f0fd6f2a13abe7eb06950"
+  },
+  "example:per-my-last-email": {
+    "description": "4d98f9576d49329b519f55873a2ae0d35d8dea45c71776b41d99fe6d89dd291b",
+    "aiUse": "5104a062b01ab2f1b734762b478b918d199cfc715d53a33d8f8970bf7eec59a2",
+    "steps": "1a8f044a6a18fd3e945a87f13467e00c831c76076a6b8ea85120b74dcd47296c"
+  },
+  "example:pocket-racer-babylon-lite": {
+    "description": "eab8441138073e7fc6da48bc80de4337dc44576cab76e2418e0a4ecb02efa7d6",
+    "aiUse": "2f0e6abbdbd612e1324d1a5c33157a301325ed703861253bcd5b229f4fcb1bb7",
+    "steps": "cda58a3d896be09cdd0094809e8eff03136f81636a056eed7b77a8006fc5ae03"
+  },
+  "example:escape-from-barnacle-bay-c64": {
+    "description": "9ddeebfd71120a952d418bb987a51cfc15f5ac7eb643166564092bcb3266e4a2",
+    "aiUse": "f808e3b3f0b274c6c0166e2ad7cac3e1137e83164625659c8a5274135c5ec4d0",
+    "steps": "c0723ae0e051ad1d18b85a86e42a479180048b98d4d1c47d560584edae4dd1b1"
+  },
+  "example:bathukamma-bloom": {
+    "description": "a681c8a9318b882913e1363aca8febbeb94baf721fa570e7811397c42ca88890",
+    "aiUse": "f9866466d75975929e4b19cb5a61c342452e14879514babe26a1aa5dfbe628e8",
+    "steps": "98000729e4c3e8dc79a788c95d02cd9f2c63268fbea01f6f6cf6ec8e0ded6f28"
+  },
+  "example:prismara-the-last-light": {
+    "description": "cdbfafdec7a1efa0b5ee538f21ccfa63a83947e34165a187415ec6b06ac60da5",
+    "aiUse": "eb561001409a0be3827219ce4effe94b90accf41c715a11295bbd08354f4927a",
+    "steps": "bd2e4dffd8f9c7569c3727ef0e96fb4294bce8534235c53c855ecb801784c90a"
+  },
+  "example:cosmo-blue-64": {
+    "description": "c8633a25b247aad65de799c0a48ace602b1c89ca9cab8a77e89ae82f9be0e35c",
+    "aiUse": "2f488613f97c1547fc0574dc55e0603a7ec13c997ecc4d526f9d80bcf41fbb63",
+    "steps": "f5dc87b2de0e3474e7e39f88f239c7eb809b9b411ef367178d05e7da12485e4c"
+  },
+  "example:tic-tac-boom-andmangames": {
+    "description": "fd166831275cf0d59604c76ad1603be553ca31f92e9c981b1a56b930c5c6a906",
+    "aiUse": "eaf66b23393143335a39fcfc3d8a3752f48aa0436638077ffbc5bc999abe8e11",
+    "steps": "a1d8afc6d02600ce104caf3b6971ce060a352d0a4fc147ab7e711fea5e2605bb"
+  },
+  "example:jimi-aurora-community-edition": {
+    "description": "7b8f833be9361608af2a3c9d8bb2412ddf327519469836fa0c833263b80a5ec4",
+    "aiUse": "1b54ba93bf4fd3548fd9bcaaeb2b86f9802d4ef5b2943e81fa2bfc53c4140145",
+    "steps": "64b0b5d0a95fee080c6ba2b2ce5fd910986b4a2e47b28d432c0a70c2f5cc5af4"
+  },
+  "example:undersong-zodly": {
+    "description": "12d92d904eb96abcf1c19b587e5cdafcd42a8e8eebd1100aecf555b68e3f5ba2",
+    "aiUse": "8fb70ba5eecbee2b49d95abe22c89b3ce500fe0f92e234708156c6c1fd165ccf",
+    "steps": "284bdbe4b9e557929bcd9ca14a477ff15953a27bd91c7a6af64ebac088d40b5c"
+  },
+  "example:inverse-causality-sisyphus-usiy": {
+    "description": "7d796ee835f0c8e9f34e159dff2e937430e5ba08ba64546ed57e2b7942a8070d",
+    "aiUse": "68c86859eef1a3db90a6f9fb3b70e593011cdcfa4de4409fe655ff5d5df494bc",
+    "steps": "3ed4b8833536970b4997cbe82188d9e013cf5d03affc099de9f4ed45e079c2d9"
+  },
+  "example:skybound-sankranti": {
+    "description": "676013a397df0386c36c2be2a740c81c8c550309fa7d8981781dc2dfbfe8e5a9",
+    "aiUse": "3ecc3da2b27f104c90c19ce02f6a51c800a398d6f3a8b42f09862c0f8bbf250e",
+    "steps": "f6d719a49d3a310c4659739bd8574294343efeb2632aa6437af1803e34989ce4"
+  },
+  "example:circuit-bloom-pixijs": {
+    "description": "e0ce436636841fec401c21a465d2d9fb42dfd8bbe2c56ac7bccfd1a6adffa33c",
+    "aiUse": "47b75e49a6877a30cd48f6dd42fb4921a70ea78748409ea5224ed34a32e016bd",
+    "steps": "13e8064d37519c05235ccd8a2619f1a62151bd3e0d064b9acd0a68add109e4a2"
   }
 }
