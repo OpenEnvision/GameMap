@@ -1349,4 +1349,9 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "treasure-cove": ["opencode","deepseek-model","other"],
   "silicon-soul-shift": ["other"],
   "zero-g-grill": ["claude-model"],
+
+  "solbound": ["claude-model"],
+  "living-doodles": ["claude-code","claude-model"],
+  "pounce": ["claude-model"],
+  "caravan-of-stars": ["claude-model"],
 };
