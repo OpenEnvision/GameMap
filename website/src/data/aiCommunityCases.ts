@@ -32017,10 +32017,10 @@ export const aiCommunityCases: LearningPath[] = [
       "kind": "tutorial"
     },
     "demo": {
-      "label": "View source: Circuit Bloom",
-      "url": "https://github.com/matsaraiva/circuit-bloom-pixijs",
-      "kind": "source",
-      "note": "Creator-published desktop screenshot from the published production build according to the pinned README and QA receipt. Author QA reports normal mouse, keyboard and touch input tests without direct game-state writes; the selected initial-state capture’s specific input is unknown. Author Pages workflow 38607659435 succeeded and the author HTTPS page responded 200; independently isolated browser runtime unavailable, so source only and no independent run or completion claim."
+      "label": "Play Circuit Bloom",
+      "url": "https://matsaraiva.github.io/circuit-bloom-pixijs/",
+      "kind": "playable",
+      "note": "Author-hosted GitHub Pages build linked in the pinned README; loaded in an isolated cloud browser on 2026-12-29 (visual observation clock 04:47 UTC). First light garden rendered a real interactive 4×4 flower puzzle with 0 moves, 10/16 in bloom and Reset control. Author Pages workflow 38607659435 succeeded. No click, gameplay progression or full playthrough claimed. Existing creator screenshot attribution and source are unchanged."
     },
     "source": {
       "label": "View the project source",
@@ -32462,6 +32462,372 @@ export const aiCommunityCases: LearningPath[] = [
       "sourceDate": "2026-12-29",
       "importedAt": "2026-12-29",
       "sha256": "c1aaaac77a19fef1bfa7cd29ec64c5ed0680749c870acac16cac9f5e763744fa",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "asciirinthe",
+    "title": "ASCIIRINTHE",
+    "description": "A retro first-person fictional maze game drawn in green ASCII glyphs. The author's actual gameplay screenshot shows a synthetic corridor, active game timer 3:07.87, hit-point counter 72 and campaign level 9 of 20.",
+    "engine": "HTML5 / ASCII Raycaster",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README explicitly credits Damballah's design and development with the help of Claude. The particular model and client are not established or inferred.",
+    "steps": [
+      "Review the pinned creator README and the original fictional maze gameplay screenshot.",
+      "Observe the synthetic green glyph corridor and game HUD without treating them as real data or independently executing the game."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/damballah/asciirinthe/blob/89b8353ff112e10cafd895836782fd912f3c73c8/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: ASCIIRINTHE",
+      "url": "https://github.com/damballah/asciirinthe",
+      "kind": "source",
+      "note": "Pinned author README directly embeds capture-3.png and labels it actual first-person in-game footage. Specific capture input/date unknown and no independent runtime or completion claimed. This is a fictional game scene, not a real terminal or real data."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/damballah/asciirinthe",
+      "scope": "unverified-project",
+      "note": "MIT creator code; the author's original deterministic ASCII raycaster is described in the pinned project README. Creator screenshot attribution only, no general reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/damballah/asciirinthe/blob/89b8353ff112e10cafd895836782fd912f3c73c8/README.md",
+      "note": "Pinned creator README explicitly credits Damballah's design and development with the help of Claude. The particular model and client are not established or inferred."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "asciirinthe",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "a18e136eb007268ee68ee82502a0cbdc4ee5bdc57f7d76683cdb76cf9b3f4481",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "peep-peep-shift",
+    "title": "Peep Peep Shift",
+    "description": "A cartoon chick conveyor sorting score-attack game for GitHub Game Off 2026. The creator’s actual active-game gallery screenshot shows illustrated chicks, colored sorting boxes, an in-game 00:24 timer, 20,570 score and combo indicator.",
+    "engine": "Godot 4.7 / GDScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator itch.io disclosure explicitly states that most GDScript implementation, code-drawn backgrounds, effects, UI and documentation were AI-assisted, with human architecture, tooling, game design and original PNG art. The model and client are unspecified; no guess is made.",
+    "steps": [
+      "Review the creator’s itch.io disclosure, linked pinned source README and selected original game gallery screenshot.",
+      "Observe the illustrated virtual sorting scene and score/timer HUD without independently running the game or accessing game audio."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Sasebo-Bakery/hiyoko-shiwake/blob/b3088841e894b32ba7e3535c04ab25fc37c602d3/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Peep Peep Shift",
+      "url": "https://github.com/Sasebo-Bakery/hiyoko-shiwake",
+      "kind": "source",
+      "note": "Creator's itch.io project page links the source repository and presents this original gallery image as an active virtual game state. Specific capture input/date unknown; no independently verified gameplay, score reproduction or completion. No game audio accessed and no new browser capture claimed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Sasebo-Bakery/hiyoko-shiwake",
+      "scope": "unverified-project",
+      "note": "Project-wide license not established. Creator credits human-made PNG art and design and AI-assisted code-drawn backgrounds/UI/effects; fonts have separate OFL and Apache 2.0 notices. No reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Sasebo-Bakery/hiyoko-shiwake/blob/b3088841e894b32ba7e3535c04ab25fc37c602d3/README.md",
+      "note": "Creator itch.io disclosure explicitly states that most GDScript implementation, code-drawn backgrounds, effects, UI and documentation were AI-assisted, with human architecture, tooling, game design and original PNG art. The model and client are unspecified; no guess is made."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "peep-peep-shift",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "a18e136eb007268ee68ee82502a0cbdc4ee5bdc57f7d76683cdb76cf9b3f4481",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "snowball-in-hell",
+    "title": "A Snowball in Hell",
+    "description": "A virtual arcade snowball navigating a colorful fictional diner. The creator frame shows Order 1, served 0/3, progress 3/9 and a snowball mass display.",
+    "engine": "Phaser 4.3 / Vite",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author README explicitly identifies Codex CLI using GPT-6.3 Astra for brainstorming, implementation, testing and review; game drawings and lettering are created in code.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/NL-Hackerton/winter-genjam-snowball/blob/2f14f0fe192ef588f7d649056ac5d78a0f5b876b/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: A Snowball in Hell",
+      "url": "https://github.com/NL-Hackerton/winter-genjam-snowball",
+      "kind": "source",
+      "note": "Author scripts/check-browser.mjs documents the diner-recovery flyTrace at captureTick807 using normal keyboard Space replay and a virtual browser clock, with read-only assertions. Author scripted gameplay capture, not independent/manual play; selected still only, no game audio or other footage accessed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/NL-Hackerton/winter-genjam-snowball",
+      "scope": "unverified-project",
+      "note": "Project-wide license not established; Phaser/Vite MIT dependencies and ZzFX components are separate. Creator original code-drawn visuals."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/NL-Hackerton/winter-genjam-snowball/blob/2f14f0fe192ef588f7d649056ac5d78a0f5b876b/README.md",
+      "note": "Pinned author README explicitly identifies Codex CLI using GPT-6.3 Astra for brainstorming, implementation, testing and review; game drawings and lettering are created in code."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "snowball-in-hell",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "2ed626103a69b155bfd5d8f21746fe92c4945ff6b466037e15c7a986eec85113",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "skye-hop",
+    "title": "Skye Hop",
+    "description": "A cartoon cloud-bouncing score game. The creator gameplay frame shows Golden Hour, score 4,920, 14 stars and a fictional 427 m height.",
+    "engine": "HTML5 Canvas / JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author AI-WORKFLOW-NOTES explicitly identifies Grok Bot for design, art, all implementation and testing, not Junie or Air. Grok Bot is not inferred to be Grok Build.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Arthur1134/skye-hop/blob/3a5ed43372ffacbec4b0fc1cc3b1b29b7f56c1fe/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Skye Hop",
+      "url": "https://github.com/Arthur1134/skye-hop",
+      "kind": "source",
+      "note": "Pinned README directly embeds the selected gameplay frame. Author e2e script starts with normal Space, observes platform and hero state and dispatches keyboard events; selected capture 03 occurs before later direct state setters. Automated author UI gameplay capture, no independent runtime. Displayed leaderboard is static synthetic defaults in store.js."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Arthur1134/skye-hop",
+      "scope": "unverified-project",
+      "note": "MIT creator project per pinned LICENSE; original AI-assisted game art documented in ASSETS.md, fonts separately OFL."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Arthur1134/skye-hop/blob/3a5ed43372ffacbec4b0fc1cc3b1b29b7f56c1fe/README.md",
+      "note": "Author AI-WORKFLOW-NOTES explicitly identifies Grok Bot for design, art, all implementation and testing, not Junie or Air. Grok Bot is not inferred to be Grok Build."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "skye-hop",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "2ed626103a69b155bfd5d8f21746fe92c4945ff6b466037e15c7a986eec85113",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "an-inkling",
+    "title": "An Inkling",
+    "description": "A fictional illustrated underwater survival game in a kelp forest. The creator gameplay frame shows a cuttlefish, fish, Day 3 and fictional resource gauges.",
+    "engine": "Browser game",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README credits Claude Design by Anthropic as AI assistance, directed and playtested by humans; no Claude Code or specific model inferred.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/avelaxonov/cuttlefish-game/blob/96437379aec67ba075512949494baa1c8f7028da/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: An Inkling",
+      "url": "https://github.com/avelaxonov/cuttlefish-game",
+      "kind": "source",
+      "note": "Pinned author README directly embeds the selected genuine gameplay still. Capture input unknown, no independent browser run, no score reproduction or biological claims."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/avelaxonov/cuttlefish-game",
+      "scope": "unverified-project",
+      "note": "Whole-project license not established; original screenshot attributed to creator. Game audio not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/avelaxonov/cuttlefish-game/blob/96437379aec67ba075512949494baa1c8f7028da/README.md",
+      "note": "Pinned creator README credits Claude Design by Anthropic as AI assistance, directed and playtested by humans; no Claude Code or specific model inferred."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "an-inkling",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "2ed626103a69b155bfd5d8f21746fe92c4945ff6b466037e15c7a986eec85113",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "disc-dogs",
+    "title": "Disc Dogs",
+    "description": "A fictional pixel-art dog and cat disc sports game. The author gallery shows a green field, cartoon animal teams, score 2–1 and 0:25 virtual match timer.",
+    "engine": "LittleJS / JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author Jordan Reed credits Claude Code with implementation and Codex with early testing notes.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/BillBaggs/disc-dogs/blob/c5665e8554c5dd6bf337fbe86b68099ed1da0b29/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Disc Dogs",
+      "url": "https://github.com/BillBaggs/disc-dogs",
+      "kind": "source",
+      "note": "Official creator itch.io gallery links this pinned project and publishes this actual virtual game frame. Exact capture input unknown; no independent runtime, score reproduction, real animal training or game audio."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/BillBaggs/disc-dogs",
+      "scope": "unverified-project",
+      "note": "MIT creator game code; LittleJS independently MIT; Pet Dogs/Cat Packs and BigSoundBank assets credited CC0 by author. No audio fetched."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/BillBaggs/disc-dogs/blob/c5665e8554c5dd6bf337fbe86b68099ed1da0b29/README.md",
+      "note": "Author Jordan Reed credits Claude Code with implementation and Codex with early testing notes."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "disc-dogs",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "2ed626103a69b155bfd5d8f21746fe92c4945ff6b466037e15c7a986eec85113",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "witch-of-arcadia",
+    "title": "The Witch of Arcadia — Where the Bitter Fades",
+    "description": "A fictional narrative pixel-art exploration game. The author gallery screenshot shows characters and golden arcades around a plaza with an interaction hint and objective.",
+    "engine": "Godot 4.7.2",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author itch.io disclosure credits Claude Code and Codex for programming, AI as a starting point for some assets later manually refined, and human writing, design and final direction.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/welyricst/witch-of-arcadia/blob/5102168518b968a5ca3a18025c1972d201ef231c/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download The Witch of Arcadia — Where the Bitter Fades",
+      "url": "https://welyricst.itch.io/the-witch-of-arcadia",
+      "kind": "download",
+      "note": "Author itch.io page lists Windows upload 20925463, The Witch of Arcadia.zip (108 MB); author states archive contains arcadia.exe and pck. Download is available from this author page; metadata only, package not retrieved, installed or executed. Creator gallery is genuine gameplay, capture input unknown, screenshot-to-release parity not established."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/welyricst/witch-of-arcadia",
+      "scope": "unverified-project",
+      "note": "Author [MIT license](https://github.com/welyricst/witch-of-arcadia/blob/5102168518b968a5ca3a18025c1972d201ef231c/LICENSE) covers own source and original art; third-party assets retain separate credits/licenses. No audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/welyricst/witch-of-arcadia/blob/5102168518b968a5ca3a18025c1972d201ef231c/README.md",
+      "note": "Author itch.io disclosure credits Claude Code and Codex for programming, AI as a starting point for some assets later manually refined, and human writing, design and final direction."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "witch-of-arcadia",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "2ed626103a69b155bfd5d8f21746fe92c4945ff6b466037e15c7a986eec85113",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "shift-happens",
+    "title": "SHIFT HAPPENS",
+    "description": "A fictional 2.5D cartoon office dialogue game. The actual author screenshot shows office avatars, desks, Monday 09:30, fictional KPI 1/6, dialogue and stylized feedback.",
+    "engine": "Unreal Engine 5.9 / C++",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author itch.io disclosure credits human C++ Core/Data architecture, Google Gemini-assisted UI widgets and 3D office scene and AI-assisted visual assets; specific model/client unknown.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://areset0115.itch.io/shift-happens",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download SHIFT HAPPENS",
+      "url": "https://areset0115.itch.io/shift-happens",
+      "kind": "download",
+      "note": "Author itch.io page lists official Windows upload 20930310, Shift-happens.zip (224 MB), and identifies Windows64 shift.exe. Metadata only; download available from author page, no package retrieval, installation or execution. Creator gallery frame includes normal title bar (not a title screen); exact capture input and release parity unknown."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/AreSet01/SHIFT_Workplace",
+      "scope": "unverified-project",
+      "note": "Whole-project license not established. Creator describes AI-assisted office models, portraits and effects. No reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://areset0115.itch.io/shift-happens",
+      "note": "Author itch.io disclosure credits human C++ Core/Data architecture, Google Gemini-assisted UI widgets and 3D office scene and AI-assisted visual assets; specific model/client unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "shift-happens",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "2ed626103a69b155bfd5d8f21746fe92c4945ff6b466037e15c7a986eec85113",
       "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
       "homepage": null
     }
