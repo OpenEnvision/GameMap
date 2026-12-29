@@ -20707,5 +20707,380 @@
   "resource:rpg-reactor": {
     "summary": "0a5b222539f7219ac32f6002fd16acb4a783285eb62b6fe1d765bce2f76427b2",
     "detail": "8f0caaf9ce7103346a01f6beac096943636f43b838f5502d7c740ce60f1ca376"
+  },
+  "example:bfg-2026": {
+    "description": "0253fa9cb4258b96842e78d92faba8c852430c8155357d6b462187ce85a62767",
+    "aiUse": "194b6dbe5f3921a4ba98298da33229351394a9a451e13c2a3eef1ea0e78b7edf",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:toy-car-cleanup": {
+    "description": "f62e4843227899589d8aa45f2d9cadec868e1e30733711dde9a6c85a81db3547",
+    "aiUse": "eadedbf8088e63de121be7212069cf7a883c9a70a0afd03e367c92df482db9c6",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:powder-rush": {
+    "description": "2cde06738941d717a402f0317557ad88534e159135f98fea9a3bfbbaf88db4c1",
+    "aiUse": "449e3dcd1041606839fe65c8df126130bbf076c20c71c6ac8c6b95c861c529e3",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:pass-the-crash": {
+    "description": "6e1fa8273b52d2a5a360e06880eb6c787aee7c9f7ae9d31ee4fbe57801c5ef12",
+    "aiUse": "85fe5487886aa338deeb84898da85071b5d9018403f5d05ee6020a01321b57e8",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:santas-small-problem": {
+    "description": "b103c0188a4c22bb2e32efb889f0d09a381eed237d8abaae5705f847b715201f",
+    "aiUse": "4cc250809d0d2d7837e3405b6859e0492f0794cf74ce42149aee15abd4ad05eb",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:reservoir-hill-chatgpt": {
+    "description": "7eaf4c4b45de3a5db89acc9250f41c72e3e1957baaaf3d7d773a9f08b7d26dbf",
+    "aiUse": "dc04f50fa612d938bd1c675221abc2fc71169198d8376997f86a86f63ab10158",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:roboto-gal": {
+    "description": "3105e1cf86dbf05c5b0a93bbe01525a50f116af6e68c2daf3244d36de5ace064",
+    "aiUse": "2e8353f18618a0e62d7fff94dc01afd4ed0606e748933442a7a6b01c7eb1817c",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:everlittle": {
+    "description": "e5a2e211d6f4f2e877a470ac2d657ae635dc32a5bacc015d0b918212cdc628cd",
+    "aiUse": "e89940a61319da363ddca9a21d07b25b21310a02eb3a1ce2e34027b92bf924b2",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:pacifica-afterlight": {
+    "description": "fec7613036fc346ded9702fb2fed1f842179e2dcbe275391591f54c68f96cf2e",
+    "aiUse": "9964c334fadd9e988ac361175d109dff1a2025d21a049466b34c50bcbb2c1661",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:arctic-record": {
+    "description": "b4999fc4592e833071a517782ee9d484fa24f4d71bf8df83528faa174f54c772",
+    "aiUse": "f70a526c8b77a11b6b7ac9dc2775c3d66eae6ce16364cbbc6d91d45590833da4",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:moonpull": {
+    "description": "b4451c7cdf94605c69916dc592dfe8c86597e41f5503a5cd3ceaa64265de1b94",
+    "aiUse": "cbc9dbc2667afed33142ba842782021d1193f18f84f725ea120b7e800d9401c0",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:lampfall": {
+    "description": "c25ca7b461e13b2b69019bc5057302667b27c6df7de09a61af2e114d59521f41",
+    "aiUse": "299920bebc4a435002428a66fe851ebf0d6868e2ec999da2f1b51db1fa34b906",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:pop-up-putt": {
+    "description": "08e777bd0e48ef581e21416e7d0408cd6d595cb858a2792c65a8e5904df3c06f",
+    "aiUse": "e8d1460beb595b946e7e939a9e65a152eda3acceb0cc9a09c30949da1db4d6df",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:the-unfinished-paradise": {
+    "description": "e16ae450de5d7f540598265f9e51dd05b3ad7aa94f73a333d85b23d9011aeebb",
+    "aiUse": "f6b34dc1a4600aa56eba00e32e4da6bc1e55568a8dbed99662bf062dbd7913a3",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:ribbon-riot": {
+    "description": "c64eadb8195762cb9174ee2d184c545e04b706dfd5f51bfd8756089e1a06c609",
+    "aiUse": "eaee42c666bd4a0ecfd83789a09e7d85af89523d4c3a21308bad296ecfc663b2",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:carve-up": {
+    "description": "cf81a4364781fad4223151ac2a59aba6f3220d4a468ffba258b20164075028c2",
+    "aiUse": "1461af2935706663298299c7dd4c02e7c4ba06c20fa8538c5f0d34235a37f7d8",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:shadowmint": {
+    "description": "76f8011224d450a9333a97df236313ec477f575d181c5930f27314cd738c4120",
+    "aiUse": "a84691a2d7280a756419794c7d8eeb24ef9861fa1e5c2894c6041e0da66b47e1",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:playing-pretend": {
+    "description": "ae19a1bf9d0248d9a4b0bc112708ca975ab94938ed3affe68cbb7ba69a151e51",
+    "aiUse": "9877cdeb73a9b58a9ac07757e7d0516c80826887e0b8bcb05ae0f1e2d1013fcd",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:one-take-harmonika": {
+    "description": "d9b33d382fedf24e7665993b445036ef5e556f74da464339af4fba4cccb29eb0",
+    "aiUse": "4850d6e168e999972d86e795a21ba9e857625373c46be3398d669f62ce3487d2",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:fadeprint": {
+    "description": "30dad08e1bfa1c1b8598758aed328cb2a1dbd574e9952fa89d186ad41dfddc50",
+    "aiUse": "15fc4d81acc5bb9b4dc3805276e584d4864e408cdd096ae53f7b9bc29ce34b4d",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:hearty-vs-jack-escape-the-island": {
+    "description": "f664e7e6c07b7d0937cdc8456298affb2f451edd266de9f7b141ca9634cedb94",
+    "aiUse": "b1332187cdc58a6f7de14b4609be93fb8b80a74d730521ff4d84e61839a7e8c3",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:suitopia-board-adventure": {
+    "description": "0468b32f1362933308ce1d0baa9584f3b7e55ac5a4d646a07596363ed94cfb9a",
+    "aiUse": "82fcae27ae901c5ba4f93c268d6a5fab0f0e78d07ca3fd88c4584eb3517dad0b",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:cinderfall-the-lost-kingdoms": {
+    "description": "eee958ac447c17d451443fedd1a66088c45dd5c51462e43baff4f73961397029",
+    "aiUse": "22aded9c09ba3ba7add59254d9a45ade5bcdda0de418edf94f5e3de3aa0776a8",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:joy-to-the-limi-mall": {
+    "description": "fd90470cda397b644bf601d05ea705d6d98f8c601e46cb99a6f13ee5849d1f6b",
+    "aiUse": "fdf1754d1f9a4b4b71e70529e20aed81f81c4a28446c5cca58f8848c65a69673",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:magnificent-marble-maker": {
+    "description": "0780f524684f4fe63e4868ebb9ddc8c607018e0014b952aaf789e4aad4667d8b",
+    "aiUse": "ba0c0c4b013fd03791889db366aec9f62229ccc75da44a5eba98031f58ab9a71",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:handhell": {
+    "description": "ec793f486622ee49e9232564a149bfa4f88eb9cfc5f00caf9ff7298574f4852a",
+    "aiUse": "1d601d9d03492297a59ec2c6305aee3a162ec186eb5667ff4551984f724fd1bf",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:hit-your-mark": {
+    "description": "e66c42c383d885b75942496743fb94a75ea744200ab9b5af8fa7ad6c6bf9b7d4",
+    "aiUse": "643c145feb2a1ce81614eb8c9b50e369c8b0572f26eceb13173d717256370dcd",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:between-takes": {
+    "description": "ed099ae98d2dee3d1a58453022ea596e4562679a3605f129360e0f2fc528563c",
+    "aiUse": "1b7e52ec1336ff6dc2d3cefa5fbb20237c6829df5ecf7831acb887f6278a8578",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:overwritten": {
+    "description": "cdfc0ed19ab637f772bf833b4f70157cc68ff74a3dcd206989b4a0121c68ea92",
+    "aiUse": "efba153508ed944e567dec774935cd7b2c87565e2e6461c248dc40b0a113c35e",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:dreamshifter": {
+    "description": "3f2076bbb8e3fb16d7153ed2fcc5e19be30e4e9473c2644937981f73f1b0125b",
+    "aiUse": "108819ee7d15ea2337c65f65e1f58f52f60117ed339fbb2466537f92e6067f01",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:fall-seven-rise-eight": {
+    "description": "fdef94cf7b078f7c8c0341340a287c8729b27dfdb7fa02eb285c11a7e64fd5da",
+    "aiUse": "b702c1e673ace23cf9e6ee6b5b2fb2b5e1052ea9617bef497f4c3252fa0f87d0",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:recut": {
+    "description": "2635dcbbd4152bf1c4e515871a7e314ef985e6196cc25b7b9770f7b55259c949",
+    "aiUse": "86380251996ec35db4964488e201a8b243677db5adcd3cd9bad3b5a0a0526b2d",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:fermata": {
+    "description": "54d0479ade38cc8482c6ab390c57665cc5ce144958f8758354f3fc9dc0df1ee0",
+    "aiUse": "7946047b2c0e735b688b4b0e3fa1c1738acfd56a32d3262120f640b25a386cfb",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:stepany-demo": {
+    "description": "8c25006627421c1095f4d7b3bc1956670bb0acb741313cab68c19faff9cba434",
+    "aiUse": "7a5129dcb006845f48b59c79ca44a44947307021ae760b99cbedc70fdccf4cd9",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:out-like-a-knight": {
+    "description": "06968ab29865a28655ef19e5de36e6db1e646bccd9aa13ff84be3eb8faa6bfca",
+    "aiUse": "0a7a6c510e7080e653a7128c760f73c41afaa75154112f66e14a8a3b49819fef",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:oathnumber": {
+    "description": "46564d99e0e19964efc1cd6b3ccaece86d9d0d15885132401628582fd02138e8",
+    "aiUse": "3a7fe1c187edef19d44db4e95021148a5d1ca2a5790ab468fe7b569a822fecd3",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:ink-mage": {
+    "description": "77b4dc67559b5965639d880b42c14f99205059955fa06a29e3d5120ca598d1f8",
+    "aiUse": "056ac2e61ee2e46d96142a0c66c093225a3c2faf36ab6f4efaf69930def00299",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:redline-17": {
+    "description": "7618b6bb6c64958cc927a2a4df28f02b4c7c44bf6298a72173004dc754656ff1",
+    "aiUse": "e2621bccaac19727db5400c6a629790aeea1b623b170020314803c046a9ad6c6",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:brewed-with-code": {
+    "description": "79524d20b73da52331d247c4b49e129a1e0190336aa4a4da16d658d1da8e7b79",
+    "aiUse": "bc93802b6cba5c1027acb3579b8767debef881b66b92ce5c3c53bb4aa2f95f40",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:gaming-room-tidy-up": {
+    "description": "42c8aae732479ad82230190cdea2dd1ef1670f0db11a7777f2c21928b2126e2f",
+    "aiUse": "407c7e5050773feeace41504201e2b5e5399b9d386574ff1bb3caa075e800311",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:grandma-before-christmas": {
+    "description": "7cbc7e50a76190fe698496d61b414a0a0dedf4dbbfffccd00faf724cb172eead",
+    "aiUse": "339e8bd31bbbb1fe88b0f6909c537fa03990990639c6a9e523ecb94095c8fe7e",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:lintang": {
+    "description": "afd0ea371d96509cdec124f4cac58184f9d3ed29f05330c68bc60edd751331c1",
+    "aiUse": "3c92a44bcffe7a5d70247960360f7224771cc183d4a08ed94eac307052d854fa",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:stadium-vendor-simulator": {
+    "description": "41b3f4c636a1fa09133b42f7e9df7f605bcdf7e7fcc297db7de61724a076e856",
+    "aiUse": "7501b21dec01c62aa4a76179007907c46dc6901feb1cd0c74bb52610d757d059",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:hold-my-hand": {
+    "description": "ade423a42a249a0ca32857378f82ac01209fb3fc4f1bda7f9b142dda83bfd702",
+    "aiUse": "aaa9a02732d4160573782f478a1c06235cb42111e0e074c512f6336bca031ad3",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:loop-void": {
+    "description": "ca681306532790e390d74dda487711aae2fdbeaa9aa728adba517537019fcdec",
+    "aiUse": "c9d0a3c52fbcb248cb1bb4d8ba7313ceb1ef1ae25acefb0917cafdd58a4ff64e",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:makescene": {
+    "description": "e5c18bfb1ee870188cd732e0a8c092dbae43bdecd86b3a2e04fb4783da319e5a",
+    "aiUse": "08d9b5f9189d66bcb63084d8bdd97ebc0c90a0f6e550a45b03e621912a5bc5ee",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:paradox-atlas": {
+    "description": "9a74fa172ed6cfe3bac33f0d84b03a3877d0a5e2a4c9760f2c1f9a540756c7f0",
+    "aiUse": "599bf866b391a34de727eea173ff08466953882e0cebb0a43fb3a0e04e1effc1",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:something-aboard": {
+    "description": "c6b730e8b904c298af6ed62665f1acdea2a127554119503d97d8c912e43701b4",
+    "aiUse": "105e18fa9d348abac6a14c8bc87dd5845629276a4fe6d80275ba93fcc49b7324",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:codelab": {
+    "description": "da75665b04d04076746bc046f43ec0a110dd287a30737cc02c42fc6a272d09cc",
+    "aiUse": "1d837bf134d7c5cb25745fd8e1c40036cb8c7736209678cca4041f68d8d20524",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:roll-the-lights": {
+    "description": "98e783bdc9c5dce92d960e003fafceed1a3c2ba25f2cfcf83eaf7350f01dc4fb",
+    "aiUse": "5763e75bdf9984f98ffa27b2f9b4f1ed084c099d49270e8b77d56adc90ed5f06",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:heliophobe-nebitula": {
+    "description": "42432e7afc499e39abe5fa76786a06f82446e8a0a8e0f39ec98328cc6858a93f",
+    "aiUse": "806126314402ca208446fcc156f32f59ad76415a3bd9c09c741e871c076d7ca6",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:yoru-no-keidai": {
+    "description": "ae25c8f1c4c1c68a06454ed747669ea511894b1d702cfb20214d15d75abc25a4",
+    "aiUse": "17aabda068ddb066d88dec2d106fc7f0dbfdd4e1d2b9faae45f7019589550647",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:seedlight-minirepublic": {
+    "description": "bc7eb8fea09af0b0cd65b6219bcd237fd09ef24ada66d1bb33c60de2f51674ef",
+    "aiUse": "8713052b89864fa71af7f3410e61b2454fa9beff6db503420e60ccb6b1289fd0",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:shape-tag": {
+    "description": "756072dfdf8195fef659db43080377c255658201447e024f277327d298f7e349",
+    "aiUse": "b59be91339799dbd97bb0156293a872e5229e229ea77394ab6da4ecfe4e863ce",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:north-pole-open": {
+    "description": "b0cf780eecd43cd2d485bfd772dfc4679593c934ed1cf7d55186fa676f337182",
+    "aiUse": "fda51626901fbd3367705e6ac016230111e4e374812b559676dbec84ddbacf74",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:tape-off": {
+    "description": "8058f4554c1805df8cdf5970cf54e2556255777468f053b3f0e7216e2352c0a1",
+    "aiUse": "f075233683d2f425c423c5fe56f3281c67a1e6fb8291efe28dedbc0253de168a",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:hexmoor-heroes": {
+    "description": "77fb6de51284e192d6c5a44b591fef7871fb28bb2038e8f267927f5c2282d49a",
+    "aiUse": "8d3cf66e9603bf9eeb7a9870abf7c2a7bd8916e9d70a51591bfea0fe76e14328",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:gardo": {
+    "description": "7c436b7a09a8061da0781461612ae8dd0f4dc853614f04b44eb325056e8defd3",
+    "aiUse": "931d3828737794b58cdf970b1d94f28543ab94289ae5596661bc05549a7cb976",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:little-visitor": {
+    "description": "12a196a2d3e5985e2b024b086263fef6204b21ea6b47ec0bff6c9eed814a0b14",
+    "aiUse": "edf881e2b630d9ddf2c52b8c7a6a472112cb857f0aef8bedf033ce4ecda8c9e6",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:stay-here": {
+    "description": "a664733847d852b91c38fa38309da3c7274f84d205b65dc440df015193eaaf0f",
+    "aiUse": "95dc09f9cb8db5dd6677c68f78bb24ab25bfd66ca6118410ea4cde0d27c85502",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:shovel-all-the-way": {
+    "description": "c037121a7417c9baa985e94011832de36d1ca894de428f70aaf56a76cdfdd001",
+    "aiUse": "e2a168378166e0005a3bb49e9c258ac6dd1a0860d8f99c9ba31849a2912ac78d",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:ill-walk-it-tomorrow": {
+    "description": "23ec10c09a06000ecc2373f148792790503aed8337d9a6c5bd1f87944de757fe",
+    "aiUse": "c92213e02bacdbef6e5479dbb47e107f4c97c1b2d1ba8107e15aac3ded3e9db9",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:knees-are-optional": {
+    "description": "b80060a5d27531aa52946ed2edb8d80ee57afb406412b87ac67c447f9f735f82",
+    "aiUse": "840979c51cf9da169c10a1b48a6d281ad360b53a2be306dcc19b6e5e18112814",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:frozen-fairways": {
+    "description": "f07ce56583fdefc230beb37e41521e9e22c4c314958add54869c34887752a622",
+    "aiUse": "e77926d528297a4418aa3f981c3a6b528dac7529a3e9159d7e2bed75f94970b4",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:sew-the-moon": {
+    "description": "ecc4e1fccbc411e0351f467427897f53e228cbe0d12c15d99b2df58bec9d4c7e",
+    "aiUse": "a400fb996c2aba70b6b042eaa1c602a104d9ef9c9d123014787fb8f965210fd2",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:room-rules": {
+    "description": "83e345ccf133d17a4bac12af9dd45e52a0a31c60a1bf3d3eba8738af96d5c87a",
+    "aiUse": "68a9f402a699e533939f24057206b2a14fe49bc364dd58df16fbb96fff71daa5",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:lanternkin-the-hush-of-merrowdell": {
+    "description": "b0bb7f0815a04e3a1843c98ec2532f8fd56786c22a6688bbc451b5ffc910a70b",
+    "aiUse": "d891f1693ded7c3f60f6ee0fa23a9c4351968858a229dbf5b0ec1bc65c9f8be3",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:the-last-torch": {
+    "description": "8fd15b71d7e9bfaaf3647088f2d09a170fadbd793cf4d0e346a09858ad8c7701",
+    "aiUse": "5b054420b316a3d9729d2b310616151707a52b667d38c4e7567f98327d974d1b",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:shaped-in-ice": {
+    "description": "be84527e326453283987ca48b9558ee186f076b5cfb42aa2add0ff67ea25fd9d",
+    "aiUse": "512952ecbf5aeba1bfd1d44496d1657682c0be173d68c7a787a66ee843973bfe",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:zangeki-tofu-3d": {
+    "description": "9063e4127e0868c05f1ad216f66c81ba70ceda9ed300110bd784ce50da97aa09",
+    "aiUse": "778b767df1e9cc2dea4174ec77639b7c98eb459c417c4a55bfb286b89500a518",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:a-clockwork-tail": {
+    "description": "b47ac05dcbb9c597b51a12b41d22b0e54596453b5d4ed3162388ac9dfb9a594c",
+    "aiUse": "44645f3b800545beb8d24b43f3a5c66c6377f78d688364b2a9aa858085a18a37",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:rooklight-express": {
+    "description": "ea92448ee9405c8c854121081c6f64c51fb7a0e66a0aa0bdb16b9e8b550530e0",
+    "aiUse": "f35c3213db13cfce3804fae5d3288308d65302f0639f330b7c8617f530702f6c",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:signal-lost-krapet": {
+    "description": "ea45f548aeb6d7afd2b57ec9b5bc14715e695a8bff0349b21017eb2dccf371f4",
+    "aiUse": "63a83b9d50d1c1dff9ea9fa84b823cdcfa3c769389aeebaf8befc82431966d02",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:ashwood-dragonleaf": {
+    "description": "2caa35b7132d5021770108d42355a70de5c69a9f37387f21be010af364d93ade",
+    "aiUse": "48218a72ca13d9b0f2291846b15a60f6ec40314f87caec950a51cdf263eb2053",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:lantern-blocks": {
+    "description": "49fa06db0e59f810fcd323a8cd99810b8a7f18d3bdc55f0ef2312aec64341120",
+    "aiUse": "a2d4b5a3fc3afcbf96810e6fa883c4f7a78e861e3a9ae70e696602f63bab63d6",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
   }
 }
