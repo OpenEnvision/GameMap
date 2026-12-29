@@ -20019,5 +20019,50 @@
     "description": "0f251be2b1f832042757e3a25121c22a294d8ce4377727834840e7066588881c",
     "aiUse": "761c30517358b164f2e2d6d6c80cb8c43c8590d34186f5c251233265aa6eb6be",
     "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "paper:paper-arxiv-2612-11499": {
+    "description": "66e793a3f14e3a3d810993cb3a54cc80314f086361a6275e6fae1084167c2716",
+    "classification": "4aba5f56924bfa0d9faa0b1a1a698c45ede23896cd2de1291d2be9ef6641b0b3",
+    "topics": "7366454db94791ce5c387b371eb13e61aad61b9ba27e9656c292296b60b3c150"
+  },
+  "paper:paper-arxiv-2611-38609": {
+    "description": "7adeabef2034754ce5c8d6a7e20100cebc9f600cd0db159195fc774f17f6c483",
+    "classification": "4bcbecfc14a28c3b6ee176f732977edfc434aa6bd2de6ffd8dfc22dacf92d40d",
+    "topics": "acbf36e2ff3f992682053aea874390ac01bfa86f852231fe13a8a6a290470f5f"
+  },
+  "paper:paper-arxiv-2612-17181": {
+    "description": "73b2ccd751da1b0102a0a0ae8a30dece9f11c0eaf8d9dd5196f8d6bfa30338e4",
+    "classification": "c5b90f7c7bc0d5156bfd58cbf6becc98ccab68d5440759c4e547292437200095",
+    "topics": "62831cc6f1b9353882d04cfe73a3da51d73b41d6e60f7e57c45ed42061c890a5"
+  },
+  "paper:paper-arxiv-2611-36351": {
+    "description": "0b82ebe8f012105169a78cf7d00b6508bae64f9543997cd87f5200959564cacb",
+    "classification": "705d6aaf2f340a4b8adf6c9db85fecfb44d33fc23ac8965427d578d9ff55d952",
+    "topics": "d93bdc26c9ea69af434362d428bb9f2efbcb6eb014e477952471ed2ff9896184"
+  },
+  "paper:paper-arxiv-2612-22981": {
+    "description": "714e01f126f4269c95349022b41146400adee2ebc43efe41d548393a719bb9a0",
+    "classification": "f95e0048693a83c6d8a6edab65041a77c53da062937b92125c3590d2742c78bb",
+    "topics": "d6af0a4b782416b697d6276d32d98edb062a46e70e267ab83fb67672056e9d39"
+  },
+  "resource:blender-asset-mcp": {
+    "summary": "9de2ba158c2989076b67e855e3521f3cbdfcc2bb4912ef55f0bd012a43df17f6",
+    "detail": "bef1b3b0a1a16fcbf9202c17da780e66a250eecdc202074c5c11424bf6eceb4f"
+  },
+  "resource:blender-lowpoly-assets": {
+    "summary": "04cae186a2a1968bb3b73662bdc7a14e6bf8f7f790064f901f7eb24c90baa842",
+    "detail": "c81442e2b0e9bb5901bdd104bec4ded34e0d974a0798a2d8bf9e6865bda35199"
+  },
+  "resource:glitchless": {
+    "summary": "58eee2bc70e980f54099f87bd59281e7513c3e6ad09fa74ce8839fca2eb10c12",
+    "detail": "51bc7eeabbd2bb00a2a0fd1f0894c264e60285e47b6a766464eca54386dc39fd"
+  },
+  "resource:charpipe-ai-3d-character-pipeline": {
+    "summary": "60647ec068a11c54c384acc74362bd5204d564926a6b4b485eb5235009b6f9d7",
+    "detail": "b229f4ad92c324b56dcee57d1b1f487c8a668980c6ecf75dcbfe8e54883c8c18"
+  },
+  "resource:nb3-cloth-physics": {
+    "summary": "09372ad71f856c4c5aa9fc85596954783e4128528a1de3530b50ebbae0ad41c0",
+    "detail": "77c8287929efe62fd5b52568c4f7e9447f219c46ab089706cf4ac1ed22cf1989"
   }
 }

@@ -235,5 +235,45 @@
     ],
     "year": 2026,
     "verified": "2026-12-29"
+  },
+  {
+    "id": "glitchless",
+    "name": "Glitchless",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Game telemetry SDK and development-agent playtest observations.",
+    "detail": "MIT source includes SDKs and MCP integration; published dashboard samples are simulated. Anonymous mode still sends device class, session ID, events, errors and custom properties; install/full modes may add stable IDs, renderer and positions. Optional bug reports can contain private material; hosted services and forwarding have separate terms and consent requirements. No telemetry, service account or runtime was used.",
+    "url": "https://github.com/glitchless-gg/glitchless",
+    "links": [
+      {
+        "label": "Pinned source revision",
+        "url": "https://github.com/glitchless-gg/glitchless/tree/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1"
+      },
+      {
+        "label": "MIT code license",
+        "url": "https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/LICENSE"
+      },
+      {
+        "label": "Privacy source",
+        "url": "https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/packages/sdk/PRIVACY.md"
+      }
+    ],
+    "tags": [
+      "MCP",
+      "Telemetry",
+      "Playtesting"
+    ],
+    "stages": [
+      "test",
+      "runtime",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
   }
 ]

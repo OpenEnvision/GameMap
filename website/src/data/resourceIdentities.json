@@ -8337,5 +8337,50 @@
     "logoSourceUrl": null,
     "notes": "Maintainer attribution follows the author code repository. Model and data terms remain separate; no project logo or showcase image is adopted.",
     "sha256": null
+  },
+  "blender-asset-mcp": {
+    "organization": "Yiğit Özdamar",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/yi00it/blender-asset-mcp/blob/0fb15af9243c529c8d67e3f88fee67772af78a8d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the copyright holder in the pinned original-code MIT license; no unverified project mark or sample assets adopted.",
+    "sha256": null
+  },
+  "blender-lowpoly-assets": {
+    "organization": "blender-lowpoly-assets contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the copyright holder in the pinned original-code MIT license; no unverified project mark or sample assets adopted.",
+    "sha256": null
+  },
+  "glitchless": {
+    "organization": "The Glitchless authors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the copyright holder in the pinned original-code MIT license; no unverified project mark or sample assets adopted.",
+    "sha256": null
+  },
+  "charpipe-ai-3d-character-pipeline": {
+    "organization": "ai-3d-character-pipeline contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/bakboem/ai-3d-character-pipeline/blob/31d424bb0bc494753d91d849c9e3ebe79ef2d50b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the copyright holder in the pinned original-code MIT license; no unverified project mark or sample assets adopted.",
+    "sha256": null
+  },
+  "nb3-cloth-physics": {
+    "organization": "senk-io",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/bakboem/nb3-cloth-physics/blob/1f180d58fd48798047f96094b0d8f1277be93fb8/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the copyright holder in the pinned original-code MIT license; no unverified project mark or sample assets adopted.",
+    "sha256": null
   }
 }
