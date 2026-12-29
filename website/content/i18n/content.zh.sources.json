@@ -19347,5 +19347,31 @@
     "description": "78e5d31499fbfbdbda45b3d35844511682b489e99054ccdb844b2f119a5b7ee0",
     "aiUse": "358e830fea0fd209c5a8ecfe1b1a0934c54f0ea4e076674e4e8177c046ae8890",
     "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:vantage-brew-your-own": {
+    "description": "05041550b6e6b6aed337601571726a4e75dbc547dedd428d786725ff79f50e21",
+    "aiUse": "e63234ecae4335dd1963440234ca47de4a81ea82fc263432fe202d393f5b0a97",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:mahalle-ligi": {
+    "description": "7c0b739c0b8574432f38e09e885d102feb4cd2bdf2bcdb79c0f5c0ae0f19a3a0",
+    "aiUse": "d901a0c882f54840002081c1ec4be1363e817b482821e3b8d71ad887781a6d52",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:mizzle": {
+    "description": "8cc65262c114d4450384f2bbf271da95abf0e21618799505a12f0d360af7d7dd",
+    "aiUse": "88630b7463e76ebc19dcac28ac6de6a7c198f92b19517d6677ce6d3ed7eacdb5",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:mind-the-jam": {
+    "description": "96cd001eb9504172c7dc6b0138eab2440375ee318a34bc73e3eb8b6b5d9a6480",
+    "aiUse": "13fecf5b04544f58f09135f4ce52014d46fa3295dc5dd114230a5f3867600eef",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:lightning-only-strikes-me": {
+    "title": "0872c64e8f93f1d3f6e096c4cb722a4068eddedebeec5a4565e26f4808d98236",
+    "description": "3a27c691f385e8cf2fb6c7fde42ebf82bb66a99396eee4478e0920c03ca86788",
+    "aiUse": "24771d34a790d40f9630b050f40d34bf1d104c63ecef88668b7d4105715dfbd8",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
   }
 }

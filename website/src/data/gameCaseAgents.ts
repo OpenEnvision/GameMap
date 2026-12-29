@@ -1360,4 +1360,10 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "elan": ["codex","claude-code"],
   "chhath-arghya": ["other"],
   "crystal-defense": ["claude-model"],
+
+  "vantage-brew-your-own": ["claude-model"],
+  "mahalle-ligi": ["other","claude-model","gemini-model"],
+  "mizzle": ["claude-code","fable"],
+  "mind-the-jam": ["fable"],
+  "lightning-only-strikes-me": ["claude-model"],
 };
