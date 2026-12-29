@@ -34854,4 +34854,232 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "vantage-brew-your-own",
+    "title": "Vantage",
+    "description": "A fictional 3D orbit puzzle with a floating hex-tile island under a starry sky. The creator gameplay image shows a lighthouse-like Keeper, glowing Relays, Wisp marker and active Energy 10, elapsed 0:04 HUD. This orbit puzzle is distinct from the unrelated suncal/VANTAGE alignment puzzle.",
+    "engine": "3D browser game",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author gameplay commits 7cbc6ef928f88311c01240a67fd42a2b9e1b30a4 and f6686be706bcd0a69c39c4281c6de2f87a098f2d credit Claude Opus 5.5/5.6 for relay rendering and progression. No client specified.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/brew-your-own/vantage-the-game/blob/463155b8c695b64087d75726e52ce1769a667a28/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Vantage",
+      "url": "https://github.com/brew-your-own/vantage-the-game",
+      "kind": "source",
+      "note": "Author screenshot commit describes level266; historic documentation and source show normal level-code selection and camera orbit. Debug run/level methods exist, but no specific screenshot association found. Exact selected inputs unknown; no independent runtime."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/brew-your-own/vantage-the-game",
+      "scope": "unverified-project",
+      "note": "Project license unknown; no project license or rights file found. Original puzzle artwork inspired by The Sentinel, no affiliation claimed. Separate voice asset credits and noncommercial terms are not visual screenshot licenses; no audio accessed or general reuse implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/brew-your-own/vantage-the-game/blob/463155b8c695b64087d75726e52ce1769a667a28/README.md",
+      "note": "Pinned author gameplay commits 7cbc6ef928f88311c01240a67fd42a2b9e1b30a4 and f6686be706bcd0a69c39c4281c6de2f87a098f2d credit Claude Opus 5.5/5.6 for relay rendering and progression. No client specified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "vantage-brew-your-own",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "37ca57c9d8b81f0a9cc00649d99e31fd57128d6ae5a33f90b89a56ab27254605",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "mahalle-ligi",
+    "title": "Mahalle Ligi",
+    "description": "A fictional 3D street-football game with programmable virtual teams. The author image shows a normal in-game goal celebration replay in a sunset street, score 1–0 and time 2:21. The team panel is shown only as UI, no sample code execution or comparative performance claim.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned README attributes team behaviors to GPT-6.3 Astra, Claude Opus 5.6, Gemini Neon and Grok Expert mode. The author reported a character-limit discrepancy; the reported scores are not a fair model benchmark.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Bortechin/mahalle-ligi/blob/09be57254d44b636d5a3887340db10b2d0c7766c/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Mahalle Ligi",
+      "url": "https://github.com/Bortechin/mahalle-ligi",
+      "kind": "source",
+      "note": "Author README identifies selected goal celebration inside the game UI. Source describes normal replay and camera controls; exact selected capture input undocumented, no specific fixture association. Author Pages not independently verified; no code submission, runtime or audio."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Bortechin/mahalle-ligi",
+      "scope": "unverified-project",
+      "note": "MIT project source; Three.js MIT and Baloo 2/Nunito/JetBrains Mono OFL separate. Visual asset-specific origins not separately established; no general art grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Bortechin/mahalle-ligi/blob/09be57254d44b636d5a3887340db10b2d0c7766c/README.md",
+      "note": "Pinned README attributes team behaviors to GPT-6.3 Astra, Claude Opus 5.6, Gemini Neon and Grok Expert mode. The author reported a character-limit discrepancy; the reported scores are not a fair model benchmark."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "mahalle-ligi",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "37ca57c9d8b81f0a9cc00649d99e31fd57128d6ae5a33f90b89a56ab27254605",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "mizzle",
+    "title": "Mizzle",
+    "description": "A charming 3D miniature planet game featuring a cartoon cloud raining over flowers and blue water under a rainbow. The author screenshot shows seven filled hearts and the active gauge at 76.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The pinned README explicitly states Claude Fable 5.2 in Claude Code wrote the game from one prompt; author-described workflow, not independently replicated.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/HelgeSverre/mizzle/blob/06eab3966bbe762321d6cd8ccb9ea84b5e6048c7/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Mizzle",
+      "url": "https://github.com/HelgeSverre/mizzle",
+      "kind": "source",
+      "note": "Author screenshot commit labels gameplay screenshot. Debug helpers are exposed in game code, but no selected screenshot-specific debug or state injection link identified; exact input unknown. No independent game run or audio."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/HelgeSverre/mizzle",
+      "scope": "unverified-project",
+      "note": "MIT repository copyright 2026 Helge Sverre. Procedural author visuals, separate Three.js MIT dependency; no independently established blanket screenshot reuse grant. Original creator frame attributed and no audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/HelgeSverre/mizzle/blob/06eab3966bbe762321d6cd8ccb9ea84b5e6048c7/README.md",
+      "note": "The pinned README explicitly states Claude Fable 5.2 in Claude Code wrote the game from one prompt; author-described workflow, not independently replicated."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "mizzle",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "37ca57c9d8b81f0a9cc00649d99e31fd57128d6ae5a33f90b89a56ab27254605",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "mind-the-jam",
+    "title": "Mind the Jam",
+    "description": "A 2.5D sprite-stacked parking puzzle showing a snow-covered lot, color-coded vehicles and queued passengers. The genuine author frame shows Level 23 Black Ice and 138 passengers remaining.",
+    "engine": "HTML5 Canvas / sprite stacking",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author itch lists AI-assisted code and graphics. Initial game implementation commit b5bae528ed150c1dd4d867fdd51dfc78a324bf82 credits Claude Fable 5.2 for rules, generator and sprite-stacked renderer; client unspecified.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/jolyonbrown/bus-jam/blob/eb8399b82b2a0f63a3f7004c87f3f3c8e71455cd/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Mind the Jam",
+      "url": "https://github.com/jolyonbrown/bus-jam",
+      "kind": "source",
+      "note": "Pinned itch README distinguishes gallery screenshots from cover. Separate e2e test harness output names differ from selected original author JPEG; game APIs exist, but exact capture input undocumented. No directly associated state injection evidence or independent runtime."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/jolyonbrown/bus-jam",
+      "scope": "unverified-project",
+      "note": "Project license unknown; no project license or rights notice found. Fredoka font SIL OFL1.1 (The Fredoka Project Authors 2016) separate; creator image credited, no wider reuse assumed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/jolyonbrown/bus-jam/blob/eb8399b82b2a0f63a3f7004c87f3f3c8e71455cd/README.md",
+      "note": "Author itch lists AI-assisted code and graphics. Initial game implementation commit b5bae528ed150c1dd4d867fdd51dfc78a324bf82 credits Claude Fable 5.2 for rules, generator and sprite-stacked renderer; client unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "mind-the-jam",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "37ca57c9d8b81f0a9cc00649d99e31fd57128d6ae5a33f90b89a56ab27254605",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "lightning-only-strikes-me",
+    "title": "Lightning Only Strikes Me",
+    "description": "A fictional 3D fantasy game encounter above violet cloud-covered mountains. The creator image shows the stylized hero and glowing magic trails between fantasy figures, with 862 years remaining, a five-hit streak and Mortal World realm HUD.",
+    "engine": "3D browser game",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned README credits Claude for code and models, with direction and playtesting by Barry Chen. Two pinned gameplay commits explicitly credit Claude Opus 5.6; no specific coding client established.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Bry-chen-05/lightning-only-strikes-me/blob/2e49fffeff702937d4fa5c5421d90ed502d13ebe/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Lightning Only Strikes Me",
+      "url": "https://github.com/Bry-chen-05/lightning-only-strikes-me",
+      "kind": "source",
+      "note": "Creator-published README gallery frame. Exact selected input path undocumented and no screenshot-specific state injection or capture script found; separate developer bots are not evidence of selected input. Author Pages not independently verified, no runtime or audio."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Bry-chen-05/lightning-only-strikes-me",
+      "scope": "unverified-project",
+      "note": "Project license unknown; pinned README describes procedural visuals and no downloaded art. No project license or explicit screenshot grant found; creator attribution to Barry Chen only, no wider reuse implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Bry-chen-05/lightning-only-strikes-me/blob/2e49fffeff702937d4fa5c5421d90ed502d13ebe/README.md",
+      "note": "Pinned README credits Claude for code and models, with direction and playtesting by Barry Chen. Two pinned gameplay commits explicitly credit Claude Opus 5.6; no specific coding client established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "lightning-only-strikes-me",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "37ca57c9d8b81f0a9cc00649d99e31fd57128d6ae5a33f90b89a56ab27254605",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]
