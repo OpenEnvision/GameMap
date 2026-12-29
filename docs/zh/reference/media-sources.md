@@ -4,6 +4,65 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：12 月 29 日审阅的 Circuit Bloom 作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Circuit Bloom：[来源](https://github.com/matsaraiva/circuit-bloom-pixijs/blob/15473d7fd48d3014a3a7ae95aa109b555ae878c0/README.md)，[原图](https://raw.githubusercontent.com/matsaraiva/circuit-bloom-pixijs/15473d7fd48d3014a3a7ae95aa109b555ae878c0/output/playwright/desktop.png), 审阅日期 2026-12-29。[MIT 原创代码](https://github.com/matsaraiva/circuit-bloom-pixijs/blob/15473d7fd48d3014a3a7ae95aa109b555ae878c0/LICENSE)；作者说明花朵与电路美术为原创程序化内容，字体另遵循 SIL Open Font License。作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/circuit-bloom-pixijs.webp)。原图 SHA-256 `9d560d73faed96e2840c6fd5b1a166ff98b7cb376e76a09a5f198c757d372b7a`；审核帧 SHA-256 `bd15b088c00c635a389de4df76a4f03d133f8d6d7f5b7703dddc7ad0f728b8ec`。
+
+## 游戏截图：12 月 29 日审阅的 Skybound Sankranti 作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Skybound Sankranti：[来源](https://github.com/vegeshreddy38/skybound-sankranti/blob/36eb11a2fcdd6d95a0b36061a35f017bce3b015b/README.md)，[原图](https://raw.githubusercontent.com/vegeshreddy38/skybound-sankranti/36eb11a2fcdd6d95a0b36061a35f017bce3b015b/screenshots/gameplay.png), 审阅日期 2026-12-29。[MIT 源码](https://github.com/vegeshreddy38/skybound-sankranti/blob/36eb11a2fcdd6d95a0b36061a35f017bce3b015b/LICENSE)；作者说明为原创程序化 3D 内容。作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/skybound-sankranti.webp)。原图 SHA-256 `86221be2644383c0efb6f7daa6e2e655339a9df4cf42f4dac4da4ea3e6b4664e`；审核帧 SHA-256 `5e84e7f04fa6a2c548922160fb5e74cf8af8e7cfa39c49ed351fb9a860f1e91e`。
+
+## 游戏截图：12 月 29 日审阅的三款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Jimi Aurora — Community Edition：[来源](https://github.com/overstromhandlyjb186-rgb/jimi-aurora/blob/4fd38ab1b21a4785c9cbd61a9a6a8c1d8c8f6b19/README.md)，[原图](https://raw.githubusercontent.com/overstromhandlyjb186-rgb/jimi-aurora/4fd38ab1b21a4785c9cbd61a9a6a8c1d8c8f6b19/docs/showcase/gameplay.jpg), 审阅日期 2026-12-29。[MIT 社区版代码](https://github.com/overstromhandlyjb186-rgb/jimi-aurora/blob/4fd38ab1b21a4785c9cbd61a9a6a8c1d8c8f6b19/LICENSE)；[素材来源](https://github.com/overstromhandlyjb186-rgb/jimi-aurora/blob/4fd38ab1b21a4785c9cbd61a9a6a8c1d8c8f6b19/ASSET-PROVENANCE.md) 与 [作者声明](https://github.com/overstromhandlyjb186-rgb/jimi-aurora/blob/4fd38ab1b21a4785c9cbd61a9a6a8c1d8c8f6b19/NOTICE.md) 区分公众社区版原创美术和不在源码归档内的原开发版图。作者原图等比完整归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/jimi-aurora-community-edition.webp)。原图 SHA-256 `2098c5c2aef0020e0dae5b356cefed30554f3a88a8ba3a07162468d85adfea02`；审核帧 SHA-256 `eab5c76d4ee64101a2650906ae0b942ca1ee22f3eda1462be71ae489204c7a79`。
+- Undersong：[来源](https://github.com/Zodly/undersong/blob/d7a8303a8f4e2b6ff02b45f8d9c45eeafb7d2d24/README.md)，[原图](https://raw.githubusercontent.com/Zodly/undersong/d7a8303a8f4e2b6ff02b45f8d9c45eeafb7d2d24/docs/images/desk.jpg), 审阅日期 2026-12-29。作者原图归属原作者，未确认项目整体许可，README 注明字体独立遵循 SIL Open Font License。作者原图完整等比归一至 1280×720，不裁切；不暗示可复用。[WebP 预览](../../../website/public/media/learning/undersong-zodly.webp)。原图 SHA-256 `1ca94d1c1c77715fa119fe999b541b063578b55b5f04875f122f30cd80e87c1b`；审核帧 SHA-256 `ff35814a39564a7e9cc47c4952132d24708b2427a352b2ca9be16e4f918ef7d8`。
+- Inverse Causality：[来源](https://github.com/Sisyphus-usiy/Inverse-Causality/blob/a6e4d3981fd9b05df8f22bebc97f73085329ff6f/README.md)，[原图](https://raw.githubusercontent.com/Sisyphus-usiy/Inverse-Causality/a6e4d3981fd9b05df8f22bebc97f73085329ff6f/screenshots/03-echo.jpg), 审阅日期 2026-12-29。[MIT 原创代码及代码生成美术](https://github.com/Sisyphus-usiy/Inverse-Causality/blob/a6e4d3981fd9b05df8f22bebc97f73085329ff6f/LICENSE)，作者另列第三方库、字体与辅助工具许可。作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/inverse-causality-sisyphus-usiy.webp)。原图 SHA-256 `c6f70599a11f1f5d600f6eba68f1c56558d9e86f2d6bd7755dfef4937e323ab3`；审核帧 SHA-256 `4b1150551faa9a393d505f3cd27cc504181619e4c0630c4d36329dc7c85f9dd3`。
+
+## 游戏截图：12 月 29 日审阅的 Tic Tac Boom 作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Tic Tac Boom：[来源](https://github.com/AndManGames/tic-tac-boom/blob/59982fc25e5330d50fe4e1b6d8bc0be506afb563/README.md)，[原图](https://raw.githubusercontent.com/AndManGames/tic-tac-boom/59982fc25e5330d50fe4e1b6d8bc0be506afb563/docs/images/boom.png), 审阅日期 2026-12-29。[MIT 代码与文档](https://github.com/AndManGames/tic-tac-boom/blob/59982fc25e5330d50fe4e1b6d8bc0be506afb563/LICENSE)；作者 [品牌政策](https://github.com/AndManGames/tic-tac-boom/blob/59982fc25e5330d50fe4e1b6d8bc0be506afb563/BRANDING.md) 允许在项目截图与文档中保留未改动的官方标识。作者原图完整等比归一至 1280×720，不裁切；字体许可另计；不暗示背书或音频复用。[WebP 预览](../../../website/public/media/learning/tic-tac-boom-andmangames.webp)。原图 SHA-256 `71b34a14a87b9fc1534975ec6c4f8d584e5010a9073e2ce5ff3641543e5fdb93`；审核帧 SHA-256 `b18617d26f057463019c6c535c32f088603422e6821c8876cf3a9b51305cf0d0`。
+
+## 游戏截图：12 月 29 日审阅的 Cosmo Blue 64 作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Cosmo Blue 64：[来源](https://github.com/Krumelur/CosmoBlue-C64/blob/060c1384bb5beab5ae0c1ca2baaa9b1846edd0f7/README.md)，[原图](https://raw.githubusercontent.com/Krumelur/CosmoBlue-C64/060c1384bb5beab5ae0c1ca2baaa9b1846edd0f7/media/occlusion.png), 审阅日期 2026-12-29。Cosmo Blue 美术由 René Ruppert 创作，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)；作者原图完整等比归一至 1280×720，不裁切。[MIT C64 代码许可](https://github.com/Krumelur/CosmoBlue-C64/blob/060c1384bb5beab5ae0c1ca2baaa9b1846edd0f7/LICENSE)，原始 Godot 许可及第三方声明另计。不包含 ROM 或音频。[WebP 预览](../../../website/public/media/learning/cosmo-blue-64.webp)。原图 SHA-256 `fe82ba4d2441a158916eb1be36e757fe6892c2f33f47783b63d8ad6d12ddddf8`；审核帧 SHA-256 `7c28a5bb207e2bac6bf0a276ef6643834f5ee8cd550390560fd098d6b5d9aa27`。
+
+## 游戏截图：12 月 29 日审阅的 PRISMARA — The Last Light 作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- PRISMARA — The Last Light：[来源](https://github.com/prakky10/prismara/blob/3f6505f356810cbf906e123148f1f8dd02c49154/README.md)，[原图](https://raw.githubusercontent.com/prakky10/prismara/3f6505f356810cbf906e123148f1f8dd02c49154/docs/screenshots/overworld.png), 审阅日期 2026-12-29。作者 prakky10，[MIT 项目自有内容许可](https://github.com/prakky10/prismara/blob/3f6505f356810cbf906e123148f1f8dd02c49154/LICENSE)，依赖和字体另有[第三方声明](https://github.com/prakky10/prismara/blob/3f6505f356810cbf906e123148f1f8dd02c49154/THIRD_PARTY.md)。完整作者原图等比归一，不裁切，不包含音频。[WebP 预览](../../../website/public/media/learning/prismara-the-last-light.webp)。原图 SHA-256 `64884885767787ca20d5c22b1d166a99afb4672d0a08689882a9183e811bbda2`；审核帧 SHA-256 `541b1ba745e0e0b07672412d302b1734e5f799ec207ab52fcad0bea7c02a7c1e`。
+
+## 游戏截图：12 月 29 日审阅的 Bathukamma Bloom 作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Bathukamma Bloom：[来源](https://github.com/madhav04-web/bathukamma-bloom/blob/f326a9477a1adad1a4a75f49ab855821edb5ad5d/README.md)，[原图](https://raw.githubusercontent.com/madhav04-web/bathukamma-bloom/f326a9477a1adad1a4a75f49ab855821edb5ad5d/docs/gameplay.png), 审阅日期 2026-12-29。作者 Venu Madhav，[MIT 项目许可](https://github.com/madhav04-web/bathukamma-bloom/blob/f326a9477a1adad1a4a75f49ab855821edb5ad5d/LICENSE) ©2026，作者所述原创 SVG 美术。作者竖屏原图完整等比归一，不裁切；不暗示音频复用权。[WebP 预览](../../../website/public/media/learning/bathukamma-bloom.webp)。原图 SHA-256 `cad1a0acdd864e34f79f444a9bdf6101f0f1adcf9d6dcbb72b83d2888d224042`；审核帧 SHA-256 `3d3d384c3621151d9e24f5208934c9ae06f12c7fdba584dfcfafad654bfe13bf`。
+
+## 游戏截图：12 月 29 日审阅的 Pocket Racer (Babylon Lite) 与 Escape from Barnacle Bay (Commodore 64) 作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Pocket Racer (Babylon Lite)：[来源](https://github.com/SamuelAsherRivello-com-ai/babylon-light-pocket-racer/blob/2a4275d5ed88ae483f681ca687286f00ba7ac56d/README.md)，[原图](https://raw.githubusercontent.com/SamuelAsherRivello-com-ai/babylon-light-pocket-racer/2a4275d5ed88ae483f681ca687286f00ba7ac56d/2D%20Racer/documentation/screenshot01.png), 审阅日期 2026-12-29。作者 SamuelAsherRivello-com-ai，[MIT 项目许可](https://github.com/SamuelAsherRivello-com-ai/babylon-light-pocket-racer/blob/2a4275d5ed88ae483f681ca687286f00ba7ac56d/LICENSE)，依赖另计。作者竖屏原图完整等比归一，不裁切；不暗示音频复用权。[WebP 预览](../../../website/public/media/learning/pocket-racer-babylon-lite.webp)。原图 SHA-256 `f6d688a0de00e60522aa02b3bb37952375e941da3500006c703838912dcdbab3`；审核帧 SHA-256 `036e8820cfd517ca95fc78c403301ca9e12a20404cbf62e2dc2ba6884c9fd75f`。
+- Escape from Barnacle Bay (Commodore 64)：[来源](https://github.com/zsombornagy/escape-from-barnacle-bay-c64/blob/ba4c9f9201224b15753f6195732d010606a32f0f/docs/guide/01-screen.md)，[原图](https://raw.githubusercontent.com/zsombornagy/escape-from-barnacle-bay-c64/ba4c9f9201224b15753f6195732d010606a32f0f/docs/guide/images/screen.png), 审阅日期 2026-12-29。作者 zsombornagy，[MIT 项目许可](https://github.com/zsombornagy/escape-from-barnacle-bay-c64/blob/ba4c9f9201224b15753f6195732d010606a32f0f/LICENSE)。完整保留作者发布的游戏栅格图，等比归一且不再裁切。原始网页作品另计，不包含卡带或音频。[WebP 预览](../../../website/public/media/learning/escape-from-barnacle-bay-c64.webp)。原图 SHA-256 `c1f62b6d8b86344ff27de0c4f0384c1ef437cbd75e7435309f7414806778480f`；审核帧 SHA-256 `28ee2fd130fc133fe86b4326d87ffcaf9f46a31e62ccf3be5df6dd6219a8babb`。
+
+## 游戏截图：12 月 29 日审阅的 Tide Lights、Lanternwake 与 Per My Last Email 作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Tide Lights (Feux de marée)：[来源](https://github.com/Gauthier-Huguenin/chromatic-game-club/blob/d68d05739ed4379e60601cfe73dbc135d327611d/games/feux-de-maree/README.md)，[原图](https://raw.githubusercontent.com/Gauthier-Huguenin/chromatic-game-club/d68d05739ed4379e60601cfe73dbc135d327611d/games/feux-de-maree/capture.png), 审阅日期 2026-12-29。Le PLOUTOS，Tide Lights (Feux de marée)，游戏专属 MIT ©2026（[许可](https://github.com/Gauthier-Huguenin/chromatic-game-club/blob/d68d05739ed4379e60601cfe73dbc135d327611d/games/feux-de-maree/LICENSE)）；模板及引擎另有[第三方声明](https://github.com/Gauthier-Huguenin/chromatic-game-club/blob/d68d05739ed4379e60601cfe73dbc135d327611d/games/feux-de-maree/THIRD_PARTY_NOTICES.md)。原始像素画面完整等比归一，不包含 ROM 或音频。[WebP 预览](../../../website/public/media/learning/tide-lights.webp)。原图 SHA-256 `4f3a8e1647ea1fbefff028e867690eaf45e7159ef0f2ef40ca75e2972572b0aa`；审核帧 SHA-256 `382f22efb617f0a932f5ba6e8039c9b03f72c0baedc7b449405058a518682ee7`。
+- Lanternwake：[来源](https://github.com/aranlucas/lanternwake/blob/503d6e6cff5e3f0902d63c3aea2148aee58410b5/README.md)，[原图](https://raw.githubusercontent.com/aranlucas/lanternwake/503d6e6cff5e3f0902d63c3aea2148aee58410b5/evidence/first-echo.png), 审阅日期 2026-12-29。作者 aranlucas，作者披露的 AI 生成局内美术；未确认项目或截图的广泛复用许可。原始完整画面等比归一，不包含音频或视频。[WebP 预览](../../../website/public/media/learning/lanternwake.webp)。原图 SHA-256 `91f8e9e6b75998b4ac02f5e1cfbbeae8668c1b6bb1761454e6c3d75374dd6cfc`；审核帧 SHA-256 `d7ab480292025fd2fb1ac734451ae19d747ae534e96dcacd70c2ea829dd24332`。
+- Per My Last Email：[来源](https://github.com/pinpingpong/per-my-last-email/blob/693cfe01e21f76a1115e34da1f0543a6fb8e07a5/docs/JOURNEY.md)，[原图](https://raw.githubusercontent.com/pinpingpong/per-my-last-email/693cfe01e21f76a1115e34da1f0543a6fb8e07a5/docs/journey/v1/4-midgame.webp), 审阅日期 2026-12-29。作者 pinpingpong，作者文档注明虚构角色及 SVG 美术；未确认项目或截图的广泛复用许可。作者原始竖屏画面完整等比归一，不裁切。[WebP 预览](../../../website/public/media/learning/per-my-last-email.webp)。原图 SHA-256 `b4560c63f1ec0786e55aed6a7621a7fa7a87d4c9f7c33d5aad31660fd640d54b`；审核帧 SHA-256 `953cc91302dfae44f6f4858efd382b0402e737cf45643b8cb5811b511489a582`。
+
 ## 游戏截图：12 月 29 日审阅的 Five More Meters 与 Painter 作者截图
 
 作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。

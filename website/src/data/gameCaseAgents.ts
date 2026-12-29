@@ -1254,4 +1254,27 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
 
   "five-more-meters": ["codex"],
   "painter": ["codex","claude-model","other"],
+
+  "tide-lights": ["codex"],
+  "lanternwake": ["claude-model"],
+  "per-my-last-email": ["claude-model"],
+
+  "pocket-racer-babylon-lite": ["codex"],
+  "escape-from-barnacle-bay-c64": ["codex"],
+
+  "bathukamma-bloom": ["claude-model"],
+
+  "prismara-the-last-light": ["claude-model"],
+
+  "cosmo-blue-64": ["claude-model"],
+
+  "tic-tac-boom-andmangames": ["other"],
+
+  "jimi-aurora-community-edition": ["codex"],
+  "undersong-zodly": ["claude-code","claude-model"],
+  "inverse-causality-sisyphus-usiy": ["other"],
+
+  "skybound-sankranti": ["other"],
+
+  "circuit-bloom-pixijs": ["codex","other"],
 };
