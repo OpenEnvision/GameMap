@@ -4,6 +4,15 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：12 月 29 日审阅的四款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Solbound — Junior Astronaut Mission Trainer：[来源](https://github.com/Karl-XZ/Solbound/blob/90e3ad74107d97e62d4a56a60e4763a07481dd73/README.md)，[原图](https://raw.githubusercontent.com/Karl-XZ/Solbound/90e3ad74107d97e62d4a56a60e4763a07481dd73/docs/screenshots/eva-solar-dusty.jpg), 审阅日期 2026-12-29。项目许可未知；未发现项目许可或权利文件。作者团队指导生成程序化视觉；Three.js MIT、D3/TopoJSON ISC、Natural Earth 公共领域及 OFL 字体均为独立许可，不构成整个项目许可。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/solbound.webp)。原图 SHA-256 `3d828cf3db5faa037d5b900a909bd714cb92ead376d65d554ef162e4c9c4e2ed`；审核帧 SHA-256 `477b5240efc344dd87322ebd396b730ce53e6fd414309deccb2cf448c21d7d3e`。
+- Living Doodles：[来源](https://nayzi.itch.io/living-doodles)，[原图](https://img.itch.zone/aW1hZ2UvNTcwODkxNi8zNDUxNTg5OS5qcGc=/original/kuQcK9.jpg), 审阅日期 2026-12-29。项目许可未知；未发现许可或权利文件。仅记录作者截图署名；字体依赖许可独立，不暗示项目或素材复用权。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/living-doodles.webp)。原图 SHA-256 `1bb842fd799c971ff84c25701676d1faea3efb73af7fb2735ea7b5a2d14ecf64`；审核帧 SHA-256 `c1994cfab6e970462b8a0cf773bf3bf9c0743bc18340273be4d4579093e610c3`。
+- Pounce!：[来源](https://github.com/mauriciogc/pounce/blob/802be035b71879a47ae377ccbdbf984f742c1d2a/README.md)，[原图](https://raw.githubusercontent.com/mauriciogc/pounce/802be035b71879a47ae377ccbdbf984f742c1d2a/readme/juego.png), 审阅日期 2026-12-29。项目许可未知；固定 README 与开发说明注明原创程序化视觉；Three.js r170 是独立依赖，不构成项目整体许可。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/pounce.webp)。原图 SHA-256 `c98315128496a904a88c8230141cd851554480495206a35dced6fcef3ae89657`；审核帧 SHA-256 `ad7a1ad63122905a898edbfe72d8e4998e8a862ef5c10a03fe688a0790cf9144`。
+- Yıldızların Kervanı / Caravan of the Stars：[来源](https://github.com/emrahatalay/yildizlarin-kervani/blob/92cf570618ba14967f645f892a20671195c40168/README.md)，[原图](https://raw.githubusercontent.com/emrahatalay/yildizlarin-kervani/92cf570618ba14967f645f892a20671195c40168/docs/media/day.webp), 审阅日期 2026-12-29。代码 MIT；固定 LICENSE-ASSETS.md 明确 docs/media 截图采用 CC BY 4.0。Yıldızların Kervanı / Caravan of the Stars，Emrah Atalay（[作者项目](https://github.com/emrahatalay/yildizlarin-kervani)），[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。改动：等比缩放并填充至 1280×720，不裁切。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/caravan-of-stars.webp)。原图 SHA-256 `a46f8df6eaaa7ddfdb086b0c4096d2499ecd898b0d3aecdbfcbad6e27e7fdb98`；审核帧 SHA-256 `81c1f2f0707b1d0f875e63440359ca4d0d92d78b8b67fcf9f23c1abcb33bb30a`。
+
 ## 游戏截图：12 月 29 日审阅的三款游戏作者截图
 
 作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。

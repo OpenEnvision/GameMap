@@ -34445,4 +34445,187 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "solbound",
+    "title": "Solbound — Junior Astronaut Mission Trainer",
+    "description": "A fictional third-person 3D Mars outpost simulation. The author screenshot shows an astronaut beside dusty solar panels, with a game interaction prompt, resource gauges and a task list. Educational setting only; no real mission procedures or NASA endorsement.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The pinned README credits team-directed Claude assistance for code, visual art and text; the model is unspecified.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Karl-XZ/Solbound/blob/90e3ad74107d97e62d4a56a60e4763a07481dd73/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Solbound — Junior Astronaut Mission Trainer",
+      "url": "https://github.com/Karl-XZ/Solbound",
+      "kind": "source",
+      "note": "Author README identifies screenshots from the Chrome submission build; verification notes document ordinary UI input on separate screenshots. Exact inputs for this selected JPEG are undocumented; no affirmative evidence of state injection. No independently verified deployment, runtime, audio or real mission procedures."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Karl-XZ/Solbound",
+      "scope": "unverified-project",
+      "note": "Project license unknown; no project license or rights file found. Creator procedural artwork under team direction; Three.js MIT, D3/TopoJSON ISC, Natural Earth public domain and OFL fonts are separate licenses, not a project-wide grant."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Karl-XZ/Solbound/blob/90e3ad74107d97e62d4a56a60e4763a07481dd73/README.md",
+      "note": "The pinned README credits team-directed Claude assistance for code, visual art and text; the model is unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "solbound",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "04ca298c8573c5eda4590c201ab044730392194d5b2b7d0ec47cdc336551063f",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "living-doodles",
+    "title": "Living Doodles",
+    "description": "A 3D drawing toy with an active notebook interface for sketching shapes and bringing them to life as playful creatures. The creator image shows a purple spider doodle, a poised pen, drawing controls and inflated 3D creatures beside the page.",
+    "engine": "Custom JavaScript / WebGL2",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned README explicitly credits Claude Opus 5.6 in Claude Code for idea, code, visual presentation and text.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/nayzzi13/living-doodles/blob/9fd1744bb31e3252c20d80a883bdbf7b4da0e7b2/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Living Doodles",
+      "url": "https://github.com/nayzzi13/living-doodles",
+      "kind": "source",
+      "note": "Author itch gallery still, linked from pinned creator README. Exact capture inputs undocumented; no independent execution, audio, video or native package."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/nayzzi13/living-doodles",
+      "scope": "unverified-project",
+      "note": "Project license unknown; no license or rights file found. Creator screenshot attribution only; dependency fonts are separate, no general project or asset reuse grant implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/nayzzi13/living-doodles/blob/9fd1744bb31e3252c20d80a883bdbf7b4da0e7b2/README.md",
+      "note": "Pinned README explicitly credits Claude Opus 5.6 in Claude Code for idea, code, visual presentation and text."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "living-doodles",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "04ca298c8573c5eda4590c201ab044730392194d5b2b7d0ec47cdc336551063f",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "pounce",
+    "title": "Pounce!",
+    "description": "A stylized 3D cartoon cat platform game with household-object platforms. Creator gameplay shows a purple cat on a microwave among stylized household objects, with score 455, +65 and Centro x13.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned README explicitly credits Claude for rules, code, visuals and development tools under Mau’s ideas and decisions; model and client not specified.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/mauriciogc/pounce/blob/802be035b71879a47ae377ccbdbf984f742c1d2a/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Pounce!",
+      "url": "https://github.com/mauriciogc/pounce",
+      "kind": "source",
+      "note": "Selected README screenshot from the author; README describes phone playtesting and a separate developer Lab bot. Exact capture input is undocumented and no Lab overlay is visible; no independent game run or audio access."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/mauriciogc/pounce",
+      "scope": "unverified-project",
+      "note": "Project license unknown; pinned README and development notes identify original procedural art; Three.js r170 is a separate dependency and not a project-wide license."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/mauriciogc/pounce/blob/802be035b71879a47ae377ccbdbf984f742c1d2a/README.md",
+      "note": "Pinned README explicitly credits Claude for rules, code, visuals and development tools under Mau’s ideas and decisions; model and client not specified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "pounce",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "04ca298c8573c5eda4590c201ab044730392194d5b2b7d0ec47cdc336551063f",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "caravan-of-stars",
+    "title": "Yıldızların Kervanı / Caravan of the Stars",
+    "description": "A 2D side-scrolling fictional caravan game with an illustrated desert and collectible supplies. Creator gameplay shows three camels heading toward rows of supplies, with destination, lanterns, score 0, progress and pause HUD.",
+    "engine": "Godot 4.8 / GDScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author itch disclosure credits AI-assisted code and text and Nano Banana 3 graphics edited by hand. Pinned core gameplay commit 5e6920df98693cc4f6cbfa6e23fa3145d7936bd4 and README identify Claude Opus 5.5 coauthorship; no client inferred.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/emrahatalay/yildizlarin-kervani/blob/92cf570618ba14967f645f892a20671195c40168/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Yıldızların Kervanı / Caravan of the Stars",
+      "url": "https://github.com/emrahatalay/yildizlarin-kervani",
+      "kind": "source",
+      "note": "Original creator screenshot is linked from pinned README; screenshot addition commit explicitly identifies files in docs/media. Exact selected capture input undocumented; game not independently run; no audio or native package retrieved."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/emrahatalay/yildizlarin-kervani",
+      "scope": "unverified-project",
+      "note": "Code MIT; pinned LICENSE-ASSETS.md explicitly licenses docs/media screenshots under CC BY 4.0. Yıldızların Kervanı / Caravan of the Stars by Emrah Atalay (https://github.com/emrahatalay/yildizlarin-kervani), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/. Adaptation: proportional resize and padding to 1280×720, without cropping."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/emrahatalay/yildizlarin-kervani/blob/92cf570618ba14967f645f892a20671195c40168/README.md",
+      "note": "Author itch disclosure credits AI-assisted code and text and Nano Banana 3 graphics edited by hand. Pinned core gameplay commit 5e6920df98693cc4f6cbfa6e23fa3145d7936bd4 and README identify Claude Opus 5.5 coauthorship; no client inferred."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "caravan-of-stars",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "04ca298c8573c5eda4590c201ab044730392194d5b2b7d0ec47cdc336551063f",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]
