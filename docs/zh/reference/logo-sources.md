@@ -427,6 +427,12 @@
 | Renew Engine | Renew Engine maintainers | 维护者 | [一手来源](https://github.com/renew-engine/renew/blob/8ff30db2ba53b6c479956b9440823428da54480e/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | MAGA (Make Any Game Advanced) | Byungjun Kim (lidge-jun) and OpenGame contributors | 维护者 | [一手来源](https://github.com/lidge-jun/maga/blob/c61bc83274566cb1323809eed9b258c0bb1be1a4/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | RPG Reactor | Psychronic | 维护者 | [一手来源](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| BG-100 | BG-100 Contributors | 维护者 | [一手来源](https://github.com/NineAbyss/BG-100/blob/de91a7b8c6318aa5bef72d471854905215a1b745/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Playcal | RizgarOzan | 维护者 | [一手来源](https://github.com/RizgarOzan/playcal/blob/79378c9f24d6255bc6ed432d05ca82feef1ddb66/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Beckett Lite for Godot | Beckett | 维护者 | [一手来源](https://github.com/beckettlab/beckett-godot-mcp/blob/4154ec89477ea719c4a04934e0d019838b2b2d98/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godotwright | laaielichter | 维护者 | [一手来源](https://github.com/laaielichter/Godotwright/blob/3330b6831acbc40a3f644bc93317d3cc174641da/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Offstage | Alexey Platkovsky and Godot Offstage contributors | 维护者 | [一手来源](https://github.com/AlexeyPlatkovsky/godot-offstage/blob/4fdd40156b2269e7e58912218058c2ba88a199b2/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Playtester | Daniel McCoy Stephenson | 维护者 | [一手来源](https://github.com/Preponderous-Software/playtester/blob/408a4342211207346341c8ac64b82362abd8287c/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2105,3 +2111,27 @@ Steam 字标取自 Valve 官方商店页面，标识本指南介绍的游戏分�
 ### RPG Reactor
 
 依据固定原始代码许可署名维护者；不采用项目标志或示例资产。
+
+### BG-100
+
+依据固定原作者代码许可及仓库署名；不采用项目标志或参考资产。
+
+### Playcal
+
+依据固定原作者代码许可及仓库署名；不采用项目标志或参考资产。
+
+### Beckett Lite for Godot
+
+依据固定原作者代码许可及仓库署名；不采用项目标志或参考资产。
+
+### Godotwright
+
+依据固定原作者代码许可及仓库署名；不采用项目标志或参考资产。
+
+### Godot Offstage
+
+依据固定原作者代码许可及仓库署名；不采用项目标志或参考资产。
+
+### Playtester
+
+依据固定原作者代码许可及仓库署名；不采用项目标志或参考资产。

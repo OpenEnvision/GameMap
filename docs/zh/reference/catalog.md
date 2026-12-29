@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **806 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **811 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -31,7 +31,7 @@
 - [4. 2D 美术与精灵](#2d) — 321 项资源
 - [5. 3D 资产与动画](#3d) — 160 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 88 项资源
+- [7. 游戏生成与设计](#production) — 93 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -7118,6 +7118,11 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Godot Game QA](https://github.com/zhang1226578959-prog/godot-game-qa) · 2026 | 面向 Godot 的静态碰撞、可达性检查，结合有界输入和证据断言。 | 工具与平台 | 测试验证 |
 | [Glitchless](https://github.com/glitchless-gg/glitchless) · 2026 | 面向游戏遥测 SDK 和开发智能体的试玩观察工具。 | 工具与平台 | 测试验证 / 运行时 AI / 发布 |
 | [Dialogue QA Evaluator](https://github.com/CD-Portfolio/dialogue-qa-evaluator) · 2026 | 确定性游戏对话本地化与分支数据检查。 | 工具与平台 | 测试验证 |
+| [Playcal](https://github.com/RizgarOzan/playcal) · 2026 | 用于可复现试玩测试的校准与回放探针，处于早期预发布阶段。 | 工具与平台 | 测试验证 |
+| [Beckett Lite for Godot](https://github.com/beckettlab/beckett-godot-mcp) · 2026 | 用于 Godot 编辑器检查、编辑和运行状态观察的免费 MCP 工具。 | 工具与平台 | 代码开发 / 测试验证 |
+| [Godotwright](https://github.com/laaielichter/Godotwright) · 2026 | 面向编码智能体的版本化离线 Godot API、GDScript 审查、场景工具与引擎质检。 | 工具与平台 | 代码开发 / 测试验证 |
+| [Godot Offstage](https://github.com/AlexeyPlatkovsky/godot-offstage) · 2026 | 支持无界面或隐藏窗口测试及有界物理帧输入的本地 Godot MCP 扩展。 | 工具与平台 | 测试验证 |
+| [Playtester](https://github.com/Preponderous-Software/playtester) · 2026 | 面向 Linux 或 WSL2 的配置驱动并行游戏测试会话与结构化报告。 | 工具与平台 | 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -7212,6 +7217,36 @@ MIT 源码包含 SDK 与 MCP 集成，公开仪表板样例为模拟数据。匿
 MIT v0.4.0 alpha 源码检查标识、重复占位符、译文、词汇表和图可达性或死端。仅死端规则不能证明无循环，报告的标签 F1 不是强制通过阈值。作者 Python 3.10–3.12 CI 通过；可选本地 Ollama 语义审查未独立验证。未运行软件、模型或对话数据。
 
 标签: `Localization` · `Dialogue` · `QA`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned source](https://github.com/CD-Portfolio/dialogue-qa-evaluator/tree/42fd69e1b6ee83d98606796e2a1738d48bdd55e3) · [MIT code license](https://github.com/CD-Portfolio/dialogue-qa-evaluator/blob/42fd69e1b6ee83d98606796e2a1738d48bdd55e3/LICENSE) · [Author CI](https://github.com/CD-Portfolio/dialogue-qa-evaluator/actions/runs/52259968193)
+
+**[Playcal](https://github.com/RizgarOzan/playcal)**
+
+作者 v0.1.0 预发布 CI 通过 Windows、Linux 和 macOS 的六项 Python 测试及合成基准／仿真任务；Unity 编辑器实测由作者另行报告，Unreal 尚未实现。检查点覆盖已保存文件，回放可发现标记缺失和提前结束，但不涵盖独立 System.Random 实例。人类通关率校准使用合成示例而非真人测试组；应与关卡顺序基线比较并预注册阈值。未运行软件、游戏、遥测或模型。
+
+标签: `Replay` · `Calibration` · `Playtesting`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned author source](https://github.com/RizgarOzan/playcal/tree/79378c9f24d6255bc6ed432d05ca82feef1ddb66) · [Apache-2.0 original code license](https://github.com/RizgarOzan/playcal/blob/79378c9f24d6255bc6ed432d05ca82feef1ddb66/LICENSE) · [Pinned documentation](https://github.com/RizgarOzan/playcal/blob/79378c9f24d6255bc6ed432d05ca82feef1ddb66/README.md) · [Author CI](https://github.com/RizgarOzan/playcal/actions/runs/51176994276)
+
+**[Beckett Lite for Godot](https://github.com/beckettlab/beckett-godot-mcp)**
+
+固定 v1.18.0 Lite MIT 源码提供 57 个免费工具；付费 Full 增加 34 个工具，包括试玩输入、断言、可达性和模糊测试，不能将这些付费功能算入免费开源范围。作者对应发布 CI 通过；之后主分支 CI 失败，不能转作该版本证据。GDScript 防护不覆盖 C#、线程和扩展；未找到解也不等于证明不可达。未购买、安装或运行。
+
+标签: `Godot` · `MCP` · `Editor inspection`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned author source](https://github.com/beckettlab/beckett-godot-mcp/tree/4154ec89477ea719c4a04934e0d019838b2b2d98) · [MIT original code license](https://github.com/beckettlab/beckett-godot-mcp/blob/4154ec89477ea719c4a04934e0d019838b2b2d98/LICENSE) · [Author release](https://github.com/beckettlab/beckett-godot-mcp/releases/tag/v1.18.0) · [Exact release author CI](https://github.com/beckettlab/beckett-godot-mcp/actions/runs/51923077935)
+
+**[Godotwright](https://github.com/laaielichter/Godotwright)**
+
+作者 v0.18.1 精确 CI 的八项任务通过，并包含 Godot 4.3/4.4.1 运行集成和 4.7.2/4.8 引擎测试；Node 24 执行了打包 API 检查，Node 22 跳过。更早作者第七次基准共有 168 个小型二维测试，有无工具均全部通过行为测试；完整类型标注 84/84 对基线 71/84，不证明正确率提升。仅 Claude、小型任务、不同工具配置及缓存会影响成本对比。依赖和第三方资产许可独立。未运行软件、模型或原生引擎。
+
+标签: `Godot` · `GDScript` · `MCP`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned author source](https://github.com/laaielichter/Godotwright/tree/3330b6831acbc40a3f644bc93317d3cc174641da) · [MIT original code license](https://github.com/laaielichter/Godotwright/blob/3330b6831acbc40a3f644bc93317d3cc174641da/LICENSE) · [Exact author CI](https://github.com/laaielichter/Godotwright/actions/runs/52086795568) · [Earlier author benchmark documentation](https://github.com/laaielichter/Godotwright/blob/3330b6831acbc40a3f644bc93317d3cc174641da/bench/RESULTS.md)
+
+**[Godot Offstage](https://github.com/AlexeyPlatkovsky/godot-offstage)**
+
+作者 v0.2.1 针对 Godot 4.8，支持节点检查及条件允许时的渲染帧。精确作者 CI 通过 Windows 和 Linux 可移植 Python 测试，并非完整原生引擎冒烟。隐藏窗口不是沙箱：仅传 --save-dir 并不能隔离 user://，所有写入均需遵守约定，自动加载或后续写入仍可能绕过启动检查。macOS 属于实验支持。未触及工程、用户存档、配置及原生运行时。
+
+标签: `Godot` · `MCP` · `Physics tick`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned author source](https://github.com/AlexeyPlatkovsky/godot-offstage/tree/4fdd40156b2269e7e58912218058c2ba88a199b2) · [MIT original code license](https://github.com/AlexeyPlatkovsky/godot-offstage/blob/4fdd40156b2269e7e58912218058c2ba88a199b2/LICENSE) · [Author CI](https://github.com/AlexeyPlatkovsky/godot-offstage/actions/runs/51409108621) · [Pinned setup limitations](https://github.com/AlexeyPlatkovsky/godot-offstage/blob/4fdd40156b2269e7e58912218058c2ba88a199b2/docs/setup.md)
+
+**[Playtester](https://github.com/Preponderous-Software/playtester)**
+
+固定开发版 0.4.1.dev0 使用 Xvfb、脚本输入和截图，可选针对特定游戏的状态及事件探针。精确作者 CI 通过配置测试、脚本演示冒烟及截图／自动化循环。实验性截图决策引擎明确为模拟实现，未集成 AI 模型；外部智能体编排与脚本测试并不能证明自主试玩或真人验证。第三方游戏及系统依赖独立许可。未下载或运行演示、图片、游戏或软件。
+
+标签: `Parallel playtesting` · `Screenshot probes` · `QA`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned author source](https://github.com/Preponderous-Software/playtester/tree/408a4342211207346341c8ac64b82362abd8287c) · [MIT original code license](https://github.com/Preponderous-Software/playtester/blob/408a4342211207346341c8ac64b82362abd8287c/LICENSE) · [Author CI](https://github.com/Preponderous-Software/playtester/actions/runs/50260531898)
 
 **[Tiled](https://www.mapeditor.org/)**
 

@@ -313,5 +313,213 @@
     ],
     "year": 2026,
     "verified": "2026-12-29"
+  },
+  {
+    "id": "playcal",
+    "name": "Playcal",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Pre-alpha reproducible playtest calibration and replay probes.",
+    "detail": "Author v0.1.0 pre-alpha CI passed six Python test and synthetic bench/simulation jobs across Windows, Linux and macOS; live Unity editor checks are separately author reported and Unreal is postponed. Checkpoints cover saved files rather than unsaved editor state; replay catches missing marks and early end but not independent System.Random instances. Human pass-rate calibration examples are synthetic, not a real player panel: compare with level-order baseline and preregister thresholds. No software, game, telemetry or model was run.",
+    "url": "https://github.com/RizgarOzan/playcal",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/RizgarOzan/playcal/tree/79378c9f24d6255bc6ed432d05ca82feef1ddb66"
+      },
+      {
+        "label": "Apache-2.0 original code license",
+        "url": "https://github.com/RizgarOzan/playcal/blob/79378c9f24d6255bc6ed432d05ca82feef1ddb66/LICENSE"
+      },
+      {
+        "label": "Pinned documentation",
+        "url": "https://github.com/RizgarOzan/playcal/blob/79378c9f24d6255bc6ed432d05ca82feef1ddb66/README.md"
+      },
+      {
+        "label": "Author CI",
+        "url": "https://github.com/RizgarOzan/playcal/actions/runs/51176994276"
+      }
+    ],
+    "tags": [
+      "Replay",
+      "Calibration",
+      "Playtesting"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
+    "id": "beckett-godot-mcp-lite",
+    "name": "Beckett Lite for Godot",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Free Godot editor MCP tools for inspection, edits and runtime observation.",
+    "detail": "Pinned v1.18.0 Lite MIT source exposes 57 free tools; paid Full offers 34 additional tools, including playtest input, assertions, reach and fuzz, which are not part of this free-code claim. The exact author release CI passed; a later main CI failed and is not evidence for this version. GDScript guard does not cover C#, threads and extensions; failure to find a solution is not proof of impossibility. No paid access, installation or runtime was used.",
+    "url": "https://github.com/beckettlab/beckett-godot-mcp",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/beckettlab/beckett-godot-mcp/tree/4154ec89477ea719c4a04934e0d019838b2b2d98"
+      },
+      {
+        "label": "MIT original code license",
+        "url": "https://github.com/beckettlab/beckett-godot-mcp/blob/4154ec89477ea719c4a04934e0d019838b2b2d98/LICENSE"
+      },
+      {
+        "label": "Author release",
+        "url": "https://github.com/beckettlab/beckett-godot-mcp/releases/tag/v1.18.0"
+      },
+      {
+        "label": "Exact release author CI",
+        "url": "https://github.com/beckettlab/beckett-godot-mcp/actions/runs/51923077935"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "MCP",
+      "Editor inspection"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
+    "id": "godotwright",
+    "name": "Godotwright",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Versioned offline Godot API, GDScript review, scene tools and engine QA for coding agents.",
+    "detail": "Author v0.18.1 exact CI passed eight jobs including Godot 4.3/4.4.1 runtime integration and 4.7.2/4.8 engine tests. Packaged API check ran on Node 24 but was skipped on Node 22. Earlier author Bench run 7 used 168 small 2D tests, all behavioral passes with and without the tool; 84/84 fully typed compared with 71/84 baseline is not improved correctness. Claude-only tasks, tool profiles and caching confound cost comparisons. Third-party assets, engines and dependencies retain separate rights. No package, model or native runtime was run.",
+    "url": "https://github.com/laaielichter/Godotwright",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/laaielichter/Godotwright/tree/3330b6831acbc40a3f644bc93317d3cc174641da"
+      },
+      {
+        "label": "MIT original code license",
+        "url": "https://github.com/laaielichter/Godotwright/blob/3330b6831acbc40a3f644bc93317d3cc174641da/LICENSE"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/laaielichter/Godotwright/actions/runs/52086795568"
+      },
+      {
+        "label": "Earlier author benchmark documentation",
+        "url": "https://github.com/laaielichter/Godotwright/blob/3330b6831acbc40a3f644bc93317d3cc174641da/bench/RESULTS.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "GDScript",
+      "MCP"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
+    "id": "godot-offstage",
+    "name": "Godot Offstage",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Local Godot MCP addon for headless or hidden tests and bounded physics-tick input.",
+    "detail": "Author v0.2.1 targets Godot 4.8 with node inspection and rendered frames when supported. Exact author CI passes portable Python tests on Windows and Linux, not a complete native engine smoke test. Hidden windows are not sandboxes: --save-dir alone does not isolate user://, all writes must honor it, and autoload or later writes can bypass startup checks. macOS is experimental. No project, user saves, config or native runtime was touched.",
+    "url": "https://github.com/AlexeyPlatkovsky/godot-offstage",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/AlexeyPlatkovsky/godot-offstage/tree/4fdd40156b2269e7e58912218058c2ba88a199b2"
+      },
+      {
+        "label": "MIT original code license",
+        "url": "https://github.com/AlexeyPlatkovsky/godot-offstage/blob/4fdd40156b2269e7e58912218058c2ba88a199b2/LICENSE"
+      },
+      {
+        "label": "Author CI",
+        "url": "https://github.com/AlexeyPlatkovsky/godot-offstage/actions/runs/51409108621"
+      },
+      {
+        "label": "Pinned setup limitations",
+        "url": "https://github.com/AlexeyPlatkovsky/godot-offstage/blob/4fdd40156b2269e7e58912218058c2ba88a199b2/docs/setup.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "MCP",
+      "Physics tick"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
+    "id": "preponderous-playtester",
+    "name": "Playtester",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Profile-based parallel game test sessions and structured reports for Linux or WSL2.",
+    "detail": "Pinned development version 0.4.1.dev0 uses Xvfb, scripted input and screenshots with optional game-specific state/event probes. Exact author CI passed profile tests, scripted demo smoke and screenshot/automation loop. The experimental screenshot decision engine is explicitly mocked and has no integrated AI model; external agent orchestration and scripted tests are not proof of autonomous play or human validation. Third-party games and system dependencies retain separate terms. No demo, image, game or software was downloaded or run.",
+    "url": "https://github.com/Preponderous-Software/playtester",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/Preponderous-Software/playtester/tree/408a4342211207346341c8ac64b82362abd8287c"
+      },
+      {
+        "label": "MIT original code license",
+        "url": "https://github.com/Preponderous-Software/playtester/blob/408a4342211207346341c8ac64b82362abd8287c/LICENSE"
+      },
+      {
+        "label": "Author CI",
+        "url": "https://github.com/Preponderous-Software/playtester/actions/runs/50260531898"
+      }
+    ],
+    "tags": [
+      "Parallel playtesting",
+      "Screenshot probes",
+      "QA"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
   }
 ]

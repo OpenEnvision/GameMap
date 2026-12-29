@@ -21082,5 +21082,39 @@
     "description": "49fa06db0e59f810fcd323a8cd99810b8a7f18d3bdc55f0ef2312aec64341120",
     "aiUse": "a2d4b5a3fc3afcbf96810e6fa883c4f7a78e861e3a9ae70e696602f63bab63d6",
     "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "paper:paper-arxiv-2612-34655": {
+    "description": "69878907d193d88e643aeef8cc2a2553959bc65921875393d85f88a257c85b4a",
+    "classification": "d765fa69fa9397d9b3be96517908e08fd0ad17e9e57cea6da7da4b83ec29ba4f",
+    "topics": "7cb271824840230394d04111ca7f8c113dcbf4b2bfc3b418bc52bf5db85eb4e5"
+  },
+  "paper:paper-arxiv-2611-40397": {
+    "description": "7ba84cf3c75a3ab4f20bd19e9048594e9bcc52389d241ca222f7e8b102e4ac73",
+    "classification": "73848b4ed2f4896770bc23637011e63df871838de979b5b7d03e4b05aa8a9dba",
+    "topics": "4c581b118e44498bba1d801c1fcdca52044b74f5b5b6e83b4876b174eee0f608"
+  },
+  "resource:bg-100": {
+    "summary": "8592a5482aa83e5ff7257b5ebed4b2a90921cdf3a68499c484601fa41b848ee3",
+    "detail": "0a74887cb4208dfe6dd32c43e53aa0ecdae21a76d1798a7e2802b19010b44ab2"
+  },
+  "resource:playcal": {
+    "summary": "69282489a58c8d147680b635ccc3da31367a05e1c2317470866478c5c30a87c0",
+    "detail": "034c64ff41b742db52f027ec023e76c32edd9c215bebc9ed5e1389b0269df1c4"
+  },
+  "resource:beckett-godot-mcp-lite": {
+    "summary": "1896e11840b3045c8139c750ff5b2a452c6e4f63a9d614ce6612100dc5b961e2",
+    "detail": "4ffaa01abd0c9422a0a83a53e2ed506ca483b7f1613c586228cfc3251178870c"
+  },
+  "resource:godotwright": {
+    "summary": "8fb8783ebe4abb69ce2f96c7c5d0dd3faf06199bbe598cd2abe33050ca956c5d",
+    "detail": "89f833de9c6ebebb563cae84297d60e30ba876d976877842055728d276a02a1a"
+  },
+  "resource:godot-offstage": {
+    "summary": "0ddcdb192d98a8a0e5df50a5fa66358379f1bb6f2baae7f4f1ef1896af4d23ee",
+    "detail": "b89a502f9789672e3309064f90e2144605572e105494403fc3d5a73cf8b13d83"
+  },
+  "resource:preponderous-playtester": {
+    "summary": "ceefe9aafd36084445d37254e7608fb81fdd942c2104f3e9a6ed5e679b87ef98",
+    "detail": "0fb0be35d4339ae96181e2b7e08e168400366ce9cd828d58bef9d7f555110a1c"
   }
 }
