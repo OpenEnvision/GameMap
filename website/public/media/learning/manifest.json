@@ -12278,6 +12278,48 @@
       "sha256": "b2a54fe1496e8a9f842c8d1b05ebbc796ab5c962185d9f7b4d712d4a11200320"
     },
     {
+      "id": "treasure-cove",
+      "src": "media/learning/treasure-cove.webp",
+      "alt": "Actual fictional 3D pirate arcade gameplay with a stylized boat, blue water, airborne ball, fort blocks and game score HUD.",
+      "caption": "Genuine creator-published active gameplay screenshot; no independent execution or completion claimed.",
+      "sourceUrl": "https://github.com/edonahue/pirate-arcade-web/blob/ce4a59effde3b50e893e62628d86e6a71d780e26/ASSET_CREDITS.md",
+      "origin": "creator-screenshot",
+      "originalImageUrl": "https://raw.githubusercontent.com/edonahue/pirate-arcade-web/ce4a59effde3b50e893e62628d86e6a71d780e26/public/images/screenshot-treasure-cove.png",
+      "reviewedAt": "2026-12-29",
+      "width": 1280,
+      "height": 720,
+      "bytes": 91954,
+      "sha256": "6b649c12cd0495b5c956ffe51cb11167c81c118df42c3517fa9aa6d94127aabe"
+    },
+    {
+      "id": "silicon-soul-shift",
+      "src": "media/learning/silicon-soul-shift.webp",
+      "alt": "Actual isometric 3D night-phase platform puzzle gameplay with luminous player, blue floating geometry, open portal and level HUD.",
+      "caption": "Genuine creator-published active gameplay screenshot; no independent execution or completion claimed.",
+      "sourceUrl": "https://silicon-soul.itch.io/shift",
+      "origin": "creator-screenshot",
+      "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNTM1ODczOC8zMjIzOTY1Mi5wbmc=/original/bH5trS.png",
+      "reviewedAt": "2026-12-29",
+      "width": 1280,
+      "height": 720,
+      "bytes": 39428,
+      "sha256": "f7a037a02a13aa38c07cb01ee3dbda5cd419642501c13a4df443886c7bf34677"
+    },
+    {
+      "id": "zero-g-grill",
+      "src": "media/learning/zero-g-grill.webp",
+      "alt": "Actual isometric space-diner gameplay with colorful diner, conveyor orders, burger/fries/drink graphics, ingredient bins and day/credit HUD.",
+      "caption": "Creator-published actual diner gameplay still; specific capture inputs unknown and no independent execution claimed.",
+      "sourceUrl": "https://github.com/jay2u/zero-g-grill/blob/f1f3db76c5047a356b3c309c56d3f88a303a9eb3/README.md",
+      "origin": "creator-screenshot",
+      "originalImageUrl": "https://raw.githubusercontent.com/jay2u/zero-g-grill/f1f3db76c5047a356b3c309c56d3f88a303a9eb3/docs/modern-rust-belt.jpg",
+      "reviewedAt": "2026-12-29",
+      "width": 1280,
+      "height": 720,
+      "bytes": 124914,
+      "sha256": "5be279cb23ffd0eedf9c1dac56cda229a8b70d0076818e80c6b547a524a8919c"
+    },
+    {
       "id": "raccoon-heist-claude",
       "src": "media/learning/raccoon-heist-claude.webp",
       "alt": "Raccoon Heist gameplay with a 3D backyard, the player raccoon, collectible loot, and a countdown HUD.",

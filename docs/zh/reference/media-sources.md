@@ -4,6 +4,14 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：12 月 29 日审阅的三款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Treasure Cove：[来源](https://github.com/edonahue/pirate-arcade-web/blob/ce4a59effde3b50e893e62628d86e6a71d780e26/ASSET_CREDITS.md)，[原图](https://raw.githubusercontent.com/edonahue/pirate-arcade-web/ce4a59effde3b50e893e62628d86e6a71d780e26/public/images/screenshot-treasure-cove.png), 审阅日期 2026-12-29。固定 README 列 MIT，但未独立确认项目整体许可文件；原创程序化美术及独立素材来源见 [ASSET_CREDITS](https://github.com/edonahue/pirate-arcade-web/blob/ce4a59effde3b50e893e62628d86e6a71d780e26/ASSET_CREDITS.md)。仅记录作者原图署名，不推断广泛美术复用。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/treasure-cove.webp)。原图 SHA-256 `1b24a4ef8c29fdaf0142d03e0c7d5ed195e1ce6d1c543e2b1d6ee9e98dc710dc`；审核帧 SHA-256 `bcfeef8d1be8a709542097da6e574c3def1b44d9a36bc348728f9ad626e5af16`。
+- SHIFT (Silicon Soul)：[来源](https://silicon-soul.itch.io/shift)，[原图](https://img.itch.zone/aW1hZ2UvNTM1ODczOC8zMjIzOTY1Mi5wbmc=/original/bH5trS.png), 审阅日期 2026-12-29。固定 LICENSE 为 MIT，© 2026 SHIFT 贡献者；作者说明未导入外部美术。仅记录作者原图署名，未获取游戏音频。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/silicon-soul-shift.webp)。原图 SHA-256 `27e3f1c455ab9d0a9fc3538651cfb8b665bec2111501d381489bd75f011cd33f`；审核帧 SHA-256 `07b16d44a91b0d18256a4f4ce2733eff535a51a46af27f3713d52215e8434b5a`。
+- Zero-G Grill：[来源](https://github.com/jay2u/zero-g-grill/blob/f1f3db76c5047a356b3c309c56d3f88a303a9eb3/README.md)，[原图](https://raw.githubusercontent.com/jay2u/zero-g-grill/f1f3db76c5047a356b3c309c56d3f88a303a9eb3/docs/modern-rust-belt.jpg), 审阅日期 2026-12-29。作者 Jan-Willem Korver（JW），固定 LICENSE 代码 MIT © 2026，原创程序化美术，Three.js MIT，Bungee/Pixelify Sans/Rubik 字体 SIL OFL1.1。作者明确排除专有歌曲和录音，未获取。原图完整等比归一至 1280×720，不裁切；不暗示广泛复用权。[WebP 预览](../../../website/public/media/learning/zero-g-grill.webp)。原图 SHA-256 `387e3d219a8e35dcb3030272d0729832aa2531444e65f19a6635094741c699eb`；审核帧 SHA-256 `eb985d2fe64cac392a110dbead6554720dba175c1dd44e4a85f6a68103a08215`。
+
 ## 游戏截图：12 月 29 日审阅的两款游戏作者截图
 
 作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。

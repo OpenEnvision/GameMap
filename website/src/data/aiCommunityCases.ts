@@ -34309,4 +34309,140 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "treasure-cove",
+    "title": "Treasure Cove",
+    "description": "A fictional pirate-themed 3D arcade game in the Pirate Arcade collection. Creator genuine gameplay frame shows a stylized sailboat on blue water, an airborne ball, broken fort blocks, score 320 and Outer Wall HUD.",
+    "engine": "Three.js / TypeScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author README explicitly credits Erich Donahue’s AI-assisted development workflow with OpenCode and free DeepSeek V4 and Nemotron models. Model names are author-stated workflow labels; no claim assigning individual assets to a specific model.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/edonahue/pirate-arcade-web/blob/ce4a59effde3b50e893e62628d86e6a71d780e26/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Treasure Cove",
+      "url": "https://github.com/edonahue/pirate-arcade-web",
+      "kind": "source",
+      "note": "Author screenshot capture script documents fresh browser and ordinary Enter/Space/arrow inputs for Treasure Cove; other game-specific seeded setup is excluded. Normal game seed generation, no direct stage setup on selected path per reviewed source; actual author Stage 1 frame, not independent runtime, audio or score reproduction."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/edonahue/pirate-arcade-web",
+      "scope": "unverified-project",
+      "note": "Pinned README lists MIT, but project-wide license file not independently established; original procedural artwork and separately credited sources in [ASSET_CREDITS](https://github.com/edonahue/pirate-arcade-web/blob/ce4a59effde3b50e893e62628d86e6a71d780e26/ASSET_CREDITS.md). Creator screenshot attribution only; no blanket art reuse grant."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/edonahue/pirate-arcade-web/blob/ce4a59effde3b50e893e62628d86e6a71d780e26/README.md",
+      "note": "Pinned author README explicitly credits Erich Donahue’s AI-assisted development workflow with OpenCode and free DeepSeek V4 and Nemotron models. Model names are author-stated workflow labels; no claim assigning individual assets to a specific model."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "treasure-cove",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "2b7229fbde7081dd4c83fd28bffd76f256aae12e73c0c7f9413398a6fb48329e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "silicon-soul-shift",
+    "title": "SHIFT (Silicon Soul)",
+    "description": "A fictional 3D day/night platform puzzle game. Author game frame shows an active Crossfire level 7, blue floating blocks, glowing lantern-like character, night-phase HUD and open portal.",
+    "engine": "Unity 6 / URP",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator itch.io and jam disclosure explicitly describe predominantly AI-assisted code, graphics, sounds and text. Specific coding client or model not established.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://silicon-soul.itch.io/shift",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: SHIFT (Silicon Soul)",
+      "url": "https://github.com/ahmedEl-shenawy/shift",
+      "kind": "source",
+      "note": "Creator itch.io gallery links pinned source and publishes active-game screenshot. Author README describes a separate playtest bot driving simulated input; exact selected capture inputs unknown, no evidence linking it to bot, direct state mutation or fixture setup. No independent runtime, audio, video, or completion claimed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/ahmedEl-shenawy/shift",
+      "scope": "unverified-project",
+      "note": "MIT pinned LICENSE, © 2026 SHIFT contributors; author states no imported art. Creator original screenshot attribution only; no game audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://silicon-soul.itch.io/shift",
+      "note": "Creator itch.io and jam disclosure explicitly describe predominantly AI-assisted code, graphics, sounds and text. Specific coding client or model not established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "silicon-soul-shift",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "2b7229fbde7081dd4c83fd28bffd76f256aae12e73c0c7f9413398a6fb48329e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "zero-g-grill",
+    "title": "Zero-G Grill",
+    "description": "A fictional isometric space-diner management game. Creator active-game still shows a colorful diner, a conveyor of virtual food orders and ingredient bins, Day 4/10, game time 16:40 and fictional credit and tip counters.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README credits Jan-Willem Korver (JW) for direction and design, Claude for code, sprites, 3D and testing. Author screenshot commit coauthors Claude Sonnet 5.5; specific coding client not established.",
+    "steps": [
+      "Review pinned creator README and exact author gameplay screenshot.",
+      "Observe the fictional diner and virtual food-order HUD; no independent run, actual cooking/business advice or audio."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/jay2u/zero-g-grill/blob/f1f3db76c5047a356b3c309c56d3f88a303a9eb3/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Zero-G Grill",
+      "url": "https://github.com/jay2u/zero-g-grill",
+      "kind": "source",
+      "note": "Author README labels selected screenshot modern Rust Belt diner gameplay; exact JPEG blob unchanged from author 1.16.0 screenshot commit fa1cd0e0b3fac073e1a3c63fa3a6e1b63a441bc5. Author reports manual phone play and Playwright real-day playtests. Exact selected capture procedure unknown. Known direct test fixture scripts write unrelated filenames and values/HUD differ, no causal evidence linking selected JPEG to fixture, injection not ruled out. Author-published actual game screenshot only; no independent execution, game audio or score reproduction."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/jay2u/zero-g-grill",
+      "scope": "unverified-project",
+      "note": "MIT original code © 2026 Jan-Willem Korver per pinned LICENSE; original procedural visuals and Three.js MIT, Bungee/Pixelify Sans/Rubik SIL OFL1.1 separate. Creator expressly excludes proprietary song and recording from MIT; audio not accessed. No blanket art reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/jay2u/zero-g-grill/blob/f1f3db76c5047a356b3c309c56d3f88a303a9eb3/README.md",
+      "note": "Pinned creator README credits Jan-Willem Korver (JW) for direction and design, Claude for code, sprites, 3D and testing. Author screenshot commit coauthors Claude Sonnet 5.5; specific coding client not established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "zero-g-grill",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "2b7229fbde7081dd4c83fd28bffd76f256aae12e73c0c7f9413398a6fb48329e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

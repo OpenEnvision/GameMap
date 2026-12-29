@@ -1345,4 +1345,8 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
 
   "bit-runner": ["other"],
   "tideway": ["codex","claude-model"],
+
+  "treasure-cove": ["opencode","deepseek-model","other"],
+  "silicon-soul-shift": ["other"],
+  "zero-g-grill": ["claude-model"],
 };

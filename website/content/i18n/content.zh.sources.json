@@ -19247,5 +19247,20 @@
     "description": "5bf5e388b8a3eaa14a6b812f3e7a1ada5db7aa8bcffca800ae8fe11bfafe4900",
     "aiUse": "2c5accfb35d0dd1962b469855cac9c0d82170b6cf14a2fdad087088e90d7eab4",
     "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:treasure-cove": {
+    "description": "b08fbf2ffb7a120d249b8feff4f38c1a1e70dff0a9ac3c7d67db265d3846c8a1",
+    "aiUse": "6ba9f93bee2f489dca63eef3e2186447b43d9095abb346397c33b5bfc765536b",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:silicon-soul-shift": {
+    "description": "c2113a85a77ef067d232a027b41e2ae1a0cf0531b644924d2dbb3859f9a2b40b",
+    "aiUse": "55a4fbd038d13dc157f1f971c4a93a161eb22a020fc1a02e467a20a1ba980f71",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:zero-g-grill": {
+    "description": "89340ab62d977094c5d2a5fd4ff35567fe312f8e77cabbc18de5658c0d8819b4",
+    "aiUse": "ac338e0739f3904d0a05160417360a73d1fa3e225429e1d4bdc9015955df89a8",
+    "steps": "a74c86f96275e329753061125a251e9beafc92cce2968b64d17a6cff5c020674"
   }
 }
