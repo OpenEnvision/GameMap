@@ -19197,5 +19197,55 @@
     "description": "cf12ab6cd42f29ae21369df39a2280c8fefe3a9caf4e6f76502d5d60a2440a29",
     "aiUse": "21d227fdb48abf935396884088cd9dedc43f5d8f77ae53651fdfd45147b63247",
     "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:skybreak": {
+    "description": "85361d8a922075b744c2e14a61e1c3abbef51b1b46b822598e4482d4a0098da6",
+    "aiUse": "9250c50f51293b5e682dfc0ca821065cc73edd563564e7fb959673659103ab5e",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:pangolin-rush-collection": {
+    "description": "a06a82a04540ce3d44a6810530fba485c7c2a5f3f338ddf12c820a213a1410ad",
+    "aiUse": "478ce5ec2f21a50775112ec2e255dc69ce34f60dcf5ce4f6cb92f479d364c792",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:night-shift-akure": {
+    "description": "a1818bca914ce99f33f3b79d2999e5bb2c228568df8990045911741b1fd9ae46",
+    "aiUse": "7105701c4a057439e7b087a1f3c8ac921ff8b46e629af9dd9f9c7c75f21fedb3",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:recall-or-fall": {
+    "description": "1284f5aeeae2930cfccd886ada4ea97327f20ef94c67a09023efdc714b476cc9",
+    "aiUse": "ca06aa660947c0d3a6ced2cc824423b55986a15c4a3bc34cf2b6109657960b54",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:two-shores": {
+    "description": "0f7efab7308710f44f43ca174f28add6205e0e223db71bf95caceb53e621b447",
+    "aiUse": "05033b5dc369d743b3dad194e53ea3232d4e46d2437c865c18f925f9e70550d1",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:dream-shift": {
+    "description": "b3325a0eb828ef08c8defe5954b4b5fc6386df4323f6a0a3265b3760c0b6a708",
+    "aiUse": "7d7d12a7fbeba3151540b805a18789122641b5bad15075c1eff8d2ad913840a6",
+    "steps": "db887957b5adc209dd5ce581e00d8cea3ce4b2efab124300b3c97f1b242ba644"
+  },
+  "example:island-shift-to-atlantis": {
+    "description": "996e38d717261aacfdaff744f6dbf15984320c179d4913a1d171c2bc18ec4b38",
+    "aiUse": "8c724379cf4e870023d868fd3cc98e6b36ce5e5db390a67766cf12ed33f9f545",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:beagle-chomp": {
+    "description": "9de777cb1d28c69b58f590257236ea92b0cd58aafdbf29313d21de0418fb5869",
+    "aiUse": "db3459ee029a7c67e3ffe2148540d3a5c76f1443bce07c9599eb378606a280f9",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:bit-runner": {
+    "description": "22586c084d2fbcf068a9ff841864e95dfc39741a42d8819749d5904c1b098474",
+    "aiUse": "9c6de1afb2ec74b30e133a921191db6188fa31ffb918f2cefefffb89cfd805e2",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:tideway": {
+    "description": "5bf5e388b8a3eaa14a6b812f3e7a1ada5db7aa8bcffca800ae8fe11bfafe4900",
+    "aiUse": "2c5accfb35d0dd1962b469855cac9c0d82170b6cf14a2fdad087088e90d7eab4",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
   }
 }

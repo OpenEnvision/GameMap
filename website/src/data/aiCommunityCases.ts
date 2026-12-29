@@ -33849,4 +33849,464 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "skybreak",
+    "title": "SKYBREAK",
+    "description": "A fictional comic-styled 3D city adventure. The creator screenshot shows a stylized character suspended in a virtual city near a giant character, yellow collectibles, touch-control graphics and course HUD.",
+    "engine": "Babylon.js / TypeScript / Vite",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README explicitly documents Codex as implementation and modification agent in the project workflow.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/hellowinners861/skybreak/blob/06971bf51bd97c5937ac81fae6de2201d57922ba/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: SKYBREAK",
+      "url": "https://github.com/hellowinners861/skybreak",
+      "kind": "source",
+      "note": "Author character-model documentation labels selected screenshot actual gameplay. Introduced in commit 7c269d15a2e6f8403d82ab4ccfac5a4266c44819 from author desktop/mobile browser playtesting; flight note documents normal UI input without direct position, velocity or progress writes. Historical author frame, specific inputs unknown; no independent runtime, real flight or wire guidance, audio or score claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/hellowinners861/skybreak",
+      "scope": "unverified-project",
+      "note": "Whole-project license not established. Author original self-built meshes, later generated surface textures disclosed; Babylon.js dependency separate. Creator image attribution only, no external models or broader reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/hellowinners861/skybreak/blob/06971bf51bd97c5937ac81fae6de2201d57922ba/README.md",
+      "note": "Pinned creator README explicitly documents Codex as implementation and modification agent in the project workflow."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "skybreak",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "de64ea27d529a836c22fcf55ab1ede6b1faf9fe185ce3a38aa0097b67ee12ed1",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "pangolin-rush-collection",
+    "title": "Pangolin Rush Collection",
+    "description": "A fictional retro speed-platformer collection with a 3D hub and four original games. The creator in-game screenshot shows green character Pip on a floating icy loop track, gold collectible rings, virtual score 50 and time 0:05.",
+    "engine": "HTML5 / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README and itch.io disclosure expressly credit Hark AI assistant for code, turfhumane for game design, characters and direction, and original character/art creation. Hark is not inferred to be a different code agent or model.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/turfhumane/pangolin-rush-collection/blob/40726efd8cfdd8ee6544806e209163db6ece3855/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Pangolin Rush Collection",
+      "url": "https://github.com/turfhumane/pangolin-rush-collection",
+      "kind": "source",
+      "note": "Official creator itch.io gallery links pinned collection and publishes an actual active 3D game frame. Exact capture inputs unknown; no independent runtime, game audio or actual driving guidance. This is one collection entry, not four separately admitted cases."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/turfhumane/pangolin-rush-collection",
+      "scope": "unverified-project",
+      "note": "MIT source code per pinned LICENSE; creator states original characters and artwork, separate broad artwork reuse grant not established. Creator screenshot attribution only."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/turfhumane/pangolin-rush-collection/blob/40726efd8cfdd8ee6544806e209163db6ece3855/README.md",
+      "note": "Pinned creator README and itch.io disclosure expressly credit Hark AI assistant for code, turfhumane for game design, characters and direction, and original character/art creation. Hark is not inferred to be a different code agent or model."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "pangolin-rush-collection",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "de64ea27d529a836c22fcf55ab1ede6b1faf9fe185ce3a38aa0097b67ee12ed1",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "night-shift-akure",
+    "title": "Night Shift (Akure)",
+    "description": "A fictional 3D roadside kiosk-management game set in a stylized Akure market. The actual author screenshot shows produce, cartoon characters, roadside stores, Workday 1 at 0:29 and fictional naira-denominated counters.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator itch.io explicitly discloses Aholo Lux3D text-to-3D for 3D models with manual optimization and placement; code, dialogue and puzzles AI-assisted under author review. Specific coding assistant/model not identified.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://josephjbassey.itch.io/night-shift",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Night Shift (Akure)",
+      "url": "https://github.com/Josephjbassey/night-shift",
+      "kind": "source",
+      "note": "Pinned author README directly publishes genuine active kiosk gameplay frame. Screenshot-related commit metadata identifies game images, exact capture inputs unknown. Author reports playtests, but no independently verified run or fixture evidence for selected frame. Fictional game counters only, no financial advice/audio."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Josephjbassey/night-shift",
+      "scope": "unverified-project",
+      "note": "Author itch.io states source code MIT but LICENSE and LICENSE.md absent at pinned source. No broad asset grant or AI-model redistribution license inferred. Creator image attribution only."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://josephjbassey.itch.io/night-shift",
+      "note": "Creator itch.io explicitly discloses Aholo Lux3D text-to-3D for 3D models with manual optimization and placement; code, dialogue and puzzles AI-assisted under author review. Specific coding assistant/model not identified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "night-shift-akure",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "0cccbeff009cfd4fcc07c58d8c4541e6dce013f8b6f331302d5d7e5635ff8b45",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "recall-or-fall",
+    "title": "Recall or Fall",
+    "description": "A fictional third-person 3D color-memory platformer. Creator press-kit gameplay shows a character on brightly colored floating tiles with a torii island in the distance, level 1 round 1/3, and five-second memorization countdown.",
+    "engine": "Godot / GDScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README explicitly discusses Codex implementation of round-controller/HUD flows, cleanup and regression checks under the team’s instructions, plus original Tripo character model.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Cai047/recall-or-fall/blob/fcc103b028f0ac87f995cc7431aaab49f42811ea/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Recall or Fall",
+      "url": "https://github.com/Cai047/recall-or-fall",
+      "kind": "source",
+      "note": "Pinned project README links same author press kit, where selected screenshot is explicitly labeled Level 1 memorization phase. Capture input unknown, no independent run, no video, audio or native installation. Actual active game screenshot."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Cai047/recall-or-fall",
+      "scope": "unverified-project",
+      "note": "Project-wide license not established. Creator notices original Tripo character, Johnny Rouddro animation clips adapted under Unlicense, Poly Haven CC0 rock/wood/sky, SceneCrate CC0 fern, original torii mesh and Oxanium SIL OFL1.1. Third-party terms separate; no general reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Cai047/recall-or-fall/blob/fcc103b028f0ac87f995cc7431aaab49f42811ea/README.md",
+      "note": "Pinned creator README explicitly discusses Codex implementation of round-controller/HUD flows, cleanup and regression checks under the team’s instructions, plus original Tripo character model."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "recall-or-fall",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "0cccbeff009cfd4fcc07c58d8c4541e6dce013f8b6f331302d5d7e5635ff8b45",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "two-shores",
+    "title": "Two Shores",
+    "description": "A fictional atmospheric 3D lake exploration game. Creator actual gameplay screenshot shows a small boat with cyan flame on moonlit reflective water, trees, glowing lights and game navigation controls.",
+    "engine": "Godot 4.7 / GDScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README explicitly credits Claude Code for code directed, tested and reviewed by Ashenfor; story, characters and creative choices by creator.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Ashenfor/two_shores/blob/eb8da2a7db92645f32994a8d31fb08f8c81c58a0/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Two Shores",
+      "url": "https://github.com/Ashenfor/two_shores",
+      "kind": "source",
+      "note": "Creator itch.io gallery publishes genuine game-view screenshot; pinned README links exact author page. Game has no timer or fail state by design. Capture input unknown; no independent runtime, audio, real boating or navigation advice."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Ashenfor/two_shores",
+      "scope": "unverified-project",
+      "note": "Whole-project license unconfirmed; root LICENSE variants absent per review; creator credits Quaternius fox CC0 separately. Creator screenshot attribution only; no general reuse grant implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Ashenfor/two_shores/blob/eb8da2a7db92645f32994a8d31fb08f8c81c58a0/README.md",
+      "note": "Pinned creator README explicitly credits Claude Code for code directed, tested and reviewed by Ashenfor; story, characters and creative choices by creator."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "two-shores",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "0cccbeff009cfd4fcc07c58d8c4541e6dce013f8b6f331302d5d7e5635ff8b45",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "dream-shift",
+    "title": "DREAM SHIFT",
+    "description": "A fictional surreal 3D dimension-shifting exploration game. Author actual first-person gameplay screenshot shows an underwater upside-down world with floating islands, geometric trees and an active shift/trip HUD.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author README and itch.io disclosure credit Michael Dembenski and Bit, Muse (Bit) AI-assisted code and AI-generated in-game textures; no other coding model/client inferred.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay still.",
+      "Observe the fictional world and game HUD; no independent run or game audio."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/dembenski/dream-shift/blob/99d663e78cd7a15fe1b095ae3287352481f942b0/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: DREAM SHIFT",
+      "url": "https://github.com/dembenski/dream-shift",
+      "kind": "source",
+      "note": "Official creator itch.io gallery publishes actual active first-person gameplay under former SHIFT TRIP title visible in this frame; pinned README records rename to DREAM SHIFT. Exact capture inputs unknown, no independent runtime, actual substance use claim or game audio/video."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/dembenski/dream-shift",
+      "scope": "unverified-project",
+      "note": "Project-wide license not established; LICENSE variants absent at pin. AI-assisted in-game textures disclosed by author, Three.js separately vendored. No broad image reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/dembenski/dream-shift/blob/99d663e78cd7a15fe1b095ae3287352481f942b0/README.md",
+      "note": "Pinned author README and itch.io disclosure credit Michael Dembenski and Bit, Muse (Bit) AI-assisted code and AI-generated in-game textures; no other coding model/client inferred."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "dream-shift",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "0cccbeff009cfd4fcc07c58d8c4541e6dce013f8b6f331302d5d7e5635ff8b45",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "island-shift-to-atlantis",
+    "title": "Island Shift to Atlantis",
+    "description": "A fictional isometric 3D pirate board game. The creator active-game image shows a block-style hexagonal island, cartoon figures, two ships and highlighted game tiles during Captain Beard’s turn with three actions remaining.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author GitHub and itch.io disclosure credit Claude Code development partnership including rules, 3D rendering, UI, bots, tests and code-created block models and animations.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/tatiramosux/island-shift-to-atlantis/blob/9bee08566562b5d676d4113c9af3c98e3bc1792d/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Island Shift to Atlantis",
+      "url": "https://github.com/tatiramosux/island-shift-to-atlantis",
+      "kind": "source",
+      "note": "Official creator itch.io page links pinned source and publishes genuine active board gameplay. Exact capture input unknown; no independent runtime, online rooms, audio, native packages or completion claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/tatiramosux/island-shift-to-atlantis",
+      "scope": "unverified-project",
+      "note": "MIT author source per pinned LICENSE by Tatiane Ramos; Three.js MIT, Lucide ISC and Google Fonts SIL OFL credited separately. Creator screenshot attribution only."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/tatiramosux/island-shift-to-atlantis/blob/9bee08566562b5d676d4113c9af3c98e3bc1792d/README.md",
+      "note": "Pinned author GitHub and itch.io disclosure credit Claude Code development partnership including rules, 3D rendering, UI, bots, tests and code-created block models and animations."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "island-shift-to-atlantis",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "e629272e82aa23a01aef99f6630e55aa72280a732b5a0cb6a85edfb0d4808616",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "beagle-chomp",
+    "title": "Beagle Chomp",
+    "description": "A fictional 3D maze arcade game. The creator mobile gameplay screenshot shows a green hedge maze with small cartoon characters, biscuit collectibles and the Map 1, score and shield HUD.",
+    "engine": "Three.js / TypeScript / Vite",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README explicitly states the entire game was built in collaboration with Claude Code.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/nunoamorim99/beagle-chomp/blob/ecfe374942e7ab4ab9d507f75dc24478481c5aea/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Beagle Chomp",
+      "url": "https://github.com/nunoamorim99/beagle-chomp",
+      "kind": "source",
+      "note": "Creator README publishes genuine gameplay-phone.webp. Author screenshot commit 6397455b3473ff1e34e6f96174e773ea79996bb6 includes scripts/_scratch-readme-media.ts: selected capture follows normal Play, skip tutorial, wait Ready and ordinary arrow inputs Left, Up, Right, Up, Left before screenshot; no direct game-state setters in selected path. Author local disposable signup/cleanup only, not replicated. No independent runtime, account, game audio or score reproduction; other board-preview frames excluded."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/nunoamorim99/beagle-chomp",
+      "scope": "unverified-project",
+      "note": "MIT author code per pinned README; original procedural meshes/textures, brand rights excluded from code license. Unseen third-party reference photos not included in creator frame as separate assets; no logo visible. Creator gameplay image attribution only, no broader artwork reuse license inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/nunoamorim99/beagle-chomp/blob/ecfe374942e7ab4ab9d507f75dc24478481c5aea/README.md",
+      "note": "Pinned creator README explicitly states the entire game was built in collaboration with Claude Code."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "beagle-chomp",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "e629272e82aa23a01aef99f6630e55aa72280a732b5a0cb6a85edfb0d4808616",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "bit-runner",
+    "title": "Bit Runner",
+    "description": "A fictional neon 3D numerical runner. Creator actual active-game screenshot shows score 28, binary 0111 representing seven, a virtual numerical gate and a colorful geometric city street.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README explicitly states AI assistance for coding; creator jam submission disclosure states AI played a major role in programming. Specific model/client unknown.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/wrenly40/bit-runner/blob/c881652b6080e101d435dae2aedc5fa18b2890e4/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Bit Runner",
+      "url": "https://github.com/wrenly40/bit-runner",
+      "kind": "source",
+      "note": "Official creator itch.io gallery publishes actual active runner game frame and links pinned source. Exact capture input unknown; no independent runtime, score reproduction, game audio, or other media accessed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/wrenly40/bit-runner",
+      "scope": "unverified-project",
+      "note": "Project-wide license not established; LICENSE variants absent at pin. Author describes original code-generated visuals and separate vendored Three.js. Creator screenshot attribution only."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/wrenly40/bit-runner/blob/c881652b6080e101d435dae2aedc5fa18b2890e4/README.md",
+      "note": "Pinned creator README explicitly states AI assistance for coding; creator jam submission disclosure states AI played a major role in programming. Specific model/client unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "bit-runner",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "d86eba0968523d2e9a8fbefcf81cb931ca86f5a0d8daf7897ff24cd0912d2c93",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "tideway",
+    "title": "Tideway",
+    "description": "A fictional 3D watercraft exploration game set in a reconstructed Sydney Harbour. Creator screenshot shows a fictional rider, water reflections, bridge silhouette and Cruise game HUD with virtual gate 02/37 and 20.01 seconds.",
+    "engine": "Godot 4.5.1 / Blender",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator Peike Li’s pinned README credits Astra + Fable (Codex + Claude), Blender and Godot 4.5.1 for programming, artwork and testing. Author model-family labels preserved, no more specific model version inferred.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/GoGoDuck912/Tideway/blob/5a7f20efad6f273aae243bde379ddaad925c5fb9/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Tideway",
+      "url": "https://github.com/GoGoDuck912/Tideway/releases/download/v0.15.0/Tideway-0.15.0-macOS-arm64.zip",
+      "kind": "download",
+      "note": "Official author GitHub Releases stable tag v0.15.0, published 2026-12-22, lists Tideway-0.15.0-macOS-arm64.zip (1,492,561,383 bytes; metadata digest sha256:dbbb984563cfb0a8ceb0be6c4c09bb81b70350fc161f027703e92773a2a077b6), author reports locally signed/not notarized. Release metadata only; no package download, install or execution. Same-author blog records ordinary integrated Cruise route, selected gate frame and automatic steering/camera as game mode; exact original still, no independent runtime or release parity. Fictional game, not for real navigation; no audio/video accessed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/GoGoDuck912/Tideway",
+      "scope": "unverified-project",
+      "note": "Peike Li original code, tools and shaders MIT only, not artwork/geodata. Author [full credits](https://github.com/GoGoDuck912/Tideway/blob/5a7f20efad6f273aae243bde379ddaad925c5fb9/THIRD_PARTY_NOTICES.md): © OpenStreetMap contributors [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/); © Department Customer Service, NSW Spatial Services DEM [CC BY 3.0 AU](https://creativecommons.org/licenses/by/3.0/au/), © State of New South Wales Department of Customer Service imagery/cadastre reference; Wilson, Kaya Max and Power, Hannah E (2018), University of Newcastle [PANGAEA data](https://doi.org/10.1594/PANGAEA.885014) [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); NSW DPI Fisheries macrophytes and WRI/Meta canopy maps [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), USGS elevation courtesy, Microsoft building footprints CDLA Permissive 2.0, Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by EU and ESA; modified Sentinel data 2025/2026. Nick Reinhardt [Opera House mesh](https://sketchfab.com/3d-models/sydney-opera-house-317b2d540f0a4f7e8d87dd3b0372712d) CC BY 4.0 adapted by author; MakeHuman Community/MPFB, ambientCG, Poly Haven CC0; original and generated fictional art and trademarks separate. All detailed surface asset author credits in pinned notices, no audio accessed. No blanket MIT on screenshots."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/GoGoDuck912/Tideway/blob/5a7f20efad6f273aae243bde379ddaad925c5fb9/README.md",
+      "note": "Creator Peike Li’s pinned README credits Astra + Fable (Codex + Claude), Blender and Godot 4.5.1 for programming, artwork and testing. Author model-family labels preserved, no more specific model version inferred."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "tideway",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "d86eba0968523d2e9a8fbefcf81cb931ca86f5a0d8daf7897ff24cd0912d2c93",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

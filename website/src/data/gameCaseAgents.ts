@@ -1331,4 +1331,18 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "endspiel": ["claude-code"],
 
   "rune-ascent": ["claude-code"],
+
+  "skybreak": ["codex"],
+  "pangolin-rush-collection": ["other"],
+
+  "night-shift-akure": ["other"],
+  "recall-or-fall": ["codex"],
+  "two-shores": ["claude-code"],
+  "dream-shift": ["other"],
+
+  "island-shift-to-atlantis": ["claude-code"],
+  "beagle-chomp": ["claude-code"],
+
+  "bit-runner": ["other"],
+  "tideway": ["codex","claude-model"],
 };
