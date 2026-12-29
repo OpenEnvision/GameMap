@@ -21,7 +21,9 @@ function cover(media?: LearningMedia) {
 function cardEntries(content: ReturnType<typeof contentFor>) {
   const { linked, imported, native } = exampleGames(content);
   function screenshot({ key, locale }: ContentEntry) {
-    const capture = sources.gameplayScreenshots?.[key];
+    const capture =
+      sources.gameplayScreenshots?.[key] ??
+      sources.staticThreejsGameplay?.[key];
     return capture && localizeGameplayMedia(capture.media, locale || "en");
   }
   return [

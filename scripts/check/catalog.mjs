@@ -1,3 +1,4 @@
+import { verifyStaticThreejsGameplay } from "../lib/threejs-gameplay-media.mjs";
 import { validateSourceDemoScope } from "../lib/round5-media.mjs";
 import { inspectMp4 } from "../lib/mp4.mjs";
 import assert from "node:assert/strict";
@@ -64,6 +65,14 @@ const frozenDemoBaselines =
       ).baselineDemos;
 // Source checks work on a clean clone; --built additionally verifies local build output.
 const checkBuilt = process.argv.includes("--built");
+const staticGameplayCount = await verifyStaticThreejsGameplay(
+  fileURLToPath(new URL("../../", import.meta.url)),
+  { built: checkBuilt },
+);
+console.log(
+  `Static Three.js gameplay checks passed: ${staticGameplayCount} reviewed creator images.`,
+);
+
 const records = validate(await loadCatalog());
 const expected = JSON.stringify(records, null, 2) + "\n";
 for (const path of [

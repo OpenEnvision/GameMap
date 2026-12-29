@@ -21,7 +21,12 @@ import { publicAsset } from "../src/publicAsset";
 import { localizedPath } from "./locale";
 import { gameListingAliases, researchExampleListings } from "./research-games";
 import { indexResourceExamples } from "./example-resource-links";
-import { anyPageCoverSchema, gameplayMediaSchema } from "./contracts";
+import {
+  anyPageCoverSchema,
+  gameplayMediaSchema,
+  staticThreejsGameplaySchema,
+} from "./contracts";
+import type { StaticThreejsGameplayMedia } from "./contracts";
 import type { GameplayMedia } from "../src/data/gameplayScreenshots";
 import { pageCoverAlt } from "./media";
 import {
@@ -122,11 +127,21 @@ export function collectDemos(sources: ContentSources): DemoContent[] {
 
 function appendGameplayScreenshot(
   entry: ContentEntry,
-  media: LearningMedia | GameplayMedia,
-  sourceKey: "learningMedia" | "researchGameMedia" | "gameplayScreenshots",
+  media: LearningMedia | GameplayMedia | StaticThreejsGameplayMedia,
+  sourceKey:
+    | "learningMedia"
+    | "researchGameMedia"
+    | "gameplayScreenshots"
+    | "staticThreejsGameplay",
 ) {
+  const completeDb =
+    sourceKey !== "staticThreejsGameplay" && "provenance" in media
+      ? gameplayMediaSchema.parse(media)
+      : undefined;
   const complete =
-    "provenance" in media ? gameplayMediaSchema.parse(media) : undefined;
+    sourceKey === "staticThreejsGameplay"
+      ? staticThreejsGameplaySchema.parse(media)
+      : completeDb;
   if (!complete)
     assertKeys(media, learningMediaKeys, `${sourceKey}:${entry.id}`);
   entry.blocks.push({
@@ -146,7 +161,7 @@ function appendGameplayScreenshot(
           ? "GameMap local capture"
           : "GameMap browser capture",
   });
-  if (media.capturedAt)
+  if ("capturedAt" in media && media.capturedAt)
     entry.blocks.push({
       type: "text",
       field: "captureDate",
@@ -175,14 +190,18 @@ function appendGameplayScreenshot(
         section: "provenance",
         label: "Screenshot source files",
         items: [
-          {
-            label: "Preserved original screenshot",
-            url: publicAsset(complete.original.src),
-          },
-          {
-            label: "Complete screenshot frame",
-            url: publicAsset(complete.frame.src),
-          },
+          ...(completeDb
+            ? [
+                {
+                  label: "Preserved original screenshot",
+                  url: publicAsset(completeDb.original.src),
+                },
+                {
+                  label: "Complete screenshot frame",
+                  url: publicAsset(completeDb.frame.src),
+                },
+              ]
+            : []),
           {
             label: "Screenshot provenance",
             url: publicAsset(complete.provenance.src),
@@ -492,6 +511,39 @@ export function createRegistry(sources: ContentSources): ContentRegistry {
       `Duplicate gameplay screenshot: ${key}`,
     );
     appendGameplayScreenshot(entry, value.media, "gameplayScreenshots");
+    if (value.archivedPageCover) {
+      const cover = anyPageCoverSchema.parse(value.archivedPageCover);
+      entry.blocks.push({
+        type: "links",
+        field: "archivedPageCover",
+        section: "provenance",
+        label:
+          cover.origin === "catalog-page-capture"
+            ? "Earlier GameMap page screenshot"
+            : "Earlier project page screenshot",
+        items: [
+          {
+            label: "Original page capture",
+            url: publicAsset(cover.original.src),
+          },
+        ],
+      });
+    }
+  }
+  // Only the Git provider supplies this map; DB assembly retains its own complete media.
+  for (const [key, value] of Object.entries(
+    sources.staticThreejsGameplay || {},
+  )) {
+    const entry = keys.get(key);
+    check(
+      entry && entry.kind === "threejs-game",
+      `Orphan static gameplay: ${key}`,
+    );
+    check(
+      !entry.blocks.some((block) => block.field === "gameplay"),
+      `Duplicate gameplay screenshot: ${key}`,
+    );
+    appendGameplayScreenshot(entry, value.media, "staticThreejsGameplay");
     if (value.archivedPageCover) {
       const cover = anyPageCoverSchema.parse(value.archivedPageCover);
       entry.blocks.push({

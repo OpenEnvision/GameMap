@@ -34,9 +34,18 @@ import { learningMedia } from "../src/data/learningMedia";
 import { researchGameMedia } from "../src/data/researchGameMedia";
 import { gameplayScreenshots } from "../src/data/gameplayScreenshots";
 import { pageCovers } from "../src/data/pageCovers";
+import staticThreejsGameplayData from "../../data/segments/approved-threejs-gameplay-media.json";
+import { staticThreejsGameplayAttachments } from "./git-threejs-gameplay";
 import { editorial } from "../src/data/editorial";
 import identityData from "../src/data/resourceIdentities.json";
 import type { ResourceIdentity } from "../src/data/resourceIdentities";
+
+const staticAttachments = staticThreejsGameplayAttachments(
+  threejsGames,
+  staticThreejsGameplayData,
+  pageCovers,
+  gameplayScreenshots,
+);
 
 /** Git authoring provider. Release builds replace the facade, never merge these rows. */
 export const sources = {
@@ -68,11 +77,13 @@ export const sources = {
   projectMedia,
   learningMedia,
   researchGameMedia,
-  pageCovers,
+  pageCovers: staticAttachments.pageCovers,
+  staticThreejsGameplay: staticAttachments.gameplay,
   gameplayScreenshots,
   editorial,
   identities: identityData as Record<string, ResourceIdentity>,
 };
-export type ContentSources = typeof sources & {
+export type ContentSources = Omit<typeof sources, "staticThreejsGameplay"> & {
+  staticThreejsGameplay?: typeof sources.staticThreejsGameplay;
   pathDefinitions?: Record<Dimension, PathContent>;
 };

@@ -599,6 +599,18 @@ export const gameplayMediaSchema = learningMediaSchema.extend({
     }),
   }),
 });
+/** Static creator evidence keeps original and frame bytes in private review storage. */
+export const staticThreejsGameplaySchema = gameplayMediaSchema
+  .omit({ original: true, frame: true, capturedAt: true })
+  .extend({
+    origin: z.literal("creator-screenshot"),
+    originalImageUrl: url,
+    original: gameplayMediaSchema.shape.original.omit({ src: true }),
+    frame: gameplayMediaSchema.shape.frame.omit({ src: true }),
+  });
+export type StaticThreejsGameplayMedia = z.infer<
+  typeof staticThreejsGameplaySchema
+>;
 /** Distinct from reviewed gameplay media; historical screenshot contracts stay unchanged. */
 export const pageCoverSchema = z.strictObject({
   kind: z.literal("page-cover"),
