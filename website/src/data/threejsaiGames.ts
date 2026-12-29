@@ -6135,15 +6135,15 @@ export const threejsaiGames: LearningPath[] = [
       kind: "disclosure",
     },
     demo: {
-      label: "Open game",
+      label: "Play INK TIDE",
       url: "https://wave-racer.vercel.app/",
-      kind: "reference",
-      note: "Creator: Vyom. Links to the published game page.",
+      kind: "playable",
+      note: "Creator: Vyom. Fresh exact author HTML/app/three HTTP responses verified by hash and replayed at their exact author URLs in an isolated browser after the direct route fetch failed. Audio, voice and devices blocked before scripts. Natural countdown wait followed by one ordinary W press; speed display 0→4 in fictional game HUD, lap1/3 unchanged. No lap completion claim.",
     },
     source: {
       label: "Open game",
       url: "https://wave-racer.vercel.app/",
-      scope: "project-reference",
+      scope: "unverified-project",
       note: "Published game link.",
     },
     evidence: {

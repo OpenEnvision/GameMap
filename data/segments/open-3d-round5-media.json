@@ -26353,6 +26353,744 @@
       "rights": "Image rights remain with the original creator and respective rights holders; no blanket reuse license is asserted.",
       "sha256": "77fba3809a741ae1896b6af55d6263f4592c319483bd03e78f0ec36229cebd80",
       "bytes": 117176
+    },
+    {
+      "id": "open3d-realms",
+      "title": "Hexcrown (Source Directory)",
+      "media": {
+        "src": "media/learning/open3d-realms.webp",
+        "alt": "Round-one battle against boars, with selected spearmen, highlighted movement hexes and battle action controls.",
+        "caption": "Creator-published gameplay screenshot. Round-one battle against boars, with selected spearmen, highlighted movement hexes and battle action controls.",
+        "sourceUrl": "https://zjgkkn.itch.io/hexcrown",
+        "origin": "creator-screenshot",
+        "reviewedAt": "2026-12-25",
+        "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNTM0MTgyMi8zMjEyMjcwOS5wbmc=/original/HA5xwO.png",
+        "width": 1280,
+        "height": 720
+      },
+      "evidence": {
+        "originalSHA256": "07cae91ef0eabd907fc2c9a6ee67375af9e78b955448d69988755f4f1c236ce1",
+        "sourceFrameSHA256": "47739dadf56c6b997a0d8659f92e05784699baba9ecf51297b0f52c5dafd9fdb",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "originalFormat": "png",
+        "frameIndex": 0,
+        "sourceFrames": 1,
+        "visualFinding": "Round-one battle against boars, with selected spearmen, highlighted movement hexes and battle action controls.",
+        "priorMissingReview": {
+          "id": "open3d-realms",
+          "status": "research-incomplete",
+          "reason": "The author itch.io listing labels Windows and Linux downloads and embeds an external video, not a browser game. No native release was run and no browser gameplay frame was verified there.",
+          "checkedSources": [
+            {
+              "url": "https://zjgkkn.itch.io/hexcrown",
+              "checkedAt": "2026-11-18",
+              "result": "The author game page explicitly labels downloadable Windows and Linux builds and lists hexcrown-windows.zip and hexcrown-linux.zip, each 1 GB."
+            },
+            {
+              "url": "https://www.reddit.com/r/aigamedev/comments/1xuc48f/please_rate_my_free_hobby_project/",
+              "checkedAt": "2026-11-18",
+              "result": "Author post links both this itch game and the matching kvladsrc/gym games/realms source path."
+            },
+            {
+              "url": "https://raw.githubusercontent.com/kvladsrc/gym/HEAD/README.md",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/kvladsrc/gym",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/kvladsrc/gym/releases",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://www.reddit.com/r/aigamedev/comments/1xuc48f/please_rate_my_free_hobby_project/",
+              "checkedAt": "2026-11-18",
+              "result": "Public retrieval failed: getaddrinfo EAI_AGAIN www.reddit.com"
+            },
+            {
+              "url": "https://www.reddit.com/r/aigamedev/comments/1xuc48f/please_rate_my_free_hobby_project/",
+              "checkedAt": "2026-11-18",
+              "result": "Static author page retrieved and inspected; gameplay rendering was not verified and this is not a playable decision."
+            },
+            {
+              "url": "https://zjgkkn.itch.io/hexcrown",
+              "checkedAt": "2026-11-18",
+              "result": "Static author page retrieved and inspected; gameplay rendering was not verified and this is not a playable decision."
+            },
+            {
+              "url": "https://github.com/kvladsrc/gym/tree/main/games/realms",
+              "checkedAt": "2026-11-18",
+              "result": "Recorded source-review outcome: research-incomplete."
+            },
+            {
+              "url": "https://www.reddit.com/r/aigamedev/comments/1xuc48f/please_rate_my_free_hobby_project/",
+              "checkedAt": "2026-11-18",
+              "result": "Public page text retrieved and inspected for publication evidence; actual gameplay rendering was not verified by this text retrieval."
+            },
+            {
+              "url": "https://zjgkkn.itch.io/hexcrown",
+              "checkedAt": "2026-11-18",
+              "result": "Public page text retrieved and inspected for publication evidence; actual gameplay rendering was not verified by this text retrieval."
+            },
+            {
+              "url": "https://api.github.com/repos/kvladsrc/gym/git/trees/main?recursive=1",
+              "checkedAt": "2026-11-19",
+              "result": "Public GitHub recursive source listing (non-truncated, 4234 repository entries): inventoried 87 tracked raster/video path(s) within games/realms. Listing alone does not establish what those images show, release eligibility, or browser rendering."
+            },
+            {
+              "url": "https://zjgkkn.itch.io/hexcrown",
+              "checkedAt": "2026-11-30",
+              "result": "The author itch.io listing labels Windows and Linux downloads and embeds an external video, not a browser game. No native release was run and no browser gameplay frame was verified there."
+            }
+          ]
+        }
+      },
+      "processing": {
+        "fit": "contain",
+        "width": 1280,
+        "height": 720,
+        "crop": false,
+        "generatedSceneContent": false
+      },
+      "rights": "Copyright remains with the original creator; no reuse license is asserted.",
+      "sha256": "081c081ab83255381765c001a831191e0baca47e7b374f1d09dc292ff645578f",
+      "bytes": 114738
+    },
+    {
+      "id": "open3d-death-and-taxes",
+      "title": "Death And Taxes",
+      "media": {
+        "src": "media/learning/open3d-death-and-taxes.webp",
+        "alt": "A grid-based three-dimensional city under attack, with an incoming red projectile trail, blue defenses and a bright explosion effect.",
+        "caption": "Creator-published gameplay screenshot. A grid-based three-dimensional city under attack, with an incoming red projectile trail, blue defenses and a bright explosion effect.",
+        "sourceUrl": "https://github.com/js13kGames/death-and-taxes/blob/a2f6bfe143cc80ef03a9d77b4292abd4e83825bd/README.md",
+        "origin": "creator-screenshot",
+        "reviewedAt": "2026-12-25",
+        "originalImageUrl": "https://raw.githubusercontent.com/js13kGames/death-and-taxes/a2f6bfe143cc80ef03a9d77b4292abd4e83825bd/screenshot-400x250.png",
+        "width": 1280,
+        "height": 720
+      },
+      "evidence": {
+        "originalSHA256": "fa15cad686cd0d30d4a2091a8157ba644117f897e46fefe99cfbe68b0bf09264",
+        "sourceFrameSHA256": "231970ff13bcd20f3c35373dbec4200d55aff070f892b86a836c2dd172aab3d7",
+        "sourceWidth": 400,
+        "sourceHeight": 250,
+        "originalFormat": "png",
+        "frameIndex": 0,
+        "sourceFrames": 1,
+        "visualFinding": "A grid-based three-dimensional city under attack, with an incoming red projectile trail, blue defenses and a bright explosion effect.",
+        "priorMissingReview": {
+          "id": "open3d-death-and-taxes",
+          "status": "research-incomplete",
+          "reason": "No qualifying screenshot has completed visual/provenance review in this pass. Recorded sources are real checks, not a claim that the creator has no images. The browser page displayed instructions requiring a VR headset and two controllers. VR was not started and no device permissions were granted.",
+          "checkedSources": [
+            {
+              "url": "https://raw.githubusercontent.com/js13kGames/death-and-taxes/HEAD/README.md",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/js13kGames/death-and-taxes",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/js13kGames/death-and-taxes/releases",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://raw.githubusercontent.com/js13kGames/death-and-taxes/HEAD/README.md",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieved with HTTP 200; cached repository evidence alone does not establish a release or visually verified screenshot."
+            },
+            {
+              "url": "https://github.com/js13kGames/death-and-taxes",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieved with HTTP 200; cached repository evidence alone does not establish a release or visually verified screenshot."
+            },
+            {
+              "url": "https://github.com/js13kGames/death-and-taxes/releases",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieved with HTTP 200; cached repository evidence alone does not establish a release or visually verified screenshot."
+            },
+            {
+              "url": "https://raw.githubusercontent.com/js13kGames/death-and-taxes/master/screenshot-400x250.png",
+              "checkedAt": "2026-11-19",
+              "result": "Viewed exact linked 400×250 original. A grid, 3D scene objects and editor axes are visible; no playable gameplay demonstrated."
+            },
+            {
+              "url": "https://api.github.com/repos/js13kGames/death-and-taxes/git/trees/HEAD?recursive=1",
+              "checkedAt": "2026-11-19",
+              "result": "Inspected complete author repository tree (39 items); inventoried 4 tracked raster/video paths. Inventory does not itself prove eligible screenshots, installable binaries or game rendering."
+            },
+            {
+              "url": "https://api.github.com/repos/js13kGames/death-and-taxes",
+              "result": "HTTP 200. Official metadata proves creator chanibal/js13k-2021 is the exact original of this 2021 contest WebXR game, not the commercial same-title game.",
+              "checkedAt": "2026-11-19"
+            },
+            {
+              "url": "https://github.com/chanibal/js13k-2021",
+              "result": "Focused author-site and original-project discovery did not establish a newly attributable gameplay original. Current published source describes exact contest game; unrelated commercial images not used.",
+              "checkedAt": "2026-11-19"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/js13kGames/death-and-taxes/master/screenshot-400x250.png",
+              "result": "Retained prior exact visual rejection: scene editor grid/axes and objects, no clear gameplay scene. No repeat image fetch.",
+              "checkedAt": "2026-11-19"
+            },
+            {
+              "url": "https://play.js13kgames.com/death-and-taxes/",
+              "checkedAt": "2026-11-30",
+              "result": "The browser page displayed instructions requiring a VR headset and two controllers. VR was not started and no device permissions were granted."
+            }
+          ]
+        }
+      },
+      "processing": {
+        "fit": "contain",
+        "width": 1280,
+        "height": 720,
+        "crop": false,
+        "generatedSceneContent": false
+      },
+      "rights": "Copyright remains with the original creator; no reuse license is asserted.",
+      "sha256": "3d17984ef3be4354d9f12f2b8341aa6b2895f22b2fe20419eaa63e7d0490c101",
+      "bytes": 80278
+    },
+    {
+      "id": "jam-wild-and-free",
+      "title": "Wild & Free",
+      "media": {
+        "src": "media/learning/jam-wild-and-free.webp",
+        "alt": "A space combat scene with asteroid debris, moving drones, colored weapon trails, an explosion and score, nest and drone counters.",
+        "caption": "Creator-published gameplay screenshot. A space combat scene with asteroid debris, moving drones, colored weapon trails, an explosion and score, nest and drone counters.",
+        "sourceUrl": "https://irmoz.itch.io/ai-wild-free",
+        "origin": "creator-screenshot",
+        "reviewedAt": "2026-12-25",
+        "originalImageUrl": "https://img.itch.zone/aW1hZ2UvMjUxOTc3LzEyMTg1OTIuanBn/original/6%2BJiiJ.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "evidence": {
+        "originalSHA256": "d2918175051408aac129a2b5b91916fadc1948b64248d2657a36f34a5fc01c4e",
+        "sourceFrameSHA256": "5e8192993bd3f9f6a14654dbb5c864930fe45bb1cdc2a387a8e9d4e710c3908e",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "originalFormat": "jpeg",
+        "frameIndex": 0,
+        "sourceFrames": 1,
+        "visualFinding": "A space combat scene with asteroid debris, moving drones, colored weapon trails, an explosion and score, nest and drone counters.",
+        "creatorRepoLink": "https://github.com/kyzfrintin/Wild-Free",
+        "priorMissingReview": {
+          "id": "jam-wild-and-free",
+          "status": "research-incomplete",
+          "reason": "Research incomplete or access-limited: New cached repository/README/release checks: https://github.com/kyzfrintin/Wild-Free (HTTP 200); https://raw.githubusercontent.com/kyzfrintin/Wild-Free/HEAD/README.md (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases/tag/a0.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (33 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources.",
+          "checkedSources": [
+            {
+              "url": "https://raw.githubusercontent.com/kyzfrintin/Wild-Free/HEAD/README.md",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/kyzfrintin/Wild-Free",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/kyzfrintin/Wild-Free/releases",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/kyzfrintin/Wild-Free",
+              "checkedAt": "2026-11-18",
+              "result": "New cached repository/README/release checks: https://github.com/kyzfrintin/Wild-Free (HTTP 200); https://raw.githubusercontent.com/kyzfrintin/Wild-Free/HEAD/README.md (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases/tag/a0.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (33 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
+            },
+            {
+              "url": "https://raw.githubusercontent.com/kyzfrintin/Wild-Free/HEAD/README.md",
+              "checkedAt": "2026-11-18",
+              "result": "New cached repository/README/release checks: https://github.com/kyzfrintin/Wild-Free (HTTP 200); https://raw.githubusercontent.com/kyzfrintin/Wild-Free/HEAD/README.md (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases/tag/a0.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (33 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
+            },
+            {
+              "url": "https://github.com/kyzfrintin/Wild-Free/releases",
+              "checkedAt": "2026-11-18",
+              "result": "New cached repository/README/release checks: https://github.com/kyzfrintin/Wild-Free (HTTP 200); https://raw.githubusercontent.com/kyzfrintin/Wild-Free/HEAD/README.md (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases/tag/a0.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (33 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
+            },
+            {
+              "url": "https://github.com/kyzfrintin/Wild-Free/releases/tag/a0.3",
+              "checkedAt": "2026-11-18",
+              "result": "New cached repository/README/release checks: https://github.com/kyzfrintin/Wild-Free (HTTP 200); https://raw.githubusercontent.com/kyzfrintin/Wild-Free/HEAD/README.md (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases/tag/a0.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (33 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
+            },
+            {
+              "url": "https://github.com/kyzfrintin/Wild-Free/releases/tag/a0.3",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/kyzfrintin/Wild-Free",
+              "checkedAt": "2026-11-18",
+              "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
+            },
+            {
+              "url": "https://raw.githubusercontent.com/kyzfrintin/Wild-Free/HEAD/README.md",
+              "checkedAt": "2026-11-18",
+              "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
+            },
+            {
+              "url": "https://github.com/kyzfrintin/Wild-Free/releases",
+              "checkedAt": "2026-11-18",
+              "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
+            },
+            {
+              "url": "https://github.com/kyzfrintin/Wild-Free/releases/tag/a0.3",
+              "checkedAt": "2026-11-18",
+              "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
+            }
+          ]
+        }
+      },
+      "processing": {
+        "fit": "contain",
+        "width": 1280,
+        "height": 720,
+        "crop": false,
+        "generatedSceneContent": false
+      },
+      "rights": "Copyright remains with the original creator; no reuse license is asserted.",
+      "sha256": "6749c0a430d2f9b9a8e81246c2d8f41093509a96bb26448e8708a433432c14d1",
+      "bytes": 47078
+    },
+    {
+      "id": "jam-tiny-hawk-pro-skater",
+      "title": "Tiny Hawk Pro-Skater",
+      "media": {
+        "src": "media/learning/jam-tiny-hawk-pro-skater.webp",
+        "alt": "A green-shirted hawk performs an airborne skateboard trick as a right-arrow timing prompt appears above the board and the beach quarter pipe.",
+        "caption": "Cloud browser capture of a skateboard trick on the Beach level in Tiny Hawk Pro-Skater v1.15.3.",
+        "sourceUrl": "https://ciaranw.itch.io/tiny-hawk-pro-skater",
+        "origin": "browser-capture",
+        "capturedAt": "2026-12-24T23:05:08.012Z",
+        "width": 1280,
+        "height": 720
+      },
+      "evidence": {
+        "originalSHA256": "adb12244b2a9af650c48bcb3ed90784bc56f22d241843ea0dbdc71de6dcd3c50",
+        "sourceFrameSHA256": "42938bbd783aa29068e726583c4e407b20c0099bfc7f702a6de3080b449c969d",
+        "sourceWidth": 1280,
+        "sourceHeight": 720,
+        "originalFormat": "png",
+        "frameIndex": 0,
+        "sourceFrames": 1,
+        "visualFinding": "Personally viewed the capture. The active game shows the hawk in the air, its skateboard, a right-arrow quick-time prompt, the red quarter pipe and speed at 11 mph. Some platform UI overlays the top-right HUD and the bottom edge of the game continues below the viewport; raw image preserved without cropping.",
+        "browserSandbox": true,
+        "inputActions": [
+          "Clicked Run game on the creator’s itch.io page.",
+          "Clicked Continue at (638,596) after the instructions were visible, then Start at (638,303) once the main menu appeared.",
+          "Held Space for 700 ms, then held Space for 1000 ms after the next gameplay frame."
+        ],
+        "priorMissingReview": {
+          "id": "jam-tiny-hawk-pro-skater",
+          "status": "research-incomplete",
+          "reason": "The creator’s exact HTML5 release loaded in the sandbox and displayed the How to Win and Controls overlay. A follow-up navigation to reach Continue returned HTTP 429. No gameplay frame was verified and the rate limit was not bypassed.",
+          "checkedSources": [
+            {
+              "url": "https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/CiaranWoodward/LD56",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/CiaranWoodward/LD56/releases",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/CiaranWoodward/LD56",
+              "checkedAt": "2026-11-18",
+              "result": "New cached repository/README/release checks: https://github.com/CiaranWoodward/LD56 (HTTP 200); https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md (HTTP 200); https://github.com/CiaranWoodward/LD56/releases (HTTP 200); https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (77 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
+            },
+            {
+              "url": "https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md",
+              "checkedAt": "2026-11-18",
+              "result": "New cached repository/README/release checks: https://github.com/CiaranWoodward/LD56 (HTTP 200); https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md (HTTP 200); https://github.com/CiaranWoodward/LD56/releases (HTTP 200); https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (77 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
+            },
+            {
+              "url": "https://github.com/CiaranWoodward/LD56/releases",
+              "checkedAt": "2026-11-18",
+              "result": "New cached repository/README/release checks: https://github.com/CiaranWoodward/LD56 (HTTP 200); https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md (HTTP 200); https://github.com/CiaranWoodward/LD56/releases (HTTP 200); https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (77 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
+            },
+            {
+              "url": "https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3",
+              "checkedAt": "2026-11-18",
+              "result": "New cached repository/README/release checks: https://github.com/CiaranWoodward/LD56 (HTTP 200); https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md (HTTP 200); https://github.com/CiaranWoodward/LD56/releases (HTTP 200); https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (77 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
+            },
+            {
+              "url": "https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/CiaranWoodward/LD56",
+              "checkedAt": "2026-11-18",
+              "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
+            },
+            {
+              "url": "https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md",
+              "checkedAt": "2026-11-18",
+              "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
+            },
+            {
+              "url": "https://github.com/CiaranWoodward/LD56/releases",
+              "checkedAt": "2026-11-18",
+              "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
+            },
+            {
+              "url": "https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3",
+              "checkedAt": "2026-11-18",
+              "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
+            },
+            {
+              "url": "https://ciaranw.itch.io/tiny-hawk-pro-skater",
+              "checkedAt": "2026-11-30",
+              "result": "The creator’s exact HTML5 release loaded in the sandbox and displayed the How to Win and Controls overlay. A follow-up navigation to reach Continue returned HTTP 429. No gameplay frame was verified and the rate limit was not bypassed."
+            }
+          ]
+        }
+      },
+      "processing": {
+        "fit": "contain",
+        "width": 1280,
+        "height": 720,
+        "crop": false,
+        "generatedSceneContent": false
+      },
+      "rights": "Copyright remains with the original creator; no reuse license is asserted.",
+      "sha256": "6e86079498bf5f86523c80a1ec39da2fc93fe3b0816df0348e55348decdf070f",
+      "bytes": 27018
+    },
+    {
+      "id": "open3d-qwen27craft",
+      "title": "Qwen27Craft",
+      "media": {
+        "src": "media/learning/open3d-qwen27craft.webp",
+        "alt": "First-person voxel terrain with stepped sand banks, blocky trees, cacti, a vehicle and the player’s inventory and status bars.",
+        "caption": "Cloud browser capture of the voxel sandbox in Qwen27Craft.",
+        "sourceUrl": "https://qwen27b-mineclone.netlify.app/",
+        "origin": "browser-capture",
+        "capturedAt": "2026-12-24T23:07:15.400Z",
+        "width": 1280,
+        "height": 720
+      },
+      "evidence": {
+        "originalSHA256": "46f10765c545ef12102ad207812e8c40c09f007d517a5df396990d762ecd76a1",
+        "sourceFrameSHA256": "466ed81b5429503074ce8e966813959b7cf69e41e1a1ca1514bafcda4a5433af",
+        "sourceWidth": 1280,
+        "sourceHeight": 720,
+        "originalFormat": "png",
+        "frameIndex": 0,
+        "sourceFrames": 1,
+        "visualFinding": "Personally viewed the unobstructed game frame after Start Game. A visible vehicle, voxel terrain, inventory and HUD are shown; player coordinates changed from 480.5,13.6,490.5 to 480.1,13.6,490.3. No item was used or device permission granted.",
+        "browserSandbox": true,
+        "inputActions": [
+          "Clicked Start Game after title menu appeared.",
+          "Held W for 700 ms and released."
+        ],
+        "priorMissingReview": {
+          "id": "open3d-qwen27craft",
+          "status": "research-incomplete",
+          "reason": "The catalog repository explicitly identifies itself as a mirror and credits u/liright. The original author named a separate Netlify build. The sandbox rendered voxel terrain and a HUD, but after clicking Start Game and briefly holding W the retained frames still showed the large title and Start Game menu. No unobscured gameplay capture or controlled play was verified, so the mirror was not substituted.",
+          "checkedSources": [
+            {
+              "url": "https://raw.githubusercontent.com/kamjin3086/qwen27craft/HEAD/README.md",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/kamjin3086/qwen27craft",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/kamjin3086/qwen27craft/releases",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://raw.githubusercontent.com/kamjin3086/qwen27craft/HEAD/README.md",
+              "checkedAt": "2026-11-18",
+              "result": "Cached public source request returned HTTP 200. README media and publication references inspected; no source code executed."
+            },
+            {
+              "url": "https://github.com/kamjin3086/qwen27craft",
+              "checkedAt": "2026-11-18",
+              "result": "Cached public source request returned HTTP 200. README media and publication references inspected; no source code executed."
+            },
+            {
+              "url": "https://github.com/kamjin3086/qwen27craft/releases",
+              "checkedAt": "2026-11-18",
+              "result": "Cached public source request returned HTTP 200. README media and publication references inspected; no source code executed."
+            },
+            {
+              "url": "https://kamjin3086.github.io/qwen27craft",
+              "checkedAt": "2026-11-18",
+              "result": "Static retrieval blocked or timed out; not evidence of absence."
+            },
+            {
+              "url": "https://github.com/kamjin3086/qwen27craft",
+              "checkedAt": "2026-11-18",
+              "result": "Recorded source-review outcome: research-incomplete."
+            },
+            {
+              "url": "https://kamjin3086.github.io/qwen27craft",
+              "checkedAt": "2026-11-18",
+              "result": "Public text retrieval failed or was unavailable; this does not establish that the author publication is absent."
+            },
+            {
+              "url": "https://github.com/kamjin3086/qwen27craft#credits",
+              "checkedAt": "2026-11-30",
+              "result": "README credits u/liright as the original creator and identifies this repository as a mirror."
+            },
+            {
+              "url": "https://www.reddit.com/r/LocalLLaMA/comments/1w2cxcw/some_people_said_the_minecraft_clone_i_fully/",
+              "checkedAt": "2026-11-30",
+              "result": "The author publicly named the original release hostname in a comment. The embedded video poster is on another origin and was not accepted as an original screenshot."
+            },
+            {
+              "url": "https://qwen27b-mineclone.netlify.app/",
+              "checkedAt": "2026-11-30",
+              "result": "A follow-up sandbox run using the system trust store loaded the original author’s build with its declared Three.js dependency. The voxel terrain, HUD, and title menu rendered; the menu persisted in both retained captures after Start Game. Its title-layer frames were rejected."
+            }
+          ]
+        }
+      },
+      "processing": {
+        "fit": "contain",
+        "width": 1280,
+        "height": 720,
+        "crop": false,
+        "generatedSceneContent": false
+      },
+      "rights": "Copyright remains with the original creator; no reuse license is asserted.",
+      "sha256": "7008be74baf1a2a29057a0cc41b40c7094a9511029ac10af81796535412d3bdf",
+      "bytes": 61640
+    },
+    {
+      "id": "open3d-devils-tower",
+      "title": "Devils Tower",
+      "media": {
+        "src": "media/learning/open3d-devils-tower.webp",
+        "alt": "A small third-person avatar stands in a dim procedurally generated landscape with a tall rock formation and stylized trees.",
+        "caption": "Creator-published gameplay screenshot of Devils Tower, showing its dark exploration scene and player avatar. The original scene is preserved without brightness changes or cropping; no new playtest.",
+        "sourceUrl": "https://tcdude.itch.io/devils-tower",
+        "origin": "creator-screenshot",
+        "reviewedAt": "2026-12-25",
+        "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNDkwMDgyLzI1MzM2NzQucG5n/original/dOCoU2.png",
+        "width": 1280,
+        "height": 720
+      },
+      "evidence": {
+        "originalSHA256": "04da70b27fae956177d31ed4466c528f313c73c48fc2e06e0f22a51fef3e7e62",
+        "sourceFrameSHA256": "ab04f977ec31fa319219c0296f1878fc71ba4e827814c082a7754873732756e3",
+        "sourceWidth": 1548,
+        "sourceHeight": 839,
+        "originalFormat": "png",
+        "frameIndex": 0,
+        "sourceFrames": 1,
+        "visualFinding": "Personally reviewed original 1548×839 PNG: clear rendered player back-view, low-poly trees and giant rock tower, deliberately low-light scene, no title/error/loading/logo/promo collage/debug. Author describes exploration in procedural terrain and little text. Selected first full scenic gameplay view; second narrower image shows avatar near an obelisk, third includes editor/side panels and rejected. Original brightness retained, no crop. Copyright remains with author, no general reuse claimed.",
+        "creatorRepoLink": "https://github.com/tcdude/pyweek28",
+        "authorPublicationProof": "Exact creator itch.io page tcdude gives source code link https://github.com/tcdude/pyweek28, same game title and procedural puzzle exploration, code MIT, exact original image as gallery lightbox. Creator PyWeek entry https://pyweek.org/e/tizilogic/ links same repository and itch page and describes controllable avatar and Nonograms. Original image is the author gallery raster, not independently captured. No adverse game-specific screenshot restriction beyond standard itch asset rights separate from MIT; no blanket right claimed. Game soundtrack by author’s friend, no separate license or audio copied. Preserve original canonical source/demo/download: https://github.com/tcdude/pyweek28/releases/download/v0.1/Devils.Tower-0.1_win_amd64.zip, no package or gameplay run.",
+        "priorMissingReview": {
+          "id": "open3d-devils-tower",
+          "status": "research-incomplete",
+          "reason": "No qualifying screenshot has completed visual/provenance review in this pass. Recorded sources are real checks, not a claim that the creator has no images.",
+          "checkedSources": [
+            {
+              "url": "https://raw.githubusercontent.com/tcdude/pyweek28/HEAD/README.md",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/tcdude/pyweek28",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/tcdude/pyweek28/releases",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://raw.githubusercontent.com/tcdude/pyweek28/HEAD/README.md",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieved with HTTP 200; cached repository evidence alone does not establish a release or visually verified screenshot."
+            },
+            {
+              "url": "https://github.com/tcdude/pyweek28",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieved with HTTP 200; cached repository evidence alone does not establish a release or visually verified screenshot."
+            },
+            {
+              "url": "https://github.com/tcdude/pyweek28/releases",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieved with HTTP 200; cached repository evidence alone does not establish a release or visually verified screenshot."
+            },
+            {
+              "url": "https://api.github.com/repos/tcdude/pyweek28/git/trees/HEAD?recursive=1",
+              "checkedAt": "2026-11-19",
+              "result": "Inspected complete author repository tree (45 items); inventoried 7 tracked raster/video paths. Inventory does not itself prove eligible screenshots, installable binaries or game rendering."
+            },
+            {
+              "url": "https://pyweek.org/e/tizilogic/",
+              "result": "Recovered exact independently authored PyWeek entry and diary, demonstrably tied to tcdude/pyweek28. Published screenshot links go to the developer's unavailable tizilogic.com host or the contest's existing disallowed cross-origin S3 hostname; neither used as a replacement.",
+              "checkedAt": "2026-11-19"
+            },
+            {
+              "url": "https://www.tizilogic.com/",
+              "result": "HTTP 503; no independently verifiable creator publication page obtained.",
+              "checkedAt": "2026-11-19"
+            },
+            {
+              "url": "https://www.tizilogic.com/wp-content/uploads/2019/09/Screenshot-from-2019-09-28-23-55-02.png",
+              "result": "Original exact README/creator PyWeek image URL returned HTTP 503, serving non-image text. No retry, alternate host or upload attempt.",
+              "checkedAt": "2026-11-19"
+            },
+            {
+              "url": "https://tcdude.itch.io/devils-tower",
+              "result": "The writer’s distinct exact release page is indexed and links back to the exact author repository and PyWeek entry. Direct HTTP 429, stopped without retry or alternate path.",
+              "checkedAt": "2026-11-19"
+            },
+            {
+              "url": "https://api.github.com/repos/tcdude/pyweek28/issues?state=all&per_page=40",
+              "result": "HTTP 200, empty public issue/PR list. Existing author binary evidence is unchanged; no binary was downloaded.",
+              "checkedAt": "2026-11-19"
+            }
+          ]
+        }
+      },
+      "processing": {
+        "fit": "contain",
+        "width": 1280,
+        "height": 720,
+        "crop": false,
+        "generatedSceneContent": false
+      },
+      "rights": "Image rights remain with the original creator and respective rights holders; no blanket reuse license is asserted.",
+      "sha256": "0eb12ec9842b86bf03773761e4ded65eba4a32e7799052a00524dbe2e6e024b7",
+      "bytes": 22574
+    },
+    {
+      "id": "jam-summer-survival",
+      "title": "Summer Survival",
+      "media": {
+        "src": "media/learning/jam-summer-survival.webp",
+        "alt": "A split-panel game display shows a colourful match-three puzzle, four collectible powerup buttons, and a cartoon beach scene with a character and mosquitoes.",
+        "caption": "Creator-published Summer Survival gameplay screenshot showing its unified puzzle and mosquito-defence panels. Artwork remains with the authors and respective rights holders. No new playtest or reuse license asserted.",
+        "sourceUrl": "https://ivo4.itch.io/summer-survival",
+        "origin": "creator-screenshot",
+        "reviewedAt": "2026-12-25",
+        "originalImageUrl": "https://img.itch.zone/aW1hZ2UvMzAyMjkwOC8xODA3NTY4My5wbmc=/original/87ga8i.png",
+        "width": 1280,
+        "height": 720
+      },
+      "evidence": {
+        "originalSHA256": "19d29492142f2e2afc6c0ffbd271026e511b87e024aaa9463f6af960df930776",
+        "sourceFrameSHA256": "67e444fb22e99b115e7c0f67ae6491601d8fd18d1b6181cf59fb13bd67137afc",
+        "sourceWidth": 1152,
+        "sourceHeight": 648,
+        "originalFormat": "png",
+        "frameIndex": 0,
+        "sourceFrames": 1,
+        "visualFinding": "Personally reviewed complete author original 1152×648 PNG: left 7×7 live match-three tile grid with spray, zapper and cream symbols and four bottom action buttons; right cartoon character among mosquitoes under the sun. Both parts are simultaneous gameplay (confirmed by exact title, author handle, description and canonical source match-three/fight_game powerup calls), not a marketing collage. Other two author gallery images are title/story art and title menu, rejected. No title/overlay/debug/stand-in. No runtime, audio or package accessed.",
+        "creatorRepoLink": "https://github.com/ivo4/hkpn",
+        "authorPublicationProof": "Official itch profile ivo4 directly links Summer Survival publication, author page lists ivo4 and five coauthors (mjomble, Truffle, kookoskook, caffeini, LaPebbles), same title and exact match-three/zone-defence mosquito loop. Canonical GitHub owner ivo4, pinned README explicitly Summer Survival, Godot Ludum Dare 56. Exact main_game.gd implements fight_game, annoyance_meter, spray, zapper, soothing cream, flame and match-three icon collection; these four specific buttons and simultaneous game panels match the pictured controls and existing catalog source note. Pinned project.godot confirms Godot 4.3. No direct itch->GitHub hyperlink found; linkage supported by identical owner, title, unusual paired mechanic and exact source controls. Current code/asset license remains unspecified; no adverse screenshot-specific restriction found on author listing; original creators retain rights and editorial screenshot only, no general reuse asserted. Preserve existing download demo https://github.com/ivo4/hkpn/releases/tag/v1.0 and exact source. No audio or package download/actual run.",
+        "priorMissingReview": {
+          "id": "jam-summer-survival",
+          "status": "research-incomplete",
+          "reason": "Research incomplete or access-limited: New cached repository/README/release checks: https://github.com/ivo4/hkpn (HTTP 200); https://raw.githubusercontent.com/ivo4/hkpn/HEAD/README.md (HTTP 200); https://github.com/ivo4/hkpn/releases (HTTP 200); https://github.com/ivo4/hkpn/releases/tag/v1.0 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page and supplied README; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (50 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources.",
+          "checkedSources": [
+            {
+              "url": "https://raw.githubusercontent.com/ivo4/hkpn/HEAD/README.md",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/ivo4/hkpn",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/ivo4/hkpn/releases",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/ivo4/hkpn",
+              "checkedAt": "2026-11-18",
+              "result": "New cached repository/README/release checks: https://github.com/ivo4/hkpn (HTTP 200); https://raw.githubusercontent.com/ivo4/hkpn/HEAD/README.md (HTTP 200); https://github.com/ivo4/hkpn/releases (HTTP 200); https://github.com/ivo4/hkpn/releases/tag/v1.0 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page and supplied README; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (50 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
+            },
+            {
+              "url": "https://raw.githubusercontent.com/ivo4/hkpn/HEAD/README.md",
+              "checkedAt": "2026-11-18",
+              "result": "New cached repository/README/release checks: https://github.com/ivo4/hkpn (HTTP 200); https://raw.githubusercontent.com/ivo4/hkpn/HEAD/README.md (HTTP 200); https://github.com/ivo4/hkpn/releases (HTTP 200); https://github.com/ivo4/hkpn/releases/tag/v1.0 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page and supplied README; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (50 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
+            },
+            {
+              "url": "https://github.com/ivo4/hkpn/releases",
+              "checkedAt": "2026-11-18",
+              "result": "New cached repository/README/release checks: https://github.com/ivo4/hkpn (HTTP 200); https://raw.githubusercontent.com/ivo4/hkpn/HEAD/README.md (HTTP 200); https://github.com/ivo4/hkpn/releases (HTTP 200); https://github.com/ivo4/hkpn/releases/tag/v1.0 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page and supplied README; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (50 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
+            },
+            {
+              "url": "https://github.com/ivo4/hkpn/releases/tag/v1.0",
+              "checkedAt": "2026-11-18",
+              "result": "New cached repository/README/release checks: https://github.com/ivo4/hkpn (HTTP 200); https://raw.githubusercontent.com/ivo4/hkpn/HEAD/README.md (HTTP 200); https://github.com/ivo4/hkpn/releases (HTTP 200); https://github.com/ivo4/hkpn/releases/tag/v1.0 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page and supplied README; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (50 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
+            },
+            {
+              "url": "https://github.com/ivo4/hkpn/releases/tag/v1.0",
+              "checkedAt": "2026-11-18",
+              "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+            },
+            {
+              "url": "https://github.com/ivo4/hkpn",
+              "checkedAt": "2026-11-18",
+              "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
+            },
+            {
+              "url": "https://raw.githubusercontent.com/ivo4/hkpn/HEAD/README.md",
+              "checkedAt": "2026-11-18",
+              "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
+            },
+            {
+              "url": "https://github.com/ivo4/hkpn/releases",
+              "checkedAt": "2026-11-18",
+              "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
+            },
+            {
+              "url": "https://github.com/ivo4/hkpn/releases/tag/v1.0",
+              "checkedAt": "2026-11-18",
+              "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
+            }
+          ]
+        }
+      },
+      "processing": {
+        "fit": "contain",
+        "width": 1280,
+        "height": 720,
+        "crop": false,
+        "generatedSceneContent": false
+      },
+      "rights": "Image rights remain with the original creator and respective rights holders; no blanket reuse license is asserted.",
+      "sha256": "a22f7d5020877693c7225da222bb7dba7e524f656ab307aa0e39a35ff98190ce",
+      "bytes": 157314
     }
   ],
   "missing": [
@@ -27113,7 +27851,7 @@
     {
       "id": "open3d-hellgrid",
       "status": "research-incomplete",
-      "reason": "The developer-linked build entered Sector 1 and rendered an active HUD and the interior. The captured camera angles faced a nearby wall and ceiling; no suitable gameplay screenshot was selected.",
+      "reason": "The developer-linked build entered Sector 1 again on 2026-12-24 and displayed a rendered interior, HUD and minimap; the browser demo is verified as playable. The retained camera views faced only a nearby wall or ceiling, so no representative gameplay screenshot was selected. An author-published gameplay frame or a better in-game camera view remains needed.",
       "checkedSources": [
         {
           "url": "https://raw.githubusercontent.com/markcastle/hellgrid/HEAD/README.md",
@@ -27174,6 +27912,11 @@
           "url": "https://hellgrid.pages.dev/",
           "checkedAt": "2026-11-30",
           "result": "The developer-linked build entered Sector 1 and rendered an active HUD and the interior. The captured camera angles faced a nearby wall and ceiling; no suitable gameplay screenshot was selected."
+        },
+        {
+          "url": "https://hellgrid.pages.dev/",
+          "checkedAt": "2026-12-24",
+          "result": "The author-hosted browser game entered Sector 1 – Intake. The real interior, active HUD, minimap and player interface rendered. After ordinary movement and pointer adjustment the camera view changed, but both retained views faced a nearby wall or ceiling. No representative gameplay screenshot was selected and no full playthrough is claimed."
         }
       ]
     },
@@ -28186,78 +28929,6 @@
           "url": "https://oh-ashen-one.github.io/tiktok-chameleon-grok-game/",
           "checkedAt": "2026-11-30",
           "result": "The candidate same-account GitHub Pages route returned HTTP 404. This does not rule out alternate author releases."
-        }
-      ]
-    },
-    {
-      "id": "open3d-realms",
-      "status": "research-incomplete",
-      "reason": "The author itch.io listing labels Windows and Linux downloads and embeds an external video, not a browser game. No native release was run and no browser gameplay frame was verified there.",
-      "checkedSources": [
-        {
-          "url": "https://zjgkkn.itch.io/hexcrown",
-          "checkedAt": "2026-11-18",
-          "result": "The author game page explicitly labels downloadable Windows and Linux builds and lists hexcrown-windows.zip and hexcrown-linux.zip, each 1 GB."
-        },
-        {
-          "url": "https://www.reddit.com/r/aigamedev/comments/1xuc48f/please_rate_my_free_hobby_project/",
-          "checkedAt": "2026-11-18",
-          "result": "Author post links both this itch game and the matching kvladsrc/gym games/realms source path."
-        },
-        {
-          "url": "https://raw.githubusercontent.com/kvladsrc/gym/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/kvladsrc/gym",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/kvladsrc/gym/releases",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://www.reddit.com/r/aigamedev/comments/1xuc48f/please_rate_my_free_hobby_project/",
-          "checkedAt": "2026-11-18",
-          "result": "Public retrieval failed: getaddrinfo EAI_AGAIN www.reddit.com"
-        },
-        {
-          "url": "https://www.reddit.com/r/aigamedev/comments/1xuc48f/please_rate_my_free_hobby_project/",
-          "checkedAt": "2026-11-18",
-          "result": "Static author page retrieved and inspected; gameplay rendering was not verified and this is not a playable decision."
-        },
-        {
-          "url": "https://zjgkkn.itch.io/hexcrown",
-          "checkedAt": "2026-11-18",
-          "result": "Static author page retrieved and inspected; gameplay rendering was not verified and this is not a playable decision."
-        },
-        {
-          "url": "https://github.com/kvladsrc/gym/tree/main/games/realms",
-          "checkedAt": "2026-11-18",
-          "result": "Recorded source-review outcome: research-incomplete."
-        },
-        {
-          "url": "https://www.reddit.com/r/aigamedev/comments/1xuc48f/please_rate_my_free_hobby_project/",
-          "checkedAt": "2026-11-18",
-          "result": "Public page text retrieved and inspected for publication evidence; actual gameplay rendering was not verified by this text retrieval."
-        },
-        {
-          "url": "https://zjgkkn.itch.io/hexcrown",
-          "checkedAt": "2026-11-18",
-          "result": "Public page text retrieved and inspected for publication evidence; actual gameplay rendering was not verified by this text retrieval."
-        },
-        {
-          "url": "https://api.github.com/repos/kvladsrc/gym/git/trees/main?recursive=1",
-          "checkedAt": "2026-11-19",
-          "result": "Public GitHub recursive source listing (non-truncated, 4234 repository entries): inventoried 87 tracked raster/video path(s) within games/realms. Listing alone does not establish what those images show, release eligibility, or browser rendering."
-        },
-        {
-          "url": "https://zjgkkn.itch.io/hexcrown",
-          "checkedAt": "2026-11-30",
-          "result": "The author itch.io listing labels Windows and Linux downloads and embeds an external video, not a browser game. No native release was run and no browser gameplay frame was verified there."
         }
       ]
     },
@@ -30904,73 +31575,6 @@
       ]
     },
     {
-      "id": "open3d-qwen27craft",
-      "status": "research-incomplete",
-      "reason": "The catalog repository explicitly identifies itself as a mirror and credits u/liright. The original author named a separate Netlify build. The sandbox rendered voxel terrain and a HUD, but after clicking Start Game and briefly holding W the retained frames still showed the large title and Start Game menu. No unobscured gameplay capture or controlled play was verified, so the mirror was not substituted.",
-      "checkedSources": [
-        {
-          "url": "https://raw.githubusercontent.com/kamjin3086/qwen27craft/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/kamjin3086/qwen27craft",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/kamjin3086/qwen27craft/releases",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://raw.githubusercontent.com/kamjin3086/qwen27craft/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "Cached public source request returned HTTP 200. README media and publication references inspected; no source code executed."
-        },
-        {
-          "url": "https://github.com/kamjin3086/qwen27craft",
-          "checkedAt": "2026-11-18",
-          "result": "Cached public source request returned HTTP 200. README media and publication references inspected; no source code executed."
-        },
-        {
-          "url": "https://github.com/kamjin3086/qwen27craft/releases",
-          "checkedAt": "2026-11-18",
-          "result": "Cached public source request returned HTTP 200. README media and publication references inspected; no source code executed."
-        },
-        {
-          "url": "https://kamjin3086.github.io/qwen27craft",
-          "checkedAt": "2026-11-18",
-          "result": "Static retrieval blocked or timed out; not evidence of absence."
-        },
-        {
-          "url": "https://github.com/kamjin3086/qwen27craft",
-          "checkedAt": "2026-11-18",
-          "result": "Recorded source-review outcome: research-incomplete."
-        },
-        {
-          "url": "https://kamjin3086.github.io/qwen27craft",
-          "checkedAt": "2026-11-18",
-          "result": "Public text retrieval failed or was unavailable; this does not establish that the author publication is absent."
-        },
-        {
-          "url": "https://github.com/kamjin3086/qwen27craft#credits",
-          "checkedAt": "2026-11-30",
-          "result": "README credits u/liright as the original creator and identifies this repository as a mirror."
-        },
-        {
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1w2cxcw/some_people_said_the_minecraft_clone_i_fully/",
-          "checkedAt": "2026-11-30",
-          "result": "The author publicly named the original release hostname in a comment. The embedded video poster is on another origin and was not accepted as an original screenshot."
-        },
-        {
-          "url": "https://qwen27b-mineclone.netlify.app/",
-          "checkedAt": "2026-11-30",
-          "result": "A follow-up sandbox run using the system trust store loaded the original author’s build with its declared Three.js dependency. The voxel terrain, HUD, and title menu rendered; the menu persisted in both retained captures after Start Game. Its title-layer frames were rejected."
-        }
-      ]
-    },
-    {
       "id": "open3d-space-salvage",
       "status": "research-incomplete",
       "reason": "Research incomplete or access-limited: README publication and media references reviewed. No accepted image from the inspected README; deeper source media and browser evidence remain unverified.",
@@ -32511,145 +33115,6 @@
       ]
     },
     {
-      "id": "jam-summer-survival",
-      "status": "research-incomplete",
-      "reason": "Research incomplete or access-limited: New cached repository/README/release checks: https://github.com/ivo4/hkpn (HTTP 200); https://raw.githubusercontent.com/ivo4/hkpn/HEAD/README.md (HTTP 200); https://github.com/ivo4/hkpn/releases (HTTP 200); https://github.com/ivo4/hkpn/releases/tag/v1.0 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page and supplied README; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (50 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources.",
-      "checkedSources": [
-        {
-          "url": "https://raw.githubusercontent.com/ivo4/hkpn/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/ivo4/hkpn",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/ivo4/hkpn/releases",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/ivo4/hkpn",
-          "checkedAt": "2026-11-18",
-          "result": "New cached repository/README/release checks: https://github.com/ivo4/hkpn (HTTP 200); https://raw.githubusercontent.com/ivo4/hkpn/HEAD/README.md (HTTP 200); https://github.com/ivo4/hkpn/releases (HTTP 200); https://github.com/ivo4/hkpn/releases/tag/v1.0 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page and supplied README; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (50 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
-        },
-        {
-          "url": "https://raw.githubusercontent.com/ivo4/hkpn/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "New cached repository/README/release checks: https://github.com/ivo4/hkpn (HTTP 200); https://raw.githubusercontent.com/ivo4/hkpn/HEAD/README.md (HTTP 200); https://github.com/ivo4/hkpn/releases (HTTP 200); https://github.com/ivo4/hkpn/releases/tag/v1.0 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page and supplied README; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (50 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
-        },
-        {
-          "url": "https://github.com/ivo4/hkpn/releases",
-          "checkedAt": "2026-11-18",
-          "result": "New cached repository/README/release checks: https://github.com/ivo4/hkpn (HTTP 200); https://raw.githubusercontent.com/ivo4/hkpn/HEAD/README.md (HTTP 200); https://github.com/ivo4/hkpn/releases (HTTP 200); https://github.com/ivo4/hkpn/releases/tag/v1.0 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page and supplied README; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (50 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
-        },
-        {
-          "url": "https://github.com/ivo4/hkpn/releases/tag/v1.0",
-          "checkedAt": "2026-11-18",
-          "result": "New cached repository/README/release checks: https://github.com/ivo4/hkpn (HTTP 200); https://raw.githubusercontent.com/ivo4/hkpn/HEAD/README.md (HTTP 200); https://github.com/ivo4/hkpn/releases (HTTP 200); https://github.com/ivo4/hkpn/releases/tag/v1.0 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page and supplied README; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (50 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
-        },
-        {
-          "url": "https://github.com/ivo4/hkpn/releases/tag/v1.0",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/ivo4/hkpn",
-          "checkedAt": "2026-11-18",
-          "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
-        },
-        {
-          "url": "https://raw.githubusercontent.com/ivo4/hkpn/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
-        },
-        {
-          "url": "https://github.com/ivo4/hkpn/releases",
-          "checkedAt": "2026-11-18",
-          "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
-        },
-        {
-          "url": "https://github.com/ivo4/hkpn/releases/tag/v1.0",
-          "checkedAt": "2026-11-18",
-          "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
-        }
-      ]
-    },
-    {
-      "id": "jam-tiny-hawk-pro-skater",
-      "status": "research-incomplete",
-      "reason": "The creator’s exact HTML5 release loaded in the sandbox and displayed the How to Win and Controls overlay. A follow-up navigation to reach Continue returned HTTP 429. No gameplay frame was verified and the rate limit was not bypassed.",
-      "checkedSources": [
-        {
-          "url": "https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/CiaranWoodward/LD56",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/CiaranWoodward/LD56/releases",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/CiaranWoodward/LD56",
-          "checkedAt": "2026-11-18",
-          "result": "New cached repository/README/release checks: https://github.com/CiaranWoodward/LD56 (HTTP 200); https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md (HTTP 200); https://github.com/CiaranWoodward/LD56/releases (HTTP 200); https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (77 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
-        },
-        {
-          "url": "https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "New cached repository/README/release checks: https://github.com/CiaranWoodward/LD56 (HTTP 200); https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md (HTTP 200); https://github.com/CiaranWoodward/LD56/releases (HTTP 200); https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (77 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
-        },
-        {
-          "url": "https://github.com/CiaranWoodward/LD56/releases",
-          "checkedAt": "2026-11-18",
-          "result": "New cached repository/README/release checks: https://github.com/CiaranWoodward/LD56 (HTTP 200); https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md (HTTP 200); https://github.com/CiaranWoodward/LD56/releases (HTTP 200); https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (77 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
-        },
-        {
-          "url": "https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3",
-          "checkedAt": "2026-11-18",
-          "result": "New cached repository/README/release checks: https://github.com/CiaranWoodward/LD56 (HTTP 200); https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md (HTTP 200); https://github.com/CiaranWoodward/LD56/releases (HTTP 200); https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (77 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
-        },
-        {
-          "url": "https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/CiaranWoodward/LD56",
-          "checkedAt": "2026-11-18",
-          "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
-        },
-        {
-          "url": "https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
-        },
-        {
-          "url": "https://github.com/CiaranWoodward/LD56/releases",
-          "checkedAt": "2026-11-18",
-          "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
-        },
-        {
-          "url": "https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3",
-          "checkedAt": "2026-11-18",
-          "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
-        },
-        {
-          "url": "https://ciaranw.itch.io/tiny-hawk-pro-skater",
-          "checkedAt": "2026-11-30",
-          "result": "The creator’s exact HTML5 release loaded in the sandbox and displayed the How to Win and Controls overlay. A follow-up navigation to reach Continue returned HTTP 429. No gameplay frame was verified and the rate limit was not bypassed."
-        }
-      ]
-    },
-    {
       "id": "jam-monsters-night",
       "status": "research-incomplete",
       "reason": "Research incomplete or access-limited: Fresh author entry HTML was retrieved at https://jaakop.itch.io/monsters-night. Title and author credit on an empty background, not gameplay. New cached repository/README/release checks: https://github.com/jaakop/TrickOrTrap (HTTP 200); https://raw.githubusercontent.com/jaakop/TrickOrTrap/HEAD/README.md (HTTP 404); https://github.com/jaakop/TrickOrTrap/releases (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; visually reviewed 1 candidate image(s), showing only title-only graphic. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. Previously identified embedded YouTube HNrklM98cSs could not be downloaded anonymously (403), and its public thumbnail is title-only; no credential or bypass attempt made. Current lane: cached repository raster paths reviewed (124 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources. The creator’s itch.io gallery original is a plain title and author credit; not admitted as gameplay.",
@@ -33212,73 +33677,6 @@
           "url": "https://hackerspiele.isiko404.dev",
           "checkedAt": "2026-11-18",
           "result": "Retrieved author page HTML; image candidates were extracted for direct review."
-        }
-      ]
-    },
-    {
-      "id": "jam-wild-and-free",
-      "status": "research-incomplete",
-      "reason": "Research incomplete or access-limited: New cached repository/README/release checks: https://github.com/kyzfrintin/Wild-Free (HTTP 200); https://raw.githubusercontent.com/kyzfrintin/Wild-Free/HEAD/README.md (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases/tag/a0.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (33 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources.",
-      "checkedSources": [
-        {
-          "url": "https://raw.githubusercontent.com/kyzfrintin/Wild-Free/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/kyzfrintin/Wild-Free",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/kyzfrintin/Wild-Free/releases",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/kyzfrintin/Wild-Free",
-          "checkedAt": "2026-11-18",
-          "result": "New cached repository/README/release checks: https://github.com/kyzfrintin/Wild-Free (HTTP 200); https://raw.githubusercontent.com/kyzfrintin/Wild-Free/HEAD/README.md (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases/tag/a0.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (33 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
-        },
-        {
-          "url": "https://raw.githubusercontent.com/kyzfrintin/Wild-Free/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "New cached repository/README/release checks: https://github.com/kyzfrintin/Wild-Free (HTTP 200); https://raw.githubusercontent.com/kyzfrintin/Wild-Free/HEAD/README.md (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases/tag/a0.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (33 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
-        },
-        {
-          "url": "https://github.com/kyzfrintin/Wild-Free/releases",
-          "checkedAt": "2026-11-18",
-          "result": "New cached repository/README/release checks: https://github.com/kyzfrintin/Wild-Free (HTTP 200); https://raw.githubusercontent.com/kyzfrintin/Wild-Free/HEAD/README.md (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases/tag/a0.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (33 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
-        },
-        {
-          "url": "https://github.com/kyzfrintin/Wild-Free/releases/tag/a0.3",
-          "checkedAt": "2026-11-18",
-          "result": "New cached repository/README/release checks: https://github.com/kyzfrintin/Wild-Free (HTTP 200); https://raw.githubusercontent.com/kyzfrintin/Wild-Free/HEAD/README.md (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases (HTTP 200); https://github.com/kyzfrintin/Wild-Free/releases/tag/a0.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (33 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
-        },
-        {
-          "url": "https://github.com/kyzfrintin/Wild-Free/releases/tag/a0.3",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/kyzfrintin/Wild-Free",
-          "checkedAt": "2026-11-18",
-          "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
-        },
-        {
-          "url": "https://raw.githubusercontent.com/kyzfrintin/Wild-Free/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
-        },
-        {
-          "url": "https://github.com/kyzfrintin/Wild-Free/releases",
-          "checkedAt": "2026-11-18",
-          "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
-        },
-        {
-          "url": "https://github.com/kyzfrintin/Wild-Free/releases/tag/a0.3",
-          "checkedAt": "2026-11-18",
-          "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
         }
       ]
     },
@@ -35267,73 +35665,6 @@
       ]
     },
     {
-      "id": "open3d-devils-tower",
-      "status": "research-incomplete",
-      "reason": "No qualifying screenshot has completed visual/provenance review in this pass. Recorded sources are real checks, not a claim that the creator has no images.",
-      "checkedSources": [
-        {
-          "url": "https://raw.githubusercontent.com/tcdude/pyweek28/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/tcdude/pyweek28",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/tcdude/pyweek28/releases",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://raw.githubusercontent.com/tcdude/pyweek28/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieved with HTTP 200; cached repository evidence alone does not establish a release or visually verified screenshot."
-        },
-        {
-          "url": "https://github.com/tcdude/pyweek28",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieved with HTTP 200; cached repository evidence alone does not establish a release or visually verified screenshot."
-        },
-        {
-          "url": "https://github.com/tcdude/pyweek28/releases",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieved with HTTP 200; cached repository evidence alone does not establish a release or visually verified screenshot."
-        },
-        {
-          "url": "https://api.github.com/repos/tcdude/pyweek28/git/trees/HEAD?recursive=1",
-          "checkedAt": "2026-11-19",
-          "result": "Inspected complete author repository tree (45 items); inventoried 7 tracked raster/video paths. Inventory does not itself prove eligible screenshots, installable binaries or game rendering."
-        },
-        {
-          "url": "https://pyweek.org/e/tizilogic/",
-          "result": "Recovered exact independently authored PyWeek entry and diary, demonstrably tied to tcdude/pyweek28. Published screenshot links go to the developer's unavailable tizilogic.com host or the contest's existing disallowed cross-origin S3 hostname; neither used as a replacement.",
-          "checkedAt": "2026-11-19"
-        },
-        {
-          "url": "https://www.tizilogic.com/",
-          "result": "HTTP 503; no independently verifiable creator publication page obtained.",
-          "checkedAt": "2026-11-19"
-        },
-        {
-          "url": "https://www.tizilogic.com/wp-content/uploads/2019/09/Screenshot-from-2019-09-28-23-55-02.png",
-          "result": "Original exact README/creator PyWeek image URL returned HTTP 503, serving non-image text. No retry, alternate host or upload attempt.",
-          "checkedAt": "2026-11-19"
-        },
-        {
-          "url": "https://tcdude.itch.io/devils-tower",
-          "result": "The writer’s distinct exact release page is indexed and links back to the exact author repository and PyWeek entry. Direct HTTP 429, stopped without retry or alternate path.",
-          "checkedAt": "2026-11-19"
-        },
-        {
-          "url": "https://api.github.com/repos/tcdude/pyweek28/issues?state=all&per_page=40",
-          "result": "HTTP 200, empty public issue/PR list. Existing author binary evidence is unchanged; no binary was downloaded.",
-          "checkedAt": "2026-11-19"
-        }
-      ]
-    },
-    {
       "id": "open3d-logs-odysseys",
       "status": "research-incomplete",
       "reason": "No qualifying screenshot has completed visual/provenance review in this pass. Recorded sources are real checks, not a claim that the creator has no images. The creator repository contains river-design rasters and a duck texture, not a published gameplay screenshot. Personally reviewed outfield.png and verified it is a flow map. The release array is empty and PyWeek explicitly describes its ZIP as source code.",
@@ -35731,73 +36062,6 @@
           "url": "https://api.github.com/repos/CiscoPonce/3d-platformer-game/git/trees/HEAD?recursive=1",
           "checkedAt": "2026-11-19",
           "result": "Inspected complete author repository tree (126 items); inventoried 12 tracked raster/video paths. Inventory does not itself prove eligible screenshots, installable binaries or game rendering."
-        }
-      ]
-    },
-    {
-      "id": "open3d-death-and-taxes",
-      "status": "research-incomplete",
-      "reason": "No qualifying screenshot has completed visual/provenance review in this pass. Recorded sources are real checks, not a claim that the creator has no images. The browser page displayed instructions requiring a VR headset and two controllers. VR was not started and no device permissions were granted.",
-      "checkedSources": [
-        {
-          "url": "https://raw.githubusercontent.com/js13kGames/death-and-taxes/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/js13kGames/death-and-taxes",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://github.com/js13kGames/death-and-taxes/releases",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-        },
-        {
-          "url": "https://raw.githubusercontent.com/js13kGames/death-and-taxes/HEAD/README.md",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieved with HTTP 200; cached repository evidence alone does not establish a release or visually verified screenshot."
-        },
-        {
-          "url": "https://github.com/js13kGames/death-and-taxes",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieved with HTTP 200; cached repository evidence alone does not establish a release or visually verified screenshot."
-        },
-        {
-          "url": "https://github.com/js13kGames/death-and-taxes/releases",
-          "checkedAt": "2026-11-18",
-          "result": "Public source retrieved with HTTP 200; cached repository evidence alone does not establish a release or visually verified screenshot."
-        },
-        {
-          "url": "https://raw.githubusercontent.com/js13kGames/death-and-taxes/master/screenshot-400x250.png",
-          "checkedAt": "2026-11-19",
-          "result": "Viewed exact linked 400×250 original. A grid, 3D scene objects and editor axes are visible; no playable gameplay demonstrated."
-        },
-        {
-          "url": "https://api.github.com/repos/js13kGames/death-and-taxes/git/trees/HEAD?recursive=1",
-          "checkedAt": "2026-11-19",
-          "result": "Inspected complete author repository tree (39 items); inventoried 4 tracked raster/video paths. Inventory does not itself prove eligible screenshots, installable binaries or game rendering."
-        },
-        {
-          "url": "https://api.github.com/repos/js13kGames/death-and-taxes",
-          "result": "HTTP 200. Official metadata proves creator chanibal/js13k-2021 is the exact original of this 2021 contest WebXR game, not the commercial same-title game.",
-          "checkedAt": "2026-11-19"
-        },
-        {
-          "url": "https://github.com/chanibal/js13k-2021",
-          "result": "Focused author-site and original-project discovery did not establish a newly attributable gameplay original. Current published source describes exact contest game; unrelated commercial images not used.",
-          "checkedAt": "2026-11-19"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/js13kGames/death-and-taxes/master/screenshot-400x250.png",
-          "result": "Retained prior exact visual rejection: scene editor grid/axes and objects, no clear gameplay scene. No repeat image fetch.",
-          "checkedAt": "2026-11-19"
-        },
-        {
-          "url": "https://play.js13kgames.com/death-and-taxes/",
-          "checkedAt": "2026-11-30",
-          "result": "The browser page displayed instructions requiring a VR headset and two controllers. VR was not started and no device permissions were granted."
         }
       ]
     },
@@ -51357,6 +51621,554 @@
             }
           ]
         }
+      },
+      {
+        "id": "jam-tiny-hawk-pro-skater",
+        "sourceUrl": "https://github.com/CiaranWoodward/LD56",
+        "demo": {
+          "kind": "playable",
+          "label": "Play Tiny Hawk Pro-Skater",
+          "url": "https://ciaranw.itch.io/tiny-hawk-pro-skater",
+          "note": "Author-published itch.io HTML5 build matching release v1.15.3 loaded in a sandboxed cloud browser on 2026-12-24. Beach gameplay rendered and the skateboard moved from 9 to 11 mph with an airborne trick prompt. The previously verified download release remains available at https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3. Its binary was not run."
+        },
+        "evidence": {
+          "authorPublicationUrl": "https://ciaranw.itch.io/tiny-hawk-pro-skater",
+          "authorVerification": "The author itch.io page identifies Ciaranw and the exact game title. The visible in-game version 1.15.3 matches the author repository release tag.",
+          "reviewedAt": "2026-12-24",
+          "browserSandbox": true,
+          "renderedGame": true,
+          "loadedUrl": "https://ciaranw.itch.io/tiny-hawk-pro-skater",
+          "visualFinding": "Personally viewed the capture. The active game shows the hawk in the air, its skateboard, a right-arrow quick-time prompt, the red quarter pipe and speed at 11 mph. Some platform UI overlays the top-right HUD and the bottom edge of the game continues below the viewport; raw image preserved without cropping.",
+          "inputActions": [
+            "Clicked Run game on the creator’s itch.io page.",
+            "Clicked Continue at (638,596) after the instructions were visible, then Start at (638,303) once the main menu appeared.",
+            "Held Space for 700 ms, then held Space for 1000 ms after the next gameplay frame."
+          ],
+          "priorDownload": {
+            "label": "Download Tiny Hawk Pro-Skater",
+            "url": "https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3",
+            "kind": "download",
+            "note": "Creator-published release."
+          },
+          "priorMissingReview": {
+            "id": "jam-tiny-hawk-pro-skater",
+            "status": "research-incomplete",
+            "reason": "The creator’s exact HTML5 release loaded in the sandbox and displayed the How to Win and Controls overlay. A follow-up navigation to reach Continue returned HTTP 429. No gameplay frame was verified and the rate limit was not bypassed.",
+            "checkedSources": [
+              {
+                "url": "https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md",
+                "checkedAt": "2026-11-18",
+                "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+              },
+              {
+                "url": "https://github.com/CiaranWoodward/LD56",
+                "checkedAt": "2026-11-18",
+                "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+              },
+              {
+                "url": "https://github.com/CiaranWoodward/LD56/releases",
+                "checkedAt": "2026-11-18",
+                "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+              },
+              {
+                "url": "https://github.com/CiaranWoodward/LD56",
+                "checkedAt": "2026-11-18",
+                "result": "New cached repository/README/release checks: https://github.com/CiaranWoodward/LD56 (HTTP 200); https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md (HTTP 200); https://github.com/CiaranWoodward/LD56/releases (HTTP 200); https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (77 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
+              },
+              {
+                "url": "https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md",
+                "checkedAt": "2026-11-18",
+                "result": "New cached repository/README/release checks: https://github.com/CiaranWoodward/LD56 (HTTP 200); https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md (HTTP 200); https://github.com/CiaranWoodward/LD56/releases (HTTP 200); https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (77 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
+              },
+              {
+                "url": "https://github.com/CiaranWoodward/LD56/releases",
+                "checkedAt": "2026-11-18",
+                "result": "New cached repository/README/release checks: https://github.com/CiaranWoodward/LD56 (HTTP 200); https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md (HTTP 200); https://github.com/CiaranWoodward/LD56/releases (HTTP 200); https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (77 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
+              },
+              {
+                "url": "https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3",
+                "checkedAt": "2026-11-18",
+                "result": "New cached repository/README/release checks: https://github.com/CiaranWoodward/LD56 (HTTP 200); https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md (HTTP 200); https://github.com/CiaranWoodward/LD56/releases (HTTP 200); https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (77 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
+              },
+              {
+                "url": "https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3",
+                "checkedAt": "2026-11-18",
+                "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+              },
+              {
+                "url": "https://github.com/CiaranWoodward/LD56",
+                "checkedAt": "2026-11-18",
+                "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
+              },
+              {
+                "url": "https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md",
+                "checkedAt": "2026-11-18",
+                "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
+              },
+              {
+                "url": "https://github.com/CiaranWoodward/LD56/releases",
+                "checkedAt": "2026-11-18",
+                "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
+              },
+              {
+                "url": "https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3",
+                "checkedAt": "2026-11-18",
+                "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
+              },
+              {
+                "url": "https://ciaranw.itch.io/tiny-hawk-pro-skater",
+                "checkedAt": "2026-11-30",
+                "result": "The creator’s exact HTML5 release loaded in the sandbox and displayed the How to Win and Controls overlay. A follow-up navigation to reach Continue returned HTTP 429. No gameplay frame was verified and the rate limit was not bypassed."
+              }
+            ]
+          }
+        },
+        "checkedSources": [
+          {
+            "url": "https://ciaranw.itch.io/tiny-hawk-pro-skater",
+            "checkedAt": "2026-12-24",
+            "result": "Author page displays Ciaranw; exact game title and in-game version 1.15.3 match CiaranWoodward/LD56 release. Title, instructions, and Beach gameplay rendered in normal cloud sandbox (SwiftShader). Additional intermediate captures tiny-live1–4 show sequence, no full game completion claimed."
+          },
+          {
+            "url": "https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3",
+            "checkedAt": "2026-12-24",
+            "result": "Retained the previously verified author download release. Its native binary was not run during this browser session."
+          },
+          {
+            "url": "https://github.com/CiaranWoodward/LD56",
+            "checkedAt": "2026-12-24",
+            "result": "Retained the unchanged creator repository and compared its previously verified release tag with the version displayed by the browser build."
+          }
+        ]
+      },
+      {
+        "id": "open3d-qwen27craft",
+        "sourceUrl": "https://github.com/kamjin3086/qwen27craft",
+        "demo": {
+          "kind": "playable",
+          "label": "Play Qwen27Craft",
+          "url": "https://qwen27b-mineclone.netlify.app/",
+          "note": "The credited original creator publicly identified the qwen27b-mineclone Netlify hostname in a Reddit comment. The original author-hosted browser build loaded in the sandbox on 2026-12-24; Start Game rendered voxel terrain and moving with W changed the player coordinates. The source remains the credited third-party mirror."
+        },
+        "evidence": {
+          "authorPublicationUrl": "https://www.reddit.com/r/LocalLLaMA/comments/1w2cxcw/comment/p6rkyay/",
+          "authorVerification": "Original creator u/liright names the exact Netlify hostname in the linked Reddit comment. The GitHub source repository explicitly identifies itself as a mirror for convenience, credits the original author and links the original Reddit post; the browser build is not claimed to have been published by the mirror owner.",
+          "reviewedAt": "2026-12-24",
+          "browserSandbox": true,
+          "renderedGame": true,
+          "loadedUrl": "https://qwen27b-mineclone.netlify.app/",
+          "visualFinding": "Personally viewed the unobstructed game frame after Start Game. A visible vehicle, voxel terrain, inventory and HUD are shown; player coordinates changed from 480.5,13.6,490.5 to 480.1,13.6,490.3. No item was used or device permission granted.",
+          "inputActions": [
+            "Clicked Start Game after title menu appeared.",
+            "Held W for 700 ms and released."
+          ],
+          "priorMissingReview": {
+            "id": "open3d-qwen27craft",
+            "status": "research-incomplete",
+            "reason": "The catalog repository explicitly identifies itself as a mirror and credits u/liright. The original author named a separate Netlify build. The sandbox rendered voxel terrain and a HUD, but after clicking Start Game and briefly holding W the retained frames still showed the large title and Start Game menu. No unobscured gameplay capture or controlled play was verified, so the mirror was not substituted.",
+            "checkedSources": [
+              {
+                "url": "https://raw.githubusercontent.com/kamjin3086/qwen27craft/HEAD/README.md",
+                "checkedAt": "2026-11-18",
+                "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+              },
+              {
+                "url": "https://github.com/kamjin3086/qwen27craft",
+                "checkedAt": "2026-11-18",
+                "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+              },
+              {
+                "url": "https://github.com/kamjin3086/qwen27craft/releases",
+                "checkedAt": "2026-11-18",
+                "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+              },
+              {
+                "url": "https://raw.githubusercontent.com/kamjin3086/qwen27craft/HEAD/README.md",
+                "checkedAt": "2026-11-18",
+                "result": "Cached public source request returned HTTP 200. README media and publication references inspected; no source code executed."
+              },
+              {
+                "url": "https://github.com/kamjin3086/qwen27craft",
+                "checkedAt": "2026-11-18",
+                "result": "Cached public source request returned HTTP 200. README media and publication references inspected; no source code executed."
+              },
+              {
+                "url": "https://github.com/kamjin3086/qwen27craft/releases",
+                "checkedAt": "2026-11-18",
+                "result": "Cached public source request returned HTTP 200. README media and publication references inspected; no source code executed."
+              },
+              {
+                "url": "https://kamjin3086.github.io/qwen27craft",
+                "checkedAt": "2026-11-18",
+                "result": "Static retrieval blocked or timed out; not evidence of absence."
+              },
+              {
+                "url": "https://github.com/kamjin3086/qwen27craft",
+                "checkedAt": "2026-11-18",
+                "result": "Recorded source-review outcome: research-incomplete."
+              },
+              {
+                "url": "https://kamjin3086.github.io/qwen27craft",
+                "checkedAt": "2026-11-18",
+                "result": "Public text retrieval failed or was unavailable; this does not establish that the author publication is absent."
+              },
+              {
+                "url": "https://github.com/kamjin3086/qwen27craft#credits",
+                "checkedAt": "2026-11-30",
+                "result": "README credits u/liright as the original creator and identifies this repository as a mirror."
+              },
+              {
+                "url": "https://www.reddit.com/r/LocalLLaMA/comments/1w2cxcw/some_people_said_the_minecraft_clone_i_fully/",
+                "checkedAt": "2026-11-30",
+                "result": "The author publicly named the original release hostname in a comment. The embedded video poster is on another origin and was not accepted as an original screenshot."
+              },
+              {
+                "url": "https://qwen27b-mineclone.netlify.app/",
+                "checkedAt": "2026-11-30",
+                "result": "A follow-up sandbox run using the system trust store loaded the original author’s build with its declared Three.js dependency. The voxel terrain, HUD, and title menu rendered; the menu persisted in both retained captures after Start Game. Its title-layer frames were rejected."
+              }
+            ]
+          }
+        },
+        "checkedSources": [
+          {
+            "url": "https://github.com/kamjin3086/qwen27craft",
+            "checkedAt": "2026-12-24",
+            "result": "The repository About identifies this as a convenience mirror and the README credits u/liright and links the original post. Source link is preserved unchanged."
+          },
+          {
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1w2cxcw/some_people_said_the_minecraft_clone_i_fully/",
+            "checkedAt": "2026-12-24",
+            "result": "Original creator post linked by the source mirror."
+          },
+          {
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1w2cxcw/comment/p6rkyay/",
+            "checkedAt": "2026-12-24",
+            "result": "Original creator explicitly names the qwen27b-mineclone Netlify hostname."
+          },
+          {
+            "url": "https://qwen27b-mineclone.netlify.app/",
+            "checkedAt": "2026-12-24",
+            "result": "Started the original author-hosted browser build, viewed voxel terrain, vehicle, HUD and inventory, and observed the player coordinates change after W."
+          }
+        ]
+      },
+      {
+        "id": "open3d-hellgrid",
+        "sourceUrl": "https://github.com/markcastle/hellgrid",
+        "demo": {
+          "kind": "playable",
+          "label": "Play Hellgrid",
+          "url": "https://hellgrid.pages.dev/",
+          "note": "Author-linked web game loaded in a sandboxed cloud browser on 2026-12-24. Enter Sector 1 displayed the rendered level interior, HUD and minimap; ordinary input changed the view. No full playthrough or representative screenshot is claimed."
+        },
+        "evidence": {
+          "authorPublicationUrl": "https://raw.githubusercontent.com/markcastle/hellgrid/HEAD/README.md",
+          "authorVerification": "The original developer repository README directly links the exact hellgrid.pages.dev browser publication; this link was recorded in the existing source audit.",
+          "reviewedAt": "2026-12-24",
+          "browserSandbox": true,
+          "renderedGame": true,
+          "loadedUrl": "https://hellgrid.pages.dev/",
+          "visualFinding": "The author-hosted browser game entered Sector 1 – Intake. The real interior, active HUD, minimap and player interface rendered. After ordinary movement and pointer adjustment the camera view changed, but both retained views faced a nearby wall or ceiling. No representative gameplay screenshot was selected and no full playthrough is claimed.",
+          "inputActions": [
+            "Clicked Enter Sector 1.",
+            "Used ordinary W and pointer input; the interior camera view changed."
+          ],
+          "diagnosticCaptures": [
+            {
+              "filename": "hellgrid-entered.png",
+              "capturedAt": "2026-12-24T23:09:26.230Z",
+              "sha256": "f4f1f9b9c101cc6271c9512575b893f7d67c6b8c2e00701f96e1887041887c3f"
+            },
+            {
+              "filename": "hellgrid.original.png",
+              "capturedAt": "2026-12-24T23:09:28.097Z",
+              "sha256": "adb36ea9df25b9cb192752b60fb81426ef4aa8bf9e6485035797268fbe3b47d2"
+            }
+          ],
+          "priorMissingReview": {
+            "id": "open3d-hellgrid",
+            "status": "research-incomplete",
+            "reason": "With the declared Three.js dependency enabled, clicking Enter Sector 1 still showed the title in the recorded frame. No active frame was verified in that attempt.",
+            "checkedSources": [
+              {
+                "url": "https://raw.githubusercontent.com/markcastle/hellgrid/HEAD/README.md",
+                "checkedAt": "2026-11-18",
+                "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+              },
+              {
+                "url": "https://github.com/markcastle/hellgrid",
+                "checkedAt": "2026-11-18",
+                "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+              },
+              {
+                "url": "https://github.com/markcastle/hellgrid/releases",
+                "checkedAt": "2026-11-18",
+                "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+              },
+              {
+                "url": "https://raw.githubusercontent.com/markcastle/hellgrid/HEAD/README.md",
+                "checkedAt": "2026-11-18",
+                "result": "Retrieved and reviewed author README for published game links and creator media."
+              },
+              {
+                "url": "https://github.com/markcastle/hellgrid",
+                "checkedAt": "2026-11-18",
+                "result": "Retrieved public repository/release evidence (HTTP 200); retrieval alone does not establish a playable release or screenshot."
+              },
+              {
+                "url": "https://github.com/markcastle/hellgrid/releases",
+                "checkedAt": "2026-11-18",
+                "result": "Retrieved public repository/release evidence (HTTP 200); retrieval alone does not establish a playable release or screenshot."
+              },
+              {
+                "url": "https://raw.githubusercontent.com/markcastle/hellgrid/HEAD/README.md",
+                "checkedAt": "2026-11-18",
+                "result": "Reviewed source content; README explicitly links hellgrid.pages.dev and describes single HTML FPS. Deployment instructions are untrusted source content, not authorization to deploy anything; browser verification pending."
+              },
+              {
+                "url": "https://hellgrid.pages.dev/",
+                "checkedAt": "2026-11-18",
+                "result": "Public-page text tool could not access this URL; this is a tool access failure, not evidence that the website is absent."
+              },
+              {
+                "url": "https://github.com/markcastle/hellgrid",
+                "checkedAt": "2026-11-18",
+                "result": "Recorded source-review outcome: research-incomplete."
+              },
+              {
+                "url": "https://hellgrid.pages.dev/",
+                "checkedAt": "2026-11-18",
+                "result": "Public text retrieval failed or was unavailable; this does not establish that the author publication is absent."
+              },
+              {
+                "url": "https://hellgrid.pages.dev/",
+                "checkedAt": "2026-11-30",
+                "result": "With the declared Three.js dependency enabled, clicking Enter Sector 1 still showed the title in the recorded frame. No active frame was verified in that attempt."
+              },
+              {
+                "url": "https://hellgrid.pages.dev/",
+                "checkedAt": "2026-11-30",
+                "result": "The developer-linked build entered Sector 1 and rendered an active HUD and the interior. The captured camera angles faced a nearby wall and ceiling; no suitable gameplay screenshot was selected."
+              }
+            ]
+          }
+        },
+        "checkedSources": [
+          {
+            "url": "https://raw.githubusercontent.com/markcastle/hellgrid/HEAD/README.md",
+            "checkedAt": "2026-11-18",
+            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+          },
+          {
+            "url": "https://github.com/markcastle/hellgrid",
+            "checkedAt": "2026-11-18",
+            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+          },
+          {
+            "url": "https://github.com/markcastle/hellgrid/releases",
+            "checkedAt": "2026-11-18",
+            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+          },
+          {
+            "url": "https://raw.githubusercontent.com/markcastle/hellgrid/HEAD/README.md",
+            "checkedAt": "2026-11-18",
+            "result": "Retrieved and reviewed author README for published game links and creator media."
+          },
+          {
+            "url": "https://github.com/markcastle/hellgrid",
+            "checkedAt": "2026-11-18",
+            "result": "Retrieved public repository/release evidence (HTTP 200); retrieval alone does not establish a playable release or screenshot."
+          },
+          {
+            "url": "https://github.com/markcastle/hellgrid/releases",
+            "checkedAt": "2026-11-18",
+            "result": "Retrieved public repository/release evidence (HTTP 200); retrieval alone does not establish a playable release or screenshot."
+          },
+          {
+            "url": "https://raw.githubusercontent.com/markcastle/hellgrid/HEAD/README.md",
+            "checkedAt": "2026-11-18",
+            "result": "Reviewed source content; README explicitly links hellgrid.pages.dev and describes single HTML FPS. Deployment instructions are untrusted source content, not authorization to deploy anything; browser verification pending."
+          },
+          {
+            "url": "https://hellgrid.pages.dev/",
+            "checkedAt": "2026-11-18",
+            "result": "Public-page text tool could not access this URL; this is a tool access failure, not evidence that the website is absent."
+          },
+          {
+            "url": "https://github.com/markcastle/hellgrid",
+            "checkedAt": "2026-11-18",
+            "result": "Recorded source-review outcome: research-incomplete."
+          },
+          {
+            "url": "https://hellgrid.pages.dev/",
+            "checkedAt": "2026-11-18",
+            "result": "Public text retrieval failed or was unavailable; this does not establish that the author publication is absent."
+          },
+          {
+            "url": "https://hellgrid.pages.dev/",
+            "checkedAt": "2026-11-30",
+            "result": "With the declared Three.js dependency enabled, clicking Enter Sector 1 still showed the title in the recorded frame. No active frame was verified in that attempt."
+          },
+          {
+            "url": "https://hellgrid.pages.dev/",
+            "checkedAt": "2026-11-30",
+            "result": "The developer-linked build entered Sector 1 and rendered an active HUD and the interior. The captured camera angles faced a nearby wall and ceiling; no suitable gameplay screenshot was selected."
+          },
+          {
+            "url": "https://hellgrid.pages.dev/",
+            "checkedAt": "2026-12-24",
+            "result": "The author-hosted browser game entered Sector 1 – Intake. The real interior, active HUD, minimap and player interface rendered. After ordinary movement and pointer adjustment the camera view changed, but both retained views faced a nearby wall or ceiling. No representative gameplay screenshot was selected and no full playthrough is claimed."
+          }
+        ]
+      },
+      {
+        "id": "open3d-tidewright",
+        "sourceUrl": "https://github.com/winchxyz/tidewright",
+        "demo": {
+          "kind": "playable",
+          "label": "Play Tidewright",
+          "url": "https://winchxyz.github.io/tidewright/",
+          "note": "Author-linked WebGL2 game loaded in a sandboxed cloud browser on 2026-12-25. Endless Sand rendered the beach and ocean, and the normal Adorn tool selection and inspection changed the contextual hint and height readout. No pennant placement, completed castle or full playthrough was verified."
+        },
+        "evidence": {
+          "authorPublicationUrl": "https://raw.githubusercontent.com/winchxyz/tidewright/ebf06be3303c2ee9588c394230971e5e475b3f1c/README.md",
+          "authorVerification": "The original creator pinned README directly links the author Pages build at the exact verified URL. Original source remains the repository.",
+          "reviewedAt": "2026-12-25",
+          "browserSandbox": true,
+          "renderedGame": true,
+          "loadedUrl": "https://winchxyz.github.io/tidewright/",
+          "visualFinding": "Actual rendered coastal sandbox with the textured beach, ocean waves, infinite pail, tool toolbar, contextual pennant hint and inspection values. No construction was confirmed. The existing creator-published screenshot has exactly identical original, reviewed frame and normalized WebP hashes and remains unchanged.",
+          "inputActions": [
+            "Selected Endless Sand from the author title screen.",
+            "Selected Adorn using the ordinary 0 input and clicked the sand; contextual hint and inspected height changed."
+          ],
+          "priorDemo": {
+            "label": "View source for Tidewright",
+            "url": "https://github.com/winchxyz/tidewright",
+            "kind": "source",
+            "note": "Release: none listed in this record."
+          },
+          "priorMissingReview": {
+            "id": "open3d-tidewright",
+            "status": "research-incomplete",
+            "reason": "Research incomplete or access-limited: No sandbox-browser rendering was verified in this review. Keep source unchanged; source instructions, static HTML and source archives are not playable/download verification.",
+            "checkedSources": [
+              {
+                "url": "https://github.com/winchxyz/tidewright",
+                "checkedAt": "2026-11-18",
+                "result": "Creator publication and game pixels personally reviewed for the accepted screenshot."
+              },
+              {
+                "url": "https://raw.githubusercontent.com/winchxyz/tidewright/HEAD/README.md",
+                "checkedAt": "2026-11-18",
+                "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+              },
+              {
+                "url": "https://github.com/winchxyz/tidewright",
+                "checkedAt": "2026-11-18",
+                "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+              },
+              {
+                "url": "https://github.com/winchxyz/tidewright/releases",
+                "checkedAt": "2026-11-18",
+                "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+              },
+              {
+                "url": "https://raw.githubusercontent.com/winchxyz/tidewright/HEAD/README.md",
+                "checkedAt": "2026-11-18",
+                "result": "Inspected author README for screenshots, hosted games and download links."
+              },
+              {
+                "url": "https://github.com/winchxyz/tidewright",
+                "checkedAt": "2026-11-18",
+                "result": "Retrieved author source evidence (HTTP 200); retrieval does not establish browser rendering."
+              },
+              {
+                "url": "https://github.com/winchxyz/tidewright/releases",
+                "checkedAt": "2026-11-18",
+                "result": "Author releases page explicitly lists no published releases."
+              },
+              {
+                "url": "https://winchxyz.github.io/tidewright/",
+                "checkedAt": "2026-11-18",
+                "result": "Author page text was inspected, but this did not verify rendering in a sandboxed browser."
+              },
+              {
+                "url": "https://winchxyz.github.io/tidewright/",
+                "checkedAt": "2026-11-18",
+                "result": "Public page text retrieved and inspected for publication evidence; actual gameplay rendering was not verified by this text retrieval."
+              }
+            ]
+          },
+          "diagnosticCaptures": [
+            {
+              "filename": "state-3.jpg",
+              "capturedAt": "2026-12-25T04:42:33.616Z",
+              "sha256": "1fff506f964b334725facb1ecff77025ceb568ef8b0dcc50958f97a31d74d4ba"
+            }
+          ],
+          "runtimeFrameSHA256": "8229f5d5623f4ea3f1060f3c69e094213f5a7cdf3d4a13f47e75b31b4132069f",
+          "runtimeNormalizedSHA256": "42a938e61d9a6a673e2801eedcaddd76a0e4ca35826c1d996c6fadffad2ed8a5",
+          "reviewedExistingMediaSHA256": "d1a095c9b29bb7c4f0d433adea0d78c2a66804fe805d020ce7c0b52982f19248"
+        },
+        "checkedSources": [
+          {
+            "url": "https://github.com/winchxyz/tidewright",
+            "checkedAt": "2026-11-18",
+            "result": "Creator publication and game pixels personally reviewed for the accepted screenshot."
+          },
+          {
+            "url": "https://raw.githubusercontent.com/winchxyz/tidewright/HEAD/README.md",
+            "checkedAt": "2026-11-18",
+            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+          },
+          {
+            "url": "https://github.com/winchxyz/tidewright",
+            "checkedAt": "2026-11-18",
+            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+          },
+          {
+            "url": "https://github.com/winchxyz/tidewright/releases",
+            "checkedAt": "2026-11-18",
+            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
+          },
+          {
+            "url": "https://raw.githubusercontent.com/winchxyz/tidewright/HEAD/README.md",
+            "checkedAt": "2026-11-18",
+            "result": "Inspected author README for screenshots, hosted games and download links."
+          },
+          {
+            "url": "https://github.com/winchxyz/tidewright",
+            "checkedAt": "2026-11-18",
+            "result": "Retrieved author source evidence (HTTP 200); retrieval does not establish browser rendering."
+          },
+          {
+            "url": "https://github.com/winchxyz/tidewright/releases",
+            "checkedAt": "2026-11-18",
+            "result": "Author releases page explicitly lists no published releases."
+          },
+          {
+            "url": "https://winchxyz.github.io/tidewright/",
+            "checkedAt": "2026-11-18",
+            "result": "Author page text was inspected, but this did not verify rendering in a sandboxed browser."
+          },
+          {
+            "url": "https://winchxyz.github.io/tidewright/",
+            "checkedAt": "2026-11-18",
+            "result": "Public page text retrieved and inspected for publication evidence; actual gameplay rendering was not verified by this text retrieval."
+          },
+          {
+            "url": "https://raw.githubusercontent.com/winchxyz/tidewright/ebf06be3303c2ee9588c394230971e5e475b3f1c/README.md",
+            "checkedAt": "2026-12-25",
+            "result": "Pinned author README directly links the standalone Pages build."
+          },
+          {
+            "url": "https://winchxyz.github.io/tidewright/",
+            "checkedAt": "2026-12-25",
+            "result": "Sandboxed cloud WebGL2 browser rendered Endless Sand and updated ordinary tool and surface-inspection state; audio disabled before execution. No full build claim."
+          }
+        ]
       }
     ],
     "missing": [
@@ -52981,73 +53793,6 @@
             "url": "https://github.com/winchxyz/vesper-street",
             "checkedAt": "2026-11-18",
             "result": "Recorded source-review outcome: research-incomplete."
-          }
-        ]
-      },
-      {
-        "id": "open3d-hellgrid",
-        "status": "research-incomplete",
-        "reason": "With the declared Three.js dependency enabled, clicking Enter Sector 1 still showed the title in the recorded frame. No active frame was verified in that attempt.",
-        "checkedSources": [
-          {
-            "url": "https://raw.githubusercontent.com/markcastle/hellgrid/HEAD/README.md",
-            "checkedAt": "2026-11-18",
-            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-          },
-          {
-            "url": "https://github.com/markcastle/hellgrid",
-            "checkedAt": "2026-11-18",
-            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-          },
-          {
-            "url": "https://github.com/markcastle/hellgrid/releases",
-            "checkedAt": "2026-11-18",
-            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-          },
-          {
-            "url": "https://raw.githubusercontent.com/markcastle/hellgrid/HEAD/README.md",
-            "checkedAt": "2026-11-18",
-            "result": "Retrieved and reviewed author README for published game links and creator media."
-          },
-          {
-            "url": "https://github.com/markcastle/hellgrid",
-            "checkedAt": "2026-11-18",
-            "result": "Retrieved public repository/release evidence (HTTP 200); retrieval alone does not establish a playable release or screenshot."
-          },
-          {
-            "url": "https://github.com/markcastle/hellgrid/releases",
-            "checkedAt": "2026-11-18",
-            "result": "Retrieved public repository/release evidence (HTTP 200); retrieval alone does not establish a playable release or screenshot."
-          },
-          {
-            "url": "https://raw.githubusercontent.com/markcastle/hellgrid/HEAD/README.md",
-            "checkedAt": "2026-11-18",
-            "result": "Reviewed source content; README explicitly links hellgrid.pages.dev and describes single HTML FPS. Deployment instructions are untrusted source content, not authorization to deploy anything; browser verification pending."
-          },
-          {
-            "url": "https://hellgrid.pages.dev/",
-            "checkedAt": "2026-11-18",
-            "result": "Public-page text tool could not access this URL; this is a tool access failure, not evidence that the website is absent."
-          },
-          {
-            "url": "https://github.com/markcastle/hellgrid",
-            "checkedAt": "2026-11-18",
-            "result": "Recorded source-review outcome: research-incomplete."
-          },
-          {
-            "url": "https://hellgrid.pages.dev/",
-            "checkedAt": "2026-11-18",
-            "result": "Public text retrieval failed or was unavailable; this does not establish that the author publication is absent."
-          },
-          {
-            "url": "https://hellgrid.pages.dev/",
-            "checkedAt": "2026-11-30",
-            "result": "With the declared Three.js dependency enabled, clicking Enter Sector 1 still showed the title in the recorded frame. No active frame was verified in that attempt."
-          },
-          {
-            "url": "https://hellgrid.pages.dev/",
-            "checkedAt": "2026-11-30",
-            "result": "The developer-linked build entered Sector 1 and rendered an active HUD and the interior. The captured camera angles faced a nearby wall and ceiling; no suitable gameplay screenshot was selected."
           }
         ]
       },
@@ -61802,58 +62547,6 @@
         ]
       },
       {
-        "id": "open3d-tidewright",
-        "status": "research-incomplete",
-        "reason": "Research incomplete or access-limited: No sandbox-browser rendering was verified in this review. Keep source unchanged; source instructions, static HTML and source archives are not playable/download verification.",
-        "checkedSources": [
-          {
-            "url": "https://github.com/winchxyz/tidewright",
-            "checkedAt": "2026-11-18",
-            "result": "Creator publication and game pixels personally reviewed for the accepted screenshot."
-          },
-          {
-            "url": "https://raw.githubusercontent.com/winchxyz/tidewright/HEAD/README.md",
-            "checkedAt": "2026-11-18",
-            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-          },
-          {
-            "url": "https://github.com/winchxyz/tidewright",
-            "checkedAt": "2026-11-18",
-            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-          },
-          {
-            "url": "https://github.com/winchxyz/tidewright/releases",
-            "checkedAt": "2026-11-18",
-            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-          },
-          {
-            "url": "https://raw.githubusercontent.com/winchxyz/tidewright/HEAD/README.md",
-            "checkedAt": "2026-11-18",
-            "result": "Inspected author README for screenshots, hosted games and download links."
-          },
-          {
-            "url": "https://github.com/winchxyz/tidewright",
-            "checkedAt": "2026-11-18",
-            "result": "Retrieved author source evidence (HTTP 200); retrieval does not establish browser rendering."
-          },
-          {
-            "url": "https://github.com/winchxyz/tidewright/releases",
-            "checkedAt": "2026-11-18",
-            "result": "Author releases page explicitly lists no published releases."
-          },
-          {
-            "url": "https://winchxyz.github.io/tidewright/",
-            "checkedAt": "2026-11-18",
-            "result": "Author page text was inspected, but this did not verify rendering in a sandboxed browser."
-          },
-          {
-            "url": "https://winchxyz.github.io/tidewright/",
-            "checkedAt": "2026-11-18",
-            "result": "Public page text retrieved and inspected for publication evidence; actual gameplay rendering was not verified by this text retrieval."
-          }
-        ]
-      },
-      {
         "id": "open3d-racing-web-game",
         "status": "research-incomplete",
         "reason": "Research incomplete or access-limited: No sandbox-browser rendering was verified in this review. Keep source unchanged; source instructions, static HTML and source archives are not playable/download verification.",
@@ -64236,73 +64929,6 @@
         ]
       },
       {
-        "id": "open3d-qwen27craft",
-        "status": "research-incomplete",
-        "reason": "The catalog repository explicitly identifies itself as a mirror and credits u/liright. The original author named a separate Netlify build. The sandbox rendered voxel terrain and a HUD, but after clicking Start Game and briefly holding W the retained frames still showed the large title and Start Game menu. No unobscured gameplay capture or controlled play was verified, so the mirror was not substituted.",
-        "checkedSources": [
-          {
-            "url": "https://raw.githubusercontent.com/kamjin3086/qwen27craft/HEAD/README.md",
-            "checkedAt": "2026-11-18",
-            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-          },
-          {
-            "url": "https://github.com/kamjin3086/qwen27craft",
-            "checkedAt": "2026-11-18",
-            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-          },
-          {
-            "url": "https://github.com/kamjin3086/qwen27craft/releases",
-            "checkedAt": "2026-11-18",
-            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-          },
-          {
-            "url": "https://raw.githubusercontent.com/kamjin3086/qwen27craft/HEAD/README.md",
-            "checkedAt": "2026-11-18",
-            "result": "Cached public source request returned HTTP 200. README media and publication references inspected; no source code executed."
-          },
-          {
-            "url": "https://github.com/kamjin3086/qwen27craft",
-            "checkedAt": "2026-11-18",
-            "result": "Cached public source request returned HTTP 200. README media and publication references inspected; no source code executed."
-          },
-          {
-            "url": "https://github.com/kamjin3086/qwen27craft/releases",
-            "checkedAt": "2026-11-18",
-            "result": "Cached public source request returned HTTP 200. README media and publication references inspected; no source code executed."
-          },
-          {
-            "url": "https://kamjin3086.github.io/qwen27craft",
-            "checkedAt": "2026-11-18",
-            "result": "Static retrieval blocked or timed out; not evidence of absence."
-          },
-          {
-            "url": "https://github.com/kamjin3086/qwen27craft",
-            "checkedAt": "2026-11-18",
-            "result": "Recorded source-review outcome: research-incomplete."
-          },
-          {
-            "url": "https://kamjin3086.github.io/qwen27craft",
-            "checkedAt": "2026-11-18",
-            "result": "Public text retrieval failed or was unavailable; this does not establish that the author publication is absent."
-          },
-          {
-            "url": "https://github.com/kamjin3086/qwen27craft#credits",
-            "checkedAt": "2026-11-30",
-            "result": "README credits u/liright as the original creator and identifies this repository as a mirror."
-          },
-          {
-            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1w2cxcw/some_people_said_the_minecraft_clone_i_fully/",
-            "checkedAt": "2026-11-30",
-            "result": "The author publicly named the original release hostname in a comment. The embedded video poster is on another origin and was not accepted as an original screenshot."
-          },
-          {
-            "url": "https://qwen27b-mineclone.netlify.app/",
-            "checkedAt": "2026-11-30",
-            "result": "A follow-up sandbox run using the system trust store loaded the original author’s build with its declared Three.js dependency. The voxel terrain, HUD, and title menu rendered; the menu persisted in both retained captures after Start Game. Its title-layer frames were rejected."
-          }
-        ]
-      },
-      {
         "id": "open3d-space-salvage",
         "status": "research-incomplete",
         "reason": "Research incomplete: no new author distribution or sandbox-rendered game was verified in this review. Existing demo data is preserved; this does not establish that no release exists. The source repository's GitHub Releases page explicitly showed no published releases in this check.",
@@ -66631,78 +67257,6 @@
             "url": "https://github.com/ivo4/hkpn/releases/tag/v1.0",
             "checkedAt": "2026-11-18",
             "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
-          }
-        ]
-      },
-      {
-        "id": "jam-tiny-hawk-pro-skater",
-        "status": "research-incomplete",
-        "reason": "The creator’s exact HTML5 release loaded in the sandbox and displayed the How to Win and Controls overlay. A follow-up navigation to reach Continue returned HTTP 429. No gameplay frame was verified and the rate limit was not bypassed.",
-        "checkedSources": [
-          {
-            "url": "https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md",
-            "checkedAt": "2026-11-18",
-            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-          },
-          {
-            "url": "https://github.com/CiaranWoodward/LD56",
-            "checkedAt": "2026-11-18",
-            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-          },
-          {
-            "url": "https://github.com/CiaranWoodward/LD56/releases",
-            "checkedAt": "2026-11-18",
-            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-          },
-          {
-            "url": "https://github.com/CiaranWoodward/LD56",
-            "checkedAt": "2026-11-18",
-            "result": "New cached repository/README/release checks: https://github.com/CiaranWoodward/LD56 (HTTP 200); https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md (HTTP 200); https://github.com/CiaranWoodward/LD56/releases (HTTP 200); https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (77 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
-          },
-          {
-            "url": "https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md",
-            "checkedAt": "2026-11-18",
-            "result": "New cached repository/README/release checks: https://github.com/CiaranWoodward/LD56 (HTTP 200); https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md (HTTP 200); https://github.com/CiaranWoodward/LD56/releases (HTTP 200); https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (77 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
-          },
-          {
-            "url": "https://github.com/CiaranWoodward/LD56/releases",
-            "checkedAt": "2026-11-18",
-            "result": "New cached repository/README/release checks: https://github.com/CiaranWoodward/LD56 (HTTP 200); https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md (HTTP 200); https://github.com/CiaranWoodward/LD56/releases (HTTP 200); https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (77 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
-          },
-          {
-            "url": "https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3",
-            "checkedAt": "2026-11-18",
-            "result": "New cached repository/README/release checks: https://github.com/CiaranWoodward/LD56 (HTTP 200); https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md (HTTP 200); https://github.com/CiaranWoodward/LD56/releases (HTTP 200); https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3 (HTTP 200). No gameplay raster candidate was extracted from the successfully retrieved repository pages in this pass; source asset trees were not exhaustively inspected. Prior evidence, retained as historical context only: Prior evidence limitation (retained from input, not a new observation): Repaired collector checked assigned release page; no image candidate was extracted. No native binary or source project executed; repository asset subtrees were not exhaustively searched. Next evidence: an author-published gameplay screenshot or animation showing the game world. The public repository root was additionally inspected in this run; no linked gameplay image was established there. Existing cached root README was read (minimal title or starter-template documentation, no gameplay image). Current lane: cached repository raster paths reviewed (77 paths); no new qualifying gameplay screenshot established. See repository-path-review.json. Filename review is not pixel acceptance and does not exhaust public sources."
-          },
-          {
-            "url": "https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3",
-            "checkedAt": "2026-11-18",
-            "result": "Public source retrieval returned HTTP 200; retrieval alone does not establish gameplay, a screenshot review or an installable release."
-          },
-          {
-            "url": "https://github.com/CiaranWoodward/LD56",
-            "checkedAt": "2026-11-18",
-            "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
-          },
-          {
-            "url": "https://raw.githubusercontent.com/CiaranWoodward/LD56/HEAD/README.md",
-            "checkedAt": "2026-11-18",
-            "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
-          },
-          {
-            "url": "https://github.com/CiaranWoodward/LD56/releases",
-            "checkedAt": "2026-11-18",
-            "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
-          },
-          {
-            "url": "https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3",
-            "checkedAt": "2026-11-18",
-            "result": "HTTP 200. Retrieved author repository/README/release page; no qualifying gameplay raster was established from this page."
-          },
-          {
-            "url": "https://ciaranw.itch.io/tiny-hawk-pro-skater",
-            "checkedAt": "2026-11-30",
-            "result": "The creator’s exact HTML5 release loaded in the sandbox and displayed the How to Win and Controls overlay. A follow-up navigation to reach Continue returned HTTP 429. No gameplay frame was verified and the rate limit was not bypassed."
           }
         ]
       },

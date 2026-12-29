@@ -7036,10 +7036,10 @@ export const jamGames: LearningPath[] = [
       "kind": "quickstart"
     },
     "demo": {
-      "label": "Download Tiny Hawk Pro-Skater",
-      "url": "https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3",
-      "kind": "download",
-      "note": "Creator-published release."
+      "kind": "playable",
+      "label": "Play Tiny Hawk Pro-Skater",
+      "url": "https://ciaranw.itch.io/tiny-hawk-pro-skater",
+      "note": "Author-published itch.io HTML5 build matching release v1.15.3 loaded in a sandboxed cloud browser on 2026-12-24. Beach gameplay rendered and the skateboard moved from 9 to 11 mph with an airborne trick prompt. The previously verified download release remains available at https://github.com/CiaranWoodward/LD56/releases/tag/v1.15.3. Its binary was not run."
     },
     "source": {
       "label": "Open the game project",
