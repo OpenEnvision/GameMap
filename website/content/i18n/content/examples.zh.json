@@ -9100,5 +9100,246 @@
       "查看作者文档及真实局内原图。",
       "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
     ]
+  },
+  "example:back-room-appraisals": {
+    "description": "虚构3D古董识别解谜，使用放大镜观察道具、对照参考图鉴并选择局内操作。",
+    "aiUse": "作者报告 Claude 协助游戏代码和文字，Meshy生成部分模型及参考图，其余道具程序化制作；未披露具体 Claude 模型。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:stilttow": {
+    "description": "风格化虚构巨型码头载具街机，包含物理堆叠玩法及风景化海港场景。",
+    "aiUse": "作者署名 Claude、Gemini 协助游戏代码与页面文字，原创 Blender 模型通过AI辅助脚本构建；具体编程模型未披露。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:the-pinewood-express": {
+    "description": "在迷你雪地棋盘绘制木制玩具火车轨道，收集星星并接送玩具乘客。",
+    "aiUse": "作者设计解谜规则、前两块棋盘及视觉方向，Codex 协助代码和测试，Codex 与 Gemini 编写 Blender 脚本精修木制模型；具体模型未披露。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:fractal-play-paula": {
+    "description": "第一人称3D分形绘画沙盒，程序化视觉、可编辑公式及虚拟解锁门。",
+    "aiUse": "作者报告三日独立开发，通过 Unreal MCP 使用 Claude Code 作为编程搭档，在 Unreal Engine 5.8 C++ 实现；所有视觉为公式光线步进渲染，作者报告无外部素材；具体模型未知。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:frimaire": {
+    "description": "包含天空浮岛、徒步及飞行的虚构3D沉浸探索演示。",
+    "aiUse": "作者报告实验约束：不亲自编写代码、仅使用 Claude Code 基础 Pro 方案、除字体外不采用外部素材；LLM 生成纹理、着色器、模型与声音，人工创意指导，具体模型未知。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:corrupted-crown": {
+    "description": "虚构第三人称低多边形森林冒险，含任务与成长界面。",
+    "aiUse": "作者称 Codex 与 Claude 协助代码、界面、协调及审阅；Muse Albus 参与概念及文本，Tripo 生成部分模型；人工指导及测试。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:black-canopy": {
+    "description": "以虚构风格化村庄为背景的第三人称叙事冒险。",
+    "aiUse": "作者称 Codex 协助原创叙事、对白、玩法、世界布局、程序化村庄与道具及测试；作者明确真实最终参赛构建截图，封面另行生成。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:khamsa": {
+    "description": "带手部交互的虚构第一人称咖啡馆送茶原型。",
+    "aiUse": "作者称 Codex 协助编程、Blender 几何与动画、角色生成、文档、调试与测试；部分 Hunyuan 角色基底经 Blender 修复。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:chain-of-command": {
+    "description": "带共享指令与方格障碍的 3D 抽象机器人棋盘解谜。",
+    "aiUse": "作者称 Claude、Codex 协助游戏设计、Blueprint、界面、工具、测试及发布；Meshy 生成机器人及道具。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:the-last-take": {
+    "description": "带微缩方格路线、胶卷与有限剪切次数的 3D 影视主题解谜。",
+    "aiUse": "作者称 Codex 协助概念、代码、关卡解谜、界面及程序化场景；画廊明确是真实游戏截图，封面单独生成。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:frogline-mivamagic": {
+    "description": "青蛙通过舌头摆荡、收集萤火虫并穿过雨水管道的3D平台冒险。",
+    "aiUse": "作者 devlog 报告 Codex 编写 C++ 控制、摄像机、检查点和测试；Unreal MCP 用于编辑器检查，ImageGen 参考与材质、Rodin 模型及 Blender 角色制作；人工决定路线并试玩，具体编程模型未知。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:chess-dell-arte": {
+    "description": "通过棋盘式舞台布置演员和道具并满足虚构剧情条件的戏剧解谜。",
+    "aiUse": "作者报告单人指导 OpenAI Codex 实质协助编程、关卡开发、测试及制作流程，Meshy生成3D演员/道具，Blender准备及渲染，图像生成用于视觉完善；编程模型未知。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:one-step-away-o3zx": {
+    "description": "穿越联动平行现实、寻找虚构机器组件的3D解谜冒险。",
+    "aiUse": "作者报告 Claude Code 在团队指导下编写游戏代码，Tripo AI 生成实验室及约50个场景/道具模型，团队精修、绑定、优化并设计解谜与测试；Unity 6.3 LTS URP，具体模型未知。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:lucky-money-cliffleecl": {
+    "title": "發發發紅包",
+    "description": "程序化3D春节数字推理游戏《發發發紅包》，包含虚构亲戚角色和虚拟红包。",
+    "aiUse": "作者明确与 Claude 共同编写原型和 Unity 版本，人工制定规则关卡并审阅测试；AI辅助对话与翻译经过人工编辑，角色及场景为代码3D形状制作。具体模型未知。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:tight-fit-delivery": {
+    "description": "旋转、折叠并把虚构家具通过狭窄轮廓的3D物流解谜。",
+    "aiUse": "作者官方页面 AI Disclosure 明确类别包括 Code、Graphics、Sounds、Text 并署名 Codex，未披露具体实现分工和模型。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:cybercut": {
+    "description": "虚构科幻第一人称记忆排序冒险。",
+    "aiUse": "作者称 Claude Code负责架构、任务与审核，Codex通过 Unreal MCP 实现代码、材质、场景与测试，人工主导设计。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:lucky-plate-sushi": {
+    "description": "带虚构顾客解谜的等距像素风寿司店管理游戏。",
+    "aiUse": "作者称 Claude Code 协助 C# 玩法与工具、文本；GPT Image 生成素材后由自定义工具像素化；Codex 协助页面、品牌、动画和文档。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:final-take": {
+    "description": "彩色第三人称虚构电影片场平台冒险。",
+    "aiUse": "作者明确游戏由 Unreal Engine 5.8、Claude Code 与 Codex 制作并披露 AI 辅助代码；具体分工或代码占比未核实。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:ship-or-cut": {
+    "description": "关于指导卡通软件代理团队的虚构回合制桌面游戏。",
+    "aiUse": "作者称 Claude Code+Unreal MCP 完成 Blueprint 与编辑器操作，Claude 聊天协助设计审阅，Codex 编写及调节数值测试的模拟器和发布文档、不操作编辑器。ChatGPT 和 Rodin 参与模型生成，人工主导。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:heroes-journey": {
+    "description": "风格化虚构第三人称幻想角色扮演游戏，所选作者局内图为较早开发版本。",
+    "aiUse": "作者明确 Codex、Claude Code 辅助编程、迭代与测试，人工设计、审阅、测试和手动关卡工作；OpenAI 图像生成和 Tripo参与概念及3D素材。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:alea-tessera": {
+    "description": "具备抽象超立方体首领的三维骰子滚动元素解谜冒险。",
+    "aiUse": "开发者明确使用Claude Code编写Unity C#玩法、关卡编辑工具、着色器、程序化超立方体首领与技能特效。其他游戏美术与动画由人类作者创作，模型版本未知。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:read-it-real": {
+    "description": "基于记忆书籍与具现物体的29房间三维魔法图书馆解谜。",
+    "aiUse": "作者明确Claude编写Three.js原型及EdenSpark Daslang移植，辅助图标和视觉风格；模型由作者指导Blender Python脚本生成，关卡使用生成器和可解性检查器调校。具体模型未知。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:shifting-sands-pavelfuzzyworld": {
+    "description": "具有低模沙地船只和互动聚落的三维沙漠航行冒险。",
+    "aiUse": "作者明确Claude Code编写游戏，使用Kenney图形资源并由人类指导。作者页面链接开发日志，但未独立核验仓库快照及许可。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:puzzle-garden-ami-tomato": {
+    "description": "五个可交互三维微缩花园谜题，具备视角控制及物体互动。",
+    "aiUse": "作者明确OpenAI Codex构建游戏并撰写谜题文本，三维模型和动画以代码生成，具体模型未知。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:tiny-empire-zavisto": {
+    "description": "等距三维岛屿建造游戏，包含微缩聚落、地标和虚拟资源。",
+    "aiUse": "作者明确ChatGPT/Codex辅助游戏代码、界面文本及程序化三维模型，截图来自运行中的游戏。具体模型未知。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:outer-pics": {
+    "description": "虚构非战斗第一人称太空摄影探索冒险。",
+    "aiUse": "作者明确 Codex、Claude 与人共同编程；人工制定游戏循环与叙事，AI实现辅助和3D模型调整。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:peace-sokoban": {
+    "description": "用指令令牌操控的彩色3D岛屿推箱解谜。",
+    "aiUse": "作者明确 Grok 4.7、Qoder/MiniMax M4、OpenCode/Muse Ember 1.1 参与开发，AI实现引擎、玩法及界面，人工制定PRD、反馈及地图设计。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:dripform": {
+    "description": "用墨色、金色及遮蔽胶带装饰3D物体的绘画游戏。",
+    "aiUse": "作者称 Claude Code 和 Codex 编写多数代码与文本，由maTeam指导审核；所有游戏画面自渲染。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:shotengai-revival": {
+    "description": "低多边形日式商店街生活模拟，含虚构人物和任务。",
+    "aiUse": "作者称 Claude Code 参与代码设计，人工制定方案按日测试；Nano Banana概念与Meshy人物，固定AI对白经人工核对；盲测AI玩家报告不等同于选图输入证据。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:psssp-psssp": {
+    "description": "卡通化装舞会探索游戏，虚构访客寻找小猫。",
+    "aiUse": "作者明确 Godot 游戏代码借助 Claude Code 开发，具体分工未核实。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
   }
 }

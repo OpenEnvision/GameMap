@@ -19694,5 +19694,156 @@
     "description": "315c390aa6edd655d81c1b5143e8646e8f603aec93fc5df32b58c2a975073718",
     "classification": "71e996111061a46ae57c3902a849c7ee9ae02a76130a6731d9f0895f89d0dbdc",
     "topics": "c3f6329d88de3c57cb5fb04cb8713ffcdc3e50c39ebfa9b979e196f96582267e"
+  },
+  "example:back-room-appraisals": {
+    "description": "dfe29d2c54f057222a99bf77fa455a246fb906c21b9ed280bfb5d3f98a551ed1",
+    "aiUse": "538cd861b67673eeac63b74afdbd81965ed3afdcde6ed05d842231e572ca4007",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:stilttow": {
+    "description": "cf052eb4a724cfc57e002d8e7591b8f0fb9349f4f827be9aad69d83cf5abdfe9",
+    "aiUse": "f9de17000c7c689758163833559087f9d28304717c1822bc9dfba4c457a14ff9",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:the-pinewood-express": {
+    "description": "f0cb492ebbc31f5dc5de3f7d80ce8b6aed4a819277cdae5403e5a9dd9e13e139",
+    "aiUse": "5bbec801e118ab03488b30ed38d64f6c03e4c071f3a913a77086652744eb28eb",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:fractal-play-paula": {
+    "description": "551c8de39cdc532196585844931d0b7201c1356f4b6ae1f163683f330d2ab72e",
+    "aiUse": "49d4aca9db80f0715a4dc36867879a6987fea8c3c588f60200fe6a9560a0837d",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:frimaire": {
+    "description": "251d7f2bb37934392d933c71f6ccacc69b1db947c7ac4d3fb11404a0f97fe600",
+    "aiUse": "d1646714249d09dbec77d8233c4688551a8ce48c937642566984331f46ef4c86",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:corrupted-crown": {
+    "description": "599ca25cd74bf035797d4a0b8feaf2ba2e597d6ba6a05604ad5a60558248289a",
+    "aiUse": "a42d8146a28eae22385279c9a73b55a8a57eb2562e20a0c56b08e9ac5b90b670",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:black-canopy": {
+    "description": "4bf304250cb10a12c1a0e11cb2daa092389c21a68fe956e46895f3629ed4b9fa",
+    "aiUse": "ad6f0d241943ab3fabd9c61adfd969ee323f9e1d8bfcd670876d90f4537d6f91",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:khamsa": {
+    "description": "e5c993298d14b38699e7c35479975ed3e80560f079cbfeff17ecfba0aa4c5ac8",
+    "aiUse": "e129b89ff70617ce644f432c4699e60b773960cfb4460eee95d6e0aa324268ab",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:chain-of-command": {
+    "description": "f8357d0cf8f38ab19dc916efdbdf840916a7770adecf0f229135d0a14ed2f508",
+    "aiUse": "7673477c7c9dcc35b78e8f9e0693ba4682710f3ad98bcb74b552cf21c0d991c6",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:the-last-take": {
+    "description": "950fd669b9e2d43e67a9b83a04c01ed0d053985695b7be8a426367338609388c",
+    "aiUse": "613d7766ff6e0d60e2938b5b3552e5c59a657af8c1d681f1f14d8a30aba9c372",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:frogline-mivamagic": {
+    "description": "a54f4d64d564a4c13f39cde76174acafa770d9ae2c0f5fe469740b79374492cb",
+    "aiUse": "1336ad25d249ca395d55e4e9bf799b9333f2117f93be2c667f1d82cf689c670e",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:chess-dell-arte": {
+    "description": "5e74b3593dce8b2438b047807c9fea1c00772b6a7ff30fb11829af1001283f8e",
+    "aiUse": "05658c41c8f5809c9b6a0aa16a84c71aa5db6fc747b22028281194d5220d4f2d",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:one-step-away-o3zx": {
+    "description": "22f8943da4eb6e9da3fb9209841ea471fdbc68f3d4460a2edcbff63cef952a70",
+    "aiUse": "ee995d5a186b2549d3fc3bcbb4e105254f84bf25f9857a9cf48cb28d61c18da1",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:lucky-money-cliffleecl": {
+    "title": "07dedd7db7abd3b5884a49e2718374b0e26bf5e197caa54c77ede4b6fba0b7b5",
+    "description": "3df5bce3b59b91f4f9efa4d4b8d4c86da429aac9ba69ed6d53779929795ebd34",
+    "aiUse": "4fd4381f8ba4e57db1b0aacd7ec21af9878cc0b3196c6eaa08251f68688e0f60",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:tight-fit-delivery": {
+    "description": "2bd17958fb07ce9acc6dd5f4ddc316ba99488bf5316bf6a9afd6334ff12b6d5b",
+    "aiUse": "7fc954f209bf60736217dd383d9aff5f4cc88342d2ca0fb4e9025de8b90d9c5b",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:cybercut": {
+    "description": "c2e76965c26f0e54996db75ceb321563930b98d98e9966d6acc7f498b1242558",
+    "aiUse": "1e2ca3808155d43dd7af96808017d65d1539bc8839010de3d8c32b3bf7229829",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:lucky-plate-sushi": {
+    "description": "fb7cc2b5d278b381adbd492597411f2d4391ae8975cb644d3975c7a10fe918d5",
+    "aiUse": "e5c67e9d9a0ad12d416e45f6fc793d8f5afe8b6cf231f7cfaad4522bc4c58963",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:final-take": {
+    "description": "8c52e393bf1088373be65881082737293db12399610cf31c86ad2d33fc1fbcf5",
+    "aiUse": "a16e0932e7a0533203a1e6088a209ac8096708c692a3c38a948dad79c6d48f58",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:ship-or-cut": {
+    "description": "6027e13f63e39d22467946a0d07be7bca5daba9456a9e4a3f9db7a4e9e46c386",
+    "aiUse": "d7b6b2914a3f4787ba701cb714e78ae762bf7b0cdb83835338db0237022b2d97",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:heroes-journey": {
+    "description": "45fad3b40936c31da3270eb4663223a8edfa6e745a86d9113a38df0ae65c9c36",
+    "aiUse": "5d163eedec7c644b058c738a5d7c29250bb7c4e0db19be8b87b16b6b2893bf7a",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:alea-tessera": {
+    "description": "ea9a2f87119c47b868409ae00caa7f35dc73a08e70a426b8f24ffadf31cdf994",
+    "aiUse": "305ce2f70811c81e63b673dfd06557b7e9752393e901e47f8ff3d7e731d43bf4",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:read-it-real": {
+    "description": "8aff3837ee8960d6ac59c1bfcb5b931d4a0ecd73ed18b02383cff24c34d43d43",
+    "aiUse": "533cb7599628148a905f86396eaba9520cb756edb98c65a8fe0142cd0769b93c",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:shifting-sands-pavelfuzzyworld": {
+    "description": "d970b98eb0226fdfaa5ae980f2fa82656de2062d808e036dd5ba214727543c14",
+    "aiUse": "2fca85dd8c32c38c888be344a97470cbcfb7d0c4860ffd8d05ed6568113266de",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:puzzle-garden-ami-tomato": {
+    "description": "cbe8dca588c6cb4168d1e8cbcad4704d59cea444d05b6a9fd94e43344a89e3fe",
+    "aiUse": "4366585c57530fe57ee813806bf2de6ea4ea9e1114b1a2f321abb566d163283f",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:tiny-empire-zavisto": {
+    "description": "8f856c11cde8d3b9bb059600c01dc86f01a3dd5fd1f128b22a08b58f9f05c3f3",
+    "aiUse": "d33011eda0dd32817b4b3de269d38a840895f2e47c724e96b16dfc02862dbe8c",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:outer-pics": {
+    "description": "b2beebc7ebe59a601dd38993b39100789cf68e23b186cd379ae012dd59373e54",
+    "aiUse": "b46b86ca743af16e62f5fae9016a0ea24bb328a50f402f9cfefc40a13a9a0d41",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:peace-sokoban": {
+    "description": "353be51545b449977dacffaee6650c98b840260bb26436b4943122bcc4dfbefc",
+    "aiUse": "759ead627963150539ca1556cf1764afcfdf6f0c0df285336f71edc05f65adf5",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:dripform": {
+    "description": "b2a1bbf34d8b86ecf841cef42947bb327de4fe2c3e714da5c4907c1103b0c57e",
+    "aiUse": "c4f06e4b153f25751ba42da1ab80a725562a9a9da259f1443004af25bb14865c",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:shotengai-revival": {
+    "description": "728f17dcb42e0674e38a6211c272c953f67f1eaa0685d3fd13f90a642a7d9010",
+    "aiUse": "42c6d6560a6fc8af371a5027cd71d188df83e19bd8fa99e8be86f0df7f7a8ddb",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:psssp-psssp": {
+    "description": "39526cdefd6d80689568746e31a0f4017b1a80c68cbd673cec7e961e191fa3c6",
+    "aiUse": "20834d756269373608ddfc40d279a1cc82fb0eda6b21e7222317b6b1c24b8f96",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
   }
 }
