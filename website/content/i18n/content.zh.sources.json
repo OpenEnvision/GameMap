@@ -19629,5 +19629,70 @@
     "description": "3e705f4b405ebb15b2786696aa9f21c8c07d72f854213f972a43eb1e03e0f79c",
     "aiUse": "54c7a02b0bc2198fb797bd89116b8c8d4a5139524fe4be5f7b37abcac586526d",
     "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "paper:paper-arxiv-2612-40781": {
+    "description": "eaff1c79f4344799804141ad6e9909a465b1ee977f3c62e7e23e5027888dca3b",
+    "classification": "ee9a6a5be1aab696ee474f8823398cb4328bd8b967ff25d671a23fde6408588e",
+    "topics": "e1313dd7e2d39c75c2fd7f61b73b5b60bf882eab1ecda5e8ebc90f8c5dea2414"
+  },
+  "paper:paper-arxiv-2612-31544": {
+    "description": "92a87221d1af41786c6b14b5e69380b6731fdf09ffb5ddb8c15a376e02810b8f",
+    "classification": "d6b036c55b546730d8e70d1189b9c471131979cc498a9b0b4d6d85116c750930",
+    "topics": "f6054f102dabaf942aa47c1a3064997eae3a4f20074cca490f997f4cd260833b"
+  },
+  "paper:paper-arxiv-2612-31658": {
+    "description": "5d0dad32769decbcd072ca65a509917db414593a7db95f6a3393e29dfd2c1d47",
+    "classification": "f8a78773c7766bab24f5d617045d106d7c13acc65788b05e012ab7e9744cd3c8",
+    "topics": "1cf02a23523acea38a321cb242e335f295461a32cb6570eca0e9b68fbad9233f"
+  },
+  "paper:paper-arxiv-2612-40376": {
+    "description": "782c3c4c664dcda560d7ed37c4e82bc13ff9dff71c8f9e81e584ef128abe8f55",
+    "classification": "6523d43e5196e797a8d36ad172922d44b47713becf09e7a668d617342d6e0e8d",
+    "topics": "cacf94290f6b730ea77dfad014cece10c4f5d952f6dc390da23bdf69ec815d36"
+  },
+  "paper:paper-arxiv-2612-33372": {
+    "description": "8cc84638697355d86030b608ae9548b3d1c53ad57301e25e001e2f85d4d6ed13",
+    "classification": "472493e3e1c5b8582fe2303e856f8d0f30c7b773511d09da139260f66883aa7b",
+    "topics": "82a645097e9582db2a560f7797b5927e441dbb69670e8d8765a3848159f667b6"
+  },
+  "paper:paper-arxiv-2612-33991": {
+    "description": "8650b12ff2a0fd7c71f350cfc61ac8fa93da84562d966352ef842633dff3cb2e",
+    "classification": "d371b131abf80f703aced975bf343ed9ab8abd0066efe99e32767d6cdab00b3c",
+    "topics": "9d35c4b7b843d018b9758680c6f908ba2096b9baf438a6c3fa8c92edffaa9c97"
+  },
+  "paper:paper-arxiv-2612-41291": {
+    "description": "7c926ee5b5ec9cf47c0846f5e52d84660e7e617f3aa9504443c42c37cb557cd9",
+    "classification": "cdcbd0092b583afa8f8d58a570cbf88bd184c4228a165977a6d30d3f215d543b",
+    "topics": "332585ee557612a02d1aebbe97942b05e348c2e15edb9448e8af9ba06643a188"
+  },
+  "paper:paper-arxiv-2612-25847": {
+    "description": "1b8b2246e532e77e786ddb93af591a5e9f87882d3e8bce1231d39152e616d479",
+    "classification": "29e2b6626e741bd203e93a1b0e47203b9c4ff710ec6a757efc99e4902523eb7f",
+    "topics": "7118e09527f964bb20a80dd09a1348cd85499738078e37015fc478b8fd529902"
+  },
+  "paper:paper-arxiv-2612-22564": {
+    "description": "1af6e780bb30687e5e1745cfc2558300769f991003c28524823d3e99d498057d",
+    "classification": "f89071352ac60e1c97518ff16772cef79eee56158f1f921c59da0c2a5614f3e2",
+    "topics": "3c3867944f03b037e11ac687dd05e5d1ea57733c1576ecf7ab4b7653971217ee"
+  },
+  "paper:paper-arxiv-2612-39734": {
+    "description": "8af4be9274bfc208144a4a446443f3998ab016ed78d080e9824e250c8f64d652",
+    "classification": "9c5ca399e26f4068f55afeb0756cb1cea9a28bd553901efd1b1ed8de756f6e68",
+    "topics": "3d610233753743530e8ff70dc3493d594b8fbe824309f54c023a086a0dfc6ec6"
+  },
+  "paper:paper-arxiv-2612-19785": {
+    "description": "2911e877b6c6f27b4aacf9f1e583f1cbbc745faacd203a786057e5ce0b90ad5d",
+    "classification": "6e409a102f885864d3c4b6ee40b6a2c61e7e9f687fb3251d9d9509532f6f060b",
+    "topics": "84241d0d0e80838ba714cea5a07972db4fd6a040c2b693f71b5962413103bfee"
+  },
+  "paper:paper-arxiv-2611-36484": {
+    "description": "9c6b448f82239d81624bee8010fa6b80f96b457f510f8d15c5cb35a2173ad6c9",
+    "classification": "f558c850428d730c2217af3e5ed0451c1726f89c1f1dded0fb741c6a99124eab",
+    "topics": "0c8d540bf1f5063d976b19ca05f79e3b118d4ab61c0b2317c530435d85c7a709"
+  },
+  "paper:paper-arxiv-2612-35623": {
+    "description": "315c390aa6edd655d81c1b5143e8646e8f603aec93fc5df32b58c2a975073718",
+    "classification": "71e996111061a46ae57c3902a849c7ee9ae02a76130a6731d9f0895f89d0dbdc",
+    "topics": "c3f6329d88de3c57cb5fb04cb8713ffcdc3e50c39ebfa9b979e196f96582267e"
   }
 }

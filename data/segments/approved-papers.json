@@ -72144,5 +72144,960 @@
         "The authors delimit current white-box physics to rigid bodies, terrain heightfields and articulated multibody mechanisms. Neural observations write descriptions back into memory, not verified fine-grained topology. No model, dataset or executable was run."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2612-40781",
+    "title": "PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation",
+    "description": "Adapts local visual frame selection and an attributed review graph during game-development verification. Uses player interaction traces and replay-based comparison of repairs.",
+    "authors": "Zheng Zhang, Qi Chai, Yibo Gu, Yezhang Huang, Lu Yang, Zixun Sun, Hao Wang",
+    "year": 2026,
+    "publication": "arXiv preprint version 1 (2026)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Game creation",
+      "Test-time adaptation",
+      "Replay verification",
+      "Visual frame selection"
+    ],
+    "url": "https://arxiv.org/abs/2612.40781",
+    "arxivId": "2612.40781",
+    "pdfUrl": "https://arxiv.org/pdf/2612.40781v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2612.40781v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/pdf/2612.40781v1"
+      }
+    ],
+    "classification": "Multimodal agent review and replay-driven repair research.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author implementation",
+          "url": "https://github.com/3DAgentWorld/PlayForge/tree/6956c7a7c03b96a9be319381b8ce828dc6488e11",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT (root); Apache-2.0 (playroute)",
+            "url": "https://github.com/3DAgentWorld/PlayForge/blob/6956c7a7c03b96a9be319381b8ce828dc6488e11/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://3dagentworld.github.io/PlayForge/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Versioned arXiv metadata",
+          "url": "https://arxiv.org/abs/2612.40781v1"
+        },
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/pdf/2612.40781v1"
+        },
+        {
+          "label": "Pinned root and subtree license",
+          "url": "https://github.com/3DAgentWorld/PlayForge/blob/6956c7a7c03b96a9be319381b8ce828dc6488e11/playroute/LICENSE"
+        },
+        {
+          "label": "Pinned source",
+          "url": "https://github.com/3DAgentWorld/PlayForge/tree/6956c7a7c03b96a9be319381b8ce828dc6488e11"
+        }
+      ],
+      "notes": [
+        "Paper uses arXiv perpetual non-exclusive license. Pinned code has a root MIT license (7e0e942c7fbe75e2b7b6adf6fb301d7ecddce7ae) plus Apache-2.0 playroute subtree (aceb9a68859639e2eaa5504ada276f60e2794c65); third-party models and task data have separate terms. Source regression gates include replay checks and order-swapped preferences but may accept neutral judgments if other gains are measured. No guarantee against all regressions.",
+        "The author evaluation uses 45 of 140 GameCraft-Bench tasks in three genres. The local router changes 0.06% of gating weights; 27.5% acceptance-token and 20.3% multimodal-traffic reductions have different denominators and are not measured wall-clock or total-cost savings. 3D examples do not establish full coverage. No model, code, game media, or native runtime independently run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-31544",
+    "title": "GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation",
+    "description": "Coordinates game-specific asset generation and playable Unreal Engine world construction through shared specifications, dependency tracking, white-box structures, character rigs, and targeted visual review and playtests.",
+    "authors": "Zhiyang Deng, Xiyao Deng, and Yeying Jin",
+    "year": 2026,
+    "publication": "arXiv preprint 2612.31544v1, 2026-11-23",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Game world generation",
+      "Unreal Engine production",
+      "Artifact-specific repair"
+    ],
+    "url": "https://arxiv.org/abs/2612.31544",
+    "arxivId": "2612.31544",
+    "pdfUrl": "https://arxiv.org/pdf/2612.31544v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2612.31544"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method and quality-control loop",
+        "url": "https://arxiv.org/html/2612.31544v1#S3"
+      },
+      {
+        "label": "Experiments",
+        "url": "https://arxiv.org/html/2612.31544v1#S4"
+      }
+    ],
+    "classification": "Multi-stage agentic game-world production and quality control.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author implementation",
+          "url": "https://github.com/YeyingLab/GameCrafter/tree/45da20af653f97517ff0d728f9c6bc16894e0eef",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/YeyingLab/GameCrafter/blob/45da20af653f97517ff0d728f9c6bc16894e0eef/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://teawhite.cn/GameCrafter/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2612.31544"
+        },
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.31544v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://teawhite.cn/GameCrafter/"
+        },
+        {
+          "label": "Pinned author implementation",
+          "url": "https://github.com/YeyingLab/GameCrafter/tree/45da20af653f97517ff0d728f9c6bc16894e0eef"
+        }
+      ],
+      "notes": [
+        "Paper uses the arXiv perpetual non-exclusive license; repository code is MIT (license blob df99eb1390a553fdd6e8138194e903ff7d8f4338). External asset/provider terms remain separate. Source includes stages for artifact-specific repair and validation of aligned RGB, depth, semantics, skeleton and whitebox data; author CI records are offline checks, not native game launch.",
+        "The author ten-task VLM evaluation reports 87.77 versus 80.14 overall; both methods attain 100 in mechanics, while visual presentation accounts for most improvement (73.04 versus 52.81). Six-minute playtests do not establish broad game or long-horizon quality. The reported editable UE project archive was not independently retrieved; execution requires UE/Blender/provider access. No world, media or provider was run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-31658",
+    "title": "GenRA: End-to-end Framework for LLM-Driven Animation of Rigged 3D Models",
+    "description": "Generates and revises sparse joint keyframes using rig metadata, visual references, instructions and optional motion examples. A postprocessor writes animation curves to a supplied USD rig; source review identifies preservation limits.",
+    "authors": "Andrii Yaroshevych, Pavlo Kryven, Mariya Hirna, and Maksym Shamrai",
+    "year": 2026,
+    "publication": "arXiv preprint 2612.31658v1, 2026-11-16",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build"
+    ],
+    "topics": [
+      "Rig-based animation",
+      "Asset-preserving editing",
+      "OpenUSD"
+    ],
+    "url": "https://arxiv.org/abs/2612.31658",
+    "arxivId": "2612.31658",
+    "pdfUrl": "https://arxiv.org/pdf/2612.31658v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2612.31658"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2612.31658v1"
+      }
+    ],
+    "classification": "Asset animation authoring on the supplied rig, rather than retargeting from a fixed human skeleton.",
+    "access": {
+      "codeStatus": "restricted",
+      "repositories": [
+        {
+          "label": "Pinned author implementation",
+          "url": "https://github.com/MacPaw/GenRA/tree/adfcaecfd0c74710234f9e2931696705e5127f5c",
+          "kind": "implementation",
+          "license": {
+            "status": "restricted",
+            "name": "Apache-2.0 with Commons Clause",
+            "url": "https://github.com/MacPaw/GenRA/blob/adfcaecfd0c74710234f9e2931696705e5127f5c/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Paper-linked project",
+          "url": "https://macpaw.github.io/GenRA/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2612.31658"
+        },
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.31658v1"
+        },
+        {
+          "label": "Official GenRA implementation",
+          "url": "https://github.com/MacPaw/GenRA"
+        },
+        {
+          "label": "MacPaw Research project",
+          "url": "https://research.macpaw.com/projects/genra"
+        },
+        {
+          "label": "Pinned author implementation",
+          "url": "https://github.com/MacPaw/GenRA/tree/adfcaecfd0c74710234f9e2931696705e5127f5c"
+        },
+        {
+          "label": "Author human-evaluation dataset card",
+          "url": "https://huggingface.co/datasets/macpaw-research/GenRA-human-eval"
+        }
+      ],
+      "notes": [
+        "Paper CC BY-NC-ND 4.0. Pinned code license (blob a0081bcc2bea544a4125c1ab5d3a322ffb2fb212) combines Apache-2.0 with Commons Clause; this is restricted source availability, not unrestricted open source. Source review found blendshape removal and first-skeleton animation replacement, so complete asset round-trip preservation is not established.",
+        "In 360 pairs from 40 assets, 27 internal raters supply 1,080 decisions; 706 favor GenRA, 176 favor the comparison system and 198 tie. Counting ties as half gives 74.54% preference; this is not in-engine animation or physical validity. Timing and cost are author-reported for the specific deployment, not guaranteed savings. No data, video or generation was downloaded or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-40376",
+    "title": "PercepTune: Human-Perception-Guided Code Search for Graphics Programming",
+    "description": "Searches rendering program structures with a coding agent and tunes parameters using Bayesian sampling, fitting a perceptual quality objective from human comparisons.",
+    "authors": "Ethan Chen, Frank Yang, Jiwon Chang, Alexandre Chapiro, Yuhao Zhu",
+    "year": 2026,
+    "publication": "arXiv preprint version 1 (2026)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test",
+      "runtime"
+    ],
+    "topics": [
+      "Graphics optimization",
+      "Program search",
+      "Perceptual quality",
+      "Bayesian optimization"
+    ],
+    "url": "https://arxiv.org/abs/2612.40376",
+    "arxivId": "2612.40376",
+    "pdfUrl": "https://arxiv.org/pdf/2612.40376v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2612.40376v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2612.40376v1"
+      }
+    ],
+    "classification": "Graphics optimization research relevant to rendering quality and latency trade-offs in game engines.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Versioned arXiv metadata",
+          "url": "https://arxiv.org/abs/2612.40376v1"
+        },
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/html/2612.40376v1"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Author-reported evaluation covers Godot, 3DGS, and Q2RTX; no official runnable release was located. Five runs per method and application-specific metrical training are limited evidence rather than general rendering performance.",
+        "In a study with eight participants, custom-metric versions are preferred over the no-human variant in 82% of Godot and 68% of 3DGS decisions; Q2RTX is about 51% with no significant overall improvement. The 1,000 comparison metric-training cost, search costs and measured GPU latency are distinct. No optimization or user study was run independently."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-33372",
+    "title": "FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks",
+    "description": "Benchmarks coding-agent animation authoring on 115 tasks, scoring prerequisite-gated structural, temporal and presentation constraints alongside visual quality.",
+    "authors": "Qihang Peng, Jiawen Qian, Chunjiang Ge, Yuchong Sun, Chenye Yang, Dian Zheng, Xuhong Huang, Hang Zhang, Shuai Bai, Que Shen, Dayiheng Liu, Hongsheng Li",
+    "year": 2026,
+    "publication": "arXiv preprint version 1 (2026)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Animation authoring",
+      "Coding agents",
+      "Diagnostic rubrics",
+      "Physical dynamics"
+    ],
+    "url": "https://arxiv.org/abs/2612.33372",
+    "arxivId": "2612.33372",
+    "pdfUrl": "https://arxiv.org/pdf/2612.33372v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2612.33372v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2612.33372v1"
+      }
+    ],
+    "classification": "Diagnostic benchmark for editable animation generation, not live game-engine playability.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Versioned arXiv metadata",
+          "url": "https://arxiv.org/abs/2612.33372v1"
+        },
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/html/2612.33372v1"
+        }
+      ],
+      "notes": [
+        "Paper uses arXiv perpetual non-exclusive license; no separate official code/data release was located. The 1,437 scored criteria include 348 unclassified rules excluded from the nine diagnostic categories; 121 extra prerequisite nodes do not directly contribute points.",
+        "Across 1,265 outputs, the leading overall score is 70.1/100; its physical-dynamics criterion pass rate is 47.29%, with best 50.25% across models. The reported 83.67% human agreement is conditional on 698 filtered pairs across 103 tasks, excluding disagreement and near-ties, not universal judge reliability. Cost estimates exclude rendering compute and external services. No animation/media was downloaded or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-33991",
+    "title": "Interpretable Dynamics for Physics-Aware Character Animation",
+    "description": "Uses generated-video observations and paired simulation targets to infer contact and force corrections for an existing character animation, preserving an editable base-motion layer.",
+    "authors": "Bruno Roy",
+    "year": 2026,
+    "publication": "arXiv preprint version 1 (2026)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Character animation",
+      "Physics-aware motion",
+      "Contact correction",
+      "Editable animation layers"
+    ],
+    "url": "https://arxiv.org/abs/2612.33991",
+    "arxivId": "2612.33991",
+    "pdfUrl": "https://arxiv.org/pdf/2612.33991v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2612.33991v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2612.33991v1"
+      }
+    ],
+    "classification": "Physics-aware motion correction research for character animation and runtime asset preparation.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Versioned arXiv metadata",
+          "url": "https://arxiv.org/abs/2612.33991v1"
+        },
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/html/2612.33991v1"
+        },
+        {
+          "label": "Related DOI (short work)",
+          "url": "https://doi.org/10.1145/3829333.3847963"
+        }
+      ],
+      "notes": [
+        "Paper CC BY-NC-ND 4.0. The extended preprint cites related SIGGRAPH Asia work (DOI 10.1145/3829333.3847963); no claim is made that the full extended article is a published proceedings paper. No official code/data/checkpoint release was confirmed.",
+        "Against simulator-conditioned targets, authors report contact F1 0.71/0.84/0.96, ground penetration 3.12/1.47/0.38 cm, and tangential-force errors 21.8/11.4/4.3% for input/baseline/method. These do not establish true real-world forces, multiple-character generalization, game-engine speed or preference of production animators. No executable, asset or video independently run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-41291",
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "description": "Evaluates persistent browser 3D game development under changing requests. Versioned requirements determine which behaviors remain active, and selected interaction tests are replayed across checkpoints to distinguish unmet requirements from losses.",
+    "authors": "Yuanhang Xiao, Weijia Zhang, Qiyi Wang, Dongming Zhang, Zetao Lian, Ruiqi Chen, Yuhang Tian, Haozhe Wang, Haotian Ren, Honglin Lin, Huanxuan Liao, Zichen Xu, Xiatao Sun, Shuo Lu, Yunyi Yang, Juanxi Tian, Runkun Chen, Liyang Li, Jianyong Xia, Guangyue Peng, Cheng Yang, Fanjunduo Wei, Shijie Guo, Ellis Xu, Qiuhe Hong, Yanjie Liang, Chenxin Li, Ming Xu, Shubo Li, Zequn Xie, Haoyang Zhang, Guanyu Jiang, Qiliang Liang, Shuwen Xu, Haodong Li, Zhenheng Tang, Yanjun Zhao, Hao Wang, Bo Yue, Xianpan Zhou, Dubing Chen, Zihan Wang, Weijie Wang, Pyuyi Chufeng Huang, Yifan Zhou, Hongbo Wang, Tianfu Wang, Hongshan Lin, Junwei He, Jianye Pang, Junyi Zhu, Yunhao Zhuang, Zenghao Guan, Wei Feng, Chunji Lv, Songhan Zuo, Xinyi Huang, Yuchen Li, Xiuyuan Zhu, Zihao Ji, Muzhen Cai, Siyuan Liang, Yuan Liu, Hao Wang, Haoning Xu, Xuanyi Liu, Junlong Li, Wenkui Yang, Yuzhe Zhang, Liyang Gao, Quan He, Siyuan Qiu, Juntao Li, Yupu Wang, Meng Liu, Ziyi Guo, Dehan Li, Jun Feng, Xiao Cui, Chenyue Wang, Junhao Shi, Bizhe Bai, Dongyang Chen, Jialin Zhang, Yuzheng Xu, Yifan Jiang, Jiehang Zhong, Diandian Zhang, Donghao Zhou, Yanzhe Liang, Chen Huang, Yucong Sun, Haojie Hu, Youxin Jiang",
+    "year": 2026,
+    "publication": "arXiv preprint version 2 (December 27, 2026)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Evolving game requirements",
+      "Behavioral testing",
+      "Regression analysis",
+      "Browser 3D games"
+    ],
+    "url": "https://arxiv.org/abs/2612.41291",
+    "arxivId": "2612.41291",
+    "pdfUrl": "https://arxiv.org/pdf/2612.41291v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2612.41291v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2612.41291v2"
+      }
+    ],
+    "classification": "Version-aware behavioral verification and longitudinal game maintenance.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Paper-linked project page",
+          "url": "https://3dgameagentbench.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Versioned arXiv metadata",
+          "url": "https://arxiv.org/abs/2612.41291v2"
+        },
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2612.41291v2"
+        }
+      ],
+      "notes": [
+        "The Dec 27 revision v2 is CC BY 4.0 and adds an author compared with v1. The linked project page could not be retrieved in this review; earlier source review found only a synthetic example, not the full task package or frozen evaluation implementation.",
+        "The authors evaluate 65 games, 529 requests and 25 configurations. Of 1,525 deliveries with both earlier and final-turn tests, 53 pass every final-turn test: 25 fail at least one earlier test, 16 pass all earlier tests, and 12 remain unresolved without an observed earlier failure. In the traced subset, 17 of 18 had a persistent defect from the first tested checkpoint; no confirmed regression was observed. The 72/76 initially successful revised-rule runs retained the new behavior; these are conditional results. The module score uses fitted probabilities, not binary game completion. No game or evaluation was run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-25847",
+    "title": "3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?",
+    "description": "Evaluates a single submitted simulated room by comparing appearance, geometry and task-level physical interactions against a human-verified reference world.",
+    "authors": "Yani Zhang, Xinyu Wang, Hanwei Wu, Jindu Wang, Evan Sun, Wenkai Li, Siyuan Luo, Xinyuan Fu, Zonglin Di, Yiyou Sun, Yi Zhu",
+    "year": 2026,
+    "publication": "arXiv preprint version 1 (2026)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Functional scene synthesis",
+      "Simulation testing",
+      "Interactive 3D scenes"
+    ],
+    "url": "https://arxiv.org/abs/2612.25847",
+    "arxivId": "2612.25847",
+    "pdfUrl": "https://arxiv.org/pdf/2612.25847v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2612.25847v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2612.25847v1"
+      }
+    ],
+    "classification": "Reference-world simulation benchmark for scene appearance and functional behavior.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author benchmark and verifier code",
+          "url": "https://github.com/PranaLabs/3DSceneBench",
+          "kind": "benchmark",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/PranaLabs/3DSceneBench/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://pranalabs.github.io/3DSceneBench/"
+        },
+        {
+          "label": "Public Harbor mini release",
+          "url": "https://hub.harborframework.com/orgs/pranalabs-ai-team/datasets/3dscenebench-mini"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Versioned arXiv metadata",
+          "url": "https://arxiv.org/abs/2612.25847v1"
+        },
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2612.25847v1"
+        },
+        {
+          "label": "Author code and release notes",
+          "url": "https://github.com/PranaLabs/3DSceneBench"
+        },
+        {
+          "label": "Harbor release version and revision",
+          "url": "https://hub.harborframework.com/orgs/pranalabs-ai-team/datasets/3dscenebench-mini"
+        }
+      ],
+      "notes": [
+        "Paper v1 uses the arXiv perpetual non-exclusive license. The author repository states Apache-2.0 for its own code with a separately licensed fair-play judge template. The public Harbor mini release (4.0.0 revision 5, author-reported content SHA-256 3503e640d797565362aa6f5b5cc7bfcd8c898f2fa18c6e45aaef3fc61865ae4b) contains seven of 49 scenes. Remaining 42 were not available at review; model and asset terms are separate, including gated DINOv3.",
+        "The full research roster covers 49 scenes, 14,219 objects, 471 tasks and 36,871 object tests. The authors report best appearance, geometry and functionality scores of 79.3, 62.1 and 42.1 respectively; these are normalized scores, not task-pass fractions. Mini release 4.0.0 changed time and token instructions. Docker, model access and substantial disk and RAM are required. Simulated-reference agreement does not establish real-world transfer. No material or test was downloaded or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-22564",
+    "title": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
+    "description": "Benchmarks editable Blender world construction and temporal continuation in 158 image- or video-conditioned tasks. A sealed verifier separates initial scene quality from coherent state transitions using program checks and a fixed multi-view visual judge.",
+    "authors": "Zheng Jiang, Dongyu Chen, Rui Zhu, Yiming Chen, Houde Qian, Chaoyang Li, He Wang, Ling Li, Bo Peng, Yuxuan Liu, and Lifeng Sun",
+    "year": 2026,
+    "publication": "arXiv preprint 2612.22564v1, 2026-12-14",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Executable 4D worlds",
+      "Blender scene verification",
+      "Temporal consistency"
+    ],
+    "url": "https://arxiv.org/abs/2612.22564",
+    "arxivId": "2612.22564",
+    "pdfUrl": "https://arxiv.org/pdf/2612.22564v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2612.22564"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2612.22564v1"
+      }
+    ],
+    "classification": "Executable scene and animation verification useful for game production; no gameplay-specific benchmark claim.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2612.22564"
+        },
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.22564v1"
+        }
+      ],
+      "notes": [
+        "Paper v1 is CC BY-NC-SA 4.0. No publicly released task implementation or sealed grading package was confirmed. The 158 tasks include 79 still-image and 79 video-prefix tasks, with 25 game or animated-world tasks; offline Blender scene and motion generation is not live gameplay.",
+        "The authors use 4,233 atomic checks, including 1,945 construction and 2,288 transition checks. Deterministic verdicts take precedence where registered, with other checks assessed by a fixed visual judge. The leading 88.30/100 task-macro score and 85.4% of tasks reaching 80 are distinct from binary task success; partial credit is explicit. Invalid or timeout artifacts remain zero in the denominator while verified platform interruptions are rerun. No executable or media was run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-39734",
+    "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+    "description": "Benchmarks reconstruction of artist-made 3D assets as procedural programs from three reference settings, separating geometric fidelity, mesh quality and executable code quality.",
+    "authors": "Qinfeng Xiao, Chenhan Jiang, Wenyi Li, Xinyuan Zhang, Bo Yang, Kit-lun Yick, Yirui Guan, Lifu Wang, Xiaoxue Chen, Song Tang, Jiaxin Lin, Rui Chen",
+    "year": 2026,
+    "publication": "arXiv preprint version 1 (2026)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Procedural modeling",
+      "Mesh quality",
+      "Executable 3D code",
+      "Asset reconstruction"
+    ],
+    "url": "https://arxiv.org/abs/2612.39734",
+    "arxivId": "2612.39734",
+    "pdfUrl": "https://arxiv.org/pdf/2612.39734v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2612.39734v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2612.39734v1"
+      }
+    ],
+    "classification": "Procedural 3D asset generation and quality verification.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://larryshaw0079.github.io/code2object/"
+        },
+        {
+          "label": "Author project-page repository",
+          "url": "https://github.com/larryshaw0079/code2object"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Versioned arXiv metadata",
+          "url": "https://arxiv.org/abs/2612.39734v1"
+        },
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2612.39734v1"
+        },
+        {
+          "label": "Author static project repository scope",
+          "url": "https://github.com/larryshaw0079/code2object"
+        }
+      ],
+      "notes": [
+        "Paper v1 is CC BY 4.0. The author GitHub repository exposes a static project page, not a verified benchmark or harness implementation. The project README describes a future dataset link, and no root evaluation-code license was confirmed; third-party viewer terms do not grant rights to benchmark assets.",
+        "The authors evaluate 368 artist-made objects across 11 categories and three reference settings (1,104 tasks), using 17 quality and three efficiency measures. On multi-view input for two named model-agent configurations, they report gains of 1.32–2.87 geometric-fidelity points, 1.56–4.15 mesh-quality points, and token reductions of 41.86–64.00% compared with native agent workflows. These are not general cost or execution-time savings. Similar geometry does not guarantee topological quality or editability. No data or harness was run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-19785",
+    "title": "BlenderArena: A Professional-Pipeline Benchmark for 3D Agents",
+    "description": "A 202-task technical-art benchmark spanning modeling, retopology, UVs, rigging, retargeting and production QA. Evaluates final Blender deliverables with task-specific verifiers and packaged environments.",
+    "authors": "Mingjing Yi, Yu Zhu, Baolin Liu, Zongyuan Yang, Yuke Lou, Yang Han, Shimu Wang, Zhengdong Guo",
+    "year": 2026,
+    "publication": "arXiv preprint, December 12, 2026.",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Technical art",
+      "Blender",
+      "Asset QA"
+    ],
+    "url": "https://arxiv.org/abs/2612.19785v1",
+    "arxivId": "2612.19785",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author publication",
+        "url": "https://arxiv.org/abs/2612.19785v1"
+      }
+    ],
+    "citedSections": [],
+    "classification": "The paper, public benchmark repository, dataset and license notices were reviewed. Results are author-reported; third-party assets retain their individual terms.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Benchmark and evaluators",
+          "url": "https://github.com/SeeleAI/BlenderArena",
+          "kind": "benchmark",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/SeeleAI/BlenderArena/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/SEELE-AI/BlenderArena"
+        },
+        {
+          "label": "Project",
+          "url": "https://www.seeles.ai/research/blender-arena"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Author publication",
+          "url": "https://arxiv.org/abs/2612.19785v1"
+        },
+        {
+          "label": "Benchmark and evaluators",
+          "url": "https://github.com/SeeleAI/BlenderArena"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/SEELE-AI/BlenderArena"
+        },
+        {
+          "label": "Project",
+          "url": "https://www.seeles.ai/research/blender-arena"
+        },
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2612.19785v1"
+        },
+        {
+          "label": "Author attribution notice",
+          "url": "https://github.com/SeeleAI/BlenderArena/blob/main/NOTICE"
+        }
+      ],
+      "notes": [
+        "Paper v1 uses the arXiv perpetual non-exclusive license. Author GitHub code, harness and evaluator license is Apache-2.0; Hugging Face lists 202 rows under CC BY 4.0 for original data and author assets, with 116 third-party assets retaining their specific CC BY or CC0 terms. Author-reported v1.0 release and Docker image digest are not independently retrieved. The linked resource is recorded here only as paper evidence, not a separate catalog addition.",
+        "The authors screened 416 tasks down to 202 and evaluated seven systems across 1,414 runs. Automated-verifier calibration on 32 non-seed tasks (18 tracks) yields mean absolute score difference 5.54 points and 28/32 within 10 points of technical-artist grades; grading failures are excluded from averages. On 154 non-reference-mandatory tasks, intermediate visual observations have small positive point estimates with confidence intervals spanning zero. No task, asset or image was downloaded or run."
+      ]
+    },
+    "pdfUrl": "https://arxiv.org/pdf/2612.19785v1"
+  },
+  {
+    "id": "paper-arxiv-2611-36484",
+    "title": "MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds",
+    "description": "Generates explicit triangle meshes from images and a requested face count; agents inspect, repair and reuse the meshes in assembly and scene programs.",
+    "authors": "Yonghao Yu, Ruihan Yu, Sho Kuno, Muyao Niu, Yu-Ju Tsai, Zheng-Hui Huang, Fengbo Lan, Guixu Lin, Runyi Li, Chuanhao Li, Ming-Hsuan Yang, Kaipeng Zhang, Zhixiang Wang",
+    "year": 2026,
+    "publication": "arXiv preprint version 1 (2026)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Image-to-mesh",
+      "Triangle budgets",
+      "Asset reuse",
+      "Programmable worlds"
+    ],
+    "url": "https://arxiv.org/abs/2611.36484",
+    "arxivId": "2611.36484",
+    "pdfUrl": "https://arxiv.org/pdf/2611.36484v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2611.36484v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2611.36484v1"
+      }
+    ],
+    "classification": "Low-polygon asset generation for programmable scene construction.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author inference code",
+          "url": "https://github.com/AlayaLab/MeshAxiom",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0 (original code only)",
+            "url": "https://github.com/AlayaLab/MeshAxiom/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://alaya-lab.github.io/MeshAxiom/"
+        },
+        {
+          "label": "Author model card",
+          "url": "https://huggingface.co/AlayaLab/MeshAxiom-Base"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Versioned arXiv metadata",
+          "url": "https://arxiv.org/abs/2611.36484v1"
+        },
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2611.36484v1"
+        },
+        {
+          "label": "Original code and license scope",
+          "url": "https://github.com/AlayaLab/MeshAxiom"
+        },
+        {
+          "label": "Separate checkpoint terms",
+          "url": "https://huggingface.co/AlayaLab/MeshAxiom-Base/blob/main/LICENSE.md"
+        }
+      ],
+      "notes": [
+        "Paper v1 uses the arXiv perpetual non-exclusive license. The repository's original code is Apache-2.0; the separately published model-weight terms state that the authors have not issued a public license for their own checkpoint parameters. The checkpoints include DINOv3 tensors subject to their own terms. Public download availability does not make weights open source or establish redistribution rights. Updated November 30 checkpoints are not verified as the paper's exact weights.",
+        "Authors report training on 600,000 UE assets and a disjoint development set of 500 assets. Mean outputs for requested budgets of 2,000/4,000/8,000 faces are 1,978/4,188/8,837, so face counts are not exact caps. Median 6.7 seconds at target 4,000 faces on H200 covers geometry sampling and decoding, not loading or materials. The authors compare meshes of different face counts and demonstrate reuse in scenes, not independently verified game performance. No code, weight or asset was downloaded or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-35623",
+    "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering",
+    "description": "Uses per-object appearance references together with engine depth and object identifiers to generate scene imagery, evaluating whether appearance follows the intended object across motion and camera cuts.",
+    "authors": "Ramin Nakhli, Antoine Mercier, Mahesh Reddy, Ruan Erasmus, Fatih Porikli, Guillaume Berger",
+    "year": 2026,
+    "publication": "arXiv preprint version 1 (2026)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime"
+    ],
+    "topics": [
+      "Neural rendering",
+      "Object identity",
+      "Engine geometry buffers",
+      "Reference conditioning"
+    ],
+    "url": "https://arxiv.org/abs/2612.35623",
+    "arxivId": "2612.35623",
+    "pdfUrl": "https://arxiv.org/pdf/2612.35623v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2612.35623v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2612.35623v1"
+      }
+    ],
+    "classification": "Offline object-conditioned rendering research toward future game-engine visualization.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Versioned arXiv metadata",
+          "url": "https://arxiv.org/abs/2612.35623v1"
+        },
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2612.35623v1"
+        }
+      ],
+      "notes": [
+        "Paper v1 is CC BY-NC-SA 4.0. No official publicly verified model checkpoint, implementation or RenderWeave Worlds benchmark package was found. The paper uses Fab assets, whose rights are not granted by its paper license.",
+        "The author Unreal Engine benchmark includes 234 character, 234 scene and 113 camera-cut clips (581 total), alongside 150 SAIL-VOS clips with estimated depth. Across four settings, authors report composite 44.0 and object fidelity 48.9; the no-routing object-fidelity ablation is 25.0. These are image/video evaluation values, not game quality or interaction scores. Authors expressly state offline multi-step generation; real-time latency and actual gameplay are not demonstrated. No code, video or data was downloaded or run."
+      ]
+    }
   }
 ]
