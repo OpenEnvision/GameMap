@@ -33250,4 +33250,603 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "polyform-studio",
+    "title": "Polyform Studio",
+    "description": "A geometric asymmetrical piece-placement puzzle studio. The creator screenshot shows an active Expert 5×11 board, 12 shapes and a single green piece already on the board, with the rest unfilled.",
+    "engine": "HTML5 / WebAssembly",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned README credits Tal Schlezinger as human designer/researcher and AI coding-assistant implementation throughout, specifically Claude Code stages 63–82. Substantive stage78 commit 863009053263700f931179bffa0559a7689cb5db credits Claude Opus 5.5.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Tal-Schlezinger/polyform-studio/blob/6b8f484a9899def29886e3fa9e8a52e3c217bd39/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Polyform Studio",
+      "url": "https://github.com/Tal-Schlezinger/polyform-studio",
+      "kind": "source",
+      "note": "Pinned creator README embeds an actual active puzzle screenshot. One piece visible; exact capture inputs unknown, no independent browser execution, solution, clipboard, sharing or research replication."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Tal-Schlezinger/polyform-studio",
+      "scope": "unverified-project",
+      "note": "Author explicitly has not chosen a project license; original screenshot credited to creator only. No general reuse grant."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Tal-Schlezinger/polyform-studio/blob/6b8f484a9899def29886e3fa9e8a52e3c217bd39/README.md",
+      "note": "Pinned README credits Tal Schlezinger as human designer/researcher and AI coding-assistant implementation throughout, specifically Claude Code stages 63–82. Substantive stage78 commit 863009053263700f931179bffa0559a7689cb5db credits Claude Opus 5.5."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "polyform-studio",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "0af4af7d5352ab39fcd38e26e10c68c917984d6a1c687e83e65e46dfc706381a",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "starfall-salvage",
+    "title": "Starfall Salvage",
+    "description": "A fictional handheld pixel-art space adventure. The author native emulator capture shows an active room with a tiny player and crew sprite, blue-brown tile graphics, and a fantasy mission HUD.",
+    "engine": "GB Studio / Game Boy Color",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README and CREDITS explicitly credit Stephan Arrington for the original game and OpenAI Codex assistance.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/steph4n-gh/starfall-salvage/blob/e1cc0046fce7e990d24302afc09b337beda0aa3a/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Starfall Salvage",
+      "url": "https://github.com/steph4n-gh/starfall-salvage",
+      "kind": "source",
+      "note": "Author screenshot manifest identifies selected exact escort-flight.png as live gameplay from native version 1.2 captured via PyBoy, pixel-alteration false, raw and RGBA hashes recorded. Author capture only; exact selected inputs not independently replayed, no emulator/ROM/package retrieval or run, no audio."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/steph4n-gh/starfall-salvage",
+      "scope": "unverified-project",
+      "note": "Author docs/LICENSING.md states original game reuse terms unspecified. GB Studio retained MIT notice and ModRetro starter components apply only to respective third-party files; original creator screenshot attribution only."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/steph4n-gh/starfall-salvage/blob/e1cc0046fce7e990d24302afc09b337beda0aa3a/README.md",
+      "note": "Pinned creator README and CREDITS explicitly credit Stephan Arrington for the original game and OpenAI Codex assistance."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "starfall-salvage",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "0af4af7d5352ab39fcd38e26e10c68c917984d6a1c687e83e65e46dfc706381a",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "trapscholar",
+    "title": "TrapScholar",
+    "description": "A fictional isometric dungeon strategy game. The author screenshot of the earlier v2.1 baseline shows a stylized tiled dungeon, colorful fantasy lights and purple relic.",
+    "engine": "HTML5 Canvas / JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README explicitly credits Ikteder Akhand Udoy for project direction and AI-assisted implementation and visual development; v3 local AI handoff corroborates. Specific AI model/client unknown. The simulated hero learner is an online statistical game policy, not an LLM.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Ikteder/TrapScholar/blob/8bbb699a660e0d08b61d44ce3e693d19eb51a46f/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: TrapScholar",
+      "url": "https://github.com/Ikteder/TrapScholar",
+      "kind": "source",
+      "note": "Pinned author README explicitly labels selected screenshot as actual Chromium game rendering of the previous v2.1 baseline, not the v3 source appearance or promotional concept art. Author frame, capture inputs unknown; no independent run or current-version parity claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Ikteder/TrapScholar",
+      "scope": "unverified-project",
+      "note": "Author MIT game code stated in README; v2.1 programmatic pixel art distinct from later original SVG atlas and optional unbundled third-party assets. No broader reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Ikteder/TrapScholar/blob/8bbb699a660e0d08b61d44ce3e693d19eb51a46f/README.md",
+      "note": "Pinned creator README explicitly credits Ikteder Akhand Udoy for project direction and AI-assisted implementation and visual development; v3 local AI handoff corroborates. Specific AI model/client unknown. The simulated hero learner is an online statistical game policy, not an LLM."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "trapscholar",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "0af4af7d5352ab39fcd38e26e10c68c917984d6a1c687e83e65e46dfc706381a",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "cep-ligi",
+    "title": "Cep Ligi",
+    "description": "A fictional 3D overhead four-a-side arcade soccer game. Author image shows a green arena, selected red cartoon player and ball, opposing blue team and a 0–0 score with 1:18 virtual time.",
+    "engine": "Godot 4.7 / GDScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author itch.io prototype v0.10.7 disclosure explicitly credits Claude Code for code and visuals.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Furkiozknn/cep-ligi/blob/976d4107d2cd6ce8d2d0b3281f19537170d4bd41/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Cep Ligi",
+      "url": "https://github.com/Furkiozknn/cep-ligi",
+      "kind": "source",
+      "note": "Official creator itch.io gallery publishes selected real active game frame, matching exact pinned source image bytes (git blob 21af5b205ff97c908ac107b03f5b0b21996749d3). Capture inputs unknown; no independent runtime, real sports coaching or audio."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Furkiozknn/cep-ligi",
+      "scope": "unverified-project",
+      "note": "Author MIT game code per pinned LICENSE; creator credits third-party CC0/CC BY4 audio assets separately (none fetched), original AI-assisted visuals."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Furkiozknn/cep-ligi/blob/976d4107d2cd6ce8d2d0b3281f19537170d4bd41/README.md",
+      "note": "Author itch.io prototype v0.10.7 disclosure explicitly credits Claude Code for code and visuals."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "cep-ligi",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "0af4af7d5352ab39fcd38e26e10c68c917984d6a1c687e83e65e46dfc706381a",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "function-riders",
+    "title": "Function Riders",
+    "description": "A fictional mathematical graph-riding game. The creator screenshot shows a coordinate grid, cartoon rider, a pink virtual trajectory, and the Ride Lab equation/ramp interface.",
+    "engine": "Godot 4.7.2 / GDScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author ATTRIBUTION.md and README explicitly credit code/content drafts with Claude (Anthropic) under Oscar Baechler’s direction and review. Specific client/model not identified by this evidence.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/ogbog/function-riders/blob/d0ea21de211851995d8f2bf4ea5efe211b4effca/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Function Riders",
+      "url": "https://github.com/ogbog/function-riders",
+      "kind": "source",
+      "note": "Pinned creator README directly publishes genuine in-game frame of Ride Lab. Specific capture input unknown; no independent game execution, actual riding, physics/educational outcome or content accuracy validation."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/ogbog/function-riders",
+      "scope": "unverified-project",
+      "note": "Function Riders by Oscar Baechler and Seriously Open Games contributors, code MIT, content [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), per pinned [ATTRIBUTION.md](https://github.com/ogbog/function-riders/blob/d0ea21de211851995d8f2bf4ea5efe211b4effca/ATTRIBUTION.md) and [CONTENT-LICENSE.md](https://github.com/ogbog/function-riders/blob/d0ea21de211851995d8f2bf4ea5efe211b4effca/CONTENT-LICENSE.md). Fonts and asset exceptions separate."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/ogbog/function-riders/blob/d0ea21de211851995d8f2bf4ea5efe211b4effca/README.md",
+      "note": "Pinned author ATTRIBUTION.md and README explicitly credit code/content drafts with Claude (Anthropic) under Oscar Baechler’s direction and review. Specific client/model not identified by this evidence."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "function-riders",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "0af4af7d5352ab39fcd38e26e10c68c917984d6a1c687e83e65e46dfc706381a",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "wild-shift",
+    "title": "Wild Shift",
+    "description": "A fictional monochrome glyph arcade game. Creator in-game screenshot shows a simulated arena with an abstract player marker, varied glyphs and a fictional health and game-control HUD.",
+    "engine": "Godot 4.7.2 / GDScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned README explicitly credits Tiziano Basile for design direction and review, and Claude (Anthropic) AI coding assistant for code and documentation. No specific model/client claimed.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/basteez/the-debugger-0x3-wild-shift/blob/7df9d627b3d72f143e42aa85b40c79a33f8284c9/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Wild Shift",
+      "url": "https://github.com/basteez/the-debugger-0x3-wild-shift",
+      "kind": "source",
+      "note": "Official creator itch.io gallery publishes genuine active glyph gameplay and links pinned project. Capture inputs unknown; no independent execution, audio retrieval or real computer-security claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/basteez/the-debugger-0x3-wild-shift",
+      "scope": "unverified-project",
+      "note": "Creator code MIT per pinned LICENSE, original bitmap glyphs generated by in-repo script, Godot/GUT MIT separate. No game audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/basteez/the-debugger-0x3-wild-shift/blob/7df9d627b3d72f143e42aa85b40c79a33f8284c9/README.md",
+      "note": "Pinned README explicitly credits Tiziano Basile for design direction and review, and Claude (Anthropic) AI coding assistant for code and documentation. No specific model/client claimed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "wild-shift",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "1dc3ad137ac2b05f09947581b8c640a7e72c9a474ddcb39630ffcfe3034a737e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "granny-shift",
+    "title": "Granny Shift",
+    "description": "A fictional stylized 3D shape-shifting adventure. The creator active-game screenshot shows a colorful living-room/hallway scene, a lamp highlighted with a green ring, fictional SHIFT meter and 0:09 game timer.",
+    "engine": "Godot 4.7 / GDScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author README and itch.io disclosure explicitly credit Lucas Gonzalez’s design, choices and playtesting with Claude (Anthropic) coding assistance. Specific client/model unknown.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/lucasshdwz-wq/granny-shift/blob/795db29992a8b316123d6d1b641c43366bfe88aa/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Granny Shift",
+      "url": "https://github.com/lucasshdwz-wq/granny-shift",
+      "kind": "source",
+      "note": "Official creator itch.io gallery publishes this genuine active virtual game frame and links pinned repo. Exact capture input unknown; no independent run or real-world hiding advice or audio."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/lucasshdwz-wq/granny-shift",
+      "scope": "unverified-project",
+      "note": "Creator MIT code per pinned LICENSE; author says no AI-generated images or 3D models. Separate third-party terms as described by creator; no audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/lucasshdwz-wq/granny-shift/blob/795db29992a8b316123d6d1b641c43366bfe88aa/README.md",
+      "note": "Pinned author README and itch.io disclosure explicitly credit Lucas Gonzalez’s design, choices and playtesting with Claude (Anthropic) coding assistance. Specific client/model unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "granny-shift",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "1dc3ad137ac2b05f09947581b8c640a7e72c9a474ddcb39630ffcfe3034a737e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "hollowlight",
+    "title": "Hollowlight",
+    "description": "A fictional neon top-down lantern arcade game. The creator active-game screenshot shows a glowing lantern amid geometric creatures and multicolored objects, level 14, 3:39 virtual time and score 1480.",
+    "engine": "Phaser / TypeScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author itch.io AI disclosure explicitly credits Claude Code for implementation, and the game’s own code for original graphics.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://hollowlight-dev.itch.io/hollowlight",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Hollowlight",
+      "url": "https://github.com/vishnu2007dev/hollowlight",
+      "kind": "source",
+      "note": "Official author itch.io gallery links pinned project and publishes a genuine active game frame. Capture input unknown; no independent execution, video, GIF or audio retrieval."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/vishnu2007dev/hollowlight",
+      "scope": "unverified-project",
+      "note": "Creator MIT code per pinned LICENSE; original code-drawn art stated by author. No game audio accessed; no broader reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://hollowlight-dev.itch.io/hollowlight",
+      "note": "Author itch.io AI disclosure explicitly credits Claude Code for implementation, and the game’s own code for original graphics."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "hollowlight",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "1dc3ad137ac2b05f09947581b8c640a7e72c9a474ddcb39630ffcfe3034a737e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "enso",
+    "title": "ENSŌ",
+    "description": "A fictional sumi-e-inspired ink arcade game. Creator gameplay still shows a curved black ink line, abstract circular marks, three red seals and an Autumn 4/4 stage HUD.",
+    "engine": "HTML5 / JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README explicitly states design and code were developed with Claude (Anthropic). No particular coding client or model established.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Nakzist/enso/blob/6e38b0f77fb9b6cd44695df24d1affdbf960361b/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: ENSŌ",
+      "url": "https://github.com/Nakzist/enso",
+      "kind": "source",
+      "note": "Pinned author README directly embeds selected authentic active gameplay still. Capture inputs unknown, no independent runtime, real combat guidance, game audio or file-export actions."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Nakzist/enso",
+      "scope": "unverified-project",
+      "note": "Creator MIT code per pinned LICENSE; original creator image attributed only. No game audio accessed; no general reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Nakzist/enso/blob/6e38b0f77fb9b6cd44695df24d1affdbf960361b/README.md",
+      "note": "Pinned creator README explicitly states design and code were developed with Claude (Anthropic). No particular coding client or model established."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "enso",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "1dc3ad137ac2b05f09947581b8c640a7e72c9a474ddcb39630ffcfe3034a737e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "parallax-postcards",
+    "title": "Parallax Postcards",
+    "description": "A fictional first-person perspective-alignment puzzle. Creator gameplay screenshot shows a luminous house-shaped outline aligned at 100%, one postcard collected out of three and the first room’s navigation interface.",
+    "engine": "HTML5 / original geometry",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned AI-DEVELOPMENT.md explicitly credits Codex for game design, original prose, room layouts, projection geometry, independently written source, UI styling, tests and documentation.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/misakamikotoghr-5205/parallax-postcards/blob/2f70ce60535418ffbc940269df423e7b6f544bed/docs/gallery/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Parallax Postcards",
+      "url": "https://github.com/misakamikotoghr-5205/parallax-postcards",
+      "kind": "source",
+      "note": "Pinned author gallery and browser-evidence.json document the actual manual browser playthrough on 2026-11-10, runtime commit 3ede110d29eb248d307cfaf45e9783762032924c. Selected still hash/bytes match receipt; despite .png suffix and author PNG wording, original bytes are JPEG. Historical author capture, no independent runtime or full completion claimed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/misakamikotoghr-5205/parallax-postcards",
+      "scope": "unverified-project",
+      "note": "Creator MIT original code, text and geometry per author disclosure; original graphics, no external assets stated. Creator screenshot credited only, no wider reuse rights implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/misakamikotoghr-5205/parallax-postcards/blob/2f70ce60535418ffbc940269df423e7b6f544bed/docs/gallery/README.md",
+      "note": "Pinned AI-DEVELOPMENT.md explicitly credits Codex for game design, original prose, room layouts, projection geometry, independently written source, UI styling, tests and documentation."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "parallax-postcards",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "03b77e2f29f26f94b7662fccf8ef071ea7fe9fa8ed355f8a9f99aba994af8c01",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "dead-mans-clutch",
+    "title": "Dead Man’s Clutch",
+    "description": "A fictional top-down arcade motor-club game. The creator active in-game screenshot shows three stylized vehicles on a dirt oval, colorful boost trails, lap 1 and a two-ride chain indicator.",
+    "engine": "HTML5 Canvas / JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author README explicitly credits Codex for game design, simulation, original vector art, Canvas rendering, UI and implementation.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/EvanProgramming/dead-mans-clutch/blob/3af2e531d18fea4de1ed115b4af316ca1558fe46/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Dead Man’s Clutch",
+      "url": "https://github.com/EvanProgramming/dead-mans-clutch",
+      "kind": "source",
+      "note": "Author README labels selected relay.jpg a live chain in the middle of a run and documents published build Chromium playtest. Specific capture invocation unknown; no independent runtime, package or game audio accessed, no real driving guidance."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/EvanProgramming/dead-mans-clutch",
+      "scope": "unverified-project",
+      "note": "Author MIT original material per pinned LICENSE; Barlow Condensed font separately SIL OFL 1.1. No game audio accessed; attribution does not imply wider reuse."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/EvanProgramming/dead-mans-clutch/blob/3af2e531d18fea4de1ed115b4af316ca1558fe46/README.md",
+      "note": "Pinned author README explicitly credits Codex for game design, simulation, original vector art, Canvas rendering, UI and implementation."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "dead-mans-clutch",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "03b77e2f29f26f94b7662fccf8ef071ea7fe9fa8ed355f8a9f99aba994af8c01",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "endspiel",
+    "title": "Endspiel",
+    "description": "A fictional 3D chess-inspired party board game. Creator gameplay gallery shows a blue-lit tiled crypt with stylized chess figures, turn 1, fictional 22 gold and five action points.",
+    "engine": "Unity 6000.6 / URP",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author itch.io disclosure credits team ideas, design and decision-making; Claude Code implementation, script-created environments and UI, team-created chess pieces, and specific AI model-assisted assets separately.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/RasulJin/Endspiel-/blob/b917a2ffba97498b2729298ea15ead1d0d916dca/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Endspiel",
+      "url": "https://github.com/RasulJin/Endspiel-",
+      "kind": "source",
+      "note": "Official creator itch.io gallery links the pinned source repository and displays active fictional board gameplay. Exact capture input unknown, no independent runtime, native package, audio or optional model API key use."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/RasulJin/Endspiel-",
+      "scope": "unverified-project",
+      "note": "Author MIT code only; team-made chess figures, script-created environments, specific model-assisted assets and credits retain separate terms per docs/credits.md. No game asset reuse license inferred; no game audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/RasulJin/Endspiel-/blob/b917a2ffba97498b2729298ea15ead1d0d916dca/README.md",
+      "note": "Author itch.io disclosure credits team ideas, design and decision-making; Claude Code implementation, script-created environments and UI, team-created chess pieces, and specific AI model-assisted assets separately."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "endspiel",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "03b77e2f29f26f94b7662fccf8ef071ea7fe9fa8ed355f8a9f99aba994af8c01",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "rune-ascent",
+    "title": "Rune Ascent",
+    "description": "A fictional isometric turn-based fantasy board game. Creator gameplay frame shows floor 1, round 1, five original low-poly characters on raised terrain, highlighted game tiles and virtual action counters.",
+    "engine": "Godot 4.7 / GDScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README explicitly credits Claude Code as AI coding agent for a Godot GDScript project developed from the command line.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/gha-kzr/rune-ascent/blob/b55a4fae0c0b3a53b75c5fed2e16124d76b35514/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Rune Ascent",
+      "url": "https://github.com/gha-kzr/rune-ascent",
+      "kind": "source",
+      "note": "Pinned author README labels this selected image as an actual solo fight; initial image commit df2e4b749d70fd3aab98a5aff15ff389d7a57662 documents related gameplay. Capture input sequence unknown, no independent run or completion, no audio or multiplayer relay accessed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/gha-kzr/rune-ascent",
+      "scope": "unverified-project",
+      "note": "Project-wide license not established. Author original procedural models; UI icons by Lorc, Delapouite, Carl Olsen, Sbed and Zeromancer via [game-icons.net](https://game-icons.net), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) per pinned [CREDITS](https://github.com/gha-kzr/rune-ascent/blob/b55a4fae0c0b3a53b75c5fed2e16124d76b35514/CREDITS.md), author recolored white and removed backgrounds. Fredoka by The Fredoka Project Authors, SIL OFL 1.1. Original screenshot attributed to project creator; no blanket reuse rights."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/gha-kzr/rune-ascent/blob/b55a4fae0c0b3a53b75c5fed2e16124d76b35514/README.md",
+      "note": "Pinned creator README explicitly credits Claude Code as AI coding agent for a Godot GDScript project developed from the command line."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "rune-ascent",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "d6cf96ed86269b4c152637eef63ac17fa542e5ae9e414bb96be22b7c83e2d5fa",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

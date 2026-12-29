@@ -1314,4 +1314,21 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "trapped-in-vim": ["claude-code"],
   "rise-slime": ["claude-code"],
   "table-remembers": ["claude-code"],
+
+  "polyform-studio": ["claude-code"],
+  "starfall-salvage": ["codex"],
+  "trapscholar": ["other"],
+  "cep-ligi": ["claude-code"],
+  "function-riders": ["claude-model"],
+
+  "wild-shift": ["claude-model"],
+  "granny-shift": ["claude-model"],
+  "hollowlight": ["claude-code"],
+  "enso": ["claude-model"],
+
+  "parallax-postcards": ["codex"],
+  "dead-mans-clutch": ["codex"],
+  "endspiel": ["claude-code"],
+
+  "rune-ascent": ["claude-code"],
 };
