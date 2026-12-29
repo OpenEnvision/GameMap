@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **796 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **801 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -29,9 +29,9 @@
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 14 项资源
 - [3. 引擎与渲染](#engines) — 128 项资源
 - [4. 2D 美术与精灵](#2d) — 321 项资源
-- [5. 3D 资产与动画](#3d) — 156 项资源
+- [5. 3D 资产与动画](#3d) — 160 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 84 项资源
+- [7. 游戏生成与设计](#production) — 85 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -4876,6 +4876,7 @@ Krita 5.3 手册从空画布和角色草稿开始。调整关键帧间隔，把�
 | --- | --- | --- | --- |
 | [stylized-3d](https://github.com/ShawnLYZ/stylized-3d) · 2026 | 面向 Three.js 与 React Three Fiber 场景的智能体风格化渲染技能。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Blender Game](https://github.com/cgrgurz/blender-game) · 2026 | 面向 Blender 游戏资产制作的技能，附静态网格、变换、权重与材质检查器。 | 工具与平台 | 美术资产 / 测试验证 |
+| [Blender Low-Poly Assets](https://github.com/0x0bug/blender-lowpoly-assets) · 2026 | 具备几何检查及最新预览约束的静态低多边形资产制作与导出技能。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets) | 用 Godot 几何与验证流程构建可复用的风格化 3D 资产。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 
 <details>
@@ -4892,6 +4893,12 @@ MIT 源码提供 WebGL/WebGPU 风格方案，覆盖光色、线条、纹理、�
 MIT 工具提供草模、细节、贴图流程。检查器读取选中或可见的计算后网格，报告变换、拓扑、法线、轴心、材质、UV 与蒙皮权重问题。超过 30 万三角面会跳过物体间相交检查，不保证不存在自相交、变形问题或导出引擎兼容问题；有问题时会报告而非全部以非零退出码阻断流程。作者测试版本为 Blender 5.3.1，本目录未独立运行。
 
 标签: `Blender` · `Mesh validation` · `Rigging` · `Asset pipeline` · `Agent skill`. 资料审阅日期: 2026-12-29. 延伸阅读: [Reviewed source revision](https://github.com/cgrgurz/blender-game/tree/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01) · [许可协议](https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/LICENSE) · [README](https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/README.md) · [Model checker source](https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/blender-game/scripts/check.py)
+
+**[Blender Low-Poly Assets](https://github.com/0x0bug/blender-lowpoly-assets)**
+
+MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素以及预算；导出流程绑定源码和预览哈希，重新导入暂存 GLB、复核输入不变后原子替换。骨骼、形态目标和动画不在范围内。作者报告 Windows Blender 5.2.2 测试，未独立运行或评估小模型。
+
+标签: `Blender` · `GLB` · `Low-poly` · `Asset QA`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned source revision](https://github.com/0x0bug/blender-lowpoly-assets/tree/87e42972e06003fdc9388e786387341407e7d005) · [MIT code license](https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/LICENSE) · [Validator](https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/scripts/validate_lowpoly.py) · [Export contract](https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/scripts/export_glb.py)
 
 **[Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets)**
 
@@ -4939,6 +4946,9 @@ MIT 工具提供草模、细节、贴图流程。检查器读取选中或可见�
 | [Live Link Face](https://dev.epicgames.com/documentation/en-us/metahuman/using-a-live-link-face-source) | 用支持的手机捕捉面部动作，实时驱动虚幻引擎中的 MetaHuman 角色。 | 工具与平台 | 美术资产 / 场景 |
 | [Unreal Engine IK Retargeter](https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-rig-animation-retargeting-in-unreal-engine) | 在比例不同的骨架之间重定向动画，导出前检查角色双脚能否稳稳着地。 | 工具与平台 | 美术资产 / 场景 |
 | [Blender Asset Forge](https://github.com/ahmetcakr/blender-asset-forge) · 2026 | 基于无界面 Blender 的资产制作配方，配合预览、网格检查及显式尺寸和拓扑预算。 | 工具与平台 | 美术资产 / 测试验证 |
+| [Blender Asset MCP](https://github.com/yi00it/blender-asset-mcp) · 2026 | 面向资产操作、预览与检查的本地 Blender MCP 桥接。 | 工具与平台 | 美术资产 / 测试验证 |
+| [charpipe](https://github.com/bakboem/ai-3d-character-pipeline) · 2026 | 包含重建、绑定交接检查的角色制作编排。 | 工具与平台 | 美术资产 / 测试验证 |
+| [NB3 Cloth Physics](https://github.com/bakboem/nb3-cloth-physics) · 2026 | 针对近似衣物行为的 Three.js 布料实现与源码测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -5121,6 +5131,24 @@ MIT 工具提供草模、细节、贴图流程。检查器读取选中或可见�
 MIT v0.4.0 通过 Python 配方构建 GLB，检测尺寸、三角面、顶点、材质与绑定相关数量。固定版本 CLI 传播 Blender 失败和预算失败，但空检查列表可通过，因此必须声明非空预算。渲染和通过预算不代表艺术保真、引擎兼容或变形正确。本目录未独立运行 Blender 或参考资产。
 
 标签: `Blender` · `Procedural assets` · `GLB` · `Mesh budget` · `Asset QA`. 资料审阅日期: 2026-12-29. 延伸阅读: [Reviewed source release](https://github.com/ahmetcakr/blender-asset-forge/commit/e5f6969e5291ee00e314d4b70d37a98c12e194f0) · [MIT license](https://github.com/ahmetcakr/blender-asset-forge/blob/v0.4.0/LICENSE) · [Budget-check CLI source](https://github.com/ahmetcakr/blender-asset-forge/blob/v0.4.0/blender_asset_forge/cli.py)
+
+**[Blender Asset MCP](https://github.com/yi00it/blender-asset-mcp)**
+
+MIT v1.0.0 源码包含带可选令牌的回环桥接和临时测试对象创建、删除、无效操作检查及原有对象保留的冒烟脚本。作者 CI 六项为跨三种操作系统及 Python 3.10/3.13 的协议、路径和工具测试，不包含 Blender 实机冒烟。任意 Python 执行仅适用于可信本地环境，非沙箱；未独立运行。
+
+标签: `Blender` · `MCP` · `Asset QA`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned source revision](https://github.com/yi00it/blender-asset-mcp/tree/0fb15af9243c529c8d67e3f88fee67772af78a8d) · [MIT code license](https://github.com/yi00it/blender-asset-mcp/blob/0fb15af9243c529c8d67e3f88fee67772af78a8d/LICENSE) · [Author CI](https://github.com/yi00it/blender-asset-mcp/actions/runs/35868947420) · [Smoke test source](https://github.com/yi00it/blender-asset-mcp/blob/0fb15af9243c529c8d67e3f88fee67772af78a8d/scripts/smoke_test.py)
+
+**[charpipe](https://github.com/bakboem/ai-3d-character-pipeline)**
+
+MIT v0.1.0 原创代码与受限展示、示例资产分别授权。Tripo 与 Mixamo 账户、成本及使用条款另行适用。静态 GLB 检查针对选定 JSON 字段、骨骼名及数量，不代表全量解码、蒙皮或变形验证。按阶段和名称的幂等标识不是完整输入哈希，也不保证避免重复费用。仅参考作者 dry-run 和单元测试 CI，未执行付费流程或原生程序。
+
+标签: `Character` · `Rigging` · `GLB` · `Pipeline`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned source revision](https://github.com/bakboem/ai-3d-character-pipeline/tree/31d424bb0bc494753d91d849c9e3ebe79ef2d50b) · [MIT code license](https://github.com/bakboem/ai-3d-character-pipeline/blob/31d424bb0bc494753d91d849c9e3ebe79ef2d50b/LICENSE) · [Author dry-run and unit CI](https://github.com/bakboem/ai-3d-character-pipeline/actions/runs/51577440842)
+
+**[NB3 Cloth Physics](https://github.com/bakboem/nb3-cloth-physics)**
+
+MIT v1.0.0 原始代码与测试，以及另行保留全部权利的公开演示资产，后者不适用代码许可证。已检查九个作者测试源码，未确认 CI。网格和代理约束近似不等于通用物理精确服装模拟，也不是完整角色运行时验证。未下载资产或运行程序。
+
+标签: `Three.js` · `Cloth` · `Simulation`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned source revision](https://github.com/bakboem/nb3-cloth-physics/tree/1f180d58fd48798047f96094b0d8f1277be93fb8) · [MIT code license](https://github.com/bakboem/nb3-cloth-physics/blob/1f180d58fd48798047f96094b0d8f1277be93fb8/LICENSE)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -7060,6 +7088,7 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Godot Stagehand](https://github.com/mrf/godot-stagehand) · 2026 | 面向 Godot 的 Playwright 式运行时自动化，提供命令行场景运行器与 MCP 桥接。 | 工具与平台 | 测试验证 / 运行时 AI |
 | [godot-playtest](https://github.com/64ix/godot-playtest) · 2026 | 记录经验证的 Godot 智能体试玩会话，并冻结为独立运行的无界面回归测试。 | 工具与平台 | 代码开发 / 测试验证 / 运行时 AI |
 | [Godot Game QA](https://github.com/zhang1226578959-prog/godot-game-qa) · 2026 | 面向 Godot 的静态碰撞、可达性检查，结合有界输入和证据断言。 | 工具与平台 | 测试验证 |
+| [Glitchless](https://github.com/glitchless-gg/glitchless) · 2026 | 面向游戏遥测 SDK 和开发智能体的试玩观察工具。 | 工具与平台 | 测试验证 / 运行时 AI / 发布 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -7142,6 +7171,12 @@ MIT 插件与 MCP 服务器经回环 JSON-lines 桥接记录场景，转换为�
 MIT v0.1.0 作者测试包括薄墙形状扫描、可达单元、缺失证据检测及输入释放或超时断言。四邻域矩形静态模型不覆盖 Area、跳跃或实际角色控制器；引擎注入输入并非操作系统级输入。作者 CI 报告 Linux 引擎固定工程通过，不代表完整的游戏行为判定。本目录未运行测试或原生程序。
 
 标签: `Godot` · `Reachability` · `Collision checks` · `QA` · `Runtime evidence`. 资料审阅日期: 2026-12-29. 延伸阅读: [Reviewed source revision](https://github.com/zhang1226578959-prog/godot-game-qa/tree/4a7d15b6940fd98442c9c67fe674c7aa68308b3b) · [MIT license](https://github.com/zhang1226578959-prog/godot-game-qa/blob/4a7d15b6940fd98442c9c67fe674c7aa68308b3b/LICENSE) · [Author CI run](https://github.com/zhang1226578959-prog/godot-game-qa/actions/runs/51400286388)
+
+**[Glitchless](https://github.com/glitchless-gg/glitchless)**
+
+MIT 源码包含 SDK 与 MCP 集成，公开仪表板样例为模拟数据。匿名模式仍发送设备类型、会话 ID、事件、错误及自定义属性；安装或完整模式可增加稳定 ID、渲染器及位置。可选错误报告可能包含私人资料，托管与转发服务另有条款及同意要求。未发送遥测、登录或运行。
+
+标签: `MCP` · `Telemetry` · `Playtesting`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned source revision](https://github.com/glitchless-gg/glitchless/tree/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1) · [MIT code license](https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/LICENSE) · [Privacy source](https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/packages/sdk/PRIVACY.md)
 
 **[Tiled](https://www.mapeditor.org/)**
 

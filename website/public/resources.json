@@ -20495,6 +20495,165 @@
     "verified": "2026-12-29"
   },
   {
+    "id": "blender-asset-mcp",
+    "name": "Blender Asset MCP",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Local Blender MCP bridge for asset operations, previews and inspection.",
+    "detail": "MIT v1.0.0 source includes a loopback bridge with optional token and a smoke script that creates and removes temporary fixtures, checks invalid actions and restores prior objects. Exact author CI passed six protocol/path/tool pytest jobs on Python 3.10 and 3.13 across three OSes; Blender live smoke was not part of that CI. Arbitrary Python is trusted local execution, not a sandbox. No native Blender or smoke was run.",
+    "url": "https://github.com/yi00it/blender-asset-mcp",
+    "links": [
+      {
+        "label": "Pinned source revision",
+        "url": "https://github.com/yi00it/blender-asset-mcp/tree/0fb15af9243c529c8d67e3f88fee67772af78a8d"
+      },
+      {
+        "label": "MIT code license",
+        "url": "https://github.com/yi00it/blender-asset-mcp/blob/0fb15af9243c529c8d67e3f88fee67772af78a8d/LICENSE"
+      },
+      {
+        "label": "Author CI",
+        "url": "https://github.com/yi00it/blender-asset-mcp/actions/runs/35868947420"
+      },
+      {
+        "label": "Smoke test source",
+        "url": "https://github.com/yi00it/blender-asset-mcp/blob/0fb15af9243c529c8d67e3f88fee67772af78a8d/scripts/smoke_test.py"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "MCP",
+      "Asset QA"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
+    "id": "blender-lowpoly-assets",
+    "name": "Blender Low-Poly Assets",
+    "category": "3d",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Static low-poly creation and export skill with geometry validation and fresh previews.",
+    "detail": "MIT v0.1.0 code checks evaluated geometry, transforms, winding, manifoldness, degenerate elements and budgets. Export checks bind required preview hashes to the source, reimport the staged GLB, recheck unchanged source and previews, then replace the output atomically. Rigging, morphs and animation are outside scope. Author tests were reported on Windows Blender 5.2.2; no independent native test or smaller-model evaluation.",
+    "url": "https://github.com/0x0bug/blender-lowpoly-assets",
+    "links": [
+      {
+        "label": "Pinned source revision",
+        "url": "https://github.com/0x0bug/blender-lowpoly-assets/tree/87e42972e06003fdc9388e786387341407e7d005"
+      },
+      {
+        "label": "MIT code license",
+        "url": "https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/LICENSE"
+      },
+      {
+        "label": "Validator",
+        "url": "https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/scripts/validate_lowpoly.py"
+      },
+      {
+        "label": "Export contract",
+        "url": "https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/scripts/export_glb.py"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "GLB",
+      "Low-poly",
+      "Asset QA"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
+    "id": "charpipe-ai-3d-character-pipeline",
+    "name": "charpipe",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Character pipeline orchestration with explicit reconstruction and rigging handoff checks.",
+    "detail": "MIT v0.1.0 original code is separate from restricted showcase and sample assets. Hosted Tripo and Mixamo services have independent account, cost and usage terms. Static GLB checks inspect selected JSON fields, skeleton names and counts; they are not full skinning, deformation or decoder verification. Stage/name-based idempotency is not full input hashing or guaranteed avoidance of repeated charges. Author dry-run and unit CI only; no paid workflow or native program run.",
+    "url": "https://github.com/bakboem/ai-3d-character-pipeline",
+    "links": [
+      {
+        "label": "Pinned source revision",
+        "url": "https://github.com/bakboem/ai-3d-character-pipeline/tree/31d424bb0bc494753d91d849c9e3ebe79ef2d50b"
+      },
+      {
+        "label": "MIT code license",
+        "url": "https://github.com/bakboem/ai-3d-character-pipeline/blob/31d424bb0bc494753d91d849c9e3ebe79ef2d50b/LICENSE"
+      },
+      {
+        "label": "Author dry-run and unit CI",
+        "url": "https://github.com/bakboem/ai-3d-character-pipeline/actions/runs/51577440842"
+      }
+    ],
+    "tags": [
+      "Character",
+      "Rigging",
+      "GLB",
+      "Pipeline"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
+    "id": "nb3-cloth-physics",
+    "name": "NB3 Cloth Physics",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Three.js cloth implementation and source-level tests for approximate garment behavior.",
+    "detail": "MIT v1.0.0 original code and tests; public demonstration assets are separately all rights reserved, not covered by the code license. Nine author test sources were reviewed without confirmed CI. The grid and proxy-constraint approximation is not a general physically accurate garment simulator or full-character runtime oracle. No asset, native program or example was run or downloaded.",
+    "url": "https://github.com/bakboem/nb3-cloth-physics",
+    "links": [
+      {
+        "label": "Pinned source revision",
+        "url": "https://github.com/bakboem/nb3-cloth-physics/tree/1f180d58fd48798047f96094b0d8f1277be93fb8"
+      },
+      {
+        "label": "MIT code license",
+        "url": "https://github.com/bakboem/nb3-cloth-physics/blob/1f180d58fd48798047f96094b0d8f1277be93fb8/LICENSE"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "Cloth",
+      "Simulation"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
     "id": "blender",
     "name": "Blender",
     "category": "3d",
@@ -30020,6 +30179,46 @@
     ],
     "stages": [
       "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
+    "id": "glitchless",
+    "name": "Glitchless",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Game telemetry SDK and development-agent playtest observations.",
+    "detail": "MIT source includes SDKs and MCP integration; published dashboard samples are simulated. Anonymous mode still sends device class, session ID, events, errors and custom properties; install/full modes may add stable IDs, renderer and positions. Optional bug reports can contain private material; hosted services and forwarding have separate terms and consent requirements. No telemetry, service account or runtime was used.",
+    "url": "https://github.com/glitchless-gg/glitchless",
+    "links": [
+      {
+        "label": "Pinned source revision",
+        "url": "https://github.com/glitchless-gg/glitchless/tree/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1"
+      },
+      {
+        "label": "MIT code license",
+        "url": "https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/LICENSE"
+      },
+      {
+        "label": "Privacy source",
+        "url": "https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/packages/sdk/PRIVACY.md"
+      }
+    ],
+    "tags": [
+      "MCP",
+      "Telemetry",
+      "Playtesting"
+    ],
+    "stages": [
+      "test",
+      "runtime",
+      "ship"
     ],
     "dimensions": [
       "2d",

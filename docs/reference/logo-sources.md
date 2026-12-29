@@ -512,6 +512,10 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | stylized-3d | ShawnLYZ | creator | [Primary source](https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/LICENSE) | No published project mark | Maintainer name only |
 | Blender Game | cgrgurz | creator | [Primary source](https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/LICENSE) | No published project mark | Maintainer name only |
 | Blender Asset Forge | ahmetcakr | creator | [Primary source](https://github.com/ahmetcakr/blender-asset-forge/blob/v0.4.0/LICENSE) | No published project mark | Maintainer name only |
+| Blender Asset MCP | Yiğit Özdamar | creator | [Primary source](https://github.com/yi00it/blender-asset-mcp/blob/0fb15af9243c529c8d67e3f88fee67772af78a8d/LICENSE) | No published project mark | Maintainer name only |
+| Blender Low-Poly Assets | blender-lowpoly-assets contributors | creator | [Primary source](https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/LICENSE) | No published project mark | Maintainer name only |
+| charpipe | ai-3d-character-pipeline contributors | creator | [Primary source](https://github.com/bakboem/ai-3d-character-pipeline/blob/31d424bb0bc494753d91d849c9e3ebe79ef2d50b/LICENSE) | No published project mark | Maintainer name only |
+| NB3 Cloth Physics | senk-io | creator | [Primary source](https://github.com/bakboem/nb3-cloth-physics/blob/1f180d58fd48798047f96094b0d8f1277be93fb8/LICENSE) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -799,6 +803,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Godot Stagehand | mrf | creator | [Primary source](https://github.com/mrf/godot-stagehand/blob/v0.5.3/LICENSE) | No published project mark | Maintainer name only |
 | godot-playtest | 64ix | creator | [Primary source](https://github.com/64ix/godot-playtest/blob/596bd18c4086f8c929548984d6c085012c2ec93d/LICENSE) | No published project mark | Maintainer name only |
 | Godot Game QA | zhang1226578959-prog | creator | [Primary source](https://github.com/zhang1226578959-prog/godot-game-qa/blob/4a7d15b6940fd98442c9c67fe674c7aa68308b3b/LICENSE) | No published project mark | Maintainer name only |
+| Glitchless | The Glitchless authors | creator | [Primary source](https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -2868,6 +2873,22 @@ The MIT LICENSE identifies cgrgurz. Display the maintainer name rather than adop
 
 Maintainer attribution follows the released repository license; demo imagery and assets are not adopted as identity artwork.
 
+### Blender Asset MCP
+
+Attribution follows the copyright holder in the pinned original-code MIT license; no unverified project mark or sample assets adopted.
+
+### Blender Low-Poly Assets
+
+Attribution follows the copyright holder in the pinned original-code MIT license; no unverified project mark or sample assets adopted.
+
+### charpipe
+
+Attribution follows the copyright holder in the pinned original-code MIT license; no unverified project mark or sample assets adopted.
+
+### NB3 Cloth Physics
+
+Attribution follows the copyright holder in the pinned original-code MIT license; no unverified project mark or sample assets adopted.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -4015,6 +4036,10 @@ Maintainer name follows the pinned public author license. No separately verified
 ### Godot Game QA
 
 Maintainer name follows the pinned author repository and source license. No separately verified project mark is used.
+
+### Glitchless
+
+Attribution follows the copyright holder in the pinned original-code MIT license; no unverified project mark or sample assets adopted.
 
 ### SWE-Game
 

@@ -73103,5 +73103,382 @@
         "The author Unreal Engine benchmark includes 234 character, 234 scene and 113 camera-cut clips (581 total), alongside 150 SAIL-VOS clips with estimated depth. Across four settings, authors report composite 44.0 and object fidelity 48.9; the no-routing object-fidelity ablation is 25.0. These are image/video evaluation values, not game quality or interaction scores. Authors expressly state offline multi-step generation; real-time latency and actual gameplay are not demonstrated. No code, video or data was downloaded or run."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2612-11499",
+    "title": "HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation",
+    "description": "Uses executable Blender layout code to represent object identities and transforms before attaching detailed meshes, then refines spatial relationships through rendered feedback.",
+    "authors": "Hanlin Chen, Chung-Ching Lin, Yuyang Zhao, Dongyue Lu, Zhengyuan Yang, Xiaofei Wang, Kevin Lin, Zhendong Wang, Yu Yang, and Lijuan Wang",
+    "year": 2026,
+    "publication": "arXiv preprint 2612.11499v1, 2026-12-07",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build"
+    ],
+    "topics": [
+      "Editable 3D scenes",
+      "Scene layout",
+      "Render-guided refinement"
+    ],
+    "url": "https://arxiv.org/abs/2612.11499",
+    "arxivId": "2612.11499",
+    "pdfUrl": "https://arxiv.org/pdf/2612.11499v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2612.11499"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2612.11499v1"
+      }
+    ],
+    "classification": "Code-based scene authoring relevant to game level and environment construction.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Official Arranger implementation",
+          "url": "https://github.com/holocode3d/HoloCode",
+          "kind": "partial",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/holocode3d/HoloCode/blob/0eda0279192f52d6af8efe505774a8e877241f84/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://holocode3d.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2612.11499"
+        },
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.11499v1"
+        },
+        {
+          "label": "Official Arranger implementation",
+          "url": "https://github.com/holocode3d/HoloCode"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://holocode3d.github.io/"
+        },
+        {
+          "label": "Pinned release scope README",
+          "url": "https://github.com/holocode3d/HoloCode/blob/0eda0279192f52d6af8efe505774a8e877241f84/README.md"
+        }
+      ],
+      "notes": [
+        "The MIT-licensed official repository releases the Arranger training, inference and layout evaluation only; the Modeler, Refiner and complete scene-generation evaluation are not included. The linked checkpoints and datasets have separate terms and were not downloaded.",
+        "No independent execution, asset, model or dataset retrieval was performed.",
+        "Paper has the arXiv non-exclusive distribution license; repository MIT applies to released code, not all data and checkpoints."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-38609",
+    "title": "WorldSmith: Unified Agentic 3D and 4D Content Creation",
+    "description": "Unifies editable geometry, emission maps, rig-based animation and 3D or animated scene construction in a Blender code-and-visual-feedback loop. Its editing harness tracks candidate-specific evidence and checks preservation of unrelated assets.",
+    "authors": "Ke Gui, Ru Zhang, Saining Zhang, Weibin Yun, Henghaofan Zhang, Junhao Chen, Yuanbo Lyu, Peilin Yang, Jiarui Guo, Jiawei Weng, Hao Zhao, and Huimin Lu",
+    "year": 2026,
+    "publication": "arXiv preprint 2611.38609v2, 2026-12-06",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build"
+    ],
+    "topics": [
+      "Blender agent workflows",
+      "Asset editing",
+      "Rig-based animation"
+    ],
+    "url": "https://arxiv.org/abs/2611.38609",
+    "arxivId": "2611.38609",
+    "pdfUrl": "https://arxiv.org/pdf/2611.38609v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2611.38609"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2611.38609v2"
+      }
+    ],
+    "classification": "Unified production workflow for explicit and editable assets, not a complete game-generation system.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Official preview repository",
+          "url": "https://github.com/gkgo14/worldsmith",
+          "kind": "partial",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/gkgo14/worldsmith/blob/600007d85be07624cd0d58f44714ba84194416b5/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://gkgo14.github.io/worldsmith/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2611.38609"
+        },
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2611.38609v2"
+        },
+        {
+          "label": "Official preview repository",
+          "url": "https://github.com/gkgo14/worldsmith"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://gkgo14.github.io/worldsmith/"
+        },
+        {
+          "label": "Pinned preview limitations",
+          "url": "https://github.com/gkgo14/worldsmith/blob/600007d85be07624cd0d58f44714ba84194416b5/README.md"
+        }
+      ],
+      "notes": [
+        "The MIT preview release contains numerical components, unit-testable checks and pseudocode-level orchestration, but omits model backends, benchmark loaders and evaluation. The repository expressly cannot reproduce the paper’s generation results. No preview code was executed.",
+        "No independent execution, asset, model or dataset retrieval was performed.",
+        "Paper is CC BY 4.0; MIT preview README explicitly says it cannot reproduce reported numbers. Author algorithm/check tests do not establish the full pipeline."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-17181",
+    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+    "description": "Surveys executable representations for spatial and dynamic content, including procedural geometry, shaders, articulated physics, interactive scenes and animation. Discusses benchmarks and comparison confounders, and proposes evaluating design-intent preservation after edits.",
+    "authors": "Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li, Xiangchen Yin, Meng Luo, Runyi Yang, Liaoyuan Fan, Yapeng Mi, Song Wang, Yanjun Zhao, Yuanhao Su, Xiao Cui, Jie Huang, Zhe Cao, Dubing Chen, Sibo Wang, Shuangkang Fang, Guanting Dong, Guanyu Jiang, Rui Huang, Yiwu Zhong, Xiaoguang Han, Chenfanfu Jiang, Houqiang Li, Ping Luo, Marc Pollefeys, and Luc Van Gool",
+    "year": 2026,
+    "publication": "arXiv preprint 2612.17181v1, 2026-12-10",
+    "referenceType": "preprint",
+    "primaryRole": "foundation",
+    "roles": [
+      "foundation",
+      "build"
+    ],
+    "topics": [
+      "3D coding survey",
+      "Procedural scene representations",
+      "Evaluation methodology"
+    ],
+    "url": "https://arxiv.org/abs/2612.17181",
+    "arxivId": "2612.17181",
+    "pdfUrl": "https://arxiv.org/pdf/2612.17181v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2612.17181"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2612.17181v1"
+      }
+    ],
+    "classification": "Foundations and survey of code-based 3D authoring with game-development applications.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2612.17181"
+        },
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.17181v1"
+        }
+      ],
+      "notes": [
+        "The authors catalog 50 datasets and 71 benchmarks across domains; not every item is a game-development resource. No implementation release was verified.",
+        "No independent execution, asset, model or dataset retrieval was performed.",
+        "Paper has the arXiv non-exclusive distribution license. The four stated comparison confounders concern execution filtering, extra target information, shared templates and geometry normalization; the proposed protocol is not a released benchmark."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-36351",
+    "title": "GameAtlas: Bringing LLM Agents Back to Basics in Visual Coding and Spatial Reasoning for Game Development",
+    "description": "Separates eight game-production disciplines into 91 executable visual and spatial tasks, including mesh reconstruction, retopology, UV unwrapping, character animation and scene layout. Agents can refine submissions with feedback and are scored on delivered artifacts without an LLM judge.",
+    "authors": "Yusong Sun, Jingtan Chen, Zixuan Zhang, Jay Li, Haoyi Wu, Yang Xiao, Wenyang Hui, Shujun Liu, Lichi Zhang, Chengyue Jiang, and Chuan Mu",
+    "year": 2026,
+    "publication": "arXiv preprint 2611.36351v1, 2026-11-26",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Game development benchmarks",
+      "Visual coding",
+      "Executable asset verification"
+    ],
+    "url": "https://arxiv.org/abs/2611.36351",
+    "arxivId": "2611.36351",
+    "pdfUrl": "https://arxiv.org/pdf/2611.36351v1",
+    "resourceIds": [
+      "gameatlas"
+    ],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2611.36351"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2611.36351v1"
+      }
+    ],
+    "classification": "Stage-specific game-production benchmark linked to the existing GameAtlas resource.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Official benchmark harness",
+          "url": "https://github.com/AllSpark-Research/GameAtlas",
+          "kind": "benchmark",
+          "license": {
+            "status": "unspecified",
+            "name": "No repository license confirmed"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://allspark-research.github.io/GameAtlas/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2611.36351"
+        },
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2611.36351v1"
+        },
+        {
+          "label": "Author-linked dataset",
+          "url": "https://huggingface.co/datasets/AllSpark-Research/GameAtlas"
+        },
+        {
+          "label": "Official benchmark harness",
+          "url": "https://github.com/AllSpark-Research/GameAtlas"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://allspark-research.github.io/GameAtlas/"
+        }
+      ],
+      "notes": [
+        "The author repository exposes a runnable harness and links task materials. No repository-level license was confirmed, so public source is not labeled open-source. No task or verifier was run.",
+        "No independent execution, asset, model or dataset retrieval was performed.",
+        "Paper is CC BY 4.0. The authors report a highest-model first-to-last submission score of 55.95 to 69.10 out of 100, not a game completion rate; no independent run. Existing GameAtlas resource is reused."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-22981",
+    "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+    "description": "Evaluates visual gameplay agents on 90 tasks in six existing games using screenshots and keyboard or mouse input, paired with symbolic verification. The comparison separates interaction challenges from underlying task reasoning.",
+    "authors": "Luyang Si, Dongsheng Ma, Zhicheng Li, Zhixiong Han, Leyi Pan, Lijie Wen",
+    "year": 2026,
+    "publication": "arXiv preprint, version 2, December 16, 2026.",
+    "referenceType": "preprint",
+    "primaryRole": "play",
+    "roles": [
+      "play",
+      "test"
+    ],
+    "topics": [
+      "Visual agents",
+      "Native game interaction",
+      "Task verification"
+    ],
+    "url": "https://arxiv.org/abs/2612.22981v2",
+    "arxivId": "2612.22981",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author publication",
+        "url": "https://arxiv.org/abs/2612.22981v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned manuscript, Sections 3–6",
+        "url": "https://arxiv.org/html/2612.22981v2"
+      }
+    ],
+    "classification": "The revised paper was reviewed. Public implementation, game licenses and independent runtime tests were not verified.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Author publication",
+          "url": "https://arxiv.org/abs/2612.22981v2"
+        },
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2612.22981v2"
+        }
+      ],
+      "notes": [
+        "The author manuscript was reviewed; no public implementation was verified. No independent run was performed.",
+        "No independent execution, asset, model or dataset retrieval was performed.",
+        "Paper CC BY 4.0. The authors report one human participant at 76.7% native GUI task completion versus best model 68.9%; text best models 87.8% versus human 81.1%. The paired interface can change which tasks succeed and model rankings. One participant is not a population-wide human baseline."
+      ]
+    }
   }
 ]

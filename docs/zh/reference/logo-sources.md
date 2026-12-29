@@ -415,6 +415,11 @@
 | Godot Game QA | zhang1226578959-prog | 维护者 | [一手来源](https://github.com/zhang1226578959-prog/godot-game-qa/blob/4a7d15b6940fd98442c9c67fe674c7aa68308b3b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | BlenderArena | BlenderArena authors / SeeleAI | 维护者 | [一手来源](https://github.com/SeeleAI/BlenderArena/blob/v1.0/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | 3DSceneBench | Prana Labs | 维护者 | [一手来源](https://github.com/PranaLabs/3DSceneBench/blob/d5345dd88f51f3e9651236f8b1de04c9fc43c278/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender Asset MCP | Yiğit Özdamar | 维护者 | [一手来源](https://github.com/yi00it/blender-asset-mcp/blob/0fb15af9243c529c8d67e3f88fee67772af78a8d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender Low-Poly Assets | blender-lowpoly-assets contributors | 维护者 | [一手来源](https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Glitchless | The Glitchless authors | 维护者 | [一手来源](https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| charpipe | ai-3d-character-pipeline contributors | 维护者 | [一手来源](https://github.com/bakboem/ai-3d-character-pipeline/blob/31d424bb0bc494753d91d849c9e3ebe79ef2d50b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| NB3 Cloth Physics | senk-io | 维护者 | [一手来源](https://github.com/bakboem/nb3-cloth-physics/blob/1f180d58fd48798047f96094b0d8f1277be93fb8/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2045,3 +2050,23 @@ Steam 字标取自 Valve 官方商店页面，标识本指南介绍的游戏分�
 ### 3DSceneBench
 
 依据作者源码仓库署名维护者；模型和数据条款另行区分，不采用项目标志或展示图片。
+
+### Blender Asset MCP
+
+依据固定原始代码 MIT 许可证中的署名主体记录；不采用未经核实的项目标志或示例资产。
+
+### Blender Low-Poly Assets
+
+依据固定原始代码 MIT 许可证中的署名主体记录；不采用未经核实的项目标志或示例资产。
+
+### Glitchless
+
+依据固定原始代码 MIT 许可证中的署名主体记录；不采用未经核实的项目标志或示例资产。
+
+### charpipe
+
+依据固定原始代码 MIT 许可证中的署名主体记录；不采用未经核实的项目标志或示例资产。
+
+### NB3 Cloth Physics
+
+依据固定原始代码 MIT 许可证中的署名主体记录；不采用未经核实的项目标志或示例资产。

@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **796 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **801 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -29,9 +29,9 @@ This catalog lists **796 resources** across game engines, assets, coding agents,
 - [2. Engine & creation MCP servers](#engine-mcp) — 14 resources
 - [3. Engines & rendering](#engines) — 128 resources
 - [4. 2D art & sprites](#2d) — 321 resources
-- [5. 3D assets & animation](#3d) — 156 resources
+- [5. 3D assets & animation](#3d) — 160 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 84 resources
+- [7. Game creation & design](#production) — 85 resources
 - [8. Publishing](#publishing) — 27 resources
 
 <a id="agents"></a>
@@ -4876,6 +4876,7 @@ Tags: `Procedural generation` · `Blender` · `Synthetic data` · `Scenes`. Sour
 | --- | --- | --- | --- |
 | [stylized-3d](https://github.com/ShawnLYZ/stylized-3d) · 2026 | An agent skill for applying coherent stylized rendering to Three.js and React Three Fiber scenes. | Tools & platforms | Assets / Scenes / Testing |
 | [Blender Game](https://github.com/cgrgurz/blender-game) · 2026 | A Blender asset-authoring skill with a static mesh, transform, weight and material checker. | Tools & platforms | Assets / Testing |
+| [Blender Low-Poly Assets](https://github.com/0x0bug/blender-lowpoly-assets) · 2026 | Static low-poly creation and export skill with geometry validation and fresh previews. | Tools & platforms | Assets / Testing |
 | [Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets) | Builds reusable stylized 3D assets with Godot geometry and validation workflows. | Tools & platforms | Assets / Scenes / Testing |
 
 <details>
@@ -4892,6 +4893,12 @@ Tags: `Three.js` · `React Three Fiber` · `Art direction` · `Stylization` · `
 The MIT tool documents a blockout, detail and texture workflow for game assets. Its checker reads evaluated visible or selected meshes and reports transform, topology, normals, pivot, material, UV and skin-weight findings. Pairwise mesh intersection checking is skipped above 300,000 triangles; it does not establish self-intersection freedom, deformation quality or exported-engine compatibility, and it reports rather than failing a process on every finding. Blender 5.3.1 is the author-tested version, not an independently verified run.
 
 Tags: `Blender` · `Mesh validation` · `Rigging` · `Asset pipeline` · `Agent skill`. Source reviewed: 2026-12-29. Further reading: [Reviewed source revision](https://github.com/cgrgurz/blender-game/tree/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01) · [License](https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/LICENSE) · [README](https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/README.md) · [Model checker source](https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/blender-game/scripts/check.py)
+
+**[Blender Low-Poly Assets](https://github.com/0x0bug/blender-lowpoly-assets)**
+
+MIT v0.1.0 code checks evaluated geometry, transforms, winding, manifoldness, degenerate elements and budgets. Export checks bind required preview hashes to the source, reimport the staged GLB, recheck unchanged source and previews, then replace the output atomically. Rigging, morphs and animation are outside scope. Author tests were reported on Windows Blender 5.2.2; no independent native test or smaller-model evaluation.
+
+Tags: `Blender` · `GLB` · `Low-poly` · `Asset QA`. Source reviewed: 2026-12-29. Further reading: [Pinned source revision](https://github.com/0x0bug/blender-lowpoly-assets/tree/87e42972e06003fdc9388e786387341407e7d005) · [MIT code license](https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/LICENSE) · [Validator](https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/scripts/validate_lowpoly.py) · [Export contract](https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/scripts/export_glb.py)
 
 **[Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets)**
 
@@ -4939,6 +4946,9 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [Live Link Face](https://dev.epicgames.com/documentation/en-us/metahuman/using-a-live-link-face-source) | Stream facial motion from a supported phone to a MetaHuman in Unreal Engine. | Tools & platforms | Assets / Scenes |
 | [Unreal Engine IK Retargeter](https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-rig-animation-retargeting-in-unreal-engine) | Transfer animation between skeletons with different proportions and preview foot contact before export. | Tools & platforms | Assets / Scenes |
 | [Blender Asset Forge](https://github.com/ahmetcakr/blender-asset-forge) · 2026 | Headless Blender asset recipes with previews, mesh inspection, and explicit size and topology budgets. | Tools & platforms | Assets / Testing |
+| [Blender Asset MCP](https://github.com/yi00it/blender-asset-mcp) · 2026 | Local Blender MCP bridge for asset operations, previews and inspection. | Tools & platforms | Assets / Testing |
+| [charpipe](https://github.com/bakboem/ai-3d-character-pipeline) · 2026 | Character pipeline orchestration with explicit reconstruction and rigging handoff checks. | Tools & platforms | Assets / Testing |
+| [NB3 Cloth Physics](https://github.com/bakboem/nb3-cloth-physics) · 2026 | Three.js cloth implementation and source-level tests for approximate garment behavior. | Tools & platforms | Assets / Scenes / Testing |
 | [Blender](https://github.com/blender/blender) | An open-source 3D creation suite for modeling, materials, rigging, animation, simulation, and rendering. | Tools & platforms | Assets / Scenes / Testing |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos's official Blender glTF 2.0 importer and exporter source, including validation and roundtrip tests. | Tools & platforms | Assets / Scenes / Testing / Shipping |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | Turns reference images into geometry and textures for 3D asset pipelines. | Tools & platforms | Assets |
@@ -5121,6 +5131,24 @@ Tags: `Animation retargeting` · `Inverse kinematics` · `Foot contact` · `Unre
 MIT v0.4.0 builds GLB files from Python recipes and measures dimensions, triangles, vertices, materials and rig-related counts. Pinned CLI code propagates Blender failures and can return a failed budget check; it also treats an empty check list as success, so a declared nonempty budget is essential. Renders and passes do not establish artistic fidelity, engine compatibility or deformation correctness. No native Blender process or reference asset was run.
 
 Tags: `Blender` · `Procedural assets` · `GLB` · `Mesh budget` · `Asset QA`. Source reviewed: 2026-12-29. Further reading: [Reviewed source release](https://github.com/ahmetcakr/blender-asset-forge/commit/e5f6969e5291ee00e314d4b70d37a98c12e194f0) · [MIT license](https://github.com/ahmetcakr/blender-asset-forge/blob/v0.4.0/LICENSE) · [Budget-check CLI source](https://github.com/ahmetcakr/blender-asset-forge/blob/v0.4.0/blender_asset_forge/cli.py)
+
+**[Blender Asset MCP](https://github.com/yi00it/blender-asset-mcp)**
+
+MIT v1.0.0 source includes a loopback bridge with optional token and a smoke script that creates and removes temporary fixtures, checks invalid actions and restores prior objects. Exact author CI passed six protocol/path/tool pytest jobs on Python 3.10 and 3.13 across three OSes; Blender live smoke was not part of that CI. Arbitrary Python is trusted local execution, not a sandbox. No native Blender or smoke was run.
+
+Tags: `Blender` · `MCP` · `Asset QA`. Source reviewed: 2026-12-29. Further reading: [Pinned source revision](https://github.com/yi00it/blender-asset-mcp/tree/0fb15af9243c529c8d67e3f88fee67772af78a8d) · [MIT code license](https://github.com/yi00it/blender-asset-mcp/blob/0fb15af9243c529c8d67e3f88fee67772af78a8d/LICENSE) · [Author CI](https://github.com/yi00it/blender-asset-mcp/actions/runs/35868947420) · [Smoke test source](https://github.com/yi00it/blender-asset-mcp/blob/0fb15af9243c529c8d67e3f88fee67772af78a8d/scripts/smoke_test.py)
+
+**[charpipe](https://github.com/bakboem/ai-3d-character-pipeline)**
+
+MIT v0.1.0 original code is separate from restricted showcase and sample assets. Hosted Tripo and Mixamo services have independent account, cost and usage terms. Static GLB checks inspect selected JSON fields, skeleton names and counts; they are not full skinning, deformation or decoder verification. Stage/name-based idempotency is not full input hashing or guaranteed avoidance of repeated charges. Author dry-run and unit CI only; no paid workflow or native program run.
+
+Tags: `Character` · `Rigging` · `GLB` · `Pipeline`. Source reviewed: 2026-12-29. Further reading: [Pinned source revision](https://github.com/bakboem/ai-3d-character-pipeline/tree/31d424bb0bc494753d91d849c9e3ebe79ef2d50b) · [MIT code license](https://github.com/bakboem/ai-3d-character-pipeline/blob/31d424bb0bc494753d91d849c9e3ebe79ef2d50b/LICENSE) · [Author dry-run and unit CI](https://github.com/bakboem/ai-3d-character-pipeline/actions/runs/51577440842)
+
+**[NB3 Cloth Physics](https://github.com/bakboem/nb3-cloth-physics)**
+
+MIT v1.0.0 original code and tests; public demonstration assets are separately all rights reserved, not covered by the code license. Nine author test sources were reviewed without confirmed CI. The grid and proxy-constraint approximation is not a general physically accurate garment simulator or full-character runtime oracle. No asset, native program or example was run or downloaded.
+
+Tags: `Three.js` · `Cloth` · `Simulation`. Source reviewed: 2026-12-29. Further reading: [Pinned source revision](https://github.com/bakboem/nb3-cloth-physics/tree/1f180d58fd48798047f96094b0d8f1277be93fb8) · [MIT code license](https://github.com/bakboem/nb3-cloth-physics/blob/1f180d58fd48798047f96094b0d8f1277be93fb8/LICENSE)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -7060,6 +7088,7 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [Godot Stagehand](https://github.com/mrf/godot-stagehand) · 2026 | Playwright-style Godot runtime automation with a command-line scenario runner and MCP bridge. | Tools & platforms | Testing / Runtime AI |
 | [godot-playtest](https://github.com/64ix/godot-playtest) · 2026 | Record verified Godot agent playtest sessions and freeze them into standalone headless regressions. | Tools & platforms | Coding / Testing / Runtime AI |
 | [Godot Game QA](https://github.com/zhang1226578959-prog/godot-game-qa) · 2026 | Static collision and reachability checks with bounded Godot input and evidence assertions. | Tools & platforms | Testing |
+| [Glitchless](https://github.com/glitchless-gg/glitchless) · 2026 | Game telemetry SDK and development-agent playtest observations. | Tools & platforms | Testing / Runtime AI / Shipping |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -7142,6 +7171,12 @@ Tags: `Godot` · `MCP` · `Frozen regression` · `Deterministic replay`. Source 
 MIT v0.1.0 author tests include a thin-wall shape sweep, reachable-cell checks, missing-evidence detection and input-release or timeout assertions. The static four-neighbor rectangle model does not cover Areas, jumps or real character-controller behavior; injected engine input is not OS-level input. Author CI reported successful Linux engine-backed fixture tests, not a comprehensive game oracle. No independent test or native program run.
 
 Tags: `Godot` · `Reachability` · `Collision checks` · `QA` · `Runtime evidence`. Source reviewed: 2026-12-29. Further reading: [Reviewed source revision](https://github.com/zhang1226578959-prog/godot-game-qa/tree/4a7d15b6940fd98442c9c67fe674c7aa68308b3b) · [MIT license](https://github.com/zhang1226578959-prog/godot-game-qa/blob/4a7d15b6940fd98442c9c67fe674c7aa68308b3b/LICENSE) · [Author CI run](https://github.com/zhang1226578959-prog/godot-game-qa/actions/runs/51400286388)
+
+**[Glitchless](https://github.com/glitchless-gg/glitchless)**
+
+MIT source includes SDKs and MCP integration; published dashboard samples are simulated. Anonymous mode still sends device class, session ID, events, errors and custom properties; install/full modes may add stable IDs, renderer and positions. Optional bug reports can contain private material; hosted services and forwarding have separate terms and consent requirements. No telemetry, service account or runtime was used.
+
+Tags: `MCP` · `Telemetry` · `Playtesting`. Source reviewed: 2026-12-29. Further reading: [Pinned source revision](https://github.com/glitchless-gg/glitchless/tree/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1) · [MIT code license](https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/LICENSE) · [Privacy source](https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/packages/sdk/PRIVACY.md)
 
 **[Tiled](https://www.mapeditor.org/)**
 
