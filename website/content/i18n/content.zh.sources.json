@@ -19453,5 +19453,30 @@
     "description": "0df75dc967aac16b6c0e7efac9cb18f218fc6c8e0755a0536cce3458bb1bdf71",
     "aiUse": "d1aa7eeab196b908d992c5c8af6a967b1c38dfb423326e6b710be5522c6abd7e",
     "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
+  },
+  "example:mine-inc": {
+    "description": "2ea7da15f37cb8762fcf89705ce52b26afaea645f874fb6e431222ec2fbcf2c8",
+    "aiUse": "6b31a00ab599e683124ef7d369bb18dfa3b2c1ae52cc449fe103f5d7122e06ee",
+    "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
+  },
+  "example:aqua-blue": {
+    "description": "565bc82e4bd380d2f3a9a62cab0cf2e6d582c02d95987bd23ee8952845e99c67",
+    "aiUse": "264710868b49918db5ac6a6b1a8a2d388bf754f17025895b9df99ab7b2d03317",
+    "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
+  },
+  "example:forbidden-city-night-of-the-undead": {
+    "description": "dae6d4c55bc2923452ef7db925657320645694cd2662fcdf0718cde494cb7557",
+    "aiUse": "82631c6a71799dbbe1d39f0ba0c1adccf704e71ff3cfcb036e4a753297d1c0a4",
+    "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
+  },
+  "example:bharat-utsav": {
+    "description": "014cb77365f835e2aa8bc057a1da88a4d31b94d406cc6494cbe18142fcb3120d",
+    "aiUse": "c22740176d53439486bd56f4fe4230a3c911c48af032e6c181a5412aa8c272ff",
+    "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
+  },
+  "example:lucha-camino-a-la-gloria": {
+    "description": "1568785b25516dbc08cf1c802213aded58fe3e6fecf13fd2c5002f7e62888b9d",
+    "aiUse": "130950bc594ec1a1648804bd16985c3390183ff74b65c87602610f4a6582ccbe",
+    "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
   }
 }

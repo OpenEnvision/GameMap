@@ -35540,4 +35540,232 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "mine-inc",
+    "title": "Mine Inc.",
+    "description": "An orbital mining prototype with mining, collection, manufacturing and modular attachments. This historical v0.5.0 creator game frame shows the pod in the attachment-placement mode.",
+    "engine": "Godot / GDScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned README Human, ChatGPT, and Codex collaboration section: product owner manually verified milestones, ChatGPT GPT-5.6 technical lead, Codex implemented approved gameplay code and ran automated validation; scope includes meaningful complete mining, collecting, manufacture and socket-attachment loop. Exact Codex model unspecified. No independent runtime.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the virtual game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/IanKensey/mine-inc-build-week/blob/7fc5bb231e7e623ffa57df477776a856aff6c54b/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Mine Inc.",
+      "url": "https://github.com/IanKensey/mine-inc-build-week",
+      "kind": "source",
+      "note": "First publication b18a56c8fc9405fc1099ce80fec52ed329b1b766 feat complete Milestone 5 module attachment loop. Exact pinned docs/codex-collaboration-log.md Human verification—Milestone 5 confirms Attach entered placement mode and displayed six sockets, author captured gameplay video and screenshots showing interaction. docs/MILESTONE_STATUS.md records manual QA passed all six, test-checklist specific ordinary selection/attachment. Exact capture inputs not separately recorded, no direct-state fixture evidence. Image is historical v0.5.0 earlier than source pin v0.6.0, explicitly distinguished. No independent run."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/IanKensey/mine-inc-build-week",
+      "scope": "unverified-project",
+      "note": "MIT root LICENSE copyright 2026 Ian Kensey; no additional asset/credits/notice paths in pinned tree. Original prototype geometry. No broader reuse grant implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/IanKensey/mine-inc-build-week/blob/7fc5bb231e7e623ffa57df477776a856aff6c54b/README.md",
+      "note": "Pinned README Human, ChatGPT, and Codex collaboration section: product owner manually verified milestones, ChatGPT GPT-5.6 technical lead, Codex implemented approved gameplay code and ran automated validation; scope includes meaningful complete mining, collecting, manufacture and socket-attachment loop. Exact Codex model unspecified. No independent runtime."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "mine-inc",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "a033bab6c1809b375cdee5b717a087c50072a0963123d624dd327d2e578d6608",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "aqua-blue",
+    "title": "Aqua Blue",
+    "description": "A virtual underwater exploration and species-photography game. The creator frame shows a stylized sea turtle inside the game camera viewfinder, with a species label and HUD.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author README states creator たぬ concept/direction, Claude Code (Claude Opus 5.5 MAX) development. AI-generated concept images were references, not used directly; game terrain, creatures, ruins, boat and procedural assets generated in code; original source commit records AI model. No audio/music retrieved.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the virtual game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/tanuu5/aqua-blue/blob/1f5a89074aed789781441526fb387bf7de5c9bf6/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Aqua Blue",
+      "url": "https://github.com/tanuu5/aqua-blue",
+      "kind": "source",
+      "note": "Image first and only history commit cdd4191f16ba715ddf733e68c0f3a522efcb6884 adds AQUA BLUE game plus README screenshots; pinned README captions active photo mode. The game source exposes DEV-only ?at spawn directly into play and ?cam free-camera; window.__dbg setCam/play/snap methods can draw renderer canvas JPEG, which excludes the DOM UI. Selected screenshot includes the UI viewfinder/radar, inconsistent with that canvas-only output, but DEV spawn and ordinary screenshot could still coexist. No author input details or specific direct-state capture association documented; do not claim absence of staging or independent execution."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/tanuu5/aqua-blue",
+      "scope": "unverified-project",
+      "note": "Full pinned tree: MIT LICENSE copyright たぬ 2026, README expressly scopes code/text MIT, Three.js MIT and external font families SIL OFL separately. Author describes code-generated visuals; no visual source model/image files in game except promotional screenshots and og image. No broader screenshot license or rights clearance inferred, preserve author credit and no general reuse implication. No other legal/asset credits files found."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/tanuu5/aqua-blue/blob/1f5a89074aed789781441526fb387bf7de5c9bf6/README.md",
+      "note": "Pinned author README states creator たぬ concept/direction, Claude Code (Claude Opus 5.5 MAX) development. AI-generated concept images were references, not used directly; game terrain, creatures, ruins, boat and procedural assets generated in code; original source commit records AI model. No audio/music retrieved."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "aqua-blue",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "a033bab6c1809b375cdee5b717a087c50072a0963123d624dd327d2e578d6608",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "forbidden-city-night-of-the-undead",
+    "title": "Forbidden City: Night of the Undead",
+    "description": "A fictional third-person adventure with authored chapter objectives and procedurally modeled palace architecture. The selected creator frame shows a character crossing a moonlit lantern-lit bridge with active objective HUD.",
+    "engine": "Three.js / JavaScript / Blender",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Exact README explicitly says GPT-6.3 Astra built self-contained game with Blender 5.2.1 bpy, Three.js technical pipeline including procedural architecture and rigged characters, eight chapters, 26 objectives, iterative v1.0→1.2 and automated QA; exact measured performance and 34 tests author-reported, not certified.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the virtual game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/keyelifeai/forbidden-city-3d/blob/1ca0f2432d7fcb746311eef16dc37d0a5f42cf59/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Forbidden City: Night of the Undead",
+      "url": "https://github.com/keyelifeai/forbidden-city-3d",
+      "kind": "source",
+      "note": "Original owner Keye (keyelifeai), not tadhglewis fork; README explicitly describes selected image as Inner Golden Water Bridge (Over-the-Shoulder). Image and source single-file release introduced in exact 1ca0f2432d7fcb746311eef16dc37d0a5f42cf59, feat release Forbidden City 3D v1.2.0 single-file offline HTML. Exact author capture inputs unknown; headless playthrough and unit/logic tests author reported, no separately published capture script; full 8.7MB bundled HTML not acquired or executed, fixture exclusion not independently proved. No specific direct-state evidence in available documentation. Author screenshot only."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/keyelifeai/forbidden-city-3d",
+      "scope": "unverified-project",
+      "note": "MIT root LICENSE copyright Keye 2026. Author reports original procedural Blender architecture, rigs, meshes, animations and no third-party models, textures or audio, Three.js MIT dependency separately. No separate license/credits restrictions in exact tree. No broader reuse grant implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/keyelifeai/forbidden-city-3d/blob/1ca0f2432d7fcb746311eef16dc37d0a5f42cf59/README.md",
+      "note": "Exact README explicitly says GPT-6.3 Astra built self-contained game with Blender 5.2.1 bpy, Three.js technical pipeline including procedural architecture and rigged characters, eight chapters, 26 objectives, iterative v1.0→1.2 and automated QA; exact measured performance and 34 tests author-reported, not certified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "forbidden-city-night-of-the-undead",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "a033bab6c1809b375cdee5b717a087c50072a0963123d624dd327d2e578d6608",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "bharat-utsav",
+    "title": "Bharat Utsav: The Festival Quest",
+    "description": "A stylized festival-themed game with six specific minigames. The portrait creator frame shows a Diwali courtyard tutorial with lights, hearts and a zero-of-six progress HUD.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Exact pinned README states Developed with AI assistance (Claude by Anthropic); specific model and contribution percentage not stated. Six game-specific modules, common Three.js kit and documented separate tests, not independently run.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the virtual game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Manogna090/Bharat-Utsav/blob/e76eaca0a6c8068b357e72ddad15d0670d98435d/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Bharat Utsav: The Festival Quest",
+      "url": "https://github.com/Manogna090/Bharat-Utsav",
+      "kind": "source",
+      "note": "README lists selected image under Screenshots Diwali. Pinned source js/main.js normal pointer/keyboard handlers; no query/debug/fixture capture flags found in text review. tests/play.js separate Node headless guide-driven simulation with flat 3D stand-in and no raster/capture, cannot generate this author 3D frame; exact capture input unknown, no direct-state association. No independent runtime."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Manogna090/Bharat-Utsav",
+      "scope": "unverified-project",
+      "note": "MIT root LICENSE 2026 project author. Pinned README credits Three.js MIT, Rozha One font SIL OFL. No separate asset rights or notice path in exact tree. Original procedural game visuals described by source. No wider reuse inferred, music not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Manogna090/Bharat-Utsav/blob/e76eaca0a6c8068b357e72ddad15d0670d98435d/README.md",
+      "note": "Exact pinned README states Developed with AI assistance (Claude by Anthropic); specific model and contribution percentage not stated. Six game-specific modules, common Three.js kit and documented separate tests, not independently run."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "bharat-utsav",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "a033bab6c1809b375cdee5b717a087c50072a0963123d624dd327d2e578d6608",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "lucha-camino-a-la-gloria",
+    "title": "LUCHA: Camino a la Gloria",
+    "description": "An original fictional Mexican pixel-art turn-based wrestling RPG with a twelve-bout career and five arenas. The creator screenshot shows two wrestlers, action controls and in-game status HUD.",
+    "engine": "Godot 4 / GDScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Claude Opus 5.5 coauthored complete career mode, creation, 12 bouts across five arenas, training/save, procedural pixel art, combat animation, balance simulator. Evidence: https://github.com/LuisticoCG/lucha-camino-a-la-gloria/commit/858a87816a5b2de703f6a8c41d027ce1244b9566 Claude Opus 5.5 coauthored character alignment and style changes; screenshot updated in same commit. Audio is also mentioned by author; not obtained, inspected or played. Evidence: https://github.com/LuisticoCG/lucha-camino-a-la-gloria/commit/bd5e00f9f44749068f8930a8fb7343424b664bbe",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the virtual game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/LuisticoCG/lucha-camino-a-la-gloria/blob/ab404b57278551c3e288f361dfbd91abc98b4fe8/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: LUCHA: Camino a la Gloria",
+      "url": "https://github.com/LuisticoCG/lucha-camino-a-la-gloria",
+      "kind": "source",
+      "note": "README calls this Combate. Exact screenshot history includes v1.0 and v1.1 implementation commits. Only pinned test-like script is headless balance simulation which prints stats, sets displayed player name 'Sim', and does not render screenshot or draw UI. Observed frame shows Último Rey, not Sim. Author capture inputs unknown; no independent run or categorical ordinary-input claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/LuisticoCG/lucha-camino-a-la-gloria",
+      "scope": "unverified-project",
+      "note": "No project license/rights/credits/notice file in complete pinned tree. README says all characters original fictional, inspired by archetypes; code-drawn art without external images. Unknown license, no general reuse grant. Linked author itch page inaccessible to text-only search tool; not run or assumed to grant rights."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/LuisticoCG/lucha-camino-a-la-gloria/blob/ab404b57278551c3e288f361dfbd91abc98b4fe8/README.md",
+      "note": "Claude Opus 5.5 coauthored complete career mode, creation, 12 bouts across five arenas, training/save, procedural pixel art, combat animation, balance simulator. Evidence: https://github.com/LuisticoCG/lucha-camino-a-la-gloria/commit/858a87816a5b2de703f6a8c41d027ce1244b9566 Claude Opus 5.5 coauthored character alignment and style changes; screenshot updated in same commit. Audio is also mentioned by author; not obtained, inspected or played. Evidence: https://github.com/LuisticoCG/lucha-camino-a-la-gloria/commit/bd5e00f9f44749068f8930a8fb7343424b664bbe"
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "lucha-camino-a-la-gloria",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "a033bab6c1809b375cdee5b717a087c50072a0963123d624dd327d2e578d6608",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

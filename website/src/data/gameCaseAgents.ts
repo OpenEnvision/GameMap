@@ -1378,4 +1378,10 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "caldrith": ["other"],
   "smashy-smashy": ["claude-code"],
   "croissant-bakery-mission": ["claude-code"],
+
+  "mine-inc": ["codex"],
+  "aqua-blue": ["claude-code"],
+  "forbidden-city-night-of-the-undead": ["other"],
+  "bharat-utsav": ["claude-model"],
+  "lucha-camino-a-la-gloria": ["claude-model"],
 };
