@@ -19428,5 +19428,30 @@
     "description": "358eb19f9cde214a38ad7b528d198a3399149a52b136adbc72f6e9a2e932f7ff",
     "aiUse": "73815d7ad5c79322100acc6cd7efbca5cec74bffebba2caa933365e4932f193b",
     "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
+  },
+  "example:plastic-dojo": {
+    "description": "69bbcfc8321cb0c61a4946f39d38d3658c9e94e13343df84d11c9713ea56fbd4",
+    "aiUse": "2bd0bad6079584607501412606250afc5a521bcd31096d8dd2104613fff6f58c",
+    "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
+  },
+  "example:wacky-karts": {
+    "description": "c89ba6ec59302526bd0abc5a95feb02419efaf7e864cf69c522601f581d1c8c4",
+    "aiUse": "557a8d95d41be36720e0624559168cca87f44d4d884952a1c352e285df477a56",
+    "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
+  },
+  "example:caldrith": {
+    "description": "d0307ec47d371f5561ad6a60d335d0063168ee6981c1b2d670184c3cc9ba8baf",
+    "aiUse": "dcf388a2b706e1d1cb6568c1c6871f2b325940693c8283947ff59c644dbce59d",
+    "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
+  },
+  "example:smashy-smashy": {
+    "description": "0efa724c70aebb7a9f2e9e91e26474cb91256db15190e58c451c1e9b05490646",
+    "aiUse": "92d168c8c75e06c30dfee7f96c31f700c11ad3c4b8b23b7f21c2684163c9a2ef",
+    "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
+  },
+  "example:croissant-bakery-mission": {
+    "description": "0df75dc967aac16b6c0e7efac9cb18f218fc6c8e0755a0536cce3458bb1bdf71",
+    "aiUse": "d1aa7eeab196b908d992c5c8af6a967b1c38dfb423326e6b710be5522c6abd7e",
+    "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
   }
 }

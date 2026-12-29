@@ -35310,4 +35310,234 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "plastic-dojo",
+    "title": "Plastic Dojo",
+    "description": "A local party brawler with articulated toy-like ragdolls in a stylized 3D arena. The selected creator screenshot shows four players in the forest Glade, with combo counters and an active 02:57 timer.",
+    "engine": "Godot 4.8 / GDScript / Jolt Physics",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Game-source commit 6dcdb185001716a08236bf50925be9c294f0cc44 credits Claude Sonnet 5.6 for Deathmatch respawn logic and its regression test. Author-directed original design/art; not all code claimed AI-generated.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the virtual game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/santiagovelasquezt2/plastic-dojo/blob/22a1f0839b1f1e14dcfa967ea2a83cd2986f3fff/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Plastic Dojo",
+      "url": "https://github.com/santiagovelasquezt2/plastic-dojo",
+      "kind": "source",
+      "note": "Image history only 69ad4d0b4eebafc1ac888dadfdc23ffcf5bdb546 (2026-12-27, docs: add verified in-game screenshots for public README) with four PNG files only. Pinned README identifies selected 4-player Deathmatch Glade, and documents ordinary match launch with 4 players and 3 bots on Glade and deterministic seed; exact author input unknown. Both tooling families predate screenshot: render_shot.gd loads a scene, optionally overrides camera and renders fixed frames without input; docs example generic isolated scene, no selected filename. record_gameplay_sbs.gd stages video shots with camera/spawn changes, including two-player Glade reels and four-player Whale Restaurant/Windmill or other modes; no selected filename or 4-player Glade Deathmatch case was found by textual review. Cannot establish exact capture method or prove absence of staging; no specific relation identified. No independent run, native package, recordings or music accessed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/santiagovelasquezt2/plastic-dojo",
+      "scope": "unverified-project",
+      "note": "Full pinned recursive tree rights/credits path sweep: sole LICENSE (MIT copyright Santiago Velasquez 2026); no alternate rights/notice files found. README MIT release. In-game credits script attributes project design/art to author, identifies Godot Engine/Jolt Physics and Blender tools and original soundtrack; no separate third-party visual assets named in credits. No independently validated asset-level clearance or broader art grant inferred. Do not fetch soundtrack or audio."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/santiagovelasquezt2/plastic-dojo/blob/22a1f0839b1f1e14dcfa967ea2a83cd2986f3fff/README.md",
+      "note": "Game-source commit 6dcdb185001716a08236bf50925be9c294f0cc44 credits Claude Sonnet 5.6 for Deathmatch respawn logic and its regression test. Author-directed original design/art; not all code claimed AI-generated."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "plastic-dojo",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "d4e5551027a702d1688b19cda8153a42c499b928bd65b0860d1ae0c1e3350067",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "wacky-karts",
+    "title": "Wacky Karts",
+    "description": "A 3D arcade kart racer with three tracks, eight characters and fixed-step simulation. The creator screenshot shows racers starting lap 1/3, position 7/8 and elapsed 00:00.66.",
+    "engine": "Three.js / TypeScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author README attributes nearly all code, tests and deployment to self-hosted GLM-5.3 with opencode, vLLM and OpenShift AI (eight H200s), with Claude aiding planning and fixes. Human planning, playtesting and review; author-reported only.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the virtual game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/frittenlab/wacky-karts/blob/8adf66235cf3d99bd61c3efdf9846bc9d204a5a1/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Wacky Karts",
+      "url": "https://github.com/frittenlab/wacky-karts",
+      "kind": "source",
+      "note": "Author README embeds actual single opening race frame, image-only commit 52c405a64880bcc348b061adf37f48216d5fa820 'docs: add screenshot'. README says human planned, play-tested and reviewed. Exact capture input unknown. Separate smoke test uses ordinary race start, reads state; debugFinishRace used in results/Grand Prix progression, not a screenshot function and no evidence this initial active image was injected. No independent normal run claim. Source original image preserved; never crop during normalization. Published container metadata is not an independently verified download or playable demo."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/frittenlab/wacky-karts",
+      "scope": "unverified-project",
+      "note": "MIT root LICENSE copyright 2026 Simon Pearce; explicit license says third-party public/media CC0 as ASSETS.md. Author credits Kenney CC0 models, ambientCG CC0 PBR textures, Poly Haven CC0 HDRIs, Three.js MIT dependency. Source generated procedural track, original racing game, no licensed names/characters. No soundtrack/audio fetched."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/frittenlab/wacky-karts/blob/8adf66235cf3d99bd61c3efdf9846bc9d204a5a1/README.md",
+      "note": "Author README attributes nearly all code, tests and deployment to self-hosted GLM-5.3 with opencode, vLLM and OpenShift AI (eight H200s), with Claude aiding planning and fixes. Human planning, playtesting and review; author-reported only."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "wacky-karts",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "d4e5551027a702d1688b19cda8153a42c499b928bd65b0860d1ae0c1e3350067",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "caldrith",
+    "title": "Caldrith: The Ages of Civilization",
+    "description": "A browser strategy game with a shared 2D/3D map and a world simulation. The author frame shows a tilted political map and active Iberia country overview, with a date, treasury, population and national objectives.",
+    "engine": "WebGL2 / Canvas 2D / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "README, HANDOFF and CREDITS jointly credit Lennart1156 and Freebuff as co-creators; Freebuff-generated narrative art is independently described. Exact model and coding contribution percentage unspecified.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the virtual game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Lennart1156/caldrith/blob/2d49efde090cf81bd14795824399897a6a6e883b/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Caldrith: The Ages of Civilization",
+      "url": "https://github.com/Lennart1156/caldrith",
+      "kind": "source",
+      "note": "README labels strategy-3d.jpg as Grand Strategy 3D world view. First introduced by e83f6fbe8146215a2a3aa26a20760457bcd2ab3f, Publish live tree camera and screenshots fix, with other screenshot files and regular camera code. HANDOFF records fresh JPEGs and new 2D/3D overview gallery plus actual author browser tests. Exact inputs and capture method unknown, separate auto-start browser URL parameters documented; neither image association with those tests nor direct-state fixture established. No independent execution. Author Pages links not independently loaded. Web Audio and multiplayer not accessed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Lennart1156/caldrith",
+      "scope": "unverified-project",
+      "note": "MIT LICENSE copyright 2026 Lennart1156. CREDITS.md grants MIT for code/design/maps/balance/interface/art/sound created specifically for project; original Freebuff-generated narrative artwork; Cormorant Garamond, Cinzel and Barlow Semi Condensed bundled font subsets SIL OFL1.1 (assets/fonts/OFL.txt). Earlier checklist mentions prior game-icons.net CC BY3 icons; current CREDITS says all current icons procedural, preserve historical caveat. No independently asserted general reuse of screenshot."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Lennart1156/caldrith/blob/2d49efde090cf81bd14795824399897a6a6e883b/README.md",
+      "note": "README, HANDOFF and CREDITS jointly credit Lennart1156 and Freebuff as co-creators; Freebuff-generated narrative art is independently described. Exact model and coding contribution percentage unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "caldrith",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "d4e5551027a702d1688b19cda8153a42c499b928bd65b0860d1ae0c1e3350067",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "smashy-smashy",
+    "title": "Smashy Smashy",
+    "description": "A native Commodore 64 single-screen platformer with procedurally generated rooms, treasures, enemies and breakable bricks. The active creator frame shows score 200, time 057 and a score popup.",
+    "engine": "Commodore 64 / Prog8",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The author states Claude wrote the Prog8 game under human design direction using separate planning and coding phases, emulator screenshots and human playtests. The publishing commit credits Claude Opus 5.5; exact model across all phases unspecified.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the virtual game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/revlayle/smashy-smashy/blob/2b190d97a6c77d3d3029492c551ebeee2321bc5c/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Smashy Smashy",
+      "url": "https://github.com/revlayle/smashy-smashy",
+      "kind": "source",
+      "note": "README explicitly gameplay popup. Documentation commit e0ff7edd3e0186e23c11b33c00f24a8056f76e3b coauthored Claude Opus 5.5. Author development story describes VICE headless screenshots and scripted joystick replay; src/input.p8 exact pinned code only substitutes joystick-held input bits with timed replay, default SCRIPTED=false. Exact frame acquisition inputs unknown; no proof of fixture injection in selected file; not independently run. Author links PRG release; not downloaded or executed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/revlayle/smashy-smashy",
+      "scope": "unverified-project",
+      "note": "MIT Copyright Rev. Layle 2026; .claude/skills prog8-coder/asm6502-coder GPL3 exception from Irmen de Jong, separate. Developer notes all pixel sprites/bricks/treasures AI-drawn text grids original placeholder artwork (actual game art, not replacement screenshot). No claim screen reuse beyond explicit code/document license. Do not fetch or run any audio/ROM."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/revlayle/smashy-smashy/blob/2b190d97a6c77d3d3029492c551ebeee2321bc5c/README.md",
+      "note": "The author states Claude wrote the Prog8 game under human design direction using separate planning and coding phases, emulator screenshots and human playtests. The publishing commit credits Claude Opus 5.5; exact model across all phases unspecified."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "smashy-smashy",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "d4e5551027a702d1688b19cda8153a42c499b928bd65b0860d1ae0c1e3350067",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "croissant-bakery-mission",
+    "title": "Croissant Bakery Mission",
+    "description": "A 90-second 3D bakery prototype with customer orders and timing minigames. The author frame shows a croissant avatar at the counter, a customer, score 200 and a live Perfect +200 popup.",
+    "engine": "Unity 6 / C# / URP / Blender",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned README credits Claude Code and Unity MCP for script implementation, editor automation, playtesting and builds. AI development log documents scripted virtual keyboard and mouse input, and publishing commit credits Claude Opus 5.5.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the virtual game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/leecw1022/CroissantBakery/blob/caab13b8fcbd52f9d4b97967c09c56235cfbfed2/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Croissant Bakery Mission",
+      "url": "https://github.com/leecw1022/CroissantBakery",
+      "kind": "source",
+      "note": "Exact author repository screenshot folder Docs/images/06_carry.png, original publish commit 57f8a656ecc1846856b0661296acede4f6e95c75. README identifies screenshot directory; Docs/AI_개발기록.md describes automated play-test using real injected virtual keyboard and mouse input through a full six-customer session, virtual input PreUpdate, collision waypoint refinement and screenshot checks. Exact input sequence/image association unknown; no evidence screenshot uses state setters. Do not imply independent runtime. Repository Release/ ZIP is not a GitHub /releases asset; not fetched or run."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/leecw1022/CroissantBakery",
+      "scope": "unverified-project",
+      "note": "No project LICENSE/RIGHTS/CREDITS/NOTICE in pinned tree. README identifies bread FBX/texture assets as author's previous Blender assessment, procedural scene generation/UI; unspecified reference video discussed in AI development log; no claims to reuse or derivative rights, no video collected. Author public screenshot attribution only; project license unknown. No personal names or private fields included."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/leecw1022/CroissantBakery/blob/caab13b8fcbd52f9d4b97967c09c56235cfbfed2/README.md",
+      "note": "Pinned README credits Claude Code and Unity MCP for script implementation, editor automation, playtesting and builds. AI development log documents scripted virtual keyboard and mouse input, and publishing commit credits Claude Opus 5.5."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "croissant-bakery-mission",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "d4e5551027a702d1688b19cda8153a42c499b928bd65b0860d1ae0c1e3350067",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]
