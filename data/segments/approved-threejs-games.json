@@ -12837,5 +12837,733 @@
       "source_reviewed": true,
       "upstream_tests_run": false
     }
+  },
+  {
+    "id": "pithu-arena",
+    "name": "Pithu Arena",
+    "repository_url": "https://github.com/dev-abdulw/pithu-arena",
+    "genres": [
+      "sports",
+      "physics",
+      "arcade"
+    ],
+    "dimension": "3d-world",
+    "stack": {
+      "renderer": "three.js",
+      "integration": "direct",
+      "three_version": "r160 (vendored module header)",
+      "render_evidence": {
+        "url": "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/src/render/SceneRenderer.js#L17",
+        "claim": "index.html maps three to its local vendored module and loads the real main entry. SceneRenderer directly constructs THREE.WebGLRenderer/PerspectiveCamera, while the project loop updates match/physics and renders the scene."
+      },
+      "manifests": [
+        {
+          "path": "package.json",
+          "url": "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/package.json",
+          "dependencies": {},
+          "dev_dependencies": {}
+        }
+      ],
+      "auxiliary_dependencies": [
+        "Locally vendored Three.js r160, own rigid-body/ball/character/AI systems, procedural arena/geometry, replay and WebAudio. No npm runtime dependencies are declared. NOTICE lists optional development-only Playwright/esbuild tools; package devDependencies is empty and none of those tools was installed/run."
+      ],
+      "framework_audit": "The actual HTML/module entry and rendering/game code were inspected. Three.js directly owns scene/camera rendering through project-authored game helpers. No R3F, A-Frame, Babylon.js, Unity or replacement game renderer was identified in the reviewed entry or declared manifests; optional wrappers, services and development tools are disclosed rather than treated as rendering engines."
+    },
+    "gameplay_evidence": {
+      "url": "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/src/core/MatchController.js#L352",
+      "claim": "Completing the seven-stone stack calls the victory path, disables defenders and starts the celebration/replay flow; fatal hits or running out of time enter defeat. Results finalize victory, remaining time and score statistics. The player breaks/rebuilds the stack while dodging AI throws."
+    },
+    "license": {
+      "spdx": "MIT",
+      "label": "MIT (code)",
+      "source_url": "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/LICENSE",
+      "additional_notices": [
+        "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/THIRD_PARTY_NOTICES.md",
+        "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/vendor/three.module.js"
+      ],
+      "notes": "Root code is MIT; THIRD_PARTY_NOTICES separately preserves the vendored Three.js MIT notice. The author describes all other runtime art/audio/animation as original procedural work and system fonts. That statement is attributed to the project, not an independent audit of originality."
+    },
+    "demo": {
+      "url": "https://dev-abdulw.github.io/pithu-arena/",
+      "status": "reader-error",
+      "checked_at": "2026-10-24",
+      "source_url": "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/README.md",
+      "notes": "README's browser-game link could not be retrieved by the text reader. The package homepage points to an author portfolio and is not substituted for the game URL; no browser, local server or score/replay action ran."
+    },
+    "maturity": {
+      "status": "game",
+      "basis_url": "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/README.md",
+      "notes": "A complete sports-game match state machine implements stack rebuilding, AI opposition, timed/health failure, victory replay and results. Author load-size, timing, device and test claims are not independently reproduced."
+    },
+    "verification": {
+      "date": "2026-10-24",
+      "source_commit": "2f21eb52c333f75c5e1943a911b553d65a729b87",
+      "source_reviewed": true,
+      "playtested": false,
+      "upstream_tests_run": false,
+      "evidence_path": "evidence/batch-022.md#pithu-arena",
+      "reviewed_files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/LICENSE"
+        },
+        {
+          "path": "package.json",
+          "url": "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/package.json"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "url": "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/THIRD_PARTY_NOTICES.md"
+        },
+        {
+          "path": "index.html",
+          "url": "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/index.html"
+        },
+        {
+          "path": "src/main.js",
+          "url": "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/src/main.js"
+        },
+        {
+          "path": "src/render/SceneRenderer.js",
+          "url": "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/src/render/SceneRenderer.js"
+        },
+        {
+          "path": "src/core/MatchController.js",
+          "url": "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/src/core/MatchController.js"
+        },
+        {
+          "path": "src/gameplay/ScoreService.js",
+          "url": "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/src/gameplay/ScoreService.js"
+        },
+        {
+          "path": "vendor/three.module.js",
+          "url": "https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/vendor/three.module.js"
+        },
+        {
+          "path": "docs/screenshots/03-stack-breaking.png",
+          "url": "https://raw.githubusercontent.com/dev-abdulw/pithu-arena/2f21eb52c333f75c5e1943a911b553d65a729b87/docs/screenshots/03-stack-breaking.png"
+        }
+      ],
+      "already_mentioned_in_legacy_readme": false
+    },
+    "limitations": [
+      "No upstream install, build, unit/integration test, minifier or playtest occurred. Physics, bot behavior, controls and game balance remain source reviewed only.",
+      "The Three.js header/revision/export fragments were checked, not the entire 1.27 MB vendor library. Author originality and performance claims are recorded without blanket asset or benchmark verification.",
+      "Supplemental creator-published gameplay screenshot reviewed visually by two reviewers on 2026-12-29: https://github.com/dev-abdulw/pithu-arena/blob/2f21eb52c333f75c5e1943a911b553d65a729b87/README.md; original image: https://raw.githubusercontent.com/dev-abdulw/pithu-arena/2f21eb52c333f75c5e1943a911b553d65a729b87/docs/screenshots/03-stack-breaking.png. Original frame SHA-256 6aaf64d3f9f9b06e5ccd1d8c2097d40100344296c73e04badc425371f7090032. Active 3D court with a blocky player, three abstract opposing characters, toppled stone stack, SMASH! effect and REBUILD THE STACK objective, time 2:58, score 454, 0/7 and three hearts. Not title screen. First image publication 157e5ad449194fb8b11d860d26225e4b89f77b10 complete game commit. Pinned tests/integration.mjs drives live UI and contains direct state for test setup, but no screenshot call or selected image name identified. Exact author input unknown; no categorical ordinary-human input or independent run claim. No independent game execution, no independently verified playable link, and no broader screenshot reuse permission inferred.",
+      "Substantive AI-assisted development has not been established by the reviewed evidence; this is a Three.js source-reviewed game, not an asserted AI-authored case."
+    ]
+  },
+  {
+    "id": "wildsong",
+    "name": "WILDSONG",
+    "repository_url": "https://github.com/ShokouP/wildsong",
+    "genres": [
+      "action adventure",
+      "exploration",
+      "combat"
+    ],
+    "dimension": "3d-world",
+    "stack": {
+      "renderer": "three.js",
+      "integration": "direct",
+      "three_version": "^0.186.1",
+      "render_evidence": {
+        "url": "https://github.com/ShokouP/wildsong/blob/6d22bf9257b103b652c24d05cce794d7052bcb75/src/game.js#L92",
+        "claim": "The modular index/main entry creates Game, which directly constructs THREE.WebGLRenderer/PerspectiveCamera and the procedural world/player systems. The repository also supplies a separate bundled WILDSONG.html; its complete bundle parity/offline behavior was not tested."
+      },
+      "manifests": [
+        {
+          "path": "package.json",
+          "url": "https://github.com/ShokouP/wildsong/blob/6d22bf9257b103b652c24d05cce794d7052bcb75/package.json",
+          "dependencies": {
+            "three": "^0.186.1"
+          },
+          "dev_dependencies": {
+            "vite": "^8.3.4",
+            "vite-plugin-singlefile": "^2.3.3"
+          }
+        }
+      ],
+      "auxiliary_dependencies": [
+        "Three.js with project-authored terrain, entities, camera, world effects, UI and audio modules; Vite and vite-plugin-singlefile build tools. Exact npm runtime/development versions are preserved."
+      ],
+      "framework_audit": "Actual entry and live render/game code were inspected. Rendering invokes Three.js directly through project-authored helpers; no R3F, A-Frame, Babylon.js, Unity or replacement renderer was identified in the reviewed entry or declared manifests. Physics, DOM UI, build and optional service helpers are disclosed; no complete transitive audit is claimed."
+    },
+    "gameplay_evidence": {
+      "url": "https://github.com/ShokouP/wildsong/blob/6d22bf9257b103b652c24d05cce794d7052bcb75/src/game.js#L1399",
+      "claim": "Shrine activation records progress toward four shrines. The boss-defeated callback marks the quest done, saves progress and starts the ending timer; the live update path presents the ending. Player, enemy and traversal systems are connected through the active game."
+    },
+    "license": {
+      "spdx": "MIT",
+      "label": "MIT (code)",
+      "source_url": "https://github.com/ShokouP/wildsong/blob/6d22bf9257b103b652c24d05cce794d7052bcb75/LICENSE",
+      "additional_notices": [
+        "https://github.com/ShokouP/wildsong/blob/6d22bf9257b103b652c24d05cce794d7052bcb75/NOTICE.md"
+      ],
+      "notes": "Root source LICENSE is MIT. NOTICE states that terrain/models/textures/art/music/effects are original procedural work and no proprietary commercial-game assets are used. That project statement is attributed; this is not an independent exhaustive originality audit."
+    },
+    "demo": {
+      "url": "https://shokoup.github.io/wildsong/",
+      "status": "reader-error",
+      "checked_at": "2026-10-24",
+      "source_url": "https://github.com/ShokouP/wildsong/blob/6d22bf9257b103b652c24d05cce794d7052bcb75/README.md",
+      "notes": "README links this hosted game. The text reader could not retrieve it; no game, audio, save state, build or bundled standalone HTML was executed."
+    },
+    "maturity": {
+      "status": "game",
+      "basis_url": "https://github.com/ShokouP/wildsong/blob/6d22bf9257b103b652c24d05cce794d7052bcb75/README.md",
+      "notes": "Source implements shrine/quest progression, combat callbacks and a final ending. Modular-source review does not reproduce the author's whole-adventure, rendering or single-file portability claims."
+    },
+    "verification": {
+      "date": "2026-10-24",
+      "source_commit": "6d22bf9257b103b652c24d05cce794d7052bcb75",
+      "source_reviewed": true,
+      "playtested": false,
+      "upstream_tests_run": false,
+      "evidence_path": "evidence/batch-024.md#wildsong",
+      "reviewed_files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ShokouP/wildsong/blob/6d22bf9257b103b652c24d05cce794d7052bcb75/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/ShokouP/wildsong/blob/6d22bf9257b103b652c24d05cce794d7052bcb75/LICENSE"
+        },
+        {
+          "path": "package.json",
+          "url": "https://github.com/ShokouP/wildsong/blob/6d22bf9257b103b652c24d05cce794d7052bcb75/package.json"
+        },
+        {
+          "path": "NOTICE.md",
+          "url": "https://github.com/ShokouP/wildsong/blob/6d22bf9257b103b652c24d05cce794d7052bcb75/NOTICE.md"
+        },
+        {
+          "path": "index.html",
+          "url": "https://github.com/ShokouP/wildsong/blob/6d22bf9257b103b652c24d05cce794d7052bcb75/index.html"
+        },
+        {
+          "path": "src/main.js",
+          "url": "https://github.com/ShokouP/wildsong/blob/6d22bf9257b103b652c24d05cce794d7052bcb75/src/main.js"
+        },
+        {
+          "path": "src/game.js",
+          "url": "https://github.com/ShokouP/wildsong/blob/6d22bf9257b103b652c24d05cce794d7052bcb75/src/game.js"
+        },
+        {
+          "path": "docs/screenshots/gameplay.png",
+          "url": "https://raw.githubusercontent.com/ShokouP/wildsong/6d22bf9257b103b652c24d05cce794d7052bcb75/docs/screenshots/gameplay.png"
+        }
+      ],
+      "already_mentioned_in_legacy_readme": false
+    },
+    "limitations": [
+      "No upstream install, build, tests, playtest or full standalone-bundle audit occurred. Traversal, combat fairness, save behavior, visual quality and browser/offline support remain unverified.",
+      "Supplemental creator-published gameplay screenshot reviewed visually by two reviewers on 2026-12-29: https://github.com/ShokouP/wildsong/blob/6d22bf9257b103b652c24d05cce794d7052bcb75/README.md; original image: https://raw.githubusercontent.com/ShokouP/wildsong/6d22bf9257b103b652c24d05cce794d7052bcb75/docs/screenshots/gameplay.png. Original frame SHA-256 b4128d4f7711ca3aa02f222312a28264dad3113c12f8d92e6e7351d2580547a4. Actual third-person grassy valley with mountains, small character, path, four hearts, task tracker, 0/4, equipment HUD and in-game pointer-look resume prompt. Slightly dark overlay, not title or cover. First image publication b39bc0ce8299f983eac2b83a9ce5e52595301b5d launch game commit. Exact tree only release/serve tools and no separate capture script found. Exact capture input unknown; no independent run. No independent game execution, no independently verified playable link, and no broader screenshot reuse permission inferred.",
+      "Substantive AI-assisted development has not been established by the reviewed evidence; this is a Three.js source-reviewed game, not an asserted AI-authored case."
+    ]
+  },
+  {
+    "id": "voltopia",
+    "name": "Voltopia",
+    "repository_url": "https://github.com/thorsten/Voltopia",
+    "genres": [
+      "city building",
+      "energy management",
+      "scenario strategy"
+    ],
+    "dimension": "3d-world",
+    "stack": {
+      "renderer": "three.js",
+      "integration": "direct",
+      "three_version": "^0.186.1",
+      "render_evidence": {
+        "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/render/renderer.ts#L298-L310",
+        "claim": "GameRenderer directly constructs Three WebGLRenderer and its authored Three postprocessing chain. React GameView mounts that imperative renderer outside React's render cycle; worker diffs update the scene and its own requestAnimationFrame loop renders it without R3F."
+      },
+      "manifests": [
+        {
+          "path": "package.json",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/package.json",
+          "dependencies": {
+            "@tauri-apps/api": "^2.12.2",
+            "@tauri-apps/plugin-dialog": "^2.8.1",
+            "@tauri-apps/plugin-fs": "^2.6.0",
+            "@tauri-apps/plugin-opener": "^2.7.0",
+            "react": "^19.2.0",
+            "react-dom": "^19.2.0",
+            "three": "^0.186.1"
+          },
+          "dev_dependencies": {
+            "@playwright/test": "^1.63.0",
+            "@tauri-apps/cli": "^2.12.1",
+            "@types/node": "^26.6.3",
+            "@types/react": "^19.2.0",
+            "@types/react-dom": "^19.2.0",
+            "@types/three": "^0.186.0",
+            "@vitejs/plugin-react": "^6.1.1",
+            "@vitest/coverage-v8": "^3.2.0",
+            "oxfmt": "^0.70.0",
+            "oxlint": "^1.85.0",
+            "simple-git-hooks": "^2.14.0",
+            "typescript": "~7.0.2",
+            "vite": "^8.3.1",
+            "vite-plugin-pwa": "^1.3.0",
+            "vitest": "^3.2.0"
+          }
+        }
+      ],
+      "auxiliary_dependencies": [
+        "TypeScript/Vite, Three ^0.186.1, React 19/ReactDOM menus/HUD and authored imperative renderer; exact root manifest dependency/devDependency maps are captured.",
+        "Custom Web Worker simulation, grid/economy/renewable-energy/scenario systems, Three EffectComposer/GTAO/OutputPass, geometry helpers and Web Audio UI synthesis.",
+        "IndexedDB saves, localStorage result/intro preferences and PWA support. Optional Tauri 2 native wrapper has npm API/dialog/fs/opener and Cargo tauri/serde helpers; no native app, file dialog, WebMCP tool or PWA action was activated."
+      ],
+      "framework_audit": "The actual entry, directly constructed Three renderer, scoped active input/state/render and objective/result path, and declared helper roles were inspected. No R3F, A-Frame, Babylon.js, Unity or replacement renderer was identified in that scope. UI/physics/input/build/service helpers are disclosed; this is source review, not exhaustive transitive/runtime certification."
+    },
+    "gameplay_evidence": {
+      "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/sim/scenarios/step.ts#L71-L78",
+      "claim": "Normal simulation ticks advance energy/economy/goals and scenarioStep. At each day boundary a met fail condition ends the scenario; at its deadline all win conditions determine won versus failed. Worker stats feed the actual EndScreen with result conditions, continue-city, retry and scenario-selection controls; free-play all-goals feedback is separate."
+    },
+    "license": {
+      "spdx": "MIT",
+      "label": "MIT (project code; external dependency/design scope qualified)",
+      "source_url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/LICENSE",
+      "additional_notices": [
+        "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/README.md",
+        "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/render/buildings/primitives.ts",
+        "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/render/vehicles/models.ts",
+        "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/ui/sound.ts",
+        "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src-tauri/Cargo.toml"
+      ],
+      "notes": "Root LICENSE grants Thorsten Rinne's project code under MIT. Inspected building/vehicle helpers create geometry and the UI sound manager synthesizes feedback; they do not independently establish that every design/icon/font/dependency or optional native component is cleared by the root grant. Three/React/Tauri/Rust and other dependencies retain their own notices. No third-party source, city save or art/audio payload is copied."
+    },
+    "demo": {
+      "url": "https://thorsten.github.io/Voltopia/",
+      "status": "reader-error",
+      "checked_at": "2026-10-27",
+      "source_url": "https://api.github.com/repos/thorsten/Voltopia",
+      "notes": "The dated author repository homepage metadata identifies this demo; README describes local/native operation without that literal URL. The text reader could not access the homepage. This leaves deployed-build and runtime/offline/device success unverified, without an outage claim or a guessed URL."
+    },
+    "maturity": {
+      "status": "game",
+      "basis_url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/README.md",
+      "notes": "An implemented city/renewables management game at package 0.1.0 with normal construction/simulation, goals, scenario deadlines/results and continue/retry UI. Every subsystem, scenario balance, saved-city migration, optional platform and author test/quality claim remains untested."
+    },
+    "verification": {
+      "date": "2026-10-27",
+      "source_commit": "47fbaa374c3f997cbd0edffd1a5381936c6c7468",
+      "source_reviewed": true,
+      "playtested": false,
+      "upstream_tests_run": false,
+      "evidence_path": "evidence/batch-054.md#voltopia",
+      "reviewed_files": [
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/README.md"
+        },
+        {
+          "path": "index.html",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/index.html"
+        },
+        {
+          "path": "package.json",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/package.json"
+        },
+        {
+          "path": "src-tauri/Cargo.toml",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src-tauri/Cargo.toml"
+        },
+        {
+          "path": "src/main.tsx",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/main.tsx"
+        },
+        {
+          "path": "src/render/buildings/primitives.ts",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/render/buildings/primitives.ts"
+        },
+        {
+          "path": "src/render/postprocessing.ts",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/render/postprocessing.ts"
+        },
+        {
+          "path": "src/render/renderer.ts",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/render/renderer.ts"
+        },
+        {
+          "path": "src/render/scene.ts",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/render/scene.ts"
+        },
+        {
+          "path": "src/render/vehicles/models.ts",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/render/vehicles/models.ts"
+        },
+        {
+          "path": "src/sim/engine.ts",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/sim/engine.ts"
+        },
+        {
+          "path": "src/sim/goals.ts",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/sim/goals.ts"
+        },
+        {
+          "path": "src/sim/scenarios/conditions.ts",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/sim/scenarios/conditions.ts"
+        },
+        {
+          "path": "src/sim/scenarios/defs/dunkelflaute.ts",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/sim/scenarios/defs/dunkelflaute.ts"
+        },
+        {
+          "path": "src/sim/scenarios/stats.ts",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/sim/scenarios/stats.ts"
+        },
+        {
+          "path": "src/sim/scenarios/step.ts",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/sim/scenarios/step.ts"
+        },
+        {
+          "path": "src/sim/scenarios/types.ts",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/sim/scenarios/types.ts"
+        },
+        {
+          "path": "src/sim/tick.ts",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/sim/tick.ts"
+        },
+        {
+          "path": "src/sim/worker.ts",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/sim/worker.ts"
+        },
+        {
+          "path": "src/ui/App.tsx",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/ui/App.tsx"
+        },
+        {
+          "path": "src/ui/EndScreen.tsx",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/ui/EndScreen.tsx"
+        },
+        {
+          "path": "src/ui/GameView.tsx",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/ui/GameView.tsx"
+        },
+        {
+          "path": "src/ui/ScenarioPanel.tsx",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/ui/ScenarioPanel.tsx"
+        },
+        {
+          "path": "src/ui/app.css",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/ui/app.css"
+        },
+        {
+          "path": "src/ui/sound.ts",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/ui/sound.ts"
+        },
+        {
+          "path": "src/ui/useSimBridge.ts",
+          "url": "https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/src/ui/useSimBridge.ts"
+        },
+        {
+          "path": "docs/screenshots/Voltopia.png",
+          "url": "https://raw.githubusercontent.com/thorsten/Voltopia/47fbaa374c3f997cbd0edffd1a5381936c6c7468/docs/screenshots/Voltopia.png"
+        }
+      ],
+      "already_mentioned_in_legacy_readme": false
+    },
+    "limitations": [
+      "The volumetric isometric city uses grid/tile planning and a simulated load curve; 3d-world labels rendered space rather than free movement or a real engineering model.",
+      "Scenario failure takes precedence at a daily check; winning is evaluated at the configured deadline, rather than an asserted immediate success for any partial metric.",
+      "React owns UI/renderer lifecycle while the game directly owns Three; optional Tauri/PWA/WebMCP interfaces are disclosed rather than treated as tested capabilities.",
+      "Source simulation/energy/economy behavior is game logic, without certification of real-world electrical, climate, urban or financial accuracy.",
+      "No IndexedDB save, shared-city import/export, native file action, machine-facing command, upstream suite or performance/device test was run.",
+      "No upstream install, build, automated suite or playtest occurred. Source inspection does not certify current compatibility, complete rules/reachability, deployed-build equivalence or all-media/dependency rights.",
+      "Supplemental creator-published gameplay screenshot visually reviewed by two reviewers on 2026-12-29: https://github.com/thorsten/Voltopia/blob/47fbaa374c3f997cbd0edffd1a5381936c6c7468/README.md; original image: https://raw.githubusercontent.com/thorsten/Voltopia/47fbaa374c3f997cbd0edffd1a5381936c6c7468/docs/screenshots/Voltopia.png. Original frame SHA-256 b7f247a57bbad8c3af09b8bb3a8a23e2d5e9ede115d0022679b4193f1df7631e. Actual isometric low-poly city board, dense blocks with rooftop solar panels, roads/cars, trees, water, wind turbines, and a cyan selection/range arc plus highlighted tile; no text HUD. Creator identifies grown city in operation at dusk. Root accepted visual selection feedback and mature source evidence. Image first publication 2c4f584adf4022aaa900b3444aab94d428d1ee64 README screenshot replacement explicitly capture of grown city at dusk. Pinned WebMCP smoke performs normal exposed game operations and contains no image capture; saveFixture tests exist, no definite screenshot association. Input/save-state origin unknown; no categorical ordinary human input or independent play claim. No independent game execution, no independently verified playable link, and no broader screenshot reuse permission inferred.",
+      "AI development evidence: core simulation commit https://github.com/thorsten/Voltopia/commit/0c0f921980c3439fbf2d650cf5c22b04477b2995 credits Claude Opus 5.5; source pin documentation commit credits Claude Fable 5.1. Extent is not quantified. This remains a source-reviewed Three.js topic record."
+    ]
+  },
+  {
+    "id": "kingdom-of-hex",
+    "name": "Kingdom of Hex",
+    "repository_url": "https://github.com/iedayan/Kingdom-of-Hex",
+    "genres": [
+      "turn-based strategy",
+      "kingdom building",
+      "tactical survival"
+    ],
+    "dimension": "3d-board",
+    "stack": {
+      "renderer": "three.js",
+      "integration": "direct",
+      "three_version": "^0.183.2 (package.json; direct three/webgpu renderer)",
+      "render_evidence": {
+        "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/src/App.js#L141-L161",
+        "claim": "The actual main.js creates the authored App, which directly imports three/webgpu and initializes WebGPURenderer for the volumetric hex board. Its own rAF updates city/game and Three post-processing. Both entry and App explicitly gate on WebGPU availability; a WebGL fallback is not claimed."
+      },
+      "manifests": [
+        {
+          "path": "package.json",
+          "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/package.json",
+          "dependencies": {
+            "gsap": "^3.14.2",
+            "howler": "^2.2.4",
+            "lucide": "^1.6.0",
+            "three": "^0.183.2",
+            "zod": "^4.3.6"
+          },
+          "dev_dependencies": {
+            "@playwright/test": "^1.50.0",
+            "@types/node": "^25.5.0",
+            "@types/three": "^0.183.1",
+            "@vitejs/plugin-basic-ssl": "^2.1.4",
+            "typescript": "^6.0.2",
+            "vite": "^6.0.0",
+            "vitest": "^4.1.1"
+          }
+        }
+      ],
+      "auxiliary_dependencies": [
+        "Vanilla JavaScript with authored hex/WFC, game, enemy, UI and event helpers. GSAP animates, Howler handles audio, Lucide supplies DOM icons and Zod validates data; the exact manifest including Vite/TypeScript/Vitest/Playwright is recorded.",
+        "Three WebGPU/TSL post-processing, OrbitControls and CSS2DRenderer remain Three rendering helpers. Reviewed analytics persists local events; session/meta progression uses local saves. No external rendering engine was identified in the scoped entry."
+      ],
+      "framework_audit": "The actual entry, directly constructed Three renderer, scoped active input/state/render and objective/result path, and declared helper roles were inspected. No R3F, A-Frame, Babylon.js, Unity or replacement renderer was identified in that scope. UI/physics/input/build/service helpers are disclosed; this is source review, not exhaustive transitive/runtime certification."
+    },
+    "gameplay_evidence": {
+      "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/src/game/GameSession.js#L860-L892",
+      "claim": "Normal end-turn victory conditions, turn limit and capital-overrun paths call win/lose, set the phase and emit gameEnd. The app's event hook displays the end screen; its Play Again button reloads. Resources, research, building placement, combat and enemy waves form the actual turn-based loop."
+    },
+    "license": {
+      "spdx": "MIT",
+      "label": "MIT (original code; explicit separate asset policy)",
+      "source_url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/LICENSE",
+      "additional_notices": [
+        "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/ASSET_POLICY.md",
+        "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/README.md"
+      ],
+      "notes": "Root LICENSE and ASSET_POLICY.md grant MIT to original code and separate media rights. The policy explicitly says bundled art/models/HDR/audio/promo material must not be assumed MIT, credits KayKit Medieval Hexagon Pack and leaves some asset-specific provenance undocumented. README also credits the hex-map/WFC inspirations. No game assets or media were copied or independently cleared as all-MIT."
+    },
+    "demo": {
+      "url": "https://iedayan.itch.io/kingdom-of-hex",
+      "status": "page-read",
+      "checked_at": "2026-10-27",
+      "source_url": "https://api.github.com/repos/iedayan/Kingdom-of-Hex",
+      "notes": "The author URL was discovered in GitHub repository metadata on this date; the text reader returned an itch.io listing cached about three weeks earlier. Its Run game/HTML5/Released labels are listing evidence, not an executed build, current WebGPU compatibility or deployed-source match. No embedded game, download or support payment was activated."
+    },
+    "maturity": {
+      "status": "prototype",
+      "basis_url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/README.md",
+      "notes": "The repository describes an active seeded strategy game and its metadata-linked itch listing labels it Released, while package version remains 0.0.0. Source includes ordinary win/loss and replay; no test-count, balance, performance or release/deployment equivalence claim was reproduced."
+    },
+    "verification": {
+      "date": "2026-10-27",
+      "source_commit": "1120e2476b7916bba169527d092e464d5f7b7680",
+      "source_reviewed": true,
+      "playtested": false,
+      "upstream_tests_run": false,
+      "evidence_path": "evidence/batch-058.md#kingdom-of-hex",
+      "reviewed_files": [
+        {
+          "path": "ASSET_POLICY.md",
+          "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/ASSET_POLICY.md"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/README.md"
+        },
+        {
+          "path": "index.html",
+          "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/index.html"
+        },
+        {
+          "path": "package.json",
+          "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/package.json"
+        },
+        {
+          "path": "src/App.js",
+          "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/src/App.js"
+        },
+        {
+          "path": "src/PostFX.js",
+          "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/src/PostFX.js"
+        },
+        {
+          "path": "src/app/AppLaunchFeatures.js",
+          "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/src/app/AppLaunchFeatures.js"
+        },
+        {
+          "path": "src/app/AppPalaceUI.js",
+          "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/src/app/AppPalaceUI.js"
+        },
+        {
+          "path": "src/core/analytics/Analytics.js",
+          "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/src/core/analytics/Analytics.js"
+        },
+        {
+          "path": "src/game/GameSession.js",
+          "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/src/game/GameSession.js"
+        },
+        {
+          "path": "src/game/goals.ts",
+          "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/src/game/goals.ts"
+        },
+        {
+          "path": "src/main.js",
+          "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/src/main.js"
+        },
+        {
+          "path": "src/ui/screens/EndGameScreen.js",
+          "url": "https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/src/ui/screens/EndGameScreen.js"
+        },
+        {
+          "path": "public/itch/gallery-03.jpg",
+          "url": "https://raw.githubusercontent.com/iedayan/Kingdom-of-Hex/1120e2476b7916bba169527d092e464d5f7b7680/public/itch/gallery-03.jpg"
+        }
+      ],
+      "already_mentioned_in_legacy_readme": false
+    },
+    "limitations": [
+      "A volumetric hex-board strategy game with discrete turns/grid movement; dimension describes rendering rather than unrestricted spatial movement.",
+      "The actual entry requires WebGPU. Browser/device availability, full victory reachability, save/meta progression and legacy/current dependency behavior were not tested.",
+      "ASSET_POLICY.md explicitly leaves non-code rights separate; this is original-code verification and does not establish unrestricted bundled-asset reuse.",
+      "No upstream install, build, automated suite or playtest occurred. Source inspection does not certify current compatibility, complete rules/reachability, deployed-build equivalence or all-media/dependency rights.",
+      "Supplemental creator-published gameplay screenshot visually reviewed by two reviewers on 2026-12-29: https://github.com/iedayan/Kingdom-of-Hex/blob/1120e2476b7916bba169527d092e464d5f7b7680/public/itch/gallery-03.jpg; original image: https://raw.githubusercontent.com/iedayan/Kingdom-of-Hex/1120e2476b7916bba169527d092e464d5f7b7680/public/itch/gallery-03.jpg. Original frame SHA-256 d199fa22497296f1a59150246f54f56876e8f9500f2233f5ac2fc7f817a177c3. Active initial 3D hex island board, ocean, towns, woods, Eternal Palace crown objective, resource HUD, build/tech/end-turn controls and minimap; Turn 1/50 seed67450 and WFC SUCCESS debug text. Not AI cover. No turn advancement/completion or human-specified seed claim. Image first and only publication 503dc7f9270d405ddc97b8751085f3bd060e56e0 Publish Kingdom of Hex project. Exact repo scripts/build-itch-media.py creates galleries by scaling/encoding input screenshots; cover separately cropped, excluded. Exact tests/e2e/game.spec.js normal launch, begin, pause/resume tests (no image capture or direct state code found in that script); no association to selected gallery. Exact capture and seed selection unknown. Original file is author-published JPEG output, not independently captured. No independent game execution or verified playable link.",
+      "Author screenshot URL evidence only: project ASSET_POLICY explicitly separates original code MIT from art, models, promo assets and other media, including public/itch; no static redistribution or broader screenshot reuse grant is inferred. The original image remains creator-hosted. Author itch.io listing https://iedayan.itch.io/kingdom-of-hex explicitly discloses AI-assisted code, model and extent unspecified."
+    ]
+  },
+  {
+    "id": "tennis-training",
+    "name": "Tennis Training",
+    "repository_url": "https://github.com/doncebay/tennis-training",
+    "genres": [
+      "tennis",
+      "sports",
+      "motion controls"
+    ],
+    "dimension": "3d-world",
+    "stack": {
+      "renderer": "three.js",
+      "integration": "direct",
+      "three_version": "^0.186.1",
+      "render_evidence": {
+        "url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/public/js/world.js#L373",
+        "claim": "The actual public/index.html imports main.js and maps three to the served/copied npm module. createWorld directly creates THREE.WebGLRenderer/PerspectiveCamera and the 3D court; main's requestAnimationFrame calls match.update and world.render."
+      },
+      "manifests": [
+        {
+          "path": "package.json",
+          "url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/package.json",
+          "dependencies": {
+            "peerjs": "^1.5.5",
+            "selfsigned": "^5.5.0",
+            "three": "^0.186.1",
+            "uqr": "^0.1.3",
+            "ws": "^8.21.3"
+          },
+          "dev_dependencies": {}
+        }
+      ],
+      "auxiliary_dependencies": [
+        "Three.js, own court/characters/physics and WebAudio; PeerJS/WebRTC or Node ws relay, uqr invite codes and selfsigned local HTTPS support. The static build copies the actual npm Three.js module/core/addon files. Exact package dependencies are preserved; there is no UI/game-rendering framework."
+      ],
+      "framework_audit": "The actual HTML/module entry and rendering/game code were inspected. Three.js directly owns scene/camera rendering through project-authored game helpers. No R3F, A-Frame, Babylon.js, Unity or replacement game renderer was identified in the reviewed entry or declared manifests; optional wrappers, services and development tools are disclosed rather than treated as rendering engines."
+    },
+    "gameplay_evidence": {
+      "url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/public/js/match.js#L499",
+      "claim": "End-point processing awards tennis points/games, updates the scoreboard and schedules the next point or match-over result. The live match simulates serves, rallies, faults, AI and racket/ball interactions; phone orientation or mouse/keyboard can control the racket."
+    },
+    "license": {
+      "spdx": "MIT",
+      "label": "MIT (code)",
+      "source_url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/LICENSE",
+      "additional_notices": [],
+      "notes": "Root source LICENSE is MIT. World/audio source constructs geometry and WebAudio behavior; npm Three.js, PeerJS, QR/certificate/network helpers keep their separate terms. No blanket media/dependency license or complete originality audit is asserted."
+    },
+    "demo": {
+      "url": "https://doncebay.github.io/tennis-training/",
+      "status": "reader-error",
+      "checked_at": "2026-10-24",
+      "source_url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/README.md",
+      "notes": "README links the hosted game, despite repository metadata having no homepage. The text reader could not retrieve it; no phone, QR pairing, sensor permission, peer connection, local certificate or server was used."
+    },
+    "maturity": {
+      "status": "game",
+      "basis_url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/README.md",
+      "notes": "README documents an implemented first-person tennis game, hosted/static and local-network modes and a mouse/keyboard fallback. Actual scoring/result and frame-loop code was reviewed; deployment, controller latency and match quality were not exercised."
+    },
+    "verification": {
+      "date": "2026-10-24",
+      "source_commit": "40f037bad338b1adb5a34afb47a3706d7290fb0a",
+      "source_reviewed": true,
+      "playtested": false,
+      "upstream_tests_run": false,
+      "evidence_path": "evidence/batch-022.md#tennis-training",
+      "reviewed_files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/LICENSE"
+        },
+        {
+          "path": "package.json",
+          "url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/package.json"
+        },
+        {
+          "path": "public/index.html",
+          "url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/public/index.html"
+        },
+        {
+          "path": "public/js/main.js",
+          "url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/public/js/main.js"
+        },
+        {
+          "path": "public/js/world.js",
+          "url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/public/js/world.js"
+        },
+        {
+          "path": "public/js/match.js",
+          "url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/public/js/match.js"
+        },
+        {
+          "path": "public/js/net.js",
+          "url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/public/js/net.js"
+        },
+        {
+          "path": "server.js",
+          "url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/server.js"
+        },
+        {
+          "path": "scripts/build-static.js",
+          "url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/scripts/build-static.js"
+        },
+        {
+          "path": "public/js/audio.js",
+          "url": "https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/public/js/audio.js"
+        },
+        {
+          "path": "docs/screenshots/gameplay-clay.jpg",
+          "url": "https://raw.githubusercontent.com/doncebay/tennis-training/40f037bad338b1adb5a34afb47a3706d7290fb0a/docs/screenshots/gameplay-clay.jpg"
+        }
+      ],
+      "already_mentioned_in_legacy_readme": false
+    },
+    "limitations": [
+      "Phone motion requires browser sensor permission and an appropriate secure context. Hosted pairing uses WebRTC infrastructure; the optional local Node server generates a self-signed certificate. None of those network/permission/certificate flows was performed.",
+      "The npm files referenced by the import map are served by the Node setup or copied by build-static.js; a raw source checkout does not contain the generated vendor bundle.",
+      "No upstream install, build, tests or playtest occurred. Gyroscope control, fallback controls, physics and current browser support remain unverified.",
+      "Supplemental creator-published gameplay screenshot visually reviewed by two reviewers on 2026-12-29: https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/README.md; original image: https://raw.githubusercontent.com/doncebay/tennis-training/40f037bad338b1adb5a34afb47a3706d7290fb0a/docs/screenshots/gameplay-clay.jpg. Original frame SHA-256 17f96a0e6654170ac9e962f2b8e4f1bc6e8a7c882ef299b892141f091c4f9860. Actual first-person 3D virtual clay tennis court: racket in foreground, airborne yellow ball, CPU player across net, spectator stands, YOU/CPU zeros and Normal Clay HUD. Generic Phone connected label, no device identifier or QR. No claim actual phone connection independently tested. First image publication 64f9d2511fe836877d2835ff13854ac16127c8d9 introduced game with Claude Opus 5.5 coauthor. Pinned complete tree has no separate screenshot script; main.js console debug exposes mutable match/world/link and tick, but no definite capture relation. Exact author inputs and actual connection unknown. No device permission, pairing, network, database, native or game execution. No independent game execution, independently verified playable link or broader screenshot reuse permission inferred.",
+      "AI development evidence: https://github.com/doncebay/tennis-training/commit/64f9d2511fe836877d2835ff13854ac16127c8d9 credits Claude Opus 5.5 on initial game implementation; extent unquantified. This remains a source-reviewed Three.js topic record."
+    ]
   }
 ]

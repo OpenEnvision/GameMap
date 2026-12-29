@@ -1528,4 +1528,40 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "yawn-wave": ["claude-model"],
   "beacon-ferry": ["codex"],
   "escape-the-snow": ["claude-code"],
+
+  "one-of-them-moved": ["codex"],
+  "greenpitch-three-kingdoms": ["codex"],
+  "space-sujifather": ["claude-model"],
+  "city-atlas": ["codex"],
+  "interstellar-builders": ["codex"],
+
+  "neon-dojo-3d": ["claude-model"],
+  "firefly-echoes-3d": ["claude-model"],
+  "kintsugi-clinic": ["codex","claude-model"],
+  "snowballad": ["codex"],
+  "letter-signal": ["codex"],
+
+  "kentou-ichimen": ["claude-model"],
+  "janji-on-time": ["claude-model"],
+  "escape-the-everyday-rooms": ["claude-model"],
+  "nandemo-cooking-maker": ["claude-model"],
+  "tiltwood": ["claude-model"],
+
+  "compufun": ["claude-model"],
+  "kitchen-clash": ["codex"],
+  "shape-shift-express": ["codex"],
+  "abyssal-relay": ["codex"],
+  "hush-money": ["claude-code"],
+
+  "mushroom-world-chapter-one": ["claude-model"],
+  "kael-ascent-from-the-abyss": ["claude-model"],
+  "dockside-at-dawn": ["other"],
+  "to-the-top-of-the-tree": ["codex"],
+  "ters-ikili": ["other"],
+
+  "chifuminitel": ["claude-code"],
+  "thyme-to-shine": ["codex"],
+  "marble-alibi": ["codex"],
+  "catpet": ["claude-model"],
+  "native-flora": ["claude-code"],
 };
