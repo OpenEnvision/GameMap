@@ -1456,4 +1456,40 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "dripform": ["codex","claude-code"],
   "shotengai-revival": ["claude-code"],
   "psssp-psssp": ["claude-code"],
+
+  "marbelous-mdscur": ["codex"],
+  "flightless-ml3dev": ["claude-model"],
+  "nine-lives-jnycode": ["claude-model"],
+  "midnight-sleigh-run": ["codex"],
+  "a-perfectly-legitimate-amount-of-mayonnaise": ["codex"],
+
+  "photon-optics": ["claude-code"],
+  "snowed-in-city": ["codex","claude-code"],
+  "scrap-empire": ["codex"],
+  "sundial-desert": ["claude-code"],
+  "unwrapping": ["claude-code"],
+
+  "little-soul-tongalonga": ["claude-model"],
+  "printworks-tycoon": ["claude-model"],
+  "two-cuts-max": ["claude-model"],
+  "the-overgrown-temple": ["claude-model"],
+  "gridskimmer": ["claude-model"],
+
+  "still-life": ["codex","other"],
+  "escape-together-distress-signal": ["codex"],
+  "softlock": ["claude-code","codex","other"],
+  "no-room-mate": ["codex"],
+  "fourways": ["codex","claude-model"],
+
+  "dry-heat-chuck2deuces": ["claude-model"],
+  "luce-siderum": ["other"],
+  "grid-shift-free-flight": ["codex"],
+  "coffee-rewind": ["codex"],
+  "labyrinth-of-knowledge-3d": ["other"],
+
+  "the-last-thread": ["codex"],
+  "last-car-lights-on": ["codex"],
+  "documentaries-are-sinking": ["claude-code","codex","other"],
+  "dimension-thunderops": ["codex","claude-model"],
+  "night-post": ["claude-model"],
 };
