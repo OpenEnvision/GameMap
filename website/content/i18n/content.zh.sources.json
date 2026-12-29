@@ -19403,5 +19403,30 @@
     "description": "44d9cce10b9353368591c713214f98e46059d1bfbd78d946879113df97b15773",
     "classification": "9a0a875b4725014c0e55b9a6a98525cd53f4615858771eaa2bc7ad68d83b0fbf",
     "topics": "d247f926dfe48e936aa76ddafae8cb1286d93922b625671d6166d9a4a8110bdb"
+  },
+  "example:slorigami": {
+    "description": "61edfa60c431b4f8478981df2df542113d289a70223143632c7fcdd250047690",
+    "aiUse": "679e02e8b4a26ac6ce5027e476325b080950084f8170ebf0b69dc43e718d27f2",
+    "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
+  },
+  "example:wake-rush": {
+    "description": "7af82772ec2f452f66032319504c3176272570ec31a9b64a3dadd9ac0536ebc8",
+    "aiUse": "6e980ff3ef5f168c21b63a05a0b019761d208fa82517c821621f2b3871424eee",
+    "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
+  },
+  "example:typeslasher": {
+    "description": "8bb0162a9a89d9863892744df985cd50d39973206e62d7cd5598b59e92321291",
+    "aiUse": "081a44fd3be142b93dc12ca64b164948ecc4b496a316e32f1154c167ce961f1b",
+    "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
+  },
+  "example:everglow-village": {
+    "description": "d4bf0d9732ad607dea7299ba26d1113417595cd975822d490b96c9b04ef3c52b",
+    "aiUse": "45d63de33b1a0df7b03faad3beabe058dc6ddf51cf5e531014e058e6cd9cbe1c",
+    "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
+  },
+  "example:before-dawn-agha911": {
+    "description": "358eb19f9cde214a38ad7b528d198a3399149a52b136adbc72f6e9a2e932f7ff",
+    "aiUse": "73815d7ad5c79322100acc6cd7efbca5cec74bffebba2caa933365e4932f193b",
+    "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
   }
 }
