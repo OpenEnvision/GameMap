@@ -1492,4 +1492,40 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "documentaries-are-sinking": ["claude-code","codex","other"],
   "dimension-thunderops": ["codex","claude-model"],
   "night-post": ["claude-model"],
+
+  "vesper-the-last-light": ["codex"],
+  "sun-fall-wlgilmore": ["codex"],
+  "unmended-lazyfinger": ["claude-model"],
+  "cargo-station-dlkgames": ["claude-model"],
+  "wild-wheels-thedelm": ["claude-model"],
+
+  "turnshell-burst": ["claude-model"],
+  "chronoportals": ["claude-model"],
+  "night-gallery": ["claude-model"],
+  "jelly-lab": ["other"],
+  "magnet-arena": ["codex"],
+
+  "elfworks": ["claude-model"],
+  "dream-box-the-tenth-door": ["codex","claude-model"],
+  "mega-galaxy-garden": ["claude-model"],
+  "oliva-restaurant-game": ["claude-model"],
+  "pond-patch-3d": ["claude-model"],
+
+  "back-to-the-page": ["claude-code"],
+  "neon-overdrive": ["claude-code"],
+  "six-lanterns": ["codex"],
+  "snowball-rescue": ["codex"],
+  "dead-letter-office": ["codex"],
+
+  "settle-together-medieval-vales": ["claude-model"],
+  "kubonauts": ["claude-model"],
+  "ortolan": ["other"],
+  "quack-wuack": ["claude-model"],
+  "prism-route": ["codex"],
+
+  "spirit-world": ["codex"],
+  "reverse-relay": ["codex"],
+  "yawn-wave": ["claude-model"],
+  "beacon-ferry": ["codex"],
+  "escape-the-snow": ["claude-code"],
 };
