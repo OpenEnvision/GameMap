@@ -1303,4 +1303,15 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "disc-dogs": ["claude-code","codex"],
   "witch-of-arcadia": ["claude-code","codex"],
   "shift-happens": ["gemini-model"],
+
+  "kopmasin": ["claude-model"],
+  "echo-diver": ["claude-model"],
+  "2mars": ["claude-model","codex"],
+
+  "taxi-driver-prototype": ["claude-code"],
+  "slime-ascension": ["claude-code"],
+  "crystalminer": ["claude-model"],
+  "trapped-in-vim": ["claude-code"],
+  "rise-slime": ["claude-code"],
+  "table-remembers": ["claude-code"],
 };

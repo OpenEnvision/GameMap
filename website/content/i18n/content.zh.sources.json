@@ -19087,5 +19087,50 @@
     "description": "cadeb1760c47c21b673b69d1c405340db9e16dfe7ba5517780bde88927058e25",
     "aiUse": "9b14dbff951d830d314c1038651b3fcb8683e6e7ce4025d1b2f939572f85758a",
     "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:kopmasin": {
+    "description": "b8e4b483de5e78843348bebe59b50160f81d597a247078d1255d87d25ea05731",
+    "aiUse": "d01e026738143b44a584f7e09b40095c0f6938ac6f0752f8666b571713eddf49",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:echo-diver": {
+    "description": "25d4f4b083d620487dba2318313c7a8a193342ce93aaf71750533fdf493de9ad",
+    "aiUse": "9637cac97bd74edbe78ef58c00502673bd524b54cc8425b4fe07366790ec49ef",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:2mars": {
+    "description": "8ee36c88d2ea14a28897c0a5b550240520e53ed00cb5f83c74eaaf6fde61cf30",
+    "aiUse": "54ed21b915a3849f4a1f277dafbb6ee6c9ce8f2f5e548eefb80cb008f0006290",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:taxi-driver-prototype": {
+    "description": "cc302db650bad884c9373812f0e9b97f702819529375e752beec851e481bb4f3",
+    "aiUse": "5dc99ae52e6fb5cb602ab4586a78ae496482bc24d18ae29d1852519bf23c01b5",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:slime-ascension": {
+    "description": "8bfd237313aa22c5421912c7b7b2e29abe90e083b42b834255afc23a9b0be7a0",
+    "aiUse": "393e50a7f6f8675f4cbfa99a26a5cec5e9a11ab94e2b0a694cb6ba98e89955c7",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:crystalminer": {
+    "description": "72fb31821b54f3a687e6bf45b9d6d268f2e1341a5c362667b3502679eb012638",
+    "aiUse": "7f7452c95db759fa139d146c2ab4c4a292fa39f017952d3e2d9d45dd56f7bfc6",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:trapped-in-vim": {
+    "description": "d8e7778c4ba2d5bbb6d2b699fde57c291588c267aa3580db40427027bfb4c40a",
+    "aiUse": "570a614efa15443142ba56a3bf4327e2232757ceb1ed44276502e911066a2057",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:rise-slime": {
+    "description": "dd95d3ca797b0a49ce41b66d152d6b8b9977bb892e9646369b67b5bccb5c36fb",
+    "aiUse": "224dc15a53532839916eaf3b9b2df08b2179d77c113b38f979b2b67f2da0a7d6",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:table-remembers": {
+    "description": "72ba7156c3ddc25a93c27f6b10562cedfd9edaaf7c0b2bacce258618f153c28f",
+    "aiUse": "9ce14b8485e0176d77ddcfca43960a3dde8904a8e202f5184a3d3c4914dc3964",
+    "steps": "e1c45f76bc63810e5b1f92c867c2469509096e9a690b87baa7db215db9ba6e53"
   }
 }
