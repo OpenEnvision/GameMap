@@ -19478,5 +19478,156 @@
     "description": "1568785b25516dbc08cf1c802213aded58fe3e6fecf13fd2c5002f7e62888b9d",
     "aiUse": "130950bc594ec1a1648804bd16985c3390183ff74b65c87602610f4a6582ccbe",
     "steps": "f12b3ad0b8304b6a7a184391d50805e95b262e36aa5af929bd5e3fec3708e68c"
+  },
+  "example:which-way-is-up-refresh": {
+    "description": "a7bc65d8c80fc924f3ee810a05872cbcd1c367c652b50a3dd9e68449f0ab6268",
+    "aiUse": "9ac2c9de4a8e186201d8eaa083e5821b2b1c0421346cc11a495ec13b80c13330",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:chair-chess-ajsousas": {
+    "description": "dfce1816d725239aa4f67d50c1d3f30a9d6884768fe6c2eb3b02637e1aef8eb3",
+    "aiUse": "4b5e1e56eeff9933b5ee339d559cb3c21fe5c1980f7724116fc4cca3ea3928f5",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:lampova-miradiv": {
+    "description": "6419cf6c948744c704ebe0b8eaaa8554b0d464d4293ef724c9b6e7472343485b",
+    "aiUse": "4adf804142adbec4f421ea37e0d50b1b7efefb1b2caae0bfb75ad7c1a7d96a27",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:druid-grove-cold-north-studio": {
+    "description": "2643baa0adc9dba9af998f932358102979754a9ea50285f2c8dde69169c7ccf3",
+    "aiUse": "016f19d7752534888fbc7b3fcd86d7315eacda0a379da760decf03622da961d8",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:sophies-shark-squad": {
+    "description": "6f6087f476e92b0bc658b382fdfd24ec58649686fbe7dbeb0682c514c460853a",
+    "aiUse": "42962ec41c0b6cb0682e23758d5d5622a22756d79f8923c01a041d8b1de63186",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:tome-of-the-dead": {
+    "description": "dcd70933d97f91d83ecdcf5b1dc5effd1dab5955edd90b9fdc8eb32e373cdbcd",
+    "aiUse": "cece3fa843e4b7157dc40465c7b6d6bfccff49c61e28ab54ca53bcc565c7c842",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:glitch-trick-noru": {
+    "description": "1b638baac0d6e7e006be587c827e6913532581ef4bec0e558e00f41acc71294d",
+    "aiUse": "5b932acf6f84f18275c4859c909138bc657041f0799fe0e684dc76be4cee2560",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:stillfire-wakedk": {
+    "description": "5a3e22cc8f58439c5391261013e7d5accee09552153f58b27725f32cd191dff1",
+    "aiUse": "f733a6f2c63ec6a4f56a77b86c529d2f13025226399a117e75a60f6adbc67a19",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:kanjink": {
+    "description": "2a673d7d48cd15b69ce94a81312040894946b07a642881f9284fc76ba4d3a34b",
+    "aiUse": "9214255ca16f9eaddec3c22d54902c45463f01034fbafbe2778b7bcaceed6103",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:unexpected-company-blonewolfs": {
+    "description": "54bb025de99563dd21798b69b40284c1d5287395d4429f2107bf70ba8d033b66",
+    "aiUse": "e7b60cf91f55c0126de29b8e96491cdccb020790207aaa2d2db38487f0b951b2",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:slapstick-cut-me-in": {
+    "description": "7abc15ef3b71a1a1048a0f90735736f171ce0a49b9a30be19bb6272e7281d2dc",
+    "aiUse": "b3360b01804cd125267329414aa22225554b0092f59dbff293162af13e12f7e6",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:brake-for-cake": {
+    "description": "6ae9dfd02f2c80bc37f48ff189255e295a3db39fb4f0fe7d0c8f481289698838",
+    "aiUse": "1372c8d3e7f1c63c57127bdd8ff68e7c24fdc7447d52e64d83c22faa388b7db3",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:room-of-memory-suu33": {
+    "description": "10dc81c998bcee77d1af412e65b3f186fd80046c33c5c58148fa2cba0d802648",
+    "aiUse": "4ce6c5983f7af4dbddb56b983e9248b0433cd2337a2f84551cea12bc96ffb778",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:stack-and-sail": {
+    "description": "1059e3400d6e688e69ec6e7d198c2af6a134e6915273a08ccfffd2ecc5b61bcd",
+    "aiUse": "859ecb5f9a564ed73b34af343dbd12f8845f8e2008721f61e2c97e068fed2b77",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:jelly-on-the-lam": {
+    "description": "9249c4495baf1b1d09706da0e728867eb2101226a2b7463f680c58734acc5be6",
+    "aiUse": "e85c66bf712c94f81c15db95cec4f09825d41fdeb3949ad77c3dbfcb24357fbc",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:last-slime-cswude": {
+    "description": "9fbad9a7e6ea79ea1c001d36a56b42dfc14c17a342c722cb507bc3298bfb57ee",
+    "aiUse": "899d8d568a3dd253e2f86922332eb427faed76c1e8c691902e15549a1ee7a633",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:stone-harbor": {
+    "description": "0346f2367575ab784747bcf2a6c95e2996757512a739e35f3b3a3c9ffcfdc30c",
+    "aiUse": "fb15d64eb78a12920b9725bc99914f4f7a234a8553346ed2d237d5f0086b5c12",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:planet-bedroom": {
+    "description": "97baa545b123ae0a5dc7b2f1f261b9e75ff79bcea1fb95ab015f6b0deab17987",
+    "aiUse": "9ddbf2db3d6e4fc7b97f7a17c83b5ab2342ed799c574af1752245781cee78116",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:shake-the-world-arowx": {
+    "description": "59e348412ec2afec0532c9263357f8b5b1d898b94eb72c2f6399488d97e4dc67",
+    "aiUse": "8851703b67a126628fae23bc3a33daa65ac3068b06a5aa39ff0df405daaadc29",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:one-drop-fareo": {
+    "description": "39bc958434f27b58926ca73055fce4a854699f2cb8524af421dc16333b86ac90",
+    "aiUse": "97e919332fd0ab679291adb15809a54334d42d98ea1c5f698e884fd3baa895f8",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:four-hands-markli007": {
+    "description": "cde083c9053caf574fbf1509baa50c163a95e63376454705391013c8d856e2a6",
+    "aiUse": "13a9cac96f451a81ffb44532660cd9ebc257594e8182bd2494d6eb2889efc80f",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:foldfin": {
+    "title": "a7c1823bb3b07fe1619d538ef4efe4df3ecf395f451318fcf637d7fe5716db36",
+    "description": "27fb9027d98d97ddac67fe33ee72f45c3c817083e743225c7f07dac75ecc7d89",
+    "aiUse": "a212f94d2ac4733620dac2709f5be4a1d4c8257542b7cb1d70aba53026c04716",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:dry-dont-fry": {
+    "description": "20bf496e81bfefa60afeda21e62c55f74409645dd0ae2a416222ec64dfcd4906",
+    "aiUse": "528e669a44b4ca87db363870140697242716880d4d8f8184cc7d7a32c251f85c",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:globe-shakers-gp": {
+    "description": "bd48bffdc0ff2f6a80b0bab7471e08b228ee1529c1156dbff4d9afa6c21a88b5",
+    "aiUse": "836b3e1723155838b96416e8d82e8170f732db1efd9caab4f069282a6e628f40",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:snowlet-portec": {
+    "description": "f8bb24ba8369a039fee3690495607c4fa7cedecb4a489f8a87856f70c837beb9",
+    "aiUse": "7cf776f81dcf097d302469592e635a57c50d71bf72a18d29de4311517f7a375f",
+    "steps": "ef8b42d00eed2667c00c782c7358b9ebec6a404161fd63a751c5b5f1400d46a5"
+  },
+  "example:the-dawn-of-film": {
+    "description": "551e9258f0a98dbf7dca09364e0149f07fd09719224dfe25f4398bd680774a55",
+    "aiUse": "78542e421c00a17caa8fa932e218dedc7c6600d6b72fd7fc5dd5157adc90383a",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:the-directors-blind-puppeteers": {
+    "description": "deec1142105e97182202ecb35dbfe260c71a84b5958289d3ba189c2af3b5590d",
+    "aiUse": "d2dad0bb9dcbc8732bbea23e12d367f51dc9cde0468d9cb13ced5ae33e7a5eba",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:one-more-take-jeddli": {
+    "description": "d6e418b71db465afd8d8677e7c102e241084ecbddc19e0aab112f8cd03d288dc",
+    "aiUse": "537d0b1831e9d29eb52dbd396b26ecc0ddcb94755c691260ffe3a7c0a1a322bb",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:we-keep-that": {
+    "description": "67480378c88a279edc5c9621550abceda2473591c688dab0f17091cfe99e2c97",
+    "aiUse": "b904cf0891dacb05d984e2ed190fe2bfd891993315b0d3aacbfa16731b88b84f",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:before-tomorrow": {
+    "description": "3e705f4b405ebb15b2786696aa9f21c8c07d72f854213f972a43eb1e03e0f79c",
+    "aiUse": "54c7a02b0bc2198fb797bd89116b8c8d4a5139524fe4be5f7b37abcac586526d",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
   }
 }
