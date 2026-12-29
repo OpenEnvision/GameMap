@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **801 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **806 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -27,11 +27,11 @@
 
 - [1. 编程智能体](#agents) — 26 项资源
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 14 项资源
-- [3. 引擎与渲染](#engines) — 128 项资源
+- [3. 引擎与渲染](#engines) — 130 项资源
 - [4. 2D 美术与精灵](#2d) — 321 项资源
 - [5. 3D 资产与动画](#3d) — 160 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 85 项资源
+- [7. 游戏生成与设计](#production) — 88 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -395,6 +395,8 @@ GDevelop 5 桌面编辑器内置该服务。在项目中允许 AI 代理连接�
 | [PixiJS 2D](https://pixijs.com/2d) | 使用 GPU 渲染精灵、文字和矢量图形，在网页上绘制可交互的 2D 场景。 | 工具与平台 | 代码开发 / 美术资产 / 场景 |
 | [raylib](https://www.raylib.com/) | 用 C 编写 2D 或 3D 游戏循环，通过一个轻量库处理图形、输入与音频。 | 工具与平台 | 代码开发 / 场景 |
 | [LÖVE](https://love2d.org/) | 用 Lua 的加载、更新和绘制回调制作 2D 游戏。 | 工具与平台 | 代码开发 / 场景 |
+| [Renew Engine](https://github.com/renew-engine/renew) · 2026 | 具备定点仿真、无界面命令行与 MCP 的 Rust 游戏引擎。 | 工具与平台 | 代码开发 / 测试验证 / 运行时 AI |
+| [RPG Reactor](https://github.com/Psychronic-Games/RPGReactor) · 2026 | 面向熟悉 MV/MZ 式地图、事件与数据库的开源 RPG 编辑器和运行时，支持 2D 与 3D 渲染。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -428,6 +430,18 @@ PixiJS v8 用场景图组织显示对象。载入纹理后可通过帧循环驱�
 从 main.lua 开始，在相应回调中加载素材、更新玩法并逐帧绘制。框架提供 2D 图形、音频、输入和物理模块，支持 Windows、macOS、Linux、Android 与 iOS。
 
 标签: `Game framework` · `Lua` · `Game loop`. 资料审阅日期: 2026-12-03. 延伸阅读: [项目源码](https://github.com/love2d/love)
+
+**[Renew Engine](https://github.com/renew-engine/renew)**
+
+Apache-2.0 v0.3.0 源码提供固定步长 Q47.16 仿真、Vulkan 渲染与 JSON CLI。作者固定版本 CI 三十项通过，包括五种确定性目标；移动端建议性检查并不认证所有设备。README 说明尚早期、crate 版本 0.1.1、API 不稳定。同构建状态一致性不等于视觉确定性或商用就绪。未运行引擎、样例、图形或音频。
+
+标签: `Rust` · `Determinism` · `MCP` · `Headless`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned source](https://github.com/renew-engine/renew/tree/8ff30db2ba53b6c479956b9440823428da54480e) · [Apache-2.0 code license](https://github.com/renew-engine/renew/blob/8ff30db2ba53b6c479956b9440823428da54480e/LICENSE) · [Author CI](https://github.com/renew-engine/renew/actions/runs/51112661173)
+
+**[RPG Reactor](https://github.com/Psychronic-Games/RPGReactor)**
+
+MIT v0.99.8.7 原始代码包含 NW.js 编辑器、PixiJS 8 与 Three.js 渲染器、互补 MV/MZ 插件层及旧版工程导入。固定版本状态文件明确单独场景不能证明整游戏兼容性，弱 GPU 及回退路径仍需验证。作者发布 CI 九项 Node 与检查任务通过；第三方工程、资产及插件条款另行适用。作者 itch 提供免费自愿支持。未下载或运行二进制、示例工程、模型或运行时。
+
+标签: `RPG` · `Editor` · `Compatibility` · `Three.js`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned source release](https://github.com/Psychronic-Games/RPGReactor/tree/eae1596446908d415232c25a427df7daec86479a) · [MIT original code license](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/LICENSE) · [Pinned compatibility status](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/docs/STATUS.md) · [第三方声明](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/THIRD_PARTY_NOTICES.md) · [Author CI](https://github.com/Psychronic-Games/RPGReactor/actions/runs/52207241403) · [Author distribution](https://psychronic.itch.io/rpg-reactor)
 
 </details>
 
@@ -6836,6 +6850,8 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 | 资源 | 用途与范围 | 所属集合 | 阶段 |
 | --- | --- | --- | --- |
 | [The Level Design Book · 社区关卡设计 Skill](https://github.com/OpenEnvision/GameMap/tree/main/docs/skills/level-design) · 2026 | 基于 The Level Design Book 的非官方通用技能包，覆盖关卡简报、灰盒、遭遇、引导和基于试玩记录的评审。 | 工具与平台 | 需求规划 / 场景 / 测试验证 / 发布 |
+| [Wharton Game Development Skillset](https://github.com/wharton-generative-ai-labs/gamedev-skillset) · 2026 | 覆盖游戏愿景、灰盒、内容、视觉、打磨和交付的分阶段智能体技能集。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 测试验证 / 发布 |
+| [MAGA (Make Any Game Advanced)](https://github.com/lidge-jun/maga) · 2026 | 具备发布前试玩循环及许可证检查的跨引擎游戏智能体技能。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 / 发布 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -6849,6 +6865,18 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 - **演示 · 不可用:** 提供说明与模板，而非可运行演示. 未提供引擎插件、可执行关卡、基准测试结果或经过验证的游玩测试。
 - **源码 · 完整源码:** [完整技能包与许可](https://github.com/OpenEnvision/GameMap/tree/main/docs/skills/level-design). 纯文本包，包含 SKILL.md、LICENSE.md、参考资料和模板。CC BY-NC-SA 4.0 适用于此改编目录，而非整个仓库；商业分发需要取得适当许可。
 - **教程 · 教程:** [阅读原书](https://book.leveldesignbook.com/). 作为基础的原书仍具有权威性。该技能重组指导和模板，而非宣称普遍适用的设计法则或经独立测量的结果。
+
+**[Wharton Game Development Skillset](https://github.com/wharton-generative-ai-labs/gamedev-skillset)**
+
+MIT v1.0.0 作者仓库描述六个明确验收循环，包括先灰盒手感后美术、可选人工或 AI 审查、Unity URP 批处理及网页流程。需要 Claude Code 子代理，部分路径另需原生工具或模型账户。报告属于实践经验，不证明自动化成功率；第三方资产及服务另行授权。未执行工作流。
+
+标签: `Agent skills` · `Game production` · `Playtesting`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned source](https://github.com/wharton-generative-ai-labs/gamedev-skillset/tree/2efa534f44d5fa8c7fd8d2b5abf4560cf89aa4f9) · [MIT code license](https://github.com/wharton-generative-ai-labs/gamedev-skillset/blob/2efa534f44d5fa8c7fd8d2b5abf4560cf89aa4f9/LICENSE) · [Author report](https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/)
+
+**[MAGA (Make Any Game Advanced)](https://github.com/lidge-jun/maga)**
+
+MIT v1.4.0 源码包含开发技能、发布前检查及网页试玩循环验证。作者核心及 arcade CI 报告通过，但内容哈希排除 starter/dist，不能证明实际发布包一致或完整通关。未运行安装器、游戏或作者工作流。
+
+标签: `Agent skills` · `Game QA` · `Provenance`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned source](https://github.com/lidge-jun/maga/tree/c61bc83274566cb1323809eed9b258c0bb1be1a4) · [MIT code license](https://github.com/lidge-jun/maga/blob/c61bc83274566cb1323809eed9b258c0bb1be1a4/LICENSE) · [Author core CI](https://github.com/lidge-jun/maga/actions/runs/52322506574) · [Author arcade CI](https://github.com/lidge-jun/maga/actions/runs/52322506511)
 
 </details>
 
@@ -7089,6 +7117,7 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [godot-playtest](https://github.com/64ix/godot-playtest) · 2026 | 记录经验证的 Godot 智能体试玩会话，并冻结为独立运行的无界面回归测试。 | 工具与平台 | 代码开发 / 测试验证 / 运行时 AI |
 | [Godot Game QA](https://github.com/zhang1226578959-prog/godot-game-qa) · 2026 | 面向 Godot 的静态碰撞、可达性检查，结合有界输入和证据断言。 | 工具与平台 | 测试验证 |
 | [Glitchless](https://github.com/glitchless-gg/glitchless) · 2026 | 面向游戏遥测 SDK 和开发智能体的试玩观察工具。 | 工具与平台 | 测试验证 / 运行时 AI / 发布 |
+| [Dialogue QA Evaluator](https://github.com/CD-Portfolio/dialogue-qa-evaluator) · 2026 | 确定性游戏对话本地化与分支数据检查。 | 工具与平台 | 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -7177,6 +7206,12 @@ MIT v0.1.0 作者测试包括薄墙形状扫描、可达单元、缺失证据检
 MIT 源码包含 SDK 与 MCP 集成，公开仪表板样例为模拟数据。匿名模式仍发送设备类型、会话 ID、事件、错误及自定义属性；安装或完整模式可增加稳定 ID、渲染器及位置。可选错误报告可能包含私人资料，托管与转发服务另有条款及同意要求。未发送遥测、登录或运行。
 
 标签: `MCP` · `Telemetry` · `Playtesting`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned source revision](https://github.com/glitchless-gg/glitchless/tree/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1) · [MIT code license](https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/LICENSE) · [Privacy source](https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/packages/sdk/PRIVACY.md)
+
+**[Dialogue QA Evaluator](https://github.com/CD-Portfolio/dialogue-qa-evaluator)**
+
+MIT v0.4.0 alpha 源码检查标识、重复占位符、译文、词汇表和图可达性或死端。仅死端规则不能证明无循环，报告的标签 F1 不是强制通过阈值。作者 Python 3.10–3.12 CI 通过；可选本地 Ollama 语义审查未独立验证。未运行软件、模型或对话数据。
+
+标签: `Localization` · `Dialogue` · `QA`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned source](https://github.com/CD-Portfolio/dialogue-qa-evaluator/tree/42fd69e1b6ee83d98606796e2a1738d48bdd55e3) · [MIT code license](https://github.com/CD-Portfolio/dialogue-qa-evaluator/blob/42fd69e1b6ee83d98606796e2a1738d48bdd55e3/LICENSE) · [Author CI](https://github.com/CD-Portfolio/dialogue-qa-evaluator/actions/runs/52259968193)
 
 **[Tiled](https://www.mapeditor.org/)**
 

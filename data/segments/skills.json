@@ -67,5 +67,92 @@
         "note": "Text-only package with SKILL.md, LICENSE.md, references, and templates. CC BY-NC-SA 4.0 applies to this adaptation directory, not the whole repository; commercial distribution requires appropriate permission."
       }
     }
+  },
+  {
+    "id": "wharton-gamedev-skillset",
+    "name": "Wharton Game Development Skillset",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "A staged agent skillset for game vision, graybox, content, visuals, polish and handoff.",
+    "detail": "MIT v1.0.0 author repository describes six explicit signoff loops including graybox feel before art, optional AI or human review, Unity batch URP and web paths. Claude Code subagents and optional native tools or model accounts are prerequisites. The report is practitioner experience, not controlled evidence of autonomous success. Original code terms do not clear third-party assets or services. No workflow was run.",
+    "url": "https://github.com/wharton-generative-ai-labs/gamedev-skillset",
+    "links": [
+      {
+        "label": "Pinned source",
+        "url": "https://github.com/wharton-generative-ai-labs/gamedev-skillset/tree/2efa534f44d5fa8c7fd8d2b5abf4560cf89aa4f9"
+      },
+      {
+        "label": "MIT code license",
+        "url": "https://github.com/wharton-generative-ai-labs/gamedev-skillset/blob/2efa534f44d5fa8c7fd8d2b5abf4560cf89aa4f9/LICENSE"
+      },
+      {
+        "label": "Author report",
+        "url": "https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/"
+      }
+    ],
+    "tags": [
+      "Agent skills",
+      "Game production",
+      "Playtesting"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "assets",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
+    "id": "maga-opengame",
+    "name": "MAGA (Make Any Game Advanced)",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Engine-agnostic game agent skill with pre-release play-loop and license checks.",
+    "detail": "MIT v1.4.0 source includes a development skill, pre-release checks and browser play-loop verification. Author CI reports passing core and arcade workflows; the content hash excludes starter/dist and is not proof of the actual published bundle or full game completion. No installer, game or author workflow was run.",
+    "url": "https://github.com/lidge-jun/maga",
+    "links": [
+      {
+        "label": "Pinned source",
+        "url": "https://github.com/lidge-jun/maga/tree/c61bc83274566cb1323809eed9b258c0bb1be1a4"
+      },
+      {
+        "label": "MIT code license",
+        "url": "https://github.com/lidge-jun/maga/blob/c61bc83274566cb1323809eed9b258c0bb1be1a4/LICENSE"
+      },
+      {
+        "label": "Author core CI",
+        "url": "https://github.com/lidge-jun/maga/actions/runs/52322506574"
+      },
+      {
+        "label": "Author arcade CI",
+        "url": "https://github.com/lidge-jun/maga/actions/runs/52322506511"
+      }
+    ],
+    "tags": [
+      "Agent skills",
+      "Game QA",
+      "Provenance"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
   }
 ]

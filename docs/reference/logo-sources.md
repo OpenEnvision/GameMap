@@ -69,6 +69,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Construct 3 | Scirra | brand | [Primary source](https://www.construct.net/en) | [Original image](https://editor.construct.net/r506-4/media/icon-256.png) | <code>logos/construct-3-18bb2378502d.png</code> |
 | Graze | Trysten / MidsizeCow | creator | [Primary source](https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/LICENSE) | No published project mark | Maintainer name only |
 | Residen3d | palamudin | creator | [Primary source](https://github.com/palamudin/Residen3d/blob/6a17557a45cd9ab417041ac01cf031de119178c1/LICENSE) | No published project mark | Maintainer name only |
+| Renew Engine | Renew Engine maintainers | creator | [Primary source](https://github.com/renew-engine/renew/blob/8ff30db2ba53b6c479956b9440823428da54480e/LICENSE) | No published project mark | Maintainer name only |
+| RPG Reactor | Psychronic | creator | [Primary source](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/LICENSE) | No published project mark | Maintainer name only |
 | Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Add and unload an Addressables scene | Unity | brand | [Primary source](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
@@ -669,6 +671,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | MoCapAnything V2 | MoCapAnything research team | creator | [Primary source](https://github.com/phongdaot/MocapAnything) | No published project mark | Maintainer name only |
 | BlenderArena | BlenderArena authors / SeeleAI | creator | [Primary source](https://github.com/SeeleAI/BlenderArena/blob/v1.0/LICENSE) | No published project mark | Maintainer name only |
 | 3DSceneBench | Prana Labs | creator | [Primary source](https://github.com/PranaLabs/3DSceneBench/blob/d5345dd88f51f3e9651236f8b1de04c9fc43c278/LICENSE) | No published project mark | Maintainer name only |
+| BlenderWorld | BlenderWorld contributors | creator | [Primary source](https://github.com/QwenLM/BlenderWorld/blob/dd4f3571faed4ed45cc720ac94835534b9f67836/LICENSE) | No published project mark | Maintainer name only |
 | ShapeAssembly | Brown University | institution | [Primary source](https://rkjones4.github.io/shapeAssembly.html) | [Original image](https://www.brown.edu/themes/custom/brown/static/apple-touch-icon.png) | <code>logos/shapeassembly-eececbfb7495.png</code> |
 | Adobe Mixamo | Adobe / Mixamo | brand | [Primary source](https://www.mixamo.com/) | [Original image](https://www.mixamo.com/favicon.ico) | <code>logos/mixamo-19adcbfd0f82.ico</code> |
 | Blockbench | Blockbench | brand | [Primary source](https://github.com/JannisX11/blockbench) | [Original image](https://raw.githubusercontent.com/JannisX11/blockbench/master/icon.png) | <code>logos/blockbench-662f2c356053.png</code> |
@@ -804,9 +807,11 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | godot-playtest | 64ix | creator | [Primary source](https://github.com/64ix/godot-playtest/blob/596bd18c4086f8c929548984d6c085012c2ec93d/LICENSE) | No published project mark | Maintainer name only |
 | Godot Game QA | zhang1226578959-prog | creator | [Primary source](https://github.com/zhang1226578959-prog/godot-game-qa/blob/4a7d15b6940fd98442c9c67fe674c7aa68308b3b/LICENSE) | No published project mark | Maintainer name only |
 | Glitchless | The Glitchless authors | creator | [Primary source](https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/LICENSE) | No published project mark | Maintainer name only |
+| Dialogue QA Evaluator | Khodjaev Khasan | creator | [Primary source](https://github.com/CD-Portfolio/dialogue-qa-evaluator/blob/42fd69e1b6ee83d98606796e2a1738d48bdd55e3/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
+| CAESR-Bench | The CAESR-Bench Authors | creator | [Primary source](https://github.com/lzhangbj/CAESR-Bench/blob/4fc51f3b66c6c48cb4fabd1ce7436fc5f1ca56ca/LICENSE) | No published project mark | Maintainer name only |
 | Tiled | Tiled | brand | [Primary source](https://github.com/mapeditor/tiled) | [Original image](https://github.com/mapeditor.png?size=256) | <code>logos/tiled-e0d04ed07bb5.png</code> |
 | TrenchBroom | TrenchBroom | brand | [Primary source](https://trenchbroom.github.io/) | [Original image](https://trenchbroom.github.io/images/logo.png) | <code>logos/trenchbroom-3e6fa414a1c0.png</code> |
 | ink and Inky | inkle | brand | [Primary source](https://www.inklestudios.com/ink/) | [Original image](https://www.inklestudios.com/ink/img/ink-logo.png) | <code>logos/ink-53ff661a6942.png</code> |
@@ -827,6 +832,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Perforce P4 (Helix Core) | Perforce Software | brand | [Primary source](https://www.perforce.com/products/p4) | [Original image](https://www.perforce.com/themes/custom/p4base/assets/favicons/p4/android-chrome-192x192.png) | <code>logos/perforce-p4-4bc020870c10.png</code> |
 | Nakama | Heroic Labs | brand | [Primary source](https://heroiclabs.com/docs/nakama/) | [Original image](https://heroiclabs.com/images/brand/Nakama.e0f2609d288d494df7ebc78e4173c0bbbc626c31fffe00f549fb26663bc29d52.svg) | <code>logos/nakama-e0f2609d288d.svg</code> |
 | Level Design Book · unofficial design skill | The Level Design Book · unofficial adaptation | creator | [Primary source](https://book.leveldesignbook.com/appendix/about) | No published project mark | Maintainer name only |
+| Wharton Game Development Skillset | Wharton Generative AI Labs | creator | [Primary source](https://github.com/wharton-generative-ai-labs/gamedev-skillset/blob/2efa534f44d5fa8c7fd8d2b5abf4560cf89aa4f9/LICENSE) | No published project mark | Maintainer name only |
+| MAGA (Make Any Game Advanced) | Byungjun Kim (lidge-jun) and OpenGame contributors | creator | [Primary source](https://github.com/lidge-jun/maga/blob/c61bc83274566cb1323809eed9b258c0bb1be1a4/LICENSE) | No published project mark | Maintainer name only |
 | CrazyGames | CrazyGames | brand | [Primary source](https://developer.crazygames.com/) | [Original image](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
 | Epic Games Store | Epic Games / Epic Games Store | brand | [Primary source](https://store.epicgames.com/en-US/distribution) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | GOG | GOG | brand | [Primary source](https://www.gog.com/pressroom/press-kit/) | [Original image](https://www.gog.com/pressroom/wp-content/uploads/2025/06/GOG_LOGO_DARK.png) | <code>logos/gog-e8ee9c8c97d9.png</code> |
@@ -1100,6 +1107,14 @@ The MIT LICENSE identifies Trysten and the project case study credits the author
 ### Residen3d
 
 The MIT LICENSE identifies palamudin. Display the maintainer name without adopting benchmark infographic or sample artwork.
+
+### Renew Engine
+
+Attribution follows the pinned author repository and original code license; no project mark or reference asset is adopted.
+
+### RPG Reactor
+
+Maintainer attribution follows the original-code license of the pinned author release. No logo or sample asset adopted.
 
 ### Unreal Engine · Stream the Sun Temple patio
 
@@ -3501,6 +3516,10 @@ Maintainer attribution follows the author benchmark repository and license. The 
 
 Maintainer attribution follows the author code repository. Model and data terms remain separate; no project logo or showcase image is adopted.
 
+### BlenderWorld
+
+Attribution follows the pinned author repository and original code license; no project mark or reference asset is adopted.
+
 ### ShapeAssembly
 
 The authors’ project page lists Brown University for first author R. Kenny Jones and five coauthors, alongside collaborators at Adobe Research and UCL. The shield comes from Brown’s website.
@@ -4041,6 +4060,10 @@ Maintainer name follows the pinned author repository and source license. No sepa
 
 Attribution follows the copyright holder in the pinned original-code MIT license; no unverified project mark or sample assets adopted.
 
+### Dialogue QA Evaluator
+
+Attribution follows the pinned author repository and original code license; no project mark or reference asset is adopted.
+
 ### SWE-Game
 
 The paper credits Shanghai Jiao Tong University alongside five other institutions. This mark comes from the university website and identifies one participating institution.
@@ -4052,6 +4075,10 @@ The authors display this project logo at the top of the PCGRL Gym repository.
 ### PuzzleJAX
 
 The paper lists first author Sam Earle at New York University. NYU’s Game Innovation Lab lists him among its members. This mark is from the university’s engineering school.
+
+### CAESR-Bench
+
+Attribution follows the pinned author repository and original code license; no project mark or reference asset is adopted.
 
 ### Tiled
 
@@ -4132,6 +4159,14 @@ Heroic Labs identifies this as the Nakama product wordmark.
 ### Level Design Book · unofficial design skill
 
 Original writing: Robert Yang and contributors including Andrew Yoder. GameMap distributes an unofficial operational adaptation with its original CC BY-NC-SA 4.0 license, attribution, source map, and third-party exceptions. The book authors and pi maintainers have not endorsed this package. No generated logo or maintainer portrait is used.
+
+### Wharton Game Development Skillset
+
+Attribution follows the pinned author repository and original code license; no project mark or reference asset is adopted.
+
+### MAGA (Make Any Game Advanced)
+
+Attribution follows the pinned author repository and original code license; no project mark or reference asset is adopted.
 
 ### CrazyGames
 

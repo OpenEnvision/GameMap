@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **801 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **806 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -27,11 +27,11 @@ This catalog lists **801 resources** across game engines, assets, coding agents,
 
 - [1. Coding agents](#agents) — 26 resources
 - [2. Engine & creation MCP servers](#engine-mcp) — 14 resources
-- [3. Engines & rendering](#engines) — 128 resources
+- [3. Engines & rendering](#engines) — 130 resources
 - [4. 2D art & sprites](#2d) — 321 resources
 - [5. 3D assets & animation](#3d) — 160 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 85 resources
+- [7. Game creation & design](#production) — 88 resources
 - [8. Publishing](#publishing) — 27 resources
 
 <a id="agents"></a>
@@ -395,6 +395,8 @@ Tags: `Official` · `PlayCanvas` · `MCP` · `Editor automation` · `Runtime ver
 | [PixiJS 2D](https://pixijs.com/2d) | Draw interactive 2D scenes on the web with a GPU renderer for sprites, text and vector graphics. | Tools & platforms | Coding / Assets / Scenes |
 | [raylib](https://www.raylib.com/) | Write a 2D or 3D game loop in C with a small library for graphics, input and audio. | Tools & platforms | Coding / Scenes |
 | [LÖVE](https://love2d.org/) | Make 2D games in Lua using callbacks for loading assets, updating gameplay and drawing each frame. | Tools & platforms | Coding / Scenes |
+| [Renew Engine](https://github.com/renew-engine/renew) · 2026 | Rust game engine with fixed-point simulation, headless CLI and MCP. | Tools & platforms | Coding / Testing / Runtime AI |
+| [RPG Reactor](https://github.com/Psychronic-Games/RPGReactor) · 2026 | Open-source RPG editor and runtime for MV/MZ-style maps, events and databases, with 2D and 3D rendering. | Tools & platforms | Coding / Assets / Scenes / Testing / Shipping |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -428,6 +430,18 @@ Tags: `Graphics library` · `C` · `Game loop` · `Native`. Source reviewed: 202
 Start with main.lua and implement the load, update and draw callbacks. The framework provides graphics, audio, input and physics modules for 2D games running on Windows, macOS, Linux, Android and iOS.
 
 Tags: `Game framework` · `Lua` · `Game loop`. Source reviewed: 2026-12-03. Further reading: [Project source](https://github.com/love2d/love)
+
+**[Renew Engine](https://github.com/renew-engine/renew)**
+
+Apache-2.0 v0.3.0 source offers a fixed-step Q47.16 simulation, Vulkan rendering and JSON CLI. Exact author CI passed 30 jobs, including five determinism targets; advisory mobile checks do not certify every device. The README describes early development, separate crates at 0.1.1 and unstable APIs. Same-build state agreement is not visual determinism or shipping-game readiness. No engine, samples, graphics or audio were run.
+
+Tags: `Rust` · `Determinism` · `MCP` · `Headless`. Source reviewed: 2026-12-29. Further reading: [Pinned source](https://github.com/renew-engine/renew/tree/8ff30db2ba53b6c479956b9440823428da54480e) · [Apache-2.0 code license](https://github.com/renew-engine/renew/blob/8ff30db2ba53b6c479956b9440823428da54480e/LICENSE) · [Author CI](https://github.com/renew-engine/renew/actions/runs/51112661173)
+
+**[RPG Reactor](https://github.com/Psychronic-Games/RPGReactor)**
+
+MIT v0.99.8.7 original code includes an NW.js editor, PixiJS 8 and Three.js renderer, complementary MV/MZ plugin layers and legacy imports. Pinned status explicitly says isolated scenes do not establish full-game compatibility; weak-GPU and fallback paths require further verification. The author release CI passed nine Node/check jobs. Third-party projects, assets and plugin terms remain separate. Author itch lists free, optional support. No binary, sample project, model or runtime was downloaded or run.
+
+Tags: `RPG` · `Editor` · `Compatibility` · `Three.js`. Source reviewed: 2026-12-29. Further reading: [Pinned source release](https://github.com/Psychronic-Games/RPGReactor/tree/eae1596446908d415232c25a427df7daec86479a) · [MIT original code license](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/LICENSE) · [Pinned compatibility status](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/docs/STATUS.md) · [Third-party notices](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/THIRD_PARTY_NOTICES.md) · [Author CI](https://github.com/Psychronic-Games/RPGReactor/actions/runs/52207241403) · [Author distribution](https://psychronic.itch.io/rpg-reactor)
 
 </details>
 
@@ -6836,6 +6850,8 @@ Tags: `Multiplayer` · `Game backend` · `Matchmaking` · `Player data`. Source 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
 | [Level Design Book · unofficial design skill](https://github.com/OpenEnvision/GameMap/tree/main/docs/skills/level-design) · 2026 | An unofficial, agent-neutral adaptation of The Level Design Book for level briefs, blockouts, encounters, wayfinding, and evidence-based playtest reviews. | Tools & platforms | Planning / Scenes / Testing / Shipping |
+| [Wharton Game Development Skillset](https://github.com/wharton-generative-ai-labs/gamedev-skillset) · 2026 | A staged agent skillset for game vision, graybox, content, visuals, polish and handoff. | Tools & platforms | Planning / Coding / Assets / Testing / Shipping |
+| [MAGA (Make Any Game Advanced)](https://github.com/lidge-jun/maga) · 2026 | Engine-agnostic game agent skill with pre-release play-loop and license checks. | Tools & platforms | Planning / Coding / Testing / Shipping |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -6849,6 +6865,18 @@ Tags: `level-design` · `skill` · `blockout` · `playtesting` · `agent-neutral
 - **Demo · unavailable:** Instructions and templates, not a runnable demo. No engine plugin, executable level, benchmark result, or validated playtest is supplied.
 - **Source · full-source:** [Complete skill package and license](https://github.com/OpenEnvision/GameMap/tree/main/docs/skills/level-design). Text-only package with SKILL.md, LICENSE.md, references, and templates. CC BY-NC-SA 4.0 applies to this adaptation directory, not the whole repository; commercial distribution requires appropriate permission.
 - **Tutorial · tutorial:** [Read the original book](https://book.leveldesignbook.com/). The underlying book remains authoritative. The skill reorganizes guidance and templates rather than claiming universal design laws or independently measured outcomes.
+
+**[Wharton Game Development Skillset](https://github.com/wharton-generative-ai-labs/gamedev-skillset)**
+
+MIT v1.0.0 author repository describes six explicit signoff loops including graybox feel before art, optional AI or human review, Unity batch URP and web paths. Claude Code subagents and optional native tools or model accounts are prerequisites. The report is practitioner experience, not controlled evidence of autonomous success. Original code terms do not clear third-party assets or services. No workflow was run.
+
+Tags: `Agent skills` · `Game production` · `Playtesting`. Source reviewed: 2026-12-29. Further reading: [Pinned source](https://github.com/wharton-generative-ai-labs/gamedev-skillset/tree/2efa534f44d5fa8c7fd8d2b5abf4560cf89aa4f9) · [MIT code license](https://github.com/wharton-generative-ai-labs/gamedev-skillset/blob/2efa534f44d5fa8c7fd8d2b5abf4560cf89aa4f9/LICENSE) · [Author report](https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/)
+
+**[MAGA (Make Any Game Advanced)](https://github.com/lidge-jun/maga)**
+
+MIT v1.4.0 source includes a development skill, pre-release checks and browser play-loop verification. Author CI reports passing core and arcade workflows; the content hash excludes starter/dist and is not proof of the actual published bundle or full game completion. No installer, game or author workflow was run.
+
+Tags: `Agent skills` · `Game QA` · `Provenance`. Source reviewed: 2026-12-29. Further reading: [Pinned source](https://github.com/lidge-jun/maga/tree/c61bc83274566cb1323809eed9b258c0bb1be1a4) · [MIT code license](https://github.com/lidge-jun/maga/blob/c61bc83274566cb1323809eed9b258c0bb1be1a4/LICENSE) · [Author core CI](https://github.com/lidge-jun/maga/actions/runs/52322506574) · [Author arcade CI](https://github.com/lidge-jun/maga/actions/runs/52322506511)
 
 </details>
 
@@ -7089,6 +7117,7 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [godot-playtest](https://github.com/64ix/godot-playtest) · 2026 | Record verified Godot agent playtest sessions and freeze them into standalone headless regressions. | Tools & platforms | Coding / Testing / Runtime AI |
 | [Godot Game QA](https://github.com/zhang1226578959-prog/godot-game-qa) · 2026 | Static collision and reachability checks with bounded Godot input and evidence assertions. | Tools & platforms | Testing |
 | [Glitchless](https://github.com/glitchless-gg/glitchless) · 2026 | Game telemetry SDK and development-agent playtest observations. | Tools & platforms | Testing / Runtime AI / Shipping |
+| [Dialogue QA Evaluator](https://github.com/CD-Portfolio/dialogue-qa-evaluator) · 2026 | Deterministic dialogue localization and branching-data checks. | Tools & platforms | Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -7177,6 +7206,12 @@ Tags: `Godot` · `Reachability` · `Collision checks` · `QA` · `Runtime eviden
 MIT source includes SDKs and MCP integration; published dashboard samples are simulated. Anonymous mode still sends device class, session ID, events, errors and custom properties; install/full modes may add stable IDs, renderer and positions. Optional bug reports can contain private material; hosted services and forwarding have separate terms and consent requirements. No telemetry, service account or runtime was used.
 
 Tags: `MCP` · `Telemetry` · `Playtesting`. Source reviewed: 2026-12-29. Further reading: [Pinned source revision](https://github.com/glitchless-gg/glitchless/tree/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1) · [MIT code license](https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/LICENSE) · [Privacy source](https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/packages/sdk/PRIVACY.md)
+
+**[Dialogue QA Evaluator](https://github.com/CD-Portfolio/dialogue-qa-evaluator)**
+
+MIT v0.4.0 alpha source checks identifiers, repeated placeholders, translations, glossary and graph reachability or dead ends. Sink-only rules do not prove absence of cycles, and reported label-set F1 is not a mandatory threshold. Exact author Python 3.10–3.12 CI passed; optional local Ollama semantic review is not independently verified. No software, model or dialogue data was run.
+
+Tags: `Localization` · `Dialogue` · `QA`. Source reviewed: 2026-12-29. Further reading: [Pinned source](https://github.com/CD-Portfolio/dialogue-qa-evaluator/tree/42fd69e1b6ee83d98606796e2a1738d48bdd55e3) · [MIT code license](https://github.com/CD-Portfolio/dialogue-qa-evaluator/blob/42fd69e1b6ee83d98606796e2a1738d48bdd55e3/LICENSE) · [Author CI](https://github.com/CD-Portfolio/dialogue-qa-evaluator/actions/runs/52259968193)
 
 **[Tiled](https://www.mapeditor.org/)**
 

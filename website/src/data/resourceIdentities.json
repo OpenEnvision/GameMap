@@ -8382,5 +8382,68 @@
     "logoSourceUrl": null,
     "notes": "Attribution follows the copyright holder in the pinned original-code MIT license; no unverified project mark or sample assets adopted.",
     "sha256": null
+  },
+  "blenderworld-benchmark": {
+    "organization": "BlenderWorld contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/QwenLM/BlenderWorld/blob/dd4f3571faed4ed45cc720ac94835534b9f67836/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the pinned author repository and original code license; no project mark or reference asset is adopted.",
+    "sha256": null
+  },
+  "wharton-gamedev-skillset": {
+    "organization": "Wharton Generative AI Labs",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/wharton-generative-ai-labs/gamedev-skillset/blob/2efa534f44d5fa8c7fd8d2b5abf4560cf89aa4f9/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the pinned author repository and original code license; no project mark or reference asset is adopted.",
+    "sha256": null
+  },
+  "caesr-bench": {
+    "organization": "The CAESR-Bench Authors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/lzhangbj/CAESR-Bench/blob/4fc51f3b66c6c48cb4fabd1ce7436fc5f1ca56ca/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the pinned author repository and original code license; no project mark or reference asset is adopted.",
+    "sha256": null
+  },
+  "dialogue-qa-evaluator": {
+    "organization": "Khodjaev Khasan",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/CD-Portfolio/dialogue-qa-evaluator/blob/42fd69e1b6ee83d98606796e2a1738d48bdd55e3/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the pinned author repository and original code license; no project mark or reference asset is adopted.",
+    "sha256": null
+  },
+  "renew-engine": {
+    "organization": "Renew Engine maintainers",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/renew-engine/renew/blob/8ff30db2ba53b6c479956b9440823428da54480e/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the pinned author repository and original code license; no project mark or reference asset is adopted.",
+    "sha256": null
+  },
+  "maga-opengame": {
+    "organization": "Byungjun Kim (lidge-jun) and OpenGame contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/lidge-jun/maga/blob/c61bc83274566cb1323809eed9b258c0bb1be1a4/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the pinned author repository and original code license; no project mark or reference asset is adopted.",
+    "sha256": null
+  },
+  "rpg-reactor": {
+    "organization": "Psychronic",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Maintainer attribution follows the original-code license of the pinned author release. No logo or sample asset adopted.",
+    "sha256": null
   }
 }

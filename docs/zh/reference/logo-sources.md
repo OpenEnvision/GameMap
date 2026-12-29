@@ -420,6 +420,13 @@
 | Glitchless | The Glitchless authors | 维护者 | [一手来源](https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | charpipe | ai-3d-character-pipeline contributors | 维护者 | [一手来源](https://github.com/bakboem/ai-3d-character-pipeline/blob/31d424bb0bc494753d91d849c9e3ebe79ef2d50b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | NB3 Cloth Physics | senk-io | 维护者 | [一手来源](https://github.com/bakboem/nb3-cloth-physics/blob/1f180d58fd48798047f96094b0d8f1277be93fb8/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| BlenderWorld | BlenderWorld contributors | 维护者 | [一手来源](https://github.com/QwenLM/BlenderWorld/blob/dd4f3571faed4ed45cc720ac94835534b9f67836/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Wharton Game Development Skillset | Wharton Generative AI Labs | 维护者 | [一手来源](https://github.com/wharton-generative-ai-labs/gamedev-skillset/blob/2efa534f44d5fa8c7fd8d2b5abf4560cf89aa4f9/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| CAESR-Bench | The CAESR-Bench Authors | 维护者 | [一手来源](https://github.com/lzhangbj/CAESR-Bench/blob/4fc51f3b66c6c48cb4fabd1ce7436fc5f1ca56ca/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Dialogue QA Evaluator | Khodjaev Khasan | 维护者 | [一手来源](https://github.com/CD-Portfolio/dialogue-qa-evaluator/blob/42fd69e1b6ee83d98606796e2a1738d48bdd55e3/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Renew Engine | Renew Engine maintainers | 维护者 | [一手来源](https://github.com/renew-engine/renew/blob/8ff30db2ba53b6c479956b9440823428da54480e/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| MAGA (Make Any Game Advanced) | Byungjun Kim (lidge-jun) and OpenGame contributors | 维护者 | [一手来源](https://github.com/lidge-jun/maga/blob/c61bc83274566cb1323809eed9b258c0bb1be1a4/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| RPG Reactor | Psychronic | 维护者 | [一手来源](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2070,3 +2077,31 @@ Steam 字标取自 Valve 官方商店页面，标识本指南介绍的游戏分�
 ### NB3 Cloth Physics
 
 依据固定原始代码 MIT 许可证中的署名主体记录；不采用未经核实的项目标志或示例资产。
+
+### BlenderWorld
+
+依据固定作者代码许可与仓库署名；不采用项目标志或参考资产。
+
+### Wharton Game Development Skillset
+
+依据固定作者代码许可与仓库署名；不采用项目标志或参考资产。
+
+### CAESR-Bench
+
+依据固定作者代码许可与仓库署名；不采用项目标志或参考资产。
+
+### Dialogue QA Evaluator
+
+依据固定作者代码许可与仓库署名；不采用项目标志或参考资产。
+
+### Renew Engine
+
+依据固定作者代码许可与仓库署名；不采用项目标志或参考资产。
+
+### MAGA (Make Any Game Advanced)
+
+依据固定作者代码许可与仓库署名；不采用项目标志或参考资产。
+
+### RPG Reactor
+
+依据固定原始代码许可署名维护者；不采用项目标志或示例资产。

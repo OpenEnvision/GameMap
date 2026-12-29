@@ -20664,5 +20664,48 @@
     "description": "d86ed8f9fc46abaff2d33e9332d7591ee605d0888e2222e74039ce0f5ac30308",
     "aiUse": "fe44b1b240af630d4a0bf169cb5156172bac5cd7bde58c58003e88fab1a19118",
     "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "paper:paper-arxiv-2610-23986": {
+    "description": "aa28d6ee6f3f291fafd7f7793a269aa3263d0d1cc97acabace0237dd9045ea18",
+    "classification": "a3cd91c8044aa255b091ec71e78863e70f369e04c6018909609ed88074fcb07b",
+    "topics": "40606ec75c41ed78cd610843adc4793cc51dec21212830fcf0acc3ca4ae9be3e"
+  },
+  "paper:paper-arxiv-2611-41733": {
+    "description": "7fc29312c0f8bda2c8e9783a447b4ce7497542ff8526d8413c6bd85847b05c24",
+    "classification": "7a2c71b88fe0d276b461acb82ba080f976331068e930a63231f72b131d94e622",
+    "topics": "30cbd546f160f4d99424a4003bda8694c7071e47ca049a3ea10d6ed892897c9f"
+  },
+  "paper:paper-wharton-pre-obsoleted-report-1": {
+    "description": "ff53eb6a4af96f779898f463ab908e59164a5d85b7ac292d7a676fd71c61fba2",
+    "classification": "96814c7afa924b85d9c28efe6e728ac12c6bae81c906118ff60459396f0fc2cd",
+    "topics": "3119b6f0790e8cb80120eb1c66160bd8e0a3b71e7cabe0aee75403c6ca7e1092"
+  },
+  "resource:blenderworld-benchmark": {
+    "summary": "572002acf34e93f725555956944a95c53996fe4a9b232d817f08e287186653a8",
+    "detail": "2006ba585c53f01412ea65435475f5c5574beaa13f519e81b904d5c380afa589"
+  },
+  "resource:wharton-gamedev-skillset": {
+    "summary": "70ccc6b3a94bb0807e1fc1f3f69cb0cde66984b0ea6a7a62e1e749b4d1ac5b84",
+    "detail": "a502a0dc6f6c3ae017d1f9bd28be4e6e95da827532337ca9ca58441bcd80da68"
+  },
+  "resource:caesr-bench": {
+    "summary": "6aba736c3963acd7218221599faecb94385a4c7fc444ca71e20f828552bac7da",
+    "detail": "ea37c487a0d80ccb83d4976bb114dc5f30a3ea46f9d92f52300e782db0680a8b"
+  },
+  "resource:dialogue-qa-evaluator": {
+    "summary": "6ad8cebf0cc0e419c26c62cea458d9268327544c0587c44fc576d9f6388c9658",
+    "detail": "5fb9805e1c1ba58112aabef3aba0acee87cf93d372cd960dbaab9c5d6fd0aff2"
+  },
+  "resource:renew-engine": {
+    "summary": "1f0388587d7c24fd70512dd8b144cc77d1e47dce9d098f4fa67f7b8bba4117b1",
+    "detail": "d8b0f159ffd4204c1854e95037de61df72f2449ebf93b2771c125a734f2f2f0c"
+  },
+  "resource:maga-opengame": {
+    "summary": "f9f61851e2d7dad2fb177375f5b6754959977aa3a352fbfedfdc6ea328bee277",
+    "detail": "fe976925de07514b98d5f57b8805f5d903652543ea5f1d0cbe5ed170440ea7e5"
+  },
+  "resource:rpg-reactor": {
+    "summary": "0a5b222539f7219ac32f6002fd16acb4a783285eb62b6fe1d765bce2f76427b2",
+    "detail": "8f0caaf9ce7103346a01f6beac096943636f43b838f5502d7c740ce60f1ca376"
   }
 }

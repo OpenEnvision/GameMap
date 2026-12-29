@@ -1992,6 +1992,102 @@
     "verified": "2026-12-29"
   },
   {
+    "id": "renew-engine",
+    "name": "Renew Engine",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Rust game engine with fixed-point simulation, headless CLI and MCP.",
+    "detail": "Apache-2.0 v0.3.0 source offers a fixed-step Q47.16 simulation, Vulkan rendering and JSON CLI. Exact author CI passed 30 jobs, including five determinism targets; advisory mobile checks do not certify every device. The README describes early development, separate crates at 0.1.1 and unstable APIs. Same-build state agreement is not visual determinism or shipping-game readiness. No engine, samples, graphics or audio were run.",
+    "url": "https://github.com/renew-engine/renew",
+    "links": [
+      {
+        "label": "Pinned source",
+        "url": "https://github.com/renew-engine/renew/tree/8ff30db2ba53b6c479956b9440823428da54480e"
+      },
+      {
+        "label": "Apache-2.0 code license",
+        "url": "https://github.com/renew-engine/renew/blob/8ff30db2ba53b6c479956b9440823428da54480e/LICENSE"
+      },
+      {
+        "label": "Author CI",
+        "url": "https://github.com/renew-engine/renew/actions/runs/51112661173"
+      }
+    ],
+    "tags": [
+      "Rust",
+      "Determinism",
+      "MCP",
+      "Headless"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
+    "id": "rpg-reactor",
+    "name": "RPG Reactor",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Open-source RPG editor and runtime for MV/MZ-style maps, events and databases, with 2D and 3D rendering.",
+    "detail": "MIT v0.99.8.7 original code includes an NW.js editor, PixiJS 8 and Three.js renderer, complementary MV/MZ plugin layers and legacy imports. Pinned status explicitly says isolated scenes do not establish full-game compatibility; weak-GPU and fallback paths require further verification. The author release CI passed nine Node/check jobs. Third-party projects, assets and plugin terms remain separate. Author itch lists free, optional support. No binary, sample project, model or runtime was downloaded or run.",
+    "url": "https://github.com/Psychronic-Games/RPGReactor",
+    "links": [
+      {
+        "label": "Pinned source release",
+        "url": "https://github.com/Psychronic-Games/RPGReactor/tree/eae1596446908d415232c25a427df7daec86479a"
+      },
+      {
+        "label": "MIT original code license",
+        "url": "https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/LICENSE"
+      },
+      {
+        "label": "Pinned compatibility status",
+        "url": "https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/docs/STATUS.md"
+      },
+      {
+        "label": "Third-party notices",
+        "url": "https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/THIRD_PARTY_NOTICES.md"
+      },
+      {
+        "label": "Author CI",
+        "url": "https://github.com/Psychronic-Games/RPGReactor/actions/runs/52207241403"
+      },
+      {
+        "label": "Author distribution",
+        "url": "https://psychronic.itch.io/rpg-reactor"
+      }
+    ],
+    "tags": [
+      "RPG",
+      "Editor",
+      "Compatibility",
+      "Three.js"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
     "id": "unreal-sun-temple-streaming",
     "name": "Unreal Engine · Stream the Sun Temple patio",
     "category": "engines",
@@ -30228,6 +30324,44 @@
     "verified": "2026-12-29"
   },
   {
+    "id": "dialogue-qa-evaluator",
+    "name": "Dialogue QA Evaluator",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Deterministic dialogue localization and branching-data checks.",
+    "detail": "MIT v0.4.0 alpha source checks identifiers, repeated placeholders, translations, glossary and graph reachability or dead ends. Sink-only rules do not prove absence of cycles, and reported label-set F1 is not a mandatory threshold. Exact author Python 3.10–3.12 CI passed; optional local Ollama semantic review is not independently verified. No software, model or dialogue data was run.",
+    "url": "https://github.com/CD-Portfolio/dialogue-qa-evaluator",
+    "links": [
+      {
+        "label": "Pinned source",
+        "url": "https://github.com/CD-Portfolio/dialogue-qa-evaluator/tree/42fd69e1b6ee83d98606796e2a1738d48bdd55e3"
+      },
+      {
+        "label": "MIT code license",
+        "url": "https://github.com/CD-Portfolio/dialogue-qa-evaluator/blob/42fd69e1b6ee83d98606796e2a1738d48bdd55e3/LICENSE"
+      },
+      {
+        "label": "Author CI",
+        "url": "https://github.com/CD-Portfolio/dialogue-qa-evaluator/actions/runs/52259968193"
+      }
+    ],
+    "tags": [
+      "Localization",
+      "Dialogue",
+      "QA"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
     "id": "tiled",
     "name": "Tiled",
     "category": "production",
@@ -30907,6 +31041,93 @@
         "note": "Text-only package with SKILL.md, LICENSE.md, references, and templates. CC BY-NC-SA 4.0 applies to this adaptation directory, not the whole repository; commercial distribution requires appropriate permission."
       }
     }
+  },
+  {
+    "id": "wharton-gamedev-skillset",
+    "name": "Wharton Game Development Skillset",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "A staged agent skillset for game vision, graybox, content, visuals, polish and handoff.",
+    "detail": "MIT v1.0.0 author repository describes six explicit signoff loops including graybox feel before art, optional AI or human review, Unity batch URP and web paths. Claude Code subagents and optional native tools or model accounts are prerequisites. The report is practitioner experience, not controlled evidence of autonomous success. Original code terms do not clear third-party assets or services. No workflow was run.",
+    "url": "https://github.com/wharton-generative-ai-labs/gamedev-skillset",
+    "links": [
+      {
+        "label": "Pinned source",
+        "url": "https://github.com/wharton-generative-ai-labs/gamedev-skillset/tree/2efa534f44d5fa8c7fd8d2b5abf4560cf89aa4f9"
+      },
+      {
+        "label": "MIT code license",
+        "url": "https://github.com/wharton-generative-ai-labs/gamedev-skillset/blob/2efa534f44d5fa8c7fd8d2b5abf4560cf89aa4f9/LICENSE"
+      },
+      {
+        "label": "Author report",
+        "url": "https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/"
+      }
+    ],
+    "tags": [
+      "Agent skills",
+      "Game production",
+      "Playtesting"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "assets",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
+    "id": "maga-opengame",
+    "name": "MAGA (Make Any Game Advanced)",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Engine-agnostic game agent skill with pre-release play-loop and license checks.",
+    "detail": "MIT v1.4.0 source includes a development skill, pre-release checks and browser play-loop verification. Author CI reports passing core and arcade workflows; the content hash excludes starter/dist and is not proof of the actual published bundle or full game completion. No installer, game or author workflow was run.",
+    "url": "https://github.com/lidge-jun/maga",
+    "links": [
+      {
+        "label": "Pinned source",
+        "url": "https://github.com/lidge-jun/maga/tree/c61bc83274566cb1323809eed9b258c0bb1be1a4"
+      },
+      {
+        "label": "MIT code license",
+        "url": "https://github.com/lidge-jun/maga/blob/c61bc83274566cb1323809eed9b258c0bb1be1a4/LICENSE"
+      },
+      {
+        "label": "Author core CI",
+        "url": "https://github.com/lidge-jun/maga/actions/runs/52322506574"
+      },
+      {
+        "label": "Author arcade CI",
+        "url": "https://github.com/lidge-jun/maga/actions/runs/52322506511"
+      }
+    ],
+    "tags": [
+      "Agent skills",
+      "Game QA",
+      "Provenance"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
   },
   {
     "access": {

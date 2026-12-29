@@ -654,5 +654,48 @@
     ],
     "year": 2026,
     "verified": "2026-12-29"
+  },
+  {
+    "id": "blenderworld-benchmark",
+    "name": "BlenderWorld",
+    "category": "3d",
+    "type": "benchmark",
+    "collection": "research",
+    "summary": "Evaluates editable Blender projects from text and visual references.",
+    "detail": "Author benchmark contains 223 tasks and 2,651 rubrics. The MIT source evaluates weighted structural criteria and visual quality as separate equally weighted scores; missing submissions count zero. It requires configured native Blender and model judges, with optional Harbor adapter. The dataset card separately lists MIT, not proof of all individual media rights. No model, task, media or verifier was run.",
+    "url": "https://github.com/QwenLM/BlenderWorld",
+    "links": [
+      {
+        "label": "Pinned source",
+        "url": "https://github.com/QwenLM/BlenderWorld/tree/dd4f3571faed4ed45cc720ac94835534b9f67836"
+      },
+      {
+        "label": "MIT code license",
+        "url": "https://github.com/QwenLM/BlenderWorld/blob/dd4f3571faed4ed45cc720ac94835534b9f67836/LICENSE"
+      },
+      {
+        "label": "Dataset card",
+        "url": "https://huggingface.co/datasets/Qwen/BlenderWorld"
+      },
+      {
+        "label": "Author benchmark",
+        "url": "https://blenderworld.github.io/"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "3D asset QA",
+      "Benchmark"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
   }
 ]
