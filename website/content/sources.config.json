@@ -664,6 +664,15 @@
       }
     }
   },
+  "data/segments/approved-threejs-gameplay-media.json": {
+    "exports": {
+      "default": {
+        "shape": "metadata",
+        "kind": "threejs-game",
+        "reason": "Reviewed static creator gameplay attachments with locally bundled WebP and provenance; original and full frame evidence remain private."
+      }
+    }
+  },
   "data/segments/approved-threejs-page-covers.json": {
     "exports": {
       "default": {

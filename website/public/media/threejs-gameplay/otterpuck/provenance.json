@@ -1,0 +1,55 @@
+{
+  "key": "threejs-game:otterpuck",
+  "origin": "creator-screenshot",
+  "sourceUrl": "https://github.com/edwinzhng/otterpuck/blob/7f4b643fc183ff29c35c74a24d5e9deb29bdf1e2/docs/images/first-person-faceoff.jpg",
+  "originalImageUrl": "https://raw.githubusercontent.com/edwinzhng/otterpuck/7f4b643fc183ff29c35c74a24d5e9deb29bdf1e2/docs/images/first-person-faceoff.jpg",
+  "reviewedAt": "2026-12-29",
+  "visualReview": "First-person fictional underwater hockey, puck and swimmers, scoreboard 0–0 at 2:56, game air and stamina HUD. Not title or cover. Exact inputs unknown. No independent runtime or AI claim.",
+  "gitBlob": "aef9e857b89b46ed6a92961d1cea31ac375321cb",
+  "rights": "Copyright (c) 2026 Edwin Zhang and contributors; pinned creator credits expressly license original screenshots under MIT. Screenshot proportionally resized and contained without cropping, converted to WebP; other assets and dependencies retain separate rights. No runtime certification.",
+  "rightsEvidenceUrl": "https://github.com/edwinzhng/otterpuck/blob/7f4b643fc183ff29c35c74a24d5e9deb29bdf1e2/docs/credits.md",
+  "original": {
+    "sha256": "f15b585d1dc676f143af37b5ce1dd3e465b1f65964035dd781fd6aa07d185186",
+    "bytes": 138675,
+    "width": 1324,
+    "height": 1314,
+    "format": "jpeg"
+  },
+  "frame": {
+    "sha256": "5e5955c8bb79f1146aef12f015032f572e8ba0221f6d7a57c9e58b4f37693678",
+    "bytes": 626535,
+    "width": 1324,
+    "height": 1314,
+    "format": "png"
+  },
+  "normalized": {
+    "sha256": "c8646ef118798c6f9e3e7821404c9d1ef601d8bef312c45e341bd2eb6ca45c6f",
+    "bytes": 19022,
+    "width": 1280,
+    "height": 720,
+    "format": "webp"
+  },
+  "processing": {
+    "crop": false,
+    "generatedSceneContent": false,
+    "fit": "contain",
+    "frameIndex": 0,
+    "frames": 1
+  },
+  "rightsEvidence": {
+    "license": {
+      "url": "https://github.com/edwinzhng/otterpuck/blob/7f4b643fc183ff29c35c74a24d5e9deb29bdf1e2/LICENSE",
+      "sha256": "d23a2fb530490a21f8bc10474e29232ae5a2da5c6009bac95abf7586de73073a",
+      "bytes": 1085,
+      "gitBlob": "75e8c1bbcf44747f53cc09c1fe570b5978001877",
+      "text": "MIT License\n\nCopyright (c) 2026 Edwin Zhang and contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    },
+    "credits": {
+      "url": "https://github.com/edwinzhng/otterpuck/blob/7f4b643fc183ff29c35c74a24d5e9deb29bdf1e2/docs/credits.md",
+      "sha256": "74ca39189100e7adce8b4f07d68c62dd797b450922b9c6c6d7c08c2cedbe7644",
+      "bytes": 373,
+      "gitBlob": "408907018cda958469a6092bb12bf77bc090c546",
+      "text": "# Credits\n\n- Game art and screenshots: Otterpuck, based on Edwin's references. [MIT License](../LICENSE).\n- Painted skies: generated with OpenAI for the alpine, forest, ruins, desert, glacier, and terminal arenas. [MIT License](../LICENSE).\n- Music and sound: [sources and licenses](../public/audio/CREDITS.md).\n- Multiplayer icon: [Lucide](../public/licenses/lucide.txt).\n"
+    }
+  }
+}

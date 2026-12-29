@@ -1,0 +1,42 @@
+{
+  "threejs-game:otterpuck": {
+    "src": "media/threejs-gameplay/otterpuck/preview.webp",
+    "alt": "First-person underwater hockey view with puck, swimmers, and the score tied 0–0.",
+    "caption": "Creator-published Otterpuck gameplay screenshot, with 2:56 remaining and air and stamina HUDs.",
+    "sourceUrl": "https://github.com/edwinzhng/otterpuck/blob/7f4b643fc183ff29c35c74a24d5e9deb29bdf1e2/docs/images/first-person-faceoff.jpg",
+    "origin": "creator-screenshot",
+    "reviewedAt": "2026-12-29",
+    "originalImageUrl": "https://raw.githubusercontent.com/edwinzhng/otterpuck/7f4b643fc183ff29c35c74a24d5e9deb29bdf1e2/docs/images/first-person-faceoff.jpg",
+    "width": 1280,
+    "height": 720,
+    "sha256": "c8646ef118798c6f9e3e7821404c9d1ef601d8bef312c45e341bd2eb6ca45c6f",
+    "bytes": 19022,
+    "original": {
+      "sha256": "f15b585d1dc676f143af37b5ce1dd3e465b1f65964035dd781fd6aa07d185186",
+      "bytes": 138675,
+      "width": 1324,
+      "height": 1314,
+      "format": "jpeg"
+    },
+    "frame": {
+      "sha256": "5e5955c8bb79f1146aef12f015032f572e8ba0221f6d7a57c9e58b4f37693678",
+      "bytes": 626535,
+      "width": 1324,
+      "height": 1314,
+      "format": "png"
+    },
+    "rights": "Copyright (c) 2026 Edwin Zhang and contributors; pinned creator credits expressly license original screenshots under MIT. Screenshot proportionally resized and contained without cropping, converted to WebP; other assets and dependencies retain separate rights. No runtime certification.",
+    "localizations": {
+      "zh": {
+        "alt": "第一人称水下曲棍球画面，呈现球、游泳角色与0比0比分。",
+        "caption": "作者发布的 Otterpuck 游戏截图：剩余2分56秒，显示氧气与耐力状态。",
+        "sourceHash": "449e1d7f14c879599641cfa2029e15905faa6f0e36f18322e936ebc8afba7f26"
+      }
+    },
+    "provenance": {
+      "src": "media/threejs-gameplay/otterpuck/provenance.json",
+      "sha256": "b89206efa3613a3ef25d83bb20339f0b96cbdce2b403d87c7a0f3f7763abbd62",
+      "bytes": 3936
+    }
+  }
+}
