@@ -19002,5 +19002,50 @@
     "description": "e0ce436636841fec401c21a465d2d9fb42dfd8bbe2c56ac7bccfd1a6adffa33c",
     "aiUse": "47b75e49a6877a30cd48f6dd42fb4921a70ea78748409ea5224ed34a32e016bd",
     "steps": "13e8064d37519c05235ccd8a2619f1a62151bd3e0d064b9acd0a68add109e4a2"
+  },
+  "example:zoomie-zoe": {
+    "description": "fb969d17b9274b83886b61323dfe808ca5e3a41c363cee3170e858f75f7b341f",
+    "aiUse": "69176f98f5da54c351c58ee63e0737624e199304581be9accd33de86cf009bab",
+    "steps": "d2a17c2175660b505034ea8ada8b11f3e781edabc89d1f15670f5a068bdc55b5"
+  },
+  "example:tubby-springs": {
+    "description": "0f1f17719624bcbbf82d8bf5e6775858e1f337567083863f7036fbd19b958da2",
+    "aiUse": "4d34472124e8596c67f45a5c0b66d5cb75efe255e101bcf51cc5520de02056bf",
+    "steps": "8f3b2688dd68c55838cb586cac06ca429a0630fa68fb48f2341cc22e4c7c1009"
+  },
+  "example:deep-glow-oyekamal": {
+    "description": "31e313b64c7fd8d3e1c436b82ecda21af1d1c39386e7cc9334d957ad2736d2aa",
+    "aiUse": "7942fc81b445047d24dbcca4b4bc23c2cc762be500266b2c04a859057abb5b20",
+    "steps": "1bd6bde3e5ce3a23050bc0c8ea2abb76c14055adcee97d9843961cc431992ff9"
+  },
+  "example:parcel-pilot": {
+    "description": "4226e76e5767c08b76d1a030aa51a1a970cef9d2aa9c31da3bc98648f17f41b7",
+    "aiUse": "6d52c2e071caed51b23d0173d279338fddf224b6834bde6260111646ea7778c0",
+    "steps": "83d677b1a5f5a7954ffe9ab102b77eb5fe53ac1aeedcaaf5b89fed3262f8c7d3"
+  },
+  "example:tail-trails": {
+    "description": "c0b9ae18ff483bb6246ac46cb71ea609d9a59322ec74cac31e77a711869ad48d",
+    "aiUse": "bb8cf7ae2a888075973a9200e9bb199b7949545e8dfdeebb903789346a53f7e5",
+    "steps": "815f555bfd1d7948d8959cd6db9a5c93930aeeedc8f0f75231f27ae59b133423"
+  },
+  "example:crownwind-game": {
+    "description": "8facddecdb0fcf1ae8a4f0422db935b3a5b97ccb3901e7ec69a2b876581caaaf",
+    "aiUse": "e1ddbcad82298a133b6333761b8c3dc5670ae0bb063c800ceeb6302feb9a855e",
+    "steps": "2f7d9913cb5f173fc80a9a1882244e98b4fb252accf4968380e0c858a57f9a2c"
+  },
+  "example:vigil-of-ash": {
+    "description": "735f5dea01a86a50a0b5d71e6350c600a8da1dc2cea7c4003f3a4c45bd1d159f",
+    "aiUse": "609aa58afd3ac9865eee378d959a7b409941294285e213723f4c9b00ed62b643",
+    "steps": "49c6ced6a6a79b11895782d7a6a325d8229db5bebadec7bcbe26b571f58098be"
+  },
+  "example:little-woodland": {
+    "description": "2056514d556c977f20519773d3724156f843e91d1111e56fd8365f174ce2aa52",
+    "aiUse": "44efa7b85e2e4adae2dae409cd020f70f431c1e349b2f6916174047c921d611a",
+    "steps": "a67ecdfd4b3e3b96c55c2a175a21d620351917b897cf16fe4ad5010cc52524c6"
+  },
+  "example:head-soccer-guyyad00": {
+    "description": "47ccc20cf40abde79dceb8bd8877645a8e0d331e53cb73ab24cdaeb81fbf2b44",
+    "aiUse": "87f3d9b218bac107941ff07c6b411e8f68962e0481b8afa4c5345d75777afb04",
+    "steps": "7b235743b2b890f632f913fdbeabf0b5633758db1b4a39d843bbcbda1f888cbc"
   }
 }

@@ -32045,4 +32045,426 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "zoomie-zoe",
+    "title": "Zoomie Zoe",
+    "description": "A playful cartoon arcade game with a tiny dog and looping game mechanics. The author’s genuine portrait-format bedroom gameplay screenshot shows the cartoon character looping around virtual shoes on a patterned playfield, score 7 and a 39-second counter.",
+    "engine": "HTML / CSS / JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned README explicitly credits Claude Code and author-created art, characters and code; initial substantive commit 51b8e420e00331ee8b2d80535f770f91f5bc0882 co-credits Claude Opus 5.5.",
+    "steps": [
+      "Review the pinned creator README and actual bedroom gameplay screenshot.",
+      "Observe the cartoon character, virtual items, score and timer in the game; no independent run, inputs, completion or real animal guidance claimed."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/vinayavc/zoomie-zoe/blob/b2cd98d04c82d9e186a29973e78fe05d2549bf4c/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Zoomie Zoe",
+      "url": "https://github.com/vinayavc/zoomie-zoe",
+      "kind": "source",
+      "note": "The pinned author README directly embeds the phone gameplay screenshot, with descriptive bedroom caption. The author introduced the screenshot in commit 74d136261cba9e5e4d92234d68682ae978157e22; exact capture input unknown, no independently established run or current-build parity. No audio or game execution claimed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/vinayavc/zoomie-zoe",
+      "scope": "unverified-project",
+      "note": "Project-wide license not established during this review. The creator states the game artwork, characters and code are original; no reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/vinayavc/zoomie-zoe/blob/b2cd98d04c82d9e186a29973e78fe05d2549bf4c/README.md",
+      "note": "Pinned README explicitly credits Claude Code and author-created art, characters and code; initial substantive commit 51b8e420e00331ee8b2d80535f770f91f5bc0882 co-credits Claude Opus 5.5."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "zoomie-zoe",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "e029f829797c2250ed6b4e40cd1535605fba86f2d485a3a6d6524b9b4eb5217b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "tubby-springs",
+    "title": "Tubby Springs",
+    "description": "A cozy fictional animal-resort management game with cut-paper style visitors, facilities and a progression HUD. Author’s actual Day 1 gameplay image shows 332 fictional coins, four of ten happy visitors, reputation 58 and the first goal partly completed.",
+    "engine": "Phaser / TypeScript / Vite",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The pinned README credits Yitong Hu’s game design and development with OpenAI Codex assistance. Original animal references and animation sheets were generated through DreamLayer; project-specific scenery, facilities and interface were created with Codex assistance. The underlying image or animation model is unidentified.",
+    "steps": [
+      "Review the pinned creator README and credit register, including the creator’s running-game desktop screenshot.",
+      "Observe the fictional resort, animal characters and in-game progression counters without independently running the game or making real business or animal-care recommendations."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/YitongHuGpm20/Tubby-Springs/blob/84cf6473ca6f4c5c02a5ab34511639523182226f/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Tubby Springs",
+      "url": "https://github.com/YitongHuGpm20/Tubby-Springs",
+      "kind": "source",
+      "note": "Author’s pinned CREDITS.md explicitly states desktop preview was captured from running Tubby Springs in local Chrome and is not a mockup. Specific capture input, date and independent current-build parity unknown; no independent runtime, completion or game audio claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/YitongHuGpm20/Tubby-Springs",
+      "scope": "unverified-project",
+      "note": "Project-wide license not established. Creator credit register attributes DreamLayer-generated character material to the project under service terms, without claiming CC0 or third-party pack rights; original project scenery and interface, fonts separately SIL Open Font License. No reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/YitongHuGpm20/Tubby-Springs/blob/84cf6473ca6f4c5c02a5ab34511639523182226f/README.md",
+      "note": "The pinned README credits Yitong Hu’s game design and development with OpenAI Codex assistance. Original animal references and animation sheets were generated through DreamLayer; project-specific scenery, facilities and interface were created with Codex assistance. The underlying image or animation model is unidentified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "tubby-springs",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "e029f829797c2250ed6b4e40cd1535605fba86f2d485a3a6d6524b9b4eb5217b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "deep-glow-oyekamal",
+    "title": "Deep Glow",
+    "description": "A stylized underwater arcade dodger with a glowing cartoon squid, marine obstacles and a score-and-lives display. The author’s genuine portrait gameplay frame shows score 38 and two remaining lives.",
+    "engine": "Godot 4.7",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned README credits Claude Code with Godot MCP tools; substantive author commit 7d7c62c6d4be121a6f3854c6a67f587e2d1abfec co-credits Claude Opus 5.5. Pinned progress documentation reports rendered game frames.",
+    "steps": [
+      "Review the pinned creator documentation and selected actual underwater gameplay frame.",
+      "Observe the cartoon game scene, score and lives; author capture is scripted, not an independently reproduced run or score."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/oyekamal/deep-glow/blob/620307969e1cabf35193b365744ce810db609d18/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Deep Glow",
+      "url": "https://github.com/oyekamal/deep-glow",
+      "kind": "source",
+      "note": "Creator progress report points to its screenshots directory. Creator capture script tools/capture.gd documents its normal scene and simulated ordinary key/mouse input at deterministic timing without direct gameplay state writes. Selected gameplay-1.png is an actual active-game frame, not the title, game-over frame, or external reference-demo imagery. Capture input for this particular image not independently reconstructed; no independent game run, score reproduction, completion or audio claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/oyekamal/deep-glow",
+      "scope": "unverified-project",
+      "note": "Project-wide license not established. Author states original artwork is drawn in code; Quicksand font OFL and separate Godot MCP component MIT referenced by creator. Original creator gameplay screenshot only; no broader rights inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/oyekamal/deep-glow/blob/620307969e1cabf35193b365744ce810db609d18/README.md",
+      "note": "Pinned README credits Claude Code with Godot MCP tools; substantive author commit 7d7c62c6d4be121a6f3854c6a67f587e2d1abfec co-credits Claude Opus 5.5. Pinned progress documentation reports rendered game frames."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "deep-glow-oyekamal",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "e029f829797c2250ed6b4e40cd1535605fba86f2d485a3a6d6524b9b4eb5217b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "parcel-pilot",
+    "title": "Parcel Pilot",
+    "description": "A fictional low-poly delivery arcade game featuring a cartoon biplane and floating island scenery. The author's genuine gameplay screenshot shows a virtual parachute parcel, celebratory confetti, score 84, one delivery and a 1:34 timer.",
+    "engine": "Godot 4.7 / Blender 5.1",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README explicitly credits Claude Code (Claude Opus 5.5); creator documents an original procedural Blender asset pipeline and Godot game development.",
+    "steps": [
+      "Review the pinned creator README and the author's actual virtual delivery-game screenshot.",
+      "Observe the low-poly scenery, virtual parcel and delivery celebration HUD; no independent gameplay, score reproduction or real flight procedure is claimed."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Samizdat-Publications/parcel-pilot/blob/9946948f62f75bcb10c79adbd1f14dde83106c02/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Parcel Pilot",
+      "url": "https://github.com/Samizdat-Publications/parcel-pilot",
+      "kind": "source",
+      "note": "Pinned README directly embeds the selected authentic delivery frame. Author capture tour script (Git blob 55fceac29f84c8036b8877971786918bd004ff86) starts the normal game shift and waits for a real in-game delivery before capturing 04_delivered; the author’s ordinary automated game controls are used (autopilot script Git blob 6867296db760362039e2234d20750acd41b4b05a). Later capture-tour scenes use explicit state modifications and are excluded. Selected frame is scripted creator gameplay, not manual input or independent run; no score reproduction or completion claimed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Samizdat-Publications/parcel-pilot",
+      "scope": "unverified-project",
+      "note": "MIT game code; creator describes original procedural Blender models and game content, third-party components retain separate licenses. Creator screenshot attribution only; no broader reuse rights inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Samizdat-Publications/parcel-pilot/blob/9946948f62f75bcb10c79adbd1f14dde83106c02/README.md",
+      "note": "Pinned creator README explicitly credits Claude Code (Claude Opus 5.5); creator documents an original procedural Blender asset pipeline and Godot game development."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "parcel-pilot",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "ea7832fed59be0bbc06eddaa891122b83074b5ae5622770c825ee1f8933548e5",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "tail-trails",
+    "title": "Tail Trails",
+    "description": "A stylized low-poly cartoon cat racing game with virtual track scenery. The author's genuine gameplay screenshot shows cat racers on a pine-lined track, a minimap, first lap of four, fourth of six places and a lap time of 17.82 seconds.",
+    "engine": "Godot 4.6 / C#",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README explicitly states Claude Code produced all implementation, with Opus 5 used for initial architecture and Sonnet 5 for subsequent features, fixes and maintenance. These are creator-reported tool and model labels.",
+    "steps": [
+      "Review the pinned creator README and original virtual cat-race gameplay screenshot.",
+      "Observe the stylized game scene and virtual lap/place/time HUD; author Windows release metadata is reviewed only, without fetching an installation archive, independent runtime, or real-world driving advice."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Qialet/tail-trails/blob/ae126a8bfef3b28afbfb4344152f515aaa161d92/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Tail Trails",
+      "url": "https://github.com/Qialet/tail-trails/releases/download/v0.1.0-test.2/tail-trails-windows.zip",
+      "kind": "download",
+      "note": "Official creator GitHub Releases metadata reviewed: v0.1.0-test.2, published 2026-08-22T09:04:32Z, not draft or prerelease; uploaded Windows release asset tail-trails-windows.zip, 86,835,522 bytes; API metadata SHA-256 18291fd6cc3f97617e8a8e627ed504c73a928aa49fd223156a84b14d2b950da8. Archive not fetched or run; no independent binary hash or signature verification. Creator README embeds actual cat-race screenshot, introduced as real screenshots in author commit bfd6b46b969fdebcbb640a9910718379edd1b446. Capture input and exact release-build parity unknown; no independent run, score or network/LAN test claimed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Qialet/tail-trails",
+      "scope": "unverified-project",
+      "note": "MIT source; audio asset licenses stated separately by creator. Author screenshot demonstrates actual virtual gameplay; no independent runtime or general reuse claim."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Qialet/tail-trails/blob/ae126a8bfef3b28afbfb4344152f515aaa161d92/README.md",
+      "note": "Pinned creator README explicitly states Claude Code produced all implementation, with Opus 5 used for initial architecture and Sonnet 5 for subsequent features, fixes and maintenance. These are creator-reported tool and model labels."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "tail-trails",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "cc86445dc0f2c0b8bf79196b3b0da0e09cf8880115c131ec1d946ace0158782d",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "crownwind-game",
+    "title": "Crownwind (working title)",
+    "description": "An original pixel-art platform-adventure, still using its working title. The author's historical M2 tutorial gameplay image shows the prince in a forest level with a live timer, zero deaths, zero of five checkpoints and an in-game control guide.",
+    "engine": "Rust / Bevy 0.20.1",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author README assigns the deterministic core, Bevy integration and game app to Claude, and the asset pipeline, original artwork and content to Codex. Both Claude Code Desktop and Codex Desktop are explicitly named; models are not inferred.",
+    "steps": [
+      "Review the pinned creator README, M2 visual scale report and author’s actual historical level-start screenshot.",
+      "Observe the pixel-art forest, character and tutorial HUD; no independent game run, victory or current release parity claimed."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/minitheguitarist/crownwind-game/blob/efa6dd5c3781b04e4f80709c32626a3330a6851e/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Crownwind (working title)",
+      "url": "https://github.com/minitheguitarist/crownwind-game",
+      "kind": "source",
+      "note": "Author’s M2 visual scale report explicitly lists game_start.png as level start (not the separate review sandbox or victory frames), and reports real-window autoplay for the historical build. The selected image shows an active tutorial gameplay timer and checkpoint HUD. Specific capture input unknown; not independently executed or assumed to match the current release. Separate review/calibration screenshots excluded."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/minitheguitarist/crownwind-game",
+      "scope": "unverified-project",
+      "note": "MIT Rust source; pinned asset provenance documents original M2 pixel masters and terrain authored with Codex under MIT. Later PixelLab assets have separate terms; these are not claimed to appear in the selected historic frame."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/minitheguitarist/crownwind-game/blob/efa6dd5c3781b04e4f80709c32626a3330a6851e/README.md",
+      "note": "Pinned author README assigns the deterministic core, Bevy integration and game app to Claude, and the asset pipeline, original artwork and content to Codex. Both Claude Code Desktop and Codex Desktop are explicitly named; models are not inferred."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "crownwind-game",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "6a36ac0998a2142d20dd2d77fd636a2d80ae260e373dfb29922a747f05b2698f",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "vigil-of-ash",
+    "title": "Vigil of Ash",
+    "description": "A fictional Gothic fantasy exploration game. The author’s genuine mobile-emulator gameplay screenshot shows a rear-view fantasy avatar approaching a moonlit castle, with movement joystick, game HUD and ash count of zero.",
+    "engine": "JavaScript / Three.js / WebGL 2",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README explicitly credits Codex; substantive author commits 95bada370fe44437069e6f14642637365b379ff2 and 8b8157821eccc8a2ac47d20f906054414e3a24b3 document development.",
+    "steps": [
+      "Review the pinned creator README, actual mobile gameplay image and creator’s third-party art credits.",
+      "Observe the fictional castle scene, character and interface without independently running the game."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/JayDev-27/vigil-of-ash/blob/fb34dd9fad5d3f7ab849d804844c1d882ecf1624/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Vigil of Ash",
+      "url": "https://github.com/JayDev-27/vigil-of-ash",
+      "kind": "source",
+      "note": "The pinned creator README embeds this active mobile interface image and explicitly identifies captures from Chrome’s mobile emulator. Specific gameplay capture input, exact date and current-release parity unknown. No independent browser run, interaction, audio or completion claimed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/JayDev-27/vigil-of-ash",
+      "scope": "unverified-project",
+      "note": "Project-wide license not established. Creator art credits identify a modified Lee Perry-Smith Infinite-Realities head scan (CC BY 3.0) sourced through Three.js examples, Poly Haven CC0 textures/environment, Three.js MIT and fonts OFL; source credits retained. No general reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/JayDev-27/vigil-of-ash/blob/fb34dd9fad5d3f7ab849d804844c1d882ecf1624/README.md",
+      "note": "Pinned creator README explicitly credits Codex; substantive author commits 95bada370fe44437069e6f14642637365b379ff2 and 8b8157821eccc8a2ac47d20f906054414e3a24b3 document development."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "vigil-of-ash",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "84bfec83eaeb93d6f2fe52c014bd4eaf5e16bcc36347b84c890ad340c70f3545",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "little-woodland",
+    "title": "Little Woodland / Woodland Post",
+    "description": "A cozy illustrated woodland match-3 puzzle with fictional letter-delivery objectives. The author’s genuine gameplay screenshot shows the 7×7 illustrated Woodland Post board, selected mushroom tile, 20 moves left and zero of one letters delivered.",
+    "engine": "C++17 / OpenGL 3.3 / GLFW",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README explicitly credits OpenAI Codex for implementation, architecture changes and testing, alongside human review and AI-assisted original illustration workflows. Initial substantive screenshot-introduction commit is 54ca0bbffa7434b959826e0ba2ecc4aa8d48ffc0.",
+    "steps": [
+      "Review the pinned creator README and the author’s actual Woodland Post gameplay screenshot.",
+      "Observe the illustrated match-3 board, letter-delivery objective and in-game counters without independently running the project."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/talia-protasova/little-woodland/blob/1c93fa4b6f7bd662fdff84670d636527e38cd1f9/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Little Woodland / Woodland Post",
+      "url": "https://github.com/talia-protasova/little-woodland",
+      "kind": "source",
+      "note": "The pinned creator README directly embeds the actual gameplay image and describes its match-3 board, letter delivery objective and woodland-themed interface. Creator describes manual game review, but selected screenshot’s specific capture input/date and current-build parity are unknown. No independent run, audio or completion claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/talia-protasova/little-woodland",
+      "scope": "unverified-project",
+      "note": "Project-wide license not established. Author describes original art direction and AI-assisted illustration sprites; credited dependencies, fonts and audio retain separate terms. Creator screenshot attributed to the original author, no reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/talia-protasova/little-woodland/blob/1c93fa4b6f7bd662fdff84670d636527e38cd1f9/README.md",
+      "note": "Pinned creator README explicitly credits OpenAI Codex for implementation, architecture changes and testing, alongside human review and AI-assisted original illustration workflows. Initial substantive screenshot-introduction commit is 54ca0bbffa7434b959826e0ba2ecc4aa8d48ffc0."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "little-woodland",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "b52789e07996a26e6c3249638a5afaea082e8f95f024fc0d677fae5413ee96db",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "head-soccer-guyyad00",
+    "title": "Head Soccer (Unity 6 course project)",
+    "description": "An independently developed Unity course project for a fictional two-character arcade soccer match, distinct from commercial same-title games. The author’s actual Windows gameplay screenshot shows two cartoon players, a ball, a colorful stadium and a 3–2 virtual score with 0:48 remaining.",
+    "engine": "Unity 6 / URP 2D / C#",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned creator README credits AI-assisted code, project-specific ChatGPT drawings and generated voices under author review. Substantive gameplay-collision commit f7ae2b5aecf75fcb79fbe65f1fae0d981017a003 co-credits Cursor. No coding model inferred from artwork attribution.",
+    "steps": [
+      "Review the pinned creator README and original fictional Windows arcade match image.",
+      "Observe the cartoon match and virtual score HUD. Review the creator Android release metadata only, without fetching or running the APK or making real sports guidance."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/GuyYad00/Head-Soccer/blob/3bf430c1196f061fe116d34a21cbb2c7a8031083/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Head Soccer (Unity 6 course project)",
+      "url": "https://github.com/GuyYad00/Head-Soccer/releases/download/v1.0/HeadSoccer.apk",
+      "kind": "download",
+      "note": "Official creator GitHub Releases metadata checked: v1.0, published 2026-10-02T12:23:05Z, not draft or prerelease; uploaded HeadSoccer.apk Android ARM64 per author, 42,214,197 bytes, API metadata SHA-256 2d75adbc60d55c8e8721948bbd747406541403197d8f8380a83aac7c84fe8427. Package not fetched or run; metadata digest not independently reproduced and signature unverified. Author README embeds selected Windows match screenshot, not independent proof of Android release parity or a real match; author explicitly states the depicted ads represent fictitious businesses. Capture input unknown, no independent run, score, completion or platform parity claimed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/GuyYad00/Head-Soccer",
+      "scope": "unverified-project",
+      "note": "Project-wide license not established; creator credits Guy Yad Shalom and Tomer Yad Shalom for design, code and art direction, ChatGPT for project-specific character drawings and fictitious adverts; fonts separately OFL and audio separately credited by author. No general reuse grant implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/GuyYad00/Head-Soccer/blob/3bf430c1196f061fe116d34a21cbb2c7a8031083/README.md",
+      "note": "Pinned creator README credits AI-assisted code, project-specific ChatGPT drawings and generated voices under author review. Substantive gameplay-collision commit f7ae2b5aecf75fcb79fbe65f1fae0d981017a003 co-credits Cursor. No coding model inferred from artwork attribution."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "head-soccer-guyyad00",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "c1aaaac77a19fef1bfa7cd29ec64c5ed0680749c870acac16cac9f5e763744fa",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

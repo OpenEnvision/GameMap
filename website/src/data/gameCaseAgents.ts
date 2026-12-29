@@ -1277,4 +1277,20 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "skybound-sankranti": ["other"],
 
   "circuit-bloom-pixijs": ["codex","other"],
+
+  "zoomie-zoe": ["claude-code","claude-model"],
+  "tubby-springs": ["codex"],
+  "deep-glow-oyekamal": ["claude-code","claude-model"],
+
+  "parcel-pilot": ["claude-code","claude-model"],
+
+  "tail-trails": ["claude-code","claude-model"],
+
+  "crownwind-game": ["claude-code","codex"],
+
+  "vigil-of-ash": ["codex"],
+
+  "little-woodland": ["codex"],
+
+  "head-soccer-guyyad00": ["cursor"],
 };
