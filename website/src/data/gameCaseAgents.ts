@@ -1384,4 +1384,40 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "forbidden-city-night-of-the-undead": ["other"],
   "bharat-utsav": ["claude-model"],
   "lucha-camino-a-la-gloria": ["claude-model"],
+
+  "which-way-is-up-refresh": ["codex"],
+  "chair-chess-ajsousas": ["claude-model"],
+  "lampova-miradiv": ["claude-model"],
+  "druid-grove-cold-north-studio": ["claude-model"],
+  "sophies-shark-squad": ["claude-model"],
+
+  "tome-of-the-dead": ["claude-model"],
+  "glitch-trick-noru": ["claude-code","codex"],
+  "stillfire-wakedk": ["claude-code"],
+  "kanjink": ["claude-model"],
+  "unexpected-company-blonewolfs": ["codex"],
+
+  "slapstick-cut-me-in": ["claude-model","codex"],
+  "brake-for-cake": ["codex","claude-model"],
+  "room-of-memory-suu33": ["claude-model"],
+  "stack-and-sail": ["claude-model"],
+  "jelly-on-the-lam": ["codex","claude-model"],
+
+  "last-slime-cswude": ["codex"],
+  "stone-harbor": ["claude-model"],
+  "planet-bedroom": ["claude-model"],
+  "shake-the-world-arowx": ["claude-model"],
+  "one-drop-fareo": ["codex","claude-model"],
+
+  "four-hands-markli007": ["codex","claude-model"],
+  "foldfin": ["codex"],
+  "dry-dont-fry": ["codex"],
+  "globe-shakers-gp": ["claude-model"],
+  "snowlet-portec": ["codex","gemini-model"],
+
+  "the-dawn-of-film": ["claude-code"],
+  "the-directors-blind-puppeteers": ["claude-code"],
+  "one-more-take-jeddli": ["claude-code"],
+  "we-keep-that": ["codex"],
+  "before-tomorrow": ["claude-model","codex","other"],
 };
