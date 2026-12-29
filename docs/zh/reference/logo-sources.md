@@ -67,6 +67,8 @@
 | LÖVE | LÖVE | 品牌 | [一手来源](https://love2d.org/) | [原图](https://raw.githubusercontent.com/love2d/love/main/platform/xcode/Images.xcassets/OS%20X%20AppIcon.appiconset/256.png) | <code>logos/love2d-efe1bcd9f931.png</code> |
 | PlayCanvas | PlayCanvas | 品牌 | [一手来源](https://playcanvas.com/) | [原图](https://developer.playcanvas.com/img/playcanvas.webp) | <code>logos/playcanvas-25e3a8736f77.webp</code> |
 | Construct 3 | Scirra | 品牌 | [一手来源](https://www.construct.net/en) | [原图](https://editor.construct.net/r506-4/media/icon-256.png) | <code>logos/construct-3-18bb2378502d.png</code> |
+| Graze | Trysten / MidsizeCow | 维护者 | [一手来源](https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Residen3d | palamudin | 维护者 | [一手来源](https://github.com/palamudin/Residen3d/blob/6a17557a45cd9ab417041ac01cf031de119178c1/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | 品牌 | [一手来源](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [原图](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Add and unload an Addressables scene | Unity | 品牌 | [一手来源](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
@@ -186,6 +188,8 @@
 | Kenney Game Assets | Kenney | 维护者 | [一手来源](https://kenney.nl/support) | 仅署名维护者 | 仅显示维护者名称 |
 | ComfyUI | Comfy Org | 品牌 | [一手来源](https://github.com/Comfy-Org/ComfyUI) | [原图](https://docs.comfy.org/mintlify-assets/_mintlify/favicons/dripart/lS3H5I41bE6LSXEf/_generated/favicon/android-chrome-192x192.png) | <code>logos/comfyui-9b3fc30d5bc0.png</code> |
 | ComfyUI · Save and reopen a concept-art workflow | Comfy Org | 品牌 | [一手来源](https://docs.comfy.org/get_started/first_generation) | [原图](https://docs.comfy.org/mintlify-assets/_mintlify/favicons/dripart/lS3H5I41bE6LSXEf/_generated/favicon/android-chrome-192x192.png) | <code>logos/comfyui-9b3fc30d5bc0.png</code> |
+| stylized-3d | ShawnLYZ | 维护者 | [一手来源](https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender Game | cgrgurz | 维护者 | [一手来源](https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Blender | Blender | 品牌 | [一手来源](https://github.com/blender/blender) | [原图](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API 快速入门 | Blender | 品牌 | [一手来源](https://github.com/blender/blender) | [原图](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | 维护者 | [一手来源](https://github.com/KhronosGroup/glTF-Blender-IO) | [原图](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -310,6 +314,7 @@
 | AgentOdyssey | AgentOdyssey authors | 品牌 | [一手来源](https://agentodyssey.github.io/) | [原图](https://agentodyssey.github.io/img/logo.png) | <code>logos/agentodyssey-8c83530a9c7f.png</code> |
 | Agentic PCG | New York University · Game Innovation Lab | 机构 | [一手来源](https://zehua-jiang.github.io/AgenticPCG/) | [原图](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
 | Procedural Content Metageneration | New York University · Game Innovation Lab | 机构 | [一手来源](https://matt-quant-heads-io.github.io/procedural-content-metageneration/) | [原图](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
+| Kiln | Hin Lam / cozy99999 | 维护者 | [一手来源](https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Godot · A Player State Machine | Godot Engine | 品牌 | [一手来源](https://github.com/godotengine/godot-demo-projects/tree/master/2d/finite_state_machine) | [原图](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
 | Unity · Ride a Moving Platform | Unity | 品牌 | [一手来源](https://github.com/Unity-Technologies/CharacterControllerSamples/blob/master/_Documentation/Tutorial/tutorial-movingplatforms.md) | [原图](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
 | raylib · Compare Five Platformer Cameras | arvyy / raylib | 品牌 | [一手来源](https://github.com/raysan5/raylib/blob/master/examples/core/core_2d_camera_platformer.c) | [原图](https://raw.githubusercontent.com/raysan5/raylib/master/logo/raylib_256x256.png) | <code>logos/raylib-d89bf0333a7b.png</code> |
@@ -642,6 +647,14 @@ PlayCanvas 官方开发者站点用此图标标识引擎与编辑器文档。
 ### Construct 3
 
 Construct 3 官方浏览器编辑器将此图指定为应用图标。
+
+### Graze
+
+MIT 许可证注明 Trysten，项目案例研究也注明作者。仅显示维护者名称，不采用示例美术。
+
+### Residen3d
+
+MIT 许可证注明 palamudin。仅显示维护者名称，不采用基准图表或示例美术。
 
 ### Unreal Engine · Stream the Sun Temple patio
 
@@ -1118,6 +1131,14 @@ Comfy Org 在 ComfyUI 官方文档站声明了此应用图标。
 ### ComfyUI · Save and reopen a concept-art workflow
 
 Comfy Org 在 ComfyUI 官方文档站声明了此应用图标。
+
+### stylized-3d
+
+MIT 许可证注明 ShawnLYZ。仓库展示项目标志，但此处仅采用维护者名称，未选用该标志图形。
+
+### Blender Game
+
+MIT 许可证注明 cgrgurz。仅显示维护者名称，不采用 Blender 品牌标志或示例图片。
 
 ### Blender
 
@@ -1614,6 +1635,10 @@ RAIL 实验室在其论文列表中收录了这项研究，此处使用实验室
 ### Procedural Content Metageneration
 
 作者列明纽约大学游戏创新实验室与马耳他大学参与研究。此处使用纽约大学工程学院官网图标表示参研实验室。
+
+### Kiln
+
+MIT 许可证注明 Hin Lam，仓库由 cozy99999 维护。未采用原作者截图作为标识图形。
 
 ### Godot · A Player State Machine
 

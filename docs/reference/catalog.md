@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **788 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **792 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -27,11 +27,11 @@ This catalog lists **788 resources** across game engines, assets, coding agents,
 
 - [1. Coding agents](#agents) — 26 resources
 - [2. Engine & creation MCP servers](#engine-mcp) — 14 resources
-- [3. Engines & rendering](#engines) — 127 resources
+- [3. Engines & rendering](#engines) — 128 resources
 - [4. 2D art & sprites](#2d) — 321 resources
-- [5. 3D assets & animation](#3d) — 153 resources
+- [5. 3D assets & animation](#3d) — 155 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 80 resources
+- [7. Game creation & design](#production) — 81 resources
 - [8. Publishing](#publishing) — 27 resources
 
 <a id="agents"></a>
@@ -763,6 +763,7 @@ Tags: `Cocos Creator` · `Tweens` · `TypeScript` · `Movement`. Source reviewed
 | [GDevelop](https://gdevelop.io/features) | Create 2D and 3D games with a visual event system for object behavior and scene logic. | Tools & platforms | Coding / Assets / Scenes / Shipping |
 | [PlayCanvas](https://playcanvas.com/) | Build browser games with a WebGPU and WebGL2 engine and a collaborative visual editor. | Tools & platforms | Coding / Scenes / Testing / Shipping |
 | [Construct 3](https://www.construct.net/en/make-games/games-editor) | Build and preview 2D games in a browser with a visual layout editor, event sheets, and optional scripting. | Tools & platforms | Coding / Scenes / Testing / Shipping |
+| [Graze](https://github.com/MidsizeCow/Graze) · 2026 | A Godot 4.7 Forward+ plugin for world-anchored pixel-art rendering with live dynamic objects. | Tools & platforms | Scenes / Testing |
 | [Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA) · 2026 | Flagship open-source turn-based post-apocalyptic survival roguelike with procedural worlds (13.7k GitHub stars, CC BY-SA 3.0). | Tools & platforms | Coding / Runtime AI / Shipping |
 | [Endless Sky](https://github.com/endless-sky/endless-sky) · 2026 | Open-source sandbox space exploration, trading, and combat game in C++ (7.8k GitHub stars, GPL-3.0). | Tools & platforms | Coding / Assets / Shipping |
 | [The Battle for Wesnoth](https://github.com/wesnoth/wesnoth) · 2026 | High-fantasy open-source turn-based tactical strategy game with campaigns and multiplayer (7k GitHub stars, GPL-2.0+). | Tools & platforms | Planning / Coding / Assets / Runtime AI / Shipping |
@@ -856,6 +857,12 @@ Tags: `PlayCanvas` · `WebGPU` · `WebGL2` · `Visual editor` · `Open source`. 
 Start in the browser as a guest. Scirra documents a 25-event guest limit, 40 events with an account, and 50 after verifying its email address. Use the editor to preview your game and save an editable .c3p project. The Free edition includes HTML5 and Construct Arcade publishing. Desktop and mobile publishing and commercial use require an appropriate paid plan.
 
 Tags: `Construct 3` · `Event sheets` · `Browser editor` · `Visual scripting`. Source reviewed: 2026-12-10. Further reading: [Open Construct 3](https://editor.construct.net/) · [Free edition and account limits](https://www.construct.net/en/make-games/manuals/construct-3/getting-started/using-an-account) · [Compare Construct plans](https://www.construct.net/en/make-games/buy-construct) · [Commercial-use FAQ](https://www.construct.net/en/make-games/faq/monetising)
+
+**[Graze](https://github.com/MidsizeCow/Graze)**
+
+An independent MIT implementation of Ebert’s texel-splatting method. Grid, previous, eye, prop and far probes merge static captures with live geometry. The author describes fixed 2.5 cm world texels, probe diagnostics and screenshot regression checks, alongside disocclusion seams, shimmer and memory costs. The local test runner checks console markers; these tests have not been rerun for this catalog. Demo assets have separate CC0 notices.
+
+Tags: `Godot` · `Texel splatting` · `Pixel art` · `Rendering QA`. Source reviewed: 2026-12-29. Further reading: [Reviewed source revision](https://github.com/MidsizeCow/Graze/tree/ff85b87934f17a10215ba3f1ff257abe53f86265) · [License](https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/LICENSE) · [Design and limits](https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/docs/design.md) · [Author case study](https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/docs/case-study.md) · [Test runner](https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/tests/run_all.sh) · [Third-party notices](https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/THIRD_PARTY_NOTICES.md)
 
 **[Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA)**
 
@@ -4867,10 +4874,24 @@ Tags: `Procedural generation` · `Blender` · `Synthetic data` · `Scenes`. Sour
 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
+| [stylized-3d](https://github.com/ShawnLYZ/stylized-3d) · 2026 | An agent skill for applying coherent stylized rendering to Three.js and React Three Fiber scenes. | Tools & platforms | Assets / Scenes / Testing |
+| [Blender Game](https://github.com/cgrgurz/blender-game) · 2026 | A Blender asset-authoring skill with a static mesh, transform, weight and material checker. | Tools & platforms | Assets / Testing |
 | [Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets) | Builds reusable stylized 3D assets with Godot geometry and validation workflows. | Tools & platforms | Assets / Scenes / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[stylized-3d](https://github.com/ShawnLYZ/stylized-3d)**
+
+MIT source includes WebGL and WebGPU style recipes for light, color, lines, texture, shape and motion. The look helper records image and scene diagnostics; three supplied evaluation tasks specify preservation and appearance goals. Its warnings are not hard acceptance gates, and it installs a version-range browser dependency on first use. Author examples and evaluations are not independent test results.
+
+Tags: `Three.js` · `React Three Fiber` · `Art direction` · `Stylization` · `Agent skill`. Source reviewed: 2026-12-29. Further reading: [Reviewed source revision](https://github.com/ShawnLYZ/stylized-3d/tree/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74) · [License](https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/LICENSE) · [README and compatibility](https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/README.md) · [Visual diagnostic helper](https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/skills/stylized-3d/scripts/look.mjs) · [Authored evaluation tasks](https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/skills/stylized-3d/evals/evals.json)
+
+**[Blender Game](https://github.com/cgrgurz/blender-game)**
+
+The MIT tool documents a blockout, detail and texture workflow for game assets. Its checker reads evaluated visible or selected meshes and reports transform, topology, normals, pivot, material, UV and skin-weight findings. Pairwise mesh intersection checking is skipped above 300,000 triangles; it does not establish self-intersection freedom, deformation quality or exported-engine compatibility, and it reports rather than failing a process on every finding. Blender 5.3.1 is the author-tested version, not an independently verified run.
+
+Tags: `Blender` · `Mesh validation` · `Rigging` · `Asset pipeline` · `Agent skill`. Source reviewed: 2026-12-29. Further reading: [Reviewed source revision](https://github.com/cgrgurz/blender-game/tree/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01) · [License](https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/LICENSE) · [README](https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/README.md) · [Model checker source](https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/blender-game/scripts/check.py)
 
 **[Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets)**
 
@@ -6749,6 +6770,7 @@ Tags: `Browser games` · `Game Skill` · `Browser feedback` · `GameCoder-27B`. 
 | Resource | Purpose and scope | Collection | Stages |
 | --- | --- | --- | --- |
 | [3AGameFactory](https://github.com/OpenDCAI/GameFactory-3A) · 2026 | Coordinates game assets, gameplay, and UI through skills, model pipelines, and engine adapters. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing |
+| [Kiln](https://github.com/cozy99999/kiln) · 2026 | A small agent-oriented Three.js engine with headless rule simulation and scripted browser capture tooling. | Tools & platforms | Coding / Scenes / Testing |
 | [Nakama](https://heroiclabs.com/docs/nakama/) | Add accounts, matchmaking, persistent player data, and multiplayer sessions to a game. | Tools & platforms | Coding / Testing / Shipping |
 
 <details>
@@ -6759,6 +6781,12 @@ Tags: `Browser games` · `Game Skill` · `Browser feedback` · `GameCoder-27B`. 
 A coding agent routes requirements through image, 3D, motion, audio, and other pipelines to produce assets and engine-native code, with context for UE5, Unity, Godot, Blender, and three.js. Demos mix generated and existing resources. The 3A name is not a verified commercial quality rating. This is a separate project from Kling's GameFactory video world model.
 
 Tags: `Agent Skills` · `Asset pipelines` · `Multiple engines` · `Game generation`. Source reviewed: 2026-10-18. Further reading: [Chinese documentation](https://github.com/OpenDCAI/GameFactory-3A/blob/main/README_zh.md)
+
+**[Kiln](https://github.com/cozy99999/kiln)**
+
+MIT code and original art with separately licensed dependencies and assets. Its headless harness checks declared invariants, goals and same-seed hashes; the screenshot harness advances ticks and may directly assign simulation state. Missing or weak test contracts can yield incomplete coverage, and scripted captures do not prove ordinary gameplay or responsive input. The author reports platform-specific checks; no test, installer, game media or native export was independently run.
+
+Tags: `Three.js` · `Rapier` · `Deterministic simulation` · `Agent game engine` · `QA`. Source reviewed: 2026-12-29. Further reading: [Reviewed source revision](https://github.com/cozy99999/kiln/tree/c37537808a50f42a90d6aef4d14b7d95a21ec53b) · [License](https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/LICENSE) · [Third-party notices](https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/THIRD_PARTY.md) · [Headless test source](https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/tools/test.mjs) · [Scripted screenshot source](https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/tools/shot.mjs)
 
 **[Nakama](https://heroiclabs.com/docs/nakama/)**
 

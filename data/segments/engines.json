@@ -960,5 +960,100 @@
       "2d"
     ],
     "verified": "2026-12-10"
+  },
+  {
+    "id": "graze-texel-renderer",
+    "name": "Graze",
+    "category": "engines",
+    "collection": "tools",
+    "type": "tool",
+    "summary": "A Godot 4.7 Forward+ plugin for world-anchored pixel-art rendering with live dynamic objects.",
+    "detail": "An independent MIT implementation of Ebert’s texel-splatting method. Grid, previous, eye, prop and far probes merge static captures with live geometry. The author describes fixed 2.5 cm world texels, probe diagnostics and screenshot regression checks, alongside disocclusion seams, shimmer and memory costs. The local test runner checks console markers; these tests have not been rerun for this catalog. Demo assets have separate CC0 notices.",
+    "url": "https://github.com/MidsizeCow/Graze",
+    "links": [
+      {
+        "label": "Reviewed source revision",
+        "url": "https://github.com/MidsizeCow/Graze/tree/ff85b87934f17a10215ba3f1ff257abe53f86265"
+      },
+      {
+        "label": "License",
+        "url": "https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/LICENSE"
+      },
+      {
+        "label": "Design and limits",
+        "url": "https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/docs/design.md"
+      },
+      {
+        "label": "Author case study",
+        "url": "https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/docs/case-study.md"
+      },
+      {
+        "label": "Test runner",
+        "url": "https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/tests/run_all.sh"
+      },
+      {
+        "label": "Third-party notices",
+        "url": "https://github.com/MidsizeCow/Graze/blob/ff85b87934f17a10215ba3f1ff257abe53f86265/THIRD_PARTY_NOTICES.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Texel splatting",
+      "Pixel art",
+      "Rendering QA"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
+  },
+  {
+    "id": "residen3d-rendering-benchmark",
+    "name": "Residen3d",
+    "category": "engines",
+    "collection": "research",
+    "type": "benchmark",
+    "summary": "A browser rendering benchmark comparing CPU simulation and GPU-resident rendering paths on a deterministic cube scene.",
+    "detail": "MIT source compares 18 renderer variants across five groups using Three.js, C/Wasm and WebGPU. The author reports CPU cost reductions for one million moving cubes; the display refresh cap, memory limits, precision fallback and differing rendering work prevent interpreting this as a general game-frame-rate multiplier. The separate Ridge flight bench distinguishes matched camera/frustum input from unequal shader work. No native code or benchmark has been run for this catalog.",
+    "url": "https://github.com/palamudin/Residen3d",
+    "links": [
+      {
+        "label": "Reviewed source revision",
+        "url": "https://github.com/palamudin/Residen3d/tree/6a17557a45cd9ab417041ac01cf031de119178c1"
+      },
+      {
+        "label": "License",
+        "url": "https://github.com/palamudin/Residen3d/blob/6a17557a45cd9ab417041ac01cf031de119178c1/LICENSE"
+      },
+      {
+        "label": "Benchmark and limitations",
+        "url": "https://github.com/palamudin/Residen3d/blob/6a17557a45cd9ab417041ac01cf031de119178c1/README.md"
+      },
+      {
+        "label": "Ridge flight protocol and provenance",
+        "url": "https://github.com/palamudin/Residen3d/blob/6a17557a45cd9ab417041ac01cf031de119178c1/benchmarks/ridge-flight/README.md"
+      }
+    ],
+    "tags": [
+      "WebGPU",
+      "C/Wasm",
+      "Three.js",
+      "Rendering benchmark",
+      "GPU culling"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
   }
 ]

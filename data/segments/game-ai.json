@@ -1170,5 +1170,54 @@
     ],
     "year": 2026,
     "verified": "2026-12-03"
+  },
+  {
+    "id": "kiln-agent-game-engine",
+    "name": "Kiln",
+    "category": "production",
+    "collection": "tools",
+    "type": "framework",
+    "summary": "A small agent-oriented Three.js engine with headless rule simulation and scripted browser capture tooling.",
+    "detail": "MIT code and original art with separately licensed dependencies and assets. Its headless harness checks declared invariants, goals and same-seed hashes; the screenshot harness advances ticks and may directly assign simulation state. Missing or weak test contracts can yield incomplete coverage, and scripted captures do not prove ordinary gameplay or responsive input. The author reports platform-specific checks; no test, installer, game media or native export was independently run.",
+    "url": "https://github.com/cozy99999/kiln",
+    "links": [
+      {
+        "label": "Reviewed source revision",
+        "url": "https://github.com/cozy99999/kiln/tree/c37537808a50f42a90d6aef4d14b7d95a21ec53b"
+      },
+      {
+        "label": "License",
+        "url": "https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/LICENSE"
+      },
+      {
+        "label": "Third-party notices",
+        "url": "https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/THIRD_PARTY.md"
+      },
+      {
+        "label": "Headless test source",
+        "url": "https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/tools/test.mjs"
+      },
+      {
+        "label": "Scripted screenshot source",
+        "url": "https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/tools/shot.mjs"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "Rapier",
+      "Deterministic simulation",
+      "Agent game engine",
+      "QA"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
   }
 ]
