@@ -19845,5 +19845,29 @@
     "description": "39526cdefd6d80689568746e31a0f4017b1a80c68cbd673cec7e961e191fa3c6",
     "aiUse": "20834d756269373608ddfc40d279a1cc82fb0eda6b21e7222317b6b1c24b8f96",
     "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "resource:godot-stagehand": {
+    "summary": "12877d9cdd0da3d1d606873e6b9cd248be2926d336342190bab9d791a1ece3bc",
+    "detail": "07c75263ed03147dd2f6c924d47446f132b4047793c3723dffbf0fdd68b5ff3b"
+  },
+  "resource:godot-playtest-freeze": {
+    "summary": "306e5622fc1eef46069c2d9134ab82c0a735de971b6891060c4c2390df0e27c6",
+    "detail": "1bf8cea4b60758e76b7c9d1aae65ff1e0911d99a2e62dccc3c88eb87ec59c6be"
+  },
+  "resource:blender-asset-forge": {
+    "summary": "9d21cef61181cbab005d537d60a55ab7180a345414ae6486abc9eb0678ec7d88",
+    "detail": "9a148dd475b6cc61792fd61922c4f48b2533324f27409a711fe093539d3aee28"
+  },
+  "resource:godot-game-qa": {
+    "summary": "5ab5944eb888b0b4848974f8fb231f8c185021ceb2d3856dda2a6b5d5ef68a86",
+    "detail": "93b703b2aab2d1078cabee27a2cee72f6a6cf4198b0d285508053a80414c816a"
+  },
+  "resource:blenderarena": {
+    "summary": "c8bbe9506d1cb841e3998671c559a8ddbd0dbe6e069eea921f8ca1121111e2d8",
+    "detail": "e8bacf8c4f64ba18dc076ef6fb7ca36f7a63fbfdc0192e8667eebbe1748bd78c"
+  },
+  "resource:3dscenebench": {
+    "summary": "876a6b03d595b24370ef12b0093e960b18138d20b77e3a8192aacc5d7bc20c91",
+    "detail": "58211f5aa01fe6f6673e22c7db65711cc9d086a1f34524ee89658620f7f5fc74"
   }
 }

@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **792 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **796 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -29,9 +29,9 @@ This catalog lists **792 resources** across game engines, assets, coding agents,
 - [2. Engine & creation MCP servers](#engine-mcp) — 14 resources
 - [3. Engines & rendering](#engines) — 128 resources
 - [4. 2D art & sprites](#2d) — 321 resources
-- [5. 3D assets & animation](#3d) — 155 resources
+- [5. 3D assets & animation](#3d) — 156 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 81 resources
+- [7. Game creation & design](#production) — 84 resources
 - [8. Publishing](#publishing) — 27 resources
 
 <a id="agents"></a>
@@ -4938,6 +4938,7 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [Khronos KTX-Software](https://github.com/KhronosGroup/KTX-Software) | Encode images as KTX2 textures and check compatibility with the glTF Basis Universal extension. | Tools & platforms | Assets / Shipping |
 | [Live Link Face](https://dev.epicgames.com/documentation/en-us/metahuman/using-a-live-link-face-source) | Stream facial motion from a supported phone to a MetaHuman in Unreal Engine. | Tools & platforms | Assets / Scenes |
 | [Unreal Engine IK Retargeter](https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-rig-animation-retargeting-in-unreal-engine) | Transfer animation between skeletons with different proportions and preview foot contact before export. | Tools & platforms | Assets / Scenes |
+| [Blender Asset Forge](https://github.com/ahmetcakr/blender-asset-forge) · 2026 | Headless Blender asset recipes with previews, mesh inspection, and explicit size and topology budgets. | Tools & platforms | Assets / Testing |
 | [Blender](https://github.com/blender/blender) | An open-source 3D creation suite for modeling, materials, rigging, animation, simulation, and rendering. | Tools & platforms | Assets / Scenes / Testing |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos's official Blender glTF 2.0 importer and exporter source, including validation and roundtrip tests. | Tools & platforms | Assets / Scenes / Testing / Shipping |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | Turns reference images into geometry and textures for 3D asset pipelines. | Tools & platforms | Assets |
@@ -5114,6 +5115,12 @@ Tags: `Facial motion capture` · `Live Link` · `MetaHuman` · `Unreal Engine`. 
 Define matching leg chains on the source and target IK Rigs. Align their retarget poses, then preview a walk cycle on the target character. Pause where a foot should stay planted and advance several frames. If the foot slides or floats, inspect the chain mapping, IK goals and root offset before exporting the animation.
 
 Tags: `Animation retargeting` · `Inverse kinematics` · `Foot contact` · `Unreal Engine`. Source reviewed: 2026-12-12. Further reading: [Retarget a biped animation](https://dev.epicgames.com/documentation/en-us/unreal-engine/retargeting-bipeds-with-ik-rig-in-unreal-engine) · [Unreal Engine EULA](https://www.unrealengine.com/eula/unreal)
+
+**[Blender Asset Forge](https://github.com/ahmetcakr/blender-asset-forge)**
+
+MIT v0.4.0 builds GLB files from Python recipes and measures dimensions, triangles, vertices, materials and rig-related counts. Pinned CLI code propagates Blender failures and can return a failed budget check; it also treats an empty check list as success, so a declared nonempty budget is essential. Renders and passes do not establish artistic fidelity, engine compatibility or deformation correctness. No native Blender process or reference asset was run.
+
+Tags: `Blender` · `Procedural assets` · `GLB` · `Mesh budget` · `Asset QA`. Source reviewed: 2026-12-29. Further reading: [Reviewed source release](https://github.com/ahmetcakr/blender-asset-forge/commit/e5f6969e5291ee00e314d4b70d37a98c12e194f0) · [MIT license](https://github.com/ahmetcakr/blender-asset-forge/blob/v0.4.0/LICENSE) · [Budget-check CLI source](https://github.com/ahmetcakr/blender-asset-forge/blob/v0.4.0/blender_asset_forge/cli.py)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -7050,6 +7057,9 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [Google Playground](https://playground.google/) | Describe a game, review its rules and assets, then play the result in a browser and refine it through chat. | Tools & platforms | Planning / Coding / Assets / Testing / Shipping |
 | [Astrocade](https://www.astrocade.com/) | Create a game from a prompt or remix a community game, then use player feedback to guide the next version. | Tools & platforms | Coding / Testing / Shipping |
 | [Agent Game Forge](https://github.com/0x0funky/agent-game-forge) | A local 2D game IDE with a scene editor for Codex and Claude Code. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing / Shipping |
+| [Godot Stagehand](https://github.com/mrf/godot-stagehand) · 2026 | Playwright-style Godot runtime automation with a command-line scenario runner and MCP bridge. | Tools & platforms | Testing / Runtime AI |
+| [godot-playtest](https://github.com/64ix/godot-playtest) · 2026 | Record verified Godot agent playtest sessions and freeze them into standalone headless regressions. | Tools & platforms | Coding / Testing / Runtime AI |
+| [Godot Game QA](https://github.com/zhang1226578959-prog/godot-game-qa) · 2026 | Static collision and reachability checks with bounded Godot input and evidence assertions. | Tools & platforms | Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -7114,6 +7124,24 @@ Tags: `AI game platform` · `Text to game` · `Game remix` · `Creator analytics
 Agents, asset workflows, and JSON scene data turn natural-language requests into JS + Canvas games. Users can adjust layout and collision in a visual editor. The README lists web output as the current default, with full Godot and Unity support still on the roadmap. The project describes itself as pre-launch.
 
 Tags: `2D IDE` · `Canvas` · `Scene editing` · `Prototyping`. Source reviewed: 2026-10-18.
+
+**[Godot Stagehand](https://github.com/mrf/godot-stagehand)**
+
+MIT source v0.5.3 includes a Go runner and Godot addon for player input, node queries, assertions and frame comparisons. The pinned engine smoke test requires an actual Godot binary, checks nonempty JUnit and RPC evidence, and requires a deliberately incorrect assertion to return the assertion-failure exit code. These tests cover a fixture rather than arbitrary game semantics; no test or prebuilt binary was independently run.
+
+Tags: `Godot` · `Playtesting` · `MCP` · `Scenario tests` · `JUnit`. Source reviewed: 2026-12-29. Further reading: [Reviewed release commit](https://github.com/mrf/godot-stagehand/commit/97387c01cbaf3843c1712a7ed47c7d823755e910) · [MIT license](https://github.com/mrf/godot-stagehand/blob/v0.5.3/LICENSE) · [Positive and negative runner tests](https://github.com/mrf/godot-stagehand/blob/v0.5.3/scenario_smoke_godot_test.go)
+
+**[godot-playtest](https://github.com/64ix/godot-playtest)**
+
+MIT addon and MCP server connect over a loopback JSON-lines bridge and record a scenario for conversion into GDScript tests that no longer need the model or bridge. Source runner handles missing, invalid and out-of-budget cases, but an empty suite can succeed and window-only cases skip in headless mode. Author CI reports fixture success and a separate package-release failure. No independent replay or package installation.
+
+Tags: `Godot` · `MCP` · `Frozen regression` · `Deterministic replay`. Source reviewed: 2026-12-29. Further reading: [Pinned author source](https://github.com/64ix/godot-playtest/tree/596bd18c4086f8c929548984d6c085012c2ec93d) · [MIT license](https://github.com/64ix/godot-playtest/blob/596bd18c4086f8c929548984d6c085012c2ec93d/LICENSE) · [Pinned frozen regression runner](https://github.com/64ix/godot-playtest/blob/596bd18c4086f8c929548984d6c085012c2ec93d/addons/playtest/runner.gd)
+
+**[Godot Game QA](https://github.com/zhang1226578959-prog/godot-game-qa)**
+
+MIT v0.1.0 author tests include a thin-wall shape sweep, reachable-cell checks, missing-evidence detection and input-release or timeout assertions. The static four-neighbor rectangle model does not cover Areas, jumps or real character-controller behavior; injected engine input is not OS-level input. Author CI reported successful Linux engine-backed fixture tests, not a comprehensive game oracle. No independent test or native program run.
+
+Tags: `Godot` · `Reachability` · `Collision checks` · `QA` · `Runtime evidence`. Source reviewed: 2026-12-29. Further reading: [Reviewed source revision](https://github.com/zhang1226578959-prog/godot-game-qa/tree/4a7d15b6940fd98442c9c67fe674c7aa68308b3b) · [MIT license](https://github.com/zhang1226578959-prog/godot-game-qa/blob/4a7d15b6940fd98442c9c67fe674c7aa68308b3b/LICENSE) · [Author CI run](https://github.com/zhang1226578959-prog/godot-game-qa/actions/runs/51400286388)
 
 **[Tiled](https://www.mapeditor.org/)**
 

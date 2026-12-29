@@ -8283,5 +8283,59 @@
     "logoSourceUrl": null,
     "notes": "The MIT LICENSE identifies Hin Lam and the repository is maintained by cozy99999. Original screenshots are not adopted as identity artwork.",
     "sha256": null
+  },
+  "godot-stagehand": {
+    "organization": "mrf",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/mrf/godot-stagehand/blob/v0.5.3/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Maintainer attribution follows the author repository and its release license; no unverified project mark is adopted.",
+    "sha256": null
+  },
+  "godot-playtest-freeze": {
+    "organization": "64ix",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/64ix/godot-playtest/blob/596bd18c4086f8c929548984d6c085012c2ec93d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Maintainer name follows the pinned public author license. No separately verified mark or generated image is adopted.",
+    "sha256": null
+  },
+  "blender-asset-forge": {
+    "organization": "ahmetcakr",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ahmetcakr/blender-asset-forge/blob/v0.4.0/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Maintainer attribution follows the released repository license; demo imagery and assets are not adopted as identity artwork.",
+    "sha256": null
+  },
+  "godot-game-qa": {
+    "organization": "zhang1226578959-prog",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/zhang1226578959-prog/godot-game-qa/blob/4a7d15b6940fd98442c9c67fe674c7aa68308b3b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Maintainer name follows the pinned author repository and source license. No separately verified project mark is used.",
+    "sha256": null
+  },
+  "blenderarena": {
+    "organization": "BlenderArena authors / SeeleAI",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/SeeleAI/BlenderArena/blob/v1.0/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Maintainer attribution follows the author benchmark repository and license. The dataset and third-party asset notices are separate; no unverified mark is adopted.",
+    "sha256": null
+  },
+  "3dscenebench": {
+    "organization": "Prana Labs",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/PranaLabs/3DSceneBench/blob/d5345dd88f51f3e9651236f8b1de04c9fc43c278/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Maintainer attribution follows the author code repository. Model and data terms remain separate; no project logo or showcase image is adopted.",
+    "sha256": null
   }
 }

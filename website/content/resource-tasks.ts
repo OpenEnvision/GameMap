@@ -237,6 +237,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
         resources: [
           "blender-node-wrangler",
           "blender-game-asset-skill",
+          "blender-asset-forge",
           "stylized-3d-agent-skill",
           "blender",
           "blockbench",

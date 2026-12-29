@@ -511,6 +511,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Unreal Engine IK Retargeter | Epic Games / Unreal Engine | creator | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-rig-animation-retargeting-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | stylized-3d | ShawnLYZ | creator | [Primary source](https://github.com/ShawnLYZ/stylized-3d/blob/ab0ab3a8a4424d17fa0014642dcc5d65690d2e74/LICENSE) | No published project mark | Maintainer name only |
 | Blender Game | cgrgurz | creator | [Primary source](https://github.com/cgrgurz/blender-game/blob/84c11d0d49257aeb134f2dd0a22b4d4a6897ad01/LICENSE) | No published project mark | Maintainer name only |
+| Blender Asset Forge | ahmetcakr | creator | [Primary source](https://github.com/ahmetcakr/blender-asset-forge/blob/v0.4.0/LICENSE) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -662,6 +663,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | MatLat | KAIST Visual AI Group | institution | [Primary source](https://github.com/KAIST-Visual-AI-Group/MatLat) | [Original image](https://avatars.githubusercontent.com/u/136315144?s=200&v=4) | <code>logos/kaist-research-81aa9b666f1a.png</code> |
 | SkinTokens / TokenRig | VAST AI Research | brand | [Primary source](https://github.com/VAST-AI-Research/SkinTokens) | [Original image](https://avatars.githubusercontent.com/u/149052137?v=4) | <code>logos/tripo-ai-vast-50f52a476f35.png</code> |
 | MoCapAnything V2 | MoCapAnything research team | creator | [Primary source](https://github.com/phongdaot/MocapAnything) | No published project mark | Maintainer name only |
+| BlenderArena | BlenderArena authors / SeeleAI | creator | [Primary source](https://github.com/SeeleAI/BlenderArena/blob/v1.0/LICENSE) | No published project mark | Maintainer name only |
+| 3DSceneBench | Prana Labs | creator | [Primary source](https://github.com/PranaLabs/3DSceneBench/blob/d5345dd88f51f3e9651236f8b1de04c9fc43c278/LICENSE) | No published project mark | Maintainer name only |
 | ShapeAssembly | Brown University | institution | [Primary source](https://rkjones4.github.io/shapeAssembly.html) | [Original image](https://www.brown.edu/themes/custom/brown/static/apple-touch-icon.png) | <code>logos/shapeassembly-eececbfb7495.png</code> |
 | Adobe Mixamo | Adobe / Mixamo | brand | [Primary source](https://www.mixamo.com/) | [Original image](https://www.mixamo.com/favicon.ico) | <code>logos/mixamo-19adcbfd0f82.ico</code> |
 | Blockbench | Blockbench | brand | [Primary source](https://github.com/JannisX11/blockbench) | [Original image](https://raw.githubusercontent.com/JannisX11/blockbench/master/icon.png) | <code>logos/blockbench-662f2c356053.png</code> |
@@ -793,6 +796,9 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Stack O Bot · Blueprint platformer project | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/stack-o-bot-sample-game-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | AutoUE | Pluto156 | creator | [Primary source](https://github.com/Pluto156/AutoUE) | No published project mark | Maintainer name only |
 | UniGen | yxwan123 | creator | [Primary source](https://github.com/yxwan123/UniGen) | No published project mark | Maintainer name only |
+| Godot Stagehand | mrf | creator | [Primary source](https://github.com/mrf/godot-stagehand/blob/v0.5.3/LICENSE) | No published project mark | Maintainer name only |
+| godot-playtest | 64ix | creator | [Primary source](https://github.com/64ix/godot-playtest/blob/596bd18c4086f8c929548984d6c085012c2ec93d/LICENSE) | No published project mark | Maintainer name only |
+| Godot Game QA | zhang1226578959-prog | creator | [Primary source](https://github.com/zhang1226578959-prog/godot-game-qa/blob/4a7d15b6940fd98442c9c67fe674c7aa68308b3b/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -2858,6 +2864,10 @@ The MIT LICENSE identifies ShawnLYZ. The repository shows a project logo, but no
 
 The MIT LICENSE identifies cgrgurz. Display the maintainer name rather than adopting a Blender brand mark or example image.
 
+### Blender Asset Forge
+
+Maintainer attribution follows the released repository license; demo imagery and assets are not adopted as identity artwork.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -3462,6 +3472,14 @@ SkinTokens is published in the same VAST AI Research GitHub organization. The ex
 
 The team maintains the V2 release and links its official project site from the repository.
 
+### BlenderArena
+
+Maintainer attribution follows the author benchmark repository and license. The dataset and third-party asset notices are separate; no unverified mark is adopted.
+
+### 3DSceneBench
+
+Maintainer attribution follows the author code repository. Model and data terms remain separate; no project logo or showcase image is adopted.
+
 ### ShapeAssembly
 
 The authors’ project page lists Brown University for first author R. Kenny Jones and five coauthors, alongside collaborators at Adobe Research and UCL. The shield comes from Brown’s website.
@@ -3985,6 +4003,18 @@ The public implementation is maintained by Pluto156. No independent project mark
 ### UniGen
 
 The public implementation is maintained by yxwan123. No independent project mark or institutional affiliation was verified from the repository. Show the real maintainer name; do not substitute an account portrait, identicon, or engine logo.
+
+### Godot Stagehand
+
+Maintainer attribution follows the author repository and its release license; no unverified project mark is adopted.
+
+### godot-playtest
+
+Maintainer name follows the pinned public author license. No separately verified mark or generated image is adopted.
+
+### Godot Game QA
+
+Maintainer name follows the pinned author repository and source license. No separately verified project mark is used.
 
 ### SWE-Game
 

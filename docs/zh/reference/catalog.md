@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **792 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **796 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -29,9 +29,9 @@
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 14 项资源
 - [3. 引擎与渲染](#engines) — 128 项资源
 - [4. 2D 美术与精灵](#2d) — 321 项资源
-- [5. 3D 资产与动画](#3d) — 155 项资源
+- [5. 3D 资产与动画](#3d) — 156 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 81 项资源
+- [7. 游戏生成与设计](#production) — 84 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -4938,6 +4938,7 @@ MIT 工具提供草模、细节、贴图流程。检查器读取选中或可见�
 | [Khronos KTX-Software](https://github.com/KhronosGroup/KTX-Software) | 把图片编码为 KTX2 纹理，检查它与 glTF 的 Basis Universal 扩展是否兼容。 | 工具与平台 | 美术资产 / 发布 |
 | [Live Link Face](https://dev.epicgames.com/documentation/en-us/metahuman/using-a-live-link-face-source) | 用支持的手机捕捉面部动作，实时驱动虚幻引擎中的 MetaHuman 角色。 | 工具与平台 | 美术资产 / 场景 |
 | [Unreal Engine IK Retargeter](https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-rig-animation-retargeting-in-unreal-engine) | 在比例不同的骨架之间重定向动画，导出前检查角色双脚能否稳稳着地。 | 工具与平台 | 美术资产 / 场景 |
+| [Blender Asset Forge](https://github.com/ahmetcakr/blender-asset-forge) · 2026 | 基于无界面 Blender 的资产制作配方，配合预览、网格检查及显式尺寸和拓扑预算。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -5114,6 +5115,12 @@ MIT 工具提供草模、细节、贴图流程。检查器读取选中或可见�
 在源角色和目标角色的 IK Rig 中分别定义对应的腿部骨骼链。对齐重定向姿势后，在目标角色上预览行走循环。停在脚掌应当踩稳的时刻，再向前逐帧查看。若出现滑步或悬空，先检查骨骼链映射、IK 目标和根节点偏移，再导出动画。
 
 标签: `Animation retargeting` · `Inverse kinematics` · `Foot contact` · `Unreal Engine`. 资料审阅日期: 2026-12-12. 延伸阅读: [双足角色动画重定向示例](https://dev.epicgames.com/documentation/en-us/unreal-engine/retargeting-bipeds-with-ik-rig-in-unreal-engine) · [Unreal Engine 最终用户许可协议](https://www.unrealengine.com/eula/unreal)
+
+**[Blender Asset Forge](https://github.com/ahmetcakr/blender-asset-forge)**
+
+MIT v0.4.0 通过 Python 配方构建 GLB，检测尺寸、三角面、顶点、材质与绑定相关数量。固定版本 CLI 传播 Blender 失败和预算失败，但空检查列表可通过，因此必须声明非空预算。渲染和通过预算不代表艺术保真、引擎兼容或变形正确。本目录未独立运行 Blender 或参考资产。
+
+标签: `Blender` · `Procedural assets` · `GLB` · `Mesh budget` · `Asset QA`. 资料审阅日期: 2026-12-29. 延伸阅读: [Reviewed source release](https://github.com/ahmetcakr/blender-asset-forge/commit/e5f6969e5291ee00e314d4b70d37a98c12e194f0) · [MIT license](https://github.com/ahmetcakr/blender-asset-forge/blob/v0.4.0/LICENSE) · [Budget-check CLI source](https://github.com/ahmetcakr/blender-asset-forge/blob/v0.4.0/blender_asset_forge/cli.py)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -7050,6 +7057,9 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Google Playground](https://playground.google/) | 用文字描述游戏，确认玩法规则和素材，在浏览器里试玩，再通过对话调整细节。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 测试验证 / 发布 |
 | [Astrocade](https://www.astrocade.com/) | 用提示词生成游戏，或改编社区作品，再根据玩家评论和游玩数据调整下一版。 | 工具与平台 | 代码开发 / 测试验证 / 发布 |
 | [Agent Game Forge](https://github.com/0x0funky/agent-game-forge) | 面向 Codex 与 Claude Code 的本地 2D 游戏 IDE，包含可视化场景编辑器。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
+| [Godot Stagehand](https://github.com/mrf/godot-stagehand) · 2026 | 面向 Godot 的 Playwright 式运行时自动化，提供命令行场景运行器与 MCP 桥接。 | 工具与平台 | 测试验证 / 运行时 AI |
+| [godot-playtest](https://github.com/64ix/godot-playtest) · 2026 | 记录经验证的 Godot 智能体试玩会话，并冻结为独立运行的无界面回归测试。 | 工具与平台 | 代码开发 / 测试验证 / 运行时 AI |
+| [Godot Game QA](https://github.com/zhang1226578959-prog/godot-game-qa) · 2026 | 面向 Godot 的静态碰撞、可达性检查，结合有界输入和证据断言。 | 工具与平台 | 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -7114,6 +7124,24 @@ Google 的实验性 AI 游戏平台会根据提示词生成可编辑的设计文
 结合代理、资产流程和 JSON 场景数据，将自然语言请求转成 JS + Canvas 游戏，用户可在编辑器中调整布局与碰撞。README 将网页输出列为当前默认路线，完整 Godot 和 Unity 支持仍在路线图中，项目自述处于发布前阶段。
 
 标签: `2D IDE` · `Canvas` · `Scene editing` · `Prototyping`. 资料审阅日期: 2026-10-18.
+
+**[Godot Stagehand](https://github.com/mrf/godot-stagehand)**
+
+MIT 源码 v0.5.3 包含 Go 运行器与 Godot 插件，可用于玩家输入、节点查询、断言与帧对比。固定版本的引擎冒烟测试要求真实 Godot 二进制，检查非空 JUnit 和 RPC 证据，并要求故意错误的断言返回失败退出码。测试覆盖固定工程而非任意游戏语义，本目录未独立执行测试或二进制。
+
+标签: `Godot` · `Playtesting` · `MCP` · `Scenario tests` · `JUnit`. 资料审阅日期: 2026-12-29. 延伸阅读: [Reviewed release commit](https://github.com/mrf/godot-stagehand/commit/97387c01cbaf3843c1712a7ed47c7d823755e910) · [MIT license](https://github.com/mrf/godot-stagehand/blob/v0.5.3/LICENSE) · [Positive and negative runner tests](https://github.com/mrf/godot-stagehand/blob/v0.5.3/scenario_smoke_godot_test.go)
+
+**[godot-playtest](https://github.com/64ix/godot-playtest)**
+
+MIT 插件与 MCP 服务器经回环 JSON-lines 桥接记录场景，转换为不再依赖模型或桥接的 GDScript 测试。源码处理路径缺失、无效与超预算用例，但空测试套件可能成功，窗口模式用例在无界面运行时跳过。作者 CI 报告固定工程测试成功、独立包发布失败；本目录未独立复放或安装软件包。
+
+标签: `Godot` · `MCP` · `Frozen regression` · `Deterministic replay`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned author source](https://github.com/64ix/godot-playtest/tree/596bd18c4086f8c929548984d6c085012c2ec93d) · [MIT license](https://github.com/64ix/godot-playtest/blob/596bd18c4086f8c929548984d6c085012c2ec93d/LICENSE) · [Pinned frozen regression runner](https://github.com/64ix/godot-playtest/blob/596bd18c4086f8c929548984d6c085012c2ec93d/addons/playtest/runner.gd)
+
+**[Godot Game QA](https://github.com/zhang1226578959-prog/godot-game-qa)**
+
+MIT v0.1.0 作者测试包括薄墙形状扫描、可达单元、缺失证据检测及输入释放或超时断言。四邻域矩形静态模型不覆盖 Area、跳跃或实际角色控制器；引擎注入输入并非操作系统级输入。作者 CI 报告 Linux 引擎固定工程通过，不代表完整的游戏行为判定。本目录未运行测试或原生程序。
+
+标签: `Godot` · `Reachability` · `Collision checks` · `QA` · `Runtime evidence`. 资料审阅日期: 2026-12-29. 延伸阅读: [Reviewed source revision](https://github.com/zhang1226578959-prog/godot-game-qa/tree/4a7d15b6940fd98442c9c67fe674c7aa68308b3b) · [MIT license](https://github.com/zhang1226578959-prog/godot-game-qa/blob/4a7d15b6940fd98442c9c67fe674c7aa68308b3b/LICENSE) · [Author CI run](https://github.com/zhang1226578959-prog/godot-game-qa/actions/runs/51400286388)
 
 **[Tiled](https://www.mapeditor.org/)**
 
