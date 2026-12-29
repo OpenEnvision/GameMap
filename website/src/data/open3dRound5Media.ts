@@ -8562,4 +8562,91 @@ export const open3dRound5Media: Record<string, LearningMedia> = {
     width: 1280,
     height: 720,
   },
+  "open3d-realms": {
+    src: "media/learning/open3d-realms.webp",
+    alt: "Round-one battle against boars, with selected spearmen, highlighted movement hexes and battle action controls.",
+    caption:
+      "Creator-published gameplay screenshot. Round-one battle against boars, with selected spearmen, highlighted movement hexes and battle action controls.",
+    sourceUrl: "https://zjgkkn.itch.io/hexcrown",
+    origin: "creator-screenshot",
+    reviewedAt: "2026-12-25",
+    originalImageUrl:
+      "https://img.itch.zone/aW1hZ2UvNTM0MTgyMi8zMjEyMjcwOS5wbmc=/original/HA5xwO.png",
+    width: 1280,
+    height: 720,
+  },
+  "open3d-death-and-taxes": {
+    src: "media/learning/open3d-death-and-taxes.webp",
+    alt: "A grid-based three-dimensional city under attack, with an incoming red projectile trail, blue defenses and a bright explosion effect.",
+    caption:
+      "Creator-published gameplay screenshot. A grid-based three-dimensional city under attack, with an incoming red projectile trail, blue defenses and a bright explosion effect.",
+    sourceUrl:
+      "https://github.com/js13kGames/death-and-taxes/blob/a2f6bfe143cc80ef03a9d77b4292abd4e83825bd/README.md",
+    origin: "creator-screenshot",
+    reviewedAt: "2026-12-25",
+    originalImageUrl:
+      "https://raw.githubusercontent.com/js13kGames/death-and-taxes/a2f6bfe143cc80ef03a9d77b4292abd4e83825bd/screenshot-400x250.png",
+    width: 1280,
+    height: 720,
+  },
+  "jam-wild-and-free": {
+    src: "media/learning/jam-wild-and-free.webp",
+    alt: "A space combat scene with asteroid debris, moving drones, colored weapon trails, an explosion and score, nest and drone counters.",
+    caption:
+      "Creator-published gameplay screenshot. A space combat scene with asteroid debris, moving drones, colored weapon trails, an explosion and score, nest and drone counters.",
+    sourceUrl: "https://irmoz.itch.io/ai-wild-free",
+    origin: "creator-screenshot",
+    reviewedAt: "2026-12-25",
+    originalImageUrl:
+      "https://img.itch.zone/aW1hZ2UvMjUxOTc3LzEyMTg1OTIuanBn/original/6%2BJiiJ.jpg",
+    width: 1280,
+    height: 720,
+  },
+  "jam-tiny-hawk-pro-skater": {
+    src: "media/learning/jam-tiny-hawk-pro-skater.webp",
+    alt: "A green-shirted hawk performs an airborne skateboard trick as a right-arrow timing prompt appears above the board and the beach quarter pipe.",
+    caption:
+      "Cloud browser capture of a skateboard trick on the Beach level in Tiny Hawk Pro-Skater v1.15.3.",
+    sourceUrl: "https://ciaranw.itch.io/tiny-hawk-pro-skater",
+    origin: "browser-capture",
+    capturedAt: "2026-12-24T23:05:08.012Z",
+    width: 1280,
+    height: 720,
+  },
+  "open3d-qwen27craft": {
+    src: "media/learning/open3d-qwen27craft.webp",
+    alt: "First-person voxel terrain with stepped sand banks, blocky trees, cacti, a vehicle and the player’s inventory and status bars.",
+    caption: "Cloud browser capture of the voxel sandbox in Qwen27Craft.",
+    sourceUrl: "https://qwen27b-mineclone.netlify.app/",
+    origin: "browser-capture",
+    capturedAt: "2026-12-24T23:07:15.400Z",
+    width: 1280,
+    height: 720,
+  },
+  "open3d-devils-tower": {
+    src: "media/learning/open3d-devils-tower.webp",
+    alt: "A small third-person avatar stands in a dim procedurally generated landscape with a tall rock formation and stylized trees.",
+    caption:
+      "Creator-published gameplay screenshot of Devils Tower, showing its dark exploration scene and player avatar. The original scene is preserved without brightness changes or cropping; no new playtest.",
+    sourceUrl: "https://tcdude.itch.io/devils-tower",
+    origin: "creator-screenshot",
+    reviewedAt: "2026-12-25",
+    originalImageUrl:
+      "https://img.itch.zone/aW1hZ2UvNDkwMDgyLzI1MzM2NzQucG5n/original/dOCoU2.png",
+    width: 1280,
+    height: 720,
+  },
+  "jam-summer-survival": {
+    src: "media/learning/jam-summer-survival.webp",
+    alt: "A split-panel game display shows a colourful match-three puzzle, four collectible powerup buttons, and a cartoon beach scene with a character and mosquitoes.",
+    caption:
+      "Creator-published Summer Survival gameplay screenshot showing its unified puzzle and mosquito-defence panels. Artwork remains with the authors and respective rights holders. No new playtest or reuse license asserted.",
+    sourceUrl: "https://ivo4.itch.io/summer-survival",
+    origin: "creator-screenshot",
+    reviewedAt: "2026-12-25",
+    originalImageUrl:
+      "https://img.itch.zone/aW1hZ2UvMzAyMjkwOC8xODA3NTY4My5wbmc=/original/87ga8i.png",
+    width: 1280,
+    height: 720,
+  },
 };

@@ -2134,10 +2134,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for HELLGRID",
-      "url": "https://github.com/markcastle/hellgrid",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Hellgrid",
+      "url": "https://hellgrid.pages.dev/",
+      "note": "Author-linked web game loaded in a sandboxed cloud browser on 2026-12-24. Enter Sector 1 displayed the rendered level interior, HUD and minimap; ordinary input changed the view. No full playthrough or representative screenshot is claimed."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -13114,10 +13114,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Tidewright",
-      "url": "https://github.com/winchxyz/tidewright",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Tidewright",
+      "url": "https://winchxyz.github.io/tidewright/",
+      "note": "Author-linked WebGL2 game loaded in a sandboxed cloud browser on 2026-12-25. Endless Sand rendered the beach and ocean, and the normal Adorn tool selection and inspection changed the contextual hint and height readout. No pennant placement, completed castle or full playthrough was verified."
     },
     "source": {
       "label": "Inspect the supplied source reference",
@@ -16039,10 +16039,10 @@ export const open3dRound5Games: LearningPath[] = [
       "kind": "disclosure"
     },
     "demo": {
-      "label": "View source for Qwen27Craft",
-      "url": "https://github.com/kamjin3086/qwen27craft",
-      "kind": "source",
-      "note": "Release: none listed in this record."
+      "kind": "playable",
+      "label": "Play Qwen27Craft",
+      "url": "https://qwen27b-mineclone.netlify.app/",
+      "note": "The credited original creator publicly identified the qwen27b-mineclone Netlify hostname in a Reddit comment. The original author-hosted browser build loaded in the sandbox on 2026-12-24; Start Game rendered voxel terrain and moving with W changed the player coordinates. The source remains the credited third-party mirror."
     },
     "source": {
       "label": "Inspect the supplied source reference",
