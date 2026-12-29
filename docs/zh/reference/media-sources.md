@@ -4,6 +4,24 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：12 月 29 日审阅的六款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- A Snowball in Hell：[来源](https://github.com/NL-Hackerton/winter-genjam-snowball/blob/2f14f0fe192ef588f7d649056ac5d78a0f5b876b/README.md)，[原图](https://raw.githubusercontent.com/NL-Hackerton/winter-genjam-snowball/2f14f0fe192ef588f7d649056ac5d78a0f5b876b/itch/diner-draft.png), 审阅日期 2026-12-29。未确认项目整体许可；Phaser/Vite MIT 依赖与 ZzFX 组件独立许可。作者原创代码绘制画面。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/snowball-in-hell.webp)。原图 SHA-256 `c0d4edb36dfcd6f589bfa7e46da98e2ff8e3e2a8ca7776b7cbcbe58656cf1e0c`；审核帧 SHA-256 `649808e155f807da5744d12886ebb38a58c27b63ec805a32618ef798a17c3b35`。
+- Skye Hop：[来源](https://github.com/Arthur1134/skye-hop/blob/3a5ed43372ffacbec4b0fc1cc3b1b29b7f56c1fe/README.md)，[原图](https://raw.githubusercontent.com/Arthur1134/skye-hop/3a5ed43372ffacbec4b0fc1cc3b1b29b7f56c1fe/screenshots-review/booth-03-play-9s.png), 审阅日期 2026-12-29。固定 LICENSE 为 MIT 作者项目；ASSETS.md 记录原创 AI 辅助游戏美术，字体另遵循 OFL。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/skye-hop.webp)。原图 SHA-256 `a37a475949084b0058d3ac396bfb621a4782372eb4f8d5f9cefcf548190eeadd`；审核帧 SHA-256 `f554733521a8873782fe5a35ff78d5e0ba73aadcd58355a902ce773a4cbd5370`。
+- An Inkling：[来源](https://github.com/avelaxonov/cuttlefish-game/blob/96437379aec67ba075512949494baa1c8f7028da/README.md)，[原图](https://raw.githubusercontent.com/avelaxonov/cuttlefish-game/96437379aec67ba075512949494baa1c8f7028da/screenshots/barracuda.png), 审阅日期 2026-12-29。未确认项目整体许可；原图归属作者，不获取游戏音频。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/an-inkling.webp)。原图 SHA-256 `16339e34da198f192bb6c8fe186a413c1c3b49f4ba6ae41d7e93265621e57b32`；审核帧 SHA-256 `eccecfaa4e134db444cac3e7a527e7371ccb2d8e8e91ee63ff6682d6eddeddaf`。
+- Disc Dogs：[来源](https://reedarcade.itch.io/disc-dogs)，[原图](https://img.itch.zone/aW1hZ2UvNTMwNjM0OS8zMTg3MDY1Ni5wbmc=/original/M0Cc8P.png), 审阅日期 2026-12-29。作者游戏代码 MIT；LittleJS 独立 MIT；作者注明 Pet Dogs/Cat Packs 与 BigSoundBank 素材 CC0。未获取音频。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/disc-dogs.webp)。原图 SHA-256 `10837fa1872c120c7ed5a2f84eb1926567d76ff1db605b5b6348cde5336c4c93`；审核帧 SHA-256 `f9cfebe04b4314e07b909d958d668771b8c2bd44dfde12154393a1948328defd`。
+- The Witch of Arcadia — Where the Bitter Fades：[来源](https://welyricst.itch.io/the-witch-of-arcadia)，[原图](https://img.itch.zone/aW1hZ2UvNTQ2Nzc3Ni8zMzAwMjM3MS5wbmc=/original/vILmvM.png), 审阅日期 2026-12-29。作者 [MIT 许可](https://github.com/welyricst/witch-of-arcadia/blob/5102168518b968a5ca3a18025c1972d201ef231c/LICENSE) 涵盖自有源码与原创美术；第三方素材保留独立署名及许可。未获取音频。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/witch-of-arcadia.webp)。原图 SHA-256 `1ab3e5bac1f1b4157b74d4fbcf6335c8b69342111b289220fbcc7fbc1c31f70a`；审核帧 SHA-256 `1758e6454d247ba1ef43a2063c22080a4258b8eb2d6f6fe86df5435c81bed1fc`。
+- SHIFT HAPPENS：[来源](https://areset0115.itch.io/shift-happens)，[原图](https://img.itch.zone/aW1hZ2UvNTQ3NTM1NS8zMzAxMjkzNi5wbmc=/original/bt83sq.png), 审阅日期 2026-12-29。未确认项目整体许可。作者说明办公室模型、角色肖像及效果获 AI 协助；不推断复用权。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/shift-happens.webp)。原图 SHA-256 `3835e73e3d92964543c444ef6a84e7bcc001e04859a47ce12b7788fbd7fa467f`；审核帧 SHA-256 `b4977ba41be48fd2a751d2f34879abf25166a0a024cca12eb503c5d092de3d17`。
+
+## 游戏截图：12 月 29 日审阅的两款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- ASCIIRINTHE：[来源](https://github.com/damballah/asciirinthe/blob/89b8353ff112e10cafd895836782fd912f3c73c8/README.md)，[原图](https://raw.githubusercontent.com/damballah/asciirinthe/89b8353ff112e10cafd895836782fd912f3c73c8/assets/capture-3.png), 审阅日期 2026-12-29。[MIT 源码](https://github.com/damballah/asciirinthe/blob/89b8353ff112e10cafd895836782fd912f3c73c8/LICENSE)；作者说明原创手写光线投射游戏。作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/asciirinthe.webp)。原图 SHA-256 `4b0605e40ca02ea5578fc10ba39ca899c757a9e5621a826e4a3b653efda6cba5`；审核帧 SHA-256 `d6301e14467862b27428b405cc3789e4bb658d3fe2c0c6e53744087bbab8706e`。
+- Peep Peep Shift：[来源](https://yawtuber.itch.io/peep-peep-shift)，[原图](https://img.itch.zone/aW1hZ2UvNTQ5NTgyNS8zMzE0NTE4OS5wbmc=/original/%2BSrBza.png), 审阅日期 2026-12-29。作者原图来自作者 itch.io 游戏画廊；未确认项目整体许可。作者说明 PNG 插画为人类创作，代码绘制的背景、效果和界面获 AI 协助；字体分别遵循 OFL/Apache 2.0。作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/peep-peep-shift.webp)。原图 SHA-256 `65d39298ea9d0f75471c4cb5fc9f630b1f7493f7d85003497bb7510e1f921559`；审核帧 SHA-256 `1eb2be95c5ba7e7eb386e6096668b053c81260d4e59766fc3d2fc33251f9bad8`。
+
 ## 游戏截图：12 月 29 日审阅的 Head Soccer course project 作者截图
 
 作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。

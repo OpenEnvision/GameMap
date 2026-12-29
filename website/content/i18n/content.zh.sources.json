@@ -19047,5 +19047,45 @@
     "description": "47ccc20cf40abde79dceb8bd8877645a8e0d331e53cb73ab24cdaeb81fbf2b44",
     "aiUse": "87f3d9b218bac107941ff07c6b411e8f68962e0481b8afa4c5345d75777afb04",
     "steps": "7b235743b2b890f632f913fdbeabf0b5633758db1b4a39d843bbcbda1f888cbc"
+  },
+  "example:asciirinthe": {
+    "description": "7217757a05e8a52258f5c22a66b6af592997739de74c0e060b4612d1c3d127ea",
+    "aiUse": "b92ca39eb6d861d81501cbca5d1c2b6e23043b6051b7e9f1f2b7720c7d152029",
+    "steps": "7719efca8aeb4d6a00823a6dcedb70078faa1e603ad92f701bc8561dda991b16"
+  },
+  "example:peep-peep-shift": {
+    "description": "80ce989534426f8423f4f03584123c8499773654502cd478307047c9ecf6dd4c",
+    "aiUse": "281c215d4293c0b5293b1a13c2f36c96d7f3fd77848d8dd1eca6f36d54a89f6d",
+    "steps": "4a0671331f9d74dfc606a4edd4b87a52d6aa364a3f73522a39bcdc4016e41235"
+  },
+  "example:snowball-in-hell": {
+    "description": "2dc71c70be0c178b5e58e11169fce1bcd5908d97fc72556a438053dc19a8c458",
+    "aiUse": "1541b1ae43c011a229dec93afba4049f34aa3c5f1b74984c06103282990226c4",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:skye-hop": {
+    "description": "fbb9443fde8078e3ae28257530350c374a390ae2e0185628567609900cc531c4",
+    "aiUse": "680ab9a3f724920a54327b6ccd216aa0d96f523f780bc92a558ffda39ce9dd98",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:an-inkling": {
+    "description": "d574efe82823551c65333c639f8b5116e2c46c6e1ab7ab0d1f93e9c8abbfc24c",
+    "aiUse": "623e61b763e14d90ab37f44ca5ddf6f39762db2c3454c6a4d474610d6f25421a",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:disc-dogs": {
+    "description": "1d8867e409a1b14bf0e99939f69e20203ad6bc8dc5b635f0e87d3c574d4a7d3b",
+    "aiUse": "27e359d381feaba5774a13d82a8836783ac22ecacbe1c1fa22cc22fa156908c6",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:witch-of-arcadia": {
+    "description": "6bde99d9fe110c29a18195d0ee93886d304863716eb426e30a89537cf482de33",
+    "aiUse": "2f21bf889c500576b07d0ac091a44767607c33f1f759f2bf8b9030851de8902c",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:shift-happens": {
+    "description": "cadeb1760c47c21b673b69d1c405340db9e16dfe7ba5517780bde88927058e25",
+    "aiUse": "9b14dbff951d830d314c1038651b3fcb8683e6e7ce4025d1b2f939572f85758a",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
   }
 }

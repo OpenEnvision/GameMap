@@ -1293,4 +1293,14 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "little-woodland": ["codex"],
 
   "head-soccer-guyyad00": ["cursor"],
+
+  "asciirinthe": ["claude-model"],
+  "peep-peep-shift": ["other"],
+
+  "snowball-in-hell": ["codex"],
+  "skye-hop": ["other"],
+  "an-inkling": ["claude-model"],
+  "disc-dogs": ["claude-code","codex"],
+  "witch-of-arcadia": ["claude-code","codex"],
+  "shift-happens": ["gemini-model"],
 };
