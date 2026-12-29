@@ -1366,4 +1366,10 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "mizzle": ["claude-code","fable"],
   "mind-the-jam": ["fable"],
   "lightning-only-strikes-me": ["claude-model"],
+
+  "slorigami": ["claude-code"],
+  "wake-rush": ["codex"],
+  "typeslasher": ["codex"],
+  "everglow-village": ["other"],
+  "before-dawn-agha911": ["codex"],
 };

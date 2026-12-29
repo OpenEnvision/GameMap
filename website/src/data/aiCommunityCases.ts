@@ -35082,4 +35082,232 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "slorigami",
+    "title": "Slorigami",
+    "description": "A virtual 3D origami sandbox in which players fold paper on a tabletop. The selected creator image shows a partially bent cream and peach sheet in the free-fold mode, with fold controls and stationery.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The pinned author README credits Claude Code for code, level recipes, paper patterns and most text under team direction and playtest; no image generator was used. Model unspecified.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the virtual game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/vuvko-lab/slorigami/blob/45bc248a5f82ec615f0eca2b522ae400b5f08109/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Slorigami",
+      "url": "https://github.com/vuvko-lab/slorigami",
+      "kind": "source",
+      "note": "The documented author capture opened a fresh free-fold view, advanced 40 clock ticks, dispatched pointer press and 16 pointer moves to 60% of a valid first fold, then captured while held. The capture context seeds a separate shelf store and uses a manual clock, but the free-fold paper starts blank with empty history; selected paper state was not directly set. No independent execution."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/vuvko-lab/slorigami",
+      "scope": "unverified-project",
+      "note": "Root MIT copyright vuvko and ratphoon; Three.js and Amanda Ghassaei Origami Simulator MIT; Andrew Hudson crane diagram CC BY 3.0 separately credited and not visibly reproduced in this selected free-fold image; Wisteric 17 palette and OFL fonts separately credited. No music accessed; no wider reuse grant implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/vuvko-lab/slorigami/blob/45bc248a5f82ec615f0eca2b522ae400b5f08109/README.md",
+      "note": "The pinned author README credits Claude Code for code, level recipes, paper patterns and most text under team direction and playtest; no image generator was used. Model unspecified."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "slorigami",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "ca84cb1fe580d42f4ff5b351e202fb46f28fac9878217b84776d8c12cd32a143",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "wake-rush",
+    "title": "Wake Rush",
+    "description": "A fictional 3D arcade boat racer with colourful virtual rivals and wake effects across an island course. The creator frame shows lap 1/2 and elapsed 0:01.37; the left and right HUD edges are clipped in the supplied source image.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author README describes a December 24, 2026 same-prompt experiment, 40-minute cap and one try per model; Wake Rush was produced with GPT-6.3 Astra at max effort in Codex in 35 minutes. Author-reported, not a model ranking or independent verification.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the virtual game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/thetokendesk/3d-games/blob/46263c94a0a45470f86a8e7efcfae22ee685bd81/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Wake Rush",
+      "url": "https://github.com/thetokendesk/3d-games",
+      "kind": "source",
+      "note": "The official index links the creator frame and the initial commit adds both the image and game. Exact capture inputs unknown; no direct-state fixture association found. Author Pages deployment run 51690309440 succeeded at the pin, but textual lookup was unavailable and independent browser navigation timed out without verifying a rendered game. Source only."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/thetokendesk/3d-games",
+      "scope": "unverified-project",
+      "note": "Project license unknown; no project license or express screenshot reuse grant at the pin. Author reports procedural original game visuals; Three.js MIT and landing fonts OFL separate. Creator image attribution only, no general reuse grant."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/thetokendesk/3d-games/blob/46263c94a0a45470f86a8e7efcfae22ee685bd81/README.md",
+      "note": "Pinned author README describes a December 24, 2026 same-prompt experiment, 40-minute cap and one try per model; Wake Rush was produced with GPT-6.3 Astra at max effort in Codex in 35 minutes. Author-reported, not a model ranking or independent verification."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "wake-rush",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "ca84cb1fe580d42f4ff5b351e202fb46f28fac9878217b84776d8c12cd32a143",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "typeslasher",
+    "title": "Typeslasher",
+    "description": "A 3D typing arcade game with modeled food objects. In the creator frame, an apple and banana remain on a dark stage while a sliced cookie splits into halves; word timers, next-key hint and a 0:11 timer are visible.",
+    "engine": "Three.js / TypeScript / Blender",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned README credits Codex-assisted iteration under creator direction and hands-on review. Pinned docs/DEVELOPMENT.md describes Codex contributions to planning, implementation, debugging, documentation and iteration; actual model unspecified.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the virtual game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/pixelsncodes/typeslasher/blob/0b54f0a55b660c88692cb5e6adac4bc6c6ba1b13/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Typeslasher",
+      "url": "https://github.com/pixelsncodes/typeslasher",
+      "kind": "source",
+      "note": "Pinned author gallery specifically identifies the selected image as a live browser capture after typing cookie, showing split pieces beside apple and banana. Screenshot commit 67bec000be357c11410a17f3c00023912f83e3dd. Author capture inputs documented; no independent runtime verified. Original .png path contains JPEG bytes."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/pixelsncodes/typeslasher",
+      "scope": "unverified-project",
+      "note": "Project license unknown; no project-wide reuse grant at the pin. Author describes original AI-assisted food geometry and visuals made with Blender; Three.js MIT, Outfit and DM Mono OFL 1.1 separately credited in pinned THIRD_PARTY_NOTICES.md. AI story artwork is separate and not selected. No audio or general reuse rights implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/pixelsncodes/typeslasher/blob/0b54f0a55b660c88692cb5e6adac4bc6c6ba1b13/README.md",
+      "note": "Pinned README credits Codex-assisted iteration under creator direction and hands-on review. Pinned docs/DEVELOPMENT.md describes Codex contributions to planning, implementation, debugging, documentation and iteration; actual model unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "typeslasher",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "ca84cb1fe580d42f4ff5b351e202fb46f28fac9878217b84776d8c12cd32a143",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "everglow-village",
+    "title": "Everglow: The Village That Lost Its Stars",
+    "description": "A fictional third-person 3D adventure in a snowy village, with a memory lantern and seasonal quests. The creator frame shows a virtual character near the station and red train with one of five memories, one of thirty stars and two coins.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author README explicitly states that game development involved AI-assisted development. Specific model and scope are not specified. The source uses Three.js procedural geometry and Canvas textures.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the virtual game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/pavansai2413/everglow/blob/7cef808f83901c01b028bee23215f528875012ae/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Everglow: The Village That Lost Its Stars",
+      "url": "https://github.com/pavansai2413/everglow",
+      "kind": "source",
+      "note": "The pinned README labels the selected village image as gameplay; screenshot update f6988c77a1232999f78d9bdb66720d9abe4a6f9c. A source finale preview sets all five memories via an explicit parameter; the selected early-game screenshot shows one memory and a different objective. No specific capture-stage association established, exact inputs unknown. Firebase accounts and cloud savings exist; no account, runtime, telemetry, or audio accessed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/pavansai2413/everglow",
+      "scope": "unverified-project",
+      "note": "MIT repository license, copyright Sai Satwik Vankayala 2026. Author reports procedural Three.js primitives and Canvas textures. No separate visual asset or screenshot terms found in pinned tree; no broader reuse grant inferred. Firebase and Three.js credited separately."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/pavansai2413/everglow/blob/7cef808f83901c01b028bee23215f528875012ae/README.md",
+      "note": "Pinned author README explicitly states that game development involved AI-assisted development. Specific model and scope are not specified. The source uses Three.js procedural geometry and Canvas textures."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "everglow-village",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "ca84cb1fe580d42f4ff5b351e202fb46f28fac9878217b84776d8c12cd32a143",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "before-dawn-agha911",
+    "title": "Before Dawn",
+    "description": "A fictional top-down survivor-like about a night courier carrying anomalous parcels through a stylized city. The creator frame shows the player within a yellow effect circle, 81/100 health, level 1 and delivery progress in the Russian HUD.",
+    "engine": "HTML5 Canvas 2D / JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author README credits Codex for helping design and implementing most code, dialogue, programmatic graphics, UI, audio and automated checks. ImageGen produced a separate menu concept illustration that is not selected here.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the virtual game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/agha911/Before-Dawn/blob/5a36daa3090fc944c8235afc446f5b7fd7c1f476/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Before Dawn",
+      "url": "https://github.com/agha911/Before-Dawn",
+      "kind": "source",
+      "note": "Author initial publication commit 5a36daa3090fc944c8235afc446f5b7fd7c1f476 includes selected gameplay image. Pinned README explicitly distinguishes it from menu concept artwork. Separate Node tests use direct state and invulnerability for progression checks; no specific selected screenshot association found, exact author capture input unknown. Original .png path contains JPEG bytes. No independent execution."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/agha911/Before-Dawn",
+      "scope": "unverified-project",
+      "note": "Project license unknown; no LICENSE, credits or notice file found in pinned tree. Author describes programmatic game graphics and separate ImageGen menu concept. Author image attribution only; no broader reuse rights inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/agha911/Before-Dawn/blob/5a36daa3090fc944c8235afc446f5b7fd7c1f476/README.md",
+      "note": "Pinned author README credits Codex for helping design and implementing most code, dialogue, programmatic graphics, UI, audio and automated checks. ImageGen produced a separate menu concept illustration that is not selected here."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "before-dawn-agha911",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "ca84cb1fe580d42f4ff5b351e202fb46f28fac9878217b84776d8c12cd32a143",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]
