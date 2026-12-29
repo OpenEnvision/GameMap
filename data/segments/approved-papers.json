@@ -71695,5 +71695,454 @@
         "PairedStateBench includes 87 cases in 16 families and 37 branch pairs. The survey cites BoxWorld’s author-reported 97.3% paired outcome score and 83.9% full-task score; these use different units, not one success rate. The reported 20.7 FPS is rendering throughput, not action-response latency. A matched backbone text-conditioning control differs in representation and training; the comparison does not isolate either alone or establish universal superiority. No data, model or executable was independently run."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2612-34164",
+    "title": "GRACE-Bench: Can Coding Agents Make Game Systems Work Together?",
+    "description": "Evaluates coding agents on 60 extension and repair tasks in existing Godot 2D projects. Its 1,268 executable checks distinguish execution prerequisites, individual behavior and interactions between systems; passing isolated behavior does not guarantee integration.",
+    "authors": "Weiwei Xu, Yihua Zhu, Hengzhi Ye, Weixu Qiao, Wei Wang, Wenbo Li, Kai Gao, Hao Huang, Yuzhen Shi, and Minghui Zhou",
+    "year": 2026,
+    "publication": "arXiv preprint 2612.34164v1, 2026-12-21",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Game development benchmarks",
+      "Runtime integration testing",
+      "Game repair"
+    ],
+    "url": "https://arxiv.org/abs/2612.34164",
+    "arxivId": "2612.34164",
+    "pdfUrl": "https://arxiv.org/pdf/2612.34164v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2612.34164"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Benchmark and check design",
+        "url": "https://arxiv.org/html/2612.34164v1#S3"
+      },
+      {
+        "label": "Empirical evaluation",
+        "url": "https://arxiv.org/html/2612.34164v1#S4"
+      }
+    ],
+    "classification": "Game-development verification benchmark focused on cross-system runtime behavior.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2612.34164"
+        },
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.34164v1"
+        },
+        {
+          "label": "Paper-linked dataset (direct card unavailable in review)",
+          "url": "https://huggingface.co/datasets/skylenage-ai/GraceBench"
+        }
+      ],
+      "notes": [
+        "Paper v1 is CC BY-NC-SA 4.0. It links the GraceBench dataset, listed as 60 items in the Hugging Face catalog; direct card retrieval was unavailable, so dataset contents, terms and runnable implementation remain unverified.",
+        "The authors report 42/60 fully resolved tasks for the leading model. Among 325 submissions that passed prerequisite and individual-behavior checks, 220 also passed integration, 103 had measured integration failures and two remained unresolved. The conditional 31.7% failure share is not an overall failure rate. No code or material was downloaded or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-28293",
+    "title": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements",
+    "description": "Benchmarks 360 multi-turn Godot tasks across 1,979 planned stages. Executable validators examine added, revised, retained and revoked requirements, with a visual judge checking player-visible evidence.",
+    "authors": "Xinyi Zhou, Yi Li, Weiheng Li, Yipeng Wei, Hongda Li, Shuo Sun, Yajiao Wang, Yu Lei, and Hongcheng Gao",
+    "year": 2026,
+    "publication": "arXiv preprint 2612.28293v1, 2026-12-17",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Evolving game specifications",
+      "Regression testing",
+      "Multimodal coding agents"
+    ],
+    "url": "https://arxiv.org/abs/2612.28293",
+    "arxivId": "2612.28293",
+    "pdfUrl": "https://arxiv.org/pdf/2612.28293v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2612.28293"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Task construction and stage-wise evaluation",
+        "url": "https://arxiv.org/html/2612.28293v1#S3"
+      },
+      {
+        "label": "Experiments",
+        "url": "https://arxiv.org/html/2612.28293v1#S4"
+      }
+    ],
+    "classification": "A game-maintenance benchmark for requirement evolution and regression, not merely final-version completion.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://zhouthic13.github.io/GameEvoBench-website/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2612.28293"
+        },
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.28293v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://zhouthic13.github.io/GameEvoBench-website/"
+        }
+      ],
+      "notes": [
+        "Paper v1 is CC BY 4.0. Its linked project site is reported by the authors to provide the evaluation code, but current direct retrieval failed; the actual implementation, task package and separate terms are unverified.",
+        "For the authors' leading standard configuration, behavioral Full, Stage and Final are 51.4%, 65.8%, and 62.5%, respectively. Full requires all planned stages; Final only checks the terminal goal. Active Specification Memory raises Full to 55.0%; adding visual vetoes to the standard baseline reduces Full to 48.9%. Unresolved and execution errors must not be treated as confirmed regressions. No implementation or evaluation was run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-19738",
+    "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+    "description": "Evaluates 60 tasks across reconstruction, simulation, control and diagnosis in executable scenes, using programmatic tests and quantitative measures under task-specific conditions rather than subjective LLM judging.",
+    "authors": "Lin Zhang, Zhuoming Liu, Zhuoran Yu, Yue Fan, Xinyi Wang, Bangzheng Li, Zefan Cai, Yixuan Ren, Zhenggang Tang, and Yin Li",
+    "year": 2026,
+    "publication": "arXiv preprint 2612.19738v1, 2026-12-12",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Executable scene replication",
+      "Simulation verification",
+      "Interactive scene control"
+    ],
+    "url": "https://arxiv.org/abs/2612.19738",
+    "arxivId": "2612.19738",
+    "pdfUrl": "https://arxiv.org/pdf/2612.19738v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2612.19738"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2612.19738v1"
+      }
+    ],
+    "classification": "Broader interactive-scene benchmark relevant to game-world verification, not specifically a game-production benchmark.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Official benchmark implementation",
+          "url": "https://github.com/lzhangbj/CAESR-Bench",
+          "kind": "benchmark",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/lzhangbj/CAESR-Bench/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://caesr-bench.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2612.19738"
+        },
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.19738v1"
+        },
+        {
+          "label": "Public task material dataset",
+          "url": "https://huggingface.co/datasets/Linz99/CAESR-Bench"
+        },
+        {
+          "label": "Restricted task material dataset",
+          "url": "https://huggingface.co/datasets/Linz99/CAESR-Bench-restricted"
+        },
+        {
+          "label": "Official benchmark implementation",
+          "url": "https://github.com/lzhangbj/CAESR-Bench"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://caesr-bench.github.io/"
+        }
+      ],
+      "notes": [
+        "Paper v1 is CC BY 4.0; the author repository separately labels its code MIT. The README confirms scoring and task definitions, with materials for 55 tasks public and five access-controlled. Execution uses Linux containers and NVIDIA GPUs, and full task-material licensing is not established by the code license.",
+        "The authors evaluate 11 systems in two trials per task (1,320 runs, one hour of solver budget per trial). Leading category scores are 76.36, 57.52, 65.90 and 72.05 out of 100; these are task-normalized averages, not binary success percentages. No materials were downloaded or evaluation run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-20801",
+    "title": "Seeing Is Not Repairing: Benchmarking Feedback for 3D Programs",
+    "description": "SeeFixBench tests repairs to reference and candidate 3D object programs with structural or kinematic defects while holding initial visual evidence fixed across feedback conditions. Motion exposes defects hidden in a static view, and a weak visual verdict can hamper repairs.",
+    "authors": "Wenjia Jiang, Anqi Li, Xin Zhao, Zhixue Song, Chenru Wang, Boyan Han, Xu Yang, Xiaoke Zhu, Wanyuan Wang, and Zhou Yang",
+    "year": 2026,
+    "publication": "arXiv preprint 2612.20801v1, 2026-12-13",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "3D program repair",
+      "Kinematic verification",
+      "Visual feedback"
+    ],
+    "url": "https://arxiv.org/abs/2612.20801",
+    "arxivId": "2612.20801",
+    "pdfUrl": "https://arxiv.org/pdf/2612.20801v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission",
+        "url": "https://arxiv.org/abs/2612.20801"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2612.20801v1"
+      }
+    ],
+    "classification": "Asset and articulation QA methodology, separating visual evidence from repair guidance.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Author-linked SeeFixBench / TurnItOver partial implementation",
+          "url": "https://github.com/jwj1342/SeeFixBench/tree/d6cef8e503bdfa92ac876faff810bf61f5461f2f",
+          "kind": "partial",
+          "license": {
+            "status": "unspecified",
+            "name": "No repository license confirmed"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "arXiv submission",
+          "url": "https://arxiv.org/abs/2612.20801"
+        },
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.20801v1"
+        },
+        {
+          "label": "Versioned arXiv submission with code link",
+          "url": "https://arxiv.org/abs/2612.20801v1"
+        },
+        {
+          "label": "Pinned public implementation",
+          "url": "https://github.com/jwj1342/SeeFixBench/tree/d6cef8e503bdfa92ac876faff810bf61f5461f2f"
+        },
+        {
+          "label": "Pinned README and public scope",
+          "url": "https://github.com/jwj1342/SeeFixBench/blob/d6cef8e503bdfa92ac876faff810bf61f5461f2f/README.md"
+        },
+        {
+          "label": "Pinned Python CLI manifest",
+          "url": "https://github.com/jwj1342/SeeFixBench/blob/d6cef8e503bdfa92ac876faff810bf61f5461f2f/pyproject.toml"
+        },
+        {
+          "label": "Earlier pilot measurement snapshot",
+          "url": "https://github.com/jwj1342/SeeFixBench/blob/d6cef8e503bdfa92ac876faff810bf61f5461f2f/results/2026-09-12/README.md"
+        },
+        {
+          "label": "Author handoff for the separate 900-case experiment",
+          "url": "https://github.com/jwj1342/SeeFixBench/blob/d6cef8e503bdfa92ac876faff810bf61f5461f2f/docs/vulcan-handoff.md#L9-L35"
+        }
+      ],
+      "notes": [
+        "The paper is under the arXiv perpetual non-exclusive license. Its author-linked public partial TurnItOver repository (pinned earlier at d6cef8e503bdfa92ac876faff810bf61f5461f2f) shows an earlier pilot and still lacks a confirmed repository license. Full 900-pair evaluation artifacts and checkpoints were not confirmed.",
+        "With the initial renderings held fixed, the authors report repair rates of 37.1% without feedback, 47.7% with pixel-difference information, 85.6% with an upper-bound diagnostic verdict, and 24.2% with zero-shot visual-verifier feedback. The motion scan exposed 43 of 44 reviewed defective cases, not all defects in all 900 program pairs. No runtime was independently tested."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2606-01869",
+    "title": "WorldCoder-Bench: Benchmarking Physically Grounded 3D World Synthesis",
+    "description": "Evaluates browser-native Three.js world synthesis with hidden behavioral contracts and mutation-calibrated runtime probes. Separates interface coverage, state observability and successful state transitions from visual appearance.",
+    "authors": "Shuo Lu, Yinuo Xu, Kecheng Yu, Siru Jiang, Yongcan Yu, Yubin Wang, Haitao Yang, Yuxiang Zhang, Bin Wang, Ran He, Jian Liang",
+    "year": 2026,
+    "publication": "arXiv preprint version 3 (November 2026); authors report NeurIPS 2026 acceptance",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build",
+      "runtime"
+    ],
+    "topics": [
+      "Interactive 3D worlds",
+      "Behavioral contracts",
+      "Mutation testing",
+      "Browser runtime verification"
+    ],
+    "url": "https://arxiv.org/abs/2606.01869",
+    "arxivId": "2606.01869",
+    "pdfUrl": "https://arxiv.org/pdf/2606.01869v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission version 3",
+        "url": "https://arxiv.org/abs/2606.01869v3"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Full manuscript, Sections 2-4 and Appendix F",
+        "url": "https://arxiv.org/html/2606.01869v3"
+      }
+    ],
+    "classification": "Behavioral verification benchmark for generated interactive 3D programs.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Official project and data guide",
+          "url": "https://github.com/shuolucs/WorldCoder-Bench"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Versioned source paper",
+          "url": "https://arxiv.org/html/2606.01869v3"
+        },
+        {
+          "label": "Official project and release scope",
+          "url": "https://github.com/shuolucs/WorldCoder-Bench"
+        },
+        {
+          "label": "Public Core dataset card",
+          "url": "https://huggingface.co/datasets/shuolucs/WorldCoder-Bench"
+        }
+      ],
+      "notes": [
+        "Paper v3 and Core task definitions are CC BY 4.0; third-party assets retain separate terms. The author GitHub page contains a README only and expressly does not supply evaluator implementation. Its linked Hugging Face viewer lists 205 Core task rows and the release guide lists 74 shared GLB assets, versus the paper's 2,026-task roster. Appendix F also mentions differently licensed historical inspection/Dev snapshots; these were not retrieved or verified, and the complete historical evaluator and run ledger remain unconfirmed.",
+        "Best author-reported verification coverage is 27.8% on Core (nine models) and 19.9% on Robust (five models), not complete-task success percentages. The external-judgment comparison uses 1,434 model-task pairs from seven models; StateProbe is the scoring reference, not independent ground truth. Changes to the disclosed probe interface or task/contract version alter score comparability. The data and evaluator were not downloaded or executed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-15307",
+    "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+    "description": "Combines versioned executable scene state, live agent-directed editing, geometry-conditioned neural rendering and structured multi-view memory. Uses engine capture and reconstructed scenes to align physical proxies with visual observations.",
+    "authors": "Jianjie Fang, Xin Zhang, Peizhi Tang, Zhiheng Zheng, Zhaolu Wang, Ziyou Wang, Liangwei Qin, Lizhi Sun, Rongze Tang, Yuhao Shi, Jiacheng Xu, Xuyuan Liu, Honglin Zhang, Hongjin Chen, Haisheng Su, Chen Gao, Xinlei Chen, Wei Wu, Yong Li",
+    "year": 2026,
+    "publication": "arXiv preprint version 1 (December 2026)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "foundation",
+      "runtime",
+      "build"
+    ],
+    "topics": [
+      "Executable scene representation",
+      "Interactive world editing",
+      "Geometry-conditioned rendering",
+      "Shared world state"
+    ],
+    "url": "https://arxiv.org/abs/2612.15307",
+    "arxivId": "2612.15307",
+    "pdfUrl": "https://arxiv.org/pdf/2612.15307v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv submission version 1",
+        "url": "https://arxiv.org/abs/2612.15307v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned manuscript, Sections 3–6",
+        "url": "https://arxiv.org/html/2612.15307v1"
+      }
+    ],
+    "classification": "Interactive world-model architecture with executable geometry and neural appearance.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.15307v1"
+        },
+        {
+          "label": "arXiv abstract and author metadata",
+          "url": "https://arxiv.org/abs/2612.15307v1"
+        }
+      ],
+      "notes": [
+        "Paper v1 is CC BY 4.0; no official implementation, model checkpoint or verified executable release was found. Reported end-to-end showcase evidence is qualitative, not a controlled evaluation proving unlimited rollout reliability. The rendering throughput assertion is not a measured input-to-action latency claim.",
+        "The authors delimit current white-box physics to rigid bodies, terrain heightfields and articulated multibody mechanisms. Neural observations write descriptions back into memory, not verified fine-grained topology. No model, dataset or executable was run."
+      ]
+    }
   }
 ]
