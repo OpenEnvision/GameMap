@@ -32833,4 +32833,421 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "kopmasin",
+    "title": "Kopmasın!",
+    "description": "A fictional overhead toy-truck puzzle with colorful virtual obstacles and collectible screws. The creator gameplay image shows level 2, timer 0:07 / 0:40 and 4/5 virtual collectibles.",
+    "engine": "Godot",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator itch.io disclosure identifies Claude (Anthropic) for code, text and most visuals drawn in code. Specific model/client not identified.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Furkiozknn/kopmasin/blob/2b6f3b9193cbd7355c99037dc44354e057b47471/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Kopmasın!",
+      "url": "https://github.com/Furkiozknn/kopmasin",
+      "kind": "source",
+      "note": "Pinned author repository image and linked itch.io project identify this genuine active game frame. Capture input unknown; no independent runtime, game audio or real driving/rope guidance."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Furkiozknn/kopmasin",
+      "scope": "unverified-project",
+      "note": "Author [MIT source code](https://github.com/Furkiozknn/kopmasin/blob/2b6f3b9193cbd7355c99037dc44354e057b47471/LICENSE); Kenney visual assets CC0, separate CC0 and CC BY 4.0 audio credits per creator (not retrieved)."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Furkiozknn/kopmasin/blob/2b6f3b9193cbd7355c99037dc44354e057b47471/README.md",
+      "note": "Creator itch.io disclosure identifies Claude (Anthropic) for code, text and most visuals drawn in code. Specific model/client not identified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "kopmasin",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "391bd899123607f225759dbf63a9162f93919583cfa52baae9c262bff2ead2c0",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "echo-diver",
+    "title": "Echo Diver",
+    "description": "A fictional abstract underwater cave game with a cartoon diver and cyan outlined paths. The creator image shows Cave 1 of 3, fictional sonar and oxygen HUD, pearls 0/10 and a pink sea creature.",
+    "engine": "HTML5 / JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author docs/AI_USAGE.md explicitly credits Claude (Anthropic) as coding and design assistant for JavaScript/rendering, three levels and tests. No specific client/model inferred.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/VHAPorfirium/EchoDriver/blob/f2afa8d5fef593d57142ecf3d625ff2bdd8495b7/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Echo Diver",
+      "url": "https://github.com/VHAPorfirium/EchoDriver",
+      "kind": "source",
+      "note": "Official creator itch.io gallery links this source repository; selected image matches creator pinned repo screenshot bytes. Specific input unknown; no independent runtime, game sound or real diving/sonar guidance."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/VHAPorfirium/EchoDriver",
+      "scope": "unverified-project",
+      "note": "Whole-project license not established; author describes original code-drawn graphics and separate font OFL. Creator screenshot attribution only."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/VHAPorfirium/EchoDriver/blob/f2afa8d5fef593d57142ecf3d625ff2bdd8495b7/README.md",
+      "note": "Pinned author docs/AI_USAGE.md explicitly credits Claude (Anthropic) as coding and design assistant for JavaScript/rendering, three levels and tests. No specific client/model inferred."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "echo-diver",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "391bd899123607f225759dbf63a9162f93919583cfa52baae9c262bff2ead2c0",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "2mars",
+    "title": "2Mars",
+    "description": "A fictional Mars rover mission game with illustrated orange terrain, a virtual rover and rock interaction panel. The author gameplay screenshot shows the simplified tutorial 3/6 and fictional objective interface.",
+    "engine": "Godot 4.7 / GDScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator README and RESOURCE_AUDIT describe human-team direction and review, Claude-assisted original art from team-prepared references plus code/debugging, and Codex-assisted coding/debugging.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Savamg/2Mars/blob/f10d70ed6c5317bced316c41338fa1d61494a6f2/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: 2Mars",
+      "url": "https://github.com/Savamg/2Mars",
+      "kind": "source",
+      "note": "Pinned creator screenshots README explicitly documents actual V5 gameplay images. Selected screenshot contains fictional educational game UI, exact input unknown, no independent run or engineering/science validation. No NASA endorsement inferred; no real operational guidance or game audio."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Savamg/2Mars",
+      "scope": "unverified-project",
+      "note": "Author [MIT source](https://github.com/Savamg/2Mars/blob/f10d70ed6c5317bced316c41338fa1d61494a6f2/LICENSE), fonts separately OFL; creator-team art references and NASA/JPL references do not imply NASA endorsement or inherited license."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Savamg/2Mars/blob/f10d70ed6c5317bced316c41338fa1d61494a6f2/README.md",
+      "note": "Creator README and RESOURCE_AUDIT describe human-team direction and review, Claude-assisted original art from team-prepared references plus code/debugging, and Codex-assisted coding/debugging."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "2mars",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "391bd899123607f225759dbf63a9162f93919583cfa52baae9c262bff2ead2c0",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "taxi-driver-prototype",
+    "title": "Taxi Driver",
+    "description": "A fictional mobile-view arcade taxi game. The publisher’s actual portrait gameplay photograph shows a yellow cab, pastel low-poly town, route arrows and virtual fare/task HUD.",
+    "engine": "Three.js / TypeScript / Vite",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author docs/AI_WORKFLOW.md credits Claude Code (Claude Opus 5.5) for code, tests, documentation and build scripts; the author directed design and tested normal phone runs.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/MatasTerezas/taxi-driver-prototype/blob/d0aa946120fbf400348f78b9cbfc1566dfba35b0/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Taxi Driver",
+      "url": "https://github.com/MatasTerezas/taxi-driver-prototype",
+      "kind": "source",
+      "note": "Pinned README directly embeds creator final phone-run gameplay image; screenshot introduction commit d811868e99e97a02fe7e24e83020d710f1fa65c0 documents normal phone run. Exact capture input unknown; no independent runtime, actual driving guidance or real currency claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/MatasTerezas/taxi-driver-prototype",
+      "scope": "unverified-project",
+      "note": "Project-wide license not established. Creator credits original models and Kenney City Kit Roads/Suburban/Commercial/Nature CC0 assets in docs/CREDITS.md; no reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/MatasTerezas/taxi-driver-prototype/blob/d0aa946120fbf400348f78b9cbfc1566dfba35b0/README.md",
+      "note": "Pinned author docs/AI_WORKFLOW.md credits Claude Code (Claude Opus 5.5) for code, tests, documentation and build scripts; the author directed design and tested normal phone runs."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "taxi-driver-prototype",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "1d287ccd549a696ae81030ef84293d83039931eaa43edc7231174c9105bc5bec",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "slime-ascension",
+    "title": "Slime Ascension",
+    "description": "A fictional 3D cave adventure with a blue slime and animated green frog amid glowing crystals. Creator in-game image shows zero mana, 0/3 virtual items and 0/5 followers.",
+    "engine": "Three.js / TypeScript / Vite",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned README and docs/BRIEF.md explicitly credit Claude Code implementation with human team playtests; substantive code history identifies Claude Opus 5.5.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Asdfyash1/Ascension-of-the-Slime/blob/e8fee4ea41425262a68552a54c62237147ff84db/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Slime Ascension",
+      "url": "https://github.com/Asdfyash1/Ascension-of-the-Slime",
+      "kind": "source",
+      "note": "Author README screenshot gallery and introducing commit dc527ac95189e6200ad4f99cf53e00a89db67231 document genuine 3D game imagery. No evidence of successful item collection, independent runtime, capture input or completion."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Asdfyash1/Ascension-of-the-Slime",
+      "scope": "unverified-project",
+      "note": "Whole-project license not established. Creator credits Quaternius CC0 and QAL v1.0 packs, Kay Lousberg CC0 and original code-generated cave/frog/slime; third-party terms separate, no reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Asdfyash1/Ascension-of-the-Slime/blob/e8fee4ea41425262a68552a54c62237147ff84db/README.md",
+      "note": "Pinned README and docs/BRIEF.md explicitly credit Claude Code implementation with human team playtests; substantive code history identifies Claude Opus 5.5."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "slime-ascension",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "1d287ccd549a696ae81030ef84293d83039931eaa43edc7231174c9105bc5bec",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "crystalminer",
+    "title": "crystalminer",
+    "description": "A fictional voxel symmetry learning game. Creator gameplay frame shows a red-and-white block exhibit, outdoor pillars, voxel terrain, held block, hotbar and an abstract symmetry HUD.",
+    "engine": "Luanti / Lua",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author README explicitly credits Claude Opus 5.5 and Sonnet 5.5 for much of the code, figures and tests; no coding client inferred.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/vzordillo/crystalminer/blob/a82d7b8526c2029aee631da1fb658a30da44c8e0/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: crystalminer",
+      "url": "https://github.com/vzordillo/crystalminer",
+      "kind": "source",
+      "note": "Author README directly embeds genuine in-game frame; screenshot commit f0d22fbaec891d3eff48e29f895d3b0f5ccdd7f2 describes eight actual in-game screenshots. Capture input unknown; no independent runtime, dataset, network or scientific validation."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/vzordillo/crystalminer",
+      "scope": "unverified-project",
+      "note": "Source code LGPL-2.1-or-later. Media copyright © 2026 Viejay Ordillo and the crystalminer contributors, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) per [LICENSE.media](https://github.com/vzordillo/crystalminer/blob/a82d7b8526c2029aee631da1fb658a30da44c8e0/LICENSE.media). DejaVu fonts separate; Materials Project data CC BY 4.0 exception not fetched."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/vzordillo/crystalminer/blob/a82d7b8526c2029aee631da1fb658a30da44c8e0/README.md",
+      "note": "Pinned author README explicitly credits Claude Opus 5.5 and Sonnet 5.5 for much of the code, figures and tests; no coding client inferred."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "crystalminer",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "1d287ccd549a696ae81030ef84293d83039931eaa43edc7231174c9105bc5bec",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "trapped-in-vim",
+    "title": "Trapped in Vim",
+    "description": "A fictional retro platformer inspired by a text-editor limbo. The creator in-game screenshot shows purple computer-themed surroundings, a cartoon avatar, platforms, collectible coins and a fictional HUD.",
+    "engine": "HTML5 Canvas / JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author README credits Syntax Labs with vibe-coding the project using Claude Code; creator itch.io page confirms AI-assisted development.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Artem-Kysylov/trapped-in-vim/blob/39c756cb36c912c88697070cfb132cbe54d16da8/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Trapped in Vim",
+      "url": "https://github.com/Artem-Kysylov/trapped-in-vim",
+      "kind": "source",
+      "note": "Official creator itch.io gallery links this source repository and shows actual active game state. Capture input unknown; no independent runtime, game audio or real computer-security claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Artem-Kysylov/trapped-in-vim",
+      "scope": "unverified-project",
+      "note": "Author MIT source per pinned LICENSE; screenshot attributed to creator; no broader reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Artem-Kysylov/trapped-in-vim/blob/39c756cb36c912c88697070cfb132cbe54d16da8/README.md",
+      "note": "Pinned author README credits Syntax Labs with vibe-coding the project using Claude Code; creator itch.io page confirms AI-assisted development."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "trapped-in-vim",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "1d287ccd549a696ae81030ef84293d83039931eaa43edc7231174c9105bc5bec",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "rise-slime",
+    "title": "Rise & Slime",
+    "description": "A fictional pixel-art slime bakery idle game. The creator gallery frame shows village farm, mill, bakery, shop, colorful virtual slimes and production/achievement counters including 240 virtual coins.",
+    "engine": "Browser game / JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator Po’s itch.io disclosure expressly credits Claude Code assistance in coding and explains original pixel art is script-generated, not generated by an image model.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/tses89214/Rise-Slime/blob/7c6178426495fd8e872c7773d98cb18c5d1ddb74/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Rise & Slime",
+      "url": "https://github.com/tses89214/Rise-Slime",
+      "kind": "source",
+      "note": "Official creator itch.io gallery links this pinned source and shows a real active game frame. Exact capture input unknown; no independent runtime, event pipeline, account, data or audio retrieval. Fictional coins only."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/tses89214/Rise-Slime",
+      "scope": "unverified-project",
+      "note": "MIT author code and original art under assets/original/ per pinned LICENSE; third-party fonts/audio retain separate credits and licenses. No game audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/tses89214/Rise-Slime/blob/7c6178426495fd8e872c7773d98cb18c5d1ddb74/README.md",
+      "note": "Creator Po’s itch.io disclosure expressly credits Claude Code assistance in coding and explains original pixel art is script-generated, not generated by an image model."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "rise-slime",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "1d287ccd549a696ae81030ef84293d83039931eaa43edc7231174c9105bc5bec",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "table-remembers",
+    "title": "The Table Remembers",
+    "description": "A fictional still-life photo ordering puzzle. An independently observed active Six Moments puzzle shows a large rendered cake on a blue plate, five draggable image thumbnails and a three-tries HUD.",
+    "engine": "HTML5 / JavaScript / Blender",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned author README explicitly states Made with Claude Code; initial substantive commit 8617455c9c19f720a3fbce6753dec508539f3bd8 and pinned source identify Claude Opus 5.6 co-authorship.",
+    "steps": [
+      "Open the verified author-hosted page in the isolated browser.",
+      "Dismiss initial help with Start, select Six Moments and drag the second photo toward the third slot; do not submit an order."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Om-Khode/the-table-remembers/blob/d0a3912c2b7feb261ae25bfde42e048bda2b7011/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Play The Table Remembers",
+      "url": "https://om-khode.github.io/the-table-remembers/",
+      "kind": "playable",
+      "note": "Creator-linked browser build loaded and interacted with in a sandbox on 2026-12-29. Author Pages rendered in an isolated cloud browser on 2026-12-29. The observed live HTML/JS/CSS byte-matched pinned Git blobs; author deployment workflow 52115937193 succeeded. Clicked Start to dismiss help, clicked Six Moments, then dragged visible thumbnail slot 2 toward slot 3; no check or submit, solution, share/clipboard, audio, login, device permission or full playthrough claimed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Om-Khode/the-table-remembers",
+      "scope": "unverified-project",
+      "note": "Whole-project license not established. Creator describes local original Blender renders using Poly Haven CC0 models and surfaces; fonts separately licensed. Independently captured actual game frame, no blanket reuse rights inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Om-Khode/the-table-remembers/blob/d0a3912c2b7feb261ae25bfde42e048bda2b7011/README.md",
+      "note": "Pinned author README explicitly states Made with Claude Code; initial substantive commit 8617455c9c19f720a3fbce6753dec508539f3bd8 and pinned source identify Claude Opus 5.6 co-authorship."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "table-remembers",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "1d287ccd549a696ae81030ef84293d83039931eaa43edc7231174c9105bc5bec",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]
