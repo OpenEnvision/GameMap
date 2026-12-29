@@ -4,6 +4,36 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：12 月 29 日审阅的两款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Bit Runner：[来源](https://wren7762.itch.io/bit-runner)，[原图](https://img.itch.zone/aW1hZ2UvNTI4Nzc5NC8zMzMzOTY5NC5wbmc=/original/%2FqZgW2.png), 审阅日期 2026-12-29。未确认项目整体许可；固定提交无 LICENSE 类文件。作者说明原创代码生成画面及独立 Three.js 依赖。仅记录作者原图署名。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/bit-runner.webp)。原图 SHA-256 `c04dcbacb3f8635cad134bec2d4925830b75a54370cc19c0e6e4a58f6bb55a6a`；审核帧 SHA-256 `45cfe718386d8695bb589c6c825c9db2a5184261ae1cadbc7c34c2d06b9a43aa`。
+- Tideway：[来源](https://github.com/GoGoDuck912/GoGoDuck912.github.io/blob/586d8a4734647627e6e649652141a6a49ee286c9/blog/making-tideway/one-day/index.html)，[原图](https://raw.githubusercontent.com/GoGoDuck912/GoGoDuck912.github.io/586d8a4734647627e6e649652141a6a49ee286c9/blog/making-tideway/one-day/shots/02.webp), 审阅日期 2026-12-29。Peike Li 原创代码、工具及着色器仅 MIT，非美术或地理数据许可。作者[完整署名](https://github.com/GoGoDuck912/Tideway/blob/5a7f20efad6f273aae243bde379ddaad925c5fb9/THIRD_PARTY_NOTICES.md)：© OpenStreetMap 贡献者 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)；© Department Customer Service NSW Spatial Services DEM [CC BY 3.0 AU](https://creativecommons.org/licenses/by/3.0/au/)，© State of New South Wales Department of Customer Service 影像/地籍参考；Wilson, Kaya Max 与 Power, Hannah E（2018），University of Newcastle [PANGAEA 数据](https://doi.org/10.1594/PANGAEA.885014) [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)；NSW DPI Fisheries 海草、WRI/Meta 树冠 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，USGS 高程资料致谢，Microsoft 建筑轮廓 CDLA Permissive 2.0，Copernicus WorldDEM-30 © DLR e.V. 2010–2014 与 Airbus Defence and Space GmbH 2014–2018，EU 与 ESA COPERNICUS 提供；修改 Sentinel 2025/2026 数据。Nick Reinhardt [歌剧院模型](https://sketchfab.com/3d-models/sydney-opera-house-317b2d540f0a4f7e8d87dd3b0372712d) CC BY 4.0，作者改编；MakeHuman Community/MPFB、ambientCG、Poly Haven CC0；原创、生成的虚构美术及商标独立权利。固定通知保留详细表面素材作者署名。未获取音频，截图不适用整体 MIT。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/tideway.webp)。原图 SHA-256 `0d8c4f41cb1efcf51b7ef672a3577048d18a972bcfdaf8a3bf317f8e60d26e79`；审核帧 SHA-256 `0eacb1321c42b1fc2a0babd2ab82aeabb67aab01b14eb68fe9c84e7ed326e046`。
+
+## 游戏截图：12 月 29 日审阅的两款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Island Shift to Atlantis：[来源](https://tati-ramos.itch.io/island-shift-to-atlantis)，[原图](https://img.itch.zone/aW1hZ2UvNTQ1NTExNC8zMjg4MDgzOS5qcGc=/original/PUkXdU.jpg), 审阅日期 2026-12-29。依据固定 Tatiane Ramos 的 LICENSE，作者源码 MIT；Three.js MIT、Lucide ISC 和 Google Fonts SIL OFL 分别署名。仅记录作者原图署名。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/island-shift-to-atlantis.webp)。原图 SHA-256 `0f1caa9fe4454d3e5b222c32330f0becc7c453346b81e034b0d0e79706fcd8de`；审核帧 SHA-256 `c2b2138af51ebbb094e89dbbaf1cf26892e23e051f1c86e273884e8182cd256b`。
+- Beagle Chomp：[来源](https://github.com/nunoamorim99/beagle-chomp/blob/ecfe374942e7ab4ab9d507f75dc24478481c5aea/README.md)，[原图](https://raw.githubusercontent.com/nunoamorim99/beagle-chomp/ecfe374942e7ab4ab9d507f75dc24478481c5aea/docs/media/gameplay-phone.webp), 审阅日期 2026-12-29。依据固定作者 README，代码 MIT；原创程序生成模型与纹理，品牌权利不在代码许可之内。第三方参考照片未作为独立素材出现在所选画面，未见 Logo。仅记录作者局内原图署名，不推断广泛美术复用权。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/beagle-chomp.webp)。原图 SHA-256 `9a6b271dfb87a2afee40d652cc8dfe1cc8dc15de645199c9db490e34738862a8`；审核帧 SHA-256 `211b6598d59b75f26592ac14dda52e8bffeefd51eef58cad3efc1e461ba455c0`。
+
+## 游戏截图：12 月 29 日审阅的四款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Night Shift (Akure)：[来源](https://github.com/Josephjbassey/night-shift/blob/78e207fd9796ef488bd0877030b27d7d5c285121/README.md)，[原图](https://raw.githubusercontent.com/Josephjbassey/night-shift/78e207fd9796ef488bd0877030b27d7d5c285121/docs/screenshots/01_kiosk_day.png), 审阅日期 2026-12-29。作者 itch.io 声明源码 MIT，但固定提交无 LICENSE 或 LICENSE.md；不推断广泛素材或 AI 模型再分发许可。仅记录作者原图署名。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/night-shift-akure.webp)。原图 SHA-256 `fcf3f97ce0c9c043d6d88075f3dff955c14f677ad20e251d5eda1fca9c25c7a8`；审核帧 SHA-256 `41d9d02a9adfd70f085c6cd5267dcada89fa0d32c8211ea3e84984dbedfeb090`。
+- Recall or Fall：[来源](https://github.com/Cai047/recall-or-fall-press-kit/blob/af4b5693ca16dc27713f0f6d45cf4c01193f7829/index.html)，[原图](https://raw.githubusercontent.com/Cai047/recall-or-fall-press-kit/af4b5693ca16dc27713f0f6d45cf4c01193f7829/assets/memorize-the-colors.jpg), 审阅日期 2026-12-29。未确认项目整体许可。作者记录原创 Tripo 角色、Johnny Rouddro Unlicense 改编动画、Poly Haven CC0 岩石/木材/天空、SceneCrate CC0 蕨类、原创鸟居模型及 Oxanium SIL OFL1.1；第三方条款独立，不推断整体复用权。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/recall-or-fall.webp)。原图 SHA-256 `7f5ca7605534399bf646a49e2159e1818eb323a7d2515bd61702dfe1e7dfc852`；审核帧 SHA-256 `d9a1ea1674fdb80228d46812107123805fc285c5df9ebf35a1aa3365db45cced`。
+- Two Shores：[来源](https://ashenfor.itch.io/two-shores)，[原图](https://img.itch.zone/aW1hZ2UvNTQ3Mzc0NC8zMzAyMzY1MS5wbmc=/original/xAQeL0.png), 审阅日期 2026-12-29。未确认项目整体许可；审阅显示固定提交无 LICENSE 类文件，作者独立署名 Quaternius CC0 狐狸模型。仅记录作者原图署名，不暗示整体复用权。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/two-shores.webp)。原图 SHA-256 `d0a3f13ff9daf4e496bc5dca26c39371058a1f02b5dd0fc80019b1a2c5f3442f`；审核帧 SHA-256 `72d0fd97b113ac53ec8ca98ee9ad1d006b55598e099bebbd9ecaab831abbbae2`。
+- DREAM SHIFT：[来源](https://8bitvapor.itch.io/dream-shift)，[原图](https://img.itch.zone/aW1hZ2UvNTM3MjM1MS8zMjMyMTgxOC5wbmc=/original/MvHpoJ.png), 审阅日期 2026-12-29。作者原图归属 Michael Dembenski 与 Bit；未确认项目整体许可，作者披露 AI 生成游戏内纹理。原始截图完整等比归一化至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/dream-shift.webp)。原图 SHA-256 `01186599dd359838f6990180a6b3d36f7f1a35ba3b01c3893f9a5f3953877f40`；审核帧 SHA-256 `368c392c63a1812b83ee1813e2671cdeedde0d11cebb2c82f5a72b1c2d1c3aef`。
+
+## 游戏截图：12 月 29 日审阅的两款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- SKYBREAK：[来源](https://github.com/hellowinners861/skybreak/blob/06971bf51bd97c5937ac81fae6de2201d57922ba/docs/character-models.md)，[原图](https://raw.githubusercontent.com/hellowinners861/skybreak/06971bf51bd97c5937ac81fae6de2201d57922ba/docs/images/sculpted-gameplay.jpg), 审阅日期 2026-12-29。未确认项目整体许可。作者原创自制模型，后续生成表面纹理已披露；Babylon.js 依赖独立许可。仅记录作者原图署名，不推断外部模型或其他复用权。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/skybreak.webp)。原图 SHA-256 `d469e2b7abc911468ab76a2a23161d56317acb7400ec9de1b0845fd6287ec23e`；审核帧 SHA-256 `cdc3b089bd886e068a219b587dfa9e2cbd7982b7cea874dfd65b4cd4ca98bf15`。
+- Pangolin Rush Collection：[来源](https://turfhumane.itch.io/pangolin-rush-collection)，[原图](https://img.itch.zone/aW1hZ2UvNTQyOTk4OS8zMjcxODg1Mi5wbmc=/original/NZffaE.png), 审阅日期 2026-12-29。依据固定 LICENSE，作者源码 MIT；作者说明角色及美术原创，未确认独立的广泛美术复用许可；仅记录作者原图署名。 作者原图完整等比归一至 1280×720，不裁切；不暗示其他复用权。[WebP 预览](../../../website/public/media/learning/pangolin-rush-collection.webp)。原图 SHA-256 `839e97137b49b09862a164afee9c1e9457ff5d3381cae3e0ba8653a2b0af48d6`；审核帧 SHA-256 `af3c0b5a9f1b48235439e1256d35e45f46570bbe3bd84a9b45b6d2a44a41365f`。
+
 ## 游戏截图：12 月 29 日审阅的一款游戏作者截图
 
 作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
