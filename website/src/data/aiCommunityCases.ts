@@ -34628,4 +34628,230 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "cheesy-does-it",
+    "title": "Cheesy Does It",
+    "description": "A stylized 3D balance platform game in a fictional Paris rooftop setting. A white mouse balances on a tilted cheese wheel in the author’s active 1.97-second frame, with collectible and balance HUD and jump prompt.",
+    "engine": "Unreal Engine 5.9 / C++",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author README credits Claude for code, 3D models and tests under human direction; the screenshot and test introduction commit 08a1da3824e88c191e223429b6a6a7185948a92c credits Claude Opus 5.6. No model assignment to every feature inferred.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/yoyemanct/cheesy-does-it/blob/bfc6c05f937e245b3f02b5a2579c2c8e63689a62/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Cheesy Does It",
+      "url": "https://github.com/yoyemanct/cheesy-does-it",
+      "kind": "source",
+      "note": "Author gallery explicitly shows running Unreal Engine; selected historical packaged-build JPEG predates current main. Its introduction commit also contains ordinary menu and gameplay input tests before later game-state commands, but exact selected capture linkage is undocumented; no independent execution or audio."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/yoyemanct/cheesy-does-it",
+      "scope": "unverified-project",
+      "note": "Code MIT. Original assets from Cheesy Does It by yoyemanct, copyright 2026; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) applies to original art as specified by the pinned asset license [ASSETS-LICENSE.md](https://github.com/yoyemanct/cheesy-does-it/blob/b2993932efb93a14710671f44d94870578b1f9db/ASSETS-LICENSE.md). Third-party and unclear-provenance assets excluded; OFL fonts and Unreal Engine separately licensed. No blanket screenshot-license claim or endorsement."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/yoyemanct/cheesy-does-it/blob/bfc6c05f937e245b3f02b5a2579c2c8e63689a62/README.md",
+      "note": "Author README credits Claude for code, 3D models and tests under human direction; the screenshot and test introduction commit 08a1da3824e88c191e223429b6a6a7185948a92c credits Claude Opus 5.6. No model assignment to every feature inferred."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "cheesy-does-it",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "42a4f52d4746889bff8f7b1c42c91bfc41ce4a41372be61372c1f618d51642de",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "train-rush-godot",
+    "title": "Train Rush (Godot port)",
+    "description": "A 3D toy-train station management game ported from the same author’s Unity game. The screenshot shows a player by a lever, a departing train, green light, +4 ticket revenue and passengers at colorful boarding lanes.",
+    "engine": "Godot 4.7",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The pinned README explicitly credits an AI coding assistant for the port code, scenes, converter and documentation; no specific model or client identified.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/tiago-xavier-braga/TrainRushGodot/blob/d71a90e39e4f4e5d0e44923a03dcb74ab62f6352/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Train Rush (Godot port)",
+      "url": "https://github.com/tiago-xavier-braga/TrainRushGodot",
+      "kind": "source",
+      "note": "Author README describes a normal in-game lever pull and comparison by playing and reviewing screenshots. Introduction commit c4cb0d2b9b0fc2f337a11dc388071d2c13e72f7c adds gameplay screenshots. Exact selected input undocumented; author Pages not independently rendered; no runtime or audio."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/tiago-xavier-braga/TrainRushGodot",
+      "scope": "unverified-project",
+      "note": "GPL-3.0 code. Kenney models CC0, LeafTween MIT, Luckiest Guy Apache2.0 and Montserrat SIL OFL1.1. Remaining art is from same author’s Unity TrainRush project and is not GPL-covered; separate asset grant not identified. No wider reuse implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/tiago-xavier-braga/TrainRushGodot/blob/d71a90e39e4f4e5d0e44923a03dcb74ab62f6352/README.md",
+      "note": "The pinned README explicitly credits an AI coding assistant for the port code, scenes, converter and documentation; no specific model or client identified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "train-rush-godot",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "42a4f52d4746889bff8f7b1c42c91bfc41ce4a41372be61372c1f618d51642de",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "elan",
+    "title": "élan",
+    "description": "A fictional 3D salon-management game with several workstation interactions; selected genuine frame is its 2D manicure interaction, showing a virtual hand, brush, rose-pink shade, two of five nails completed at 39%, and palette HUD.",
+    "engine": "Vite / WebGL 2",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned README explicitly assigns planning, engine, gameplay, UI, art and playtest roles to Codex and implementation/testing to Claude Code. The model matrix describes workflow only, not proof of every feature.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/KimmNT/elan/blob/f0aeab5be08356a071bc1c83fafb7f56ceafc48a/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: élan",
+      "url": "https://github.com/KimmNT/elan",
+      "kind": "source",
+      "note": "Creator landing source labels selected manicure screenshot. Dated Dec 16 project log records isolated author desktop testing of shade changes and checkout and refreshes nine gameplay views, distinguishing offline render imagery. Exact capture inputs undocumented; no independent runtime."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/KimmNT/elan",
+      "scope": "unverified-project",
+      "note": "Project license unknown, no project LICENSE/RIGHTS identified. Creator screenshot and original visual work attributed, no independent transferable asset license claim."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/KimmNT/elan/blob/f0aeab5be08356a071bc1c83fafb7f56ceafc48a/README.md",
+      "note": "Pinned README explicitly assigns planning, engine, gameplay, UI, art and playtest roles to Codex and implementation/testing to Claude Code. The model matrix describes workflow only, not proof of every feature."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "elan",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "42a4f52d4746889bff8f7b1c42c91bfc41ce4a41372be61372c1f618d51642de",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "chhath-arghya",
+    "title": "Chhath: Arghya — The Last Light",
+    "description": "A fictional 3D festival-themed collecting game. At a warmly lit miniature riverside plaza, the avatar holds a basket beside a banana offering, with an active pick-up prompt and five-item checklist. This describes only the game scene.",
+    "engine": "Three.js 0.180 / Vite 7",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author README explicitly identifies the Freebuff coding agent for implementation, code review, testing and documentation. Human participant directed, reviewed and verified gameplay concept and build; no exact model claimed.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/shubhamray0/chhath-arghya-the-last-light/blob/4f333768af47ae0d201eecdfff689ec909f05572/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Chhath: Arghya — The Last Light",
+      "url": "https://github.com/shubhamray0/chhath-arghya-the-last-light",
+      "kind": "source",
+      "note": "README identifies 1440×900 running Chrome screenshots and normal keyboard movement in author tests. Selected exact capture inputs undocumented; mutable test hook exists but no link to selected state injection established. No independent game run."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/shubhamray0/chhath-arghya-the-last-light",
+      "scope": "unverified-project",
+      "note": "MIT project license. Author reports procedural geometry and visual textures with no downloaded art; Three.js MIT, Vite MIT, Cinzel and Jost OFL separate. Screenshot attributed to Shubham Ray without independent blanket asset-license inference."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/shubhamray0/chhath-arghya-the-last-light/blob/4f333768af47ae0d201eecdfff689ec909f05572/README.md",
+      "note": "Author README explicitly identifies the Freebuff coding agent for implementation, code review, testing and documentation. Human participant directed, reviewed and verified gameplay concept and build; no exact model claimed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "chhath-arghya",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "42a4f52d4746889bff8f7b1c42c91bfc41ce4a41372be61372c1f618d51642de",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "crystal-defense",
+    "title": "Crystal Defense",
+    "description": "A fictional 3D tile-board tower-defense game. The author screenshot shows a paused active mid-wave view with glowing crystal, stylized towers, creatures along a path, and level 2 wave 1/10 HUD. No gameplay score reproduction or real-world guidance claimed.",
+    "engine": "Vite / TypeScript / Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Pinned commit 21da0a686506a1bacd29ad7658d7c3091806c0c4 credits Claude Sonnet 4.6 for live selected-tower statistics and screenshot update commit bd0736435ec13d3adce1da3bb366dd60ad2aee75 credits Claude Haiku 4.5. Coding client not identified.",
+    "steps": [
+      "Review the pinned creator documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Skitty4fingers/Crystal-Defense/blob/1b1474e9cc1b7038f9842cc0e256e08b8d96832a/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Crystal Defense",
+      "url": "https://github.com/Skitty4fingers/Crystal-Defense",
+      "kind": "source",
+      "note": "Creator README links selected screenshot; update and merge only touch PNG. Exact inputs undocumented. Debug access exists but no direct state injection or fixture association was found. Not independently run, no score parity claim or leaderboard access."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://github.com/Skitty4fingers/Crystal-Defense",
+      "scope": "unverified-project",
+      "note": "Project license unknown; no license or rights file identified. README describes original procedural geometry and textures; no transferable asset license inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Skitty4fingers/Crystal-Defense/blob/1b1474e9cc1b7038f9842cc0e256e08b8d96832a/README.md",
+      "note": "Pinned commit 21da0a686506a1bacd29ad7658d7c3091806c0c4 credits Claude Sonnet 4.6 for live selected-tower statistics and screenshot update commit bd0736435ec13d3adce1da3bb366dd60ad2aee75 credits Claude Haiku 4.5. Coding client not identified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "crystal-defense",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "42a4f52d4746889bff8f7b1c42c91bfc41ce4a41372be61372c1f618d51642de",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

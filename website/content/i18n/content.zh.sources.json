@@ -19322,5 +19322,30 @@
     "description": "10a1f7db881fc75dd76d1e208881a99b205e88d58b78f76019438c8c1ef7d259",
     "classification": "02caa444b051ffc7ac8ba2afc877cb6ff120a985ee5746c7249f21f5cbe8d409",
     "topics": "d43404046ab35617fbf3ae472b42ba36b5b8152d46700326a3dc4c20dc7a017a"
+  },
+  "example:cheesy-does-it": {
+    "description": "fd77ddea1edb5c79dce3cc43c09b89b237f4ec80d6a9e156b0e2dd179ecf67e7",
+    "aiUse": "64ca76ea4eb9734e10a4fd6c8ede6e66bba60e50e4dff3789d6e9147e7b4f6a2",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:train-rush-godot": {
+    "description": "b837270fba3c71ae403ee3f823cd96ae152e6d80cc60cbbfd801aea3bc745554",
+    "aiUse": "c31d9521b54895517c8dca553e64feed43e7551b4ecedee11517a5dba47f2da8",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:elan": {
+    "description": "b244de06d585764cfec9a9d19ec4399d3b806eda1faadc71d960be30f02e2778",
+    "aiUse": "9bf55cbd9790af800b74b9f757bbbaf2bda0e0e0255cf6f652efeb2d1da3740c",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:chhath-arghya": {
+    "description": "a8cf48a8f12b96f4768926443d7ae88c4fe1bf97d05b6291e510f283d13cbeeb",
+    "aiUse": "380b9feec9756947914269c2bc9798b434a742eccab2f85ac513f86d081d8140",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
+  },
+  "example:crystal-defense": {
+    "description": "78e5d31499fbfbdbda45b3d35844511682b489e99054ccdb844b2f119a5b7ee0",
+    "aiUse": "358e830fea0fd209c5a8ecfe1b1a0934c54f0ea4e076674e4e8177c046ae8890",
+    "steps": "dece92c8f018a3c5386d67b5710f3be4865e76170f17aa15b7d5261d357a6090"
   }
 }
