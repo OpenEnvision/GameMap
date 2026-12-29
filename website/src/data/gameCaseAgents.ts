@@ -1420,4 +1420,40 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "one-more-take-jeddli": ["claude-code"],
   "we-keep-that": ["codex"],
   "before-tomorrow": ["claude-model","codex","other"],
+
+  "back-room-appraisals": ["claude-model"],
+  "stilttow": ["claude-model","gemini-model"],
+  "the-pinewood-express": ["codex","gemini-model"],
+  "fractal-play-paula": ["claude-model"],
+  "frimaire": ["claude-model"],
+
+  "corrupted-crown": ["codex","claude-model","other"],
+  "black-canopy": ["codex"],
+  "khamsa": ["codex","other"],
+  "chain-of-command": ["codex","claude-model"],
+  "the-last-take": ["codex"],
+
+  "frogline-mivamagic": ["codex"],
+  "chess-dell-arte": ["codex"],
+  "one-step-away-o3zx": ["claude-model"],
+  "lucky-money-cliffleecl": ["claude-model"],
+  "tight-fit-delivery": ["codex"],
+
+  "cybercut": ["codex","claude-code"],
+  "lucky-plate-sushi": ["claude-code","codex"],
+  "final-take": ["codex","claude-code"],
+  "ship-or-cut": ["claude-code","claude-model","codex","other"],
+  "heroes-journey": ["codex","claude-code"],
+
+  "alea-tessera": ["claude-model"],
+  "read-it-real": ["claude-model"],
+  "shifting-sands-pavelfuzzyworld": ["claude-model"],
+  "puzzle-garden-ami-tomato": ["codex"],
+  "tiny-empire-zavisto": ["codex"],
+
+  "outer-pics": ["codex","claude-model"],
+  "peace-sokoban": ["other"],
+  "dripform": ["codex","claude-code"],
+  "shotengai-revival": ["claude-code"],
+  "psssp-psssp": ["claude-code"],
 };
