@@ -13565,5 +13565,804 @@
       "Supplemental creator-published gameplay screenshot visually reviewed by two reviewers on 2026-12-29: https://github.com/doncebay/tennis-training/blob/40f037bad338b1adb5a34afb47a3706d7290fb0a/README.md; original image: https://raw.githubusercontent.com/doncebay/tennis-training/40f037bad338b1adb5a34afb47a3706d7290fb0a/docs/screenshots/gameplay-clay.jpg. Original frame SHA-256 17f96a0e6654170ac9e962f2b8e4f1bc6e8a7c882ef299b892141f091c4f9860. Actual first-person 3D virtual clay tennis court: racket in foreground, airborne yellow ball, CPU player across net, spectator stands, YOU/CPU zeros and Normal Clay HUD. Generic Phone connected label, no device identifier or QR. No claim actual phone connection independently tested. First image publication 64f9d2511fe836877d2835ff13854ac16127c8d9 introduced game with Claude Opus 5.5 coauthor. Pinned complete tree has no separate screenshot script; main.js console debug exposes mutable match/world/link and tick, but no definite capture relation. Exact author inputs and actual connection unknown. No device permission, pairing, network, database, native or game execution. No independent game execution, independently verified playable link or broader screenshot reuse permission inferred.",
       "AI development evidence: https://github.com/doncebay/tennis-training/commit/64f9d2511fe836877d2835ff13854ac16127c8d9 credits Claude Opus 5.5 on initial game implementation; extent unquantified. This remains a source-reviewed Three.js topic record."
     ]
+  },
+  {
+    "id": "obsidian-baize-club",
+    "name": "Obsidian / Baize Club",
+    "repository_url": "https://github.com/AtharvaLakhe/baize-club",
+    "genres": [
+      "snooker",
+      "8-ball pool",
+      "table sports"
+    ],
+    "dimension": "3d-board",
+    "stack": {
+      "renderer": "three.js",
+      "integration": "direct",
+      "three_version": "^0.186.1 (declared npm runtime)",
+      "render_evidence": {
+        "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/src/render/renderer3d.ts#L89-L111",
+        "claim": "Normal app/GameView constructs the authored Renderer3D, which directly imports Three and creates WebGLRenderer and volumetric table/ball/cue visuals. Active shot-animation/UI frames call that renderer; DOM menus and PeerJS do not replace Three."
+      },
+      "manifests": [
+        {
+          "path": "package.json",
+          "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/package.json",
+          "dependencies": {
+            "peerjs": "^1.5.5",
+            "qrcode": "^1.5.4",
+            "three": "^0.186.1"
+          },
+          "dev_dependencies": {
+            "@types/qrcode": "^1.5.6",
+            "@types/three": "^0.186.0",
+            "typescript": "^7.0.2",
+            "vite": "^8.3.4",
+            "vitest": "^5.0.5"
+          }
+        }
+      ],
+      "auxiliary_dependencies": [
+        "Plain TypeScript/Vite with Three ^0.186.1, PeerJS ^1.5.5 and QRCode ^1.5.4 runtime. Full declared TypeScript/Vite/Vitest/types development maps are preserved.",
+        "Authored spin/table physics, snooker/eight-ball rules, shot replay, AI, procedural Three geometry, DOM HUD and synthesized WebAudio are helpers; no R3F/other engine was identified.",
+        "Online play uses a public PeerJS signaling broker and WebRTC data channels with browser host authority; local practice/computer/pass-and-play routes are distinct. QR/share/chat/reaction capabilities are described but no room, message, peer or sharing action was invoked."
+      ],
+      "framework_audit": "The actual entry, directly constructed Three renderer, scoped active input/state/render and objective/result path, and declared helper roles were inspected. No R3F, A-Frame, Babylon.js, Unity or replacement renderer was identified in that scope. UI/physics/input/build/service helpers are disclosed; this is source review, not exhaustive transitive/runtime certification."
+    },
+    "gameplay_evidence": {
+      "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/src/core/rules.ts#L574-L584",
+      "claim": "The ordinary snooker scorer finishes a frame with a winner and advances best-of match totals/winner; separate actual 8-ball finish sets the same state. HostRoom simulates authorized shots then calls resolveShot and broadcasts the result, and GameView opens frame/match results with next/rematch. These are implemented rule/result paths, without certifying every official rule or AI/physics claim."
+    },
+    "license": {
+      "spdx": "MIT",
+      "label": "MIT (project code; dependency/media terms qualified)",
+      "source_url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/LICENSE",
+      "additional_notices": [
+        "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/README.md",
+        "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/src/audio/sound.ts"
+      ],
+      "notes": "Root LICENSE grants MIT project source. README and inspected renderer/audio describe authored table/ball/cue visuals and synthesized sound without sound files; these are source/provenance statements rather than independent all-media/dependency/brand clearance. PeerJS/QR/Three and any interface/font/static art retain their own rights; no third-party payload is copied into GameMap."
+    },
+    "demo": {
+      "url": "https://baize-club.vercel.app",
+      "status": "reader-error",
+      "checked_at": "2026-10-26",
+      "source_url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/README.md",
+      "notes": "The exact author README public game URL returned a text-reader error. Obsidian is the current display name for the one baize-club repository, not two games. No practice/match, PeerJS room, chat/share card or deployed-build behavior was exercised."
+    },
+    "maturity": {
+      "status": "game",
+      "basis_url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/README.md",
+      "notes": "An implemented table-sports game with real snooker/eight-ball frame/match result paths, rematch, local/computer/peer modes and current Obsidian branding. Claimed rule completeness, deterministic cross-browser physics, AI quality and all singles/doubles/best-of variants remain untested."
+    },
+    "verification": {
+      "date": "2026-10-26",
+      "source_commit": "a5dfe876589348b74de068b880ef28f9d9d6dcc1",
+      "source_reviewed": true,
+      "playtested": false,
+      "upstream_tests_run": false,
+      "evidence_path": "evidence/batch-051.md#obsidian-baize-club",
+      "reviewed_files": [
+        {
+          "path": "index.html",
+          "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/index.html"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/LICENSE"
+        },
+        {
+          "path": "package.json",
+          "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/package.json"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/README.md"
+        },
+        {
+          "path": "src/audio/sound.ts",
+          "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/src/audio/sound.ts"
+        },
+        {
+          "path": "src/core/physics.ts",
+          "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/src/core/physics.ts"
+        },
+        {
+          "path": "src/core/pool8.ts",
+          "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/src/core/pool8.ts"
+        },
+        {
+          "path": "src/core/rules.ts",
+          "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/src/core/rules.ts"
+        },
+        {
+          "path": "src/main.ts",
+          "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/src/main.ts"
+        },
+        {
+          "path": "src/net/host.ts",
+          "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/src/net/host.ts"
+        },
+        {
+          "path": "src/net/peer.ts",
+          "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/src/net/peer.ts"
+        },
+        {
+          "path": "src/net/session.ts",
+          "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/src/net/session.ts"
+        },
+        {
+          "path": "src/render/renderer3d.ts",
+          "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/src/render/renderer3d.ts"
+        },
+        {
+          "path": "src/ui/game.ts",
+          "url": "https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/src/ui/game.ts"
+        },
+        {
+          "path": "docs/media/snooker.png",
+          "url": "https://raw.githubusercontent.com/AtharvaLakhe/baize-club/a5dfe876589348b74de068b880ef28f9d9d6dcc1/docs/media/snooker.png"
+        }
+      ],
+      "already_mentioned_in_legacy_readme": false
+    },
+    "limitations": [
+      "Table physics use two-dimensional coordinates, while balls/table/cue are volumetric Three geometry. 3d-board describes rendering, not free world travel or certified real-world ball behavior.",
+      "The public signaling broker is a network service even though no dedicated authoritative game server is needed; no server-free/no-network guarantee is made.",
+      "No room/account/peer/chat/reaction, score/match, result-share, audio or preference write was activated.",
+      "No exhaustive snooker/free-ball/foul/respotted-black/eight-ball rule compliance, AI difficulty, physical realism or cross-browser determinism is certified.",
+      "No upstream install, build, automated suite or playtest occurred. Source inspection does not certify current compatibility, complete rules/reachability, deployed-build equivalence or all-media/dependency rights.",
+      "Supplemental creator-published gameplay screenshot visually reviewed by two reviewers on 2026-12-29: https://github.com/AtharvaLakhe/baize-club/blob/a5dfe876589348b74de068b880ef28f9d9d6dcc1/README.md; original image https://raw.githubusercontent.com/AtharvaLakhe/baize-club/a5dfe876589348b74de068b880ef28f9d9d6dcc1/docs/media/snooker.png. Original frame SHA-256 b3ab3644eb93737bb3f88be2368b8676489c4fc295819882b3baa054a374bf5c. Actual 3D virtual snooker table after break, dispersed colored and red balls, cue and aim indicator, virtual Power and Spin controls, score and foul feedback. Author public first-name nickname appears; no private device/account identifier. No physical billiards instruction. Pin-limited image history 8abe6e181448dc6e5e0156d136985dad0b6e76be Update docs and screenshots for Obsidian, pool and computer opponent. Pinned tests cover rules/physics/AI; inspected src/main.ts and src/ui/game.ts show no screenshot/direct-state capture route. Exact author input unknown; no independent game execution or online room activity. No independently verified playable link or broader screenshot reuse permission inferred.",
+      "AI-assisted development not established; game AI opponent is not evidence of AI project authorship. This is a source-reviewed Three.js topic record."
+    ]
+  },
+  {
+    "id": "luya-club",
+    "name": "LUYA CLUB — Lure Fishing",
+    "repository_url": "https://github.com/NightElfAelora1234/luya-club",
+    "genres": [
+      "fishing",
+      "skill arcade",
+      "catch and release"
+    ],
+    "dimension": "3d-world",
+    "stack": {
+      "renderer": "three.js",
+      "integration": "direct",
+      "three_version": "r186 (retained vendor REVISION; exact patch not established)",
+      "render_evidence": {
+        "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/core/engine.js#L146-L170",
+        "claim": "The actual index import map selects vendored Three. The repository's authored engine helper directly constructs THREE.WebGLRenderer and scene/camera; main creates the fishing system and its animation frame updates fishing mode then calls engine.render on that active 3D world. A secondary fish-bag preview renderer is not the sole rendering evidence."
+      },
+      "manifests": [
+        {
+          "path": "package.json",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/package.json",
+          "dependencies": {},
+          "dev_dependencies": {}
+        }
+      ],
+      "auxiliary_dependencies": [
+        "The npm manifest declares no dependencies/devDependencies: browser ES modules use local vendored Three r186 and its postprocessing addons. Authored fishing/QTE/line/net/camera/rod/scene and DOM systems provide the gameplay; no additional rendering or physics engine is declared.",
+        "THIRD_PARTY_NOTICES explicitly identifies Three MIT, system font stacks and generated project geometry/textures/graphics. The retained Three core header confirms r186/MIT but was not exhaustively re-audited.",
+        "Fishing effects are synthesized through Web Audio, while background music is a pre-generated local OGG/MP3 loaded with HTML Audio. Notices attribute that music to an offline NumPy/ffmpeg generator; these generator tools are not browser runtime dependencies and were not run. The local Node serve script is optional hosting tooling."
+      ],
+      "framework_audit": "The actual browser bootstrap, project-authored direct Three renderer, integrated playable objective and scoped manifest/import map were inspected. No R3F, A-Frame, Babylon.js, Unity, enable3d or replacement rendering framework was identified in this runtime. Authored helpers, build/media tooling and assets are disclosed; complete transitive/originality and runtime audits were not performed."
+    },
+    "gameplay_evidence": {
+      "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/game/fishing.js#L1720-L1796",
+      "claim": "Casting, hook/QTE fighting and netting reach landFish, which increments catches and enters LANDED. The actual catch UI invokes finishCatch: keep adds a weighed fish to the bag, while protected-species flags force release. Escape/line-failure paths clear the fight and return to the rigged state for another cast. This is an implemented repeatable catch/result loop, distinct from the cinematic descent and concept-brand pages."
+    },
+    "license": {
+      "spdx": "MIT",
+      "label": "MIT (project code; asset scope documented)",
+      "source_url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/LICENSE",
+      "additional_notices": [
+        "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/README.md",
+        "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/THIRD_PARTY_NOTICES.md",
+        "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/vendor/three/LICENSE",
+        "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/vendor/three/build/three.core.js"
+      ],
+      "notes": "Root code LICENSE is a complete MIT grant. README explicitly places project procedural assets, screenshots and synthesized music under MIT, while Third-party notices retain the separate Three MIT license and describe fictional concept branding/system fonts. These are the author's grants/origin statements, consistent with sampled scene/rod/audio source; complete design/melody originality and every binary's derivation were not independently cleared. No asset or music file was downloaded or copied into GameMap."
+    },
+    "demo": {
+      "url": "https://nightelfaelora1234.github.io/luya-club/",
+      "status": "reader-error",
+      "checked_at": "2026-10-26",
+      "source_url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/README.md",
+      "notes": "README explicitly identifies this author demo. A text-reader attempt returned an accessibility error; no browser game, renderer, input, sound or deployed/source correspondence was tested. This does not establish that the deployment is offline."
+    },
+    "maturity": {
+      "status": "prototype",
+      "basis_url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/README.md",
+      "notes": "An implemented first-person lure-fishing prototype with cast/hook/QTE/net, landed catch card, keep/release/bag and escape/retry states, alongside a scripted 3D dive. Static review finds duplicate fishing.update(dt) invocations in the main frame; gameplay timing, balance, all species/gear outcomes and author performance claims were not executed or certified."
+    },
+    "verification": {
+      "date": "2026-10-26",
+      "source_commit": "a27043dd99a3459e1c1418532559a7ff32e14108",
+      "source_reviewed": true,
+      "playtested": false,
+      "upstream_tests_run": false,
+      "evidence_path": "evidence/batch-038.md#luya-club",
+      "reviewed_files": [
+        {
+          "path": "index.html",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/index.html"
+        },
+        {
+          "path": "js/audio/fishing-audio.js",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/audio/fishing-audio.js"
+        },
+        {
+          "path": "js/audio/music.js",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/audio/music.js"
+        },
+        {
+          "path": "js/core/engine.js",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/core/engine.js"
+        },
+        {
+          "path": "js/core/quality.js",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/core/quality.js"
+        },
+        {
+          "path": "js/core/state.js",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/core/state.js"
+        },
+        {
+          "path": "js/core/util.js",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/core/util.js"
+        },
+        {
+          "path": "js/data/fish-guide.js",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/data/fish-guide.js"
+        },
+        {
+          "path": "js/game/bag.js",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/game/bag.js"
+        },
+        {
+          "path": "js/game/fishing.js",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/game/fishing.js"
+        },
+        {
+          "path": "js/game/net.js",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/game/net.js"
+        },
+        {
+          "path": "js/game/qte.js",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/game/qte.js"
+        },
+        {
+          "path": "js/game/rod.js",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/game/rod.js"
+        },
+        {
+          "path": "js/game/scene.js",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/game/scene.js"
+        },
+        {
+          "path": "js/main.js",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/main.js"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/LICENSE"
+        },
+        {
+          "path": "package.json",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/package.json"
+        },
+        {
+          "path": "README.en.md",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/README.en.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/README.md"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/THIRD_PARTY_NOTICES.md"
+        },
+        {
+          "path": "vendor/three/build/three.core.js",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/vendor/three/build/three.core.js"
+        },
+        {
+          "path": "vendor/three/LICENSE",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/vendor/three/LICENSE"
+        },
+        {
+          "path": "js/ui/fishing.js",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/js/ui/fishing.js"
+        },
+        {
+          "path": "docs/screenshots/net.jpg",
+          "url": "https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/docs/screenshots/net.jpg"
+        }
+      ],
+      "already_mentioned_in_legacy_readme": false
+    },
+    "limitations": [
+      "The world is volumetric, but the descent is scripted and fishing uses a fixed pontoon viewpoint with spatial line/fish animation. Concept-brand pages and the bag turntable are not separate games.",
+      "At the pinned main.js frame, fishing.update(dt) appears at both lines 503 and 513 (shop updates are also repeated). This is a static timing concern that may advance game systems twice per displayed frame; no browser failure or exact timing effect was reproduced.",
+      "Species/protection data and forced-release rules are authored game content; real-world classification, simulation accuracy and complete legal-fishing rules were not independently verified. No actual fish data service, bag action, audio, save or screenshot export was activated.",
+      "No upstream installation, build, automated suite or playtest occurred. Source implementation and author device/performance/content descriptions do not establish successful current-browser play, complete correctness or independently cleared asset provenance.",
+      "Supplemental creator-published gameplay screenshot visually reviewed by two reviewers on 2026-12-29: https://github.com/NightElfAelora1234/luya-club/blob/a27043dd99a3459e1c1418532559a7ff32e14108/README.md; original image https://raw.githubusercontent.com/NightElfAelora1234/luya-club/a27043dd99a3459e1c1418532559a7ff32e14108/docs/screenshots/net.jpg. Original frame SHA-256 abb55f062430a52b358bb701c40daf5b50f1d34f340c580c61ee8b3f2663ee55. Actual active first-person 3D water scene with a virtual fishing net containing a fish, dotted interaction ring, rod and game status/inventory HUD. No physical fishing advice. First image commit a7d2c506f6c5f2023447a36ff44f62d3eaeb87bd Part 1: entry, UI and docs. Source exposes __APP.jumpTo and state; developer hero.mjs/closeup.mjs explicitly set camera/spawn fish and have capture output names fish-hero-v5/diag-close, not selected net.jpg. No definite association to selected image; exact input unknown, no independent run or human play claim. MIT screenshot grant explicitly covers docs/screenshots/ under README line125 and THIRD_PARTY_NOTICES.md Screenshots section, project-generated visuals, fictional branding, system fonts; Three.js separate MIT. Copyright (c) 2026 LUYA CLUB contributors. Retain copyright/permission notice, source and adaptation credit. No audio/music accessed. No independently verified playable link.",
+      "Unknown substantive AI implementation from exact reviewed author evidence. This is a source-reviewed Three.js topic record, not an AI community admission."
+    ]
+  },
+  {
+    "id": "fishaviour",
+    "name": "Fishaviour",
+    "repository_url": "https://github.com/Blue-Phoenix82/fishaviour",
+    "genres": [
+      "arcade rescue",
+      "herding",
+      "timed score challenge"
+    ],
+    "dimension": "3d-world",
+    "stack": {
+      "renderer": "three.js",
+      "integration": "direct",
+      "three_version": "r160 (vendored REVISION/MIT header)",
+      "render_evidence": {
+        "url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/src/main.js#L1-L24",
+        "claim": "Normal main directly constructs Three WebGLRenderer/camera and Game with the authored volumetric lake, fish and anglers. The actual requestAnimationFrame loop updates play and calls renderer.render(scene,camera); no build framework is involved."
+      },
+      "manifests": [],
+      "auxiliary_dependencies": [
+        "Vanilla HTML/JavaScript ES modules and locally vendored Three r160, without an npm manifest/build system in the reviewed tree.",
+        "Authored fish/bait/angler/player rules, volumetric geometry, water shader, DOM UI, WebAudio synthesis and localStorage best are helpers, not a replacement renderer.",
+        "Keyboard movement/sprint and a stated 60-second round are implemented. README's no-network/runtime claims are author/source descriptions rather than browser traffic or device certification."
+      ],
+      "framework_audit": "The actual entry, directly constructed Three renderer, scoped active input/state/render and objective/result path, and declared helper roles were inspected. No R3F, A-Frame, Babylon.js, Unity or replacement renderer was identified in that scope. UI/physics/input/build/service helpers are disclosed; this is source review, not exhaustive transitive/runtime certification."
+    },
+    "gameplay_evidence": {
+      "url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/src/game.js#L130-L156",
+      "claim": "The real round timer reaches endRound, which records caught fish and rescue pushes, chooses verdict and shows results/replay. Fewer caught fish is better; tied caught counts use more pushes as the local-best tiebreaker. Normal fish/bait/angler updates and ramming rescues run before that result, rather than only a menu school animation."
+    },
+    "license": {
+      "spdx": "MIT",
+      "label": "MIT (project and preserved Three notice; media statements attributed)",
+      "source_url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/LICENSE",
+      "additional_notices": [
+        "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/README.md",
+        "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/THIRD_PARTY_NOTICES.md",
+        "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/vendor/three.module.js"
+      ],
+      "notes": "Root MIT source and THIRD_PARTY_NOTICES preserve the Three MIT grant/header. README describes other models/terrain/water/UI/sound as procedural, supported by the inspected source. Documentation screenshots are separate, and every underlying media/dependency/design provenance is not independently certified. No source, screenshot, audio or asset payload is copied into GameMap."
+    },
+    "demo": {
+      "url": "https://blue-phoenix82.github.io/fishaviour/",
+      "status": "reader-error",
+      "checked_at": "2026-10-26",
+      "source_url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/README.md",
+      "notes": "The exact author README Pages URL returned a text-reader error. No round, audio, local record or browser/deployed-build check occurred; the result does not prove the site is offline."
+    },
+    "maturity": {
+      "status": "prototype",
+      "basis_url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/README.md",
+      "notes": "A compact timed rescue/herding prototype with ordinary score, local best, pause/end/replay, fish bite/spook/respawn and angler loops. The advertised three anglers/thirty friends/sixty seconds and keyboard controls are source observations, without a successful playthrough or balance/performance claim."
+    },
+    "verification": {
+      "date": "2026-10-26",
+      "source_commit": "630cf04ecc61b8d8f9ef6d662bb4ae5752a39182",
+      "source_reviewed": true,
+      "playtested": false,
+      "upstream_tests_run": false,
+      "evidence_path": "evidence/batch-051.md#fishaviour",
+      "reviewed_files": [
+        {
+          "path": "index.html",
+          "url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/index.html"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/README.md"
+        },
+        {
+          "path": "src/audio.js",
+          "url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/src/audio.js"
+        },
+        {
+          "path": "src/fish.js",
+          "url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/src/fish.js"
+        },
+        {
+          "path": "src/game.js",
+          "url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/src/game.js"
+        },
+        {
+          "path": "src/humans.js",
+          "url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/src/humans.js"
+        },
+        {
+          "path": "src/main.js",
+          "url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/src/main.js"
+        },
+        {
+          "path": "src/player.js",
+          "url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/src/player.js"
+        },
+        {
+          "path": "src/world.js",
+          "url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/src/world.js"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/THIRD_PARTY_NOTICES.md"
+        },
+        {
+          "path": "vendor/three.module.js",
+          "url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/vendor/three.module.js"
+        },
+        {
+          "path": "assets/gameplay.png",
+          "url": "https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/assets/gameplay.png"
+        }
+      ],
+      "already_mentioned_in_legacy_readme": false
+    },
+    "limitations": [
+      "Swimming and school navigation are predominantly planar in a volumetric lake; 3d-world describes scene geometry rather than unrestricted underwater travel.",
+      "Lower caught count is the goal; +1 caught is a penalty rather than a positive rescue score.",
+      "LocalStorage best, keyboard/sprint, every bait timing/rescue collision and all win-verdict reachability remain untested.",
+      "No no-network/no-account/privacy guarantee is independently certified from README claims alone.",
+      "No upstream install, build, automated suite or playtest occurred. Source inspection does not certify current compatibility, complete rules/reachability, deployed-build equivalence or all-media/dependency rights.",
+      "Supplemental creator-published gameplay screenshot visually reviewed by two reviewers on 2026-12-29: https://github.com/Blue-Phoenix82/fishaviour/blob/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/README.md; original image https://raw.githubusercontent.com/Blue-Phoenix82/fishaviour/630cf04ecc61b8d8f9ef6d662bb4ae5752a39182/assets/gameplay.png. Original frame SHA-256 b8d33dbac127637073da4930247fcfcc21ed5fc7fc4020e4a51f546f694e9b83. Actual active stylized low-poly 3D pond containing fish, two shore characters, virtual player ring, timer 59 and caught counter 0, distinct fictional fish-rescue viewpoint. No physical fishing advice. First image commit 06b5126c87cd3fd91c57a38b376713fc88d80fea docs: add README, MIT license, third-party notices, screenshots for public release. Exact tree has 21 files, no identified named capture/test script. Exact input unknown, no categorical ordinary human play claim or independent run. Root MIT copyright (c) 2026 Blue-Phoenix82; README says all other game visuals procedural, no external art/audio assets; THIRD_PARTY_NOTICES specifically licenses own code, Three.js separate MIT. No explicit screenshot reuse permission established; URL-only evidence. No audio/music accessed. No independently verified playable link.",
+      "Unknown substantive AI implementation from exact reviewed author evidence. This is a source-reviewed Three.js topic record, not an AI community admission."
+    ]
+  },
+  {
+    "id": "klarbase",
+    "name": "Klarbase",
+    "repository_url": "https://github.com/TanmoyP/klarbase",
+    "genres": [
+      "spatial path puzzle",
+      "crate pushing",
+      "level clearing"
+    ],
+    "dimension": "3d-board",
+    "stack": {
+      "renderer": "three.js",
+      "integration": "direct",
+      "three_version": "^0.170.0 (client npm declaration)",
+      "render_evidence": {
+        "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/client/src/game/world.js#L30-L44",
+        "claim": "The actual client constructs the authored World, which directly creates THREE.WebGLRenderer, scene and perspective camera for volumetric isles, props and Pip. World owns setAnimationLoop/frame and renderer.render; Session sequences the same world's rule moves and animations. DOM menus and the builder do not replace the Three rendering core."
+      },
+      "manifests": [
+        {
+          "path": "package.json",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/package.json",
+          "dependencies": {},
+          "dev_dependencies": {}
+        },
+        {
+          "path": "client/package.json",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/client/package.json",
+          "dependencies": {
+            "@klar/core": "*",
+            "better-auth": "1.4.22",
+            "three": "^0.170.0"
+          },
+          "dev_dependencies": {
+            "vite": "^6.0.0"
+          }
+        },
+        {
+          "path": "core/package.json",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/core/package.json",
+          "dependencies": {},
+          "dev_dependencies": {}
+        },
+        {
+          "path": "server/package.json",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/server/package.json",
+          "dependencies": {
+            "@klar/core": "*",
+            "@prisma/client": "^6.2.0",
+            "better-auth": "1.4.22",
+            "express": "^4.21.2",
+            "express-rate-limit": "^7.4.1"
+          },
+          "dev_dependencies": {
+            "prisma": "^6.2.0"
+          }
+        }
+      ],
+      "auxiliary_dependencies": [
+        "The client declares three ^0.170.0, the local @klar/core workspace and better-auth 1.4.22, with Vite ^6.0.0 for development. Root, client, core and optional server package dependency maps are recorded exactly.",
+        "Authored core rules, solver and grid/storey topology support movement, pushes, bridges, ice and goal checks. Sampled World/props/Pip construct Three geometry/Canvas effects; game/audio.js synthesizes feedback with Web Audio. No external physics/scene engine was identified.",
+        "The optional online server declares Express ^4.21.2, @prisma/client/Prisma ^6.2.0, better-auth 1.4.22 and express-rate-limit ^7.4.1, with Postgres described in README. Official/bundled puzzles and builder have local paths; sign-in and online sharing are separate services. A startup session lookup is caught and routing proceeds independently.",
+        "Main actually sends fire-and-forget /api/plays POST events for starts, clears, hints and restarts with credentials omitted; the server stores aggregate counters/histograms. This is not described as a network-free application or a complete privacy audit. No event, account, save or sharing action was triggered.",
+        "The HTML separately requests Fredoka and Nunito from Google Fonts. Their remote responses/terms were not independently inspected; README's procedural/no-asset-file description is qualified by this external font dependency."
+      ],
+      "framework_audit": "The actual entry, authored direct Three renderer, connected objective/result flow and available package/CDN declarations were inspected. No R3F, A-Frame, Babylon.js, Unity or replacement scene/render engine was identified in that scope. Authored game-rule, server, audio, DOM and build roles are explicit; this is not an exhaustive transitive or runtime certification."
+    },
+    "gameplay_evidence": {
+      "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/client/src/game/session.js#L35-L65",
+      "claim": "The active Session pump calls the shared core step, records moves, animates the returned state and invokes finish when r.won. finish marks the session won, celebrates and calls the main onWin hook, which saves best progress and opens an Isle cleared result with stars/moves and subsequent-play controls. Core rules determine victory on settled goal arrival, with crates, gates, ice and other spatial transitions."
+    },
+    "license": {
+      "spdx": "MIT",
+      "label": "MIT (project code; dependency/media terms separate)",
+      "source_url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/LICENSE",
+      "additional_notices": [
+        "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/README.md",
+        "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/client/index.html"
+      ],
+      "notes": "Root LICENSE gives a full MIT project grant and README explicitly applies MIT to code and contributed isles. Sampled meshes/textures/audio are generated by project code; this does not independently prove every level/design's originality or clear external font/dependency rights. Google Fonts, Three, auth/build/server libraries and author contributions retain their own applicable terms."
+    },
+    "demo": {
+      "url": "https://klarbase.dev",
+      "status": "reader-error",
+      "checked_at": "2026-10-26",
+      "source_url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/README.md",
+      "notes": "The pinned README supplies this exact author URL. A text-reader attempt on 2026-10-26 returned an accessibility error. No renderer, input, simulation, successful game session or source/deployment match was tested; reader failure does not establish an offline site."
+    },
+    "maturity": {
+      "status": "prototype",
+      "basis_url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/README.md",
+      "notes": "An implemented campaign/daily/community puzzle prototype with undo, restart, hints, source-connected goal completion, result stars and progress. README's exact level-count, solver-verified and solver/game consistency claims were not independently executed or certified; the inspected registry/rules are the fixed source basis."
+    },
+    "verification": {
+      "date": "2026-10-26",
+      "source_commit": "53532e5f03100ebf3cfa20f79fd10a88be933947",
+      "source_reviewed": true,
+      "playtested": false,
+      "upstream_tests_run": false,
+      "evidence_path": "evidence/batch-041.md#klarbase",
+      "reviewed_files": [
+        {
+          "path": "client/index.html",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/client/index.html"
+        },
+        {
+          "path": "client/package.json",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/client/package.json"
+        },
+        {
+          "path": "client/src/auth.js",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/client/src/auth.js"
+        },
+        {
+          "path": "client/src/game/audio.js",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/client/src/game/audio.js"
+        },
+        {
+          "path": "client/src/game/pip.js",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/client/src/game/pip.js"
+        },
+        {
+          "path": "client/src/game/props.js",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/client/src/game/props.js"
+        },
+        {
+          "path": "client/src/game/session.js",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/client/src/game/session.js"
+        },
+        {
+          "path": "client/src/game/world.js",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/client/src/game/world.js"
+        },
+        {
+          "path": "client/src/main.js",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/client/src/main.js"
+        },
+        {
+          "path": "client/src/net.js",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/client/src/net.js"
+        },
+        {
+          "path": "core/package.json",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/core/package.json"
+        },
+        {
+          "path": "core/src/index.js",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/core/src/index.js"
+        },
+        {
+          "path": "core/src/isle/index.js",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/core/src/isle/index.js"
+        },
+        {
+          "path": "core/src/isle/isles.js",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/core/src/isle/isles.js"
+        },
+        {
+          "path": "core/src/isle/official.js",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/core/src/isle/official.js"
+        },
+        {
+          "path": "core/src/isle/rules.js",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/core/src/isle/rules.js"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/LICENSE"
+        },
+        {
+          "path": "package.json",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/package.json"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/README.md"
+        },
+        {
+          "path": "server/package.json",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/server/package.json"
+        },
+        {
+          "path": "server/src/routes/plays.js",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/server/src/routes/plays.js"
+        },
+        {
+          "path": "docs/screenshots/jungle.png",
+          "url": "https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/docs/screenshots/jungle.png"
+        }
+      ],
+      "already_mentioned_in_legacy_readme": false
+    },
+    "limitations": [
+      "Discrete grid/storey/height rules are rendered as volumetric floating-isle boards. The dimension label does not mean unrestricted 3D avatar motion; some puzzles have vertically linked storeys.",
+      "No puzzle, hint solver, solution replay, localStorage progress, builder, proposed contribution, sign-in, statistics POST or online share was activated.",
+      "The repository includes upstream contribution and solver test machinery; none was run for this metadata-only review.",
+      "No upstream install, build, automated suite or playtest occurred. Source inspection does not establish current browser/device operation, every puzzle/match outcome, full rules correctness, security/privacy behavior or independently cleared media/dependency rights.",
+      "Supplemental creator-published gameplay screenshot visually reviewed by two reviewers on 2026-12-29: https://github.com/TanmoyP/klarbase/blob/53532e5f03100ebf3cfa20f79fd10a88be933947/README.md; original image https://raw.githubusercontent.com/TanmoyP/klarbase/53532e5f03100ebf3cfa20f79fd10a88be933947/docs/screenshots/jungle.png. Original frame SHA-256 b54a302874d6519da38dc122079018318881783a495d4c6214da0986cb11b7a0. Actual active Root Bridge island puzzle board (Canopy isle 4 of 24) with floating green island, tree, stairs, crate, small playable character, goal beam, 0 moves / par 12 and game controls. Not title or builder; no puzzle solution performed. First image commit 126fd74f314fd9aa5f76c45b99b4e136a3020f2d launch README gallery explicitly described as real game screenshots, confirmed by ENGINEERING.md. Pinned tools/isle-lab.mjs, tools/author.mjs and client/src/game/session.js inspected for capture/debug/state injection associations; none identified for selected image. Ordinary initial level shown, exact author input unknown; no independent gameplay run or completion claim. MIT root; README expressly licenses code and contributed isles, not explicitly screenshots. Procedural mesh/visual source, external fonts/dependency terms separate. URL-only evidence, no broader screenshot reuse inferred. No audio/music accessed. No independently verified playable link.",
+      "Launch commit 126fd74f314fd9aa5f76c45b99b4e136a3020f2d Claude Opus 5.5 coauthor includes mobile builder/camera framing and source launch documentation; exact extent unknown, not all game implementation claim. Source-reviewed Three.js topic record; not an independently verified AI implementation or community case."
+    ]
+  },
+  {
+    "id": "park-shift",
+    "name": "PARK / SHIFT",
+    "repository_url": "https://github.com/andreashxc/park-shift-game",
+    "genres": [
+      "parking simulation",
+      "driving challenges"
+    ],
+    "dimension": "3d-world",
+    "stack": {
+      "renderer": "three.js",
+      "integration": "direct",
+      "three_version": "0.179.1 (exact declared npm dependency)",
+      "render_evidence": {
+        "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/src/main.ts#L217-L242",
+        "claim": "The actual TypeScript entry constructs Three WebGLRenderer for its canvas and starts the real animation frame. Authored volumetric cars/scenery and multiple cameras are rendered by Three; driving updates use the normal fixed-step loop, with separate garage preview and rear-view rendering paths."
+      },
+      "manifests": [
+        {
+          "path": "package.json",
+          "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/package.json",
+          "dependencies": {
+            "three": "0.179.1"
+          },
+          "dev_dependencies": {
+            "@types/three": "0.179.0",
+            "typescript": "5.9.3",
+            "vite": "7.3.7"
+          }
+        }
+      ],
+      "auxiliary_dependencies": [
+        "Plain TypeScript/Vite with only exact Three 0.179.1 declared at runtime. @types/three 0.179.0, TypeScript 5.9.3 and Vite 7.3.7 are development dependencies; README requires Node 22.12+.",
+        "Authored kinematic bicycle/OBB collision model, procedural geometry/weather/audio, DOM HUD, touch/gamepad controls and localStorage scores/settings. Transitive/dev license inventory entries are not treated as active Rapier/Tween runtime physics.",
+        "Static deployment/base-path and local Manrope font helpers; no React/R3F, A-Frame, Babylon or separate engine was identified in the reviewed entry."
+      ],
+      "framework_audit": "The actual entry, directly constructed Three renderer, scoped active input/state/render and objective/result path, and declared helper roles were inspected. No R3F, A-Frame, Babylon.js, Unity or replacement renderer was identified in that scope. UI/physics/input/build/service helpers are disclosed; this is source review, not exhaustive transitive/runtime certification."
+    },
+    "gameplay_evidence": {
+      "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/src/main.ts#L1310-L1368",
+      "claim": "Parking success requires all car corners within the target, heading within 14 degrees and speed under 0.16, held for 1.5 seconds. The ordinary finish path calculates penalties/accuracy, score/stars/local best and shows next/retry results; damage/time-limit failures use the same finish path. It is a playable challenge loop rather than only a car model viewer."
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "label": "Apache-2.0 (project; Three MIT and Manrope OFL separately)",
+      "source_url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/LICENSE",
+      "additional_notices": [
+        "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/NOTICE",
+        "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/AUTHORS.md",
+        "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/THIRD_PARTY_NOTICES.md",
+        "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/MODIFICATIONS.md",
+        "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/public/assets/fonts/Manrope-OFL.txt",
+        "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/public/licenses/Three.js-LICENSE.txt"
+      ],
+      "notes": "Root LICENSE/NOTICE/AUTHORS identify Andrew Manuilov's Apache-2.0 public edition and applicable attribution. Third-party notices and inspected actual public notice files identify Three MIT and Manrope SIL OFL 1.1. README describes generated cars/scenery/weather/sound and fictional car names, with no downloaded vehicle models; this is an attributed author/source statement rather than an exhaustive independent media-origin audit. Some notice prose refers to historical/export paths; actual reviewed notice links are pinned to existing files."
+    },
+    "demo": {
+      "url": "https://andreashxc.github.io/park-shift-game/",
+      "status": "reader-error",
+      "checked_at": "2026-10-26",
+      "source_url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/README.md",
+      "notes": "The exact author README Pages URL could not be retrieved by the text reader. No parking, controller, local score/settings write or deployed-build check occurred; the reader error does not prove the game is offline."
+    },
+    "maturity": {
+      "status": "prototype",
+      "basis_url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/README.md",
+      "notes": "Author-labeled playable prototype with three car definitions and six challenge definitions, an actual parking success/failure/result flow and assists/expert choices. README's past preparation browser/build/audit checks are author reports, not work run by this review, and no current audit/performance/device guarantee is made."
+    },
+    "verification": {
+      "date": "2026-10-26",
+      "source_commit": "042cc6caf5ad153dbc470cf318f35bddb5962ff2",
+      "source_reviewed": true,
+      "playtested": false,
+      "upstream_tests_run": false,
+      "evidence_path": "evidence/batch-049.md#park-shift",
+      "reviewed_files": [
+        {
+          "path": "AUTHORS.md",
+          "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/AUTHORS.md"
+        },
+        {
+          "path": "index.html",
+          "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/index.html"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/LICENSE"
+        },
+        {
+          "path": "MODIFICATIONS.md",
+          "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/MODIFICATIONS.md"
+        },
+        {
+          "path": "NOTICE",
+          "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/NOTICE"
+        },
+        {
+          "path": "package.json",
+          "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/package.json"
+        },
+        {
+          "path": "public/assets/fonts/Manrope-OFL.txt",
+          "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/public/assets/fonts/Manrope-OFL.txt"
+        },
+        {
+          "path": "public/licenses/Three.js-LICENSE.txt",
+          "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/public/licenses/Three.js-LICENSE.txt"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/README.md"
+        },
+        {
+          "path": "src/data.ts",
+          "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/src/data.ts"
+        },
+        {
+          "path": "src/main.ts",
+          "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/src/main.ts"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/THIRD_PARTY_NOTICES.md"
+        },
+        {
+          "path": "vite.config.ts",
+          "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/vite.config.ts"
+        },
+        {
+          "path": "docs/images/gameplay-desktop.png",
+          "url": "https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/docs/images/gameplay-desktop.png"
+        }
+      ],
+      "already_mentioned_in_legacy_readme": false
+    },
+    "limitations": [
+      "Cars drive on a largely planar surface in a volumetric 3D scene; 3d-world describes rendering, not unrestricted movement or real-world driver training.",
+      "The Russian UI, all six challenges/three cars, four cameras, controller mappings, coaching quality and score reachability were not playtested.",
+      "Scores/preferences are browser localStorage; README lists no multiplayer/cloud save/native app and a large-bundle warning. No saved state was written.",
+      "The upstream npm test script is documented as a TypeScript/Vite build check, not a gameplay unit suite; it was not run. Old author preparation/audit statements are not asserted as current facts.",
+      "No upstream install, build, automated suite or playtest occurred. Source inspection does not certify current compatibility, complete rules/reachability, deployed-build equivalence or all-media/dependency rights.",
+      "Supplemental creator-published gameplay screenshot visually reviewed by two reviewers on 2026-12-29: https://github.com/andreashxc/park-shift-game/blob/042cc6caf5ad153dbc470cf318f35bddb5962ff2/README.md; original image https://raw.githubusercontent.com/andreashxc/park-shift-game/042cc6caf5ad153dbc470cf318f35bddb5962ff2/docs/images/gameplay-desktop.png. Original frame SHA-256 050d6d7678689408fdc056a6610ce9ff47d375a0b67733d700b7f27153827ad4. Actual active third-person 3D virtual parking challenge 01: green playable car, parked vehicles, marked spaces, time 00:01.9, virtual speed 3 and penalty 0 HUD. Not menu or title. No physical driving advice. First image publication 1b3281500add5de9dd8c51da33e212f82b80dcfd initial public source edition. Pinned README line9 explicitly identifies the image as an actual capture during a driving session, source edition has no separate screenshot or test harness in reviewed tree. Exact author input and full capture process unknown; no independent gameplay/device verification. README grants original work Apache-2.0; AUTHOR, NOTICE and THIRD_PARTY_NOTICES identify Andrew Manuilov original code and separate Manrope OFL and Three.js MIT terms. Author describes generated scenery/vehicles and fictional vehicle brands, not independent all-media clearance. NOTICE specifically limits original project code; screenshot rights not explicitly established; URL-only evidence. No audio/music accessed. No independently verified playable link.",
+      "Substantive AI development unknown in exact reviewed repository material. This is a source-reviewed Three.js topic record."
+    ]
   }
 ]
