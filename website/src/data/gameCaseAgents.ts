@@ -1372,4 +1372,10 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "typeslasher": ["codex"],
   "everglow-village": ["other"],
   "before-dawn-agha911": ["codex"],
+
+  "plastic-dojo": ["claude-model"],
+  "wacky-karts": ["opencode","claude-model"],
+  "caldrith": ["other"],
+  "smashy-smashy": ["claude-code"],
+  "croissant-bakery-mission": ["claude-code"],
 };
