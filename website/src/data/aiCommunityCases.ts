@@ -38498,4 +38498,1370 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "marbelous-mdscur",
+    "title": "Marbelous",
+    "description": "A futuristic single-player 3D marble arcade racer with three cups, nine tracks and five computer-controlled rivals.",
+    "engine": "Three.js (earlier Roblox prototype)",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly credits OpenAI Codex with Three.js code, procedural visuals and in-game text for a port from an earlier Roblox prototype. Exact model unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://mdscur-dev.itch.io/marbelous",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Marbelous",
+      "url": "https://mdscur-dev.itch.io/marbelous",
+      "kind": "source",
+      "note": "Author says screenshots show live gameplay, and explicitly describes single-player racing against five computer pilots with individual hardware and boost strategies. Exact capture inputs unknown; no independent browser render or execution."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://mdscur-dev.itch.io/marbelous",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse grant unknown; author reports procedural visuals, no further visual licenses specified. No audio acquired."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://mdscur-dev.itch.io/marbelous",
+      "note": "Author explicitly credits OpenAI Codex with Three.js code, procedural visuals and in-game text for a port from an earlier Roblox prototype. Exact model unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "marbelous-mdscur",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "1d3d096b7b0b57a485f6086f077f8c27defa65d33183dc877be521476bec7a77",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "flightless-ml3dev",
+    "title": "Flightless",
+    "description": "A short 3D penguin adventure using belly-sliding to guide two baby penguins downhill toward their families.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author credits Claude with game code and code-made artwork, including the penguin characters and environment, under human direction. Exact model unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://ml3dev.itch.io/flightless",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Flightless",
+      "url": "https://ml3dev.itch.io/flightless",
+      "kind": "download",
+      "note": "Author gallery shows the core belly-sliding mechanic and two snow trails, no HUD visible; exact capture inputs unknown, no specific fixture association. Official Windows ZIP 231 MB listing metadata only; author mentions protection warning, no download, execution or bypass."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://ml3dev.itch.io/flightless",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse grant unknown. Author credits Lora and Fraunces under OFL, describes art created in code and separately credits audio sources. No audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://ml3dev.itch.io/flightless",
+      "note": "Author credits Claude with game code and code-made artwork, including the penguin characters and environment, under human direction. Exact model unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "flightless-ml3dev",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "1d3d096b7b0b57a485f6086f077f8c27defa65d33183dc877be521476bec7a77",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "nine-lives-jnycode",
+    "title": "Nine Lives",
+    "description": "A nine-room 3D cat puzzle game where ghost replays interact with pressure plates, doors and environmental objects.",
+    "engine": "Unity 6",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly reports Claude and OpenAI Codex wrote game code, levels and tools under developer direction and playtesting. Exact models unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://jnycode.itch.io/nine-lives",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Nine Lives",
+      "url": "https://jnycode.itch.io/nine-lives",
+      "kind": "source",
+      "note": "Creator gallery shows the active Baker’s Ovens level with action prompt; exact level route and capture inputs unknown, no specific fixture evidence. No independent run or puzzle solution."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://jnycode.itch.io/nine-lives",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse grant unknown. Author credits licensed human-made Synty Studios POLYGON Fantasy Village, Farm, Fantasy Characters, Dogs, Particle FX and Generic packs; polyperfect Low Poly Animated Animals cat; Grenze Gotisch and Fraunces SIL OFL. Cover separately generated. No audio acquired."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://jnycode.itch.io/nine-lives",
+      "note": "Author explicitly reports Claude and OpenAI Codex wrote game code, levels and tools under developer direction and playtesting. Exact models unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "nine-lives-jnycode",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "1d3d096b7b0b57a485f6086f077f8c27defa65d33183dc877be521476bec7a77",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "midnight-sleigh-run",
+    "title": "Midnight Sleigh Run",
+    "description": "A stylized 3D Christmas arcade delivery game with fictional sleigh navigation, gifts, stamina and score.",
+    "engine": "Unity",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly credits ChatGPT and Codex with the Unity game code, text, scenery drawing and sleigh animation. Exact models unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://vvmsoft.itch.io/midnight-sleigh-run",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Midnight Sleigh Run",
+      "url": "https://vvmsoft.itch.io/midnight-sleigh-run",
+      "kind": "download",
+      "note": "Author says gameplay screenshots from Unity game. Exact capture input and build unknown, no specific fixture evidence. Official Windows ZIP 34 MB, version 7fa6841e3e1b listed; metadata only, not downloaded. Browser optional analytics mentioned, no independent run."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://vvmsoft.itch.io/midnight-sleigh-run",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse grant unknown. Author distinguishes separate generated cover and launch illustration from actual Unity gameplay pictures. No further visual asset license specified; no audio acquired."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://vvmsoft.itch.io/midnight-sleigh-run",
+      "note": "Author explicitly credits ChatGPT and Codex with the Unity game code, text, scenery drawing and sleigh animation. Exact models unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "midnight-sleigh-run",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "1d3d096b7b0b57a485f6086f077f8c27defa65d33183dc877be521476bec7a77",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "a-perfectly-legitimate-amount-of-mayonnaise",
+    "title": "A Perfectly Legitimate Amount of Mayonnaise",
+    "description": "An experimental 3D fictional detective puzzle exploring reconstructed witness perspectives and timeline interactions.",
+    "engine": "Godot / WebGL 2",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author credits ChatGPT and Codex with design, writing, programming, vector art and scripts constructing the 3D scenes. Exact models unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://formisoptional.itch.io/a-perfectly-legitimate-amount-of-mayonnaise",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: A Perfectly Legitimate Amount of Mayonnaise",
+      "url": "https://formisoptional.itch.io/a-perfectly-legitimate-amount-of-mayonnaise",
+      "kind": "source",
+      "note": "Author says screenshots depict the playable game; exact inputs unknown, no specific fixture evidence. No independent browser render, investigation solution or execution."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://formisoptional.itch.io/a-perfectly-legitimate-amount-of-mayonnaise",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse grant unknown. Author distinguishes AI conceptual development art from screenshots of playable game. No further asset license specified; no audio acquired."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://formisoptional.itch.io/a-perfectly-legitimate-amount-of-mayonnaise",
+      "note": "Author credits ChatGPT and Codex with design, writing, programming, vector art and scripts constructing the 3D scenes. Exact models unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "a-perfectly-legitimate-amount-of-mayonnaise",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "1d3d096b7b0b57a485f6086f077f8c27defa65d33183dc877be521476bec7a77",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "photon-optics",
+    "title": "Photon",
+    "description": "A fictional 2D optical-platform puzzle with lenses and size-changing light characters.",
+    "engine": "Web game / code-rendered graphics",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author states game code and in-game text written with Claude Code; graphics/music drawn and rendered live by code, no separate image/audio/video generator used.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://rweads93.itch.io/photon-optics",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Photon",
+      "url": "https://rweads93.itch.io/photon-optics",
+      "kind": "source",
+      "note": "Actual active fictional 2D optical-platform puzzle Level35 Ballast, pink glowing character with glasses, lens, projected ghost and crate against blue city scene, 1300 displayed score. No actual physics experiment instructions or puzzle solution. Exact input/build unknown, no independent execution. Author HTML5 game page; another OpenGame build mentioned, neither independently loaded. No public repo verified."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://rweads93.itch.io/photon-optics",
+      "scope": "unverified-project",
+      "note": "Author-created code-rendered graphics; overall program license unknown. No project-wide or soundtrack reproduction rights asserted. No audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://rweads93.itch.io/photon-optics",
+      "note": "Author states game code and in-game text written with Claude Code; graphics/music drawn and rendered live by code, no separate image/audio/video generator used."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "photon-optics",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "37ab0d591cc103b3fa6f57b36fca121408d3903a0bf0f2d71aa122ffddffb4c3",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "snowed-in-city",
+    "title": "Snowed In City",
+    "description": "A fictional low-poly winter town adventure in which a little robot helps its neighbors.",
+    "engine": "Unity / C#",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly reports Claude Code and Codex assisted Unity C# scripts/refactoring, editor tools/tests/design docs and language localization. Every change reviewed/tested by author and separate agent identity commits described, no repository was obtained. 3D art and animations, game design and level layout stated not AI-generated.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://bugbit.itch.io/snowedincity",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Snowed In City",
+      "url": "https://bugbit.itch.io/snowedincity",
+      "kind": "download",
+      "note": "Actual active third-person low-poly winter game: fictional gray robot facing Santa and illuminated decorative reindeer near snowy cliffs, Santa is waiting by his sleigh objective, Midnight in 15:09, game progress 0/5 and three battery icons. No real people, travel or health advice. Exact inputs/build unknown, no independent run. Official author package rows SnowedInCity-1.0.1-Win64.zip 117 MB, Win32 110 MB, Linux 153 MB, Mac 130 MB; author notes unsigned/unnotarized, metadata only, no native download/install/execution."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://bugbit.itch.io/snowedincity",
+      "scope": "unverified-project",
+      "note": "Author credits Synty Studios POLYGON City, City Characters, Santa, Animation Base Locomotion and I2 Localization. Project code/wider media rights unknown; no standalone asset reuse inferred. Audio credits separate, no audio obtained."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://bugbit.itch.io/snowedincity",
+      "note": "Author explicitly reports Claude Code and Codex assisted Unity C# scripts/refactoring, editor tools/tests/design docs and language localization. Every change reviewed/tested by author and separate agent identity commits described, no repository was obtained. 3D art and animations, game design and level layout stated not AI-generated."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "snowed-in-city",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "37ab0d591cc103b3fa6f57b36fca121408d3903a0bf0f2d71aa122ffddffb4c3",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "scrap-empire",
+    "title": "Scrap Empire",
+    "description": "A low-poly fictional recycling-yard management and exploration game.",
+    "engine": "WebGL2 / Blender",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly credits OpenAI Codex with game code, bilingual Russian/English text, Blender model/animation scripts and WebAudio; game reportedly does not call an AI service during play. No source code or runtime independently accessed.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://asqenzy.itch.io/scrap-empire",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Scrap Empire",
+      "url": "https://asqenzy.itch.io/scrap-empire",
+      "kind": "source",
+      "note": "Actual active low-poly 3D fictional recycling yard in rain, cartoon orange work-clad avatar with cart, two processing stations, map and Auto yard / Crankshaft 167m objective, Line online prompt, 9.2K virtual game tokens and 0/20kg capacity. No real machinery, finance, driving or recycling instructions. Exact inputs/build unknown, not independently executed. Author WebGL2 browser game reference; no independent browser load, no verified public repo."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://asqenzy.itch.io/scrap-empire",
+      "scope": "unverified-project",
+      "note": "Author describes AI-assisted Blender model and animation scripts. Overall game code and asset rights not established; no wider redistribution implied. Audio credits are author disclosure only, never accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://asqenzy.itch.io/scrap-empire",
+      "note": "Author explicitly credits OpenAI Codex with game code, bilingual Russian/English text, Blender model/animation scripts and WebAudio; game reportedly does not call an AI service during play. No source code or runtime independently accessed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "scrap-empire",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "37ab0d591cc103b3fa6f57b36fca121408d3903a0bf0f2d71aa122ffddffb4c3",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "sundial-desert",
+    "title": "Sundial Desert",
+    "description": "A fictional ancient temple puzzle adventure in a desert.",
+    "engine": "Web game / 3D rendering",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly credits Claude Code for code, dialogue, in-game text under developer review; Meshy generated 3D characters and props then adjusted by developer. No verified source repository or independently loaded game.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://jimmypark1.itch.io/sundial-desert",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Sundial Desert",
+      "url": "https://jimmypark1.itch.io/sundial-desert",
+      "kind": "source",
+      "note": "Actual active fictional ancient-temple game puzzle, brick wall and circular door with illuminated glyph props, interaction prompt and four empty glyph slots plus selectable UI. No puzzle answer given, no real archaeological site or people identified. Exact input/build unknown, not independently run. Author Chapter1 HTML5 game page; no independent browser load or public repo verified."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://jimmypark1.itch.io/sundial-desert",
+      "scope": "unverified-project",
+      "note": "Creator identifies Meshy-generated and adapted models, no overall code/asset license established. Separate AI voice and music disclosures not fetched or reproduced."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://jimmypark1.itch.io/sundial-desert",
+      "note": "Author explicitly credits Claude Code for code, dialogue, in-game text under developer review; Meshy generated 3D characters and props then adjusted by developer. No verified source repository or independently loaded game."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "sundial-desert",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "37ab0d591cc103b3fa6f57b36fca121408d3903a0bf0f2d71aa122ffddffb4c3",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "unwrapping",
+    "title": "Unwrapping",
+    "description": "A cozy first-person 3D gift-guessing game with interactive wrapped presents.",
+    "engine": "Unity",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly identifies Claude Code Opus 5.5 for game programming, Claude minor brainstorming only; human game design and all visual/audio assets human-created without generative AI. Author credits human coding/design and two art contributors.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://jeretin.itch.io/unwrapping",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Unwrapping",
+      "url": "https://jeretin.itch.io/unwrapping",
+      "kind": "source",
+      "note": "Actual active first-person 3D fictional Christmas gift-guessing game, wrapped green box and decorated tree, Weight/Shake/Squeeze buttons highlighted, list of guesses and displayed weight clue. No real person or real animal-handling guidance; no puzzle answer given. Exact inputs/build unknown, no independent execution. Author HTML5 Unity game page, no independent browser load or verified public source repo."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://jeretin.itch.io/unwrapping",
+      "scope": "unverified-project",
+      "note": "Human-authored art credited Sandra Erkkilä and Hubert Ampuja; coding/design Jere Pöntynen. Overall project and multimedia license not established; no wider reuse inferred. No audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://jeretin.itch.io/unwrapping",
+      "note": "Author explicitly identifies Claude Code Opus 5.5 for game programming, Claude minor brainstorming only; human game design and all visual/audio assets human-created without generative AI. Author credits human coding/design and two art contributors."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "unwrapping",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "37ab0d591cc103b3fa6f57b36fca121408d3903a0bf0f2d71aa122ffddffb4c3",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "little-soul-tongalonga",
+    "title": "Little Soul",
+    "description": "A colorful 3D adventure about finding and guiding eighteen little spirits through a festive town.",
+    "engine": "Unity",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly credits Claude with Unity programming, code-made 3D world and characters, and in-game text under human direction. Exact model unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://tongalonga.itch.io/little-soul",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Little Soul",
+      "url": "https://tongalonga.itch.io/little-soul",
+      "kind": "download",
+      "note": "The gallery shows collected companions following the player in a market street, matching the core collection mechanic; no HUD visible. Exact image capture input unknown, no specific fixture evidence. Official LittleSoulsOficial.zip 34 MB Windows listing metadata only, no download or run."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://tongalonga.itch.io/little-soul",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse grant unknown; author credits Fredoka and Nunito SIL OFL 1.1 and code-generated art. No audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://tongalonga.itch.io/little-soul",
+      "note": "Author explicitly credits Claude with Unity programming, code-made 3D world and characters, and in-game text under human direction. Exact model unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "little-soul-tongalonga",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "e4d03d716153e5d5422987ffbb42fef27fe09b6bf11188550eb1a869b7518e95",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "printworks-tycoon",
+    "title": "PrintWorks: 3D Printer Tycoon",
+    "description": "A colorful 3D fictional workshop management game with miniature printers, customer orders and progress milestones.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly credits Claude with Three.js code, code-generated 3D models and text, guided by human play notes. Exact model unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://christhelifeform.itch.io/printworks-tycoon",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: PrintWorks: 3D Printer Tycoon",
+      "url": "https://christhelifeform.itch.io/printworks-tycoon",
+      "kind": "source",
+      "note": "Creator-published active workshop, exact image inputs unknown and no specific fixture evidence. No independent browser render or run."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://christhelifeform.itch.io/printworks-tycoon",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse grant unknown; author credits Fredoka and Permanent Marker SIL OFL and describes models made in code. Separate audio attribution, no audio acquired."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://christhelifeform.itch.io/printworks-tycoon",
+      "note": "Author explicitly credits Claude with Three.js code, code-generated 3D models and text, guided by human play notes. Exact model unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "printworks-tycoon",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "e4d03d716153e5d5422987ffbb42fef27fe09b6bf11188550eb1a869b7518e95",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "two-cuts-max",
+    "title": "Two Cuts Max",
+    "description": "A fictional 3D film-set physics puzzle using virtual props, camera framing and scripted constraints.",
+    "engine": "Unreal Engine 5.9",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Team credits Claude Code (Claude Opus 5.5, Claude Fable 5.2 and Claude Sonnet) with code, scripts, level building and docs in a shared repository with human-reviewed merges. Meshy assisted models and Claude scripted props.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://derjyn.itch.io/two-cuts-max",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Two Cuts Max",
+      "url": "https://derjyn.itch.io/two-cuts-max",
+      "kind": "download",
+      "note": "Creator gallery shows initial active take 1 and cuts 0/1. Exact capture input unknown; separate build/test pipeline reported, no specific fixture association. Author Windows ZIP 583 MB and executable listed as metadata only, no download, solving or execution."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://derjyn.itch.io/two-cuts-max",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse grant unknown. Author credits Quixel Megascans Grassland African Ground Gravel Fine via Fab, DSE Typewriter by Darren Embry SIL OFL 1.1, Grok UI tape strips and Gemini script page. No wider asset redistribution implied; no audio acquired."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://derjyn.itch.io/two-cuts-max",
+      "note": "Team credits Claude Code (Claude Opus 5.5, Claude Fable 5.2 and Claude Sonnet) with code, scripts, level building and docs in a shared repository with human-reviewed merges. Meshy assisted models and Claude scripted props."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "two-cuts-max",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "e4d03d716153e5d5422987ffbb42fef27fe09b6bf11188550eb1a869b7518e95",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "the-overgrown-temple",
+    "title": "The Overgrown Temple",
+    "description": "A retro 3D fantasy dungeon adventure with varying chambers, exploration and procedural runs.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly credits Claude with Godot game code and text; human direction and playtesting, human-made 3D art and icons. Exact model unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://sprict.itch.io/the-overgrown-temple",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download The Overgrown Temple",
+      "url": "https://sprict.itch.io/the-overgrown-temple",
+      "kind": "download",
+      "note": "Creator gallery active first-floor chamber selection, exact capture inputs unknown and no specific fixture evidence. Official Windows ZIP 53 MB listed, unsigned warning reported; metadata only, no download, execution or bypass."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://sprict.itch.io/the-overgrown-temple",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse grant unknown. Author credits isberglabs PSX Jungle Pack and Lorc, Delapouite, Zeromancer modified game-icons.net icons under CC BY 3.0; Shippori Mincho and Zen Kaku Gothic New OFL. Audio credits separate, no audio acquired."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://sprict.itch.io/the-overgrown-temple",
+      "note": "Author explicitly credits Claude with Godot game code and text; human direction and playtesting, human-made 3D art and icons. Exact model unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "the-overgrown-temple",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "e4d03d716153e5d5422987ffbb42fef27fe09b6bf11188550eb1a869b7518e95",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "gridskimmer",
+    "title": "Gridskimmer",
+    "description": "A futuristic 3D anti-gravity time-attack racer featuring ten fictional courses and ghost replay runs.",
+    "engine": "Godot / Blender",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly credits Claude with game code, 3D scripting in Godot and Blender, and text over five months. Reports over 700 numbered design decisions and 2,457 automated checks; author claims, not independent validation. Exact model unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://mystervee.itch.io/gridskimmer/devlog/1862806/gridskimmer-10-is-out-five-months-ten-drops-700-decisions",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Gridskimmer",
+      "url": "https://mystervee.itch.io/gridskimmer",
+      "kind": "download",
+      "note": "Creator gallery shows an active single-player race lap 2/3, exact input unknown and no specific fixture association. Official Gridskimmer.zip 724 MB Windows listed, author reports protection warning; metadata only, no download, run or bypass."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://mystervee.itch.io/gridskimmer",
+      "scope": "unverified-project",
+      "note": "Copyright notice 2026 RiverBank Games, overall project and screenshot reuse grant unknown. Author says some human artist models, textures and fonts credited in bundled LICENCES.txt, not independently retrieved. No audio acquired."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://mystervee.itch.io/gridskimmer/devlog/1862806/gridskimmer-10-is-out-five-months-ten-drops-700-decisions",
+      "note": "Author explicitly credits Claude with game code, 3D scripting in Godot and Blender, and text over five months. Reports over 700 numbered design decisions and 2,457 automated checks; author claims, not independent validation. Exact model unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "gridskimmer",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "e4d03d716153e5d5422987ffbb42fef27fe09b6bf11188550eb1a869b7518e95",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "still-life",
+    "title": "Still Life",
+    "description": "A fictional isometric museum puzzle featuring animated sculptures and pose choices.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author credits ChatGPT and Codex with substantial programming, procedural visual assets, interface production, technical testing and writing under human creative direction and playtesting; author reports Godot.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://ryanpond.itch.io/still-life",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Still Life",
+      "url": "https://ryanpond.itch.io/still-life",
+      "kind": "download",
+      "note": "Actual isometric stylized museum puzzle game with fictional sculptures, gallery 02/04 challenge HUD, selected Dancer pose and a cartoon character; not promotional art. Exact inputs and build unknown. Author page lists Still Life v1.0 — Windows (64-bit), 50 MB. Package listing verified only, not downloaded or executed. Browser edition author reported, not independently loaded."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://ryanpond.itch.io/still-life",
+      "scope": "unverified-project",
+      "note": "Project code and overall media license unknown; separate CC0 sound recording credits are not a project license. No audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://ryanpond.itch.io/still-life",
+      "note": "Author credits ChatGPT and Codex with substantial programming, procedural visual assets, interface production, technical testing and writing under human creative direction and playtesting; author reports Godot."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "still-life",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "45c99a92d18735b312510e335494b6908ffdf56cfd53c1d7d631e8c663397d3e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "escape-together-distress-signal",
+    "title": "Escape Together - Distress Signal",
+    "description": "A fictional first-person spacecraft escape-room puzzle with cooperative and offline solo modes reported by the author.",
+    "engine": "Unity",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author disclosure explicitly credits OpenAI Codex for game code, puzzle text, interface and procedural spacecraft/planet visuals; interior and crew use existing 3D asset packs. Author reports screenshot captured in Unity.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://brerick.itch.io/escape-together-distress-signal",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Escape Together - Distress Signal",
+      "url": "https://brerick.itch.io/escape-together-distress-signal",
+      "kind": "download",
+      "note": "Actual first-person stylized fictional spacecraft scene, cartoon crewmember in a doorway, Engineering HUD and crew 2/2 status. No room code, account, or real identity visible. Exact input/build unknown. Author page lists Escape Together - Distress Signal 0.2.0 Win64.zip, 59 MB. Official package metadata only; no download, execution, account, or network play."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://brerick.itch.io/escape-together-distress-signal",
+      "scope": "unverified-project",
+      "note": "Project code and overall media license unknown; third-party 3D asset packs author credited generically but no permission inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://brerick.itch.io/escape-together-distress-signal",
+      "note": "Author disclosure explicitly credits OpenAI Codex for game code, puzzle text, interface and procedural spacecraft/planet visuals; interior and crew use existing 3D asset packs. Author reports screenshot captured in Unity."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "escape-together-distress-signal",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "45c99a92d18735b312510e335494b6908ffdf56cfd53c1d7d631e8c663397d3e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "softlock",
+    "title": "Softlock",
+    "description": "A fictional first-person narrative loop with interactive choices in a pastel apartment.",
+    "engine": "Godot / Blender",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author states Claude Code and Codex wrote code and dialogue; ChatGPT assisted some 3D models in Blender; Godot engine.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://tomtom0320.itch.io/softlock",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Softlock",
+      "url": "https://tomtom0320.itch.io/softlock",
+      "kind": "download",
+      "note": "Actual first-person 3D pastel room with a fictional animated character, dialogue choices, and clock 18:30. Not cover or menu; exact inputs/build unknown. Author page lists Softlock-windows.zip, 59 MB and Softlock-mac.zip, 81 MB; metadata only, not downloaded or executed. Author reports unsigned builds; no bypass steps followed."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://tomtom0320.itch.io/softlock",
+      "scope": "unverified-project",
+      "note": "Game code and overall media license unknown; author credits VRoid Studio, Mixamo, and other separate third-party assets."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://tomtom0320.itch.io/softlock",
+      "note": "Author states Claude Code and Codex wrote code and dialogue; ChatGPT assisted some 3D models in Blender; Godot engine."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "softlock",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "45c99a92d18735b312510e335494b6908ffdf56cfd53c1d7d631e8c663397d3e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "no-room-mate",
+    "title": "No Room, Mate!",
+    "description": "A pixel-art parcel-delivery puzzle with a limited-capacity elevator and finite stops.",
+    "engine": "Phaser",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author credits OpenAI Codex with implementation, interface code, level design/data, automated tests and store-page text under human direction; author expressly says gameplay screenshots are real captures of the running game. Phaser engine.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://cohortiqo.itch.io/no-room-mate",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: No Room, Mate!",
+      "url": "https://cohortiqo.itch.io/no-room-mate",
+      "kind": "source",
+      "note": "Actual pixel-art elevator parcel puzzle, five floors, shelf and lift cargo, delivered 0/5 and stops remaining 7 with selected floor and undo/restart/hint controls; exact inputs/build unknown. Author project page includes a browser version; no independent sandbox verification. No downloadable game listing established."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://cohortiqo.itch.io/no-room-mate",
+      "scope": "unverified-project",
+      "note": "Game code and overall media license unknown; dependency credits Phaser and Tiny5 SIL OFL separately."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://cohortiqo.itch.io/no-room-mate",
+      "note": "Author credits OpenAI Codex with implementation, interface code, level design/data, automated tests and store-page text under human direction; author expressly says gameplay screenshots are real captures of the running game. Phaser engine."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "no-room-mate",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "45c99a92d18735b312510e335494b6908ffdf56cfd53c1d7d631e8c663397d3e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "fourways",
+    "title": "Fourways",
+    "description": "A fictional isometric transport management game featuring road, rail, sea and air networks.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly discloses designing and developing Fourways with Claude and Codex; AI assisted programming, author refined simulation, balance and performance and reviewed 3D models individually.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://neptrino.itch.io/fourways",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Fourways",
+      "url": "https://neptrino.itch.io/fourways",
+      "kind": "download",
+      "note": "Actual detailed isometric 3D fictional transport tycoon city, railway and airport, train 1436 service panel with on-board cargo and stops, game date 10 Jan 1980 and mini-map. No real transportation or finance advice. Exact inputs/build/edition unknown. Official author page lists free 30-minute demo version 0.10.0, Windows (64-bit) 88 MB and Mac (Intel and Apple silicon) 109 MB. Full game is paid; no purchase, package download or execution. Selected image build/edition not established."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://neptrino.itch.io/fourways",
+      "scope": "unverified-project",
+      "note": "Project code and overall media license unknown; full game commercial, free limited demo listed; no reuse license inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://neptrino.itch.io/fourways",
+      "note": "Author explicitly discloses designing and developing Fourways with Claude and Codex; AI assisted programming, author refined simulation, balance and performance and reviewed 3D models individually."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "fourways",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "45c99a92d18735b312510e335494b6908ffdf56cfd53c1d7d631e8c663397d3e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "dry-heat-chuck2deuces",
+    "title": "Dry Heat",
+    "description": "An isometric 3D fictional family survival simulation emphasizing character needs, time progression and resource-management choices.",
+    "engine": "HTML5 (code-built 3D; engine unspecified)",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly credits Claude with lead and review, OpenAI Codex with systems and MiniMax with bulk writing; code-built 3D visuals under human direction and playtesting. Linked source repository not independently pinned.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/2shepard2/dry-heat",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Dry Heat",
+      "url": "https://chuck2deuces.itch.io/dry-heat",
+      "kind": "source",
+      "note": "Creator-published paused in-game Day 1 scene with time and status interface. Exact capture input/build unknown and no specific fixture evidence. Official HTML5 author page not independently rendered or run."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://chuck2deuces.itch.io/dry-heat",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse grant unknown. Author states visuals are simple 3D shapes made in code, no AI-generated images. No further third-party visual license stated. No audio acquired."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/2shepard2/dry-heat",
+      "note": "Author explicitly credits Claude with lead and review, OpenAI Codex with systems and MiniMax with bulk writing; code-built 3D visuals under human direction and playtesting. Linked source repository not independently pinned."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "dry-heat-chuck2deuces",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "86ff761f82bc3d660c1ab4fd5f2765b4e49aacb9df27c727788d87d4236644d2",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "luce-siderum",
+    "title": "Luce Siderum",
+    "description": "A 3D fictional space exploration public alpha with varied star systems, procedural environments, settlements and virtual missions.",
+    "engine": "HTML5 (engine unspecified)",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author reports mixed human-written and AI-assisted code using an agentic harness with DeepSeek, GPT-6.3 and GLM, plus human-written shaders, movement and event systems and mixed dialogue. Exact variants beyond those names unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://devlad.itch.io/luce-siderum",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Luce Siderum",
+      "url": "https://devlad.itch.io/luce-siderum",
+      "kind": "source",
+      "note": "Author gallery gameplay HUD, not solely a photo-mode view. Exact capture inputs/build unknown, no specific fixture evidence. HTML5 public alpha not independently rendered."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://devlad.itch.io/luce-siderum",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse grant unknown; no visual asset licenses independently established. Author separately credits Scott Buckley music CC BY 4.0; no music accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://devlad.itch.io/luce-siderum",
+      "note": "Author reports mixed human-written and AI-assisted code using an agentic harness with DeepSeek, GPT-6.3 and GLM, plus human-written shaders, movement and event systems and mixed dialogue. Exact variants beyond those names unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "luce-siderum",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "86ff761f82bc3d660c1ab4fd5f2765b4e49aacb9df27c727788d87d4236644d2",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "grid-shift-free-flight",
+    "title": "Grid Shift · Free Flight",
+    "description": "A 3D fictional hover-courier adventure through a neon harbor city with two-color gates and a time trial.",
+    "engine": "HTML5 (engine unspecified)",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Team states OpenAI Codex wrote and debugged much of the game code, including generated 3D city, textures and lighting, and contributed design, text and testing. Humans led creative and art direction. Exact model unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://yrxbrssrd.itch.io/grid-shift-free-flight",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Grid Shift · Free Flight",
+      "url": "https://yrxbrssrd.itch.io/grid-shift-free-flight",
+      "kind": "source",
+      "note": "Creator gallery shows the initial harbor time trial with Gate 1/20. Exact capture input unknown, no specific fixture evidence. Official HTML5 author page not independently rendered."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://yrxbrssrd.itch.io/grid-shift-free-flight",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse grant unknown; author describes generated city visuals but no further visual license specified. No audio acquired."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://yrxbrssrd.itch.io/grid-shift-free-flight",
+      "note": "Team states OpenAI Codex wrote and debugged much of the game code, including generated 3D city, textures and lighting, and contributed design, text and testing. Humans led creative and art direction. Exact model unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "grid-shift-free-flight",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "86ff761f82bc3d660c1ab4fd5f2765b4e49aacb9df27c727788d87d4236644d2",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "coffee-rewind",
+    "title": "Coffee Rewind",
+    "description": "A whimsical 3D tabletop platformer where a small coffee slime crosses virtual spill and foam platforms and collects golden beans.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly credits OpenAI Codex and DSH with programming, debugging, gameplay implementation and technical testing; human design and final adjustments. DSH exact model unspecified.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://peteeeeeeo.itch.io/coffee-rewind",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Coffee Rewind",
+      "url": "https://peteeeeeeo.itch.io/coffee-rewind",
+      "kind": "download",
+      "note": "Creator gallery shows active tabletop platforming and virtual bean counter. Exact capture inputs unknown, no specific fixture evidence. Official Windows v1.0 ZIP 46 MB, metadata only, not downloaded or run."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://peteeeeeeo.itch.io/coffee-rewind",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse grant unknown. Author reports manually created and licensed third-party models; separate results gallery credits Coffee bean - PBR by fervinas CC BY 4.0, gold tint adaptation. No audio acquired."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://peteeeeeeo.itch.io/coffee-rewind",
+      "note": "Author explicitly credits OpenAI Codex and DSH with programming, debugging, gameplay implementation and technical testing; human design and final adjustments. DSH exact model unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "coffee-rewind",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "86ff761f82bc3d660c1ab4fd5f2765b4e49aacb9df27c727788d87d4236644d2",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "labyrinth-of-knowledge-3d",
+    "title": "Labyrinth of Knowledge 3D",
+    "description": "A retro first-person raycast maze game featuring procedural corridors, cartoon apparitions and a virtual fear meter.",
+    "engine": "JavaScript / custom raycaster",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly credits DeepSeek with programming and optimization of the JavaScript 3D raycaster, mechanics, procedural generation and responsive CSS; human creative direction. Exact model unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://tartalla-violet.itch.io/labyrinth-of-knowledge-3d",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Labyrinth of Knowledge 3D",
+      "url": "https://tartalla-violet.itch.io/labyrinth-of-knowledge-3d",
+      "kind": "source",
+      "note": "Creator gallery shows active maze with Russian status UI, original right edge clipped. Exact inputs unknown, no specific fixture link. Windows-labelled ZIP 47 kB also tagged HTML5, archive contents/executable not verified; conservatively source only."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://tartalla-violet.itch.io/labyrinth-of-knowledge-3d",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse grant unknown; no specific third-party visual asset license established. No audio acquired."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://tartalla-violet.itch.io/labyrinth-of-knowledge-3d",
+      "note": "Author explicitly credits DeepSeek with programming and optimization of the JavaScript 3D raycaster, mechanics, procedural generation and responsive CSS; human creative direction. Exact model unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "labyrinth-of-knowledge-3d",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "86ff761f82bc3d660c1ab4fd5f2765b4e49aacb9df27c727788d87d4236644d2",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "the-last-thread",
+    "title": "The Last Thread",
+    "description": "A fictional 3D toy workshop horror puzzle involving cloth hares and missing toy parts.",
+    "engine": "Unity 6",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author credits development assisted by OpenAI Codex, AI Disclosure Code/Graphics/Text, Meshy AI generated masked player model subsequently adapted and rigged. Unity 6. Do not infer coding share.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://nursayattulen.itch.io/the-last-thread",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download The Last Thread",
+      "url": "https://nursayattulen.itch.io/the-last-thread",
+      "kind": "download",
+      "note": "Actual third-person fictional toy workshop horror puzzle, cloth hare figures, stage03 One Last Heart, Thread0/1 and Gear0/1 objective HUD. No real-world instructions. Exact inputs/build unknown. Author page lists TheLastThread-Windows-v1.1.zip, 37 MB official package metadata only, not downloaded or executed."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://nursayattulen.itch.io/the-last-thread",
+      "scope": "unverified-project",
+      "note": "Project code and overall media licence unknown; separate sound and asset credits not blanket project permission."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://nursayattulen.itch.io/the-last-thread",
+      "note": "Author credits development assisted by OpenAI Codex, AI Disclosure Code/Graphics/Text, Meshy AI generated masked player model subsequently adapted and rigged. Unity 6. Do not infer coding share."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "the-last-thread",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "dd1d750327f09dad28ad699b6d1065a08c7eaf7b9ef37f7e48696d34f2370853",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "last-car-lights-on",
+    "title": "Last Car, Lights On",
+    "description": "A rendered 3D miniature train circuit puzzle with interactive train cars and carousel lights.",
+    "engine": "Three.js / WebGL2",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly credits Codex with game design, circuit layouts, programming, 3D models/materials, interfaces and English/Vietnamese text. Three.js. Store artwork separately staged; selected gallery frame contains active puzzle HUD.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://thienhuynh95.itch.io/last-car-lights-on",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Last Car, Lights On",
+      "url": "https://thienhuynh95.itch.io/last-car-lights-on",
+      "kind": "source",
+      "note": "Actual 3D miniature train puzzle Circuit8/12, sockets2/3, 22 steps, 7/12 bulbs, live action controls, cartoon carousel. Not staged promotional art; exact input/build unknown. Author browser game not independently loaded. game.zip listing does not establish an installable native package. No download or runtime."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://thienhuynh95.itch.io/last-car-lights-on",
+      "scope": "unverified-project",
+      "note": "Project code and overall media license unknown; selected genuine interactive screen is not separately staged store illustration. No music/audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://thienhuynh95.itch.io/last-car-lights-on",
+      "note": "Author explicitly credits Codex with game design, circuit layouts, programming, 3D models/materials, interfaces and English/Vietnamese text. Three.js. Store artwork separately staged; selected gallery frame contains active puzzle HUD."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "last-car-lights-on",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "dd1d750327f09dad28ad699b6d1065a08c7eaf7b9ef37f7e48696d34f2370853",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "documentaries-are-sinking",
+    "title": "Documentaries Are Sinking",
+    "description": "A fictional 3D alien-ocean documentary exploration game.",
+    "engine": "Unreal Engine / Blender",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Solo developer explicitly credits Claude Code, OpenAI Codex and Grok for programming assistance, Blueprint/editor work, modelling scripts, dialogue drafts and planning. Unreal Engine with Blender.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://arudrith.itch.io/documentaries-are-sinking",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Documentaries Are Sinking",
+      "url": "https://arudrith.itch.io/documentaries-are-sinking",
+      "kind": "download",
+      "note": "Actual fictional underwater exploration game scene with alien Crownjaw in view, in-game recording 7.3s, Day1 17:07, tape13s; no real-world animal or submarine operational guidance. Exact input/build unknown. Author Windows package listing DocumentariesAreSinking.zip, 557 MB, metadata only; not downloaded or executed."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://arudrith.itch.io/documentaries-are-sinking",
+      "scope": "unverified-project",
+      "note": "Project code and overall media license unknown; creator credits third-party environment assets and CC0 textures, Tripo/Rodin generated models; no blanket reuse grant."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://arudrith.itch.io/documentaries-are-sinking",
+      "note": "Solo developer explicitly credits Claude Code, OpenAI Codex and Grok for programming assistance, Blueprint/editor work, modelling scripts, dialogue drafts and planning. Unreal Engine with Blender."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "documentaries-are-sinking",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "dd1d750327f09dad28ad699b6d1065a08c7eaf7b9ef37f7e48696d34f2370853",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "dimension-thunderops",
+    "title": "Dimension",
+    "description": "A fictional science-fiction facility puzzle with changing dimensional perspectives.",
+    "engine": "Unreal Engine 5.9",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author states Dimension was developed with OpenAI Codex, Claude Opus and Fable; AI Disclosure Code/Graphics/Sounds/Text. Human team directed development, selected outputs, reviewed and integrated. Unreal Engine 5.9. No model-specific coding share inferred.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://mixingmacaque.itch.io/dimension",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Dimension",
+      "url": "https://mixingmacaque.itch.io/dimension",
+      "kind": "download",
+      "note": "Actual side-view perspective of fictional rendered sci-fi facility with running character silhouette, exit objective 45m and simple in-game interaction prompt. No command, real cyber or engineering guidance. Exact input/build unknown. Author Windows listing ThunderOps-Dimension.zip, 1 GB, version megajam-03. Metadata only; no package or external disk link accessed."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://mixingmacaque.itch.io/dimension",
+      "scope": "unverified-project",
+      "note": "Project code and overall media license unknown; creator lists separate environment asset packs, Mixamo, Epic mannequin and Press Start 2P OFL1.1 font."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://mixingmacaque.itch.io/dimension",
+      "note": "Author states Dimension was developed with OpenAI Codex, Claude Opus and Fable; AI Disclosure Code/Graphics/Sounds/Text. Human team directed development, selected outputs, reviewed and integrated. Unreal Engine 5.9. No model-specific coding share inferred."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "dimension-thunderops",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "dd1d750327f09dad28ad699b6d1065a08c7eaf7b9ef37f7e48696d34f2370853",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "night-post",
+    "title": "Night Post",
+    "description": "A fictional cozy winter village parcel-delivery game.",
+    "engine": "Web game / procedural 3D",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly discloses much of game code and text written with Claude; Meshy created courier 3D model, village/houses/lighting made in code. Human playtest feedback used for revisions per author.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://catmangames.itch.io/night-post",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Night Post",
+      "url": "https://catmangames.itch.io/night-post",
+      "kind": "source",
+      "note": "Actual 3D fictional snowy village courier scene, sleigh and warmly lit house, in-game time 23:36, first round 9/10, miniature map and delivery list of fictional household labels. No real addresses or people. Exact input/build unknown. Author browser version reported; no independent sandbox verification or official standalone installer. No runtime."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://catmangames.itch.io/night-post",
+      "scope": "unverified-project",
+      "note": "Project code and overall media license unknown; creator discloses Meshy model and procedural environment, no blanket reuse grant."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://catmangames.itch.io/night-post",
+      "note": "Author explicitly discloses much of game code and text written with Claude; Meshy created courier 3D model, village/houses/lighting made in code. Human playtest feedback used for revisions per author."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "night-post",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "dd1d750327f09dad28ad699b6d1065a08c7eaf7b9ef37f7e48696d34f2370853",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]
