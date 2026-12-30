@@ -154,5 +154,54 @@
     ],
     "year": 2026,
     "verified": "2026-12-29"
+  },
+  {
+    "id": "godot-gamestudio-schmoenraad",
+    "name": "Godot Gamestudio",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Supervised Godot game-development workflow coordinating maker, reviewer and QA agent roles.",
+    "detail": "Pinned author source organizes staged milestones, review and resumability. Exact author validation CI installs Godot and tests adapters and release archives. One author pilot measures exact role IDs (Codex/Gemini 0/3 to 3/3), not general planning; visual fixture Codex both pass in 266.9 versus 446.8 seconds, Gemini both fail, Claude/Kimi inconclusive. No evidence of broad quality or speed benefit. Apache-2.0 original source, separately licensed optional integrations and bundled MIT credits; proposed Pro features are not Community implementation. No installation, editor, benchmark or runtime was run.",
+    "url": "https://github.com/schmoenraad/godot-gamestudio",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/schmoenraad/godot-gamestudio/tree/9cab0e3b2ab3934e29d5735070657d78e91c253d"
+      },
+      {
+        "label": "Apache-2.0 original code license",
+        "url": "https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/LICENSE"
+      },
+      {
+        "label": "Original sources and third-party credits",
+        "url": "https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/SOURCES.md"
+      },
+      {
+        "label": "Author single-fixture pilot",
+        "url": "https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/docs/benchmark-results/2026-06-14-pilot.md"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/schmoenraad/godot-gamestudio/actions/runs/28114134907"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Agent roles",
+      "Review",
+      "QA"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

@@ -3651,5 +3651,17 @@
   "resource:unity-playtest-agent-masontmorris": {
     "summary": "了解项目源码的游戏试玩智能体，支持重置后不依赖模型的缺陷回放。",
     "detail": "作者黑客松工具读取特权状态并使用普通输入事件，随后反复重置回放缺陷而不调用模型。作者仅发现五个留出植入缺陷中的一个，并报告干净版本仍有误报。原始 Unity 验证限 Windows 编辑器，需要工程源码，且存在不限帧率引发的时间问题；未证明发布构建或通用自主质检。精确作者 CI 五项通过，涉及 Python 契约、不含 Unity 的 IL 扫描、无浏览器/GPU 的 Three.js 桥及密钥扫描。根软件 AGPL-3.0-only，Unity 桥 Apache-2.0，Three.js 桥 MIT 或 Apache-2.0。外部游戏资产、模型和服务另有条款。未运行软件、模型或游戏。"
+  },
+  "resource:shuyi-engine": {
+    "summary": "面向智能体的 Rust 引擎，用于确定性网格二维像素游戏。",
+    "detail": "作者工作区 v0.1.1 支持图块网格回合制或实时像素游戏、种子输入、CLI/MCP 及无界面测试。精确作者 CI 通过跨平台、WASM、渲染、确定性及 MCP 任务；Indexes 跳过。自由移动、摄像机及非像素平滑二维效果属于计划，而非当前功能。原始引擎采用 MIT OR Apache-2.0；OFL 字体、第三方资产及依赖另有条款。未获取或运行游戏、资产及运行时。"
+  },
+  "resource:briojs-core": {
+    "summary": "网页二维与三维游戏引擎，支持种子模拟、显式步进及可序列化检查点。",
+    "detail": "作者 v0.4.1 提供 WebGL2 与 Canvas2D 渲染、glTF 路径、手动步进与快照。精确作者 CI 九项通过，包括 Chromium 浏览器端到端检查、Node 22/24 及五个下游项目。纯 Node 无界面执行、WebGPU 与 LOD 尚在规划；伴随 MCP beta 仅含 brio_project_info，而非完整创作能力。原始代码采用 MIT，并保留改编 Three.js/Godot 的署名；零运行时依赖不代表上游版权已消除。未运行引擎、软件包或游戏。"
+  },
+  "resource:godot-gamestudio-schmoenraad": {
+    "summary": "协调制作、审阅与质检智能体角色的受监督 Godot 游戏开发工作流。",
+    "detail": "固定作者源码组织分阶段里程碑、审阅和可恢复流程。精确作者验证 CI 安装 Godot 并测试适配器与发布归档。作者单样例试点测量确切角色 ID（Codex/Gemini 从 0/3 到 3/3），不是通用规划表现；视觉夹具中 Codex 两组均通过，耗时 266.9 对 446.8 秒，Gemini 两组均失败，Claude/Kimi 无定论。不证明普遍质量或速度提升。原始源码 Apache-2.0，可选集成及捆绑 MIT 署名另行区分；拟议 Pro 功能不是 Community 当前实现。未安装或运行编辑器、基准及程序。"
   }
 }

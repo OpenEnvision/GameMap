@@ -74010,5 +74010,515 @@
         "Paper uses the arXiv non-exclusive distribution license, not a Creative Commons reuse grant. The survey organizes three asset tiers by the production lifecycle and reviews geometric, appearance, usability and physics-oriented evaluation. It highlights gaps between plausible images and engine-ready assets rather than demonstrating a new end-to-end engine run. No model, asset or evaluation was retrieved or run."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2609-04500",
+    "title": "STyMo: Fast and Controllable Few-Shot Motion Style Transfer",
+    "description": "Separates static posture and dynamic motion style for few-shot motion transfer with regional controls and contact optimization.",
+    "authors": "Jose Luis Ponton, Alexander Winkler, Ladislav Kavan, Yuting Ye, Petr Kadlecek",
+    "year": 2026,
+    "publication": "ACM Transactions on Graphics 45(4), article 95 (2026); arXiv v1",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Motion style transfer",
+      "Motion authoring",
+      "Contact optimization"
+    ],
+    "url": "https://arxiv.org/abs/2609.04500v1",
+    "arxivId": "2609.04500",
+    "pdfUrl": "https://arxiv.org/pdf/2609.04500v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2609.04500v1"
+      },
+      {
+        "label": "Publisher DOI",
+        "url": "https://doi.org/10.1145/3811356"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned manuscript and experiments",
+        "url": "https://arxiv.org/html/2609.04500v1"
+      }
+    ],
+    "classification": "Animation authoring research with offline contact optimization, not a validated real-time engine pipeline.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author implementation source",
+          "url": "https://github.com/facebookresearch/STyMo/tree/1b9a1b064063369f275111addce424e8337f04b8",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT (original software only)",
+            "url": "https://github.com/facebookresearch/STyMo/blob/1b9a1b064063369f275111addce424e8337f04b8/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://joseluisponton.com/stymo-project-page/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2609.04500v1"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1145/3811356"
+        },
+        {
+          "label": "Pinned author implementation source",
+          "url": "https://github.com/facebookresearch/STyMo/tree/1b9a1b064063369f275111addce424e8337f04b8"
+        },
+        {
+          "label": "Author project",
+          "url": "https://joseluisponton.com/stymo-project-page/"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Authors report 1.8 ± 0.6 minutes of training per style and foot sliding 0.05 with offline contact optimization versus 0.37 without it on their chosen benchmark; diversity comparisons are not universal quality rankings.",
+        "Extreme out-of-distribution motion and short examples remain limitations. True online contact optimization is future work. Original MIT source does not establish separate motion data or model rights. No independent inference, animation export or engine runtime was performed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2510-04862",
+    "title": "Video Game Level Design as a Multi-Agent Reinforcement Learning Problem",
+    "description": "Uses shared-policy, shared-reward tile-editing agents to parallelize procedural game level design.",
+    "authors": "Sam Earle, Zehua Jiang, Eugene Vinitsky, Julian Togelius",
+    "year": 2025,
+    "publication": "AIIDE 2025 technical paper; arXiv v1",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Procedural level generation",
+      "Multi-agent RL",
+      "Heuristic evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2510.04862v1",
+    "arxivId": "2510.04862",
+    "pdfUrl": "https://arxiv.org/pdf/2510.04862v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2510.04862v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned manuscript and experiments",
+        "url": "https://arxiv.org/html/2510.04862v1"
+      }
+    ],
+    "classification": "Procedural generation and heuristic evaluation study, not an assessment of human enjoyment.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author implementation source",
+          "url": "https://github.com/smearle/pcgrl-jax/tree/849e242aa47a0e07caf73ae4b50cbe5494573fa9",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0 (original code only)",
+            "url": "https://github.com/smearle/pcgrl-jax/blob/849e242aa47a0e07caf73ae4b50cbe5494573fa9/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2510.04862v1"
+        },
+        {
+          "label": "Pinned author implementation source",
+          "url": "https://github.com/smearle/pcgrl-jax/tree/849e242aa47a0e07caf73ae4b50cbe5494573fa9"
+        }
+      ],
+      "notes": [
+        "Paper CC0 1.0. Authors report 10 training seeds and 50 evaluation episodes per setting; one-to-three agents improve mean heuristic reward from 46.30 to 62.57 on fixed width 16 and from 68.36 to 88.43 on random width 32.",
+        "These are heuristic values, not pass rates or human preferences. Current pinned Apache-2.0 source is not established as the exact experiment revision; no data, training, game or benchmark was run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2503-18748",
+    "title": "Simulation-Driven Balancing of Competitive Game Levels with Reinforcement Learning",
+    "description": "Balances competitive game maps through level generation, reinforcement learning edits and repeated simulated matches.",
+    "authors": "Florian Rupp, Manuel Eberhardinger, Kai Eckert",
+    "year": 2024,
+    "publication": "IEEE Transactions on Games 16(4), 903–913 (2024); arXiv v1",
+    "referenceType": "journal-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Game balance",
+      "Procedural levels",
+      "Simulation uncertainty"
+    ],
+    "url": "https://arxiv.org/abs/2503.18748v1",
+    "arxivId": "2503.18748",
+    "pdfUrl": "https://arxiv.org/pdf/2503.18748v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2503.18748v1"
+      },
+      {
+        "label": "Publisher DOI",
+        "url": "https://doi.org/10.1109/TG.2024.3399536"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned manuscript and experiments",
+        "url": "https://arxiv.org/html/2503.18748v1"
+      }
+    ],
+    "classification": "Simulation-based balancing under a specific scripted policy cohort, not verified human fairness.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Author-linked public implementation (license unspecified)",
+          "url": "https://github.com/FlorianRupp/pcgrl-simulation-driven-balancing/tree/588ca2c069643d450b559e40c8bb5b17856aeb22",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "License not established"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2503.18748v1"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1109/TG.2024.3399536"
+        },
+        {
+          "label": "Author-linked public implementation (license unspecified)",
+          "url": "https://github.com/FlorianRupp/pcgrl-simulation-driven-balancing/tree/588ca2c069643d450b559e40c8bb5b17856aeb22"
+        }
+      ],
+      "notes": [
+        "Author preprint CC BY 4.0. Level generation and swap-based balancing use two-player Neural MMO scripted forage-game simulations. Authors select 14 repetitions after examining 500 levels up to 30 runs, using a threshold on adjacent sample win-rate deviation.",
+        "One task and policy cohort with noisy outcomes cannot establish human fairness or general competitive balance. Public author-linked repository license was not established; no claim of open-source software, no independent run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2610-04253",
+    "title": "Spec2Game: Can LLMs Generate Complete Playable Games from Detailed Specifications?",
+    "description": "Evaluates game generation from detailed specifications across executability, specification fidelity and quality dimensions.",
+    "authors": "Yixue Cai, Yuzhe Zhao, Hanxiang Chao, Qingsen Ma, Ziheng Xiong, Jinhu Qi, Irwin King",
+    "year": 2026,
+    "publication": "arXiv preprint v1 (2026-10-03)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Game generation",
+      "Specification fidelity",
+      "Benchmark evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2610.04253v1",
+    "arxivId": "2610.04253",
+    "pdfUrl": "https://arxiv.org/pdf/2610.04253v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2610.04253v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned manuscript and experiments",
+        "url": "https://arxiv.org/html/2610.04253v1"
+      }
+    ],
+    "classification": "Fixed open-loop generation benchmark, not an evaluation of iterative agent repair or player enjoyment.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author benchmark source",
+          "url": "https://github.com/Aurora1094/Spec2Game-Bench/tree/428ee5c87c0b2df8f9b34b70f422b5d7d191f8bb",
+          "kind": "benchmark",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0 (original code only)",
+            "url": "https://github.com/Aurora1094/Spec2Game-Bench/blob/428ee5c87c0b2df8f9b34b70f422b5d7d191f8bb/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2610.04253v1"
+        },
+        {
+          "label": "Pinned author benchmark source",
+          "url": "https://github.com/Aurora1094/Spec2Game-Bench/tree/428ee5c87c0b2df8f9b34b70f422b5d7d191f8bb"
+        }
+      ],
+      "notes": [
+        "ArXiv non-exclusive distribution license, not a Creative Commons reuse grant. Authors report 15 families, 150 tasks, 14 LLMs and 3,330 projects; the four-stage open-loop design provides no execution feedback or semantic repair. Executability is distinct from specification fidelity; D4 excludes fun, novelty and difficulty.",
+        "Author human-score Spearman correlations are .779 for D2 (N=243), .564 for D4 (N=295) and .692 for aligned D4 (N=295), not pass rates. Original Apache-2.0 benchmark code does not clear task, dataset or generated game assets. No game generation or evaluation was run independently."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2610-07666",
+    "title": "SENSE: State-aware Emotion Navigation Storytelling Engine",
+    "description": "Uses state-aware emotion navigation to steer interactive narrative paths and evaluate affective story outcomes.",
+    "authors": "Yi Xia, Pablo Carrasco Velo, Mudit Paliwal, Ibrahim Khan, Yifan Geng, Mustafa Can Gursesli, Juho Hamari, Ruck Thawonmas",
+    "year": 2026,
+    "publication": "IEEE Transactions on Games, Early Access (2026), 1–11; arXiv v1",
+    "referenceType": "journal-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Interactive narrative",
+      "Emotion navigation",
+      "Narrative evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2610.07666v1",
+    "arxivId": "2610.07666",
+    "pdfUrl": "https://arxiv.org/pdf/2610.07666v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2610.07666v1"
+      },
+      {
+        "label": "Publisher DOI",
+        "url": "https://doi.org/10.1109/TG.2026.3733998"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned manuscript and experiments",
+        "url": "https://arxiv.org/html/2610.07666v1"
+      }
+    ],
+    "classification": "Interactive narrative research with judge-based and small human evaluations; source release not independently established.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "unverified",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2610.07666v1"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1109/TG.2026.3733998"
+        }
+      ],
+      "notes": [
+        "ArXiv non-exclusive distribution license, not Creative Commons. Author Table I route yields 226 full, 99 baseline and 94 ablated; top-three per-route evaluations include 54 full/ablated and 43 baseline with generation/script errors. These route yields are not interchangeable with quality scores.",
+        "Judge-based emotional evaluation and 18 human participants give directional evidence, with comparable enjoyment and limitations for literary quality, pose and arousal. Manuscript mentions a repository, but source availability and license were not independently established; no implementation, narrative program or evaluation was run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2508-09860",
+    "title": "Human-Aligned Procedural Level Generation Reinforcement Learning via Text-Level-Sketch Shared Representation",
+    "description": "VIPCGRL learns shared text, level and sketch representations for instruction-aligned procedural map generation.",
+    "authors": "In-Chang Baek, Seoyoung Lee, Sung-Hyun Kim, Geumhwan Hwang, KyungJoong Kim",
+    "year": 2026,
+    "publication": "IEEE Transactions on Games (2026); arXiv v2 (2026-07-17)",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Text-conditioned level generation",
+      "Procedural content",
+      "Human alignment"
+    ],
+    "url": "https://arxiv.org/abs/2508.09860v2",
+    "arxivId": "2508.09860",
+    "pdfUrl": "https://arxiv.org/pdf/2508.09860v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2508.09860v2"
+      },
+      {
+        "label": "Publisher DOI",
+        "url": "https://doi.org/10.1109/TG.2026.3713793"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned manuscript and experiments",
+        "url": "https://arxiv.org/html/2508.09860v2"
+      }
+    ],
+    "classification": "Small tile-level generation and user-rating study, not verified gameplay fun or broad genre generalization.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author implementation source",
+          "url": "https://github.com/bic4907/VIPCGRL/tree/1f09ccffe3bba59ec4ac50a090ae3d7b09a087fb",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0 (original code only)",
+            "url": "https://github.com/bic4907/VIPCGRL/blob/1f09ccffe3bba59ec4ac50a090ae3d7b09a087fb/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2508.09860v2"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1109/TG.2026.3713793"
+        },
+        {
+          "label": "Pinned author implementation source",
+          "url": "https://github.com/bic4907/VIPCGRL/tree/1f09ccffe3bba59ec4ac50a090ae3d7b09a087fb"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Authors report 26 human participants, 20 balanced instructions and seven-point ratings: human-like score 4.06 versus 2.81/2.90, text alignment 4.25 versus 3.41; five seeds and 1,360 conditions tested with ten random initializations. Questionnaire and reported Welch tests are not whole-game playtesting.",
+        "The sketches are procedurally generated, not human drawings; frozen encoder and 16x16 tile task limit generality. Apache-2.0 original source does not establish rights for separate data or Zelda-derived designs. No datasets, models, game or experiments were retrieved or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2509-23607",
+    "title": "ZeroScene: A Zero-Shot Framework for 3D Scene Generation from a Single Image and Controllable Texture Editing",
+    "description": "Reconstructs object instances and scene layout from one image, then applies controllable texture and material editing.",
+    "authors": "Xiang Tang, Ruotong Li, Xiaopeng Fan",
+    "year": 2026,
+    "publication": "Computer Graphics Forum 45(2), e70419 (Eurographics 2026); arXiv v2",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "3D scene generation",
+      "Texture editing",
+      "PBR materials"
+    ],
+    "url": "https://arxiv.org/abs/2509.23607v2",
+    "arxivId": "2509.23607",
+    "pdfUrl": "https://arxiv.org/pdf/2509.23607v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2509.23607v2"
+      },
+      {
+        "label": "Publisher DOI",
+        "url": "https://doi.org/10.1111/cgf.70419"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned manuscript and experiments",
+        "url": "https://arxiv.org/html/2509.23607v2"
+      }
+    ],
+    "classification": "Offline 3D scene generation research, not real-time rendering or established engine-ready asset production.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://xdlbw.github.io/ZeroScene/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2509.23607v2"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1111/cgf.70419"
+        },
+        {
+          "label": "Author project",
+          "url": "https://xdlbw.github.io/ZeroScene/"
+        }
+      ],
+      "notes": [
+        "ArXiv non-exclusive distribution license, not Creative Commons. Authors report object/scene Chamfer distances .0163/.0137 and F-scores 79.35/83.21 under their evaluation dataset; approximately 300 seconds of offline scene synthesis, not game frame rate.",
+        "Limits include small indoor scenes, severe occlusion, natural backgrounds and challenging materials such as fabric, fur and glass. No confirmed released implementation, model/data license, independent inference or engine import."
+      ]
+    }
   }
 ]

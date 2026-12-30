@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **816 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **819 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -27,11 +27,11 @@
 
 - [1. 编程智能体](#agents) — 26 项资源
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 14 项资源
-- [3. 引擎与渲染](#engines) — 130 项资源
+- [3. 引擎与渲染](#engines) — 132 项资源
 - [4. 2D 美术与精灵](#2d) — 321 项资源
 - [5. 3D 资产与动画](#3d) — 160 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 98 项资源
+- [7. 游戏生成与设计](#production) — 99 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -397,6 +397,8 @@ GDevelop 5 桌面编辑器内置该服务。在项目中允许 AI 代理连接�
 | [LÖVE](https://love2d.org/) | 用 Lua 的加载、更新和绘制回调制作 2D 游戏。 | 工具与平台 | 代码开发 / 场景 |
 | [Renew Engine](https://github.com/renew-engine/renew) · 2026 | 具备定点仿真、无界面命令行与 MCP 的 Rust 游戏引擎。 | 工具与平台 | 代码开发 / 测试验证 / 运行时 AI |
 | [RPG Reactor](https://github.com/Psychronic-Games/RPGReactor) · 2026 | 面向熟悉 MV/MZ 式地图、事件与数据库的开源 RPG 编辑器和运行时，支持 2D 与 3D 渲染。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
+| [Shuyi Engine](https://github.com/ibasho-corp/shuyi-engine) · 2026 | 面向智能体的 Rust 引擎，用于确定性网格二维像素游戏。 | 工具与平台 | 代码开发 / 测试验证 |
+| [BrioJS Core](https://github.com/brio-js/core) · 2026 | 网页二维与三维游戏引擎，支持种子模拟、显式步进及可序列化检查点。 | 工具与平台 | 代码开发 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -442,6 +444,18 @@ Apache-2.0 v0.3.0 源码提供固定步长 Q47.16 仿真、Vulkan 渲染与 JSON
 MIT v0.99.8.7 原始代码包含 NW.js 编辑器、PixiJS 8 与 Three.js 渲染器、互补 MV/MZ 插件层及旧版工程导入。固定版本状态文件明确单独场景不能证明整游戏兼容性，弱 GPU 及回退路径仍需验证。作者发布 CI 九项 Node 与检查任务通过；第三方工程、资产及插件条款另行适用。作者 itch 提供免费自愿支持。未下载或运行二进制、示例工程、模型或运行时。
 
 标签: `RPG` · `Editor` · `Compatibility` · `Three.js`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned source release](https://github.com/Psychronic-Games/RPGReactor/tree/eae1596446908d415232c25a427df7daec86479a) · [MIT original code license](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/LICENSE) · [Pinned compatibility status](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/docs/STATUS.md) · [第三方声明](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/THIRD_PARTY_NOTICES.md) · [Author CI](https://github.com/Psychronic-Games/RPGReactor/actions/runs/52207241403) · [Author distribution](https://psychronic.itch.io/rpg-reactor)
+
+**[Shuyi Engine](https://github.com/ibasho-corp/shuyi-engine)**
+
+作者工作区 v0.1.1 支持图块网格回合制或实时像素游戏、种子输入、CLI/MCP 及无界面测试。精确作者 CI 通过跨平台、WASM、渲染、确定性及 MCP 任务；Indexes 跳过。自由移动、摄像机及非像素平滑二维效果属于计划，而非当前功能。原始引擎采用 MIT OR Apache-2.0；OFL 字体、第三方资产及依赖另有条款。未获取或运行游戏、资产及运行时。
+
+标签: `Rust` · `Deterministic tests` · `Grid games` · `MCP`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/ibasho-corp/shuyi-engine/tree/8868937ee9fdc17d7c5d09060cd7425642e3056d) · [MIT original code license](https://github.com/ibasho-corp/shuyi-engine/blob/8868937ee9fdc17d7c5d09060cd7425642e3056d/LICENSE-MIT) · [Apache-2.0 alternative code license](https://github.com/ibasho-corp/shuyi-engine/blob/8868937ee9fdc17d7c5d09060cd7425642e3056d/LICENSE-APACHE) · [Third-party assets and notices](https://github.com/ibasho-corp/shuyi-engine/blob/8868937ee9fdc17d7c5d09060cd7425642e3056d/THIRD_PARTY_ASSETS.md) · [Exact author CI](https://github.com/ibasho-corp/shuyi-engine/actions/runs/52392360234)
+
+**[BrioJS Core](https://github.com/brio-js/core)**
+
+作者 v0.4.1 提供 WebGL2 与 Canvas2D 渲染、glTF 路径、手动步进与快照。精确作者 CI 九项通过，包括 Chromium 浏览器端到端检查、Node 22/24 及五个下游项目。纯 Node 无界面执行、WebGPU 与 LOD 尚在规划；伴随 MCP beta 仅含 brio_project_info，而非完整创作能力。原始代码采用 MIT，并保留改编 Three.js/Godot 的署名；零运行时依赖不代表上游版权已消除。未运行引擎、软件包或游戏。
+
+标签: `WebGL2` · `Replay` · `Checkpoints` · `Game engine`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/brio-js/core/tree/599aff717a86aeef7796693ab61f15fe45708d39) · [MIT original code license](https://github.com/brio-js/core/blob/599aff717a86aeef7796693ab61f15fe45708d39/LICENSE.txt) · [Proposed MCP authoring architecture](https://github.com/brio-js/core/blob/599aff717a86aeef7796693ab61f15fe45708d39/docs/architecture/MCP_GAME_AUTHORING.md) · [Companion MCP beta (one tool)](https://github.com/brio-js/mcp/tree/413c18549614bad97634cb99126b7b5c244c4cbf) · [Exact author CI](https://github.com/brio-js/core/actions/runs/52278062230)
 
 </details>
 
@@ -6852,6 +6866,7 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 | [The Level Design Book · 社区关卡设计 Skill](https://github.com/OpenEnvision/GameMap/tree/main/docs/skills/level-design) · 2026 | 基于 The Level Design Book 的非官方通用技能包，覆盖关卡简报、灰盒、遭遇、引导和基于试玩记录的评审。 | 工具与平台 | 需求规划 / 场景 / 测试验证 / 发布 |
 | [Wharton Game Development Skillset](https://github.com/wharton-generative-ai-labs/gamedev-skillset) · 2026 | 覆盖游戏愿景、灰盒、内容、视觉、打磨和交付的分阶段智能体技能集。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 测试验证 / 发布 |
 | [MAGA (Make Any Game Advanced)](https://github.com/lidge-jun/maga) · 2026 | 具备发布前试玩循环及许可证检查的跨引擎游戏智能体技能。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 / 发布 |
+| [Godot Gamestudio](https://github.com/schmoenraad/godot-gamestudio) · 2026 | 协调制作、审阅与质检智能体角色的受监督 Godot 游戏开发工作流。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -6877,6 +6892,12 @@ MIT v1.0.0 作者仓库描述六个明确验收循环，包括先灰盒手感后
 MIT v1.4.0 源码包含开发技能、发布前检查及网页试玩循环验证。作者核心及 arcade CI 报告通过，但内容哈希排除 starter/dist，不能证明实际发布包一致或完整通关。未运行安装器、游戏或作者工作流。
 
 标签: `Agent skills` · `Game QA` · `Provenance`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned source](https://github.com/lidge-jun/maga/tree/c61bc83274566cb1323809eed9b258c0bb1be1a4) · [MIT code license](https://github.com/lidge-jun/maga/blob/c61bc83274566cb1323809eed9b258c0bb1be1a4/LICENSE) · [Author core CI](https://github.com/lidge-jun/maga/actions/runs/52322506574) · [Author arcade CI](https://github.com/lidge-jun/maga/actions/runs/52322506511)
+
+**[Godot Gamestudio](https://github.com/schmoenraad/godot-gamestudio)**
+
+固定作者源码组织分阶段里程碑、审阅和可恢复流程。精确作者验证 CI 安装 Godot 并测试适配器与发布归档。作者单样例试点测量确切角色 ID（Codex/Gemini 从 0/3 到 3/3），不是通用规划表现；视觉夹具中 Codex 两组均通过，耗时 266.9 对 446.8 秒，Gemini 两组均失败，Claude/Kimi 无定论。不证明普遍质量或速度提升。原始源码 Apache-2.0，可选集成及捆绑 MIT 署名另行区分；拟议 Pro 功能不是 Community 当前实现。未安装或运行编辑器、基准及程序。
+
+标签: `Godot` · `Agent roles` · `Review` · `QA`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/schmoenraad/godot-gamestudio/tree/9cab0e3b2ab3934e29d5735070657d78e91c253d) · [Apache-2.0 original code license](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/LICENSE) · [Original sources and third-party credits](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/SOURCES.md) · [Author single-fixture pilot](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/docs/benchmark-results/2026-06-14-pilot.md) · [Exact author CI](https://github.com/schmoenraad/godot-gamestudio/actions/runs/28114134907)
 
 </details>
 
