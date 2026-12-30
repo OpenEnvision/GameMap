@@ -4,6 +4,40 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：12 月 29 日审阅的四款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- West Village — Sled Run：[来源](https://anotherstory.itch.io/west-village-sled-run)，[原图](https://img.itch.zone/aW1hZ2UvNTYzMTYwOS8zNDAyMzAzMS5qcGc=/original/plD%2B0%2F.jpg), 审阅日期 2026-12-29。项目及截图复用权未知，仅作者网页，未独立运行；竖屏完整保留不裁，不提供现实运动/雪橇/驾驶指导。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/west-village-sled-run.webp)。原图 SHA-256 `7c601ea5a5d026f57c9e2c7823f8231d4dac5b4ed9913fcf77d2510657536e0d`；审核帧 SHA-256 `e59c850335709385e084f92faa775fd816c23efc9caea1d71896a0685b0b2abd`。
+- Ridge Rush：[来源](https://yiixiixy.itch.io/ridge-rush)，[原图](https://img.itch.zone/aW1hZ2UvNTU5ODYwMS8zMzgxMjc2MC5qcGc=/original/Cvp3iK.jpg), 审阅日期 2026-12-29。项目及截图复用权未知，网页未独立运行，不提供现实骑行/安全/驾驶指导，不获取音频。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/ridge-rush.webp)。原图 SHA-256 `281d8ef8531858bd637cf3134c970425cf46f1bde3874d2fec13cf3c380dc060`；审核帧 SHA-256 `57c187f7dcda55cb7c33463f5c06cc9553358dac5931893a1116d5e3a7cc57ca`。
+- Made of Us：[来源](https://usama-gamedev.itch.io/made-of-us)，[原图](https://img.itch.zone/aW1hZ2UvNTY2MjE0OC8zNDIyODc4My5wbmc=/original/LoAJN2.png), 审阅日期 2026-12-29。项目及截图复用权未知，Windows官方下载包仅元数据，未运行或连设备；无现实机器人、工程或解谜指导。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/made-of-us.webp)。原图 SHA-256 `50615dab7a936ab8f576ce2b49c5ce6cb618baecbab9abf2b6c0e71bd9a6a391`；审核帧 SHA-256 `f070602dad0b51ceda1e675e6115b053c718897946f9f34ee2885bc97ecda8be`。
+- MAGNET — Magnetic Arena：[来源](https://popstorm.itch.io/magnet)，[原图](https://img.itch.zone/aW1hZ2UvNTYwNTIwMy8zMzkwMDM2My5wbmc=/original/Kc4Ze8.png), 审阅日期 2026-12-29。项目及截图复用权未知，官方Windows67MB仅下载元数据，未运行或连设备；作者说明原生游戏分屏非拼图，无现实机器人控制、实现、武器或战术指导。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/magnet.webp)。原图 SHA-256 `2a08459d3792fc607f827996941dc9f0388142e3bcd522708c5fbf805639cbb3`；审核帧 SHA-256 `25c6706940dc9bde83808acf931c71018d4cc03e80f3528edbca5fa904c971dc`。
+
+## 游戏截图：12 月 29 日审阅的两款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Borrowed Wings：[来源](https://erionmeshi.itch.io/borrowed-wings)，[原图](https://img.itch.zone/aW1hZ2UvNTU5OTA3OS8zMzgxNTc0Ny5wbmc=/original/kRLiyY.png), 审阅日期 2026-12-29。项目及截图复用权未知，仅保留原作者署名，不推断更广复用权。未获取声音。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/borrowed-wings-erionmeshi.webp)。原图 SHA-256 `e46178a825b18ea6b73b89c07ec549aa75ab0b38a9fe3e43702dc7fdf6c8e3ac`；审核帧 SHA-256 `f1c669d2a7cab3ee8a94ef83002719f570466aa466bc5361d81639292fafbf0d`。
+- LATE：[来源](https://coffeetigergames.itch.io/late)，[原图](https://img.itch.zone/aW1hZ2UvNTU0MzkyOC8zMzQ3MjkwNi5wbmc=/original/JcleBf.png), 审阅日期 2026-12-29。项目及截图复用权未知，仅保留原作者署名，不推断更广复用权。未获取声音。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/late-coffee-tiger-games.webp)。原图 SHA-256 `dade15f95a87c3f98c7dd34ea7c337606a676601ccb4da169c95bf266bb26f82`；审核帧 SHA-256 `60cf4146a922bb2a9a4213ea9d93d248fdebf41180258be692d1c65d6426b9b0`。
+
+## 游戏截图：12 月 29 日审阅的三款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Cozy Town：[来源](https://grab3d.itch.io/cozy-town)，[原图](https://img.itch.zone/aW1hZ2UvNTQ5OTYxNC8zMzE2OTg2NS5wbmc=/original/ZJFSIb.png), 审阅日期 2026-12-29。项目与截图复用权未知；作者独立发布City Builder Pack模型为CC0，不能推断整个游戏或截图许可，不推断更广复用权。未获取声音。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/cozy-town-grab3d.webp)。原图 SHA-256 `681482f16ffb9c7df7d290f5f7d8b99d9c3bb4d429404f0010f0c877ec7a7ed6`；审核帧 SHA-256 `9c46f93f5f50eadc3ac4404276a30bc9ea8f16e0e46cb05dec8038643adb82f0`。
+- Bezel：[来源](https://sprite123.itch.io/bezel)，[原图](https://img.itch.zone/aW1hZ2UvNTQ3OTM1NC8zMzEwMzM5MC5qcGc=/original/dw5KSE.jpg), 审阅日期 2026-12-29。项目及截图复用权未知（作者仓库根LICENSE路径未找到），README单独署名OFL字体及CC0贴图音效；未获取原创音乐，不推断更广权利。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/bezel-sprite123.webp)。原图 SHA-256 `956386dbe1a5345827f62f329e82c61395ffdc9eaaab75e374e4e3e71e16fdea`；审核帧 SHA-256 `cc2655c98cc9d10b3a9f517c18e1e87bf8c76e80a7c4bd97c902751f23dda20c`。
+- Mirror Worlds：[来源](https://ali3fx.itch.io/mirror-worlds)，[原图](https://img.itch.zone/aW1hZ2UvNTUzNDQzNS8zMzQwMjcwNC5qcGc=/original/RK1eUY.jpg), 审阅日期 2026-12-29。项目及截图复用权未知。作者独立署名Kenney家具食物节庆套件CC0、Kay Lousberg的KayKit Adventurers CC0、BlenderZone的Toon Trooper CGTrader royalty-free、Fraunces/Montserrat OFL及Kenney声音CC0，不推断整体授权。未获取原创音乐。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/mirror-worlds-ali3fx.webp)。原图 SHA-256 `0d4500f0e5fb88ef24d0e53d001e69dc8a11de9e6fbe925b36bbc6b63667da3f`；审核帧 SHA-256 `16030d1317c2a14213216da7857137d7cd47c7802e28c46acda16d8f7703c6d7`。
+
+## 游戏截图：12 月 29 日审阅的五款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Tiny Planet Airship Captain (Demo)：[来源](https://dysnaut.itch.io/tiny-planet-airship-captain-demo)，[原图](https://img.itch.zone/aW1hZ2UvNTU3MDY2MS8zMzYzNDgxMy5wbmc=/original/rcW6b%2B.png), 审阅日期 2026-12-29。项目整体许可未知，不推断通用复用；未独立运行/音频，不提供现实飞行、天气或航空操作指南。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/tiny-planet-airship-captain-demo.webp)。原图 SHA-256 `ef5ed156e7f43ef60f2eedc12662f7085be31b19c67ee1f6413695a4c4ad058d`；审核帧 SHA-256 `b98e3780e9b1a4c63acbb37a2861f31cbd4b65b7639e6079252f29e709dc9654`。
+- Kelesta：[来源](https://jjgameslv.itch.io/kelesta)，[原图](https://img.itch.zone/aW1hZ2UvNTYxMjUxOC8zMzg5OTA4OS5qcGc=/original/hNufZF.jpg), 审阅日期 2026-12-29。项目整体许可未知，不推断通用复用；网页未独立运行，不提供实际工程、航天、求生或设备指引。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/kelesta.webp)。原图 SHA-256 `239d654059ad354254696e093564e55bb530e47448efe518029235eb5525b0d4`；审核帧 SHA-256 `58cd5ed2a6314836dfd2d126b61b03a599469ac3d59302bde4169c14eadba622`。
+- Arbore：[来源](https://nikyinthesky.itch.io/arbore)，[原图](https://img.itch.zone/aW1hZ2UvNTYwMjgzNS8zMzgzODUzMS5qcGc=/original/73L%2FKS.jpg), 审阅日期 2026-12-29。项目整体许可未知，不推断通用复用；未独立运行、上传音乐或访问文件，不提供现实工程、动物、觅食建议。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/arbore.webp)。原图 SHA-256 `ae365327300046bca134ad2a08a841d35edba3797c2e6d238e1e4f18b2ea0934`；审核帧 SHA-256 `ffa59c508e6655f9d1c10a4e0e501cc3f4e9a6e8dc4f531bfdd9ab98094e66db`。
+- Pip and the Golden Soufflé：[来源](https://polypuck.itch.io/golden-souffle)，[原图](https://img.itch.zone/aW1hZ2UvNTU5NTg3MC8zMzc5NTkxNC5qcGc=/original/KUaHs7.jpg), 审阅日期 2026-12-29。项目整体许可未知，不推断通用复用；网页未独立运行，无实际食物、动物、野外植物、烹饪或火源建议。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/golden-souffle.webp)。原图 SHA-256 `fa813f92910865e58c4b6a86cfd741c9a2bc922cc17ebb36b43c36c1fbc65aed`；审核帧 SHA-256 `ecc0b7f0bb5a17ad136e8e406b202a7cbeab994a317fe0196fbc22567ebc55fa`。
+- Isobloom：[来源](https://sinecure.itch.io/isobloom)，[原图](https://img.itch.zone/aW1hZ2UvNTQ4NjkzMC8zMzA4Nzk3MS5qcGc=/original/%2Bh8ZtU.jpg), 审阅日期 2026-12-29。项目及截图复用权未知，不推断通用复用；Windows官方下载包仅元数据，未取得其他平台包，未独立运行或获取音频。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/isobloom.webp)。原图 SHA-256 `1a383fca46a3870d5c184d2d5faf44ca3271964963a2be3a1851dcaea1210a42`；审核帧 SHA-256 `e7eec543def325ba706a859acb0f3da621dcfc422666af63ab863191f4b65dd0`。
+
 ## 游戏截图：12 月 29 日审阅的一款游戏作者截图
 
 作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。

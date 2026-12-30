@@ -1750,4 +1750,22 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "chessbeat-rubichron": ["claude-model"],
 
   "boop-rally": ["other"],
+
+  "tiny-planet-airship-captain-demo": ["other"],
+  "kelesta": ["claude-model"],
+  "arbore": ["other"],
+  "golden-souffle": ["other"],
+  "isobloom": ["other"],
+
+  "cozy-town-grab3d": ["other"],
+  "bezel-sprite123": ["other"],
+  "mirror-worlds-ali3fx": ["other"],
+
+  "borrowed-wings-erionmeshi": ["other"],
+  "late-coffee-tiger-games": ["other"],
+
+  "west-village-sled-run": ["other"],
+  "ridge-rush": ["chatgpt"],
+  "made-of-us": ["other"],
+  "magnet": ["other"],
 };
