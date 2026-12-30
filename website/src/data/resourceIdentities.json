@@ -8571,5 +8571,32 @@
     "logoSourceUrl": null,
     "notes": "Credit repository maintainer schmoenraad; the generic Apache-2.0 license does not identify a holder. No logo or reference asset is adopted.",
     "sha256": null
+  },
+  "just-add-z": {
+    "organization": "lurkar",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/lurkar/just-add-z/blob/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit lurkar as named in the pinned original MIT software license. Third-party assets, models and service terms remain separate; no logo or reference asset is adopted.",
+    "sha256": null
+  },
+  "gridlock-pixel-normalizer": {
+    "organization": "rt030627-rgb",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/rt030627-rgb/gridlock-/blob/1be67565587f2899eeb9be9522f9565562ba920f/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit rt030627-rgb as named in the pinned original MIT software license. Third-party assets, models and service terms remain separate; no logo or reference asset is adopted.",
+    "sha256": null
+  },
+  "polypix64": {
+    "organization": "Ilyas Syaf",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ilyassyaf/polypix64/blob/2d8935aabf27f66b5f1d04bdb5b737022a00d3db/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit Ilyas Syaf as named in the pinned original MIT software license. Third-party assets, models and service terms remain separate; no logo or reference asset is adopted.",
+    "sha256": null
   }
 }

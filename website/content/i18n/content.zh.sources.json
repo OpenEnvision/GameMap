@@ -22114,5 +22114,42 @@
     "description": "0d22ebf18ff6374f2e7168134e7cdbb10c149647680321ac4056a4696264bd54",
     "aiUse": "80fade5154cf921fa3a4f2a9b11797d8fb5697991ee84e8c491e5a1ef2adc4d1",
     "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "paper:paper-arxiv-2607-08741": {
+    "description": "ce317c979b4c914e1ed8098d56a1cd2687dccbd2bc9ee5ffddeac24904cf8146",
+    "classification": "18d2c2b12f7add447989a1b69d26f6ba8243e0f4c4ca686bd567cbbcc4587f5c",
+    "topics": "effb31cbf94957d926c8191609e25133c3e343dbb8d24d9d0d27fb1efafe0a9e"
+  },
+  "paper:paper-arxiv-2612-17732": {
+    "description": "428c8575620af283c043949c5c05b55112aa25c770b276c6bc24777f983c450a",
+    "classification": "198a2f7d673fe27862acc88b09deb37dc6946d99abfdffbda43a77a75a520638",
+    "topics": "e83cc2d57fa32343d2dd32941e591b1a3d73c9a627d069c14608b2da43886598"
+  },
+  "paper:paper-arxiv-2508-09193": {
+    "description": "e32dd2732ed2d3d8d11258f149cbce94e53fa09b18201edf6af67b3e3c7bcbc5",
+    "classification": "28aec23c5f9dac067534f91c73b39f16e158637de11c0e6ad0290bbc46fbb8f2",
+    "topics": "418dd502cedbc89341f5b6654e0b3cc287a2b9806c2633ce3185ececfc89f2fb"
+  },
+  "paper:paper-doi-10-1145-3763319": {
+    "description": "c0828401ca8f6d478f7bb870c68530d5a61a099f272e6311de0deea08c63b169",
+    "classification": "192f8681e75bbf619a4dca8d796759630ec8ba9736e19f61df8901d6ff6e9a6d",
+    "topics": "41f56366a4aa78e0a97fd6e3af6a29aeaecf745936775a1420d16d681b1460f1"
+  },
+  "paper:paper-doi-10-1145-3757376-3771385": {
+    "description": "b516caa75b6f2b5830ad58bdbdfdd5d59b4dfceb349a61c05841116839ce8d74",
+    "classification": "b5d5f8f231fd7c41400055225b47e8ebd628bc302cd119b9a41c77071464e555",
+    "topics": "0d647ee82f1c86f61c0e368ecb6ba42a184ef2e862300b31149e6c6436b99c6b"
+  },
+  "resource:just-add-z": {
+    "summary": "1ef966f1a9d939503347bccb9c1cd7561de3ceecd4b26583efbc75eb3536892e",
+    "detail": "aae183bddefb4ec88e8e5e1f10e8b90aa864f88ad8de2215f803eab4c1fad59f"
+  },
+  "resource:gridlock-pixel-normalizer": {
+    "summary": "c575a043cded5063cc51c66eeb73a5577485de15399ab289e72b35c169a7f997",
+    "detail": "bba6b7ad44356365378090626ae60abf75af4867f941292d1b88e21f21cbe414"
+  },
+  "resource:polypix64": {
+    "summary": "fe84186584c70653d00e397835c514ac57c0155c8462a2ce90bff638f01744be",
+    "detail": "ca4da51252ea4aa96e003e08388b05d717e600e8cc6ce1acc411ee603b679733"
   }
 }

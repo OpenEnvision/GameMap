@@ -3663,5 +3663,17 @@
   "resource:godot-gamestudio-schmoenraad": {
     "summary": "协调制作、审阅与质检智能体角色的受监督 Godot 游戏开发工作流。",
     "detail": "固定作者源码组织分阶段里程碑、审阅和可恢复流程。精确作者验证 CI 安装 Godot 并测试适配器与发布归档。作者单样例试点测量确切角色 ID（Codex/Gemini 从 0/3 到 3/3），不是通用规划表现；视觉夹具中 Codex 两组均通过，耗时 266.9 对 446.8 秒，Gemini 两组均失败，Claude/Kimi 无定论。不证明普遍质量或速度提升。原始源码 Apache-2.0，可选集成及捆绑 MIT 署名另行区分；拟议 Pro 功能不是 Community 当前实现。未安装或运行编辑器、基准及程序。"
+  },
+  "resource:just-add-z": {
+    "summary": "Claude Code 驱动的模型、绑定、动画、资产检查与导出工作区。",
+    "detail": "作者插件 v0.5.0 描述支持 GLB/FBX/USDZ 导出的本地三维资产流程。网页演示不含 AI 引擎；macOS beta 仅工作区而非本地 AI 引擎，本地 AI 生成需要 Windows/NVIDIA，付费 Tripo 为可选且另有账户凭据与费用。精确作者 macOS CI 通过工作区冒烟及插件验证／测试，不是 Windows GPU 引擎测试。作者 README 中较小显存数据来自同一 RTX 4090 填充显存模拟，而非独立多卡；测试仅单图／动作样例且 FLUX 未测。MIT 插件软件不涵盖独立模型、权重、动作资产与服务。未使用插件、媒体、模型、服务或运行时。"
+  },
+  "resource:gridlock-pixel-normalizer": {
+    "summary": "确定性的像素网格恢复、索引调色板清理与可编辑精灵图导出。",
+    "detail": "作者 v0.7.6 支持像素网格恢复、拓扑及调色板标准化、索引 PNG、Aseprite 与精灵图集输出，以及四个可选智能体工具。精确作者 Python 3.11/3.12 CI 通过测试、金标准摘要与许可审计；基准任务跳过。作者报告 Windows 已验证，而 macOS arm64 包仅 CI 构建且未人工验证；网页 WASM 可能更慢，批处理仅桌面端。原图及第三方权利不随 MIT 软件许可转移。未运行软件、网页演示，亦未编辑源图或媒体。"
+  },
+  "resource:polypix64": {
+    "summary": "以资产为先的像素美术工作区，以及清单驱动的精灵、图块和动画事件流程。",
+    "detail": "作者 v1.12.1 描述 Rust 工作室、CLI 与 MCP，通过 game.yaml 清单、资产缓存、稳定种子及帧事件绑定服务于下游 Phaser/Godot。资产清单不等于完整可玩游戏。精确作者 CI 通过网页编辑器恢复与 macOS、Windows、Linux 的 Rust 单元／集成及隔离发行包测试。作者图集声称使用 RTX 4060 笔记本 8 GB 本地生成，但不是独立复现的模型测试或 GPU CI。原始 MIT 软件、可选 Krea 2 社区许可限制、其他模型／LoRA／资产及服务条款独立。未获取或运行二进制程序、模型、数据、音频、视频、媒体或引擎。"
   }
 }

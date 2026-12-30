@@ -772,5 +772,142 @@
     ],
     "year": 2026,
     "verified": "2026-12-29"
+  },
+  {
+    "id": "just-add-z",
+    "name": "Just Add Z",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Claude Code-driven workspace for model, rig, animation, asset inspection and export.",
+    "detail": "Author plugin v0.5.0 describes local 3D asset workflows with GLB/FBX/USDZ exports. Browser demo excludes AI engines; macOS beta studio works without local AI engines, Windows/NVIDIA required for local AI generation, optional paid Tripo uses separate credentials and charges. Exact author macOS CI passed studio smoke and plugin validators/tests, not Windows GPU engine tests. Smaller-VRAM figures in the author README use memory filling on one RTX 4090 rather than distinct cards; one image/motion sample and FLUX untested. MIT plugin software does not license separate models, weights, motion assets or services. No plugin, media, model, service or runtime was used.",
+    "url": "https://github.com/lurkar/just-add-z",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/lurkar/just-add-z/tree/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec"
+      },
+      {
+        "label": "MIT original software license",
+        "url": "https://github.com/lurkar/just-add-z/blob/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec/LICENSE"
+      },
+      {
+        "label": "Plugin version manifest",
+        "url": "https://github.com/lurkar/just-add-z/blob/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec/.claude-plugin/plugin.json"
+      },
+      {
+        "label": "Exact author Mac CI",
+        "url": "https://github.com/lurkar/just-add-z/actions/runs/48483786663"
+      }
+    ],
+    "tags": [
+      "Character assets",
+      "Rigging",
+      "Animation",
+      "Asset inspection"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "gridlock-pixel-normalizer",
+    "name": "GridLock",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Deterministic pixel-art grid recovery, indexed palette cleanup and editable sprite export.",
+    "detail": "Author v0.7.6 provides pixel-grid recovery, topology and palette normalization, indexed PNG, Aseprite and spritesheet outputs, plus four optional agent tools. Exact author Python 3.11/3.12 CI passed tests, golden digest and license audit; benchmark job skipped. Author reports Windows verification, but macOS arm64 bundle is CI-built and not manually verified; browser WASM can be slower and batch is desktop-only. Source image and third-party rights remain independent of MIT software. No software, browser demo, source image or media was run or edited.",
+    "url": "https://github.com/rt030627-rgb/gridlock-",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/rt030627-rgb/gridlock-/tree/1be67565587f2899eeb9be9522f9565562ba920f"
+      },
+      {
+        "label": "MIT original software license",
+        "url": "https://github.com/rt030627-rgb/gridlock-/blob/1be67565587f2899eeb9be9522f9565562ba920f/LICENSE"
+      },
+      {
+        "label": "Package version manifest",
+        "url": "https://github.com/rt030627-rgb/gridlock-/blob/1be67565587f2899eeb9be9522f9565562ba920f/pyproject.toml"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/rt030627-rgb/gridlock-/actions/runs/52709473714"
+      },
+      {
+        "label": "Author Pages CI",
+        "url": "https://github.com/rt030627-rgb/gridlock-/actions/runs/52709473945"
+      }
+    ],
+    "tags": [
+      "Pixel art",
+      "Indexed palettes",
+      "Spritesheets",
+      "Deterministic export"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "polypix64",
+    "name": "PolyPix64",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Asset-first pixel-art studio and manifest-driven sprite, tile and animation-event workflow.",
+    "detail": "Author v1.12.1 describes a Rust studio, CLI and MCP with game.yaml manifest, generated asset cache, stable seeds and frame-event bindings for downstream Phaser/Godot. Asset manifests are not complete playable games. Exact author CI passed Web editor recovery and Rust unit/integration plus isolated release-binary tests on macOS, Windows and Linux. Author gallery reports local RTX 4060 laptop 8 GB generation, not part of independently reproduced model tests or GPU CI. Original MIT software, optional Krea 2 community-license restrictions, other model/LoRA/assets and service terms remain separate. No binary, model, data, audio, video, media or engine was retrieved or run.",
+    "url": "https://github.com/ilyassyaf/polypix64",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/ilyassyaf/polypix64/tree/2d8935aabf27f66b5f1d04bdb5b737022a00d3db"
+      },
+      {
+        "label": "MIT original software license",
+        "url": "https://github.com/ilyassyaf/polypix64/blob/2d8935aabf27f66b5f1d04bdb5b737022a00d3db/LICENSE"
+      },
+      {
+        "label": "Cargo version manifest",
+        "url": "https://github.com/ilyassyaf/polypix64/blob/2d8935aabf27f66b5f1d04bdb5b737022a00d3db/Cargo.toml"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/ilyassyaf/polypix64/actions/runs/48961158689"
+      },
+      {
+        "label": "Exact author release workflow",
+        "url": "https://github.com/ilyassyaf/polypix64/actions/runs/48961228141"
+      }
+    ],
+    "tags": [
+      "Pixel art",
+      "Asset manifests",
+      "Animation events",
+      "Sprite production"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

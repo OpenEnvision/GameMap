@@ -126,6 +126,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "openai-image-api",
           "agent-sprite-forge",
           "spritekiln-first-character",
+          "polypix64",
         ],
         check:
           "Drop the sprite into a level at its final size. Check the silhouette against both light and dark backgrounds.",
@@ -218,6 +219,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "phaser-texturepacker-walk-cycle",
           "spritekiln-first-character",
           "aseprite-batch-sprite-atlas",
+          "gridlock-pixel-normalizer",
         ],
         check:
           "Reload the atlas and frame metadata in the target engine. Pan the camera at fractional zoom to spot texture bleeding.",
@@ -325,6 +327,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "threejs-ccdik-hand-target",
           "threejs-morph-target-shapes",
           "unreal-game-animation-sample",
+          "just-add-z",
         ],
         check:
           "Retarget a walk and a turn. Compare foot contact, root motion and joint limits on the target skeleton.",

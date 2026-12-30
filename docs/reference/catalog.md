@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **819 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **822 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -28,8 +28,8 @@ This catalog lists **819 resources** across game engines, assets, coding agents,
 - [1. Coding agents](#agents) — 26 resources
 - [2. Engine & creation MCP servers](#engine-mcp) — 14 resources
 - [3. Engines & rendering](#engines) — 132 resources
-- [4. 2D art & sprites](#2d) — 321 resources
-- [5. 3D assets & animation](#3d) — 160 resources
+- [4. 2D art & sprites](#2d) — 323 resources
+- [5. 3D assets & animation](#3d) — 161 resources
 - [6. Audio & voice](#audio) — 40 resources
 - [7. Game creation & design](#production) — 99 resources
 - [8. Publishing](#publishing) — 27 resources
@@ -1500,6 +1500,8 @@ Tags: `Unity` · `URP` · `2D lighting` · `Sprites`. Source reviewed: 2026-12-0
 | [Unity Sprite Editor](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/sprite/use-editor) | Slice a sprite sheet into individual frames by grid size, row and column count, or transparent gaps. | Tools & platforms | Assets |
 | [Unity Light 2D](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-index/2dlight-properties) | Light selected sprite layers in Unity URP and control how scenery blocks a moving light. | Tools & platforms | Assets / Scenes |
 | [Godot GPUParticles2D](https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html) | Author a one-shot burst of GPU particles for a pickup, landing or impact in Godot. | Tools & platforms | Assets / Scenes |
+| [GridLock](https://github.com/rt030627-rgb/gridlock-) · 2026 | Deterministic pixel-art grid recovery, indexed palette cleanup and editable sprite export. | Tools & platforms | Assets / Testing |
+| [PolyPix64](https://github.com/ilyassyaf/polypix64) · 2026 | Asset-first pixel-art studio and manifest-driven sprite, tile and animation-event workflow. | Tools & platforms | Assets / Testing |
 | [PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp) | Generates pixel characters, animation, and seamless tilesets through API and MCP tools. | Tools & platforms | Assets / Scenes |
 | [Cavern](https://github.com/challacade/cavern) · 2026 | Complete 2D adventure game in Lua and LÖVE2D with browser playability (149 GitHub stars; MIT code license). | Tools & platforms | Coding / Assets / Runtime AI / Shipping |
 | [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) · 2026 | Flagship open-source tactical roguelike dungeon crawler playable online via browser/SSH or desktop (C++, GPLv2+). | Tools & platforms | Coding / Runtime AI / Shipping |
@@ -1821,6 +1823,18 @@ Tags: `2D lighting` · `Sprite shadows` · `Sorting layers` · `Unity URP`. Sour
 Add a GPUParticles2D node with a ParticleProcessMaterial. Enable One Shot and raise Explosiveness so the particles leave together. Adjust Lifetime to let the burst clear before the next pickup. Trigger the effect at the edge of the camera. If the particles disappear while still in view, regenerate the visibility rectangle in the Particles menu.
 
 Tags: `GPU particles` · `2D effects` · `One-shot bursts` · `Godot`. Source reviewed: 2026-12-12. Further reading: [Particle settings and visibility bounds](https://docs.godotengine.org/en/stable/classes/class_gpuparticles2d.html) · [Godot Engine license](https://godotengine.org/license/)
+
+**[GridLock](https://github.com/rt030627-rgb/gridlock-)**
+
+Author v0.7.6 provides pixel-grid recovery, topology and palette normalization, indexed PNG, Aseprite and spritesheet outputs, plus four optional agent tools. Exact author Python 3.11/3.12 CI passed tests, golden digest and license audit; benchmark job skipped. Author reports Windows verification, but macOS arm64 bundle is CI-built and not manually verified; browser WASM can be slower and batch is desktop-only. Source image and third-party rights remain independent of MIT software. No software, browser demo, source image or media was run or edited.
+
+Tags: `Pixel art` · `Indexed palettes` · `Spritesheets` · `Deterministic export`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/rt030627-rgb/gridlock-/tree/1be67565587f2899eeb9be9522f9565562ba920f) · [MIT original software license](https://github.com/rt030627-rgb/gridlock-/blob/1be67565587f2899eeb9be9522f9565562ba920f/LICENSE) · [Package version manifest](https://github.com/rt030627-rgb/gridlock-/blob/1be67565587f2899eeb9be9522f9565562ba920f/pyproject.toml) · [Exact author CI](https://github.com/rt030627-rgb/gridlock-/actions/runs/52709473714) · [Author Pages CI](https://github.com/rt030627-rgb/gridlock-/actions/runs/52709473945)
+
+**[PolyPix64](https://github.com/ilyassyaf/polypix64)**
+
+Author v1.12.1 describes a Rust studio, CLI and MCP with game.yaml manifest, generated asset cache, stable seeds and frame-event bindings for downstream Phaser/Godot. Asset manifests are not complete playable games. Exact author CI passed Web editor recovery and Rust unit/integration plus isolated release-binary tests on macOS, Windows and Linux. Author gallery reports local RTX 4060 laptop 8 GB generation, not part of independently reproduced model tests or GPU CI. Original MIT software, optional Krea 2 community-license restrictions, other model/LoRA/assets and service terms remain separate. No binary, model, data, audio, video, media or engine was retrieved or run.
+
+Tags: `Pixel art` · `Asset manifests` · `Animation events` · `Sprite production`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/ilyassyaf/polypix64/tree/2d8935aabf27f66b5f1d04bdb5b737022a00d3db) · [MIT original software license](https://github.com/ilyassyaf/polypix64/blob/2d8935aabf27f66b5f1d04bdb5b737022a00d3db/LICENSE) · [Cargo version manifest](https://github.com/ilyassyaf/polypix64/blob/2d8935aabf27f66b5f1d04bdb5b737022a00d3db/Cargo.toml) · [Exact author CI](https://github.com/ilyassyaf/polypix64/actions/runs/48961158689) · [Exact author release workflow](https://github.com/ilyassyaf/polypix64/actions/runs/48961228141)
 
 **[PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp)**
 
@@ -4977,6 +4991,7 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [Blender Asset MCP](https://github.com/yi00it/blender-asset-mcp) · 2026 | Local Blender MCP bridge for asset operations, previews and inspection. | Tools & platforms | Assets / Testing |
 | [charpipe](https://github.com/bakboem/ai-3d-character-pipeline) · 2026 | Character pipeline orchestration with explicit reconstruction and rigging handoff checks. | Tools & platforms | Assets / Testing |
 | [NB3 Cloth Physics](https://github.com/bakboem/nb3-cloth-physics) · 2026 | Three.js cloth implementation and source-level tests for approximate garment behavior. | Tools & platforms | Assets / Scenes / Testing |
+| [Just Add Z](https://github.com/lurkar/just-add-z) · 2026 | Claude Code-driven workspace for model, rig, animation, asset inspection and export. | Tools & platforms | Assets / Testing |
 | [Blender](https://github.com/blender/blender) | An open-source 3D creation suite for modeling, materials, rigging, animation, simulation, and rendering. | Tools & platforms | Assets / Scenes / Testing |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos's official Blender glTF 2.0 importer and exporter source, including validation and roundtrip tests. | Tools & platforms | Assets / Scenes / Testing / Shipping |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | Turns reference images into geometry and textures for 3D asset pipelines. | Tools & platforms | Assets |
@@ -5177,6 +5192,12 @@ Tags: `Character` · `Rigging` · `GLB` · `Pipeline`. Source reviewed: 2026-12-
 MIT v1.0.0 original code and tests; public demonstration assets are separately all rights reserved, not covered by the code license. Nine author test sources were reviewed without confirmed CI. The grid and proxy-constraint approximation is not a general physically accurate garment simulator or full-character runtime oracle. No asset, native program or example was run or downloaded.
 
 Tags: `Three.js` · `Cloth` · `Simulation`. Source reviewed: 2026-12-29. Further reading: [Pinned source revision](https://github.com/bakboem/nb3-cloth-physics/tree/1f180d58fd48798047f96094b0d8f1277be93fb8) · [MIT code license](https://github.com/bakboem/nb3-cloth-physics/blob/1f180d58fd48798047f96094b0d8f1277be93fb8/LICENSE)
+
+**[Just Add Z](https://github.com/lurkar/just-add-z)**
+
+Author plugin v0.5.0 describes local 3D asset workflows with GLB/FBX/USDZ exports. Browser demo excludes AI engines; macOS beta studio works without local AI engines, Windows/NVIDIA required for local AI generation, optional paid Tripo uses separate credentials and charges. Exact author macOS CI passed studio smoke and plugin validators/tests, not Windows GPU engine tests. Smaller-VRAM figures in the author README use memory filling on one RTX 4090 rather than distinct cards; one image/motion sample and FLUX untested. MIT plugin software does not license separate models, weights, motion assets or services. No plugin, media, model, service or runtime was used.
+
+Tags: `Character assets` · `Rigging` · `Animation` · `Asset inspection`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/lurkar/just-add-z/tree/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec) · [MIT original software license](https://github.com/lurkar/just-add-z/blob/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec/LICENSE) · [Plugin version manifest](https://github.com/lurkar/just-add-z/blob/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec/.claude-plugin/plugin.json) · [Exact author Mac CI](https://github.com/lurkar/just-add-z/actions/runs/48483786663)
 
 **[Blender](https://github.com/blender/blender)**
 

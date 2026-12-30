@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **819 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **822 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -28,8 +28,8 @@
 - [1. 编程智能体](#agents) — 26 项资源
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 14 项资源
 - [3. 引擎与渲染](#engines) — 132 项资源
-- [4. 2D 美术与精灵](#2d) — 321 项资源
-- [5. 3D 资产与动画](#3d) — 160 项资源
+- [4. 2D 美术与精灵](#2d) — 323 项资源
+- [5. 3D 资产与动画](#3d) — 161 项资源
 - [6. 音频与配音](#audio) — 40 项资源
 - [7. 游戏生成与设计](#production) — 99 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
@@ -1500,6 +1500,8 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 | [Unity Sprite Editor](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/sprite/use-editor) | 按格子尺寸、行列数或透明间隙切分精灵表，得到可独立使用的动画帧。 | 工具与平台 | 美术资产 |
 | [Unity Light 2D](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-index/2dlight-properties) | 在 Unity URP 中指定受光的精灵图层，控制场景物体如何遮挡移动光源。 | 工具与平台 | 美术资产 / 场景 |
 | [Godot GPUParticles2D](https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html) | 用 Godot 的 GPU 粒子制作拾取物品、落地或碰撞时短暂迸发的特效。 | 工具与平台 | 美术资产 / 场景 |
+| [GridLock](https://github.com/rt030627-rgb/gridlock-) · 2026 | 确定性的像素网格恢复、索引调色板清理与可编辑精灵图导出。 | 工具与平台 | 美术资产 / 测试验证 |
+| [PolyPix64](https://github.com/ilyassyaf/polypix64) · 2026 | 以资产为先的像素美术工作区，以及清单驱动的精灵、图块和动画事件流程。 | 工具与平台 | 美术资产 / 测试验证 |
 | [PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp) | 通过 API 和 MCP 生成像素角色、动画及无缝瓦片集的资产工具。 | 工具与平台 | 美术资产 / 场景 |
 | [Cavern](https://github.com/challacade/cavern) · 2026 | 使用 Lua 与 LÖVE2D 制作的完整 2D 冒险游戏，支持浏览器游玩（MIT / CC-BY-NC-ND-4.0）。 | 工具与平台 | 代码开发 / 美术资产 / 运行时 AI / 发布 |
 | [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) · 2026 | 历史悠久的旗舰级开源战术 Roguelike 地牢游戏，支持浏览器/SSH 在线与桌面端（GPLv2+）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
@@ -1821,6 +1823,18 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 添加 GPUParticles2D 节点并配置 ParticleProcessMaterial。打开 One Shot，调高 Explosiveness 让粒子集中喷出。再调 Lifetime，让上一次拾取的粒子能及时消散。在镜头边缘触发特效，若画面内的粒子突然消失，在 Particles 菜单中重新生成可见区域矩形。
 
 标签: `GPU particles` · `2D effects` · `One-shot bursts` · `Godot`. 资料审阅日期: 2026-12-12. 延伸阅读: [粒子参数和可见范围](https://docs.godotengine.org/en/stable/classes/class_gpuparticles2d.html) · [Godot 引擎许可协议](https://godotengine.org/license/)
+
+**[GridLock](https://github.com/rt030627-rgb/gridlock-)**
+
+作者 v0.7.6 支持像素网格恢复、拓扑及调色板标准化、索引 PNG、Aseprite 与精灵图集输出，以及四个可选智能体工具。精确作者 Python 3.11/3.12 CI 通过测试、金标准摘要与许可审计；基准任务跳过。作者报告 Windows 已验证，而 macOS arm64 包仅 CI 构建且未人工验证；网页 WASM 可能更慢，批处理仅桌面端。原图及第三方权利不随 MIT 软件许可转移。未运行软件、网页演示，亦未编辑源图或媒体。
+
+标签: `Pixel art` · `Indexed palettes` · `Spritesheets` · `Deterministic export`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/rt030627-rgb/gridlock-/tree/1be67565587f2899eeb9be9522f9565562ba920f) · [MIT original software license](https://github.com/rt030627-rgb/gridlock-/blob/1be67565587f2899eeb9be9522f9565562ba920f/LICENSE) · [Package version manifest](https://github.com/rt030627-rgb/gridlock-/blob/1be67565587f2899eeb9be9522f9565562ba920f/pyproject.toml) · [Exact author CI](https://github.com/rt030627-rgb/gridlock-/actions/runs/52709473714) · [Author Pages CI](https://github.com/rt030627-rgb/gridlock-/actions/runs/52709473945)
+
+**[PolyPix64](https://github.com/ilyassyaf/polypix64)**
+
+作者 v1.12.1 描述 Rust 工作室、CLI 与 MCP，通过 game.yaml 清单、资产缓存、稳定种子及帧事件绑定服务于下游 Phaser/Godot。资产清单不等于完整可玩游戏。精确作者 CI 通过网页编辑器恢复与 macOS、Windows、Linux 的 Rust 单元／集成及隔离发行包测试。作者图集声称使用 RTX 4060 笔记本 8 GB 本地生成，但不是独立复现的模型测试或 GPU CI。原始 MIT 软件、可选 Krea 2 社区许可限制、其他模型／LoRA／资产及服务条款独立。未获取或运行二进制程序、模型、数据、音频、视频、媒体或引擎。
+
+标签: `Pixel art` · `Asset manifests` · `Animation events` · `Sprite production`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/ilyassyaf/polypix64/tree/2d8935aabf27f66b5f1d04bdb5b737022a00d3db) · [MIT original software license](https://github.com/ilyassyaf/polypix64/blob/2d8935aabf27f66b5f1d04bdb5b737022a00d3db/LICENSE) · [Cargo version manifest](https://github.com/ilyassyaf/polypix64/blob/2d8935aabf27f66b5f1d04bdb5b737022a00d3db/Cargo.toml) · [Exact author CI](https://github.com/ilyassyaf/polypix64/actions/runs/48961158689) · [Exact author release workflow](https://github.com/ilyassyaf/polypix64/actions/runs/48961228141)
 
 **[PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp)**
 
@@ -4977,6 +4991,7 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [Blender Asset MCP](https://github.com/yi00it/blender-asset-mcp) · 2026 | 面向资产操作、预览与检查的本地 Blender MCP 桥接。 | 工具与平台 | 美术资产 / 测试验证 |
 | [charpipe](https://github.com/bakboem/ai-3d-character-pipeline) · 2026 | 包含重建、绑定交接检查的角色制作编排。 | 工具与平台 | 美术资产 / 测试验证 |
 | [NB3 Cloth Physics](https://github.com/bakboem/nb3-cloth-physics) · 2026 | 针对近似衣物行为的 Three.js 布料实现与源码测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Just Add Z](https://github.com/lurkar/just-add-z) · 2026 | Claude Code 驱动的模型、绑定、动画、资产检查与导出工作区。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -5177,6 +5192,12 @@ MIT v0.1.0 原创代码与受限展示、示例资产分别授权。Tripo 与 Mi
 MIT v1.0.0 原始代码与测试，以及另行保留全部权利的公开演示资产，后者不适用代码许可证。已检查九个作者测试源码，未确认 CI。网格和代理约束近似不等于通用物理精确服装模拟，也不是完整角色运行时验证。未下载资产或运行程序。
 
 标签: `Three.js` · `Cloth` · `Simulation`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned source revision](https://github.com/bakboem/nb3-cloth-physics/tree/1f180d58fd48798047f96094b0d8f1277be93fb8) · [MIT code license](https://github.com/bakboem/nb3-cloth-physics/blob/1f180d58fd48798047f96094b0d8f1277be93fb8/LICENSE)
+
+**[Just Add Z](https://github.com/lurkar/just-add-z)**
+
+作者插件 v0.5.0 描述支持 GLB/FBX/USDZ 导出的本地三维资产流程。网页演示不含 AI 引擎；macOS beta 仅工作区而非本地 AI 引擎，本地 AI 生成需要 Windows/NVIDIA，付费 Tripo 为可选且另有账户凭据与费用。精确作者 macOS CI 通过工作区冒烟及插件验证／测试，不是 Windows GPU 引擎测试。作者 README 中较小显存数据来自同一 RTX 4090 填充显存模拟，而非独立多卡；测试仅单图／动作样例且 FLUX 未测。MIT 插件软件不涵盖独立模型、权重、动作资产与服务。未使用插件、媒体、模型、服务或运行时。
+
+标签: `Character assets` · `Rigging` · `Animation` · `Asset inspection`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/lurkar/just-add-z/tree/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec) · [MIT original software license](https://github.com/lurkar/just-add-z/blob/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec/LICENSE) · [Plugin version manifest](https://github.com/lurkar/just-add-z/blob/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec/.claude-plugin/plugin.json) · [Exact author Mac CI](https://github.com/lurkar/just-add-z/actions/runs/48483786663)
 
 **[Blender](https://github.com/blender/blender)**
 
