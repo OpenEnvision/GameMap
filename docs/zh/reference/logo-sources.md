@@ -444,6 +444,17 @@
 | Just Add Z | lurkar | 维护者 | [一手来源](https://github.com/lurkar/just-add-z/blob/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | GridLock | rt030627-rgb | 维护者 | [一手来源](https://github.com/rt030627-rgb/gridlock-/blob/1be67565587f2899eeb9be9522f9565562ba920f/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | PolyPix64 | Ilyas Syaf | 维护者 | [一手来源](https://github.com/ilyassyaf/polypix64/blob/2d8935aabf27f66b5f1d04bdb5b737022a00d3db/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Witness | Josh17400 | 维护者 | [一手来源](https://github.com/Josh17400/witness/blob/ba89338f54bdc576008ab290073b6a4c9f3c1d1d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| MonkeyMode | MonkeyMode contributors | 维护者 | [一手来源](https://github.com/AidenKim923/MonkeyMode/blob/baeef399c3458b7f649ca6ca3064479f9925c598/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Biome libGDX MCP | German Krasnikov | 维护者 | [一手来源](https://github.com/german-krasnikov/biome-libgdx-mcp/blob/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Rigby2D | jaisurya-dev-art | 维护者 | [一手来源](https://github.com/jaisurya-dev-art/rigby2d/blob/60bbd6a070858fc81e3883ea8d541e40a32a5591/LICENSE-MIT) | 仅署名维护者 | 仅显示维护者名称 |
+| Aseprite MCP (Rust) | Çağatay Erkin Eren / Divyansh Singh | 维护者 | [一手来源](https://github.com/asugan/aseprite-mcp-rust/blob/de3554d7e7aeb510146a67a075a4121cca726b6b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blueprint Bin | Blueprint Bin contributors | 维护者 | [一手来源](https://github.com/portons/blueprintbin/blob/09356f3486cb1f120d1d42f5efbc9b27bd3542a7/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Ledge | Ledge contributors | 维护者 | [一手来源](https://github.com/mikamika06/ledge/blob/581865ad69faa8e51786c5ffcad7334cc2b1901a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| XUUnity MCP | Siarhei Khalandachou | 维护者 | [一手来源](https://github.com/FoxsterDev/xuunity-mcp/blob/c4d8256f07d2118a14cf05f0c6ac8256704e57db/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Clockwork | Temitope Olajide | 维护者 | [一手来源](https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| OhMyGame | PythonOtakus | 维护者 | [一手来源](https://github.com/PythonOtakus/OhMyGame/tree/c30bfabda86c27084128deca5bc4bd0d4e9983eb) | 仅署名维护者 | 仅显示维护者名称 |
+| AI Test Harness · LlamaBrain | Michael Tiller | 维护者 | [一手来源](https://github.com/LlamaBrain/ai-test-harness/blob/cce27986869ebb88611aa8d50415b52f0a160f7e/LICENSE.md) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2190,3 +2201,47 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### PolyPix64
 
 依据固定原始 MIT 软件许可具名署名 Ilyas Syaf；第三方资产、模型和服务另有条款，不采用项目标志或参考资产。
+
+### Witness
+
+依据固定原始 MIT 软件许可具名署名 Josh17400；外部游戏、依赖、媒体和模型权利独立，不采用项目标志或参考资产。
+
+### MonkeyMode
+
+依据固定 MIT 软件许可署名 MonkeyMode contributors；不采用项目标志和资产。
+
+### Biome libGDX MCP
+
+依据固定 MIT 软件许可署名 German Krasnikov；Gradle Wrapper 保留独立 Apache-2.0 条款，不采用标志和媒体。
+
+### Rigby2D
+
+依据固定 MIT 软件许可署名 jaisurya-dev-art；可选 Apache-2.0 源码许可、专有品牌与示例资产条款分别适用，不采用标志。
+
+### Aseprite MCP (Rust)
+
+依据固定 MIT 软件许可署名 Çağatay Erkin Eren 与 Divyansh Singh；Aseprite 是独立产品，不采用项目标志或资产。
+
+### Blueprint Bin
+
+依据固定 MIT 代码许可署名 Blueprint Bin contributors；Blueprint Bin 内容 CC BY 4.0 与被引上游许可分别适用，不采用标志或插图。
+
+### Ledge
+
+依据固定 MIT 软件许可署名 Ledge contributors；不采用标志或外部引擎、媒体资产，第三方引擎与数据权利独立。
+
+### XUUnity MCP
+
+依据固定 MIT 软件许可署名 Siarhei Khalandachou；不采用标志或外部引擎、媒体资产，第三方引擎与数据权利独立。
+
+### Clockwork
+
+依据固定 MIT 原始软件许可具名署名 Temitope Olajide；外部 CLI、账号与服务条款独立，不采用项目标志或任何资产。
+
+### OhMyGame
+
+固定 Apache-2.0 许可正文无项目具名版权人；仅按原仓库公开维护者标识 PythonOtakus 署名，不推断自然人或法律权利人身份。外部服务及第三方资产条款独立，不采用项目标志或资产。
+
+### AI Test Harness · LlamaBrain
+
+依据固定 MIT 原始软件许可具名署名 Michael Tiller；开发控制台依赖及宿主条款独立，不采用项目标志或任何资产。

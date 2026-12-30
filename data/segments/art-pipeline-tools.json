@@ -909,5 +909,96 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "rigby2d",
+    "name": "Rigby2D",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "2D skeletal animation editor with cross-engine runtimes and optional MCP automation.",
+    "detail": "This source-reviewed editor covers rigging, weighted meshes, constraints, animation timelines and game-engine runtime export. The author lists nine runtimes for Godot, Unity, Defold, Cocos Creator, Phaser, PixiJS, Ren'Py, JavaScript and Rust, and a separately installed optional MCP server, rather than requiring AI or generating media on its own. Exact author Website workflow passed npm tests, website/browser editor and docs build, and deployment; this does not independently establish frame parity in every named engine or a standalone native editor run. The original source is MIT OR Apache-2.0; project branding and mascots are proprietary, and separately identified DragonBones example files use CC BY-NC-SA 4.0. No installer, MCP, media, engine, or native runtime was used.",
+    "url": "https://github.com/jaisurya-dev-art/rigby2d",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/jaisurya-dev-art/rigby2d/tree/60bbd6a070858fc81e3883ea8d541e40a32a5591"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/jaisurya-dev-art/rigby2d/blob/60bbd6a070858fc81e3883ea8d541e40a32a5591/README.md"
+      },
+      {
+        "label": "Original software license",
+        "url": "https://github.com/jaisurya-dev-art/rigby2d/blob/60bbd6a070858fc81e3883ea8d541e40a32a5591/LICENSE-MIT"
+      },
+      {
+        "label": "Alternative Apache-2.0 license",
+        "url": "https://github.com/jaisurya-dev-art/rigby2d/blob/60bbd6a070858fc81e3883ea8d541e40a32a5591/LICENSE-APACHE"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/jaisurya-dev-art/rigby2d/actions/runs/52305286492"
+      }
+    ],
+    "tags": [
+      "Skeletal animation",
+      "2D rigging",
+      "Cross-engine runtimes",
+      "Optional MCP"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "aseprite-mcp-rust",
+    "name": "Aseprite MCP (Rust)",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-controlled Aseprite sprite editing, animation inspection and transactional export.",
+    "detail": "The author documents 144 MCP tools, batched edits up to 128 operations, atomic file writes, visual and textual pixel inspection, animation continuity checks and sprite-sheet export. Exact author CI passed four jobs: Linux, macOS and Windows tests/Clippy/installer checks plus a Rust 1.89 all-targets compilation check; Linux only format checking. Hosted runners have no Aseprite, so the ignored real-Aseprite test was not run. The author reports development and testing against a Linux x86-64 Aseprite source-development build; real macOS and Windows Aseprite integration remains untested. MIT covers the MCP software, not the separate Aseprite application or any game output. No installer, executable, actual Aseprite, media or MCP was used.",
+    "url": "https://github.com/asugan/aseprite-mcp-rust",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/asugan/aseprite-mcp-rust/tree/de3554d7e7aeb510146a67a075a4121cca726b6b"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/asugan/aseprite-mcp-rust/blob/de3554d7e7aeb510146a67a075a4121cca726b6b/README.md"
+      },
+      {
+        "label": "Original software license",
+        "url": "https://github.com/asugan/aseprite-mcp-rust/blob/de3554d7e7aeb510146a67a075a4121cca726b6b/LICENSE"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/asugan/aseprite-mcp-rust/actions/runs/49385365284"
+      }
+    ],
+    "tags": [
+      "Aseprite",
+      "Pixel art",
+      "Animation QA",
+      "Atomic export",
+      "MCP"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

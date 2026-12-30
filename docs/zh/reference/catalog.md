@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **822 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **833 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -26,12 +26,12 @@
 ## 目录
 
 - [1. 编程智能体](#agents) — 26 项资源
-- [2. 引擎与创作工具 MCP](#engine-mcp) — 14 项资源
+- [2. 引擎与创作工具 MCP](#engine-mcp) — 16 项资源
 - [3. 引擎与渲染](#engines) — 132 项资源
-- [4. 2D 美术与精灵](#2d) — 323 项资源
+- [4. 2D 美术与精灵](#2d) — 325 项资源
 - [5. 3D 资产与动画](#3d) — 161 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 99 项资源
+- [7. 游戏生成与设计](#production) — 106 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -292,6 +292,8 @@ Copilot 能生成代码改动、建议终端命令，并根据错误继续调整
 | [GDevelop MCP](https://wiki.gdevelop.io/gdevelop5/interface/ai/mcp/) | 在 GDevelop 桌面编辑器中创建场景、放置实例、添加事件逻辑并运行玩法测试。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
 | [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) | 让代理进行建模、材质设置、Python 执行和视觉反馈的 Blender 插件与 MCP 服务。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 测试验证 |
 | [PlayCanvas Editor MCP Server](https://developer.playcanvas.com/user-manual/editor/mcp-server/) | 把 AI 编程助手接入 PlayCanvas Editor，编辑场景并检查游戏运行结果。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Biome libGDX MCP](https://github.com/german-krasnikov/biome-libgdx-mcp) · 2026 | 检查并编辑运行中的 libGDX 桌面游戏已注册 Scene2D 与三维对象。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [XUUnity MCP](https://github.com/FoxsterDev/xuunity-mcp) · 2026 | 面向编译、场景断言及测试证据的本地 Unity 编辑器验证桥。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -379,6 +381,18 @@ GDevelop 5 桌面编辑器内置该服务。在项目中允许 AI 代理连接�
 在支持的客户端中启动官方本地 MCP 服务，然后从 PlayCanvas Editor 标签页连接。可以读取和修改场景实体、资产与脚本，并在视口或已启动的游戏中核对结果。连接使用当前编辑器会话和项目权限。官方文档提供 Codex、Claude Code、Claude Desktop 和 Cursor 的配置方法。
 
 标签: `Official` · `PlayCanvas` · `MCP` · `Editor automation` · `Runtime verification`. 资料审阅日期: 2026-12-10. 延伸阅读: [打开仓库](https://github.com/playcanvas/editor-mcp-server) · [已发布的 npm 包](https://www.npmjs.com/package/@playcanvas/editor-mcp-server)
+
+**[Biome libGDX MCP](https://github.com/german-krasnikov/biome-libgdx-mcp)**
+
+作者记录 libGDX 1.14.2 运行时插桩、本地 MCP/CLI、已注册对象读回、场景编辑及帧缓冲验证。精确 CI 通过 Python 测试、精简工具目录 token 预算检查和运行时／桌面测试工程构建，不属于实机联调。作者另于 2026 年 12 月 5 日报告在 macOS LWJGL3/JDK21 通过 26 个 Python 与 21 个 JVM 测试，135 个原始工具及 21 个三维世界工具经本地环回和完整 MCP stdio 验证；其他桌面系统、移动端和网页未经验证。未注册 SpriteBatch 绘制不可见，三维编辑为内存变化且无撤销，不是沙箱。MIT 软件与 Gradle Wrapper Apache-2.0 许可分别适用。未运行游戏、CLI、MCP、引擎或获取媒体。
+
+标签: `libGDX` · `Live state inspection` · `MCP` · `Scene2D` · `3D editing`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/german-krasnikov/biome-libgdx-mcp/tree/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2) · [Pinned author documentation](https://github.com/german-krasnikov/biome-libgdx-mcp/blob/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2/README.md) · [Original software license](https://github.com/german-krasnikov/biome-libgdx-mcp/blob/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2/LICENSE) · [Author live verification report](https://github.com/german-krasnikov/biome-libgdx-mcp/blob/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2/docs/verification.md) · [Exact author CI](https://github.com/german-krasnikov/biome-libgdx-mcp/actions/runs/52153127155)
+
+**[XUUnity MCP](https://github.com/FoxsterDev/xuunity-mcp)**
+
+MIT 源码审阅的独立工具。精确 Integration Tests 工作流通过 Windows/Linux 离线 Python、设置与清单检查，发布／发现／网站／部署工作流亦通过。作者 STATUS.md 报告 macOS Unity 6000.0.58f2 单主屏有限实测：点击 4/4、Prefab 23/23、刷新 29/29、异步交互 4/4；远程 Unity 包 CI 明确因运行器许可不足而豁免。其他 Unity 版本、系统、屏幕配置及已构建 Player 未获验证。2021.3 元数据最低版本不是测试矩阵；仅编辑器，非官方背书，作者说明官方条款授权未确认。不绕许可、不连接编辑器、不执行程序或获取媒体。
+
+标签: `Unity` · `Editor QA` · `Compile evidence` · `MCP`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/FoxsterDev/xuunity-mcp/tree/c4d8256f07d2118a14cf05f0c6ac8256704e57db) · [Original MIT software license](https://github.com/FoxsterDev/xuunity-mcp/blob/c4d8256f07d2118a14cf05f0c6ac8256704e57db/LICENSE) · [Author verification scope and status](https://github.com/FoxsterDev/xuunity-mcp/blob/c4d8256f07d2118a14cf05f0c6ac8256704e57db/docs/reference/STATUS.md) · [Exact author CI](https://github.com/FoxsterDev/xuunity-mcp/actions/runs/52754286290)
 
 </details>
 
@@ -1502,6 +1516,8 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 | [Godot GPUParticles2D](https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html) | 用 Godot 的 GPU 粒子制作拾取物品、落地或碰撞时短暂迸发的特效。 | 工具与平台 | 美术资产 / 场景 |
 | [GridLock](https://github.com/rt030627-rgb/gridlock-) · 2026 | 确定性的像素网格恢复、索引调色板清理与可编辑精灵图导出。 | 工具与平台 | 美术资产 / 测试验证 |
 | [PolyPix64](https://github.com/ilyassyaf/polypix64) · 2026 | 以资产为先的像素美术工作区，以及清单驱动的精灵、图块和动画事件流程。 | 工具与平台 | 美术资产 / 测试验证 |
+| [Rigby2D](https://github.com/jaisurya-dev-art/rigby2d) · 2026 | 二维骨骼动画编辑器，具有跨引擎运行时和可选 MCP 自动化。 | 工具与平台 | 美术资产 / 测试验证 |
+| [Aseprite MCP (Rust)](https://github.com/asugan/aseprite-mcp-rust) · 2026 | 供代理控制的 Aseprite 像素图编辑、动画检查和事务式导出。 | 工具与平台 | 美术资产 / 测试验证 |
 | [PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp) | 通过 API 和 MCP 生成像素角色、动画及无缝瓦片集的资产工具。 | 工具与平台 | 美术资产 / 场景 |
 | [Cavern](https://github.com/challacade/cavern) · 2026 | 使用 Lua 与 LÖVE2D 制作的完整 2D 冒险游戏，支持浏览器游玩（MIT / CC-BY-NC-ND-4.0）。 | 工具与平台 | 代码开发 / 美术资产 / 运行时 AI / 发布 |
 | [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) · 2026 | 历史悠久的旗舰级开源战术 Roguelike 地牢游戏，支持浏览器/SSH 在线与桌面端（GPLv2+）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
@@ -1835,6 +1851,18 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 作者 v1.12.1 描述 Rust 工作室、CLI 与 MCP，通过 game.yaml 清单、资产缓存、稳定种子及帧事件绑定服务于下游 Phaser/Godot。资产清单不等于完整可玩游戏。精确作者 CI 通过网页编辑器恢复与 macOS、Windows、Linux 的 Rust 单元／集成及隔离发行包测试。作者图集声称使用 RTX 4060 笔记本 8 GB 本地生成，但不是独立复现的模型测试或 GPU CI。原始 MIT 软件、可选 Krea 2 社区许可限制、其他模型／LoRA／资产及服务条款独立。未获取或运行二进制程序、模型、数据、音频、视频、媒体或引擎。
 
 标签: `Pixel art` · `Asset manifests` · `Animation events` · `Sprite production`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/ilyassyaf/polypix64/tree/2d8935aabf27f66b5f1d04bdb5b737022a00d3db) · [MIT original software license](https://github.com/ilyassyaf/polypix64/blob/2d8935aabf27f66b5f1d04bdb5b737022a00d3db/LICENSE) · [Cargo version manifest](https://github.com/ilyassyaf/polypix64/blob/2d8935aabf27f66b5f1d04bdb5b737022a00d3db/Cargo.toml) · [Exact author CI](https://github.com/ilyassyaf/polypix64/actions/runs/48961158689) · [Exact author release workflow](https://github.com/ilyassyaf/polypix64/actions/runs/48961228141)
+
+**[Rigby2D](https://github.com/jaisurya-dev-art/rigby2d)**
+
+源码审阅显示该编辑器覆盖绑定、权重网格、约束、动画时间线与游戏引擎运行时导出。作者列出 Godot、Unity、Defold、Cocos Creator、Phaser、PixiJS、Ren'Py、JavaScript 与 Rust 九种运行时，MCP 为独立安装的可选接口，不是必需 AI 或自动生成媒体机制。精确作者 Website 工作流通过 npm 测试、网页／浏览器编辑器和文档构建及部署；不能据此独立证明各个引擎逐帧一致或原生编辑器运行。原始源码可选 MIT 或 Apache-2.0；项目标志和吉祥物专有，单独标识的 DragonBones 示例使用 CC BY-NC-SA 4.0。未使用安装程序、MCP、媒体、引擎或原生运行时。
+
+标签: `Skeletal animation` · `2D rigging` · `Cross-engine runtimes` · `Optional MCP`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/jaisurya-dev-art/rigby2d/tree/60bbd6a070858fc81e3883ea8d541e40a32a5591) · [Pinned author documentation](https://github.com/jaisurya-dev-art/rigby2d/blob/60bbd6a070858fc81e3883ea8d541e40a32a5591/README.md) · [Original software license](https://github.com/jaisurya-dev-art/rigby2d/blob/60bbd6a070858fc81e3883ea8d541e40a32a5591/LICENSE-MIT) · [Alternative Apache-2.0 license](https://github.com/jaisurya-dev-art/rigby2d/blob/60bbd6a070858fc81e3883ea8d541e40a32a5591/LICENSE-APACHE) · [Exact author CI](https://github.com/jaisurya-dev-art/rigby2d/actions/runs/52305286492)
+
+**[Aseprite MCP (Rust)](https://github.com/asugan/aseprite-mcp-rust)**
+
+作者记录 144 个 MCP 工具、每批最多 128 次编辑、原子写入、图像及文字像素检查、动画连续性检查与精灵表导出。精确作者 CI 四项任务通过：Linux、macOS 和 Windows 测试、Clippy 及安装器检查，另有 Rust 1.89 全目标编译检查；格式检查仅 Linux。托管运行环境没有 Aseprite，因此未运行被忽略的实机 Aseprite 测试。作者报告基于 Linux x86-64 Aseprite 源码开发版进行开发测试，真实 macOS 与 Windows 集成仍未验证。MIT 适用于 MCP 软件，不涵盖独立 Aseprite 应用或任意游戏产出。未使用安装程序、原生程序、实际 Aseprite、媒体或 MCP。
+
+标签: `Aseprite` · `Pixel art` · `Animation QA` · `Atomic export` · `MCP`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/asugan/aseprite-mcp-rust/tree/de3554d7e7aeb510146a67a075a4121cca726b6b) · [Pinned author documentation](https://github.com/asugan/aseprite-mcp-rust/blob/de3554d7e7aeb510146a67a075a4121cca726b6b/README.md) · [Original software license](https://github.com/asugan/aseprite-mcp-rust/blob/de3554d7e7aeb510146a67a075a4121cca726b6b/LICENSE) · [Exact author CI](https://github.com/asugan/aseprite-mcp-rust/actions/runs/49385365284)
 
 **[PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp)**
 
@@ -6888,6 +6916,7 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 | [Wharton Game Development Skillset](https://github.com/wharton-generative-ai-labs/gamedev-skillset) · 2026 | 覆盖游戏愿景、灰盒、内容、视觉、打磨和交付的分阶段智能体技能集。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 测试验证 / 发布 |
 | [MAGA (Make Any Game Advanced)](https://github.com/lidge-jun/maga) · 2026 | 具备发布前试玩循环及许可证检查的跨引擎游戏智能体技能。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 / 发布 |
 | [Godot Gamestudio](https://github.com/schmoenraad/godot-gamestudio) · 2026 | 协调制作、审阅与质检智能体角色的受监督 Godot 游戏开发工作流。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [MonkeyMode](https://github.com/AidenKim923/MonkeyMode) · 2026 | 面向多种编码代理的游戏开发流程技能，提供引擎适配与明确验证等级。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 / 发布 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -6919,6 +6948,12 @@ MIT v1.4.0 源码包含开发技能、发布前检查及网页试玩循环验证
 固定作者源码组织分阶段里程碑、审阅和可恢复流程。精确作者验证 CI 安装 Godot 并测试适配器与发布归档。作者单样例试点测量确切角色 ID（Codex/Gemini 从 0/3 到 3/3），不是通用规划表现；视觉夹具中 Codex 两组均通过，耗时 266.9 对 446.8 秒，Gemini 两组均失败，Claude/Kimi 无定论。不证明普遍质量或速度提升。原始源码 Apache-2.0，可选集成及捆绑 MIT 署名另行区分；拟议 Pro 功能不是 Community 当前实现。未安装或运行编辑器、基准及程序。
 
 标签: `Godot` · `Agent roles` · `Review` · `QA`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/schmoenraad/godot-gamestudio/tree/9cab0e3b2ab3934e29d5735070657d78e91c253d) · [Apache-2.0 original code license](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/LICENSE) · [Original sources and third-party credits](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/SOURCES.md) · [Author single-fixture pilot](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/docs/benchmark-results/2026-06-14-pilot.md) · [Exact author CI](https://github.com/schmoenraad/godot-gamestudio/actions/runs/28114134907)
+
+**[MonkeyMode](https://github.com/AidenKim923/MonkeyMode)**
+
+固定作者文档描述 Claude Code 插件市场及兼容 AGENTS.md 的代理，包含 53 个核心流程技能、Godot、Unity、Unreal 与 Bevy 四种适配器。组织简报、游戏设计、故事规划、实现、审阅、试玩计划及复盘，并区分验证等级。精确作者 CI 三项任务通过：Ubuntu 和 Windows 的 Python 脚本测试与安装冒烟，以及发布清理、离线插件清单检查和 README 一致性检查；不是四种引擎的实机验证，也不证明游戏已完成。MIT 仅适用于原始软件，不涵盖下游游戏资产；未运行插件、代理流程、引擎或获取媒体。
+
+标签: `Agent skills` · `Cross-engine workflow` · `Verification levels` · `Playtest planning`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/AidenKim923/MonkeyMode/tree/baeef399c3458b7f649ca6ca3064479f9925c598) · [Pinned author documentation](https://github.com/AidenKim923/MonkeyMode/blob/baeef399c3458b7f649ca6ca3064479f9925c598/README.md) · [Original software license](https://github.com/AidenKim923/MonkeyMode/blob/baeef399c3458b7f649ca6ca3064479f9925c598/LICENSE) · [Exact author CI](https://github.com/AidenKim923/MonkeyMode/actions/runs/49572077248)
 
 </details>
 
@@ -7170,6 +7205,12 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Godot MCP · satelliteoflove](https://github.com/satelliteoflove/godot-mcp) · 2026 | 面向智能体的 Godot 实时状态观察和有界时钟步进测试工具。 | 工具与平台 | 测试验证 |
 | [GameForge Harness](https://github.com/AlbusChen/GameForge-Harness) · 2026 | 将求解智能体的游戏交付与独立产物验证分离的开放式游戏开发框架。 | 工具与平台 | 代码开发 / 测试验证 |
 | [Unity Playtest Agent · masontmorris](https://github.com/masontmorris/unity-playtest-agent) · 2026 | 了解项目源码的游戏试玩智能体，支持重置后不依赖模型的缺陷回放。 | 工具与平台 | 测试验证 |
+| [Witness](https://github.com/Josh17400/witness) · 2026 | 通过固定步长输入、状态断言和确定性回放适配器实现跨引擎玩法验证。 | 工具与平台 | 测试验证 |
+| [Blueprint Bin](https://github.com/portons/blueprintbin) · 2026 | 面向代理辅助游戏开发的源码关联工程指南和对比技术包。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [Ledge](https://github.com/mikamika06/ledge) · 2026 | 确定性二维关卡可达性求解、Godot 场景导入与输入回放验证工具。 | 工具与平台 | 场景 / 测试验证 |
+| [Clockwork](https://github.com/tope-olajide/clockwork) · 2026 | 具备明确自动试玩阶段与回放证据的浏览器原生游戏编辑器。 | 工具与平台 | 测试验证 |
+| [OhMyGame](https://github.com/PythonOtakus/OhMyGame) · 2026 | 区分预览交互与可选确定性试玩能力的游戏编辑智能体运行时。 | 工具与平台 | 测试验证 |
+| [AI Test Harness · LlamaBrain](https://github.com/LlamaBrain/ai-test-harness) · 2026 | 面向 Unity 开发质检的架构，支持关联观察结果和状态谓词。 | 工具与平台 | 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -7324,6 +7365,42 @@ MIT v0.4.0 alpha 源码检查标识、重复占位符、译文、词汇表和图
 作者黑客松工具读取特权状态并使用普通输入事件，随后反复重置回放缺陷而不调用模型。作者仅发现五个留出植入缺陷中的一个，并报告干净版本仍有误报。原始 Unity 验证限 Windows 编辑器，需要工程源码，且存在不限帧率引发的时间问题；未证明发布构建或通用自主质检。精确作者 CI 五项通过，涉及 Python 契约、不含 Unity 的 IL 扫描、无浏览器/GPU 的 Three.js 桥及密钥扫描。根软件 AGPL-3.0-only，Unity 桥 Apache-2.0，Three.js 桥 MIT 或 Apache-2.0。外部游戏资产、模型和服务另有条款。未运行软件、模型或游戏。
 
 标签: `Playtesting` · `Finding replay` · `State probes`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/masontmorris/unity-playtest-agent/tree/5e7f2e5e03c9a099545568501de6c16065e1eb4b) · [AGPL-3.0-only original code license](https://github.com/masontmorris/unity-playtest-agent/blob/5e7f2e5e03c9a099545568501de6c16065e1eb4b/LICENSE) · [Pinned component license explanation](https://github.com/masontmorris/unity-playtest-agent/blob/5e7f2e5e03c9a099545568501de6c16065e1eb4b/README.md#license) · [Exact author CI](https://github.com/masontmorris/unity-playtest-agent/actions/runs/43110212700)
+
+**[Witness](https://github.com/Josh17400/witness)**
+
+作者 v0.7.23 提供协作式游戏内适配器，用于固定步长输入、状态及渲染快照、时序断言与回放诊断。重置和临时状态必须正确实现；特权状态及显式调用钩子并非正常玩家输入，也不是操作系统沙箱或发行构建证明。精确作者提交的 11 项 CI 工作流均成功，包括跨平台核心、Chromium 和 Godot 无头测试；Unity 仅验证共享 C# 核心编译，作者明确未在 Unity 内运行。作者智能体示例仅为个案；模拟浏览器配置不等于真实移动硬件。原始软件采用 MIT，外部游戏、媒体、模型及依赖权限独立。未运行代码、模型、游戏、媒体或运行时。
+
+标签: `Gameplay verification` · `Deterministic replay` · `Runtime instrumentation` · `State assertions`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/Josh17400/witness/tree/ba89338f54bdc576008ab290073b6a4c9f3c1d1d) · [MIT original code license](https://github.com/Josh17400/witness/blob/ba89338f54bdc576008ab290073b6a4c9f3c1d1d/LICENSE) · [Protocol contract](https://github.com/Josh17400/witness/blob/ba89338f54bdc576008ab290073b6a4c9f3c1d1d/docs/PROTOCOL.md) · [Author playtest documentation](https://github.com/Josh17400/witness/blob/ba89338f54bdc576008ab290073b6a4c9f3c1d1d/docs/PLAYTEST.md) · [Author package manifest](https://github.com/Josh17400/witness/blob/ba89338f54bdc576008ab290073b6a4c9f3c1d1d/package.json) · [Exact author core CI](https://github.com/Josh17400/witness/actions/runs/46141948129) · [Exact author JavaScript CI](https://github.com/Josh17400/witness/actions/runs/46141948102) · [Exact author Godot CI](https://github.com/Josh17400/witness/actions/runs/46141948138) · [Exact author C# CI](https://github.com/Josh17400/witness/actions/runs/46141948053)
+
+**[Blueprint Bin](https://github.com/portons/blueprintbin)**
+
+作者将游戏引擎技术按目标、实现方式与协同技术包组织，提供固定上游引用、机制说明、验证计划及 MCP/CLI 查询。文档明确指南由模型编写并审核，未经人工逐篇审阅；引用检查不能证明指南完整性或实际游戏实现正确。精确作者 CI 通过 npm 测试（离线模拟 GitHub 及脚本模型）、构建与部署，不是下游游戏玩法或实现测试。原始代码为 MIT；content/ 中 Blueprint Bin 自有文字和插图为 CC BY 4.0，各上游项目保持自身许可。未执行指南、复制上游代码或媒体、使用远程 MCP。
+
+标签: `Game engineering` · `Source provenance` · `Implementation comparison` · `MCP`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/portons/blueprintbin/tree/09356f3486cb1f120d1d42f5efbc9b27bd3542a7) · [Pinned author documentation](https://github.com/portons/blueprintbin/blob/09356f3486cb1f120d1d42f5efbc9b27bd3542a7/README.md) · [Original software license](https://github.com/portons/blueprintbin/blob/09356f3486cb1f120d1d42f5efbc9b27bd3542a7/LICENSE) · [Blueprint Bin own content CC BY 4.0](https://github.com/portons/blueprintbin/blob/09356f3486cb1f120d1d42f5efbc9b27bd3542a7/CONTENT-LICENSE.md) · [Exact author CI](https://github.com/portons/blueprintbin/actions/runs/52756824843)
+
+**[Ledge](https://github.com/mikamika06/ledge)**
+
+MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整数定步长求解器物理与导入的 Godot CharacterBody2D 行为，报告对 Godot 4.8 模板跳跃高度的测量及四金币 Sky Climb 小型测试关卡输入回放。加速度、斜坡、贴地等与逐块碰撞旋转未完整建模，搜索达到上限返回 unknown，不能证明任意游戏无法通关。精确 CI 通过 Windows/Linux 黄金输出、渲染、CLI/MCP、导入及冒烟检查，并有 macOS 测试、WASM 构建；未独立运行求解器、游戏或引擎，也未获取媒体。不是通用基准或人类玩法等价证明。
+
+标签: `2D platformer` · `Reachability` · `Replay` · `MCP`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/mikamika06/ledge/tree/581865ad69faa8e51786c5ffcad7334cc2b1901a) · [Original MIT software license](https://github.com/mikamika06/ledge/blob/581865ad69faa8e51786c5ffcad7334cc2b1901a/LICENSE) · [Ledge verification design and engine fixture](https://github.com/mikamika06/ledge/blob/581865ad69faa8e51786c5ffcad7334cc2b1901a/DESIGN.md) · [Exact author CI](https://github.com/mikamika06/ledge/actions/runs/52498750901)
+
+**[Clockwork](https://github.com/tope-olajide/clockwork)**
+
+作者文档区分引擎模拟预检与浏览器试玩证据。Kane CLI 使用不可变快照、获批阶段、版本、种子和计划指纹；游戏阶段判定要求匹配观察与预算内实际送达的输入帧。第零帧之前注册场景属于测试预设，不是普通开局。作者报告一次引擎端到端回放通过及获批阶段通过，但本地原始证据未入库，未测缓存测试回放的提速。原始代码 MIT；可选 Kane CLI 与账号/API 另有要求。未找到正式发行，未独立验证 CI、安装或执行。
+
+标签: `Playtesting` · `Replay evidence` · `Game editor`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/tope-olajide/clockwork/tree/5781dd6bed15dcb922d59007c882de5ad879a11a) · [Pinned author LICENSE](https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/LICENSE) · [Pinned author docs/ai-play.md](https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/docs/ai-play.md) · [Pinned author docs/game-test-profiles.md](https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/docs/game-test-profiles.md) · [Pinned author docs/kane-proof.md](https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/docs/kane-proof.md)
+
+**[OhMyGame](https://github.com/PythonOtakus/OhMyGame)**
+
+固定版本作者运行时文档区分编辑器 MCP 与指定预览中的游戏交互。可选、仅测试使用的可序列化状态、重置、种子和单步能力不得替代普通玩法。空白帧检测只是启发式判断，不代表语义成功。作者说明智能体工作目录限制不是操作系统沙箱，已启用工具可能不经应用批准提示而运行。原始软件 Apache-2.0；外部模型服务、遥测与第三方资产条款独立。固定 beta 合并提交不证明可下载发行或实测通过。未运行编辑器、账号、模型或测试。
+
+标签: `Game editor` · `Agent runtime` · `Playtest protocol`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/PythonOtakus/OhMyGame/tree/c30bfabda86c27084128deca5bc4bd0d4e9983eb) · [Pinned author LICENSE](https://github.com/PythonOtakus/OhMyGame/blob/c30bfabda86c27084128deca5bc4bd0d4e9983eb/LICENSE) · [Pinned author docs/runtime.md](https://github.com/PythonOtakus/OhMyGame/blob/c30bfabda86c27084128deca5bc4bd0d4e9983eb/docs/runtime.md)
+
+**[AI Test Harness · LlamaBrain](https://github.com/LlamaBrain/ai-test-harness)**
+
+作者 README 描述相关联的 MCP 命令与结果、谓词等待、游戏宿主适配契约及开发流程追踪。开发控制台是必要同级依赖，独立构建能力尚未确认。可选远程控制台默认禁用，不属于本次仅源码文档审阅的操作范围。原始软件 MIT（Michael Tiller，2026）；v0.3.0 为作者描述的版本，不是已验证的发行包。未独立验证 CI 或运行时，未建立网络连接、启用控制台或运行游戏。
+
+标签: `Unity` · `QA` · `State observation`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/LlamaBrain/ai-test-harness/tree/cce27986869ebb88611aa8d50415b52f0a160f7e) · [Pinned author LICENSE.md](https://github.com/LlamaBrain/ai-test-harness/blob/cce27986869ebb88611aa8d50415b52f0a160f7e/LICENSE.md) · [Pinned author README.md](https://github.com/LlamaBrain/ai-test-harness/blob/cce27986869ebb88611aa8d50415b52f0a160f7e/README.md)
 
 **[Tiled](https://www.mapeditor.org/)**
 

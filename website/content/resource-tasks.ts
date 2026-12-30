@@ -155,6 +155,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "rive-unity-interactive-artboard",
           "godot-2d-polygon-weights",
           "spine-stretchy-path-rig",
+          "rigby2d",
         ],
         check:
           "Loop the walk cycle in both directions. Watch for sliding feet and a jump between the last and first frames.",
@@ -220,6 +221,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "spritekiln-first-character",
           "aseprite-batch-sprite-atlas",
           "gridlock-pixel-normalizer",
+          "aseprite-mcp-rust",
         ],
         check:
           "Reload the atlas and frame metadata in the target engine. Pan the camera at fractional zoom to spot texture bleeding.",
@@ -458,6 +460,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "bevy-alien-cake-addict",
           "phaser-card-memory",
           "gamemaker-towers-vs-monsters",
+          "monkeymode",
         ],
       },
       {
@@ -481,6 +484,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "gdevelop-tactical-hex-grid",
           "puzzlescript-rigid-crates",
           "unity-turn-based-roguelike",
+          "ledge-godot-level-verifier",
         ],
       },
       {
@@ -525,6 +529,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "unreal-behavior-tree-patrol",
           "roblox-dungeon-proximity-prompts",
           "roblox-team-round-loop",
+          "blueprint-bin",
         ],
       },
       {

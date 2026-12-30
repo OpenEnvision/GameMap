@@ -1936,4 +1936,10 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "fuga-na-mata": ["claude-code"],
   "the-hungry-house-robert1532": ["other"],
   "cat-tower-leebenworks": ["other"],
+
+  "louna-quel-chantier": ["other"],
+  "brix-blast-akachanovgames": ["other"],
+  "turnfall-rociiu": ["other"],
+  "kasane-believee": ["other"],
+  "loop-box-gozoho": ["other"],
 };
