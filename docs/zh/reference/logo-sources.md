@@ -441,6 +441,9 @@
 | Shuyi Engine | Nick Wentz | 维护者 | [一手来源](https://github.com/ibasho-corp/shuyi-engine/blob/8868937ee9fdc17d7c5d09060cd7425642e3056d/LICENSE-MIT) | 仅署名维护者 | 仅显示维护者名称 |
 | BrioJS Core | Gustavo Luiz Gregorio | 维护者 | [一手来源](https://github.com/brio-js/core/blob/599aff717a86aeef7796693ab61f15fe45708d39/LICENSE.txt) | 仅署名维护者 | 仅显示维护者名称 |
 | Godot Gamestudio | schmoenraad | 维护者 | [一手来源](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Just Add Z | lurkar | 维护者 | [一手来源](https://github.com/lurkar/just-add-z/blob/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| GridLock | rt030627-rgb | 维护者 | [一手来源](https://github.com/rt030627-rgb/gridlock-/blob/1be67565587f2899eeb9be9522f9565562ba920f/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| PolyPix64 | Ilyas Syaf | 维护者 | [一手来源](https://github.com/ilyassyaf/polypix64/blob/2d8935aabf27f66b5f1d04bdb5b737022a00d3db/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2175,3 +2178,15 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Godot Gamestudio
 
 署名仓库维护者 schmoenraad；通用 Apache-2.0 许可未指定版权人，不推测归属、不采用项目标志或参考资产。
+
+### Just Add Z
+
+依据固定原始 MIT 软件许可具名署名 lurkar；第三方资产、模型和服务另有条款，不采用项目标志或参考资产。
+
+### GridLock
+
+依据固定原始 MIT 软件许可具名署名 rt030627-rgb；第三方资产、模型和服务另有条款，不采用项目标志或参考资产。
+
+### PolyPix64
+
+依据固定原始 MIT 软件许可具名署名 Ilyas Syaf；第三方资产、模型和服务另有条款，不采用项目标志或参考资产。

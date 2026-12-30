@@ -186,6 +186,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Unity Sprite Editor | Unity | creator | [Primary source](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/sprite/use-editor) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
 | Unity Light 2D | Unity | creator | [Primary source](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-index/2dlight-properties) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
 | Godot GPUParticles2D | Godot Engine | creator | [Primary source](https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
+| GridLock | rt030627-rgb | creator | [Primary source](https://github.com/rt030627-rgb/gridlock-/blob/1be67565587f2899eeb9be9522f9565562ba920f/LICENSE) | No published project mark | Maintainer name only |
+| PolyPix64 | Ilyas Syaf | creator | [Primary source](https://github.com/ilyassyaf/polypix64/blob/2d8935aabf27f66b5f1d04bdb5b737022a00d3db/LICENSE) | No published project mark | Maintainer name only |
 | PixelLab AI Agent Toolkit | PixelLab | brand | [Primary source](https://www.pixellab.ai/mcp) | [Original image](https://avatars.githubusercontent.com/u/151592092?v=4) | <code>logos/pixellab-c3af2d8508f8.png</code> |
 | Agent Sprite Forge | 0x0funky | creator | [Primary source](https://github.com/0x0funky/agent-sprite-forge) | No published project mark | Maintainer name only |
 | LDtk · Turn a painted grid into tiles | Deepnight Games / LDtk | brand | [Primary source](https://ldtk.io/docs/general/auto-layers/) | [Original image](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
@@ -520,6 +522,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Blender Low-Poly Assets | blender-lowpoly-assets contributors | creator | [Primary source](https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/LICENSE) | No published project mark | Maintainer name only |
 | charpipe | ai-3d-character-pipeline contributors | creator | [Primary source](https://github.com/bakboem/ai-3d-character-pipeline/blob/31d424bb0bc494753d91d849c9e3ebe79ef2d50b/LICENSE) | No published project mark | Maintainer name only |
 | NB3 Cloth Physics | senk-io | creator | [Primary source](https://github.com/bakboem/nb3-cloth-physics/blob/1f180d58fd48798047f96094b0d8f1277be93fb8/LICENSE) | No published project mark | Maintainer name only |
+| Just Add Z | lurkar | creator | [Primary source](https://github.com/lurkar/just-add-z/blob/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec/LICENSE) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -1589,6 +1592,14 @@ Unity documents the Light 2D component as a feature of its Universal Render Pipe
 ### Godot GPUParticles2D
 
 The Godot Engine class reference and particle editor guide document this built-in node. Use the verified Godot Engine logo.
+
+### GridLock
+
+Credit rt030627-rgb as named in the pinned original MIT software license. Third-party assets, models and service terms remain separate; no logo or reference asset is adopted.
+
+### PolyPix64
+
+Credit Ilyas Syaf as named in the pinned original MIT software license. Third-party assets, models and service terms remain separate; no logo or reference asset is adopted.
 
 ### PixelLab AI Agent Toolkit
 
@@ -2925,6 +2936,10 @@ Attribution follows the copyright holder in the pinned original-code MIT license
 ### NB3 Cloth Physics
 
 Attribution follows the copyright holder in the pinned original-code MIT license; no unverified project mark or sample assets adopted.
+
+### Just Add Z
+
+Credit lurkar as named in the pinned original MIT software license. Third-party assets, models and service terms remain separate; no logo or reference asset is adopted.
 
 ### Blender
 

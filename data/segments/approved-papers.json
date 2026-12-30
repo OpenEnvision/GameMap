@@ -74520,5 +74520,364 @@
         "Limits include small indoor scenes, severe occlusion, natural backgrounds and challenging materials such as fabric, fur and glass. No confirmed released implementation, model/data license, independent inference or engine import."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2607-08741",
+    "title": "ARDY: Autoregressive Diffusion with Hybrid Representation for Interactive Human Motion Generation",
+    "description": "Streams character motion using explicit root features and latent body representations under text and flexible kinematic constraints.",
+    "authors": "Kaifeng Zhao, Mathis Petrovich, Haotian Zhang, Tingwu Wang, Siyu Tang, Davis Rempe",
+    "year": 2026,
+    "publication": "ACM Transactions on Graphics 45(4), article 86 (SIGGRAPH 2026); arXiv v1",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Interactive motion synthesis",
+      "Kinematic control",
+      "Character animation"
+    ],
+    "url": "https://arxiv.org/abs/2607.08741v1",
+    "arxivId": "2607.08741",
+    "doi": "10.1145/3811284",
+    "pdfUrl": "https://arxiv.org/pdf/2607.08741v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2607.08741v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript and reported evaluation",
+        "url": "https://arxiv.org/html/2607.08741v1"
+      }
+    ],
+    "classification": "Interactive human motion research, not an independently verified game-engine control pipeline.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author partial source",
+          "url": "https://github.com/nv-tlabs/ardy/tree/e706e27acc88070918308a10922b8f7174d0825e",
+          "kind": "partial",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0 (original inference code only)",
+            "url": "https://github.com/nv-tlabs/ardy/blob/e706e27acc88070918308a10922b8f7174d0825e/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://research.nvidia.com/labs/sil/projects/ardy/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2607.08741v1"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1145/3811284"
+        },
+        {
+          "label": "Pinned author partial source",
+          "url": "https://github.com/nv-tlabs/ardy/tree/e706e27acc88070918308a10922b8f7174d0825e"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Authors report mean 33 ms generation latency for their four-step interactive model; in Table 5 both ARDY and DiP run at 0.15 seconds under the autoregressive comparison protocol. Out-of-horizon goal error 2.92 versus 17.64 cm and FID 0.100 versus 1.453; 240 pairwise human comparisons. These are not end-to-end engine latency or player quality.",
+        "Long history can be inefficient. Author source mainly tested on Ubuntu 22.04 and RTX 4090, uses gated Meta Llama text encoder with account/token, and declares separate checkpoint and dataset terms, including NVIDIA Open Model for specified models. Apache-2.0 code does not establish full training parity or model/data rights. No independent inference, model download, account access or engine run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-17732",
+    "title": "ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning",
+    "description": "Transfers instruction-conditioned procedural level rewards across domains with aligned semantic directions and sparse target supervision.",
+    "authors": "In-Chang Baek, Geumhwan Hwang, Zehua Jiang, Julian Togelius, KyungJoong Kim",
+    "year": 2026,
+    "publication": "arXiv preprint v1 (2026-12-10); author reports acceptance at AAAI 2027 main technical track",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Procedural level generation",
+      "Reward transfer",
+      "Cross-domain generalization"
+    ],
+    "url": "https://arxiv.org/abs/2612.17732v1",
+    "arxivId": "2612.17732",
+    "pdfUrl": "https://arxiv.org/pdf/2612.17732v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2612.17732v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript and reported evaluation",
+        "url": "https://arxiv.org/html/2612.17732v1"
+      }
+    ],
+    "classification": "Cross-domain structural controllability research; domain-specific gameplay and playability are not established.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "unverified",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.17732v1"
+        }
+      ],
+      "notes": [
+        "ArXiv perpetual non-exclusive distribution license, not Creative Commons. Authors report five domain folds, 12.1% relative improvement in unseen-domain controllability; Table 6 Progress 0.689 ± 0.003 versus VIPCGRL 0.612 ± 0.008. Some baseline visual-semantic and diversity scores are higher; Progress is not gameplay success or human enjoyment.",
+        "Authors explicitly do not model gameplay mechanics or player interactions. Domain-specific transition and playability modeling is future work. Manuscript links a project page that could not be independently opened; no source availability or code license established. No independent training, dataset or game execution."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2508-09193",
+    "title": "Multi-Objective Instruction-Aware Representation Learning in Procedural Content Generation Reinforcement Learning",
+    "description": "Disentangles objective identities and target intensities for reinforcement-learning level generation from compound language instructions.",
+    "authors": "Sung-Hyun Kim, Geum-Hwan Hwang, In-Chang Baek, Seo-Young Lee, Kyung-Joong Kim",
+    "year": 2026,
+    "publication": "IEEE Conference on Games 2026; arXiv v3 (2026-05-07)",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Procedural level generation",
+      "Multi-objective learning",
+      "Instruction conditioning"
+    ],
+    "url": "https://arxiv.org/abs/2508.09193v3",
+    "arxivId": "2508.09193",
+    "pdfUrl": "https://arxiv.org/pdf/2508.09193v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2508.09193v3"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript and reported evaluation",
+        "url": "https://arxiv.org/html/2508.09193v3"
+      }
+    ],
+    "classification": "Multi-objective tile-level generation study, not evidence of general game design or actual playtesting.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Pinned author implementation source (license not established)",
+          "url": "https://github.com/k-shyun/MIPCGRL/tree/b2a39a1f5e45d18d206c9b0ff835a8e01488340d",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "License not established"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2508.09193v3"
+        },
+        {
+          "label": "Official CoG 2026 accepted papers",
+          "url": "https://www.cog2026.org/acceptedpapers"
+        },
+        {
+          "label": "Pinned author implementation source (license not established)",
+          "url": "https://github.com/k-shyun/MIPCGRL/tree/b2a39a1f5e45d18d206c9b0ff835a8e01488340d"
+        }
+      ],
+      "notes": [
+        "ArXiv perpetual non-exclusive distribution license, not Creative Commons. The latest v3 reports a 13.2% average controllability gain over IPCGRL under compound instructions; not the earlier v1 up-to 13.8% claim. Multi-label objective classification and multi-head regression support composition of objective subsets.",
+        "Residual objective conflicts and unequal reward magnitudes remain; adaptive reward weighting is future work. Author-linked repository is public but its root LICENSE could not be established (404); software, instruction set and data licenses are unspecified. No independent reproduction or dataset retrieval."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1145-3763319",
+    "title": "Control Operators for Interactive Character Animation",
+    "description": "Composes semantically meaningful control operators to let designers configure neural character controllers for multiple interactive tasks.",
+    "authors": "Ruiyu Gou, Michiel van de Panne, Daniel Holden",
+    "year": 2025,
+    "publication": "ACM Transactions on Graphics 44(6), article 231 (SIGGRAPH Asia 2025)",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Character controllers",
+      "Learned motion matching",
+      "Flow matching"
+    ],
+    "url": "https://doi.org/10.1145/3763319",
+    "doi": "10.1145/3763319",
+    "pdfUrl": "https://theorangeduck.com/media/uploads/other_stuff/ControlOperators.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Publisher citation",
+        "url": "https://doi.org/10.1145/3763319"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript and reported evaluation",
+        "url": "https://theorangeduck.com/media/uploads/other_stuff/ControlOperators.pdf"
+      }
+    ],
+    "classification": "Designer-facing animation control research with a small practitioner study, not a production-proven general controller.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Pinned author partial source (license not established)",
+          "url": "https://github.com/gouruiyu/ControlOperators/tree/a14a57c2fbbc1845d4b450214e02f9e5001fc32f",
+          "kind": "partial",
+          "license": {
+            "status": "unspecified",
+            "name": "License not established"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://www.theorangeduck.com/page/control-operators-interactive-character-animation"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://theorangeduck.com/media/uploads/other_stuff/ControlOperators.pdf"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1145/3763319"
+        },
+        {
+          "label": "Pinned author partial source (license not established)",
+          "url": "https://github.com/gouruiyu/ControlOperators/tree/a14a57c2fbbc1845d4b450214e02f9e5001fc32f"
+        }
+      ],
+      "notes": [
+        "Copyright owner/authors; publication rights licensed to ACM, no blanket reuse grant. Nine industry practitioners completed a move-to-target tutorial in roughly 1.5 hours excluding training. Authors report difficulty 1.9/5 and confidence for building another controller 3.1/5; scalability ratings favor the method, not uniformly better ratings. Estimated several-days alternative setup is not a controlled timing study.",
+        "Handcrafted vectors performed similarly; training and debugging concerns remain. Public Python reference is explicitly a simplified implementation, not the original Unreal Engine system. Source license not established; model/data rights independent. No gamepad demo, training or independent game-engine run."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1145-3757376-3771385",
+    "title": "Artist-in-the-Loop AI Animation: Real-Time Control and Synthesis with AnimHost",
+    "description": "Uses a modular node graph and TRACER integration to decouple motion generation from DCC applications for artist-led animation workflows.",
+    "authors": "Jonas Trottnow, Simon Haag, Francesco Andreussi, Simon Spielmann, Volker Helzle",
+    "year": 2025,
+    "publication": "SIGGRAPH Asia 2025 Technical Communications, article 41, pp. 1–5",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "foundation"
+    ],
+    "topics": [
+      "Animation production",
+      "DCC integration",
+      "Motion synthesis"
+    ],
+    "url": "https://doi.org/10.1145/3757376.3771385",
+    "doi": "10.1145/3757376.3771385",
+    "pdfUrl": "https://animationsinstitut.de/files/public/images/04_Forschung/PDFs/SA25_Artist-in-the-Loop_AI_Animation.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Publisher citation",
+        "url": "https://doi.org/10.1145/3757376.3771385"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript and reported evaluation",
+        "url": "https://animationsinstitut.de/files/public/images/04_Forschung/PDFs/SA25_Artist-in-the-Loop_AI_Animation.pdf"
+      }
+    ],
+    "classification": "Animation production case study primarily for blocking and previsualization, not a verified game-engine runtime.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author partial source",
+          "url": "https://github.com/FilmakademieRnd/AnimHost/tree/ffb8fb75f42344b5a930f870698f370fd29a2f02",
+          "kind": "partial",
+          "license": {
+            "status": "open-source",
+            "name": "MIT (original framework only)",
+            "url": "https://github.com/FilmakademieRnd/AnimHost/blob/ffb8fb75f42344b5a930f870698f370fd29a2f02/LICENSE.txt"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://animationsinstitut.de/files/public/images/04_Forschung/PDFs/SA25_Artist-in-the-Loop_AI_Animation.pdf"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1145/3757376.3771385"
+        },
+        {
+          "label": "Official conference presentation",
+          "url": "https://sa2025.conference-schedule.org/presentation/?id=tcom_117&sess=sess251"
+        },
+        {
+          "label": "Pinned author partial source",
+          "url": "https://github.com/FilmakademieRnd/AnimHost/tree/ffb8fb75f42344b5a930f870698f370fd29a2f02"
+        }
+      ],
+      "notes": [
+        "Publisher specifies personal/classroom copying permission, not blanket commercial reuse. Authors report two productions. Survivor used generated animation in 12 shots, about 800 frames and one third of the film; artists report roughly one-third reduction in blocking time. Output primarily aided previsualization and layout before refinement. KITSUNE is a hybrid film/game production case. Reported live generation latency below 100 ms is not end-to-end engine frame rate.",
+        "Foot sliding, jitter, diversity and UI limits remain; contact stabilization is planned. Original framework MIT; exact commit push CI not found and complete build availability not established. AI4Animation, motion capture data, dependencies and assets have independent terms. No program, source build or independent production reproduction."
+      ]
+    }
   }
 ]
