@@ -51249,4 +51249,275 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "cozy-coast",
+    "title": "Cozy Coast",
+    "description": "A stylized 3D fictional coastline city-building game with simulated town growth and a construction interface.",
+    "engine": "HTML5 / 3D renderer not disclosed",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author dacootya explicitly says Anthropic AI wrote gameplay code and AI-written Blender scripts generated 3D models under human design, testing and feedback; direct author statement clarifies the category listing omitting Code.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://dacootya.itch.io/cozy-coast",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Cozy Coast",
+      "url": "https://dacootya.itch.io/cozy-coast",
+      "kind": "source",
+      "note": "Author HTML5 browser game not independently loaded, source-only. Actual simulated coastal town in Year 7 with construction toolbar, fictional population and resource HUD. Current paused state is ordinary game interface, not a postcard. Exact capture inputs, build and state origin unknown; no independent execution, audio or real infrastructure/financial advice."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://dacootya.itch.io/cozy-coast",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; creator attribution retained, no broader rights inferred. Audio not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://dacootya.itch.io/cozy-coast",
+      "note": "Author dacootya explicitly says Anthropic AI wrote gameplay code and AI-written Blender scripts generated 3D models under human design, testing and feedback; direct author statement clarifies the category listing omitting Code."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "cozy-coast",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "cb956d13cc2ae0216f61a5129b7504367d80a5c5d205bf3b8bfbb398843e65a1",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "trick-shot-volley",
+    "title": "Trick Shot Volley",
+    "description": "A stylized 3D arcade volleyball game featuring fictional cartoon robots and match-specific timing interactions.",
+    "engine": "HTML5 / 3D renderer not disclosed",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author urakimou states humans designed and directed the game, AI coding assistants helped code, dialogue and translations, and visuals are rendered in real-time 3D by game code. Exact coding model unspecified.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://urakimou.itch.io/trick-shot-volley",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Trick Shot Volley",
+      "url": "https://urakimou.itch.io/trick-shot-volley",
+      "kind": "source",
+      "note": "Author HTML5 browser release not independently loaded, source-only. Actual robot volleyball court with fictional Cyan 6 / Flare 9 match point, stamina and tap interaction UI. Exact build, capture input and match/scenario origin unknown, no claim of independently played regular match, completed puzzle, replay or audio. No actual sport guidance."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://urakimou.itch.io/trick-shot-volley",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; retain original creator attribution and portrait aspect, no broader rights inferred; author separately credits music generated with Gemini, not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://urakimou.itch.io/trick-shot-volley",
+      "note": "Author urakimou states humans designed and directed the game, AI coding assistants helped code, dialogue and translations, and visuals are rendered in real-time 3D by game code. Exact coding model unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "trick-shot-volley",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "cb956d13cc2ae0216f61a5129b7504367d80a5c5d205bf3b8bfbb398843e65a1",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "sleepwalkers",
+    "title": "SLEEPWALKERS",
+    "description": "A prototype fictional 3D light-and-crowd puzzle with author-described staged levels.",
+    "engine": "Three.js / Electron",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author identifies Claude Opus 5.5 as the programming assistant and reports an AI-assisted prototype with procedural visual assets. Exact proportion of code and capture setup unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the fictional puzzle-stage overview; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://kls-hou.itch.io/sleepwalkers",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download SLEEPWALKERS",
+      "url": "https://kls-hou.itch.io/sleepwalkers",
+      "kind": "download",
+      "note": "Actual prototype 3D fictional puzzle-stage overview with many tiny abstract cartoon figures forming a line along raised platforms and a right-angle corridor. No HUD in this author original; the visible character formation corresponds to the described game mechanic. Exact capture input/build unknown, no independent gameplay or outcome claim. Author lists Sleepwalkers.exe (96 MB) for Windows; downloadable package metadata only. No download, installation, execution or audio; no claim of safety or independent run."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://kls-hou.itch.io/sleepwalkers",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse rights unknown. Author credits Three.js and Electron as separate components; their licenses do not establish game or screenshot licensing. No broader reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://kls-hou.itch.io/sleepwalkers",
+      "note": "Author identifies Claude Opus 5.5 as the programming assistant and reports an AI-assisted prototype with procedural visual assets. Exact proportion of code and capture setup unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "sleepwalkers",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "cb956d13cc2ae0216f61a5129b7504367d80a5c5d205bf3b8bfbb398843e65a1",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "hoop-heat",
+    "title": "Hoop Heat: 3D Basketball Shooting Game",
+    "description": "A stylized 3D single-player basketball arcade game with a fictional AI opponent, timing feedback and an arena.",
+    "engine": "HTML5 / WebGL",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The current Coyotelikes author page declares AI Assisted Code; exact coding model and contribution extent unspecified.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://coyotelikes.itch.io/hoop-heat",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Hoop Heat: 3D Basketball Shooting Game",
+      "url": "https://coyotelikes.itch.io/hoop-heat",
+      "kind": "source",
+      "note": "Author HTML5 page, not independently loaded. Actual stylized basketball gameplay UI, 0 points, 0:56 clock and shot timing meter; no title or locker overlay, distinct from author-described automatic title background. Exact capture inputs, build and state unknown. No independent run, account, audio or real sports advice."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://coyotelikes.itch.io/hoop-heat",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; original creator attribution only, no third-party brand or asset rights inferred. Audio not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://coyotelikes.itch.io/hoop-heat",
+      "note": "The current Coyotelikes author page declares AI Assisted Code; exact coding model and contribution extent unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "hoop-heat",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "cb956d13cc2ae0216f61a5129b7504367d80a5c5d205bf3b8bfbb398843e65a1",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "bravakin",
+    "title": "Bravakin",
+    "description": "A 3D stylized arcade party-game collection with fictional kart racing and other author-described minigames.",
+    "engine": "Windows / WebGL 2",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author Zuko_Xmv declares generative AI assistance with game code, writing, visual design and procedural model code; exact model and contribution extent unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://zuko-xmv.itch.io/bravakin",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Bravakin",
+      "url": "https://zuko-xmv.itch.io/bravakin",
+      "kind": "download",
+      "note": "Author lists Bravakin Windows x64 ZIP 35 MB, unsigned launcher metadata only; no execution or security warning bypass. Actual moonlit fictional kart race 0:02.98, Lap 1/3 and 6th, mini-map; exact mode, capture inputs, label identities and build unknown. No CPU/local/online verification, independent run, audio or real driving advice."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://zuko-xmv.itch.io/bravakin",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; creator attribution retained, no third-party IP or asset rights inferred, audio not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://zuko-xmv.itch.io/bravakin",
+      "note": "Author Zuko_Xmv declares generative AI assistance with game code, writing, visual design and procedural model code; exact model and contribution extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "bravakin",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "cb956d13cc2ae0216f61a5129b7504367d80a5c5d205bf3b8bfbb398843e65a1",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "lamplight-new-years-eve",
+    "title": "Lamplight on New Year’s Eve",
+    "description": "A cozy planar grid puzzle rendered as a miniature 3D fictional winter village.",
+    "engine": "EdenSpark",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author yuanhungchang states an AI coding agent wrote game logic, rendering, UI and input, tested in EdenSpark; procedural 3D models and generated/solver-checked levels selected and tuned by the human author, exact AI model unspecified.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://yuanhungchang.itch.io/lamplight-new-years-eve",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Lamplight on New Year’s Eve",
+      "url": "https://yuanhungchang.itch.io/lamplight-new-years-eve",
+      "kind": "download",
+      "note": "Author Windows ZIP 109 MB metadata only, no executable package accessed. Actual 3D-rendered planar village board Level 1/5, 12 moves and par 12, in-game flame meter and on-board end-task feedback visible. Exact capture inputs/build/state and solver linkage unknown; no independent run or completion, puzzle solution, audio or real-world fire/lighting advice."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://yuanhungchang.itch.io/lamplight-new-years-eve",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; creator attribution retained. Author credits Noto Sans TC under SIL Open Font License 1.1 separately; no broader reuse inferred. Audio and score not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://yuanhungchang.itch.io/lamplight-new-years-eve",
+      "note": "Author yuanhungchang states an AI coding agent wrote game logic, rendering, UI and input, tested in EdenSpark; procedural 3D models and generated/solver-checked levels selected and tuned by the human author, exact AI model unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "lamplight-new-years-eve",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "cb956d13cc2ae0216f61a5129b7504367d80a5c5d205bf3b8bfbb398843e65a1",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]
