@@ -81727,5 +81727,430 @@
         "Author-reported research only; no independent reproduction or runtime/media/data access."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2608-07012",
+    "title": "Scenix: Sparse-View 3D Scene Reconstruction via Executable Scene Programs",
+    "description": "Research on structured editable scene programs, separating virtual room geometry and placement from asset realization and iterative refinement.",
+    "authors": "Kai Li, Lutao Jiang, Zhenyang Li, Jiayu Dong, Jierui Zhang, Yingda Yin, Runze Zhang, Kai Yan, Xiaoyang Huang, Keyang Luo, Xin Wang, Xiangyu Zhao, Weikai Chen",
+    "year": 2026,
+    "publication": "arXiv preprint, v1, 7 August 2026",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build",
+      "design"
+    ],
+    "topics": [
+      "Editable 3D scenes",
+      "Scene programs",
+      "Spatial consistency"
+    ],
+    "url": "https://arxiv.org/abs/2608.07012v1",
+    "arxivId": "2608.07012",
+    "pdfUrl": "https://arxiv.org/pdf/2608.07012v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Pinned author manuscript metadata",
+        "url": "https://arxiv.org/abs/2608.07012v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text: method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2608.07012v1"
+      }
+    ],
+    "classification": "Author paper §5–6 evaluates held-out, in-domain and 48 out-of-domain SpatialGen scenes. On the latter, Table 4 reports localization F1@5% from 0.244 to 0.327 for the 9B variant after both refinement stages. Authors note inventory over-generation under domain shift, semantic errors and orientation ambiguities. This is authored reconstruction research and a possible virtual scene-authoring representation, not executable game-engine compatibility, playable level validation, actual apartment scanning or independent reproduction. The authors report roughly 110,000 mixed synthetic and real training/evaluation scenes; no actual imagery, records, private spaces, datasets or assets obtained. arXiv nonexclusive distribution license only; author implementation, model, data and asset licenses not established.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/html/2608.07012v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. No code, model, data, media or external service rights implied.",
+        "Author paper §5–6 evaluates held-out, in-domain and 48 out-of-domain SpatialGen scenes. On the latter, Table 4 reports localization F1@5% from 0.244 to 0.327 for the 9B variant after both refinement stages. Authors note inventory over-generation under domain shift, semantic errors and orientation ambiguities. This is authored reconstruction research and a possible virtual scene-authoring representation, not executable game-engine compatibility, playable level validation, actual apartment scanning or independent reproduction. The authors report roughly 110,000 mixed synthetic and real training/evaluation scenes; no actual imagery, records, private spaces, datasets or assets obtained. arXiv nonexclusive distribution license only; author implementation, model, data and asset licenses not established.",
+        "Author-reported research only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2605-12449",
+    "title": "LychSim: A Controllable and Interactive Simulation Framework for Vision Research",
+    "description": "Unreal Engine 5 research framework for structured virtual scenes with a programmatic interface and model-assisted scene editing.",
+    "authors": "Wufei Ma, Chloe Wang, Siyi Chen, Jiawei Peng, Patrick Li, Alan Yuille",
+    "year": 2026,
+    "publication": "arXiv preprint, v1, 12 May 2026; authors report CVPR 2026 3D-LLM/VLA Workshop",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Unreal Engine scene authoring",
+      "Agent interfaces",
+      "Virtual scene inspection"
+    ],
+    "url": "https://arxiv.org/abs/2605.12449v1",
+    "arxivId": "2605.12449",
+    "pdfUrl": "https://arxiv.org/pdf/2605.12449v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Pinned author manuscript metadata",
+        "url": "https://arxiv.org/abs/2605.12449v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text: method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2605.12449v1"
+      }
+    ],
+    "classification": "Author §4.3 describes example virtual scene layout and multi-turn editing with two language-model agents; authors acknowledge floating/overlapping objects and failures of spatial reasoning. These are illustrative case studies, not a validated independent engine runtime or general game-authoring benchmark. Appendix B announces future MIT C++/Python/MCP source and CC BY 4.0 curated annotations; underlying meshes remain subject to Fab Marketplace terms. No released implementation/license was established independently, so not listed as open source. CC BY 4.0 paper does not cover those assets. Only fictional scene-authoring research, not real navigation, robotics, control, physical design or adversarial system operation. No project, model, data, media, tools or actual runtime obtained or executed.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author research project page (listed by paper; release not verified)",
+          "url": "https://lychsim.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/html/2605.12449v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0. No code, model, data, media or external service rights implied.",
+        "Author §4.3 describes example virtual scene layout and multi-turn editing with two language-model agents; authors acknowledge floating/overlapping objects and failures of spatial reasoning. These are illustrative case studies, not a validated independent engine runtime or general game-authoring benchmark. Appendix B announces future MIT C++/Python/MCP source and CC BY 4.0 curated annotations; underlying meshes remain subject to Fab Marketplace terms. No released implementation/license was established independently, so not listed as open source. CC BY 4.0 paper does not cover those assets. Only fictional scene-authoring research, not real navigation, robotics, control, physical design or adversarial system operation. No project, model, data, media, tools or actual runtime obtained or executed.",
+        "Author-reported research only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2503-13579",
+    "title": "ASMR: Adaptive Skeleton-Mesh Rigging and Skinning via 2D Generative Prior",
+    "description": "Research on adapting virtual stylized-character skeletons and skinning weights across differing mesh and rig structures for animation asset authoring.",
+    "authors": "Seokhyeon Hong, Soojin Choi, Chaelin Kim, Sihun Cha, Junyong Noh",
+    "year": 2025,
+    "publication": "Computer Graphics Forum 44(2), e70052; Eurographics 2025",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Virtual character assets",
+      "Rigging",
+      "Skinning and animation"
+    ],
+    "url": "https://arxiv.org/abs/2503.13579v1",
+    "arxivId": "2503.13579",
+    "doi": "10.1111/cgf.70052",
+    "pdfUrl": "https://arxiv.org/pdf/2503.13579v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Pinned manuscript metadata",
+        "url": "https://arxiv.org/abs/2503.13579v1"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1111/cgf.70052"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation and limitations",
+        "url": "https://arxiv.org/html/2503.13579v1"
+      }
+    ],
+    "classification": "Author paper compares predicted rig structure, skinning and deformation with prior approaches; §5 reports occasional weight leakage, blurred joint influence, difficulty with fine auxiliary joints and geometry robustness limits. This is author offline virtual character asset research, not playable-engine integration or independent animation quality certification. Author repository at pinned README bf0e7e6… only promises a future release; no actual code/license established. Manuscript CC BY-NC-SA 4.0 carries non-commercial/share-alike conditions; no permission inferred for motion data, pretrained models, assets or outputs. No images, person records, movement samples, models, data, media or execution.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2503.13579v1"
+        },
+        {
+          "label": "Publication DOI evidence",
+          "url": "https://pure.kaist.ac.kr/en/publications/asmr-adaptive-skeleton-mesh-rigging-and-skinning-via-2d-generativ/"
+        },
+        {
+          "label": "Paper terms",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        {
+          "label": "Pinned author repository README (not executed)",
+          "url": "https://github.com/seokhyeonhong/asmr/blob/bf0e7e6ff039e4644c766972c6beba5581059060/README.md"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY-NC-SA 4.0. Separate software, model, asset and dataset rights not implied.",
+        "Author paper compares predicted rig structure, skinning and deformation with prior approaches; §5 reports occasional weight leakage, blurred joint influence, difficulty with fine auxiliary joints and geometry robustness limits. This is author offline virtual character asset research, not playable-engine integration or independent animation quality certification. Author repository at pinned README bf0e7e6… only promises a future release; no actual code/license established. Manuscript CC BY-NC-SA 4.0 carries non-commercial/share-alike conditions; no permission inferred for motion data, pretrained models, assets or outputs. No images, person records, movement samples, models, data, media or execution.",
+        "Author-reported research only; no independent reproduction or runtime/media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2508-10898",
+    "title": "Puppeteer: Rig and Animate Your 3D Models",
+    "description": "Unified offline asset-authoring research for virtual articulated objects, combining rig estimation, skinning and reference-guided animation.",
+    "authors": "Chaoyue Song, Xiu Li, Fan Yang, Zhongcong Xu, Jiacheng Wei, Fayao Liu, Jiashi Feng, Guosheng Lin, Jianfeng Zhang",
+    "year": 2025,
+    "publication": "NeurIPS 2025 Main Conference, Advances in Neural Information Processing Systems 38",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Virtual character assets",
+      "Rigging",
+      "Skinning and animation"
+    ],
+    "url": "https://arxiv.org/abs/2508.10898v1",
+    "arxivId": "2508.10898",
+    "doi": "10.52202/085713-2422",
+    "pdfUrl": "https://arxiv.org/pdf/2508.10898v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Pinned manuscript metadata",
+        "url": "https://arxiv.org/abs/2508.10898v1"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.52202/085713-2422"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation and limitations",
+        "url": "https://arxiv.org/html/2508.10898v1"
+      }
+    ],
+    "classification": "Author §4 and appendices describe asset rigging and animation comparisons; the 21-participant eight-example preference study is an aggregate author report, not engine playback or a general quality guarantee. Appendix D states fine cloth/hair deformation is unresolved and per-scene optimization prevents real-time deployment; input video quality and occlusion matter. Pinned author Apache-2.0 code separate from checkpoints, video-generation providers, commercial benchmark assets and training datasets, none accessed or rights extended. arXiv nonexclusive distribution applies only to manuscript. No actual persons, imagery, recordings, models, data, media, service calls or implementation executed.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author implementation (not run)",
+          "url": "https://github.com/Seed3D/Puppeteer",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/Seed3D/Puppeteer/blob/1c0f9fc6ad209667a0ec5ceac9b59964938a8b51/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2508.10898v1"
+        },
+        {
+          "label": "Publication DOI evidence",
+          "url": "https://papers.nips.cc/paper_files/paper/2025/hash/689cffc97600f9deb8374fc8fa918b8e-Abstract-Conference.html"
+        },
+        {
+          "label": "Paper terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Pinned author repository README (not executed)",
+          "url": "https://github.com/Seed3D/Puppeteer/blob/1c0f9fc6ad209667a0ec5ceac9b59964938a8b51/README.md"
+        },
+        {
+          "label": "Pinned implementation code license",
+          "url": "https://github.com/Seed3D/Puppeteer/blob/1c0f9fc6ad209667a0ec5ceac9b59964938a8b51/LICENSE"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Separate software, model, asset and dataset rights not implied.",
+        "Author §4 and appendices describe asset rigging and animation comparisons; the 21-participant eight-example preference study is an aggregate author report, not engine playback or a general quality guarantee. Appendix D states fine cloth/hair deformation is unresolved and per-scene optimization prevents real-time deployment; input video quality and occlusion matter. Pinned author Apache-2.0 code separate from checkpoints, video-generation providers, commercial benchmark assets and training datasets, none accessed or rights extended. arXiv nonexclusive distribution applies only to manuscript. No actual persons, imagery, recordings, models, data, media, service calls or implementation executed.",
+        "Author-reported research only; no independent reproduction or runtime/media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2005-00559",
+    "title": "RigNet: Neural Rigging for Articulated Characters",
+    "description": "Foundational neural rig-generation research for virtual animated character meshes: predicts skeletal structure and surface skinning weights.",
+    "authors": "Zhan Xu, Yang Zhou, Evangelos Kalogerakis, Chris Landreth, Karan Singh",
+    "year": 2020,
+    "publication": "ACM Transactions on Graphics 39(4), SIGGRAPH 2020",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Virtual character assets",
+      "Rigging",
+      "Skinning and animation"
+    ],
+    "url": "https://arxiv.org/abs/2005.00559v2",
+    "arxivId": "2005.00559",
+    "doi": "10.1145/3386569.3392379",
+    "pdfUrl": "https://arxiv.org/pdf/2005.00559v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Pinned manuscript metadata",
+        "url": "https://arxiv.org/abs/2005.00559v2"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1145/3386569.3392379"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation and limitations",
+        "url": "https://arxiv.org/html/2005.00559v2"
+      }
+    ],
+    "classification": "Author §§6–7 compare against artist rigs and earlier methods, with separate stage ablations. Authors note one rig per training model, limited coverage of small accessory/helper joints, extra/missing joints and no guarantee of invariance to mesh resolution or connectivity. Historical SIGGRAPH work, not modern game-runtime benchmark or independent validation. Pinned author README says GPLv3, project page also names commercial licensing option, but LICENSE-GPLv3 exact path returned 404; not retried, exact code license unverified and no open-source label. Author dataset is separate and research-only access is requested in README, not obtained. arXiv nonexclusive distribution/ACM author manuscript personal-use no redistribution; no real people, model/rig dataset, commercial assets, media or runtime obtained.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [
+        {
+          "label": "Author implementation (not run)",
+          "url": "https://github.com/zhan-xu/RigNet",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "Author claims GPLv3; exact license file unavailable"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2005.00559v2"
+        },
+        {
+          "label": "Publication DOI evidence",
+          "url": "https://yzhou359.github.io/images/rignet.pdf#page=1"
+        },
+        {
+          "label": "Paper terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Pinned author repository README (not executed)",
+          "url": "https://github.com/zhan-xu/RigNet/blob/589a928b9731b2693165e80d190e343bd6d6b762/README.md"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Separate software, model, asset and dataset rights not implied.",
+        "Author §§6–7 compare against artist rigs and earlier methods, with separate stage ablations. Authors note one rig per training model, limited coverage of small accessory/helper joints, extra/missing joints and no guarantee of invariance to mesh resolution or connectivity. Historical SIGGRAPH work, not modern game-runtime benchmark or independent validation. Pinned author README says GPLv3, project page also names commercial licensing option, but LICENSE-GPLv3 exact path returned 404; not retried, exact code license unverified and no open-source label. Author dataset is separate and research-only access is requested in README, not obtained. arXiv nonexclusive distribution/ACM author manuscript personal-use no redistribution; no real people, model/rig dataset, commercial assets, media or runtime obtained.",
+        "Author-reported research only; no independent reproduction or runtime/media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-44427",
+    "title": "SABER: Hierarchical Macro-to-Micro 2D Sprite Animation via Programmatic Block Editing and Palette-Aligned Pixel Refinement",
+    "description": "Research on author-guided pixel-art animation using structured block edits followed by palette-preserving image refinement.",
+    "authors": "Jiashu Pu, Ling Cheng, Qian Shao",
+    "year": 2026,
+    "publication": "arXiv preprint, v1, 28 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Sprite animation",
+      "Pixel art",
+      "Artist-guided authoring"
+    ],
+    "url": "https://arxiv.org/abs/2612.44427v1",
+    "arxivId": "2612.44427",
+    "pdfUrl": "https://arxiv.org/pdf/2612.44427v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Pinned author manuscript metadata",
+        "url": "https://arxiv.org/abs/2612.44427v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author evaluation, limitations and ethics statement",
+        "url": "https://arxiv.org/html/2612.44427v1"
+      }
+    ],
+    "classification": "Author December 28, 2026 arXiv v1 reports +24.8 average points relative to compared methods on its 11-game benchmark and 1.17 seconds per animation with an 8B VLM paired with a 200M editor on a single RTX 3090. These are fixed author sample/metric/hardware results, not independent asset-quality or game-engine playback verification. Current experiments focus on compact walking/running cycles rather than arbitrary noncyclic or large multipart animations, with only 2B/8B backbones evaluated. Author Ethical Considerations says open-source or purchased commercial game/pack sprites used for non-redistributed academic research; purchase does not establish broad training/reuse rights and raw datasets are not released. No code or model license established. Nonexclusive arXiv paper distribution only; no actual game assets, images, models, data, media, audio or execution acquired.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2612.44427v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper arXiv nonexclusive distribution only. DOI registration shown pending in metadata; not recorded as confirmed.",
+        "Author December 28, 2026 arXiv v1 reports +24.8 average points relative to compared methods on its 11-game benchmark and 1.17 seconds per animation with an 8B VLM paired with a 200M editor on a single RTX 3090. These are fixed author sample/metric/hardware results, not independent asset-quality or game-engine playback verification. Current experiments focus on compact walking/running cycles rather than arbitrary noncyclic or large multipart animations, with only 2B/8B backbones evaluated. Author Ethical Considerations says open-source or purchased commercial game/pack sprites used for non-redistributed academic research; purchase does not establish broad training/reuse rights and raw datasets are not released. No code or model license established. Nonexclusive arXiv paper distribution only; no actual game assets, images, models, data, media, audio or execution acquired.",
+        "Author-reported research only; no independent reproduction."
+      ]
+    }
   }
 ]

@@ -9417,5 +9417,203 @@
     "logoSourceUrl": null,
     "notes": "Pinned MIT copyright names Yong Woon Yap. Third-party host, dependencies, and assets governed separately; no logo or assets adopted. MIT applies to mcp-server/agent/docs only, not included binary host.",
     "sha256": null
+  },
+  "godot-road-generator-theduckcow": {
+    "organization": "Moo-Ack! Productions",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/TheDuckCow/godot-road-generator/blob/7cbefde04e57a84499c5d8ba636c9cb4fd7d22c0/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2025 Moo-Ack! Productions. Host, dependencies, assets and external services governed separately; no logos or assets adopted.",
+    "sha256": null
+  },
+  "godot-rapier-physics-appsinacup": {
+    "organization": "Fabrice Cipolla, Sp3ctralCat and Dragos Daian",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/appsinacup/godot-rapier-physics/blob/d65ee51486abafaacf28ba173277ad357bd62dc6/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2023 Fabrice Cipolla, Sp3ctralCat and Dragos Daian. Host, dependencies, assets and external services governed separately; no logos or assets adopted.",
+    "sha256": null
+  },
+  "beehave-bitbrain": {
+    "organization": "bitbrain",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/bitbrain/beehave/blob/fe589153fa780a3f88989578ceb5f539afffb7c2/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2023 bitbrain. Host, dependencies, assets and external services governed separately; no logos or assets adopted.",
+    "sha256": null
+  },
+  "tsubunova-haruki": {
+    "organization": "TsubuNova contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/HarukiExplorer/TsubuNova/blob/734af236eab2a00272dfeb6c2b29a7c9bfcf2cb8/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2026 TsubuNova contributors. Host, dependencies, assets and external services governed separately; no logos or assets adopted.",
+    "sha256": null
+  },
+  "renpy-skill-for-codex-banjtheman": {
+    "organization": "Banjo Obayomi",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/banjtheman/renpy_mcp_server/blob/4e4280b6b9b1f82e403ff8041fdaf08f3eb12b70/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2025 Banjo Obayomi. Host, dependencies, assets and external services governed separately; no logos or assets adopted.",
+    "sha256": null
+  },
+  "gaea-godot-benjatk": {
+    "organization": "BenjaTK",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/gaea-godot/gaea/blob/79461f6491e796bc50939babceb14d34f019a588/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2023 BenjaTK. Third-party rights separate; no logo or assets adopted.",
+    "sha256": null
+  },
+  "unity-validator-fidt17": {
+    "organization": "fidt17",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/fidt17/Validator/blob/1d50d12498f4b1710b5ffd82e9df939b425e3a87/Assets/fidt17/UnityValidationModule/package.json",
+    "logoSourceUrl": null,
+    "notes": "Pinned package author names fidt17; Unlicense has no named copyright owner. Third-party rights separate; no logo or assets adopted.",
+    "sha256": null
+  },
+  "unity-nanomesh-liyonghelpme": {
+    "organization": "NanoMesh",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/liyonghelpme/UnityNanoMesh/blob/c111f71099dd4a222153196d2ffb3e89ad0912e0/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2026 NanoMesh. Third-party rights separate; no logo or assets adopted.",
+    "sha256": null
+  },
+  "storylet-studio-storylets": {
+    "organization": "Ian Thomas",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/storylet-studio/storylets/blob/3e02d6cc45654830f9cc0be5fe6e2e009e6bdbf7/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2026 Ian Thomas. Third-party rights separate; no logo or assets adopted.",
+    "sha256": null
+  },
+  "gdllm-godot-agentic-harness-exonfang": {
+    "organization": "Exonfang",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Exonfang/gdllm-godot-agentic-harness/blob/c3e01c3d06d5884271bb977d63628ca0f6bf82c6/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2026 Exonfang. Third-party rights separate; no logo or assets adopted.",
+    "sha256": null
+  },
+  "godot-aseprite-wizard-vinicius": {
+    "organization": "Vinicius Gerevini",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/viniciusgerevini/godot-aseprite-wizard/blob/eede800f161bbadc10d01a736421c9efbfee9757/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2020 Vinicius Gerevini. Separate host, dependency, assets and external service rights. No logo or assets adopted.",
+    "sha256": null
+  },
+  "pixelmaker-godot-kbraiden": {
+    "organization": "kbraiden",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/kbraiden/pixelmaker-godot-plugin/blob/453cfd96edb14cede77a57d90f8fb77be16cd86b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2026 kbraiden. Separate host, dependency, assets and external service rights. No logo or assets adopted.",
+    "sha256": null
+  },
+  "unity-animationui-dhafinfawwaz": {
+    "organization": "Dhafin Fawwaz Ikramullah",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/DhafinFawwaz/Unity-AnimationUI/blob/7d1a940e3e794c4031b650c7fb3db651b79d3e28/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2022 Dhafin Fawwaz Ikramullah. Separate host, dependency, assets and external service rights. No logo or assets adopted.",
+    "sha256": null
+  },
+  "unity-blockpuzzle-level-editor-bugra": {
+    "organization": "Ahmet Bugra",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/darkstornmetu/BlockPuzzleLevelEditor/blob/3eb068d4c7f74ab6c31475f82ff760c01e1439af/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2025 Ahmet Bugra. Separate host, dependency, assets and external service rights. No logo or assets adopted.",
+    "sha256": null
+  },
+  "playgodot-randroid": {
+    "organization": "Randroid",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Randroids-Dojo/PlayGodot/blob/57261f4503d56937aacc957dbbf87b683d4dedbb/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2025 Randroid. Separate host, dependency, assets and external service rights. No logo or assets adopted.",
+    "sha256": null
+  },
+  "godotenv-chickensoft": {
+    "organization": "Chickensoft Games",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/chickensoft-games/GodotEnv/blob/0df8ef95ff2aa3fc62e556fe1d649eb5ef9a1d1f/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2022 Chickensoft Games. Separate host, dependency, assets and external service rights. No logo or assets adopted.",
+    "sha256": null
+  },
+  "blobsmith-autotile-wirer-leobaray": {
+    "organization": "Leonardo Baray Machado",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/leobaray/blobsmith-autotile-wirer/blob/61910ec9ef8268ab7b3eb9c3505f102209dfd103/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2025–2026 Leonardo Baray Machado. Host, dependencies, assets and any external service rights separate; no logo or assets adopted.",
+    "sha256": null
+  },
+  "puttyshape-benk": {
+    "organization": "Ben Kurtin",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/this-is-bennyk/puttyshape/blob/d2fc9716112d46b5f590e97d641542bf4b6202e6/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2025 Ben Kurtin. Host, dependencies, assets and any external service rights separate; no logo or assets adopted.",
+    "sha256": null
+  },
+  "ikigai-engine-jcity": {
+    "organization": "Daniil Glushchenko",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/J-CITY/IkigaiEngine/blob/8b00e5d8784a457324d009a7a57f96c9bb432012/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2020 Daniil Glushchenko. Host, dependencies, assets and any external service rights separate; no logo or assets adopted.",
+    "sha256": null
+  },
+  "hydrate-aclysma": {
+    "organization": "Philip Degarmo and other hydrate contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/aclysma/hydrate/blob/b8ca36638c6c75ef363a294b25cc23ab290bc461/LICENSE-MIT",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT option copyright names 2021–2024 Philip Degarmo and other hydrate contributors. Host, dependencies, assets and any external service rights separate; no logo or assets adopted.",
+    "sha256": null
+  },
+  "morgan-bevy-level-editor": {
+    "organization": "Nick Campbell",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/greysquirr3l/morgan-bevy/blob/ed358910bb2be89e94f1a958ccdc4cd97ed457b2/LICENSE-MIT",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT option copyright names 2026 Nick Campbell. Host, dependencies, assets and any external service rights separate; no logo or assets adopted.",
+    "sha256": null
+  },
+  "asset-studio-zorrobyte": {
+    "organization": "asset-studio contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/zorrobyte/asset-studio/blob/0af77402aa1217d4aec08201d8ca9c1f25410eed/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned 0BSD copyright names 2026 asset-studio contributors. Host, dependencies, assets and any external service rights separate; no logo or assets adopted.",
+    "sha256": null
   }
 }
