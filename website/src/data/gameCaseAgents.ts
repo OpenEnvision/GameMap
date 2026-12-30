@@ -1797,4 +1797,11 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "portico": ["other"],
   "magnet-builder": ["other"],
   "prism-rails": ["other"],
+
+  "cozy-coast": ["other"],
+  "trick-shot-volley": ["other"],
+  "sleepwalkers": ["claude-model"],
+  "hoop-heat": ["other"],
+  "bravakin": ["other"],
+  "lamplight-new-years-eve": ["other"],
 };

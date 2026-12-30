@@ -21396,5 +21396,35 @@
     "description": "b45be53aac32df4b373b4f416f4d7703ca9908e3f5d0099d458a30e6bb56a9a5",
     "aiUse": "df9ce078c2a429a3f6ffa944316d8ba64152ddcc57007581a542fc302081b704",
     "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:cozy-coast": {
+    "description": "2c0d340dff67513797a001e8df8be40f95f05e268cfcf14366baebb8076cb411",
+    "aiUse": "92206d299602fbfb4a8c6f131eba1a840fcae1a1b887425ded1a83c2cf2f6c41",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:trick-shot-volley": {
+    "description": "67213bb1acbecec7ac0481f5ac731dd058b791f5e83a13c16e66d5f4f5f69fa8",
+    "aiUse": "1684ea417ab2cfad4a229b3083e7d13ead12df26a4bfcb71bb6170e44f11d9d5",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:sleepwalkers": {
+    "description": "2ec35e3415aaafa8916a70a87ebacaa99dd33cf8d320c900f649ac038531ad8c",
+    "aiUse": "a2b56db2d56a1f2be9f2c0d7530e8fe34f5e43c054bf0273efbed75a9c9f3038",
+    "steps": "00e182eda12e52a196833a053162a4f3b55f4cebc2707712cc5834842388f5b9"
+  },
+  "example:hoop-heat": {
+    "description": "65ac03080515bd0a3ac497aceb36030efce804939d1d9c9a54cc79bf8ca32b2c",
+    "aiUse": "49d4bea7150cbb124ebc843049d2ecad7c8dc8fa461883d2dbe6d1b102060e2d",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:bravakin": {
+    "description": "f7c8b9980da6178312c425d40e04d53a3f3394bb377c256e677adf4d675d5e61",
+    "aiUse": "16391e86b0ea52ea3cfe035a568e129f1f7d035a4126f6adf2c59b039d1199e8",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:lamplight-new-years-eve": {
+    "description": "008f47f6a251469a2409a11160014db58873b3fc2f64e07964ec70c66598f88b",
+    "aiUse": "53ad95d72fcfb7ad53f4cac442f9f0a9b15243cfc8993766062a3a14a2178c88",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
   }
 }
