@@ -50206,4 +50206,548 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "glacier-run-bloatmonster",
+    "title": "Glacier Run",
+    "description": "A stylized 3D fictional kayak arcade game with colorful icy courses, virtual tricks and score challenges.",
+    "engine": "HTML5 / WebGL 2",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator BloatMonster explicitly states generative AI assisted game code, distant glacier backdrop, promotional illustrations and English store copy; gameplay screenshots come from the game.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://bloatmonster.itch.io/glacier-run",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Glacier Run",
+      "url": "https://bloatmonster.itch.io/glacier-run",
+      "kind": "source",
+      "note": "Author HTML5 page only, browser not independently verified. Active virtual course with score and timing HUD; exact inputs, build and score origin unknown. No independent execution, result claim, real-world water/rescue/sports guidance or audio."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://bloatmonster.itch.io/glacier-run",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown. Original author attribution retained; distinct promotional illustrations not included. No broader reuse inferred and audio not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://bloatmonster.itch.io/glacier-run",
+      "note": "Creator BloatMonster explicitly states generative AI assisted game code, distant glacier backdrop, promotional illustrations and English store copy; gameplay screenshots come from the game."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "glacier-run-bloatmonster",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "b3833b902f9bc3f79d8217913c00448a36328ee7056a1f9018d606f04eb3d4a9",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "rollout-rally",
+    "title": "Rollout Rally",
+    "description": "A 3D party marble racing game with bright stylized tracks and fictional physics challenges.",
+    "engine": "Unity / Blender",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator PAX Game Studio says AI coding assistants contributed to building/refining mechanics and AI-assisted Blender models; author distinguishes marketing imagery from screenshots captured from the game.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://paxgamestudio.itch.io/rollout-rally",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Rollout Rally",
+      "url": "https://paxgamestudio.itch.io/rollout-rally",
+      "kind": "source",
+      "note": "Author itch.io information page links Steam demo https://store.steampowered.com/app/3830030/Rollout_Rally/ ; no package or browser run verified. Selected screenshot is marked Work in progress / 1 player + 5 CPU, not necessarily current released build. CPU labels are fictional in-game labels; exact camera, input and state unknown. No independent runtime, multiplayer, audio or race completion."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://paxgamestudio.itch.io/rollout-rally",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown. Original author screenshot attribution only; no general reuse rights implied. Original music not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://paxgamestudio.itch.io/rollout-rally",
+      "note": "Creator PAX Game Studio says AI coding assistants contributed to building/refining mechanics and AI-assisted Blender models; author distinguishes marketing imagery from screenshots captured from the game."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "rollout-rally",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "b3833b902f9bc3f79d8217913c00448a36328ee7056a1f9018d606f04eb3d4a9",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "paths-of-light",
+    "title": "Paths of Light",
+    "description": "An atmospheric 3D isometric perspective puzzle game with a small fictional traveler, separated walkways and illuminated gateways.",
+    "engine": "3D desktop engine not disclosed",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author Zen_Play Studio / PlayVanta Studios explicitly states generative AI assisted code and visual development; gameplay screenshots are unaltered game captures, exact model and extent unspecified.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://shamrozbutt.itch.io/paths-of-light",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Paths of Light",
+      "url": "https://shamrozbutt.itch.io/paths-of-light",
+      "kind": "download",
+      "note": "Author lists free Windows x64 demo v1.1.0 39 MB, metadata only, no download or runtime. Paid full edition excluded. Selected actual perspective puzzle scene, exact build, inputs and state unknown; no independent movement, solved puzzle or audio."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://shamrozbutt.itch.io/paths-of-light",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; preserve author attribution, promotional illustrations excluded, no general reuse implied. Audio not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://shamrozbutt.itch.io/paths-of-light",
+      "note": "Author Zen_Play Studio / PlayVanta Studios explicitly states generative AI assisted code and visual development; gameplay screenshots are unaltered game captures, exact model and extent unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "paths-of-light",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "b3833b902f9bc3f79d8217913c00448a36328ee7056a1f9018d606f04eb3d4a9",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "izupoly",
+    "title": "IZUPOLY",
+    "description": "A 3D geometric convex-hull puzzle with fifty stages and a limited-move objective.",
+    "engine": "Web game",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly declares generative AI assistance in programming, mathematical calculations, translation and cover art; game rules and design human-directed.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://izumain.itch.io/izupoly",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: IZUPOLY",
+      "url": "https://izumain.itch.io/izupoly",
+      "kind": "source",
+      "note": "Actual geometric puzzle stage 5 of 50 with 3 moves, 9 vertices remaining, a glowing core and translucent polyhedron. No puzzle solution or exact capture build/input independently verified. Author offers an HTML5 game on the official page, but no independently verified runtime; no game execution or audio."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://izumain.itch.io/izupoly",
+      "scope": "unverified-project",
+      "note": "Game itself remains all rights reserved; author explicitly welcomes gameplay screenshot posts, reviews and educational or mathematical discussion. No game copying, redistribution, modification or commercial-use grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://izumain.itch.io/izupoly",
+      "note": "Author explicitly declares generative AI assistance in programming, mathematical calculations, translation and cover art; game rules and design human-directed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "izupoly",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "242e1ecc93e9df3d77dfbf18c3365edd0f7654710b6654742e2556f0203283ee",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "cybermaze-3d",
+    "title": "CyberMaze 3D",
+    "description": "A dynamically reconfiguring maze puzzle presented in 3D, with author-described graph-based maze generation.",
+    "engine": "Three.js / React / TypeScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly reports AI-assisted React/TypeScript/Three.js source code, refactoring and localisation under human direction. All game visuals are procedural; author reports fifty unit tests, not independently reproduced.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://yibeigen.itch.io/cybermaze-3d",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: CyberMaze 3D",
+      "url": "https://yibeigen.itch.io/cybermaze-3d",
+      "kind": "source",
+      "note": "Actual rendered maze game with overhead 3D perspective, blue player marker, Lesson 5, game timer 00:26.7 and 30 moves. This is not a separate explanatory algorithm-lab image; exact capture input and build unknown. Author offers a browser game and links the project repository, but source revision/license and runtime have not been independently verified; no execution or game audio."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://yibeigen.itch.io/cybermaze-3d",
+      "scope": "unverified-project",
+      "note": "Author links https://github.com/yibeigen/cyber-maze-3d and declares MIT code; exact repository revision and license not independently verified. Screenshot reuse rights unknown; no broader grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://yibeigen.itch.io/cybermaze-3d",
+      "note": "Author explicitly reports AI-assisted React/TypeScript/Three.js source code, refactoring and localisation under human direction. All game visuals are procedural; author reports fifty unit tests, not independently reproduced."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "cybermaze-3d",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "242e1ecc93e9df3d77dfbf18c3365edd0f7654710b6654742e2556f0203283ee",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "frostletter",
+    "title": "Frostletter",
+    "description": "An isometrically rendered planar railway-route puzzle on snowy fictional islands.",
+    "engine": "Unity",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author reports extensive generative AI assistance for design, code, text, translations and procedural 3D model code; author states screenshots come from the game.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://develick.itch.io/frostletter",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Frostletter",
+      "url": "https://develick.itch.io/frostletter",
+      "kind": "download",
+      "note": "Actual snow-island planar grid railway puzzle, Air Mail 06 / 7, Fisher’s Halt, 0/3 envelopes, 4/16 stars, undo/restart/hint interface. Isometric 3D rendering but planar puzzle mechanics; not a strict 3D game. Exact input/build unknown. Author lists Frostletter-Demo-Windows.zip 36 MB as a downloadable Windows demo, metadata only; no package download or execution. Exact screenshot build unknown."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://develick.itch.io/frostletter",
+      "scope": "unverified-project",
+      "note": "Project code and screenshot reuse rights unknown. Original gallery image attributed to the creator; no music or other media accessed and no wider permission inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://develick.itch.io/frostletter",
+      "note": "Author reports extensive generative AI assistance for design, code, text, translations and procedural 3D model code; author states screenshots come from the game."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "frostletter",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "242e1ecc93e9df3d77dfbf18c3365edd0f7654710b6654742e2556f0203283ee",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "polyharvest",
+    "title": "Poly-Harvest: Critical Mass",
+    "description": "A procedural 3D low-poly rolling and collecting game with fictional mass goals.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly says human designed, directed iterations and tested; the code was written with AI agents, and all 3D shapes are procedural Three.js geometry. The author page credits Three.js, Web Audio and AI coding agents.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://harvestworks.itch.io/polyharvest",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Poly-Harvest: Critical Mass",
+      "url": "https://harvestworks.itch.io/polyharvest",
+      "kind": "source",
+      "note": "Active 3D neon polygonal game scene with rolling cluster of fruits and virtual mass goal 14.8 kg of 650 kg, movement/progress interface. Root confirms 650 kg; original receipt contains a numerical transcription typo. Exact capture input/build unknown. Author browser game page and declared HTML5 release; actual runtime was not independently loaded. Retain source-only."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://harvestworks.itch.io/polyharvest",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse terms not confirmed; author attribution only. Three.js is separately licensed; no assertion about overall project. Audio not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://harvestworks.itch.io/polyharvest",
+      "note": "Author explicitly says human designed, directed iterations and tested; the code was written with AI agents, and all 3D shapes are procedural Three.js geometry. The author page credits Three.js, Web Audio and AI coding agents."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "polyharvest",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "242e1ecc93e9df3d77dfbf18c3365edd0f7654710b6654742e2556f0203283ee",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "aquaria-itsmirko",
+    "title": "AQUARIA",
+    "description": "A retro 3D-rendered aquarium management game featuring simulated fish, aquarium decoration and virtual progression goals.",
+    "engine": "3D desktop engine not disclosed",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author ItsMirko declares AI-assisted Code and Graphics on the author page; exact model and contribution extent unspecified.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://itsmirko.itch.io/aquaria",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download AQUARIA",
+      "url": "https://itsmirko.itch.io/aquaria",
+      "kind": "download",
+      "note": "Author lists AQUARIA-v1.0.zip, Windows 51 MB, name-your-own-price release metadata only. No package access, payment, independent execution or audio. Active Spanish objective 1/10, 2/4 progress and inventory HUD; generic Windows activation watermark visible and retained, exact capture inputs and build unknown. No actual animal care or financial advice."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://itsmirko.itch.io/aquaria",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown. Original author attribution and provenance only. No asset license inferred or audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://itsmirko.itch.io/aquaria",
+      "note": "Author ItsMirko declares AI-assisted Code and Graphics on the author page; exact model and contribution extent unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "aquaria-itsmirko",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "6925bfcc5f4f0a41cecd96cc5a7548b059808cb5f5fba0451cc92ca043f11b05",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "island-architect",
+    "title": "ISLAND ARCHITECT",
+    "description": "A minimalist 3D city-building game with fictional island construction, development counters and a placement toolbar.",
+    "engine": "HTML5 / 3D renderer not disclosed",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author CalfisDev declares AI Assisted Code, Graphics, Sounds and Text; model and contribution extent unspecified.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://calfisdev.itch.io/island-architect",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: ISLAND ARCHITECT",
+      "url": "https://calfisdev.itch.io/island-architect",
+      "kind": "source",
+      "note": "Author-declared HTML5 browser release, not independently loaded. Active Day 7 virtual island, population 29 and placement HUD; exact input, build and state unknown. No independent execution or audio; no real infrastructure, energy or financial guidance."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://calfisdev.itch.io/island-architect",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown. Original author attribution retained; no broader reuse implied. No audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://calfisdev.itch.io/island-architect",
+      "note": "Author CalfisDev declares AI Assisted Code, Graphics, Sounds and Text; model and contribution extent unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "island-architect",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "6925bfcc5f4f0a41cecd96cc5a7548b059808cb5f5fba0451cc92ca043f11b05",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "relic-rush-xyzzzgames",
+    "title": "Relic Rush",
+    "description": "A stylized third-person 3D runner demo set in colorful virtual worlds with timed obstacle courses and collectible challenges.",
+    "engine": "Unity / C# / HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author XYZZZ.GAMES explicitly states C# gameplay scripts were AI-assisted and 3D models and UI assembled in Unity; model and extent unspecified.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://xyzzzgames.itch.io/relic-rush",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Relic Rush",
+      "url": "https://xyzzzgames.itch.io/relic-rush",
+      "kind": "source",
+      "note": "Author-declared Unity HTML5 demo, not independently loaded. Active forest runner with time 01:19, score 170 and virtual collectible HUD; exact input, build and state unknown. No independent run, completion or audio; no real-world obstacle or safety advice."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://xyzzzgames.itch.io/relic-rush",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown. Original author attribution retained; third-party asset licensing not independently confirmed. No audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://xyzzzgames.itch.io/relic-rush",
+      "note": "Author XYZZZ.GAMES explicitly states C# gameplay scripts were AI-assisted and 3D models and UI assembled in Unity; model and extent unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "relic-rush-xyzzzgames",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "6925bfcc5f4f0a41cecd96cc5a7548b059808cb5f5fba0451cc92ca043f11b05",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "back-in-the-box",
+    "title": "Back in the Box",
+    "description": "A cozy first-person 3D game about packing tabletop pieces away after game night.",
+    "engine": "3D game",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author reports AI help for some game code and text, reviewed by creator, and distinct AI-edited cover/store artwork. Original in-game models/art are author-reported not generative AI.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://wratilabs.itch.io/back-in-the-box",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Back in the Box",
+      "url": "https://wratilabs.itch.io/back-in-the-box",
+      "kind": "download",
+      "note": "Actual first-person stylized 3D living-room tidying game, table with box and colorful game pieces, Tidy-up list 0/11 and Put away 3 progress. No gameplay input or build independently verified. Author lists free Windows ZIP 55 MB and Linux ZIP 48 MB demo packages; metadata only, no download, installation, execution or audio. Exact screenshot build unknown."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://wratilabs.itch.io/back-in-the-box",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse rights unknown. Creator gallery gameplay image, not AI-edited store cover; no reuse grant inferred for any game assets."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://wratilabs.itch.io/back-in-the-box",
+      "note": "Author reports AI help for some game code and text, reviewed by creator, and distinct AI-edited cover/store artwork. Original in-game models/art are author-reported not generative AI."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "back-in-the-box",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "8228f27129e61df5d3604d28b5b998e007800d1cc4e43d2aedbf34303bb73557",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "la-mandarina",
+    "title": "La Mandarina",
+    "description": "A cartoon 3D fictional restaurant and raft-management game, with author-described eighteen story chapters.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly reports AI-assisted code/dialogue reviewed and playtested by creator; in-game 3D models are procedural code, while cover art is AI-edited from game screenshots.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://monit4dev.itch.io/la-mandarina",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: La Mandarina",
+      "url": "https://monit4dev.itch.io/la-mandarina",
+      "kind": "source",
+      "note": "Actual stylized 3D fictional cartoon animal restaurant island, animal characters near counters and grill stations, coins and active feedback. Original upper edge partly omits HUD; no additional crop. Not independently run. Author hosts HTML5 game and links an additional author page; actual game not independently loaded or executed. No multiplayer session entered, no audio accessed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://monit4dev.itch.io/la-mandarina",
+      "scope": "unverified-project",
+      "note": "Overall game and screenshot reuse rights unknown. Author gallery image preserved as published, with its original top edge, no additional cropping or cover-art substitution. No wider reuse implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://monit4dev.itch.io/la-mandarina",
+      "note": "Author explicitly reports AI-assisted code/dialogue reviewed and playtested by creator; in-game 3D models are procedural code, while cover art is AI-edited from game screenshots."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "la-mandarina",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "8228f27129e61df5d3604d28b5b998e007800d1cc4e43d2aedbf34303bb73557",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]
