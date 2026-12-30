@@ -1426,6 +1426,67 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "unity-mcp-deathwing",
+    "name": "Unity MCP · Deathwing",
+    "category": "engine-mcp",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity editor and development-player verification bridge with source diffs, semantic QA and test workflow support.",
+    "detail": "Pinned server package 1.6.3 Node>=20; author explicitly distinguishes from CoplayDev/unity-mcp, no code shared. Node/C# local bridge includes guarded edits, visual checkpoint, play-state, regression and inspection tools; author security model says full editor-process authority, not a sandbox. Exact author CI 49626202289 five Node platform/version matrices and Claude plugin checks succeeded; EditMode workflow 49626202084 host/NUnit-result checks and configuration succeeded but actual Unity C# compile and EditMode job skipped. Docs workflow 49626202214 build/deploy success is not engine validation. MIT source; Unity and third-party terms separate. No connection, token, player, real project, logs, captures, code execution, installation or write performed.",
+    "url": "https://github.com/Deathwing/unity-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Deathwing/unity-mcp/tree/ad05f15e3aae5034928b4d02267c5783b50632c2"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Deathwing/unity-mcp/blob/ad05f15e3aae5034928b4d02267c5783b50632c2/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Deathwing/unity-mcp/blob/ad05f15e3aae5034928b4d02267c5783b50632c2/README.md"
+      },
+      {
+        "label": "Pinned SECURITY.md",
+        "url": "https://github.com/Deathwing/unity-mcp/blob/ad05f15e3aae5034928b4d02267c5783b50632c2/SECURITY.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/Deathwing/unity-mcp/blob/ad05f15e3aae5034928b4d02267c5783b50632c2/package.json"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/Deathwing/unity-mcp/actions/runs/49626202084"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/Deathwing/unity-mcp/actions/runs/49626202289"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/Deathwing/unity-mcp/actions/runs/49626202214"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "MCP",
+      "Game QA"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
     "id": "godot-engine",
     "name": "Godot Engine",
     "category": "engines",
@@ -3189,6 +3250,184 @@
       "3d"
     ],
     "year": 2020,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "syndra-engine-erfanmo",
+    "name": "Syndra Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Early-stage C++ game-graphics engine with scene/component editor, glTF loading and author-documented Vulkan/OpenGL rendering paths.",
+    "detail": "Pinned master README advertises v1.1.1-alpha release, exact CMake requires C++17 and names windows-x86_64. Vulkan 1.4 is default with OpenGL fallback; author lists scene serialization, materials, lighting and debug views. Asset manager, physics engine, CPU/GPU profiling and scripting remain future features. Author release metadata not a download, version equivalence not independently checked. Exact push CI zero. Apache-2.0 source copyright Erfan Momeni, imported model/texture libraries, host and demonstration assets separate. No binaries, GPU, editor, render, assets, media or runtime acquired or executed.",
+    "url": "https://github.com/ErfanMo77/Syndra",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ErfanMo77/Syndra/tree/2d1a19aa01763eb0cfea364bec3fa971e86ec1fe"
+      },
+      {
+        "label": "Pinned Apache-2.0 code license",
+        "url": "https://github.com/ErfanMo77/Syndra/blob/2d1a19aa01763eb0cfea364bec3fa971e86ec1fe/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/ErfanMo77/Syndra/blob/2d1a19aa01763eb0cfea364bec3fa971e86ec1fe/README.md"
+      },
+      {
+        "label": "Pinned CMakeLists.txt",
+        "url": "https://github.com/ErfanMo77/Syndra/blob/2d1a19aa01763eb0cfea364bec3fa971e86ec1fe/CMakeLists.txt"
+      }
+    ],
+    "tags": [
+      "Game engine",
+      "Vulkan",
+      "Scene editor"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2021,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "diligent-engine-graphics",
+    "name": "Diligent Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Cross-platform graphics framework for game rendering systems, with backend abstraction, shader tooling, sample applications and core/renderer QA.",
+    "detail": "Pinned author README describes D3D11/12, Vulkan, Metal, WebGPU, OpenGL/GLES/WebGL support; CMake separates DiligentCore, Tools, FX and Samples, optionally includes a Pro module if present, not acquired or represented as open. Exact pin has ten successful push workflows. Detailed latest five runs 51761925301 (Android), 51761925231 (Apple), 51761925277 (Linux), 51761925286 (Emscripten), 51761925354 (Windows) show selected build/unit/API/GPU/sample/renderer tests. Android ARM builds, iOS/tvOS and UWP are build-only in queried jobs; Chrome WebGPU/binding/render goldens are uneven (Linux selected all, Windows/macOS skips), several Windows configurations skip GPU/API. These are author CI settings/results, not independent GPU parity, physical devices or complete games. Apache-2.0 root license has no bespoke copyright line; DiligentGraphics is repository organization credit only, submodule/test data/assets/toolchain rights separate. No source package, binaries, tests, graphics device, samples, model, data or media acquired or executed.",
+    "url": "https://github.com/DiligentGraphics/DiligentEngine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/tree/934e33d286c0bab112d3063c63e583963ca47306"
+      },
+      {
+        "label": "Pinned Apache-2.0 code license",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/blob/934e33d286c0bab112d3063c63e583963ca47306/License.txt"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/blob/934e33d286c0bab112d3063c63e583963ca47306/README.md"
+      },
+      {
+        "label": "Pinned CMakeLists.txt",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/blob/934e33d286c0bab112d3063c63e583963ca47306/CMakeLists.txt"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51761925301"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51761925231"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51761925277"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51761925286"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51761925354"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51744520405"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51744520269"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51744520849"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51744520182"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51744520197"
+      }
+    ],
+    "tags": [
+      "Rendering framework",
+      "Multi-backend graphics",
+      "Render QA"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "strada-engine-anthony-sv",
+    "name": "Strada",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-oriented 3D game engine with a native editor, typed automation commands, visual scripting and game-runtime testing.",
+    "detail": "Pinned C++20/.NET10 engine uses Vulkan/NVRHI and C# or visual scripting. Author states active development with no release; documented scene authoring, editor/player tests, asset and scene format checks, project export and MCP commands are not permission to execute them. Exact author CI 45036890321 succeeds on format and ten Linux/Windows/macOS build/test jobs, Linux dependency steps skipped on other OS by design; TSan 45033188586 succeeds on author subsystem checks. No independent device, GPU, real game workflows or export tested. MIT original code; dependency notices name Jolt, NVRHI, .NET, Apache/zlib/other components and Poly Haven sample CC0 separately. Synthesized sample audio not acquired/reproduced. No package, project, assets, network or runtime.",
+    "url": "https://github.com/anthony-sv/3d-game-engine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/anthony-sv/3d-game-engine/tree/f38e5c614395852a041a9e9f00911a4b605e01a8"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/anthony-sv/3d-game-engine/blob/f38e5c614395852a041a9e9f00911a4b605e01a8/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/anthony-sv/3d-game-engine/blob/f38e5c614395852a041a9e9f00911a4b605e01a8/README.md"
+      },
+      {
+        "label": "Pinned ThirdPartyNotices.md",
+        "url": "https://github.com/anthony-sv/3d-game-engine/blob/f38e5c614395852a041a9e9f00911a4b605e01a8/ThirdPartyNotices.md"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/anthony-sv/3d-game-engine/actions/runs/45036890321"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/anthony-sv/3d-game-engine/actions/runs/45033188586"
+      }
+    ],
+    "tags": [
+      "3D game engine",
+      "Agent authoring",
+      "Native QA"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
     "verified": "2026-12-30"
   },
   {
@@ -7413,6 +7652,58 @@
     ],
     "dimensions": [
       "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godotion-thesandemon",
+    "name": "Godotion",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4 motion-graphics timeline for scene-node properties, transitions and game UI animation.",
+    "detail": "Pinned author v1.2.1 uses MotionTimeline resources and MotionPlayer runtime/preview, per-track offsets, easing and timeline authoring. Author README reports 333 core and 67 editor assertions in Godot 4.7-stable. Exact push workflows 31348018243 and 31348006903 succeeded; latest job test success and pinned workflow config defines Linux headless import, core, editor probe and two demo smoke checks; actual individual step status not supplied by connector. Editor probe is a test fixture, not ordinary game or authored animation production verification. Audio cues exist in demo/trigger tracks; no audio, soundtrack, preview, project or native tool obtained/played/run. MIT addon only, host and demo/third-party media rights separate.",
+    "url": "https://github.com/TheSandemon/godotion",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/TheSandemon/godotion/tree/eb79f8812f72dbeb3776f6ef67fec28b44491e8c"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/TheSandemon/godotion/blob/eb79f8812f72dbeb3776f6ef67fec28b44491e8c/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/TheSandemon/godotion/blob/eb79f8812f72dbeb3776f6ef67fec28b44491e8c/README.md"
+      },
+      {
+        "label": "Pinned author test workflow",
+        "url": "https://github.com/TheSandemon/godotion/blob/eb79f8812f72dbeb3776f6ef67fec28b44491e8c/.github/workflows/tests.yml"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/TheSandemon/godotion/actions/runs/31348018243"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/TheSandemon/godotion/actions/runs/31348006903"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Timeline",
+      "UI animation"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
     ],
     "year": 2026,
     "verified": "2026-12-30"
@@ -24117,6 +24408,324 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "mesh-origin-editor-wildox",
+    "name": "Mesh Origin Editor",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4 editor utility to adjust mesh origins and preserve visible placement when preparing fictional game assets.",
+    "detail": "Pinned plugin 1.0.0, Godot 4.x. Author describes bounding-box or custom pivot offsets baked into MeshInstance3D geometry with node position compensation, UndoRedo, ArrayMesh and built-in primitive support. This is source-reviewed edit-tool documentation, not verified non-destructive behavior, arbitrary imported skinning, export parity or scene regression. Exact push CI zero. MIT source copyright Wild Ox Studios; plugin manifest identifies author account uno1982, no personal identity inference. Host, meshes and third-party assets separate. No project, asset, native editor, mesh manipulation, export or media acquired or executed.",
+    "url": "https://github.com/uno1982/mesh-origin-pivot-editor",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/uno1982/mesh-origin-pivot-editor/tree/f14cf7554c4fc7008bfb94cb627aa025621d27b0"
+      },
+      {
+        "label": "Pinned MIT code license",
+        "url": "https://github.com/uno1982/mesh-origin-pivot-editor/blob/f14cf7554c4fc7008bfb94cb627aa025621d27b0/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/uno1982/mesh-origin-pivot-editor/blob/f14cf7554c4fc7008bfb94cb627aa025621d27b0/README.md"
+      },
+      {
+        "label": "Pinned addons/mesh-origin-editor/plugin.cfg",
+        "url": "https://github.com/uno1982/mesh-origin-pivot-editor/blob/f14cf7554c4fc7008bfb94cb627aa025621d27b0/addons/mesh-origin-editor/plugin.cfg"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Mesh pivot",
+      "Asset maintenance"
+    ],
+    "stages": [
+      "scene",
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-ghostmesh-greatsambino",
+    "name": "Ghost Mesh Plugin for Godot C#",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "C# Godot rendering helper that reuses a virtual mesh and skeleton on separate material or visibility layers for game-style outlining.",
+    "detail": "Pinned README says created with Godot 4.5, appears to work in 4.0 per author, not independently verified compatibility. Author describes automatic editor parent-mesh updates and explicit runtime refresh when resources change; a GDScript version remains only proposed. Exact push CI zero, supplemental plugin-config path 404 not retried; version metadata unavailable. MIT original code, host, examples and asset rights separate. No visual effects, real-world tracking, rendering, native editor, code, model or sample gameplay obtained or executed. Author rendering helper, not general rendering benchmark.",
+    "url": "https://github.com/GreatSambino/GhostMeshPluginCSharp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/GreatSambino/GhostMeshPluginCSharp/tree/90e79fa7bbba782044cc7be5784d883978ee9718"
+      },
+      {
+        "label": "Pinned MIT code license",
+        "url": "https://github.com/GreatSambino/GhostMeshPluginCSharp/blob/90e79fa7bbba782044cc7be5784d883978ee9718/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/GreatSambino/GhostMeshPluginCSharp/blob/90e79fa7bbba782044cc7be5784d883978ee9718/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Rendering layers",
+      "Visual effects"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "scene-builder-sci-comp",
+    "name": "Scene Builder & Productivity Commands",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.4+ scene placement and asset-browser editor tool for fictional 3D level authoring.",
+    "detail": "Author documents Node3D scene browser, collision-surface or plane placement, world-space grid snapping, asset collection, transform controls, curve placement and productivity commands. Large-scale MultiMesh scattering is explicitly out of scope; external tools listed for that purpose are separate. Editor-time colliders required for surface placement. Source-reviewed only; exact push CI zero. The MIT covers the plugin, not screenshot assets or the icon credited to Hano, Godot or external tools. No project edits, geometry operations, gallery, media or native editor executed.",
+    "url": "https://github.com/sci-comp/scene-builder",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sci-comp/scene-builder/tree/6d1cff9ded165b40bbe925e4260dc5b76be28c92"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/sci-comp/scene-builder/blob/6d1cff9ded165b40bbe925e4260dc5b76be28c92/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/sci-comp/scene-builder/blob/6d1cff9ded165b40bbe925e4260dc5b76be28c92/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Scene placement",
+      "Asset library"
+    ],
+    "stages": [
+      "scene",
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2024,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "gdt-terrain-generator-wondrkid00",
+    "name": "GDT Terrain Generator",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4 editor addon for previewing and baking procedural fictional 3D terrain.",
+    "detail": "Author documents Godot 4.6+, noise or imported heightmap sources, chunk preview, final baked meshes, material layers, distance LOD and optional static collision; reusable native presets. Demo needs Jolt Physics, and final generation/clear commands write or delete output. Author discloses hobby development with Codex. Source-reviewed only; exact push CI zero, no rendering, frame-rate, actual game collision or test completion claims. MIT source only, demo textures/heightmaps and Godot/Jolt independent rights. No image, geography, asset, file changes or runtime.",
+    "url": "https://github.com/wondrkid00/GDT-Terrain-Generator",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/wondrkid00/GDT-Terrain-Generator/tree/bd531b00cd7e6f047bc0e8ffe2fbdc0ac59904f1"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/wondrkid00/GDT-Terrain-Generator/blob/bd531b00cd7e6f047bc0e8ffe2fbdc0ac59904f1/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/wondrkid00/GDT-Terrain-Generator/blob/bd531b00cd7e6f047bc0e8ffe2fbdc0ac59904f1/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Procedural terrain",
+      "Level authoring"
+    ],
+    "stages": [
+      "scene",
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "building-generator-oli4k",
+    "name": "Building Generator for Godot",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.7 procedural virtual building asset generator with baked mesh LOD variants.",
+    "detail": "Author README changelog 0.2.0 describes resource-driven virtual house and prop styles, mesh recipes, separate LOD policies and baked scene catalogs (26 variants in author's documentation). Catalog is render meshes only; independently generated scenes use separate footprint/floor collisions. These are fictional scenery assets, not real-world architectural or safety advice. Exact push CI zero; author's declared triangle counts and one-material catalog strategy are not independently measured frame performance or full game readiness. MIT plugin source; Terrain3D, source textures and any external footprints/maps are separate; no map data, assets, scene exports, native engine or runtime acquired/executed.",
+    "url": "https://github.com/Oli4k/building-generator",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Oli4k/building-generator/tree/c6e662360dbd8d51fb1e62e0d9ce03190ee5fa79"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Oli4k/building-generator/blob/c6e662360dbd8d51fb1e62e0d9ce03190ee5fa79/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Oli4k/building-generator/blob/c6e662360dbd8d51fb1e62e0d9ce03190ee5fa79/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Procedural props",
+      "Mesh LOD"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "blender-asset-validator-hugomontanes",
+    "name": "Blender Asset Validator",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Blender 4.2+ configurable 3D mesh quality gates and export preparation for fictional game assets.",
+    "detail": "Pinned manifest 1.1.0. Author documents checks for names, transforms, topology, UVs, skinning, materials, LOD deviations, collision roles and export conventions for Unreal/Unity/Godot; blocking errors, explicit warning approval and batch reports. Author documents synthetic headless tests; an optional real scene is not committed, external Instant Meshes checks skip without it, and benchmark script is not part of the default runner. Exact push CI zero: no independent test, export, graphical editor or engine import success. GPL-3.0-or-later addon, CoACD 1.0.14 MIT wheel declared by manifest/not committed, optional Instant Meshes BSD-3-Clause separate; engine, dependencies and user assets separate. No wheels/scene/media/asset downloads, native programs, repair, import, export or filesystem changes.",
+    "url": "https://github.com/HugoMontanes/Blender_Asset_Validator",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/HugoMontanes/Blender_Asset_Validator/tree/8dad7d3c407a80d211206c647ea6c188ced57a67"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/HugoMontanes/Blender_Asset_Validator/blob/8dad7d3c407a80d211206c647ea6c188ced57a67/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/HugoMontanes/Blender_Asset_Validator/blob/8dad7d3c407a80d211206c647ea6c188ced57a67/README.md"
+      },
+      {
+        "label": "Pinned THIRD_PARTY_NOTICES.md",
+        "url": "https://github.com/HugoMontanes/Blender_Asset_Validator/blob/8dad7d3c407a80d211206c647ea6c188ced57a67/blender_asset_validator/THIRD_PARTY_NOTICES.md"
+      },
+      {
+        "label": "Pinned blender_manifest.toml",
+        "url": "https://github.com/HugoMontanes/Blender_Asset_Validator/blob/8dad7d3c407a80d211206c647ea6c188ced57a67/blender_asset_validator/blender_manifest.toml"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Asset QA",
+      "Export validation"
+    ],
+    "stages": [
+      "assets",
+      "test",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "mixabridge-uzairdeveloper223",
+    "name": "MixaBridge",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.4+ editor addon for organizing retargeted fictional character animation imports.",
+    "detail": "Author documents mapping locally supplied Mixamo-format bones to Godot's Humanoid SkeletonProfile, assembling AnimationLibraries, optional root-bone post-import and batch reimport. It modifies import settings, may conflict with existing custom scripts and temporarily block editor during reimport. No Adobe/Mixamo affiliation; their characters, animation files and services have separate terms. MIT only addon, exact push CI zero, no independent export/retarget quality or engine compatibility test. No assets, accounts, data, native editor, scripts, media or project changes.",
+    "url": "https://github.com/uzairdeveloper223/mixabridge",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/uzairdeveloper223/mixabridge/tree/789041e49a9ff1de707b9ebffa7966e370bb90fd"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/uzairdeveloper223/mixabridge/blob/789041e49a9ff1de707b9ebffa7966e370bb90fd/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/uzairdeveloper223/mixabridge/blob/789041e49a9ff1de707b9ebffa7966e370bb90fd/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Animation import",
+      "Retargeting"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "fbx-action-exporter-sivert",
+    "name": "FBX Action Exporter for Blender",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Blender 4+ batch exporter for separate fictional game-character animation action FBX files.",
+    "detail": "Author documentation describes filtered action/NLA selection, individual named FBX output, progress/cancel and transform, geometry and armature export settings using Blender's built-in exporter. Author states Unreal/Unity/Roblox applicability but no exact engine reimport success or cross-engine parity independently verified. Exact push CI zero. MIT addon code only; host exporters, rigs, animations, assets and target-engine terms separate. No Blender, rig, file writing, import/export, native program, media or sample acquired or executed.",
+    "url": "https://github.com/sivert-io/fbx-action-exporter",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sivert-io/fbx-action-exporter/tree/df2f875eb9a9e6515642a2f93dfe09991d22b2e0"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/sivert-io/fbx-action-exporter/blob/df2f875eb9a9e6515642a2f93dfe09991d22b2e0/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/sivert-io/fbx-action-exporter/blob/df2f875eb9a9e6515642a2f93dfe09991d22b2e0/README.md"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Animation export",
+      "FBX"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2025,
+    "verified": "2026-12-30"
+  },
+  {
     "id": "blender",
     "name": "Blender",
     "category": "3d",
@@ -36172,6 +36781,260 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "godot-game-harness-caruso",
+    "name": "Godot Game Harness",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Small reproducible Godot 4 template separating headless game logic tests from rendered visual observations.",
+    "detail": "Author documentation describes dependency-free GDScript test runner, separate screenshot autoload using Xvfb and software GL, optional test workflow recipe and a simple Pong example. The demo screenshot workflow can use auto-play; it is not proof of ordinary user input or actual playtesting. Exact push CI zero, optional guide is not a successful workflow. Linux virtual display and Godot required for visuals, no hardware or visual baselines verified. MIT source; engine and third-party assets separate. No dependency, program, screenshot, project writes, cache cleanup, execution or install performed.",
+    "url": "https://github.com/jonathancaruso/godot-game-harness",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/jonathancaruso/godot-game-harness/tree/8f4fdf4262b6697f6aacf051c0f927744d81e263"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/jonathancaruso/godot-game-harness/blob/8f4fdf4262b6697f6aacf051c0f927744d81e263/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/jonathancaruso/godot-game-harness/blob/8f4fdf4262b6697f6aacf051c0f927744d81e263/README.md"
+      },
+      {
+        "label": "Pinned author harness guide",
+        "url": "https://github.com/jonathancaruso/godot-game-harness/blob/8f4fdf4262b6697f6aacf051c0f927744d81e263/HARNESS.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Test harness",
+      "Agent iteration"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-performance-guardian-taofeeks",
+    "name": "Godot Performance Budget Guardian",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.5 synthetic performance QA, validated capture evidence and policy-based regression decisions.",
+    "detail": "Pinned author repository documents synthetic benchmark, portable runtime capture addon, deterministic absolute/relative budget gates and read-only editor evidence. Author final evaluation compares revisions 22af3b4… and 2bf5ff6… on ten fixed cases: 1/10 versus 10/10 correct actionable outcomes, with nine baseline capabilities unsupported, not faster gameplay. Optional AI excluded from primary score. Author reports Windows and limited WSL2 reproduction; fixture data and global counters cannot establish GPU, root cause or arbitrary customer projects. Exact push CI zero. MIT source, engine/service/model rights separate; no API, customer records, data fixtures, installs or runtime.",
+    "url": "https://github.com/TaofeekS/godot_performance_guardian",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/TaofeekS/godot_performance_guardian/tree/cecb87dacd512b83ce2f372ceb9ca88b750f393c"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/TaofeekS/godot_performance_guardian/blob/cecb87dacd512b83ce2f372ceb9ca88b750f393c/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/TaofeekS/godot_performance_guardian/blob/cecb87dacd512b83ce2f372ceb9ca88b750f393c/README.md"
+      },
+      {
+        "label": "Pinned author fixed-case evaluation",
+        "url": "https://github.com/TaofeekS/godot_performance_guardian/blob/cecb87dacd512b83ce2f372ceb9ca88b750f393c/FINAL_EVALUATION.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Performance QA",
+      "Regression gates"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-debug-menu-extended-libraries",
+    "name": "Godot Debug Menu",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Runtime Godot 4 development overlay displaying performance and graphics information for game QA.",
+    "detail": "Author documents FPS/frame-time statistics over 150 drawn frames, CPU/GPU metrics, compact/full overlay, engine rendering methods and exported projects. Device/software information may appear in overlay and author recommends bug-report screenshots; those are not obtained, requested or transmitted. Renderer/platform/window configuration and overlay overhead affect interpretation. Exact push CI zero; no device, GPU, sample or physical performance measurements independently validated. MIT except otherwise noted; author demo separate, no engine, asset, media, account or runtime accessed.",
+    "url": "https://github.com/godot-extended-libraries/godot-debug-menu",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/godot-extended-libraries/godot-debug-menu/tree/ff124615a7da981722b3927343b9965a6a156718"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/godot-extended-libraries/godot-debug-menu/blob/ff124615a7da981722b3927343b9965a6a156718/LICENSE.md"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/godot-extended-libraries/godot-debug-menu/blob/ff124615a7da981722b3927343b9965a6a156718/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Performance overlay",
+      "Game QA"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2023,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "untested-believer-oss",
+    "name": "Untested · Believer",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unreal code-focused coroutine test plugin for asynchronous game systems and structured results.",
+    "detail": "Author documents SquidTasks coroutine dependency, unit/world/client-server integration test classes, runner UI and JUnit XML commandlet reporting. Network fixtures are confined to author conceptual test scope; no server/client access or actual replication verification. Source-reviewed, exact push CI zero, no exact host engine version/compatibility verified or real project test. MIT original plugin, SquidTasks and Unreal engine/license separate. No plugin install, project source, native editor, server, logs or runtime obtained/executed.",
+    "url": "https://github.com/believer-oss/untested",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/believer-oss/untested/tree/9ddb3a780073b2d04977c7cb5777cc6ddc0258ff"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/believer-oss/untested/blob/9ddb3a780073b2d04977c7cb5777cc6ddc0258ff/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/believer-oss/untested/blob/9ddb3a780073b2d04977c7cb5777cc6ddc0258ff/README.md"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "Coroutine testing",
+      "Game integration QA"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2025,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "daedalic-test-automation",
+    "name": "Daedalic Test Automation Plugin",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Original UE4 integration-test plugin supporting scenario assertions and Gauntlet test reports.",
+    "detail": "Author documentation names Unreal Engine 4.23–4.27, C++ project to compile plugin, source Unreal build needed for Gauntlet workflow. Supports test lifecycle, assertion, delay, timeout, multivariant, performance and report facilities; author reports historic use in a commercial development project, not permission to acquire the game, assets or test traces. Do not infer UE5 support or present production certification. Exact push CI zero. MIT original plugin; engine, commercial IP, third-party assets/tools separate. No proprietary game, build, screenshots, tests, media, code or runtime obtained/executed.",
+    "url": "https://github.com/DaedalicEntertainment/ue4-test-automation",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/DaedalicEntertainment/ue4-test-automation/tree/d8bfd91fdd448860b596753339c7ce9f1f503438"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/DaedalicEntertainment/ue4-test-automation/blob/d8bfd91fdd448860b596753339c7ce9f1f503438/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/DaedalicEntertainment/ue4-test-automation/blob/d8bfd91fdd448860b596753339c7ce9f1f503438/README.md"
+      }
+    ],
+    "tags": [
+      "Unreal Engine 4",
+      "Gauntlet",
+      "Integration tests"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2020,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "uet-redpoint",
+    "name": "UET · Unreal Engine Tool",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unreal project build and test orchestration around BuildGraph and reproducible tool versions.",
+    "detail": "Author documents basic/advanced build configuration, version pinning, distributed test orchestration, retry and release facilities; predecessor Unreal Engine Scripts deprecated. Exact workflows 50855625946 and 50855625889 completed success: UET library tests on Windows/Linux/macOS, StringEnum/Cloud Framework tests, tool/shim/UEFS builds and publishing/container jobs; Test Schema Generation skipped. This confirms author tool pipeline, not actual Unreal game build, device execution, gameplay, deployed service or licensed console acceptance. MIT source copyright June Rhodes; Unreal/engine and external tool/service terms independent. No automatic version update, account/network, credential, remote device, package, project, deployment, code or data acquired/executed.",
+    "url": "https://github.com/RedpointGames/uet",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/RedpointGames/uet/tree/d42d78b31a1852bb91c3f524d25906044072d373"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/RedpointGames/uet/blob/d42d78b31a1852bb91c3f524d25906044072d373/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/RedpointGames/uet/blob/d42d78b31a1852bb91c3f524d25906044072d373/README.md"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/RedpointGames/uet/actions/runs/50855625946"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/RedpointGames/uet/actions/runs/50855625889"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "BuildGraph",
+      "Build and test orchestration"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
     "id": "tiled",
     "name": "Tiled",
     "category": "production",
@@ -37234,6 +38097,45 @@
     ],
     "dimensions": [
       "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "keyframe-coach-mateus",
+    "name": "Keyframe Coach",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Claude Code text skill for planning, auditing and exporting animation of fictional Blender game characters.",
+    "detail": "Author describes planning and review workflow and read-only audit script; optional Blender MCP is a separate dependency. Two author paired single-run trials use Claude Opus 5.5 and skill v0.1.0; v0.2.0 not rerun against these, model/rig narrow, visual quality still below human animator; author reports extra turns, not a benchmark. Floor assumptions may create false flags, six-legged gaits and some target rigs untested. Exact push CI zero; author audit test documentation not successful CI or engine export verification. MIT original skill text/code only; reference animation, game assets, models and host licenses separate. No original motion copying, native Blender, skill installation, account/API, images, media, models, script execution or project changes.",
+    "url": "https://github.com/Guilherme-M-Mateus/keyframe-coach",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Guilherme-M-Mateus/keyframe-coach/tree/9d21312d4984f78188b7317df74c1890f64df812"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Guilherme-M-Mateus/keyframe-coach/blob/9d21312d4984f78188b7317df74c1890f64df812/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Guilherme-M-Mateus/keyframe-coach/blob/9d21312d4984f78188b7317df74c1890f64df812/README.md"
+      }
+    ],
+    "tags": [
+      "Claude Code",
+      "Blender",
+      "Animation review"
+    ],
+    "stages": [
+      "plan",
+      "assets",
+      "test"
+    ],
+    "dimensions": [
       "3d"
     ],
     "year": 2026,

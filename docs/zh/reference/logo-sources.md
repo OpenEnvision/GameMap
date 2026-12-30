@@ -557,6 +557,26 @@
 | Hydrate | 2021–2024 Philip Degarmo and other hydrate contributors | 维护者 | [一手来源](https://github.com/aclysma/hydrate/blob/b8ca36638c6c75ef363a294b25cc23ab290bc461/LICENSE-MIT) | 仅署名维护者 | 仅显示维护者名称 |
 | Morgan (Bevy Level Editor) | 2026 Nick Campbell | 维护者 | [一手来源](https://github.com/greysquirr3l/morgan-bevy/blob/ed358910bb2be89e94f1a958ccdc4cd97ed457b2/LICENSE-MIT) | 仅署名维护者 | 仅显示维护者名称 |
 | asset-studio (local 3D pipeline) | 2026 asset-studio contributors | 维护者 | [一手来源](https://github.com/zorrobyte/asset-studio/blob/0af77402aa1217d4aec08201d8ca9c1f25410eed/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Mesh Origin Editor | 2026 Wild Ox Studios | 维护者 | [一手来源](https://github.com/uno1982/mesh-origin-pivot-editor/blob/f14cf7554c4fc7008bfb94cb627aa025621d27b0/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Ghost Mesh Plugin for Godot C# | 2026 GreatSambino | 维护者 | [一手来源](https://github.com/GreatSambino/GhostMeshPluginCSharp/blob/90e79fa7bbba782044cc7be5784d883978ee9718/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Syndra Engine | 2021 Erfan Momeni | 维护者 | [一手来源](https://github.com/ErfanMo77/Syndra/blob/2d1a19aa01763eb0cfea364bec3fa971e86ec1fe/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Diligent Engine | DiligentGraphics (repository organization) | 维护者 | [一手来源](https://github.com/DiligentGraphics/DiligentEngine/blob/934e33d286c0bab112d3063c63e583963ca47306/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Scene Builder & Productivity Commands | 2024 Paul | 维护者 | [一手来源](https://github.com/sci-comp/scene-builder/blob/6d1cff9ded165b40bbe925e4260dc5b76be28c92/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| GDT Terrain Generator | 2026 Sean Damara | 维护者 | [一手来源](https://github.com/wondrkid00/GDT-Terrain-Generator/blob/bd531b00cd7e6f047bc0e8ffe2fbdc0ac59904f1/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Building Generator for Godot | 2026 Olivier | 维护者 | [一手来源](https://github.com/Oli4k/building-generator/blob/c6e662360dbd8d51fb1e62e0d9ce03190ee5fa79/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Game Harness | 2026 Jonathan Caruso | 维护者 | [一手来源](https://github.com/jonathancaruso/godot-game-harness/blob/8f4fdf4262b6697f6aacf051c0f927744d81e263/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender Asset Validator | 2026 Hugo Montañés García | 维护者 | [一手来源](https://github.com/HugoMontanes/Blender_Asset_Validator/blob/8dad7d3c407a80d211206c647ea6c188ced57a67/blender_asset_validator/THIRD_PARTY_NOTICES.md) | 仅署名维护者 | 仅显示维护者名称 |
+| MixaBridge | 2026 Uzair Mughal | 维护者 | [一手来源](https://github.com/uzairdeveloper223/mixabridge/blob/789041e49a9ff1de707b9ebffa7966e370bb90fd/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godotion | 2026 Kyle Touchet | 维护者 | [一手来源](https://github.com/TheSandemon/godotion/blob/eb79f8812f72dbeb3776f6ef67fec28b44491e8c/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Performance Budget Guardian | 2026 TaofeekS | 维护者 | [一手来源](https://github.com/TaofeekS/godot_performance_guardian/blob/cecb87dacd512b83ce2f372ceb9ca88b750f393c/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Debug Menu | 2023-present Hugo Locurcio and contributors | 维护者 | [一手来源](https://github.com/godot-extended-libraries/godot-debug-menu/blob/ff124615a7da981722b3927343b9965a6a156718/LICENSE.md) | 仅署名维护者 | 仅显示维护者名称 |
+| FBX Action Exporter for Blender | 2025 Sivert Gullberg Hansen | 维护者 | [一手来源](https://github.com/sivert-io/fbx-action-exporter/blob/df2f875eb9a9e6515642a2f93dfe09991d22b2e0/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Keyframe Coach | 2026 Guilherme Mateus | 维护者 | [一手来源](https://github.com/Guilherme-M-Mateus/keyframe-coach/blob/9d21312d4984f78188b7317df74c1890f64df812/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Strada | 2026 anthony-sv | 维护者 | [一手来源](https://github.com/anthony-sv/3d-game-engine/blob/f38e5c614395852a041a9e9f00911a4b605e01a8/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Unity MCP · Deathwing | 2026 Deathwing | 维护者 | [一手来源](https://github.com/Deathwing/unity-mcp/blob/ad05f15e3aae5034928b4d02267c5783b50632c2/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Untested · Believer | 2025 Believer Open Source | 维护者 | [一手来源](https://github.com/believer-oss/untested/blob/9ddb3a780073b2d04977c7cb5777cc6ddc0258ff/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Daedalic Test Automation Plugin | 2020 Daedalic Entertainment | 维护者 | [一手来源](https://github.com/DaedalicEntertainment/ue4-test-automation/blob/d8bfd91fdd448860b596753339c7ce9f1f503438/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| UET · Unreal Engine Tool | June Rhodes | 维护者 | [一手来源](https://github.com/RedpointGames/uet/blob/d42d78b31a1852bb91c3f524d25906044072d373/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2755,3 +2775,83 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### asset-studio (local 3D pipeline)
 
 依据固定 0BSD 版权文字署名 2026 asset-studio contributors；不推断身份。宿主、依赖、素材及服务权利独立，未采用标志或资产。
+
+### Mesh Origin Editor
+
+依据固定 MIT 版权文字署名 2026 Wild Ox Studios；不推断身份。宿主、依赖、素材及服务权利独立，未采用标志或资产。
+
+### Ghost Mesh Plugin for Godot C#
+
+依据固定 MIT 版权文字署名 2026 GreatSambino；不推断身份。宿主、依赖、素材及服务权利独立，未采用标志或资产。
+
+### Syndra Engine
+
+依据固定 Apache-2.0 版权文字署名 2021 Erfan Momeni；不推断身份。宿主、依赖、素材及服务权利独立，未采用标志或资产。
+
+### Diligent Engine
+
+固定许可无独立版权人一行，仅依据官方仓库组织署名 DiligentGraphics，不推断个人身份。宿主、依赖、素材及服务权利独立，未采用标志或资产。
+
+### Scene Builder & Productivity Commands
+
+按固定一手版权声明署名 2024 Paul；MIT 只适用作者源码，宿主、依赖、素材权利独立，未采用标志或资产。
+
+### GDT Terrain Generator
+
+按固定一手版权声明署名 2026 Sean Damara；MIT 只适用作者源码，宿主、依赖、素材权利独立，未采用标志或资产。
+
+### Building Generator for Godot
+
+按固定一手版权声明署名 2026 Olivier；MIT 只适用作者源码，宿主、依赖、素材权利独立，未采用标志或资产。
+
+### Godot Game Harness
+
+按固定一手版权声明署名 2026 Jonathan Caruso；MIT 只适用作者源码，宿主、依赖、素材权利独立，未采用标志或资产。
+
+### Blender Asset Validator
+
+按固定一手版权声明署名 2026 Hugo Montañés García；GPL-3.0-or-later 只适用作者源码，宿主、依赖、素材权利独立，未采用标志或资产。
+
+### MixaBridge
+
+按固定一手版权声明署名 2026 Uzair Mughal；MIT 只适用作者源码或技能文字，宿主、依赖、素材权利独立，未采用标志或资产。
+
+### Godotion
+
+按固定一手版权声明署名 2026 Kyle Touchet；MIT 只适用作者源码或技能文字，宿主、依赖、素材权利独立，未采用标志或资产。
+
+### Godot Performance Budget Guardian
+
+按固定一手版权声明署名 2026 TaofeekS；MIT 只适用作者源码或技能文字，宿主、依赖、素材权利独立，未采用标志或资产。
+
+### Godot Debug Menu
+
+按固定一手版权声明署名 2023-present Hugo Locurcio and contributors；MIT 只适用作者源码或技能文字，宿主、依赖、素材权利独立，未采用标志或资产。
+
+### FBX Action Exporter for Blender
+
+按固定一手版权声明署名 2025 Sivert Gullberg Hansen；MIT 只适用作者源码或技能文字，宿主、依赖、素材权利独立，未采用标志或资产。
+
+### Keyframe Coach
+
+按固定一手版权声明署名 2026 Guilherme Mateus；MIT 只适用作者源码或技能文字，宿主、依赖、素材权利独立，未采用标志或资产。
+
+### Strada
+
+按固定一手版权声明署名 2026 anthony-sv；MIT 只适用作者源码，宿主、依赖、素材权利独立，未采用标志或资产。
+
+### Unity MCP · Deathwing
+
+按固定一手版权声明署名 2026 Deathwing；MIT 只适用作者源码，宿主、依赖、素材权利独立，未采用标志或资产。
+
+### Untested · Believer
+
+按固定一手版权声明署名 2025 Believer Open Source；MIT 只适用作者源码，宿主、依赖、素材权利独立，未采用标志或资产。
+
+### Daedalic Test Automation Plugin
+
+按固定一手版权声明署名 2020 Daedalic Entertainment；MIT 只适用作者源码，宿主、依赖、素材权利独立，未采用标志或资产。
+
+### UET · Unreal Engine Tool
+
+按固定一手版权声明署名 June Rhodes；MIT 只适用作者源码，宿主、依赖、素材权利独立，未采用标志或资产。

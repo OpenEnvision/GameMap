@@ -23219,5 +23219,130 @@
   "resource:asset-studio-zorrobyte": {
     "summary": "0c39e9d3f82c37cea667481a296ec1ac05b74377b898ae8f72cf3615759f2da2",
     "detail": "d6d5904bcdc290bb4b364f569f6532981061b3d0df8c307a4ce226f1a485b1eb"
+  },
+  "paper:paper-arxiv-2507-12666": {
+    "description": "d459a23befa30bc08965c96c9959cdc24d32db8cfef678096ac89d8f5b10bce5",
+    "classification": "c4b243c15a558da35eea5514efd3f12bdbd840b91a7cb4a2841687350c942961",
+    "topics": "09adeb4fac035f63e3b9522670f7509c878b9bccb214bbe4620c6dd5d5bca754"
+  },
+  "paper:paper-arxiv-2309-09476": {
+    "description": "fa50795df01e78b38638697ae387a194d306a1830b17cebdc6b2ebc3cbe3598f",
+    "classification": "4dcbdc0df8a3d5db3c05c4c56fe1002c9a1a012b7d6de2b5b900cb4e8265360a",
+    "topics": "09adeb4fac035f63e3b9522670f7509c878b9bccb214bbe4620c6dd5d5bca754"
+  },
+  "paper:paper-doi-10-1609-aiide-v21i1-36806": {
+    "description": "c2a2939eae519e89aa251875327875dc616d040e495a12f084c340167a83d56a",
+    "classification": "c8e05c3674139c66007bfe8898ab6cdea77afe508d8337ba86107017820c9457",
+    "topics": "184e8a924ed4e50c4267ecf69b9d8bd8e337c689d3e65307bb03e96bd21717bb"
+  },
+  "paper:paper-doi-10-1609-aiide-v21i1-36811": {
+    "description": "ff7ac470a4ec544d7b8ed6f7f6261afb007542c9dfb93466a333c3dce865a4c4",
+    "classification": "b5eb1969cf8be306bd977a46a978678fdd12a49289e54a5691b7146ee151ed68",
+    "topics": "d15e9629004b10e3fb8f5b2cb94cb14ffe763b960fed504679f2a15b521fc0ec"
+  },
+  "resource:mesh-origin-editor-wildox": {
+    "summary": "65e4684147b060f659fc0ef8e691c00010d7d96ab231873009ad484a95d65388",
+    "detail": "fd05b23aafdfa959faf498b941c9682ba64a34f91f5b652279dc6d0b49a3770e"
+  },
+  "resource:godot-ghostmesh-greatsambino": {
+    "summary": "84f93e3a2858c3d2f693374a09580baf5c6aa4744eab173bb93be722835a0130",
+    "detail": "f99242aba1f31248f01436fb5060ffdc6624eb013ec453dcd33a8c8d0d7a7b7d"
+  },
+  "resource:syndra-engine-erfanmo": {
+    "summary": "6b71c44bef5d92c30f647c3924584974b70e6fb524414300afdf725f099eb383",
+    "detail": "19c6c4b8c6900a2a5b691d93b7148a13b2f03ea0dbc7f73f190dd9bbdd396005"
+  },
+  "resource:diligent-engine-graphics": {
+    "summary": "60033f5438984af91e1c855bb9fac5ed61c5c912737f43444bb3766a8a1de812",
+    "detail": "0df28aa4185a0163b996314c188ec69ed7f38d92a309e1984818bb7681d6f4ca"
+  },
+  "paper:paper-arxiv-2601-16881": {
+    "description": "0d2942350b72b17f5c717af8eb24c10cbb8e4adfc83ae49e23c67a182b22381f",
+    "classification": "396b3e38a0f79bccc54bb3b40d9a6dd13145c659c0f364ee342c2d483046dd65",
+    "topics": "89b35f8d38eb52cf5f601cfe7ceb6c030d79625893217de0fc3f47e100a20f59"
+  },
+  "paper:paper-arxiv-2004-05705": {
+    "description": "aac105fca3280d3ff163ad00750a0a61226840474e9b8ddf2c16a82e6a5f4e83",
+    "classification": "b71955d7961ed602b357cfaea488a060ed7f55b73a9ab2db947c7dcaefa42443",
+    "topics": "8cac85fada00a42b769535430ef867bb63cb911dc306e77e4f2b1969673c9124"
+  },
+  "paper:paper-doi-10-1145-3643658-3643920": {
+    "description": "8118b2bad49ea3b4f45038aad1c83bb1f71f68d5b5223b39ebeb333bec624649",
+    "classification": "485f9ed8317086472697644b67815e22bc89eb244e1cd08e697d2ed1e0af92b9",
+    "topics": "aa6a3c04597a620c05782703f5246513e96544eac6e1f6a3521fc58a2c94788c"
+  },
+  "resource:scene-builder-sci-comp": {
+    "summary": "57151eb4f2f678ce448413fa545fd1e47b6e4c0843f8a8b7dc2eed6be665811f",
+    "detail": "1e1d916d940d23b0a6870419ccb914afcf88870e24081efc3174bd5b007df4a4"
+  },
+  "resource:gdt-terrain-generator-wondrkid00": {
+    "summary": "4273b90b601b953b6c69111bc6d71ee26ae4d6998fd599df97bf46adc0414407",
+    "detail": "d6e85abef5c5919088554771ad07ddec14872811c394295ee3470243602c67b1"
+  },
+  "resource:building-generator-oli4k": {
+    "summary": "84ab66648c0d0a859e0ef0bf9b8087cd3f05ac71594d6c0d9950dabe7c3038f7",
+    "detail": "3157d830bd1da9771b718d9478245c674d081f7fe444f1a034e46962032f8c0c"
+  },
+  "resource:godot-game-harness-caruso": {
+    "summary": "95cfcf89f88c74148d89abf3fbfaf7d02ed9ce9d0512b3f0fc4b28aa565d193d",
+    "detail": "c05d82d094b149d19dfbfb9c4c9fd3bec9f5b424d3eb1a76cdbf7086f78ddb67"
+  },
+  "resource:blender-asset-validator-hugomontanes": {
+    "summary": "1de5a4d02620b494c6ea7ea7ff379076d383541bb70227a0ff12cc9de4079814",
+    "detail": "d803d90d9b8efd65104c9649421ca8e06489a7b4bae48cff7a3160c6c828d0ed"
+  },
+  "paper:paper-arxiv-2610-04211": {
+    "description": "d7b4a5ab36d0874a33ff1ce9db503bbda18a258f92e66835637288e9cddda97f",
+    "classification": "0fff513889f1dc304b9944b4be5e65e5a8056f941c28867f2ef29a2ac611eda8",
+    "topics": "da796c0dceb315586d6d1e99f5e67db866db1e984eb306c6ba628f558bc1b799"
+  },
+  "paper:paper-arxiv-2306-08006": {
+    "description": "3cb024ed850a38fec3c1193c7ea84dfcc5f85cacd6a1a2e1f407858d6bd4e177",
+    "classification": "57addf460a4e65600133ea6f50f452e9ae9b6442fe43cfcf210f7383c37a696e",
+    "topics": "deafc8b47b67b154eb99258f5b87bb71c5238268986080549802141f7546a11d"
+  },
+  "resource:mixabridge-uzairdeveloper223": {
+    "summary": "638813d6ba1d394a2b1b09782683a773c62e85c9fca47b81723865a510f06661",
+    "detail": "2f67ac63d2f9cf2a2800da1d289e9d2001e93d1b0f1b35681779ceb225239f62"
+  },
+  "resource:godotion-thesandemon": {
+    "summary": "4b87734268f973ea17219bbaaca48485680139a51fb1b425cb0b573cfcb6b4c0",
+    "detail": "6fd531d2c23bfee9a3711c15f306d4a817fa65ee4e80019063e6ea1807978c90"
+  },
+  "resource:godot-performance-guardian-taofeeks": {
+    "summary": "f84cba1b7283bd3bc97fd55f9214f0bd7ce6282acec3afdbe23a93c7b8bdd3f9",
+    "detail": "d1658114cafcea5e838a2f13b4fbaa7af8a8f6cb6fe2bbef93b0aed22cda8726"
+  },
+  "resource:godot-debug-menu-extended-libraries": {
+    "summary": "66f5796ed3cf07744e8da428fd4c37da5df44f98710eda9a03e25370144f8e3e",
+    "detail": "79d9a5e8897db8005ae5ee2cb8036c526478deb2e567fceef02d74a4515f3bd3"
+  },
+  "resource:fbx-action-exporter-sivert": {
+    "summary": "31ce7447157db8e6c7f4135c55aef76d4b1c7bf8967280e8e16bf79e672c7fe6",
+    "detail": "8735b568da0869bd1019f88351cff02e6457036b2de8c76a32bd980032bb2935"
+  },
+  "resource:keyframe-coach-mateus": {
+    "summary": "71d7de65a8dc7cecd69b5fa007c65f5889aac9c06c229352cc6dab917ffcf585",
+    "detail": "4a4c08c6a1d7df3165e273cea3c521a4d706293e7021a35ee5aea1e01a40b949"
+  },
+  "resource:strada-engine-anthony-sv": {
+    "summary": "e5442a029f7e4a8b50ead90edecc55f684612281affe9c1f3ae61335f2202744",
+    "detail": "e0275d2ea172840da1c75c0b2f551413e19d7c2d88856fb7e334ff5cf57977c0"
+  },
+  "resource:unity-mcp-deathwing": {
+    "summary": "2ce4f18d7b1d7e0df89e92ee6febe512c97120eab958cfae6fbbe9ae79ab3e6a",
+    "detail": "3c3525b32ea82daa20120d039cc98b54017ba3e628c9adb345c6cb49deca5377"
+  },
+  "resource:untested-believer-oss": {
+    "summary": "5ab93b66581bde976452081b3119189f41c4ab038f4b394f97a8bd460a78b764",
+    "detail": "3dc37b33dd6ff9c81fc4a091e278b4e156ae30c0a8d23e1eb6c1035f3bf4070c"
+  },
+  "resource:daedalic-test-automation": {
+    "summary": "f527609172e01ed8669080ab633c3a13efe3ec4e283fd68332e0a49a71a3a810",
+    "detail": "4bc7e1e701f48594a58e15e501b53a2e9698fa239e98c9526d2a5736bddae61f"
+  },
+  "resource:uet-redpoint": {
+    "summary": "4e27df104b50f24b67979f13054dd0da450a97f9e55c02ceedb9956ef74f3509",
+    "detail": "c3eab67d35fff4115f2e22279951c3ef9fd1f09c85704edec3606a01bab9c3c7"
   }
 }

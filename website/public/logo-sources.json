@@ -9615,5 +9615,185 @@
     "logoSourceUrl": null,
     "notes": "Pinned 0BSD copyright names 2026 asset-studio contributors. Host, dependencies, assets and any external service rights separate; no logo or assets adopted.",
     "sha256": null
+  },
+  "mesh-origin-editor-wildox": {
+    "organization": "Wild Ox Studios",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/uno1982/mesh-origin-pivot-editor/blob/f14cf7554c4fc7008bfb94cb627aa025621d27b0/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2026 Wild Ox Studios. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "godot-ghostmesh-greatsambino": {
+    "organization": "GreatSambino",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/GreatSambino/GhostMeshPluginCSharp/blob/90e79fa7bbba782044cc7be5784d883978ee9718/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names 2026 GreatSambino. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "syndra-engine-erfanmo": {
+    "organization": "Erfan Momeni",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ErfanMo77/Syndra/blob/2d1a19aa01763eb0cfea364bec3fa971e86ec1fe/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned Apache-2.0 copyright names 2021 Erfan Momeni. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "diligent-engine-graphics": {
+    "organization": "DiligentGraphics",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/DiligentGraphics/DiligentEngine/blob/934e33d286c0bab112d3063c63e583963ca47306/README.md",
+    "logoSourceUrl": null,
+    "notes": "Repository organization only; root Apache-2.0 license contains no bespoke copyright line. Separate dependency/asset/toolchain terms; no logo adopted.",
+    "sha256": null
+  },
+  "scene-builder-sci-comp": {
+    "organization": "Paul",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/sci-comp/scene-builder/blob/6d1cff9ded165b40bbe925e4260dc5b76be28c92/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author copyright: 2024 Paul. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "gdt-terrain-generator-wondrkid00": {
+    "organization": "Sean Damara",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/wondrkid00/GDT-Terrain-Generator/blob/bd531b00cd7e6f047bc0e8ffe2fbdc0ac59904f1/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author copyright: 2026 Sean Damara. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "building-generator-oli4k": {
+    "organization": "Olivier",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Oli4k/building-generator/blob/c6e662360dbd8d51fb1e62e0d9ce03190ee5fa79/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author copyright: 2026 Olivier. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "godot-game-harness-caruso": {
+    "organization": "Jonathan Caruso",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/jonathancaruso/godot-game-harness/blob/8f4fdf4262b6697f6aacf051c0f927744d81e263/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author copyright: 2026 Jonathan Caruso. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "blender-asset-validator-hugomontanes": {
+    "organization": "Hugo Montañés García",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/HugoMontanes/Blender_Asset_Validator/blob/8dad7d3c407a80d211206c647ea6c188ced57a67/blender_asset_validator/THIRD_PARTY_NOTICES.md",
+    "logoSourceUrl": null,
+    "notes": "Pinned author copyright: 2026 Hugo Montañés García. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "mixabridge-uzairdeveloper223": {
+    "organization": "Uzair Mughal",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/uzairdeveloper223/mixabridge/blob/789041e49a9ff1de707b9ebffa7966e370bb90fd/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author copyright: 2026 Uzair Mughal. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "godotion-thesandemon": {
+    "organization": "Kyle Touchet",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/TheSandemon/godotion/blob/eb79f8812f72dbeb3776f6ef67fec28b44491e8c/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author copyright: 2026 Kyle Touchet. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "godot-performance-guardian-taofeeks": {
+    "organization": "TaofeekS",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/TaofeekS/godot_performance_guardian/blob/cecb87dacd512b83ce2f372ceb9ca88b750f393c/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author copyright: 2026 TaofeekS. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "godot-debug-menu-extended-libraries": {
+    "organization": "Hugo Locurcio and contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/godot-extended-libraries/godot-debug-menu/blob/ff124615a7da981722b3927343b9965a6a156718/LICENSE.md",
+    "logoSourceUrl": null,
+    "notes": "Pinned author copyright: 2023-present Hugo Locurcio and contributors. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "fbx-action-exporter-sivert": {
+    "organization": "Sivert Gullberg Hansen",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/sivert-io/fbx-action-exporter/blob/df2f875eb9a9e6515642a2f93dfe09991d22b2e0/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author copyright: 2025 Sivert Gullberg Hansen. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "keyframe-coach-mateus": {
+    "organization": "Guilherme Mateus",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Guilherme-M-Mateus/keyframe-coach/blob/9d21312d4984f78188b7317df74c1890f64df812/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author copyright: 2026 Guilherme Mateus. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "strada-engine-anthony-sv": {
+    "organization": "anthony-sv",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/anthony-sv/3d-game-engine/blob/f38e5c614395852a041a9e9f00911a4b605e01a8/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author copyright: 2026 anthony-sv. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "unity-mcp-deathwing": {
+    "organization": "Deathwing",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Deathwing/unity-mcp/blob/ad05f15e3aae5034928b4d02267c5783b50632c2/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author copyright: 2026 Deathwing. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "untested-believer-oss": {
+    "organization": "Believer Open Source",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/believer-oss/untested/blob/9ddb3a780073b2d04977c7cb5777cc6ddc0258ff/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author copyright: 2025 Believer Open Source. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "daedalic-test-automation": {
+    "organization": "Daedalic Entertainment",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/DaedalicEntertainment/ue4-test-automation/blob/d8bfd91fdd448860b596753339c7ce9f1f503438/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author copyright: 2020 Daedalic Entertainment. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
+  },
+  "uet-redpoint": {
+    "organization": "June Rhodes",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/RedpointGames/uet/blob/d42d78b31a1852bb91c3f524d25906044072d373/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author copyright: June Rhodes. Third-party rights separately governed; no logo or assets adopted.",
+    "sha256": null
   }
 }

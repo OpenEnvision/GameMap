@@ -82152,5 +82152,672 @@
         "Author-reported research only; no independent reproduction."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2507-12666",
+    "title": "Fly, Fail, Fix: Iterative Game Repair with Reinforcement Learning and Large Multimodal Models",
+    "description": "Iterative game-design QA research pairing a frozen virtual-game player agent with a multimodal configuration evaluator.",
+    "authors": "Alex Zook, Josef Spjut, Jonathan Tremblay",
+    "year": 2025,
+    "publication": "Reinforcement Learning and Video Games workshop 2025; arXiv v1",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Virtual game rules",
+      "Design feedback",
+      "Gameplay evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2507.12666v1",
+    "arxivId": "2507.12666",
+    "pdfUrl": "https://arxiv.org/pdf/2507.12666v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author manuscript or institutional publication metadata",
+        "url": "https://arxiv.org/abs/2507.12666v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author textual evidence and limitations",
+        "url": "https://arxiv.org/html/2507.12666v1"
+      }
+    ],
+    "classification": "Authors study a simple fictional side-scrolling arcade game with five starting configurations and four feedback conditions. The configuration-only baseline remained at zero score; author text, visual or combined gameplay summaries enabled target score convergence, with statistically indistinguishable nonbaseline performance by iteration ten. This is a narrow fixed-agent difficulty target study, not general defect repair, human fun, or independent runtime/real flight control. The pretrained player is frozen; its limitations may influence evaluation. arXiv nonexclusive distribution only; no verified author implementation license. Third-party original game, screenshots, player traces, media, code, weights and commercial model/API rights separate; none obtained or executed.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional publication evidence",
+          "url": "https://arxiv.org/abs/2507.12666v1"
+        },
+        {
+          "label": "Textual author publication evidence",
+          "url": "https://arxiv.org/html/2507.12666v1"
+        },
+        {
+          "label": "Official author research publication",
+          "url": "https://research.nvidia.com/publication/2025-08_fly-fail-fix-iterative-game-repair-reinforcement-learning-and-large-multimodal"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Separate software, data, model, asset and external service rights.",
+        "Authors study a simple fictional side-scrolling arcade game with five starting configurations and four feedback conditions. The configuration-only baseline remained at zero score; author text, visual or combined gameplay summaries enabled target score convergence, with statistically indistinguishable nonbaseline performance by iteration ten. This is a narrow fixed-agent difficulty target study, not general defect repair, human fun, or independent runtime/real flight control. The pretrained player is frozen; its limitations may influence evaluation. arXiv nonexclusive distribution only; no verified author implementation license. Third-party original game, screenshots, player traces, media, code, weights and commercial model/API rights separate; none obtained or executed.",
+        "Author reports only, no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2309-09476",
+    "title": "Mechanic Maker 2.0: Reinforcement Learning for Evaluating Generated Rules",
+    "description": "Game design research comparing learned virtual player evaluation with static search for generated gameplay rules in a Unity research environment.",
+    "authors": "Johor Jara Gonzalez, Seth Cooper, Matthew Guzdial",
+    "year": 2023,
+    "publication": "AIIDE 2023, 266–275; arXiv v3",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Virtual game rules",
+      "Design feedback",
+      "Gameplay evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2309.09476v3",
+    "arxivId": "2309.09476",
+    "pdfUrl": "https://arxiv.org/pdf/2309.09476v3",
+    "doi": "10.1609/aiide.v19i1.27522",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author manuscript or institutional publication metadata",
+        "url": "https://arxiv.org/abs/2309.09476v3"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1609/aiide.v19i1.27522"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author textual evidence and limitations",
+        "url": "https://arxiv.org/html/2309.09476v3"
+      }
+    ],
+    "classification": "Author paper studies an implementation recreating Mechanic Miner and compares RL-based rule evaluation with a static A* baseline. Authors describe distinct rule sets and varied usage patterns, but use limited computational comparisons, no actual human evaluation, and explicitly frame human usability as a hypothesis. This tests abstract virtual game-rule research, not independent Unity operation, human experience or real-world control. Author institutional bibliography confirms AIIDE DOI. Author claims code as open source; the pinned Harcurio/MechanicMiner README confirms project identity but exact LICENSE returned 404, not retried, so software license unverified. arXiv manuscript nonexclusive; original game content, models, data, media and software not acquired or run.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [
+        {
+          "label": "Canonical author repository (not run)",
+          "url": "https://github.com/Harcurio/MechanicMiner",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "Exact LICENSE unavailable; author claims open source but not verified"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional publication evidence",
+          "url": "https://arxiv.org/abs/2309.09476v3"
+        },
+        {
+          "label": "Textual author publication evidence",
+          "url": "https://arxiv.org/html/2309.09476v3"
+        },
+        {
+          "label": "Author institutional bibliography and DOI",
+          "url": "https://www.ccs.neu.edu/people/seth-cooper/"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Pinned author repository README (not run)",
+          "url": "https://github.com/Harcurio/MechanicMiner/blob/04543fee43c834b7d43b1c17240f64fb60d32226/README.md"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Separate software, data, model, asset and external service rights.",
+        "Author paper studies an implementation recreating Mechanic Miner and compares RL-based rule evaluation with a static A* baseline. Authors describe distinct rule sets and varied usage patterns, but use limited computational comparisons, no actual human evaluation, and explicitly frame human usability as a hypothesis. This tests abstract virtual game-rule research, not independent Unity operation, human experience or real-world control. Author institutional bibliography confirms AIIDE DOI. Author claims code as open source; the pinned Harcurio/MechanicMiner README confirms project identity but exact LICENSE returned 404, not retried, so software license unverified. arXiv manuscript nonexclusive; original game content, models, data, media and software not acquired or run.",
+        "Author reports only, no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1609-aiide-v21i1-36806",
+    "title": "Game Design is Generative Design",
+    "description": "Research and practitioner surveys connecting procedural gameplay system design with broader game-design thinking and evaluation practice.",
+    "authors": "Michael Cook",
+    "year": 2025,
+    "publication": "AAAI AIIDE 21(1), 22–31, 2025",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Procedural gameplay systems",
+      "Designer workflow",
+      "Playtest methodology"
+    ],
+    "url": "https://kclpure.kcl.ac.uk/portal/en/publications/game-design-is-generative-design/",
+    "doi": "10.1609/aiide.v21i1.36806",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author manuscript or institutional publication metadata",
+        "url": "https://kclpure.kcl.ac.uk/portal/en/publications/game-design-is-generative-design/"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1609/aiide.v21i1.36806"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author textual evidence and limitations",
+        "url": "https://ojs.aaai.org/index.php/AIIDE/article/download/36806/38944/40883#page=7"
+      }
+    ],
+    "classification": "Author institutional record and publisher indexed article report surveys of 261 players and 126 game designers. Article reports that 97% of the developer survey tested generators through playing the game, 83% through repeated editor outputs, 26% automated and 7% expressive-range analysis. These are author survey observations, not universal industry adoption rates or independent benchmark. The paper argues an analogy between designing generative systems and designing game outcomes, not a formal equivalence proof. Author accepted manuscript is listed CC BY, version not independently established. Published volume 21 and DOI are supported by indexed publication metadata; live institutional page has inconsistent older conference label, not treated as a second publication. No actual survey records, participants, commercial projects, games, code, models or assets acquired.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional publication evidence",
+          "url": "https://kclpure.kcl.ac.uk/portal/en/publications/game-design-is-generative-design/"
+        },
+        {
+          "label": "Textual author publication evidence",
+          "url": "https://ojs.aaai.org/index.php/AIIDE/article/download/36806/38944/40883#page=7"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY (accepted author manuscript; version not confirmed). Separate software, data, model, asset and external service rights.",
+        "Author institutional record and publisher indexed article report surveys of 261 players and 126 game designers. Article reports that 97% of the developer survey tested generators through playing the game, 83% through repeated editor outputs, 26% automated and 7% expressive-range analysis. These are author survey observations, not universal industry adoption rates or independent benchmark. The paper argues an analogy between designing generative systems and designing game outcomes, not a formal equivalence proof. Author accepted manuscript is listed CC BY, version not independently established. Published volume 21 and DOI are supported by indexed publication metadata; live institutional page has inconsistent older conference label, not treated as a second publication. No actual survey records, participants, commercial projects, games, code, models or assets acquired.",
+        "Author reports only, no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1609-aiide-v21i1-36811",
+    "title": "CoDi: A Director-Actor Framework for Goal-Driven Interactive Story Generation with LLMs",
+    "description": "Goal-oriented interactive fictional narrative authoring research separating high-level direction, character behavior and narrative editing roles.",
+    "authors": "Honggu Kim, Taewoo Yoo, Yun-Gyung Cheong",
+    "year": 2025,
+    "publication": "AAAI AIIDE 21(1), 70–80, 2025",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "build"
+    ],
+    "topics": [
+      "Interactive narrative",
+      "Authoring goals",
+      "Agent roles"
+    ],
+    "url": "https://pure.skku.edu/en/publications/codi-a-director-actor-framework-for-goal-driven-interactive-story/",
+    "doi": "10.1609/aiide.v21i1.36811",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author manuscript or institutional publication metadata",
+        "url": "https://pure.skku.edu/en/publications/codi-a-director-actor-framework-for-goal-driven-interactive-story/"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1609/aiide.v21i1.36811"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author textual evidence and limitations",
+        "url": "https://pure.skku.edu/en/publications/codi-a-director-actor-framework-for-goal-driven-interactive-story/"
+      }
+    ],
+    "classification": "Author institutional abstract reports comparative narrative quality and a director-actor framework balancing high-level narrative goals with adaptive fictional characters. Full publisher text direct check returned Anubis denial, no retry; exact comparative sample sizes, metrics and generalization not established, so no further claims. Pinned author MIT repository describes planner, character, director and editor agents, external LLM APIs and a mode explicitly not in paper. This is narrative authoring research, not independently evaluated game playability or user experience; publisher article rights reserved, MIT implementation only, models/API/data/fictional output terms independent. No actual players, story text, identity, API keys, service, user interaction, code execution or media acquired.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Canonical author repository (not run)",
+          "url": "https://github.com/Speeditidious/CoDi",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/Speeditidious/CoDi/blob/dbbed527dc26f3aa830ea608a1565b2a67511ad5/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional publication evidence",
+          "url": "https://pure.skku.edu/en/publications/codi-a-director-actor-framework-for-goal-driven-interactive-story/"
+        },
+        {
+          "label": "Textual author publication evidence",
+          "url": "https://pure.skku.edu/en/publications/codi-a-director-actor-framework-for-goal-driven-interactive-story/"
+        },
+        {
+          "label": "Pinned author repository README (not run)",
+          "url": "https://github.com/Speeditidious/CoDi/blob/dbbed527dc26f3aa830ea608a1565b2a67511ad5/README.md"
+        },
+        {
+          "label": "Pinned implementation code license",
+          "url": "https://github.com/Speeditidious/CoDi/blob/dbbed527dc26f3aa830ea608a1565b2a67511ad5/LICENSE"
+        }
+      ],
+      "notes": [
+        "Paper terms: Publisher copyright reserved (institutional metadata). Separate software, data, model, asset and external service rights.",
+        "Author institutional abstract reports comparative narrative quality and a director-actor framework balancing high-level narrative goals with adaptive fictional characters. Full publisher text direct check returned Anubis denial, no retry; exact comparative sample sizes, metrics and generalization not established, so no further claims. Pinned author MIT repository describes planner, character, director and editor agents, external LLM APIs and a mode explicitly not in paper. This is narrative authoring research, not independently evaluated game playability or user experience; publisher article rights reserved, MIT implementation only, models/API/data/fictional output terms independent. No actual players, story text, identity, API keys, service, user interaction, code execution or media acquired.",
+        "Author reports only, no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2601-16881",
+    "title": "Assessing the Feasibility of Selective Instrumentation for Runtime Code Coverage in Large C++ Game Engines",
+    "description": "Industrial game-engine study exploring commit-scope selective instrumentation to preserve useful coverage feedback under build and runtime budgets.",
+    "authors": "Ian Gauk, Doriane Olewicki, Joshua Romoff, Cor-Paul Bezemer",
+    "year": 2026,
+    "publication": "arXiv v1, January 2026",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Game engine QA",
+      "Code coverage",
+      "Runtime regression"
+    ],
+    "url": "https://arxiv.org/abs/2601.16881v1",
+    "arxivId": "2601.16881",
+    "pdfUrl": "https://arxiv.org/pdf/2601.16881v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author or official publication",
+        "url": "https://arxiv.org/abs/2601.16881v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author method, results and limitations",
+        "url": "https://arxiv.org/html/2601.16881v1"
+      }
+    ],
+    "classification": "Authors evaluate selective C++ engine code instrumentation in a closed-source industrial workflow. Their reported worst-case average frame rate stays above half baseline, two production test suites avoid failures seen with full frontend instrumentation, and about 2,000 commits before twice build time is extrapolated for this application, not a measured 2,000-commit result. Experiments 1 and 2 use one AAA title; sampled average FPS cannot establish frame-time tail latency. Changed-function scope can omit relevant paths, tests/hardware are specific, code/data and actual timing withheld by authors. Paper nonexclusive distribution only, no private engine/test data consulted or requested and no independent reproduction.",
+    "access": {
+      "codeStatus": "restricted",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author or official paper metadata",
+          "url": "https://arxiv.org/abs/2601.16881v1"
+        },
+        {
+          "label": "Author full-text source",
+          "url": "https://arxiv.org/html/2601.16881v1"
+        },
+        {
+          "label": "Author §6 and §7 experiments/limitations",
+          "url": "https://arxiv.org/html/2601.16881v1#S6"
+        },
+        {
+          "label": "Author §9 restricted source/data statement",
+          "url": "https://arxiv.org/html/2601.16881v1#S9"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv perpetual non-exclusive distribution; separate implementation, data, assets and host rights.",
+        "Authors evaluate selective C++ engine code instrumentation in a closed-source industrial workflow. Their reported worst-case average frame rate stays above half baseline, two production test suites avoid failures seen with full frontend instrumentation, and about 2,000 commits before twice build time is extrapolated for this application, not a measured 2,000-commit result. Experiments 1 and 2 use one AAA title; sampled average FPS cannot establish frame-time tail latency. Changed-function scope can omit relevant paths, tests/hardware are specific, code/data and actual timing withheld by authors. Paper nonexclusive distribution only, no private engine/test data consulted or requested and no independent reproduction.",
+        "Author findings only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2004-05705",
+    "title": "Are Game Engines Software Frameworks? A Three-perspective Study",
+    "description": "Comparative game-engine software engineering study of literature, open-source repositories and developer perspectives.",
+    "authors": "Cristiano Politowski, Fabio Petrillo, João Eduardo Montandon, Marco Tulio Valente, Yann-Gaël Guéhéneuc",
+    "year": 2021,
+    "publication": "Journal of Systems and Software 171 (2021), 110846; arXiv v3 (2020)",
+    "referenceType": "journal-paper",
+    "primaryRole": "foundation",
+    "roles": [
+      "foundation",
+      "build"
+    ],
+    "topics": [
+      "Game engine engineering",
+      "Repository analysis",
+      "Developer survey"
+    ],
+    "url": "https://arxiv.org/abs/2004.05705v3",
+    "arxivId": "2004.05705",
+    "doi": "10.1016/j.jss.2020.110846",
+    "pdfUrl": "https://arxiv.org/pdf/2004.05705v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author or official publication",
+        "url": "https://arxiv.org/abs/2004.05705v3"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author method, results and limitations",
+        "url": "https://arxiv.org/html/2004.05705v3"
+      }
+    ],
+    "classification": "Authors compare 282 popular open-source game engines with 282 popular software frameworks and obtain aggregate survey responses from 124 of 400 contacted engine developers. The author results suggest modest size/complexity differences and distinct languages, release histories and motivations; conventional software engineering remains applicable. The selected GitHub sample and historical snapshots are not a census, metrics may not capture practitioners' perspectives, and this is not a commercial engine or runtime performance benchmark. Paper arXiv nonexclusive distribution; publisher version DOI separately. Replication package contains survey records and is merely author-linked; no actual records, data or code accessed, license for package not independently established. No recreation or independent verification of author results.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author or official paper metadata",
+          "url": "https://arxiv.org/abs/2004.05705v3"
+        },
+        {
+          "label": "Author full-text source",
+          "url": "https://arxiv.org/html/2004.05705v3"
+        },
+        {
+          "label": "Official publisher volume and DOI",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0164121220302363"
+        },
+        {
+          "label": "Author methods and validity discussion",
+          "url": "https://arxiv.org/html/2004.05705v3#S6.SS5"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv perpetual non-exclusive distribution; separate implementation, data, assets and host rights.",
+        "Authors compare 282 popular open-source game engines with 282 popular software frameworks and obtain aggregate survey responses from 124 of 400 contacted engine developers. The author results suggest modest size/complexity differences and distinct languages, release histories and motivations; conventional software engineering remains applicable. The selected GitHub sample and historical snapshots are not a census, metrics may not capture practitioners' perspectives, and this is not a commercial engine or runtime performance benchmark. Paper arXiv nonexclusive distribution; publisher version DOI separately. Replication package contains survey records and is merely author-linked; no actual records, data or code accessed, license for package not independently established. No recreation or independent verification of author results.",
+        "Author findings only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1145-3643658-3643920",
+    "title": "How to Measure Game Testing: a Survey of Coverage Metrics",
+    "description": "Game-specific coverage metric taxonomy for comparing automated QA approaches without equating source-code coverage with playable behavior.",
+    "authors": "Riccardo Coppola, Tommaso Fulcini, Serenella Manzi, Francesco Strada",
+    "year": 2024,
+    "publication": "ACM/IEEE Games and Software Engineering Workshop (GAS '24), pp. 15–19",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test"
+    ],
+    "topics": [
+      "Game testing",
+      "Coverage taxonomy",
+      "Quality metrics"
+    ],
+    "url": "https://doi.org/10.1145/3643658.3643920",
+    "doi": "10.1145/3643658.3643920",
+    "pdfUrl": "https://iris.polito.it/bitstream/11583/2986572/2/3643658.3643920.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author or official publication",
+        "url": "https://doi.org/10.1145/3643658.3643920"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author method, results and limitations",
+        "url": "https://iris.polito.it/bitstream/11583/2986572/2/3643658.3643920.pdf"
+      }
+    ],
+    "classification": "Author workshop survey narrows 65 sources to 25 (22 scholarly, 3 grey), using open/axial coding to derive 26 metrics in six groups: UI, gameplay, multimedia, operability/UX, performance and reliability. Conventional line/branch/path metrics intentionally excluded. Preliminary review of English/Italian literature 2012–2023; no quality assessment or snowballing at publication, genre/platform differences and many implicit test oracles limit universality. A taxonomy, not a benchmark, implemented verification framework or proof of ordinary players' experience. Author published paper states CC BY 4.0; third-party studies, game media, actual play records, data and implementation rights separate. No datasets, recordings or independent tests obtained/run.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author or official paper metadata",
+          "url": "https://doi.org/10.1145/3643658.3643920"
+        },
+        {
+          "label": "Author full-text source",
+          "url": "https://iris.polito.it/bitstream/11583/2986572/2/3643658.3643920.pdf"
+        },
+        {
+          "label": "Official workshop listing",
+          "url": "https://conf.researchr.org/details/icse-2024/gas-2024-papers/9/How-to-Measure-Game-Testing-a-Survey-of-Coverage-Metrics"
+        },
+        {
+          "label": "Author paper CC BY 4.0",
+          "url": "https://iris.polito.it/bitstream/11583/2986572/2/3643658.3643920.pdf"
+        },
+        {
+          "label": "Paper license",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0; separate implementation, data, assets and host rights.",
+        "Author workshop survey narrows 65 sources to 25 (22 scholarly, 3 grey), using open/axial coding to derive 26 metrics in six groups: UI, gameplay, multimedia, operability/UX, performance and reliability. Conventional line/branch/path metrics intentionally excluded. Preliminary review of English/Italian literature 2012–2023; no quality assessment or snowballing at publication, genre/platform differences and many implicit test oracles limit universality. A taxonomy, not a benchmark, implemented verification framework or proof of ordinary players' experience. Author published paper states CC BY 4.0; third-party studies, game media, actual play records, data and implementation rights separate. No datasets, recordings or independent tests obtained/run.",
+        "Author findings only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2610-04211",
+    "title": "CurveCodec 2: Skeleton-agnostic animation compression with a learned entropy model",
+    "description": "Skeletal animation storage codec combining classical prediction with learned entropy coding and ACL-relative reconstruction contracts.",
+    "authors": "Mingyi Shi, Huancheng Lin, Taku Komura",
+    "year": 2026,
+    "publication": "arXiv v2, October 31, 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "runtime"
+    ],
+    "topics": [
+      "Virtual animation compression",
+      "Asset storage",
+      "Error contracts"
+    ],
+    "url": "https://arxiv.org/abs/2610.04211v2",
+    "arxivId": "2610.04211",
+    "pdfUrl": "https://arxiv.org/pdf/2610.04211v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author manuscript",
+        "url": "https://arxiv.org/abs/2610.04211v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author method, results and limitations",
+        "url": "https://arxiv.org/html/2610.04211v2"
+      }
+    ],
+    "classification": "Version 2 author manuscript reports 4,472 held-out clips from 33 datasets, including 71 development clips; 0.37× ACL bytes at 0.01 cm worst-case and 0.22× at 0.1 cm mean contracts, relative to ACL development commit 3ee5685 with key stripping off, including fallback. Sequential whole-clip decode lacks random access and takes 38–168× ACL decompression on one pinned Threadripper PRO 7975WX core; intended storage/load time, not game runtime speedup. Contracts inherit ACL overshoots and cover sampled times, author discourages loose mean precision. No separate implementation license or release verified; author project/demo only referenced in paper, not executed. Paper v2 CC BY 4.0 and three listed authors (v1 had an additional author); corpus, assets, code/model, actual motion capture and media rights separate. No data/weights/people/real systems or independent performance test.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author or official paper metadata",
+          "url": "https://arxiv.org/abs/2610.04211v2"
+        },
+        {
+          "label": "Author full-text source",
+          "url": "https://arxiv.org/html/2610.04211v2"
+        },
+        {
+          "label": "Author v2 experimental setup and limitations",
+          "url": "https://arxiv.org/html/2610.04211v2#S6"
+        },
+        {
+          "label": "Author v2 limitations",
+          "url": "https://arxiv.org/html/2610.04211v2#S7"
+        },
+        {
+          "label": "Paper license",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0; separate implementation, data, assets and host rights.",
+        "Version 2 author manuscript reports 4,472 held-out clips from 33 datasets, including 71 development clips; 0.37× ACL bytes at 0.01 cm worst-case and 0.22× at 0.1 cm mean contracts, relative to ACL development commit 3ee5685 with key stripping off, including fallback. Sequential whole-clip decode lacks random access and takes 38–168× ACL decompression on one pinned Threadripper PRO 7975WX core; intended storage/load time, not game runtime speedup. Contracts inherit ACL overshoots and cover sampled times, author discourages loose mean precision. No separate implementation license or release verified; author project/demo only referenced in paper, not executed. Paper v2 CC BY 4.0 and three listed authors (v1 had an additional author); corpus, assets, code/model, actual motion capture and media rights separate. No data/weights/people/real systems or independent performance test.",
+        "Author findings only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2306-08006",
+    "title": "Pose-aware Attention Network for Flexible Motion Retargeting by Body Part",
+    "description": "Body-part-based neural representation for retargeting animations among virtual skeletons with different topology.",
+    "authors": "Lei Hu, Zihao Zhang, Chongyang Zhong, Boyuan Jiang, Shihong Xia",
+    "year": 2023,
+    "publication": "IEEE Transactions on Visualization and Computer Graphics (2023 online); arXiv v1",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Virtual character retargeting",
+      "Skeleton topology",
+      "Animation asset research"
+    ],
+    "url": "https://arxiv.org/abs/2306.08006v1",
+    "arxivId": "2306.08006",
+    "doi": "10.1109/TVCG.2023.3277918",
+    "pdfUrl": "https://arxiv.org/pdf/2306.08006v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author manuscript",
+        "url": "https://arxiv.org/abs/2306.08006v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author method, results and limitations",
+        "url": "https://arxiv.org/html/2306.08006v1"
+      }
+    ],
+    "classification": "Authors report qualitative and quantitative retargeting improvements in tested virtual humanoid and creature skeletons using shared part representations. Discussed limitations require balanced motion distributions from each structure, failure on unseen action types, semantically inconsistent output and physical realism failures; not one-shot transfer, actual engine/runtime, physical control or independent test. Paper arXiv nonexclusive distribution, linked original PAN implementation pinned 5a51d929… BSD-2-Clause; author acknowledges SAN and Lafan preprocessing ancestry, training assets, Mixamo, Lafan, Dog motion, third-party code, hosted model weights and media rights are independent. No actual human records, datasets, models, software, physical control or media obtained/run.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned original PAN implementation",
+          "url": "https://github.com/hlcdyy/pan-motion-retargeting/tree/5a51d929fbb3c804494f1d3c58e4558c3be8e35d",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "BSD-2-Clause",
+            "url": "https://github.com/hlcdyy/pan-motion-retargeting/blob/5a51d929fbb3c804494f1d3c58e4558c3be8e35d/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author or official paper metadata",
+          "url": "https://arxiv.org/abs/2306.08006v1"
+        },
+        {
+          "label": "Author full-text source",
+          "url": "https://arxiv.org/html/2306.08006v1"
+        },
+        {
+          "label": "Author experiments and discussion",
+          "url": "https://arxiv.org/html/2306.08006v1#S9"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Pinned author implementation README",
+          "url": "https://github.com/hlcdyy/pan-motion-retargeting/blob/5a51d929fbb3c804494f1d3c58e4558c3be8e35d/README.md"
+        },
+        {
+          "label": "Pinned BSD-2-Clause code license",
+          "url": "https://github.com/hlcdyy/pan-motion-retargeting/blob/5a51d929fbb3c804494f1d3c58e4558c3be8e35d/LICENSE"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv perpetual non-exclusive distribution; separate implementation, data, assets and host rights.",
+        "Authors report qualitative and quantitative retargeting improvements in tested virtual humanoid and creature skeletons using shared part representations. Discussed limitations require balanced motion distributions from each structure, failure on unseen action types, semantically inconsistent output and physical realism failures; not one-shot transfer, actual engine/runtime, physical control or independent test. Paper arXiv nonexclusive distribution, linked original PAN implementation pinned 5a51d929… BSD-2-Clause; author acknowledges SAN and Lafan preprocessing ancestry, training assets, Mixamo, Lafan, Dog motion, third-party code, hosted model weights and media rights are independent. No actual human records, datasets, models, software, physical control or media obtained/run.",
+        "Author findings only; no independent reproduction."
+      ]
+    }
   }
 ]

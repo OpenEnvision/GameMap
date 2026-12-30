@@ -3035,5 +3035,375 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "mesh-origin-editor-wildox",
+    "name": "Mesh Origin Editor",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4 editor utility to adjust mesh origins and preserve visible placement when preparing fictional game assets.",
+    "detail": "Pinned plugin 1.0.0, Godot 4.x. Author describes bounding-box or custom pivot offsets baked into MeshInstance3D geometry with node position compensation, UndoRedo, ArrayMesh and built-in primitive support. This is source-reviewed edit-tool documentation, not verified non-destructive behavior, arbitrary imported skinning, export parity or scene regression. Exact push CI zero. MIT source copyright Wild Ox Studios; plugin manifest identifies author account uno1982, no personal identity inference. Host, meshes and third-party assets separate. No project, asset, native editor, mesh manipulation, export or media acquired or executed.",
+    "url": "https://github.com/uno1982/mesh-origin-pivot-editor",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/uno1982/mesh-origin-pivot-editor/tree/f14cf7554c4fc7008bfb94cb627aa025621d27b0"
+      },
+      {
+        "label": "Pinned MIT code license",
+        "url": "https://github.com/uno1982/mesh-origin-pivot-editor/blob/f14cf7554c4fc7008bfb94cb627aa025621d27b0/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/uno1982/mesh-origin-pivot-editor/blob/f14cf7554c4fc7008bfb94cb627aa025621d27b0/README.md"
+      },
+      {
+        "label": "Pinned addons/mesh-origin-editor/plugin.cfg",
+        "url": "https://github.com/uno1982/mesh-origin-pivot-editor/blob/f14cf7554c4fc7008bfb94cb627aa025621d27b0/addons/mesh-origin-editor/plugin.cfg"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Mesh pivot",
+      "Asset maintenance"
+    ],
+    "stages": [
+      "scene",
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-ghostmesh-greatsambino",
+    "name": "Ghost Mesh Plugin for Godot C#",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "C# Godot rendering helper that reuses a virtual mesh and skeleton on separate material or visibility layers for game-style outlining.",
+    "detail": "Pinned README says created with Godot 4.5, appears to work in 4.0 per author, not independently verified compatibility. Author describes automatic editor parent-mesh updates and explicit runtime refresh when resources change; a GDScript version remains only proposed. Exact push CI zero, supplemental plugin-config path 404 not retried; version metadata unavailable. MIT original code, host, examples and asset rights separate. No visual effects, real-world tracking, rendering, native editor, code, model or sample gameplay obtained or executed. Author rendering helper, not general rendering benchmark.",
+    "url": "https://github.com/GreatSambino/GhostMeshPluginCSharp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/GreatSambino/GhostMeshPluginCSharp/tree/90e79fa7bbba782044cc7be5784d883978ee9718"
+      },
+      {
+        "label": "Pinned MIT code license",
+        "url": "https://github.com/GreatSambino/GhostMeshPluginCSharp/blob/90e79fa7bbba782044cc7be5784d883978ee9718/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/GreatSambino/GhostMeshPluginCSharp/blob/90e79fa7bbba782044cc7be5784d883978ee9718/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Rendering layers",
+      "Visual effects"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "scene-builder-sci-comp",
+    "name": "Scene Builder & Productivity Commands",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.4+ scene placement and asset-browser editor tool for fictional 3D level authoring.",
+    "detail": "Author documents Node3D scene browser, collision-surface or plane placement, world-space grid snapping, asset collection, transform controls, curve placement and productivity commands. Large-scale MultiMesh scattering is explicitly out of scope; external tools listed for that purpose are separate. Editor-time colliders required for surface placement. Source-reviewed only; exact push CI zero. The MIT covers the plugin, not screenshot assets or the icon credited to Hano, Godot or external tools. No project edits, geometry operations, gallery, media or native editor executed.",
+    "url": "https://github.com/sci-comp/scene-builder",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sci-comp/scene-builder/tree/6d1cff9ded165b40bbe925e4260dc5b76be28c92"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/sci-comp/scene-builder/blob/6d1cff9ded165b40bbe925e4260dc5b76be28c92/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/sci-comp/scene-builder/blob/6d1cff9ded165b40bbe925e4260dc5b76be28c92/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Scene placement",
+      "Asset library"
+    ],
+    "stages": [
+      "scene",
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2024,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "gdt-terrain-generator-wondrkid00",
+    "name": "GDT Terrain Generator",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4 editor addon for previewing and baking procedural fictional 3D terrain.",
+    "detail": "Author documents Godot 4.6+, noise or imported heightmap sources, chunk preview, final baked meshes, material layers, distance LOD and optional static collision; reusable native presets. Demo needs Jolt Physics, and final generation/clear commands write or delete output. Author discloses hobby development with Codex. Source-reviewed only; exact push CI zero, no rendering, frame-rate, actual game collision or test completion claims. MIT source only, demo textures/heightmaps and Godot/Jolt independent rights. No image, geography, asset, file changes or runtime.",
+    "url": "https://github.com/wondrkid00/GDT-Terrain-Generator",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/wondrkid00/GDT-Terrain-Generator/tree/bd531b00cd7e6f047bc0e8ffe2fbdc0ac59904f1"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/wondrkid00/GDT-Terrain-Generator/blob/bd531b00cd7e6f047bc0e8ffe2fbdc0ac59904f1/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/wondrkid00/GDT-Terrain-Generator/blob/bd531b00cd7e6f047bc0e8ffe2fbdc0ac59904f1/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Procedural terrain",
+      "Level authoring"
+    ],
+    "stages": [
+      "scene",
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "building-generator-oli4k",
+    "name": "Building Generator for Godot",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.7 procedural virtual building asset generator with baked mesh LOD variants.",
+    "detail": "Author README changelog 0.2.0 describes resource-driven virtual house and prop styles, mesh recipes, separate LOD policies and baked scene catalogs (26 variants in author's documentation). Catalog is render meshes only; independently generated scenes use separate footprint/floor collisions. These are fictional scenery assets, not real-world architectural or safety advice. Exact push CI zero; author's declared triangle counts and one-material catalog strategy are not independently measured frame performance or full game readiness. MIT plugin source; Terrain3D, source textures and any external footprints/maps are separate; no map data, assets, scene exports, native engine or runtime acquired/executed.",
+    "url": "https://github.com/Oli4k/building-generator",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Oli4k/building-generator/tree/c6e662360dbd8d51fb1e62e0d9ce03190ee5fa79"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Oli4k/building-generator/blob/c6e662360dbd8d51fb1e62e0d9ce03190ee5fa79/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Oli4k/building-generator/blob/c6e662360dbd8d51fb1e62e0d9ce03190ee5fa79/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Procedural props",
+      "Mesh LOD"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "blender-asset-validator-hugomontanes",
+    "name": "Blender Asset Validator",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Blender 4.2+ configurable 3D mesh quality gates and export preparation for fictional game assets.",
+    "detail": "Pinned manifest 1.1.0. Author documents checks for names, transforms, topology, UVs, skinning, materials, LOD deviations, collision roles and export conventions for Unreal/Unity/Godot; blocking errors, explicit warning approval and batch reports. Author documents synthetic headless tests; an optional real scene is not committed, external Instant Meshes checks skip without it, and benchmark script is not part of the default runner. Exact push CI zero: no independent test, export, graphical editor or engine import success. GPL-3.0-or-later addon, CoACD 1.0.14 MIT wheel declared by manifest/not committed, optional Instant Meshes BSD-3-Clause separate; engine, dependencies and user assets separate. No wheels/scene/media/asset downloads, native programs, repair, import, export or filesystem changes.",
+    "url": "https://github.com/HugoMontanes/Blender_Asset_Validator",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/HugoMontanes/Blender_Asset_Validator/tree/8dad7d3c407a80d211206c647ea6c188ced57a67"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/HugoMontanes/Blender_Asset_Validator/blob/8dad7d3c407a80d211206c647ea6c188ced57a67/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/HugoMontanes/Blender_Asset_Validator/blob/8dad7d3c407a80d211206c647ea6c188ced57a67/README.md"
+      },
+      {
+        "label": "Pinned THIRD_PARTY_NOTICES.md",
+        "url": "https://github.com/HugoMontanes/Blender_Asset_Validator/blob/8dad7d3c407a80d211206c647ea6c188ced57a67/blender_asset_validator/THIRD_PARTY_NOTICES.md"
+      },
+      {
+        "label": "Pinned blender_manifest.toml",
+        "url": "https://github.com/HugoMontanes/Blender_Asset_Validator/blob/8dad7d3c407a80d211206c647ea6c188ced57a67/blender_asset_validator/blender_manifest.toml"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Asset QA",
+      "Export validation"
+    ],
+    "stages": [
+      "assets",
+      "test",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "mixabridge-uzairdeveloper223",
+    "name": "MixaBridge",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.4+ editor addon for organizing retargeted fictional character animation imports.",
+    "detail": "Author documents mapping locally supplied Mixamo-format bones to Godot's Humanoid SkeletonProfile, assembling AnimationLibraries, optional root-bone post-import and batch reimport. It modifies import settings, may conflict with existing custom scripts and temporarily block editor during reimport. No Adobe/Mixamo affiliation; their characters, animation files and services have separate terms. MIT only addon, exact push CI zero, no independent export/retarget quality or engine compatibility test. No assets, accounts, data, native editor, scripts, media or project changes.",
+    "url": "https://github.com/uzairdeveloper223/mixabridge",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/uzairdeveloper223/mixabridge/tree/789041e49a9ff1de707b9ebffa7966e370bb90fd"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/uzairdeveloper223/mixabridge/blob/789041e49a9ff1de707b9ebffa7966e370bb90fd/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/uzairdeveloper223/mixabridge/blob/789041e49a9ff1de707b9ebffa7966e370bb90fd/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Animation import",
+      "Retargeting"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godotion-thesandemon",
+    "name": "Godotion",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4 motion-graphics timeline for scene-node properties, transitions and game UI animation.",
+    "detail": "Pinned author v1.2.1 uses MotionTimeline resources and MotionPlayer runtime/preview, per-track offsets, easing and timeline authoring. Author README reports 333 core and 67 editor assertions in Godot 4.7-stable. Exact push workflows 31348018243 and 31348006903 succeeded; latest job test success and pinned workflow config defines Linux headless import, core, editor probe and two demo smoke checks; actual individual step status not supplied by connector. Editor probe is a test fixture, not ordinary game or authored animation production verification. Audio cues exist in demo/trigger tracks; no audio, soundtrack, preview, project or native tool obtained/played/run. MIT addon only, host and demo/third-party media rights separate.",
+    "url": "https://github.com/TheSandemon/godotion",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/TheSandemon/godotion/tree/eb79f8812f72dbeb3776f6ef67fec28b44491e8c"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/TheSandemon/godotion/blob/eb79f8812f72dbeb3776f6ef67fec28b44491e8c/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/TheSandemon/godotion/blob/eb79f8812f72dbeb3776f6ef67fec28b44491e8c/README.md"
+      },
+      {
+        "label": "Pinned author test workflow",
+        "url": "https://github.com/TheSandemon/godotion/blob/eb79f8812f72dbeb3776f6ef67fec28b44491e8c/.github/workflows/tests.yml"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/TheSandemon/godotion/actions/runs/31348018243"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/TheSandemon/godotion/actions/runs/31348006903"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Timeline",
+      "UI animation"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "fbx-action-exporter-sivert",
+    "name": "FBX Action Exporter for Blender",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Blender 4+ batch exporter for separate fictional game-character animation action FBX files.",
+    "detail": "Author documentation describes filtered action/NLA selection, individual named FBX output, progress/cancel and transform, geometry and armature export settings using Blender's built-in exporter. Author states Unreal/Unity/Roblox applicability but no exact engine reimport success or cross-engine parity independently verified. Exact push CI zero. MIT addon code only; host exporters, rigs, animations, assets and target-engine terms separate. No Blender, rig, file writing, import/export, native program, media or sample acquired or executed.",
+    "url": "https://github.com/sivert-io/fbx-action-exporter",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sivert-io/fbx-action-exporter/tree/df2f875eb9a9e6515642a2f93dfe09991d22b2e0"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/sivert-io/fbx-action-exporter/blob/df2f875eb9a9e6515642a2f93dfe09991d22b2e0/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/sivert-io/fbx-action-exporter/blob/df2f875eb9a9e6515642a2f93dfe09991d22b2e0/README.md"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Animation export",
+      "FBX"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2025,
+    "verified": "2026-12-30"
   }
 ]

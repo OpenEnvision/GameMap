@@ -52,6 +52,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Biome libGDX MCP | German Krasnikov | creator | [Primary source](https://github.com/german-krasnikov/biome-libgdx-mcp/blob/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2/LICENSE) | No published project mark | Maintainer name only |
 | XUUnity MCP | Siarhei Khalandachou | creator | [Primary source](https://github.com/FoxsterDev/xuunity-mcp/blob/c4d8256f07d2118a14cf05f0c6ac8256704e57db/LICENSE) | No published project mark | Maintainer name only |
 | Godot Agent Kit | GrandpaEJ | creator | [Primary source](https://github.com/Godot4-Addons/godot-agent-kit/blob/41b73921cdfc70e1667dd025034dddb722346a00/LICENSE) | No published project mark | Maintainer name only |
+| Unity MCP · Deathwing | Deathwing | creator | [Primary source](https://github.com/Deathwing/unity-mcp/blob/ad05f15e3aae5034928b4d02267c5783b50632c2/LICENSE) | No published project mark | Maintainer name only |
 | Godot Engine | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
 | Unity | Unity | brand | [Primary source](https://github.com/Unity-Technologies/2d-techdemos) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
 | Unreal Engine | Epic Games / Unreal Engine | brand | [Primary source](https://www.youtube.com/@UnrealEngine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
@@ -92,6 +93,9 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | AGGE (Artificial General Game Engine) | AGGE contributors | creator | [Primary source](https://github.com/LAYOkin/agge/blob/c3c4411be8cf2968addc892a2ddf9c1cb3fbcd27/LICENSE) | No published project mark | Maintainer name only |
 | Godot Rapier Physics | Fabrice Cipolla, Sp3ctralCat and Dragos Daian | creator | [Primary source](https://github.com/appsinacup/godot-rapier-physics/blob/d65ee51486abafaacf28ba173277ad357bd62dc6/LICENSE) | No published project mark | Maintainer name only |
 | Ikigai Engine | Daniil Glushchenko | creator | [Primary source](https://github.com/J-CITY/IkigaiEngine/blob/8b00e5d8784a457324d009a7a57f96c9bb432012/LICENSE) | No published project mark | Maintainer name only |
+| Syndra Engine | Erfan Momeni | creator | [Primary source](https://github.com/ErfanMo77/Syndra/blob/2d1a19aa01763eb0cfea364bec3fa971e86ec1fe/LICENSE) | No published project mark | Maintainer name only |
+| Diligent Engine | DiligentGraphics | creator | [Primary source](https://github.com/DiligentGraphics/DiligentEngine/blob/934e33d286c0bab112d3063c63e583963ca47306/README.md) | No published project mark | Maintainer name only |
+| Strada | anthony-sv | creator | [Primary source](https://github.com/anthony-sv/3d-game-engine/blob/f38e5c614395852a041a9e9f00911a4b605e01a8/LICENSE) | No published project mark | Maintainer name only |
 | Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Add and unload an Addressables scene | Unity | brand | [Primary source](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
@@ -217,6 +221,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | PixelMaker — Godot Plugin | kbraiden | creator | [Primary source](https://github.com/kbraiden/pixelmaker-godot-plugin/blob/453cfd96edb14cede77a57d90f8fb77be16cd86b/LICENSE) | No published project mark | Maintainer name only |
 | AnimationUI (Unity) | Dhafin Fawwaz Ikramullah | creator | [Primary source](https://github.com/DhafinFawwaz/Unity-AnimationUI/blob/7d1a940e3e794c4031b650c7fb3db651b79d3e28/LICENSE) | No published project mark | Maintainer name only |
 | Blobsmith Autotile Wirer | Leonardo Baray Machado | creator | [Primary source](https://github.com/leobaray/blobsmith-autotile-wirer/blob/61910ec9ef8268ab7b3eb9c3505f102209dfd103/LICENSE) | No published project mark | Maintainer name only |
+| Godotion | Kyle Touchet | creator | [Primary source](https://github.com/TheSandemon/godotion/blob/eb79f8812f72dbeb3776f6ef67fec28b44491e8c/LICENSE) | No published project mark | Maintainer name only |
 | PixelLab AI Agent Toolkit | PixelLab | brand | [Primary source](https://www.pixellab.ai/mcp) | [Original image](https://avatars.githubusercontent.com/u/151592092?v=4) | <code>logos/pixellab-c3af2d8508f8.png</code> |
 | Agent Sprite Forge | 0x0funky | creator | [Primary source](https://github.com/0x0funky/agent-sprite-forge) | No published project mark | Maintainer name only |
 | LDtk · Turn a painted grid into tiles | Deepnight Games / LDtk | brand | [Primary source](https://ldtk.io/docs/general/auto-layers/) | [Original image](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
@@ -588,6 +593,14 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | PuttyShape | Ben Kurtin | creator | [Primary source](https://github.com/this-is-bennyk/puttyshape/blob/d2fc9716112d46b5f590e97d641542bf4b6202e6/LICENSE) | No published project mark | Maintainer name only |
 | Morgan (Bevy Level Editor) | Nick Campbell | creator | [Primary source](https://github.com/greysquirr3l/morgan-bevy/blob/ed358910bb2be89e94f1a958ccdc4cd97ed457b2/LICENSE-MIT) | No published project mark | Maintainer name only |
 | asset-studio (local 3D pipeline) | asset-studio contributors | creator | [Primary source](https://github.com/zorrobyte/asset-studio/blob/0af77402aa1217d4aec08201d8ca9c1f25410eed/LICENSE) | No published project mark | Maintainer name only |
+| Mesh Origin Editor | Wild Ox Studios | creator | [Primary source](https://github.com/uno1982/mesh-origin-pivot-editor/blob/f14cf7554c4fc7008bfb94cb627aa025621d27b0/LICENSE) | No published project mark | Maintainer name only |
+| Ghost Mesh Plugin for Godot C# | GreatSambino | creator | [Primary source](https://github.com/GreatSambino/GhostMeshPluginCSharp/blob/90e79fa7bbba782044cc7be5784d883978ee9718/LICENSE) | No published project mark | Maintainer name only |
+| Scene Builder & Productivity Commands | Paul | creator | [Primary source](https://github.com/sci-comp/scene-builder/blob/6d1cff9ded165b40bbe925e4260dc5b76be28c92/LICENSE) | No published project mark | Maintainer name only |
+| GDT Terrain Generator | Sean Damara | creator | [Primary source](https://github.com/wondrkid00/GDT-Terrain-Generator/blob/bd531b00cd7e6f047bc0e8ffe2fbdc0ac59904f1/LICENSE) | No published project mark | Maintainer name only |
+| Building Generator for Godot | Olivier | creator | [Primary source](https://github.com/Oli4k/building-generator/blob/c6e662360dbd8d51fb1e62e0d9ce03190ee5fa79/LICENSE) | No published project mark | Maintainer name only |
+| Blender Asset Validator | Hugo Montañés García | creator | [Primary source](https://github.com/HugoMontanes/Blender_Asset_Validator/blob/8dad7d3c407a80d211206c647ea6c188ced57a67/blender_asset_validator/THIRD_PARTY_NOTICES.md) | No published project mark | Maintainer name only |
+| MixaBridge | Uzair Mughal | creator | [Primary source](https://github.com/uzairdeveloper223/mixabridge/blob/789041e49a9ff1de707b9ebffa7966e370bb90fd/LICENSE) | No published project mark | Maintainer name only |
+| FBX Action Exporter for Blender | Sivert Gullberg Hansen | creator | [Primary source](https://github.com/sivert-io/fbx-action-exporter/blob/df2f875eb9a9e6515642a2f93dfe09991d22b2e0/LICENSE) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -931,6 +944,12 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | PlayGodot | Randroid | creator | [Primary source](https://github.com/Randroids-Dojo/PlayGodot/blob/57261f4503d56937aacc957dbbf87b683d4dedbb/LICENSE) | No published project mark | Maintainer name only |
 | GodotEnv | Chickensoft Games | creator | [Primary source](https://github.com/chickensoft-games/GodotEnv/blob/0df8ef95ff2aa3fc62e556fe1d649eb5ef9a1d1f/LICENSE) | No published project mark | Maintainer name only |
 | Hydrate | Philip Degarmo and other hydrate contributors | creator | [Primary source](https://github.com/aclysma/hydrate/blob/b8ca36638c6c75ef363a294b25cc23ab290bc461/LICENSE-MIT) | No published project mark | Maintainer name only |
+| Godot Game Harness | Jonathan Caruso | creator | [Primary source](https://github.com/jonathancaruso/godot-game-harness/blob/8f4fdf4262b6697f6aacf051c0f927744d81e263/LICENSE) | No published project mark | Maintainer name only |
+| Godot Performance Budget Guardian | TaofeekS | creator | [Primary source](https://github.com/TaofeekS/godot_performance_guardian/blob/cecb87dacd512b83ce2f372ceb9ca88b750f393c/LICENSE) | No published project mark | Maintainer name only |
+| Godot Debug Menu | Hugo Locurcio and contributors | creator | [Primary source](https://github.com/godot-extended-libraries/godot-debug-menu/blob/ff124615a7da981722b3927343b9965a6a156718/LICENSE.md) | No published project mark | Maintainer name only |
+| Untested · Believer | Believer Open Source | creator | [Primary source](https://github.com/believer-oss/untested/blob/9ddb3a780073b2d04977c7cb5777cc6ddc0258ff/LICENSE) | No published project mark | Maintainer name only |
+| Daedalic Test Automation Plugin | Daedalic Entertainment | creator | [Primary source](https://github.com/DaedalicEntertainment/ue4-test-automation/blob/d8bfd91fdd448860b596753339c7ce9f1f503438/LICENSE) | No published project mark | Maintainer name only |
+| UET · Unreal Engine Tool | June Rhodes | creator | [Primary source](https://github.com/RedpointGames/uet/blob/d42d78b31a1852bb91c3f524d25906044072d373/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -964,6 +983,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | glTF Game Dev Kit | Pierre Jochem | creator | [Primary source](https://github.com/pierrejochem/gltf-gamedev-kit/blob/8479fd4f0b1336ab99bda6ce70f6c9d85c6e8d03/LICENSE) | No published project mark | Maintainer name only |
 | godot-agent-testing | flologix inc | creator | [Primary source](https://github.com/Marv-Agent/godot-agent-testing/blob/3fc13ff00b5865a1d884f6f86f52a926047d61eb/LICENSE) | No published project mark | Maintainer name only |
 | qa-game · testland | testland | creator | [Primary source](https://github.com/testland/qa/blob/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/LICENSE) | No published project mark | Maintainer name only |
+| Keyframe Coach | Guilherme Mateus | creator | [Primary source](https://github.com/Guilherme-M-Mateus/keyframe-coach/blob/9d21312d4984f78188b7317df74c1890f64df812/LICENSE) | No published project mark | Maintainer name only |
 | CrazyGames | CrazyGames | brand | [Primary source](https://developer.crazygames.com/) | [Original image](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
 | Epic Games Store | Epic Games / Epic Games Store | brand | [Primary source](https://store.epicgames.com/en-US/distribution) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | GOG | GOG | brand | [Primary source](https://www.gog.com/pressroom/press-kit/) | [Original image](https://www.gog.com/pressroom/wp-content/uploads/2025/06/GOG_LOGO_DARK.png) | <code>logos/gog-e8ee9c8c97d9.png</code> |
@@ -1170,6 +1190,10 @@ Credit Siarhei Khalandachou named in the pinned MIT software license; no logo or
 
 Credit GrandpaEJ as named in the pinned original MIT software license. Other dependencies, assets and services have separate terms; no mark or asset adopted.
 
+### Unity MCP · Deathwing
+
+Pinned author copyright: 2026 Deathwing. Third-party rights separately governed; no logo or assets adopted.
+
 ### Godot Engine
 
 Official engine and its own documentation/demo repositories. The official Godot organization avatar is its recognizable project logo.
@@ -1329,6 +1353,18 @@ Pinned MIT copyright names 2023 Fabrice Cipolla, Sp3ctralCat and Dragos Daian. H
 ### Ikigai Engine
 
 Pinned MIT copyright names 2020 Daniil Glushchenko. Host, dependencies, assets and any external service rights separate; no logo or assets adopted.
+
+### Syndra Engine
+
+Pinned Apache-2.0 copyright names 2021 Erfan Momeni. Third-party rights separately governed; no logo or assets adopted.
+
+### Diligent Engine
+
+Repository organization only; root Apache-2.0 license contains no bespoke copyright line. Separate dependency/asset/toolchain terms; no logo adopted.
+
+### Strada
+
+Pinned author copyright: 2026 anthony-sv. Third-party rights separately governed; no logo or assets adopted.
 
 ### Unreal Engine · Stream the Sun Temple patio
 
@@ -1829,6 +1865,10 @@ Pinned MIT copyright names 2022 Dhafin Fawwaz Ikramullah. Separate host, depende
 ### Blobsmith Autotile Wirer
 
 Pinned MIT copyright names 2025–2026 Leonardo Baray Machado. Host, dependencies, assets and any external service rights separate; no logo or assets adopted.
+
+### Godotion
+
+Pinned author copyright: 2026 Kyle Touchet. Third-party rights separately governed; no logo or assets adopted.
 
 ### PixelLab AI Agent Toolkit
 
@@ -3314,6 +3354,38 @@ Pinned MIT option copyright names 2026 Nick Campbell. Host, dependencies, assets
 
 Pinned 0BSD copyright names 2026 asset-studio contributors. Host, dependencies, assets and any external service rights separate; no logo or assets adopted.
 
+### Mesh Origin Editor
+
+Pinned MIT copyright names 2026 Wild Ox Studios. Third-party rights separately governed; no logo or assets adopted.
+
+### Ghost Mesh Plugin for Godot C#
+
+Pinned MIT copyright names 2026 GreatSambino. Third-party rights separately governed; no logo or assets adopted.
+
+### Scene Builder & Productivity Commands
+
+Pinned author copyright: 2024 Paul. Third-party rights separately governed; no logo or assets adopted.
+
+### GDT Terrain Generator
+
+Pinned author copyright: 2026 Sean Damara. Third-party rights separately governed; no logo or assets adopted.
+
+### Building Generator for Godot
+
+Pinned author copyright: 2026 Olivier. Third-party rights separately governed; no logo or assets adopted.
+
+### Blender Asset Validator
+
+Pinned author copyright: 2026 Hugo Montañés García. Third-party rights separately governed; no logo or assets adopted.
+
+### MixaBridge
+
+Pinned author copyright: 2026 Uzair Mughal. Third-party rights separately governed; no logo or assets adopted.
+
+### FBX Action Exporter for Blender
+
+Pinned author copyright: 2025 Sivert Gullberg Hansen. Third-party rights separately governed; no logo or assets adopted.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -4686,6 +4758,30 @@ Pinned MIT copyright names 2022 Chickensoft Games. Separate host, dependency, as
 
 Pinned MIT option copyright names 2021–2024 Philip Degarmo and other hydrate contributors. Host, dependencies, assets and any external service rights separate; no logo or assets adopted.
 
+### Godot Game Harness
+
+Pinned author copyright: 2026 Jonathan Caruso. Third-party rights separately governed; no logo or assets adopted.
+
+### Godot Performance Budget Guardian
+
+Pinned author copyright: 2026 TaofeekS. Third-party rights separately governed; no logo or assets adopted.
+
+### Godot Debug Menu
+
+Pinned author copyright: 2023-present Hugo Locurcio and contributors. Third-party rights separately governed; no logo or assets adopted.
+
+### Untested · Believer
+
+Pinned author copyright: 2025 Believer Open Source. Third-party rights separately governed; no logo or assets adopted.
+
+### Daedalic Test Automation Plugin
+
+Pinned author copyright: 2020 Daedalic Entertainment. Third-party rights separately governed; no logo or assets adopted.
+
+### UET · Unreal Engine Tool
+
+Pinned author copyright: June Rhodes. Third-party rights separately governed; no logo or assets adopted.
+
 ### SWE-Game
 
 The paper credits Shanghai Jiao Tong University alongside five other institutions. This mark comes from the university website and identifies one participating institution.
@@ -4817,6 +4913,10 @@ Exact copyright identifier in pinned original MIT license; separate third-party 
 ### qa-game · testland
 
 Pinned author MIT copyright names testland; separate third-party rights, no logo or assets adopted.
+
+### Keyframe Coach
+
+Pinned author copyright: 2026 Guilherme Mateus. Third-party rights separately governed; no logo or assets adopted.
 
 ### CrazyGames
 

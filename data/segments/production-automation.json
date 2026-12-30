@@ -2756,5 +2756,259 @@
     ],
     "year": 2024,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-game-harness-caruso",
+    "name": "Godot Game Harness",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Small reproducible Godot 4 template separating headless game logic tests from rendered visual observations.",
+    "detail": "Author documentation describes dependency-free GDScript test runner, separate screenshot autoload using Xvfb and software GL, optional test workflow recipe and a simple Pong example. The demo screenshot workflow can use auto-play; it is not proof of ordinary user input or actual playtesting. Exact push CI zero, optional guide is not a successful workflow. Linux virtual display and Godot required for visuals, no hardware or visual baselines verified. MIT source; engine and third-party assets separate. No dependency, program, screenshot, project writes, cache cleanup, execution or install performed.",
+    "url": "https://github.com/jonathancaruso/godot-game-harness",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/jonathancaruso/godot-game-harness/tree/8f4fdf4262b6697f6aacf051c0f927744d81e263"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/jonathancaruso/godot-game-harness/blob/8f4fdf4262b6697f6aacf051c0f927744d81e263/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/jonathancaruso/godot-game-harness/blob/8f4fdf4262b6697f6aacf051c0f927744d81e263/README.md"
+      },
+      {
+        "label": "Pinned author harness guide",
+        "url": "https://github.com/jonathancaruso/godot-game-harness/blob/8f4fdf4262b6697f6aacf051c0f927744d81e263/HARNESS.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Test harness",
+      "Agent iteration"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-performance-guardian-taofeeks",
+    "name": "Godot Performance Budget Guardian",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.5 synthetic performance QA, validated capture evidence and policy-based regression decisions.",
+    "detail": "Pinned author repository documents synthetic benchmark, portable runtime capture addon, deterministic absolute/relative budget gates and read-only editor evidence. Author final evaluation compares revisions 22af3b4… and 2bf5ff6… on ten fixed cases: 1/10 versus 10/10 correct actionable outcomes, with nine baseline capabilities unsupported, not faster gameplay. Optional AI excluded from primary score. Author reports Windows and limited WSL2 reproduction; fixture data and global counters cannot establish GPU, root cause or arbitrary customer projects. Exact push CI zero. MIT source, engine/service/model rights separate; no API, customer records, data fixtures, installs or runtime.",
+    "url": "https://github.com/TaofeekS/godot_performance_guardian",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/TaofeekS/godot_performance_guardian/tree/cecb87dacd512b83ce2f372ceb9ca88b750f393c"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/TaofeekS/godot_performance_guardian/blob/cecb87dacd512b83ce2f372ceb9ca88b750f393c/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/TaofeekS/godot_performance_guardian/blob/cecb87dacd512b83ce2f372ceb9ca88b750f393c/README.md"
+      },
+      {
+        "label": "Pinned author fixed-case evaluation",
+        "url": "https://github.com/TaofeekS/godot_performance_guardian/blob/cecb87dacd512b83ce2f372ceb9ca88b750f393c/FINAL_EVALUATION.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Performance QA",
+      "Regression gates"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-debug-menu-extended-libraries",
+    "name": "Godot Debug Menu",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Runtime Godot 4 development overlay displaying performance and graphics information for game QA.",
+    "detail": "Author documents FPS/frame-time statistics over 150 drawn frames, CPU/GPU metrics, compact/full overlay, engine rendering methods and exported projects. Device/software information may appear in overlay and author recommends bug-report screenshots; those are not obtained, requested or transmitted. Renderer/platform/window configuration and overlay overhead affect interpretation. Exact push CI zero; no device, GPU, sample or physical performance measurements independently validated. MIT except otherwise noted; author demo separate, no engine, asset, media, account or runtime accessed.",
+    "url": "https://github.com/godot-extended-libraries/godot-debug-menu",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/godot-extended-libraries/godot-debug-menu/tree/ff124615a7da981722b3927343b9965a6a156718"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/godot-extended-libraries/godot-debug-menu/blob/ff124615a7da981722b3927343b9965a6a156718/LICENSE.md"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/godot-extended-libraries/godot-debug-menu/blob/ff124615a7da981722b3927343b9965a6a156718/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Performance overlay",
+      "Game QA"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2023,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "untested-believer-oss",
+    "name": "Untested · Believer",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unreal code-focused coroutine test plugin for asynchronous game systems and structured results.",
+    "detail": "Author documents SquidTasks coroutine dependency, unit/world/client-server integration test classes, runner UI and JUnit XML commandlet reporting. Network fixtures are confined to author conceptual test scope; no server/client access or actual replication verification. Source-reviewed, exact push CI zero, no exact host engine version/compatibility verified or real project test. MIT original plugin, SquidTasks and Unreal engine/license separate. No plugin install, project source, native editor, server, logs or runtime obtained/executed.",
+    "url": "https://github.com/believer-oss/untested",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/believer-oss/untested/tree/9ddb3a780073b2d04977c7cb5777cc6ddc0258ff"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/believer-oss/untested/blob/9ddb3a780073b2d04977c7cb5777cc6ddc0258ff/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/believer-oss/untested/blob/9ddb3a780073b2d04977c7cb5777cc6ddc0258ff/README.md"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "Coroutine testing",
+      "Game integration QA"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2025,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "daedalic-test-automation",
+    "name": "Daedalic Test Automation Plugin",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Original UE4 integration-test plugin supporting scenario assertions and Gauntlet test reports.",
+    "detail": "Author documentation names Unreal Engine 4.23–4.27, C++ project to compile plugin, source Unreal build needed for Gauntlet workflow. Supports test lifecycle, assertion, delay, timeout, multivariant, performance and report facilities; author reports historic use in a commercial development project, not permission to acquire the game, assets or test traces. Do not infer UE5 support or present production certification. Exact push CI zero. MIT original plugin; engine, commercial IP, third-party assets/tools separate. No proprietary game, build, screenshots, tests, media, code or runtime obtained/executed.",
+    "url": "https://github.com/DaedalicEntertainment/ue4-test-automation",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/DaedalicEntertainment/ue4-test-automation/tree/d8bfd91fdd448860b596753339c7ce9f1f503438"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/DaedalicEntertainment/ue4-test-automation/blob/d8bfd91fdd448860b596753339c7ce9f1f503438/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/DaedalicEntertainment/ue4-test-automation/blob/d8bfd91fdd448860b596753339c7ce9f1f503438/README.md"
+      }
+    ],
+    "tags": [
+      "Unreal Engine 4",
+      "Gauntlet",
+      "Integration tests"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2020,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "uet-redpoint",
+    "name": "UET · Unreal Engine Tool",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unreal project build and test orchestration around BuildGraph and reproducible tool versions.",
+    "detail": "Author documents basic/advanced build configuration, version pinning, distributed test orchestration, retry and release facilities; predecessor Unreal Engine Scripts deprecated. Exact workflows 50855625946 and 50855625889 completed success: UET library tests on Windows/Linux/macOS, StringEnum/Cloud Framework tests, tool/shim/UEFS builds and publishing/container jobs; Test Schema Generation skipped. This confirms author tool pipeline, not actual Unreal game build, device execution, gameplay, deployed service or licensed console acceptance. MIT source copyright June Rhodes; Unreal/engine and external tool/service terms independent. No automatic version update, account/network, credential, remote device, package, project, deployment, code or data acquired/executed.",
+    "url": "https://github.com/RedpointGames/uet",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/RedpointGames/uet/tree/d42d78b31a1852bb91c3f524d25906044072d373"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/RedpointGames/uet/blob/d42d78b31a1852bb91c3f524d25906044072d373/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/RedpointGames/uet/blob/d42d78b31a1852bb91c3f524d25906044072d373/README.md"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/RedpointGames/uet/actions/runs/50855625946"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/RedpointGames/uet/actions/runs/50855625889"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "BuildGraph",
+      "Build and test orchestration"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]
