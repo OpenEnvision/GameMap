@@ -1804,4 +1804,15 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "hoop-heat": ["other"],
   "bravakin": ["other"],
   "lamplight-new-years-eve": ["other"],
+
+  "4d-game": ["other"],
+  "irodori-hop": ["claude-code"],
+  "chicken-chase": ["other"],
+  "villa-nera": ["other"],
+  "ground-effect": ["other"],
+
+  "sunspire": ["other"],
+  "the-last-little-shop": ["other"],
+  "mound-walker-3d": ["other"],
+  "the-check-in-incident": ["other"],
 };

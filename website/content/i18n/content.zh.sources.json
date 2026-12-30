@@ -21426,5 +21426,50 @@
     "description": "008f47f6a251469a2409a11160014db58873b3fc2f64e07964ec70c66598f88b",
     "aiUse": "53ad95d72fcfb7ad53f4cac442f9f0a9b15243cfc8993766062a3a14a2178c88",
     "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:4d-game": {
+    "description": "776273173475a7e3558d3418a6dfe44a25fe28d2da2eb7c967e0363587ce83fb",
+    "aiUse": "e6fb0e9075374af92ba3fb4e2b58c9dae1754f136ba137e9617d6ead409a2306",
+    "steps": "9d629eecd039c9b3f470d16cd4f9d4831b2de927f0828b19428c24b8c3369d4e"
+  },
+  "example:irodori-hop": {
+    "description": "2bd7116c333964366e66e4a92b4a07c8203dc0430348492f44af21724297ae75",
+    "aiUse": "ab45ee332471cde26203d367fa6c0ed94fc08032d76309c49b7bbb84637fcd12",
+    "steps": "9d629eecd039c9b3f470d16cd4f9d4831b2de927f0828b19428c24b8c3369d4e"
+  },
+  "example:chicken-chase": {
+    "description": "a1f63c90437f84bb9533d496dd28581581255cfc268b45e2afa55a50919c09bb",
+    "aiUse": "bffb2603d379e096ef5454a5065aaba91b63d28f3214f30288d5b067fbb22ff8",
+    "steps": "9d629eecd039c9b3f470d16cd4f9d4831b2de927f0828b19428c24b8c3369d4e"
+  },
+  "example:villa-nera": {
+    "description": "f1465a5bf3305e8d5492f6d1fdbf4a076207dfcec0c943f260bc024087e5dcf0",
+    "aiUse": "b3177d3eb3f0a5e7c7c15761374e7c77a4525cd3b1b894c2824e67536ff7a631",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:ground-effect": {
+    "description": "0c100def2d21cbd92ae760c613b89d8e9cd874e14a7949ad0de842d4d3371d15",
+    "aiUse": "59591b8c739e643c8f74f7077a72829b1b9954653e0d4c038b57f8ccb3a6a23d",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:sunspire": {
+    "description": "faca62012f129a5037f9a73a4994da9d61dc0e886421a100d71694ceb6830396",
+    "aiUse": "20ddf97051713ca99c7388d057ab3417b9419f773a4491612f4a807c533f203e",
+    "steps": "9d629eecd039c9b3f470d16cd4f9d4831b2de927f0828b19428c24b8c3369d4e"
+  },
+  "example:the-last-little-shop": {
+    "description": "d627def8dfc22daf684adbbe6d69c369bd4e963e53d9c3f8351b87426e62bb6f",
+    "aiUse": "70f19f166ba6969179ebe15c2304f6a8187f76acfaaed0f76e15953349fa36af",
+    "steps": "9d629eecd039c9b3f470d16cd4f9d4831b2de927f0828b19428c24b8c3369d4e"
+  },
+  "example:mound-walker-3d": {
+    "description": "89979c3bc2ccce3cfdab32637dbde812c03ddb9db1682d0c2ba4acc1bbe0321f",
+    "aiUse": "9f8ed1edab938a36e798757ee2e6bc13131fefd923be4e3ccaf38782197399bf",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:the-check-in-incident": {
+    "description": "b1858ab976e1cd8c3d5221b76b97a7a8ac973b25cd9b5eb7a9483b2f6fa33508",
+    "aiUse": "38fdf739224d37aa05ac197173ba1fca3e810c7fd2dd0592a1928efdc710f78b",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
   }
 }
