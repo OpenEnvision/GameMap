@@ -4,6 +4,38 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：12 月 30 日审阅的两款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Back in the Box：[来源](https://wratilabs.itch.io/back-in-the-box)，[原图](https://img.itch.zone/aW1hZ2UvNTY0NDIyNy8zNDEwMjU1My5wbmc=/original/2DbDvQ.png), 审阅日期 2026-12-30。项目及截图复用权未知，作者免费Windows55MB/Linux48MB包仅元数据，未下载运行，无现实赌博或财务指导。 作者原图完整等比归一至1280×720，不额外裁切。[WebP 预览](../../../website/public/media/learning/back-in-the-box.webp)。原图 SHA-256 `bf4c5c7f9b5c6a6e8364650f17e59464536918c1ab13f72ef19857ab1af1279a`；审核帧 SHA-256 `674a50fd0e9b1170f56dac79b8c7ca3a973f2b69739453310c0e973f03938c9e`。
+- La Mandarina：[来源](https://monit4dev.itch.io/la-mandarina)，[原图](https://img.itch.zone/aW1hZ2UvNTU2MjY2Ni8zMzU4MTkwMi5qcGc=/original/c%2FnsB3.jpg), 审阅日期 2026-12-30。项目及截图复用权未知；保留作者原图顶缘，不再裁切，不提供现实饮食、动物或财务经营建议，未联网多人、未运行或获取音频。 作者原图完整等比归一至1280×720，不额外裁切。[WebP 预览](../../../website/public/media/learning/la-mandarina.webp)。原图 SHA-256 `98443b114e0b906b8690cfc8479dc49dce7c0ae3d9f3166e9d7bf225a9f887e0`；审核帧 SHA-256 `229ecec58503837eaed5372295b546871629345319e97c30c0516faed1e5b2ac`。
+
+## 游戏截图：12 月 30 日审阅的三款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- AQUARIA：[来源](https://itsmirko.itch.io/aquaria)，[原图](https://img.itch.zone/aW1hZ2UvNTYxNjI4My8zMzkyNTM1OS5wbmc=/original/5yKm89.png), 审阅日期 2026-12-30。项目及截图复用权未知，仅保留原作者署名及来源，不推断素材许可，未获取音频。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/aquaria-itsmirko.webp)。原图 SHA-256 `e4c9057b807bd143eccf27901eda6b8e1c0c292b4898b34fbc801e7e16ac709a`；审核帧 SHA-256 `efa98041aa8f387289150144baf52ebe32ce1c1e8baa4edb20a48d1fa4d3fa11`。
+- ISLAND ARCHITECT：[来源](https://calfisdev.itch.io/island-architect)，[原图](https://img.itch.zone/aW1hZ2UvNDc2NDE1Ni8yODQwNTQyMi5wbmc=/original/kT%2FmF8.png), 审阅日期 2026-12-30。项目及截图复用权未知，保留原作者署名，不推断更广复用权，未获取音频。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/island-architect.webp)。原图 SHA-256 `30aadfd6d87cdc2d498f16ad75afbcc9e5f764c0fc982fcc042e7b694ed953ff`；审核帧 SHA-256 `ef0fa66935de6c422e3ec99f7c64975e8948dadc20a65c8379ef1645e882388f`。
+- Relic Rush：[来源](https://xyzzzgames.itch.io/relic-rush)，[原图](https://img.itch.zone/aW1hZ2UvNTUwNjczNi8zMzIxODkzOS5wbmc=/original/4OhKMU.png), 审阅日期 2026-12-30。项目及截图复用权未知，保留原作者署名；未独立核实第三方素材许可，未获取音频。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/relic-rush-xyzzzgames.webp)。原图 SHA-256 `3cde1fa913fb251f68d494e340c583af59b2ddd5d6e9ca36de2616f6734d449e`；审核帧 SHA-256 `ef6762dae171b69b4da1836e167ce6466b4f30f832dd5dd9535564c4d672a784`。
+
+## 游戏截图：12 月 29 日审阅的四款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- IZUPOLY：[来源](https://izumain.itch.io/izupoly)，[原图](https://img.itch.zone/aW1hZ2UvNTU4Njg3MS8zMzc5NjAxNy5qcGc=/original/gA4D5r.jpg), 审阅日期 2026-12-30。游戏本体保留权利；作者明确欢迎发布游戏截图、评论及教育数学讨论。不推断游戏复制、重分发、修改或商业使用许可。 作者原图完整等比归一至1280×720，不额外裁切。[WebP 预览](../../../website/public/media/learning/izupoly.webp)。原图 SHA-256 `f33ef0f2a340e08bb9579eb7c8391042964e80edfde254e5f53ed646683bdccc`；审核帧 SHA-256 `063a59cb4ac6b3adcde03caf42a401ec8d8c107d9ace3a5b286cdad8aaebaa86`。
+- CyberMaze 3D：[来源](https://yibeigen.itch.io/cybermaze-3d)，[原图](https://img.itch.zone/aW1hZ2UvNTI5NjEzOS8zMTc5MjM2Mi5wbmc=/original/u0973%2B.png), 审阅日期 2026-12-30。作者链接[项目仓库](https://github.com/yibeigen/cyber-maze-3d) 且声明MIT代码；精确提交及许可未独立复核，不推断截图或其他素材通用复用权，未运行或获取音频。 作者原图完整等比归一至1280×720，不额外裁切。[WebP 预览](../../../website/public/media/learning/cybermaze-3d.webp)。原图 SHA-256 `483aabc74077367c8533b662227d792e4b14f3c572e65ed3652260826f773a2c`；审核帧 SHA-256 `ce2f289fb67fc1c4e49b1ac86d7290bef58ec1a18a863651ead5ec9e029c22c8`。
+- Frostletter：[来源](https://develick.itch.io/frostletter)，[原图](https://img.itch.zone/aW1hZ2UvNTU5ODcyMC8zMzgxMzAxNC5wbmc=/original/aJO7An.png), 审阅日期 2026-12-30。项目及截图复用权未知；Windows官方包36MB仅元数据，不下载执行；不获取其他媒体或音频、不提供现实铁路驾驶或解谜指导。 作者原图完整等比归一至1280×720，不额外裁切。[WebP 预览](../../../website/public/media/learning/frostletter.webp)。原图 SHA-256 `7dcd0fca57f3ee7cfb4d65d952d0a52d240713489ce7e6dbb093bc4aee53c4ac`；审核帧 SHA-256 `eec14950766c17519752a708905a745e3268bbf44a6ece1942e9978d349de3fd`。
+- Poly-Harvest: Critical Mass：[来源](https://harvestworks.itch.io/polyharvest)，[原图](https://img.itch.zone/aW1hZ2UvNTYxMjE5NC8zMzg5OTY4OS5qcGc=/original/R3Bu56.jpg), 审阅日期 2026-12-30。项目及截图复用权未知，Three.js独立许可不扩大整体权利；作者图完整等比归一至1280×720，不额外裁切，不运行或获取音频。[WebP 预览](../../../website/public/media/learning/polyharvest.webp)。原图 SHA-256 `d4746d124cdb3b6a6ea874715bee0ffcaf9ffbb223a94a62d5d896840e72327c`；审核帧 SHA-256 `d26452efb1e61756a56f34979bb978546c9dcd9d6a13a58e60cd7d025d54647a`。
+
+## 游戏截图：12 月 29 日审阅的三款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Glacier Run：[来源](https://bloatmonster.itch.io/glacier-run)，[原图](https://img.itch.zone/aW1hZ2UvNTYwNjk2NC8zMzg2NDgwOS5qcGc=/original/azHSzf.jpg), 审阅日期 2026-12-29。项目及截图复用权未知，保留原作者署名，不包含单独宣传插画，不推断更广复用权，未获取声音。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/glacier-run-bloatmonster.webp)。原图 SHA-256 `c76a7825d8d6dd2da72d0e13f0ac524efb0b2e682e532387d5b2703ace01849e`；审核帧 SHA-256 `053711eddb8b90bf83d51317b2051eee2de94b13be0cd63fff47617392fa5e67`。
+- Rollout Rally：[来源](https://paxgamestudio.itch.io/rollout-rally)，[原图](https://img.itch.zone/aW1hZ2UvNTU2MTQ5Mi8zMzU3NDQxMC5qcGc=/original/rAp8n%2B.jpg), 审阅日期 2026-12-29。项目及截图复用权未知，仅保留原作者真实截图署名，不推断更广复用权。未获取原创音乐。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/rollout-rally.webp)。原图 SHA-256 `54b8782865b5e365bc2f274ef84eabf27541548474b4e6aa24be02e6a6fc8d7e`；审核帧 SHA-256 `aafc315c38324454bea28cfae72732152219932f87efd0ad2fe3edeff9486605`。
+- Paths of Light：[来源](https://shamrozbutt.itch.io/paths-of-light)，[原图](https://img.itch.zone/aW1hZ2UvNTU4OTgyNC8zMzc1NjUyNC5wbmc=/original/Ku4%2BY0.png), 审阅日期 2026-12-29。项目及截图复用权未知，保留作者署名，宣传插画不纳入，不推断更广复用权；未获取声音。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/paths-of-light.webp)。原图 SHA-256 `5f8e1b841a2f8ac7d6efd6762a93b252d30857b75a431bb5af734f2d6bcdc676`；审核帧 SHA-256 `e52299eee507ffa483f5fd180c0479343101f8cf011b6a12cc6729beacdfe090`。
+
 ## 游戏截图：12 月 29 日审阅的四款游戏作者截图
 
 作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。

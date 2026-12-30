@@ -1768,4 +1768,20 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "ridge-rush": ["chatgpt"],
   "made-of-us": ["other"],
   "magnet": ["other"],
+
+  "glacier-run-bloatmonster": ["other"],
+  "rollout-rally": ["other"],
+  "paths-of-light": ["other"],
+
+  "izupoly": ["other"],
+  "cybermaze-3d": ["other"],
+  "frostletter": ["other"],
+  "polyharvest": ["other"],
+
+  "aquaria-itsmirko": ["other"],
+  "island-architect": ["other"],
+  "relic-rush-xyzzzgames": ["other"],
+
+  "back-in-the-box": ["other"],
+  "la-mandarina": ["other"],
 };
