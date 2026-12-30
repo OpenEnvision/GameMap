@@ -1726,4 +1726,28 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "signal-lost-krapet": ["claude-model"],
   "ashwood-dragonleaf": ["claude-model"],
   "lantern-blocks": ["claude-model"],
+
+  "dreamwarden": ["other"],
+  "drift-life": ["claude-model"],
+  "shape-slash": ["codex","claude-code"],
+  "rinkbreaker": ["claude-model"],
+  "away-to-me-sheep-dog-trials": ["other"],
+
+  "milkguard-paws-on-patrol": ["other"],
+  "orb-merge-3d-kjs3135": ["other"],
+  "golfito-loco": ["other"],
+  "a-turn-apart-demo": ["other"],
+  "vacuum-vandals": ["other"],
+
+  "robot-rescue": ["other"],
+  "crazy-labyrinth": ["other"],
+  "portal-break": ["other"],
+  "neko-sagashi-3d": ["claude-model"],
+  "underfoot-studio12b": ["claude-model","codex"],
+
+  "programming-is-a-game": ["other"],
+  "little-orbit-picnic-on-the-breeze": ["other"],
+  "chessbeat-rubichron": ["claude-model"],
+
+  "boop-rally": ["other"],
 };
