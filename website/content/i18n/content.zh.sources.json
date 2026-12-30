@@ -21341,5 +21341,60 @@
     "description": "dbd1dd7587def9ac4fcf8372af85c4df2d0a2dae9c8c836090b16502c3d84e38",
     "aiUse": "76e3d6c400535c8c571565d98dbb9a6671b87710f585bc7c2c4adbc35ccfe2a3",
     "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:ironspin": {
+    "description": "0c1d417c287cc71cda03a96a46802cba0ffb92063f6a6d06b6dd8d8e873a6d53",
+    "aiUse": "cd1bfac7fe842610f3ffb6d5ca0ed59d733264eb5cb5f5a3c2b296cfac1e66cc",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:after-the-wind": {
+    "description": "eb6286e9cf39d76ce25222d05e92ba1b9987a42d5704aa56b3487f91c583a172",
+    "aiUse": "cb4908af0d5cf295cd318852d4457a3ff59625f5f75e70ffe47a65977c69bef0",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:steal-the-colors": {
+    "description": "58c7b6da117660be3fd98cff5d55106dccc54354edf2f0c47d84a03ecb501c5c",
+    "aiUse": "ebdbb7b9ee6dc1c8a02e87ffec8adfd18f09c4ab4b585f4947e9c1eb4a42ce6b",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:morph-rush": {
+    "description": "7bfae8b04c18217f352b7840b0f3e81f99ef6abcef77fe1d06ae097e0338a2cc",
+    "aiUse": "282891b7fffad8e20ddfa39ce479ac01efc06be6c64ab4eaee1844791f74a6c5",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:metro-district": {
+    "description": "b51e0ca8ed1718945fc6bdcddfc19787edea0edd5f4f64a8894e95b86ca5b4de",
+    "aiUse": "5e3b9f5e559919097fe134daecc5cae5c4c826bf43bb324a208271c10a3b5b5c",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:ghost-shift": {
+    "description": "e0b2a893ed827d5ca7c75c38397dbf9fe996dc85a6c8614f5d5f68496dccb829",
+    "aiUse": "4f718875a5e890f131bb6ed52a4b7e0228e5517cfd1c809a8115bbb807e722af",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:cube-snap": {
+    "description": "7db0e6aee73cdda61a088d488ffb512073f3a6c73095a04ced4bcd1b65811650",
+    "aiUse": "a73167d16273dee15e9eb56f78f28364e9075f0e33ea8fc6c1f63142785c20c3",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:bonsai-studio": {
+    "description": "8771a0a62fc0a7999d70d840a30e37348f2365c4a9e6a0461f87621c9daa7888",
+    "aiUse": "b4fa5659bfc0fdf79aef4e478fa0f69dc141036455270c333cbe605f90ea1efd",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:portico": {
+    "description": "5c2d7807f3deb959236f84e0251ca1b483b8dd2117905bf2993c8fecd6daddee",
+    "aiUse": "501d05742db74a82a366894078701c36e34b525d5ec96c2cb780b441f50fff6c",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:magnet-builder": {
+    "description": "cfb376e8b7d40199976623214302337e0ea5e02e47e2c5931875f5a4bff86ebf",
+    "aiUse": "6b6c82866064e6de486bb46eb8733e085fc1dbbeca3aafcde5ff5b854c4017a3",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:prism-rails": {
+    "description": "b45be53aac32df4b373b4f416f4d7703ca9908e3f5d0099d458a30e6bb56a9a5",
+    "aiUse": "df9ce078c2a429a3f6ffa944316d8ba64152ddcc57007581a542fc302081b704",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
   }
 }

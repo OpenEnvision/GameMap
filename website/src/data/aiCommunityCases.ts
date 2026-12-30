@@ -50750,4 +50750,503 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "ironspin",
+    "title": "IRONSPIN",
+    "description": "A stylized 3D virtual spinning-top arcade game with a fantasy arena and game-specific progression.",
+    "engine": "Three.js / Rapier / HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author tazarosu declares Claude Code and Claude apps produced nearly all game code, including Three.js rendering and Rapier physics, with human design direction and playtesting. Author jam disclosure identifies procedural visuals and actual game screenshots.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://itch.io/jam/ai-jam-6/rate/5670379",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: IRONSPIN",
+      "url": "https://tazarosu.itch.io/shape-up-koma",
+      "kind": "source",
+      "note": "Author HTML5 game page source-only; not independently loaded. Author actual 3D fantasy toy-top arena aiming stage with drop UI. Specific match mode, input, build and relationship to author automated tests/simulated matches unknown. No independently verified CPU/local mode, multiplayer, completion, audio or real physical mechanism advice."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://tazarosu.itch.io/shape-up-koma",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse rights unknown; author attribution only. First-party jam disclosure https://itch.io/jam/ai-jam-6/rate/5670379 supports AI and gameplay provenance; no broader asset license inferred, audio not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://itch.io/jam/ai-jam-6/rate/5670379",
+      "note": "Author tazarosu declares Claude Code and Claude apps produced nearly all game code, including Three.js rendering and Rapier physics, with human design direction and playtesting. Author jam disclosure identifies procedural visuals and actual game screenshots."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "ironspin",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "0abe3efddf44c1bdf6c9ac4d98637036d83af529f6be17f19b8f11d141048326",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "after-the-wind",
+    "title": "After the Wind",
+    "description": "A cozy 3D first-person exploration and garden-restoration game, with fictional objectives and progress tracking.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author Onium declares AI-assisted development including code and four fictional keepsake illustrations, and identifies screenshots as actual gameplay.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://onium.itch.io/after-the-wind",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download After the Wind",
+      "url": "https://onium.itch.io/after-the-wind",
+      "kind": "download",
+      "note": "Author lists Windows After-the-Wind v0.1.0 ZIP, 244 MB, metadata only. Actual Rock Garden initial task checklist 0/5, virtual rake, bag 0/140 and mini-map. Exact build, input and state unknown. No gameplay execution, installation, audio, task completion or real gardening/financial advice."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://onium.itch.io/after-the-wind",
+      "scope": "unverified-project",
+      "note": "Author states MIT for game code and original contributions; bundled third-party assets separately licensed, notices not accessed. Screenshot reuse not independently confirmed. Creator attribution retained, audio not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://onium.itch.io/after-the-wind",
+      "note": "Author Onium declares AI-assisted development including code and four fictional keepsake illustrations, and identifies screenshots as actual gameplay."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "after-the-wind",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "0abe3efddf44c1bdf6c9ac4d98637036d83af529f6be17f19b8f11d141048326",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "steal-the-colors",
+    "title": "Steal the Colors",
+    "description": "A stylized 3D first-person color-collecting garden game with virtual tools, a finite environment and progress meters.",
+    "engine": "Godot / GDScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author ColdFox10 explicitly declares AI-assisted GDScript, procedural 3D modeling and writing; screenshots captured in Godot.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://coldfox10.itch.io/steal-the-colors",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Steal the Colors",
+      "url": "https://coldfox10.itch.io/steal-the-colors",
+      "kind": "download",
+      "note": "Author lists free Windows 64-bit release 66 MB metadata only; Linux package/trailer not accessed. Actual garden proximity prompt, virtual brush, Garden 0.02% HUD and inventory. Exact build, inputs and state unknown; no independent completion/run or audio. No real tools or theft instruction."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://coldfox10.itch.io/steal-the-colors",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown. Original author attribution and scoped author-reported CC0 sound effects separately; no audio accessed or broader reuse inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://coldfox10.itch.io/steal-the-colors",
+      "note": "Author ColdFox10 explicitly declares AI-assisted GDScript, procedural 3D modeling and writing; screenshots captured in Godot."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "steal-the-colors",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "0abe3efddf44c1bdf6c9ac4d98637036d83af529f6be17f19b8f11d141048326",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "morph-rush",
+    "title": "Morph Rush",
+    "description": "A 3D stylized arcade race with fictional vehicle transformations across virtual landscapes.",
+    "engine": "HTML5 / 3D renderer not disclosed",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author PanOmni states AI tools assisted 3D vehicle models and game code, followed by human design/testing/tuning; exact model and scope unspecified.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://panomni.itch.io/morph-rush",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Morph Rush",
+      "url": "https://panomni.itch.io/morph-rush",
+      "kind": "source",
+      "note": "Author HTML5 release not independently loaded, source-only. Actual portrait 3D fictional race with three vehicle models, LV6/3 of 4 race status and transformation interface. Exact build, input and state unknown; no independent run, completion, audio or real-world driving/flight guidance."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://panomni.itch.io/morph-rush",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; original author attribution retained, no broader reuse inferred, no audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://panomni.itch.io/morph-rush",
+      "note": "Author PanOmni states AI tools assisted 3D vehicle models and game code, followed by human design/testing/tuning; exact model and scope unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "morph-rush",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "0abe3efddf44c1bdf6c9ac4d98637036d83af529f6be17f19b8f11d141048326",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "metro-district",
+    "title": "Metro District: The Living City",
+    "description": "A fictional 3D city-building game with a fourteen-day scenario and freeplay mode.",
+    "engine": "HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly reports AI-assisted game code and identifies screenshots as real gameplay, distinct from AI-generated cover art. Exact model and contribution extent unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://html7500.itch.io/metro-district",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Metro District: The Living City",
+      "url": "https://html7500.itch.io/metro-district",
+      "kind": "source",
+      "note": "Actual stylized isometric 3D fictional city-building scene, colored zoning grid, buildings and roads, active game status bar and building toolbar. No real infrastructure, finance advice or gameplay input/build independently verified. Author offers an HTML5 release; game was not independently loaded or executed. Retain source-only author page."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://html7500.itch.io/metro-district",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse rights unknown. Author credits Kenney CC0 models/effects separately; licensed game music is not redistributable outside the game and was not accessed. No wider reuse rights inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://html7500.itch.io/metro-district",
+      "note": "Author explicitly reports AI-assisted game code and identifies screenshots as real gameplay, distinct from AI-generated cover art. Exact model and contribution extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "metro-district",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "0abe3efddf44c1bdf6c9ac4d98637036d83af529f6be17f19b8f11d141048326",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "ghost-shift",
+    "title": "Ghost Shift",
+    "description": "A turn-based planar grid puzzle with stylized 3D rendering and a fictional ghost navigating a moonlit room.",
+    "engine": "Three.js / HTML5",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author funkyApe states the code and text were written with Claude and models are generated in Three.js code. Author reports solver-checked levels; no independent solver verification.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://funkyape.itch.io/ghost-shift",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Ghost Shift",
+      "url": "https://funkyape.itch.io/ghost-shift",
+      "kind": "source",
+      "note": "Author HTML5 browser game not independently loaded, source-only. Actual portrait planar board, 01:15 turn clock, 100% uptime and 3 to clear feedback. Visually 3D but planar core mechanics; not strict full 3D gameplay. Capture inputs, build and any solver linkage unknown, no independent run or audio, no actual device operation advice."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://funkyape.itch.io/ghost-shift",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; retain creator attribution and original portrait aspect without cropping; no audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://funkyape.itch.io/ghost-shift",
+      "note": "Author funkyApe states the code and text were written with Claude and models are generated in Three.js code. Author reports solver-checked levels; no independent solver verification."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "ghost-shift",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "5efcd8309478e54e39d5002417e20025a7f63ee2116afd9fde194cc576eb5a8f",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "cube-snap",
+    "title": "Cube Snap",
+    "description": "A spatial 3D packing puzzle with colorful block pieces and a translucent target volume.",
+    "engine": "HTML5 / 3D renderer not disclosed",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author Xaplore declares AI Assisted Code, Graphics, Sounds and Text; exact model and extent unspecified. Author reports 60 puzzles verified by a solver.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://xaplore.itch.io/cube-snap",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Cube Snap",
+      "url": "https://xaplore.itch.io/cube-snap",
+      "kind": "source",
+      "note": "Author HTML5 browser game not independently loaded, source-only. Actual Level 11 partly assembled numbered blocks, 0:06 and interactive piece tray/layer slider. Input, build, state and solver linkage unknown; no solution or independent completion/run/audio asserted."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://xaplore.itch.io/cube-snap",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; creator attribution and source only, no audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://xaplore.itch.io/cube-snap",
+      "note": "Author Xaplore declares AI Assisted Code, Graphics, Sounds and Text; exact model and extent unspecified. Author reports 60 puzzles verified by a solver."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "cube-snap",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "5efcd8309478e54e39d5002417e20025a7f63ee2116afd9fde194cc576eb5a8f",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "bonsai-studio",
+    "title": "Bonsai Studio",
+    "description": "A 3D creative virtual-tree sandbox with interactive bonsai shaping and simulated growth preview.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author Ynotved declares AI Assisted Code, Graphics, Sounds and Text, model and extent unspecified; actual development screenshots are distinct from concept art.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://ynotved.itch.io/bonsai-studio",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Bonsai Studio",
+      "url": "https://ynotved.itch.io/bonsai-studio",
+      "kind": "download",
+      "note": "Author lists Bonsai Studio v0.11.2 Windows 36 MB ZIP, name-your-own-price metadata only. Actual creative sandbox Early Spring Year 1 with virtual tree, branch inspection, toolbar and growth preview. Exact capture build/input/state unknown. No independent runtime, payment, installation, desktop companion or audio; no real horticulture advice."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://ynotved.itch.io/bonsai-studio",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; creator attribution retained, concept artwork excluded, no audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://ynotved.itch.io/bonsai-studio",
+      "note": "Author Ynotved declares AI Assisted Code, Graphics, Sounds and Text, model and extent unspecified; actual development screenshots are distinct from concept art."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "bonsai-studio",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "5efcd8309478e54e39d5002417e20025a7f63ee2116afd9fde194cc576eb5a8f",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "portico",
+    "title": "Portico",
+    "description": "A first-person 3D fictional doorway puzzle game with collectible objectives and timing feedback.",
+    "engine": "HTML5 / 3D renderer not disclosed",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author nateaune explicitly states an AI coding agent wrote code under human direction, and AI-assisted text and graphics were used; code agent model unspecified.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://nateaune.itch.io/portico",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Portico",
+      "url": "https://nateaune.itch.io/portico",
+      "kind": "source",
+      "note": "Author HTML5 browser page, not independently loaded, source-only. Actual fictional room, Power cells 2/3 and 1:00.3 timer, virtual doorway and nonviolent interface. Capture inputs/build/state unknown, no independent run, solution, audio or real physical operation instruction."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://nateaune.itch.io/portico",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; creator attribution only, no third-party brand/asset rights inferred, no audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://nateaune.itch.io/portico",
+      "note": "Author nateaune explicitly states an AI coding agent wrote code under human direction, and AI-assisted text and graphics were used; code agent model unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "portico",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "5efcd8309478e54e39d5002417e20025a7f63ee2116afd9fde194cc576eb5a8f",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "magnet-builder",
+    "title": "Magnet Builder",
+    "description": "A 3D virtual voxel construction puzzle with miniature island levels, target previews and block placement controls.",
+    "engine": "HTML5 / 3D renderer not disclosed",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author NewKrok declares AI Assisted Code, Graphics, Sounds and Text, exact model and contribution extent unspecified.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://newkrok.itch.io/magnet-builder",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Magnet Builder",
+      "url": "https://newkrok.itch.io/magnet-builder",
+      "kind": "source",
+      "note": "Author HTML5 browser release not independently loaded, source-only. Actual Puppy 14/19, 0:08 timer and partially assembled voxel figure with target and placement controls. Exact capture inputs, build and progress state unknown; no independent run, user account, online activity, audio or real structure guidance."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://newkrok.itch.io/magnet-builder",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; creator attribution only. No audio or online/user gallery accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://newkrok.itch.io/magnet-builder",
+      "note": "Author NewKrok declares AI Assisted Code, Graphics, Sounds and Text, exact model and contribution extent unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "magnet-builder",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "5efcd8309478e54e39d5002417e20025a7f63ee2116afd9fde194cc576eb5a8f",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "prism-rails",
+    "title": "Prism Rails",
+    "description": "A fictional 3D voxel colored-cart puzzle game with fifteen author-described puzzles and sandbox mode.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly reports AI assistance with code and English page text; author states screenshots and cover were rendered from the game. Exact model and contribution extent unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://blockforgegames.itch.io/prism-rails",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Prism Rails",
+      "url": "https://blockforgegames.itch.io/prism-rails",
+      "kind": "source",
+      "note": "Actual stylized 3D fictional colored-cart track sandbox, voxel landscape, in-game track toolbar, sandbox 35 tracks, track budget 48 pts and active STOP state. Exact build, input sequence and whether a starter layout or fixture was used remain unknown. No independent run or real rail/coaster/engineering guidance. Author offers an HTML5 release; game was not independently loaded or executed. Retain source-only author page."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://blockforgegames.itch.io/prism-rails",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse rights unknown. Author gallery image preserved as published; no wider reuse rights inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://blockforgegames.itch.io/prism-rails",
+      "note": "Author explicitly reports AI assistance with code and English page text; author states screenshots and cover were rendered from the game. Exact model and contribution extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "prism-rails",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "5efcd8309478e54e39d5002417e20025a7f63ee2116afd9fde194cc576eb5a8f",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

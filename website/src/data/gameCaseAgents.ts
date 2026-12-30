@@ -1784,4 +1784,17 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
 
   "back-in-the-box": ["other"],
   "la-mandarina": ["other"],
+
+  "ironspin": ["claude-code"],
+  "after-the-wind": ["other"],
+  "steal-the-colors": ["other"],
+  "morph-rush": ["other"],
+  "metro-district": ["other"],
+
+  "ghost-shift": ["claude-model"],
+  "cube-snap": ["other"],
+  "bonsai-studio": ["other"],
+  "portico": ["other"],
+  "magnet-builder": ["other"],
+  "prism-rails": ["other"],
 };
