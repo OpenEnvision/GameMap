@@ -21501,5 +21501,55 @@
   "resource:unity-playtest-agent-masontmorris": {
     "summary": "ffac50c8a59752213f76c89e93e8a558e92eeeedc9c691719c88e4f909f2618b",
     "detail": "937779d5e34ab9cf9db00b162db1165b5b406b59dbbf4d7aff75471e35c697e4"
+  },
+  "example:tomorrows-yesterday": {
+    "description": "68d8dd1ec4f255670e9c363302fdd7fa3ee649d3a171e7b6d7c4dd5921fb1a31",
+    "aiUse": "aa4b26bdfa7d43ec02a1723ada818f849952e7a2d6688954a17d5242413862af",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:sky-roll": {
+    "description": "7a82dac3c60448ab12dbab0130988d3fe7001e75273758e0bd94cf5a691d7731",
+    "aiUse": "f34b821b1d37389582992ef07afeb30ea1009b1db7b7d234996e24e0004dff40",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:not-a-single-speck": {
+    "description": "ef962a328a76c81340556b78afc997b31032dbdf27b8a2848d2fd371af6f99df",
+    "aiUse": "787c183a300275125c613e5c38aaed263bcb24f7163a06f19fd5ecc0dcdd3cce",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:tidelight-quiet-current": {
+    "description": "197bd20cf4f522555855a411a31a11aeab2ef577870c9640089bd501e6f23d28",
+    "aiUse": "c664e212efd6e786a4c1dfa0a4bb865f8053b0057f9975a0bc060c782f74c4f6",
+    "steps": "ab612b2fdad05dde301eb6c343d8be0f922582b006aaeed34269c2c9a602a128"
+  },
+  "example:swirl-studio": {
+    "description": "8a2af98eb03621c9732b3746f5d99255bb8f58b36cf662caba9f5161b5666be7",
+    "aiUse": "c1fa05c7a419a0a01a08aeeb680c1f58d380b0c8cc00d14b0311e574164b35e2",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:dodgeball-rivals": {
+    "description": "f60705265b435c1745a7b3e97e1ad27e7f3dc4180916e42b8b9a8e3d834c896d",
+    "aiUse": "0601aa859e3e2eebd826436f8a1de8237da57e7f7fc8d27e79cca47f91e64d74",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:colorshift-demo": {
+    "description": "756f6d29818fb93bfa5868983f3a46a7100e4c1795d0f074fe29ed8ff473909c",
+    "aiUse": "f1fcae6dfe6c20294e19ef4e18a3ca8478fb04eac83a415341e5f30419147058",
+    "steps": "31cfbefe65c75e5323492452b9265f663148066462abf986a84eaac06e5e7372"
+  },
+  "example:celsius-relinscar": {
+    "description": "2231d14c304fc8874d6fd0b6abe4a19c178cfec0254888ffb01b2ac7ae1a2c1e",
+    "aiUse": "0c7b3114fff73d3af0f17f95fac59c7a157dcea077b738212c74ceaa3d1db010",
+    "steps": "ad6ce8cae47f0ad8b6a339871b3b332d52f4279ff029ad473e69920300a96f29"
+  },
+  "example:gravity-workshop": {
+    "description": "a298f981eed65903b9a3017602889495a016fee90e65b298d3b8dd910b956735",
+    "aiUse": "a8877fa10c8a0f03433daedbe515545331f406b79088b82ee78ef2c28c2d9b2d",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:ascension-joenasr": {
+    "description": "5eae2c55f75b625b68ca8daf36b9c32d12d0e07f7c25de852b831c629e3c85b9",
+    "aiUse": "fab926be0f0a38a1fe6a9d31803184c444732600112af39140aa6711b6e67f21",
+    "steps": "c7f9a63660b92fc64b0d0c081c703190c791563bd26b86f6652ef713900a3421"
   }
 }

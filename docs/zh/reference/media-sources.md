@@ -4,6 +4,31 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：12 月 30 日审阅的两款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Gravity Workshop：[来源](https://shaboosh.itch.io/gravity-workshop)，[原图](https://img.itch.zone/aW1hZ2UvNTY0MjkyNC8zNDA5NDUwOC5wbmc=/original/ETOvFA.png), 审阅日期 2026-12-30。作者要求分享官方itch.io页面，而非转载游戏文件；第三方许可仍各自适用。项目及截图复用权未知，仅原作者署名；未转载游戏包、访问付费内容或音频。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/gravity-workshop.webp)。原图 SHA-256 `2c5de50ca8247598f0bf3b7c904c5e5455a00bee2fafee9eb1dd550e5cc59165`；审核帧 SHA-256 `02dd2dbaaff58daca5da80233010a41af0eb64d7d3d1c0195325d7e9fab26d40`。
+- Ascension：[来源](https://joenasr.itch.io/ascension)，[原图](https://img.itch.zone/aW1hZ2UvNDA4OTY2MS8yNDM3NzY4My5wbmc=/original/Q0cJJJ.png), 审阅日期 2026-12-30。项目及截图复用权未知；作者HTML5页面未独立运行，具体截图输入、版本及完成情况未知，不给解法或现实建筑指导。作者竖屏原图完整等比归一至1280×720，不额外裁切。[WebP 预览](../../../website/public/media/learning/ascension-joenasr.webp)。原图 SHA-256 `1fc7f26b184b04df7f466cbd25ac86961bd585deeda036f30ecce94f935cf48d`；审核帧 SHA-256 `9e04d56e44e34a987bfc959afe3fc6f26d0a5f542b5a9475ad67ded38802d49c`。
+
+## 游戏截图：12 月 30 日审阅的两款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- ColorShift Demo：[来源](https://bootesdreams.itch.io/colorshift)，[原图](https://img.itch.zone/aW1hZ2UvNDM5NjYxMC8yNzc2NTIzMS5wbmc=/original/lzZdX3.png), 审阅日期 2026-12-30。项目及截图复用权未知；Windows免费demo277MB仅包元数据，截图具体版本未知，不提供谜题解法。作者原图完整等比归一至1280×720，不额外裁切。[WebP 预览](../../../website/public/media/learning/colorshift-demo.webp)。原图 SHA-256 `02a5c3cd7e3d77e584afb2f2a7f9fee148e2720f8dcc101d727d75e53bff1b94`；审核帧 SHA-256 `9af726545eefccfb586d6c95649068dca51ee778306115bf2148ff9b4039fb5b`。
+- Celsius：[来源](https://relinscar.itch.io/celsius)，[原图](https://img.itch.zone/aW1hZ2UvNDgyMDkyNi8yODc4NTUwMi5wbmc=/original/hora%2B9.png), 审阅日期 2026-12-30。作者页面声明MIT代码及CC BY4.0素材范围；Kenney、Noto Emoji、Tallbeard Studios第三方署名独立，不推断截图或整体复用权。音频未获取；不提供现实热浪、设施、人口或财务建议。作者原图完整等比归一至1280×720，不额外裁切。[WebP 预览](../../../website/public/media/learning/celsius-relinscar.webp)。原图 SHA-256 `d20d4873e0542a8224cd33d3d7d6ceb91c27a61c6aae6a94912a28173e357aad`；审核帧 SHA-256 `fef7b9d2a240539fd2e8f79cc823bb6e08cac605ceedca5cbc8b4bd2545ea4b1`。
+
+## 游戏截图：12 月 30 日审阅的六款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Tomorrow’s Yesterday：[来源](https://project-n2.itch.io/tomorrows-yesterday)，[原图](https://img.itch.zone/aW1hZ2UvNTM0NzQ5Ni8zMjM1MzQ2OS5wbmc=/original/ly8uQV.png), 审阅日期 2026-12-30。项目及截图复用权未知，仅保留原作者署名。作者说明素材署名在游戏内，未访问游戏及音频，不推断更广许可。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/tomorrows-yesterday.webp)。原图 SHA-256 `d5d7616a35850866f0d52bba5eda80d8fe91100eb6175e2981aad332c38172d0`；审核帧 SHA-256 `f49cd3927fd5228702fbcb7fcf002006384d7c9dc3f45ce0f1409e4d8ec09772`。
+- Sky Roll：[来源](https://amadeus989.itch.io/sky-roll)，[原图](https://img.itch.zone/aW1hZ2UvNTU4NTU4Ny8zMzcyOTMwNy5wbmc=/original/%2B8HV0w.png), 审阅日期 2026-12-30。项目及截图复用权未知，保留原作者截图署名，未访问付费版本或音频，不推断其他许可。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/sky-roll.webp)。原图 SHA-256 `fc0489a514abf7418126b516b65975344422938886ffab2eb2aa11a830f26fc4`；审核帧 SHA-256 `70c506d70ec29f0ff2046a6b0affeab896dd964d95646a0aafeb1c6fc3cfba4a`。
+- Not a Single Speck：[来源](https://puschel-games.itch.io/not-a-single-speck)，[原图](https://img.itch.zone/aW1hZ2UvNTYyNzIwNi8zMzk5NzQxMS5wbmc=/original/Z4Racd.png), 审阅日期 2026-12-30。项目及截图复用权未知，仅保留作者截图署名。未获取音频，不推断更广许可。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/not-a-single-speck.webp)。原图 SHA-256 `0aa5a594d5ca5ef14c966ac332dc6666963e7245670e72f88f4cbc38e995cf64`；审核帧 SHA-256 `c458da5d7b2228d4685c124bd6d714dcd45b3a676d8c638dd9dba62727b7c2f5`。
+- TIDELIGHT: Quiet Current：[来源](https://zeldious-studio.itch.io/tidelight-quiet-current)，[原图](https://img.itch.zone/aW1hZ2UvNTA0NTczNC8zMDIxMDgyMC5wbmc=/original/75Qs6Z.png), 审阅日期 2026-12-30。项目及截图复用权未知；Windows免费demo69MB仅包元数据，付费完整包未访问，截图具体版本未知，不提供解法或现实设施建议。作者原图完整等比归一至1280×720，不额外裁切。[WebP 预览](../../../website/public/media/learning/tidelight-quiet-current.webp)。原图 SHA-256 `a8ff3bba638463400a21e9d9a47db5c95e431139c636b176d94ac98bdf4a3dd1`；审核帧 SHA-256 `eea598f3db095456db058cc0e71504ee8737e84bef0f45f3923cc95fcc671021`。
+- Swirl Studio：[来源](https://arach-dev-jp.itch.io/swirl-studio)，[原图](https://img.itch.zone/aW1hZ2UvNTYzMDg4MS8zNDAxODIzMS5wbmc=/original/E5fzmv.png), 审阅日期 2026-12-30。项目及截图复用权未知；Three.js MIT仅限该组件署名，保留原作者署名，未获取音频，不推断其他许可。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/swirl-studio.webp)。原图 SHA-256 `75d548bce84198b72aaa7ee91c0387786c2b62920538f0a46b8e75afd52a78ff`；审核帧 SHA-256 `3d6295dc025b51a0f469edead5d79242c87d3164a16430e969c853da9a7add02`。
+- Dodgeball Rivals：[来源](https://danaferguson.itch.io/dodgeball-rivals)，[原图](https://img.itch.zone/aW1hZ2UvNTY3NjMyNS8zNDMwNTg0Ny5wbmc=/original/uHFxeI.png), 审阅日期 2026-12-30。项目及截图复用权未知，仅保留原作者实际游戏截图署名；不收封面或加载插画，未获取音频，不推断其他许可。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/dodgeball-rivals.webp)。原图 SHA-256 `2e4040109db31daa2f1694683a975d460f61847788b534cb29097ca51c900f4f`；审核帧 SHA-256 `d9345397b148c67c262dc7d46ddc6d0e38bcf75ac0ec5fc38faa8b074a127529`。
+
 ## 游戏截图：12 月 30 日审阅的四款游戏作者截图
 
 作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
