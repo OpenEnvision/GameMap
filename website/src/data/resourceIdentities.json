@@ -9030,5 +9030,131 @@
     "logoSourceUrl": null,
     "notes": "Maintainer named in pinned Blender extension manifest. Root GPL software license and source animation/rig rights separate; no real identity inferred.",
     "sha256": null
+  },
+  "mirage-engine-paraldameta": {
+    "organization": "Racso and Mirage contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/paraldaMeta/mirage-engine/blob/51b00c3f99caff54e292244912238d10c441adfa/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "The pinned engine MIT license names Racso with a Chinese-script handle; the complete original identifier is preserved in the Chinese attribution ledger. Separate BSL asset rights and third-party terms. No logo or assets adopted.",
+    "sha256": null
+  },
+  "threedog-js": {
+    "organization": "penstic",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/penstic123-code/Threedog.js-Game-Engine/blob/18c3776e28732efc0c2fc87ecd855daec9b342f0/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact copyright identifier from pinned original MIT software license; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "forgeagent": {
+    "organization": "Daniel Rodriguez Aires",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/dannroda/forge-agent/blob/82cddbf3c960a6aa6aa988e0efa4009b492e34e2/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact copyright identifier from pinned original MIT software license; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "funplay-workbench": {
+    "organization": "Funplay contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/FunplayAI/Funplay/blob/ff3e9811ec8459ea66d0990906748196840ee979/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact copyright identifier from pinned original MIT software license; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "verteron-engine": {
+    "organization": "bbalazs2002",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/bbalazs2002/Verteron-Engine/blob/06b789fba87dcefac053b44c603e251af5a45252/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact copyright identifier from pinned original MIT software license; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "geode-asset-pipeline": {
+    "organization": "Sean Beck",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/spcbeck/geode/blob/d42ddb8e874616c285a88452ec8fc912e2927459/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact copyright identifier from pinned original MIT software license; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "godot-replay-kirillito": {
+    "organization": "Kirill Bredikhin",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/kirillito/godot-replay/blob/e96c4519ea9cd5899b2b582f33fff75ee012e29a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact copyright identifier in pinned original MIT license; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "godot-asset-witness": {
+    "organization": "Amazon-Dev12345",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Amazon-Dev12345/godot-asset-witness/blob/ebf3cae425d08946e56d4ea0977f995e067a58fa/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact copyright identifier in pinned original MIT license; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "gltf-gamedev-kit": {
+    "organization": "Pierre Jochem",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/pierrejochem/gltf-gamedev-kit/blob/8479fd4f0b1336ab99bda6ce70f6c9d85c6e8d03/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact copyright identifier in pinned original MIT license; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "keyframe-it-studio": {
+    "organization": "Keyframe.it",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact copyright identifier in pinned original MIT license; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "buildalon-unity-test-summary": {
+    "organization": "Virtual Maker Corporation",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/buildalon/unity-test-summary/blob/f257346f1589a629f8606749b15077884ce54c4b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact copyright identifier in pinned original MIT license; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "playtest-lab-miandbits": {
+    "organization": "mhwangbo and playtest-lab contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/miandbits/playtest-lab/blob/748837bde3ee62e9135390a1bf3e811de49f9b16/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact copyright identifier in pinned original MIT license; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "godot-agent-testing-marv": {
+    "organization": "flologix inc",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Marv-Agent/godot-agent-testing/blob/3fc13ff00b5865a1d884f6f86f52a926047d61eb/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact copyright identifier in pinned original MIT license; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "pliant-softbody": {
+    "organization": "The Pliant contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/CommonCapital/Pliant/blob/e147b04b3a3d5163bdcbbcc9295b4778fe3e554a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact copyright identifier in pinned original MIT license; no logo or asset adopted.",
+    "sha256": null
   }
 }

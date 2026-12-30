@@ -35,6 +35,10 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "sedulous-engine",
           "nightengine-nightconcept",
           "aether-game-engine-jobendik",
+          "mirage-engine-paraldameta",
+          "threedog-js",
+          "verteron-engine",
+          "pliant-softbody",
         ],
       },
       {
@@ -346,6 +350,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "animstudio-sheggyb",
           "reverse-animate-anything",
           "toyxyz-blender-retargeter",
+          "keyframe-it-studio",
         ],
         check:
           "Retarget a walk and a turn. Compare foot contact, root motion and joint limits on the target skeleton.",
@@ -406,6 +411,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "godot-blender-asset-pipeline",
           "omni-mesh-danazanza",
           "blenderbridge-ue5",
+          "geode-asset-pipeline",
         ],
         check:
           "Reimport the exported file in a clean project. Check units, textures, animation names and playback speed.",
@@ -487,6 +493,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "phaser-card-memory",
           "gamemaker-towers-vs-monsters",
           "monkeymode",
+          "forgeagent",
+          "funplay-workbench",
         ],
       },
       {

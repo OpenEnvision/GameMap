@@ -298,5 +298,109 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "gltf-gamedev-kit",
+    "name": "glTF Game Dev Kit",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "A structured 3D game-development skill pack with reference code, asset checks and validation scripts.",
+    "detail": "Author README identifies plugin 1.14.0 with 23 skills and 20 specialist agents. Exact validate CI 52583860375 completed kit validator, Godot 4.8 GDScript tests and Blender test character/texture generation; separate release and website workflows report success. These are author reference/fixture checks, not ordinary games, all agent workflows or actual engine integration independently verified. MIT original pack; referenced specifications and tools plus viewer sample assets have separate CC0/CC BY 4.0 or other terms. No skill installed, game, Blender, asset, model, network or media acquired/executed.",
+    "url": "https://github.com/pierrejochem/gltf-gamedev-kit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/pierrejochem/gltf-gamedev-kit/tree/8479fd4f0b1336ab99bda6ce70f6c9d85c6e8d03"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/pierrejochem/gltf-gamedev-kit/blob/8479fd4f0b1336ab99bda6ce70f6c9d85c6e8d03/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/pierrejochem/gltf-gamedev-kit/blob/8479fd4f0b1336ab99bda6ce70f6c9d85c6e8d03/README.md"
+      },
+      {
+        "label": "Pinned tools/validate_kit.py",
+        "url": "https://github.com/pierrejochem/gltf-gamedev-kit/blob/8479fd4f0b1336ab99bda6ce70f6c9d85c6e8d03/tools/validate_kit.py"
+      },
+      {
+        "label": "Exact author validate workflow",
+        "url": "https://github.com/pierrejochem/gltf-gamedev-kit/actions/runs/52583860375"
+      },
+      {
+        "label": "Exact author release workflow",
+        "url": "https://github.com/pierrejochem/gltf-gamedev-kit/actions/runs/52583860261"
+      },
+      {
+        "label": "Exact author site workflow",
+        "url": "https://github.com/pierrejochem/gltf-gamedev-kit/actions/runs/52583571123"
+      }
+    ],
+    "tags": [
+      "Game development skills",
+      "glTF",
+      "Godot",
+      "Asset checks"
+    ],
+    "stages": [
+      "plan",
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-agent-testing-marv",
+    "name": "godot-agent-testing",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "A Godot agent-testing skill with load checks, feature-test reporting and resource-concurrency safeguards.",
+    "detail": "Pinned skill and actual wrapper script are author documentation/source for headless-first testing and bounded concurrent engine processes in parallel-agent workflows. Exact push CI lookup returned zero runs; no independent check that resource locking, crash recovery or test reporting works universally on target machines. Original MIT. Any shell wrapper, environment change, native engine, game, project, screenshots or logs remain separate permission and safety decisions. No installation, shell wrapper, engine, user device, files, media or game executed/acquired.",
+    "url": "https://github.com/Marv-Agent/godot-agent-testing",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Marv-Agent/godot-agent-testing/tree/3fc13ff00b5865a1d884f6f86f52a926047d61eb"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/Marv-Agent/godot-agent-testing/blob/3fc13ff00b5865a1d884f6f86f52a926047d61eb/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Marv-Agent/godot-agent-testing/blob/3fc13ff00b5865a1d884f6f86f52a926047d61eb/README.md"
+      },
+      {
+        "label": "Pinned skills/godot-agent-testing/SKILL.md",
+        "url": "https://github.com/Marv-Agent/godot-agent-testing/blob/3fc13ff00b5865a1d884f6f86f52a926047d61eb/skills/godot-agent-testing/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/godot-agent-testing/scripts/godot-wrapper.sh",
+        "url": "https://github.com/Marv-Agent/godot-agent-testing/blob/3fc13ff00b5865a1d884f6f86f52a926047d61eb/skills/godot-agent-testing/scripts/godot-wrapper.sh"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Agent test workflow",
+      "Resource isolation"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]
