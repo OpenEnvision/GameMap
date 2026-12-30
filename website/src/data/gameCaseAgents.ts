@@ -1954,4 +1954,7 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "miaumar-voltberrygames": ["other"],
   "mochi-meow-arach-dev-jp": ["other"],
   "lotus-word-search-lotuslampgames": ["other"],
+
+  "pocket-gravity-pixelrespawn": ["other"],
+  "the-folded-way-southdream": ["other"],
 };

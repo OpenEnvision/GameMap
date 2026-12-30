@@ -19502,6 +19502,34 @@
       "sha256": "54150df127e0f879bb4fb811e9a1a57ce987286f9ecaa5d73dbe08fc9e47026f"
     },
     {
+      "id": "pocket-gravity-pixelrespawn",
+      "src": "media/learning/pocket-gravity-pixelrespawn.webp",
+      "alt": "Minimalist dark planar puzzle board with abstract traveller, moon, fragments and normal Level06 HUD.",
+      "caption": "Creator-published ordinary initial puzzle state with three unfilled fragment indicators; exact inputs and build unknown; no independent play claim.",
+      "sourceUrl": "https://pixelrespawn.itch.io/pocket-gravity",
+      "origin": "creator-screenshot",
+      "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNTY0Njk2MC8zNDExODk1NS5wbmc=/original/ZeN6df.png",
+      "reviewedAt": "2026-12-30",
+      "width": 1280,
+      "height": 720,
+      "bytes": 25056,
+      "sha256": "482118a9edcb144ffbc031f67884b469aff21f46a3bb25d9769202129895bb84"
+    },
+    {
+      "id": "the-folded-way-southdream",
+      "src": "media/learning/the-folded-way-southdream.webp",
+      "alt": "Minimalist 3D floating platform puzzle, Level9 Interwoven Galleries with red geometric character, teal interactive object and layered routes.",
+      "caption": "Creator-published ordinary in-game spatial puzzle state. Exact capture preparation, inputs and build unknown; no independent play or completion claim.",
+      "sourceUrl": "https://southdream.itch.io/the-folded-way",
+      "origin": "creator-screenshot",
+      "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNTMxMDU1MC8zMTg5OTE1OS5wbmc=/original/lsH1UV.png",
+      "reviewedAt": "2026-12-30",
+      "width": 1280,
+      "height": 720,
+      "bytes": 18712,
+      "sha256": "8196b4e80aedb271e4d0146884305bf8fb1960a05a8951ec90d51b2d27bb83a9"
+    },
+    {
       "id": "raccoon-heist-claude",
       "src": "media/learning/raccoon-heist-claude.webp",
       "alt": "Raccoon Heist gameplay with a 3D backyard, the player raccoon, collectible loot, and a countdown HUD.",

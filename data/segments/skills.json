@@ -250,5 +250,53 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-kit-correa",
+    "name": "godot-kit",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "A Godot agent skill with concrete static scene inspection, startup preflight, viewport capture and scene-report tooling.",
+    "detail": "Pinned original MIT Python modules include text scene inspection and game execution/capture orchestration; author README states checks on Godot 4.4 (.NET) with GDScript and C#. Author's operational approach explicitly distinguishes static validation from actual visual inspection. The engine-side capture harness copies files into a target project during operation, then removes them; no such modification or execution authorized as part of this source review. Exact push workflow lookup returned zero runs, and author smoke-project claims are not exact independently verified execution. Requires Python and engine dependencies; C# additionally requires .NET. No game, harness, package, project or media accessed beyond static source documentation.",
+    "url": "https://github.com/someamount2190/godot-kit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/someamount2190/godot-kit/tree/963e7750133c27395c403dbcb456e3279f43258e"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/someamount2190/godot-kit/blob/963e7750133c27395c403dbcb456e3279f43258e/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/someamount2190/godot-kit/blob/963e7750133c27395c403dbcb456e3279f43258e/README.md"
+      },
+      {
+        "label": "Pinned scripts/godotkit/inspect_core.py",
+        "url": "https://github.com/someamount2190/godot-kit/blob/963e7750133c27395c403dbcb456e3279f43258e/scripts/godotkit/inspect_core.py"
+      },
+      {
+        "label": "Pinned scripts/godotkit/run.py",
+        "url": "https://github.com/someamount2190/godot-kit/blob/963e7750133c27395c403dbcb456e3279f43258e/scripts/godotkit/run.py"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Agent skill",
+      "Scene inspection",
+      "Capture preflight"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

@@ -4,6 +4,13 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：12 月 30 日审阅的2款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Pocket Gravity：[来源](https://pixelrespawn.itch.io/pocket-gravity)，[原图](https://img.itch.zone/aW1hZ2UvNTY0Njk2MC8zNDExODk1NS5wbmc=/original/ZeN6df.png), 审阅日期 2026-12-30。作者公开的真实游戏截图；项目和截图复用权利未知，不扩大许可。原比例置入1280×720 WebP，不裁切。未运行游戏或获取音视频。[WebP 预览](../../../website/public/media/learning/pocket-gravity-pixelrespawn.webp)。原图 SHA-256 `f89a85503498965119562bbff4beb8ecc54bd382d4a2712451a806248f8b76e3`；审核帧 SHA-256 `6be3f22073e3b5fae366294b5a31b96210d3020d827f6f60f6a6123f9b5d4b21`。
+- The Folded Way：[来源](https://southdream.itch.io/the-folded-way)，[原图](https://img.itch.zone/aW1hZ2UvNTMxMDU1MC8zMTg5OTE1OS5wbmc=/original/lsH1UV.png), 审阅日期 2026-12-30。作者公开的真实游戏截图；项目和截图复用权利未知，不扩大许可。原比例置入1280×720 WebP，不裁切。未运行游戏或获取音视频。[WebP 预览](../../../website/public/media/learning/the-folded-way-southdream.webp)。原图 SHA-256 `7aaae474b05fb50367359636bfe2d81929131ebd212966b73588778fba70845a`；审核帧 SHA-256 `d7b4ce1c18db401f38650e1946fec433174bc09663446d336f24b056ab7e9dbf`。
+
 ## 游戏截图：12 月 30 日审阅的4款游戏作者截图
 
 作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。

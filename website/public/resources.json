@@ -2588,6 +2588,228 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "tilewright-renderer",
+    "name": "Tilewright Renderer",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A tile-world renderer with software reference comparisons and platform-specific graphics validation.",
+    "detail": "Pinned Rust workspace 0.62.0, toolchain 1.97.1. Author Renderer validation 52435603223 succeeded across native-checks, native-tests, web-and-release and required gate; the dependency scan ran only in the web job and was skipped in two others. Author Semantic Release 52435603324 succeeded separately. Pinned validation describes a software reference corpus, Linux offscreen Vulkan, Windows/D3D12 cross-check and headless browser checks; these do not establish all hardware, full engine correctness or independent GPU performance. MIT software; consumer content, fonts and dependencies have separate rights. No renderer, test, assets or media independently executed or acquired.",
+    "url": "https://github.com/seraphinastudios/tilewright-renderer",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/seraphinastudios/tilewright-renderer/tree/d35d6429124f112548184f097fc3e9e20749a6a2"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/seraphinastudios/tilewright-renderer/blob/d35d6429124f112548184f097fc3e9e20749a6a2/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/seraphinastudios/tilewright-renderer/blob/d35d6429124f112548184f097fc3e9e20749a6a2/README.md"
+      },
+      {
+        "label": "Pinned Cargo.toml",
+        "url": "https://github.com/seraphinastudios/tilewright-renderer/blob/d35d6429124f112548184f097fc3e9e20749a6a2/Cargo.toml"
+      },
+      {
+        "label": "Pinned docs/ARCHITECTURE.md",
+        "url": "https://github.com/seraphinastudios/tilewright-renderer/blob/d35d6429124f112548184f097fc3e9e20749a6a2/docs/ARCHITECTURE.md"
+      },
+      {
+        "label": "Pinned tools/validate.sh",
+        "url": "https://github.com/seraphinastudios/tilewright-renderer/blob/d35d6429124f112548184f097fc3e9e20749a6a2/tools/validate.sh"
+      },
+      {
+        "label": "Exact author Renderer validation workflow",
+        "url": "https://github.com/seraphinastudios/tilewright-renderer/actions/runs/52435603223"
+      },
+      {
+        "label": "Exact author Semantic Release workflow",
+        "url": "https://github.com/seraphinastudios/tilewright-renderer/actions/runs/52435603324"
+      }
+    ],
+    "tags": [
+      "Tile rendering",
+      "Rendering QA",
+      "Software reference",
+      "WebGPU"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "sedulous-engine",
+    "name": "SedulousEngine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A Beef-language game engine workspace with editor, rendering, asset cooking and scene verification components.",
+    "detail": "Pinned BeefSpace workspace identifies substantive engine and test projects; no exact numbered release established. Author reports Linux/Windows development and limited web, Deck and Android export targets; macOS lacks a backend. Exact push workflow lookup returned zero runs. MIT applies to original code; third-party notices and separately reserved project branding/name/logo are distinct, and no logo is adopted. Source review only, not evidence of editor, platform, rendering, packaging or runtime success. No native compilation, project writing, asset acquisition, device, model, audio or media access.",
+    "url": "https://github.com/SedulousWorks/SedulousEngine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/SedulousWorks/SedulousEngine/tree/e095c5f435741d3b2b9e5ff88a598fa551532fb8"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/SedulousWorks/SedulousEngine/blob/e095c5f435741d3b2b9e5ff88a598fa551532fb8/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/SedulousWorks/SedulousEngine/blob/e095c5f435741d3b2b9e5ff88a598fa551532fb8/README.md"
+      },
+      {
+        "label": "Pinned Code/BeefSpace.toml",
+        "url": "https://github.com/SedulousWorks/SedulousEngine/blob/e095c5f435741d3b2b9e5ff88a598fa551532fb8/Code/BeefSpace.toml"
+      },
+      {
+        "label": "Pinned Documentation/BUILDING.md",
+        "url": "https://github.com/SedulousWorks/SedulousEngine/blob/e095c5f435741d3b2b9e5ff88a598fa551532fb8/Documentation/BUILDING.md"
+      },
+      {
+        "label": "Pinned Dependencies/THIRD-PARTY-NOTICES.txt",
+        "url": "https://github.com/SedulousWorks/SedulousEngine/blob/e095c5f435741d3b2b9e5ff88a598fa551532fb8/Dependencies/THIRD-PARTY-NOTICES.txt"
+      }
+    ],
+    "tags": [
+      "Beef",
+      "Game engine",
+      "Scene editor",
+      "Asset cooking",
+      "Shader validation"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "nightengine-nightconcept",
+    "name": "NightEngine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "An engine contract shared across Python/Pyxel, Lua/LÖVE and C#/MonoGame runtimes, with reproducible frame, input, RNG and replay semantics.",
+    "detail": "Author README names engine 0.2.0. Exact author CI 39824131609 succeeded and Mirror 39824131448 succeeded. Pinned CI defines Linux, macOS and Windows checks, separate C# tests, a release parity gate and package checks. The parity table explicitly records gaps: held-input repetition is absent from a fixture; scene stacks, pointer replay and target filtering lack shared fixtures; some effects are not implemented in C#. Thus neither successful CI nor shared contracts imply universal bitwise equivalence across runtimes or actual gameplay. Original MIT, gamepad code retains separate SDL zlib terms; host dependencies and example game rights are independent. No engine, examples, device, audio, package or external mirror executed.",
+    "url": "https://github.com/nightconcept/NightEngine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/nightconcept/NightEngine/tree/6de5d2a256d17eaaafb25f5d8bf50fd37d11e78c"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/nightconcept/NightEngine/blob/6de5d2a256d17eaaafb25f5d8bf50fd37d11e78c/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/nightconcept/NightEngine/blob/6de5d2a256d17eaaafb25f5d8bf50fd37d11e78c/README.md"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/nightconcept/NightEngine/blob/6de5d2a256d17eaaafb25f5d8bf50fd37d11e78c/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Pinned docs/concepts/parity.md",
+        "url": "https://github.com/nightconcept/NightEngine/blob/6de5d2a256d17eaaafb25f5d8bf50fd37d11e78c/docs/concepts/parity.md"
+      },
+      {
+        "label": "Exact author CI workflow summary",
+        "url": "https://github.com/nightconcept/NightEngine/actions/runs/39824131609"
+      },
+      {
+        "label": "Exact author Mirror workflow summary",
+        "url": "https://github.com/nightconcept/NightEngine/actions/runs/39824131448"
+      }
+    ],
+    "tags": [
+      "Deterministic contract",
+      "Cross-runtime",
+      "Replay",
+      "Game engine"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "aether-game-engine-jobendik",
+    "name": "Aether · WebGL2 Game Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "TypeScript WebGL2 virtual game engine and visual editor with serializable scene data, asset references and explicit API contracts.",
+    "detail": "Pinned package declares 0.1.0 and no runtime dependencies; original source MIT. Exact author Pages 28054528533 succeeded, with build type-check/bundle and deployment steps confirmed. This does not establish interactive browser frame, physical fidelity or ordinary game QA. The README separately describes the author's AI-agent implementation and SwiftShader editor verification process, which was not independently reproduced and is not the Pages test. Virtual scene data and editor architecture only; third-party development dependencies have separate terms. No renderer, browser, virtual physics, audio, devices, game, scripts or packages executed.",
+    "url": "https://github.com/jobendik/GameEngine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/jobendik/GameEngine/tree/90d3ae101fc60e308176cca6e19d179ca77915ef"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/jobendik/GameEngine/blob/90d3ae101fc60e308176cca6e19d179ca77915ef/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/jobendik/GameEngine/blob/90d3ae101fc60e308176cca6e19d179ca77915ef/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/jobendik/GameEngine/blob/90d3ae101fc60e308176cca6e19d179ca77915ef/package.json"
+      },
+      {
+        "label": "Pinned CONTRACTS.md",
+        "url": "https://github.com/jobendik/GameEngine/blob/90d3ae101fc60e308176cca6e19d179ca77915ef/CONTRACTS.md"
+      },
+      {
+        "label": "Exact author Pages workflow summary",
+        "url": "https://github.com/jobendik/GameEngine/actions/runs/28054528533"
+      }
+    ],
+    "tags": [
+      "WebGL2",
+      "Scene editor",
+      "ECS",
+      "Agent-authored engine"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
     "id": "unreal-sun-temple-streaming",
     "name": "Unreal Engine · Stream the Sun Temple patio",
     "category": "engines",
@@ -22195,6 +22417,104 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "hammerforge-godot-editor",
+    "name": "HammerForge",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Brush-based level authoring inside Godot with scene baking, project-local validation and an optional editor agent bridge.",
+    "detail": "Pinned plugin declares 0.4.1-dev, Godot 4.7+, and the author describes an early alpha solo project. Original source MIT. The pinned CI specifies lint, formatting and several unit/integration checks; exact push workflow lookup returned zero runs, so documented test totals and editor behavior remain author claims rather than exact-version success evidence. The optional agent bridge is disabled at editor startup; author documents explicit activation, edit undo and retry boundaries. External gda integration is a separate dependency, not bundled. Author notes editor-context defects are difficult to reproduce headlessly. No editor, project changes, bridge connection, game, assets or media accessed.",
+    "url": "https://github.com/saworbit/hammerforge",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/saworbit/hammerforge/tree/97a333c86473338de3f80700568811527f1fb9d9"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/saworbit/hammerforge/blob/97a333c86473338de3f80700568811527f1fb9d9/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/saworbit/hammerforge/blob/97a333c86473338de3f80700568811527f1fb9d9/README.md"
+      },
+      {
+        "label": "Pinned addons/hammerforge/plugin.cfg",
+        "url": "https://github.com/saworbit/hammerforge/blob/97a333c86473338de3f80700568811527f1fb9d9/addons/hammerforge/plugin.cfg"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/saworbit/hammerforge/blob/97a333c86473338de3f80700568811527f1fb9d9/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Pinned hammerforge_mcp/README.md",
+        "url": "https://github.com/saworbit/hammerforge/blob/97a333c86473338de3f80700568811527f1fb9d9/hammerforge_mcp/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Level editor",
+      "Scene baking",
+      "Editor validation"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "toyxyz-blender-retargeter",
+    "name": "Toyxyz Blender Retargeter",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Blender extension for retargeting and baking virtual rig animation across character proportions.",
+    "detail": "Pinned Blender manifest declares 0.4.38, Blender 5.0 minimum, maintainer Toyxyz and GPL-3.0-or-later; root license contains GPL version 3 terms and pinned extension implementation was located. Author describes editable bone correspondence and animation baking with a known hand-contact limitation. No exact push workflow runs found; release publication, animation quality, commercial pipeline fit and game-engine export were not independently validated. Scope is virtual game character animation only. Third-party rig/animation assets and source motion have independent rights; no rig, footage, human data, live input, package or Blender execution.",
+    "url": "https://github.com/toyxyz/toyxyz-blender-retargeter",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/toyxyz/toyxyz-blender-retargeter/tree/2cac8aafc4ca019fbc05b57d1b0644b1e67398c1"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/toyxyz/toyxyz-blender-retargeter/blob/2cac8aafc4ca019fbc05b57d1b0644b1e67398c1/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/toyxyz/toyxyz-blender-retargeter/blob/2cac8aafc4ca019fbc05b57d1b0644b1e67398c1/README.md"
+      },
+      {
+        "label": "Pinned blender_manifest.toml",
+        "url": "https://github.com/toyxyz/toyxyz-blender-retargeter/blob/2cac8aafc4ca019fbc05b57d1b0644b1e67398c1/blender_manifest.toml"
+      },
+      {
+        "label": "Pinned __init__.py",
+        "url": "https://github.com/toyxyz/toyxyz-blender-retargeter/blob/2cac8aafc4ca019fbc05b57d1b0644b1e67398c1/__init__.py"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Virtual rig animation",
+      "Retargeting",
+      "Animation baking"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
     "id": "blender",
     "name": "Blender",
     "category": "3d",
@@ -32796,6 +33116,172 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "lienzo-ui",
+    "name": "Lienzo UI",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A visual game UI editor with layout diagnostics and engine-specific export paths.",
+    "detail": "Pinned Rust package 1.12.0, edition 2024, includes a substantive application and export documentation. The author describes checks for Unity 6 6000.3 / URP and Godot 4.7.2; the Unreal Engine 5.8 plugin requires its own compilation and UEFN support is experimental and uncompiled. Exact push workflow lookup returned zero runs, not independent execution. Original MIT software; user-provided art and optional commercial assets retain separate rights. Optional community, accounts, updates, exports that modify projects, and assets were not accessed or executed.",
+    "url": "https://github.com/deritu-kutsut/lienzo-ui",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/deritu-kutsut/lienzo-ui/tree/599e54228181985158d4746d5a752507ca8e48f1"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/deritu-kutsut/lienzo-ui/blob/599e54228181985158d4746d5a752507ca8e48f1/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/deritu-kutsut/lienzo-ui/blob/599e54228181985158d4746d5a752507ca8e48f1/README.md"
+      },
+      {
+        "label": "Pinned Cargo.toml",
+        "url": "https://github.com/deritu-kutsut/lienzo-ui/blob/599e54228181985158d4746d5a752507ca8e48f1/Cargo.toml"
+      },
+      {
+        "label": "Pinned src/main.rs",
+        "url": "https://github.com/deritu-kutsut/lienzo-ui/blob/599e54228181985158d4746d5a752507ca8e48f1/src/main.rs"
+      },
+      {
+        "label": "Pinned docs/GODOT.md",
+        "url": "https://github.com/deritu-kutsut/lienzo-ui/blob/599e54228181985158d4746d5a752507ca8e48f1/docs/GODOT.md"
+      },
+      {
+        "label": "Pinned docs/MCP.md",
+        "url": "https://github.com/deritu-kutsut/lienzo-ui/blob/599e54228181985158d4746d5a752507ca8e48f1/docs/MCP.md"
+      }
+    ],
+    "tags": [
+      "Game UI",
+      "UI editor",
+      "Export",
+      "Unity",
+      "Godot"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "estragon-godot",
+    "name": "Estragon",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Layout-first reactive native Godot UI composition with bounded 3D adapters.",
+    "detail": "Pinned development package @papercraftgames/estragon (no numeric release claimed). Native addon acceptance 49149889533 overall succeeded, but completed substantive checks were tooling and a tiny Godot 4.7 native sanity test without editor or graphics. Godot 4.0.4 binary/cache/authentication and sanity steps were skipped; full certification jobs also skipped. Author historical Linux evidence is separate, not proof of both versions at this revision, other platforms or standalone export. Author documents bounded input, accessibility and reactive behavior, including cases requiring restart. Software MIT, host dependencies and content separate. Original resistdesign/Estragon alias is the same project. No project, addon, graphics, editor or export independently executed.",
+    "url": "https://github.com/papercraftgames/Estragon",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/papercraftgames/Estragon/tree/b2fae626b809f50cb52abb8b6b8adf191bb086c7"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/papercraftgames/Estragon/blob/b2fae626b809f50cb52abb8b6b8adf191bb086c7/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/papercraftgames/Estragon/blob/b2fae626b809f50cb52abb8b6b8adf191bb086c7/README.md"
+      },
+      {
+        "label": "Pinned docs/TESTING.md",
+        "url": "https://github.com/papercraftgames/Estragon/blob/b2fae626b809f50cb52abb8b6b8adf191bb086c7/docs/TESTING.md"
+      },
+      {
+        "label": "Pinned docs/WORK_STATUS.md",
+        "url": "https://github.com/papercraftgames/Estragon/blob/b2fae626b809f50cb52abb8b6b8adf191bb086c7/docs/WORK_STATUS.md"
+      },
+      {
+        "label": "Pinned packages/estragon/package.json",
+        "url": "https://github.com/papercraftgames/Estragon/blob/b2fae626b809f50cb52abb8b6b8adf191bb086c7/packages/estragon/package.json"
+      },
+      {
+        "label": "Exact author Native addon acceptance workflow",
+        "url": "https://github.com/papercraftgames/Estragon/actions/runs/49149889533"
+      },
+      {
+        "label": "Exact author Website workflow",
+        "url": "https://github.com/papercraftgames/Estragon/actions/runs/49149889478"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "UI layout",
+      "Reactive UI",
+      "Native addon"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "cc-gd-lsp-godot",
+    "name": "cc-gd-lsp",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot language-server integration for agent-assisted scripting, plus a separate static validator for text scenes and resources.",
+    "detail": "Pinned software includes a resource-language-server entry point and substantive server implementation. Original MIT names Stephan Mielke and explicitly credits portions of the GDScript bridge derived from MasuRii/opencode-godot-lsp. The separate text-resource server validates project context and links but does not promise static property type or class validation, binary resources or full instantiation correctness. Author documentation distinguishes optional engine-backed deep checks that may execute project tool scripts; these were not used. Author environment states Godot 4.6.3.stable.mono on macOS, not a broad platform test. Exact push workflow lookup returned zero runs; no independent execution, process launch, account, network service or project modification.",
+    "url": "https://github.com/bognari/cc-gd-lsp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/bognari/cc-gd-lsp/tree/4af4fe63cb6e13149d89a0f0ec6949a176574cd1"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/bognari/cc-gd-lsp/blob/4af4fe63cb6e13149d89a0f0ec6949a176574cd1/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/bognari/cc-gd-lsp/blob/4af4fe63cb6e13149d89a0f0ec6949a176574cd1/README.md"
+      },
+      {
+        "label": "Pinned bin/godot-resource-lsp.js",
+        "url": "https://github.com/bognari/cc-gd-lsp/blob/4af4fe63cb6e13149d89a0f0ec6949a176574cd1/bin/godot-resource-lsp.js"
+      },
+      {
+        "label": "Pinned src/resource-lsp/server.js",
+        "url": "https://github.com/bognari/cc-gd-lsp/blob/4af4fe63cb6e13149d89a0f0ec6949a176574cd1/src/resource-lsp/server.js"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Language server",
+      "Static scene validation",
+      "Agent tooling"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
     "id": "tiled",
     "name": "Tiled",
     "category": "production",
@@ -33651,6 +34137,54 @@
       "scene",
       "test",
       "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-kit-correa",
+    "name": "godot-kit",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "A Godot agent skill with concrete static scene inspection, startup preflight, viewport capture and scene-report tooling.",
+    "detail": "Pinned original MIT Python modules include text scene inspection and game execution/capture orchestration; author README states checks on Godot 4.4 (.NET) with GDScript and C#. Author's operational approach explicitly distinguishes static validation from actual visual inspection. The engine-side capture harness copies files into a target project during operation, then removes them; no such modification or execution authorized as part of this source review. Exact push workflow lookup returned zero runs, and author smoke-project claims are not exact independently verified execution. Requires Python and engine dependencies; C# additionally requires .NET. No game, harness, package, project or media accessed beyond static source documentation.",
+    "url": "https://github.com/someamount2190/godot-kit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/someamount2190/godot-kit/tree/963e7750133c27395c403dbcb456e3279f43258e"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/someamount2190/godot-kit/blob/963e7750133c27395c403dbcb456e3279f43258e/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/someamount2190/godot-kit/blob/963e7750133c27395c403dbcb456e3279f43258e/README.md"
+      },
+      {
+        "label": "Pinned scripts/godotkit/inspect_core.py",
+        "url": "https://github.com/someamount2190/godot-kit/blob/963e7750133c27395c403dbcb456e3279f43258e/scripts/godotkit/inspect_core.py"
+      },
+      {
+        "label": "Pinned scripts/godotkit/run.py",
+        "url": "https://github.com/someamount2190/godot-kit/blob/963e7750133c27395c403dbcb456e3279f43258e/scripts/godotkit/run.py"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Agent skill",
+      "Scene inspection",
+      "Capture preflight"
+    ],
+    "stages": [
+      "code",
+      "test"
     ],
     "dimensions": [
       "2d",

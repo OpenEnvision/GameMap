@@ -1302,5 +1302,171 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "lienzo-ui",
+    "name": "Lienzo UI",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A visual game UI editor with layout diagnostics and engine-specific export paths.",
+    "detail": "Pinned Rust package 1.12.0, edition 2024, includes a substantive application and export documentation. The author describes checks for Unity 6 6000.3 / URP and Godot 4.7.2; the Unreal Engine 5.8 plugin requires its own compilation and UEFN support is experimental and uncompiled. Exact push workflow lookup returned zero runs, not independent execution. Original MIT software; user-provided art and optional commercial assets retain separate rights. Optional community, accounts, updates, exports that modify projects, and assets were not accessed or executed.",
+    "url": "https://github.com/deritu-kutsut/lienzo-ui",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/deritu-kutsut/lienzo-ui/tree/599e54228181985158d4746d5a752507ca8e48f1"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/deritu-kutsut/lienzo-ui/blob/599e54228181985158d4746d5a752507ca8e48f1/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/deritu-kutsut/lienzo-ui/blob/599e54228181985158d4746d5a752507ca8e48f1/README.md"
+      },
+      {
+        "label": "Pinned Cargo.toml",
+        "url": "https://github.com/deritu-kutsut/lienzo-ui/blob/599e54228181985158d4746d5a752507ca8e48f1/Cargo.toml"
+      },
+      {
+        "label": "Pinned src/main.rs",
+        "url": "https://github.com/deritu-kutsut/lienzo-ui/blob/599e54228181985158d4746d5a752507ca8e48f1/src/main.rs"
+      },
+      {
+        "label": "Pinned docs/GODOT.md",
+        "url": "https://github.com/deritu-kutsut/lienzo-ui/blob/599e54228181985158d4746d5a752507ca8e48f1/docs/GODOT.md"
+      },
+      {
+        "label": "Pinned docs/MCP.md",
+        "url": "https://github.com/deritu-kutsut/lienzo-ui/blob/599e54228181985158d4746d5a752507ca8e48f1/docs/MCP.md"
+      }
+    ],
+    "tags": [
+      "Game UI",
+      "UI editor",
+      "Export",
+      "Unity",
+      "Godot"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "estragon-godot",
+    "name": "Estragon",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Layout-first reactive native Godot UI composition with bounded 3D adapters.",
+    "detail": "Pinned development package @papercraftgames/estragon (no numeric release claimed). Native addon acceptance 49149889533 overall succeeded, but completed substantive checks were tooling and a tiny Godot 4.7 native sanity test without editor or graphics. Godot 4.0.4 binary/cache/authentication and sanity steps were skipped; full certification jobs also skipped. Author historical Linux evidence is separate, not proof of both versions at this revision, other platforms or standalone export. Author documents bounded input, accessibility and reactive behavior, including cases requiring restart. Software MIT, host dependencies and content separate. Original resistdesign/Estragon alias is the same project. No project, addon, graphics, editor or export independently executed.",
+    "url": "https://github.com/papercraftgames/Estragon",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/papercraftgames/Estragon/tree/b2fae626b809f50cb52abb8b6b8adf191bb086c7"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/papercraftgames/Estragon/blob/b2fae626b809f50cb52abb8b6b8adf191bb086c7/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/papercraftgames/Estragon/blob/b2fae626b809f50cb52abb8b6b8adf191bb086c7/README.md"
+      },
+      {
+        "label": "Pinned docs/TESTING.md",
+        "url": "https://github.com/papercraftgames/Estragon/blob/b2fae626b809f50cb52abb8b6b8adf191bb086c7/docs/TESTING.md"
+      },
+      {
+        "label": "Pinned docs/WORK_STATUS.md",
+        "url": "https://github.com/papercraftgames/Estragon/blob/b2fae626b809f50cb52abb8b6b8adf191bb086c7/docs/WORK_STATUS.md"
+      },
+      {
+        "label": "Pinned packages/estragon/package.json",
+        "url": "https://github.com/papercraftgames/Estragon/blob/b2fae626b809f50cb52abb8b6b8adf191bb086c7/packages/estragon/package.json"
+      },
+      {
+        "label": "Exact author Native addon acceptance workflow",
+        "url": "https://github.com/papercraftgames/Estragon/actions/runs/49149889533"
+      },
+      {
+        "label": "Exact author Website workflow",
+        "url": "https://github.com/papercraftgames/Estragon/actions/runs/49149889478"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "UI layout",
+      "Reactive UI",
+      "Native addon"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "cc-gd-lsp-godot",
+    "name": "cc-gd-lsp",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot language-server integration for agent-assisted scripting, plus a separate static validator for text scenes and resources.",
+    "detail": "Pinned software includes a resource-language-server entry point and substantive server implementation. Original MIT names Stephan Mielke and explicitly credits portions of the GDScript bridge derived from MasuRii/opencode-godot-lsp. The separate text-resource server validates project context and links but does not promise static property type or class validation, binary resources or full instantiation correctness. Author documentation distinguishes optional engine-backed deep checks that may execute project tool scripts; these were not used. Author environment states Godot 4.6.3.stable.mono on macOS, not a broad platform test. Exact push workflow lookup returned zero runs; no independent execution, process launch, account, network service or project modification.",
+    "url": "https://github.com/bognari/cc-gd-lsp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/bognari/cc-gd-lsp/tree/4af4fe63cb6e13149d89a0f0ec6949a176574cd1"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/bognari/cc-gd-lsp/blob/4af4fe63cb6e13149d89a0f0ec6949a176574cd1/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/bognari/cc-gd-lsp/blob/4af4fe63cb6e13149d89a0f0ec6949a176574cd1/README.md"
+      },
+      {
+        "label": "Pinned bin/godot-resource-lsp.js",
+        "url": "https://github.com/bognari/cc-gd-lsp/blob/4af4fe63cb6e13149d89a0f0ec6949a176574cd1/bin/godot-resource-lsp.js"
+      },
+      {
+        "label": "Pinned src/resource-lsp/server.js",
+        "url": "https://github.com/bognari/cc-gd-lsp/blob/4af4fe63cb6e13149d89a0f0ec6949a176574cd1/src/resource-lsp/server.js"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Language server",
+      "Static scene validation",
+      "Agent tooling"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

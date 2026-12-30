@@ -8940,5 +8940,95 @@
     "logoSourceUrl": null,
     "notes": "Credit only public source repository organization/maintainer handle; generic MPL text does not establish personal identity. Fonts and dependencies separate. No logo or asset adopted.",
     "sha256": null
+  },
+  "lienzo-ui": {
+    "organization": "Deritu",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/deritu-kutsut/lienzo-ui/blob/599e54228181985158d4746d5a752507ca8e48f1/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact named copyright identifier in pinned MIT license. No personal identity inferred; separate third-party rights. No logo or asset adopted.",
+    "sha256": null
+  },
+  "tilewright-renderer": {
+    "organization": "Seraphina Studios",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/seraphinastudios/tilewright-renderer/blob/d35d6429124f112548184f097fc3e9e20749a6a2/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact named copyright identifier in pinned MIT license. No personal identity inferred; separate third-party rights. No logo or asset adopted.",
+    "sha256": null
+  },
+  "estragon-godot": {
+    "organization": "Resist Design",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/papercraftgames/Estragon/blob/b2fae626b809f50cb52abb8b6b8adf191bb086c7/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact named copyright identifier in pinned MIT license. No personal identity inferred; separate third-party rights. No logo or asset adopted.",
+    "sha256": null
+  },
+  "sedulous-engine": {
+    "organization": "jayrulez",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/SedulousWorks/SedulousEngine/blob/e095c5f435741d3b2b9e5ff88a598fa551532fb8/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact named copyright identifier in pinned MIT license. No personal identity inferred; separate third-party rights. No logo or asset adopted.",
+    "sha256": null
+  },
+  "hammerforge-godot-editor": {
+    "organization": "Shane Wall",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/saworbit/hammerforge/blob/97a333c86473338de3f80700568811527f1fb9d9/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Named copyright holder in pinned MIT license and plugin author metadata. External dependencies and assets have separate terms; no logo or asset adopted.",
+    "sha256": null
+  },
+  "nightengine-nightconcept": {
+    "organization": "nightconcept",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/nightconcept/NightEngine/blob/6de5d2a256d17eaaafb25f5d8bf50fd37d11e78c/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Exact MIT copyright identifier; no claim of personal identity. SDL and other host assets/dependencies separate; no logo adopted.",
+    "sha256": null
+  },
+  "cc-gd-lsp-godot": {
+    "organization": "Stephan Mielke / MasuRii",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/bognari/cc-gd-lsp/blob/4af4fe63cb6e13149d89a0f0ec6949a176574cd1/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT license names Stephan Mielke and separately credits the derived bridge portions to MasuRii; original resource LSP is distinct functionality. No real identity inferred for attribution handle.",
+    "sha256": null
+  },
+  "godot-kit-correa": {
+    "organization": "Christian Correa",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/someamount2190/godot-kit/blob/963e7750133c27395c403dbcb456e3279f43258e/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Named original copyright holder in pinned MIT license; no logo or asset adopted.",
+    "sha256": null
+  },
+  "aether-game-engine-jobendik": {
+    "organization": "Jo Bendik Westbye",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/jobendik/GameEngine/blob/90d3ae101fc60e308176cca6e19d179ca77915ef/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Named original copyright holder in pinned MIT license. No logo or asset adopted.",
+    "sha256": null
+  },
+  "toyxyz-blender-retargeter": {
+    "organization": "Toyxyz",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/toyxyz/toyxyz-blender-retargeter/blob/2cac8aafc4ca019fbc05b57d1b0644b1e67398c1/blender_manifest.toml",
+    "logoSourceUrl": null,
+    "notes": "Maintainer named in pinned Blender extension manifest. Root GPL software license and source animation/rig rights separate; no real identity inferred.",
+    "sha256": null
   }
 }
