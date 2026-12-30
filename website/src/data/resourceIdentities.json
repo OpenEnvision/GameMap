@@ -9957,5 +9957,176 @@
     "logoSourceUrl": null,
     "notes": "Pinned copyright: 2026 PudinKiller (author README Ken Deng / PudinKiller); third-party rights separate. No logo/assets adopted.",
     "sha256": null
+  },
+  "nexus-vertex-painter-undomick": {
+    "organization": "Michael Kulzer",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/undomick/godot-nexus-vertex-painter/blob/705db59d426e62d1b2e7e27f65c5adcecf68c2a3/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned creator credit: 2026 Michael Kulzer. MIT; third-party rights separate. No logo/assets adopted.",
+    "sha256": null
+  },
+  "ui-motion-toolkit-delaruno20": {
+    "organization": "Delaruno20",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Delaruno20/ui-motion-toolkit/blob/1f83f179e96fc524121253a663f9140b87f7be63/LICENSE.md",
+    "logoSourceUrl": null,
+    "notes": "Pinned creator credit: 2026 Delaruno20. MIT; third-party rights separate. No logo/assets adopted.",
+    "sha256": null
+  },
+  "web3d-asset-compiler-arafaykhalid": {
+    "organization": "Abdul Rafay Khalid",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ARafaykhalid/web3d-asset-compiler/blob/6f5f59be37d8942d4886d7d4aabed6e2e2e9e0c6/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned creator credit: 2026 Abdul Rafay Khalid (ARafayKhalid). GPL-3.0-or-later; third-party rights separate. No logo/assets adopted.",
+    "sha256": null
+  },
+  "blender-unreal-pipeline-skill-aiverreaver": {
+    "organization": "AiverReaver",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/AiverReaver/blender-unreal-pipeline-skill/blob/b590525b58879189fa017d35860fa9a955a82df6/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned creator credit: 2026 AiverReaver. MIT; third-party rights separate. No logo/assets adopted.",
+    "sha256": null
+  },
+  "blockout-studio-estapestudio": {
+    "organization": "estapestudio",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/estapestudio/Blockout_Studio",
+    "logoSourceUrl": null,
+    "notes": "Pinned creator credit: estapestudio (public repository publisher; author identity not separately established). MPL-2.0; third-party rights separate. No logo/assets adopted.",
+    "sha256": null
+  },
+  "scourge-descent-asset-pipeline-barissabuncular": {
+    "organization": "Barış Sabuncular",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/barissabuncular/game-asset-pipeline/blob/2d14599c702f432af31ce8dea004c43bcde2b12a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned creator credit: 2026 Barış Sabuncular. MIT; third-party rights separate. No logo/assets adopted.",
+    "sha256": null
+  },
+  "ghost-3d-kit-ghostchatdev": {
+    "organization": "GhostChatDev",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/GhostChatDev/ghost-3d-kit/blob/523866ac04608c40d5c6960b0c2637f58ab35ece/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned creator credit: 2026 GhostChatDev. MIT; third-party rights separate. No logo/assets adopted.",
+    "sha256": null
+  },
+  "meshsmith-tiago-xavier-braga": {
+    "organization": "Tiago Xavier",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/tiago-xavier-braga/Meshsmith/blob/0b182b69864d1fc73c798d621783b3a47bc0067f/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned creator credit: 2026 Tiago Xavier. MIT; third-party rights separate. No logo/assets adopted.",
+    "sha256": null
+  },
+  "usd-gamebake-iamgeowat": {
+    "organization": "Xikai Liu",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/iamGeoWat/usd-gamebake/blob/e18e14c2b95bc6091a9024acd0a592ac68a2659f/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned creator credit: 2026 Xikai Liu; upstream godot-usd 2026 Miguel de Icaza. MIT; third-party rights separate. No logo/assets adopted.",
+    "sha256": null
+  },
+  "tao-scene-debug-viewer-maxartz15": {
+    "organization": "Tech Art Outsource",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/maxartz15/SceneDebugViewer/blob/1fbb10e6e703b02a7c8a48eb27b87b2d6c1dd498/LICENSE.md",
+    "logoSourceUrl": null,
+    "notes": "Pinned creator credit: 2021 Tech Art Outsource. MIT; third-party rights separate. No logo/assets adopted.",
+    "sha256": null
+  },
+  "cinematic-camera-system-revnolion": {
+    "organization": "Revnolion",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Revnolion/Cinematic-Camera-Plugin/blob/4c3000774f75d7cea89388cce249dca12ce58080/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned creator credit: 2025 Revnolion. MIT; third-party rights separate. No logo/assets adopted.",
+    "sha256": null
+  },
+  "profily-nodlag": {
+    "organization": "Javier Garrido (nodlag)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/nodlag/profily/blob/c163a1f0f4198737c133d43a7c1b34baa129dad1/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned creator credit: 2018 Martín Pane (Graphy original); 2026 Javier Garrido (Profily Godot port). MIT; third-party rights separate. No logo/assets adopted.",
+    "sha256": null
+  },
+  "asset-factory-pnteja14": {
+    "organization": "Teja Pemmasani Nagaraj",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/pnteja14/asset-factory/blob/f58f510b7c6264ce06463c52b0fa80f3ef788f95/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned creator credit: 2026 Teja Pemmasani Nagaraj. MIT; third-party rights separate. No logo/assets adopted.",
+    "sha256": null
+  },
+  "game-ready-one-click-mavorklith": {
+    "organization": "Mavorklith",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Mavorklith/Game-Ready-One-Click",
+    "logoSourceUrl": null,
+    "notes": "Pinned creator credit: Mavorklith (public repository publisher; separate author copyright not established). GPL-3.0 license text; third-party rights separate. No logo/assets adopted.",
+    "sha256": null
+  },
+  "scene-tools-fstxz": {
+    "organization": "fstxz (author account; no copyright holder named in LICENSE.txt)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/fstxz/scene_tools/blob/03800bf2c68bd2c49e4502bba52a835e0db05f04/LICENSE.txt",
+    "logoSourceUrl": null,
+    "notes": "Pinned author credit: fstxz (author account; no copyright holder named in LICENSE.txt); MIT source only, host/dependencies and asset rights separate. No logo or media adopted.",
+    "sha256": null
+  },
+  "codex-godot-game-studio-jeffxuan": {
+    "organization": "2026 jeffxuan",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/jeffxuan/codex-godot-game-studio/blob/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author credit: 2026 jeffxuan; MIT source only, host/dependencies and asset rights separate. No logo or media adopted.",
+    "sha256": null
+  },
+  "game-dev-for-hermes-123mikeyd": {
+    "organization": "2026 Mike (123mikeyd), Hermes Agent",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/123mikeyd/hermes-game-dev/blob/c7ab02b29266e6126943e9258004d81ee27555a5/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author credit: 2026 Mike (123mikeyd), Hermes Agent; MIT source only, host/dependencies and asset rights separate. No logo or media adopted.",
+    "sha256": null
+  },
+  "scenexray-andriisviatenko": {
+    "organization": "2026 Andrii Sviatenko",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/AndriiSviatenko/SceneXRay/blob/685bd2a6713d54754e0ca0dc5153df0301325803/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author credit: 2026 Andrii Sviatenko; MIT source only, host/dependencies and asset rights separate. No logo or media adopted.",
+    "sha256": null
+  },
+  "assetcoroner-vectorcmdr": {
+    "organization": "2026 Josh (vector_cmdr)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/vectorcmdr/AssetCoroner/blob/c4d99f70a05e77814f18bd18b39817130b1f314c/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author credit: 2026 Josh (vector_cmdr); MIT source only, host/dependencies and asset rights separate. No logo or media adopted.",
+    "sha256": null
   }
 }

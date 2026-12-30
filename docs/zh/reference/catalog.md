@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **973 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **992 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -28,10 +28,10 @@
 - [1. 编程智能体](#agents) — 26 项资源
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 18 项资源
 - [3. 引擎与渲染](#engines) — 151 项资源
-- [4. 2D 美术与精灵](#2d) — 334 项资源
-- [5. 3D 资产与动画](#3d) — 218 项资源
+- [4. 2D 美术与精灵](#2d) — 336 项资源
+- [5. 3D 资产与动画](#3d) — 229 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 159 项资源
+- [7. 游戏生成与设计](#production) — 165 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -1684,6 +1684,8 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 | [AnimationUI (Unity)](https://github.com/DhafinFawwaz/Unity-AnimationUI) · 2022 | Unity 游戏 UI 动画序列组件及编辑器预览，支持可配置缓动、时间轴和回调。 | 工具与平台 | 美术资产 / 场景 / 代码开发 |
 | [Blobsmith Autotile Wirer](https://github.com/leobaray/blobsmith-autotile-wirer) · 2026 | Godot 编辑器工具，将美术制作的 47-blob 或 16-tile 图表转换为已连接的 TileSet 地形资源，可选游戏碰撞。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Godotion](https://github.com/TheSandemon/godotion) · 2026 | Godot 4 动态图形时间线，用于场景节点属性、过渡与游戏 UI 动画。 | 工具与平台 | 美术资产 / 场景 / 运行时 AI |
+| [UI Motion Toolkit](https://github.com/Delaruno20/ui-motion-toolkit) · 2026 | Unity UI Toolkit 的 Timeline 可复用界面动效制作流程。 | 工具与平台 | 美术资产 / 场景 / 运行时 AI |
+| [Scourge Descent · 3D-to-Sprite Asset Pipeline](https://github.com/barissabuncular/game-asset-pipeline) · 2026 | 作者 Godot 项目提取的方向性 3D 渲染精灵及视觉资产 QA 生产参考脚本。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp) | 通过 API 和 MCP 生成像素角色、动画及无缝瓦片集的资产工具。 | 工具与平台 | 美术资产 / 场景 |
 | [Cavern](https://github.com/challacade/cavern) · 2026 | 使用 Lua 与 LÖVE2D 制作的完整 2D 冒险游戏，支持浏览器游玩（MIT / CC-BY-NC-ND-4.0）。 | 工具与平台 | 代码开发 / 美术资产 / 运行时 AI / 发布 |
 | [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) · 2026 | 历史悠久的旗舰级开源战术 Roguelike 地牢游戏，支持浏览器/SSH 在线与桌面端（GPLv2+）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
@@ -2083,6 +2085,18 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 固定作者 v1.2.1，MotionTimeline 资源与 MotionPlayer 运行及预览，支持轨道偏移、缓动和时间线编辑。作者 README 报告 Godot 4.7-stable 的 333 核心断言和 67 编辑器断言。固定 push 工作流 31348018243、31348006903 成功；最新 test job 成功，固定工作流配置包含 Linux 无头导入、核心、编辑器探针及两个示例冒烟，连接器未提供每步骤实际状态。编辑器探针属测试 fixture，不是普通游戏或动画生产验证。示例和触发轨道含音频提示，未取得、播放或运行音频、配乐、预览、项目或原生工具。MIT 仅插件，宿主与示例、第三方媒体权利独立。
 
 标签: `Godot` · `Timeline` · `UI animation`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/TheSandemon/godotion/tree/eb79f8812f72dbeb3776f6ef67fec28b44491e8c) · [Pinned code license](https://github.com/TheSandemon/godotion/blob/eb79f8812f72dbeb3776f6ef67fec28b44491e8c/LICENSE) · [Pinned author documentation](https://github.com/TheSandemon/godotion/blob/eb79f8812f72dbeb3776f6ef67fec28b44491e8c/README.md) · [Pinned author test workflow](https://github.com/TheSandemon/godotion/blob/eb79f8812f72dbeb3776f6ef67fec28b44491e8c/.github/workflows/tests.yml) · [Exact author CI (not independently run)](https://github.com/TheSandemon/godotion/actions/runs/31348018243) · [Exact author CI (not independently run)](https://github.com/TheSandemon/godotion/actions/runs/31348006903)
+
+**[UI Motion Toolkit](https://github.com/Delaruno20/ui-motion-toolkit)**
+
+固定 v1.0.0 作者描述组合可复用 timeline、从玩法/UI 代码触发 VisualElement 动画。作者只测试 Unity 6000.6.0f1，其他 Unity 6 未测；文档列 EditMode 测试，固定 push CI 无运行。固定第三方声明列 MedievalSharp（wmk69）及 Manufacturing Consent（项目作者）OFL 1.1、独立 Miha Krajnc UI Toolkit Timeline MIT、Unity Timeline 包许可，商业 UI 美术明确未纳入。未取得项目、包、字体、资产或媒体，也未执行。
+
+标签: `Unity` · `UI Toolkit` · `Timeline animation`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/Delaruno20/ui-motion-toolkit/tree/1f83f179e96fc524121253a663f9140b87f7be63) · [Pinned code license](https://github.com/Delaruno20/ui-motion-toolkit/blob/1f83f179e96fc524121253a663f9140b87f7be63/LICENSE.md) · [Pinned author documentation](https://github.com/Delaruno20/ui-motion-toolkit/blob/1f83f179e96fc524121253a663f9140b87f7be63/README.md) · [Pinned author supplementary source](https://github.com/Delaruno20/ui-motion-toolkit/blob/1f83f179e96fc524121253a663f9140b87f7be63/THIRD-PARTY-NOTICES.md)
+
+**[Scourge Descent · 3D-to-Sprite Asset Pipeline](https://github.com/barissabuncular/game-asset-pipeline)**
+
+作者案例描述无界面 Blender 转换、校准方向性精灵渲染及 Godot 接地、取景和外观检查。作者报告修正最高约 15px 接地误差及 16 套渲染 rig 曝光一致化，未独立验证。脚本明确依赖私有游戏项目，非开箱即用；付费/第三方资产包不可再分发且源素材缺失。固定 push CI 无运行。MIT 仅参考脚本。未联系私有游戏、访问素材/包、玩家记录、媒体，也未执行。
+
+标签: `Blender` · `Godot` · `Sprite conversion QA`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/barissabuncular/game-asset-pipeline/tree/2d14599c702f432af31ce8dea004c43bcde2b12a) · [Pinned code license](https://github.com/barissabuncular/game-asset-pipeline/blob/2d14599c702f432af31ce8dea004c43bcde2b12a/LICENSE) · [Pinned author documentation](https://github.com/barissabuncular/game-asset-pipeline/blob/2d14599c702f432af31ce8dea004c43bcde2b12a/README.md) · [Pinned author supplementary source](https://github.com/barissabuncular/game-asset-pipeline/blob/2d14599c702f432af31ce8dea004c43bcde2b12a/CASE_STUDY.md)
 
 **[PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp)**
 
@@ -5303,6 +5317,17 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [Animation Event Viewer](https://github.com/LuviKunG/AnimationEventViewer) · 2020 | 专用 Unity 编辑器审查器，查看动画 clip 事件、参数类型和数值。 | 工具与平台 | 美术资产 / 测试验证 |
 | [EasyMesh Batch Exporter](https://github.com/speculative-artefact/easymesh_batch_exporter) · 2026 | Blender 游戏资产批量导出器，提供层级、修改器控制及导出前验证。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [VFX Texture Lab](https://github.com/PudinKiller/VFXTextureLab) · 2026 | 早期 Unity 6+ 编辑器贴图工具，支持操作堆栈、遮罩、渐变和通道打包。 | 工具与平台 | 美术资产 / 场景 |
+| [Nexus Vertex Painter](https://github.com/undomick/godot-nexus-vertex-painter) · 2026 | Godot 编辑器插件，面向虚拟 3D 游戏网格的顶点颜色绘制及程序遮罩。 | 工具与平台 | 美术资产 / 场景 |
+| [Web3D Asset Compiler](https://github.com/ARafaykhalid/web3d-asset-compiler) · 2026 | Blender Web 3D 资产管线，结合贴图/光照烘焙、网格优化与分离式动画导出。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Blockout Studio](https://github.com/estapestudio/Blockout_Studio) · 2026 | 具原生加速的虚构游戏关卡白盒编辑器，包含 CSG 建模及作者描述的内部试玩。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Ghost 3D Kit](https://github.com/GhostChatDev/ghost-3d-kit) · 2026 | 离线优先的游戏资产 brief 校验、确定性计划、manifest 验证及可选本地 Blender 程序资产管线。 | 工具与平台 | 需求规划 / 美术资产 / 测试验证 |
+| [Meshsmith](https://github.com/tiago-xavier-braga/Meshsmith) · 2026 | 本地代码建模研究管线，从描述或参考逐步制作虚构游戏道具和模块网格。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [usd-gamebake](https://github.com/iamGeoWat/usd-gamebake) · 2026 | 利用 Godot patched importer 与质量门限的虚拟游戏道具 USD 转 glTF 网格优化管线。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [TAO - Scene Debug Viewer](https://github.com/maxartz15/SceneDebugViewer) · 2021 | Unity 编辑器场景诊断工具，以替代 shader 查看虚拟网格和材质属性。 | 工具与平台 | 场景 / 测试验证 |
+| [Godot Cinematic Camera System](https://github.com/Revnolion/Cinematic-Camera-Plugin) · 2026 | Godot 4.x 虚拟 2.5D 电影感相机插件，支持基于触发器的取景切换。 | 工具与平台 | 场景 / 运行时 AI |
+| [Asset Factory · Blender-to-Godot](https://github.com/pnteja14/asset-factory) · 2026 | 通用化本地管线，用于清理游戏道具网格、生成 LOD 并制作 Godot 场景。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Game Ready One-Click](https://github.com/Mavorklith/Game-Ready-One-Click) · 2026 | Blender 侧边栏工作流，用于静态游戏网格技术准备和审查。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Scene Tools](https://github.com/fstxz/scene_tools) · 2026 | Godot 4.5+ 编辑器中以 PackedScene 组装虚拟 3D 关卡的放置工具。 | 工具与平台 | 场景 / 美术资产 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -5845,6 +5870,72 @@ Hoork 固定插件 0.3.2。作者描述 Godot 4 中可定制块类型、声明�
 作者描述对比度、色带、阈值和遮罩批处理、通道打包及 linear/sRGB 输出、PNG/EXR 导出。明确早期发布，非完整材质系统替代；覆盖模式具破坏性，备份尚属计划。不同于 companion VFX Mesh Lab 的网格几何流程。固定 push CI 无运行；未独立验证 GPU 性能、视觉质量、输出等价性或 Unity 集成。MIT 源码；输入贴图及输出权利独立。未写项目、取得素材/媒体或运行编辑器、代码。
 
 标签: `Unity` · `VFX texture` · `Channel packing`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/PudinKiller/VFXTextureLab/tree/03adc49e5c4c89e4cc16663670245b0ac03d733e) · [Pinned code license](https://github.com/PudinKiller/VFXTextureLab/blob/03adc49e5c4c89e4cc16663670245b0ac03d733e/LICENSE.md) · [Pinned author documentation](https://github.com/PudinKiller/VFXTextureLab/blob/03adc49e5c4c89e4cc16663670245b0ac03d733e/README.md)
+
+**[Nexus Vertex Painter](https://github.com/undomick/godot-nexus-vertex-painter)**
+
+作者目标 Godot 4.6+，描述笔刷/程序遮罩、预览、颜色迁移、烘焙与撤销重做；GDExtension 原生层及 GDScript 回退。固定作者构建 32023919585 与发布 32024120460 中 Linux/Windows/macOS 及 godot-cpp jobs 成功，细化步骤不可见。另两个固定 stale.yml workflow 32024118204、32023918250 失败，如实保留，不推断原因或测试。是构建/发布证据非实际编辑/GPU 验证。MIT 代码；Godot 引擎、godot-cpp MIT 独立。未取得项目、原生包、资产或媒体，未执行编辑器。
+
+标签: `Godot` · `Vertex colors` · `Procedural painting`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/undomick/godot-nexus-vertex-painter/tree/705db59d426e62d1b2e7e27f65c5adcecf68c2a3) · [Pinned code license](https://github.com/undomick/godot-nexus-vertex-painter/blob/705db59d426e62d1b2e7e27f65c5adcecf68c2a3/LICENSE) · [Pinned author documentation](https://github.com/undomick/godot-nexus-vertex-painter/blob/705db59d426e62d1b2e7e27f65c5adcecf68c2a3/README.md) · [Exact author workflow result (not independently run)](https://github.com/undomick/godot-nexus-vertex-painter/actions/runs/32024120460) · [Exact author workflow result (not independently run)](https://github.com/undomick/godot-nexus-vertex-painter/actions/runs/32024118204) · [Exact author workflow result (not independently run)](https://github.com/undomick/godot-nexus-vertex-painter/actions/runs/32023919585) · [Exact author workflow result (not independently run)](https://github.com/undomick/godot-nexus-vertex-painter/actions/runs/32023918250)
+
+**[Web3D Asset Compiler](https://github.com/ARafaykhalid/web3d-asset-compiler)**
+
+固定 v1.1.0 作者描述图集/UV 烘焙与 Three.js/R3F Web 资产输出。固定作者 CI 37075779661 validate-and-build 成功：Blender manifest、本机固定路径检查、真实 Blender 端到端测试、真实 UI 布局绘制、Web 导出样例类型检查及打包。下载 Blender 因缓存跳过；未独立验证浏览器游戏播放、大场景性能或设备。GPL3+ 源码许可声明链接官方条款；Blender exporter GPL、Three.js MIT、可选 Draco Apache2 与外部 UVPackmaster 独立，文档有原生回退。未取包、图、模型或媒体，不执行。
+
+标签: `Blender` · `Three.js` · `Web asset export`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/ARafaykhalid/web3d-asset-compiler/tree/6f5f59be37d8942d4886d7d4aabed6e2e2e9e0c6) · [Pinned code license](https://github.com/ARafaykhalid/web3d-asset-compiler/blob/6f5f59be37d8942d4886d7d4aabed6e2e2e9e0c6/LICENSE) · [Pinned author documentation](https://github.com/ARafaykhalid/web3d-asset-compiler/blob/6f5f59be37d8942d4886d7d4aabed6e2e2e9e0c6/README.md) · [Exact author workflow result (not independently run)](https://github.com/ARafaykhalid/web3d-asset-compiler/actions/runs/37075779661)
+
+**[Blockout Studio](https://github.com/estapestudio/Blockout_Studio)**
+
+固定作者文档描述虚拟原语、可编辑 CSG 和资产流程及第一人称游戏原型，采用 .NET10/Photino、Three.js 与 C++20 原生加速。25 套内部测试/诊断仅作者描述；固定 push CI 无运行，未独立验证平台、GPU、文件导入、物理、真实建筑安全或试玩。MPL 2.0 文件级源码义务；Photino、Vulkan SDK、Three.js、.NET 独立上游条款。仅公开仓库账号署名；未取原生包、场景/音频/媒体、项目，也未执行。
+
+标签: `Level blockout` · `CSG` · `Virtual playtesting`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/estapestudio/Blockout_Studio/tree/8be9f843fd83fbeee3edcbf0569496d04368eeab) · [Pinned code license](https://github.com/estapestudio/Blockout_Studio/blob/8be9f843fd83fbeee3edcbf0569496d04368eeab/LICENSE.md) · [Pinned author documentation](https://github.com/estapestudio/Blockout_Studio/blob/8be9f843fd83fbeee3edcbf0569496d04368eeab/README.md)
+
+**[Ghost 3D Kit](https://github.com/GhostChatDev/ghost-3d-kit)**
+
+作者要求 Python3.11+；mock provider 明确不伪造 GLB，几何检查跳过且 readiness unverified。固定作者 CI 51276151055 Python3.11/3.13 测试、CLI 临时工作区冒烟成功，另有真实 bpy PyPI 宝箱生成/check job 成功。作者称 Linux bpy5.3 验证，未测完整 Blender 应用。截图 workflow 51276150994 跳过 app build/test 与数据库，非游戏证据且未取图。可选 Scenario 服务未验证。MIT 源码；未触付费 API、模型、媒体、runtime、产物或写项目。
+
+标签: `Offline asset QA` · `Blender` · `Artifact manifests`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/GhostChatDev/ghost-3d-kit/tree/523866ac04608c40d5c6960b0c2637f58ab35ece) · [Pinned code license](https://github.com/GhostChatDev/ghost-3d-kit/blob/523866ac04608c40d5c6960b0c2637f58ab35ece/LICENSE) · [Pinned author documentation](https://github.com/GhostChatDev/ghost-3d-kit/blob/523866ac04608c40d5c6960b0c2637f58ab35ece/README.md) · [Exact author workflow result (not independently run)](https://github.com/GhostChatDev/ghost-3d-kit/actions/runs/51276151055) · [Exact author workflow result (not independently run)](https://github.com/GhostChatDev/ghost-3d-kit/actions/runs/51276150994)
+
+**[Meshsmith](https://github.com/tiago-xavier-braga/Meshsmith)**
+
+作者描述本地代码生成几何、贴图/UV、对比与验证、GLB master 与 FBX/OBJ 回读校验。作者称 F0–F6 完成但 F3 部分（5 个参考中 4 个），可选 TripoSR 未纳入、实际引擎导入 F7 未完成。固定 push CI 无运行；未独立确认渲染/引擎兼容、模型性能或输出质量。MIT 原代码；Wikimedia Commons 参考照各自许可独立且未获取。未取得照片、模型、媒体、包或调用服务/脚本。
+
+标签: `Procedural asset code` · `GLB export` · `Asset QA`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/tiago-xavier-braga/Meshsmith/tree/0b182b69864d1fc73c798d621783b3a47bc0067f) · [Pinned code license](https://github.com/tiago-xavier-braga/Meshsmith/blob/0b182b69864d1fc73c798d621783b3a47bc0067f/LICENSE) · [Pinned author documentation](https://github.com/tiago-xavier-braga/Meshsmith/blob/0b182b69864d1fc73c798d621783b3a47bc0067f/README.md)
+
+**[usd-gamebake](https://github.com/iamGeoWat/usd-gamebake)**
+
+作者描述全分辨参考、启发式几何/贴图检查、可选面向外部观察的隐藏面清理及 GLB/JSON 输出。作者验证仅 macOS arm64，Win/Linux/单精度未测。蒙皮/shape-key 网格不简化，内部可视资产需另行处理，样例仍有阴影瑕疵。仅作者指标，固定 push CI 无运行，不独立验证设备、引擎、现实 CAD 或物理安全。MIT 本源码及 godot-usd 固定上游 9c76c652...（Miguel de Icaza MIT），godot-cpp MIT、OpenUSD 修改 Apache TOST1.0、其他组件条款各自独立。未取得模型、文件、媒体、原生包或运行。
+
+标签: `Godot` · `OpenUSD-to-glTF` · `Asset QA`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/iamGeoWat/usd-gamebake/tree/e18e14c2b95bc6091a9024acd0a592ac68a2659f) · [Pinned code license](https://github.com/iamGeoWat/usd-gamebake/blob/e18e14c2b95bc6091a9024acd0a592ac68a2659f/LICENSE) · [Pinned author documentation](https://github.com/iamGeoWat/usd-gamebake/blob/e18e14c2b95bc6091a9024acd0a592ac68a2659f/README.md) · [Pinned third-party credit or source notice](https://github.com/iamGeoWat/usd-gamebake/blob/e18e14c2b95bc6091a9024acd0a592ac68a2659f/THIRD_PARTY.md)
+
+**[TAO - Scene Debug Viewer](https://github.com/maxartz15/SceneDebugViewer)**
+
+作者描述法线、UV 棋盘、overdraw、顶点色和纹素密度替代 shader 预设。属于编辑器可视诊断，非自动玩法 QA、GPU 正确性或生产性能认证。固定 push CI 无运行，现代渲染管线兼容未独立确认。总体 MIT 但有第三方例外：Ronja Böhringer triplanar CC BY4、Unity 文档 normals 与 Aras mip-level 例子另有来源，后两者权利未完全确认。未独立取得、重建或执行 shader、场景、游戏资产或媒体。
+
+标签: `Unity` · `Shader inspection` · `Visual QA`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/maxartz15/SceneDebugViewer/tree/1fbb10e6e703b02a7c8a48eb27b87b2d6c1dd498) · [Pinned code license](https://github.com/maxartz15/SceneDebugViewer/blob/1fbb10e6e703b02a7c8a48eb27b87b2d6c1dd498/LICENSE.md) · [Pinned author documentation](https://github.com/maxartz15/SceneDebugViewer/blob/1fbb10e6e703b02a7c8a48eb27b87b2d6c1dd498/README.md) · [Pinned third-party credit or source notice](https://github.com/maxartz15/SceneDebugViewer/blob/1fbb10e6e703b02a7c8a48eb27b87b2d6c1dd498/THIRD%20PARTY%20NOTICES.md)
+
+**[Godot Cinematic Camera System](https://github.com/Revnolion/Cinematic-Camera-Plugin)**
+
+固定 v3.0.0 作者 README 描述初始/默认、固定、跟随与路径追踪虚拟相机模式及编辑器触发警告。安装示例仍用较旧包名；未独立验证当前 build 兼容或相机行为。固定 push CI 无运行，MIT 源码；不暗示商业游戏关联，不控制现实相机或设备；未获取或运行音视频、包、资产、项目或运行时。
+
+标签: `Godot` · `Virtual cameras` · `2.5D game framing`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/Revnolion/Cinematic-Camera-Plugin/tree/4c3000774f75d7cea89388cce249dca12ce58080) · [Pinned code license](https://github.com/Revnolion/Cinematic-Camera-Plugin/blob/4c3000774f75d7cea89388cce249dca12ce58080/LICENSE) · [Pinned author documentation](https://github.com/Revnolion/Cinematic-Camera-Plugin/blob/4c3000774f75d7cea89388cce249dca12ce58080/README.md)
+
+**[Asset Factory · Blender-to-Godot](https://github.com/pnteja14/asset-factory)**
+
+作者提取自独立 3D 游戏项目，报告两批共处理 59 个资产。描述内容去重、失败隔离、Blender 网格归一化及生成 Godot 场景元数据；要求 Blender 3.6+ 和 Python。作者说明自动监视文件夹及同步使用背景；未访问或改动监视目录、云盘、文件、真实项目、资产或模型。固定 push CI 无运行，作者声明非独立就绪、引擎导入或性能。MIT 代码；模型输入及第三方素材权利独立。
+
+标签: `Blender` · `Godot` · `Batch asset processing`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/pnteja14/asset-factory/tree/f58f510b7c6264ce06463c52b0fa80f3ef788f95) · [Pinned code license](https://github.com/pnteja14/asset-factory/blob/f58f510b7c6264ce06463c52b0fa80f3ef788f95/LICENSE) · [Pinned author documentation](https://github.com/pnteja14/asset-factory/blob/f58f510b7c6264ce06463c52b0fa80f3ef788f95/README.md)
+
+**[Game Ready One-Click](https://github.com/Mavorklith/Game-Ready-One-Click)**
+
+作者要求 Blender 5.1+，报告 Windows Blender 5.1.2 测试。描述扫描审查、LOD/清理/碰撞辅助及导出报告；部分蒙皮与 shape-key 跳过，分数只反映 Blender 侧检查非引擎就绪，优化近似，不提供完整重拓扑/UV/烘焙/图集或动画清理。固定 push CI 无运行。根 GPLv3 文本核实，是否允许后续版本未知，仅公开维护账号署名。未取得或运行包、资产、报告、贴图、媒体或脚本。
+
+标签: `Blender` · `Static mesh review` · `Asset optimization`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/Mavorklith/Game-Ready-One-Click/tree/7a4db1891df7e781d0494c1fe76fb1600d570400) · [Pinned code license](https://github.com/Mavorklith/Game-Ready-One-Click/blob/7a4db1891df7e781d0494c1fe76fb1600d570400/LICENSE) · [Pinned author documentation](https://github.com/Mavorklith/Game-Ready-One-Click/blob/7a4db1891df7e781d0494c1fe76fb1600d570400/README.md)
+
+**[Scene Tools](https://github.com/fstxz/scene_tools)**
+
+作者说明贴面、吸附、多选、随机变换及区域填充；现阶段仅放置素材，不是玩法生成或自动关卡验证。固定推送 CI 无运行，未独立操作编辑器。MIT 文本未写版权人，按 fstxz 作者账号署名，不推断法律身份。作者截图中 KayKit City Builder Bits 并不随插件提供，资产权利独立。未取得截图、素材或运行。
+
+标签: `Godot` · `Level editing` · `Asset placement`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/fstxz/scene_tools/tree/03800bf2c68bd2c49e4502bba52a835e0db05f04) · [Pinned code license](https://github.com/fstxz/scene_tools/blob/03800bf2c68bd2c49e4502bba52a835e0db05f04/LICENSE.txt) · [Pinned author documentation](https://github.com/fstxz/scene_tools/blob/03800bf2c68bd2c49e4502bba52a835e0db05f04/README.md)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -7541,6 +7632,8 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 | [godot-agent-testing](https://github.com/Marv-Agent/godot-agent-testing) · 2026 | 面向 Godot 智能体的测试技能，提供加载检查、功能测试报告与资源并发保护。 | 工具与平台 | 代码开发 / 测试验证 |
 | [qa-game · testland](https://github.com/testland/qa) · 2026 | 面向 Unity、Unreal 与 Godot 的游戏测试编写技能包，涵盖场景设计、测试分类和基于证据的回归流程。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
 | [Keyframe Coach](https://github.com/Guilherme-M-Mateus/keyframe-coach) · 2026 | Claude Code 文本技能，用于规划、审查和导出 Blender 虚构游戏角色动画。 | 工具与平台 | 需求规划 / 美术资产 / 测试验证 |
+| [Blender Unreal Pipeline Skill](https://github.com/AiverReaver/blender-unreal-pipeline-skill) · 2026 | Claude Code 技能，记录 Blender 到 Unreal 游戏资产交接及验证流程。 | 工具与平台 | 需求规划 / 美术资产 / 测试验证 |
+| [Codex Godot Game Studio](https://github.com/jeffxuan/codex-godot-game-studio) · 2026 | 八项面向 Godot 的 Codex 技能及便携 Python 检查，服务游戏项目与发布证据。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -7608,6 +7701,18 @@ MIT v1.4.0 源码包含开发技能、发布前检查及网页试玩循环验证
 作者说明规划与复查工作流及只读审计脚本，可选 Blender MCP 属独立依赖。作者两组单次配对实验用 Claude Opus 5.5 与技能 v0.1.0；v0.2.0 未重新做该对比，模型/骨架范围窄、视觉质量仍不及人类动画师；作者报告额外轮次，不是基准。地面假设可能产生误报，六足及部分目标骨架未测试。固定 push CI 零次；作者审计测试文档不是成功 CI 或引擎导出验证。MIT 原创技能文本/代码，参考动画、资产、模型与宿主许可独立。未复制原动作，未取得或执行原生 Blender、技能安装、账号/API、图像、媒体、模型、脚本或项目变更。
 
 标签: `Claude Code` · `Blender` · `Animation review`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/Guilherme-M-Mateus/keyframe-coach/tree/9d21312d4984f78188b7317df74c1890f64df812) · [Pinned code license](https://github.com/Guilherme-M-Mateus/keyframe-coach/blob/9d21312d4984f78188b7317df74c1890f64df812/LICENSE) · [Pinned author documentation](https://github.com/Guilherme-M-Mateus/keyframe-coach/blob/9d21312d4984f78188b7317df74c1890f64df812/README.md)
+
+**[Blender Unreal Pipeline Skill](https://github.com/AiverReaver/blender-unreal-pipeline-skill)**
+
+作者记录 Blender 5.2.2 LTS、UE 5.8.3 实验的来源链接、资产导入导出、场景约定与验证证据。固定作者测试 39475357731、39475357452 的单元/结构与 JSON manifest 检查成功；README 明确自动化测试不覆盖 Blender/Unreal 行为。现场作者声明独立，未验证真实引擎等价、模型、物理/控制或实际场景。MIT 原技能/源码；所需 Blender/Unreal MCP 工具及宿主权利独立。未安装、写项目、取得 fixture/资产/媒体或执行脚本。
+
+标签: `Blender` · `Unreal Engine` · `Agent workflow`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/AiverReaver/blender-unreal-pipeline-skill/tree/b590525b58879189fa017d35860fa9a955a82df6) · [Pinned code license](https://github.com/AiverReaver/blender-unreal-pipeline-skill/blob/b590525b58879189fa017d35860fa9a955a82df6/LICENSE) · [Pinned author documentation](https://github.com/AiverReaver/blender-unreal-pipeline-skill/blob/b590525b58879189fa017d35860fa9a955a82df6/README.md) · [Exact author workflow result (not independently run)](https://github.com/AiverReaver/blender-unreal-pipeline-skill/actions/runs/39475357731) · [Exact author workflow result (not independently run)](https://github.com/AiverReaver/blender-unreal-pipeline-skill/actions/runs/39475357452)
+
+**[Codex Godot Game Studio](https://github.com/jeffxuan/codex-godot-game-studio)**
+
+作者的确定性策略游戏经验形成共用规则命令、种子模拟、内容验证及明确测试成功标准。固定作者 CI 33710480733、33710444697 两次成功，仅 Python 编译、工具测试、项目 fixture 审计、内容 fixture 校验及私密/生成文件排除，并未证明引擎运行或独立验证。MIT 源码；作者说明 Donchitos/Claude-Code-Game-Studios 的 MIT 打包灵感，不等于上游所有权；作者称不含游戏业务素材/数据。未访问本地项目、私密反馈或凭据，不安装执行或写入。
+
+标签: `Godot 4` · `Codex` · `Deterministic QA`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/jeffxuan/codex-godot-game-studio/tree/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213) · [Pinned code license](https://github.com/jeffxuan/codex-godot-game-studio/blob/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213/LICENSE) · [Pinned author documentation](https://github.com/jeffxuan/codex-godot-game-studio/blob/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213/README.md) · [Exact author workflow result (not independently run)](https://github.com/jeffxuan/codex-godot-game-studio/actions/runs/33710480733) · [Exact author workflow result (not independently run)](https://github.com/jeffxuan/codex-godot-game-studio/actions/runs/33710444697)
 
 </details>
 
@@ -7913,6 +8018,10 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Godot Autosim](https://github.com/applesnort/godot-autosim) · 2026 | Godot 4.6+ 基于适配器的虚构游戏仿真与平衡测试框架。 | 工具与平台 | 代码开发 / 测试验证 |
 | [Simple Testing Godot](https://github.com/accmltr/simple-testing-godot) · 2023 | 小型 Godot 4 编辑器单元测试插件，树状展示测试结果并自动刷新。 | 工具与平台 | 代码开发 / 测试验证 |
 | [Godot AI Test](https://github.com/shohu/godot-ai-test) · 2026 | 面向 AI 编程智能体的 GDScript 测试框架，提供结构化结果和截图差异检查。 | 工具与平台 | 代码开发 / 测试验证 |
+| [Profily](https://github.com/nodlag/profily) · 2026 | Godot 4.6 性能监视覆盖层，用于虚构游戏场景帧时间及资源检查。 | 工具与平台 | 代码开发 / 测试验证 / 运行时 AI |
+| [Game Dev for Hermes](https://github.com/123mikeyd/hermes-game-dev) · 2026 | 以 Godot 为主的 Hermes 社区插件，提供有边界的项目检查、素材清册与未执行验收清单。 | 工具与平台 | 需求规划 / 美术资产 / 测试验证 |
+| [SceneXRay](https://github.com/AndriiSviatenko/SceneXRay) · 2026 | Unity 编辑器内场景依赖图与引用质量门限。 | 工具与平台 | 场景 / 代码开发 / 测试验证 |
+| [AssetCoroner](https://github.com/vectorcmdr/AssetCoroner) · 2026 | 面向虚拟游戏素材元数据、变更审阅与 Unity 序列化 GUID 门限的 GitHub Action。 | 工具与平台 | 美术资产 / 代码开发 / 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -8391,6 +8500,30 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 作者面向标准 Godot 4.6+，文档包括 JSON 输出、无界面及可视测试模式、按测试文件进程隔离和可配像素差异。测试顺序非确定；截图基线依赖平台；作者称进程启动有开销。不同于仅编辑器单测；未申请或评估模型，亦未实际截图/运行。固定 push CI 无运行。MIT 源码；所提 GUT、gdUnit4、GodotEnv 权利独立。未取项目、截图、文件、包或模型数据，未运行。
 
 标签: `Godot` · `Visual regression` · `AI agent test support`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/shohu/godot-ai-test/tree/60e6459b5171e9f58112cb0732d1abff8ee8d39b) · [Pinned code license](https://github.com/shohu/godot-ai-test/blob/60e6459b5171e9f58112cb0732d1abff8ee8d39b/LICENSE) · [Pinned author documentation](https://github.com/shohu/godot-ai-test/blob/60e6459b5171e9f58112cb0732d1abff8ee8d39b/README.md)
+
+**[Profily](https://github.com/nodlag/profily)**
+
+固定作者 v1.0.3 以类型化 GDScript 实现 FPS/帧统计、内存及虚拟场景计数，是 Unity Graphy 的移植。RAM static 与 orphan 计数仅 debug，release 不可见；FPS 忽略初始 0.5 秒。作者描述冒烟与截图 probe，固定 push CI 无运行。原 Graphy 与移植 MIT；Roboto Apache2 独立。未独立测试，未取得或运行真实用户硬件记录、声音/生成音乐 demo、设备资料、截图、项目、包或脚本。
+
+标签: `Godot` · `Performance overlay` · `Virtual scene profiling`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/nodlag/profily/tree/c163a1f0f4198737c133d43a7c1b34baa129dad1) · [Pinned code license](https://github.com/nodlag/profily/blob/c163a1f0f4198737c133d43a7c1b34baa129dad1/LICENSE) · [Pinned author documentation](https://github.com/nodlag/profily/blob/c163a1f0f4198737c133d43a7c1b34baa129dad1/README.md) · [Pinned third-party credit or source notice](https://github.com/nodlag/profily/blob/c163a1f0f4198737c133d43a7c1b34baa129dad1/addons/profily/LICENSE.md)
+
+**[Game Dev for Hermes](https://github.com/123mikeyd/hermes-game-dev)**
+
+作者说明仅标准库、只读 handler、明确项目路径、有限扫描及基于扩展名/哈希的审计。不是引擎或编辑器桥，不能校验模型/骨骼/权利、自动试玩或运行。返回路径元数据可能提供给配置模型，名称排除不等于沙盒；技能中的写入/启动/发布另须授权。作者固定 CI 52081424759 的九个隔离标准库测试 job 成功（Linux/macOS/Windows × Python 3.10/3.12/3.14）；未独立运行或安装。MIT 作者源码，宿主和底层素材独立。未读真实项目或记录，不调用 API、不开媒体。
+
+标签: `Hermes Agent` · `Game project audit` · `Acceptance checklist`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/123mikeyd/hermes-game-dev/tree/c7ab02b29266e6126943e9258004d81ee27555a5) · [Pinned code license](https://github.com/123mikeyd/hermes-game-dev/blob/c7ab02b29266e6126943e9258004d81ee27555a5/LICENSE) · [Pinned author documentation](https://github.com/123mikeyd/hermes-game-dev/blob/c7ab02b29266e6126943e9258004d81ee27555a5/README.md) · [Exact author workflow result (not independently run)](https://github.com/123mikeyd/hermes-game-dev/actions/runs/52081424759)
+
+**[SceneXRay](https://github.com/AndriiSviatenko/SceneXRay)**
+
+作者说明序列化引用、UnityEvent 链接、资产依赖、环与缺失引用检查、可选代码查找、场景 diff 及 batchmode 报告。默认排除 Transform/内建资源及若干组件；启发式不代表完整语义覆盖。作者称验证 Unity 6000.0.62f1、6000.5.6f1 并列 23 个仓库 EditMode 测试，固定 push CI 无运行。Fix Missing 可改引用，导出/设置可写；未触及项目、修复、编辑器或 CLI。MIT 作者源码，Unity 宿主独立，未获取游戏/媒体/数据。
+
+标签: `Unity` · `Scene dependencies` · `Reference QA`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/AndriiSviatenko/SceneXRay/tree/685bd2a6713d54754e0ca0dc5153df0301325803) · [Pinned code license](https://github.com/AndriiSviatenko/SceneXRay/blob/685bd2a6713d54754e0ca0dc5153df0301325803/LICENSE) · [Pinned author documentation](https://github.com/AndriiSviatenko/SceneXRay/blob/685bd2a6713d54754e0ca0dc5153df0301325803/README.md)
+
+**[AssetCoroner](https://github.com/vectorcmdr/AssetCoroner)**
+
+作者说明从 Git 树元数据清点、文件体积/LFS 建议、PR 差值及变更的 Unity 文本场景/prefab 引用检测。该检查不能读二进制序列化，不证明资产视觉品质。固定作者 CI 25683571482 Build & Test 成功；文档工作流 25683571471 构建并发布作者文档，并非游戏运行。Action 能发布 PR 评论/check 并可选提交报告；未用令牌、启用、写 GitHub 或访问真实项目/素材。MIT 源码，依赖/宿主与原素材权利独立。
+
+标签: `GitHub Actions` · `Unity` · `Asset repository QA`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/vectorcmdr/AssetCoroner/tree/c4d99f70a05e77814f18bd18b39817130b1f314c) · [Pinned code license](https://github.com/vectorcmdr/AssetCoroner/blob/c4d99f70a05e77814f18bd18b39817130b1f314c/LICENSE) · [Pinned author documentation](https://github.com/vectorcmdr/AssetCoroner/blob/c4d99f70a05e77814f18bd18b39817130b1f314c/README.md) · [Exact author workflow result (not independently run)](https://github.com/vectorcmdr/AssetCoroner/actions/runs/25683571471) · [Exact author workflow result (not independently run)](https://github.com/vectorcmdr/AssetCoroner/actions/runs/25683571482)
 
 **[Tiled](https://www.mapeditor.org/)**
 

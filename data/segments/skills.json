@@ -493,5 +493,100 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "blender-unreal-pipeline-skill-aiverreaver",
+    "name": "Blender Unreal Pipeline Skill",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Claude Code skill documenting a Blender-to-Unreal game asset handoff and verification workflow.",
+    "detail": "Author documents source-linked asset export/import, scene conventions and verification receipts from stated Blender 5.2.2 LTS and UE 5.8.3 experiments. Exact author tests 39475357731 and 39475357452 succeed on unit/structure and JSON manifest checks; README explicitly excludes Blender/Unreal behavior from automated tests. Live author statements separate, no independent engine parity, model, physics/control or actual scene tested. MIT original skill/source; required Blender/Unreal MCP tools and host rights separate. No installation, project writes, fixtures, assets, media or scripts executed.",
+    "url": "https://github.com/AiverReaver/blender-unreal-pipeline-skill",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/AiverReaver/blender-unreal-pipeline-skill/tree/b590525b58879189fa017d35860fa9a955a82df6"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/AiverReaver/blender-unreal-pipeline-skill/blob/b590525b58879189fa017d35860fa9a955a82df6/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/AiverReaver/blender-unreal-pipeline-skill/blob/b590525b58879189fa017d35860fa9a955a82df6/README.md"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/AiverReaver/blender-unreal-pipeline-skill/actions/runs/39475357731"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/AiverReaver/blender-unreal-pipeline-skill/actions/runs/39475357452"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Unreal Engine",
+      "Agent workflow"
+    ],
+    "stages": [
+      "plan",
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "codex-godot-game-studio-jeffxuan",
+    "name": "Codex Godot Game Studio",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Eight Godot-focused Codex skills plus portable Python checks for game project and release verification.",
+    "detail": "Author's deterministic strategy game experience informs shared rule commands, seeded simulation, content validation and explicit test success criteria. Two exact author workflows 33710480733 and 33710444697 pass Python compilation, tool tests, fixture project audit, content fixture validation and private/generated-file exclusion; no demonstrated game-engine runtime or independent verification. MIT code; author credits Donchitos/Claude-Code-Game-Studios MIT inspiration for packaging, not ownership of upstream; game-specific assets/data absent by author statement. No local project, private feedback, credentials, scripts, installation or writes.",
+    "url": "https://github.com/jeffxuan/codex-godot-game-studio",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/jeffxuan/codex-godot-game-studio/tree/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/jeffxuan/codex-godot-game-studio/blob/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/jeffxuan/codex-godot-game-studio/blob/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213/README.md"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/jeffxuan/codex-godot-game-studio/actions/runs/33710480733"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/jeffxuan/codex-godot-game-studio/actions/runs/33710444697"
+      }
+    ],
+    "tags": [
+      "Godot 4",
+      "Codex",
+      "Deterministic QA"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

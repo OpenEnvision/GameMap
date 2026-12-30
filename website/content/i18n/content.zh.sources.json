@@ -23461,5 +23461,116 @@
   "resource:vfx-texture-lab-pudinkiller": {
     "summary": "87995f2c1db28590cb9e6e13daedca99536da2f72e5d0a19241619e35758efc0",
     "detail": "e2fcc05dc04d393aa7a97904c8f95088c5872ba1f82f7bc9e3f96c48599e786e"
+  },
+  "paper:paper-arxiv-2103-03997": {
+    "description": "f3a86bfbd867b7e2008456648f7b39176e5c5689d9eb2e8c3aa050870bb004a6",
+    "classification": "b477304b1934260d110037a318277148fc5d5ed47214b1bb355aa6f90632ae6f",
+    "topics": "b1d4d728d3e05519e1b2d90537e9b4a2e86681bf44ced57a6e6d626bb4e2b76b"
+  },
+  "paper:paper-arxiv-2612-41781": {
+    "description": "f5f6eb1a0588f822df0f598f150734df9b3647b56e3c46a57a78cd0a21c173f1",
+    "classification": "2d22aca6dcab0eaa92980a6f7fa9921fc9bb47578f10354b6f454471b47c7b6f",
+    "topics": "42f088bce1bb43d089909f13cbcb50ce2a21c15cf5ac5b991b9cdba4e7233054"
+  },
+  "paper:paper-doi-10-1007-s11042-025-20899-8": {
+    "description": "684ec52003160ebdb4d2aa6dd0984262ef34714571f479386c390760436b600f",
+    "classification": "2bb31a2f0755712fd878fe644212c40e8f8eb0ca15ae8c070252c4f761f3c99b",
+    "topics": "9900c5c51e00e08105ffdff77f3c48f158affa96ca209268205d2e4acfb263b7"
+  },
+  "paper:paper-doi-10-1109-tg-2019-2910248": {
+    "description": "5d8920ad875bfc1745fb43a1318f26eb3341182b719b3b6c0b4b875bd480cfc9",
+    "classification": "aec119bfd0b3fb2a5a0fad90654b4edfbdd848c41d0bb665642d5ba2b1bcbd55",
+    "topics": "f341617a1e535103a8c63a7e864cb4c7ea1a6116ae989cec427d741e0c8849ae"
+  },
+  "paper:paper-doi-10-26503-dl-v2019i1-1077": {
+    "description": "e0b4d569930ee105e07427478610eb31a15c2cb0e609dd7e109136925b563ce8",
+    "classification": "05d4652883f59ffba86298716b38e7b799f3ca93ac99dd8a2632f41d1c992eae",
+    "topics": "b10ed486564240d73bbe4db78f25322ecf50acdf83c71b9349c78213a84992e3"
+  },
+  "paper:paper-doi-10-1109-vs-games-2013-6624223": {
+    "description": "ad8f2423cbbd9f26ae1d54d64e3e9898758e9a374cc237654deff39b75d33087",
+    "classification": "320aaf6a4d26a66442563dbc26ddfef1c69355bbc638c5dab0cf70b8eb75d8c3",
+    "topics": "0e57795f72c853c09576a6313485e2b58c9163145c59da207e18a2522bc095f0"
+  },
+  "paper:paper-doi-10-1145-3623504-3623570": {
+    "description": "9a60a6234503698229f9272bf8d963b04c53088aba46406cc06b9caf7c466e47",
+    "classification": "f8ad9b34ea6ecbab340a5f8483c1b23d02eb95c924b35fcd8f2c17017b5609de",
+    "topics": "5a6cf2b964bdddfde9aa1ae48db7ce49e8d223d3b1afcb28f4084d2635c2a3d2"
+  },
+  "resource:nexus-vertex-painter-undomick": {
+    "summary": "63e880aacae4df0e738ecacc38910bbe265de25cb1d9bb589db14161bfe517bb",
+    "detail": "33b40cb7718f6a7c19939eb115bcc36a6e9b9b16204da6302f06df58b3a47f70"
+  },
+  "resource:ui-motion-toolkit-delaruno20": {
+    "summary": "51e4206e70d99308c22bfbf779f62780f6181d591f00e2f861a1cb55855d2ce6",
+    "detail": "deadf294ec73f1ac754f67e6c76176a5e872b112fbcdb28bcf507e614b635f0c"
+  },
+  "resource:web3d-asset-compiler-arafaykhalid": {
+    "summary": "8a0835a44408598792fe2b3e9c24bd16743a336fc0d2a6716dd8b18407067aea",
+    "detail": "5667fc98d7a63e414134001990c890c3d7d6b3ae87dc1684092ebdd5137036ec"
+  },
+  "resource:blender-unreal-pipeline-skill-aiverreaver": {
+    "summary": "a30fdb8bd24d27c3b727b96d3c56fb04f0064c8518ba4e2e17e4822f876447c7",
+    "detail": "ee897e1e411fa4bd4e660f1d6b33647602bc16f8215110f169ee65f0f95f3efc"
+  },
+  "resource:blockout-studio-estapestudio": {
+    "summary": "b01f8dc04e158a06ce9e86c3c786382a122fe6ea95613335c3c790a3cd7e9833",
+    "detail": "8b33948f21ce6fdafa8ce99033e17440e51ebceb6129339b44df0000f4297d12"
+  },
+  "resource:scourge-descent-asset-pipeline-barissabuncular": {
+    "summary": "5c73ab963ecef70bcd9a49970aae882c67983891253d22411c9f4b195262a46a",
+    "detail": "891d18254e6f900f49b6ac465a02c430d0b0f5723a3391b025ce821806cbe1eb"
+  },
+  "resource:ghost-3d-kit-ghostchatdev": {
+    "summary": "453c3d656f1ccd6ebf24f8f9e829080ba5e8cf8871f1625f2477b5d3431d3052",
+    "detail": "ba39127cccce8f6ffefda7bb366e8048b6e2bbb3719eeffd44268ea27a82f6be"
+  },
+  "resource:meshsmith-tiago-xavier-braga": {
+    "summary": "7888717d66795ed37bdff4f3702125b1dc488826db03620d70ac5274d2c5a981",
+    "detail": "8b29a17166cccc5de10dcd4ad26c531e481dbe598637f01e23ff0282bc7cc48b"
+  },
+  "resource:usd-gamebake-iamgeowat": {
+    "summary": "7f31cb7bf8edfaf34ec0224f88695c96f9ad8363701a3737daede45786152309",
+    "detail": "dde701314eeae245d5b1b8856f7ca2069ab04f23646faf60d2b35c9aafb153ef"
+  },
+  "resource:tao-scene-debug-viewer-maxartz15": {
+    "summary": "346367e27b8731230f559857a775b1f67661533361e7dd72c1e2dae5e765d948",
+    "detail": "9b444874eb4a28129bb44a8bd9fb2d463471738402be226e2eb742cb0d6d8af9"
+  },
+  "resource:cinematic-camera-system-revnolion": {
+    "summary": "6154bb80470c25ad57f56178694380b5f7dbd5633c258135e72296cc811cd974",
+    "detail": "fcd49ccef5464e2b80f6068ff8ef927b290d8a26e1c92aef546c58d704dcd31f"
+  },
+  "resource:profily-nodlag": {
+    "summary": "5112124b815af22fec886633a38505c60d55af1520871b12975a0f817d5491f6",
+    "detail": "bc370fa069a9191e3c989120708d7eb58e0dace75588c9d81e2f06625825cde1"
+  },
+  "resource:asset-factory-pnteja14": {
+    "summary": "5d39dd5d20b12c8e19d8a20d3a09e3c45c1521d291a9112fbdb9fae27953fce2",
+    "detail": "9bc958616b7f98b479dbf45bec28582b3efb96582e28206ae344a3f5f23a45a0"
+  },
+  "resource:game-ready-one-click-mavorklith": {
+    "summary": "a869598a7eee706903f1e4e89573fc3edd721857790f286911817e33cc65d3df",
+    "detail": "54d6971a77ad1e4496bc0b9e543ae99d5b33acebcaa0640f6902d1277529c20a"
+  },
+  "resource:scene-tools-fstxz": {
+    "summary": "93527337776420e806d94409c1dc3098cf838238e2fb474c08cf34317a62917f",
+    "detail": "d62269412f0e5574a2a358bc7891bcd8587a4875906feeadf8068328f290808e"
+  },
+  "resource:codex-godot-game-studio-jeffxuan": {
+    "summary": "23d9e102baf2ff6cbfab0ae57f5677f48aa5df31ad5ad7cad8ccc338f0877d66",
+    "detail": "e51903fb52e60f9226b8db463c6c377e5f48a449694dbf533a9eb18db4c8b9fa"
+  },
+  "resource:game-dev-for-hermes-123mikeyd": {
+    "summary": "96b2c13c3527390cd2be53d366c3214ec3f42b23cf3a428a30072e59725f26ed",
+    "detail": "0ff352b0c6aae48622bd2b411cfd729388ea7bd64ec66d554f1e7ac933796ee7"
+  },
+  "resource:scenexray-andriisviatenko": {
+    "summary": "d1d536b1e2868b79c07803f71ad114da4dd9fc348d60c42acee2b37613bbd9df",
+    "detail": "5b341345ea65578f21c49ff055140dce245ac9aab466edea8fc42f91d3d279ff"
+  },
+  "resource:assetcoroner-vectorcmdr": {
+    "summary": "14e14079b3b994a8c47af6da2c27f8448864370fdcaf86b6a36807c8a22f586b",
+    "detail": "3d1f8dd3f8835a9c0269621a951563204b55c5b8e66101e22d114891b4a8d652"
   }
 }

@@ -4279,5 +4279,81 @@
   "resource:vfx-texture-lab-pudinkiller": {
     "summary": "早期 Unity 6+ 编辑器贴图工具，支持操作堆栈、遮罩、渐变和通道打包。",
     "detail": "作者描述对比度、色带、阈值和遮罩批处理、通道打包及 linear/sRGB 输出、PNG/EXR 导出。明确早期发布，非完整材质系统替代；覆盖模式具破坏性，备份尚属计划。不同于 companion VFX Mesh Lab 的网格几何流程。固定 push CI 无运行；未独立验证 GPU 性能、视觉质量、输出等价性或 Unity 集成。MIT 源码；输入贴图及输出权利独立。未写项目、取得素材/媒体或运行编辑器、代码。"
+  },
+  "resource:nexus-vertex-painter-undomick": {
+    "summary": "Godot 编辑器插件，面向虚拟 3D 游戏网格的顶点颜色绘制及程序遮罩。",
+    "detail": "作者目标 Godot 4.6+，描述笔刷/程序遮罩、预览、颜色迁移、烘焙与撤销重做；GDExtension 原生层及 GDScript 回退。固定作者构建 32023919585 与发布 32024120460 中 Linux/Windows/macOS 及 godot-cpp jobs 成功，细化步骤不可见。另两个固定 stale.yml workflow 32024118204、32023918250 失败，如实保留，不推断原因或测试。是构建/发布证据非实际编辑/GPU 验证。MIT 代码；Godot 引擎、godot-cpp MIT 独立。未取得项目、原生包、资产或媒体，未执行编辑器。"
+  },
+  "resource:ui-motion-toolkit-delaruno20": {
+    "summary": "Unity UI Toolkit 的 Timeline 可复用界面动效制作流程。",
+    "detail": "固定 v1.0.0 作者描述组合可复用 timeline、从玩法/UI 代码触发 VisualElement 动画。作者只测试 Unity 6000.6.0f1，其他 Unity 6 未测；文档列 EditMode 测试，固定 push CI 无运行。固定第三方声明列 MedievalSharp（wmk69）及 Manufacturing Consent（项目作者）OFL 1.1、独立 Miha Krajnc UI Toolkit Timeline MIT、Unity Timeline 包许可，商业 UI 美术明确未纳入。未取得项目、包、字体、资产或媒体，也未执行。"
+  },
+  "resource:web3d-asset-compiler-arafaykhalid": {
+    "summary": "Blender Web 3D 资产管线，结合贴图/光照烘焙、网格优化与分离式动画导出。",
+    "detail": "固定 v1.1.0 作者描述图集/UV 烘焙与 Three.js/R3F Web 资产输出。固定作者 CI 37075779661 validate-and-build 成功：Blender manifest、本机固定路径检查、真实 Blender 端到端测试、真实 UI 布局绘制、Web 导出样例类型检查及打包。下载 Blender 因缓存跳过；未独立验证浏览器游戏播放、大场景性能或设备。GPL3+ 源码许可声明链接官方条款；Blender exporter GPL、Three.js MIT、可选 Draco Apache2 与外部 UVPackmaster 独立，文档有原生回退。未取包、图、模型或媒体，不执行。"
+  },
+  "resource:blender-unreal-pipeline-skill-aiverreaver": {
+    "summary": "Claude Code 技能，记录 Blender 到 Unreal 游戏资产交接及验证流程。",
+    "detail": "作者记录 Blender 5.2.2 LTS、UE 5.8.3 实验的来源链接、资产导入导出、场景约定与验证证据。固定作者测试 39475357731、39475357452 的单元/结构与 JSON manifest 检查成功；README 明确自动化测试不覆盖 Blender/Unreal 行为。现场作者声明独立，未验证真实引擎等价、模型、物理/控制或实际场景。MIT 原技能/源码；所需 Blender/Unreal MCP 工具及宿主权利独立。未安装、写项目、取得 fixture/资产/媒体或执行脚本。"
+  },
+  "resource:blockout-studio-estapestudio": {
+    "summary": "具原生加速的虚构游戏关卡白盒编辑器，包含 CSG 建模及作者描述的内部试玩。",
+    "detail": "固定作者文档描述虚拟原语、可编辑 CSG 和资产流程及第一人称游戏原型，采用 .NET10/Photino、Three.js 与 C++20 原生加速。25 套内部测试/诊断仅作者描述；固定 push CI 无运行，未独立验证平台、GPU、文件导入、物理、真实建筑安全或试玩。MPL 2.0 文件级源码义务；Photino、Vulkan SDK、Three.js、.NET 独立上游条款。仅公开仓库账号署名；未取原生包、场景/音频/媒体、项目，也未执行。"
+  },
+  "resource:scourge-descent-asset-pipeline-barissabuncular": {
+    "summary": "作者 Godot 项目提取的方向性 3D 渲染精灵及视觉资产 QA 生产参考脚本。",
+    "detail": "作者案例描述无界面 Blender 转换、校准方向性精灵渲染及 Godot 接地、取景和外观检查。作者报告修正最高约 15px 接地误差及 16 套渲染 rig 曝光一致化，未独立验证。脚本明确依赖私有游戏项目，非开箱即用；付费/第三方资产包不可再分发且源素材缺失。固定 push CI 无运行。MIT 仅参考脚本。未联系私有游戏、访问素材/包、玩家记录、媒体，也未执行。"
+  },
+  "resource:ghost-3d-kit-ghostchatdev": {
+    "summary": "离线优先的游戏资产 brief 校验、确定性计划、manifest 验证及可选本地 Blender 程序资产管线。",
+    "detail": "作者要求 Python3.11+；mock provider 明确不伪造 GLB，几何检查跳过且 readiness unverified。固定作者 CI 51276151055 Python3.11/3.13 测试、CLI 临时工作区冒烟成功，另有真实 bpy PyPI 宝箱生成/check job 成功。作者称 Linux bpy5.3 验证，未测完整 Blender 应用。截图 workflow 51276150994 跳过 app build/test 与数据库，非游戏证据且未取图。可选 Scenario 服务未验证。MIT 源码；未触付费 API、模型、媒体、runtime、产物或写项目。"
+  },
+  "resource:meshsmith-tiago-xavier-braga": {
+    "summary": "本地代码建模研究管线，从描述或参考逐步制作虚构游戏道具和模块网格。",
+    "detail": "作者描述本地代码生成几何、贴图/UV、对比与验证、GLB master 与 FBX/OBJ 回读校验。作者称 F0–F6 完成但 F3 部分（5 个参考中 4 个），可选 TripoSR 未纳入、实际引擎导入 F7 未完成。固定 push CI 无运行；未独立确认渲染/引擎兼容、模型性能或输出质量。MIT 原代码；Wikimedia Commons 参考照各自许可独立且未获取。未取得照片、模型、媒体、包或调用服务/脚本。"
+  },
+  "resource:usd-gamebake-iamgeowat": {
+    "summary": "利用 Godot patched importer 与质量门限的虚拟游戏道具 USD 转 glTF 网格优化管线。",
+    "detail": "作者描述全分辨参考、启发式几何/贴图检查、可选面向外部观察的隐藏面清理及 GLB/JSON 输出。作者验证仅 macOS arm64，Win/Linux/单精度未测。蒙皮/shape-key 网格不简化，内部可视资产需另行处理，样例仍有阴影瑕疵。仅作者指标，固定 push CI 无运行，不独立验证设备、引擎、现实 CAD 或物理安全。MIT 本源码及 godot-usd 固定上游 9c76c652...（Miguel de Icaza MIT），godot-cpp MIT、OpenUSD 修改 Apache TOST1.0、其他组件条款各自独立。未取得模型、文件、媒体、原生包或运行。"
+  },
+  "resource:tao-scene-debug-viewer-maxartz15": {
+    "summary": "Unity 编辑器场景诊断工具，以替代 shader 查看虚拟网格和材质属性。",
+    "detail": "作者描述法线、UV 棋盘、overdraw、顶点色和纹素密度替代 shader 预设。属于编辑器可视诊断，非自动玩法 QA、GPU 正确性或生产性能认证。固定 push CI 无运行，现代渲染管线兼容未独立确认。总体 MIT 但有第三方例外：Ronja Böhringer triplanar CC BY4、Unity 文档 normals 与 Aras mip-level 例子另有来源，后两者权利未完全确认。未独立取得、重建或执行 shader、场景、游戏资产或媒体。"
+  },
+  "resource:cinematic-camera-system-revnolion": {
+    "summary": "Godot 4.x 虚拟 2.5D 电影感相机插件，支持基于触发器的取景切换。",
+    "detail": "固定 v3.0.0 作者 README 描述初始/默认、固定、跟随与路径追踪虚拟相机模式及编辑器触发警告。安装示例仍用较旧包名；未独立验证当前 build 兼容或相机行为。固定 push CI 无运行，MIT 源码；不暗示商业游戏关联，不控制现实相机或设备；未获取或运行音视频、包、资产、项目或运行时。"
+  },
+  "resource:profily-nodlag": {
+    "summary": "Godot 4.6 性能监视覆盖层，用于虚构游戏场景帧时间及资源检查。",
+    "detail": "固定作者 v1.0.3 以类型化 GDScript 实现 FPS/帧统计、内存及虚拟场景计数，是 Unity Graphy 的移植。RAM static 与 orphan 计数仅 debug，release 不可见；FPS 忽略初始 0.5 秒。作者描述冒烟与截图 probe，固定 push CI 无运行。原 Graphy 与移植 MIT；Roboto Apache2 独立。未独立测试，未取得或运行真实用户硬件记录、声音/生成音乐 demo、设备资料、截图、项目、包或脚本。"
+  },
+  "resource:asset-factory-pnteja14": {
+    "summary": "通用化本地管线，用于清理游戏道具网格、生成 LOD 并制作 Godot 场景。",
+    "detail": "作者提取自独立 3D 游戏项目，报告两批共处理 59 个资产。描述内容去重、失败隔离、Blender 网格归一化及生成 Godot 场景元数据；要求 Blender 3.6+ 和 Python。作者说明自动监视文件夹及同步使用背景；未访问或改动监视目录、云盘、文件、真实项目、资产或模型。固定 push CI 无运行，作者声明非独立就绪、引擎导入或性能。MIT 代码；模型输入及第三方素材权利独立。"
+  },
+  "resource:game-ready-one-click-mavorklith": {
+    "summary": "Blender 侧边栏工作流，用于静态游戏网格技术准备和审查。",
+    "detail": "作者要求 Blender 5.1+，报告 Windows Blender 5.1.2 测试。描述扫描审查、LOD/清理/碰撞辅助及导出报告；部分蒙皮与 shape-key 跳过，分数只反映 Blender 侧检查非引擎就绪，优化近似，不提供完整重拓扑/UV/烘焙/图集或动画清理。固定 push CI 无运行。根 GPLv3 文本核实，是否允许后续版本未知，仅公开维护账号署名。未取得或运行包、资产、报告、贴图、媒体或脚本。"
+  },
+  "resource:scene-tools-fstxz": {
+    "summary": "Godot 4.5+ 编辑器中以 PackedScene 组装虚拟 3D 关卡的放置工具。",
+    "detail": "作者说明贴面、吸附、多选、随机变换及区域填充；现阶段仅放置素材，不是玩法生成或自动关卡验证。固定推送 CI 无运行，未独立操作编辑器。MIT 文本未写版权人，按 fstxz 作者账号署名，不推断法律身份。作者截图中 KayKit City Builder Bits 并不随插件提供，资产权利独立。未取得截图、素材或运行。"
+  },
+  "resource:codex-godot-game-studio-jeffxuan": {
+    "summary": "八项面向 Godot 的 Codex 技能及便携 Python 检查，服务游戏项目与发布证据。",
+    "detail": "作者的确定性策略游戏经验形成共用规则命令、种子模拟、内容验证及明确测试成功标准。固定作者 CI 33710480733、33710444697 两次成功，仅 Python 编译、工具测试、项目 fixture 审计、内容 fixture 校验及私密/生成文件排除，并未证明引擎运行或独立验证。MIT 源码；作者说明 Donchitos/Claude-Code-Game-Studios 的 MIT 打包灵感，不等于上游所有权；作者称不含游戏业务素材/数据。未访问本地项目、私密反馈或凭据，不安装执行或写入。"
+  },
+  "resource:game-dev-for-hermes-123mikeyd": {
+    "summary": "以 Godot 为主的 Hermes 社区插件，提供有边界的项目检查、素材清册与未执行验收清单。",
+    "detail": "作者说明仅标准库、只读 handler、明确项目路径、有限扫描及基于扩展名/哈希的审计。不是引擎或编辑器桥，不能校验模型/骨骼/权利、自动试玩或运行。返回路径元数据可能提供给配置模型，名称排除不等于沙盒；技能中的写入/启动/发布另须授权。作者固定 CI 52081424759 的九个隔离标准库测试 job 成功（Linux/macOS/Windows × Python 3.10/3.12/3.14）；未独立运行或安装。MIT 作者源码，宿主和底层素材独立。未读真实项目或记录，不调用 API、不开媒体。"
+  },
+  "resource:scenexray-andriisviatenko": {
+    "summary": "Unity 编辑器内场景依赖图与引用质量门限。",
+    "detail": "作者说明序列化引用、UnityEvent 链接、资产依赖、环与缺失引用检查、可选代码查找、场景 diff 及 batchmode 报告。默认排除 Transform/内建资源及若干组件；启发式不代表完整语义覆盖。作者称验证 Unity 6000.0.62f1、6000.5.6f1 并列 23 个仓库 EditMode 测试，固定 push CI 无运行。Fix Missing 可改引用，导出/设置可写；未触及项目、修复、编辑器或 CLI。MIT 作者源码，Unity 宿主独立，未获取游戏/媒体/数据。"
+  },
+  "resource:assetcoroner-vectorcmdr": {
+    "summary": "面向虚拟游戏素材元数据、变更审阅与 Unity 序列化 GUID 门限的 GitHub Action。",
+    "detail": "作者说明从 Git 树元数据清点、文件体积/LFS 建议、PR 差值及变更的 Unity 文本场景/prefab 引用检测。该检查不能读二进制序列化，不证明资产视觉品质。固定作者 CI 25683571482 Build & Test 成功；文档工作流 25683571471 构建并发布作者文档，并非游戏运行。Action 能发布 PR 评论/check 并可选提交报告；未用令牌、启用、写 GitHub 或访问真实项目/素材。MIT 源码，依赖/宿主与原素材权利独立。"
   }
 }

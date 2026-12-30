@@ -222,6 +222,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | AnimationUI (Unity) | Dhafin Fawwaz Ikramullah | creator | [Primary source](https://github.com/DhafinFawwaz/Unity-AnimationUI/blob/7d1a940e3e794c4031b650c7fb3db651b79d3e28/LICENSE) | No published project mark | Maintainer name only |
 | Blobsmith Autotile Wirer | Leonardo Baray Machado | creator | [Primary source](https://github.com/leobaray/blobsmith-autotile-wirer/blob/61910ec9ef8268ab7b3eb9c3505f102209dfd103/LICENSE) | No published project mark | Maintainer name only |
 | Godotion | Kyle Touchet | creator | [Primary source](https://github.com/TheSandemon/godotion/blob/eb79f8812f72dbeb3776f6ef67fec28b44491e8c/LICENSE) | No published project mark | Maintainer name only |
+| UI Motion Toolkit | Delaruno20 | creator | [Primary source](https://github.com/Delaruno20/ui-motion-toolkit/blob/1f83f179e96fc524121253a663f9140b87f7be63/LICENSE.md) | No published project mark | Maintainer name only |
+| Scourge Descent · 3D-to-Sprite Asset Pipeline | Barış Sabuncular | creator | [Primary source](https://github.com/barissabuncular/game-asset-pipeline/blob/2d14599c702f432af31ce8dea004c43bcde2b12a/LICENSE) | No published project mark | Maintainer name only |
 | PixelLab AI Agent Toolkit | PixelLab | brand | [Primary source](https://www.pixellab.ai/mcp) | [Original image](https://avatars.githubusercontent.com/u/151592092?v=4) | <code>logos/pixellab-c3af2d8508f8.png</code> |
 | Agent Sprite Forge | 0x0funky | creator | [Primary source](https://github.com/0x0funky/agent-sprite-forge) | No published project mark | Maintainer name only |
 | LDtk · Turn a painted grid into tiles | Deepnight Games / LDtk | brand | [Primary source](https://ldtk.io/docs/general/auto-layers/) | [Original image](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
@@ -614,6 +616,17 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Animation Event Viewer | Thanut Panichyotai | creator | [Primary source](https://github.com/LuviKunG/AnimationEventViewer/blob/ec05669bb141d9787a254a977cc49edc2d5d666b/LICENSE.md) | No published project mark | Maintainer name only |
 | EasyMesh Batch Exporter | Bradley Walker | creator | [Primary source](https://github.com/speculative-artefact/easymesh_batch_exporter/blob/3e209e504616f84c2cedaeb50b7eadce49b19ad2/blender_manifest.toml) | No published project mark | Maintainer name only |
 | VFX Texture Lab | PudinKiller | creator | [Primary source](https://github.com/PudinKiller/VFXTextureLab/blob/03adc49e5c4c89e4cc16663670245b0ac03d733e/LICENSE.md) | No published project mark | Maintainer name only |
+| Nexus Vertex Painter | Michael Kulzer | creator | [Primary source](https://github.com/undomick/godot-nexus-vertex-painter/blob/705db59d426e62d1b2e7e27f65c5adcecf68c2a3/LICENSE) | No published project mark | Maintainer name only |
+| Web3D Asset Compiler | Abdul Rafay Khalid | creator | [Primary source](https://github.com/ARafaykhalid/web3d-asset-compiler/blob/6f5f59be37d8942d4886d7d4aabed6e2e2e9e0c6/LICENSE) | No published project mark | Maintainer name only |
+| Blockout Studio | estapestudio | creator | [Primary source](https://github.com/estapestudio/Blockout_Studio) | No published project mark | Maintainer name only |
+| Ghost 3D Kit | GhostChatDev | creator | [Primary source](https://github.com/GhostChatDev/ghost-3d-kit/blob/523866ac04608c40d5c6960b0c2637f58ab35ece/LICENSE) | No published project mark | Maintainer name only |
+| Meshsmith | Tiago Xavier | creator | [Primary source](https://github.com/tiago-xavier-braga/Meshsmith/blob/0b182b69864d1fc73c798d621783b3a47bc0067f/LICENSE) | No published project mark | Maintainer name only |
+| usd-gamebake | Xikai Liu | creator | [Primary source](https://github.com/iamGeoWat/usd-gamebake/blob/e18e14c2b95bc6091a9024acd0a592ac68a2659f/LICENSE) | No published project mark | Maintainer name only |
+| TAO - Scene Debug Viewer | Tech Art Outsource | creator | [Primary source](https://github.com/maxartz15/SceneDebugViewer/blob/1fbb10e6e703b02a7c8a48eb27b87b2d6c1dd498/LICENSE.md) | No published project mark | Maintainer name only |
+| Godot Cinematic Camera System | Revnolion | creator | [Primary source](https://github.com/Revnolion/Cinematic-Camera-Plugin/blob/4c3000774f75d7cea89388cce249dca12ce58080/LICENSE) | No published project mark | Maintainer name only |
+| Asset Factory · Blender-to-Godot | Teja Pemmasani Nagaraj | creator | [Primary source](https://github.com/pnteja14/asset-factory/blob/f58f510b7c6264ce06463c52b0fa80f3ef788f95/LICENSE) | No published project mark | Maintainer name only |
+| Game Ready One-Click | Mavorklith | creator | [Primary source](https://github.com/Mavorklith/Game-Ready-One-Click) | No published project mark | Maintainer name only |
+| Scene Tools | fstxz (author account; no copyright holder named in LICENSE.txt) | creator | [Primary source](https://github.com/fstxz/scene_tools/blob/03800bf2c68bd2c49e4502bba52a835e0db05f04/LICENSE.txt) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -968,6 +981,10 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Godot Autosim | applesnort | creator | [Primary source](https://github.com/applesnort/godot-autosim/blob/13d182beae4bad92ef9503d0eb6d917a55bb0e84/LICENSE) | No published project mark | Maintainer name only |
 | Simple Testing Godot | VastView | creator | [Primary source](https://github.com/accmltr/simple-testing-godot/blob/4b4711eb48b83ecaedb100e19b84c6463d64e971/LICENSE) | No published project mark | Maintainer name only |
 | Godot AI Test | shohu | creator | [Primary source](https://github.com/shohu/godot-ai-test/blob/60e6459b5171e9f58112cb0732d1abff8ee8d39b/LICENSE) | No published project mark | Maintainer name only |
+| Profily | Javier Garrido (nodlag) | creator | [Primary source](https://github.com/nodlag/profily/blob/c163a1f0f4198737c133d43a7c1b34baa129dad1/LICENSE) | No published project mark | Maintainer name only |
+| Game Dev for Hermes | 2026 Mike (123mikeyd), Hermes Agent | creator | [Primary source](https://github.com/123mikeyd/hermes-game-dev/blob/c7ab02b29266e6126943e9258004d81ee27555a5/LICENSE) | No published project mark | Maintainer name only |
+| SceneXRay | 2026 Andrii Sviatenko | creator | [Primary source](https://github.com/AndriiSviatenko/SceneXRay/blob/685bd2a6713d54754e0ca0dc5153df0301325803/LICENSE) | No published project mark | Maintainer name only |
+| AssetCoroner | 2026 Josh (vector_cmdr) | creator | [Primary source](https://github.com/vectorcmdr/AssetCoroner/blob/c4d99f70a05e77814f18bd18b39817130b1f314c/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -1002,6 +1019,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | godot-agent-testing | flologix inc | creator | [Primary source](https://github.com/Marv-Agent/godot-agent-testing/blob/3fc13ff00b5865a1d884f6f86f52a926047d61eb/LICENSE) | No published project mark | Maintainer name only |
 | qa-game · testland | testland | creator | [Primary source](https://github.com/testland/qa/blob/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/LICENSE) | No published project mark | Maintainer name only |
 | Keyframe Coach | Guilherme Mateus | creator | [Primary source](https://github.com/Guilherme-M-Mateus/keyframe-coach/blob/9d21312d4984f78188b7317df74c1890f64df812/LICENSE) | No published project mark | Maintainer name only |
+| Blender Unreal Pipeline Skill | AiverReaver | creator | [Primary source](https://github.com/AiverReaver/blender-unreal-pipeline-skill/blob/b590525b58879189fa017d35860fa9a955a82df6/LICENSE) | No published project mark | Maintainer name only |
+| Codex Godot Game Studio | 2026 jeffxuan | creator | [Primary source](https://github.com/jeffxuan/codex-godot-game-studio/blob/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213/LICENSE) | No published project mark | Maintainer name only |
 | CrazyGames | CrazyGames | brand | [Primary source](https://developer.crazygames.com/) | [Original image](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
 | Epic Games Store | Epic Games / Epic Games Store | brand | [Primary source](https://store.epicgames.com/en-US/distribution) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | GOG | GOG | brand | [Primary source](https://www.gog.com/pressroom/press-kit/) | [Original image](https://www.gog.com/pressroom/wp-content/uploads/2025/06/GOG_LOGO_DARK.png) | <code>logos/gog-e8ee9c8c97d9.png</code> |
@@ -1887,6 +1906,14 @@ Pinned MIT copyright names 2025–2026 Leonardo Baray Machado. Host, dependencie
 ### Godotion
 
 Pinned author copyright: 2026 Kyle Touchet. Third-party rights separately governed; no logo or assets adopted.
+
+### UI Motion Toolkit
+
+Pinned creator credit: 2026 Delaruno20. MIT; third-party rights separate. No logo/assets adopted.
+
+### Scourge Descent · 3D-to-Sprite Asset Pipeline
+
+Pinned creator credit: 2026 Barış Sabuncular. MIT; third-party rights separate. No logo/assets adopted.
 
 ### PixelLab AI Agent Toolkit
 
@@ -3456,6 +3483,50 @@ Author credit: 2025 Bradley Walker (manifest). GPL-3.0-or-later; third-party rig
 
 Pinned copyright: 2026 PudinKiller (author README Ken Deng / PudinKiller); third-party rights separate. No logo/assets adopted.
 
+### Nexus Vertex Painter
+
+Pinned creator credit: 2026 Michael Kulzer. MIT; third-party rights separate. No logo/assets adopted.
+
+### Web3D Asset Compiler
+
+Pinned creator credit: 2026 Abdul Rafay Khalid (ARafayKhalid). GPL-3.0-or-later; third-party rights separate. No logo/assets adopted.
+
+### Blockout Studio
+
+Pinned creator credit: estapestudio (public repository publisher; author identity not separately established). MPL-2.0; third-party rights separate. No logo/assets adopted.
+
+### Ghost 3D Kit
+
+Pinned creator credit: 2026 GhostChatDev. MIT; third-party rights separate. No logo/assets adopted.
+
+### Meshsmith
+
+Pinned creator credit: 2026 Tiago Xavier. MIT; third-party rights separate. No logo/assets adopted.
+
+### usd-gamebake
+
+Pinned creator credit: 2026 Xikai Liu; upstream godot-usd 2026 Miguel de Icaza. MIT; third-party rights separate. No logo/assets adopted.
+
+### TAO - Scene Debug Viewer
+
+Pinned creator credit: 2021 Tech Art Outsource. MIT; third-party rights separate. No logo/assets adopted.
+
+### Godot Cinematic Camera System
+
+Pinned creator credit: 2025 Revnolion. MIT; third-party rights separate. No logo/assets adopted.
+
+### Asset Factory · Blender-to-Godot
+
+Pinned creator credit: 2026 Teja Pemmasani Nagaraj. MIT; third-party rights separate. No logo/assets adopted.
+
+### Game Ready One-Click
+
+Pinned creator credit: Mavorklith (public repository publisher; separate author copyright not established). GPL-3.0 license text; third-party rights separate. No logo/assets adopted.
+
+### Scene Tools
+
+Pinned author credit: fstxz (author account; no copyright holder named in LICENSE.txt); MIT source only, host/dependencies and asset rights separate. No logo or media adopted.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -4872,6 +4943,22 @@ Pinned copyright: 2023 VastView; third-party rights separate. No logo/assets ado
 
 Pinned copyright: 2026 shohu; third-party rights separate. No logo/assets adopted.
 
+### Profily
+
+Pinned creator credit: 2018 Martín Pane (Graphy original); 2026 Javier Garrido (Profily Godot port). MIT; third-party rights separate. No logo/assets adopted.
+
+### Game Dev for Hermes
+
+Pinned author credit: 2026 Mike (123mikeyd), Hermes Agent; MIT source only, host/dependencies and asset rights separate. No logo or media adopted.
+
+### SceneXRay
+
+Pinned author credit: 2026 Andrii Sviatenko; MIT source only, host/dependencies and asset rights separate. No logo or media adopted.
+
+### AssetCoroner
+
+Pinned author credit: 2026 Josh (vector_cmdr); MIT source only, host/dependencies and asset rights separate. No logo or media adopted.
+
 ### SWE-Game
 
 The paper credits Shanghai Jiao Tong University alongside five other institutions. This mark comes from the university website and identifies one participating institution.
@@ -5007,6 +5094,14 @@ Pinned author MIT copyright names testland; separate third-party rights, no logo
 ### Keyframe Coach
 
 Pinned author copyright: 2026 Guilherme Mateus. Third-party rights separately governed; no logo or assets adopted.
+
+### Blender Unreal Pipeline Skill
+
+Pinned creator credit: 2026 AiverReaver. MIT; third-party rights separate. No logo/assets adopted.
+
+### Codex Godot Game Studio
+
+Pinned author credit: 2026 jeffxuan; MIT source only, host/dependencies and asset rights separate. No logo or media adopted.
 
 ### CrazyGames
 

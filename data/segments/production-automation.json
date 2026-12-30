@@ -3209,5 +3209,181 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "profily-nodlag",
+    "name": "Profily",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.6 performance overlay port for virtual game scene frame timing and resource inspection.",
+    "detail": "Pinned author v1.0.3 implements FPS/frame statistics, memory and virtual scene counters in typed GDScript as a port of Graphy from Unity. RAM static and orphan counts debug-only, unavailable in release; first half-second ignored by FPS monitor. Author describes smoke and screenshot probes, exact push CI zero. Original Graphy and Godot port MIT; Roboto Apache2 separate. Not independently tested; no real user hardware records, sound or generated music demo, device info, screenshots, project, package or scripts acquired/run.",
+    "url": "https://github.com/nodlag/profily",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/nodlag/profily/tree/c163a1f0f4198737c133d43a7c1b34baa129dad1"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/nodlag/profily/blob/c163a1f0f4198737c133d43a7c1b34baa129dad1/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/nodlag/profily/blob/c163a1f0f4198737c133d43a7c1b34baa129dad1/README.md"
+      },
+      {
+        "label": "Pinned third-party credit or source notice",
+        "url": "https://github.com/nodlag/profily/blob/c163a1f0f4198737c133d43a7c1b34baa129dad1/addons/profily/LICENSE.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Performance overlay",
+      "Virtual scene profiling"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "game-dev-for-hermes-123mikeyd",
+    "name": "Game Dev for Hermes",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot-first Hermes community plugin with bounded project inspection, asset inventory, and unexecuted acceptance checklists.",
+    "detail": "Author describes standard-library-only read-only handlers, explicit project paths, bounded scanning and extension/hash-based auditing. Not an engine/editor bridge; no model/rig/rights validation, runtime or automatic gameplay. Selected path and returned metadata may enter the model provider; name-based exclusion is not a sandbox. Skills can require separate approved writes, launches or publishing. Exact author CI 52081424759 passes nine isolated stdlib test jobs (Linux/macOS/Windows × Python 3.10/3.12/3.14); no independent runtime or installation. MIT author source; host and underlying asset rights separate. No actual project or records read, no API use or media.",
+    "url": "https://github.com/123mikeyd/hermes-game-dev",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/123mikeyd/hermes-game-dev/tree/c7ab02b29266e6126943e9258004d81ee27555a5"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/123mikeyd/hermes-game-dev/blob/c7ab02b29266e6126943e9258004d81ee27555a5/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/123mikeyd/hermes-game-dev/blob/c7ab02b29266e6126943e9258004d81ee27555a5/README.md"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/123mikeyd/hermes-game-dev/actions/runs/52081424759"
+      }
+    ],
+    "tags": [
+      "Hermes Agent",
+      "Game project audit",
+      "Acceptance checklist"
+    ],
+    "stages": [
+      "plan",
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "scenexray-andriisviatenko",
+    "name": "SceneXRay",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity editor-only scene dependency graph and reference quality gates.",
+    "detail": "Author documents serialized references, UnityEvent links, asset dependency inspection, cycle and missing-reference checks, optional code lookup, scene diff and batchmode reporting. Transform/built-ins and selected components excluded by default; heuristics are not full semantic coverage. Author states verified Unity 6000.0.62f1 and 6000.5.6f1 and lists 23 repository EditMode tests; exact push CI zero. Fix Missing can modify references and export/settings write files; no project, repair, editor or CLI run by us. MIT author source, Unity host separately licensed; no game, media or data acquired.",
+    "url": "https://github.com/AndriiSviatenko/SceneXRay",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/AndriiSviatenko/SceneXRay/tree/685bd2a6713d54754e0ca0dc5153df0301325803"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/AndriiSviatenko/SceneXRay/blob/685bd2a6713d54754e0ca0dc5153df0301325803/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/AndriiSviatenko/SceneXRay/blob/685bd2a6713d54754e0ca0dc5153df0301325803/README.md"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Scene dependencies",
+      "Reference QA"
+    ],
+    "stages": [
+      "scene",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "assetcoroner-vectorcmdr",
+    "name": "AssetCoroner",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "GitHub Action for virtual game asset metadata, change review and Unity serialized GUID quality gates.",
+    "detail": "Author describes inventory from Git tree metadata, file-size/LFS recommendations, PR deltas and changed Unity text-scene/prefab reference detection. Binary serialization cannot be inspected in that check; no visual asset quality certification. Exact author CI 25683571482 Build & Test job succeeds; docs workflow 25683571471 builds and deploys the author's documentation, not gameplay. Action can post PR comments/checks and optionally commit reports; no token, workflow activation, GitHub write or real project/assets accessed. MIT code; dependencies/host and original asset rights separate.",
+    "url": "https://github.com/vectorcmdr/AssetCoroner",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/vectorcmdr/AssetCoroner/tree/c4d99f70a05e77814f18bd18b39817130b1f314c"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/vectorcmdr/AssetCoroner/blob/c4d99f70a05e77814f18bd18b39817130b1f314c/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/vectorcmdr/AssetCoroner/blob/c4d99f70a05e77814f18bd18b39817130b1f314c/README.md"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/vectorcmdr/AssetCoroner/actions/runs/25683571471"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/vectorcmdr/AssetCoroner/actions/runs/25683571482"
+      }
+    ],
+    "tags": [
+      "GitHub Actions",
+      "Unity",
+      "Asset repository QA"
+    ],
+    "stages": [
+      "assets",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]
