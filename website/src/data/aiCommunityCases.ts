@@ -54411,4 +54411,952 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "the-units-are-identical-minonryu",
+    "title": "THE UNITS ARE IDENTICAL",
+    "description": "An observation puzzle comparing two mirrored fictional apartments and making choices about differences. The author lists five chapters and two endings.",
+    "engine": "Godot",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The author explicitly reports AI-assisted programming and localization; the exact model and extent are unknown.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://minonryu.itch.io/the-units-are-identical",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download THE UNITS ARE IDENTICAL",
+      "url": "https://minonryu.itch.io/the-units-are-identical",
+      "kind": "download",
+      "note": "Actual creator-published fictional mirrored-apartment comparison with a difference decision dialog and inspection-in-progress status, not a title or promotional image. Author offers a free Windows 1.0.0 ZIP (50 MB) and HTML5; only package listing metadata was reviewed, not downloaded or run. Screenshot version and exact inputs unknown."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://minonryu.itch.io/the-units-are-identical",
+      "scope": "unverified-project",
+      "note": "The author credits iThappy Studios interior and food models, jimbo-studio UI and IBM Plex fonts as separate components. Project and screenshot reuse permission are unknown; this is the original public author gallery image."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://minonryu.itch.io/the-units-are-identical",
+      "note": "The author explicitly reports AI-assisted programming and localization; the exact model and extent are unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "the-units-are-identical-minonryu",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "tossrush-redjojo",
+    "title": "TossRush",
+    "description": "A fictional 20-second arcade game spanning six virtual scenes with timed score feedback. The selected gallery frame is from the game rather than the AI-recreated promotional cover.",
+    "engine": "Unity",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The author explicitly reports extensive AI-assisted C# gameplay code, editor tools, scene assembly, UI and shaders under human creative direction and review.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://redjojo235.itch.io/tossrush",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: TossRush",
+      "url": "https://redjojo235.itch.io/tossrush",
+      "kind": "source",
+      "note": "Actual first-person fictional cartoon room with a paper sphere, a blue highlighted container, active score and 19.2-second timer HUD, rather than a promotional recreation. Author HTML5 listing only, no independent browser rendering or game execution."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://redjojo235.itch.io/tossrush",
+      "scope": "unverified-project",
+      "note": "Author credits separate Kenney CC0 furniture and interface assets, and separate CC0 audio components. Promotional images are AI recreations and were excluded. Project and screenshot reuse rights unknown; no audio was acquired or played."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://redjojo235.itch.io/tossrush",
+      "note": "The author explicitly reports extensive AI-assisted C# gameplay code, editor tools, scene assembly, UI and shaders under human creative direction and review."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "tossrush-redjojo",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "wreckrun-racing-martinhodek",
+    "title": "WRECKRUN RACING",
+    "description": "A free fictional 3D arcade racing game with single-player virtual rivals, circuit races, time trials and a sandbox mode, as described by the author.",
+    "engine": "Unity",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The author marks AI-assisted code, graphics and sounds in the listing; exact tools and contribution extent are not specified.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://martinhodek.itch.io/wreckrunracing",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download WRECKRUN RACING",
+      "url": "https://martinhodek.itch.io/wreckrunracing",
+      "kind": "download",
+      "note": "Actual fictional arcade race HUD, lap 1/3 and position 4/6 with timer and miniature map, viewing other stylized cars on a virtual circuit. No independent game execution. Author Windows package listing WreckrunRacing.zip v1.0.6, 198 MB, free as stated on author page; metadata only, no package download or execution. Exact screenshot version unknown."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://martinhodek.itch.io/wreckrunracing",
+      "scope": "unverified-project",
+      "note": "Original public author gallery image. Project code, asset and screenshot reuse rights are unspecified; no vehicle brand or third-party permission is inferred. No audio was acquired or played."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://martinhodek.itch.io/wreckrunracing",
+      "note": "The author marks AI-assisted code, graphics and sounds in the listing; exact tools and contribution extent are not specified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "wreckrun-racing-martinhodek",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "mystic-cube-adventure-joaofelipecunha",
+    "title": "Mystic Cube Adventure",
+    "description": "A colorful grid-based shape-changing puzzle game presented in low-poly 3D, with sixty fictional temples across six realms as described by its author.",
+    "engine": "Godot",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The author reports AI assistance with programming, text, puzzles and code-generated scenes and effects. Exact model and contribution extent unknown.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://joaofelipecunha.itch.io/mystic-cube-adventure",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Mystic Cube Adventure",
+      "url": "https://joaofelipecunha.itch.io/mystic-cube-adventure",
+      "kind": "source",
+      "note": "Actual creator-published level 22 game state with floating coral-like grid islands, shape selection buttons and 0/3 crystal progress. No solved-state or independent run claim. Free author HTML5 listing only, not independently loaded."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://joaofelipecunha.itch.io/mystic-cube-adventure",
+      "scope": "unverified-project",
+      "note": "Author credits Fredoka and Nunito fonts under SIL OFL. This is scoped component attribution only; project and screenshot reuse rights are unknown. No audio was acquired or played."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://joaofelipecunha.itch.io/mystic-cube-adventure",
+      "note": "The author reports AI assistance with programming, text, puzzles and code-generated scenes and effects. Exact model and contribution extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "mystic-cube-adventure-joaofelipecunha",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "pool-pop-bigtomatogaming",
+    "title": "Pool Pop!",
+    "description": "A cartoon 3D incremental game in a fictional water park, with virtual inflatable objects, area collections and game progression. The author states the gallery shows real game captures.",
+    "engine": "HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly reports generative AI assistance with code, graphics and in-game text. Tools and contribution extent are unspecified.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://bigtomatogaming.itch.io/pool-pop",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Pool Pop!",
+      "url": "https://bigtomatogaming.itch.io/pool-pop",
+      "kind": "source",
+      "note": "Actual fictional cartoon 3D pool scene with a stylized avatar, colorful inflatable toys, collection counters and active game HUD. Not an independent capture. Author free HTML5 listing; no independent browser run. Separate downloadable video was not opened or considered a game package."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://bigtomatogaming.itch.io/pool-pop",
+      "scope": "unverified-project",
+      "note": "Project code, asset and screenshot reuse rights unknown. Author explicitly identifies screenshots as game captures; the separate gameplay trailer was not acquired or played."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://bigtomatogaming.itch.io/pool-pop",
+      "note": "Author explicitly reports generative AI assistance with code, graphics and in-game text. Tools and contribution extent are unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "pool-pop-bigtomatogaming",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "sproutway-hellsapair",
+    "title": "Sproutway",
+    "description": "A planar route-connection puzzle rendered as 3D miniature worlds, with a fictional sprout character and 142 puzzles across twelve thematic settings according to the author.",
+    "engine": "Unity",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author listing discloses AI-assisted code, graphics and text. Exact model and contribution extent unknown.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://hellsapair.itch.io/sproutway",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Sproutway",
+      "url": "https://hellsapair.itch.io/sproutway",
+      "kind": "source",
+      "note": "Actual level 96 fictional miniature windmill-board puzzle, path-grid tiles, 0/1 and 0/5 progress and GO interface. Initial interactive board, not a solved or independently executed state. Author HTML5 listing is not independently loaded. Author also lists an Android APK (123 MB), not acquired or installed; retained source-only."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://hellsapair.itch.io/sproutway",
+      "scope": "unverified-project",
+      "note": "Original author gallery image. Project and screenshot reuse rights are unknown. No actual location, third-party permission or completed gameplay is inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://hellsapair.itch.io/sproutway",
+      "note": "Author listing discloses AI-assisted code, graphics and text. Exact model and contribution extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "sproutway-hellsapair",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "faceroll-wenjianzhang",
+    "title": "FaceRoll",
+    "description": "A 3D-rendered planar elemental cube-rolling puzzle game. The author describes twenty-four handcrafted levels and an additional endless mode; no completion or independent run is established.",
+    "engine": "HTML5",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author listing declares AI-assisted code and text. Exact model and contribution extent unknown.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://wenjianzhang.itch.io/faceroll",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: FaceRoll",
+      "url": "https://wenjianzhang.itch.io/faceroll",
+      "kind": "source",
+      "note": "Actual portrait game screen showing level 24, 0/27 progress, floating square board and ordinary game controls. Author describes additional hint and generated-level features, but no evidence this image is a test fixture; exact inputs and screenshot version unknown. Author HTML5 listing only; no independent rendering, solution or state-injection claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://wenjianzhang.itch.io/faceroll",
+      "scope": "unverified-project",
+      "note": "Original public author gallery image; project and screenshot reuse rights unknown. Portrait image is preserved proportionally without crop. No audio was acquired or played."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://wenjianzhang.itch.io/faceroll",
+      "note": "Author listing declares AI-assisted code and text. Exact model and contribution extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "faceroll-wenjianzhang",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "sticky-frog-dalufish",
+    "title": "STICKY FROG",
+    "description": "A cartoon arcade movement game with colorful 3D-rendered environments and a planar one-button core loop. The author describes ninety levels and six fictional worlds.",
+    "engine": "HTML5",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The author declares AI-assisted code, graphics, sounds and text in the project listing. Exact model and contribution extent unknown.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://dalufish.itch.io/sticky-frog",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: STICKY FROG",
+      "url": "https://dalufish.itch.io/sticky-frog",
+      "kind": "source",
+      "note": "Actual cartoon game level 1-1 with a stylized frog, colorful virtual vegetation, score 1,035, combo x13, collectible progress 5/8 and timer. No independent runtime or completed-level claim. Author free HTML5 listing, not independently loaded. Android package listing not acquired or installed; retained source-only."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://dalufish.itch.io/sticky-frog",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown. Original public author gallery image; no actual animal or device claims and no audio acquisition or playback."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://dalufish.itch.io/sticky-frog",
+      "note": "The author declares AI-assisted code, graphics, sounds and text in the project listing. Exact model and contribution extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "sticky-frog-dalufish",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "redline-theory-2aadd",
+    "title": "Redline Theory",
+    "description": "A fictional 3D arcade circuit racing game with virtual rivals, multiple circuits and time-trial modes as described by the author.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The author explicitly reports ChatGPT assistance with programming, interface design and written descriptions. Exact proportion of generated code unknown.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://2aadd.itch.io/redline-theory",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Redline Theory",
+      "url": "https://2aadd.itch.io/redline-theory",
+      "kind": "source",
+      "note": "Actual initial fictional circuit race scene with stylized cars, track HUD, lap 1/3 and checkpoint progress 0/4. Timer not yet started. No independent rendering, success or real driving claim. Author describes free HTML5 listing; it was not independently loaded. Exact screenshot inputs and mode unknown."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://2aadd.itch.io/redline-theory",
+      "scope": "unverified-project",
+      "note": "Author credits separate vehicle models, textures and audio assets in the game. Project and screenshot reuse rights unknown; no vehicle brand or third-party rights are inferred. No audio acquired or played."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://2aadd.itch.io/redline-theory",
+      "note": "The author explicitly reports ChatGPT assistance with programming, interface design and written descriptions. Exact proportion of generated code unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "redline-theory-2aadd",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "kromaxis-talhante",
+    "title": "KROMAXIS",
+    "description": "A 3D-rendered planar arcade puzzle focused on rolling cubes and matching colored faces on an isometric grid as the board fills. The author describes three modes and a tutorial.",
+    "engine": "Unity",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The author lists AI-assisted code. Exact model and scope of assistance are unspecified.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://talhante.itch.io/kromaxis",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download KROMAXIS",
+      "url": "https://talhante.itch.io/kromaxis",
+      "kind": "download",
+      "note": "Actual creator-published abstract cube puzzle board with Level 1, time 00:25, score 25, moves 109 and cleared 6 displayed in active game HUD. No independent run or completion claim. Author lists free Windows package kromaxis-windows.zip (75 MB, version 0.711) and HTML5, metadata only; screenshot exact version unknown. No download or execution."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://talhante.itch.io/kromaxis",
+      "scope": "unverified-project",
+      "note": "Author credits broad inspiration from existing arcade puzzles; no third-party art or brand reuse permission is inferred. Original creator gallery image; project and screenshot reuse rights unknown."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://talhante.itch.io/kromaxis",
+      "note": "The author lists AI-assisted code. Exact model and scope of assistance are unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "kromaxis-talhante",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "nazca-pentalain",
+    "title": "NAZCA",
+    "description": "An interactive creative drawing sandbox set in a stylized 3D fictional desert environment. The displayed core activity is a planar sketch panel rather than a completed challenge.",
+    "engine": "HTML5",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author declares AI-assisted code; the exact model and extent are unspecified.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://pentalain.itch.io/nazca",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: NAZCA",
+      "url": "https://pentalain.itch.io/nazca",
+      "kind": "source",
+      "note": "Actual interactive creative sandbox sketch panel showing a simple fictional cartoon cat line drawing, drawing interface and stylized background. Not a scenic-only image, actual completed terrain drawing or independent runtime. Author HTML5 page only, not independently loaded. Exact screenshot inputs and build unknown."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://pentalain.itch.io/nazca",
+      "scope": "unverified-project",
+      "note": "Original public creator gallery still. The author identifies broad inspiration from desert geoglyphs, but no real location, archaeological feature or rights are inferred. Project and original image reuse rights unknown."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://pentalain.itch.io/nazca",
+      "note": "Author declares AI-assisted code; the exact model and extent are unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "nazca-pentalain",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "tower-plunge-haruka-apps",
+    "title": "Tower Plunge",
+    "description": "A pseudo-3D arcade game about a bouncing sphere descending an endlessly rotating fictional tower, implemented in Python and Pyxel according to the author.",
+    "engine": "Pyxel",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author listing declares AI-assisted code. Exact model and contribution scope unspecified.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://haruka-apps-games.itch.io/tower-plunge",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Tower Plunge",
+      "url": "https://haruka-apps-games.itch.io/tower-plunge",
+      "kind": "source",
+      "note": "Actual creator-published pixel-style tower game with sphere, layered virtual helix, Level 1, score and personal-high-score counters, and progress marker. No independent game run or level completion claim. Author HTML5 listing only, not independently loaded."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://haruka-apps-games.itch.io/tower-plunge",
+      "scope": "unverified-project",
+      "note": "Original creator-published gallery image; project and screenshot reuse rights unknown. Low-resolution near-portrait source is preserved proportionally with no crop."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://haruka-apps-games.itch.io/tower-plunge",
+      "note": "Author listing declares AI-assisted code. Exact model and contribution scope unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "tower-plunge-haruka-apps",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "box-runner-qooqpq",
+    "title": "Box Runner",
+    "description": "A low-poly 3D fictional delivery-robot game, with six virtual delivery environments and route goals described by the author.",
+    "engine": "3D game",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author listing declares AI-assisted code, graphics, sounds and text. Exact tools and contribution extent unspecified.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://qooqpq.itch.io/box-runner",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Box Runner",
+      "url": "https://qooqpq.itch.io/box-runner",
+      "kind": "download",
+      "note": "Actual creator-published fictional small-town delivery state with stylized robot, Stage 1 Day 1, delivery status list and battery HUD. No real-world operation or independent game execution claim. Author lists a Windows download box_runner.exe (113 MB) with no purchase requirement displayed; package metadata only. No package download or execution, and screenshot version unknown."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://qooqpq.itch.io/box-runner",
+      "scope": "unverified-project",
+      "note": "Original creator-published gallery image. Project, asset and screenshot reuse rights unknown; no actual robot, transportation or third-party permission is inferred. No package or audio acquired."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://qooqpq.itch.io/box-runner",
+      "note": "Author listing declares AI-assisted code, graphics, sounds and text. Exact tools and contribution extent unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "box-runner-qooqpq",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "little-home-miahanhan",
+    "title": "Little Home",
+    "description": "A gentle 3D journey of a small robot carrying a cottage, balancing pack weight against the route and collecting objects along branching paths.",
+    "engine": "Godot 4.7.2",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The author reports Codex-assisted game code and procedural 3D models/shaders, with ChatGPT assisting game design. The author describes the published gallery as screenshots of the current running game, not concept art.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://miahanhan.itch.io/little-home",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Little Home",
+      "url": "https://miahanhan.itch.io/little-home",
+      "kind": "source",
+      "note": "Actual creator-published 3D branching meadow path, house-carrying robot, Quiet Meadow / Forest Approach label and Weight 0/80 kg HUD. Exact capture inputs unknown. Windows archive metadata only, not downloaded or executed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://miahanhan.itch.io/little-home",
+      "scope": "unverified-project",
+      "note": "Author credits the GodotGrass dependency under MIT; that does not establish a project-wide or screenshot reuse grant."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://miahanhan.itch.io/little-home",
+      "note": "The author reports Codex-assisted game code and procedural 3D models/shaders, with ChatGPT assisting game design. The author describes the published gallery as screenshots of the current running game, not concept art."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "little-home-miahanhan",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "snowball-effect-schicho7",
+    "title": "Snowball Effect",
+    "description": "A fictional 3D downhill rolling game in which a snowball grows by collecting objects and earns combo bonuses across successive courses.",
+    "engine": "Godot 4.8",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly describes Scarlet Meta AI helper agents producing GDScript. Exact underlying models and contribution boundaries were not independently verified.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://schicho7.itch.io/snowball-effect",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Snowball Effect",
+      "url": "https://schicho7.itch.io/snowball-effect",
+      "kind": "source",
+      "note": "Actual creator-published active 3D snowy slope with rolling snowball, attached objects, 175 score, combo ×1.5, collected 6 and Level 5/5. Exact input and level-selection method unknown. Author HTML5/Windows listing only, not independently loaded, downloaded or executed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://schicho7.itch.io/snowball-effect",
+      "scope": "unverified-project",
+      "note": "Author describes separate Mossbyte and GOBA model assets; project and screenshot reuse rights unknown. No music, arrangements or audio acquired or played."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://schicho7.itch.io/snowball-effect",
+      "note": "Author explicitly describes Scarlet Meta AI helper agents producing GDScript. Exact underlying models and contribution boundaries were not independently verified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "snowball-effect-schicho7",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "escape-unseen-xlingyyy",
+    "title": "Escape Unseen",
+    "description": "A fictional film-set puzzle with staged lighting and props, rendered with 3D geometry; planar gameplay classification is conservative.",
+    "engine": "Unreal Engine 5.8.4",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The author describes Codex contributing most Blueprints, HUD and levels, and Claude assisting art, UX and QA in a four-day Unreal Engine jam project. Exact contribution and runtime coverage were not independently verified.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional puzzle interface and phase indicator only; no independent execution, solver use, package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://xlingyyy.itch.io/escape-unseen/devlog/1781907/how-escape-unseen-was-made-one-human-a-few-ai-agents-four-days",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Escape Unseen",
+      "url": "https://xlingyyy.itch.io/escape-unseen",
+      "kind": "source",
+      "note": "Actual creator-published fictional film-set puzzle stage 3, lighting phase highlighted and two crate count. The author separately documents a solver and annotated tutorial screenshots; exact inputs for this ordinary-looking game UI and capture build unknown, with no confirmed association to solver or injected states. No independent execution or completion claim. Windows archive listing metadata only; no download, installation or execution."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://xlingyyy.itch.io/escape-unseen",
+      "scope": "unverified-project",
+      "note": "Author-published source page and original static image. Exact game and screenshot reuse rights unknown; no licensing grant implied."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://xlingyyy.itch.io/escape-unseen/devlog/1781907/how-escape-unseen-was-made-one-human-a-few-ai-agents-four-days",
+      "note": "The author describes Codex contributing most Blueprints, HUD and levels, and Claude assisting art, UX and QA in a four-day Unreal Engine jam project. Exact contribution and runtime coverage were not independently verified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "escape-unseen-xlingyyy",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "top-flick-beroso",
+    "title": "Top Flick (Demo)",
+    "description": "A 3D turn-based fictional bottle-cap racing demo, with a three-track campaign, free races and target challenges.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly marks AI-assisted code, graphics and sound on the project page. Exact model and extent unknown.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://beroso.itch.io/top-flick",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Top Flick (Demo)",
+      "url": "https://beroso.itch.io/top-flick",
+      "kind": "source",
+      "note": "Actual creator-published 3D curved virtual track with purple bottle cap, level 2 Loop the Loop, lap 1/2, rank 3, color turn indicators and minimap. Fictional labels only, no player identity established. Author lists early demo with three tracks; exact capture inputs/build unknown; no online room, account, execution or completion claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://beroso.itch.io/top-flick",
+      "scope": "unverified-project",
+      "note": "Project code, asset and screenshot reuse rights unknown; no wider grant implied. Only original static PNG acquired, no GIF or audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://beroso.itch.io/top-flick",
+      "note": "Author explicitly marks AI-assisted code, graphics and sound on the project page. Exact model and extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "top-flick-beroso",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "sticky-paws-honey-jar-kheyro",
+    "title": "Sticky Paws: Honey Jar",
+    "description": "A colorful 3D fictional honey-collecting game with accumulating resources, unlockable structures and virtual animal helpers.",
+    "engine": "Web game",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly marks AI-assisted code, graphics and text. Exact model and contribution extent unknown.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://kheyro.itch.io/sticky-paws-honey-jar",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Sticky Paws: Honey Jar",
+      "url": "https://kheyro.itch.io/sticky-paws-honey-jar",
+      "kind": "source",
+      "note": "Actual creator-published active 3D honey-collection state: bag 127/180, jar 1 at 22%, goal 3/11 and visible forest surrounding the yellow fictional honey surface. In-game objective help is present; exact inputs/build unknown, no independent runtime or completion claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://kheyro.itch.io/sticky-paws-honey-jar",
+      "scope": "unverified-project",
+      "note": "Project code, asset and screenshot reuse rights unknown; no wider grant implied. No sound accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://kheyro.itch.io/sticky-paws-honey-jar",
+      "note": "Author explicitly marks AI-assisted code, graphics and text. Exact model and contribution extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "sticky-paws-honey-jar-kheyro",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "borrowed-ground-aditya8989",
+    "title": "Borrowed Ground",
+    "description": "An isometric voxel spatial puzzle in which movable world pieces, camera rotation and traversable paths are core mechanics, with ten levels described by the author.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly marks AI-assisted code, graphics, sound and text. Exact model and contribution extent unknown.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://aditya8989.itch.io/borrowed-ground",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Borrowed Ground",
+      "url": "https://aditya8989.itch.io/borrowed-ground",
+      "kind": "source",
+      "note": "Actual creator-published active level 5/10 floating voxel puzzle with player, platforms, movable cubes and objective UI. Exact capture inputs/build unknown; no independent execution, solution or completion claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://aditya8989.itch.io/borrowed-ground",
+      "scope": "unverified-project",
+      "note": "Original author gallery screenshot; project and screenshot reuse rights unknown, no wider grant implied. No audio was acquired."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://aditya8989.itch.io/borrowed-ground",
+      "note": "Author explicitly marks AI-assisted code, graphics, sound and text. Exact model and contribution extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "borrowed-ground-aditya8989",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "the-red-files-aetherfolio",
+    "title": "The Red Files",
+    "description": "A fictional first-person 3D puzzle adventure in eight chambers, each with its own unusual rule and environment.",
+    "engine": "EdenSpark · Daslang",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The author describes Claude Code and Codex assisting planning, writing and debugging Daslang code, room construction and testing. Exact contribution extent and coverage were not independently verified.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://aetherfolio-studio.itch.io/the-red-files",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: The Red Files",
+      "url": "https://aetherfolio-studio.itch.io/the-red-files",
+      "kind": "source",
+      "note": "Actual creator-published Clock Room / Chamber 4 with fictional suspended clock objects and first-person game UI, including ordinary window-focus prompt. Exact capture inputs/build unknown. Windows archive metadata and separate EdenSpark listing only; not downloaded, installed or executed. No solution or independent completion claim."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://aetherfolio-studio.itch.io/the-red-files",
+      "scope": "unverified-project",
+      "note": "Author lists Quaternius character and ambientCG textures under CC0; separate assets and authors credited on original page. Project and screenshot reuse rights unknown; no wider grant implied. No music or audio acquired."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://aetherfolio-studio.itch.io/the-red-files",
+      "note": "The author describes Claude Code and Codex assisting planning, writing and debugging Daslang code, room construction and testing. Exact contribution extent and coverage were not independently verified."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "the-red-files-aetherfolio",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "match-architect-idle-engine-studio",
+    "title": "Match Architect",
+    "description": "An abstract planar matchstick puzzle game with a virtual shaking simulation and ten jobs described by the author, plus separate 3D landmark reward models.",
+    "engine": "Three.js · Planck.js",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author reports Claude made the code, levels and 3D landmark models (built in Blender). Author directed game design and level ideas. Exact contribution extent and runtime coverage not independently verified.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://idleenginestudio.itch.io/match-architect",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Match Architect",
+      "url": "https://idleenginestudio.itch.io/match-architect",
+      "kind": "source",
+      "note": "Actual creator-published active planar fictional matchstick board for job 7, with 20/40 piece count, goal and coin indicators, and editing toolbar. The virtual simulation has not started in this frame; no independent execution, solution or completion claim. No real structural or earthquake engineering conclusions."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://idleenginestudio.itch.io/match-architect",
+      "scope": "unverified-project",
+      "note": "Author credits Bungee, Nunito, Fredoka One and Huninn fonts under SIL OFL 1.1. Component attribution only; project and screenshot reuse rights unknown. No music or audio acquired."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://idleenginestudio.itch.io/match-architect",
+      "note": "Author reports Claude made the code, levels and 3D landmark models (built in Blender). Author directed game design and level ideas. Exact contribution extent and runtime coverage not independently verified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "match-architect-idle-engine-studio",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "e84dbbd1e4ca4b38dc621be5ef0effc3cbc1098923c6417357b1484ef1d7db9b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]
