@@ -601,6 +601,19 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Blender Asset Validator | Hugo Montañés García | creator | [Primary source](https://github.com/HugoMontanes/Blender_Asset_Validator/blob/8dad7d3c407a80d211206c647ea6c188ced57a67/blender_asset_validator/THIRD_PARTY_NOTICES.md) | No published project mark | Maintainer name only |
 | MixaBridge | Uzair Mughal | creator | [Primary source](https://github.com/uzairdeveloper223/mixabridge/blob/789041e49a9ff1de707b9ebffa7966e370bb90fd/LICENSE) | No published project mark | Maintainer name only |
 | FBX Action Exporter for Blender | Sivert Gullberg Hansen | creator | [Primary source](https://github.com/sivert-io/fbx-action-exporter/blob/df2f875eb9a9e6515642a2f93dfe09991d22b2e0/LICENSE) | No published project mark | Maintainer name only |
+| Decal Painter | Pascal Casier | creator | [Primary source](https://github.com/pascal-casier/decal_painter/blob/4c1db73d6a9c20751bad65ac795de7c6b4b710a3/LICENSE) | No published project mark | Maintainer name only |
+| io_ggltf | Amadeusz Zackiewicz | creator | [Primary source](https://github.com/amadeusz-zackiewicz/io_ggltf/blob/44469513ffbc3c80c46de72e4cf36a126cb0193c/LICENSE.md) | No published project mark | Maintainer name only |
+| Game Asset Toolkit | Game Asset Toolkit contributors | creator | [Primary source](https://github.com/kams44/game-asset-toolkit/blob/ec15e1eec52fb1b18e0f45a51de1f683f83c808d/LICENSE) | No published project mark | Maintainer name only |
+| Godot Terrain Toolkit | Will Clifford | creator | [Primary source](https://github.com/willcliffy/godot-terrain-toolkit/blob/7e74b08758c3d44ec5390379f89c74be63002a97/LICENSE) | No published project mark | Maintainer name only |
+| Vista Landscapes | Tea505 | creator | [Primary source](https://github.com/Tea505/vista-landscapes/blob/d19d75eaf4dfc32b90243dbf6856092f4a3350b8/LICENSE) | No published project mark | Maintainer name only |
+| SabreCSG | Sabresaurus | creator | [Primary source](https://github.com/sabresaurus/SabreCSG/blob/a5644b79e8f1e5985bfcb60aa26ba4ca89d06411/LICENSE) | No published project mark | Maintainer name only |
+| LOD Optimizer | Roundy | creator | [Primary source](https://github.com/roundyyy/LOD-Optimizer/blob/df9dbbd70cfb86a62efeedd22eb4fb2d2167268f/LICENSE) | No published project mark | Maintainer name only |
+| Hotspot Base Map Generator | Hotspot Base Map Generator Contributors | creator | [Primary source](https://github.com/odunov/hotspot-generator/blob/b012e819fefc78c23573aecd4760417eef280400/blender_manifest.toml) | No published project mark | Maintainer name only |
+| hedera | radiatoryang | creator | [Primary source](https://github.com/radiatoryang/hedera/blob/cf723ccb3daf70752ada13d5c3038ec9b8dad1b8/README.md) | No published project mark | Maintainer name only |
+| VFX Mesh Lab | PudinKiller | creator | [Primary source](https://github.com/PudinKiller/VFXMeshLab/blob/10a0c1a148a7c0149544442cbd2fab7c93004185/LICENSE.md) | No published project mark | Maintainer name only |
+| Animation Event Viewer | Thanut Panichyotai | creator | [Primary source](https://github.com/LuviKunG/AnimationEventViewer/blob/ec05669bb141d9787a254a977cc49edc2d5d666b/LICENSE.md) | No published project mark | Maintainer name only |
+| EasyMesh Batch Exporter | Bradley Walker | creator | [Primary source](https://github.com/speculative-artefact/easymesh_batch_exporter/blob/3e209e504616f84c2cedaeb50b7eadce49b19ad2/blender_manifest.toml) | No published project mark | Maintainer name only |
+| VFX Texture Lab | PudinKiller | creator | [Primary source](https://github.com/PudinKiller/VFXTextureLab/blob/03adc49e5c4c89e4cc16663670245b0ac03d733e/LICENSE.md) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -950,6 +963,11 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Untested · Believer | Believer Open Source | creator | [Primary source](https://github.com/believer-oss/untested/blob/9ddb3a780073b2d04977c7cb5777cc6ddc0258ff/LICENSE) | No published project mark | Maintainer name only |
 | Daedalic Test Automation Plugin | Daedalic Entertainment | creator | [Primary source](https://github.com/DaedalicEntertainment/ue4-test-automation/blob/d8bfd91fdd448860b596753339c7ce9f1f503438/LICENSE) | No published project mark | Maintainer name only |
 | UET · Unreal Engine Tool | June Rhodes | creator | [Primary source](https://github.com/RedpointGames/uet/blob/d42d78b31a1852bb91c3f524d25906044072d373/LICENSE) | No published project mark | Maintainer name only |
+| External Shader Editor | Jaeho Yi | creator | [Primary source](https://github.com/akghxhs55/external-shader-editor/blob/4fdb27a8b5a9807b7bfed30ef7f326f3f1a4421f/LICENSE) | No published project mark | Maintainer name only |
+| UE Plug-in Architecture · VIP GoogleTest Template | _jk_ | creator | [Primary source](https://github.com/Johannes-Knippel/unrealplugins_vip_googletest/blob/1e863f48bf32c27cdfe7dee6bd4188b797bcd03d/LICENSE) | No published project mark | Maintainer name only |
+| Godot Autosim | applesnort | creator | [Primary source](https://github.com/applesnort/godot-autosim/blob/13d182beae4bad92ef9503d0eb6d917a55bb0e84/LICENSE) | No published project mark | Maintainer name only |
+| Simple Testing Godot | VastView | creator | [Primary source](https://github.com/accmltr/simple-testing-godot/blob/4b4711eb48b83ecaedb100e19b84c6463d64e971/LICENSE) | No published project mark | Maintainer name only |
+| Godot AI Test | shohu | creator | [Primary source](https://github.com/shohu/godot-ai-test/blob/60e6459b5171e9f58112cb0732d1abff8ee8d39b/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -3386,6 +3404,58 @@ Pinned author copyright: 2026 Uzair Mughal. Third-party rights separately govern
 
 Pinned author copyright: 2025 Sivert Gullberg Hansen. Third-party rights separately governed; no logo or assets adopted.
 
+### Decal Painter
+
+Pinned copyright: 2026 Pascal Casier. Third-party rights separately governed; no logo or assets adopted.
+
+### io_ggltf
+
+Pinned copyright: 2023 Amadeusz Zackiewicz. Third-party rights separately governed; no logo or assets adopted.
+
+### Game Asset Toolkit
+
+Pinned copyright: 2026 Game Asset Toolkit contributors. Third-party rights separately governed; no logo or assets adopted.
+
+### Godot Terrain Toolkit
+
+Pinned creator credit: 2026 Will Clifford. MIT; third-party rights separately governed; no logo or assets adopted.
+
+### Vista Landscapes
+
+Pinned creator credit: 2026 Tea505. MIT; third-party rights separately governed; no logo or assets adopted.
+
+### SabreCSG
+
+Pinned creator credit: 2016 Sabresaurus. MIT; third-party rights separately governed; no logo or assets adopted.
+
+### LOD Optimizer
+
+Pinned creator credit: 2026 Roundy. MIT; third-party rights separately governed; no logo or assets adopted.
+
+### Hotspot Base Map Generator
+
+Pinned creator credit: Hotspot Base Map Generator Contributors (manifest maintainer). GPL-3.0-or-later; third-party rights separately governed; no logo or assets adopted.
+
+### hedera
+
+Author credit: Repository maintainer radiatoryang; Thomas Luft; Weng Xiao Yi; Lucas Rodrigues; DaveA, KeliHlodversson, tgraupmann, drobe; Rohaan Hamid (author acknowledgments). GPL-2.0; third-party rights separately governed; no logo/assets adopted.
+
+### VFX Mesh Lab
+
+Author credit: 2026 PudinKiller (README names Ken Deng / PudinKiller). MIT; third-party rights separately governed; no logo/assets adopted.
+
+### Animation Event Viewer
+
+Author credit: 2019-2020 Thanut Panichyotai. MIT; third-party rights separately governed; no logo/assets adopted.
+
+### EasyMesh Batch Exporter
+
+Author credit: 2025 Bradley Walker (manifest). GPL-3.0-or-later; third-party rights separately governed; no logo/assets adopted.
+
+### VFX Texture Lab
+
+Pinned copyright: 2026 PudinKiller (author README Ken Deng / PudinKiller); third-party rights separate. No logo/assets adopted.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -4781,6 +4851,26 @@ Pinned author copyright: 2020 Daedalic Entertainment. Third-party rights separat
 ### UET · Unreal Engine Tool
 
 Pinned author copyright: June Rhodes. Third-party rights separately governed; no logo or assets adopted.
+
+### External Shader Editor
+
+Pinned copyright: 2026 Jaeho Yi. Third-party rights separately governed; no logo or assets adopted.
+
+### UE Plug-in Architecture · VIP GoogleTest Template
+
+Pinned creator credit: 2023 _jk_. MIT; third-party rights separately governed; no logo or assets adopted.
+
+### Godot Autosim
+
+Pinned copyright: 2026 applesnort; third-party rights separate. No logo/assets adopted.
+
+### Simple Testing Godot
+
+Pinned copyright: 2023 VastView; third-party rights separate. No logo/assets adopted.
+
+### Godot AI Test
+
+Pinned copyright: 2026 shohu; third-party rights separate. No logo/assets adopted.
 
 ### SWE-Game
 

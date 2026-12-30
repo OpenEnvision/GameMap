@@ -309,6 +309,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "mesh-origin-editor-wildox",
           "building-generator-oli4k",
           "blender-asset-validator-hugomontanes",
+          "game-asset-toolkit-kams44",
+          "vfx-mesh-lab-pudinkiller",
         ],
         check:
           "Inspect the silhouette at the gameplay camera distance. Apply scale and confirm the pivot before export.",
@@ -339,6 +341,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "khronos-toy-car-pbr",
           "open-painter-blender",
           "godot-shader-studio-slice-soft",
+          "hotspot-base-map-generator-odunov",
+          "vfx-texture-lab-pudinkiller",
         ],
         check:
           "Compare the baked normal map under a moving light in both tools. Verify color space and metallic and roughness channels.",
@@ -377,6 +381,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "unity-animation-relinker-folvaen",
           "honami-animation-system-loyal",
           "mixabridge-uzairdeveloper223",
+          "animation-event-viewer-luvikung",
         ],
         check:
           "Retarget a walk and a turn. Compare foot contact, root motion and joint limits on the target skeleton.",
@@ -407,6 +412,11 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "morgan-bevy-level-editor",
           "scene-builder-sci-comp",
           "gdt-terrain-generator-wondrkid00",
+          "decal-painter-pascal-casier",
+          "godot-terrain-toolkit-willcliffy",
+          "vista-landscapes-tea505",
+          "sabrecsg-sabresaurus",
+          "hedera-radiatoryang",
         ],
         check:
           "Walk through doors and over ramps with collision visible. Compare the visible mesh and the collision proxy.",
@@ -451,6 +461,9 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "geode-asset-pipeline",
           "axiom-asset-pipeline-a2dr1",
           "fbx-action-exporter-sivert",
+          "ggltf-amadeusz-zackiewicz",
+          "lod-optimizer-roundyyy",
+          "easymesh-batch-exporter-speculative-artefact",
         ],
         check:
           "Reimport the exported file in a clean project. Check units, textures, animation names and playback speed.",

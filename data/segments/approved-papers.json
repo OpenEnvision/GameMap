@@ -82819,5 +82819,554 @@
         "Author findings only; no independent reproduction."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2507-09414",
+    "title": "Enhancing NeuroEvolution-Based Game Testing: A Branch Coverage Approach for Scratch Programs",
+    "description": "Scratch game testing research comparing branch-focused neuroevolution against statement-focused NEATEST.",
+    "authors": "Khizra Sohail, Atif Aftab Ahmed Jilani, Nigar Azhar Butt",
+    "year": 2025,
+    "publication": "arXiv v1, 12 July 2025",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test"
+    ],
+    "topics": [
+      "Automated game testing",
+      "Branch coverage",
+      "Mutation testing"
+    ],
+    "url": "https://arxiv.org/abs/2507.09414v1",
+    "arxivId": "2507.09414",
+    "pdfUrl": "https://arxiv.org/pdf/2507.09414v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2507.09414v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author textual results and threats to validity",
+        "url": "https://arxiv.org/html/2507.09414v1"
+      }
+    ],
+    "classification": "The authors compare two approaches on 25 selected Scratch games. Their branch-focused variant achieves higher branch coverage in 13 of 25 and the authors report lower false-positive rates in mutation tests. Author outcomes depend on the chosen games, seeded/mutated defects and stochastic runs; fixed search budget and random behavior limit generalization. The paper does not confirm real production defects, Unity/Godot effectiveness, human enjoyment, or independent reproduction. arXiv nonexclusive distribution only; no verified author implementation license. Third-party games, records, datasets, media and code rights remain separate; none acquired or executed.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/abs/2507.09414v1"
+        },
+        {
+          "label": "Author textual results and threats to validity",
+          "url": "https://arxiv.org/html/2507.09414v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Code, data and media separate.",
+        "The authors compare two approaches on 25 selected Scratch games. Their branch-focused variant achieves higher branch coverage in 13 of 25 and the authors report lower false-positive rates in mutation tests. Author outcomes depend on the chosen games, seeded/mutated defects and stochastic runs; fixed search budget and random behavior limit generalization. The paper does not confirm real production defects, Unity/Godot effectiveness, human enjoyment, or independent reproduction. arXiv nonexclusive distribution only; no verified author implementation license. Third-party games, records, datasets, media and code rights remain separate; none acquired or executed.",
+        "Author reports only, no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-aiide-2009-computational-support-playtesting",
+    "title": "Computational Support for Play Testing Game Sketches",
+    "description": "Early game-design prototyping research combining executable rule sketches with interactive and computational playtesting.",
+    "authors": "Adam M. Smith, Mark J. Nelson, Michael Mateas",
+    "year": 2009,
+    "publication": "AIIDE 2009, pp. 167–172",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Game sketch",
+      "Formal rules",
+      "Play testing"
+    ],
+    "url": "https://eis.ucsc.edu/papers/Smith_Nelson_Mateas_-_Play_Testing_-_AIIDE09.pdf",
+    "pdfUrl": "https://eis.ucsc.edu/papers/Smith_Nelson_Mateas_-_Play_Testing_-_AIIDE09.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author/institutional source",
+        "url": "https://eis.ucsc.edu/papers/Smith_Nelson_Mateas_-_Play_Testing_-_AIIDE09.pdf"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text/metadata and scope",
+        "url": "https://eis.ucsc.edu/papers/Smith_Nelson_Mateas_-_Play_Testing_-_AIIDE09.pdf"
+      }
+    ],
+    "classification": "Authors describe a prototype language that supports both interactive playtesting and logical queries about possible play traces and game-rule consequences. This is a conceptual and prototype-level study, not an end-to-end modern engine benchmark or general gameplay correctness guarantee. Copyright AAAI 2009 all rights reserved; link to institutional copy only, no redistribution or figures. DOI and an independently licensed implementation not verified. Player records, screenshots, media and code not acquired.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Original author/institutional source",
+          "url": "https://eis.ucsc.edu/papers/Smith_Nelson_Mateas_-_Play_Testing_-_AIIDE09.pdf"
+        },
+        {
+          "label": "Paper terms and bibliographic evidence",
+          "url": "https://eis.ucsc.edu/papers/Smith_Nelson_Mateas_-_Play_Testing_-_AIIDE09.pdf"
+        }
+      ],
+      "notes": [
+        "Paper terms: AAAI copyright 2009, all rights reserved; cite/link only. Separate implementation, asset, data and host rights.",
+        "Authors describe a prototype language that supports both interactive playtesting and logical queries about possible play traces and game-rule consequences. This is a conceptual and prototype-level study, not an end-to-end modern engine benchmark or general gameplay correctness guarantee. Copyright AAAI 2009 all rights reserved; link to institutional copy only, no redistribution or figures. DOI and an independently licensed implementation not verified. Player records, screenshots, media and code not acquired.",
+        "Author reports only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1145-3130859-3131439",
+    "title": "Automated Game Testing with ICARUS: Intelligent Completion of Adventure Riddles via Unsupervised Solving",
+    "description": "Game-specific automated testing research for adventure-game progression and bug reporting.",
+    "authors": "Johannes Pfau, Jan David Smeddinck, Rainer Malaka",
+    "year": 2017,
+    "publication": "CHI PLAY 2017 Extended Abstracts, pp. 153–164",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test"
+    ],
+    "topics": [
+      "Adventure games",
+      "Automated QA",
+      "Runtime test"
+    ],
+    "url": "https://www.smeddinck.com/files/papers/AutomatedGameTestingwithICARUS.pdf",
+    "doi": "10.1145/3130859.3131439",
+    "pdfUrl": "https://www.smeddinck.com/files/papers/AutomatedGameTestingwithICARUS.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author/institutional source",
+        "url": "https://www.smeddinck.com/files/papers/AutomatedGameTestingwithICARUS.pdf"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text/metadata and scope",
+        "url": "https://www.smeddinck.com/files/papers/AutomatedGameTestingwithICARUS.pdf"
+      }
+    ],
+    "classification": "Authors report a discrete learning-based system for Visionaire Engine adventure games using current and persistent memory and heuristics, with daily-build and hardware compatibility QA use. Their reported similar traversal time to a professional tester speedrun is context-specific, not independently checked or a guarantee across other genres, engines or real defects. Author copy includes definitive DOI; institutional page inaccessible, no retry. Paper reuse and implementation license not established, no game artifacts, recordings or player records obtained or run.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Original author/institutional source",
+          "url": "https://www.smeddinck.com/files/papers/AutomatedGameTestingwithICARUS.pdf"
+        },
+        {
+          "label": "Paper terms and bibliographic evidence",
+          "url": "https://www.smeddinck.com/files/papers/AutomatedGameTestingwithICARUS.pdf"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1145/3130859.3131439"
+        }
+      ],
+      "notes": [
+        "Paper terms: Author manuscript publicly readable; broader reuse permission not established. Separate implementation, asset, data and host rights.",
+        "Authors report a discrete learning-based system for Visionaire Engine adventure games using current and persistent memory and heuristics, with daily-build and hardware compatibility QA use. Their reported similar traversal time to a professional tester speedrun is context-specific, not independently checked or a guarantee across other genres, engines or real defects. Author copy includes definitive DOI; institutional page inaccessible, no retry. Paper reuse and implementation license not established, no game artifacts, recordings or player records obtained or run.",
+        "Author reports only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1145-2889160-2889253",
+    "title": "“What Went Right and What Went Wrong”: An Analysis of 155 Postmortems from Game Development",
+    "description": "Empirical retrospective study of game production experiences and engineering practices.",
+    "authors": "Michael Washburn Jr., Pavithra Sathiyanarayanan, Meiyappan Nagappan, Thomas Zimmermann, Christian Bird",
+    "year": 2016,
+    "publication": "ICSE 2016 Companion, Software Engineering in Practice, pp. 280–289",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Game production",
+      "Postmortem study",
+      "Project quality"
+    ],
+    "url": "https://www.microsoft.com/en-us/research/publication/what-went-right-and-what-went-wrong-an-analysis-of-155-postmortems-from-game-development/",
+    "doi": "10.1145/2889160.2889253",
+    "pdfUrl": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/06/washburn-icse-2016-2.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author/institutional source",
+        "url": "https://www.microsoft.com/en-us/research/publication/what-went-right-and-what-went-wrong-an-analysis-of-155-postmortems-from-game-development/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text/metadata and scope",
+        "url": "https://www.microsoft.com/en-us/research/publication/what-went-right-and-what-went-wrong-an-analysis-of-155-postmortems-from-game-development/"
+      }
+    ],
+    "classification": "Authors analyze 155 voluntarily public game development postmortems and correlate characteristics with reported positive or negative experiences to identify potential practices and pitfalls. Publication and sample details from original author institutional metadata; not a benchmark, causal proof or independent review of projects. Voluntary self-reported narratives and historical selection limit generalization. DOI link verified from author page but publisher unavailable; no retry. ACM author version is explicitly for personal use only and not redistribution. No actual postmortem corpus, records, data, media or implementation acquired.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Original author/institutional source",
+          "url": "https://www.microsoft.com/en-us/research/publication/what-went-right-and-what-went-wrong-an-analysis-of-155-postmortems-from-game-development/"
+        },
+        {
+          "label": "Paper terms and bibliographic evidence",
+          "url": "https://www.microsoft.com/en-us/research/publication/what-went-right-and-what-went-wrong-an-analysis-of-155-postmortems-from-game-development/"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1145/2889160.2889253"
+        }
+      ],
+      "notes": [
+        "Paper terms: ACM author version personal use only, no redistribution. Separate implementation, asset, data and host rights.",
+        "Authors analyze 155 voluntarily public game development postmortems and correlate characteristics with reported positive or negative experiences to identify potential practices and pitfalls. Publication and sample details from original author institutional metadata; not a benchmark, causal proof or independent review of projects. Voluntary self-reported narratives and historical selection limit generalization. DOI link verified from author page but publisher unavailable; no retry. ACM author version is explicitly for personal use only and not redistribution. No actual postmortem corpus, records, data, media or implementation acquired.",
+        "Author reports only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-aiide-2013-modular-computational-critics",
+    "title": "Modular Computational Critics for Games",
+    "description": "Research framework for authoring formal, reusable game design critics with the Gamelan game definition language.",
+    "authors": "Joseph C. Osborn, April Grow, Michael Mateas",
+    "year": 2013,
+    "publication": "AIIDE 2013, Ninth AAAI Conference",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Formal game models",
+      "Game design critics",
+      "Rule QA"
+    ],
+    "url": "https://cdn.aaai.org/ojs/12669/12669-52-16186-1-2-20201228.pdf",
+    "pdfUrl": "https://cdn.aaai.org/ojs/12669/12669-52-16186-1-2-20201228.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author or formal publication",
+        "url": "https://cdn.aaai.org/ojs/12669/12669-52-16186-1-2-20201228.pdf"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper and evaluation boundary",
+        "url": "https://cdn.aaai.org/ojs/12669/12669-52-16186-1-2-20201228.pdf"
+      }
+    ],
+    "classification": "Authors demonstrate how critics might identify previously documented design issues in a commercial card game and discuss extensions to other turn-taking games. This is a formal-model demonstration of game rules and designer feedback, not new production defects, gameplay validation of a full implementation, universal metrics or verified player experience. AAAI copyright all rights reserved; link to original publication only, no figures or distribution. No implementation license established; commercial game assets/records and code remain separate.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Original author or formal publication",
+          "url": "https://cdn.aaai.org/ojs/12669/12669-52-16186-1-2-20201228.pdf"
+        },
+        {
+          "label": "Paper terms",
+          "url": "https://cdn.aaai.org/ojs/12669/12669-52-16186-1-2-20201228.pdf"
+        }
+      ],
+      "notes": [
+        "Paper terms: AAAI ©2013 all rights reserved; cite/link only. Separate software, dataset, media, host and asset rights.",
+        "Authors demonstrate how critics might identify previously documented design issues in a commercial card game and discuss extensions to other turn-taking games. This is a formal-model demonstration of game rules and designer feedback, not new production defects, gameplay validation of a full implementation, universal metrics or verified player experience. AAAI copyright all rights reserved; link to original publication only, no figures or distribution. No implementation license established; commercial game assets/records and code remain separate.",
+        "Author reports only, no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-1908-01417",
+    "title": "Automatic Playtesting for Game Parameter Tuning via Active Learning",
+    "description": "Active-learning approach to reducing the number of automated trials required for predefined virtual-game design objectives.",
+    "authors": "Alexander Zook, Eric Fruchter, Mark O. Riedl",
+    "year": 2014,
+    "publication": "FDG 2014; arXiv v1 posted 4 August 2019",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Active learning",
+      "Game design evaluation",
+      "Virtual game parameter tuning"
+    ],
+    "url": "https://arxiv.org/abs/1908.01417v1",
+    "arxivId": "1908.01417",
+    "pdfUrl": "https://arxiv.org/pdf/1908.01417v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author or formal publication",
+        "url": "https://arxiv.org/abs/1908.01417v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper and evaluation boundary",
+        "url": "https://arxiv.org/abs/1908.01417v1"
+      }
+    ],
+    "classification": "Authors study low-level game parameters once mechanics are defined, using one fictional arcade case and two formal objective classes. Their result concerns sample efficiency for a narrowly specified model and objective, not complete QA, human preference, real control or general design quality. No gameplay/tactics or parameter recipe is provided here. Original FDG 2014 paper and arXiv 2019 are one work, not separate admissions. arXiv nonexclusive distribution; code, game assets, data and media not verified or obtained. No independent experiment.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Original author or formal publication",
+          "url": "https://arxiv.org/abs/1908.01417v1"
+        },
+        {
+          "label": "Paper terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author lab original FDG citation",
+          "url": "https://eilab.gatech.edu/publications"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution only. Separate software, dataset, media, host and asset rights.",
+        "Authors study low-level game parameters once mechanics are defined, using one fictional arcade case and two formal objective classes. Their result concerns sample efficiency for a narrowly specified model and objective, not complete QA, human preference, real control or general design quality. No gameplay/tactics or parameter recipe is provided here. Original FDG 2014 paper and arXiv 2019 are one work, not separate admissions. arXiv nonexclusive distribution; code, game assets, data and media not verified or obtained. No independent experiment.",
+        "Author reports only, no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-aiide-2005-saga-ml",
+    "title": "Semi-Automated Gameplay Analysis by Machine Learning",
+    "description": "Early SAGA-ML research applying sampling and learning to semi-automated game behavior analysis.",
+    "authors": "Finnegan Southey, Gang Xiao, Robert C. Holte, Mark Trommelen, John Buchanan",
+    "year": 2005,
+    "publication": "AIIDE 2005, pp. 123–128",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Gameplay analysis",
+      "Active learning",
+      "Black-box QA"
+    ],
+    "url": "https://cdn.aaai.org/ojs/18727/18727-52-22371-1-10-20210928.pdf",
+    "pdfUrl": "https://cdn.aaai.org/ojs/18727/18727-52-22371-1-10-20210928.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author or formal publication",
+        "url": "https://cdn.aaai.org/ojs/18727/18727-52-22371-1-10-20210928.pdf"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper and evaluation boundary",
+        "url": "https://cdn.aaai.org/ojs/18727/18727-52-22371-1-10-20210928.pdf"
+      }
+    ],
+    "classification": "Authors report a commercial soccer-game case showing that the tool can uncover weaknesses from sampled fictional game behavior and present analysis to designers. The historic case is limited to its sampled game, not universal QA, validated contemporary product, human enjoyment or real sport tactics. No copyrighted game assets, actual player records, media or executable obtained. The related demo presentation is not counted separately; source implementation license not established. Source text citation only.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Original author or formal publication",
+          "url": "https://cdn.aaai.org/ojs/18727/18727-52-22371-1-10-20210928.pdf"
+        },
+        {
+          "label": "Paper terms",
+          "url": "https://cdn.aaai.org/ojs/18727/18727-52-22371-1-10-20210928.pdf"
+        }
+      ],
+      "notes": [
+        "Paper terms: Public AAAI paper text; broader reuse terms not independently established, cite only. Separate software, dataset, media, host and asset rights.",
+        "Authors report a commercial soccer-game case showing that the tool can uncover weaknesses from sampled fictional game behavior and present analysis to designers. The historic case is limited to its sampled game, not universal QA, validated contemporary product, human enjoyment or real sport tactics. No copyrighted game assets, actual player records, media or executable obtained. The related demo presentation is not counted separately; source implementation license not established. Source text citation only.",
+        "Author reports only, no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-3390-app13148070",
+    "title": "Biome Generation Tool: A Mixed-Initiative Software for the Procedural Generation of Biomes",
+    "description": "Unity 3D mixed-initiative tool study for creating fictional game biomes using evolutionary suggestions.",
+    "authors": "Gabriel K. Sepúlveda, Felipe Besoain, Sven von Brand, Nicolas A. Barriga",
+    "year": 2023,
+    "publication": "Applied Sciences 13(14), 8070",
+    "referenceType": "journal-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Mixed-initiative PCG",
+      "Game terrain authoring",
+      "User evaluation"
+    ],
+    "url": "https://www.mdpi.com/2076-3417/13/14/8070",
+    "doi": "10.3390/app13148070",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author or formal publication",
+        "url": "https://www.mdpi.com/2076-3417/13/14/8070"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper and evaluation boundary",
+        "url": "https://www.mdpi.com/2076-3417/13/14/8070"
+      }
+    ],
+    "classification": "Authors report a double-blind comparison involving 28 game developers: standard BGT versus a negative-fitness-function control. Subjective surveys found higher appreciation, perceived productivity and satisfaction in the experimental group; they propose separate later evaluation of generated biomes. This does not verify playable quality, production-time savings or real ecology. Paper CC BY 4.0; code/license not established, game assets, records and personal data separate. No study records, media, models or Unity runtime obtained or run.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Original author or formal publication",
+          "url": "https://www.mdpi.com/2076-3417/13/14/8070"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.3390/app13148070"
+        },
+        {
+          "label": "Paper terms",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0 paper; implementation and asset rights separate. Separate software, dataset, media, host and asset rights.",
+        "Authors report a double-blind comparison involving 28 game developers: standard BGT versus a negative-fitness-function control. Subjective surveys found higher appreciation, perceived productivity and satisfaction in the experimental group; they propose separate later evaluation of generated biomes. This does not verify playable quality, production-time savings or real ecology. Paper CC BY 4.0; code/license not established, game assets, records and personal data separate. No study records, media, models or Unity runtime obtained or run.",
+        "Author reports only, no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1145-3235765-3235815",
+    "title": "Fostering Creativity in the Mixed-Initiative Evolutionary Dungeon Designer",
+    "description": "Evaluation of a revised mixed-initiative Evolutionary Dungeon Designer for interactive room and dungeon authoring.",
+    "authors": "Alberto Alvarez, Steve Dahlskog, Jose Font, Johan Holmberg, Chelsi Nolasco, Axel Österman",
+    "year": 2018,
+    "publication": "FDG 2018, 8 pages",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Mixed-initiative tools",
+      "Dungeon authoring",
+      "Designer feedback"
+    ],
+    "url": "https://pcgworkshop.com/archive/alvarez2018creativity.pdf",
+    "doi": "10.1145/3235765.3235815",
+    "pdfUrl": "https://pcgworkshop.com/archive/alvarez2018creativity.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author or formal publication",
+        "url": "https://pcgworkshop.com/archive/alvarez2018creativity.pdf"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper and evaluation boundary",
+        "url": "https://pcgworkshop.com/archive/alvarez2018creativity.pdf"
+      }
+    ],
+    "classification": "Authors describe new room/world and suggestion workflows after earlier feedback and a separate five-developer study using a short constrained fictional dungeon design task. Authors report generally positive intuitiveness and perceived creative support and identify remaining limitations. Small, short and subjective study; not objective creativity, actual production efficiency, independent engine quality or playability testing. ACM terms retained; no redistribution, figures, recordings, interview data or licensed implementation verified/obtained. Distinct author study, not a duplicate of the earlier tool paper.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Original author or formal publication",
+          "url": "https://pcgworkshop.com/archive/alvarez2018creativity.pdf"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1145/3235765.3235815"
+        },
+        {
+          "label": "Paper terms",
+          "url": "https://pcgworkshop.com/archive/alvarez2018creativity.pdf"
+        }
+      ],
+      "notes": [
+        "Paper terms: ACM personal/classroom-use conditions, broader reuse not presumed; link only. Separate software, dataset, media, host and asset rights.",
+        "Authors describe new room/world and suggestion workflows after earlier feedback and a separate five-developer study using a short constrained fictional dungeon design task. Authors report generally positive intuitiveness and perceived creative support and identify remaining limitations. Small, short and subjective study; not objective creativity, actual production efficiency, independent engine quality or playability testing. ACM terms retained; no redistribution, figures, recordings, interview data or licensed implementation verified/obtained. Distinct author study, not a duplicate of the earlier tool paper.",
+        "Author reports only, no independent reproduction."
+      ]
+    }
   }
 ]

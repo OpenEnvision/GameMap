@@ -3010,5 +3010,204 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "external-shader-editor-akghxhs55",
+    "name": "External Shader Editor",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.x plugin for opening shader source and error links in a configured external code editor.",
+    "detail": "Pinned author documentation describes shader and include-file opening through the FileSystem dock and shader error links. Compatibility relies on Godot editor internals and older versions use an adapter. Exact author Tests run 52520890217 succeeds on six jobs: Ubuntu Godot 4.0.4, 4.3.0, 4.7.0 and 4.8.0; Windows 4.7.0 and 4.8.0. Tests check argument construction and error-link parsing only, deliberately avoiding external editor launch. No interactive editor, process or project was independently opened or changed. MIT source; host/editor rights independent.",
+    "url": "https://github.com/akghxhs55/external-shader-editor",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/akghxhs55/external-shader-editor/tree/4fdb27a8b5a9807b7bfed30ef7f326f3f1a4421f"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/akghxhs55/external-shader-editor/blob/4fdb27a8b5a9807b7bfed30ef7f326f3f1a4421f/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/akghxhs55/external-shader-editor/blob/4fdb27a8b5a9807b7bfed30ef7f326f3f1a4421f/README.md"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/akghxhs55/external-shader-editor/actions/runs/52520890217"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Shader development",
+      "Editor integration"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "ue-vip-googletest-johannes-knippel",
+    "name": "UE Plug-in Architecture · VIP GoogleTest Template",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Reference Unreal plugin architecture isolating domain logic and mockable dependencies for unit testing.",
+    "detail": "Author describes separate Domain, External, ExternalEditor and Test modules, VIP UI pattern, Google Mock integration and Unreal test registration. Platform-dependent UI and asset utilities intentionally outside suggested unit-test scope; recommended coverage tooling does not establish actual measured coverage. Template scripts mutate project files and were not run. Exact push CI zero; modern engine compatibility and integration not verified. MIT original source, GoogleTest and Unreal host rights separate; no UE project, package, data or runtime accessed.",
+    "url": "https://github.com/Johannes-Knippel/unrealplugins_vip_googletest",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Johannes-Knippel/unrealplugins_vip_googletest/tree/1e863f48bf32c27cdfe7dee6bd4188b797bcd03d"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Johannes-Knippel/unrealplugins_vip_googletest/blob/1e863f48bf32c27cdfe7dee6bd4188b797bcd03d/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Johannes-Knippel/unrealplugins_vip_googletest/blob/1e863f48bf32c27cdfe7dee6bd4188b797bcd03d/README.md"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "Unit testing",
+      "Plugin architecture"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2023,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-autosim-applesnort",
+    "name": "Godot Autosim",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.6+ framework for adapter-based fictional game simulation and balancing tests.",
+    "detail": "Author describes running headless virtual game simulations through explicit rules adapters and reporting aggregate outcomes. Direct adapters call separated game logic; mathematical proxy adapters reimplement abstract game rules rather than executing actual game scenes, rendering or physics. Author's examples and speed statements are not verified runtime, defect or player-experience evidence; no specific game tactics or real control inferred. Exact push CI zero; GUT integration documented. MIT source; referenced games and their assets separate. No project/module, data, media or simulation run.",
+    "url": "https://github.com/applesnort/godot-autosim",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/applesnort/godot-autosim/tree/13d182beae4bad92ef9503d0eb6d917a55bb0e84"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/applesnort/godot-autosim/blob/13d182beae4bad92ef9503d0eb6d917a55bb0e84/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/applesnort/godot-autosim/blob/13d182beae4bad92ef9503d0eb6d917a55bb0e84/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Rule-model simulation",
+      "Game QA"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "simple-testing-godot-accmltr",
+    "name": "Simple Testing Godot",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Small Godot 4 editor unit-test plugin with test results tree and automatic refresh.",
+    "detail": "Pinned author README describes editor test classes, assertions, errors and auto-run upon changes. Tests run as tool scripts in the editor; referenced autoloads need appropriate annotations and project reload after changes; moving tests into play mode is future work. Exact push CI zero; no gameplay, runtime behavior or current engine-version compatibility independently verified. MIT original source; no project or native runtime accessed, no script executed.",
+    "url": "https://github.com/accmltr/simple-testing-godot",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/accmltr/simple-testing-godot/tree/4b4711eb48b83ecaedb100e19b84c6463d64e971"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/accmltr/simple-testing-godot/blob/4b4711eb48b83ecaedb100e19b84c6463d64e971/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/accmltr/simple-testing-godot/blob/4b4711eb48b83ecaedb100e19b84c6463d64e971/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Editor unit testing",
+      "GDScript"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2023,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-ai-test-shohu",
+    "name": "Godot AI Test",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "GDScript test framework designed for AI coding agents, structured results and screenshot difference checks.",
+    "detail": "Author targets stock Godot 4.6+ and documents JSON output, headless and visual test modes, per-file process isolation and configurable pixel comparison. Test order nondeterministic; screenshot baselines platform dependent; process startup adds author-stated overhead. Distinct from editor-only unit testing; no model required or evaluated and no actual visual captures or execution. Exact push CI zero. MIT source; existing GUT, gdUnit4 and GodotEnv references independently governed. No projects, screenshots, files, packages or model data acquired/run.",
+    "url": "https://github.com/shohu/godot-ai-test",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/shohu/godot-ai-test/tree/60e6459b5171e9f58112cb0732d1abff8ee8d39b"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/shohu/godot-ai-test/blob/60e6459b5171e9f58112cb0732d1abff8ee8d39b/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/shohu/godot-ai-test/blob/60e6459b5171e9f58112cb0732d1abff8ee8d39b/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Visual regression",
+      "AI agent test support"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]
