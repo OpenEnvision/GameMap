@@ -1000,5 +1000,351 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-ai-animation-toolkit",
+    "name": "Godot AI Animation Toolkit",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot animation authoring and inspection tools for procedural clips, rigging and native playback verification.",
+    "detail": "Author 2.0.0 release notes specify ten tool families and 103 operations, procedural humanoid clips, AnimationTree wiring, sequence composition and editor inspection. Release qualification uses Godot 4.7.2 with Godot AI 4.4.2 on Windows and Linux; authors report clean-install checks and a Linux rendered-preview check passed, but an intermittent stock Godot Linux scene-save crash remains unresolved. Gameplay movement and collision are separate from generated clips. Exact two author push CI workflow summaries succeeded; no independent test or broader platform verification. MIT original add-on; Godot AI dependency and third-party assets have separate terms. Private rigs and review recordings excluded by author. No editor, package, media, model or animation run or retrieval.",
+    "url": "https://github.com/michaltomczykowski/godot-ai-animation-toolkit",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/michaltomczykowski/godot-ai-animation-toolkit/tree/8f1724ded9fbaf01246ba9a15163636b1b59eec3"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/michaltomczykowski/godot-ai-animation-toolkit/blob/8f1724ded9fbaf01246ba9a15163636b1b59eec3/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/michaltomczykowski/godot-ai-animation-toolkit/blob/8f1724ded9fbaf01246ba9a15163636b1b59eec3/README.md"
+      },
+      {
+        "label": "Author release qualification and known limits",
+        "url": "https://github.com/michaltomczykowski/godot-ai-animation-toolkit/blob/8f1724ded9fbaf01246ba9a15163636b1b59eec3/docs/releases/2.0.0.md"
+      },
+      {
+        "label": "Exact author CI workflow summary",
+        "url": "https://github.com/michaltomczykowski/godot-ai-animation-toolkit/actions/runs/46860420779"
+      },
+      {
+        "label": "Exact author CI workflow summary",
+        "url": "https://github.com/michaltomczykowski/godot-ai-animation-toolkit/actions/runs/46860404828"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Animation",
+      "Rigging",
+      "Motion inspection"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "shapewright",
+    "name": "ShapeWright",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Declarative YAML game-asset modeling with deterministic geometry, layered validation and GLB export.",
+    "detail": "Author package version 1.0.0 describes named part and parameter recipes, eight validation layers and reproducible export. Author experiment ledger records ten fresh-agent experiments, all in the same model family, with one smaller-model trial and cross-vendor testing blocked. One cost target was not met, with held-out cost 81% higher; a modular house kit acceptance test was partial. Godot in-engine delivery is author-reported, not independent Unreal or universal quality assurance. Four exact author push CI, release and docs workflow summaries succeeded. Apache-2.0 original software; imported assets and dependencies have separate terms. No modeling, render, model, package or game run or acquisition.",
+    "url": "https://github.com/billtruong003/ShapeWright",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/billtruong003/ShapeWright/tree/e01b268a8987bb3abc95c9754292aa4667b8ff9e"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/billtruong003/ShapeWright/blob/e01b268a8987bb3abc95c9754292aa4667b8ff9e/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/billtruong003/ShapeWright/blob/e01b268a8987bb3abc95c9754292aa4667b8ff9e/README.md"
+      },
+      {
+        "label": "Package version and license declaration",
+        "url": "https://github.com/billtruong003/ShapeWright/blob/e01b268a8987bb3abc95c9754292aa4667b8ff9e/pyproject.toml"
+      },
+      {
+        "label": "Author experiment ledger including negative results",
+        "url": "https://github.com/billtruong003/ShapeWright/blob/e01b268a8987bb3abc95c9754292aa4667b8ff9e/docs/experiments/README.md"
+      },
+      {
+        "label": "Exact author ci workflow summary",
+        "url": "https://github.com/billtruong003/ShapeWright/actions/runs/37404381933"
+      },
+      {
+        "label": "Exact author release workflow summary",
+        "url": "https://github.com/billtruong003/ShapeWright/actions/runs/37404381875"
+      },
+      {
+        "label": "Exact author docs workflow summary",
+        "url": "https://github.com/billtruong003/ShapeWright/actions/runs/37404381960"
+      },
+      {
+        "label": "Exact author ci workflow summary",
+        "url": "https://github.com/billtruong003/ShapeWright/actions/runs/37403496488"
+      }
+    ],
+    "tags": [
+      "Procedural assets",
+      "Mesh validation",
+      "GLB export",
+      "Authoring recipes"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "blender-skills-arjun988",
+    "name": "Blender Skills · arjun988",
+    "category": "3d",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Original multi-agent-host Blender skill pack for modeling, technical art and engine export workflows.",
+    "detail": "Author version manifest 2.2.0 lists 95 skills and 176 references, unlike the older description. Skills provide modeling, materials, topology, scene setup, animation and export guidance; live Blender interaction depends on the separately maintained MCP for Blender (formerly blender-mcp), already cataloged, not a new MCP implementation. Exact author Validate skills workflow summary succeeded; skill validation is not evidence of successful Blender renders, commercial game asset quality or cross-engine import parity. MIT original skill pack, named contributors; separate MCP, Blender and third-party terms. No installation, live Blender, agent, asset, audio or export run.",
+    "url": "https://github.com/arjun988/blender-skills",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/README.md"
+      },
+      {
+        "label": "Version and skill/reference counts",
+        "url": "https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/version.json"
+      },
+      {
+        "label": "Package metadata",
+        "url": "https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/package.json"
+      },
+      {
+        "label": "Separately maintained MCP dependency",
+        "url": "https://github.com/ahujasid/mcp-for-blender"
+      },
+      {
+        "label": "Exact author Validate skills workflow summary",
+        "url": "https://github.com/arjun988/blender-skills/actions/runs/52570106520"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Agent skills",
+      "Technical art",
+      "Asset workflows"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-level-builder",
+    "name": "GodotLevelBuilder",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Standalone Godot/C# parametric level blockout editor with editable resources and native scene baking.",
+    "detail": "Author documentation describes a non-AI Godot 4.7/C# desktop level-design application: procedural ArrayMesh primitives, snapping, editable Resource source and native .tscn baking. Preview baking is distinct from exporting merged geometry and collision to a target project; it is not a verified playable level or pathfinding guarantee. The source includes a Kenney prototype texture pack with separate terms. MIT original software; no exact author push CI was found and no release package or independent runtime validation established. No native editor, project, media or game run.",
+    "url": "https://github.com/glebasos/GodotLevelBuilder",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/glebasos/GodotLevelBuilder/tree/245f1f3f944a20dd37245cae6df0343c51555d3d"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/glebasos/GodotLevelBuilder/blob/245f1f3f944a20dd37245cae6df0343c51555d3d/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/glebasos/GodotLevelBuilder/blob/245f1f3f944a20dd37245cae6df0343c51555d3d/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Level blockout",
+      "Procedural geometry",
+      "Scene baking"
+    ],
+    "stages": [
+      "scene",
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-blender-asset-pipeline",
+    "name": "Godot–Blender Asset Pipeline",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Evidence-driven Blender-to-GLB-to-Godot asset production with fixed-camera review and explicit fidelity blockers.",
+    "detail": "Author validation records a procedural asset fixture on macOS, Blender 5.1.2 and Godot 4.7: seven unit tests pass, an exported scene has 12 visible mesh instances and 9,348 visible triangles, three materials and two collision nodes after import. A repeated clean-copy check passed; one approach image was rejected and recaptured. Authors explicitly state that primitive fixture renders prove mechanics only, not commercial visual quality or acceptance. No exact push CI was found. Original software MIT, copyright line unnamed; author repository handle CaDs, separately licensed tools, assets and optional services. No build, media retrieval or engine execution.",
+    "url": "https://github.com/CaDs/godot-blender-asset-pipeline",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/CaDs/godot-blender-asset-pipeline/tree/6d30b2ecb7db67abcd6e7a801c46ce7466b1a8f2"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/CaDs/godot-blender-asset-pipeline/blob/6d30b2ecb7db67abcd6e7a801c46ce7466b1a8f2/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/CaDs/godot-blender-asset-pipeline/blob/6d30b2ecb7db67abcd6e7a801c46ce7466b1a8f2/README.md"
+      },
+      {
+        "label": "Author fixture validation and limits",
+        "url": "https://github.com/CaDs/godot-blender-asset-pipeline/blob/6d30b2ecb7db67abcd6e7a801c46ce7466b1a8f2/VALIDATION.md"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Godot",
+      "Asset export",
+      "Visual review"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "picg-pcg-ai",
+    "name": "PICG · PCG-AI",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Procedural asset graph authoring with an editable cross-host source contract and Unity integration.",
+    "detail": "Author version file is 0.1.0. The native C++ graph core and editable .pcg source support web authoring, Unity scene bindings and procedural asset export per author docs; the Unity Player currently requires a same-machine native cook-service sidecar. Unreal, Godot, Blender and standalone Three.js runtime adapters are explicitly planned, not current verified features. Optional Meshy and Tripo services require separate access and terms; no API calls made. Exact push CI not found. Original software Apache-2.0, generic license without named copyright holder; public repository maintainer handle only. No native process, services, asset or media retrieved or run.",
+    "url": "https://github.com/DJ-Huang/PCG-AI",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/DJ-Huang/PCG-AI/tree/e13f9a9c0b93f0d5b8a067702474098552061a45"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/DJ-Huang/PCG-AI/blob/e13f9a9c0b93f0d5b8a067702474098552061a45/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/DJ-Huang/PCG-AI/blob/e13f9a9c0b93f0d5b8a067702474098552061a45/README.md"
+      },
+      {
+        "label": "Author version file",
+        "url": "https://github.com/DJ-Huang/PCG-AI/blob/e13f9a9c0b93f0d5b8a067702474098552061a45/VERSION"
+      }
+    ],
+    "tags": [
+      "Procedural assets",
+      "Scene graphs",
+      "Unity",
+      "Cross-host contracts"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "animstudio-sheggyb",
+    "name": "AnimStudio · Sheggyb",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Browser-based character animation authoring, layered clip editing and GLB export with motion metadata.",
+    "detail": "Pinned author package version 1.5.3 is marked private. Documentation describes skeleton and layer editing, locally saved projects, GLB export and JSON clip-event metadata, with an optional MCP bridge. No direct FBX export claim. The author reports 81 headless unit tests; no exact CI evidence was located, and author tests do not establish independent engine import or GLB parity. Original software package declares AGPL-3.0-or-later. Animation packs are separately user-provided; the tracked animations directory contains instructions rather than bundled animation packs. Mixamo, Quaternius and other third-party rights remain separate. No agent, service, editor, private project, asset or package run or acquired.",
+    "url": "https://github.com/Sheggyb/AnimStudio",
+    "links": [
+      {
+        "label": "Pinned original author source",
+        "url": "https://github.com/Sheggyb/AnimStudio/tree/7be8a3e0302487c51e97dc4f8e106cbea054d573"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Sheggyb/AnimStudio/blob/7be8a3e0302487c51e97dc4f8e106cbea054d573/README.md"
+      },
+      {
+        "label": "Version and software-license declaration",
+        "url": "https://github.com/Sheggyb/AnimStudio/blob/7be8a3e0302487c51e97dc4f8e106cbea054d573/package.json"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/Sheggyb/AnimStudio/blob/7be8a3e0302487c51e97dc4f8e106cbea054d573/LICENSE"
+      },
+      {
+        "label": "Third-party animation-pack instructions",
+        "url": "https://github.com/Sheggyb/AnimStudio/blob/7be8a3e0302487c51e97dc4f8e106cbea054d573/animations/README.md"
+      }
+    ],
+    "tags": [
+      "Character animation",
+      "Rigging",
+      "GLB export",
+      "Layered animation"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

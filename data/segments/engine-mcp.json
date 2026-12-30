@@ -524,5 +524,46 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-agent-kit",
+    "name": "Godot Agent Kit",
+    "category": "engine-mcp",
+    "type": "mcp",
+    "collection": "tools",
+    "summary": "Godot editor and gameplay QA bridge with semantic assertions, input sequencing and project validation.",
+    "detail": "Author source describes separate editor and runtime components, pre-test analysis, semantic observations and input-sequence assertions, headless validation and Godot version-specific documentation. The author declares Godot 4.5+ support and development testing on 4.7.2; broader compatibility and exact push CI were not established. State-editing and debug interfaces are outside this static architecture review. Audio and music generation capabilities were not used or reproduced. Original MIT software names GrandpaEJ; Godot, third-party assets and dependencies have separate terms. No installation, live editor, runtime, network connection, audio or game run.",
+    "url": "https://github.com/Godot4-Addons/godot-agent-kit",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/Godot4-Addons/godot-agent-kit/tree/41b73921cdfc70e1667dd025034dddb722346a00"
+      },
+      {
+        "label": "MIT original software license",
+        "url": "https://github.com/Godot4-Addons/godot-agent-kit/blob/41b73921cdfc70e1667dd025034dddb722346a00/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Godot4-Addons/godot-agent-kit/blob/41b73921cdfc70e1667dd025034dddb722346a00/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Editor integration",
+      "QA",
+      "Semantic assertions"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

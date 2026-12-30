@@ -1942,4 +1942,11 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "turnfall-rociiu": ["other"],
   "kasane-believee": ["other"],
   "loop-box-gozoho": ["other"],
+
+  "bubble-shift-wuyn": ["other"],
+  "mosswood-roll-call-harborcatch": ["other"],
+  "aurora-salvager-embertrail": ["other"],
+  "paper-frontier-shaikh-adil": ["other"],
+  "portalwake-streboli": ["other"],
+  "agility-rush-allgrit": ["other"],
 };

@@ -1017,5 +1017,104 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-ai-game-workflow-monstermic",
+    "name": "Godot AI Game Workflow",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Versioned, evidence-gated Godot game-production workflow with reviewable milestones and release integrity.",
+    "detail": "Author v1.4 supports offline top-down 2D GDScript games, deterministic work scheduling and structured requirement, asset, evidence and approval IDs. Human-gated and explicitly opted-in AI staging modes separate creative decisions from implementation. The author describes exact PR-head, scope and independent-review checks and release-artifact validation; these are workflow contracts, not proof that the game is fun or authorization for external actions. Exact author push CI workflow summary succeeded; job-level coverage and independent runs are not established. Apache-2.0 workflow software; CC0-1.0 generated game skeleton per NOTICE, separate generated game and third-party terms. No code, game, repository action, service or media run or acquired.",
+    "url": "https://github.com/monstermic/godot-ai-game-workflow",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/monstermic/godot-ai-game-workflow/tree/4d5908b8ec31d3cc0b3da85433dbe95b08cf02f3"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/monstermic/godot-ai-game-workflow/blob/4d5908b8ec31d3cc0b3da85433dbe95b08cf02f3/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/monstermic/godot-ai-game-workflow/blob/4d5908b8ec31d3cc0b3da85433dbe95b08cf02f3/README.md"
+      },
+      {
+        "label": "Original attribution and skeleton license",
+        "url": "https://github.com/monstermic/godot-ai-game-workflow/blob/4d5908b8ec31d3cc0b3da85433dbe95b08cf02f3/NOTICE"
+      },
+      {
+        "label": "Exact author CI workflow summary",
+        "url": "https://github.com/monstermic/godot-ai-game-workflow/actions/runs/29438939463"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Production workflow",
+      "Evidence",
+      "Release integrity"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "gamedirector-sttrevens",
+    "name": "GameDirector · Sttrevens",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Engine-adapter contract for deterministic in-game cinematic timelines and reviewable scene direction.",
+    "detail": "Author v0.1.0 uses game-supplied characters, clips and locations with structured JSON timelines. The documented engine contract 1.2 uses frozen golden versions and declared adapter capabilities, rejecting unsupported motions rather than silently substituting defaults. Unity, Godot and Three.js adapters are described; Unreal is planned. Author release metadata confirms native artifacts for Apple silicon, Intel Mac, Windows and Linux but author reports primary testing on Apple silicon only, other platforms less tested. Exact author Verify director product workflow summary succeeded, not independent runtime or cross-engine pixel parity. Original MIT software and separate third-party terms; no executable, media, audio, engine or render run.",
+    "url": "https://github.com/Sttrevens/GameDirector",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/Sttrevens/GameDirector/tree/5b1b3ddaa5f7edc857454c54ae5170e40a19ed89"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/Sttrevens/GameDirector/blob/5b1b3ddaa5f7edc857454c54ae5170e40a19ed89/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Sttrevens/GameDirector/blob/5b1b3ddaa5f7edc857454c54ae5170e40a19ed89/README.md"
+      },
+      {
+        "label": "Versioned engine contract",
+        "url": "https://github.com/Sttrevens/GameDirector/blob/5b1b3ddaa5f7edc857454c54ae5170e40a19ed89/docs/contract/README.md"
+      },
+      {
+        "label": "Exact author Verify director product workflow summary",
+        "url": "https://github.com/Sttrevens/GameDirector/actions/runs/38544224866"
+      },
+      {
+        "label": "Official release metadata only",
+        "url": "https://github.com/Sttrevens/GameDirector/releases/tag/v0.1.0"
+      }
+    ],
+    "tags": [
+      "Cutscenes",
+      "Engine contract",
+      "Timeline",
+      "Deterministic direction"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

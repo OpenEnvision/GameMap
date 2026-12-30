@@ -8697,5 +8697,113 @@
     "logoSourceUrl": null,
     "notes": "Credit Michael Tiller as named MIT copyright holder. Original software license and third-party dependencies/services are separate. No logo or asset adopted.",
     "sha256": null
+  },
+  "maul2d": {
+    "organization": "Sirac Ozmen",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Rawframe-Project/maul2d/blob/f1fd553bf657e9e096e74c93eae59fb748b2db72/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit Sirac Ozmen as named in the pinned original software license. Third-party terms remain separate; no logo or asset adopted.",
+    "sha256": null
+  },
+  "godot-ai-animation-toolkit": {
+    "organization": "michaltomczykowski",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/michaltomczykowski/godot-ai-animation-toolkit/blob/8f1724ded9fbaf01246ba9a15163636b1b59eec3/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit michaltomczykowski as named in the pinned original software license. Third-party terms remain separate; no logo or asset adopted.",
+    "sha256": null
+  },
+  "shapewright": {
+    "organization": "billtruong003",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/billtruong003/ShapeWright/tree/e01b268a8987bb3abc95c9754292aa4667b8ff9e",
+    "logoSourceUrl": null,
+    "notes": "Credit billtruong003 as public repository maintainer handle only; original license has no named project copyright holder. Third-party terms remain separate; no logo or asset adopted.",
+    "sha256": null
+  },
+  "blender-skills-arjun988": {
+    "organization": "blender-skills contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit blender-skills contributors as named in the pinned original software license. Third-party terms remain separate; no logo or asset adopted.",
+    "sha256": null
+  },
+  "godot-level-builder": {
+    "organization": "Gleb S",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/glebasos/GodotLevelBuilder/blob/245f1f3f944a20dd37245cae6df0343c51555d3d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit Gleb S as named in the pinned original software license. Third-party terms remain separate; no logo or asset adopted.",
+    "sha256": null
+  },
+  "godot-ai-game-workflow-monstermic": {
+    "organization": "Monstermic",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/monstermic/godot-ai-game-workflow/blob/4d5908b8ec31d3cc0b3da85433dbe95b08cf02f3/NOTICE",
+    "logoSourceUrl": null,
+    "notes": "Credit Monstermic per pinned original project source NOTICE. Third-party terms remain separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "godot-blender-asset-pipeline": {
+    "organization": "CaDs",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/CaDs/godot-blender-asset-pipeline/tree/6d30b2ecb7db67abcd6e7a801c46ce7466b1a8f2",
+    "logoSourceUrl": null,
+    "notes": "Credit CaDs per public repository maintainer handle; no named copyright identity in license text. Third-party terms remain separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "gamedirector-sttrevens": {
+    "organization": "Sttrevens",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Sttrevens/GameDirector/blob/5b1b3ddaa5f7edc857454c54ae5170e40a19ed89/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit Sttrevens per pinned original project source LICENSE. Third-party terms remain separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "picg-pcg-ai": {
+    "organization": "DJ-Huang",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/DJ-Huang/PCG-AI/tree/e13f9a9c0b93f0d5b8a067702474098552061a45",
+    "logoSourceUrl": null,
+    "notes": "Credit DJ-Huang per public repository maintainer handle; no named copyright identity in license text. Third-party terms remain separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "ludra": {
+    "organization": "Ludra contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ersingvn/ludra/blob/2787bb9ab458e0b82291f348563fce2b6a643604/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit Ludra contributors as named in the pinned original MIT software license. Other dependencies, assets and services have separate terms; no mark or asset adopted.",
+    "sha256": null
+  },
+  "godot-agent-kit": {
+    "organization": "GrandpaEJ",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Godot4-Addons/godot-agent-kit/blob/41b73921cdfc70e1667dd025034dddb722346a00/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit GrandpaEJ as named in the pinned original MIT software license. Other dependencies, assets and services have separate terms; no mark or asset adopted.",
+    "sha256": null
+  },
+  "animstudio-sheggyb": {
+    "organization": "Sheggyb",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Sheggyb/AnimStudio/tree/7be8a3e0302487c51e97dc4f8e106cbea054d573",
+    "logoSourceUrl": null,
+    "notes": "Credit public repository maintainer handle only; generic AGPL text has no named project copyright holder. Third-party packs and services retain separate rights; no logo or asset adopted.",
+    "sha256": null
   }
 }

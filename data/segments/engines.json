@@ -1246,5 +1246,120 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "maul2d",
+    "name": "Maul2D",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "C17 game physics library designed for deterministic snapshots, rollback and replay.",
+    "detail": "Author version file is 1.15.0. This is non-AI game physics infrastructure; its interface and snapshot/replay contracts are relevant to deterministic game validation. The documented performance comparison uses earlier Maul2D 1.13.0 on one Ryzen/WSL2 machine, best of 24 runs, and is not a CI timing gate. It is slower than Box2D 3.2.0 in seven of eight reported configuration rows; the older Box2D comparison is not a universal speedup. Exact author push CI, release, pages, CodeQL and scorecard workflow summaries succeeded. Original library MIT; modified or adapted Box2D, LiquidFun and Chipmunk2D code retains separate notices, and testbed dependencies are distinct. No engine, benchmark, package, physics simulation or gameplay run.",
+    "url": "https://github.com/Rawframe-Project/maul2d",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/Rawframe-Project/maul2d/tree/f1fd553bf657e9e096e74c93eae59fb748b2db72"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/Rawframe-Project/maul2d/blob/f1fd553bf657e9e096e74c93eae59fb748b2db72/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Rawframe-Project/maul2d/blob/f1fd553bf657e9e096e74c93eae59fb748b2db72/README.md"
+      },
+      {
+        "label": "Version manifest",
+        "url": "https://github.com/Rawframe-Project/maul2d/blob/f1fd553bf657e9e096e74c93eae59fb748b2db72/.release-please-manifest.json"
+      },
+      {
+        "label": "Author performance methodology and results",
+        "url": "https://github.com/Rawframe-Project/maul2d/blob/f1fd553bf657e9e096e74c93eae59fb748b2db72/docs/internals/performance.md"
+      },
+      {
+        "label": "Exact author ci workflow summary",
+        "url": "https://github.com/Rawframe-Project/maul2d/actions/runs/52501891372"
+      },
+      {
+        "label": "Exact author release workflow summary",
+        "url": "https://github.com/Rawframe-Project/maul2d/actions/runs/52501890699"
+      },
+      {
+        "label": "Exact author scorecard workflow summary",
+        "url": "https://github.com/Rawframe-Project/maul2d/actions/runs/52501890763"
+      },
+      {
+        "label": "Exact author pages workflow summary",
+        "url": "https://github.com/Rawframe-Project/maul2d/actions/runs/52501890764"
+      },
+      {
+        "label": "Exact author codeql workflow summary",
+        "url": "https://github.com/Rawframe-Project/maul2d/actions/runs/52501890758"
+      }
+    ],
+    "tags": [
+      "Game physics",
+      "Rollback",
+      "Determinism",
+      "Replay"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "ludra",
+    "name": "Ludra",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Agent-oriented 2D and 3D game engine with deterministic simulation, gameplay assertions, search and visual review.",
+    "detail": "Author v1.0 documentation describes scene JSON, fixed-step simulation, ordinary input replay, assertions, level-solving and fuzzing, and rendered screenshots from browser-based review. A scripted passing path is not proof of general playability; heuristic quality flags do not certify aesthetics. Development recordings may contain player sessions and were not accessed. Exact author push CI and Release workflow summaries succeeded; job-level evidence was unavailable, so test or platform coverage is not independently established. MIT original software credits Ludra contributors; dependencies, game assets and recordings have separate terms. No package, model, audio, user recording, engine or game was accessed or run.",
+    "url": "https://github.com/ersingvn/ludra",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/ersingvn/ludra/tree/2787bb9ab458e0b82291f348563fce2b6a643604"
+      },
+      {
+        "label": "MIT original software license",
+        "url": "https://github.com/ersingvn/ludra/blob/2787bb9ab458e0b82291f348563fce2b6a643604/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/ersingvn/ludra/blob/2787bb9ab458e0b82291f348563fce2b6a643604/README.md"
+      },
+      {
+        "label": "Exact author CI workflow summary",
+        "url": "https://github.com/ersingvn/ludra/actions/runs/50549583430"
+      },
+      {
+        "label": "Exact author release workflow summary",
+        "url": "https://github.com/ersingvn/ludra/actions/runs/50551032119"
+      }
+    ],
+    "tags": [
+      "Game engine",
+      "Deterministic simulation",
+      "Playtesting",
+      "Level verification"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

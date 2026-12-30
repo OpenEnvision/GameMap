@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **833 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **845 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -26,12 +26,12 @@
 ## 目录
 
 - [1. 编程智能体](#agents) — 26 项资源
-- [2. 引擎与创作工具 MCP](#engine-mcp) — 16 项资源
-- [3. 引擎与渲染](#engines) — 132 项资源
+- [2. 引擎与创作工具 MCP](#engine-mcp) — 17 项资源
+- [3. 引擎与渲染](#engines) — 134 项资源
 - [4. 2D 美术与精灵](#2d) — 325 项资源
-- [5. 3D 资产与动画](#3d) — 161 项资源
+- [5. 3D 资产与动画](#3d) — 168 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 106 项资源
+- [7. 游戏生成与设计](#production) — 108 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -294,6 +294,7 @@ Copilot 能生成代码改动、建议终端命令，并根据错误继续调整
 | [PlayCanvas Editor MCP Server](https://developer.playcanvas.com/user-manual/editor/mcp-server/) | 把 AI 编程助手接入 PlayCanvas Editor，编辑场景并检查游戏运行结果。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Biome libGDX MCP](https://github.com/german-krasnikov/biome-libgdx-mcp) · 2026 | 检查并编辑运行中的 libGDX 桌面游戏已注册 Scene2D 与三维对象。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [XUUnity MCP](https://github.com/FoxsterDev/xuunity-mcp) · 2026 | 面向编译、场景断言及测试证据的本地 Unity 编辑器验证桥。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Godot Agent Kit](https://github.com/Godot4-Addons/godot-agent-kit) · 2026 | 提供语义断言、输入序列和项目验证的 Godot 编辑器与游戏质检桥接工具。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -394,6 +395,12 @@ MIT 源码审阅的独立工具。精确 Integration Tests 工作流通过 Windo
 
 标签: `Unity` · `Editor QA` · `Compile evidence` · `MCP`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/FoxsterDev/xuunity-mcp/tree/c4d8256f07d2118a14cf05f0c6ac8256704e57db) · [Original MIT software license](https://github.com/FoxsterDev/xuunity-mcp/blob/c4d8256f07d2118a14cf05f0c6ac8256704e57db/LICENSE) · [Author verification scope and status](https://github.com/FoxsterDev/xuunity-mcp/blob/c4d8256f07d2118a14cf05f0c6ac8256704e57db/docs/reference/STATUS.md) · [Exact author CI](https://github.com/FoxsterDev/xuunity-mcp/actions/runs/52754286290)
 
+**[Godot Agent Kit](https://github.com/Godot4-Addons/godot-agent-kit)**
+
+作者源码描述分离的编辑器与运行时组件、测试前分析、语义观察和输入序列断言、无界面验证以及针对 Godot 版本的文档。作者声明支持 Godot 4.5+，开发测试使用 4.7.2；未确认更广泛兼容性或精确 push CI。状态修改和调试接口不属于本次静态架构审阅范围。未使用或再现其音频与音乐生成能力。原始 MIT 软件具名 GrandpaEJ；Godot、第三方资产与依赖条款独立。未安装、连接编辑器或网络、运行游戏/运行时及获取音频。
+
+标签: `Godot` · `Editor integration` · `QA` · `Semantic assertions`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/Godot4-Addons/godot-agent-kit/tree/41b73921cdfc70e1667dd025034dddb722346a00) · [MIT original software license](https://github.com/Godot4-Addons/godot-agent-kit/blob/41b73921cdfc70e1667dd025034dddb722346a00/LICENSE) · [Pinned author documentation](https://github.com/Godot4-Addons/godot-agent-kit/blob/41b73921cdfc70e1667dd025034dddb722346a00/README.md)
+
 </details>
 
 <a id="engines"></a>
@@ -413,6 +420,8 @@ MIT 源码审阅的独立工具。精确 Integration Tests 工作流通过 Windo
 | [RPG Reactor](https://github.com/Psychronic-Games/RPGReactor) · 2026 | 面向熟悉 MV/MZ 式地图、事件与数据库的开源 RPG 编辑器和运行时，支持 2D 与 3D 渲染。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
 | [Shuyi Engine](https://github.com/ibasho-corp/shuyi-engine) · 2026 | 面向智能体的 Rust 引擎，用于确定性网格二维像素游戏。 | 工具与平台 | 代码开发 / 测试验证 |
 | [BrioJS Core](https://github.com/brio-js/core) · 2026 | 网页二维与三维游戏引擎，支持种子模拟、显式步进及可序列化检查点。 | 工具与平台 | 代码开发 / 测试验证 |
+| [Maul2D](https://github.com/Rawframe-Project/maul2d) · 2026 | 面向确定性快照、回滚及回放的 C17 游戏物理库。 | 工具与平台 | 代码开发 / 测试验证 |
+| [Ludra](https://github.com/ersingvn/ludra) · 2026 | 面向智能体的二维与三维游戏引擎，支持确定性模拟、玩法断言、搜索和视觉审阅。 | 工具与平台 | 代码开发 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -470,6 +479,18 @@ MIT v0.99.8.7 原始代码包含 NW.js 编辑器、PixiJS 8 与 Three.js 渲染�
 作者 v0.4.1 提供 WebGL2 与 Canvas2D 渲染、glTF 路径、手动步进与快照。精确作者 CI 九项通过，包括 Chromium 浏览器端到端检查、Node 22/24 及五个下游项目。纯 Node 无界面执行、WebGPU 与 LOD 尚在规划；伴随 MCP beta 仅含 brio_project_info，而非完整创作能力。原始代码采用 MIT，并保留改编 Three.js/Godot 的署名；零运行时依赖不代表上游版权已消除。未运行引擎、软件包或游戏。
 
 标签: `WebGL2` · `Replay` · `Checkpoints` · `Game engine`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/brio-js/core/tree/599aff717a86aeef7796693ab61f15fe45708d39) · [MIT original code license](https://github.com/brio-js/core/blob/599aff717a86aeef7796693ab61f15fe45708d39/LICENSE.txt) · [Proposed MCP authoring architecture](https://github.com/brio-js/core/blob/599aff717a86aeef7796693ab61f15fe45708d39/docs/architecture/MCP_GAME_AUTHORING.md) · [Companion MCP beta (one tool)](https://github.com/brio-js/mcp/tree/413c18549614bad97634cb99126b7b5c244c4cbf) · [Exact author CI](https://github.com/brio-js/core/actions/runs/52278062230)
+
+**[Maul2D](https://github.com/Rawframe-Project/maul2d)**
+
+作者版本文件为 1.15.0。它是非 AI 游戏物理基础设施，接口与快照／回放契约对确定性游戏验证有价值。文档性能比较使用较早的 Maul2D 1.13.0，在单台 Ryzen／WSL2 机器取 24 次最优值，并非 CI 计时门槛。对 Box2D 3.2.0，其八行配置中七行较慢；相较旧版 Box2D 的数字不代表普遍提速。精确作者 push CI、发行、Pages、CodeQL 与 Scorecard 工作流摘要成功。原始库 MIT，改写或改编的 Box2D、LiquidFun、Chipmunk2D 代码保留独立署名，测试台依赖也独立。未运行引擎、基准、软件包、物理模拟或游戏。
+
+标签: `Game physics` · `Rollback` · `Determinism` · `Replay`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/Rawframe-Project/maul2d/tree/f1fd553bf657e9e096e74c93eae59fb748b2db72) · [Pinned original software license](https://github.com/Rawframe-Project/maul2d/blob/f1fd553bf657e9e096e74c93eae59fb748b2db72/LICENSE) · [Pinned author documentation](https://github.com/Rawframe-Project/maul2d/blob/f1fd553bf657e9e096e74c93eae59fb748b2db72/README.md) · [Version manifest](https://github.com/Rawframe-Project/maul2d/blob/f1fd553bf657e9e096e74c93eae59fb748b2db72/.release-please-manifest.json) · [Author performance methodology and results](https://github.com/Rawframe-Project/maul2d/blob/f1fd553bf657e9e096e74c93eae59fb748b2db72/docs/internals/performance.md) · [Exact author ci workflow summary](https://github.com/Rawframe-Project/maul2d/actions/runs/52501891372) · [Exact author release workflow summary](https://github.com/Rawframe-Project/maul2d/actions/runs/52501890699) · [Exact author scorecard workflow summary](https://github.com/Rawframe-Project/maul2d/actions/runs/52501890763) · [Exact author pages workflow summary](https://github.com/Rawframe-Project/maul2d/actions/runs/52501890764) · [Exact author codeql workflow summary](https://github.com/Rawframe-Project/maul2d/actions/runs/52501890758)
+
+**[Ludra](https://github.com/ersingvn/ludra)**
+
+作者 v1.0 文档描述场景 JSON、固定步长模拟、普通输入回放、断言、关卡求解与模糊测试，以及浏览器审阅的实际渲染静态帧。脚本通过路径不证明普遍可玩性，启发式质量标记也不认证美术品质。开发阶段录制可能含玩家会话，本次未访问。精确作者 push CI 与 Release 工作流摘要成功；未取得任务级证据，不单独确认测试或平台覆盖。MIT 原始软件署名 Ludra contributors，依赖、游戏资产及录制内容另有条款。未获取或运行软件包、模型、音频、用户录像、引擎或游戏。
+
+标签: `Game engine` · `Deterministic simulation` · `Playtesting` · `Level verification`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/ersingvn/ludra/tree/2787bb9ab458e0b82291f348563fce2b6a643604) · [MIT original software license](https://github.com/ersingvn/ludra/blob/2787bb9ab458e0b82291f348563fce2b6a643604/LICENSE) · [Pinned author documentation](https://github.com/ersingvn/ludra/blob/2787bb9ab458e0b82291f348563fce2b6a643604/README.md) · [Exact author CI workflow summary](https://github.com/ersingvn/ludra/actions/runs/50549583430) · [Exact author release workflow summary](https://github.com/ersingvn/ludra/actions/runs/50551032119)
 
 </details>
 
@@ -4947,6 +4968,7 @@ Krita 5.3 手册从空画布和角色草稿开始。调整关键帧间隔，把�
 | [stylized-3d](https://github.com/ShawnLYZ/stylized-3d) · 2026 | 面向 Three.js 与 React Three Fiber 场景的智能体风格化渲染技能。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Blender Game](https://github.com/cgrgurz/blender-game) · 2026 | 面向 Blender 游戏资产制作的技能，附静态网格、变换、权重与材质检查器。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Blender Low-Poly Assets](https://github.com/0x0bug/blender-lowpoly-assets) · 2026 | 具备几何检查及最新预览约束的静态低多边形资产制作与导出技能。 | 工具与平台 | 美术资产 / 测试验证 |
+| [Blender Skills · arjun988](https://github.com/arjun988/blender-skills) · 2026 | 面向多个智能体宿主、支持建模、技术美术和引擎导出流程的原始 Blender 技能包。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets) | 用 Godot 几何与验证流程构建可复用的风格化 3D 资产。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 
 <details>
@@ -4969,6 +4991,12 @@ MIT 工具提供草模、细节、贴图流程。检查器读取选中或可见�
 MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素以及预算；导出流程绑定源码和预览哈希，重新导入暂存 GLB、复核输入不变后原子替换。骨骼、形态目标和动画不在范围内。作者报告 Windows Blender 5.2.2 测试，未独立运行或评估小模型。
 
 标签: `Blender` · `GLB` · `Low-poly` · `Asset QA`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned source revision](https://github.com/0x0bug/blender-lowpoly-assets/tree/87e42972e06003fdc9388e786387341407e7d005) · [MIT code license](https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/LICENSE) · [Validator](https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/scripts/validate_lowpoly.py) · [Export contract](https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/scripts/export_glb.py)
+
+**[Blender Skills · arjun988](https://github.com/arjun988/blender-skills)**
+
+作者版本清单 2.2.0 列出 95 项技能和 176 份参考资料，与较旧描述不同。技能给出建模、材质、拓扑、场景、动画与导出指引；实时 Blender 交互依赖独立维护且已收录的 MCP for Blender（旧名 blender-mcp），不是新增 MCP 实现。精确作者 Validate skills 工作流摘要成功；技能校验不证明成功 Blender 渲染、商业游戏资产质量或跨引擎导入一致。原始技能包 MIT，具名贡献者；MCP、Blender 和第三方条款独立。未安装、连接 Blender 或运行智能体、资产、音频及导出。
+
+标签: `Blender` · `Agent skills` · `Technical art` · `Asset workflows`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c) · [Pinned original software license](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/LICENSE) · [Pinned author documentation](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/README.md) · [Version and skill/reference counts](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/version.json) · [Package metadata](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/package.json) · [Separately maintained MCP dependency](https://github.com/ahujasid/mcp-for-blender) · [Exact author Validate skills workflow summary](https://github.com/arjun988/blender-skills/actions/runs/52570106520)
 
 **[Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets)**
 
@@ -5020,6 +5048,12 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [charpipe](https://github.com/bakboem/ai-3d-character-pipeline) · 2026 | 包含重建、绑定交接检查的角色制作编排。 | 工具与平台 | 美术资产 / 测试验证 |
 | [NB3 Cloth Physics](https://github.com/bakboem/nb3-cloth-physics) · 2026 | 针对近似衣物行为的 Three.js 布料实现与源码测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Just Add Z](https://github.com/lurkar/just-add-z) · 2026 | Claude Code 驱动的模型、绑定、动画、资产检查与导出工作区。 | 工具与平台 | 美术资产 / 测试验证 |
+| [Godot AI Animation Toolkit](https://github.com/michaltomczykowski/godot-ai-animation-toolkit) · 2026 | 支持程序化动画片段、骨骼绑定与原生播放验证的 Godot 动画创作和检查工具。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [ShapeWright](https://github.com/billtruong003/ShapeWright) · 2026 | 采用声明式 YAML、确定性几何、多层验证与 GLB 导出的游戏资产建模工具。 | 工具与平台 | 美术资产 / 测试验证 |
+| [GodotLevelBuilder](https://github.com/glebasos/GodotLevelBuilder) · 2026 | 采用可编辑资源与原生场景烘焙的独立 Godot/C# 参数化关卡白盒编辑器。 | 工具与平台 | 场景 / 美术资产 |
+| [Godot–Blender Asset Pipeline](https://github.com/CaDs/godot-blender-asset-pipeline) · 2026 | 以证据驱动的 Blender→GLB→Godot 资产流程，采用固定机位审阅和明确的质量阻断条件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [PICG · PCG-AI](https://github.com/DJ-Huang/PCG-AI) · 2026 | 以可编辑跨宿主源契约和 Unity 集成为基础的程序化资产图创作工具。 | 工具与平台 | 美术资产 / 场景 / 代码开发 |
+| [AnimStudio · Sheggyb](https://github.com/Sheggyb/AnimStudio) · 2026 | 基于浏览器的角色动画创作、分层片段编辑和带动作元数据的 GLB 导出工具。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -5226,6 +5260,42 @@ MIT v1.0.0 原始代码与测试，以及另行保留全部权利的公开演示
 作者插件 v0.5.0 描述支持 GLB/FBX/USDZ 导出的本地三维资产流程。网页演示不含 AI 引擎；macOS beta 仅工作区而非本地 AI 引擎，本地 AI 生成需要 Windows/NVIDIA，付费 Tripo 为可选且另有账户凭据与费用。精确作者 macOS CI 通过工作区冒烟及插件验证／测试，不是 Windows GPU 引擎测试。作者 README 中较小显存数据来自同一 RTX 4090 填充显存模拟，而非独立多卡；测试仅单图／动作样例且 FLUX 未测。MIT 插件软件不涵盖独立模型、权重、动作资产与服务。未使用插件、媒体、模型、服务或运行时。
 
 标签: `Character assets` · `Rigging` · `Animation` · `Asset inspection`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/lurkar/just-add-z/tree/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec) · [MIT original software license](https://github.com/lurkar/just-add-z/blob/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec/LICENSE) · [Plugin version manifest](https://github.com/lurkar/just-add-z/blob/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec/.claude-plugin/plugin.json) · [Exact author Mac CI](https://github.com/lurkar/just-add-z/actions/runs/48483786663)
+
+**[Godot AI Animation Toolkit](https://github.com/michaltomczykowski/godot-ai-animation-toolkit)**
+
+作者 2.0.0 发行说明列出十个工具族和 103 项操作，涉及程序化人形动画、AnimationTree 接线、序列组合和编辑器检查。发行验收使用 Godot 4.7.2 与 Godot AI 4.4.2 的 Windows/Linux 环境；作者称干净安装检查和 Linux 渲染预览检查通过，但原版 Godot 在 Linux 的偶发场景保存崩溃尚未解决。游戏角色移动和碰撞独立于生成片段。两次精确作者 push CI 工作流摘要成功，不代表独立测试或更广泛平台确认。原始插件 MIT；Godot AI 依赖与第三方素材条款独立。作者明确私有骨骼和审阅录像未随发行发布。未运行编辑器、软件包、模型或动画，也未获取媒体。
+
+标签: `Godot` · `Animation` · `Rigging` · `Motion inspection`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/michaltomczykowski/godot-ai-animation-toolkit/tree/8f1724ded9fbaf01246ba9a15163636b1b59eec3) · [Pinned original software license](https://github.com/michaltomczykowski/godot-ai-animation-toolkit/blob/8f1724ded9fbaf01246ba9a15163636b1b59eec3/LICENSE) · [Pinned author documentation](https://github.com/michaltomczykowski/godot-ai-animation-toolkit/blob/8f1724ded9fbaf01246ba9a15163636b1b59eec3/README.md) · [Author release qualification and known limits](https://github.com/michaltomczykowski/godot-ai-animation-toolkit/blob/8f1724ded9fbaf01246ba9a15163636b1b59eec3/docs/releases/2.0.0.md) · [Exact author CI workflow summary](https://github.com/michaltomczykowski/godot-ai-animation-toolkit/actions/runs/46860420779) · [Exact author CI workflow summary](https://github.com/michaltomczykowski/godot-ai-animation-toolkit/actions/runs/46860404828)
+
+**[ShapeWright](https://github.com/billtruong003/ShapeWright)**
+
+作者软件包版本 1.0.0 描述具名部件与参数构造、八层验证和可复现导出。作者实验台账记录十次新智能体实验，均来自同一模型家族，其中一次使用较小模型，跨厂商测试受阻。一个成本目标未达到，留出任务成本提高 81%；一个模块化房屋套件验收仅部分通过。作者报告 Godot 引擎内交付，不等于独立 Unreal 或普遍品质保证。四个精确作者 push CI、发行及文档工作流摘要成功。原始软件 Apache-2.0，导入资产和依赖条款独立。未运行或获取建模、渲染、模型、软件包和游戏。
+
+标签: `Procedural assets` · `Mesh validation` · `GLB export` · `Authoring recipes`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/billtruong003/ShapeWright/tree/e01b268a8987bb3abc95c9754292aa4667b8ff9e) · [Pinned original software license](https://github.com/billtruong003/ShapeWright/blob/e01b268a8987bb3abc95c9754292aa4667b8ff9e/LICENSE) · [Pinned author documentation](https://github.com/billtruong003/ShapeWright/blob/e01b268a8987bb3abc95c9754292aa4667b8ff9e/README.md) · [Package version and license declaration](https://github.com/billtruong003/ShapeWright/blob/e01b268a8987bb3abc95c9754292aa4667b8ff9e/pyproject.toml) · [Author experiment ledger including negative results](https://github.com/billtruong003/ShapeWright/blob/e01b268a8987bb3abc95c9754292aa4667b8ff9e/docs/experiments/README.md) · [Exact author ci workflow summary](https://github.com/billtruong003/ShapeWright/actions/runs/37404381933) · [Exact author release workflow summary](https://github.com/billtruong003/ShapeWright/actions/runs/37404381875) · [Exact author docs workflow summary](https://github.com/billtruong003/ShapeWright/actions/runs/37404381960) · [Exact author ci workflow summary](https://github.com/billtruong003/ShapeWright/actions/runs/37403496488)
+
+**[GodotLevelBuilder](https://github.com/glebasos/GodotLevelBuilder)**
+
+作者文档描述非 AI 的 Godot 4.7/C# 桌面关卡设计程序：程序化 ArrayMesh 基元、吸附、可编辑 Resource 源和原生 .tscn 烘焙。预览烘焙不同于向目标项目导出合并几何与碰撞，不代表已验证关卡可玩性或寻路保证。源码含 Kenney 原型纹理包，条款独立。原始软件 MIT；未找到精确作者 push CI，未确认发行包或独立运行时验证。未运行原生编辑器、项目或游戏，也未获取媒体。
+
+标签: `Godot` · `Level blockout` · `Procedural geometry` · `Scene baking`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/glebasos/GodotLevelBuilder/tree/245f1f3f944a20dd37245cae6df0343c51555d3d) · [Pinned original software license](https://github.com/glebasos/GodotLevelBuilder/blob/245f1f3f944a20dd37245cae6df0343c51555d3d/LICENSE) · [Pinned author documentation](https://github.com/glebasos/GodotLevelBuilder/blob/245f1f3f944a20dd37245cae6df0343c51555d3d/README.md)
+
+**[Godot–Blender Asset Pipeline](https://github.com/CaDs/godot-blender-asset-pipeline)**
+
+作者在 macOS、Blender 5.1.2 与 Godot 4.7 上记录程序化资产测试预设：七项单元测试通过，导入场景可见 12 个网格实例、9,348 个可见三角形、三个材质、两个碰撞节点。干净副本复验通过；一张接近视图被拒后重新捕获。作者明确原始预设渲染只证明机制，不代表商业视觉品质或最终验收。未找到精确 push CI。原始软件 MIT，版权行未具名；使用作者仓库标识 CaDs，工具、资产及可选服务条款独立。未构建、获取媒体或运行引擎。
+
+标签: `Blender` · `Godot` · `Asset export` · `Visual review`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/CaDs/godot-blender-asset-pipeline/tree/6d30b2ecb7db67abcd6e7a801c46ce7466b1a8f2) · [Pinned original software license](https://github.com/CaDs/godot-blender-asset-pipeline/blob/6d30b2ecb7db67abcd6e7a801c46ce7466b1a8f2/LICENSE) · [Pinned author documentation](https://github.com/CaDs/godot-blender-asset-pipeline/blob/6d30b2ecb7db67abcd6e7a801c46ce7466b1a8f2/README.md) · [Author fixture validation and limits](https://github.com/CaDs/godot-blender-asset-pipeline/blob/6d30b2ecb7db67abcd6e7a801c46ce7466b1a8f2/VALIDATION.md)
+
+**[PICG · PCG-AI](https://github.com/DJ-Huang/PCG-AI)**
+
+作者版本文件为 0.1.0。作者文档描述原生 C++ 图核心、可编辑 .pcg 源、网页创作、Unity 场景绑定和程序化资产导出；Unity Player 目前需要同机原生计算服务辅助进程。Unreal、Godot、Blender 与独立 Three.js 运行时适配器明确属于计划，不是已核实当前功能。可选 Meshy 与 Tripo 服务有独立访问条件和条款，本次未调用 API。未找到精确 push CI。原始软件 Apache-2.0，通用许可未具名版权人，仅据原仓库公开维护者标识署名。未运行原生进程、服务或获取资产、媒体。
+
+标签: `Procedural assets` · `Scene graphs` · `Unity` · `Cross-host contracts`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/DJ-Huang/PCG-AI/tree/e13f9a9c0b93f0d5b8a067702474098552061a45) · [Pinned original software license](https://github.com/DJ-Huang/PCG-AI/blob/e13f9a9c0b93f0d5b8a067702474098552061a45/LICENSE) · [Pinned author documentation](https://github.com/DJ-Huang/PCG-AI/blob/e13f9a9c0b93f0d5b8a067702474098552061a45/README.md) · [Author version file](https://github.com/DJ-Huang/PCG-AI/blob/e13f9a9c0b93f0d5b8a067702474098552061a45/VERSION)
+
+**[AnimStudio · Sheggyb](https://github.com/Sheggyb/AnimStudio)**
+
+固定作者软件包版本 1.5.3 标记为 private。文档描述骨骼与动画层编辑、本地保存项目、GLB 导出及 JSON 片段事件元数据，另有可选 MCP 桥接；不宣称直接 FBX 导出。作者报告 81 项无头单元测试，但未找到精确 CI 证据，作者测试不代表独立引擎导入或 GLB 一致性。原始软件包声明 AGPL-3.0-or-later。动画包由使用者另行提供；固定源码的 animations 目录仅含说明，未捆绑动画包。Mixamo、Quaternius 及其他第三方权利独立。未运行或获取智能体、服务、编辑器、私有工程、资产或软件包。
+
+标签: `Character animation` · `Rigging` · `GLB export` · `Layered animation`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original author source](https://github.com/Sheggyb/AnimStudio/tree/7be8a3e0302487c51e97dc4f8e106cbea054d573) · [Pinned author documentation](https://github.com/Sheggyb/AnimStudio/blob/7be8a3e0302487c51e97dc4f8e106cbea054d573/README.md) · [Version and software-license declaration](https://github.com/Sheggyb/AnimStudio/blob/7be8a3e0302487c51e97dc4f8e106cbea054d573/package.json) · [Pinned original software license](https://github.com/Sheggyb/AnimStudio/blob/7be8a3e0302487c51e97dc4f8e106cbea054d573/LICENSE) · [Third-party animation-pack instructions](https://github.com/Sheggyb/AnimStudio/blob/7be8a3e0302487c51e97dc4f8e106cbea054d573/animations/README.md)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -7211,6 +7281,8 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Clockwork](https://github.com/tope-olajide/clockwork) · 2026 | 具备明确自动试玩阶段与回放证据的浏览器原生游戏编辑器。 | 工具与平台 | 测试验证 |
 | [OhMyGame](https://github.com/PythonOtakus/OhMyGame) · 2026 | 区分预览交互与可选确定性试玩能力的游戏编辑智能体运行时。 | 工具与平台 | 测试验证 |
 | [AI Test Harness · LlamaBrain](https://github.com/LlamaBrain/ai-test-harness) · 2026 | 面向 Unity 开发质检的架构，支持关联观察结果和状态谓词。 | 工具与平台 | 测试验证 |
+| [Godot AI Game Workflow](https://github.com/monstermic/godot-ai-game-workflow) · 2026 | 具有版本化证据门槛、可审阅里程碑与发行完整性的 Godot 游戏生产工作流。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [GameDirector · Sttrevens](https://github.com/Sttrevens/GameDirector) · 2026 | 适用于确定性游戏内镜头时间线与可审阅场景导演流程的引擎适配契约。 | 工具与平台 | 场景 / 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -7401,6 +7473,18 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 作者 README 描述相关联的 MCP 命令与结果、谓词等待、游戏宿主适配契约及开发流程追踪。开发控制台是必要同级依赖，独立构建能力尚未确认。可选远程控制台默认禁用，不属于本次仅源码文档审阅的操作范围。原始软件 MIT（Michael Tiller，2026）；v0.3.0 为作者描述的版本，不是已验证的发行包。未独立验证 CI 或运行时，未建立网络连接、启用控制台或运行游戏。
 
 标签: `Unity` · `QA` · `State observation`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/LlamaBrain/ai-test-harness/tree/cce27986869ebb88611aa8d50415b52f0a160f7e) · [Pinned author LICENSE.md](https://github.com/LlamaBrain/ai-test-harness/blob/cce27986869ebb88611aa8d50415b52f0a160f7e/LICENSE.md) · [Pinned author README.md](https://github.com/LlamaBrain/ai-test-harness/blob/cce27986869ebb88611aa8d50415b52f0a160f7e/README.md)
+
+**[Godot AI Game Workflow](https://github.com/monstermic/godot-ai-game-workflow)**
+
+作者 v1.4 支持离线俯视二维 GDScript 游戏、确定性工作调度，以及结构化需求、资产、证据和审批标识。人工把关与明确可选的 AI 暂存模式将创作决策和实现分离。作者描述对准确 PR 头提交、范围和独立审阅的检查及发行制品验证；这些是流程契约，不证明游戏有趣，也不构成对外部操作的授权。精确作者 push CI 工作流摘要成功，未取得任务级覆盖或独立复现。原工作流 Apache-2.0；NOTICE 指明生成骨架 CC0-1.0，生成游戏与第三方条款独立。未运行或获取代码、游戏、仓库操作、服务或媒体。
+
+标签: `Godot` · `Production workflow` · `Evidence` · `Release integrity`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/monstermic/godot-ai-game-workflow/tree/4d5908b8ec31d3cc0b3da85433dbe95b08cf02f3) · [Pinned original software license](https://github.com/monstermic/godot-ai-game-workflow/blob/4d5908b8ec31d3cc0b3da85433dbe95b08cf02f3/LICENSE) · [Pinned author documentation](https://github.com/monstermic/godot-ai-game-workflow/blob/4d5908b8ec31d3cc0b3da85433dbe95b08cf02f3/README.md) · [Original attribution and skeleton license](https://github.com/monstermic/godot-ai-game-workflow/blob/4d5908b8ec31d3cc0b3da85433dbe95b08cf02f3/NOTICE) · [Exact author CI workflow summary](https://github.com/monstermic/godot-ai-game-workflow/actions/runs/29438939463)
+
+**[GameDirector · Sttrevens](https://github.com/Sttrevens/GameDirector)**
+
+作者 v0.1.0 使用游戏提供的角色、动画片段和场景位置及结构化 JSON 时间线。引擎契约 1.2 文档以冻结的黄金版本和已声明适配能力为依据，不支持的动作应拒绝而非静默替换。描述 Unity、Godot 与 Three.js 适配器，Unreal 仍为计划。作者发行元数据确认 Apple silicon、Intel Mac、Windows 与 Linux 制品，但作者主要在 Apple silicon 测试，其余平台测试较少。精确作者 Verify director product 工作流摘要成功，不代表独立运行或跨引擎逐像素一致。原始软件 MIT，第三方条款独立；未运行可执行文件、媒体、音频、引擎或渲染。
+
+标签: `Cutscenes` · `Engine contract` · `Timeline` · `Deterministic direction`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/Sttrevens/GameDirector/tree/5b1b3ddaa5f7edc857454c54ae5170e40a19ed89) · [Pinned original software license](https://github.com/Sttrevens/GameDirector/blob/5b1b3ddaa5f7edc857454c54ae5170e40a19ed89/LICENSE) · [Pinned author documentation](https://github.com/Sttrevens/GameDirector/blob/5b1b3ddaa5f7edc857454c54ae5170e40a19ed89/README.md) · [Versioned engine contract](https://github.com/Sttrevens/GameDirector/blob/5b1b3ddaa5f7edc857454c54ae5170e40a19ed89/docs/contract/README.md) · [Exact author Verify director product workflow summary](https://github.com/Sttrevens/GameDirector/actions/runs/38544224866) · [Official release metadata only](https://github.com/Sttrevens/GameDirector/releases/tag/v0.1.0)
 
 **[Tiled](https://www.mapeditor.org/)**
 

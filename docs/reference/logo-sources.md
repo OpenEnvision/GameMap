@@ -51,6 +51,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | PlayCanvas Editor MCP Server | PlayCanvas | brand | [Primary source](https://github.com/playcanvas/editor-mcp-server) | [Original image](https://developer.playcanvas.com/img/playcanvas.webp) | <code>logos/playcanvas-25e3a8736f77.webp</code> |
 | Biome libGDX MCP | German Krasnikov | creator | [Primary source](https://github.com/german-krasnikov/biome-libgdx-mcp/blob/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2/LICENSE) | No published project mark | Maintainer name only |
 | XUUnity MCP | Siarhei Khalandachou | creator | [Primary source](https://github.com/FoxsterDev/xuunity-mcp/blob/c4d8256f07d2118a14cf05f0c6ac8256704e57db/LICENSE) | No published project mark | Maintainer name only |
+| Godot Agent Kit | GrandpaEJ | creator | [Primary source](https://github.com/Godot4-Addons/godot-agent-kit/blob/41b73921cdfc70e1667dd025034dddb722346a00/LICENSE) | No published project mark | Maintainer name only |
 | Godot Engine | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
 | Unity | Unity | brand | [Primary source](https://github.com/Unity-Technologies/2d-techdemos) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
 | Unreal Engine | Epic Games / Unreal Engine | brand | [Primary source](https://www.youtube.com/@UnrealEngine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
@@ -75,6 +76,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | RPG Reactor | Psychronic | creator | [Primary source](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/LICENSE) | No published project mark | Maintainer name only |
 | Shuyi Engine | Nick Wentz | creator | [Primary source](https://github.com/ibasho-corp/shuyi-engine/blob/8868937ee9fdc17d7c5d09060cd7425642e3056d/LICENSE-MIT) | No published project mark | Maintainer name only |
 | BrioJS Core | Gustavo Luiz Gregorio | creator | [Primary source](https://github.com/brio-js/core/blob/599aff717a86aeef7796693ab61f15fe45708d39/LICENSE.txt) | No published project mark | Maintainer name only |
+| Maul2D | Sirac Ozmen | creator | [Primary source](https://github.com/Rawframe-Project/maul2d/blob/f1fd553bf657e9e096e74c93eae59fb748b2db72/LICENSE) | No published project mark | Maintainer name only |
+| Ludra | Ludra contributors | creator | [Primary source](https://github.com/ersingvn/ludra/blob/2787bb9ab458e0b82291f348563fce2b6a643604/LICENSE) | No published project mark | Maintainer name only |
 | Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Add and unload an Addressables scene | Unity | brand | [Primary source](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
@@ -527,6 +530,13 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | charpipe | ai-3d-character-pipeline contributors | creator | [Primary source](https://github.com/bakboem/ai-3d-character-pipeline/blob/31d424bb0bc494753d91d849c9e3ebe79ef2d50b/LICENSE) | No published project mark | Maintainer name only |
 | NB3 Cloth Physics | senk-io | creator | [Primary source](https://github.com/bakboem/nb3-cloth-physics/blob/1f180d58fd48798047f96094b0d8f1277be93fb8/LICENSE) | No published project mark | Maintainer name only |
 | Just Add Z | lurkar | creator | [Primary source](https://github.com/lurkar/just-add-z/blob/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec/LICENSE) | No published project mark | Maintainer name only |
+| Godot AI Animation Toolkit | michaltomczykowski | creator | [Primary source](https://github.com/michaltomczykowski/godot-ai-animation-toolkit/blob/8f1724ded9fbaf01246ba9a15163636b1b59eec3/LICENSE) | No published project mark | Maintainer name only |
+| ShapeWright | billtruong003 | creator | [Primary source](https://github.com/billtruong003/ShapeWright/tree/e01b268a8987bb3abc95c9754292aa4667b8ff9e) | No published project mark | Maintainer name only |
+| Blender Skills · arjun988 | blender-skills contributors | creator | [Primary source](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/LICENSE) | No published project mark | Maintainer name only |
+| GodotLevelBuilder | Gleb S | creator | [Primary source](https://github.com/glebasos/GodotLevelBuilder/blob/245f1f3f944a20dd37245cae6df0343c51555d3d/LICENSE) | No published project mark | Maintainer name only |
+| Godot–Blender Asset Pipeline | CaDs | creator | [Primary source](https://github.com/CaDs/godot-blender-asset-pipeline/tree/6d30b2ecb7db67abcd6e7a801c46ce7466b1a8f2) | No published project mark | Maintainer name only |
+| PICG · PCG-AI | DJ-Huang | creator | [Primary source](https://github.com/DJ-Huang/PCG-AI/tree/e13f9a9c0b93f0d5b8a067702474098552061a45) | No published project mark | Maintainer name only |
+| AnimStudio · Sheggyb | Sheggyb | creator | [Primary source](https://github.com/Sheggyb/AnimStudio/tree/7be8a3e0302487c51e97dc4f8e106cbea054d573) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -833,6 +843,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Clockwork | Temitope Olajide | creator | [Primary source](https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/LICENSE) | No published project mark | Maintainer name only |
 | OhMyGame | PythonOtakus | creator | [Primary source](https://github.com/PythonOtakus/OhMyGame/tree/c30bfabda86c27084128deca5bc4bd0d4e9983eb) | No published project mark | Maintainer name only |
 | AI Test Harness · LlamaBrain | Michael Tiller | creator | [Primary source](https://github.com/LlamaBrain/ai-test-harness/blob/cce27986869ebb88611aa8d50415b52f0a160f7e/LICENSE.md) | No published project mark | Maintainer name only |
+| Godot AI Game Workflow | Monstermic | creator | [Primary source](https://github.com/monstermic/godot-ai-game-workflow/blob/4d5908b8ec31d3cc0b3da85433dbe95b08cf02f3/NOTICE) | No published project mark | Maintainer name only |
+| GameDirector · Sttrevens | Sttrevens | creator | [Primary source](https://github.com/Sttrevens/GameDirector/blob/5b1b3ddaa5f7edc857454c54ae5170e40a19ed89/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -1064,6 +1076,10 @@ Credit German Krasnikov as named in the pinned MIT software license. The Gradle 
 
 Credit Siarhei Khalandachou named in the pinned MIT software license; no logo or external engine/media asset is adopted. Third-party engine and data rights are separate.
 
+### Godot Agent Kit
+
+Credit GrandpaEJ as named in the pinned original MIT software license. Other dependencies, assets and services have separate terms; no mark or asset adopted.
+
 ### Godot Engine
 
 Official engine and its own documentation/demo repositories. The official Godot organization avatar is its recognizable project logo.
@@ -1159,6 +1175,14 @@ Credit Nick Wentz as named in the pinned original MIT license; alternative Apach
 ### BrioJS Core
 
 Credit Gustavo Luiz Gregorio as named in the pinned MIT license; adapted upstream notices remain separate. No logo or asset is adopted.
+
+### Maul2D
+
+Credit Sirac Ozmen as named in the pinned original software license. Third-party terms remain separate; no logo or asset adopted.
+
+### Ludra
+
+Credit Ludra contributors as named in the pinned original MIT software license. Other dependencies, assets and services have separate terms; no mark or asset adopted.
 
 ### Unreal Engine · Stream the Sun Temple patio
 
@@ -2968,6 +2992,34 @@ Attribution follows the copyright holder in the pinned original-code MIT license
 
 Credit lurkar as named in the pinned original MIT software license. Third-party assets, models and service terms remain separate; no logo or reference asset is adopted.
 
+### Godot AI Animation Toolkit
+
+Credit michaltomczykowski as named in the pinned original software license. Third-party terms remain separate; no logo or asset adopted.
+
+### ShapeWright
+
+Credit billtruong003 as public repository maintainer handle only; original license has no named project copyright holder. Third-party terms remain separate; no logo or asset adopted.
+
+### Blender Skills · arjun988
+
+Credit blender-skills contributors as named in the pinned original software license. Third-party terms remain separate; no logo or asset adopted.
+
+### GodotLevelBuilder
+
+Credit Gleb S as named in the pinned original software license. Third-party terms remain separate; no logo or asset adopted.
+
+### Godot–Blender Asset Pipeline
+
+Credit CaDs per public repository maintainer handle; no named copyright identity in license text. Third-party terms remain separate. No logo or asset adopted.
+
+### PICG · PCG-AI
+
+Credit DJ-Huang per public repository maintainer handle; no named copyright identity in license text. Third-party terms remain separate. No logo or asset adopted.
+
+### AnimStudio · Sheggyb
+
+Credit public repository maintainer handle only; generic AGPL text has no named project copyright holder. Third-party packs and services retain separate rights; no logo or asset adopted.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -4191,6 +4243,14 @@ Credit PythonOtakus as public repository maintainer handle only; generic Apache 
 ### AI Test Harness · LlamaBrain
 
 Credit Michael Tiller as named MIT copyright holder. Original software license and third-party dependencies/services are separate. No logo or asset adopted.
+
+### Godot AI Game Workflow
+
+Credit Monstermic per pinned original project source NOTICE. Third-party terms remain separate. No logo or asset adopted.
+
+### GameDirector · Sttrevens
+
+Credit Sttrevens per pinned original project source LICENSE. Third-party terms remain separate. No logo or asset adopted.
 
 ### SWE-Game
 
