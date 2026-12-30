@@ -1815,4 +1815,17 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "the-last-little-shop": ["other"],
   "mound-walker-3d": ["other"],
   "the-check-in-incident": ["other"],
+
+  "tomorrows-yesterday": ["codex"],
+  "sky-roll": ["other"],
+  "not-a-single-speck": ["other"],
+  "tidelight-quiet-current": ["other"],
+  "swirl-studio": ["other"],
+  "dodgeball-rivals": ["other"],
+
+  "colorshift-demo": ["other"],
+  "celsius-relinscar": ["claude-model"],
+
+  "gravity-workshop": ["other"],
+  "ascension-joenasr": ["other"],
 };

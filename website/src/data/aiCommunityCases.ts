@@ -51929,4 +51929,457 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "tomorrows-yesterday",
+    "title": "Tomorrow’s Yesterday",
+    "description": "A fictional science and museum-themed 3D adventure puzzle about collecting clues and comparing interpretations in an invented world.",
+    "engine": "Unreal Engine / C++",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Project N² describes human-led scientific research, design, creative direction and final decisions; ChatGPT Dot assists Unreal gameplay and UI, Codex engineering, debugging, QA and C++, Grok Bot Blender modeling, and ChatGPT brainstorming. Exact selected frame linkage to QA unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://project-n2.itch.io/tomorrows-yesterday",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Tomorrow’s Yesterday",
+      "url": "https://project-n2.itch.io/tomorrows-yesterday",
+      "kind": "download",
+      "note": "Author Windows64 ZIP version1 1.6 GB listing metadata only. Actual fictional third-person game scene with avatar and status/navigation/interaction HUD. Exact inputs, version, state and QA fixture linkage unknown. No independent run, download, install, completion or audio; no real archaeology or biological procedure advice."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://project-n2.itch.io/tomorrows-yesterday",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; original creator attribution only. Author reports sourced asset credits in-game; game and audio not accessed, no broader permission inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://project-n2.itch.io/tomorrows-yesterday",
+      "note": "Project N² describes human-led scientific research, design, creative direction and final decisions; ChatGPT Dot assists Unreal gameplay and UI, Codex engineering, debugging, QA and C++, Grok Bot Blender modeling, and ChatGPT brainstorming. Exact selected frame linkage to QA unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "tomorrows-yesterday",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "d41cb13aafbc8a8f4fff56901f4940e61885652a70376ae2be724b96d82ae14e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "sky-roll",
+    "title": "Sky Roll",
+    "description": "A stylized 3D marble platformer with floating courses, virtual stars and timed challenges.",
+    "engine": "Unity / C#",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author Amadeus989 states AI coding assistants helped write and structure Unity C# gameplay and editor scripts, plus English and Simplified Chinese UI localization; exact models unspecified.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://amadeus989.itch.io/sky-roll",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Sky Roll",
+      "url": "https://amadeus989.itch.io/sky-roll",
+      "kind": "download",
+      "note": "Official free Windows64 demo ZIP61 MB listing metadata only. Creator actual 3D marble course Level2, Stars3/7, timer00:07.06. No visible replay marker; actual replay/inputs/version and demo-versus-full origin unknown. Paid full not accessed, no independent run, audio, install or completion claim."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://amadeus989.itch.io/sky-roll",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; author gallery attribution retained. Paid version and audio not accessed, no wider rights inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://amadeus989.itch.io/sky-roll",
+      "note": "Author Amadeus989 states AI coding assistants helped write and structure Unity C# gameplay and editor scripts, plus English and Simplified Chinese UI localization; exact models unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "sky-roll",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "d41cb13aafbc8a8f4fff56901f4940e61885652a70376ae2be724b96d82ae14e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "not-a-single-speck",
+    "title": "Not a Single Speck",
+    "description": "A fictional 3D mansion-cleaning progression simulator with virtual rooms, item collection and equipment upgrades.",
+    "engine": "3D renderer not disclosed",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author puschel_games discloses AI Assisted Code, Graphics, Sounds and Text categories; individual models and extent unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://puschel-games.itch.io/not-a-single-speck",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Not a Single Speck",
+      "url": "https://puschel-games.itch.io/not-a-single-speck",
+      "kind": "download",
+      "note": "Author Windows x64 Beta1.1.3 ZIP37 MB listing metadata only. Actual rendered ornate mansion gallery with avatar visible from behind and Spanish progress and inventory HUD. Author describes first-person gameplay, but selected frame appears third-person; precise viewpoint, version, inputs and state unknown. No independent run, install, audio or completion; no real cleaning, equipment or finance advice."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://puschel-games.itch.io/not-a-single-speck",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; original author gallery attribution only. Audio not accessed; no wider permission inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://puschel-games.itch.io/not-a-single-speck",
+      "note": "Author puschel_games discloses AI Assisted Code, Graphics, Sounds and Text categories; individual models and extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "not-a-single-speck",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "d41cb13aafbc8a8f4fff56901f4940e61885652a70376ae2be724b96d82ae14e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "tidelight-quiet-current",
+    "title": "TIDELIGHT: Quiet Current",
+    "description": "An isometrically 3D-rendered planar island-connection logic puzzle.",
+    "engine": "Godot / C#",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly reports AI assistance for code, writing and asset-generation workflows in Godot C# and Blender, and states screenshots are real in-game captures. Exact model and extent unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the fictional puzzle scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://zeldious-studio.itch.io/tidelight-quiet-current",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download TIDELIGHT: Quiet Current",
+      "url": "https://zeldious-studio.itch.io/tidelight-quiet-current",
+      "kind": "download",
+      "note": "Actual French-language isometric 3D-rendered planar connection puzzle, Island 04/24, 9/12 islands illuminated and 4 rotations, with lighthouse and colored grid paths and game interface. No puzzle solution, real infrastructure advice, exact input/build or independent outcome claim. Author lists Tidelight-Quiet-Current-Demo-1.0.0-Windows-x64.zip (69 MB), free demo package metadata only. Paid full edition not accessed; exact screenshot build and relation to demo unknown. No download or execution."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://zeldious-studio.itch.io/tidelight-quiet-current",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse rights unknown; author gallery screenshot attributed to its creator. No wider reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://zeldious-studio.itch.io/tidelight-quiet-current",
+      "note": "Author explicitly reports AI assistance for code, writing and asset-generation workflows in Godot C# and Blender, and states screenshots are real in-game captures. Exact model and extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "tidelight-quiet-current",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "d41cb13aafbc8a8f4fff56901f4940e61885652a70376ae2be724b96d82ae14e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "swirl-studio",
+    "title": "Swirl Studio",
+    "description": "A stylized fictional 3D dessert-stacking arcade simulation with virtual balance, shape and height progression.",
+    "engine": "Three.js / HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author arach-dev-jp describes generative AI assistance for game code, translation, procedural 3D graphics and synthesized audio code; screenshots explicitly identified as actual gameplay. Specific models unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://arach-dev-jp.itch.io/swirl-studio",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Swirl Studio",
+      "url": "https://arach-dev-jp.itch.io/swirl-studio",
+      "kind": "source",
+      "note": "Author HTML5 game not independently loaded, source-only. Actual portrait virtual dessert stacking scene with weight146g, height10.2cm, shape, finish and pause HUD. Input method, device, build and capture state unknown; no motion/device permission or independent runtime, no real food/equipment advice or music/audio."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://arach-dev-jp.itch.io/swirl-studio",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse rights unknown; Three.js MIT scoped component credit, original author attribution retained. Audio not accessed; no wider permission inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://arach-dev-jp.itch.io/swirl-studio",
+      "note": "Author arach-dev-jp describes generative AI assistance for game code, translation, procedural 3D graphics and synthesized audio code; screenshots explicitly identified as actual gameplay. Specific models unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "swirl-studio",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "d41cb13aafbc8a8f4fff56901f4940e61885652a70376ae2be724b96d82ae14e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "dodgeball-rivals",
+    "title": "Dodgeball Rivals",
+    "description": "A cartoon sports arcade game presented on a top-down planar court with 3D-rendered characters and match HUD; classified conservatively as planar gameplay.",
+    "engine": "Godot / 3D rendering",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author danaferguson explicitly states generative AI helped write game code and text, and create the cover/loading illustration; screenshots show actual gameplay. Godot listed. Exact model unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://danaferguson.itch.io/dodgeball-rivals",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Dodgeball Rivals",
+      "url": "https://danaferguson.itch.io/dodgeball-rivals",
+      "kind": "download",
+      "note": "Official Windows ZIP35 MB version20261220-042237Z listing metadata only. Actual fictional cartoon court Match1 0:0 and 2:58 timer; P1/CPU are game interface markers, not real identities or independent mode verification. Exact inputs and build/test linkage unknown, no web/native run, installation, audio or real sport guidance."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://danaferguson.itch.io/dodgeball-rivals",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; original creator gallery attribution. Cover/loading illustration excluded, no audio accessed or broader rights inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://danaferguson.itch.io/dodgeball-rivals",
+      "note": "Author danaferguson explicitly states generative AI helped write game code and text, and create the cover/loading illustration; screenshots show actual gameplay. Godot listed. Exact model unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "dodgeball-rivals",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "d41cb13aafbc8a8f4fff56901f4940e61885652a70376ae2be724b96d82ae14e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "colorshift-demo",
+    "title": "ColorShift Demo",
+    "description": "A minimalist 3D-rendered planar path puzzle using color-dependent fictional obstacles.",
+    "engine": "3D-rendered game",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author declares AI Assisted Code category. Specific model and contribution extent are unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the fictional puzzle scene and interaction prompt; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://bootesdreams.itch.io/colorshift",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download ColorShift Demo",
+      "url": "https://bootesdreams.itch.io/colorshift",
+      "kind": "download",
+      "note": "Actual 3D-rendered overhead fictional puzzle room with a green cartoon character, red grid barrier, and visible in-game interaction prompt. Planar path-puzzle core with no depth-axis mechanic established from the frame. Exact input/build unknown; no puzzle solution, independent run or outcome claim. Author lists free ColorShiftDemo-WIndows-0.10.2.zip (277 MB) for Windows; package metadata only, no download or execution. Exact screenshot version and capture input unknown."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://bootesdreams.itch.io/colorshift",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse rights unknown. Author gallery screenshot attributed to creator; no wider reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://bootesdreams.itch.io/colorshift",
+      "note": "Author declares AI Assisted Code category. Specific model and contribution extent are unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "colorshift-demo",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "ada42bf506410bf6eac8560c31ceaf39a4f01598b0261ac4f2e8f29491729bb8",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "celsius-relinscar",
+    "title": "Celsius",
+    "description": "An isometrically 3D-rendered planar fictional city-building game from GMTK Game Jam 2026.",
+    "engine": "Godot",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly reports using Claude for learning, generating some code, and debugging discussions. Specific model and contribution extent unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the fictional construction scene and game HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://relinscar.itch.io/celsius",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Celsius",
+      "url": "https://relinscar.itch.io/celsius",
+      "kind": "source",
+      "note": "Actual low-poly isometric 3D-rendered planar fictional city-building opening gameplay frame, small houses and trees, Goals panel, timer 00:02 and active bottom construction toolbar. No independent input, exact build or outcome claim. No real-world infrastructure, heat, population or financial recommendations. Author hosts an HTML5 release; not independently loaded or executed. Retain source-only author page."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://relinscar.itch.io/celsius",
+      "scope": "unverified-project",
+      "note": "Author page declares MIT code and CC BY 4.0 assets in scoped categories; underlying Kenney, Noto Emoji and Tallbeard Studios credits remain separate. Exact screenshot reuse rights and complete project scope not independently verified; no broader grant inferred. Audio not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://relinscar.itch.io/celsius",
+      "note": "Author explicitly reports using Claude for learning, generating some code, and debugging discussions. Specific model and contribution extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "celsius-relinscar",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "ada42bf506410bf6eac8560c31ceaf39a4f01598b0261ac4f2e8f29491729bb8",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "gravity-workshop",
+    "title": "Gravity Workshop",
+    "description": "A fictional spatial marble-routing puzzle with transparent 3D towers, selectable pieces and virtual challenge progression.",
+    "engine": "Three.js / Rapier",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author Shaboosh explicitly states AI tools assisted game code, visual presentation and text; Three.js and Rapier listed. Specific models not disclosed.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://shaboosh.itch.io/gravity-workshop",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Gravity Workshop",
+      "url": "https://shaboosh.itch.io/gravity-workshop",
+      "kind": "source",
+      "note": "Official author free timed demo ZIP2.1 MB listing lacks precise platform, retain source-only; paid full not accessed. Actual Challenges screen, Expert Level100, 1/100 solved and 7 pieces to place with 3D wireframe board and game controls; not author Workshop editor. Exact entry, version, input and solver/QA linkage unknown. No independent run, completion, puzzle solution, engineering advice, audio or package acquisition."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://shaboosh.itch.io/gravity-workshop",
+      "scope": "unverified-project",
+      "note": "Author asks readers to share the official itch.io page instead of reposting game files; third-party licenses still apply. Overall project and screenshot reuse rights unknown, original author attribution only; no package repost, paid access or audio."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://shaboosh.itch.io/gravity-workshop",
+      "note": "Author Shaboosh explicitly states AI tools assisted game code, visual presentation and text; Three.js and Rapier listed. Specific models not disclosed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "gravity-workshop",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "70b32a11636b3d54183d5ff7b617197fa3ffa5943cfffe307d2145417b6d50ab",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "ascension-joenasr",
+    "title": "Ascension",
+    "description": "A minimalist fictional 3D perspective-based spatial geometry puzzle.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author declares AI Assisted Code category and describes a Three.js-powered 3D browser game. Specific model and contribution extent unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the fictional puzzle-stage scene and level prompt; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://joenasr.itch.io/ascension",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Ascension",
+      "url": "https://joenasr.itch.io/ascension",
+      "kind": "source",
+      "note": "Actual portrait minimalist 3D perspective puzzle opening level, Level 1 The Broken Spire, tiny dark cartoon character and pink separated platforms, red interaction element, and level prompt. No puzzle solution, exact capture input/build or independent outcome claim. Author hosts an HTML5 release; not independently loaded or executed. Retain source-only author page."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://joenasr.itch.io/ascension",
+      "scope": "unverified-project",
+      "note": "Overall game and screenshot reuse rights unknown. Creator gallery original attributed to creator; no broader reuse grant inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://joenasr.itch.io/ascension",
+      "note": "Author declares AI Assisted Code category and describes a Three.js-powered 3D browser game. Specific model and contribution extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "ascension-joenasr",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "70b32a11636b3d54183d5ff7b617197fa3ffa5943cfffe307d2145417b6d50ab",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]
