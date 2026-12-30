@@ -595,6 +595,25 @@
 | Simple Testing Godot | 2023 VastView | 维护者 | [一手来源](https://github.com/accmltr/simple-testing-godot/blob/4b4711eb48b83ecaedb100e19b84c6463d64e971/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Godot AI Test | 2026 shohu | 维护者 | [一手来源](https://github.com/shohu/godot-ai-test/blob/60e6459b5171e9f58112cb0732d1abff8ee8d39b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | VFX Texture Lab | 2026 PudinKiller (author README Ken Deng / PudinKiller) | 维护者 | [一手来源](https://github.com/PudinKiller/VFXTextureLab/blob/03adc49e5c4c89e4cc16663670245b0ac03d733e/LICENSE.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Nexus Vertex Painter | 2026 Michael Kulzer | 维护者 | [一手来源](https://github.com/undomick/godot-nexus-vertex-painter/blob/705db59d426e62d1b2e7e27f65c5adcecf68c2a3/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| UI Motion Toolkit | 2026 Delaruno20 | 维护者 | [一手来源](https://github.com/Delaruno20/ui-motion-toolkit/blob/1f83f179e96fc524121253a663f9140b87f7be63/LICENSE.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Web3D Asset Compiler | 2026 Abdul Rafay Khalid (ARafayKhalid) | 维护者 | [一手来源](https://github.com/ARafaykhalid/web3d-asset-compiler/blob/6f5f59be37d8942d4886d7d4aabed6e2e2e9e0c6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender Unreal Pipeline Skill | 2026 AiverReaver | 维护者 | [一手来源](https://github.com/AiverReaver/blender-unreal-pipeline-skill/blob/b590525b58879189fa017d35860fa9a955a82df6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blockout Studio | estapestudio (public repository publisher; author identity not separately established) | 维护者 | [一手来源](https://github.com/estapestudio/Blockout_Studio) | 仅署名维护者 | 仅显示维护者名称 |
+| Scourge Descent · 3D-to-Sprite Asset Pipeline | 2026 Barış Sabuncular | 维护者 | [一手来源](https://github.com/barissabuncular/game-asset-pipeline/blob/2d14599c702f432af31ce8dea004c43bcde2b12a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Ghost 3D Kit | 2026 GhostChatDev | 维护者 | [一手来源](https://github.com/GhostChatDev/ghost-3d-kit/blob/523866ac04608c40d5c6960b0c2637f58ab35ece/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Meshsmith | 2026 Tiago Xavier | 维护者 | [一手来源](https://github.com/tiago-xavier-braga/Meshsmith/blob/0b182b69864d1fc73c798d621783b3a47bc0067f/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| usd-gamebake | 2026 Xikai Liu; upstream godot-usd 2026 Miguel de Icaza | 维护者 | [一手来源](https://github.com/iamGeoWat/usd-gamebake/blob/e18e14c2b95bc6091a9024acd0a592ac68a2659f/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| TAO - Scene Debug Viewer | 2021 Tech Art Outsource | 维护者 | [一手来源](https://github.com/maxartz15/SceneDebugViewer/blob/1fbb10e6e703b02a7c8a48eb27b87b2d6c1dd498/LICENSE.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Cinematic Camera System | 2025 Revnolion | 维护者 | [一手来源](https://github.com/Revnolion/Cinematic-Camera-Plugin/blob/4c3000774f75d7cea89388cce249dca12ce58080/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Profily | 2018 Martín Pane (Graphy original); 2026 Javier Garrido (Profily Godot port) | 维护者 | [一手来源](https://github.com/nodlag/profily/blob/c163a1f0f4198737c133d43a7c1b34baa129dad1/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Asset Factory · Blender-to-Godot | 2026 Teja Pemmasani Nagaraj | 维护者 | [一手来源](https://github.com/pnteja14/asset-factory/blob/f58f510b7c6264ce06463c52b0fa80f3ef788f95/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Game Ready One-Click | Mavorklith (public repository publisher; separate author copyright not established) | 维护者 | [一手来源](https://github.com/Mavorklith/Game-Ready-One-Click) | 仅署名维护者 | 仅显示维护者名称 |
+| Scene Tools | fstxz (author account; no copyright holder named in LICENSE.txt) | 维护者 | [一手来源](https://github.com/fstxz/scene_tools/blob/03800bf2c68bd2c49e4502bba52a835e0db05f04/LICENSE.txt) | 仅署名维护者 | 仅显示维护者名称 |
+| Codex Godot Game Studio | 2026 jeffxuan | 维护者 | [一手来源](https://github.com/jeffxuan/codex-godot-game-studio/blob/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Game Dev for Hermes | 2026 Mike (123mikeyd), Hermes Agent | 维护者 | [一手来源](https://github.com/123mikeyd/hermes-game-dev/blob/c7ab02b29266e6126943e9258004d81ee27555a5/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| SceneXRay | 2026 Andrii Sviatenko | 维护者 | [一手来源](https://github.com/AndriiSviatenko/SceneXRay/blob/685bd2a6713d54754e0ca0dc5153df0301325803/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| AssetCoroner | 2026 Josh (vector_cmdr) | 维护者 | [一手来源](https://github.com/vectorcmdr/AssetCoroner/blob/c4d99f70a05e77814f18bd18b39817130b1f314c/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2945,3 +2964,79 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### VFX Texture Lab
 
 按固定一手版权声明署名 2026 PudinKiller (author README Ken Deng / PudinKiller)；MIT 仅适用作者源码明确范围，宿主、依赖与其余资产权利独立，未采用标志或素材。
+
+### Nexus Vertex Painter
+
+按固定一手声明署名 2026 Michael Kulzer；MIT 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### UI Motion Toolkit
+
+按固定一手声明署名 2026 Delaruno20；MIT 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### Web3D Asset Compiler
+
+按固定一手声明署名 2026 Abdul Rafay Khalid (ARafayKhalid)；GPL-3.0-or-later 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### Blender Unreal Pipeline Skill
+
+按固定一手声明署名 2026 AiverReaver；MIT 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### Blockout Studio
+
+按固定一手声明署名 estapestudio (public repository publisher; author identity not separately established)；MPL-2.0 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### Scourge Descent · 3D-to-Sprite Asset Pipeline
+
+按固定一手声明署名 2026 Barış Sabuncular；MIT 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### Ghost 3D Kit
+
+按固定一手声明署名 2026 GhostChatDev；MIT 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### Meshsmith
+
+按固定一手声明署名 2026 Tiago Xavier；MIT 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### usd-gamebake
+
+按固定一手声明署名 2026 Xikai Liu; upstream godot-usd 2026 Miguel de Icaza；MIT 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### TAO - Scene Debug Viewer
+
+按固定一手声明署名 2021 Tech Art Outsource；MIT 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### Godot Cinematic Camera System
+
+按固定一手声明署名 2025 Revnolion；MIT 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### Profily
+
+按固定一手声明署名 2018 Martín Pane (Graphy original); 2026 Javier Garrido (Profily Godot port)；MIT 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### Asset Factory · Blender-to-Godot
+
+按固定一手声明署名 2026 Teja Pemmasani Nagaraj；MIT 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### Game Ready One-Click
+
+按固定一手声明署名 Mavorklith (public repository publisher; separate author copyright not established)；GPL-3.0 license text 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### Scene Tools
+
+按固定一手来源署名 fstxz (author account; no copyright holder named in LICENSE.txt)；MIT 仅作者源码范围，宿主、依赖及第三方资产权利独立；未采用标志或素材。
+
+### Codex Godot Game Studio
+
+按固定一手来源署名 2026 jeffxuan；MIT 仅作者源码范围，宿主、依赖及第三方资产权利独立；未采用标志或素材。
+
+### Game Dev for Hermes
+
+按固定一手来源署名 2026 Mike (123mikeyd), Hermes Agent；MIT 仅作者源码范围，宿主、依赖及第三方资产权利独立；未采用标志或素材。
+
+### SceneXRay
+
+按固定一手来源署名 2026 Andrii Sviatenko；MIT 仅作者源码范围，宿主、依赖及第三方资产权利独立；未采用标志或素材。
+
+### AssetCoroner
+
+按固定一手来源署名 2026 Josh (vector_cmdr)；MIT 仅作者源码范围，宿主、依赖及第三方资产权利独立；未采用标志或素材。

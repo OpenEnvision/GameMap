@@ -179,6 +179,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "randabones-kyradais",
           "animated-primitive-2d",
           "godot-aseprite-wizard-vinicius",
+          "scourge-descent-asset-pipeline-barissabuncular",
         ],
         check:
           "Loop the walk cycle in both directions. Watch for sliding feet and a jump between the last and first frames.",
@@ -209,6 +210,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "pixijs-bitmap-font-label",
           "unity-animationui-dhafinfawwaz",
           "godotion-thesandemon",
+          "ui-motion-toolkit-delaruno20",
         ],
         check:
           "Test the longest translated label and a changing score at two UI scales. Check missing glyphs and nine-slice corners.",
@@ -311,6 +313,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "blender-asset-validator-hugomontanes",
           "game-asset-toolkit-kams44",
           "vfx-mesh-lab-pudinkiller",
+          "ghost-3d-kit-ghostchatdev",
+          "game-ready-one-click-mavorklith",
         ],
         check:
           "Inspect the silhouette at the gameplay camera distance. Apply scale and confirm the pivot before export.",
@@ -343,6 +347,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "godot-shader-studio-slice-soft",
           "hotspot-base-map-generator-odunov",
           "vfx-texture-lab-pudinkiller",
+          "nexus-vertex-painter-undomick",
+          "tao-scene-debug-viewer-maxartz15",
         ],
         check:
           "Compare the baked normal map under a moving light in both tools. Verify color space and metallic and roughness channels.",
@@ -417,6 +423,9 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "vista-landscapes-tea505",
           "sabrecsg-sabresaurus",
           "hedera-radiatoryang",
+          "blockout-studio-estapestudio",
+          "cinematic-camera-system-revnolion",
+          "scene-tools-fstxz",
         ],
         check:
           "Walk through doors and over ramps with collision visible. Compare the visible mesh and the collision proxy.",
@@ -464,6 +473,10 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "ggltf-amadeusz-zackiewicz",
           "lod-optimizer-roundyyy",
           "easymesh-batch-exporter-speculative-artefact",
+          "web3d-asset-compiler-arafaykhalid",
+          "meshsmith-tiago-xavier-braga",
+          "usd-gamebake-iamgeowat",
+          "asset-factory-pnteja14",
         ],
         check:
           "Reimport the exported file in a clean project. Check units, textures, animation names and playback speed.",

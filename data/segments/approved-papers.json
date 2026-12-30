@@ -83368,5 +83368,451 @@
         "Author reports only, no independent reproduction."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2103-03997",
+    "title": "We'll Fix It in Post: What Do Bug Fixes in Video Game Update Notes Tell Us?",
+    "description": "Empirical classification of game bug fixes in published update notes and developer survey responses.",
+    "authors": "Andrew Truelove, Eduardo Santana de Almeida, Iftekhar Ahmed",
+    "year": 2021,
+    "publication": "arXiv v1, 6 March 2021",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Game bug taxonomy",
+      "Software maintenance",
+      "Post-release QA"
+    ],
+    "url": "https://arxiv.org/abs/2103.03997v1",
+    "arxivId": "2103.03997",
+    "pdfUrl": "https://arxiv.org/pdf/2103.03997v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author or publisher source",
+        "url": "https://arxiv.org/abs/2103.03997v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text/metadata and study scope",
+        "url": "https://arxiv.org/abs/2103.03997v1"
+      }
+    ],
+    "classification": "Authors analyze 12,122 described fixes from 723 updates of 30 popular Steam games and supplement them with a developer survey. Information bugs occur most frequently in notes, crashes recur most frequently and are often prioritized more severely; authors associate persistent bugs with testing, code quality and reproduction difficulties. Notes are selective public descriptions, not comprehensive defect inventories or confirmed causal relationships. No update text corpus, game builds, survey identities, raw responses or independent QA accessed. arXiv nonexclusive distribution; implementation/data rights separate. One manuscript/work, no separate publisher variant count.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Original author or publisher source",
+          "url": "https://arxiv.org/abs/2103.03997v1"
+        },
+        {
+          "label": "Author or publisher manuscript link",
+          "url": "https://arxiv.org/pdf/2103.03997v1"
+        },
+        {
+          "label": "Paper terms/author copyright boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Separate software, data, media, host and asset rights.",
+        "Authors analyze 12,122 described fixes from 723 updates of 30 popular Steam games and supplement them with a developer survey. Information bugs occur most frequently in notes, crashes recur most frequently and are often prioritized more severely; authors associate persistent bugs with testing, code quality and reproduction difficulties. Notes are selective public descriptions, not comprehensive defect inventories or confirmed causal relationships. No update text corpus, game builds, survey identities, raw responses or independent QA accessed. arXiv nonexclusive distribution; implementation/data rights separate. One manuscript/work, no separate publisher variant count.",
+        "Author experiments/reports only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-41781",
+    "title": "Agreeing to Disagree: A Case Study of Bug Resolution Misalignments in Minecraft",
+    "description": "Recent empirical case study proposing a framework for distinguishing developer bug decisions from player resolution expectations.",
+    "authors": "Nishad Ahamed, Mahfuzur Rahman Emon, Mahtab Nejati, Masanari Kondo, Yasutaka Kamei, Nimmi Weeraddana",
+    "year": 2026,
+    "publication": "arXiv v1, 25 December 2026; under review at TSE per author",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Bug triage",
+      "Player feedback alignment",
+      "Software maintenance"
+    ],
+    "url": "https://arxiv.org/abs/2612.41781v1",
+    "arxivId": "2612.41781",
+    "pdfUrl": "https://arxiv.org/pdf/2612.41781v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author or publisher source",
+        "url": "https://arxiv.org/abs/2612.41781v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text/metadata and study scope",
+        "url": "https://arxiv.org/abs/2612.41781v1"
+      }
+    ],
+    "classification": "Authors use a linked Minecraft bug-report and player-feedback corpus (7,962 reports, 3,972 posts). They report 60.53% misalignment among the 2,141 reports where both resolution decision and expressed preference can be classified; the denominator is not all reports or players. Scope is one commercial game/community, labels infer preferences and suspended cases have no final decision. Under review, no independent confirmation, individual posts, accounts, identifiable records, logs, or datasets accessed. No game or model execution. arXiv nonexclusive distribution and source/data rights separate.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Original author or publisher source",
+          "url": "https://arxiv.org/abs/2612.41781v1"
+        },
+        {
+          "label": "Author or publisher manuscript link",
+          "url": "https://arxiv.org/pdf/2612.41781v1"
+        },
+        {
+          "label": "Paper terms/author copyright boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Separate software, data, media, host and asset rights.",
+        "Authors use a linked Minecraft bug-report and player-feedback corpus (7,962 reports, 3,972 posts). They report 60.53% misalignment among the 2,141 reports where both resolution decision and expressed preference can be classified; the denominator is not all reports or players. Scope is one commercial game/community, labels infer preferences and suspended cases have no final decision. Under review, no independent confirmation, individual posts, accounts, identifiable records, logs, or datasets accessed. No game or model execution. arXiv nonexclusive distribution and source/data rights separate.",
+        "Author experiments/reports only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1007-s11042-025-20899-8",
+    "title": "Analyzing maintainability factors in open-source game engines: implications for game developers",
+    "description": "Empirical examination of source maintainability metrics and their limitations when assessing open-source engine software.",
+    "authors": "Savaş Öztürk",
+    "year": 2025,
+    "publication": "Multimedia Tools and Applications 84, 43929–43957",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Game engine maintenance",
+      "Static analysis",
+      "Software metrics"
+    ],
+    "url": "https://link.springer.com/article/10.1007/s11042-025-20899-8",
+    "doi": "10.1007/s11042-025-20899-8",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author or publisher source",
+        "url": "https://link.springer.com/article/10.1007/s11042-025-20899-8"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text/metadata and study scope",
+        "url": "https://link.springer.com/article/10.1007/s11042-025-20899-8"
+      }
+    ],
+    "classification": "Author applies static code measurements and a fuzzy maintainability model to selected open-source engines, reporting low scores for several and a relationship with popularity under the chosen model. Author concludes conventional code-quality metrics alone are inadequate for game software. Model weighting, source snapshot and language/tool differences limit interpretation; metrics do not establish runtime quality, actual performance, risk, causality, current engine ranking or suitability. CC BY 4.0 paper; engine sources/licenses, data and third-party materials separately governed. No code or benchmark execution, datasets or media acquired.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Original author or publisher source",
+          "url": "https://link.springer.com/article/10.1007/s11042-025-20899-8"
+        },
+        {
+          "label": "Verified publication DOI",
+          "url": "https://doi.org/10.1007/s11042-025-20899-8"
+        },
+        {
+          "label": "Paper terms/author copyright boundary",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0 paper. Separate software, data, media, host and asset rights.",
+        "Author applies static code measurements and a fuzzy maintainability model to selected open-source engines, reporting low scores for several and a relationship with popularity under the chosen model. Author concludes conventional code-quality metrics alone are inadequate for game software. Model weighting, source snapshot and language/tool differences limit interpretation; metrics do not establish runtime quality, actual performance, risk, causality, current engine ranking or suitability. CC BY 4.0 paper; engine sources/licenses, data and third-party materials separately governed. No code or benchmark execution, datasets or media acquired.",
+        "Author experiments/reports only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-tg-2019-2910248",
+    "title": "Video Game Development in a Rush: A Survey of the Global Game Jam Participants",
+    "description": "Survey study of software development and QA practices in the constrained 48-hour Global Game Jam context.",
+    "authors": "Markus Borg, Vahid Garousi, Anas Mahmoud, Thomas Olsson, Oskar Stalberg",
+    "year": 2020,
+    "publication": "IEEE Transactions on Games 12(3), 246–259",
+    "referenceType": "journal-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Game production workflow",
+      "Game jam",
+      "Engineering practices"
+    ],
+    "url": "https://repository.lsu.edu/eecs_pubs/2573/",
+    "doi": "10.1109/TG.2019.2910248",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author or publisher source",
+        "url": "https://repository.lsu.edu/eecs_pubs/2573/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text/metadata and study scope",
+        "url": "https://repository.lsu.edu/eecs_pubs/2573/"
+      }
+    ],
+    "classification": "The author institution reports 198 responses: iterative brainstorming, integration/version control, scope management and minimal viable product approaches; internal playtesting, communication and dynamic planning common QA practices. Self-report, short-time event and weak relation between agile familiarity and perceived success limit transfer to production teams. Study discusses systemic crunch concerns, not an endorsement or causal testing. Publication metadata and aggregate only; no participant identities, raw responses, interview records, downloads or event sessions accessed. IEEE reuse and implementation/data rights not established.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Original author or publisher source",
+          "url": "https://repository.lsu.edu/eecs_pubs/2573/"
+        },
+        {
+          "label": "Verified publication DOI",
+          "url": "https://doi.org/10.1109/TG.2019.2910248"
+        },
+        {
+          "label": "Paper terms/author copyright boundary",
+          "url": "https://repository.lsu.edu/eecs_pubs/2573/"
+        }
+      ],
+      "notes": [
+        "Paper terms: IEEE paper/institutional metadata; broader reuse terms not verified. Separate software, data, media, host and asset rights.",
+        "The author institution reports 198 responses: iterative brainstorming, integration/version control, scope management and minimal viable product approaches; internal playtesting, communication and dynamic planning common QA practices. Self-report, short-time event and weak relation between agile familiarity and perceived success limit transfer to production teams. Study discusses systemic crunch concerns, not an endorsement or causal testing. Publication metadata and aggregate only; no participant identities, raw responses, interview records, downloads or event sessions accessed. IEEE reuse and implementation/data rights not established.",
+        "Author experiments/reports only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-26503-dl-v2019i1-1077",
+    "title": "A Taxonomy of Game Engines and the Tools that Drive the Industry",
+    "description": "Production-oriented taxonomy of game engines and the related tools across a game's development pipeline.",
+    "authors": "Marcus Toftedahl, Henrik Engström",
+    "year": 2019,
+    "publication": "DiGRA 2019: Game, Play and the Emerging Ludo-Mix",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "build"
+    ],
+    "topics": [
+      "Game engine taxonomy",
+      "Production pipeline",
+      "Tool boundaries"
+    ],
+    "url": "https://dl.digra.org/index.php/dl/article/view/1077",
+    "doi": "10.26503/dl.v2019i1.1077",
+    "pdfUrl": "https://dl.digra.org/index.php/dl/article/download/1077/1077/1074",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author or publisher source",
+        "url": "https://dl.digra.org/index.php/dl/article/view/1077"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text/metadata and study scope",
+        "url": "https://dl.digra.org/index.php/dl/article/view/1077"
+      }
+    ],
+    "classification": "Authors distinguish user-facing and product-facing tool roles and argue that the production pipeline is adaptable rather than one all-inclusive game engine. Context reflects the 2019 game production landscape and varied disciplines; not a benchmark, market ranking or contemporary engine comparison. The DiGRA paper permits personal/educational classroom use; commercial use requires author permission. Cite and link only; no republishing of paper, figures or materials, no game project, data or tool execution.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Original author or publisher source",
+          "url": "https://dl.digra.org/index.php/dl/article/view/1077"
+        },
+        {
+          "label": "Author or publisher manuscript link",
+          "url": "https://dl.digra.org/index.php/dl/article/download/1077/1077/1074"
+        },
+        {
+          "label": "Verified publication DOI",
+          "url": "https://doi.org/10.26503/dl.v2019i1.1077"
+        },
+        {
+          "label": "Paper terms/author copyright boundary",
+          "url": "https://dl.digra.org/index.php/dl/article/download/1077/1077/1074"
+        }
+      ],
+      "notes": [
+        "Paper terms: DiGRA/author ©2019 personal and educational classroom use; commercial use requires author permission. Separate software, data, media, host and asset rights.",
+        "Authors distinguish user-facing and product-facing tool roles and argue that the production pipeline is adaptable rather than one all-inclusive game engine. Context reflects the 2019 game production landscape and varied disciplines; not a benchmark, market ranking or contemporary engine comparison. The DiGRA paper permits personal/educational classroom use; commercial use requires author permission. Cite and link only; no republishing of paper, figures or materials, no game project, data or tool execution.",
+        "Author experiments/reports only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-vs-games-2013-6624223",
+    "title": "Choosing the Infrastructure for Entertainment and Serious Computer Games – a Whiteroom Benchmark for Game Engine Selection",
+    "description": "Historical game engine selection methodology spanning entertainment and serious games using a whiteroom benchmark.",
+    "authors": "E. F. Anderson, L. McLoughlin, J. Watson, S. Holmes, P. Jones, H. Pallett, B. Smith",
+    "year": 2013,
+    "publication": "VS-Games 2013, pp. 101–108",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Game engine selection",
+      "Benchmark methodology",
+      "Infrastructure"
+    ],
+    "url": "https://qastaffprofiles.bournemouth.ac.uk/display/conference/161408",
+    "doi": "10.1109/VS-GAMES.2013.6624223",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author or publisher source",
+        "url": "https://qastaffprofiles.bournemouth.ac.uk/display/conference/161408"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text/metadata and study scope",
+        "url": "https://qastaffprofiles.bournemouth.ac.uk/display/conference/161408"
+      }
+    ],
+    "classification": "Author institution metadata describes comparing engines for project suitability and clarifying what constitutes a game engine. It is historical selection methodology, not an independent current engine performance result or recommendation. Full paper method, specific comparative results and code license not independently established; author metadata only. IEEE copyright, cite/link only. No engine, benchmark scenes, assets, data or runtime acquired or tested.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Original author or publisher source",
+          "url": "https://qastaffprofiles.bournemouth.ac.uk/display/conference/161408"
+        },
+        {
+          "label": "Verified publication DOI",
+          "url": "https://doi.org/10.1109/VS-GAMES.2013.6624223"
+        },
+        {
+          "label": "Paper terms/author copyright boundary",
+          "url": "https://qastaffprofiles.bournemouth.ac.uk/display/conference/161408"
+        }
+      ],
+      "notes": [
+        "Paper terms: IEEE ©2013; broader reuse terms not verified. Separate software, data, media, host and asset rights.",
+        "Author institution metadata describes comparing engines for project suitability and clarifying what constitutes a game engine. It is historical selection methodology, not an independent current engine performance result or recommendation. Full paper method, specific comparative results and code license not independently established; author metadata only. IEEE copyright, cite/link only. No engine, benchmark scenes, assets, data or runtime acquired or tested.",
+        "Author experiments/reports only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1145-3623504-3623570",
+    "title": "Game Engine Wizardry for Programming Mischief",
+    "description": "Workshop study using game engine technology to construct visual graph/tree programming environments for game design.",
+    "authors": "Riemer van Rozen",
+    "year": 2023,
+    "publication": "ACM SIGPLAN PAINT 2023, pp. 36–43",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "design"
+    ],
+    "topics": [
+      "Godot",
+      "Domain-specific languages",
+      "Visual programming"
+    ],
+    "url": "https://ir.cwi.nl/pub/33569",
+    "doi": "10.1145/3623504.3623570",
+    "pdfUrl": "https://ir.cwi.nl/pub/33569/33569.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author or publisher source",
+        "url": "https://ir.cwi.nl/pub/33569"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text/metadata and study scope",
+        "url": "https://ir.cwi.nl/pub/33569"
+      }
+    ],
+    "classification": "Author describes a Godot visual editor experience for the Machinations game design language and early findings on automating graph/tree editor development. This is exploratory language-tool engineering, not validated integrated game production, player experience or editor performance across engines. Author paper copyright retained; no software implementation license confirmed. Source link and description only; no DSL artifact, example game/source assets, media, data or actual engine execution.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Original author or publisher source",
+          "url": "https://ir.cwi.nl/pub/33569"
+        },
+        {
+          "label": "Author or publisher manuscript link",
+          "url": "https://ir.cwi.nl/pub/33569/33569.pdf"
+        },
+        {
+          "label": "Verified publication DOI",
+          "url": "https://doi.org/10.1145/3623504.3623570"
+        },
+        {
+          "label": "Paper terms/author copyright boundary",
+          "url": "https://ir.cwi.nl/pub/33569/33569.pdf"
+        }
+      ],
+      "notes": [
+        "Paper terms: ©2023 owner/author; broader reuse not independently verified. Separate software, data, media, host and asset rights.",
+        "Author describes a Godot visual editor experience for the Machinations game design language and early findings on automating graph/tree editor development. This is exploratory language-tool engineering, not validated integrated game production, player experience or editor performance across engines. Author paper copyright retained; no software implementation license confirmed. Source link and description only; no DSL artifact, example game/source assets, media, data or actual engine execution.",
+        "Author experiments/reports only; no independent reproduction."
+      ]
+    }
   }
 ]
