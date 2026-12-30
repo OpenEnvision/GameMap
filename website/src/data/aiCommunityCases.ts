@@ -51520,4 +51520,413 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "4d-game",
+    "title": "4D Game",
+    "description": "A 3D fictional platformer puzzle built around changing slices of an imagined four-dimensional space.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author declares AI-assisted code; exact model and proportion unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://raspberry-pip-games.itch.io/4d-game",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download 4D Game",
+      "url": "https://raspberry-pip-games.itch.io/4d-game",
+      "kind": "download",
+      "note": "Actual Level 11, World Two City, Back Alleys opening gameplay state, checker-pattern platforms and timer 0:00.72. Fictional dimension-slice platforming setting; no independent outcome, exact input or build claim. Author lists free demo Windows 203 MB and Linux 199 MB; metadata only. Paid full edition not purchased or accessed; exact screenshot version unknown."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://raspberry-pip-games.itch.io/4d-game",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse rights unknown; separately credited music, interface sounds and generated voices not accessed or reproduced."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://raspberry-pip-games.itch.io/4d-game",
+      "note": "Author declares AI-assisted code; exact model and proportion unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "4d-game",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "404de57dc88fd1defd7c07dee5f1cf617d074b7319ce8f9eefc96e2c75f278c6",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "irodori-hop",
+    "title": "IRODORI HOP",
+    "description": "A short fictional 3D platformer restoring color to sky islands through exploration.",
+    "engine": "Godot 4.7",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly reports Claude Code assisted programming and Higgsfield generated models, textures, and sound assets.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://triki1102.itch.io/irodori-hop",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: IRODORI HOP",
+      "url": "https://triki1102.itch.io/irodori-hop",
+      "kind": "source",
+      "note": "Actual colorful 3D floating-island platforming scene with a blue fictional whale-shaped platform, DROPS 6, BLOOM 29% HUD. Exact capture input/build unknown, no independent run or outcome claim. Author hosts HTML5 browser game; not independently loaded or executed. Retain source-only."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://triki1102.itch.io/irodori-hop",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse rights unknown. Fredoka and M PLUS Rounded 1c credited under SIL Open Font License separately; other asset scope author-reported, no general reuse grant inferred. No audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://triki1102.itch.io/irodori-hop",
+      "note": "Author explicitly reports Claude Code assisted programming and Higgsfield generated models, textures, and sound assets."
+    },
+    "resourceIds": [
+      "claude-code"
+    ],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "irodori-hop",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "404de57dc88fd1defd7c07dee5f1cf617d074b7319ce8f9eefc96e2c75f278c6",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "chicken-chase",
+    "title": "Chicken Chase",
+    "description": "A 3D-rendered planar fictional farm puzzle collecting cartoon chickens across seasonal layouts.",
+    "engine": "3D-rendered Web game",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly reports AI-assisted programming/code development, but game design and 3D character models created by the developer.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://mazemodestudio.itch.io/chicken-chase",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Chicken Chase",
+      "url": "https://mazemodestudio.itch.io/chicken-chase",
+      "kind": "source",
+      "note": "Actual portrait top-down 3D-rendered fictional farm game with cartoon chickens, stylized character, timer 235 and CHICKENS 4/5. Planar core movement/classification, no proved depth-based mechanic. Exact capture input/build unknown, no independent run or outcome claim. Author hosts HTML5 browser game; not independently loaded or executed. Retain source-only."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://mazemodestudio.itch.io/chicken-chase",
+      "scope": "unverified-project",
+      "note": "Overall game and screenshot reuse rights unknown. Creator gallery original retained; no broader reuse rights inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://mazemodestudio.itch.io/chicken-chase",
+      "note": "Author explicitly reports AI-assisted programming/code development, but game design and 3D character models created by the developer."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "chicken-chase",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "404de57dc88fd1defd7c07dee5f1cf617d074b7319ce8f9eefc96e2c75f278c6",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "villa-nera",
+    "title": "Villa Nera",
+    "description": "A pixel-styled 3D platformer with atmospheric fictional rooms, exploration and switch-based challenges.",
+    "engine": "HTML5 / 3D renderer not disclosed",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author Marco Broggini explicitly describes vibe coding and declares AI Assisted Code, Graphics and Sounds; human story, level design and mechanics, exact tool/model and extent unspecified.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://brojekt-games.itch.io/villa-nera",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Villa Nera",
+      "url": "https://brojekt-games.itch.io/villa-nera",
+      "kind": "source",
+      "note": "Author HTML5 game not independently loaded, source-only. Actual dark pixel-styled 3D platform room with 3 hearts, Switches 0/3 and game feedback. Exact capture inputs/build/state unknown. Preserve original dark appearance; no independently solved puzzle, audio, actual gameplay run or real tool advice."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://brojekt-games.itch.io/villa-nera",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; original creator attribution only, no wider reuse inferred. Audio not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://brojekt-games.itch.io/villa-nera",
+      "note": "Author Marco Broggini explicitly describes vibe coding and declares AI Assisted Code, Graphics and Sounds; human story, level design and mechanics, exact tool/model and extent unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "villa-nera",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "404de57dc88fd1defd7c07dee5f1cf617d074b7319ce8f9eefc96e2c75f278c6",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "ground-effect",
+    "title": "Ground Effect",
+    "description": "An early stylized 3D fictional futuristic hover-racing demo with solo time-trial courses.",
+    "engine": "Windows / DirectX 12",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author htrie declares AI Assisted Code, Graphics and Sounds; exact model and contribution scope unspecified.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://htrie.itch.io/ground-effect",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Ground Effect",
+      "url": "https://htrie.itch.io/ground-effect",
+      "kind": "download",
+      "note": "Author lists ground-effect-windows.zip 7.2 MB v0.3.0 name-your-own-price metadata only. No payment, package, security warning bypass or runtime. Actual fictional low-poly hover race, Lap1 and 0:01.0, mini-map and virtual battery HUD. Exact build, inputs, race state and ghost mode unknown. No independent completion or audio, no real vehicle/device or driving advice."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://htrie.itch.io/ground-effect",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; original creator attribution only, no broader rights inferred or audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://htrie.itch.io/ground-effect",
+      "note": "Author htrie declares AI Assisted Code, Graphics and Sounds; exact model and contribution scope unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "ground-effect",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "404de57dc88fd1defd7c07dee5f1cf617d074b7319ce8f9eefc96e2c75f278c6",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "sunspire",
+    "title": "Sunspire - Early Access",
+    "description": "An early-access nonviolent fictional 3D floating-island platformer with author-described exploration and restoration objectives.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author declares AI Assisted Code category; explicit Claude credit is for bug testing only. Actual code-generation model and contribution extent are unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://lamplight-games.itch.io/sunspire",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Sunspire - Early Access",
+      "url": "https://lamplight-games.itch.io/sunspire",
+      "kind": "download",
+      "note": "Actual stylized 3D fictional night-time floating-island scene with candle-shaped character, three heart icons, 37/75 collectible count and timer 0:11.0. Author reports two early-access worlds; not independently run, exact capture input/build unknown. Author lists Sunspire_v0.1.1_Windows.zip 49 MB; official download package metadata only, no download or execution. Exact screenshot build unknown."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://lamplight-games.itch.io/sunspire",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse rights unknown. Music is credited to Chromaflow; music rights are separate and audio was not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://lamplight-games.itch.io/sunspire",
+      "note": "Author declares AI Assisted Code category; explicit Claude credit is for bug testing only. Actual code-generation model and contribution extent are unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "sunspire",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "df1585f8e9d71b32027d762b7a30ffa4de2d69d459b0c0d6ad7f4f216a747b96",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "the-last-little-shop",
+    "title": "The Last Little Shop",
+    "description": "A 3D-rendered planar fictional shop-management and turn-based exploration game.",
+    "engine": "3D-rendered Web game",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author declares AI Assisted Code and reports development with generative AI assistance. Specific model and contribution extent unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the fictional game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://chplusgames.itch.io/the-last-little-shop",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: The Last Little Shop",
+      "url": "https://chplusgames.itch.io/the-last-little-shop",
+      "kind": "source",
+      "note": "Actual isometric 3D-rendered fictional shop gameplay interface, DAY24, Lv10, health100/100 and Stock/Grow/Explore controls. Planar management interface; author describes isometric 3D exploration but no depth-based state is established from this frame. No independent run, exact capture input/build or outcome claim. Author offers a free browser demo and paid full packages. Neither browser runtime nor packages independently accessed; do not claim screenshot is the free demo. Retain source-only author page."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://chplusgames.itch.io/the-last-little-shop",
+      "scope": "unverified-project",
+      "note": "Overall project and screenshot reuse rights unknown. Separate cover is promotional artwork; selected author gallery frame depicts actual game UI. Historical or exact build unknown, no broader reuse rights inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://chplusgames.itch.io/the-last-little-shop",
+      "note": "Author declares AI Assisted Code and reports development with generative AI assistance. Specific model and contribution extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "the-last-little-shop",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "df1585f8e9d71b32027d762b7a30ffa4de2d69d459b0c0d6ad7f4f216a747b96",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "mound-walker-3d",
+    "title": "Mound Walker 3D",
+    "description": "A stylized fictional third-person 3D exploration game with virtual collecting challenges in an invented landscape, distinct from the same-author 2D companion game.",
+    "engine": "HTML5 / 3D renderer not disclosed",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author ChuckEvolved states design, code and procedural terrain were generated with AI assistance; exact model/contribution unspecified. Official author devlog confirms a newer game-flow update distinct from the original description.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://quibquab.itch.io/mound-walker-3d",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Mound Walker 3D",
+      "url": "https://quibquab.itch.io/mound-walker-3d",
+      "kind": "source",
+      "note": "Author HTML5 browser game not independently loaded, source-only. Actual opening fictional 3D exploration stage 1/5, virtual collectibles 0/6 and shards 0/8, compass, mini-map and HUD. Exact build, inputs, state and mode unknown; version-specific progression not inferred. No independent runtime or audio, no actual archaeology, animals or equipment advice."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://quibquab.itch.io/mound-walker-3d",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; original creator attribution only. Author explicitly identifies fictional setting and protected real archaeological sites. No audio accessed or wider permissions inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://quibquab.itch.io/mound-walker-3d",
+      "note": "Author ChuckEvolved states design, code and procedural terrain were generated with AI assistance; exact model/contribution unspecified. Official author devlog confirms a newer game-flow update distinct from the original description."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "mound-walker-3d",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "df1585f8e9d71b32027d762b7a30ffa4de2d69d459b0c0d6ad7f4f216a747b96",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "the-check-in-incident",
+    "title": "THE CHECK-IN INCIDENT",
+    "description": "A colorful stylized 3D fictional hotel exploration and puzzle adventure with cartoon characters and room-specific objectives.",
+    "engine": "Unreal Engine 5.8 / C++",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author abhi_seel describes Claude and ChatGPT assistance for Unreal Engine 5.8 gameplay and creative/technical work, Meshy and Tripo selected 3D assets; author reviewed, adapted, tested and integrated AI-assisted code.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://abhi-seel.itch.io/the-check-in-incident",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: THE CHECK-IN INCIDENT",
+      "url": "https://abhi-seel.itch.io/the-check-in-incident",
+      "kind": "source",
+      "note": "Author downloadable ZIP 539 MB listing does not establish an exact platform; retain source-only page. Actual initial virtual hotel lobby with cartoon character, Objective/Lobby/Room 404 HUD, original ultrawide aspect. Exact capture inputs/build/state unknown, no independent runtime, install or completion, no real hotel access or device advice, no audio."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://abhi-seel.itch.io/the-check-in-incident",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; original creator attribution only, no broader third-party asset rights inferred. Audio not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://abhi-seel.itch.io/the-check-in-incident",
+      "note": "Author abhi_seel describes Claude and ChatGPT assistance for Unreal Engine 5.8 gameplay and creative/technical work, Meshy and Tripo selected 3D assets; author reviewed, adapted, tested and integrated AI-assisted code."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "the-check-in-incident",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "df1585f8e9d71b32027d762b7a30ffa4de2d69d459b0c0d6ad7f4f216a747b96",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

@@ -4,6 +4,25 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：12 月 30 日审阅的四款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Sunspire - Early Access：[来源](https://lamplight-games.itch.io/sunspire)，[原图](https://img.itch.zone/aW1hZ2UvNTA1OTk2MC8zMDI5NTI1NC5wbmc=/original/sb%2BmVw.png), 审阅日期 2026-12-30。项目及截图复用权未知；Windows49MB官方包仅元数据。作者署名配乐Chromaflow，音频未获取或播放，许可独立。不提供现实火源/操作建议。 作者原图完整等比归一至1280×720，不额外裁切。[WebP 预览](../../../website/public/media/learning/sunspire.webp)。原图 SHA-256 `ab11a519f768e6d144cbebc90f31083254e0b0ecbe76587573dbc8e54236e15f`；审核帧 SHA-256 `b0b114d92e6e70b977049e978c337a6b1b796b6062be8f93b293f97f747b03a0`。
+- The Last Little Shop：[来源](https://chplusgames.itch.io/the-last-little-shop)，[原图](https://img.itch.zone/aW1hZ2UvNTE0MzQxOS8zMzE2MjY0MS5qcGc=/original/8jvXmZ.jpg), 审阅日期 2026-12-30。项目及截图复用权未知；免费浏览器demo未独立运行，付费完整版未访问，不确认截图属于demo。仅游戏视觉，不提供现实财务/战斗指南。 作者原图完整等比归一至1280×720，不额外裁切。[WebP 预览](../../../website/public/media/learning/the-last-little-shop.webp)。原图 SHA-256 `787d68aedbc1652db1c6016a586656afbd25732ca88fa5fa143d1cd1bc63274e`；审核帧 SHA-256 `ff61da5c9b11f3f8ae14c97d48db4ca355ffe0e2acbdb78043b04ae61f437759`。
+- Mound Walker 3D：[来源](https://quibquab.itch.io/mound-walker-3d)，[原图](https://img.itch.zone/aW1hZ2UvNTY3NjMxNS8zNDMwNTc0My5wbmc=/original/%2BcNQ7B.png), 审阅日期 2026-12-30。项目及截图复用权未知，仅保留原作者署名。作者明确设定为虚构，现实考古遗址受保护。未获取音频，不推断更广许可。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/mound-walker-3d.webp)。原图 SHA-256 `b864a14e6f0e8aaed6d095eb53cfc739007dc29047df4a84774fd672ecbf416d`；审核帧 SHA-256 `685ed970dd7ecb634cbc8f5126638130a6921723f09f72605370c1d3df1e61b6`。
+- THE CHECK-IN INCIDENT：[来源](https://abhi-seel.itch.io/the-check-in-incident)，[原图](https://img.itch.zone/aW1hZ2UvNTM2Mzg1MS8zMjI3MjExMy5wbmc=/original/or6a6a.png), 审阅日期 2026-12-30。项目及截图复用权未知，仅保留原作者署名，不推断更广第三方素材许可；未获取音频。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/the-check-in-incident.webp)。原图 SHA-256 `e495218ae82599cd95aa47112f52b6e8cb650ae2807933f13dc2da2643dda33d`；审核帧 SHA-256 `d3dd60544830017bd4351699ae2d47399b15cc35b8a1653d66e28d5cd3a7a60e`。
+
+## 游戏截图：12 月 30 日审阅的五款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- 4D Game：[来源](https://raspberry-pip-games.itch.io/4d-game)，[原图](https://img.itch.zone/aW1hZ2UvNTAzMDgzOC8zMDEyMDk3NC5wbmc=/original/PRDwt%2F.png), 审阅日期 2026-12-30。项目及截图复用权未知；作者免费demo Windows203MB/Linux199MB仅元数据，不获取付费完整版，不提供现实物理指导，不获取音频。 作者原图完整等比归一至1280×720，不额外裁切。[WebP 预览](../../../website/public/media/learning/4d-game.webp)。原图 SHA-256 `3fd868739ad763ac1b92c363492fd8a39e1fd16c6e4d8dd1160204b6ec3f6024`；审核帧 SHA-256 `cb2c347458f36ac4cf772031dcc5031c16b28b6d5c36fcafac8383070a32c607`。
+- IRODORI HOP：[来源](https://triki1102.itch.io/irodori-hop)，[原图](https://img.itch.zone/aW1hZ2UvNTA0NDExMy8zMDIwMTQ3NC5qcGc=/original/aBRm5t.jpg), 审阅日期 2026-12-30。项目及截图复用权未知；Fredoka和M PLUS Rounded 1c字体OFL独立，其他素材仅作者报告，不推断整体许可。 作者原图完整等比归一至1280×720，不额外裁切。[WebP 预览](../../../website/public/media/learning/irodori-hop.webp)。原图 SHA-256 `8b704b10935f78e2810a48e565993f4f20e69fd54a2dca75fa720f012df581d0`；审核帧 SHA-256 `26b13beb35033a494c37c27067c069991ede2bf54095d6e7b2415ecf95012d8c`。
+- Chicken Chase：[来源](https://mazemodestudio.itch.io/chicken-chase)，[原图](https://img.itch.zone/aW1hZ2UvNTA1NjY2Ni8zMDI4MjMzMi5qcGc=/original/aPxg9U.jpg), 审阅日期 2026-12-30。项目及截图复用权未知，竖屏作者原图完整等比归一，不裁切；不提供现实动物处理或行为指南，未运行或取得音频。 作者原图完整等比归一至1280×720，不额外裁切。[WebP 预览](../../../website/public/media/learning/chicken-chase.webp)。原图 SHA-256 `794282724fee326248dfe654476044476d179cf143204bd9c86b0e0c07cd0c83`；审核帧 SHA-256 `74e8354029fec7c520b9d28d5de341e53e45363e28369b82a7b65a71e4f63983`。
+- Villa Nera：[来源](https://brojekt-games.itch.io/villa-nera)，[原图](https://img.itch.zone/aW1hZ2UvNTQyOTg5MC8zMzY4NjEyNC5wbmc=/original/4oaZzx.png), 审阅日期 2026-12-30。项目及截图复用权未知，仅保留原作者署名，不推断更广复用权；未获取音频。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/villa-nera.webp)。原图 SHA-256 `c1f3e834706bf194b02ddff54b1a435701c0f24253090f7383ac9889c73f68ef`；审核帧 SHA-256 `fd039ed3527edbede27141d2ff9826377e01f3943508ea49b240430916a2fdd6`。
+- Ground Effect：[来源](https://htrie.itch.io/ground-effect)，[原图](https://img.itch.zone/aW1hZ2UvNTUwMjk5MS8zMzE5MzgwOS5wbmc=/original/wN%2Buv%2F.png), 审阅日期 2026-12-30。项目及截图复用权未知，仅保留作者署名，不推断更广权利，未获取音频。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/ground-effect.webp)。原图 SHA-256 `830191c24ad34bab17b92e32ad766779f1a576e5e63ee7dfd7e9903caa54abb4`；审核帧 SHA-256 `1ae371c0b95516a4509ec09bafba0306a4125ee5f3384ddadd1df8dbea8dc5d5`。
+
 ## 游戏截图：12 月 30 日审阅的六款游戏作者截图
 
 作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
