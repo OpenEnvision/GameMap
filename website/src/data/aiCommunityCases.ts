@@ -57264,4 +57264,275 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "bubble-shift-wuyn",
+    "title": "Bubble Shift",
+    "description": "A fictional free browser sliding-block puzzle with 100 stages across five themes, a floating bubble, linked block motion, optional marked assistance and locally saved records. Author reports automated layout and solvability checks, not independently reproduced.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author lists AI-assisted code and graphics and states AI-assisted development and illustration; specific model and implementation extent not disclosed.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://wuyn-1984.itch.io/bubble-shift",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Bubble Shift",
+      "url": "https://wuyn-1984.itch.io/bubble-shift",
+      "kind": "source",
+      "note": "Real initial fictional 2D sliding puzzle board, Level 21 Memory Garden, 0 moves, gold and red hollow blocks, black squares and blue bubble, ordinary directional controls. Hint and Answer controls are visible but no solution overlay, active assistance marker or result is shown. Exact historic capture inputs/build unknown; author separately reports automated layout and shortest-solution checks, not independent play evidence. No claimed successful move, solution or completion. Author free browser listing; all 100 levels described as free. No independent runtime, package retrieval, login or audio/video acquisition."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://wuyn-1984.itch.io/bubble-shift",
+      "scope": "unverified-project",
+      "note": "Creator-published actual browser-edition gameplay screenshot, distinct from illustrated cover/banner. The credited CC0 audio does not establish any wider license for code, artwork or screenshot reuse; those rights remain unknown."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://wuyn-1984.itch.io/bubble-shift",
+      "note": "Author lists AI-assisted code and graphics and states AI-assisted development and illustration; specific model and implementation extent not disclosed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "bubble-shift-wuyn",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "6ce4386ab7e513dc675e315f7177e98bb17976466d544d940e5a752d3185a4ce",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "mosswood-roll-call-harborcatch",
+    "title": "Mosswood Roll Call",
+    "description": "Free browser forest-themed memory puzzle with eighteen boards, stars, daily patrol and locally saved progress.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author states AI-assisted JavaScript, animal illustrations, text and nonmusical effects.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://harborcatch.itch.io/mosswood-roll-call",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Mosswood Roll Call",
+      "url": "https://harborcatch.itch.io/mosswood-roll-call",
+      "kind": "source",
+      "note": "Creator actual Daily patrol memory board, four rows of five stylized animal portraits, star progress 15/54 and the initial memorization phase before a switch. Ordinary game state, not proof of successful interaction, completion or historical capture input. Visible music and effects toggles were not touched. Free author browser listing, no independent runtime or game package retrieval. CC0 audio credits are not wider screenshot reuse permission."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://harborcatch.itch.io/mosswood-roll-call",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; project and screenshot reuse rights remain unknown, not a wider reuse grant. Free author browser listing, no independent runtime or game package retrieval. CC0 audio credits are not wider screenshot reuse permission."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://harborcatch.itch.io/mosswood-roll-call",
+      "note": "Author states AI-assisted JavaScript, animal illustrations, text and nonmusical effects."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "mosswood-roll-call-harborcatch",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "6ce4386ab7e513dc675e315f7177e98bb17976466d544d940e5a752d3185a4ce",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "aurora-salvager-embertrail",
+    "title": "Aurora Salvager",
+    "description": "Fictional planar browser crystal-collection game with five missions, branching and upgrades.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author states generative AI assisted original visual art, design, writing and programming.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://embertrail-studio.itch.io/aurora-salvager",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Aurora Salvager",
+      "url": "https://embertrail-studio.itch.io/aurora-salvager",
+      "kind": "source",
+      "note": "Author actual PC gameplay frame with fictional planar crystal collection, timer 134s, bank 0/70 and cargo 0/8 counters, craft next to a banking marker, abstract colored crystals and a circular in-game event indicator. No collection or completion demonstrated, no real-world operation advice. Exact inputs/build unknown. Author free HTML5 listing and explicitly actual PC gameplay gallery; exact capture build unknown. No package, runtime, audio or video accessed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://embertrail-studio.itch.io/aurora-salvager",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; project and screenshot reuse rights remain unknown, not a wider reuse grant. Author free HTML5 listing and explicitly actual PC gameplay gallery; exact capture build unknown. No package, runtime, audio or video accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://embertrail-studio.itch.io/aurora-salvager",
+      "note": "Author states generative AI assisted original visual art, design, writing and programming."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "aurora-salvager-embertrail",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "6ce4386ab7e513dc675e315f7177e98bb17976466d544d940e5a752d3185a4ce",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "paper-frontier-shaikh-adil",
+    "title": "Paper Frontier",
+    "description": "Free browser collection of nine fictional geometric ink-folding puzzles.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author states generative AI assisted original code, vector artwork, puzzle text and cover design.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://shaikh-adil.itch.io/paper-frontier",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Paper Frontier",
+      "url": "https://shaikh-adil.itch.io/paper-frontier",
+      "kind": "source",
+      "note": "Active level 7 Outer reach, 1/3 folds used and two remaining, colorful geometric ink board and target imprint with ordinary controls. No solution, successful action, completion or historical input claimed. Free browser listing, author confirms actual gameplay screenshots; no separate asset license included. No independent runtime or package access."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://shaikh-adil.itch.io/paper-frontier",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; project and screenshot reuse rights remain unknown, not a wider reuse grant. Free browser listing, author confirms actual gameplay screenshots; no separate asset license included. No independent runtime or package access."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://shaikh-adil.itch.io/paper-frontier",
+      "note": "Author states generative AI assisted original code, vector artwork, puzzle text and cover design."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "paper-frontier-shaikh-adil",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "6ce4386ab7e513dc675e315f7177e98bb17976466d544d940e5a752d3185a4ce",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "portalwake-streboli",
+    "title": "Portalwake",
+    "description": "Fictional Three.js 3D fantasy realm exploration with five story realms, quests and character progression.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author describes creating Portalwake together with Claude under creator-led game design and playtesting.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://streboli.itch.io/portalwake",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Portalwake",
+      "url": "https://streboli.itch.io/portalwake",
+      "kind": "source",
+      "note": "Actual dark but clear fictional third-person 3D cave exploration scene with cartoon mage and orange fox, level 14 status bars and abstract minimap; noncombat frame. Visible optional voice UI was not touched. Exact historic capture inputs, build and possible preparation unknown; no independent run or completion. Author browser listing and actual game gallery; no microphone, audio, video, package or independent runtime access."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://streboli.itch.io/portalwake",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; project and screenshot reuse rights remain unknown, not a wider reuse grant. Author browser listing and actual game gallery; no microphone, audio, video, package or independent runtime access."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://streboli.itch.io/portalwake",
+      "note": "Author describes creating Portalwake together with Claude under creator-led game design and playtesting."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "portalwake-streboli",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "6ce4386ab7e513dc675e315f7177e98bb17976466d544d940e5a752d3185a4ce",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "agility-rush-allgrit",
+    "title": "Agility Rush",
+    "description": "Fictional 3D animal-themed browser arcade with colorful obstacle courses, regional badges, daily runs and character progression.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author states generative AI assisted programming, writing and design, with original code constructing 3D characters and scenery.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://allgrit.itch.io/agility-rush",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Agility Rush",
+      "url": "https://allgrit.itch.io/agility-rush",
+      "kind": "source",
+      "note": "Ordinary active colorful fictional 3D arcade course with cartoon dog, score 371, virtual distance 35m, eight paw tokens, streak 1 and three hearts. No historical capture input, success or run claimed; no real animal training or physical activity advice. Author browser listing and in-game captures. Optional anonymous statistics consent not touched; no statistics, device access, audio, video or independent runtime."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://allgrit.itch.io/agility-rush",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; project and screenshot reuse rights remain unknown, not a wider reuse grant. Author browser listing and in-game captures. Optional anonymous statistics consent not touched; no statistics, device access, audio, video or independent runtime."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://allgrit.itch.io/agility-rush",
+      "note": "Author states generative AI assisted programming, writing and design, with original code constructing 3D characters and scenery."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "agility-rush-allgrit",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "6ce4386ab7e513dc675e315f7177e98bb17976466d544d940e5a752d3185a4ce",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

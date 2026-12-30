@@ -455,6 +455,18 @@
 | Clockwork | Temitope Olajide | 维护者 | [一手来源](https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | OhMyGame | PythonOtakus | 维护者 | [一手来源](https://github.com/PythonOtakus/OhMyGame/tree/c30bfabda86c27084128deca5bc4bd0d4e9983eb) | 仅署名维护者 | 仅显示维护者名称 |
 | AI Test Harness · LlamaBrain | Michael Tiller | 维护者 | [一手来源](https://github.com/LlamaBrain/ai-test-harness/blob/cce27986869ebb88611aa8d50415b52f0a160f7e/LICENSE.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Maul2D | Sirac Ozmen | 维护者 | [一手来源](https://github.com/Rawframe-Project/maul2d/blob/f1fd553bf657e9e096e74c93eae59fb748b2db72/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot AI Animation Toolkit | michaltomczykowski | 维护者 | [一手来源](https://github.com/michaltomczykowski/godot-ai-animation-toolkit/blob/8f1724ded9fbaf01246ba9a15163636b1b59eec3/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| ShapeWright | billtruong003 | 维护者 | [一手来源](https://github.com/billtruong003/ShapeWright/tree/e01b268a8987bb3abc95c9754292aa4667b8ff9e) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender Skills · arjun988 | blender-skills contributors | 维护者 | [一手来源](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| GodotLevelBuilder | Gleb S | 维护者 | [一手来源](https://github.com/glebasos/GodotLevelBuilder/blob/245f1f3f944a20dd37245cae6df0343c51555d3d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot AI Game Workflow | Monstermic | 维护者 | [一手来源](https://github.com/monstermic/godot-ai-game-workflow/blob/4d5908b8ec31d3cc0b3da85433dbe95b08cf02f3/NOTICE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot–Blender Asset Pipeline | CaDs | 维护者 | [一手来源](https://github.com/CaDs/godot-blender-asset-pipeline/tree/6d30b2ecb7db67abcd6e7a801c46ce7466b1a8f2) | 仅署名维护者 | 仅显示维护者名称 |
+| GameDirector · Sttrevens | Sttrevens | 维护者 | [一手来源](https://github.com/Sttrevens/GameDirector/blob/5b1b3ddaa5f7edc857454c54ae5170e40a19ed89/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| PICG · PCG-AI | DJ-Huang | 维护者 | [一手来源](https://github.com/DJ-Huang/PCG-AI/tree/e13f9a9c0b93f0d5b8a067702474098552061a45) | 仅署名维护者 | 仅显示维护者名称 |
+| Ludra | Ludra contributors | 维护者 | [一手来源](https://github.com/ersingvn/ludra/blob/2787bb9ab458e0b82291f348563fce2b6a643604/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Agent Kit | GrandpaEJ | 维护者 | [一手来源](https://github.com/Godot4-Addons/godot-agent-kit/blob/41b73921cdfc70e1667dd025034dddb722346a00/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| AnimStudio · Sheggyb | Sheggyb | 维护者 | [一手来源](https://github.com/Sheggyb/AnimStudio/tree/7be8a3e0302487c51e97dc4f8e106cbea054d573) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2245,3 +2257,51 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### AI Test Harness · LlamaBrain
 
 依据固定 MIT 原始软件许可具名署名 Michael Tiller；开发控制台依赖及宿主条款独立，不采用项目标志或任何资产。
+
+### Maul2D
+
+依据固定 MIT 许可具名署名 Sirac Ozmen；Box2D、LiquidFun、Chipmunk2D 等代码和测试环境另有许可证与原作者署名要求，不采用项目标志或资产。
+
+### Godot AI Animation Toolkit
+
+依据固定 MIT 原始软件许可具名署名 michaltomczykowski（原作者公开标识），Godot、Godot AI 和第三方资产、模型另有条款，不采用项目标志或任何素材。
+
+### ShapeWright
+
+固定 Apache-2.0 正文无具名权利人；仅按原仓库公开标识 billtruong003 署名，不推断真实身份。依赖和示例资产许可独立，不采用项目标志或任何资产。
+
+### Blender Skills · arjun988
+
+依据固定 MIT 原始技能包许可具名署名 blender-skills contributors；依赖现有独立 MCP for Blender，第三方资产与服务条款独立。不采用项目标志或任何资产；衍生 Proyecto26 不重复收录。
+
+### GodotLevelBuilder
+
+依据固定 MIT 原始软件许可具名署名 Gleb S；Godot、Kenney 原型素材及其他依赖条款独立，不采用项目标志或任何资产。
+
+### Godot AI Game Workflow
+
+依据固定 NOTICE 中的具名署名 Monstermic；工作流引擎、契约和文档 Apache-2.0，生成游戏骨架 CC0-1.0，游戏输出和第三方资产另有条款，不采用标志或素材。
+
+### Godot–Blender Asset Pipeline
+
+固定 MIT 许可正文仅列年份未具名；按原仓库公开维护者标识 CaDs 署名，不推断真实身份或法律权利人。第三方引擎、资产及服务另有条款，不采用标志或资产。
+
+### GameDirector · Sttrevens
+
+依据固定 MIT 原始软件许可具名署名 Sttrevens；引擎、素材、第三方依赖和外部制作服务另有条款，不采用项目标志或资产。
+
+### PICG · PCG-AI
+
+固定 Apache-2.0 许可正文无具名权利人；仅按一手仓库公开标识 DJ-Huang 署名，不推断真实身份。外部网格生成服务和素材条款独立，不采用项目标志或资产。
+
+### Ludra
+
+依据固定 MIT 原始软件许可具名署名 Ludra contributors；第三方依赖、游戏素材与玩家录制条款独立，不采用项目标志或任何资产。
+
+### Godot Agent Kit
+
+依据固定 MIT 原始软件许可具名署名 GrandpaEJ（作者所列标识），不推断真实姓名；Godot、第三方资产及依赖条款独立，不采用项目标志或任何资产。
+
+### AnimStudio · Sheggyb
+
+固定 AGPL-3.0-or-later 软件许可正文无具名项目权利人；仅按原仓库公开维护者标识 Sheggyb 署名，不推断真实身份。用户提供的动画素材包和第三方 Mixamo、Quaternius 资产另有许可；不采用项目标志或任何素材。

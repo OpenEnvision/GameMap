@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **833 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **845 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -26,12 +26,12 @@ This catalog lists **833 resources** across game engines, assets, coding agents,
 ## Contents
 
 - [1. Coding agents](#agents) — 26 resources
-- [2. Engine & creation MCP servers](#engine-mcp) — 16 resources
-- [3. Engines & rendering](#engines) — 132 resources
+- [2. Engine & creation MCP servers](#engine-mcp) — 17 resources
+- [3. Engines & rendering](#engines) — 134 resources
 - [4. 2D art & sprites](#2d) — 325 resources
-- [5. 3D assets & animation](#3d) — 161 resources
+- [5. 3D assets & animation](#3d) — 168 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 106 resources
+- [7. Game creation & design](#production) — 108 resources
 - [8. Publishing](#publishing) — 27 resources
 
 <a id="agents"></a>
@@ -294,6 +294,7 @@ Tags: `Agent Canvas` · `Environments` · `Multi-agent` · `Open source` · `Orc
 | [PlayCanvas Editor MCP Server](https://developer.playcanvas.com/user-manual/editor/mcp-server/) | Connect an AI coding assistant to PlayCanvas Editor to edit scenes and check the running game. | Tools & platforms | Coding / Scenes / Testing |
 | [Biome libGDX MCP](https://github.com/german-krasnikov/biome-libgdx-mcp) · 2026 | Inspect and edit registered Scene2D and 3D objects in a running libGDX desktop game. | Tools & platforms | Coding / Scenes / Testing |
 | [XUUnity MCP](https://github.com/FoxsterDev/xuunity-mcp) · 2026 | Validation-first local Unity editor bridge for compilation, scene assertions and test evidence. | Tools & platforms | Coding / Scenes / Testing |
+| [Godot Agent Kit](https://github.com/Godot4-Addons/godot-agent-kit) · 2026 | Godot editor and gameplay QA bridge with semantic assertions, input sequencing and project validation. | Tools & platforms | Coding / Scenes / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -394,6 +395,12 @@ MIT source-reviewed independent tool. Exact Integration Tests workflow passed of
 
 Tags: `Unity` · `Editor QA` · `Compile evidence` · `MCP`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/FoxsterDev/xuunity-mcp/tree/c4d8256f07d2118a14cf05f0c6ac8256704e57db) · [Original MIT software license](https://github.com/FoxsterDev/xuunity-mcp/blob/c4d8256f07d2118a14cf05f0c6ac8256704e57db/LICENSE) · [Author verification scope and status](https://github.com/FoxsterDev/xuunity-mcp/blob/c4d8256f07d2118a14cf05f0c6ac8256704e57db/docs/reference/STATUS.md) · [Exact author CI](https://github.com/FoxsterDev/xuunity-mcp/actions/runs/52754286290)
 
+**[Godot Agent Kit](https://github.com/Godot4-Addons/godot-agent-kit)**
+
+Author source describes separate editor and runtime components, pre-test analysis, semantic observations and input-sequence assertions, headless validation and Godot version-specific documentation. The author declares Godot 4.5+ support and development testing on 4.7.2; broader compatibility and exact push CI were not established. State-editing and debug interfaces are outside this static architecture review. Audio and music generation capabilities were not used or reproduced. Original MIT software names GrandpaEJ; Godot, third-party assets and dependencies have separate terms. No installation, live editor, runtime, network connection, audio or game run.
+
+Tags: `Godot` · `Editor integration` · `QA` · `Semantic assertions`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/Godot4-Addons/godot-agent-kit/tree/41b73921cdfc70e1667dd025034dddb722346a00) · [MIT original software license](https://github.com/Godot4-Addons/godot-agent-kit/blob/41b73921cdfc70e1667dd025034dddb722346a00/LICENSE) · [Pinned author documentation](https://github.com/Godot4-Addons/godot-agent-kit/blob/41b73921cdfc70e1667dd025034dddb722346a00/README.md)
+
 </details>
 
 <a id="engines"></a>
@@ -413,6 +420,8 @@ Tags: `Unity` · `Editor QA` · `Compile evidence` · `MCP`. Source reviewed: 20
 | [RPG Reactor](https://github.com/Psychronic-Games/RPGReactor) · 2026 | Open-source RPG editor and runtime for MV/MZ-style maps, events and databases, with 2D and 3D rendering. | Tools & platforms | Coding / Assets / Scenes / Testing / Shipping |
 | [Shuyi Engine](https://github.com/ibasho-corp/shuyi-engine) · 2026 | Agent-oriented Rust engine for deterministic grid-based 2D pixel games. | Tools & platforms | Coding / Testing |
 | [BrioJS Core](https://github.com/brio-js/core) · 2026 | Web 2D and 3D game engine with seeded simulation, explicit stepping and serializable checkpoints. | Tools & platforms | Coding / Testing |
+| [Maul2D](https://github.com/Rawframe-Project/maul2d) · 2026 | C17 game physics library designed for deterministic snapshots, rollback and replay. | Tools & platforms | Coding / Testing |
+| [Ludra](https://github.com/ersingvn/ludra) · 2026 | Agent-oriented 2D and 3D game engine with deterministic simulation, gameplay assertions, search and visual review. | Tools & platforms | Coding / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -470,6 +479,18 @@ Tags: `Rust` · `Deterministic tests` · `Grid games` · `MCP`. Source reviewed:
 Author v0.4.1 provides WebGL2 and Canvas2D rendering, glTF paths, manual stepping and snapshots. Exact author CI nine jobs passed, including Chromium browser E2E, Node 22/24 and five downstream projects. Plain Node headless execution, WebGPU and LOD are planned; companion MCP beta has only brio_project_info, not full authoring. MIT original code plus adapted Three.js/Godot notices; zero runtime dependencies do not clear upstream copyright. No engine, package or game was run.
 
 Tags: `WebGL2` · `Replay` · `Checkpoints` · `Game engine`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/brio-js/core/tree/599aff717a86aeef7796693ab61f15fe45708d39) · [MIT original code license](https://github.com/brio-js/core/blob/599aff717a86aeef7796693ab61f15fe45708d39/LICENSE.txt) · [Proposed MCP authoring architecture](https://github.com/brio-js/core/blob/599aff717a86aeef7796693ab61f15fe45708d39/docs/architecture/MCP_GAME_AUTHORING.md) · [Companion MCP beta (one tool)](https://github.com/brio-js/mcp/tree/413c18549614bad97634cb99126b7b5c244c4cbf) · [Exact author CI](https://github.com/brio-js/core/actions/runs/52278062230)
+
+**[Maul2D](https://github.com/Rawframe-Project/maul2d)**
+
+Author version file is 1.15.0. This is non-AI game physics infrastructure; its interface and snapshot/replay contracts are relevant to deterministic game validation. The documented performance comparison uses earlier Maul2D 1.13.0 on one Ryzen/WSL2 machine, best of 24 runs, and is not a CI timing gate. It is slower than Box2D 3.2.0 in seven of eight reported configuration rows; the older Box2D comparison is not a universal speedup. Exact author push CI, release, pages, CodeQL and scorecard workflow summaries succeeded. Original library MIT; modified or adapted Box2D, LiquidFun and Chipmunk2D code retains separate notices, and testbed dependencies are distinct. No engine, benchmark, package, physics simulation or gameplay run.
+
+Tags: `Game physics` · `Rollback` · `Determinism` · `Replay`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/Rawframe-Project/maul2d/tree/f1fd553bf657e9e096e74c93eae59fb748b2db72) · [Pinned original software license](https://github.com/Rawframe-Project/maul2d/blob/f1fd553bf657e9e096e74c93eae59fb748b2db72/LICENSE) · [Pinned author documentation](https://github.com/Rawframe-Project/maul2d/blob/f1fd553bf657e9e096e74c93eae59fb748b2db72/README.md) · [Version manifest](https://github.com/Rawframe-Project/maul2d/blob/f1fd553bf657e9e096e74c93eae59fb748b2db72/.release-please-manifest.json) · [Author performance methodology and results](https://github.com/Rawframe-Project/maul2d/blob/f1fd553bf657e9e096e74c93eae59fb748b2db72/docs/internals/performance.md) · [Exact author ci workflow summary](https://github.com/Rawframe-Project/maul2d/actions/runs/52501891372) · [Exact author release workflow summary](https://github.com/Rawframe-Project/maul2d/actions/runs/52501890699) · [Exact author scorecard workflow summary](https://github.com/Rawframe-Project/maul2d/actions/runs/52501890763) · [Exact author pages workflow summary](https://github.com/Rawframe-Project/maul2d/actions/runs/52501890764) · [Exact author codeql workflow summary](https://github.com/Rawframe-Project/maul2d/actions/runs/52501890758)
+
+**[Ludra](https://github.com/ersingvn/ludra)**
+
+Author v1.0 documentation describes scene JSON, fixed-step simulation, ordinary input replay, assertions, level-solving and fuzzing, and rendered screenshots from browser-based review. A scripted passing path is not proof of general playability; heuristic quality flags do not certify aesthetics. Development recordings may contain player sessions and were not accessed. Exact author push CI and Release workflow summaries succeeded; job-level evidence was unavailable, so test or platform coverage is not independently established. MIT original software credits Ludra contributors; dependencies, game assets and recordings have separate terms. No package, model, audio, user recording, engine or game was accessed or run.
+
+Tags: `Game engine` · `Deterministic simulation` · `Playtesting` · `Level verification`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/ersingvn/ludra/tree/2787bb9ab458e0b82291f348563fce2b6a643604) · [MIT original software license](https://github.com/ersingvn/ludra/blob/2787bb9ab458e0b82291f348563fce2b6a643604/LICENSE) · [Pinned author documentation](https://github.com/ersingvn/ludra/blob/2787bb9ab458e0b82291f348563fce2b6a643604/README.md) · [Exact author CI workflow summary](https://github.com/ersingvn/ludra/actions/runs/50549583430) · [Exact author release workflow summary](https://github.com/ersingvn/ludra/actions/runs/50551032119)
 
 </details>
 
@@ -4947,6 +4968,7 @@ Tags: `Procedural generation` · `Blender` · `Synthetic data` · `Scenes`. Sour
 | [stylized-3d](https://github.com/ShawnLYZ/stylized-3d) · 2026 | An agent skill for applying coherent stylized rendering to Three.js and React Three Fiber scenes. | Tools & platforms | Assets / Scenes / Testing |
 | [Blender Game](https://github.com/cgrgurz/blender-game) · 2026 | A Blender asset-authoring skill with a static mesh, transform, weight and material checker. | Tools & platforms | Assets / Testing |
 | [Blender Low-Poly Assets](https://github.com/0x0bug/blender-lowpoly-assets) · 2026 | Static low-poly creation and export skill with geometry validation and fresh previews. | Tools & platforms | Assets / Testing |
+| [Blender Skills · arjun988](https://github.com/arjun988/blender-skills) · 2026 | Original multi-agent-host Blender skill pack for modeling, technical art and engine export workflows. | Tools & platforms | Assets / Scenes / Testing |
 | [Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets) | Builds reusable stylized 3D assets with Godot geometry and validation workflows. | Tools & platforms | Assets / Scenes / Testing |
 
 <details>
@@ -4969,6 +4991,12 @@ Tags: `Blender` · `Mesh validation` · `Rigging` · `Asset pipeline` · `Agent 
 MIT v0.1.0 code checks evaluated geometry, transforms, winding, manifoldness, degenerate elements and budgets. Export checks bind required preview hashes to the source, reimport the staged GLB, recheck unchanged source and previews, then replace the output atomically. Rigging, morphs and animation are outside scope. Author tests were reported on Windows Blender 5.2.2; no independent native test or smaller-model evaluation.
 
 Tags: `Blender` · `GLB` · `Low-poly` · `Asset QA`. Source reviewed: 2026-12-29. Further reading: [Pinned source revision](https://github.com/0x0bug/blender-lowpoly-assets/tree/87e42972e06003fdc9388e786387341407e7d005) · [MIT code license](https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/LICENSE) · [Validator](https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/scripts/validate_lowpoly.py) · [Export contract](https://github.com/0x0bug/blender-lowpoly-assets/blob/87e42972e06003fdc9388e786387341407e7d005/scripts/export_glb.py)
+
+**[Blender Skills · arjun988](https://github.com/arjun988/blender-skills)**
+
+Author version manifest 2.2.0 lists 95 skills and 176 references, unlike the older description. Skills provide modeling, materials, topology, scene setup, animation and export guidance; live Blender interaction depends on the separately maintained MCP for Blender (formerly blender-mcp), already cataloged, not a new MCP implementation. Exact author Validate skills workflow summary succeeded; skill validation is not evidence of successful Blender renders, commercial game asset quality or cross-engine import parity. MIT original skill pack, named contributors; separate MCP, Blender and third-party terms. No installation, live Blender, agent, asset, audio or export run.
+
+Tags: `Blender` · `Agent skills` · `Technical art` · `Asset workflows`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c) · [Pinned original software license](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/LICENSE) · [Pinned author documentation](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/README.md) · [Version and skill/reference counts](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/version.json) · [Package metadata](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/package.json) · [Separately maintained MCP dependency](https://github.com/ahujasid/mcp-for-blender) · [Exact author Validate skills workflow summary](https://github.com/arjun988/blender-skills/actions/runs/52570106520)
 
 **[Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets)**
 
@@ -5020,6 +5048,12 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [charpipe](https://github.com/bakboem/ai-3d-character-pipeline) · 2026 | Character pipeline orchestration with explicit reconstruction and rigging handoff checks. | Tools & platforms | Assets / Testing |
 | [NB3 Cloth Physics](https://github.com/bakboem/nb3-cloth-physics) · 2026 | Three.js cloth implementation and source-level tests for approximate garment behavior. | Tools & platforms | Assets / Scenes / Testing |
 | [Just Add Z](https://github.com/lurkar/just-add-z) · 2026 | Claude Code-driven workspace for model, rig, animation, asset inspection and export. | Tools & platforms | Assets / Testing |
+| [Godot AI Animation Toolkit](https://github.com/michaltomczykowski/godot-ai-animation-toolkit) · 2026 | Godot animation authoring and inspection tools for procedural clips, rigging and native playback verification. | Tools & platforms | Assets / Scenes / Testing |
+| [ShapeWright](https://github.com/billtruong003/ShapeWright) · 2026 | Declarative YAML game-asset modeling with deterministic geometry, layered validation and GLB export. | Tools & platforms | Assets / Testing |
+| [GodotLevelBuilder](https://github.com/glebasos/GodotLevelBuilder) · 2026 | Standalone Godot/C# parametric level blockout editor with editable resources and native scene baking. | Tools & platforms | Scenes / Assets |
+| [Godot–Blender Asset Pipeline](https://github.com/CaDs/godot-blender-asset-pipeline) · 2026 | Evidence-driven Blender-to-GLB-to-Godot asset production with fixed-camera review and explicit fidelity blockers. | Tools & platforms | Assets / Scenes / Testing |
+| [PICG · PCG-AI](https://github.com/DJ-Huang/PCG-AI) · 2026 | Procedural asset graph authoring with an editable cross-host source contract and Unity integration. | Tools & platforms | Assets / Scenes / Coding |
+| [AnimStudio · Sheggyb](https://github.com/Sheggyb/AnimStudio) · 2026 | Browser-based character animation authoring, layered clip editing and GLB export with motion metadata. | Tools & platforms | Assets / Testing |
 | [Blender](https://github.com/blender/blender) | An open-source 3D creation suite for modeling, materials, rigging, animation, simulation, and rendering. | Tools & platforms | Assets / Scenes / Testing |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos's official Blender glTF 2.0 importer and exporter source, including validation and roundtrip tests. | Tools & platforms | Assets / Scenes / Testing / Shipping |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | Turns reference images into geometry and textures for 3D asset pipelines. | Tools & platforms | Assets |
@@ -5226,6 +5260,42 @@ Tags: `Three.js` · `Cloth` · `Simulation`. Source reviewed: 2026-12-29. Furthe
 Author plugin v0.5.0 describes local 3D asset workflows with GLB/FBX/USDZ exports. Browser demo excludes AI engines; macOS beta studio works without local AI engines, Windows/NVIDIA required for local AI generation, optional paid Tripo uses separate credentials and charges. Exact author macOS CI passed studio smoke and plugin validators/tests, not Windows GPU engine tests. Smaller-VRAM figures in the author README use memory filling on one RTX 4090 rather than distinct cards; one image/motion sample and FLUX untested. MIT plugin software does not license separate models, weights, motion assets or services. No plugin, media, model, service or runtime was used.
 
 Tags: `Character assets` · `Rigging` · `Animation` · `Asset inspection`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/lurkar/just-add-z/tree/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec) · [MIT original software license](https://github.com/lurkar/just-add-z/blob/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec/LICENSE) · [Plugin version manifest](https://github.com/lurkar/just-add-z/blob/d1e12a9f9a0ccd0fd7f3201d65aec84a222a010e4562e8bc897ea4146bd98eec/.claude-plugin/plugin.json) · [Exact author Mac CI](https://github.com/lurkar/just-add-z/actions/runs/48483786663)
+
+**[Godot AI Animation Toolkit](https://github.com/michaltomczykowski/godot-ai-animation-toolkit)**
+
+Author 2.0.0 release notes specify ten tool families and 103 operations, procedural humanoid clips, AnimationTree wiring, sequence composition and editor inspection. Release qualification uses Godot 4.7.2 with Godot AI 4.4.2 on Windows and Linux; authors report clean-install checks and a Linux rendered-preview check passed, but an intermittent stock Godot Linux scene-save crash remains unresolved. Gameplay movement and collision are separate from generated clips. Exact two author push CI workflow summaries succeeded; no independent test or broader platform verification. MIT original add-on; Godot AI dependency and third-party assets have separate terms. Private rigs and review recordings excluded by author. No editor, package, media, model or animation run or retrieval.
+
+Tags: `Godot` · `Animation` · `Rigging` · `Motion inspection`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/michaltomczykowski/godot-ai-animation-toolkit/tree/8f1724ded9fbaf01246ba9a15163636b1b59eec3) · [Pinned original software license](https://github.com/michaltomczykowski/godot-ai-animation-toolkit/blob/8f1724ded9fbaf01246ba9a15163636b1b59eec3/LICENSE) · [Pinned author documentation](https://github.com/michaltomczykowski/godot-ai-animation-toolkit/blob/8f1724ded9fbaf01246ba9a15163636b1b59eec3/README.md) · [Author release qualification and known limits](https://github.com/michaltomczykowski/godot-ai-animation-toolkit/blob/8f1724ded9fbaf01246ba9a15163636b1b59eec3/docs/releases/2.0.0.md) · [Exact author CI workflow summary](https://github.com/michaltomczykowski/godot-ai-animation-toolkit/actions/runs/46860420779) · [Exact author CI workflow summary](https://github.com/michaltomczykowski/godot-ai-animation-toolkit/actions/runs/46860404828)
+
+**[ShapeWright](https://github.com/billtruong003/ShapeWright)**
+
+Author package version 1.0.0 describes named part and parameter recipes, eight validation layers and reproducible export. Author experiment ledger records ten fresh-agent experiments, all in the same model family, with one smaller-model trial and cross-vendor testing blocked. One cost target was not met, with held-out cost 81% higher; a modular house kit acceptance test was partial. Godot in-engine delivery is author-reported, not independent Unreal or universal quality assurance. Four exact author push CI, release and docs workflow summaries succeeded. Apache-2.0 original software; imported assets and dependencies have separate terms. No modeling, render, model, package or game run or acquisition.
+
+Tags: `Procedural assets` · `Mesh validation` · `GLB export` · `Authoring recipes`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/billtruong003/ShapeWright/tree/e01b268a8987bb3abc95c9754292aa4667b8ff9e) · [Pinned original software license](https://github.com/billtruong003/ShapeWright/blob/e01b268a8987bb3abc95c9754292aa4667b8ff9e/LICENSE) · [Pinned author documentation](https://github.com/billtruong003/ShapeWright/blob/e01b268a8987bb3abc95c9754292aa4667b8ff9e/README.md) · [Package version and license declaration](https://github.com/billtruong003/ShapeWright/blob/e01b268a8987bb3abc95c9754292aa4667b8ff9e/pyproject.toml) · [Author experiment ledger including negative results](https://github.com/billtruong003/ShapeWright/blob/e01b268a8987bb3abc95c9754292aa4667b8ff9e/docs/experiments/README.md) · [Exact author ci workflow summary](https://github.com/billtruong003/ShapeWright/actions/runs/37404381933) · [Exact author release workflow summary](https://github.com/billtruong003/ShapeWright/actions/runs/37404381875) · [Exact author docs workflow summary](https://github.com/billtruong003/ShapeWright/actions/runs/37404381960) · [Exact author ci workflow summary](https://github.com/billtruong003/ShapeWright/actions/runs/37403496488)
+
+**[GodotLevelBuilder](https://github.com/glebasos/GodotLevelBuilder)**
+
+Author documentation describes a non-AI Godot 4.7/C# desktop level-design application: procedural ArrayMesh primitives, snapping, editable Resource source and native .tscn baking. Preview baking is distinct from exporting merged geometry and collision to a target project; it is not a verified playable level or pathfinding guarantee. The source includes a Kenney prototype texture pack with separate terms. MIT original software; no exact author push CI was found and no release package or independent runtime validation established. No native editor, project, media or game run.
+
+Tags: `Godot` · `Level blockout` · `Procedural geometry` · `Scene baking`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/glebasos/GodotLevelBuilder/tree/245f1f3f944a20dd37245cae6df0343c51555d3d) · [Pinned original software license](https://github.com/glebasos/GodotLevelBuilder/blob/245f1f3f944a20dd37245cae6df0343c51555d3d/LICENSE) · [Pinned author documentation](https://github.com/glebasos/GodotLevelBuilder/blob/245f1f3f944a20dd37245cae6df0343c51555d3d/README.md)
+
+**[Godot–Blender Asset Pipeline](https://github.com/CaDs/godot-blender-asset-pipeline)**
+
+Author validation records a procedural asset fixture on macOS, Blender 5.1.2 and Godot 4.7: seven unit tests pass, an exported scene has 12 visible mesh instances and 9,348 visible triangles, three materials and two collision nodes after import. A repeated clean-copy check passed; one approach image was rejected and recaptured. Authors explicitly state that primitive fixture renders prove mechanics only, not commercial visual quality or acceptance. No exact push CI was found. Original software MIT, copyright line unnamed; author repository handle CaDs, separately licensed tools, assets and optional services. No build, media retrieval or engine execution.
+
+Tags: `Blender` · `Godot` · `Asset export` · `Visual review`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/CaDs/godot-blender-asset-pipeline/tree/6d30b2ecb7db67abcd6e7a801c46ce7466b1a8f2) · [Pinned original software license](https://github.com/CaDs/godot-blender-asset-pipeline/blob/6d30b2ecb7db67abcd6e7a801c46ce7466b1a8f2/LICENSE) · [Pinned author documentation](https://github.com/CaDs/godot-blender-asset-pipeline/blob/6d30b2ecb7db67abcd6e7a801c46ce7466b1a8f2/README.md) · [Author fixture validation and limits](https://github.com/CaDs/godot-blender-asset-pipeline/blob/6d30b2ecb7db67abcd6e7a801c46ce7466b1a8f2/VALIDATION.md)
+
+**[PICG · PCG-AI](https://github.com/DJ-Huang/PCG-AI)**
+
+Author version file is 0.1.0. The native C++ graph core and editable .pcg source support web authoring, Unity scene bindings and procedural asset export per author docs; the Unity Player currently requires a same-machine native cook-service sidecar. Unreal, Godot, Blender and standalone Three.js runtime adapters are explicitly planned, not current verified features. Optional Meshy and Tripo services require separate access and terms; no API calls made. Exact push CI not found. Original software Apache-2.0, generic license without named copyright holder; public repository maintainer handle only. No native process, services, asset or media retrieved or run.
+
+Tags: `Procedural assets` · `Scene graphs` · `Unity` · `Cross-host contracts`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/DJ-Huang/PCG-AI/tree/e13f9a9c0b93f0d5b8a067702474098552061a45) · [Pinned original software license](https://github.com/DJ-Huang/PCG-AI/blob/e13f9a9c0b93f0d5b8a067702474098552061a45/LICENSE) · [Pinned author documentation](https://github.com/DJ-Huang/PCG-AI/blob/e13f9a9c0b93f0d5b8a067702474098552061a45/README.md) · [Author version file](https://github.com/DJ-Huang/PCG-AI/blob/e13f9a9c0b93f0d5b8a067702474098552061a45/VERSION)
+
+**[AnimStudio · Sheggyb](https://github.com/Sheggyb/AnimStudio)**
+
+Pinned author package version 1.5.3 is marked private. Documentation describes skeleton and layer editing, locally saved projects, GLB export and JSON clip-event metadata, with an optional MCP bridge. No direct FBX export claim. The author reports 81 headless unit tests; no exact CI evidence was located, and author tests do not establish independent engine import or GLB parity. Original software package declares AGPL-3.0-or-later. Animation packs are separately user-provided; the tracked animations directory contains instructions rather than bundled animation packs. Mixamo, Quaternius and other third-party rights remain separate. No agent, service, editor, private project, asset or package run or acquired.
+
+Tags: `Character animation` · `Rigging` · `GLB export` · `Layered animation`. Source reviewed: 2026-12-30. Further reading: [Pinned original author source](https://github.com/Sheggyb/AnimStudio/tree/7be8a3e0302487c51e97dc4f8e106cbea054d573) · [Pinned author documentation](https://github.com/Sheggyb/AnimStudio/blob/7be8a3e0302487c51e97dc4f8e106cbea054d573/README.md) · [Version and software-license declaration](https://github.com/Sheggyb/AnimStudio/blob/7be8a3e0302487c51e97dc4f8e106cbea054d573/package.json) · [Pinned original software license](https://github.com/Sheggyb/AnimStudio/blob/7be8a3e0302487c51e97dc4f8e106cbea054d573/LICENSE) · [Third-party animation-pack instructions](https://github.com/Sheggyb/AnimStudio/blob/7be8a3e0302487c51e97dc4f8e106cbea054d573/animations/README.md)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -7211,6 +7281,8 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [Clockwork](https://github.com/tope-olajide/clockwork) · 2026 | Browser-native game editor with explicit automated playtest phases and replay evidence. | Tools & platforms | Testing |
 | [OhMyGame](https://github.com/PythonOtakus/OhMyGame) · 2026 | Game editor agent runtime with separate preview interaction and optional deterministic playtest capabilities. | Tools & platforms | Testing |
 | [AI Test Harness · LlamaBrain](https://github.com/LlamaBrain/ai-test-harness) · 2026 | Unity-oriented developer QA architecture with correlated observations and state predicates. | Tools & platforms | Testing |
+| [Godot AI Game Workflow](https://github.com/monstermic/godot-ai-game-workflow) · 2026 | Versioned, evidence-gated Godot game-production workflow with reviewable milestones and release integrity. | Tools & platforms | Planning / Coding / Testing |
+| [GameDirector · Sttrevens](https://github.com/Sttrevens/GameDirector) · 2026 | Engine-adapter contract for deterministic in-game cinematic timelines and reviewable scene direction. | Tools & platforms | Scenes / Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -7401,6 +7473,18 @@ Tags: `Game editor` · `Agent runtime` · `Playtest protocol`. Source reviewed: 
 Author README describes correlated MCP commands and results, predicate waits, a game host adaptation contract and development lifecycle traces. The developer console is a hard peer dependency; a standalone build is not established. An optional remote console is disabled by default and is not part of this source-only review. Original software MIT (Michael Tiller, 2026); v0.3.0 is an author-described version, not a verified release package. No independent CI or runtime, network connection, console activation or game execution.
 
 Tags: `Unity` · `QA` · `State observation`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/LlamaBrain/ai-test-harness/tree/cce27986869ebb88611aa8d50415b52f0a160f7e) · [Pinned author LICENSE.md](https://github.com/LlamaBrain/ai-test-harness/blob/cce27986869ebb88611aa8d50415b52f0a160f7e/LICENSE.md) · [Pinned author README.md](https://github.com/LlamaBrain/ai-test-harness/blob/cce27986869ebb88611aa8d50415b52f0a160f7e/README.md)
+
+**[Godot AI Game Workflow](https://github.com/monstermic/godot-ai-game-workflow)**
+
+Author v1.4 supports offline top-down 2D GDScript games, deterministic work scheduling and structured requirement, asset, evidence and approval IDs. Human-gated and explicitly opted-in AI staging modes separate creative decisions from implementation. The author describes exact PR-head, scope and independent-review checks and release-artifact validation; these are workflow contracts, not proof that the game is fun or authorization for external actions. Exact author push CI workflow summary succeeded; job-level coverage and independent runs are not established. Apache-2.0 workflow software; CC0-1.0 generated game skeleton per NOTICE, separate generated game and third-party terms. No code, game, repository action, service or media run or acquired.
+
+Tags: `Godot` · `Production workflow` · `Evidence` · `Release integrity`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/monstermic/godot-ai-game-workflow/tree/4d5908b8ec31d3cc0b3da85433dbe95b08cf02f3) · [Pinned original software license](https://github.com/monstermic/godot-ai-game-workflow/blob/4d5908b8ec31d3cc0b3da85433dbe95b08cf02f3/LICENSE) · [Pinned author documentation](https://github.com/monstermic/godot-ai-game-workflow/blob/4d5908b8ec31d3cc0b3da85433dbe95b08cf02f3/README.md) · [Original attribution and skeleton license](https://github.com/monstermic/godot-ai-game-workflow/blob/4d5908b8ec31d3cc0b3da85433dbe95b08cf02f3/NOTICE) · [Exact author CI workflow summary](https://github.com/monstermic/godot-ai-game-workflow/actions/runs/29438939463)
+
+**[GameDirector · Sttrevens](https://github.com/Sttrevens/GameDirector)**
+
+Author v0.1.0 uses game-supplied characters, clips and locations with structured JSON timelines. The documented engine contract 1.2 uses frozen golden versions and declared adapter capabilities, rejecting unsupported motions rather than silently substituting defaults. Unity, Godot and Three.js adapters are described; Unreal is planned. Author release metadata confirms native artifacts for Apple silicon, Intel Mac, Windows and Linux but author reports primary testing on Apple silicon only, other platforms less tested. Exact author Verify director product workflow summary succeeded, not independent runtime or cross-engine pixel parity. Original MIT software and separate third-party terms; no executable, media, audio, engine or render run.
+
+Tags: `Cutscenes` · `Engine contract` · `Timeline` · `Deterministic direction`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/Sttrevens/GameDirector/tree/5b1b3ddaa5f7edc857454c54ae5170e40a19ed89) · [Pinned original software license](https://github.com/Sttrevens/GameDirector/blob/5b1b3ddaa5f7edc857454c54ae5170e40a19ed89/LICENSE) · [Pinned author documentation](https://github.com/Sttrevens/GameDirector/blob/5b1b3ddaa5f7edc857454c54ae5170e40a19ed89/README.md) · [Versioned engine contract](https://github.com/Sttrevens/GameDirector/blob/5b1b3ddaa5f7edc857454c54ae5170e40a19ed89/docs/contract/README.md) · [Exact author Verify director product workflow summary](https://github.com/Sttrevens/GameDirector/actions/runs/38544224866) · [Official release metadata only](https://github.com/Sttrevens/GameDirector/releases/tag/v0.1.0)
 
 **[Tiled](https://www.mapeditor.org/)**
 

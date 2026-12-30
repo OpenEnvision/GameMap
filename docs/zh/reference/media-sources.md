@@ -4,6 +4,17 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：12 月 30 日审阅的6款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Bubble Shift：[来源](https://wuyn-1984.itch.io/bubble-shift)，[原图](https://img.itch.zone/aW1hZ2UvNTA4NDE2OC8zMDQzMzE1OC5qcGc=/original/WeOWux.jpg), 审阅日期 2026-12-30。作者公开的实际浏览器版游戏原图，与封面/横幅插图分开。注明的CC0音频不等于代码、图形或截图复用许可；其余权利未知。保持竖图原比例置入1280×720 WebP，不裁切。[WebP 预览](../../../website/public/media/learning/bubble-shift-wuyn.webp)。原图 SHA-256 `7e45ebd02099eaad0f6c5a5557521970a35d411502e48decc99718caaeca0ec4`；审核帧 SHA-256 `0e1c559b6e7d6d23e242699c9c47fd0789048fe35500eda3460ff9abdf82c933`。
+- Mosswood Roll Call：[来源](https://harborcatch.itch.io/mosswood-roll-call)，[原图](https://img.itch.zone/aW1hZ2UvNTY3MTIxNC8zNDI3Mzg5MC5wbmc=/original/%2FJDGbe.png), 审阅日期 2026-12-30。作者公开的真实游戏截图；项目和截图复用权利未知，不扩大许可。原比例置入1280×720 WebP，不裁切。未运行游戏或获取音视频。[WebP 预览](../../../website/public/media/learning/mosswood-roll-call-harborcatch.webp)。原图 SHA-256 `4eef57bada9b3da2324bc71f845cedc410e3722d977f9145cc4e387e2d0df307`；审核帧 SHA-256 `927b610996a8afdf280aa6b1cf5e9829ab547348696c7881f252c055fafa0ace`。
+- Aurora Salvager：[来源](https://embertrail-studio.itch.io/aurora-salvager)，[原图](https://img.itch.zone/aW1hZ2UvNTUzMjQ5MC8zMzM4OTc2NC5wbmc=/original/BOusFS.png), 审阅日期 2026-12-30。作者公开的真实游戏截图；项目和截图复用权利未知，不扩大许可。原比例置入1280×720 WebP，不裁切。未运行游戏或获取音视频。[WebP 预览](../../../website/public/media/learning/aurora-salvager-embertrail.webp)。原图 SHA-256 `70d08e4822d1b38353410f4bb714f96c9bbcc13fdc82a08d28865ee229c47f14`；审核帧 SHA-256 `880d5b8d5755fdae52d1f14397757a81187ba3dc8bc2946c6136686372bc511c`。
+- Paper Frontier：[来源](https://shaikh-adil.itch.io/paper-frontier)，[原图](https://img.itch.zone/aW1hZ2UvNTYzMTY3NC8zNDAyNjAxNy5qcGc=/original/lRR5vl.jpg), 审阅日期 2026-12-30。作者公开的真实游戏截图；项目和截图复用权利未知，不扩大许可。原比例置入1280×720 WebP，不裁切。未运行游戏或获取音视频。[WebP 预览](../../../website/public/media/learning/paper-frontier-shaikh-adil.webp)。原图 SHA-256 `f29fbd39c3d693fcbc7bcc9f05c8280abc22304164bd7686117dc076a6551fa4`；审核帧 SHA-256 `565b2620bc2507c11daaf7c764a688a486a68c40e62b7907e1ad9015c78e6153`。
+- Portalwake：[来源](https://streboli.itch.io/portalwake)，[原图](https://img.itch.zone/aW1hZ2UvNTY0ODYwOS8zNDEzMDcwOS5wbmc=/original/qWphAf.png), 审阅日期 2026-12-30。作者公开的真实游戏截图；项目和截图复用权利未知，不扩大许可。原比例置入1280×720 WebP，不裁切。未运行游戏或获取音视频。[WebP 预览](../../../website/public/media/learning/portalwake-streboli.webp)。原图 SHA-256 `8da350edfe153c1170476f60717ff797eea296f44b59f2aa8dff46181027f4f0`；审核帧 SHA-256 `3fd858a9600287997521dbf4e585047c3ce803fb88de806c1f2a66c43b401d75`。
+- Agility Rush：[来源](https://allgrit.itch.io/agility-rush)，[原图](https://img.itch.zone/aW1hZ2UvNTYwNDEyOC8zMzg0NzM4OC5qcGc=/original/3R6irf.jpg), 审阅日期 2026-12-30。作者公开的真实游戏截图；项目和截图复用权利未知，不扩大许可。原比例置入1280×720 WebP，不裁切。未运行游戏或获取音视频。[WebP 预览](../../../website/public/media/learning/agility-rush-allgrit.webp)。原图 SHA-256 `29f44a8ef018de81dff74eb4bd9c39377e2535c3bb07e8a371a2c52db2fcfdec`；审核帧 SHA-256 `b27bc40edad0ce06df82f5c9e78bdcfec38c723b857ebf51eeebceaaf68f61c5`。
+
 ## 游戏截图：12 月 30 日审阅的5款游戏作者截图
 
 作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。

@@ -22321,5 +22321,128 @@
     "description": "b8252d577b3e1747625ea56113f90a5d933649e4e712f8d533b951fa9d334dae",
     "aiUse": "b13b61e233e00353336580d3b03563eb38bc37c68629c1149acbcf769f87e83f",
     "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "resource:maul2d": {
+    "summary": "57d0419379a99c5ea1b4992490e332794f7a5b99df2caa96f97073b77c1b825a",
+    "detail": "22d117b579dfa9ce83d76ef772f1a1ac8057dc760beea13db03ffc15693a2f39"
+  },
+  "resource:godot-ai-animation-toolkit": {
+    "summary": "3fdeb9e313205bebb0ec4c6e15c6706b468119037eec36e1e3a2b005d8010656",
+    "detail": "a043d3b1b2a79988bdbeb0f4e32f785e364bb063dba1862df35a70afb466d913"
+  },
+  "resource:shapewright": {
+    "summary": "4c7a9dba698acf40699577fe0f3e4875d9c3bf28a0a74e0d83383703ac76e553",
+    "detail": "85fdd233de73ba2dd3dfa58e9721eb890bd34fe6a30fc660e78cd853e3cb6626"
+  },
+  "resource:blender-skills-arjun988": {
+    "summary": "ccae4843e4931bca6f3333756de131faccda31333879fa9ee25408b7ca5835fb",
+    "detail": "061018fb7ebf27e6ea8deb5ef9079adc8c6b459c20f9c6c2cd7fa4d010735c73"
+  },
+  "resource:godot-level-builder": {
+    "summary": "2945dc1095a088be687016dd4994b59962357f583ea6fe13ce091563cfb2f445",
+    "detail": "c78d4677fd0d36de876ca7ec799276ccdd1ace48542ac7b4e7c057d27e524b89"
+  },
+  "resource:godot-ai-game-workflow-monstermic": {
+    "summary": "8640c76ee8691bef0385c049add93ccce3ceed8cc3e483ad9e3eceb018841d0b",
+    "detail": "a571d4d2e9696e9923e7fff57b039a3c85b9272fbbddbe9e9ce1de170075a7a6"
+  },
+  "resource:godot-blender-asset-pipeline": {
+    "summary": "c8d92d2cbad36706c1ed1eab592ef79da92b55dd7e92dc64ab17432e49f3eba2",
+    "detail": "c1f8545748e92003ae7b9f036725794e1bd5d6b4de25b686a555203aea1e6a59"
+  },
+  "resource:gamedirector-sttrevens": {
+    "summary": "1731e8dd14c685229f7b2bd80d0967ad3bad99f0c3c8029d02e288c845364637",
+    "detail": "585c83b5f7bca405764c25452a8ead0776ea42c8220b11605b1dbb93ab726b6f"
+  },
+  "resource:picg-pcg-ai": {
+    "summary": "2e70d16560fd8beb99307dd671b4e36e5a3cf1fb63c5dbb50d268cfe97a39872",
+    "detail": "7784c9d87da341b34e1be3b9d61d4c50909fa1fa1a8d730e5e5ab39c2157152a"
+  },
+  "paper:paper-arxiv-2607-28675": {
+    "description": "3ce66479586aa19766cc8befd7b0bf33ed2eaadaf3a6f3597a237ba9c2fddb8e",
+    "classification": "3d9a361f39fa935e0b57f9bcea9bb8044c4917f43f9cd27c3f3b1e812d164baf",
+    "topics": "4642386b2348df6451f3f26e0dc701e7adeb07ca2eeaa78e156995f99e5a1491"
+  },
+  "paper:paper-arxiv-2601-16148": {
+    "description": "fefdfd3c28d86678832c0f1e9692e175c5044ab516405371feb5f28aed5e5074",
+    "classification": "b1963ec332763e314ceb995f6b926cf9e7c747ffe41adbc7117cf46b2de338c8",
+    "topics": "67b4f3d8acaada74f62178894ea83d393a8b323c564fe75814abc87701031165"
+  },
+  "paper:paper-arxiv-2509-07435": {
+    "description": "a180c7b38ee7516344c750fa58c3ec6f2cf2a518ff3731050a3dee5bcc927e9e",
+    "classification": "b01a9c52b702c398d91b9a928d00576f9b389dbfaa37bd60c868f49b4b024635",
+    "topics": "03e531c4dc326fedceddca08326c050a9e32d4d7d53656311aae34b0fd6e7bf1"
+  },
+  "paper:paper-arxiv-2503-09439": {
+    "description": "6c04a01d6910ba9fad46847895a5d4f0725c79082d380e737534d1e1ad6ffed7",
+    "classification": "6c991f5d45ba9bee81606fba46e9034cccadf8acce8436b8fe026930b818b9e0",
+    "topics": "bf724ebefd84e1ccc0237a498792af1a22eac05b46937b11e382de126e34b5b9"
+  },
+  "paper:paper-arxiv-2606-00137": {
+    "description": "3c17e5ed54a403a55b7a02eb880b5e3fbfed16c85bea97dd0da5399541d7e482",
+    "classification": "99b56637b5fe1f3ec1d161b2ac5249b2249c9425a5dbed17018ba5a703c0a2fd",
+    "topics": "f16cf44acd590c0e2e0b8b4ef47ad4e73df06886a03e9a65681fa302697658d7"
+  },
+  "paper:paper-arxiv-2605-01783": {
+    "description": "0284dcb565882d490a5bfb59dc7185fed84766ae6252c8132710dcfd50ad19c7",
+    "classification": "44afc6d7b1e94adf4012f9b70dd20a1b15312ab5878039a4f4916fce0fa23f6e",
+    "topics": "6e1c3143ab37e979ffe583b1c98f728eba71f22ce76b669dc51919a353a3aa2e"
+  },
+  "paper:paper-arxiv-2505-02017": {
+    "description": "fa4ef0c7fc5180863e86e265a4ed310d65b84d57a466ed6a99168702b87c74db",
+    "classification": "5a11fd03efb7cde980f0171b25356029f72639fedff9c09d9835ee85426e0b7d",
+    "topics": "14ce797eb81db935d0d0df94f196833ea55cede63cd819a2c65d27a7fcccaf93"
+  },
+  "resource:ludra": {
+    "summary": "a6265a7065d357f059710df9e5a96185f0ebb0d7f26450aa81b386dd13533dbe",
+    "detail": "89042c933f88b586f65b6f77cb468785f407d23a105ed47921171b304b62f7d1"
+  },
+  "resource:godot-agent-kit": {
+    "summary": "d998b8615bbdb9e2ed9d4b9b930fdfd257427c4d8cbe3000bebd9466c9c2253c",
+    "detail": "484bd15cf15e5c3befa94140ff6f7fdc3307e68eb49ff8cf931d0cc07390ffda"
+  },
+  "paper:paper-arxiv-2609-23386": {
+    "description": "462857992120fc4a409c2aa6e4496c9000f214b86554b3ea688a914b6dd935e6",
+    "classification": "aba3001b873808e3766d7e218c0ba536f5c506452267acadff7772d54cf7ecd8",
+    "topics": "8297777f0df84dbb5ee6980dbb7a3763124302bf93cd03d9624a9224fe3e0f11"
+  },
+  "paper:paper-arxiv-2609-15392": {
+    "description": "51566e843340ac55735050382066af58dad90e8b323df479263947fc9a132151",
+    "classification": "ba03c608314c69442f981f7479ed8f72baee19224e31eeb8cac1fc2a5242e969",
+    "topics": "809f80e82cd847d9ab15f32fc47a3f63761b6e9705a049ce161762d8f394e802"
+  },
+  "resource:animstudio-sheggyb": {
+    "summary": "5a129273e7229c389356df28efda25a73353d45528fcd32e5fbe3ef254ad90a0",
+    "detail": "5010f5b6febc76cf959ad2fe9275371cabfca77c942d5344d8ea551f6f7f2aea"
+  },
+  "example:bubble-shift-wuyn": {
+    "description": "80a5c9a67d648449aba8e15cf14eaa61d12453ff20c35d8428306bf07528b425",
+    "aiUse": "d7de689fbe7c2c82961b69e8a48a9e238e533a68cf62e457215b1abbf1affc18",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:mosswood-roll-call-harborcatch": {
+    "description": "1be90c3df3a593ffc9d75d527607e69683c93f834b0699e47a5f646f6f671ead",
+    "aiUse": "caeb96207a0cb488fb16eded623ab36ead3035335f6f234274577202531a40d9",
+    "steps": "76a1e8fe6bf1daaa473f9a6fb2f64eaabd9fc82a5147d4ef3939d0246f264025"
+  },
+  "example:aurora-salvager-embertrail": {
+    "description": "0dcb4155fa2b19c0fbbc171715551caa8353834b534e5636842c554bc01a6221",
+    "aiUse": "15ac3ead823937ed354694a32a5947f7ce4ad36912e709b8dd73e8eecedcdadc",
+    "steps": "76a1e8fe6bf1daaa473f9a6fb2f64eaabd9fc82a5147d4ef3939d0246f264025"
+  },
+  "example:paper-frontier-shaikh-adil": {
+    "description": "f2f56e81eb079cbc97cabd0964b2ab1c326df1cd7db3d3bcf83e0d30e369318e",
+    "aiUse": "1bdd2737020c088f6e54c4dacfd5841926ffee553ec5e76192be7f57e1f711a3",
+    "steps": "76a1e8fe6bf1daaa473f9a6fb2f64eaabd9fc82a5147d4ef3939d0246f264025"
+  },
+  "example:portalwake-streboli": {
+    "description": "7ed07ff7801e2ebae14c61371b659d0f04a3a0dcbc0756ffad428f4f2f0435b4",
+    "aiUse": "37da4f07538ad1948fbfdf57d85841798160437d0a52fb858b87b64f3ff7cad0",
+    "steps": "76a1e8fe6bf1daaa473f9a6fb2f64eaabd9fc82a5147d4ef3939d0246f264025"
+  },
+  "example:agility-rush-allgrit": {
+    "description": "8e40bd2dad15f61ade4963d21a38f685c24d218d6ba286347ff25fb13abed5b9",
+    "aiUse": "20669bb2e6582724f67978869875d716b6667b783721149b9e6929a31a7b9a38",
+    "steps": "76a1e8fe6bf1daaa473f9a6fb2f64eaabd9fc82a5147d4ef3939d0246f264025"
   }
 }

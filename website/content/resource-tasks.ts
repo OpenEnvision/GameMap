@@ -27,6 +27,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "construct-3",
           "playcanvas",
           "love2d",
+          "maul2d",
+          "ludra",
         ],
       },
       {
@@ -273,6 +275,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "threejs-project-mesh-decals",
           "bevy-custom-vertex-color",
           "blockbench-bedrock-robot",
+          "shapewright",
+          "blender-skills-arjun988",
         ],
         check:
           "Inspect the silhouette at the gameplay camera distance. Apply scale and confirm the pivot before export.",
@@ -330,6 +334,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "threejs-morph-target-shapes",
           "unreal-game-animation-sample",
           "just-add-z",
+          "godot-ai-animation-toolkit",
+          "animstudio-sheggyb",
         ],
         check:
           "Retarget a walk and a turn. Compare foot contact, root motion and joint limits on the target skeleton.",
@@ -344,6 +350,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "godot-gridmap-mesh-library",
           "unreal-static-mesh-collision",
           "babylon-baked-level-lightmap",
+          "godot-level-builder",
+          "picg-pcg-ai",
         ],
         check:
           "Walk through doors and over ramps with collision visible. Compare the visible mesh and the collision proxy.",
@@ -380,6 +388,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "ink3d-texturegen",
           "khronos-gltf-shoe-material-variants",
           "godot-mesh-lod-inspection",
+          "godot-blender-asset-pipeline",
         ],
         check:
           "Reimport the exported file in a clean project. Check units, textures, animation names and playback speed.",

@@ -76238,5 +76238,599 @@
         "Repository and public dataset metadata are access evidence only. No human logs, replay, data, code execution or independent score reproduction. No separate resource records for these links."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2607-28675",
+    "title": "Meshy T2: Fast Native Mesh Generation with Flow Matching",
+    "description": "Generates native polygon meshes from images using vertex-set latents and a coarse-to-fine flow-matching cascade with a requested vertex budget.",
+    "authors": "Jiale Xu, Rendong Liang, Yuhao Long, Siyuan Shen, Zangyueyang Xian, Xiaofei Wu, Zeyi Xu, Yuanming Hu",
+    "year": 2026,
+    "publication": "arXiv v3 (2026-08-12)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Mesh generation",
+      "Topology",
+      "Face-count control"
+    ],
+    "url": "https://arxiv.org/abs/2607.28675v3",
+    "arxivId": "2607.28675",
+    "pdfUrl": "https://arxiv.org/pdf/2607.28675v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2607.28675v3"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2607.28675v3"
+      }
+    ],
+    "classification": "Mesh-native asset synthesis research; reported generation time and topology measures are not game-engine performance or production qualification.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/html/2607.28675v3"
+        },
+        {
+          "label": "Author repository placeholder",
+          "url": "https://github.com/meshy-dev/meshy-t2/tree/fe0927f5f307647f5eba6423d87da5ac7f3316e6"
+        }
+      ],
+      "notes": [
+        "Paper CC BY-NC-SA 4.0. Version 3 reports median 6 seconds for end-to-end image-to-mesh with 100% success in its benchmark, and 3 seconds for retopology. A failed run is defined by timeout beyond 20 minutes, CUDA error or absence of triangle faces; raw non-manifold counts are not directly comparable across very different face budgets.",
+        "Tests address generated meshes, not in-engine assets or runtime. Author repository at the reviewed commit has only README and assets; implementation, checkpoints and repository license are not established. The README says release preparation was ongoing. No software or weights retrieved or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2601-16148",
+    "title": "ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion",
+    "description": "Uses temporal shape diffusion and a reference-mesh deformation decoder to produce topology-consistent, rig-free animated mesh sequences.",
+    "authors": "Remy Sabathier, David Novotny, Niloy J. Mitra, Tom Monnier",
+    "year": 2026,
+    "publication": "CVPR 2026; arXiv v2 (2026-04-01)",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Animated meshes",
+      "Temporal diffusion",
+      "Motion transfer"
+    ],
+    "url": "https://arxiv.org/abs/2601.16148v2",
+    "arxivId": "2601.16148",
+    "pdfUrl": "https://arxiv.org/pdf/2601.16148v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2601.16148v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2601.16148v2"
+      }
+    ],
+    "classification": "Offline animated-mesh synthesis and motion-transfer research, not skeletal rig generation or verified runtime character animation.",
+    "access": {
+      "codeStatus": "restricted",
+      "repositories": [
+        {
+          "label": "Pinned author restricted research implementation",
+          "url": "https://github.com/facebookresearch/actionmesh/tree/5932cf6e3f46ab083d0391fb7d3f624dbf6000e6",
+          "kind": "implementation",
+          "license": {
+            "status": "restricted",
+            "name": "FAIR Noncommercial Research License v1 (research materials and outputs)",
+            "url": "https://github.com/facebookresearch/actionmesh/blob/5932cf6e3f46ab083d0391fb7d3f624dbf6000e6/LICENSE.txt"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://remysabathier.github.io/actionmesh/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/html/2601.16148v2"
+        },
+        {
+          "label": "Pinned author implementation",
+          "url": "https://github.com/facebookresearch/actionmesh/tree/5932cf6e3f46ab083d0391fb7d3f624dbf6000e6"
+        },
+        {
+          "label": "Pinned author research license",
+          "url": "https://github.com/facebookresearch/actionmesh/blob/5932cf6e3f46ab083d0391fb7d3f624dbf6000e6/LICENSE.txt"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Authors report about two minutes for topology-consistent mesh animation and geometry/temporal evaluation on ActionBench and Consistent4D. Fixed connectivity cannot represent changes in topology; strong occlusions may reconstruct incorrectly. This is not a measure of live engine frame time. ActionBench author metadata identifies 128 video/animated-point-cloud pairs.",
+        "Original code, research materials including weights, and outputs/results governed by FAIR Noncommercial Research License v1, dated August 18, 2025. The license restricts use to noncommercial research and prohibits commercial use of materials or their outputs/results. Third-party assets, Blender and other dependencies have separate terms. No commercial production claim; no dataset, human media, weight, program or asset retrieved or executed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2509-07435",
+    "title": "DreamLifting: A Plug-in Module Lifting MV Diffusion Models for 3D Asset Generation",
+    "description": "Adapts multi-view diffusion priors to relightable Gaussian assets and extracts textured meshes with geometry and PBR refinement.",
+    "authors": "Ze-Xin Yin, Jiaxiong Qiu, Liu Liu, Xinjie Wang, Wei Sui, Zhizhong Su, Jian Yang, Jin Xie",
+    "year": 2026,
+    "publication": "IEEE Transactions on Visualization and Computer Graphics 32(7), 6272–6286; arXiv v2",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "3D asset generation",
+      "PBR materials",
+      "Mesh extraction"
+    ],
+    "url": "https://arxiv.org/abs/2509.07435v2",
+    "arxivId": "2509.07435",
+    "doi": "10.1109/TVCG.2026.3679384",
+    "pdfUrl": "https://arxiv.org/pdf/2509.07435v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2509.07435v2"
+      },
+      {
+        "label": "Publisher DOI",
+        "url": "https://doi.org/10.1109/TVCG.2026.3679384"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2509.07435v2"
+      }
+    ],
+    "classification": "PBR-ready mesh generation research, not independently verified deployment, rigging or runtime performance.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://zx-yin.github.io/dreamlifting/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/html/2509.07435v2"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1109/TVCG.2026.3679384"
+        },
+        {
+          "label": "Publisher citation",
+          "url": "https://ieeexplore.ieee.org/document/11460310/"
+        },
+        {
+          "label": "Author repository placeholder",
+          "url": "https://github.com/ZX-Yin/DreamLifting/tree/c6081102fa5cdecd779cb31b3b22edaee555927d"
+        }
+      ],
+      "notes": [
+        "Paper CC BY-NC-SA 4.0. Authors select 69,000 multi-view training instances from G-Objaverse-related sources and use lightweight adaptation and deferred shading; extraction and post-processing may seal hollow regions and oversmooth thin or high-genus structures. This is not an engine performance or animation validation.",
+        "Author repository at the reviewed commit contains README and assets, not released implementation. README marks training/evaluation code, checkpoints and dataset as pending and specifies CC BY-NC 4.0/noncommercial use only with formal permission required for commercial use. No claim of open-source implementation or permission to use assets commercially."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2503-09439",
+    "title": "SuperCarver: Texture-Consistent 3D Geometry Super-Resolution for High-Fidelity Surface Detail Generation",
+    "description": "Uses multi-view renderings, learned normal priors and inverse rendering to add texture-consistent surface geometry to an existing coarse mesh.",
+    "authors": "Qijian Zhang, Xiaozheng Jian, Xuan Zhang, Wenping Wang, Junhui Hou",
+    "year": 2026,
+    "publication": "IEEE Transactions on Visualization and Computer Graphics 32(8), 7592–7605; arXiv v4",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Mesh refinement",
+      "Surface detail",
+      "Texture consistency"
+    ],
+    "url": "https://arxiv.org/abs/2503.09439v4",
+    "arxivId": "2503.09439",
+    "doi": "10.1109/TVCG.2026.3701353",
+    "pdfUrl": "https://arxiv.org/pdf/2503.09439v4",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2503.09439v4"
+      },
+      {
+        "label": "Publisher DOI",
+        "url": "https://doi.org/10.1109/TVCG.2026.3701353"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2503.09439v4"
+      }
+    ],
+    "classification": "High-detail mesh refinement research, not confirmed low-poly runtime asset optimization.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/html/2503.09439v4"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1109/TVCG.2026.3701353"
+        },
+        {
+          "label": "Publisher citation",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11554359"
+        }
+      ],
+      "notes": [
+        "ArXiv perpetual non-exclusive distribution license; not Creative Commons. Authors identify limitations including undesired geometry inferred from surface texture, ambiguity of texture-to-geometry interpretation, and training mesh quality. The method enhances geometry detail rather than proving low-poly runtime fidelity or cost reduction.",
+        "No independently confirmed official released implementation; code, model, and training-data licenses not established. No software, data or asset retrieval, nor independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2606-00137",
+    "title": "Advances in Neural 3D Mesh Texturing: A Survey",
+    "description": "Organizes learning-based mesh texturing methods by guidance, training and generation strategy, and RGB versus PBR outputs.",
+    "authors": "Sai Raj Kishore Perla, Hao Zhang, Ali Mahdavi-Amiri",
+    "year": 2026,
+    "publication": "Computer Graphics Forum 45(2), e70392; Eurographics STAR 2026",
+    "referenceType": "survey",
+    "primaryRole": "foundation",
+    "roles": [
+      "foundation",
+      "build"
+    ],
+    "topics": [
+      "Mesh texturing",
+      "PBR materials",
+      "Texture synthesis"
+    ],
+    "url": "https://arxiv.org/abs/2606.00137v1",
+    "arxivId": "2606.00137",
+    "doi": "10.1111/cgf.70392",
+    "pdfUrl": "https://arxiv.org/pdf/2606.00137v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2606.00137v1"
+      },
+      {
+        "label": "Publisher DOI",
+        "url": "https://doi.org/10.1111/cgf.70392"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2606.00137v1"
+      }
+    ],
+    "classification": "Research taxonomy and living bibliography for production mesh texturing; no single evaluated implementation or independent benchmark result.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Pinned author research index (license not established)",
+          "url": "https://github.com/sairajk/neural-mesh-texturing/tree/0d508a511e751780bb7cef71672fab2a7d3b2baa",
+          "kind": "research-index",
+          "license": {
+            "status": "unspecified",
+            "name": "Repository license not established"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author research index",
+          "url": "https://sairajk.github.io/neural-mesh-texturing/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/html/2606.00137v1"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1111/cgf.70392"
+        },
+        {
+          "label": "Publisher survey",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.70392"
+        },
+        {
+          "label": "Pinned author bibliography",
+          "url": "https://github.com/sairajk/neural-mesh-texturing/tree/0d508a511e751780bb7cef71672fab2a7d3b2baa"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Survey describes texture synthesis, transfer and completion, distinguishing baked RGB from PBR channels and addressing efficiency, multiview consistency, physical realism, benchmark and data limitations. It does not establish one method as universally best for game production.",
+        "The linked repository is a living research bibliography, not an implementation of the cited methods; no root license was found in its pinned tree. Individual linked papers, source, examples, model and datasets have separate terms."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2605-01783",
+    "title": "Runtime Evaluation of Procedural Content Generation in an Endless Runner Game Using Autonomous Agents",
+    "description": "Describes a Unity endless-runner architecture that couples streaming procedural placement with geometric and navigability checks before the player reaches newly generated sections.",
+    "authors": "Rishabh Kar",
+    "year": 2026,
+    "publication": "arXiv v1 (2026-05-03)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Procedural content generation",
+      "Runtime validation",
+      "Gameplay telemetry"
+    ],
+    "url": "https://arxiv.org/abs/2605.01783v1",
+    "arxivId": "2605.01783",
+    "pdfUrl": "https://arxiv.org/pdf/2605.01783v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2605.01783v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2605.01783v1"
+      }
+    ],
+    "classification": "Rule-based runtime PCG verification architecture with structural derivations, not measured empirical performance or learned-agent validation.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/html/2605.01783v1"
+        }
+      ],
+      "notes": [
+        "ArXiv perpetual non-exclusive distribution license. Author implementation describes Momentum terrain streaming, rule-based placement and dual evaluation agents with navigation and geometry checks plus structured reports. Section 5.5 reports structural derivations from configured constants; they do not generalize unchanged to other parameter sets.",
+        "The paper explicitly does not report the empirical spawn-rate, frame-time distribution, overlap statistics or a player study; false positives/negatives need separately labeled ground truth. No learned model used. Official released source/build and permissions not independently established; no runtime, asset or log retrieval."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2505-02017",
+    "title": "Aokana: A GPU-Driven Voxel Rendering Framework for Open World Games",
+    "description": "Uses tiled sparse voxel DAGs, streaming, level of detail and GPU visibility processing for large mostly static voxel worlds.",
+    "authors": "Yingrong Fang, Qitong Wang, Wei Wang",
+    "year": 2025,
+    "publication": "Proceedings of the ACM on Computer Graphics and Interactive Techniques 8(1), article 10; I3D 2025",
+    "referenceType": "journal-paper",
+    "primaryRole": "runtime",
+    "roles": [
+      "runtime",
+      "foundation"
+    ],
+    "topics": [
+      "Voxel rendering",
+      "Level of detail",
+      "World streaming"
+    ],
+    "url": "https://arxiv.org/abs/2505.02017v1",
+    "arxivId": "2505.02017",
+    "doi": "10.1145/3728299",
+    "pdfUrl": "https://arxiv.org/pdf/2505.02017v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2505.02017v1"
+      },
+      {
+        "label": "Publisher DOI",
+        "url": "https://doi.org/10.1145/3728299"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2505.02017v1"
+      }
+    ],
+    "classification": "Game rendering-engine infrastructure, not an AI asset generator, validated general gameplay system or universal FPS speedup.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/html/2505.02017v1"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1145/3728299"
+        },
+        {
+          "label": "Official I3D program",
+          "url": "https://i3dsymposium.org/2025/papers.html"
+        }
+      ],
+      "notes": [
+        "ArXiv manuscript CC BY 4.0. Authors implement in Unity 6 RenderGraph and report up to ninefold memory reduction and 4.8-fold rendering improvement on their examined voxel scenes. Measures depend on resolution and comparison method; not universal end-to-end game performance.",
+        "The current implementation does not support runtime voxel modification and is focused on mostly static scenes. No public author source was located; code and third-party scene/game assets have separate unverified terms. No engine, scene or code run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2609-23386",
+    "title": "ProxyBuild: Text-Guided Structured 3D Building Generation with Mesh-Anchored Procedural Proxies",
+    "description": "Text-conditioned editable virtual building assets using mesh-anchored parametric components and graph-based semantic interpretation.",
+    "authors": "Xiang Tang, Ruotong Li, Xiaopeng Fan",
+    "year": 2026,
+    "publication": "arXiv v1 (2026-09-20)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Virtual scene authoring",
+      "Procedural proxies",
+      "Editable 3D assets"
+    ],
+    "url": "https://arxiv.org/abs/2609.23386v1",
+    "arxivId": "2609.23386",
+    "pdfUrl": "https://arxiv.org/pdf/2609.23386v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2609.23386v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2609.23386v1"
+      }
+    ],
+    "classification": "Virtual scene asset generation; author geometric integrity and component-overlap evaluations are not real construction safety, game navigation or production qualification.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/html/2609.23386v1"
+        }
+      ],
+      "notes": [
+        "arXiv perpetual nonexclusive distribution license; no open implementation or repository license identified. Author experiments compare graphical and component geometry measures; the constraint ablation reports NCR 73.6%. These results are author-reported virtual asset metrics only.",
+        "No dataset access, real-world spatial details, software, engine or scene generation undertaken. No real-world structural integrity or independently tested game performance claim."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2609-15392",
+    "title": "ESG: Generating Physically Consistent Dynamic 3D Scenes from Text Descriptions",
+    "description": "Uses event-driven scene graphs as structured representations for authored virtual dynamic scenes compiled to Unreal Engine classes.",
+    "authors": "Xintong Fang, Zhiyuan Fang, Rengan Xie, Xuhong Zhang, Guoyuan An, Zeran Liu, Jingyan Zhang, Jiarui Guo, Yuchi Huo",
+    "year": 2026,
+    "publication": "arXiv v1 (2026-09-14)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Scene graphs",
+      "Virtual environments",
+      "Scene evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2609.15392v1",
+    "arxivId": "2609.15392",
+    "pdfUrl": "https://arxiv.org/pdf/2609.15392v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2609.15392v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2609.15392v1"
+      }
+    ],
+    "classification": "Virtual scene compilation and research evaluation, not independent engine runtime verification, real-world simulation accuracy or a general game-physics guarantee.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript",
+          "url": "https://arxiv.org/html/2609.15392v1"
+        }
+      ],
+      "notes": [
+        "arXiv perpetual nonexclusive distribution license; no official implementation or repository license identified. Authors report 10 virtual scenes across three complexity levels and mean event completion of 16.4/18 against ablation 8.8/18; these are authored aggregate results only.",
+        "The authors describe a rigid-body scope and limitations including deformable, fluid and articulated motion and discrepancies between proxy and engine collision behavior. No independent Unreal runtime, game, physical simulation or real-world validation."
+      ]
+    }
   }
 ]
