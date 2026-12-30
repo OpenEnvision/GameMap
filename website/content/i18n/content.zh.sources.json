@@ -23344,5 +23344,122 @@
   "resource:uet-redpoint": {
     "summary": "4e27df104b50f24b67979f13054dd0da450a97f9e55c02ceedb9956ef74f3509",
     "detail": "c3eab67d35fff4115f2e22279951c3ef9fd1f09c85704edec3606a01bab9c3c7"
+  },
+  "resource:external-shader-editor-akghxhs55": {
+    "summary": "3d76fa02d0311a81464874993a5bee7ad75b245096f97b3f25c53ba253114d51",
+    "detail": "7a7ca1fc12de0daff9d85426ea4522a620320dd66262aa77754ca141ce5ae147"
+  },
+  "resource:decal-painter-pascal-casier": {
+    "summary": "411195b2e99550978366e6649ff738215110f51c7349e9187c245d8cd8a732d4",
+    "detail": "a1d0bbc9e9c3e211e9b16a4443c4e204c04099279f5722502be73a3e5de62b82"
+  },
+  "resource:ggltf-amadeusz-zackiewicz": {
+    "summary": "140a02eae502ad0965ccc77d3590a5b863a8bdab677214a1256e510583798b1d",
+    "detail": "32feebd5d6b5b3df7edf2ad49dd9a15fd6394ac610f41ee0dbdd24eaf4d7b502"
+  },
+  "resource:game-asset-toolkit-kams44": {
+    "summary": "140fb836104089e2eaff4b720a78bad30016f95f2514929cce560e8a2803759b",
+    "detail": "4fa3dbde67880e0159e1181c9e0140b1503ae7d10b4a70aa13065785b0b8c196"
+  },
+  "paper:paper-arxiv-2507-09414": {
+    "description": "21077c8f9e8bfd790cf89237ea1e5e1ea4defb124c0cd1ddd99a434c8e7fcfb8",
+    "classification": "2576fa64562b88bf06bb66a2adf28ab4a07d6366660afad5b429889d4d97c013",
+    "topics": "baf5adaf7ebd711242b98103e6f7ab5ea6ce162c51d691c5f7bcb4b4e2e2f1b6"
+  },
+  "resource:godot-terrain-toolkit-willcliffy": {
+    "summary": "bd34589534b8e44617775fad07deacf039dfd6ffcbb544d122220b1de0c4fdf3",
+    "detail": "d0555689eab0b15cea7b009e9ecb1f8dbfd8bf4bfe9705f446fcfafa4c270003"
+  },
+  "resource:vista-landscapes-tea505": {
+    "summary": "cc116b03a40dace7069f1e2e02036c0b9eb28804739050457a24c23569724846",
+    "detail": "a86b30c62b60c842c13a30a55d54df4b1d9a7cb027519a98c5204e30057e0400"
+  },
+  "resource:sabrecsg-sabresaurus": {
+    "summary": "8d057880c5997c6babe928c87560d3e12424747d78468c569cbc8ecbf98a32ba",
+    "detail": "82165ea9583cad00b8a400ddcaadc773ea73313cf7a63170c467838ad3e1ed8f"
+  },
+  "resource:lod-optimizer-roundyyy": {
+    "summary": "58563fa2f6a77faa513c406daacb1f9b3a9c81e26fc73e88ee8dab2b244eba60",
+    "detail": "421519e1f95dff58916cb67967402ef6bb58e969495ab65b1d85a9a3840ec7f0"
+  },
+  "resource:hotspot-base-map-generator-odunov": {
+    "summary": "3aaf01557d95aa05d6de63582e08173c10f96df6d943f6a9b755743d26d1826d",
+    "detail": "61d933c673f9b4e0191183af182e70a0ef0a62c166d562bc77865a93ee27c1ff"
+  },
+  "resource:ue-vip-googletest-johannes-knippel": {
+    "summary": "412c4c0aa48c881ab5819ef4255b3ab556c84deb582833df1474ae64e74c7bba",
+    "detail": "55f072881539829a1d68af020c535f2c48364f8b6b99878f9f88d4bcb9aa1153"
+  },
+  "paper:paper-aiide-2009-computational-support-playtesting": {
+    "description": "56a5ae7486d2fd00a5dc68d83bce8fb4cc5b3c099caed93723a4954e963500ea",
+    "classification": "7b40cd2a64264b34b97033fd3306e83121284162e2ed2d9f5398133b7b122e96",
+    "topics": "544b2fa89aa4016ebe17411f0521273c0ef599fb035bf53fd2d3cafc1087363f"
+  },
+  "paper:paper-doi-10-1145-3130859-3131439": {
+    "description": "c43bdd60cf8564361c9adb7ad9b84c097c33b8ddf1d491df6773f837f896452e",
+    "classification": "ef79019f2420ce13487a006e5f569febe7fe7a1ed4dccaec98967a37127c53ad",
+    "topics": "0cc657cfcd58676c5bc448656681879461e0fa0c11b8bb866eddfbc601238a5b"
+  },
+  "paper:paper-doi-10-1145-2889160-2889253": {
+    "description": "63abe20aa9c3109fdf0ffca25281315b7b5e68a17170830e2b93427c4bfa76c4",
+    "classification": "9f7b2babb3e855fe0cb468722866ff838ec34046192a5fb53105de4d634b79f8",
+    "topics": "f242c7ce825d8fc0d4650dac91197f678e21dc8a5c173c7e7760e5ce58d89313"
+  },
+  "resource:hedera-radiatoryang": {
+    "summary": "64c8d00b49138763606eb74474d9aad5d412c97d05cd5dbb71a567d91365622d",
+    "detail": "055872ac8cb6a6bb0d55f43161bdc1f801aac7893276ece054ed1454f49e9728"
+  },
+  "resource:vfx-mesh-lab-pudinkiller": {
+    "summary": "f654b7f04041f24e65cfc28d4a7e36c6385fba7ee8e0c42d9690ca030a1ef11a",
+    "detail": "c510044e91a4d74985c1d295428804739f743464dcc568090d8af3484da3dc0e"
+  },
+  "resource:animation-event-viewer-luvikung": {
+    "summary": "853b6507a9123af4ce5f4c12ae1ee010ece136e8755d109474b18d93f9750d6a",
+    "detail": "a7da6fd13dec66b6d269e05e06b5c0ffe4a9d6250370cdcb9be8c4c43f65b951"
+  },
+  "resource:easymesh-batch-exporter-speculative-artefact": {
+    "summary": "4952ccb40664985608ba3f6738a5d9d97ef4470fa683ab1a56228c3ad0cf0cde",
+    "detail": "de492451dcfb4ba85b18a94ae3113e5b347e1a30e1193e69f45991ac5eba1a37"
+  },
+  "paper:paper-aiide-2013-modular-computational-critics": {
+    "description": "918d4b24137ce5c76906b52afee79ffd3b5e50dfee235533fa7efa45f5f449bb",
+    "classification": "8a389cbab3849be8cfb7be7fc73f891795d05fcbafa88ff9616264afedc15c4e",
+    "topics": "c086e594b4ae8d83f9e26ca6ed7b31dc763fd0e1e37e65c2b7e2683a9cbf5e10"
+  },
+  "paper:paper-arxiv-1908-01417": {
+    "description": "84759b987836f18e3ead0ed2c918ee4425fbea4b680dd5769d33358bea727819",
+    "classification": "54737e43dbb9ec98d8200a6958b411905d1e211129a33d1ac8750da97d155234",
+    "topics": "adc7f2bb8aba9a092ad5ea9095cabeebd1504589349b9ea0a7833bd1ad2fef5c"
+  },
+  "paper:paper-aiide-2005-saga-ml": {
+    "description": "f07f8a9b689ef2f9280669ae9f9f953efff2936faf4534170837f0a094fcb36a",
+    "classification": "622e2c8f83ad20db2f83700bc18494de895a93e0f9e8e59900099857750936f7",
+    "topics": "85af39b6cdce8ba6963e74838fb55d0414178aff53f2d4e8f6c17ea3006c7f27"
+  },
+  "paper:paper-doi-10-3390-app13148070": {
+    "description": "59d23f257923054d58ac53387b96843204711242c577c0137ea623915f7d1459",
+    "classification": "57413d5468794e9b16ae11534879017709eb2b9e652ff9ac14107d795e547d5a",
+    "topics": "d388aacdc0118e2ebcbbe235ec6b276d7ca6b7fc5563409f6641203d8fef649b"
+  },
+  "paper:paper-doi-10-1145-3235765-3235815": {
+    "description": "754e6c28d464c91d18acd426bdee1537db1d254bc3358f7af54964e4299b6056",
+    "classification": "d1b4c05bc10f9dc9ec8b7e5702785f7717a534f10c583b50942ab1cc58c193b6",
+    "topics": "dcec7c4038926aa7dc494d145c956f77fa0cdcd44296868bccf7fdaee8564a94"
+  },
+  "resource:godot-autosim-applesnort": {
+    "summary": "301b36b01618085ba71ccd1c6f7b63d3848f941c860dfc484a8902a31300e549",
+    "detail": "e5ca67f476e93dab1f71182e15a3b4a3adc779617fc7964613cdc6d2c5bb53f4"
+  },
+  "resource:simple-testing-godot-accmltr": {
+    "summary": "b3ee845de2d650aa8d9b43eb28653e4a81809cc520148e02935738c40b395d2d",
+    "detail": "130ac83243108934ba804b8d3e52539d82ad034da87bd8934e4822cfbf38c3e6"
+  },
+  "resource:godot-ai-test-shohu": {
+    "summary": "35785b84fdb0309b64548627b4cf7b530b5129650ee471b1f91e930aa8360da9",
+    "detail": "d9d56ed81c8760631f86a79d711677314c143424d9bac7373fe54209475ee1c4"
+  },
+  "resource:vfx-texture-lab-pudinkiller": {
+    "summary": "87995f2c1db28590cb9e6e13daedca99536da2f72e5d0a19241619e35758efc0",
+    "detail": "e2fcc05dc04d393aa7a97904c8f95088c5872ba1f82f7bc9e3f96c48599e786e"
   }
 }

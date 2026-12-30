@@ -24833,6 +24833,521 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "decal-painter-pascal-casier",
+    "name": "Decal Painter",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot editor plugin for placing and erasing projected decals directly on virtual 3D scenes.",
+    "detail": "Author identifies v1.1 as tested with Godot 4.8 stable. Supports surface-aligned preview, editor Undo/Redo, size/rotation variation and scene node grouping. The documented Mobile renderer limit is eight decals per mesh; large scenes may slow preview and projected decals can affect other virtual geometry. Exact push CI returned zero runs. No scene, image asset, engine runtime or rendering independently used. MIT code; input artwork rights remain separate.",
+    "url": "https://github.com/pascal-casier/decal_painter",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/pascal-casier/decal_painter/tree/4c1db73d6a9c20751bad65ac795de7c6b4b710a3"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/pascal-casier/decal_painter/blob/4c1db73d6a9c20751bad65ac795de7c6b4b710a3/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/pascal-casier/decal_painter/blob/4c1db73d6a9c20751bad65ac795de7c6b4b710a3/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "3D scene authoring",
+      "Decals"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "ggltf-amadeusz-zackiewicz",
+    "name": "io_ggltf",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Scriptable additive glTF exporter for iterative game asset and skeletal animation workflows.",
+    "detail": "Pinned author README requires Blender 3.0+, describes selective hierarchy export, non-destructive mesh combining, armature filtering and manual/NLA animation baking. Supports scene, node, mesh, skin and animation; material slots retained but full materials, textures, images, cameras and lights explicitly unsupported. Matching attribute names required for merged meshes; no curves/NURBS direct export. Exact push CI zero; no engine interoperability, animation quality or game-ready parity independently tested. MIT source, separate third-party source assets. No models, images, packages or scripts run.",
+    "url": "https://github.com/amadeusz-zackiewicz/io_ggltf",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/amadeusz-zackiewicz/io_ggltf/tree/44469513ffbc3c80c46de72e4cf36a126cb0193c"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/amadeusz-zackiewicz/io_ggltf/blob/44469513ffbc3c80c46de72e4cf36a126cb0193c/LICENSE.md"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/amadeusz-zackiewicz/io_ggltf/blob/44469513ffbc3c80c46de72e4cf36a126cb0193c/README.md"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "glTF export",
+      "Animation"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "game-asset-toolkit-kams44",
+    "name": "Game Asset Toolkit",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Small Blender workflow for low-poly game blockout props, mesh checks and selected-object export.",
+    "detail": "Author describes basic prop generation, evaluated triangle/UV/non-manifold/scale audit JSON and FBX/OBJ export overwrite protection. Requires Blender 4.2+; author states tested on 4.3.2 and documents headless smoke tests, but exact push CI returned zero. Intersecting primitive geometry is not necessarily watertight; no custom UVs, collision meshes, texture atlases or engine-specific rigs. MIT code and generated examples according to author; no examples, packages, scenes or export scripts retrieved or run. Not a finished asset production quality claim.",
+    "url": "https://github.com/kams44/game-asset-toolkit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/kams44/game-asset-toolkit/tree/ec15e1eec52fb1b18e0f45a51de1f683f83c808d"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/kams44/game-asset-toolkit/blob/ec15e1eec52fb1b18e0f45a51de1f683f83c808d/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/kams44/game-asset-toolkit/blob/ec15e1eec52fb1b18e0f45a51de1f683f83c808d/README.md"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Prototype assets",
+      "Asset QA"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-terrain-toolkit-willcliffy",
+    "name": "Godot Terrain Toolkit",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Five standalone GDScript terrain modules for authoring virtual 3D levels in Godot.",
+    "detail": "Pinned author docs target Godot 4.7.2 and describe voxel, hex, heightmap, clipmap and modular WFC terrain; editor preview, streaming, collision and headless/GPU tests vary by module. Source inventory documents author's earlier projects and explicit no-copy red lines for third-party shaders/add-ons and a restricted Blender script. Root MIT code; no blanket license claim for dependencies, original art or sample media. Author's benchmarks/test scripts only; exact push CI zero. No engine, projects, assets, data or tests independently acquired or run.",
+    "url": "https://github.com/willcliffy/godot-terrain-toolkit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/willcliffy/godot-terrain-toolkit/tree/7e74b08758c3d44ec5390379f89c74be63002a97"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/willcliffy/godot-terrain-toolkit/blob/7e74b08758c3d44ec5390379f89c74be63002a97/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/willcliffy/godot-terrain-toolkit/blob/7e74b08758c3d44ec5390379f89c74be63002a97/README.md"
+      },
+      {
+        "label": "Pinned author provenance/manifest",
+        "url": "https://github.com/willcliffy/godot-terrain-toolkit/blob/7e74b08758c3d44ec5390379f89c74be63002a97/docs/DISCOVERY.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Procedural terrain",
+      "WFC"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "vista-landscapes-tea505",
+    "name": "Vista Landscapes",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Experimental Godot landscape editor and runtime rendering addon for fictional terrain, biome and atmosphere composition.",
+    "detail": "Author targets Godot 4.7 Forward+ and describes play-area marking, terrain vegetation, lighting and environmental quality presets. Native C++ libraries described for Windows/Linux/macOS with GDScript fallback; author's performance screenshots not independently inspected or validated. Fixed THIRD_PARTY notice separately identifies CC0 Poly Haven and ambientCG modified photographs/scans; original modeled props; godot-cpp MIT and GCC/MinGW runtime terms. MIT source does not grant all external rights. Exact push CI zero. No assets, native package, runtime, GPU or performance measurements acquired or run.",
+    "url": "https://github.com/Tea505/vista-landscapes",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Tea505/vista-landscapes/tree/d19d75eaf4dfc32b90243dbf6856092f4a3350b8"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Tea505/vista-landscapes/blob/d19d75eaf4dfc32b90243dbf6856092f4a3350b8/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Tea505/vista-landscapes/blob/d19d75eaf4dfc32b90243dbf6856092f4a3350b8/README.md"
+      },
+      {
+        "label": "Pinned author provenance/manifest",
+        "url": "https://github.com/Tea505/vista-landscapes/blob/d19d75eaf4dfc32b90243dbf6856092f4a3350b8/addons/vista/THIRD_PARTY.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Virtual landscape",
+      "Environment authoring"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "sabrecsg-sabresaurus",
+    "name": "SabreCSG",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Classic Unity constructive solid geometry level-design tool for editable brush-based game spaces.",
+    "detail": "Original creator documentation reports previous Asset Store distribution and MIT open-source release on 14 October 2016. Describes partial Boolean rebuilding, brush/vertex/edge editing, materials/UVs, vertex colors and OBJ geometry export; programmatic API marked experimental. Exact push CI zero and current Unity version compatibility not established. Source only; no Unity project, editor, historical store package, assets or tutorial video acquired or run. MIT original code; engine and third-party content rights independent.",
+    "url": "https://github.com/sabresaurus/SabreCSG",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sabresaurus/SabreCSG/tree/a5644b79e8f1e5985bfcb60aa26ba4ca89d06411"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/sabresaurus/SabreCSG/blob/a5644b79e8f1e5985bfcb60aa26ba4ca89d06411/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/sabresaurus/SabreCSG/blob/a5644b79e8f1e5985bfcb60aa26ba4ca89d06411/README.md"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "CSG",
+      "Level blockout"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2016,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "lod-optimizer-roundyyy",
+    "name": "LOD Optimizer",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity editor workflow for consolidating distant LOD texture atlases and remapping mesh UVs.",
+    "detail": "Author describes duplicating meshes, remapping UVs into atlases, creating new materials and optionally packing normal maps for distant LODs. Manual prefab apply required; out-of-range UVs trigger warnings; the default Unity Standard shader and properties are documented but modern pipeline parity unverified. Draw-call reduction is author design intent without independently verified quantitative performance. Exact push CI zero. MIT source; texture/art and engine rights separate; no Unity project modified, assets acquired or exporter run.",
+    "url": "https://github.com/roundyyy/LOD-Optimizer",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/roundyyy/LOD-Optimizer/tree/df9dbbd70cfb86a62efeedd22eb4fb2d2167268f"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/roundyyy/LOD-Optimizer/blob/df9dbbd70cfb86a62efeedd22eb4fb2d2167268f/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/roundyyy/LOD-Optimizer/blob/df9dbbd70cfb86a62efeedd22eb4fb2d2167268f/README.md"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "LOD",
+      "Texture atlas"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "hotspot-base-map-generator-odunov",
+    "name": "Hotspot Base Map Generator",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Blender extension for authoring rectangular hotspot texture-atlas base maps.",
+    "detail": "Fixed extension manifest identifies version 0.2.0 and Blender 5.0 minimum, GPL-3.0-or-later source. Author describes canvas subdivision, GPU preview/slow CPU fallback, and ID, mask, edge, height, normal, AO and curvature exports. Explicitly does not produce complete textures or map meshes to the atlas. Exact push CI zero; no preview, output transforms, commercial addon integration or engine result independently tested. Source license applies to software; external texture input/output rights are separate. No image, native package, video or code run.",
+    "url": "https://github.com/odunov/hotspot-generator",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/odunov/hotspot-generator/tree/b012e819fefc78c23573aecd4760417eef280400"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/odunov/hotspot-generator/blob/b012e819fefc78c23573aecd4760417eef280400/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/odunov/hotspot-generator/blob/b012e819fefc78c23573aecd4760417eef280400/README.md"
+      },
+      {
+        "label": "Pinned author provenance/manifest",
+        "url": "https://github.com/odunov/hotspot-generator/blob/b012e819fefc78c23573aecd4760417eef280400/blender_manifest.toml"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Texture atlas",
+      "Material workflow"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "hedera-radiatoryang",
+    "name": "hedera",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity editor-only procedural ivy painter for virtual environment dressing.",
+    "detail": "Author reports testing Unity 5.6.7f1, 2019.1.8 and 2021.2.0f1; HDRP/URP shaders not included. Supports growth-based mesh authoring, variation, UV2 and OBJ export; OBJ omits vertex color and UV2. GPLv2 code based on Thomas Luft's C++ work and Weng Xiao Yi's Unity port, with additional author credits retained. Author describes output usage separately; no independent blanket rights verification of foliage textures or output, nor modern pipeline compatibility. Exact push CI zero; sample assets, shaders, engine, export and media not acquired or run.",
+    "url": "https://github.com/radiatoryang/hedera",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/radiatoryang/hedera/tree/cf723ccb3daf70752ada13d5c3038ec9b8dad1b8"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/radiatoryang/hedera/blob/cf723ccb3daf70752ada13d5c3038ec9b8dad1b8/LICENSE.md"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/radiatoryang/hedera/blob/cf723ccb3daf70752ada13d5c3038ec9b8dad1b8/README.md"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Procedural foliage",
+      "Environment authoring"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2019,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "vfx-mesh-lab-pudinkiller",
+    "name": "VFX Mesh Lab",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity 6+ URP editor for shaping reusable VFX mesh geometry and inspecting UV/vertex data.",
+    "detail": "Pinned v1.0.0 author README documents 14 shape types, seven templates, curve controls, ordered modifiers, live mesh/UV inspection and standard Unity Mesh output without runtime package dependency as claimed. Author names EditMode tests but exact push CI returned zero; no verified hardware performance, rendering or other pipeline compatibility. MIT source; separate sample and host rights. No scene, package, assets, media, editor or native code execution.",
+    "url": "https://github.com/PudinKiller/VFXMeshLab",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/PudinKiller/VFXMeshLab/tree/10a0c1a148a7c0149544442cbd2fab7c93004185"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/PudinKiller/VFXMeshLab/blob/10a0c1a148a7c0149544442cbd2fab7c93004185/LICENSE.md"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/PudinKiller/VFXMeshLab/blob/10a0c1a148a7c0149544442cbd2fab7c93004185/README.md"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "VFX geometry",
+      "URP"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "animation-event-viewer-luvikung",
+    "name": "Animation Event Viewer",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Narrow Unity editor inspector for animation clip events, their value types and parameters.",
+    "detail": "Pinned original author README documents selecting animation assets and viewing their animation event data; installation example uses package tag 1.0.0 and Unity 2019.3+ package manager. Not a retargeter or animation playback verifier. Current Unity version compatibility and runtime event firing unverified; exact push CI zero. MIT original source, separate animation asset and engine rights. No project/animation assets, package, code, events or media acquired or executed.",
+    "url": "https://github.com/LuviKunG/AnimationEventViewer",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/LuviKunG/AnimationEventViewer/tree/ec05669bb141d9787a254a977cc49edc2d5d666b"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/LuviKunG/AnimationEventViewer/blob/ec05669bb141d9787a254a977cc49edc2d5d666b/LICENSE.md"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/LuviKunG/AnimationEventViewer/blob/ec05669bb141d9787a254a977cc49edc2d5d666b/README.md"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Animation event inspection",
+      "QA"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2020,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "easymesh-batch-exporter-speculative-artefact",
+    "name": "EasyMesh Batch Exporter",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Blender game asset batch exporter with hierarchy handling, modifier controls and pre-export validation.",
+    "detail": "Fixed extension manifest v1.8.0 requires Blender 4.2. Author describes mesh/curve/metaball export, modifier visibility modes, LOD grouping, naming checks and write-collision checks before export. Large 2M+ polygon support and speed are author claims without independent hardware/scene evidence. Manifest explicitly requests file output permission; no project write, export or overwrite attempted. Exact push CI zero. GPL-3.0-or-later source, external texture/asset rights independent. No package, models, media or native execution.",
+    "url": "https://github.com/speculative-artefact/easymesh_batch_exporter",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/speculative-artefact/easymesh_batch_exporter/tree/3e209e504616f84c2cedaeb50b7eadce49b19ad2"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/speculative-artefact/easymesh_batch_exporter/blob/3e209e504616f84c2cedaeb50b7eadce49b19ad2/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/speculative-artefact/easymesh_batch_exporter/blob/3e209e504616f84c2cedaeb50b7eadce49b19ad2/README.md"
+      },
+      {
+        "label": "Pinned creator manifest",
+        "url": "https://github.com/speculative-artefact/easymesh_batch_exporter/blob/3e209e504616f84c2cedaeb50b7eadce49b19ad2/blender_manifest.toml"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Batch export",
+      "LOD QA"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "vfx-texture-lab-pudinkiller",
+    "name": "VFX Texture Lab",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Early Unity 6+ editor tool for texture-operation stacks, masks, gradients and packed channels.",
+    "detail": "Author describes batch operations for contrast, ramps, thresholds and masks, channel packing, linear/sRGB output and PNG/EXR export. Explicit early release, no full material-system replacement; overwrite mode destructive and backup planned. Separate texture workflow from companion VFX Mesh Lab mesh geometry. Exact push CI zero; no GPU performance, visual quality, output parity or Unity integration independently verified. MIT code; input textures and output rights independent. No project write, asset/media acquisition, editor or code execution.",
+    "url": "https://github.com/PudinKiller/VFXTextureLab",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/PudinKiller/VFXTextureLab/tree/03adc49e5c4c89e4cc16663670245b0ac03d733e"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/PudinKiller/VFXTextureLab/blob/03adc49e5c4c89e4cc16663670245b0ac03d733e/LICENSE.md"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/PudinKiller/VFXTextureLab/blob/03adc49e5c4c89e4cc16663670245b0ac03d733e/README.md"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "VFX texture",
+      "Channel packing"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
     "id": "blender",
     "name": "Blender",
     "category": "3d",
@@ -38590,6 +39105,205 @@
       "code",
       "test",
       "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "external-shader-editor-akghxhs55",
+    "name": "External Shader Editor",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.x plugin for opening shader source and error links in a configured external code editor.",
+    "detail": "Pinned author documentation describes shader and include-file opening through the FileSystem dock and shader error links. Compatibility relies on Godot editor internals and older versions use an adapter. Exact author Tests run 52520890217 succeeds on six jobs: Ubuntu Godot 4.0.4, 4.3.0, 4.7.0 and 4.8.0; Windows 4.7.0 and 4.8.0. Tests check argument construction and error-link parsing only, deliberately avoiding external editor launch. No interactive editor, process or project was independently opened or changed. MIT source; host/editor rights independent.",
+    "url": "https://github.com/akghxhs55/external-shader-editor",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/akghxhs55/external-shader-editor/tree/4fdb27a8b5a9807b7bfed30ef7f326f3f1a4421f"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/akghxhs55/external-shader-editor/blob/4fdb27a8b5a9807b7bfed30ef7f326f3f1a4421f/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/akghxhs55/external-shader-editor/blob/4fdb27a8b5a9807b7bfed30ef7f326f3f1a4421f/README.md"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/akghxhs55/external-shader-editor/actions/runs/52520890217"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Shader development",
+      "Editor integration"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "ue-vip-googletest-johannes-knippel",
+    "name": "UE Plug-in Architecture · VIP GoogleTest Template",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Reference Unreal plugin architecture isolating domain logic and mockable dependencies for unit testing.",
+    "detail": "Author describes separate Domain, External, ExternalEditor and Test modules, VIP UI pattern, Google Mock integration and Unreal test registration. Platform-dependent UI and asset utilities intentionally outside suggested unit-test scope; recommended coverage tooling does not establish actual measured coverage. Template scripts mutate project files and were not run. Exact push CI zero; modern engine compatibility and integration not verified. MIT original source, GoogleTest and Unreal host rights separate; no UE project, package, data or runtime accessed.",
+    "url": "https://github.com/Johannes-Knippel/unrealplugins_vip_googletest",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Johannes-Knippel/unrealplugins_vip_googletest/tree/1e863f48bf32c27cdfe7dee6bd4188b797bcd03d"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Johannes-Knippel/unrealplugins_vip_googletest/blob/1e863f48bf32c27cdfe7dee6bd4188b797bcd03d/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Johannes-Knippel/unrealplugins_vip_googletest/blob/1e863f48bf32c27cdfe7dee6bd4188b797bcd03d/README.md"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "Unit testing",
+      "Plugin architecture"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2023,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-autosim-applesnort",
+    "name": "Godot Autosim",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.6+ framework for adapter-based fictional game simulation and balancing tests.",
+    "detail": "Author describes running headless virtual game simulations through explicit rules adapters and reporting aggregate outcomes. Direct adapters call separated game logic; mathematical proxy adapters reimplement abstract game rules rather than executing actual game scenes, rendering or physics. Author's examples and speed statements are not verified runtime, defect or player-experience evidence; no specific game tactics or real control inferred. Exact push CI zero; GUT integration documented. MIT source; referenced games and their assets separate. No project/module, data, media or simulation run.",
+    "url": "https://github.com/applesnort/godot-autosim",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/applesnort/godot-autosim/tree/13d182beae4bad92ef9503d0eb6d917a55bb0e84"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/applesnort/godot-autosim/blob/13d182beae4bad92ef9503d0eb6d917a55bb0e84/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/applesnort/godot-autosim/blob/13d182beae4bad92ef9503d0eb6d917a55bb0e84/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Rule-model simulation",
+      "Game QA"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "simple-testing-godot-accmltr",
+    "name": "Simple Testing Godot",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Small Godot 4 editor unit-test plugin with test results tree and automatic refresh.",
+    "detail": "Pinned author README describes editor test classes, assertions, errors and auto-run upon changes. Tests run as tool scripts in the editor; referenced autoloads need appropriate annotations and project reload after changes; moving tests into play mode is future work. Exact push CI zero; no gameplay, runtime behavior or current engine-version compatibility independently verified. MIT original source; no project or native runtime accessed, no script executed.",
+    "url": "https://github.com/accmltr/simple-testing-godot",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/accmltr/simple-testing-godot/tree/4b4711eb48b83ecaedb100e19b84c6463d64e971"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/accmltr/simple-testing-godot/blob/4b4711eb48b83ecaedb100e19b84c6463d64e971/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/accmltr/simple-testing-godot/blob/4b4711eb48b83ecaedb100e19b84c6463d64e971/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Editor unit testing",
+      "GDScript"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2023,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-ai-test-shohu",
+    "name": "Godot AI Test",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "GDScript test framework designed for AI coding agents, structured results and screenshot difference checks.",
+    "detail": "Author targets stock Godot 4.6+ and documents JSON output, headless and visual test modes, per-file process isolation and configurable pixel comparison. Test order nondeterministic; screenshot baselines platform dependent; process startup adds author-stated overhead. Distinct from editor-only unit testing; no model required or evaluated and no actual visual captures or execution. Exact push CI zero. MIT source; existing GUT, gdUnit4 and GodotEnv references independently governed. No projects, screenshots, files, packages or model data acquired/run.",
+    "url": "https://github.com/shohu/godot-ai-test",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/shohu/godot-ai-test/tree/60e6459b5171e9f58112cb0732d1abff8ee8d39b"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/shohu/godot-ai-test/blob/60e6459b5171e9f58112cb0732d1abff8ee8d39b/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/shohu/godot-ai-test/blob/60e6459b5171e9f58112cb0732d1abff8ee8d39b/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Visual regression",
+      "AI agent test support"
+    ],
+    "stages": [
+      "code",
+      "test"
     ],
     "dimensions": [
       "2d",

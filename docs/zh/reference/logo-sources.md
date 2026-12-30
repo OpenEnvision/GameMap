@@ -577,6 +577,24 @@
 | Untested · Believer | 2025 Believer Open Source | 维护者 | [一手来源](https://github.com/believer-oss/untested/blob/9ddb3a780073b2d04977c7cb5777cc6ddc0258ff/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Daedalic Test Automation Plugin | 2020 Daedalic Entertainment | 维护者 | [一手来源](https://github.com/DaedalicEntertainment/ue4-test-automation/blob/d8bfd91fdd448860b596753339c7ce9f1f503438/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | UET · Unreal Engine Tool | June Rhodes | 维护者 | [一手来源](https://github.com/RedpointGames/uet/blob/d42d78b31a1852bb91c3f524d25906044072d373/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| External Shader Editor | 2026 Jaeho Yi | 维护者 | [一手来源](https://github.com/akghxhs55/external-shader-editor/blob/4fdb27a8b5a9807b7bfed30ef7f326f3f1a4421f/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Decal Painter | 2026 Pascal Casier | 维护者 | [一手来源](https://github.com/pascal-casier/decal_painter/blob/4c1db73d6a9c20751bad65ac795de7c6b4b710a3/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| io_ggltf | 2023 Amadeusz Zackiewicz | 维护者 | [一手来源](https://github.com/amadeusz-zackiewicz/io_ggltf/blob/44469513ffbc3c80c46de72e4cf36a126cb0193c/LICENSE.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Game Asset Toolkit | 2026 Game Asset Toolkit contributors | 维护者 | [一手来源](https://github.com/kams44/game-asset-toolkit/blob/ec15e1eec52fb1b18e0f45a51de1f683f83c808d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Terrain Toolkit | 2026 Will Clifford | 维护者 | [一手来源](https://github.com/willcliffy/godot-terrain-toolkit/blob/7e74b08758c3d44ec5390379f89c74be63002a97/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Vista Landscapes | 2026 Tea505 | 维护者 | [一手来源](https://github.com/Tea505/vista-landscapes/blob/d19d75eaf4dfc32b90243dbf6856092f4a3350b8/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| SabreCSG | 2016 Sabresaurus | 维护者 | [一手来源](https://github.com/sabresaurus/SabreCSG/blob/a5644b79e8f1e5985bfcb60aa26ba4ca89d06411/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| LOD Optimizer | 2026 Roundy | 维护者 | [一手来源](https://github.com/roundyyy/LOD-Optimizer/blob/df9dbbd70cfb86a62efeedd22eb4fb2d2167268f/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Hotspot Base Map Generator | Hotspot Base Map Generator Contributors (manifest maintainer) | 维护者 | [一手来源](https://github.com/odunov/hotspot-generator/blob/b012e819fefc78c23573aecd4760417eef280400/blender_manifest.toml) | 仅署名维护者 | 仅显示维护者名称 |
+| UE Plug-in Architecture · VIP GoogleTest Template | 2023 _jk_ | 维护者 | [一手来源](https://github.com/Johannes-Knippel/unrealplugins_vip_googletest/blob/1e863f48bf32c27cdfe7dee6bd4188b797bcd03d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| hedera | Repository maintainer radiatoryang; Thomas Luft; Weng Xiao Yi; Lucas Rodrigues; DaveA, KeliHlodversson, tgraupmann, drobe; Rohaan Hamid (author acknowledgments) | 维护者 | [一手来源](https://github.com/radiatoryang/hedera/blob/cf723ccb3daf70752ada13d5c3038ec9b8dad1b8/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| VFX Mesh Lab | 2026 PudinKiller (README names Ken Deng / PudinKiller) | 维护者 | [一手来源](https://github.com/PudinKiller/VFXMeshLab/blob/10a0c1a148a7c0149544442cbd2fab7c93004185/LICENSE.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Animation Event Viewer | 2019-2020 Thanut Panichyotai | 维护者 | [一手来源](https://github.com/LuviKunG/AnimationEventViewer/blob/ec05669bb141d9787a254a977cc49edc2d5d666b/LICENSE.md) | 仅署名维护者 | 仅显示维护者名称 |
+| EasyMesh Batch Exporter | 2025 Bradley Walker (manifest) | 维护者 | [一手来源](https://github.com/speculative-artefact/easymesh_batch_exporter/blob/3e209e504616f84c2cedaeb50b7eadce49b19ad2/blender_manifest.toml) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Autosim | 2026 applesnort | 维护者 | [一手来源](https://github.com/applesnort/godot-autosim/blob/13d182beae4bad92ef9503d0eb6d917a55bb0e84/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Simple Testing Godot | 2023 VastView | 维护者 | [一手来源](https://github.com/accmltr/simple-testing-godot/blob/4b4711eb48b83ecaedb100e19b84c6463d64e971/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot AI Test | 2026 shohu | 维护者 | [一手来源](https://github.com/shohu/godot-ai-test/blob/60e6459b5171e9f58112cb0732d1abff8ee8d39b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| VFX Texture Lab | 2026 PudinKiller (author README Ken Deng / PudinKiller) | 维护者 | [一手来源](https://github.com/PudinKiller/VFXTextureLab/blob/03adc49e5c4c89e4cc16663670245b0ac03d733e/LICENSE.md) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2855,3 +2873,75 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### UET · Unreal Engine Tool
 
 按固定一手版权声明署名 June Rhodes；MIT 只适用作者源码，宿主、依赖、素材权利独立，未采用标志或资产。
+
+### External Shader Editor
+
+按固定一手版权声明署名 2026 Jaeho Yi；MIT 只适用作者源码及明确授权范围，依赖、宿主及其余素材权利独立，未采用标志或资产。
+
+### Decal Painter
+
+按固定一手版权声明署名 2026 Pascal Casier；MIT 只适用作者源码及明确授权范围，依赖、宿主及其余素材权利独立，未采用标志或资产。
+
+### io_ggltf
+
+按固定一手版权声明署名 2023 Amadeusz Zackiewicz；MIT 只适用作者源码及明确授权范围，依赖、宿主及其余素材权利独立，未采用标志或资产。
+
+### Game Asset Toolkit
+
+按固定一手版权声明署名 2026 Game Asset Toolkit contributors；MIT 只适用作者源码及明确授权范围，依赖、宿主及其余素材权利独立，未采用标志或资产。
+
+### Godot Terrain Toolkit
+
+按固定一手版权声明署名 2026 Will Clifford；MIT 只适用作者代码与明确授权范围，宿主、依赖和其余资产权利独立，未采用标志或素材。
+
+### Vista Landscapes
+
+按固定一手版权声明署名 2026 Tea505；MIT 只适用作者代码与明确授权范围，宿主、依赖和其余资产权利独立，未采用标志或素材。
+
+### SabreCSG
+
+按固定一手版权声明署名 2016 Sabresaurus；MIT 只适用作者代码与明确授权范围，宿主、依赖和其余资产权利独立，未采用标志或素材。
+
+### LOD Optimizer
+
+按固定一手版权声明署名 2026 Roundy；MIT 只适用作者代码与明确授权范围，宿主、依赖和其余资产权利独立，未采用标志或素材。
+
+### Hotspot Base Map Generator
+
+按固定一手维护者 manifest署名 Hotspot Base Map Generator Contributors (manifest maintainer)；GPL-3.0-or-later 只适用作者代码与明确授权范围，宿主、依赖和其余资产权利独立，未采用标志或素材。
+
+### UE Plug-in Architecture · VIP GoogleTest Template
+
+按固定一手版权声明署名 2023 _jk_；MIT 只适用作者代码与明确授权范围，宿主、依赖和其余资产权利独立，未采用标志或素材。
+
+### hedera
+
+按固定一手作者声明/维护者及其来源署名 Repository maintainer radiatoryang; Thomas Luft; Weng Xiao Yi; Lucas Rodrigues; DaveA, KeliHlodversson, tgraupmann, drobe; Rohaan Hamid (author acknowledgments)；GPL-2.0 仅适用源代码及明确许可范围，宿主、依赖和其余资产权利独立，未采用标志或素材。
+
+### VFX Mesh Lab
+
+按固定一手作者声明/维护者及其来源署名 2026 PudinKiller (README names Ken Deng / PudinKiller)；MIT 仅适用源代码及明确许可范围，宿主、依赖和其余资产权利独立，未采用标志或素材。
+
+### Animation Event Viewer
+
+按固定一手作者声明/维护者及其来源署名 2019-2020 Thanut Panichyotai；MIT 仅适用源代码及明确许可范围，宿主、依赖和其余资产权利独立，未采用标志或素材。
+
+### EasyMesh Batch Exporter
+
+按固定一手作者声明/维护者及其来源署名 2025 Bradley Walker (manifest)；GPL-3.0-or-later 仅适用源代码及明确许可范围，宿主、依赖和其余资产权利独立，未采用标志或素材。
+
+### Godot Autosim
+
+按固定一手版权声明署名 2026 applesnort；MIT 仅适用作者源码明确范围，宿主、依赖与其余资产权利独立，未采用标志或素材。
+
+### Simple Testing Godot
+
+按固定一手版权声明署名 2023 VastView；MIT 仅适用作者源码明确范围，宿主、依赖与其余资产权利独立，未采用标志或素材。
+
+### Godot AI Test
+
+按固定一手版权声明署名 2026 shohu；MIT 仅适用作者源码明确范围，宿主、依赖与其余资产权利独立，未采用标志或素材。
+
+### VFX Texture Lab
+
+按固定一手版权声明署名 2026 PudinKiller (author README Ken Deng / PudinKiller)；MIT 仅适用作者源码明确范围，宿主、依赖与其余资产权利独立，未采用标志或素材。
