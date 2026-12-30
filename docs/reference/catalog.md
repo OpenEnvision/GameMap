@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **811 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **816 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -31,7 +31,7 @@ This catalog lists **811 resources** across game engines, assets, coding agents,
 - [4. 2D art & sprites](#2d) — 321 resources
 - [5. 3D assets & animation](#3d) — 160 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 93 resources
+- [7. Game creation & design](#production) — 98 resources
 - [8. Publishing](#publishing) — 27 resources
 
 <a id="agents"></a>
@@ -7123,6 +7123,11 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [Godotwright](https://github.com/laaielichter/Godotwright) · 2026 | Versioned offline Godot API, GDScript review, scene tools and engine QA for coding agents. | Tools & platforms | Coding / Testing |
 | [Godot Offstage](https://github.com/AlexeyPlatkovsky/godot-offstage) · 2026 | Local Godot MCP addon for headless or hidden tests and bounded physics-tick input. | Tools & platforms | Testing |
 | [Playtester](https://github.com/Preponderous-Software/playtester) · 2026 | Profile-based parallel game test sessions and structured reports for Linux or WSL2. | Tools & platforms | Testing |
+| [Gua](https://github.com/gua-project/gua) · 2026 | Semantic game UI testing for Godot and Unity with local replay and visual comparisons. | Tools & platforms | Testing |
+| [Godot Editor MCP · hybridindie](https://github.com/hybridindie/godot-mcp) · 2026 | Versioned Godot editor automation with inspection, project tools and mutation gates. | Tools & platforms | Coding / Testing |
+| [Godot MCP · satelliteoflove](https://github.com/satelliteoflove/godot-mcp) · 2026 | Godot live-state observation and bounded clock-step testing tools for agents. | Tools & platforms | Testing |
+| [GameForge Harness](https://github.com/AlbusChen/GameForge-Harness) · 2026 | An open-ended game-development agent harness that separates solver delivery from artifact verification. | Tools & platforms | Coding / Testing |
+| [Unity Playtest Agent · masontmorris](https://github.com/masontmorris/unity-playtest-agent) · 2026 | Source-aware game playtest agents with resettable model-free finding replay. | Tools & platforms | Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -7247,6 +7252,36 @@ Tags: `Godot` · `MCP` · `Physics tick`. Source reviewed: 2026-12-29. Further r
 Pinned development version 0.4.1.dev0 uses Xvfb, scripted input and screenshots with optional game-specific state/event probes. Exact author CI passed profile tests, scripted demo smoke and screenshot/automation loop. The experimental screenshot decision engine is explicitly mocked and has no integrated AI model; external agent orchestration and scripted tests are not proof of autonomous play or human validation. Third-party games and system dependencies retain separate terms. No demo, image, game or software was downloaded or run.
 
 Tags: `Parallel playtesting` · `Screenshot probes` · `QA`. Source reviewed: 2026-12-29. Further reading: [Pinned author source](https://github.com/Preponderous-Software/playtester/tree/408a4342211207346341c8ac64b82362abd8287c) · [MIT original code license](https://github.com/Preponderous-Software/playtester/blob/408a4342211207346341c8ac64b82362abd8287c/LICENSE) · [Author CI](https://github.com/Preponderous-Software/playtester/actions/runs/50260531898)
+
+**[Gua](https://github.com/gua-project/gua)**
+
+Author v1.5.5 integrates Godot 4.7 and Unity 6000.5+ desktop Mono, semantic locators, external .NET tests, virtual time and explicitly enabled automation profiles. Exact release CI passed package and native engine smoke jobs, but a separate same-commit remote-variant workflow failed with a cancelled macOS AI Player job. A shipping build is not equivalent to a QA or opt-in AI Player build. Local tests do not require a cloud account; optional cloud report sharing and third-party engines have separate terms. No game, service, credential or runtime was used.
+
+Tags: `Semantic UI` · `Replay` · `Cross-engine QA`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/gua-project/gua/tree/f2800d9167b0784383bda32759ee6103a55cbec0) · [MIT original code license](https://github.com/gua-project/gua/blob/f2800d9167b0784383bda32759ee6103a55cbec0/LICENSE) · [Exact release](https://github.com/gua-project/gua/releases/tag/gua-v1.5.5) · [Author release CI](https://github.com/gua-project/gua/actions/runs/52274516380) · [Same-commit remote variant CI failure](https://github.com/gua-project/gua/actions/runs/51528065259)
+
+**[Godot Editor MCP · hybridindie](https://github.com/hybridindie/godot-mcp)**
+
+Author stable 2026.12.28.1 reports Godot 4.4–4.8 support, 208 tools across 29 categories, default inspection beyond core, undoable operations, dry-run and confirmation controls. Exact author CI passed five jobs including Godot 4.4 floor parse/smoke, pytest, Ruff, mypy and compatibility checks. The author's Godot 4.8 validation claim is separate from that CI floor, and permission controls are not an OS sandbox. No native project or package was installed or run.
+
+Tags: `Godot` · `Editor` · `MCP`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/hybridindie/godot-mcp/tree/ec299074dd466f383cd500052acc5627c857f1bb) · [MIT original code license](https://github.com/hybridindie/godot-mcp/blob/ec299074dd466f383cd500052acc5627c857f1bb/LICENSE) · [Stable release](https://github.com/hybridindie/godot-mcp/releases/tag/2026.12.28.1) · [Exact author CI](https://github.com/hybridindie/godot-mcp/actions/runs/52352244531)
+
+**[Godot MCP · satelliteoflove](https://github.com/satelliteoflove/godot-mcp)**
+
+Author v4.4.0 describes game-clock stepping, structured game state, input simulation and separate read/write tools. Runtime scenario injection is a state-setting test hook, not ordinary-play evidence. The optional read-only flag does not establish OS isolation. Exact author CI passed build, coverage and wire-level protocol tests; release workflow passed. Those are not independently verified native engine tests or evidence of complete gameplay quality. No program, project, media or runtime was run.
+
+Tags: `Godot` · `Live state` · `Bounded replay`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/satelliteoflove/godot-mcp/tree/590017fb75e4bdc70e9508252bb90610c97ea9af) · [MIT original code license](https://github.com/satelliteoflove/godot-mcp/blob/590017fb75e4bdc70e9508252bb90610c97ea9af/LICENSE) · [Author release](https://github.com/satelliteoflove/godot-mcp/releases/tag/godot-mcp-v4.4.0) · [Author CI](https://github.com/satelliteoflove/godot-mcp/actions/runs/52039612544) · [Author release workflow](https://github.com/satelliteoflove/godot-mcp/actions/runs/52039612578)
+
+**[GameForge Harness](https://github.com/AlbusChen/GameForge-Harness)**
+
+The author alpha harness uses independent build, launch, replay and delivery gates for Godot and Unity; Unreal is planned. Author Full140 GameCraft-Bench score 63.15% is a subscription-judge approximation, not the official leaderboard. Full332 GameDevBench reports 213/332 versus 184/332 with 52.8% more tokens and 33.3% more solver time, not efficiency. Build or launch gates are not full playthroughs; engine inputs, OS inputs and project-authored smoke are distinct. Strong isolation is not bundled. Exact author Python contract and packaging CI passed, not independent engine replication. No program, benchmark tasks, media or model service was run.
+
+Tags: `Independent evaluation` · `Artifact verification` · `Game agents`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/AlbusChen/GameForge-Harness/tree/7c2e63f374621d935349edca47f7c880c8b3d6a6) · [Apache-2.0 original code license](https://github.com/AlbusChen/GameForge-Harness/blob/7c2e63f374621d935349edca47f7c880c8b3d6a6/LICENSE) · [Author evaluation index](https://github.com/AlbusChen/GameForge-Harness/blob/7c2e63f374621d935349edca47f7c880c8b3d6a6/docs/harness-evaluation-index.md) · [Exact author CI](https://github.com/AlbusChen/GameForge-Harness/actions/runs/37889350697)
+
+**[Unity Playtest Agent · masontmorris](https://github.com/masontmorris/unity-playtest-agent)**
+
+Author hackathon tool observes privileged state and uses ordinary input events, then tests findings with repeated reset-and-replay runs without the model. The author found one of five held-out seeded bugs and reports false findings on a clean build. Original Unity validation is Windows Editor-only, needs project source and has uncapped frame-timing artifacts; shipped builds and general autonomous QA are unproven. Exact author CI passed five jobs for Python contracts, IL scan without Unity, three.js bridge without browser/GPU and secrets scan. Root software AGPL-3.0-only; Unity bridge Apache-2.0, three.js bridge MIT or Apache-2.0. External game assets, models and services have separate terms. No program, model or game was run.
+
+Tags: `Playtesting` · `Finding replay` · `State probes`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/masontmorris/unity-playtest-agent/tree/5e7f2e5e03c9a099545568501de6c16065e1eb4b) · [AGPL-3.0-only original code license](https://github.com/masontmorris/unity-playtest-agent/blob/5e7f2e5e03c9a099545568501de6c16065e1eb4b/LICENSE) · [Pinned component license explanation](https://github.com/masontmorris/unity-playtest-agent/blob/5e7f2e5e03c9a099545568501de6c16065e1eb4b/README.md#license) · [Exact author CI](https://github.com/masontmorris/unity-playtest-agent/actions/runs/43110212700)
 
 **[Tiled](https://www.mapeditor.org/)**
 

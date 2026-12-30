@@ -73869,5 +73869,146 @@
         "Original code is MIT; Minecraft's terms and community map noncommercial research terms apply separately. No game, map, model, system or verifier was downloaded or run."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2605-13129",
+    "title": "Rigel3D: Rig-aware Latents for Animation-Ready 3D Asset Generation",
+    "description": "Jointly models surface geometry, skeletal topology, skinning and semantic joint labels to generate rigged assets from an image.",
+    "authors": "Nikitas Chatzis, Marios Loizou, Evangelos Kalogerakis",
+    "year": 2026,
+    "publication": "arXiv preprint v1 (2026); author project lists NeurIPS 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Animation-ready assets",
+      "Skeletal rigging",
+      "Joint labeling"
+    ],
+    "url": "https://arxiv.org/abs/2605.13129v1",
+    "arxivId": "2605.13129",
+    "pdfUrl": "https://arxiv.org/pdf/2605.13129v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2605.13129v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Experiments and limitations",
+        "url": "https://arxiv.org/html/2605.13129v1"
+      }
+    ],
+    "classification": "Image-conditioned rigged asset generation research, not validated game-engine production readiness.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author inference code (not training code or weights)",
+          "url": "https://github.com/nchatzis/Rigel3D/tree/b8e29c6900c7928a0fce9c0eb43fb6791e0a4a9e",
+          "kind": "partial",
+          "license": {
+            "status": "open-source",
+            "name": "MIT (original inference code only)",
+            "url": "https://github.com/nchatzis/Rigel3D/blob/b8e29c6900c7928a0fce9c0eb43fb6791e0a4a9e/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://nchatzis.github.io/Rigel3D/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2605.13129v1"
+        },
+        {
+          "label": "Pinned author inference source",
+          "url": "https://github.com/nchatzis/Rigel3D/tree/b8e29c6900c7928a0fce9c0eb43fb6791e0a4a9e"
+        },
+        {
+          "label": "Author model repository (license not established)",
+          "url": "https://huggingface.co/nchatzis/Rigel3D"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Authors report about 225,000 training assets, about 5,600 Anymate and 270 ModelsResource test assets with four views each. ArticulationXL J2J/J2B/B2B improve from 10.667/9.715/8.601 to 7.168/6.036/5.976 under their own evaluation protocol; skinning errors are not all better, and ModelsResource J2B is slightly worse than Anymate.",
+        "Missing joints, spurious branches, extreme-pose deformation, ambiguous labels and closed-loop kinematic graphs remain limitations. The released MIT inference source includes variants and smoothing not used in original reported results. Model-card license not established; original code license does not clear weights, datasets, Mixamo motion or dependencies. No independent inference, export or runtime validation."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2604-23629",
+    "title": "From Visual Synthesis to Interactive Worlds: Toward Production-Ready 3D Asset Generation",
+    "description": "Surveys production-oriented 3D generation across objects, characters and scenes, from geometry through topology, UVs, materials, rigs and assembly.",
+    "authors": "Jiafeng Wu, Zhuofan Lou, Jian Liu, Dazhao Du, Chunchao Guo, Song Guo",
+    "year": 2026,
+    "publication": "arXiv survey preprint, version 3 (2026-11-27)",
+    "referenceType": "survey",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "foundation",
+      "test"
+    ],
+    "topics": [
+      "3D production pipeline",
+      "Asset usability",
+      "Physical plausibility"
+    ],
+    "url": "https://arxiv.org/abs/2604.23629v3",
+    "arxivId": "2604.23629",
+    "pdfUrl": "https://arxiv.org/pdf/2604.23629v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2604.23629v3"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned survey manuscript",
+        "url": "https://arxiv.org/html/2604.23629v3"
+      }
+    ],
+    "classification": "Pipeline-oriented literature survey, not an independently tested benchmark or newly released model.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author survey project",
+          "url": "https://christinebobby.github.io/production-ready-3d-survey/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned survey",
+          "url": "https://arxiv.org/abs/2604.23629v3"
+        },
+        {
+          "label": "Official project",
+          "url": "https://christinebobby.github.io/production-ready-3d-survey/"
+        }
+      ],
+      "notes": [
+        "Paper uses the arXiv non-exclusive distribution license, not a Creative Commons reuse grant. The survey organizes three asset tiers by the production lifecycle and reviews geometric, appearance, usability and physics-oriented evaluation. It highlights gaps between plausible images and engine-ready assets rather than demonstrating a new end-to-end engine run. No model, asset or evaluation was retrieved or run."
+      ]
+    }
   }
 ]

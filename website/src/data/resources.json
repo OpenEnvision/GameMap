@@ -32134,6 +32134,226 @@
     "verified": "2026-12-29"
   },
   {
+    "id": "gua-game-ui-testing",
+    "name": "Gua",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Semantic game UI testing for Godot and Unity with local replay and visual comparisons.",
+    "detail": "Author v1.5.5 integrates Godot 4.7 and Unity 6000.5+ desktop Mono, semantic locators, external .NET tests, virtual time and explicitly enabled automation profiles. Exact release CI passed package and native engine smoke jobs, but a separate same-commit remote-variant workflow failed with a cancelled macOS AI Player job. A shipping build is not equivalent to a QA or opt-in AI Player build. Local tests do not require a cloud account; optional cloud report sharing and third-party engines have separate terms. No game, service, credential or runtime was used.",
+    "url": "https://github.com/gua-project/gua",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/gua-project/gua/tree/f2800d9167b0784383bda32759ee6103a55cbec0"
+      },
+      {
+        "label": "MIT original code license",
+        "url": "https://github.com/gua-project/gua/blob/f2800d9167b0784383bda32759ee6103a55cbec0/LICENSE"
+      },
+      {
+        "label": "Exact release",
+        "url": "https://github.com/gua-project/gua/releases/tag/gua-v1.5.5"
+      },
+      {
+        "label": "Author release CI",
+        "url": "https://github.com/gua-project/gua/actions/runs/52274516380"
+      },
+      {
+        "label": "Same-commit remote variant CI failure",
+        "url": "https://github.com/gua-project/gua/actions/runs/51528065259"
+      }
+    ],
+    "tags": [
+      "Semantic UI",
+      "Replay",
+      "Cross-engine QA"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "hybridindie-godot-editor-mcp",
+    "name": "Godot Editor MCP · hybridindie",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Versioned Godot editor automation with inspection, project tools and mutation gates.",
+    "detail": "Author stable 2026.12.28.1 reports Godot 4.4–4.8 support, 208 tools across 29 categories, default inspection beyond core, undoable operations, dry-run and confirmation controls. Exact author CI passed five jobs including Godot 4.4 floor parse/smoke, pytest, Ruff, mypy and compatibility checks. The author's Godot 4.8 validation claim is separate from that CI floor, and permission controls are not an OS sandbox. No native project or package was installed or run.",
+    "url": "https://github.com/hybridindie/godot-mcp",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/hybridindie/godot-mcp/tree/ec299074dd466f383cd500052acc5627c857f1bb"
+      },
+      {
+        "label": "MIT original code license",
+        "url": "https://github.com/hybridindie/godot-mcp/blob/ec299074dd466f383cd500052acc5627c857f1bb/LICENSE"
+      },
+      {
+        "label": "Stable release",
+        "url": "https://github.com/hybridindie/godot-mcp/releases/tag/2026.12.28.1"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/hybridindie/godot-mcp/actions/runs/52352244531"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Editor",
+      "MCP"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "satelliteoflove-godot-mcp",
+    "name": "Godot MCP · satelliteoflove",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot live-state observation and bounded clock-step testing tools for agents.",
+    "detail": "Author v4.4.0 describes game-clock stepping, structured game state, input simulation and separate read/write tools. Runtime scenario injection is a state-setting test hook, not ordinary-play evidence. The optional read-only flag does not establish OS isolation. Exact author CI passed build, coverage and wire-level protocol tests; release workflow passed. Those are not independently verified native engine tests or evidence of complete gameplay quality. No program, project, media or runtime was run.",
+    "url": "https://github.com/satelliteoflove/godot-mcp",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/satelliteoflove/godot-mcp/tree/590017fb75e4bdc70e9508252bb90610c97ea9af"
+      },
+      {
+        "label": "MIT original code license",
+        "url": "https://github.com/satelliteoflove/godot-mcp/blob/590017fb75e4bdc70e9508252bb90610c97ea9af/LICENSE"
+      },
+      {
+        "label": "Author release",
+        "url": "https://github.com/satelliteoflove/godot-mcp/releases/tag/godot-mcp-v4.4.0"
+      },
+      {
+        "label": "Author CI",
+        "url": "https://github.com/satelliteoflove/godot-mcp/actions/runs/52039612544"
+      },
+      {
+        "label": "Author release workflow",
+        "url": "https://github.com/satelliteoflove/godot-mcp/actions/runs/52039612578"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Live state",
+      "Bounded replay"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "gameforge-harness",
+    "name": "GameForge Harness",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "An open-ended game-development agent harness that separates solver delivery from artifact verification.",
+    "detail": "The author alpha harness uses independent build, launch, replay and delivery gates for Godot and Unity; Unreal is planned. Author Full140 GameCraft-Bench score 63.15% is a subscription-judge approximation, not the official leaderboard. Full332 GameDevBench reports 213/332 versus 184/332 with 52.8% more tokens and 33.3% more solver time, not efficiency. Build or launch gates are not full playthroughs; engine inputs, OS inputs and project-authored smoke are distinct. Strong isolation is not bundled. Exact author Python contract and packaging CI passed, not independent engine replication. No program, benchmark tasks, media or model service was run.",
+    "url": "https://github.com/AlbusChen/GameForge-Harness",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/AlbusChen/GameForge-Harness/tree/7c2e63f374621d935349edca47f7c880c8b3d6a6"
+      },
+      {
+        "label": "Apache-2.0 original code license",
+        "url": "https://github.com/AlbusChen/GameForge-Harness/blob/7c2e63f374621d935349edca47f7c880c8b3d6a6/LICENSE"
+      },
+      {
+        "label": "Author evaluation index",
+        "url": "https://github.com/AlbusChen/GameForge-Harness/blob/7c2e63f374621d935349edca47f7c880c8b3d6a6/docs/harness-evaluation-index.md"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/AlbusChen/GameForge-Harness/actions/runs/37889350697"
+      }
+    ],
+    "tags": [
+      "Independent evaluation",
+      "Artifact verification",
+      "Game agents"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "unity-playtest-agent-masontmorris",
+    "name": "Unity Playtest Agent · masontmorris",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Source-aware game playtest agents with resettable model-free finding replay.",
+    "detail": "Author hackathon tool observes privileged state and uses ordinary input events, then tests findings with repeated reset-and-replay runs without the model. The author found one of five held-out seeded bugs and reports false findings on a clean build. Original Unity validation is Windows Editor-only, needs project source and has uncapped frame-timing artifacts; shipped builds and general autonomous QA are unproven. Exact author CI passed five jobs for Python contracts, IL scan without Unity, three.js bridge without browser/GPU and secrets scan. Root software AGPL-3.0-only; Unity bridge Apache-2.0, three.js bridge MIT or Apache-2.0. External game assets, models and services have separate terms. No program, model or game was run.",
+    "url": "https://github.com/masontmorris/unity-playtest-agent",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/masontmorris/unity-playtest-agent/tree/5e7f2e5e03c9a099545568501de6c16065e1eb4b"
+      },
+      {
+        "label": "AGPL-3.0-only original code license",
+        "url": "https://github.com/masontmorris/unity-playtest-agent/blob/5e7f2e5e03c9a099545568501de6c16065e1eb4b/LICENSE"
+      },
+      {
+        "label": "Pinned component license explanation",
+        "url": "https://github.com/masontmorris/unity-playtest-agent/blob/5e7f2e5e03c9a099545568501de6c16065e1eb4b/README.md#license"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/masontmorris/unity-playtest-agent/actions/runs/43110212700"
+      }
+    ],
+    "tags": [
+      "Playtesting",
+      "Finding replay",
+      "State probes"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
     "id": "swe-game",
     "name": "SWE-Game",
     "category": "production",
