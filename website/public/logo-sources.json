@@ -8805,5 +8805,140 @@
     "logoSourceUrl": null,
     "notes": "Credit public repository maintainer handle only; generic AGPL text has no named project copyright holder. Third-party packs and services retain separate rights; no logo or asset adopted.",
     "sha256": null
+  },
+  "fanalor-engine": {
+    "organization": "Fanalor Labs",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Fanalor-Labs/Fanalor-Engine/blob/363914fa1c56a408225250ad50a4665cb2ddc888/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Named original copyright holder in pinned MIT license. No logo or assets adopted.",
+    "sha256": null
+  },
+  "procedural-level-toolkit-matcodeew": {
+    "organization": "Matcodeew-Projects",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Matcodeew-Projects/Procedural-Level-Toolkit/blob/5e6e3ee3bbc1fbce459a277c6d8b95695dec2f79/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Named copyright holder in pinned MIT software license. No logo or asset adopted.",
+    "sha256": null
+  },
+  "omni-mesh-danazanza": {
+    "organization": "Daniel Azanza Hartmann",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/DanAzanza/OmniMesh/blob/22801a6b9a093e5e69490478e4ba907655768275/README.md",
+    "logoSourceUrl": null,
+    "notes": "Author and maintainer named by pinned README. Software terms in separate root GPL license; no logo or asset adopted.",
+    "sha256": null
+  },
+  "thunderclap-engine": {
+    "organization": "Mandalorian007 / ThunderClap Gaming",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Mandalorian007/thunderclap-engine/blob/689b2eef605b3bfe5bb3f541b34e0d58681527f6/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Named original copyright holder in pinned MIT software license; third-party dependencies and assets separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "blenderbridge-ue5": {
+    "organization": "Marko Stankovic",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/marko-builds/BlenderBridge/blob/5e020ef8d979704b9aab13ce617ad33900ea66be/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Named original copyright holder in pinned MIT software license; third-party dependencies and assets separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "testy-godot-interactive-testing": {
+    "organization": "Software Architecture Group Lab",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/hpi-swa-lab/godot-interactive-testing/blob/2625b2b81a736d5e1ed82082873c9bbcdcbd29f5/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit the project copyright holder as named in MIT license. Pinned plugin manifest names Jannis Hajda and Lennard Schulze as authors. No logo or asset adopted; sample games separate.",
+    "sha256": null
+  },
+  "atrium-room-creator": {
+    "organization": "Thirteenth Seat",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/thirteenthseat/Atrium/blob/315b74a5ea72e7851f386752cea16b4b418a5283/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Named original copyright holder in MIT license; engine and third-party assets separate. No logo or assets adopted.",
+    "sha256": null
+  },
+  "dungeon-crawler-3d-godot": {
+    "organization": "Dungeon Crawler 3D contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/p-lorenzo/dungeon-crawler-3d/blob/cf67645b66942d4239730e79a721c995cfa5b1e8/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Collective named copyright attribution in original MIT license; no assumed personal identities. Dependencies and demo assets separate; no logo or asset adopted.",
+    "sha256": null
+  },
+  "roommate-godot": {
+    "organization": "Hoork",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/hoork/roommate/blob/fd9381b5e833807c83e10af50fd95fb4ca0b6bb3/README.md",
+    "logoSourceUrl": null,
+    "notes": "Pinned author documentation explicitly names Hoork as creator; Kamenka separately credited for logo/icons, not adopted. No asset rights extrapolated from MPL 2.0.",
+    "sha256": null
+  },
+  "gvalidator-unity": {
+    "organization": "Guillem SC",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Guillemsc/UnityValidator/blob/127308de3632793d5355eb9044c98f566f916e27/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Named original copyright holder in MIT software license. Unity and third-party terms separate; no logo or assets adopted.",
+    "sha256": null
+  },
+  "asset-auditor-unreal": {
+    "organization": "Divyanshu Kumar Sharma",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/DivyanshuKumarSharma/AssetAuditor/blob/0c01af7237f51b607eb0c656ba7bcb88e1ad0638/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Named in pinned MIT source license. Engine EULA and engine content explicitly excluded. No logo, test content or asset adopted.",
+    "sha256": null
+  },
+  "uniforge-unity-cli": {
+    "organization": "CrystaDev",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/neptaco/UniForge/blob/976f23e74800c43a267045002eaa37fc7212d07b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Named original copyright holder in MIT license. Do not infer neptaco is a person's identity. Unity, dependencies and services separate; no logo or assets adopted.",
+    "sha256": null
+  },
+  "open-painter-blender": {
+    "organization": "Open Painter contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/caspianmoon/open_painter/blob/6a08e7942e70848431fb38f6704ca3a64028facd/README.md",
+    "logoSourceUrl": null,
+    "notes": "Named copyright attribution in pinned README; generic GPL text itself does not name project. Third-party assets, Blender and paid or external services separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "reverse-animate-anything": {
+    "organization": "GameFXAI",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/GameFXAI/reverse-animate-anything/blob/5aeda9f079b69ca29a35e393e7db809dea974b2b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Named copyright holder in pinned MIT software license. Third-party rigs, models, clips and dependencies separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "frame-engine-outerframe": {
+    "organization": "outerframehq",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/outerframehq/frame-engine/tree/692e03b83088f99fadfac23f42b6f764f5dcf1b8",
+    "logoSourceUrl": null,
+    "notes": "Credit only public source repository organization/maintainer handle; generic MPL text does not establish personal identity. Fonts and dependencies separate. No logo or asset adopted.",
+    "sha256": null
   }
 }

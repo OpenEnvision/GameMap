@@ -123,12 +123,12 @@
       "translationHash": "afbab7b01a090f8510ad7e8db828d4f239a0677c20d7219f313e847756c37c5a"
     },
     "reference/catalog": {
-      "sourceHash": "2b9e3dfa50f90a2ee53fcf10304d718978296551d754d86354c6a0cb11908bbc",
-      "translationHash": "9d7bf75b43973e12e9a965cb484a186366d22e6227dc70abdfb3a38fb0ccf034"
+      "sourceHash": "8e65fd9735ed729eb1b40e3a0cff2d247db3e74c622b0495a83e8dc5543cfbf7",
+      "translationHash": "c021197be461e2a90633d4ed42dca67fb76b1a100b37e7fa16c428464455068d"
     },
     "reference/media-sources": {
-      "sourceHash": "5a6cf46a0af8d7cd7b154aade827459e07ce26a865325784ae35ededf352bb98",
-      "translationHash": "86a59d82c9aa33dbeaaddce3c596447b0c93eeedbd6896121581e33c5c67f6dd"
+      "sourceHash": "405db152776ecfd227885091ce2d0b10787c2e23722be4f6579bd7da68894aed",
+      "translationHash": "b574de18e790991504c4715a3798a6b981d50145a1b457f8a9fac63bca91eaef"
     },
     "reference/logo-sources": {
       "sourceHash": "09f8c28bc2f9e5a6aa2d3b3160beb4045277788565a74c4abf12c697a7369388",

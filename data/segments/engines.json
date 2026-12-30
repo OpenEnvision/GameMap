@@ -1361,5 +1361,159 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "fanalor-engine",
+    "name": "Fanalor Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Rust 2D/3D game and editor framework with web export, scene transactions and screenshot-oriented test infrastructure.",
+    "detail": "Pinned Cargo workspace declares 0.6.5. Original software MIT. Author CI 52753630200 and Pages 52753630236 succeeded at this exact commit; the pinned CI defines Rust formatting, WASM lint, Chromium software-renderer WebGPU/WebGL2 tests, first-frame checks, testkit and scene-transaction coverage. These are author workflow results, not independent game or actual device GPU verification; author roadmap separately describes earlier phone and virtual editor tests. Third-party dependencies and example assets have separate rights. No native, web, audio, device, or game execution.",
+    "url": "https://github.com/Fanalor-Labs/Fanalor-Engine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Fanalor-Labs/Fanalor-Engine/tree/363914fa1c56a408225250ad50a4665cb2ddc888"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/Fanalor-Labs/Fanalor-Engine/blob/363914fa1c56a408225250ad50a4665cb2ddc888/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Fanalor-Labs/Fanalor-Engine/blob/363914fa1c56a408225250ad50a4665cb2ddc888/README.md"
+      },
+      {
+        "label": "Pinned Cargo.toml",
+        "url": "https://github.com/Fanalor-Labs/Fanalor-Engine/blob/363914fa1c56a408225250ad50a4665cb2ddc888/Cargo.toml"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/Fanalor-Labs/Fanalor-Engine/blob/363914fa1c56a408225250ad50a4665cb2ddc888/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Exact author CI workflow summary",
+        "url": "https://github.com/Fanalor-Labs/Fanalor-Engine/actions/runs/52753630200"
+      },
+      {
+        "label": "Exact author Pages workflow summary",
+        "url": "https://github.com/Fanalor-Labs/Fanalor-Engine/actions/runs/52753630236"
+      }
+    ],
+    "tags": [
+      "Rust",
+      "Game engine",
+      "Web export",
+      "Scene verification"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "thunderclap-engine",
+    "name": "ThunderClap Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "TypeScript WebGPU game engine with explicit test doubles, fixed-clock replay and a documented browser test harness.",
+    "detail": "Pinned package manifest declares 2.2.1; the README status section still names 1.1.0, so its author test totals and host versions are not established for the current package. Original engine source MIT. Exact author CI 47351479208 and Publish 47351479478 summaries succeeded. The documented fake host, fake GPU, fixed-clock test kit and replay examples are distinct from real game qualification; the author pixel golden gate is limited to the 2D desktop-1280 row and excludes 3D perspective scenes. The author's browser/device matrix does not establish our own hardware, VR, gameplay, publication or engine parity. Dependencies, companion sample games and any media have separate rights. No game, device, package, browser test, audio, or replay executed.",
+    "url": "https://github.com/Mandalorian007/thunderclap-engine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Mandalorian007/thunderclap-engine/tree/689b2eef605b3bfe5bb3f541b34e0d58681527f6"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/Mandalorian007/thunderclap-engine/blob/689b2eef605b3bfe5bb3f541b34e0d58681527f6/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Mandalorian007/thunderclap-engine/blob/689b2eef605b3bfe5bb3f541b34e0d58681527f6/README.md"
+      },
+      {
+        "label": "Pinned package declaration",
+        "url": "https://github.com/Mandalorian007/thunderclap-engine/blob/689b2eef605b3bfe5bb3f541b34e0d58681527f6/package.json"
+      },
+      {
+        "label": "Exact author CI workflow summary",
+        "url": "https://github.com/Mandalorian007/thunderclap-engine/actions/runs/47351479208"
+      },
+      {
+        "label": "Exact author Publish workflow summary",
+        "url": "https://github.com/Mandalorian007/thunderclap-engine/actions/runs/47351479478"
+      }
+    ],
+    "tags": [
+      "WebGPU",
+      "Game engine",
+      "Fixed-clock testing",
+      "Replay"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "frame-engine-outerframe",
+    "name": "Frame Engine · outerframehq",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Rust simulation engine with a separate 3D editor and a fixed-step headless architecture for game development.",
+    "detail": "Pinned Cargo workspace version 0.1.0, Rust minimum 1.92, MPL-2.0. Author describes fixed-step world state, headless engine separated from rendering/editor, readable native scenes, and early Windows and Linux game exports. Main is explicitly unstable. Author testing is one Linux configuration with light Windows testing, a known Windows docking crash and no Mac testing. No matching push CI workflow run found. Deterministic design is not independently verified across machines or platforms. MPL 2.0 file-level copyleft applies to covered engine files; older MIT-tagged versions and separately credited SIL OFL 1.1 Manrope, Fraunces and JetBrains Mono fonts have independent terms. No binaries, editor, game, engine simulation, network or audio executed or acquired.",
+    "url": "https://github.com/outerframehq/frame-engine",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/outerframehq/frame-engine/tree/692e03b83088f99fadfac23f42b6f764f5dcf1b8"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/outerframehq/frame-engine/blob/692e03b83088f99fadfac23f42b6f764f5dcf1b8/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/outerframehq/frame-engine/blob/692e03b83088f99fadfac23f42b6f764f5dcf1b8/README.md"
+      },
+      {
+        "label": "Pinned workspace version, Rust and license",
+        "url": "https://github.com/outerframehq/frame-engine/blob/692e03b83088f99fadfac23f42b6f764f5dcf1b8/Cargo.toml"
+      }
+    ],
+    "tags": [
+      "Rust",
+      "Game engines",
+      "Fixed timestep",
+      "Headless simulation"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]
