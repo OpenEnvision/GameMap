@@ -21928,5 +21928,106 @@
   "resource:godot-gamestudio-schmoenraad": {
     "summary": "a6798d66eff1ad0ad7e8edf90a8f9bfaad45d1276a476c14419e4c5c5d0e7d3f",
     "detail": "bab9b89743f174d16f0ac15406695287aa979191c6c8a00227b6579c07e9c9e5"
+  },
+  "example:spiral-skater-gamejob": {
+    "description": "4ac1c9c1e73e521a21c169d8aab81c4c42f5e9f4c4e66c7e9e5e6252592225f2",
+    "aiUse": "ab7562ec60a7ce52c2778ac628fb713ff0633a66fec064b14c91f79f56009415",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:gamy-rhythm-rooh-ai": {
+    "description": "f077b31c3424b848497a600f82ac8846afca844890201d2221ba05c731473d2c",
+    "aiUse": "0a49a7494a0aceb03cc27f4a353868fa1ec758ec0947f31ed2c6d3df4412cefd",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:street-dasher-ghoost-code": {
+    "description": "72254b78dbc19a61d0a36d283bdc4bd7aba0c0756721d1540728f9a4173a6941",
+    "aiUse": "46c430df075b682cadaf0dde45f67dd0b1cb2db053cc9129648fd80449b6a1a0",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:pumpkin-workshop-daguaroadtrip": {
+    "description": "5cf5840d84187a7baf169fbadd42c096e4b35b8a8c97bf6ed52ec0b0f2b9de8d",
+    "aiUse": "76b63d7dd352ba890402c97b50e43d523fa8d8edf3bcef385eef8274083948d5",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:crossfader-primordialrune": {
+    "description": "c7b8a89bfd3de91c846e6024194bc693fd9a45e55a515e4f74265d08ab04de99",
+    "aiUse": "5fe30624b38c1fe7431834ccb3df2b1f79569c06aeba93c36553830a904904bd",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:wish-upon-a-lucky-christmas-lab21": {
+    "description": "6fd65ab582d02f0a17ecd505cfa47c1537baa63101fa4296305e6acbbc08240b",
+    "aiUse": "f97e4e5ce0c7096aab920a436365a4f05947ac80e5dad405decb20968f9cd2aa",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:meowracle-cyber-chud": {
+    "description": "33a2d95cc169f92a18437ec156bf51f88b6f6fb4bd9f00e9d5327851b764239c",
+    "aiUse": "5d4357bc181e7eba88f80d235667a1916f2a5f74746e8e590695f37b1df6ce9a",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:critickal-heat-squixreal": {
+    "description": "abb96afe8c176aabc81d621ddc475960c88965397acec429fedc1ce441dab96e",
+    "aiUse": "60f135d68f7f98e0c9420dd18a9d92875187f3ed8216196c0ae3c93a50ed5b24",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:shapelock-baburonceler": {
+    "description": "fe50fbe237f0fc75ab3743974506e4ab32699358e80715de58789f5e278aeca1",
+    "aiUse": "ce4902c7abcc808251b18585850e538e745731cc517424c449bf922bbd374fb7",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:seat-no7-superherobla123": {
+    "title": "b3bb48f05834c1b5f87b3df44812cd7b8ef8038a6fbd2cc4692e48b93ba867a7",
+    "description": "be73a7451c3bd8ef04f0fe1553da1cd604fbc34ae4c80d35ab9008f08196a30f",
+    "aiUse": "fac1e2eaf211d9245e8b19cd1bf2465d65dc391d5635a6be3f7255b6192ab335",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:split-paths-jeopardizedcheese": {
+    "description": "18818b02c20c79de7afc4668e4158e76799aaef7d0acfa24c3c33a4cc077cf45",
+    "aiUse": "2db28ae7454e5996aefe893caca6983ec037802cda6f9b09995658162d29af9f",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:avalanche-runner-jetcreative": {
+    "description": "37844f8609fbfa492cbdbe3d7d3529c7859bd65fb822aa00d03b6882d3821911",
+    "aiUse": "5fe30624b38c1fe7431834ccb3df2b1f79569c06aeba93c36553830a904904bd",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:the-valley-of-seven-flowers-3d": {
+    "description": "a15727966cb5d7a585b0799be40853b3056c6343168d2102b4c9e44bbbd0a2d0",
+    "aiUse": "6766cf9bef66abce7cd1d7e8f2fa6324e5fbcb5605bab5f59fe3aeee40b3bf4c",
+    "steps": "d91a3459256a3371e3832cc0c7079832ae59d72c74cf04cb01bb506fc1fbea31"
+  },
+  "example:snake3d-challenge-akivilisol": {
+    "description": "82d3b171db9d73160dc9fe535bc98c7d6d011b5303c4cee3105f8aec1a6a8592",
+    "aiUse": "e11abdd31c70c62a7af2174021a0915306f4a5ecab4985c14f64b55aa1aba7ec",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:snowed-in-jomblemakes": {
+    "description": "a8c16ffe0173caf2922980432661095841b44d91acdc475e511ba50fbabf7a6a",
+    "aiUse": "932fc7b6b5c60e29ea7f3c9fd1156d7fe7d6a3a0377ba4dceecf6f6647128adc",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:liquid-void-game": {
+    "description": "be5ea0562c7acf3590b884420128bd99188d7d73f398ae9da800083948ad40ba",
+    "aiUse": "eb24725a054d5de5c45e4567f35a5db680be1498b14c756e685c16f143f0fe18",
+    "steps": "db6ecb1b3c21c4f89c3daa3ba77319ef8c11ad0542608bf39ee6f415d5e146d5"
+  },
+  "example:a-town-afloat-thechosenvictor": {
+    "description": "ddd2e9bdec49391106789ee2684ba32e864083cf316c40faa9468756ed475247",
+    "aiUse": "fc55f05f6d1f9ae01576358e4d87ecb2f14c349468539e59305b6ffadc9739e5",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:wandering-home-motesstudio": {
+    "description": "6e7189cb5cd2791d8e9307cf99228ecb8eaedc1ed5b97ef9da76bf6f0c90fbf0",
+    "aiUse": "56a4353e39cda3fdf4e6246ae4ba56345e8ceaa24d470c5e0bbd0a0fdee17938",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:sunland-vkaufman": {
+    "description": "dd47c982b2d6a9d05274d027aacfd384669ad2ba5a8422f3410c05a91b8781e0",
+    "aiUse": "f7b8ae879f5159b0ffcdcefed4babf1ba7670a1f63bbe151ea47b3fcfd2a17e1",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:one-more-spire-wowaaa5": {
+    "description": "6cdcec14556e27004567429180f340e1bd0ae5be26b68188d5ed81ccc0326702",
+    "aiUse": "edd22f352d4001373c6060cc2f62e7ea7709cadaf381f3775ff3679fc36243cf",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
   }
 }
