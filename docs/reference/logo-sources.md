@@ -808,10 +808,16 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Godot Game QA | zhang1226578959-prog | creator | [Primary source](https://github.com/zhang1226578959-prog/godot-game-qa/blob/4a7d15b6940fd98442c9c67fe674c7aa68308b3b/LICENSE) | No published project mark | Maintainer name only |
 | Glitchless | The Glitchless authors | creator | [Primary source](https://github.com/glitchless-gg/glitchless/blob/9d91b9d2e6815f66ddbddb82d7a1302755a66ef1/LICENSE) | No published project mark | Maintainer name only |
 | Dialogue QA Evaluator | Khodjaev Khasan | creator | [Primary source](https://github.com/CD-Portfolio/dialogue-qa-evaluator/blob/42fd69e1b6ee83d98606796e2a1738d48bdd55e3/LICENSE) | No published project mark | Maintainer name only |
+| Playcal | RizgarOzan | creator | [Primary source](https://github.com/RizgarOzan/playcal/blob/79378c9f24d6255bc6ed432d05ca82feef1ddb66/LICENSE) | No published project mark | Maintainer name only |
+| Beckett Lite for Godot | Beckett | creator | [Primary source](https://github.com/beckettlab/beckett-godot-mcp/blob/4154ec89477ea719c4a04934e0d019838b2b2d98/LICENSE) | No published project mark | Maintainer name only |
+| Godotwright | laaielichter | creator | [Primary source](https://github.com/laaielichter/Godotwright/blob/3330b6831acbc40a3f644bc93317d3cc174641da/LICENSE) | No published project mark | Maintainer name only |
+| Godot Offstage | Alexey Platkovsky and Godot Offstage contributors | creator | [Primary source](https://github.com/AlexeyPlatkovsky/godot-offstage/blob/4fdd40156b2269e7e58912218058c2ba88a199b2/LICENSE) | No published project mark | Maintainer name only |
+| Playtester | Daniel McCoy Stephenson | creator | [Primary source](https://github.com/Preponderous-Software/playtester/blob/408a4342211207346341c8ac64b82362abd8287c/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
 | CAESR-Bench | The CAESR-Bench Authors | creator | [Primary source](https://github.com/lzhangbj/CAESR-Bench/blob/4fc51f3b66c6c48cb4fabd1ce7436fc5f1ca56ca/LICENSE) | No published project mark | Maintainer name only |
+| BG-100 | BG-100 Contributors | creator | [Primary source](https://github.com/NineAbyss/BG-100/blob/de91a7b8c6318aa5bef72d471854905215a1b745/LICENSE) | No published project mark | Maintainer name only |
 | Tiled | Tiled | brand | [Primary source](https://github.com/mapeditor/tiled) | [Original image](https://github.com/mapeditor.png?size=256) | <code>logos/tiled-e0d04ed07bb5.png</code> |
 | TrenchBroom | TrenchBroom | brand | [Primary source](https://trenchbroom.github.io/) | [Original image](https://trenchbroom.github.io/images/logo.png) | <code>logos/trenchbroom-3e6fa414a1c0.png</code> |
 | ink and Inky | inkle | brand | [Primary source](https://www.inklestudios.com/ink/) | [Original image](https://www.inklestudios.com/ink/img/ink-logo.png) | <code>logos/ink-53ff661a6942.png</code> |
@@ -4064,6 +4070,26 @@ Attribution follows the copyright holder in the pinned original-code MIT license
 
 Attribution follows the pinned author repository and original code license; no project mark or reference asset is adopted.
 
+### Playcal
+
+Attribution follows the pinned original code license and author repository; no project mark or asset is adopted.
+
+### Beckett Lite for Godot
+
+Attribution follows the pinned original code license and author repository; no project mark or asset is adopted.
+
+### Godotwright
+
+Attribution follows the pinned original code license and author repository; no project mark or asset is adopted.
+
+### Godot Offstage
+
+Attribution follows the pinned original code license and author repository; no project mark or asset is adopted.
+
+### Playtester
+
+Attribution follows the pinned original code license and author repository; no project mark or asset is adopted.
+
 ### SWE-Game
 
 The paper credits Shanghai Jiao Tong University alongside five other institutions. This mark comes from the university website and identifies one participating institution.
@@ -4079,6 +4105,10 @@ The paper lists first author Sam Earle at New York University. NYU’s Game Inno
 ### CAESR-Bench
 
 Attribution follows the pinned author repository and original code license; no project mark or reference asset is adopted.
+
+### BG-100
+
+Attribution follows the pinned original code license and author repository; no project mark or asset is adopted.
 
 ### Tiled
 

@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **806 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **811 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -31,7 +31,7 @@ This catalog lists **806 resources** across game engines, assets, coding agents,
 - [4. 2D art & sprites](#2d) — 321 resources
 - [5. 3D assets & animation](#3d) — 160 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 88 resources
+- [7. Game creation & design](#production) — 93 resources
 - [8. Publishing](#publishing) — 27 resources
 
 <a id="agents"></a>
@@ -7118,6 +7118,11 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [Godot Game QA](https://github.com/zhang1226578959-prog/godot-game-qa) · 2026 | Static collision and reachability checks with bounded Godot input and evidence assertions. | Tools & platforms | Testing |
 | [Glitchless](https://github.com/glitchless-gg/glitchless) · 2026 | Game telemetry SDK and development-agent playtest observations. | Tools & platforms | Testing / Runtime AI / Shipping |
 | [Dialogue QA Evaluator](https://github.com/CD-Portfolio/dialogue-qa-evaluator) · 2026 | Deterministic dialogue localization and branching-data checks. | Tools & platforms | Testing |
+| [Playcal](https://github.com/RizgarOzan/playcal) · 2026 | Pre-alpha reproducible playtest calibration and replay probes. | Tools & platforms | Testing |
+| [Beckett Lite for Godot](https://github.com/beckettlab/beckett-godot-mcp) · 2026 | Free Godot editor MCP tools for inspection, edits and runtime observation. | Tools & platforms | Coding / Testing |
+| [Godotwright](https://github.com/laaielichter/Godotwright) · 2026 | Versioned offline Godot API, GDScript review, scene tools and engine QA for coding agents. | Tools & platforms | Coding / Testing |
+| [Godot Offstage](https://github.com/AlexeyPlatkovsky/godot-offstage) · 2026 | Local Godot MCP addon for headless or hidden tests and bounded physics-tick input. | Tools & platforms | Testing |
+| [Playtester](https://github.com/Preponderous-Software/playtester) · 2026 | Profile-based parallel game test sessions and structured reports for Linux or WSL2. | Tools & platforms | Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -7212,6 +7217,36 @@ Tags: `MCP` · `Telemetry` · `Playtesting`. Source reviewed: 2026-12-29. Furthe
 MIT v0.4.0 alpha source checks identifiers, repeated placeholders, translations, glossary and graph reachability or dead ends. Sink-only rules do not prove absence of cycles, and reported label-set F1 is not a mandatory threshold. Exact author Python 3.10–3.12 CI passed; optional local Ollama semantic review is not independently verified. No software, model or dialogue data was run.
 
 Tags: `Localization` · `Dialogue` · `QA`. Source reviewed: 2026-12-29. Further reading: [Pinned source](https://github.com/CD-Portfolio/dialogue-qa-evaluator/tree/42fd69e1b6ee83d98606796e2a1738d48bdd55e3) · [MIT code license](https://github.com/CD-Portfolio/dialogue-qa-evaluator/blob/42fd69e1b6ee83d98606796e2a1738d48bdd55e3/LICENSE) · [Author CI](https://github.com/CD-Portfolio/dialogue-qa-evaluator/actions/runs/52259968193)
+
+**[Playcal](https://github.com/RizgarOzan/playcal)**
+
+Author v0.1.0 pre-alpha CI passed six Python test and synthetic bench/simulation jobs across Windows, Linux and macOS; live Unity editor checks are separately author reported and Unreal is postponed. Checkpoints cover saved files rather than unsaved editor state; replay catches missing marks and early end but not independent System.Random instances. Human pass-rate calibration examples are synthetic, not a real player panel: compare with level-order baseline and preregister thresholds. No software, game, telemetry or model was run.
+
+Tags: `Replay` · `Calibration` · `Playtesting`. Source reviewed: 2026-12-29. Further reading: [Pinned author source](https://github.com/RizgarOzan/playcal/tree/79378c9f24d6255bc6ed432d05ca82feef1ddb66) · [Apache-2.0 original code license](https://github.com/RizgarOzan/playcal/blob/79378c9f24d6255bc6ed432d05ca82feef1ddb66/LICENSE) · [Pinned documentation](https://github.com/RizgarOzan/playcal/blob/79378c9f24d6255bc6ed432d05ca82feef1ddb66/README.md) · [Author CI](https://github.com/RizgarOzan/playcal/actions/runs/51176994276)
+
+**[Beckett Lite for Godot](https://github.com/beckettlab/beckett-godot-mcp)**
+
+Pinned v1.18.0 Lite MIT source exposes 57 free tools; paid Full offers 34 additional tools, including playtest input, assertions, reach and fuzz, which are not part of this free-code claim. The exact author release CI passed; a later main CI failed and is not evidence for this version. GDScript guard does not cover C#, threads and extensions; failure to find a solution is not proof of impossibility. No paid access, installation or runtime was used.
+
+Tags: `Godot` · `MCP` · `Editor inspection`. Source reviewed: 2026-12-29. Further reading: [Pinned author source](https://github.com/beckettlab/beckett-godot-mcp/tree/4154ec89477ea719c4a04934e0d019838b2b2d98) · [MIT original code license](https://github.com/beckettlab/beckett-godot-mcp/blob/4154ec89477ea719c4a04934e0d019838b2b2d98/LICENSE) · [Author release](https://github.com/beckettlab/beckett-godot-mcp/releases/tag/v1.18.0) · [Exact release author CI](https://github.com/beckettlab/beckett-godot-mcp/actions/runs/51923077935)
+
+**[Godotwright](https://github.com/laaielichter/Godotwright)**
+
+Author v0.18.1 exact CI passed eight jobs including Godot 4.3/4.4.1 runtime integration and 4.7.2/4.8 engine tests. Packaged API check ran on Node 24 but was skipped on Node 22. Earlier author Bench run 7 used 168 small 2D tests, all behavioral passes with and without the tool; 84/84 fully typed compared with 71/84 baseline is not improved correctness. Claude-only tasks, tool profiles and caching confound cost comparisons. Third-party assets, engines and dependencies retain separate rights. No package, model or native runtime was run.
+
+Tags: `Godot` · `GDScript` · `MCP`. Source reviewed: 2026-12-29. Further reading: [Pinned author source](https://github.com/laaielichter/Godotwright/tree/3330b6831acbc40a3f644bc93317d3cc174641da) · [MIT original code license](https://github.com/laaielichter/Godotwright/blob/3330b6831acbc40a3f644bc93317d3cc174641da/LICENSE) · [Exact author CI](https://github.com/laaielichter/Godotwright/actions/runs/52086795568) · [Earlier author benchmark documentation](https://github.com/laaielichter/Godotwright/blob/3330b6831acbc40a3f644bc93317d3cc174641da/bench/RESULTS.md)
+
+**[Godot Offstage](https://github.com/AlexeyPlatkovsky/godot-offstage)**
+
+Author v0.2.1 targets Godot 4.8 with node inspection and rendered frames when supported. Exact author CI passes portable Python tests on Windows and Linux, not a complete native engine smoke test. Hidden windows are not sandboxes: --save-dir alone does not isolate user://, all writes must honor it, and autoload or later writes can bypass startup checks. macOS is experimental. No project, user saves, config or native runtime was touched.
+
+Tags: `Godot` · `MCP` · `Physics tick`. Source reviewed: 2026-12-29. Further reading: [Pinned author source](https://github.com/AlexeyPlatkovsky/godot-offstage/tree/4fdd40156b2269e7e58912218058c2ba88a199b2) · [MIT original code license](https://github.com/AlexeyPlatkovsky/godot-offstage/blob/4fdd40156b2269e7e58912218058c2ba88a199b2/LICENSE) · [Author CI](https://github.com/AlexeyPlatkovsky/godot-offstage/actions/runs/51409108621) · [Pinned setup limitations](https://github.com/AlexeyPlatkovsky/godot-offstage/blob/4fdd40156b2269e7e58912218058c2ba88a199b2/docs/setup.md)
+
+**[Playtester](https://github.com/Preponderous-Software/playtester)**
+
+Pinned development version 0.4.1.dev0 uses Xvfb, scripted input and screenshots with optional game-specific state/event probes. Exact author CI passed profile tests, scripted demo smoke and screenshot/automation loop. The experimental screenshot decision engine is explicitly mocked and has no integrated AI model; external agent orchestration and scripted tests are not proof of autonomous play or human validation. Third-party games and system dependencies retain separate terms. No demo, image, game or software was downloaded or run.
+
+Tags: `Parallel playtesting` · `Screenshot probes` · `QA`. Source reviewed: 2026-12-29. Further reading: [Pinned author source](https://github.com/Preponderous-Software/playtester/tree/408a4342211207346341c8ac64b82362abd8287c) · [MIT original code license](https://github.com/Preponderous-Software/playtester/blob/408a4342211207346341c8ac64b82362abd8287c/LICENSE) · [Author CI](https://github.com/Preponderous-Software/playtester/actions/runs/50260531898)
 
 **[Tiled](https://www.mapeditor.org/)**
 

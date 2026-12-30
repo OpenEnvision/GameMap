@@ -223,5 +223,51 @@
     ],
     "year": 2026,
     "verified": "2026-12-29"
+  },
+  {
+    "id": "bg-100",
+    "name": "BG-100",
+    "category": "production",
+    "type": "benchmark",
+    "collection": "research",
+    "summary": "Rule-targeted differential replay for nonvisual board-game engine implementations.",
+    "detail": "Pinned MIT original software provides deterministic differential replay and obligation-weighted Rule Fidelity. Released evaluation documentation lists 10,082 positive-weight vectors and 373,661 checkpoints, distinct from the paper's 9,624 hidden tests. The third-party notice expressly excludes underlying commercial games, game-derived tables and vector content from MIT. Source link only; neither game materials nor vectors were copied or evaluated. No independent run.",
+    "url": "https://github.com/NineAbyss/BG-100",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/NineAbyss/BG-100/tree/de91a7b8c6318aa5bef72d471854905215a1b745"
+      },
+      {
+        "label": "MIT original code license",
+        "url": "https://github.com/NineAbyss/BG-100/blob/de91a7b8c6318aa5bef72d471854905215a1b745/LICENSE"
+      },
+      {
+        "label": "Third-party rights notice",
+        "url": "https://github.com/NineAbyss/BG-100/blob/de91a7b8c6318aa5bef72d471854905215a1b745/THIRD_PARTY_NOTICES.md"
+      },
+      {
+        "label": "Released evaluation documentation",
+        "url": "https://github.com/NineAbyss/BG-100/blob/de91a7b8c6318aa5bef72d471854905215a1b745/evaluation/README.md"
+      },
+      {
+        "label": "Author paper",
+        "url": "https://arxiv.org/abs/2612.34655v1"
+      }
+    ],
+    "tags": [
+      "Rule verification",
+      "Replay",
+      "Benchmark"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-29"
   }
 ]

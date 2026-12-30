@@ -73709,5 +73709,165 @@
         "Report reuse license not established; cite it without reproducing it. Skillset v1.0.0 source is separately MIT; no workflow or model service was run."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2612-34655",
+    "title": "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization",
+    "description": "Tests whether agents implement interdependent board-game rules as nonvisual Python engines, using rule-targeted histories and deterministic differential replay.",
+    "authors": "Peisong Wang, Aochuan Chen, Fangwen Mu, Zhitao Wang, Zinan Zheng, Heng Chang, Jun Zhou, Long Wang, Jia Li",
+    "year": 2026,
+    "publication": "arXiv preprint version 1 (2026)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Stateful rule verification",
+      "Differential replay",
+      "Game digitization"
+    ],
+    "url": "https://arxiv.org/abs/2612.34655v1",
+    "arxivId": "2612.34655",
+    "pdfUrl": "https://arxiv.org/pdf/2612.34655v1",
+    "resourceIds": [
+      "bg-100"
+    ],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2612.34655v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned manuscript",
+        "url": "https://arxiv.org/abs/2612.34655v1"
+      }
+    ],
+    "classification": "Nonvisual game-rule software engineering benchmark, not a rendered game or visual-quality benchmark.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author benchmark code (code license only)",
+          "url": "https://github.com/NineAbyss/BG-100/tree/de91a7b8c6318aa5bef72d471854905215a1b745",
+          "kind": "benchmark",
+          "license": {
+            "status": "open-source",
+            "name": "MIT (original code only)",
+            "url": "https://github.com/NineAbyss/BG-100/blob/de91a7b8c6318aa5bef72d471854905215a1b745/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/abs/2612.34655v1"
+        },
+        {
+          "label": "Pinned author source",
+          "url": "https://github.com/NineAbyss/BG-100/tree/de91a7b8c6318aa5bef72d471854905215a1b745"
+        },
+        {
+          "label": "Original code license",
+          "url": "https://github.com/NineAbyss/BG-100/blob/de91a7b8c6318aa5bef72d471854905215a1b745/LICENSE"
+        },
+        {
+          "label": "Third-party rights notice",
+          "url": "https://github.com/NineAbyss/BG-100/blob/de91a7b8c6318aa5bef72d471854905215a1b745/THIRD_PARTY_NOTICES.md"
+        },
+        {
+          "label": "Released evaluation documentation",
+          "url": "https://github.com/NineAbyss/BG-100/blob/de91a7b8c6318aa5bef72d471854905215a1b745/evaluation/README.md"
+        }
+      ],
+      "notes": [
+        "Paper has the arXiv non-exclusive distribution license. Authors report 100 engine tasks, five-seed rule coverage of 88.2% versus 49.6% untargeted, and 9,624 hidden tests; best Rule Fidelity 31.45/100 and 16% full-suite pass are distinct metrics.",
+        "The subsequently released original software is MIT; commercial underlying games, game-derived tables and test-vector content are explicitly excluded. Released evaluation README lists 10,082 positive-weight vectors and 373,661 checkpoints, not the manuscript test count. No game, rulebook, vectors or benchmark was retrieved or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-40397",
+    "title": "LiveCraft: Benchmarking Long-Horizon Visual Agents in Real-Time Open Worlds",
+    "description": "Evaluates long-horizon visual agents in a continuously running Minecraft world with independent state-based progress verification.",
+    "authors": "Chengxing Xie, Deyao Hong, Erle Zhu, Mingyu Su, Tongkai Yang, Hongning Wang",
+    "year": 2026,
+    "publication": "arXiv preprint version 1 (2026)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "play"
+    ],
+    "topics": [
+      "Real-time visual agents",
+      "Long-horizon interaction",
+      "State-based verification"
+    ],
+    "url": "https://arxiv.org/abs/2611.40397v1",
+    "arxivId": "2611.40397",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40397v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2611.40397v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned manuscript",
+        "url": "https://arxiv.org/abs/2611.40397v1"
+      }
+    ],
+    "classification": "Real-time game-playing agent evaluation in Minecraft, not game authoring or a transferable full-game pass rate.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author benchmark code (code license only)",
+          "url": "https://github.com/livecraft-benchmark/livecraft/tree/947673cdf75551889b9ff5fde6285a6a6e948a99",
+          "kind": "benchmark",
+          "license": {
+            "status": "open-source",
+            "name": "MIT (original code only)",
+            "url": "https://github.com/livecraft-benchmark/livecraft/blob/947673cdf75551889b9ff5fde6285a6a6e948a99/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-29",
+      "evidence": [
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/abs/2611.40397v1"
+        },
+        {
+          "label": "Pinned author source",
+          "url": "https://github.com/livecraft-benchmark/livecraft/tree/947673cdf75551889b9ff5fde6285a6a6e948a99"
+        },
+        {
+          "label": "Original code license",
+          "url": "https://github.com/livecraft-benchmark/livecraft/blob/947673cdf75551889b9ff5fde6285a6a6e948a99/LICENSE"
+        },
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2611.40397v1"
+        }
+      ],
+      "notes": [
+        "Paper has the arXiv non-exclusive distribution license. Authors report eight survival stages, a continuous mainline and 70 maps (20 Lite and 50 additional). Highest Screen-RT stage and Lite-map scores are 30.3 and 10.8 out of 100, not completion percentages. The paused-clock and Basic-tool settings differ from the main real-time screen-only protocol; the reported 1.7–2.7x stage-score gains do not isolate model capability.",
+        "Original code is MIT; Minecraft's terms and community map noncommercial research terms apply separately. No game, map, model, system or verifier was downloaded or run."
+      ]
+    }
   }
 ]

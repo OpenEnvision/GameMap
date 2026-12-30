@@ -8445,5 +8445,59 @@
     "logoSourceUrl": null,
     "notes": "Maintainer attribution follows the original-code license of the pinned author release. No logo or sample asset adopted.",
     "sha256": null
+  },
+  "bg-100": {
+    "organization": "BG-100 Contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/NineAbyss/BG-100/blob/de91a7b8c6318aa5bef72d471854905215a1b745/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the pinned original code license and author repository; no project mark or asset is adopted.",
+    "sha256": null
+  },
+  "playcal": {
+    "organization": "RizgarOzan",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/RizgarOzan/playcal/blob/79378c9f24d6255bc6ed432d05ca82feef1ddb66/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the pinned original code license and author repository; no project mark or asset is adopted.",
+    "sha256": null
+  },
+  "beckett-godot-mcp-lite": {
+    "organization": "Beckett",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/beckettlab/beckett-godot-mcp/blob/4154ec89477ea719c4a04934e0d019838b2b2d98/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the pinned original code license and author repository; no project mark or asset is adopted.",
+    "sha256": null
+  },
+  "godotwright": {
+    "organization": "laaielichter",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/laaielichter/Godotwright/blob/3330b6831acbc40a3f644bc93317d3cc174641da/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the pinned original code license and author repository; no project mark or asset is adopted.",
+    "sha256": null
+  },
+  "godot-offstage": {
+    "organization": "Alexey Platkovsky and Godot Offstage contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/AlexeyPlatkovsky/godot-offstage/blob/4fdd40156b2269e7e58912218058c2ba88a199b2/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the pinned original code license and author repository; no project mark or asset is adopted.",
+    "sha256": null
+  },
+  "preponderous-playtester": {
+    "organization": "Daniel McCoy Stephenson",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Preponderous-Software/playtester/blob/408a4342211207346341c8ac64b82362abd8287c/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the pinned original code license and author repository; no project mark or asset is adopted.",
+    "sha256": null
   }
 }
