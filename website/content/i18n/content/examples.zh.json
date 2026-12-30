@@ -11789,5 +11789,205 @@
       "查看作者文档及真实局内原图。",
       "观察虚构谜题关卡与提示；未独立运行、安装游戏或获取音频。"
     ]
+  },
+  "example:the-crystal-maze-idmah": {
+    "description": "可沿多轴探索的虚构三维程序化迷宫谜题，并有收集星星模式。",
+    "aiUse": "作者标注 AI Assisted Code；模型、贡献范围和引擎均未明确。",
+    "steps": [
+      "查阅作者页面及作者公开的真实游戏画面。",
+      "观察虚构游戏局内状态；未独立运行、下载游戏包或获取音频。"
+    ]
+  },
+  "example:plop-it-lobomotor": {
+    "description": "可旋转三维方块簇的空间消除谜题，作者说明有100个关卡。",
+    "aiUse": "作者标注 AI Assisted Code；具体模型和贡献范围未明确。",
+    "steps": [
+      "查阅作者页面及作者公开的真实游戏画面。",
+      "观察虚构游戏局内状态；未独立运行、下载游戏包或获取音频。"
+    ]
+  },
+  "example:3d-arrow-ball": {
+    "description": "等距三维渲染的平面路线谜题，包含箭头板和滚动球；作者称有40个主关卡。",
+    "aiUse": "作者标注 AI Assisted Code 和 Text；模型、实现和贡献范围未明确。",
+    "steps": [
+      "查阅作者页面及作者公开的真实游戏画面。",
+      "观察虚构游戏局内状态；未独立运行、下载游戏包或获取音频。"
+    ]
+  },
+  "example:marble-garble": {
+    "description": "三维渲染的程序化滚珠谜题，作者描述有50关；所见为平面格盘，保守归入二维玩法。",
+    "aiUse": "作者明确 Gemini AI 和 Claude AI 技术协助，使用 Three.js/WebGL 并有程序化关卡；具体模型版本及分工未知。",
+    "steps": [
+      "查阅作者页面及作者公开的真实游戏画面。",
+      "观察虚构游戏局内状态；未独立运行、下载游戏包或获取音频。"
+    ]
+  },
+  "example:tidal-genesis": {
+    "description": "虚构星球上的三维谜题模拟，包含游戏物件放置与场景进度。",
+    "aiUse": "作者标注 AI Assisted Code、Graphics 和 Text；具体模型和贡献范围未知。",
+    "steps": [
+      "查阅作者页面及作者公开的真实游戏画面。",
+      "观察虚构游戏局内状态；未独立运行、下载游戏包或获取音频。"
+    ]
+  },
+  "example:the-whispering-gate-prologue": {
+    "description": "虚构三维叙事冒险序章，包含环境谜题及不同视角。",
+    "aiUse": "作者标注 AI Assisted Code、Graphics、Sounds 和 Text，使用 Unity；具体模型及实现贡献未明确。",
+    "steps": [
+      "查阅作者页面及作者公开的真实游戏画面。",
+      "观察虚构游戏局内状态；未独立运行、下载游戏包或获取音频。"
+    ]
+  },
+  "example:cube-puzzle-simulator": {
+    "description": "早期空间谜题原型，以可旋转三维方块呈现水彩插图。",
+    "aiUse": "作者标注 AI Assisted Code、Graphics、Sounds 和 Text，并标记 Godot；具体模型及贡献范围未知。",
+    "steps": [
+      "查阅作者页面及作者公开的真实游戏画面。",
+      "观察虚构游戏局内状态；未独立运行、下载游戏包或获取音频。"
+    ]
+  },
+  "example:yorick-life-reaper": {
+    "description": "虚构三维沙盒探索与世界修复原型，包含风格化地形及区域进度。",
+    "aiUse": "作者标注 AI Assisted Code、Graphics、Sounds 和 Text，使用 Three.js；具体模型和贡献范围未知。",
+    "steps": [
+      "查阅作者页面及作者公开的真实游戏画面。",
+      "观察虚构游戏局内状态；未独立运行、下载游戏包或获取音频。"
+    ]
+  },
+  "example:solstice-terraces": {
+    "description": "虚构等距岛屿建造六边格谜题，具有分层视觉景观及有限地块放置；保守归入平面玩法。",
+    "aiUse": "作者标注 AI Assisted Code、Graphics、Sounds 和 Text，并标记 Three.js；具体模型和贡献范围未知。",
+    "steps": [
+      "查阅作者页面及作者公开的真实游戏画面。",
+      "观察虚构游戏局内状态；未独立运行、下载游戏包或获取音频。"
+    ]
+  },
+  "example:timbersack": {
+    "description": "虚构三维玩具积木沙盒，可摆放微缩木质零件及景物；不声称存在目标或已通关。",
+    "aiUse": "作者明确 Codex 辅助游戏代码和文本、Tripo Studio 生成源三维模型；贡献范围和具体模型版本未知。",
+    "steps": [
+      "查阅作者页面及作者公开的真实游戏画面。",
+      "观察虚构游戏局内状态；未独立运行、下载游戏包或获取音频。"
+    ]
+  },
+  "example:the-gilded-needle": {
+    "description": "虚构裁缝店游戏，以三维工坊场景呈现平面手工交互界面。",
+    "aiUse": "作者标注 AI Assisted Code；具体模型和贡献范围未知。",
+    "steps": [
+      "查阅作者页面及作者公开的真实游戏画面。",
+      "观察虚构游戏局内状态；未独立运行、下载游戏包或获取音频。"
+    ]
+  },
+  "example:smash-bay": {
+    "description": "虚构卡通三维羽球游戏，吉祥物角色与作者描述的空中游戏交互；作者公开的正常比赛画面。",
+    "aiUse": "作者明确 AI coding assistants 用于游戏代码和文本，角色、球场和特效由游戏脚本生成；具体模型与贡献范围未知。",
+    "steps": [
+      "查阅作者页面及作者公开的真实游戏画面。",
+      "观察虚构游戏局内状态；未独立运行、下载游戏包或获取音频。"
+    ]
+  },
+  "example:escape-room-zoomygames": {
+    "description": "虚构三维室内探索谜题，具有点击式空间导航与物件交互。",
+    "aiUse": "作者明确 AI 辅助代码与文本；模型与程度未说明。作者描述真实三维游戏房间、靠近和离开物件以及三维查看游戏道具，列出 Three.js 库。",
+    "steps": [
+      "查阅作者页面及作者公开的真实游戏画面。",
+      "观察虚构游戏局内状态；未独立运行、下载游戏包或获取音频。"
+    ]
+  },
+  "example:little-caveman": {
+    "description": "虚构第三人称三维平台冒险原型，包含风格化洞穴环境与卡通角色。",
+    "aiUse": "作者标注 AI Assisted Code、Graphics 和 Sounds；具体模型、引擎及贡献范围未明确。",
+    "steps": [
+      "查阅作者页面及作者公开的真实游戏画面。",
+      "观察虚构游戏局内状态；未独立运行、下载游戏包或获取音频。"
+    ]
+  },
+  "example:magneto-rescue": {
+    "description": "虚构平面方块谜题，包含三维渲染的磁铁主题游戏物件与目标区域。",
+    "aiUse": "作者明确 AI 工具辅助编程及设计迭代，而核心系统、机制和关卡由作者设计与实现；使用 Unity、Blender，具体 AI 工具及贡献范围未知。",
+    "steps": [
+      "查阅作者页面及作者公开的真实游戏画面。",
+      "观察虚构游戏局内状态；未独立运行、下载游戏包或获取音频。"
+    ]
+  },
+  "example:one-more-shift": {
+    "description": "虚构工厂管理谜题模拟游戏，在俯视平面棋盘中呈现彩色三维渲染游戏对象及计时资源目标。",
+    "aiUse": "作者Drabarus声明AI辅助代码与图形类别；具体模型及贡献程度未知。作者标注Godot。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与可见界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:yarn-snake": {
+    "description": "风格化三维贪吃蛇街机游戏，在圆角立方体表面开展虚拟收集与季节关卡挑战。",
+    "aiUse": "作者ORALYN说明以Three.js和Claude辅助构建单文件HTML5游戏；具体模型未知。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与可见界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:neon-city-ballers": {
+    "description": "虚构霓虹城市三维篮球街机游戏，呈现虚拟篮筐、篮球交互及比分界面。",
+    "aiUse": "作者Taars.ai声明AI辅助代码类别；具体模型及贡献程度未知。作者标注Unity。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与可见界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:gravi-sling": {
+    "description": "风格化虚构三维太空配送街机游戏，含体素环境与虚拟导航挑战。",
+    "aiUse": "作者Freeeazy声明AI辅助代码类别；具体模型及贡献程度未知。作者标注Unity。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与可见界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:flip-shop": {
+    "description": "虚构第一人称三维商店模拟游戏，含游戏对象修复进度与房间探索。",
+    "aiUse": "作者HarrisonScott声明AI辅助代码与图形类别，具体模型及程度未知。作者标注Godot，描述第一人称空间探索与互动复原对象。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与可见界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:future-racing": {
+    "description": "虚构单人三维街机竞速游戏，含风格化未来赛车及虚拟赛道。",
+    "aiUse": "作者Narraxo明确说明生成式AI辅助编程、程序化场景构建、界面文字与英语德语本地化；并确认截图取自游戏，具体模型未知。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与可见界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:mindcraft-demo": {
+    "description": "三维空间谜题，操控矩形方块穿越微缩虚拟关卡。",
+    "aiUse": "作者AI Assisted Code类别，具体模型和占比未知。作者明确以Bloxorz为灵感，而非Minecraft。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与可见界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:jelly-cube": {
+    "description": "立体落块谜题，含空间堆叠和下一块预览。",
+    "aiUse": "作者Tarcísio Rezende与Paulo Abreu披露AI Assisted Code和Graphics类别，模型未知。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与可见界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:ornamental": {
+    "description": "在虚构限时挑战中恢复立体节日树装饰的记忆谜题。",
+    "aiUse": "作者Christian Nava披露AI Assisted Code和Graphics类别，Unity；模型及贡献范围未知。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与可见界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:brkrs": {
+    "description": "具有公开规格优先Rust/Bevy学习流程的平面打砖块游戏。",
+    "aiUse": "作者cleder明确说明规格优先及AI辅助代理编程实验，3D物理限制在平面。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与可见界面；未独立运行、安装游戏或获取音频。"
+    ]
   }
 }
