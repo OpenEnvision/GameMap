@@ -492,6 +492,20 @@
 | godot-kit | Christian Correa | 维护者 | [一手来源](https://github.com/someamount2190/godot-kit/blob/963e7750133c27395c403dbcb456e3279f43258e/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Aether · WebGL2 Game Engine | Jo Bendik Westbye | 维护者 | [一手来源](https://github.com/jobendik/GameEngine/blob/90d3ae101fc60e308176cca6e19d179ca77915ef/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Toyxyz Blender Retargeter | Toyxyz | 维护者 | [一手来源](https://github.com/toyxyz/toyxyz-blender-retargeter/blob/2cac8aafc4ca019fbc05b57d1b0644b1e67398c1/blender_manifest.toml) | 仅署名维护者 | 仅显示维护者名称 |
+| Mirage · code-only world engine | 灰叔 Racso and Mirage contributors | 维护者 | [一手来源](https://github.com/paraldaMeta/mirage-engine/blob/51b00c3f99caff54e292244912238d10c441adfa/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Threedog.js | penstic | 维护者 | [一手来源](https://github.com/penstic123-code/Threedog.js-Game-Engine/blob/18c3776e28732efc0c2fc87ecd855daec9b342f0/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| ForgeAgent | Daniel Rodriguez Aires | 维护者 | [一手来源](https://github.com/dannroda/forge-agent/blob/82cddbf3c960a6aa6aa988e0efa4009b492e34e2/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Funplay | Funplay contributors | 维护者 | [一手来源](https://github.com/FunplayAI/Funplay/blob/ff3e9811ec8459ea66d0990906748196840ee979/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Verteron Engine | bbalazs2002 | 维护者 | [一手来源](https://github.com/bbalazs2002/Verteron-Engine/blob/06b789fba87dcefac053b44c603e251af5a45252/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Geode | Sean Beck | 维护者 | [一手来源](https://github.com/spcbeck/geode/blob/d42ddb8e874616c285a88452ec8fc912e2927459/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| godot-replay | Kirill Bredikhin | 维护者 | [一手来源](https://github.com/kirillito/godot-replay/blob/e96c4519ea9cd5899b2b582f33fff75ee012e29a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Asset Witness | Amazon-Dev12345 | 维护者 | [一手来源](https://github.com/Amazon-Dev12345/godot-asset-witness/blob/ebf3cae425d08946e56d4ea0977f995e067a58fa/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| glTF Game Dev Kit | Pierre Jochem | 维护者 | [一手来源](https://github.com/pierrejochem/gltf-gamedev-kit/blob/8479fd4f0b1336ab99bda6ce70f6c9d85c6e8d03/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Keyframe.it Studio | Keyframe.it | 维护者 | [一手来源](https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Buildalon unity-test-summary | Virtual Maker Corporation | 维护者 | [一手来源](https://github.com/buildalon/unity-test-summary/blob/f257346f1589a629f8606749b15077884ce54c4b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| playtest-lab | mhwangbo and playtest-lab contributors | 维护者 | [一手来源](https://github.com/miandbits/playtest-lab/blob/748837bde3ee62e9135390a1bf3e811de49f9b16/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| godot-agent-testing | flologix inc | 维护者 | [一手来源](https://github.com/Marv-Agent/godot-agent-testing/blob/3fc13ff00b5865a1d884f6f86f52a926047d61eb/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Pliant | The Pliant contributors | 维护者 | [一手来源](https://github.com/CommonCapital/Pliant/blob/e147b04b3a3d5163bdcbbcc9295b4778fe3e554a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2430,3 +2444,59 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Toyxyz Blender Retargeter
 
 依据固定 Blender 扩展清单署名维护者 Toyxyz，不推断真实身份；软件 GPL-3.0-or-later 与源动画及骨骼素材权利分别保留，不采用标志或资产。
+
+### Mirage · code-only world engine
+
+依据固定 MIT 源码许可证原样署名 灰叔 Racso and Mirage contributors；不推断真实身份。assets 与 neon-district 的 BSL 1.1 和第三方权利独立，不采用标志或任何素材。
+
+### Threedog.js
+
+依据固定 MIT 许可证原样署名 penstic，不推断真实身份；第三方依赖及素材权利独立，不采用标志或资产。
+
+### ForgeAgent
+
+依据固定 MIT 许可证原样署名 Daniel Rodriguez Aires，不推断真实身份；第三方依赖及素材权利独立，不采用标志或资产。
+
+### Funplay
+
+依据固定 MIT 许可证原样署名 Funplay contributors，不推断真实身份；第三方依赖及素材权利独立，不采用标志或资产。
+
+### Verteron Engine
+
+依据固定 MIT 许可证原样署名 bbalazs2002，不推断真实身份；第三方依赖及素材权利独立，不采用标志或资产。
+
+### Geode
+
+依据固定 MIT 许可证原样署名 Sean Beck，不推断真实身份；第三方依赖及素材权利独立，不采用标志或资产。
+
+### godot-replay
+
+依据固定 MIT 许可证原样署名 Kirill Bredikhin，不推断真实身份；第三方依赖、内容及素材权利独立，不采用标志或资产。
+
+### Godot Asset Witness
+
+依据固定 MIT 许可证原样署名 Amazon-Dev12345，不推断真实身份；第三方依赖、内容及素材权利独立，不采用标志或资产。
+
+### glTF Game Dev Kit
+
+依据固定 MIT 许可证原样署名 Pierre Jochem，不推断真实身份；第三方依赖、内容及素材权利独立，不采用标志或资产。
+
+### Keyframe.it Studio
+
+依据固定 MIT 许可证原样署名 Keyframe.it，不推断真实身份；第三方依赖、内容及素材权利独立，不采用标志或资产。
+
+### Buildalon unity-test-summary
+
+依据固定 MIT 许可证原样署名 Virtual Maker Corporation，不推断真实身份；第三方依赖、内容及素材权利独立，不采用标志或资产。
+
+### playtest-lab
+
+依据固定 MIT 许可证原样署名 mhwangbo and playtest-lab contributors，不推断真实身份；第三方依赖、内容及素材权利独立，不采用标志或资产。
+
+### godot-agent-testing
+
+依据固定 MIT 许可证原样署名 flologix inc，不推断真实身份；第三方依赖、内容及素材权利独立，不采用标志或资产。
+
+### Pliant
+
+依据固定 MIT 许可证原样署名 The Pliant contributors，不推断真实身份；第三方引用及内容权利独立，不采用标志或素材。

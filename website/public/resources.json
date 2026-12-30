@@ -2810,6 +2810,243 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "mirage-engine-paraldameta",
+    "name": "Mirage · code-only world engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Code-authored three.js virtual worlds with modular agent workflows and scripted scene checks, packaging and experimental animation.",
+    "detail": "Pinned private workspace 1.0.0, Node 22+, not published to npm. Author CI 43388740144 succeeded on Ubuntu and macOS for Node, package, example-build and tool checks; software-GL job tested two authored example builds, artifact upload skipped. Separate GPU acceptance 43388740024 was explicitly skipped; Pages 43388740028 succeeded separately. Author reports desktop Apple silicon testing, but real Safari, phones and integrated GPUs unmeasured; recent vegetation/character work awaits test-machine review. Animation is experimental and opt-in. Original engine source MIT; assets package 1.0.0 and neon-district example separately BSL 1.1, not open source. Its production-use grant covers personal individual use, non-commercial use, or an organization including affiliates totaling at most three people including employees, part-time staff and contractors, and excludes competing products/services under the stated terms. The exact 1.0.0 license specifies 2030-11-12 change date and Apache-2.0 change license. This is a report of that license, not a blanket permission for commercial use or the entire project. Third-party content and dependencies remain separately licensed. No world, source scripts, native or browser runtime, audio, asset, account or service executed or accessed beyond text review.",
+    "url": "https://github.com/paraldaMeta/mirage-engine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/paraldaMeta/mirage-engine/tree/51b00c3f99caff54e292244912238d10c441adfa"
+      },
+      {
+        "label": "Pinned engine source license",
+        "url": "https://github.com/paraldaMeta/mirage-engine/blob/51b00c3f99caff54e292244912238d10c441adfa/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/paraldaMeta/mirage-engine/blob/51b00c3f99caff54e292244912238d10c441adfa/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/paraldaMeta/mirage-engine/blob/51b00c3f99caff54e292244912238d10c441adfa/package.json"
+      },
+      {
+        "label": "Pinned docs/animation.md",
+        "url": "https://github.com/paraldaMeta/mirage-engine/blob/51b00c3f99caff54e292244912238d10c441adfa/docs/animation.md"
+      },
+      {
+        "label": "Pinned packages/tools/src/playtest.mjs",
+        "url": "https://github.com/paraldaMeta/mirage-engine/blob/51b00c3f99caff54e292244912238d10c441adfa/packages/tools/src/playtest.mjs"
+      },
+      {
+        "label": "Pinned packages/assets/LICENSE",
+        "url": "https://github.com/paraldaMeta/mirage-engine/blob/51b00c3f99caff54e292244912238d10c441adfa/packages/assets/LICENSE"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/paraldaMeta/mirage-engine/actions/runs/43388740144"
+      },
+      {
+        "label": "Exact GPU acceptance (skipped)",
+        "url": "https://github.com/paraldaMeta/mirage-engine/actions/runs/43388740024"
+      },
+      {
+        "label": "Exact Pages workflow",
+        "url": "https://github.com/paraldaMeta/mirage-engine/actions/runs/43388740028"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "Virtual world authoring",
+      "Scene checks",
+      "Game engine"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "threedog-js",
+    "name": "Threedog.js",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A Three.js game engine with agent-oriented authoring, scene systems and browser validation.",
+    "detail": "Pinned engine package 4.0.1; Node 20.19.x or 22.12+ declared. Author CI 52512751562 completed static checks, core browser smoke, asset lifetime/backend selection, asset optimization and build; audit workflow/decision-record step skipped. Browser WebGPU/WebGL2 fallback and separate Windows native backend are author designs, not verified parity or independent real GPU/runtime performance. Native SDKs and dependencies have their own notices; Three.js-derived backend helpers retain upstream rights. MIT original code only; AI-generated branding and separately credited demo content are not adopted. No engine, native packages, games, audio, images, assets or agent operations executed.",
+    "url": "https://github.com/penstic123-code/Threedog.js-Game-Engine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/penstic123-code/Threedog.js-Game-Engine/tree/18c3776e28732efc0c2fc87ecd855daec9b342f0"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/penstic123-code/Threedog.js-Game-Engine/blob/18c3776e28732efc0c2fc87ecd855daec9b342f0/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/penstic123-code/Threedog.js-Game-Engine/blob/18c3776e28732efc0c2fc87ecd855daec9b342f0/README.md"
+      },
+      {
+        "label": "Pinned packages/engine/package.json",
+        "url": "https://github.com/penstic123-code/Threedog.js-Game-Engine/blob/18c3776e28732efc0c2fc87ecd855daec9b342f0/packages/engine/package.json"
+      },
+      {
+        "label": "Pinned docs/architecture.md",
+        "url": "https://github.com/penstic123-code/Threedog.js-Game-Engine/blob/18c3776e28732efc0c2fc87ecd855daec9b342f0/docs/architecture.md"
+      },
+      {
+        "label": "Pinned packages/native/THIRD_PARTY_NOTICES.md",
+        "url": "https://github.com/penstic123-code/Threedog.js-Game-Engine/blob/18c3776e28732efc0c2fc87ecd855daec9b342f0/packages/native/THIRD_PARTY_NOTICES.md"
+      },
+      {
+        "label": "Pinned packages/native/src/NativeBackend.js",
+        "url": "https://github.com/penstic123-code/Threedog.js-Game-Engine/blob/18c3776e28732efc0c2fc87ecd855daec9b342f0/packages/native/src/NativeBackend.js"
+      },
+      {
+        "label": "Exact author CI workflow",
+        "url": "https://github.com/penstic123-code/Threedog.js-Game-Engine/actions/runs/52512751562"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "Game engine",
+      "Agent development",
+      "Browser rendering"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "verteron-engine",
+    "name": "Verteron Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A web-based game engine and visual editor with C++/WASM game modules, WebGPU and author CI covering compiler, editor and export paths.",
+    "detail": "Pinned CMake version 0.4.0, C++20. Author CI 52809027872 completed five jobs: server memory/PostgreSQL checks, compiler service smoke, GPU-less native GCC tests, sanitizer/leak checks, and Web/Emscripten with software WebGPU headless render/editor checks, save/reload, starter code hot-load and web export fixtures. README's M4-next statement is older than the pinned WORKLOG: M4/M5 complete with manual browser checks open; M8 remains in progress, some SDK/UI features unreleased. Native GPU backend disabled by default; success is not real-hardware GPU or independent playability proof. Original MIT and dependencies separate; no compiler service, container, editor, native/web game, projects or media executed.",
+    "url": "https://github.com/bbalazs2002/Verteron-Engine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/bbalazs2002/Verteron-Engine/tree/06b789fba87dcefac053b44c603e251af5a45252"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/bbalazs2002/Verteron-Engine/blob/06b789fba87dcefac053b44c603e251af5a45252/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/bbalazs2002/Verteron-Engine/blob/06b789fba87dcefac053b44c603e251af5a45252/README.md"
+      },
+      {
+        "label": "Pinned CMakeLists.txt",
+        "url": "https://github.com/bbalazs2002/Verteron-Engine/blob/06b789fba87dcefac053b44c603e251af5a45252/CMakeLists.txt"
+      },
+      {
+        "label": "Pinned docs/WORKLOG.md",
+        "url": "https://github.com/bbalazs2002/Verteron-Engine/blob/06b789fba87dcefac053b44c603e251af5a45252/docs/WORKLOG.md"
+      },
+      {
+        "label": "Exact author CI workflow",
+        "url": "https://github.com/bbalazs2002/Verteron-Engine/actions/runs/52809027872"
+      }
+    ],
+    "tags": [
+      "C++",
+      "WebAssembly",
+      "WebGPU",
+      "Engine editor"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "pliant-softbody",
+    "name": "Pliant",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A lightweight C++20 virtual cloth and soft-body simulation library for game and animation visual effects.",
+    "detail": "Pinned CMake version 0.1.0; substantive implementation source and MIT license reviewed. Exact author CI 52254090299 completed five jobs: Windows, Linux, macOS, sanitizers and single precision, each with CMake build and CTest. Author documents limited collision coverage, no two-way collider response, single-thread execution and precision tradeoffs. Repeatability is for identical build and inputs, not bitwise cross-compiler or cross-machine proof. Author single-thread Apple silicon performance table is setup-specific, not actual frame-rate or universal engine validation. Non-AI virtual animation/visual effects library, no own renderer. No independent simulation, real physical validation, tool, hardware, audio, models, data, demo or media executed/acquired.",
+    "url": "https://github.com/CommonCapital/Pliant",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/CommonCapital/Pliant/tree/e147b04b3a3d5163bdcbbcc9295b4778fe3e554a"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/CommonCapital/Pliant/blob/e147b04b3a3d5163bdcbbcc9295b4778fe3e554a/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/CommonCapital/Pliant/blob/e147b04b3a3d5163bdcbbcc9295b4778fe3e554a/README.md"
+      },
+      {
+        "label": "Pinned CMakeLists.txt",
+        "url": "https://github.com/CommonCapital/Pliant/blob/e147b04b3a3d5163bdcbbcc9295b4778fe3e554a/CMakeLists.txt"
+      },
+      {
+        "label": "Pinned include/pliant/pliant.hpp",
+        "url": "https://github.com/CommonCapital/Pliant/blob/e147b04b3a3d5163bdcbbcc9295b4778fe3e554a/include/pliant/pliant.hpp"
+      },
+      {
+        "label": "Pinned src/world.cpp",
+        "url": "https://github.com/CommonCapital/Pliant/blob/e147b04b3a3d5163bdcbbcc9295b4778fe3e554a/src/world.cpp"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/CommonCapital/Pliant/actions/runs/52254090299"
+      }
+    ],
+    "tags": [
+      "Soft-body visual effects",
+      "Virtual cloth",
+      "C++",
+      "Game physics library"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
     "id": "unreal-sun-temple-streaming",
     "name": "Unreal Engine · Stream the Sun Temple patio",
     "category": "engines",
@@ -22515,6 +22752,140 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "geode-asset-pipeline",
+    "name": "Geode",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A Crystal-based game asset pipeline orchestrator with manifest dependencies, target-specific import checks and CI budget/diff gates.",
+    "detail": "Pinned shard 0.14.0, Crystal 1.22+. Author CI 51420332770 passed format/Ameba and Linux/macOS spec/build jobs; cached Ameba compilation and cross-platform dependency install steps were skipped as appropriate. Author Release 51420332949 succeeded separately. Author 260 cooked-asset benchmark is their specific workflow, not general game or independent performance. Companion libraries and native dependencies retain separate licenses. Source-only focus is virtual geometry, image-material imports and asset inventory validation; optional audio, arbitrary exec adapters, project writes and external providers not used. No assets, audio, executables, project, Godot import, service or pipeline run.",
+    "url": "https://github.com/spcbeck/geode",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/spcbeck/geode/tree/d42ddb8e874616c285a88452ec8fc912e2927459"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/spcbeck/geode/blob/d42ddb8e874616c285a88452ec8fc912e2927459/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/spcbeck/geode/blob/d42ddb8e874616c285a88452ec8fc912e2927459/README.md"
+      },
+      {
+        "label": "Pinned shard.yml",
+        "url": "https://github.com/spcbeck/geode/blob/d42ddb8e874616c285a88452ec8fc912e2927459/shard.yml"
+      },
+      {
+        "label": "Pinned docs/ci-guide.md",
+        "url": "https://github.com/spcbeck/geode/blob/d42ddb8e874616c285a88452ec8fc912e2927459/docs/ci-guide.md"
+      },
+      {
+        "label": "Pinned src/geode.cr",
+        "url": "https://github.com/spcbeck/geode/blob/d42ddb8e874616c285a88452ec8fc912e2927459/src/geode.cr"
+      },
+      {
+        "label": "Pinned src/geode/cli_main.cr",
+        "url": "https://github.com/spcbeck/geode/blob/d42ddb8e874616c285a88452ec8fc912e2927459/src/geode/cli_main.cr"
+      },
+      {
+        "label": "Exact author CI workflow",
+        "url": "https://github.com/spcbeck/geode/actions/runs/51420332770"
+      },
+      {
+        "label": "Exact author Release workflow",
+        "url": "https://github.com/spcbeck/geode/actions/runs/51420332949"
+      }
+    ],
+    "tags": [
+      "Asset pipeline",
+      "Godot",
+      "glTF",
+      "Import validation",
+      "CI asset budgets"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "keyframe-it-studio",
+    "name": "Keyframe.it Studio",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Browser-based game art and animation tools for rig editing, sprite sheets and mesh/animation exports.",
+    "detail": "Pinned private package 0.1.0. Exact author CI 50643639671 completed type checks, Vitest, schema, build and Chromium Playwright; registry publication 50643639733 succeeded separately. Author initial release audit reports 216 editor/unit tests passed, 24 fixture-dependent skipped and 14 MCP connector tests passed; mocked feedback/share delivery, no paid model generation and no comprehensive security audit or cross-platform build determinism. Root MIT covers owner-confirmed original code/artwork only; Sprout Bot CC0, official Spine vendor runtimes, third-party components and branding rights separate. No provider keys, hosted feedback/shares, user projects, official runtime assets, models, media or browser/editor execution used.",
+    "url": "https://github.com/kendall8388/Keyframe-it",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/kendall8388/Keyframe-it/tree/99a48c8165aa5bf705e6a66d001ff28a1ff852b6"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/package.json"
+      },
+      {
+        "label": "Pinned LICENSE-SCOPE.md",
+        "url": "https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/LICENSE-SCOPE.md"
+      },
+      {
+        "label": "Pinned THIRD_PARTY_NOTICES.md",
+        "url": "https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/THIRD_PARTY_NOTICES.md"
+      },
+      {
+        "label": "Pinned RELEASE-AUDIT.md",
+        "url": "https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/RELEASE-AUDIT.md"
+      },
+      {
+        "label": "Pinned ASSETS_LICENSE.md",
+        "url": "https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/ASSETS_LICENSE.md"
+      },
+      {
+        "label": "Exact author CI workflow",
+        "url": "https://github.com/kendall8388/Keyframe-it/actions/runs/50643639671"
+      },
+      {
+        "label": "Exact author Publish to MCP Registry workflow",
+        "url": "https://github.com/kendall8388/Keyframe-it/actions/runs/50643639733"
+      }
+    ],
+    "tags": [
+      "Skeletal animation",
+      "Game art",
+      "Sprite sheets",
+      "Asset export"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
     "id": "blender",
     "name": "Blender",
     "category": "3d",
@@ -33282,6 +33653,299 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "forgeagent",
+    "name": "ForgeAgent",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A Godot editor-side ACP coding-agent client with bounded project editing and playtest regression evidence.",
+    "detail": "Pinned plugin 0.8.13 (author field DTO); actual plugin source and progress documentation reviewed. Author reports Godot 4.7.2, 4.8 stable and .NET 4.7.2; historical progress documents beta builds and narrower checks, with continued feature review. Native extension testing is Linux only; Windows/macOS hand verification and some Antigravity details remain open; other ACP agents not verified. Exact push workflow lookup returned zero runs. AnvilMcp is a separate repository/dependency with separate terms. MIT original code. No agent, editor, project mutation, native extension, external account, shell action, game or media executed or acquired.",
+    "url": "https://github.com/dannroda/forge-agent",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/dannroda/forge-agent/tree/82cddbf3c960a6aa6aa988e0efa4009b492e34e2"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/dannroda/forge-agent/blob/82cddbf3c960a6aa6aa988e0efa4009b492e34e2/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/dannroda/forge-agent/blob/82cddbf3c960a6aa6aa988e0efa4009b492e34e2/README.md"
+      },
+      {
+        "label": "Pinned addons/forge_agent/plugin.cfg",
+        "url": "https://github.com/dannroda/forge-agent/blob/82cddbf3c960a6aa6aa988e0efa4009b492e34e2/addons/forge_agent/plugin.cfg"
+      },
+      {
+        "label": "Pinned addons/forge_agent/plugin.gd",
+        "url": "https://github.com/dannroda/forge-agent/blob/82cddbf3c960a6aa6aa988e0efa4009b492e34e2/addons/forge_agent/plugin.gd"
+      },
+      {
+        "label": "Pinned docs/progress.md",
+        "url": "https://github.com/dannroda/forge-agent/blob/82cddbf3c960a6aa6aa988e0efa4009b492e34e2/docs/progress.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "ACP",
+      "Editor QA",
+      "Playtest evidence"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "funplay-workbench",
+    "name": "Funplay",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A local-first desktop agent workbench for game projects with engine-aware adapter contracts and verification scaffolding.",
+    "detail": "Pinned private Electron package 0.4.0; concrete engine-adapter contract source reviewed. Author describes real adapter paths for Unity, Cocos Creator 3, Cocos4 CLI and Godot, a generic Web project inspector, and an Unreal contract stub returning unsupported responses. Author runtime tests and deterministic E2E fixtures are not normal engine playtests. Exact push workflow lookup returned zero runs. Original MIT, third-party bridges, host engines, models, services and generated assets have separate terms. No account, credentials, native application, project edits, shell, game or audio/media/model generation executed or acquired.",
+    "url": "https://github.com/FunplayAI/Funplay",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/FunplayAI/Funplay/tree/ff3e9811ec8459ea66d0990906748196840ee979"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/FunplayAI/Funplay/blob/ff3e9811ec8459ea66d0990906748196840ee979/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/FunplayAI/Funplay/blob/ff3e9811ec8459ea66d0990906748196840ee979/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/FunplayAI/Funplay/blob/ff3e9811ec8459ea66d0990906748196840ee979/package.json"
+      },
+      {
+        "label": "Pinned electron/main/agent-platform/engine-adapters.ts",
+        "url": "https://github.com/FunplayAI/Funplay/blob/ff3e9811ec8459ea66d0990906748196840ee979/electron/main/agent-platform/engine-adapters.ts"
+      }
+    ],
+    "tags": [
+      "Game development",
+      "Agent workbench",
+      "Engine adapters",
+      "Runtime diagnostics"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-replay-kirillito",
+    "name": "godot-replay",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Debug-build replay bundles with fixed-tick input, state checkpoints and divergence reporting for Godot regression testing.",
+    "detail": "Pinned source contains a headless replay tool and example test project. Author describes Godot 4 debug/development only; raw mouse positions and key/joypad events are not recorded, text only through explicit submission, held real input can mix with replay, no network, release-build or cross-version support, and cross-machine determinism unmeasured. Exact push CI lookup returned zero runs. Example synthetic regression and separate gdUnit4 dependency are not independent gameplay confirmation. Original MIT code; replay snapshots, notes, screenshots and logs require their own permission and data handling. No real or example bundles, logs, screenshots, personal information, game, process, external service or code executed/acquired.",
+    "url": "https://github.com/kirillito/godot-replay",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/kirillito/godot-replay/tree/e96c4519ea9cd5899b2b582f33fff75ee012e29a"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/kirillito/godot-replay/blob/e96c4519ea9cd5899b2b582f33fff75ee012e29a/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/kirillito/godot-replay/blob/e96c4519ea9cd5899b2b582f33fff75ee012e29a/README.md"
+      },
+      {
+        "label": "Pinned addons/godot_replay/tools/replay.py",
+        "url": "https://github.com/kirillito/godot-replay/blob/e96c4519ea9cd5899b2b582f33fff75ee012e29a/addons/godot_replay/tools/replay.py"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Deterministic replay",
+      "Regression testing"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-asset-witness",
+    "name": "Godot Asset Witness",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A lightweight static comparison of resource-load attempts in Godot test logs against a candidate asset inventory.",
+    "detail": "Pinned Python 3.11+ parser and author demo documentation are substantive. The tool matches verbose resource-load lines across supplied logs; a load attempt may fail and cache reuse may lack another log line, so absence is not proof the asset never loaded, and presence is not load success or comprehensive runtime coverage. Exact push CI lookup returned zero runs; example excerpts and tests are author-described only. Original MIT code; project logs and assets require separate rights. No game or logs, files, audio, reports, personal information, or scripts executed/acquired.",
+    "url": "https://github.com/Amazon-Dev12345/godot-asset-witness",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Amazon-Dev12345/godot-asset-witness/tree/ebf3cae425d08946e56d4ea0977f995e067a58fa"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/Amazon-Dev12345/godot-asset-witness/blob/ebf3cae425d08946e56d4ea0977f995e067a58fa/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Amazon-Dev12345/godot-asset-witness/blob/ebf3cae425d08946e56d4ea0977f995e067a58fa/README.md"
+      },
+      {
+        "label": "Pinned witness.py",
+        "url": "https://github.com/Amazon-Dev12345/godot-asset-witness/blob/ebf3cae425d08946e56d4ea0977f995e067a58fa/witness.py"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Asset coverage",
+      "Verbose log analysis"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "buildalon-unity-test-summary",
+    "name": "Buildalon unity-test-summary",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A GitHub Action summarizing Unity NUnit test results and failure annotations for CI review.",
+    "detail": "Pinned package 2.0.0 and action definition. Exact author validate CI 50584094198 succeeded; the returned first-page job metadata includes Node tests on Windows/Linux and Unity 6000.0, 6000.3, 6000.7, and 7000.0 beta matrix validation/test jobs for desktop, Android, iOS and WebGL targets. This is bounded author CI metadata, not exhaustive job-page or actual device gameplay verification. Some OS-specific setup/license steps are conditionally skipped. Reports can write checks and optionally PR comments only with separate authorized permissions; no credentials, artifacts, private logs, PR or workflow writes performed. MIT original code; Unity, host dependencies and test projects have independent rights. No engines, device, audio or test executions acquired or performed.",
+    "url": "https://github.com/buildalon/unity-test-summary",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/buildalon/unity-test-summary/tree/f257346f1589a629f8606749b15077884ce54c4b"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/buildalon/unity-test-summary/blob/f257346f1589a629f8606749b15077884ce54c4b/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/buildalon/unity-test-summary/blob/f257346f1589a629f8606749b15077884ce54c4b/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/buildalon/unity-test-summary/blob/f257346f1589a629f8606749b15077884ce54c4b/package.json"
+      },
+      {
+        "label": "Pinned action.yml",
+        "url": "https://github.com/buildalon/unity-test-summary/blob/f257346f1589a629f8606749b15077884ce54c4b/action.yml"
+      },
+      {
+        "label": "Exact author validate workflow",
+        "url": "https://github.com/buildalon/unity-test-summary/actions/runs/50584094198"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "CI reporting",
+      "Test result summaries"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "playtest-lab-miandbits",
+    "name": "playtest-lab",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A reproducible game-adapter bot runner with trace-based regression reports and optional AI-persona feedback.",
+    "detail": "Pinned Node package 0.3.1 (Node 20+); real adapter contract and bot runner reviewed. Exact author CI 37235463282 passed four Linux/Windows, Node 20/22 unit/CLI smoke jobs. Author supports web/Unity/Godot adapters with integration; no-integration mode, Unreal/Android and human calibration remain roadmap, not guaranteed availability. Author notes personas can overstate spatial difficulty, miss visual cues, claim unrecorded actions and cannot hear audio; paid persona sessions are not human experience or independent verified gameplay. Original MIT, host games and third-party models separate. No persona/API, private traces/telemetry, browser, native game, accounts, credentials, audio or media executed/acquired.",
+    "url": "https://github.com/miandbits/playtest-lab",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/miandbits/playtest-lab/tree/748837bde3ee62e9135390a1bf3e811de49f9b16"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/miandbits/playtest-lab/blob/748837bde3ee62e9135390a1bf3e811de49f9b16/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/miandbits/playtest-lab/blob/748837bde3ee62e9135390a1bf3e811de49f9b16/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/miandbits/playtest-lab/blob/748837bde3ee62e9135390a1bf3e811de49f9b16/package.json"
+      },
+      {
+        "label": "Pinned lab/bots.js",
+        "url": "https://github.com/miandbits/playtest-lab/blob/748837bde3ee62e9135390a1bf3e811de49f9b16/lab/bots.js"
+      },
+      {
+        "label": "Pinned CONTRACT.md",
+        "url": "https://github.com/miandbits/playtest-lab/blob/748837bde3ee62e9135390a1bf3e811de49f9b16/CONTRACT.md"
+      },
+      {
+        "label": "Exact author ci workflow",
+        "url": "https://github.com/miandbits/playtest-lab/actions/runs/37235463282"
+      }
+    ],
+    "tags": [
+      "Deterministic playtest",
+      "Adapter contracts",
+      "AI persona evaluation"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
     "id": "tiled",
     "name": "Tiled",
     "category": "production",
@@ -34181,6 +34845,110 @@
       "Agent skill",
       "Scene inspection",
       "Capture preflight"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "gltf-gamedev-kit",
+    "name": "glTF Game Dev Kit",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "A structured 3D game-development skill pack with reference code, asset checks and validation scripts.",
+    "detail": "Author README identifies plugin 1.14.0 with 23 skills and 20 specialist agents. Exact validate CI 52583860375 completed kit validator, Godot 4.8 GDScript tests and Blender test character/texture generation; separate release and website workflows report success. These are author reference/fixture checks, not ordinary games, all agent workflows or actual engine integration independently verified. MIT original pack; referenced specifications and tools plus viewer sample assets have separate CC0/CC BY 4.0 or other terms. No skill installed, game, Blender, asset, model, network or media acquired/executed.",
+    "url": "https://github.com/pierrejochem/gltf-gamedev-kit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/pierrejochem/gltf-gamedev-kit/tree/8479fd4f0b1336ab99bda6ce70f6c9d85c6e8d03"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/pierrejochem/gltf-gamedev-kit/blob/8479fd4f0b1336ab99bda6ce70f6c9d85c6e8d03/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/pierrejochem/gltf-gamedev-kit/blob/8479fd4f0b1336ab99bda6ce70f6c9d85c6e8d03/README.md"
+      },
+      {
+        "label": "Pinned tools/validate_kit.py",
+        "url": "https://github.com/pierrejochem/gltf-gamedev-kit/blob/8479fd4f0b1336ab99bda6ce70f6c9d85c6e8d03/tools/validate_kit.py"
+      },
+      {
+        "label": "Exact author validate workflow",
+        "url": "https://github.com/pierrejochem/gltf-gamedev-kit/actions/runs/52583860375"
+      },
+      {
+        "label": "Exact author release workflow",
+        "url": "https://github.com/pierrejochem/gltf-gamedev-kit/actions/runs/52583860261"
+      },
+      {
+        "label": "Exact author site workflow",
+        "url": "https://github.com/pierrejochem/gltf-gamedev-kit/actions/runs/52583571123"
+      }
+    ],
+    "tags": [
+      "Game development skills",
+      "glTF",
+      "Godot",
+      "Asset checks"
+    ],
+    "stages": [
+      "plan",
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-agent-testing-marv",
+    "name": "godot-agent-testing",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "A Godot agent-testing skill with load checks, feature-test reporting and resource-concurrency safeguards.",
+    "detail": "Pinned skill and actual wrapper script are author documentation/source for headless-first testing and bounded concurrent engine processes in parallel-agent workflows. Exact push CI lookup returned zero runs; no independent check that resource locking, crash recovery or test reporting works universally on target machines. Original MIT. Any shell wrapper, environment change, native engine, game, project, screenshots or logs remain separate permission and safety decisions. No installation, shell wrapper, engine, user device, files, media or game executed/acquired.",
+    "url": "https://github.com/Marv-Agent/godot-agent-testing",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Marv-Agent/godot-agent-testing/tree/3fc13ff00b5865a1d884f6f86f52a926047d61eb"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/Marv-Agent/godot-agent-testing/blob/3fc13ff00b5865a1d884f6f86f52a926047d61eb/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Marv-Agent/godot-agent-testing/blob/3fc13ff00b5865a1d884f6f86f52a926047d61eb/README.md"
+      },
+      {
+        "label": "Pinned skills/godot-agent-testing/SKILL.md",
+        "url": "https://github.com/Marv-Agent/godot-agent-testing/blob/3fc13ff00b5865a1d884f6f86f52a926047d61eb/skills/godot-agent-testing/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/godot-agent-testing/scripts/godot-wrapper.sh",
+        "url": "https://github.com/Marv-Agent/godot-agent-testing/blob/3fc13ff00b5865a1d884f6f86f52a926047d61eb/skills/godot-agent-testing/scripts/godot-wrapper.sh"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Agent test workflow",
+      "Resource isolation"
     ],
     "stages": [
       "code",

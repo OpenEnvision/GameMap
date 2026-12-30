@@ -1468,5 +1468,298 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "forgeagent",
+    "name": "ForgeAgent",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A Godot editor-side ACP coding-agent client with bounded project editing and playtest regression evidence.",
+    "detail": "Pinned plugin 0.8.13 (author field DTO); actual plugin source and progress documentation reviewed. Author reports Godot 4.7.2, 4.8 stable and .NET 4.7.2; historical progress documents beta builds and narrower checks, with continued feature review. Native extension testing is Linux only; Windows/macOS hand verification and some Antigravity details remain open; other ACP agents not verified. Exact push workflow lookup returned zero runs. AnvilMcp is a separate repository/dependency with separate terms. MIT original code. No agent, editor, project mutation, native extension, external account, shell action, game or media executed or acquired.",
+    "url": "https://github.com/dannroda/forge-agent",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/dannroda/forge-agent/tree/82cddbf3c960a6aa6aa988e0efa4009b492e34e2"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/dannroda/forge-agent/blob/82cddbf3c960a6aa6aa988e0efa4009b492e34e2/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/dannroda/forge-agent/blob/82cddbf3c960a6aa6aa988e0efa4009b492e34e2/README.md"
+      },
+      {
+        "label": "Pinned addons/forge_agent/plugin.cfg",
+        "url": "https://github.com/dannroda/forge-agent/blob/82cddbf3c960a6aa6aa988e0efa4009b492e34e2/addons/forge_agent/plugin.cfg"
+      },
+      {
+        "label": "Pinned addons/forge_agent/plugin.gd",
+        "url": "https://github.com/dannroda/forge-agent/blob/82cddbf3c960a6aa6aa988e0efa4009b492e34e2/addons/forge_agent/plugin.gd"
+      },
+      {
+        "label": "Pinned docs/progress.md",
+        "url": "https://github.com/dannroda/forge-agent/blob/82cddbf3c960a6aa6aa988e0efa4009b492e34e2/docs/progress.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "ACP",
+      "Editor QA",
+      "Playtest evidence"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "funplay-workbench",
+    "name": "Funplay",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A local-first desktop agent workbench for game projects with engine-aware adapter contracts and verification scaffolding.",
+    "detail": "Pinned private Electron package 0.4.0; concrete engine-adapter contract source reviewed. Author describes real adapter paths for Unity, Cocos Creator 3, Cocos4 CLI and Godot, a generic Web project inspector, and an Unreal contract stub returning unsupported responses. Author runtime tests and deterministic E2E fixtures are not normal engine playtests. Exact push workflow lookup returned zero runs. Original MIT, third-party bridges, host engines, models, services and generated assets have separate terms. No account, credentials, native application, project edits, shell, game or audio/media/model generation executed or acquired.",
+    "url": "https://github.com/FunplayAI/Funplay",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/FunplayAI/Funplay/tree/ff3e9811ec8459ea66d0990906748196840ee979"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/FunplayAI/Funplay/blob/ff3e9811ec8459ea66d0990906748196840ee979/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/FunplayAI/Funplay/blob/ff3e9811ec8459ea66d0990906748196840ee979/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/FunplayAI/Funplay/blob/ff3e9811ec8459ea66d0990906748196840ee979/package.json"
+      },
+      {
+        "label": "Pinned electron/main/agent-platform/engine-adapters.ts",
+        "url": "https://github.com/FunplayAI/Funplay/blob/ff3e9811ec8459ea66d0990906748196840ee979/electron/main/agent-platform/engine-adapters.ts"
+      }
+    ],
+    "tags": [
+      "Game development",
+      "Agent workbench",
+      "Engine adapters",
+      "Runtime diagnostics"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-replay-kirillito",
+    "name": "godot-replay",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Debug-build replay bundles with fixed-tick input, state checkpoints and divergence reporting for Godot regression testing.",
+    "detail": "Pinned source contains a headless replay tool and example test project. Author describes Godot 4 debug/development only; raw mouse positions and key/joypad events are not recorded, text only through explicit submission, held real input can mix with replay, no network, release-build or cross-version support, and cross-machine determinism unmeasured. Exact push CI lookup returned zero runs. Example synthetic regression and separate gdUnit4 dependency are not independent gameplay confirmation. Original MIT code; replay snapshots, notes, screenshots and logs require their own permission and data handling. No real or example bundles, logs, screenshots, personal information, game, process, external service or code executed/acquired.",
+    "url": "https://github.com/kirillito/godot-replay",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/kirillito/godot-replay/tree/e96c4519ea9cd5899b2b582f33fff75ee012e29a"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/kirillito/godot-replay/blob/e96c4519ea9cd5899b2b582f33fff75ee012e29a/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/kirillito/godot-replay/blob/e96c4519ea9cd5899b2b582f33fff75ee012e29a/README.md"
+      },
+      {
+        "label": "Pinned addons/godot_replay/tools/replay.py",
+        "url": "https://github.com/kirillito/godot-replay/blob/e96c4519ea9cd5899b2b582f33fff75ee012e29a/addons/godot_replay/tools/replay.py"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Deterministic replay",
+      "Regression testing"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-asset-witness",
+    "name": "Godot Asset Witness",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A lightweight static comparison of resource-load attempts in Godot test logs against a candidate asset inventory.",
+    "detail": "Pinned Python 3.11+ parser and author demo documentation are substantive. The tool matches verbose resource-load lines across supplied logs; a load attempt may fail and cache reuse may lack another log line, so absence is not proof the asset never loaded, and presence is not load success or comprehensive runtime coverage. Exact push CI lookup returned zero runs; example excerpts and tests are author-described only. Original MIT code; project logs and assets require separate rights. No game or logs, files, audio, reports, personal information, or scripts executed/acquired.",
+    "url": "https://github.com/Amazon-Dev12345/godot-asset-witness",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Amazon-Dev12345/godot-asset-witness/tree/ebf3cae425d08946e56d4ea0977f995e067a58fa"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/Amazon-Dev12345/godot-asset-witness/blob/ebf3cae425d08946e56d4ea0977f995e067a58fa/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Amazon-Dev12345/godot-asset-witness/blob/ebf3cae425d08946e56d4ea0977f995e067a58fa/README.md"
+      },
+      {
+        "label": "Pinned witness.py",
+        "url": "https://github.com/Amazon-Dev12345/godot-asset-witness/blob/ebf3cae425d08946e56d4ea0977f995e067a58fa/witness.py"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Asset coverage",
+      "Verbose log analysis"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "buildalon-unity-test-summary",
+    "name": "Buildalon unity-test-summary",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A GitHub Action summarizing Unity NUnit test results and failure annotations for CI review.",
+    "detail": "Pinned package 2.0.0 and action definition. Exact author validate CI 50584094198 succeeded; the returned first-page job metadata includes Node tests on Windows/Linux and Unity 6000.0, 6000.3, 6000.7, and 7000.0 beta matrix validation/test jobs for desktop, Android, iOS and WebGL targets. This is bounded author CI metadata, not exhaustive job-page or actual device gameplay verification. Some OS-specific setup/license steps are conditionally skipped. Reports can write checks and optionally PR comments only with separate authorized permissions; no credentials, artifacts, private logs, PR or workflow writes performed. MIT original code; Unity, host dependencies and test projects have independent rights. No engines, device, audio or test executions acquired or performed.",
+    "url": "https://github.com/buildalon/unity-test-summary",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/buildalon/unity-test-summary/tree/f257346f1589a629f8606749b15077884ce54c4b"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/buildalon/unity-test-summary/blob/f257346f1589a629f8606749b15077884ce54c4b/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/buildalon/unity-test-summary/blob/f257346f1589a629f8606749b15077884ce54c4b/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/buildalon/unity-test-summary/blob/f257346f1589a629f8606749b15077884ce54c4b/package.json"
+      },
+      {
+        "label": "Pinned action.yml",
+        "url": "https://github.com/buildalon/unity-test-summary/blob/f257346f1589a629f8606749b15077884ce54c4b/action.yml"
+      },
+      {
+        "label": "Exact author validate workflow",
+        "url": "https://github.com/buildalon/unity-test-summary/actions/runs/50584094198"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "CI reporting",
+      "Test result summaries"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "playtest-lab-miandbits",
+    "name": "playtest-lab",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A reproducible game-adapter bot runner with trace-based regression reports and optional AI-persona feedback.",
+    "detail": "Pinned Node package 0.3.1 (Node 20+); real adapter contract and bot runner reviewed. Exact author CI 37235463282 passed four Linux/Windows, Node 20/22 unit/CLI smoke jobs. Author supports web/Unity/Godot adapters with integration; no-integration mode, Unreal/Android and human calibration remain roadmap, not guaranteed availability. Author notes personas can overstate spatial difficulty, miss visual cues, claim unrecorded actions and cannot hear audio; paid persona sessions are not human experience or independent verified gameplay. Original MIT, host games and third-party models separate. No persona/API, private traces/telemetry, browser, native game, accounts, credentials, audio or media executed/acquired.",
+    "url": "https://github.com/miandbits/playtest-lab",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/miandbits/playtest-lab/tree/748837bde3ee62e9135390a1bf3e811de49f9b16"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/miandbits/playtest-lab/blob/748837bde3ee62e9135390a1bf3e811de49f9b16/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/miandbits/playtest-lab/blob/748837bde3ee62e9135390a1bf3e811de49f9b16/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/miandbits/playtest-lab/blob/748837bde3ee62e9135390a1bf3e811de49f9b16/package.json"
+      },
+      {
+        "label": "Pinned lab/bots.js",
+        "url": "https://github.com/miandbits/playtest-lab/blob/748837bde3ee62e9135390a1bf3e811de49f9b16/lab/bots.js"
+      },
+      {
+        "label": "Pinned CONTRACT.md",
+        "url": "https://github.com/miandbits/playtest-lab/blob/748837bde3ee62e9135390a1bf3e811de49f9b16/CONTRACT.md"
+      },
+      {
+        "label": "Exact author ci workflow",
+        "url": "https://github.com/miandbits/playtest-lab/actions/runs/37235463282"
+      }
+    ],
+    "tags": [
+      "Deterministic playtest",
+      "Adapter contracts",
+      "AI persona evaluation"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

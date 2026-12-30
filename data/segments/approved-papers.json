@@ -78538,5 +78538,1146 @@
         "The author studies virtual animation in Unity, with limitations including database discreteness, memory, coverage and exact pose fidelity; no general production or current Unity-version qualification. The author's current source repository originates from the thesis but has evolved since 2022. Its exact linked source license is MIT, copyright Jose Luis Ponton; no assertion of historical build parity or separate mocap/asset license. The later Environment-aware Motion Matching paper is a separate research contribution using the related package; this thesis is not counted as that paper or as an additional software resource. Only virtual game-character animation context. No headset, motion records, real persons, media, datasets, models or Unity execution."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2312-17587",
+    "title": "A Tool for the Procedural Generation of Shaders using Interactive Evolutionary Algorithms",
+    "description": "An interactive evolutionary shader-design extension for Unity, using graph variants and artist preference feedback.",
+    "authors": "Elio Sasso, Daniele Loiacono, Pier Luca Lanzi",
+    "year": 2023,
+    "publication": "arXiv preprint (2023-12-29)",
+    "referenceType": "preprint",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "build"
+    ],
+    "topics": [
+      "Game shader authoring",
+      "Interactive evolution",
+      "Unity Shader Graph"
+    ],
+    "url": "https://arxiv.org/abs/2312.17587v1",
+    "arxivId": "2312.17587",
+    "pdfUrl": "https://arxiv.org/pdf/2312.17587v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2312.17587v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2312.17587v1"
+      }
+    ],
+    "classification": "An author prototype and small preliminary feedback study, not validated production shader generation or independently tested editor compatibility.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [
+        {
+          "label": "Pinned author-linked software (license unverified)",
+          "url": "https://github.com/PierLucaLanzi/Procedural-Generation-of-Shaders-Using-Interactive-Evolutionary-Algorithms/tree/d356d8cad40ceb0bc7400b19335a4f361df874f1",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "No root license shown; software license not established"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2312.17587v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/PierLucaLanzi/Procedural-Generation-of-Shaders-Using-Interactive-Evolutionary-Algorithms/blob/d356d8cad40ceb0bc7400b19335a4f361df874f1/README.md"
+        }
+      ],
+      "notes": [
+        "Paper distribution: CC BY 4.0.",
+        "Authors describe Unity Shader Graph mutation and recombination guided by visual preference feedback. Preliminary evaluation involved a small number of design and engineering students; the authors call for a larger evaluation and warn that Unity's changing internal graph representation requires maintenance. The linked repository at d356d8cad40ceb0bc7400b19335a4f361df874f1 identifies Elio Sasso's thesis implementation; no root license is shown in the author repository listing and software reuse rights are not established. Unity and third-party materials are separate. No editor, files, sample images or code executed or acquired."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-12666",
+    "title": "Compressing the Compression: Byte-Compressible Feature Grids for Neural Texture Compression",
+    "description": "Studies neural texture compression for game package size and texture-streaming reconstruction rather than adding neural inference to the frame-critical renderer.",
+    "authors": "Dongwei Ye, Yixuan Tong, Weitao Zhang, Jie Guo",
+    "year": 2026,
+    "publication": "arXiv preprint (2026-12-08)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "model",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Game texture streaming",
+      "Neural texture compression",
+      "PBR materials"
+    ],
+    "url": "https://arxiv.org/abs/2612.12666v1",
+    "arxivId": "2612.12666",
+    "pdfUrl": "https://arxiv.org/pdf/2612.12666v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2612.12666v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2612.12666v1"
+      }
+    ],
+    "classification": "Author PBR texture-set experiments, not independently measured game streaming, performance, or production package-size guarantees.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2612.12666v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Authors compare NV-NTC and Oodle Texture on PBR material sets from a production project and ambientCG. Their weighted versus uniform regularization ablation spans 100 texture sets; dense high-frequency detail, including normal maps, remains hard at low bitrate. In their measurements the separate metadata-guided BC7 encoding stage takes roughly one quarter to one third of MLP decoding time. This is a stage-specific timing, not a full-game frame or whole asset-pipeline measurement. Data, commercial tools, software implementation and model rights are separate; no author code license established, no textures, code or models acquired or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2203-11904",
+    "title": "Bringing Linearly Transformed Cosines to Anisotropic GGX",
+    "description": "Extends the real-time area-light LTC approximation to anisotropic GGX through a compact lookup table.",
+    "authors": "Aakash KT, Eric Heitz, Jonathan Dupuy, P. J. Narayanan",
+    "year": 2022,
+    "publication": "ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games (I3D), 2022; arXiv v2 (2022-03-24)",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Real-time area lighting",
+      "Anisotropic materials",
+      "Rendering approximations"
+    ],
+    "url": "https://arxiv.org/abs/2203.11904v2",
+    "arxivId": "2203.11904",
+    "doi": "10.1145/3522612",
+    "pdfUrl": "https://arxiv.org/pdf/2203.11904v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2203.11904v2"
+      },
+      {
+        "label": "Publication DOI linked by author manuscript",
+        "url": "https://doi.org/10.1145/3522612"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2203.11904v2"
+      }
+    ],
+    "classification": "Author rendering prototype and timing on a specific graphics setup, not verified game performance or general engine support.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2203.11904v2"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper distribution: CC BY 4.0.",
+        "Authors construct an 8^4 lookup table and credit a Unity-engine prototype. Figure 1 reports 0.7 ms at 1080p on a GeForce RTX 2080 for the approximation in their setup, not the frame time or an independent production-engine check. The method is an approximation and the result does not establish all material or lighting cases, GPU generations or full game correctness. Paper license is separate from implementation, third-party assets and Unity rights; no exact implementation license established. No engine, shaders, assets or media acquired or executed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2504-05562",
+    "title": "Improved Stochastic Texture Filtering Through Sample Reuse",
+    "description": "Studies sharing texel samples to improve magnified stochastic texture filtering for real-time materials and neural compression.",
+    "authors": "Bartlomiej Wronski, Matt Pharr, Tomas Akenine-Möller",
+    "year": 2025,
+    "publication": "Proceedings of the ACM on Computer Graphics and Interactive Techniques 8(1), Article 14 (2025); I3D 2025; arXiv v1",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Stochastic texture filtering",
+      "Sample reuse",
+      "Real-time rendering"
+    ],
+    "url": "https://arxiv.org/abs/2504.05562v1",
+    "arxivId": "2504.05562",
+    "doi": "10.1145/3728292",
+    "pdfUrl": "https://arxiv.org/pdf/2504.05562v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2504.05562v1"
+      },
+      {
+        "label": "Publication DOI linked by author manuscript",
+        "url": "https://doi.org/10.1145/3728292"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2504.05562v1"
+      }
+    ],
+    "classification": "Author image-quality and specific renderer performance comparisons, not independent game frame-rate tests or universal speedup.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2504.05562v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper distribution: CC BY-SA 4.0.",
+        "The author abstract reports above 10 dB PSNR gain under high magnification versus single-sample STF and an additional 0.04–0.14 ms per frame in their tests. Section 5.6 measures a standalone renderer supporting neural decompression at 3840 × 2160 with magnified geometry, not a whole-game engine benchmark. Authors note tradeoffs from noise and denoising and frame-specific conditions. Paper CC BY-SA does not establish software, sample scene, GPU vendor technology or texture rights. No renderer, implementations, media, weights or data acquired or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2512-06818",
+    "title": "MeshSplatting: Differentiable Rendering with Opaque Meshes",
+    "description": "Studies opaque triangle mesh reconstruction with jointly optimized geometry and appearance for mesh-based interactive graphics pipelines.",
+    "authors": "Jan Held, Sanghyun Son, Renaud Vandeghen, Daniel Rebain, Matheus Gadelha, Yi Zhou, Anthony Cioppa, Ming C. Lin, Marc Van Droogenbroeck, Andrea Tagliasacchi",
+    "year": 2025,
+    "publication": "arXiv preprint (2025-12-07)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Mesh reconstruction",
+      "Differentiable rendering",
+      "Engine asset compatibility"
+    ],
+    "url": "https://arxiv.org/abs/2512.06818v1",
+    "arxivId": "2512.06818",
+    "pdfUrl": "https://arxiv.org/pdf/2512.06818v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2512.06818v1"
+      },
+      {
+        "label": "Author project metadata (not executed)",
+        "url": "https://meshsplatting.github.io/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2512.06818v1"
+      }
+    ],
+    "classification": "Author novel-view and mesh reconstruction research, not independent game-engine integration, collision quality or genuine gameplay evidence.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project metadata (not executed)",
+          "url": "https://meshsplatting.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2512.06818v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper distribution: CC BY 4.0.",
+        "Authors report +0.69 dB PSNR relative to MiLo on Mip-NeRF360, approximately twice the training speed and half the memory in their comparison. Sparse background geometry, viewpoints outside training coverage and transparent objects remain challenging; watertightness is not enforced and local non-manifold regions may remain. Compatibility with triangle-based rendering is not a validated playable, collider-ready, editable or production asset pipeline. Author project link exists; exact code and weights licenses not established. No project media, datasets, models or code acquired or executed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2608-27888",
+    "title": "Thread-Efficient Decoding for Neural Texture Compression",
+    "description": "Studies shared neural texture decoders for reducing GPU thread divergence in real-time game graphics.",
+    "authors": "Janarbek Matai, Sho Ikeda, Lukasz Lipski, Takahiro Harada",
+    "year": 2026,
+    "publication": "arXiv preprint (2026-08-28)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Neural texture compression",
+      "Game graphics",
+      "GPU decoding"
+    ],
+    "url": "https://arxiv.org/abs/2608.27888v1",
+    "arxivId": "2608.27888",
+    "pdfUrl": "https://arxiv.org/pdf/2608.27888v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2608.27888v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text and evaluation",
+        "url": "https://arxiv.org/html/2608.27888v1"
+      }
+    ],
+    "classification": "Author texture-decoding and rendering comparisons, not independently measured game frame rates or universal GPU speedup.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned manuscript text",
+          "url": "https://arxiv.org/html/2608.27888v1"
+        },
+        {
+          "label": "arXiv distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Authors report testing more than 500 textures and three rendered scenes, with 25–52% reported thread-divergence reduction and up to 8.48× decoding speedup on the Radeon RX 9070 XT compared with their non-shared baseline. A single shared decoder across all scene textures reduces fidelity; grouped approaches trade quality and divergence. These are author-specific measurements, not full-frame gameplay, every GPU or independently measured performance. Paper arXiv non-exclusive distribution; exact software, dataset, assets and model licenses not established here. No images, weights, data, code or renderer acquired or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2608-17390",
+    "title": "Six Ways to Draw Vangers with WebGPU: Real-Time Rendering of Editable Multi-Layer Height Fields",
+    "description": "Compares six rendering approaches on editable multi-layer fictional game terrain through a shared engine and reference geometry evaluation.",
+    "authors": "Dzmitry Malyshau",
+    "year": 2026,
+    "publication": "Submitted to Journal of Computer Graphics Techniques; arXiv preprint (2026-08-18)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Game terrain rendering",
+      "Editable height fields",
+      "WebGPU portability"
+    ],
+    "url": "https://arxiv.org/abs/2608.17390v1",
+    "arxivId": "2608.17390",
+    "pdfUrl": "https://arxiv.org/pdf/2608.17390v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2608.17390v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text and evaluation",
+        "url": "https://arxiv.org/html/2608.17390v1"
+      }
+    ],
+    "classification": "Author virtual game-terrain comparisons, not independent browser performance, generalized geometry correctness or a new playable-game claim.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author engine and evaluation harness",
+          "url": "https://github.com/kvark/vange-rs/tree/5586e2abfd3438dd96624124ede8463481c3a0ed",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0 (engine/harness, not all terrain)",
+            "url": "https://github.com/kvark/vange-rs/blob/5586e2abfd3438dd96624124ede8463481c3a0ed/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned manuscript text",
+          "url": "https://arxiv.org/html/2608.17390v1"
+        },
+        {
+          "label": "arXiv distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Manuscript footer CC BY-ND terms",
+          "url": "https://creativecommons.org/licenses/by-nd/4.0/"
+        },
+        {
+          "label": "Pinned software license",
+          "url": "https://github.com/kvark/vange-rs/blob/5586e2abfd3438dd96624124ede8463481c3a0ed/LICENSE"
+        }
+      ],
+      "notes": [
+        "Author compares six algorithms on one shared simulation terrain-rendering path and CPU reference; at selected quality settings the fitted mesh has the lowest mean frame time across the five measured devices, but retained edit data consumes 319 MiB GPU geometry and 535 MiB CPU triangulation. Author browser smoke test on Firefox validates a path, not browser performance. Preprint submitted, not confirmed accepted. arXiv non-exclusive distribution and manuscript footer CC BY-ND 4.0; no figures or videos reused. Author engine/harness tag terrain-paper pinned to 5586e2abfd3438dd96624124ede8463481c3a0ed, exact Apache-2.0 license. Author states only Fostral terrain is granted CC BY-SA 4.0 by Association K-D Lab; nine additional shipped levels are outside that grant and require a lawful game copy. No game, terrain, recordings, source execution or measurement re-run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-08203",
+    "title": "AtlasField: Learning Textured 3D Assets as Continuous Atlases",
+    "description": "Studies continuous UV-domain geometry and appearance fields for editable textured 3D assets with separable mesh structure.",
+    "authors": "Slava Elizarov, Alexey Bokhovkin, Konstantinos Tertikas, Mehmet Kerim Yucel",
+    "year": 2026,
+    "publication": "arXiv preprint (2026-12-04)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Native UV atlases",
+      "3D asset generation",
+      "Mesh structure evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2612.08203v1",
+    "arxivId": "2612.08203",
+    "pdfUrl": "https://arxiv.org/pdf/2612.08203v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2612.08203v1"
+      },
+      {
+        "label": "Author-listed project (access not verified)",
+        "url": "https://slava.graphics/atlasfield"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2612.08203v1"
+      }
+    ],
+    "classification": "Author reconstruction and image-to-mesh comparisons, not guaranteed production topology, collision quality, commercial asset rights or independent engine integration.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author-listed project (access not verified)",
+          "url": "https://slava.graphics/atlasfield"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2612.08203v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper distribution: CC BY-NC-SA 4.0.",
+        "Authors report false-connection and false-disconnection rates below 1% under their point-pair reconstruction protocol, versus over 80% false connections for the compared 3D-space models and over half false disconnections for raster-atlas methods. Reported image-to-mesh generation is 1.5–5× faster than chosen baselines. Boundary cracks, component interpenetration, missing thin structures/small parts and lost fine texture remain. The paper is non-commercial/share-alike; software, weights, output and third-party asset rights are not established. The author-listed project endpoint was not accessible through the text tool and was not retried. No project media, model, data, code, rendered people or engine run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2603-15436",
+    "title": "MV2UV: Generating High-quality UV Texture Maps with Multiview Prompts",
+    "description": "Combines multi-view image guidance and UV-domain generation to complete and reconcile textures for 3D meshes.",
+    "authors": "Zheng Zhang, Qinchuan Zhang, Yuteng Ye, Zhi Chen, Penglei Ji, Mengfei Li, Wenxiao Zhang, Yuan Liu",
+    "year": 2026,
+    "publication": "arXiv preprint (2026-03-16)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "UV texture generation",
+      "Multi-view consistency",
+      "Texture completion"
+    ],
+    "url": "https://arxiv.org/abs/2603.15436v1",
+    "arxivId": "2603.15436",
+    "pdfUrl": "https://arxiv.org/pdf/2603.15436v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2603.15436v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2603.15436v1"
+      }
+    ],
+    "classification": "Author texture generation experiments and ablations, not independent asset quality, game integration or resolution guarantees.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2603.15436v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Authors report generation and ablation comparisons on GSO and DTC; Table 4 full model PSNR 25.7 and 28.8 respectively under their fixed evaluation. The authors identify blurry or distorted textual texture regions due to resolution and VAE capacity. Results address texture generation quality; no real-time game asset performance or generalized all-view guarantee. No exact software license, weights or datasets established; all are separate from the preprint license. No images, models, data, assets, or code acquired or executed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2509-25094",
+    "title": "Unsupervised Representation Learning for 3D Mesh Parameterization with Semantic and Visibility Objectives",
+    "description": "Studies unsupervised mesh parameterization using semantic partitioning and an exposure proxy to aid texture workflows.",
+    "authors": "AmirHossein Zamani, Bruno Roy, Arianna Rampini",
+    "year": 2026,
+    "publication": "ICLR 2026 (author implementation and proceedings link); arXiv v3 (2026-02-27)",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "UV parameterization",
+      "Semantic charts",
+      "Visibility-aware seams"
+    ],
+    "url": "https://arxiv.org/abs/2509.25094v3",
+    "arxivId": "2509.25094",
+    "pdfUrl": "https://arxiv.org/pdf/2509.25094v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2509.25094v3"
+      },
+      {
+        "label": "Author project metadata",
+        "url": "https://ahhhz975.github.io/Automatic3DMeshParameterization/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2509.25094v3"
+      }
+    ],
+    "classification": "Author geometry and seam-quality comparisons, not independent artist usability, completed joint texture generation or game-engine asset verification.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [
+        {
+          "label": "Pinned author implementation (license unverified)",
+          "url": "https://github.com/AHHHZ975/Semantic-Visibility-UV-Param/tree/b2e88047bc08030bafe649e9df7f4bfd28cba3de",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "Root software license not established"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project metadata",
+          "url": "https://ahhhz975.github.io/Automatic3DMeshParameterization/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2509.25094v3"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        {
+          "label": "Pinned author README and publication link",
+          "url": "https://github.com/AHHHZ975/Semantic-Visibility-UV-Param/blob/b2e88047bc08030bafe649e9df7f4bfd28cba3de/README.md"
+        }
+      ],
+      "notes": [
+        "Paper distribution: CC BY-NC-SA 4.0.",
+        "Authors report geometry-preservation and texture seam metrics plus ablations comparing ShDF and SAMesh partitioning. AO is a proxy for visible exposure; canonical-view improvements do not prove every camera. Joint UV and texture generation remains future work. ICLR 2026 is identified by the author repository and proceedings link. The pinned author implementation README identifies the same paper; its repository listing shows no root LICENSE, so public code is not a grant of open-source or commercial reuse rights. Paper non-commercial/share-alike license does not extend to code, datasets or models. No images, data, code, GPU or engine run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2607-13318",
+    "title": "Reflecting Process Expertise in Procedural Material Generation",
+    "description": "Studies process-aware AI material generation and editing that compiles design reasoning into procedural Blender graphs.",
+    "authors": "Kunal Gupta, Gaurav Joshi, Yen-Ru Chen, Seemandhar Jain, Ishit Mehta, Manmohan Chandraker",
+    "year": 2026,
+    "publication": "ECCV 2026 (author manuscript accepted statement); arXiv v2 (2026-07-23)",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Procedural materials",
+      "Blender shader graphs",
+      "AI-assisted material authoring"
+    ],
+    "url": "https://arxiv.org/abs/2607.13318v2",
+    "arxivId": "2607.13318",
+    "pdfUrl": "https://arxiv.org/pdf/2607.13318v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2607.13318v2"
+      },
+      {
+        "label": "Author project description (preview not used)",
+        "url": "https://materialapprentice.github.io/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2607.13318v2"
+      }
+    ],
+    "classification": "Author expert and user study of procedural material workflows, not independent production quality, practical API affordability or fully licensed training resources.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author implementation",
+          "url": "https://github.com/KunalMGupta/material-apprentice/tree/6811f6612ba6f868557a34df9b81e265439d190a",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT original source only; tutorial/data/service terms separate",
+            "url": "https://github.com/KunalMGupta/material-apprentice/blob/6811f6612ba6f868557a34df9b81e265439d190a/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project description (preview not used)",
+          "url": "https://materialapprentice.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2607.13318v2"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/KunalMGupta/material-apprentice/blob/6811f6612ba6f868557a34df9b81e265439d190a/README.md"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Author reports a five-artist expert study (average 7.5 years experience) and 150-participant evaluation; only published aggregates are described. Authors note difficulty with complex graphs above roughly 25 nodes, compact expert graphs, parameter refinement, and an expensive slow backbone LLM. Author project now links a pinned implementation under MIT; public source is not proof of complete data/model release. Its README requires API credentials; author research preview requires registration and billable API usage. No API, login, tutorial recordings, processed tutorial corpus, participants' data, assets, model or software executed/acquired. Third-party tutorial and model rights not established; paper distribution separate."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2604-26943",
+    "title": "ProcFunc: Function-Oriented Abstractions for Procedural 3D Generation in Python",
+    "description": "Studies function-oriented abstractions for composing and editing procedural virtual geometry and materials in Blender.",
+    "authors": "Alexander Raistrick, Karhan Kayan, Jack Nugent, David Yan, Lingjie Mei, Meenal Parakh, Hongyu Wen, Dylan Li, Yiming Zuo, Erich Liang, Jia Deng",
+    "year": 2026,
+    "publication": "arXiv preprint (v2 2026-09-15)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "model",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Procedural asset authoring",
+      "Blender Python",
+      "Composable generation"
+    ],
+    "url": "https://arxiv.org/abs/2604.26943v2",
+    "arxivId": "2604.26943",
+    "pdfUrl": "https://arxiv.org/pdf/2604.26943v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2604.26943v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2604.26943v2"
+      }
+    ],
+    "classification": "Author API-specific generation and synthetic-scene experiments, not independent game-world generation, generalized agent performance or a complete public research library.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author partial implementation",
+          "url": "https://github.com/princeton-vl/procfunc/tree/07141b1f61465f869cb12c8100ebea358509f9a9",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "BSD-3-Clause, released components only",
+            "url": "https://github.com/princeton-vl/procfunc/blob/07141b1f61465f869cb12c8100ebea358509f9a9/LICENSE.md"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2604.26943v2"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Pinned author README and released-component scope",
+          "url": "https://github.com/princeton-vl/procfunc/blob/07141b1f61465f869cb12c8100ebea358509f9a9/README.md"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Authors explicitly adapt BlenderGym with a non-standard harness to compare APIs, not absolute model capability. Table 2 from-scratch material coding errors: Gemini 2.5 Pro 30.3% versus 4.9%, GPT5.2 44.7% versus 21.4% for Infinigen versus ProcFunc. Authors report CPU scene generation under two minutes on four Xeon Gold 5320 cores, but rendering comparable or somewhat slower on one L40 GPU. Pinned BSD-3-Clause repository README releases only Primitives API, Transpiler and Tracer; procedural generator library is separately in Infinigen2, not included or separately counted. Pinned README declares bpy 4.2.0/Python 3.11 and pre-1.0 interfaces subject to change. No real navigation, controls, APIs, images, models, data, generator library or code executed/acquired. Original source license separate from the paper, third-party dependencies, assets and datasets."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2602-18943",
+    "title": "High Dimensional Procedural Content Generation",
+    "description": "Studies procedural generation that represents abstract game-mechanic layers and temporal dimensions alongside geometry.",
+    "authors": "Kaijie Xu, Clark Verbrugge",
+    "year": 2026,
+    "publication": "arXiv preprint (2026-02-21); manuscript FDG 2026 template; final venue DOI unverified",
+    "referenceType": "preprint",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Procedural level generation",
+      "Game-mechanic dimensions",
+      "Virtual validation"
+    ],
+    "url": "https://arxiv.org/abs/2602.18943v1",
+    "arxivId": "2602.18943",
+    "pdfUrl": "https://arxiv.org/pdf/2602.18943v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2602.18943v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2602.18943v1"
+      }
+    ],
+    "classification": "Author virtual level generation and Unity case studies, not comprehensive playability, independently verified gameplay or evidence of subjective fun.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2602.18943v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Authors describe two abstract virtual gameplay dimensions and their separate experiments with Unity case studies. Their validation certifies a witness rather than all reachable behaviors, and emergent alternate behavior remains possible after geometry expansion. Method is constructive/search-based, multi-mechanic joint evaluation remains future work, simplified temporal validation has state-complexity tradeoffs, and robustness was evaluated post hoc. No user study or evidence of subjective fun. The manuscript has an FDG template with placeholder DOI; no final DOI inferred. No code license established; no movement strategy, real navigation, assets, data or software acquired/executed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2401-05999",
+    "title": "Boosting Mixed-Initiative Co-Creativity in Game Design: A Tutorial",
+    "description": "Introduces design guidance and a descriptive framework for evaluating mixed-initiative co-creative game design tools.",
+    "authors": "Solange Margarido, Licínio Roque, Penousal Machado, Pedro Martins",
+    "year": 2025,
+    "publication": "ACM Computing Surveys, 2025; revised arXiv v2 (2025-08-14)",
+    "referenceType": "survey",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Mixed-initiative game design",
+      "Human–AI co-creation",
+      "Design-tool evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2401.05999v2",
+    "arxivId": "2401.05999",
+    "doi": "10.1145/3759914",
+    "pdfUrl": "https://arxiv.org/pdf/2401.05999v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2401.05999v2"
+      },
+      {
+        "label": "Publication DOI linked by author manuscript",
+        "url": "https://doi.org/10.1145/3759914"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2401.05999v2"
+      }
+    ],
+    "classification": "Author tutorial and structured analysis of selected works, not a new automated benchmark or independently tested creative collaboration.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2401.05999v2"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper distribution: CC BY 4.0.",
+        "Authors introduce the MI-CCy Quantifier with seven descriptive criteria and apply it to nine selected existing frameworks. The analysis identifies coarse collaboration, imbalanced partnership, narrow content diversity, limited generalizability/explainability and undefined evaluation methods. It is a tutorial and literature analysis, not a new executable benchmark, game-quality score or independent human-subject test. The authors recognize outstanding intellectual-property and ethical issues. Paper CC BY 4.0, referenced tools and assets separate. No code, samples, recordings or user data acquired."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2404-07901",
+    "title": "Snake Story: Exploring Game Mechanics for Mixed-Initiative Co-creative Storytelling Games",
+    "description": "Studies the integration of an abstract arcade gameplay loop and human–AI co-writing in a mixed-initiative story game.",
+    "authors": "Daijin Yang, Erica Kleinman, Giovanni Maria Troiano, Elina Tochilnikova, Casper Harteveld",
+    "year": 2024,
+    "publication": "Proceedings of the 19th International Conference on the Foundations of Digital Games (FDG 2024); arXiv v1",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Co-creative storytelling",
+      "Gameplay and narrative",
+      "Qualitative game design"
+    ],
+    "url": "https://arxiv.org/abs/2404.07901v1",
+    "arxivId": "2404.07901",
+    "doi": "10.1145/3649921.3649996",
+    "pdfUrl": "https://arxiv.org/pdf/2404.07901v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2404.07901v1"
+      },
+      {
+        "label": "Publication DOI linked by author manuscript",
+        "url": "https://doi.org/10.1145/3649921.3649996"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2404.07901v1"
+      }
+    ],
+    "classification": "Author qualitative findings from a small specialized sample, not general player behavior, independently tested AI narrative quality or verified game availability.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2404.07901v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper distribution: CC BY-SA 4.0.",
+        "Author qualitative study involved 11 game-design students; players differed in viewing the game as a writing collaboration, conventional gameplay, or both. The specialized sample and a narrow gameplay objective/mechanic set do not generalize to casual players or other genres. Authors explicitly note potential interface/readability limitations and study size. Only aggregate published results are described, not private participant logs, interviews, quotes, stories or identities. Paper CC BY-SA 4.0; game code and materials licenses not established. No game or live model interactions, recordings, media or data acquired or executed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2609-00732",
+    "title": "Inverse Rig Optimization from Line Drawings",
+    "description": "Studies sketch-guided inverse rig editing to refine a single keyframe of a stylized virtual character in a DCC tool.",
+    "authors": "Zihao Zhu, Yuki Koyama",
+    "year": 2026,
+    "publication": "Pacific Graphics 2026 (author manuscript); arXiv v1 (2026-09-01)",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Stylized virtual animation",
+      "Rig editing",
+      "Artist contour input"
+    ],
+    "url": "https://arxiv.org/abs/2609.00732v1",
+    "arxivId": "2609.00732",
+    "pdfUrl": "https://arxiv.org/pdf/2609.00732v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2609.00732v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper text and reported evaluation",
+        "url": "https://arxiv.org/html/2609.00732v1"
+      }
+    ],
+    "classification": "Author shot-level DCC experiments, not independently verified animation sequences, production readiness, real-world poses or game-engine integration.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2609.00732v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper distribution: CC BY 4.0.",
+        "Authors evaluate screen-space artist contour refinements for stylized virtual rigs in individual keyframes. Depth ambiguity means multiple poses can match the same contour, changing topology can invalidate fixed contour correspondences, and the learned rig surrogate may deviate from the DCC production rig, especially outside training coverage. Temporal sequences, secondary dynamics and multi-LOD studio workflow evaluation are future work. Paper CC BY 4.0; authors explicitly credit research-only third-party rig/model sources including Blender Studio, DillonGoo Studios and miHoYo, and no general rights are inferred. Software and model release license not established. No figures, third-party characters, real people, data, models, software or physical interaction acquired/executed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2105-02451",
+    "title": "Learning Skeletal Articulations with Neural Blend Shapes",
+    "description": "Studies learned corrective blend shapes and prescribed skeleton rigging for animation-ready virtual character meshes.",
+    "authors": "Peizhuo Li, Kfir Aberman, Rana Hanocka, Libin Liu, Olga Sorkine-Hornung, Baoquan Chen",
+    "year": 2021,
+    "publication": "ACM Transactions on Graphics 40(4), SIGGRAPH 2021; arXiv v1 (2021-05-06)",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Virtual character rigging",
+      "Corrective blend shapes",
+      "Skeletal mesh deformation"
+    ],
+    "url": "https://arxiv.org/abs/2105.02451v1",
+    "arxivId": "2105.02451",
+    "doi": "10.1145/3450626.3459852",
+    "pdfUrl": "https://arxiv.org/pdf/2105.02451v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2105.02451v1"
+      },
+      {
+        "label": "Publication DOI linked by author manuscript",
+        "url": "https://doi.org/10.1145/3450626.3459852"
+      },
+      {
+        "label": "Author project metadata (no verified code link)",
+        "url": "https://peizhuoli.github.io/neural-blend-shapes/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper text and reported evaluation",
+        "url": "https://arxiv.org/html/2105.02451v1"
+      }
+    ],
+    "classification": "Author rigging and deformation evaluations, not independent engine export, production-quality guarantee, real-human modeling or physical control.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project metadata (no verified code link)",
+          "url": "https://peizhuoli.github.io/neural-blend-shapes/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2105.02451v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Authors study prescribed skeleton hierarchy and learned corrective mesh deformation, with comparisons and ablations on selected virtual character assets. The resulting deformation quality depends on training examples; artifacts remain outside familiar training cases. Changing the target skeletal hierarchy requires retraining; arbitrary rigs, production-rig examples and secondary dynamics are future work. The author project page exists, but code/model buttons expose no verified direct software/license link in the inspected text; do not claim implementation available. Paper distribution separate from Mixamo, SMPL-like training representations, motion-capture data, character assets and weights. No human data, character assets, code, models, motion recordings, figures or engine executed/acquired."
+      ]
+    }
   }
 ]

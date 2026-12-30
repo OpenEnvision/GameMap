@@ -1815,5 +1815,139 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "geode-asset-pipeline",
+    "name": "Geode",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A Crystal-based game asset pipeline orchestrator with manifest dependencies, target-specific import checks and CI budget/diff gates.",
+    "detail": "Pinned shard 0.14.0, Crystal 1.22+. Author CI 51420332770 passed format/Ameba and Linux/macOS spec/build jobs; cached Ameba compilation and cross-platform dependency install steps were skipped as appropriate. Author Release 51420332949 succeeded separately. Author 260 cooked-asset benchmark is their specific workflow, not general game or independent performance. Companion libraries and native dependencies retain separate licenses. Source-only focus is virtual geometry, image-material imports and asset inventory validation; optional audio, arbitrary exec adapters, project writes and external providers not used. No assets, audio, executables, project, Godot import, service or pipeline run.",
+    "url": "https://github.com/spcbeck/geode",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/spcbeck/geode/tree/d42ddb8e874616c285a88452ec8fc912e2927459"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/spcbeck/geode/blob/d42ddb8e874616c285a88452ec8fc912e2927459/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/spcbeck/geode/blob/d42ddb8e874616c285a88452ec8fc912e2927459/README.md"
+      },
+      {
+        "label": "Pinned shard.yml",
+        "url": "https://github.com/spcbeck/geode/blob/d42ddb8e874616c285a88452ec8fc912e2927459/shard.yml"
+      },
+      {
+        "label": "Pinned docs/ci-guide.md",
+        "url": "https://github.com/spcbeck/geode/blob/d42ddb8e874616c285a88452ec8fc912e2927459/docs/ci-guide.md"
+      },
+      {
+        "label": "Pinned src/geode.cr",
+        "url": "https://github.com/spcbeck/geode/blob/d42ddb8e874616c285a88452ec8fc912e2927459/src/geode.cr"
+      },
+      {
+        "label": "Pinned src/geode/cli_main.cr",
+        "url": "https://github.com/spcbeck/geode/blob/d42ddb8e874616c285a88452ec8fc912e2927459/src/geode/cli_main.cr"
+      },
+      {
+        "label": "Exact author CI workflow",
+        "url": "https://github.com/spcbeck/geode/actions/runs/51420332770"
+      },
+      {
+        "label": "Exact author Release workflow",
+        "url": "https://github.com/spcbeck/geode/actions/runs/51420332949"
+      }
+    ],
+    "tags": [
+      "Asset pipeline",
+      "Godot",
+      "glTF",
+      "Import validation",
+      "CI asset budgets"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "keyframe-it-studio",
+    "name": "Keyframe.it Studio",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Browser-based game art and animation tools for rig editing, sprite sheets and mesh/animation exports.",
+    "detail": "Pinned private package 0.1.0. Exact author CI 50643639671 completed type checks, Vitest, schema, build and Chromium Playwright; registry publication 50643639733 succeeded separately. Author initial release audit reports 216 editor/unit tests passed, 24 fixture-dependent skipped and 14 MCP connector tests passed; mocked feedback/share delivery, no paid model generation and no comprehensive security audit or cross-platform build determinism. Root MIT covers owner-confirmed original code/artwork only; Sprout Bot CC0, official Spine vendor runtimes, third-party components and branding rights separate. No provider keys, hosted feedback/shares, user projects, official runtime assets, models, media or browser/editor execution used.",
+    "url": "https://github.com/kendall8388/Keyframe-it",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/kendall8388/Keyframe-it/tree/99a48c8165aa5bf705e6a66d001ff28a1ff852b6"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/package.json"
+      },
+      {
+        "label": "Pinned LICENSE-SCOPE.md",
+        "url": "https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/LICENSE-SCOPE.md"
+      },
+      {
+        "label": "Pinned THIRD_PARTY_NOTICES.md",
+        "url": "https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/THIRD_PARTY_NOTICES.md"
+      },
+      {
+        "label": "Pinned RELEASE-AUDIT.md",
+        "url": "https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/RELEASE-AUDIT.md"
+      },
+      {
+        "label": "Pinned ASSETS_LICENSE.md",
+        "url": "https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/ASSETS_LICENSE.md"
+      },
+      {
+        "label": "Exact author CI workflow",
+        "url": "https://github.com/kendall8388/Keyframe-it/actions/runs/50643639671"
+      },
+      {
+        "label": "Exact author Publish to MCP Registry workflow",
+        "url": "https://github.com/kendall8388/Keyframe-it/actions/runs/50643639733"
+      }
+    ],
+    "tags": [
+      "Skeletal animation",
+      "Game art",
+      "Sprite sheets",
+      "Asset export"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]
