@@ -22029,5 +22029,90 @@
     "description": "6cdcec14556e27004567429180f340e1bd0ae5be26b68188d5ed81ccc0326702",
     "aiUse": "edd22f352d4001373c6060cc2f62e7ea7709cadaf381f3775ff3679fc36243cf",
     "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:roomshift-match": {
+    "description": "9674cd3a72f15aea507d71f5d48d40876917a5d10ecbb282068fce60e63bd5ce",
+    "aiUse": "25d6bf489606e435fb54b228ada6fcdd7e6fe8d0353d3feb006c42796415dee1",
+    "steps": "baa4b303f2c46114cd0e87401518405f8d07f7de2dc39ad91f4919dcc8ccefc6"
+  },
+  "example:misroute-pagingdrlamp": {
+    "description": "a8f09274e8ff327c72650253284628e369c3311c31c7469fb7ca1ed99ef3dd55",
+    "aiUse": "1c30740d0dd9259b9758726c9bca123f637d2bd07f567b5e4a4acb64702a6c8c",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:the-valley-of-mu-taibou-studios": {
+    "description": "988b25bd36a33347760d582eeb5cb27b2c8fe67827c6cb45379924ac13710fea",
+    "aiUse": "6785ecca10e29e70fad1b75e463ff27e21b480a50350ef64c28a26d814928723",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:flatlander-superiorg": {
+    "description": "15fa4043c45cf43c145831a86874442f2541956a8e5181faf7eec277d27e953f",
+    "aiUse": "7db113865a198e2c0a5d01f63682f300512db7e58df4777ebce8d3838e9a8606",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:polygon-gp-ayster": {
+    "description": "18ffef188a965a993a8895a5bc6f4bcba6063263a94cb6c7954442f1b4d4ff8d",
+    "aiUse": "a9489dac0aaf31ad996c6531564ea5107109cb442ca6da234d614e68c78e22fa",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:feathershop-notterra": {
+    "description": "d053c744e964cdcbad3cf61b4873bd0c7e5876269fbbc1110885a3143b4daf5f",
+    "aiUse": "8e7ebe687e450e6df54db8369901ba82e87c05cc167f299f3759facb1450a6fd",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:metamorfosis-rustyroboz": {
+    "description": "d7eefbc1550cb91e2b4f0bef76c8cd022fcd8ed65ec2e9f7e8530960602cefef",
+    "aiUse": "10672d81db34270baabf557863f34d1eb5a370251761f8fd81e341073c346abe",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:busy-street-3d-busyai": {
+    "description": "dd6cb0a16d1aa5130dba19066d652cdb4ba9e24f60bb53d60b34759858ca523d",
+    "aiUse": "690fa858553b3e3f7b822c90b84c1bb12a1b760990e47b2e52a2d8daddcc3da0",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:astrarium-shamanoff": {
+    "description": "fe0abfc7946d7847470337bd237339a32f4b9bd752393ef2b5ab1ebe6109ab93",
+    "aiUse": "d856355d85b1a337d28963f244a7529d485366d0124145d7a1631a0e00f520a1",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:starhook-bowling-savas1968": {
+    "description": "e9288086706e493f2763099be37c9d03026a590227559dffb28f84ad24e97931",
+    "aiUse": "e5eb2fec06b3663e8852389226af8f2c8013595c96920af510da0bf7fa8ab227",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:euler-getter-takehikoyasuda": {
+    "description": "cd24124685497348ee6e9dca2b511cb081c1bc202766328cb54ce9ec8c735dfb",
+    "aiUse": "dbdb07455d378b46838d641746d57f2331e456b46afbed7b1661465cec43d4cf",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:pinball-do-noel-rodrigobarreto": {
+    "description": "179dd45f4b8d78653ce06ba9e4e63d51d81f7691270d4b62d8f7c49a2c001c5e",
+    "aiUse": "c369dbf4f6c167dd3b7172b5d79ccb952a75010996c54432817f1622b3175c32",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:vantage-perspective-puzzle-pebloom": {
+    "description": "abc20de8bed2c5674a50dd6d5dd49ddc8f90b686a3d3e82a97d0e40b563f796f",
+    "aiUse": "22b96ed65731a601a5701e5cf34b163f62b83e64c263223e544ecaf47698f21a",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:return-address-ejastudios": {
+    "description": "3f3cc2bee4630620e9f71158cf8455ea2721d4b66eb4f0e9540f14c169fb27a9",
+    "aiUse": "b972d347e60fc8ecb45bed041868dc8feaace6bf38a141329f7ce4b9ef86eb1b",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:fuga-na-mata": {
+    "description": "1acb92383b99d9ddd77ba0e3d71f67543a83fdf9be409f626d4b68edcdccf54d",
+    "aiUse": "d66d4c66c91b4dae358ef30b39aeffd4c727df291133927505cb08363d9f996b",
+    "steps": "b399bd06423e6d5a9a7022aaee97d366af8f2423a071e39a76675708a5a393c7"
+  },
+  "example:the-hungry-house-robert1532": {
+    "description": "7076c016029b76a8197fdd3b4e87994a317835dc128e6cc1d1e45fabca068a05",
+    "aiUse": "200447f9b4cc2e5e3a5e34e5fdfebc1256c29d89ca4a46d19d0d235a1ba02dac",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:cat-tower-leebenworks": {
+    "description": "0d22ebf18ff6374f2e7168134e7cdbb10c149647680321ac4056a4696264bd54",
+    "aiUse": "80fade5154cf921fa3a4f2a9b11797d8fb5697991ee84e8c491e5a1ef2adc4d1",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
   }
 }
