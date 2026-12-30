@@ -80659,5 +80659,1073 @@
         "Publisher identifies CC BY-NC-ND 4.0 for paper; no implementation, model, game data or assets rights established. Paper-only independent bibliographic summary, no code, model, data or test execution."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-1808.06217",
+    "title": "Let CONAN tell you a story: Procedural quest generation",
+    "description": "Procedural quest planning from fictional world facts and NPC preferences, with structural coverage used to evaluate quests.",
+    "authors": "Vincent Breault, Sebastien Ouellet, Jim Davies",
+    "year": 2021,
+    "publication": "Entertainment Computing 38, 100422 (2021); arXiv v1 (2018)",
+    "referenceType": "journal-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "model"
+    ],
+    "topics": [
+      "Procedural quests",
+      "Narrative planning",
+      "Quest evaluation"
+    ],
+    "url": "https://arxiv.org/abs/1808.06217v1",
+    "arxivId": "1808.06217",
+    "doi": "10.1016/j.entcom.2021.100422",
+    "pdfUrl": "https://arxiv.org/pdf/1808.06217v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/1808.06217v1"
+      },
+      {
+        "label": "Publication DOI (same article)",
+        "url": "https://doi.org/10.1016/j.entcom.2021.100422"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation, scope and limitations",
+        "url": "https://arxiv.org/html/1808.06217v1"
+      }
+    ],
+    "classification": "The authors compare quest motivation categories in two differently sized fictional world descriptions. In the 2018 preprint, the large world covers nine categories but has a different distribution from human-authored quests; the authors exclude impossible or already-complete plans. Human–human classifier agreement is 0.44 Krippendorff alpha; believability, interestingness and real player interaction were not established. The author's 2021 page explicitly says files are missing and the linked MIT repository cannot be run as provided. This is one paper across versions, not independent gameplay verification.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author implementation source (not executed)",
+          "url": "https://github.com/science-of-imagination/conan-procedural-quest-generation",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/science-of-imagination/conan-procedural-quest-generation/blob/8751d05c8ac8fd91c70c65b39bb3853b66a93872/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text or metadata",
+          "url": "https://arxiv.org/html/1808.06217v1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1016/j.entcom.2021.100422"
+        },
+        {
+          "label": "Author final publication and missing-file disclosure",
+          "url": "https://jimdavies.org/research/publications/entertainment-computing/2021/BreaultOuelletDavies2021.html"
+        },
+        {
+          "label": "Journal metadata",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1875952121000197"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Pinned code license, not data/art rights",
+          "url": "https://github.com/science-of-imagination/conan-procedural-quest-generation/blob/8751d05c8ac8fd91c70c65b39bb3853b66a93872/LICENSE"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv non-exclusive distribution. Paper rights do not establish code, model, asset, data or external service rights.",
+        "The authors compare quest motivation categories in two differently sized fictional world descriptions. In the 2018 preprint, the large world covers nine categories but has a different distribution from human-authored quests; the authors exclude impossible or already-complete plans. Human–human classifier agreement is 0.44 Krippendorff alpha; believability, interestingness and real player interaction were not established. The author's 2021 page explicitly says files are missing and the linked MIT repository cannot be run as provided. This is one paper across versions, not independent gameplay verification.",
+        "Author-reported research only; no independent replication, no runtime or media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-1603.00713",
+    "title": "LevelMerge: Collaborative Game Level Editing by Merging Labeled Graphs",
+    "description": "A game-level collaboration research system representing level edits as labeled scene relationships rather than ordinary line-based textual merges.",
+    "authors": "Christian Santoni, Gabriele Salvati, Valentina Tibaldo, Fabio Pellacini",
+    "year": 2018,
+    "publication": "IEEE Computer Graphics and Applications 38(4), 71–83 (2018); arXiv v1 (2016)",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "design"
+    ],
+    "topics": [
+      "Collaborative level editing",
+      "Scene graphs",
+      "Semantic merge"
+    ],
+    "url": "https://arxiv.org/abs/1603.00713v1",
+    "arxivId": "1603.00713",
+    "doi": "10.1109/MCG.2018.042731660",
+    "pdfUrl": "https://arxiv.org/pdf/1603.00713v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/1603.00713v1"
+      },
+      {
+        "label": "Publication DOI (same article)",
+        "url": "https://doi.org/10.1109/MCG.2018.042731660"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation, scope and limitations",
+        "url": "https://arxiv.org/abs/1603.00713v1"
+      }
+    ],
+    "classification": "The author manuscript identifies the limitations of text-oriented merge tools for preserving scene semantics; final journal abstract reports a labeled DAG merge, automatic collaborative edit merging and an expert developer study on author-provided examples. These are the authors' evaluated graph/level cases, not independently verified merge correctness for arbitrary engine projects or live collaboration. Institutional page and the preprint license link were inaccessible on one check, not retried; no code or general redistribution rights established. Count one 2018 journal article with 2016 manuscript provenance.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text or metadata",
+          "url": "https://arxiv.org/abs/1603.00713v1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1109/MCG.2018.042731660"
+        },
+        {
+          "label": "Journal record and abstract",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29975191/"
+        }
+      ],
+      "notes": [
+        "Paper terms: License link inaccessible; general reuse unverified. Paper rights do not establish code, model, asset, data or external service rights.",
+        "The author manuscript identifies the limitations of text-oriented merge tools for preserving scene semantics; final journal abstract reports a labeled DAG merge, automatic collaborative edit merging and an expert developer study on author-provided examples. These are the authors' evaluated graph/level cases, not independently verified merge correctness for arbitrary engine projects or live collaboration. Institutional page and the preprint license link were inaccessible on one check, not retried; no code or general redistribution rights established. Count one 2018 journal article with 2016 manuscript provenance.",
+        "Author-reported research only; no independent replication, no runtime or media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-1909.06283",
+    "title": "Toward Automated Quest Generation in Text-Adventure Games",
+    "description": "Compares Markov and neural generation of fictional text-adventure quests with human-authored and randomized conditions.",
+    "authors": "Prithviraj Ammanabrolu, William Broniec, Alex Mueller, Jeremy Paul, Mark O. Riedl",
+    "year": 2020,
+    "publication": "Proceedings of the 11th International Conference on Computational Creativity (ICCC 2020); arXiv v4 (2020)",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Text adventure",
+      "Procedural quest",
+      "Human evaluation"
+    ],
+    "url": "https://arxiv.org/abs/1909.06283v4",
+    "arxivId": "1909.06283",
+    "pdfUrl": "https://arxiv.org/pdf/1909.06283v4",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/1909.06283v4"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation, scope and limitations",
+        "url": "https://arxiv.org/html/1909.06283v4"
+      }
+    ],
+    "classification": "Author study uses TextWorld's restricted home/cooking quest theme, one- and five-room variants and 75 English-fluent participants (about 15 per variant). Coherence degrades with longer layouts; results for novelty, surprise and accomplishment differ by condition, so no broad quality or superiority guarantee. Authors' aggregate questionnaire measures are not independently reproduced and not actual player records obtained here. Conference version and arXiv v4 represent one paper; code/data/reuse rights not established.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text or metadata",
+          "url": "https://arxiv.org/html/1909.06283v4"
+        },
+        {
+          "label": "Conference proceedings listing and author paper",
+          "url": "https://computationalcreativity.net/iccc20/papers/ICCC20_Proceedings.pdf#page=148"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv non-exclusive distribution. Paper rights do not establish code, model, asset, data or external service rights.",
+        "Author study uses TextWorld's restricted home/cooking quest theme, one- and five-room variants and 75 English-fluent participants (about 15 per variant). Coherence degrades with longer layouts; results for novelty, surprise and accomplishment differ by condition, so no broad quality or superiority guarantee. Authors' aggregate questionnaire measures are not independently reproduced and not actual player records obtained here. Conference version and arXiv v4 represent one paper; code/data/reuse rights not established.",
+        "Author-reported research only; no independent replication, no runtime or media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2207.01044",
+    "title": "MatFormer: A Generative Model for Procedural Materials",
+    "description": "Generates editable material graphs in stages, with separate graph nodes, parameters and connections for unconstrained authoring or partial-graph completion.",
+    "authors": "Paul Guerrero, Miloš Hašan, Kalyan Sunkavalli, Radomír Měch, Tamy Boubekeur, Niloy J. Mitra",
+    "year": 2022,
+    "publication": "ACM Transactions on Graphics 41(4), Article 46 (SIGGRAPH 2022); arXiv v2",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build",
+      "design"
+    ],
+    "topics": [
+      "Procedural materials",
+      "Editable material graphs",
+      "Graph completion"
+    ],
+    "url": "https://arxiv.org/abs/2207.01044v2",
+    "arxivId": "2207.01044",
+    "doi": "10.1145/3528223.3530173",
+    "pdfUrl": "https://arxiv.org/pdf/2207.01044v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2207.01044v2"
+      },
+      {
+        "label": "Publication DOI (same article)",
+        "url": "https://doi.org/10.1145/3528223.3530173"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation, scope and limitations",
+        "url": "https://arxiv.org/html/2207.01044v2"
+      }
+    ],
+    "classification": "Author arXiv v2 filters roughly 2,800 selected graphs from a commercial Substance Source subset and perturbs parameters into roughly 280,000 examples; validation is 500 variants from five distinct graphs. Comparisons use about 1,000 generated samples, custom baselines and graph/material metric proxies (FID/graph statistics), not a game-engine performance or production-quality guarantee. Commercial source training assets, model weights and outputs require independent rights; the later conditional ProcMatRL repository is a separate method, not the original MatFormer implementation. Original code release not verified. No dataset/model/media or graphics tool obtained or run.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text or metadata",
+          "url": "https://arxiv.org/html/2207.01044v2"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1145/3528223.3530173"
+        },
+        {
+          "label": "Author paper project",
+          "url": "https://paulguerrero.net/matformer/"
+        },
+        {
+          "label": "University repository accepted manuscript metadata",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10159066/"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv non-exclusive distribution. Paper rights do not establish code, model, asset, data or external service rights.",
+        "Author arXiv v2 filters roughly 2,800 selected graphs from a commercial Substance Source subset and perturbs parameters into roughly 280,000 examples; validation is 500 variants from five distinct graphs. Comparisons use about 1,000 generated samples, custom baselines and graph/material metric proxies (FID/graph statistics), not a game-engine performance or production-quality guarantee. Commercial source training assets, model weights and outputs require independent rights; the later conditional ProcMatRL repository is a separate method, not the original MatFormer implementation. Original code release not verified. No dataset/model/media or graphics tool obtained or run.",
+        "Author-reported research only; no independent replication, no runtime or media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2405.06686",
+    "title": "Word2World: Generating Stories and Worlds through Large Language Models",
+    "description": "A story-conditioned pipeline using language models, structured narrative extraction and iterative world checks to draft top-down 2D game levels.",
+    "authors": "Muhammad U. Nasir, Steven James, Julian Togelius",
+    "year": 2024,
+    "publication": "arXiv preprint v1 (2024)",
+    "referenceType": "preprint",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Story-conditioned worlds",
+      "2D tile maps",
+      "Procedural evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2405.06686v1",
+    "arxivId": "2405.06686",
+    "pdfUrl": "https://arxiv.org/pdf/2405.06686v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2405.06686v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation, scope and limitations",
+        "url": "https://arxiv.org/html/2405.06686v1"
+      }
+    ],
+    "classification": "Author table reports 9 playable and 10 completed generation runs for GPT-4 Turbo (April 2024); playability is a symbolic objective-reachability test, completion means the generation pipeline finishes within ten attempts, not a human complete game. Fixed top-down mechanics, no animation, single-tile scaling limitations, restricted source tiles, repetitive plot structure, and external LLM cost/local execution limits are acknowledged. Authors use 473 environment/object and 213 character description rows (which may reuse artwork) from Oryx Design Lab tiles; code Apache 2.0 license independently pinned, but tile art, commercial model/service and dataset terms separate. Paper CC BY-SA 4.0 with attribution/share-alike; no source art, data, media, accounts or agent execution.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author implementation source (not executed)",
+          "url": "https://github.com/umair-nasir14/Word2World",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache 2.0",
+            "url": "https://github.com/umair-nasir14/Word2World/blob/6de81d8ba92a279c5385942033fe370120a74938/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text or metadata",
+          "url": "https://arxiv.org/html/2405.06686v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "label": "Pinned code license, not data/art rights",
+          "url": "https://github.com/umair-nasir14/Word2World/blob/6de81d8ba92a279c5385942033fe370120a74938/LICENSE"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY-SA 4.0. Paper rights do not establish code, model, asset, data or external service rights.",
+        "Author table reports 9 playable and 10 completed generation runs for GPT-4 Turbo (April 2024); playability is a symbolic objective-reachability test, completion means the generation pipeline finishes within ten attempts, not a human complete game. Fixed top-down mechanics, no animation, single-tile scaling limitations, restricted source tiles, repetitive plot structure, and external LLM cost/local execution limits are acknowledged. Authors use 473 environment/object and 213 character description rows (which may reuse artwork) from Oryx Design Lab tiles; code Apache 2.0 license independently pinned, but tile art, commercial model/service and dataset terms separate. Paper CC BY-SA 4.0 with attribution/share-alike; no source art, data, media, accounts or agent execution.",
+        "Author-reported research only; no independent replication, no runtime or media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2311.04710",
+    "title": "The Quest for Content: A Survey of Search-Based Procedural Content Generation for Video Games",
+    "description": "A structured survey of search-based procedural game content generation studies from 2011–2022, with content taxonomy and research gaps.",
+    "authors": "Mar Zamorano, Carlos Cetina, Federica Sarro",
+    "year": 2023,
+    "publication": "arXiv preprint v1 (2023; manuscript marked under review)",
+    "referenceType": "survey",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Search-based PCG",
+      "Literature survey",
+      "Taxonomy"
+    ],
+    "url": "https://arxiv.org/abs/2311.04710v1",
+    "arxivId": "2311.04710",
+    "pdfUrl": "https://arxiv.org/pdf/2311.04710v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2311.04710v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation, scope and limitations",
+        "url": "https://arxiv.org/html/2311.04710v1"
+      }
+    ],
+    "classification": "Authors report examining 498 publications and retaining 118 unique works across 43 venues via database screening, one-level backward snowballing and author feedback. Scope excludes approaches that evolve ML generators and those that evolve evaluators instead of content. Author analysis is a search-method and taxonomy review, not a new benchmark, systematic verification of every implementation or post-2022 coverage. CC BY 4.0 author manuscript; no implementation, associated appendix data or research content assets acquired. Final peer-reviewed publication not verified.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text or metadata",
+          "url": "https://arxiv.org/html/2311.04710v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0. Paper rights do not establish code, model, asset, data or external service rights.",
+        "Authors report examining 498 publications and retaining 118 unique works across 43 venues via database screening, one-level backward snowballing and author feedback. Scope excludes approaches that evolve ML generators and those that evolve evaluators instead of content. Author analysis is a search-method and taxonomy review, not a new benchmark, systematic verification of every implementation or post-2022 coverage. CC BY 4.0 author manuscript; no implementation, associated appendix data or research content assets acquired. Final peer-reviewed publication not verified.",
+        "Author-reported research only; no independent replication, no runtime or media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2004.10808",
+    "title": "Tension Space Analysis for Emergent Narrative",
+    "description": "Formal analysis and sketch-based authoring of emergent fictional narratives using possible-world state models and expressive-range concepts.",
+    "authors": "Ben Kybartas, Clark Verbrugge, Jonathan Lessard",
+    "year": 2020,
+    "publication": "IEEE Transactions on Games (2020 early access); arXiv v1",
+    "referenceType": "journal-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "model"
+    ],
+    "topics": [
+      "Emergent narrative",
+      "Virtual story state",
+      "Authoring analysis"
+    ],
+    "url": "https://arxiv.org/abs/2004.10808v1",
+    "arxivId": "2004.10808",
+    "doi": "10.1109/TG.2020.2989072",
+    "pdfUrl": "https://arxiv.org/pdf/2004.10808v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2004.10808v1"
+      },
+      {
+        "label": "Publication DOI (same article)",
+        "url": "https://doi.org/10.1109/TG.2020.2989072"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation, scope and limitations",
+        "url": "https://arxiv.org/html/2004.10808v1"
+      }
+    ],
+    "classification": "The author manuscript formalizes virtual story-state content and traces, and describes a proof-of-concept authoring tool. Authors acknowledge increasing scalability and usability problems as simulated narrative space grows, and limit analysis to selected narrative properties rather than comprehensive coverage. The work is about fictional character states and narrative structure, not real people, psychological inference or production-agent testing. Original code and runtime rights not established; no personal data, models, media or editor execution. Author arXiv and journal DOI identify one work.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text or metadata",
+          "url": "https://arxiv.org/html/2004.10808v1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1109/TG.2020.2989072"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv non-exclusive distribution. Paper rights do not establish code, model, asset, data or external service rights.",
+        "The author manuscript formalizes virtual story-state content and traces, and describes a proof-of-concept authoring tool. Authors acknowledge increasing scalability and usability problems as simulated narrative space grows, and limit analysis to selected narrative properties rather than comprehensive coverage. The work is about fictional character states and narrative structure, not real people, psychological inference or production-agent testing. Original code and runtime rights not established; no personal data, models, media or editor execution. Author arXiv and journal DOI identify one work.",
+        "Author-reported research only; no independent replication, no runtime or media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2010.04548",
+    "title": "Deep Learning for Procedural Content Generation",
+    "description": "A foundational survey of deep-learning techniques adapted to game content generation and their relationship to rule-based and search-based approaches.",
+    "authors": "Jialin Liu, Sam Snodgrass, Ahmed Khalifa, Sebastian Risi, Georgios N. Yannakakis, Julian Togelius",
+    "year": 2020,
+    "publication": "Neural Computing and Applications (2020 early access); arXiv v1",
+    "referenceType": "survey",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "model"
+    ],
+    "topics": [
+      "PCGML",
+      "Game content synthesis",
+      "Functional constraints"
+    ],
+    "url": "https://arxiv.org/abs/2010.04548v1",
+    "arxivId": "2010.04548",
+    "doi": "10.1007/s00521-020-05383-8",
+    "pdfUrl": "https://arxiv.org/pdf/2010.04548v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2010.04548v1"
+      },
+      {
+        "label": "Publication DOI (same article)",
+        "url": "https://doi.org/10.1007/s00521-020-05383-8"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation, scope and limitations",
+        "url": "https://arxiv.org/html/2010.04548v1"
+      }
+    ],
+    "classification": "The author review highlights the distinction between visual quality and game-specific functional validity, limited training data and the need for task-specific adaptation. It surveys methods that existed around 2020, not a contemporary LLM benchmark or independently tested implementation. Source manuscript arXiv non-exclusive distribution, journal version linked; methods and third-party game assets have separate terms. No content data, audio, models or implementations acquired or executed.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text or metadata",
+          "url": "https://arxiv.org/html/2010.04548v1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1007/s00521-020-05383-8"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv non-exclusive distribution. Paper rights do not establish code, model, asset, data or external service rights.",
+        "The author review highlights the distinction between visual quality and game-specific functional validity, limited training data and the need for task-specific adaptation. It surveys methods that existed around 2020, not a contemporary LLM benchmark or independently tested implementation. Source manuscript arXiv non-exclusive distribution, journal version linked; methods and third-party game assets have separate terms. No content data, audio, models or implementations acquired or executed.",
+        "Author-reported research only; no independent replication, no runtime or media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2302-01561",
+    "title": "Hierarchically Composing Level Generators for the Creation of Complex Structures",
+    "description": "Composes independently trained small game-content generators into hierarchical structures with designer-provided constraints.",
+    "authors": "Michael Beukman, Manuel Fokam, Marcel Kruger, Guy Axelrod, Muhammad Nasir, Branden Ingram, Benjamin Rosman, Steven James",
+    "year": 2023,
+    "publication": "IEEE Transactions on Games, accepted 2023; arXiv v2",
+    "referenceType": "journal-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "model"
+    ],
+    "topics": [
+      "Hierarchical PCG",
+      "Component generators",
+      "Designer constraints"
+    ],
+    "url": "https://arxiv.org/abs/2302.01561v2",
+    "arxivId": "2302.01561",
+    "pdfUrl": "https://arxiv.org/pdf/2302.01561v2",
+    "doi": "10.1109/TG.2023.3297619",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author manuscript or publication listing",
+        "url": "https://arxiv.org/abs/2302.01561v2"
+      },
+      {
+        "label": "Publication DOI (same article)",
+        "url": "https://doi.org/10.1109/TG.2023.3297619"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation, scope and limitations",
+        "url": "https://arxiv.org/html/2302.01561v2"
+      }
+    ],
+    "classification": "Author MCHAMR extends earlier PCGNN with hierarchical composition, a distinct 2023 journal work; compares against a flat generator on prescribed objectives and presents qualitative large-scale commercial voxel-game settlements. Authors note grid discretization, lack of root-level verticality, no communication between low-level generators and manual hierarchy/fitness specification. The comparison is reported simulation/objective performance, not complete gameplay or real-world design validation. Nonexclusive author manuscript, IEEE copyright; linked source MIT pinned separately, commercial host and any assets/data independent. Publisher DOI endpoint inaccessible on single check, institutional author text identifies DOI; no retry.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author-linked implementation source (not executed)",
+          "url": "https://github.com/Michael-Beukman/MCHAMR",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/Michael-Beukman/MCHAMR/blob/edf4b5d6dc2bc619cd00165d63c489cb8eb89d09/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text or metadata",
+          "url": "https://arxiv.org/html/2302.01561v2"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1109/TG.2023.3297619"
+        },
+        {
+          "label": "Institutional author manuscript DOI evidence",
+          "url": "https://wiredspace.wits.ac.za/server/api/core/bitstreams/91ef5b0b-da5e-44ac-8632-e65ffcbaf310/content#page=1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Pinned code license, not data/art rights",
+          "url": "https://github.com/Michael-Beukman/MCHAMR/blob/edf4b5d6dc2bc619cd00165d63c489cb8eb89d09/LICENSE"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv non-exclusive distribution. Paper access does not establish code, model, asset, data or external service rights.",
+        "Author MCHAMR extends earlier PCGNN with hierarchical composition, a distinct 2023 journal work; compares against a flat generator on prescribed objectives and presents qualitative large-scale commercial voxel-game settlements. Authors note grid discretization, lack of root-level verticality, no communication between low-level generators and manual hierarchy/fitness specification. The comparison is reported simulation/objective performance, not complete gameplay or real-world design validation. Nonexclusive author manuscript, IEEE copyright; linked source MIT pinned separately, commercial host and any assets/data independent. Publisher DOI endpoint inaccessible on single check, institutional author text identifies DOI; no retry.",
+        "Author-reported research only; no independent reproduction or runtime/media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2308-07307",
+    "title": "Extend Wave Function Collapse to Large-Scale Content Generation",
+    "description": "Nested wave-function-collapse with complete/sub-complete tileset preparation for scalable fictional tile-content generation.",
+    "authors": "Yuhe Nie, Shaoming Zheng, Zhan Zhuang, Xuan Song",
+    "year": 2023,
+    "publication": "IEEE Conference on Games (CoG 2023), author manuscript; arXiv v1",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "model"
+    ],
+    "topics": [
+      "Wave function collapse",
+      "Large tile maps",
+      "Constraint composition"
+    ],
+    "url": "https://arxiv.org/abs/2308.07307v1",
+    "arxivId": "2308.07307",
+    "pdfUrl": "https://arxiv.org/pdf/2308.07307v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author manuscript or publication listing",
+        "url": "https://arxiv.org/abs/2308.07307v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation, scope and limitations",
+        "url": "https://arxiv.org/html/2308.07307v1"
+      }
+    ],
+    "classification": "Authors report a complexity and conflict-reduction framework under explicit complete or sub-complete tileset assumptions, and a weighted authoring brush demonstrated with a board-game-style tile example. Overlapping WFC cannot currently extract enough qualifying tiles automatically, resulting in conflicts; claimed infinite deterministic generation is conditional on prepared compatible tiles, not arbitrary level playability, commercial deployment or independent performance. The author's title varies with 'Algorithm' in full text; one paper. DOI endpoint 10.1109/CoG57401.2023.10333214 was unavailable and not retried; not added as confirmed DOI. Code license not established; no board-game art, assets, data, models or runtime acquired.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text or metadata",
+          "url": "https://arxiv.org/html/2308.07307v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv non-exclusive distribution. Paper access does not establish code, model, asset, data or external service rights.",
+        "Authors report a complexity and conflict-reduction framework under explicit complete or sub-complete tileset assumptions, and a weighted authoring brush demonstrated with a board-game-style tile example. Overlapping WFC cannot currently extract enough qualifying tiles automatically, resulting in conflicts; claimed infinite deterministic generation is conditional on prepared compatible tiles, not arbitrary level playability, commercial deployment or independent performance. The author's title varies with 'Algorithm' in full text; one paper. DOI endpoint 10.1109/CoG57401.2023.10333214 was unavailable and not retried; not added as confirmed DOI. Code license not established; no board-game art, assets, data, models or runtime acquired.",
+        "Author-reported research only; no independent reproduction or runtime/media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-1905-05077",
+    "title": "Tile Pattern KL-Divergence for Analysing and Evolving Game Levels",
+    "description": "Evaluates asymmetric KL divergence between tile-pattern distributions as a game-level analysis and evolutionary generation objective.",
+    "authors": "Simon M. Lucas, Vanessa Volz",
+    "year": 2019,
+    "publication": "GECCO 2019; arXiv v1",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Tile-pattern similarity",
+      "Evolutionary PCG",
+      "Metric evaluation"
+    ],
+    "url": "https://arxiv.org/abs/1905.05077v1",
+    "arxivId": "1905.05077",
+    "pdfUrl": "https://arxiv.org/pdf/1905.05077v1",
+    "doi": "10.1145/3321707.3321781",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author manuscript or publication listing",
+        "url": "https://arxiv.org/abs/1905.05077v1"
+      },
+      {
+        "label": "Publication DOI (same article)",
+        "url": "https://doi.org/10.1145/3321707.3321781"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation, scope and limitations",
+        "url": "https://arxiv.org/html/1905.05077v1"
+      }
+    ],
+    "classification": "Author comparisons include WFC, GAN and latent-space evolution on limited 2D sample settings; the choice of tile features and variation operator affects quality and efficiency. Author table rates training/generation speed qualitatively and acknowledges solution quality is harder to assess. Objective agreement is not verified gameplay, complete semantics or perceived human quality. arXiv manuscript CC BY 4.0, commercial game tiles and baseline model/data rights separate; author's own code license not independently established, no models/data/media/runtime.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text or metadata",
+          "url": "https://arxiv.org/html/1905.05077v1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1145/3321707.3321781"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0. Paper access does not establish code, model, asset, data or external service rights.",
+        "Author comparisons include WFC, GAN and latent-space evolution on limited 2D sample settings; the choice of tile features and variation operator affects quality and efficiency. Author table rates training/generation speed qualitatively and acknowledges solution quality is harder to assess. Objective agreement is not verified gameplay, complete semantics or perceived human quality. arXiv manuscript CC BY 4.0, commercial game tiles and baseline model/data rights separate; author's own code license not independently established, no models/data/media/runtime.",
+        "Author-reported research only; no independent reproduction or runtime/media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2005-09324",
+    "title": "Towards Friendly Mixed Initiative Procedural Content Generation: Three Pillars of Industry",
+    "description": "Industry-oriented design position on preserving designer agency, creative iteration speed and compatibility with existing asset workflows.",
+    "authors": "Gorm Lai, William Latham, Frederic Fol Leymarie",
+    "year": 2020,
+    "publication": "Foundations of Digital Games (FDG 2020); arXiv v1",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "build"
+    ],
+    "topics": [
+      "Mixed-initiative PCG",
+      "Designer agency",
+      "Production integration"
+    ],
+    "url": "https://arxiv.org/abs/2005.09324v1",
+    "arxivId": "2005.09324",
+    "pdfUrl": "https://arxiv.org/pdf/2005.09324v1",
+    "doi": "10.1145/3402942.3402946",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author manuscript or publication listing",
+        "url": "https://arxiv.org/abs/2005.09324v1"
+      },
+      {
+        "label": "Publication DOI (same article)",
+        "url": "https://doi.org/10.1145/3402942.3402946"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation, scope and limitations",
+        "url": "https://arxiv.org/html/2005.09324v1"
+      }
+    ],
+    "classification": "Authors support three design considerations through related literature and two case studies, including a review of advertised pipeline integration in twelve PCG tools. It is a design-practice argument, not a controlled industrial productivity benchmark or independent software compatibility evaluation. Existing studio/game examples and proprietary tool terms are not grants for access or reuse. Author manuscript nonexclusive distribution, ACM proceeding same paper. No commercial project, software, media or data accessed.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text or metadata",
+          "url": "https://arxiv.org/html/2005.09324v1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1145/3402942.3402946"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv non-exclusive distribution. Paper access does not establish code, model, asset, data or external service rights.",
+        "Authors support three design considerations through related literature and two case studies, including a review of advertised pipeline integration in twelve PCG tools. It is a design-practice argument, not a controlled industrial productivity benchmark or independent software compatibility evaluation. Existing studio/game examples and proprietary tool terms are not grants for access or reuse. Author manuscript nonexclusive distribution, ACM proceeding same paper. No commercial project, software, media or data accessed.",
+        "Author-reported research only; no independent reproduction or runtime/media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1145-2501988-2502011",
+    "title": "A Mixed-Initiative Tool for Designing Level Progressions in Games",
+    "description": "Mixed-initiative progression editing that keeps broad game-design constraints synchronized with individual level edits.",
+    "authors": "Eric Butler, Adam M. Smith, Yun-En Liu, Zoran Popović",
+    "year": 2013,
+    "publication": "ACM UIST 2013, 377–386",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Level progression",
+      "Constraint authoring",
+      "Mixed-initiative tools"
+    ],
+    "url": "https://www.ericbutler.net/publications",
+    "doi": "10.1145/2501988.2502011",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author manuscript or publication listing",
+        "url": "https://www.ericbutler.net/publications"
+      },
+      {
+        "label": "Publication DOI (same article)",
+        "url": "https://doi.org/10.1145/2501988.2502011"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation, scope and limitations",
+        "url": "https://www.ericbutler.net/assets/papers/uist2013_progression.pdf#page=1"
+      }
+    ],
+    "classification": "Author prototype in the educational puzzle game Refraction represents broad progression and local editing constraints, automatically exposes discrepancies and supports exploratory procedural suggestions. It is a proof-of-concept and does not establish transfer to all games or measured educational benefit, and actual learner records are outside scope. Author paper carries personal/classroom copy terms, not general reproduction; separate MIT project repository pinned. Exact DOI printed on author paper; DOI endpoint inaccessible, no retry. No game assets, learner data, native execution or tool use.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author-linked implementation source (not executed)",
+          "url": "https://github.com/edbutler/uist2013progression",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/edbutler/uist2013progression/blob/8b540c8e9eaabc2f2fcc1977816cebac6b7f340e/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text or metadata",
+          "url": "https://www.ericbutler.net/assets/papers/uist2013_progression.pdf#page=1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1145/2501988.2502011"
+        },
+        {
+          "label": "Pinned code license, not data/art rights",
+          "url": "https://github.com/edbutler/uist2013progression/blob/8b540c8e9eaabc2f2fcc1977816cebac6b7f340e/LICENSE"
+        }
+      ],
+      "notes": [
+        "Paper terms: Author manuscript personal/classroom copy terms only. Paper access does not establish code, model, asset, data or external service rights.",
+        "Author prototype in the educational puzzle game Refraction represents broad progression and local editing constraints, automatically exposes discrepancies and supports exploratory procedural suggestions. It is a proof-of-concept and does not establish transfer to all games or measured educational benefit, and actual learner records are outside scope. Author paper carries personal/classroom copy terms, not general reproduction; separate MIT project repository pinned. Exact DOI printed on author paper; DOI endpoint inaccessible, no retry. No game assets, learner data, native execution or tool use.",
+        "Author-reported research only; no independent reproduction or runtime/media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-tg-2019-2917792",
+    "title": "Procedural Puzzle Generation: A Survey",
+    "description": "Survey of methods for procedural puzzle generation, with a taxonomy of approaches and challenges for adding puzzles to broader game experiences.",
+    "authors": "Barbara De Kegel, Mads Haahr",
+    "year": 2020,
+    "publication": "IEEE Transactions on Games 12(1), 21–40 (2020)",
+    "referenceType": "survey",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "model"
+    ],
+    "topics": [
+      "Procedural puzzles",
+      "Method taxonomy",
+      "Puzzle design research"
+    ],
+    "url": "https://publications.scss.tcd.ie/RSS/publications.php?u=haahrm",
+    "doi": "10.1109/TG.2019.2917792",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author manuscript or publication listing",
+        "url": "https://publications.scss.tcd.ie/RSS/publications.php?u=haahrm"
+      },
+      {
+        "label": "Publication DOI (same article)",
+        "url": "https://doi.org/10.1109/TG.2019.2917792"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation, scope and limitations",
+        "url": "https://www.scss.tcd.ie/mads.haahr/papers/de-kegel-2020-transactions.pdf#page=1"
+      }
+    ],
+    "classification": "Author survey reports 32 methods across 11 puzzle categories and seven analytic characteristics; focuses on available work through its publication rather than a current comprehensive evaluation. Puzzle-only generation is more represented than integration with broader games; conclusions concern research coverage and promising directions, not a new benchmark or verified puzzle quality. Author university-hosted paper and faculty bibliography identify exact DOI; institutional repository page inaccessible, not retried. Copyright is held by IEEE, no code, dataset or general republication license established. No puzzle content, software, data or media acquired or run.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text or metadata",
+          "url": "https://www.scss.tcd.ie/mads.haahr/papers/de-kegel-2020-transactions.pdf#page=1"
+        },
+        {
+          "label": "Publication DOI",
+          "url": "https://doi.org/10.1109/TG.2019.2917792"
+        }
+      ],
+      "notes": [
+        "Paper terms: IEEE copyright; general republication not established. Paper access does not establish code, model, asset, data or external service rights.",
+        "Author survey reports 32 methods across 11 puzzle categories and seven analytic characteristics; focuses on available work through its publication rather than a current comprehensive evaluation. Puzzle-only generation is more represented than integration with broader games; conclusions concern research coverage and promising directions, not a new benchmark or verified puzzle quality. Author university-hosted paper and faculty bibliography identify exact DOI; institutional repository page inaccessible, not retried. Copyright is held by IEEE, no code, dataset or general republication license established. No puzzle content, software, data or media acquired or run.",
+        "Author-reported research only; no independent reproduction or runtime/media/data access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2109-05489",
+    "title": "Illuminating Diverse Neural Cellular Automata for Level Generation",
+    "description": "Uses quality-diversity search to collect small neural cellular automata as distinct generators of 2D tile-based game levels.",
+    "authors": "Sam Earle, Justin Snider, Matthew C. Fontaine, Stefanos Nikolaidis, Julian Togelius",
+    "year": 2022,
+    "publication": "arXiv manuscript v2 (2022); final publication metadata not independently confirmed",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Neural cellular automata",
+      "Quality diversity",
+      "Solvability proxies"
+    ],
+    "url": "https://arxiv.org/abs/2109.05489v2",
+    "arxivId": "2109.05489",
+    "pdfUrl": "https://arxiv.org/pdf/2109.05489v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author manuscript or publication listing",
+        "url": "https://arxiv.org/abs/2109.05489v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper evaluation, scope and limitations",
+        "url": "https://arxiv.org/html/2109.05489v2"
+      }
+    ],
+    "classification": "Author experiments compare generator representations in maze and puzzle-game settings; archives vary along designer-selected measures, while deterministic solver validity is not player experience. More complex generators are more brittle, intra-generator diversity falls with interrelated constraints, and CMA-ME cost limits network size; the authors explicitly do not compare every alternative generator. Paper CC BY 4.0; shared control-pcgrl source has a pinned MIT-style permission notice with upstream Ahmed Khalifa copyright, not a separate newly invented engine or commercial asset grant. Final DOI alias 10.1145/3512290.3528754 endpoint inaccessible, no retry, not added as verified DOI. No gameplay, original imagery, agents, model weights or data obtained.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author-linked implementation source (not executed)",
+          "url": "https://github.com/smearle/control-pcgrl",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT-style permission notice (upstream Ahmed Khalifa copyright)",
+            "url": "https://github.com/smearle/control-pcgrl/blob/8bde536cf0cefce8f165e414bbde5b0d14efc2fb/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text or metadata",
+          "url": "https://arxiv.org/html/2109.05489v2"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "Pinned code license, not data/art rights",
+          "url": "https://github.com/smearle/control-pcgrl/blob/8bde536cf0cefce8f165e414bbde5b0d14efc2fb/LICENSE"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0. Paper access does not establish code, model, asset, data or external service rights.",
+        "Author experiments compare generator representations in maze and puzzle-game settings; archives vary along designer-selected measures, while deterministic solver validity is not player experience. More complex generators are more brittle, intra-generator diversity falls with interrelated constraints, and CMA-ME cost limits network size; the authors explicitly do not compare every alternative generator. Paper CC BY 4.0; shared control-pcgrl source has a pinned MIT-style permission notice with upstream Ahmed Khalifa copyright, not a separate newly invented engine or commercial asset grant. Final DOI alias 10.1145/3512290.3528754 endpoint inaccessible, no retry, not added as verified DOI. No gameplay, original imagery, agents, model weights or data obtained.",
+        "Author-reported research only; no independent reproduction or runtime/media/data access."
+      ]
+    }
   }
 ]

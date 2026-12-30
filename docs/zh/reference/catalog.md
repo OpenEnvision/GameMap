@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **899 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **913 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -27,11 +27,11 @@
 
 - [1. 编程智能体](#agents) — 26 项资源
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 17 项资源
-- [3. 引擎与渲染](#engines) — 145 项资源
-- [4. 2D 美术与精灵](#2d) — 327 项资源
-- [5. 3D 资产与动画](#3d) — 186 项资源
+- [3. 引擎与渲染](#engines) — 146 项资源
+- [4. 2D 美术与精灵](#2d) — 329 项资源
+- [5. 3D 资产与动画](#3d) — 190 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 131 项资源
+- [7. 游戏生成与设计](#production) — 138 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -838,6 +838,7 @@ Epic 的 UE5 工程内含大小两张城市地图。先打开 Small_City_LVL，�
 | [Threedog.js](https://github.com/penstic123-code/Threedog.js-Game-Engine) · 2026 | 面向智能体创作的 Three.js 游戏引擎，包含场景系统和浏览器验证。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Verteron Engine](https://github.com/bbalazs2002/Verteron-Engine) · 2026 | 通过 C++／WASM 游戏模块及 WebGPU 实现的网页游戏引擎和可视编辑器，作者 CI 覆盖编译、编辑器与导出路径。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Pliant](https://github.com/CommonCapital/Pliant) · 2026 | 用于游戏与动画视觉特效的轻量 C++20 虚拟布料和软体模拟库。 | 工具与平台 | 代码开发 / 测试验证 / 运行时 AI |
+| [AGGE (Artificial General Game Engine)](https://github.com/LAYOkin/agge) · 2026 | 预 Alpha 二维游戏引擎，视觉编辑器、CLI 与本地 MCP 共享项目事务模型。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 运行时 AI |
 | [Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA) · 2026 | 标志性的开源回合制末世生存 Roguelike 游戏，拥有程序化开放世界（CC-BY-SA-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
 | [Endless Sky](https://github.com/endless-sky/endless-sky) · 2026 | 使用 C++ 编写的开源太空探索、星际贸易与舰队战斗沙盒游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 美术资产 / 发布 |
 | [The Battle for Wesnoth](https://github.com/wesnoth/wesnoth) · 2026 | 经典的开源奇幻回合制战术策略游戏，含多条单人战役与在线对战（GPL-2.0+）。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 运行时 AI / 发布 |
@@ -1003,6 +1004,12 @@ Epic 的 UE5 工程内含大小两张城市地图。先打开 Small_City_LVL，�
 固定 CMake 版本 0.1.0，审阅实质实现源码与 MIT 许可证。精确作者 CI 52254090299 完成 Windows、Linux、macOS、sanitizers 和单精度五项作业，每项包含 CMake 构建与 CTest。作者说明碰撞覆盖有限、无双向碰撞体反馈、单线程执行及精度权衡。重复性限相同构建与输入，不证明跨编译器／机器逐位一致。作者 Apple silicon 单线程性能表仅特定环境，不代表实际游戏帧率或普遍引擎验证。非 AI 的虚拟动画／视觉特效库，自身不渲染。未独立模拟或验证真实物理，未执行或取得工具、设备、音频、模型、数据、示例或媒体。
 
 标签: `Soft-body visual effects` · `Virtual cloth` · `C++` · `Game physics library`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/CommonCapital/Pliant/tree/e147b04b3a3d5163bdcbbcc9295b4778fe3e554a) · [Pinned software license](https://github.com/CommonCapital/Pliant/blob/e147b04b3a3d5163bdcbbcc9295b4778fe3e554a/LICENSE) · [Pinned README.md](https://github.com/CommonCapital/Pliant/blob/e147b04b3a3d5163bdcbbcc9295b4778fe3e554a/README.md) · [Pinned CMakeLists.txt](https://github.com/CommonCapital/Pliant/blob/e147b04b3a3d5163bdcbbcc9295b4778fe3e554a/CMakeLists.txt) · [Pinned include/pliant/pliant.hpp](https://github.com/CommonCapital/Pliant/blob/e147b04b3a3d5163bdcbbcc9295b4778fe3e554a/include/pliant/pliant.hpp) · [Pinned src/world.cpp](https://github.com/CommonCapital/Pliant/blob/e147b04b3a3d5163bdcbbcc9295b4778fe3e554a/src/world.cpp) · [Exact author CI](https://github.com/CommonCapital/Pliant/actions/runs/52254090299)
+
+**[AGGE (Artificial General Game Engine)](https://github.com/LAYOkin/agge)**
+
+固定开发文档为 0.0.0-prealpha，工程格式/API 与存档可能变动。固定作者 CI 46154158213 的 Windows/macOS/Linux 锁定格式、Clippy、workspace 测试成功；Vulkan 特性 Studio 测试仅 Windows 成功，Mac/Linux 跳过，系统依赖设置仅 Linux。不是解包 GUI、真实图形/音频设备 QA 或平台认证。作者与 Godot 4.5.1 的六项脚本化编辑 transcript 对照均通过各自 fixture 检查；token 计数排除设置、工具 schema、推理与 API 封装，不是实际模型会话或通用节省。原生 QA、更新/安装/签名、网页/移动端和 v0.1 就绪仍未完成。作者声明 MIT 源/示例，依赖权利独立。未访问或运行原生、游戏、agent 会话、素材、音频或记录文件。
+
+标签: `Rust` · `Agent-first engine` · `Deterministic replay`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/LAYOkin/agge/tree/c3c4411be8cf2968addc892a2ddf9c1cb3fbcd27) · [Pinned MIT software license](https://github.com/LAYOkin/agge/blob/c3c4411be8cf2968addc892a2ddf9c1cb3fbcd27/LICENSE) · [Pinned author documentation](https://github.com/LAYOkin/agge/blob/c3c4411be8cf2968addc892a2ddf9c1cb3fbcd27/README.md) · [Pinned docs/release.md](https://github.com/LAYOkin/agge/blob/c3c4411be8cf2968addc892a2ddf9c1cb3fbcd27/docs/release.md) · [Pinned bench/README.md](https://github.com/LAYOkin/agge/blob/c3c4411be8cf2968addc892a2ddf9c1cb3fbcd27/bench/README.md) · [Exact author CI CI (not independently run)](https://github.com/LAYOkin/agge/actions/runs/46154158213)
 
 **[Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA)**
 
@@ -1618,6 +1625,8 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 | [Aseprite MCP (Rust)](https://github.com/asugan/aseprite-mcp-rust) · 2026 | 供代理控制的 Aseprite 像素图编辑、动画检查和事务式导出。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Animated Primitive 2D](https://github.com/shnotsh/animated-primitive-2d) · 2026 | Godot 4.7 矢量形状与关键帧编辑插件，面向引擎内轻量二维视觉素材。 | 工具与平台 | 美术资产 / 场景 |
 | [Randabones](https://github.com/kyradais/randabones) · 2026 | 浏览器二维骨骼动画编辑器，含网格变形与可嵌入播放运行时。 | 工具与平台 | 美术资产 / 代码开发 |
+| [Wored](https://github.com/alwaysrice/game-world-editor) · 2024 | 面向 MonoGame/.NET 生态的俯视二维游戏关卡与精灵图集编辑。 | 工具与平台 | 场景 / 美术资产 |
+| [TileMason](https://github.com/Xeehho/tilemason) · 2026 | 独立二维像素地图编辑源码，含可编辑素材、分层、撤销、地图检查及 Godot 场景/JSON 导出。 | 工具与平台 | 场景 / 美术资产 / 测试验证 |
 | [PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp) | 通过 API 和 MCP 生成像素角色、动画及无缝瓦片集的资产工具。 | 工具与平台 | 美术资产 / 场景 |
 | [Cavern](https://github.com/challacade/cavern) · 2026 | 使用 Lua 与 LÖVE2D 制作的完整 2D 冒险游戏，支持浏览器游玩（MIT / CC-BY-NC-ND-4.0）。 | 工具与平台 | 代码开发 / 美术资产 / 运行时 AI / 发布 |
 | [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) · 2026 | 历史悠久的旗舰级开源战术 Roguelike 地牢游戏，支持浏览器/SSH 在线与桌面端（GPLv2+）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
@@ -1975,6 +1984,18 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 固定 package 编辑器 0.1.0，作者 README 标示 runtime 0.7.0，描述无运行依赖的 JavaScript 编写/播放、蒙皮和槽位编辑以及 runtime JSON 或原项目文件序列化。DragonBones 5.5 导入导出属于格式兼容，不保证所有骨骼、引擎或第三方作品；作者 README 独立署名 DragonBones，运行时/素材可能有各自条款。固定 push CI 零条；未打开浏览器、托管编辑器、项目导入导出或游戏。MIT 原创代码，不主张第三方图片/动画权利。
 
 标签: `2D skeletal animation` · `Browser editor` · `Runtime export`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/kyradais/randabones/tree/f6d5927beee7440060155f3cd7e9d8ba66520edc) · [Pinned MIT software license](https://github.com/kyradais/randabones/blob/f6d5927beee7440060155f3cd7e9d8ba66520edc/LICENSE) · [Pinned author documentation](https://github.com/kyradais/randabones/blob/f6d5927beee7440060155f3cd7e9d8ba66520edc/README.md) · [Pinned project/package configuration](https://github.com/kyradais/randabones/blob/f6d5927beee7440060155f3cd7e9d8ba66520edc/package.json)
+
+**[Wored](https://github.com/alwaysrice/game-world-editor)**
+
+固定 README 表明 MonoGame、.NET 8 和 Nez 库，提供正交图块与自由变换场景层、多精灵组合、逐帧/半关键帧动画及自定义属性。历史 Matsukari/game-world-editor 路径与当前 alwaysrice 仓库按作者文档视为同一来源，不重复计数。不主张一般 Godot/Unity 兼容。固定 push CI 零条，未独立验证桌面工具或游戏。MIT 版权所有 Matsukari；Nez/MonoGame 与源精灵权利独立。未取得或运行媒体、构建、精灵包或项目。
+
+标签: `MonoGame` · `Sprites` · `Tilemaps`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/alwaysrice/game-world-editor/tree/7edd4ce07e3f6fecff15bf70c801d7a456de00f0) · [Pinned MIT software license](https://github.com/alwaysrice/game-world-editor/blob/7edd4ce07e3f6fecff15bf70c801d7a456de00f0/LICENSE) · [Pinned author documentation](https://github.com/alwaysrice/game-world-editor/blob/7edd4ce07e3f6fecff15bf70c801d7a456de00f0/README.md)
+
+**[TileMason](https://github.com/Xeehho/tilemason)**
+
+固定 project 0.1.0 与 Godot 4.6 GL Compatibility；作者描述首版待发布，未验证原生分发包。作者报告 16 个自动化探针，但固定 push CI 35826924431 仅有导入、全部脚本解析及冒烟启动，不是完整探针、GUI 或全平台打包验证。源码描述游戏地图检查、摆放和游戏场景导出，不是现实道路或基建指导。MIT 原创源；作者声明程序生成演示占位素材 CC0，外来素材包版权归各自作者。未取得演示素材、用户项目、二进制或运行环境，未独立测试导出或渲染。
+
+标签: `Godot` · `Pixel map editor` · `Map QA`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/Xeehho/tilemason/tree/a884bd73ff9475aa97eda2e108942c7c4839e669) · [Pinned MIT software license](https://github.com/Xeehho/tilemason/blob/a884bd73ff9475aa97eda2e108942c7c4839e669/LICENSE) · [Pinned author documentation](https://github.com/Xeehho/tilemason/blob/a884bd73ff9475aa97eda2e108942c7c4839e669/README.md) · [Pinned project.godot](https://github.com/Xeehho/tilemason/blob/a884bd73ff9475aa97eda2e108942c7c4839e669/project.godot) · [Exact author CI CI (not independently run)](https://github.com/Xeehho/tilemason/actions/runs/35826924431)
 
 **[PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp)**
 
@@ -5163,6 +5184,10 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [Mossridge Terrain](https://github.com/Skuarex5/Mossridge-Terrain) · 2026 | Godot 4.8 游戏地形编辑器，支持塑形、绘制及多模型画笔摆放。 | 工具与平台 | 场景 / 美术资产 |
 | [Unity Animation Relinker](https://github.com/spy-crab/Unity-animation-Relinker) · 2026 | 虚拟角色层级调整后，定位并修复 Unity 动画绑定路径的编辑器工具。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Godot Voxel Level Editor](https://github.com/pixelipy/Godot-Voxel-Level-Editor) · 2022 | 历史 Godot 3 时代体素关卡编辑示例，区分方块几何与对象场景。 | 工具与平台 | 场景 / 美术资产 |
+| [Godot Shader Studio](https://github.com/slice-soft/ss-godot-shader-studio) · 2026 | 纯 GDScript Godot 4 可视化着色器编写插件，自有图格式编译为可读 shader。 | 工具与平台 | 美术资产 / 代码开发 / 测试验证 |
+| [Honami Animation System](https://github.com/loyal-studio/Honami-Animation-System) · 2026 | 视觉动画节点与时间线，用 Unity Animator 的 PlayableGraph 替代标准控制器。 | 工具与平台 | 美术资产 / 代码开发 |
+| [Hewn](https://github.com/haker2377/hewn) · 2026 | Godot 4.7 纯编辑器网格与关卡工具，具有多边形编辑、虚构场景构建、UV 绘制及标准节点导出。 | 工具与平台 | 场景 / 美术资产 |
+| [CSG Mesh Editor](https://github.com/PiCode9560/godot-csg-mesh-editor) · 2026 | Godot 网格原型插件，将 CSG 编辑树保留为网格资源元数据，便于之后再次编辑。 | 工具与平台 | 场景 / 美术资产 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -5513,6 +5538,30 @@ Hoork 固定插件 0.3.2。作者描述 Godot 4 中可定制块类型、声明�
 固定 2022 年代工程 config_version=4 使用 Spatial 和 NativeScript/GDNative GitAPI singleton，未证 Godot 4 兼容。作者描述画笔、逐面方块网格和对象场景实例、区块生命周期、共享纹理图集，并说明保存慢及排序错误。Native GitAPI 和示例素材是未核的独立依赖/权利，未获取或执行；不建议加载原生 singleton。固定 push CI 零条；仅作者 demo，未独立评估，也不宣称现代生产可用。MIT 仓库源代码，不代表全部依赖/美术授权。
 
 标签: `Godot 3` · `Voxel editing` · `Chunked level authoring`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/pixelipy/Godot-Voxel-Level-Editor/tree/9e26543d6cb39801f321a4696b22563a1884cdc6) · [Pinned MIT software license](https://github.com/pixelipy/Godot-Voxel-Level-Editor/blob/9e26543d6cb39801f321a4696b22563a1884cdc6/LICENSE) · [Pinned author documentation](https://github.com/pixelipy/Godot-Voxel-Level-Editor/blob/9e26543d6cb39801f321a4696b22563a1884cdc6/README.md) · [Pinned project/package configuration](https://github.com/pixelipy/Godot-Voxel-Level-Editor/blob/9e26543d6cb39801f321a4696b22563a1884cdc6/project.godot)
+
+**[Godot Shader Studio](https://github.com/slice-soft/ss-godot-shader-studio)**
+
+固定 plugin 0.11.1，作者声明 Godot 4.5+，图/类型/编译器/序列化与内置 VisualShader 不同；导出的普通 .gdshader 无需插件运行时（作者声明），README 列 27 类 295 节点。作者文档描述节点/域 shader 解析套件，但固定 push CI 48318067071 只有 release/docs/landing PR 和打包，部分 release 同步/checkout 跳过；未观察到该 pin 的 shader 解析或 GPU 渲染测试。MIT 源代码，作者说明 Slice Soft/Abeki Studio GameForge 项目，不使用品牌资产。未运行编辑器、编译、下载 release、媒体或第三方源/项目。
+
+标签: `Godot` · `Shader nodes` · `Material authoring`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/slice-soft/ss-godot-shader-studio/tree/fe0f21cac6821013abcc54039b5de98a1555b6f8) · [Pinned MIT software license](https://github.com/slice-soft/ss-godot-shader-studio/blob/fe0f21cac6821013abcc54039b5de98a1555b6f8/LICENSE) · [Pinned author documentation](https://github.com/slice-soft/ss-godot-shader-studio/blob/fe0f21cac6821013abcc54039b5de98a1555b6f8/README.md) · [Pinned project/package configuration](https://github.com/slice-soft/ss-godot-shader-studio/blob/fe0f21cac6821013abcc54039b5de98a1555b6f8/addons/ss_godot_shader_studio/plugin.cfg) · [Exact author CI Release (not independently run)](https://github.com/slice-soft/ss-godot-shader-studio/actions/runs/48318067071)
+
+**[Honami Animation System](https://github.com/loyal-studio/Honami-Animation-System)**
+
+固定 package 0.3.0-beta.1、Unity 6000.0，明确依赖 Burst 1.8.18、Collections 2.5.1、Mathematics 1.3.2。Beta 支持虚拟角色/道具片段、节点图、过渡及遮罩混合。作者宣称计算循环无分配，但无独立性能验证；无运行时 Humanoid 重定向，混合列表扁平且不支持嵌套/Direct，aim-offset 为计划功能。未测试作者离线 Humanoid Baker。固定 push CI 零条。MIT 仓库代码，Unity/依赖与外来商业动画片段另有权利。不访问真人/机器人或实际动作、设备、项目、动画模型、音视频或运行环境。
+
+标签: `Unity` · `Animation graph` · `Virtual rig workflow`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/loyal-studio/Honami-Animation-System/tree/02f3d34e4efee8960b5662349e1d325edd375c64) · [Pinned MIT software license](https://github.com/loyal-studio/Honami-Animation-System/blob/02f3d34e4efee8960b5662349e1d325edd375c64/LICENSE) · [Pinned author documentation](https://github.com/loyal-studio/Honami-Animation-System/blob/02f3d34e4efee8960b5662349e1d325edd375c64/README.md) · [Pinned project/package configuration](https://github.com/loyal-studio/Honami-Animation-System/blob/02f3d34e4efee8960b5662349e1d325edd375c64/package.json)
+
+**[Hewn](https://github.com/haker2377/hewn)**
+
+固定 plugin 0.9 早期版。作者说明导出时自定义对象转成标准 Godot 场景节点与网格，README 称无需运行时插件。原生 C++ GDExtension 构建用 godot-cpp。固定作者 push CI 52756148296 和 52756148023 的 Windows/macOS/Linux 构建成功，依赖缓存相关获取步骤跳过；第一项打包发布，第二项发布 job 跳过。它们是编译/打包关卡，未在这些任务中观察到作者文档手工编辑器输入或几何回归测试。作者警告早期版编辑可能失败，需保留备份。MIT 源代码；固定 THIRD_PARTY 独立署名 Godot Engine 贡献者的 MIT godot-cpp。未取得或运行导入网格、工具、二进制、媒体或编辑器。
+
+标签: `Godot` · `Mesh modeling` · `Level authoring`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/haker2377/hewn/tree/936a5ead7bb05e3a9bfc8110e64073cc54d4df7a) · [Pinned MIT software license](https://github.com/haker2377/hewn/blob/936a5ead7bb05e3a9bfc8110e64073cc54d4df7a/LICENSE) · [Pinned author documentation](https://github.com/haker2377/hewn/blob/936a5ead7bb05e3a9bfc8110e64073cc54d4df7a/README.md) · [Pinned THIRD_PARTY.md](https://github.com/haker2377/hewn/blob/936a5ead7bb05e3a9bfc8110e64073cc54d4df7a/THIRD_PARTY.md) · [Pinned project/addons/hewn/plugin.cfg](https://github.com/haker2377/hewn/blob/936a5ead7bb05e3a9bfc8110e64073cc54d4df7a/project/addons/hewn/plugin.cfg) · [Exact author CI Build (not independently run)](https://github.com/haker2377/hewn/actions/runs/52756148296) · [Exact author CI Build (not independently run)](https://github.com/haker2377/hewn/actions/runs/52756148023)
+
+**[CSG Mesh Editor](https://github.com/PiCode9560/godot-csg-mesh-editor)**
+
+固定源描述将 CSG 编辑应用到新建或现有网格并保留编辑元数据，不同于完整多边形建模、程序地牢工具或单向 CSG 烘焙。未独立确证插件具体版本和完整 Godot 兼容矩阵，作者列出官方资产目录链接。固定 push CI 零条；未独立测试往返编辑、拓扑、渲染、碰撞或编辑器。MIT 原创软件，导入模型和引擎资产独立。未编辑实际网格或安装。
+
+标签: `Godot` · `CSG` · `Non-destructive mesh editing`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/PiCode9560/godot-csg-mesh-editor/tree/5afc1f8fb25f0922ebfb832608d7d9fbaa963db9) · [Pinned MIT software license](https://github.com/PiCode9560/godot-csg-mesh-editor/blob/5afc1f8fb25f0922ebfb832608d7d9fbaa963db9/LICENSE) · [Pinned author documentation](https://github.com/PiCode9560/godot-csg-mesh-editor/blob/5afc1f8fb25f0922ebfb832608d7d9fbaa963db9/README.md)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -7547,6 +7596,13 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Intertext](https://github.com/nederik/Intertext) · 2026 | 可视化分支游戏对话编写，配合共享规则的 GDScript/C# 运行时一致性检查及可选 AI 助手接口。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
 | [Synthos Frame Debugger Exporter](https://github.com/GRIMREAPER35487/SynFrameDebugger) · 2026 | Unity 编辑器帧调试事件与渲染诊断的结构化 JSON 导出。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Unity Asset Validation Tests](https://github.com/miltoncandelero/UnityAssetValidationTests) · 2026 | Unity 项目已删除资源链接、组件及必填字段契约的编辑器模式回归检查。 | 工具与平台 | 美术资产 / 测试验证 |
+| [ProtoLevel](https://github.com/fionov-a-v/ProtoLevel) · 2026 | 浏览器游戏世界灰盒编辑器，具有结构化场景契约、跨引擎导入与可选助手接口。 | 工具与平台 | 需求规划 / 场景 / 美术资产 / 测试验证 |
+| [Unity Visual Debugging Utilities](https://github.com/d-davison/Unity-Visual-Debugging-Utilities) · 2025 | Unity 游戏逻辑调试叠层与虚拟场景空间诊断辅助工具。 | 工具与平台 | 代码开发 / 测试验证 |
+| [Questify](https://github.com/TheWalruzz/godot-questify) · 2024 | Godot 4 节点式任务图编辑器及运行时管理器，支持资源、目标和条件事件。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [EasyLocalizationTool](https://github.com/zompi2/UE4EasyLocalizationTool) · 2026 | Unreal 游戏本地化流程，将结构化翻译 CSV 导入本地化资源和字符串表。 | 工具与平台 | 美术资产 / 代码开发 / 测试验证 |
+| [LocTool (LocalizationTracker)](https://github.com/OwlcatGames/LocalizationTool) · 2024 | 作者发布的游戏本地化追踪工具，用于项目字符串 JSON、翻译交接与导入差异复核。 | 工具与平台 | 美术资产 / 需求规划 / 测试验证 |
+| [Excel to Unity](https://github.com/hnb-rabear/excel-to-unity) · 2023 | 面向 Unity 的游戏设计数据表工具，支持结构化表格输入、ID/常量管理与 JSON 导出。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 |
+| [Simple Engine MCP](https://github.com/yongwoon123/SimpleEngine-MCP) · 2026 | 面向非开源宿主引擎的游戏 MCP 和 agent 评测项目，作者提供工具调用和试玩失败证据。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -7863,6 +7919,48 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 固定仓库描述场景、Prefab、ScriptableObject 检查，包括已删除 Addressable 引用（实验性且仅适用于可选包）、必填字段、缺失组件与孤立 Prefab 基础。用途为静态编辑器资源 QA，不是 Player mode 测试；作者包含人为失败条件示例，不是普通游戏。Required 属性可来自单独工具或自有属性；可选商业 Odin Inspector、Unity/Addressables 权利独立。固定 push CI 返回零条，仅源文档核验，未安装或在任何项目运行。作者资料是实用起点，不保证覆盖完整性或引擎版本兼容。MIT 仓库代码，第三方条款独立。
 
 标签: `Unity` · `Editor tests` · `Broken references`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/miltoncandelero/UnityAssetValidationTests/tree/8655586303946ff796f6c43338e5a44109abe627) · [Pinned MIT software license](https://github.com/miltoncandelero/UnityAssetValidationTests/blob/8655586303946ff796f6c43338e5a44109abe627/LICENSE) · [Pinned author documentation](https://github.com/miltoncandelero/UnityAssetValidationTests/blob/8655586303946ff796f6c43338e5a44109abe627/README.md)
+
+**[ProtoLevel](https://github.com/fionov-a-v/ProtoLevel)**
+
+固定 Unity importer 0.5.0 声明 2021.3；作者描述 Godot 4.3+ 导入、world.json schema、GLB 导出、可编辑灰盒与非破坏性重导入。固定作者 push CI 52717334285 的 5 项任务成功：Unity .NET 重导入规划（非 Unity editor）、schema/PWA/翻译、Chromium 使用替代渲染器的三维分支（非 WebGL 渲染）、Node 单测/MCP 与 Khronos glTF 验证、Godot 4.3 无界面导入/碰撞/保存/再加载 fixture。作者明确 demo 中 AI 对话为脚本化；未独立查看视频或编辑器渲染。MIT 源代码，vendored Three.js r170 MIT 独立署名。未获取或运行真实场景项目、外部 MCP 行为、原生或媒体。
+
+标签: `World authoring` · `Godot` · `Unity` · `glTF`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/fionov-a-v/ProtoLevel/tree/72b129ba2073553b5be6ce0303b073e45b6b1fef) · [Pinned MIT software license](https://github.com/fionov-a-v/ProtoLevel/blob/72b129ba2073553b5be6ce0303b073e45b6b1fef/LICENSE) · [Pinned author documentation](https://github.com/fionov-a-v/ProtoLevel/blob/72b129ba2073553b5be6ce0303b073e45b6b1fef/README.md) · [Pinned project/package configuration](https://github.com/fionov-a-v/ProtoLevel/blob/72b129ba2073553b5be6ce0303b073e45b6b1fef/unity/com.protolevel.importer/package.json) · [Exact author CI CI (not independently run)](https://github.com/fionov-a-v/ProtoLevel/actions/runs/52717334285)
+
+**[Unity Visual Debugging Utilities](https://github.com/d-davison/Unity-Visual-Debugging-Utilities)**
+
+固定 package 1.0.1 声明 Unity 6000.3，作者称使用 6000.3.12f1 开发。提供屏幕消息与场景空间形状/文本叠层，类似 Unreal 常见诊断显示但为独立 Unity 实现。自动 singleton 跨场景保留，图形可覆盖被遮挡对象；它们是调试叠层，不是游戏美术或普通实玩证明。固定 push CI 零条。MIT 源许可证适用；虽 README 描述宽松署名，仍保留正式版权声明，第三方引擎和艺术权利独立。不涉及现实基建或控制、项目数据、媒体或 Unity 执行。
+
+标签: `Unity` · `Visual debugging` · `Diagnostic overlays`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/d-davison/Unity-Visual-Debugging-Utilities/tree/ed72563b6798523a4bfcfba50bbcc8646e0580ff) · [Pinned MIT software license](https://github.com/d-davison/Unity-Visual-Debugging-Utilities/blob/ed72563b6798523a4bfcfba50bbcc8646e0580ff/LICENSE) · [Pinned author documentation](https://github.com/d-davison/Unity-Visual-Debugging-Utilities/blob/ed72563b6798523a4bfcfba50bbcc8646e0580ff/README.md) · [Pinned project/package configuration](https://github.com/d-davison/Unity-Visual-Debugging-Utilities/blob/ed72563b6798523a4bfcfba50bbcc8646e0580ff/Unity-Visual-Debugging-Utilities-Project/Assets/Plugins/Dandev/package.json)
+
+**[Questify](https://github.com/TheWalruzz/godot-questify)**
+
+固定 plugin 1.8.1。作者描述单一开始/结束节点及路径收敛、实例化任务资源而不是直接改变原资源、目标及条件信号，另有带注意事项的 C# 便捷包装。任务进程独立于对话编写编辑器功能；无需 AI 生成。多数编辑动作支持撤销/重做，并非普遍恢复保证。固定作者 push CI 零条，未独立运行 Godot 编辑器、游戏集成或任务图正确性检查。MIT 源代码及插件作者署名，第三方游戏内容独立。
+
+标签: `Godot` · `Quest graphs` · `Game state`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/TheWalruzz/godot-questify/tree/a102ab1bd4f0ee4280d5370d9aab2b49f8843325) · [Pinned MIT software license](https://github.com/TheWalruzz/godot-questify/blob/a102ab1bd4f0ee4280d5370d9aab2b49f8843325/LICENSE) · [Pinned author documentation](https://github.com/TheWalruzz/godot-questify/blob/a102ab1bd4f0ee4280d5370d9aab2b49f8843325/README.md) · [Pinned project/package configuration](https://github.com/TheWalruzz/godot-questify/blob/a102ab1bd4f0ee4280d5370d9aab2b49f8843325/addons/questify/plugin.cfg)
+
+**[EasyLocalizationTool](https://github.com/zompi2/UE4EasyLocalizationTool)**
+
+固定 uplugin 1.11.2 的运行时、导入、编辑器、测试模块均声明 Win64 allowlist。作者 README 列 UE 4.27、5.2 与 5.4–5.8；另外的预编译版本不等于本次固定源。UE 5.3 Widget 文字 package identifier 存在公开说明的问题。作者描述 CSV 导入自动测试并明确警告会清空本地化目录，未运行或修改任何文件。固定 push CI 零条。作者已发布游戏使用情况属于自述，非独立兼容性或商业资料访问。MIT 源代码，Unreal/Fab 与项目翻译权利独立；未取得二进制、账号、商业游戏素材或翻译文字。
+
+标签: `Unreal Engine` · `Localization` · `CSV import`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/zompi2/UE4EasyLocalizationTool/tree/2c59fe8f8fa0a69dc50e558dd651f699ebf8971f) · [Pinned MIT software license](https://github.com/zompi2/UE4EasyLocalizationTool/blob/2c59fe8f8fa0a69dc50e558dd651f699ebf8971f/LICENSE) · [Pinned author documentation](https://github.com/zompi2/UE4EasyLocalizationTool/blob/2c59fe8f8fa0a69dc50e558dd651f699ebf8971f/README.md) · [Pinned project/package configuration](https://github.com/zompi2/UE4EasyLocalizationTool/blob/2c59fe8f8fa0a69dc50e558dd651f699ebf8971f/EasyLocalizationTool.uplugin)
+
+**[LocTool (LocalizationTracker)](https://github.com/OwlcatGames/LocalizationTool)**
+
+固定仓库用户指南描述源/目标语言、属性/标签、项目字符串 JSON、过滤导出及翻译导入差异与错误报告。支持自有项目目录，与可选商业游戏 mod 制作场景独立；本目录不要求商业游戏或资料。固定 pin push CI 零条；未证原生平台矩阵、当前打包版本、本地化质量或项目执行。仅 MIT 工具源代码许可，游戏文本、外部翻译、品牌与第三方商业资产不由其授予。仅核源元数据，未取得实际翻译字符串、项目或工具，未运行。
+
+标签: `Game localization` · `Translation QA` · `Import review`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/OwlcatGames/LocalizationTool/tree/f7aafe8cb6bb2c19ae316a56006f21a92d3877e7) · [Pinned MIT software license](https://github.com/OwlcatGames/LocalizationTool/blob/f7aafe8cb6bb2c19ae316a56006f21a92d3877e7/LICENSE) · [Pinned author documentation](https://github.com/OwlcatGames/LocalizationTool/blob/f7aafe8cb6bb2c19ae316a56006f21a92d3877e7/README.md)
+
+**[Excel to Unity](https://github.com/hnb-rabear/excel-to-unity)**
+
+固定 README 描述 Excel/Google Sheets 输入、游戏数据表、ID 与常量导出、翻译表及 JSON 输出。历史 nbhung100914/excel-to-unity release 引用为同一项目，不另计；具体发布/版本/Unity 平台矩阵未确证。用途为虚构游戏配置，不是通用个人表格或实际业务资料。固定 push CI 零条，仅源核验；未取得表格、查看真实数据、接触外部账号、下载包或运行 Unity。MIT 原创仓库代码，Excel/Sheets/Unity 服务、项目数据及第三方权利独立。
+
+标签: `Unity` · `Game data tables` · `Localization`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/hnb-rabear/excel-to-unity/tree/058d450d72cee633fbb2af01853f3b2d4caf3a51) · [Pinned MIT software license](https://github.com/hnb-rabear/excel-to-unity/blob/058d450d72cee633fbb2af01853f3b2d4caf3a51/LICENSE) · [Pinned author documentation](https://github.com/hnb-rabear/excel-to-unity/blob/058d450d72cee633fbb2af01853f3b2d4caf3a51/README.md)
+
+**[Simple Engine MCP](https://github.com/yongwoon123/SimpleEngine-MCP)**
+
+固定仓库 README 报告 45 个 MCP 工具及一个特定房间建造对照从 48 次减至 16 次、成本约降 65%（仅作者结果）。作者修正 trace parser 计数错误；最优自主游戏评测仍有无法完成的跳跃；作者共同制作的样例不同。Agent API driver 按作者说明未真正调用 API 测试，默认可能使用付费服务，写操作可能立即修改文件。固定 push CI 零条。MIT 仅 mcp-server/agent/docs，2021–22 学生团队 C++ 宿主引擎源码未提供，二进制及第三方软件保留独立条款（FMOD 专有、PhysX BSD3、Mono 多为 MIT、Rubik OFL 等）。不是开源引擎条目或运行保证，不获取或使用专有构建、游戏、账号、trace 记录、音频或编辑器。
+
+标签: `Game agent` · `MCP` · `Playtest evidence`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/yongwoon123/SimpleEngine-MCP/tree/01ddf90aaa3cf73ce9eb9b1b087365144e48394b) · [Pinned MIT software license](https://github.com/yongwoon123/SimpleEngine-MCP/blob/01ddf90aaa3cf73ce9eb9b1b087365144e48394b/LICENSE) · [Pinned author documentation](https://github.com/yongwoon123/SimpleEngine-MCP/blob/01ddf90aaa3cf73ce9eb9b1b087365144e48394b/README.md) · [Pinned docs/agent-findings.md](https://github.com/yongwoon123/SimpleEngine-MCP/blob/01ddf90aaa3cf73ce9eb9b1b087365144e48394b/docs/agent-findings.md) · [Pinned engine/licenses/README.md](https://github.com/yongwoon123/SimpleEngine-MCP/blob/01ddf90aaa3cf73ce9eb9b1b087365144e48394b/engine/licenses/README.md)
 
 **[Tiled](https://www.mapeditor.org/)**
 

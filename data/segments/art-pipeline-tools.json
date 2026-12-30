@@ -2279,5 +2279,273 @@
     ],
     "year": 2022,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-shader-studio-slice-soft",
+    "name": "Godot Shader Studio",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Pure GDScript Godot 4 visual shader authoring addon that compiles its own graph format into readable shaders.",
+    "detail": "Pinned plugin 0.11.1, author states Godot 4.5+, separate graph/type/compiler/serializer from built-in VisualShader; exported plain .gdshader does not require the addon at runtime (author claim), 295 nodes in 27 categories listed by README. Author documents node/domain shader-parser test suite but exact push CI 48318067071 shows release/docs/landing PR and packaging only, with release synchronization/checkout steps skipped; no exact shader parse or GPU rendering test observed. MIT source, Slice Soft/Abeki Studio GameForge described by author, no brand asset used. No editor, shader compile, release download, media or third-party source/project run.",
+    "url": "https://github.com/slice-soft/ss-godot-shader-studio",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/slice-soft/ss-godot-shader-studio/tree/fe0f21cac6821013abcc54039b5de98a1555b6f8"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/slice-soft/ss-godot-shader-studio/blob/fe0f21cac6821013abcc54039b5de98a1555b6f8/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/slice-soft/ss-godot-shader-studio/blob/fe0f21cac6821013abcc54039b5de98a1555b6f8/README.md"
+      },
+      {
+        "label": "Pinned project/package configuration",
+        "url": "https://github.com/slice-soft/ss-godot-shader-studio/blob/fe0f21cac6821013abcc54039b5de98a1555b6f8/addons/ss_godot_shader_studio/plugin.cfg"
+      },
+      {
+        "label": "Exact author CI Release (not independently run)",
+        "url": "https://github.com/slice-soft/ss-godot-shader-studio/actions/runs/48318067071"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Shader nodes",
+      "Material authoring"
+    ],
+    "stages": [
+      "assets",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "honami-animation-system-loyal",
+    "name": "Honami Animation System",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Visual animation authoring graphs and timelines using Unity Animator's PlayableGraph instead of its standard controller.",
+    "detail": "Pinned package 0.3.0-beta.1, Unity 6000.0, explicitly depends on Burst 1.8.18, Collections 2.5.1 and Mathematics 1.3.2. Beta supports virtual character/prop clip, graph, transition and masked blending workflows. Author claims allocation-free evaluation but no independent performance; no runtime Humanoid retargeting, flat blend lists without nesting/Direct mode, aim-offset noted as planned. Author's offline Humanoid Baker not tested. Exact push CI zero. MIT repository code, Unity/dependency and imported commercial clip rights independent. No real human/robot or physical action, device, project, animation model, audio/video or runtime accessed.",
+    "url": "https://github.com/loyal-studio/Honami-Animation-System",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/loyal-studio/Honami-Animation-System/tree/02f3d34e4efee8960b5662349e1d325edd375c64"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/loyal-studio/Honami-Animation-System/blob/02f3d34e4efee8960b5662349e1d325edd375c64/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/loyal-studio/Honami-Animation-System/blob/02f3d34e4efee8960b5662349e1d325edd375c64/README.md"
+      },
+      {
+        "label": "Pinned project/package configuration",
+        "url": "https://github.com/loyal-studio/Honami-Animation-System/blob/02f3d34e4efee8960b5662349e1d325edd375c64/package.json"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Animation graph",
+      "Virtual rig workflow"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "hewn-haker2377",
+    "name": "Hewn",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.7 editor-only mesh and level tool with polygon editing, virtual scene construction, UV painting and export to standard nodes.",
+    "detail": "Pinned plugin 0.9 early release. Author describes converting custom objects to standard Godot scene nodes and meshes on export; no runtime plugin needed according to README. Native gdextension C++ build uses godot-cpp. Exact author push CI 52756148296 and 52756148023 succeeded Windows/macOS/Linux builds with dependency-cache retrieval steps skipped; first packaged release, second release job skipped. They are compilation/package gates, not author documented manual editor-input or geometry regression tests actually observed in those jobs. Author warns to back up because early-release edits can fail. MIT source; pinned THIRD_PARTY credits Godot Engine contributors' MIT godot-cpp. No imported meshes, tools, binaries, media or editor run.",
+    "url": "https://github.com/haker2377/hewn",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/haker2377/hewn/tree/936a5ead7bb05e3a9bfc8110e64073cc54d4df7a"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/haker2377/hewn/blob/936a5ead7bb05e3a9bfc8110e64073cc54d4df7a/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/haker2377/hewn/blob/936a5ead7bb05e3a9bfc8110e64073cc54d4df7a/README.md"
+      },
+      {
+        "label": "Pinned THIRD_PARTY.md",
+        "url": "https://github.com/haker2377/hewn/blob/936a5ead7bb05e3a9bfc8110e64073cc54d4df7a/THIRD_PARTY.md"
+      },
+      {
+        "label": "Pinned project/addons/hewn/plugin.cfg",
+        "url": "https://github.com/haker2377/hewn/blob/936a5ead7bb05e3a9bfc8110e64073cc54d4df7a/project/addons/hewn/plugin.cfg"
+      },
+      {
+        "label": "Exact author CI Build (not independently run)",
+        "url": "https://github.com/haker2377/hewn/actions/runs/52756148296"
+      },
+      {
+        "label": "Exact author CI Build (not independently run)",
+        "url": "https://github.com/haker2377/hewn/actions/runs/52756148023"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Mesh modeling",
+      "Level authoring"
+    ],
+    "stages": [
+      "scene",
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-csg-mesh-editor-picode",
+    "name": "CSG Mesh Editor",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot mesh prototyping addon preserving a CSG editing tree as mesh-resource metadata for later re-editing.",
+    "detail": "Pinned source describes applying CSG edits to a new or existing mesh and retaining the editing metadata, different from full polygon modeling, procedural dungeon tools or one-way CSG bake. Exact plugin version and broad Godot compatibility matrix not independently established; author supplies official asset catalog links. Exact push CI contains zero runs; no independent roundtrip, topology, render, collision, or editor test. MIT original software; any imported models and engine assets separately governed. No actual mesh edits or installation made.",
+    "url": "https://github.com/PiCode9560/godot-csg-mesh-editor",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/PiCode9560/godot-csg-mesh-editor/tree/5afc1f8fb25f0922ebfb832608d7d9fbaa963db9"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/PiCode9560/godot-csg-mesh-editor/blob/5afc1f8fb25f0922ebfb832608d7d9fbaa963db9/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/PiCode9560/godot-csg-mesh-editor/blob/5afc1f8fb25f0922ebfb832608d7d9fbaa963db9/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "CSG",
+      "Non-destructive mesh editing"
+    ],
+    "stages": [
+      "scene",
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "wored-matsukari",
+    "name": "Wored",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Top-down 2D game level and spritesheet editing for the MonoGame/.NET ecosystem.",
+    "detail": "Pinned README names MonoGame, .NET 8 and Nez library, with separate orthographic tile and free-transform scene layers, multi-sprite groups, frame/semi-keyframe animation and custom properties. Its historic Matsukari/game-world-editor path and current alwaysrice repository are treated as one source identity per author documentation. No general Godot/Unity compatibility asserted. Exact push CI zero; no desktop or game validation independently performed. MIT copyright Matsukari; Nez/MonoGame and source sprites remain independent. No media, builds, sprite package or project run.",
+    "url": "https://github.com/alwaysrice/game-world-editor",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/alwaysrice/game-world-editor/tree/7edd4ce07e3f6fecff15bf70c801d7a456de00f0"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/alwaysrice/game-world-editor/blob/7edd4ce07e3f6fecff15bf70c801d7a456de00f0/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/alwaysrice/game-world-editor/blob/7edd4ce07e3f6fecff15bf70c801d7a456de00f0/README.md"
+      }
+    ],
+    "tags": [
+      "MonoGame",
+      "Sprites",
+      "Tilemaps"
+    ],
+    "stages": [
+      "scene",
+      "assets"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2024,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "tilemason-xeehho",
+    "name": "TileMason",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Standalone 2D pixel-map authoring source with editable assets, layers, undo, map checks and Godot scene/JSON export.",
+    "detail": "Pinned project 0.1.0 with Godot 4.6 GL Compatibility; author describes first release pending, not verified native distributable. Author reports 16 automated probes but exact push CI 35826924431 only shows import, all-script parsing and smoke launch, not the full probe suite, GUI or all-platform packaging. Source describes map checking, editor placement and game-scene export, not real road or infrastructure advice. MIT original source; author declares original procedurally generated demo placeholder art CC0, separate imported packs belong to their creators. No demo art, actual user projects, binary or runtime acquired; no independent export/render test.",
+    "url": "https://github.com/Xeehho/tilemason",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Xeehho/tilemason/tree/a884bd73ff9475aa97eda2e108942c7c4839e669"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/Xeehho/tilemason/blob/a884bd73ff9475aa97eda2e108942c7c4839e669/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Xeehho/tilemason/blob/a884bd73ff9475aa97eda2e108942c7c4839e669/README.md"
+      },
+      {
+        "label": "Pinned project.godot",
+        "url": "https://github.com/Xeehho/tilemason/blob/a884bd73ff9475aa97eda2e108942c7c4839e669/project.godot"
+      },
+      {
+        "label": "Exact author CI CI (not independently run)",
+        "url": "https://github.com/Xeehho/tilemason/actions/runs/35826924431"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Pixel map editor",
+      "Map QA"
+    ],
+    "stages": [
+      "scene",
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

@@ -39,6 +39,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "threedog-js",
           "verteron-engine",
           "pliant-softbody",
+          "agge-layokin",
         ],
       },
       {
@@ -185,6 +186,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "ldtk-intgrid-auto-tiles",
           "ldtk-gridvania-world",
           "tiled-sewer-automapping",
+          "wored-matsukari",
+          "tilemason-xeehho",
         ],
         check:
           "Walk across tile seams and into corners. Toggle collision outlines to find invisible ledges and gaps.",
@@ -290,6 +293,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "blockbench-bedrock-robot",
           "shapewright",
           "blender-skills-arjun988",
+          "godot-csg-mesh-editor-picode",
         ],
         check:
           "Inspect the silhouette at the gameplay camera distance. Apply scale and confirm the pivot before export.",
@@ -319,6 +323,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "khronos-gltf-shoe-material-variants",
           "khronos-toy-car-pbr",
           "open-painter-blender",
+          "godot-shader-studio-slice-soft",
         ],
         check:
           "Compare the baked normal map under a moving light in both tools. Verify color space and metallic and roughness channels.",
@@ -355,6 +360,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "keyframe-it-studio",
           "flipdot-godot",
           "unity-animation-relinker-folvaen",
+          "honami-animation-system-loyal",
         ],
         check:
           "Retarget a walk and a turn. Compare foot contact, root motion and joint limits on the target skeleton.",
@@ -379,6 +385,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "planet-generator-hoimar",
           "mossridge-terrain-skuarex",
           "godot-voxel-level-editor-pixelipy",
+          "hewn-haker2377",
         ],
         check:
           "Walk through doors and over ramps with collision visible. Compare the visible mesh and the collision proxy.",

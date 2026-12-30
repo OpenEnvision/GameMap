@@ -89,6 +89,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Threedog.js | penstic | creator | [Primary source](https://github.com/penstic123-code/Threedog.js-Game-Engine/blob/18c3776e28732efc0c2fc87ecd855daec9b342f0/LICENSE) | No published project mark | Maintainer name only |
 | Verteron Engine | bbalazs2002 | creator | [Primary source](https://github.com/bbalazs2002/Verteron-Engine/blob/06b789fba87dcefac053b44c603e251af5a45252/LICENSE) | No published project mark | Maintainer name only |
 | Pliant | The Pliant contributors | creator | [Primary source](https://github.com/CommonCapital/Pliant/blob/e147b04b3a3d5163bdcbbcc9295b4778fe3e554a/LICENSE) | No published project mark | Maintainer name only |
+| AGGE (Artificial General Game Engine) | AGGE contributors | creator | [Primary source](https://github.com/LAYOkin/agge/blob/c3c4411be8cf2968addc892a2ddf9c1cb3fbcd27/LICENSE) | No published project mark | Maintainer name only |
 | Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Add and unload an Addressables scene | Unity | brand | [Primary source](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
@@ -208,6 +209,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Aseprite MCP (Rust) | Çağatay Erkin Eren / Divyansh Singh | creator | [Primary source](https://github.com/asugan/aseprite-mcp-rust/blob/de3554d7e7aeb510146a67a075a4121cca726b6b/LICENSE) | No published project mark | Maintainer name only |
 | Animated Primitive 2D | shnotsh | creator | [Primary source](https://github.com/shnotsh/animated-primitive-2d/blob/3f4f5bccc3df525a479f8dd602d3e9fae1d2936e/LICENSE) | No published project mark | Maintainer name only |
 | Randabones | kyradais | creator | [Primary source](https://github.com/kyradais/randabones/blob/f6d5927beee7440060155f3cd7e9d8ba66520edc/LICENSE) | No published project mark | Maintainer name only |
+| Wored | Matsukari | creator | [Primary source](https://github.com/alwaysrice/game-world-editor/blob/7edd4ce07e3f6fecff15bf70c801d7a456de00f0/LICENSE) | No published project mark | Maintainer name only |
+| TileMason | Xeehho and TileMason contributors | creator | [Primary source](https://github.com/Xeehho/tilemason/blob/a884bd73ff9475aa97eda2e108942c7c4839e669/LICENSE) | No published project mark | Maintainer name only |
 | PixelLab AI Agent Toolkit | PixelLab | brand | [Primary source](https://www.pixellab.ai/mcp) | [Original image](https://avatars.githubusercontent.com/u/151592092?v=4) | <code>logos/pixellab-c3af2d8508f8.png</code> |
 | Agent Sprite Forge | 0x0funky | creator | [Primary source](https://github.com/0x0funky/agent-sprite-forge) | No published project mark | Maintainer name only |
 | LDtk · Turn a painted grid into tiles | Deepnight Games / LDtk | brand | [Primary source](https://ldtk.io/docs/general/auto-layers/) | [Original image](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
@@ -568,6 +571,10 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Mossridge Terrain | Skuarex | creator | [Primary source](https://github.com/Skuarex5/Mossridge-Terrain/blob/c2d8d4d3405ad2aad6dc28dce1c363e12e3ab6c5/LICENSE) | No published project mark | Maintainer name only |
 | Unity Animation Relinker | folvaen | creator | [Primary source](https://github.com/spy-crab/Unity-animation-Relinker/blob/b3272dbd6f3817dfdd7827a424e01554f7e7cc33/LICENSE) | No published project mark | Maintainer name only |
 | Godot Voxel Level Editor | pixelipy | creator | [Primary source](https://github.com/pixelipy/Godot-Voxel-Level-Editor/blob/9e26543d6cb39801f321a4696b22563a1884cdc6/LICENSE) | No published project mark | Maintainer name only |
+| Godot Shader Studio | Slice Soft | creator | [Primary source](https://github.com/slice-soft/ss-godot-shader-studio/blob/fe0f21cac6821013abcc54039b5de98a1555b6f8/LICENSE) | No published project mark | Maintainer name only |
+| Honami Animation System | LOYAL Studio | creator | [Primary source](https://github.com/loyal-studio/Honami-Animation-System/blob/02f3d34e4efee8960b5662349e1d325edd375c64/LICENSE) | No published project mark | Maintainer name only |
+| Hewn | haker2377 | creator | [Primary source](https://github.com/haker2377/hewn/blob/936a5ead7bb05e3a9bfc8110e64073cc54d4df7a/LICENSE) | No published project mark | Maintainer name only |
+| CSG Mesh Editor | PiCode | creator | [Primary source](https://github.com/PiCode9560/godot-csg-mesh-editor/blob/5afc1f8fb25f0922ebfb832608d7d9fbaa963db9/LICENSE) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -895,6 +902,13 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Intertext | nederik | creator | [Primary source](https://github.com/nederik/Intertext/blob/0a58fb69ed6c4f8d2aca5f4ec242209bb5d23955/LICENSE) | No published project mark | Maintainer name only |
 | Synthos Frame Debugger Exporter | Synthos | creator | [Primary source](https://github.com/GRIMREAPER35487/SynFrameDebugger/blob/207fb43a7a522a9cd183c5ae0c2b5bcff41fb13f/LICENSE) | No published project mark | Maintainer name only |
 | Unity Asset Validation Tests | Milton Candelero | creator | [Primary source](https://github.com/miltoncandelero/UnityAssetValidationTests/blob/8655586303946ff796f6c43338e5a44109abe627/LICENSE) | No published project mark | Maintainer name only |
+| ProtoLevel | Fionov A.V. | creator | [Primary source](https://github.com/fionov-a-v/ProtoLevel/blob/72b129ba2073553b5be6ce0303b073e45b6b1fef/LICENSE) | No published project mark | Maintainer name only |
+| Unity Visual Debugging Utilities | Dan Davison | creator | [Primary source](https://github.com/d-davison/Unity-Visual-Debugging-Utilities/blob/ed72563b6798523a4bfcfba50bbcc8646e0580ff/LICENSE) | No published project mark | Maintainer name only |
+| Questify | TheWalruzz | creator | [Primary source](https://github.com/TheWalruzz/godot-questify/blob/a102ab1bd4f0ee4280d5370d9aab2b49f8843325/LICENSE) | No published project mark | Maintainer name only |
+| EasyLocalizationTool | Damian Nowakowski | creator | [Primary source](https://github.com/zompi2/UE4EasyLocalizationTool/blob/2c59fe8f8fa0a69dc50e558dd651f699ebf8971f/LICENSE) | No published project mark | Maintainer name only |
+| LocTool (LocalizationTracker) | Owlcat Games | creator | [Primary source](https://github.com/OwlcatGames/LocalizationTool/blob/f7aafe8cb6bb2c19ae316a56006f21a92d3877e7/LICENSE) | No published project mark | Maintainer name only |
+| Excel to Unity | Hung Nguyen Ba | creator | [Primary source](https://github.com/hnb-rabear/excel-to-unity/blob/058d450d72cee633fbb2af01853f3b2d4caf3a51/LICENSE) | No published project mark | Maintainer name only |
+| Simple Engine MCP | Yong Woon Yap | creator | [Primary source](https://github.com/yongwoon123/SimpleEngine-MCP/blob/01ddf90aaa3cf73ce9eb9b1b087365144e48394b/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -1281,6 +1295,10 @@ Exact copyright identifier from pinned original MIT software license; separate t
 ### Pliant
 
 Exact copyright identifier in pinned original MIT license; no logo or asset adopted.
+
+### AGGE (Artificial General Game Engine)
+
+Pinned MIT copyright names AGGE contributors. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
 
 ### Unreal Engine · Stream the Sun Temple patio
 
@@ -1757,6 +1775,14 @@ Pinned author MIT-style permission text copyright names shnotsh; separate third-
 ### Randabones
 
 Pinned MIT copyright names kyradais. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### Wored
+
+Pinned MIT copyright names Matsukari. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### TileMason
+
+Pinned MIT copyright names Xeehho and TileMason contributors. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
 
 ### PixelLab AI Agent Toolkit
 
@@ -3198,6 +3224,22 @@ Pinned MIT copyright names folvaen. Third-party host, dependencies, and assets g
 
 Pinned MIT copyright names pixelipy. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
 
+### Godot Shader Studio
+
+Pinned MIT copyright names Slice Soft. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### Honami Animation System
+
+Pinned MIT copyright names LOYAL Studio. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### Hewn
+
+Pinned MIT copyright names haker2377. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### CSG Mesh Editor
+
+Pinned MIT copyright names PiCode. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -4505,6 +4547,34 @@ Pinned MIT copyright names Synthos. Third-party host, dependencies, and assets g
 ### Unity Asset Validation Tests
 
 Pinned MIT copyright names Milton Candelero. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### ProtoLevel
+
+Pinned MIT copyright names Fionov A.V.. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### Unity Visual Debugging Utilities
+
+Pinned MIT copyright names Dan Davison. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### Questify
+
+Pinned MIT copyright names TheWalruzz. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### EasyLocalizationTool
+
+Pinned MIT copyright names Damian Nowakowski. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### LocTool (LocalizationTracker)
+
+Pinned MIT copyright names Owlcat Games. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### Excel to Unity
+
+Pinned MIT copyright names Hung Nguyen Ba. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### Simple Engine MCP
+
+Pinned MIT copyright names Yong Woon Yap. Third-party host, dependencies, and assets governed separately; no logo or assets adopted. MIT applies to mcp-server/agent/docs only, not included binary host.
 
 ### SWE-Game
 
