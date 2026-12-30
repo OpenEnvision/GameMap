@@ -32,6 +32,9 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "fanalor-engine",
           "thunderclap-engine",
           "frame-engine-outerframe",
+          "sedulous-engine",
+          "nightengine-nightconcept",
+          "aether-game-engine-jobendik",
         ],
       },
       {
@@ -44,6 +47,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "pixijs",
           "raylib",
           "fastnoise-lite",
+          "tilewright-renderer",
         ],
       },
       {
@@ -341,6 +345,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "godot-ai-animation-toolkit",
           "animstudio-sheggyb",
           "reverse-animate-anything",
+          "toyxyz-blender-retargeter",
         ],
         check:
           "Retarget a walk and a turn. Compare foot contact, root motion and joint limits on the target skeleton.",
@@ -361,6 +366,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "atrium-room-creator",
           "dungeon-crawler-3d-godot",
           "roommate-godot",
+          "hammerforge-godot-editor",
         ],
         check:
           "Walk through doors and over ramps with collision visible. Compare the visible mesh and the collision proxy.",
@@ -573,7 +579,11 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
       {
         id: "game-ui",
         label: "Design game menus",
-        resources: ["godot-menu-focus-navigation"],
+        resources: [
+          "godot-menu-focus-navigation",
+          "lienzo-ui",
+          "estragon-godot",
+        ],
       },
       {
         id: "production-benchmarks",

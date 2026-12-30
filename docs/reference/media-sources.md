@@ -4,6 +4,13 @@ If you plan to cite a gameplay image, first check who captured it and what they 
 
 The previews retain every part of the source frame, including original game interfaces and input/output comparison labels. Only excerpt selection, proportional resizing, frame-rate normalization (maximum 30 fps), H.264 encoding, audio removal, and first-frame WebP poster encoding were applied to the six primary excerpts. Square footage and wide comparisons use a quiet matte instead of cutting off content. Native frame proportions are used in the lower gallery when practical. The mobile comparison variant additionally rearranges the two complete source panels as described below; it does not crop, replace, or generate any scene content.
 
+## Gameplay screenshots: creator screenshots, December 30: 2 games
+
+Original creator screenshots are separate from cloud gameplay captures. No general reuse rights are implied.
+
+- Pocket Gravity: [Source](https://pixelrespawn.itch.io/pocket-gravity), [Original image](https://img.itch.zone/aW1hZ2UvNTY0Njk2MC8zNDExODk1NS5wbmc=/original/ZeN6df.png), reviewed 2026-12-30. Creator-published actual gameplay screenshot; project and screenshot reuse rights remain unknown, not a wider reuse grant. Author browser listing and explicitly real gameplay screenshots. The original image URL ends in .png but its response is JPEG, retained byte-for-byte. No independent game execution, audio/video or game package access. Original screenshot proportionally contained in 1280×720 WebP; no crop. [WebP preview](../../website/public/media/learning/pocket-gravity-pixelrespawn.webp). Raw SHA-256 `f89a85503498965119562bbff4beb8ecc54bd382d4a2712451a806248f8b76e3`; frame SHA-256 `6be3f22073e3b5fae366294b5a31b96210d3020d827f6f60f6a6123f9b5d4b21`.
+- The Folded Way: [Source](https://southdream.itch.io/the-folded-way), [Original image](https://img.itch.zone/aW1hZ2UvNTMxMDU1MC8zMTg5OTE1OS5wbmc=/original/lsH1UV.png), reviewed 2026-12-30. Creator-published actual gameplay screenshot; project and screenshot reuse rights remain unknown, not a wider reuse grant. Author official gallery anchors and independently reviewed ordinary game state. No independent execution, audio/video or game package access. Original screenshot proportionally contained in 1280×720 WebP; no crop. [WebP preview](../../website/public/media/learning/the-folded-way-southdream.webp). Raw SHA-256 `7aaae474b05fb50367359636bfe2d81929131ebd212966b73588778fba70845a`; frame SHA-256 `d7b4ce1c18db401f38650e1946fec433174bc09663446d336f24b056ab7e9dbf`.
+
 ## Gameplay screenshots: creator screenshots, December 30: 4 games
 
 Original creator screenshots are separate from cloud gameplay captures. No general reuse rights are implied.

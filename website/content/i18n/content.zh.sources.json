@@ -22574,5 +22574,130 @@
     "description": "006b102227f050700eca5c509743bee603df7534405f3807aa9912d82bc443b4",
     "aiUse": "833c23daf3f627e671d63a70615a098bd953f44e43f52075f78dd761542c41f7",
     "steps": "76a1e8fe6bf1daaa473f9a6fb2f64eaabd9fc82a5147d4ef3939d0246f264025"
+  },
+  "paper:paper-arxiv-2508-17061": {
+    "description": "e187e6e527cc73631fa4ed0df7b731fae40b050cc370cad133705d72ba1b2b0c",
+    "classification": "a4840dfbf3f790b9ab06b28c8bfa305e406172420b315e059eea3d8caf4f2a3b",
+    "topics": "66dac3b7f81713f893596d70786d60e841814c45b4de02efbe1d4514cc395df3"
+  },
+  "paper:paper-arxiv-2510-22632": {
+    "description": "6e0a700df8a1e31d311323f11288fb3cdc77729b0ceb562e9d4a87353a4a318d",
+    "classification": "39aca83ed3064559f9d6897b6d9fc119d04a8774fb12fc038f60ff8b216a6d7a",
+    "topics": "5f8dade2909c9fc511f898474743641f1f7d0862463f7a7b8bb88092f12fe175"
+  },
+  "paper:paper-arxiv-2504-05334": {
+    "description": "d99b85907f7402caa2c5d747e920d31e8361a72d09f9031064ce20ce2cc65e50",
+    "classification": "b1373fa837d5eaa43d370e7cbf90915a4b50273e21d6e14110c652e923ab51f8",
+    "topics": "c7216ea5152042a83475a0042345ae263d544c9bf82be424bbe121702bba2e06"
+  },
+  "paper:paper-arxiv-2008-02778": {
+    "description": "9ef3848f6b7d5085a2bb193a5a24a5394196be91d204846aa230e7215a38ecdd",
+    "classification": "543cd28e24fb53d5b230554cbae335d46b27a8507ac832f6bbc174c44b30fce0",
+    "topics": "4750d142ec5a77a065651346a5fb58aae2f9e964cdfb571357abb838c863846d"
+  },
+  "paper:paper-arxiv-2110-04147": {
+    "description": "7300a4e88cced6c3b6bb9455489d4bfd96a8e197ebd7cfe6fdda1b607e943d8b",
+    "classification": "f80a05a32d393aa8760681cb4ac3b8a72a1ffd8ddca984bc3b80fc9d80b6a415",
+    "topics": "7ab949c2d1eeddbd8c21fca36ef04ce79547a49c16509e27440ca99193989a83"
+  },
+  "paper:paper-arxiv-2005-07478": {
+    "description": "8a0afdb6672f804d612930f73847d203bc9f13c23e27c69b867629a648adacca",
+    "classification": "4b75732687c2fcb81eba79dbd431f68dfab42b48397cd80a010fa329a8e07417",
+    "topics": "e06ea3887de579865fd7a50e03dc9ca824acd75a17672352741548beadfc7104"
+  },
+  "paper:paper-arxiv-1906-04660": {
+    "description": "dec32b929450ab85650ee37cef17664e95733443ae5c150bf013e18d6d8edfdd",
+    "classification": "bc5c135586c3ef981d9c08d36c0cfdb937871fdc9457dad9ef7067e7cbed3802",
+    "topics": "bc8af4cf47962b2c9e7430ea1fdaa3a503142e74bba550603a84b2eb996a18c6"
+  },
+  "paper:paper-arxiv-2404-15192": {
+    "description": "74f786667ddec04e88e2b18151495b58162f0cc9c202be8c0a77493bd1557d4b",
+    "classification": "3806baeb5a028550d12e54beaedbc85c4c291b106e458720a0b2b8ea3e0cfed7",
+    "topics": "c5570f215f98aa6910662fa575ea00800b9bff5814bee3fa0e6f89a137944616"
+  },
+  "resource:lienzo-ui": {
+    "summary": "252aaf421964d382453be32e281f521d6b46224df478d6d879a53121c6fa13ed",
+    "detail": "cb762c2d514569f0db56b3344573c131ed78d30f3536a78ff7a443cb02fcb0fc"
+  },
+  "resource:tilewright-renderer": {
+    "summary": "3266dff8264231140f87fe86d0d93a0fc33643acf7bc239ff05d2ae8aac6f9cb",
+    "detail": "00f0644bfeec77ef13b7a1fe67aeed5ea6b4d7b2b298289152dbe4373730f4c2"
+  },
+  "resource:estragon-godot": {
+    "summary": "e59e0c08141419ad5784419049372ab25245d8ef832b74fad9f5e9892484bfbe",
+    "detail": "110fa0906502c0c34cd2fa64c53247aaeac386e4cf585ef8c1744e165f4a7472"
+  },
+  "resource:sedulous-engine": {
+    "summary": "d79af81afa6398845ad1b23b5691f9ba8ea72c2b8c3165bbcff0f1c5ec10f3e5",
+    "detail": "e7550c3d87d0714ee55b469f2cd69819d5d292e0444a489e6bd1b0ee64b03f83"
+  },
+  "paper:paper-arxiv-2509-24341": {
+    "description": "b2ab0022629427f3c3bbefe7adbddb87e4a8300a9a05dcb01f688af3d5b18809",
+    "classification": "7bfe9d05c816dcc11e49fe262cb0a7928a0af3b27ff5181a34b3f0cc091bf822",
+    "topics": "71292f263ef1646354e38edcd048d73bd479194c6e8eb2777e19043fe147cbc4"
+  },
+  "paper:paper-arxiv-2304-08699": {
+    "description": "873a9b646be8dbd599f13217d3912b408f7dcaa8c844711497cd437e7312c6c2",
+    "classification": "76cc36fbfed016584d22a9d9eabd61897d8ad3bfd8593134e391d41fb518417e",
+    "topics": "7d9e792dd077a3bbb6fa3a094f69fdc7806038e5a6d533cf3fad3466948b2b4b"
+  },
+  "paper:paper-arxiv-2508-13121": {
+    "description": "6e2fab9ca0bf55156cee2d8e8c19507fe67506628345f0a98577f6afa1dc78b7",
+    "classification": "aef4254991a95a99d1af9887ef01fb02f140ee557302f48e959f3eac35fac839",
+    "topics": "00cf3330595dde7fb15093279b530a61d570455393e7b3ca0df9fc9ffa74a12d"
+  },
+  "paper:paper-arxiv-2405-11347": {
+    "description": "c649c58aa13f3535e470ebc74de8d34d11d5b5cbf67f582457466cb9cc279610",
+    "classification": "844730de97b72bbd8e895ad8428e40f58a567d18400b24161ea4a556b650624d",
+    "topics": "130f4fda59123f41298d0207748d7d49c064804a583bd8fe4c4ab5f04b5b60a7"
+  },
+  "paper:paper-arxiv-2107-12061": {
+    "description": "b1f48af4e5893c5e0ea6293afdd81371ddab1af7ef91d54d6281f8d6d6beb152",
+    "classification": "df9dba284851daf16b3f109448e4097e0de8304ed9a7edac8959208995e09db5",
+    "topics": "f7e85aa674e35fb9a074ca0b9b226b49650f792b577d7025825876f4d88c82b7"
+  },
+  "paper:paper-image-based-game-asset-generation-review": {
+    "description": "fedfb3c3e7dc64afa7b3e551644c48e98044bddd763e8f97306b0ee457cc2cc3",
+    "classification": "05e3b98f5d54a23f4b9da068d758b24b76f41037eae120a08adfa9abc8ec9127",
+    "topics": "1085709dff572576ca03fe053cff97ed737620b5b4db73c78883ecab8b531e47"
+  },
+  "paper:paper-arxiv-2310-05215": {
+    "description": "0a973129602d6b8792d93ba92b0d1db6e97f8dadbf014e1bb5d9226533a28cd2",
+    "classification": "a9d277e55dcb71e776e91ca989432aea0654e5397f5f1d7898a448a6371f53ca",
+    "topics": "51aa546283c7f9dec9687b38ae9d178b29e4642f42bf7ad32df8635d77928652"
+  },
+  "resource:hammerforge-godot-editor": {
+    "summary": "415b91495501a0de92104347ebfd5b6b2923901d963ea06a1164c0abd660d10b",
+    "detail": "79f0e2de32f255ead5ec0476eacfa61dd3d52cbc614102c55b5a4598b0c502d4"
+  },
+  "resource:nightengine-nightconcept": {
+    "summary": "217e023762f6360f753d89f7c1e6b0c2c9ccfb30cb3d48b65a7589b3f061bfad",
+    "detail": "82cd5cec92e9554fed9442dddf14fa813eb01753888b0596680cc1790680f5e8"
+  },
+  "resource:cc-gd-lsp-godot": {
+    "summary": "53b66b30b38862c5cf2c7a6c73c2fdca42a4b6d567b68100365d8f0c405354fd",
+    "detail": "42170ed62def9606a68e8c8fac4d0ae40be665c671d584f37a392a58d4607cd1"
+  },
+  "resource:godot-kit-correa": {
+    "summary": "67db7b96bc18de397ecea157a1970c6c38d1fa4ac02e329a018293827e5deacf",
+    "detail": "65f814967471cadd884944e25949ff67b8e5e67e81bccbfc507d667bf91f9e33"
+  },
+  "resource:aether-game-engine-jobendik": {
+    "summary": "4a66834e2881cdb61b928037030f4f303bb7dd75a6412028b090bba41be0c90f",
+    "detail": "092dbdbcd36471f4d5a3c24aeef698a16bb1c4ecf94af4f20253403e83f536c0"
+  },
+  "resource:toyxyz-blender-retargeter": {
+    "summary": "55e70499f78e9e34ea584f593ffc1df171a1f4e05f7c65d2f23650c4dd9ed503",
+    "detail": "9b65675c310fa6db5e5f84165956c6ce152bfa66e6590cd3c58a400859fff239"
+  },
+  "example:pocket-gravity-pixelrespawn": {
+    "description": "988d9915c09e035aff3b06dbc5aeb8c7ea1c1d21e6fdc3377a6a9535bcfcd59a",
+    "aiUse": "a9333a1f026fb4f4175db8faef99ecade2c44e7998f8fa04c94b21f9a8a28008",
+    "steps": "76a1e8fe6bf1daaa473f9a6fb2f64eaabd9fc82a5147d4ef3939d0246f264025"
+  },
+  "example:the-folded-way-southdream": {
+    "description": "d60bb626df61730eb9dd607a65622d9e7e0af6a4df5ce5c66a783e73822fb5e8",
+    "aiUse": "749c912ea932da02e5c3770468b2d75a11d50594ca1e9727f5bbb09c4b131fed",
+    "steps": "76a1e8fe6bf1daaa473f9a6fb2f64eaabd9fc82a5147d4ef3939d0246f264025"
   }
 }

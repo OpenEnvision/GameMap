@@ -77553,5 +77553,990 @@
         "Only virtual character animation and aggregate research evaluation considered. No actual human motion records, contact procedures, model, media, simulation or real-world technical control accessed or run."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2508-17061",
+    "title": "REGEN: Real-Time Photorealism Enhancement in Games via a Dual-Stage Generative Network Framework",
+    "description": "Studies a two-stage generative virtual game-frame enhancement pipeline and lightweight inference in Unreal Engine.",
+    "authors": "Stefanos Pasios, Nikos Nikolaidis",
+    "year": 2026,
+    "publication": "IEEE Transactions on Games (2026); author arXiv v2 (2025-12-22)",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Game frame rendering",
+      "Temporal consistency",
+      "Rendering performance evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2508.17061v2",
+    "arxivId": "2508.17061",
+    "doi": "10.1109/TG.2026.3661622",
+    "pdfUrl": "https://arxiv.org/pdf/2508.17061v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2508.17061v2"
+      },
+      {
+        "label": "Journal DOI linked by author manuscript record",
+        "url": "https://doi.org/10.1109/TG.2026.3661622"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2508.17061v2"
+      }
+    ],
+    "classification": "Virtual rendering research with author-reported image-quality and runtime comparisons; not independently tested game performance, broad engine parity, or real-world perception/control.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author implementation",
+          "url": "https://github.com/stefanos50/REGEN/tree/de240056522d066235b48b541e7d49f28c80f1ed",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "BSD-2-Clause; separately retained BSD notices",
+            "url": "https://github.com/stefanos50/REGEN/blob/de240056522d066235b48b541e7d49f28c80f1ed/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author paper",
+          "url": "https://arxiv.org/html/2508.17061v2"
+        },
+        {
+          "label": "Exact original software license",
+          "url": "https://github.com/stefanos50/REGEN/blob/de240056522d066235b48b541e7d49f28c80f1ed/LICENSE"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Authors compare visual quality, temporal consistency and semantic preservation using their datasets and rendering setup. Their approximately 12× speedup is relative to the specified modified baseline, under their RTX 4090 single-system synchronous 100-step comparison; not general game frame rate, every GPU, or native engine qualification. The source license names Stefanos Pasios and includes separate retained NVIDIA and CycleGAN BSD notices. Model weights, training datasets, example footage, and any third-party game/engine assets have independent rights. No model, data, recordings, game, package or engine executed. Scope is virtual rendered-image quality only."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2510-22632",
+    "title": "Environment-aware Motion Matching",
+    "description": "Extends motion matching to incorporate surrounding virtual scene context into full-body animation selection.",
+    "authors": "Jose Luis Ponton, Sheldon Andrews, Carlos Andujar, Nuria Pelechano",
+    "year": 2025,
+    "publication": "ACM Transactions on Graphics 44(6), Article 232, SIGGRAPH Asia 2025; arXiv v1",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Virtual character animation",
+      "Motion matching",
+      "Animation consistency"
+    ],
+    "url": "https://arxiv.org/abs/2510.22632v1",
+    "arxivId": "2510.22632",
+    "doi": "10.1145/3763334",
+    "pdfUrl": "https://arxiv.org/pdf/2510.22632v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2510.22632v1"
+      },
+      {
+        "label": "Author project publication",
+        "url": "https://upc-virvig.github.io/Environment-aware-Motion-Matching/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2510.22632v1"
+      }
+    ],
+    "classification": "Virtual character-animation research with author experiments and linked Unity implementation, not independent animation, gameplay, or real-world navigation validation.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author implementation",
+          "url": "https://github.com/UPC-ViRVIG/Environment-aware-Motion-Matching/tree/273928addc94ddf4a3bd7b8bf1ef17c360b0000e",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/UPC-ViRVIG/Environment-aware-Motion-Matching/blob/273928addc94ddf4a3bd7b8bf1ef17c360b0000e/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project (not executed)",
+          "url": "https://upc-virvig.github.io/Environment-aware-Motion-Matching/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author paper",
+          "url": "https://arxiv.org/html/2510.22632v1"
+        },
+        {
+          "label": "Exact original software license",
+          "url": "https://github.com/UPC-ViRVIG/Environment-aware-Motion-Matching/blob/273928addc94ddf4a3bd7b8bf1ef17c360b0000e/LICENSE"
+        },
+        {
+          "label": "Pinned author implementation notes",
+          "url": "https://github.com/UPC-ViRVIG/Environment-aware-Motion-Matching/blob/273928addc94ddf4a3bd7b8bf1ef17c360b0000e/README.md"
+        }
+      ],
+      "notes": [
+        "Paper distribution: CC BY 4.0.",
+        "Authors report comparisons and animation consistency in their virtual scenes. Their limitations include skeleton-based rather than exact mesh representation, discrete samples which cannot guarantee absence of short interpenetrations, and tradeoffs with precise responsive game inputs. Author README states Unity 6.2 (6000.2.7f2) testing; this is not our editor or gameplay test. Original source MIT, named Jose Luis Ponton. The underlying MotionMatching package, third-party scene packs and motion-capture data have separate licenses and were not retrieved or validated. No virtual/real movement guidance, external datasets, videos or Unity execution."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2504-05334",
+    "title": "Level Generation with Constrained Expressive Range",
+    "description": "Explores a level generator's metric space systematically by constraint-based generation and compares pattern templates.",
+    "authors": "Mahsa Bazzaz, Seth Cooper",
+    "year": 2025,
+    "publication": "2025 conference publication; author arXiv v1 (2025-04-04)",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Procedural level generation",
+      "Expressive range",
+      "Constraint-based authoring"
+    ],
+    "url": "https://arxiv.org/abs/2504.05334v1",
+    "arxivId": "2504.05334",
+    "doi": "10.1145/3723498.3723845",
+    "pdfUrl": "https://arxiv.org/pdf/2504.05334v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2504.05334v1"
+      },
+      {
+        "label": "Publisher DOI linked by author manuscript record",
+        "url": "https://doi.org/10.1145/3723498.3723845"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2504.05334v1"
+      }
+    ],
+    "classification": "Game level-generation research with author reported coverage and generation-efficiency comparisons; metric proxies do not establish real player interest or independently tested playability.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author paper",
+          "url": "https://arxiv.org/html/2504.05334v1"
+        }
+      ],
+      "notes": [
+        "Paper distribution: CC BY 4.0.",
+        "Authors use Sturgeon and contrast three pattern templates under equal time budgets; more restrictive patterns can reduce coverage and timeouts differ. Their density, difficulty and interestingness scores are specified proxies, not player evaluation or guaranteed full gameplay. Source examples are drawn from a commercial platform-game level corpus with independent rights; no corpus or game assets accessed. A dependency is named in the paper, but the exact experiment implementation and its software license were not established."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2008-02778",
+    "title": "Mixed-Initiative Level Design with RL Brush",
+    "description": "Studies a mixed-initiative tile-puzzle editor offering optional reinforcement-learning-generated suggestions during manual authoring.",
+    "authors": "Omar Delarosa, Hang Dong, Mindy Ruan, Ahmed Khalifa, Julian Togelius",
+    "year": 2021,
+    "publication": "EvoMUSART 2021, LNCS 12693, pp. 412–426; arXiv v3 (2021-02-25)",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Mixed-initiative level design",
+      "Reinforcement learning suggestions",
+      "Designer study"
+    ],
+    "url": "https://arxiv.org/abs/2008.02778v3",
+    "arxivId": "2008.02778",
+    "doi": "10.1007/978-3-030-72914-1_27",
+    "pdfUrl": "https://arxiv.org/pdf/2008.02778v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2008.02778v3"
+      },
+      {
+        "label": "Publisher chapter metadata (preview only)",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-030-72914-1_27"
+      },
+      {
+        "label": "Author publication note",
+        "url": "https://omardelarosa.com/paper-mixedinitiative-level-design-with-rl-brush.html"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2008.02778v3"
+      }
+    ],
+    "classification": "Historical author tool and observational study; reported solvability association is not randomized causal evidence or an independent game test.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author paper",
+          "url": "https://arxiv.org/html/2008.02778v3"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Authors logged 75 sessions, with 39 complete sessions analyzed. Of those, 9 of 17 sessions using AI suggestions and 2 of 22 without produced solvable puzzles according to the author categorization. Self-selection, missing sessions, tutorial absence, possible alternative explanations and small sample limit causality. Historic rlbrush.app is mentioned by the authors; current deployment, source and software license are not verified, and no live application or user records accessed. Publisher subscription preview was not bypassed; author public manuscript used for review."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2110-04147",
+    "title": "The Impact of Visualizing Design Gradients for Human Designers",
+    "description": "Evaluates visualized design feedback in a mixed-initiative puzzle editor against an editor with the same solver but without the visualization.",
+    "authors": "Matthew Guzdial, Nathan Sturtevant, Carolyn Yang",
+    "year": 2021,
+    "publication": "Proceedings of AIIDE 2021; arXiv v1 (2021-10-07)",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Exhaustive PCG",
+      "Design feedback",
+      "Human-computer co-creation"
+    ],
+    "url": "https://arxiv.org/abs/2110.04147v1",
+    "arxivId": "2110.04147",
+    "pdfUrl": "https://arxiv.org/pdf/2110.04147v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2110.04147v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2110.04147v1"
+      }
+    ],
+    "classification": "Author human-subject study of puzzle-editor interaction, not a verified effect on actual players or independently validated software.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author paper",
+          "url": "https://arxiv.org/html/2110.04147v1"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Authors report 70 study entrants, 43 completed surveys, 40 usable responses and 34 balanced responses in the final statistical analysis. The visualization made design feel easier, but participants preferred the version without automatic visualization. Author-observed longer solutions are a proxy and not evidence that actual players had more fun or difficulty. The authors identify survivor bias, ordering effects and the need for follow-up player evaluation. The paper describes an editor based on another implementation; exact study code and license remain unverified. Publisher endpoint was inaccessible and not retried; arXiv metadata establishes the AIIDE venue, but no publisher DOI field is asserted. No participant records or live editor accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2005-07478",
+    "title": "Evaluating Mixed-Initiative Procedural Level Design Tools using a Triple-Blind Mixed-Method User Study",
+    "description": "Compares an evolutionary level-design suggestion tool with randomized suggestions using a triple-blind mixed-method study.",
+    "authors": "Sean P. Walton, Alma A. M. Rahat, James Stovold",
+    "year": 2021,
+    "publication": "IEEE Transactions on Games; arXiv v2 (2021-06-02)",
+    "referenceType": "journal-paper",
+    "primaryRole": "test",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Mixed-initiative PCG",
+      "Designer evaluation",
+      "Controlled study design"
+    ],
+    "url": "https://arxiv.org/abs/2005.07478v2",
+    "arxivId": "2005.07478",
+    "doi": "10.1109/TG.2021.3086215",
+    "pdfUrl": "https://arxiv.org/pdf/2005.07478v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2005.07478v2"
+      },
+      {
+        "label": "Publisher DOI linked by author manuscript record",
+        "url": "https://doi.org/10.1109/TG.2021.3086215"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2005.07478v2"
+      }
+    ],
+    "classification": "Author comparative human study and linked software, not independently executed editor, measured gameplay quality or general proof of engagement.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author implementation",
+          "url": "https://github.com/seanwalton/mixed-initiative-procedural-dungeon-designer/tree/6553c42fb0e885fd8f1c1c06bdcf4249b9dc8666",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "GNU GPL version 3",
+            "url": "https://github.com/seanwalton/mixed-initiative-procedural-dungeon-designer/blob/6553c42fb0e885fd8f1c1c06bdcf4249b9dc8666/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author paper",
+          "url": "https://arxiv.org/html/2005.07478v2"
+        },
+        {
+          "label": "Exact original software license",
+          "url": "https://github.com/seanwalton/mixed-initiative-procedural-dungeon-designer/blob/6553c42fb0e885fd8f1c1c06bdcf4249b9dc8666/LICENSE"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Authors report 24 participants, with 19 quantitative data points after five upload failures, and compare evolutionary suggestions against a random-suggestion control. Qualitative results suggest engagement and inspiration; several quantitative comparisons were not statistically significant. Small sample and missing logs limit inference. Paper-linked repository contains the GNU GPL version 3 license text at exact pin. No claim of license version or rights beyond the original code and its actual notices. No editor execution, participant records, supplements or raw logs accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-1906-04660",
+    "title": "Two-step Constructive Approaches for Dungeon Generation",
+    "description": "Separates abstract puzzle-dungeon layout construction from game-object placement and evaluates different combinations with expressive metrics and procedural personas.",
+    "authors": "Michael Cerny Green, Ahmed Khalifa, Athoug Alsoughayer, Divyesh Surana, Antonios Liapis, Julian Togelius",
+    "year": 2019,
+    "publication": "FDG Workshop on Procedural Content Generation 2019; author arXiv v1 (2019-06-11)",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Procedural level construction",
+      "Separation of layout and furnishing",
+      "Simulated playability"
+    ],
+    "url": "https://arxiv.org/abs/1906.04660v1",
+    "arxivId": "1906.04660",
+    "pdfUrl": "https://arxiv.org/pdf/1906.04660v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/1906.04660v1"
+      },
+      {
+        "label": "Author institution publication record",
+        "url": "https://www.um.edu.mt/library/oar/handle/123456789/47533"
+      },
+      {
+        "label": "Author workshop record",
+        "url": "https://pcgworkshop.com/archive/green2019constructive.pdf"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/1906.04660v1"
+      }
+    ],
+    "classification": "Abstract game-level generation research with author simulations, not independent gameplay, guaranteed completion or real-world layout evaluation.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author paper",
+          "url": "https://arxiv.org/html/1906.04660v1"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Authors evaluate 3 layout creators × 3 furnishers × 1,000 layouts per combination, yielding 9,000 generated MiniDungeons 2 levels. Different generator/persona combinations yield different outcomes; some simulated strategies do not complete levels. These are abstract game simulations, not actual player experience, general solvability guarantee or real-space guidance. The exact experiment code/rights remain unverified. Publisher DOI page was inaccessible and not retried; institutional and author arXiv records establish the workshop publication without asserting an unverified publisher DOI. No game, data or assets accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2404-15192",
+    "title": "Measuring Diversity of Game Scenarios",
+    "description": "Surveys representations and objective, subjective and multidimensional approaches for measuring diversity of digital game scenarios.",
+    "authors": "Yuchen Li, Ziqi Wang, Qingquan Zhang, Bo Yuan, Jialin Liu",
+    "year": 2025,
+    "publication": "IEEE Transactions on Games 17(3), September 2025; arXiv v3 (2025-01-16)",
+    "referenceType": "survey",
+    "primaryRole": "test",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Game-scenario diversity",
+      "Evaluation metrics",
+      "Procedural content evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2404.15192v3",
+    "arxivId": "2404.15192",
+    "doi": "10.1109/TG.2025.3543135",
+    "pdfUrl": "https://arxiv.org/pdf/2404.15192v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2404.15192v3"
+      },
+      {
+        "label": "Author institutional publication record",
+        "url": "https://scholars.ln.edu.hk/en/publications/measuring-diversity-of-game-scenarios/"
+      },
+      {
+        "label": "IEEE publication metadata",
+        "url": "https://xplorestaging.ieee.org/document/10896853"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author text and reported evaluation",
+        "url": "https://arxiv.org/html/2404.15192v3"
+      }
+    ],
+    "classification": "Survey and taxonomy of existing game-content evaluation methods, not a new executable benchmark or independently reproduced results.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author paper",
+          "url": "https://arxiv.org/html/2404.15192v3"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Authors report reviewing 295 retrieved papers and covering 184 in scope. Their taxonomy distinguishes objective and subjective measures and combined multi-dimensional approaches. Scope excludes several non-scenario topics, including audio, and does not directly establish the relationship between diversity scores and actual player experience. This is a review of prior work, not a new dataset, software release or independently reproduced benchmark."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2509-24341",
+    "title": "Expanding Horizons of Level Diversity via Multi-objective Evolutionary Learning",
+    "description": "Studies multi-objective training of level generators to expose tradeoffs among agent-based playability, content diversity and a player-centered proxy metric.",
+    "authors": "Qingquan Zhang, Ziqi Wang, Yuchen Li, Keyuan Zhang, Bo Yuan, Jialin Liu",
+    "year": 2024,
+    "publication": "IEEE Transactions on Artificial Intelligence (2024); author arXiv v1 (2025-09-29)",
+    "referenceType": "journal-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Procedural level generation",
+      "Multi-objective learning",
+      "Diversity evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2509.24341v1",
+    "arxivId": "2509.24341",
+    "doi": "10.1109/TAI.2024.3489534",
+    "pdfUrl": "https://arxiv.org/pdf/2509.24341v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author paper",
+        "url": "https://arxiv.org/abs/2509.24341v1"
+      },
+      {
+        "label": "Journal DOI linked by author manuscript",
+        "url": "https://doi.org/10.1109/TAI.2024.3489534"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text and reported evaluation",
+        "url": "https://arxiv.org/html/2509.24341v1"
+      }
+    ],
+    "classification": "Author-reported virtual level-generation study, not proof of actual player experience, comprehensive game playability or independently reproduced performance.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [
+        {
+          "label": "Author-linked experiment repository at inspected metadata pin",
+          "url": "https://github.com/SUSTechGameAI/MultiDiversity_MOEL/tree/7f21c9f3a9676624a45110b43727a352f43c0198",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "Root LICENSE not established (404 at inspected pin)"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2509.24341v1"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Authors compare generators with one, two and three objectives in a single commercial platform-game-derived benchmark. They report a broader range of metric tradeoffs; agent completion defines playability and the player-centered diversity measure is derived from agent behavior, not human play. The narrow genre and computation needed to evaluate agents limit generalization. Commercial game examples, assets and datasets have separate rights. The author-linked repository exists at the inspected metadata pin, but exact LICENSE lookup returned 404; not retried, implementation license unverified. No code, weights, game, data or media executed or downloaded."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2304-08699",
+    "title": "Assessing Video Game Balance using Autonomous Agents",
+    "description": "Studies autonomous gameplay testing as supplemental feedback for comparing difficulty and skill-versus-chance balance across versions of two platform games.",
+    "authors": "Cristiano Politowski, Fabio Petrillo, Ghizlane ElBoussaidi, Gabriel C. Ullmann, Yann-Gaël Guéhéneuc",
+    "year": 2023,
+    "publication": "IEEE/ACM Game and Software Engineering (GAS) 2023; arXiv v1 (2023-04-18)",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Game balance",
+      "Virtual automated testing",
+      "Version regression feedback"
+    ],
+    "url": "https://arxiv.org/abs/2304.08699v1",
+    "arxivId": "2304.08699",
+    "doi": "10.1109/GAS59301.2023.00011",
+    "pdfUrl": "https://arxiv.org/pdf/2304.08699v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author paper",
+        "url": "https://arxiv.org/abs/2304.08699v1"
+      },
+      {
+        "label": "Author institutional publication and DOI",
+        "url": "https://pure.etsmtl.ca/en/publications/assessing-video-game-balance-using-autonomous-agents-2/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text and reported evaluation",
+        "url": "https://arxiv.org/html/2304.08699v1"
+      }
+    ],
+    "classification": "Author case-study results for virtual-game balance; not independent gameplay, player modeling validation, or proof of general automated balance.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2304.08699v1"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Authors compare five variants of one platform game and three of another. They contrast trained and random agents with their reference human observations and identify variation in game scores across versions. They explicitly note that some trained agent behavior did not resemble human play, and that reward specification and initial testing infrastructure demand engineering effort. Manual playtesting remains necessary. The paper cites game implementations and separate artifacts, but exact experiment code license and reproducibility were not established here. Only high-level virtual QA; no game interventions, combat details, user records or execution."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2508-13121",
+    "title": "Bayesian Optimization-based Search for Agent Control in Automated Game Testing",
+    "description": "Compares virtual-game QA search approaches using authored coverage experiments in adapted game levels.",
+    "authors": "Carlos Celemin",
+    "year": 2024,
+    "publication": "IEEE Conference on Games (CoG), 2024, pp. 1–4; arXiv v1 (2025-08-18)",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test"
+    ],
+    "topics": [
+      "Virtual game quality assurance",
+      "Coverage evaluation",
+      "Author ablation study"
+    ],
+    "url": "https://arxiv.org/abs/2508.13121v1",
+    "arxivId": "2508.13121",
+    "doi": "10.1109/CoG60054.2024.10645653",
+    "pdfUrl": "https://arxiv.org/pdf/2508.13121v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author paper",
+        "url": "https://arxiv.org/abs/2508.13121v1"
+      },
+      {
+        "label": "Conference DOI linked by author manuscript record",
+        "url": "https://doi.org/10.1109/CoG60054.2024.10645653"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text and reported evaluation",
+        "url": "https://arxiv.org/html/2508.13121v1"
+      }
+    ],
+    "classification": "Author-reported coverage and seeded-defect evaluation in virtual game levels, not independently discovered production defects, real-world navigation or physical control.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2508.13121v1"
+        },
+        {
+          "label": "arXiv distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Authors compare adapted virtual Unity and Unreal Engine testing scenes. Their ablation results are averages of 20 one-hour tests per configuration and are normalized to the specified baseline; the author reports improved aggregate coverage and exploration distribution, not absolute coverage of arbitrary games. A deliberately introduced test defect is part of the author evaluation, not a newly discovered production bug. AAA production deployment was described as ongoing/future work. Exact experiment implementation and license unverified. No game scene, routes, operational instructions, physical systems, video or actual execution."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2405-11347",
+    "title": "Cooperative Multi-agent Approach for Automated Computer Game Testing",
+    "description": "Evaluates cooperative test-agent configurations for abstract functional testing in a single 3D puzzle-game case.",
+    "authors": "Samira Shirzadeh-hajimahmood, I. S. W. B. Prasteya, Mehdi Dastani, Frank Dignum",
+    "year": 2024,
+    "publication": "EMAS 2024, LNCS 15152, pp. 23–41; author arXiv v1 (2024-05-18)",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test"
+    ],
+    "topics": [
+      "Cooperative game testing",
+      "Virtual test task evaluation",
+      "Multi-agent QA"
+    ],
+    "url": "https://arxiv.org/abs/2405.11347v1",
+    "arxivId": "2405.11347",
+    "doi": "10.1007/978-3-031-71152-7_2",
+    "pdfUrl": "https://arxiv.org/pdf/2405.11347v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author paper",
+        "url": "https://arxiv.org/abs/2405.11347v1"
+      },
+      {
+        "label": "Publisher chapter metadata (preview)",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-71152-7_2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text and reported evaluation",
+        "url": "https://arxiv.org/html/2405.11347v1"
+      }
+    ],
+    "classification": "Author simulated game-task evaluation, not broad multiplayer or engine reliability proof and not a real-world control/navigation study.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2405.11347v1"
+        },
+        {
+          "label": "arXiv distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Authors study the single fictional Lab Recruits game case. Their results average three runs per experiment on one Windows system. More detailed information sharing outperformed less sharing and single-agent testing in their particular case; one large virtual-level comparison reports roughly 35% faster testing. This is not a general multiplayer speed guarantee, full runtime validation or independent QA. The paper cites aplib and Lab Recruits as dependencies; exact study implementation and its license remain unverified. Publisher subscription preview was not bypassed. No level, runtime, data, collaboration service or actual operation accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2107-12061",
+    "title": "Predicting Game Engagement and Difficulty Using AI Players",
+    "description": "Studies whether automated puzzle-game agent statistics predict pass and churn rates more accurately than an earlier approach.",
+    "authors": "Shaghayegh Roohi, Christian Guckelsberger, Asko Relas, Henri Heiskanen, Jari Takatalo, Perttu Hämäläinen",
+    "year": 2021,
+    "publication": "Proceedings of the ACM on Human-Computer Interaction, 5 (CHI PLAY), Article 231; arXiv v1 (2021-07-26)",
+    "referenceType": "journal-paper",
+    "primaryRole": "test",
+    "roles": [
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Automated virtual game evaluation",
+      "Difficulty prediction",
+      "Engagement proxy metrics"
+    ],
+    "url": "https://arxiv.org/abs/2107.12061v1",
+    "arxivId": "2107.12061",
+    "doi": "10.1145/3474658",
+    "pdfUrl": "https://arxiv.org/pdf/2107.12061v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author paper",
+        "url": "https://arxiv.org/abs/2107.12061v1"
+      },
+      {
+        "label": "Journal DOI linked by author manuscript",
+        "url": "https://doi.org/10.1145/3474658"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text and reported evaluation",
+        "url": "https://arxiv.org/html/2107.12061v1"
+      }
+    ],
+    "classification": "Author single-game observational evaluation of aggregate player-behavior proxies, not general player experience, causal evidence, or independent live-product validation.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2107.12061v1"
+        }
+      ],
+      "notes": [
+        "Paper distribution: arXiv perpetual non-exclusive distribution license.",
+        "Authors report one commercial match-three game and 168 levels. Their enhanced approach improves pass-rate prediction more clearly; churn-rate improvements are small or similar across configurations. Selected best-run agent statistics sometimes correlate better with reference aggregate outcomes than average runs. This is a narrow author study with computational cost and generalization limits, not validated engagement, emotion, retention intervention or independent product testing. Exact experiment code license not established. No commercial game, telemetry, accounts, human/player records, media or data accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-image-based-game-asset-generation-review",
+    "title": "Image-Based Video Game Asset Generation and Evaluation Using Deep Learning: A Systematic Review of Methods and Applications",
+    "description": "Systematically reviews image-based video-game asset generation methods and how prior work evaluates generated content.",
+    "authors": "Rafael Ribeiro, Alexandre Valle de Carvalho, Nelson Bilber Rodrigues",
+    "year": 2025,
+    "publication": "IEEE Transactions on Games 17(3), September 2025, pp. 622–630; online publication 2024-10-28",
+    "referenceType": "survey",
+    "primaryRole": "test",
+    "roles": [
+      "build",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Game asset generation",
+      "Image evaluation metrics",
+      "Systematic literature review"
+    ],
+    "url": "https://ieeexplore.ieee.org/document/10736668/",
+    "doi": "10.1109/TG.2024.3487054",
+    "pdfUrl": "https://xplorestaging.ieee.org/ielx8/7782673/11165227/10736668.pdf?arnumber=10736668&isnumber=11165227",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Official publisher publication",
+        "url": "https://ieeexplore.ieee.org/document/10736668/"
+      },
+      {
+        "label": "Author institutional bibliographic record",
+        "url": "https://sigarra.up.pt/fmdup/en/pub_geral.pub_view?pi_pub_base_id=717704"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text and reported evaluation",
+        "url": "https://xplorestaging.ieee.org/ielx8/7782673/11165227/10736668.pdf?arnumber=10736668&isnumber=11165227"
+      }
+    ],
+    "classification": "Publisher-author systematic literature review, not a new dataset, executable benchmark or independent verification of source assets.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://xplorestaging.ieee.org/ielx8/7782673/11165227/10736668.pdf?arnumber=10736668&isnumber=11165227"
+        }
+      ],
+      "notes": [
+        "Paper distribution: CC BY 4.0 (official full-text notice).",
+        "Authors report PRISMA-style selection from 4,058 identified records to 99 included studies. They report 29.3% did not explicitly evaluate image quality; some evaluated other game-content aspects instead. 66.7% used conventional qualitative/quantitative evaluation and 4% introduced new image metrics under the author's assessment categories. These are review findings rather than independent validation of individual studies or game assets. Scope and publication-era selection limit comparison with later methods. No images, data, models, code, assets or media retrieved."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2310-05215",
+    "title": "Motion Matching for Character Animation and Virtual Reality Avatars in Unity",
+    "description": "A Master's thesis documenting virtual character motion matching and its Unity implementation, an earlier independent work underlying the related later research.",
+    "authors": "Jose Luis Ponton",
+    "year": 2022,
+    "publication": "Master's thesis, Universitat Politècnica de Catalunya (2022-06-27); author arXiv v1 (2023-10-08)",
+    "referenceType": "technical-report",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Virtual character animation",
+      "Motion matching",
+      "Unity animation architecture"
+    ],
+    "url": "https://arxiv.org/abs/2310.05215v1",
+    "arxivId": "2310.05215",
+    "pdfUrl": "https://arxiv.org/pdf/2310.05215v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author paper",
+        "url": "https://arxiv.org/abs/2310.05215v1"
+      },
+      {
+        "label": "University thesis title page",
+        "url": "https://upcommons.upc.edu/bitstream/handle/2117/372815/169818.pdf?isAllowed=y&sequence=1"
+      },
+      {
+        "label": "Author package documentation and thesis relationship",
+        "url": "https://joseluisponton.com/motionmatching-docs/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author text and reported evaluation",
+        "url": "https://arxiv.org/html/2310.05215v1"
+      }
+    ],
+    "classification": "Author academic thesis and associated Unity source, not a peer-reviewed conference paper, independent engine test, device evaluation or physical-person movement guidance.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author Unity implementation",
+          "url": "https://github.com/JLPM22/MotionMatching/tree/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text",
+          "url": "https://arxiv.org/html/2310.05215v1"
+        },
+        {
+          "label": "Exact MIT software license",
+          "url": "https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/LICENSE"
+        }
+      ],
+      "notes": [
+        "Paper distribution: CC BY 4.0.",
+        "The author studies virtual animation in Unity, with limitations including database discreteness, memory, coverage and exact pose fidelity; no general production or current Unity-version qualification. The author's current source repository originates from the thesis but has evolved since 2022. Its exact linked source license is MIT, copyright Jose Luis Ponton; no assertion of historical build parity or separate mocap/asset license. The later Environment-aware Motion Matching paper is a separate research contribution using the related package; this thesis is not counted as that paper or as an additional software resource. Only virtual game-character animation context. No headset, motion records, real persons, media, datasets, models or Unity execution."
+      ]
+    }
   }
 ]

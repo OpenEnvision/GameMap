@@ -57716,4 +57716,95 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "pocket-gravity-pixelrespawn",
+    "title": "Pocket Gravity",
+    "description": "Fictional browser gravity puzzles across seven experiments, with constellation progress and optional badges.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The author states AI assistance for programming, writing, and promotional artwork.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://pixelrespawn.itch.io/pocket-gravity",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Pocket Gravity",
+      "url": "https://pixelrespawn.itch.io/pocket-gravity",
+      "kind": "source",
+      "note": "Ordinary virtual Level06 Two ways home planar puzzle interface with abstract traveller, moon, fragment indicators and 0 activations. The initial board and normal HUD are visible; no hint, answer or result. Exact historical input and build unknown. No solution, independent execution or real-world physics/navigation claim. Original URL suffix PNG returned JPEG bytes; original bytes preserved unchanged. Author browser listing and explicitly real gameplay screenshots. The original image URL ends in .png but its response is JPEG, retained byte-for-byte. No independent game execution, audio/video or game package access."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://pixelrespawn.itch.io/pocket-gravity",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; project and screenshot reuse rights remain unknown, not a wider reuse grant. Author browser listing and explicitly real gameplay screenshots. The original image URL ends in .png but its response is JPEG, retained byte-for-byte. No independent game execution, audio/video or game package access."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://pixelrespawn.itch.io/pocket-gravity",
+      "note": "The author states AI assistance for programming, writing, and promotional artwork."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "pocket-gravity-pixelrespawn",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "dba8b703772ae57c1ec16b989db7e814af561259aee850704654a750da8b8e57",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "the-folded-way-southdream",
+    "title": "The Folded Way",
+    "description": "Minimalist Unity 3D puzzle-platformer in a floating geometric world with disconnected paths and spatial interactions.",
+    "engine": "Unity",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The author states that AI coding tools generated much of the implementation based on the developer’s architecture, technical requirements and design decisions, integrating existing UnityLightFrame modules.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://southdream.itch.io/the-folded-way",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: The Folded Way",
+      "url": "https://southdream.itch.io/the-folded-way",
+      "kind": "source",
+      "note": "Ordinary virtual level 9 Interwoven Galleries shows a red geometric traveller near a teal interactive object, raised layered floating geometric platforms and an in-game interaction prompt and setting indicator. Actual creator gallery game state reviewed, but historical input, build, and capture setup unknown. No independent input, completion or puzzle-solution claim and no real-world engineering guidance. Author official gallery anchors and independently reviewed ordinary game state. No independent execution, audio/video or game package access."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://southdream.itch.io/the-folded-way",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; project and screenshot reuse rights remain unknown, not a wider reuse grant. Author official gallery anchors and independently reviewed ordinary game state. No independent execution, audio/video or game package access."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://southdream.itch.io/the-folded-way",
+      "note": "The author states that AI coding tools generated much of the implementation based on the developer’s architecture, technical requirements and design decisions, integrating existing UnityLightFrame modules."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "the-folded-way-southdream",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "dba8b703772ae57c1ec16b989db7e814af561259aee850704654a750da8b8e57",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

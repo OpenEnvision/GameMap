@@ -3827,5 +3827,45 @@
   "resource:frame-engine-outerframe": {
     "summary": "带独立 3D 编辑器和固定步无头架构的 Rust 游戏开发模拟引擎。",
     "detail": "固定 Cargo 工作区版本 0.1.0，Rust 最低 1.92，MPL-2.0。作者描述固定步世界状态、无头引擎与渲染／编辑器分离、可读原生场景以及早期 Windows 与 Linux 游戏导出。主分支明确不稳定。作者测试限于单一 Linux 配置，Windows 轻量测试且存在已知面板停靠崩溃，未测试 Mac。未找到匹配 push CI 工作流；确定性设计不是独立跨机或跨平台验证。MPL 2.0 文件层级 copyleft 适用于覆盖引擎文件；历史 MIT 标签版本、独立署名 SIL OFL 1.1 的 Manrope、Fraunces 与 JetBrains Mono 字体条款分别保留。未运行或获取二进制、编辑器、游戏、引擎模拟、网络或音频。"
+  },
+  "resource:lienzo-ui": {
+    "summary": "带布局诊断和引擎专用导出路径的可视化游戏 UI 编辑器。",
+    "detail": "固定 Rust 包版本 1.12.0，edition 2024，包含实质应用源码及导出文档。作者报告 Unity 6 6000.3／URP 和 Godot 4.7.2 检查；Unreal Engine 5.8 插件需独立编译，UEFN 为实验支持且未编译。精确提交 push 工作流查询无运行记录，不是独立实测。原始软件 MIT；用户素材和可选商业资产权利独立。未访问或执行可选社区、账号、更新、会修改项目的导出功能或素材。"
+  },
+  "resource:tilewright-renderer": {
+    "summary": "支持软件参考对照与特定平台图形验证的瓦片世界渲染器。",
+    "detail": "固定 Rust 工作区 0.62.0，工具链 1.97.1。作者 Renderer validation 52435603223 的 native-checks、native-tests、web-and-release 和 required gate 均成功；依赖扫描仅在 web 作业实际进行，其余两个作业跳过。作者 Semantic Release 52435603324 另行成功。固定验证文档包含软件参考库、Linux 离屏 Vulkan、Windows／D3D12 交叉检查及无界面浏览器检查，并不证明所有硬件、完整引擎正确性或独立 GPU 性能。软件 MIT；用户内容、字体和依赖权利独立。未独立执行渲染器、测试或取得素材和媒体。"
+  },
+  "resource:estragon-godot": {
+    "summary": "以布局为先的 Godot 原生响应式 UI 组合框架，具有受限的 3D 适配器。",
+    "detail": "固定开发包 @papercraftgames/estragon（不声称数字发布版本）。Native addon acceptance 49149889533 整体成功，但实际完成的是工具检查和 Godot 4.7 微型原生健全性测试，无编辑器或图形验证。Godot 4.0.4 的二进制／缓存／鉴权及健全性步骤跳过，两项完整认证作业亦跳过。作者历史 Linux 证据独立，不证明当前提交双版本、其他平台或独立导出。作者说明输入、无障碍和响应式行为边界，包括需重启的情况。软件 MIT，宿主依赖及内容权利独立。历史 resistdesign/Estragon 别名为同一项目。未独立执行项目、插件、图形、编辑器或导出。"
+  },
+  "resource:sedulous-engine": {
+    "summary": "采用 Beef 语言的游戏引擎工作区，包含编辑器、渲染、资产烹调及场景验证组件。",
+    "detail": "固定 BeefSpace 工作区包含实质引擎与测试项目，未确立精确数字发行版本。作者报告 Linux／Windows 开发及受限的 web、Deck 和 Android 导出目标；macOS 尚无后端。精确提交 push 工作流查询无运行记录。MIT 适用于原始代码；第三方声明和单独保留权利的项目品牌／名称／标志不同，不采用标志。仅源码审阅，不证明编辑器、平台、渲染、打包或运行成功。未编译原生程序、写入项目、获取素材、访问设备、模型、音频或媒体。"
+  },
+  "resource:hammerforge-godot-editor": {
+    "summary": "Godot 内的笔刷式关卡创作工具，支持场景烘焙、项目本地验证及可选编辑器智能体桥接。",
+    "detail": "固定插件声明 0.4.1-dev、Godot 4.7+，作者说明为个人开发的早期 alpha。原始源码 MIT。固定 CI 定义代码检查、格式化及多项单元／集成检查；精确提交的 push 工作流查询无运行记录，因此文档测试总量和编辑器行为仍属于作者声明，而非该版本成功证据。可选智能体桥在编辑器启动时禁用，作者说明显式启用、编辑撤销与重试边界。外部 gda 是独立依赖，不随项目捆绑。作者指出编辑器上下文缺陷较难在无界面环境复现。未运行编辑器、连接桥接、修改项目、取得游戏素材或媒体。"
+  },
+  "resource:nightengine-nightconcept": {
+    "summary": "跨 Python／Pyxel、Lua／LÖVE 和 C#／MonoGame 的共享引擎契约，具备可复现帧、输入、随机数与回放语义。",
+    "detail": "作者 README 声明引擎 0.2.0。精确作者 CI 39824131609 和 Mirror 39824131448 成功。固定 CI 定义 Linux、macOS、Windows 检查、独立 C# 测试、发布一致性门槛与打包检查。一致性表明确存在缺口：夹具没有覆盖长按重复；场景栈、指针回放及目标筛选无共享夹具；部分效果尚未在 C# 实现。因此成功 CI 与共享契约均不能证明所有运行时逐位一致或实际游戏表现。原始 MIT，手柄代码保留独立 SDL zlib 条款；宿主依赖和示例游戏权利独立。未执行引擎、示例、设备、音频、包或外部镜像。"
+  },
+  "resource:cc-gd-lsp-godot": {
+    "summary": "面向智能体辅助脚本开发的 Godot 语言服务器集成，并具备独立的文本场景和资源静态检查器。",
+    "detail": "固定软件包含资源语言服务器入口与实质服务器实现。原始 MIT 具名 Stephan Mielke，并明确署名源自 MasuRii/opencode-godot-lsp 的 GDScript 桥接部分。独立文本资源服务器检查项目上下文及链接，但不保证静态属性类型或节点类检查、二进制资源、完整实例化正确性。作者区分可选引擎深检查，其可能执行项目工具脚本；未使用。作者环境为 macOS 上 Godot 4.6.3.stable.mono，不代表全面平台测试。精确提交 push 工作流查询无运行记录；未独立执行、启动进程、访问账号或网络服务，也未修改项目。"
+  },
+  "resource:godot-kit-correa": {
+    "summary": "包含实际静态场景检查、启动预检、视口捕获和场景报告工具的 Godot 智能体技能。",
+    "detail": "固定原始 MIT Python 模块包含文本场景检查以及游戏运行、捕获编排；作者 README 声明在 Godot 4.4 (.NET) 上验证 GDScript 和 C#。作者流程明确区分静态检查和实际目视检查。引擎侧捕获测试架构会在操作期间将文件复制至目标项目后移除；本次源码审阅未执行或修改任何项目。精确提交 push 工作流查询无记录，作者烟雾项目声明并非该版本独立执行验证。依赖 Python 与引擎，C# 另需 .NET。仅静态源码及文档审阅，未取得或执行游戏、测试架构、包、项目或媒体。"
+  },
+  "resource:aether-game-engine-jobendik": {
+    "summary": "具备可序列化场景数据、资产引用和显式 API 契约的 TypeScript WebGL2 虚拟游戏引擎与可视化编辑器。",
+    "detail": "固定包声明 0.1.0、无运行时依赖，原始源码 MIT。精确作者 Pages 28054528533 成功，确认构建类型检查、打包与部署步骤。这不能证明交互浏览器帧、物理真实性或普通游戏品质。README 另述作者 AI 智能体实现及 SwiftShader 编辑器验证流程，其未独立复现，也并非 Pages 测试。仅涉及虚拟场景数据与编辑器架构；第三方开发依赖条款独立。未执行渲染器、浏览器、虚拟物理、音频、设备、游戏、脚本或软件包。"
+  },
+  "resource:toyxyz-blender-retargeter": {
+    "summary": "用于不同虚拟角色比例间骨骼动画重定向和烘焙的 Blender 扩展。",
+    "detail": "固定 Blender 清单声明 0.4.38、最低 Blender 5.0、维护者 Toyxyz 及 GPL-3.0-or-later；根许可证含 GPL 第 3 版全文，固定扩展实现已定位。作者描述可编辑骨骼对应关系与动画烘焙，并披露手部接触限制。精确 push 工作流无运行记录；未独立验证发布、动画质量、商用流程适配或游戏引擎导出。仅涉及虚拟游戏角色动画。第三方骨骼、动画素材及源动作权利独立；未取得骨骼、影像、人体数据、实时输入、软件包，也未运行 Blender。"
   }
 }

@@ -1717,5 +1717,103 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "hammerforge-godot-editor",
+    "name": "HammerForge",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Brush-based level authoring inside Godot with scene baking, project-local validation and an optional editor agent bridge.",
+    "detail": "Pinned plugin declares 0.4.1-dev, Godot 4.7+, and the author describes an early alpha solo project. Original source MIT. The pinned CI specifies lint, formatting and several unit/integration checks; exact push workflow lookup returned zero runs, so documented test totals and editor behavior remain author claims rather than exact-version success evidence. The optional agent bridge is disabled at editor startup; author documents explicit activation, edit undo and retry boundaries. External gda integration is a separate dependency, not bundled. Author notes editor-context defects are difficult to reproduce headlessly. No editor, project changes, bridge connection, game, assets or media accessed.",
+    "url": "https://github.com/saworbit/hammerforge",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/saworbit/hammerforge/tree/97a333c86473338de3f80700568811527f1fb9d9"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/saworbit/hammerforge/blob/97a333c86473338de3f80700568811527f1fb9d9/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/saworbit/hammerforge/blob/97a333c86473338de3f80700568811527f1fb9d9/README.md"
+      },
+      {
+        "label": "Pinned addons/hammerforge/plugin.cfg",
+        "url": "https://github.com/saworbit/hammerforge/blob/97a333c86473338de3f80700568811527f1fb9d9/addons/hammerforge/plugin.cfg"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/saworbit/hammerforge/blob/97a333c86473338de3f80700568811527f1fb9d9/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Pinned hammerforge_mcp/README.md",
+        "url": "https://github.com/saworbit/hammerforge/blob/97a333c86473338de3f80700568811527f1fb9d9/hammerforge_mcp/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Level editor",
+      "Scene baking",
+      "Editor validation"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "toyxyz-blender-retargeter",
+    "name": "Toyxyz Blender Retargeter",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Blender extension for retargeting and baking virtual rig animation across character proportions.",
+    "detail": "Pinned Blender manifest declares 0.4.38, Blender 5.0 minimum, maintainer Toyxyz and GPL-3.0-or-later; root license contains GPL version 3 terms and pinned extension implementation was located. Author describes editable bone correspondence and animation baking with a known hand-contact limitation. No exact push workflow runs found; release publication, animation quality, commercial pipeline fit and game-engine export were not independently validated. Scope is virtual game character animation only. Third-party rig/animation assets and source motion have independent rights; no rig, footage, human data, live input, package or Blender execution.",
+    "url": "https://github.com/toyxyz/toyxyz-blender-retargeter",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/toyxyz/toyxyz-blender-retargeter/tree/2cac8aafc4ca019fbc05b57d1b0644b1e67398c1"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/toyxyz/toyxyz-blender-retargeter/blob/2cac8aafc4ca019fbc05b57d1b0644b1e67398c1/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/toyxyz/toyxyz-blender-retargeter/blob/2cac8aafc4ca019fbc05b57d1b0644b1e67398c1/README.md"
+      },
+      {
+        "label": "Pinned blender_manifest.toml",
+        "url": "https://github.com/toyxyz/toyxyz-blender-retargeter/blob/2cac8aafc4ca019fbc05b57d1b0644b1e67398c1/blender_manifest.toml"
+      },
+      {
+        "label": "Pinned __init__.py",
+        "url": "https://github.com/toyxyz/toyxyz-blender-retargeter/blob/2cac8aafc4ca019fbc05b57d1b0644b1e67398c1/__init__.py"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Virtual rig animation",
+      "Retargeting",
+      "Animation baking"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

@@ -1515,5 +1515,227 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "tilewright-renderer",
+    "name": "Tilewright Renderer",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A tile-world renderer with software reference comparisons and platform-specific graphics validation.",
+    "detail": "Pinned Rust workspace 0.62.0, toolchain 1.97.1. Author Renderer validation 52435603223 succeeded across native-checks, native-tests, web-and-release and required gate; the dependency scan ran only in the web job and was skipped in two others. Author Semantic Release 52435603324 succeeded separately. Pinned validation describes a software reference corpus, Linux offscreen Vulkan, Windows/D3D12 cross-check and headless browser checks; these do not establish all hardware, full engine correctness or independent GPU performance. MIT software; consumer content, fonts and dependencies have separate rights. No renderer, test, assets or media independently executed or acquired.",
+    "url": "https://github.com/seraphinastudios/tilewright-renderer",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/seraphinastudios/tilewright-renderer/tree/d35d6429124f112548184f097fc3e9e20749a6a2"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/seraphinastudios/tilewright-renderer/blob/d35d6429124f112548184f097fc3e9e20749a6a2/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/seraphinastudios/tilewright-renderer/blob/d35d6429124f112548184f097fc3e9e20749a6a2/README.md"
+      },
+      {
+        "label": "Pinned Cargo.toml",
+        "url": "https://github.com/seraphinastudios/tilewright-renderer/blob/d35d6429124f112548184f097fc3e9e20749a6a2/Cargo.toml"
+      },
+      {
+        "label": "Pinned docs/ARCHITECTURE.md",
+        "url": "https://github.com/seraphinastudios/tilewright-renderer/blob/d35d6429124f112548184f097fc3e9e20749a6a2/docs/ARCHITECTURE.md"
+      },
+      {
+        "label": "Pinned tools/validate.sh",
+        "url": "https://github.com/seraphinastudios/tilewright-renderer/blob/d35d6429124f112548184f097fc3e9e20749a6a2/tools/validate.sh"
+      },
+      {
+        "label": "Exact author Renderer validation workflow",
+        "url": "https://github.com/seraphinastudios/tilewright-renderer/actions/runs/52435603223"
+      },
+      {
+        "label": "Exact author Semantic Release workflow",
+        "url": "https://github.com/seraphinastudios/tilewright-renderer/actions/runs/52435603324"
+      }
+    ],
+    "tags": [
+      "Tile rendering",
+      "Rendering QA",
+      "Software reference",
+      "WebGPU"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "sedulous-engine",
+    "name": "SedulousEngine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A Beef-language game engine workspace with editor, rendering, asset cooking and scene verification components.",
+    "detail": "Pinned BeefSpace workspace identifies substantive engine and test projects; no exact numbered release established. Author reports Linux/Windows development and limited web, Deck and Android export targets; macOS lacks a backend. Exact push workflow lookup returned zero runs. MIT applies to original code; third-party notices and separately reserved project branding/name/logo are distinct, and no logo is adopted. Source review only, not evidence of editor, platform, rendering, packaging or runtime success. No native compilation, project writing, asset acquisition, device, model, audio or media access.",
+    "url": "https://github.com/SedulousWorks/SedulousEngine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/SedulousWorks/SedulousEngine/tree/e095c5f435741d3b2b9e5ff88a598fa551532fb8"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/SedulousWorks/SedulousEngine/blob/e095c5f435741d3b2b9e5ff88a598fa551532fb8/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/SedulousWorks/SedulousEngine/blob/e095c5f435741d3b2b9e5ff88a598fa551532fb8/README.md"
+      },
+      {
+        "label": "Pinned Code/BeefSpace.toml",
+        "url": "https://github.com/SedulousWorks/SedulousEngine/blob/e095c5f435741d3b2b9e5ff88a598fa551532fb8/Code/BeefSpace.toml"
+      },
+      {
+        "label": "Pinned Documentation/BUILDING.md",
+        "url": "https://github.com/SedulousWorks/SedulousEngine/blob/e095c5f435741d3b2b9e5ff88a598fa551532fb8/Documentation/BUILDING.md"
+      },
+      {
+        "label": "Pinned Dependencies/THIRD-PARTY-NOTICES.txt",
+        "url": "https://github.com/SedulousWorks/SedulousEngine/blob/e095c5f435741d3b2b9e5ff88a598fa551532fb8/Dependencies/THIRD-PARTY-NOTICES.txt"
+      }
+    ],
+    "tags": [
+      "Beef",
+      "Game engine",
+      "Scene editor",
+      "Asset cooking",
+      "Shader validation"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "nightengine-nightconcept",
+    "name": "NightEngine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "An engine contract shared across Python/Pyxel, Lua/LÖVE and C#/MonoGame runtimes, with reproducible frame, input, RNG and replay semantics.",
+    "detail": "Author README names engine 0.2.0. Exact author CI 39824131609 succeeded and Mirror 39824131448 succeeded. Pinned CI defines Linux, macOS and Windows checks, separate C# tests, a release parity gate and package checks. The parity table explicitly records gaps: held-input repetition is absent from a fixture; scene stacks, pointer replay and target filtering lack shared fixtures; some effects are not implemented in C#. Thus neither successful CI nor shared contracts imply universal bitwise equivalence across runtimes or actual gameplay. Original MIT, gamepad code retains separate SDL zlib terms; host dependencies and example game rights are independent. No engine, examples, device, audio, package or external mirror executed.",
+    "url": "https://github.com/nightconcept/NightEngine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/nightconcept/NightEngine/tree/6de5d2a256d17eaaafb25f5d8bf50fd37d11e78c"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/nightconcept/NightEngine/blob/6de5d2a256d17eaaafb25f5d8bf50fd37d11e78c/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/nightconcept/NightEngine/blob/6de5d2a256d17eaaafb25f5d8bf50fd37d11e78c/README.md"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/nightconcept/NightEngine/blob/6de5d2a256d17eaaafb25f5d8bf50fd37d11e78c/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Pinned docs/concepts/parity.md",
+        "url": "https://github.com/nightconcept/NightEngine/blob/6de5d2a256d17eaaafb25f5d8bf50fd37d11e78c/docs/concepts/parity.md"
+      },
+      {
+        "label": "Exact author CI workflow summary",
+        "url": "https://github.com/nightconcept/NightEngine/actions/runs/39824131609"
+      },
+      {
+        "label": "Exact author Mirror workflow summary",
+        "url": "https://github.com/nightconcept/NightEngine/actions/runs/39824131448"
+      }
+    ],
+    "tags": [
+      "Deterministic contract",
+      "Cross-runtime",
+      "Replay",
+      "Game engine"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "aether-game-engine-jobendik",
+    "name": "Aether · WebGL2 Game Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "TypeScript WebGL2 virtual game engine and visual editor with serializable scene data, asset references and explicit API contracts.",
+    "detail": "Pinned package declares 0.1.0 and no runtime dependencies; original source MIT. Exact author Pages 28054528533 succeeded, with build type-check/bundle and deployment steps confirmed. This does not establish interactive browser frame, physical fidelity or ordinary game QA. The README separately describes the author's AI-agent implementation and SwiftShader editor verification process, which was not independently reproduced and is not the Pages test. Virtual scene data and editor architecture only; third-party development dependencies have separate terms. No renderer, browser, virtual physics, audio, devices, game, scripts or packages executed.",
+    "url": "https://github.com/jobendik/GameEngine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/jobendik/GameEngine/tree/90d3ae101fc60e308176cca6e19d179ca77915ef"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/jobendik/GameEngine/blob/90d3ae101fc60e308176cca6e19d179ca77915ef/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/jobendik/GameEngine/blob/90d3ae101fc60e308176cca6e19d179ca77915ef/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/jobendik/GameEngine/blob/90d3ae101fc60e308176cca6e19d179ca77915ef/package.json"
+      },
+      {
+        "label": "Pinned CONTRACTS.md",
+        "url": "https://github.com/jobendik/GameEngine/blob/90d3ae101fc60e308176cca6e19d179ca77915ef/CONTRACTS.md"
+      },
+      {
+        "label": "Exact author Pages workflow summary",
+        "url": "https://github.com/jobendik/GameEngine/actions/runs/28054528533"
+      }
+    ],
+    "tags": [
+      "WebGL2",
+      "Scene editor",
+      "ECS",
+      "Agent-authored engine"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

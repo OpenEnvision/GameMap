@@ -482,6 +482,16 @@
 | Open Painter | Open Painter contributors | 维护者 | [一手来源](https://github.com/caspianmoon/open_painter/blob/6a08e7942e70848431fb38f6704ca3a64028facd/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 | Reverse Animate Anything | GameFXAI | 维护者 | [一手来源](https://github.com/GameFXAI/reverse-animate-anything/blob/5aeda9f079b69ca29a35e393e7db809dea974b2b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Frame Engine · outerframehq | outerframehq | 维护者 | [一手来源](https://github.com/outerframehq/frame-engine/tree/692e03b83088f99fadfac23f42b6f764f5dcf1b8) | 仅署名维护者 | 仅显示维护者名称 |
+| Lienzo UI | Deritu | 维护者 | [一手来源](https://github.com/deritu-kutsut/lienzo-ui/blob/599e54228181985158d4746d5a752507ca8e48f1/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Tilewright Renderer | Seraphina Studios | 维护者 | [一手来源](https://github.com/seraphinastudios/tilewright-renderer/blob/d35d6429124f112548184f097fc3e9e20749a6a2/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Estragon | Resist Design | 维护者 | [一手来源](https://github.com/papercraftgames/Estragon/blob/b2fae626b809f50cb52abb8b6b8adf191bb086c7/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| SedulousEngine | jayrulez | 维护者 | [一手来源](https://github.com/SedulousWorks/SedulousEngine/blob/e095c5f435741d3b2b9e5ff88a598fa551532fb8/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| HammerForge | Shane Wall | 维护者 | [一手来源](https://github.com/saworbit/hammerforge/blob/97a333c86473338de3f80700568811527f1fb9d9/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| NightEngine | nightconcept | 维护者 | [一手来源](https://github.com/nightconcept/NightEngine/blob/6de5d2a256d17eaaafb25f5d8bf50fd37d11e78c/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| cc-gd-lsp | Stephan Mielke / MasuRii | 维护者 | [一手来源](https://github.com/bognari/cc-gd-lsp/blob/4af4fe63cb6e13149d89a0f0ec6949a176574cd1/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| godot-kit | Christian Correa | 维护者 | [一手来源](https://github.com/someamount2190/godot-kit/blob/963e7750133c27395c403dbcb456e3279f43258e/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Aether · WebGL2 Game Engine | Jo Bendik Westbye | 维护者 | [一手来源](https://github.com/jobendik/GameEngine/blob/90d3ae101fc60e308176cca6e19d179ca77915ef/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Toyxyz Blender Retargeter | Toyxyz | 维护者 | [一手来源](https://github.com/toyxyz/toyxyz-blender-retargeter/blob/2cac8aafc4ca019fbc05b57d1b0644b1e67398c1/blender_manifest.toml) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2380,3 +2390,43 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Frame Engine · outerframehq
 
 仅按原始公开仓库维护者标识 outerframehq 署名，不推断个人身份。MPL 2.0 文件层级软件许可与历史 MIT 标签版本、SIL OFL 1.1 字体及其他依赖独立。不采用标志或资产。
+
+### Lienzo UI
+
+依据固定 MIT 许可证原样署名 Deritu；不推断真实身份，第三方素材与依赖权利独立，不采用标志或资产。
+
+### Tilewright Renderer
+
+依据固定 MIT 许可证原样署名 Seraphina Studios；不推断真实身份，第三方素材与依赖权利独立，不采用标志或资产。
+
+### Estragon
+
+依据固定 MIT 许可证原样署名 Resist Design；不推断真实身份，第三方素材与依赖权利独立，不采用标志或资产。
+
+### SedulousEngine
+
+依据固定 MIT 许可证原样署名 jayrulez；不推断真实身份，第三方素材与依赖权利独立，不采用标志或资产。
+
+### HammerForge
+
+依据固定 MIT 许可证及插件作者元数据署名 Shane Wall；外部依赖与素材权利独立，不采用标志或资产。
+
+### NightEngine
+
+依据固定 MIT 许可证原样署名 nightconcept，不推断真实身份；SDL、宿主依赖及示例资产权利独立，不采用标志。
+
+### cc-gd-lsp
+
+固定 MIT 许可证具名 Stephan Mielke，独立保留衍生桥接部分 MasuRii 的署名，不推断账号对应的真实身份；不采用标志或资产。
+
+### godot-kit
+
+依据固定 MIT 许可证具名署名 Christian Correa；第三方宿主和媒体权利独立，不采用标志或资产。
+
+### Aether · WebGL2 Game Engine
+
+依据固定 MIT 许可证具名署名 Jo Bendik Westbye；开发依赖及任何媒体权利独立，不采用标志或资产。
+
+### Toyxyz Blender Retargeter
+
+依据固定 Blender 扩展清单署名维护者 Toyxyz，不推断真实身份；软件 GPL-3.0-or-later 与源动画及骨骼素材权利分别保留，不采用标志或资产。

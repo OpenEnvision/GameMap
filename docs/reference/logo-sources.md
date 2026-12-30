@@ -81,6 +81,10 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Fanalor Engine | Fanalor Labs | creator | [Primary source](https://github.com/Fanalor-Labs/Fanalor-Engine/blob/363914fa1c56a408225250ad50a4665cb2ddc888/LICENSE) | No published project mark | Maintainer name only |
 | ThunderClap Engine | Mandalorian007 / ThunderClap Gaming | creator | [Primary source](https://github.com/Mandalorian007/thunderclap-engine/blob/689b2eef605b3bfe5bb3f541b34e0d58681527f6/LICENSE) | No published project mark | Maintainer name only |
 | Frame Engine · outerframehq | outerframehq | creator | [Primary source](https://github.com/outerframehq/frame-engine/tree/692e03b83088f99fadfac23f42b6f764f5dcf1b8) | No published project mark | Maintainer name only |
+| Tilewright Renderer | Seraphina Studios | creator | [Primary source](https://github.com/seraphinastudios/tilewright-renderer/blob/d35d6429124f112548184f097fc3e9e20749a6a2/LICENSE) | No published project mark | Maintainer name only |
+| SedulousEngine | jayrulez | creator | [Primary source](https://github.com/SedulousWorks/SedulousEngine/blob/e095c5f435741d3b2b9e5ff88a598fa551532fb8/LICENSE) | No published project mark | Maintainer name only |
+| NightEngine | nightconcept | creator | [Primary source](https://github.com/nightconcept/NightEngine/blob/6de5d2a256d17eaaafb25f5d8bf50fd37d11e78c/LICENSE) | No published project mark | Maintainer name only |
+| Aether · WebGL2 Game Engine | Jo Bendik Westbye | creator | [Primary source](https://github.com/jobendik/GameEngine/blob/90d3ae101fc60e308176cca6e19d179ca77915ef/LICENSE) | No published project mark | Maintainer name only |
 | Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Add and unload an Addressables scene | Unity | brand | [Primary source](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
@@ -548,6 +552,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Roommate · Procedural 3D Level Builder | Hoork | creator | [Primary source](https://github.com/hoork/roommate/blob/fd9381b5e833807c83e10af50fd95fb4ca0b6bb3/README.md) | No published project mark | Maintainer name only |
 | Open Painter | Open Painter contributors | creator | [Primary source](https://github.com/caspianmoon/open_painter/blob/6a08e7942e70848431fb38f6704ca3a64028facd/README.md) | No published project mark | Maintainer name only |
 | Reverse Animate Anything | GameFXAI | creator | [Primary source](https://github.com/GameFXAI/reverse-animate-anything/blob/5aeda9f079b69ca29a35e393e7db809dea974b2b/LICENSE) | No published project mark | Maintainer name only |
+| HammerForge | Shane Wall | creator | [Primary source](https://github.com/saworbit/hammerforge/blob/97a333c86473338de3f80700568811527f1fb9d9/LICENSE) | No published project mark | Maintainer name only |
+| Toyxyz Blender Retargeter | Toyxyz | creator | [Primary source](https://github.com/toyxyz/toyxyz-blender-retargeter/blob/2cac8aafc4ca019fbc05b57d1b0644b1e67398c1/blender_manifest.toml) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -860,6 +866,9 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | GValidator · Unity | Guillem SC | creator | [Primary source](https://github.com/Guillemsc/UnityValidator/blob/127308de3632793d5355eb9044c98f566f916e27/LICENSE) | No published project mark | Maintainer name only |
 | Asset Auditor · Unreal Engine | Divyanshu Kumar Sharma | creator | [Primary source](https://github.com/DivyanshuKumarSharma/AssetAuditor/blob/0c01af7237f51b607eb0c656ba7bcb88e1ad0638/LICENSE) | No published project mark | Maintainer name only |
 | UniForge | CrystaDev | creator | [Primary source](https://github.com/neptaco/UniForge/blob/976f23e74800c43a267045002eaa37fc7212d07b/LICENSE) | No published project mark | Maintainer name only |
+| Lienzo UI | Deritu | creator | [Primary source](https://github.com/deritu-kutsut/lienzo-ui/blob/599e54228181985158d4746d5a752507ca8e48f1/LICENSE) | No published project mark | Maintainer name only |
+| Estragon | Resist Design | creator | [Primary source](https://github.com/papercraftgames/Estragon/blob/b2fae626b809f50cb52abb8b6b8adf191bb086c7/LICENSE) | No published project mark | Maintainer name only |
+| cc-gd-lsp | Stephan Mielke / MasuRii | creator | [Primary source](https://github.com/bognari/cc-gd-lsp/blob/4af4fe63cb6e13149d89a0f0ec6949a176574cd1/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -889,6 +898,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | MAGA (Make Any Game Advanced) | Byungjun Kim (lidge-jun) and OpenGame contributors | creator | [Primary source](https://github.com/lidge-jun/maga/blob/c61bc83274566cb1323809eed9b258c0bb1be1a4/LICENSE) | No published project mark | Maintainer name only |
 | Godot Gamestudio | schmoenraad | creator | [Primary source](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/LICENSE) | No published project mark | Maintainer name only |
 | MonkeyMode | MonkeyMode contributors | creator | [Primary source](https://github.com/AidenKim923/MonkeyMode/blob/baeef399c3458b7f649ca6ca3064479f9925c598/LICENSE) | No published project mark | Maintainer name only |
+| godot-kit | Christian Correa | creator | [Primary source](https://github.com/someamount2190/godot-kit/blob/963e7750133c27395c403dbcb456e3279f43258e/LICENSE) | No published project mark | Maintainer name only |
 | CrazyGames | CrazyGames | brand | [Primary source](https://developer.crazygames.com/) | [Original image](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
 | Epic Games Store | Epic Games / Epic Games Store | brand | [Primary source](https://store.epicgames.com/en-US/distribution) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | GOG | GOG | brand | [Primary source](https://www.gog.com/pressroom/press-kit/) | [Original image](https://www.gog.com/pressroom/wp-content/uploads/2025/06/GOG_LOGO_DARK.png) | <code>logos/gog-e8ee9c8c97d9.png</code> |
@@ -1210,6 +1220,22 @@ Named original copyright holder in pinned MIT software license; third-party depe
 ### Frame Engine · outerframehq
 
 Credit only public source repository organization/maintainer handle; generic MPL text does not establish personal identity. Fonts and dependencies separate. No logo or asset adopted.
+
+### Tilewright Renderer
+
+Exact named copyright identifier in pinned MIT license. No personal identity inferred; separate third-party rights. No logo or asset adopted.
+
+### SedulousEngine
+
+Exact named copyright identifier in pinned MIT license. No personal identity inferred; separate third-party rights. No logo or asset adopted.
+
+### NightEngine
+
+Exact MIT copyright identifier; no claim of personal identity. SDL and other host assets/dependencies separate; no logo adopted.
+
+### Aether · WebGL2 Game Engine
+
+Named original copyright holder in pinned MIT license. No logo or asset adopted.
 
 ### Unreal Engine · Stream the Sun Temple patio
 
@@ -3079,6 +3105,14 @@ Named copyright attribution in pinned README; generic GPL text itself does not n
 
 Named copyright holder in pinned MIT software license. Third-party rigs, models, clips and dependencies separate. No logo or asset adopted.
 
+### HammerForge
+
+Named copyright holder in pinned MIT license and plugin author metadata. External dependencies and assets have separate terms; no logo or asset adopted.
+
+### Toyxyz Blender Retargeter
+
+Maintainer named in pinned Blender extension manifest. Root GPL software license and source animation/rig rights separate; no real identity inferred.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -4327,6 +4361,18 @@ Named in pinned MIT source license. Engine EULA and engine content explicitly ex
 
 Named original copyright holder in MIT license. Do not infer neptaco is a person's identity. Unity, dependencies and services separate; no logo or assets adopted.
 
+### Lienzo UI
+
+Exact named copyright identifier in pinned MIT license. No personal identity inferred; separate third-party rights. No logo or asset adopted.
+
+### Estragon
+
+Exact named copyright identifier in pinned MIT license. No personal identity inferred; separate third-party rights. No logo or asset adopted.
+
+### cc-gd-lsp
+
+Pinned MIT license names Stephan Mielke and separately credits the derived bridge portions to MasuRii; original resource LSP is distinct functionality. No real identity inferred for attribution handle.
+
 ### SWE-Game
 
 The paper credits Shanghai Jiao Tong University alongside five other institutions. This mark comes from the university website and identifies one participating institution.
@@ -4442,6 +4488,10 @@ Credit repository maintainer schmoenraad; the generic Apache-2.0 license does no
 ### MonkeyMode
 
 Credit the MonkeyMode contributors named in the pinned MIT license; project marks and assets are not adopted.
+
+### godot-kit
+
+Named original copyright holder in pinned MIT license; no logo or asset adopted.
 
 ### CrazyGames
 
