@@ -11293,5 +11293,117 @@
       "查看作者文档和真实局内原图。",
       "观察游戏场景与可见界面；未独立运行、安装游戏或获取音频。"
     ]
+  },
+  "example:tiny-planet-airship-captain-demo": {
+    "description": "三维虚构飞艇运输和小行星探索物理游戏试玩版。",
+    "aiUse": "作者明确AI coding assistant参与着色器、程序化行星和飞艇资产及界面元素，其他3D资产和音乐由人制作；具体编码模型未知。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:kelesta": {
+    "description": "虚构3D外星行星探索游戏，包含游戏资源和基地建造目标。",
+    "aiUse": "作者明确Claude辅助游戏代码，程序化3D模型来自代码，人工创意和设计决策，文本经作者编辑。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:arbore": {
+    "description": "3D林间树屋建造装饰游戏，包含温馨虚构活动。",
+    "aiUse": "作者明确AI Assisted Code、Graphics、Sounds、Text类别，具体编码模型未知；Three.js。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:golden-souffle": {
+    "description": "风格化3D小鸟冒险，包含虚构探索与游戏料理机制。",
+    "aiUse": "作者明确AI Assisted Code及Sounds类别，具体编码工具及贡献范围未知；WebGPU。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:isobloom": {
+    "description": "复古风格3D平台冒险，包含虚构景观及收集目标。",
+    "aiUse": "作者明确AI Assisted Code类别、Godot 3D游戏，具体编码模型及贡献范围未知。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:cozy-town-grab3d": {
+    "description": "微缩三维虚构城镇建设沙盒，动态街道、装饰、城市进度及虚拟资源管理。",
+    "aiUse": "作者Grab3D明确AI辅助代码及游戏文字，程序化Blender素材包提供模型、Three.js负责渲染，具体AI模型未披露。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与可见界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:bezel-sprite123": {
+    "description": "第一视角三维虚构城市跑酷竞速游戏，含彩色平台状态、移动档位与生成赛道。",
+    "aiUse": "作者Sprite明确AI辅助代码类别，具体模型和范围未知；作者供公开源码https://github.com/AbhiPoluri/bezel-game-off，README blob 30894bb6ae0ac4abfeba30068e95dd57d9d73352及Godot4.7实现。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与可见界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:mirror-worlds-ali3fx": {
+    "description": "色彩鲜明的微缩三维平台谜题游戏，卡通探索者、奇幻家居房间及变化规则。",
+    "aiUse": "作者Ali3fx / Team Twix明确AI辅助代码类别，Godot4，具体模型及贡献范围未知。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与可见界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:borrowed-wings-erionmeshi": {
+    "description": "等距三维虚构平台谜题冒险，卡通伙伴、虚拟爱心与温暖度及色彩变化。",
+    "aiUse": "作者ErionMeshi明确AI辅助代码与图形类别，Unity，具体模型及贡献范围未披露。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与可见界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:late-coffee-tiger-games": {
+    "description": "早期等距三维虚拟房间整理谜题原型，彩色物件和重新排列交互。",
+    "aiUse": "作者Coffee Tiger Games明确生成式AI辅助编程、概念美术、宣传插画、叙事及音效，由作者设计及组装Unity游戏。",
+    "steps": [
+      "查看作者文档和真实局内原图。",
+      "观察游戏场景与可见界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:west-village-sled-run": {
+    "description": "风格化3D虚构冬季雪橇比赛网页试玩。",
+    "aiUse": "作者明确生成式AI辅助代码、文本与视觉素材，注明图片是真实游戏画面；具体编码模型未知。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:ridge-rush": {
+    "description": "低模三维虚构自行车计时比赛游戏。",
+    "aiUse": "作者明确ChatGPT生成游戏代码和文本，3D程序化环境，作者注明截图是真实局内画面。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:made-of-us": {
+    "description": "虚构三维双人协作机器人谜题游戏垂直切片。",
+    "aiUse": "作者明确AI Assisted Code类别，Unity，具体编码模型和贡献范围未知。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
+  },
+  "example:magnet": {
+    "description": "虚构3D机器人竞技游戏，支持单人和本地多人。",
+    "aiUse": "作者明确AI辅助玩法代码、文字以及程序模型脚本，注明图为Godot运行中的游戏；具体编码模型未知。",
+    "steps": [
+      "查看作者文档及真实局内原图。",
+      "观察游戏场景与界面；未独立运行、安装游戏或获取音频。"
+    ]
   }
 }

@@ -21211,5 +21211,75 @@
     "description": "075490f8b2d0190424a078b031af8ea94f9807e8a29ef21f80fcc5f0c90dff5e",
     "aiUse": "af177b2ab15e426e2763b0f572aff2acf57ecfc46b5e7b810bbdb37e4a8f8aab",
     "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:tiny-planet-airship-captain-demo": {
+    "description": "5b779f67a1146d4946f97f19272d9aef63ce9437e4ad8b44462eac5a69b0b4df",
+    "aiUse": "cfd469a624bf5bb55f8bfe3afe0c9f7a724e4af1ac0baf598cc20d16e8ebf063",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:kelesta": {
+    "description": "e07cc87cdbc65c4fdf5d57da34b27c748dbf26740a76e58200ccd8444e37db8b",
+    "aiUse": "5ebada28db3cd5a91479e7fd84cd4224c98c66cdfdb454233c877a154d7a7833",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:arbore": {
+    "description": "51142a4c21dd9520758e389c81f2f77933007760d3c8f4310e61231abf54bbfc",
+    "aiUse": "b4b4b94130108743753569352231991df3ffb309b37eb3c80bd2c7ad89bf7c14",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:golden-souffle": {
+    "description": "f4fcfd8e02ad746a8ab5dd448c51fc17d5b059ef8a4990e4ad04da923d93974b",
+    "aiUse": "cd0abc1feda85089f2bd62b3f3823d0ca6552ffa426be81c425c1b3d13b7d3dd",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:isobloom": {
+    "description": "38db949f1eae23cfaba2620bd14042b3c7b3a5f3a582ee4c34645b4e5cc04218",
+    "aiUse": "3f94c31b1b1b639467cde0bf977bca14d693f70a5860e0a33fa89b475ab70143",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:cozy-town-grab3d": {
+    "description": "b6d8b0212915913c32a10f68cf9253d8f8c499c4a4aedefe27748f9e99b4d8ca",
+    "aiUse": "3b8455795710195abbcf6f6b17a0b38cdce113d9e3a00165de49b29a3102e561",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:bezel-sprite123": {
+    "description": "daae2585d05f0cecb3b49adbd27d857840e61df74f76c43e92396c9d07a5d56f",
+    "aiUse": "559ddcdb340c9df7802d5c26f0027cea6a272783060a93cf0a63c4b17ab3ec07",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:mirror-worlds-ali3fx": {
+    "description": "33788ad1538da78d949080eb0e8fb7938bf8911f0106ba3404336913133d9258",
+    "aiUse": "38e1e7a8362b743949970429f60db3383f529ac8b8dbc3f33d96a6c5e1a799d6",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:borrowed-wings-erionmeshi": {
+    "description": "4e6e8d16c50f0a65f53656422ebce8e6a595d5c6436600d9eb7d9aa876920c6d",
+    "aiUse": "c5eb1987756f621791be1f10834b520ea28d6414cc747d03c5f977942557fd73",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:late-coffee-tiger-games": {
+    "description": "22c5a3dc6ece3ddd961190cc5a947d6e6bf401222b9708a28c8c1d1fc09aca3b",
+    "aiUse": "d4e9c0d3bc59452c5d18121090ba55f28c0a9e41cfa284f0b0690f0b2ec5e715",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:west-village-sled-run": {
+    "description": "cbe64ec5d2ee0f94f89caa9b266285613506c302e0b5a4e852d6182cc157ac53",
+    "aiUse": "95a8d58bcc2a221d680624a9ebbde48297607fba8ac1d153e59573e6a7a7fb72",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:ridge-rush": {
+    "description": "4c0b4ccd03def52d9c2dee863c7a1665116ffd265b22150ac2cdc69d265abecf",
+    "aiUse": "136676b756333b9aac9c63137a425cad8ddd6cd712d9f19a106e5f9e3230fba4",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:made-of-us": {
+    "description": "cb91e7692305c9fd1bf6843717cd67c31f150b0e4e3dd2037b323f33e349a284",
+    "aiUse": "ea85e65503ac138b3b20df5447235600c060a5719a95a68cff3908271123254c",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
+  },
+  "example:magnet": {
+    "description": "dc3b5c76753fdd8b3326bf938dd1b838a6b32d8ba6bd166d911dc24fa3b0fa1c",
+    "aiUse": "4adffea67479ee74d07e40cc0358a111c111b5f58bd71ba3b07444c3528aa6c5",
+    "steps": "1bffdbc0d345cec9c994739946f50c48d0b2346aaccd77d5ddb98a6ed9108116"
   }
 }

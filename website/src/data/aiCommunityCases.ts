@@ -49572,4 +49572,638 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "tiny-planet-airship-captain-demo",
+    "title": "Tiny Planet Airship Captain (Demo)",
+    "description": "A 3D fictional airship delivery and planetary exploration physics game demo.",
+    "engine": "Web game",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author expressly reports coding assistant used for shaders and procedural planet/airship assets, engine sound and icons; other 3D assets and music made by humans. Specific coding model unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://dysnaut.itch.io/tiny-planet-airship-captain-demo",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Tiny Planet Airship Captain (Demo)",
+      "url": "https://dysnaut.itch.io/tiny-planet-airship-captain-demo",
+      "kind": "source",
+      "note": "Actual colorful 3D fictional airship in stylized canyon landscape with in-game status, objectives and control HUD. No real-world flight, navigation or aviation guidance. Exact input and build unknown. Author HTML5 page only; browser game not independently run. Exact screenshot build unknown."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://dysnaut.itch.io/tiny-planet-airship-captain-demo",
+      "scope": "unverified-project",
+      "note": "Overall project code/media licence unknown. No general reuse permission inferred; no audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://dysnaut.itch.io/tiny-planet-airship-captain-demo",
+      "note": "Author expressly reports coding assistant used for shaders and procedural planet/airship assets, engine sound and icons; other 3D assets and music made by humans. Specific coding model unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "tiny-planet-airship-captain-demo",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "782f776e1ec1ecff686dd89f4fc09e3b8b85ab3504ef50dac517243a5955831e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "kelesta",
+    "title": "Kelesta",
+    "description": "A fictional 3D alien-planet exploration game with resource and base-building objectives.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author expressly reports Claude used for game code and procedural 3D models; human direction and design, text edited by author.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://jjgameslv.itch.io/kelesta",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Kelesta",
+      "url": "https://jjgameslv.itch.io/kelesta",
+      "kind": "source",
+      "note": "A rendered third-person low-poly fictional astronaut facing a stylized base on an alien planet, star waypoint and small 22 m game-distance indicator. No actual survival, aerospace, industrial or engineering advice. Exact input and build unknown. Author HTML5 page only; no independently verified browser run."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://jjgameslv.itch.io/kelesta",
+      "scope": "unverified-project",
+      "note": "Overall project code/media licence unknown; no general reuse permission inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://jjgameslv.itch.io/kelesta",
+      "note": "Author expressly reports Claude used for game code and procedural 3D models; human direction and design, text edited by author."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "kelesta",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "782f776e1ec1ecff686dd89f4fc09e3b8b85ab3504ef50dac517243a5955831e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "arbore",
+    "title": "Arbore",
+    "description": "A 3D woodland treehouse building and decorating game with cozy fictional activities.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly labels AI Assisted, Code, Graphics, Sounds and Text. Specific code model and extent unknown; Three.js.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://nikyinthesky.itch.io/arbore",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Arbore",
+      "url": "https://nikyinthesky.itch.io/arbore",
+      "kind": "source",
+      "note": "Actual stylized first-person 3D treehouse balcony with lights and stairs, visible day2,19:04 and furniture/backpack interaction HUD. No real-world construction or foraging advice. Exact input and build unknown. Author HTML5 page only; no independently verified browser run, music upload or file access."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://nikyinthesky.itch.io/arbore",
+      "scope": "unverified-project",
+      "note": "Overall project code/media licence unknown. No general reuse permission inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://nikyinthesky.itch.io/arbore",
+      "note": "Author explicitly labels AI Assisted, Code, Graphics, Sounds and Text. Specific code model and extent unknown; Three.js."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "arbore",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "782f776e1ec1ecff686dd89f4fc09e3b8b85ab3504ef50dac517243a5955831e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "golden-souffle",
+    "title": "Pip and the Golden Soufflé",
+    "description": "A stylized 3D bird adventure with fictional exploration and cooking mechanics.",
+    "engine": "WebGPU",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly labels AI Assisted, Code and Sounds. Specific coding model and contribution extent unknown; WebGPU.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://polypuck.itch.io/golden-souffle",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Pip and the Golden Soufflé",
+      "url": "https://polypuck.itch.io/golden-souffle",
+      "kind": "source",
+      "note": "Actual colorful fictional 3D cooking game with stylized bubbling pot, fantasy items and visible game item tooltip count2. No real food, wild plant, animal or cooking advice. Exact input and build unknown. Author HTML5 page only; no independently verified browser run."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://polypuck.itch.io/golden-souffle",
+      "scope": "unverified-project",
+      "note": "Overall project code/media licence unknown; no general reuse permission inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://polypuck.itch.io/golden-souffle",
+      "note": "Author explicitly labels AI Assisted, Code and Sounds. Specific coding model and contribution extent unknown; WebGPU."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "golden-souffle",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "782f776e1ec1ecff686dd89f4fc09e3b8b85ab3504ef50dac517243a5955831e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "isobloom",
+    "title": "Isobloom",
+    "description": "A retro-styled 3D platforming adventure with fictional landscape and collectible objectives.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Developer explicitly discloses AI Assisted Code category, Godot 3D game; exact model and contribution extent unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://sinecure.itch.io/isobloom",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Isobloom",
+      "url": "https://sinecure.itch.io/isobloom",
+      "kind": "download",
+      "note": "Actual retro 3D platforming scene with small cartoon explorer, grassy cliffs, collectibles, flowers and stylized ooze, Ooze purified2/6, 14 and 0/3 HUD. Author gallery screenshot, exact inputs, build and state unknown. No independent run or challenge completion. Author Windows Isobloom.exe 115MB metadata only; no native package downloaded or run; other listed OS packages not accessed."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://sinecure.itch.io/isobloom",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; preserve author attribution, no broader rights. No audio accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://sinecure.itch.io/isobloom",
+      "note": "Developer explicitly discloses AI Assisted Code category, Godot 3D game; exact model and contribution extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "isobloom",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "782f776e1ec1ecff686dd89f4fc09e3b8b85ab3504ef50dac517243a5955831e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "cozy-town-grab3d",
+    "title": "Cozy Town",
+    "description": "A miniature 3D fictional town-building sandbox with animated streets, decoration, city progression and virtual resource management.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator Grab3D explicitly states AI coding assistance for code and in-game text, with procedural Blender kits providing models and Three.js rendering. Exact AI model unspecified.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://grab3d.itch.io/cozy-town",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Cozy Town",
+      "url": "https://grab3d.itch.io/cozy-town",
+      "kind": "source",
+      "note": "Author HTML5 page only; browser not independently verified. Nighttime Day1 populated town and decoration picker shown; sample save, sandbox, state origin, exact inputs and build unknown. No independent run, city progression or real-world urban/financial/driving guidance; audio not accessed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://grab3d.itch.io/cozy-town",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown. Author separately publishes City Builder Pack models as CC0; this is not an overall game or screenshot license. No broader reuse inferred. Audio not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://grab3d.itch.io/cozy-town",
+      "note": "Creator Grab3D explicitly states AI coding assistance for code and in-game text, with procedural Blender kits providing models and Three.js rendering. Exact AI model unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "cozy-town-grab3d",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "73b1ff15842736899004edb68b72066c9c0a71a10cee7860e91fc49e56d2acb5",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "bezel-sprite123",
+    "title": "Bezel",
+    "description": "A first-person 3D fictional city parkour racer with colored platform states, movement gears and generated courses.",
+    "engine": "Godot 4.7 / GDScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator Sprite explicitly discloses AI Assisted Code category, exact model and extent unknown. Author links public source https://github.com/AbhiPoluri/bezel-game-off with README blob 30894bb6ae0ac4abfeba30068e95dd57d9d73352 and Godot4.7 implementation.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://sprite123.itch.io/bezel",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Bezel",
+      "url": "https://sprite123.itch.io/bezel",
+      "kind": "source",
+      "note": "Author HTML5 page and linked author deployment https://bezel-playtest.vercel.app; browser not independently rendered, source-only. Screenshot is initial rendered input-gated course (0:00.00 and 0.0m/s), not movement evidence. Repository documents route-bot QA, not specifically linked to selected still. Exact inputs/build/mode unknown; no independent play, multiplayer, leaderboard, audio or real parkour route guidance."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://sprite123.itch.io/bezel",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown (root LICENSE path not found at author repository); README separately credits OFL fonts and CC0 textures and sound effects. Original music not accessed; no broad reuse inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://sprite123.itch.io/bezel",
+      "note": "Creator Sprite explicitly discloses AI Assisted Code category, exact model and extent unknown. Author links public source https://github.com/AbhiPoluri/bezel-game-off with README blob 30894bb6ae0ac4abfeba30068e95dd57d9d73352 and Godot4.7 implementation."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "bezel-sprite123",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "73b1ff15842736899004edb68b72066c9c0a71a10cee7860e91fc49e56d2acb5",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "mirror-worlds-ali3fx",
+    "title": "Mirror Worlds",
+    "description": "A colorful miniature 3D puzzle platformer with a tiny cartoon explorer, enchanted household rooms and changing puzzle rules.",
+    "engine": "Godot 4",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator Ali3fx / Team Twix explicitly discloses AI Assisted Code category. Godot4, exact AI model and contribution extent unknown.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://ali3fx.itch.io/mirror-worlds",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Mirror Worlds",
+      "url": "https://ali3fx.itch.io/mirror-worlds",
+      "kind": "download",
+      "note": "Author Windows MirrorWorlds_Twix_Windows.zip 70 MB metadata only, not downloaded or executed. Mac87MB listed separately, not accessed. Selected actual 0/4 room state, exact build and input history unknown; no independent gameplay, audio or puzzle solution."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://ali3fx.itch.io/mirror-worlds",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown. Creator separately credits Kenney Furniture/Food/Holiday CC0, KayKit Adventurers by Kay Lousberg CC0, Toon Trooper by BlenderZone CGTrader royalty-free, Fraunces/Montserrat OFL and Kenney audio CC0. These do not grant broader project rights. Original game music not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://ali3fx.itch.io/mirror-worlds",
+      "note": "Creator Ali3fx / Team Twix explicitly discloses AI Assisted Code category. Godot4, exact AI model and contribution extent unknown."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "mirror-worlds-ali3fx",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "73b1ff15842736899004edb68b72066c9c0a71a10cee7860e91fc49e56d2acb5",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "borrowed-wings-erionmeshi",
+    "title": "Borrowed Wings",
+    "description": "An isometric 3D fictional platform puzzle adventure with cartoon companions, virtual hearts and warmth, and changing colors.",
+    "engine": "Unity",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator ErionMeshi explicitly declares AI-assisted Code and Graphics categories; Unity, exact model and contribution extent unspecified.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://erionmeshi.itch.io/borrowed-wings",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Borrowed Wings",
+      "url": "https://erionmeshi.itch.io/borrowed-wings",
+      "kind": "source",
+      "note": "Author HTML5 browser release page; browser unverified, source-only. Selected active scene with Hearts14 and warmth/companion HUD, exact build, input history and state origin unknown. No independent run, completion, real-world water crossing, animal or health advice; audio not accessed."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://erionmeshi.itch.io/borrowed-wings",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; original author attribution only, no broader reuse rights implied. Audio not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://erionmeshi.itch.io/borrowed-wings",
+      "note": "Creator ErionMeshi explicitly declares AI-assisted Code and Graphics categories; Unity, exact model and contribution extent unspecified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "borrowed-wings-erionmeshi",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "3c7df702172c17885838b9485e8a09ed13a194c465709d09f85d4eb9807fc4df",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "late-coffee-tiger-games",
+    "title": "LATE",
+    "description": "An early isometric 3D virtual room-organization puzzle prototype with colorful objects and rearrangement interactions.",
+    "engine": "Unity",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator Coffee Tiger Games explicitly states generative AI helped with programming, concept art, promotional illustrations, narrative and sound effects; creator designed and assembled the Unity game.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and available HUD; no independent execution, package installation, or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://coffeetigergames.itch.io/late",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download LATE",
+      "url": "https://coffeetigergames.itch.io/late",
+      "kind": "download",
+      "note": "Author Windows LATE_v0.1_Windows.zip 36 MB metadata only, never downloaded or run. Selected actual room puzzle scene shows hand cursor, no numeric HUD; exact inputs, build and interaction state unknown. Author says prototype unfinished. No independent run, solved puzzle, audio or real-world device, electrical or fire guidance."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://coffeetigergames.itch.io/late",
+      "scope": "unverified-project",
+      "note": "Project and screenshot reuse rights unknown; retain original author attribution, no wider rights inferred. Audio not accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://coffeetigergames.itch.io/late",
+      "note": "Creator Coffee Tiger Games explicitly states generative AI helped with programming, concept art, promotional illustrations, narrative and sound effects; creator designed and assembled the Unity game."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "late-coffee-tiger-games",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "3c7df702172c17885838b9485e8a09ed13a194c465709d09f85d4eb9807fc4df",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "west-village-sled-run",
+    "title": "West Village — Sled Run",
+    "description": "A stylized 3D fictional sled-racing browser demo on winter trails.",
+    "engine": "WebGL 2",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author expressly declares generative AI assisted code, visuals and text; screenshots show actual gameplay; author says no generative AI runs during play.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://anotherstory.itch.io/west-village-sled-run",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: West Village — Sled Run",
+      "url": "https://anotherstory.itch.io/west-village-sled-run",
+      "kind": "source",
+      "note": "Actual portrait 3D fictional sled race in glowing ice tunnel, visible 2/2, 62 in-game speed and 0:19.53 game timer HUD. Keep full portrait without cropping; no real-world sport or driving guidance. Exact input and build unknown. Author HTML5 demo page only; no independently verified browser run or online services."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://anotherstory.itch.io/west-village-sled-run",
+      "scope": "unverified-project",
+      "note": "Overall project code/media licence unknown. No wider reuse inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://anotherstory.itch.io/west-village-sled-run",
+      "note": "Author expressly declares generative AI assisted code, visuals and text; screenshots show actual gameplay; author says no generative AI runs during play."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "west-village-sled-run",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "dea7ec047dd5df6fd4fc775f110ad37a1c33ca6658598bf5d2d703318f7caec6",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "ridge-rush",
+    "title": "Ridge Rush",
+    "description": "A low-poly 3D fictional bicycle racing game with timed courses.",
+    "engine": "Web game",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author expressly states ChatGPT generated game code and text, procedural 3D scenery; screenshots show actual gameplay.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://yiixiixy.itch.io/ridge-rush",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Ridge Rush",
+      "url": "https://yiixiixy.itch.io/ridge-rush",
+      "kind": "source",
+      "note": "Actual first-person low-poly 3D fictional bicycle race with wooden bridge, trees, game speed, Gates3/22 and 00:14.37 game HUD. No real cycling, driving or safety guidance. Exact input and build unknown. Author HTML5 page only; no independently verified browser run."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://yiixiixy.itch.io/ridge-rush",
+      "scope": "unverified-project",
+      "note": "Overall project code/media licence unknown. No wider reuse inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://yiixiixy.itch.io/ridge-rush",
+      "note": "Author expressly states ChatGPT generated game code and text, procedural 3D scenery; screenshots show actual gameplay."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "ridge-rush",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "dea7ec047dd5df6fd4fc775f110ad37a1c33ca6658598bf5d2d703318f7caec6",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "made-of-us",
+    "title": "Made of Us",
+    "description": "A fictional 3D co-op robot puzzle game vertical slice.",
+    "engine": "Unity",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author explicitly labels AI Assisted Code; Unity 3D game. Specific model and contribution extent not disclosed.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://usama-gamedev.itch.io/made-of-us",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download Made of Us",
+      "url": "https://usama-gamedev.itch.io/made-of-us",
+      "kind": "download",
+      "note": "Actual dark 3D fictional robot puzzle scene with cyan and red stylized robots, luminous floor platform, compass, reticle and game-status bar. No real-world robotics, electrical or puzzle-solution guidance. Exact input and build unknown. Author lists MadeOfUs_v1.0_Windows.zip (69 MB); package metadata only, no download or execution. Vertical slice, exact screenshot build unknown."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://usama-gamedev.itch.io/made-of-us",
+      "scope": "unverified-project",
+      "note": "Overall project code/media licence unknown. No wider reuse inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://usama-gamedev.itch.io/made-of-us",
+      "note": "Author explicitly labels AI Assisted Code; Unity 3D game. Specific model and contribution extent not disclosed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "made-of-us",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "dea7ec047dd5df6fd4fc775f110ad37a1c33ca6658598bf5d2d703318f7caec6",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "magnet",
+    "title": "MAGNET — Magnetic Arena",
+    "description": "A 3D fictional robot arena game with solo or local multiplayer matches.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author expressly reports AI assisted gameplay code, text and scripts for 3D models; screenshots show game running in Godot.",
+    "steps": [
+      "Review the author documentation and original gameplay image.",
+      "Observe the game scene and HUD; no independent runtime, package installation or game audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://popstorm.itch.io/magnet",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "Download MAGNET — Magnetic Arena",
+      "url": "https://popstorm.itch.io/magnet",
+      "kind": "download",
+      "note": "Actual local split-screen 3D fictional robot arena with turquoise and orange cartoon robots, Round01, score2:1, distance7.8m, and game ability/status HUD. Author documents native split-screen mode; not marketing collage. No real robot control or combat guidance. Exact input and build unknown. Author lists MAGNET v0.3.0 — Windows (64-bit) package (67 MB), metadata only, no package download or execution. Exact screenshot build unknown."
+    },
+    "source": {
+      "label": "Creator release page",
+      "url": "https://popstorm.itch.io/magnet",
+      "scope": "unverified-project",
+      "note": "Overall project code/media licence unknown; no wider reuse inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://popstorm.itch.io/magnet",
+      "note": "Author expressly reports AI assisted gameplay code, text and scripts for 3D models; screenshots show game running in Godot."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-29",
+      "rowId": "magnet",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2026-12-29",
+      "sha256": "dea7ec047dd5df6fd4fc775f110ad37a1c33ca6658598bf5d2d703318f7caec6",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]
