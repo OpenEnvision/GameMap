@@ -506,6 +506,21 @@
 | playtest-lab | mhwangbo and playtest-lab contributors | 维护者 | [一手来源](https://github.com/miandbits/playtest-lab/blob/748837bde3ee62e9135390a1bf3e811de49f9b16/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | godot-agent-testing | flologix inc | 维护者 | [一手来源](https://github.com/Marv-Agent/godot-agent-testing/blob/3fc13ff00b5865a1d884f6f86f52a926047d61eb/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Pliant | The Pliant contributors | 维护者 | [一手来源](https://github.com/CommonCapital/Pliant/blob/e147b04b3a3d5163bdcbbcc9295b4778fe3e554a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| PCGODOT | Framedworld | 维护者 | [一手来源](https://github.com/Framedworld/GF-PCGODOT/blob/ae2285a0122ee53f0a7f7c8446acc4d7fc16596f/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| unide | uisawara | 维护者 | [一手来源](https://github.com/uisawara/unide/blob/33b6f1ed156151a135d13647cbdfada8f4f76e84/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Planet-Generator | Hoimar | 维护者 | [一手来源](https://github.com/Hoimar/Planet-Generator/blob/a6626b9d600eebcba909183395e34c319e49369e/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Phantom Camera | Marcus Skov | 维护者 | [一手来源](https://github.com/ramokz/phantom-camera/blob/83f3b1a780460bb484e0732dfede9a1f9f6f1e9f/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Flipdot | Danikakes | 维护者 | [一手来源](https://github.com/Danikakes/flipdot/blob/32f37c4ccd9f6dafa83a445a3417a5046dd16498/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Animated Primitive 2D | shnotsh | 维护者 | [一手来源](https://github.com/shnotsh/animated-primitive-2d/blob/3f4f5bccc3df525a479f8dd602d3e9fae1d2936e/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| qa-game · testland | testland | 维护者 | [一手来源](https://github.com/testland/qa/blob/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Intertext | nederik | 维护者 | [一手来源](https://github.com/nederik/Intertext/blob/0a58fb69ed6c4f8d2aca5f4ec242209bb5d23955/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Synthos Frame Debugger Exporter | Synthos | 维护者 | [一手来源](https://github.com/GRIMREAPER35487/SynFrameDebugger/blob/207fb43a7a522a9cd183c5ae0c2b5bcff41fb13f/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Axiom Asset Pipeline | A2DR1 | 维护者 | [一手来源](https://github.com/A2DR1/axiom-asset-pipeline/blob/22e130ea74c38a68760e82996c538d50c6f1c3e4/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Unity Asset Validation Tests | Milton Candelero | 维护者 | [一手来源](https://github.com/miltoncandelero/UnityAssetValidationTests/blob/8655586303946ff796f6c43338e5a44109abe627/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Mossridge Terrain | Skuarex | 维护者 | [一手来源](https://github.com/Skuarex5/Mossridge-Terrain/blob/c2d8d4d3405ad2aad6dc28dce1c363e12e3ab6c5/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Unity Animation Relinker | folvaen | 维护者 | [一手来源](https://github.com/spy-crab/Unity-animation-Relinker/blob/b3272dbd6f3817dfdd7827a424e01554f7e7cc33/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Randabones | kyradais | 维护者 | [一手来源](https://github.com/kyradais/randabones/blob/f6d5927beee7440060155f3cd7e9d8ba66520edc/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Voxel Level Editor | pixelipy | 维护者 | [一手来源](https://github.com/pixelipy/Godot-Voxel-Level-Editor/blob/9e26543d6cb39801f321a4696b22563a1884cdc6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2500,3 +2515,63 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Pliant
 
 依据固定 MIT 许可证原样署名 The Pliant contributors，不推断真实身份；第三方引用及内容权利独立，不采用标志或素材。
+
+### PCGODOT
+
+依据固定 Apache 2.0 版权文字署名 Framedworld，不推断真实身份；第三方依赖及素材权利独立，不采用标志或资产。 依据固定 NOTICE 独立保留上游 Godot Flow（Juan Abadia / yabadabu 及贡献者）Apache 2.0 署名，以及 Kay Lousberg CC0、Godot Engine 贡献者 MIT 署名，不视为 Framedworld 单独原创。
+
+### unide
+
+依据固定 MIT 版权文字署名 uisawara，不推断真实身份；第三方依赖及素材权利独立，不采用标志或资产。
+
+### Planet-Generator
+
+依据固定 MIT 版权文字署名 Hoimar，不推断真实身份；第三方依赖及素材权利独立，不采用标志或资产。 改编大气着色器 Marc Gilleron（MIT）另列。
+
+### Phantom Camera
+
+依据固定 MIT 版权文字署名 Marcus Skov，不推断真实身份；第三方依赖及素材权利独立，不采用标志或资产。
+
+### Flipdot
+
+依据固定 MIT 版权文字署名 Danikakes，不推断真实身份；第三方依赖及素材权利独立，不采用标志或资产。
+
+### Animated Primitive 2D
+
+依据固定 MIT-style permission text 版权文字署名 shnotsh，不推断真实身份；第三方依赖及素材权利独立，不采用标志或资产。
+
+### qa-game · testland
+
+依据固定 MIT 版权文字署名 testland，不推断真实身份；第三方依赖及素材权利独立，不采用标志或资产。
+
+### Intertext
+
+依据固定 MIT 版权文字署名 nederik；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标识或素材。
+
+### Synthos Frame Debugger Exporter
+
+依据固定 MIT 版权文字署名 Synthos；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标识或素材。
+
+### Axiom Asset Pipeline
+
+依据固定 MIT 版权文字署名 A2DR1；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标识或素材。
+
+### Unity Asset Validation Tests
+
+依据固定 MIT 版权文字署名 Milton Candelero；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标识或素材。
+
+### Mossridge Terrain
+
+依据固定 MIT 版权文字署名 Skuarex；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标识或素材。
+
+### Unity Animation Relinker
+
+依据固定 MIT 版权文字署名 folvaen；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标识或素材。 作者列 hfcRed Animation-Repathing 为早期研究参考，不推断共享代码。
+
+### Randabones
+
+依据固定 MIT 版权文字署名 kyradais；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标识或素材。 保留作者 README 的 DragonBones 格式来源署名。
+
+### Godot Voxel Level Editor
+
+依据固定 MIT 版权文字署名 pixelipy；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标识或素材。 旧 GitAPI GDNative singleton 与示例素材的具体许可未核，不运行。

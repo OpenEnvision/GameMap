@@ -79679,5 +79679,985 @@
         "Authors study prescribed skeleton hierarchy and learned corrective mesh deformation, with comparisons and ablations on selected virtual character assets. The resulting deformation quality depends on training examples; artifacts remain outside familiar training cases. Changing the target skeletal hierarchy requires retraining; arbitrary rigs, production-rig examples and secondary dynamics are future work. The author project page exists, but code/model buttons expose no verified direct software/license link in the inspected text; do not claim implementation available. Paper distribution separate from Mixamo, SMPL-like training representations, motion-capture data, character assets and weights. No human data, character assets, code, models, motion recordings, figures or engine executed/acquired."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2612-42033",
+    "title": "GlitchGuard: Physics-Grounded Visual Property Testing for Video Games",
+    "description": "Evaluates game-specific visual checklists as additional context for vision-language model triage of fictional game rendering and animation defects.",
+    "authors": "Giorgi Merabishvili, Mohsen EsfandyariDoulabi, Andrea Stocco, Marcelo d’Amorim",
+    "year": 2026,
+    "publication": "arXiv v2 (2026-12-29); author reports acceptance at ICST 2027",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Game visual QA",
+      "Specification-guided evaluation",
+      "Description-aware metrics"
+    ],
+    "url": "https://arxiv.org/abs/2612.42033v2",
+    "arxivId": "2612.42033",
+    "pdfUrl": "https://arxiv.org/pdf/2612.42033v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2612.42033v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections IV–VI; description-aware evaluation and validity",
+        "url": "https://arxiv.org/html/2612.42033v2"
+      }
+    ],
+    "classification": "Author evaluation on 270 balanced clips across ten open-world games and seven VLMs: recall improved by 5.2–14.8 percentage points; correctness of bug descriptions is required, rather than binary labels alone. Curated clips and human-revised checklists limit external validity; sampled frames differ from native video input. Not independently reproduced or engine-state verification.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [
+        {
+          "label": "Author-linked research repository",
+          "url": "https://github.com/icstsubmission21-cmd/glitchguard-replication",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "Not independently established"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author paper text",
+          "url": "https://arxiv.org/html/2612.42033v2"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "label": "Author-linked source metadata",
+          "url": "https://github.com/icstsubmission21-cmd/glitchguard-replication"
+        }
+      ],
+      "notes": [
+        "Paper distribution terms: CC BY-SA 4.0.",
+        "The author reports game-specific checklists with 120 properties and a generic 32-property catalog; precision ranges from 50.0% to 67.7%. A selected semantic matcher and curated evidence may affect results; this is a paper summary of virtual visual QA, not physical simulation testing.",
+        "Author-linked replication package exists in the paper references; no code license independently established. Access evidence only. No game clips, user reports, asset data, prompts, API or software obtained or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2208-05701",
+    "title": "Cine-AI: Generating Video Game Cutscenes in the Style of Human Directors",
+    "description": "A Unity research prototype links an editable timeline and storyboard to procedural virtual camera composition for game cutscenes.",
+    "authors": "Inan Evin, Perttu Hämäläinen, Christian Guckelsberger",
+    "year": 2022,
+    "publication": "Proceedings of the ACM on Human-Computer Interaction, 6 (CHI PLAY), Article 223; arXiv v1 (2022-08-11)",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Game cinematography",
+      "Unity storyboard authoring",
+      "Virtual cameras"
+    ],
+    "url": "https://arxiv.org/abs/2208.05701v1",
+    "arxivId": "2208.05701",
+    "doi": "10.1145/3549486",
+    "pdfUrl": "https://arxiv.org/pdf/2208.05701v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2208.05701v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 4–8; workflow, study and limits",
+        "url": "https://arxiv.org/html/2208.05701v1"
+      }
+    ],
+    "classification": "Two author user studies investigate recognizability of a selected cinematic style and usability (SUS grade B; twelve adults in the usability study). Small selected style corpus, annotations and scene choice constrain applicability; setup and integration were improvement areas. Not independent Unity execution or production quality certification.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author-linked research repository",
+          "url": "https://github.com/inanevin/Cine-AI",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT (verified pinned root LICENSE)",
+            "url": "https://github.com/inanevin/Cine-AI/blob/4ee0953fe74a0e5d3337e027bc56523f844cfd27/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author paper text",
+          "url": "https://arxiv.org/html/2208.05701v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "Author-linked source metadata",
+          "url": "https://github.com/inanevin/Cine-AI"
+        },
+        {
+          "label": "Pinned license text",
+          "url": "https://github.com/inanevin/Cine-AI/blob/4ee0953fe74a0e5d3337e027bc56523f844cfd27/LICENSE"
+        }
+      ],
+      "notes": [
+        "Paper distribution terms: CC BY 4.0.",
+        "Research concerns camera composition in virtual animation; no filming or recreating copyrighted movie footage, score or scenes.",
+        "Author paper reports MIT for implementation and annotated style-description dataset; pinned Git root license contains MIT terms. Source metadata only. No license inferred for underlying films, film clips, soundtrack, Unity assets or other third-party material; none obtained or reproduced."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2301-12688",
+    "title": "Dynamic Storyboard Generation in an Engine-based Virtual Environment for Video Production",
+    "description": "Virtual Dynamic Storyboard explores ranking scene-animation and virtual camera previews derived from structured narrative and shot descriptions. Relevant to game previsualization rather than interactive game creation.",
+    "authors": "Anyi Rao, Xuekun Jiang, Yuwei Guo, Linning Xu, Lei Yang, Libiao Jin, Dahua Lin, Bo Dai",
+    "year": 2023,
+    "publication": "arXiv v3 (2023-07-21)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Virtual production",
+      "Storyboard prototyping",
+      "Engine-scene animation"
+    ],
+    "url": "https://arxiv.org/abs/2301.12688v3",
+    "arxivId": "2301.12688",
+    "pdfUrl": "https://arxiv.org/pdf/2301.12688v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2301.12688v3"
+      },
+      {
+        "label": "Author-linked project",
+        "url": "https://virtualfilmstudio.github.io/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–5; virtual previsualization and limitations",
+        "url": "https://arxiv.org/html/2301.12688v3"
+      }
+    ],
+    "classification": "Authors report Unity and Omniverse script interfaces and demonstration experiments/user studies; output depends on existing character, motion and scene assets, with limited fine-grained control. Author previsualization evidence only; no verified Unreal implementation, playable mechanics, engine execution or media rendering by this catalog.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://virtualfilmstudio.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author paper text",
+          "url": "https://arxiv.org/html/2301.12688v3"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper distribution terms: CC BY 4.0.",
+        "Author project page is linked by arXiv; actual implementation release/license and assets not verified; no third-party motion, film, dataset, media or software fetched or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2010-06627",
+    "title": "Video Game Level Repair via Mixed Integer Linear Programming",
+    "description": "Studies a generate-then-repair workflow for tile-based game content, combining learned style proposals with a solver that enforces defined level constraints.",
+    "authors": "Hejia Zhang, Matthew C. Fontaine, Amy K. Hoover, Julian Togelius, Bistra Dilkina, Stefanos Nikolaidis",
+    "year": 2020,
+    "publication": "AIIDE 2020 (author manuscript); arXiv v1 (2020-10-13)",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Procedural level design",
+      "Constraint-based repair",
+      "Virtual puzzle playability"
+    ],
+    "url": "https://arxiv.org/abs/2010.06627v1",
+    "arxivId": "2010.06627",
+    "pdfUrl": "https://arxiv.org/pdf/2010.06627v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2010.06627v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, experiments and Generality and Limitations",
+        "url": "https://arxiv.org/html/2010.06627v1"
+      }
+    ],
+    "classification": "Author experiments compare procedurally generated puzzle layouts and repaired levels in selected commercial-game-derived domains. Satisfying encoded constraints is not equivalent to independent human playability, artistic quality or game execution; solver expressiveness and domain-specific constraints limit generalization.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [
+        {
+          "label": "Author-linked research repository",
+          "url": "https://github.com/icaros-usc/milp_constrained_gan",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "Not independently established"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author paper text",
+          "url": "https://arxiv.org/html/2010.06627v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author-linked source metadata",
+          "url": "https://github.com/icaros-usc/milp_constrained_gan"
+        }
+      ],
+      "notes": [
+        "Paper distribution terms: arXiv non-exclusive distribution; no general reuse granted.",
+        "No original commercial game content or data acquired; publication DOI not independently established. NJIT page unavailable; not retried.",
+        "Author research repository metadata exists, pinned 55c38d0dbc229fb7fdac2327d697262395b15e56; root LICENSE endpoint returned 404, no retry. License unspecified; no code, original-game data, art assets, solver installation or runtime."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2410-23101",
+    "title": "Guided Game Level Repair via Explainable AI",
+    "description": "Examines whether explanations from a binary solvability classifier can help a constraint solver focus its repair work on problematic virtual tile layouts.",
+    "authors": "Mahsa Bazzaz, Seth Cooper",
+    "year": 2024,
+    "publication": "AIIDE 2024 (author manuscript); arXiv v2 (2024-11-04)",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Explainable solvability",
+      "Procedural level repair",
+      "Game design QA"
+    ],
+    "url": "https://arxiv.org/abs/2410.23101v2",
+    "arxivId": "2410.23101",
+    "pdfUrl": "https://arxiv.org/pdf/2410.23101v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2410.23101v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Evaluation, Discussion and Conclusion",
+        "url": "https://arxiv.org/html/2410.23101v2"
+      }
+    ],
+    "classification": "Author tests across three 2D domains suggest reduced repair time with generally similar amounts of changed tiles, but performance depends on the classifier and chosen solver. Deliberately uncompletable Sturgeon-generated examples narrow the evaluation; larger levels and independent production validation remain untested.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [
+        {
+          "label": "Author-linked research repository",
+          "url": "https://github.com/MahsaBazzaz/ExplainableRepair",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "Not independently established"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author paper text",
+          "url": "https://arxiv.org/html/2410.23101v2"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author-linked source metadata",
+          "url": "https://github.com/MahsaBazzaz/ExplainableRepair"
+        }
+      ],
+      "notes": [
+        "Paper distribution terms: arXiv non-exclusive distribution; no general reuse granted.",
+        "Author research distinguishes merely classified defects from successful constrained repair and reports some unrepaired cases. No independent level verification.",
+        "Paper links a repository containing code/data/models and artifacts; code rights and assets not independently verified. Author link only; no weights, commercial-game data, media, repository contents or software execution."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1145-3478513-3480533",
+    "title": "Camera Keyframing with Style and Control",
+    "description": "Studies how artist-defined 3D virtual camera keyframes can be combined with learned shot-style constraints for in-betweening in animated scenes.",
+    "authors": "Hongda Jiang, Marc Christie, Xi Wang, Libin Liu, Bin Wang, Baoquan Chen",
+    "year": 2021,
+    "publication": "ACM Transactions on Graphics, 40(6), Article 209 (SIGGRAPH Asia 2021)",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Virtual cinematography",
+      "Camera keyframing",
+      "Artist-controlled animation"
+    ],
+    "url": "https://doi.org/10.1145/3478513.3480533",
+    "doi": "10.1145/3478513.3480533",
+    "pdfUrl": "https://binwangbfa.github.io/publication/siga21_camerakeyframe/SIGA21_CameraKeyframe.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author research page",
+        "url": "https://binwangbfa.github.io/publication/siga21_camerakeyframe/"
+      },
+      {
+        "label": "Author institution research record",
+        "url": "https://eng.bigai.ai/paper/camera-keyframing-with-style-and-control/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript evaluation and camera editing workflow",
+        "url": "https://binwangbfa.github.io/publication/siga21_camerakeyframe/"
+      }
+    ],
+    "classification": "Author animation experiments examine the tradeoff between keyframe constraints and prescribed virtual camera style. The learned style may depart from a reference when constraints conflict. No independent editor, game, physical camera or production workflow evaluation.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [
+        {
+          "label": "Author camera research repository (shared family)",
+          "url": "https://github.com/jianghd1996/Camera-control",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "Root LICENSE lookup returned 404; terms not established"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author research project",
+          "url": "https://binwangbfa.github.io/publication/siga21_camerakeyframe/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author research and evaluation page",
+          "url": "https://binwangbfa.github.io/publication/siga21_camerakeyframe/"
+        },
+        {
+          "label": "Author manuscript metadata / terms",
+          "url": "https://binwangbfa.github.io/publication/siga21_camerakeyframe/SIGA21_CameraKeyframe.pdf"
+        },
+        {
+          "label": "Research repository pinned metadata",
+          "url": "https://github.com/jianghd1996/Camera-control/tree/79b4564b3ec0763c85c543163fb8ae3aa4f4ff19"
+        }
+      ],
+      "notes": [
+        "Author-posted manuscript print permission is limited to personal/classroom use; no broad redistribution, movie, reference footage, models, dataset or code license inferred. Author text and publication metadata reviewed only.",
+        "The author project presents virtual animation and a camera-keyframe editor; no physical camera, real actors, media, copyrighted film references, model/dataset or engine/game software acquired or executed. The shared Camera-control repository's root LICENSE failed once; no retry; paper-only candidate."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-1811-06962",
+    "title": "Exploring Gameplay With AI Agents",
+    "description": "Examines automated playtest experiments on a separate simplified model of game mechanics to help designers study gameplay options before or alongside client testing.",
+    "authors": "Fernando de Mesentier Silva, Igor Borovikov, John Kolen, Navid Aghdaie, Kazi Zaman",
+    "year": 2018,
+    "publication": "AIIDE 2018, pp. 159–165; arXiv v1 (2018-11-16)",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Automated playtesting",
+      "Mechanics simulation",
+      "Design evaluation"
+    ],
+    "url": "https://arxiv.org/abs/1811.06962v1",
+    "arxivId": "1811.06962",
+    "pdfUrl": "https://arxiv.org/pdf/1811.06962v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/1811.06962v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper discussion, evaluation and limitations",
+        "url": "https://arxiv.org/html/1811.06962v1"
+      }
+    ],
+    "classification": "Four author use cases in a commercial life-simulation game's mechanics model reportedly informed design changes. The author contrasts model-based and instrumented-client approaches, but they use different agents and degrees of abstraction; findings do not establish client fidelity, actual user satisfaction or independent gameplay validation.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text / publisher metadata",
+          "url": "https://arxiv.org/html/1811.06962v1"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv non-exclusive distribution (not general reuse).",
+        "Publisher proceeding and author's arXiv identify the same work; no duplicate late preprint. No source code rights established, commercial game assets and user records separate; no app, client, data, media or simulations accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2402-12393",
+    "title": "On Automating Video Game Regression Testing by Planning and Learning",
+    "description": "Presents a regression-test authoring workflow in which a formal gameplay model is updated from recorded development evidence, enabling repeated checks of selected game mechanics.",
+    "authors": "Tomáš Balyo, G. Michael Youngblood, Filip Dvořák, Lukáš Chrpa, Roman Barták",
+    "year": 2024,
+    "publication": "ICAPS 2024 KEPS workshop; arXiv v2 (2024-04-02)",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Regression testing",
+      "Formal gameplay models",
+      "Test workflow"
+    ],
+    "url": "https://arxiv.org/abs/2402.12393v2",
+    "arxivId": "2402.12393",
+    "pdfUrl": "https://arxiv.org/pdf/2402.12393v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2402.12393v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper discussion, evaluation and limitations",
+        "url": "https://arxiv.org/html/2402.12393v2"
+      }
+    ],
+    "classification": "Authors demonstrate one Unity tutorial RPG proof-of-concept. Expert modeling, appropriately structured logs and model assumptions are still needed; larger games and human comparison studies are future work. No production-wide automation or independent test execution established.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text / publisher metadata",
+          "url": "https://arxiv.org/html/2402.12393v2"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY-NC-ND 4.0.",
+        "Publication workshop and arXiv are one item; game tutorial source, model logs and implementation rights separate. No real game log, user data, native software or model execution."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2003-03377",
+    "title": "Interactive Constrained MAP-Elites: Analysis and Evaluation of the Expressiveness of the Feature Dimensions",
+    "description": "Evaluates how alternative feature dimensions shape the generator output offered to a designer by the Evolutionary Dungeon Designer's interactive quality-diversity system.",
+    "authors": "Alberto Alvarez, Steve Dahlskog, Jose Font, Julian Togelius",
+    "year": 2020,
+    "publication": "IEEE Transactions on Games (2020 DOI; arXiv v2 2021-02-09)",
+    "referenceType": "journal-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Quality-diversity",
+      "Mixed-initiative authoring",
+      "Expressive range"
+    ],
+    "url": "https://arxiv.org/abs/2003.03377v2",
+    "arxivId": "2003.03377",
+    "pdfUrl": "https://arxiv.org/pdf/2003.03377v2",
+    "doi": "10.1109/TG.2020.3046133",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2003.03377v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper discussion, evaluation and limitations",
+        "url": "https://arxiv.org/html/2003.03377v2"
+      }
+    ],
+    "classification": "Author experiments evaluate expressive range and modeled quality across combinations of dimensions. Current generation is room-by-room, not complete dungeon synthesis; selected fitness dimensions are design proxies, with further human-designer evaluation needed. No independent authoring, playtest or quality guarantee.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [
+        {
+          "label": "Author-linked research repository",
+          "url": "https://github.com/mau-games/eddy",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "Not established (root LICENSE lookup failed)"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text / publisher metadata",
+          "url": "https://arxiv.org/html/2003.03377v2"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Pinned author repository (metadata only)",
+          "url": "https://github.com/mau-games/eddy/tree/5f8611f40e3841f3eef4f4ff57b7530172648201"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv non-exclusive distribution (not general reuse).",
+        "arXiv flags substantial text overlap with 1906.05175, a prior conference version; selected journal extension counted once, earlier title/ID and repository aliases absent in 6206. The root LICENSE lookup failed 404; no repeat, no software or existing asset rights inferred."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2106-15877",
+    "title": "Experience-Driven PCG via Reinforcement Learning: A Super Mario Bros Study",
+    "description": "Studies online procedural assembly of tile-based platform levels using a learned generator and explicit repair and game-playability feedback.",
+    "authors": "Tianye Shu, Jialin Liu, Georgios N. Yannakakis",
+    "year": 2021,
+    "publication": "IEEE Conference on Games 2021; arXiv v2 (2021-07-05)",
+    "referenceType": "conference-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Experience-driven PCG",
+      "Level generation",
+      "Automated validity checks"
+    ],
+    "url": "https://arxiv.org/abs/2106.15877v2",
+    "arxivId": "2106.15877",
+    "pdfUrl": "https://arxiv.org/pdf/2106.15877v2",
+    "doi": "10.1109/CoG52621.2021.9619124",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2106.15877v2"
+      },
+      {
+        "label": "Author institution publication record",
+        "url": "https://scholars.ln.edu.hk/en/publications/experience-driven-pcg-via-reinforcement-learning-a-super-mario-br/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper discussion, evaluation and limitations",
+        "url": "https://arxiv.org/html/2106.15877v2"
+      }
+    ],
+    "classification": "Author experiments use fifteen commercial-game-derived training levels and an artificial player. Metrics for diversity and modeled fun are proxies, not actual human fun or independent completion. Larger, different games and human cross-validation remain future work.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [
+        {
+          "label": "Author-linked research repository",
+          "url": "https://github.com/SliverySky/mariopuzzle",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "Not established (root LICENSE lookup failed)"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text / publisher metadata",
+          "url": "https://arxiv.org/html/2106.15877v2"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Pinned author repository (metadata only)",
+          "url": "https://github.com/SliverySky/mariopuzzle/tree/0e0d953f89cf3b1b7bf90b7396164439cfe51363"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv non-exclusive distribution (not general reuse).",
+        "Root implementation LICENSE lookup failed 404; no retry. Do not reuse or reconstruct Nintendo levels, tiles, art, ROM, game media or music. Paper-only research summary, no game or generator execution; related later EDRL expansion is not counted separately."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2409-06349",
+    "title": "Improving Conditional Level Generation using Automated Validation in Match-3 Games",
+    "description": "Avalon studies conditioning a learned match-three layout generator on automatically obtained gameplay-validity statistics alongside visual design attributes.",
+    "authors": "Monica Villanueva Aylagas, Joakim Bergdahl, Jonas Gillberg, Alessandro Sestini, Theodor Tolstoy, Linus Gisslén",
+    "year": 2024,
+    "publication": "IEEE Transactions on Games 2024; arXiv v2 (2024-09-18)",
+    "referenceType": "journal-paper",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Match-three level design",
+      "Automated validation",
+      "Conditional generation"
+    ],
+    "url": "https://arxiv.org/abs/2409.06349v2",
+    "arxivId": "2409.06349",
+    "pdfUrl": "https://arxiv.org/pdf/2409.06349v2",
+    "doi": "10.1109/TG.2024.3440214",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2409.06349v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author paper discussion, evaluation and limitations",
+        "url": "https://arxiv.org/html/2409.06349v2"
+      }
+    ],
+    "classification": "In the authors' simplified match-three setting, 51.39% of generated layouts were valid versus 43.75% for the no-difficulty-condition generator and 46.15% for the dataset baseline. Many outputs remain invalid, conditioning can reduce other measured attributes, and sparse data and conflicting conditions limit control. Not independent full-game validity or human experience.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text / publisher metadata",
+          "url": "https://arxiv.org/html/2409.06349v2"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv non-exclusive distribution (not general reuse).",
+        "Paper author manuscript states IEEE copyright/personal use; general republication requires permission. Code, commercial game designs, dataset and any assets not released/verified by this review; no actual data, models, games or software obtained or executed."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1016-j-scico-2024-103108",
+    "title": "PX-MBT: A framework for model-based player experience testing",
+    "description": "Studies how model-based test suites can check designer-specified virtual experience patterns using a computational model of fictional test-agent states.",
+    "authors": "Saba Gholizadeh Ansari, I.S.W.B. Prasetya, Mehdi Dastani, Gabriele Keller, Davide Prandi, Fitsum Meshesha Kifetew, Frank Dignum",
+    "year": 2024,
+    "publication": "Science of Computer Programming 236 (2024), 103108",
+    "referenceType": "journal-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Model-based game QA",
+      "Virtual experience requirements",
+      "Abstract test-agent states"
+    ],
+    "url": "https://www.sciencedirect.com/science/article/pii/S0167642324000315",
+    "doi": "10.1016/j.scico.2024.103108",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Publisher article",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0167642324000315"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Publisher article and author scope",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0167642324000315"
+      }
+    ],
+    "classification": "Author examples use Lab Recruits and MiniDungeon interfaces. The framework requires a game interface, abstract behavior model and virtual agent characterization. Computed emotion states are simulated proxies, not measurements, diagnosis or inference of actual people. Authors explicitly do not claim a replacement for real user testing. No independent implementation or tests.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author-linked research repository",
+          "url": "https://github.com/ScienceofComputerProgramming/SCICO-D-23-00335",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache 2.0",
+            "url": "https://github.com/ScienceOfComputerProgramming/SCICO-D-23-00335/blob/3cdd07c439bc22462be515fc005fa2a4d78518af/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text / publisher metadata",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0167642324000315"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "Pinned author repository (metadata only)",
+          "url": "https://github.com/ScienceofComputerProgramming/SCICO-D-23-00335/tree/3cdd07c439bc22462be515fc005fa2a4d78518af"
+        },
+        {
+          "label": "Pinned root software license",
+          "url": "https://github.com/ScienceOfComputerProgramming/SCICO-D-23-00335/blob/3cdd07c439bc22462be515fc005fa2a4d78518af/LICENSE"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0.",
+        "Publisher software metadata reports version 2.0.2, Apache 2.0, Java/Python and associated iv4xr-project/eplaytesting-pipeline manual. Exact publication repository root LICENSE verified; code, assets and any data in the separate capsule are not acquired or executed. No real player identity, physiology, logs, emotion inference, external service or game session."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1002-stvr-70002",
+    "title": "Automated Game Testing With Online Search Agent and Model Construction, a Study",
+    "description": "Evaluates an abstract game-state test-agent approach that builds a partial explanatory model during fictional game QA rather than requiring a complete hand-authored test model.",
+    "authors": "Samira Shirzadehhajimahmood, I. S. W. B. Prasetya, Davide Prandi, Frank Dignum, Mehdi Dastani, Gabriele Keller",
+    "year": 2025,
+    "publication": "Software Testing, Verification and Reliability 35(2), e70002",
+    "referenceType": "journal-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Game QA",
+      "Partial state model",
+      "Mutation evaluation"
+    ],
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/stvr.70002",
+    "doi": "10.1002/stvr.70002",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Publisher article",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/stvr.70002"
+      },
+      {
+        "label": "Author institution publication record",
+        "url": "https://research-portal.uu.nl/en/publications/automated-game-testing-with-online-search-agent-and-model-constru/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Publisher article and author scope",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/stvr.70002"
+      }
+    ],
+    "classification": "Author Lab Recruits and simulated commercial-game level experiments compare test completion, selected coverage and artificial fault detection. Authors report rejecting all valid selected mutants with no equivalent-mutant false positives; mutation tests omit some levels, tested tasks are narrow and inferred models remain incomplete. No independent verification or real-world navigation, access or control inference.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [
+        {
+          "label": "Author-linked research repository",
+          "url": "https://github.com/iv4xr-project/OnlineSearchAlgorithm",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "Not established (root LICENSE lookup failed)"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text / publisher metadata",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/stvr.70002"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "label": "Pinned author repository (metadata only)",
+          "url": "https://github.com/iv4xr-project/OnlineSearchAlgorithm/tree/317d8ff8a5a031b9247fa6d8b93b04fde57744c4"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY-NC-ND 4.0.",
+        "Publication says this is an extended ATEST paper, earlier title absent by exact check; count journal extension only. Root license at author STVR pin 404, no repeat. Commercial-game example is a simulation, not live client; no technical instructions, media, gameplay traces, model, code or dataset accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1016-j-procs-2024-09-473",
+    "title": "LLM-based methods for the creation of unit tests in game development",
+    "description": "Explores adapting a code-generation language model for strongly typed game-development unit tests, including generating tests from method-focused descriptions.",
+    "authors": "Ciprian Paduraru, Adelina Staicu, Alin Stefanescu",
+    "year": 2024,
+    "publication": "Procedia Computer Science 246, pp. 2459–2468 (KES 2024)",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Game unit tests",
+      "Code model adaptation",
+      "Unity test authoring"
+    ],
+    "url": "https://www.sciencedirect.com/science/article/pii/S1877050924025158",
+    "doi": "10.1016/j.procs.2024.09.473",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Publisher article",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1877050924025158"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Publisher article and author scope",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1877050924025158"
+      }
+    ],
+    "classification": "Publisher abstract reports prototyping and evaluation primarily in Unity and improvements to existing or newly generated unit tests. Exact quantitative result and cross-engine validation not established in this review; source access after initial publication page became unavailable, with no retry. Not evidence that a whole game compiles or is playable.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author paper text / publisher metadata",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1877050924025158"
+        },
+        {
+          "label": "Paper distribution terms",
+          "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY-NC-ND 4.0.",
+        "Publisher identifies CC BY-NC-ND 4.0 for paper; no implementation, model, game data or assets rights established. Paper-only independent bibliographic summary, no code, model, data or test execution."
+      ]
+    }
   }
 ]
