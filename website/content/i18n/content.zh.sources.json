@@ -21676,5 +21676,105 @@
     "description": "c00344e35a1a3487d2de823a0ec6cd899981a78911217bf0339909ecb35bef3d",
     "aiUse": "a958ba16df6c1d1246e117a08e0c881cc88fb74ff4d7dc638918f984198f18ca",
     "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:qubix": {
+    "description": "ab7061c70aef0a7fde0b00adc11a8679db7095ace50f267ec3b6b78f15a26fa2",
+    "aiUse": "fc307e828a2f83883eaf4c0b39607cb2138c30a8f00abebd67909a9b5208c320",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:orrery-of-tides": {
+    "description": "6f16f940767f656a60ea66c60974de0339a4faf9fa56b9aa36d19bbcf511db58",
+    "aiUse": "9bc492d163f4924fe785d1b4c15152f621f63c5181e2819bb46e2b03bc802cea",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:pink-shift": {
+    "description": "f114e98f14bd75eeb0760b4ae066be4a2d7bf554305c147ac855cbfac573d37f",
+    "aiUse": "f12f325f7e9756fe59542615dd9b2f08b3eea1f1df0e8f738b893107373e4060",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:parallax-shift-x-t-e-r": {
+    "description": "fc3c050cc8cb2994881022764ba8e2f38ada7532513899bcbc74e11b905b5d82",
+    "aiUse": "f65e7d763e47fdf9969f1a472883d76f13fd42570aebcf170000901bd3066cd7",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:dungeon-loop-jemydev": {
+    "description": "dc6187c59749a8217f12489ef961770ac11fd02df37bfc1c3bcebf1c5a943a5e",
+    "aiUse": "0abb90345e8d8e2480674bf2f40ddf8af9a7f2cd53e635d1b4bcdbcaeee70d91",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:mascar-sabiarts": {
+    "description": "c756f399e163fe16b6cc461a1ce6a8ea37190e4e920b42b25f0dd7af17446036",
+    "aiUse": "181e2e7e1af306e1663c7211d912a8558c6efe23e79ce64c078b5173605c0e5d",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:chromasphere": {
+    "description": "ffdf486e68b8b195c1b3b13dcdf7021187c9cd03c78c71cbe0a088a69d822cbc",
+    "aiUse": "851f2f8e153b981d7271732b283b639f0c1300bfab6410d17e00feb31a84ae31",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:tumble-atlas": {
+    "description": "0168c3e83dfcd2d0c1fea51567b847d3de632d97f79d224e4074a8f2ef7c9192",
+    "aiUse": "941b3d3a5b2c7b96f0463e83579236b928c6be1ac6bd65cd16884d79485f2c2b",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:gardensecrets": {
+    "description": "3d6dd40477ab944ae9461473e640cf75294e12754aeb35f6bd5b07925414107c",
+    "aiUse": "33f72400de18fdf8f2ec63c2c0e919ae01db68eb7e56d8e02c9a1c7fb0cc4c9b",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:aladin-stolen-wishes": {
+    "description": "1008b18095ff19ed4fcb02fd1e8b044a015fb16bf834b9ca36a39704d3f34fca",
+    "aiUse": "12d511073a2172920f50e8cc60e64e7bda50cc63189ec47665c34d39b09ee178",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:cube-crack": {
+    "description": "ac0cd0ecc811d28d81c0603fb46e4e99bd4ae77bd0450eef50fb8e2e9c7e85bc",
+    "aiUse": "c9ed26defbf52ee2e71a7c663c66735ac4f87d08cb3fdcf21c63e3f48afefc5d",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:torre-rebelde": {
+    "description": "ee90cadadb4b1ddfa4449c5b340bcc6a91d0618a6ffee2a52de5b1d179127c5b",
+    "aiUse": "98ea9fc47cd17bfe2e9496813cc08cf2136c74894f3c8c8d43423f6b87da23ee",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:hi-no-michi": {
+    "description": "1bd53e7601cac13c759afeca0796c5b8c5a868b73366026e9914cd9bc3eacbe3",
+    "aiUse": "d17320fba3e981376aede764b5a1061785cf7e064cb14d784deafeec939d21bf",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:merit-farming-machine": {
+    "description": "314bc5201d52d5628b1094cbaebdf7c952e1833e4830ccf02586e90495229f92",
+    "aiUse": "7fe1450e68fc78ff2c7e07479768f09e87f43c44d522fea360c6d583fb78568d",
+    "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "example:minigolf-renarspaura": {
+    "description": "909111bd91de3ea81b75aadf08ea916ccd370278a6a0188cc28af1afb527359f",
+    "aiUse": "e3281d3fdfddc741b2d34d6be07cc4c479abd340d04f3b80f302ee1d0c625b67",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:tilegarden-dodoqqww": {
+    "description": "78270f1782bb9321d471a6a2726f09bdd1300aa205cf612cd3d97ba5709ad897",
+    "aiUse": "9599593d51363ba2bd1d3e7b4a1c365d343e2ba41887f20e5e070553023fd0be",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:quiet-yard-uydianfun": {
+    "description": "891312140a8bed430c74f6eb1f6f33761783455e77a1fec6caac8b7379ccee1e",
+    "aiUse": "ac96bffa87e5b6b8dd0ee96f721bea8b4c557d5229f9a02cce75e945e74ac838",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:block-orbit-omar": {
+    "description": "64dfd2f9b1c75d628b1489a003eb4e8f208a6f6a540e59e0b85a3205e93ece1b",
+    "aiUse": "39c9d0d27c8dc098cc0f4bc4ee7990b2bdde3d84aac897586a02914d0325c8cb",
+    "steps": "9ac3caea1da6a26e579b24e16e64d27b717667acd58635a58b6f00fc904e8def"
+  },
+  "example:ring-courier-pnlee-studio": {
+    "description": "ac88c7130f33dff9216185a0415997ed37541883803744aaef208407c32fc3fb",
+    "aiUse": "e7a606789eddd4296ca5d3593614d1e3802a515bb30a22d4380a4bd9eef64196",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:harrys-planets-chanch": {
+    "description": "088ba8d61606b871f9bbef5f40b6f7918c675049d1014d106d277c7a7e4f08fa",
+    "aiUse": "6a5ca1bbbd07af87c0a29e59e32d54be5d9a1dc347a4fc08b377adbdb9e29e2d",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
   }
 }
