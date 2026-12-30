@@ -521,6 +521,20 @@
 | Unity Animation Relinker | folvaen | 维护者 | [一手来源](https://github.com/spy-crab/Unity-animation-Relinker/blob/b3272dbd6f3817dfdd7827a424e01554f7e7cc33/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Randabones | kyradais | 维护者 | [一手来源](https://github.com/kyradais/randabones/blob/f6d5927beee7440060155f3cd7e9d8ba66520edc/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Godot Voxel Level Editor | pixelipy | 维护者 | [一手来源](https://github.com/pixelipy/Godot-Voxel-Level-Editor/blob/9e26543d6cb39801f321a4696b22563a1884cdc6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| ProtoLevel | Fionov A.V. | 维护者 | [一手来源](https://github.com/fionov-a-v/ProtoLevel/blob/72b129ba2073553b5be6ce0303b073e45b6b1fef/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Unity Visual Debugging Utilities | Dan Davison | 维护者 | [一手来源](https://github.com/d-davison/Unity-Visual-Debugging-Utilities/blob/ed72563b6798523a4bfcfba50bbcc8646e0580ff/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Questify | TheWalruzz | 维护者 | [一手来源](https://github.com/TheWalruzz/godot-questify/blob/a102ab1bd4f0ee4280d5370d9aab2b49f8843325/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Shader Studio | Slice Soft | 维护者 | [一手来源](https://github.com/slice-soft/ss-godot-shader-studio/blob/fe0f21cac6821013abcc54039b5de98a1555b6f8/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Honami Animation System | LOYAL Studio | 维护者 | [一手来源](https://github.com/loyal-studio/Honami-Animation-System/blob/02f3d34e4efee8960b5662349e1d325edd375c64/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| EasyLocalizationTool | Damian Nowakowski | 维护者 | [一手来源](https://github.com/zompi2/UE4EasyLocalizationTool/blob/2c59fe8f8fa0a69dc50e558dd651f699ebf8971f/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| LocTool (LocalizationTracker) | Owlcat Games | 维护者 | [一手来源](https://github.com/OwlcatGames/LocalizationTool/blob/f7aafe8cb6bb2c19ae316a56006f21a92d3877e7/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Excel to Unity | Hung Nguyen Ba | 维护者 | [一手来源](https://github.com/hnb-rabear/excel-to-unity/blob/058d450d72cee633fbb2af01853f3b2d4caf3a51/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Hewn | haker2377 | 维护者 | [一手来源](https://github.com/haker2377/hewn/blob/936a5ead7bb05e3a9bfc8110e64073cc54d4df7a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| CSG Mesh Editor | PiCode | 维护者 | [一手来源](https://github.com/PiCode9560/godot-csg-mesh-editor/blob/5afc1f8fb25f0922ebfb832608d7d9fbaa963db9/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Wored | Matsukari | 维护者 | [一手来源](https://github.com/alwaysrice/game-world-editor/blob/7edd4ce07e3f6fecff15bf70c801d7a456de00f0/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| TileMason | Xeehho and TileMason contributors | 维护者 | [一手来源](https://github.com/Xeehho/tilemason/blob/a884bd73ff9475aa97eda2e108942c7c4839e669/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| AGGE (Artificial General Game Engine) | AGGE contributors | 维护者 | [一手来源](https://github.com/LAYOkin/agge/blob/c3c4411be8cf2968addc892a2ddf9c1cb3fbcd27/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Simple Engine MCP | Yong Woon Yap | 维护者 | [一手来源](https://github.com/yongwoon123/SimpleEngine-MCP/blob/01ddf90aaa3cf73ce9eb9b1b087365144e48394b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2575,3 +2589,59 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Godot Voxel Level Editor
 
 依据固定 MIT 版权文字署名 pixelipy；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标识或素材。 旧 GitAPI GDNative singleton 与示例素材的具体许可未核，不运行。
+
+### ProtoLevel
+
+依据固定 MIT 版权文字署名 Fionov A.V.；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标志或资产。 作者 README 将 Three.js r170 作为 vendored MIT 独立归属，未取得或采用其源/资产。
+
+### Unity Visual Debugging Utilities
+
+依据固定 MIT 版权文字署名 Dan Davison；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标志或资产。
+
+### Questify
+
+依据固定 MIT 版权文字署名 TheWalruzz；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标志或资产。 固定插件 manifest 将作者署名为 Paweł "TheWalruzz" Radej。
+
+### Godot Shader Studio
+
+依据固定 MIT 版权文字署名 Slice Soft；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标志或资产。 作者说明 Slice Soft 制作，属 Abeki Studio GameForge 项目；不推断商业实体或标志权利。
+
+### Honami Animation System
+
+依据固定 MIT 版权文字署名 LOYAL Studio；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标志或资产。
+
+### EasyLocalizationTool
+
+依据固定 MIT 版权文字署名 Damian Nowakowski；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标志或资产。
+
+### LocTool (LocalizationTracker)
+
+依据固定 MIT 版权文字署名 Owlcat Games；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标志或资产。
+
+### Excel to Unity
+
+依据固定 MIT 版权文字署名 Hung Nguyen Ba；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标志或资产。 历史 nbhung100914 仓库链接仅同项目来源线索，不另计。
+
+### Hewn
+
+依据固定 MIT 版权文字署名 haker2377；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标志或资产。 固定 THIRD_PARTY 单列 Godot Engine 贡献者 MIT godot-cpp。
+
+### CSG Mesh Editor
+
+依据固定 MIT 版权文字署名 PiCode；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标志或资产。
+
+### Wored
+
+依据固定 MIT 版权文字署名 Matsukari；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标志或资产。 作者 README 旧路径 Matsukari/game-world-editor 视为同源，MonoGame/Nez 独立。
+
+### TileMason
+
+依据固定 MIT 版权文字署名 Xeehho and TileMason contributors；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标志或资产。 作者明确自制程序化 demo 占位素材 CC0，未取得或采用，其他素材包权利由各作者持有。
+
+### AGGE (Artificial General Game Engine)
+
+依据固定 MIT 版权文字署名 AGGE contributors；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标志或资产。
+
+### Simple Engine MCP
+
+依据固定 MIT 版权文字署名 Yong Woon Yap；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标志或资产。 MIT 仅 mcp-server/agent/docs，原生宿主源码未公开；FMOD 专有及其他第三方条款见固定作者 engine/licenses/README.md，不使用任何二进制或音频。

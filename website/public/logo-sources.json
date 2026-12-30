@@ -9291,5 +9291,131 @@
     "logoSourceUrl": null,
     "notes": "Pinned MIT copyright names pixelipy. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
     "sha256": null
+  },
+  "protolevel-fionov": {
+    "organization": "Fionov A.V.",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/fionov-a-v/ProtoLevel/blob/72b129ba2073553b5be6ce0303b073e45b6b1fef/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names Fionov A.V.. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "unity-visual-debugging-utilities-dandev": {
+    "organization": "Dan Davison",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/d-davison/Unity-Visual-Debugging-Utilities/blob/ed72563b6798523a4bfcfba50bbcc8646e0580ff/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names Dan Davison. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "godot-questify-thewalruzz": {
+    "organization": "TheWalruzz",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/TheWalruzz/godot-questify/blob/a102ab1bd4f0ee4280d5370d9aab2b49f8843325/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names TheWalruzz. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "godot-shader-studio-slice-soft": {
+    "organization": "Slice Soft",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/slice-soft/ss-godot-shader-studio/blob/fe0f21cac6821013abcc54039b5de98a1555b6f8/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names Slice Soft. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "honami-animation-system-loyal": {
+    "organization": "LOYAL Studio",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/loyal-studio/Honami-Animation-System/blob/02f3d34e4efee8960b5662349e1d325edd375c64/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names LOYAL Studio. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "easy-localization-tool-zompi2": {
+    "organization": "Damian Nowakowski",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/zompi2/UE4EasyLocalizationTool/blob/2c59fe8f8fa0a69dc50e558dd651f699ebf8971f/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names Damian Nowakowski. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "loctool-owlcat-games": {
+    "organization": "Owlcat Games",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/OwlcatGames/LocalizationTool/blob/f7aafe8cb6bb2c19ae316a56006f21a92d3877e7/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names Owlcat Games. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "excel-to-unity-hnb-rabear": {
+    "organization": "Hung Nguyen Ba",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/hnb-rabear/excel-to-unity/blob/058d450d72cee633fbb2af01853f3b2d4caf3a51/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names Hung Nguyen Ba. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "hewn-haker2377": {
+    "organization": "haker2377",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/haker2377/hewn/blob/936a5ead7bb05e3a9bfc8110e64073cc54d4df7a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names haker2377. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "godot-csg-mesh-editor-picode": {
+    "organization": "PiCode",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/PiCode9560/godot-csg-mesh-editor/blob/5afc1f8fb25f0922ebfb832608d7d9fbaa963db9/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names PiCode. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "wored-matsukari": {
+    "organization": "Matsukari",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/alwaysrice/game-world-editor/blob/7edd4ce07e3f6fecff15bf70c801d7a456de00f0/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names Matsukari. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "tilemason-xeehho": {
+    "organization": "Xeehho and TileMason contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Xeehho/tilemason/blob/a884bd73ff9475aa97eda2e108942c7c4839e669/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names Xeehho and TileMason contributors. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "agge-layokin": {
+    "organization": "AGGE contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/LAYOkin/agge/blob/c3c4411be8cf2968addc892a2ddf9c1cb3fbcd27/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names AGGE contributors. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "simple-engine-mcp-yongwoon": {
+    "organization": "Yong Woon Yap",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/yongwoon123/SimpleEngine-MCP/blob/01ddf90aaa3cf73ce9eb9b1b087365144e48394b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names Yong Woon Yap. Third-party host, dependencies, and assets governed separately; no logo or assets adopted. MIT applies to mcp-server/agent/docs only, not included binary host.",
+    "sha256": null
   }
 }

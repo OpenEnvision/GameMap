@@ -1974,5 +1974,57 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "agge-layokin",
+    "name": "AGGE (Artificial General Game Engine)",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Pre-alpha 2D game engine with shared project transaction model across its visual editor, CLI and local MCP server.",
+    "detail": "Pinned development docs 0.0.0-prealpha; project formats/API and saves may change. Exact author CI 46154158213 passed locked formatting/Clippy/workspace tests on Windows/macOS/Linux; Vulkan-feature Studio test only on Windows, skipped on macOS/Linux, dependency setup only on Linux. This is not extracted-package GUI, real graphics/audio-device QA or platform certification. Author's matched Godot 4.5.1 comparisons cover six scripted edit transcripts with both fixture checkers passing; token counts exclude setup/tool schemas/reasoning/API framing, not live model-session evidence or general token saving. Native QA, update/install/signing, web/mobile scope and v0.1 readiness remain open. MIT source/examples per author, dependency rights separate. No native/game/agent session, assets, audio or record files accessed or run.",
+    "url": "https://github.com/LAYOkin/agge",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/LAYOkin/agge/tree/c3c4411be8cf2968addc892a2ddf9c1cb3fbcd27"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/LAYOkin/agge/blob/c3c4411be8cf2968addc892a2ddf9c1cb3fbcd27/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/LAYOkin/agge/blob/c3c4411be8cf2968addc892a2ddf9c1cb3fbcd27/README.md"
+      },
+      {
+        "label": "Pinned docs/release.md",
+        "url": "https://github.com/LAYOkin/agge/blob/c3c4411be8cf2968addc892a2ddf9c1cb3fbcd27/docs/release.md"
+      },
+      {
+        "label": "Pinned bench/README.md",
+        "url": "https://github.com/LAYOkin/agge/blob/c3c4411be8cf2968addc892a2ddf9c1cb3fbcd27/bench/README.md"
+      },
+      {
+        "label": "Exact author CI CI (not independently run)",
+        "url": "https://github.com/LAYOkin/agge/actions/runs/46154158213"
+      }
+    ],
+    "tags": [
+      "Rust",
+      "Agent-first engine",
+      "Deterministic replay"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

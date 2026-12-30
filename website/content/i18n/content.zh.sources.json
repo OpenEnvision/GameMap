@@ -22970,5 +22970,136 @@
   "resource:godot-voxel-level-editor-pixelipy": {
     "summary": "b61f0bba387e1226a7f9ce34d47aa0d5295adf9fadf0a8cbd5a5fbda60bae9e4",
     "detail": "c319842d258abe0d2dbfd01178f0fe518af362138e1d72752b00d48b5080613f"
+  },
+  "resource:protolevel-fionov": {
+    "summary": "b10752c8412be689967b977adad9c7bef11d709e937d9784c4dc10c342767a6a",
+    "detail": "664b78c84ed7b7aeffb82e2f28c2e5668588a0e874af5efd8e2919e804982f39"
+  },
+  "resource:unity-visual-debugging-utilities-dandev": {
+    "summary": "d49381ec1c8479fe83d931cde5ee925a42753bb84687ddd29cb59ef05904c011",
+    "detail": "d657a246f20c2a7f94df8b1639653b10e6e76ed768f7b821e751a15f1c99102b"
+  },
+  "resource:godot-questify-thewalruzz": {
+    "summary": "fd0db91902ebd8b08b8b24c58cbab82a1f1dd3681ff5a9f1f49ee8c419be3188",
+    "detail": "99149a5f4e511411445c1d5067c45cb02bb881aa0893e43ee3184db888d0988d"
+  },
+  "resource:godot-shader-studio-slice-soft": {
+    "summary": "e700297fa1cc2b8e55e2d1374d241bf43c3a40108efa8c62745c1c5cd3927dcf",
+    "detail": "260815fd5bd6477e0fcaac3281aac48257a414f7e435dc1051d0a93a46885340"
+  },
+  "resource:honami-animation-system-loyal": {
+    "summary": "2f4fd2830ecdb1f47193f50eea4b6f6c456fe1413de5078070f9c0bee74188b1",
+    "detail": "56c4e35a5296a513671043a41ebe1e399dc8b3a4ba305bf91e57f1d2f18d6bad"
+  },
+  "resource:easy-localization-tool-zompi2": {
+    "summary": "eb90d46db93264454d5bdcafa67e1c05222eb82b632309e1af68da34dd93dc34",
+    "detail": "a10abf05a908a67b4bad414305e1d907e9cc6d3acb81a2c8301050c53692e56c"
+  },
+  "resource:loctool-owlcat-games": {
+    "summary": "bdc79e73d0e3425dc08440e1d7cb5be8b5444558c16e5f975aaae564f42da666",
+    "detail": "f7c5b14c029bd381a711a966ce22f9b7bae6a89435be2795827b9c8327e4ddba"
+  },
+  "resource:excel-to-unity-hnb-rabear": {
+    "summary": "e99b45ff43f761fec7c08a220a4fe08c13991901cea569f15d4023596d995500",
+    "detail": "2cc940245c374693f9de9a37e4fab48cbaa48605e7f8f196d9272a141053f01f"
+  },
+  "paper:paper-arxiv-1808.06217": {
+    "description": "81bffed2efb8dc62ff8ad57cb65063a3e76259a47489eaa9f29735e25197ace5",
+    "classification": "5f6e8b478403aac75fda1c13478c0a3b528d68ff67e82e64b8a3c5381c99fc9c",
+    "topics": "0ae073b77a83ebe482ea9406f04a1c9498bfadce28692a4cf18ad754667d109e"
+  },
+  "paper:paper-arxiv-1603.00713": {
+    "description": "a3ace20302c05cfee4ee7459481084f91d6b8568b8ed641d9e45554fc3a933ff",
+    "classification": "d81c15dd6d94d90502c15c69d701ee42d231fd49531d8c9fe925e7fccf2e237c",
+    "topics": "b26d9ea81ca13f897257043c6c5d4a21fd59ac25fd64a3f27fd50eb597c2e5aa"
+  },
+  "paper:paper-arxiv-1909.06283": {
+    "description": "94b64e0f2c4aa013335b3bdae2229cd23b0bb01d22ca84cbf29f6ef2a6a1ab52",
+    "classification": "675a024d1e0f650cc33fc24ec88fdfcf16cb1ffbde174240f31ddd5bbb12b4be",
+    "topics": "e091bfe1daa204740685d7218bd9e69b6186e2da1414aead43e2bb380a8936d3"
+  },
+  "paper:paper-arxiv-2207.01044": {
+    "description": "5f24ac33384a87b2ee8784d85098165c0343257ad92f760cd0a7e8339cfa7c80",
+    "classification": "98a36f097fff526b7d5e4e9414f2b802327e0f38b1b48a81f50f4807975d30ee",
+    "topics": "33954c20e900f3394cbbec30752445fd4a4581313600f93ae7a4b171f052c3d9"
+  },
+  "paper:paper-arxiv-2405.06686": {
+    "description": "b04670b442e5d9afc665f5aa0560b895fcffb70a3b6023ed21140c9fbcf73dbb",
+    "classification": "47c9135f74410f391302a646b49f5da69cbbd1a700c93f53eb4e79da92e32860",
+    "topics": "88172ddfcca12d259da43aafe2d2160161698fbb92e550419393ffe187354a7f"
+  },
+  "paper:paper-arxiv-2311.04710": {
+    "description": "abf21e24125ae0c0d9c9f5be8b632d7dd40af2cf874659282a258420180dce79",
+    "classification": "3b39b55df32fd655d28d2cddd39515acf0beb524c877ed4b9e20adec68c6b9d2",
+    "topics": "b41b644a60ed67d324472a039b8f51ddc4fcbfa052f3eff4b55a77394f03d176"
+  },
+  "paper:paper-arxiv-2004.10808": {
+    "description": "d5aa05ec603334e8a14ae6c1820e2ce4a62beebb98bd0d9b2b3f782a5380f920",
+    "classification": "c3f908a9ad58343d4186635b6342342f512bdbdd6f7e79a7e759b1faa866b209",
+    "topics": "a9da480ba2f859f34082ea7efde662a88a5f217291ec4052e1a82a7124143598"
+  },
+  "paper:paper-arxiv-2010.04548": {
+    "description": "c1dae99f9bcbc097a22f9d656c9ea30b6c0ace1d72ad93693e29b3494414d75c",
+    "classification": "3b6d60cbbcf9f037e57b01ee4a769d8470f27af89b2a24a71ce43ad672a1f2c7",
+    "topics": "48faa3b31f9754615889e25f6bda3d3ef1b17bb48d76b9f5230bea71829c73ce"
+  },
+  "resource:hewn-haker2377": {
+    "summary": "4e712db1ea13186025619c2d1d8ce1674aaf5fecabdc148a0265ee22bea5bf6a",
+    "detail": "7e418bef3c8438ee303164de0c57eaa3a7a3fe68d8f644a486cfc21cec9ffe84"
+  },
+  "resource:godot-csg-mesh-editor-picode": {
+    "summary": "ee55125b8d00c06afab651dcd940f6ea6fa62fd7be891ab8901cd87c21223ef2",
+    "detail": "98206418f20ccf52038582565a9d04d5e59a9dd4373d816b2cb3c5aa4eef1b6a"
+  },
+  "resource:wored-matsukari": {
+    "summary": "f9b71459acdedc38585107a98f1bcb5f3c34879c9a9974ed7c73968d836bdc26",
+    "detail": "16f2b42e0c7deb4e20112923bbd3b9e67726faf4a39ff0fa0f89435ff8367086"
+  },
+  "resource:tilemason-xeehho": {
+    "summary": "40e6956dcbf0b4c24d2b00cface6d738d3f48859850a7ecf1f6ebbb33344b086",
+    "detail": "dda2ec4960c48a060923385faa386363b11073db76a0fc629f835c26161c1417"
+  },
+  "resource:agge-layokin": {
+    "summary": "ba8edcc3a0821be91081b460f177ba54d66107ee2ef1940eaa591a62e194d819",
+    "detail": "3c0d5bc0c4bb776a4eec6cae124cd887e62de42ba17b0d17995d628af50da7db"
+  },
+  "resource:simple-engine-mcp-yongwoon": {
+    "summary": "2fc550255a4e12f9983aba84dc796e594819d1ceda2d967764fb51f556119434",
+    "detail": "c553a179275602e88c9776d1c4f6a9e605692a8e10e45f90e99517632d8c1e85"
+  },
+  "paper:paper-arxiv-2302-01561": {
+    "description": "f3dc6808f1dfd2f3af5fcd018a55fe77b7af51313fca87f067bb671df15ca254",
+    "classification": "585c2f28ac78c6ad440e3939b7a491dcb85412461bf0b7332fbdb821463881b0",
+    "topics": "cbe225becf30c97e5fdbb0bc99306de0653c650f839c5da0e0a78be09f156c83"
+  },
+  "paper:paper-arxiv-2308-07307": {
+    "description": "a88d4b245ad01e5bd5bba302ff3aedddf34da417801c328486d023c03caf9c2a",
+    "classification": "9c68716058163206839964d6fc1370aebf3074b12a42bd3b41edaf0c741f1916",
+    "topics": "52235a8283fd5998102ebd76c510032ff90aced6537d21ba330395aac279f93a"
+  },
+  "paper:paper-arxiv-1905-05077": {
+    "description": "3de7b9cd5d4b514f555bbc0da1523544560621f3826dd9e912f32543ef279c8f",
+    "classification": "3e219b213a7ebf7d8b6756d1cb34bd5f7bf2143b37056ee4dcfcf2cb64f3c34a",
+    "topics": "3f8da558eec0b824472221255a29a9048059ceef52afbe3541387b18e68aef6d"
+  },
+  "paper:paper-arxiv-2005-09324": {
+    "description": "0cea3a562b27aea86a8917b2723df5a71ad74b7d7f0fdb37803ac4dd7dc37c3e",
+    "classification": "e41cf7e2adad2faef4645e3047b022b733c0d0b9a1ed3fe6a156465d23155eff",
+    "topics": "d84b1bfa5036c3c3c2deca3454f08db1d754afa1cbb9ffd4b2a6314eec7c2fe7"
+  },
+  "paper:paper-doi-10-1145-2501988-2502011": {
+    "description": "3b24e003a5b424cbc1f0bf81b2cb31131308e04e640795a945bd17662a49ead2",
+    "classification": "8984985c607f121204f3b54acb5ab545cf346a6fb6a2c5fb116211f74efc635a",
+    "topics": "4e6d7c4d87fe1ae798f1c4d88c072cb54cc140c23c174e6e03459751bd8a58c4"
+  },
+  "paper:paper-doi-10-1109-tg-2019-2917792": {
+    "description": "e9ad1555df6f0922c03960daca2f937bcf66a13ed8bce55a69003f95b3b44f40",
+    "classification": "62a224073874e3f1da602c14ef3631bcdd392a589cc8f8107819ed62697d20e1",
+    "topics": "17ff3b4cfe745a55913431593061824da90b2bc4b8acb729b9e47d578c4904e3"
+  },
+  "paper:paper-arxiv-2109-05489": {
+    "description": "c9642011befb4ed5625fc0604213e18eca9d22afdb406fd57aea0cfc49dfb0a5",
+    "classification": "818cf482f3712e5a5288a836625d43ac8e66e7fcedd42e34fe47396176b00c9a",
+    "topics": "e380261d8debeffbb0c7897beca783a48457e28871fa49f6c9a39ee655c892a2"
   }
 }
