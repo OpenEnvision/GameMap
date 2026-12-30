@@ -429,5 +429,100 @@
       "3d"
     ],
     "verified": "2026-12-10"
+  },
+  {
+    "id": "biome-libgdx-mcp",
+    "name": "Biome libGDX MCP",
+    "category": "engine-mcp",
+    "type": "mcp",
+    "collection": "tools",
+    "summary": "Inspect and edit registered Scene2D and 3D objects in a running libGDX desktop game.",
+    "detail": "The author documents libGDX 1.14.2 runtime instrumentation with local MCP and CLI, registered object reads, scene edits and framebuffer validation. Exact CI passed Python tests, compact catalog token-budget checks and runtime/desktop-fixture builds, not live integration. The separate author verification report on December 5, 2026 describes 26 Python and 21 JVM tests and 135 original tools plus 21 3D world tools exercised in native loopback and full-profile MCP stdio on macOS LWJGL3/JDK21. Other desktop platforms, mobile and web were not verified. Unregistered SpriteBatch drawing is not visible; 3D edits are in-memory and have no undo, and this is not a sandbox. MIT software and Apache-2.0 Gradle Wrapper licensing remain separate. No game, CLI, MCP, engine or media was run or accessed.",
+    "url": "https://github.com/german-krasnikov/biome-libgdx-mcp",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/german-krasnikov/biome-libgdx-mcp/tree/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/german-krasnikov/biome-libgdx-mcp/blob/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2/README.md"
+      },
+      {
+        "label": "Original software license",
+        "url": "https://github.com/german-krasnikov/biome-libgdx-mcp/blob/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2/LICENSE"
+      },
+      {
+        "label": "Author live verification report",
+        "url": "https://github.com/german-krasnikov/biome-libgdx-mcp/blob/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2/docs/verification.md"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/german-krasnikov/biome-libgdx-mcp/actions/runs/52153127155"
+      }
+    ],
+    "tags": [
+      "libGDX",
+      "Live state inspection",
+      "MCP",
+      "Scene2D",
+      "3D editing"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "xuunity-mcp",
+    "category": "engine-mcp",
+    "type": "mcp",
+    "summary": "Validation-first local Unity editor bridge for compilation, scene assertions and test evidence.",
+    "detail": "MIT source-reviewed independent tool. Exact Integration Tests workflow passed offline Python/setup/manifest checks on Windows and Linux; release/discovery/site/deploy workflows also success. Author STATUS.md reports focused macOS Unity 6000.0.58f2 on one primary display: click 4/4, prefab 23/23, refresh 29/29, asynchronous interaction 4/4; remote Unity package CI explicitly waived for lack of runner license. Other Unity versions, OS/display combinations and built player coverage unproven. Metadata minimum 2021.3 is not a tested matrix; editor-only, not endorsed by Unity, author notes terms authorization not confirmed. No license workaround, live editor, native execution or media retrieval.",
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "name": "XUUnity MCP",
+    "collection": "tools",
+    "url": "https://github.com/FoxsterDev/xuunity-mcp",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/FoxsterDev/xuunity-mcp/tree/c4d8256f07d2118a14cf05f0c6ac8256704e57db"
+      },
+      {
+        "label": "Original MIT software license",
+        "url": "https://github.com/FoxsterDev/xuunity-mcp/blob/c4d8256f07d2118a14cf05f0c6ac8256704e57db/LICENSE"
+      },
+      {
+        "label": "Author verification scope and status",
+        "url": "https://github.com/FoxsterDev/xuunity-mcp/blob/c4d8256f07d2118a14cf05f0c6ac8256704e57db/docs/reference/STATUS.md"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/FoxsterDev/xuunity-mcp/actions/runs/52754286290"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Editor QA",
+      "Compile evidence",
+      "MCP"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

@@ -203,5 +203,52 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "monkeymode",
+    "name": "MonkeyMode",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Agent-neutral game development workflow skills with engine adapters and explicit verification levels.",
+    "detail": "The pinned author documentation describes a Claude Code plugin marketplace and AGENTS.md-compatible agents, 53 core workflow skills and four adapters for Godot, Unity, Unreal and Bevy. It organizes design briefs, game design, story planning, implementation, review, playtest plans and retrospectives with verification levels. Exact author CI passed three jobs: Ubuntu and Windows Python script tests and setup smoke, plus release scrub, offline plugin manifest checks and README parity. This is not a live validation of any of the four game engines or evidence of finished games. MIT covers the original software, not all downstream game assets. No plugin, agent workflow, engine or media was executed or accessed.",
+    "url": "https://github.com/AidenKim923/MonkeyMode",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/AidenKim923/MonkeyMode/tree/baeef399c3458b7f649ca6ca3064479f9925c598"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/AidenKim923/MonkeyMode/blob/baeef399c3458b7f649ca6ca3064479f9925c598/README.md"
+      },
+      {
+        "label": "Original software license",
+        "url": "https://github.com/AidenKim923/MonkeyMode/blob/baeef399c3458b7f649ca6ca3064479f9925c598/LICENSE"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/AidenKim923/MonkeyMode/actions/runs/49572077248"
+      }
+    ],
+    "tags": [
+      "Agent skills",
+      "Cross-engine workflow",
+      "Verification levels",
+      "Playtest planning"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

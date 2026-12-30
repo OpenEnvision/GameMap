@@ -741,5 +741,281 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "witness-gameplay-verifier",
+    "name": "Witness",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Engine-portable gameplay verification through fixed-step input, state assertions and deterministic replay adapters.",
+    "detail": "Author v0.7.23 exposes cooperative in-game adapters for fixed-step input, state and render snapshots, temporal assertions and replay diagnostics. Reset and scratch behavior must be correctly implemented; privileged state and explicit call hooks are not normal player input, and the system is not an OS sandbox or shipping-build proof. Eleven exact author push workflows completed successfully, including cross-platform core, Chromium and Godot headless tests; Unity shared-core C# compile floor only, explicitly never run inside Unity. Author agent examples are anecdotal; emulated browser profiles are not real mobile hardware. MIT original software, external game/media/model/dependency rights separate. No code, model, game, media or runtime was used.",
+    "url": "https://github.com/Josh17400/witness",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/Josh17400/witness/tree/ba89338f54bdc576008ab290073b6a4c9f3c1d1d"
+      },
+      {
+        "label": "MIT original code license",
+        "url": "https://github.com/Josh17400/witness/blob/ba89338f54bdc576008ab290073b6a4c9f3c1d1d/LICENSE"
+      },
+      {
+        "label": "Protocol contract",
+        "url": "https://github.com/Josh17400/witness/blob/ba89338f54bdc576008ab290073b6a4c9f3c1d1d/docs/PROTOCOL.md"
+      },
+      {
+        "label": "Author playtest documentation",
+        "url": "https://github.com/Josh17400/witness/blob/ba89338f54bdc576008ab290073b6a4c9f3c1d1d/docs/PLAYTEST.md"
+      },
+      {
+        "label": "Author package manifest",
+        "url": "https://github.com/Josh17400/witness/blob/ba89338f54bdc576008ab290073b6a4c9f3c1d1d/package.json"
+      },
+      {
+        "label": "Exact author core CI",
+        "url": "https://github.com/Josh17400/witness/actions/runs/46141948129"
+      },
+      {
+        "label": "Exact author JavaScript CI",
+        "url": "https://github.com/Josh17400/witness/actions/runs/46141948102"
+      },
+      {
+        "label": "Exact author Godot CI",
+        "url": "https://github.com/Josh17400/witness/actions/runs/46141948138"
+      },
+      {
+        "label": "Exact author C# CI",
+        "url": "https://github.com/Josh17400/witness/actions/runs/46141948053"
+      }
+    ],
+    "tags": [
+      "Gameplay verification",
+      "Deterministic replay",
+      "Runtime instrumentation",
+      "State assertions"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "blueprint-bin",
+    "name": "Blueprint Bin",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Source-linked engineering guides and comparison packs for agent-assisted game development.",
+    "detail": "The author organizes game-engine techniques into goals, implementations and coordinated packs, with pinned upstream citations, mechanism descriptions, validation plans and agent MCP/CLI queries. The documentation explicitly says the pipeline uses model-written and model-audited guides without human review; source citation checks do not prove guide completeness or correctness of a game implementation. Exact author CI passed npm tests (offline using fake GitHub and scripted model), build and deployment, not real downstream gameplay or implementation tests. Original code is MIT; Blueprint Bin writing and illustrations under content/ are CC BY 4.0, separate upstream projects retain their own licenses. No guides were executed, upstream code or media reproduced, or remote MCP used.",
+    "url": "https://github.com/portons/blueprintbin",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/portons/blueprintbin/tree/09356f3486cb1f120d1d42f5efbc9b27bd3542a7"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/portons/blueprintbin/blob/09356f3486cb1f120d1d42f5efbc9b27bd3542a7/README.md"
+      },
+      {
+        "label": "Original software license",
+        "url": "https://github.com/portons/blueprintbin/blob/09356f3486cb1f120d1d42f5efbc9b27bd3542a7/LICENSE"
+      },
+      {
+        "label": "Blueprint Bin own content CC BY 4.0",
+        "url": "https://github.com/portons/blueprintbin/blob/09356f3486cb1f120d1d42f5efbc9b27bd3542a7/CONTENT-LICENSE.md"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/portons/blueprintbin/actions/runs/52756824843"
+      }
+    ],
+    "tags": [
+      "Game engineering",
+      "Source provenance",
+      "Implementation comparison",
+      "MCP"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "ledge-godot-level-verifier",
+    "category": "production",
+    "type": "tool",
+    "summary": "Deterministic 2D level reachability solver, Godot scene import and input replay verification.",
+    "detail": "MIT Rust project contains no Godot engine code. Author DESIGN.md distinguishes its integer fixed-step solver physics from imported Godot CharacterBody2D behavior, measures template jump height against Godot 4.8 and reports input replay of a small four-coin Sky Climb fixture. Missing features such as acceleration, slopes, floor snapping and per-tile collision rotation limit fidelity; search caps return unknown and cannot prove arbitrary games unplayable. Exact CI success includes Windows/Linux golden, rendering, CLI/MCP/import smoke and macOS tests and WASM build; not independently ran solver, game or engine or accessed media. No claimed general benchmark or human play equivalence.",
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "name": "Ledge",
+    "collection": "tools",
+    "url": "https://github.com/mikamika06/ledge",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/mikamika06/ledge/tree/581865ad69faa8e51786c5ffcad7334cc2b1901a"
+      },
+      {
+        "label": "Original MIT software license",
+        "url": "https://github.com/mikamika06/ledge/blob/581865ad69faa8e51786c5ffcad7334cc2b1901a/LICENSE"
+      },
+      {
+        "label": "Ledge verification design and engine fixture",
+        "url": "https://github.com/mikamika06/ledge/blob/581865ad69faa8e51786c5ffcad7334cc2b1901a/DESIGN.md"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/mikamika06/ledge/actions/runs/52498750901"
+      }
+    ],
+    "tags": [
+      "2D platformer",
+      "Reachability",
+      "Replay",
+      "MCP"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "clockwork-tope-olajide",
+    "name": "Clockwork",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Browser-native game editor with explicit automated playtest phases and replay evidence.",
+    "detail": "Author documentation separates engine simulator preflight from browser play evidence. Kane CLI uses an immutable snapshot and approved phases, revision, seed and plan fingerprint; gameplay verdicts require matching observations and delivered input frames within a budget. Registered scenarios initialized before frame zero are test fixtures rather than ordinary initial play. Author reports one successful engine end-to-end replay and approved phase checks, but raw local evidence is not tracked and saved-test replay speedup is not measured. Original code MIT; optional Kane CLI and account/API access have separate requirements. No official release found and no CI, installation or execution independently verified.",
+    "url": "https://github.com/tope-olajide/clockwork",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/tope-olajide/clockwork/tree/5781dd6bed15dcb922d59007c882de5ad879a11a"
+      },
+      {
+        "label": "Pinned author LICENSE",
+        "url": "https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/LICENSE"
+      },
+      {
+        "label": "Pinned author docs/ai-play.md",
+        "url": "https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/docs/ai-play.md"
+      },
+      {
+        "label": "Pinned author docs/game-test-profiles.md",
+        "url": "https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/docs/game-test-profiles.md"
+      },
+      {
+        "label": "Pinned author docs/kane-proof.md",
+        "url": "https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/docs/kane-proof.md"
+      }
+    ],
+    "tags": [
+      "Playtesting",
+      "Replay evidence",
+      "Game editor"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "ohmygame-pythonotakus",
+    "name": "OhMyGame",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Game editor agent runtime with separate preview interaction and optional deterministic playtest capabilities.",
+    "detail": "Pinned author runtime documentation distinguishes editor MCP from game-use interaction in a named preview. Optional test-only serializable state, reset, seed and step capabilities must not replace ordinary gameplay. Blank-frame detection is a heuristic, not a semantic success test. Author notes that agent working-directory restriction is not an operating-system sandbox and enabled tools may run without an app approval prompt. Apache-2.0 original software; external model services, telemetry and third-party assets have independent terms. The pinned beta merge is not proof of a downloadable or tested release. No editor, account, model or test run.",
+    "url": "https://github.com/PythonOtakus/OhMyGame",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/PythonOtakus/OhMyGame/tree/c30bfabda86c27084128deca5bc4bd0d4e9983eb"
+      },
+      {
+        "label": "Pinned author LICENSE",
+        "url": "https://github.com/PythonOtakus/OhMyGame/blob/c30bfabda86c27084128deca5bc4bd0d4e9983eb/LICENSE"
+      },
+      {
+        "label": "Pinned author docs/runtime.md",
+        "url": "https://github.com/PythonOtakus/OhMyGame/blob/c30bfabda86c27084128deca5bc4bd0d4e9983eb/docs/runtime.md"
+      }
+    ],
+    "tags": [
+      "Game editor",
+      "Agent runtime",
+      "Playtest protocol"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "llamabrain-ai-test-harness",
+    "name": "AI Test Harness · LlamaBrain",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity-oriented developer QA architecture with correlated observations and state predicates.",
+    "detail": "Author README describes correlated MCP commands and results, predicate waits, a game host adaptation contract and development lifecycle traces. The developer console is a hard peer dependency; a standalone build is not established. An optional remote console is disabled by default and is not part of this source-only review. Original software MIT (Michael Tiller, 2026); v0.3.0 is an author-described version, not a verified release package. No independent CI or runtime, network connection, console activation or game execution.",
+    "url": "https://github.com/LlamaBrain/ai-test-harness",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/LlamaBrain/ai-test-harness/tree/cce27986869ebb88611aa8d50415b52f0a160f7e"
+      },
+      {
+        "label": "Pinned author LICENSE.md",
+        "url": "https://github.com/LlamaBrain/ai-test-harness/blob/cce27986869ebb88611aa8d50415b52f0a160f7e/LICENSE.md"
+      },
+      {
+        "label": "Pinned author README.md",
+        "url": "https://github.com/LlamaBrain/ai-test-harness/blob/cce27986869ebb88611aa8d50415b52f0a160f7e/README.md"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "QA",
+      "State observation"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

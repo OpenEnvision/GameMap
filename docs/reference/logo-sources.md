@@ -49,6 +49,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | GDevelop MCP | GDevelop | brand | [Primary source](https://gdevelop.io/features) | [Original image](https://gdevelop.io/download/GDevelop_press_kit.zip) | <code>logos/gdevelop-e35f00ddab8e.svg</code> |
 | MCP for Blender | Siddharth Ahuja / ahujasid | creator | [Primary source](https://github.com/ahujasid/mcp-for-blender) | [Original image](https://www.mcp-for-blender.com/favicons/apple-touch-icon.png) | <code>logos/mcp-for-blender-b5ad1a118cfb.png</code> |
 | PlayCanvas Editor MCP Server | PlayCanvas | brand | [Primary source](https://github.com/playcanvas/editor-mcp-server) | [Original image](https://developer.playcanvas.com/img/playcanvas.webp) | <code>logos/playcanvas-25e3a8736f77.webp</code> |
+| Biome libGDX MCP | German Krasnikov | creator | [Primary source](https://github.com/german-krasnikov/biome-libgdx-mcp/blob/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2/LICENSE) | No published project mark | Maintainer name only |
+| XUUnity MCP | Siarhei Khalandachou | creator | [Primary source](https://github.com/FoxsterDev/xuunity-mcp/blob/c4d8256f07d2118a14cf05f0c6ac8256704e57db/LICENSE) | No published project mark | Maintainer name only |
 | Godot Engine | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
 | Unity | Unity | brand | [Primary source](https://github.com/Unity-Technologies/2d-techdemos) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
 | Unreal Engine | Epic Games / Unreal Engine | brand | [Primary source](https://www.youtube.com/@UnrealEngine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
@@ -188,6 +190,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Godot GPUParticles2D | Godot Engine | creator | [Primary source](https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
 | GridLock | rt030627-rgb | creator | [Primary source](https://github.com/rt030627-rgb/gridlock-/blob/1be67565587f2899eeb9be9522f9565562ba920f/LICENSE) | No published project mark | Maintainer name only |
 | PolyPix64 | Ilyas Syaf | creator | [Primary source](https://github.com/ilyassyaf/polypix64/blob/2d8935aabf27f66b5f1d04bdb5b737022a00d3db/LICENSE) | No published project mark | Maintainer name only |
+| Rigby2D | jaisurya-dev-art | creator | [Primary source](https://github.com/jaisurya-dev-art/rigby2d/blob/60bbd6a070858fc81e3883ea8d541e40a32a5591/LICENSE-MIT) | No published project mark | Maintainer name only |
+| Aseprite MCP (Rust) | Çağatay Erkin Eren / Divyansh Singh | creator | [Primary source](https://github.com/asugan/aseprite-mcp-rust/blob/de3554d7e7aeb510146a67a075a4121cca726b6b/LICENSE) | No published project mark | Maintainer name only |
 | PixelLab AI Agent Toolkit | PixelLab | brand | [Primary source](https://www.pixellab.ai/mcp) | [Original image](https://avatars.githubusercontent.com/u/151592092?v=4) | <code>logos/pixellab-c3af2d8508f8.png</code> |
 | Agent Sprite Forge | 0x0funky | creator | [Primary source](https://github.com/0x0funky/agent-sprite-forge) | No published project mark | Maintainer name only |
 | LDtk · Turn a painted grid into tiles | Deepnight Games / LDtk | brand | [Primary source](https://ldtk.io/docs/general/auto-layers/) | [Original image](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
@@ -823,6 +827,12 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Godot MCP · satelliteoflove | satelliteoflove | creator | [Primary source](https://github.com/satelliteoflove/godot-mcp/blob/590017fb75e4bdc70e9508252bb90610c97ea9af/LICENSE) | No published project mark | Maintainer name only |
 | GameForge Harness | AlbusChen | creator | [Primary source](https://github.com/AlbusChen/GameForge-Harness/blob/7c2e63f374621d935349edca47f7c880c8b3d6a6/LICENSE) | No published project mark | Maintainer name only |
 | Unity Playtest Agent · masontmorris | masontmorris | creator | [Primary source](https://github.com/masontmorris/unity-playtest-agent/blob/5e7f2e5e03c9a099545568501de6c16065e1eb4b/LICENSE) | No published project mark | Maintainer name only |
+| Witness | Josh17400 | creator | [Primary source](https://github.com/Josh17400/witness/blob/ba89338f54bdc576008ab290073b6a4c9f3c1d1d/LICENSE) | No published project mark | Maintainer name only |
+| Blueprint Bin | Blueprint Bin contributors | creator | [Primary source](https://github.com/portons/blueprintbin/blob/09356f3486cb1f120d1d42f5efbc9b27bd3542a7/LICENSE) | No published project mark | Maintainer name only |
+| Ledge | Ledge contributors | creator | [Primary source](https://github.com/mikamika06/ledge/blob/581865ad69faa8e51786c5ffcad7334cc2b1901a/LICENSE) | No published project mark | Maintainer name only |
+| Clockwork | Temitope Olajide | creator | [Primary source](https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/LICENSE) | No published project mark | Maintainer name only |
+| OhMyGame | PythonOtakus | creator | [Primary source](https://github.com/PythonOtakus/OhMyGame/tree/c30bfabda86c27084128deca5bc4bd0d4e9983eb) | No published project mark | Maintainer name only |
+| AI Test Harness · LlamaBrain | Michael Tiller | creator | [Primary source](https://github.com/LlamaBrain/ai-test-harness/blob/cce27986869ebb88611aa8d50415b52f0a160f7e/LICENSE.md) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -851,6 +861,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Wharton Game Development Skillset | Wharton Generative AI Labs | creator | [Primary source](https://github.com/wharton-generative-ai-labs/gamedev-skillset/blob/2efa534f44d5fa8c7fd8d2b5abf4560cf89aa4f9/LICENSE) | No published project mark | Maintainer name only |
 | MAGA (Make Any Game Advanced) | Byungjun Kim (lidge-jun) and OpenGame contributors | creator | [Primary source](https://github.com/lidge-jun/maga/blob/c61bc83274566cb1323809eed9b258c0bb1be1a4/LICENSE) | No published project mark | Maintainer name only |
 | Godot Gamestudio | schmoenraad | creator | [Primary source](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/LICENSE) | No published project mark | Maintainer name only |
+| MonkeyMode | MonkeyMode contributors | creator | [Primary source](https://github.com/AidenKim923/MonkeyMode/blob/baeef399c3458b7f649ca6ca3064479f9925c598/LICENSE) | No published project mark | Maintainer name only |
 | CrazyGames | CrazyGames | brand | [Primary source](https://developer.crazygames.com/) | [Original image](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
 | Epic Games Store | Epic Games / Epic Games Store | brand | [Primary source](https://store.epicgames.com/en-US/distribution) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | GOG | GOG | brand | [Primary source](https://www.gog.com/pressroom/press-kit/) | [Original image](https://www.gog.com/pressroom/wp-content/uploads/2025/06/GOG_LOGO_DARK.png) | <code>logos/gog-e8ee9c8c97d9.png</code> |
@@ -1044,6 +1055,14 @@ The repository credits Siddharth Ahuja and states the community project is indep
 ### PlayCanvas Editor MCP Server
 
 The PlayCanvas Developer Site uses this icon to identify its engine and editor documentation.
+
+### Biome libGDX MCP
+
+Credit German Krasnikov as named in the pinned MIT software license. The Gradle Wrapper retains separate Apache-2.0 terms; no logo or media adopted.
+
+### XUUnity MCP
+
+Credit Siarhei Khalandachou named in the pinned MIT software license; no logo or external engine/media asset is adopted. Third-party engine and data rights are separate.
 
 ### Godot Engine
 
@@ -1600,6 +1619,14 @@ Credit rt030627-rgb as named in the pinned original MIT software license. Third-
 ### PolyPix64
 
 Credit Ilyas Syaf as named in the pinned original MIT software license. Third-party assets, models and service terms remain separate; no logo or reference asset is adopted.
+
+### Rigby2D
+
+Credit jaisurya-dev-art named in the pinned MIT license. Alternative Apache-2.0 source licensing, proprietary branding and separately licensed example assets are distinct; no logo adopted.
+
+### Aseprite MCP (Rust)
+
+Credit Çağatay Erkin Eren and Divyansh Singh as both named in the pinned MIT license; Aseprite is a separate product and no project logo or asset is adopted.
 
 ### PixelLab AI Agent Toolkit
 
@@ -4141,6 +4168,30 @@ Credit the repository maintainer AlbusChen and pinned original software license;
 
 Attribution follows the pinned original code license and repository maintainer; no project mark or asset is adopted.
 
+### Witness
+
+Credit Josh17400 as named in the pinned original MIT software license. External game content, dependencies, media and model rights remain separate; no logo or reference asset is adopted.
+
+### Blueprint Bin
+
+Credit the Blueprint Bin contributors named in the pinned MIT code license. Blueprint Bin content CC BY 4.0 and cited upstream licenses remain separate; no logo/illustration adopted.
+
+### Ledge
+
+Credit Ledge contributors named in the pinned MIT software license; no logo or external engine/media asset is adopted. Third-party engine and data rights are separate.
+
+### Clockwork
+
+Credit Temitope Olajide as named MIT copyright holder. Original software license and third-party dependencies/services are separate. No logo or asset adopted.
+
+### OhMyGame
+
+Credit PythonOtakus as public repository maintainer handle only; generic Apache license text contains no named copyright holder. Original software license and third-party dependencies/services are separate. No logo or asset adopted.
+
+### AI Test Harness · LlamaBrain
+
+Credit Michael Tiller as named MIT copyright holder. Original software license and third-party dependencies/services are separate. No logo or asset adopted.
+
 ### SWE-Game
 
 The paper credits Shanghai Jiao Tong University alongside five other institutions. This mark comes from the university website and identifies one participating institution.
@@ -4252,6 +4303,10 @@ Attribution follows the pinned author repository and original code license; no p
 ### Godot Gamestudio
 
 Credit repository maintainer schmoenraad; the generic Apache-2.0 license does not identify a holder. No logo or reference asset is adopted.
+
+### MonkeyMode
+
+Credit the MonkeyMode contributors named in the pinned MIT license; project marks and assets are not adopted.
 
 ### CrazyGames
 

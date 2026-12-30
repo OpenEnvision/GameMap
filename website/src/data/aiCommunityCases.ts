@@ -57038,4 +57038,230 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "louna-quel-chantier",
+    "title": "Louna, quel chantier!",
+    "description": "A fictional clay-style room minigame collection with six challenges and cartoon characters. Conservatively classified as planar primary interaction with 3D presentation.",
+    "engine": "Three.js",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The author reports Claude and ChatGPT support for scenario and levels, and ChatGPT assistance with programming, 3D modeling and animation.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://guirune.itch.io/louna-quel-chantier",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Louna, quel chantier!",
+      "url": "https://guirune.itch.io/louna-quel-chantier",
+      "kind": "source",
+      "note": "Actual fictional clay-style room minigame with cartoon person and animal, stage 2, progress 2/5, timer 0:08, active interaction marker and meter. Exact input and game version unknown; no completion or independent play claim. No real renovation or animal handling guidance. HTML5 author listing only; no independent runtime, package download, login or audio/video acquisition."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://guirune.itch.io/louna-quel-chantier",
+      "scope": "unverified-project",
+      "note": "Author-published original gallery image. Author credits Three.js r187 and Claymation; component rights separate, code/assets and image reuse rights unknown; no wider license inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://guirune.itch.io/louna-quel-chantier",
+      "note": "The author reports Claude and ChatGPT support for scenario and levels, and ChatGPT assistance with programming, 3D modeling and animation."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "louna-quel-chantier",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "d9ab5623c5d416bcdde3d947cf7d00953e5656dc1090487415414f71086ae784",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "brix-blast-akachanovgames",
+    "title": "Brix Blast",
+    "description": "A fictional spatial color-matching puzzle based on rotating stacked toy blocks and partially filling matching trays, with a collection of virtual models.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author selects AI-assisted code, graphics and sounds categories; model and exact contribution are not disclosed.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://akachanovgames.itch.io/brix-blast",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Brix Blast",
+      "url": "https://akachanovgames.itch.io/brix-blast",
+      "kind": "source",
+      "note": "Actual Level 14 puzzle with a stack of colored interlocking-style toy blocks, two reserve slots and partly filled color trays. Exact input, game build and capture mode unknown; no claimed solution, completion, ad interaction or brand affiliation. Author HTML5 listing only; no independent runtime, package download, login or audio/video acquisition."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://akachanovgames.itch.io/brix-blast",
+      "scope": "unverified-project",
+      "note": "Author-published original gallery image; game, assets and screenshot reuse rights unknown, no wider license or toy brand affiliation inferred. No advertisement, audio or game runtime accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://akachanovgames.itch.io/brix-blast",
+      "note": "Author selects AI-assisted code, graphics and sounds categories; model and exact contribution are not disclosed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "brix-blast-akachanovgames",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "d9ab5623c5d416bcdde3d947cf7d00953e5656dc1090487415414f71086ae784",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "turnfall-rociiu",
+    "title": "Turnfall",
+    "description": "A fictional spatial block puzzle where level orientation changes the virtual gravity and extends a box-pushing concept into three-dimensional chambers. The author describes 54 handcrafted levels.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Author selects AI-assisted code, graphics, sounds and text categories; exact model and contribution are not disclosed.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://rociiu.itch.io/turnfall",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Turnfall",
+      "url": "https://rociiu.itch.io/turnfall",
+      "kind": "source",
+      "note": "Actual initial fictional Gimbal 01 spatial puzzle chamber, a block-like character, orange outlined target and active game HUD showing moves 0. No observed solver/result/test; exact input and build unknown, no successful input or solution claim, no actual machinery or logistics advice. Author HTML5 listing only; no independent runtime, package download, login or audio/video acquisition."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://rociiu.itch.io/turnfall",
+      "scope": "unverified-project",
+      "note": "Author-published original gallery image; game, assets and screenshot reuse rights unknown. No solver, audio, runtime or actual mechanical systems accessed."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://rociiu.itch.io/turnfall",
+      "note": "Author selects AI-assisted code, graphics, sounds and text categories; exact model and contribution are not disclosed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "turnfall-rociiu",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "d9ab5623c5d416bcdde3d947cf7d00953e5656dc1090487415414f71086ae784",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "kasane-believee",
+    "title": "KASANE (Cube Labyrinth)",
+    "description": "A single-player virtual marble maze prototype, with five stages from one to three layers, spatial maze traversal, stage unlocks and time records. Author reports normal-control completion of all stages in desktop Chrome; this is not independently tested.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator reports generative-AI (LLM) assistance with programming, 3D model-generation scripts, synthesized effects, listing text and cover SVG; original maze and model scripts. Specific model undisclosed.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://believee.itch.io/kasane-cube",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: KASANE (Cube Labyrinth)",
+      "url": "https://believee.itch.io/kasane-cube",
+      "kind": "source",
+      "note": "Genuine active fictional marble puzzle: gold ball inside a transparent single-floor maze in stage 1 of 5, top view, elapsed game time 00:31.5, objective panel and minimap. The author describes later multilayer spatial stages; this screenshot is not a multilayer level. Exact historical capture input and build unknown; no solution, independent runtime or game completion claim; no practical physics advice. Author HTML5 prototype listing only; author-reported completion with normal desktop Chrome controls is not our result. No independent runtime, package download, login or audio/video acquisition."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://believee.itch.io/kasane-cube",
+      "scope": "unverified-project",
+      "note": "Creator-published gallery image. The author identifies the screenshots as actual gameplay and distinguishes the illustrated cover; game, asset and image-reuse rights unknown; no license inferred."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://believee.itch.io/kasane-cube",
+      "note": "The creator reports generative-AI (LLM) assistance with programming, 3D model-generation scripts, synthesized effects, listing text and cover SVG; original maze and model scripts. Specific model undisclosed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "kasane-believee",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "d9ab5623c5d416bcdde3d947cf7d00953e5656dc1090487415414f71086ae784",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "loop-box-gozoho",
+    "title": "LOOP BOX",
+    "description": "Free single-player virtual marble-machine puzzle and creative sandbox with 17 parts, 10 marble challenges and 10 adventure-route stages according to the creator. The author distinguishes gallery v1.1.0 from current v1.1.3 listing.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator reports AI-assisted programming and text; specific model not disclosed.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional active game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://gozoho.itch.io/loop-box",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: LOOP BOX",
+      "url": "https://gozoho.itch.io/loop-box",
+      "kind": "source",
+      "note": "Genuine active fictional spatial marble puzzle with brightly colored track pieces, white balls, part inventory and Running measurement HUD showing 17.8 seconds remaining and 11 percent progress. Exact historical capture input unknown; no solution or independent runtime/completion claim. No practical engineering guidance. Free author HTML5 game listing; the screenshot is explicitly from v1.1.0, current listing v1.1.3. No independent runtime, package download, login or audio/video acquisition."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://gozoho.itch.io/loop-box",
+      "scope": "unverified-project",
+      "note": "Creator-published actual game screenshot explicitly from v1.1.0; listing now v1.1.3. Author permits gameplay videos and reviews subject to third-party terms, not redistribution of game files or extracted assets; no wider still-image reuse grant inferred. Game/asset/still-image rights otherwise unknown."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://gozoho.itch.io/loop-box",
+      "note": "The creator reports AI-assisted programming and text; specific model not disclosed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "loop-box-gozoho",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "d9ab5623c5d416bcdde3d947cf7d00953e5656dc1090487415414f71086ae784",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

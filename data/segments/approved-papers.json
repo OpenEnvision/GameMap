@@ -74879,5 +74879,1364 @@
         "Foot sliding, jitter, diversity and UI limits remain; contact stabilization is planned. Original framework MIT; exact commit push CI not found and complete build availability not established. AI4Animation, motion capture data, dependencies and assets have independent terms. No program, source build or independent production reproduction."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2606-06565",
+    "title": "AI Level of Detail: Distance-Aware ML Model Precision Selection for Real-Time Human Motion Prediction in Games",
+    "description": "Proposes camera-distance-dependent selection of quantized motion prediction model variants.",
+    "authors": "Mathew Varghese",
+    "year": 2026,
+    "publication": "SIGGRAPH Technical Workshops 2026; arXiv v1 (2026-06-04)",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Character animation",
+      "Model quantization",
+      "Level of detail"
+    ],
+    "url": "https://arxiv.org/abs/2606.06565v1",
+    "arxivId": "2606.06565",
+    "doi": "10.1145/3799828.3816004",
+    "pdfUrl": "https://arxiv.org/pdf/2606.06565v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2606.06565v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript or institutional report",
+        "url": "https://arxiv.org/html/2606.06565v1"
+      }
+    ],
+    "classification": "CPU inference and visual proxy study; no implemented runtime selector or game-engine validation.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "unverified",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional report",
+          "url": "https://arxiv.org/html/2606.06565v1"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1145/3799828.3816004"
+        }
+      ],
+      "notes": [
+        "Paper CC BY-NC-ND 4.0. Author CPU-only ONNX experiment on i7-14650HX, batch eight and ten runs: FP32 70.67 ms, FP16 46.13 ms, INT8 7.22 ms. Relative L2 differences 0.000783 and 0.1168 are versus FP32, not ground-truth pose error. Fifteen participants viewed scaled skeleton animation as a distance proxy, not a rendered game.",
+        "Runtime selector and 25/75 m thresholds are proposed, not implemented in an engine; GPU performance, actual rendering frame rate and gameplay quality are not established. No author code or model/data rights confirmed, no independent run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2404-15121",
+    "title": "Taming Diffusion Probabilistic Models for Character Control",
+    "description": "Uses conditional autoregressive diffusion and trajectory extension for interactive character control and style switching.",
+    "authors": "Rui Chen, Mingyi Shi, Shaoli Huang, Ping Tan, Taku Komura, Xuelin Chen",
+    "year": 2024,
+    "publication": "SIGGRAPH 2024 Conference Papers; arXiv v1 (2024-04-23)",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Diffusion motion control",
+      "Character locomotion",
+      "Style switching"
+    ],
+    "url": "https://arxiv.org/abs/2404.15121v1",
+    "arxivId": "2404.15121",
+    "doi": "10.1145/3641519.3657440",
+    "pdfUrl": "https://arxiv.org/pdf/2404.15121v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2404.15121v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript or institutional report",
+        "url": "https://arxiv.org/html/2404.15121v1"
+      }
+    ],
+    "classification": "Prototype character locomotion control; not general scene interaction or verified cross-device performance.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Pinned author partial source",
+          "url": "https://github.com/AIGAnimation/CAMDM/tree/f4419ea01d7c8e844948ef6df92f265ef5012aa9",
+          "kind": "partial",
+          "license": {
+            "status": "unspecified",
+            "name": "License not established"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://aiganimation.github.io/CAMDM/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional report",
+          "url": "https://arxiv.org/html/2404.15121v1"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1145/3641519.3657440"
+        },
+        {
+          "label": "Pinned author partial source",
+          "url": "https://github.com/AIGAnimation/CAMDM/tree/f4419ea01d7c8e844948ef6df92f265ef5012aa9"
+        },
+        {
+          "label": "Author project",
+          "url": "https://aiganimation.github.io/CAMDM/"
+        }
+      ],
+      "notes": [
+        "Paper CC BY-NC-ND 4.0. Authors report over four million 100STYLE frames, 20 hours training on A100, 20 MB model and RTX 3060 prototype above 60 fps; Table 5 inference times 6/8/13/25/47 ms for 2/4/8/16/32 steps respectively. Not whole-game performance; mobile costs and flat-ground training limit scope.",
+        "Pinned README declares Unity GPL-3 and remaining code Apache-2.0, with general inference TODO, but exact root LICENSE returned 404 and comprehensive license status was not established. No retry; Mixamo and 100STYLE rights separate. No source or model execution."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1111-cgf-15174",
+    "title": "PartwiseMPC: Interactive Control of Contact-Guided Motions",
+    "description": "Uses ordered sparse contact keyframes and partwise model predictive control for coordinated interactive motion.",
+    "authors": "Niloofar Khoshsiyar, Ruiyu Gou, Tianhong Zhou, Sheldon Andrews, Michiel van de Panne",
+    "year": 2024,
+    "publication": "Computer Graphics Forum 43(8), SCA 2024",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Contact-guided motion",
+      "Model predictive control",
+      "Interactive animation"
+    ],
+    "url": "https://doi.org/10.1111/cgf.15174",
+    "doi": "10.1111/cgf.15174",
+    "pdfUrl": "https://www.cs.ubc.ca/~van/papers/2024-partwiseMPC/2024-partwiseMPC.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Publisher citation",
+        "url": "https://doi.org/10.1111/cgf.15174"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript or institutional report",
+        "url": "https://www.cs.ubc.ca/~van/papers/2024-partwiseMPC/2024-partwiseMPC.pdf"
+      }
+    ],
+    "classification": "Contact-guided control research with partial upstream implementation, not verified production simulation.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author partial source",
+          "url": "https://github.com/google-deepmind/mujoco_mpc/tree/ff572a21e7c2bf9fda62e1862a758da7e9a8719b",
+          "kind": "partial",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0 (upstream framework code)",
+            "url": "https://github.com/google-deepmind/mujoco_mpc/blob/ff572a21e7c2bf9fda62e1862a758da7e9a8719b/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://www.cs.ubc.ca/~van/papers/2024-partwiseMPC/index.html"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional report",
+          "url": "https://www.cs.ubc.ca/~van/papers/2024-partwiseMPC/2024-partwiseMPC.pdf"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1111/cgf.15174"
+        },
+        {
+          "label": "Pinned author partial source",
+          "url": "https://github.com/google-deepmind/mujoco_mpc/tree/ff572a21e7c2bf9fda62e1862a758da7e9a8719b"
+        },
+        {
+          "label": "Author project",
+          "url": "https://www.cs.ubc.ca/~van/papers/2024-partwiseMPC/index.html"
+        },
+        {
+          "label": "Eurographics publication",
+          "url": "https://diglib.eg.org/items/43c70eb3-a2e4-49e3-9b2e-4f54d779db00"
+        },
+        {
+          "label": "Merged contact keyframe contribution",
+          "url": "https://github.com/google-deepmind/mujoco_mpc/pull/316"
+        },
+        {
+          "label": "Merged motion-strategy contribution",
+          "url": "https://github.com/google-deepmind/mujoco_mpc/pull/341"
+        }
+      ],
+      "notes": [
+        "Author manuscript indicates CC Attribution. In reported Figure 9 examples PartwiseMPC optimizes three motions better than baseline; the 15-rollout reach-target case succeeds while baseline fails. This is not a broad robustness guarantee. Moderate manual keyframe authoring takes 10–15 minutes, flexible timing reduces speed control, highly dynamic motion and locomotion remain limited.",
+        "Verified merged author PRs 316 and 341 in Apache-2.0 MuJoCo MPC are partial support only, not complete reproduced paper or engine frame rate. No source execution or asset/model access."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2605-13570",
+    "title": "Learning Local Constraints for Reinforcement-Learned Content Generators",
+    "description": "Learns local adjacency constraints to mask procedural level-generation actions while optimizing a global reward.",
+    "authors": "Debosmita Bhaumik, Julian Togelius, Georgios N. Yannakakis, Ahmed Khalifa",
+    "year": 2026,
+    "publication": "arXiv preprint v2 (2026-10-01)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Procedural level generation",
+      "Wave function collapse",
+      "Reinforcement learning"
+    ],
+    "url": "https://arxiv.org/abs/2605.13570v2",
+    "arxivId": "2605.13570",
+    "pdfUrl": "https://arxiv.org/pdf/2605.13570v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2605.13570v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript or institutional report",
+        "url": "https://arxiv.org/html/2605.13570v2"
+      }
+    ],
+    "classification": "Single-domain tile generation with simplified playability proxy, not real player evaluation.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "unverified",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional report",
+          "url": "https://arxiv.org/html/2605.13570v2"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Authors report 12 configurations, five models each, five million timesteps and 100 sampled levels per model. Baseline WFC has under 2% simplified playability with multiple inputs, zero on single/diverse inputs; PCGRL 15%; hybrid sensitive to local pattern constraints. Eighteen-person image-only survey is not playtesting; one selected hybrid beats WFC on perceived playability.",
+        "Simplified domain excludes digging, enemies, gold ordering and deadlocks; diverse examples do not reliably blend styles. No linked original implementation established, no dataset/model rights inferred and no independent run."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-cog67430-2026-11778822",
+    "title": "Judging the Imitation Game: Exploring Creator Bias in VLM-Based PCG Level Evaluation",
+    "description": "Studies how creator labels affect vision-language-model ratings of procedural game levels.",
+    "authors": "Yucheon Park, Geum-Hwan Hwang, KyungJoong Kim",
+    "year": 2026,
+    "publication": "IEEE Conference on Games 2026 (September)",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Game evaluation",
+      "Vision-language judges",
+      "Creator bias"
+    ],
+    "url": "https://doi.org/10.1109/COG67430.2026.11778822",
+    "doi": "10.1109/COG67430.2026.11778822",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Publisher citation",
+        "url": "https://doi.org/10.1109/COG67430.2026.11778822"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript or institutional report",
+        "url": "https://scholar.gist.ac.kr/handle/local/35005"
+      }
+    ],
+    "classification": "Institutional abstract-level evidence about evaluator bias, not comprehensive validation of human-aligned judgments.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "unverified",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional report",
+          "url": "https://scholar.gist.ac.kr/handle/local/35005"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1109/COG67430.2026.11778822"
+        },
+        {
+          "label": "Author laboratory publications",
+          "url": "https://cilab.gist.ac.kr/hp/publications/"
+        },
+        {
+          "label": "Official conference accepted papers",
+          "url": "https://www.cog2026.org/acceptedpapers"
+        }
+      ],
+      "notes": [
+        "Author institution reports 60 gameplay videos over five subjective dimensions; inferred creator VLM ratings track human trends on three dimensions; challenge and frustration diverge. Explicit human-created labels inflate scores, including frustration; relative rankings mostly remain consistent. Creator belief can bias ratings. Abstract only, complete method and source not established; IEEE copyright 2026, no reuse grant. No video or independent model evaluation."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2605-27055",
+    "title": "Semantic-Aware Motion Encoding for Topology-Agnostic Character Animation",
+    "description": "Learns a topology-agnostic latent motion representation using semantic joint modulation.",
+    "authors": "Zongye Zhang, Yuzhuo Cui, Qingjie Liu, Yunhong Wang",
+    "year": 2026,
+    "publication": "arXiv v1 (2026-05-26); author reports ICML 2026 acceptance",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Motion representation",
+      "Topology-agnostic animation",
+      "Retargeting"
+    ],
+    "url": "https://arxiv.org/abs/2605.27055v1",
+    "arxivId": "2605.27055",
+    "pdfUrl": "https://arxiv.org/pdf/2605.27055v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2605.27055v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript or institutional report",
+        "url": "https://arxiv.org/html/2605.27055v1"
+      }
+    ],
+    "classification": "Cross-topology animation and qualitative cross-species retargeting research, not verified universal rig support.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author source",
+          "url": "https://github.com/zzysteve/SATA/tree/cbbca07f3a33c12294b7831e40207b78abd1acb7",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0 (original code)",
+            "url": "https://github.com/zzysteve/SATA/blob/cbbca07f3a33c12294b7831e40207b78abd1acb7/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional report",
+          "url": "https://arxiv.org/html/2605.27055v1"
+        },
+        {
+          "label": "Pinned author source",
+          "url": "https://github.com/zzysteve/SATA/tree/cbbca07f3a33c12294b7831e40207b78abd1acb7"
+        }
+      ],
+      "notes": [
+        "ArXiv non-exclusive distribution license. Authors report Table 6 RVQ text-motion FID 0.158 versus SAME 1.628 and top-3 retrieval 0.639 versus 0.554; GP error 0.0017 versus VAE 0.0014. Ten-percent data pretraining reduces rotation error by over 50%. Cross-species results qualitative only; physical plausibility and unfamiliar morphologies remain limited.",
+        "Pinned Apache-2.0 original source README describes training, inference and evaluation plus external submodules and explicit checkpoint/asset downloads. No model/data/asset rights established or independent run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2512-04487",
+    "title": "Controllable Long-term Motion Generation with Extended Joint Targets",
+    "description": "Combines conditional autoregressive motion generation, joint-wise attention and reference-guided feedback for extended goal sequences.",
+    "authors": "Eunjong Lee, Eunhee Kim, Sanghoon Hong, Eunho Jung, Jihoon Kim",
+    "year": 2026,
+    "publication": "WACV 2026; arXiv v1 (2025-12-04)",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Joint targets",
+      "Long-horizon motion",
+      "Motion stylization"
+    ],
+    "url": "https://arxiv.org/abs/2512.04487v1",
+    "arxivId": "2512.04487",
+    "pdfUrl": "https://arxiv.org/pdf/2512.04487v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2512.04487v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript or institutional report",
+        "url": "https://arxiv.org/html/2512.04487v1"
+      }
+    ],
+    "classification": "Long-horizon kinematic motion target study, without established physics or complete engine control.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author source",
+          "url": "https://github.com/CINEV/COMET/tree/c79fde9e885c49f60f4785aa1cbfb644c35ccb75",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT (original code)",
+            "url": "https://github.com/CINEV/COMET/blob/c79fde9e885c49f60f4785aa1cbfb644c35ccb75/LICENCE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://comet-proj.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional report",
+          "url": "https://arxiv.org/html/2512.04487v1"
+        },
+        {
+          "label": "Pinned author source",
+          "url": "https://github.com/CINEV/COMET/tree/c79fde9e885c49f60f4785aa1cbfb644c35ccb75"
+        },
+        {
+          "label": "Author project",
+          "url": "https://comet-proj.github.io/"
+        }
+      ],
+      "notes": [
+        "Paper CC BY-NC-SA 4.0. Table 1 single wrist success within 10 cm is 52.7% versus WANDR 32%; foot skating 14% versus reference-guided WANDR 8.9%. Table 2 six joints 68.87% success and 9.08 cm minimum distance; third sequential goal 86.27% versus WANDR 20.96%. Motion targets, not actual gameplay or collision validity.",
+        "Physics/contact and natural-language control are future work. Pinned MIT code names Markos Diomataris and Cinamon Inc.; original PyTorch inference, training and evaluation described. Model/data rights separate. No independent run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2607-20889",
+    "title": "Engine-Native Editable 3D World Reconstruction with Objects and Lighting",
+    "description": "Reconstructs editable structured 3D scenes with object components and parametric lighting in an engine-native representation.",
+    "authors": "Junhao Chen, Xinghao Chen, Henghaofan Zhang, Zihao Qiao, Saining Zhang, Yongzhi Li, Ruqi Huang, Sisi Li, Yimin Sheng, Jianyi Zhu, Hao Zhao",
+    "year": 2026,
+    "publication": "arXiv preprint v1 (2026-07-23)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Editable 3D scenes",
+      "Lighting reconstruction",
+      "Scene understanding"
+    ],
+    "url": "https://arxiv.org/abs/2607.20889v1",
+    "arxivId": "2607.20889",
+    "pdfUrl": "https://arxiv.org/pdf/2607.20889v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2607.20889v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript or institutional report",
+        "url": "https://arxiv.org/html/2607.20889v1"
+      }
+    ],
+    "classification": "UE5-centered reconstruction benchmark, not validated general engine production workflow.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://haidilao0328.github.io/Lumera/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "unverified",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional report",
+          "url": "https://arxiv.org/html/2607.20889v1"
+        },
+        {
+          "label": "Author project",
+          "url": "https://haidilao0328.github.io/Lumera/"
+        }
+      ],
+      "notes": [
+        "Paper CC BY-NC-SA 4.0. Author study uses 2,513 UE5 projects, 3.73 million components, 63 million instances, 102,600 lights and 95,100 views. Sanitized object results box mAP 0.1141, IoU 0.2472 and F 0.2762. Light scene recall 0.998 but individual-light F1 0.209 at 0.5 m, position error 0.261 m median and intensity Pearson r 0.628; other baselines stronger on relation/anchor metrics.",
+        "Unity/Godot generalization future work. Project-linked title accessible but no substantive extracted text; source and dataset rights not established. UE projects may carry restricted asset rights; manuscript placeholder venue/DOI not used. No program or dataset retrieved."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2502-21207",
+    "title": "ReConForM : Real-time Contact-aware Motion Retargeting for more Diverse Character Morphologies",
+    "description": "Adapts motion between varied character morphologies using sparse mesh landmarks and time-varying contact constraints.",
+    "authors": "Théo Cheynel, Thomas Rossi, Baptiste Bellot-Gurlet, Damien Rohmer, Marie-Paule Cani",
+    "year": 2025,
+    "publication": "Computer Graphics Forum 44(2); arXiv v1 (2025-02-28)",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Motion retargeting",
+      "Contact preservation",
+      "Morphology"
+    ],
+    "url": "https://arxiv.org/abs/2502.21207v1",
+    "arxivId": "2502.21207",
+    "doi": "10.1111/cgf.70028",
+    "pdfUrl": "https://arxiv.org/pdf/2502.21207v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2502.21207v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript or institutional report",
+        "url": "https://arxiv.org/html/2502.21207v1"
+      }
+    ],
+    "classification": "Contact-aware optimization study; real-time throughput does not prove low-latency game interaction.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "unverified",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional report",
+          "url": "https://arxiv.org/html/2502.21207v1"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1111/cgf.70028"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Author 41-point variant mean jerk 212.8 versus UE5 261.2; ground contact F1 0.925 versus UE5 0.573, but Mixamo 0.944 and foot-sliding F1 0.923 exceed variant 0.835. Three-second batches of about 75 frames trade latency for speed.",
+        "Morphology-related dynamics and radically different limb counts lack support; uneven-ground balance not guaranteed. No authoritative executable release verified, no independent run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2108-00056",
+    "title": "Procedural Generation of 3D Maps with Snappable Meshes",
+    "description": "Generates irregular 3D layouts by joining authored meshes under designer-defined connector compatibility constraints.",
+    "authors": "Rafael C. e Silva, Nuno Fachada, Diogo de Andrade, Nélio Códices",
+    "year": 2022,
+    "publication": "IEEE Access 10, 43093–43111; arXiv v3 (2022-04-21)",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "3D procedural maps",
+      "Modular geometry",
+      "Navigation validation"
+    ],
+    "url": "https://arxiv.org/abs/2108.00056v3",
+    "arxivId": "2108.00056",
+    "doi": "10.1109/ACCESS.2022.3168832",
+    "pdfUrl": "https://arxiv.org/pdf/2108.00056v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2108.00056v3"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript or institutional report",
+        "url": "https://arxiv.org/html/2108.00056v3"
+      }
+    ],
+    "classification": "Unity prototype and design case studies, not complete gameplay or general level-quality validation.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author source",
+          "url": "https://github.com/VideojogosLusofona/snappable-meshes-pcg/tree/0db0e31c242bfd3d91be71c10b5c3dae1e352480",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0 (original code)",
+            "url": "https://github.com/VideojogosLusofona/snappable-meshes-pcg/blob/0db0e31c242bfd3d91be71c10b5c3dae1e352480/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional report",
+          "url": "https://arxiv.org/html/2108.00056v3"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1109/ACCESS.2022.3168832"
+        },
+        {
+          "label": "Pinned author source",
+          "url": "https://github.com/VideojogosLusofona/snappable-meshes-pcg/tree/0db0e31c242bfd3d91be71c10b5c3dae1e352480"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Designer pins and colors constrain geometry compatibility; overlap and navigation metrics aid prototype validation. Greedy generation lacks backtracking/global planning and can produce dead ends; quality depends on building blocks. Author cases are not independent playthroughs.",
+        "Pinned Apache-2.0 Unity repo README distinguishes original v1 from v2 automatic metadata (different paper), and notes independent MIT editor plugins. Do not assign asset/mesh rights based on code license; no program run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2605-15497",
+    "title": "AnyAct: Towards Human Reenactment of Character Motion From Video",
+    "description": "Adapts motion from monocular nonhuman reference videos into editable human reenactment motions.",
+    "authors": "Liuhan Chen, Lei Zhong, Jiewei Wang, Qin Shuai, Li Yuan, Leidong Fan, Qing Li, Kanglin Liu",
+    "year": 2026,
+    "publication": "arXiv preprint v1 (2026-05-15)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Motion reenactment",
+      "Video-to-motion",
+      "Human motion"
+    ],
+    "url": "https://arxiv.org/abs/2605.15497v1",
+    "arxivId": "2605.15497",
+    "pdfUrl": "https://arxiv.org/pdf/2605.15497v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2605.15497v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript or institutional report",
+        "url": "https://arxiv.org/html/2605.15497v1"
+      }
+    ],
+    "classification": "Motion reenactment and perceptual study, not identity-preserving reconstruction or universal character control.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "unverified",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional report",
+          "url": "https://arxiv.org/html/2605.15497v1"
+        }
+      ],
+      "notes": [
+        "Paper CC BY-NC-ND 4.0. Authors used 50 participants, 30 videos and 4,500 votes; reenactment similarity and overall preference exceeded 70% against baselines. Other scores use Gemini-3, not ground truth. Rare prone/frog-like movements and fast repetitive multi-limb tracking can fail; mocap coverage limited. No verified code or reference video rights, no media access or independent run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2602-02334",
+    "title": "VQ-Style: Disentangling Style and Content in Motion with Residual Quantized Representations",
+    "description": "Separates motion style and content with residual vector quantization and swaps codes during inference for stylization.",
+    "authors": "Fatemeh Zargarbashi, Dhruv Agrawal, Jakob Buhmann, Martin Guay, Stelian Coros, Robert W. Sumner",
+    "year": 2026,
+    "publication": "Computer Graphics Forum; arXiv v2 (2026-02-26)",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Motion style transfer",
+      "Vector quantization",
+      "Motion representation"
+    ],
+    "url": "https://arxiv.org/abs/2602.02334v2",
+    "arxivId": "2602.02334",
+    "doi": "10.1111/cgf.70377",
+    "pdfUrl": "https://arxiv.org/pdf/2602.02334v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2602.02334v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript or institutional report",
+        "url": "https://arxiv.org/html/2602.02334v2"
+      }
+    ],
+    "classification": "Motion representation and stylization experiments, not validated game animation integration.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "unverified",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional report",
+          "url": "https://arxiv.org/html/2602.02334v2"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1111/cgf.70377"
+        }
+      ],
+      "notes": [
+        "ArXiv non-exclusive distribution license. Table 1 100STYLE test accuracy 83.20%, unseen 68.95%, content trajectory deviations 0.075/0.091 m. Table 2 test style accuracy 80.91% versus GenMoStyle 76.02%, but content error 0.029 versus 0.019 m. Dataset style labels ambiguous and foot sliding remains possible. No verified executable release, engine throughput or independent evaluation."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2308-12751",
+    "title": "Motion In-Betweening with Phase Manifolds",
+    "description": "Uses periodic motion phases, mixture-of-experts synthesis and bidirectional endpoint control for motion in-betweening.",
+    "authors": "Paul Starke, Sebastian Starke, Taku Komura, Frank Steinicke",
+    "year": 2023,
+    "publication": "ACM SIGGRAPH / Eurographics Symposium on Computer Animation 2023; Proc. ACM CGIT 6(2); arXiv v1",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Motion in-betweening",
+      "Phase manifolds",
+      "Animation authoring"
+    ],
+    "url": "https://arxiv.org/abs/2308.12751v1",
+    "arxivId": "2308.12751",
+    "doi": "10.1145/3606921",
+    "pdfUrl": "https://arxiv.org/pdf/2308.12751v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2308.12751v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript or institutional report",
+        "url": "https://arxiv.org/pdf/2308.12751#page=9"
+      }
+    ],
+    "classification": "Animation synthesis and small professional study, not general production-time or engine-runtime proof.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Pinned author partial source",
+          "url": "https://github.com/paulstarke/PhaseBetweener/tree/08a4ac546429adb4645003b3441d66ae7ac47959",
+          "kind": "partial",
+          "license": {
+            "status": "unspecified",
+            "name": "License not established"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional report",
+          "url": "https://arxiv.org/pdf/2308.12751#page=9"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1145/3606921"
+        },
+        {
+          "label": "Pinned author partial source",
+          "url": "https://github.com/paulstarke/PhaseBetweener/tree/08a4ac546429adb4645003b3441d66ae7ac47959"
+        },
+        {
+          "label": "Author user study",
+          "url": "https://arxiv.org/pdf/2308.12751#page=13"
+        }
+      ],
+      "notes": [
+        "Paper CC BY-NC-ND 4.0. Table 2 30-frame walking position error 9.61 versus 21.59 cm without bidirectional control. Table 5 study of two animators and three tasks reports running transition 5.24 hours versus 6.5 minutes with tool; small study not general production acceleration. Quadruped 90-frame L2P 0.87 versus Transformer 1.27.",
+        "Canonical public repo redirects former pauzii alias to paulstarke, pinned commit verified. Exact LICENSE returned 404 and was not retried; source license unestablished. No engine, data or program execution."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2205-02540",
+    "title": "Real-time Controllable Motion Transition for Characters",
+    "description": "Samples controllable transitions from a learned stochastic motion manifold under target-frame and duration constraints.",
+    "authors": "Xiangjun Tang, He Wang, Bo Hu, Xu Gong, Ruifan Yi, Qilong Kou, Xiaogang Jin",
+    "year": 2022,
+    "publication": "ACM Transactions on Graphics 41(4), SIGGRAPH 2022; arXiv v1 (2022-05-05)",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Motion transitions",
+      "Motion manifolds",
+      "Character animation"
+    ],
+    "url": "https://arxiv.org/abs/2205.02540v1",
+    "arxivId": "2205.02540",
+    "doi": "10.1145/3528223.3530090",
+    "pdfUrl": "https://arxiv.org/pdf/2205.02540v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2205.02540v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript or institutional report",
+        "url": "https://arxiv.org/html/2205.02540v1"
+      }
+    ],
+    "classification": "Real-time motion transition inference research, not whole-game rendering or guaranteed control.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "unverified",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author manuscript or institutional report",
+          "url": "https://arxiv.org/html/2205.02540v1"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1145/3528223.3530090"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Authors report average 2.1 ms per generated frame on RTX 2080, AMD 3950X and 32 GB memory; not rendering or game frame time. Lafan1 and Human3.6M evaluate held-out subject 5, training transitions 5–30 frames. Data coverage limits backward/unfamiliar motions; extreme endpoint attainment not guaranteed and lower-body diversity limited. No executable release verified and no independent run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-13254",
+    "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+    "description": "Evaluates repository generation from behavioral specifications using hidden tests linked to capabilities and public interfaces.",
+    "authors": "Chuan Xiao, Zhengbo Jiao, Yiming Cheng, Juanxi Tian, Weiwei Xu, Bingxiang He, Hongyu Xian, Zhikang Chen, Chenhang Cui, Rui Huang, Jiadong Hou, Zhiqian Li, Junming Liu, Tailai Chen, Yuxin Tang, Yanghao Zhou, Jiahao Ni, Yangfu Li, Yanhan Zhou, Chenyu Liu, Zijian Zhou, Kaijie Zhang, Weidong Tang, Xin Yan, Qinglong Wang, Tianle Pu, Lingxiao Jing, Bofan Zhu, Zifan Zhang, Tianyi Jiang, Baojie Wang, Haizhao Fan, Fushun Cui, Qinlei Xie, De Hua, Chenxu Zhang, Jianghan Shen, Haitian Li, Mingyu Luo, Shanyu Rong, Wanhua Li, Zhijiang Guo, Mouxiang Chen, Qi Wang, Jingyuan Zhang, Wei Wang, Bing Zhao",
+    "year": 2026,
+    "publication": "arXiv preprint v2 (2026-12-09; formerly SpecBench in v1)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Behavioral specifications",
+      "Repository generation",
+      "Hidden tests",
+      "Functional completion"
+    ],
+    "url": "https://arxiv.org/abs/2612.13254v2",
+    "arxivId": "2612.13254",
+    "pdfUrl": "https://arxiv.org/pdf/2612.13254v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2612.13254v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript and reported evaluation",
+        "url": "https://arxiv.org/html/2612.13254v2"
+      }
+    ],
+    "classification": "General software specification and verification benchmark relevant to game-development task design; not a game benchmark or engine evaluation.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Official author project",
+          "url": "https://openenvision.org/Spec2Repo/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "unverified",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.13254v2"
+        },
+        {
+          "label": "Official author project",
+          "url": "https://openenvision.org/Spec2Repo/"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Latest v2 supersedes same-ID v1 title SpecBench. Public arXiv author metadata lists all 47 contributors. Authors report 150 tasks across five languages, 16,597 tests and 1,962 capabilities. Six models under two scaffolds yield best functional completion rate 73.2% and fully resolved 8.7% (13/150). Sixty percent of labeled integration test failures occur despite passing prerequisite atomic tests. These are reported general-software results, not independently measured gameplay.",
+        "Five-stage specification/test pipeline includes reference pass, interface-only stub fail, human/static review and deliberate deviations from upstream behavior; finite tests and recall mitigations do not guarantee full correctness or absence of memorization. Official project says code soon; no code or data license confirmed and no system was run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2610-13065",
+    "title": "TestSuiteBench: Coding Agents Struggle to Generate Strong Test Suites from Specifications",
+    "description": "Benchmarks specification-driven whole-application test generation using targeted single-requirement mutants.",
+    "authors": "Kazuki Egashira, Niels Mündler-Sasahara, Mark Niklas Müller, Martin Vechev",
+    "year": 2026,
+    "publication": "arXiv preprint v1 (2026-10-09)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Test generation",
+      "Mutation testing",
+      "Behavioral specifications"
+    ],
+    "url": "https://arxiv.org/abs/2610.13065v1",
+    "arxivId": "2610.13065",
+    "pdfUrl": "https://arxiv.org/pdf/2610.13065v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2610.13065v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript and reported evaluation",
+        "url": "https://arxiv.org/html/2610.13065v1"
+      }
+    ],
+    "classification": "General software test adequacy research relevant to game task negative controls; not a game QA benchmark.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project link",
+          "url": "https://testsuitebench.com"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "unverified",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2610.13065v1"
+        },
+        {
+          "label": "Author project link",
+          "url": "https://testsuitebench.com"
+        },
+        {
+          "label": "Author-linked repository (revision and license unverified)",
+          "url": "https://github.com/eth-sri/testsuitebench"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Authors report 165 open-source applications with author-refined specifications and an average of 74 mutants. Seventy-three percent killed by exactly one reference test and on average by only 0.2% of other tests. Frontier agent mutation scores remain below 60%, although 88% of their generated tests pass on reference implementations and generated implementations pass 82% of reference tests.",
+        "Mutants target sampled requirements, may favor narrow input triggering and are not the distribution of real faults. Specifications derived from tests are unusually detailed; reference behavior can encode design quirks. Author repo link appears in paper but connector compare returned action failed; stopped, no retry, source revision and rights unverified. No independent run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-16085",
+    "title": "Rethinking Mutation Testing When the Natural Language Specification Is the Program",
+    "description": "Mutates natural-language specification clauses and maps resulting test-detected changes back to requirements.",
+    "authors": "Jinhan Kim, Paolo Tonella",
+    "year": 2026,
+    "publication": "arXiv preprint v1 (2026-12-10)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Specification mutation",
+      "Test adequacy",
+      "Requirement coverage"
+    ],
+    "url": "https://arxiv.org/abs/2612.16085v1",
+    "arxivId": "2612.16085",
+    "pdfUrl": "https://arxiv.org/pdf/2612.16085v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2612.16085v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript and reported evaluation",
+        "url": "https://arxiv.org/html/2612.16085v1"
+      }
+    ],
+    "classification": "General software specification sensitivity analysis relevant to verifier design, not proof of correct gameplay or formal correctness.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Pinned author benchmark artifact",
+          "url": "https://github.com/dbr7/spec-mutation-artifact-public/tree/242e9bcf5bf5f868a6ae496a66fbf04bc4e5e528",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "License not established"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "unverified",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.16085v1"
+        },
+        {
+          "label": "Pinned author benchmark artifact",
+          "url": "https://github.com/dbr7/spec-mutation-artifact-public/tree/242e9bcf5bf5f868a6ae496a66fbf04bc4e5e528"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Authors evaluate 207 reference-valid LiveCodeBench and HumanEval+ tasks, 1,930 clauses and 4,090 evaluable specification mutants; 1,562 killed. Mean grounding ratio 92.0%, specification coverage 39.4%. Many survivors indicate generator insensitivity or redundant context rather than inadequate tests.",
+        "Metrics measure sensitivity, not correctness; clause extraction, mutation operators and equivalent/redundant mutations limit interpretation. No repository-scale game-engine study. Public author artifact ref verified, exact LICENSE 404 and not retried; reuse rights not established. No tests, data or code run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2609-38335",
+    "title": "E2E-SWE: Benchmarking LLMs on Building Working Codebases from Scratch",
+    "description": "Measures end-to-end codebase creation from natural-language specifications using separate installation and hidden verification.",
+    "authors": "Hantian Ding, Chloe Bi, Jiacheng Zhu, John Yang, Matt Deitke, Pengcheng Yin, Zijian Wang, Rui Hou",
+    "year": 2026,
+    "publication": "arXiv preprint v1 (2026-09-29)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Repository generation",
+      "Artifact verification",
+      "Hidden tests",
+      "Clean installation"
+    ],
+    "url": "https://arxiv.org/abs/2609.38335v1",
+    "arxivId": "2609.38335",
+    "pdfUrl": "https://arxiv.org/pdf/2609.38335v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2609.38335v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript and reported evaluation",
+        "url": "https://arxiv.org/html/2609.38335v1"
+      }
+    ],
+    "classification": "General software artifact-delivery benchmark relevant to game build verification, not a game-engine benchmark.",
+    "access": {
+      "codeStatus": "restricted",
+      "repositories": [
+        {
+          "label": "Pinned author benchmark artifact",
+          "url": "https://github.com/facebookresearch/E2E-SWE/tree/e696e96cb0f024d3231a9c1a41527c016d872f36",
+          "kind": "implementation",
+          "license": {
+            "status": "restricted",
+            "name": "CC BY-NC 4.0 (repository license; not an open-source software license)",
+            "url": "https://github.com/facebookresearch/E2E-SWE/blob/e696e96cb0f024d3231a9c1a41527c016d872f36/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2609.38335v1"
+        },
+        {
+          "label": "Pinned author benchmark artifact",
+          "url": "https://github.com/facebookresearch/E2E-SWE/tree/e696e96cb0f024d3231a9c1a41527c016d872f36"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0; pinned repository LICENSE CC BY-NC 4.0 is separate and noncommercial. Authors report 186 whole-repository tasks across 11 languages, 13 models, pass@1 11.7–67.7%; README says four-run averages. Separate verifier checks all hidden tests after installation; pinned README states Harbor 0.22.0 needs a one-line verifier test-upload patch or every task scores zero.",
+        "Public upstream source may be memorized; authors observe over 75% code containment on up to 13 tasks per model using 12-gram metric, not proof of copying. Author host/sandbox boundary and offline conditions are not independently verified; original code license does not grant upstream task/data rights. No installation, model or verifier execution."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2604-12268",
+    "title": "CodeSpecBench: Benchmarking LLMs for Executable Behavioral Specification Generation",
+    "description": "Evaluates generated executable preconditions and postconditions against valid and invalid program behavior.",
+    "authors": "Zaoyu Chen, Jianbo Dai, Boyu Zhu, Jingdong Wang, Huiming Wang, Xin Xu, Haoyang Yuan, Zhijiang Guo, Xiao-Ming Wu",
+    "year": 2026,
+    "publication": "arXiv preprint v2 (2026-11-28)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Executable specifications",
+      "Test oracles",
+      "Preconditions and postconditions"
+    ],
+    "url": "https://arxiv.org/abs/2604.12268v2",
+    "arxivId": "2604.12268",
+    "pdfUrl": "https://arxiv.org/pdf/2604.12268v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2604.12268v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript and reported evaluation",
+        "url": "https://arxiv.org/html/2604.12268v2"
+      }
+    ],
+    "classification": "General executable specification generation research relevant to game verifier correctness, not a gameplay evaluation.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Pinned author benchmark artifact",
+          "url": "https://github.com/SparksofAGI/CodeSpecBench/tree/a6d0f47db68f9d37506bd5dc05c51b9bfb7b24b2",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "License not established"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "unverified",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2604.12268v2"
+        },
+        {
+          "label": "Pinned author benchmark artifact",
+          "url": "https://github.com/SparksofAGI/CodeSpecBench/tree/a6d0f47db68f9d37506bd5dc05c51b9bfb7b24b2"
+        }
+      ],
+      "notes": [
+        "Paper uses arXiv perpetual non-exclusive distribution license, not Creative Commons. Latest v2 authors report 15 models and best repository-level strict specification pass rate 20.2%. Curated valid/invalid cases and repository instrumentation approximate correctness and completeness; over-restrictive checks and untriggered hooks can distort results.",
+        "Finite tests permit unsound or incomplete specifications, scope is executable Python only and part of construction uses external online judge validation. No formal proof or game QA. Author-linked public source pin verified; LICENSE 404 and not retried. Software/data rights not established and no independent execution."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-40075",
+    "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+    "description": "Evaluates human and AI systems under real-time visual control in short browser games, emphasizing the dependence of outcomes on the agent harness.",
+    "authors": "Hui Kang Tong, Thinh Nguyen, Nguyen Anh Nhat, Vincent (Huy) Nguyen, Sahil Dua",
+    "year": 2026,
+    "publication": "arXiv v1 (2026-12-23)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "foundation"
+    ],
+    "topics": [
+      "Game-playing agents",
+      "Real-time evaluation",
+      "Agent harnesses"
+    ],
+    "url": "https://arxiv.org/abs/2612.40075v1",
+    "arxivId": "2612.40075",
+    "doi": "10.48550/arXiv.2612.40075",
+    "pdfUrl": "https://arxiv.org/pdf/2612.40075v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2612.40075v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript and reported evaluation",
+        "url": "https://arxiv.org/html/2612.40075v1"
+      }
+    ],
+    "classification": "Game-playing evaluation benchmark, not spec-to-game generation or independent playability certification.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Pinned author benchmark source",
+          "url": "https://github.com/gstar-2026-team-project/QuickGameBench/tree/54a3e19091bd539eba7ff1c1d21a612bc5a68b5a",
+          "kind": "benchmark",
+          "license": {
+            "status": "unspecified",
+            "name": "README declares CC BY 4.0 except third-party material; OSI software license status not established",
+            "url": "https://github.com/gstar-2026-team-project/QuickGameBench/blob/54a3e19091bd539eba7ff1c1d21a612bc5a68b5a/README.md"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project",
+          "url": "https://quickgamebench.com/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.40075v1"
+        },
+        {
+          "label": "Pinned author benchmark repository",
+          "url": "https://github.com/gstar-2026-team-project/QuickGameBench/tree/54a3e19091bd539eba7ff1c1d21a612bc5a68b5a"
+        },
+        {
+          "label": "Author Harbor dataset metadata only",
+          "url": "https://hub.harborframework.com/orgs/gstar-2026-team-project/datasets/quick-game-bench"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Author main benchmark contains 20 games; 18 AI systems × 60 trials = 1080 runs; five people × 20 = 100 runs. Reported mean human normalized score 0.793, 72/100 cleared; live video desktop system 0.605, 31/60 cleared, versus an agent harness using same named model 0.018. These are systems/harness results, not a causal estimate of intrinsic model ability. API/local runs scored at most 0.126.",
+        "Section 5.4 author reports held-out baseline 0.117 versus best variant 0.115, paired difference −0.002 with CI [−0.042,0.036]. Text describing 10 training and 14 held-out games differs from main 20-game description; do not combine protocols or imply unseen transfer. Small human sample, proprietary harness/cost/latency/isolation details not independently verified.",
+        "Repository and public dataset metadata are access evidence only. No human logs, replay, data, code execution or independent score reproduction. No separate resource records for these links."
+      ]
+    }
   }
 ]

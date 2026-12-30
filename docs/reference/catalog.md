@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **822 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **833 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -26,12 +26,12 @@ This catalog lists **822 resources** across game engines, assets, coding agents,
 ## Contents
 
 - [1. Coding agents](#agents) — 26 resources
-- [2. Engine & creation MCP servers](#engine-mcp) — 14 resources
+- [2. Engine & creation MCP servers](#engine-mcp) — 16 resources
 - [3. Engines & rendering](#engines) — 132 resources
-- [4. 2D art & sprites](#2d) — 323 resources
+- [4. 2D art & sprites](#2d) — 325 resources
 - [5. 3D assets & animation](#3d) — 161 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 99 resources
+- [7. Game creation & design](#production) — 106 resources
 - [8. Publishing](#publishing) — 27 resources
 
 <a id="agents"></a>
@@ -292,6 +292,8 @@ Tags: `Agent Canvas` · `Environments` · `Multi-agent` · `Open source` · `Orc
 | [GDevelop MCP](https://wiki.gdevelop.io/gdevelop5/interface/ai/mcp/) | Create scenes, place instances, add event logic and run gameplay tests in the GDevelop desktop editor. | Tools & platforms | Coding / Scenes / Testing / Shipping |
 | [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) | A Blender add-on and MCP server for agent-driven modeling, materials, Python execution, and visual feedback. | Tools & platforms | Coding / Assets / Scenes / Testing |
 | [PlayCanvas Editor MCP Server](https://developer.playcanvas.com/user-manual/editor/mcp-server/) | Connect an AI coding assistant to PlayCanvas Editor to edit scenes and check the running game. | Tools & platforms | Coding / Scenes / Testing |
+| [Biome libGDX MCP](https://github.com/german-krasnikov/biome-libgdx-mcp) · 2026 | Inspect and edit registered Scene2D and 3D objects in a running libGDX desktop game. | Tools & platforms | Coding / Scenes / Testing |
+| [XUUnity MCP](https://github.com/FoxsterDev/xuunity-mcp) · 2026 | Validation-first local Unity editor bridge for compilation, scene assertions and test evidence. | Tools & platforms | Coding / Scenes / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -379,6 +381,18 @@ Tags: `Community` · `Blender` · `MCP` · `Python` · `3D assets`. Source revie
 Run the official local MCP server from a supported client and connect it from a PlayCanvas Editor tab. Read and change scene entities, assets and scripts, then check the result in the viewport or a launched app. The connection uses the current Editor session and its project permissions. The official setup guide covers Codex, Claude Code, Claude Desktop and Cursor.
 
 Tags: `Official` · `PlayCanvas` · `MCP` · `Editor automation` · `Runtime verification`. Source reviewed: 2026-12-10. Further reading: [Open repository](https://github.com/playcanvas/editor-mcp-server) · [Published npm package](https://www.npmjs.com/package/@playcanvas/editor-mcp-server)
+
+**[Biome libGDX MCP](https://github.com/german-krasnikov/biome-libgdx-mcp)**
+
+The author documents libGDX 1.14.2 runtime instrumentation with local MCP and CLI, registered object reads, scene edits and framebuffer validation. Exact CI passed Python tests, compact catalog token-budget checks and runtime/desktop-fixture builds, not live integration. The separate author verification report on December 5, 2026 describes 26 Python and 21 JVM tests and 135 original tools plus 21 3D world tools exercised in native loopback and full-profile MCP stdio on macOS LWJGL3/JDK21. Other desktop platforms, mobile and web were not verified. Unregistered SpriteBatch drawing is not visible; 3D edits are in-memory and have no undo, and this is not a sandbox. MIT software and Apache-2.0 Gradle Wrapper licensing remain separate. No game, CLI, MCP, engine or media was run or accessed.
+
+Tags: `libGDX` · `Live state inspection` · `MCP` · `Scene2D` · `3D editing`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/german-krasnikov/biome-libgdx-mcp/tree/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2) · [Pinned author documentation](https://github.com/german-krasnikov/biome-libgdx-mcp/blob/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2/README.md) · [Original software license](https://github.com/german-krasnikov/biome-libgdx-mcp/blob/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2/LICENSE) · [Author live verification report](https://github.com/german-krasnikov/biome-libgdx-mcp/blob/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2/docs/verification.md) · [Exact author CI](https://github.com/german-krasnikov/biome-libgdx-mcp/actions/runs/52153127155)
+
+**[XUUnity MCP](https://github.com/FoxsterDev/xuunity-mcp)**
+
+MIT source-reviewed independent tool. Exact Integration Tests workflow passed offline Python/setup/manifest checks on Windows and Linux; release/discovery/site/deploy workflows also success. Author STATUS.md reports focused macOS Unity 6000.0.58f2 on one primary display: click 4/4, prefab 23/23, refresh 29/29, asynchronous interaction 4/4; remote Unity package CI explicitly waived for lack of runner license. Other Unity versions, OS/display combinations and built player coverage unproven. Metadata minimum 2021.3 is not a tested matrix; editor-only, not endorsed by Unity, author notes terms authorization not confirmed. No license workaround, live editor, native execution or media retrieval.
+
+Tags: `Unity` · `Editor QA` · `Compile evidence` · `MCP`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/FoxsterDev/xuunity-mcp/tree/c4d8256f07d2118a14cf05f0c6ac8256704e57db) · [Original MIT software license](https://github.com/FoxsterDev/xuunity-mcp/blob/c4d8256f07d2118a14cf05f0c6ac8256704e57db/LICENSE) · [Author verification scope and status](https://github.com/FoxsterDev/xuunity-mcp/blob/c4d8256f07d2118a14cf05f0c6ac8256704e57db/docs/reference/STATUS.md) · [Exact author CI](https://github.com/FoxsterDev/xuunity-mcp/actions/runs/52754286290)
 
 </details>
 
@@ -1502,6 +1516,8 @@ Tags: `Unity` · `URP` · `2D lighting` · `Sprites`. Source reviewed: 2026-12-0
 | [Godot GPUParticles2D](https://docs.godotengine.org/en/stable/tutorials/2d/particle_systems_2d.html) | Author a one-shot burst of GPU particles for a pickup, landing or impact in Godot. | Tools & platforms | Assets / Scenes |
 | [GridLock](https://github.com/rt030627-rgb/gridlock-) · 2026 | Deterministic pixel-art grid recovery, indexed palette cleanup and editable sprite export. | Tools & platforms | Assets / Testing |
 | [PolyPix64](https://github.com/ilyassyaf/polypix64) · 2026 | Asset-first pixel-art studio and manifest-driven sprite, tile and animation-event workflow. | Tools & platforms | Assets / Testing |
+| [Rigby2D](https://github.com/jaisurya-dev-art/rigby2d) · 2026 | 2D skeletal animation editor with cross-engine runtimes and optional MCP automation. | Tools & platforms | Assets / Testing |
+| [Aseprite MCP (Rust)](https://github.com/asugan/aseprite-mcp-rust) · 2026 | Agent-controlled Aseprite sprite editing, animation inspection and transactional export. | Tools & platforms | Assets / Testing |
 | [PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp) | Generates pixel characters, animation, and seamless tilesets through API and MCP tools. | Tools & platforms | Assets / Scenes |
 | [Cavern](https://github.com/challacade/cavern) · 2026 | Complete 2D adventure game in Lua and LÖVE2D with browser playability (149 GitHub stars; MIT code license). | Tools & platforms | Coding / Assets / Runtime AI / Shipping |
 | [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) · 2026 | Flagship open-source tactical roguelike dungeon crawler playable online via browser/SSH or desktop (C++, GPLv2+). | Tools & platforms | Coding / Runtime AI / Shipping |
@@ -1835,6 +1851,18 @@ Tags: `Pixel art` · `Indexed palettes` · `Spritesheets` · `Deterministic expo
 Author v1.12.1 describes a Rust studio, CLI and MCP with game.yaml manifest, generated asset cache, stable seeds and frame-event bindings for downstream Phaser/Godot. Asset manifests are not complete playable games. Exact author CI passed Web editor recovery and Rust unit/integration plus isolated release-binary tests on macOS, Windows and Linux. Author gallery reports local RTX 4060 laptop 8 GB generation, not part of independently reproduced model tests or GPU CI. Original MIT software, optional Krea 2 community-license restrictions, other model/LoRA/assets and service terms remain separate. No binary, model, data, audio, video, media or engine was retrieved or run.
 
 Tags: `Pixel art` · `Asset manifests` · `Animation events` · `Sprite production`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/ilyassyaf/polypix64/tree/2d8935aabf27f66b5f1d04bdb5b737022a00d3db) · [MIT original software license](https://github.com/ilyassyaf/polypix64/blob/2d8935aabf27f66b5f1d04bdb5b737022a00d3db/LICENSE) · [Cargo version manifest](https://github.com/ilyassyaf/polypix64/blob/2d8935aabf27f66b5f1d04bdb5b737022a00d3db/Cargo.toml) · [Exact author CI](https://github.com/ilyassyaf/polypix64/actions/runs/48961158689) · [Exact author release workflow](https://github.com/ilyassyaf/polypix64/actions/runs/48961228141)
+
+**[Rigby2D](https://github.com/jaisurya-dev-art/rigby2d)**
+
+This source-reviewed editor covers rigging, weighted meshes, constraints, animation timelines and game-engine runtime export. The author lists nine runtimes for Godot, Unity, Defold, Cocos Creator, Phaser, PixiJS, Ren'Py, JavaScript and Rust, and a separately installed optional MCP server, rather than requiring AI or generating media on its own. Exact author Website workflow passed npm tests, website/browser editor and docs build, and deployment; this does not independently establish frame parity in every named engine or a standalone native editor run. The original source is MIT OR Apache-2.0; project branding and mascots are proprietary, and separately identified DragonBones example files use CC BY-NC-SA 4.0. No installer, MCP, media, engine, or native runtime was used.
+
+Tags: `Skeletal animation` · `2D rigging` · `Cross-engine runtimes` · `Optional MCP`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/jaisurya-dev-art/rigby2d/tree/60bbd6a070858fc81e3883ea8d541e40a32a5591) · [Pinned author documentation](https://github.com/jaisurya-dev-art/rigby2d/blob/60bbd6a070858fc81e3883ea8d541e40a32a5591/README.md) · [Original software license](https://github.com/jaisurya-dev-art/rigby2d/blob/60bbd6a070858fc81e3883ea8d541e40a32a5591/LICENSE-MIT) · [Alternative Apache-2.0 license](https://github.com/jaisurya-dev-art/rigby2d/blob/60bbd6a070858fc81e3883ea8d541e40a32a5591/LICENSE-APACHE) · [Exact author CI](https://github.com/jaisurya-dev-art/rigby2d/actions/runs/52305286492)
+
+**[Aseprite MCP (Rust)](https://github.com/asugan/aseprite-mcp-rust)**
+
+The author documents 144 MCP tools, batched edits up to 128 operations, atomic file writes, visual and textual pixel inspection, animation continuity checks and sprite-sheet export. Exact author CI passed four jobs: Linux, macOS and Windows tests/Clippy/installer checks plus a Rust 1.89 all-targets compilation check; Linux only format checking. Hosted runners have no Aseprite, so the ignored real-Aseprite test was not run. The author reports development and testing against a Linux x86-64 Aseprite source-development build; real macOS and Windows Aseprite integration remains untested. MIT covers the MCP software, not the separate Aseprite application or any game output. No installer, executable, actual Aseprite, media or MCP was used.
+
+Tags: `Aseprite` · `Pixel art` · `Animation QA` · `Atomic export` · `MCP`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/asugan/aseprite-mcp-rust/tree/de3554d7e7aeb510146a67a075a4121cca726b6b) · [Pinned author documentation](https://github.com/asugan/aseprite-mcp-rust/blob/de3554d7e7aeb510146a67a075a4121cca726b6b/README.md) · [Original software license](https://github.com/asugan/aseprite-mcp-rust/blob/de3554d7e7aeb510146a67a075a4121cca726b6b/LICENSE) · [Exact author CI](https://github.com/asugan/aseprite-mcp-rust/actions/runs/49385365284)
 
 **[PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp)**
 
@@ -6888,6 +6916,7 @@ Tags: `Multiplayer` · `Game backend` · `Matchmaking` · `Player data`. Source 
 | [Wharton Game Development Skillset](https://github.com/wharton-generative-ai-labs/gamedev-skillset) · 2026 | A staged agent skillset for game vision, graybox, content, visuals, polish and handoff. | Tools & platforms | Planning / Coding / Assets / Testing / Shipping |
 | [MAGA (Make Any Game Advanced)](https://github.com/lidge-jun/maga) · 2026 | Engine-agnostic game agent skill with pre-release play-loop and license checks. | Tools & platforms | Planning / Coding / Testing / Shipping |
 | [Godot Gamestudio](https://github.com/schmoenraad/godot-gamestudio) · 2026 | Supervised Godot game-development workflow coordinating maker, reviewer and QA agent roles. | Tools & platforms | Planning / Coding / Testing |
+| [MonkeyMode](https://github.com/AidenKim923/MonkeyMode) · 2026 | Agent-neutral game development workflow skills with engine adapters and explicit verification levels. | Tools & platforms | Planning / Coding / Scenes / Testing / Shipping |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -6919,6 +6948,12 @@ Tags: `Agent skills` · `Game QA` · `Provenance`. Source reviewed: 2026-12-29. 
 Pinned author source organizes staged milestones, review and resumability. Exact author validation CI installs Godot and tests adapters and release archives. One author pilot measures exact role IDs (Codex/Gemini 0/3 to 3/3), not general planning; visual fixture Codex both pass in 266.9 versus 446.8 seconds, Gemini both fail, Claude/Kimi inconclusive. No evidence of broad quality or speed benefit. Apache-2.0 original source, separately licensed optional integrations and bundled MIT credits; proposed Pro features are not Community implementation. No installation, editor, benchmark or runtime was run.
 
 Tags: `Godot` · `Agent roles` · `Review` · `QA`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/schmoenraad/godot-gamestudio/tree/9cab0e3b2ab3934e29d5735070657d78e91c253d) · [Apache-2.0 original code license](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/LICENSE) · [Original sources and third-party credits](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/SOURCES.md) · [Author single-fixture pilot](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/docs/benchmark-results/2026-06-14-pilot.md) · [Exact author CI](https://github.com/schmoenraad/godot-gamestudio/actions/runs/28114134907)
+
+**[MonkeyMode](https://github.com/AidenKim923/MonkeyMode)**
+
+The pinned author documentation describes a Claude Code plugin marketplace and AGENTS.md-compatible agents, 53 core workflow skills and four adapters for Godot, Unity, Unreal and Bevy. It organizes design briefs, game design, story planning, implementation, review, playtest plans and retrospectives with verification levels. Exact author CI passed three jobs: Ubuntu and Windows Python script tests and setup smoke, plus release scrub, offline plugin manifest checks and README parity. This is not a live validation of any of the four game engines or evidence of finished games. MIT covers the original software, not all downstream game assets. No plugin, agent workflow, engine or media was executed or accessed.
+
+Tags: `Agent skills` · `Cross-engine workflow` · `Verification levels` · `Playtest planning`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/AidenKim923/MonkeyMode/tree/baeef399c3458b7f649ca6ca3064479f9925c598) · [Pinned author documentation](https://github.com/AidenKim923/MonkeyMode/blob/baeef399c3458b7f649ca6ca3064479f9925c598/README.md) · [Original software license](https://github.com/AidenKim923/MonkeyMode/blob/baeef399c3458b7f649ca6ca3064479f9925c598/LICENSE) · [Exact author CI](https://github.com/AidenKim923/MonkeyMode/actions/runs/49572077248)
 
 </details>
 
@@ -7170,6 +7205,12 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [Godot MCP · satelliteoflove](https://github.com/satelliteoflove/godot-mcp) · 2026 | Godot live-state observation and bounded clock-step testing tools for agents. | Tools & platforms | Testing |
 | [GameForge Harness](https://github.com/AlbusChen/GameForge-Harness) · 2026 | An open-ended game-development agent harness that separates solver delivery from artifact verification. | Tools & platforms | Coding / Testing |
 | [Unity Playtest Agent · masontmorris](https://github.com/masontmorris/unity-playtest-agent) · 2026 | Source-aware game playtest agents with resettable model-free finding replay. | Tools & platforms | Testing |
+| [Witness](https://github.com/Josh17400/witness) · 2026 | Engine-portable gameplay verification through fixed-step input, state assertions and deterministic replay adapters. | Tools & platforms | Testing |
+| [Blueprint Bin](https://github.com/portons/blueprintbin) · 2026 | Source-linked engineering guides and comparison packs for agent-assisted game development. | Tools & platforms | Planning / Coding / Testing |
+| [Ledge](https://github.com/mikamika06/ledge) · 2026 | Deterministic 2D level reachability solver, Godot scene import and input replay verification. | Tools & platforms | Scenes / Testing |
+| [Clockwork](https://github.com/tope-olajide/clockwork) · 2026 | Browser-native game editor with explicit automated playtest phases and replay evidence. | Tools & platforms | Testing |
+| [OhMyGame](https://github.com/PythonOtakus/OhMyGame) · 2026 | Game editor agent runtime with separate preview interaction and optional deterministic playtest capabilities. | Tools & platforms | Testing |
+| [AI Test Harness · LlamaBrain](https://github.com/LlamaBrain/ai-test-harness) · 2026 | Unity-oriented developer QA architecture with correlated observations and state predicates. | Tools & platforms | Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -7324,6 +7365,42 @@ Tags: `Independent evaluation` · `Artifact verification` · `Game agents`. Sour
 Author hackathon tool observes privileged state and uses ordinary input events, then tests findings with repeated reset-and-replay runs without the model. The author found one of five held-out seeded bugs and reports false findings on a clean build. Original Unity validation is Windows Editor-only, needs project source and has uncapped frame-timing artifacts; shipped builds and general autonomous QA are unproven. Exact author CI passed five jobs for Python contracts, IL scan without Unity, three.js bridge without browser/GPU and secrets scan. Root software AGPL-3.0-only; Unity bridge Apache-2.0, three.js bridge MIT or Apache-2.0. External game assets, models and services have separate terms. No program, model or game was run.
 
 Tags: `Playtesting` · `Finding replay` · `State probes`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/masontmorris/unity-playtest-agent/tree/5e7f2e5e03c9a099545568501de6c16065e1eb4b) · [AGPL-3.0-only original code license](https://github.com/masontmorris/unity-playtest-agent/blob/5e7f2e5e03c9a099545568501de6c16065e1eb4b/LICENSE) · [Pinned component license explanation](https://github.com/masontmorris/unity-playtest-agent/blob/5e7f2e5e03c9a099545568501de6c16065e1eb4b/README.md#license) · [Exact author CI](https://github.com/masontmorris/unity-playtest-agent/actions/runs/43110212700)
+
+**[Witness](https://github.com/Josh17400/witness)**
+
+Author v0.7.23 exposes cooperative in-game adapters for fixed-step input, state and render snapshots, temporal assertions and replay diagnostics. Reset and scratch behavior must be correctly implemented; privileged state and explicit call hooks are not normal player input, and the system is not an OS sandbox or shipping-build proof. Eleven exact author push workflows completed successfully, including cross-platform core, Chromium and Godot headless tests; Unity shared-core C# compile floor only, explicitly never run inside Unity. Author agent examples are anecdotal; emulated browser profiles are not real mobile hardware. MIT original software, external game/media/model/dependency rights separate. No code, model, game, media or runtime was used.
+
+Tags: `Gameplay verification` · `Deterministic replay` · `Runtime instrumentation` · `State assertions`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/Josh17400/witness/tree/ba89338f54bdc576008ab290073b6a4c9f3c1d1d) · [MIT original code license](https://github.com/Josh17400/witness/blob/ba89338f54bdc576008ab290073b6a4c9f3c1d1d/LICENSE) · [Protocol contract](https://github.com/Josh17400/witness/blob/ba89338f54bdc576008ab290073b6a4c9f3c1d1d/docs/PROTOCOL.md) · [Author playtest documentation](https://github.com/Josh17400/witness/blob/ba89338f54bdc576008ab290073b6a4c9f3c1d1d/docs/PLAYTEST.md) · [Author package manifest](https://github.com/Josh17400/witness/blob/ba89338f54bdc576008ab290073b6a4c9f3c1d1d/package.json) · [Exact author core CI](https://github.com/Josh17400/witness/actions/runs/46141948129) · [Exact author JavaScript CI](https://github.com/Josh17400/witness/actions/runs/46141948102) · [Exact author Godot CI](https://github.com/Josh17400/witness/actions/runs/46141948138) · [Exact author C# CI](https://github.com/Josh17400/witness/actions/runs/46141948053)
+
+**[Blueprint Bin](https://github.com/portons/blueprintbin)**
+
+The author organizes game-engine techniques into goals, implementations and coordinated packs, with pinned upstream citations, mechanism descriptions, validation plans and agent MCP/CLI queries. The documentation explicitly says the pipeline uses model-written and model-audited guides without human review; source citation checks do not prove guide completeness or correctness of a game implementation. Exact author CI passed npm tests (offline using fake GitHub and scripted model), build and deployment, not real downstream gameplay or implementation tests. Original code is MIT; Blueprint Bin writing and illustrations under content/ are CC BY 4.0, separate upstream projects retain their own licenses. No guides were executed, upstream code or media reproduced, or remote MCP used.
+
+Tags: `Game engineering` · `Source provenance` · `Implementation comparison` · `MCP`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/portons/blueprintbin/tree/09356f3486cb1f120d1d42f5efbc9b27bd3542a7) · [Pinned author documentation](https://github.com/portons/blueprintbin/blob/09356f3486cb1f120d1d42f5efbc9b27bd3542a7/README.md) · [Original software license](https://github.com/portons/blueprintbin/blob/09356f3486cb1f120d1d42f5efbc9b27bd3542a7/LICENSE) · [Blueprint Bin own content CC BY 4.0](https://github.com/portons/blueprintbin/blob/09356f3486cb1f120d1d42f5efbc9b27bd3542a7/CONTENT-LICENSE.md) · [Exact author CI](https://github.com/portons/blueprintbin/actions/runs/52756824843)
+
+**[Ledge](https://github.com/mikamika06/ledge)**
+
+MIT Rust project contains no Godot engine code. Author DESIGN.md distinguishes its integer fixed-step solver physics from imported Godot CharacterBody2D behavior, measures template jump height against Godot 4.8 and reports input replay of a small four-coin Sky Climb fixture. Missing features such as acceleration, slopes, floor snapping and per-tile collision rotation limit fidelity; search caps return unknown and cannot prove arbitrary games unplayable. Exact CI success includes Windows/Linux golden, rendering, CLI/MCP/import smoke and macOS tests and WASM build; not independently ran solver, game or engine or accessed media. No claimed general benchmark or human play equivalence.
+
+Tags: `2D platformer` · `Reachability` · `Replay` · `MCP`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/mikamika06/ledge/tree/581865ad69faa8e51786c5ffcad7334cc2b1901a) · [Original MIT software license](https://github.com/mikamika06/ledge/blob/581865ad69faa8e51786c5ffcad7334cc2b1901a/LICENSE) · [Ledge verification design and engine fixture](https://github.com/mikamika06/ledge/blob/581865ad69faa8e51786c5ffcad7334cc2b1901a/DESIGN.md) · [Exact author CI](https://github.com/mikamika06/ledge/actions/runs/52498750901)
+
+**[Clockwork](https://github.com/tope-olajide/clockwork)**
+
+Author documentation separates engine simulator preflight from browser play evidence. Kane CLI uses an immutable snapshot and approved phases, revision, seed and plan fingerprint; gameplay verdicts require matching observations and delivered input frames within a budget. Registered scenarios initialized before frame zero are test fixtures rather than ordinary initial play. Author reports one successful engine end-to-end replay and approved phase checks, but raw local evidence is not tracked and saved-test replay speedup is not measured. Original code MIT; optional Kane CLI and account/API access have separate requirements. No official release found and no CI, installation or execution independently verified.
+
+Tags: `Playtesting` · `Replay evidence` · `Game editor`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/tope-olajide/clockwork/tree/5781dd6bed15dcb922d59007c882de5ad879a11a) · [Pinned author LICENSE](https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/LICENSE) · [Pinned author docs/ai-play.md](https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/docs/ai-play.md) · [Pinned author docs/game-test-profiles.md](https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/docs/game-test-profiles.md) · [Pinned author docs/kane-proof.md](https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/docs/kane-proof.md)
+
+**[OhMyGame](https://github.com/PythonOtakus/OhMyGame)**
+
+Pinned author runtime documentation distinguishes editor MCP from game-use interaction in a named preview. Optional test-only serializable state, reset, seed and step capabilities must not replace ordinary gameplay. Blank-frame detection is a heuristic, not a semantic success test. Author notes that agent working-directory restriction is not an operating-system sandbox and enabled tools may run without an app approval prompt. Apache-2.0 original software; external model services, telemetry and third-party assets have independent terms. The pinned beta merge is not proof of a downloadable or tested release. No editor, account, model or test run.
+
+Tags: `Game editor` · `Agent runtime` · `Playtest protocol`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/PythonOtakus/OhMyGame/tree/c30bfabda86c27084128deca5bc4bd0d4e9983eb) · [Pinned author LICENSE](https://github.com/PythonOtakus/OhMyGame/blob/c30bfabda86c27084128deca5bc4bd0d4e9983eb/LICENSE) · [Pinned author docs/runtime.md](https://github.com/PythonOtakus/OhMyGame/blob/c30bfabda86c27084128deca5bc4bd0d4e9983eb/docs/runtime.md)
+
+**[AI Test Harness · LlamaBrain](https://github.com/LlamaBrain/ai-test-harness)**
+
+Author README describes correlated MCP commands and results, predicate waits, a game host adaptation contract and development lifecycle traces. The developer console is a hard peer dependency; a standalone build is not established. An optional remote console is disabled by default and is not part of this source-only review. Original software MIT (Michael Tiller, 2026); v0.3.0 is an author-described version, not a verified release package. No independent CI or runtime, network connection, console activation or game execution.
+
+Tags: `Unity` · `QA` · `State observation`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/LlamaBrain/ai-test-harness/tree/cce27986869ebb88611aa8d50415b52f0a160f7e) · [Pinned author LICENSE.md](https://github.com/LlamaBrain/ai-test-harness/blob/cce27986869ebb88611aa8d50415b52f0a160f7e/LICENSE.md) · [Pinned author README.md](https://github.com/LlamaBrain/ai-test-harness/blob/cce27986869ebb88611aa8d50415b52f0a160f7e/README.md)
 
 **[Tiled](https://www.mapeditor.org/)**
 

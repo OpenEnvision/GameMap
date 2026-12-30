@@ -8598,5 +8598,104 @@
     "logoSourceUrl": null,
     "notes": "Credit Ilyas Syaf as named in the pinned original MIT software license. Third-party assets, models and service terms remain separate; no logo or reference asset is adopted.",
     "sha256": null
+  },
+  "witness-gameplay-verifier": {
+    "organization": "Josh17400",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Josh17400/witness/blob/ba89338f54bdc576008ab290073b6a4c9f3c1d1d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit Josh17400 as named in the pinned original MIT software license. External game content, dependencies, media and model rights remain separate; no logo or reference asset is adopted.",
+    "sha256": null
+  },
+  "monkeymode": {
+    "organization": "MonkeyMode contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/AidenKim923/MonkeyMode/blob/baeef399c3458b7f649ca6ca3064479f9925c598/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit the MonkeyMode contributors named in the pinned MIT license; project marks and assets are not adopted.",
+    "sha256": null
+  },
+  "biome-libgdx-mcp": {
+    "organization": "German Krasnikov",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/german-krasnikov/biome-libgdx-mcp/blob/ad8d407579f1ac23d9f41b3f6c2f027cfe6649e2/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit German Krasnikov as named in the pinned MIT software license. The Gradle Wrapper retains separate Apache-2.0 terms; no logo or media adopted.",
+    "sha256": null
+  },
+  "rigby2d": {
+    "organization": "jaisurya-dev-art",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/jaisurya-dev-art/rigby2d/blob/60bbd6a070858fc81e3883ea8d541e40a32a5591/LICENSE-MIT",
+    "logoSourceUrl": null,
+    "notes": "Credit jaisurya-dev-art named in the pinned MIT license. Alternative Apache-2.0 source licensing, proprietary branding and separately licensed example assets are distinct; no logo adopted.",
+    "sha256": null
+  },
+  "aseprite-mcp-rust": {
+    "organization": "Çağatay Erkin Eren / Divyansh Singh",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/asugan/aseprite-mcp-rust/blob/de3554d7e7aeb510146a67a075a4121cca726b6b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit Çağatay Erkin Eren and Divyansh Singh as both named in the pinned MIT license; Aseprite is a separate product and no project logo or asset is adopted.",
+    "sha256": null
+  },
+  "blueprint-bin": {
+    "organization": "Blueprint Bin contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/portons/blueprintbin/blob/09356f3486cb1f120d1d42f5efbc9b27bd3542a7/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit the Blueprint Bin contributors named in the pinned MIT code license. Blueprint Bin content CC BY 4.0 and cited upstream licenses remain separate; no logo/illustration adopted.",
+    "sha256": null
+  },
+  "ledge-godot-level-verifier": {
+    "organization": "Ledge contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/mikamika06/ledge/blob/581865ad69faa8e51786c5ffcad7334cc2b1901a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit Ledge contributors named in the pinned MIT software license; no logo or external engine/media asset is adopted. Third-party engine and data rights are separate.",
+    "sha256": null
+  },
+  "xuunity-mcp": {
+    "organization": "Siarhei Khalandachou",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/FoxsterDev/xuunity-mcp/blob/c4d8256f07d2118a14cf05f0c6ac8256704e57db/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit Siarhei Khalandachou named in the pinned MIT software license; no logo or external engine/media asset is adopted. Third-party engine and data rights are separate.",
+    "sha256": null
+  },
+  "clockwork-tope-olajide": {
+    "organization": "Temitope Olajide",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/tope-olajide/clockwork/blob/5781dd6bed15dcb922d59007c882de5ad879a11a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit Temitope Olajide as named MIT copyright holder. Original software license and third-party dependencies/services are separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "ohmygame-pythonotakus": {
+    "organization": "PythonOtakus",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/PythonOtakus/OhMyGame/tree/c30bfabda86c27084128deca5bc4bd0d4e9983eb",
+    "logoSourceUrl": null,
+    "notes": "Credit PythonOtakus as public repository maintainer handle only; generic Apache license text contains no named copyright holder. Original software license and third-party dependencies/services are separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "llamabrain-ai-test-harness": {
+    "organization": "Michael Tiller",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/LlamaBrain/ai-test-harness/blob/cce27986869ebb88611aa8d50415b52f0a160f7e/LICENSE.md",
+    "logoSourceUrl": null,
+    "notes": "Credit Michael Tiller as named MIT copyright holder. Original software license and third-party dependencies/services are separate. No logo or asset adopted.",
+    "sha256": null
   }
 }

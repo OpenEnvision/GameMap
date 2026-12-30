@@ -4,6 +4,16 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：12 月 30 日审阅的5款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Louna, quel chantier!：[来源](https://guirune.itch.io/louna-quel-chantier)，[原图](https://img.itch.zone/aW1hZ2UvNTU4MzE2My8zMzcxNDkwOS5qcGc=/original/xycLhg.jpg), 审阅日期 2026-12-30。作者公开图库原图；Three.js r187与Claymation组件权利独立，项目代码、素材及截图复用权未知。保留原比例置入1280×720 WebP，不裁切。[WebP 预览](../../../website/public/media/learning/louna-quel-chantier.webp)。原图 SHA-256 `9b8b785b7415b7113bb9cc8ad8c24835ea0b53d94a2e46f29741d8845f9d2246`；审核帧 SHA-256 `5f40657361140468d4c355e76ecf8ad203876205d76ea96ac27ba8c9d4a7f69b`。
+- Brix Blast：[来源](https://akachanovgames.itch.io/brix-blast)，[原图](https://img.itch.zone/aW1hZ2UvNTEzOTk1MC8zMDc2ODE3My5wbmc=/original/4witr%2F.png), 审阅日期 2026-12-30。作者公开图库原图；游戏、素材及截图复用权未知，不推断广泛许可或玩具品牌关联。未点击广告或获取音频、运行游戏。 保留原比例置入1280×720 WebP，不裁切。[WebP 预览](../../../website/public/media/learning/brix-blast-akachanovgames.webp)。原图 SHA-256 `2f20f99eb8c2918801b0d70d5350c1533061670dd75e8315181a928d13051104`；审核帧 SHA-256 `a1f88b7465017b15bfd6de422b5db9b6f5a2a95efeb8f855621fd163121543a9`。
+- Turnfall：[来源](https://rociiu.itch.io/turnfall)，[原图](https://img.itch.zone/aW1hZ2UvNTA1MDQ2NS8zMDIzNzQ5My5wbmc=/original/PzCGIg.png), 审阅日期 2026-12-30。作者公开图库原图；游戏、素材与截图复用权未知。未运行求解器或游戏、未获取音频，不涉及实际机械系统。 保留原比例置入1280×720 WebP，不裁切。[WebP 预览](../../../website/public/media/learning/turnfall-rociiu.webp)。原图 SHA-256 `7ba6d4980fe92aed6506ad84e28c5ba09276234da0d451df38d8f79f501e33c4`；审核帧 SHA-256 `1c2e08a9d224c85506a36d6942b64075cb651e67f729758a67f665423482f50b`。
+- かさねの箱 | KASANE (Cube Labyrinth)：[来源](https://believee.itch.io/kasane-cube)，[原图](https://img.itch.zone/aW1hZ2UvNTIyODk2NC8zMTM3MTQyMi5qcGc=/original/k5Cp7g.jpg), 审阅日期 2026-12-30。作者公开图库原图，作者明确其为实际游戏画面并区分封面图；项目、素材与截图复用权未知，不推断许可。保留原比例置入1280×720 WebP，不裁切。[WebP 预览](../../../website/public/media/learning/kasane-believee.webp)。原图 SHA-256 `417dd07f9858891971be06773d05960b2a1e27a5619a45026e2eeb1db1546c9c`；审核帧 SHA-256 `372abf5eabe51d7e7deb50e19e216b566981065a57a77059e792451a0275ab94`。
+- LOOP BOX：[来源](https://gozoho.itch.io/loop-box)，[原图](https://img.itch.zone/aW1hZ2UvNTM1MjExMS8zMzM5NTEyOS5wbmc=/original/L685m5.png), 审阅日期 2026-12-30。作者公开的实际游戏原图，图库1.1.0、现页面1.1.3。作者允许游戏实况与评测并受第三方条款约束，不允许游戏文件或提取素材的再分发；不外推静态原图的广泛复用许可。游戏、素材及静图复用权其余未知。保留原比例置入1280×720 WebP，不裁切。[WebP 预览](../../../website/public/media/learning/loop-box-gozoho.webp)。原图 SHA-256 `3cc3de20d415644de71818442f740526c06b5256c03643119834b0a79f5634eb`；审核帧 SHA-256 `9f6e53efb0f8c1cce267492e97ea28fde2ab0d7977197225ddcdbb9eb6a7c21c`。
+
 ## 游戏截图：12 月 30 日审阅的17款游戏作者截图
 
 作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。

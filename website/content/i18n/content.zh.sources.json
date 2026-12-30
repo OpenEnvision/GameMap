@@ -22151,5 +22151,175 @@
   "resource:polypix64": {
     "summary": "fe84186584c70653d00e397835c514ac57c0155c8462a2ce90bff638f01744be",
     "detail": "ca4da51252ea4aa96e003e08388b05d717e600e8cc6ce1acc411ee603b679733"
+  },
+  "paper:paper-arxiv-2606-06565": {
+    "description": "183d1aa030f2723ee6bd5508ba110a46f30a2efd0f355546e3f59ef589ebca94",
+    "classification": "10e880c8b7028882835967f44bbff9edbf51120ce6806d447c46a33523cb4b7d",
+    "topics": "962e3640f43e3ec62aa58a86227dd0aaeb8cd70bd149cae222659f29d88c5038"
+  },
+  "paper:paper-arxiv-2404-15121": {
+    "description": "f97c893778c9446c2bf6a369c1f05d38dd2fae1e39664a09f844a69cb04f7437",
+    "classification": "d670a928ff6fe7274cca9e8bca1696a7b6a2737201de77ccd245b4cf9c7e9239",
+    "topics": "2588e53e1c46738cf92debe6602e26928a9bd171b367625a2e243de77d058fec"
+  },
+  "paper:paper-doi-10-1111-cgf-15174": {
+    "description": "fc5197abfb149a647414eff7bbeba6e7398f1027760b81b7c2b50a8ec64336b9",
+    "classification": "13c516b29da8c81fe11796d4bf925f873c3b3714ef544a93cb526da3ce47950e",
+    "topics": "dedf8598d13b1bc2bc1156a713186f301ec630b532a75e524b9119b4a11c7269"
+  },
+  "paper:paper-arxiv-2605-13570": {
+    "description": "952ba60233ab7173c7963345f3c759d9746a964bc0736bccc04f96bd6923314d",
+    "classification": "0ed8c74145311155b26091c3a2ced94279eea8f900e626b0bbcc2cb0e473b9d9",
+    "topics": "231c5c6897b65177a889cd7ba554bcc76938c648a6193e986d912d64c6291a76"
+  },
+  "paper:paper-doi-10-1109-cog67430-2026-11778822": {
+    "description": "87d29804f9b9807d56db9fd1cf6096635fc988de169d6553cb9ee782fa644ec0",
+    "classification": "074cfb272e2dde38df92dc1fa84d1a8f0ccd094497ea5756c7a533b6565bcd41",
+    "topics": "9ef6035949290137e1293455e13d9d664f59a93898e17ba91215f19b24665c39"
+  },
+  "paper:paper-arxiv-2605-27055": {
+    "description": "dcbc3c7e67a0838b11bf0bb846fe7c2f21a229a900fa104233f8f884509edb63",
+    "classification": "b9c57cfa1283fbc8bbbbb519a8a2b3add3147c8971b62eaa75c73bc0d1da3977",
+    "topics": "6a58e752f13baca73e08b43098be936bd1d5fb2fa7fea4e35cebfe74003588f5"
+  },
+  "paper:paper-arxiv-2512-04487": {
+    "description": "5b190af74900f79141fc163e7db5e4c21c694ecc4db567dab5af5204a89b2aa0",
+    "classification": "a9fe139ec970a13ca5522e5fd2e38e95aff5c204cdd4d3992e4b2c3005b5c9ab",
+    "topics": "8fa888684f082b795023160a76849773282b043bf2f85e1b064606d156ebcd35"
+  },
+  "paper:paper-arxiv-2607-20889": {
+    "description": "9dac432025678c68c4e70a8235a0803150e60c2f82632fabf538d6b01623ef4c",
+    "classification": "1986edf198e3bc815dcbabc555ca6030febf7868de45f69fa9705438edd8cc35",
+    "topics": "fe1ffbb6a3cb1038e3868a484b1b979c77a4dbc951eca643139ae45ece2b9f20"
+  },
+  "paper:paper-arxiv-2502-21207": {
+    "description": "a9ddad7ed75fcb8bb00e6327b3477ed3c87874f0f12f5b1a18781ace5f0cf504",
+    "classification": "afee1b36b5d3408648bea53bb16ab55b1d9d255a0a4328d290da14a0ada2a358",
+    "topics": "10c7d64804ff1758242a025ccb0da7c00c43bce7827ae4c4738722eaae331201"
+  },
+  "paper:paper-arxiv-2108-00056": {
+    "description": "9153b4539bd52de9a0392f68702a163ecd415a28fe72830d463f1ffc3232c18b",
+    "classification": "4d88befd9d4ebfab05e04d60602d6289189b2d072e8599c5683c0d8f213f24e9",
+    "topics": "55709ef7a8d9b37e70f6b053df0c77bd10edc312259ee240cb7a9d11b822667a"
+  },
+  "paper:paper-arxiv-2605-15497": {
+    "description": "e6099a63553adf2a29c3088726f4fb93892074f97c374284daf8a14bc26e6383",
+    "classification": "1ba9e54ae75e0091fe725fcf1146b13a78b80aaa74b9f90ed87654f6ea7d2a8c",
+    "topics": "316b95812a2685e0a2ecc250ac882f7fa2698cccf22beb97231b3cf22b3383b6"
+  },
+  "paper:paper-arxiv-2602-02334": {
+    "description": "8ff7977d6339c033d35664798171a1add21c4343b1eb3883ffdde7ff8084867a",
+    "classification": "cf782069659fa1b1346d012251d29c3db8bb1f23a38d51d5dd5fea4cac38a3d2",
+    "topics": "6e7692715abafa54ed5b321bef0724dba1bc0d43f7512a6cb283e22bc77c3772"
+  },
+  "paper:paper-arxiv-2308-12751": {
+    "description": "f37859c57aa8bb42a8ab6ce827abcf525415e4326430ab9194fa03130fdbc18a",
+    "classification": "cb1a89fdcdaa4ed7533eb2bc519da19000d19d16f1c7244f63d429c81e83bfab",
+    "topics": "ab4c948b890fcc887837e85f844b214c52f2a15111c9d04650698b4666bb772a"
+  },
+  "paper:paper-arxiv-2205-02540": {
+    "description": "f8cdf0b41f105d6ed429c1a02c23e395a2564a2ee6c32f3f9cbe288e86a58ce7",
+    "classification": "6f42d9a08f57410b46b8462b915c790ccb8248bbd668c1a5f39f35595513096b",
+    "topics": "d4e106d6d6a060918a5fb01c1e196e87ed810aa4b5ea5d0cdc2fbeeae38a3ef3"
+  },
+  "resource:witness-gameplay-verifier": {
+    "summary": "fdd88839899b4e0fd9eb6513c623eb2f6e2e93c1b2f5d577c83811b9f60c23e7",
+    "detail": "1424b2f6d32d9b34b96e72e9e8e6dd3eba853b99489cd0564b7cde2dc7511a23"
+  },
+  "resource:monkeymode": {
+    "summary": "006b81e1221f29787e7d2e41c1b68a008535e2d399e8d6ccb4ecc116a138c516",
+    "detail": "250c1dd364881da05f617f26cf054a5597dd433f7017c9fc23fa4c4a79a295ee"
+  },
+  "resource:biome-libgdx-mcp": {
+    "summary": "7fd2d61a6a8ebe53d3a3f0f2136c5a35967e5e6d9348b6732e8041dc8ecc56de",
+    "detail": "d3e9136d51f74c672bdfb8b3b454aa145db39e6f164d763da41f2a7fac996c58"
+  },
+  "resource:rigby2d": {
+    "summary": "ccea76d5403b00dad33b7a503d921d9f42d60a17ac5878738b63759ccf435271",
+    "detail": "bdadcad4a9e78919183986341bfec234800627c97dc375e12e7ce0617bfd59ea"
+  },
+  "resource:aseprite-mcp-rust": {
+    "summary": "a849ee06c62582e5471ef956a1cf2bb9a72ff8cbdad2c40bfefdab6ecf844faf",
+    "detail": "1c832ed1ddd9c7d587e0ea2a49ad10d946868422823bc75f65f63d2d1f8ba040"
+  },
+  "resource:blueprint-bin": {
+    "summary": "f7debe15e014fec875b13c411180c47df8af219366c4a6dccfe738e01a0184c0",
+    "detail": "b3af8ba0b5b6d17410e0b55db1d32fbe12ee25152a55cfa60977d8450d9b638c"
+  },
+  "paper:paper-arxiv-2612-13254": {
+    "description": "bc14c7c09ea54437ff29a0920fb4f35c44146816bc95987415eba11b9c8bec3a",
+    "classification": "63d9a27f979f0ec9ccaed0f16ac27918d9c52acca83171c003a563afc756a6e6",
+    "topics": "bd021ce296fb1d3f3c7c15412e0ac6a856c3ab141cd800a782c59a05463a4e0b"
+  },
+  "paper:paper-arxiv-2610-13065": {
+    "description": "9a449f9f28ae13347b583195701489d776715e4682ec77000036d5d90f9edd50",
+    "classification": "34c54ac3d809d6e0c77c0d0bc67100a30c5dd2d8bce056f5f98bb3949e15bbb6",
+    "topics": "4ebf7f60867a158ca0d0d904dccef1afd691739276b98e3a6e4b4c1135c2dc15"
+  },
+  "paper:paper-arxiv-2612-16085": {
+    "description": "44fe899ffa2270707aa00a3f9d50c179875e3039a4d5582741fc4eab4466ba4d",
+    "classification": "4d38cdf7826f31d65858646cb2e532fa83200bec1da0d6cf0b7f20784d671131",
+    "topics": "448aafebd62a99967a3fc931cff442d65405e3d70c1515f7e690ee347750cfb8"
+  },
+  "paper:paper-arxiv-2609-38335": {
+    "description": "511a62341e4cb1db418d7cb181380ed637273aa9cd2bdd646868284bdd00423b",
+    "classification": "2111bf4b8b9a3e126b7b4d577ea4e9297ebf557c8a979bb9b12200aa123b3546",
+    "topics": "5f9a68f6871c5a6f94c60bc13c2af0cf8239b1a31a4a664ab32ef066ae43aa11"
+  },
+  "paper:paper-arxiv-2604-12268": {
+    "description": "b66222fb27af32330f3348082a781815caf19deb47a35d8fc0c54613da3efff9",
+    "classification": "ae6c42506c6ddb57d08c4edc3293404ead2b6bd171fa7994e25c37c6a0420de6",
+    "topics": "e966b43eae8e69348d87ade31b17d2961eaaa4ff5c7cdeaaa5cd926b65ff3ec6"
+  },
+  "resource:ledge-godot-level-verifier": {
+    "summary": "6059ddac85c8668832e0eaceffdb34b38515f9f8af363a5f0dc05b132c253117",
+    "detail": "0079991adad1f8aa2c042f6b8749e44181ba13c984323158f52b2dcb9f4ea93b"
+  },
+  "resource:xuunity-mcp": {
+    "summary": "71f98969b2281e175712ea482049e1bf2a407e6ac1165b58f6ce47cba65b5332",
+    "detail": "31f37c63862e297c9e2acf14c9badb608e66ee14345ad99f01ae0b5002a7c5f3"
+  },
+  "paper:paper-arxiv-2612-40075": {
+    "description": "d56b392d2875252a30d3c77d10719d845b8812b3eafdc4b7eafb8631e001182f",
+    "classification": "b81b616dfe2f8529d022384a2e2117ae4daaa500fffd627d76e2a9c4e38c9733",
+    "topics": "40f1206ec96f4ce749c043a6aff78b25d3d518729ff4a656a68ac2759298bacb"
+  },
+  "resource:clockwork-tope-olajide": {
+    "summary": "911681b475f3702e9b388ff13f22fd8e5edc4e12a1110e0b9c2e58b40c92fbd3",
+    "detail": "41ffb5b546cff2f65c80231ed976af2d5ce46fea8a0f7b164e3b45b643a767e6"
+  },
+  "resource:ohmygame-pythonotakus": {
+    "summary": "66dbf17523c0e572f348e02b2bcd743794ee755562d42491964451896537ef6e",
+    "detail": "f02f5be251ee8af5cd6ead707f293e11fe9e7319419258ca810fb27eae003a45"
+  },
+  "resource:llamabrain-ai-test-harness": {
+    "summary": "8e3ead55f240f88a08bd99ce60387eacd0fda839dac1fc63217a7a5adcad2b2c",
+    "detail": "c353b7bdb1efc07e3510bbcb7df54d631a296318f1fd2d5c42e410df518a8002"
+  },
+  "example:louna-quel-chantier": {
+    "description": "42eb2dbec97572b359837b065463d02f0b30b81ead915a0b46f5de2f7966a253",
+    "aiUse": "3b97c763b7844d2660ec3e151f4337e232e0aa8f76c28672d0aa8d97eb989921",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:brix-blast-akachanovgames": {
+    "description": "91bde160a4d56bab3a089de7a520f59a08264e94ac6128fe97865f89f1f2e3fb",
+    "aiUse": "09f2366f2194a56eb5499898ab74dec24252893494dc41956a40a3d39d8f023f",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:turnfall-rociiu": {
+    "description": "daca6b87ca6a6505e8711faf054245a8768cf2435120154fd205ff439fddfb62",
+    "aiUse": "d5556fe3249d560946ab418ffcffbda25ccd47ca457342954b5a9f2c73bf1b16",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:kasane-believee": {
+    "title": "673b661c0628224e80471ecebc1b66fff2cb34b268d8e75a1d8ec4178ded9979",
+    "description": "0ef531a102d9c32f20a19bb4bb712286ce945a8fefc391e21ecdfae512442012",
+    "aiUse": "6d96ff3e749d3cb48cd2247a487d1a1e52c4079384e5b43f0dbf5dff3493d83a",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "example:loop-box-gozoho": {
+    "description": "b8252d577b3e1747625ea56113f90a5d933649e4e712f8d533b951fa9d334dae",
+    "aiUse": "b13b61e233e00353336580d3b03563eb38bc37c68629c1149acbcf769f87e83f",
+    "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
   }
 }
