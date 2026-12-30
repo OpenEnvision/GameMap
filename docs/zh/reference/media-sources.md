@@ -4,6 +4,50 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：12 月 29 日审阅的一款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Boop Rally：[来源](https://halilogia.itch.io/boop-rally)，[原图](https://img.itch.zone/aW1hZ2UvNTU4ODkzMC8zMzc1NTI3OC5wbmc=/original/5XEpzO.png), 审阅日期 2026-12-29。项目及截图复用权未知，仅保留原作者署名，不推断更广复用权，未获取合成声音。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/boop-rally.webp)。原图 SHA-256 `d3841847703869d09b85e4ead6d0eb183f011628121c6d58161e5f68c97c97a9`；审核帧 SHA-256 `78d779cd44b3ceb76ad8baee985bfdf3645d4c9b9e0be6c224d08c5f2b60c67f`。
+
+## 游戏截图：12 月 29 日审阅的三款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Programming is a Game：[来源](https://offequilibrium.itch.io/programming-is-a-game)，[原图](https://img.itch.zone/aW1hZ2UvNTM4Njg3NC8zMjQyNDM0OC5qcGc=/original/Krr5WS.jpg), 审阅日期 2026-12-29。项目及截图复用权未知，宣传封面与真实游戏截图分开；不推断更广复用权，未获取声音。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/programming-is-a-game.webp)。原图 SHA-256 `c42f63c3ce4911f0d7cd73cf018ff2b94498168bfdc2cb3b2266db3aabcba50c`；审核帧 SHA-256 `1dc025c799df445148fffe6a9795508401d12dc57fe1d38cf19ffdfe65f08322`。
+- Little Orbit: A Picnic on the Breeze：[来源](https://doudouyu.itch.io/little-orbit-picnic)，[原图](https://img.itch.zone/aW1hZ2UvNTI0NDc3Ny8zMTQ0NzA5My5wbmc=/original/2l4TSL.png), 审阅日期 2026-12-29。项目及截图复用权未知，作者称游戏文件附第三方库许可通知，未独立审查，不推断更广复用权；未获取声音。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/little-orbit-picnic-on-the-breeze.webp)。原图 SHA-256 `97deb1097964b8e0ad349290f147b7f98fc3d2570788dc48be4fce7108d16c71`；审核帧 SHA-256 `47973616c1309263626b26d7ed67c3b9429738ea5b66b1c1a6b3b789e7dba0f6`。
+- ChessBeat：[来源](https://rubichron.itch.io/chessbeat)，[原图](https://img.itch.zone/aW1hZ2UvNTU1NDQyMS8zMzkwNzI2OC5wbmc=/original/wqFi%2FT.png), 审阅日期 2026-12-29。项目及截图复用权未知；作者署名棋子模型Clint Bellanger/OpenGameArt，具体素材与许可因源访问限制未核实。未获取、播放或复现原创音乐。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/chessbeat-rubichron.webp)。原图 SHA-256 `cb54b79c64667de95cebda10360b8d2bfbfd3dd8de9c6e6b741f0ffcc9ee080a`；审核帧 SHA-256 `b3fa66303fc49d4212535c482eaeae167313233e337cedc45bcf0258703c9aa7`。
+
+## 游戏截图：12 月 29 日审阅的五款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Robot Rescue：[来源](https://sean3z.itch.io/robot-rescue)，[原图](https://img.itch.zone/aW1hZ2UvNTcwMDQwMy8zNDQ1OTU3OS5wbmc=/original/M0HsWk.png), 审阅日期 2026-12-29。项目整体许可未知，作者单独署名第三方游戏素材；官方Windows发布包仅metadata。未编译游戏内代码或独立运行，不转述游戏解法或提供实际机器人控制。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/robot-rescue.webp)。原图 SHA-256 `296dd74e765cb258d716084b1b44b21a0ff3096b5baae99eba16c3cf445417cc`；审核帧 SHA-256 `dfe7cae3983d313371e59f8a68ed7064d6ab3bebb3db0daf9c96ebf0ca3ed7ae`。
+- Crazy Labyrinth：[来源](https://mille-foglie.itch.io/crazy-labyrinth)，[原图](https://img.itch.zone/aW1hZ2UvNTY3MDcyNS8zNDI3MTMzNy5wbmc=/original/E6idf0.png), 审阅日期 2026-12-29。项目整体许可未知，独立官方Windows及macOS包仅元数据；网页及本地模式未独立运行，不设备连接或解谜。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/crazy-labyrinth.webp)。原图 SHA-256 `3cd85588d03949ea700f70b6af4c1d6ad534549fdf88682e0f12884ca83e15e4`；审核帧 SHA-256 `d2311591efe4fd6555274f59277c429e04fe456535da77f3a4d5deb2ca5b82cf`。
+- Portal Break：[来源](https://rayj112590.itch.io/portal-break)，[原图](https://img.itch.zone/aW1hZ2UvNTQ5NTkzNi8zMzE0NDkxNS5qcGc=/original/2i6knm.jpg), 审阅日期 2026-12-29。项目整体许可未知，不推断通用复用；网页未独立运行，纯虚构游戏，不提供现实战术、武器、入侵或解谜指导。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/portal-break.webp)。原图 SHA-256 `fccee9b27141b600dcd40db4ea08220f37f864b4fbdd8a004190044ad17ffdf1`；审核帧 SHA-256 `c79779fcab9590d2a93ca899208a41e3263c6ee76225b39a7cb547350d99e2b9`。
+- Neko Sagashi 3D：[来源](https://akazukistudio.itch.io/neko-sagashi-3d)，[原图](https://img.itch.zone/aW1hZ2UvNTc4NDgyOC8zNTA1NTgxMy5qcGc=/original/ik1NUk.jpg), 审阅日期 2026-12-29。项目及截图复用权未知，作者单独署名Three.js MIT、DotGothic16 OFL及CC0猫叫；未获取Suno音乐和Irodori-TTS语音。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/neko-sagashi-3d.webp)。原图 SHA-256 `512218ff13a68695c029b1cbac6f8ad8f3c5dfe40436306ee90dfb89277c4854`；审核帧 SHA-256 `1374b364c238753e30840e3dc256b673aad9600acd7128861a380b1135d61c49`。
+- Underfoot：[来源](https://studio12bdesign.itch.io/underfoot)，[原图](https://img.itch.zone/aW1hZ2UvNTc5OTg5Ni8zNTE0ODQ0My5wbmc=/original/d5ChjN.png), 审阅日期 2026-12-29。项目及截图复用权未知，作者提供许可咨询渠道非复用授权；按作者披露保留字型署名，未获取合成配乐与声音。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/underfoot-studio12b.webp)。原图 SHA-256 `f598d3cb5924278250aa6dd7268ab4d83a8676f0f44b50dfc269c0a8bc6b8e20`；审核帧 SHA-256 `ce376cb3ae12bb68378a8ac1474f687223405173a77a36b1d8c822e940e38338`。
+
+## 游戏截图：12 月 29 日审阅的五款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Milkguard: Paws on Patrol：[来源](https://auvrenth-works.itch.io/milkguard-paws-on-patrol)，[原图](https://img.itch.zone/aW1hZ2UvNTcwODA5Ni8zNDUxMDAzNS5wbmc=/original/CRl1%2BS.png), 审阅日期 2026-12-29。项目及截图复用权未知，仅保留作者署名，未获取声音。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/milkguard-paws-on-patrol.webp)。原图 SHA-256 `24f0f55f0200fb1e2e4df32f336e84309afe2e453242ea8e5e07b615b67d5450`；审核帧 SHA-256 `963f21510a0270ed99168ea58e1506e81b124b0f8f4644bcee5567ddd2bbb410`。
+- ORB MERGE 3D：[来源](https://kjs3135.itch.io/orb-merge-3d)，[原图](https://img.itch.zone/aW1hZ2UvNTY3NTM4Mi8zNDI5OTk2NC5wbmc=/original/LD%2ByCy.png), 审阅日期 2026-12-29。项目及截图复用权未知。作者单独列出Three.js r180 MIT及Rapier3D0.21.0 Apache-2.0，称无第三方素材；未获取合成音乐及声音。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/orb-merge-3d-kjs3135.webp)。原图 SHA-256 `977f7777e65660f76444b343cf9d9b7bdefaa0b085a6311432df7c44cf16234e`；审核帧 SHA-256 `2457e8cf1ded858c00cff20404936a89539587a44c75ab3f6055650c01c70705`。
+- Golfito Loco：[来源](https://golfito-loco.itch.io/golfito-loco)，[原图](https://img.itch.zone/aW1hZ2UvNTYxMTY2Ni8zMzkxMjcwNC5qcGc=/original/4i9AJn.jpg), 审阅日期 2026-12-29。项目及截图复用权未知，仅保留作者真实截图署名，不推断更广复用权；未获取声音。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/golfito-loco.webp)。原图 SHA-256 `369e8b508780d558114310a8ba003940d652884a29e0160a6190432ddc334244`；审核帧 SHA-256 `e8a298ba1a3809f376a18e7aa9541c2c5dce34b04634c7369072883726b67bfc`。
+- A Turn Apart - Demo：[来源](https://hushwork.itch.io/a-turn-apart-demo)，[原图](https://img.itch.zone/aW1hZ2UvNTUxMzkxNS8zMzI2NTQ4MS5wbmc=/original/DTcONL.png), 审阅日期 2026-12-29。项目及截图复用权未知，作者另署名CC0音乐及采样库；未获取声音。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/a-turn-apart-demo.webp)。原图 SHA-256 `b821ee6f926343d5b8a4c5dc7c740b568cde0e56b17e17a879216acbd3a7b843`；审核帧 SHA-256 `c247195b201f1d27a51a0cdad547b7a838220c324c8d633548a747826b5204d1`。
+- Vacuum Vandals：[来源](https://andreasboehler.itch.io/vacuum-vandals)，[原图](https://img.itch.zone/aW1hZ2UvNTAxNTU4MS8zMDAyOTA3OC5wbmc=/original/SDWLY5.png), 审阅日期 2026-12-29。项目及截图复用权未知，作者称第三方素材署名/许可随下载提供，未独立审查，不推断更广复用权；未获取声音。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/vacuum-vandals.webp)。原图 SHA-256 `901183eb3425bbfc45a6eaa05d73c98848aa5cbb744906162f51c0ba4e2e617e`；审核帧 SHA-256 `1f2b889cdb9f01977f4b60d1eb9a2b3785466433604c8fedd8ae636cf12e8b02`。
+
+## 游戏截图：12 月 29 日审阅的五款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Dreamwarden：[来源](https://emberwalk-studio.itch.io/dreamwarden)，[原图](https://img.itch.zone/aW1hZ2UvNTU0MzAyMi8zMzQ1NzUzNi5wbmc=/original/XZjb01.png), 审阅日期 2026-12-29。全项目许可未知，作者列明Mixamo、Unity Asset Store与Poly Haven独立权利。官方下载包元数据-only，未独立运行，不提供现实战术或伤害指导。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/dreamwarden.webp)。原图 SHA-256 `b9abbb98a1066df2bd4b99e7032683ecfbf301b169b580756b9c66bf87e22827`；审核帧 SHA-256 `99fbb9890f55b8400e5c1e23830e992dc7308584fc5daa867f5de85a7bd46c27`。
+- Drift Life：[来源](https://mmitiushkin.itch.io/drift-life)，[原图](https://img.itch.zone/aW1hZ2UvNTYxMzc3MC8zNDMzNTg2OS5qcGc=/original/5dYtNF.jpg), 审阅日期 2026-12-29。项目整体许可未知，不推断通用复用；未独立运行或analytics，不识别车牌或提供真实驾驶指南。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/drift-life.webp)。原图 SHA-256 `7804bf45e342e12f82715adddf8c2bde3ed6d252f7f28659770729f8acecad27`；审核帧 SHA-256 `1e4eb48f724eac5ce8f3fc592e0af6fda5e72bc1523fe5617d39db49404cdcf2`。
+- Shape Slash：[来源](https://afosh.itch.io/shape-slash)，[原图](https://img.itch.zone/aW1hZ2UvNTcwNTk0NS8zNDQ5NDkyNy5qcGc=/original/jsSkyv.jpg), 审阅日期 2026-12-29。项目整体许可未知，OFL字体等权利独立，不推断通用复用；未运行或获取音频，不提供现实武器、战斗指导。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/shape-slash.webp)。原图 SHA-256 `f55fae1c39e81e21f77ca1e31ea7b2ef85c25e7829a1dd1e37d3509930d6a9cd`；审核帧 SHA-256 `ce64247ad5991d513c0e0c80286f526e9a115014622404bf52fe088cbb013d41`。
+- Rinkbreaker：[来源](https://vendatta77.itch.io/rinkbreaker)，[原图](https://img.itch.zone/aW1hZ2UvNTcyNDE0My8zNDkxMDU0NC5wbmc=/original/jagBNp.png), 审阅日期 2026-12-29。项目整体许可未知，Three.js MIT及Rajdhani OFL独立权利；未独立运行、未取音频，不提供现实运动指南。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/rinkbreaker.webp)。原图 SHA-256 `8e8b0251b3f5fd65eabcd051094dfca744fdc26a595dcc55ac13c80ac445ee1b`；审核帧 SHA-256 `4332cf961f245825ad6be3353a8fe0c68f85927b1669d5cefe7b258f1966d62b`。
+- Away to Me: Sheepdog Trials：[来源](https://dp-lewis.itch.io/away-to-me-sheep-dog-trials)，[原图](https://img.itch.zone/aW1hZ2UvNTM2NjU3MC8zMzM4NjY5OC5qcGc=/original/Lfvhm0.jpg), 审阅日期 2026-12-29。项目及截图复用权未知，音乐署名独立且未访问；Windows作者发布包版本仅元数据，未运行，不提供现实动物管理、铁路或运输操作建议。 作者原图完整等比归一至 1280×720，不额外裁切；不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/away-to-me-sheep-dog-trials.webp)。原图 SHA-256 `b01e6505bc8c7fc653855431c5afdb3727cb32c9c910f17a7d87f1a89de32e3d`；审核帧 SHA-256 `349e284932df72a1bbbcf954f424b1c0737d9889fb1bb0cd65138dbe145ad479`。
+
 ## 游戏截图：12 月 29 日审阅的五款游戏作者截图
 
 作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
