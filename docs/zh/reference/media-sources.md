@@ -4,6 +4,27 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：12 月 30 日审阅的六款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Ghost Shift：[来源](https://funkyape.itch.io/ghost-shift)，[原图](https://img.itch.zone/aW1hZ2UvNTU1NTk2MC8zMzUzODkyNi5wbmc=/original/ofd04B.png), 审阅日期 2026-12-30。项目及截图复用权未知，保留作者署名与原图竖屏比例，不裁切；未获取音频。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/ghost-shift.webp)。原图 SHA-256 `d264ff9d62b633b1d7e2fdbe83c6a8b7b9b0cbe22e3dd104e451fb2842dace7a`；审核帧 SHA-256 `51ea546155d0fa2e50262c15ae8a87fc873df834d035182c6eb15528c69c7408`。
+- Cube Snap：[来源](https://xaplore.itch.io/cube-snap)，[原图](https://img.itch.zone/aW1hZ2UvNTQ5Njc0MC8zMzE1MDczNC5wbmc=/original/kXgOoW.png), 审阅日期 2026-12-30。项目及截图复用权未知，仅保留作者署名与出处，未获取音频。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/cube-snap.webp)。原图 SHA-256 `1981afa355a52e65a39528847e03473939e6a296771eec070b54c10223194e68`；审核帧 SHA-256 `ada1b133faa1928ffcb278abec954d627e99c7b0f55235be80148a9388442acd`。
+- Bonsai Studio：[来源](https://ynotved.itch.io/bonsai-studio)，[原图](https://img.itch.zone/aW1hZ2UvNTM1MTU1OS8zMjE4NjYyMS5wbmc=/original/Ow73pB.png), 审阅日期 2026-12-30。项目及截图复用权未知，保留作者署名，排除概念图，未获取音频。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/bonsai-studio.webp)。原图 SHA-256 `9655d1df262700608887c4b87933e8e8f525ffa3df7e577910762adb9266c1c0`；审核帧 SHA-256 `4ae503bf557ad5e7fd79d0bd762d16956f67eef97f534e4811c6eb233024266d`。
+- Portico：[来源](https://nateaune.itch.io/portico)，[原图](https://img.itch.zone/aW1hZ2UvNTY2MDI4My8zNDIwNTkxNi5wbmc=/original/u3GL4I.png), 审阅日期 2026-12-30。项目及截图复用权未知，仅保留作者署名，不推断第三方品牌或素材权利，未获取音频。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/portico.webp)。原图 SHA-256 `4b45e494753ec551b3942109ad314e09dd18d5d2190f2c43fea134e776a5148d`；审核帧 SHA-256 `22bd863884aab1032de50301d14cc36366e1089c723c07c3ba7ffed87aefb3a3`。
+- Magnet Builder：[来源](https://newkrok.itch.io/magnet-builder)，[原图](https://img.itch.zone/aW1hZ2UvNTY0ODE5MS8zNDEyNzU4NC5wbmc=/original/seqIYj.png), 审阅日期 2026-12-30。项目及截图复用权未知，仅保留作者署名，未获取音频或访问在线用户作品。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/magnet-builder.webp)。原图 SHA-256 `aac76230dda335818ddf4d66f107a5e808ba186964a0e11c1ca9f3f3baa0a4ab`；审核帧 SHA-256 `da0b6936fb031bcf83bb3c8e510ebc4954552361ff3f811a3b58ff09358fb26b`。
+- Prism Rails：[来源](https://blockforgegames.itch.io/prism-rails)，[原图](https://img.itch.zone/aW1hZ2UvNTYxMTc4NS8zMzg5NDQ0Ny5qcGc=/original/BFwODM.jpg), 审阅日期 2026-12-30。项目及截图复用权未知，作者原图完整等比归一至1280×720，不额外裁切；具体输入、构建及是否为起始布局/fixture不明，不提供现实铁路、过山车及工程指导，未运行或取得音频。[WebP 预览](../../../website/public/media/learning/prism-rails.webp)。原图 SHA-256 `1b68838b1e24085c07fff3b43b8e9b6c32325adcf594ab7df856d92db501c43d`；审核帧 SHA-256 `136407b62ebff3dd76a78045726b8c4e604f2bd5faecf52aa008d8208bf3ec00`。
+
+## 游戏截图：12 月 30 日审阅的五款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- IRONSPIN：[来源](https://tazarosu.itch.io/shape-up-koma)，[原图](https://img.itch.zone/aW1hZ2UvNTY3MDM3OS8zNDgxOTIwMC5qcGc=/original/5yPbUg.jpg), 审阅日期 2026-12-30。项目及截图复用权未知，仅保留原作者署名。比赛[原作者披露](https://itch.io/jam/ai-jam-6/rate/5670379) 支持AI及游戏出处，不推断更广素材许可；未获取音频。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/ironspin.webp)。原图 SHA-256 `e99904284ada77c8c09b2134a7aa4a9bbb910cdb8f30b8d0eef93df7a3554142`；审核帧 SHA-256 `0388be0958d09010ae6f7d5b2607eca669b3d25596a899d4ac388fdc5f24b8bc`。
+- After the Wind：[来源](https://onium.itch.io/after-the-wind)，[原图](https://img.itch.zone/aW1hZ2UvNTMzNTc4My8zMjA3NzM2MC5qcGc=/original/kJjgsk.jpg), 审阅日期 2026-12-30。作者声明游戏代码及原创贡献为MIT，捆绑第三方素材独立许可，未访问包内通知；截图复用权未独立核实。保留作者署名，未获取音频。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/after-the-wind.webp)。原图 SHA-256 `fe72d38636f2c7169a2c009ffc6bd7090fba9830fb51e62f831c7517a620236b`；审核帧 SHA-256 `66022c6a1e5e9955be2a6d2425272a2b4251ea8b6c5677a9e8f7ac15b7ac45e9`。
+- Steal the Colors：[来源](https://coldfox10.itch.io/steal-the-colors)，[原图](https://img.itch.zone/aW1hZ2UvNTY0NDY5OS8zNDEwNTc1My5wbmc=/original/FzjzFV.png), 审阅日期 2026-12-30。项目及截图复用权未知。保留作者署名，作者所述CC0音效单独记录，未获取音频或推断更广权利。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/steal-the-colors.webp)。原图 SHA-256 `43fff793f3b0e944cfba2bfd97cc82530e56789207b8f796dbcb9121a30cd5c2`；审核帧 SHA-256 `c8c34d460f271be129eca96edd92b67f5ec358c0673c9adc251361f4f0d123c1`。
+- Morph Rush：[来源](https://panomni.itch.io/morph-rush)，[原图](https://img.itch.zone/aW1hZ2UvNTUxMjMxMi8zMzI1NTQyMS5wbmc=/original/17DtW6.png), 审阅日期 2026-12-30。项目及截图复用权未知，保留作者署名，不推断更广复用权，未获取音频。 作者原图完整等比归一至1280×720，不额外裁切，不暗示更广复用权。[WebP 预览](../../../website/public/media/learning/morph-rush.webp)。原图 SHA-256 `9502e5932aa05ae9b45259290bd5db265ebe5aef7eb569ec2f3151e486411f5b`；审核帧 SHA-256 `f8f604f09c9e491700541bbb42482e0a7b5d42dd3a9a93ba48175a54868884db`。
+- Metro District: The Living City：[来源](https://html7500.itch.io/metro-district)，[原图](https://img.itch.zone/aW1hZ2UvNTM1MTk2Mi8zMjE4OTI2NS5wbmc=/original/GbTBBG.png), 审阅日期 2026-12-30。项目及截图复用权未知，作者署名Kenney CC0模型与特效独立；游戏配乐不允许游戏外重分发且未获取。作者原图完整等比归一至1280×720，不额外裁切，不作现实设施或财务指导。[WebP 预览](../../../website/public/media/learning/metro-district.webp)。原图 SHA-256 `3f000b8d40d4778fea7746b8ccd43869e5ccd8a210250797782990e57365b62e`；审核帧 SHA-256 `f79f0ee50b94983600ed521d48f1e10b0c8122a0e97aba5d8a0f1a1bb00b613e`。
+
 ## 游戏截图：12 月 30 日审阅的两款游戏作者截图
 
 作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
