@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **811 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **816 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -31,7 +31,7 @@
 - [4. 2D 美术与精灵](#2d) — 321 项资源
 - [5. 3D 资产与动画](#3d) — 160 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 93 项资源
+- [7. 游戏生成与设计](#production) — 98 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -7123,6 +7123,11 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Godotwright](https://github.com/laaielichter/Godotwright) · 2026 | 面向编码智能体的版本化离线 Godot API、GDScript 审查、场景工具与引擎质检。 | 工具与平台 | 代码开发 / 测试验证 |
 | [Godot Offstage](https://github.com/AlexeyPlatkovsky/godot-offstage) · 2026 | 支持无界面或隐藏窗口测试及有界物理帧输入的本地 Godot MCP 扩展。 | 工具与平台 | 测试验证 |
 | [Playtester](https://github.com/Preponderous-Software/playtester) · 2026 | 面向 Linux 或 WSL2 的配置驱动并行游戏测试会话与结构化报告。 | 工具与平台 | 测试验证 |
+| [Gua](https://github.com/gua-project/gua) · 2026 | 用于 Godot 与 Unity 的语义游戏界面测试，支持本地回放和视觉对比。 | 工具与平台 | 测试验证 |
+| [Godot Editor MCP · hybridindie](https://github.com/hybridindie/godot-mcp) · 2026 | 版本化 Godot 编辑器自动化，包含检查、项目工具及修改确认机制。 | 工具与平台 | 代码开发 / 测试验证 |
+| [Godot MCP · satelliteoflove](https://github.com/satelliteoflove/godot-mcp) · 2026 | 面向智能体的 Godot 实时状态观察和有界时钟步进测试工具。 | 工具与平台 | 测试验证 |
+| [GameForge Harness](https://github.com/AlbusChen/GameForge-Harness) · 2026 | 将求解智能体的游戏交付与独立产物验证分离的开放式游戏开发框架。 | 工具与平台 | 代码开发 / 测试验证 |
+| [Unity Playtest Agent · masontmorris](https://github.com/masontmorris/unity-playtest-agent) · 2026 | 了解项目源码的游戏试玩智能体，支持重置后不依赖模型的缺陷回放。 | 工具与平台 | 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -7247,6 +7252,36 @@ MIT v0.4.0 alpha 源码检查标识、重复占位符、译文、词汇表和图
 固定开发版 0.4.1.dev0 使用 Xvfb、脚本输入和截图，可选针对特定游戏的状态及事件探针。精确作者 CI 通过配置测试、脚本演示冒烟及截图／自动化循环。实验性截图决策引擎明确为模拟实现，未集成 AI 模型；外部智能体编排与脚本测试并不能证明自主试玩或真人验证。第三方游戏及系统依赖独立许可。未下载或运行演示、图片、游戏或软件。
 
 标签: `Parallel playtesting` · `Screenshot probes` · `QA`. 资料审阅日期: 2026-12-29. 延伸阅读: [Pinned author source](https://github.com/Preponderous-Software/playtester/tree/408a4342211207346341c8ac64b82362abd8287c) · [MIT original code license](https://github.com/Preponderous-Software/playtester/blob/408a4342211207346341c8ac64b82362abd8287c/LICENSE) · [Author CI](https://github.com/Preponderous-Software/playtester/actions/runs/50260531898)
+
+**[Gua](https://github.com/gua-project/gua)**
+
+作者 v1.5.5 集成 Godot 4.7 与 Unity 6000.5+ 桌面 Mono，提供语义定位、独立 .NET 测试、虚拟时间及显式启用的自动化配置。精确发布 CI 通过软件包及原生引擎冒烟任务，但同提交的远程变体工作流失败，其中 macOS AI Player 任务取消。普通发行构建不同于 QA 或主动启用的 AI Player 构建。本地测试无需云账户；可选云端报告共享和第三方引擎另有条款。未使用游戏、服务、凭据或运行时。
+
+标签: `Semantic UI` · `Replay` · `Cross-engine QA`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/gua-project/gua/tree/f2800d9167b0784383bda32759ee6103a55cbec0) · [MIT original code license](https://github.com/gua-project/gua/blob/f2800d9167b0784383bda32759ee6103a55cbec0/LICENSE) · [Exact release](https://github.com/gua-project/gua/releases/tag/gua-v1.5.5) · [Author release CI](https://github.com/gua-project/gua/actions/runs/52274516380) · [Same-commit remote variant CI failure](https://github.com/gua-project/gua/actions/runs/51528065259)
+
+**[Godot Editor MCP · hybridindie](https://github.com/hybridindie/godot-mcp)**
+
+作者稳定版 2026.12.28.1 声明支持 Godot 4.4–4.8，含 29 类 208 个工具，核心之外默认启用检查，支持可撤销操作、预演及确认控制。精确作者 CI 五项通过，包括 Godot 4.4 最低版本解析／冒烟、pytest、Ruff、mypy 和兼容检查。作者的 Godot 4.8 验证声明与该最低版本 CI 分开；权限控制不是操作系统沙箱。未安装或运行原生工程及软件包。
+
+标签: `Godot` · `Editor` · `MCP`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/hybridindie/godot-mcp/tree/ec299074dd466f383cd500052acc5627c857f1bb) · [MIT original code license](https://github.com/hybridindie/godot-mcp/blob/ec299074dd466f383cd500052acc5627c857f1bb/LICENSE) · [Stable release](https://github.com/hybridindie/godot-mcp/releases/tag/2026.12.28.1) · [Exact author CI](https://github.com/hybridindie/godot-mcp/actions/runs/52352244531)
+
+**[Godot MCP · satelliteoflove](https://github.com/satelliteoflove/godot-mcp)**
+
+作者 v4.4.0 描述游戏时钟步进、结构化状态、输入模拟及读写工具分离。运行时场景注入属于设置测试状态的钩子，不是正常玩法证据。可选只读选项不代表操作系统隔离。精确作者 CI 通过构建、覆盖率和协议测试，发布工作流亦通过；并非独立原生引擎测试或完整玩法质量证明。未运行程序、工程、媒体或运行时。
+
+标签: `Godot` · `Live state` · `Bounded replay`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/satelliteoflove/godot-mcp/tree/590017fb75e4bdc70e9508252bb90610c97ea9af) · [MIT original code license](https://github.com/satelliteoflove/godot-mcp/blob/590017fb75e4bdc70e9508252bb90610c97ea9af/LICENSE) · [Author release](https://github.com/satelliteoflove/godot-mcp/releases/tag/godot-mcp-v4.4.0) · [Author CI](https://github.com/satelliteoflove/godot-mcp/actions/runs/52039612544) · [Author release workflow](https://github.com/satelliteoflove/godot-mcp/actions/runs/52039612578)
+
+**[GameForge Harness](https://github.com/AlbusChen/GameForge-Harness)**
+
+作者 alpha 框架为 Godot 和 Unity 提供独立构建、启动、回放及交付关卡，Unreal 尚在计划中。作者 GameCraft-Bench Full140 的 63.15% 为订阅模型裁判近似值，不是正式榜单。GameDevBench Full332 报告 213/332 对 184/332，但 token 和求解时间分别增加 52.8% 与 33.3%，不证明效率更高。构建或启动关卡不等于完整试玩；引擎输入、系统输入与项目自带冒烟测试应区分。不附带强隔离环境。精确作者 Python 契约及打包 CI 通过，非独立引擎复现。未运行软件、基准任务、媒体及模型服务。
+
+标签: `Independent evaluation` · `Artifact verification` · `Game agents`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/AlbusChen/GameForge-Harness/tree/7c2e63f374621d935349edca47f7c880c8b3d6a6) · [Apache-2.0 original code license](https://github.com/AlbusChen/GameForge-Harness/blob/7c2e63f374621d935349edca47f7c880c8b3d6a6/LICENSE) · [Author evaluation index](https://github.com/AlbusChen/GameForge-Harness/blob/7c2e63f374621d935349edca47f7c880c8b3d6a6/docs/harness-evaluation-index.md) · [Exact author CI](https://github.com/AlbusChen/GameForge-Harness/actions/runs/37889350697)
+
+**[Unity Playtest Agent · masontmorris](https://github.com/masontmorris/unity-playtest-agent)**
+
+作者黑客松工具读取特权状态并使用普通输入事件，随后反复重置回放缺陷而不调用模型。作者仅发现五个留出植入缺陷中的一个，并报告干净版本仍有误报。原始 Unity 验证限 Windows 编辑器，需要工程源码，且存在不限帧率引发的时间问题；未证明发布构建或通用自主质检。精确作者 CI 五项通过，涉及 Python 契约、不含 Unity 的 IL 扫描、无浏览器/GPU 的 Three.js 桥及密钥扫描。根软件 AGPL-3.0-only，Unity 桥 Apache-2.0，Three.js 桥 MIT 或 Apache-2.0。外部游戏资产、模型和服务另有条款。未运行软件、模型或游戏。
+
+标签: `Playtesting` · `Finding replay` · `State probes`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/masontmorris/unity-playtest-agent/tree/5e7f2e5e03c9a099545568501de6c16065e1eb4b) · [AGPL-3.0-only original code license](https://github.com/masontmorris/unity-playtest-agent/blob/5e7f2e5e03c9a099545568501de6c16065e1eb4b/LICENSE) · [Pinned component license explanation](https://github.com/masontmorris/unity-playtest-agent/blob/5e7f2e5e03c9a099545568501de6c16065e1eb4b/README.md#license) · [Exact author CI](https://github.com/masontmorris/unity-playtest-agent/actions/runs/43110212700)
 
 **[Tiled](https://www.mapeditor.org/)**
 

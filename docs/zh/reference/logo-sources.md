@@ -433,6 +433,11 @@
 | Godotwright | laaielichter | 维护者 | [一手来源](https://github.com/laaielichter/Godotwright/blob/3330b6831acbc40a3f644bc93317d3cc174641da/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Godot Offstage | Alexey Platkovsky and Godot Offstage contributors | 维护者 | [一手来源](https://github.com/AlexeyPlatkovsky/godot-offstage/blob/4fdd40156b2269e7e58912218058c2ba88a199b2/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Playtester | Daniel McCoy Stephenson | 维护者 | [一手来源](https://github.com/Preponderous-Software/playtester/blob/408a4342211207346341c8ac64b82362abd8287c/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Gua | link1345 | 维护者 | [一手来源](https://github.com/gua-project/gua/blob/f2800d9167b0784383bda32759ee6103a55cbec0/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Editor MCP · hybridindie | Johnny D | 维护者 | [一手来源](https://github.com/hybridindie/godot-mcp/blob/ec299074dd466f383cd500052acc5627c857f1bb/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot MCP · satelliteoflove | satelliteoflove | 维护者 | [一手来源](https://github.com/satelliteoflove/godot-mcp/blob/590017fb75e4bdc70e9508252bb90610c97ea9af/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| GameForge Harness | AlbusChen | 维护者 | [一手来源](https://github.com/AlbusChen/GameForge-Harness/blob/7c2e63f374621d935349edca47f7c880c8b3d6a6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Unity Playtest Agent · masontmorris | masontmorris | 维护者 | [一手来源](https://github.com/masontmorris/unity-playtest-agent/blob/5e7f2e5e03c9a099545568501de6c16065e1eb4b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2135,3 +2140,23 @@ Steam 字标取自 Valve 官方商店页面，标识本指南介绍的游戏分�
 ### Playtester
 
 依据固定原作者代码许可及仓库署名；不采用项目标志或参考资产。
+
+### Gua
+
+依据固定作者代码许可与维护者署名；不采用项目标志或参考资产。
+
+### Godot Editor MCP · hybridindie
+
+依据固定作者代码许可与维护者署名；不采用项目标志或参考资产。
+
+### Godot MCP · satelliteoflove
+
+MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteoflove，不推测版权归属，不采用项目标志或资产。
+
+### GameForge Harness
+
+署名仓库维护者 AlbusChen 及固定原始软件许可；通用 Apache 许可文本未指定版权人，不采用标志或参考资产。
+
+### Unity Playtest Agent · masontmorris
+
+依据固定作者代码许可与维护者署名；不采用项目标志或参考资产。

@@ -813,6 +813,11 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Godotwright | laaielichter | creator | [Primary source](https://github.com/laaielichter/Godotwright/blob/3330b6831acbc40a3f644bc93317d3cc174641da/LICENSE) | No published project mark | Maintainer name only |
 | Godot Offstage | Alexey Platkovsky and Godot Offstage contributors | creator | [Primary source](https://github.com/AlexeyPlatkovsky/godot-offstage/blob/4fdd40156b2269e7e58912218058c2ba88a199b2/LICENSE) | No published project mark | Maintainer name only |
 | Playtester | Daniel McCoy Stephenson | creator | [Primary source](https://github.com/Preponderous-Software/playtester/blob/408a4342211207346341c8ac64b82362abd8287c/LICENSE) | No published project mark | Maintainer name only |
+| Gua | link1345 | creator | [Primary source](https://github.com/gua-project/gua/blob/f2800d9167b0784383bda32759ee6103a55cbec0/LICENSE) | No published project mark | Maintainer name only |
+| Godot Editor MCP · hybridindie | Johnny D | creator | [Primary source](https://github.com/hybridindie/godot-mcp/blob/ec299074dd466f383cd500052acc5627c857f1bb/LICENSE) | No published project mark | Maintainer name only |
+| Godot MCP · satelliteoflove | satelliteoflove | creator | [Primary source](https://github.com/satelliteoflove/godot-mcp/blob/590017fb75e4bdc70e9508252bb90610c97ea9af/LICENSE) | No published project mark | Maintainer name only |
+| GameForge Harness | AlbusChen | creator | [Primary source](https://github.com/AlbusChen/GameForge-Harness/blob/7c2e63f374621d935349edca47f7c880c8b3d6a6/LICENSE) | No published project mark | Maintainer name only |
+| Unity Playtest Agent · masontmorris | masontmorris | creator | [Primary source](https://github.com/masontmorris/unity-playtest-agent/blob/5e7f2e5e03c9a099545568501de6c16065e1eb4b/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -4089,6 +4094,26 @@ Attribution follows the pinned original code license and author repository; no p
 ### Playtester
 
 Attribution follows the pinned original code license and author repository; no project mark or asset is adopted.
+
+### Gua
+
+Attribution follows the pinned original code license and repository maintainer; no project mark or asset is adopted.
+
+### Godot Editor MCP · hybridindie
+
+Attribution follows the pinned original code license and repository maintainer; no project mark or asset is adopted.
+
+### Godot MCP · satelliteoflove
+
+MIT copyright notice gives a year without a named holder. Credit repository maintainer satelliteoflove only; no project mark or asset is adopted.
+
+### GameForge Harness
+
+Credit the repository maintainer AlbusChen and pinned original software license; the generic Apache license text does not name a rights holder. No logo or reference asset is adopted.
+
+### Unity Playtest Agent · masontmorris
+
+Attribution follows the pinned original code license and repository maintainer; no project mark or asset is adopted.
 
 ### SWE-Game
 

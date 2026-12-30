@@ -21471,5 +21471,35 @@
     "description": "b1858ab976e1cd8c3d5221b76b97a7a8ac973b25cd9b5eb7a9483b2f6fa33508",
     "aiUse": "38fdf739224d37aa05ac197173ba1fca3e810c7fd2dd0592a1928efdc710f78b",
     "steps": "733f8ea9e91cfb8a6ee057d8c6a1feb42587f9598c96fc7555640ca24ac7ee9d"
+  },
+  "paper:paper-arxiv-2605-13129": {
+    "description": "abf324934e88de36f9fd37b4f9fb2fb135271a0ff6812b4090989691d6edd9ca",
+    "classification": "1732df7a8eac6cc81b50b4a4587d77c597afbaffe55d5fed23e97649a6cb047f",
+    "topics": "9f4f1e717f2839d7dc1462633060d15a4e5acf538d3053375dfc5530d2072b3b"
+  },
+  "paper:paper-arxiv-2604-23629": {
+    "description": "a3201416742995ddca7500bc115c58480cdea124bdb9467bf2039f0dfedc0725",
+    "classification": "d9dcf2e274bb51c3219d543fbcffa77bb9b7273ed82f7816da16204817f711f1",
+    "topics": "1c9e340404741aecd9942787d301631eeeef49161de0063db08fa72bc685ee1b"
+  },
+  "resource:gua-game-ui-testing": {
+    "summary": "c34f899ff52950c125df5ceda20564f0c0d76616f5ea33e66788026b8d6ae108",
+    "detail": "b50d13ebc9784c8c835cae8b1daefbb2ebbec1d6f980f4e506f734dec4af977a"
+  },
+  "resource:hybridindie-godot-editor-mcp": {
+    "summary": "e032c005d6f650cc7e73a6911114e768e108c797e5ba7355b316355bd04437f9",
+    "detail": "3115473be720292e2593a4e4f830bdb3470ded158211b1e001378f9cb8ffa111"
+  },
+  "resource:satelliteoflove-godot-mcp": {
+    "summary": "01d7e0fba55cfb18bc831ccc73962197bcdb56d00bf0ee2322a036d4cfd36132",
+    "detail": "2b8ec49890a8afb5e9d8bd95e6a834bb9e5146cb562d97f46d1beba8b97e1cfb"
+  },
+  "resource:gameforge-harness": {
+    "summary": "e44f01e27128feb1a6d81043831a6f760be056f8fda168aeb43e44d742df47ea",
+    "detail": "f20aaab5d7be1acc138154b1f9fef28dfc5cc454df56efe83db422d8687b04a3"
+  },
+  "resource:unity-playtest-agent-masontmorris": {
+    "summary": "ffac50c8a59752213f76c89e93e8a558e92eeeedc9c691719c88e4f909f2618b",
+    "detail": "937779d5e34ab9cf9db00b162db1165b5b406b59dbbf4d7aff75471e35c697e4"
   }
 }

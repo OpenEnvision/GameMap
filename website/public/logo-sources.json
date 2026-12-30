@@ -8499,5 +8499,50 @@
     "logoSourceUrl": null,
     "notes": "Attribution follows the pinned original code license and author repository; no project mark or asset is adopted.",
     "sha256": null
+  },
+  "gua-game-ui-testing": {
+    "organization": "link1345",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/gua-project/gua/blob/f2800d9167b0784383bda32759ee6103a55cbec0/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the pinned original code license and repository maintainer; no project mark or asset is adopted.",
+    "sha256": null
+  },
+  "hybridindie-godot-editor-mcp": {
+    "organization": "Johnny D",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/hybridindie/godot-mcp/blob/ec299074dd466f383cd500052acc5627c857f1bb/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the pinned original code license and repository maintainer; no project mark or asset is adopted.",
+    "sha256": null
+  },
+  "satelliteoflove-godot-mcp": {
+    "organization": "satelliteoflove",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/satelliteoflove/godot-mcp/blob/590017fb75e4bdc70e9508252bb90610c97ea9af/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "MIT copyright notice gives a year without a named holder. Credit repository maintainer satelliteoflove only; no project mark or asset is adopted.",
+    "sha256": null
+  },
+  "gameforge-harness": {
+    "organization": "AlbusChen",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/AlbusChen/GameForge-Harness/blob/7c2e63f374621d935349edca47f7c880c8b3d6a6/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit the repository maintainer AlbusChen and pinned original software license; the generic Apache license text does not name a rights holder. No logo or reference asset is adopted.",
+    "sha256": null
+  },
+  "unity-playtest-agent-masontmorris": {
+    "organization": "masontmorris",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/masontmorris/unity-playtest-agent/blob/5e7f2e5e03c9a099545568501de6c16065e1eb4b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Attribution follows the pinned original code license and repository maintainer; no project mark or asset is adopted.",
+    "sha256": null
   }
 }
