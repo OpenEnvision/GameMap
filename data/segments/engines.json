@@ -1151,5 +1151,100 @@
     ],
     "year": 2026,
     "verified": "2026-12-29"
+  },
+  {
+    "id": "shuyi-engine",
+    "name": "Shuyi Engine",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Agent-oriented Rust engine for deterministic grid-based 2D pixel games.",
+    "detail": "Author workspace v0.1.1 supports tile-grid turn-based or real-time pixel games, seeded inputs, CLI/MCP and headless testing. Exact author CI passed cross-platform, WASM, rendering, determinism and MCP jobs; Indexes skipped. Free movement, camera and smooth non-pixel 2D are planned, not current capabilities. Original engine MIT OR Apache-2.0; OFL fonts, vendored assets and dependencies have separate terms. No game, asset or runtime was retrieved or run.",
+    "url": "https://github.com/ibasho-corp/shuyi-engine",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/ibasho-corp/shuyi-engine/tree/8868937ee9fdc17d7c5d09060cd7425642e3056d"
+      },
+      {
+        "label": "MIT original code license",
+        "url": "https://github.com/ibasho-corp/shuyi-engine/blob/8868937ee9fdc17d7c5d09060cd7425642e3056d/LICENSE-MIT"
+      },
+      {
+        "label": "Apache-2.0 alternative code license",
+        "url": "https://github.com/ibasho-corp/shuyi-engine/blob/8868937ee9fdc17d7c5d09060cd7425642e3056d/LICENSE-APACHE"
+      },
+      {
+        "label": "Third-party assets and notices",
+        "url": "https://github.com/ibasho-corp/shuyi-engine/blob/8868937ee9fdc17d7c5d09060cd7425642e3056d/THIRD_PARTY_ASSETS.md"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/ibasho-corp/shuyi-engine/actions/runs/52392360234"
+      }
+    ],
+    "tags": [
+      "Rust",
+      "Deterministic tests",
+      "Grid games",
+      "MCP"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "briojs-core",
+    "name": "BrioJS Core",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Web 2D and 3D game engine with seeded simulation, explicit stepping and serializable checkpoints.",
+    "detail": "Author v0.4.1 provides WebGL2 and Canvas2D rendering, glTF paths, manual stepping and snapshots. Exact author CI nine jobs passed, including Chromium browser E2E, Node 22/24 and five downstream projects. Plain Node headless execution, WebGPU and LOD are planned; companion MCP beta has only brio_project_info, not full authoring. MIT original code plus adapted Three.js/Godot notices; zero runtime dependencies do not clear upstream copyright. No engine, package or game was run.",
+    "url": "https://github.com/brio-js/core",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/brio-js/core/tree/599aff717a86aeef7796693ab61f15fe45708d39"
+      },
+      {
+        "label": "MIT original code license",
+        "url": "https://github.com/brio-js/core/blob/599aff717a86aeef7796693ab61f15fe45708d39/LICENSE.txt"
+      },
+      {
+        "label": "Proposed MCP authoring architecture",
+        "url": "https://github.com/brio-js/core/blob/599aff717a86aeef7796693ab61f15fe45708d39/docs/architecture/MCP_GAME_AUTHORING.md"
+      },
+      {
+        "label": "Companion MCP beta (one tool)",
+        "url": "https://github.com/brio-js/mcp/tree/413c18549614bad97634cb99126b7b5c244c4cbf"
+      },
+      {
+        "label": "Exact author CI",
+        "url": "https://github.com/brio-js/core/actions/runs/52278062230"
+      }
+    ],
+    "tags": [
+      "WebGL2",
+      "Replay",
+      "Checkpoints",
+      "Game engine"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

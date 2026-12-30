@@ -8544,5 +8544,32 @@
     "logoSourceUrl": null,
     "notes": "Attribution follows the pinned original code license and repository maintainer; no project mark or asset is adopted.",
     "sha256": null
+  },
+  "shuyi-engine": {
+    "organization": "Nick Wentz",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ibasho-corp/shuyi-engine/blob/8868937ee9fdc17d7c5d09060cd7425642e3056d/LICENSE-MIT",
+    "logoSourceUrl": null,
+    "notes": "Credit Nick Wentz as named in the pinned original MIT license; alternative Apache-2.0 terms and third-party notices are distinct. No logo or asset is adopted.",
+    "sha256": null
+  },
+  "briojs-core": {
+    "organization": "Gustavo Luiz Gregorio",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/brio-js/core/blob/599aff717a86aeef7796693ab61f15fe45708d39/LICENSE.txt",
+    "logoSourceUrl": null,
+    "notes": "Credit Gustavo Luiz Gregorio as named in the pinned MIT license; adapted upstream notices remain separate. No logo or asset is adopted.",
+    "sha256": null
+  },
+  "godot-gamestudio-schmoenraad": {
+    "organization": "schmoenraad",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Credit repository maintainer schmoenraad; the generic Apache-2.0 license does not identify a holder. No logo or reference asset is adopted.",
+    "sha256": null
   }
 }

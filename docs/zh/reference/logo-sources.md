@@ -438,6 +438,9 @@
 | Godot MCP · satelliteoflove | satelliteoflove | 维护者 | [一手来源](https://github.com/satelliteoflove/godot-mcp/blob/590017fb75e4bdc70e9508252bb90610c97ea9af/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | GameForge Harness | AlbusChen | 维护者 | [一手来源](https://github.com/AlbusChen/GameForge-Harness/blob/7c2e63f374621d935349edca47f7c880c8b3d6a6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Unity Playtest Agent · masontmorris | masontmorris | 维护者 | [一手来源](https://github.com/masontmorris/unity-playtest-agent/blob/5e7f2e5e03c9a099545568501de6c16065e1eb4b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Shuyi Engine | Nick Wentz | 维护者 | [一手来源](https://github.com/ibasho-corp/shuyi-engine/blob/8868937ee9fdc17d7c5d09060cd7425642e3056d/LICENSE-MIT) | 仅署名维护者 | 仅显示维护者名称 |
+| BrioJS Core | Gustavo Luiz Gregorio | 维护者 | [一手来源](https://github.com/brio-js/core/blob/599aff717a86aeef7796693ab61f15fe45708d39/LICENSE.txt) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Gamestudio | schmoenraad | 维护者 | [一手来源](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2160,3 +2163,15 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Unity Playtest Agent · masontmorris
 
 依据固定作者代码许可与维护者署名；不采用项目标志或参考资产。
+
+### Shuyi Engine
+
+依据固定原始 MIT 许可具名署名 Nick Wentz；另有 Apache-2.0 可选许可及独立第三方条款，不采用项目标志或资产。
+
+### BrioJS Core
+
+依据固定 MIT 许可具名署名 Gustavo Luiz Gregorio；保留上游改编来源的独立署名要求，不采用项目标志或资产。
+
+### Godot Gamestudio
+
+署名仓库维护者 schmoenraad；通用 Apache-2.0 许可未指定版权人，不推测归属、不采用项目标志或参考资产。

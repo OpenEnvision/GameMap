@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **816 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **819 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -27,11 +27,11 @@ This catalog lists **816 resources** across game engines, assets, coding agents,
 
 - [1. Coding agents](#agents) — 26 resources
 - [2. Engine & creation MCP servers](#engine-mcp) — 14 resources
-- [3. Engines & rendering](#engines) — 130 resources
+- [3. Engines & rendering](#engines) — 132 resources
 - [4. 2D art & sprites](#2d) — 321 resources
 - [5. 3D assets & animation](#3d) — 160 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 98 resources
+- [7. Game creation & design](#production) — 99 resources
 - [8. Publishing](#publishing) — 27 resources
 
 <a id="agents"></a>
@@ -397,6 +397,8 @@ Tags: `Official` · `PlayCanvas` · `MCP` · `Editor automation` · `Runtime ver
 | [LÖVE](https://love2d.org/) | Make 2D games in Lua using callbacks for loading assets, updating gameplay and drawing each frame. | Tools & platforms | Coding / Scenes |
 | [Renew Engine](https://github.com/renew-engine/renew) · 2026 | Rust game engine with fixed-point simulation, headless CLI and MCP. | Tools & platforms | Coding / Testing / Runtime AI |
 | [RPG Reactor](https://github.com/Psychronic-Games/RPGReactor) · 2026 | Open-source RPG editor and runtime for MV/MZ-style maps, events and databases, with 2D and 3D rendering. | Tools & platforms | Coding / Assets / Scenes / Testing / Shipping |
+| [Shuyi Engine](https://github.com/ibasho-corp/shuyi-engine) · 2026 | Agent-oriented Rust engine for deterministic grid-based 2D pixel games. | Tools & platforms | Coding / Testing |
+| [BrioJS Core](https://github.com/brio-js/core) · 2026 | Web 2D and 3D game engine with seeded simulation, explicit stepping and serializable checkpoints. | Tools & platforms | Coding / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -442,6 +444,18 @@ Tags: `Rust` · `Determinism` · `MCP` · `Headless`. Source reviewed: 2026-12-2
 MIT v0.99.8.7 original code includes an NW.js editor, PixiJS 8 and Three.js renderer, complementary MV/MZ plugin layers and legacy imports. Pinned status explicitly says isolated scenes do not establish full-game compatibility; weak-GPU and fallback paths require further verification. The author release CI passed nine Node/check jobs. Third-party projects, assets and plugin terms remain separate. Author itch lists free, optional support. No binary, sample project, model or runtime was downloaded or run.
 
 Tags: `RPG` · `Editor` · `Compatibility` · `Three.js`. Source reviewed: 2026-12-29. Further reading: [Pinned source release](https://github.com/Psychronic-Games/RPGReactor/tree/eae1596446908d415232c25a427df7daec86479a) · [MIT original code license](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/LICENSE) · [Pinned compatibility status](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/docs/STATUS.md) · [Third-party notices](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/THIRD_PARTY_NOTICES.md) · [Author CI](https://github.com/Psychronic-Games/RPGReactor/actions/runs/52207241403) · [Author distribution](https://psychronic.itch.io/rpg-reactor)
+
+**[Shuyi Engine](https://github.com/ibasho-corp/shuyi-engine)**
+
+Author workspace v0.1.1 supports tile-grid turn-based or real-time pixel games, seeded inputs, CLI/MCP and headless testing. Exact author CI passed cross-platform, WASM, rendering, determinism and MCP jobs; Indexes skipped. Free movement, camera and smooth non-pixel 2D are planned, not current capabilities. Original engine MIT OR Apache-2.0; OFL fonts, vendored assets and dependencies have separate terms. No game, asset or runtime was retrieved or run.
+
+Tags: `Rust` · `Deterministic tests` · `Grid games` · `MCP`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/ibasho-corp/shuyi-engine/tree/8868937ee9fdc17d7c5d09060cd7425642e3056d) · [MIT original code license](https://github.com/ibasho-corp/shuyi-engine/blob/8868937ee9fdc17d7c5d09060cd7425642e3056d/LICENSE-MIT) · [Apache-2.0 alternative code license](https://github.com/ibasho-corp/shuyi-engine/blob/8868937ee9fdc17d7c5d09060cd7425642e3056d/LICENSE-APACHE) · [Third-party assets and notices](https://github.com/ibasho-corp/shuyi-engine/blob/8868937ee9fdc17d7c5d09060cd7425642e3056d/THIRD_PARTY_ASSETS.md) · [Exact author CI](https://github.com/ibasho-corp/shuyi-engine/actions/runs/52392360234)
+
+**[BrioJS Core](https://github.com/brio-js/core)**
+
+Author v0.4.1 provides WebGL2 and Canvas2D rendering, glTF paths, manual stepping and snapshots. Exact author CI nine jobs passed, including Chromium browser E2E, Node 22/24 and five downstream projects. Plain Node headless execution, WebGPU and LOD are planned; companion MCP beta has only brio_project_info, not full authoring. MIT original code plus adapted Three.js/Godot notices; zero runtime dependencies do not clear upstream copyright. No engine, package or game was run.
+
+Tags: `WebGL2` · `Replay` · `Checkpoints` · `Game engine`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/brio-js/core/tree/599aff717a86aeef7796693ab61f15fe45708d39) · [MIT original code license](https://github.com/brio-js/core/blob/599aff717a86aeef7796693ab61f15fe45708d39/LICENSE.txt) · [Proposed MCP authoring architecture](https://github.com/brio-js/core/blob/599aff717a86aeef7796693ab61f15fe45708d39/docs/architecture/MCP_GAME_AUTHORING.md) · [Companion MCP beta (one tool)](https://github.com/brio-js/mcp/tree/413c18549614bad97634cb99126b7b5c244c4cbf) · [Exact author CI](https://github.com/brio-js/core/actions/runs/52278062230)
 
 </details>
 
@@ -6852,6 +6866,7 @@ Tags: `Multiplayer` · `Game backend` · `Matchmaking` · `Player data`. Source 
 | [Level Design Book · unofficial design skill](https://github.com/OpenEnvision/GameMap/tree/main/docs/skills/level-design) · 2026 | An unofficial, agent-neutral adaptation of The Level Design Book for level briefs, blockouts, encounters, wayfinding, and evidence-based playtest reviews. | Tools & platforms | Planning / Scenes / Testing / Shipping |
 | [Wharton Game Development Skillset](https://github.com/wharton-generative-ai-labs/gamedev-skillset) · 2026 | A staged agent skillset for game vision, graybox, content, visuals, polish and handoff. | Tools & platforms | Planning / Coding / Assets / Testing / Shipping |
 | [MAGA (Make Any Game Advanced)](https://github.com/lidge-jun/maga) · 2026 | Engine-agnostic game agent skill with pre-release play-loop and license checks. | Tools & platforms | Planning / Coding / Testing / Shipping |
+| [Godot Gamestudio](https://github.com/schmoenraad/godot-gamestudio) · 2026 | Supervised Godot game-development workflow coordinating maker, reviewer and QA agent roles. | Tools & platforms | Planning / Coding / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -6877,6 +6892,12 @@ Tags: `Agent skills` · `Game production` · `Playtesting`. Source reviewed: 202
 MIT v1.4.0 source includes a development skill, pre-release checks and browser play-loop verification. Author CI reports passing core and arcade workflows; the content hash excludes starter/dist and is not proof of the actual published bundle or full game completion. No installer, game or author workflow was run.
 
 Tags: `Agent skills` · `Game QA` · `Provenance`. Source reviewed: 2026-12-29. Further reading: [Pinned source](https://github.com/lidge-jun/maga/tree/c61bc83274566cb1323809eed9b258c0bb1be1a4) · [MIT code license](https://github.com/lidge-jun/maga/blob/c61bc83274566cb1323809eed9b258c0bb1be1a4/LICENSE) · [Author core CI](https://github.com/lidge-jun/maga/actions/runs/52322506574) · [Author arcade CI](https://github.com/lidge-jun/maga/actions/runs/52322506511)
+
+**[Godot Gamestudio](https://github.com/schmoenraad/godot-gamestudio)**
+
+Pinned author source organizes staged milestones, review and resumability. Exact author validation CI installs Godot and tests adapters and release archives. One author pilot measures exact role IDs (Codex/Gemini 0/3 to 3/3), not general planning; visual fixture Codex both pass in 266.9 versus 446.8 seconds, Gemini both fail, Claude/Kimi inconclusive. No evidence of broad quality or speed benefit. Apache-2.0 original source, separately licensed optional integrations and bundled MIT credits; proposed Pro features are not Community implementation. No installation, editor, benchmark or runtime was run.
+
+Tags: `Godot` · `Agent roles` · `Review` · `QA`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/schmoenraad/godot-gamestudio/tree/9cab0e3b2ab3934e29d5735070657d78e91c253d) · [Apache-2.0 original code license](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/LICENSE) · [Original sources and third-party credits](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/SOURCES.md) · [Author single-fixture pilot](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/docs/benchmark-results/2026-06-14-pilot.md) · [Exact author CI](https://github.com/schmoenraad/godot-gamestudio/actions/runs/28114134907)
 
 </details>
 

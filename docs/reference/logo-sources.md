@@ -71,6 +71,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Residen3d | palamudin | creator | [Primary source](https://github.com/palamudin/Residen3d/blob/6a17557a45cd9ab417041ac01cf031de119178c1/LICENSE) | No published project mark | Maintainer name only |
 | Renew Engine | Renew Engine maintainers | creator | [Primary source](https://github.com/renew-engine/renew/blob/8ff30db2ba53b6c479956b9440823428da54480e/LICENSE) | No published project mark | Maintainer name only |
 | RPG Reactor | Psychronic | creator | [Primary source](https://github.com/Psychronic-Games/RPGReactor/blob/eae1596446908d415232c25a427df7daec86479a/LICENSE) | No published project mark | Maintainer name only |
+| Shuyi Engine | Nick Wentz | creator | [Primary source](https://github.com/ibasho-corp/shuyi-engine/blob/8868937ee9fdc17d7c5d09060cd7425642e3056d/LICENSE-MIT) | No published project mark | Maintainer name only |
+| BrioJS Core | Gustavo Luiz Gregorio | creator | [Primary source](https://github.com/brio-js/core/blob/599aff717a86aeef7796693ab61f15fe45708d39/LICENSE.txt) | No published project mark | Maintainer name only |
 | Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Add and unload an Addressables scene | Unity | brand | [Primary source](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
@@ -845,6 +847,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Level Design Book · unofficial design skill | The Level Design Book · unofficial adaptation | creator | [Primary source](https://book.leveldesignbook.com/appendix/about) | No published project mark | Maintainer name only |
 | Wharton Game Development Skillset | Wharton Generative AI Labs | creator | [Primary source](https://github.com/wharton-generative-ai-labs/gamedev-skillset/blob/2efa534f44d5fa8c7fd8d2b5abf4560cf89aa4f9/LICENSE) | No published project mark | Maintainer name only |
 | MAGA (Make Any Game Advanced) | Byungjun Kim (lidge-jun) and OpenGame contributors | creator | [Primary source](https://github.com/lidge-jun/maga/blob/c61bc83274566cb1323809eed9b258c0bb1be1a4/LICENSE) | No published project mark | Maintainer name only |
+| Godot Gamestudio | schmoenraad | creator | [Primary source](https://github.com/schmoenraad/godot-gamestudio/blob/9cab0e3b2ab3934e29d5735070657d78e91c253d/LICENSE) | No published project mark | Maintainer name only |
 | CrazyGames | CrazyGames | brand | [Primary source](https://developer.crazygames.com/) | [Original image](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
 | Epic Games Store | Epic Games / Epic Games Store | brand | [Primary source](https://store.epicgames.com/en-US/distribution) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | GOG | GOG | brand | [Primary source](https://www.gog.com/pressroom/press-kit/) | [Original image](https://www.gog.com/pressroom/wp-content/uploads/2025/06/GOG_LOGO_DARK.png) | <code>logos/gog-e8ee9c8c97d9.png</code> |
@@ -1126,6 +1129,14 @@ Attribution follows the pinned author repository and original code license; no p
 ### RPG Reactor
 
 Maintainer attribution follows the original-code license of the pinned author release. No logo or sample asset adopted.
+
+### Shuyi Engine
+
+Credit Nick Wentz as named in the pinned original MIT license; alternative Apache-2.0 terms and third-party notices are distinct. No logo or asset is adopted.
+
+### BrioJS Core
+
+Credit Gustavo Luiz Gregorio as named in the pinned MIT license; adapted upstream notices remain separate. No logo or asset is adopted.
 
 ### Unreal Engine · Stream the Sun Temple patio
 
@@ -4222,6 +4233,10 @@ Attribution follows the pinned author repository and original code license; no p
 ### MAGA (Make Any Game Advanced)
 
 Attribution follows the pinned author repository and original code license; no project mark or reference asset is adopted.
+
+### Godot Gamestudio
+
+Credit repository maintainer schmoenraad; the generic Apache-2.0 license does not identify a holder. No logo or reference asset is adopted.
 
 ### CrazyGames
 

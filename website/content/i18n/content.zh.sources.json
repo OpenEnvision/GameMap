@@ -21881,5 +21881,52 @@
     "description": "efa6557e45ecdc75ef1b14e450c0b0f4ddf2571db7a7794bf3a0716cf510e4c3",
     "aiUse": "12e41e126ff7a39874e61e9e04557f1527516b806ab5c5ef0240754e3c2dc938",
     "steps": "cb5bb210de76e253baaafd641a0f02391a491d6fdec888bebc1c39cf8c865a04"
+  },
+  "paper:paper-arxiv-2609-04500": {
+    "description": "53a9bf55bc8fce4d861d6bbd3203c7b43cdfef905df629c584fdbc55db30e057",
+    "classification": "1aa4bfe0dbc2f719d02c471d502874a7f44c1e53b7473f071813002e87ab2e7e",
+    "topics": "5aa80fccfb397ab6af7c64b711550ad3c396a165ea3ab57d2332081067594be7"
+  },
+  "paper:paper-arxiv-2510-04862": {
+    "description": "5b7d5fc984627e7cd36de606775fadbd4e7acbb596ced3c4ccda51a2bd33554c",
+    "classification": "c60e141dabf2e27cd2ea766d6523f1e30f23e5e22111c49ef3caec4a96c7a78c",
+    "topics": "e9eefb999818410814c1dda449d1148c99d1435c7a4c3b2025f8fb6a0c99c9f2"
+  },
+  "paper:paper-arxiv-2503-18748": {
+    "description": "84479e115e924803e4fe7500ef066e8872a716b6b41392e0d1706663195e705e",
+    "classification": "e0f3c4993f01ef95c0224092ac37641e05d20b8dbfae1240d76b7bae599c95d4",
+    "topics": "a2be69944538f98c1390d67e39560379988571adde168f89e1854df4ac8ec5cd"
+  },
+  "paper:paper-arxiv-2610-04253": {
+    "description": "39de08c1157377bb737df613d73b696bb191fbd48b053078ac828464f4979ca0",
+    "classification": "8f280eb8f4d6fada065ce866188b14131499efe08287036675a3efabae7e0bbf",
+    "topics": "c76040ce536413c6b3912e82fe8d9a3ee371ece2d7c84e36ad66dadb53b569bf"
+  },
+  "paper:paper-arxiv-2610-07666": {
+    "description": "a51a98e5bdaf7a8e3fb1e1e89c296f3e41ac76f093522c5aa82e80ea42688156",
+    "classification": "3afb1ae5d2bc53f9412a15b8b86ff7367b51db649f210590130e4822c6bc43d7",
+    "topics": "ff0c0a25162387b8144ab5e8937e44e8e5dbb50dd1dff20cb8304e23f44c24dc"
+  },
+  "paper:paper-arxiv-2508-09860": {
+    "description": "fb6dcfc41a620a998c820911835a9364dcb8002978dc2c7232fa29b03bda644c",
+    "classification": "fdf50cf794c495031cb6bb3070b8a06077a5a2d1214457cfc5536efec69ff1fc",
+    "topics": "238c6563a7fa316f7dd369925b103ded03881c96cc63ad686ddd89762dd0e3ce"
+  },
+  "paper:paper-arxiv-2509-23607": {
+    "description": "ff20ad4a92ea304defe8aed55ec494eb50ee07e3f0176c2d76f9e62aaad82b17",
+    "classification": "debbd6e23b457cd8d35937b891caca86edb4dcd3a3e7fadef8d8eef3529755de",
+    "topics": "c3656b2f056650fde12189a8ac01cf44b1bdc554823f5601e3513c6bf140a077"
+  },
+  "resource:shuyi-engine": {
+    "summary": "4c281ccadc8b5c5810801899139df020a0c9c6c2c61ff6f9008ff0a94794a5ca",
+    "detail": "22b96d6f5cb857ee244840dfdc740af411536ab75d489e41c62679ad16c4fa46"
+  },
+  "resource:briojs-core": {
+    "summary": "2b4bdd9db3f9f4b0a4ed594d6f38ec4287bf397729aca26a343cfb4334f14ecb",
+    "detail": "5954e9ba846c6f8ea236271b2b894ac4aa0ab7a3e6becccbb14c0f7f43b16535"
+  },
+  "resource:godot-gamestudio-schmoenraad": {
+    "summary": "a6798d66eff1ad0ad7e8edf90a8f9bfaad45d1276a476c14419e4c5c5d0e7d3f",
+    "detail": "bab9b89743f174d16f0ac15406695287aa979191c6c8a00227b6579c07e9c9e5"
   }
 }
