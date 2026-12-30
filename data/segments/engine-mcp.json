@@ -565,5 +565,66 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "unity-mcp-deathwing",
+    "name": "Unity MCP · Deathwing",
+    "category": "engine-mcp",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity editor and development-player verification bridge with source diffs, semantic QA and test workflow support.",
+    "detail": "Pinned server package 1.6.3 Node>=20; author explicitly distinguishes from CoplayDev/unity-mcp, no code shared. Node/C# local bridge includes guarded edits, visual checkpoint, play-state, regression and inspection tools; author security model says full editor-process authority, not a sandbox. Exact author CI 49626202289 five Node platform/version matrices and Claude plugin checks succeeded; EditMode workflow 49626202084 host/NUnit-result checks and configuration succeeded but actual Unity C# compile and EditMode job skipped. Docs workflow 49626202214 build/deploy success is not engine validation. MIT source; Unity and third-party terms separate. No connection, token, player, real project, logs, captures, code execution, installation or write performed.",
+    "url": "https://github.com/Deathwing/unity-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Deathwing/unity-mcp/tree/ad05f15e3aae5034928b4d02267c5783b50632c2"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Deathwing/unity-mcp/blob/ad05f15e3aae5034928b4d02267c5783b50632c2/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Deathwing/unity-mcp/blob/ad05f15e3aae5034928b4d02267c5783b50632c2/README.md"
+      },
+      {
+        "label": "Pinned SECURITY.md",
+        "url": "https://github.com/Deathwing/unity-mcp/blob/ad05f15e3aae5034928b4d02267c5783b50632c2/SECURITY.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/Deathwing/unity-mcp/blob/ad05f15e3aae5034928b4d02267c5783b50632c2/package.json"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/Deathwing/unity-mcp/actions/runs/49626202084"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/Deathwing/unity-mcp/actions/runs/49626202289"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/Deathwing/unity-mcp/actions/runs/49626202214"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "MCP",
+      "Game QA"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

@@ -2119,5 +2119,183 @@
     ],
     "year": 2020,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "syndra-engine-erfanmo",
+    "name": "Syndra Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Early-stage C++ game-graphics engine with scene/component editor, glTF loading and author-documented Vulkan/OpenGL rendering paths.",
+    "detail": "Pinned master README advertises v1.1.1-alpha release, exact CMake requires C++17 and names windows-x86_64. Vulkan 1.4 is default with OpenGL fallback; author lists scene serialization, materials, lighting and debug views. Asset manager, physics engine, CPU/GPU profiling and scripting remain future features. Author release metadata not a download, version equivalence not independently checked. Exact push CI zero. Apache-2.0 source copyright Erfan Momeni, imported model/texture libraries, host and demonstration assets separate. No binaries, GPU, editor, render, assets, media or runtime acquired or executed.",
+    "url": "https://github.com/ErfanMo77/Syndra",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ErfanMo77/Syndra/tree/2d1a19aa01763eb0cfea364bec3fa971e86ec1fe"
+      },
+      {
+        "label": "Pinned Apache-2.0 code license",
+        "url": "https://github.com/ErfanMo77/Syndra/blob/2d1a19aa01763eb0cfea364bec3fa971e86ec1fe/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/ErfanMo77/Syndra/blob/2d1a19aa01763eb0cfea364bec3fa971e86ec1fe/README.md"
+      },
+      {
+        "label": "Pinned CMakeLists.txt",
+        "url": "https://github.com/ErfanMo77/Syndra/blob/2d1a19aa01763eb0cfea364bec3fa971e86ec1fe/CMakeLists.txt"
+      }
+    ],
+    "tags": [
+      "Game engine",
+      "Vulkan",
+      "Scene editor"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2021,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "diligent-engine-graphics",
+    "name": "Diligent Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Cross-platform graphics framework for game rendering systems, with backend abstraction, shader tooling, sample applications and core/renderer QA.",
+    "detail": "Pinned author README describes D3D11/12, Vulkan, Metal, WebGPU, OpenGL/GLES/WebGL support; CMake separates DiligentCore, Tools, FX and Samples, optionally includes a Pro module if present, not acquired or represented as open. Exact pin has ten successful push workflows. Detailed latest five runs 51761925301 (Android), 51761925231 (Apple), 51761925277 (Linux), 51761925286 (Emscripten), 51761925354 (Windows) show selected build/unit/API/GPU/sample/renderer tests. Android ARM builds, iOS/tvOS and UWP are build-only in queried jobs; Chrome WebGPU/binding/render goldens are uneven (Linux selected all, Windows/macOS skips), several Windows configurations skip GPU/API. These are author CI settings/results, not independent GPU parity, physical devices or complete games. Apache-2.0 root license has no bespoke copyright line; DiligentGraphics is repository organization credit only, submodule/test data/assets/toolchain rights separate. No source package, binaries, tests, graphics device, samples, model, data or media acquired or executed.",
+    "url": "https://github.com/DiligentGraphics/DiligentEngine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/tree/934e33d286c0bab112d3063c63e583963ca47306"
+      },
+      {
+        "label": "Pinned Apache-2.0 code license",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/blob/934e33d286c0bab112d3063c63e583963ca47306/License.txt"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/blob/934e33d286c0bab112d3063c63e583963ca47306/README.md"
+      },
+      {
+        "label": "Pinned CMakeLists.txt",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/blob/934e33d286c0bab112d3063c63e583963ca47306/CMakeLists.txt"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51761925301"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51761925231"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51761925277"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51761925286"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51761925354"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51744520405"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51744520269"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51744520849"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51744520182"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/DiligentGraphics/DiligentEngine/actions/runs/51744520197"
+      }
+    ],
+    "tags": [
+      "Rendering framework",
+      "Multi-backend graphics",
+      "Render QA"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "strada-engine-anthony-sv",
+    "name": "Strada",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-oriented 3D game engine with a native editor, typed automation commands, visual scripting and game-runtime testing.",
+    "detail": "Pinned C++20/.NET10 engine uses Vulkan/NVRHI and C# or visual scripting. Author states active development with no release; documented scene authoring, editor/player tests, asset and scene format checks, project export and MCP commands are not permission to execute them. Exact author CI 45036890321 succeeds on format and ten Linux/Windows/macOS build/test jobs, Linux dependency steps skipped on other OS by design; TSan 45033188586 succeeds on author subsystem checks. No independent device, GPU, real game workflows or export tested. MIT original code; dependency notices name Jolt, NVRHI, .NET, Apache/zlib/other components and Poly Haven sample CC0 separately. Synthesized sample audio not acquired/reproduced. No package, project, assets, network or runtime.",
+    "url": "https://github.com/anthony-sv/3d-game-engine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/anthony-sv/3d-game-engine/tree/f38e5c614395852a041a9e9f00911a4b605e01a8"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/anthony-sv/3d-game-engine/blob/f38e5c614395852a041a9e9f00911a4b605e01a8/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/anthony-sv/3d-game-engine/blob/f38e5c614395852a041a9e9f00911a4b605e01a8/README.md"
+      },
+      {
+        "label": "Pinned ThirdPartyNotices.md",
+        "url": "https://github.com/anthony-sv/3d-game-engine/blob/f38e5c614395852a041a9e9f00911a4b605e01a8/ThirdPartyNotices.md"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/anthony-sv/3d-game-engine/actions/runs/45036890321"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/anthony-sv/3d-game-engine/actions/runs/45033188586"
+      }
+    ],
+    "tags": [
+      "3D game engine",
+      "Agent authoring",
+      "Native QA"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

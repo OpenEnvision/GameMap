@@ -42,6 +42,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "agge-layokin",
           "godot-rapier-physics-appsinacup",
           "ikigai-engine-jcity",
+          "syndra-engine-erfanmo",
+          "strada-engine-anthony-sv",
         ],
       },
       {
@@ -55,6 +57,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "raylib",
           "fastnoise-lite",
           "tilewright-renderer",
+          "diligent-engine-graphics",
         ],
       },
       {
@@ -205,6 +208,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "defold-slice-nine-panel",
           "pixijs-bitmap-font-label",
           "unity-animationui-dhafinfawwaz",
+          "godotion-thesandemon",
         ],
         check:
           "Test the longest translated label and a changing score at two UI scales. Check missing glyphs and nine-slice corners.",
@@ -302,6 +306,9 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "godot-csg-mesh-editor-picode",
           "puttyshape-benk",
           "asset-studio-zorrobyte",
+          "mesh-origin-editor-wildox",
+          "building-generator-oli4k",
+          "blender-asset-validator-hugomontanes",
         ],
         check:
           "Inspect the silhouette at the gameplay camera distance. Apply scale and confirm the pivot before export.",
@@ -369,6 +376,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "flipdot-godot",
           "unity-animation-relinker-folvaen",
           "honami-animation-system-loyal",
+          "mixabridge-uzairdeveloper223",
         ],
         check:
           "Retarget a walk and a turn. Compare foot contact, root motion and joint limits on the target skeleton.",
@@ -397,6 +405,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "godot-road-generator-theduckcow",
           "gaea-godot-benjatk",
           "morgan-bevy-level-editor",
+          "scene-builder-sci-comp",
+          "gdt-terrain-generator-wondrkid00",
         ],
         check:
           "Walk through doors and over ramps with collision visible. Compare the visible mesh and the collision proxy.",
@@ -409,6 +419,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "unity-vfx-graph-fire-prefab",
           "unreal-niagara-ribbon-trail",
           "tsubunova-haruki",
+          "godot-ghostmesh-greatsambino",
         ],
         check:
           "Spawn the effect repeatedly at the edge of the camera. Check bounds, culling and GPU frame time.",
@@ -439,6 +450,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "blenderbridge-ue5",
           "geode-asset-pipeline",
           "axiom-asset-pipeline-a2dr1",
+          "fbx-action-exporter-sivert",
         ],
         check:
           "Reimport the exported file in a clean project. Check units, textures, animation names and playback speed.",

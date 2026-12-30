@@ -4127,5 +4127,85 @@
   "resource:asset-studio-zorrobyte": {
     "summary": "本地 3D 游戏资产编排项目，结合独立许可图像/网格模型、离线网格减量、贴图烘焙及 LOD 产物管理。",
     "detail": "固定作者 2026 年 9 月 12 日基准报告 Windows 11 Pro、RTX 5090 32 GB 和 Docker WSL2 46 GiB RAM 下三个自有样本 job，阶段总计 11.1、15.6、11.2 分钟。作者称验证 Godot 4.7.2 导入，Unity 未验证。固定 push CI 零次。均为作者指标，不是独立 GPU/引擎结果或资产品质保证。根代码 0BSD；README 分别声明模型许可（部分 Apache-2.0，FLUX.2 Klein 9B 非商业，Pixal3D/TRELLIS.2 及受控 RMBG-2.0 单独条款）。不表示所有模型可商业使用。未取得或执行模型、样本产物、生成图像、账户/token、Docker、二进制、资产、数据集、网络或推理。"
+  },
+  "resource:mesh-origin-editor-wildox": {
+    "summary": "Godot 4 编辑器工具，用于制作虚构游戏资产时调整网格原点并保留可见摆放。",
+    "detail": "固定 plugin 1.0.0，Godot 4.x。作者说明 MeshInstance3D 包围盒或自定义原点烘焙、节点位置补偿、UndoRedo、ArrayMesh 及内建基本网格支持。属于编辑工具源码文档，未验证无损行为、任意导入蒙皮、导出一致性或场景回归。固定 push CI 零次。MIT 源码版权 Wild Ox Studios，manifest 作者账号 uno1982，不推断真实身份。宿主、网格及第三方素材各自独立。未取得或执行项目、素材、原生编辑器、网格操作、导出或媒体。"
+  },
+  "resource:godot-ghostmesh-greatsambino": {
+    "summary": "Godot C# 渲染辅助插件，在不同材质或可见图层共用虚构网格和骨架，用于游戏风格描边。",
+    "detail": "固定 README 作者称以 Godot 4.5 制作、4.0 似乎也可工作，未独立验证兼容性。作者说明编辑器自动更新父网格，运行时资源更改需明确刷新；GDScript 版仅提议。固定 push CI 零次，补充 plugin-config 路径 404 不重试，版本元数据未知。MIT 原始代码，宿主、示例与素材权利独立。未取得或执行视觉特效、现实追踪、渲染、原生编辑器、代码、模型或示例玩法。作者渲染辅助并非通用渲染基准。"
+  },
+  "resource:syndra-engine-erfanmo": {
+    "summary": "早期 C++ 游戏图形引擎，包含场景/组件编辑器、glTF 导入与作者说明的 Vulkan/OpenGL 渲染路径。",
+    "detail": "固定 master README 列 v1.1.1-alpha 发布，确切 CMake 要求 C++17 并列 windows-x86_64。Vulkan 1.4 为默认，OpenGL 回退；作者列场景序列化、材质、照明和调试视图。资产管理、物理引擎、CPU/GPU profiling、脚本仍属未来功能。作者发布元数据不是下载，未验证版本等价性。固定 push CI 零次。Apache-2.0 源码版权 Erfan Momeni，导入模型/纹理库、宿主与演示素材权利独立。未取得或运行二进制、GPU、编辑器、渲染、素材、媒体或程序。"
+  },
+  "resource:diligent-engine-graphics": {
+    "summary": "跨平台游戏图形渲染框架，具有后端抽象、着色器工具、样例程序与核心/渲染 QA。",
+    "detail": "固定作者 README 列 D3D11/12、Vulkan、Metal、WebGPU、OpenGL/GLES/WebGL 支持；CMake 区分 DiligentCore、Tools、FX、Samples，若存在可选 Pro 模块会包含，未取得且不称其开源。固定 commit 十个 push 工作流成功。最新五个详细 run 51761925301（Android）、51761925231（Apple）、51761925277（Linux）、51761925286（Emscripten）、51761925354（Windows）显示所选构建/单元/API/GPU/样例/渲染检查。Android ARM、iOS/tvOS、UWP 所查任务为构建；Chrome WebGPU/binding/render golden 按平台不均（Linux 所选完整，Windows/macOS 有跳过），多个 Windows 配置跳过 GPU/API。均为作者 CI 设置和结果，不是独立 GPU 一致性、真实设备或完整游戏。Apache-2.0 根许可无独立版权人一行，仅署名仓库组织 DiligentGraphics，子模块/测试数据/素材/工具链权利独立。未取得或执行源码包、二进制、测试、图形设备、样例、模型、数据、媒体。"
+  },
+  "resource:scene-builder-sci-comp": {
+    "summary": "Godot 4.4+ 编辑器场景摆放和资产浏览工具，用于虚构 3D 关卡制作。",
+    "detail": "作者文档说明 Node3D 场景浏览、碰撞表面或平面摆放、世界坐标网格吸附、资产集合、变换控制、曲线摆放及编辑器效率命令。明确不支持大规模 MultiMesh 散布，所列专用工具独立；表面摆放需要编辑器时已有碰撞体。仅源码审查，固定 push CI 零次。MIT 仅适用插件，截图素材、Hano 署名图标、Godot 及外部工具权利独立。未执行项目编辑、几何操作、图库、媒体或原生编辑器。"
+  },
+  "resource:gdt-terrain-generator-wondrkid00": {
+    "summary": "Godot 4 编辑器附加组件，用于预览和烘焙程序生成的虚构 3D 地形。",
+    "detail": "作者文档说明 Godot 4.6+、噪声或导入高度图、分块预览、最终烘焙网格、材质层、距离 LOD 和可选静态碰撞及原生可复用预设。示例要求 Jolt Physics；最终生成与清理功能会写入或删除输出。作者披露这是 Codex 辅助爱好项目。仅源码审查，固定 push CI 零次，不声称渲染、帧率、实际游戏碰撞或测试完成。MIT 仅源码，示例纹理、高度图及 Godot/Jolt 权利独立。未取得图像、地理数据、资产或执行文件变更与运行。"
+  },
+  "resource:building-generator-oli4k": {
+    "summary": "Godot 4.7 程序化虚构建筑资产生成器，支持烘焙多级细节网格变体。",
+    "detail": "作者 README 的 0.2.0 变更记录说明资源驱动的虚构建筑样式、网格配方、分离 LOD 规则和烘焙场景目录（作者记录 26 种变体）。目录仅渲染网格，另行生成的场景有独立碰撞体。仅虚构场景资产，不是现实建筑或安全指导。固定 push CI 零次；作者列出的三角面数量及单材质目录策略不等于独立测量帧性能或完整游戏可用性。MIT 插件源码；Terrain3D、原始纹理及外部轮廓或地图权利独立；未取得地图、资产、导出场景或运行原生引擎。"
+  },
+  "resource:godot-game-harness-caruso": {
+    "summary": "小型可复现 Godot 4 模板，把无头游戏逻辑测试与实际渲染视觉观察分离。",
+    "detail": "作者文档说明无额外依赖的 GDScript 测试运行器、使用 Xvfb 和软件 GL 的独立截图 autoload、可选 CI 工作流配方与简单 Pong 示例。示例截图可使用自动玩法，不能作为普通输入或实际试玩证明。固定 push CI 零次，指南中的可选工作流不是成功 CI。视觉需要 Linux 虚拟显示与 Godot；未验证硬件和视觉基线。MIT 源码，宿主与第三方素材权利独立。未取得依赖、程序、截图，未写项目、清缓存、执行或安装。"
+  },
+  "resource:blender-asset-validator-hugomontanes": {
+    "summary": "Blender 4.2+ 虚构游戏 3D 网格资产可配置质量门禁与导出准备。",
+    "detail": "固定 manifest 1.1.0。作者说明名称、变换、拓扑、UV、蒙皮、材质、LOD 偏差、碰撞角色及 Unreal/Unity/Godot 导出约定检查；阻止错误导出、显式接受警告和批量报告。作者记录合成无头测试；可选真实场景未提交，缺少外部 Instant Meshes 可跳过，其 benchmark 脚本非默认测试。固定 push CI 零次，不声称独立测试、导出、图形编辑器或引擎导入成功。GPL-3.0-or-later 插件；manifest 声明 CoACD 1.0.14 MIT wheel 未提交；可选 Instant Meshes BSD-3-Clause 独立；宿主、依赖与用户资产权利独立。未下载 wheel、场景、媒体或资产，未运行原生程序或执行修复、导入、导出及文件修改。"
+  },
+  "resource:mixabridge-uzairdeveloper223": {
+    "summary": "Godot 4.4+ 编辑器附加组件，整理虚构角色的重定向动画导入。",
+    "detail": "作者记录将本地已有 Mixamo 格式骨骼映射到 Godot Humanoid SkeletonProfile、构建 AnimationLibrary、可选根骨导入后处理及批量重新导入。工具修改导入设置，可能与现有自定义脚本冲突，重新导入会暂时阻塞编辑器。非 Adobe/Mixamo 官方，相关角色、动画文件与服务权利独立。MIT 仅插件，固定 push CI 零次，未独立测试导出、重定向质量或引擎兼容。未取得资产、账号、数据、媒体或运行原生编辑器、脚本和项目变更。"
+  },
+  "resource:godotion-thesandemon": {
+    "summary": "Godot 4 动态图形时间线，用于场景节点属性、过渡与游戏 UI 动画。",
+    "detail": "固定作者 v1.2.1，MotionTimeline 资源与 MotionPlayer 运行及预览，支持轨道偏移、缓动和时间线编辑。作者 README 报告 Godot 4.7-stable 的 333 核心断言和 67 编辑器断言。固定 push 工作流 31348018243、31348006903 成功；最新 test job 成功，固定工作流配置包含 Linux 无头导入、核心、编辑器探针及两个示例冒烟，连接器未提供每步骤实际状态。编辑器探针属测试 fixture，不是普通游戏或动画生产验证。示例和触发轨道含音频提示，未取得、播放或运行音频、配乐、预览、项目或原生工具。MIT 仅插件，宿主与示例、第三方媒体权利独立。"
+  },
+  "resource:godot-performance-guardian-taofeeks": {
+    "summary": "Godot 4.5 合成性能 QA、证据校验和基于策略的回归判定。",
+    "detail": "固定作者仓库说明合成基准、可移植运行捕获附加组件、确定性绝对/相对预算门禁及只读编辑器证据。作者最终评估对 22af3b4… 与 2bf5ff6… 两版本的十个固定案例得出 1/10 比 10/10 正确可操作结果，基线九项功能不支持，并非玩法加速。主分数排除可选 AI，作者报告 Windows 与有限 WSL2 复现；fixture 和全局计数器不证明 GPU、根因或任意客户项目。固定 push CI 零次。MIT 源码，宿主、服务及模型权利独立；未取得 API、客户记录、数据 fixture，未安装或运行。"
+  },
+  "resource:godot-debug-menu-extended-libraries": {
+    "summary": "Godot 4 运行时开发覆盖层，用于游戏 QA 查看性能和图形信息。",
+    "detail": "作者记录最近 150 个绘制帧的 FPS、帧时间统计、CPU/GPU 指标、紧凑/完整界面、引擎渲染方式及导出项目。界面可能显示设备/软件信息，作者建议问题截图；未取得、请求或传输这些数据。渲染器、平台、窗口配置及覆盖层开销影响解释。固定 push CI 零次，无独立设备、GPU、示例或实际性能测量。MIT 除另行声明的文件，作者示例独立，未访问引擎、资产、媒体、账号或运行时。"
+  },
+  "resource:fbx-action-exporter-sivert": {
+    "summary": "Blender 4+ 批量导出虚构游戏角色的独立动画 Action FBX 文件。",
+    "detail": "作者文档说明按 Action/NLA 选择、独立命名 FBX 输出、进度/取消以及通过 Blender 内置导出器的变换、几何和骨架设置。作者称适用于 Unreal/Unity/Roblox，但未独立证实引擎重新导入或跨引擎一致性。固定 push CI 零次。MIT 仅插件代码；宿主导出器、骨架、动画、资产及目标引擎权利独立。未获取或执行 Blender、骨架、文件写入、导入导出、原生程序、媒体或示例。"
+  },
+  "resource:keyframe-coach-mateus": {
+    "summary": "Claude Code 文本技能，用于规划、审查和导出 Blender 虚构游戏角色动画。",
+    "detail": "作者说明规划与复查工作流及只读审计脚本，可选 Blender MCP 属独立依赖。作者两组单次配对实验用 Claude Opus 5.5 与技能 v0.1.0；v0.2.0 未重新做该对比，模型/骨架范围窄、视觉质量仍不及人类动画师；作者报告额外轮次，不是基准。地面假设可能产生误报，六足及部分目标骨架未测试。固定 push CI 零次；作者审计测试文档不是成功 CI 或引擎导出验证。MIT 原创技能文本/代码，参考动画、资产、模型与宿主许可独立。未复制原动作，未取得或执行原生 Blender、技能安装、账号/API、图像、媒体、模型、脚本或项目变更。"
+  },
+  "resource:strada-engine-anthony-sv": {
+    "summary": "面向智能体的 3D 游戏引擎，提供原生编辑器、类型化自动化命令、可视化脚本与游戏运行测试。",
+    "detail": "固定 C++20/.NET10 引擎，Vulkan/NVRHI，支持 C# 或可视化脚本。作者说明积极开发但无正式发布；文档中的场景制作、编辑器/Player 测试、资产与场景格式检查、项目导出及 MCP 命令不等于执行授权。固定作者 CI 45036890321 格式检查及十个 Linux/Windows/macOS 构建测试 job 成功，非 Linux 跳过 Linux 依赖步骤；TSan 45033188586 子系统作者检查成功。无独立设备、GPU、实际游戏工作流或导出测试。MIT 原创代码；依赖清单另列 Jolt、NVRHI、.NET、Apache/zlib 等组件及 Poly Haven CC0 示例。未取得或重建合成示例音频。未取得包、项目、资产，不联网或运行。"
+  },
+  "resource:unity-mcp-deathwing": {
+    "summary": "Unity 编辑器和开发版 Player 验证桥接，支持源码差异、语义 QA 及测试工作流。",
+    "detail": "固定服务器包 1.6.3，Node≥20；作者明确区分 CoplayDev/unity-mcp，未共享代码。Node/C# 本地桥接含受约束编辑、视觉检查点、运行状态、回归及检查工具；作者安全模型指出具备完整编辑器进程权限，并非沙箱。固定作者 CI 49626202289 五个 Node 平台/版本矩阵及 Claude 插件检查成功；EditMode 工作流 49626202084 的宿主、NUnit 结果及配置检查成功，但真正 Unity C# 编译与 EditMode job 跳过。文档 49626202214 构建部署不是引擎验证。MIT 源码，Unity 及第三方权利独立。未连接、读取令牌、Player、真实项目、日志或截图，未执行代码、安装或写入。"
+  },
+  "resource:untested-believer-oss": {
+    "summary": "面向 Unreal 异步游戏系统和结构化结果的协程测试插件。",
+    "detail": "作者文档记录 SquidTasks 协程依赖、单元/World/客户端服务端集成测试类别、运行器 UI 与 JUnit XML 命令行报告。网络 fixture 仅属于作者测试概念，未访问服务端或客户端，未实际验证复制同步。仅源码审查，固定 push CI 零次，未证明具体宿主引擎版本、兼容性或真实项目测试。MIT 原创插件，SquidTasks 与 Unreal 引擎及许可独立。未取得或执行插件安装、项目源码、原生编辑器、服务器、日志及运行时。"
+  },
+  "resource:daedalic-test-automation": {
+    "summary": "原始 UE4 集成测试插件，支持场景断言和 Gauntlet 测试报告。",
+    "detail": "作者文档列出 Unreal Engine 4.23–4.27、需 C++ 项目编译插件，以及 Gauntlet 工作流所需源码引擎。包含测试生命周期、断言、等待、超时、多变体、性能及报告功能；作者自述曾用于商业游戏开发，不等于获取游戏、素材或测试轨迹许可。不推断 UE5 支持或当前生产认证。固定 push CI 零次。MIT 原创插件；引擎、商业 IP、第三方资源/工具独立。未取得或执行商业游戏、构建、截图、测试、媒体、代码或运行时。"
+  },
+  "resource:uet-redpoint": {
+    "summary": "围绕 BuildGraph 和可复现工具版本的 Unreal 项目构建与测试编排。",
+    "detail": "作者文档说明基础/高级构建配置、版本固定、分布式测试编排、重试和发布功能；前身 Unreal Engine Scripts 已弃用。固定工作流 50855625946、50855625889 成功：Windows/Linux/macOS 库测试、StringEnum 和 Cloud Framework 测试、工具/shim/UEFS 构建、发布及容器 job；Test Schema Generation 跳过。证明作者工具流水线，不是实际 Unreal 游戏构建、设备、玩法、部署服务或授权主机验收。MIT 源码版权 June Rhodes；引擎及外部工具服务权利独立。未自动更新、访问账号/网络、凭证、远程设备、包、项目、部署、代码或数据。"
   }
 }

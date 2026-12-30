@@ -454,5 +454,44 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "keyframe-coach-mateus",
+    "name": "Keyframe Coach",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Claude Code text skill for planning, auditing and exporting animation of fictional Blender game characters.",
+    "detail": "Author describes planning and review workflow and read-only audit script; optional Blender MCP is a separate dependency. Two author paired single-run trials use Claude Opus 5.5 and skill v0.1.0; v0.2.0 not rerun against these, model/rig narrow, visual quality still below human animator; author reports extra turns, not a benchmark. Floor assumptions may create false flags, six-legged gaits and some target rigs untested. Exact push CI zero; author audit test documentation not successful CI or engine export verification. MIT original skill text/code only; reference animation, game assets, models and host licenses separate. No original motion copying, native Blender, skill installation, account/API, images, media, models, script execution or project changes.",
+    "url": "https://github.com/Guilherme-M-Mateus/keyframe-coach",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Guilherme-M-Mateus/keyframe-coach/tree/9d21312d4984f78188b7317df74c1890f64df812"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Guilherme-M-Mateus/keyframe-coach/blob/9d21312d4984f78188b7317df74c1890f64df812/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Guilherme-M-Mateus/keyframe-coach/blob/9d21312d4984f78188b7317df74c1890f64df812/README.md"
+      }
+    ],
+    "tags": [
+      "Claude Code",
+      "Blender",
+      "Animation review"
+    ],
+    "stages": [
+      "plan",
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]
