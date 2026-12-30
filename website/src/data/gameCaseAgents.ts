@@ -1949,4 +1949,9 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "paper-frontier-shaikh-adil": ["other"],
   "portalwake-streboli": ["other"],
   "agility-rush-allgrit": ["other"],
+
+  "paper-god-wzstudio": ["other"],
+  "miaumar-voltberrygames": ["other"],
+  "mochi-meow-arach-dev-jp": ["other"],
+  "lotus-word-search-lotuslampgames": ["other"],
 };

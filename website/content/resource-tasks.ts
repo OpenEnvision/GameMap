@@ -29,6 +29,9 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "love2d",
           "maul2d",
           "ludra",
+          "fanalor-engine",
+          "thunderclap-engine",
+          "frame-engine-outerframe",
         ],
       },
       {
@@ -305,6 +308,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "blender-cycles-normal-bake",
           "khronos-gltf-shoe-material-variants",
           "khronos-toy-car-pbr",
+          "open-painter-blender",
         ],
         check:
           "Compare the baked normal map under a moving light in both tools. Verify color space and metallic and roughness channels.",
@@ -336,6 +340,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "just-add-z",
           "godot-ai-animation-toolkit",
           "animstudio-sheggyb",
+          "reverse-animate-anything",
         ],
         check:
           "Retarget a walk and a turn. Compare foot contact, root motion and joint limits on the target skeleton.",
@@ -352,6 +357,10 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "babylon-baked-level-lightmap",
           "godot-level-builder",
           "picg-pcg-ai",
+          "procedural-level-toolkit-matcodeew",
+          "atrium-room-creator",
+          "dungeon-crawler-3d-godot",
+          "roommate-godot",
         ],
         check:
           "Walk through doors and over ramps with collision visible. Compare the visible mesh and the collision proxy.",
@@ -389,6 +398,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "khronos-gltf-shoe-material-variants",
           "godot-mesh-lod-inspection",
           "godot-blender-asset-pipeline",
+          "omni-mesh-danazanza",
+          "blenderbridge-ue5",
         ],
         check:
           "Reimport the exported file in a clean project. Check units, textures, animation names and playback speed.",

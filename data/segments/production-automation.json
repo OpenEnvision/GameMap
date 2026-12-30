@@ -1116,5 +1116,191 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "testy-godot-interactive-testing",
+    "name": "Testy · Godot Interactive Testing",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot gameplay-loop integration testing through recorded inputs, state snapshots, replay and assertions.",
+    "detail": "Pinned add-on manifest declares v1.0; author documents Godot 4.5 checks against two named projects. The author explicitly reports possible keyboard interference, missed consumed input events, unreliable lambda and asynchronous timer restoration, and unsupported initial-scene structural changes. No matching push CI workflow runs were located. This is a game-test authoring tool, not a general proof of deterministic gameplay or independently verified replay. Original MIT software; sample projects and dependencies carry separate rights. No recordings or state snapshots collected or executed.",
+    "url": "https://github.com/hpi-swa-lab/godot-interactive-testing",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/hpi-swa-lab/godot-interactive-testing/tree/2625b2b81a736d5e1ed82082873c9bbcdcbd29f5"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/hpi-swa-lab/godot-interactive-testing/blob/2625b2b81a736d5e1ed82082873c9bbcdcbd29f5/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/hpi-swa-lab/godot-interactive-testing/blob/2625b2b81a736d5e1ed82082873c9bbcdcbd29f5/README.md"
+      },
+      {
+        "label": "Pinned plugin version and author",
+        "url": "https://github.com/hpi-swa-lab/godot-interactive-testing/blob/2625b2b81a736d5e1ed82082873c9bbcdcbd29f5/testy/plugin.cfg"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Gameplay replay",
+      "State snapshots",
+      "Integration testing"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "gvalidator-unity",
+    "name": "GValidator · Unity",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity editor and batch-mode asset, prefab and scene validation with shared rules and machine-readable reports.",
+    "detail": "Pinned project editor version 6000.3.23f1, revision 09d2ecc7fb28; other Unity versions not verified by author. Author describes serialized project validation settings, custom checks and JUnit-style reports without entering Play Mode. Exact author Unity EditMode workflow summaries 39055559265 and 39055535791 succeeded. These check editor behavior rather than runtime gameplay, scene rendering or all project configurations. MIT original software; Unity and third-party content separate. No Editor, batch check, installed package or game executed.",
+    "url": "https://github.com/Guillemsc/UnityValidator",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/Guillemsc/UnityValidator/tree/127308de3632793d5355eb9044c98f566f916e27"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/Guillemsc/UnityValidator/blob/127308de3632793d5355eb9044c98f566f916e27/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Guillemsc/UnityValidator/blob/127308de3632793d5355eb9044c98f566f916e27/README.md"
+      },
+      {
+        "label": "Pinned Unity version",
+        "url": "https://github.com/Guillemsc/UnityValidator/blob/127308de3632793d5355eb9044c98f566f916e27/UnityProject/ProjectSettings/ProjectVersion.txt"
+      },
+      {
+        "label": "Exact author Unity EditMode tests workflow summary",
+        "url": "https://github.com/Guillemsc/UnityValidator/actions/runs/39055559265"
+      },
+      {
+        "label": "Exact author Unity EditMode tests workflow summary",
+        "url": "https://github.com/Guillemsc/UnityValidator/actions/runs/39055535791"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Scene validation",
+      "Editor tests",
+      "Asset QA"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "asset-auditor-unreal",
+    "name": "Asset Auditor · Unreal Engine",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unreal Engine editor content-rule auditing for naming, texture budgets, mesh LODs and asset-validation reports.",
+    "detail": "Pinned editor-only add-on manifest version 1.0; author describes Unreal Engine 5.6, Data Validation, rule scanning, optional fixes and a CI commandlet. Four documented automation tests cover naming, CSV handling, a deliberately defective fixture and texture fixes; 17 expected fixture issues are not independently run or ordinary gameplay evidence. No matching push CI workflow run located. MIT covers original source, scripts and documentation; Unreal Engine EULA and copied engine-provided Crate.uasset mesh are explicitly excluded. No executable, editor, fixture asset or commandlet run or acquisition.",
+    "url": "https://github.com/DivyanshuKumarSharma/AssetAuditor",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/DivyanshuKumarSharma/AssetAuditor/tree/0c01af7237f51b607eb0c656ba7bcb88e1ad0638"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/DivyanshuKumarSharma/AssetAuditor/blob/0c01af7237f51b607eb0c656ba7bcb88e1ad0638/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/DivyanshuKumarSharma/AssetAuditor/blob/0c01af7237f51b607eb0c656ba7bcb88e1ad0638/README.md"
+      },
+      {
+        "label": "Pinned editor add-on manifest",
+        "url": "https://github.com/DivyanshuKumarSharma/AssetAuditor/blob/0c01af7237f51b607eb0c656ba7bcb88e1ad0638/Plugins/AssetAuditor/AssetAuditor.uplugin"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "Asset QA",
+      "Content validation",
+      "Editor automation"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "uniforge-unity-cli",
+    "name": "UniForge",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity-specific command-line development workflow for editor integration, project metadata checks and test orchestration.",
+    "detail": "Pinned Go module declares Go 1.25.0; author documents Unity scene and asset editing with the editor connected, batch compile/test when closed, and missing/orphan metadata and duplicate GUID inspection. Exact author CI workflow summary 45345715220 succeeded, but its name alone does not establish actual Unity editor or Play Mode test execution. Original MIT source, Unity Editor, Hub, packages and other dependencies separate. Author-described license-management functionality not accessed; no installer, account, editor, test or file change performed.",
+    "url": "https://github.com/neptaco/UniForge",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/neptaco/UniForge/tree/976f23e74800c43a267045002eaa37fc7212d07b"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/neptaco/UniForge/blob/976f23e74800c43a267045002eaa37fc7212d07b/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/neptaco/UniForge/blob/976f23e74800c43a267045002eaa37fc7212d07b/README.md"
+      },
+      {
+        "label": "Pinned Go module declaration",
+        "url": "https://github.com/neptaco/UniForge/blob/976f23e74800c43a267045002eaa37fc7212d07b/go.mod"
+      },
+      {
+        "label": "Exact author CI workflow summary",
+        "url": "https://github.com/neptaco/UniForge/actions/runs/45345715220"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "CLI",
+      "Editor integration",
+      "Test orchestration"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

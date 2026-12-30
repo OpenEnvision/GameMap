@@ -57535,4 +57535,185 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "paper-god-wzstudio",
+    "title": "Paper God",
+    "description": "Fictional browser paper-fold and droplet puzzle with sixty story gardens and twelve optional master gardens.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author states generative AI helped develop the code, dialogue, procedural graphics and sound synthesis.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://wz17.itch.io/paper-god",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Paper God",
+      "url": "https://wz17.itch.io/paper-god",
+      "kind": "source",
+      "note": "Actual stylized fictional side-view garden puzzle, Garden 07/72 Summer Bells, one fold remaining and 0/3 droplets, geometric paper fold, turquoise droplets, red paper carp, lanterns and a neutral cartoon character. Ordinary goal and resource HUD; no active answer, success, completion or input claim. No practical physics, religious or animal advice. Author browser listing and actual gameplay screenshot declaration. No independent execution, audio, package or other media access."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://wz17.itch.io/paper-god",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; project and screenshot reuse rights remain unknown, not a wider reuse grant. Author browser listing and actual gameplay screenshot declaration. No independent execution, audio, package or other media access."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://wz17.itch.io/paper-god",
+      "note": "Author states generative AI helped develop the code, dialogue, procedural graphics and sound synthesis."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "paper-god-wzstudio",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "c3e9edc1a0fe3866bd1ec6f2509895e912ea15cbf81c061d894e5bc05b46418d",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "miaumar-voltberrygames",
+    "title": "MIAUMAR",
+    "description": "Fictional Godot browser arcade with 120 underwater cartoon cat puzzle stages across eight seas, remixes and timed/daily modes.",
+    "engine": "Godot",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author states generative AI helped create the code, writing and custom drawing and music generators; game graphics and sounds are rendered from code.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://voltberrygames.itch.io/miaumar",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: MIAUMAR",
+      "url": "https://voltberrygames.itch.io/miaumar",
+      "kind": "source",
+      "note": "Actual portrait fictional cartoon underwater game board, Stage 025 Fiddler Crab, fish indicator 10, gems 0/3 and dives 0/5, virtual cat and in-game aiming preview. Ordinary active initial state, not a claimed successful move. Historical input and build unknown; no real-world diving, fishing or animal guidance. Author browser listing and explicit actual gameplay screenshots. No independent game execution, media audio/video, package or other network access."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://voltberrygames.itch.io/miaumar",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; project and screenshot reuse rights remain unknown, not a wider reuse grant. Author browser listing and explicit actual gameplay screenshots. No independent game execution, media audio/video, package or other network access."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://voltberrygames.itch.io/miaumar",
+      "note": "Author states generative AI helped create the code, writing and custom drawing and music generators; game graphics and sounds are rendered from code."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "miaumar-voltberrygames",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "c3e9edc1a0fe3866bd1ec6f2509895e912ea15cbf81c061d894e5bc05b46418d",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "mochi-meow-arach-dev-jp",
+    "title": "Mochi Meow",
+    "description": "Fictional browser cartoon cat-token linking puzzle with ten stalls, thirty collectible stars and a timed mode.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Author states AI assisted game code, translations, cover layouts, visuals and music; cats and scenery are drawn in code.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://arach-dev-jp.itch.io/mochi-meow",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Mochi Meow",
+      "url": "https://arach-dev-jp.itch.io/mochi-meow",
+      "kind": "source",
+      "note": "Actual fictional 5x5 colored cat-token board, Stall 1, order counters and four moves, Lucky 0/12, visible selected path and local feedback. Ordinary in-game selection and HUD, no hint panel, result or completed order shown. Exact historical capture inputs/build and preparation unknown. No solution, independent play or real food or animal advice. Author browser listing and explicit actual gameplay screenshots. Distinct title and source from same-author Swirl Studio. No independent execution, audio/video or package access."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://arach-dev-jp.itch.io/mochi-meow",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; project and screenshot reuse rights remain unknown, not a wider reuse grant. Author browser listing and explicit actual gameplay screenshots. Distinct title and source from same-author Swirl Studio. No independent execution, audio/video or package access."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://arach-dev-jp.itch.io/mochi-meow",
+      "note": "Author states AI assisted game code, translations, cover layouts, visuals and music; cats and scenery are drawn in code."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "mochi-meow-arach-dev-jp",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "c3e9edc1a0fe3866bd1ec6f2509895e912ea15cbf81c061d894e5bc05b46418d",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+  {
+    "id": "lotus-word-search-lotuslampgames",
+    "title": "Lotus Word Search",
+    "description": "Word search game with 120 puzzles across two packs and three difficulty levels, according to the author.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The author states that AI assisted the game code, word lists and text.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent game execution, package download or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://lotuslampgames.itch.io/lotus-word-search",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View source: Lotus Word Search",
+      "url": "https://lotuslampgames.itch.io/lotus-word-search",
+      "kind": "source",
+      "note": "Actual portrait Snow Day Hard 6/20 gameplay interface, with letter grid, colored selected paths and remaining word tokens. Full visible interface with ordinary blank lower margin; no standalone hint, answer or result overlay visible. Exact historical selection inputs, hint use and build unknown. No puzzle solution, independent running or completion claim. Author browser listing and explicit actual gameplay screenshots. Source page only; no independent game execution, audio/video or package access."
+    },
+    "source": {
+      "label": "View the project source",
+      "url": "https://lotuslampgames.itch.io/lotus-word-search",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; project and screenshot reuse rights remain unknown, not a wider reuse grant. Author browser listing and explicit actual gameplay screenshots. Source page only; no independent game execution, audio/video or package access."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://lotuslampgames.itch.io/lotus-word-search",
+      "note": "The author states that AI assisted the game code, word lists and text."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2026-12-30",
+      "rowId": "lotus-word-search-lotuslampgames",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2026-12-30",
+      "sha256": "c3e9edc1a0fe3866bd1ec6f2509895e912ea15cbf81c061d894e5bc05b46418d",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

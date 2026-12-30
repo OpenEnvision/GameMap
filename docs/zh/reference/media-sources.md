@@ -4,6 +4,15 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：12 月 30 日审阅的4款游戏作者截图
+
+作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。
+
+- Paper God：[来源](https://wz17.itch.io/paper-god)，[原图](https://img.itch.zone/aW1hZ2UvNTY3OTg3OS8zNDMyNzAwOS5wbmc=/original/L0%2Fyh%2F.png), 审阅日期 2026-12-30。作者公开的真实游戏截图；项目和截图复用权利未知，不扩大许可。原比例置入1280×720 WebP，不裁切。未运行游戏或获取音视频。[WebP 预览](../../../website/public/media/learning/paper-god-wzstudio.webp)。原图 SHA-256 `fa2d0ed157015529556657639e7a2dbbd04e847b9a9c21f6ba62b73f1d98e83a`；审核帧 SHA-256 `1bad50ff7c84cbe31be092d76dd333fe38fe3f8434361f0e92ab4250342c31d4`。
+- MIAUMAR：[来源](https://voltberrygames.itch.io/miaumar)，[原图](https://img.itch.zone/aW1hZ2UvNTY1MTA2Ny8zNDE0NjI1NC5wbmc=/original/rxzGCJ.png), 审阅日期 2026-12-30。作者公开的真实游戏截图；项目和截图复用权利未知，不扩大许可。原比例置入1280×720 WebP，不裁切。未运行游戏或获取音视频。[WebP 预览](../../../website/public/media/learning/miaumar-voltberrygames.webp)。原图 SHA-256 `1efbaace15880c32c17615f94e52da0c0cb61793a07a5b46aaa701e983c3c321`；审核帧 SHA-256 `49e0dd8f0068ebd81c3b53b840b35dfc5024dc29d4db2ca76395ed2fab705e30`。
+- Mochi Meow：[来源](https://arach-dev-jp.itch.io/mochi-meow)，[原图](https://img.itch.zone/aW1hZ2UvNTYxNzM2MC8zMzkzMjQxNS5wbmc=/original/FJuekf.png), 审阅日期 2026-12-30。作者公开的真实游戏截图；项目和截图复用权利未知，不扩大许可。原比例置入1280×720 WebP，不裁切。未运行游戏或获取音视频。[WebP 预览](../../../website/public/media/learning/mochi-meow-arach-dev-jp.webp)。原图 SHA-256 `6491782c77a073b9b91c5e73f9848ed59b04b8caebd8e84b65fda88703f0879b`；审核帧 SHA-256 `1921c42aad53c3c43176fbb03704980020bd7fdf778431c0f70651e700f570d4`。
+- Lotus Word Search：[来源](https://lotuslampgames.itch.io/lotus-word-search)，[原图](https://img.itch.zone/aW1hZ2UvNTE5NDI4Ni8zMTExOTcyNS5wbmc=/original/GQMuEr.png), 审阅日期 2026-12-30。作者公开的真实游戏截图；项目和截图复用权利未知，不扩大许可。原比例置入1280×720 WebP，不裁切。未运行游戏或获取音视频。[WebP 预览](../../../website/public/media/learning/lotus-word-search-lotuslampgames.webp)。原图 SHA-256 `cc5f8cc618c4567286fc651f1cd74f6164da8eaf8d31e569f159c53346fbbd15`；审核帧 SHA-256 `cbdbc48bd3ae4c4b0be69c28127d6ab6a2c24269b70a219a5af6cdfd9d3aa5f1`。
+
 ## 游戏截图：12 月 30 日审阅的6款游戏作者截图
 
 作者原始截图与云端实际游戏截图分开记录，不意味着可以复用。

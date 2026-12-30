@@ -467,6 +467,21 @@
 | Ludra | Ludra contributors | 维护者 | [一手来源](https://github.com/ersingvn/ludra/blob/2787bb9ab458e0b82291f348563fce2b6a643604/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Godot Agent Kit | GrandpaEJ | 维护者 | [一手来源](https://github.com/Godot4-Addons/godot-agent-kit/blob/41b73921cdfc70e1667dd025034dddb722346a00/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | AnimStudio · Sheggyb | Sheggyb | 维护者 | [一手来源](https://github.com/Sheggyb/AnimStudio/tree/7be8a3e0302487c51e97dc4f8e106cbea054d573) | 仅署名维护者 | 仅显示维护者名称 |
+| Fanalor Engine | Fanalor Labs | 维护者 | [一手来源](https://github.com/Fanalor-Labs/Fanalor-Engine/blob/363914fa1c56a408225250ad50a4665cb2ddc888/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Procedural Level Toolkit | Matcodeew-Projects | 维护者 | [一手来源](https://github.com/Matcodeew-Projects/Procedural-Level-Toolkit/blob/5e6e3ee3bbc1fbce459a277c6d8b95695dec2f79/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| OmniMesh | Daniel Azanza Hartmann | 维护者 | [一手来源](https://github.com/DanAzanza/OmniMesh/blob/22801a6b9a093e5e69490478e4ba907655768275/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| ThunderClap Engine | Mandalorian007 / ThunderClap Gaming | 维护者 | [一手来源](https://github.com/Mandalorian007/thunderclap-engine/blob/689b2eef605b3bfe5bb3f541b34e0d58681527f6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| BlenderBridge · Unreal Engine | Marko Stankovic | 维护者 | [一手来源](https://github.com/marko-builds/BlenderBridge/blob/5e020ef8d979704b9aab13ce617ad33900ea66be/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Testy · Godot Interactive Testing | Software Architecture Group Lab | 维护者 | [一手来源](https://github.com/hpi-swa-lab/godot-interactive-testing/blob/2625b2b81a736d5e1ed82082873c9bbcdcbd29f5/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Atrium · Room Creator | Thirteenth Seat | 维护者 | [一手来源](https://github.com/thirteenthseat/Atrium/blob/315b74a5ea72e7851f386752cea16b4b418a5283/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Dungeon Crawler 3D | Dungeon Crawler 3D contributors | 维护者 | [一手来源](https://github.com/p-lorenzo/dungeon-crawler-3d/blob/cf67645b66942d4239730e79a721c995cfa5b1e8/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Roommate · Procedural 3D Level Builder | Hoork | 维护者 | [一手来源](https://github.com/hoork/roommate/blob/fd9381b5e833807c83e10af50fd95fb4ca0b6bb3/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| GValidator · Unity | Guillem SC | 维护者 | [一手来源](https://github.com/Guillemsc/UnityValidator/blob/127308de3632793d5355eb9044c98f566f916e27/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Asset Auditor · Unreal Engine | Divyanshu Kumar Sharma | 维护者 | [一手来源](https://github.com/DivyanshuKumarSharma/AssetAuditor/blob/0c01af7237f51b607eb0c656ba7bcb88e1ad0638/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| UniForge | CrystaDev | 维护者 | [一手来源](https://github.com/neptaco/UniForge/blob/976f23e74800c43a267045002eaa37fc7212d07b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Open Painter | Open Painter contributors | 维护者 | [一手来源](https://github.com/caspianmoon/open_painter/blob/6a08e7942e70848431fb38f6704ca3a64028facd/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Reverse Animate Anything | GameFXAI | 维护者 | [一手来源](https://github.com/GameFXAI/reverse-animate-anything/blob/5aeda9f079b69ca29a35e393e7db809dea974b2b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Frame Engine · outerframehq | outerframehq | 维护者 | [一手来源](https://github.com/outerframehq/frame-engine/tree/692e03b83088f99fadfac23f42b6f764f5dcf1b8) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2305,3 +2320,63 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### AnimStudio · Sheggyb
 
 固定 AGPL-3.0-or-later 软件许可正文无具名项目权利人；仅按原仓库公开维护者标识 Sheggyb 署名，不推断真实身份。用户提供的动画素材包和第三方 Mixamo、Quaternius 资产另有许可；不采用项目标志或任何素材。
+
+### Fanalor Engine
+
+依固定 MIT 源码许可证具名署名 Fanalor Labs；第三方软件、媒体及示例素材权利独立，不采用标志或资产。
+
+### Procedural Level Toolkit
+
+依据固定 MIT 软件许可证署名 Matcodeew-Projects；Unity 与第三方素材权利独立，不采用标志或资产。
+
+### OmniMesh
+
+固定 README 具名作者及维护者 Daniel Azanza Hartmann；软件 GPL-3.0-or-later 与作者声明的导出物条款、第三方输入内容权利分离，不采用标志或资产。
+
+### ThunderClap Engine
+
+依据固定 MIT 软件许可具名署名 Mandalorian007 / ThunderClap Gaming；配套游戏、第三方依赖和媒体权利分别保留，不采用标志或资产。
+
+### BlenderBridge · Unreal Engine
+
+依据固定 MIT 原始软件许可署名 Marko Stankovic；Unreal Engine 与导入资产另有权益与条款，不采用标志或素材。
+
+### Testy · Godot Interactive Testing
+
+根据固定 MIT 许可署名 Software Architecture Group Lab；插件清单另具名作者 Jannis Hajda 与 Lennard Schulze。示例项目和依赖条款独立，不采用标志或素材。
+
+### Atrium · Room Creator
+
+依据固定 MIT 许可署名 Thirteenth Seat；Godot 引擎与第三方资产另有条款，不采用项目标志或任何素材。
+
+### Dungeon Crawler 3D
+
+依据固定 MIT 许可具名集体署名 Dungeon Crawler 3D contributors，不推断个人身份；引擎、依赖与示例素材另有条款，不采用标志或素材。
+
+### Roommate · Procedural 3D Level Builder
+
+依据固定作者 README 署名原作者 Hoork；MPL 2.0 为软件文件层级许可。Kamenka 的标志与图标另有署名，不采用任何标志或素材，亦不将软件许可外推至资产。
+
+### GValidator · Unity
+
+依据固定 MIT 原始软件许可署名 Guillem SC；Unity 引擎及第三方内容条款独立，不采用标志或资产。
+
+### Asset Auditor · Unreal Engine
+
+依据固定 MIT 原始源码许可署名 Divyanshu Kumar Sharma；Unreal Engine EULA 与复制的引擎测试内容明确独立，不采用标志、夹具或任何素材。
+
+### UniForge
+
+依据固定 MIT 许可署名 CrystaDev，不推断仓库账号真实身份；Unity、依赖及服务另有条款，不采用任何标志或资产。
+
+### Open Painter
+
+根据固定 README 所列版权署名 Open Painter contributors；原始 GPL-3.0-or-later 正文无具名项目权利人。Blender、第三方素材与付费或外部服务条款独立，不采用标志或素材。
+
+### Reverse Animate Anything
+
+依据固定 MIT 软件许可署名 GameFXAI；用户提供骨骼、模型、动画片段及依赖许可独立，不采用标志或素材。
+
+### Frame Engine · outerframehq
+
+仅按原始公开仓库维护者标识 outerframehq 署名，不推断个人身份。MPL 2.0 文件层级软件许可与历史 MIT 标签版本、SIL OFL 1.1 字体及其他依赖独立。不采用标志或资产。

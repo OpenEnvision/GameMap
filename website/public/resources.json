@@ -2434,6 +2434,160 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "fanalor-engine",
+    "name": "Fanalor Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Rust 2D/3D game and editor framework with web export, scene transactions and screenshot-oriented test infrastructure.",
+    "detail": "Pinned Cargo workspace declares 0.6.5. Original software MIT. Author CI 52753630200 and Pages 52753630236 succeeded at this exact commit; the pinned CI defines Rust formatting, WASM lint, Chromium software-renderer WebGPU/WebGL2 tests, first-frame checks, testkit and scene-transaction coverage. These are author workflow results, not independent game or actual device GPU verification; author roadmap separately describes earlier phone and virtual editor tests. Third-party dependencies and example assets have separate rights. No native, web, audio, device, or game execution.",
+    "url": "https://github.com/Fanalor-Labs/Fanalor-Engine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Fanalor-Labs/Fanalor-Engine/tree/363914fa1c56a408225250ad50a4665cb2ddc888"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/Fanalor-Labs/Fanalor-Engine/blob/363914fa1c56a408225250ad50a4665cb2ddc888/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Fanalor-Labs/Fanalor-Engine/blob/363914fa1c56a408225250ad50a4665cb2ddc888/README.md"
+      },
+      {
+        "label": "Pinned Cargo.toml",
+        "url": "https://github.com/Fanalor-Labs/Fanalor-Engine/blob/363914fa1c56a408225250ad50a4665cb2ddc888/Cargo.toml"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/Fanalor-Labs/Fanalor-Engine/blob/363914fa1c56a408225250ad50a4665cb2ddc888/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Exact author CI workflow summary",
+        "url": "https://github.com/Fanalor-Labs/Fanalor-Engine/actions/runs/52753630200"
+      },
+      {
+        "label": "Exact author Pages workflow summary",
+        "url": "https://github.com/Fanalor-Labs/Fanalor-Engine/actions/runs/52753630236"
+      }
+    ],
+    "tags": [
+      "Rust",
+      "Game engine",
+      "Web export",
+      "Scene verification"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "thunderclap-engine",
+    "name": "ThunderClap Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "TypeScript WebGPU game engine with explicit test doubles, fixed-clock replay and a documented browser test harness.",
+    "detail": "Pinned package manifest declares 2.2.1; the README status section still names 1.1.0, so its author test totals and host versions are not established for the current package. Original engine source MIT. Exact author CI 47351479208 and Publish 47351479478 summaries succeeded. The documented fake host, fake GPU, fixed-clock test kit and replay examples are distinct from real game qualification; the author pixel golden gate is limited to the 2D desktop-1280 row and excludes 3D perspective scenes. The author's browser/device matrix does not establish our own hardware, VR, gameplay, publication or engine parity. Dependencies, companion sample games and any media have separate rights. No game, device, package, browser test, audio, or replay executed.",
+    "url": "https://github.com/Mandalorian007/thunderclap-engine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Mandalorian007/thunderclap-engine/tree/689b2eef605b3bfe5bb3f541b34e0d58681527f6"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/Mandalorian007/thunderclap-engine/blob/689b2eef605b3bfe5bb3f541b34e0d58681527f6/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Mandalorian007/thunderclap-engine/blob/689b2eef605b3bfe5bb3f541b34e0d58681527f6/README.md"
+      },
+      {
+        "label": "Pinned package declaration",
+        "url": "https://github.com/Mandalorian007/thunderclap-engine/blob/689b2eef605b3bfe5bb3f541b34e0d58681527f6/package.json"
+      },
+      {
+        "label": "Exact author CI workflow summary",
+        "url": "https://github.com/Mandalorian007/thunderclap-engine/actions/runs/47351479208"
+      },
+      {
+        "label": "Exact author Publish workflow summary",
+        "url": "https://github.com/Mandalorian007/thunderclap-engine/actions/runs/47351479478"
+      }
+    ],
+    "tags": [
+      "WebGPU",
+      "Game engine",
+      "Fixed-clock testing",
+      "Replay"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "frame-engine-outerframe",
+    "name": "Frame Engine · outerframehq",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Rust simulation engine with a separate 3D editor and a fixed-step headless architecture for game development.",
+    "detail": "Pinned Cargo workspace version 0.1.0, Rust minimum 1.92, MPL-2.0. Author describes fixed-step world state, headless engine separated from rendering/editor, readable native scenes, and early Windows and Linux game exports. Main is explicitly unstable. Author testing is one Linux configuration with light Windows testing, a known Windows docking crash and no Mac testing. No matching push CI workflow run found. Deterministic design is not independently verified across machines or platforms. MPL 2.0 file-level copyleft applies to covered engine files; older MIT-tagged versions and separately credited SIL OFL 1.1 Manrope, Fraunces and JetBrains Mono fonts have independent terms. No binaries, editor, game, engine simulation, network or audio executed or acquired.",
+    "url": "https://github.com/outerframehq/frame-engine",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/outerframehq/frame-engine/tree/692e03b83088f99fadfac23f42b6f764f5dcf1b8"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/outerframehq/frame-engine/blob/692e03b83088f99fadfac23f42b6f764f5dcf1b8/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/outerframehq/frame-engine/blob/692e03b83088f99fadfac23f42b6f764f5dcf1b8/README.md"
+      },
+      {
+        "label": "Pinned workspace version, Rust and license",
+        "url": "https://github.com/outerframehq/frame-engine/blob/692e03b83088f99fadfac23f42b6f764f5dcf1b8/Cargo.toml"
+      }
+    ],
+    "tags": [
+      "Rust",
+      "Game engines",
+      "Fixed timestep",
+      "Headless simulation"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
     "id": "unreal-sun-temple-streaming",
     "name": "Unreal Engine · Stream the Sun Temple patio",
     "category": "engines",
@@ -21670,6 +21824,377 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "procedural-level-toolkit-matcodeew",
+    "name": "Procedural Level Toolkit",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity 6 level-design toolkit combining manually authored rooms and graph connections with automatic grid-based spatial assembly.",
+    "detail": "Author documentation labels this V1, with manual room and logical graph authoring, automatic spatial assembly, and errors for unsatisfiable layouts. EditMode regression tests are documented; exact push workflow history contained no runs, and the author explicitly distinguishes automated regression from manual editor usability. Runtime graph generation and multiplayer are deferred. The exact root MIT license is present despite stale generic README licensing instructions. Unity and any optional third-party packs have independent terms; author says paid assets are not required for its sample. No sample or engine executed; not independent playability or commercial qualification.",
+    "url": "https://github.com/Matcodeew-Projects/Procedural-Level-Toolkit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Matcodeew-Projects/Procedural-Level-Toolkit/tree/5e6e3ee3bbc1fbce459a277c6d8b95695dec2f79"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/Matcodeew-Projects/Procedural-Level-Toolkit/blob/5e6e3ee3bbc1fbce459a277c6d8b95695dec2f79/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Matcodeew-Projects/Procedural-Level-Toolkit/blob/5e6e3ee3bbc1fbce459a277c6d8b95695dec2f79/README.md"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Procedural assembly",
+      "Level design",
+      "Editor testing"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "omni-mesh-danazanza",
+    "name": "OmniMesh",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Blender-based virtual game mesh QA and export packaging, including mesh checks, LODs, normals and texture validation.",
+    "detail": "Pinned project declares version 0.9.2, described by the author as a preview; release publication was not independently established. Root license contains GPL version 3 terms; README explicitly declares GPL-3.0-or-later. Author separately declares generated export outputs CC0-1.0, not a relicensing of user-supplied or third-party meshes or textures. Exact author CI 52338601687 succeeded; workflow covers Linux/Windows Python 3.12 lint/tests and Linux headless Blender 5.2.5 and 5.3.0 integration. Its dual-runtime coverage threshold is an author gate, not independently reproduced or actual Unity/Unreal native import qualification. Scope is virtual game asset QA and packaging only. No Blender, model, assets, external service or engine executed.",
+    "url": "https://github.com/DanAzanza/OmniMesh",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/DanAzanza/OmniMesh/tree/22801a6b9a093e5e69490478e4ba907655768275"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/DanAzanza/OmniMesh/blob/22801a6b9a093e5e69490478e4ba907655768275/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/DanAzanza/OmniMesh/blob/22801a6b9a093e5e69490478e4ba907655768275/README.md"
+      },
+      {
+        "label": "Pinned pyproject.toml",
+        "url": "https://github.com/DanAzanza/OmniMesh/blob/22801a6b9a093e5e69490478e4ba907655768275/pyproject.toml"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/DanAzanza/OmniMesh/blob/22801a6b9a093e5e69490478e4ba907655768275/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Exact author CI workflow summary",
+        "url": "https://github.com/DanAzanza/OmniMesh/actions/runs/52338601687"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Mesh validation",
+      "LOD",
+      "Game asset export"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "blenderbridge-ue5",
+    "name": "BlenderBridge · Unreal Engine",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Early Unreal Engine editor asset-ingest tool with preflight naming, texture and mesh validation for Blender exports.",
+    "detail": "Author README identifies v0.1 and UE5.7 or later. The author reports C++ editor module compilation against UE5.7.4 and a Python headless scan smoke check for mapping validated props, not a successful editor-panel click-through, actual asset import or walkthrough; those are explicitly pending. Material auto-wiring is marked v0.2 roadmap rather than a verified v0.1 feature. No matching push CI workflow located. Original software MIT; Unreal licensing and imported content rights independent. No editor, package, project, asset, actual import, code or test executed.",
+    "url": "https://github.com/marko-builds/BlenderBridge",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/marko-builds/BlenderBridge/tree/5e020ef8d979704b9aab13ce617ad33900ea66be"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/marko-builds/BlenderBridge/blob/5e020ef8d979704b9aab13ce617ad33900ea66be/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/marko-builds/BlenderBridge/blob/5e020ef8d979704b9aab13ce617ad33900ea66be/README.md"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Unreal Engine",
+      "Asset ingest",
+      "Preflight validation"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "atrium-room-creator",
+    "name": "Atrium · Room Creator",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Non-destructive Godot 3D room authoring and editable native scene export with seeded dungeon planning and validation.",
+    "detail": "Pinned Room Creator plug-in manifest 1.17.0, Godot 4.7.2. Authors document room editing, validated static scene export, seeded dungeon planning and scene geometry. Exact author addon-smoke workflow 52117217819 succeeded; pinned workflow contains clean addon-only installation, import/parsing, deterministic generation, geometry/passage and export checks plus virtual graphical-editor transactions. This does not establish Windows interactive acceptance or each game's controller and physics settings. Legacy RoomCreator and DungeonGenerator nodes do not share all new guarantees. Export can replace manually edited output; multi-floor options are constrained. Original MIT software, engine/third-party assets separate. No game, editor or scene generation executed.",
+    "url": "https://github.com/thirteenthseat/Atrium",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/thirteenthseat/Atrium/tree/315b74a5ea72e7851f386752cea16b4b418a5283"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/thirteenthseat/Atrium/blob/315b74a5ea72e7851f386752cea16b4b418a5283/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/thirteenthseat/Atrium/blob/315b74a5ea72e7851f386752cea16b4b418a5283/README.md"
+      },
+      {
+        "label": "Pinned plugin version and author",
+        "url": "https://github.com/thirteenthseat/Atrium/blob/315b74a5ea72e7851f386752cea16b4b418a5283/addons/room_creator/plugin.cfg"
+      },
+      {
+        "label": "Pinned author validation workflow",
+        "url": "https://github.com/thirteenthseat/Atrium/blob/315b74a5ea72e7851f386752cea16b4b418a5283/.github/workflows/godot-ci.yml"
+      },
+      {
+        "label": "Exact author Godot 4.7.2 addon smoke workflow summary",
+        "url": "https://github.com/thirteenthseat/Atrium/actions/runs/52117217819"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Procedural rooms",
+      "Scene validation",
+      "Native scene export"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "dungeon-crawler-3d-godot",
+    "name": "Dungeon Crawler 3D",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot prefab-based procedural 3D level authoring with connector matching and abstract layout validation.",
+    "detail": "Pinned Godot add-on version 1.0.0. Author documents in-memory prefab layout checks, connector compatibility, seeded prop selection, abstract solvability checks and optional navigation mesh adaptation. Eight documented headless test categories include abstract topology, navmesh, prop selection, connectors and room structure. Exact author Release workflow 28081125663 succeeded; a release workflow is not evidence that all author tests ran or passed, or that generated games are universally playable. Original MIT software; Godot, demo and imported asset terms separate. No engine, level generation, gameplay, or physical navigation tested.",
+    "url": "https://github.com/p-lorenzo/dungeon-crawler-3d",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/p-lorenzo/dungeon-crawler-3d/tree/cf67645b66942d4239730e79a721c995cfa5b1e8"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/p-lorenzo/dungeon-crawler-3d/blob/cf67645b66942d4239730e79a721c995cfa5b1e8/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/p-lorenzo/dungeon-crawler-3d/blob/cf67645b66942d4239730e79a721c995cfa5b1e8/README.md"
+      },
+      {
+        "label": "Pinned add-on manifest",
+        "url": "https://github.com/p-lorenzo/dungeon-crawler-3d/blob/cf67645b66942d4239730e79a721c995cfa5b1e8/addons/dungeon_crawler_3d/plugin.cfg"
+      },
+      {
+        "label": "Exact author Release workflow summary",
+        "url": "https://github.com/p-lorenzo/dungeon-crawler-3d/actions/runs/28081125663"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Procedural levels",
+      "Prefab rooms",
+      "Layout validation"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "roommate-godot",
+    "name": "Roommate · Procedural 3D Level Builder",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 3D procedural room authoring with declarative layout styles, generated geometry and scene composition.",
+    "detail": "Pinned plugin 0.3.2 from Hoork. Author describes customizable block types, declarative style resources, mesh, collision, instanced scenes and navigation outputs in Godot 4. No matching push CI workflow run was located; the author's idle-after-generation description does not establish zero performance cost or generated level playability. Original software MPL 2.0, with file-level copyleft obligations for covered distributed files; Kamenka credited for logo/icons independently. Godot and additional asset rights separate. No performance, game, authoring or export run.",
+    "url": "https://github.com/hoork/roommate",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/hoork/roommate/tree/fd9381b5e833807c83e10af50fd95fb4ca0b6bb3"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/hoork/roommate/blob/fd9381b5e833807c83e10af50fd95fb4ca0b6bb3/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/hoork/roommate/blob/fd9381b5e833807c83e10af50fd95fb4ca0b6bb3/README.md"
+      },
+      {
+        "label": "Pinned plugin version and author",
+        "url": "https://github.com/hoork/roommate/blob/fd9381b5e833807c83e10af50fd95fb4ca0b6bb3/addons/roommate/plugin.cfg"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Procedural rooms",
+      "Declarative styles",
+      "Scene authoring"
+    ],
+    "stages": [
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "open-painter-blender",
+    "name": "Open Painter",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Blender-native non-destructive PBR material texturing, texture layers, maps, masks, baking and export.",
+    "detail": "Original documentation specifies Blender 5.2 or later and GPL-3.0-or-later. Four exact author push CI workflow summaries succeeded, for CPU reference and Blender acceptance and for native C core explicitly not GPU qualification. The author testing document distinguishes simulated backend contracts, actual GPU probes, a 1K gate and heavier 2K options; small numerical fixtures do not establish responsiveness on real artist projects. Offline add-on and materials are author-described as free; optional hosted MCP requires paid plans and optional Codex connection uses an account. Neither hosted service, installer, account, external connection, GPU qualification nor game-engine export parity independently tested. Original software license separate from third-party assets and services; no media, packages or code executed.",
+    "url": "https://github.com/caspianmoon/open_painter",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/caspianmoon/open_painter/tree/6a08e7942e70848431fb38f6704ca3a64028facd"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/caspianmoon/open_painter/blob/6a08e7942e70848431fb38f6704ca3a64028facd/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/caspianmoon/open_painter/blob/6a08e7942e70848431fb38f6704ca3a64028facd/README.md"
+      },
+      {
+        "label": "Pinned author validation and limitations",
+        "url": "https://github.com/caspianmoon/open_painter/blob/6a08e7942e70848431fb38f6704ca3a64028facd/TESTING.md"
+      },
+      {
+        "label": "Exact author CPU reference and Blender acceptance workflow summary",
+        "url": "https://github.com/caspianmoon/open_painter/actions/runs/51808307254"
+      },
+      {
+        "label": "Exact author Native C core (not GPU qualification) workflow summary",
+        "url": "https://github.com/caspianmoon/open_painter/actions/runs/51808307234"
+      },
+      {
+        "label": "Exact author Native C core (not GPU qualification) workflow summary",
+        "url": "https://github.com/caspianmoon/open_painter/actions/runs/51806748235"
+      },
+      {
+        "label": "Exact author CPU reference and Blender acceptance workflow summary",
+        "url": "https://github.com/caspianmoon/open_painter/actions/runs/51806748196"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "PBR materials",
+      "Texture painting",
+      "Material baking"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "reverse-animate-anything",
+    "name": "Reverse Animate Anything",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Virtual character animation transfer and GLB clip validation tools with reusable skeletal and mesh-level checks.",
+    "detail": "Pinned JavaScript package version 1.0.0, Three.js 0.186.1. Authors document animation retargeting, export checks, clip/structure comparison and new-loader GLB verification routines. The package has test and benchmark scripts; no matching push CI run or independently verified pass rate or engine import was found. Author explicitly says the repository ships no character assets, animation clips or textures; source rigs, clips and target meshes must have their own rights. Original MIT software and third-party dependencies are separate. No character media, generated models, motion data, program, game, asset export or benchmark acquired or executed.",
+    "url": "https://github.com/GameFXAI/reverse-animate-anything",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/GameFXAI/reverse-animate-anything/tree/5aeda9f079b69ca29a35e393e7db809dea974b2b"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/GameFXAI/reverse-animate-anything/blob/5aeda9f079b69ca29a35e393e7db809dea974b2b/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/GameFXAI/reverse-animate-anything/blob/5aeda9f079b69ca29a35e393e7db809dea974b2b/README.md"
+      },
+      {
+        "label": "Pinned release metadata and test scripts",
+        "url": "https://github.com/GameFXAI/reverse-animate-anything/blob/5aeda9f079b69ca29a35e393e7db809dea974b2b/package.json"
+      }
+    ],
+    "tags": [
+      "Animation retargeting",
+      "GLB validation",
+      "Skeletal clips",
+      "Asset QA"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
     "id": "blender",
     "name": "Blender",
     "category": "3d",
@@ -32079,6 +32604,192 @@
       "test"
     ],
     "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "testy-godot-interactive-testing",
+    "name": "Testy · Godot Interactive Testing",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot gameplay-loop integration testing through recorded inputs, state snapshots, replay and assertions.",
+    "detail": "Pinned add-on manifest declares v1.0; author documents Godot 4.5 checks against two named projects. The author explicitly reports possible keyboard interference, missed consumed input events, unreliable lambda and asynchronous timer restoration, and unsupported initial-scene structural changes. No matching push CI workflow runs were located. This is a game-test authoring tool, not a general proof of deterministic gameplay or independently verified replay. Original MIT software; sample projects and dependencies carry separate rights. No recordings or state snapshots collected or executed.",
+    "url": "https://github.com/hpi-swa-lab/godot-interactive-testing",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/hpi-swa-lab/godot-interactive-testing/tree/2625b2b81a736d5e1ed82082873c9bbcdcbd29f5"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/hpi-swa-lab/godot-interactive-testing/blob/2625b2b81a736d5e1ed82082873c9bbcdcbd29f5/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/hpi-swa-lab/godot-interactive-testing/blob/2625b2b81a736d5e1ed82082873c9bbcdcbd29f5/README.md"
+      },
+      {
+        "label": "Pinned plugin version and author",
+        "url": "https://github.com/hpi-swa-lab/godot-interactive-testing/blob/2625b2b81a736d5e1ed82082873c9bbcdcbd29f5/testy/plugin.cfg"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Gameplay replay",
+      "State snapshots",
+      "Integration testing"
+    ],
+    "stages": [
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "gvalidator-unity",
+    "name": "GValidator · Unity",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity editor and batch-mode asset, prefab and scene validation with shared rules and machine-readable reports.",
+    "detail": "Pinned project editor version 6000.3.23f1, revision 09d2ecc7fb28; other Unity versions not verified by author. Author describes serialized project validation settings, custom checks and JUnit-style reports without entering Play Mode. Exact author Unity EditMode workflow summaries 39055559265 and 39055535791 succeeded. These check editor behavior rather than runtime gameplay, scene rendering or all project configurations. MIT original software; Unity and third-party content separate. No Editor, batch check, installed package or game executed.",
+    "url": "https://github.com/Guillemsc/UnityValidator",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/Guillemsc/UnityValidator/tree/127308de3632793d5355eb9044c98f566f916e27"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/Guillemsc/UnityValidator/blob/127308de3632793d5355eb9044c98f566f916e27/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Guillemsc/UnityValidator/blob/127308de3632793d5355eb9044c98f566f916e27/README.md"
+      },
+      {
+        "label": "Pinned Unity version",
+        "url": "https://github.com/Guillemsc/UnityValidator/blob/127308de3632793d5355eb9044c98f566f916e27/UnityProject/ProjectSettings/ProjectVersion.txt"
+      },
+      {
+        "label": "Exact author Unity EditMode tests workflow summary",
+        "url": "https://github.com/Guillemsc/UnityValidator/actions/runs/39055559265"
+      },
+      {
+        "label": "Exact author Unity EditMode tests workflow summary",
+        "url": "https://github.com/Guillemsc/UnityValidator/actions/runs/39055535791"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Scene validation",
+      "Editor tests",
+      "Asset QA"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "asset-auditor-unreal",
+    "name": "Asset Auditor · Unreal Engine",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unreal Engine editor content-rule auditing for naming, texture budgets, mesh LODs and asset-validation reports.",
+    "detail": "Pinned editor-only add-on manifest version 1.0; author describes Unreal Engine 5.6, Data Validation, rule scanning, optional fixes and a CI commandlet. Four documented automation tests cover naming, CSV handling, a deliberately defective fixture and texture fixes; 17 expected fixture issues are not independently run or ordinary gameplay evidence. No matching push CI workflow run located. MIT covers original source, scripts and documentation; Unreal Engine EULA and copied engine-provided Crate.uasset mesh are explicitly excluded. No executable, editor, fixture asset or commandlet run or acquisition.",
+    "url": "https://github.com/DivyanshuKumarSharma/AssetAuditor",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/DivyanshuKumarSharma/AssetAuditor/tree/0c01af7237f51b607eb0c656ba7bcb88e1ad0638"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/DivyanshuKumarSharma/AssetAuditor/blob/0c01af7237f51b607eb0c656ba7bcb88e1ad0638/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/DivyanshuKumarSharma/AssetAuditor/blob/0c01af7237f51b607eb0c656ba7bcb88e1ad0638/README.md"
+      },
+      {
+        "label": "Pinned editor add-on manifest",
+        "url": "https://github.com/DivyanshuKumarSharma/AssetAuditor/blob/0c01af7237f51b607eb0c656ba7bcb88e1ad0638/Plugins/AssetAuditor/AssetAuditor.uplugin"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "Asset QA",
+      "Content validation",
+      "Editor automation"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "uniforge-unity-cli",
+    "name": "UniForge",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity-specific command-line development workflow for editor integration, project metadata checks and test orchestration.",
+    "detail": "Pinned Go module declares Go 1.25.0; author documents Unity scene and asset editing with the editor connected, batch compile/test when closed, and missing/orphan metadata and duplicate GUID inspection. Exact author CI workflow summary 45345715220 succeeded, but its name alone does not establish actual Unity editor or Play Mode test execution. Original MIT source, Unity Editor, Hub, packages and other dependencies separate. Author-described license-management functionality not accessed; no installer, account, editor, test or file change performed.",
+    "url": "https://github.com/neptaco/UniForge",
+    "links": [
+      {
+        "label": "Pinned author source",
+        "url": "https://github.com/neptaco/UniForge/tree/976f23e74800c43a267045002eaa37fc7212d07b"
+      },
+      {
+        "label": "Pinned original software license",
+        "url": "https://github.com/neptaco/UniForge/blob/976f23e74800c43a267045002eaa37fc7212d07b/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/neptaco/UniForge/blob/976f23e74800c43a267045002eaa37fc7212d07b/README.md"
+      },
+      {
+        "label": "Pinned Go module declaration",
+        "url": "https://github.com/neptaco/UniForge/blob/976f23e74800c43a267045002eaa37fc7212d07b/go.mod"
+      },
+      {
+        "label": "Exact author CI workflow summary",
+        "url": "https://github.com/neptaco/UniForge/actions/runs/45345715220"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "CLI",
+      "Editor integration",
+      "Test orchestration"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
       "3d"
     ],
     "year": 2026,

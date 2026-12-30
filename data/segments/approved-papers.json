@@ -76832,5 +76832,726 @@
         "The authors describe a rigid-body scope and limitations including deformable, fluid and articulated motion and discrepancies between proxy and engine collision behavior. No independent Unreal runtime, game, physical simulation or real-world validation."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2606-14168",
+    "title": "MUSE: Agentic 3D Scene Authoring via Memory-Grounded Incremental Requirement Satisfaction",
+    "description": "Studies incremental virtual 3D scene authoring with persistent requirement memory and preservation-aware edits.",
+    "authors": "Ruijie Xu, Xinnan Zhu, Jiayu Ying, Daoguo Dong, Yuzhou Ji, Xin Tan",
+    "year": 2026,
+    "publication": "arXiv v1 (2026-06-12)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Virtual scene authoring",
+      "Requirement preservation",
+      "Authoring evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2606.14168v1",
+    "arxivId": "2606.14168",
+    "pdfUrl": "https://arxiv.org/pdf/2606.14168v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/abs/2606.14168v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned manuscript and author evaluation",
+        "url": "https://arxiv.org/html/2606.14168v1"
+      }
+    ],
+    "classification": "Virtual 3D scene authoring research, with author-reported construction and edit evaluation, not independently tested game playability or real-world navigation.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2606.14168v1"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Authors report 145 construction cases and an edit pool of 1,584, with a fixed 240-case edit evaluation split. Author all-goal edit satisfaction 49.6%, preservation 99.9%, unintended change 0.6%; external evaluation is separate from the method but not independent reproduction by us. Author additional chained-edit experiment completes both edits in 39 of 50 chains. Semantic judging, precise edits and substantial author-reported cost remain limitations; evaluation proxies are not verified game playability. Project link was inaccessible; code and implementation license unverified. No project endpoint retry."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2505-14087",
+    "title": "Large-Scale Multi-Character Interaction Synthesis",
+    "description": "Studies coordinated pair-based virtual character animation and group transition planning without multi-character training data.",
+    "authors": "Ziyi Chang, He Wang, George Alex Koulieris, Hubert P. H. Shum",
+    "year": 2025,
+    "publication": "SIGGRAPH Conference Papers '25, Article 114; arXiv v1 (2025-05-20)",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Virtual character animation",
+      "Multi-character coordination",
+      "Animation transitions"
+    ],
+    "url": "https://arxiv.org/abs/2505.14087v1",
+    "arxivId": "2505.14087",
+    "doi": "10.1145/3721238.3730750",
+    "pdfUrl": "https://arxiv.org/pdf/2505.14087v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author publication page",
+        "url": "https://hubertshum.com/pbl_siggraph2025interaction.htm"
+      },
+      {
+        "label": "Versioned preprint",
+        "url": "https://arxiv.org/abs/2505.14087v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned manuscript and conclusion",
+        "url": "https://arxiv.org/html/2505.14087v1"
+      }
+    ],
+    "classification": "Virtual animation synthesis research with author comparisons, not independently reproduced animation, real-time engine integration, or gameplay evaluation.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Author publication page and DOI",
+          "url": "https://hubertshum.com/pbl_siggraph2025interaction.htm"
+        },
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2505.14087v1"
+        }
+      ],
+      "notes": [
+        "Authors report smoother virtual group animation transitions and reduced geometric overlap in their comparisons. The pair-based approximation and underlying pair-model quality limit synthesis; conditioning accuracy remains imperfect. Author arXiv license link identifies nonexclusive distribution; full license endpoint could not be independently opened and was not retried. Executable code and software license not established. Only virtual animation scope; no media, recordings, model weights, training data or actual execution accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-30598",
+    "title": "Co-Authoring Interactive 3D Scenes with LLM Agents: Editable Layout Plans and Behavior Nodes in a Running Scene",
+    "description": "SetPiece exposes agent-generated 3D scene layouts and behavior nodes for direct co-authoring, with live code replacement and automatic checks.",
+    "authors": "Phong Nguyen, Duc Pham, Tuan Tran Anh, Muhammad Abu Ahmad, Arham Ahmed, Hiep Nguyen, Phuong Ho, László Kopácsi, Daniel Sonntag",
+    "year": 2026,
+    "publication": "arXiv v1 (2026-12-18)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Interactive 3D scene authoring",
+      "Behavior nodes",
+      "Human-agent co-authoring"
+    ],
+    "url": "https://arxiv.org/abs/2612.30598v1",
+    "arxivId": "2612.30598",
+    "pdfUrl": "https://arxiv.org/pdf/2612.30598v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2612.30598v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2612.30598v1"
+      }
+    ],
+    "classification": "Interactive scene-authoring research and desktop task evaluation; not an independently verified game engine, game or VR system.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://setpiece-project.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.30598v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://setpiece-project.github.io/"
+        }
+      ],
+      "notes": [
+        "Author manuscript license: CC BY 4.0.",
+        "Author desktop study of 22 students and 14 problems reports 9.86/10 mean score versus 6.98 for a GenAssist port with the same model. Headset evaluation is planned, not completed. Project page names code release as coming soon and identifies the submission as under review; the manuscript's future workshop metadata is not confirmation of publication.",
+        "Project-page alternative title: Co-Authoring with Agents: Live, Transparent Authoring of Immersive Scenes in VR and on the Desktop. No demo or code executed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-23639",
+    "title": "GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images",
+    "description": "Reconstructs independently editable 3D objects and room layouts using hierarchical scene relations, procedural assets and iterative visual refinement.",
+    "authors": "Li Lv, Shijie Wang, Bofeng Wu, Yu Chen, Haoxuan Zhao, Jianfei Ge, Jiangjian Xiao",
+    "year": 2026,
+    "publication": "arXiv v1 (2026-12-15)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Editable 3D scenes",
+      "Hierarchical scene graphs",
+      "Scene asset reconstruction"
+    ],
+    "url": "https://arxiv.org/abs/2612.23639v1",
+    "arxivId": "2612.23639",
+    "pdfUrl": "https://arxiv.org/pdf/2612.23639v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2612.23639v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2612.23639v1"
+      }
+    ],
+    "classification": "Blender scene and asset reconstruction research; geometric and appearance metrics are not game-engine or live interaction verification.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author implementation",
+          "url": "https://github.com/CNITECH-CV-LAB/GAMES/tree/384c299b874c79a627dfc88d531d8179fa907238",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0 (original source; dependencies separate)",
+            "url": "https://github.com/CNITECH-CV-LAB/GAMES/blob/384c299b874c79a627dfc88d531d8179fa907238/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://cnitech-cv-lab.github.io/GAMES/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.23639v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://cnitech-cv-lab.github.io/GAMES/"
+        },
+        {
+          "label": "Pinned author documentation",
+          "url": "https://github.com/CNITECH-CV-LAB/GAMES/blob/384c299b874c79a627dfc88d531d8179fa907238/README.md"
+        },
+        {
+          "label": "Pinned original software license",
+          "url": "https://github.com/CNITECH-CV-LAB/GAMES/blob/384c299b874c79a627dfc88d531d8179fa907238/LICENSE"
+        }
+      ],
+      "notes": [
+        "Author manuscript license: arXiv perpetual nonexclusive distribution license.",
+        "Author releases source on December 17, 2026, and reports Chamfer distance, F@5cm and held-out-view appearance metrics on ScanNet++ and Replica. Single-room scope, partial observations and segmentation errors limit fidelity; static interference correction does not establish motion clearance. No verified game engine export or gameplay.",
+        "Pinned README identifies external Codex authentication, remote processing of selected observations and substantial GPU/weight requirements. These remain documented prerequisites only; no account or observation upload, no model/data/media retrieval. Apache-2.0 applies to original code; third-party code, weights and datasets have independent terms."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2605-19355",
+    "title": "Skinned Motion Retargeting with Spatially Adaptive Interaction Guidance",
+    "description": "Adapts the virtual character's geometric interaction anchors before skeletal motion retargeting to preserve surface proximity and contact across proportions.",
+    "authors": "Soojin Choi, Seokhyeon Hong, Chaelin Kim, Junghyun Nam, Junhyuk Jeon, Junyong Noh",
+    "year": 2026,
+    "publication": "SIGGRAPH 2026 / ACM TOG 45(4), article 96; arXiv v1 (2026-05-19)",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Motion retargeting",
+      "Contact preservation",
+      "Animation quality"
+    ],
+    "url": "https://arxiv.org/abs/2605.19355v1",
+    "arxivId": "2605.19355",
+    "doi": "10.1145/3811354",
+    "pdfUrl": "https://arxiv.org/pdf/2605.19355v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2605.19355v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2605.19355v1"
+      }
+    ],
+    "classification": "Offline character animation retargeting; author contact measures are not physical feasibility or independent game runtime quality.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://suzyn.github.io/space_page/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2605.19355v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://suzyn.github.io/space_page/"
+        }
+      ],
+      "notes": [
+        "Author manuscript license: arXiv perpetual nonexclusive distribution license.",
+        "Authors report improved contact preservation, but the soft reachable-range approximation lacks explicit joint-level limits. Source geometric artifacts may propagate; the method does not explicitly model long-term dynamics, can stall under large geometric differences and assumes shared skeletal connectivity.",
+        "Author project describes code as coming soon; the listed code URL returned an access error. Publisher URL was not accessible; no retries. No character media, motion data, code or weights acquired."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2609-06517",
+    "title": "Skinned Motion Retargeting via Artifact-driven Kinematic Prior Refinement",
+    "description": "Refines skeletal animation through geometric artifact observations on the posed virtual mesh, combining skeleton-agnostic motion transfer with target-aware correction.",
+    "authors": "Seokhyeon Hong, Chaelin Kim, Inseo Jang, Soojin Choi, Junyong Noh",
+    "year": 2026,
+    "publication": "SIGGRAPH Asia 2026 / ACM TOG; arXiv v1 (2026-09-06)",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Motion retargeting",
+      "Geometry refinement",
+      "Animation validation"
+    ],
+    "url": "https://arxiv.org/abs/2609.06517v1",
+    "arxivId": "2609.06517",
+    "doi": "10.1145/3842552",
+    "pdfUrl": "https://arxiv.org/pdf/2609.06517v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2609.06517v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2609.06517v1"
+      }
+    ],
+    "classification": "Offline virtual character retargeting and geometric artifact correction; not a general guarantee of collision-free animation, live runtime or engine parity.",
+    "access": {
+      "codeStatus": "restricted",
+      "repositories": [
+        {
+          "label": "Pinned author implementation",
+          "url": "https://github.com/seokhyeonhong/kinematic-refinement/tree/cdadbfd188beb4030726b670cd21a2bdb82bff61",
+          "kind": "implementation",
+          "license": {
+            "status": "restricted",
+            "name": "CC BY-NC 4.0 (noncommercial repository)",
+            "url": "https://github.com/seokhyeonhong/kinematic-refinement/blob/cdadbfd188beb4030726b670cd21a2bdb82bff61/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://seokhyeonhong.github.io/projects/kinematic-refinement/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2609.06517v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://seokhyeonhong.github.io/projects/kinematic-refinement/"
+        },
+        {
+          "label": "Pinned author documentation",
+          "url": "https://github.com/seokhyeonhong/kinematic-refinement/blob/cdadbfd188beb4030726b670cd21a2bdb82bff61/README.md"
+        },
+        {
+          "label": "Pinned original software license",
+          "url": "https://github.com/seokhyeonhong/kinematic-refinement/blob/cdadbfd188beb4030726b670cd21a2bdb82bff61/LICENSE"
+        }
+      ],
+      "notes": [
+        "Author manuscript license: CC BY-NC-ND 4.0.",
+        "Author fixed and arbitrary skeleton experiments report improved retargeting and lower geometric artifacts. Geometry analysis adds runtime overhead that increases with mesh vertex count; residual penetration, inaccurate poses and foot sliding remain possible, particularly for unseen extreme morphologies or complex contacts. No real-time engine claim.",
+        "Pinned repository explicitly declares CC BY-NC 4.0 for its files. This is not a commercial-production software license; separate third-party assets, datasets, weights and software require their own rights review. No media, weight, dataset or program acquired or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2609-10982",
+    "title": "ReCHOIR: Contact-guided Human Object Interaction Retargeting to Diverse Characters",
+    "description": "Uses part-aware motion representations and contact-guided adaptation to coordinate animation of virtual characters and a corresponding virtual object.",
+    "authors": "Chaelin Kim, Seokhyeon Hong, Kwan Yun, Soojin Choi, Inseo Jang, Junyong Noh",
+    "year": 2026,
+    "publication": "SIGGRAPH Asia 2026 / ACM TOG 45(6), article 261; arXiv v1 (2026-09-10)",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Character-object animation",
+      "Motion retargeting",
+      "Contact consistency"
+    ],
+    "url": "https://arxiv.org/abs/2609.10982v1",
+    "arxivId": "2609.10982",
+    "doi": "10.1145/3842567",
+    "pdfUrl": "https://arxiv.org/pdf/2609.10982v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv submission",
+        "url": "https://arxiv.org/abs/2609.10982v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2609.10982v1"
+      }
+    ],
+    "classification": "Offline virtual character-object interaction research; no independently executed retargeting, real-person inference, game-engine physics or gameplay verification.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Pinned author implementation",
+          "url": "https://github.com/cherry-leki/ReCHOIR/tree/74bbca38e29cb143b0096c133111b76d53c22513",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "Repository license not established"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://cherry-leki.github.io/projects/ReCHOIR/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2609.10982v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://cherry-leki.github.io/projects/ReCHOIR/"
+        },
+        {
+          "label": "Pinned author documentation",
+          "url": "https://github.com/cherry-leki/ReCHOIR/blob/74bbca38e29cb143b0096c133111b76d53c22513/README.md"
+        }
+      ],
+      "notes": [
+        "Author manuscript license: CC BY 4.0.",
+        "Authors report motion and contact metrics on their test sets. Sparse fixed interaction joints and local contact transfer restrict extreme-proportion cases; the model handles one rigid object and retains the source orientation. It does not explicitly model long-range dynamics. These are virtual animation research findings only.",
+        "Author-linked implementation is publicly documented, but the pinned LICENSE request returned an error and the reviewed README has no license declaration. No retry. Source availability does not establish open-source or commercial permission. No human recordings, media, datasets, weights or code acquired or run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-43629",
+    "title": "WorldClaw 2.0: Agentic Generation of Interactive 3D Worlds",
+    "description": "Uses a shared world script to coordinate virtual scene construction, editable assets, character animation and authored simulation review.",
+    "authors": "Jinpeng Li, Yuxin Wen, Keyang Ye, Hanze Jia, Yang Li, Chunchao Guo, Yonglong Tian",
+    "year": 2026,
+    "publication": "Technical report; arXiv v1 (2026-12-27)",
+    "referenceType": "technical-report",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Editable virtual worlds",
+      "Agentic scene authoring",
+      "Virtual interaction verification"
+    ],
+    "url": "https://arxiv.org/abs/2612.43629v1",
+    "arxivId": "2612.43629",
+    "pdfUrl": "https://arxiv.org/pdf/2612.43629v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author arXiv submission",
+        "url": "https://arxiv.org/abs/2612.43629v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2612.43629v1"
+      }
+    ],
+    "classification": "Virtual world-authoring research with author qualitative demonstrations; not independently executed gameplay, an engine verification benchmark, or a real-world control system.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2612.43629v1"
+        },
+        {
+          "label": "Author project",
+          "url": "https://tencent-hunyuan.github.io/Hunyuan3D-WorldClaw/"
+        },
+        {
+          "label": "Pinned author project publication README",
+          "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw/blob/626361ba5f8bae5dd16478309f45d12994d5b639/README.md"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Author paper and project page describe nine illustrative virtual worlds and qualitative outcomes with editable individual assets, motion and simulated interactions. No independent gameplay or production qualification; local open-weight deployment is a future direction. Official linked repository presents README and assets; executable WorldClaw 2.0 implementation and repository license not established. The author describes internal game asset library and separately sourced/generated models; these rights are separate. Paper, project and repository are version 2.0; version 1.0 is a separately referenced earlier project publication, not the same paper.",
+        "No scene imagery, model, service, data, runtime or physical robot operation pursued. The scope here is virtual world authoring only."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2604-24833",
+    "title": "MotionBricks: Scalable Real-Time Motions with Modular Latent Generative Model and Smart Primitives",
+    "description": "Combines a modular latent motion model with reusable virtual character animation primitives for interactive animation authorship.",
+    "authors": "Tingwu Wang, Olivier Dionne, Michael De Ruyter, David Minor, Davis Rempe, Kaifeng Zhao, Mathis Petrovich, Ye Yuan, Chenran Li, Zhengyi Luo, Brian Robison, Xavier Blackwell, Bernardo Antoniazzi, Xue Bin Peng, Yuke Zhu, Simon Yuen",
+    "year": 2026,
+    "publication": "SIGGRAPH 2026 / ACM TOG 45(4), article 7; arXiv v1 (2026-04-27)",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Character animation",
+      "Motion synthesis",
+      "Virtual object interaction"
+    ],
+    "url": "https://arxiv.org/abs/2604.24833v1",
+    "arxivId": "2604.24833",
+    "doi": "10.1145/3811334",
+    "pdfUrl": "https://arxiv.org/pdf/2604.24833v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author arXiv submission",
+        "url": "https://arxiv.org/abs/2604.24833v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2604.24833v1"
+      }
+    ],
+    "classification": "Virtual character animation research and an author-reported Unreal Engine 5 demonstration; not independent engine performance, physical control or production parity verification.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Pinned author animation source",
+          "url": "https://github.com/NVlabs/motionbricks/tree/54fc563aeaaf819a753d72cc9fdc6713989cdd43",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0 (source code only; other materials separately licensed)",
+            "url": "https://github.com/NVlabs/motionbricks/blob/54fc563aeaaf819a753d72cc9fdc6713989cdd43/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://nvlabs.github.io/motionbricks/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2604.24833v1"
+        },
+        {
+          "label": "Author project",
+          "url": "https://nvlabs.github.io/motionbricks/"
+        },
+        {
+          "label": "Pinned software and material licensing declaration",
+          "url": "https://github.com/NVlabs/motionbricks/blob/54fc563aeaaf819a753d72cc9fdc6713989cdd43/README.md"
+        },
+        {
+          "label": "Pinned original software license",
+          "url": "https://github.com/NVlabs/motionbricks/blob/54fc563aeaaf819a753d72cc9fdc6713989cdd43/LICENSE"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Author describes large motion dataset and interactive virtual character animation demo in Unreal Engine 5; reported neural throughput is not full engine frame rate. Author limitation section reports rare-motion coverage gaps, lack of explicit object interactions in training data, possible geometric artifacts, and low-quality runtime retargeting in the UE5 demonstration. The public Python preview is not the entire Unreal demonstration. No matching push workflow was located.",
+        "Original source Apache-2.0 and NVIDIA-authored documentation/media CC BY 4.0. Models use NVIDIA Open Model Agreement; sample motions use separate NVIDIA Sample Data Evaluation License, with third-party notices and dependencies separate. No model or data acquisition, real-world robot operation or actual movement guidance; only virtual animation research considered."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2604-07984",
+    "title": "Physics-Based Motion Tracking of Contact-Rich Interacting Characters",
+    "description": "Studies animated virtual character coordination under frequent geometric contact using a learned motion-tracking framework.",
+    "authors": "Xiaotang Zhang, Ziyi Chang, Qianhui Men, Hubert P. H. Shum",
+    "year": 2026,
+    "publication": "Eurographics 2026 / Computer Graphics Forum 45(2), e70336; arXiv v1 (2026-04-09)",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Multi-character animation",
+      "Motion tracking",
+      "Virtual animation evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2604.07984v1",
+    "arxivId": "2604.07984",
+    "doi": "10.1111/cgf.70336",
+    "pdfUrl": "https://arxiv.org/pdf/2604.07984v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author arXiv submission",
+        "url": "https://arxiv.org/abs/2604.07984v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author manuscript",
+        "url": "https://arxiv.org/html/2604.07984v1"
+      }
+    ],
+    "classification": "Virtual character animation and authored tracking evaluation; not independently verified game interaction, real-world motion or physical contact control.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Pinned author linked research source",
+          "url": "https://github.com/xiaotangzh/interaction-tracking/tree/8bb792170700ad7594d10a844169e47d8ba19536",
+          "kind": "implementation",
+          "license": {
+            "status": "unspecified",
+            "name": "Repository license not established"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://www.hubertshum.com/pbl_eg2026physics.htm"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-30",
+      "evidence": [
+        {
+          "label": "Versioned author manuscript",
+          "url": "https://arxiv.org/html/2604.07984v1"
+        },
+        {
+          "label": "Author project",
+          "url": "https://www.hubertshum.com/pbl_eg2026physics.htm"
+        },
+        {
+          "label": "Pinned original research documentation",
+          "url": "https://github.com/xiaotangzh/interaction-tracking/blob/8bb792170700ad7594d10a844169e47d8ba19536/README.md"
+        }
+      ],
+      "notes": [
+        "Paper CC BY 4.0. Author reports 85.2% tracking success on held-out test data against 78.7% for a progressive network baseline. This aggregate evaluates the paper's pose-tracking criterion, not real-world contact safety, game completion or independent gameplay. Software README documents author Isaac simulation environment. Original repository LICENSE request returned 404 and the reviewed README does not establish software reuse terms; no retry or open-source claim.",
+        "Only virtual character animation and aggregate research evaluation considered. No actual human motion records, contact procedures, model, media, simulation or real-world technical control accessed or run."
+      ]
+    }
   }
 ]
