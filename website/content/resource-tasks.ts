@@ -40,6 +40,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "verteron-engine",
           "pliant-softbody",
           "agge-layokin",
+          "godot-rapier-physics-appsinacup",
+          "ikigai-engine-jcity",
         ],
       },
       {
@@ -141,6 +143,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "agent-sprite-forge",
           "spritekiln-first-character",
           "polypix64",
+          "pixelmaker-godot-kbraiden",
         ],
         check:
           "Drop the sprite into a level at its final size. Check the silhouette against both light and dark backgrounds.",
@@ -172,6 +175,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "rigby2d",
           "randabones-kyradais",
           "animated-primitive-2d",
+          "godot-aseprite-wizard-vinicius",
         ],
         check:
           "Loop the walk cycle in both directions. Watch for sliding feet and a jump between the last and first frames.",
@@ -188,6 +192,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "tiled-sewer-automapping",
           "wored-matsukari",
           "tilemason-xeehho",
+          "blobsmith-autotile-wirer-leobaray",
         ],
         check:
           "Walk across tile seams and into corners. Toggle collision outlines to find invisible ledges and gaps.",
@@ -199,6 +204,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "msdf-bmfont-xml",
           "defold-slice-nine-panel",
           "pixijs-bitmap-font-label",
+          "unity-animationui-dhafinfawwaz",
         ],
         check:
           "Test the longest translated label and a changing score at two UI scales. Check missing glyphs and nine-slice corners.",
@@ -294,6 +300,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "shapewright",
           "blender-skills-arjun988",
           "godot-csg-mesh-editor-picode",
+          "puttyshape-benk",
+          "asset-studio-zorrobyte",
         ],
         check:
           "Inspect the silhouette at the gameplay camera distance. Apply scale and confirm the pivot before export.",
@@ -386,6 +394,9 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "mossridge-terrain-skuarex",
           "godot-voxel-level-editor-pixelipy",
           "hewn-haker2377",
+          "godot-road-generator-theduckcow",
+          "gaea-godot-benjatk",
+          "morgan-bevy-level-editor",
         ],
         check:
           "Walk through doors and over ramps with collision visible. Compare the visible mesh and the collision proxy.",
@@ -397,6 +408,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "unreal-niagara-footstep-dust",
           "unity-vfx-graph-fire-prefab",
           "unreal-niagara-ribbon-trail",
+          "tsubunova-haruki",
         ],
         check:
           "Spawn the effect repeatedly at the edge of the camera. Check bounds, culling and GPU frame time.",
@@ -441,6 +453,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "godot-mesh-lod-inspection",
           "gltfpack",
           "ktx-software",
+          "unity-nanomesh-liyonghelpme",
         ],
         check:
           "Follow the same camera path on the target device. Compare download size, texture memory and frame time, and inspect LOD transitions.",

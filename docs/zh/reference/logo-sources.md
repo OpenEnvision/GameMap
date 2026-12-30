@@ -535,6 +535,28 @@
 | TileMason | Xeehho and TileMason contributors | 维护者 | [一手来源](https://github.com/Xeehho/tilemason/blob/a884bd73ff9475aa97eda2e108942c7c4839e669/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | AGGE (Artificial General Game Engine) | AGGE contributors | 维护者 | [一手来源](https://github.com/LAYOkin/agge/blob/c3c4411be8cf2968addc892a2ddf9c1cb3fbcd27/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Simple Engine MCP | Yong Woon Yap | 维护者 | [一手来源](https://github.com/yongwoon123/SimpleEngine-MCP/blob/01ddf90aaa3cf73ce9eb9b1b087365144e48394b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Road Generator | 2025 Moo-Ack! Productions | 维护者 | [一手来源](https://github.com/TheDuckCow/godot-road-generator/blob/7cbefde04e57a84499c5d8ba636c9cb4fd7d22c0/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Rapier Physics | 2023 Fabrice Cipolla, Sp3ctralCat and Dragos Daian | 维护者 | [一手来源](https://github.com/appsinacup/godot-rapier-physics/blob/d65ee51486abafaacf28ba173277ad357bd62dc6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Beehave | 2023 bitbrain | 维护者 | [一手来源](https://github.com/bitbrain/beehave/blob/fe589153fa780a3f88989578ceb5f539afffb7c2/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| TsubuNova | 2026 TsubuNova contributors | 维护者 | [一手来源](https://github.com/HarukiExplorer/TsubuNova/blob/734af236eab2a00272dfeb6c2b29a7c9bfcf2cb8/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Ren'Py Skill for Codex | 2025 Banjo Obayomi | 维护者 | [一手来源](https://github.com/banjtheman/renpy_mcp_server/blob/4e4280b6b9b1f82e403ff8041fdaf08f3eb12b70/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Gaea 2.0 | 2023 BenjaTK | 维护者 | [一手来源](https://github.com/gaea-godot/gaea/blob/79461f6491e796bc50939babceb14d34f019a588/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Unity Validator (fidt17) | fidt17 (package maintainer) | 维护者 | [一手来源](https://github.com/fidt17/Validator/blob/1d50d12498f4b1710b5ffd82e9df939b425e3a87/Assets/fidt17/UnityValidationModule/package.json) | 仅署名维护者 | 仅显示维护者名称 |
+| NanoMesh (Unity prototype) | 2026 NanoMesh | 维护者 | [一手来源](https://github.com/liyonghelpme/UnityNanoMesh/blob/c111f71099dd4a222153196d2ffb3e89ad0912e0/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Storylet Studio | 2026 Ian Thomas | 维护者 | [一手来源](https://github.com/storylet-studio/storylets/blob/3e02d6cc45654830f9cc0be5fe6e2e009e6bdbf7/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| GDLLM | 2026 Exonfang | 维护者 | [一手来源](https://github.com/Exonfang/gdllm-godot-agentic-harness/blob/c3e01c3d06d5884271bb977d63628ca0f6bf82c6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Aseprite Wizard | 2020 Vinicius Gerevini | 维护者 | [一手来源](https://github.com/viniciusgerevini/godot-aseprite-wizard/blob/eede800f161bbadc10d01a736421c9efbfee9757/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| PixelMaker — Godot Plugin | 2026 kbraiden | 维护者 | [一手来源](https://github.com/kbraiden/pixelmaker-godot-plugin/blob/453cfd96edb14cede77a57d90f8fb77be16cd86b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| AnimationUI (Unity) | 2022 Dhafin Fawwaz Ikramullah | 维护者 | [一手来源](https://github.com/DhafinFawwaz/Unity-AnimationUI/blob/7d1a940e3e794c4031b650c7fb3db651b79d3e28/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| BlockPuzzleLevelEditor | 2025 Ahmet Bugra | 维护者 | [一手来源](https://github.com/darkstornmetu/BlockPuzzleLevelEditor/blob/3eb068d4c7f74ab6c31475f82ff760c01e1439af/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| PlayGodot | 2025 Randroid | 维护者 | [一手来源](https://github.com/Randroids-Dojo/PlayGodot/blob/57261f4503d56937aacc957dbbf87b683d4dedbb/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| GodotEnv | 2022 Chickensoft Games | 维护者 | [一手来源](https://github.com/chickensoft-games/GodotEnv/blob/0df8ef95ff2aa3fc62e556fe1d649eb5ef9a1d1f/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blobsmith Autotile Wirer | 2025–2026 Leonardo Baray Machado | 维护者 | [一手来源](https://github.com/leobaray/blobsmith-autotile-wirer/blob/61910ec9ef8268ab7b3eb9c3505f102209dfd103/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| PuttyShape | 2025 Ben Kurtin | 维护者 | [一手来源](https://github.com/this-is-bennyk/puttyshape/blob/d2fc9716112d46b5f590e97d641542bf4b6202e6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Ikigai Engine | 2020 Daniil Glushchenko | 维护者 | [一手来源](https://github.com/J-CITY/IkigaiEngine/blob/8b00e5d8784a457324d009a7a57f96c9bb432012/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Hydrate | 2021–2024 Philip Degarmo and other hydrate contributors | 维护者 | [一手来源](https://github.com/aclysma/hydrate/blob/b8ca36638c6c75ef363a294b25cc23ab290bc461/LICENSE-MIT) | 仅署名维护者 | 仅显示维护者名称 |
+| Morgan (Bevy Level Editor) | 2026 Nick Campbell | 维护者 | [一手来源](https://github.com/greysquirr3l/morgan-bevy/blob/ed358910bb2be89e94f1a958ccdc4cd97ed457b2/LICENSE-MIT) | 仅署名维护者 | 仅显示维护者名称 |
+| asset-studio (local 3D pipeline) | 2026 asset-studio contributors | 维护者 | [一手来源](https://github.com/zorrobyte/asset-studio/blob/0af77402aa1217d4aec08201d8ca9c1f25410eed/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -2645,3 +2667,91 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Simple Engine MCP
 
 依据固定 MIT 版权文字署名 Yong Woon Yap；不推断真实身份，第三方依赖、宿主、引擎和素材权利各自独立，未采用标志或资产。 MIT 仅 mcp-server/agent/docs，原生宿主源码未公开；FMOD 专有及其他第三方条款见固定作者 engine/licenses/README.md，不使用任何二进制或音频。
+
+### Godot Road Generator
+
+依据固定 MIT 版权文字署名 2025 Moo-Ack! Productions；不推断身份，宿主、依赖、素材和任何外部服务权利独立，不采用标志或素材。
+
+### Godot Rapier Physics
+
+依据固定 MIT 版权文字署名 2023 Fabrice Cipolla, Sp3ctralCat and Dragos Daian；不推断身份，宿主、依赖、素材和任何外部服务权利独立，不采用标志或素材。
+
+### Beehave
+
+依据固定 MIT 版权文字署名 2023 bitbrain；不推断身份，宿主、依赖、素材和任何外部服务权利独立，不采用标志或素材。
+
+### TsubuNova
+
+依据固定 MIT 版权文字署名 2026 TsubuNova contributors；不推断身份，宿主、依赖、素材和任何外部服务权利独立，不采用标志或素材。
+
+### Ren'Py Skill for Codex
+
+依据固定 MIT 版权文字署名 2025 Banjo Obayomi；不推断身份，宿主、依赖、素材和任何外部服务权利独立，不采用标志或素材。
+
+### Gaea 2.0
+
+依据固定 MIT 版权文字署名 2023 BenjaTK；不推断身份。 宿主、依赖、素材及外部服务权利独立，不采用标志或资产。
+
+### Unity Validator (fidt17)
+
+固定 package author 标明 fidt17，仅维护者账号；Unlicense 文件不提供具名版权人，不推断真实身份。 宿主、依赖、素材及外部服务权利独立，不采用标志或资产。
+
+### NanoMesh (Unity prototype)
+
+依据固定 MIT 版权文字署名 2026 NanoMesh；不推断身份。 宿主、依赖、素材及外部服务权利独立，不采用标志或资产。
+
+### Storylet Studio
+
+依据固定 MIT 版权文字署名 2026 Ian Thomas；不推断身份。 宿主、依赖、素材及外部服务权利独立，不采用标志或资产。
+
+### GDLLM
+
+依据固定 MIT 版权文字署名 2026 Exonfang；不推断身份。 宿主、依赖、素材及外部服务权利独立，不采用标志或资产。
+
+### Godot Aseprite Wizard
+
+依据固定 MIT 版权文字署名 2020 Vinicius Gerevini，不推断身份。宿主、依赖、外部服务和素材权利独立，未采用标志或资产。
+
+### PixelMaker — Godot Plugin
+
+依据固定 MIT 版权文字署名 2026 kbraiden，不推断身份。宿主、依赖、外部服务和素材权利独立，未采用标志或资产。
+
+### AnimationUI (Unity)
+
+依据固定 MIT 版权文字署名 2022 Dhafin Fawwaz Ikramullah，不推断身份。宿主、依赖、外部服务和素材权利独立，未采用标志或资产。
+
+### BlockPuzzleLevelEditor
+
+依据固定 MIT 版权文字署名 2025 Ahmet Bugra，不推断身份。宿主、依赖、外部服务和素材权利独立，未采用标志或资产。
+
+### PlayGodot
+
+依据固定 MIT 版权文字署名 2025 Randroid，不推断身份。宿主、依赖、外部服务和素材权利独立，未采用标志或资产。
+
+### GodotEnv
+
+依据固定 MIT 版权文字署名 2022 Chickensoft Games，不推断身份。宿主、依赖、外部服务和素材权利独立，未采用标志或资产。
+
+### Blobsmith Autotile Wirer
+
+依据固定 MIT 版权文字署名 2025–2026 Leonardo Baray Machado；不推断身份。宿主、依赖、素材及服务权利独立，未采用标志或资产。
+
+### PuttyShape
+
+依据固定 MIT 版权文字署名 2025 Ben Kurtin；不推断身份。宿主、依赖、素材及服务权利独立，未采用标志或资产。
+
+### Ikigai Engine
+
+依据固定 MIT 版权文字署名 2020 Daniil Glushchenko；不推断身份。宿主、依赖、素材及服务权利独立，未采用标志或资产。
+
+### Hydrate
+
+依据固定 MIT 许可选项 版权文字署名 2021–2024 Philip Degarmo and other hydrate contributors；不推断身份。宿主、依赖、素材及服务权利独立，未采用标志或资产。
+
+### Morgan (Bevy Level Editor)
+
+依据固定 MIT 许可选项 版权文字署名 2026 Nick Campbell；不推断身份。宿主、依赖、素材及服务权利独立，未采用标志或资产。
+
+### asset-studio (local 3D pipeline)
+
+依据固定 0BSD 版权文字署名 2026 asset-studio contributors；不推断身份。宿主、依赖、素材及服务权利独立，未采用标志或资产。

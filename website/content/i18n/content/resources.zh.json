@@ -4039,5 +4039,93 @@
   "resource:simple-engine-mcp-yongwoon": {
     "summary": "面向非开源宿主引擎的游戏 MCP 和 agent 评测项目，作者提供工具调用和试玩失败证据。",
     "detail": "固定仓库 README 报告 45 个 MCP 工具及一个特定房间建造对照从 48 次减至 16 次、成本约降 65%（仅作者结果）。作者修正 trace parser 计数错误；最优自主游戏评测仍有无法完成的跳跃；作者共同制作的样例不同。Agent API driver 按作者说明未真正调用 API 测试，默认可能使用付费服务，写操作可能立即修改文件。固定 push CI 零条。MIT 仅 mcp-server/agent/docs，2021–22 学生团队 C++ 宿主引擎源码未提供，二进制及第三方软件保留独立条款（FMOD 专有、PhysX BSD3、Mono 多为 MIT、Rubik OFL 等）。不是开源引擎条目或运行保证，不获取或使用专有构建、游戏、账号、trace 记录、音频或编辑器。"
+  },
+  "resource:godot-road-generator-theduckcow": {
+    "summary": "Godot 三维关卡编辑器插件，用于制作互连的虚构街道几何、交接区域和可复用网格段。",
+    "detail": "固定 plugin 0.9.5；main 对应 Godot 4.4+。README 明示尚未功能完整，旧 0.9.0/Godot 4.3 与 0.6.0/Godot 3.5–3.6 分支独立。作者描述模块化材质、程序化交接区域、自定义网格及可编辑 glTF/GLB 导出，交接区域的 RoadLane/边缘曲线支持仍属后续计划。固定 main push CI 查询零次，无独立场景、编辑器、导出或性能验证。MIT 仅作者源码，宿主、依赖与演示素材权利独立。本例只涉及虚构游戏几何制作，不涉及现实交通工程、交通管理或驾驶指导。"
+  },
+  "resource:godot-rapier-physics-appsinacup": {
+    "summary": "Godot 游戏物理后端集成，提供运行状态序列化及作者说明的重复性特点。",
+    "detail": "固定 Cargo 0.36.2（Rust 1.94），声明上游 Rapier 0.36.1、Salva 0.11.0 及 godot-rust API 支持；上游源码与素材许可独立。作者列出桌面/移动/Web 构建、2D/3D 状态序列化、同平台与跨平台重复性，但不支持非对称碰撞等，存在兼容限制。README 披露 AI 辅助开发及测试流程，固定 main push CI 查询零次。作者主张不是独立轨迹、跨平台测量或性能保证。MIT 插件源码；未取得或执行原生构建、仿真、设备、外部依赖或素材。仅虚构游戏状态和引擎集成，不用于现实控制、机器人或物理工程。"
+  },
+  "resource:beehave-bitbrain": {
+    "summary": "Godot 行为树插件，具有场景树组合、运行时编辑器调试界面与自定义性能监视器，用于虚构非玩家角色。",
+    "detail": "固定 plugin 2.9.4-dev，并非稳定版；README 区分 Godot 3.x/4.x，并列 Godot 4.1.x 对应 2.9.x、4.5+ 对应 2.10+、4.0.x 对应 2.7.x。作者所称 AI 是传统模块化行为树，不是 LLM 或学习智能体。固定作者 push beehave-ci 35537492694 完成成功，但 jobs 查询返回 Action failed；只能证实 run summary，不能确认具体测试或设备覆盖，失败端点不重试。MIT 源码；未取得或运行宿主、演示、原生程序、动画或素材。仅虚构游戏角色工具。"
+  },
+  "resource:tsubunova-haruki": {
+    "summary": "浏览器粒子和着色器制作编辑器，支持视觉特效预览、游戏引擎或精灵图表导出目标。",
+    "detail": "固定 main 文档明确区分 v5.1.0 发布档与尚待发布的 PixiJS 3D 导出，并列作者库存 256 部件和 88 组合，不代表独立验证素材。作者目标包括 Unity、Unreal、Godot 包、PNG 序列及可选本地 MCP。固定作者 push Test 52750883848 在 Ubuntu、Windows Node 22/24 成功，所选 MCP、打包、浏览器、共享 C#/Godot 编译及原生/WASM 比较检查成功；并非全部步骤在每平台运行，依赖审查 job 跳过。Web 演示发布成功不等同完整原生引擎渲染或玩法一致性。MIT 源码，固定第三方声明区分 MCP SDK core 2.6.0 Apache-2.0、历史 MIT 贡献和文档 CC BY 4.0；作者音效署名与版权独立，未取得。只涉及虚构装饰粒子、材质与导出，未操作渲染、声音合成播放、视频、导出、素材、下载、服务或连接。"
+  },
+  "resource:renpy-skill-for-codex-banjtheman": {
+    "summary": "独立视觉小说制作工作流，具有固定 RenPy 网页打包和结构化浏览器故事状态检查；旧 MCP 集成为独立保留途径。",
+    "detail": "固定作者验证记录报告 2026 年 9 月 6 日 macOS、RenPy 8.5.3.26051504、Python 3.11.8。随附占位素材测试例通过 22 个 Python 和 8 个 JavaScript 辅助检查，作者报告支持原生 WebMCP 的浏览器完成两个故事分支、拒绝过时状态和保存/重载。最终菜单调整后未重跑早期原生 GUI 路线测试。范围是标准 ADV 选择及菜单，不涵盖自定义屏幕、NVL、小玩法、所有浏览器、部署或生成美术品质。固定 push CI 查询零次；上述均属作者报告，非独立实测。MIT 仅此仓库；上游引擎和生成美术/服务条款独立。未取得 SDK、项目、故事文本、图像、音频、个人记录，未运行原生或浏览器、发外部请求或安装。"
+  },
+  "resource:gaea-godot-benjatk": {
+    "summary": "Godot 可视化图式程序化地形和游戏内容生成插件。",
+    "detail": "固定 v2.0.0-beta6，文档目标 Godot 4.4；4.3 及以前用 1.X。图节点支持组合与扩展，用于 2D/3D 游戏。作者明确早期开发可能未针对大型复杂项目优化，旧媒体显示 1.X 而非本固定版。固定 push CI 查询零次，未取得或验证程序、地形、包、图像或数据。MIT 源码，Godot 和外部演示素材权利独立。"
+  },
+  "resource:unity-validator-fidt17": {
+    "summary": "Unity 素材和场景验证器，可为 prefab、ScriptableObject 与项目构建场景配置检查。",
+    "detail": "固定包 com.fidt17.uvm 1.1.1，声明 Unity 2020.3.30f1；未确认新版本兼容性。作者描述空值/缺失引用特性、UnityEvent 与自定义验证方法，可选构建前失败中止检查。检查构建场景可能提示保存场景，未操作。固定 push CI 查询零次。Unlicense 公有领域贡献及备用授权，package 作者标为 fidt17 账号，并非已证实具名版权人。未取得或运行引擎、项目素材、构建、插件、自定义方法或记录。"
+  },
+  "resource:unity-nanomesh-liyonghelpme": {
+    "summary": "实验性 Unity URP 网格烘焙及簇渲染原型，采用 AI 辅助规范驱动工作流。",
+    "detail": "固定 Unity ProjectVersion 为 2022.3.60f1。作者描述用于虚构图形的网格分簇、层次 LOD/剔除、编辑器烘焙器及测试场景。可选原生 C++ 后端依赖独立引入的 meshoptimizer，缺失时回退 Unity 托管代码。作者明确受 UE5 Nanite 启发的实验原型，不是 Epic 官方实现或经验证等价。README 描述 AI 先研读参考与设计/规范再实现。固定 push CI 零次；测试样例与作者声明不是独立 GPU 结果。MIT 源码仅此仓库，上游 meshoptimizer、引擎及样例素材许可独立。未取得或执行包、媒体、素材、渲染器、原生编译或基准。"
+  },
+  "resource:storylet-studio-storylets": {
+    "summary": "基于条件的叙事卡编辑器和编译器，提供共享包契约及 JavaScript、Unity、Unreal、Godot 运行时。",
+    "detail": "固定 README 说明 Storyletter 编辑器、编译器、六个发布 npm workspace 及共享一致性语料；移植版使用 C#、C++、GDScript。固定作者 push CI 51778080448 两个 job 通过，涵盖类型检查、测试、parity、lockstep、sample、build、examples 和兄弟项目语料核对；Website 51778080409 仅成功摘要。这支持作者语料检查，不是独立引擎编辑器或完整游戏/会话一致性。MIT 仅自有源码，作者 THIRD-PARTY 明示打包 buffers@0.1.1 无声明许可尚未解决，不能称完整发行包获授权。Json.NET MIT、JSZip MIT 选项、pako MIT AND Zlib、字体 OFL 及宿主引擎条款独立。未获取或操作叙事数据、用户存档、生成资产、实际 VCS、外部 API、包、二进制、编辑器或引擎。"
+  },
+  "resource:gdllm-godot-agentic-harness-exonfang": {
+    "summary": "Godot 编辑器原生编程智能体接口，具有上下文检查、工具审阅、动作历史与编辑器反馈。",
+    "detail": "固定 plugin 1.7.1。作者说明渐进式工具发现、编辑器错误反馈、本地会话日志以及可选供应商/API/ChatGPT 订阅连接；自定义 Godot 工具启用前等待审阅。仓库称约为 OpenCode 一半 token，但未核实可复现匹配实验或固定 push CI；不能推断性能、费用或全面支持。部分几何与 GridMap 一级集成仍属计划。MIT 自有源码，可选 MarkdownLabel、供应商/模型及引擎权利独立。未执行项目修改、自定义工具、日志/会话读取、凭据、订阅、API 连接、代码生成或游戏运行。"
+  },
+  "resource:godot-aseprite-wizard-vinicius": {
+    "summary": "Godot 编辑器插件，用于导入美术作者制作的 Aseprite 动画与精灵资源，保留制作时序及标签。",
+    "detail": "固定 godot_4 分支 plugin 9.8.0。作者说明 Texture、瓦片纹理及 SpriteFrames 自动导入、动画时序/标签/图层处理，及 Inspector 导入 AnimationPlayer/AnimatedSprite2D/3D。Godot 3 分支独立。作者称仅开发时需要插件，未独立验证游戏导出。固定 push CI 零次，无独立导入、时序、动画或导出检查。MIT 源码；Godot、Aseprite 可执行程序和原始美术权利独立。未取得或操作可执行程序、商业美术、图像、动画、音频或项目。"
+  },
+  "resource:pixelmaker-godot-kbraiden": {
+    "summary": "Godot 原型美术流程，结合本地转换、精灵动画辅助与可选外部图像生成。",
+    "detail": "固定 plugin 1.0.0；作者要求 Godot 4.2+ 和 Python 3.10+，明确输出为占位或原型美术，不声称替代正式美术制作。外部 AI 生成需 OpenAI API key；作者称图像转换与动画可本地进行，但启用会启动 Python 服务并安装缺少的依赖。固定 push CI 零次，未独立核查本地转换、图像品质、动画、费用、服务访问或兼容性。MIT 插件源码；独立网页项目未额外计数，模型/服务及生成素材条款独立。未取得或生成项目、API key、账户/费用、安装、数据、网络会话、图像或媒体。"
+  },
+  "resource:unity-animationui-dhafinfawwaz": {
+    "summary": "Unity 游戏 UI 动画序列组件及编辑器预览，支持可配置缓动、时间轴和回调。",
+    "detail": "固定 ProjectVersion Unity 2021.3.9f1，未核实后续版本兼容性。作者描述 RectTransform、Image、CanvasGroup、Transform 动画可编辑序列、进度预览及回调；指出鼠标/触摸外的输入禁用机制尚不完整，Scene view 关闭预览可能卡顿。未执行回调或声音功能。固定 push CI 零次，不是独立运行时/UI 性能或无障碍验证。MIT 原始代码；宿主、例子与第三方美术/音频权利独立。未操作项目、声音、代码、动画、素材或程序。"
+  },
+  "resource:unity-blockpuzzle-level-editor-bugra": {
+    "summary": "Unity 模块化虚构网格谜题关卡工作流，包括程序化容器几何、可复用 prefab 输出和布局诊断。",
+    "detail": "固定 Unity 2022.3.49f1。作者说明网格制作模式、可视数据集切换、布局复制/镜像与物品计数诊断；README 称用于一款商业移动游戏，未独立确认，也未作为通用可复用插件验证。第三方素材明确另需许可。MIT 仅编辑器源码；商业游戏、项目依赖、美术及包素材不作为获授权内容。固定 push CI 零次，未取得或验证 Unity 构建、商业游戏或商店、prefab 生成、求解器、可玩性、媒体或项目素材。"
+  },
+  "resource:playgodot-randroid": {
+    "summary": "面向开发者自有 Godot 游戏的外部 Python 自动化工具，依赖定制引擎分支及观察/输入接口。",
+    "detail": "固定 README 说明 Python 3.9+ 及路线图 v0.5.0 beta；pyproject.toml 路径返回 404 不重试，未确认精确包版本。需要在调试器集成自动化的定制原生 Godot 分支，并非原版引擎或可访问任意下载游戏。作者报 210+ 测试并区分外部框架和引擎内单元测试；固定 push CI 零次，无独立测试计数或运行验证。只用于合法自有项目玩法 QA，不涉及第三方状态干预或系统访问。MIT 客户端仓库；定制分支、宿主、素材及依赖权利独立。未取得或操作调试连接、引擎、可执行程序、状态、项目、网络、截图、数据、原生构建或运行。"
+  },
+  "resource:godotenv-chickensoft": {
+    "summary": "Godot 开发环境版本和插件依赖管理，支持桌面多平台一致游戏项目配置。",
+    "detail": "固定 .NET CLI 源文档支持 Godot 3.0/4.0+，切换活动版本并管理插件依赖；软链接、环境修改、下载及卸载需要适当授权且可能需提权。补充推测项目清单路径 404，不重试，未确认精确发行版本。固定作者 push 52547924933 单元测试及 52547924876 安装测试成功；12 个作者安装 job 在 Windows/macOS/Ubuntu 对 Godot 3.x/4.x 检查位置、环境变量并卸载，部分 Godot 4.x job 构建 .NET 游戏。不是独立运行/玩法、设备或全版本保证。MIT 源码；Godot 下载、第三方插件及宿主依赖许可独立。未修改用户或云端配置、安装卸载、软链接、下载、编辑环境、取凭据或执行游戏。"
+  },
+  "resource:blobsmith-autotile-wirer-leobaray": {
+    "summary": "Godot 编辑器工具，将美术制作的 47-blob 或 16-tile 图表转换为已连接的 TileSet 地形资源，可选游戏碰撞。",
+    "detail": "固定 plugin 1.2.0、Godot 4.3+；状态与实际 manifest 一致，README 目录例仍列 1.0.0。作者说明两种布局、无头验证及引擎版本特定诊断场景；报告独立 30 项格子检查和 34/35/38 项自定义数据检查在 Godot 4.3、4.4、4.7 通过。均为作者窄测试样例，不是完整游戏或独立回归。固定 push CI 零次，与作者说明一致。MIT 源码；配套 Blobsmith 美术应用和瓦片包独立，未额外计数或获得，素材权利另受约束。未取得或执行场景、瓦片、原生工具、物理仿真、游戏或媒体。"
+  },
+  "resource:puttyshape-benk": {
+    "summary": "Godot 编辑器有符号距离网格制作插件，以基本几何组合成可编辑的装饰游戏资产。",
+    "detail": "固定 plugin 0.0.1，要求 Godot 4.4+。作者描述静态网格生成、30+ 形状及 20+ 组合操作、可保存游戏场景网格，明确源变更可能不稳定。README 说明上游灵感与部分实现来自 Inigo Quilez SDF 教程（作者称部分 MIT）、Mikola Lysenko surface nets MIT 及 Mercury hg_sdf MIT。虽然 README 许可链接指向其他项目，本仓固定 LICENSE 确认 Ben Kurtin MIT。上游独立声明仍适用，不泛化第三方许可。固定 push CI 零次，无几何、编辑器、导出器、素材或二进制测试。仅虚构装饰游戏资产，不涉及真实制造或物理系统。"
+  },
+  "resource:ikigai-engine-jcity": {
+    "summary": "C++20 游戏引擎，提供原生场景编辑器、渲染图、帧调试器及 Lua 或引擎脚本，用于虚构 2D/3D 应用。",
+    "detail": "固定 ecs 分支 README 说明桌面和其他目标平台，CMake 元数据列平台选项及 SDK 无关核心分离。固定作者 Renderer production checks 52434092410 八个 job 成功：Windows Vulkan/DX12、Linux Vulkan、macOS Metal 共六个渲染器配置构建，另两个 Windows/Linux 核心独立测试。渲染器 job 明确不带本地测试，部分素材上传/依赖步骤跳过。这是编译及核心测试关卡，不代表真实 GPU 渲染、移动/头显部署、玩法或跨设备验证。部分示例内容需另行提供素材包，未取得且不推断整体媒体许可。MIT 引擎代码；上游库及示例分别受约束。仅虚构场景制作、渲染与编译 QA；无游戏运行、现实仿真/控制、设备、媒体或原生运行。"
+  },
+  "resource:hydrate-aclysma": {
+    "summary": "实验性游戏数据制作及资产构建框架，具有 schema 定义、导入器、检查器、构建 job 和运行时产物加载。",
+    "detail": "固定源码 README 和文档说明 schema 优先内容工作流、可制作数据及导入/构建/运行产物边界。作者明确实验性且不提供支持，目标分享架构思路；不称成熟或生产服务。演示和 rafx 集成仅例子，Distill 为署名灵感，不重复计数。固定 push CI 零次，无独立构建、数据导入、运行时加载或性能测量。MIT 及 Apache-2.0 两种许可均固定；作者称上游字体通常 OFL、依赖可能另有条款。仅自有游戏内容工作流；未取得或执行实际业务/项目记录、导入资产、外部依赖、包、程序或媒体。"
+  },
+  "resource:morgan-bevy-level-editor": {
+    "summary": "面向 Bevy 的桌面虚构 3D 关卡编辑器，具有程序化内容、人工场景编辑及作者定义的导出边界。",
+    "detail": "固定 README 目标 Bevy 0.20，说明固定种子的 BSP/WFC 制作、本地单用户编辑及 JSON/RON/Rust/glTF/FBX 导出；不是内置引擎、通用建模器、Unity/Unreal/Godot 适配器或运行时。作者称已测试契约，但链接 docs/dev/bevy-compat.md 返回 404 不重试，未确认精确兼容矩阵。固定作者 CI 39932203481 Linux/macOS/Windows 七个后端、前端及 lint job 通过；后端用 stub dist 建 Tauri context，不是完整应用渲染/玩法测试；cargo check/test/build/clippy/deny 及前端 lint/typecheck/test/build 通过。CodeQL/Scorecard 仅成功摘要。作者体积/构建速度未独立测量。MIT 或 Apache-2.0 源码，引擎、UI 依赖、素材权利独立。未操作编辑器、模型、现实导航、项目、素材或运行。"
+  },
+  "resource:asset-studio-zorrobyte": {
+    "summary": "本地 3D 游戏资产编排项目，结合独立许可图像/网格模型、离线网格减量、贴图烘焙及 LOD 产物管理。",
+    "detail": "固定作者 2026 年 9 月 12 日基准报告 Windows 11 Pro、RTX 5090 32 GB 和 Docker WSL2 46 GiB RAM 下三个自有样本 job，阶段总计 11.1、15.6、11.2 分钟。作者称验证 Godot 4.7.2 导入，Unity 未验证。固定 push CI 零次。均为作者指标，不是独立 GPU/引擎结果或资产品质保证。根代码 0BSD；README 分别声明模型许可（部分 Apache-2.0，FLUX.2 Klein 9B 非商业，Pixal3D/TRELLIS.2 及受控 RMBG-2.0 单独条款）。不表示所有模型可商业使用。未取得或执行模型、样本产物、生成图像、账户/token、Docker、二进制、资产、数据集、网络或推理。"
   }
 }

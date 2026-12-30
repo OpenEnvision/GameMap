@@ -2026,5 +2026,98 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-rapier-physics-appsinacup",
+    "name": "Godot Rapier Physics",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot game-physics backend integration with serialized runtime state and author-documented repeatability features.",
+    "detail": "Pinned Cargo manifest 0.36.2 (Rust 1.94) names upstream Rapier 0.36.1, Salva 0.11.0 and godot-rust API features; upstream code and assets retain separate licenses. Author advertises desktop/mobile/web builds, 2D/3D physics state serialization and local/cross-platform repeatability, but notes unsupported asymmetric collisions and other compatibility limits. README states AI contributes to development and describes a test process; fixed main push CI query returned no runs. Claims are not independent trajectories, cross-platform measurements or performance guarantees. MIT plugin source; no native build, simulation, device, external dependency or assets acquired or executed. Only fictional game state and engine integration, not real-world control, robotics or physical design.",
+    "url": "https://github.com/appsinacup/godot-rapier-physics",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/appsinacup/godot-rapier-physics/tree/d65ee51486abafaacf28ba173277ad357bd62dc6"
+      },
+      {
+        "label": "Pinned MIT code license",
+        "url": "https://github.com/appsinacup/godot-rapier-physics/blob/d65ee51486abafaacf28ba173277ad357bd62dc6/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/appsinacup/godot-rapier-physics/blob/d65ee51486abafaacf28ba173277ad357bd62dc6/README.md"
+      },
+      {
+        "label": "Pinned Cargo.toml",
+        "url": "https://github.com/appsinacup/godot-rapier-physics/blob/d65ee51486abafaacf28ba173277ad357bd62dc6/Cargo.toml"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Game physics",
+      "State serialization"
+    ],
+    "stages": [
+      "code",
+      "runtime",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2023,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "ikigai-engine-jcity",
+    "name": "Ikigai Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "C++20 game engine with native scene editor, render graph, frame-debugger and Lua or engine scripting for fictional 2D/3D applications.",
+    "detail": "Pinned ecs branch README describes desktop and other platform targets; CMake metadata lists platform options and SDK-independent core separation. Exact author Renderer production checks 52434092410 completed eight jobs: six Windows Vulkan/DX12, Linux Vulkan and macOS Metal renderer builds plus two Windows/Linux standalone production-core test jobs. Renderer jobs configured without local tests; selected artifact upload and dependency steps skipped. These are build/core test gates, not real GPU rendering, mobile/headset deployment, gameplay or cross-device verification. Some example content requires separately supplied asset packs; not acquired and no whole-media rights inferred. MIT engine code; bundled/upstream libraries and examples individually governed. Only general fictional scene authoring/rendering and build QA; no gameplay, real-world simulation/control, devices, media or native run.",
+    "url": "https://github.com/J-CITY/IkigaiEngine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/J-CITY/IkigaiEngine/tree/8b00e5d8784a457324d009a7a57f96c9bb432012"
+      },
+      {
+        "label": "Pinned MIT code license",
+        "url": "https://github.com/J-CITY/IkigaiEngine/blob/8b00e5d8784a457324d009a7a57f96c9bb432012/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/J-CITY/IkigaiEngine/blob/8b00e5d8784a457324d009a7a57f96c9bb432012/README.md"
+      },
+      {
+        "label": "Pinned CMakeLists.txt",
+        "url": "https://github.com/J-CITY/IkigaiEngine/blob/8b00e5d8784a457324d009a7a57f96c9bb432012/CMakeLists.txt"
+      },
+      {
+        "label": "Exact author CI run (not independently run)",
+        "url": "https://github.com/J-CITY/IkigaiEngine/actions/runs/52434092410"
+      }
+    ],
+    "tags": [
+      "Game engine",
+      "Rendering",
+      "Scene editor"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2020,
+    "verified": "2026-12-30"
   }
 ]
