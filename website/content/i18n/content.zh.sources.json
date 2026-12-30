@@ -22840,5 +22840,135 @@
   "resource:pliant-softbody": {
     "summary": "4596f6d9a63587f3caf9d2cb9848a03c430cf10c7e57ac0480be19662cedba8c",
     "detail": "7c0ed3974e5ceadb5368082bb728e8a10dae867d16460ae2ec757f58203a5df1"
+  },
+  "paper:paper-arxiv-2612-42033": {
+    "description": "6bc378b933c176291b2db0af09f8b4786e8d1e172a9f6e28862a55719152f214",
+    "classification": "9ee1c176e8214ecb9e88dbcdfe7ee17f0161069895e56fe692037a7267639c14",
+    "topics": "30bc25005601ea478845c654d6c4f5096dc4d545655398129dae09442144d092"
+  },
+  "paper:paper-arxiv-2208-05701": {
+    "description": "252e2e4f8e016a6a5364a2bd70c1da895d40437d89c87b544447e5eb27706817",
+    "classification": "3efcd6aa179514958e36c34756375b2352b49ecbdc49721defdbd599a5d633c5",
+    "topics": "ce70a1fc787449f03c0a796c7b4970929eab2fac948d7dd5195d0dabf8802dde"
+  },
+  "paper:paper-arxiv-2301-12688": {
+    "description": "a84834721c72b780f47c09965dea4c45c10abfaab424cfb6c083d3db199c0d77",
+    "classification": "af31120fba02df76943bebe600d375b62c3390014b3c0c3b7c2bed347f78c361",
+    "topics": "c15e2744732f50c388dfe09faf6e8252bb6d5cb7b883ce061c85bc6c658095ca"
+  },
+  "paper:paper-arxiv-2010-06627": {
+    "description": "351f0930955609a98b42eff89149d48a0d6196cc360fece68564358149922a17",
+    "classification": "e3e26fb9cba913891db4e7aa04bfd31d63787f73f3c9114a9f20d46ff8043623",
+    "topics": "4a832116536ad4d69f8dd23248120d2e47d3f9362a6d34b4d5f1f390dbc75108"
+  },
+  "paper:paper-arxiv-2410-23101": {
+    "description": "7f2aa234a3546d4b99a0b04b88d1fe6cb06fb9918ecd67d2f254c2ffe643b943",
+    "classification": "a572d83e6918601d234d3b49b2125292506c2b692adcb618edb1c3db28d5a653",
+    "topics": "684d0f133630c3184e4529370b5a3f515d717754538ea280cd34d650de3bfb37"
+  },
+  "paper:paper-doi-10-1145-3478513-3480533": {
+    "description": "1bc42b2b869839790d3a9325c9cd14a8253cb59417d29bb0386cb77f3ed9b594",
+    "classification": "86321fe9c4b4deb686056d448c4e086ac92a5311c9255265bb32719a2696bb26",
+    "topics": "2463671c6011c5d79f2774773fe3e3a8e385e844bd096433459d6e0d2fb510de"
+  },
+  "resource:pcgodot-framedworld": {
+    "summary": "f2d8b939fa5d66abb365336d6c165f0a72ebf91e122535ccefd292d31462f29e",
+    "detail": "472fd612a4515dd638783382cc8291991ffa735f21df949092c8d2950a361d49"
+  },
+  "resource:unide-uisawara": {
+    "summary": "4581e94fd7f5a822fa52d70b8205b5adf2384588fff93a43c052041e09af4797",
+    "detail": "95fbee0734f11932cd5ac45358f1282fd20b199d9f38bf8f762c2b6516a3c126"
+  },
+  "resource:planet-generator-hoimar": {
+    "summary": "bcb8f3395b6870fc0311badbf167ead7c2fda8cb03588f2b30dc25d47dbb684b",
+    "detail": "7b6b508dc66a385dd4c8689dad615ad19928be77879ffaf158fccd24fbf7fa0a"
+  },
+  "resource:phantom-camera-ramokz": {
+    "summary": "948ac7d23fab20660b837cd9cec2a42c942944dfbbe1b6596c23a725a471bafb",
+    "detail": "cf3adff68f428553df5d2c644f826f39327c451ba006c68583d040eec2223c30"
+  },
+  "resource:flipdot-godot": {
+    "summary": "b4b8a4d6b232725337c647e27ea84d80ee470424da741d82bc04f1938c6ce79c",
+    "detail": "53dc145ca65e4eb61b063040a6b97a35064a51132e5b3dd36024911d2ed28c6f"
+  },
+  "resource:animated-primitive-2d": {
+    "summary": "b5d6650d2d36437d05329c277c54c602a6a09693de131450b290f92969e42243",
+    "detail": "ce7ef65fdeac8dc2e2950da18e1eee4b25a4a3d00a68557abb87d1b1f566b310"
+  },
+  "resource:qa-game-testland": {
+    "summary": "9fa2cbf71b3e40e197bfb9192c4b90d85d5e466d19abf123a7731febc3016c83",
+    "detail": "899956e0c5d969024bbfdc29e30ce0c5c726c3982e2b6717fd35f320760adec6"
+  },
+  "paper:paper-arxiv-1811-06962": {
+    "description": "461b010c93ee4de9cf2d7a1e4210a96bcdd58d4ab64ad0ee9921ac94da3fe1c6",
+    "classification": "3aeb4a66373d2a5117009e0fcd25bcadf92a7bafa83fbfbd970a68609e196985",
+    "topics": "91dc24ce3378edee71226dfad034e79536ed3cb464ef0aa8a83917be7f5fa13d"
+  },
+  "paper:paper-arxiv-2402-12393": {
+    "description": "9276675211fab3c2134f05e45ae38b449f0a6458f4cc2679749fb161b2382e30",
+    "classification": "cdaa56f8560d1ecbb6b4f9ccf4c7979a8fb0325d7614e9565a7d7490c9e3ec9d",
+    "topics": "dfe2a823d23b06f75a9dcb27d48288e78c9c2a947a588a71af793709e0c51af3"
+  },
+  "paper:paper-arxiv-2003-03377": {
+    "description": "e0c34efbd0b4f67669b2382ce6df1d2ec8ab05ec293ce9b379008450acb21055",
+    "classification": "3156a4731c734bd5a939257c5f45d42cfdb8f8b85862254607e21825e42d4041",
+    "topics": "d03f39e0c7fa8e23278f5a2a4416b04090b12b0229445a2bcfd1cfb89aeb7c8b"
+  },
+  "paper:paper-arxiv-2106-15877": {
+    "description": "1f1ce0f01a0f34f104b3e7c775e3d6db826594bb7731423651ca8b47fb400129",
+    "classification": "1bfb24afd72e07972cf692350670e5e913445829c26ca1e91593bcc2dfdb60a9",
+    "topics": "dd71814cc1e093c910e6a6d2984f6f3dde6930685672d36fb4c0ef40342fb79d"
+  },
+  "paper:paper-arxiv-2409-06349": {
+    "description": "cf0f6813902e3d3416bbe992b988f73a2e4d89740c9add2f20d4bf0a3b202da4",
+    "classification": "d6873245689993957c6518ac9f1f8dc81db9cbf24e5556d118d6ce6d8e0d3128",
+    "topics": "d3bd2bbc987fecf298b6e9b65c9fa17f67de5f856fc1d26ced5a424d6d921d1d"
+  },
+  "paper:paper-doi-10-1016-j-scico-2024-103108": {
+    "description": "c3ae5a2dce6e42cea08603e90fa215be06895f0538d2e4eb93dd5f4e0d61223a",
+    "classification": "7d6968bdaa3ffb988418e539ee19a879a1d2509b382d472b00f36475b2787b60",
+    "topics": "10b4fa56d3459fa5b0a0030d8824b9af456764d7ab290a6a1e5ed34f55d63abc"
+  },
+  "paper:paper-doi-10-1002-stvr-70002": {
+    "description": "8f98d700e9f3708914c2271e0c5600634cd095532efc52aea25b4a3b71ca2be3",
+    "classification": "0f7b3f94615e536fd125062f549bc200595f4ad7cd8f8c5fbcc3df085bd87bb8",
+    "topics": "a367a8bfa3fdf36cd815ad5dbd1533497616f7d662003014e4a007a2b30934c5"
+  },
+  "paper:paper-doi-10-1016-j-procs-2024-09-473": {
+    "description": "fdca4a6f633f38f7a04d70de7a5ae64d69d0ea80087cbd2b7c09cf50ef8d7d47",
+    "classification": "13c8c4b543067299b045b3c732a358e88b55fb1b2e6915f94a4ad1a1ed312061",
+    "topics": "0bdc993046197401c6893b82017a7f6b5117c6e5d7da436e9c38e2dfab70a241"
+  },
+  "resource:intertext-nederik": {
+    "summary": "49d8cb7594d162a6b61647e43c2f11dcefd9ac4dd722ed4fc16dbba17a240c49",
+    "detail": "fe0c16dccaa766743ac22906817272100ab65f460460afc4df925ddfc06d2c55"
+  },
+  "resource:synthos-frame-debugger-exporter": {
+    "summary": "0e6c14c733af8e5a7644b1662c488dd62081ec9783adb39ad5d719b739fc3aa9",
+    "detail": "719ad097e2b5b6b0ba6049925c3343e55110f17d79e4c14fe54b794c0645c216"
+  },
+  "resource:axiom-asset-pipeline-a2dr1": {
+    "summary": "bf214c484eca64948bd613b5f6b6cc9e51742e004983d655a0da84ebb7c9548e",
+    "detail": "7e33102c00736b4f19488c072f0852bbb1ae6630f78b91c4ca98faea23a3b5ef"
+  },
+  "resource:unity-asset-validation-tests-milton": {
+    "summary": "62423ce8c0048158a3abe2b887e7532770b37899f0e9531729aad7934e5c2173",
+    "detail": "e3293422f613ee27b62034623ca650657b97005fc77238463b19911bb62c43fb"
+  },
+  "resource:mossridge-terrain-skuarex": {
+    "summary": "8893aada97c84bc8a9d7a720640a211ed1da011eaa733682bee969b0f1a500fe",
+    "detail": "3dc2a85e96c6d78f6cc5bfbd9c6d4eb0de3cf9a326b7710cb8e273b4d93aa967"
+  },
+  "resource:unity-animation-relinker-folvaen": {
+    "summary": "d7b6b1ad5d61df8a7e06094df1f39c15623b4d0849a4b9ea70290165e6a39ba0",
+    "detail": "5338443e48bf95fca4ae42485e22aa1d6ad73f8e9ab9b238dfc7c2a6e6a8871e"
+  },
+  "resource:randabones-kyradais": {
+    "summary": "067c68651939086c3a42cf5bb29067346406a679e2a2a613aa7f2b39de8b0eef",
+    "detail": "cd706ccb050f27bc8e366f896da7bd616b27a74b66c921060eadbd3fa0790904"
+  },
+  "resource:godot-voxel-level-editor-pixelipy": {
+    "summary": "b61f0bba387e1226a7f9ce34d47aa0d5295adf9fadf0a8cbd5a5fbda60bae9e4",
+    "detail": "c319842d258abe0d2dbfd01178f0fe518af362138e1d72752b00d48b5080613f"
   }
 }

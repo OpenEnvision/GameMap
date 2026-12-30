@@ -402,5 +402,57 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "qa-game-testland",
+    "name": "qa-game · testland",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Game-test authoring skill pack for Unity, Unreal and Godot, covering scenario design, test taxonomy and evidence-based regression workflows.",
+    "detail": "Pinned qa-game plugin 1.5.5 includes game test framework guidance, profiling, gameplay replay references and scenario-author agent; it is a text skill package rather than a new test engine or certification authority. Author exact CI 50747890631 and 50747890628 succeeded on tooling checks, unit fixtures, composition graph, manifests, plugin schema and best-effort CLI validation. Other author runs cover sync/publishing/version checks, which are not actual engine execution, gameplay regression or platform certification. Root MIT covers author skill text, not gated platform documents, framework vendor terms, player records or real projects. No account access, proprietary documents, plugin installation, real replay/log, game, network service, code or media used.",
+    "url": "https://github.com/testland/qa",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/testland/qa/tree/cfa6817f796fccdc1e7e70aecf3233a848ff83e5"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/testland/qa/blob/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/LICENSE"
+      },
+      {
+        "label": "Pinned author readme",
+        "url": "https://github.com/testland/qa/blob/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/plugins/qa-game/README.md"
+      },
+      {
+        "label": "Pinned package/version or implementation documentation",
+        "url": "https://github.com/testland/qa/blob/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/plugins/qa-game/.claude-plugin/plugin.json"
+      },
+      {
+        "label": "Exact author CI result (not independently run)",
+        "url": "https://github.com/testland/qa/actions/runs/50747890631"
+      },
+      {
+        "label": "Exact author CI result (not independently run)",
+        "url": "https://github.com/testland/qa/actions/runs/50747890628"
+      }
+    ],
+    "tags": [
+      "Game QA",
+      "Agent skill",
+      "Engine testing"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

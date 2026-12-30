@@ -169,6 +169,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "godot-2d-polygon-weights",
           "spine-stretchy-path-rig",
           "rigby2d",
+          "randabones-kyradais",
+          "animated-primitive-2d",
         ],
         check:
           "Loop the walk cycle in both directions. Watch for sliding feet and a jump between the last and first frames.",
@@ -351,6 +353,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "reverse-animate-anything",
           "toyxyz-blender-retargeter",
           "keyframe-it-studio",
+          "flipdot-godot",
+          "unity-animation-relinker-folvaen",
         ],
         check:
           "Retarget a walk and a turn. Compare foot contact, root motion and joint limits on the target skeleton.",
@@ -372,6 +376,9 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "dungeon-crawler-3d-godot",
           "roommate-godot",
           "hammerforge-godot-editor",
+          "planet-generator-hoimar",
+          "mossridge-terrain-skuarex",
+          "godot-voxel-level-editor-pixelipy",
         ],
         check:
           "Walk through doors and over ramps with collision visible. Compare the visible mesh and the collision proxy.",
@@ -412,6 +419,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "omni-mesh-danazanza",
           "blenderbridge-ue5",
           "geode-asset-pipeline",
+          "axiom-asset-pipeline-a2dr1",
         ],
         check:
           "Reimport the exported file in a clean project. Check units, textures, animation names and playback speed.",

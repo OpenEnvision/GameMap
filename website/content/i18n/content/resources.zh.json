@@ -3923,5 +3923,65 @@
   "resource:pliant-softbody": {
     "summary": "用于游戏与动画视觉特效的轻量 C++20 虚拟布料和软体模拟库。",
     "detail": "固定 CMake 版本 0.1.0，审阅实质实现源码与 MIT 许可证。精确作者 CI 52254090299 完成 Windows、Linux、macOS、sanitizers 和单精度五项作业，每项包含 CMake 构建与 CTest。作者说明碰撞覆盖有限、无双向碰撞体反馈、单线程执行及精度权衡。重复性限相同构建与输入，不证明跨编译器／机器逐位一致。作者 Apple silicon 单线程性能表仅特定环境，不代表实际游戏帧率或普遍引擎验证。非 AI 的虚拟动画／视觉特效库，自身不渲染。未独立模拟或验证真实物理，未执行或取得工具、设备、音频、模型、数据、示例或媒体。"
+  },
+  "resource:pcgodot-framedworld": {
+    "summary": "Godot 4.6+ 程序化三维场景视觉节点图工具，支持可编辑图和带种子的内容生成。",
+    "detail": "固定插件 2.1.0。此为 Godot Flow 衍生家族中的一项实质扩展，不是独立原创核心编辑器：Framedworld 扩展 Juan Abadia 与贡献者的 Apache 2.0 代码，保留原署名，并声明新增的原生加速代码和位图为自身原创。面向三维场景节点图（作者列出 167 节点）、可选 CPU 原生加速与 GDScript 回退。不支持二维图、全图 GPU 执行或持久化 World Partition 等同功能；无界面测试不能验证视口绘制、鼠标和撤销。精确作者 CI 52358925185 的 13 项任务成功，涵盖 Godot 4.6/4.7 无界面和 GdUnit4、回退、Windows golden、各平台构建及打包；部分制品或 multilib 步骤跳过。只有 Linux 原生运行测试与 Windows 无界面基线，不是跨设备/平台/渲染一致性保证。固定 Apache 2.0 LICENSE 与 NOTICE 分别署名 Godot Flow、Godot Engine 贡献者 MIT godot-cpp 与 Kay Lousberg CC0 地牢素材。未获取或执行原生包、仓库素材、编辑器、游戏及媒体。"
+  },
+  "resource:unide-uisawara": {
+    "summary": "Unity uGUI 场景测试工具，提供语义化元素查询、断言及可选截图诊断。",
+    "detail": "固定包 0.2.0 声明 Unity 2020.1。作者面向 Unity Editor/Test Runner 里的可维护 uGUI 场景测试，不以发行二进制、设备碎片化或生产就绪为目标。UniTask 为独立依赖。精确 push CI 查询无运行；作者样例及覆盖徽章不是独立执行或平台证据。根 MIT 仅源码；用户游戏截图需另行授权。未安装包、获取用户项目或截图，未执行代码。"
+  },
+  "resource:planet-generator-hoimar": {
+    "summary": "面向虚构游戏世界的实验性分层噪声行星地形插件，提供四叉树区块细节与可配置资源。",
+    "detail": "精确开发提交来自 2023 年 7 月：project.godot 声明 Godot 4.1，但 README 仍注明曾在 Godot 3.x 测试。保留该矛盾；迁移后的运行与编辑器集成均未独立验证。作者路线图标记形状与噪声资源、地形区块 LOD 与基础大气已实现；编辑器集成、纹理、生物群系等仍不完整。精确 push CI 查询无运行。MIT 署名 Hoimar，改编的大气着色器由 Marc Gilleron（MIT）提供，CC0 图标署名单列。不是现实地理、行星科学、车辆或飞行、模拟及性能结论；未获取/执行 demo、素材、原生软件与媒体。"
+  },
+  "resource:phantom-camera-ramokz": {
+    "summary": "Godot 4 虚拟镜头编辑插件，支持二维／三维摄像机的构图、镜头选择和过渡。",
+    "detail": "固定 plugin.cfg 标记 0.12.1.1 及 Marcus Skov；README 声明 Godot 4.4+，受 Cinemachine 启发但非其关联项目或等同实现。作者文档列出跟随／注视模式、优先级切换、缓动与编辑器取景器；部分模式限定维度。精确 push CI 查询无运行；未独立测试渲染样例、用户项目、镜头行为、兼容性或运行。MIT 仅源码，第三方影片、项目素材和品牌权利独立。仅虚构游戏摄像机，不涉及实体设备或监控及现实控制。"
+  },
+  "resource:flipdot-godot": {
+    "summary": "用于 Godot AnimationPlayer 的逐帧定格风格插件，面向编辑器预览和游戏运行。",
+    "detail": "固定插件 1.0.0。作者描述手动推进动画播放节奏、插值模式以及停用时恢复原轨道设置，并记录内联 AnimationPlayer 库和导入库支持。插件清单还提及 AnimationTree，但 README 聚焦 AnimationPlayer，该支持未独立检验。精确 push CI 查询无运行。作者 MIT 仅源码，导入动画权利独立。未修改项目、获取动画资产、运行引擎或媒体。"
+  },
+  "resource:animated-primitive-2d": {
+    "summary": "Godot 4.7 矢量形状与关键帧编辑插件，面向引擎内轻量二维视觉素材。",
+    "detail": "固定作者根与插件 README 描述多边形控制点、顶点／颜色关键帧变形以及支持撤销的视口编辑。变形段要求相同顶点数量，作者注明数量不符时直切姿势。三角形／循环 demo 属工具测试样例，不是普通游戏试玩或独立观察的渲染。精确 push CI 查询无运行。根 MIT 型许可文字署名 shnotsh。未修改项目、获取 demo、媒体、生成画作或素材，未执行代码。"
+  },
+  "resource:qa-game-testland": {
+    "summary": "面向 Unity、Unreal 与 Godot 的游戏测试编写技能包，涵盖场景设计、测试分类和基于证据的回归流程。",
+    "detail": "固定 qa-game 插件 1.5.5 包含游戏测试框架指引、profiling、游戏回放参考及场景编写 agent；是文本技能包，并非新测试引擎或认证机构。作者精确 CI 50747890631 和 50747890628 在工具检查、单测样例、组合关系、manifest、插件 schema 与尽力而为的 CLI 校验方面成功。其他作者运行涉及同步、发布和版本检查，不是实际引擎执行、游戏回归或平台认证。根 MIT 覆盖作者技能文本，不扩展至受限平台文档、框架厂商条款、玩家记录或真实项目。未访问账户、专有文档、安装插件、真实回放/日志、游戏、网络服务、执行代码或获取媒体。"
+  },
+  "resource:intertext-nederik": {
+    "summary": "可视化分支游戏对话编写，配合共享规则的 GDScript/C# 运行时一致性检查及可选 AI 助手接口。",
+    "detail": "固定 package 0.1.0；Windows 与 Linux（Ubuntu 22.04+）Godot 4.4+，编辑器 Asset Store 路径要求 4.7+。Rust 故事规则在 WebAssembly 中供 React/PixiJS 界面运行，作者以共用用例检查 GDScript/C# 对话语义。固定作者 push CI 47489029059 的 Rust 核心/一致性/导出/布局、界面构建、C# 一致性与 Godot 无界面 GDScript 一致性和 demo 成功；47490559551 的 Linux/Windows 打包与发布成功（上传制品步骤跳过）。没有独立桌面交互或实玩测试。作者声明 Windows 程序未签名；插件可能取得 release，仓库中的故事保存可 commit/push，MCP 能编辑项目，均未操作。MIT 源代码，第三方依赖及素材独立。"
+  },
+  "resource:synthos-frame-debugger-exporter": {
+    "summary": "Unity 编辑器帧调试事件与渲染诊断的结构化 JSON 导出。",
+    "detail": "固定 package 1.0.2 声明 Unity 2022.3；读取内部 Frame Debugger 结构，记录绘制事件、着色器属性、目标绑定及批次中断等诊断。依赖反射的接口可能随 Unity 版本变化。固定作者 CI 46330682103 仅完成发布 ZIP/打包与 VPM 列表更新，未在这些步骤中测试 Unity 编辑器渲染或绘制事件。Creator Companion/ALCOM 是可选分发场景，不是已验证宿主运行或在线会话。MIT 包源代码，Unity/VRChat 及导出的项目资料权利独立。未取得任何项目或帧记录，未运行包、账号、媒体或编辑器。"
+  },
+  "resource:axiom-asset-pipeline-a2dr1": {
+    "summary": "离线静态 GLB 道具规范化、几何/纹理预算检查及 Godot 导入验证。",
+    "detail": "固定作者源描述 Blender 4.3+/Godot 4/Python 3.10+，作者报告在 Linux 的 Python 3.12、Blender 4.3.2 与 Godot 4.8 测试。只适用于可信、独立、未压缩静态三角网格；超预算拒绝而非自动减面，不含骨骼、动画、变形目标、外部资源或通用材质一致性。作者描述基础几何箱体 fixture 与实际导入边界检查，不是游戏实测。实验性 Meshy CLI 适配器仅以 fixture 测试命令契约，实际上传要账号且可能收费，未用。固定 pin push CI 返回零条，无独立复验。MIT 原创代码与文档；提供商输入/输出及第三方素材权利独立。"
+  },
+  "resource:unity-asset-validation-tests-milton": {
+    "summary": "Unity 项目已删除资源链接、组件及必填字段契约的编辑器模式回归检查。",
+    "detail": "固定仓库描述场景、Prefab、ScriptableObject 检查，包括已删除 Addressable 引用（实验性且仅适用于可选包）、必填字段、缺失组件与孤立 Prefab 基础。用途为静态编辑器资源 QA，不是 Player mode 测试；作者包含人为失败条件示例，不是普通游戏。Required 属性可来自单独工具或自有属性；可选商业 Odin Inspector、Unity/Addressables 权利独立。固定 push CI 返回零条，仅源文档核验，未安装或在任何项目运行。作者资料是实用起点，不保证覆盖完整性或引擎版本兼容。MIT 仓库代码，第三方条款独立。"
+  },
+  "resource:mossridge-terrain-skuarex": {
+    "summary": "Godot 4.8 游戏地形编辑器，支持塑形、绘制及多模型画笔摆放。",
+    "detail": "固定项目配置选择 Compatibility 渲染器；作者描述 Godot 4.8 虚构关卡设计 demo、地形细节/碰撞、装饰性水面与项目画笔库。地形固定 256×256 虚拟米、区块及采样间距，节点比例固定；水无深度物理模拟或游泳功能。场景画笔实例可能保留脚本和碰撞。作者报告 AI 协助代码与标识，未采用标识、场景或素材。固定 pin push CI 零条；未进行编辑器、渲染、场景交互或现实地形评估。MIT 源代码，导入的第三方模型美术和脚本受各自条款约束。作者 demo 是编辑器示例，不是普通实玩证明。"
+  },
+  "resource:unity-animation-relinker-folvaen": {
+    "summary": "虚拟角色层级调整后，定位并修复 Unity 动画绑定路径的编辑器工具。",
+    "detail": "作者 README 标示 0.1 版，仅报告 Windows 测试，Linux/macOS 未测。检查动画控制器中的无效路径，提供逐绑定重命名或查找替换，不必打开 prefab。属于编辑器资产维护，不是动作重定向质量、运行时动画一致性或完整项目 QA。固定 pin push CI 零条。作者独立注明 hfcRed Animation-Repathing 为早期研究参考，不推断共享代码或授予其权利。MIT 源代码版权所有 folvaen；Unity 与项目资产/骨骼独立。未加载、重命名或运行任何内容。"
+  },
+  "resource:randabones-kyradais": {
+    "summary": "浏览器二维骨骼动画编辑器，含网格变形与可嵌入播放运行时。",
+    "detail": "固定 package 编辑器 0.1.0，作者 README 标示 runtime 0.7.0，描述无运行依赖的 JavaScript 编写/播放、蒙皮和槽位编辑以及 runtime JSON 或原项目文件序列化。DragonBones 5.5 导入导出属于格式兼容，不保证所有骨骼、引擎或第三方作品；作者 README 独立署名 DragonBones，运行时/素材可能有各自条款。固定 push CI 零条；未打开浏览器、托管编辑器、项目导入导出或游戏。MIT 原创代码，不主张第三方图片/动画权利。"
+  },
+  "resource:godot-voxel-level-editor-pixelipy": {
+    "summary": "历史 Godot 3 时代体素关卡编辑示例，区分方块几何与对象场景。",
+    "detail": "固定 2022 年代工程 config_version=4 使用 Spatial 和 NativeScript/GDNative GitAPI singleton，未证 Godot 4 兼容。作者描述画笔、逐面方块网格和对象场景实例、区块生命周期、共享纹理图集，并说明保存慢及排序错误。Native GitAPI 和示例素材是未核的独立依赖/权利，未获取或执行；不建议加载原生 singleton。固定 push CI 零条；仅作者 demo，未独立评估，也不宣称现代生产可用。MIT 仓库源代码，不代表全部依赖/美术授权。"
   }
 }

@@ -6932,6 +6932,90 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "animated-primitive-2d",
+    "name": "Animated Primitive 2D",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.7 vector shape and keyframe editing addon for lightweight in-engine 2D visual assets.",
+    "detail": "Pinned author root and addon README describe polygon shape handles, keyframed vertex/color morphs and undo-aware viewport editing. Morph segments require matching vertex counts; mismatches snap between poses according to the author. The included triangle/loop demo is a tool fixture, not an ordinary gameplay test or independently observed render. Exact push CI lookup returned zero runs. Root MIT-style permission text names shnotsh. No project edit, demo, media, generated artwork, assets or code run/acquired.",
+    "url": "https://github.com/shnotsh/animated-primitive-2d",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/shnotsh/animated-primitive-2d/tree/3f4f5bccc3df525a479f8dd602d3e9fae1d2936e"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/shnotsh/animated-primitive-2d/blob/3f4f5bccc3df525a479f8dd602d3e9fae1d2936e/LICENSE"
+      },
+      {
+        "label": "Pinned author readme",
+        "url": "https://github.com/shnotsh/animated-primitive-2d/blob/3f4f5bccc3df525a479f8dd602d3e9fae1d2936e/README.md"
+      },
+      {
+        "label": "Pinned package/version or implementation documentation",
+        "url": "https://github.com/shnotsh/animated-primitive-2d/blob/3f4f5bccc3df525a479f8dd602d3e9fae1d2936e/addons/primitive_2d/README.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Vector shape animation",
+      "Viewport editing"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "randabones-kyradais",
+    "name": "Randabones",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Browser-based 2D skeletal animation editor with mesh deformation and an embeddable playback runtime.",
+    "detail": "Pinned package editor 0.1.0, author README labels runtime 0.7.0 and describes dependency-free JavaScript authoring/runtime, skin/slot editing and serialization of runtime JSON or original project files. DragonBones 5.5 import/export is format compatibility, not guaranteed across every rig, game engine or third-party artwork; original DragonBones credited in author README, runtime/assets may have their own terms. Exact push CI returned zero runs; no browser, hosted editor, project import/export or game executed. MIT original code only, no claim for third-party graphics/animations.",
+    "url": "https://github.com/kyradais/randabones",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/kyradais/randabones/tree/f6d5927beee7440060155f3cd7e9d8ba66520edc"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/kyradais/randabones/blob/f6d5927beee7440060155f3cd7e9d8ba66520edc/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/kyradais/randabones/blob/f6d5927beee7440060155f3cd7e9d8ba66520edc/README.md"
+      },
+      {
+        "label": "Pinned project/package configuration",
+        "url": "https://github.com/kyradais/randabones/blob/f6d5927beee7440060155f3cd7e9d8ba66520edc/package.json"
+      }
+    ],
+    "tags": [
+      "2D skeletal animation",
+      "Browser editor",
+      "Runtime export"
+    ],
+    "stages": [
+      "assets",
+      "code"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
     "id": "pixellab",
     "name": "PixelLab AI Agent Toolkit",
     "category": "2d",
@@ -22886,6 +22970,252 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "planet-generator-hoimar",
+    "name": "Planet-Generator",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Experimental layered-noise planet terrain addon with quadtree chunk detail and configurable resources for virtual game worlds.",
+    "detail": "Exact development pin is from July 2023: project.godot declares Godot 4.1, whereas the README still says tested with Godot 3.x. This discrepancy is preserved; neither current migration nor editor integration is independently verified. Author roadmap marks configurable shape and noise resources, terrain chunk LOD and basic atmosphere as implemented; editor integration, texturing, biomes and several graphics extensions remain incomplete. Exact push CI lookup returned zero runs. MIT copyright Hoimar; adapted atmosphere shader by Marc Gilleron (MIT) and icon credit CC0 are separate. No real geospatial, planetary science, vehicle/flight, simulation or performance claims; no demo, assets, native software or media executed/acquired.",
+    "url": "https://github.com/Hoimar/Planet-Generator",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Hoimar/Planet-Generator/tree/a6626b9d600eebcba909183395e34c319e49369e"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/Hoimar/Planet-Generator/blob/a6626b9d600eebcba909183395e34c319e49369e/LICENSE"
+      },
+      {
+        "label": "Pinned author readme",
+        "url": "https://github.com/Hoimar/Planet-Generator/blob/a6626b9d600eebcba909183395e34c319e49369e/README.md"
+      },
+      {
+        "label": "Pinned package/version or implementation documentation",
+        "url": "https://github.com/Hoimar/Planet-Generator/blob/a6626b9d600eebcba909183395e34c319e49369e/project.godot"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Procedural terrain",
+      "Terrain LOD"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2023,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "flipdot-godot",
+    "name": "Flipdot",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot AnimationPlayer addon for frame-stepped stop-motion styling in editor preview and runtime.",
+    "detail": "Pinned addon version 1.0.0. Author describes manual animation playback cadence, interpolation modes and restoring prior track settings when disabled; supports inline AnimationPlayer libraries and imported libraries as documented. Plugin manifest additionally mentions AnimationTree, but the README focuses on AnimationPlayer and support was not independently exercised. Exact push CI lookup returned zero runs. Author MIT source only; imported animations have separate rights. No actual project edit, animation assets, engine run or media acquisition.",
+    "url": "https://github.com/Danikakes/flipdot",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Danikakes/flipdot/tree/32f37c4ccd9f6dafa83a445a3417a5046dd16498"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/Danikakes/flipdot/blob/32f37c4ccd9f6dafa83a445a3417a5046dd16498/LICENSE"
+      },
+      {
+        "label": "Pinned author readme",
+        "url": "https://github.com/Danikakes/flipdot/blob/32f37c4ccd9f6dafa83a445a3417a5046dd16498/README.md"
+      },
+      {
+        "label": "Pinned package/version or implementation documentation",
+        "url": "https://github.com/Danikakes/flipdot/blob/32f37c4ccd9f6dafa83a445a3417a5046dd16498/addons/flipdot/plugin.cfg"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Animation stylization",
+      "Playback timing"
+    ],
+    "stages": [
+      "assets",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "axiom-asset-pipeline-a2dr1",
+    "name": "Axiom Asset Pipeline",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Offline static GLB prop normalization, geometry/texture budget checks and Godot import verification.",
+    "detail": "Pinned author source describes Blender 4.3+/Godot 4/Python 3.10+; tested by author on Linux with Python 3.12, Blender 4.3.2 and Godot 4.8. Narrow trusted, self-contained, uncompressed static triangle mesh contract, rejects over-budget inputs rather than decimating; no rigs, clips, morphs, external resources or general material fidelity. Author describes primitive crate fixture and imported bounds check, not real game validation. Experimental Meshy CLI adapter contract is fixture-tested only; live upload requires account and may charge, not used. Exact pin push CI lists zero runs, no independent reproduction. MIT original repository code/docs, provider input/output and third-party asset permissions separate.",
+    "url": "https://github.com/A2DR1/axiom-asset-pipeline",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/A2DR1/axiom-asset-pipeline/tree/22e130ea74c38a68760e82996c538d50c6f1c3e4"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/A2DR1/axiom-asset-pipeline/blob/22e130ea74c38a68760e82996c538d50c6f1c3e4/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/A2DR1/axiom-asset-pipeline/blob/22e130ea74c38a68760e82996c538d50c6f1c3e4/README.md"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Godot",
+      "GLB asset QA"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "mossridge-terrain-skuarex",
+    "name": "Mossridge Terrain",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.8 game landscape editor for sculpting, painting and multi-model brush placement.",
+    "detail": "Pinned project config selects Compatibility renderer; author describes a Godot 4.8 fictional level-design demo, terrain mesh detail/collision, decorative water and project brush library. Terrain fixed 256 by 256 virtual metres with sectors, set sample spacing and unit node scale; water has no simulated depth or swimming. Scene brush instances may retain scripts and collisions. Author reports AI help for code/logo; no logo, scene or asset adopted. Exact pin push CI contains zero runs; no editor, rendering, scene interaction or real terrain assessment performed. MIT source, any imported third-party prop art and scripts independently governed. Included demo documentation is an editor specimen, not gameplay verification.",
+    "url": "https://github.com/Skuarex5/Mossridge-Terrain",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Skuarex5/Mossridge-Terrain/tree/c2d8d4d3405ad2aad6dc28dce1c363e12e3ab6c5"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/Skuarex5/Mossridge-Terrain/blob/c2d8d4d3405ad2aad6dc28dce1c363e12e3ab6c5/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Skuarex5/Mossridge-Terrain/blob/c2d8d4d3405ad2aad6dc28dce1c363e12e3ab6c5/README.md"
+      },
+      {
+        "label": "Pinned project/package configuration",
+        "url": "https://github.com/Skuarex5/Mossridge-Terrain/blob/c2d8d4d3405ad2aad6dc28dce1c363e12e3ab6c5/project.godot"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Terrain editing",
+      "Model scattering"
+    ],
+    "stages": [
+      "scene",
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "unity-animation-relinker-folvaen",
+    "name": "Unity Animation Relinker",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity editor utility for identifying and repairing animation binding paths after virtual character hierarchy edits.",
+    "detail": "Author README marks version 0.1 and reports Windows-only testing, Linux and macOS untested. Inspects invalid paths in animation controllers and offers per-binding rename or find-and-replace without opening prefabs. This is editor asset maintenance, not motion retargeting quality, runtime animation parity or full-project QA. Exact pin push CI lists zero runs. Author credits hfcRed Animation-Repathing as an early research reference; no shared code or rights asserted. MIT source copyright folvaen; separate Unity and project assets/rigs. Nothing was loaded, renamed, or executed.",
+    "url": "https://github.com/spy-crab/Unity-animation-Relinker",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/spy-crab/Unity-animation-Relinker/tree/b3272dbd6f3817dfdd7827a424e01554f7e7cc33"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/spy-crab/Unity-animation-Relinker/blob/b3272dbd6f3817dfdd7827a424e01554f7e7cc33/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/spy-crab/Unity-animation-Relinker/blob/b3272dbd6f3817dfdd7827a424e01554f7e7cc33/README.md"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Animation binding",
+      "Rig maintenance"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "godot-voxel-level-editor-pixelipy",
+    "name": "Godot Voxel Level Editor",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Historical Godot 3-era in-editor voxel level authoring example with separate block geometry and scenes.",
+    "detail": "Pinned 2022-era project config_version=4 uses Spatial and NativeScript/GDNative GitAPI singleton; Godot 4 compatibility not established. Author describes brushes, per-face block mesh and object scene instances, chunk lifecycle, shared texture atlas, plus a slow-save and broken sorting warning. Native GitAPI and example assets are separate unverified dependency/rights, not acquired or executed; no recommendation to load native singleton. Exact push CI lists zero runs; author demo only, not independently evaluated or modern production-ready. MIT repository source, no overall dependency/art grant.",
+    "url": "https://github.com/pixelipy/Godot-Voxel-Level-Editor",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/pixelipy/Godot-Voxel-Level-Editor/tree/9e26543d6cb39801f321a4696b22563a1884cdc6"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/pixelipy/Godot-Voxel-Level-Editor/blob/9e26543d6cb39801f321a4696b22563a1884cdc6/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/pixelipy/Godot-Voxel-Level-Editor/blob/9e26543d6cb39801f321a4696b22563a1884cdc6/README.md"
+      },
+      {
+        "label": "Pinned project/package configuration",
+        "url": "https://github.com/pixelipy/Godot-Voxel-Level-Editor/blob/9e26543d6cb39801f321a4696b22563a1884cdc6/project.godot"
+      }
+    ],
+    "tags": [
+      "Godot 3",
+      "Voxel editing",
+      "Chunked level authoring"
+    ],
+    "stages": [
+      "scene",
+      "assets"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2022,
+    "verified": "2026-12-30"
+  },
+  {
     "id": "blender",
     "name": "Blender",
     "category": "3d",
@@ -33946,6 +34276,281 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "pcgodot-framedworld",
+    "name": "PCGODOT",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.6+ visual graph tooling for procedural 3D scenes, with editable node graphs and seeded content generation.",
+    "detail": "Pinned plugin 2.1.0. This is one substantial representative of the Godot Flow derivative family, not an independently invented core editor: Framedworld expanded Juan Abadia and contributors' Apache 2.0 code, preserves original attribution, and describes native acceleration code and bitmap additions as original. Supports graph-based 3D scene content (author lists 167 nodes), optional CPU-side native library and GDScript fallback. No 2D graph, whole-graph GPU execution or persistent World Partition equivalent; manual viewport, mouse and undo checks not established by headless tests. Exact author CI 52358925185 shows 13 successful jobs: headless Godot 4.6/4.7 and GdUnit4, fallback, Windows golden, native platform build matrix and packaging; selected artifact or multilib steps skipped. Only Linux native runtime suites and Windows headless baselines, not real device/platform/rendering parity. Pinned Apache 2.0 LICENSE and NOTICE credit Godot Flow, Godot Engine contributors' MIT godot-cpp and Kay Lousberg's CC0 dungeon assets separately. No native packages, repo asset, editor, game or media acquired/executed.",
+    "url": "https://github.com/Framedworld/GF-PCGODOT",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Framedworld/GF-PCGODOT/tree/ae2285a0122ee53f0a7f7c8446acc4d7fc16596f"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/Framedworld/GF-PCGODOT/blob/ae2285a0122ee53f0a7f7c8446acc4d7fc16596f/LICENSE"
+      },
+      {
+        "label": "Pinned author readme",
+        "url": "https://github.com/Framedworld/GF-PCGODOT/blob/ae2285a0122ee53f0a7f7c8446acc4d7fc16596f/README.md"
+      },
+      {
+        "label": "Pinned package/version or implementation documentation",
+        "url": "https://github.com/Framedworld/GF-PCGODOT/blob/ae2285a0122ee53f0a7f7c8446acc4d7fc16596f/demo/addons/pcgodot/plugin.cfg"
+      },
+      {
+        "label": "Pinned NOTICE and upstream credits",
+        "url": "https://github.com/Framedworld/GF-PCGODOT/blob/ae2285a0122ee53f0a7f7c8446acc4d7fc16596f/NOTICE"
+      },
+      {
+        "label": "Exact author CI result (not independently run)",
+        "url": "https://github.com/Framedworld/GF-PCGODOT/actions/runs/52358925185"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Procedural scene authoring",
+      "Graph regression"
+    ],
+    "stages": [
+      "scene",
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "unide-uisawara",
+    "name": "unide",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity uGUI scenario-testing utility with semantic element queries, validations and optional screenshot diagnostics.",
+    "detail": "Pinned package 0.2.0 declares Unity 2020.1. The author targets testing in the Unity Editor/Test Runner and maintainable uGUI tests, not shipped binaries, device fragmentation or production readiness. UniTask is a separate dependency. Exact push CI lookup returned zero runs; author examples and displayed coverage badge are not independent execution or platform evidence. Root MIT source only; screenshots from user games require separate authorization. No package installation, user project, screenshot or code executed/acquired.",
+    "url": "https://github.com/uisawara/unide",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/uisawara/unide/tree/33b6f1ed156151a135d13647cbdfada8f4f76e84"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/uisawara/unide/blob/33b6f1ed156151a135d13647cbdfada8f4f76e84/LICENSE"
+      },
+      {
+        "label": "Pinned author readme",
+        "url": "https://github.com/uisawara/unide/blob/33b6f1ed156151a135d13647cbdfada8f4f76e84/README.md"
+      },
+      {
+        "label": "Pinned package/version or implementation documentation",
+        "url": "https://github.com/uisawara/unide/blob/33b6f1ed156151a135d13647cbdfada8f4f76e84/Assets/Package/unide/package.json"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "uGUI tests",
+      "Regression"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2025,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "phantom-camera-ramokz",
+    "name": "Phantom Camera",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4 camera authoring addon for virtual framing, shot selection and transitions between 2D and 3D cameras.",
+    "detail": "Pinned plugin.cfg identifies version 0.12.1.1 and Marcus Skov; README declares Godot 4.4+ and inspiration from Cinemachine, not affiliation or implementation equivalence. Author documents follow/look-at modes, priority transitions, tween settings and editor viewfinder; some modes are dimension-specific. Exact push CI lookup returned zero runs; no rendered example, user project, camera behavior, compatibility or runtime was independently tested. MIT source only; third-party footage, project assets and brands remain separately licensed. Virtual game cameras only, no physical cameras or surveillance/real-world control.",
+    "url": "https://github.com/ramokz/phantom-camera",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ramokz/phantom-camera/tree/83f3b1a780460bb484e0732dfede9a1f9f6f1e9f"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/ramokz/phantom-camera/blob/83f3b1a780460bb484e0732dfede9a1f9f6f1e9f/LICENSE"
+      },
+      {
+        "label": "Pinned author readme",
+        "url": "https://github.com/ramokz/phantom-camera/blob/83f3b1a780460bb484e0732dfede9a1f9f6f1e9f/README.md"
+      },
+      {
+        "label": "Pinned package/version or implementation documentation",
+        "url": "https://github.com/ramokz/phantom-camera/blob/83f3b1a780460bb484e0732dfede9a1f9f6f1e9f/addons/phantom_camera/plugin.cfg"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Virtual camera",
+      "Scene presentation"
+    ],
+    "stages": [
+      "scene",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "intertext-nederik",
+    "name": "Intertext",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Graph-based branching game dialogue authoring and shared GDScript/C# runtime checks, with an optional AI assistant interface.",
+    "detail": "Pinned package 0.1.0; Godot 4.4+ on Windows and Linux (Ubuntu 22.04+), editor Asset Store route 4.7+. Rust story rules in WebAssembly support the React/PixiJS editor and the author tests matching GDScript and C# dialogue semantics. Exact author push CI 47489029059 passed Rust core/conformance/export/layout, interface build, C# conformance and headless Godot GDScript conformance/demo; 47490559551 passed Linux/Windows packaging and publish (artifact-upload step skipped). No independent desktop interaction or game testing. Author warns Windows app unsigned. The addon may fetch a release, a repository-backed story save commits and pushes, and MCP can edit a project; none of these actions was performed. MIT source; third-party dependencies/assets independent.",
+    "url": "https://github.com/nederik/Intertext",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/nederik/Intertext/tree/0a58fb69ed6c4f8d2aca5f4ec242209bb5d23955"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/nederik/Intertext/blob/0a58fb69ed6c4f8d2aca5f4ec242209bb5d23955/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/nederik/Intertext/blob/0a58fb69ed6c4f8d2aca5f4ec242209bb5d23955/README.md"
+      },
+      {
+        "label": "Pinned project/package configuration",
+        "url": "https://github.com/nederik/Intertext/blob/0a58fb69ed6c4f8d2aca5f4ec242209bb5d23955/package.json"
+      },
+      {
+        "label": "Exact author CI Release (not independently run)",
+        "url": "https://github.com/nederik/Intertext/actions/runs/47490559551"
+      },
+      {
+        "label": "Exact author CI Tests (not independently run)",
+        "url": "https://github.com/nederik/Intertext/actions/runs/47489029059"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Narrative graph",
+      "Conformance testing"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "synthos-frame-debugger-exporter",
+    "name": "Synthos Frame Debugger Exporter",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity Editor frame-debugger event and rendering diagnostic export to structured JSON.",
+    "detail": "Pinned package 1.0.2 declares Unity 2022.3; reads internal Frame Debugger structures for draw-call events, shader properties, target bindings and batch breaks. Reflection interface may be sensitive to Unity versions. Exact author CI 46330682103 completed release ZIP/package and VPM listing rebuild only; no Unity editor render or draw-call test in those steps. Creator Companion/ALCOM are optional distribution contexts, not verified host runtime or online sessions. MIT package source, Unity/VRChat and exported project data rights separate. No project or frame records acquired, no package, account, media or editor executed.",
+    "url": "https://github.com/GRIMREAPER35487/SynFrameDebugger",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/GRIMREAPER35487/SynFrameDebugger/tree/207fb43a7a522a9cd183c5ae0c2b5bcff41fb13f"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/GRIMREAPER35487/SynFrameDebugger/blob/207fb43a7a522a9cd183c5ae0c2b5bcff41fb13f/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/GRIMREAPER35487/SynFrameDebugger/blob/207fb43a7a522a9cd183c5ae0c2b5bcff41fb13f/README.md"
+      },
+      {
+        "label": "Pinned project/package configuration",
+        "url": "https://github.com/GRIMREAPER35487/SynFrameDebugger/blob/207fb43a7a522a9cd183c5ae0c2b5bcff41fb13f/package.json"
+      },
+      {
+        "label": "Exact author CI Release Package (not independently run)",
+        "url": "https://github.com/GRIMREAPER35487/SynFrameDebugger/actions/runs/46330682103"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Rendering diagnostics",
+      "Frame debugger"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "unity-asset-validation-tests-milton",
+    "name": "Unity Asset Validation Tests",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Editor-mode regression checks for deleted asset links and component or required-field contracts in Unity projects.",
+    "detail": "Pinned repository describes scene/prefab/ScriptableObject checks, deleted Addressable references (experimental and only with the optional package), required fields, missing components and orphan prefab bases. Purpose is static editor asset QA rather than Player mode testing; author includes examples with deliberate failure conditions, not ordinary gameplay. Required attribute can come from separate tools or own attribute; optional commercial Odin Inspector and Unity/Addressables rights independent. No exact push CI runs returned; source reviewed only, not installed or run on a project. Author documentation is a practical starter, not a completeness or engine-version guarantee. MIT repository code; third-party terms remain separate.",
+    "url": "https://github.com/miltoncandelero/UnityAssetValidationTests",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/miltoncandelero/UnityAssetValidationTests/tree/8655586303946ff796f6c43338e5a44109abe627"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/miltoncandelero/UnityAssetValidationTests/blob/8655586303946ff796f6c43338e5a44109abe627/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/miltoncandelero/UnityAssetValidationTests/blob/8655586303946ff796f6c43338e5a44109abe627/README.md"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Editor tests",
+      "Broken references"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
     "id": "tiled",
     "name": "Tiled",
     "category": "production",
@@ -34951,6 +35556,58 @@
       "Resource isolation"
     ],
     "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "qa-game-testland",
+    "name": "qa-game · testland",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Game-test authoring skill pack for Unity, Unreal and Godot, covering scenario design, test taxonomy and evidence-based regression workflows.",
+    "detail": "Pinned qa-game plugin 1.5.5 includes game test framework guidance, profiling, gameplay replay references and scenario-author agent; it is a text skill package rather than a new test engine or certification authority. Author exact CI 50747890631 and 50747890628 succeeded on tooling checks, unit fixtures, composition graph, manifests, plugin schema and best-effort CLI validation. Other author runs cover sync/publishing/version checks, which are not actual engine execution, gameplay regression or platform certification. Root MIT covers author skill text, not gated platform documents, framework vendor terms, player records or real projects. No account access, proprietary documents, plugin installation, real replay/log, game, network service, code or media used.",
+    "url": "https://github.com/testland/qa",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/testland/qa/tree/cfa6817f796fccdc1e7e70aecf3233a848ff83e5"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/testland/qa/blob/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/LICENSE"
+      },
+      {
+        "label": "Pinned author readme",
+        "url": "https://github.com/testland/qa/blob/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/plugins/qa-game/README.md"
+      },
+      {
+        "label": "Pinned package/version or implementation documentation",
+        "url": "https://github.com/testland/qa/blob/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/plugins/qa-game/.claude-plugin/plugin.json"
+      },
+      {
+        "label": "Exact author CI result (not independently run)",
+        "url": "https://github.com/testland/qa/actions/runs/50747890631"
+      },
+      {
+        "label": "Exact author CI result (not independently run)",
+        "url": "https://github.com/testland/qa/actions/runs/50747890628"
+      }
+    ],
+    "tags": [
+      "Game QA",
+      "Agent skill",
+      "Engine testing"
+    ],
+    "stages": [
+      "plan",
       "code",
       "test"
     ],

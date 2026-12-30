@@ -1761,5 +1761,280 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "pcgodot-framedworld",
+    "name": "PCGODOT",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4.6+ visual graph tooling for procedural 3D scenes, with editable node graphs and seeded content generation.",
+    "detail": "Pinned plugin 2.1.0. This is one substantial representative of the Godot Flow derivative family, not an independently invented core editor: Framedworld expanded Juan Abadia and contributors' Apache 2.0 code, preserves original attribution, and describes native acceleration code and bitmap additions as original. Supports graph-based 3D scene content (author lists 167 nodes), optional CPU-side native library and GDScript fallback. No 2D graph, whole-graph GPU execution or persistent World Partition equivalent; manual viewport, mouse and undo checks not established by headless tests. Exact author CI 52358925185 shows 13 successful jobs: headless Godot 4.6/4.7 and GdUnit4, fallback, Windows golden, native platform build matrix and packaging; selected artifact or multilib steps skipped. Only Linux native runtime suites and Windows headless baselines, not real device/platform/rendering parity. Pinned Apache 2.0 LICENSE and NOTICE credit Godot Flow, Godot Engine contributors' MIT godot-cpp and Kay Lousberg's CC0 dungeon assets separately. No native packages, repo asset, editor, game or media acquired/executed.",
+    "url": "https://github.com/Framedworld/GF-PCGODOT",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Framedworld/GF-PCGODOT/tree/ae2285a0122ee53f0a7f7c8446acc4d7fc16596f"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/Framedworld/GF-PCGODOT/blob/ae2285a0122ee53f0a7f7c8446acc4d7fc16596f/LICENSE"
+      },
+      {
+        "label": "Pinned author readme",
+        "url": "https://github.com/Framedworld/GF-PCGODOT/blob/ae2285a0122ee53f0a7f7c8446acc4d7fc16596f/README.md"
+      },
+      {
+        "label": "Pinned package/version or implementation documentation",
+        "url": "https://github.com/Framedworld/GF-PCGODOT/blob/ae2285a0122ee53f0a7f7c8446acc4d7fc16596f/demo/addons/pcgodot/plugin.cfg"
+      },
+      {
+        "label": "Pinned NOTICE and upstream credits",
+        "url": "https://github.com/Framedworld/GF-PCGODOT/blob/ae2285a0122ee53f0a7f7c8446acc4d7fc16596f/NOTICE"
+      },
+      {
+        "label": "Exact author CI result (not independently run)",
+        "url": "https://github.com/Framedworld/GF-PCGODOT/actions/runs/52358925185"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Procedural scene authoring",
+      "Graph regression"
+    ],
+    "stages": [
+      "scene",
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "unide-uisawara",
+    "name": "unide",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity uGUI scenario-testing utility with semantic element queries, validations and optional screenshot diagnostics.",
+    "detail": "Pinned package 0.2.0 declares Unity 2020.1. The author targets testing in the Unity Editor/Test Runner and maintainable uGUI tests, not shipped binaries, device fragmentation or production readiness. UniTask is a separate dependency. Exact push CI lookup returned zero runs; author examples and displayed coverage badge are not independent execution or platform evidence. Root MIT source only; screenshots from user games require separate authorization. No package installation, user project, screenshot or code executed/acquired.",
+    "url": "https://github.com/uisawara/unide",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/uisawara/unide/tree/33b6f1ed156151a135d13647cbdfada8f4f76e84"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/uisawara/unide/blob/33b6f1ed156151a135d13647cbdfada8f4f76e84/LICENSE"
+      },
+      {
+        "label": "Pinned author readme",
+        "url": "https://github.com/uisawara/unide/blob/33b6f1ed156151a135d13647cbdfada8f4f76e84/README.md"
+      },
+      {
+        "label": "Pinned package/version or implementation documentation",
+        "url": "https://github.com/uisawara/unide/blob/33b6f1ed156151a135d13647cbdfada8f4f76e84/Assets/Package/unide/package.json"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "uGUI tests",
+      "Regression"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2025,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "phantom-camera-ramokz",
+    "name": "Phantom Camera",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4 camera authoring addon for virtual framing, shot selection and transitions between 2D and 3D cameras.",
+    "detail": "Pinned plugin.cfg identifies version 0.12.1.1 and Marcus Skov; README declares Godot 4.4+ and inspiration from Cinemachine, not affiliation or implementation equivalence. Author documents follow/look-at modes, priority transitions, tween settings and editor viewfinder; some modes are dimension-specific. Exact push CI lookup returned zero runs; no rendered example, user project, camera behavior, compatibility or runtime was independently tested. MIT source only; third-party footage, project assets and brands remain separately licensed. Virtual game cameras only, no physical cameras or surveillance/real-world control.",
+    "url": "https://github.com/ramokz/phantom-camera",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ramokz/phantom-camera/tree/83f3b1a780460bb484e0732dfede9a1f9f6f1e9f"
+      },
+      {
+        "label": "Pinned software license",
+        "url": "https://github.com/ramokz/phantom-camera/blob/83f3b1a780460bb484e0732dfede9a1f9f6f1e9f/LICENSE"
+      },
+      {
+        "label": "Pinned author readme",
+        "url": "https://github.com/ramokz/phantom-camera/blob/83f3b1a780460bb484e0732dfede9a1f9f6f1e9f/README.md"
+      },
+      {
+        "label": "Pinned package/version or implementation documentation",
+        "url": "https://github.com/ramokz/phantom-camera/blob/83f3b1a780460bb484e0732dfede9a1f9f6f1e9f/addons/phantom_camera/plugin.cfg"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Virtual camera",
+      "Scene presentation"
+    ],
+    "stages": [
+      "scene",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "intertext-nederik",
+    "name": "Intertext",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Graph-based branching game dialogue authoring and shared GDScript/C# runtime checks, with an optional AI assistant interface.",
+    "detail": "Pinned package 0.1.0; Godot 4.4+ on Windows and Linux (Ubuntu 22.04+), editor Asset Store route 4.7+. Rust story rules in WebAssembly support the React/PixiJS editor and the author tests matching GDScript and C# dialogue semantics. Exact author push CI 47489029059 passed Rust core/conformance/export/layout, interface build, C# conformance and headless Godot GDScript conformance/demo; 47490559551 passed Linux/Windows packaging and publish (artifact-upload step skipped). No independent desktop interaction or game testing. Author warns Windows app unsigned. The addon may fetch a release, a repository-backed story save commits and pushes, and MCP can edit a project; none of these actions was performed. MIT source; third-party dependencies/assets independent.",
+    "url": "https://github.com/nederik/Intertext",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/nederik/Intertext/tree/0a58fb69ed6c4f8d2aca5f4ec242209bb5d23955"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/nederik/Intertext/blob/0a58fb69ed6c4f8d2aca5f4ec242209bb5d23955/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/nederik/Intertext/blob/0a58fb69ed6c4f8d2aca5f4ec242209bb5d23955/README.md"
+      },
+      {
+        "label": "Pinned project/package configuration",
+        "url": "https://github.com/nederik/Intertext/blob/0a58fb69ed6c4f8d2aca5f4ec242209bb5d23955/package.json"
+      },
+      {
+        "label": "Exact author CI Release (not independently run)",
+        "url": "https://github.com/nederik/Intertext/actions/runs/47490559551"
+      },
+      {
+        "label": "Exact author CI Tests (not independently run)",
+        "url": "https://github.com/nederik/Intertext/actions/runs/47489029059"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Narrative graph",
+      "Conformance testing"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "synthos-frame-debugger-exporter",
+    "name": "Synthos Frame Debugger Exporter",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity Editor frame-debugger event and rendering diagnostic export to structured JSON.",
+    "detail": "Pinned package 1.0.2 declares Unity 2022.3; reads internal Frame Debugger structures for draw-call events, shader properties, target bindings and batch breaks. Reflection interface may be sensitive to Unity versions. Exact author CI 46330682103 completed release ZIP/package and VPM listing rebuild only; no Unity editor render or draw-call test in those steps. Creator Companion/ALCOM are optional distribution contexts, not verified host runtime or online sessions. MIT package source, Unity/VRChat and exported project data rights separate. No project or frame records acquired, no package, account, media or editor executed.",
+    "url": "https://github.com/GRIMREAPER35487/SynFrameDebugger",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/GRIMREAPER35487/SynFrameDebugger/tree/207fb43a7a522a9cd183c5ae0c2b5bcff41fb13f"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/GRIMREAPER35487/SynFrameDebugger/blob/207fb43a7a522a9cd183c5ae0c2b5bcff41fb13f/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/GRIMREAPER35487/SynFrameDebugger/blob/207fb43a7a522a9cd183c5ae0c2b5bcff41fb13f/README.md"
+      },
+      {
+        "label": "Pinned project/package configuration",
+        "url": "https://github.com/GRIMREAPER35487/SynFrameDebugger/blob/207fb43a7a522a9cd183c5ae0c2b5bcff41fb13f/package.json"
+      },
+      {
+        "label": "Exact author CI Release Package (not independently run)",
+        "url": "https://github.com/GRIMREAPER35487/SynFrameDebugger/actions/runs/46330682103"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Rendering diagnostics",
+      "Frame debugger"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
+  },
+  {
+    "id": "unity-asset-validation-tests-milton",
+    "name": "Unity Asset Validation Tests",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Editor-mode regression checks for deleted asset links and component or required-field contracts in Unity projects.",
+    "detail": "Pinned repository describes scene/prefab/ScriptableObject checks, deleted Addressable references (experimental and only with the optional package), required fields, missing components and orphan prefab bases. Purpose is static editor asset QA rather than Player mode testing; author includes examples with deliberate failure conditions, not ordinary gameplay. Required attribute can come from separate tools or own attribute; optional commercial Odin Inspector and Unity/Addressables rights independent. No exact push CI runs returned; source reviewed only, not installed or run on a project. Author documentation is a practical starter, not a completeness or engine-version guarantee. MIT repository code; third-party terms remain separate.",
+    "url": "https://github.com/miltoncandelero/UnityAssetValidationTests",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/miltoncandelero/UnityAssetValidationTests/tree/8655586303946ff796f6c43338e5a44109abe627"
+      },
+      {
+        "label": "Pinned MIT software license",
+        "url": "https://github.com/miltoncandelero/UnityAssetValidationTests/blob/8655586303946ff796f6c43338e5a44109abe627/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/miltoncandelero/UnityAssetValidationTests/blob/8655586303946ff796f6c43338e5a44109abe627/README.md"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Editor tests",
+      "Broken references"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-30"
   }
 ]

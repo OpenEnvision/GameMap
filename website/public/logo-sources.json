@@ -9156,5 +9156,140 @@
     "logoSourceUrl": null,
     "notes": "Exact copyright identifier in pinned original MIT license; no logo or asset adopted.",
     "sha256": null
+  },
+  "pcgodot-framedworld": {
+    "organization": "Framedworld",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Framedworld/GF-PCGODOT/blob/ae2285a0122ee53f0a7f7c8446acc4d7fc16596f/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author Apache 2.0 copyright names Framedworld; separate third-party rights, no logo or assets adopted. Separate upstream Godot Flow copyright Juan Abadia (yabadabu) and contributors preserved; Kay Lousberg CC0 and Godot Engine contributors MIT independently credited.",
+    "sha256": null
+  },
+  "unide-uisawara": {
+    "organization": "uisawara",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/uisawara/unide/blob/33b6f1ed156151a135d13647cbdfada8f4f76e84/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author MIT copyright names uisawara; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "planet-generator-hoimar": {
+    "organization": "Hoimar",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Hoimar/Planet-Generator/blob/a6626b9d600eebcba909183395e34c319e49369e/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author MIT copyright names Hoimar; separate third-party rights, no logo or assets adopted. Adapted atmosphere shader by Marc Gilleron, MIT, separately credited.",
+    "sha256": null
+  },
+  "phantom-camera-ramokz": {
+    "organization": "Marcus Skov",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ramokz/phantom-camera/blob/83f3b1a780460bb484e0732dfede9a1f9f6f1e9f/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author MIT copyright names Marcus Skov; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "flipdot-godot": {
+    "organization": "Danikakes",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Danikakes/flipdot/blob/32f37c4ccd9f6dafa83a445a3417a5046dd16498/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author MIT copyright names Danikakes; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "animated-primitive-2d": {
+    "organization": "shnotsh",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/shnotsh/animated-primitive-2d/blob/3f4f5bccc3df525a479f8dd602d3e9fae1d2936e/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author MIT-style permission text copyright names shnotsh; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "qa-game-testland": {
+    "organization": "testland",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/testland/qa/blob/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned author MIT copyright names testland; separate third-party rights, no logo or assets adopted.",
+    "sha256": null
+  },
+  "intertext-nederik": {
+    "organization": "nederik",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/nederik/Intertext/blob/0a58fb69ed6c4f8d2aca5f4ec242209bb5d23955/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names nederik. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "synthos-frame-debugger-exporter": {
+    "organization": "Synthos",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/GRIMREAPER35487/SynFrameDebugger/blob/207fb43a7a522a9cd183c5ae0c2b5bcff41fb13f/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names Synthos. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "axiom-asset-pipeline-a2dr1": {
+    "organization": "A2DR1",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/A2DR1/axiom-asset-pipeline/blob/22e130ea74c38a68760e82996c538d50c6f1c3e4/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names A2DR1. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "unity-asset-validation-tests-milton": {
+    "organization": "Milton Candelero",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/miltoncandelero/UnityAssetValidationTests/blob/8655586303946ff796f6c43338e5a44109abe627/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names Milton Candelero. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "mossridge-terrain-skuarex": {
+    "organization": "Skuarex",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Skuarex5/Mossridge-Terrain/blob/c2d8d4d3405ad2aad6dc28dce1c363e12e3ab6c5/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names Skuarex. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "unity-animation-relinker-folvaen": {
+    "organization": "folvaen",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/spy-crab/Unity-animation-Relinker/blob/b3272dbd6f3817dfdd7827a424e01554f7e7cc33/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names folvaen. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "randabones-kyradais": {
+    "organization": "kyradais",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/kyradais/randabones/blob/f6d5927beee7440060155f3cd7e9d8ba66520edc/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names kyradais. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
+  },
+  "godot-voxel-level-editor-pixelipy": {
+    "organization": "pixelipy",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/pixelipy/Godot-Voxel-Level-Editor/blob/9e26543d6cb39801f321a4696b22563a1884cdc6/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT copyright names pixelipy. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.",
+    "sha256": null
   }
 }

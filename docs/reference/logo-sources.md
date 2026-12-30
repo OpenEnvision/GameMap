@@ -206,6 +206,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | PolyPix64 | Ilyas Syaf | creator | [Primary source](https://github.com/ilyassyaf/polypix64/blob/2d8935aabf27f66b5f1d04bdb5b737022a00d3db/LICENSE) | No published project mark | Maintainer name only |
 | Rigby2D | jaisurya-dev-art | creator | [Primary source](https://github.com/jaisurya-dev-art/rigby2d/blob/60bbd6a070858fc81e3883ea8d541e40a32a5591/LICENSE-MIT) | No published project mark | Maintainer name only |
 | Aseprite MCP (Rust) | Çağatay Erkin Eren / Divyansh Singh | creator | [Primary source](https://github.com/asugan/aseprite-mcp-rust/blob/de3554d7e7aeb510146a67a075a4121cca726b6b/LICENSE) | No published project mark | Maintainer name only |
+| Animated Primitive 2D | shnotsh | creator | [Primary source](https://github.com/shnotsh/animated-primitive-2d/blob/3f4f5bccc3df525a479f8dd602d3e9fae1d2936e/LICENSE) | No published project mark | Maintainer name only |
+| Randabones | kyradais | creator | [Primary source](https://github.com/kyradais/randabones/blob/f6d5927beee7440060155f3cd7e9d8ba66520edc/LICENSE) | No published project mark | Maintainer name only |
 | PixelLab AI Agent Toolkit | PixelLab | brand | [Primary source](https://www.pixellab.ai/mcp) | [Original image](https://avatars.githubusercontent.com/u/151592092?v=4) | <code>logos/pixellab-c3af2d8508f8.png</code> |
 | Agent Sprite Forge | 0x0funky | creator | [Primary source](https://github.com/0x0funky/agent-sprite-forge) | No published project mark | Maintainer name only |
 | LDtk · Turn a painted grid into tiles | Deepnight Games / LDtk | brand | [Primary source](https://ldtk.io/docs/general/auto-layers/) | [Original image](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
@@ -560,6 +562,12 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Toyxyz Blender Retargeter | Toyxyz | creator | [Primary source](https://github.com/toyxyz/toyxyz-blender-retargeter/blob/2cac8aafc4ca019fbc05b57d1b0644b1e67398c1/blender_manifest.toml) | No published project mark | Maintainer name only |
 | Geode | Sean Beck | creator | [Primary source](https://github.com/spcbeck/geode/blob/d42ddb8e874616c285a88452ec8fc912e2927459/LICENSE) | No published project mark | Maintainer name only |
 | Keyframe.it Studio | Keyframe.it | creator | [Primary source](https://github.com/kendall8388/Keyframe-it/blob/99a48c8165aa5bf705e6a66d001ff28a1ff852b6/LICENSE) | No published project mark | Maintainer name only |
+| Planet-Generator | Hoimar | creator | [Primary source](https://github.com/Hoimar/Planet-Generator/blob/a6626b9d600eebcba909183395e34c319e49369e/LICENSE) | No published project mark | Maintainer name only |
+| Flipdot | Danikakes | creator | [Primary source](https://github.com/Danikakes/flipdot/blob/32f37c4ccd9f6dafa83a445a3417a5046dd16498/LICENSE) | No published project mark | Maintainer name only |
+| Axiom Asset Pipeline | A2DR1 | creator | [Primary source](https://github.com/A2DR1/axiom-asset-pipeline/blob/22e130ea74c38a68760e82996c538d50c6f1c3e4/LICENSE) | No published project mark | Maintainer name only |
+| Mossridge Terrain | Skuarex | creator | [Primary source](https://github.com/Skuarex5/Mossridge-Terrain/blob/c2d8d4d3405ad2aad6dc28dce1c363e12e3ab6c5/LICENSE) | No published project mark | Maintainer name only |
+| Unity Animation Relinker | folvaen | creator | [Primary source](https://github.com/spy-crab/Unity-animation-Relinker/blob/b3272dbd6f3817dfdd7827a424e01554f7e7cc33/LICENSE) | No published project mark | Maintainer name only |
+| Godot Voxel Level Editor | pixelipy | creator | [Primary source](https://github.com/pixelipy/Godot-Voxel-Level-Editor/blob/9e26543d6cb39801f321a4696b22563a1884cdc6/LICENSE) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -881,6 +889,12 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Godot Asset Witness | Amazon-Dev12345 | creator | [Primary source](https://github.com/Amazon-Dev12345/godot-asset-witness/blob/ebf3cae425d08946e56d4ea0977f995e067a58fa/LICENSE) | No published project mark | Maintainer name only |
 | Buildalon unity-test-summary | Virtual Maker Corporation | creator | [Primary source](https://github.com/buildalon/unity-test-summary/blob/f257346f1589a629f8606749b15077884ce54c4b/LICENSE) | No published project mark | Maintainer name only |
 | playtest-lab | mhwangbo and playtest-lab contributors | creator | [Primary source](https://github.com/miandbits/playtest-lab/blob/748837bde3ee62e9135390a1bf3e811de49f9b16/LICENSE) | No published project mark | Maintainer name only |
+| PCGODOT | Framedworld | creator | [Primary source](https://github.com/Framedworld/GF-PCGODOT/blob/ae2285a0122ee53f0a7f7c8446acc4d7fc16596f/LICENSE) | No published project mark | Maintainer name only |
+| unide | uisawara | creator | [Primary source](https://github.com/uisawara/unide/blob/33b6f1ed156151a135d13647cbdfada8f4f76e84/LICENSE) | No published project mark | Maintainer name only |
+| Phantom Camera | Marcus Skov | creator | [Primary source](https://github.com/ramokz/phantom-camera/blob/83f3b1a780460bb484e0732dfede9a1f9f6f1e9f/LICENSE) | No published project mark | Maintainer name only |
+| Intertext | nederik | creator | [Primary source](https://github.com/nederik/Intertext/blob/0a58fb69ed6c4f8d2aca5f4ec242209bb5d23955/LICENSE) | No published project mark | Maintainer name only |
+| Synthos Frame Debugger Exporter | Synthos | creator | [Primary source](https://github.com/GRIMREAPER35487/SynFrameDebugger/blob/207fb43a7a522a9cd183c5ae0c2b5bcff41fb13f/LICENSE) | No published project mark | Maintainer name only |
+| Unity Asset Validation Tests | Milton Candelero | creator | [Primary source](https://github.com/miltoncandelero/UnityAssetValidationTests/blob/8655586303946ff796f6c43338e5a44109abe627/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -913,6 +927,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | godot-kit | Christian Correa | creator | [Primary source](https://github.com/someamount2190/godot-kit/blob/963e7750133c27395c403dbcb456e3279f43258e/LICENSE) | No published project mark | Maintainer name only |
 | glTF Game Dev Kit | Pierre Jochem | creator | [Primary source](https://github.com/pierrejochem/gltf-gamedev-kit/blob/8479fd4f0b1336ab99bda6ce70f6c9d85c6e8d03/LICENSE) | No published project mark | Maintainer name only |
 | godot-agent-testing | flologix inc | creator | [Primary source](https://github.com/Marv-Agent/godot-agent-testing/blob/3fc13ff00b5865a1d884f6f86f52a926047d61eb/LICENSE) | No published project mark | Maintainer name only |
+| qa-game · testland | testland | creator | [Primary source](https://github.com/testland/qa/blob/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/LICENSE) | No published project mark | Maintainer name only |
 | CrazyGames | CrazyGames | brand | [Primary source](https://developer.crazygames.com/) | [Original image](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
 | Epic Games Store | Epic Games / Epic Games Store | brand | [Primary source](https://store.epicgames.com/en-US/distribution) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | GOG | GOG | brand | [Primary source](https://www.gog.com/pressroom/press-kit/) | [Original image](https://www.gog.com/pressroom/wp-content/uploads/2025/06/GOG_LOGO_DARK.png) | <code>logos/gog-e8ee9c8c97d9.png</code> |
@@ -1734,6 +1749,14 @@ Credit jaisurya-dev-art named in the pinned MIT license. Alternative Apache-2.0 
 ### Aseprite MCP (Rust)
 
 Credit Çağatay Erkin Eren and Divyansh Singh as both named in the pinned MIT license; Aseprite is a separate product and no project logo or asset is adopted.
+
+### Animated Primitive 2D
+
+Pinned author MIT-style permission text copyright names shnotsh; separate third-party rights, no logo or assets adopted.
+
+### Randabones
+
+Pinned MIT copyright names kyradais. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
 
 ### PixelLab AI Agent Toolkit
 
@@ -3151,6 +3174,30 @@ Exact copyright identifier from pinned original MIT software license; separate t
 
 Exact copyright identifier in pinned original MIT license; separate third-party rights, no logo or assets adopted.
 
+### Planet-Generator
+
+Pinned author MIT copyright names Hoimar; separate third-party rights, no logo or assets adopted. Adapted atmosphere shader by Marc Gilleron, MIT, separately credited.
+
+### Flipdot
+
+Pinned author MIT copyright names Danikakes; separate third-party rights, no logo or assets adopted.
+
+### Axiom Asset Pipeline
+
+Pinned MIT copyright names A2DR1. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### Mossridge Terrain
+
+Pinned MIT copyright names Skuarex. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### Unity Animation Relinker
+
+Pinned MIT copyright names folvaen. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### Godot Voxel Level Editor
+
+Pinned MIT copyright names pixelipy. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -4435,6 +4482,30 @@ Exact copyright identifier in pinned original MIT license; separate third-party 
 
 Exact copyright identifier in pinned original MIT license; separate third-party rights, no logo or assets adopted.
 
+### PCGODOT
+
+Pinned author Apache 2.0 copyright names Framedworld; separate third-party rights, no logo or assets adopted. Separate upstream Godot Flow copyright Juan Abadia (yabadabu) and contributors preserved; Kay Lousberg CC0 and Godot Engine contributors MIT independently credited.
+
+### unide
+
+Pinned author MIT copyright names uisawara; separate third-party rights, no logo or assets adopted.
+
+### Phantom Camera
+
+Pinned author MIT copyright names Marcus Skov; separate third-party rights, no logo or assets adopted.
+
+### Intertext
+
+Pinned MIT copyright names nederik. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### Synthos Frame Debugger Exporter
+
+Pinned MIT copyright names Synthos. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
+### Unity Asset Validation Tests
+
+Pinned MIT copyright names Milton Candelero. Third-party host, dependencies, and assets governed separately; no logo or assets adopted.
+
 ### SWE-Game
 
 The paper credits Shanghai Jiao Tong University alongside five other institutions. This mark comes from the university website and identifies one participating institution.
@@ -4562,6 +4633,10 @@ Exact copyright identifier in pinned original MIT license; separate third-party 
 ### godot-agent-testing
 
 Exact copyright identifier in pinned original MIT license; separate third-party rights, no logo or assets adopted.
+
+### qa-game · testland
+
+Pinned author MIT copyright names testland; separate third-party rights, no logo or assets adopted.
 
 ### CrazyGames
 
