@@ -24416,6 +24416,48 @@
       "sha256": "8efe3de75bae86c2d15b5a05b4eb17dfd7206707632cb604f707ca698918e337"
     },
     {
+      "id": "mundovox-voxelguy",
+      "src": "media/learning/mundovox-voxelguy.webp",
+      "alt": "A blue voxel car on a desert road at dusk with the race-map HUD, car count, speedometer and mobile controls.",
+      "caption": "Creator screenshot: driving in the voxel sandbox with the Main Street Dash objective.",
+      "sourceUrl": "https://voxelguy.itch.io/mundovox",
+      "origin": "creator-screenshot",
+      "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNTUxNjEwNi8zMzk0MzgwMC5qcGc=/original/zFQVtG.jpg",
+      "reviewedAt": "2027-01-01",
+      "width": 1280,
+      "height": 720,
+      "bytes": 33750,
+      "sha256": "d78ba5745e3dc69739848ce3ba724d9f9e3ede045bfd9705bd41091dca176828"
+    },
+    {
+      "id": "shine-quest-samuraimotors",
+      "src": "media/learning/shine-quest-samuraimotors.webp",
+      "alt": "A compact car-wash vehicle drifts through a rainy illuminated city intersection with a booking timer, minimap, route arrow and speed display.",
+      "caption": "Creator screenshot: driving toward a timed car-wash booking.",
+      "sourceUrl": "https://samuraimotors.itch.io/shine-quest",
+      "origin": "creator-screenshot",
+      "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNTc4MTQ0OC8zNTE1NzQ1Ni5wbmc=/original/oLzLl9.png",
+      "reviewedAt": "2027-01-01",
+      "width": 1280,
+      "height": 720,
+      "bytes": 103472,
+      "sha256": "53d5917988833f30b06d31a7156a0d37e8f2a83f47b58be89368f5b6ec27350c"
+    },
+    {
+      "id": "parade-clash-shaden-xa",
+      "src": "media/learning/parade-clash-shaden-xa.webp",
+      "alt": "Four cartoon fighters on a flying wooden ship arena with a round timer, damage percentages and combo readouts.",
+      "caption": "Creator screenshot: a four-character platform fighter round on an airship stage.",
+      "sourceUrl": "https://shaden-xa.itch.io/parade-clash",
+      "origin": "creator-screenshot",
+      "originalImageUrl": "https://img.itch.zone/aW1hZ2UvNTM1NjE3Ni8zMjIyMTQ4MS5qcGc=/original/QNqh7A.jpg",
+      "reviewedAt": "2027-01-01",
+      "width": 1280,
+      "height": 720,
+      "bytes": 91882,
+      "sha256": "524f9263eea5ab0cfff34e62720512ca09cc70d31be5cc7589450513318005f0"
+    },
+    {
       "id": "raccoon-heist-claude",
       "src": "media/learning/raccoon-heist-claude.webp",
       "alt": "Raccoon Heist gameplay with a 3D backyard, the player raccoon, collectible loot, and a countdown HUD.",

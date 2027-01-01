@@ -11136,5 +11136,149 @@
     "logoSourceUrl": null,
     "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
     "sha256": null
+  },
+  "godot-ai-skills-hbilal": {
+    "organization": "HBilal Khan",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and MIT package license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "setcode-gamedev-skills": {
+    "organization": "Egor Maximov (Setcode)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/setcodes/gamedev-skills/blob/096c224aa498a789fa99d476583029fcb9f538e1/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and MIT package license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "blender-ai-plugin-proyecto26": {
+    "organization": "Proyecto 26 / blender-skills contributors (original skill pack by arjun988)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/proyecto26/blender-ai-plugin/blob/2075bdaec0cf5e788dc2be07b5f1d6c1b8e054be/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and MIT package license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "game-dev-studio-toilanguyen": {
+    "organization": "Khôi Nguyên Vũ Hoàng (@toilanguyen2910)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/toilanguyen2910/game-dev-studio/blob/df8c5490149456b5ed329c7f73b61ca5ac9110aa/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and MIT package license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "gamedev-agent-skills-twglhk": {
+    "organization": "John Shin",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/twglhk/gamedev-agent-skills/blob/1a6de03b29c204bb4244d023800b48285cc8394d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and MIT package license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "gladekit-mcp": {
+    "organization": "GladeKit",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/glade-tool/glade-mcp/blob/6758af5b28c53995dd4c7c926357444361a688a1/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and MIT package license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "ai-game-dev-plugin-ivanmurzak": {
+    "organization": "IvanMurzak (repository maintainer)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ivanmurzak/ai-game-dev-plugin/blob/e4079bcd8dd0123588b7c02d72b076ec5e5e7762/README.md",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and Apache-2.0 package license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "playdrop-agent-plugin": {
+    "organization": "PlayDrop Inc.",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and MIT package license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "godot-mcp-runtime-erodenn": {
+    "organization": "Owen Sterling",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Erodenn/godot-mcp-runtime/blob/3b8a4f311d29f96af166632e710429d072a1f372/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "scenoco-three-romarogov": {
+    "organization": "SceNoCo contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "godot-mcp-shin2344234": {
+    "organization": "shin2344234",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/shin2344234/godot-mcp/blob/7a4cbad9babff3cd0e61809894f5272fe45c427f/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "godot-mcp-toolkit-npgamedev": {
+    "organization": "NPGameDev",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/NPGameDev/godot-mcp-toolkit/blob/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "joshua-game-step-mcp": {
+    "organization": "tdotlab",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "alterlab-gameforge": {
+    "organization": "Cem Ipek / AlterLab Creative Technologies Laboratory",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "godot-engine-skill-vtstech": {
+    "organization": "Nigel Todman / VTSTech",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "blender-skill-littleworker": {
+    "organization": "Littleworker",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
   }
 }

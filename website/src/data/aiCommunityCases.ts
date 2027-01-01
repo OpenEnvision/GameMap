@@ -73869,4 +73869,142 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "mundovox-voxelguy",
+    "title": "Mundovox",
+    "description": "A voxel sandbox with physical racing, exploration, construction and custom worlds.",
+    "engine": "raylib",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator explicitly discloses AI-assisted engine development, code, graphics, sound and text; the named assistant was not specified.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://voxelguy.itch.io/mundovox",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://voxelguy.itch.io/mundovox",
+      "kind": "reference",
+      "note": "Active third-person voxel driving scene with a blue car on a desert road at dusk, HUD Cars 2/6 and Races won 0/9, minimap Main Street Dash and speedometer, plus mobile controls. Not a cover or title screen. Author page documents browser and desktop versions and Windows, macOS, Linux and Android release metadata, but no runtime or direct download was verified. No package, voice, audio, video, network multiplayer or device permissions accessed. Project code and image reuse licenses unknown; copyright remains with rights holders."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://voxelguy.itch.io/mundovox",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://voxelguy.itch.io/mundovox",
+      "note": "The creator explicitly discloses AI-assisted engine development, code, graphics, sound and text; the named assistant was not specified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "mundovox-voxelguy",
+      "sourceDate": "2026-12-12",
+      "importedAt": "2027-01-01",
+      "sha256": "a013f715c1dee0fec20aeffd5161ae1d70775dcb92f9beb72198132d83c91758",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://voxelguy.itch.io/mundovox"
+    }
+  },
+
+  {
+    "id": "shine-quest-samuraimotors",
+    "title": "Shine Quest",
+    "description": "A timed car-wash game where players drive a compact service vehicle between bookings and clean muddy cars.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creators credit Claude Code with Claude Opus 5.6 for game code, shaders, procedural models and text, under human direction.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://samuraimotors.itch.io/shine-quest",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://samuraimotors.itch.io/shine-quest",
+      "kind": "reference",
+      "note": "Actual chase-camera driving in a rainy city, on booking 3/3 with 0:31 remaining, $47 sales, drift 13 and 52 km/h, compass/minimap and route arrow; not promotional art. Author page identifies AI Browser Game Jam 6, an HTML5 release with Three.js r147 MIT; Blender/MPFB and MakeHuman CC0 base bodies, skins, hair and clothes, polo shirt Namuhekam, cargo pants Cortu, cloth shoes MargaretToigo; Google Fonts SIL OFL Cinzel, Zen Kaku Gothic New, Kantumruy Pro and Shojumaru; logo, bike graphics and reference photographs creator-owned per author. The game promotes author’s real mobile car wash, but the screenshot is active gameplay, not an advertisement collage. Source-only: no browser execution, audio/music, videos, packages or access to real customer/location data. No independent runtime or completion. Game and screenshot-specific reuse license unknown."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://samuraimotors.itch.io/shine-quest",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://samuraimotors.itch.io/shine-quest",
+      "note": "The creators credit Claude Code with Claude Opus 5.6 for game code, shaders, procedural models and text, under human direction."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "shine-quest-samuraimotors",
+      "sourceDate": "2026-12-31",
+      "importedAt": "2027-01-01",
+      "sha256": "43a696f104ade835e9ca4fd1bb140fa6cc7ff18931ea56dc082c92c21c9ccb57",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://samuraimotors.itch.io/shine-quest"
+    }
+  },
+
+  {
+    "id": "parade-clash-shaden-xa",
+    "title": "Parade Clash",
+    "description": "A colorful side-view platform fighter with multiple fictional characters, staged arenas and party modes.",
+    "engine": "Unspecified",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses AI-assisted code and text, with AI assets for some art and voices; the named assistant was not specified.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://shaden-xa.itch.io/parade-clash",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://shaden-xa.itch.io/parade-clash",
+      "kind": "reference",
+      "note": "Actual side-view platform-fighter round on a colorful flying ship arena, countdown 7:50, four character damage meters and combo/tech readouts; not a cover or title. Author describes extensive fighter roster, modes and 3D stage builder; game camera and fighting plane shown are side-view, classify conservatively as 2D gameplay rather than verified 3D. Commercial release announced at $20; no purchase, login, package, video, audio or runtime. The author page is a project reference, not proof of a playable or downloadable package. No verified repo, engine or license; copyright remains with rights holders. Author feature claims are not independently validated."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://shaden-xa.itch.io/parade-clash",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://shaden-xa.itch.io/parade-clash",
+      "note": "The creator discloses AI-assisted code and text, with AI assets for some art and voices; the named assistant was not specified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "parade-clash-shaden-xa",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "a8f36cc850f1b98469310742cb6616eb1646549601ea0e1b4b67458008bea528",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://shaden-xa.itch.io/parade-clash"
+    }
+  },
+
 ]

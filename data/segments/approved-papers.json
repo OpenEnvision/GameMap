@@ -89121,5 +89121,979 @@
         "Section 9 links the code/data repository. The pinned repository contains a MIT license with the literal copyright name Nobody, README and implementation entrypoint for the five roles. API configuration and dataset terms are separate; no credentials, dependency installation, data or model execution, or independent reproduction. Published results are author claims."
       ]
     }
+  },
+  {
+    "id": "paper-doi-10-1145-3829340-3842201",
+    "title": "Real-Time Physics-Based IK for Motion Retargeting with Prop Interactions",
+    "description": "Real-time pose and prop retargeting with spatial-semantic constraints and articulated collision-aware optimization.",
+    "authors": "Zhan Zhang, Mark Winter, Kiaran Ritchie, Tom Waterson, Kai Weixian Lan, Joseph Teran",
+    "year": 2026,
+    "publication": "SIGGRAPH Asia 2026 Conference Papers, article 206",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Character animation",
+      "Motion retargeting",
+      "Inverse kinematics",
+      "Prop interaction"
+    ],
+    "url": "https://doi.org/10.1145/3829340.3842201",
+    "doi": "10.1145/3829340.3842201",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Publication DOI reported by authors",
+        "url": "https://doi.org/10.1145/3829340.3842201"
+      },
+      {
+        "label": "Author project overview",
+        "url": "https://www.weixianlan.com/papers/rpik/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author project page: method, comparisons and limitations",
+        "url": "https://www.weixianlan.com/papers/rpik/"
+      }
+    ],
+    "classification": "The authors' project overview describes initial scaled IK, source-to-target relative-distance constraints on articulated collision proxies, an XPBD solve and prop-aware adjustment. In the published project table, contact error decreases from 1.977 for initial IK to 1.190 for the full method, while runtime rises from 0.089 to 1.080 ms per frame in the reported Unreal Engine 5 evaluation. Composite props can still move an intended stationary component. These are reported comparisons, not universal engine costs or guaranteed contact preservation.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://www.weixianlan.com/papers/rpik/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Author overview and bibliographic metadata",
+          "url": "https://www.weixianlan.com/papers/rpik/"
+        },
+        {
+          "label": "Epic Games publication index",
+          "url": "https://www.unrealengine.com/research"
+        }
+      ],
+      "notes": [
+        "Reviewed the author-hosted methodological overview, quantitative tables and limitations and corroborated the title on Epic Games' research index. The linked full manuscript and DOI landing page did not open in this pass; not a full-paper or implementation review. No public code confirmed, no video, audio, model assets or runtime accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-4036-iis-2026-r-01",
+    "title": "Procedural Content Generation via Generative Artificial Intelligence",
+    "description": "A survey of generative AI methods for procedural game content, with attention to controllability, diversity and limited data.",
+    "authors": "Xinyu Mao, Wanli Yu, Yuya Okawara, Xueying Zhan, Kazunori D. Yamada, Michael R. Zielewski",
+    "year": 2026,
+    "publication": "Interdisciplinary Information Sciences 32(2), 117–127 (2026)",
+    "referenceType": "survey",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Procedural content generation",
+      "Generative AI",
+      "Game design",
+      "Data limitations"
+    ],
+    "url": "https://doi.org/10.4036/iis.2026.R.01",
+    "doi": "10.4036/iis.2026.R.01",
+    "pdfUrl": "https://www.jstage.jst.go.jp/article/iis/32/2/32_2026.R.01/_pdf/-char/en",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Final journal record",
+        "url": "https://www.jstage.jst.go.jp/article/iis/32/2/32_2026.R.01/_article/-char/en"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.4036/iis.2026.R.01"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–5: content types, methods and discussion",
+        "url": "https://www.jstage.jst.go.jp/article/iis/32/2/32_2026.R.01/_pdf/-char/en"
+      }
+    ],
+    "classification": "The published survey organizes procedural content by application and discusses GANs, diffusion models and Transformers as representative methods. It highlights semantic customization, perceived rather than merely algorithmic variation, playable layouts and data scarcity as ongoing issues. The paper synthesizes literature rather than introducing a controlled benchmark, trained model, or validated engine pipeline.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Final version metadata and CC BY 4.0 license",
+          "url": "https://www.jstage.jst.go.jp/article/iis/32/2/32_2026.R.01/_article/-char/en"
+        },
+        {
+          "label": "Final article text",
+          "url": "https://www.jstage.jst.go.jp/article/iis/32/2/32_2026.R.01/_pdf/-char/en"
+        },
+        {
+          "label": "Article license",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "The journal final version supersedes the March advance publication, with September 15, 2026 release metadata and CC BY 4.0. No independent implementation is expected for this survey; no code, media or model run."
+      ]
+    }
+  },
+  {
+    "id": "paper-doi-10-1109-tg-2026-3655612",
+    "title": "CrawLLM: An LLM-Based Pipeline for Game Asset Generation",
+    "description": "Theme-driven generation of text and visual assets for a fixed dungeon crawler game template.",
+    "authors": "Marvin Zammit, Antonios Liapis, Georgios N. Yannakakis",
+    "year": 2026,
+    "publication": "IEEE Transactions on Games 18(1), 185–196 (2026)",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Game asset generation",
+      "Procedural content generation",
+      "Cross-modal coherence",
+      "Human evaluation"
+    ],
+    "url": "https://doi.org/10.1109/TG.2026.3655612",
+    "doi": "10.1109/TG.2026.3655612",
+    "pdfUrl": "https://mail.antoniosliapis.com/papers/crawllm_an_llm-based_pipeline_for_game_asset_generation.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author publication metadata",
+        "url": "https://antoniosliapis.com/publications.php?bib=zammit2026crawllm"
+      },
+      {
+        "label": "Author project page",
+        "url": "https://www.antoniosliapis.com/projects/project_crawllm.php"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1109/TG.2026.3655612"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author manuscript: Sections III–V, pipeline and user evaluation",
+        "url": "https://mail.antoniosliapis.com/papers/crawllm_an_llm-based_pipeline_for_game_asset_generation.pdf#page=1"
+      }
+    ],
+    "classification": "Sections III–V describe a fixed game template whose thematic text from Mixtral 8x7B guides constrained SDXL visual assets. Twenty themed games were generated, and 34 participants assessed screenshots and text rather than playing the games. Authors report 30 of 45 thematic questions above random chance and 10 of 15 stimuli rated significantly above neutral; epoch/style recognition and noisy tiles remain weaknesses. This measures thematic coherence, not independent full-game creation, playability or fun.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [
+        {
+          "label": "Author-linked prompt materials",
+          "url": "https://github.com/m-a-r-v-i-n/CrawLLMPrompts",
+          "kind": "materials",
+          "license": {
+            "status": "open-source",
+            "name": "GPL v3 license text",
+            "url": "https://github.com/m-a-r-v-i-n/CrawLLMPrompts/blob/93e11665f1f3dbe75af760b604d730f541a1d995/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author CrawLLM project page",
+          "url": "https://www.antoniosliapis.com/projects/project_crawllm.php"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Author publication metadata with DOI",
+          "url": "https://antoniosliapis.com/publications.php?bib=zammit2026crawllm"
+        },
+        {
+          "label": "Reviewed author manuscript",
+          "url": "https://mail.antoniosliapis.com/papers/crawllm_an_llm-based_pipeline_for_game_asset_generation.pdf#page=1"
+        },
+        {
+          "label": "Pinned author prompt repository README",
+          "url": "https://github.com/m-a-r-v-i-n/CrawLLMPrompts/blob/93e11665f1f3dbe75af760b604d730f541a1d995/README.md"
+        },
+        {
+          "label": "Pinned materials license",
+          "url": "https://github.com/m-a-r-v-i-n/CrawLLMPrompts/blob/93e11665f1f3dbe75af760b604d730f541a1d995/LICENSE"
+        }
+      ],
+      "notes": [
+        "Author project page links pre-generated games; they were not opened or verified as demos. Paper-linked repository contains LLM and SDXL prompt materials under GPL v3 license text, not a complete runnable pipeline. The reviewed author-hosted manuscript and publication metadata do not establish broader asset or code reuse rights. No game, asset generation, model or independent user study run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2609-09821",
+    "title": "InstantMimic: A High Performance System for Learning Physics-based Skills in Seconds",
+    "description": "GPU-native physics-based character policy training with integrated rollouts and agent-directed tuning.",
+    "authors": "Ikjun Choi, Geonho Leem, Jungdam Won",
+    "year": 2026,
+    "publication": "SIGGRAPH Asia 2026 Conference Papers; reviewed arXiv v1",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Character animation",
+      "GPU-native training",
+      "Motion imitation",
+      "Hyperparameter search"
+    ],
+    "url": "https://arxiv.org/abs/2609.09821v1",
+    "arxivId": "2609.09821",
+    "doi": "10.1145/3829340.3842170",
+    "pdfUrl": "https://arxiv.org/pdf/2609.09821v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv manuscript",
+        "url": "https://arxiv.org/abs/2609.09821v1"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1145/3829340.3842170"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned method, results and limitations",
+        "url": "https://arxiv.org/html/2609.09821v1"
+      }
+    ],
+    "classification": "Sections 3–7 profile post-physics and CPU synchronization bottlenecks and use fused GPU kernels and on-device state updates. Table 2 reports 0.613 Mfps versus 0.105 and 0.157 for Isaac Lab and mjlab on the backflip task; 80 search cycles reduced active time to target from 18.77 to 2.17 s. The ranking target can favor speed over tracking quality, and these timings on RTX 5090 do not include universal setup or agent costs. The current repository's later benchmarks are distinct from the paper.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author-released repository",
+          "url": "https://github.com/Scripter36/InstantMimic",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/Scripter36/InstantMimic/blob/d53762ce1854dd388a3c33bf18bc6d8bc56bc731/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://scripter36.github.io/projects/instantmimic/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Reviewed versioned metadata",
+          "url": "https://arxiv.org/abs/2609.09821v1"
+        },
+        {
+          "label": "Reviewed versioned manuscript",
+          "url": "https://arxiv.org/html/2609.09821v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://scripter36.github.io/projects/instantmimic/"
+        },
+        {
+          "label": "Pinned README.md",
+          "url": "https://github.com/Scripter36/InstantMimic/blob/d53762ce1854dd388a3c33bf18bc6d8bc56bc731/README.md"
+        },
+        {
+          "label": "Pinned LICENSE",
+          "url": "https://github.com/Scripter36/InstantMimic/blob/d53762ce1854dd388a3c33bf18bc6d8bc56bc731/LICENSE"
+        },
+        {
+          "label": "Pinned pyproject.toml",
+          "url": "https://github.com/Scripter36/InstantMimic/blob/d53762ce1854dd388a3c33bf18bc6d8bc56bc731/pyproject.toml"
+        },
+        {
+          "label": "Pinned src/instantmimic/train/__main__.py",
+          "url": "https://github.com/Scripter36/InstantMimic/blob/d53762ce1854dd388a3c33bf18bc6d8bc56bc731/src/instantmimic/train/__main__.py"
+        },
+        {
+          "label": "Pinned src/instantmimic/hpo/run_hpo.py",
+          "url": "https://github.com/Scripter36/InstantMimic/blob/d53762ce1854dd388a3c33bf18bc6d8bc56bc731/src/instantmimic/hpo/run_hpo.py"
+        },
+        {
+          "label": "Pinned THIRD_PARTY_NOTICES.md",
+          "url": "https://github.com/Scripter36/InstantMimic/blob/d53762ce1854dd388a3c33bf18bc6d8bc56bc731/THIRD_PARTY_NOTICES.md"
+        }
+      ],
+      "notes": [
+        "Preprint CC BY-NC-ND 4.0; source code Apache-2.0 with upstream notices, including Isaac Lab; models and motions have separate terms. Pinned release has training and hyperparameter controller entrypoints. No dependency, model, motion, video or experiment run; no physical-robot or game-runtime validation."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2609-04751",
+    "title": "SeamFlow: Structure-Aware Flow Matching on Edge Probabilities for Artist-Like UV Unwrapping",
+    "description": "Edge-probability flow matching for topology-aware, semantically coherent mesh seams and UV layouts.",
+    "authors": "Yuming Zhao, Zangyueyang Xian, Qijian Zhang, Rendong Liang, Qin Jia, Ying He, Junhui Hou",
+    "year": 2026,
+    "publication": "SIGGRAPH Asia 2026 Conference Papers; reviewed arXiv v1",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "UV unwrapping",
+      "Mesh processing",
+      "Flow matching",
+      "Asset production"
+    ],
+    "url": "https://arxiv.org/abs/2609.04751v1",
+    "arxivId": "2609.04751",
+    "doi": "10.1145/3829340.3842329",
+    "pdfUrl": "https://arxiv.org/pdf/2609.04751v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv manuscript",
+        "url": "https://arxiv.org/abs/2609.04751v1"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1145/3829340.3842329"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned method, results and limitations",
+        "url": "https://arxiv.org/html/2609.04751v1"
+      }
+    ],
+    "classification": "Sections 3–5 jointly model seam probabilities using topology-aware edge tokens and global shape conditioning before parameterization. The authors evaluate 2,000 held-out meshes and report a 61.0% top-choice share in their 100-person comparison. Table 1 distinguishes island count, distortion and runtime; full-edge processing becomes inefficient on extremely dense or complex meshes. Released inference outputs seam edges and scores, not a verified complete game-engine UV pipeline.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Author-released repository",
+          "url": "https://github.com/meshy-dev/seamflow",
+          "kind": "partial",
+          "license": {
+            "status": "unspecified",
+            "name": "Inference code license not established; website adaptation CC BY-SA 4.0 only",
+            "url": "https://github.com/meshy-dev/seamflow/blob/8420627a7135957cc11bb926556e0a9245ed27b7/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://meshy-dev.github.io/seamflow/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Reviewed versioned metadata",
+          "url": "https://arxiv.org/abs/2609.04751v1"
+        },
+        {
+          "label": "Reviewed versioned manuscript",
+          "url": "https://arxiv.org/html/2609.04751v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://meshy-dev.github.io/seamflow/"
+        },
+        {
+          "label": "Pinned README.md",
+          "url": "https://github.com/meshy-dev/seamflow/blob/8420627a7135957cc11bb926556e0a9245ed27b7/README.md"
+        },
+        {
+          "label": "Pinned LICENSE",
+          "url": "https://github.com/meshy-dev/seamflow/blob/8420627a7135957cc11bb926556e0a9245ed27b7/LICENSE"
+        },
+        {
+          "label": "Pinned code/readme.md",
+          "url": "https://github.com/meshy-dev/seamflow/blob/8420627a7135957cc11bb926556e0a9245ed27b7/code/readme.md"
+        },
+        {
+          "label": "Pinned code/pyproject.toml",
+          "url": "https://github.com/meshy-dev/seamflow/blob/8420627a7135957cc11bb926556e0a9245ed27b7/code/pyproject.toml"
+        },
+        {
+          "label": "Pinned code/seamflow/cli.py",
+          "url": "https://github.com/meshy-dev/seamflow/blob/8420627a7135957cc11bb926556e0a9245ed27b7/code/seamflow/cli.py"
+        }
+      ],
+      "notes": [
+        "Preprint metadata CC BY-NC-SA 4.0. Pinned code/readme.md and actual CLI establish released seam inference; root LICENSE explicitly scopes CC BY-SA to website source and excludes other assets, with no separate inference license confirmed. Checkpoint link documented but not retrieved or licensed here. No media, model, mesh, packages, training or inference run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2611-07354",
+    "title": "MIKU: Material Invariance and Knowledge Unification for PBR Generation",
+    "description": "Standardized material representation with geometry-conditioned multi-view albedo and metallic-roughness synthesis.",
+    "authors": "Yajie Bao, Jiaye Fu, Youtian Lin, Shuang Wu, Jiachen Qian, Feihu Zhang, Xun Cao, Yao Yao",
+    "year": 2026,
+    "publication": "ACM Transactions on Graphics 45(6), SIGGRAPH Asia 2026; reviewed arXiv v1",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "PBR material generation",
+      "Texture synthesis",
+      "3D assets",
+      "Material consistency"
+    ],
+    "url": "https://arxiv.org/abs/2611.07354v1",
+    "arxivId": "2611.07354",
+    "doi": "10.1145/3842521",
+    "pdfUrl": "https://arxiv.org/pdf/2611.07354v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv manuscript",
+        "url": "https://arxiv.org/abs/2611.07354v1"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1145/3842521"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned method, results and limitations",
+        "url": "https://arxiv.org/html/2611.07354v1"
+      }
+    ],
+    "classification": "Sections 3–7 harmonize material definitions across datasets, generate geometry-conditioned albedo, then metallic and roughness from that representation. Table 2 reports FID 121.25 and LPIPS 0.1612, with 40+12 seconds for the reported stages; these image metrics do not establish physical truth. Human dataset screening introduces bias and artist-created materials give relative consistency, not measured reflectance. Later repository Turbo variants are separate from paper results.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author-released repository",
+          "url": "https://github.com/DreamTechAI/MIKU",
+          "kind": "partial",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0 for newly authored code; separate third-party terms",
+            "url": "https://github.com/DreamTechAI/MIKU/blob/2452f64d63a3b6e3051e4a61b17d888d0781dfd5/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://dreamtechai.github.io/MIKU/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Reviewed versioned metadata",
+          "url": "https://arxiv.org/abs/2611.07354v1"
+        },
+        {
+          "label": "Reviewed versioned manuscript",
+          "url": "https://arxiv.org/html/2611.07354v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://dreamtechai.github.io/MIKU/"
+        },
+        {
+          "label": "Pinned README.md",
+          "url": "https://github.com/DreamTechAI/MIKU/blob/2452f64d63a3b6e3051e4a61b17d888d0781dfd5/README.md"
+        },
+        {
+          "label": "Pinned LICENSE",
+          "url": "https://github.com/DreamTechAI/MIKU/blob/2452f64d63a3b6e3051e4a61b17d888d0781dfd5/LICENSE"
+        },
+        {
+          "label": "Pinned NOTICE",
+          "url": "https://github.com/DreamTechAI/MIKU/blob/2452f64d63a3b6e3051e4a61b17d888d0781dfd5/NOTICE"
+        },
+        {
+          "label": "Pinned infer_miku.py",
+          "url": "https://github.com/DreamTechAI/MIKU/blob/2452f64d63a3b6e3051e4a61b17d888d0781dfd5/infer_miku.py"
+        },
+        {
+          "label": "Pinned THIRD_PARTY_NOTICES.md",
+          "url": "https://github.com/DreamTechAI/MIKU/blob/2452f64d63a3b6e3051e4a61b17d888d0781dfd5/THIRD_PARTY_NOTICES.md"
+        }
+      ],
+      "notes": [
+        "Preprint CC BY-NC-ND 4.0. Pinned inference entrypoint, Apache-2.0 and NOTICE limit grant to newly authored code; prior MaterialMVP components and retained upstream code keep their original notices, no clean-room claim. README links weights and dataset, not downloaded or separately rights-verified. No model, media, assets, package, inference or generation run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2605-30925",
+    "title": "MultiAct: Text-to-Motion Generation from Composite Text via Tailored Attention Guidance",
+    "description": "Inference-time attention guidance for simultaneous actions in text-conditioned character motion.",
+    "authors": "Nathan Sala, Ofir Abramovich, Ariel Shamir, Daniel Cohen-Or, Andreas Aristidou, Sigal Raab",
+    "year": 2026,
+    "publication": "SIGGRAPH 2026 Conference; reviewed arXiv v1",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Character animation",
+      "Text-to-motion",
+      "Diffusion guidance",
+      "Compositional motion"
+    ],
+    "url": "https://arxiv.org/abs/2605.30925v1",
+    "arxivId": "2605.30925",
+    "pdfUrl": "https://arxiv.org/pdf/2605.30925v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv manuscript",
+        "url": "https://arxiv.org/abs/2605.30925v1"
+      },
+      {
+        "label": "Author project page",
+        "url": "https://natsala13.github.io/multiact.github.io/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Reviewed method, results and limitations",
+        "url": "https://arxiv.org/html/2605.30925v1"
+      }
+    ],
+    "classification": "Sections 3–6 adjust cross-attention by prompt-specific token, layer and denoising interval on a frozen motion generator. Table 1 reports dual multimodal distance 85.16 for test-time scaling, versus 110.64 for the backbone; the authors report roughly six times backbone runtime with scaling. Guidance inherits backbone artifacts and token choice can fail. The linked code is source-reviewed, not a reproduced evaluation.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author-released repository",
+          "url": "https://github.com/natsala13/multiact",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/natsala13/multiact/blob/5cadda7382fe35ea43cfee1840a1e6952a921dab/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://natsala13.github.io/multiact.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Reviewed versioned manuscript",
+          "url": "https://arxiv.org/html/2605.30925v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://natsala13.github.io/multiact.github.io/"
+        },
+        {
+          "label": "Pinned README.md",
+          "url": "https://github.com/natsala13/multiact/blob/5cadda7382fe35ea43cfee1840a1e6952a921dab/README.md"
+        },
+        {
+          "label": "Pinned LICENSE",
+          "url": "https://github.com/natsala13/multiact/blob/5cadda7382fe35ea43cfee1840a1e6952a921dab/LICENSE"
+        },
+        {
+          "label": "Pinned tests/simple_generation.py",
+          "url": "https://github.com/natsala13/multiact/blob/5cadda7382fe35ea43cfee1840a1e6952a921dab/tests/simple_generation.py"
+        }
+      ],
+      "notes": [
+        "MIT source notice credits Guy Tevet; backbone, SMPL, evaluator assets and checkpoints have independent terms. Pinned CLI imports real generation and diffusion implementation; README documents CUDA and manually supplied checkpoints, not an independently validated complete ParamGate reproduction. No weights, data, videos, audio or runtime accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2609-05415",
+    "title": "UniMate: One Unified Model to Animate Diverse Skeletons",
+    "description": "Topology-aware text-conditioned motion diffusion for heterogeneous rigged characters.",
+    "authors": "Linzhan Mou, Jiahui Lei, Zhiyang Dou, Chenyue Cai, Chaoyue Song, Adam Finkelstein, Szymon Rusinkiewicz",
+    "year": 2026,
+    "publication": "SIGGRAPH Asia 2026; reviewed arXiv v1",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Character animation",
+      "Skeletal topology",
+      "Motion generation",
+      "Animation editing"
+    ],
+    "url": "https://arxiv.org/abs/2609.05415v1",
+    "arxivId": "2609.05415",
+    "pdfUrl": "https://arxiv.org/pdf/2609.05415v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv manuscript",
+        "url": "https://arxiv.org/abs/2609.05415v1"
+      },
+      {
+        "label": "Author project page",
+        "url": "https://linzhanmou.com/unimate/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Reviewed method, results and limitations",
+        "url": "https://arxiv.org/html/2609.05415v1"
+      }
+    ],
+    "classification": "Sections 3–6 combine graph relations, spectral positional encoding and global rest-pose conditioning. The v1 paper reports 13,006 motion sequences and Table 1 FID 0.757 versus 2.711 for AnyTop. Rare morphologies remain challenging; Appendix E.5 reports a skating ratio of 0.107 before and 0.023 after foot locking on 20 held-out legged skeletons, not all morphologies. Later repository dataset counts differ from the manuscript.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author-released repository",
+          "url": "https://github.com/Friedrich-M/UniMate",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/Friedrich-M/UniMate/blob/b78c7807df7cf4231d4e67f8d0ece29c5e11025b/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://linzhanmou.com/unimate/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Reviewed versioned manuscript",
+          "url": "https://arxiv.org/html/2609.05415v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://linzhanmou.com/unimate/"
+        },
+        {
+          "label": "Pinned README.md",
+          "url": "https://github.com/Friedrich-M/UniMate/blob/b78c7807df7cf4231d4e67f8d0ece29c5e11025b/README.md"
+        },
+        {
+          "label": "Pinned LICENSE",
+          "url": "https://github.com/Friedrich-M/UniMate/blob/b78c7807df7cf4231d4e67f8d0ece29c5e11025b/LICENSE"
+        },
+        {
+          "label": "Pinned unimate/inference/sample.py",
+          "url": "https://github.com/Friedrich-M/UniMate/blob/b78c7807df7cf4231d4e67f8d0ece29c5e11025b/unimate/inference/sample.py"
+        }
+      ],
+      "notes": [
+        "MIT code notice; actual pinned sampler imports generation, model and asset modules. The README lists 13,769 clips and explicitly withholds commercial Truebones motions and meshes from processed distribution. No model, data, protected interactive models, video, audio, or runtime accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2502-17327",
+    "title": "AnyTop: Character Animation Diffusion with Any Topology",
+    "description": "Skeleton-conditioned generative animation using graph-aware joint and temporal attention.",
+    "authors": "Inbar Gat, Sigal Raab, Guy Tevet, Yuval Reshef, Amit H. Bermano, Daniel Cohen-Or",
+    "year": 2025,
+    "publication": "SIGGRAPH 2025 Conference; reviewed arXiv v2",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Character animation",
+      "Skeletal topology",
+      "Diffusion models",
+      "Motion editing"
+    ],
+    "url": "https://arxiv.org/abs/2502.17327v2",
+    "arxivId": "2502.17327",
+    "pdfUrl": "https://arxiv.org/pdf/2502.17327v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv manuscript",
+        "url": "https://arxiv.org/abs/2502.17327v2"
+      },
+      {
+        "label": "Author project page",
+        "url": "https://anytop2025.github.io/Anytop-page/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Reviewed method, results and limitations",
+        "url": "https://arxiv.org/html/2502.17327v2"
+      }
+    ],
+    "classification": "Sections 3–7 embed rest-pose, graph distance and joint names in skeletal and temporal attention; the model learns across distinct kinematic structures. Table 2 reports unseen coverage of 88.69 for crab, 43.90 for centipede and 16.47 for cobra as distribution distance increases. Authors note residual dataset artifacts and costly quadratic joint augmentation; full text-conditioned control is future work.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author-released repository",
+          "url": "https://github.com/Anytop2025/Anytop",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/Anytop2025/Anytop/blob/e780d1575ca0121f29bb53821b309cf564156a95/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://anytop2025.github.io/Anytop-page/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Reviewed versioned manuscript",
+          "url": "https://arxiv.org/html/2502.17327v2"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://anytop2025.github.io/Anytop-page/"
+        },
+        {
+          "label": "Pinned LICENSE",
+          "url": "https://github.com/Anytop2025/Anytop/blob/e780d1575ca0121f29bb53821b309cf564156a95/LICENSE"
+        },
+        {
+          "label": "Pinned sample/generate.py",
+          "url": "https://github.com/Anytop2025/Anytop/blob/e780d1575ca0121f29bb53821b309cf564156a95/sample/generate.py"
+        }
+      ],
+      "notes": [
+        "MIT code notice credits Guy Tevet; actual pinned sample loads a conditioned diffusion model and recovers animation. Authors explicitly withhold processed Truebones Zoo data pending licensing clarification; commercial assets and model terms are separate. No weights, data, video, audio or runtime accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-latentdance-2026",
+    "title": "LatentDance: Towards Realistic and Dynamic Character Animation via Identity-Aware Motion Representation",
+    "description": "Pose-guided image-to-video character animation using appearance-aware latent motion guidance.",
+    "authors": "Yixin Yang, Yeying Jin, Jiawei Zhang, Long Sun, Xu Cheng, Jinshan Pan",
+    "year": 2026,
+    "publication": "SIGGRAPH Asia 2026 (accepted per author; author's manuscript)",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Image-to-video",
+      "Pose guidance",
+      "Appearance consistency"
+    ],
+    "url": "https://yyang181.github.io/LatentDance/",
+    "pdfUrl": "https://yyang181.github.io/LatentDance/assets/paper/LatentDance_paper.pdf",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author project page",
+        "url": "https://yyang181.github.io/LatentDance/"
+      },
+      {
+        "label": "Author manuscript",
+        "url": "https://yyang181.github.io/LatentDance/assets/paper/LatentDance_paper.pdf"
+      },
+      {
+        "label": "Author publication list",
+        "url": "https://yyang181.github.io/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–5 and Appendix E–F",
+        "url": "https://yyang181.github.io/LatentDance/assets/paper/LatentDance_paper.pdf"
+      }
+    ],
+    "classification": "The paper models reference-frame features under pose control, combines pseudo-latent completion with appearance preservation, and outputs video rather than editable skeletal clips. Table 1 reports FVD 228.159/401.809 on TikTok/Cartoon versus 289.987/415.736 for One-to-All; other metrics are mixed. Appendix E–F notes long-horizon drift, 14B-model computational costs, consent and usage rights. Not a real-time game rigging system.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author-released inference implementation",
+          "url": "https://github.com/yyang181/LatentDance",
+          "kind": "partial",
+          "license": {
+            "status": "open-source",
+            "name": "Apache-2.0",
+            "url": "https://github.com/yyang181/LatentDance/blob/f9bf7aabcac008c053a5419079dba162a50df4b0/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://yyang181.github.io/LatentDance/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Author PDF",
+          "url": "https://yyang181.github.io/LatentDance/assets/paper/LatentDance_paper.pdf"
+        },
+        {
+          "label": "Author publication list",
+          "url": "https://yyang181.github.io/"
+        },
+        {
+          "label": "Pinned README.md",
+          "url": "https://github.com/yyang181/LatentDance/blob/f9bf7aabcac008c053a5419079dba162a50df4b0/README.md"
+        },
+        {
+          "label": "Pinned LICENSE",
+          "url": "https://github.com/yyang181/LatentDance/blob/f9bf7aabcac008c053a5419079dba162a50df4b0/LICENSE"
+        },
+        {
+          "label": "Pinned pyproject.toml",
+          "url": "https://github.com/yyang181/LatentDance/blob/f9bf7aabcac008c053a5419079dba162a50df4b0/pyproject.toml"
+        },
+        {
+          "label": "Pinned demo.py",
+          "url": "https://github.com/yyang181/LatentDance/blob/f9bf7aabcac008c053a5419079dba162a50df4b0/demo.py"
+        },
+        {
+          "label": "Pinned scripts/test_batch.py",
+          "url": "https://github.com/yyang181/LatentDance/blob/f9bf7aabcac008c053a5419079dba162a50df4b0/scripts/test_batch.py"
+        }
+      ],
+      "notes": [
+        "Author-released inference code and local demo are Apache-2.0; author README lists training code as pending and separately requires Wan2.2, DiffSynth-Studio, xDiT/xFuser and other terms. Only authorized identities and motions, and disclose synthetic output where needed. No model/checkpoints, video, audio, dataset, identities or runtime accessed; no metric reproduced. Exact publication DOI/arXiv ID not confirmed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2606-22445",
+    "title": "DreamUV: Unwrap Artist-like UV by End-to-End Flow Matching",
+    "description": "Mesh-conditioned flow matching to generate artist-style UV layouts on pre-cut mesh charts.",
+    "authors": "Quanyuan Ruan, Jiabao Lei, Xingyi Du, Xifeng Gao",
+    "year": 2026,
+    "publication": "arXiv preprint; reviewed v1",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "UV unwrapping",
+      "Mesh parameterization",
+      "Flow matching",
+      "3D asset authoring"
+    ],
+    "url": "https://arxiv.org/abs/2606.22445v1",
+    "arxivId": "2606.22445",
+    "pdfUrl": "https://arxiv.org/pdf/2606.22445v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv manuscript",
+        "url": "https://arxiv.org/abs/2606.22445v1"
+      },
+      {
+        "label": "Coauthor publication index",
+        "url": "https://duxingyi-charles.github.io/publication/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–5, Tables 1–2, artist study",
+        "url": "https://arxiv.org/html/2606.22445v1"
+      }
+    ],
+    "classification": "The model operates on pre-cut charts, emphasizes seam geometry and learns artist-authored layouts. Table 2 reports packing-utilization proxy 0.7449 for the base model versus ABF++ 0.4880, with conformal distortion 7.2607 versus 1.0517, illustrating a trade-off. A blind comparison with 12 artists reported 69.2–95.8% preference across four baselines. The method does not select seams or perform UV packing.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Versioned paper full text",
+          "url": "https://arxiv.org/html/2606.22445v1"
+        },
+        {
+          "label": "Versioned arXiv metadata",
+          "url": "https://arxiv.org/abs/2606.22445v1"
+        },
+        {
+          "label": "Coauthor publication index",
+          "url": "https://duxingyi-charles.github.io/publication/"
+        }
+      ],
+      "notes": [
+        "Manuscript CC BY 4.0, but no matching author-linked implementation or model was confirmed. An older Blender add-on with the same name is unrelated and not linked. No dataset, model, asset, runtime or experiment accessed; reported preference and distortion are author results only."
+      ]
+    }
   }
 ]

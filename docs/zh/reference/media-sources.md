@@ -4,6 +4,15 @@
 
 预览保留源画面的所有部分，包括原始游戏界面和输入/输出对比标签。六个主要片段仅经过片段选取、等比例缩放、帧率标准化（最高 30 fps）、H.264 编码、移除音轨，以及首帧 WebP 封面编码处理。方形画面和宽幅对比画面采用低调的衬底，而非裁切内容。下方图库在可行时使用原生画面比例。移动端对比变体还会按下文说明重新排列两个完整的源面板；不会裁剪、替换或生成任何场景内容。
 
+## 游戏截图：作者截图，1 月 1 日：3 款游戏
+
+作者公开截图与云端游戏捕获分开记录，不暗示一般复用权利。
+
+- Mundovox：[来源](https://voxelguy.itch.io/mundovox)，[原图](https://img.itch.zone/aW1hZ2UvNTUxNjEwNi8zMzk0MzgwMC5qcGc=/original/zFQVtG.jpg)，审阅日期 2027-01-01。作者公开的真实游戏截图，版权归原权利人，不扩大复用许可；未独立运行、安装或获取音视频。原比例置入 1280×720 WebP，不裁切。[WebP 预览](../../../website/public/media/learning/mundovox-voxelguy.webp)。原图 SHA-256 `1af0f069d8a5f2b0207a8f736df270e955ffbcecc548489a1a3b7c7c83aa911f`；帧 SHA-256 `0fc763a6ac0b7a7e722ca7c226b632e5a3c145e9a79aa4c77b88a93407c5e67f`。 作者：voxelguy。
+- Shine Quest：[来源](https://samuraimotors.itch.io/shine-quest)，[原图](https://img.itch.zone/aW1hZ2UvNTc4MTQ0OC8zNTE1NzQ1Ni5wbmc=/original/oLzLl9.png)，审阅日期 2027-01-01。作者公开的真实游戏截图，版权归原权利人，不扩大复用许可；未独立运行、安装或获取音视频。原比例置入 1280×720 WebP，不裁切。[WebP 预览](../../../website/public/media/learning/shine-quest-samuraimotors.webp)。原图 SHA-256 `072ee0e17563194f06632c58ea1ebd4eb66641ac988b7af60c8fe5ca6d5533a7`；帧 SHA-256 `6c9dd9d637ee09d0598ac886088335425d9dbe4043691f0dd92ba8f562bbe4e3`。 作者署名：Three.js r147 MIT；MakeHuman 社区 CC0 基础人体、皮肤、头发和衣物（Polo 衫 Namuhekam，工装裤 Cortu，布鞋 MargaretToigo）；Google Fonts SIL OFL（Cinzel、Zen Kaku Gothic New、Kantumruy Pro、Shojumaru）；Blender 与 MPFB。作者称标志、车辆图案与参考照片属于其团队。素材许可独立。 作者：samuraimotors (SAMURAI MOTORS)。
+- Parade Clash：[来源](https://shaden-xa.itch.io/parade-clash)，[原图](https://img.itch.zone/aW1hZ2UvNTM1NjE3Ni8zMjIyMTQ4MS5qcGc=/original/QNqh7A.jpg)，审阅日期 2027-01-01。作者公开的真实游戏截图，版权归原权利人，不扩大复用许可；未独立运行、安装或获取音视频。原比例置入 1280×720 WebP，不裁切。[WebP 预览](../../../website/public/media/learning/parade-clash-shaden-xa.webp)。原图 SHA-256 `9f3537a6bb4f61d156f4f5daff9c3e1fd78d83cfab5448aca896c82e97843bfa`；帧 SHA-256 `6020b03e63842195242063dee5de2937e66ff940c0586232285548259da88fef`。 作者：Shaden_Xa。
+
+
 ## 游戏截图：作者截图，1 月 1 日：9 款游戏
 
 作者公开截图与云端游戏捕获分开记录，不暗示一般复用权利。

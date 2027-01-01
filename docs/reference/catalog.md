@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1104 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1120 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -29,9 +29,9 @@ This catalog lists **1104 resources** across game engines, assets, coding agents
 - [2. Engine & creation MCP servers](#engine-mcp) — 19 resources
 - [3. Engines & rendering](#engines) — 170 resources
 - [4. 2D art & sprites](#2d) — 351 resources
-- [5. 3D assets & animation](#3d) — 263 resources
+- [5. 3D assets & animation](#3d) — 265 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 207 resources
+- [7. Game creation & design](#production) — 221 resources
 - [8. Publishing](#publishing) — 28 resources
 
 <a id="agents"></a>
@@ -5442,6 +5442,8 @@ Tags: `Procedural generation` · `Blender` · `Synthetic data` · `Scenes`. Sour
 | [PennyBuff](https://github.com/FaeMesh1/PennyBuff) · 2026 | An agent skill and local prompt-review toolkit for 3D object, building, and environment briefs. | Tools & platforms | Planning / Assets / Scenes |
 | [Game Visuals Skill](https://github.com/EnisAy35/game-visuals-skill) · 2027 | A visual-production skill for selecting fitting art techniques and reviewing gameplay-camera readability. | Tools & platforms | Assets / Scenes / Testing |
 | [Mesh Wizard](https://github.com/millZach/Mesh-Wizard) · 2026 | A Blender character and prop review skill with reference alignment and exported animation intersection checks. | Tools & platforms | Assets / Scenes / Testing |
+| [Blender AI Plugin (Proyecto 26)](https://github.com/proyecto26/blender-ai-plugin) · 2026 | Blender MCP production skills with mesh validation and engine-oriented export guidance. | Tools & platforms | Assets / Scenes / Testing |
+| [Blender Skill (Littleworker)](https://github.com/spacemoonfly/blenderskill) · 2026 | Documentation-first Blender workflow skill for preparing and exporting 3D game assets. | Tools & platforms | Assets / Scenes / Testing |
 | [Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets) | Builds reusable stylized 3D assets with Godot geometry and validation workflows. | Tools & platforms | Assets / Scenes / Testing |
 
 <details>
@@ -5500,6 +5502,18 @@ Tags: `Visual direction` · `Unity` · `Blender` · `Agent skills`. Source revie
 Pinned MIT skill and Python helpers examine reference alignment and approximate mesh intersections across sampled poses. The author reports small blind model-judge comparisons, slower builds, mixed creature outcomes and no game-engine tests; sampling and excluded small parts cannot certify collision-free animation. Base head and hand assets derive from Blender Studio Human Base Meshes (CC0), thumb poses from Stewart Smith's handy.js (MIT; retain its notice). No models, media, install, render or tests were run.
 
 Tags: `Blender` · `Mesh review` · `Character rigging` · `Agent skills`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/millZach/Mesh-Wizard/tree/4aa3078fbbb62019cfe20c0deb02bda7c43cf436) · [Pinned README.md](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/README.md) · [Pinned LICENSE](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/LICENSE) · [Pinned SKILL.md](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/SKILL.md) · [Pinned scripts/clip_check.py](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/scripts/clip_check.py) · [Pinned scripts/line_up.py](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/scripts/line_up.py) · [Pinned hands/LICENSE.handy](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/hands/LICENSE.handy)
+
+**[Blender AI Plugin (Proyecto 26)](https://github.com/proyecto26/blender-ai-plugin)**
+
+Pinned read-only Blender validator distinguishes PASS, WARN, FAIL and NOT_CHECKED, checking geometry, UVs, materials and budgets; export skill requires an asset gate before format selection and engine verification. The official Blender Lab MCP add-on and Blender installation are separate dependencies. The author reports script tests; no Blender process, asset, image, audio, installation or independent test was accessed.
+
+Tags: `Blender` · `Mesh validation` · `Export` · `MCP`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/proyecto26/blender-ai-plugin/tree/2075bdaec0cf5e788dc2be07b5f1d6c1b8e054be) · [Pinned README.md](https://github.com/proyecto26/blender-ai-plugin/blob/2075bdaec0cf5e788dc2be07b5f1d6c1b8e054be/README.md) · [Pinned LICENSE](https://github.com/proyecto26/blender-ai-plugin/blob/2075bdaec0cf5e788dc2be07b5f1d6c1b8e054be/LICENSE) · [Pinned validate_asset.py](https://github.com/proyecto26/blender-ai-plugin/blob/2075bdaec0cf5e788dc2be07b5f1d6c1b8e054be/skills/blender-mcp-workflow/scripts/validate_asset.py) · [Pinned SKILL.md](https://github.com/proyecto26/blender-ai-plugin/blob/2075bdaec0cf5e788dc2be07b5f1d6c1b8e054be/skills/export-pipeline/SKILL.md)
+
+**[Blender Skill (Littleworker)](https://github.com/spacemoonfly/blenderskill)**
+
+Pinned skill prioritizes the official Blender manual and developer handbook; asset reference describes collections, pivots, deliberate transform application and post-export hierarchy check. It assumes a separately installed Blender/Godot MCP workflow rather than supplying an engine or validated export. No scene, file export, media, plugin or runtime accessed.
+
+Tags: `Blender` · `Asset pipeline` · `Documentation` · `Export`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/spacemoonfly/blenderskill/tree/9cf9f0986a15ab904d73dcfba924fc82b89eb761) · [Pinned README.md](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/README.md) · [Pinned LICENSE](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/LICENSE) · [Pinned SKILL.md](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/SKILL.md) · [Pinned asset-workflow-3d.md](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/references/asset-workflow-3d.md)
 
 **[Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets)**
 
@@ -8091,6 +8105,8 @@ Tags: `Browser games` · `Game Skill` · `Browser feedback` · `GameCoder-27B`. 
 | [Alan Studios Framework](https://github.com/oalanicolas/alanstudio-framework) · 2026 | An engine-independent AI game-development harness for project discovery, milestone evidence, iteration and human playtest feedback. | Tools & platforms | Planning / Coding / Scenes / Testing |
 | [Trinkle](https://github.com/CoreSheep/trinkle) · 2026 | A multi-agent heuristic policy experiment framework with simulator-owned scoring and separated training, confirmation, validation and test stages. | Tools & platforms | Planning / Coding / Testing |
 | [3D Game Kit](https://github.com/Yadavbalbir/3d-game-kit) · 2026 | A browser game starter that turns public map data into a configurable 3D walking and driving environment. | Tools & platforms | Planning / Coding / Scenes |
+| [Game Dev Studio (toilanguyen2910)](https://github.com/toilanguyen2910/game-dev-studio) · 2026 | Reusable game-development roles, skill templates and hypothesis-driven prototype workflows. | Tools & platforms | Planning / Coding / Scenes / Testing |
+| [SceNoCo Three](https://github.com/RomaRogov/scenoco-three) · 2026 | Unity-style three.js scene and behaviour framework with TypeScript and deterministic test APIs. | Tools & platforms | Planning / Coding / Scenes / Testing |
 | [Nakama](https://heroiclabs.com/docs/nakama/) | Add accounts, matchmaking, persistent player data, and multiplayer sessions to a game. | Tools & platforms | Coding / Testing / Shipping |
 
 <details>
@@ -8137,6 +8153,18 @@ Tags: `Agent framework` · `Policy evaluation` · `Game AI` · `Source review`. 
 Pinned MIT starter, package and map conversion source support a local Three.js scene from OpenStreetMap features alongside typical or invented height, appearance and ground details. Author notes flat ground and offline-published single-player scope; maps retain ODbL and OpenStreetMap attribution, and Microsoft Rocketbox characters and Three.js retain their own terms. The visual output is not a survey or official place representation. No map request, city, runtime, artwork, audio or publication was performed.
 
 Tags: `Three.js` · `Procedural maps` · `Source review` · `Agent workflow`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/Yadavbalbir/3d-game-kit/tree/bad896001a25b2a32571ecf8aa14fdce0584b615) · [Pinned README.md](https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/README.md) · [Pinned LICENSE](https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/LICENSE) · [Pinned package.json](https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/package.json) · [Pinned CLAUDE.md](https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/CLAUDE.md) · [Pinned tools/make-map.mjs](https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/tools/make-map.mjs) · [Pinned public/licenses.txt](https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/public/licenses.txt)
+
+**[Game Dev Studio (toilanguyen2910)](https://github.com/toilanguyen2910/game-dev-studio)**
+
+Pinned prototype skill frames a bounded mechanic question, exit criteria and later iteration decisions. The repository validator checks required directories and skill metadata, not actual playability; engine templates and documented platform support are not equivalent to independently tested builds. Source review only; no install, external agent, engine or script execution.
+
+Tags: `Game design` · `Prototype` · `Agent workflow` · `Templates`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/toilanguyen2910/game-dev-studio/tree/df8c5490149456b5ed329c7f73b61ca5ac9110aa) · [Pinned README.md](https://github.com/toilanguyen2910/game-dev-studio/blob/df8c5490149456b5ed329c7f73b61ca5ac9110aa/README.md) · [Pinned LICENSE](https://github.com/toilanguyen2910/game-dev-studio/blob/df8c5490149456b5ed329c7f73b61ca5ac9110aa/LICENSE) · [Pinned SKILL.md](https://github.com/toilanguyen2910/game-dev-studio/blob/df8c5490149456b5ed329c7f73b61ca5ac9110aa/skills/prototype/SKILL.md) · [Pinned validate.sh](https://github.com/toilanguyen2910/game-dev-studio/blob/df8c5490149456b5ed329c7f73b61ca5ac9110aa/scripts/validate.sh)
+
+**[SceNoCo Three](https://github.com/RomaRogov/scenoco-three)**
+
+Pinned core exports play, simulate, behaviours and runtime helpers; tests documentation describes fixed-step browser-free simulation, game-state queries and explicit browser interaction. Core uses a shared kernel and three.js peer dependency; editor and engine export claims are not independently tested. No game examples, asset, audio or model accessed or runtime executed.
+
+Tags: `Three.js` · `Testing` · `Game framework` · `TypeScript`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/RomaRogov/scenoco-three/tree/b3e893a7687a77308e328b6ab616201576b7a67d) · [Pinned README.md](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/README.md) · [Pinned LICENSE](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/LICENSE) · [Pinned package.json](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/packages/core/package.json) · [Pinned index.ts](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/packages/core/src/index.ts) · [Pinned TESTING.md](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/packages/core/TESTING.md) · [Pinned SKILL.md](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/skills/scenoco-game/SKILL.md)
 
 **[Nakama](https://heroiclabs.com/docs/nakama/)**
 
@@ -8186,6 +8214,13 @@ Tags: `Multiplayer` · `Game backend` · `Matchmaking` · `Player data`. Source 
 | [Game Craft Skills](https://github.com/HYPERPASTA/game-craft-skills) · 2026 | A modular game-development skill collection with local frame-time and glTF inspection helpers. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing |
 | [Gameplay Tuning](https://github.com/shengyang998/gameplay-tuning) · 2026 | A mechanics-review skill emphasizing subtraction, explicit time domains, retry state and evidence labels. | Tools & platforms | Planning / Coding / Testing |
 | [Game Design Agent Skills](https://github.com/qiuaoru-coder/game-design-agent-skills) · 2026 | A two-step game ideation and design-review skill set for turning a concept into testable gameplay. | Tools & platforms | Planning / Testing |
+| [Godot AI Skills (HBilal)](https://github.com/hbilal9/godot-ai-skills) · 2026 | Godot 4.6 specialist skill collection with a director and viewport-based release QA. | Tools & platforms | Planning / Coding / Scenes / Testing / Shipping |
+| [Setcode Gamedev Skills](https://github.com/setcodes/gamedev-skills) · 2026 | Engine-neutral design, Godot implementation and Blender asset optimization skills. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing |
+| [GameDev Agent Skills (twglhk)](https://github.com/twglhk/gamedev-agent-skills) · 2026 | Gameplay, Godot and Blender animation workflows derived from a solo game project. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing |
+| [AI Game Dev Plugin (IvanMurzak)](https://github.com/ivanmurzak/ai-game-dev-plugin) · 2026 | Cross-engine agent setup runbooks for connecting Unity, Godot and Unreal projects to AI Game Developer. | Tools & platforms | Coding / Scenes / Testing |
+| [PlayDrop Agent Plugin](https://github.com/playdrop-ai/playdrop-plugin) · 2026 | Agent plugin and remote connection instructions for private browser-game testing and publication. | Tools & platforms | Testing / Shipping |
+| [AlterLab GameForge](https://github.com/AlterLab-IEU/AlterLab_GameForge) · 2026 | Game development skill collection with hypothesis-driven prototypes and release-separated game testing hooks. | Tools & platforms | Planning / Coding / Scenes / Testing |
+| [Godot Engine Skill (VTSTech)](https://github.com/VTSTech/skills) · 2026 | Standalone Godot 4 game-development reference skill within a broader agent skill repository. | Tools & platforms | Planning / Coding / Scenes / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -8409,6 +8444,48 @@ Tags: `Game design` · `Mechanic interaction` · `Player agency` · `Agent skill
 Pinned MIT mechanism designer and reality-check skills organize state changes, repeatable loops, linked systems and a low-cost prototype, then separate assumptions from evidence and identify decisive playtest signals. The shadow-rotation worked example explicitly is illustrative, with no prototype or playtest result claimed. No agent installation, prototype, game, image or test was run.
 
 Tags: `Game design` · `Prototype planning` · `Design review` · `Agent skills`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/qiuaoru-coder/game-design-agent-skills/tree/29e8c759ca26c6bd4f337744b647dc728bf322b6) · [Pinned README.md](https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/README.md) · [Pinned LICENSE](https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/LICENSE) · [Pinned gameplay-mechanism-designer/SKILL.md](https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/gameplay-mechanism-designer/SKILL.md) · [Pinned game-design-reality-check/SKILL.md](https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/game-design-reality-check/SKILL.md) · [Pinned examples/shadow-rotation-prototype.md](https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/examples/shadow-rotation-prototype.md)
+
+**[Godot AI Skills (HBilal)](https://github.com/hbilal9/godot-ai-skills)**
+
+Pinned director routes gameplay and presentation work to reusable skill files, while the QA skill describes release checks and the Python wrapper evaluates a packaged capture report and engine errors. It explicitly requires a real display/GPU for nonblank viewport evidence; a dummy headless renderer is not visual verification. Source reviewed only; no assets, engine, credentials or runtime accessed.
+
+Tags: `Godot` · `Agent skills` · `Viewport QA` · `Release workflow`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/hbilal9/godot-ai-skills/tree/4770a8baf392bbf0437536e23e3701f66f659d7c) · [Pinned README.md](https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/README.md) · [Pinned LICENSE](https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/LICENSE) · [Pinned SKILL.md](https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/skills/godot-game-director/SKILL.md) · [Pinned SKILL.md](https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/skills/godot-qa-release/SKILL.md) · [Pinned inspect_godot_viewport.py](https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/skills/godot-qa-release/scripts/inspect_godot_viewport.py)
+
+**[Setcode Gamedev Skills](https://github.com/setcodes/gamedev-skills)**
+
+Pinned Godot workflow checks project engine version before editing and ties changes to observable player behavior; Blender skill describes live MCP-assisted rebuild, baking, rigging and FBX/GLB delivery. Blender integration depends on an external running add-on, and asset rights remain separate from the MIT instructions. No installation, asset generation, engine or MCP execution.
+
+Tags: `Godot` · `Blender` · `Game design` · `Asset optimization`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/setcodes/gamedev-skills/tree/096c224aa498a789fa99d476583029fcb9f538e1) · [Pinned README.md](https://github.com/setcodes/gamedev-skills/blob/096c224aa498a789fa99d476583029fcb9f538e1/README.md) · [Pinned LICENSE](https://github.com/setcodes/gamedev-skills/blob/096c224aa498a789fa99d476583029fcb9f538e1/LICENSE) · [Pinned SKILL.md](https://github.com/setcodes/gamedev-skills/blob/096c224aa498a789fa99d476583029fcb9f538e1/skills/godot-gamedev/SKILL.md) · [Pinned SKILL.md](https://github.com/setcodes/gamedev-skills/blob/096c224aa498a789fa99d476583029fcb9f538e1/skills/blender-game-assets/SKILL.md)
+
+**[GameDev Agent Skills (twglhk)](https://github.com/twglhk/gamedev-agent-skills)**
+
+Pinned Godot skill separates data and rule scripts, proposes headless deterministic fixtures and exported-build checks; Blender animation skill describes rebuildable scripts and visual review for rigs. The project-specific helpers and fixtures are assumptions to adapt, not bundled proof of another game's test success. No code or media executed; no audio, motion libraries or assets downloaded.
+
+Tags: `Godot` · `Animation` · `Testing` · `Agent skills`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/twglhk/gamedev-agent-skills/tree/1a6de03b29c204bb4244d023800b48285cc8394d) · [Pinned README.md](https://github.com/twglhk/gamedev-agent-skills/blob/1a6de03b29c204bb4244d023800b48285cc8394d/README.md) · [Pinned LICENSE](https://github.com/twglhk/gamedev-agent-skills/blob/1a6de03b29c204bb4244d023800b48285cc8394d/LICENSE) · [Pinned SKILL.md](https://github.com/twglhk/gamedev-agent-skills/blob/1a6de03b29c204bb4244d023800b48285cc8394d/skills/blender-anim/SKILL.md) · [Pinned SKILL.md](https://github.com/twglhk/gamedev-agent-skills/blob/1a6de03b29c204bb4244d023800b48285cc8394d/skills/godot-dev/SKILL.md)
+
+**[AI Game Dev Plugin (IvanMurzak)](https://github.com/ivanmurzak/ai-game-dev-plugin)**
+
+Pinned Unity and Godot skills describe the setup process for their separately distributed command-line clients and editor bridges; the Godot path specifies the .NET editor. An account at ai-game.dev and local editor access are required; this repository is the plugin/runbook package, not an independently reviewed provider server or a completed game. No account, credentials, installs, MCP registration, game or runtime accessed.
+
+Tags: `Unity` · `Godot` · `Unreal` · `Agent setup`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/ivanmurzak/ai-game-dev-plugin/tree/e4079bcd8dd0123588b7c02d72b076ec5e5e7762) · [Pinned README.md](https://github.com/ivanmurzak/ai-game-dev-plugin/blob/e4079bcd8dd0123588b7c02d72b076ec5e5e7762/README.md) · [Pinned LICENSE](https://github.com/ivanmurzak/ai-game-dev-plugin/blob/e4079bcd8dd0123588b7c02d72b076ec5e5e7762/LICENSE) · [Pinned SKILL.md](https://github.com/ivanmurzak/ai-game-dev-plugin/blob/e4079bcd8dd0123588b7c02d72b076ec5e5e7762/plugins/godot-mcp/skills/godot-game-dev/SKILL.md) · [Pinned SKILL.md](https://github.com/ivanmurzak/ai-game-dev-plugin/blob/e4079bcd8dd0123588b7c02d72b076ec5e5e7762/plugins/unity-mcp/skills/unity-game-dev/SKILL.md)
+
+**[PlayDrop Agent Plugin](https://github.com/playdrop-ai/playdrop-plugin)**
+
+Pinned MCP manifest references the provider's remote endpoint; the skill distinguishes local work, private testing, unlisted and public publishing and requires approval before uploads. The MIT package contains no server implementation or credentials; service authentication and separate terms are required. No account, network MCP, upload, publication, audio or runtime accessed.
+
+Tags: `Browser games` · `Publishing` · `Playtesting` · `Remote MCP`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/playdrop-ai/playdrop-plugin/tree/87b682b98826db35c62cfd1a74d1115f5c8fbdbb) · [Pinned README.md](https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/README.md) · [Pinned LICENSE](https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/LICENSE) · [Pinned mcp.json](https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/mcp.json) · [Pinned SKILL.md](https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/skills/playdrop-ai/SKILL.md)
+
+**[AlterLab GameForge](https://github.com/AlterLab-IEU/AlterLab_GameForge)**
+
+Pinned prototype workflow requires a falsifiable question and observed playtest decision; test-hook reference shows development-only hooks, deterministic seed, explicit time advancement and release-build separation. This is source guidance, not an engine or independently validated game test. No agent plugin installation, assets, runtime or tests executed.
+
+Tags: `Agent skills` · `Prototyping` · `Playtesting` · `Test hooks`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/AlterLab-IEU/AlterLab_GameForge/tree/7e42ca54b50f9a03a3fd78e1f55b370e67796e02) · [Pinned README.md](https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/README.md) · [Pinned LICENSE](https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/LICENSE) · [Pinned SKILL.md](https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/skills/workflows/game-prototype/SKILL.md) · [Pinned game-test-hooks.md](https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/skills/workflows/game-vibe-code/references/game-test-hooks.md)
+
+**[Godot Engine Skill (VTSTech)](https://github.com/VTSTech/skills)**
+
+Pinned game-specific skill covers project architecture, scenes, input, physics and development conventions. The surrounding repository also includes unrelated skills; this entry refers only to the Godot module. Markdown instructions are not a runnable engine or a verified project. No other skills installed, no editor, game or test executed.
+
+Tags: `Godot` · `Agent skills` · `Game architecture` · `Reference`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/VTSTech/skills/tree/029c965c57aca8bc2b713072b04e59c560d15e6a) · [Pinned README.md](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/README.md) · [Pinned LICENSE](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/LICENSE) · [Pinned SKILL.md](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/godot-engine/SKILL.md)
 
 </details>
 
@@ -8731,6 +8808,11 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [Unity Scene Preview Kit](https://github.com/Daixb5555/unity-scene-preview-kit) · 2027 | An editor-only Unity package for camera-rendered scene previews and opt-in local capture requests from coding assistants. | Tools & platforms | Scenes / Testing |
 | [Unreal Release Toolkit](https://github.com/PSIX95/unreal-release-toolkit) · 2027 | An Unreal release QA skill and offline helpers for candidate manifests, ZIP checks and evidence ledgers. | Tools & platforms | Coding / Testing / Shipping |
 | [GodotProof](https://github.com/Izios515/godotproof) · 2027 | A Godot 4 verification CLI, MCP server and skill for headless checks, PNG sanity tests and GLB audits. | Tools & platforms | Coding / Assets / Scenes / Testing |
+| [GladeKit MCP](https://github.com/glade-tool/glade-mcp) · 2026 | Local MCP editor bridge for Unity and Godot with editor-aware game-development tools. | Tools & platforms | Coding / Scenes / Testing / Shipping |
+| [Godot MCP Runtime (Erodenn)](https://github.com/Erodenn/godot-mcp-runtime) · 2026 | Temporary-bridge MCP toolset for Godot project editing, game-state inspection and runtime tests. | Tools & platforms | Coding / Scenes / Testing |
+| [Godot MCP (shin2344234)](https://github.com/shin2344234/godot-mcp) · 2026 | Godot editor and headless MCP bridge with scene editing and editor viewport capture. | Tools & platforms | Coding / Scenes / Testing |
+| [Godot MCP Toolkit (NPGameDev)](https://github.com/NPGameDev/godot-mcp-toolkit) · 2026 | Godot editor add-on that exposes project and runtime tools through a companion MCP bridge. | Tools & platforms | Coding / Scenes / Testing |
+| [Joshua Game Step MCP](https://github.com/tdotlab/joshua) · 2026 | MCP game-interaction harness for bounded input steps and visual observation across Windows and browser games. | Tools & platforms | Coding / Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -9311,6 +9393,36 @@ Tags: `Unreal Engine` · `Release QA` · `Artifact integrity` · `Source review`
 Pinned MIT alpha Python package includes log parsing with timeouts, a standard-library PNG decoder with luminance thresholds, GLB header/chunk inspection and a camera probe generator. Passing checks cannot prove gameplay, visual correctness, complete glTF conformance or absence of defects; test fixtures and camera probes are diagnostic only. Author includes synthetic fixture tests, not human playtests. No engine, package, screenshot, model or tests were run.
 
 Tags: `Godot` · `MCP` · `Asset verification` · `Source review`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/Izios515/godotproof/tree/93a352a13150d35e6aef09230e487c656408a20a) · [Pinned README.md](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/README.md) · [Pinned LICENSE](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/LICENSE) · [Pinned pyproject.toml](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/pyproject.toml) · [Pinned skill/SKILL.md](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/skill/SKILL.md) · [Pinned tests/test_godotproof.py](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/tests/test_godotproof.py) · [Pinned src/godotproof/cli.py](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/src/godotproof/cli.py) · [Pinned src/godotproof/image_qa.py](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/src/godotproof/image_qa.py) · [Pinned src/godotproof/glb_audit.py](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/src/godotproof/glb_audit.py) · [Pinned src/godotproof/diagnostics.py](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/src/godotproof/diagnostics.py)
+
+**[GladeKit MCP](https://github.com/glade-tool/glade-mcp)**
+
+Pinned Python package exposes stdio and optional local HTTP transport; the Godot editor plugin starts and stops a local WebSocket server with editor lifecycle. README describes both engine bridges and runtime observations, but tool counts and compatibility are author claims. Actual editor connection can read and modify a project and requires permission. No network editor, account, plugin, engine or runtime connected or executed.
+
+Tags: `MCP` · `Unity` · `Godot` · `Editor tooling`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/glade-tool/glade-mcp/tree/6758af5b28c53995dd4c7c926357444361a688a1) · [Pinned README.md](https://github.com/glade-tool/glade-mcp/blob/6758af5b28c53995dd4c7c926357444361a688a1/README.md) · [Pinned LICENSE](https://github.com/glade-tool/glade-mcp/blob/6758af5b28c53995dd4c7c926357444361a688a1/LICENSE) · [Pinned pyproject.toml](https://github.com/glade-tool/glade-mcp/blob/6758af5b28c53995dd4c7c926357444361a688a1/mcp-server/pyproject.toml) · [Pinned __init__.py](https://github.com/glade-tool/glade-mcp/blob/6758af5b28c53995dd4c7c926357444361a688a1/mcp-server/src/gladekit_mcp/__init__.py) · [Pinned plugin.cfg](https://github.com/glade-tool/glade-mcp/blob/6758af5b28c53995dd4c7c926357444361a688a1/godot-bridge/addons/com.gladekit.mcp-bridge/plugin.cfg) · [Pinned plugin.gd](https://github.com/glade-tool/glade-mcp/blob/6758af5b28c53995dd4c7c926357444361a688a1/godot-bridge/addons/com.gladekit.mcp-bridge/plugin.gd)
+
+**[Godot MCP Runtime (Erodenn)](https://github.com/Erodenn/godot-mcp-runtime)**
+
+Pinned TypeScript MCP entrypoint registers runtime, scene, render, profiler and validation tool groups. The author describes injecting and removing a temporary autoload, not an immutable project; display-dependent rendering and lifecycle caveats matter. No project, editor, package, game or runtime accessed or independently tested.
+
+Tags: `Godot` · `MCP` · `Runtime testing` · `Editor tooling`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/Erodenn/godot-mcp-runtime/tree/3b8a4f311d29f96af166632e710429d072a1f372) · [Pinned README.md](https://github.com/Erodenn/godot-mcp-runtime/blob/3b8a4f311d29f96af166632e710429d072a1f372/README.md) · [Pinned LICENSE](https://github.com/Erodenn/godot-mcp-runtime/blob/3b8a4f311d29f96af166632e710429d072a1f372/LICENSE) · [Pinned package.json](https://github.com/Erodenn/godot-mcp-runtime/blob/3b8a4f311d29f96af166632e710429d072a1f372/package.json) · [Pinned index.ts](https://github.com/Erodenn/godot-mcp-runtime/blob/3b8a4f311d29f96af166632e710429d072a1f372/src/index.ts) · [Pinned server.ts](https://github.com/Erodenn/godot-mcp-runtime/blob/3b8a4f311d29f96af166632e710429d072a1f372/src/server.ts)
+
+**[Godot MCP (shin2344234)](https://github.com/shin2344234/godot-mcp)**
+
+Pinned Node package describes editor and headless modes; actual GDScript viewport implementation distinguishes editor screens, retry-after-switch and last drawn texture. These captures are not proof of active gameplay, and real editor changes require authorization. No installer, editor, runtime, media or tests executed.
+
+Tags: `Godot` · `MCP` · `Viewport capture` · `Editor bridge`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/shin2344234/godot-mcp/tree/7a4cbad9babff3cd0e61809894f5272fe45c427f) · [Pinned README.md](https://github.com/shin2344234/godot-mcp/blob/7a4cbad9babff3cd0e61809894f5272fe45c427f/README.md) · [Pinned LICENSE](https://github.com/shin2344234/godot-mcp/blob/7a4cbad9babff3cd0e61809894f5272fe45c427f/LICENSE) · [Pinned package.json](https://github.com/shin2344234/godot-mcp/blob/7a4cbad9babff3cd0e61809894f5272fe45c427f/server/package.json) · [Pinned editor_view_ops.gd](https://github.com/shin2344234/godot-mcp/blob/7a4cbad9babff3cd0e61809894f5272fe45c427f/addons/godot_mcp/ops/editor_view_ops.gd)
+
+**[Godot MCP Toolkit (NPGameDev)](https://github.com/NPGameDev/godot-mcp-toolkit)**
+
+Pinned editor entrypoint wires plugin composition, onboarding, file safeguards, autoload registration and update lifecycle. The author's architecture distinguishes editor/runtime and signed updates; the companion npm bridge is separate, and update checks may contact GitHub. Compatibility and operation counts are author-reported. No addon, update, project, editor or runtime accessed.
+
+Tags: `Godot` · `MCP` · `Editor plugin` · `Runtime tools`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/NPGameDev/godot-mcp-toolkit/tree/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672) · [Pinned README.md](https://github.com/NPGameDev/godot-mcp-toolkit/blob/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672/README.md) · [Pinned LICENSE](https://github.com/NPGameDev/godot-mcp-toolkit/blob/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672/LICENSE) · [Pinned plugin.cfg](https://github.com/NPGameDev/godot-mcp-toolkit/blob/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672/addons/godot_mcp_toolkit/plugin.cfg) · [Pinned plugin.gd](https://github.com/NPGameDev/godot-mcp-toolkit/blob/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672/addons/godot_mcp_toolkit/plugin.gd) · [Pinned README.md](https://github.com/NPGameDev/godot-mcp-toolkit/blob/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672/docs/architecture/README.md)
+
+**[Joshua Game Step MCP](https://github.com/tdotlab/joshua)**
+
+Pinned Python entrypoint and server implement a step-oriented MCP interface; the unit tests explicitly avoid launching games or sending real input. The timing model depends on backend and the target's pause/clock behavior, so a frame change alone is not an outcome verifier. Use only on authorized games; no native process, browser game, capture, input, audio or tests executed.
+
+Tags: `MCP` · `Playtesting` · `Input stepping` · `Game observation`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/tdotlab/joshua/tree/a007d059f5755eb296574a031306383950b1fa38) · [Pinned README.md](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/README.md) · [Pinned LICENSE](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/LICENSE) · [Pinned serve.py](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/src/serve.py) · [Pinned server.py](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/src/joshua/server.py) · [Pinned test_unit.py](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/tests/test_unit.py)
 
 **[Tiled](https://www.mapeditor.org/)**
 
