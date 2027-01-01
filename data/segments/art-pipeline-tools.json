@@ -6485,5 +6485,209 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "galatea-unified-source",
+    "name": "Galatea",
+    "category": "3d",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Local 3D asset skill for Claude Code covering portrait-to-head geometry, GLB materials, prop reconstruction and basic biped rigging.",
+    "detail": "The pinned MIT skill and Python CLI expose head, portrait, make, surface, rig and texture-map check stages, with explicit human inspection before finishing heads or models. Head and surface workflows can use CPU; optional reconstruction uses Pixal3D and TRELLIS.2 with large separate downloads and author-reported Windows RTX 3090 measurements only. Model terms are distinct from the code license, including DINOv3 custom terms and Qwen-Image research-only use. The author documents guessed unseen surfaces and joints, no full human bodies or facial animation, and limited rig types. No installation, model download, image access, generation or independent performance verification.",
+    "url": "https://github.com/Unified-Source/Galatea",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Unified-Source/Galatea/tree/645d1c7108b789fe24366158e92cc8c773fa2cf0"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Unified-Source/Galatea/blob/645d1c7108b789fe24366158e92cc8c773fa2cf0/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Unified-Source/Galatea/blob/645d1c7108b789fe24366158e92cc8c773fa2cf0/LICENSE"
+      },
+      {
+        "label": "Pinned plugin/THIRD-PARTY.md",
+        "url": "https://github.com/Unified-Source/Galatea/blob/645d1c7108b789fe24366158e92cc8c773fa2cf0/plugin/THIRD-PARTY.md"
+      },
+      {
+        "label": "Pinned plugin/galatea/galatea.py",
+        "url": "https://github.com/Unified-Source/Galatea/blob/645d1c7108b789fe24366158e92cc8c773fa2cf0/plugin/galatea/galatea.py"
+      },
+      {
+        "label": "Pinned plugin/skills/galatea/SKILL.md",
+        "url": "https://github.com/Unified-Source/Galatea/blob/645d1c7108b789fe24366158e92cc8c773fa2cf0/plugin/skills/galatea/SKILL.md"
+      }
+    ],
+    "tags": [
+      "3D assets",
+      "Agent skills",
+      "GLB",
+      "Materials",
+      "Rigging"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "cozyclay-had0yun",
+    "name": "CozyClay",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Local Three.js scene editor with revisioned source edits, object and camera controls, timeline shots and MCP-based visual inspection.",
+    "detail": "Pinned AGPL-3.0-or-later editor package and MCP protocol expose single trusted scene-module reads, revision-checked edits, object and light controls, camera rails, playhead captures and animation export. The author reports a 1,000-request comparison against Blender MCP and plain Three.js; mean task times were CozyClay 102 seconds, Blender 302 seconds and plain Three.js 140 seconds, while Blender won more image-quality comparisons (522 vs 171). These are author-reported, not reproduced; benchmark dataset and judging methods were not independently audited here. Earlier GPL contributions and third-party terms remain separate; modified network deployments have an AGPL source obligation. No installation, capture, export or benchmark execution.",
+    "url": "https://github.com/HaD0Yun/CozyClay",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/HaD0Yun/CozyClay/tree/53219e130ca70827291be9b8aa5ce931c9443425"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/HaD0Yun/CozyClay/blob/53219e130ca70827291be9b8aa5ce931c9443425/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/HaD0Yun/CozyClay/blob/53219e130ca70827291be9b8aa5ce931c9443425/LICENSE"
+      },
+      {
+        "label": "Pinned LICENSING.md",
+        "url": "https://github.com/HaD0Yun/CozyClay/blob/53219e130ca70827291be9b8aa5ce931c9443425/LICENSING.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/HaD0Yun/CozyClay/blob/53219e130ca70827291be9b8aa5ce931c9443425/package.json"
+      },
+      {
+        "label": "Pinned mcp/README.md",
+        "url": "https://github.com/HaD0Yun/CozyClay/blob/53219e130ca70827291be9b8aa5ce931c9443425/mcp/README.md"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "MCP",
+      "Scene editor",
+      "Camera rails",
+      "Previsualization"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "deterministic-pixel-art-chenamel",
+    "name": "Deterministic Pixel Art",
+    "category": "2d",
+    "type": "tool",
+    "summary": "Deterministic pixel-art editing and engine export recipes for agent-generated tilesets, sprites, palettes and animations.",
+    "detail": "Pinned MIT source includes integer-pixel autotile recipes and export formats for Godot, Tiled and Aseprite. The author’s 1.6.0 verification report distinguishes 43 decoded RGBA image baselines from PNG compression identity, notes Pillow version-dependent rasterization, and reports 500 code tests. These are author-reported test results, not independent art-quality or reproducibility evidence. No images, package, recipe or tests run.",
+    "tags": [
+      "Pixel art",
+      "Autotiling",
+      "Godot",
+      "Aseprite",
+      "Deterministic export"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Chenamel/deterministic-pixel-art",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Chenamel/deterministic-pixel-art/tree/726b700a7fbb7633eed242d74cec2d2a83c1f689"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Chenamel/deterministic-pixel-art/blob/726b700a7fbb7633eed242d74cec2d2a83c1f689/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Chenamel/deterministic-pixel-art/blob/726b700a7fbb7633eed242d74cec2d2a83c1f689/LICENSE"
+      },
+      {
+        "label": "Pinned docs/verification.md",
+        "url": "https://github.com/Chenamel/deterministic-pixel-art/blob/726b700a7fbb7633eed242d74cec2d2a83c1f689/docs/verification.md"
+      },
+      {
+        "label": "Pinned recipes/autotile.py",
+        "url": "https://github.com/Chenamel/deterministic-pixel-art/blob/726b700a7fbb7633eed242d74cec2d2a83c1f689/recipes/autotile.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "pixelator-ermancekic",
+    "name": "Pixelator",
+    "category": "2d",
+    "type": "tool",
+    "summary": "Pixel-art editor and MCP server for agent-assisted sprites, tilesets, animation and structured visual review.",
+    "detail": "Pinned MIT documentation describes local HTTP and isolated stdio MCP modes, asset export and serialized project operations. Its quality comparison protocol holds model, task and guide version fixed where possible, recommends repeated close comparisons, and separates independent visual scores from the drawing agent’s own review. This is a protocol, not reproduced evidence of superior artwork. No install, asset generation, images or benchmark execution.",
+    "tags": [
+      "Pixel art",
+      "MCP",
+      "Tilesets",
+      "Sprite animation",
+      "Visual review"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/ermancekic/Pixelator",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ermancekic/Pixelator/tree/330719d6f3f270ba202b6adb2ae1e7bfca383be2"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/ermancekic/Pixelator/blob/330719d6f3f270ba202b6adb2ae1e7bfca383be2/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/ermancekic/Pixelator/blob/330719d6f3f270ba202b6adb2ae1e7bfca383be2/LICENSE"
+      },
+      {
+        "label": "Pinned docs/mcp.md",
+        "url": "https://github.com/ermancekic/Pixelator/blob/330719d6f3f270ba202b6adb2ae1e7bfca383be2/docs/mcp.md"
+      },
+      {
+        "label": "Pinned docs/benchmark.md",
+        "url": "https://github.com/ermancekic/Pixelator/blob/330719d6f3f270ba202b6adb2ae1e7bfca383be2/docs/benchmark.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

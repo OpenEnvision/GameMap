@@ -1096,5 +1096,252 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "unity-gamedev-workflow-ghost-shadow",
+    "name": "Unity Game-dev Workflow",
+    "category": "production",
+    "type": "skill",
+    "summary": "Claude Code process kit for Unity editor bridge checks, asynchronous screenshots, worktree briefs and human visual review.",
+    "detail": "Pinned MIT README and skill describe an editor bridge for compilation, EditMode tests and captures, an asynchronous request queue, heavy-job locking and brief-driven builder worktrees. The workflow separates visual evidence from code checks and leaves art direction to the developer. Version 0.9.0 was extracted from one author project, scripts target Windows and Git Bash, and the generic editor C# has not been compiled in a fresh project. No installation, editor access, execution or independent validation.",
+    "tags": [
+      "Unity",
+      "Agent skills",
+      "Editor bridge",
+      "Visual review",
+      "Worktrees"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Ghost---Shadow/claude-unity-gamedev-workflow",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Ghost---Shadow/claude-unity-gamedev-workflow/tree/2960c15f4a11aac0a7e4872e696eb55d6be08bd8"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Ghost---Shadow/claude-unity-gamedev-workflow/blob/2960c15f4a11aac0a7e4872e696eb55d6be08bd8/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Ghost---Shadow/claude-unity-gamedev-workflow/blob/2960c15f4a11aac0a7e4872e696eb55d6be08bd8/README.md"
+      },
+      {
+        "label": "Pinned skills/unity-gamedev-workflow/SKILL.md",
+        "url": "https://github.com/Ghost---Shadow/claude-unity-gamedev-workflow/blob/2960c15f4a11aac0a7e4872e696eb55d6be08bd8/skills/unity-gamedev-workflow/SKILL.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "godot-agent-skills-el4cteo",
+    "name": "Godot Agent Skills (EL4CTEO)",
+    "category": "production",
+    "type": "skill",
+    "summary": "Godot 4.8 agent skills for typed game code, local API lookup, scene editing and engine-backed validation.",
+    "detail": "Pinned MIT collection documents 23 focused skills for GDScript and C#, including migration, navigation, physics, rendering and export. The validation script checks metadata, token budgets and reference links; a separate runner delegates to real-engine tests. The stated engine-version and compilation coverage are author claims, and a successful lint is not proof of gameplay quality. No installation or independent run.",
+    "tags": [
+      "Godot",
+      "Agent skills",
+      "GDScript",
+      "C#",
+      "Testing"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/EL4CTEO/godot-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/EL4CTEO/godot-skills/tree/94f4bc909ae102d491c8e20521fccd480fdff365"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/EL4CTEO/godot-skills/blob/94f4bc909ae102d491c8e20521fccd480fdff365/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/EL4CTEO/godot-skills/blob/94f4bc909ae102d491c8e20521fccd480fdff365/LICENSE"
+      },
+      {
+        "label": "Pinned tools/validate_skills.py",
+        "url": "https://github.com/EL4CTEO/godot-skills/blob/94f4bc909ae102d491c8e20521fccd480fdff365/tools/validate_skills.py"
+      },
+      {
+        "label": "Pinned tools/run_tests.py",
+        "url": "https://github.com/EL4CTEO/godot-skills/blob/94f4bc909ae102d491c8e20521fccd480fdff365/tools/run_tests.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "playdreams-harness-leanentropy",
+    "name": "PlayDreams Harness",
+    "category": "production",
+    "type": "skill",
+    "summary": "Multi-engine Claude Code production harness with gated prototype and production workflows, agent roles and project contracts.",
+    "detail": "Pinned Apache-2.0 documentation describes prototype/production lanes, an engine gate, scoped roles and hook-based state tracking for Godot, Unity and web engines. Reusable gates and contracts are design evidence, not independent validation of shipped-game quality. Hosted knowledge, sign-in, telemetry and other services are explicitly excluded from the harness code license; third-party assets retain separate terms. No install, account, service or engine action.",
+    "tags": [
+      "Game production",
+      "Agent workflow",
+      "Godot",
+      "Unity",
+      "Web"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/LeanEntropy/playdreams-harness",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/LeanEntropy/playdreams-harness/tree/20be242e8017fd81b0656d8785e7e51a0d86b8c7"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/LeanEntropy/playdreams-harness/blob/20be242e8017fd81b0656d8785e7e51a0d86b8c7/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/LeanEntropy/playdreams-harness/blob/20be242e8017fd81b0656d8785e7e51a0d86b8c7/LICENSE"
+      },
+      {
+        "label": "Pinned NOTICE",
+        "url": "https://github.com/LeanEntropy/playdreams-harness/blob/20be242e8017fd81b0656d8785e7e51a0d86b8c7/NOTICE"
+      },
+      {
+        "label": "Pinned docs/how-it-works.md",
+        "url": "https://github.com/LeanEntropy/playdreams-harness/blob/20be242e8017fd81b0656d8785e7e51a0d86b8c7/docs/how-it-works.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "game-juice-m4bwav",
+    "name": "Game Juice",
+    "category": "production",
+    "type": "skill",
+    "summary": "Agent skills for mapping game-feel feedback, proposing reversible polish and spotting readability or accessibility risks.",
+    "detail": "Pinned MIT scanner maps game moments to feedback channels using source heuristics, including inline HTML scripts. Findings are leads rather than verdicts; its documented soft error behavior can exit zero with an error field. Apply workflow describes toggles, named settings and revert notes; author routing evaluations show both passing and failing cases and depend on model context. No source scanned, feedback modified or evaluations run.",
+    "tags": [
+      "Game feel",
+      "Feedback",
+      "Accessibility",
+      "Agent skills",
+      "Source review"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/m4bwav/game-juice",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/m4bwav/game-juice/tree/621db7714f1ea1faa381fbf2e9d5274a0c73f6c6"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/m4bwav/game-juice/blob/621db7714f1ea1faa381fbf2e9d5274a0c73f6c6/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/m4bwav/game-juice/blob/621db7714f1ea1faa381fbf2e9d5274a0c73f6c6/LICENSE"
+      },
+      {
+        "label": "Pinned skills/juice-scan/scripts/juice_scan.py",
+        "url": "https://github.com/m4bwav/game-juice/blob/621db7714f1ea1faa381fbf2e9d5274a0c73f6c6/skills/juice-scan/scripts/juice_scan.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "deslop-game-jvallejoarguez",
+    "name": "deslop-game",
+    "category": "production",
+    "type": "skill",
+    "summary": "A game-specific design-review skill that surfaces repetitive design choices for human evaluation.",
+    "detail": "Pinned MIT source provides a local heuristic scanner and a maker-directed review workflow for game text, UI and assets. The scan excludes many non-shipped directories, reports unreadable data and uses pattern counts as leads rather than evidence of AI authorship. Author sample is deliberately constructed to trigger patterns, not a validated benchmark. No install, scan, runtime, audio or evaluation was performed.",
+    "tags": [
+      "Game design",
+      "Quality review",
+      "Agent skills",
+      "Source review"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/jvallejoarguez/deslop-game",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/jvallejoarguez/deslop-game/tree/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/jvallejoarguez/deslop-game/blob/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/jvallejoarguez/deslop-game/blob/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc/LICENSE"
+      },
+      {
+        "label": "Pinned plugins/deslop-game/skills/deslop-game/SKILL.md",
+        "url": "https://github.com/jvallejoarguez/deslop-game/blob/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc/plugins/deslop-game/skills/deslop-game/SKILL.md"
+      },
+      {
+        "label": "Pinned plugins/deslop-game/skills/deslop-game/scripts/scan.mjs",
+        "url": "https://github.com/jvallejoarguez/deslop-game/blob/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc/plugins/deslop-game/skills/deslop-game/scripts/scan.mjs"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

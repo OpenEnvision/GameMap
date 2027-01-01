@@ -690,6 +690,20 @@
 | GameDev Craft | Nemanja Dragun | 维护者 | [一手来源](https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Packsmith | maku85 | 维护者 | [一手来源](https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Simwren | Daniel Dewhurst | 维护者 | [一手来源](https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Galatea | Unified Source | 维护者 | [一手来源](https://github.com/Unified-Source/Galatea/blob/645d1c7108b789fe24366158e92cc8c773fa2cf0/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Susuki | Baylel Games | 维护者 | [一手来源](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Agent Harness (SPACE8 LABS) | caiizilaz (SPACE8 LABS) | 维护者 | [一手来源](https://github.com/caiizilaz/godot-agent-harness/blob/33ab1c4bd9eb943eccea28e8c8941b4200cc2777/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Unity Game-dev Workflow | Souradeep Nanda (Ghost---Shadow) | 维护者 | [一手来源](https://github.com/Ghost---Shadow/claude-unity-gamedev-workflow/blob/2960c15f4a11aac0a7e4872e696eb55d6be08bd8/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blind Playtest | Lukvy (lukvy-ai) | 维护者 | [一手来源](https://github.com/lukvy-ai/blind-playtest/blob/1f3ed5fb1877a240db2b18db5c062e9a3da3fb55/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| CozyClay | Doyun Ha (HaD0Yun) | 维护者 | [一手来源](https://github.com/HaD0Yun/CozyClay/blob/53219e130ca70827291be9b8aa5ce931c9443425/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Agent Skills (EL4CTEO) | EL4CTEO | 维护者 | [一手来源](https://github.com/EL4CTEO/godot-skills/blob/94f4bc909ae102d491c8e20521fccd480fdff365/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Auto Game Builder | Lifecharger | 维护者 | [一手来源](https://github.com/Lifecharger/auto-game-builder/blob/c1446d60f31762df168c2c3bb8c1f3474495cbb6/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Game Performance Optimization | skvdhshuk-blip | 维护者 | [一手来源](https://github.com/skvdhshuk-blip/game-performance-optimization/blob/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Deterministic Pixel Art | Chenamel | 维护者 | [一手来源](https://github.com/Chenamel/deterministic-pixel-art/blob/726b700a7fbb7633eed242d74cec2d2a83c1f689/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| PlayDreams Harness | Ohad Barzilay (Civax) | 维护者 | [一手来源](https://github.com/LeanEntropy/playdreams-harness/blob/20be242e8017fd81b0656d8785e7e51a0d86b8c7/NOTICE) | 仅署名维护者 | 仅显示维护者名称 |
+| Game Juice | Mark Rogers (m4bwav) | 维护者 | [一手来源](https://github.com/m4bwav/game-juice/blob/621db7714f1ea1faa381fbf2e9d5274a0c73f6c6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Pixelator | Erman Cekic | 维护者 | [一手来源](https://github.com/ermancekic/Pixelator/blob/330719d6f3f270ba202b6adb2ae1e7bfca383be2/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| deslop-game | jvallejodev (jvallejoarguez) | 维护者 | [一手来源](https://github.com/jvallejoarguez/deslop-game/blob/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3420,3 +3434,59 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Simwren
 
 维护者：Daniel Dewhurst。固定仓库提交：[58af42af5c28](https://github.com/danjdewhurst/simwren/tree/58af42af5c2871c5b7fc1a117852a37081ca9e34)；[MIT 许可](https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Galatea
+
+维护者：Unified Source。固定仓库提交：[645d1c7108b7](https://github.com/Unified-Source/Galatea/tree/645d1c7108b789fe24366158e92cc8c773fa2cf0)；[MIT 代码许可](https://github.com/Unified-Source/Galatea/blob/645d1c7108b789fe24366158e92cc8c773fa2cf0/LICENSE)。第三方模型条款独立。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Susuki
+
+维护者：Baylel Games。固定仓库提交：[59981b09aab9](https://github.com/Baylel-Games/susuki/tree/59981b09aab9ca2a9e0964467252f6c745988caf)；[MIT 代码许可](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Godot Agent Harness (SPACE8 LABS)
+
+维护者：caiizilaz (SPACE8 LABS)。固定仓库提交：[33ab1c4bd9eb](https://github.com/caiizilaz/godot-agent-harness/tree/33ab1c4bd9eb943eccea28e8c8941b4200cc2777)；[MIT 代码许可](https://github.com/caiizilaz/godot-agent-harness/blob/33ab1c4bd9eb943eccea28e8c8941b4200cc2777/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Unity Game-dev Workflow
+
+维护者：Souradeep Nanda (Ghost---Shadow)。固定仓库提交：[2960c15f4a11](https://github.com/Ghost---Shadow/claude-unity-gamedev-workflow/tree/2960c15f4a11aac0a7e4872e696eb55d6be08bd8)；[MIT 代码许可](https://github.com/Ghost---Shadow/claude-unity-gamedev-workflow/blob/2960c15f4a11aac0a7e4872e696eb55d6be08bd8/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Blind Playtest
+
+维护者：Lukvy (lukvy-ai)。固定仓库提交：[1f3ed5fb1877](https://github.com/lukvy-ai/blind-playtest/tree/1f3ed5fb1877a240db2b18db5c062e9a3da3fb55)；[MIT 代码许可](https://github.com/lukvy-ai/blind-playtest/blob/1f3ed5fb1877a240db2b18db5c062e9a3da3fb55/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### CozyClay
+
+维护者：Doyun Ha (HaD0Yun)。固定仓库提交：[53219e130ca7](https://github.com/HaD0Yun/CozyClay/tree/53219e130ca70827291be9b8aa5ce931c9443425)；[AGPL-3.0-or-later 代码许可说明](https://github.com/HaD0Yun/CozyClay/blob/53219e130ca70827291be9b8aa5ce931c9443425/LICENSING.md)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Godot Agent Skills (EL4CTEO)
+
+维护者：EL4CTEO。固定仓库提交：[94f4bc909ae1](https://github.com/EL4CTEO/godot-skills/tree/94f4bc909ae102d491c8e20521fccd480fdff365)；[MIT 代码许可](https://github.com/EL4CTEO/godot-skills/blob/94f4bc909ae102d491c8e20521fccd480fdff365/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Auto Game Builder
+
+维护者：Lifecharger。固定仓库提交：[c1446d60f317](https://github.com/Lifecharger/auto-game-builder/tree/c1446d60f31762df168c2c3bb8c1f3474495cbb6)；[GPL-3.0 代码许可](https://github.com/Lifecharger/auto-game-builder/blob/c1446d60f31762df168c2c3bb8c1f3474495cbb6/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Game Performance Optimization
+
+维护者：skvdhshuk-blip。固定仓库提交：[6a5544eb4c71](https://github.com/skvdhshuk-blip/game-performance-optimization/tree/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977)；[MIT 代码许可](https://github.com/skvdhshuk-blip/game-performance-optimization/blob/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Deterministic Pixel Art
+
+维护者：Chenamel。固定仓库提交：[726b700a7fbb](https://github.com/Chenamel/deterministic-pixel-art/tree/726b700a7fbb7633eed242d74cec2d2a83c1f689)；[MIT 代码许可](https://github.com/Chenamel/deterministic-pixel-art/blob/726b700a7fbb7633eed242d74cec2d2a83c1f689/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### PlayDreams Harness
+
+维护者：Ohad Barzilay (Civax)。固定仓库提交：[20be242e8017](https://github.com/LeanEntropy/playdreams-harness/tree/20be242e8017fd81b0656d8785e7e51a0d86b8c7)；[Apache-2.0 代码许可](https://github.com/LeanEntropy/playdreams-harness/blob/20be242e8017fd81b0656d8785e7e51a0d86b8c7/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Game Juice
+
+维护者：Mark Rogers (m4bwav)。固定仓库提交：[621db7714f1e](https://github.com/m4bwav/game-juice/tree/621db7714f1ea1faa381fbf2e9d5274a0c73f6c6)；[MIT 代码许可](https://github.com/m4bwav/game-juice/blob/621db7714f1ea1faa381fbf2e9d5274a0c73f6c6/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Pixelator
+
+维护者：Erman Cekic。固定仓库提交：[330719d6f3f2](https://github.com/ermancekic/Pixelator/tree/330719d6f3f270ba202b6adb2ae1e7bfca383be2)；[MIT 代码许可](https://github.com/ermancekic/Pixelator/blob/330719d6f3f270ba202b6adb2ae1e7bfca383be2/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### deslop-game
+
+维护者：jvallejodev (jvallejoarguez)。固定仓库提交：[f60487c7a6e0](https://github.com/jvallejoarguez/deslop-game/tree/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc)；[MIT 代码许可](https://github.com/jvallejoarguez/deslop-game/blob/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc/LICENSE)。仅收录公开资源及维护者名称，未采用标志或媒体，未执行或安装。

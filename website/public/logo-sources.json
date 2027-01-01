@@ -10812,5 +10812,131 @@
     "logoSourceUrl": null,
     "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
     "sha256": null
+  },
+  "galatea-unified-source": {
+    "organization": "Unified Source",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Unified-Source/Galatea/blob/645d1c7108b789fe24366158e92cc8c773fa2cf0/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer code license; creator identity only. Third-party model terms separate. No logo, media, installation, execution or independent verification.",
+    "sha256": null
+  },
+  "susuki-baylel-games": {
+    "organization": "Baylel Games",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer MIT code license; creator identity only. No logo, media, execution or independent results.",
+    "sha256": null
+  },
+  "godot-agent-harness-space8": {
+    "organization": "caiizilaz (SPACE8 LABS)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/caiizilaz/godot-agent-harness/blob/33ab1c4bd9eb943eccea28e8c8941b4200cc2777/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer and code license; creator identity only. No logo, media, execution, installation or independent validation.",
+    "sha256": null
+  },
+  "unity-gamedev-workflow-ghost-shadow": {
+    "organization": "Souradeep Nanda (Ghost---Shadow)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Ghost---Shadow/claude-unity-gamedev-workflow/blob/2960c15f4a11aac0a7e4872e696eb55d6be08bd8/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer and code license; creator identity only. No logo, media, execution, installation or independent validation.",
+    "sha256": null
+  },
+  "blind-playtest-lukvy": {
+    "organization": "Lukvy (lukvy-ai)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/lukvy-ai/blind-playtest/blob/1f3ed5fb1877a240db2b18db5c062e9a3da3fb55/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer and code license; creator identity only. No logo, media, execution, installation or independent validation.",
+    "sha256": null
+  },
+  "cozyclay-had0yun": {
+    "organization": "Doyun Ha (HaD0Yun)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/HaD0Yun/CozyClay/blob/53219e130ca70827291be9b8aa5ce931c9443425/README.md",
+    "logoSourceUrl": null,
+    "notes": "Pinned public maintainer attribution and AGPL code license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "godot-agent-skills-el4cteo": {
+    "organization": "EL4CTEO",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/EL4CTEO/godot-skills/blob/94f4bc909ae102d491c8e20521fccd480fdff365/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "auto-game-builder-lifecharger": {
+    "organization": "Lifecharger",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Lifecharger/auto-game-builder/blob/c1446d60f31762df168c2c3bb8c1f3474495cbb6/README.md",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "game-performance-optimization-skv": {
+    "organization": "skvdhshuk-blip",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/skvdhshuk-blip/game-performance-optimization/blob/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "deterministic-pixel-art-chenamel": {
+    "organization": "Chenamel",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Chenamel/deterministic-pixel-art/blob/726b700a7fbb7633eed242d74cec2d2a83c1f689/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "playdreams-harness-leanentropy": {
+    "organization": "Ohad Barzilay (Civax)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/LeanEntropy/playdreams-harness/blob/20be242e8017fd81b0656d8785e7e51a0d86b8c7/NOTICE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "game-juice-m4bwav": {
+    "organization": "Mark Rogers (m4bwav)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/m4bwav/game-juice/blob/621db7714f1ea1faa381fbf2e9d5274a0c73f6c6/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "pixelator-ermancekic": {
+    "organization": "Erman Cekic",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ermancekic/Pixelator/blob/330719d6f3f270ba202b6adb2ae1e7bfca383be2/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "deslop-game-jvallejoarguez": {
+    "organization": "jvallejodev (jvallejoarguez)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/jvallejoarguez/deslop-game/blob/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
   }
 }

@@ -88814,5 +88814,312 @@
         "MIT author repository explicitly documents both projects and the A* metrics. No packages, code execution or independent results; metric depends on agent capability and tested domain."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2604-20841",
+    "title": "DASH: Physics-based Dexterous Character Animation from Imitating Synthetic Human-Object Interaction Videos",
+    "description": "Physics-based character control using synthetic-video body motion and image-space object tracking as hybrid imitation targets.",
+    "authors": "Hyeonwoo Kim, Jeonghwan Kim, Kyungwon Cho, Junyoung Lee, Hanbyul Joo",
+    "year": 2026,
+    "publication": "arXiv preprint v3, reviewed December 8, 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Character animation",
+      "Human-object interaction",
+      "Physics-based control"
+    ],
+    "url": "https://arxiv.org/abs/2604.20841v3",
+    "arxivId": "2604.20841",
+    "pdfUrl": "https://arxiv.org/pdf/2604.20841v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author preprint",
+        "url": "https://arxiv.org/abs/2604.20841v3"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned methods, results and limitations",
+        "url": "https://arxiv.org/html/2604.20841v3"
+      }
+    ],
+    "classification": "Sections 3–4 and Appendix B.5 use estimated human motion and tracked image-space object vertices rather than reconstructing an entire 3D object path; known initial object geometry anchors contact alignment. The authors report 21/30 successful clips under the main protocol and 27/30 under a distinct tracking-stage threshold. The two numbers are not interchangeable. Appendix D identifies occlusion, diffusion perspective errors and per-video policy training as limits; the method is not a general-purpose runtime animation controller.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [
+        {
+          "label": "DASH materials repository",
+          "url": "https://github.com/snuvclab/dash",
+          "kind": "materials",
+          "license": {
+            "status": "restricted",
+            "name": "CC BY-NC-SA 4.0",
+            "url": "https://github.com/snuvclab/dash/blob/a1a414fde0d19e2a8624a50381fe24d2f909e159/LICENSE.txt"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://snuvclab.github.io/dash/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Versioned arXiv metadata",
+          "url": "https://arxiv.org/abs/2604.20841v3"
+        },
+        {
+          "label": "Reviewed versioned manuscript",
+          "url": "https://arxiv.org/html/2604.20841v3"
+        },
+        {
+          "label": "Author project page linked by paper",
+          "url": "https://snuvclab.github.io/dash/"
+        },
+        {
+          "label": "Pinned placeholder README",
+          "url": "https://github.com/snuvclab/dash/blob/a1a414fde0d19e2a8624a50381fe24d2f909e159/README.md"
+        },
+        {
+          "label": "Separate repository materials license",
+          "url": "https://github.com/snuvclab/dash/blob/a1a414fde0d19e2a8624a50381fe24d2f909e159/LICENSE.txt"
+        },
+        {
+          "label": "Paper license",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "Version 3 is licensed CC BY 4.0. The author-linked repository contains a release-pending README and noncommercial-sharealike license; runnable implementation not released. No package or media accessed, no independent policy training or simulation run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-00865",
+    "title": "ManyBody: Towards Physics in Body-Aware Text-to-Motion Generation",
+    "description": "Body-conditioned motion generation benchmark with simulator force targets and a cross-body test for physically meaningful motion metrics.",
+    "authors": "Lorenzo Mandelli, Mirko Bicchierai, Sergio Escalera, Stefano Berretti, Meysam Madadi",
+    "year": 2026,
+    "publication": "arXiv preprint v1, reviewed December 1, 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Text-to-motion",
+      "Character animation",
+      "Foot contact",
+      "Evaluation methodology"
+    ],
+    "url": "https://arxiv.org/abs/2612.00865v1",
+    "arxivId": "2612.00865",
+    "pdfUrl": "https://arxiv.org/pdf/2612.00865v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author preprint",
+        "url": "https://arxiv.org/abs/2612.00865v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned methods, results and limitations",
+        "url": "https://arxiv.org/html/2612.00865v1"
+      }
+    ],
+    "classification": "Sections 3–7 describe 50 simulated musculoskeletal avatars performing the same 972 captioned locomotion motions. The cross-body test holds the motion constant while changing the body, exposing semantic metrics that miss physical mismatch. Table 3 reports average foot slip of 13.4 cm/s for MARDM and 5.2 cm/s for PoseForce, compared with 2.8 cm/s in the recorded simulation targets. The decoder is changed while its generator is frozen; force targets are simulated, locomotion-only, each configuration trained once, and out-of-grid generalization remains limited.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Versioned arXiv metadata",
+          "url": "https://arxiv.org/abs/2612.00865v1"
+        },
+        {
+          "label": "Reviewed versioned manuscript",
+          "url": "https://arxiv.org/html/2612.00865v1"
+        }
+      ],
+      "notes": [
+        "Paper under arXiv nonexclusive distribution terms. Authors state that code and dataset will be released; no official accessible artifacts confirmed in reviewed sources. No independent training or simulation."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-15464",
+    "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+    "description": "Instruction-conditioned character video motion editing that preserves unedited reference motion while addressing the reference-copying shortcut.",
+    "authors": "Luchao Qi, Ishan Rajendrakumar Dave, Jui-Hsien Wang, Jiaye Wu, Jun Myeong Choi, Rushikesh Zawar, Roni Sengupta, Xue Bai",
+    "year": 2026,
+    "publication": "arXiv preprint v1, reviewed December 9, 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Character animation",
+      "Video motion editing",
+      "Instruction following",
+      "Evaluation methodology"
+    ],
+    "url": "https://arxiv.org/abs/2612.15464v1",
+    "arxivId": "2612.15464",
+    "pdfUrl": "https://arxiv.org/pdf/2612.15464v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned author preprint",
+        "url": "https://arxiv.org/abs/2612.15464v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned methods, results and limitations",
+        "url": "https://arxiv.org/html/2612.15464v1"
+      }
+    ],
+    "classification": "Sections 3–4 add a contrast objective to distinguish different requested motion edits when conditioning on a reference. The authors evaluate 435 real-world edit items using a VLM and 160 rendered items with ground truth (130 edits, 30 copies); a separate 100-rater study covers 70 cases. Table 3 reports edit success of 50% without the contrast and 83% with it in stage 2, then 87% after the final training change. Physical conflicts can still create unsupported motion; output is video, not a validated rig or game-ready animation clip.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://editanimate.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Versioned arXiv metadata",
+          "url": "https://arxiv.org/abs/2612.15464v1"
+        },
+        {
+          "label": "Reviewed versioned manuscript",
+          "url": "https://arxiv.org/html/2612.15464v1"
+        },
+        {
+          "label": "Author project page linked by paper",
+          "url": "https://editanimate.github.io/"
+        }
+      ],
+      "notes": [
+        "Paper under arXiv nonexclusive distribution terms. The linked project page documents results, not confirmed public implementation or weights. No videos downloaded, no generation or evaluation run."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2607-18886",
+    "title": "TraceDev: A Traceability-Driven Multi-agent Framework for Requirement-to-Code Development",
+    "description": "Requirement-to-repository agent architecture that maintains explicit traceability across use cases, design models and implementation artifacts.",
+    "authors": "Mingyu Chen, Yakun Zhang, Zihao Xie, Yixing Luo, Jinrui Xu, Cuiyun Gao, Kaiqi Zhao, Yunming Ye",
+    "year": 2026,
+    "publication": "Proceedings of the ACM on Software Engineering (ISSTA 2026); reviewed arXiv v1",
+    "referenceType": "conference-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Requirements traceability",
+      "Multi-agent software development",
+      "Repository-level code generation"
+    ],
+    "url": "https://arxiv.org/abs/2607.18886v1",
+    "arxivId": "2607.18886",
+    "doi": "10.1145/3832171",
+    "pdfUrl": "https://arxiv.org/pdf/2607.18886v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Versioned arXiv manuscript",
+        "url": "https://arxiv.org/abs/2607.18886v1"
+      },
+      {
+        "label": "Publication DOI",
+        "url": "https://doi.org/10.1145/3832171"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–6: graph construction, evaluation and limits",
+        "url": "https://arxiv.org/html/2607.18886v1"
+      }
+    ],
+    "classification": "Five roles refine use cases, design, implement, test and validate. The graph uses semantic requirement-to-design links and AST-based design-to-code links; the repair loop is bounded. On ETOUR and SMOS, Gemini-2.5-Flash success was 53.63% and 56.82% (author Table 2); semantic coverage is LLM-judged and distinct from adapted executable tests. Removing the validator reduced ETOUR DeepSeek semantic coverage from 54.78% to 39.91%; removing the tester reduced success to 13.9%. Graph links do not explicitly include tests, and non-use-case input formats require redesign. Game generation appears only in motivating examples; the evaluated domains are tourism and education, not an end-to-end game benchmark.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author-released implementation and data",
+          "url": "https://github.com/ISSE-Lab/ISSTA2026-TraceDev",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/ISSE-Lab/ISSTA2026-TraceDev/blob/b840c496704cfa42ab28990852d5030c9182bb04/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/html/2607.18886v1"
+        },
+        {
+          "label": "Official bibliographic metadata",
+          "url": "https://arxiv.org/abs/2607.18886v1"
+        },
+        {
+          "label": "Author repository at pinned commit",
+          "url": "https://github.com/ISSE-Lab/ISSTA2026-TraceDev/tree/b840c496704cfa42ab28990852d5030c9182bb04"
+        },
+        {
+          "label": "Pinned README",
+          "url": "https://github.com/ISSE-Lab/ISSTA2026-TraceDev/blob/b840c496704cfa42ab28990852d5030c9182bb04/README.md"
+        },
+        {
+          "label": "Pinned main entrypoint",
+          "url": "https://github.com/ISSE-Lab/ISSTA2026-TraceDev/blob/b840c496704cfa42ab28990852d5030c9182bb04/agent/main.py"
+        },
+        {
+          "label": "Pinned repository license",
+          "url": "https://github.com/ISSE-Lab/ISSTA2026-TraceDev/blob/b840c496704cfa42ab28990852d5030c9182bb04/LICENSE"
+        }
+      ],
+      "notes": [
+        "Section 9 links the code/data repository. The pinned repository contains a MIT license with the literal copyright name Nobody, README and implementation entrypoint for the five roles. API configuration and dataset terms are separate; no credentials, dependency installation, data or model execution, or independent reproduction. Published results are author claims."
+      ]
+    }
   }
 ]

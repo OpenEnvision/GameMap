@@ -3221,5 +3221,113 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "susuki-baylel-games",
+    "name": "Susuki",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Agent-oriented Rust/wgpu game engine for pixel-art sprite stacks, text-defined scenes and scripted gameplay evidence on desktop and web.",
+    "detail": "Pinned MIT Cargo package and engine library expose sprite-stack rendering, JSON levels, collision, input, UI and versioned saves. The app source distinguishes off-screen benchmarks, object-level reference comparisons and scripted stand-in players from interactive window input. CLI supports frame captures and scripted checks; ordinary gameplay and human visual review remain distinct. The author describes a prototype with four starter games, single-machine GPU benchmarks, incomplete input/lighting features and untested platforms. No build, demo, frame, audiovisual material or performance run was accessed.",
+    "url": "https://github.com/Baylel-Games/susuki",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Baylel-Games/susuki/tree/59981b09aab9ca2a9e0964467252f6c745988caf"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/LICENSE"
+      },
+      {
+        "label": "Pinned Cargo.toml",
+        "url": "https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/Cargo.toml"
+      },
+      {
+        "label": "Pinned src/lib.rs",
+        "url": "https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/src/lib.rs"
+      },
+      {
+        "label": "Pinned src/app.rs",
+        "url": "https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/src/app.rs"
+      }
+    ],
+    "tags": [
+      "Rust",
+      "wgpu",
+      "Pixel art",
+      "Agent workflow",
+      "Scripted testing"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "game-performance-optimization-skv",
+    "name": "Game Performance Optimization",
+    "category": "engines",
+    "type": "skill",
+    "summary": "Cross-engine profiling skill with phase-matched frame probes, measurement guards and conservative bottleneck diagnosis.",
+    "detail": "Pinned MIT skill separates hotspot ranking, standalone frame baselines and paired comparisons. The frame-probe script requires phase-equivalent, ordered controls and summarizes percentiles; the protocol distinguishes section timing from VSync-masked full-frame timing and warns against extrapolating microbenchmarks. Historical gains in the examples are not portable guarantees. No profiling or performance measurement performed.",
+    "tags": [
+      "Profiling",
+      "Frame time",
+      "Paired A/B",
+      "Game performance",
+      "Godot"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/skvdhshuk-blip/game-performance-optimization",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/skvdhshuk-blip/game-performance-optimization/tree/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/skvdhshuk-blip/game-performance-optimization/blob/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/skvdhshuk-blip/game-performance-optimization/blob/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977/LICENSE"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/skvdhshuk-blip/game-performance-optimization/blob/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977/SKILL.md"
+      },
+      {
+        "label": "Pinned references/measurement-and-ab-protocol.md",
+        "url": "https://github.com/skvdhshuk-blip/game-performance-optimization/blob/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977/references/measurement-and-ab-protocol.md"
+      },
+      {
+        "label": "Pinned scripts/summarize_frame_probe.py",
+        "url": "https://github.com/skvdhshuk-blip/game-performance-optimization/blob/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977/scripts/summarize_frame_probe.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

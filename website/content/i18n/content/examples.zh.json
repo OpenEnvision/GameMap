@@ -15378,5 +15378,101 @@
       "查阅作者页面和作者公开的真实游戏画面。",
       "观察虚构局内状态；未独立运行、获取游戏包或音频。"
     ]
+  },
+  "example:verano-bay-lag1r": {
+    "description": "具有海岸城市航线、检查点及计时的风格化飞行游戏。",
+    "aiUse": "作者披露 Claude Opus 5.6 参与浏览器游戏开发。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:numpties-blazinchronic": {
+    "description": "具有规则编辑及目标驱动场地的三维学习生物游戏。",
+    "aiUse": "作者披露 Claude 参与开发，并记录可选模型集成。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:soft-focus-j3nrick": {
+    "description": "具有摄像机界面和场景目标的第一人称恐怖探索游戏。",
+    "aiUse": "作者披露 Claude Code 参与开发。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:parcelwing-omar-motion": {
+    "description": "具有鸟类送货路线、天气障碍和印章收集的插画风飞行谜题。",
+    "aiUse": "作者披露 Codex 参与设计、实现、矢量美术和测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:glowshoal-omar-motion": {
+    "description": "具有鱼群编队、救援和宝石收集的水下谜题。",
+    "aiUse": "作者披露 Codex 参与设计、编码、插画、动画和测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:chess-siege-infinite-defense-cuervo-games": {
+    "description": "具有防守目标及行动卡牌的国际象棋题材策略游戏。",
+    "aiUse": "作者披露 AI 辅助编程、图形、文本，并列出 ChatGPT。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:fuga-do-quintal-vitorlany": {
+    "description": "具有圈数、对手及阳光海岸赛道的低多边形小狗竞速原型。",
+    "aiUse": "作者披露 Claude Code Game Studios 和 Claude Opus 5.6 参与原型开发。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:claw-code-taavish-thaman-wandering-hermit": {
+    "description": "具有积木堆叠和同步指令时间线的模拟机械臂编程谜题。",
+    "aiUse": "作者披露 Claude 辅助代码与文本，谜题由人工设计。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:newyear2027-yaley": {
+    "description": "在倒计时前于雪景社区召集居民的短篇叙事探索游戏。",
+    "aiUse": "作者披露 AI 辅助代码、图形、音效和文本，未明确具体工具。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:ai-2030-uprising-josh-hunt-datumfoundrynine": {
+    "description": "具有探索和谜题的第一人称科幻叙事冒险章节。",
+    "aiUse": "作者披露 Claude Code 智能体参与玩法和关卡，Gemini 参与道具及审查。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:peel-off-one-small-task": {
+    "description": "关于撕取和收集窗膜的第一人称增量模拟演示。",
+    "aiUse": "作者披露 AI 辅助代码、图形、音效和文本，具体工具未确认。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:boost-or-die-feralfa-iron-falcon-games": {
+    "description": "处于付费预发行开发阶段的科幻机甲动作游戏，具有任务目标和三维场景。",
+    "aiUse": "作者披露 AI 辅助设计、代码、图形及其他内容，未确认具体工具。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
   }
 }

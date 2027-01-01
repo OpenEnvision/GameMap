@@ -25839,5 +25839,141 @@
     "description": "8df8743942479eca35daa54796417c179dc165c03152362b60a423294787af8b",
     "aiUse": "bc09223c1a334d560c078b2b37829a36872dd40f2d05f01617ffc0418e0c85a2",
     "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "paper:paper-arxiv-2604-20841": {
+    "description": "8f379ce48cfbfdc298b224cfc5c296f3e7621e389227a32177db11e95f18e306",
+    "classification": "bd50860ee6f2c45cedfbdd286e7fd605389ad7a9c1e05f92b8df12f203f28677",
+    "topics": "58b5784fd7e743f741dd432752e4a18642fd2926f5127d2bba4ee968aae90e40"
+  },
+  "paper:paper-arxiv-2612-00865": {
+    "description": "469457c436e264d4b6d01daf470cab3943060a89789f8e6be86a3ddffcee35d0",
+    "classification": "41b6b5f42b672a62d6be72c78adcecf0517dbb96137f2331612a9d10b5d01814",
+    "topics": "5dc955254f6016c60bdc0d1fd65b7ffae060061c3d4b03658299f6a48a879b42"
+  },
+  "paper:paper-arxiv-2612-15464": {
+    "description": "73509f91e322a5f025e251ed9e1ba92560aa86577dfc73b9e68834ea8647e165",
+    "classification": "3a01ea1e2c76f6c924d49e87b1d17b5871ea6f77295250ae5f9e8ee7aa90f7c7",
+    "topics": "2294aad38b21abed603f179351006e952eeae303e2470a1c3802bedc1765c033"
+  },
+  "paper:paper-arxiv-2607-18886": {
+    "description": "fa45c666773bfc26e7029b2be9ee75326b480a4da8357dd0c621e73e5edab4cd",
+    "classification": "826982689ce9703fb2ce019b0a61bb7426ad6466ffa7f6469295ae1216bf585a",
+    "topics": "fc69bc4c7540967ab52ea30ee959a0d96d1ff58db9201d9ca51906757a9f8981"
+  },
+  "resource:galatea-unified-source": {
+    "summary": "a697f7b928123b50e4bc794b7c09050d159eb5fd36437310fbef16dbfb83d141",
+    "detail": "f94ec03d0f73c6529871bb2b0dfc04649951593ba200a7d138e7fa04827155e7"
+  },
+  "resource:susuki-baylel-games": {
+    "summary": "6b5477dffc9807bd2c344f63150c37363c045e1ba1faff75f3df482eb0371287",
+    "detail": "1f700975761314da3f0a641444fee602ac4af031aa605a537293e0fedc3a1e0d"
+  },
+  "resource:godot-agent-harness-space8": {
+    "summary": "b23dcdd37388fdb2e0c2771a1f58e542e2e6093240a7acc37078b3c56fd36eb4",
+    "detail": "e318fcd1e507540e6bc6dcc99107237e1cbff73122a5e5af41a0faa817af07f0"
+  },
+  "resource:unity-gamedev-workflow-ghost-shadow": {
+    "summary": "5ff8526281cc467af1a2983d60ca44ea42ea2e2fa57e8d69adae023f0c73b860",
+    "detail": "a7d8fe5a2d771efce6881feb527a29b2a5f2748ef7c7dc6d3c3de08e2240f910"
+  },
+  "resource:blind-playtest-lukvy": {
+    "summary": "eac5fc0b4d9d5c783baaff84335b6c0f9e60be15aa087061b1ed820ddef6ed74",
+    "detail": "5dcd8871f3336a600d06da319025b11e1ba9be9f191af67fc417fb1508847bc9"
+  },
+  "resource:cozyclay-had0yun": {
+    "summary": "bf8c18642bb4a48175386befc2c8a1efe9bd43457ff71af5347aef9991d36ecb",
+    "detail": "a75905096b80f3e36957802a40b03662e3eef694b43399c8edc5453428c9714b"
+  },
+  "resource:godot-agent-skills-el4cteo": {
+    "summary": "52932da576f4407ba2f9219b54710da042314d6ee6661a225d55ba4a6cf4ee1e",
+    "detail": "fb818874ba24ae8d1618d49873dc0e9b379f19a2784488ffd8f02ade678d788a"
+  },
+  "resource:auto-game-builder-lifecharger": {
+    "summary": "43043ef57842944994348e7aefd9bde0f2b9cf78b862ba5b2ae8d72dfc60466d",
+    "detail": "98bdf01485735b42f013e54f6a25ce8dba345852a65b3f6e9d2a106dbdb6ac24"
+  },
+  "resource:game-performance-optimization-skv": {
+    "summary": "9816775035c6fc7df6039fe455fc695a6405c6c1b948018890c6a7e9fa1a2c75",
+    "detail": "18819c25b13653a32c30d6e0eaf05337b957c6cf1df2bd9580afd58e2b7b7f8c"
+  },
+  "resource:deterministic-pixel-art-chenamel": {
+    "summary": "cc51c6b69689bc466fabfeb61ca6a5672a3cd32bbd4ef22eeb4abdae31e2ad64",
+    "detail": "c9d7e964a5a53e2d34b35adf1b35cc6a1841af11fbd2c781a582033bbab9241f"
+  },
+  "resource:playdreams-harness-leanentropy": {
+    "summary": "7192dd6a1291622ca22261cbde507794f19d4e097132d580944490af98ae4db2",
+    "detail": "66790a4a5999511e8bc785de1b5a46ffc193db63e62feef2828a12e26fb8f5fb"
+  },
+  "resource:game-juice-m4bwav": {
+    "summary": "5cdbb5f82c5edfe788a5a26e1a5a0583bb52cec74007f2696088982febe27829",
+    "detail": "08605cb470f8be0ad80fc408f72c9d27fb54abe69b8d60e4f9a7aff83fd52631"
+  },
+  "resource:pixelator-ermancekic": {
+    "summary": "61311dae951afa57adb6a05f321b47e5f606b7a6291f0e605a351e375ee599b7",
+    "detail": "104004e66f53b97ab231f4fcc0da1299ec24c695299a256e86162dd015830ac2"
+  },
+  "resource:deslop-game-jvallejoarguez": {
+    "summary": "c9093fa872b98c15dc7d7bf22ad9d286a2db0c03491147899d11a173887df430",
+    "detail": "c63d60df3a3eac7e23e3852a6c895a084f8adad6a00769b89e81ad070e238192"
+  },
+  "example:verano-bay-lag1r": {
+    "description": "6d9c94039f317da61449c10291c87668c5128c0eea43a754fda564a0bbaafb9c",
+    "aiUse": "d9f43ed7334017383b18093e03452d342b16246bdffc29c4a26215916e018646",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:numpties-blazinchronic": {
+    "description": "689c8345844f5376ffe65867eac7111d9b713e39002d975f788bad29a4631c9b",
+    "aiUse": "b9c3a6362d09f0f6d63b4962b2eee5c0b1921283ebc26a74b8b9d7e3cfa5a25f",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:soft-focus-j3nrick": {
+    "description": "6870cf2e69b8ff2dadcd37d3b019ec19333abfa0ac22c23af39e018177d0128f",
+    "aiUse": "e0e0d0616ceb6b554604e66b7aff0a15650f9753a6c1fc1e592975b4f171df0a",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:parcelwing-omar-motion": {
+    "description": "f54c26e38313e75ebac2dc0602c10c994b932c2981b90d7d9406d63edf5d648d",
+    "aiUse": "6615685e0b3bc8a6eedac481918ba6e7956124d07c60792379076e0955eda0f5",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:glowshoal-omar-motion": {
+    "description": "667aa2f5a0791f3d36f507b6307e3643ef5dbef3125aa44fabd19797f6444890",
+    "aiUse": "d5404a6662a3f3e4fa9014b53aa967365c0bdaabeb8e7e20921e90231a85cd8f",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:chess-siege-infinite-defense-cuervo-games": {
+    "description": "9bb3f5b3a77970ceb6bec0a06a8d98a1d8d5031bcd2d18af9e029e5a42572e82",
+    "aiUse": "8c59653b1de9f305d70b2290bb335de9e38de3da5ad1845ef75f202efe23af7a",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:fuga-do-quintal-vitorlany": {
+    "description": "728a1e1c877064a07aa667f1fef79cdf905c882378f4c0b1fcd9771202f30c31",
+    "aiUse": "e67b2e0301d45aa81dfdda615f433677305ad88761ab7320b2b2cdaed0907509",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:claw-code-taavish-thaman-wandering-hermit": {
+    "description": "f041f0e4a3d19f9fb311616e787308d19f40dd5e21ae60e66cd3e2b77d18ae6a",
+    "aiUse": "2e96edf9861a8c07d422acb98feafe336b0fbc9317af9a4fad35a5598656eb05",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:newyear2027-yaley": {
+    "description": "e6e72a944cf6431d893cab17f0047eea2afd57450650c8c98405feeaa6a423e7",
+    "aiUse": "714d69e9e63cf87c880b738568154787320ddb27306c985468eeb8eb31130c85",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:ai-2030-uprising-josh-hunt-datumfoundrynine": {
+    "description": "ecf3a95713f85cbe087eec63492b2cfa609608e232256b1a8f0f846e892d40aa",
+    "aiUse": "bfc0a9ca1d2756a4d778447bb3c578b57c247784536fef26a3867ee6e5ab3234",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:peel-off-one-small-task": {
+    "description": "aff359709060a47ac62b65c02cd535c688ba60f84cc58c2c9405031426fe7d24",
+    "aiUse": "afc1b9683f41145ba6182dace07325da47953ef1f53670ba73cec7bac6d9706f",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:boost-or-die-feralfa-iron-falcon-games": {
+    "description": "7f7895e9cd85f3d969f305392d4364112ca1a2633036013438ae82c93108cc84",
+    "aiUse": "78f49044c612d3a9777f5e2293c9992a5cf0bdeb9d79a1c41c6d6e97dd11fad0",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
   }
 }
