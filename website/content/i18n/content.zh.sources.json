@@ -24927,5 +24927,165 @@
     "description": "42fc01cd51829e19263bcfd021501a5c7293ee0a17f9dd3c65d036d473bef048",
     "aiUse": "4d68db70dbaa96517836beac924c12478aac035812d985e01714b62eb288cc9d",
     "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "paper:paper-arxiv-1508-00377": {
+    "description": "cf1c651d1cbe5542680e8649cd1d15e8c383d386a6cb1a31b8d0a7ec66f7a0b4",
+    "classification": "260bc9b8d9653c4cfe02debb6e05bd7d452c95275901bf2e3e6682e4f2fa85bb",
+    "topics": "cc295d4b040d14461c28c1c79475b2565f5cd4f81f6bf3aa56e20ef73e40cfb6"
+  },
+  "example:grand-tour-of-absurdity-bojlahg": {
+    "description": "67546a3adba7655da5c3db7e300037a718b9d5fa20a1c8375a61b7fa9903d135",
+    "aiUse": "21daedb8f3df60693e08e1cff619f50f0e4651dd257b3d70f5112e4829214ce1",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:vertex-survivors-iamsebastiandev": {
+    "description": "16480e76f91cff2880fc1c515dd95a20193ee0af94c6b326653e95b8c9ca5826",
+    "aiUse": "d5d8b0d64b03aa5515210af035cc70ec6c0b3c8319d5925e62b3ad1fae86dc40",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:mazza-bechamallow": {
+    "description": "946051e539a5d82c3c90c9487dc0d404046b94978bae3cf151fa83231f34dd99",
+    "aiUse": "429e0431abf744722ae31b8bf8b8296684ffd0318f61b06f0a819a739cfde1e9",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:wreckrush-wreckrush": {
+    "description": "80ec300808aef391f1934a3652ff310a09119f2c7600ad7cab9cb083bfe7dc9e",
+    "aiUse": "26767ba0b73e46f434b6407c8ff7df364fd742857dfd98f0479f03871bb39f20",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:atlas-football-zhaoryder": {
+    "description": "d5e5ae40c215d4ef9593356e5b192befe3dc1bbafd22798c27c7ba2153f4d268",
+    "aiUse": "f383160091203bfb11f4eb192b0cda39604226cd2a377999730aa5ece3a426c2",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:bitume-city-3d-deepmind-studio": {
+    "description": "ecb7a30011b172b354aca3be9dfad5af98e9839bf77e071bdc0d5dfcc45f18e5",
+    "aiUse": "94ba234f5984d73899f394734ee9adc104ac009ed99ad2d81de1b59ae678b3ea",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:cortex-ignition-episode-i-archlight-bonnie-studios": {
+    "description": "08d8f0f91c5862d5ff2048f469eedc8fb95b7ce8612f878a9553c61b5d6ff467",
+    "aiUse": "b8855f74291540f3fb8d3b1c54221d7c6e7fb6f9eabac0837a0616046320b791",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:valdmark-ynotved": {
+    "description": "0684367248621bedf40e23e55da683598c102a3a63aa02b7f9a889b965f408b0",
+    "aiUse": "7bb47b56f79da378444d4e5c7a893cf6f0960c0e47ddaf3adabef4bfb35aeb86",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:pixel-football-manager-bezverec": {
+    "description": "13ceb2eb8a3e5910c016d90a68d2d492480e05e4c069770b381b44a3b7ac1cb7",
+    "aiUse": "ae635ad867869cb5e3953e4f8f02df5ed44326dfaf3c3a66db51215890892964",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:floor-scrubber-empire-giant-bathroom-cleaning-simulator-somehow-shipped": {
+    "description": "390b209bbc0563ba3e8d013189bc85ad2c30ee9cfcfebed878cb4c721c547a66",
+    "aiUse": "a0169dd8d84397e0f314cdfefe0fab54dd2ab399d6a523fe3d1fb08d334e95a7",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:football-3d-medeurop": {
+    "description": "3d409cbc6fa832366519ce2a630873e5684a511d0573b7682bd19a9172ad8dd3",
+    "aiUse": "377c4fafd9eb939eb98bfbd9f60b8c884ae0c5e6bf55d94b6ef6832ac7c4c68b",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:garden-tycoon-coyote-games": {
+    "description": "43e021c069a3562a5f3c458cbdf5d6a89cae49ff33d5af8d4314eb06808af0e1",
+    "aiUse": "11f7244e923416a99efd0bb82a1d6f6b709bfb633da63c6d9efcd9ec5d3f8c1d",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:please-stay-in-frame-atlas": {
+    "description": "25370a80a57575e44155d02b6311e8060c8062e3fdd83e79928d0114606f9d82",
+    "aiUse": "c29b5bdb6d5c1a31c1dcea35dc65b52d3bbda40e6daaab4ed4698ccaf79a8211",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:art-cat-burglar-aely": {
+    "description": "a8c973bb14d958bf1b3c77274b98359b26940cf27adaf2bd1683dd1743e7554c",
+    "aiUse": "d6abbbb3018c52070d7d492d8ea3f6b45e63286654466e41b54f37f295462eb2",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:beyond-the-flame-rxzby": {
+    "description": "dc3e72d5b74eb7d014218ddd0acf27832a6a8cabf8584eadcfbb6fb934fb017c",
+    "aiUse": "69a8c8119a107c055fc757f8aab881e43b596c3ee9af1e84b899c34cb8924ae6",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:nine-laps-purrfect-games-studio": {
+    "description": "a19b5c8459985d34547923cbfdb2e09e78cb6ade3b643f0b83709a734e9ce1e0",
+    "aiUse": "df474a37ee82aefd05bae349d55e9b57b712eb3347754092bf788d567759e4d4",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:day-dusk-dark-dudefuelgames": {
+    "description": "b485a49a1dfaea6059bf88e05e536d79ac85aeffe48ea87a87d29a625dcdaf7f",
+    "aiUse": "141fd591dba6aac8353fc1af513f5633b606e4ed173badc6888c47a1ca3b0b17",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:out-of-frame-nyxalium": {
+    "description": "b6e511c635e849a9a4a9ad12918b5f2b0cc368e73c002133ae24e6f90323b6a5",
+    "aiUse": "862a448e71c7c5e1874c2125b9cc433f5f8ce7a68e3b4ef75679ff556559757c",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:all-you-mean-to-me-woflo": {
+    "description": "bff044f2ee5708988e35c6cc94086a92085c1e4410874657d2efb4e1ea1eabd0",
+    "aiUse": "a3e452975f283245a3ac42a39b9a65a9d4885f800998222fa63bf8fd4270560f",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:back-soon-atlas": {
+    "description": "0d20a60c131d47a082bdef95d9bc1e6f4b8fa1a70a9cbc7b9e0765acd7ec5540",
+    "aiUse": "3653c5d238f37681f6b81f84ab981faeb9680299b264365d8ab80f50277eb812",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:long-stay-cocolitocollective": {
+    "description": "b62bf949d11464f6f8eedc89e9affd50694212dfce4d0142a09f15dfdc2ce13a",
+    "aiUse": "366aeadbd024d6c8f8f225b2312b6aaa6f4f0d73c3915c0341864a571b235b78",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:shoreshot-korusagi": {
+    "description": "f4170a60572a95e9a3b3372ab66cbc428e3484512b19c0aee2529b57e2f207a1",
+    "aiUse": "2c650e45e45f58d3c5a8564a120eb3a578c5f9973191a0b408628f1beaaea726",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:why-is-my-food-late-retro-voxel-games": {
+    "description": "538023696ce7d2625baa2c07e25f61627f0df53b9b24eaa6497f95f326ebb1a5",
+    "aiUse": "5b491247211f5acecc96d3ed6cef946b83d546242bc415225fd621e81cf46beb",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:sorry-we-re-full-wayfold-studio": {
+    "description": "671ef99abdcb32a16ba3be9a5a41d490c17bf3cc9fd6f2719126335de7766d27",
+    "aiUse": "2c324f20293e0aedf51bacbfd8cc9e879570f31b98a575e773902ff61e6faf8a",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:late-arrivals-anja-s-vibe-workshop": {
+    "description": "f5f53f6f579ae5615aa65b2ff4df97b5ce7c87ca4d8445f156c260d6d90947e6",
+    "aiUse": "a25b5540a009ad74a84de1db22bfa3d47097dd5f51db704514a36ffee6c1ae5b",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:the-late-post-claude-overnight-ai": {
+    "description": "e589c03b85a1f660212622b7475721daeff680b9651f0a8e5d8672cc1da1c233",
+    "aiUse": "c75f20fa546ce1846c3c19cd766d8d66e66d2d167d3bfc17c6c31ecd7bac6bfa",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:london-overgrown-dg": {
+    "description": "d19777279c12efe886f025d3871c560bef8dfba09aeef613183811f1daa95077",
+    "aiUse": "c1a96326162829783cad9f2acfc12b82a8281cbb770b432b2db82202a6393418",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:solar-bloom-azzaisme": {
+    "description": "34ee26fa0e43ee63f4090548f4cffaab655db16466c060d450ab774ae3fb7a61",
+    "aiUse": "38489359d456f1c966859c7033ad7ad29db7db5e632b1ef4067341eaf64faed4",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:solarpunk-house-designer-aely": {
+    "description": "e0dc75134dcea6a222af32691daafee78a3ef8dbd3b39d83ccb9ac0f0e1ed3ed",
+    "aiUse": "3444025025602b2cfe967e2b7424edcb3b5df1bfad5e589addf0400fe29f3bea",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:nerfed-ohge-games": {
+    "description": "765f665baecd52286255bd24008e3ea2b2875cf46861bb859bd6c009ff0d4c4b",
+    "aiUse": "bfcdd9e4ae73978583ab5ea913f2ab9d1cf77fecaf7113534975dda45c872dea",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:i-can-explain-chelios": {
+    "description": "e166aec8578977fdda10c947f03a762dda7568436cf3ac752849c17f8c97ece4",
+    "aiUse": "3811ea476fee45b655564f8776839e7ccd01a11a4d0df53e36c0e0c033197058",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
   }
 }

@@ -88313,5 +88313,69 @@
         "Author-reported experiments only. Source README describes the controller as preview and the repository as community maintained. Third-party animation and model terms remain separate. No old dependency installation, native build, audio or video accessed."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-1508-00377",
+    "title": "Using Behavior Objects to Manage Complexity in Virtual Worlds",
+    "description": "Industry case study of modular NPC behavior scripting for large open-world games.",
+    "authors": "Martin Černý, Tomáš Plch, Matěj Marko, Jakub Gemrot, Petr Ondráček, Cyril Brom",
+    "year": 2017,
+    "publication": "IEEE Transactions on Computational Intelligence and AI in Games 9(2), 166–180, June 2017; DOI 10.1109/TCIAIG.2016.2528499; reviewed arXiv v2 (November 2015)",
+    "referenceType": "journal-paper",
+    "primaryRole": "runtime",
+    "roles": [
+      "runtime"
+    ],
+    "topics": [
+      "NPC behavior architecture",
+      "Behavior trees",
+      "Open-world game AI"
+    ],
+    "url": "https://arxiv.org/abs/1508.00377v2",
+    "arxivId": "1508.00377",
+    "pdfUrl": "https://arxiv.org/pdf/1508.00377v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author preprint",
+        "url": "https://arxiv.org/abs/1508.00377v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned implementation, qualitative evaluation and limitations",
+        "url": "https://arxiv.org/pdf/1508.00377v2"
+      }
+    ],
+    "classification": "The authors describe five implementations of behavior objects that group related behavior and contextual data, using tree injection in a commercial open-world game AI system. Section VII uses two rounds of qualitative interviews with six studio scripters, not a controlled quantitative comparison. The authors report deployment in a public alpha, debugging and tooling limitations, and visible coordination lag when many NPCs queued at one door. No public implementation identified in the reviewed paper or title search; no independent reproduction.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author preprint",
+          "url": "https://arxiv.org/abs/1508.00377v2"
+        },
+        {
+          "label": "Versioned implementation, qualitative evaluation and limitations",
+          "url": "https://arxiv.org/pdf/1508.00377v2"
+        },
+        {
+          "label": "Publisher bibliographic record",
+          "url": "https://www.computer.org/csdl/journal/ci/2017/02/07406730/13rRUxYINaU"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1109/TCIAIG.2016.2528499"
+        }
+      ],
+      "notes": [
+        "Reviewed arXiv v2, sections VI–VIII. Published article metadata corroborated by IEEE Computer Society. Author report and qualitative findings only; no game source, assets or runtime obtained."
+      ]
+    }
   }
 ]
