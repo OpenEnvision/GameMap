@@ -14129,5 +14129,253 @@
       "查阅作者页面和作者公开的真实游戏画面。",
       "观察虚构局内状态；未独立运行、获取游戏包或音频。"
     ]
+  },
+  "example:grand-tour-of-absurdity-bojlahg": {
+    "description": "具有农场调查与驾驶段落的超现实第三人称冒险原型。",
+    "aiUse": "作者披露 OpenAI Codex 辅助编码与写作、Tripo Studio 参与角色制作。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:vertex-survivors-iamsebastiandev": {
+    "description": "具有几何形状群体升级与持续成长的平面生存 Roguelite。",
+    "aiUse": "作者披露使用 AI 辅助 TypeScript、Three.js 与 Nørd 开发，未明确编码客户端。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:mazza-bechamallow": {
+    "description": "以连锁球体、机器人遭遇与连击升级为特色的风格化竞技场街机游戏。",
+    "aiUse": "作者披露 AI 辅助代码与文本，未确认具体编码助手。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:wreckrush-wreckrush": {
+    "description": "具有机器人对局与涡轮足球模式的多彩车辆竞技场游戏。",
+    "aiUse": "作者披露 AI 辅助美术与代码；浏览器机器人模式仅有作者说明，未独立运行。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:atlas-football-zhaoryder": {
+    "description": "包含射门选择与守门员练习的点球大战体育游戏。",
+    "aiUse": "作者的 AI 声明包含代码，未明确编码客户端。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:bitume-city-3d-deepmind-studio": {
+    "description": "具有第三人称探索与车辆任务的移动端开放城市游戏。",
+    "aiUse": "作者披露 AI 辅助代码、图形、声音与文本；具体工具未确认。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:cortex-ignition-episode-i-archlight-bonnie-studios": {
+    "description": "具有相互连接场景的复古 PlayStation 自制动作 RPG 原型。",
+    "aiUse": "作者披露智能体辅助编码与 PSoXide 画面捕获，未明确编码客户端。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:valdmark-ynotved": {
+    "description": "具有资源管理与探索机制的中世纪队伍和定居点沙盒 RPG。",
+    "aiUse": "作者披露使用 Claude 与 ChatGPT 辅助 Godot 编程和制作。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:pixel-football-manager-bezverec": {
+    "description": "具有比赛模拟、阵容管理和赛季成长的文字界面足球经营游戏。",
+    "aiUse": "作者将其描述为 AI 编码的浏览器游戏，未明确编码客户端。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:floor-scrubber-empire-giant-bathroom-cleaning-simulator-somehow-shipped": {
+    "description": "具有任务进度与设备升级的巨型房间清洁模拟游戏。",
+    "aiUse": "作者的 AI 声明包含代码，未明确具体助手。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:football-3d-medeurop": {
+    "description": "具有开放比赛与生涯成长模式的虚构足球游戏。",
+    "aiUse": "作者披露 AI 辅助代码、美术、解说与写作，未确认具体编码客户端。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:garden-tycoon-coyote-games": {
+    "description": "具有雨水资源、作物销售与地图成长的第一人称园艺经营游戏。",
+    "aiUse": "作者将 Three.js 代码归于 Claude，并披露人工及机器人测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:please-stay-in-frame-atlas": {
+    "description": "围绕将逃出的画作元素放回画框并清理展厅的第一人称博物馆解谜。",
+    "aiUse": "作者将编程归于 Claude Code，并披露独立的模型及制作工具。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:art-cat-burglar-aely": {
+    "description": "发生在虚构猫主题博物馆中的固定等距视角潜行解谜。",
+    "aiUse": "作者将游戏代码归于 Claude Code，并披露独立的美术、模型与动画工具。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:beyond-the-flame-rxzby": {
+    "description": "具有火把目标、物品栏与成长的第一人称幻想地牢探索游戏。",
+    "aiUse": "作者的 AI 声明包含代码，未明确具体助手。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:nine-laps-purrfect-games-studio": {
+    "description": "具有扫地机器人赛车、主题赛道及圈数进度的卡通猫咪竞速游戏。",
+    "aiUse": "作者声明 AI 辅助代码及制作，未明确具体编码客户端。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:day-dusk-dark-dudefuelgames": {
+    "description": "具有昼夜循环与庇护所建造的等距视角虚构生存殖民地经营游戏。",
+    "aiUse": "作者披露生成式 AI 用于代码和制作，未明确编码客户端。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:out-of-frame-nyxalium": {
+    "description": "具有空间解谜与多种视觉渲染风格的无文字画作世界冒险。",
+    "aiUse": "作者将游戏代码与渲染归于 Claude Opus 5.5。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:all-you-mean-to-me-woflo": {
+    "description": "发生在博物馆画作内部的无文字笔触解谜平台游戏。",
+    "aiUse": "作者将实现归于 Claude Code，并披露脚本化测试玩家。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:back-soon-atlas": {
+    "description": "具有园艺、家具布置与剧情订单的太阳朋克城镇修复游戏。",
+    "aiUse": "作者披露由人主导创作、Claude Code 辅助 Three.js 开发。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:long-stay-cocolitocollective": {
+    "description": "具有家庭订单与季节成长的固定视角像素农场修复游戏。",
+    "aiUse": "作者将游戏与 Pixel 3D 美术流程归于 Claude 及 Claude Code。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:shoreshot-korusagi": {
+    "description": "具有建造、资源管理与虚构遭遇的像素岛屿村庄策略游戏。",
+    "aiUse": "作者将原始 jam 版本的 HTML5 Canvas 与 JavaScript 代码归于 Claude。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:why-is-my-food-late-retro-voxel-games": {
+    "description": "具有虚构订单计时和评分反馈的第一人称骑车送餐街机游戏。",
+    "aiUse": "作者将代码归于 Claude Opus 与 Sonnet，并披露独立的美术及声音工具。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:sorry-we-re-full-wayfold-studio": {
+    "description": "具有住客选择及对话的复古第一人称汽车旅馆职员叙事游戏。",
+    "aiUse": "作者披露 Godot 与 Claude Code，以及独立的制作工具。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:late-arrivals-anja-s-vibe-workshop": {
+    "description": "具有连接符号和夜晚进度的幽灵旅馆房间匹配解谜。",
+    "aiUse": "作者将设计、代码与文本归于由人主导的 Claude Code，并披露独立生成美术。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:the-late-post-claude-overnight-ai": {
+    "description": "具有信件、对话与时间进度的冬季村庄送信冒险。",
+    "aiUse": "作者账号披露 Claude Code 为比赛制作代码、像素图脚本与写作。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:london-overgrown-dg": {
+    "description": "具有探索、送货及骑行挑战的虚构植被城市骑行 RPG。",
+    "aiUse": "作者声明 AI 辅助编码与地图衍生的虚构城市，未确认确切编码客户端。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:solar-bloom-azzaisme": {
+    "description": "具有机器人探索及资源收集的第三人称岛屿修复游戏。",
+    "aiUse": "作者披露 AI 辅助代码、图形与文本，所审阅页面未确认具体编码客户端。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:solarpunk-house-designer-aely": {
+    "description": "具有预算、昼夜进度及模拟能源约束的虚构住宅设计解谜。",
+    "aiUse": "作者将实现与测试归于 Claude Code，并披露人主导的设计及试玩。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:nerfed-ohge-games": {
+    "description": "具有虚构动态规则与楼层成长的俯视街机动作游戏。",
+    "aiUse": "作者将游戏编程归于使用 Opus 5.5 的 Claude Code，并披露独立的叙事及制作模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:i-can-explain-chelios": {
+    "description": "具有时间、叙事修正及页面收集的笔记本风格平台喜剧游戏。",
+    "aiUse": "作者将初始代码归于 OpenAI Codex，大量修订归于 Claude，并由人主导。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
   }
 }
