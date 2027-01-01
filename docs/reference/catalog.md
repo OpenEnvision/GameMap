@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1120 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1132 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -29,9 +29,9 @@ This catalog lists **1120 resources** across game engines, assets, coding agents
 - [2. Engine & creation MCP servers](#engine-mcp) — 19 resources
 - [3. Engines & rendering](#engines) — 170 resources
 - [4. 2D art & sprites](#2d) — 351 resources
-- [5. 3D assets & animation](#3d) — 265 resources
+- [5. 3D assets & animation](#3d) — 271 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 221 resources
+- [7. Game creation & design](#production) — 227 resources
 - [8. Publishing](#publishing) — 28 resources
 
 <a id="agents"></a>
@@ -5661,6 +5661,12 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [CozyClay](https://github.com/HaD0Yun/CozyClay) · 2026 | Local Three.js scene editor with revisioned source edits, object and camera controls, timeline shots and MCP-based visual inspection. | Tools & platforms | Assets / Scenes / Testing |
 | [VertoMesh](https://github.com/refonzy/vertomesh) · 2027 | A lightweight browser 3D modeling editor with geometry exports and a separate local MCP scene API. | Tools & platforms | Assets / Scenes |
 | [Monster Motion MCP](https://github.com/KYYXX-706/monster-motion-3d-mcp) · 2026 | A local Blender-oriented creature animation and sprite-atlas production pipeline with a structured MCP interface. | Tools & platforms | Assets / Scenes / Testing |
+| [Blender Production MCP](https://github.com/DiegoArias32/blender-production-mcp) · 2026 | Blender MCP production workflow layer for candidate-based mesh, rig, animation and material inspection. | Tools & platforms | Assets / Testing |
+| [mcp-blender-agent](https://github.com/PoBruno/mcp-blender-agent) · 2026 | Typed Blender MCP bridge for model, rig, animation and asset export operations. | Tools & platforms | Assets / Shipping |
+| [Claude Blender Integration](https://github.com/rotembab/claude-blender-integration) · 2026 | Blender MCP integration with modeling, sculpting, rigging and animation playbooks. | Tools & platforms | Assets / Testing |
+| [Blender MCP Server (djeada)](https://github.com/djeada/blender-mcp-server) · 2026 | Blender MCP recipe and asset pipeline with reusable project builds and engine-oriented outputs. | Tools & platforms | Assets / Scenes / Shipping |
+| [Effigy](https://github.com/Rinellasky/effigy) · 2026 | Local versioned 3D asset pipeline with a separate backend and an MCP-facing workflow client. | Tools & platforms | Assets / Scenes / Shipping |
+| [AssetForge (InFaNsO)](https://github.com/InFaNsO/AssetForge) · 2026 | Early modular Blender asset-pipeline core with backend selection, stage provenance and validation hooks. | Tools & platforms | Assets / Testing / Shipping |
 | [Blender](https://github.com/blender/blender) | An open-source 3D creation suite for modeling, materials, rigging, animation, simulation, and rendering. | Tools & platforms | Assets / Scenes / Testing |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos's official Blender glTF 2.0 importer and exporter source, including validation and roundtrip tests. | Tools & platforms | Assets / Scenes / Testing / Shipping |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | Turns reference images into geometry and textures for 3D asset pipelines. | Tools & platforms | Assets |
@@ -6443,6 +6449,42 @@ Tags: `3D modeling` · `Three.js` · `glTF` · `Agent tools` · `Source review`.
 Pinned MIT code defines MCP workflows for species specs, preview jobs, validation and lossless atlas packs with adapters. QA source checks deliverable presence, frame counts, alpha margins, loop endpoints and hashes; these are not sufficient to prove 3D foot contact, perceptual animation quality or equal results across models. Author showcases and reported tests were not independently reproduced. No artwork, video, audio, package, render or engine integration was fetched or run.
 
 Tags: `Blender` · `Creature animation` · `Sprite atlases` · `MCP` · `Source review`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/KYYXX-706/monster-motion-3d-mcp/tree/34a958c3150ac87247d78eb644132c65142304b9) · [Pinned README.md](https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/README.md) · [Pinned LICENSE](https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/LICENSE) · [Pinned server.py](https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/server.py) · [Pinned cel3d/qa.py](https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/cel3d/qa.py) · [Pinned cel3d/export_game.py](https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/cel3d/export_game.py)
+
+**[Blender Production MCP](https://github.com/DiegoArias32/blender-production-mcp)**
+
+The repository identifies an independent MIT derivative of MCP for Blender retaining Siddharth Ahuja's copyright. The pinned installation checker lists production scene audit, checkpoint and foot-sliding tools via stdio while explicitly avoiding addon connection or scene modification. Author qualification is Windows/Blender-specific and technical checks do not establish visual quality. No runtime, assets, telemetry, credentials or external services accessed.
+
+Tags: `Blender` · `MCP` · `Animation QA` · `Mesh validation`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/DiegoArias32/blender-production-mcp/tree/49d230bd4531b2bccb66bd85228e62945e87e27f) · [Pinned README.md](https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/README.md) · [Pinned LICENSE](https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/LICENSE) · [Pinned verify_install.py](https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/scripts/verify_install.py) · [Pinned validation.md](https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/docs/validation.md) · [Pinned server.py](https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/src/blender_mcp/server.py) · [Pinned NOTICE.md](https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/NOTICE.md)
+
+**[mcp-blender-agent](https://github.com/PoBruno/mcp-blender-agent)**
+
+Pinned Python HTTP server queues addon commands for Blender's main thread; architecture describes checked inputs, local token and version handshake. Author explicitly notes incomplete export formats, possible no-op mesh tools, and no rollback of partially failed commands. No independent engine integration or visual verification; no installation, execution or assets accessed.
+
+Tags: `Blender` · `MCP` · `Rigging` · `FBX/glTF`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/PoBruno/mcp-blender-agent/tree/febc0ac205ca63a7ce6b8d868835287f2db6fbaa) · [Pinned README.md](https://github.com/PoBruno/mcp-blender-agent/blob/febc0ac205ca63a7ce6b8d868835287f2db6fbaa/README.md) · [Pinned LICENSE](https://github.com/PoBruno/mcp-blender-agent/blob/febc0ac205ca63a7ce6b8d868835287f2db6fbaa/LICENSE) · [Pinned server.py](https://github.com/PoBruno/mcp-blender-agent/blob/febc0ac205ca63a7ce6b8d868835287f2db6fbaa/BlenderAgent/server.py) · [Pinned ARCHITECTURE.md](https://github.com/PoBruno/mcp-blender-agent/blob/febc0ac205ca63a7ce6b8d868835287f2db6fbaa/docs/ARCHITECTURE.md)
+
+**[Claude Blender Integration](https://github.com/rotembab/claude-blender-integration)**
+
+Pinned app registers selectable toolsets and forwards operations to a Blender addon socket, including an arbitrary Python operation. Author documents checkpoints, capture and mesh reports; experimental UniRig and Hunyuan3D integrations need separate services and dependencies, and UniRig has not been tested on a real installation by the author at this revision. No model, credentials, external API, editor or runtime accessed.
+
+Tags: `Blender` · `MCP` · `Rigging` · `Asset pipeline`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/rotembab/claude-blender-integration/tree/67b1ddb75d1a1acdcb3b809450c25e417002b3f0) · [Pinned README.md](https://github.com/rotembab/claude-blender-integration/blob/67b1ddb75d1a1acdcb3b809450c25e417002b3f0/README.md) · [Pinned LICENSE](https://github.com/rotembab/claude-blender-integration/blob/67b1ddb75d1a1acdcb3b809450c25e417002b3f0/LICENSE) · [Pinned pyproject.toml](https://github.com/rotembab/claude-blender-integration/blob/67b1ddb75d1a1acdcb3b809450c25e417002b3f0/server/pyproject.toml) · [Pinned app.py](https://github.com/rotembab/claude-blender-integration/blob/67b1ddb75d1a1acdcb3b809450c25e417002b3f0/server/src/claude_blender_mcp/app.py)
+
+**[Blender MCP Server (djeada)](https://github.com/djeada/blender-mcp-server)**
+
+Pinned RPG pack script opens a stdio MCP session, measures calls/bytes, configures reviewed script and output roots and uses incremental rebuilds; the example states no language model is run for its call-count comparison. Creator documents stylized-character and scene limitations; scripts can write files and call approved engine binaries. No Blender/Godot invocation, game package, media or assets accessed.
+
+Tags: `Blender` · `MCP` · `Asset recipes` · `glTF`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/djeada/blender-mcp-server/tree/d6b9ea5e07739112c6df74bf5419cb09272fa05a) · [Pinned README.md](https://github.com/djeada/blender-mcp-server/blob/d6b9ea5e07739112c6df74bf5419cb09272fa05a/README.md) · [Pinned LICENSE](https://github.com/djeada/blender-mcp-server/blob/d6b9ea5e07739112c6df74bf5419cb09272fa05a/LICENSE) · [Pinned rpg_pack.py](https://github.com/djeada/blender-mcp-server/blob/d6b9ea5e07739112c6df74bf5419cb09272fa05a/scripts/rpg_pack.py)
+
+**[Effigy](https://github.com/Rinellasky/effigy)**
+
+Pinned stdio MCP source exposes an HTTP backend client, defaults to a loopback API, uses append-only asset versions and represents GPU steps as jobs. Creator documents mesh generation, cleaning, texture and rig/export chains and hardware constraints. The MIT repository license is not blanket model, asset or generated-output clearance; author performance and offline claims were not independently tested. No weights, model assets, credentials, installation or runtime accessed.
+
+Tags: `3D assets` · `MCP` · `Asset pipeline` · `Versioning`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/Rinellasky/effigy/tree/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc) · [Pinned README.md](https://github.com/Rinellasky/effigy/blob/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc/README.md) · [Pinned LICENSE](https://github.com/Rinellasky/effigy/blob/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc/LICENSE) · [Pinned effigy_server.py](https://github.com/Rinellasky/effigy/blob/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc/mcp/effigy_server.py)
+
+**[AssetForge (InFaNsO)](https://github.com/InFaNsO/AssetForge)**
+
+Pinned pipeline orders stages, records backend/validation state and distinguishes guided blocking from expert warnings; its default validator can pass and absent backends may be skipped, so successful orchestration alone is not a validated game-ready export. Author development plan places MCP in a later phase and describes optional paid model services. No model, service, asset, addon or runtime accessed.
+
+Tags: `Blender` · `Asset pipeline` · `Validation` · `Provenance`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/InFaNsO/AssetForge/tree/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd) · [Pinned README.md](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/README.md) · [Pinned LICENSE](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/LICENSE) · [Pinned pyproject.toml](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/pyproject.toml) · [Pinned pipeline.py](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/assetforge/core/pipeline.py) · [Pinned DEVELOPMENT_PLAN.md](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/DEVELOPMENT_PLAN.md)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -8107,6 +8149,7 @@ Tags: `Browser games` · `Game Skill` · `Browser feedback` · `GameCoder-27B`. 
 | [3D Game Kit](https://github.com/Yadavbalbir/3d-game-kit) · 2026 | A browser game starter that turns public map data into a configurable 3D walking and driving environment. | Tools & platforms | Planning / Coding / Scenes |
 | [Game Dev Studio (toilanguyen2910)](https://github.com/toilanguyen2910/game-dev-studio) · 2026 | Reusable game-development roles, skill templates and hypothesis-driven prototype workflows. | Tools & platforms | Planning / Coding / Scenes / Testing |
 | [SceNoCo Three](https://github.com/RomaRogov/scenoco-three) · 2026 | Unity-style three.js scene and behaviour framework with TypeScript and deterministic test APIs. | Tools & platforms | Planning / Coding / Scenes / Testing |
+| [Builders Gate](https://github.com/Thepizzapie/BuildersGate) · 2026 | Multi-agent game-production orchestration over MCP with project-scoped design, queue and engine adapters. | Tools & platforms | Planning / Coding / Scenes / Testing / Shipping |
 | [Nakama](https://heroiclabs.com/docs/nakama/) | Add accounts, matchmaking, persistent player data, and multiplayer sessions to a game. | Tools & platforms | Coding / Testing / Shipping |
 
 <details>
@@ -8166,6 +8209,12 @@ Pinned core exports play, simulate, behaviours and runtime helpers; tests docume
 
 Tags: `Three.js` · `Testing` · `Game framework` · `TypeScript`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/RomaRogov/scenoco-three/tree/b3e893a7687a77308e328b6ab616201576b7a67d) · [Pinned README.md](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/README.md) · [Pinned LICENSE](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/LICENSE) · [Pinned package.json](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/packages/core/package.json) · [Pinned index.ts](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/packages/core/src/index.ts) · [Pinned TESTING.md](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/packages/core/TESTING.md) · [Pinned SKILL.md](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/skills/scenoco-game/SKILL.md)
 
+**[Builders Gate](https://github.com/Thepizzapie/BuildersGate)**
+
+Pinned FastMCP server describes per-call project selection and context isolation; its CLI exposes initialization, adoption, dashboard and client wiring. Author documents SQLite coordination, file-lock and review gates, with Windows primary and no built-in monetary spending limit. Provider-backed generation may incur charges; no external service, project, credentials, music, audio, setup or runtime accessed.
+
+Tags: `MCP` · `Multi-agent` · `Godot` · `Production workflow`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/Thepizzapie/BuildersGate/tree/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499) · [Pinned README.md](https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/README.md) · [Pinned LICENSE](https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/LICENSE) · [Pinned pyproject.toml](https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/pyproject.toml) · [Pinned server.py](https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/src/bgate_mcp/server.py) · [Pinned main.py](https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/src/bgate_cli/main.py)
+
 **[Nakama](https://heroiclabs.com/docs/nakama/)**
 
 Start a local Nakama server and compatible database with the official Docker Compose example. Choose a client SDK for your engine. Connect two test accounts to a single match and compare the state seen by both clients. In the relayed model, the server forwards game messages. To validate player actions on the server, implement rules in an authoritative match handler.
@@ -8221,6 +8270,7 @@ Tags: `Multiplayer` · `Game backend` · `Matchmaking` · `Player data`. Source 
 | [PlayDrop Agent Plugin](https://github.com/playdrop-ai/playdrop-plugin) · 2026 | Agent plugin and remote connection instructions for private browser-game testing and publication. | Tools & platforms | Testing / Shipping |
 | [AlterLab GameForge](https://github.com/AlterLab-IEU/AlterLab_GameForge) · 2026 | Game development skill collection with hypothesis-driven prototypes and release-separated game testing hooks. | Tools & platforms | Planning / Coding / Scenes / Testing |
 | [Godot Engine Skill (VTSTech)](https://github.com/VTSTech/skills) · 2026 | Standalone Godot 4 game-development reference skill within a broader agent skill repository. | Tools & platforms | Planning / Coding / Scenes / Testing |
+| [Godot Game Dev Studio (Powehi)](https://github.com/bgrenat/godot-game-dev-studio) · 2026 | Curated Godot agent-skill distribution with QA gates and studio-style role guidance. | Tools & platforms | Planning / Coding / Scenes / Testing / Shipping |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -8486,6 +8536,12 @@ Tags: `Agent skills` · `Prototyping` · `Playtesting` · `Test hooks`. Source r
 Pinned game-specific skill covers project architecture, scenes, input, physics and development conventions. The surrounding repository also includes unrelated skills; this entry refers only to the Godot module. Markdown instructions are not a runnable engine or a verified project. No other skills installed, no editor, game or test executed.
 
 Tags: `Godot` · `Agent skills` · `Game architecture` · `Reference`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/VTSTech/skills/tree/029c965c57aca8bc2b713072b04e59c560d15e6a) · [Pinned README.md](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/README.md) · [Pinned LICENSE](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/LICENSE) · [Pinned SKILL.md](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/godot-engine/SKILL.md)
+
+**[Godot Game Dev Studio (Powehi)](https://github.com/bgrenat/godot-game-dev-studio)**
+
+Pinned QA skill specifies acceptance criteria, smoke paths, regression risks, captures and confirmed/refuted/inconclusive evidence. NOTICE attributes upstream skill families and packaging to Powehi; the overall distribution uses LGPL-3.0, while imported files may retain separate terms. Optional external playtest service is not builtin independent verification. No plugin, account, service, engine or runtime accessed.
+
+Tags: `Godot` · `Agent skills` · `QA` · `Studio workflow`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/bgrenat/godot-game-dev-studio/tree/10551aec82a89ae15d1f56beaba35e954803193f) · [Pinned README.md](https://github.com/bgrenat/godot-game-dev-studio/blob/10551aec82a89ae15d1f56beaba35e954803193f/README.md) · [Pinned LICENSE](https://github.com/bgrenat/godot-game-dev-studio/blob/10551aec82a89ae15d1f56beaba35e954803193f/LICENSE) · [Pinned NOTICE.md](https://github.com/bgrenat/godot-game-dev-studio/blob/10551aec82a89ae15d1f56beaba35e954803193f/NOTICE.md) · [Pinned SKILL.md](https://github.com/bgrenat/godot-game-dev-studio/blob/10551aec82a89ae15d1f56beaba35e954803193f/skills/studio-qa-playtest-lead/SKILL.md)
 
 </details>
 
@@ -8813,6 +8869,10 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [Godot MCP (shin2344234)](https://github.com/shin2344234/godot-mcp) · 2026 | Godot editor and headless MCP bridge with scene editing and editor viewport capture. | Tools & platforms | Coding / Scenes / Testing |
 | [Godot MCP Toolkit (NPGameDev)](https://github.com/NPGameDev/godot-mcp-toolkit) · 2026 | Godot editor add-on that exposes project and runtime tools through a companion MCP bridge. | Tools & platforms | Coding / Scenes / Testing |
 | [Joshua Game Step MCP](https://github.com/tdotlab/joshua) · 2026 | MCP game-interaction harness for bounded input steps and visual observation across Windows and browser games. | Tools & platforms | Coding / Testing |
+| [Gamebrew](https://github.com/ataberk-xyz/Gamebrew) · 2026 | Unity Editor MCP bridge for driving and inspecting a running game during playtesting. | Tools & platforms | Coding / Scenes / Testing |
+| [DCC Buddy for Godot Engine](https://github.com/dcc-mcp/dcc-mcp-godot) · 2026 | Godot editor adapter for DCC Buddy with scene authoring and in-editor runtime inspection. | Tools & platforms | Coding / Scenes / Testing |
+| [Godot AI Workbench](https://github.com/ZemDen/godot-ai-workbench) · 2026 | Local Godot editor addon and MCP bridge with debugging and playtest helpers. | Tools & platforms | Coding / Scenes / Testing |
+| [Game Studio (danicat)](https://github.com/danicat/game-studio) · 2026 | Antigravity plugin for Go/Ebitengine games with WebAssembly playtest and sprite tooling. | Tools & platforms | Coding / Assets / Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -9423,6 +9483,30 @@ Tags: `Godot` · `MCP` · `Editor plugin` · `Runtime tools`. Source reviewed: 2
 Pinned Python entrypoint and server implement a step-oriented MCP interface; the unit tests explicitly avoid launching games or sending real input. The timing model depends on backend and the target's pause/clock behavior, so a frame change alone is not an outcome verifier. Use only on authorized games; no native process, browser game, capture, input, audio or tests executed.
 
 Tags: `MCP` · `Playtesting` · `Input stepping` · `Game observation`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/tdotlab/joshua/tree/a007d059f5755eb296574a031306383950b1fa38) · [Pinned README.md](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/README.md) · [Pinned LICENSE](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/LICENSE) · [Pinned serve.py](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/src/serve.py) · [Pinned server.py](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/src/joshua/server.py) · [Pinned test_unit.py](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/tests/test_unit.py)
+
+**[Gamebrew](https://github.com/ataberk-xyz/Gamebrew)**
+
+The pinned Node MCP entrypoint forwards typed requests to an Editor HTTP bridge, with loopback as the default and an environment-configurable endpoint. Author documents gameplay input, scene inspection, screenshots and EditMode tests; generic core explicitly omits game-specific acceptance scenarios. It can drive a live editor and change state; no install, connection, tests or runtime independently executed.
+
+Tags: `Unity` · `MCP` · `Playtesting` · `Scene inspection`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/ataberk-xyz/Gamebrew/tree/b2a39f607d80c534ef93160783d6aa4d14ff80d7) · [Pinned README.md](https://github.com/ataberk-xyz/Gamebrew/blob/b2a39f607d80c534ef93160783d6aa4d14ff80d7/README.md) · [Pinned LICENSE](https://github.com/ataberk-xyz/Gamebrew/blob/b2a39f607d80c534ef93160783d6aa4d14ff80d7/LICENSE) · [Pinned index.mjs](https://github.com/ataberk-xyz/Gamebrew/blob/b2a39f607d80c534ef93160783d6aa4d14ff80d7/mcp/src/index.mjs)
+
+**[DCC Buddy for Godot Engine](https://github.com/dcc-mcp/dcc-mcp-godot)**
+
+Pinned package and server compose a Godot host dispatcher, resource registration, readiness checks and optional gateway/telemetry/checkpoint configuration. CLI exposes tool-domain filtering and token lifecycle; the author describes loopback bridge protections and addon integrity checks. Alpha package; editor writes and actual connection require authorization; no installation, connection, token access or gameplay executed.
+
+Tags: `Godot` · `MCP` · `Editor tooling` · `Runtime inspection`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/dcc-mcp/dcc-mcp-godot/tree/87a680f04a8811a34e345f151fbfdaccdf051605) · [Pinned README.md](https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/README.md) · [Pinned LICENSE](https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/LICENSE) · [Pinned pyproject.toml](https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/pyproject.toml) · [Pinned server.py](https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/src/dcc_mcp_godot/server.py) · [Pinned cli.py](https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/src/dcc_mcp_godot/cli.py)
+
+**[Godot AI Workbench](https://github.com/ZemDen/godot-ai-workbench)**
+
+Pinned EditorPlugin mounts a workbench panel and debugger probe, adds a runtime-probe autoload when enabled and removes it on exit. Author advertises Windows Go server, local bridge, scene editing, input and screenshots. It modifies project configuration and requires user-controlled setup; not an immutable external observer. No binaries, plugin, credentials, runtime or editor connected.
+
+Tags: `Godot` · `MCP` · `Debugger` · `Playtesting`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/ZemDen/godot-ai-workbench/tree/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde) · [Pinned README.md](https://github.com/ZemDen/godot-ai-workbench/blob/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde/README.md) · [Pinned LICENSE](https://github.com/ZemDen/godot-ai-workbench/blob/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde/LICENSE) · [Pinned plugin.gd](https://github.com/ZemDen/godot-ai-workbench/blob/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde/client-godot/addons/godot_ai_workbench/plugin.gd)
+
+**[Game Studio (danicat)](https://github.com/danicat/game-studio)**
+
+Pinned launcher source handles plugin path resolution and process/binary launch configuration; README documents a WASM playtest pane, frame review and optional provider-backed sprite generation. Local build and hosted AI features have different requirements; provider credentials and release downloads require separate authorization. No binary, API, music, video, sprite, editor or runtime accessed.
+
+Tags: `Ebitengine` · `Go` · `WebAssembly` · `Playtesting`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/danicat/game-studio/tree/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e) · [Pinned README.md](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/README.md) · [Pinned LICENSE](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/LICENSE) · [Pinned launch.mjs](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/bin/launch.mjs)
 
 **[Tiled](https://www.mapeditor.org/)**
 

@@ -15834,5 +15834,101 @@
       "查阅作者披露与原始游戏截图。",
       "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
     ]
+  },
+  "example:roster-lock-sidenote-games": {
+    "description": "电竞经营游戏，包含 3D 模拟比赛、队伍名单与回放视图。",
+    "aiUse": "作者署名 Claude 参与代码与文本，Codex 参与美术。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:sheep-spa-nervousmachine": {
+    "description": "轻松 3D 卡通剪羊毛模拟，包含羊毛收集和进度。",
+    "aiUse": "作者署名 Claude Code Opus 5.6 参与代码，Sonnet 5.6 协助测试及文本。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:tofu-escape-rileying": {
+    "description": "厨房逻辑谜题，通过改变豆腐角色及调整障碍实现脱出。",
+    "aiUse": "作者披露生成式 AI 大量协助 JavaScript 程序与美术。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:till-thaw-demo-thatonedude": {
+    "description": "俯视冬季生存试玩版，围绕收集物资和夜间保持篝火展开。",
+    "aiUse": "作者披露 AI 辅助代码、图像、声音及文本，未确认助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:maybe-next-weekend-oskariolli": {
+    "description": "小型 3D 生活模拟游戏，在假期管理动力并完成家务。",
+    "aiUse": "作者披露 AI 辅助代码、图像、声音及文本，未确认助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:metalrain-gull-harbor-metalraindev": {
+    "description": "侧视海港城镇模拟，包含潮汐周期、建造和资源管理。",
+    "aiUse": "作者披露 AI 协助代码、程序化美术、文本和音乐模式，未确认具体助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:look-sharp-moonin": {
+    "description": "限时竞技三消自动战斗游戏，包含不同颜色棋块与回合进度。",
+    "aiUse": "作者披露 AI 辅助代码、图像和文本，未确认具体助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:achoo-oclock-mad-platoon": {
+    "description": "黏土风格微缩房间物理谜题，每关设有限时目标。",
+    "aiUse": "作者署名 Claude Code 协助代码及程序化黏土模型，结合 Three.js 和 Planck.js。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:10-seconds-detective-henrymenegale": {
+    "description": "彩色限时线索匹配游戏，采用纸片风格角色。",
+    "aiUse": "作者披露 AI 协助代码，未确认具体编码助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:10-second-god-b-w-hiroki": {
+    "description": "回合制微型世界模拟，含图示愿望及行动卡。",
+    "aiUse": "作者披露 AI 辅助代码，未确认具体助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:10-seconds-to-impact-autarkia": {
+    "description": "风格化增量街机游戏，包含限时循环及升级进度。",
+    "aiUse": "作者披露 AI 辅助代码，未确认具体助手。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
+  },
+  "example:10-second-trainwreck-geewhizz9000": {
+    "description": "微缩景观中的卡通 3D 街机物理游戏。",
+    "aiUse": "作者署名 Claude Code 协助代码及代码生成模型，ChatGPT 协助加载美术、纹理及概念，Meshy 协助蒸汽火车资产。",
+    "steps": [
+      "查阅作者披露与原始游戏截图。",
+      "观察局内画面与作者描述的玩法流程；未独立试玩或下载。"
+    ]
   }
 }

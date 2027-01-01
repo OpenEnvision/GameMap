@@ -742,6 +742,18 @@
 | AlterLab GameForge | Cem Ipek / AlterLab Creative Technologies Laboratory | 维护者 | [一手来源](https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Godot Engine Skill (VTSTech) | Nigel Todman / VTSTech | 维护者 | [一手来源](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Blender Skill (Littleworker) | Littleworker | 维护者 | [一手来源](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Gamebrew | Ataberk Yavuzer | 维护者 | [一手来源](https://github.com/ataberk-xyz/Gamebrew/blob/b2a39f607d80c534ef93160783d6aa4d14ff80d7/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender Production MCP | DiegoArias32 | 维护者 | [一手来源](https://github.com/DiegoArias32/blender-production-mcp/tree/49d230bd4531b2bccb66bd85228e62945e87e27f) | 仅署名维护者 | 仅显示维护者名称 |
+| Builders Gate | Thepizzapie | 维护者 | [一手来源](https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| mcp-blender-agent | Bruno (PoBruno) | 维护者 | [一手来源](https://github.com/PoBruno/mcp-blender-agent/blob/febc0ac205ca63a7ce6b8d868835287f2db6fbaa/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Claude Blender Integration | Rotem Babani | 维护者 | [一手来源](https://github.com/rotembab/claude-blender-integration/blob/67b1ddb75d1a1acdcb3b809450c25e417002b3f0/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender MCP Server (djeada) | Adam Djellouli | 维护者 | [一手来源](https://github.com/djeada/blender-mcp-server/blob/d6b9ea5e07739112c6df74bf5419cb09272fa05a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| DCC Buddy for Godot Engine | loonghao | 维护者 | [一手来源](https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Effigy | SifuInTheShell | 维护者 | [一手来源](https://github.com/Rinellasky/effigy/blob/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Game Dev Studio (Powehi) | Powehi | 维护者 | [一手来源](https://github.com/bgrenat/godot-game-dev-studio/blob/10551aec82a89ae15d1f56beaba35e954803193f/NOTICE.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot AI Workbench | ZemDen | 维护者 | [一手来源](https://github.com/ZemDen/godot-ai-workbench/blob/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Game Studio (danicat) | Daniela Petruzalek | 维护者 | [一手来源](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/bin/launch.mjs) | 仅署名维护者 | 仅显示维护者名称 |
+| AssetForge (InFaNsO) | InFaNsO | 维护者 | [一手来源](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3680,3 +3692,51 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Blender Skill (Littleworker)
 
 维护者：Littleworker。固定仓库提交：[9cf9f0986a15](https://github.com/spacemoonfly/blenderskill/tree/9cf9f0986a15ab904d73dcfba924fc82b89eb761)；[MIT 代码或指令许可](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Gamebrew
+
+维护者：Ataberk Yavuzer。固定仓库提交：[b2a39f607d80](https://github.com/ataberk-xyz/Gamebrew/tree/b2a39f607d80c534ef93160783d6aa4d14ff80d7)；[MIT 代码许可](https://github.com/ataberk-xyz/Gamebrew/blob/b2a39f607d80c534ef93160783d6aa4d14ff80d7/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Blender Production MCP
+
+维护者：DiegoArias32。固定仓库提交：[49d230bd4531](https://github.com/DiegoArias32/blender-production-mcp/tree/49d230bd4531b2bccb66bd85228e62945e87e27f)；[MIT 代码许可](https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/LICENSE)。保留上游 Siddharth Ahuja 版权及[衍生出处](https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/NOTICE.md)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Builders Gate
+
+维护者：Thepizzapie。固定仓库提交：[9cd0fce2ad42](https://github.com/Thepizzapie/BuildersGate/tree/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499)；[MIT 代码许可](https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### mcp-blender-agent
+
+维护者：Bruno (PoBruno)。固定仓库提交：[febc0ac205ca](https://github.com/PoBruno/mcp-blender-agent/tree/febc0ac205ca63a7ce6b8d868835287f2db6fbaa)；[MIT 代码许可](https://github.com/PoBruno/mcp-blender-agent/blob/febc0ac205ca63a7ce6b8d868835287f2db6fbaa/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Claude Blender Integration
+
+维护者：Rotem Babani。固定仓库提交：[67b1ddb75d1a](https://github.com/rotembab/claude-blender-integration/tree/67b1ddb75d1a1acdcb3b809450c25e417002b3f0)；[MIT 代码许可](https://github.com/rotembab/claude-blender-integration/blob/67b1ddb75d1a1acdcb3b809450c25e417002b3f0/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Blender MCP Server (djeada)
+
+维护者：Adam Djellouli。固定仓库提交：[d6b9ea5e0773](https://github.com/djeada/blender-mcp-server/tree/d6b9ea5e07739112c6df74bf5419cb09272fa05a)；[MIT 代码许可](https://github.com/djeada/blender-mcp-server/blob/d6b9ea5e07739112c6df74bf5419cb09272fa05a/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### DCC Buddy for Godot Engine
+
+维护者：loonghao。固定仓库提交：[87a680f04a88](https://github.com/dcc-mcp/dcc-mcp-godot/tree/87a680f04a8811a34e345f151fbfdaccdf051605)；[MIT 代码或发行许可](https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Effigy
+
+维护者：SifuInTheShell。固定仓库提交：[4e21f1744828](https://github.com/Rinellasky/effigy/tree/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc)；[MIT 代码或发行许可](https://github.com/Rinellasky/effigy/blob/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Godot Game Dev Studio (Powehi)
+
+维护者：Powehi。固定仓库提交：[10551aec82a8](https://github.com/bgrenat/godot-game-dev-studio/tree/10551aec82a89ae15d1f56beaba35e954803193f)；[LGPL-3.0 代码或发行许可](https://github.com/bgrenat/godot-game-dev-studio/blob/10551aec82a89ae15d1f56beaba35e954803193f/LICENSE)。[NOTICE 上游出处](https://github.com/bgrenat/godot-game-dev-studio/blob/10551aec82a89ae15d1f56beaba35e954803193f/NOTICE.md)，各导入文件许可独立。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Godot AI Workbench
+
+维护者：ZemDen。固定仓库提交：[6a8f91518624](https://github.com/ZemDen/godot-ai-workbench/tree/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde)；[Apache-2.0 代码或发行许可](https://github.com/ZemDen/godot-ai-workbench/blob/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Game Studio (danicat)
+
+维护者：Daniela Petruzalek。固定仓库提交：[c5658125fdc2](https://github.com/danicat/game-studio/tree/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e)；[Apache-2.0 代码或发行许可](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### AssetForge (InFaNsO)
+
+维护者：InFaNsO。固定仓库提交：[6f9daed3cdd4](https://github.com/InFaNsO/AssetForge/tree/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd)；[MIT 代码或发行许可](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。

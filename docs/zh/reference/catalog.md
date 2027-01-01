@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1120 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1132 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -29,9 +29,9 @@
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
 - [3. 引擎与渲染](#engines) — 170 项资源
 - [4. 2D 美术与精灵](#2d) — 351 项资源
-- [5. 3D 资产与动画](#3d) — 265 项资源
+- [5. 3D 资产与动画](#3d) — 271 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 221 项资源
+- [7. 游戏生成与设计](#production) — 227 项资源
 - [8. 发行与发布](#publishing) — 28 项资源
 
 <a id="agents"></a>
@@ -5661,6 +5661,12 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [CozyClay](https://github.com/HaD0Yun/CozyClay) · 2026 | 本地 Three.js 场景编辑器，提供版本化源码修改、对象和相机控制、时间轴镜头及基于 MCP 的视觉检查。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [VertoMesh](https://github.com/refonzy/vertomesh) · 2027 | 具备几何导出与独立本地 MCP 场景接口的轻量浏览器三维建模编辑器。 | 工具与平台 | 美术资产 / 场景 |
 | [Monster Motion MCP](https://github.com/KYYXX-706/monster-motion-3d-mcp) · 2026 | 具备结构化 MCP 接口的本地 Blender 生物动画及精灵图集制作流水线。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Blender Production MCP](https://github.com/DiegoArias32/blender-production-mcp) · 2026 | 面向候选资产的 Blender MCP 制作工作流，检查网格、骨骼、动画和材质。 | 工具与平台 | 美术资产 / 测试验证 |
+| [mcp-blender-agent](https://github.com/PoBruno/mcp-blender-agent) · 2026 | 类型化 Blender MCP 桥接工具，用于模型、骨骼、动画与资产导出。 | 工具与平台 | 美术资产 / 发布 |
+| [Claude Blender Integration](https://github.com/rotembab/claude-blender-integration) · 2026 | 带建模、雕刻、骨骼和动画操作手册的 Blender MCP 集成。 | 工具与平台 | 美术资产 / 测试验证 |
+| [Blender MCP Server (djeada)](https://github.com/djeada/blender-mcp-server) · 2026 | Blender MCP 配方与资产流水线，提供可复用项目构建和面向引擎的输出。 | 工具与平台 | 美术资产 / 场景 / 发布 |
+| [Effigy](https://github.com/Rinellasky/effigy) · 2026 | 本地版本化 3D 资产流水线，包含独立后端和面向 MCP 的工作流客户端。 | 工具与平台 | 美术资产 / 场景 / 发布 |
+| [AssetForge (InFaNsO)](https://github.com/InFaNsO/AssetForge) · 2026 | 早期模块化 Blender 资产流水线核心，支持后端选择、阶段出处和校验钩子。 | 工具与平台 | 美术资产 / 测试验证 / 发布 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -6443,6 +6449,42 @@ Rust依据seed/settings生成环境网格/贴图；源码测试核重复seed几�
 固定 MIT 源码定义种类规格、预览任务、检查及无损图集打包与适配器的 MCP 流程。QA 源码检查交付文件存在、帧数、透明边缘、循环端点及摘要；这些指标不足以证明三维足底接触、感知动画质量或跨模型结果一致。未独立复现作者展示及报告测试。未访问或运行作品、视频、音频、软件包、渲染或引擎接入。
 
 标签: `Blender` · `Creature animation` · `Sprite atlases` · `MCP` · `Source review`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/KYYXX-706/monster-motion-3d-mcp/tree/34a958c3150ac87247d78eb644132c65142304b9) · [Pinned README.md](https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/README.md) · [Pinned LICENSE](https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/LICENSE) · [Pinned server.py](https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/server.py) · [Pinned cel3d/qa.py](https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/cel3d/qa.py) · [Pinned cel3d/export_game.py](https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/cel3d/export_game.py)
+
+**[Blender Production MCP](https://github.com/DiegoArias32/blender-production-mcp)**
+
+仓库说明其为 MCP for Blender 的独立 MIT 衍生项目，保留 Siddharth Ahuja 的版权。固定安装检查器经 stdio 列出场景审计、检查点与足部滑动工具，明确不连接插件或修改场景。作者资格测试仅针对此 Windows/Blender 环境，技术检查不能证明视觉质量。未访问运行时、素材、遥测、凭据或外部服务。
+
+标签: `Blender` · `MCP` · `Animation QA` · `Mesh validation`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/DiegoArias32/blender-production-mcp/tree/49d230bd4531b2bccb66bd85228e62945e87e27f) · [Pinned README.md](https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/README.md) · [Pinned LICENSE](https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/LICENSE) · [Pinned verify_install.py](https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/scripts/verify_install.py) · [Pinned validation.md](https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/docs/validation.md) · [Pinned server.py](https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/src/blender_mcp/server.py) · [Pinned NOTICE.md](https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/NOTICE.md)
+
+**[mcp-blender-agent](https://github.com/PoBruno/mcp-blender-agent)**
+
+固定 Python HTTP 服务将插件命令排队至 Blender 主线程；架构文档描述输入校验、本地 token 与版本握手。作者明确指出导出格式不完整、部分网格工具可能无实际改动、命令部分失败尚不能回滚。未独立验证引擎集成或视觉效果；未安装、执行或访问资产。
+
+标签: `Blender` · `MCP` · `Rigging` · `FBX/glTF`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/PoBruno/mcp-blender-agent/tree/febc0ac205ca63a7ce6b8d868835287f2db6fbaa) · [Pinned README.md](https://github.com/PoBruno/mcp-blender-agent/blob/febc0ac205ca63a7ce6b8d868835287f2db6fbaa/README.md) · [Pinned LICENSE](https://github.com/PoBruno/mcp-blender-agent/blob/febc0ac205ca63a7ce6b8d868835287f2db6fbaa/LICENSE) · [Pinned server.py](https://github.com/PoBruno/mcp-blender-agent/blob/febc0ac205ca63a7ce6b8d868835287f2db6fbaa/BlenderAgent/server.py) · [Pinned ARCHITECTURE.md](https://github.com/PoBruno/mcp-blender-agent/blob/febc0ac205ca63a7ce6b8d868835287f2db6fbaa/docs/ARCHITECTURE.md)
+
+**[Claude Blender Integration](https://github.com/rotembab/claude-blender-integration)**
+
+固定应用注册可选工具组并将操作转发至 Blender 插件套接字，包含任意 Python 操作。作者文档描述检查点、视图捕获与网格报告；实验性的 UniRig 和 Hunyuan3D 集成需要独立服务与依赖，且此版本作者尚未在真实 UniRig 环境测试。未访问模型、凭据、外部 API、编辑器或运行时。
+
+标签: `Blender` · `MCP` · `Rigging` · `Asset pipeline`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/rotembab/claude-blender-integration/tree/67b1ddb75d1a1acdcb3b809450c25e417002b3f0) · [Pinned README.md](https://github.com/rotembab/claude-blender-integration/blob/67b1ddb75d1a1acdcb3b809450c25e417002b3f0/README.md) · [Pinned LICENSE](https://github.com/rotembab/claude-blender-integration/blob/67b1ddb75d1a1acdcb3b809450c25e417002b3f0/LICENSE) · [Pinned pyproject.toml](https://github.com/rotembab/claude-blender-integration/blob/67b1ddb75d1a1acdcb3b809450c25e417002b3f0/server/pyproject.toml) · [Pinned app.py](https://github.com/rotembab/claude-blender-integration/blob/67b1ddb75d1a1acdcb3b809450c25e417002b3f0/server/src/claude_blender_mcp/app.py)
+
+**[Blender MCP Server (djeada)](https://github.com/djeada/blender-mcp-server)**
+
+固定 RPG 资产包脚本开启 stdio MCP 会话，测量调用和字节，设置已审阅脚本及输出目录并使用增量重建；示例明确其调用次数对比未运行语言模型。作者文档说明风格化角色及场景限制；脚本可写入文件和调用获准引擎二进制。未执行 Blender/Godot、获取游戏包、媒体或素材。
+
+标签: `Blender` · `MCP` · `Asset recipes` · `glTF`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/djeada/blender-mcp-server/tree/d6b9ea5e07739112c6df74bf5419cb09272fa05a) · [Pinned README.md](https://github.com/djeada/blender-mcp-server/blob/d6b9ea5e07739112c6df74bf5419cb09272fa05a/README.md) · [Pinned LICENSE](https://github.com/djeada/blender-mcp-server/blob/d6b9ea5e07739112c6df74bf5419cb09272fa05a/LICENSE) · [Pinned rpg_pack.py](https://github.com/djeada/blender-mcp-server/blob/d6b9ea5e07739112c6df74bf5419cb09272fa05a/scripts/rpg_pack.py)
+
+**[Effigy](https://github.com/Rinellasky/effigy)**
+
+固定 stdio MCP 源码提供 HTTP 后端客户端，默认回环 API，使用追加式版本并将 GPU 步骤表示为任务。作者文档描述网格生成、清理、纹理、绑定与导出及硬件限制。MIT 仓库许可不等于模型、素材或输出的统一许可；未独立复验性能或离线声明。未访问权重、模型素材、凭据、安装或运行时。
+
+标签: `3D assets` · `MCP` · `Asset pipeline` · `Versioning`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/Rinellasky/effigy/tree/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc) · [Pinned README.md](https://github.com/Rinellasky/effigy/blob/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc/README.md) · [Pinned LICENSE](https://github.com/Rinellasky/effigy/blob/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc/LICENSE) · [Pinned effigy_server.py](https://github.com/Rinellasky/effigy/blob/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc/mcp/effigy_server.py)
+
+**[AssetForge (InFaNsO)](https://github.com/InFaNsO/AssetForge)**
+
+固定 pipeline 按序运行阶段，记录后端和校验状态，区分引导式阻断与专家式警告；默认校验可直接通过，缺失后端可能被跳过，因此编排成功不等于经过验证的游戏就绪导出。作者开发计划把 MCP 放在后续阶段，描述可选付费模型服务。未访问模型、服务、素材、插件或运行时。
+
+标签: `Blender` · `Asset pipeline` · `Validation` · `Provenance`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/InFaNsO/AssetForge/tree/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd) · [Pinned README.md](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/README.md) · [Pinned LICENSE](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/LICENSE) · [Pinned pyproject.toml](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/pyproject.toml) · [Pinned pipeline.py](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/assetforge/core/pipeline.py) · [Pinned DEVELOPMENT_PLAN.md](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/DEVELOPMENT_PLAN.md)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -8107,6 +8149,7 @@ FMOD 2.04 手册提供原始工程的下载说明。下载需免费账户，打�
 | [3D Game Kit](https://github.com/Yadavbalbir/3d-game-kit) · 2026 | 基于公共地图数据构建可配置三维步行与驾驶环境的浏览器游戏起始框架。 | 工具与平台 | 需求规划 / 代码开发 / 场景 |
 | [Game Dev Studio (toilanguyen2910)](https://github.com/toilanguyen2910/game-dev-studio) · 2026 | 可复用的游戏开发角色、技能模板和假设驱动原型工作流。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 |
 | [SceNoCo Three](https://github.com/RomaRogov/scenoco-three) · 2026 | 采用 TypeScript、Unity 风格场景与行为，并提供确定性测试 API 的 three.js 游戏框架。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 |
+| [Builders Gate](https://github.com/Thepizzapie/BuildersGate) · 2026 | 通过 MCP 协调多代理游戏制作，提供项目级设计、队列和引擎适配。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 / 发布 |
 | [Nakama](https://heroiclabs.com/docs/nakama/) | 为游戏接入玩家账号、匹配、持久化数据和多人会话。 | 工具与平台 | 代码开发 / 测试验证 / 发布 |
 
 <details>
@@ -8166,6 +8209,12 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 
 标签: `Three.js` · `Testing` · `Game framework` · `TypeScript`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/RomaRogov/scenoco-three/tree/b3e893a7687a77308e328b6ab616201576b7a67d) · [Pinned README.md](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/README.md) · [Pinned LICENSE](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/LICENSE) · [Pinned package.json](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/packages/core/package.json) · [Pinned index.ts](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/packages/core/src/index.ts) · [Pinned TESTING.md](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/packages/core/TESTING.md) · [Pinned SKILL.md](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/skills/scenoco-game/SKILL.md)
 
+**[Builders Gate](https://github.com/Thepizzapie/BuildersGate)**
+
+固定 FastMCP 服务描述按调用选择项目与上下文隔离；CLI 提供初始化、采用已有项目、仪表板和客户端配置。作者文档描述 SQLite 协调、文件锁及审查门槛，以 Windows 为主且没有内置金额上限。供应商生成服务可能产生费用；未访问外部服务、项目、凭据、音乐、音频、安装或运行时。
+
+标签: `MCP` · `Multi-agent` · `Godot` · `Production workflow`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/Thepizzapie/BuildersGate/tree/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499) · [Pinned README.md](https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/README.md) · [Pinned LICENSE](https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/LICENSE) · [Pinned pyproject.toml](https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/pyproject.toml) · [Pinned server.py](https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/src/bgate_mcp/server.py) · [Pinned main.py](https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/src/bgate_cli/main.py)
+
 **[Nakama](https://heroiclabs.com/docs/nakama/)**
 
 用官方 Docker Compose 示例在本机启动 Nakama 服务器和兼容数据库。选择适合所用引擎的客户端 SDK，让两个测试账号加入同一场对局，对比双方看到的状态。转发模式下，服务器只负责转发游戏消息。若需由服务器验证玩家操作，则需在权威对局处理器中编写规则。
@@ -8221,6 +8270,7 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 | [PlayDrop Agent Plugin](https://github.com/playdrop-ai/playdrop-plugin) · 2026 | 用于浏览器游戏私密测试和发布的智能体插件及远程连接指南。 | 工具与平台 | 测试验证 / 发布 |
 | [AlterLab GameForge](https://github.com/AlterLab-IEU/AlterLab_GameForge) · 2026 | 包含假设驱动原型和发布隔离测试钩子的游戏开发技能集合。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 |
 | [Godot Engine Skill (VTSTech)](https://github.com/VTSTech/skills) · 2026 | 通用智能体技能仓库中的独立 Godot 4 游戏开发参考技能。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 |
+| [Godot Game Dev Studio (Powehi)](https://github.com/bgrenat/godot-game-dev-studio) · 2026 | 精选 Godot 代理技能发行包，提供 QA 门槛与工作室角色指导。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 / 发布 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -8486,6 +8536,12 @@ MIT v1.4.0 源码包含开发技能、发布前检查及网页试玩循环验证
 固定的游戏专用技能覆盖工程架构、场景、输入、物理与开发约定。仓库亦含无关技能，本条仅收录 Godot 模块。Markdown 指令不是可运行引擎或验证过的项目。未安装其他技能，也未执行编辑器、游戏或测试。
 
 标签: `Godot` · `Agent skills` · `Game architecture` · `Reference`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/VTSTech/skills/tree/029c965c57aca8bc2b713072b04e59c560d15e6a) · [Pinned README.md](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/README.md) · [Pinned LICENSE](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/LICENSE) · [Pinned SKILL.md](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/godot-engine/SKILL.md)
+
+**[Godot Game Dev Studio (Powehi)](https://github.com/bgrenat/godot-game-dev-studio)**
+
+固定 QA 技能定义验收标准、冒烟路径、回归风险、捕获证据与确认/反驳/未定结论。NOTICE 区分上游技能家族和 Powehi 的打包贡献；总体发行 LGPL-3.0，导入文件可能保留各自许可。可选外部试玩服务不代表内置独立验证。未访问插件、账号、服务、引擎或运行时。
+
+标签: `Godot` · `Agent skills` · `QA` · `Studio workflow`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/bgrenat/godot-game-dev-studio/tree/10551aec82a89ae15d1f56beaba35e954803193f) · [Pinned README.md](https://github.com/bgrenat/godot-game-dev-studio/blob/10551aec82a89ae15d1f56beaba35e954803193f/README.md) · [Pinned LICENSE](https://github.com/bgrenat/godot-game-dev-studio/blob/10551aec82a89ae15d1f56beaba35e954803193f/LICENSE) · [Pinned NOTICE.md](https://github.com/bgrenat/godot-game-dev-studio/blob/10551aec82a89ae15d1f56beaba35e954803193f/NOTICE.md) · [Pinned SKILL.md](https://github.com/bgrenat/godot-game-dev-studio/blob/10551aec82a89ae15d1f56beaba35e954803193f/skills/studio-qa-playtest-lead/SKILL.md)
 
 </details>
 
@@ -8813,6 +8869,10 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Godot MCP (shin2344234)](https://github.com/shin2344234/godot-mcp) · 2026 | 支持编辑器与无头工作流的 Godot MCP 桥，包含场景编辑和编辑器视口捕获。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Godot MCP Toolkit (NPGameDev)](https://github.com/NPGameDev/godot-mcp-toolkit) · 2026 | 通过配套 MCP 桥提供项目与运行工具的 Godot 编辑器插件。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Joshua Game Step MCP](https://github.com/tdotlab/joshua) · 2026 | 为 Windows 与浏览器游戏提供有界输入步进和视觉观察的 MCP 交互工具。 | 工具与平台 | 代码开发 / 测试验证 |
+| [Gamebrew](https://github.com/ataberk-xyz/Gamebrew) · 2026 | Unity 编辑器 MCP 桥接工具，用于试玩期间操控和检查运行中的游戏。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [DCC Buddy for Godot Engine](https://github.com/dcc-mcp/dcc-mcp-godot) · 2026 | DCC Buddy 的 Godot 编辑器适配器，支持场景创作与编辑器内运行检查。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Godot AI Workbench](https://github.com/ZemDen/godot-ai-workbench) · 2026 | 本地 Godot 编辑器插件与 MCP 桥接工具，提供调试和试玩辅助。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Game Studio (danicat)](https://github.com/danicat/game-studio) · 2026 | 面向 Go/Ebitengine 游戏的 Antigravity 插件，提供 WebAssembly 试玩与精灵工具。 | 工具与平台 | 代码开发 / 美术资产 / 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -9423,6 +9483,30 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 固定 Python 入口与服务实现步进式 MCP 接口；单位测试明确不启动游戏或发送真实输入。时间模型依赖后端及目标的暂停或时钟行为，画面变化本身不是结果验证。仅适用于授权游戏；未执行系统进程、浏览器游戏、截图、输入、音频或测试。
 
 标签: `MCP` · `Playtesting` · `Input stepping` · `Game observation`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/tdotlab/joshua/tree/a007d059f5755eb296574a031306383950b1fa38) · [Pinned README.md](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/README.md) · [Pinned LICENSE](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/LICENSE) · [Pinned serve.py](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/src/serve.py) · [Pinned server.py](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/src/joshua/server.py) · [Pinned test_unit.py](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/tests/test_unit.py)
+
+**[Gamebrew](https://github.com/ataberk-xyz/Gamebrew)**
+
+固定 Node MCP 入口将请求转发给 Editor HTTP 桥，默认回环地址，也可通过环境配置端点。作者文档描述输入、场景检查、截图与 EditMode 测试；通用核心明确不包含游戏专属验收场景。可操控真实编辑器并改变状态；未安装、连接、测试或执行。
+
+标签: `Unity` · `MCP` · `Playtesting` · `Scene inspection`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/ataberk-xyz/Gamebrew/tree/b2a39f607d80c534ef93160783d6aa4d14ff80d7) · [Pinned README.md](https://github.com/ataberk-xyz/Gamebrew/blob/b2a39f607d80c534ef93160783d6aa4d14ff80d7/README.md) · [Pinned LICENSE](https://github.com/ataberk-xyz/Gamebrew/blob/b2a39f607d80c534ef93160783d6aa4d14ff80d7/LICENSE) · [Pinned index.mjs](https://github.com/ataberk-xyz/Gamebrew/blob/b2a39f607d80c534ef93160783d6aa4d14ff80d7/mcp/src/index.mjs)
+
+**[DCC Buddy for Godot Engine](https://github.com/dcc-mcp/dcc-mcp-godot)**
+
+固定包和服务组合 Godot 主机调度、资源注册、就绪检查以及可选网关、遥测和检查点配置。CLI 提供工具域筛选及 token 生命周期；作者描述回环保护和插件完整性校验。Alpha 包；编辑器写入和连接需要授权，未安装、连接、访问 token 或运行游戏。
+
+标签: `Godot` · `MCP` · `Editor tooling` · `Runtime inspection`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/dcc-mcp/dcc-mcp-godot/tree/87a680f04a8811a34e345f151fbfdaccdf051605) · [Pinned README.md](https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/README.md) · [Pinned LICENSE](https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/LICENSE) · [Pinned pyproject.toml](https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/pyproject.toml) · [Pinned server.py](https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/src/dcc_mcp_godot/server.py) · [Pinned cli.py](https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/src/dcc_mcp_godot/cli.py)
+
+**[Godot AI Workbench](https://github.com/ZemDen/godot-ai-workbench)**
+
+固定 EditorPlugin 在启用时挂载工作台和调试探针、添加运行探针 autoload，在退出时移除。作者介绍 Windows Go 服务、本地桥接、场景编辑、输入与截图。它会修改项目配置，需要用户控制安装，并非不可变外部观察器。未获取二进制、插件、凭据或连接运行时与编辑器。
+
+标签: `Godot` · `MCP` · `Debugger` · `Playtesting`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/ZemDen/godot-ai-workbench/tree/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde) · [Pinned README.md](https://github.com/ZemDen/godot-ai-workbench/blob/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde/README.md) · [Pinned LICENSE](https://github.com/ZemDen/godot-ai-workbench/blob/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde/LICENSE) · [Pinned plugin.gd](https://github.com/ZemDen/godot-ai-workbench/blob/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde/client-godot/addons/godot_ai_workbench/plugin.gd)
+
+**[Game Studio (danicat)](https://github.com/danicat/game-studio)**
+
+固定启动器源码处理插件路径与进程/二进制启动配置；README 描述 WASM 试玩面板、逐帧审阅和可选供应商辅助精灵生成。本地构建和云 AI 功能要求不同；供应商凭据与发行包下载需另行授权。未获取二进制、API、音乐、视频、精灵、编辑器或运行时。
+
+标签: `Ebitengine` · `Go` · `WebAssembly` · `Playtesting`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/danicat/game-studio/tree/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e) · [Pinned README.md](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/README.md) · [Pinned LICENSE](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/LICENSE) · [Pinned launch.mjs](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/bin/launch.mjs)
 
 **[Tiled](https://www.mapeditor.org/)**
 

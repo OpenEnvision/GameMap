@@ -7109,5 +7109,296 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "blender-production-mcp-diegoarias32",
+    "name": "Blender Production MCP",
+    "category": "3d",
+    "type": "tool",
+    "summary": "Blender MCP production workflow layer for candidate-based mesh, rig, animation and material inspection.",
+    "detail": "The repository identifies an independent MIT derivative of MCP for Blender retaining Siddharth Ahuja's copyright. The pinned installation checker lists production scene audit, checkpoint and foot-sliding tools via stdio while explicitly avoiding addon connection or scene modification. Author qualification is Windows/Blender-specific and technical checks do not establish visual quality. No runtime, assets, telemetry, credentials or external services accessed.",
+    "tags": [
+      "Blender",
+      "MCP",
+      "Animation QA",
+      "Mesh validation"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/DiegoArias32/blender-production-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/DiegoArias32/blender-production-mcp/tree/49d230bd4531b2bccb66bd85228e62945e87e27f"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/LICENSE"
+      },
+      {
+        "label": "Pinned verify_install.py",
+        "url": "https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/scripts/verify_install.py"
+      },
+      {
+        "label": "Pinned validation.md",
+        "url": "https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/docs/validation.md"
+      },
+      {
+        "label": "Pinned server.py",
+        "url": "https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/src/blender_mcp/server.py"
+      },
+      {
+        "label": "Pinned NOTICE.md",
+        "url": "https://github.com/DiegoArias32/blender-production-mcp/blob/49d230bd4531b2bccb66bd85228e62945e87e27f/NOTICE.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "mcp-blender-agent-pobruno",
+    "name": "mcp-blender-agent",
+    "category": "3d",
+    "type": "tool",
+    "summary": "Typed Blender MCP bridge for model, rig, animation and asset export operations.",
+    "detail": "Pinned Python HTTP server queues addon commands for Blender's main thread; architecture describes checked inputs, local token and version handshake. Author explicitly notes incomplete export formats, possible no-op mesh tools, and no rollback of partially failed commands. No independent engine integration or visual verification; no installation, execution or assets accessed.",
+    "tags": [
+      "Blender",
+      "MCP",
+      "Rigging",
+      "FBX/glTF"
+    ],
+    "stages": [
+      "assets",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/PoBruno/mcp-blender-agent",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/PoBruno/mcp-blender-agent/tree/febc0ac205ca63a7ce6b8d868835287f2db6fbaa"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/PoBruno/mcp-blender-agent/blob/febc0ac205ca63a7ce6b8d868835287f2db6fbaa/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/PoBruno/mcp-blender-agent/blob/febc0ac205ca63a7ce6b8d868835287f2db6fbaa/LICENSE"
+      },
+      {
+        "label": "Pinned server.py",
+        "url": "https://github.com/PoBruno/mcp-blender-agent/blob/febc0ac205ca63a7ce6b8d868835287f2db6fbaa/BlenderAgent/server.py"
+      },
+      {
+        "label": "Pinned ARCHITECTURE.md",
+        "url": "https://github.com/PoBruno/mcp-blender-agent/blob/febc0ac205ca63a7ce6b8d868835287f2db6fbaa/docs/ARCHITECTURE.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "claude-blender-integration-rotembab",
+    "name": "Claude Blender Integration",
+    "category": "3d",
+    "type": "tool",
+    "summary": "Blender MCP integration with modeling, sculpting, rigging and animation playbooks.",
+    "detail": "Pinned app registers selectable toolsets and forwards operations to a Blender addon socket, including an arbitrary Python operation. Author documents checkpoints, capture and mesh reports; experimental UniRig and Hunyuan3D integrations need separate services and dependencies, and UniRig has not been tested on a real installation by the author at this revision. No model, credentials, external API, editor or runtime accessed.",
+    "tags": [
+      "Blender",
+      "MCP",
+      "Rigging",
+      "Asset pipeline"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/rotembab/claude-blender-integration",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/rotembab/claude-blender-integration/tree/67b1ddb75d1a1acdcb3b809450c25e417002b3f0"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/rotembab/claude-blender-integration/blob/67b1ddb75d1a1acdcb3b809450c25e417002b3f0/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/rotembab/claude-blender-integration/blob/67b1ddb75d1a1acdcb3b809450c25e417002b3f0/LICENSE"
+      },
+      {
+        "label": "Pinned pyproject.toml",
+        "url": "https://github.com/rotembab/claude-blender-integration/blob/67b1ddb75d1a1acdcb3b809450c25e417002b3f0/server/pyproject.toml"
+      },
+      {
+        "label": "Pinned app.py",
+        "url": "https://github.com/rotembab/claude-blender-integration/blob/67b1ddb75d1a1acdcb3b809450c25e417002b3f0/server/src/claude_blender_mcp/app.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "blender-mcp-server-djeada",
+    "name": "Blender MCP Server (djeada)",
+    "category": "3d",
+    "type": "tool",
+    "summary": "Blender MCP recipe and asset pipeline with reusable project builds and engine-oriented outputs.",
+    "detail": "Pinned RPG pack script opens a stdio MCP session, measures calls/bytes, configures reviewed script and output roots and uses incremental rebuilds; the example states no language model is run for its call-count comparison. Creator documents stylized-character and scene limitations; scripts can write files and call approved engine binaries. No Blender/Godot invocation, game package, media or assets accessed.",
+    "tags": [
+      "Blender",
+      "MCP",
+      "Asset recipes",
+      "glTF"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/djeada/blender-mcp-server",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/djeada/blender-mcp-server/tree/d6b9ea5e07739112c6df74bf5419cb09272fa05a"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/djeada/blender-mcp-server/blob/d6b9ea5e07739112c6df74bf5419cb09272fa05a/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/djeada/blender-mcp-server/blob/d6b9ea5e07739112c6df74bf5419cb09272fa05a/LICENSE"
+      },
+      {
+        "label": "Pinned rpg_pack.py",
+        "url": "https://github.com/djeada/blender-mcp-server/blob/d6b9ea5e07739112c6df74bf5419cb09272fa05a/scripts/rpg_pack.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "effigy-rinellasky",
+    "name": "Effigy",
+    "category": "3d",
+    "type": "tool",
+    "summary": "Local versioned 3D asset pipeline with a separate backend and an MCP-facing workflow client.",
+    "detail": "Pinned stdio MCP source exposes an HTTP backend client, defaults to a loopback API, uses append-only asset versions and represents GPU steps as jobs. Creator documents mesh generation, cleaning, texture and rig/export chains and hardware constraints. The MIT repository license is not blanket model, asset or generated-output clearance; author performance and offline claims were not independently tested. No weights, model assets, credentials, installation or runtime accessed.",
+    "tags": [
+      "3D assets",
+      "MCP",
+      "Asset pipeline",
+      "Versioning"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Rinellasky/effigy",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Rinellasky/effigy/tree/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Rinellasky/effigy/blob/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/Rinellasky/effigy/blob/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc/LICENSE"
+      },
+      {
+        "label": "Pinned effigy_server.py",
+        "url": "https://github.com/Rinellasky/effigy/blob/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc/mcp/effigy_server.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "assetforge-infanso",
+    "name": "AssetForge (InFaNsO)",
+    "category": "3d",
+    "type": "tool",
+    "summary": "Early modular Blender asset-pipeline core with backend selection, stage provenance and validation hooks.",
+    "detail": "Pinned pipeline orders stages, records backend/validation state and distinguishes guided blocking from expert warnings; its default validator can pass and absent backends may be skipped, so successful orchestration alone is not a validated game-ready export. Author development plan places MCP in a later phase and describes optional paid model services. No model, service, asset, addon or runtime accessed.",
+    "tags": [
+      "Blender",
+      "Asset pipeline",
+      "Validation",
+      "Provenance"
+    ],
+    "stages": [
+      "assets",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/InFaNsO/AssetForge",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/InFaNsO/AssetForge/tree/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/LICENSE"
+      },
+      {
+        "label": "Pinned pyproject.toml",
+        "url": "https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/pyproject.toml"
+      },
+      {
+        "label": "Pinned pipeline.py",
+        "url": "https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/assetforge/core/pipeline.py"
+      },
+      {
+        "label": "Pinned DEVELOPMENT_PLAN.md",
+        "url": "https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/DEVELOPMENT_PLAN.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

@@ -75525,4 +75525,556 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "roster-lock-sidenote-games",
+    "title": "Roster Lock",
+    "description": "An esports management game with simulated 3D matches, team rosters and replay views.",
+    "engine": "Unspecified",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator credits Claude for code and text and Codex for artwork.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://sidenote-games.itch.io/roster-lock",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://sidenote-games.itch.io/roster-lock",
+      "kind": "reference",
+      "note": "Actual 3D fictional esports match, score 4–5, match timer 12:08, player roster panels, map, timeline controls and team-fight state. Creator reports current 3D update and music generated with Suno; audio not retrieved. The game depicts fictional esports teams, not real player identities. No independent play, download, audio, video, installation or login. Game and screenshot reuse rights not established; copyright remains with rights holders."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://sidenote-games.itch.io/roster-lock",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://sidenote-games.itch.io/roster-lock",
+      "note": "Creator credits Claude for code and text and Codex for artwork."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "roster-lock-sidenote-games",
+      "sourceDate": "2026-12-06",
+      "importedAt": "2027-01-01",
+      "sha256": "f397a8bc48f5daa6a117b020958fd5a35e16ab321e2674c61e37730eb451e831",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://sidenote-games.itch.io/roster-lock"
+    }
+  },
+
+  {
+    "id": "sheep-spa-nervousmachine",
+    "title": "Sheep Spa: Sheep Shearing",
+    "description": "A cozy 3D cartoon sheep shearing simulation with wool collection and progression.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator credits Claude Code Opus 5.6 for code and Sonnet 5.6 for test and text assistance.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://nervousmachine.itch.io/sheep-spa",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://nervousmachine.itch.io/sheep-spa",
+      "kind": "reference",
+      "note": "Actual toy-like sheep shearing scene, 14.6 kg counter, progression icons, attached tool and colorful wool clippings. Creator credits Three.js MIT; in-game stylized animal care, not actual animal-care guidance. No independent play, download, audio, video, installation or login. Game and screenshot reuse rights not established; copyright remains with rights holders."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://nervousmachine.itch.io/sheep-spa",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://nervousmachine.itch.io/sheep-spa",
+      "note": "Creator credits Claude Code Opus 5.6 for code and Sonnet 5.6 for test and text assistance."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "sheep-spa-nervousmachine",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2027-01-01",
+      "sha256": "e072dc760f3b52f4a5b092954bb9639ea42e90224e4122a829f6fe49f378a7da",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://nervousmachine.itch.io/sheep-spa"
+    }
+  },
+
+  {
+    "id": "tofu-escape-rileying",
+    "title": "Tofu Escape",
+    "description": "A kitchen logic puzzle involving changing a tofu character and rearranging obstacles to escape.",
+    "engine": "Unspecified",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator discloses extensive generative AI assistance with JavaScript code and artwork.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://rileying.itch.io/tofu-escape",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://rileying.itch.io/tofu-escape",
+      "kind": "reference",
+      "note": "Actual in-level logic-puzzle setup with a tofu character, shutters, freezer, two tool buttons and play control; level progression at top. Creator credits Cherry Bomb One and Mochiy Pop One (SIL OFL 1.1). No independent local-only or runtime verification. No independent play, download, audio, video, installation or login. Game and screenshot reuse rights not established; copyright remains with rights holders."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://rileying.itch.io/tofu-escape",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://rileying.itch.io/tofu-escape",
+      "note": "Creator discloses extensive generative AI assistance with JavaScript code and artwork."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "tofu-escape-rileying",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2027-01-01",
+      "sha256": "4eb416849e3cb8ed0f347814a971c7d5434fd3fac78e279d5c9922ed1f7cb170",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://rileying.itch.io/tofu-escape"
+    }
+  },
+
+  {
+    "id": "till-thaw-demo-thatonedude",
+    "title": "Till Thaw (Demo)",
+    "description": "A top-down winter survival demo centered on gathering supplies and keeping a campfire lit at night.",
+    "engine": "Unspecified",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator discloses AI-assisted code, graphics, sounds and text with no named assistant confirmed.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://thatonedude7520.itch.io/till-thaw-demo",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://thatonedude7520.itch.io/till-thaw-demo",
+      "kind": "reference",
+      "note": "Actual top-down snowy camp at day 3, 18:50, character near a fire, inventory slots and four status bars. Creator calls this a demo of the first two weeks; no complete release claim. Conservative track because the rendering engine is not established. No independent play, download, audio, video, installation or login. Game and screenshot reuse rights not established; copyright remains with rights holders."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://thatonedude7520.itch.io/till-thaw-demo",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://thatonedude7520.itch.io/till-thaw-demo",
+      "note": "Creator discloses AI-assisted code, graphics, sounds and text with no named assistant confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "till-thaw-demo-thatonedude",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2027-01-01",
+      "sha256": "2b0f45134cb22828b62fc1569a08bff521b79a9e89f8b6e68442bd89ef13a886",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://thatonedude7520.itch.io/till-thaw-demo"
+    }
+  },
+
+  {
+    "id": "maybe-next-weekend-oskariolli",
+    "title": "Maybe Next Weekend",
+    "description": "A small 3D life simulation about managing motivation and completing household tasks during a holiday.",
+    "engine": "Unspecified",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator discloses AI-assisted code, graphics, sound and text with no named assistant confirmed.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://oskariolli.itch.io/maybe-next-weekend",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://oskariolli.itch.io/maybe-next-weekend",
+      "kind": "reference",
+      "note": "Actual third-person residential yard gameplay, motivation 12%, day 1 of 28, time Friday 09:35, 0/32 tasks, interactive objective. 3D classification based on observed third-person rendered scene and author-described walk/look mechanics, not specific engine. No independent play, download, audio, video, installation or login. Game and screenshot reuse rights not established; copyright remains with rights holders."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://oskariolli.itch.io/maybe-next-weekend",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://oskariolli.itch.io/maybe-next-weekend",
+      "note": "Creator discloses AI-assisted code, graphics, sound and text with no named assistant confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "maybe-next-weekend-oskariolli",
+      "sourceDate": "2026-12-26",
+      "importedAt": "2027-01-01",
+      "sha256": "a6d60bbd18b72598a5dbdb2d83f8e3e9b1c0448e915d04665732d4658623270c",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://oskariolli.itch.io/maybe-next-weekend"
+    }
+  },
+
+  {
+    "id": "metalrain-gull-harbor-metalraindev",
+    "title": "MetalRain: Gull Harbor",
+    "description": "A side-view coastal town simulation featuring tide cycles, construction and resource management.",
+    "engine": "Unspecified",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator discloses AI assistance with code, procedural art, text and music patterns; no named assistant confirmed.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://metalraindev.itch.io/metalrain-gull-harbor",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://metalraindev.itch.io/metalrain-gull-harbor",
+      "kind": "reference",
+      "note": "Actual side-view coastal simulation, cycle 5 autumn, king tide in 3 seconds, $60 budget, buildings and coastal construction controls. Creator says pictures and sound are generated from code and data, no generative image or sound models; no audio retrieved. Fictional simulation, not actual coastal-engineering instructions. No independent play, download, audio, video, installation or login. Game and screenshot reuse rights not established; copyright remains with rights holders."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://metalraindev.itch.io/metalrain-gull-harbor",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://metalraindev.itch.io/metalrain-gull-harbor",
+      "note": "Creator discloses AI assistance with code, procedural art, text and music patterns; no named assistant confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "metalrain-gull-harbor-metalraindev",
+      "sourceDate": "2026-12-31",
+      "importedAt": "2027-01-01",
+      "sha256": "83fb47ad220ea735e544623da86122bea1964f9a4d45bc3f6702e60a44d9fd49",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://metalraindev.itch.io/metalrain-gull-harbor"
+    }
+  },
+
+  {
+    "id": "look-sharp-moonin",
+    "title": "Look Sharp!",
+    "description": "A timed competitive match-three auto-battler with color-coded pieces and round progression.",
+    "engine": "Unity",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator discloses AI-assisted code, graphics and text without naming a specific assistant.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://moonin.itch.io/look-sharp",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://moonin.itch.io/look-sharp",
+      "kind": "reference",
+      "note": "Actual match-3 auto-battler round 1 with both health counters at 100, timer 2.7, grid of color-coded pieces and team display. Author describes both solo and network multiplayer modes; neither independently accessed. No independent play, download, audio, video, installation or login. Game and screenshot reuse rights not established; copyright remains with rights holders."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://moonin.itch.io/look-sharp",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://moonin.itch.io/look-sharp",
+      "note": "Creator discloses AI-assisted code, graphics and text without naming a specific assistant."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "look-sharp-moonin",
+      "sourceDate": "2026-12-31",
+      "importedAt": "2027-01-01",
+      "sha256": "4dd36761a13216db2f5f9cfd382b399b75124d21fc42462e0fe6199b4b91d47a",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://moonin.itch.io/look-sharp"
+    }
+  },
+
+  {
+    "id": "achoo-oclock-mad-platoon",
+    "title": "Achoo O'Clock",
+    "description": "A clay-styled miniature room physics puzzle with a timed objective per level.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator credits Claude Code for code and procedural clay models; the implementation combines Three.js and Planck.js.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://mad-platoon.itch.io/achoo-oclock",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://mad-platoon.itch.io/achoo-oclock",
+      "kind": "reference",
+      "note": "A clear active level screenshot, not a cover: objective and level progression visible. Uses planar physics with rendered 3D models. Creator-published static original gallery frame, personally reviewed in cloud. Author project page only; source code, license, browser loading, and downloads not confirmed. No install, execution, audio or video access. No full-play claim."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://mad-platoon.itch.io/achoo-oclock",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://mad-platoon.itch.io/achoo-oclock",
+      "note": "Creator credits Claude Code for code and procedural clay models; the implementation combines Three.js and Planck.js."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "achoo-oclock-mad-platoon",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2027-01-01",
+      "sha256": "d9f1fe504b0ada4ca4c432685a288760669109e13f88122dc3956edc2c1fec03",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://mad-platoon.itch.io/achoo-oclock"
+    }
+  },
+
+  {
+    "id": "10-seconds-detective-henrymenegale",
+    "title": "10 Seconds Detective",
+    "description": "A colorful timed clue-matching game featuring stylized paper-cutout characters.",
+    "engine": "Unspecified",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator discloses AI-assisted code; specific coding assistant not confirmed.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://henrymenegale.itch.io/10-seconds-detective",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://henrymenegale.itch.io/10-seconds-detective",
+      "kind": "reference",
+      "note": "Gameplay HUD, character scene, countdown and item quantities are visible; not a case intro or results screen. Creator-published static original gallery frame, personally reviewed in cloud. Author project page only; source code, license, browser loading, and downloads not confirmed. No install, execution, audio or video access. No full-play claim."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://henrymenegale.itch.io/10-seconds-detective",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://henrymenegale.itch.io/10-seconds-detective",
+      "note": "Creator discloses AI-assisted code; specific coding assistant not confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "10-seconds-detective-henrymenegale",
+      "sourceDate": "2026-12-31",
+      "importedAt": "2027-01-01",
+      "sha256": "63decf15af921dbbc5f3bcab137945a1a5396c9e866a322ff297e570da8ce3aa",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://henrymenegale.itch.io/10-seconds-detective"
+    }
+  },
+
+  {
+    "id": "10-second-god-b-w-hiroki",
+    "title": "10 Second God",
+    "description": "A turn-based miniature world simulation with illustrated wish and action cards.",
+    "engine": "Unspecified",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator discloses AI-assisted code without a specific assistant confirmed.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://b-w-hiroki.itch.io/10-second-god",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://b-w-hiroki.itch.io/10-second-god",
+      "kind": "reference",
+      "note": "A live turn with interactive choices, resource and progress HUD, not a landing or cover. Creator-published static original gallery frame, personally reviewed in cloud. Author project page only; source code, license, browser loading, and downloads not confirmed. No install, execution, audio or video access. No full-play claim."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://b-w-hiroki.itch.io/10-second-god",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://b-w-hiroki.itch.io/10-second-god",
+      "note": "Creator discloses AI-assisted code without a specific assistant confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "10-second-god-b-w-hiroki",
+      "sourceDate": "2026-12-31",
+      "importedAt": "2027-01-01",
+      "sha256": "e0a8564aff49d1e7db6c8a86cc014785a19a9cd1e0fda83d6446902fd5eff6b4",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://b-w-hiroki.itch.io/10-second-god"
+    }
+  },
+
+  {
+    "id": "10-seconds-to-impact-autarkia",
+    "title": "10 Seconds to Impact",
+    "description": "A stylized incremental arcade game with timed loops and upgrade progression.",
+    "engine": "Unspecified",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "Creator discloses AI-assisted code; specific assistant not confirmed.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://autarkia.itch.io/10-seconds-to-impact",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://autarkia.itch.io/10-seconds-to-impact",
+      "kind": "reference",
+      "note": "Active fictional arcade gameplay with in-game counters and effects; not an upgrade or results page. Creator-published static original gallery frame, personally reviewed in cloud. Author project page only; source code, license, browser loading, and downloads not confirmed. No install, execution, audio or video access. No full-play claim."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://autarkia.itch.io/10-seconds-to-impact",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://autarkia.itch.io/10-seconds-to-impact",
+      "note": "Creator discloses AI-assisted code; specific assistant not confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "10-seconds-to-impact-autarkia",
+      "sourceDate": "2026-12-29",
+      "importedAt": "2027-01-01",
+      "sha256": "4da46dc07ec95bc15ab80800cc720fa98ae0681f505bd53ac5b6c3a7986e6fea",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://autarkia.itch.io/10-seconds-to-impact"
+    }
+  },
+
+  {
+    "id": "10-second-trainwreck-geewhizz9000",
+    "title": "10 Second Trainwreck",
+    "description": "A stylized 3D cartoon arcade physics game set in miniature landscapes.",
+    "engine": "Unspecified",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "Creator credits Claude Code for code and code-generated models, ChatGPT for loading art, textures and concepts, and Meshy for a steam-train asset.",
+    "steps": [
+      "Read the creator disclosure and review the original gameplay screenshot.",
+      "Observe the gameplay frame and author-described loop; no independent play or download was performed."
+    ],
+    "tutorial": {
+      "label": "Read the creator disclosure",
+      "url": "https://geewhizz9000.itch.io/10-second-trainwreck",
+      "kind": "disclosure"
+    },
+    "demo": {
+      "label": "View the creator project page",
+      "url": "https://geewhizz9000.itch.io/10-second-trainwreck",
+      "kind": "reference",
+      "note": "A live gameplay scoring overlay over a toy-like scene, not a title or results screen; purely fictional, not a real train simulation. Creator-published static original gallery frame, personally reviewed in cloud. Author project page only; source code, license, browser loading, and downloads not confirmed. No install, execution, audio or video access. No full-play claim."
+    },
+    "source": {
+      "label": "Creator project reference (source code not verified)",
+      "url": "https://geewhizz9000.itch.io/10-second-trainwreck",
+      "scope": "project-reference",
+      "note": "Creator-published actual gameplay screenshot; rights remain with the respective rights holders. No broader media reuse permission implied. No independent game runtime, installation, audio or video access. Project landing page only; no confirmed source code or playable/download access."
+    },
+    "evidence": {
+      "label": "Creator project and AI disclosure",
+      "url": "https://geewhizz9000.itch.io/10-second-trainwreck",
+      "note": "Creator credits Claude Code for code and code-generated models, ChatGPT for loading art, textures and concepts, and Meshy for a steam-train asset."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "10-second-trainwreck-geewhizz9000",
+      "sourceDate": "2026-12-30",
+      "importedAt": "2027-01-01",
+      "sha256": "f7286a2e6598615a0cb7f1030a7cbb612a74c94b333888f84d0b19246cac4ce5",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": "https://geewhizz9000.itch.io/10-second-trainwreck"
+    }
+  },
+
 ]

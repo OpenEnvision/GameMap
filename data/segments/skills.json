@@ -2173,5 +2173,56 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "godot-game-dev-studio-powehi",
+    "name": "Godot Game Dev Studio (Powehi)",
+    "category": "production",
+    "type": "skill",
+    "summary": "Curated Godot agent-skill distribution with QA gates and studio-style role guidance.",
+    "detail": "Pinned QA skill specifies acceptance criteria, smoke paths, regression risks, captures and confirmed/refuted/inconclusive evidence. NOTICE attributes upstream skill families and packaging to Powehi; the overall distribution uses LGPL-3.0, while imported files may retain separate terms. Optional external playtest service is not builtin independent verification. No plugin, account, service, engine or runtime accessed.",
+    "tags": [
+      "Godot",
+      "Agent skills",
+      "QA",
+      "Studio workflow"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/bgrenat/godot-game-dev-studio",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/bgrenat/godot-game-dev-studio/tree/10551aec82a89ae15d1f56beaba35e954803193f"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/bgrenat/godot-game-dev-studio/blob/10551aec82a89ae15d1f56beaba35e954803193f/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/bgrenat/godot-game-dev-studio/blob/10551aec82a89ae15d1f56beaba35e954803193f/LICENSE"
+      },
+      {
+        "label": "Pinned NOTICE.md",
+        "url": "https://github.com/bgrenat/godot-game-dev-studio/blob/10551aec82a89ae15d1f56beaba35e954803193f/NOTICE.md"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/bgrenat/godot-game-dev-studio/blob/10551aec82a89ae15d1f56beaba35e954803193f/skills/studio-qa-playtest-lead/SKILL.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

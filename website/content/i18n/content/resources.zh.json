@@ -4867,5 +4867,53 @@
   "resource:blender-skill-littleworker": {
     "summary": "以官方文档为先的 Blender 工作流技能，面向 3D 游戏资产准备和导出。",
     "detail": "固定技能强调 Blender 官方手册和开发者文档；资产参考描述集合、原点、有意应用变换以及导出后的层级检查。它假设已独立安装 Blender/Godot MCP，不自带引擎或已验证导出。未访问场景、导出文件、媒体、插件或运行环境。"
+  },
+  "resource:gamebrew-ataberk-xyz": {
+    "summary": "Unity 编辑器 MCP 桥接工具，用于试玩期间操控和检查运行中的游戏。",
+    "detail": "固定 Node MCP 入口将请求转发给 Editor HTTP 桥，默认回环地址，也可通过环境配置端点。作者文档描述输入、场景检查、截图与 EditMode 测试；通用核心明确不包含游戏专属验收场景。可操控真实编辑器并改变状态；未安装、连接、测试或执行。"
+  },
+  "resource:blender-production-mcp-diegoarias32": {
+    "summary": "面向候选资产的 Blender MCP 制作工作流，检查网格、骨骼、动画和材质。",
+    "detail": "仓库说明其为 MCP for Blender 的独立 MIT 衍生项目，保留 Siddharth Ahuja 的版权。固定安装检查器经 stdio 列出场景审计、检查点与足部滑动工具，明确不连接插件或修改场景。作者资格测试仅针对此 Windows/Blender 环境，技术检查不能证明视觉质量。未访问运行时、素材、遥测、凭据或外部服务。"
+  },
+  "resource:builders-gate-thepizzapie": {
+    "summary": "通过 MCP 协调多代理游戏制作，提供项目级设计、队列和引擎适配。",
+    "detail": "固定 FastMCP 服务描述按调用选择项目与上下文隔离；CLI 提供初始化、采用已有项目、仪表板和客户端配置。作者文档描述 SQLite 协调、文件锁及审查门槛，以 Windows 为主且没有内置金额上限。供应商生成服务可能产生费用；未访问外部服务、项目、凭据、音乐、音频、安装或运行时。"
+  },
+  "resource:mcp-blender-agent-pobruno": {
+    "summary": "类型化 Blender MCP 桥接工具，用于模型、骨骼、动画与资产导出。",
+    "detail": "固定 Python HTTP 服务将插件命令排队至 Blender 主线程；架构文档描述输入校验、本地 token 与版本握手。作者明确指出导出格式不完整、部分网格工具可能无实际改动、命令部分失败尚不能回滚。未独立验证引擎集成或视觉效果；未安装、执行或访问资产。"
+  },
+  "resource:claude-blender-integration-rotembab": {
+    "summary": "带建模、雕刻、骨骼和动画操作手册的 Blender MCP 集成。",
+    "detail": "固定应用注册可选工具组并将操作转发至 Blender 插件套接字，包含任意 Python 操作。作者文档描述检查点、视图捕获与网格报告；实验性的 UniRig 和 Hunyuan3D 集成需要独立服务与依赖，且此版本作者尚未在真实 UniRig 环境测试。未访问模型、凭据、外部 API、编辑器或运行时。"
+  },
+  "resource:blender-mcp-server-djeada": {
+    "summary": "Blender MCP 配方与资产流水线，提供可复用项目构建和面向引擎的输出。",
+    "detail": "固定 RPG 资产包脚本开启 stdio MCP 会话，测量调用和字节，设置已审阅脚本及输出目录并使用增量重建；示例明确其调用次数对比未运行语言模型。作者文档说明风格化角色及场景限制；脚本可写入文件和调用获准引擎二进制。未执行 Blender/Godot、获取游戏包、媒体或素材。"
+  },
+  "resource:dcc-mcp-godot-loonghao": {
+    "summary": "DCC Buddy 的 Godot 编辑器适配器，支持场景创作与编辑器内运行检查。",
+    "detail": "固定包和服务组合 Godot 主机调度、资源注册、就绪检查以及可选网关、遥测和检查点配置。CLI 提供工具域筛选及 token 生命周期；作者描述回环保护和插件完整性校验。Alpha 包；编辑器写入和连接需要授权，未安装、连接、访问 token 或运行游戏。"
+  },
+  "resource:effigy-rinellasky": {
+    "summary": "本地版本化 3D 资产流水线，包含独立后端和面向 MCP 的工作流客户端。",
+    "detail": "固定 stdio MCP 源码提供 HTTP 后端客户端，默认回环 API，使用追加式版本并将 GPU 步骤表示为任务。作者文档描述网格生成、清理、纹理、绑定与导出及硬件限制。MIT 仓库许可不等于模型、素材或输出的统一许可；未独立复验性能或离线声明。未访问权重、模型素材、凭据、安装或运行时。"
+  },
+  "resource:godot-game-dev-studio-powehi": {
+    "summary": "精选 Godot 代理技能发行包，提供 QA 门槛与工作室角色指导。",
+    "detail": "固定 QA 技能定义验收标准、冒烟路径、回归风险、捕获证据与确认/反驳/未定结论。NOTICE 区分上游技能家族和 Powehi 的打包贡献；总体发行 LGPL-3.0，导入文件可能保留各自许可。可选外部试玩服务不代表内置独立验证。未访问插件、账号、服务、引擎或运行时。"
+  },
+  "resource:godot-ai-workbench-zemden": {
+    "summary": "本地 Godot 编辑器插件与 MCP 桥接工具，提供调试和试玩辅助。",
+    "detail": "固定 EditorPlugin 在启用时挂载工作台和调试探针、添加运行探针 autoload，在退出时移除。作者介绍 Windows Go 服务、本地桥接、场景编辑、输入与截图。它会修改项目配置，需要用户控制安装，并非不可变外部观察器。未获取二进制、插件、凭据或连接运行时与编辑器。"
+  },
+  "resource:game-studio-danicat": {
+    "summary": "面向 Go/Ebitengine 游戏的 Antigravity 插件，提供 WebAssembly 试玩与精灵工具。",
+    "detail": "固定启动器源码处理插件路径与进程/二进制启动配置；README 描述 WASM 试玩面板、逐帧审阅和可选供应商辅助精灵生成。本地构建和云 AI 功能要求不同；供应商凭据与发行包下载需另行授权。未获取二进制、API、音乐、视频、精灵、编辑器或运行时。"
+  },
+  "resource:assetforge-infanso": {
+    "summary": "早期模块化 Blender 资产流水线核心，支持后端选择、阶段出处和校验钩子。",
+    "detail": "固定 pipeline 按序运行阶段，记录后端和校验状态，区分引导式阻断与专家式警告；默认校验可直接通过，缺失后端可能被跳过，因此编排成功不等于经过验证的游戏就绪导出。作者开发计划把 MCP 放在后续阶段，描述可选付费模型服务。未访问模型、服务、素材、插件或运行时。"
   }
 }

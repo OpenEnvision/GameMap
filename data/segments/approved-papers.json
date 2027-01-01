@@ -90095,5 +90095,503 @@
         "Manuscript CC BY 4.0, but no matching author-linked implementation or model was confirmed. An older Blender add-on with the same name is unrelated and not linked. No dataset, model, asset, runtime or experiment accessed; reported preference and distortion are author results only."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2608-16143",
+    "title": "AnyTalk: Speech Animation for Arbitrary Characters Leveraging a Video Generation Model",
+    "description": "Character-specific video-diffusion adaptation followed by blendshape fitting for speech-driven 3D animation.",
+    "authors": "Kwan Yun, Serin Yoon, Sunjin Jung, Jung Eun Yoo, Inyup Lee, Junyong Noh",
+    "year": 2026,
+    "publication": "IEEE Transactions on Visualization and Computer Graphics, 2026 (author project and IEEE DOI)",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Character animation",
+      "Facial animation",
+      "Blendshapes",
+      "Audio-driven motion"
+    ],
+    "url": "https://arxiv.org/abs/2608.16143v1",
+    "arxivId": "2608.16143",
+    "doi": "10.1109/TVCG.2026.3725254",
+    "pdfUrl": "https://arxiv.org/pdf/2608.16143v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "arXiv v1 (August 17, 2026)",
+        "url": "https://arxiv.org/abs/2608.16143v1"
+      },
+      {
+        "label": "Author project overview",
+        "url": "https://serin-yoon.github.io/projects/anytalk/"
+      },
+      {
+        "label": "Journal DOI",
+        "url": "https://doi.org/10.1109/TVCG.2026.3725254"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Author method and results; CsF, blendshape optimization and distillation",
+        "url": "https://serin-yoon.github.io/projects/anytalk/"
+      }
+    ],
+    "classification": "The authors adapt spatial appearance layers of a pre-trained talking-head video model with static rendered blendshapes and zero-motion audio embeddings, keeping the pretrained temporal and audio priors. They fit blendshape coefficients from the generated image sequence and distill a smaller audio-to-coefficient predictor. The authors report 3.12 s per frame for optimization and 9.09 ms per frame for the distilled variant, with a lip-sync tradeoff. This is an author-reported result, not general end-to-end real-time validation; the released repository is the CsF and temporal inference stage, not verified full 3D coefficient optimization or real-time student.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "Author-released CsF and temporal inference (partial)",
+          "url": "https://github.com/kwanyun/AnyTalk_CsF",
+          "kind": "partial",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/kwanyun/AnyTalk_CsF/blob/4566246c770803c7d0cb9f0875c93fff079968d3/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://serin-yoon.github.io/projects/anytalk/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv abstract and version",
+          "url": "https://arxiv.org/abs/2608.16143v1"
+        },
+        {
+          "label": "Author method and distillation summary",
+          "url": "https://serin-yoon.github.io/projects/anytalk/"
+        },
+        {
+          "label": "Pinned README",
+          "url": "https://github.com/kwanyun/AnyTalk_CsF/blob/4566246c770803c7d0cb9f0875c93fff079968d3/README.md"
+        },
+        {
+          "label": "Pinned MIT license (Fusion Lab copyright notice retained)",
+          "url": "https://github.com/kwanyun/AnyTalk_CsF/blob/4566246c770803c7d0cb9f0875c93fff079968d3/LICENSE"
+        },
+        {
+          "label": "Pinned temporal inference source",
+          "url": "https://github.com/kwanyun/AnyTalk_CsF/blob/4566246c770803c7d0cb9f0875c93fff079968d3/scripts/inference.py"
+        }
+      ],
+      "notes": [
+        "The author repository explicitly releases character-specific fine tuning, preprocessing and temporal inference, derived from Hallo and AnyMoLe. MIT applies to released code; weights, face identities, dataset and upstream model terms are separate. The full blendshape optimization and real-time distillation code were not verified. No audio/video, models, weight files, datasets or runtime accessed; no metric reproduced. Use authorized character assets and speech."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-47350",
+    "title": "ShaderArt: Image-Conditioned Shader Code Generation with Vision-Language Models",
+    "description": "Image-conditioned GLSL program synthesis trained with rendered-output feedback.",
+    "authors": "Leeyam Gabay, Michael Werman",
+    "year": 2026,
+    "publication": "arXiv preprint (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Shader authoring",
+      "Visual code generation",
+      "Procedural graphics",
+      "Render feedback"
+    ],
+    "url": "https://arxiv.org/abs/2612.47350v1",
+    "arxivId": "2612.47350",
+    "pdfUrl": "https://arxiv.org/pdf/2612.47350v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2612.47350v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.47350v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–5, Tables 1–4 and limitations",
+        "url": "https://arxiv.org/html/2612.47350v1"
+      }
+    ],
+    "classification": "Qwen2.5-VL-7B is adapted with LoRA and a GRPO visual reward computed from rendered images, retaining only high/low completions for the policy gradient. ShadeSet contains 180,000 synthetic examples; the authors report 61.1% lower static CLIP distance and 30.7% lower L1 against GPT-5.5. Sections 4–5 qualify that image distances exclude failed renders; GPT compiles more reliably, the test subset was used for hyperparameters, only one run was reported, and no 3D geometry, complex lighting, noise or artist-authored examples were evaluated. No general shader-authoring guarantee.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2612.47350v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.47350v1"
+        }
+      ],
+      "notes": [
+        "The authors say ShadeSet is released, but a concrete code/dataset URL and license could not be confirmed in this pass. No code, dataset, GIF, media, weights or runtime accessed. Paper examples not reproduced."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-49472",
+    "title": "ScoutNVS: Learning Where to Look for Long-Context Real-Time View Synthesis",
+    "description": "Streaming novel-view synthesis using a low-resolution selector and a bounded high-resolution context.",
+    "authors": "Youngrae Kim, Srinivas Kaza, Stephen Lombardi, Tiancheng Sun, Kathryn Heal, C.-C. Jay Kuo, Peter Anthony Beerel, Xuan Luo",
+    "year": 2026,
+    "publication": "arXiv preprint (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Novel view synthesis",
+      "Streaming rendering",
+      "Long context",
+      "Attention selection"
+    ],
+    "url": "https://arxiv.org/abs/2612.49472v1",
+    "arxivId": "2612.49472",
+    "pdfUrl": "https://arxiv.org/pdf/2612.49472v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2612.49472v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.49472v1"
+      },
+      {
+        "label": "Author-listed project URL (access unverified)",
+        "url": "https://scoutnvs.github.io/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Abstract and Figure 1; streaming method",
+        "url": "https://arxiv.org/html/2612.49472v1"
+      }
+    ],
+    "classification": "A low-resolution streaming model identifies informative image regions for a separate high-resolution target-view renderer. The fixed token selection budget limits the cost of the high-resolution stage, not necessarily total storage or computation as frames accumulate. The authors report 25–30 FPS at 512×512 and Figure 1 PSNR improvements of 9.6/7.8 dB versus the displayed sliding-window and compressed-state baselines for a revisited view. It is not an editable mesh or game-world simulator; reported speed is not independently reproduced.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2612.49472v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.49472v1"
+        }
+      ],
+      "notes": [
+        "The arXiv page identifies the author project site, which was inaccessible during this review. No verified public implementation or license; no code, model, data, video, audio or runtime accessed."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-48892",
+    "title": "City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction",
+    "description": "Partitioned urban mesh reconstruction using detail-aware normal regularization, hybrid remeshing and boundary stabilization.",
+    "authors": "Sourav Ghosh, Sayan Paul, Soumyadip Maity, Siddharth Katageri, Sanjana Sinha",
+    "year": 2026,
+    "publication": "PhysWorldAI workshop at NeurIPS 2026 (author-reported); arXiv v1",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "3D reconstruction",
+      "Mesh optimization",
+      "Urban environments",
+      "Geometry fidelity"
+    ],
+    "url": "https://arxiv.org/abs/2612.48892v1",
+    "arxivId": "2612.48892",
+    "pdfUrl": "https://arxiv.org/pdf/2612.48892v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2612.48892v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.48892v1"
+      },
+      {
+        "label": "Author-listed project URL (access unverified)",
+        "url": "https://citymesh3r.github.io/v2/"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Sections 3–4; Table 1 and evaluation protocol",
+        "url": "https://arxiv.org/html/2612.48892v1"
+      }
+    ],
+    "classification": "The method refines partition meshes using monocular normals with detail-adaptive regularization, L-BFGS, curvature-aware remeshing and frozen boundaries. Section 4.3 reports best F1 on three of four GauU scenes and mean 74.5 min from sparse SfM versus 95.75 min for City-Mesh3R, a 22.2% reduction. The evaluation controls sampling, crop and registration; these reported reconstruction results do not establish collision, navigation, performance or engine import readiness.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2612.48892v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.48892v1"
+        }
+      ],
+      "notes": [
+        "Author-listed project site inaccessible during this review. No public implementation/license verified; no assets, models, imagery datasets, audio/video or runtime accessed. Workshop acceptance is author-reported on arXiv."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-48847",
+    "title": "What Improves a Native Vector Illustration Generator? An Empirical Study of a Set-Flow Model Developed under 43 Blind Pairwise Tests",
+    "description": "DreamDraw generates layered SVG paths directly from text with a set-flow transformer.",
+    "authors": "Bo-Kai Liao",
+    "year": 2026,
+    "publication": "arXiv preprint (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Vector graphics",
+      "Procedural assets",
+      "Text-to-SVG",
+      "Visual evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2612.48847v1",
+    "arxivId": "2612.48847",
+    "pdfUrl": "https://arxiv.org/pdf/2612.48847v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2612.48847v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.48847v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.48847v1"
+      }
+    ],
+    "classification": "A 420M-parameter set transformer generates path tokens via rectified flow; raster teacher and vectorization are offline training only. The author reports 32% clear outputs on MMSVG-Bench versus 15% for OmniSVG-8B; four-candidate CLIP selection versus first-valid output is an asymmetric comparison. Icon results were similar, SVG files larger and runtime not compared. Development tests and independent-rater evaluation are not equivalent. Inference and studio source exist; training pipeline and production asset quality not verified.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "label": "Author inference and local studio repository (partial)",
+          "url": "https://github.com/LBK888/DreamDraw",
+          "kind": "partial",
+          "license": {
+            "status": "unspecified",
+            "name": "CC BY 4.0 (code and author weights; not classified as OSI software license)",
+            "url": "https://github.com/LBK888/DreamDraw/blob/0037c9507288f7bf5fe2e7696e884aba40a188ba/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2612.48847v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.48847v1"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/LBK888/DreamDraw/blob/0037c9507288f7bf5fe2e7696e884aba40a188ba/README.md"
+        },
+        {
+          "label": "Pinned CC BY 4.0 notice",
+          "url": "https://github.com/LBK888/DreamDraw/blob/0037c9507288f7bf5fe2e7696e884aba40a188ba/LICENSE"
+        },
+        {
+          "label": "Pinned inference CLI implementation",
+          "url": "https://github.com/LBK888/DreamDraw/blob/0037c9507288f7bf5fe2e7696e884aba40a188ba/dreamdraw/cli.py"
+        }
+      ],
+      "notes": [
+        "Repository LICENSE explicitly applies CC BY 4.0 to the code and author weights (Bo-Kai Liao); this is not an OSI software license classification. Third-party components have separate terms. Inference source reviewed, no weights, SVG outputs, studio or demo run; no metric reproduced."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-51139",
+    "title": "LEGO SAM: Segment Any LEGO® Model through Chain of Disassembly",
+    "description": "Assembly-aware semantic segmentation of modular 3D brick models.",
+    "authors": "Jiahao Ge, Hanyou Zheng, Runsong Zhu, Hao Xu, Chi-Wing Fu",
+    "year": 2026,
+    "publication": "arXiv preprint (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "3D asset segmentation",
+      "Modular modeling",
+      "Multiview consistency",
+      "Semantic parts"
+    ],
+    "url": "https://arxiv.org/abs/2612.51139v1",
+    "arxivId": "2612.51139",
+    "pdfUrl": "https://arxiv.org/pdf/2612.51139v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2612.51139v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.51139v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.51139v1"
+      }
+    ],
+    "classification": "Atomization avoids brick-level ambiguity; iterative removal of consistent parts reveals occluded structures using 2D semantic and 3D shape priors. CoD supplies pseudo-labels for the feedforward Flash variant. The authors report 1.86M atoms and 67K parts for training annotations, and a separate 347K-atom, 6.4K-part benchmark. Table 3 evaluates visible versus invisible atoms, not general-purpose engine meshes. Modular model editing is an application, not demonstrated general asset import or runtime integration.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2612.51139v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.51139v1"
+        }
+      ],
+      "notes": [
+        "The paper states that code and dataset will be released; concrete artifact URLs and licenses were not confirmed. No code, model, images, dataset or runtime accessed; all metrics are authors’ reports."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-46125",
+    "title": "LumiField: Light Videos Like CG — Video Relighting with Surface-Aligned Irradiance Fields",
+    "description": "Geometry-conditioned video relighting through a diffuse surface-illumination representation.",
+    "authors": "Zhuocheng Li, Chunyue Ma, Fei Zhu, Meng Gai, Guoping Wang, Sheng Li",
+    "year": 2026,
+    "publication": "arXiv preprint (v1)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Video relighting",
+      "Lighting control",
+      "Irradiance fields",
+      "Photometric evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2612.46125v1",
+    "arxivId": "2612.46125",
+    "pdfUrl": "https://arxiv.org/pdf/2612.46125v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Fixed arXiv v1 abstract",
+        "url": "https://arxiv.org/abs/2612.46125v1"
+      },
+      {
+        "label": "Fixed author manuscript",
+        "url": "https://arxiv.org/html/2612.46125v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.46125v1"
+      }
+    ],
+    "classification": "An independently supervised construction network predicts a diffuse response from geometry and target lighting; a frozen video diffusion transformer receives aligned residuals and source context. The authors report 5.41 dB higher PSNR and over 50% lower RPDE than the respective best baselines. Depth-scale error affects attenuation, specular appearance relies on generation, and RPDE does not measure color, absolute exposure or motion. Extreme contrast is softened. The work targets video editing, not validated real-time game lighting.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Fixed arXiv v1 abstract",
+          "url": "https://arxiv.org/abs/2612.46125v1"
+        },
+        {
+          "label": "Fixed author manuscript",
+          "url": "https://arxiv.org/html/2612.46125v1"
+        }
+      ],
+      "notes": [
+        "Paper-only review; no concrete code or project release confirmed. No videos, audio, model weights, dataset or runtime accessed; metrics not reproduced."
+      ]
+    }
   }
 ]

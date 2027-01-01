@@ -4748,5 +4748,247 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "gamebrew-ataberk-xyz",
+    "name": "Gamebrew",
+    "category": "production",
+    "type": "tool",
+    "summary": "Unity Editor MCP bridge for driving and inspecting a running game during playtesting.",
+    "detail": "The pinned Node MCP entrypoint forwards typed requests to an Editor HTTP bridge, with loopback as the default and an environment-configurable endpoint. Author documents gameplay input, scene inspection, screenshots and EditMode tests; generic core explicitly omits game-specific acceptance scenarios. It can drive a live editor and change state; no install, connection, tests or runtime independently executed.",
+    "tags": [
+      "Unity",
+      "MCP",
+      "Playtesting",
+      "Scene inspection"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/ataberk-xyz/Gamebrew",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ataberk-xyz/Gamebrew/tree/b2a39f607d80c534ef93160783d6aa4d14ff80d7"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/ataberk-xyz/Gamebrew/blob/b2a39f607d80c534ef93160783d6aa4d14ff80d7/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/ataberk-xyz/Gamebrew/blob/b2a39f607d80c534ef93160783d6aa4d14ff80d7/LICENSE"
+      },
+      {
+        "label": "Pinned index.mjs",
+        "url": "https://github.com/ataberk-xyz/Gamebrew/blob/b2a39f607d80c534ef93160783d6aa4d14ff80d7/mcp/src/index.mjs"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "builders-gate-thepizzapie",
+    "name": "Builders Gate",
+    "category": "production",
+    "type": "framework",
+    "summary": "Multi-agent game-production orchestration over MCP with project-scoped design, queue and engine adapters.",
+    "detail": "Pinned FastMCP server describes per-call project selection and context isolation; its CLI exposes initialization, adoption, dashboard and client wiring. Author documents SQLite coordination, file-lock and review gates, with Windows primary and no built-in monetary spending limit. Provider-backed generation may incur charges; no external service, project, credentials, music, audio, setup or runtime accessed.",
+    "tags": [
+      "MCP",
+      "Multi-agent",
+      "Godot",
+      "Production workflow"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Thepizzapie/BuildersGate",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Thepizzapie/BuildersGate/tree/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/LICENSE"
+      },
+      {
+        "label": "Pinned pyproject.toml",
+        "url": "https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/pyproject.toml"
+      },
+      {
+        "label": "Pinned server.py",
+        "url": "https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/src/bgate_mcp/server.py"
+      },
+      {
+        "label": "Pinned main.py",
+        "url": "https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/src/bgate_cli/main.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "dcc-mcp-godot-loonghao",
+    "name": "DCC Buddy for Godot Engine",
+    "category": "production",
+    "type": "tool",
+    "summary": "Godot editor adapter for DCC Buddy with scene authoring and in-editor runtime inspection.",
+    "detail": "Pinned package and server compose a Godot host dispatcher, resource registration, readiness checks and optional gateway/telemetry/checkpoint configuration. CLI exposes tool-domain filtering and token lifecycle; the author describes loopback bridge protections and addon integrity checks. Alpha package; editor writes and actual connection require authorization; no installation, connection, token access or gameplay executed.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Editor tooling",
+      "Runtime inspection"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/dcc-mcp/dcc-mcp-godot",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/dcc-mcp/dcc-mcp-godot/tree/87a680f04a8811a34e345f151fbfdaccdf051605"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/LICENSE"
+      },
+      {
+        "label": "Pinned pyproject.toml",
+        "url": "https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/pyproject.toml"
+      },
+      {
+        "label": "Pinned server.py",
+        "url": "https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/src/dcc_mcp_godot/server.py"
+      },
+      {
+        "label": "Pinned cli.py",
+        "url": "https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/src/dcc_mcp_godot/cli.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "godot-ai-workbench-zemden",
+    "name": "Godot AI Workbench",
+    "category": "production",
+    "type": "tool",
+    "summary": "Local Godot editor addon and MCP bridge with debugging and playtest helpers.",
+    "detail": "Pinned EditorPlugin mounts a workbench panel and debugger probe, adds a runtime-probe autoload when enabled and removes it on exit. Author advertises Windows Go server, local bridge, scene editing, input and screenshots. It modifies project configuration and requires user-controlled setup; not an immutable external observer. No binaries, plugin, credentials, runtime or editor connected.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Debugger",
+      "Playtesting"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/ZemDen/godot-ai-workbench",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ZemDen/godot-ai-workbench/tree/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/ZemDen/godot-ai-workbench/blob/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/ZemDen/godot-ai-workbench/blob/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde/LICENSE"
+      },
+      {
+        "label": "Pinned plugin.gd",
+        "url": "https://github.com/ZemDen/godot-ai-workbench/blob/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde/client-godot/addons/godot_ai_workbench/plugin.gd"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "game-studio-danicat",
+    "name": "Game Studio (danicat)",
+    "category": "production",
+    "type": "tool",
+    "summary": "Antigravity plugin for Go/Ebitengine games with WebAssembly playtest and sprite tooling.",
+    "detail": "Pinned launcher source handles plugin path resolution and process/binary launch configuration; README documents a WASM playtest pane, frame review and optional provider-backed sprite generation. Local build and hosted AI features have different requirements; provider credentials and release downloads require separate authorization. No binary, API, music, video, sprite, editor or runtime accessed.",
+    "tags": [
+      "Ebitengine",
+      "Go",
+      "WebAssembly",
+      "Playtesting"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/danicat/game-studio",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/danicat/game-studio/tree/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/LICENSE"
+      },
+      {
+        "label": "Pinned launch.mjs",
+        "url": "https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/bin/launch.mjs"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]
