@@ -2306,4 +2306,7 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "rimefall-ammosu": ["codex"],
   "karayel-halitgoymen": ["claude-model"],
   "opus-5-6-football-opus-5-6-football-contributors-az9713": ["claude-model"],
+  "mundovox-voxelguy": ["other"],
+  "shine-quest-samuraimotors": ["claude-code"],
+  "parade-clash-shaden-xa": ["other"],
 };

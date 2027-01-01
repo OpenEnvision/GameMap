@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1104 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1120 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -29,9 +29,9 @@
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
 - [3. 引擎与渲染](#engines) — 170 项资源
 - [4. 2D 美术与精灵](#2d) — 351 项资源
-- [5. 3D 资产与动画](#3d) — 263 项资源
+- [5. 3D 资产与动画](#3d) — 265 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 207 项资源
+- [7. 游戏生成与设计](#production) — 221 项资源
 - [8. 发行与发布](#publishing) — 28 项资源
 
 <a id="agents"></a>
@@ -5442,6 +5442,8 @@ Krita 5.3 手册从空画布和角色草稿开始。调整关键帧间隔，把�
 | [PennyBuff](https://github.com/FaeMesh1/PennyBuff) · 2026 | 用于三维物体、建筑和环境设计任务的智能体技能及本地提示词审阅工具。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [Game Visuals Skill](https://github.com/EnisAy35/game-visuals-skill) · 2027 | 用于选择匹配美术方向的制作技术并审查游戏相机可读性的视觉制作技能。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Mesh Wizard](https://github.com/millZach/Mesh-Wizard) · 2026 | 包含参考图对齐和导出动画相交检查的 Blender 角色及道具审阅技能。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Blender AI Plugin (Proyecto 26)](https://github.com/proyecto26/blender-ai-plugin) · 2026 | 通过 Blender MCP 连接的制作技能，包含网格校验和面向引擎的导出指南。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Blender Skill (Littleworker)](https://github.com/spacemoonfly/blenderskill) · 2026 | 以官方文档为先的 Blender 工作流技能，面向 3D 游戏资产准备和导出。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets) | 用 Godot 几何与验证流程构建可复用的风格化 3D 资产。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 
 <details>
@@ -5500,6 +5502,18 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 固定 MIT 技能及 Python 辅助器检查参考图对齐及采样姿势下的近似网格相交。作者报告小规模模型盲评、构建更慢、生物结果混合且未做游戏引擎测试；抽样与小部件排除无法证明动画无相交。基础头手资产来自 Blender Studio Human Base Meshes（CC0），拇指姿势源自 Stewart Smith 的 handy.js（MIT，保留许可声明）。未访问模型、媒体、安装、渲染或运行测试。
 
 标签: `Blender` · `Mesh review` · `Character rigging` · `Agent skills`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/millZach/Mesh-Wizard/tree/4aa3078fbbb62019cfe20c0deb02bda7c43cf436) · [Pinned README.md](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/README.md) · [Pinned LICENSE](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/LICENSE) · [Pinned SKILL.md](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/SKILL.md) · [Pinned scripts/clip_check.py](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/scripts/clip_check.py) · [Pinned scripts/line_up.py](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/scripts/line_up.py) · [Pinned hands/LICENSE.handy](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/hands/LICENSE.handy)
+
+**[Blender AI Plugin (Proyecto 26)](https://github.com/proyecto26/blender-ai-plugin)**
+
+固定的只读 Blender 校验器区分 PASS、WARN、FAIL、NOT_CHECKED，检查几何、UV、材质与预算；导出技能要求通过资产校验后再选择格式及验证引擎导入。官方 Blender Lab MCP 插件和 Blender 安装属于独立依赖。作者报告了脚本测试，未运行 Blender、安装软件、获取资产或音视频，也未独立执行测试。
+
+标签: `Blender` · `Mesh validation` · `Export` · `MCP`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/proyecto26/blender-ai-plugin/tree/2075bdaec0cf5e788dc2be07b5f1d6c1b8e054be) · [Pinned README.md](https://github.com/proyecto26/blender-ai-plugin/blob/2075bdaec0cf5e788dc2be07b5f1d6c1b8e054be/README.md) · [Pinned LICENSE](https://github.com/proyecto26/blender-ai-plugin/blob/2075bdaec0cf5e788dc2be07b5f1d6c1b8e054be/LICENSE) · [Pinned validate_asset.py](https://github.com/proyecto26/blender-ai-plugin/blob/2075bdaec0cf5e788dc2be07b5f1d6c1b8e054be/skills/blender-mcp-workflow/scripts/validate_asset.py) · [Pinned SKILL.md](https://github.com/proyecto26/blender-ai-plugin/blob/2075bdaec0cf5e788dc2be07b5f1d6c1b8e054be/skills/export-pipeline/SKILL.md)
+
+**[Blender Skill (Littleworker)](https://github.com/spacemoonfly/blenderskill)**
+
+固定技能强调 Blender 官方手册和开发者文档；资产参考描述集合、原点、有意应用变换以及导出后的层级检查。它假设已独立安装 Blender/Godot MCP，不自带引擎或已验证导出。未访问场景、导出文件、媒体、插件或运行环境。
+
+标签: `Blender` · `Asset pipeline` · `Documentation` · `Export`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/spacemoonfly/blenderskill/tree/9cf9f0986a15ab904d73dcfba924fc82b89eb761) · [Pinned README.md](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/README.md) · [Pinned LICENSE](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/LICENSE) · [Pinned SKILL.md](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/SKILL.md) · [Pinned asset-workflow-3d.md](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/references/asset-workflow-3d.md)
 
 **[Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets)**
 
@@ -8091,6 +8105,8 @@ FMOD 2.04 手册提供原始工程的下载说明。下载需免费账户，打�
 | [Alan Studios Framework](https://github.com/oalanicolas/alanstudio-framework) · 2026 | 独立于引擎的 AI 游戏开发框架，支持项目发现、里程碑证据、迭代与人工试玩反馈。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 |
 | [Trinkle](https://github.com/CoreSheep/trinkle) · 2026 | 支持多智能体启发式策略实验的框架，由模拟器评分并区分训练、确认、验证和测试阶段。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
 | [3D Game Kit](https://github.com/Yadavbalbir/3d-game-kit) · 2026 | 基于公共地图数据构建可配置三维步行与驾驶环境的浏览器游戏起始框架。 | 工具与平台 | 需求规划 / 代码开发 / 场景 |
+| [Game Dev Studio (toilanguyen2910)](https://github.com/toilanguyen2910/game-dev-studio) · 2026 | 可复用的游戏开发角色、技能模板和假设驱动原型工作流。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 |
+| [SceNoCo Three](https://github.com/RomaRogov/scenoco-three) · 2026 | 采用 TypeScript、Unity 风格场景与行为，并提供确定性测试 API 的 three.js 游戏框架。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 |
 | [Nakama](https://heroiclabs.com/docs/nakama/) | 为游戏接入玩家账号、匹配、持久化数据和多人会话。 | 工具与平台 | 代码开发 / 测试验证 / 发布 |
 
 <details>
@@ -8137,6 +8153,18 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 固定 MIT 起始框架、软件包及地图转换源码使用 OpenStreetMap 要素生成本地 Three.js 场景，高度、外观及地面细节可能为典型值或虚构。作者说明地形为平面、正式发布版仅支持单人；地图保留 ODbL 及 OpenStreetMap 署名，Microsoft Rocketbox 角色与 Three.js 保留自身条款。视觉输出不是测绘成果或官方场所表示。未请求地图、访问城市、运行游戏、艺术素材、音频或发布。
 
 标签: `Three.js` · `Procedural maps` · `Source review` · `Agent workflow`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/Yadavbalbir/3d-game-kit/tree/bad896001a25b2a32571ecf8aa14fdce0584b615) · [Pinned README.md](https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/README.md) · [Pinned LICENSE](https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/LICENSE) · [Pinned package.json](https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/package.json) · [Pinned CLAUDE.md](https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/CLAUDE.md) · [Pinned tools/make-map.mjs](https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/tools/make-map.mjs) · [Pinned public/licenses.txt](https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/public/licenses.txt)
+
+**[Game Dev Studio (toilanguyen2910)](https://github.com/toilanguyen2910/game-dev-studio)**
+
+固定的原型技能围绕单一机制问题设置退出标准和迭代决策。仓库校验器检查目录结构与技能元数据，不证明实际游戏可玩；引擎模板和文档中的平台支持不等于独立测试过的构建。仅审阅来源，未安装或执行脚本、引擎或外部智能体。
+
+标签: `Game design` · `Prototype` · `Agent workflow` · `Templates`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/toilanguyen2910/game-dev-studio/tree/df8c5490149456b5ed329c7f73b61ca5ac9110aa) · [Pinned README.md](https://github.com/toilanguyen2910/game-dev-studio/blob/df8c5490149456b5ed329c7f73b61ca5ac9110aa/README.md) · [Pinned LICENSE](https://github.com/toilanguyen2910/game-dev-studio/blob/df8c5490149456b5ed329c7f73b61ca5ac9110aa/LICENSE) · [Pinned SKILL.md](https://github.com/toilanguyen2910/game-dev-studio/blob/df8c5490149456b5ed329c7f73b61ca5ac9110aa/skills/prototype/SKILL.md) · [Pinned validate.sh](https://github.com/toilanguyen2910/game-dev-studio/blob/df8c5490149456b5ed329c7f73b61ca5ac9110aa/scripts/validate.sh)
+
+**[SceNoCo Three](https://github.com/RomaRogov/scenoco-three)**
+
+固定核心模块导出 play、simulate、行为与运行辅助接口；测试文档描述无浏览器固定步长模拟、游戏状态查询和明确的浏览器操作方式。核心依赖共享内核与 three.js；编辑器及引擎导出未独立验证。未访问游戏示例、素材、音频或模型，也未执行运行。
+
+标签: `Three.js` · `Testing` · `Game framework` · `TypeScript`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/RomaRogov/scenoco-three/tree/b3e893a7687a77308e328b6ab616201576b7a67d) · [Pinned README.md](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/README.md) · [Pinned LICENSE](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/LICENSE) · [Pinned package.json](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/packages/core/package.json) · [Pinned index.ts](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/packages/core/src/index.ts) · [Pinned TESTING.md](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/packages/core/TESTING.md) · [Pinned SKILL.md](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/skills/scenoco-game/SKILL.md)
 
 **[Nakama](https://heroiclabs.com/docs/nakama/)**
 
@@ -8186,6 +8214,13 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 | [Game Craft Skills](https://github.com/HYPERPASTA/game-craft-skills) · 2026 | 包含本地帧耗时与 glTF 检查辅助器的模块化游戏开发技能集合。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 |
 | [Gameplay Tuning](https://github.com/shengyang998/gameplay-tuning) · 2026 | 强调精简、明确时间域、重试状态及证据标签的玩法机制审阅技能。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
 | [Game Design Agent Skills](https://github.com/qiuaoru-coder/game-design-agent-skills) · 2026 | 将游戏概念转为可测试玩法的两阶段构思及设计审阅技能集合。 | 工具与平台 | 需求规划 / 测试验证 |
+| [Godot AI Skills (HBilal)](https://github.com/hbilal9/godot-ai-skills) · 2026 | 面向 Godot 4.6 的专业技能集合，提供调度入口与基于视口的发布质量检查。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 / 发布 |
+| [Setcode Gamedev Skills](https://github.com/setcodes/gamedev-skills) · 2026 | 涵盖引擎中立设计、Godot 实现与 Blender 游戏资产优化的技能集合。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 |
+| [GameDev Agent Skills (twglhk)](https://github.com/twglhk/gamedev-agent-skills) · 2026 | 源于个人游戏项目实践的玩法、Godot 与 Blender 动画工作流。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 |
+| [AI Game Dev Plugin (IvanMurzak)](https://github.com/ivanmurzak/ai-game-dev-plugin) · 2026 | 帮助游戏智能体将 Unity、Godot 和 Unreal 项目连接至 AI Game Developer 的跨引擎配置指南。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [PlayDrop Agent Plugin](https://github.com/playdrop-ai/playdrop-plugin) · 2026 | 用于浏览器游戏私密测试和发布的智能体插件及远程连接指南。 | 工具与平台 | 测试验证 / 发布 |
+| [AlterLab GameForge](https://github.com/AlterLab-IEU/AlterLab_GameForge) · 2026 | 包含假设驱动原型和发布隔离测试钩子的游戏开发技能集合。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 |
+| [Godot Engine Skill (VTSTech)](https://github.com/VTSTech/skills) · 2026 | 通用智能体技能仓库中的独立 Godot 4 游戏开发参考技能。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -8409,6 +8444,48 @@ MIT v1.4.0 源码包含开发技能、发布前检查及网页试玩循环验证
 固定 MIT 机制设计与现实校验技能组织状态变更、循环、相互关联的系统及低成本原型，并区分假设与证据、识别关键试玩信号。旋转影子的示范案例明确为说明用途，不声称原型或试玩结果。未安装智能体、运行原型、游戏、图片或测试。
 
 标签: `Game design` · `Prototype planning` · `Design review` · `Agent skills`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/qiuaoru-coder/game-design-agent-skills/tree/29e8c759ca26c6bd4f337744b647dc728bf322b6) · [Pinned README.md](https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/README.md) · [Pinned LICENSE](https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/LICENSE) · [Pinned gameplay-mechanism-designer/SKILL.md](https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/gameplay-mechanism-designer/SKILL.md) · [Pinned game-design-reality-check/SKILL.md](https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/game-design-reality-check/SKILL.md) · [Pinned examples/shadow-rotation-prototype.md](https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/examples/shadow-rotation-prototype.md)
+
+**[Godot AI Skills (HBilal)](https://github.com/hbilal9/godot-ai-skills)**
+
+固定的调度技能将玩法与表现任务分配给可复用技能；QA 技能描述发布检查，Python 包装器解析捕获报告与引擎错误。非空视口证据需要真实显示环境或 GPU，纯无头虚拟渲染不代表视觉验证。仅审阅源码，未访问素材、引擎、凭据或运行程序。
+
+标签: `Godot` · `Agent skills` · `Viewport QA` · `Release workflow`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/hbilal9/godot-ai-skills/tree/4770a8baf392bbf0437536e23e3701f66f659d7c) · [Pinned README.md](https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/README.md) · [Pinned LICENSE](https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/LICENSE) · [Pinned SKILL.md](https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/skills/godot-game-director/SKILL.md) · [Pinned SKILL.md](https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/skills/godot-qa-release/SKILL.md) · [Pinned inspect_godot_viewport.py](https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/skills/godot-qa-release/scripts/inspect_godot_viewport.py)
+
+**[Setcode Gamedev Skills](https://github.com/setcodes/gamedev-skills)**
+
+固定的 Godot 工作流在编辑前检查项目引擎版本，将修改与可观察的玩家行为关联；Blender 技能描述通过实时 MCP 进行网格重建、烘焙、绑定和 FBX/GLB 交付。Blender 集成依赖外部运行的插件，资产权利与 MIT 指令许可分开。未安装或执行引擎、MCP，也未生成素材。
+
+标签: `Godot` · `Blender` · `Game design` · `Asset optimization`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/setcodes/gamedev-skills/tree/096c224aa498a789fa99d476583029fcb9f538e1) · [Pinned README.md](https://github.com/setcodes/gamedev-skills/blob/096c224aa498a789fa99d476583029fcb9f538e1/README.md) · [Pinned LICENSE](https://github.com/setcodes/gamedev-skills/blob/096c224aa498a789fa99d476583029fcb9f538e1/LICENSE) · [Pinned SKILL.md](https://github.com/setcodes/gamedev-skills/blob/096c224aa498a789fa99d476583029fcb9f538e1/skills/godot-gamedev/SKILL.md) · [Pinned SKILL.md](https://github.com/setcodes/gamedev-skills/blob/096c224aa498a789fa99d476583029fcb9f538e1/skills/blender-game-assets/SKILL.md)
+
+**[GameDev Agent Skills (twglhk)](https://github.com/twglhk/gamedev-agent-skills)**
+
+固定的 Godot 技能区分数据和规则脚本，提出无头确定性基准与导出构建检查；Blender 动画技能描述可重建脚本及绑定的视觉审阅。项目专用辅助工具与基准需要适配，不代表其他游戏测试通过。未执行代码或媒体，未下载音频、动作库或资产。
+
+标签: `Godot` · `Animation` · `Testing` · `Agent skills`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/twglhk/gamedev-agent-skills/tree/1a6de03b29c204bb4244d023800b48285cc8394d) · [Pinned README.md](https://github.com/twglhk/gamedev-agent-skills/blob/1a6de03b29c204bb4244d023800b48285cc8394d/README.md) · [Pinned LICENSE](https://github.com/twglhk/gamedev-agent-skills/blob/1a6de03b29c204bb4244d023800b48285cc8394d/LICENSE) · [Pinned SKILL.md](https://github.com/twglhk/gamedev-agent-skills/blob/1a6de03b29c204bb4244d023800b48285cc8394d/skills/blender-anim/SKILL.md) · [Pinned SKILL.md](https://github.com/twglhk/gamedev-agent-skills/blob/1a6de03b29c204bb4244d023800b48285cc8394d/skills/godot-dev/SKILL.md)
+
+**[AI Game Dev Plugin (IvanMurzak)](https://github.com/ivanmurzak/ai-game-dev-plugin)**
+
+固定的 Unity 与 Godot 技能描述独立分发的命令行客户端与编辑器桥接配置，Godot 路径要求 .NET 编辑器。需要 ai-game.dev 账号及本地编辑器访问；该仓库是插件与操作指南，并非独立审阅的服务端或已完成游戏。未访问账号、凭据，未安装软件、注册 MCP 或运行游戏。
+
+标签: `Unity` · `Godot` · `Unreal` · `Agent setup`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/ivanmurzak/ai-game-dev-plugin/tree/e4079bcd8dd0123588b7c02d72b076ec5e5e7762) · [Pinned README.md](https://github.com/ivanmurzak/ai-game-dev-plugin/blob/e4079bcd8dd0123588b7c02d72b076ec5e5e7762/README.md) · [Pinned LICENSE](https://github.com/ivanmurzak/ai-game-dev-plugin/blob/e4079bcd8dd0123588b7c02d72b076ec5e5e7762/LICENSE) · [Pinned SKILL.md](https://github.com/ivanmurzak/ai-game-dev-plugin/blob/e4079bcd8dd0123588b7c02d72b076ec5e5e7762/plugins/godot-mcp/skills/godot-game-dev/SKILL.md) · [Pinned SKILL.md](https://github.com/ivanmurzak/ai-game-dev-plugin/blob/e4079bcd8dd0123588b7c02d72b076ec5e5e7762/plugins/unity-mcp/skills/unity-game-dev/SKILL.md)
+
+**[PlayDrop Agent Plugin](https://github.com/playdrop-ai/playdrop-plugin)**
+
+固定的 MCP 清单指向服务商远程端点；技能区分本地工作、私密测试、不公开链接和公开发布，并要求上传前获许可。MIT 包不包含服务端实现或凭据，服务认证及独立条款另行适用。未访问账号、远程 MCP、音频或游戏运行，未上传或发布。
+
+标签: `Browser games` · `Publishing` · `Playtesting` · `Remote MCP`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/playdrop-ai/playdrop-plugin/tree/87b682b98826db35c62cfd1a74d1115f5c8fbdbb) · [Pinned README.md](https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/README.md) · [Pinned LICENSE](https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/LICENSE) · [Pinned mcp.json](https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/mcp.json) · [Pinned SKILL.md](https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/skills/playdrop-ai/SKILL.md)
+
+**[AlterLab GameForge](https://github.com/AlterLab-IEU/AlterLab_GameForge)**
+
+固定原型流程要求可证伪问题和实际观察的试玩决策；测试钩子参考描述仅开发环境启用、确定性种子、显式推进时间及发布隔离。属于源代码和方法参考，不是引擎或独立验证的游戏测试。未安装智能体插件、获取素材、执行程序或测试。
+
+标签: `Agent skills` · `Prototyping` · `Playtesting` · `Test hooks`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/AlterLab-IEU/AlterLab_GameForge/tree/7e42ca54b50f9a03a3fd78e1f55b370e67796e02) · [Pinned README.md](https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/README.md) · [Pinned LICENSE](https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/LICENSE) · [Pinned SKILL.md](https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/skills/workflows/game-prototype/SKILL.md) · [Pinned game-test-hooks.md](https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/skills/workflows/game-vibe-code/references/game-test-hooks.md)
+
+**[Godot Engine Skill (VTSTech)](https://github.com/VTSTech/skills)**
+
+固定的游戏专用技能覆盖工程架构、场景、输入、物理与开发约定。仓库亦含无关技能，本条仅收录 Godot 模块。Markdown 指令不是可运行引擎或验证过的项目。未安装其他技能，也未执行编辑器、游戏或测试。
+
+标签: `Godot` · `Agent skills` · `Game architecture` · `Reference`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/VTSTech/skills/tree/029c965c57aca8bc2b713072b04e59c560d15e6a) · [Pinned README.md](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/README.md) · [Pinned LICENSE](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/LICENSE) · [Pinned SKILL.md](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/godot-engine/SKILL.md)
 
 </details>
 
@@ -8731,6 +8808,11 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Unity Scene Preview Kit](https://github.com/Daixb5555/unity-scene-preview-kit) · 2027 | 面向 Unity 编辑器的场景相机渲染预览工具，可选择开启本地编码智能体截图请求。 | 工具与平台 | 场景 / 测试验证 |
 | [Unreal Release Toolkit](https://github.com/PSIX95/unreal-release-toolkit) · 2027 | 用于候选构建清单、ZIP 检查及证据台账的 Unreal 发布 QA 技能和离线辅助器。 | 工具与平台 | 代码开发 / 测试验证 / 发布 |
 | [GodotProof](https://github.com/Izios515/godotproof) · 2027 | 面向 Godot 4 的无头检查、PNG 基础校验和 GLB 审计 CLI、MCP 服务及技能。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 测试验证 |
+| [GladeKit MCP](https://github.com/glade-tool/glade-mcp) · 2026 | 连接 Unity 和 Godot 编辑器的本地 MCP 桥接工具，提供引擎感知的游戏开发操作。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
+| [Godot MCP Runtime (Erodenn)](https://github.com/Erodenn/godot-mcp-runtime) · 2026 | 通过临时桥接提供 Godot 项目编辑、运行状态查询与测试的 MCP 工具。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Godot MCP (shin2344234)](https://github.com/shin2344234/godot-mcp) · 2026 | 支持编辑器与无头工作流的 Godot MCP 桥，包含场景编辑和编辑器视口捕获。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Godot MCP Toolkit (NPGameDev)](https://github.com/NPGameDev/godot-mcp-toolkit) · 2026 | 通过配套 MCP 桥提供项目与运行工具的 Godot 编辑器插件。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Joshua Game Step MCP](https://github.com/tdotlab/joshua) · 2026 | 为 Windows 与浏览器游戏提供有界输入步进和视觉观察的 MCP 交互工具。 | 工具与平台 | 代码开发 / 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -9311,6 +9393,36 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 固定 MIT Alpha Python 软件包包含带超时的日志分析、基于标准库的 PNG 解码与亮度阈值、GLB 头及数据块检查和相机探针生成器。通过这些检查不能证明玩法、视觉正确性、完整 glTF 合规性或没有缺陷；测试夹具和相机探针仅用于诊断。作者有合成测试夹具，并非人类试玩。未运行引擎、软件包、截图、模型或测试。
 
 标签: `Godot` · `MCP` · `Asset verification` · `Source review`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/Izios515/godotproof/tree/93a352a13150d35e6aef09230e487c656408a20a) · [Pinned README.md](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/README.md) · [Pinned LICENSE](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/LICENSE) · [Pinned pyproject.toml](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/pyproject.toml) · [Pinned skill/SKILL.md](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/skill/SKILL.md) · [Pinned tests/test_godotproof.py](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/tests/test_godotproof.py) · [Pinned src/godotproof/cli.py](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/src/godotproof/cli.py) · [Pinned src/godotproof/image_qa.py](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/src/godotproof/image_qa.py) · [Pinned src/godotproof/glb_audit.py](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/src/godotproof/glb_audit.py) · [Pinned src/godotproof/diagnostics.py](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/src/godotproof/diagnostics.py)
+
+**[GladeKit MCP](https://github.com/glade-tool/glade-mcp)**
+
+固定的 Python 包提供 stdio 和可选的本地 HTTP 传输；Godot 编辑器插件随编辑器生命周期启动与停止本地 WebSocket 服务。README 描述两个引擎桥及运行观察，工具数量与兼容性仍是作者声明。真实编辑器连接可读取和修改项目，需要授权。未连接或执行编辑器、账号、插件、引擎或运行程序。
+
+标签: `MCP` · `Unity` · `Godot` · `Editor tooling`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/glade-tool/glade-mcp/tree/6758af5b28c53995dd4c7c926357444361a688a1) · [Pinned README.md](https://github.com/glade-tool/glade-mcp/blob/6758af5b28c53995dd4c7c926357444361a688a1/README.md) · [Pinned LICENSE](https://github.com/glade-tool/glade-mcp/blob/6758af5b28c53995dd4c7c926357444361a688a1/LICENSE) · [Pinned pyproject.toml](https://github.com/glade-tool/glade-mcp/blob/6758af5b28c53995dd4c7c926357444361a688a1/mcp-server/pyproject.toml) · [Pinned __init__.py](https://github.com/glade-tool/glade-mcp/blob/6758af5b28c53995dd4c7c926357444361a688a1/mcp-server/src/gladekit_mcp/__init__.py) · [Pinned plugin.cfg](https://github.com/glade-tool/glade-mcp/blob/6758af5b28c53995dd4c7c926357444361a688a1/godot-bridge/addons/com.gladekit.mcp-bridge/plugin.cfg) · [Pinned plugin.gd](https://github.com/glade-tool/glade-mcp/blob/6758af5b28c53995dd4c7c926357444361a688a1/godot-bridge/addons/com.gladekit.mcp-bridge/plugin.gd)
+
+**[Godot MCP Runtime (Erodenn)](https://github.com/Erodenn/godot-mcp-runtime)**
+
+固定 TypeScript 入口注册运行、场景、渲染、性能与验证工具组。作者描述注入和清理临时自动加载项，不代表项目完全不变；显示依赖的渲染和生命周期限制仍需考虑。未访问项目、编辑器、软件包或游戏，也未独立运行测试。
+
+标签: `Godot` · `MCP` · `Runtime testing` · `Editor tooling`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/Erodenn/godot-mcp-runtime/tree/3b8a4f311d29f96af166632e710429d072a1f372) · [Pinned README.md](https://github.com/Erodenn/godot-mcp-runtime/blob/3b8a4f311d29f96af166632e710429d072a1f372/README.md) · [Pinned LICENSE](https://github.com/Erodenn/godot-mcp-runtime/blob/3b8a4f311d29f96af166632e710429d072a1f372/LICENSE) · [Pinned package.json](https://github.com/Erodenn/godot-mcp-runtime/blob/3b8a4f311d29f96af166632e710429d072a1f372/package.json) · [Pinned index.ts](https://github.com/Erodenn/godot-mcp-runtime/blob/3b8a4f311d29f96af166632e710429d072a1f372/src/index.ts) · [Pinned server.ts](https://github.com/Erodenn/godot-mcp-runtime/blob/3b8a4f311d29f96af166632e710429d072a1f372/src/server.ts)
+
+**[Godot MCP (shin2344234)](https://github.com/shin2344234/godot-mcp)**
+
+固定 Node 包描述编辑器及无头模式；实际 GDScript 视口实现区分编辑器屏幕、切换后等待重试以及最后绘制纹理。编辑器截图不代表实际玩法，真实项目修改需要授权。未执行安装程序、编辑器、游戏、媒体或测试。
+
+标签: `Godot` · `MCP` · `Viewport capture` · `Editor bridge`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/shin2344234/godot-mcp/tree/7a4cbad9babff3cd0e61809894f5272fe45c427f) · [Pinned README.md](https://github.com/shin2344234/godot-mcp/blob/7a4cbad9babff3cd0e61809894f5272fe45c427f/README.md) · [Pinned LICENSE](https://github.com/shin2344234/godot-mcp/blob/7a4cbad9babff3cd0e61809894f5272fe45c427f/LICENSE) · [Pinned package.json](https://github.com/shin2344234/godot-mcp/blob/7a4cbad9babff3cd0e61809894f5272fe45c427f/server/package.json) · [Pinned editor_view_ops.gd](https://github.com/shin2344234/godot-mcp/blob/7a4cbad9babff3cd0e61809894f5272fe45c427f/addons/godot_mcp/ops/editor_view_ops.gd)
+
+**[Godot MCP Toolkit (NPGameDev)](https://github.com/NPGameDev/godot-mcp-toolkit)**
+
+固定编辑器入口连接插件组合、初始引导、文件边界、自动加载注册及更新生命周期。作者架构说明区分编辑器与运行端，并描述签名更新；npm 桥独立分发，更新检查可能访问 GitHub。兼容性和操作数量来自作者描述。未访问插件、更新、项目、编辑器或运行环境。
+
+标签: `Godot` · `MCP` · `Editor plugin` · `Runtime tools`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/NPGameDev/godot-mcp-toolkit/tree/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672) · [Pinned README.md](https://github.com/NPGameDev/godot-mcp-toolkit/blob/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672/README.md) · [Pinned LICENSE](https://github.com/NPGameDev/godot-mcp-toolkit/blob/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672/LICENSE) · [Pinned plugin.cfg](https://github.com/NPGameDev/godot-mcp-toolkit/blob/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672/addons/godot_mcp_toolkit/plugin.cfg) · [Pinned plugin.gd](https://github.com/NPGameDev/godot-mcp-toolkit/blob/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672/addons/godot_mcp_toolkit/plugin.gd) · [Pinned README.md](https://github.com/NPGameDev/godot-mcp-toolkit/blob/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672/docs/architecture/README.md)
+
+**[Joshua Game Step MCP](https://github.com/tdotlab/joshua)**
+
+固定 Python 入口与服务实现步进式 MCP 接口；单位测试明确不启动游戏或发送真实输入。时间模型依赖后端及目标的暂停或时钟行为，画面变化本身不是结果验证。仅适用于授权游戏；未执行系统进程、浏览器游戏、截图、输入、音频或测试。
+
+标签: `MCP` · `Playtesting` · `Input stepping` · `Game observation`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/tdotlab/joshua/tree/a007d059f5755eb296574a031306383950b1fa38) · [Pinned README.md](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/README.md) · [Pinned LICENSE](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/LICENSE) · [Pinned serve.py](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/src/serve.py) · [Pinned server.py](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/src/joshua/server.py) · [Pinned test_unit.py](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/tests/test_unit.py)
 
 **[Tiled](https://www.mapeditor.org/)**
 

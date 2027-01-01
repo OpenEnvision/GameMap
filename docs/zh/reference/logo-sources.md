@@ -726,6 +726,22 @@
 | Monster Motion MCP | KYYXX-706 | 维护者 | [一手来源](https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Celpix MCP | Bohua Wang (Celpix) | 维护者 | [一手来源](https://github.com/wangbohua2942/celpix-mcp/blob/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Mesh Wizard | millZach | 维护者 | [一手来源](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot AI Skills (HBilal) | HBilal Khan | 维护者 | [一手来源](https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Setcode Gamedev Skills | Egor Maximov (Setcode) | 维护者 | [一手来源](https://github.com/setcodes/gamedev-skills/blob/096c224aa498a789fa99d476583029fcb9f538e1/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender AI Plugin (Proyecto 26) | Proyecto 26 / blender-skills contributors (original skill pack by arjun988) | 维护者 | [一手来源](https://github.com/proyecto26/blender-ai-plugin/blob/2075bdaec0cf5e788dc2be07b5f1d6c1b8e054be/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Game Dev Studio (toilanguyen2910) | Khôi Nguyên Vũ Hoàng (@toilanguyen2910) | 维护者 | [一手来源](https://github.com/toilanguyen2910/game-dev-studio/blob/df8c5490149456b5ed329c7f73b61ca5ac9110aa/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| GameDev Agent Skills (twglhk) | John Shin | 维护者 | [一手来源](https://github.com/twglhk/gamedev-agent-skills/blob/1a6de03b29c204bb4244d023800b48285cc8394d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| GladeKit MCP | GladeKit | 维护者 | [一手来源](https://github.com/glade-tool/glade-mcp/blob/6758af5b28c53995dd4c7c926357444361a688a1/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| AI Game Dev Plugin (IvanMurzak) | IvanMurzak (repository maintainer) | 维护者 | [一手来源](https://github.com/ivanmurzak/ai-game-dev-plugin/blob/e4079bcd8dd0123588b7c02d72b076ec5e5e7762/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| PlayDrop Agent Plugin | PlayDrop Inc. | 维护者 | [一手来源](https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot MCP Runtime (Erodenn) | Owen Sterling | 维护者 | [一手来源](https://github.com/Erodenn/godot-mcp-runtime/blob/3b8a4f311d29f96af166632e710429d072a1f372/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| SceNoCo Three | SceNoCo contributors | 维护者 | [一手来源](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot MCP (shin2344234) | shin2344234 | 维护者 | [一手来源](https://github.com/shin2344234/godot-mcp/blob/7a4cbad9babff3cd0e61809894f5272fe45c427f/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot MCP Toolkit (NPGameDev) | NPGameDev | 维护者 | [一手来源](https://github.com/NPGameDev/godot-mcp-toolkit/blob/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Joshua Game Step MCP | tdotlab | 维护者 | [一手来源](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| AlterLab GameForge | Cem Ipek / AlterLab Creative Technologies Laboratory | 维护者 | [一手来源](https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Engine Skill (VTSTech) | Nigel Todman / VTSTech | 维护者 | [一手来源](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender Skill (Littleworker) | Littleworker | 维护者 | [一手来源](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3600,3 +3616,67 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Mesh Wizard
 
 维护者：millZach。固定仓库提交：[4aa3078fbbb6](https://github.com/millZach/Mesh-Wizard/tree/4aa3078fbbb62019cfe20c0deb02bda7c43cf436)；[MIT 代码许可](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Godot AI Skills (HBilal)
+
+维护者：HBilal Khan。固定仓库提交：[4770a8baf392](https://github.com/hbilal9/godot-ai-skills/tree/4770a8baf392bbf0437536e23e3701f66f659d7c)；[MIT 代码或插件许可](https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Setcode Gamedev Skills
+
+维护者：Egor Maximov (Setcode)。固定仓库提交：[096c224aa498](https://github.com/setcodes/gamedev-skills/tree/096c224aa498a789fa99d476583029fcb9f538e1)；[MIT 代码或插件许可](https://github.com/setcodes/gamedev-skills/blob/096c224aa498a789fa99d476583029fcb9f538e1/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Blender AI Plugin (Proyecto 26)
+
+维护者：Proyecto 26 / blender-skills contributors (original skill pack by arjun988)。固定仓库提交：[2075bdaec0cf](https://github.com/proyecto26/blender-ai-plugin/tree/2075bdaec0cf5e788dc2be07b5f1d6c1b8e054be)；[MIT 代码或插件许可](https://github.com/proyecto26/blender-ai-plugin/blob/2075bdaec0cf5e788dc2be07b5f1d6c1b8e054be/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Game Dev Studio (toilanguyen2910)
+
+维护者：Khôi Nguyên Vũ Hoàng (@toilanguyen2910)。固定仓库提交：[df8c54901494](https://github.com/toilanguyen2910/game-dev-studio/tree/df8c5490149456b5ed329c7f73b61ca5ac9110aa)；[MIT 代码或插件许可](https://github.com/toilanguyen2910/game-dev-studio/blob/df8c5490149456b5ed329c7f73b61ca5ac9110aa/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### GameDev Agent Skills (twglhk)
+
+维护者：John Shin。固定仓库提交：[1a6de03b29c2](https://github.com/twglhk/gamedev-agent-skills/tree/1a6de03b29c204bb4244d023800b48285cc8394d)；[MIT 代码或插件许可](https://github.com/twglhk/gamedev-agent-skills/blob/1a6de03b29c204bb4244d023800b48285cc8394d/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### GladeKit MCP
+
+维护者：GladeKit。固定仓库提交：[6758af5b28c5](https://github.com/glade-tool/glade-mcp/tree/6758af5b28c53995dd4c7c926357444361a688a1)；[MIT 代码或插件许可](https://github.com/glade-tool/glade-mcp/blob/6758af5b28c53995dd4c7c926357444361a688a1/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### AI Game Dev Plugin (IvanMurzak)
+
+维护者：IvanMurzak (repository maintainer)。固定仓库提交：[e4079bcd8dd0](https://github.com/ivanmurzak/ai-game-dev-plugin/tree/e4079bcd8dd0123588b7c02d72b076ec5e5e7762)；[Apache-2.0 代码或插件许可](https://github.com/ivanmurzak/ai-game-dev-plugin/blob/e4079bcd8dd0123588b7c02d72b076ec5e5e7762/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### PlayDrop Agent Plugin
+
+维护者：PlayDrop Inc.。固定仓库提交：[87b682b98826](https://github.com/playdrop-ai/playdrop-plugin/tree/87b682b98826db35c62cfd1a74d1115f5c8fbdbb)；[MIT 代码或插件许可](https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Godot MCP Runtime (Erodenn)
+
+维护者：Owen Sterling。固定仓库提交：[3b8a4f311d29](https://github.com/Erodenn/godot-mcp-runtime/tree/3b8a4f311d29f96af166632e710429d072a1f372)；[MIT 代码或指令许可](https://github.com/Erodenn/godot-mcp-runtime/blob/3b8a4f311d29f96af166632e710429d072a1f372/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### SceNoCo Three
+
+维护者：SceNoCo contributors。固定仓库提交：[b3e893a7687a](https://github.com/RomaRogov/scenoco-three/tree/b3e893a7687a77308e328b6ab616201576b7a67d)；[MIT 代码或指令许可](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Godot MCP (shin2344234)
+
+维护者：shin2344234。固定仓库提交：[7a4cbad9babf](https://github.com/shin2344234/godot-mcp/tree/7a4cbad9babff3cd0e61809894f5272fe45c427f)；[MIT 代码或指令许可](https://github.com/shin2344234/godot-mcp/blob/7a4cbad9babff3cd0e61809894f5272fe45c427f/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Godot MCP Toolkit (NPGameDev)
+
+维护者：NPGameDev。固定仓库提交：[3ae2d2d0c7ff](https://github.com/NPGameDev/godot-mcp-toolkit/tree/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672)；[MIT 代码或指令许可](https://github.com/NPGameDev/godot-mcp-toolkit/blob/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Joshua Game Step MCP
+
+维护者：tdotlab。固定仓库提交：[a007d059f575](https://github.com/tdotlab/joshua/tree/a007d059f5755eb296574a031306383950b1fa38)；[MIT 代码或指令许可](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### AlterLab GameForge
+
+维护者：Cem Ipek / AlterLab Creative Technologies Laboratory。固定仓库提交：[7e42ca54b50f](https://github.com/AlterLab-IEU/AlterLab_GameForge/tree/7e42ca54b50f9a03a3fd78e1f55b370e67796e02)；[MIT 代码或指令许可](https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Godot Engine Skill (VTSTech)
+
+维护者：Nigel Todman / VTSTech。固定仓库提交：[029c965c57ac](https://github.com/VTSTech/skills/tree/029c965c57aca8bc2b713072b04e59c560d15e6a)；[MIT 代码或指令许可](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Blender Skill (Littleworker)
+
+维护者：Littleworker。固定仓库提交：[9cf9f0986a15](https://github.com/spacemoonfly/blenderskill/tree/9cf9f0986a15ab904d73dcfba924fc82b89eb761)；[MIT 代码或指令许可](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。

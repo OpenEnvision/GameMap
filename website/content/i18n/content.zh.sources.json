@@ -26108,5 +26108,139 @@
     "description": "43c1c98d8bf02a988a793b3dca529408c0eb0ad3ef769610ffb38355430c250c",
     "aiUse": "9e8f50d73949e1b8879a31180db0f02d56f767fbba5ee540a2d83d43e6a7bdd6",
     "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "paper:paper-doi-10-1145-3829340-3842201": {
+    "description": "45f14aafe30f632af8a13b0bd1eae54bca51efe2296eeb5788744069d3173b48",
+    "classification": "10e25a8a352db7951b1bd9a00d62022e6469e87a87c2827d0f0f236940abcedd",
+    "topics": "0fc648cf6574a73acfd0ebef99b9358008527f1c47ef176276f3576e1063dfaa"
+  },
+  "paper:paper-doi-10-4036-iis-2026-r-01": {
+    "description": "224e5fa745a851030c62ec44bd085dca0c6a20c6240db2a7f8712179b2e683c0",
+    "classification": "bcf3e7ebf86b635da06d4dc8f0065590af3f6eef603e3da0fb3b60ab3e7225d0",
+    "topics": "5d9929db67a481348fc3670cdfa57a3ee54e37db6dd29a20ff6d74f285184dd2"
+  },
+  "paper:paper-doi-10-1109-tg-2026-3655612": {
+    "description": "d72c36c20a6b277a2654c67f4b68573b77e3fac7b64a4f90694d516abadc4155",
+    "classification": "97f2a9ae7358ef63227f260ad663491d71ae99f07616c85639b6a28b3fa2ff19",
+    "topics": "36ce160696e87e51fc41730310f8002c1f2dd082afa2b8cef678e536df212d36"
+  },
+  "paper:paper-arxiv-2609-09821": {
+    "description": "69f00cdf1d32fbdb490c540ec71047b01bbcdab268d7c228a12e44fb3a2fb439",
+    "classification": "6e32047f3fdd7d5a56603ef693b8c258bf5f947938dead2285186221b99b75ee",
+    "topics": "5a45a7c3840a2aa6f0cf0ec73015caf5a38454e352aca8f7bb8ede3eb962e35a"
+  },
+  "paper:paper-arxiv-2609-04751": {
+    "description": "140417568db059ae024559a7416be08a641209feb371ceeab59d6fe1ba3f388b",
+    "classification": "108fc39755f22fcc0d0afdc768908dea9558aa137fd38355a41fefed858b18b3",
+    "topics": "dbcf7cfe498c4dc9b070b4e3beb6123d24d858761562d230de116df47292f649"
+  },
+  "paper:paper-arxiv-2611-07354": {
+    "description": "aff41a263edfd8f2e72bd3c5cc9387d067e76596a5b7ef0d594fbfa5d44055b6",
+    "classification": "40b0f9216ac265bd12b61fde276550f2cc3523e817653772f45180ef44825b7a",
+    "topics": "e17e41fd10daa007b7d9ec09a1e4f1b4fd25e2553fe24f772756cd3ddf4800dc"
+  },
+  "paper:paper-arxiv-2605-30925": {
+    "description": "409cb63b8d199e3c55372ca75fe7ba3176f8d974810e4b1d2689d1f80fa4331b",
+    "classification": "a37be5bd998387c5fbce28b0f2ee1ea6faa7b379098d80abef1ca154b266298f",
+    "topics": "aa94d548edf1d5e43145452144f33ff235d13317e136b2cdee34e450ebeef140"
+  },
+  "paper:paper-arxiv-2609-05415": {
+    "description": "2afbbf44b2d9fd328da258f25f1814e8c08f90ac792e5d42713c3235babf22b5",
+    "classification": "83a1544d097e3e9ab32095a5548612c5119a2fcae01326d2339a84092c0bc5dc",
+    "topics": "94250fe154827a0b84685ff2d37541027ca0878d7a8fc26e29ecd862954a8c04"
+  },
+  "paper:paper-arxiv-2502-17327": {
+    "description": "98b95fab5c123377987280720a03a1dc4fdfc8af789864c06622bbd7d45e920d",
+    "classification": "db7124427daf55e83e5e5ac7503cdd768871f9bc5b03857d301d6df4a9ff0717",
+    "topics": "70a77dde6aac23448f5597ad7903d99c71dde2a577107d58ed39a5536525521e"
+  },
+  "paper:paper-latentdance-2026": {
+    "description": "5794a8021d8efe9d9deb92d2b5c55c0f15f5fbdcdf7746c735abd35e9d6a70b9",
+    "classification": "2db113c32bd627c9b28eb5ed79d83929ecb47551ac1d2cd947d27099f6e51458",
+    "topics": "f175b0ee09b80da3785bc1ba23342ca1fcbbd442de4aa9b95709f698e8eb261e"
+  },
+  "paper:paper-arxiv-2606-22445": {
+    "description": "a309523d7e1762022db2153a2641af38f6b7c59482d354673d91f6284ea57f77",
+    "classification": "ad17ab78492f3361317f260fdc4d93ffa9516fdf617295af13c87d90d76a6df9",
+    "topics": "ffc1a87b7b39f0cc3fda0c2b0ca0e6f44e5d3bc288ecdf0a01808b0a95748ea3"
+  },
+  "resource:godot-ai-skills-hbilal": {
+    "summary": "de01da28a2a11e7199d0fb2cfac734ac33798111793de584ef7700b6f99c525f",
+    "detail": "0c46df4f0be235e3eda0051429d0715da734d06a27dc326a57e951965a683187"
+  },
+  "resource:setcode-gamedev-skills": {
+    "summary": "0b8391ed9604dcad7deb2bb0f3c14303ad79b16982d451ef0a6b249d85ffe9a8",
+    "detail": "d9d38f1e9bbc2bf607075a164b1ca0686133246a23d78e0d7722a0f32d253d16"
+  },
+  "resource:blender-ai-plugin-proyecto26": {
+    "summary": "b3c54f09d914006fbf55ff8867db8bfb36b659796d3e5b7f15e6547096e5ece6",
+    "detail": "8fd769da4d8013ca8739efbcfa125b026ac467cbfe07b625c03d2efc4229883f"
+  },
+  "resource:game-dev-studio-toilanguyen": {
+    "summary": "b6e0b93f6099ed285ab8205869060459a246ed74824848de5ee661ae25fc662e",
+    "detail": "feffa5877d762984ae0c7d1b0bf4c27b08622099bea77af44a6a112805e2d059"
+  },
+  "resource:gamedev-agent-skills-twglhk": {
+    "summary": "87f8e9df661415f6bafadf777bdadfe0cd269a2219c17e48bf0ea278ef30e3a1",
+    "detail": "9ff50d0bec57cd7b4444b7d96bc25ed283397c1dcd4b0ca58372df136c104db5"
+  },
+  "resource:gladekit-mcp": {
+    "summary": "9e2cdb12ae9e2c7123500bc51840df47759c0d770151b143b2fe62ce6664366e",
+    "detail": "f6c4113ca5d725d953430dfc0732f127486771f5e925ebe7a4f3917946dcc87a"
+  },
+  "resource:ai-game-dev-plugin-ivanmurzak": {
+    "summary": "619ac0a8d8d077547f416ad73a66ede75c4e23334e369d0411b6248419143a4a",
+    "detail": "094735a500bd12feb64d1338bacab6c1d9a42bdf45e821d1ead995672e05f37e"
+  },
+  "resource:playdrop-agent-plugin": {
+    "summary": "7fa50b891f4b1a80db565a84c18e516e00d5d7a530d3237afd3b98dbe16c926a",
+    "detail": "4d9f594487fa0f44df42777f15d874f2e72b8b36f512e8f9cf9e2f62fca1379c"
+  },
+  "resource:godot-mcp-runtime-erodenn": {
+    "summary": "17fdf52fa1b5af66499338f624af37a2da8c8807716f15a77cb4a9063b8a6c00",
+    "detail": "aeb8e43b2792ae04465054e1600435abfa634a4998403839d0ec50eb918e7bf0"
+  },
+  "resource:scenoco-three-romarogov": {
+    "summary": "d1214691bd833b627e65a1d472eadb33bc3e12bfc4cff60dee44b9f75587f513",
+    "detail": "4d1c08d656120f5bcfc0e4e8d49e4d8d14af4513e6c03bca84e3591ea8f6ba91"
+  },
+  "resource:godot-mcp-shin2344234": {
+    "summary": "903aa8803c76e6aa34db730e3b5408c1f3c9628961ac23dd70a3cb5f0ae6dcdb",
+    "detail": "f183bf45b87bbb24f04aac0af9c702501a95a7fa30df2729129d867911bbd133"
+  },
+  "resource:godot-mcp-toolkit-npgamedev": {
+    "summary": "04a6422513808590e27852b159e95c89d3811ef351d5d348155a5960d8bdc283",
+    "detail": "e53d14d14103de73c54c80f7d1e1fafbb55b70ffd94af025215284fecc4ba411"
+  },
+  "resource:joshua-game-step-mcp": {
+    "summary": "8c3fabd4bd0e2b45c7f7038710f8fe8355a7651d7e61f9837760ec9bf1c531d0",
+    "detail": "919d87e2ecaf62d9ff159eb5accad637c018f8e35dde78bc8cbb3346e41415e0"
+  },
+  "resource:alterlab-gameforge": {
+    "summary": "8a43cd69caab4ff6e0273332daccfd7768d739e5471487fb392fe044360f01c1",
+    "detail": "da819e874e5a6ee41f4871db10fb6a14d32e9aa48f4fa4854615131dbae0ae08"
+  },
+  "resource:godot-engine-skill-vtstech": {
+    "summary": "740995704f4b91dbf47904948759fa06f2bf22af47c32a094a28def41f363e49",
+    "detail": "fd2e502877f1168f51389348af68bc2c4a8888792dc0fd8569c2d4fb5c9078d0"
+  },
+  "resource:blender-skill-littleworker": {
+    "summary": "ab2b32fb60841afbd0acbd451946ae681f2d42d53c9e98695237d01f44006d22",
+    "detail": "45e6ade01de27889af33607885fed98deaea14f06cf41e58f5c2788c6b565c20"
+  },
+  "example:mundovox-voxelguy": {
+    "description": "67540e3db8799e7d070495529acac1e07daca85eb8bf0a335481d7e6dceadad7",
+    "aiUse": "82a695a0b884de22a8ddd55dd7840e22488015f314318a35202bc825d2db65e9",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:shine-quest-samuraimotors": {
+    "description": "9328f101b47bd23192861688926830411fe0d1fdf3e5e2b5532d06b2f3b9240b",
+    "aiUse": "8941aeb81ec586e5bedc851215ec2e5eb68d3b1247266c2beb8ef212e4756bd2",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:parade-clash-shaden-xa": {
+    "description": "0b0d9c381b8fe274e304e97da93f868b62b6ad02fc8baf863454cb441728fc98",
+    "aiUse": "5c5d8327c9ee2840aa92e55d714bdbe68d2ac315b7546e3220a4b67da4bded8f",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
   }
 }

@@ -4803,5 +4803,69 @@
   "resource:mesh-wizard-millzach": {
     "summary": "包含参考图对齐和导出动画相交检查的 Blender 角色及道具审阅技能。",
     "detail": "固定 MIT 技能及 Python 辅助器检查参考图对齐及采样姿势下的近似网格相交。作者报告小规模模型盲评、构建更慢、生物结果混合且未做游戏引擎测试；抽样与小部件排除无法证明动画无相交。基础头手资产来自 Blender Studio Human Base Meshes（CC0），拇指姿势源自 Stewart Smith 的 handy.js（MIT，保留许可声明）。未访问模型、媒体、安装、渲染或运行测试。"
+  },
+  "resource:godot-ai-skills-hbilal": {
+    "summary": "面向 Godot 4.6 的专业技能集合，提供调度入口与基于视口的发布质量检查。",
+    "detail": "固定的调度技能将玩法与表现任务分配给可复用技能；QA 技能描述发布检查，Python 包装器解析捕获报告与引擎错误。非空视口证据需要真实显示环境或 GPU，纯无头虚拟渲染不代表视觉验证。仅审阅源码，未访问素材、引擎、凭据或运行程序。"
+  },
+  "resource:setcode-gamedev-skills": {
+    "summary": "涵盖引擎中立设计、Godot 实现与 Blender 游戏资产优化的技能集合。",
+    "detail": "固定的 Godot 工作流在编辑前检查项目引擎版本，将修改与可观察的玩家行为关联；Blender 技能描述通过实时 MCP 进行网格重建、烘焙、绑定和 FBX/GLB 交付。Blender 集成依赖外部运行的插件，资产权利与 MIT 指令许可分开。未安装或执行引擎、MCP，也未生成素材。"
+  },
+  "resource:blender-ai-plugin-proyecto26": {
+    "summary": "通过 Blender MCP 连接的制作技能，包含网格校验和面向引擎的导出指南。",
+    "detail": "固定的只读 Blender 校验器区分 PASS、WARN、FAIL、NOT_CHECKED，检查几何、UV、材质与预算；导出技能要求通过资产校验后再选择格式及验证引擎导入。官方 Blender Lab MCP 插件和 Blender 安装属于独立依赖。作者报告了脚本测试，未运行 Blender、安装软件、获取资产或音视频，也未独立执行测试。"
+  },
+  "resource:game-dev-studio-toilanguyen": {
+    "summary": "可复用的游戏开发角色、技能模板和假设驱动原型工作流。",
+    "detail": "固定的原型技能围绕单一机制问题设置退出标准和迭代决策。仓库校验器检查目录结构与技能元数据，不证明实际游戏可玩；引擎模板和文档中的平台支持不等于独立测试过的构建。仅审阅来源，未安装或执行脚本、引擎或外部智能体。"
+  },
+  "resource:gamedev-agent-skills-twglhk": {
+    "summary": "源于个人游戏项目实践的玩法、Godot 与 Blender 动画工作流。",
+    "detail": "固定的 Godot 技能区分数据和规则脚本，提出无头确定性基准与导出构建检查；Blender 动画技能描述可重建脚本及绑定的视觉审阅。项目专用辅助工具与基准需要适配，不代表其他游戏测试通过。未执行代码或媒体，未下载音频、动作库或资产。"
+  },
+  "resource:gladekit-mcp": {
+    "summary": "连接 Unity 和 Godot 编辑器的本地 MCP 桥接工具，提供引擎感知的游戏开发操作。",
+    "detail": "固定的 Python 包提供 stdio 和可选的本地 HTTP 传输；Godot 编辑器插件随编辑器生命周期启动与停止本地 WebSocket 服务。README 描述两个引擎桥及运行观察，工具数量与兼容性仍是作者声明。真实编辑器连接可读取和修改项目，需要授权。未连接或执行编辑器、账号、插件、引擎或运行程序。"
+  },
+  "resource:ai-game-dev-plugin-ivanmurzak": {
+    "summary": "帮助游戏智能体将 Unity、Godot 和 Unreal 项目连接至 AI Game Developer 的跨引擎配置指南。",
+    "detail": "固定的 Unity 与 Godot 技能描述独立分发的命令行客户端与编辑器桥接配置，Godot 路径要求 .NET 编辑器。需要 ai-game.dev 账号及本地编辑器访问；该仓库是插件与操作指南，并非独立审阅的服务端或已完成游戏。未访问账号、凭据，未安装软件、注册 MCP 或运行游戏。"
+  },
+  "resource:playdrop-agent-plugin": {
+    "summary": "用于浏览器游戏私密测试和发布的智能体插件及远程连接指南。",
+    "detail": "固定的 MCP 清单指向服务商远程端点；技能区分本地工作、私密测试、不公开链接和公开发布，并要求上传前获许可。MIT 包不包含服务端实现或凭据，服务认证及独立条款另行适用。未访问账号、远程 MCP、音频或游戏运行，未上传或发布。"
+  },
+  "resource:godot-mcp-runtime-erodenn": {
+    "summary": "通过临时桥接提供 Godot 项目编辑、运行状态查询与测试的 MCP 工具。",
+    "detail": "固定 TypeScript 入口注册运行、场景、渲染、性能与验证工具组。作者描述注入和清理临时自动加载项，不代表项目完全不变；显示依赖的渲染和生命周期限制仍需考虑。未访问项目、编辑器、软件包或游戏，也未独立运行测试。"
+  },
+  "resource:scenoco-three-romarogov": {
+    "summary": "采用 TypeScript、Unity 风格场景与行为，并提供确定性测试 API 的 three.js 游戏框架。",
+    "detail": "固定核心模块导出 play、simulate、行为与运行辅助接口；测试文档描述无浏览器固定步长模拟、游戏状态查询和明确的浏览器操作方式。核心依赖共享内核与 three.js；编辑器及引擎导出未独立验证。未访问游戏示例、素材、音频或模型，也未执行运行。"
+  },
+  "resource:godot-mcp-shin2344234": {
+    "summary": "支持编辑器与无头工作流的 Godot MCP 桥，包含场景编辑和编辑器视口捕获。",
+    "detail": "固定 Node 包描述编辑器及无头模式；实际 GDScript 视口实现区分编辑器屏幕、切换后等待重试以及最后绘制纹理。编辑器截图不代表实际玩法，真实项目修改需要授权。未执行安装程序、编辑器、游戏、媒体或测试。"
+  },
+  "resource:godot-mcp-toolkit-npgamedev": {
+    "summary": "通过配套 MCP 桥提供项目与运行工具的 Godot 编辑器插件。",
+    "detail": "固定编辑器入口连接插件组合、初始引导、文件边界、自动加载注册及更新生命周期。作者架构说明区分编辑器与运行端，并描述签名更新；npm 桥独立分发，更新检查可能访问 GitHub。兼容性和操作数量来自作者描述。未访问插件、更新、项目、编辑器或运行环境。"
+  },
+  "resource:joshua-game-step-mcp": {
+    "summary": "为 Windows 与浏览器游戏提供有界输入步进和视觉观察的 MCP 交互工具。",
+    "detail": "固定 Python 入口与服务实现步进式 MCP 接口；单位测试明确不启动游戏或发送真实输入。时间模型依赖后端及目标的暂停或时钟行为，画面变化本身不是结果验证。仅适用于授权游戏；未执行系统进程、浏览器游戏、截图、输入、音频或测试。"
+  },
+  "resource:alterlab-gameforge": {
+    "summary": "包含假设驱动原型和发布隔离测试钩子的游戏开发技能集合。",
+    "detail": "固定原型流程要求可证伪问题和实际观察的试玩决策；测试钩子参考描述仅开发环境启用、确定性种子、显式推进时间及发布隔离。属于源代码和方法参考，不是引擎或独立验证的游戏测试。未安装智能体插件、获取素材、执行程序或测试。"
+  },
+  "resource:godot-engine-skill-vtstech": {
+    "summary": "通用智能体技能仓库中的独立 Godot 4 游戏开发参考技能。",
+    "detail": "固定的游戏专用技能覆盖工程架构、场景、输入、物理与开发约定。仓库亦含无关技能，本条仅收录 Godot 模块。Markdown 指令不是可运行引擎或验证过的项目。未安装其他技能，也未执行编辑器、游戏或测试。"
+  },
+  "resource:blender-skill-littleworker": {
+    "summary": "以官方文档为先的 Blender 工作流技能，面向 3D 游戏资产准备和导出。",
+    "detail": "固定技能强调 Blender 官方手册和开发者文档；资产参考描述集合、原点、有意应用变换以及导出后的层级检查。它假设已独立安装 Blender/Godot MCP，不自带引擎或已验证导出。未访问场景、导出文件、媒体、插件或运行环境。"
   }
 }

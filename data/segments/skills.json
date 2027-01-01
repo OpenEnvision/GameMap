@@ -1823,5 +1823,355 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "godot-ai-skills-hbilal",
+    "name": "Godot AI Skills (HBilal)",
+    "category": "production",
+    "type": "skill",
+    "summary": "Godot 4.6 specialist skill collection with a director and viewport-based release QA.",
+    "detail": "Pinned director routes gameplay and presentation work to reusable skill files, while the QA skill describes release checks and the Python wrapper evaluates a packaged capture report and engine errors. It explicitly requires a real display/GPU for nonblank viewport evidence; a dummy headless renderer is not visual verification. Source reviewed only; no assets, engine, credentials or runtime accessed.",
+    "tags": [
+      "Godot",
+      "Agent skills",
+      "Viewport QA",
+      "Release workflow"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/hbilal9/godot-ai-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/hbilal9/godot-ai-skills/tree/4770a8baf392bbf0437536e23e3701f66f659d7c"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/LICENSE"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/skills/godot-game-director/SKILL.md"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/skills/godot-qa-release/SKILL.md"
+      },
+      {
+        "label": "Pinned inspect_godot_viewport.py",
+        "url": "https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/skills/godot-qa-release/scripts/inspect_godot_viewport.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "setcode-gamedev-skills",
+    "name": "Setcode Gamedev Skills",
+    "category": "production",
+    "type": "skill",
+    "summary": "Engine-neutral design, Godot implementation and Blender asset optimization skills.",
+    "detail": "Pinned Godot workflow checks project engine version before editing and ties changes to observable player behavior; Blender skill describes live MCP-assisted rebuild, baking, rigging and FBX/GLB delivery. Blender integration depends on an external running add-on, and asset rights remain separate from the MIT instructions. No installation, asset generation, engine or MCP execution.",
+    "tags": [
+      "Godot",
+      "Blender",
+      "Game design",
+      "Asset optimization"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/setcodes/gamedev-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/setcodes/gamedev-skills/tree/096c224aa498a789fa99d476583029fcb9f538e1"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/setcodes/gamedev-skills/blob/096c224aa498a789fa99d476583029fcb9f538e1/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/setcodes/gamedev-skills/blob/096c224aa498a789fa99d476583029fcb9f538e1/LICENSE"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/setcodes/gamedev-skills/blob/096c224aa498a789fa99d476583029fcb9f538e1/skills/godot-gamedev/SKILL.md"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/setcodes/gamedev-skills/blob/096c224aa498a789fa99d476583029fcb9f538e1/skills/blender-game-assets/SKILL.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "gamedev-agent-skills-twglhk",
+    "name": "GameDev Agent Skills (twglhk)",
+    "category": "production",
+    "type": "skill",
+    "summary": "Gameplay, Godot and Blender animation workflows derived from a solo game project.",
+    "detail": "Pinned Godot skill separates data and rule scripts, proposes headless deterministic fixtures and exported-build checks; Blender animation skill describes rebuildable scripts and visual review for rigs. The project-specific helpers and fixtures are assumptions to adapt, not bundled proof of another game's test success. No code or media executed; no audio, motion libraries or assets downloaded.",
+    "tags": [
+      "Godot",
+      "Animation",
+      "Testing",
+      "Agent skills"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/twglhk/gamedev-agent-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/twglhk/gamedev-agent-skills/tree/1a6de03b29c204bb4244d023800b48285cc8394d"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/twglhk/gamedev-agent-skills/blob/1a6de03b29c204bb4244d023800b48285cc8394d/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/twglhk/gamedev-agent-skills/blob/1a6de03b29c204bb4244d023800b48285cc8394d/LICENSE"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/twglhk/gamedev-agent-skills/blob/1a6de03b29c204bb4244d023800b48285cc8394d/skills/blender-anim/SKILL.md"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/twglhk/gamedev-agent-skills/blob/1a6de03b29c204bb4244d023800b48285cc8394d/skills/godot-dev/SKILL.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "ai-game-dev-plugin-ivanmurzak",
+    "name": "AI Game Dev Plugin (IvanMurzak)",
+    "category": "production",
+    "type": "skill",
+    "summary": "Cross-engine agent setup runbooks for connecting Unity, Godot and Unreal projects to AI Game Developer.",
+    "detail": "Pinned Unity and Godot skills describe the setup process for their separately distributed command-line clients and editor bridges; the Godot path specifies the .NET editor. An account at ai-game.dev and local editor access are required; this repository is the plugin/runbook package, not an independently reviewed provider server or a completed game. No account, credentials, installs, MCP registration, game or runtime accessed.",
+    "tags": [
+      "Unity",
+      "Godot",
+      "Unreal",
+      "Agent setup"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/ivanmurzak/ai-game-dev-plugin",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ivanmurzak/ai-game-dev-plugin/tree/e4079bcd8dd0123588b7c02d72b076ec5e5e7762"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/ivanmurzak/ai-game-dev-plugin/blob/e4079bcd8dd0123588b7c02d72b076ec5e5e7762/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/ivanmurzak/ai-game-dev-plugin/blob/e4079bcd8dd0123588b7c02d72b076ec5e5e7762/LICENSE"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/ivanmurzak/ai-game-dev-plugin/blob/e4079bcd8dd0123588b7c02d72b076ec5e5e7762/plugins/godot-mcp/skills/godot-game-dev/SKILL.md"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/ivanmurzak/ai-game-dev-plugin/blob/e4079bcd8dd0123588b7c02d72b076ec5e5e7762/plugins/unity-mcp/skills/unity-game-dev/SKILL.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "playdrop-agent-plugin",
+    "name": "PlayDrop Agent Plugin",
+    "category": "production",
+    "type": "skill",
+    "summary": "Agent plugin and remote connection instructions for private browser-game testing and publication.",
+    "detail": "Pinned MCP manifest references the provider's remote endpoint; the skill distinguishes local work, private testing, unlisted and public publishing and requires approval before uploads. The MIT package contains no server implementation or credentials; service authentication and separate terms are required. No account, network MCP, upload, publication, audio or runtime accessed.",
+    "tags": [
+      "Browser games",
+      "Publishing",
+      "Playtesting",
+      "Remote MCP"
+    ],
+    "stages": [
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/playdrop-ai/playdrop-plugin",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/playdrop-ai/playdrop-plugin/tree/87b682b98826db35c62cfd1a74d1115f5c8fbdbb"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/LICENSE"
+      },
+      {
+        "label": "Pinned mcp.json",
+        "url": "https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/mcp.json"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/skills/playdrop-ai/SKILL.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "alterlab-gameforge",
+    "name": "AlterLab GameForge",
+    "category": "production",
+    "type": "skill",
+    "summary": "Game development skill collection with hypothesis-driven prototypes and release-separated game testing hooks.",
+    "detail": "Pinned prototype workflow requires a falsifiable question and observed playtest decision; test-hook reference shows development-only hooks, deterministic seed, explicit time advancement and release-build separation. This is source guidance, not an engine or independently validated game test. No agent plugin installation, assets, runtime or tests executed.",
+    "tags": [
+      "Agent skills",
+      "Prototyping",
+      "Playtesting",
+      "Test hooks"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/AlterLab-IEU/AlterLab_GameForge",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/AlterLab-IEU/AlterLab_GameForge/tree/7e42ca54b50f9a03a3fd78e1f55b370e67796e02"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/LICENSE"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/skills/workflows/game-prototype/SKILL.md"
+      },
+      {
+        "label": "Pinned game-test-hooks.md",
+        "url": "https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/skills/workflows/game-vibe-code/references/game-test-hooks.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "godot-engine-skill-vtstech",
+    "name": "Godot Engine Skill (VTSTech)",
+    "category": "production",
+    "type": "skill",
+    "summary": "Standalone Godot 4 game-development reference skill within a broader agent skill repository.",
+    "detail": "Pinned game-specific skill covers project architecture, scenes, input, physics and development conventions. The surrounding repository also includes unrelated skills; this entry refers only to the Godot module. Markdown instructions are not a runnable engine or a verified project. No other skills installed, no editor, game or test executed.",
+    "tags": [
+      "Godot",
+      "Agent skills",
+      "Game architecture",
+      "Reference"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/VTSTech/skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/VTSTech/skills/tree/029c965c57aca8bc2b713072b04e59c560d15e6a"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/LICENSE"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/godot-engine/SKILL.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

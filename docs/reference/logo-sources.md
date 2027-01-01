@@ -696,6 +696,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Game Visuals Skill | Enis Ay | creator | [Primary source](https://github.com/EnisAy35/game-visuals-skill/blob/446517ae9d80962b92614c87b3bea91473059098/LICENSE) | No published project mark | Maintainer name only |
 | Monster Motion MCP | KYYXX-706 | creator | [Primary source](https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/LICENSE) | No published project mark | Maintainer name only |
 | Mesh Wizard | millZach | creator | [Primary source](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/LICENSE) | No published project mark | Maintainer name only |
+| Blender AI Plugin (Proyecto 26) | Proyecto 26 / blender-skills contributors (original skill pack by arjun988) | creator | [Primary source](https://github.com/proyecto26/blender-ai-plugin/blob/2075bdaec0cf5e788dc2be07b5f1d6c1b8e054be/LICENSE) | No published project mark | Maintainer name only |
+| Blender Skill (Littleworker) | Littleworker | creator | [Primary source](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/LICENSE) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -1072,6 +1074,13 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | 3D Game Kit | SudoEngineer | creator | [Primary source](https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/LICENSE) | No published project mark | Maintainer name only |
 | Unreal Release Toolkit | PSIX95 | creator | [Primary source](https://github.com/PSIX95/unreal-release-toolkit/blob/a53ab5bdeba14fb65abc5f834fbe3248c56ab9c4/LICENSE) | No published project mark | Maintainer name only |
 | GodotProof | Florent Delbey | creator | [Primary source](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/LICENSE) | No published project mark | Maintainer name only |
+| Game Dev Studio (toilanguyen2910) | Khôi Nguyên Vũ Hoàng (@toilanguyen2910) | creator | [Primary source](https://github.com/toilanguyen2910/game-dev-studio/blob/df8c5490149456b5ed329c7f73b61ca5ac9110aa/LICENSE) | No published project mark | Maintainer name only |
+| GladeKit MCP | GladeKit | creator | [Primary source](https://github.com/glade-tool/glade-mcp/blob/6758af5b28c53995dd4c7c926357444361a688a1/LICENSE) | No published project mark | Maintainer name only |
+| Godot MCP Runtime (Erodenn) | Owen Sterling | creator | [Primary source](https://github.com/Erodenn/godot-mcp-runtime/blob/3b8a4f311d29f96af166632e710429d072a1f372/LICENSE) | No published project mark | Maintainer name only |
+| SceNoCo Three | SceNoCo contributors | creator | [Primary source](https://github.com/RomaRogov/scenoco-three/blob/b3e893a7687a77308e328b6ab616201576b7a67d/LICENSE) | No published project mark | Maintainer name only |
+| Godot MCP (shin2344234) | shin2344234 | creator | [Primary source](https://github.com/shin2344234/godot-mcp/blob/7a4cbad9babff3cd0e61809894f5272fe45c427f/LICENSE) | No published project mark | Maintainer name only |
+| Godot MCP Toolkit (NPGameDev) | NPGameDev | creator | [Primary source](https://github.com/NPGameDev/godot-mcp-toolkit/blob/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672/LICENSE) | No published project mark | Maintainer name only |
+| Joshua Game Step MCP | tdotlab | creator | [Primary source](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -1132,6 +1141,13 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Game Craft Skills | game-craft-skills contributors | creator | [Primary source](https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/LICENSE) | No published project mark | Maintainer name only |
 | Gameplay Tuning | Soleil Yu | creator | [Primary source](https://github.com/shengyang998/gameplay-tuning/blob/081d0e4876aff1293d7942397b68c81dbbfe222b/LICENSE) | No published project mark | Maintainer name only |
 | Game Design Agent Skills | qiuaoru-coder | creator | [Primary source](https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/LICENSE) | No published project mark | Maintainer name only |
+| Godot AI Skills (HBilal) | HBilal Khan | creator | [Primary source](https://github.com/hbilal9/godot-ai-skills/blob/4770a8baf392bbf0437536e23e3701f66f659d7c/LICENSE) | No published project mark | Maintainer name only |
+| Setcode Gamedev Skills | Egor Maximov (Setcode) | creator | [Primary source](https://github.com/setcodes/gamedev-skills/blob/096c224aa498a789fa99d476583029fcb9f538e1/LICENSE) | No published project mark | Maintainer name only |
+| GameDev Agent Skills (twglhk) | John Shin | creator | [Primary source](https://github.com/twglhk/gamedev-agent-skills/blob/1a6de03b29c204bb4244d023800b48285cc8394d/LICENSE) | No published project mark | Maintainer name only |
+| AI Game Dev Plugin (IvanMurzak) | IvanMurzak (repository maintainer) | creator | [Primary source](https://github.com/ivanmurzak/ai-game-dev-plugin/blob/e4079bcd8dd0123588b7c02d72b076ec5e5e7762/README.md) | No published project mark | Maintainer name only |
+| PlayDrop Agent Plugin | PlayDrop Inc. | creator | [Primary source](https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/LICENSE) | No published project mark | Maintainer name only |
+| AlterLab GameForge | Cem Ipek / AlterLab Creative Technologies Laboratory | creator | [Primary source](https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/LICENSE) | No published project mark | Maintainer name only |
+| Godot Engine Skill (VTSTech) | Nigel Todman / VTSTech | creator | [Primary source](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/LICENSE) | No published project mark | Maintainer name only |
 | CrazyGames | CrazyGames | brand | [Primary source](https://developer.crazygames.com/) | [Original image](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
 | Epic Games Store | Epic Games / Epic Games Store | brand | [Primary source](https://store.epicgames.com/en-US/distribution) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | GOG | GOG | brand | [Primary source](https://www.gog.com/pressroom/press-kit/) | [Original image](https://www.gog.com/pressroom/wp-content/uploads/2025/06/GOG_LOGO_DARK.png) | <code>logos/gog-e8ee9c8c97d9.png</code> |
@@ -3915,6 +3931,14 @@ Public pinned maintainer identity and code license; creator identity only. No lo
 
 Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.
 
+### Blender AI Plugin (Proyecto 26)
+
+Public pinned maintainer identity and MIT package license; creator identity only. No logo, media, installation or execution.
+
+### Blender Skill (Littleworker)
+
+Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -5419,6 +5443,34 @@ Public pinned maintainer identity and code license; creator identity only. No lo
 
 Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.
 
+### Game Dev Studio (toilanguyen2910)
+
+Public pinned maintainer identity and MIT package license; creator identity only. No logo, media, installation or execution.
+
+### GladeKit MCP
+
+Public pinned maintainer identity and MIT package license; creator identity only. No logo, media, installation or execution.
+
+### Godot MCP Runtime (Erodenn)
+
+Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.
+
+### SceNoCo Three
+
+Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.
+
+### Godot MCP (shin2344234)
+
+Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.
+
+### Godot MCP Toolkit (NPGameDev)
+
+Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.
+
+### Joshua Game Step MCP
+
+Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.
+
 ### SWE-Game
 
 The paper credits Shanghai Jiao Tong University alongside five other institutions. This mark comes from the university website and identifies one participating institution.
@@ -5658,6 +5710,34 @@ Public pinned maintainer identity and code license; creator identity only. No lo
 ### Game Design Agent Skills
 
 Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.
+
+### Godot AI Skills (HBilal)
+
+Public pinned maintainer identity and MIT package license; creator identity only. No logo, media, installation or execution.
+
+### Setcode Gamedev Skills
+
+Public pinned maintainer identity and MIT package license; creator identity only. No logo, media, installation or execution.
+
+### GameDev Agent Skills (twglhk)
+
+Public pinned maintainer identity and MIT package license; creator identity only. No logo, media, installation or execution.
+
+### AI Game Dev Plugin (IvanMurzak)
+
+Public pinned maintainer identity and Apache-2.0 package license; creator identity only. No logo, media, installation or execution.
+
+### PlayDrop Agent Plugin
+
+Public pinned maintainer identity and MIT package license; creator identity only. No logo, media, installation or execution.
+
+### AlterLab GameForge
+
+Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.
+
+### Godot Engine Skill (VTSTech)
+
+Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.
 
 ### CrazyGames
 
