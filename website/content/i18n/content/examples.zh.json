@@ -12751,5 +12751,373 @@
       "查阅作者页面和作者公开真实游戏画面。",
       "观察虚构局内状态；未独立运行、下载游戏包或获取音频。"
     ]
+  },
+  "example:beyond-the-golden-pines-tyroksin": {
+    "description": "林间聚落的货运驾驶游戏，具有程序化场景与车辆。",
+    "aiUse": "作者报告使用 ChatGPT 与 Codex 辅助 Unity 代码、程序化场景、车辆及游戏文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:rollaps-porto-sole-challenge-boris-b0ndt": {
+    "description": "海滨自行车计时赛，包含第三人称骑手和竞速计时界面。",
+    "aiUse": "作者报告 Codex 辅助 Three.js 渲染、程序化图形、逻辑与界面文字。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:don-t-drain-the-lake-logikcb4": {
+    "description": "山谷中的第一人称增量探索谜题试玩，包含探索与设计好的任务目标。",
+    "aiUse": "作者公开说明代码、声音与文本使用 AI 辅助。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:miner-3d-charbej": {
+    "description": "三维城镇建设与采集模拟，作者描述了资源订单和本地分屏玩法。",
+    "aiUse": "作者说明使用 AI 辅助代码与文字、Meshy 模型及 Three.js。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:kiteport-parcel-run-omarelsiry": {
+    "description": "低多边形海滨城市快递驾驶，包含配送车辆和城市道路。",
+    "aiUse": "作者明确说明 OpenAI Codex 辅助，并将原创作品 MIT 与依赖项许可分开。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:plowsim-snow-clearing-simulator-miisterone": {
+    "description": "高山村庄第一人称清雪模拟，包含车辆驾驶舱和街道任务。",
+    "aiUse": "作者报告使用 AI 辅助代码、画面与文字，以及 Unity 和 Blender。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:tiny-town-drive-mr-stonehammer": {
+    "description": "城镇驾驶游戏，包含出租车任务、行人、街道与柔和色调建筑。",
+    "aiUse": "作者说明 Claude 辅助代码、程序化 Blender 模型和游戏文本，由人类主导并自行测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:luna-roja-edip1": {
+    "description": "西班牙语奇幻冒险早期试玩，包含等距视角遭遇、队伍和时间界面。",
+    "aiUse": "作者说明代码和文字使用 AI 辅助，并单独署名第三方素材。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:race-weekend-dazaiali": {
+    "description": "单人赛道竞速原型，包含湿地天气、对手车辆、圈数与名次界面。",
+    "aiUse": "作者明确报告 AI 编码辅助实现、自动测试与迭代。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:pip-and-the-promise-ataxy73": {
+    "description": "彩色海岛村庄中的第三人称信使冒险，包含滑翔和节日物品收集。",
+    "aiUse": "作者称 Claude 根据人类编写的需求，使用 TriDee 实现试玩、模型、脚本与对话。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:christmas-04-demo-cold-borscht-studios": {
+    "description": "复古低多边形第一人称叙事冒险试玩，包含节日室内场景与局内对话。",
+    "aiUse": "作者公开说明代码使用 AI 辅助及 Claude。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:replay-rustam-ismagilov": {
+    "description": "电影片场第一人称解谜，包含虚拟分镜与环境谜题。",
+    "aiUse": "作者署名 Claude Code 和 OpenAI Codex 辅助编程、编辑器脚本、关卡装配与 UI。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:funny-team-shkiper-io": {
+    "description": "作者描述的三维派对游戏，包含棋盘进程、十六个小游戏以及本地多人或机器人。",
+    "aiUse": "作者署名 Claude 辅助游戏代码、文本和翻译。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:a-very-cheesy-escape-verysmallgames-studio": {
+    "description": "虚构奶酪店中的第一人称逃脱与推理游戏，含物品交互和谜题。",
+    "aiUse": "作者说明 AI 辅助部分 C# 代码，由团队设计并审查代码。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:santa-s-naughty-list-notritter-ritter-entertainment": {
+    "description": "第一人称节日潜行解谜喜剧，包含搜索、笔记、锁具和多结局。",
+    "aiUse": "作者公开说明编程、程序化图形和文字使用生成式 AI。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:baiyujing-10-second-echo-akuya": {
+    "description": "三车道滑雪跑酷，利用先前回合的回声，在八次通过中收集灯笼。",
+    "aiUse": "作者署名 OpenAI Codex 辅助编程与文本，ImageGen 用于封面与背景。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:everybody-hide-sleepy-drum": {
+    "description": "回放式捉迷藏谜题，动物伙伴在房间移动、携带派对物品，并在短时间内躲藏。",
+    "aiUse": "作者署名 Claude 辅助设计、代码与测试，并说明模型和声音由代码生成。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:squishstorm-nirex-maksym-danya": {
+    "description": "三维竞技场街机游戏，包含追逐、生存、障碍、跳跃和冲刺。",
+    "aiUse": "作者署名 Three.js 和 OpenAI Codex；音频署名不是独立运行证据。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:ten-second-tornado-sleepy-drum": {
+    "description": "街机收集游戏，小龙卷风在限时路线中吸取物品并成长。",
+    "aiUse": "作者署名 Claude 辅助设计、代码、测试，并报告模型和声音由代码生成。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:ten-run-jhffmn82": {
+    "description": "教育类三车道跑酷，包含算术关卡、可收集计时物、不同世界和障碍。",
+    "aiUse": "作者署名 Claude 辅助游戏代码、规则、设计、程序化图形与文字。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:yarnvasion-rodrigo-ricaldez-martinez-nadevrix": {
+    "description": "派对生存游戏，包含旋转障碍竞技场、短回合以及单人或机器人模式。",
+    "aiUse": "作者署名 Claude Code 辅助代码、三维建模脚本与文字，并报告人类主导和自行测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:you-are-what-you-eat-devdr4gon31": {
+    "description": "空间收集成长游戏，玩家在三维环境中移动并收集物品。",
+    "aiUse": "作者署名 Claude Code 辅助设计、代码、程序化三维模型和声音。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:nightmare-10-seconds-experiment-base-design-studio": {
+    "description": "第一人称三维限时跑酷，包含障碍和短程穿越挑战。",
+    "aiUse": "作者署名 Codex 辅助开发与 Muse 辅助计划和质量检查。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:ten-second-shrine-btc-chopsticks-jackson-one-stop-pro": {
+    "description": "三维竞技场短回合游戏，包含空间移动和计时玩法。",
+    "aiUse": "作者署名 GPT 和 Codex 辅助设计、代码和效果，以及 Tripo、Blender 模型制作。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:ancora-demo-badluckguy": {
+    "description": "三维钟表维修模拟，包含零件操作、清洁进度和限时订单。",
+    "aiUse": "作者说明 Claude Code 辅助 TypeScript、Three.js、程序化模型与纹理。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:frost-found-shape-up-dm-zemo": {
+    "description": "三维清雪和埋藏物发现游戏，具有时间、道路清理进度与报酬界面。",
+    "aiUse": "作者报告 Claude Code 辅助代码、着色器与测试，Gemini 用于画面和 UI，Meshy 用于模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:almost-there-mumen-and-maab": {
+    "description": "三维平台跳跃原型，兔子在超大厨房中探索并收集胡萝卜。",
+    "aiUse": "作者报告 Claude 辅助设计与机制、Gemini 辅助关卡架构、DALL-E 用于视觉参考，并列出 Google Antigravity。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:beyond-dawn-rabbit-house-games": {
+    "description": "第一人称 ASCII 渲染的探索生存游戏，包含洞穴路线、交互与研究循环。",
+    "aiUse": "作者报告 Codex 和 Claude Code 辅助编程、调试、测试、性能与规划。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:hereafter-siyuanteng": {
+    "description": "第一人称岛屿视角对齐谜题，包含手持记录界面和环境线索。",
+    "aiUse": "作者报告由人类创意主导，Claude 辅助 HTML、JavaScript、Three.js 原型和游戏系统。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:the-game-is-cheating-kay-kovalcik-atlas-house": {
+    "description": "等距三维虚构竞技场生存游戏，包含波次、适应性导演系统和风格化对手。",
+    "aiUse": "作者报告 Claude Code 辅助代码、着色器、关卡和测试；适应性导演为手工实现，并非运行时大模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:romany-the-titan-video-games-gaming": {
+    "description": "第三人称低多边形冒险，包含雪坡、门框和分关卡收集物。",
+    "aiUse": "作者报告 Claude 在人类主导下生成代码、关卡、模型、动画和菜单。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:the-shige-s-high-demo-shigecraft": {
+    "description": "第三人称三维平台跳跃试玩，包含浮石、桥梁和云层。",
+    "aiUse": "作者报告生成式 AI 辅助代码、文字与 Tripo Studio 角色模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:rumble-trucks-jhffmn82": {
+    "description": "趣味三维街机竞速，包含玩具车辆和主题赛道。",
+    "aiUse": "作者报告 Claude Code 辅助代码、设计及文本，并单独说明 AI 图像和音频制作。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:voxel-bug-blaster-lunabeanie": {
+    "description": "风格化体素竞技场游戏，包含小型玩家角色与大型彩色昆虫对手。",
+    "aiUse": "作者报告人类主导和自行测试，使用 Claude Code、ChatGPT/Codex 与 Gemini 辅助代码和部分画面。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:wrong-line-vendatta77": {
+    "description": "霓虹城市第三人称摩托竞速，作者描述有多条赛道和进程系统。",
+    "aiUse": "作者报告 Claude 辅助代码、模型、语音和音乐。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:raposa-da-floresta-dos-sonhos-lucasdssoaresrs": {
+    "description": "低多边形狐狸冒险，包含第三人称视角、空间跳跃及星星收集。",
+    "aiUse": "作者明确报告通过生成式 AI 提示实现代码、图形与文字。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:rickshaw-rush-gurpreet-singh": {
+    "description": "市场街道上的第三人称人力车驾驶游戏，包含乘客路线。",
+    "aiUse": "作者在发布公告与项目页面明确署名 Three.js 和 Claude。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:velocide-jaylabs": {
+    "description": "反重力三维竞速，含真实双人分屏赛道画面。",
+    "aiUse": "作者说明 AI 辅助代码和素材，并区分游戏截图与插画封面。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:neon-rush-dv-tech-education-damanv": {
+    "description": "霓虹城市第三人称竞速，包含对手车辆、进度、时间和速度界面。",
+    "aiUse": "作者 README 署名 Claude 与 Three.js。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:sunset-sprint-pg19-stack": {
+    "description": "海岸公路街机竞速，包含加速、分段和计分界面。",
+    "aiUse": "作者署名原创 ImageGen 素材；资料并未证明全部代码由 AI 编写。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:swing-a-miss-kar-ma": {
+    "description": "虚构板球模拟，具有球体控制和六球一组的游戏循环。",
+    "aiUse": "作者明确署名 Codex、Astra Games 开发与程序化动画。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:contraluz-mauricio-perera": {
+    "description": "第一人称虚拟摄影谜题，包含时段光照谜题与自由探索。",
+    "aiUse": "作者署名 ImageGen 和 Sound 生成虚构画面与语音，不声称全部代码由 AI 编写。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:sea-of-memories-windbell-harbour-river031167-alt": {
+    "description": "互动海滨冒险，包含划船、星星收集、节奏及小屋交互。",
+    "aiUse": "作者开发记录明确说明使用 Codex 中的 GPT-6.3 Astra 和 Three.js 实时游戏。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:bee-garden-lynn-cherny-arnicas": {
+    "description": "第一人称蜜蜂飞行游戏，包含鲜花、花粉收集、避难、返回蜂巢与五个夏季。",
+    "aiUse": "作者 README 署名 GPT Astra Extra High 开发与 Claude Opus 更新，由人类主导。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:baize-luthierdev": {
+    "description": "三维台球练习游戏，包含力度、旋转、角度、得分与尝试次数。",
+    "aiUse": "作者署名 Claude Code 辅助电脑对手和物理，Codex 辅助球台布面与球杆设计。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:dimward-kanul-xmflrtm2": {
+    "description": "虚构第一人称光照屏障救援谜题，设在旧医院中，包含空间穿越和任务目标。",
+    "aiUse": "作者报告 Claude 辅助代码、文字、构建及编辑器工作，由作者主导测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
   }
 }
