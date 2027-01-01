@@ -698,6 +698,12 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Mesh Wizard | millZach | creator | [Primary source](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/LICENSE) | No published project mark | Maintainer name only |
 | Blender AI Plugin (Proyecto 26) | Proyecto 26 / blender-skills contributors (original skill pack by arjun988) | creator | [Primary source](https://github.com/proyecto26/blender-ai-plugin/blob/2075bdaec0cf5e788dc2be07b5f1d6c1b8e054be/LICENSE) | No published project mark | Maintainer name only |
 | Blender Skill (Littleworker) | Littleworker | creator | [Primary source](https://github.com/spacemoonfly/blenderskill/blob/9cf9f0986a15ab904d73dcfba924fc82b89eb761/LICENSE) | No published project mark | Maintainer name only |
+| Blender Production MCP | DiegoArias32 | creator | [Primary source](https://github.com/DiegoArias32/blender-production-mcp/tree/49d230bd4531b2bccb66bd85228e62945e87e27f) | No published project mark | Maintainer name only |
+| mcp-blender-agent | Bruno (PoBruno) | creator | [Primary source](https://github.com/PoBruno/mcp-blender-agent/blob/febc0ac205ca63a7ce6b8d868835287f2db6fbaa/LICENSE) | No published project mark | Maintainer name only |
+| Claude Blender Integration | Rotem Babani | creator | [Primary source](https://github.com/rotembab/claude-blender-integration/blob/67b1ddb75d1a1acdcb3b809450c25e417002b3f0/LICENSE) | No published project mark | Maintainer name only |
+| Blender MCP Server (djeada) | Adam Djellouli | creator | [Primary source](https://github.com/djeada/blender-mcp-server/blob/d6b9ea5e07739112c6df74bf5419cb09272fa05a/LICENSE) | No published project mark | Maintainer name only |
+| Effigy | SifuInTheShell | creator | [Primary source](https://github.com/Rinellasky/effigy/blob/4e21f1744828c2d7b75c14b4d9541dd87a0edcbc/LICENSE) | No published project mark | Maintainer name only |
+| AssetForge (InFaNsO) | InFaNsO | creator | [Primary source](https://github.com/InFaNsO/AssetForge/blob/6f9daed3cdd44f37020cec798f4ffc4d053e6fdd/LICENSE) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -1081,6 +1087,11 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Godot MCP (shin2344234) | shin2344234 | creator | [Primary source](https://github.com/shin2344234/godot-mcp/blob/7a4cbad9babff3cd0e61809894f5272fe45c427f/LICENSE) | No published project mark | Maintainer name only |
 | Godot MCP Toolkit (NPGameDev) | NPGameDev | creator | [Primary source](https://github.com/NPGameDev/godot-mcp-toolkit/blob/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672/LICENSE) | No published project mark | Maintainer name only |
 | Joshua Game Step MCP | tdotlab | creator | [Primary source](https://github.com/tdotlab/joshua/blob/a007d059f5755eb296574a031306383950b1fa38/LICENSE) | No published project mark | Maintainer name only |
+| Gamebrew | Ataberk Yavuzer | creator | [Primary source](https://github.com/ataberk-xyz/Gamebrew/blob/b2a39f607d80c534ef93160783d6aa4d14ff80d7/LICENSE) | No published project mark | Maintainer name only |
+| Builders Gate | Thepizzapie | creator | [Primary source](https://github.com/Thepizzapie/BuildersGate/blob/9cd0fce2ad42e27df2c7cd2cabae983d0d8c0499/LICENSE) | No published project mark | Maintainer name only |
+| DCC Buddy for Godot Engine | loonghao | creator | [Primary source](https://github.com/dcc-mcp/dcc-mcp-godot/blob/87a680f04a8811a34e345f151fbfdaccdf051605/LICENSE) | No published project mark | Maintainer name only |
+| Godot AI Workbench | ZemDen | creator | [Primary source](https://github.com/ZemDen/godot-ai-workbench/blob/6a8f91518624dfe3cb1356ffb269a4ac65a8ddde/README.md) | No published project mark | Maintainer name only |
+| Game Studio (danicat) | Daniela Petruzalek | creator | [Primary source](https://github.com/danicat/game-studio/blob/c5658125fdc2f428cb6bbbe189b9ee257f9fb56e/bin/launch.mjs) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -1148,6 +1159,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | PlayDrop Agent Plugin | PlayDrop Inc. | creator | [Primary source](https://github.com/playdrop-ai/playdrop-plugin/blob/87b682b98826db35c62cfd1a74d1115f5c8fbdbb/LICENSE) | No published project mark | Maintainer name only |
 | AlterLab GameForge | Cem Ipek / AlterLab Creative Technologies Laboratory | creator | [Primary source](https://github.com/AlterLab-IEU/AlterLab_GameForge/blob/7e42ca54b50f9a03a3fd78e1f55b370e67796e02/LICENSE) | No published project mark | Maintainer name only |
 | Godot Engine Skill (VTSTech) | Nigel Todman / VTSTech | creator | [Primary source](https://github.com/VTSTech/skills/blob/029c965c57aca8bc2b713072b04e59c560d15e6a/LICENSE) | No published project mark | Maintainer name only |
+| Godot Game Dev Studio (Powehi) | Powehi | creator | [Primary source](https://github.com/bgrenat/godot-game-dev-studio/blob/10551aec82a89ae15d1f56beaba35e954803193f/NOTICE.md) | No published project mark | Maintainer name only |
 | CrazyGames | CrazyGames | brand | [Primary source](https://developer.crazygames.com/) | [Original image](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
 | Epic Games Store | Epic Games / Epic Games Store | brand | [Primary source](https://store.epicgames.com/en-US/distribution) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | GOG | GOG | brand | [Primary source](https://www.gog.com/pressroom/press-kit/) | [Original image](https://www.gog.com/pressroom/wp-content/uploads/2025/06/GOG_LOGO_DARK.png) | <code>logos/gog-e8ee9c8c97d9.png</code> |
@@ -3939,6 +3951,30 @@ Public pinned maintainer identity and MIT package license; creator identity only
 
 Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.
 
+### Blender Production MCP
+
+Public repository owner identity only; the MIT LICENSE retains upstream Siddharth Ahuja copyright and NOTICE records derivation. No logo, media, installation or execution.
+
+### mcp-blender-agent
+
+Public pinned maintainer and MIT software license; creator identity only. No logo, media, installation or execution.
+
+### Claude Blender Integration
+
+Public pinned maintainer and MIT software license; creator identity only. No logo, media, installation or execution.
+
+### Blender MCP Server (djeada)
+
+Public pinned maintainer and MIT software license; creator identity only. No logo, media, installation or execution.
+
+### Effigy
+
+Public pinned maintainer attribution and MIT software/distribution license; no logo, media, installation or execution. Separate upstream terms may apply.
+
+### AssetForge (InFaNsO)
+
+Public pinned maintainer attribution and MIT software/distribution license; no logo, media, installation or execution. Separate upstream terms may apply.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -5471,6 +5507,26 @@ Public pinned maintainer identity and MIT code or instruction license; creator i
 
 Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.
 
+### Gamebrew
+
+Public pinned maintainer and MIT software license; creator identity only. No logo, media, installation or execution.
+
+### Builders Gate
+
+Public pinned maintainer and MIT software license; creator identity only. No logo, media, installation or execution.
+
+### DCC Buddy for Godot Engine
+
+Public pinned maintainer attribution and MIT software/distribution license; no logo, media, installation or execution. Separate upstream terms may apply.
+
+### Godot AI Workbench
+
+Public pinned maintainer attribution and Apache-2.0 software/distribution license; no logo, media, installation or execution. Separate upstream terms may apply.
+
+### Game Studio (danicat)
+
+Public pinned maintainer attribution and Apache-2.0 software/distribution license; no logo, media, installation or execution. Separate upstream terms may apply.
+
 ### SWE-Game
 
 The paper credits Shanghai Jiao Tong University alongside five other institutions. This mark comes from the university website and identifies one participating institution.
@@ -5738,6 +5794,10 @@ Public pinned maintainer identity and MIT code or instruction license; creator i
 ### Godot Engine Skill (VTSTech)
 
 Public pinned maintainer identity and MIT code or instruction license; creator identity only. No logo, media, installation or execution.
+
+### Godot Game Dev Studio (Powehi)
+
+Public pinned maintainer attribution and LGPL-3.0 software/distribution license; no logo, media, installation or execution. Separate upstream terms may apply.
 
 ### CrazyGames
 

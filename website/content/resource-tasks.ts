@@ -432,6 +432,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "neko-animator",
           "monster-motion-3d-mcp",
           "mesh-wizard-millzach",
+          "claude-blender-integration-rotembab",
         ],
         check:
           "Retarget a walk and a turn. Compare foot contact, root motion and joint limits on the target skeleton.",
@@ -539,6 +540,10 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "game-visuals-enisay",
           "blender-ai-plugin-proyecto26",
           "blender-skill-littleworker",
+          "mcp-blender-agent-pobruno",
+          "blender-mcp-server-djeada",
+          "effigy-rinellasky",
+          "assetforge-infanso",
         ],
         check:
           "Reimport the exported file in a clean project. Check units, textures, animation names and playback speed.",
@@ -570,6 +575,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "gltf-blender-io",
           "3d-asset-inspector-phumwiwat",
           "hoard-krisuni",
+          "blender-production-mcp-diegoarias32",
         ],
         check:
           "Run the validator on the final file. Resolve errors, inspect warnings and load it in the target runtime to test decoder support.",
@@ -675,6 +681,12 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "joshua-game-step-mcp",
           "alterlab-gameforge",
           "godot-engine-skill-vtstech",
+          "gamebrew-ataberk-xyz",
+          "builders-gate-thepizzapie",
+          "dcc-mcp-godot-loonghao",
+          "godot-game-dev-studio-powehi",
+          "godot-ai-workbench-zemden",
+          "game-studio-danicat",
         ],
       },
       {

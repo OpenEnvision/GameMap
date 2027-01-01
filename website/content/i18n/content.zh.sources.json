@@ -26407,5 +26407,148 @@
     "description": "aa0894a3c6f91657a99c641818866076bf40e76ae888dfaffda47a92ed09fd94",
     "aiUse": "3283c7a69795fa4f7aa4aa45a5d13d8c77fc165d938a1ae3565fbd723808e017",
     "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "paper:paper-arxiv-2608-16143": {
+    "description": "9364e5ad8e347985147e70d996a2be950892ff3ce8c9cb9ea3b9af8b91ab89be",
+    "classification": "b5000ea072e0f679957efc29510de6aa9e62cd0ffd0874ec34668dd62ea0b89d",
+    "topics": "c1df4af758ee475d759a30be6f09ec028e4b04dac145d7f06a70d1d18846ac0b"
+  },
+  "paper:paper-arxiv-2612-47350": {
+    "description": "d23a49cf7348ab3010897fb4f1943bf098b6d7a1be2f0a7d09420987a24b598f",
+    "classification": "28bac36fcf73035e5b322bd11ba34b5fb3bd9d4776d8492a9f9035cf0d6cebe1",
+    "topics": "ab9dc5f791e90950e9a2d23fa9539205ec1117a986c27425df9c640e0b873902"
+  },
+  "paper:paper-arxiv-2612-49472": {
+    "description": "7b393e0f8e413a29ed803d83cefafa4b4b5fb698ed58abb3e2dedd461839d6df",
+    "classification": "e69162bad2a011e1b33159a124f24c303333e988f931c79ce70fa11032bfcc22",
+    "topics": "ced7971230530a9e6f82d00268d2916c52aef862ca982cf8fa0f570334b9e597"
+  },
+  "paper:paper-arxiv-2612-48892": {
+    "description": "76dff5e58c04573f07841a11490bcfbc11a24878971e15672cb33fa3acb9d19d",
+    "classification": "c8d79a0a7daf9cfb1a9f39388e5a4aa38707cce8172e9d71c1f87c18d490e1c0",
+    "topics": "ae989973240566f2a3a1e76e8a735c91d50a3c1fbe46c5fb59254d8129b3f664"
+  },
+  "paper:paper-arxiv-2612-48847": {
+    "description": "5134f95ec9c1dec6c18e9f15c959932eb7937b2b180a15f709fde71399f2417c",
+    "topics": "a8e127832eab6b248a4eaffb2698f3a5a4f4df0caead3a2acf750abe834b3935",
+    "classification": "52c82acffd7b9a53b98796893c8319e0a1f23ebb0a1a6b62f6445d6859b94c34"
+  },
+  "paper:paper-arxiv-2612-51139": {
+    "description": "4337a0477ffba4df1423998b2b384faac85915e2f53b8abeca1017939fb1902c",
+    "topics": "533ba08e42bf9026edbfef900c295f6ae20a95cf5950c93dc792502531f3ab61",
+    "classification": "b75846568804e700a200d02508b5054742123c313c1fe2dd22c886522d5c208a"
+  },
+  "paper:paper-arxiv-2612-46125": {
+    "description": "f71fe7f29b1edbbe6ec5d6ba3029638bf0daace255d819b791f1fd8c1c199b77",
+    "topics": "6b0dcd98283f70135dadb4d4290c7a3c39a3feca716c68d58c6e1a6a250f5f79",
+    "classification": "4d083388f83a92315954b1aa6786dd245986f375b760c4becabbbfbb4f852ef6"
+  },
+  "resource:gamebrew-ataberk-xyz": {
+    "summary": "23315d14e236045df5691b0fcac3161a5fd7ac269ac3c71d04051634744df24d",
+    "detail": "8f89d55d7bea973adc0e54547254cb4e4349d466ba496317ce6972c8672f07d3"
+  },
+  "resource:blender-production-mcp-diegoarias32": {
+    "summary": "6877d1b1dabd6669aa9c538d037b6c8d88cafa1186600b86c10989f314874c2e",
+    "detail": "217ec019ef080727745c851885acd2b545ae4eb5cd20317d3e7ee858afbcc44f"
+  },
+  "resource:builders-gate-thepizzapie": {
+    "summary": "6f65e8ddca95025da6e294445bbf7f2a02e51ea9784b42c9358929acb7e18aea",
+    "detail": "abd8680e4fa7a2ee2675d63deaac8d4557fd51d45a13d10308be61febcb45161"
+  },
+  "resource:mcp-blender-agent-pobruno": {
+    "summary": "c4ed6ef360881af4399fda8a1c09cfcf47afdb856d6731a796e040ebbccd1d68",
+    "detail": "7cfbd3263e03fa34f6d01c9a9731487a1b16ddf66908b543f055a0b0861cad7c"
+  },
+  "resource:claude-blender-integration-rotembab": {
+    "summary": "3b2334dd1221733a0310c765407a0729183f1fca8507cf485f0a70e689276321",
+    "detail": "a165a644debf4efd1039df4d42493383c98af15972904cb2989d6475fc82d8e3"
+  },
+  "resource:blender-mcp-server-djeada": {
+    "summary": "1e3615f7d6f870ecfccb1190df0c8dec29362c391910372dc639081e853f77a6",
+    "detail": "4edb5e6ea11d516592928b1613185c7d2f56357207ffdb3c9bb5c67ceb2c1999"
+  },
+  "resource:dcc-mcp-godot-loonghao": {
+    "summary": "007943a144a52e8c3e97dfbc05bd3a9c59124c79b8f1af912710ac4dadd27de8",
+    "detail": "3b9d4b1c5782feed70b55d912f3c7b7f5b82fc2175ad2492f9a131a77903a87b"
+  },
+  "resource:effigy-rinellasky": {
+    "summary": "ef2816b1426fa900c9927fcece22bba054a9775172d30084d57130cbcc66b70d",
+    "detail": "d8997eca1bba8fb777e6c93ee94b6d6c35300d6e961c79242b1bd4affd50a177"
+  },
+  "resource:godot-game-dev-studio-powehi": {
+    "summary": "0a0568c8e2e902e29f5748ff95f1294f5dd1e7bf2fcdc1f7be02cf7a1872bd28",
+    "detail": "f136ca2f29530d6719fb203fe825856f7d1881472e94dab559568fd0f11a3f8a"
+  },
+  "resource:godot-ai-workbench-zemden": {
+    "summary": "4747b29e4b9119db72508e046254f04dbdf5bb9133b523fb892f40e6736ed188",
+    "detail": "115cb7c5724446ec90c45db32a19ae899e94b9c4ba65d47ee250bcd4fc7df262"
+  },
+  "resource:game-studio-danicat": {
+    "summary": "83c3db0ab95cb949b6774da0957d340d6b048eeff1f92d173649b62d634e221b",
+    "detail": "293f8893da37db9fcc539501292e8494ab11a26f0c39a51176bf8f83c204edfe"
+  },
+  "resource:assetforge-infanso": {
+    "summary": "79ec21754b95b1de32dca8e0cf22f3d5e9d7de13376298fbc73dfb2eca5f5e9b",
+    "detail": "a36fe670da601e88b25b1177e75f4c3a8a2902705fdc2258ca7948244312cda0"
+  },
+  "example:roster-lock-sidenote-games": {
+    "description": "38c11e99e8643ac13b8c498e03336695e1b839ed4605b75fcb979b4c855a8bdf",
+    "aiUse": "93b5e2742089b64b9b941e7cd39f1c74ff9cfcbdcc24edb841a07b6311d4af3a",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:sheep-spa-nervousmachine": {
+    "description": "d40a97d6be3eac20cb97dd67659f1255cb7a68a5391c8ded512e6908599b83a0",
+    "aiUse": "dcdd8fcfa72b08d1e1df48c4fe695d124a18584eb87edd2f928cab3ba693d99f",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:tofu-escape-rileying": {
+    "description": "415dede359f90537b091bc4403c578d8f2dea3bd64f2a2b13376c99ac9e1c923",
+    "aiUse": "2d4557df2e45c0a211c536af9b587bbb306947aca964e9213057317c209bfe2a",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:till-thaw-demo-thatonedude": {
+    "description": "ae33ec561bdac12f5c10bf44291aebcb5e1d2d674705a87de3d06d664e5c7395",
+    "aiUse": "6e6db211fece3568e24667355b41d835628f235feeaac2f3ff1e59fd6f753d7b",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:maybe-next-weekend-oskariolli": {
+    "description": "57686ed442c499925ce8aa41ba59ca037ca107b49cdbe5c2f077d32792e08133",
+    "aiUse": "32e3b7de454e60206a877dc954280eeca7f51836dd85012eefa258d2e8418163",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:metalrain-gull-harbor-metalraindev": {
+    "description": "0f5226d42d67c91fb32b99c759853b4c164af9faaebb998b981584581c45a441",
+    "aiUse": "7deb2f46abf7a11b168cd32d0d319be4078b2f5384d1034b7eb5ecffb1e9468f",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:look-sharp-moonin": {
+    "description": "c37a72b5ebd5047a36219c27d496c3b9cc86b6497ffeac3d0ccf05c56585934e",
+    "aiUse": "ceeea1cff88404158292eae3a67a79282aab10f4f6e35e4e05bd9fb80113c301",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:achoo-oclock-mad-platoon": {
+    "description": "3bab345fa42bf76d0997ea5dfe5490de76d51198f2255121201058c623269bac",
+    "aiUse": "cc5379c62d3d5aec9a151c967ab791e28bbe351256a8312252fa9f197c199831",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:10-seconds-detective-henrymenegale": {
+    "description": "47e430f124600109a6543609cb5ac88c358132ce7f9087a341183b7e796bad10",
+    "aiUse": "83401ec7ec7985778190c34502adef7d5ebeed670980deb38b8663455d9c0a83",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:10-second-god-b-w-hiroki": {
+    "description": "2becccacb9d5712420bb4d2e58ec28e61de8cd749dac50bc8a8015e4b40667e4",
+    "aiUse": "dcb6bd3a4cb9b824af3d522e26bd45aed34c86f98dc259ea5dd57296579b0487",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:10-seconds-to-impact-autarkia": {
+    "description": "572963334c1832f0d5ace92cea776f2c8fb032e5c4cd3f8b9784105f35d23139",
+    "aiUse": "2155f537099697d7ac84508563b8c8c322cae42a62841afd841503ce1e96dec4",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
+  },
+  "example:10-second-trainwreck-geewhizz9000": {
+    "description": "9e776bb6cdaee1b28df7280fdb2a825f4a33422b66e960be8ba89f9c06bb823d",
+    "aiUse": "e3b3ff867553299630f58b2a600fd39749764af1ff8935619d9812dafe60df22",
+    "steps": "fa775ae338e01a0a56108978722f0d48111f62797f70fae8b4ec3952649d1d55"
   }
 }
