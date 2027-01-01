@@ -1343,5 +1343,485 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "nick-game-skills-nivesh",
+    "name": "Nick Game Skills",
+    "category": "production",
+    "type": "skill",
+    "summary": "Agent skills and starter workflows for engine-specific game building, art direction, and repeatable browser QA.",
+    "detail": "Pinned collection includes 14 skills covering Unreal, Unity, Godot and browser projects. Its Playwright runner source creates bounded fresh browser sessions, records errors and frame intervals, and accepts a trusted local scenario module; documentation separates ordinary input from manual-time and autopilot tests. Starters and prompts are examples, not independent evidence of quality or device performance. The MIT code license is separate from linked projects; no install, runtime, media or benchmark execution.",
+    "tags": [
+      "Game development",
+      "Agent skills",
+      "Playtesting",
+      "Source review"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/nickthelegend/nick-game-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/nickthelegend/nick-game-skills/tree/8f178b4700ab394c999ad0af679bff4dbb7d01c8"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/nickthelegend/nick-game-skills/blob/8f178b4700ab394c999ad0af679bff4dbb7d01c8/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/nickthelegend/nick-game-skills/blob/8f178b4700ab394c999ad0af679bff4dbb7d01c8/LICENSE"
+      },
+      {
+        "label": "Pinned skills/game-qa/SKILL.md",
+        "url": "https://github.com/nickthelegend/nick-game-skills/blob/8f178b4700ab394c999ad0af679bff4dbb7d01c8/skills/game-qa/SKILL.md"
+      },
+      {
+        "label": "Pinned scripts/setup.mjs",
+        "url": "https://github.com/nickthelegend/nick-game-skills/blob/8f178b4700ab394c999ad0af679bff4dbb7d01c8/scripts/setup.mjs"
+      },
+      {
+        "label": "Pinned skills/game-qa/scripts/play.mjs",
+        "url": "https://github.com/nickthelegend/nick-game-skills/blob/8f178b4700ab394c999ad0af679bff4dbb7d01c8/skills/game-qa/scripts/play.mjs"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "2d-gamedev-architect-sebakine",
+    "name": "2D GameDev Architect (GDA)",
+    "category": "production",
+    "type": "skill",
+    "summary": "A 2D and 2.5D agent workflow with offline Rust project diagnostics and explicit milestone and QA routing.",
+    "detail": "Pinned Apache-2.0 source includes Rust static probes, state management and CLI/MCP routing for Godot, Unity, web and Bevy projects. Frame-trace parser validates CSV headers and positive durations; static asset, code and audio diagnostics are scoped checks rather than gameplay evidence. Author benchmarks are version- and machine-specific; illustrated concept studies are explicitly separate from actual game captures. No install, engine execution, game media, audio or benchmark reproduction.",
+    "tags": [
+      "Game development",
+      "Agent skills",
+      "Playtesting",
+      "Source review"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/sebakine/2d-gamedev-architect-skill",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sebakine/2d-gamedev-architect-skill/tree/bca50bc76f40ee8a0d212e6787c90b8462c2ff47"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/sebakine/2d-gamedev-architect-skill/blob/bca50bc76f40ee8a0d212e6787c90b8462c2ff47/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/sebakine/2d-gamedev-architect-skill/blob/bca50bc76f40ee8a0d212e6787c90b8462c2ff47/LICENSE"
+      },
+      {
+        "label": "Pinned docs/cli.md",
+        "url": "https://github.com/sebakine/2d-gamedev-architect-skill/blob/bca50bc76f40ee8a0d212e6787c90b8462c2ff47/docs/cli.md"
+      },
+      {
+        "label": "Pinned docs/evaluation.md",
+        "url": "https://github.com/sebakine/2d-gamedev-architect-skill/blob/bca50bc76f40ee8a0d212e6787c90b8462c2ff47/docs/evaluation.md"
+      },
+      {
+        "label": "Pinned src/main.rs",
+        "url": "https://github.com/sebakine/2d-gamedev-architect-skill/blob/bca50bc76f40ee8a0d212e6787c90b8462c2ff47/src/main.rs"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "game-ux-hiddentao",
+    "name": "Game UX Skill",
+    "category": "production",
+    "type": "skill",
+    "summary": "A game-specific UI design and review skill for diegetic interfaces, screen readability, input and accessibility.",
+    "detail": "Pinned MIT skill compares world-integrated interface options against plain controls, defines orientation/input requirements, and asks for review of layout, contrast, touch areas and HUD coverage. Author documentation references optional diagnostic scripts; implementation of those helpers was not confirmed in this review. Guidance is not measured accessibility or usability evidence. No installation, mockups, game media or user tests were run.",
+    "tags": [
+      "Game development",
+      "Agent tools",
+      "Source review",
+      "Game UX"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/hiddentao/game-ux-skill",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/hiddentao/game-ux-skill/tree/36c07bb45802546ebca67ad12fc7cdd2dd634e23"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/hiddentao/game-ux-skill/blob/36c07bb45802546ebca67ad12fc7cdd2dd634e23/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/hiddentao/game-ux-skill/blob/36c07bb45802546ebca67ad12fc7cdd2dd634e23/LICENSE"
+      },
+      {
+        "label": "Pinned game-ux/SKILL.md",
+        "url": "https://github.com/hiddentao/game-ux-skill/blob/36c07bb45802546ebca67ad12fc7cdd2dd634e23/game-ux/SKILL.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "game-dev-skills-stahura",
+    "name": "Unreal Game Dev Skills",
+    "category": "production",
+    "type": "skill",
+    "summary": "Two Unreal Engine creative-direction and RPG production skills grounded in an author-reported prototype workflow.",
+    "detail": "Pinned MIT text skills separate creative-direction review from specialist implementation, define regional world and quest pacing, and distinguish design targets from measured production results. The reference run used Astra and Neon on one high-end machine; the later packaged prototype is explicitly not the exact ten-hour snapshot, and example helper scripts are not bundled. Third-party illustrations, screenshots and release assets have separate terms. No install, native run, media or benchmark reproduction.",
+    "tags": [
+      "Game development",
+      "Agent tools",
+      "Source review",
+      "Creative direction"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/stahura/game-dev-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/stahura/game-dev-skills/tree/49fc93d991ae3d5f84f7517561007a5186aedf13"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/stahura/game-dev-skills/blob/49fc93d991ae3d5f84f7517561007a5186aedf13/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/stahura/game-dev-skills/blob/49fc93d991ae3d5f84f7517561007a5186aedf13/LICENSE"
+      },
+      {
+        "label": "Pinned skills/ambitious-creative-direction/SKILL.md",
+        "url": "https://github.com/stahura/game-dev-skills/blob/49fc93d991ae3d5f84f7517561007a5186aedf13/skills/ambitious-creative-direction/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/aaa-rpg-production-playbook/SKILL.md",
+        "url": "https://github.com/stahura/game-dev-skills/blob/49fc93d991ae3d5f84f7517561007a5186aedf13/skills/aaa-rpg-production-playbook/SKILL.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "roblox-ui-check-kwankawjin",
+    "name": "Roblox UI Check",
+    "category": "production",
+    "type": "skill",
+    "summary": "A Roblox Studio device-simulation skill combining screenshots with live UI layout checks.",
+    "detail": "Pinned MIT skill and Luau audit examine visible GUI bounds, clipped text, device safe areas, touch targets and overlaps while switching simulated screens. The author reports testing planted UI faults on a sample project, not large real games. Device simulation does not establish physical-device performance or usability; code and screenshots are complementary evidence. No Studio connection, scripts, game, simulated device or independent test was run.",
+    "tags": [
+      "Roblox Studio",
+      "UI review",
+      "Agent skills",
+      "Source review"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Kwankawjin/roblox-ui-check",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Kwankawjin/roblox-ui-check/tree/f5db12386e8d9852028da848576c5e94a4f31fbb"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Kwankawjin/roblox-ui-check/blob/f5db12386e8d9852028da848576c5e94a4f31fbb/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/Kwankawjin/roblox-ui-check/blob/f5db12386e8d9852028da848576c5e94a4f31fbb/LICENSE"
+      },
+      {
+        "label": "Pinned roblox-ui-check/SKILL.md",
+        "url": "https://github.com/Kwankawjin/roblox-ui-check/blob/f5db12386e8d9852028da848576c5e94a4f31fbb/roblox-ui-check/SKILL.md"
+      },
+      {
+        "label": "Pinned roblox-ui-check/references/devices.md",
+        "url": "https://github.com/Kwankawjin/roblox-ui-check/blob/f5db12386e8d9852028da848576c5e94a4f31fbb/roblox-ui-check/references/devices.md"
+      },
+      {
+        "label": "Pinned roblox-ui-check/references/ui-audit.md",
+        "url": "https://github.com/Kwankawjin/roblox-ui-check/blob/f5db12386e8d9852028da848576c5e94a4f31fbb/roblox-ui-check/references/ui-audit.md"
+      }
+    ],
+    "year": 2027,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "unreal-lean-build-reps85",
+    "name": "Lean Build for Unreal Engine",
+    "category": "production",
+    "type": "skill",
+    "summary": "A Windows Unreal Engine 5.9 skill and local helper for concise build, editor and log workflows.",
+    "detail": "Pinned MIT skill and Python helper cover project setup, editor lifecycle, compilation and condensed logs using the engine's bundled Python. The author compares single runs and reports lower token cost with different effort settings; these are not controlled multi-run estimates or independent results. Existing-project setup can modify plugin and MCP configuration, and editor Python access must remain trusted and local. No installation, project modification, editor or benchmark was run.",
+    "tags": [
+      "Unreal Engine",
+      "Build automation",
+      "Agent skills",
+      "Source review"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Reps85/unreal-lean-build",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Reps85/unreal-lean-build/tree/7f5ca5102d018557edccc7ebc7697802f70f04aa"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Reps85/unreal-lean-build/blob/7f5ca5102d018557edccc7ebc7697802f70f04aa/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/Reps85/unreal-lean-build/blob/7f5ca5102d018557edccc7ebc7697802f70f04aa/LICENSE"
+      },
+      {
+        "label": "Pinned skills/unreal-lean-build/SKILL.md",
+        "url": "https://github.com/Reps85/unreal-lean-build/blob/7f5ca5102d018557edccc7ebc7697802f70f04aa/skills/unreal-lean-build/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/unreal-lean-build/scripts/ue.sh",
+        "url": "https://github.com/Reps85/unreal-lean-build/blob/7f5ca5102d018557edccc7ebc7697802f70f04aa/skills/unreal-lean-build/scripts/ue.sh"
+      },
+      {
+        "label": "Pinned skills/unreal-lean-build/scripts/ue.py",
+        "url": "https://github.com/Reps85/unreal-lean-build/blob/7f5ca5102d018557edccc7ebc7697802f70f04aa/skills/unreal-lean-build/scripts/ue.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "game-craft-skills-hyperpasta",
+    "name": "Game Craft Skills",
+    "category": "production",
+    "type": "skill",
+    "summary": "A modular game-development skill collection with local frame-time and glTF inspection helpers.",
+    "detail": "Pinned MIT skills separate design validation, real runtime checks and human playtest judgments. Reviewed Python helpers parse PresentMon CSV and glTF/GLB metadata; budgets and token estimates are author guidance and estimates, not universal limits or measured agent gains. Some deterministic diagnostic hooks are proposed for testing, not ordinary gameplay proof. No assets, engine, logs, model, plugin or performance test were accessed or run.",
+    "tags": [
+      "Agent skills",
+      "Game design",
+      "Rendering",
+      "Performance review"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/HYPERPASTA/game-craft-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/tree/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/LICENSE"
+      },
+      {
+        "label": "Pinned plugins/render/skills/frame-perf/SKILL.md",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/plugins/render/skills/frame-perf/SKILL.md"
+      },
+      {
+        "label": "Pinned plugins/render/skills/frame-perf/scripts/frametime.py",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/plugins/render/skills/frame-perf/scripts/frametime.py"
+      },
+      {
+        "label": "Pinned plugins/gamedesign/skills/playtest/SKILL.md",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/plugins/gamedesign/skills/playtest/SKILL.md"
+      },
+      {
+        "label": "Pinned plugins/gamedesign/skills/level-design/SKILL.md",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/plugins/gamedesign/skills/level-design/SKILL.md"
+      },
+      {
+        "label": "Pinned plugins/gamebuild/skills/game-assets/SKILL.md",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/plugins/gamebuild/skills/game-assets/SKILL.md"
+      },
+      {
+        "label": "Pinned plugins/gamebuild/skills/game-assets/scripts/glb_info.py",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/plugins/gamebuild/skills/game-assets/scripts/glb_info.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "gameplay-tuning-soleil",
+    "name": "Gameplay Tuning",
+    "category": "production",
+    "type": "skill",
+    "summary": "A mechanics-review skill emphasizing subtraction, explicit time domains, retry state and evidence labels.",
+    "detail": "Pinned MIT skill and interaction/runtime references distinguish source inspection, automated checks, runtime evidence and human feedback. Guidance identifies competing timer, pause and retry assumptions and asks for bounded revision rather than adding mechanics by default. It advises against real-money random rewards and coercive retention patterns. Worked cases are illustrative, not independent usability or fairness results. No game, code execution, player data or test was accessed.",
+    "tags": [
+      "Game design",
+      "Mechanic interaction",
+      "Player agency",
+      "Agent skills"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/shengyang998/gameplay-tuning",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/shengyang998/gameplay-tuning/tree/081d0e4876aff1293d7942397b68c81dbbfe222b"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/shengyang998/gameplay-tuning/blob/081d0e4876aff1293d7942397b68c81dbbfe222b/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/shengyang998/gameplay-tuning/blob/081d0e4876aff1293d7942397b68c81dbbfe222b/LICENSE"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/shengyang998/gameplay-tuning/blob/081d0e4876aff1293d7942397b68c81dbbfe222b/SKILL.md"
+      },
+      {
+        "label": "Pinned references/interactions.md",
+        "url": "https://github.com/shengyang998/gameplay-tuning/blob/081d0e4876aff1293d7942397b68c81dbbfe222b/references/interactions.md"
+      },
+      {
+        "label": "Pinned references/runtime-and-playtest.md",
+        "url": "https://github.com/shengyang998/gameplay-tuning/blob/081d0e4876aff1293d7942397b68c81dbbfe222b/references/runtime-and-playtest.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "game-design-agent-skills-qiuaoru",
+    "name": "Game Design Agent Skills",
+    "category": "production",
+    "type": "skill",
+    "summary": "A two-step game ideation and design-review skill set for turning a concept into testable gameplay.",
+    "detail": "Pinned MIT mechanism designer and reality-check skills organize state changes, repeatable loops, linked systems and a low-cost prototype, then separate assumptions from evidence and identify decisive playtest signals. The shadow-rotation worked example explicitly is illustrative, with no prototype or playtest result claimed. No agent installation, prototype, game, image or test was run.",
+    "tags": [
+      "Game design",
+      "Prototype planning",
+      "Design review",
+      "Agent skills"
+    ],
+    "stages": [
+      "plan",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/qiuaoru-coder/game-design-agent-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/qiuaoru-coder/game-design-agent-skills/tree/29e8c759ca26c6bd4f337744b647dc728bf322b6"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/LICENSE"
+      },
+      {
+        "label": "Pinned gameplay-mechanism-designer/SKILL.md",
+        "url": "https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/gameplay-mechanism-designer/SKILL.md"
+      },
+      {
+        "label": "Pinned game-design-reality-check/SKILL.md",
+        "url": "https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/game-design-reality-check/SKILL.md"
+      },
+      {
+        "label": "Pinned examples/shadow-rotation-prototype.md",
+        "url": "https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/examples/shadow-rotation-prototype.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

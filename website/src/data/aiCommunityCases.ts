@@ -73455,4 +73455,418 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "cold-orbit-dawnline-yahgoo-cold-orbit-dawnline-contributors",
+    "title": "Cold Orbit Dawnline",
+    "description": "A spacecraft thermal-management puzzle balancing heat, radiators and timed jobs around Earth.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits GPT-6.3 Astra in Codex for the game.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/yahgoo/cold-orbit-dawnline/blob/329edc1ebf6c55654fd7b23499c518b620c4e158/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Cold Orbit Dawnline",
+      "url": "https://github.com/yahgoo/cold-orbit-dawnline",
+      "kind": "source",
+      "note": "Core temperature 27.4°C, time 2:41, one running job, in-game currency and radiator dial show live gameplay; Three.js rendered station and Earth visible, not a title or promotional image. Creator credits GPT-6.3 Astra in Codex for this Three.js mobile-oriented game. The author describes thermal management and replay verification, with author-reported tests and simulator timing only; no independent run. Original code MIT, third-party imagery and fonts separate. Earth image credits: Reto Stöckli/NASA Goddard Space Flight Center/NASA Earth Observatory Blue Marble Next Generation, NASA Earth Observatory Black Marble 2016 Suomi NPP VIIRS and Robert Simmon/NASA Earth Observatory (https://github.com/yahgoo/cold-orbit-dawnline/blob/329edc1ebf6c55654fd7b23499c518b620c4e158/src/maps/credits.txt); creator resized/compressed source imagery and modified intensity. Screenshot-specific reuse license not established. No audio, video, leaderboard connection, runtime, or package access. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/yahgoo/cold-orbit-dawnline",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/yahgoo/cold-orbit-dawnline/blob/329edc1ebf6c55654fd7b23499c518b620c4e158/README.md",
+      "note": "The creator credits GPT-6.3 Astra in Codex for the game."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "cold-orbit-dawnline-yahgoo-cold-orbit-dawnline-contributors",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "92c2d5effa891b009455c998fe93d8b68bf3e58c9408c54eaf52f6ec398c8c5c",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "monsoon-echo-dheeraj-k",
+    "title": "MONSOON ECHO",
+    "description": "A turn-based puzzle about recording echoes and opening gates through coordinated moves.",
+    "engine": "HTML5 Canvas",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits ChatGPT and Codex for designing, coding, artwork and testing.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/dheeraj-kachi/monsoon-echo/blob/ee18c5104b213f35d553aab8696f77fa71a6440a/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: MONSOON ECHO",
+      "url": "https://github.com/dheeraj-kachi/monsoon-echo",
+      "kind": "source",
+      "note": "The 0/2 gate objective, two puzzle pieces, 3-step echo tape and active retry/edit controls establish an ordinary in-game turn rather than a cover. Creator Dheeraj K credits ChatGPT and Codex for design, gameplay, artwork, testing and deployment; describes an HTML5 Canvas turn-based fictional puzzle with nine authored missions. Author-reported release verification is not independent testing. README credits original AI-assisted artwork and notes additional attribution where applicable; no public project license found at pinned root, no broader media reuse permission implied. Source-only; no game, audio, video, package, login or device permission accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/dheeraj-kachi/monsoon-echo",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/dheeraj-kachi/monsoon-echo/blob/ee18c5104b213f35d553aab8696f77fa71a6440a/README.md",
+      "note": "The creator credits ChatGPT and Codex for designing, coding, artwork and testing."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "monsoon-echo-dheeraj-k",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "e279de510e0cad291628506bd7b7863d73bc03edadc7a284c0295cbdb90a953c",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "strada-gt-chris-awad",
+    "title": "Strada GT",
+    "description": "A stylized coastal motorsport game with laps, opponents and a race timer.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Astra-assisted implementation in the author’s contest entry.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/chrisawad/strada-gt/blob/d01d8ccd93f511a1347ca4d9662dc279a392c06a/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Strada GT",
+      "url": "https://github.com/chrisawad/strada-gt",
+      "kind": "source",
+      "note": "Position 4/6, lap 1/2, timer 00:08.333, visible rivals and speedometer identify an ordinary rendered racing scene; author ARTWORK.md explicitly confirms this file is a screenshot of the running GitHub Pages game, not generated cover art. Creator Chris Awad describes Astra-assisted implementation and multiplayer integration in the official Astra Games entry https://astra-games.ycombinator.com/g/strada-gt-2nu. Pinned ARTWORK.md https://github.com/chrisawad/strada-gt/blob/d01d8ccd93f511a1347ca4d9662dc279a392c06a/ARTWORK.md distinguishes generated menu art and in-game vegetation/texture inputs from running Three.js screenshot and original rendered models. No public project license found at pinned root; no broader reuse permission implied. Source-only; no game run, multiplayer connection, device permission, audio/video, or package accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/chrisawad/strada-gt",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/chrisawad/strada-gt/blob/d01d8ccd93f511a1347ca4d9662dc279a392c06a/README.md",
+      "note": "The creator credits Astra-assisted implementation in the author’s contest entry."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "strada-gt-chris-awad",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "862792f48467e576a157432724f7f5ce9b20678b0b703f956b406ee97f5a0681",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "gravity-zero-vincenzo-afk-code-license-names-bharani-kumar-s",
+    "title": "GRAVITY ZERO",
+    "description": "A gravity-shifting racing game with opponents, lap progression and speed feedback.",
+    "engine": "Three.js / Rapier",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "A pinned client-code commit credits Claude Opus 5.6 for visual effects.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/vincenzo-afk/GRAVITY-ZERO/blob/5649f00a1b5bacbf82064cad3ef36d2bc88fe50a/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: GRAVITY ZERO",
+      "url": "https://github.com/vincenzo-afk/GRAVITY-ZERO",
+      "kind": "source",
+      "note": "Lap 1/3, position 4/6, 0:06.017 race timer, rivals and directional HUD show an active rendered race rather than a title image. Creator README labels the exact file as a racing screenshot. Repository commit https://github.com/vincenzo-afk/GRAVITY-ZERO/commit/292065302d71bdbab789948ec238743d84bf2807 explicitly credits Claude Opus 5.6 for client visual effects, with additional UI and bug-fix coauthor commits. The creator describes a Three.js/Rapier gravity-shifting racing game; code MIT, license copyright Bharani Kumar S, Saira Condensed font OFL. Screenshot-specific capture input not independently established; no test hook or staged-state assertion made. Source-only; no runtime, package, multiplayer, audio or video accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/vincenzo-afk/GRAVITY-ZERO",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/vincenzo-afk/GRAVITY-ZERO/blob/5649f00a1b5bacbf82064cad3ef36d2bc88fe50a/README.md",
+      "note": "A pinned client-code commit credits Claude Opus 5.6 for visual effects."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "gravity-zero-vincenzo-afk-code-license-names-bharani-kumar-s",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "195c02e2a0432ae4804c1b972fe482e42398cc361f730fff7b464057b1fa7967",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "root-routes-hquanhocuit",
+    "title": "Root Routes",
+    "description": "A route-planning puzzle about guiding roots toward water with limited energy.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Codex for game layout, procedural models and implementation.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/HquanhocUIT/crackle/blob/e27018209542015c9606d9ea3615f4c258026218/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Root Routes",
+      "url": "https://github.com/HquanhocUIT/crackle",
+      "kind": "source",
+      "note": "Level 01/06, water 0/3, energy 14/14, highlighted neighboring tiles and active reset/hint controls show the playable starting state, not a title or illustration. The author explicitly credits OpenAI Codex for game layout, procedural 3D models, scenery, effects and implementation, with Playwright gameplay capture documented. The original browser game uses Three.js and shared deterministic puzzle rules; no public project license found at the pinned root. README labels the educational facts and simplified game mechanics; no claim about real plant behavior or independent verification. Source-only; no runtime, audio, video, daily leaderboard, native package or login accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/HquanhocUIT/crackle",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/HquanhocUIT/crackle/blob/e27018209542015c9606d9ea3615f4c258026218/README.md",
+      "note": "The creator credits Codex for game layout, procedural models and implementation."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "root-routes-hquanhocuit",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "e441b666370aaf5db9b09b6c003725bd85d973e80e9c9653eef4d5ffe75f4ad6",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "hang-in-there-khaled-alkhawaldeh",
+    "title": "Hang In There",
+    "description": "A hand-drawn vertical climbing game with ledges, a countdown and falling hazards.",
+    "engine": "Unity URP",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code for game code and an original artwork tool.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/V1R3S/hang-in-there-game/blob/767e5fed7d7cfeaca591274c027753870772af15/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Hang In There",
+      "url": "https://github.com/V1R3S/hang-in-there-game",
+      "kind": "source",
+      "note": "Height 141, 10 hearts, a visible countdown, moving stick figure and ledge hazard show an active Unity 2D game, not a cover or menu. Creator Khaled Alkhawaldeh explicitly credits Claude Code for the original game code and pen artwork tool; ChatGPT assisted original sound and notes. Unity URP 2D game for Slapjam #4; source rules and separate test-bot simulation are documented, but no independent runtime or test claim. README labels this screenshot Fire and links the author's itch page. No root project license found at pinned commit; no general image reuse permission implied. No audio, music, video, native package or game runtime accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/V1R3S/hang-in-there-game",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/V1R3S/hang-in-there-game/blob/767e5fed7d7cfeaca591274c027753870772af15/README.md",
+      "note": "The creator credits Claude Code for game code and an original artwork tool."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "hang-in-there-khaled-alkhawaldeh",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "2471b1bf3544f8829814f17dbbd70bee1d8f1273673d9c3226d01a129683f8d5",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "rimefall-ammosu",
+    "title": "Rimefall",
+    "description": "A downhill skiing and snowboarding game with alpine courses, scoring and camera views.",
+    "engine": "WebGL2 / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The original author credits GPT-6.3 Astra in a six-hour Codex implementation session.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/ammosu/rimefall/blob/8ac6164fc21e0e9c8951e8f3b332153d46658501/out/index.html",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Rimefall",
+      "url": "https://github.com/ammosu/rimefall",
+      "kind": "source",
+      "note": "The first-person helmet view shows the skier and tracks on ice, Crow Flight Run 1 of 2, 421 m to base, 85 km/h and score 26.3, indicating an active 3D game rather than a title or promotional still. The original ammosu repository attributes implementation to GPT-6.3 Astra in a six-hour Codex session under a human brief. Pinned JOURNAL.md entry 16:30 describes the exact 1628_ice image from a production real-time input probe reading visible guidance and dispatching delayed keyboard events. This is an author-published genuine gameplay frame, not a human playtest, independent runtime claim or team capture; the journal separates other accelerated/debug probes. All geometry and textures are claimed by author to be generated in code; MIT code license and private source reference stills not included. No audio, video, music or game runtime accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/ammosu/rimefall",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/ammosu/rimefall/blob/8ac6164fc21e0e9c8951e8f3b332153d46658501/out/index.html",
+      "note": "The original author credits GPT-6.3 Astra in a six-hour Codex implementation session."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "rimefall-ammosu",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "367157b82517078e48141ef0a74bbb21667de00d304f773beaa72d650abe7550",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "karayel-halitgoymen",
+    "title": "Karayel",
+    "description": "A fictional lighthouse-keeping story game with nighttime navigation tasks and ship guidance.",
+    "engine": "Three.js / WebGL2",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Opus 5.6 for code and describes later feedback.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/halitgoymen/karayel/blob/6d1cc4fff210fb15fa6179fb788197e75fd3c634/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Karayel",
+      "url": "https://github.com/halitgoymen/karayel",
+      "kind": "source",
+      "note": "An active ship-guidance task, lit route, ship, on-screen pressure gauge and pump prompt are visible in the 3D night scene; no title, menu, promotional or loading screen. Pinned author README explicitly credits Claude Opus 5.6 for all code with later feedback, describes the browser story game built in Three.js/WebGL2, and labels the image as guiding a ship with the lighthouse. Exact capture inputs are not documented; no independent runtime or completion claim. README attributes textures/models to Poly Haven (CC0) and fonts to Spectral, Spectral SC and Caveat (SIL OFL); no root project license found. Separate asset rights remain with their owners, no general reuse permission claimed. No audio, music, video, native package or game runtime accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/halitgoymen/karayel",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/halitgoymen/karayel/blob/6d1cc4fff210fb15fa6179fb788197e75fd3c634/README.md",
+      "note": "The creator credits Claude Opus 5.6 for code and describes later feedback."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "karayel-halitgoymen",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "d5624eae3c8e00b70660cf57df1abaeecc96fa740254f4e8ddae2322b867b72a",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "opus-5-6-football-opus-5-6-football-contributors-az9713",
+    "title": "Opus 5.6 Football",
+    "description": "A full-pitch football game with fictional teams, rule-based opponents and goal replays.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude for implementation and documents the match rules.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/az9713/opus-5.6-football-game/blob/7708d7f207b49c3ef2c47442294d08039c93493a/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Opus 5.6 Football",
+      "url": "https://github.com/az9713/opus-5.6-football-game",
+      "kind": "source",
+      "note": "The game's conventional replay view shows the ball in the goal, active player models, scoreboard 0–1 at 05:05, minimap and player card, with a REPLAY label; not promotional art or an external match. Pinned author README credits Claude for implementation and explains the game uses rule-based player behavior, Three.js and Blender-generated players. The author identifies the image as a goal replay; exact capture inputs are not documented and no match was independently played. Code and original content MIT; clubs, players, sponsors are stated fictional. Preserve specific author attribution: motion data obtained from mocap.cs.cmu.edu; database created with funding from NSF EIA-0196217, BVH conversion by B. Hahne (github.com/una-dinosauria/cmu-mocap); base body, skin and hair MakeHuman system assets CC0. Third-party reference images in development journey belong to their creators and were not accessed. No music, audio, video, source execution or native package accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/az9713/opus-5.6-football-game",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/az9713/opus-5.6-football-game/blob/7708d7f207b49c3ef2c47442294d08039c93493a/README.md",
+      "note": "The creator credits Claude for implementation and documents the match rules."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "opus-5-6-football-opus-5-6-football-contributors-az9713",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "ffbecc2b49fc1b8c09018059eebd38a0494adef2171d4c9d342dd2fda96d24ea",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

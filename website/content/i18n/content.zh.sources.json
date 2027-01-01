@@ -25975,5 +25975,138 @@
     "description": "7f7895e9cd85f3d969f305392d4364112ca1a2633036013438ae82c93108cc84",
     "aiUse": "78f49044c612d3a9777f5e2293c9992a5cf0bdeb9d79a1c41c6d6e97dd11fad0",
     "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "resource:alan-studios-framework": {
+    "summary": "aef7b45b921820cf01dcf33512e9024267ff74e646a613c4d1053bdded8bee82",
+    "detail": "c3c88c5b88a19e711192da15f1de1a9f18d391a9bc17651fd9755a06586ca645"
+  },
+  "resource:nick-game-skills-nivesh": {
+    "summary": "766ea119a17935d156b078cf9621e7704c53d69ebce71bd0cb07c21a9a7607dd",
+    "detail": "25b926735bb9d85a7c553ace558c8fbf6fd4d43be77223e11ad39868ff233362"
+  },
+  "resource:2d-gamedev-architect-sebakine": {
+    "summary": "d97b77050d6e68dd4cd9fc25b6245fb4ff4cdc8d6d1812d4f02219bf2420bb8a",
+    "detail": "4c194cc40ff2acd370eec3397a034626827ceb2217e9aea53dc9b818e8db5384"
+  },
+  "resource:pennybuff-meshbrief": {
+    "summary": "e5a83424c9baa80e3cf39f36fda0656a2dba664dc6d6f5eea7ba7815043b603c",
+    "detail": "3db0861754bf38d1736dff219328c4ca67d3081a63df682fcb3de91bbf44baf0"
+  },
+  "resource:trinkle-coresheep": {
+    "summary": "2dfa63d0bfc7a0806c0b38a757afaded070f505232f3e80b53429a1f548675ae",
+    "detail": "f647b2cb1d30341b132623886e1eb0f125d93e953726e09ca953ded1a0e031cc"
+  },
+  "resource:game-ux-hiddentao": {
+    "summary": "db5c5d5ec021ff61ec6401435790bbffaaa85f404648f8b8024cad1c1fcea245",
+    "detail": "58cffa338fda35b658be6124b9d697ed65caed039f0ce80a113790b57993aff1"
+  },
+  "resource:canvas-pulse-mcp": {
+    "summary": "4927fc1245d57a48bb0216cf69c35db01f4db2c20c4440b1d10e571f03b6464f",
+    "detail": "7b818a1ffbabbc15398b904742afce25b237ed29175d233620077707ad3683b6"
+  },
+  "resource:game-dev-skills-stahura": {
+    "summary": "809f138aedf29f250514d13cc9916da13622bdac60687fb4b0eeb3a0a4e3bb26",
+    "detail": "80f79b8e22011c6023abf5bee3c77a4c044f6ff425786dbee2b6982b9c304c88"
+  },
+  "resource:unity-scene-preview-kit": {
+    "summary": "eb99c9d7a5104887f0d27a6cddc8efd74debc2527ac27a39eae895c25997ced6",
+    "detail": "f1357028768f434c658e0b0456b1e183897e26fb7c362a36bc181ee3f475851f"
+  },
+  "resource:roblox-ui-check-kwankawjin": {
+    "summary": "b2c6d6741462348f9b73baff972ebbddce8dd28d3699dd3a7dda323591b53f4a",
+    "detail": "34647dcf641c7ad024857f206e9b777a4d8ddc194aae50598bbb3a19561a46cf"
+  },
+  "resource:unreal-lean-build-reps85": {
+    "summary": "db543dbb3c9013568af550bc27bf92de99ef4b695495cd3db23a6ee4bc19155b",
+    "detail": "59b6c8aba090ba5d84a7dceeccd822c1fbd8ebeeca3139b1caf9ad7b3bf161ae"
+  },
+  "resource:vertomesh-refonzy": {
+    "summary": "f9d480c24a66bbcde6ca768d2fa15913c37fff91e0c93f4e82be0ea4a68c164b",
+    "detail": "57bc8c7d051e25924a7519c21e5527a2d4366e22e09ead166da3d757b83f420e"
+  },
+  "resource:three-d-game-kit-sudoengineer": {
+    "summary": "ce66ee32ddff2afa316f74746d050bde7cb2d8fc29b1d46498e67c81b82735a8",
+    "detail": "4007da0268f344655e61c8b0262284c4db5d53e07deb0686fe3b0c6b6276ddd0"
+  },
+  "resource:game-visuals-enisay": {
+    "summary": "4bdac192cf517281a974b435d846d61379d990a546a1c5b3c5f60559bc193153",
+    "detail": "d97621dd3bd963da4699c8dc6552b06aa232453657927d789254fec2d12d7837"
+  },
+  "resource:game-craft-skills-hyperpasta": {
+    "summary": "b3ad79cc1335646e781cebf0f68e4b5b648371644661a4b26ea880728ae6caed",
+    "detail": "16947a7a0549526af8956566d13e343a620d9dc01c06d386b28eb6c9fd4cf760"
+  },
+  "resource:unreal-release-toolkit-psix95": {
+    "summary": "c9ab91307686a7d2fec3a6a8a3ebb514e1160a9b4d891e87e7cc11180edcce2d",
+    "detail": "f165b15732dc5c551bc53dcda442d1509d351009ed4517c478b05de70afb73c7"
+  },
+  "resource:gameplay-tuning-soleil": {
+    "summary": "95d290d197b5050303a05225d7887c929ad6d55201ac45a8ef5a8ccbcfaf74c3",
+    "detail": "952e416c17657d91867dcefb06db866bea059c6bd0aee689555a30893e935f42"
+  },
+  "resource:game-design-agent-skills-qiuaoru": {
+    "summary": "5b2ffc2464b3c13ba33567a6d283c1fe9ffe723ceb0b573a1ea5b9e40ce43e89",
+    "detail": "0a40035c7a3ca9ebbf1f9d0fce72c05b1c1a204e3401610d394c030074a139ac"
+  },
+  "resource:godotproof-izios515": {
+    "summary": "eddea66c8201ddd1d36460f94f137115882419421d3308d968fbcf25cc7f5ea5",
+    "detail": "4a62e12373a0e303099012abd45100c6c95b416d673c952b01e36e5ae2779779"
+  },
+  "resource:monster-motion-3d-mcp": {
+    "summary": "efc697463c045adfe7f1cfe059f6ae37355f31f5f55ef248d0674241549469fa",
+    "detail": "d90e385360583ac0f40942c4093f9384f9a9bbb7ca9388910e12b030bdbb12fa"
+  },
+  "resource:celpix-mcp-wangbohua": {
+    "summary": "afc49fbf08ef583940cb7d436b2d1bb516d9d6864cda136a8c82f5431073bdac",
+    "detail": "f009c409650dbbebe77e5dc3266a144a5b2ab1de39f30ad0f0ac6f508166ef28"
+  },
+  "resource:mesh-wizard-millzach": {
+    "summary": "a1f3306c1d031aa165f9ecd8bbc7116467f2cc84b42df5cb9964cca03668cce2",
+    "detail": "8be39aa91424b01ca977c1f62346a9b597cbb9974732a9a6cb1edcc37d6edc09"
+  },
+  "example:cold-orbit-dawnline-yahgoo-cold-orbit-dawnline-contributors": {
+    "description": "9bc8d38d98412b23b5b5d7fb49ea671b4ddb94a5e3addb6c1ab576e4ccc99220",
+    "aiUse": "874e3808ed2e03f0037bca2d604baba67207d71ac1412f6f848f94160fb7d8db",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:monsoon-echo-dheeraj-k": {
+    "description": "48f6395b1c8ce49212ec090c657405b92a622e3c373d407fa805ea9b1e40e8c0",
+    "aiUse": "65fc43326ac54cf86e18dc41cf2d62c1a064a8ed261d2e0dd7000f21a700c2fd",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:strada-gt-chris-awad": {
+    "description": "ac0d5d6360c006f33161c5cb954799ecc1f907fd57b84f758298fd601ff9e72c",
+    "aiUse": "481c73d48967d7a76e31e86fda0a00a8ef03245088c34314f8af3444cac3f822",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:gravity-zero-vincenzo-afk-code-license-names-bharani-kumar-s": {
+    "description": "36295e86782c1634ba04676fbecca6d47fa5dde52358453e45b7483dab29c418",
+    "aiUse": "473d1c3bf779b945c98cc4b50d18df9c61c0802fcf2dc09193e608340507e133",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:root-routes-hquanhocuit": {
+    "description": "7e8af7a253c3c4c4bb5c203f8672f6dc931540459aba4eef595fd20c0dce4868",
+    "aiUse": "c1b3514abb6e3cebf33a113f037f32bf0d3a4575ae5155eb01a72f96adbd13d5",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:hang-in-there-khaled-alkhawaldeh": {
+    "description": "8b0c936e4e5c3e735ec10f27d767b163b835ad4fccd28a3a911192965f65a706",
+    "aiUse": "c6c56c9aae3c431bc342252cd4bf516850e7ff1c764ff7422b943ef0bc67b404",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:rimefall-ammosu": {
+    "description": "b44eb98ad65154ade80db46dc956bb00a520ac8e6896be02b699ffc1e92adb81",
+    "aiUse": "9938917d1ab39ef3d1b824f11b7ecf6fea40d1e39ae2f299bde93dcf47f56115",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:karayel-halitgoymen": {
+    "description": "10100e8fc25ba3e5818cc5bf7eb03766d73946a9551e027920918b3820653c4a",
+    "aiUse": "bfe9f7fe18413f43007ab4b6bd04c97d5d988a72d3364ad6f80c9fe2b920af1a",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:opus-5-6-football-opus-5-6-football-contributors-az9713": {
+    "description": "43c1c98d8bf02a988a793b3dca529408c0eb0ad3ef769610ffb38355430c250c",
+    "aiUse": "9e8f50d73949e1b8879a31180db0f02d56f767fbba5ee540a2d83d43e6a7bdd6",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
   }
 }

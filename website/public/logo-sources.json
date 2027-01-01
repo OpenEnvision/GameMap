@@ -10938,5 +10938,203 @@
     "logoSourceUrl": null,
     "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
     "sha256": null
+  },
+  "alan-studios-framework": {
+    "organization": "Alan Nicolas / Alan Studios",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/oalanicolas/alanstudio-framework/blob/8e9315d3ca90be8d3955eb4de5d28c568b826df9/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and MIT code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "nick-game-skills-nivesh": {
+    "organization": "Nivesh Gajengi (nickthelegend)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/nickthelegend/nick-game-skills/blob/8f178b4700ab394c999ad0af679bff4dbb7d01c8/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "2d-gamedev-architect-sebakine": {
+    "organization": "sebakine",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/sebakine/2d-gamedev-architect-skill/blob/bca50bc76f40ee8a0d212e6787c90b8462c2ff47/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "pennybuff-meshbrief": {
+    "organization": "MeshBrief contributors (FaeMesh1)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "trinkle-coresheep": {
+    "organization": "Jiufeng Li (CoreSheep)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/CoreSheep/trinkle/blob/0779d24467019e713f4e2c742dd212280a9e11d3/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "game-ux-hiddentao": {
+    "organization": "hiddentao",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/hiddentao/game-ux-skill/blob/36c07bb45802546ebca67ad12fc7cdd2dd634e23/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "canvas-pulse-mcp": {
+    "organization": "gurneev-singh",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/gurneev-singh/canvas-pulse-mcp/blob/bdc63f4f4d0328312b74007e1da4cf9a1c29caef/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "game-dev-skills-stahura": {
+    "organization": "Riley Stahura",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/stahura/game-dev-skills/blob/49fc93d991ae3d5f84f7517561007a5186aedf13/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "unity-scene-preview-kit": {
+    "organization": "Xubing Dai",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Daixb5555/unity-scene-preview-kit/blob/dc01b85e2d671975ad085bf1c1a99cf74509dc4d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "roblox-ui-check-kwankawjin": {
+    "organization": "Kwankawjin",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Kwankawjin/roblox-ui-check/blob/f5db12386e8d9852028da848576c5e94a4f31fbb/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "unreal-lean-build-reps85": {
+    "organization": "Reps85",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Reps85/unreal-lean-build/blob/7f5ca5102d018557edccc7ebc7697802f70f04aa/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "vertomesh-refonzy": {
+    "organization": "refonzy",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/refonzy/vertomesh/blob/b8c30a23104516da91bf7a6b803ab18598fbba9b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "three-d-game-kit-sudoengineer": {
+    "organization": "SudoEngineer",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "game-visuals-enisay": {
+    "organization": "Enis Ay",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/EnisAy35/game-visuals-skill/blob/446517ae9d80962b92614c87b3bea91473059098/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "game-craft-skills-hyperpasta": {
+    "organization": "game-craft-skills contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "unreal-release-toolkit-psix95": {
+    "organization": "PSIX95",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/PSIX95/unreal-release-toolkit/blob/a53ab5bdeba14fb65abc5f834fbe3248c56ab9c4/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "gameplay-tuning-soleil": {
+    "organization": "Soleil Yu",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/shengyang998/gameplay-tuning/blob/081d0e4876aff1293d7942397b68c81dbbfe222b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "game-design-agent-skills-qiuaoru": {
+    "organization": "qiuaoru-coder",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "godotproof-izios515": {
+    "organization": "Florent Delbey",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "monster-motion-3d-mcp": {
+    "organization": "KYYXX-706",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "celpix-mcp-wangbohua": {
+    "organization": "Bohua Wang (Celpix)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/wangbohua2942/celpix-mcp/blob/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
+  },
+  "mesh-wizard-millzach": {
+    "organization": "millZach",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.",
+    "sha256": null
   }
 }
