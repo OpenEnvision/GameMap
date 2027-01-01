@@ -96,6 +96,11 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Syndra Engine | Erfan Momeni | creator | [Primary source](https://github.com/ErfanMo77/Syndra/blob/2d1a19aa01763eb0cfea364bec3fa971e86ec1fe/LICENSE) | No published project mark | Maintainer name only |
 | Diligent Engine | DiligentGraphics | creator | [Primary source](https://github.com/DiligentGraphics/DiligentEngine/blob/934e33d286c0bab112d3063c63e583963ca47306/README.md) | No published project mark | Maintainer name only |
 | Strada | anthony-sv | creator | [Primary source](https://github.com/anthony-sv/3d-game-engine/blob/f38e5c614395852a041a9e9f00911a4b605e01a8/LICENSE) | No published project mark | Maintainer name only |
+| Reify | Moonsun Kim and Reify Contributors | creator | [Primary source](https://github.com/reify-engine/reify/blob/04b4fc81460872ab4069686f3a8661bb3900a927/LICENSE-MIT) | No published project mark | Maintainer name only |
+| Runback | UnikAI | creator | [Primary source](https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/LICENSE) | No published project mark | Maintainer name only |
+| Overclock.js | The engine contributors | creator | [Primary source](https://github.com/Cookiebubba/Overclock.js/blob/e2c84df5ef2264b46ee386291780b9ebbe94620a/LICENSE) | No published project mark | Maintainer name only |
+| Systole | Timur Turatbekov | creator | [Primary source](https://github.com/gensprite-org/systole/blob/621523a81e51e6d31d1a1f080c1e72122bca181e/LICENSE) | No published project mark | Maintainer name only |
+| Dango Engine | ChangmenC and dango-engine contributors | creator | [Primary source](https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/LICENSE) | No published project mark | Maintainer name only |
 | Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Add and unload an Addressables scene | Unity | brand | [Primary source](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
@@ -224,6 +229,11 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Godotion | Kyle Touchet | creator | [Primary source](https://github.com/TheSandemon/godotion/blob/eb79f8812f72dbeb3776f6ef67fec28b44491e8c/LICENSE) | No published project mark | Maintainer name only |
 | UI Motion Toolkit | Delaruno20 | creator | [Primary source](https://github.com/Delaruno20/ui-motion-toolkit/blob/1f83f179e96fc524121253a663f9140b87f7be63/LICENSE.md) | No published project mark | Maintainer name only |
 | Scourge Descent · 3D-to-Sprite Asset Pipeline | Barış Sabuncular | creator | [Primary source](https://github.com/barissabuncular/game-asset-pipeline/blob/2d14599c702f432af31ce8dea004c43bcde2b12a/LICENSE) | No published project mark | Maintainer name only |
+| Wet Pixels | Dead Internet Studios | creator | [Primary source](https://github.com/DeadInternetStudios/wet-pixels/blob/43d41088d260bf9024a34468a14c3b249dafde9c/LICENSE) | No published project mark | Maintainer name only |
+| Game Design Tokens | Imeamangryang | creator | [Primary source](https://github.com/Imeamangryang/GameDesignTokens/blob/9eb9d7c760c5e68c6fde601907bd88e66d0d6712/LICENSE) | No published project mark | Maintainer name only |
+| PixelForge | PixelForge Contributors | creator | [Primary source](https://github.com/denis-novac/PixelForge/blob/6aaa6b90b6c0a1294d7211e15c967f03a61a2358/LICENSE) | No published project mark | Maintainer name only |
+| PixelPen | PixelPen contributors | creator | [Primary source](https://github.com/Bytehaven-dev/PixelPen/blob/eca10b516f3228d6355789c7ef9a11dad3cbdb0d/README.md) | No published project mark | Maintainer name only |
+| Godot-SWFPlayer | Fuyu-791123 | creator | [Primary source](https://github.com/Fuyu-791123/Godot-SWFPlayer/blob/f329e01b777ec1abdd9ed60b289e6cd90a07c308/LICENSE) | No published project mark | Maintainer name only |
 | PixelLab AI Agent Toolkit | PixelLab | brand | [Primary source](https://www.pixellab.ai/mcp) | [Original image](https://avatars.githubusercontent.com/u/151592092?v=4) | <code>logos/pixellab-c3af2d8508f8.png</code> |
 | Agent Sprite Forge | 0x0funky | creator | [Primary source](https://github.com/0x0funky/agent-sprite-forge) | No published project mark | Maintainer name only |
 | LDtk · Turn a painted grid into tiles | Deepnight Games / LDtk | brand | [Primary source](https://ldtk.io/docs/general/auto-layers/) | [Original image](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
@@ -627,6 +637,9 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Asset Factory · Blender-to-Godot | Teja Pemmasani Nagaraj | creator | [Primary source](https://github.com/pnteja14/asset-factory/blob/f58f510b7c6264ce06463c52b0fa80f3ef788f95/LICENSE) | No published project mark | Maintainer name only |
 | Game Ready One-Click | Mavorklith | creator | [Primary source](https://github.com/Mavorklith/Game-Ready-One-Click) | No published project mark | Maintainer name only |
 | Scene Tools | fstxz (author account; no copyright holder named in LICENSE.txt) | creator | [Primary source](https://github.com/fstxz/scene_tools/blob/03800bf2c68bd2c49e4502bba52a835e0db05f04/LICENSE.txt) | No published project mark | Maintainer name only |
+| Blender to Unity FBX | Jon Bogaty | creator | [Primary source](https://github.com/jbcom/blender-unity-fbx/blob/750a8f8d8319cf75af0b17a63ff1494d9e85067f/LICENSE) | No published project mark | Maintainer name only |
+| HairFlow NPR | silkkk0812-ops | creator | [Primary source](https://github.com/silkkk0812-ops/HairFlow-NPR/blob/365510dfb5c8fa775dac1b220bcb4fc6fa623983/README.md) | No published project mark | Maintainer name only |
+| Stylized 2D-to-3D FBX Pipeline | Awen (@AwenAINotes) | creator | [Primary source](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx/blob/510af9a0139e33f7d60b7b3466ad59cefbda0333/LICENSE) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -1403,6 +1416,26 @@ Repository organization only; root Apache-2.0 license contains no bespoke copyri
 
 Pinned author copyright: 2026 anthony-sv. Third-party rights separately governed; no logo or assets adopted.
 
+### Reify
+
+Pinned creator credit: 2026 Moonsun Kim and Reify Contributors. MIT OR Apache-2.0; third-party rights separate. No logo/assets adopted.
+
+### Runback
+
+Pinned creator credit: 2026 UnikAI. MIT; third-party rights separate. No logo/assets adopted.
+
+### Overclock.js
+
+Pinned maintainer credit: The engine contributors. MIT; third-party rights separate. No logo or asset adopted.
+
+### Systole
+
+Pinned maintainer credit: Timur Turatbekov. MIT; third-party rights separate. No logo or asset adopted.
+
+### Dango Engine
+
+Pinned maintainer credit: ChangmenC and dango-engine contributors. MIT; third-party rights separate. No logo or asset adopted.
+
 ### Unreal Engine · Stream the Sun Temple patio
 
 Epic publishes this Unreal Engine exercise and the corresponding sample project. The mark identifies Unreal Engine.
@@ -1914,6 +1947,26 @@ Pinned creator credit: 2026 Delaruno20. MIT; third-party rights separate. No log
 ### Scourge Descent · 3D-to-Sprite Asset Pipeline
 
 Pinned creator credit: 2026 Barış Sabuncular. MIT; third-party rights separate. No logo/assets adopted.
+
+### Wet Pixels
+
+Pinned creator credit: 2026 Dead Internet Studios. MIT; third-party rights separate. No logo/assets adopted.
+
+### Game Design Tokens
+
+Pinned creator credit: 2026 Imeamangryang. MIT; third-party rights separate. No logo/assets adopted.
+
+### PixelForge
+
+Pinned creator credit: 2026 PixelForge Contributors. MIT; third-party rights separate. No logo/assets adopted.
+
+### PixelPen
+
+Pinned maintainer credit: PixelPen contributors. GPL-3.0-only (editor); MIT engine plugins; third-party rights separate. No logo or asset adopted.
+
+### Godot-SWFPlayer
+
+Pinned maintainer credit: Fuyu-791123. MIT; third-party rights separate. No logo or asset adopted.
 
 ### PixelLab AI Agent Toolkit
 
@@ -3526,6 +3579,18 @@ Pinned creator credit: Mavorklith (public repository publisher; separate author 
 ### Scene Tools
 
 Pinned author credit: fstxz (author account; no copyright holder named in LICENSE.txt); MIT source only, host/dependencies and asset rights separate. No logo or media adopted.
+
+### Blender to Unity FBX
+
+Pinned creator credit: 2026 Jon Bogaty. MIT; third-party rights separate. No logo/assets adopted.
+
+### HairFlow NPR
+
+Pinned maintainer credit: silkkk0812-ops. GPL-3.0-or-later; third-party rights separate. No logo or asset adopted.
+
+### Stylized 2D-to-3D FBX Pipeline
+
+Pinned maintainer credit: Awen (@AwenAINotes). MIT; third-party rights separate. No logo or asset adopted.
 
 ### Blender
 

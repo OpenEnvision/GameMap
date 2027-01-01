@@ -614,6 +614,19 @@
 | Game Dev for Hermes | 2026 Mike (123mikeyd), Hermes Agent | 维护者 | [一手来源](https://github.com/123mikeyd/hermes-game-dev/blob/c7ab02b29266e6126943e9258004d81ee27555a5/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | SceneXRay | 2026 Andrii Sviatenko | 维护者 | [一手来源](https://github.com/AndriiSviatenko/SceneXRay/blob/685bd2a6713d54754e0ca0dc5153df0301325803/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | AssetCoroner | 2026 Josh (vector_cmdr) | 维护者 | [一手来源](https://github.com/vectorcmdr/AssetCoroner/blob/c4d99f70a05e77814f18bd18b39817130b1f314c/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Wet Pixels | 2026 Dead Internet Studios | 维护者 | [一手来源](https://github.com/DeadInternetStudios/wet-pixels/blob/43d41088d260bf9024a34468a14c3b249dafde9c/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Game Design Tokens | 2026 Imeamangryang | 维护者 | [一手来源](https://github.com/Imeamangryang/GameDesignTokens/blob/9eb9d7c760c5e68c6fde601907bd88e66d0d6712/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Reify | 2026 Moonsun Kim and Reify Contributors | 维护者 | [一手来源](https://github.com/reify-engine/reify/blob/04b4fc81460872ab4069686f3a8661bb3900a927/LICENSE-MIT) | 仅署名维护者 | 仅显示维护者名称 |
+| Runback | 2026 UnikAI | 维护者 | [一手来源](https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender to Unity FBX | 2026 Jon Bogaty | 维护者 | [一手来源](https://github.com/jbcom/blender-unity-fbx/blob/750a8f8d8319cf75af0b17a63ff1494d9e85067f/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| PixelForge | 2026 PixelForge Contributors | 维护者 | [一手来源](https://github.com/denis-novac/PixelForge/blob/6aaa6b90b6c0a1294d7211e15c967f03a61a2358/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Overclock.js | The engine contributors | 维护者 | [一手来源](https://github.com/Cookiebubba/Overclock.js/blob/e2c84df5ef2264b46ee386291780b9ebbe94620a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Systole | Timur Turatbekov | 维护者 | [一手来源](https://github.com/gensprite-org/systole/blob/621523a81e51e6d31d1a1f080c1e72122bca181e/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| HairFlow NPR | silkkk0812-ops | 维护者 | [一手来源](https://github.com/silkkk0812-ops/HairFlow-NPR/blob/365510dfb5c8fa775dac1b220bcb4fc6fa623983/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| PixelPen | PixelPen contributors | 维护者 | [一手来源](https://github.com/Bytehaven-dev/PixelPen/blob/eca10b516f3228d6355789c7ef9a11dad3cbdb0d/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot-SWFPlayer | Fuyu-791123 | 维护者 | [一手来源](https://github.com/Fuyu-791123/Godot-SWFPlayer/blob/f329e01b777ec1abdd9ed60b289e6cd90a07c308/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Dango Engine | ChangmenC and dango-engine contributors | 维护者 | [一手来源](https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Stylized 2D-to-3D FBX Pipeline | Awen (@AwenAINotes) | 维护者 | [一手来源](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx/blob/510af9a0139e33f7d60b7b3466ad59cefbda0333/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3040,3 +3053,55 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### AssetCoroner
 
 按固定一手来源署名 2026 Josh (vector_cmdr)；MIT 仅作者源码范围，宿主、依赖及第三方资产权利独立；未采用标志或素材。
+
+### Wet Pixels
+
+按固定一手声明署名 2026 Dead Internet Studios；MIT 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### Game Design Tokens
+
+按固定一手声明署名 2026 Imeamangryang；MIT 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### Reify
+
+按固定一手声明署名 2026 Moonsun Kim and Reify Contributors；MIT OR Apache-2.0 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### Runback
+
+按固定一手声明署名 2026 UnikAI；MIT 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### Blender to Unity FBX
+
+按固定一手声明署名 2026 Jon Bogaty；MIT 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### PixelForge
+
+按固定一手声明署名 2026 PixelForge Contributors；MIT 仅适用作者源码明确范围，宿主、依赖与第三方资产权利独立，未采用标志或素材。
+
+### Overclock.js
+
+按固定一手来源仅署名维护者 The engine contributors；MIT 适用明确源码范围，依赖和第三方资产权利独立，未采用标志或素材。
+
+### Systole
+
+按固定一手来源仅署名维护者 Timur Turatbekov；MIT 适用明确源码范围，依赖和第三方资产权利独立，未采用标志或素材。
+
+### HairFlow NPR
+
+按固定一手来源仅署名维护者 silkkk0812-ops；GPL-3.0-or-later 适用明确源码范围，依赖和第三方资产权利独立，未采用标志或素材。
+
+### PixelPen
+
+按固定一手来源仅署名维护者 PixelPen contributors；GPL-3.0-only (editor); MIT engine plugins 适用明确源码范围，依赖和第三方资产权利独立，未采用标志或素材。
+
+### Godot-SWFPlayer
+
+按固定一手来源仅署名维护者 Fuyu-791123；MIT 适用明确源码范围，依赖和第三方资产权利独立，未采用标志或素材。
+
+### Dango Engine
+
+按固定一手来源仅署名维护者 ChangmenC and dango-engine contributors；MIT 适用明确源码范围，依赖和第三方资产权利独立，未采用标志或素材。
+
+### Stylized 2D-to-3D FBX Pipeline
+
+按固定一手来源仅署名维护者 Awen (@AwenAINotes)；MIT 适用明确源码范围，依赖和第三方资产权利独立，未采用标志或素材。

@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **992 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1005 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -27,9 +27,9 @@
 
 - [1. 编程智能体](#agents) — 26 项资源
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 18 项资源
-- [3. 引擎与渲染](#engines) — 151 项资源
-- [4. 2D 美术与精灵](#2d) — 336 项资源
-- [5. 3D 资产与动画](#3d) — 229 项资源
+- [3. 引擎与渲染](#engines) — 156 项资源
+- [4. 2D 美术与精灵](#2d) — 341 项资源
+- [5. 3D 资产与动画](#3d) — 232 项资源
 - [6. 音频与配音](#audio) — 40 项资源
 - [7. 游戏生成与设计](#production) — 165 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
@@ -861,6 +861,11 @@ Epic 的 UE5 工程内含大小两张城市地图。先打开 Small_City_LVL，�
 | [Syndra Engine](https://github.com/ErfanMo77/Syndra) · 2021 | 早期 C++ 游戏图形引擎，包含场景/组件编辑器、glTF 导入与作者说明的 Vulkan/OpenGL 渲染路径。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI |
 | [Diligent Engine](https://github.com/DiligentGraphics/DiligentEngine) · 2026 | 跨平台游戏图形渲染框架，具有后端抽象、着色器工具、样例程序与核心/渲染 QA。 | 工具与平台 | 代码开发 / 运行时 AI / 测试验证 |
 | [Strada](https://github.com/anthony-sv/3d-game-engine) · 2026 | 面向智能体的 3D 游戏引擎，提供原生编辑器、类型化自动化命令、可视化脚本与游戏运行测试。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 运行时 AI |
+| [Reify](https://github.com/reify-engine/reify) · 2026 | 面向智能体的 C++23 虚构游戏引擎，提供结构化 ABI、回放及验证门。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 运行时 AI |
+| [Runback](https://github.com/tgakathunderr/runback) · 2026 | JavaScript beta 游戏引擎，以智能体 CLI 提供回放、分支和有界试玩探索。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 运行时 AI |
+| [Overclock.js](https://github.com/Cookiebubba/Overclock.js) · 2026 | 基于 Three.js WebGPU 的游戏引擎，按需提供模块及共享虚拟世界状态。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI |
+| [Systole](https://github.com/gensprite-org/systole) · 2026 | 面向代理的实验 Blood 引擎，JSON 场景、逐步运行及快照工作流。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 运行时 AI |
+| [Dango Engine](https://github.com/ChangmenC/dango-engine) · 2026 | 面向代理的 Three.js/Rapier 游戏框架，支持保留测试及浏览器导出验证。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 运行时 AI |
 | [Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA) · 2026 | 标志性的开源回合制末世生存 Roguelike 游戏，拥有程序化开放世界（CC-BY-SA-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
 | [Endless Sky](https://github.com/endless-sky/endless-sky) · 2026 | 使用 C++ 编写的开源太空探索、星际贸易与舰队战斗沙盒游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 美术资产 / 发布 |
 | [The Battle for Wesnoth](https://github.com/wesnoth/wesnoth) · 2026 | 经典的开源奇幻回合制战术策略游戏，含多条单人战役与在线对战（GPL-2.0+）。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 运行时 AI / 发布 |
@@ -1062,6 +1067,36 @@ Epic 的 UE5 工程内含大小两张城市地图。先打开 Small_City_LVL，�
 固定 C++20/.NET10 引擎，Vulkan/NVRHI，支持 C# 或可视化脚本。作者说明积极开发但无正式发布；文档中的场景制作、编辑器/Player 测试、资产与场景格式检查、项目导出及 MCP 命令不等于执行授权。固定作者 CI 45036890321 格式检查及十个 Linux/Windows/macOS 构建测试 job 成功，非 Linux 跳过 Linux 依赖步骤；TSan 45033188586 子系统作者检查成功。无独立设备、GPU、实际游戏工作流或导出测试。MIT 原创代码；依赖清单另列 Jolt、NVRHI、.NET、Apache/zlib 等组件及 Poly Haven CC0 示例。未取得或重建合成示例音频。未取得包、项目、资产，不联网或运行。
 
 标签: `3D game engine` · `Agent authoring` · `Native QA`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/anthony-sv/3d-game-engine/tree/f38e5c614395852a041a9e9f00911a4b605e01a8) · [Pinned code license](https://github.com/anthony-sv/3d-game-engine/blob/f38e5c614395852a041a9e9f00911a4b605e01a8/LICENSE) · [Pinned author documentation](https://github.com/anthony-sv/3d-game-engine/blob/f38e5c614395852a041a9e9f00911a4b605e01a8/README.md) · [Pinned ThirdPartyNotices.md](https://github.com/anthony-sv/3d-game-engine/blob/f38e5c614395852a041a9e9f00911a4b605e01a8/ThirdPartyNotices.md) · [Exact author CI (not independently run)](https://github.com/anthony-sv/3d-game-engine/actions/runs/45036890321) · [Exact author CI (not independently run)](https://github.com/anthony-sv/3d-game-engine/actions/runs/45033188586)
+
+**[Reify](https://github.com/reify-engine/reify)**
+
+作者报告 19/19 跨指令集哈希检查与 Linux/macOS 原生运行测量；未独立复现，不证明所有模拟/渲染确定性。固定 CI 52827270094 六项通过 Linux/macOS、sanitizer、lint 与模块 SDK；工作流在共享无 GPU runner 放宽时间门限，Vulkan 编译非完整 GPU 验证。SHA-256 receipt 是摘要而非签名或真实性证明。双 MIT/Apache-2.0 源码；依赖/资产独立。未运行或下载引擎、原生包、音频、游戏、模型或服务。
+
+标签: `Agent engine` · `Deterministic replay` · `Verification receipts`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/reify-engine/reify/tree/04b4fc81460872ab4069686f3a8661bb3900a927) · [Pinned code license](https://github.com/reify-engine/reify/blob/04b4fc81460872ab4069686f3a8661bb3900a927/LICENSE-MIT) · [Pinned author documentation](https://github.com/reify-engine/reify/blob/04b4fc81460872ab4069686f3a8661bb3900a927/README.md) · [Pinned LICENSE-APACHE](https://github.com/reify-engine/reify/blob/04b4fc81460872ab4069686f3a8661bb3900a927/LICENSE-APACHE) · [Pinned ci.yml](https://github.com/reify-engine/reify/blob/04b4fc81460872ab4069686f3a8661bb3900a927/.github/workflows/ci.yml) · [Exact author CI (not independently run)](https://github.com/reify-engine/reify/actions/runs/52827270094)
+
+**[Runback](https://github.com/tgakathunderr/runback)**
+
+作者 v0.1.0-beta 描述确定性回放、搜索胜利输入序列及保存测试，非通用可解性判定。CLI 路由 check/play/explore，result.ok 明确 false 才返回失败。作者前三个示例由 explorer 找到路径，其他需要中间目标或脚本输入。Windows/web 仅作者 Edge 测试；Mac/Linux 启动替代程序，移动端仅结构检查，未签名。固定 push CI 无运行；作者单笔电密集物体负载超过 16.7ms 预算，非普适性能。MIT 源码；游戏资产和依赖独立。未取得运行时、游戏、原生包、音频或媒体。
+
+标签: `Agent engine` · `Replay` · `Gameplay testing`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/tgakathunderr/runback/tree/0bf48fecfe733cfcd734588673d17b34e6e66ac4) · [Pinned code license](https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/LICENSE) · [Pinned author documentation](https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/README.md) · [Pinned package.json](https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/package.json) · [Pinned runback.js](https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/bin/runback.js) · [Pinned cli.js](https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/src/node/cli.js)
+
+**[Overclock.js](https://github.com/Cookiebubba/Overclock.js)**
+
+固定 shared-water 模块分离共享虚拟水体状态与本地泡沫外观，另有状态变更机制；只是局部同步，非全游戏确定性。作者提供 browser/room-host 模块，游戏自行定义规则及目标。WebGPU 桌面键鼠要求、草地闪烁与兼容限制已披露；内置依赖不等同验证过的干净安装。MIT 引擎，内置第三方库与预览图条款独立。精确头 push CI 空，未浏览器运行、连接多人服务、游戏、资产、媒体或安装。
+
+标签: `Three.js` · `WebGPU` · `Game engine`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/Cookiebubba/Overclock.js/tree/e2c84df5ef2264b46ee386291780b9ebbe94620a) · [Pinned code license](https://github.com/Cookiebubba/Overclock.js/blob/e2c84df5ef2264b46ee386291780b9ebbe94620a/LICENSE) · [Pinned author documentation](https://github.com/Cookiebubba/Overclock.js/blob/e2c84df5ef2264b46ee386291780b9ebbe94620a/README.md) · [Pinned method or test source](https://github.com/Cookiebubba/Overclock.js/blob/e2c84df5ef2264b46ee386291780b9ebbe94620a/engine/src/water/shared.js) · [Pinned method or test source](https://github.com/Cookiebubba/Overclock.js/blob/e2c84df5ef2264b46ee386291780b9ebbe94620a/THIRD_PARTY.md)
+
+**[Systole](https://github.com/gensprite-org/systole)**
+
+作者描述独立可信编译游戏/引擎进程、JSON 实体、tick/step/rewind/replay 与按需渲染。固定 frames.py 测本地请求时间、把缓存首场景描述交独立渲染 benchmark，非常规游戏 FPS；源码方法非独立执行证据。作者真正游戏仅 M2 Pro Mac 及一台 Linux PC；Windows 仅无显卡自动测、Chromium 自动测加一项 Linux Chrome 游戏，未试 Firefox/Safari。Blood pre-alpha/API 变化，不支持不可信代码隔离。MIT 主源，bgpu/bbox3d/Box2D 和 OFL 字体独立声明。精确头 push CI 空；未运行或取原生程序、示例、音频资产。
+
+标签: `Blood` · `JSON scenes` · `Replay`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/gensprite-org/systole/tree/621523a81e51e6d31d1a1f080c1e72122bca181e) · [Pinned code license](https://github.com/gensprite-org/systole/blob/621523a81e51e6d31d1a1f080c1e72122bca181e/LICENSE) · [Pinned author documentation](https://github.com/gensprite-org/systole/blob/621523a81e51e6d31d1a1f080c1e72122bca181e/README.md) · [Pinned method or test source](https://github.com/gensprite-org/systole/blob/621523a81e51e6d31d1a1f080c1e72122bca181e/DESIGN.md) · [Pinned method or test source](https://github.com/gensprite-org/systole/blob/621523a81e51e6d31d1a1f080c1e72122bca181e/systole/tests/frames.py)
+
+**[Dango Engine](https://github.com/ChangmenC/dango-engine)**
+
+作者四对单次筛选记录 token 452,520→317,930、制作 3026→1375 秒；引擎中途改进并复用美术，排除引擎研发，平台失败重跑计入时约省 22%，庭院只 17% 且调用更多。历史 4007→369 draw 同时切换合批与录制，原始 GPU trace 无；500 方块慢 CPU 137→124 FPS 反例。静帧一致非运动一致。固定 test/many.test.js 有合批回归及明确例外；精确 CI 52799476652 仅 light。MIT 主代码，第三方权利独立。未浏览器运行、游戏、截图、benchmark 或模型调用。
+
+标签: `Three.js` · `Rapier` · `Playtest verification`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/ChangmenC/dango-engine/tree/da84e012a927b67039a0248096f137d86cabcb0e) · [Pinned code license](https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/LICENSE) · [Pinned author documentation](https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/README.md) · [Pinned method or test source](https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/docs/benchmarks.md) · [Pinned method or test source](https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/test/many.test.js) · [Exact author workflow result (not independently run)](https://github.com/ChangmenC/dango-engine/actions/runs/52799476652) · [Exact author workflow result (not independently run)](https://github.com/ChangmenC/dango-engine/actions/runs/52799463234) · [Exact author workflow result (not independently run)](https://github.com/ChangmenC/dango-engine/actions/runs/52797577074)
 
 **[Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA)**
 
@@ -1686,6 +1721,11 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 | [Godotion](https://github.com/TheSandemon/godotion) · 2026 | Godot 4 动态图形时间线，用于场景节点属性、过渡与游戏 UI 动画。 | 工具与平台 | 美术资产 / 场景 / 运行时 AI |
 | [UI Motion Toolkit](https://github.com/Delaruno20/ui-motion-toolkit) · 2026 | Unity UI Toolkit 的 Timeline 可复用界面动效制作流程。 | 工具与平台 | 美术资产 / 场景 / 运行时 AI |
 | [Scourge Descent · 3D-to-Sprite Asset Pipeline](https://github.com/barissabuncular/game-asset-pipeline) · 2026 | 作者 Godot 项目提取的方向性 3D 渲染精灵及视觉资产 QA 生产参考脚本。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Wet Pixels](https://github.com/DeadInternetStudios/wet-pixels) · 2026 | Godot 及其他虚拟游戏引擎的分层像素画制作与精灵导出工具。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Game Design Tokens](https://github.com/Imeamangryang/GameDesignTokens) · 2026 | 面向智能体的游戏 UI 草图、共享设计令牌及引擎无关实现交接。 | 工具与平台 | 需求规划 / 美术资产 / 测试验证 |
+| [PixelForge](https://github.com/denis-novac/PixelForge) · 2026 | 浏览器像素画与精灵动画编辑器，提供 Aseprite 风格元数据导出及项目校验。 | 工具与平台 | 美术资产 / 测试验证 |
+| [PixelPen](https://github.com/Bytehaven-dev/PixelPen) · 2026 | 离线像素美术与 sprite 动画工作台，提供 Godot/Unity 元数据导出。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Godot-SWFPlayer](https://github.com/Fuyu-791123/Godot-SWFPlayer) · 2026 | Godot 4 限定无脚本 SWF 动画播放器及图集管线。 | 工具与平台 | 美术资产 / 运行时 AI / 测试验证 |
 | [PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp) | 通过 API 和 MCP 生成像素角色、动画及无缝瓦片集的资产工具。 | 工具与平台 | 美术资产 / 场景 |
 | [Cavern](https://github.com/challacade/cavern) · 2026 | 使用 Lua 与 LÖVE2D 制作的完整 2D 冒险游戏，支持浏览器游玩（MIT / CC-BY-NC-ND-4.0）。 | 工具与平台 | 代码开发 / 美术资产 / 运行时 AI / 发布 |
 | [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) · 2026 | 历史悠久的旗舰级开源战术 Roguelike 地牢游戏，支持浏览器/SSH 在线与桌面端（GPLv2+）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
@@ -2097,6 +2137,36 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 作者案例描述无界面 Blender 转换、校准方向性精灵渲染及 Godot 接地、取景和外观检查。作者报告修正最高约 15px 接地误差及 16 套渲染 rig 曝光一致化，未独立验证。脚本明确依赖私有游戏项目，非开箱即用；付费/第三方资产包不可再分发且源素材缺失。固定 push CI 无运行。MIT 仅参考脚本。未联系私有游戏、访问素材/包、玩家记录、媒体，也未执行。
 
 标签: `Blender` · `Godot` · `Sprite conversion QA`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/barissabuncular/game-asset-pipeline/tree/2d14599c702f432af31ce8dea004c43bcde2b12a) · [Pinned code license](https://github.com/barissabuncular/game-asset-pipeline/blob/2d14599c702f432af31ce8dea004c43bcde2b12a/LICENSE) · [Pinned author documentation](https://github.com/barissabuncular/game-asset-pipeline/blob/2d14599c702f432af31ce8dea004c43bcde2b12a/README.md) · [Pinned author supplementary source](https://github.com/barissabuncular/game-asset-pipeline/blob/2d14599c702f432af31ce8dea004c43bcde2b12a/CASE_STUDY.md)
+
+**[Wet Pixels](https://github.com/DeadInternetStudios/wet-pixels)**
+
+固定 0.2.0 alpha.1 记录可编辑绘制层、像素追踪、修正、精灵导出与 Godot 实时查看器。作者验证包含原方案回归和可重复打包对比，但固定 push CI 无运行，本次未独立测试。7,575 对 451,584 纹素排除了留白、身份图、运行时页和场景其他部分；实验性深度层需集显测试，调色 ramp 可能闪烁。MIT 软件/文档；工作室图片、预览与品牌独立，未采用。未获取运行时、原生包、艺术素材或媒体。
+
+标签: `Pixel art` · `Godot` · `Sprite animation`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/DeadInternetStudios/wet-pixels/tree/43d41088d260bf9024a34468a14c3b249dafde9c) · [Pinned code license](https://github.com/DeadInternetStudios/wet-pixels/blob/43d41088d260bf9024a34468a14c3b249dafde9c/LICENSE) · [Pinned author documentation](https://github.com/DeadInternetStudios/wet-pixels/blob/43d41088d260bf9024a34468a14c3b249dafde9c/README.md) · [Pinned alpha.md](https://github.com/DeadInternetStudios/wet-pixels/blob/43d41088d260bf9024a34468a14c3b249dafde9c/docs/alpha.md) · [Pinned VERIFY.md](https://github.com/DeadInternetStudios/wet-pixels/blob/43d41088d260bf9024a34468a14c3b249dafde9c/VERIFY.md) · [Pinned NOTICE.md](https://github.com/DeadInternetStudios/wet-pixels/blob/43d41088d260bf9024a34468a14c3b249dafde9c/NOTICE.md)
+
+**[Game Design Tokens](https://github.com/Imeamangryang/GameDesignTokens)**
+
+作者描述令牌驱动 HTML 草图、反馈和 51 种界面类型，非游戏引擎导出器。固定作者 CI 52689171585 通过 build、studio 类型检查、Vitest、registry 校验/同步和 studio build；明确跳过 Electron 二进制，未证明真人试玩或实际视觉保真。MIT 源码，生成或用户提供的艺术及其他资产权利独立。未取得设计文件、音频、模型服务，未安装或执行。
+
+标签: `UI authoring` · `Design tokens` · `Agent handoff`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/Imeamangryang/GameDesignTokens/tree/9eb9d7c760c5e68c6fde601907bd88e66d0d6712) · [Pinned code license](https://github.com/Imeamangryang/GameDesignTokens/blob/9eb9d7c760c5e68c6fde601907bd88e66d0d6712/LICENSE) · [Pinned author documentation](https://github.com/Imeamangryang/GameDesignTokens/blob/9eb9d7c760c5e68c6fde601907bd88e66d0d6712/README.md) · [Pinned package.json](https://github.com/Imeamangryang/GameDesignTokens/blob/9eb9d7c760c5e68c6fde601907bd88e66d0d6712/package.json) · [Pinned ci.yml](https://github.com/Imeamangryang/GameDesignTokens/blob/9eb9d7c760c5e68c6fde601907bd88e66d0d6712/.github/workflows/ci.yml) · [Exact author CI (not independently run)](https://github.com/Imeamangryang/GameDesignTokens/actions/runs/52689171585)
+
+**[PixelForge](https://github.com/denis-novac/PixelForge)**
+
+实际校验源码检查格式、版本、512×512 尺寸范围、重复 ID 与不安全键。文本长度不是 UTF-8 字节计数，未知导出标签会退回全部帧；有效导入或导出不证明精灵视觉质量或引擎兼容。固定作者 CI 52734650120 build/deploy 通过类型检查、Vitest 和静态构建；无独立浏览器或引擎验证。MIT 原始源码，依赖与艺术资产独立，网络/后端依赖不证明隐私。未获取图片/音频/媒体，不调用服务、构建或运行。
+
+标签: `Pixel art` · `Sprite sheets` · `Animation editor`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/denis-novac/PixelForge/tree/6aaa6b90b6c0a1294d7211e15c967f03a61a2358) · [Pinned code license](https://github.com/denis-novac/PixelForge/blob/6aaa6b90b6c0a1294d7211e15c967f03a61a2358/LICENSE) · [Pinned author documentation](https://github.com/denis-novac/PixelForge/blob/6aaa6b90b6c0a1294d7211e15c967f03a61a2358/README.md) · [Pinned package.json](https://github.com/denis-novac/PixelForge/blob/6aaa6b90b6c0a1294d7211e15c967f03a61a2358/package.json) · [Pinned deploy.yml](https://github.com/denis-novac/PixelForge/blob/6aaa6b90b6c0a1294d7211e15c967f03a61a2358/.github/workflows/deploy.yml) · [Pinned validation.ts](https://github.com/denis-novac/PixelForge/blob/6aaa6b90b6c0a1294d7211e15c967f03a61a2358/src/utils/validation.ts) · [Pinned exporters.ts](https://github.com/denis-novac/PixelForge/blob/6aaa6b90b6c0a1294d7211e15c967f03a61a2358/src/engine/exporters.ts) · [Exact author CI (not independently run)](https://github.com/denis-novac/PixelForge/actions/runs/52734650120)
+
+**[PixelPen](https://github.com/Bytehaven-dev/PixelPen)**
+
+固定作者 CI 52629135989 前端 lint/build/tests、Rust lint/tests 成功；release 52629136171 四 jobs 包含平台 bundle、前端/Rust 测试和发布验证通过，平台条件步骤有跳过。非 Godot/Unity 游戏运行或 AI 生产质量。README 描述逐帧 pivot、事件、挂点、判定框；编辑器与引擎插件权利不同：GPL-3.0-only 主程序、Godot/Unity 插件独立 MIT，指南 CC BY-SA 4.0，作者示例 CC BY 4.0。额外本地回归输入与 browser/engine 验收另跑，非精确 CI 已验证。未取发布包、美术资产、运行代理、安装或执行。
+
+标签: `Pixel art` · `Sprite animation` · `Godot and Unity`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/Bytehaven-dev/PixelPen/tree/eca10b516f3228d6355789c7ef9a11dad3cbdb0d) · [Pinned code license](https://github.com/Bytehaven-dev/PixelPen/blob/eca10b516f3228d6355789c7ef9a11dad3cbdb0d/LICENSE) · [Pinned author documentation](https://github.com/Bytehaven-dev/PixelPen/blob/eca10b516f3228d6355789c7ef9a11dad3cbdb0d/README.md) · [Pinned method or test source](https://github.com/Bytehaven-dev/PixelPen/blob/eca10b516f3228d6355789c7ef9a11dad3cbdb0d/.github/workflows/release.yml) · [Pinned method or test source](https://github.com/Bytehaven-dev/PixelPen/blob/eca10b516f3228d6355789c7ef9a11dad3cbdb0d/plugins/godot/addons/pixelpen_runtime/LICENSE.md) · [Pinned method or test source](https://github.com/Bytehaven-dev/PixelPen/blob/eca10b516f3228d6355789c7ef9a11dad3cbdb0d/plugins/unity/com.pixelpen.importer/LICENSE.md) · [Exact author workflow result (not independently run)](https://github.com/Bytehaven-dev/PixelPen/actions/runs/52629136171) · [Exact author workflow result (not independently run)](https://github.com/Bytehaven-dev/PixelPen/actions/runs/52629135989)
+
+**[Godot-SWFPlayer](https://github.com/Fuyu-791123/Godot-SWFPlayer)**
+
+作者仅支持可信 FWS/CWS 子集，不执行 ActionScript，不支持文本、音频、完整 Flash/AIR；作者 Windows Godot 4.7.2 桌面测试范围。固定离线 inspector 校验大小、压缩 EOF、嵌套/tag 限额，未识别脚本 tag 标 inconclusive，非安全保证或渲染 PASS。作者测试指南分隔无头接口/计时/边界与图形验证，记 Ruffle 参考边缘动画差异。MIT 代码不授权外部 SWF。精确头 push CI 空，未取得 SWF 二进制、受保护动画、媒体或音频，也未执行引擎。
+
+标签: `Godot` · `Animation import` · `Sprite atlas`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/Fuyu-791123/Godot-SWFPlayer/tree/f329e01b777ec1abdd9ed60b289e6cd90a07c308) · [Pinned code license](https://github.com/Fuyu-791123/Godot-SWFPlayer/blob/f329e01b777ec1abdd9ed60b289e6cd90a07c308/LICENSE) · [Pinned author documentation](https://github.com/Fuyu-791123/Godot-SWFPlayer/blob/f329e01b777ec1abdd9ed60b289e6cd90a07c308/README.md) · [Pinned method or test source](https://github.com/Fuyu-791123/Godot-SWFPlayer/blob/f329e01b777ec1abdd9ed60b289e6cd90a07c308/docs/TESTING.md) · [Pinned method or test source](https://github.com/Fuyu-791123/Godot-SWFPlayer/blob/f329e01b777ec1abdd9ed60b289e6cd90a07c308/tools/inspect_swf.py)
 
 **[PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp)**
 
@@ -5328,6 +5398,9 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [Asset Factory · Blender-to-Godot](https://github.com/pnteja14/asset-factory) · 2026 | 通用化本地管线，用于清理游戏道具网格、生成 LOD 并制作 Godot 场景。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Game Ready One-Click](https://github.com/Mavorklith/Game-Ready-One-Click) · 2026 | Blender 侧边栏工作流，用于静态游戏网格技术准备和审查。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Scene Tools](https://github.com/fstxz/scene_tools) · 2026 | Godot 4.5+ 编辑器中以 PackedScene 组装虚拟 3D 关卡的放置工具。 | 工具与平台 | 场景 / 美术资产 |
+| [Blender to Unity FBX](https://github.com/jbcom/blender-unity-fbx) · 2026 | Blender 静态集合 FBX 导出及 Unity 导入检查，明确资产交接规则。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [HairFlow NPR](https://github.com/silkkk0812-ops/HairFlow-NPR) · 2026 | Blender 程序化风格化头发 UV、shader、预设校验和恢复流程。 | 工具与平台 | 美术资产 / 测试验证 |
+| [Stylized 2D-to-3D FBX Pipeline](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx) · 2026 | 程序化 Blender FBX 工作流，空白场景重导与外链贴图检查。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -5936,6 +6009,24 @@ Hoork 固定插件 0.3.2。作者描述 Godot 4 中可定制块类型、声明�
 作者说明贴面、吸附、多选、随机变换及区域填充；现阶段仅放置素材，不是玩法生成或自动关卡验证。固定推送 CI 无运行，未独立操作编辑器。MIT 文本未写版权人，按 fstxz 作者账号署名，不推断法律身份。作者截图中 KayKit City Builder Bits 并不随插件提供，资产权利独立。未取得截图、素材或运行。
 
 标签: `Godot` · `Level editing` · `Asset placement`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/fstxz/scene_tools/tree/03800bf2c68bd2c49e4502bba52a835e0db05f04) · [Pinned code license](https://github.com/fstxz/scene_tools/blob/03800bf2c68bd2c49e4502bba52a835e0db05f04/LICENSE.txt) · [Pinned author documentation](https://github.com/fstxz/scene_tools/blob/03800bf2c68bd2c49e4502bba52a835e0db05f04/README.md)
+
+**[Blender to Unity FBX](https://github.com/jbcom/blender-unity-fbx)**
+
+固定 0.1.0 CLI 检查项目相对资产路径、临时导出非空、替换目标及 Unity meta 后再移动产物。非空 FBX 不证明几何有效或材质/动画一致；仅静态网格，Unity 管理导入器/材质覆盖/prefab。固定作者 CI 52058229268 通过 Node 测试和 npm 打包 dry-run，未测试 Blender 或运行中的 Unity Editor。MIT 源码；Blender/Unity 与资产独立。未取得项目、资产、原生引擎或包，未执行。
+
+标签: `Blender` · `Unity` · `FBX handoff`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/jbcom/blender-unity-fbx/tree/750a8f8d8319cf75af0b17a63ff1494d9e85067f) · [Pinned code license](https://github.com/jbcom/blender-unity-fbx/blob/750a8f8d8319cf75af0b17a63ff1494d9e85067f/LICENSE) · [Pinned author documentation](https://github.com/jbcom/blender-unity-fbx/blob/750a8f8d8319cf75af0b17a63ff1494d9e85067f/README.md) · [Pinned package.json](https://github.com/jbcom/blender-unity-fbx/blob/750a8f8d8319cf75af0b17a63ff1494d9e85067f/package.json) · [Pinned ci.yml](https://github.com/jbcom/blender-unity-fbx/blob/750a8f8d8319cf75af0b17a63ff1494d9e85067f/.github/workflows/ci.yml) · [Pinned blender-unity-fbx.mjs](https://github.com/jbcom/blender-unity-fbx/blob/750a8f8d8319cf75af0b17a63ff1494d9e85067f/bin/blender-unity-fbx.mjs) · [Exact author CI (not independently run)](https://github.com/jbcom/blender-unity-fbx/actions/runs/52058229268)
+
+**[HairFlow NPR](https://github.com/silkkk0812-ops/HairFlow-NPR)**
+
+作者稳定 v1.0.0、beta v1.1.0-beta.3，目前仅 Windows x64 Blender 5.1；SciPy wheel 不在源仓，其他宿主未验。固定 smoke.py 使用合成球和网格，断言 UV-only 保留 active UV、预设回环、非法 JSON 字段拒绝、restore 清材质、缺材质操作取消。只是测试源码，非执行证明，不确立复杂头发 seam、拓扑、rig 或跨引擎 shader 一致。根 GPLv3 条款及 README 明确 GPL-3.0-or-later，依赖/参考素材条款另计。精确头 push CI 空。未安装、取模型、图片或运行原生。
+
+标签: `Blender` · `Procedural shader` · `UV diagnostics`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/silkkk0812-ops/HairFlow-NPR/tree/365510dfb5c8fa775dac1b220bcb4fc6fa623983) · [Pinned code license](https://github.com/silkkk0812-ops/HairFlow-NPR/blob/365510dfb5c8fa775dac1b220bcb4fc6fa623983/LICENSE) · [Pinned author documentation](https://github.com/silkkk0812-ops/HairFlow-NPR/blob/365510dfb5c8fa775dac1b220bcb4fc6fa623983/README.md) · [Pinned method or test source](https://github.com/silkkk0812-ops/HairFlow-NPR/blob/365510dfb5c8fa775dac1b220bcb4fc6fa623983/tests/smoke.py)
+
+**[Stylized 2D-to-3D FBX Pipeline](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx)**
+
+固定 verify_fbx_qc.py 拒绝空 FBX 目录，每文件空白 factory scene 重导、计网格/面/边界、检查 FILE 图片路径并渲染固定影棚；已引用外链缺失最终报错。zero missing 不证明期望贴图存在、UV/PBR 语义、视觉一致、动画或跨引擎可用。可选 HDRI 缺失回退环境，第三方贴图及原画权利独立。作者另述可选视觉/API 步骤，未验证端到端离线。精确 push CI 空；示例为作者声明。MIT 代码，未访问模型、纹理、参考画、FBX、Blender 或 AI 服务。
+
+标签: `Blender` · `FBX export` · `Asset QA`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx/tree/510af9a0139e33f7d60b7b3466ad59cefbda0333) · [Pinned code license](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx/blob/510af9a0139e33f7d60b7b3466ad59cefbda0333/LICENSE) · [Pinned author documentation](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx/blob/510af9a0139e33f7d60b7b3466ad59cefbda0333/README.md) · [Pinned method or test source](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx/blob/510af9a0139e33f7d60b7b3466ad59cefbda0333/scripts/verify_fbx_qc.py)
 
 **[Blender](https://github.com/blender/blender)**
 

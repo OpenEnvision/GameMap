@@ -44,6 +44,11 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "ikigai-engine-jcity",
           "syndra-engine-erfanmo",
           "strada-engine-anthony-sv",
+          "reify-agent-engine",
+          "runback-agent-engine",
+          "overclock-js-cookiebubba",
+          "systole-agent-engine",
+          "dango-engine-changmenc",
         ],
       },
       {
@@ -180,6 +185,10 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "animated-primitive-2d",
           "godot-aseprite-wizard-vinicius",
           "scourge-descent-asset-pipeline-barissabuncular",
+          "wet-pixels-dead-internet-studios",
+          "pixelforge-denis-novac",
+          "pixelpen-bytehaven-dev",
+          "godot-swfplayer-fuyu",
         ],
         check:
           "Loop the walk cycle in both directions. Watch for sliding feet and a jump between the last and first frames.",
@@ -211,6 +220,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "unity-animationui-dhafinfawwaz",
           "godotion-thesandemon",
           "ui-motion-toolkit-delaruno20",
+          "game-design-tokens-imeamangryang",
         ],
         check:
           "Test the longest translated label and a changing score at two UI scales. Check missing glyphs and nine-slice corners.",
@@ -349,6 +359,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "vfx-texture-lab-pudinkiller",
           "nexus-vertex-painter-undomick",
           "tao-scene-debug-viewer-maxartz15",
+          "hairflow-npr-blender",
         ],
         check:
           "Compare the baked normal map under a moving light in both tools. Verify color space and metallic and roughness channels.",
@@ -477,6 +488,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "meshsmith-tiago-xavier-braga",
           "usd-gamebake-iamgeowat",
           "asset-factory-pnteja14",
+          "blender-unity-fbx-jbcom",
+          "stylized-2d-to-3d-fbx-awen",
         ],
         check:
           "Reimport the exported file in a clean project. Check units, textures, animation names and playback speed.",
