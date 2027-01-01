@@ -49,6 +49,9 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "overclock-js-cookiebubba",
           "systole-agent-engine",
           "dango-engine-changmenc",
+          "virtual-engine-vatansevdimeren",
+          "gml-for-godot-trashbash",
+          "b2d-bjarneo",
         ],
       },
       {
@@ -189,6 +192,9 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "pixelforge-denis-novac",
           "pixelpen-bytehaven-dev",
           "godot-swfplayer-fuyu",
+          "platelet-corasan",
+          "krita-mcp-animator-keemyhas",
+          "spriteproof-amaduescs",
         ],
         check:
           "Loop the walk cycle in both directions. Watch for sliding feet and a jump between the last and first frames.",
@@ -206,6 +212,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "wored-matsukari",
           "tilemason-xeehho",
           "blobsmith-autotile-wirer-leobaray",
+          "tileforge-oncilla",
         ],
         check:
           "Walk across tile seams and into corners. Toggle collision outlines to find invisible ledges and gaps.",
@@ -325,6 +332,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "vfx-mesh-lab-pudinkiller",
           "ghost-3d-kit-ghostchatdev",
           "game-ready-one-click-mavorklith",
+          "windtree-michalogene",
+          "artifactgen-nikhilverma",
         ],
         check:
           "Inspect the silhouette at the gameplay camera distance. Apply scale and confirm the pivot before export.",
@@ -360,6 +369,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "nexus-vertex-painter-undomick",
           "tao-scene-debug-viewer-maxartz15",
           "hairflow-npr-blender",
+          "textura-fabian-becker",
+          "matforge-mcp-poogni",
         ],
         check:
           "Compare the baked normal map under a moving light in both tools. Verify color space and metallic and roughness channels.",
@@ -450,6 +461,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "unreal-niagara-ribbon-trail",
           "tsubunova-haruki",
           "godot-ghostmesh-greatsambino",
+          "godot-vfx-remix-948245132",
         ],
         check:
           "Spawn the effect repeatedly at the edge of the camera. Check bounds, culling and GPU frame time.",
@@ -490,6 +502,10 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "asset-factory-pnteja14",
           "blender-unity-fbx-jbcom",
           "stylized-2d-to-3d-fbx-awen",
+          "ue2unity-richenberg",
+          "ropix-assets-ropix-engine",
+          "gameasset-flow-dxd99234",
+          "hbridge-buap",
         ],
         check:
           "Reimport the exported file in a clean project. Check units, textures, animation names and playback speed.",
@@ -505,6 +521,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "gltfpack",
           "ktx-software",
           "unity-nanomesh-liyonghelpme",
+          "meshbudgeteer-modexter349",
+          "meshpilot-obj-preflight",
         ],
         check:
           "Follow the same camera path on the target device. Compare download size, texture memory and frame time, and inspect LOD transitions.",
@@ -517,6 +535,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "ktx-software",
           "godot-blender-gltf-import",
           "gltf-blender-io",
+          "3d-asset-inspector-phumwiwat",
         ],
         check:
           "Run the validator on the final file. Resolve errors, inspect warnings and load it in the target runtime to test decoder support.",

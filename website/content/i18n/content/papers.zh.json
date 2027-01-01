@@ -2620,5 +2620,257 @@
       "布料动画",
       "数值验证"
     ]
+  },
+  "paper:paper-arxiv-2612-46738": {
+    "description": "评估共享交互游戏世界中的协作建造及协调。",
+    "classification": "作者使用 71 个 Minecraft 派生 blueprint（1766–31626 目标方块）及另 120 小型训练任务。BHR 正确方块与 VHR 五视角投影材质匹配非通用通关。两 GPT-6.2 Sol builder 均值 BHR 10.78%、VHR 10.00%。4/8 builder 比较 213 个匹配 model-blueprint pairs，两小时截止大团队更差，等轮数 VHR 提升但 BHR 无明显增益；消息挤占是轨迹诊断非普遍因果。图1为示意非实际计数。链接项目元数据访问失败，未确认实现仓库。原游戏/蓝图权利独立；未取专有内容、轨迹、模型、数据、服务或运行游戏。",
+    "topics": [
+      "多代理协作",
+      "长时序游戏基准",
+      "最终状态验证"
+    ]
+  },
+  "paper:paper-arxiv-2612-44595": {
+    "description": "在有限反应预算下评测循环视觉游戏控制器。",
+    "classification": "作者评 20 GameDojo 游戏/120 场景，单 GPU 1B 每步 141.9ms、easy 实时完成 41.7%；非完整游戏渲染时延。独立 GTA V 100 任务，训练约 80 小时游戏资料得 31%，zero-shot Qwen3.8-Max 16%，训练制度不同。压缩动作集合舍少数组合，200ms chunk 丢内部方向变化，跨 decision 清循环状态，高置信锁定不可撤回，纯离线模仿可累积误差。未确认公开作者源。仅虚构游戏评估，未获取或运行游戏资产、数据、模型、可执行文件或媒体。",
+    "topics": [
+      "视觉游戏代理",
+      "反应预算",
+      "闭环评估"
+    ]
+  },
+  "paper:paper-arxiv-2612-47147": {
+    "description": "用可编辑像素程序直接生成帧序列的代码优先方法。",
+    "classification": "作者评九个基准；虚拟视觉动力学表 1 GPT-6.2 Sol pixel programming 前两指标 52.71/69.52，受控 Blender 42.36/45.96，但带标记 baseline 省略 frame-zero 保真门，非完全同协议。首个有效 draft 对修订后，汇总改善有限、另增作者报告成本；纯文本真实感落后 diffusion。可见帧序列非交互世界或已核物理仿真。精确作者 repo Apache-2.0，描述示例程序并明确完整 framework/evaluation harness 后续发布；未执行或验证完整实现。未取示例代码、视频、数据、模型或服务执行，仅论文/引用。",
+    "topics": [
+      "程序化像素",
+      "视觉世界建模",
+      "动画验证"
+    ]
+  },
+  "paper:paper-arxiv-2612-44383": {
+    "description": "针对代码生成动态图形及受控视觉适配的清单式诊断。",
+    "classification": "作者报告 137 静音动画片、411 任务、16923 检查（11374 唯一）跨三对齐层；最强严格维度 59.1。95.9% 一致为 40 片内部盲审非通用评审可靠性。离线 CPU 六小时和无声音界定范围，非游戏交互。固定 sanitizer 删除非 allowlist 顶层字段并拒绝缺 id/check，允许自由文本仍需审查，不能保证全部信息泄漏防护。根 Apache-2.0 代码，README 数据 CC BY-NC 4.0 学术用途，论文 ethics 更宽称非商业评估发布，不建议整体商用。精确 push CI 空。未取实际片段、清单、答案、数据、模型、沙箱或运行。",
+    "topics": [
+      "程序化动画",
+      "视觉清单验证",
+      "运动适配"
+    ]
+  },
+  "paper:paper-arxiv-2612-44502": {
+    "description": "动态 Gaussian 表示的轨迹编码以缩减场景存储体积。",
+    "classification": "作者 N3V 六场景，level1 1.59→.99MB、PSNR27.44→27.27，level6 13.86→7.40MB、30.05→29.61。是压缩 bitstream 大小与同渲染器 FPS，非整包下载、解码时延或交互游戏性能。固定 codebook 密集场景饱和，均匀关键帧低效、轨迹独立压缩。仅发布 N3V，Technicolor 配置/模型待。固定 verify_paper_numbers.py 读取归档均值和 bitstream 大小，复算比率非图像、渲染或独立准确性。根 CC BY-NC4.0 上游派生代码，不建议商用，第三方条款独立。精确 push CI 空，未取 bitstream、模型、数据或运行。",
+    "topics": [
+      "动态场景表示",
+      "Gaussian 压缩",
+      "率失真权衡"
+    ]
+  },
+  "paper:paper-arxiv-2612-40857": {
+    "description": "容量预算下对异构图元自适应分配的 3D 场景重建。",
+    "classification": "作者评三场景基准。Mip-NeRF360 1M 设定 28.770 PSNR、185MB，ImprovedGS 28.513、420MB；但渲染 12.7ms 对更快 7.8ms，非普遍更快。无约束 Tanks & Temples 24.595 PSNR 低于 3DGS-MCMC 24.665，LPIPS 更低。训练时间不含预计算，手工路由可误判镜面区域；三角形单类消融落后原基线部分因容量。静态辐射重建非可编辑碰撞就绪游戏网格或整帧游戏运行。作者项目明确 Code soon，仅论文，未确认实现发布。未取场景数据/渲染/媒体或执行。",
+    "topics": [
+      "场景重建",
+      "混合图元",
+      "渲染开销"
+    ]
+  },
+  "paper:paper-arxiv-2612-05606": {
+    "description": "对生成网格顶点与连接关系的几何引导修复。",
+    "classification": "作者两组各 300 生成网格共享参考资产且训练留出，非 600 独立资产。TaoFlowForge 输出 Hausdorff 误差少 18.7%、归一 Euler 少 29.3%；MeshFlow Euler 仅少 3.9%。MeshFix Euler 更低但几何更差，拓扑单项指标不足。局部占用 cell 不推断整体缺件，LATO.2 输出非流形边减少仍留轮廓畸变。作者项目直接不可访问，未独立确认实现。未取模型、数据、网格、媒体或执行。",
+    "topics": [
+      "网格拓扑",
+      "资产修复",
+      "几何质量"
+    ]
+  },
+  "paper:paper-arxiv-2612-10443": {
+    "description": "固定骨架与 LBS 运行方式的无训练蒙皮权重优化。",
+    "classification": "作者 Balanced-102 中 98 个有效 UniRig 初始 rig，非通用骨架修复；92 全正改善为固定 inventory 断言。20 资产 SkinCells 对比中归一 median 较低但配对 p=.177–.812，无显著优势，50 对 1500 steps 非同迭代。Volumetric BBW 审计 98 中 6 有效、63 明确失败、29 无终态，不能称 92 失败。固定骨架问题仍在，几何误差非美术品质且无感知人评。固定 MIT source test_public_api.py 小合成网格验证有限归一权重和 identity pose，test_release_scope 检查代码/记录 inventory 非复算。精确 push CI 空；第三方 rig、数据和预测器条款独立。未取人体资产、动作数据、模型或运行。",
+    "topics": [
+      "蒙皮权重",
+      "骨架修复",
+      "运动质量"
+    ]
+  },
+  "paper:paper-arxiv-2612-14255": {
+    "description": "带显式 edge loop 约束及替代导向场的四边形重网格。",
+    "classification": "作者 101 artist meshes，参考 edge loop 恢复 36.0%，AutoRemesher 26.0%、CrossLift 11.8%；同 AutoRemesher field 34.5%，artist field 44.4%，非保证全部语义 loops。58 对称网格消融 30→33% loop 但 CD 2.00→2.55 更差。作者约90秒离线。固定 default.yaml 有 collar 候选抛弃、对称容差、覆盖精化、curvature_share 默认0需另配；不是全任务硬时限或全输入保证。Apache2 源及 AutoRemesher/libQEx/CrossLift、艺术资产/rig/动作许可独立（作者注明 Mixamo 分发限制）。精确 push CI 空；未取网格/骨架/数据、调用服务或执行。",
+    "topics": [
+      "四边形重网格",
+      "边环",
+      "动画拓扑"
+    ]
+  },
+  "paper:paper-arxiv-2612-16189": {
+    "description": "对虚拟布料 rollout 初期浅交叉施加惩罚的学习式仿真。",
+    "classification": "v2 作者评测 SENC 四留出序列，每类服装 2175 帧。EPIC 每帧相交对 1.48/2.31/.526（T恤/长裙/连衣裙），SENC 61.2/24.8/14.8；仍相交帧 15.2/6.4/5.5%，非零碰撞。作者明确深层单帧卷入案例峰值穿透能高于 SENC。固定 tools/eval_selfcol.py 原生 SENC volume loss ImportError 可禁用，缺 CGAL 指标 sentinel -1；可选指标缺失非零相交。MIT 核心、可选 GPL CGAL、SMPL/数据条款独立。精确 push CI 空。未取服装、人体/动作数据、checkpoint、包或运行 GPU/native。",
+    "topics": [
+      "神经布料仿真",
+      "自相交 QA",
+      "虚拟角色动画"
+    ]
+  },
+  "paper:paper-arxiv-2612-19929": {
+    "description": "通过路径编辑预渲染角色动作并推断关节旋转。",
+    "classification": "IEEE TVCG 32(7) 7017–7030 正式发表，DOI 10.1109/TVCG.2026.3693253；arXiv accepted manuscript 同作品。作者12新手两任务，pose 任务更快/编辑少但成功差异 p=.125；全局路径更多目标 p=.066、编辑数 p=.459，非普遍优势。作者 RTX3070/CPU viewer 约58fps、16ms反馈，前后1秒路径上下文，预渲染可编辑动作非实时玩家响应。MIT 源码与作者非商业科研 checkpoint、LaFAN1 CC BY-NC-ND 独立。精确 push CI 空；未取 checkpoint、人体动作/资产、数据、视频或运行。",
+    "topics": [
+      "角色路径编辑",
+      "约束驱动动画",
+      "交互式制作"
+    ]
+  },
+  "paper:paper-arxiv-2612-12511": {
+    "description": "通过可微代理由目标渲染恢复可编辑游戏引擎原生灯光。",
+    "classification": "作者测制作中 Unity 游戏 4 场景8视角，原生灯光真值和 AI 编辑目标。已知灯光均 agreement .915，GPT-6 Astra 每视角单次 .692；生成目标无灯光真值。每视角一次 proxy capture 均8.1秒，已知优化64秒、生成92秒；代理30min cap 及 token/cost 估计为作者设定非通用节省。重绘边缘和锐利地面反射无法仅靠灯还原；无位移对齐分 .92→.89。单游戏、固定几何及视角，无盲评美术偏好或完整游戏视觉质量保证。未确认作者源码，不取场景、图片或调用渲染、服务、工具、引擎。",
+    "topics": [
+      "引擎原生灯光",
+      "逆渲染",
+      "视觉创作 QA"
+    ]
+  },
+  "paper:paper-arxiv-2612-08726": {
+    "description": "以代理与测量工具估计虚拟房间可编辑光源及材质的工作流。",
+    "classification": "作者课程项目四合成室内、每132渲染视角、已知网格相机，新灯光 PSNR30.47 对无工具同代理23.78 和数值基线22.98；IRIS 8-bit、FIPT HDR 输入不同。未评真实照片。54 metal facts 中37支持、6不确定、11矛盾，2已知错误仍保留。作者 RTX A6000 最大房间拟合约31GB，离线。固定 smoke_api.py 用真实 API 配 fake tool server、检查 log 字符串与文件存在，非物理/渲染正确。MIT 代码，外部场景、依赖条款独立；精确 push CI 空。未取实际房间、照片、数据、代理、keys、模型或执行引擎/API。",
+    "topics": [
+      "灯光及材质",
+      "代理工具设计",
+      "视觉来源"
+    ]
+  },
+  "paper:paper-arxiv-2612-25265": {
+    "description": "反演 PBR 表面属性，用于持久化可编辑材质分组。",
+    "classification": "作者在共享 UV 网格估计基础色/金属度/粗糙度，预先分组后单击查表。3个预备资产，各16试验，留出视图单击 IoU 95.78–99.29%；1.56–1.72ms 点击至 mask 不含重建/分组。gnome/hot dog 刷子种子基线97.79/97.48，高于本法97.03/95.78，非全面优胜。固定校准静物/照明、几何固定与反演歧义；组可能误合并/拆分并产生远处误编辑，只支持不透明各向同性。未发现官方实现，作者称补充网页 demo，未核/运行。",
+    "topics": [
+      "材质编辑",
+      "PBR",
+      "资产重建"
+    ]
+  },
+  "paper:paper-arxiv-2612-21794": {
+    "description": "耦合线条与填色结构，生成可编辑二维矢量美术。",
+    "classification": "作者以共享轮廓、端点绑定、区域包含连接曲线，可微渲染优化。测试128文字（52简单/76复杂）及128合成参考（64/64），非游戏UI或真实美术流程评价。64 path预算复杂文本 SigLIP15.13、自交.03%；无预算 VTracer 图像保真更强但649.4路径，128 path简单图 LayerVec SSIM .945 高于 CelVec .912，非全面优胜。消融出现裂缝、线脱离、填色溢出；编辑仅定性。未核官方实现或独立复现。",
+    "topics": [
+      "矢量资产",
+      "可编辑美术",
+      "结构约束"
+    ]
+  },
+  "paper:paper-arxiv-2612-12680": {
+    "description": "在屏幕空间用残差滤波减少高斯 splat 场景渲染伪影。",
+    "classification": "作者 U-Net 使用深度/各向异性熵处理针状伪影；>100合成 Blender 训练场景，8测试场景按图像而非等场景加权。RTX4090 神经步骤1.507/2.949ms（800×800/1920×1080），含附加图的额外开销1.55/3.09ms，非总渲染或游戏帧时。部分 LPIPS 反例（3DGS drum .265→.271）；真实场景放大参考并非实拍近景真值。糟糕重建难恢复，无显式跨视角约束。未核作者源码发布或独立运行。",
+    "topics": [
+      "高斯泼溅",
+      "抗锯齿",
+      "场景渲染"
+    ]
+  },
+  "paper:paper-arxiv-2612-15910": {
+    "description": "从栅格输入学习可编辑 SVG 层和轮廓结构。",
+    "classification": "作者 flow 学习有序轮廓占用与片段，组装为可编辑描边/填色。预处理 SVG-Stack 训练130万/验证6.9万/测试3740。表1只对有效输出及各指标适用分母统计，success另计；VTracer 前景IoU96.79 高于 StruC95.91，非全指标最优。片段连错可在几何保留时产生大填色错误；可选graph cut无全局最优保证，morph须同构拓扑。作者项目称代码待批准，未确认实现发布。论文限制性许可，未取资产模型数据或运行。",
+    "topics": [
+      "SVG生成",
+      "层结构",
+      "资产可编辑性"
+    ]
+  },
+  "paper:paper-arxiv-2612-20533": {
+    "description": "规则缝合体素 Bézier 曲面，重建水密资产。",
+    "classification": "作者先 NeRF 体素架构，规则转连续曲面片，再优化控制点/纹理。7个合成物体各100训练/验证/测试视角及3个选定Myles深度物体；非大量真实游戏资产。作者 RTX3080 表4训练4.42分钟、修改版ExMesh*15.36分钟，硬件/任务有限。水密非材质或物理正确，超参敏感、不原生支持开口/无界场景，unlit 非完整PBR。未发现官方实现，未获取资产数据或运行。",
+    "topics": [
+      "网格重建",
+      "水密拓扑",
+      "资产校验"
+    ]
+  },
+  "paper:paper-arxiv-2612-30011": {
+    "description": "以抽样渲染增益门禁选择性扩展4D高斯外观容量。",
+    "classification": "作者 v2 N3DV 同7k迭代/骨干 +0.86dB、6.4%非DC行活跃、体积小4.8×、3387 FPS；渲染器非游戏FPS。README新版3422 FPS单列，不假定parity。两个互斥观测验证集合非全场景/运动几何oracle；D-NeRF单目仍漂浮，损失降低不修几何。源码有可选跳verification及多gate模式，CPU rollback测试查参数/优化器状态，非渲染parity。精确CI未返回；12/26 Apache2源码、v1分支独立，其他rasterizer/data/weights权利独立，未取模型数据媒体或运行。",
+    "topics": [
+      "4D高斯",
+      "动态渲染",
+      "容量验证"
+    ]
+  },
+  "paper:paper-arxiv-2612-31944": {
+    "description": "稀疏循环预测与持续接触修正的毛发模拟。",
+    "classification": "作者论文12万strand/8预测点，两角色两快速动作，组合修正余2深穿、杆模型参考平均26.80mm，RTX4090 1252updates/s含密集输出非游戏渲染；位移83.3%参考低于先前87%。公开f0be605是不同程序checkpoint及4clip×60step，默认ears 988updates/s/10.20mm，同6.25mm网格深于4mm采样点0不证明无线段穿插；重复计时非独立动作，参考共用collision field。CPU artifact检查/GPU条件测试，精确push CI未返回。公开Apache2源码及作者声明程序权重，论文角色/权重未发。未取模型数据媒体或执行。",
+    "topics": [
+      "毛发模拟",
+      "接触修正",
+      "动画运行时"
+    ]
+  },
+  "paper:paper-arxiv-2612-33031": {
+    "description": "面优先美术网格生成与受限 half-edge 缝合。",
+    "classification": "作者 Toys4K 点云生成非流形边比例0对MeshFlow11.50%；RTX5090 batch1在已测>1万面范围输入至网格约15秒，非渲染。200真值扰动triangle soup消融的匹配P/R与生成网格不同。源码评估可限制共有输出IDs，大网格跳过精确自交；未核不等于零缺陷。拓扑约束非水密/绑定适用或视觉保证。官方MIT源码，第三方实现与权重数据权益独立；精确push CI未返回；未运行或取模型数据资产媒体。",
+    "topics": [
+      "网格生成",
+      "拓扑约束",
+      "资产QA"
+    ]
+  },
+  "paper:paper-arxiv-2612-32745": {
+    "description": "持久几何锚点约束，用于重建场景漂移评价。",
+    "classification": "作者7 DTU场景4万步：自由坐标增0.65dB但中心支撑误差+75%、提取网格误差+22%；0.10mm容差换12% PSNR增益/2%支撑代价。证书针对冻结法线下锚点切平面，非真实世界表面；坏锚点仍保留。Tanks/Temples锁定recall12.3% precision50.6%；Mip-NeRF360全视角COLMAP属transductive非严格NVS，Courthouse验证失败、Kitchen/Caterpillar不完整。MIT自有源码runner CPU测试路径/分割/dry-run无写入，非GPU重建；后端数据独立条款，精确push CI未返回，未取模型数据场景资产或执行。",
+    "topics": [
+      "高斯重建",
+      "几何容差",
+      "质量核验"
+    ]
+  },
+  "paper:paper-arxiv-2612-17004": {
+    "description": "依据动作回执和配对证据的跨局学习及执行契约。",
+    "classification": "作者 observe/act adapter、revision/session/expiry、派发前保存intent；未决效果unknown，配对规则需匹配completed回执。作者CAIRNFALL封闭起点28/30胜及62归档局/1050步replay，非本次实跑；LavaGap 53留出seed/14布局只重获adapter既有effect标签，非新发现。相同记录hash不保证隐藏状态/RNG相等，单配对非随机因果。论文精确100e0b99 CI47464208551两绿，评分/回放/契约测试非新模型试验。Apache2框架，第三方游戏内容另计；未获取/运行游戏、原生、媒体、数据或provider。",
+    "topics": [
+      "执行回执",
+      "游戏智能体",
+      "配对评测"
+    ]
+  },
+  "paper:paper-arxiv-2612-17023": {
+    "description": "带执行器单独对照的版本化游戏智能体计分及证据边界。",
+    "classification": "伴随benchmark独立仓库/评测：作者离线重算324分，9 learner、81配对起点63改善；harmonic mean9.88→13.81。后验executor-only对照把3.94增益中3.08归执行器、rule0.86 CI[-2.11,4.29]，learner sign-flip p=.0625，非普遍自学习因果。等3次预算短任务双方77/100。作者未重跑批次/逐字节核录制，有provider漂移可能。通用计分源码缺失为未计分、拒重复/超预算成功，dc7ac3cc精确push CI未返回。Apache2自有代码、CC BY4自有文档数据，第三方游戏画面/ROM/音频非项目授权。未获取/执行游戏、录制、数据、媒体或模型。",
+    "topics": [
+      "分数重算",
+      "游戏智能体评测",
+      "因果对照"
+    ]
+  },
+  "paper:paper-arxiv-2612-28679": {
+    "description": "虚构游戏角色的结构化对话状态与持续性评估。",
+    "classification": "作者数据描述20655案例/37虚构NPC/7游戏/21能力；8模型完成2064个24轮持续性测试，边界保持最弱，完整上下文反而可降低某一致性指标，两领先模型区间重叠。英语文本、提供状态非引擎感知/记忆选择/动画或完整NPC系统。文档承认来源各自版权及引用片段、28无偿志愿者与无机构审查，仅聚合；未访问私人数据。所链站点直接不可访问，未核官方实现，未取游戏资产/对话数据/模型、provider或运行。论文CC BY4不授权第三方角色素材。",
+    "topics": [
+      "NPC对话",
+      "状态一致性",
+      "持续性评测"
+    ]
+  },
+  "paper:paper-arxiv-2612-04595": {
+    "description": "采用开发者文档与选择性状态读取的端侧游戏教学助手。",
+    "classification": "作者在Total War: Pharaoh回合部分原型，336题=212 assistance（117知识/54会话/41状态）+124 guardrail。Qwen3-8B Q4_K_M，GPT-5 1–5裁判迭代对齐人为子样本。完整assistance3.42、state2.32与纯语义并列，guardrail反最低3.98对词法4.26，更多上下文诱导貌似可信编造；非通用安全或用户体验。单专有游戏回合部分，非玩家实验/完整玩法或帧延迟。作者C++集成项目说明，未核官方源码，未访问/运行商业代码游戏资产、模型数据媒体。",
+    "topics": [
+      "游戏教学",
+      "状态检索",
+      "对话质量"
+    ]
+  },
+  "paper:paper-arxiv-2612-00888": {
+    "description": "模拟器评测，区分策略组合代理指标与最终游戏进度。",
+    "classification": "作者改社区模拟器采用结构化文本观察，非视觉或原专有游戏；难度12，112有效局（6×17+2×5），合计34清关/1507局内战斗。专家共现权重由446终局记录中的403估计，稀有pair权重0，少于2合格组不计分。关联非因果协同；59个终局目标失败中43无突破，空间代理不能替代完成。未核作者实现，社区模拟器权益独立；不取游戏/资产/真人记录或数据、不运行或现实战术。",
+    "topics": [
+      "游戏智能体评测",
+      "组合指标",
+      "基准设计"
+    ]
+  },
+  "paper:paper-arxiv-2612-20963": {
+    "description": "用紧凑 Blender 语言生成结构化可编辑3D资产程序。",
+    "classification": "作者描述六数据集116151程序，9B 3DCodeBench build99.5%/rigid F1 .475对GPT6.2 Sol .537，能构建非几何或材质正确。单次生成，连通奖励仍错装部件，Sand3D-Bench分布内、CAD仅ID去污染、控制一模型尺度。官方Sand3D语言v1.7.0精确9b1e7c仅相关运行库，作者CI45351101292 bpy5.2套件含USD/IFC、跨新进程fixture确定性，非Dust训练/生成评测。Apache2库、作者发布CC BY-NC4权重、CC BY4数据保留来源许可，不推荐泛商用模型。未取权重数据资产/生成代码或运行。",
+    "topics": [
+      "3D资产代码",
+      "资产验证",
+      "模型评测"
+    ]
   }
 }

@@ -627,6 +627,30 @@
 | Godot-SWFPlayer | Fuyu-791123 | 维护者 | [一手来源](https://github.com/Fuyu-791123/Godot-SWFPlayer/blob/f329e01b777ec1abdd9ed60b289e6cd90a07c308/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Dango Engine | ChangmenC and dango-engine contributors | 维护者 | [一手来源](https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Stylized 2D-to-3D FBX Pipeline | Awen (@AwenAINotes) | 维护者 | [一手来源](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx/blob/510af9a0139e33f7d60b7b3466ad59cefbda0333/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Platelet | Henry Paulino | 维护者 | [一手来源](https://github.com/corasan/platelet/blob/4651b42f5aef2d20d1f08cb2eddeeceb46283e64/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot VFX Remix | 948245132 | 维护者 | [一手来源](https://github.com/948245132/godot-vfx-remix/blob/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| UE2Unity | Richenberg | 维护者 | [一手来源](https://github.com/richenberg/UE2Unity/blob/7116a611e236a7b1702358e2ab0527b29aa8d78a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Virtual Engine | Eren Vatansevdim | 维护者 | [一手来源](https://github.com/vatansevdimeren/Virtual-Engine/blob/82421045a8c315726b57e45ddbef38a74e0f3dde/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Textura | fabian-becker | 维护者 | [一手来源](https://github.com/fabian-becker/textura/blob/44b80c545595da5465d02bed5df0acf30012fab8/LICENSE-MIT) | 仅署名维护者 | 仅显示维护者名称 |
+| Matforge MCP | Poogni | 维护者 | [一手来源](https://github.com/Poogni/matforge-mcp/blob/629ce6d76a6f1c24b25f36494c1747763a401085/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Krita MCP Animator | Synapse | 维护者 | [一手来源](https://github.com/keemyhas/krita-mcp-animator/blob/dbc1e245bac1d9b1fd5b65fa6e9946afb7c5acf6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Ropix Assets | Ropix Studio | 维护者 | [一手来源](https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| 3D Asset Inspector | PHUMWIWAT | 维护者 | [一手来源](https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| SpriteProof | SpriteProof contributors | 维护者 | [一手来源](https://github.com/amaduesCS/SpriteProof/blob/82cb3c4cdad034e95e2564a8519dd29df04a02b4/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| GameAsset-Flow | GameAsset-Flow Contributors | 维护者 | [一手来源](https://github.com/dxd99234-commits/GameAsset-Flow/blob/dc1268480cd0a0f4c89c2eb1f851508e23c86251/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Game Harness | game-harness contributors | 维护者 | [一手来源](https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| playonce | playonce contributors | 维护者 | [一手来源](https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| MeshBudgeteer | MeshBudgeteer contributors | 维护者 | [一手来源](https://github.com/modexter349-dot/MeshBudgeteer/blob/fed45925a15eb9c002b555f29cb3d3ec6a46567f/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| luau-playtest | nequs96 | 维护者 | [一手来源](https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| SceneGuard MCP | ONIONS-X | 维护者 | [一手来源](https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| MeshPilot (OBJ Preflight) | maisamakife1-ai | 维护者 | [一手来源](https://github.com/maisamakife1-ai/obj-preflight/blob/74cd106f4269b8e2604a0ec71e129ff9f001d606/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| TileForge | Oncilla | 维护者 | [一手来源](https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| GML for Godot | TrashBash | 维护者 | [一手来源](https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| WindTree | WindTree contributors | 维护者 | [一手来源](https://github.com/Michalogene/windtree/blob/77c0bdcbd6055b19d450cd71331cb999c9bdec0b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| artifactgen | artifactgen contributors | 维护者 | [一手来源](https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Debrief | kafk3d | 维护者 | [一手来源](https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| HBridge | Buap | 维护者 | [一手来源](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| b2d | Bjarne Oeverli | 维护者 | [一手来源](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3105,3 +3129,99 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Stylized 2D-to-3D FBX Pipeline
 
 按固定一手来源仅署名维护者 Awen (@AwenAINotes)；MIT 适用明确源码范围，依赖和第三方资产权利独立，未采用标志或素材。
+
+### Platelet
+
+按固定一手来源仅署名维护者 Henry Paulino；MIT 适用明确源码范围，宿主、依赖和第三方资产权利独立，未采用标志或素材。
+
+### Godot VFX Remix
+
+按固定一手来源仅署名维护者 948245132；Apache-2.0 (compiler/tools); separate asset licenses 适用明确源码范围，宿主、依赖和第三方资产权利独立，未采用标志或素材。
+
+### UE2Unity
+
+按固定一手来源仅署名维护者 Richenberg；MIT 适用明确源码范围，宿主、依赖和第三方资产权利独立，未采用标志或素材。
+
+### Virtual Engine
+
+按固定一手来源仅署名维护者 Eren Vatansevdim；MIT 适用明确源码范围，宿主、依赖和第三方资产权利独立，未采用标志或素材。
+
+### Textura
+
+按固定一手来源仅署名维护者 fabian-becker；MIT OR Apache-2.0 适用明确源码范围，宿主、依赖和第三方资产权利独立，未采用标志或素材。
+
+### Matforge MCP
+
+按固定一手来源仅署名维护者 Poogni；MIT 适用明确源码范围，宿主、依赖和第三方资产权利独立，未采用标志或素材。
+
+### Krita MCP Animator
+
+按固定一手来源仅署名维护者 Synapse；MIT 适用明确源码范围，宿主、依赖和第三方资产权利独立，未采用标志或素材。
+
+### Ropix Assets
+
+按固定一手来源仅署名维护者 Ropix Studio；MPL-2.0 仅适用于明确代码范围，宿主、依赖与第三方资产权益独立，未采用标志或素材。
+
+### 3D Asset Inspector
+
+按固定一手来源仅署名维护者 PHUMWIWAT；MIT 仅适用于明确代码范围，宿主、依赖与第三方资产权益独立，未采用标志或素材。
+
+### SpriteProof
+
+按固定一手来源仅署名维护者 SpriteProof contributors；MIT 仅适用于明确代码范围，宿主、依赖与第三方资产权益独立，未采用标志或素材。
+
+### GameAsset-Flow
+
+按固定一手来源仅署名维护者 GameAsset-Flow Contributors；MIT 仅适用于明确代码范围，宿主、依赖与第三方资产权益独立，未采用标志或素材。
+
+### Game Harness
+
+按固定一手来源仅署名维护者 game-harness contributors；MIT 仅适用于明确代码范围，宿主、依赖与第三方资产权益独立，未采用标志或素材。
+
+### playonce
+
+按固定一手来源仅署名维护者 playonce contributors；MIT 仅适用于明确代码范围，宿主、依赖与第三方资产权益独立，未采用标志或素材。
+
+### MeshBudgeteer
+
+按固定一手来源仅署名维护者 MeshBudgeteer contributors；MIT 仅源码范围，宿主、依赖和第三方资产权益独立，未采用标志或素材。
+
+### luau-playtest
+
+按固定一手来源仅署名维护者 nequs96；MIT 仅源码范围，宿主、依赖和第三方资产权益独立，未采用标志或素材。
+
+### SceneGuard MCP
+
+按固定一手来源仅署名维护者 ONIONS-X；MIT 源码范围，宿主、依赖及第三方资产权益独立，未采用标志或素材。
+
+### MeshPilot (OBJ Preflight)
+
+按固定一手来源仅署名维护者 maisamakife1-ai；MIT 源码范围，宿主、依赖及第三方资产权益独立，未采用标志或素材。
+
+### TileForge
+
+按固定一手来源仅署名维护者 Oncilla；MIT 源码范围，宿主、依赖及第三方资产权益独立，未采用标志或素材。
+
+### GML for Godot
+
+按固定一手来源仅署名维护者 TrashBash；MIT 源码范围，宿主、依赖及第三方资产权益独立，未采用标志或素材。
+
+### WindTree
+
+按固定一手来源仅署名维护者 WindTree contributors；MIT 源码范围，宿主、依赖及第三方资产权益独立，未采用标志或素材。
+
+### artifactgen
+
+按固定一手来源仅署名维护者 artifactgen contributors；MIT 源码范围，宿主、依赖及第三方资产权益独立，未采用标志或素材。
+
+### Debrief
+
+按固定一手来源仅署名维护者 kafk3d；MIT 源码范围，宿主、依赖及第三方资产权益独立，未采用标志或素材。
+
+### HBridge
+
+按固定一手来源仅署名维护者 Buap；Houdini/独立工具MIT、Blender插件GPL3-or-later分别适用，宿主、依赖及第三方资产权益独立，未采用标志或素材。
+
+### b2d
+
+按固定一手来源仅署名维护者 Bjarne Oeverli；MIT 源码范围，宿主、依赖及第三方资产权益独立，未采用标志或素材。

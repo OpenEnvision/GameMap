@@ -10245,5 +10245,221 @@
     "logoSourceUrl": null,
     "notes": "Pinned maintainer credit: Awen (@AwenAINotes). MIT; third-party rights separate. No logo or asset adopted.",
     "sha256": null
+  },
+  "platelet-corasan": {
+    "organization": "Henry Paulino",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/corasan/platelet/blob/4651b42f5aef2d20d1f08cb2eddeeceb46283e64/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: Henry Paulino. MIT; host, dependencies and third-party rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "godot-vfx-remix-948245132": {
+    "organization": "948245132",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/948245132/godot-vfx-remix/blob/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c/README.md",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: 948245132. Apache-2.0 (compiler/tools); separate asset licenses; host, dependencies and third-party rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "ue2unity-richenberg": {
+    "organization": "Richenberg",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/richenberg/UE2Unity/blob/7116a611e236a7b1702358e2ab0527b29aa8d78a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: Richenberg. MIT; host, dependencies and third-party rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "virtual-engine-vatansevdimeren": {
+    "organization": "Eren Vatansevdim",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/vatansevdimeren/Virtual-Engine/blob/82421045a8c315726b57e45ddbef38a74e0f3dde/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: Eren Vatansevdim. MIT; host, dependencies and third-party rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "textura-fabian-becker": {
+    "organization": "fabian-becker",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/fabian-becker/textura/blob/44b80c545595da5465d02bed5df0acf30012fab8/LICENSE-MIT",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: fabian-becker. MIT OR Apache-2.0; host, dependencies and third-party rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "matforge-mcp-poogni": {
+    "organization": "Poogni",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Poogni/matforge-mcp/blob/629ce6d76a6f1c24b25f36494c1747763a401085/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: Poogni. MIT; host, dependencies and third-party rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "krita-mcp-animator-keemyhas": {
+    "organization": "Synapse",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/keemyhas/krita-mcp-animator/blob/dbc1e245bac1d9b1fd5b65fa6e9946afb7c5acf6/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: Synapse. MIT; host, dependencies and third-party rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "ropix-assets-ropix-engine": {
+    "organization": "Ropix Studio",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: Ropix Studio. MPL-2.0 code scope; host, dependency and third-party rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "3d-asset-inspector-phumwiwat": {
+    "organization": "PHUMWIWAT",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: PHUMWIWAT. MIT code scope; host, dependency and third-party rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "spriteproof-amaduescs": {
+    "organization": "SpriteProof contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/amaduesCS/SpriteProof/blob/82cb3c4cdad034e95e2564a8519dd29df04a02b4/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: SpriteProof contributors. MIT code scope; host, dependency and third-party rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "gameasset-flow-dxd99234": {
+    "organization": "GameAsset-Flow Contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/dxd99234-commits/GameAsset-Flow/blob/dc1268480cd0a0f4c89c2eb1f851508e23c86251/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: GameAsset-Flow Contributors. MIT code scope; host, dependency and third-party rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "game-harness-haoyangsam": {
+    "organization": "game-harness contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: game-harness contributors. MIT code scope; host, dependency and third-party rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "playonce-chodingcoder": {
+    "organization": "playonce contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: playonce contributors. MIT code scope; host, dependency and third-party rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "meshbudgeteer-modexter349": {
+    "organization": "MeshBudgeteer contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/modexter349-dot/MeshBudgeteer/blob/fed45925a15eb9c002b555f29cb3d3ec6a46567f/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: MeshBudgeteer contributors. MIT code scope; third-party and host rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "luau-playtest-nequs96": {
+    "organization": "nequs96",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: nequs96. MIT code scope; third-party and host rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "sceneguard-mcp-onions-x": {
+    "organization": "ONIONS-X",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: ONIONS-X. MIT code scope; third-party and host rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "meshpilot-obj-preflight": {
+    "organization": "maisamakife1-ai",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/maisamakife1-ai/obj-preflight/blob/74cd106f4269b8e2604a0ec71e129ff9f001d606/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: maisamakife1-ai. MIT code scope; third-party and host rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "tileforge-oncilla": {
+    "organization": "Oncilla",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: Oncilla. MIT code scope; third-party and host rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "gml-for-godot-trashbash": {
+    "organization": "TrashBash",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: TrashBash. MIT code scope; third-party and host rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "windtree-michalogene": {
+    "organization": "WindTree contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Michalogene/windtree/blob/77c0bdcbd6055b19d450cd71331cb999c9bdec0b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: WindTree contributors. MIT code scope; third-party and host rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "artifactgen-nikhilverma": {
+    "organization": "artifactgen contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: artifactgen contributors. MIT; third-party and host rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "debrief-kafk3d": {
+    "organization": "kafk3d",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: kafk3d. MIT; third-party and host rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "hbridge-buap": {
+    "organization": "Buap",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: Buap. MIT Houdini/independent tooling; GPL-3.0-or-later Blender add-on; third-party and host rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "b2d-bjarneo": {
+    "organization": "Bjarne Oeverli",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: Bjarne Oeverli. MIT; third-party and host rights separate. No logo or asset adopted.",
+    "sha256": null
   }
 }
