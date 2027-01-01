@@ -13449,5 +13449,229 @@
       "查阅作者页面和作者公开的真实游戏画面。",
       "观察虚构局内状态；未独立运行、获取游戏包或音频。"
     ]
+  },
+  "example:roadglyph-rush-evilgnomey": {
+    "description": "风格化赛车游戏，包含赛道和局内进度界面。",
+    "aiUse": "作者披露编程与视觉素材使用了 AI 辅助。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:junkyard-jump-chenchang": {
+    "description": "以废料场为背景的侧视跳跃与平台穿越游戏。",
+    "aiUse": "作者标明 AI 辅助代码、图形与文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:scrap-rodeo-velobox": {
+    "description": "围绕磁铁牵引与限时场地挑战的废料场街机游戏。",
+    "aiUse": "作者披露 AI 辅助编码，游戏设计与物理调校由人负责。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:wreckside-code-bear": {
+    "description": "具有巨大幻想生物与局内状态界面的风格化动作游戏。",
+    "aiUse": "作者披露 AI 生成的代码与资产，并使用自定义绑定和动画。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:costa-corsa-riviera-series-magiusche": {
+    "description": "滨海街机赛车游戏，包含对手车辆与圈数进度。",
+    "aiUse": "作者披露 AI 用于代码、文本和 Blender 建模脚本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:gravity3d-tojin-games": {
+    "description": "含任务面板与虚构引力轨迹的轨道解谜游戏。",
+    "aiUse": "作者标明 AI 辅助代码、图形与文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:beamwright-3d-jalapeno-seed-productions": {
+    "description": "包含光路可视化和交互目标的三维光学实验台解谜游戏。",
+    "aiUse": "作者披露代码与视觉素材使用了 AI 辅助。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:mud-quest-lexustr": {
+    "description": "包含咬钩时机和进度反馈的风格化钓鱼冒险。",
+    "aiUse": "作者标明代码使用了 AI 辅助。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:ghost-jumper-gamesiba": {
+    "description": "包含计时与高度显示的向上跳跃挑战。",
+    "aiUse": "作者披露 AI 辅助代码、文本、图片和三维模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:make-it-up-phoenixk1999": {
+    "description": "包含计时进度的第一人称上坡障碍竞速游戏。",
+    "aiUse": "作者署名 Claude 用于代码和程序化三维模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:kerbside-kfplay": {
+    "description": "包含车位标记与风格化车辆的小型停车解谜游戏。",
+    "aiUse": "作者标明 AI 辅助代码、图形和文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:can-i-be-a-hero-kalgator": {
+    "description": "色彩明快的动作角色扮演游戏，包含角色属性累积、任务和公会考试。",
+    "aiUse": "作者披露 AI 辅助代码、图形、声音与文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:second-take-kay-kovalcik-atlas-house": {
+    "description": "以风筝辅助穿越浮岛为玩法的第一人称叙事飞行冒险。",
+    "aiUse": "作者披露 Claude Code 在人工指导下承担 C++ 玩法实现与其他制作工作。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:full-boil-lukaroo-games": {
+    "description": "包含漂移轨迹、热量管理和关卡挑战的蒸汽玩具车赛车游戏。",
+    "aiUse": "作者署名 Claude 用于代码、图形、声音与文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:machine-worlds-khepri-eggorbit-games": {
+    "description": "借助可交互的三维虚构机器与证据面板进行解谜。",
+    "aiUse": "作者披露 AI 辅助代码、图形与文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:bike-live-3d-ferop777": {
+    "description": "包含检查点赛道、竞速时间与自行车自定义的山地骑行游戏。",
+    "aiUse": "作者披露 AI 辅助 WebGL、玩法原型、物理与界面。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:pixie-adventure-allan-stevens": {
+    "description": "包含可收集道具与不同场景的幻想三维动作平台游戏。",
+    "aiUse": "开发者标明 AI 辅助代码。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:polyalt-dipranshu": {
+    "description": "含障碍、检查点和金币的低多边形浮岛平台游戏。",
+    "aiUse": "作者标明 AI 辅助代码。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:corebreaker-3d-f7developer": {
+    "description": "具有晶体网格、热量控制与装备成长的侧视增量采矿游戏。",
+    "aiUse": "作者披露 AI 辅助代码、界面文本与视觉设计。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:neo-racer-3d-nexaflow-studio": {
+    "description": "包含幽灵车比较、单圈计时和对手车辆的赛道赛车游戏。",
+    "aiUse": "作者披露 AI 辅助代码和页面文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:karachi-streets-hadi-aamiir": {
+    "description": "风格化开放城市驾驶游戏，包含配送任务与多种车辆。",
+    "aiUse": "作者署名 Claude 用于代码、程序化三维视觉和标牌文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:mountain-mogul-mossquake": {
+    "description": "包含雪道、缆车、游客流量与预算的滑雪度假村经营游戏。",
+    "aiUse": "作者标明 AI 辅助代码、图形、声音与文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:solaga-pixel-edition-demo-astravengames": {
+    "description": "处于早期公开测试阶段的三维像素风角色扮演演示，包含探索与制作。",
+    "aiUse": "作者披露 AI 辅助代码与图形。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:cursedon-valentin-diaz-cursed-levan": {
+    "description": "开发中的黑暗幻想动作角色扮演游戏，包含世界探索、任务和装备。",
+    "aiUse": "作者标明 AI 辅助代码。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:primordia-online-animal-survival-mmorpg-tyedietacos": {
+    "description": "具有多种动物、天气和世代机制的风格化生存游戏。",
+    "aiUse": "作者披露生成式辅助用于代码与图形。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:larkspur-farm-playogames": {
+    "description": "包含农作管理与村庄市场恢复的休闲农场游戏。",
+    "aiUse": "作者标明 AI 辅助代码。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:echtrion-creativespore": {
+    "description": "第一人称幻想小队角色扮演演示，包含岛屿探索和实时或回合制遭遇。",
+    "aiUse": "作者披露 AI 辅助代码、文本和部分美术。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:hit-your-dot-playogames": {
+    "description": "三维行进乐队赛季游戏，包含队形移动与位置反馈。",
+    "aiUse": "作者标明 AI 辅助代码。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
   }
 }

@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1038 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1042 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -29,9 +29,9 @@ This catalog lists **1038 resources** across game engines, assets, coding agents
 - [2. Engine & creation MCP servers](#engine-mcp) — 19 resources
 - [3. Engines & rendering](#engines) — 165 resources
 - [4. 2D art & sprites](#2d) — 345 resources
-- [5. 3D assets & animation](#3d) — 248 resources
+- [5. 3D assets & animation](#3d) — 251 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 168 resources
+- [7. Game creation & design](#production) — 169 resources
 - [8. Publishing](#publishing) — 27 resources
 
 <a id="agents"></a>
@@ -5350,6 +5350,7 @@ Tags: `Procedural generation` · `Blender` · `Synthetic data` · `Scenes`. Sour
 | [Blender Game](https://github.com/cgrgurz/blender-game) · 2026 | A Blender asset-authoring skill with a static mesh, transform, weight and material checker. | Tools & platforms | Assets / Testing |
 | [Blender Low-Poly Assets](https://github.com/0x0bug/blender-lowpoly-assets) · 2026 | Static low-poly creation and export skill with geometry validation and fresh previews. | Tools & platforms | Assets / Testing |
 | [Blender Skills · arjun988](https://github.com/arjun988/blender-skills) · 2026 | Original multi-agent-host Blender skill pack for modeling, technical art and engine export workflows. | Tools & platforms | Assets / Scenes / Testing |
+| [Blender Game Skills](https://github.com/majidmanzarpour/blender-game-skills) · 2026 | Reference-driven Blender agent skill with staged modeling, measured review, export and reimport inspection. | Tools & platforms | Planning / Assets / Testing |
 | [Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets) | Builds reusable stylized 3D assets with Godot geometry and validation workflows. | Tools & platforms | Assets / Scenes / Testing |
 
 <details>
@@ -5378,6 +5379,12 @@ Tags: `Blender` · `GLB` · `Low-poly` · `Asset QA`. Source reviewed: 2026-12-2
 Author version manifest 2.2.0 lists 95 skills and 176 references, unlike the older description. Skills provide modeling, materials, topology, scene setup, animation and export guidance; live Blender interaction depends on the separately maintained MCP for Blender (formerly blender-mcp), already cataloged, not a new MCP implementation. Exact author Validate skills workflow summary succeeded; skill validation is not evidence of successful Blender renders, commercial game asset quality or cross-engine import parity. MIT original skill pack, named contributors; separate MCP, Blender and third-party terms. No installation, live Blender, agent, asset, audio or export run.
 
 Tags: `Blender` · `Agent skills` · `Technical art` · `Asset workflows`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c) · [Pinned original software license](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/LICENSE) · [Pinned author documentation](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/README.md) · [Version and skill/reference counts](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/version.json) · [Package metadata](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/package.json) · [Separately maintained MCP dependency](https://github.com/ahujasid/mcp-for-blender) · [Exact author Validate skills workflow summary](https://github.com/arjun988/blender-skills/actions/runs/52570106520)
+
+**[Blender Game Skills](https://github.com/majidmanzarpour/blender-game-skills)**
+
+Pinned README, skill and roundtrip script describe gated reference calibration, matched-camera silhouette review, topology and UV work, rigging, export manifests and clean Blender reimport. The metrics and checklist inform agent decisions; a source inspection does not prove visual quality, automated acceptance or engine import parity. MIT code, reference and delivered asset rights separate. No Blender execution, installation, rendering or model generation performed.
+
+Tags: `Blender` · `Agent skill` · `Reference modeling` · `GLB` · `Asset validation`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/majidmanzarpour/blender-game-skills/tree/f5a1a73aad4a75911185df76dcafd60b1a506c6d) · [Pinned author README](https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/README.md) · [Pinned project code license](https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/LICENSE) · [Pinned skills/blender-image-to-3d/SKILL.md](https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/skills/blender-image-to-3d/SKILL.md) · [Pinned skills/blender-image-to-3d/scripts/roundtrip.py](https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/skills/blender-image-to-3d/scripts/roundtrip.py)
 
 **[Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets)**
 
@@ -5515,6 +5522,8 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [Strataweft](https://github.com/Fokusnikd/strataweft) · 2026 | Local story-to-world compiler with inspectable design decisions, world states and movement routes. | Tools & platforms | Planning / Scenes |
 | [Three.js Scene Craft](https://github.com/cerate/threejs-scene-craft) · 2026 | Codex skill and JavaScript helpers for player-view scene composition, polish and visual checks. | Tools & platforms | Scenes / Testing |
 | [Marmor](https://github.com/AndreaDev3D/Marmor) · 2026 | Agent-oriented Rust solid-modeling tool with scriptable geometry, inspection, asset export and MCP. | Tools & platforms | Assets / Scenes / Testing |
+| [OpenVFX](https://github.com/open-era/OpenVFX) · 2026 | Seekable visual effects for browser games, with TypeScript source, engine integrations and an agent-facing effect search interface. | Tools & platforms | Assets / Scenes / Coding |
+| [Maneki VFX](https://github.com/francosae/maneki-vfx) · 2026 | Godot 4 visual effects add-on and agent skill that compile JSON timelines and materials into game shaders. | Tools & platforms | Assets / Scenes / Testing |
 | [Blender](https://github.com/blender/blender) | An open-source 3D creation suite for modeling, materials, rigging, animation, simulation, and rendering. | Tools & platforms | Assets / Scenes / Testing |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos's official Blender glTF 2.0 importer and exporter source, including validation and roundtrip tests. | Tools & platforms | Assets / Scenes / Testing / Shipping |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | Turns reference images into geometry and textures for 3D asset pipelines. | Tools & platforms | Assets |
@@ -6237,6 +6246,18 @@ Tags: `Three.js` · `Scene art` · `Camera review` · `Visual QA`. Source review
 Pinned v0.8.0 workspace and README describe headless constructive modeling, geometric lint/inspection, CPU previews, LOD and collision export, and explicit rig/animation clips. NOTICE identifies a GPL-3.0-or-later fork of Forma (now Sculta) and ports from Blender. Reported modeling parity, performance and agent comparisons are maintainer measurements, not independent evidence across all assets. Code license GPL-3.0-or-later; output, model and third-party terms separate. No install, generation or runtime performed.
 
 Tags: `Rust` · `MCP` · `Solid modeling` · `GLB` · `Game asset inspection`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/AndreaDev3D/Marmor/tree/f0b0fdf932ce776650b60f1fe2f2952673f6b376) · [Pinned project code license](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/LICENSE) · [Pinned author README](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/README.md) · [Pinned upstream and change attribution](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/NOTICE) · [Pinned workspace metadata](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/Cargo.toml)
+
+**[OpenVFX](https://github.com/open-era/OpenVFX)**
+
+Pinned README, package metadata and integration documentation describe configurable effects and a shared runtime for Three.js, Phaser, PixiJS, Canvas 2D and WebGL2; other engines can use sprite sheets. Maintainer advertises a hosted MCP endpoint and authored comparisons; performance and asset-library rights were not independently verified. The repository software license is Zlib; third-party assets and external media terms are separate. No installation, service invocation, generation or playback performed.
+
+Tags: `TypeScript` · `VFX` · `Three.js` · `Canvas` · `MCP`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/open-era/OpenVFX/tree/3d0544f730545a37bf2725ae95e41842c6074bde) · [Pinned author README](https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/README.md) · [Pinned project code license](https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/LICENSE) · [Pinned package.json](https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/package.json) · [Pinned docs/INTEGRATIONS.md](https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/docs/INTEGRATIONS.md) · [Pinned plugins/README.md](https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/plugins/README.md)
+
+**[Maneki VFX](https://github.com/francosae/maneki-vfx)**
+
+Pinned documentation describes 2D and 3D effect layers, anchor binding, style presets and game runtime controls, including flash and shake scaling. Maintainer requires Godot 4.7 or later, display and GPU for the workflow. MIT code; THIRD_PARTY.md identifies separate fonts, fixture motion, rock models, trademarks and proprietary demo media. Maintainer examples are not independently run; no install, rendering or asset reuse performed.
+
+Tags: `Godot` · `VFX` · `GLSL` · `JSON` · `Agent skill`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/francosae/maneki-vfx/tree/38e2a71403ebbf30bab5836360419b0c7c5a9a32) · [Pinned author README](https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/README.md) · [Pinned project code license](https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/LICENSE) · [Pinned docs/in-your-game.md](https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/docs/in-your-game.md) · [Pinned THIRD_PARTY.md](https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/THIRD_PARTY.md)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -7935,6 +7956,7 @@ Tags: `Multiplayer` · `Game backend` · `Matchmaking` · `Player data`. Source 
 | [Keyframe Coach](https://github.com/Guilherme-M-Mateus/keyframe-coach) · 2026 | Claude Code text skill for planning, auditing and exporting animation of fictional Blender game characters. | Tools & platforms | Planning / Assets / Testing |
 | [Blender Unreal Pipeline Skill](https://github.com/AiverReaver/blender-unreal-pipeline-skill) · 2026 | Claude Code skill documenting a Blender-to-Unreal game asset handoff and verification workflow. | Tools & platforms | Planning / Assets / Testing |
 | [Codex Godot Game Studio](https://github.com/jeffxuan/codex-godot-game-studio) · 2026 | Eight Godot-focused Codex skills plus portable Python checks for game project and release verification. | Tools & platforms | Planning / Coding / Testing |
+| [Isometric Game Agent Skills](https://github.com/0xheycat/isometric-game-skills) · 2026 | Agent skill collection for isometric asset pipelines, tilemaps, depth sorting, picking and Canvas2D scene prototypes. | Tools & platforms | Planning / Assets / Coding / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -8014,6 +8036,12 @@ Tags: `Blender` · `Unreal Engine` · `Agent workflow`. Source reviewed: 2026-12
 Author's deterministic strategy game experience informs shared rule commands, seeded simulation, content validation and explicit test success criteria. Two exact author workflows 33710480733 and 33710444697 pass Python compilation, tool tests, fixture project audit, content fixture validation and private/generated-file exclusion; no demonstrated game-engine runtime or independent verification. MIT code; author credits Donchitos/Claude-Code-Game-Studios MIT inspiration for packaging, not ownership of upstream; game-specific assets/data absent by author statement. No local project, private feedback, credentials, scripts, installation or writes.
 
 Tags: `Godot 4` · `Codex` · `Deterministic QA`. Source reviewed: 2026-12-30. Further reading: [Pinned original source](https://github.com/jeffxuan/codex-godot-game-studio/tree/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213) · [Pinned code license](https://github.com/jeffxuan/codex-godot-game-studio/blob/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213/LICENSE) · [Pinned author documentation](https://github.com/jeffxuan/codex-godot-game-studio/blob/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213/README.md) · [Exact author workflow result (not independently run)](https://github.com/jeffxuan/codex-godot-game-studio/actions/runs/33710480733) · [Exact author workflow result (not independently run)](https://github.com/jeffxuan/codex-godot-game-studio/actions/runs/33710444697)
+
+**[Isometric Game Agent Skills](https://github.com/0xheycat/isometric-game-skills)**
+
+Pinned README, demo README and pure JavaScript engine code describe reusable isometric transforms, depth ordering, procedural terrain and camera controls, with test cases for coordinate roundtrips and sorting. The demo is an interactive scene, not evidence of a complete game; tests were reviewed as code, not independently executed. MIT repository code; model, generated art and third-party dependencies have separate terms. No installation or runtime performed.
+
+Tags: `Agent skills` · `Isometric` · `Canvas2D` · `Tilemap` · `Depth sorting`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/0xheycat/isometric-game-skills/tree/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d) · [Pinned author README](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/README.md) · [Pinned project code license](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/LICENSE) · [Pinned demo/README.md](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/demo/README.md) · [Pinned engine/iso.js](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/engine/iso.js) · [Pinned engine/iso.test.mjs](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/engine/iso.test.mjs)
 
 </details>
 

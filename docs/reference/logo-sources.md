@@ -670,6 +670,9 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Strataweft | Strataweft contributors | creator | [Primary source](https://github.com/Fokusnikd/strataweft/blob/cfbefc2c1c2d24d249f2378d211512ae829189a9/LICENSE) | No published project mark | Maintainer name only |
 | Three.js Scene Craft | cerate | creator | [Primary source](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/README.md) | No published project mark | Maintainer name only |
 | Marmor | AndreaDev3D | creator | [Primary source](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/NOTICE) | No published project mark | Maintainer name only |
+| OpenVFX | OpenVFX Contributors | creator | [Primary source](https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/LICENSE) | No published project mark | Maintainer name only |
+| Maneki VFX | Pluh Inc. | creator | [Primary source](https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/LICENSE) | No published project mark | Maintainer name only |
+| Blender Game Skills | Majid Manzarpour | creator | [Primary source](https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/LICENSE) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -1067,6 +1070,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Keyframe Coach | Guilherme Mateus | creator | [Primary source](https://github.com/Guilherme-M-Mateus/keyframe-coach/blob/9d21312d4984f78188b7317df74c1890f64df812/LICENSE) | No published project mark | Maintainer name only |
 | Blender Unreal Pipeline Skill | AiverReaver | creator | [Primary source](https://github.com/AiverReaver/blender-unreal-pipeline-skill/blob/b590525b58879189fa017d35860fa9a955a82df6/LICENSE) | No published project mark | Maintainer name only |
 | Codex Godot Game Studio | 2026 jeffxuan | creator | [Primary source](https://github.com/jeffxuan/codex-godot-game-studio/blob/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213/LICENSE) | No published project mark | Maintainer name only |
+| Isometric Game Agent Skills | 0xheycat | creator | [Primary source](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/LICENSE) | No published project mark | Maintainer name only |
 | CrazyGames | CrazyGames | brand | [Primary source](https://developer.crazygames.com/) | [Original image](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
 | Epic Games Store | Epic Games / Epic Games Store | brand | [Primary source](https://store.epicgames.com/en-US/distribution) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | GOG | GOG | brand | [Primary source](https://www.gog.com/pressroom/press-kit/) | [Original image](https://www.gog.com/pressroom/wp-content/uploads/2025/06/GOG_LOGO_DARK.png) | <code>logos/gog-e8ee9c8c97d9.png</code> |
@@ -3745,6 +3749,18 @@ Creator or maintainer credit only from pinned first-party source. The pinned ski
 
 Pinned NOTICE credits AndreaDev3D modifications, wrong-nebula and upstream Forma contributors, with Blender ports separate. GPL-3.0-or-later code; no logo or asset adopted.
 
+### OpenVFX
+
+Pinned Zlib LICENSE credits OpenVFX Contributors; no logo, external assets or media adopted.
+
+### Maneki VFX
+
+Pinned MIT LICENSE credits Pluh Inc.; THIRD_PARTY.md explicitly excludes proprietary demo media and identifies other third-party material. No logo or media adopted.
+
+### Blender Game Skills
+
+Pinned MIT LICENSE credits Majid Manzarpour. No logo, reference image or delivered asset adopted.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -5332,6 +5348,10 @@ Pinned creator credit: 2026 AiverReaver. MIT; third-party rights separate. No lo
 ### Codex Godot Game Studio
 
 Pinned author credit: 2026 jeffxuan; MIT source only, host/dependencies and asset rights separate. No logo or media adopted.
+
+### Isometric Game Agent Skills
+
+Pinned MIT LICENSE credits 0xheycat. No logo, generated art or demo assets adopted.
 
 ### CrazyGames
 

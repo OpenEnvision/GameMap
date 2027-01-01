@@ -588,5 +588,59 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "isometric-game-agent-skills-0xheycat",
+    "name": "Isometric Game Agent Skills",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Agent skill collection for isometric asset pipelines, tilemaps, depth sorting, picking and Canvas2D scene prototypes.",
+    "detail": "Pinned README, demo README and pure JavaScript engine code describe reusable isometric transforms, depth ordering, procedural terrain and camera controls, with test cases for coordinate roundtrips and sorting. The demo is an interactive scene, not evidence of a complete game; tests were reviewed as code, not independently executed. MIT repository code; model, generated art and third-party dependencies have separate terms. No installation or runtime performed.",
+    "url": "https://github.com/0xheycat/isometric-game-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/0xheycat/isometric-game-skills/tree/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d"
+      },
+      {
+        "label": "Pinned author README",
+        "url": "https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/README.md"
+      },
+      {
+        "label": "Pinned project code license",
+        "url": "https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/LICENSE"
+      },
+      {
+        "label": "Pinned demo/README.md",
+        "url": "https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/demo/README.md"
+      },
+      {
+        "label": "Pinned engine/iso.js",
+        "url": "https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/engine/iso.js"
+      },
+      {
+        "label": "Pinned engine/iso.test.mjs",
+        "url": "https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/engine/iso.test.mjs"
+      }
+    ],
+    "tags": [
+      "Agent skills",
+      "Isometric",
+      "Canvas2D",
+      "Tilemap",
+      "Depth sorting"
+    ],
+    "stages": [
+      "plan",
+      "assets",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

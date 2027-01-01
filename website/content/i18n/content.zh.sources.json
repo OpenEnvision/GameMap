@@ -24463,5 +24463,161 @@
     "description": "ae532382d0e65af71993ce0c5db3b93ba8bae77e688cf48bd42f17b5c25a5eec",
     "aiUse": "44747346680faded9637fc691a05895096cab8a0a20f1af4a14b7c9f07c12144",
     "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "resource:openvfx-open-era": {
+    "summary": "9cf3df46aa3e7a6312ffde5faaff07f15708de85a487aa260521d508554b42e3",
+    "detail": "51b45944f385bb8b5933e9d0fa345429cdb2e253ae0ec5e848660b178ea66bd6"
+  },
+  "resource:maneki-vfx-francosae": {
+    "summary": "76304ae792fb232e5a21e2a61216f208292fbba7581177fd270293dcac2fae23",
+    "detail": "a8363a67e0d1c5f174e820795a2711cdd335dbb7269e72e6d2df08aefd28f076"
+  },
+  "resource:blender-game-skills-majidmanzarpour": {
+    "summary": "ec0438e8e4f530489cb647d346209b3d21e9df453b5510c8781644f7227e04ff",
+    "detail": "fc9457bda93a95f48537245043c0eab178b7282df2842c69d54082dcb7336ab9"
+  },
+  "resource:isometric-game-agent-skills-0xheycat": {
+    "summary": "ccdef36d45df99c27e9418d81a2f4f2a5c6601c7ba24d7083d774c097d8948ef",
+    "detail": "c89cd0d07140aca70003f3e281b2309f45ceb116c442a81a67ed6e94122d1563"
+  },
+  "example:roadglyph-rush-evilgnomey": {
+    "description": "a039e887e5425d463f862bd851cf03e7a8b094c8c2e08c205d415399d9feb297",
+    "aiUse": "4f1e1702f70fe513e1b561b9b7481cde721e646a3d34f391892ebf78a5b53b4e",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:junkyard-jump-chenchang": {
+    "description": "4583a7e895cc03144ecaaad128b684c468acbd982c219c249669a03dad8c113a",
+    "aiUse": "d6ec39295809b535df614674e0f12644ac4248ad3cc973f33f85fbd226e64e2c",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:scrap-rodeo-velobox": {
+    "description": "2ae58853dca4de131ab2b3afdcd5000b5136615f7715b84152b0bfadb7999b31",
+    "aiUse": "ab9cc204bb5013ef33b83343c01950457de25853dddde99a9ed4b73d33bd3922",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:wreckside-code-bear": {
+    "description": "0fea47ea89c6bf1944389832eb4c389bfc383e53dea1454b1a5161736eb82f2d",
+    "aiUse": "763c3ae966c4dac1b86b3aec63c7f63a81ef2c51b377b7fe27155df08ec2488b",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:costa-corsa-riviera-series-magiusche": {
+    "description": "b56013fcd36c7094c0622a18ddb4324443f481f23f1b994d2cb301bdcc9fb39c",
+    "aiUse": "fdc32780bf761f1bdca89419a929516b2a1e62d694e552af7c87fdbec7ebfd1f",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:gravity3d-tojin-games": {
+    "description": "f6eb104a1ee2184e896b7873bbab2cd7a191aa52f323ba37938ab5d26c88c273",
+    "aiUse": "d6ec39295809b535df614674e0f12644ac4248ad3cc973f33f85fbd226e64e2c",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:beamwright-3d-jalapeno-seed-productions": {
+    "description": "d256c27e4ab23f7de98395448426142825b757bb11099316615418caa906d150",
+    "aiUse": "b8d2d5fdd2082943cf4eacb8a9e7329ca6994677ac365bbcf550c3d338d650f8",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:mud-quest-lexustr": {
+    "description": "e32fe81877bd28c28d62874feb88ac96f159e7fe042667f156952dfb52bcaa1f",
+    "aiUse": "ecc9a8be72b5a5daa59506e40d2846fb9dd67b03f9bb2d5049c76c0f24b4697d",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:ghost-jumper-gamesiba": {
+    "description": "106a069984cbb7511d15a64f1c4f62384d4c77190d780257b944b60f967e7ebe",
+    "aiUse": "2d01f27fe6c55d0975012c2cb12a7058686aa37cf51ca409d8b5297e32dd5023",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:make-it-up-phoenixk1999": {
+    "description": "89fb2283a8466d5ec1a32dfb2a58d5c7f9652afbaba5c346718e65d8d45eeeb2",
+    "aiUse": "7d0929eb1aca26906371fe2185ca559c6b3fa81093df3addbdf599d46cdaf8ad",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:kerbside-kfplay": {
+    "description": "b0bdb535cef4e79b35042c11ae252a0c435041990aa65469ea850cd09b52e6d1",
+    "aiUse": "d6ec39295809b535df614674e0f12644ac4248ad3cc973f33f85fbd226e64e2c",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:can-i-be-a-hero-kalgator": {
+    "description": "cac8b30714c803c703a1c02b78a2f420b368a9f5a8c2b8f5e95137022b0746f2",
+    "aiUse": "e0168bf2c387072b161f61fbf9dd816d963d14edafe516d49aeb0bc001fe5c32",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:second-take-kay-kovalcik-atlas-house": {
+    "description": "71c84b4f20391ee39c2aa65546c666094caf3b98a0cb93ae2597d322233a930f",
+    "aiUse": "2299ce149ab655bb94a17d760536c198699043f4acde1bd1b16f8cf2196f7018",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:full-boil-lukaroo-games": {
+    "description": "bc09ed23d49a9dae748dd43453d3c642b2cc98de911f4c65515bded7dd4c2dfb",
+    "aiUse": "d399de4cf8781afb5db9a2fd5bce6ac0340e4d3daca53c63ae29fa4467c47db5",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:machine-worlds-khepri-eggorbit-games": {
+    "description": "e16beb8023209622b0ab53e31d27e88223326fad81bd1e69e402d941bc78c595",
+    "aiUse": "027fc7e0eb964e0052dacf75f2655862544c32a5bd5713ea5df1df1b3d5ce69b",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:bike-live-3d-ferop777": {
+    "description": "87865436ff19e7064d4abde42521472c32397da372378b7405efcd0f0ef2bb31",
+    "aiUse": "81bf7214540060aeb6e024787ba87d2debc611841bc1bcf148c8b311612075e4",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:pixie-adventure-allan-stevens": {
+    "description": "02e0746a0849aa43d5be1e86d3e0679dad41fd39fecf45e09949dcdeab0e86f6",
+    "aiUse": "08a16af22f4fe2592cc22888066945613a799b4f8f3491a789814c3fa1294514",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:polyalt-dipranshu": {
+    "description": "3bfa5395b29651a905bbd42af42ad9240a7988f30bbec3a64d3d6395dd0797f3",
+    "aiUse": "ecc9a8be72b5a5daa59506e40d2846fb9dd67b03f9bb2d5049c76c0f24b4697d",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:corebreaker-3d-f7developer": {
+    "description": "8e3a3109c34cdf275c3841dbd8efdface276f2133b817cf527dcee87850bfa1c",
+    "aiUse": "53545f07da2b03e2d778d345d9e08643083d1d758cd17e4d18798d14d5eed5d5",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:neo-racer-3d-nexaflow-studio": {
+    "description": "1bf911add0b4ec8d3cd435f3d5a0b5167f9ec69597db0b7be3286b42383a98bc",
+    "aiUse": "28c8f2940de930e77f4cc2f3f1075df7604727350766831e247025f87f4f7667",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:karachi-streets-hadi-aamiir": {
+    "description": "9670d01782139aadce4f11b1768b8cd94acb08b8b8cf615f5ca35ba02633125f",
+    "aiUse": "d16412a0b3b069c9cca12d3846d9c3cc6d8fc1db83267833f524810d7782eb14",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:mountain-mogul-mossquake": {
+    "description": "af87ae1040a43bf32c39d255a4eead68cbccfccbe2cb670b6b744d60f2ca0f9d",
+    "aiUse": "d31442505f43e0d447a34db10df56e1f33dba3fe9471a3a516aeb8a0ce71e920",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:solaga-pixel-edition-demo-astravengames": {
+    "description": "463bffdfe819fa1634af4c9daef30f770859e3dd40ec4ad6b9a2d49177598da1",
+    "aiUse": "84dde70d5c35adbf5fc1263e25e67ae2122c0a21faf07d67833b228bf7c8db87",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:cursedon-valentin-diaz-cursed-levan": {
+    "description": "d78ae2626560d20ba8df636490a1043e1a59a96834dd886b65e981b593dae5a4",
+    "aiUse": "ecc9a8be72b5a5daa59506e40d2846fb9dd67b03f9bb2d5049c76c0f24b4697d",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:primordia-online-animal-survival-mmorpg-tyedietacos": {
+    "description": "a0def337cd2d05cdb58aba3d25ba8b0bf03a0819eaba2a00ac831cd2c82260d8",
+    "aiUse": "c182f651fbaaa3655decb1aa04c7852ee76ebff7480089438485427c57ac2f97",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:larkspur-farm-playogames": {
+    "description": "6351b5dd30274e24484ae9498b910fb462b20fa992cb8481ec9dbf309394a295",
+    "aiUse": "ecc9a8be72b5a5daa59506e40d2846fb9dd67b03f9bb2d5049c76c0f24b4697d",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:echtrion-creativespore": {
+    "description": "342f043199a134e96f339bb569e6f1f6b019cf77a555cc865d6894aeb99f30fe",
+    "aiUse": "0a4d733bd18c5559033b68705915363854807ae17c49cec815dcfeae8a2dd54c",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:hit-your-dot-playogames": {
+    "description": "518f2318dd7bcb2320f791a549e5058d268a6ceed2dfa7880cc1555536219147",
+    "aiUse": "ecc9a8be72b5a5daa59506e40d2846fb9dd67b03f9bb2d5049c76c0f24b4697d",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
   }
 }

@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1038 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1042 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -29,9 +29,9 @@
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
 - [3. 引擎与渲染](#engines) — 165 项资源
 - [4. 2D 美术与精灵](#2d) — 345 项资源
-- [5. 3D 资产与动画](#3d) — 248 项资源
+- [5. 3D 资产与动画](#3d) — 251 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 168 项资源
+- [7. 游戏生成与设计](#production) — 169 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -5350,6 +5350,7 @@ Krita 5.3 手册从空画布和角色草稿开始。调整关键帧间隔，把�
 | [Blender Game](https://github.com/cgrgurz/blender-game) · 2026 | 面向 Blender 游戏资产制作的技能，附静态网格、变换、权重与材质检查器。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Blender Low-Poly Assets](https://github.com/0x0bug/blender-lowpoly-assets) · 2026 | 具备几何检查及最新预览约束的静态低多边形资产制作与导出技能。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Blender Skills · arjun988](https://github.com/arjun988/blender-skills) · 2026 | 面向多个智能体宿主、支持建模、技术美术和引擎导出流程的原始 Blender 技能包。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Blender Game Skills](https://github.com/majidmanzarpour/blender-game-skills) · 2026 | 基于参考图的 Blender Agent 技能，包含分阶段建模、测量审阅、导出和重新导入检查。 | 工具与平台 | 需求规划 / 美术资产 / 测试验证 |
 | [Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets) | 用 Godot 几何与验证流程构建可复用的风格化 3D 资产。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 
 <details>
@@ -5378,6 +5379,12 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 作者版本清单 2.2.0 列出 95 项技能和 176 份参考资料，与较旧描述不同。技能给出建模、材质、拓扑、场景、动画与导出指引；实时 Blender 交互依赖独立维护且已收录的 MCP for Blender（旧名 blender-mcp），不是新增 MCP 实现。精确作者 Validate skills 工作流摘要成功；技能校验不证明成功 Blender 渲染、商业游戏资产质量或跨引擎导入一致。原始技能包 MIT，具名贡献者；MCP、Blender 和第三方条款独立。未安装、连接 Blender 或运行智能体、资产、音频及导出。
 
 标签: `Blender` · `Agent skills` · `Technical art` · `Asset workflows`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c) · [Pinned original software license](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/LICENSE) · [Pinned author documentation](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/README.md) · [Version and skill/reference counts](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/version.json) · [Package metadata](https://github.com/arjun988/blender-skills/blob/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/package.json) · [Separately maintained MCP dependency](https://github.com/ahujasid/mcp-for-blender) · [Exact author Validate skills workflow summary](https://github.com/arjun988/blender-skills/actions/runs/52570106520)
+
+**[Blender Game Skills](https://github.com/majidmanzarpour/blender-game-skills)**
+
+固定 README、技能和 roundtrip 脚本说明参考校准、匹配镜头轮廓审阅、拓扑和 UV、绑定、导出清单和空 Blender 场景重新导入。测量与清单由 Agent 用于决策；源码审阅不能证明视觉质量、自动验收或引擎导入一致。代码 MIT，参考与交付资产权利独立；未运行 Blender、安装、渲染或生成模型。
+
+标签: `Blender` · `Agent skill` · `Reference modeling` · `GLB` · `Asset validation`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/majidmanzarpour/blender-game-skills/tree/f5a1a73aad4a75911185df76dcafd60b1a506c6d) · [Pinned author README](https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/README.md) · [Pinned project code license](https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/LICENSE) · [Pinned skills/blender-image-to-3d/SKILL.md](https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/skills/blender-image-to-3d/SKILL.md) · [Pinned skills/blender-image-to-3d/scripts/roundtrip.py](https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/skills/blender-image-to-3d/scripts/roundtrip.py)
 
 **[Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets)**
 
@@ -5515,6 +5522,8 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [Strataweft](https://github.com/Fokusnikd/strataweft) · 2026 | 本地故事转世界编译工具，可检查设计选择、世界状态和移动路线。 | 工具与平台 | 需求规划 / 场景 |
 | [Three.js Scene Craft](https://github.com/cerate/threejs-scene-craft) · 2026 | 面向玩家视角场景构图、精修和视觉检查的 Codex Skill 与 JavaScript 辅助模块。 | 工具与平台 | 场景 / 测试验证 |
 | [Marmor](https://github.com/AndreaDev3D/Marmor) · 2026 | 面向 Agent 的 Rust 实体建模工具，提供脚本几何、检查、资产导出与 MCP。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [OpenVFX](https://github.com/open-era/OpenVFX) · 2026 | 面向浏览器游戏的可定位视觉特效，提供 TypeScript 源码、引擎接入与面向 Agent 的特效搜索接口。 | 工具与平台 | 美术资产 / 场景 / 代码开发 |
+| [Maneki VFX](https://github.com/francosae/maneki-vfx) · 2026 | Godot 4 视觉特效插件与 Agent 技能，将 JSON 时间线和材质编译为游戏着色器。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -6237,6 +6246,18 @@ Rust依据seed/settings生成环境网格/贴图；源码测试核重复seed几�
 固定 v0.8.0 工作区与 README 说明无窗口构造式建模、几何 lint 与检查、CPU 预览、LOD 和碰撞导出，以及显式绑定与动画片段。NOTICE 标明基于 Forma（现 Sculta）的 GPL-3.0-or-later 派生项目及 Blender 算法移植。建模功能对比、性能与 Agent 比较由维护者报告，并非所有资产的独立实证。代码许可 GPL-3.0-or-later，输出、模型及第三方许可独立；未安装、生成或运行。
 
 标签: `Rust` · `MCP` · `Solid modeling` · `GLB` · `Game asset inspection`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/AndreaDev3D/Marmor/tree/f0b0fdf932ce776650b60f1fe2f2952673f6b376) · [Pinned project code license](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/LICENSE) · [Pinned author README](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/README.md) · [Pinned upstream and change attribution](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/NOTICE) · [Pinned workspace metadata](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/Cargo.toml)
+
+**[OpenVFX](https://github.com/open-era/OpenVFX)**
+
+固定 README、软件包元数据和接入文档说明可配置特效及 Three.js、Phaser、PixiJS、Canvas 2D、WebGL2 共用运行层；其他引擎可采用精灵图。维护者声明托管 MCP 端点和自有对比实验，性能与外部资产库权利未独立核实。仓库软件许可 Zlib；第三方资产及外部媒体条款独立。未安装、调用服务、生成或播放。
+
+标签: `TypeScript` · `VFX` · `Three.js` · `Canvas` · `MCP`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/open-era/OpenVFX/tree/3d0544f730545a37bf2725ae95e41842c6074bde) · [Pinned author README](https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/README.md) · [Pinned project code license](https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/LICENSE) · [Pinned package.json](https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/package.json) · [Pinned docs/INTEGRATIONS.md](https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/docs/INTEGRATIONS.md) · [Pinned plugins/README.md](https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/plugins/README.md)
+
+**[Maneki VFX](https://github.com/francosae/maneki-vfx)**
+
+固定文档说明二维与三维特效层、锚点绑定、风格预设和局内运行控制，包括闪光与震动缩放。维护者要求工作流使用 Godot 4.7 或以上版本、显示器和 GPU。代码 MIT；THIRD_PARTY.md 明确字体、测试动作、岩石模型、商标及专有演示媒体的独立权利。维护者示例未独立运行；未安装、渲染或复用资产。
+
+标签: `Godot` · `VFX` · `GLSL` · `JSON` · `Agent skill`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/francosae/maneki-vfx/tree/38e2a71403ebbf30bab5836360419b0c7c5a9a32) · [Pinned author README](https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/README.md) · [Pinned project code license](https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/LICENSE) · [Pinned docs/in-your-game.md](https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/docs/in-your-game.md) · [Pinned THIRD_PARTY.md](https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/THIRD_PARTY.md)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -7935,6 +7956,7 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 | [Keyframe Coach](https://github.com/Guilherme-M-Mateus/keyframe-coach) · 2026 | Claude Code 文本技能，用于规划、审查和导出 Blender 虚构游戏角色动画。 | 工具与平台 | 需求规划 / 美术资产 / 测试验证 |
 | [Blender Unreal Pipeline Skill](https://github.com/AiverReaver/blender-unreal-pipeline-skill) · 2026 | Claude Code 技能，记录 Blender 到 Unreal 游戏资产交接及验证流程。 | 工具与平台 | 需求规划 / 美术资产 / 测试验证 |
 | [Codex Godot Game Studio](https://github.com/jeffxuan/codex-godot-game-studio) · 2026 | 八项面向 Godot 的 Codex 技能及便携 Python 检查，服务游戏项目与发布证据。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [Isometric Game Agent Skills](https://github.com/0xheycat/isometric-game-skills) · 2026 | 面向等距视角资产流程、瓦片地图、深度排序、拾取和 Canvas2D 场景原型的 Agent 技能合集。 | 工具与平台 | 需求规划 / 美术资产 / 代码开发 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -8014,6 +8036,12 @@ MIT v1.4.0 源码包含开发技能、发布前检查及网页试玩循环验证
 作者的确定性策略游戏经验形成共用规则命令、种子模拟、内容验证及明确测试成功标准。固定作者 CI 33710480733、33710444697 两次成功，仅 Python 编译、工具测试、项目 fixture 审计、内容 fixture 校验及私密/生成文件排除，并未证明引擎运行或独立验证。MIT 源码；作者说明 Donchitos/Claude-Code-Game-Studios 的 MIT 打包灵感，不等于上游所有权；作者称不含游戏业务素材/数据。未访问本地项目、私密反馈或凭据，不安装执行或写入。
 
 标签: `Godot 4` · `Codex` · `Deterministic QA`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/jeffxuan/codex-godot-game-studio/tree/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213) · [Pinned code license](https://github.com/jeffxuan/codex-godot-game-studio/blob/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213/LICENSE) · [Pinned author documentation](https://github.com/jeffxuan/codex-godot-game-studio/blob/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213/README.md) · [Exact author workflow result (not independently run)](https://github.com/jeffxuan/codex-godot-game-studio/actions/runs/33710480733) · [Exact author workflow result (not independently run)](https://github.com/jeffxuan/codex-godot-game-studio/actions/runs/33710444697)
+
+**[Isometric Game Agent Skills](https://github.com/0xheycat/isometric-game-skills)**
+
+固定 README、演示 README 与纯 JavaScript 引擎代码说明可复用的等距坐标变换、深度排序、程序化地形和镜头控制，含坐标往返及排序测试用例。演示是交互场景，不能证明完整游戏；测试仅审阅源码，未独立执行。仓库代码 MIT，模型、生成美术及第三方依赖条款独立。未安装或运行。
+
+标签: `Agent skills` · `Isometric` · `Canvas2D` · `Tilemap` · `Depth sorting`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/0xheycat/isometric-game-skills/tree/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d) · [Pinned author README](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/README.md) · [Pinned project code license](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/LICENSE) · [Pinned demo/README.md](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/demo/README.md) · [Pinned engine/iso.js](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/engine/iso.js) · [Pinned engine/iso.test.mjs](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/engine/iso.test.mjs)
 
 </details>
 
