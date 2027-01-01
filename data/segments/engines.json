@@ -2968,5 +2968,101 @@
     ],
     "year": 2026,
     "verified": "2026-12-31"
+  },
+  {
+    "id": "corvus-aegisodin",
+    "name": "Corvus",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-oriented local-first Rust/Bevy engine with text protocol, headless scripted physics playtests and snapshots.",
+    "detail": "Pinned workspace uses Bevy, avian3d enhanced determinism, Luau and a compact stdio/MCP protocol. Author source test compares a seeded windowless play session trace and final state with replay; this does not prove all games or platforms are bit-exact. Exact author CI 52370604261 passed lint and Linux/Windows workspace tests, not independent execution or rendered performance. Code license MIT OR Apache-2.0; third-party terms separate.",
+    "url": "https://github.com/AegisOdin/Corvus",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/AegisOdin/Corvus/tree/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a"
+      },
+      {
+        "label": "Pinned project code license",
+        "url": "https://github.com/AegisOdin/Corvus/blob/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a/LICENSE-MIT"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/AegisOdin/Corvus/blob/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a/README.md"
+      },
+      {
+        "label": "Pinned test or implementation source",
+        "url": "https://github.com/AegisOdin/Corvus/blob/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a/crates/engine-cli/tests/play.rs"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/AegisOdin/Corvus/actions/runs/52370604261"
+      }
+    ],
+    "tags": [
+      "Rust",
+      "Bevy",
+      "Luau",
+      "Agent engine",
+      "Replay testing"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "yantra-engine-sbdhkfl",
+    "name": "Yantra Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Rust/wgpu 3D engine with structured scenes, offscreen rendering and scripted telemetry assertions.",
+    "detail": "Pinned author source exposes a Simulation trait, timed input spans and frame captures plus path-based expectations over JSON telemetry. Test reports and PNG frames are designed to use the normal renderer; no independent GPU, rendering or determinism result. Starter smoke and game-over playtest JSON present in the exact tree; no matching push CI returned. MIT source license, third-party and starter assets separate.",
+    "url": "https://github.com/sbdhkfl/yantra-engine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sbdhkfl/yantra-engine/tree/8ac682bff28a07b1bb724b72fa7afbe634c6bba1"
+      },
+      {
+        "label": "Pinned project code license",
+        "url": "https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/README.md"
+      },
+      {
+        "label": "Pinned test or implementation source",
+        "url": "https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/src/script.rs"
+      }
+    ],
+    "tags": [
+      "Rust",
+      "wgpu",
+      "Headless rendering",
+      "Agent engine",
+      "Telemetry assertions"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

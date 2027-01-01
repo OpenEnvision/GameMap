@@ -87111,5 +87111,670 @@
         "Paper terms: CC BY 4.0. Software, data, models, media and third-party asset rights separate. Author results only; no independent reproduction."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2612-49288",
+    "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+    "description": "Coding-agent search and differentiable fitting produce editable procedural Blender materials from image or text inputs.",
+    "authors": "Chong Zeng, Xuanda Yang, Lvmin Zhang, Miloš Hašan, Maneesh Agrawala",
+    "year": 2026,
+    "publication": "arXiv v1, 30 December 2026; ICLR 2027 (author-reported)",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Procedural materials",
+      "Blender shader programs",
+      "Differentiable fitting"
+    ],
+    "url": "https://arxiv.org/abs/2612.49288v1",
+    "arxivId": "2612.49288",
+    "pdfUrl": "https://arxiv.org/pdf/2612.49288v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.49288v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper, methods, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.49288v1"
+      }
+    ],
+    "classification": "A video generator supplies relighting and oblique view targets, then a coding agent revises a Blender program while continuous parameters are optimized with a differentiable renderer. Authors report 9.3–26.1% lower LPIPS across four datasets relative to the strongest respective baselines. Generated observations do not identify a unique physical material; complex patterns, relief and very large node graphs remain difficult. Paper states code/data at project page, but the page was inaccessible in source review; no repository or license confirmed, no independent execution.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://matduet-agent.github.io"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.49288v1"
+        },
+        {
+          "label": "Versioned paper, methods, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.49288v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://matduet-agent.github.io"
+        }
+      ],
+      "notes": [
+        "paper-only; author project page inaccessible, code availability not independently established",
+        "Paper-only review; implementation, model, data and third-party asset rights remain separate. Published metrics are author claims, not independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-50153",
+    "title": "The Next Step in 3D Generation Post-Training",
+    "description": "Reward-based post-training across single- and multi-stage text/image-conditioned 3D generators.",
+    "authors": "Cao Duy, Hong-Phuc Lai, Anh Tran, Phong Nguyen",
+    "year": 2026,
+    "publication": "arXiv v1, 31 December 2026; ICLR 2027 (author-reported)",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "3D asset generation",
+      "Reinforcement post-training",
+      "Multi-view rewards"
+    ],
+    "url": "https://arxiv.org/abs/2612.50153v1",
+    "arxivId": "2612.50153",
+    "pdfUrl": "https://arxiv.org/pdf/2612.50153v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.50153v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper, methods, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.50153v1"
+      }
+    ],
+    "classification": "Reference-aligned and opposite-view rewards address image alignment and unobserved regions; a branching rollout assigns stage-specific geometry and texture credit. In author Table 2 text-conditioned TIGON with CFG, mean CLIP 0.306→0.318 and Uni3D 0.177→0.183; image-conditioned comparisons in Table 3 vary by base model and metric. Limitations: small prompts, exponential multi-stage cost, rewards do not explicitly assess fine geometry or PBR materials. Project page inaccessible in source review. No code/weights verified or independent inference.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://caoduycp03.github.io/projects/Next3DGen"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.50153v1"
+        },
+        {
+          "label": "Versioned paper, methods, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.50153v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://caoduycp03.github.io/projects/Next3DGen"
+        }
+      ],
+      "notes": [
+        "paper-only; project page inaccessible, code/weights not verified",
+        "Paper-only review; implementation, model, data and third-party asset rights remain separate. Published metrics are author claims, not independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-51081",
+    "title": "Post-Training Compression of Triangle Splatting with Geometry-Guided Appearance Coding",
+    "description": "Training-free compression of triangle-splat scenes using decoded geometry to structure appearance coding.",
+    "authors": "Rezvan Joshaghani, Steven Cutchin",
+    "year": 2026,
+    "publication": "arXiv v1, 31 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "runtime",
+    "roles": [
+      "runtime",
+      "model"
+    ],
+    "topics": [
+      "Triangle splatting",
+      "Asset compression",
+      "Rate-distortion"
+    ],
+    "url": "https://arxiv.org/abs/2612.51081v1",
+    "arxivId": "2612.51081",
+    "pdfUrl": "https://arxiv.org/pdf/2612.51081v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.51081v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper, methods, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.51081v1"
+      }
+    ],
+    "classification": "Geometry is encoded first; decoder and encoder regenerate the same octree and transform appearance on it. Authors report 21.2× smaller files over 13 scenes with mean PSNR drop 0.28 dB and 47.7% lower interpolated sizes than their JPEG XL baseline at matched PSNR. Geometry remains unpruned, one quality level per file, 16-bit vertex grid limits high quality and decoded triangle count is unchanged: no expected rendering speedup. No direct author code repository found in paper/repository search; no independent encoder, viewer, or rendering validation.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.51081v1"
+        },
+        {
+          "label": "Versioned paper, methods, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.51081v1"
+        }
+      ],
+      "notes": [
+        "paper-only; no confirmed code",
+        "Paper-only review; implementation, model, data and third-party asset rights remain separate. Published metrics are author claims, not independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-51061",
+    "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+    "description": "Agent swarms iteratively rewrite a mechanistic simulator against recorded robot next-frame prediction error.",
+    "authors": "Lunjun Zhang, Jimmy Ba",
+    "year": 2026,
+    "publication": "arXiv v1, 31 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "foundation",
+    "roles": [
+      "foundation",
+      "test",
+      "model"
+    ],
+    "topics": [
+      "Mechanistic world models",
+      "Simulator validation",
+      "Coding-agent swarms"
+    ],
+    "url": "https://arxiv.org/abs/2612.51061v1",
+    "arxivId": "2612.51061",
+    "pdfUrl": "https://arxiv.org/pdf/2612.51061v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.51061v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper, methods, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.51061v1"
+      }
+    ],
+    "classification": "Authors use 105 gold episodes (70 training, 35 validation) and report 9,482 agent-hours, validation PSNR 14.92 versus 14.61 dB fixed simulator and 13.72 dB Cosmos 64B, with new solvers and 16/20 published lab comparison wins. Passive data, small validation suite, simulator control not active physical robot loop, oversight scalability open; not a verified game engine or independent result. Paper CC BY 4.0; project page inaccessible during review, implementation/data license unconfirmed.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://www.cs.toronto.edu/~lunjun/evolving-physics-simulators/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.51061v1"
+        },
+        {
+          "label": "Versioned paper, methods, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.51061v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://www.cs.toronto.edu/~lunjun/evolving-physics-simulators/"
+        }
+      ],
+      "notes": [
+        "paper-only; project page inaccessible, code/data license unconfirmed",
+        "Paper-only review; implementation, model, data and third-party asset rights remain separate. Published metrics are author claims, not independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-51054",
+    "title": "PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting",
+    "description": "Training-free block-prefix levels of detail share original Gaussian records across multiple camera views.",
+    "authors": "Cosmin Bararu",
+    "year": 2026,
+    "publication": "arXiv v1, 31 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "runtime",
+    "roles": [
+      "runtime",
+      "model"
+    ],
+    "topics": [
+      "Multi-camera rendering",
+      "Level of detail",
+      "Gaussian splatting"
+    ],
+    "url": "https://arxiv.org/abs/2612.51054v1",
+    "arxivId": "2612.51054",
+    "pdfUrl": "https://arxiv.org/pdf/2612.51054v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.51054v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper, methods, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.51054v1"
+      }
+    ],
+    "classification": "Author tests report 25.7–29.8% fewer distinct records than duplicated level copies in four-camera experiments and median 51–52 equivalent whole-rig FPS for eleven native 4K views on one L40S. These are author-rendered results for tested scenes, not generic game performance. Lean proof scope covers prefix bounds and stated pricing/sensitivity models; fitting and rendering quality remain empirical. No confirmed implementation or independent execution.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.51054v1"
+        },
+        {
+          "label": "Versioned paper, methods, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.51054v1"
+        }
+      ],
+      "notes": [
+        "paper-only; implementation/proofs availability unconfirmed",
+        "Paper-only review; implementation, model, data and third-party asset rights remain separate. Published metrics are author claims, not independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-51075",
+    "title": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
+    "description": "Conservative Gaussian tile coverage for nonlinear cameras, separating formally checked identities from empirical rendering checks.",
+    "authors": "Cosmin Bararu",
+    "year": 2026,
+    "publication": "arXiv v1, 31 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "runtime",
+    "roles": [
+      "runtime",
+      "test"
+    ],
+    "topics": [
+      "Nonlinear rendering",
+      "Conservative coverage",
+      "Formal verification"
+    ],
+    "url": "https://arxiv.org/abs/2612.51075v1",
+    "arxivId": "2612.51075",
+    "pdfUrl": "https://arxiv.org/pdf/2612.51075v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.51075v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper, methods, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.51075v1"
+      }
+    ],
+    "classification": "Author reports pixel equality against own unpruned reference in 24 tested static and rolling-shutter 4K views; 89 Lean theorems cover exact discrete/algebraic properties, not all floating-point and continuous behavior. Research renderer static culling and emission showed 3–12% gains on tested GPUs, but optimized UT retains speed advantage on some conditions and current production culling is faster. No confirmed public implementation, no independent GPU or proof replay.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.51075v1"
+        },
+        {
+          "label": "Versioned paper, methods, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.51075v1"
+        }
+      ],
+      "notes": [
+        "paper-only; implementation/proofs availability unconfirmed",
+        "Paper-only review; implementation, model, data and third-party asset rights remain separate. Published metrics are author claims, not independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-47492",
+    "title": "Horizon4D: Scaling Text-Driven 4D Mesh Generation with Compact Trajectory Voxel Latents",
+    "description": "Text-conditioned vertex animation preserves mesh topology using position-and-component trajectory voxels and compact temporal latents.",
+    "authors": "Zhangyu Jin, Chao Li, Xin Tong, Yuanming Hu, Andrew Feng",
+    "year": 2026,
+    "publication": "arXiv v1, 29 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Mesh animation",
+      "4D generation",
+      "Topology consistency"
+    ],
+    "url": "https://arxiv.org/abs/2612.47492v1",
+    "arxivId": "2612.47492",
+    "pdfUrl": "https://arxiv.org/pdf/2612.47492v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.47492v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper, methods, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.47492v1"
+      }
+    ],
+    "classification": "Authors report Horizon-1600h contains 1,628 hours across 115K artist-created objects, topology-preserving deformation and improved cross-component sticking. Table 4 zero-shot Motion Quality judge preference 53.4%, FVD129.2; geometry CD-3D0.0909 is not best. User preference 46 participants; distinct metrics not engine-ready animation or rigging verification. Official project page says code coming soon; paper CC BY4, dataset release and model license unverified and paper states research-only dataset. No code, models, or animation media used.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://jinzhangyu.github.io/projects/Horizon4D/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.47492v1"
+        },
+        {
+          "label": "Versioned paper, methods, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.47492v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://jinzhangyu.github.io/projects/Horizon4D/"
+        }
+      ],
+      "notes": [
+        "code coming soon per author site; paper CC BY4 only; dataset and weights release unconfirmed",
+        "Paper-only review; implementation, model, data and third-party asset rights remain separate. Published metrics are author claims, not independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-47900",
+    "title": "HighVisc-GS: Physics-Aware Simulation of Highly Viscous Materials with 3D Gaussian Splatting",
+    "description": "Physics-aware animation of high-viscosity reconstructed materials using a shared reference configuration for solver and Gaussian appearance.",
+    "authors": "Yidan Fan, Yihan Cao, Renjiao Yi, Kai Xu, Chenyang Zhu",
+    "year": 2026,
+    "publication": "arXiv v1, 30 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime"
+    ],
+    "topics": [
+      "Deformable materials",
+      "Physics-aware rendering",
+      "Gaussian splatting"
+    ],
+    "url": "https://arxiv.org/abs/2612.47900v1",
+    "arxivId": "2612.47900",
+    "pdfUrl": "https://arxiv.org/pdf/2612.47900v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.47900v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper, methods, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.47900v1"
+      }
+    ],
+    "classification": "Authors separate physical verification from visual plausibility and report analytical comparison plus measured honey spreading using independently measured properties. Relevant to deformable visual effects, not evidence of real-time gameplay simulation or independently confirmed engine integration. Official author project page code is marked soon; no repo/license for implementation verified. No code, asset or media fetched.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://highvisc-gs.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.47900v1"
+        },
+        {
+          "label": "Versioned paper, methods, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.47900v1"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://highvisc-gs.github.io/"
+        }
+      ],
+      "notes": [
+        "code soon (author site); paper only, source/model license unconfirmed",
+        "Paper-only review; implementation, model, data and third-party asset rights remain separate. Published metrics are author claims, not independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-48619",
+    "title": "Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed",
+    "description": "History-matched change detection separates persistent world-state transitions from appearance-only differences.",
+    "authors": "Shubh Garg, Divyansh Pandey, Kapil Wanaskar, Aman Chadha, Vinija Jain, Gaytri Jena, Amit Sheth",
+    "year": 2026,
+    "publication": "arXiv v1, 30 December 2026 (submitted to ICWM 2027)",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "model"
+    ],
+    "topics": [
+      "World-state change",
+      "Temporal verification",
+      "Matched negative controls"
+    ],
+    "url": "https://arxiv.org/abs/2612.48619v1",
+    "arxivId": "2612.48619",
+    "pdfUrl": "https://arxiv.org/pdf/2612.48619v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.48619v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Section 6.2 and Table 2: matched change and no-change histories",
+        "url": "https://arxiv.org/html/2612.48619v1#S6.SS2"
+      },
+      {
+        "label": "Versioned full paper and limitations",
+        "url": "https://arxiv.org/html/2612.48619v1"
+      }
+    ],
+    "classification": "In the authors' simulated-house study, 403 changed revisits and 403 matched unchanged controls share identical return images, making endpoint-only scoring chance (AUC 0.5) by construction. Interaction contrast with an action-conditioned predictor reports 0.635 balanced AUC versus 0.519 prediction-only; a supervised comparator with the same pairs, masks and predictor achieves 0.643, so the contrast loss is not uniquely superior. The more favorable original-test 0.769 includes endpoint information. A closed-loop patrol result also underperforms random and time-since-last-inspection policies at one-third budget, so do not generalize the memory question experiment to closed-loop selection. Useful methodological reference for history-sensitive game-world evaluation, not evidence that a particular game or WorldAtlas judge fails. Paper only; authors' checklist says code/generated data are not released yet. No independent implementation, data, weights or results run.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/abs/2612.48619v1"
+        },
+        {
+          "label": "Balanced experiment and controls, Table 2",
+          "url": "https://arxiv.org/html/2612.48619v1#S6.SS2"
+        },
+        {
+          "label": "Full text, appendix and open-access checklist",
+          "url": "https://arxiv.org/html/2612.48619v1"
+        }
+      ],
+      "notes": [
+        "arXiv perpetual non-exclusive distribution license for paper; does not license software or data for reuse.",
+        "Authors explicitly answer no to open code/generated-data access, with a stated plan to release at camera-ready stage; linked implementation not verified. External datasets have separate terms.",
+        "Author-reported results, no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-47971",
+    "title": "Game as Environment: Advancing Spatial Reasoning in VLMs with a 3D Open-World Game",
+    "description": "A game-derived spatial VQA data engine with procedural scene geometry, verifiable labels, and text-shortcut auditing for vision-language model adaptation.",
+    "authors": "Zecong Tang, Qing Zong, Junhao Shen, Haoran Li, Li Luo, Xingjian Ran, Guozheng Li, Yue Guo, Zhanqiu Zhang, Yiwen Guo, Bo Dai",
+    "year": 2026,
+    "publication": "arXiv v1, 30 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Game-derived spatial supervision",
+      "Camera geometry",
+      "Label consistency and shortcut auditing"
+    ],
+    "url": "https://arxiv.org/abs/2612.47971v1",
+    "arxivId": "2612.47971",
+    "pdfUrl": "https://arxiv.org/pdf/2612.47971v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.47971v1"
+      },
+      {
+        "label": "Author project release roadmap (not yet released)",
+        "url": "https://github.com/zecongtang0410/Game-as-Environment/blob/011676df63819ebd47613f690bffb5f34ba77f2f/README.md#release-roadmap"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Section 4: main results and ablations",
+        "url": "https://arxiv.org/html/2612.47971v1#S4"
+      },
+      {
+        "label": "Section 9: raw and filtered spatial annotations",
+        "url": "https://arxiv.org/html/2612.47971v1#S9"
+      },
+      {
+        "label": "Section 10: limitations",
+        "url": "https://arxiv.org/html/2612.47971v1#S10"
+      }
+    ],
+    "classification": "The authors construct Minecraft scenes and query geometry and visibility to synthesize VQA. The CPU-only claim applies to the data engine, not the VLM training. With 500K examples, the authors report mean accuracy changes of 48.9% to 64.4% and 52.6% to 65.4% for Qwen2.5-VL-7B and Qwen3-VL-8B over six selected spatial benchmarks. At 100K examples, removing lexical debiasing and semantic-answer balancing decreases average accuracy from 62.0% to 59.7%, while SAT-Real individually rises from 79.0% to 80.0%. Appendix 9 reports 6,800 mixed-sign lateral camera-motion training labels; pure SAT training with raw versus filtered rows reports SAT-Synth EgoM 29.7% versus 100.0%, and SAT-Real overall 52.0% versus 67.3%. These are author-reported observations, not independent label verification. Assessment is passive, uses one voxel game, and does not establish interactive game control or real-world absolute scale. Author repository explicitly marks the engine and dataset unreleased; no implementation, data, weights, audio, or runtime acquired.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project and unreleased engine/dataset roadmap",
+          "url": "https://github.com/zecongtang0410/Game-as-Environment"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Versioned manuscript",
+          "url": "https://arxiv.org/abs/2612.47971v1"
+        },
+        {
+          "label": "Versioned results, ablations and assumptions",
+          "url": "https://arxiv.org/html/2612.47971v1#S4"
+        },
+        {
+          "label": "Appendix 9 camera-direction label audit",
+          "url": "https://arxiv.org/html/2612.47971v1#S9"
+        },
+        {
+          "label": "Pinned release roadmap",
+          "url": "https://github.com/zecongtang0410/Game-as-Environment/blob/011676df63819ebd47613f690bffb5f34ba77f2f/README.md#release-roadmap"
+        },
+        {
+          "label": "Pinned repository license",
+          "url": "https://github.com/zecongtang0410/Game-as-Environment/blob/011676df63819ebd47613f690bffb5f34ba77f2f/LICENSE"
+        }
+      ],
+      "notes": [
+        "Paper has arXiv perpetual non-exclusive distribution terms. The visible project repository carries Apache-2.0 text; that does not establish licensing or availability of the unreleased engine, dataset, Minecraft assets or model weights.",
+        "README explicitly lists the engine and 500K dataset as unreleased. No current functional source repository or dataset link confirmed; project page retained solely as an author release-status reference.",
+        "Numbers are reported by the authors. No independent reproduction or execution."
+      ]
+    }
   }
 ]

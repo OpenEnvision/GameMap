@@ -4503,5 +4503,33 @@
   "resource:b2d-bjarneo": {
     "summary": "Blood 语言二维/三维游戏引擎及原生/WASM构建链。",
     "detail": "作者早期引擎面向Linux/Windows/Android/browser，含无头测试指南与AI skill。精确CI52572717713单Ubuntu任务单元/集成、docs和非空WASM build过；非空二进制非浏览器试玩，无该次Windows/Android运行CI。合成刚体测试检查落地/质量/接触，非普遍物理正确。作者RTX2080 SUPER的20万crowd .7ms、百万移动对象3ms是组件负载，不证明全项目帧预算/全部硬件。MIT引擎自有源码、Box2D/Box3D/Vera独立署名；未取/运行示例、二进制、音视频或引擎。"
+  },
+  "resource:corvus-aegisodin": {
+    "summary": "面向 Agent 的本地优先 Rust/Bevy 游戏引擎，支持文本协议、无窗口脚本物理测试和快照。",
+    "detail": "固定版本使用 Bevy、avian3d 增强确定性、Luau 与紧凑 stdio/MCP 协议。作者源测试比较固定种子下无窗口会话的事件轨迹与最终状态和回放结果，并不证明所有游戏或平台均逐位确定。精确作者 CI 52370604261 的 lint 与 Linux/Windows 工作区测试通过；未独立运行或测试渲染性能。代码 MIT OR Apache-2.0，第三方许可独立。"
+  },
+  "resource:yantra-engine-sbdhkfl": {
+    "summary": "Rust/wgpu 三维引擎，支持结构化场景、离屏渲染与脚本化遥测断言。",
+    "detail": "固定版本源码提供 Simulation trait、定时输入、帧截图及对 JSON 遥测路径的条件断言。测试报告和 PNG 帧设计为与正常渲染器共享；未独立验证 GPU、渲染或确定性结果。精确源码树包含启动模板 smoke 与 game-over 测试 JSON；未发现对应 push CI。MIT 源码许可，第三方与模板素材另计。"
+  },
+  "resource:hoard-krisuni": {
+    "summary": "面向 Agent 辅助建模、标注、修改和版本选择的共享资产审阅看板。",
+    "detail": "作者的本地流程按阶段组织资产版本，提供版本对比、模型部件标注，并将方案审阅关联至 Agent 会话。已查阅的 Python 服务代码导入工作区、注册表、预览、任务、动画、方案以及 Blender 和 Unreal 集成组件。MIT 许可仅覆盖原始软件，资产、渲染器及 Agent 服务的条款另行适用。未独立运行连接、模型编辑、测试或方案流程。"
+  },
+  "resource:strataweft-fokusnikd": {
+    "summary": "本地故事转世界编译工具，可检查设计选择、世界状态和移动路线。",
+    "detail": "已固定的开发版 README 区分本地 2.3.0 路线示例与公开 2.2.0 示例。已查阅的 Node.js 命令行代码提供草稿、审阅、确认、构建、检查、验证和离线查看器命令，并检查新输出路径和前序版本。作者明确其生成物是受约束的低多边形世界研究，而非完整游戏；引擎集成、控制器调校和试玩仍需另行完成。MIT 仅覆盖项目原始材料，引用作品权利另计。未安装 Agent 扩展、运行示例、下载资产或独立验证生成世界。"
+  },
+  "resource:bowerbird-lumiogames": {
+    "summary": "基于本地文件夹的游戏资产管理，提供来源追踪、审阅、版本对比和 Agent 接口。",
+    "detail": "作者公开源码的资产库记录资产旁车元数据、关系与上游更新、审阅阶段、版本历史及完整性问题。已查阅的 MCP 服务和能力定义与命令行共享接口；作者文档另描述缩略图、模型查看和版本比较。主体采用 PolyForm Shield 1.0.0 加 LumioGames 附加许可和商标说明；插件 SDK、构建工具与 schema 分别采用 MIT。主体许可限制竞争性资产管理与游戏开发产品，包括部分集成场景。据作者文档，本地 Web 服务没有登录权限控制。未安装、启动服务、访问资产、运行测试或采用图像。"
+  },
+  "resource:sparkloom-voldwyce": {
+    "summary": "由 Agent 编排的游戏美术流程，连接资产准备、审阅与面向引擎的验证。",
+    "detail": "已查阅 Python 包提供命令行、工作目录和 JSONL 来源日志。作者文档描述本地模型及 Blender 图形工作流、重拓扑、贴图烘焙、绑定、精灵图、引擎导出与自动试玩审阅。原始程序采用 MIT，随附第三方材料保留各自条款；固定版本的第三方说明明确列出付费、受限及需另行许可的组件与集成，因此不作所有模型或输出均可商用的保证。未取得或运行工作流、安装器、外部服务、模型、游戏、音视频或受限材料。"
+  },
+  "resource:threejs-scene-craft-cerate": {
+    "summary": "面向玩家视角场景构图、精修和视觉检查的 Codex Skill 与 JavaScript 辅助模块。",
+    "detail": "固定版本技能文档描述从实际游戏相机检查场景，对比同一场景种子、机位和画质设置，精修时保留操控与碰撞。已查阅 JavaScript 代码实现有边界的固定种子 XZ 散布与相机视锥投影，后者明确不判断遮挡。审阅提交未找到根 LICENSE，因此不声称技能或辅助代码采用开源许可。附带 MIT 参考声明指向 EKKOLearnAI 的独立 inch-away 项目，参考图与技能本身的权利不可混同。未安装技能、获取原图、执行代码或验证实际游戏。"
   }
 }

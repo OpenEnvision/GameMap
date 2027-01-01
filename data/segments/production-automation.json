@@ -3385,5 +3385,101 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "bowerbird-lumiogames",
+    "name": "Bowerbird",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Folder-based game asset management with provenance, review, version comparison and agent-facing tools.",
+    "detail": "The author's source-available asset library tracks asset-side metadata, lineage and upstream changes, review stages, revision history and integrity issues. The pinned MCP and capability-table implementation shares interfaces with a CLI; documentation also describes thumbnail, model-view and version comparison features. Core terms are PolyForm Shield 1.0.0 with LumioGames' additional permissions and trademark notice; the plugin SDK, build tool and schema are individually MIT. The core license restricts competing asset management and game development products, including certain integrations. Local web service has no account permissions according to author docs. No install, network service, asset access, running tests or artwork adoption.",
+    "url": "https://github.com/LumioGames/Bowerbird",
+    "links": [
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/README.en.md"
+      },
+      {
+        "label": "MCP server source",
+        "url": "https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/packages/mcp/src/index.ts"
+      },
+      {
+        "label": "Shared capability source",
+        "url": "https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/packages/mcp/src/capabilities.ts"
+      },
+      {
+        "label": "Core license and additional permission",
+        "url": "https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/LICENSE"
+      },
+      {
+        "label": "Separate MIT plugin SDK license",
+        "url": "https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/packages/plugin-sdk/LICENSE"
+      }
+    ],
+    "tags": [
+      "Asset management",
+      "Provenance",
+      "Version review",
+      "MCP"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "sparkloom-voldwyce",
+    "name": "Sparkloom",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-directed game-art workflow connecting asset preparation, review and engine-oriented validation.",
+    "detail": "The reviewed Python package exposes a CLI, work directories and JSONL provenance logging. Author documentation describes local model/Blender/graphics workflows, retopology, texture baking, rigging, sprites, engine export and automated playtest review. The original program is MIT; bundled third-party materials keep separate terms. The pinned third-party notice explicitly identifies paid and restricted components and integrations requiring separate permission, so no blanket commercial-output or model rights claim is made. No workflow, installer, external service, model, game, audio, video or license-restricted materials were acquired or run.",
+    "url": "https://github.com/Voldwyce/sparkloom",
+    "links": [
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/README.md"
+      },
+      {
+        "label": "Python package metadata",
+        "url": "https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/pyproject.toml"
+      },
+      {
+        "label": "CLI source",
+        "url": "https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/sparkloom/cli.py"
+      },
+      {
+        "label": "Original program license",
+        "url": "https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/LICENSE"
+      },
+      {
+        "label": "Third-party dependency and rights notes",
+        "url": "https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/docs/TERCEROS.md"
+      }
+    ],
+    "tags": [
+      "Asset pipeline",
+      "Agent workflow",
+      "Visual QA",
+      "Engine export"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

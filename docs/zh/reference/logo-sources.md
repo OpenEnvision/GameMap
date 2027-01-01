@@ -651,6 +651,13 @@
 | Debrief | kafk3d | 维护者 | [一手来源](https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | HBridge | Buap | 维护者 | [一手来源](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | b2d | Bjarne Oeverli | 维护者 | [一手来源](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Corvus | The Corvus Contributors | 维护者 | [一手来源](https://github.com/AegisOdin/Corvus/blob/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a/LICENSE-MIT) | 仅署名维护者 | 仅显示维护者名称 |
+| Yantra Engine | sbdhkfl | 维护者 | [一手来源](https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Hoard | KrisUni | 维护者 | [一手来源](https://github.com/KrisUni/hoard/blob/711c18ba9a4de1043f35ed820b81f24fdf0b5a02/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Strataweft | Strataweft contributors | 维护者 | [一手来源](https://github.com/Fokusnikd/strataweft/blob/cfbefc2c1c2d24d249f2378d211512ae829189a9/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Bowerbird | LumioGames | 维护者 | [一手来源](https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Sparkloom | Voldwyce | 维护者 | [一手来源](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Three.js Scene Craft | cerate | 维护者 | [一手来源](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3225,3 +3232,31 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### b2d
 
 按固定一手来源仅署名维护者 Bjarne Oeverli；MIT 源码范围，宿主、依赖及第三方资产权益独立，未采用标志或素材。
+
+### Corvus
+
+按固定一手来源仅署名维护者 The Corvus Contributors；MIT OR Apache-2.0 适用明确源码范围，宿主、依赖和第三方资产权利独立，未采用标志或素材。
+
+### Yantra Engine
+
+按固定一手来源仅署名维护者 sbdhkfl；MIT 适用明确源码范围，宿主、依赖和第三方资产权利独立，未采用标志或素材。
+
+### Hoard
+
+按固定一手来源仅署名维护者 KrisUni；原始软件 MIT，资产、渲染器及代理服务权利独立。未采用标志或素材。
+
+### Strataweft
+
+按固定一手来源仅署名维护者 Strataweft contributors；原始项目 MIT，第三方参考作品的权利独立。未采用标志或素材。
+
+### Bowerbird
+
+按固定一手来源仅署名维护者 LumioGames；核心 PolyForm Shield 1.0.0 及附加许可限制，SDK、构建工具和 schema 单独 MIT；不作整体开源声明。未采用标志或素材。
+
+### Sparkloom
+
+按固定一手来源仅署名维护者 Voldwyce；原始程序 MIT，第三方付费或受限组件另遵许可。未采用标志或素材。
+
+### Three.js Scene Craft
+
+按固定一手来源仅署名维护者 cerate；固定版本未找到项目根许可证，参考材料的 MIT 声明单独适用。未采用标志或素材。

@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1029 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1036 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -27,11 +27,11 @@
 
 - [1. 编程智能体](#agents) — 26 项资源
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
-- [3. 引擎与渲染](#engines) — 163 项资源
+- [3. 引擎与渲染](#engines) — 165 项资源
 - [4. 2D 美术与精灵](#2d) — 345 项资源
-- [5. 3D 资产与动画](#3d) — 244 项资源
+- [5. 3D 资产与动画](#3d) — 247 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 165 项资源
+- [7. 游戏生成与设计](#production) — 167 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -880,6 +880,8 @@ Epic 的 UE5 工程内含大小两张城市地图。先打开 Small_City_LVL，�
 | [GML for Godot](https://github.com/TrashBash/GML-for-Godot) · 2026 | Godot 的 GML 语言扩展及 GameMaker 项目导入器。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Debrief](https://github.com/kafk3d/debrief) · 2026 | Godot 游戏内试玩反馈记录与编辑器审阅队列。 | 工具与平台 | 场景 / 测试验证 |
 | [b2d](https://github.com/bjarneo/b2d) · 2026 | Blood 语言二维/三维游戏引擎及原生/WASM构建链。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 测试验证 |
+| [Corvus](https://github.com/AegisOdin/Corvus) · 2026 | 面向 Agent 的本地优先 Rust/Bevy 游戏引擎，支持文本协议、无窗口脚本物理测试和快照。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 运行时 AI |
+| [Yantra Engine](https://github.com/sbdhkfl/yantra-engine) · 2026 | Rust/wgpu 三维引擎，支持结构化场景、离屏渲染与脚本化遥测断言。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 运行时 AI |
 | [Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA) · 2026 | 标志性的开源回合制末世生存 Roguelike 游戏，拥有程序化开放世界（CC-BY-SA-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
 | [Endless Sky](https://github.com/endless-sky/endless-sky) · 2026 | 使用 C++ 编写的开源太空探索、星际贸易与舰队战斗沙盒游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 美术资产 / 发布 |
 | [The Battle for Wesnoth](https://github.com/wesnoth/wesnoth) · 2026 | 经典的开源奇幻回合制战术策略游戏，含多条单人战役与在线对战（GPL-2.0+）。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 运行时 AI / 发布 |
@@ -1153,6 +1155,18 @@ Rust 嵌入 Luau 在 Roblox 外加载规则模块，相同seed前后比较，近
 作者早期引擎面向Linux/Windows/Android/browser，含无头测试指南与AI skill。精确CI52572717713单Ubuntu任务单元/集成、docs和非空WASM build过；非空二进制非浏览器试玩，无该次Windows/Android运行CI。合成刚体测试检查落地/质量/接触，非普遍物理正确。作者RTX2080 SUPER的20万crowd .7ms、百万移动对象3ms是组件负载，不证明全项目帧预算/全部硬件。MIT引擎自有源码、Box2D/Box3D/Vera独立署名；未取/运行示例、二进制、音视频或引擎。
 
 标签: `Game engine` · `Blood language` · `Engine QA`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/bjarneo/b2d/tree/c4772f3dee1db2dfdf4aa21d332fc64280fed481) · [Pinned code license](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/LICENSE) · [Pinned author documentation](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/README.md) · [Pinned docs/contributing.md](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/docs/contributing.md) · [Pinned src/solid3_tests.blood](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/src/solid3_tests.blood) · [Pinned .github/workflows/ci.yml](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/.github/workflows/ci.yml) · [Pinned NOTICE](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/NOTICE) · [Exact author workflow result (not independently run)](https://github.com/bjarneo/b2d/actions/runs/52572717713)
+
+**[Corvus](https://github.com/AegisOdin/Corvus)**
+
+固定版本使用 Bevy、avian3d 增强确定性、Luau 与紧凑 stdio/MCP 协议。作者源测试比较固定种子下无窗口会话的事件轨迹与最终状态和回放结果，并不证明所有游戏或平台均逐位确定。精确作者 CI 52370604261 的 lint 与 Linux/Windows 工作区测试通过；未独立运行或测试渲染性能。代码 MIT OR Apache-2.0，第三方许可独立。
+
+标签: `Rust` · `Bevy` · `Luau` · `Agent engine` · `Replay testing`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/AegisOdin/Corvus/tree/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a) · [Pinned project code license](https://github.com/AegisOdin/Corvus/blob/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a/LICENSE-MIT) · [Pinned author documentation](https://github.com/AegisOdin/Corvus/blob/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a/README.md) · [Pinned test or implementation source](https://github.com/AegisOdin/Corvus/blob/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a/crates/engine-cli/tests/play.rs) · [Exact author workflow result (not independently run)](https://github.com/AegisOdin/Corvus/actions/runs/52370604261)
+
+**[Yantra Engine](https://github.com/sbdhkfl/yantra-engine)**
+
+固定版本源码提供 Simulation trait、定时输入、帧截图及对 JSON 遥测路径的条件断言。测试报告和 PNG 帧设计为与正常渲染器共享；未独立验证 GPU、渲染或确定性结果。精确源码树包含启动模板 smoke 与 game-over 测试 JSON；未发现对应 push CI。MIT 源码许可，第三方与模板素材另计。
+
+标签: `Rust` · `wgpu` · `Headless rendering` · `Agent engine` · `Telemetry assertions`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/sbdhkfl/yantra-engine/tree/8ac682bff28a07b1bb724b72fa7afbe634c6bba1) · [Pinned project code license](https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/LICENSE) · [Pinned author documentation](https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/README.md) · [Pinned test or implementation source](https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/src/script.rs)
 
 **[Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA)**
 
@@ -5497,6 +5511,9 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [WindTree](https://github.com/Michalogene/windtree) · 2026 | 程序化关节树、风场动画及 GLB/参数配方导出。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [artifactgen](https://github.com/NikhilVerma/artifactgen) · 2026 | 程序化环境道具与PBR纹理，提供GLB及游戏引擎集成。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [HBridge](https://github.com/Buap/HBridge) · 2026 | Blender/Houdini 几何、属性和USD往返桥。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Hoard](https://github.com/KrisUni/hoard) · 2026 | 面向 Agent 辅助建模、标注、修改和版本选择的共享资产审阅看板。 | 工具与平台 | 美术资产 / 测试验证 |
+| [Strataweft](https://github.com/Fokusnikd/strataweft) · 2026 | 本地故事转世界编译工具，可检查设计选择、世界状态和移动路线。 | 工具与平台 | 需求规划 / 场景 |
+| [Three.js Scene Craft](https://github.com/cerate/threejs-scene-craft) · 2026 | 面向玩家视角场景构图、精修和视觉检查的 Codex Skill 与 JavaScript 辅助模块。 | 工具与平台 | 场景 / 测试验证 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -6195,6 +6212,24 @@ Rust依据seed/settings生成环境网格/贴图；源码测试核重复seed几�
 作者v0.2.1 Windows Blender5.2/Houdini22.0.508称264检查；源程序网格往返allclose1e-5、更改拓扑测试要求UV，不是全部自定义属性/材质/渲染器保真。导出跳过不支持domain/内部属性，复杂程序材质跨渲染器差异；全render需Karma XPU/ABsRender。精确push CI无返回，未独立运行。loopback其他本地进程可发场景命令，非权限隔离。根MIT用于Houdini/独立工具，Blender插件GPL3-or-later另证；专有宿主/组件/资产独立许可。未取得或执行DCC、场景、资产、服务。
 
 标签: `DCC roundtrip` · `USD` · `Attribute transfer`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/Buap/HBridge/tree/9e2779ef5403d548455752a2c928653883b24942) · [Pinned code license](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/LICENSE) · [Pinned author documentation](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/README.md) · [Pinned blender/hbridge/LICENSE](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/blender/hbridge/LICENSE) · [Pinned blender/hbridge/server.py](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/blender/hbridge/server.py) · [Pinned tests/run.py](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/tests/run.py) · [Pinned blender/hbridge/meshio.py](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/blender/hbridge/meshio.py) · [Pinned tests/houdini_test.py](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/tests/houdini_test.py)
+
+**[Hoard](https://github.com/KrisUni/hoard)**
+
+作者的本地流程按阶段组织资产版本，提供版本对比、模型部件标注，并将方案审阅关联至 Agent 会话。已查阅的 Python 服务代码导入工作区、注册表、预览、任务、动画、方案以及 Blender 和 Unreal 集成组件。MIT 许可仅覆盖原始软件，资产、渲染器及 Agent 服务的条款另行适用。未独立运行连接、模型编辑、测试或方案流程。
+
+标签: `Asset review` · `Version comparison` · `Agent workflows` · `3D annotation`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned author documentation](https://github.com/KrisUni/hoard/blob/711c18ba9a4de1043f35ed820b81f24fdf0b5a02/README.md) · [Local server source](https://github.com/KrisUni/hoard/blob/711c18ba9a4de1043f35ed820b81f24fdf0b5a02/server.py) · [MIT software license](https://github.com/KrisUni/hoard/blob/711c18ba9a4de1043f35ed820b81f24fdf0b5a02/LICENSE)
+
+**[Strataweft](https://github.com/Fokusnikd/strataweft)**
+
+已固定的开发版 README 区分本地 2.3.0 路线示例与公开 2.2.0 示例。已查阅的 Node.js 命令行代码提供草稿、审阅、确认、构建、检查、验证和离线查看器命令，并检查新输出路径和前序版本。作者明确其生成物是受约束的低多边形世界研究，而非完整游戏；引擎集成、控制器调校和试玩仍需另行完成。MIT 仅覆盖项目原始材料，引用作品权利另计。未安装 Agent 扩展、运行示例、下载资产或独立验证生成世界。
+
+标签: `World generation` · `Story-to-scene` · `Route analysis` · `Provenance`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned development documentation](https://github.com/Fokusnikd/strataweft/blob/cfbefc2c1c2d24d249f2378d211512ae829189a9/README.md) · [World compiler CLI](https://github.com/Fokusnikd/strataweft/blob/cfbefc2c1c2d24d249f2378d211512ae829189a9/skill/strataweft-2/scripts/world.js) · [MIT original material license](https://github.com/Fokusnikd/strataweft/blob/cfbefc2c1c2d24d249f2378d211512ae829189a9/LICENSE)
+
+**[Three.js Scene Craft](https://github.com/cerate/threejs-scene-craft)**
+
+固定版本技能文档描述从实际游戏相机检查场景，对比同一场景种子、机位和画质设置，精修时保留操控与碰撞。已查阅 JavaScript 代码实现有边界的固定种子 XZ 散布与相机视锥投影，后者明确不判断遮挡。审阅提交未找到根 LICENSE，因此不声称技能或辅助代码采用开源许可。附带 MIT 参考声明指向 EKKOLearnAI 的独立 inch-away 项目，参考图与技能本身的权利不可混同。未安装技能、获取原图、执行代码或验证实际游戏。
+
+标签: `Three.js` · `Scene art` · `Camera review` · `Visual QA`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned author documentation](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/README.md) · [Scene review skill source](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/SKILL.md) · [Seeded scatter and camera helper source](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/assets/scene-tools.mjs) · [Separate reference project license](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/references/LICENSE-inch-away.txt)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -8281,6 +8316,8 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Game Dev for Hermes](https://github.com/123mikeyd/hermes-game-dev) · 2026 | 以 Godot 为主的 Hermes 社区插件，提供有边界的项目检查、素材清册与未执行验收清单。 | 工具与平台 | 需求规划 / 美术资产 / 测试验证 |
 | [SceneXRay](https://github.com/AndriiSviatenko/SceneXRay) · 2026 | Unity 编辑器内场景依赖图与引用质量门限。 | 工具与平台 | 场景 / 代码开发 / 测试验证 |
 | [AssetCoroner](https://github.com/vectorcmdr/AssetCoroner) · 2026 | 面向虚拟游戏素材元数据、变更审阅与 Unity 序列化 GUID 门限的 GitHub Action。 | 工具与平台 | 美术资产 / 代码开发 / 测试验证 |
+| [Bowerbird](https://github.com/LumioGames/Bowerbird) · 2026 | 基于本地文件夹的游戏资产管理，提供来源追踪、审阅、版本对比和 Agent 接口。 | 工具与平台 | 美术资产 / 测试验证 |
+| [Sparkloom](https://github.com/Voldwyce/sparkloom) · 2026 | 由 Agent 编排的游戏美术流程，连接资产准备、审阅与面向引擎的验证。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -8783,6 +8820,18 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 作者说明从 Git 树元数据清点、文件体积/LFS 建议、PR 差值及变更的 Unity 文本场景/prefab 引用检测。该检查不能读二进制序列化，不证明资产视觉品质。固定作者 CI 25683571482 Build & Test 成功；文档工作流 25683571471 构建并发布作者文档，并非游戏运行。Action 能发布 PR 评论/check 并可选提交报告；未用令牌、启用、写 GitHub 或访问真实项目/素材。MIT 源码，依赖/宿主与原素材权利独立。
 
 标签: `GitHub Actions` · `Unity` · `Asset repository QA`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned original source](https://github.com/vectorcmdr/AssetCoroner/tree/c4d99f70a05e77814f18bd18b39817130b1f314c) · [Pinned code license](https://github.com/vectorcmdr/AssetCoroner/blob/c4d99f70a05e77814f18bd18b39817130b1f314c/LICENSE) · [Pinned author documentation](https://github.com/vectorcmdr/AssetCoroner/blob/c4d99f70a05e77814f18bd18b39817130b1f314c/README.md) · [Exact author workflow result (not independently run)](https://github.com/vectorcmdr/AssetCoroner/actions/runs/25683571471) · [Exact author workflow result (not independently run)](https://github.com/vectorcmdr/AssetCoroner/actions/runs/25683571482)
+
+**[Bowerbird](https://github.com/LumioGames/Bowerbird)**
+
+作者公开源码的资产库记录资产旁车元数据、关系与上游更新、审阅阶段、版本历史及完整性问题。已查阅的 MCP 服务和能力定义与命令行共享接口；作者文档另描述缩略图、模型查看和版本比较。主体采用 PolyForm Shield 1.0.0 加 LumioGames 附加许可和商标说明；插件 SDK、构建工具与 schema 分别采用 MIT。主体许可限制竞争性资产管理与游戏开发产品，包括部分集成场景。据作者文档，本地 Web 服务没有登录权限控制。未安装、启动服务、访问资产、运行测试或采用图像。
+
+标签: `Asset management` · `Provenance` · `Version review` · `MCP`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned author documentation](https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/README.en.md) · [MCP server source](https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/packages/mcp/src/index.ts) · [Shared capability source](https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/packages/mcp/src/capabilities.ts) · [Core license and additional permission](https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/LICENSE) · [Separate MIT plugin SDK license](https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/packages/plugin-sdk/LICENSE)
+
+**[Sparkloom](https://github.com/Voldwyce/sparkloom)**
+
+已查阅 Python 包提供命令行、工作目录和 JSONL 来源日志。作者文档描述本地模型及 Blender 图形工作流、重拓扑、贴图烘焙、绑定、精灵图、引擎导出与自动试玩审阅。原始程序采用 MIT，随附第三方材料保留各自条款；固定版本的第三方说明明确列出付费、受限及需另行许可的组件与集成，因此不作所有模型或输出均可商用的保证。未取得或运行工作流、安装器、外部服务、模型、游戏、音视频或受限材料。
+
+标签: `Asset pipeline` · `Agent workflow` · `Visual QA` · `Engine export`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned author documentation](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/README.md) · [Python package metadata](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/pyproject.toml) · [CLI source](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/sparkloom/cli.py) · [Original program license](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/LICENSE) · [Third-party dependency and rights notes](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/docs/TERCEROS.md)
 
 **[Tiled](https://www.mapeditor.org/)**
 

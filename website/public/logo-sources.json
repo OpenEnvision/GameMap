@@ -10461,5 +10461,68 @@
     "logoSourceUrl": null,
     "notes": "Pinned maintainer credit: Bjarne Oeverli. MIT; third-party and host rights separate. No logo or asset adopted.",
     "sha256": null
+  },
+  "corvus-aegisodin": {
+    "organization": "The Corvus Contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/AegisOdin/Corvus/blob/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a/LICENSE-MIT",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: The Corvus Contributors. MIT OR Apache-2.0 as Cargo.toml; tree also LICENSE-APACHE; host, dependencies and third-party rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "yantra-engine-sbdhkfl": {
+    "organization": "sbdhkfl",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned maintainer credit: sbdhkfl. MIT; host, dependencies and third-party rights separate. No logo or asset adopted.",
+    "sha256": null
+  },
+  "hoard-krisuni": {
+    "organization": "KrisUni",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/KrisUni/hoard/blob/711c18ba9a4de1043f35ed820b81f24fdf0b5a02/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Creator or maintainer credit only from pinned first-party source. The author's local workflow organizes asset versions into gates, provides comparison and model-part annotation, and links proposal review to agent sessions. The reviewed Python server imports workspace, registry, preview, job, animation, proposal, Blender and Unreal integration components. The named MIT license covers the original software; asset, renderer and agent-service terms remain separate. Connection, model editing, test and proposal behavior were not independently run. No logo or media adopted.",
+    "sha256": null
+  },
+  "strataweft-fokusnikd": {
+    "organization": "Strataweft contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Fokusnikd/strataweft/blob/cfbefc2c1c2d24d249f2378d211512ae829189a9/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Creator or maintainer credit only from pinned first-party source. The pinned development README distinguishes 2.3.0 local route studies from the public 2.2.0 examples. The reviewed Node.js CLI exposes draft, review, approval, build, inspect, check and offline viewer commands, including new output and predecessor checks. The author describes constrained low-poly world studies, not complete games; engine integration, controller tuning and playtesting remain separate. MIT covers original project material, not separately referenced works. No agent installation, demo run, asset download or independent verification of generated worlds. No logo or media adopted.",
+    "sha256": null
+  },
+  "bowerbird-lumiogames": {
+    "organization": "LumioGames",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Creator or maintainer credit only from pinned first-party source. The author's source-available asset library tracks asset-side metadata, lineage and upstream changes, review stages, revision history and integrity issues. The pinned MCP and capability-table implementation shares interfaces with a CLI; documentation also describes thumbnail, model-view and version comparison features. Core terms are PolyForm Shield 1.0.0 with LumioGames' additional permissions and trademark notice; the plugin SDK, build tool and schema are individually MIT. The core license restricts competing asset management and game development products, including certain integrations. Local web service has no account permissions according to author docs. No install, network service, asset access, running tests or artwork adoption. No logo or media adopted.",
+    "sha256": null
+  },
+  "sparkloom-voldwyce": {
+    "organization": "Voldwyce",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Creator or maintainer credit only from pinned first-party source. The reviewed Python package exposes a CLI, work directories and JSONL provenance logging. Author documentation describes local model/Blender/graphics workflows, retopology, texture baking, rigging, sprites, engine export and automated playtest review. The original program is MIT; bundled third-party materials keep separate terms. The pinned third-party notice explicitly identifies paid and restricted components and integrations requiring separate permission, so no blanket commercial-output or model rights claim is made. No workflow, installer, external service, model, game, audio, video or license-restricted materials were acquired or run. No logo or media adopted.",
+    "sha256": null
+  },
+  "threejs-scene-craft-cerate": {
+    "organization": "cerate",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/README.md",
+    "logoSourceUrl": null,
+    "notes": "Creator or maintainer credit only from pinned first-party source. The pinned skill describes inspecting the actual gameplay camera, comparing the same scene seed, camera and quality setting, and preserving controls and collision during visual refinement. Reviewed JavaScript implements bounded seeded XZ scattering and camera-frustum projection; the latter explicitly does not test occlusion. Root LICENSE was not found at the reviewed commit, so no open-source license is claimed for the skill or helper. An included MIT reference notice identifies EKKOLearnAI's separate inch-away project; reference imagery and the skill's original rights are not conflated. No skill installation, original image acquisition, code execution or gameplay validation. No logo or media adopted.",
+    "sha256": null
   }
 }

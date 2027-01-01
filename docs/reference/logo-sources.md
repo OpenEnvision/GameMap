@@ -109,6 +109,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | GML for Godot | TrashBash | creator | [Primary source](https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/LICENSE) | No published project mark | Maintainer name only |
 | Debrief | kafk3d | creator | [Primary source](https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/LICENSE) | No published project mark | Maintainer name only |
 | b2d | Bjarne Oeverli | creator | [Primary source](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/LICENSE) | No published project mark | Maintainer name only |
+| Corvus | The Corvus Contributors | creator | [Primary source](https://github.com/AegisOdin/Corvus/blob/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a/LICENSE-MIT) | No published project mark | Maintainer name only |
+| Yantra Engine | sbdhkfl | creator | [Primary source](https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/LICENSE) | No published project mark | Maintainer name only |
 | Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Add and unload an Addressables scene | Unity | brand | [Primary source](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
@@ -664,6 +666,9 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | WindTree | WindTree contributors | creator | [Primary source](https://github.com/Michalogene/windtree/blob/77c0bdcbd6055b19d450cd71331cb999c9bdec0b/LICENSE) | No published project mark | Maintainer name only |
 | artifactgen | artifactgen contributors | creator | [Primary source](https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/LICENSE) | No published project mark | Maintainer name only |
 | HBridge | Buap | creator | [Primary source](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/LICENSE) | No published project mark | Maintainer name only |
+| Hoard | KrisUni | creator | [Primary source](https://github.com/KrisUni/hoard/blob/711c18ba9a4de1043f35ed820b81f24fdf0b5a02/LICENSE) | No published project mark | Maintainer name only |
+| Strataweft | Strataweft contributors | creator | [Primary source](https://github.com/Fokusnikd/strataweft/blob/cfbefc2c1c2d24d249f2378d211512ae829189a9/LICENSE) | No published project mark | Maintainer name only |
+| Three.js Scene Craft | cerate | creator | [Primary source](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/README.md) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -1022,6 +1027,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Game Dev for Hermes | 2026 Mike (123mikeyd), Hermes Agent | creator | [Primary source](https://github.com/123mikeyd/hermes-game-dev/blob/c7ab02b29266e6126943e9258004d81ee27555a5/LICENSE) | No published project mark | Maintainer name only |
 | SceneXRay | 2026 Andrii Sviatenko | creator | [Primary source](https://github.com/AndriiSviatenko/SceneXRay/blob/685bd2a6713d54754e0ca0dc5153df0301325803/LICENSE) | No published project mark | Maintainer name only |
 | AssetCoroner | 2026 Josh (vector_cmdr) | creator | [Primary source](https://github.com/vectorcmdr/AssetCoroner/blob/c4d99f70a05e77814f18bd18b39817130b1f314c/LICENSE) | No published project mark | Maintainer name only |
+| Bowerbird | LumioGames | creator | [Primary source](https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/LICENSE) | No published project mark | Maintainer name only |
+| Sparkloom | Voldwyce | creator | [Primary source](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -1491,6 +1498,14 @@ Pinned maintainer credit: kafk3d. MIT; third-party and host rights separate. No 
 ### b2d
 
 Pinned maintainer credit: Bjarne Oeverli. MIT; third-party and host rights separate. No logo or asset adopted.
+
+### Corvus
+
+Pinned maintainer credit: The Corvus Contributors. MIT OR Apache-2.0 as Cargo.toml; tree also LICENSE-APACHE; host, dependencies and third-party rights separate. No logo or asset adopted.
+
+### Yantra Engine
+
+Pinned maintainer credit: sbdhkfl. MIT; host, dependencies and third-party rights separate. No logo or asset adopted.
 
 ### Unreal Engine · Stream the Sun Temple patio
 
@@ -3712,6 +3727,18 @@ Pinned maintainer credit: artifactgen contributors. MIT; third-party and host ri
 
 Pinned maintainer credit: Buap. MIT Houdini/independent tooling; GPL-3.0-or-later Blender add-on; third-party and host rights separate. No logo or asset adopted.
 
+### Hoard
+
+Creator or maintainer credit only from pinned first-party source. The author's local workflow organizes asset versions into gates, provides comparison and model-part annotation, and links proposal review to agent sessions. The reviewed Python server imports workspace, registry, preview, job, animation, proposal, Blender and Unreal integration components. The named MIT license covers the original software; asset, renderer and agent-service terms remain separate. Connection, model editing, test and proposal behavior were not independently run. No logo or media adopted.
+
+### Strataweft
+
+Creator or maintainer credit only from pinned first-party source. The pinned development README distinguishes 2.3.0 local route studies from the public 2.2.0 examples. The reviewed Node.js CLI exposes draft, review, approval, build, inspect, check and offline viewer commands, including new output and predecessor checks. The author describes constrained low-poly world studies, not complete games; engine integration, controller tuning and playtesting remain separate. MIT covers original project material, not separately referenced works. No agent installation, demo run, asset download or independent verification of generated worlds. No logo or media adopted.
+
+### Three.js Scene Craft
+
+Creator or maintainer credit only from pinned first-party source. The pinned skill describes inspecting the actual gameplay camera, comparing the same scene seed, camera and quality setting, and preserving controls and collision during visual refinement. Reviewed JavaScript implements bounded seeded XZ scattering and camera-frustum projection; the latter explicitly does not test occlusion. Root LICENSE was not found at the reviewed commit, so no open-source license is claimed for the skill or helper. An included MIT reference notice identifies EKKOLearnAI's separate inch-away project; reference imagery and the skill's original rights are not conflated. No skill installation, original image acquisition, code execution or gameplay validation. No logo or media adopted.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -5143,6 +5170,14 @@ Pinned author credit: 2026 Andrii Sviatenko; MIT source only, host/dependencies 
 ### AssetCoroner
 
 Pinned author credit: 2026 Josh (vector_cmdr); MIT source only, host/dependencies and asset rights separate. No logo or media adopted.
+
+### Bowerbird
+
+Creator or maintainer credit only from pinned first-party source. The author's source-available asset library tracks asset-side metadata, lineage and upstream changes, review stages, revision history and integrity issues. The pinned MCP and capability-table implementation shares interfaces with a CLI; documentation also describes thumbnail, model-view and version comparison features. Core terms are PolyForm Shield 1.0.0 with LumioGames' additional permissions and trademark notice; the plugin SDK, build tool and schema are individually MIT. The core license restricts competing asset management and game development products, including certain integrations. Local web service has no account permissions according to author docs. No install, network service, asset access, running tests or artwork adoption. No logo or media adopted.
+
+### Sparkloom
+
+Creator or maintainer credit only from pinned first-party source. The reviewed Python package exposes a CLI, work directories and JSONL provenance logging. Author documentation describes local model/Blender/graphics workflows, retopology, texture baking, rigging, sprites, engine export and automated playtest review. The original program is MIT; bundled third-party materials keep separate terms. The pinned third-party notice explicitly identifies paid and restricted components and integrations requiring separate permission, so no blanket commercial-output or model rights claim is made. No workflow, installer, external service, model, game, audio, video or license-restricted materials were acquired or run. No logo or media adopted.
 
 ### SWE-Game
 

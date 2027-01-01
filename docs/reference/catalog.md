@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1029 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1036 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -27,11 +27,11 @@ This catalog lists **1029 resources** across game engines, assets, coding agents
 
 - [1. Coding agents](#agents) — 26 resources
 - [2. Engine & creation MCP servers](#engine-mcp) — 19 resources
-- [3. Engines & rendering](#engines) — 163 resources
+- [3. Engines & rendering](#engines) — 165 resources
 - [4. 2D art & sprites](#2d) — 345 resources
-- [5. 3D assets & animation](#3d) — 244 resources
+- [5. 3D assets & animation](#3d) — 247 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 165 resources
+- [7. Game creation & design](#production) — 167 resources
 - [8. Publishing](#publishing) — 27 resources
 
 <a id="agents"></a>
@@ -880,6 +880,8 @@ Tags: `Cocos Creator` · `Tweens` · `TypeScript` · `Movement`. Source reviewed
 | [GML for Godot](https://github.com/TrashBash/GML-for-Godot) · 2026 | GML script language extension and GameMaker project importer for Godot. | Tools & platforms | Coding / Scenes / Testing |
 | [Debrief](https://github.com/kafk3d/debrief) · 2026 | In-game Godot playtest report capture and an editor review queue. | Tools & platforms | Scenes / Testing |
 | [b2d](https://github.com/bjarneo/b2d) · 2026 | Blood-language 2D/3D game engine with native and WebAssembly build paths. | Tools & platforms | Coding / Scenes / Runtime AI / Testing |
+| [Corvus](https://github.com/AegisOdin/Corvus) · 2026 | Agent-oriented local-first Rust/Bevy engine with text protocol, headless scripted physics playtests and snapshots. | Tools & platforms | Coding / Scenes / Testing / Runtime AI |
+| [Yantra Engine](https://github.com/sbdhkfl/yantra-engine) · 2026 | Rust/wgpu 3D engine with structured scenes, offscreen rendering and scripted telemetry assertions. | Tools & platforms | Coding / Scenes / Testing / Runtime AI |
 | [Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA) · 2026 | Flagship open-source turn-based post-apocalyptic survival roguelike with procedural worlds (13.7k GitHub stars, CC BY-SA 3.0). | Tools & platforms | Coding / Runtime AI / Shipping |
 | [Endless Sky](https://github.com/endless-sky/endless-sky) · 2026 | Open-source sandbox space exploration, trading, and combat game in C++ (7.8k GitHub stars, GPL-3.0). | Tools & platforms | Coding / Assets / Shipping |
 | [The Battle for Wesnoth](https://github.com/wesnoth/wesnoth) · 2026 | High-fantasy open-source turn-based tactical strategy game with campaigns and multiplayer (7k GitHub stars, GPL-2.0+). | Tools & platforms | Planning / Coding / Assets / Runtime AI / Shipping |
@@ -1153,6 +1155,18 @@ Tags: `Playtest reports` · `Godot` · `Review workflow`. Source reviewed: 2026-
 Author young engine exports Linux/Windows/Android/browser, with headless engine test guide and AI skill. Exact CI52572717713 one Ubuntu job unit/integration, docs and nonempty WASM compile pass; nonempty binary not browser gameplay; no Windows/Android runtime CI here. Source synthetic rigid body tests assert settling, mass and contact; not universal physics correctness. Author workload reports e.g.200k crowd .7ms RTX2080 SUPER, one million moving objects3ms; component benchmarks do not establish full project frame budget or all hardware. MIT own engine, bundled Box2D/Box3D and Vera font notices distinct. No engine examples, binary, audio/media or runtime acquired/run.
 
 Tags: `Game engine` · `Blood language` · `Engine QA`. Source reviewed: 2026-12-31. Further reading: [Pinned original source](https://github.com/bjarneo/b2d/tree/c4772f3dee1db2dfdf4aa21d332fc64280fed481) · [Pinned code license](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/LICENSE) · [Pinned author documentation](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/README.md) · [Pinned docs/contributing.md](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/docs/contributing.md) · [Pinned src/solid3_tests.blood](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/src/solid3_tests.blood) · [Pinned .github/workflows/ci.yml](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/.github/workflows/ci.yml) · [Pinned NOTICE](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/NOTICE) · [Exact author workflow result (not independently run)](https://github.com/bjarneo/b2d/actions/runs/52572717713)
+
+**[Corvus](https://github.com/AegisOdin/Corvus)**
+
+Pinned workspace uses Bevy, avian3d enhanced determinism, Luau and a compact stdio/MCP protocol. Author source test compares a seeded windowless play session trace and final state with replay; this does not prove all games or platforms are bit-exact. Exact author CI 52370604261 passed lint and Linux/Windows workspace tests, not independent execution or rendered performance. Code license MIT OR Apache-2.0; third-party terms separate.
+
+Tags: `Rust` · `Bevy` · `Luau` · `Agent engine` · `Replay testing`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/AegisOdin/Corvus/tree/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a) · [Pinned project code license](https://github.com/AegisOdin/Corvus/blob/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a/LICENSE-MIT) · [Pinned author documentation](https://github.com/AegisOdin/Corvus/blob/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a/README.md) · [Pinned test or implementation source](https://github.com/AegisOdin/Corvus/blob/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a/crates/engine-cli/tests/play.rs) · [Exact author workflow result (not independently run)](https://github.com/AegisOdin/Corvus/actions/runs/52370604261)
+
+**[Yantra Engine](https://github.com/sbdhkfl/yantra-engine)**
+
+Pinned author source exposes a Simulation trait, timed input spans and frame captures plus path-based expectations over JSON telemetry. Test reports and PNG frames are designed to use the normal renderer; no independent GPU, rendering or determinism result. Starter smoke and game-over playtest JSON present in the exact tree; no matching push CI returned. MIT source license, third-party and starter assets separate.
+
+Tags: `Rust` · `wgpu` · `Headless rendering` · `Agent engine` · `Telemetry assertions`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/sbdhkfl/yantra-engine/tree/8ac682bff28a07b1bb724b72fa7afbe634c6bba1) · [Pinned project code license](https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/LICENSE) · [Pinned author documentation](https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/README.md) · [Pinned test or implementation source](https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/src/script.rs)
 
 **[Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA)**
 
@@ -5497,6 +5511,9 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [WindTree](https://github.com/Michalogene/windtree) · 2026 | Procedural jointed trees with wind simulation and GLB or parameter-recipe export. | Tools & platforms | Assets / Scenes / Testing |
 | [artifactgen](https://github.com/NikhilVerma/artifactgen) · 2026 | Procedural environment props and PBR texture generation with GLB and engine integration. | Tools & platforms | Assets / Scenes / Testing |
 | [HBridge](https://github.com/Buap/HBridge) · 2026 | Blender/Houdini geometry, attribute and USD roundtrip bridge. | Tools & platforms | Assets / Scenes / Testing |
+| [Hoard](https://github.com/KrisUni/hoard) · 2026 | Shared asset review boards for agent-assisted modeling, annotation, revision and version selection. | Tools & platforms | Assets / Testing |
+| [Strataweft](https://github.com/Fokusnikd/strataweft) · 2026 | Local story-to-world compiler with inspectable design decisions, world states and movement routes. | Tools & platforms | Planning / Scenes |
+| [Three.js Scene Craft](https://github.com/cerate/threejs-scene-craft) · 2026 | Codex skill and JavaScript helpers for player-view scene composition, polish and visual checks. | Tools & platforms | Scenes / Testing |
 | [Blender](https://github.com/blender/blender) | An open-source 3D creation suite for modeling, materials, rigging, animation, simulation, and rendering. | Tools & platforms | Assets / Scenes / Testing |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos's official Blender glTF 2.0 importer and exporter source, including validation and roundtrip tests. | Tools & platforms | Assets / Scenes / Testing / Shipping |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | Turns reference images into geometry and textures for 3D asset pipelines. | Tools & platforms | Assets |
@@ -6195,6 +6212,24 @@ Tags: `Procedural props` · `PBR` · `LOD`. Source reviewed: 2026-12-31. Further
 Author v0.2.1 Windows Blender5.2/Houdini22.0.508 claims264 checks; source procedural grid roundtrip allclose1e-5 and topology-change test requiring UV, not all custom attribute/material/renderer fidelity. Export source skips unsupported domains/internal attributes; complex procedural materials differ and full render coverage requires Karma XPU/ABsRender. Exact push CI none returned, no independent runtime. Loopback allows other local processes to issue scene commands, not permission boundary. Root MIT for Houdini/independent tooling, Blender add-on GPL3-or-later confirmed separately; proprietary host/addons/assets terms separate. No DCC, scene, asset or server execution/acquisition.
 
 Tags: `DCC roundtrip` · `USD` · `Attribute transfer`. Source reviewed: 2026-12-31. Further reading: [Pinned original source](https://github.com/Buap/HBridge/tree/9e2779ef5403d548455752a2c928653883b24942) · [Pinned code license](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/LICENSE) · [Pinned author documentation](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/README.md) · [Pinned blender/hbridge/LICENSE](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/blender/hbridge/LICENSE) · [Pinned blender/hbridge/server.py](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/blender/hbridge/server.py) · [Pinned tests/run.py](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/tests/run.py) · [Pinned blender/hbridge/meshio.py](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/blender/hbridge/meshio.py) · [Pinned tests/houdini_test.py](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/tests/houdini_test.py)
+
+**[Hoard](https://github.com/KrisUni/hoard)**
+
+The author's local workflow organizes asset versions into gates, provides comparison and model-part annotation, and links proposal review to agent sessions. The reviewed Python server imports workspace, registry, preview, job, animation, proposal, Blender and Unreal integration components. The named MIT license covers the original software; asset, renderer and agent-service terms remain separate. Connection, model editing, test and proposal behavior were not independently run.
+
+Tags: `Asset review` · `Version comparison` · `Agent workflows` · `3D annotation`. Source reviewed: 2027-01-01. Further reading: [Pinned author documentation](https://github.com/KrisUni/hoard/blob/711c18ba9a4de1043f35ed820b81f24fdf0b5a02/README.md) · [Local server source](https://github.com/KrisUni/hoard/blob/711c18ba9a4de1043f35ed820b81f24fdf0b5a02/server.py) · [MIT software license](https://github.com/KrisUni/hoard/blob/711c18ba9a4de1043f35ed820b81f24fdf0b5a02/LICENSE)
+
+**[Strataweft](https://github.com/Fokusnikd/strataweft)**
+
+The pinned development README distinguishes 2.3.0 local route studies from the public 2.2.0 examples. The reviewed Node.js CLI exposes draft, review, approval, build, inspect, check and offline viewer commands, including new output and predecessor checks. The author describes constrained low-poly world studies, not complete games; engine integration, controller tuning and playtesting remain separate. MIT covers original project material, not separately referenced works. No agent installation, demo run, asset download or independent verification of generated worlds.
+
+Tags: `World generation` · `Story-to-scene` · `Route analysis` · `Provenance`. Source reviewed: 2027-01-01. Further reading: [Pinned development documentation](https://github.com/Fokusnikd/strataweft/blob/cfbefc2c1c2d24d249f2378d211512ae829189a9/README.md) · [World compiler CLI](https://github.com/Fokusnikd/strataweft/blob/cfbefc2c1c2d24d249f2378d211512ae829189a9/skill/strataweft-2/scripts/world.js) · [MIT original material license](https://github.com/Fokusnikd/strataweft/blob/cfbefc2c1c2d24d249f2378d211512ae829189a9/LICENSE)
+
+**[Three.js Scene Craft](https://github.com/cerate/threejs-scene-craft)**
+
+The pinned skill describes inspecting the actual gameplay camera, comparing the same scene seed, camera and quality setting, and preserving controls and collision during visual refinement. Reviewed JavaScript implements bounded seeded XZ scattering and camera-frustum projection; the latter explicitly does not test occlusion. Root LICENSE was not found at the reviewed commit, so no open-source license is claimed for the skill or helper. An included MIT reference notice identifies EKKOLearnAI's separate inch-away project; reference imagery and the skill's original rights are not conflated. No skill installation, original image acquisition, code execution or gameplay validation.
+
+Tags: `Three.js` · `Scene art` · `Camera review` · `Visual QA`. Source reviewed: 2027-01-01. Further reading: [Pinned author documentation](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/README.md) · [Scene review skill source](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/SKILL.md) · [Seeded scatter and camera helper source](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/assets/scene-tools.mjs) · [Separate reference project license](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/references/LICENSE-inch-away.txt)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -8281,6 +8316,8 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [Game Dev for Hermes](https://github.com/123mikeyd/hermes-game-dev) · 2026 | Godot-first Hermes community plugin with bounded project inspection, asset inventory, and unexecuted acceptance checklists. | Tools & platforms | Planning / Assets / Testing |
 | [SceneXRay](https://github.com/AndriiSviatenko/SceneXRay) · 2026 | Unity editor-only scene dependency graph and reference quality gates. | Tools & platforms | Scenes / Coding / Testing |
 | [AssetCoroner](https://github.com/vectorcmdr/AssetCoroner) · 2026 | GitHub Action for virtual game asset metadata, change review and Unity serialized GUID quality gates. | Tools & platforms | Assets / Coding / Testing |
+| [Bowerbird](https://github.com/LumioGames/Bowerbird) · 2026 | Folder-based game asset management with provenance, review, version comparison and agent-facing tools. | Tools & platforms | Assets / Testing |
+| [Sparkloom](https://github.com/Voldwyce/sparkloom) · 2026 | Agent-directed game-art workflow connecting asset preparation, review and engine-oriented validation. | Tools & platforms | Assets / Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -8783,6 +8820,18 @@ Tags: `Unity` · `Scene dependencies` · `Reference QA`. Source reviewed: 2026-1
 Author describes inventory from Git tree metadata, file-size/LFS recommendations, PR deltas and changed Unity text-scene/prefab reference detection. Binary serialization cannot be inspected in that check; no visual asset quality certification. Exact author CI 25683571482 Build & Test job succeeds; docs workflow 25683571471 builds and deploys the author's documentation, not gameplay. Action can post PR comments/checks and optionally commit reports; no token, workflow activation, GitHub write or real project/assets accessed. MIT code; dependencies/host and original asset rights separate.
 
 Tags: `GitHub Actions` · `Unity` · `Asset repository QA`. Source reviewed: 2026-12-30. Further reading: [Pinned original source](https://github.com/vectorcmdr/AssetCoroner/tree/c4d99f70a05e77814f18bd18b39817130b1f314c) · [Pinned code license](https://github.com/vectorcmdr/AssetCoroner/blob/c4d99f70a05e77814f18bd18b39817130b1f314c/LICENSE) · [Pinned author documentation](https://github.com/vectorcmdr/AssetCoroner/blob/c4d99f70a05e77814f18bd18b39817130b1f314c/README.md) · [Exact author workflow result (not independently run)](https://github.com/vectorcmdr/AssetCoroner/actions/runs/25683571471) · [Exact author workflow result (not independently run)](https://github.com/vectorcmdr/AssetCoroner/actions/runs/25683571482)
+
+**[Bowerbird](https://github.com/LumioGames/Bowerbird)**
+
+The author's source-available asset library tracks asset-side metadata, lineage and upstream changes, review stages, revision history and integrity issues. The pinned MCP and capability-table implementation shares interfaces with a CLI; documentation also describes thumbnail, model-view and version comparison features. Core terms are PolyForm Shield 1.0.0 with LumioGames' additional permissions and trademark notice; the plugin SDK, build tool and schema are individually MIT. The core license restricts competing asset management and game development products, including certain integrations. Local web service has no account permissions according to author docs. No install, network service, asset access, running tests or artwork adoption.
+
+Tags: `Asset management` · `Provenance` · `Version review` · `MCP`. Source reviewed: 2027-01-01. Further reading: [Pinned author documentation](https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/README.en.md) · [MCP server source](https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/packages/mcp/src/index.ts) · [Shared capability source](https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/packages/mcp/src/capabilities.ts) · [Core license and additional permission](https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/LICENSE) · [Separate MIT plugin SDK license](https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/packages/plugin-sdk/LICENSE)
+
+**[Sparkloom](https://github.com/Voldwyce/sparkloom)**
+
+The reviewed Python package exposes a CLI, work directories and JSONL provenance logging. Author documentation describes local model/Blender/graphics workflows, retopology, texture baking, rigging, sprites, engine export and automated playtest review. The original program is MIT; bundled third-party materials keep separate terms. The pinned third-party notice explicitly identifies paid and restricted components and integrations requiring separate permission, so no blanket commercial-output or model rights claim is made. No workflow, installer, external service, model, game, audio, video or license-restricted materials were acquired or run.
+
+Tags: `Asset pipeline` · `Agent workflow` · `Visual QA` · `Engine export`. Source reviewed: 2027-01-01. Further reading: [Pinned author documentation](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/README.md) · [Python package metadata](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/pyproject.toml) · [CLI source](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/sparkloom/cli.py) · [Original program license](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/LICENSE) · [Third-party dependency and rights notes](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/docs/TERCEROS.md)
 
 **[Tiled](https://www.mapeditor.org/)**
 

@@ -52,6 +52,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "virtual-engine-vatansevdimeren",
           "gml-for-godot-trashbash",
           "b2d-bjarneo",
+          "corvus-aegisodin",
+          "yantra-engine-sbdhkfl",
         ],
       },
       {
@@ -448,6 +450,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "blockout-studio-estapestudio",
           "cinematic-camera-system-revnolion",
           "scene-tools-fstxz",
+          "strataweft-fokusnikd",
+          "threejs-scene-craft-cerate",
         ],
         check:
           "Walk through doors and over ramps with collision visible. Compare the visible mesh and the collision proxy.",
@@ -536,6 +540,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "godot-blender-gltf-import",
           "gltf-blender-io",
           "3d-asset-inspector-phumwiwat",
+          "hoard-krisuni",
         ],
         check:
           "Run the validator on the final file. Resolve errors, inspect warnings and load it in the target runtime to test decoder support.",
@@ -680,6 +685,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "godot-multiplayer-bomber",
           "godot-dynamic-split-screen",
           "defold-xoxo-networked-turns",
+          "bowerbird-lumiogames",
+          "sparkloom-voldwyce",
         ],
       },
       {
