@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1036 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1038 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -29,9 +29,9 @@ This catalog lists **1036 resources** across game engines, assets, coding agents
 - [2. Engine & creation MCP servers](#engine-mcp) — 19 resources
 - [3. Engines & rendering](#engines) — 165 resources
 - [4. 2D art & sprites](#2d) — 345 resources
-- [5. 3D assets & animation](#3d) — 247 resources
+- [5. 3D assets & animation](#3d) — 248 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 167 resources
+- [7. Game creation & design](#production) — 168 resources
 - [8. Publishing](#publishing) — 27 resources
 
 <a id="agents"></a>
@@ -5514,6 +5514,7 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [Hoard](https://github.com/KrisUni/hoard) · 2026 | Shared asset review boards for agent-assisted modeling, annotation, revision and version selection. | Tools & platforms | Assets / Testing |
 | [Strataweft](https://github.com/Fokusnikd/strataweft) · 2026 | Local story-to-world compiler with inspectable design decisions, world states and movement routes. | Tools & platforms | Planning / Scenes |
 | [Three.js Scene Craft](https://github.com/cerate/threejs-scene-craft) · 2026 | Codex skill and JavaScript helpers for player-view scene composition, polish and visual checks. | Tools & platforms | Scenes / Testing |
+| [Marmor](https://github.com/AndreaDev3D/Marmor) · 2026 | Agent-oriented Rust solid-modeling tool with scriptable geometry, inspection, asset export and MCP. | Tools & platforms | Assets / Scenes / Testing |
 | [Blender](https://github.com/blender/blender) | An open-source 3D creation suite for modeling, materials, rigging, animation, simulation, and rendering. | Tools & platforms | Assets / Scenes / Testing |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos's official Blender glTF 2.0 importer and exporter source, including validation and roundtrip tests. | Tools & platforms | Assets / Scenes / Testing / Shipping |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | Turns reference images into geometry and textures for 3D asset pipelines. | Tools & platforms | Assets |
@@ -6230,6 +6231,12 @@ Tags: `World generation` · `Story-to-scene` · `Route analysis` · `Provenance`
 The pinned skill describes inspecting the actual gameplay camera, comparing the same scene seed, camera and quality setting, and preserving controls and collision during visual refinement. Reviewed JavaScript implements bounded seeded XZ scattering and camera-frustum projection; the latter explicitly does not test occlusion. Root LICENSE was not found at the reviewed commit, so no open-source license is claimed for the skill or helper. An included MIT reference notice identifies EKKOLearnAI's separate inch-away project; reference imagery and the skill's original rights are not conflated. No skill installation, original image acquisition, code execution or gameplay validation.
 
 Tags: `Three.js` · `Scene art` · `Camera review` · `Visual QA`. Source reviewed: 2027-01-01. Further reading: [Pinned author documentation](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/README.md) · [Scene review skill source](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/SKILL.md) · [Seeded scatter and camera helper source](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/assets/scene-tools.mjs) · [Separate reference project license](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/references/LICENSE-inch-away.txt)
+
+**[Marmor](https://github.com/AndreaDev3D/Marmor)**
+
+Pinned v0.8.0 workspace and README describe headless constructive modeling, geometric lint/inspection, CPU previews, LOD and collision export, and explicit rig/animation clips. NOTICE identifies a GPL-3.0-or-later fork of Forma (now Sculta) and ports from Blender. Reported modeling parity, performance and agent comparisons are maintainer measurements, not independent evidence across all assets. Code license GPL-3.0-or-later; output, model and third-party terms separate. No install, generation or runtime performed.
+
+Tags: `Rust` · `MCP` · `Solid modeling` · `GLB` · `Game asset inspection`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/AndreaDev3D/Marmor/tree/f0b0fdf932ce776650b60f1fe2f2952673f6b376) · [Pinned project code license](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/LICENSE) · [Pinned author README](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/README.md) · [Pinned upstream and change attribution](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/NOTICE) · [Pinned workspace metadata](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/Cargo.toml)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -8318,6 +8325,7 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [AssetCoroner](https://github.com/vectorcmdr/AssetCoroner) · 2026 | GitHub Action for virtual game asset metadata, change review and Unity serialized GUID quality gates. | Tools & platforms | Assets / Coding / Testing |
 | [Bowerbird](https://github.com/LumioGames/Bowerbird) · 2026 | Folder-based game asset management with provenance, review, version comparison and agent-facing tools. | Tools & platforms | Assets / Testing |
 | [Sparkloom](https://github.com/Voldwyce/sparkloom) · 2026 | Agent-directed game-art workflow connecting asset preparation, review and engine-oriented validation. | Tools & platforms | Assets / Testing |
+| [Unslop Godot](https://github.com/DeadInternetStudios/unslop-godot) · 2026 | Godot 4 agent-oriented offline code and scene scanner with scoped fix previews and optional sandboxed runtime probes. | Tools & platforms | Coding / Testing |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -8832,6 +8840,12 @@ Tags: `Asset management` · `Provenance` · `Version review` · `MCP`. Source re
 The reviewed Python package exposes a CLI, work directories and JSONL provenance logging. Author documentation describes local model/Blender/graphics workflows, retopology, texture baking, rigging, sprites, engine export and automated playtest review. The original program is MIT; bundled third-party materials keep separate terms. The pinned third-party notice explicitly identifies paid and restricted components and integrations requiring separate permission, so no blanket commercial-output or model rights claim is made. No workflow, installer, external service, model, game, audio, video or license-restricted materials were acquired or run.
 
 Tags: `Asset pipeline` · `Agent workflow` · `Visual QA` · `Engine export`. Source reviewed: 2027-01-01. Further reading: [Pinned author documentation](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/README.md) · [Python package metadata](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/pyproject.toml) · [CLI source](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/sparkloom/cli.py) · [Original program license](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/LICENSE) · [Third-party dependency and rights notes](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/docs/TERCEROS.md)
+
+**[Unslop Godot](https://github.com/DeadInternetStudios/unslop-godot)**
+
+Pinned MIT project checks scripts, scenes and settings against versioned Godot metadata. Author example reports frame-rate dependent movement and a fixed-delta check; phase0 documentation distinguishes static class-reference facts from runtime probes on five macOS builds. Coverage is not proof of every Godot version or platform; native runtime tests require an installed trusted engine and project. No installation, test execution or edits to another project made.
+
+Tags: `Godot` · `GDScript` · `Static analysis` · `Agent skill` · `Playtest diagnostics`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/DeadInternetStudios/unslop-godot/tree/64115df06029998727d5a24ea667c3fc508948c4) · [Pinned MIT code license](https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/LICENSE) · [Pinned author README](https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/README.md) · [Pinned author validation and limitations](https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/docs/phase0.md)
 
 **[Tiled](https://www.mapeditor.org/)**
 

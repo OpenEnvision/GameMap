@@ -658,6 +658,8 @@
 | Bowerbird | LumioGames | 维护者 | [一手来源](https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Sparkloom | Voldwyce | 维护者 | [一手来源](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Three.js Scene Craft | cerate | 维护者 | [一手来源](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Marmor | AndreaDev3D | 维护者 | [一手来源](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/NOTICE) | 仅署名维护者 | 仅显示维护者名称 |
+| Unslop Godot | Dead Internet | 维护者 | [一手来源](https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3260,3 +3262,11 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Three.js Scene Craft
 
 按固定一手来源仅署名维护者 cerate；固定版本未找到项目根许可证，参考材料的 MIT 声明单独适用。未采用标志或素材。
+
+### Marmor
+
+按固定 NOTICE 署名修改者 AndreaDev3D；原 Forma（现 Sculta）贡献者及 Blender 移植部分的署名与许可独立保留。项目代码 GPL-3.0-or-later；未采用标志或素材。
+
+### Unslop Godot
+
+按固定 MIT 许可证署名 Dead Internet；未采用标志或素材，未独立执行运行时探针。

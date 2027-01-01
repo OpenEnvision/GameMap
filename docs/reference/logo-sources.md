@@ -669,6 +669,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Hoard | KrisUni | creator | [Primary source](https://github.com/KrisUni/hoard/blob/711c18ba9a4de1043f35ed820b81f24fdf0b5a02/LICENSE) | No published project mark | Maintainer name only |
 | Strataweft | Strataweft contributors | creator | [Primary source](https://github.com/Fokusnikd/strataweft/blob/cfbefc2c1c2d24d249f2378d211512ae829189a9/LICENSE) | No published project mark | Maintainer name only |
 | Three.js Scene Craft | cerate | creator | [Primary source](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/README.md) | No published project mark | Maintainer name only |
+| Marmor | AndreaDev3D | creator | [Primary source](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/NOTICE) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -1029,6 +1030,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | AssetCoroner | 2026 Josh (vector_cmdr) | creator | [Primary source](https://github.com/vectorcmdr/AssetCoroner/blob/c4d99f70a05e77814f18bd18b39817130b1f314c/LICENSE) | No published project mark | Maintainer name only |
 | Bowerbird | LumioGames | creator | [Primary source](https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/LICENSE) | No published project mark | Maintainer name only |
 | Sparkloom | Voldwyce | creator | [Primary source](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/LICENSE) | No published project mark | Maintainer name only |
+| Unslop Godot | Dead Internet | creator | [Primary source](https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/LICENSE) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -3739,6 +3741,10 @@ Creator or maintainer credit only from pinned first-party source. The pinned dev
 
 Creator or maintainer credit only from pinned first-party source. The pinned skill describes inspecting the actual gameplay camera, comparing the same scene seed, camera and quality setting, and preserving controls and collision during visual refinement. Reviewed JavaScript implements bounded seeded XZ scattering and camera-frustum projection; the latter explicitly does not test occlusion. Root LICENSE was not found at the reviewed commit, so no open-source license is claimed for the skill or helper. An included MIT reference notice identifies EKKOLearnAI's separate inch-away project; reference imagery and the skill's original rights are not conflated. No skill installation, original image acquisition, code execution or gameplay validation. No logo or media adopted.
 
+### Marmor
+
+Pinned NOTICE credits AndreaDev3D modifications, wrong-nebula and upstream Forma contributors, with Blender ports separate. GPL-3.0-or-later code; no logo or asset adopted.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -5178,6 +5184,10 @@ Creator or maintainer credit only from pinned first-party source. The author's s
 ### Sparkloom
 
 Creator or maintainer credit only from pinned first-party source. The reviewed Python package exposes a CLI, work directories and JSONL provenance logging. Author documentation describes local model/Blender/graphics workflows, retopology, texture baking, rigging, sprites, engine export and automated playtest review. The original program is MIT; bundled third-party materials keep separate terms. The pinned third-party notice explicitly identifies paid and restricted components and integrations requiring separate permission, so no blanket commercial-output or model rights claim is made. No workflow, installer, external service, model, game, audio, video or license-restricted materials were acquired or run. No logo or media adopted.
+
+### Unslop Godot
+
+Pinned MIT license credits Dead Internet. Source-only project review; native probes optional and not independently run. No logo or asset adopted.
 
 ### SWE-Game
 

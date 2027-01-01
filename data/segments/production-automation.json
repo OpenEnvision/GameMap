@@ -3481,5 +3481,50 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "unslop-godot-deadinternet",
+    "name": "Unslop Godot",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4 agent-oriented offline code and scene scanner with scoped fix previews and optional sandboxed runtime probes.",
+    "detail": "Pinned MIT project checks scripts, scenes and settings against versioned Godot metadata. Author example reports frame-rate dependent movement and a fixed-delta check; phase0 documentation distinguishes static class-reference facts from runtime probes on five macOS builds. Coverage is not proof of every Godot version or platform; native runtime tests require an installed trusted engine and project. No installation, test execution or edits to another project made.",
+    "url": "https://github.com/DeadInternetStudios/unslop-godot",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/DeadInternetStudios/unslop-godot/tree/64115df06029998727d5a24ea667c3fc508948c4"
+      },
+      {
+        "label": "Pinned MIT code license",
+        "url": "https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/LICENSE"
+      },
+      {
+        "label": "Pinned author README",
+        "url": "https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/README.md"
+      },
+      {
+        "label": "Pinned author validation and limitations",
+        "url": "https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/docs/phase0.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "GDScript",
+      "Static analysis",
+      "Agent skill",
+      "Playtest diagnostics"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

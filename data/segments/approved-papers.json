@@ -87776,5 +87776,308 @@
         "Numbers are reported by the authors. No independent reproduction or execution."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2509-03682",
+    "title": "A Comprehensive Review of Multi-Agent Reinforcement Learning in Video Games",
+    "description": "Survey of multi-agent reinforcement learning in games and a learning-oriented framework to compare game complexity.",
+    "authors": "Zhengyang Li, Qijin Ji, Xinghong Ling, Quan Liu",
+    "year": 2025,
+    "publication": "IEEE Transactions on Games 17(4), 873–892, December 2025; DOI 10.1109/TG.2025.3588809",
+    "referenceType": "journal-paper",
+    "primaryRole": "foundation",
+    "roles": [
+      "foundation",
+      "runtime"
+    ],
+    "topics": [
+      "Multi-agent reinforcement learning",
+      "Game complexity",
+      "Game AI systems"
+    ],
+    "url": "https://arxiv.org/abs/2509.03682v1",
+    "arxivId": "2509.03682",
+    "pdfUrl": "https://arxiv.org/pdf/2509.03682v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2509.03682v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, evaluation and limitations",
+        "url": "https://arxiv.org/pdf/2509.03682v1"
+      }
+    ],
+    "classification": "Section V separates observability, state and action spaces, reward sparsity and number of interacting agents. The survey relates these factors to two-agent and multi-agent game genres, coordination, scalability and practical deployment constraints. The framework is a classification proposal rather than a universal validated scalar difficulty measure; the reviewed systems are earlier literature, not independent reproductions. No project-specific implementation was identified in the versioned text.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2509.03682v1"
+        },
+        {
+          "label": "Versioned paper method, evaluation and limitations",
+          "url": "https://arxiv.org/pdf/2509.03682v1"
+        },
+        {
+          "label": "Publisher journal record",
+          "url": "https://doi.org/10.1109/TG.2025.3588809"
+        },
+        {
+          "label": "IEEE journal spotlight",
+          "url": "https://www.transactions.games/spotlight/may-2026-spotlight-paper"
+        }
+      ],
+      "notes": [
+        "Survey-only review; paper and all cited system code/data rights remain separate. No runtime or independent replication."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-09618",
+    "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
+    "description": "Cross-view video world model that shares geometrically corresponding anchors between agents.",
+    "authors": "Woonho Ko, Minjun Kim, Hyun-kyu Ko, Younghyun Kim, Woojeong Baek, Eunbyung Park",
+    "year": 2026,
+    "publication": "arXiv v2, 10 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Multi-agent video worlds",
+      "3D anchors",
+      "Cross-view consistency"
+    ],
+    "url": "https://arxiv.org/abs/2612.09618v2",
+    "arxivId": "2612.09618",
+    "pdfUrl": "https://arxiv.org/pdf/2612.09618v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.09618v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2612.09618v2"
+      }
+    ],
+    "classification": "Shared anchors along camera rays are refined during generation and exchange token features between views. Authors introduce SharedScene-Bench and report better cross-view consistency in static and moving scenes. Experiments cover two agents only, and anchor features are not preserved as cross-chunk memory; long-rollout scalability remains unresolved. Pinned MIT code documents the Wan2.2 and MapAnything dependencies and author-disclosed separate checkpoints and datasets; their access and reuse terms were not independently verified. No weights, video, dataset or runtime obtained.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "kowoonho/Worlds-at-Anchor",
+          "url": "https://github.com/kowoonho/Worlds-at-Anchor",
+          "license": {
+            "name": "MIT",
+            "status": "open-source",
+            "url": "https://github.com/kowoonho/Worlds-at-Anchor/blob/ca97e0aba214b253d0750eb5081cf3f96e38e783/LICENSE"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://kowoonho.github.io/Worlds-at-Anchor/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.09618v2"
+        },
+        {
+          "label": "Versioned paper method, evaluation and limitations",
+          "url": "https://arxiv.org/html/2612.09618v2"
+        },
+        {
+          "label": "Author project page",
+          "url": "https://kowoonho.github.io/Worlds-at-Anchor/"
+        },
+        {
+          "label": "Pinned original source",
+          "url": "https://github.com/kowoonho/Worlds-at-Anchor/tree/ca97e0aba214b253d0750eb5081cf3f96e38e783"
+        },
+        {
+          "label": "Pinned MIT license",
+          "url": "https://github.com/kowoonho/Worlds-at-Anchor/blob/ca97e0aba214b253d0750eb5081cf3f96e38e783/LICENSE"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/kowoonho/Worlds-at-Anchor/blob/ca97e0aba214b253d0750eb5081cf3f96e38e783/README.md"
+        }
+      ],
+      "notes": [
+        "Code license MIT only; model, dependencies, data and media rights separate. Published results are author reports, not independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-15179",
+    "title": "AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction",
+    "description": "Benchmark for editable 3D scene reconstruction from real posed photographs, separating model and harness contributions.",
+    "authors": "Haoxuan Li, Ziya Erkoç, Sebastian Schwarz, Lei Li, Angela Dai, Matthias Nießner",
+    "year": 2026,
+    "publication": "arXiv v1, 9 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "build",
+      "test"
+    ],
+    "topics": [
+      "Agentic 3D reconstruction",
+      "Editable scenes",
+      "Harness evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2612.15179v1",
+    "arxivId": "2612.15179",
+    "pdfUrl": "https://arxiv.org/pdf/2612.15179v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.15179v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2612.15179v1"
+      }
+    ],
+    "classification": "Evaluates reconstruction of ScanNet++ indoor scenes across geometry, object matching, layout, visual similarity and physical stability. Authors compare measurement tools, per-object modeling and geometric checks individually and in combination; the augmented harness improves their five metrics while increasing costs. Articulation, deformation, lighting and materials are not yet annotated or scored. The author project page only exposes a placeholder in the source review; implementation and dataset availability cannot be established. No runtime, scans or model outputs obtained.",
+    "access": {
+      "codeStatus": "unverified",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://agentreconarena.github.io/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.15179v1"
+        },
+        {
+          "label": "Versioned paper method, evaluation and limitations",
+          "url": "https://arxiv.org/html/2612.15179v1"
+        },
+        {
+          "label": "Author project page (placeholder at review)",
+          "url": "https://agentreconarena.github.io/"
+        }
+      ],
+      "notes": [
+        "Paper-only review; code/data release discussed by authors but not independently confirmed. No independent reconstruction or evaluation."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-47286",
+    "title": "GameCUA: Evaluating Computer-Use Agents in Live Game Runtimes",
+    "description": "Benchmark comparing agent progress in commercial game runtimes using player-like inputs and native milestone evidence.",
+    "authors": "Hui Shen, Sihan Xu, Zhuhan Bao, Yunge Wen, et al.",
+    "year": 2026,
+    "publication": "arXiv v1, 29 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "runtime"
+    ],
+    "topics": [
+      "Computer-use agents",
+      "Verified milestones",
+      "Live versus frozen time"
+    ],
+    "url": "https://arxiv.org/abs/2612.47286v1",
+    "arxivId": "2612.47286",
+    "pdfUrl": "https://arxiv.org/pdf/2612.47286v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.47286v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2612.47286v1"
+      }
+    ],
+    "classification": "Authors evaluate 15 commercial games using fixed starting saves, screenshot-based control and milestone rubrics verified from native game records. Eleven real-time games compare live and frozen time; four turn-based games run live. Six agent configurations and 156 trial records are reported, with model-specific trial budgets. The matched comparisons show heterogeneous effects of pausing; failure analysis includes planning, perception, input and latency. The pinned public research harness has no established project license, and commercial game ownership and data rights remain separate; author validation concerns its declared release, not an independent run or gameplay reproduction.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "Touchstone-AI-Lab/GameCUA",
+          "url": "https://github.com/Touchstone-AI-Lab/GameCUA",
+          "license": {
+            "name": "Project license not established in repository root and package metadata",
+            "status": "unspecified"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.47286v1"
+        },
+        {
+          "label": "Versioned paper method, evaluation and limitations",
+          "url": "https://arxiv.org/html/2612.47286v1"
+        },
+        {
+          "label": "Pinned author repository",
+          "url": "https://github.com/Touchstone-AI-Lab/GameCUA/tree/7cec9df4c97469b18edaa5892549098ea4d22b8a"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/Touchstone-AI-Lab/GameCUA/blob/7cec9df4c97469b18edaa5892549098ea4d22b8a/README.md"
+        },
+        {
+          "label": "Pinned validation report (author-reported)",
+          "url": "https://github.com/Touchstone-AI-Lab/GameCUA/blob/7cec9df4c97469b18edaa5892549098ea4d22b8a/VALIDATION.md"
+        },
+        {
+          "label": "Pinned package metadata",
+          "url": "https://github.com/Touchstone-AI-Lab/GameCUA/blob/7cec9df4c97469b18edaa5892549098ea4d22b8a/pyproject.toml"
+        }
+      ],
+      "notes": [
+        "Paper and author public code reviewed; no license, game installations, saves, images, protected audio, data access or independent runs. Benchmark results not independently replicated."
+      ]
+    }
   }
 ]

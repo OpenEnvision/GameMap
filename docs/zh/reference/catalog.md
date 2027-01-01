@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1036 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1038 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -29,9 +29,9 @@
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
 - [3. 引擎与渲染](#engines) — 165 项资源
 - [4. 2D 美术与精灵](#2d) — 345 项资源
-- [5. 3D 资产与动画](#3d) — 247 项资源
+- [5. 3D 资产与动画](#3d) — 248 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 167 项资源
+- [7. 游戏生成与设计](#production) — 168 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -5514,6 +5514,7 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [Hoard](https://github.com/KrisUni/hoard) · 2026 | 面向 Agent 辅助建模、标注、修改和版本选择的共享资产审阅看板。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Strataweft](https://github.com/Fokusnikd/strataweft) · 2026 | 本地故事转世界编译工具，可检查设计选择、世界状态和移动路线。 | 工具与平台 | 需求规划 / 场景 |
 | [Three.js Scene Craft](https://github.com/cerate/threejs-scene-craft) · 2026 | 面向玩家视角场景构图、精修和视觉检查的 Codex Skill 与 JavaScript 辅助模块。 | 工具与平台 | 场景 / 测试验证 |
+| [Marmor](https://github.com/AndreaDev3D/Marmor) · 2026 | 面向 Agent 的 Rust 实体建模工具，提供脚本几何、检查、资产导出与 MCP。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -6230,6 +6231,12 @@ Rust依据seed/settings生成环境网格/贴图；源码测试核重复seed几�
 固定版本技能文档描述从实际游戏相机检查场景，对比同一场景种子、机位和画质设置，精修时保留操控与碰撞。已查阅 JavaScript 代码实现有边界的固定种子 XZ 散布与相机视锥投影，后者明确不判断遮挡。审阅提交未找到根 LICENSE，因此不声称技能或辅助代码采用开源许可。附带 MIT 参考声明指向 EKKOLearnAI 的独立 inch-away 项目，参考图与技能本身的权利不可混同。未安装技能、获取原图、执行代码或验证实际游戏。
 
 标签: `Three.js` · `Scene art` · `Camera review` · `Visual QA`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned author documentation](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/README.md) · [Scene review skill source](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/SKILL.md) · [Seeded scatter and camera helper source](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/assets/scene-tools.mjs) · [Separate reference project license](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/references/LICENSE-inch-away.txt)
+
+**[Marmor](https://github.com/AndreaDev3D/Marmor)**
+
+固定 v0.8.0 工作区与 README 说明无窗口构造式建模、几何 lint 与检查、CPU 预览、LOD 和碰撞导出，以及显式绑定与动画片段。NOTICE 标明基于 Forma（现 Sculta）的 GPL-3.0-or-later 派生项目及 Blender 算法移植。建模功能对比、性能与 Agent 比较由维护者报告，并非所有资产的独立实证。代码许可 GPL-3.0-or-later，输出、模型及第三方许可独立；未安装、生成或运行。
+
+标签: `Rust` · `MCP` · `Solid modeling` · `GLB` · `Game asset inspection`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/AndreaDev3D/Marmor/tree/f0b0fdf932ce776650b60f1fe2f2952673f6b376) · [Pinned project code license](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/LICENSE) · [Pinned author README](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/README.md) · [Pinned upstream and change attribution](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/NOTICE) · [Pinned workspace metadata](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/Cargo.toml)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -8318,6 +8325,7 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [AssetCoroner](https://github.com/vectorcmdr/AssetCoroner) · 2026 | 面向虚拟游戏素材元数据、变更审阅与 Unity 序列化 GUID 门限的 GitHub Action。 | 工具与平台 | 美术资产 / 代码开发 / 测试验证 |
 | [Bowerbird](https://github.com/LumioGames/Bowerbird) · 2026 | 基于本地文件夹的游戏资产管理，提供来源追踪、审阅、版本对比和 Agent 接口。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Sparkloom](https://github.com/Voldwyce/sparkloom) · 2026 | 由 Agent 编排的游戏美术流程，连接资产准备、审阅与面向引擎的验证。 | 工具与平台 | 美术资产 / 测试验证 |
+| [Unslop Godot](https://github.com/DeadInternetStudios/unslop-godot) · 2026 | 面向 Godot 4 Agent 的离线代码与场景扫描器，支持限定修复预览和可选隔离运行探针。 | 工具与平台 | 代码开发 / 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -8832,6 +8840,12 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 已查阅 Python 包提供命令行、工作目录和 JSONL 来源日志。作者文档描述本地模型及 Blender 图形工作流、重拓扑、贴图烘焙、绑定、精灵图、引擎导出与自动试玩审阅。原始程序采用 MIT，随附第三方材料保留各自条款；固定版本的第三方说明明确列出付费、受限及需另行许可的组件与集成，因此不作所有模型或输出均可商用的保证。未取得或运行工作流、安装器、外部服务、模型、游戏、音视频或受限材料。
 
 标签: `Asset pipeline` · `Agent workflow` · `Visual QA` · `Engine export`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned author documentation](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/README.md) · [Python package metadata](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/pyproject.toml) · [CLI source](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/sparkloom/cli.py) · [Original program license](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/LICENSE) · [Third-party dependency and rights notes](https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/docs/TERCEROS.md)
+
+**[Unslop Godot](https://github.com/DeadInternetStudios/unslop-godot)**
+
+固定 MIT 项目依据 Godot 版本元数据检查脚本、场景及设置。作者示例报告帧率相关运动和修复后的时间步长验证；phase0 文档区分类参考静态事实与五个 macOS 版本的运行探针。覆盖不证明所有 Godot 版本或平台；原生运行测试要求已安装的可信引擎与项目。未安装、执行测试或修改其他项目。
+
+标签: `Godot` · `GDScript` · `Static analysis` · `Agent skill` · `Playtest diagnostics`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/DeadInternetStudios/unslop-godot/tree/64115df06029998727d5a24ea667c3fc508948c4) · [Pinned MIT code license](https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/LICENSE) · [Pinned author README](https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/README.md) · [Pinned author validation and limitations](https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/docs/phase0.md)
 
 **[Tiled](https://www.mapeditor.org/)**
 

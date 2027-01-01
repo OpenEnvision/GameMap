@@ -5905,5 +5905,54 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "marmor-andreadev3d",
+    "name": "Marmor",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-oriented Rust solid-modeling tool with scriptable geometry, inspection, asset export and MCP.",
+    "detail": "Pinned v0.8.0 workspace and README describe headless constructive modeling, geometric lint/inspection, CPU previews, LOD and collision export, and explicit rig/animation clips. NOTICE identifies a GPL-3.0-or-later fork of Forma (now Sculta) and ports from Blender. Reported modeling parity, performance and agent comparisons are maintainer measurements, not independent evidence across all assets. Code license GPL-3.0-or-later; output, model and third-party terms separate. No install, generation or runtime performed.",
+    "url": "https://github.com/AndreaDev3D/Marmor",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/AndreaDev3D/Marmor/tree/f0b0fdf932ce776650b60f1fe2f2952673f6b376"
+      },
+      {
+        "label": "Pinned project code license",
+        "url": "https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/LICENSE"
+      },
+      {
+        "label": "Pinned author README",
+        "url": "https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/README.md"
+      },
+      {
+        "label": "Pinned upstream and change attribution",
+        "url": "https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/NOTICE"
+      },
+      {
+        "label": "Pinned workspace metadata",
+        "url": "https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/Cargo.toml"
+      }
+    ],
+    "tags": [
+      "Rust",
+      "MCP",
+      "Solid modeling",
+      "GLB",
+      "Game asset inspection"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]
