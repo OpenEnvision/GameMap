@@ -4335,6 +4335,63 @@
     "verified": "2027-01-01"
   },
   {
+    "id": "hexcore-rules-framework",
+    "name": "Hexcore",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Godot 4.5 party-RPG rules framework with YAML campaign schemas and a standalone validation CLI.",
+    "detail": "The pinned Apache-2.0 C++26/Godot GDExtension repository explicitly identifies itself as a framework, not a game or campaign editor. It separates consumer game scenes and assets from rules, data, schema validation, and pack loading. The actual hexcore-lint entry point accepts campaign or content paths and save files, passes schema/data/asset roots to lint_path, and reports errors with nonzero exit status. The author describes an unstable 0.x API and a ctest binding-documentation check. These are pinned source observations, not an independent run, full campaign verification, or a claim that lint proves gameplay. An older author-published itch page reports AI-assisted code and separately credits SRD 5.1 under CC BY 4.0; the framework license does not by itself license every campaign or asset. No install, package, audio or account used.",
+    "url": "https://github.com/sean3z/hexcore",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sean3z/hexcore/tree/003e3dbc59e3092594f77fc6003be65e60cf8c40"
+      },
+      {
+        "label": "Pinned Apache-2.0 license",
+        "url": "https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/LICENSE"
+      },
+      {
+        "label": "Pinned framework README",
+        "url": "https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/README.md"
+      },
+      {
+        "label": "Pinned campaign authoring guide",
+        "url": "https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/docs/your-first-campaign.md"
+      },
+      {
+        "label": "Pinned validation CLI source",
+        "url": "https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/tools/hexcore_lint.cpp"
+      },
+      {
+        "label": "Pinned Godot API documentation",
+        "url": "https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/docs/api.md"
+      },
+      {
+        "label": "Creator publication and AI disclosure",
+        "url": "https://sean3z.itch.io/hexcore"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "RPG framework",
+      "YAML",
+      "Content schemas",
+      "Campaign validation"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
     "id": "unreal-sun-temple-streaming",
     "name": "Unreal Engine · Stream the Sun Temple patio",
     "category": "engines",
@@ -44214,6 +44271,110 @@
     ],
     "dimensions": [
       "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "vl4dt-godot-skills",
+    "name": "Godot Skills (vl4dt)",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Godot 4.x agent skills with a Pi package and a headless development and testing workflow.",
+    "detail": "The pinned MIT package declares Pi skill discovery through skills/* and contains a headless workflow separating parse checks, project import, gdUnit4 tests and runtime smoke checks. It explicitly warns that parsing alone misses broken node paths, autoload dependencies and runtime type errors. README describes Godot 4.7 coverage, but this is source documentation rather than independent version or export verification. No package, editor, runtime, payments or credentials used.",
+    "url": "https://github.com/vl4dt/godot-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/vl4dt/godot-skills/tree/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8"
+      },
+      {
+        "label": "Pinned MIT license",
+        "url": "https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/LICENSE"
+      },
+      {
+        "label": "Pinned author README",
+        "url": "https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/README.md"
+      },
+      {
+        "label": "Pinned Pi package manifest",
+        "url": "https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/package.json"
+      },
+      {
+        "label": "Pinned headless validation workflow",
+        "url": "https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/skills/godot-headless-workflow/SKILL.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Agent skills",
+      "Pi",
+      "Headless validation",
+      "Game testing"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "blender-agent-studio-ifbars",
+    "name": "Blender Agent Studio",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Agent-guided Blender modeling and animation workflows with technical and visual asset checks.",
+    "detail": "The pinned MIT plugin documents editable Blender assets, evaluated topology and hierarchy checks, locomotion contacts, critical poses and fresh-import comparisons. Its author paired evidence compares five skill versus plain-Codex samples without MCP: the skill condition passed all five technical gates, but one lantern repeat lost all three blinded visual votes; every paired skill condition used more reported tokens. Some visual reviews rerendered baseline scenes with ground hidden while retaining original technical results. Separate Claude samples lack a baseline. These are small author-reported checks, not independent verification or continuous-motion proof. No installation, Blender execution, assets or audio obtained.",
+    "url": "https://github.com/ifBars/blender-agent-studio",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ifBars/blender-agent-studio/tree/7064352f6e1aa812518ad9da320bb7737f97232b"
+      },
+      {
+        "label": "Pinned MIT license",
+        "url": "https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/LICENSE"
+      },
+      {
+        "label": "Pinned author README",
+        "url": "https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/README.md"
+      },
+      {
+        "label": "Pinned animation workflow",
+        "url": "https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/plugins/blender-agent-studio/skills/blender-animation-workflow/SKILL.md"
+      },
+      {
+        "label": "Pinned asset-validation workflow",
+        "url": "https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/plugins/blender-agent-studio/skills/blender-asset-validation/SKILL.md"
+      },
+      {
+        "label": "Pinned paired quality evidence and failures",
+        "url": "https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/docs/plugin-quality-evidence.md"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Agent skills",
+      "Animation",
+      "Asset validation",
+      "Paired evidence"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
       "3d"
     ],
     "year": 2026,

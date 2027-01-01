@@ -3064,5 +3064,62 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "hexcore-rules-framework",
+    "name": "Hexcore",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Godot 4.5 party-RPG rules framework with YAML campaign schemas and a standalone validation CLI.",
+    "detail": "The pinned Apache-2.0 C++26/Godot GDExtension repository explicitly identifies itself as a framework, not a game or campaign editor. It separates consumer game scenes and assets from rules, data, schema validation, and pack loading. The actual hexcore-lint entry point accepts campaign or content paths and save files, passes schema/data/asset roots to lint_path, and reports errors with nonzero exit status. The author describes an unstable 0.x API and a ctest binding-documentation check. These are pinned source observations, not an independent run, full campaign verification, or a claim that lint proves gameplay. An older author-published itch page reports AI-assisted code and separately credits SRD 5.1 under CC BY 4.0; the framework license does not by itself license every campaign or asset. No install, package, audio or account used.",
+    "url": "https://github.com/sean3z/hexcore",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sean3z/hexcore/tree/003e3dbc59e3092594f77fc6003be65e60cf8c40"
+      },
+      {
+        "label": "Pinned Apache-2.0 license",
+        "url": "https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/LICENSE"
+      },
+      {
+        "label": "Pinned framework README",
+        "url": "https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/README.md"
+      },
+      {
+        "label": "Pinned campaign authoring guide",
+        "url": "https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/docs/your-first-campaign.md"
+      },
+      {
+        "label": "Pinned validation CLI source",
+        "url": "https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/tools/hexcore_lint.cpp"
+      },
+      {
+        "label": "Pinned Godot API documentation",
+        "url": "https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/docs/api.md"
+      },
+      {
+        "label": "Creator publication and AI disclosure",
+        "url": "https://sean3z.itch.io/hexcore"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "RPG framework",
+      "YAML",
+      "Content schemas",
+      "Campaign validation"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

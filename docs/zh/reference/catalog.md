@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1044 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1047 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -27,11 +27,11 @@
 
 - [1. 编程智能体](#agents) — 26 项资源
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
-- [3. 引擎与渲染](#engines) — 165 项资源
+- [3. 引擎与渲染](#engines) — 166 项资源
 - [4. 2D 美术与精灵](#2d) — 345 项资源
 - [5. 3D 资产与动画](#3d) — 251 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 171 项资源
+- [7. 游戏生成与设计](#production) — 173 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -446,6 +446,7 @@ Godot core 检测兄弟节点重叠、文本裁剪、点击遮挡、信号与节
 | [BrioJS Core](https://github.com/brio-js/core) · 2026 | 网页二维与三维游戏引擎，支持种子模拟、显式步进及可序列化检查点。 | 工具与平台 | 代码开发 / 测试验证 |
 | [Maul2D](https://github.com/Rawframe-Project/maul2d) · 2026 | 面向确定性快照、回滚及回放的 C17 游戏物理库。 | 工具与平台 | 代码开发 / 测试验证 |
 | [Ludra](https://github.com/ersingvn/ludra) · 2026 | 面向智能体的二维与三维游戏引擎，支持确定性模拟、玩法断言、搜索和视觉审阅。 | 工具与平台 | 代码开发 / 测试验证 |
+| [Hexcore](https://github.com/sean3z/hexcore) · 2026 | 具有 YAML 战役架构和独立校验命令行工具的 Godot 4.5 队伍 RPG 规则框架。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -515,6 +516,12 @@ MIT v0.99.8.7 原始代码包含 NW.js 编辑器、PixiJS 8 与 Three.js 渲染�
 作者 v1.0 文档描述场景 JSON、固定步长模拟、普通输入回放、断言、关卡求解与模糊测试，以及浏览器审阅的实际渲染静态帧。脚本通过路径不证明普遍可玩性，启发式质量标记也不认证美术品质。开发阶段录制可能含玩家会话，本次未访问。精确作者 push CI 与 Release 工作流摘要成功；未取得任务级证据，不单独确认测试或平台覆盖。MIT 原始软件署名 Ludra contributors，依赖、游戏资产及录制内容另有条款。未获取或运行软件包、模型、音频、用户录像、引擎或游戏。
 
 标签: `Game engine` · `Deterministic simulation` · `Playtesting` · `Level verification`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/ersingvn/ludra/tree/2787bb9ab458e0b82291f348563fce2b6a643604) · [MIT original software license](https://github.com/ersingvn/ludra/blob/2787bb9ab458e0b82291f348563fce2b6a643604/LICENSE) · [Pinned author documentation](https://github.com/ersingvn/ludra/blob/2787bb9ab458e0b82291f348563fce2b6a643604/README.md) · [Exact author CI workflow summary](https://github.com/ersingvn/ludra/actions/runs/50549583430) · [Exact author release workflow summary](https://github.com/ersingvn/ludra/actions/runs/50551032119)
+
+**[Hexcore](https://github.com/sean3z/hexcore)**
+
+固定版本的 Apache-2.0 C++26/Godot GDExtension 仓库明确说明它是框架，不是游戏或战役编辑器；将使用方的游戏场景和资产与规则、数据、架构校验和包加载分离。实际 hexcore-lint 入口支持战役或内容目录及存档文件，将架构、数据、资产根路径传入 lint_path，校验错误时返回非零退出码。作者说明 0.x API 尚不稳定，并记载了对绑定文档的 ctest 检查。这是固定源码观察，未独立运行、验证完整战役或声称 lint 能证明游戏可玩。较早的作者 itch 页面披露 AI 辅助代码，并单独署名 CC BY 4.0 的 SRD 5.1；框架许可不能自动覆盖所有战役或资产。未安装、下载游戏包、获取音频或登录。
+
+标签: `Godot` · `RPG framework` · `YAML` · `Content schemas` · `Campaign validation`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/sean3z/hexcore/tree/003e3dbc59e3092594f77fc6003be65e60cf8c40) · [Pinned Apache-2.0 license](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/LICENSE) · [Pinned framework README](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/README.md) · [Pinned campaign authoring guide](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/docs/your-first-campaign.md) · [Pinned validation CLI source](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/tools/hexcore_lint.cpp) · [Pinned Godot API documentation](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/docs/api.md) · [Creator publication and AI disclosure](https://sean3z.itch.io/hexcore)
 
 </details>
 
@@ -7959,6 +7966,8 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 | [Isometric Game Agent Skills](https://github.com/0xheycat/isometric-game-skills) · 2026 | 面向等距视角资产流程、瓦片地图、深度排序、拾取和 Canvas2D 场景原型的 Agent 技能合集。 | 工具与平台 | 需求规划 / 美术资产 / 代码开发 / 测试验证 |
 | [ForgeSkills](https://github.com/sekaikx/ForgeSkills) · 2026 | 具有产物验收门槛的游戏开发技能库，提供可量化视觉和几何检查。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 测试验证 |
 | [Meng To Game Development Skills](https://github.com/MengTo/Skills/tree/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development) · 2026 | 面向 Three.js 和网页游戏的资产契约、玩法验证、性能与发布证据技能工作流。 | 工具与平台 | 美术资产 / 代码开发 / 测试验证 / 发布 |
+| [Godot Skills (vl4dt)](https://github.com/vl4dt/godot-skills) · 2026 | 具有 Pi 软件包与无界面开发、测试流程的 Godot 4.x 智能体技能。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
+| [Blender Agent Studio](https://github.com/ifBars/blender-agent-studio) · 2026 | 具备技术与视觉资产检查的智能体引导 Blender 建模和动画流程。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -8056,6 +8065,18 @@ MIT v1.4.0 源码包含开发技能、发布前检查及网页试玩循环验证
 固定 MIT 仓库包含独立游戏开发技能族，涵盖玩法架构、资产管线、移动端、确定性测试夹具、真实浏览器玩家旅程及精确提交发布回读。源文档明确区分仅目录或审阅的资产与真实运行时集成、本地构建就绪与生产部署证据。上述为作者流程，并未独立验证性能或覆盖；未安装、生成资产或模型、运行网页游戏或访问第三方 API。
 
 标签: `Agent skills` · `Three.js` · `Game asset contracts` · `Browser QA` · `Release verification`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned game development skill family](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/README.md) · [Pinned repository MIT license](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/LICENSE) · [Pinned browser QA skill](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/test-playable-web-games/SKILL.md) · [Pinned deployment verification skill](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/ship-web-games/SKILL.md) · [Pinned rigged asset contract skill](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/build-rigged-game-assets/SKILL.md)
+
+**[Godot Skills (vl4dt)](https://github.com/vl4dt/godot-skills)**
+
+固定 MIT 软件包声明通过 skills/* 为 Pi 提供技能，并将语法检查、项目导入、gdUnit4 测试和运行时冒烟检查分开。文档明确指出仅语法检查不能发现损坏的节点路径、自动加载依赖及运行时类型错误。README 报告支持 Godot 4.7，但这是源文档而非独立版本或导出验证。未安装、运行编辑器、调用运行时、支付或获取凭据。
+
+标签: `Godot` · `Agent skills` · `Pi` · `Headless validation` · `Game testing`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/vl4dt/godot-skills/tree/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8) · [Pinned MIT license](https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/LICENSE) · [Pinned author README](https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/README.md) · [Pinned Pi package manifest](https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/package.json) · [Pinned headless validation workflow](https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/skills/godot-headless-workflow/SKILL.md)
+
+**[Blender Agent Studio](https://github.com/ifBars/blender-agent-studio)**
+
+固定 MIT 插件说明可编辑 Blender 资产、求值后的拓扑与层级检查、位移接触、关键姿态以及重新导入对比。作者配对证据在未启用 MCP 下对比五组技能版与纯 Codex 样本：技能版均通过技术门槛，但一次灯具复测的三位盲评均更偏好基线；每组技能版报告的 token 均更多。部分视觉评审隐藏基线地面后重新渲染，技术结果保持原样。单独 Claude 样本没有基线。这只是小规模作者报告，非独立验证或连续运动证明。未安装或运行 Blender，未获取资产和音频。
+
+标签: `Blender` · `Agent skills` · `Animation` · `Asset validation` · `Paired evidence`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/ifBars/blender-agent-studio/tree/7064352f6e1aa812518ad9da320bb7737f97232b) · [Pinned MIT license](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/LICENSE) · [Pinned author README](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/README.md) · [Pinned animation workflow](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/plugins/blender-agent-studio/skills/blender-animation-workflow/SKILL.md) · [Pinned asset-validation workflow](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/plugins/blender-agent-studio/skills/blender-asset-validation/SKILL.md) · [Pinned paired quality evidence and failures](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/docs/plugin-quality-evidence.md)
 
 </details>
 

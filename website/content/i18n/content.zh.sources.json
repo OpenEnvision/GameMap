@@ -25087,5 +25087,172 @@
     "description": "e166aec8578977fdda10c947f03a762dda7568436cf3ac752849c17f8c97ece4",
     "aiUse": "3811ea476fee45b655564f8776839e7ccd01a11a4d0df53e36c0e0c033197058",
     "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "paper:paper-arxiv-2506-19359": {
+    "description": "f57b6821e0c03f5386c2633b341c846a7dbd09005597aee63f3f0ed29ad81e1a",
+    "classification": "5364327ed8b4f03a365b7a2e1af45fe9f644e0cc7a916f98cde5f33dff649f48",
+    "topics": "fa412294c08799c7a83af12a14b582af70072379fa13b0f00bef09d4a25ca481"
+  },
+  "resource:vl4dt-godot-skills": {
+    "summary": "b130ea88bec0bac2a7fccde8de492e7ff40fc3bfb13b8cb4af2a81b430093d13",
+    "detail": "84189ce6181e54828ffc0e490a3ee1ce1888b9307e6a2c4d25e2d8c31dcaef45"
+  },
+  "resource:blender-agent-studio-ifbars": {
+    "summary": "336631acd2cd849d757fe651875884a453901b900e93fba6fb5d2a426091828a",
+    "detail": "dc303a3086d4b7886b9cefc48e2cb86cd76c15138c42d5c6b83dace0e9f03abe"
+  },
+  "resource:hexcore-rules-framework": {
+    "summary": "23da3956db549f8a2a4a21f767fcf996365261ea6e81f6672662b7750db62620",
+    "detail": "6fe2517c033f291824294efdcc4c66d951883167d4cb5ac700644649e0c90c32"
+  },
+  "example:torched-erathul": {
+    "description": "17cfe92608853983eaef99ce9a36846ec1189caa93ee47b9e79716b2e9bf0711",
+    "aiUse": "db22f162abbb88ecc2c3883c8451299d178a8ec13ca5489231eb94dfcbd7fee9",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:last-ember-milchinien": {
+    "description": "900d9fccbc400d43f62383e396d6135865526b5734a5d8a21bc45e3aaf18249b",
+    "aiUse": "0d55d32123baa6fa5be0aee295dce61aad618ded6699dea9a0c8cfaff3679fb2",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:wolfpack-vendatta77": {
+    "description": "04d2bbb3241e85ebd1a3f624d2705a54754d9ea26d33fe190af7815f30fb7e5e",
+    "aiUse": "e6d75f1f3558f541beba5244b7fd759afa57a2445ee310e1695cea5fab33ef08",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:light-x-dungeon-rombotnik": {
+    "description": "b66221ed9a45f1ed0dd2a655fd8101d729be929b1b374bc3393d6852535e45f3",
+    "aiUse": "64e66e2e0db888bce8c2724ad239ec3777795aa412ded4a8ded765449cc6e8c8",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:the-common-spare-epic-vultures": {
+    "description": "f63988f78385f42b8b2aff663ecc932a8179c7c4718d46331a45ed343008df19",
+    "aiUse": "75236dac62d880a06fb68cc3ea281b4035cc86c3160e58034ca12ff7e752dd24",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:purrcel-express-gentlemanlemur": {
+    "description": "35dbe6578020c79bf17d27094a1ad3fb7e7503ea70e3fd17c75125928b89793a",
+    "aiUse": "69313f4cd5a6558e9133a21e4fa38c393eeea6499b902b457f85cbce79e7fbeb",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:helio-chase-the-light-manxiaqu": {
+    "description": "ac230d7b60009b4c246e8398ea17216f47402b45a9f1e3f3e66c7ef9876f218a",
+    "aiUse": "90dccae04b0c56d8cfcb6aa3fa171a6290fe634d3d3fdd65a48aa10738e779e3",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:cubed-out-b-games-assets": {
+    "description": "0dd5a226fd253d0f070117057789068f04728995786bba5c3e22a72f991a4640",
+    "aiUse": "d2a69e60106c2dc366edf5960d1f0481293836f3c96d944c95b709d93de7b49a",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:fiefcraft-vitx8": {
+    "description": "97b74d14e129cbc0c77eab3e8e18a1bb06abcfbce8fe7dce12cf999acf5e6458",
+    "aiUse": "c9d10053b3af691e9a7ee5d6696d5907bf6319e42922c4cda457cf3c66bf0eb4",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:pixelbastion-gabomoncio": {
+    "description": "e6f1884b20e798a713f113d81ec6c75ae22672f0324fd2538b1b5b9667f9bd81",
+    "aiUse": "adfa77c3ebe2f6dcf30205a566da408f8a927cd2b106cb70620bf4e6f29ce88d",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:total-control-football-2027-carlos1988rm": {
+    "description": "353de0a5b7b340a17e40b21ac3eeaff802bfcfe1851185f86e8674ffe886d799",
+    "aiUse": "d1e89e06be444d6bdcc2f7adc8cb464b4a7406c8e648e4eb6de3a6e66a9c3e4b",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:sauria-dr-raf": {
+    "description": "27677f2c39d5de5eb45ea73f201b6a8072b59276703a606181eaf279cadb9f3a",
+    "aiUse": "4c5dd4cffc38c7a40ddc280e687df0f0229b41b930c3ceb89f5557743664796c",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:wayfarer-macambogames": {
+    "description": "36162cf72a08128f3bb2053f9739bf4a84a8f2aeb7faca697de6ef2acccd862c",
+    "aiUse": "94b5af9e945b8bbb50fb884cee077db1118ca503916ed70ce820e06515799f1a",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:visiting-hours-mxdo": {
+    "description": "7e0ba45554c66d8bdcf617cbf3ca2d1c973702480d561deb2c3d88b2930c29be",
+    "aiUse": "877865ca2c6138388985427a5b02e98a58778208e015f957f3ffd1a79dc621d9",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:kate-ment-mpider": {
+    "description": "9562257b5689820a287859832d5136d79a29412ebf908ddd828590316380b91f",
+    "aiUse": "9051d3badd58b45f7c23795f9963ae871fd2eee937fc2d068b2cc2f08cbb299a",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:grand-apex-boseit-studio": {
+    "description": "7a3e1ab92089b45ece2fb20e8249293c5940e0c82de6cd2326234c64fc330e82",
+    "aiUse": "baad660580b2a27519a42a751328c33d3adc5e319746b284be86b12b1e5e5618",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:le-voyage-last-convoy-that-s-it-studio": {
+    "description": "bb5f43ff4fbfeb6b12a584764d7a32536ce6e45688a98cc878c72e83bd8cf02d",
+    "aiUse": "b6d12ba59194361d26bcea8f8e05876cad2eb8677a5183c89e7ab107bc9568f4",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:skrrrt-rashed-khalifa-crashed-games": {
+    "description": "078f5ba2ebac0ab088ea39cb22335a0b7b02087332f732d51c170052e04fb2fb",
+    "aiUse": "c0e72b961acdac371e86fa2814b039510bd492b973f7051947e518dc11a5ef7d",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:party-cart-sterep": {
+    "description": "cca82082311838478f4bac6191a38370f2bb7755b68df5896995c375b9683c98",
+    "aiUse": "753c61d4a78de64ffea6ebf06ca16532703478f66cc86f4c613c67a53c2c8ba1",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:sneckdowner-feral-worlds": {
+    "description": "078ad1cd1a189e8a10399ba566706c24b50aa426b64a3dac08342c6998649a44",
+    "aiUse": "9e73b423f706ddc998bbe90247eac0369a6fe146050b289f9fa5e3f59b878873",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:courier-rush-titotimmie": {
+    "description": "d7457222d6aa62564cd4b540c5c2245dd26f5f96cf6c9dfbfe817c7fb6172b2a",
+    "aiUse": "ae9f58565b7a4e1e29dbe4ec75cb7f24428fd1594549a0f71291411a9abee157",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:keep-the-fire-crambeary": {
+    "description": "fc0c51a99e774d9db160b95bb381283c75530632cf470b38fb4d37b25d13224b",
+    "aiUse": "2e7e360fc237bfb9113d052268e8dfc1ccb4fff2bbf2e616718dd3258e11cde4",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:peace-probably-orvakoz": {
+    "description": "c5640d1e00efd4ddf65bbd8c446b41e30a8a5c131603c76f30b48432f14240a2",
+    "aiUse": "b6d572eff3e3e01852165f00f243eb66f4534a7dd07779cfac5cc6c5e27889a2",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:last-night-at-bayfront-viral-shift-firmavirtual": {
+    "description": "b74c5e807e62fdd5d5a381928f3020fa1541d297ec9a24a10ea807cd73c1fc2d",
+    "aiUse": "cfef46b1b85910bb38bba5f1c1c5b56030c6e6f89dfc1dac742d6e1322257e09",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:diebytile-mpekvoup": {
+    "description": "d86cd614f7dc2ff5af49fd62ce6577fa02705ccc05a9ad592b3bd632d2089400",
+    "aiUse": "4cef8b1449a5cf07e174eb5bd433ec09c97736bf8c68d213913bd6769b0b71c8",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:nightpilot-particle-arena": {
+    "description": "b09b5643cf3278a61a469e19b08f5f79f86778060834b85c91090ea6a014592b",
+    "aiUse": "530b6334565a4f32195427a1875420d6a1f88cb5b4b848f253e5560927d8e1e8",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:urban-fishing-kitty-sprinklez": {
+    "description": "64618a17defa81aa6b1bbc329cc08216ae64b1110f97025630a7c546d3734cec",
+    "aiUse": "b0f454e461050d33045127e96a19d953ed15d8436bec71072e9f7ad274416462",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:dungeon-delve-tiny-ember-studio": {
+    "description": "eed92137e98e3f67fd050f47c0297b455b073d13dce2602da81bfa35e2d298ef",
+    "aiUse": "efdeafa3db41728e4c87350794c95543515f345e00000c7e96f76fc2ce1b774c",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:yesterkeep-xmflrtm2": {
+    "description": "5b4474d7a70c752788760d482a1ca849f4b70af810cd2de8dcc06c8ac68d11c5",
+    "aiUse": "c12b236d65a5691bc9d37aa78de776fa73385e28b0399262ecf32599206e13c9",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:thornwick-the-lost-art-of-aliera-play-box-tech": {
+    "description": "ee4bfb21cf5df0fbeaa15f7755c85c4104c00bef0d2952dc74629c92ab2ddafb",
+    "aiUse": "312401930996e31e07ee5e93d1695c0f6f6147881757d83eee18fd4f796649f8",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
   }
 }

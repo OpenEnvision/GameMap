@@ -666,6 +666,9 @@
 | Isometric Game Agent Skills | 0xheycat | 维护者 | [一手来源](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | ForgeSkills | sekaikx | 维护者 | [一手来源](https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 | Meng To Game Development Skills | Meng To | 维护者 | [一手来源](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Godot Skills (vl4dt) | RoboCat (vl4dt) | 维护者 | [一手来源](https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender Agent Studio | Bars (ifBars) | 维护者 | [一手来源](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Hexcore | Sean Wragg (sean3z) | 维护者 | [一手来源](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3300,3 +3303,15 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Meng To Game Development Skills
 
 按固定 MIT 许可证署名 Meng To；仅收录游戏开发技能族，不采用标志或素材，不将作者流程宣称为独立运行结果。
+
+### Godot Skills (vl4dt)
+
+维护者：RoboCat (vl4dt)。固定仓库提交：[5632f73596f8](https://github.com/vl4dt/godot-skills/tree/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8)；[MIT 许可](https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Blender Agent Studio
+
+维护者：Bars (ifBars)。固定仓库提交：[7064352f6e1a](https://github.com/ifBars/blender-agent-studio/tree/7064352f6e1aa812518ad9da320bb7737f97232b)；[MIT 许可](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Hexcore
+
+维护者：Sean Wragg (sean3z)。固定仓库提交：[003e3dbc59e3](https://github.com/sean3z/hexcore/tree/003e3dbc59e3092594f77fc6003be65e60cf8c40)；[Apache-2.0 许可](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
