@@ -660,6 +660,10 @@
 | Three.js Scene Craft | cerate | 维护者 | [一手来源](https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/README.md) | 仅署名维护者 | 仅显示维护者名称 |
 | Marmor | AndreaDev3D | 维护者 | [一手来源](https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/NOTICE) | 仅署名维护者 | 仅显示维护者名称 |
 | Unslop Godot | Dead Internet | 维护者 | [一手来源](https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| OpenVFX | OpenVFX Contributors | 维护者 | [一手来源](https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Maneki VFX | Pluh Inc. | 维护者 | [一手来源](https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Blender Game Skills | Majid Manzarpour | 维护者 | [一手来源](https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Isometric Game Agent Skills | 0xheycat | 维护者 | [一手来源](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3270,3 +3274,19 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Unslop Godot
 
 按固定 MIT 许可证署名 Dead Internet；未采用标志或素材，未独立执行运行时探针。
+
+### OpenVFX
+
+按固定 Zlib LICENSE 署名 OpenVFX Contributors；仅列仓库软件与维护者，不采用标志、外部资产或媒体。
+
+### Maneki VFX
+
+按固定 MIT LICENSE 署名 Pluh Inc.；THIRD_PARTY.md 另列专有演示媒体及其他第三方资料，不采用标志或媒体。
+
+### Blender Game Skills
+
+按固定 MIT LICENSE 署名 Majid Manzarpour；未采用标志、参考图或交付资产。
+
+### Isometric Game Agent Skills
+
+按固定 MIT LICENSE 署名 0xheycat；未采用标志、生成美术或演示资产。

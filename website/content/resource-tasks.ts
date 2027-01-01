@@ -337,6 +337,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "windtree-michalogene",
           "artifactgen-nikhilverma",
           "marmor-andreadev3d",
+          "blender-game-skills-majidmanzarpour",
         ],
         check:
           "Inspect the silhouette at the gameplay camera distance. Apply scale and confirm the pivot before export.",
@@ -467,6 +468,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "tsubunova-haruki",
           "godot-ghostmesh-greatsambino",
           "godot-vfx-remix-948245132",
+          "openvfx-open-era",
+          "maneki-vfx-francosae",
         ],
         check:
           "Spawn the effect repeatedly at the edge of the camera. Check bounds, culling and GPU frame time.",
@@ -599,6 +602,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "monkeymode",
           "forgeagent",
           "funplay-workbench",
+          "isometric-game-agent-skills-0xheycat",
         ],
       },
       {

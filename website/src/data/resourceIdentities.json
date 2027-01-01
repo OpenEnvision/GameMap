@@ -10542,5 +10542,41 @@
     "logoSourceUrl": null,
     "notes": "Pinned MIT license credits Dead Internet. Source-only project review; native probes optional and not independently run. No logo or asset adopted.",
     "sha256": null
+  },
+  "openvfx-open-era": {
+    "organization": "OpenVFX Contributors",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned Zlib LICENSE credits OpenVFX Contributors; no logo, external assets or media adopted.",
+    "sha256": null
+  },
+  "maneki-vfx-francosae": {
+    "organization": "Pluh Inc.",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT LICENSE credits Pluh Inc.; THIRD_PARTY.md explicitly excludes proprietary demo media and identifies other third-party material. No logo or media adopted.",
+    "sha256": null
+  },
+  "blender-game-skills-majidmanzarpour": {
+    "organization": "Majid Manzarpour",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT LICENSE credits Majid Manzarpour. No logo, reference image or delivered asset adopted.",
+    "sha256": null
+  },
+  "isometric-game-agent-skills-0xheycat": {
+    "organization": "0xheycat",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT LICENSE credits 0xheycat. No logo, generated art or demo assets adopted.",
+    "sha256": null
   }
 }

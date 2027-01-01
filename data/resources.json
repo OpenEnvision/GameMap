@@ -28209,6 +28209,159 @@
     "verified": "2027-01-01"
   },
   {
+    "id": "openvfx-open-era",
+    "name": "OpenVFX",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Seekable visual effects for browser games, with TypeScript source, engine integrations and an agent-facing effect search interface.",
+    "detail": "Pinned README, package metadata and integration documentation describe configurable effects and a shared runtime for Three.js, Phaser, PixiJS, Canvas 2D and WebGL2; other engines can use sprite sheets. Maintainer advertises a hosted MCP endpoint and authored comparisons; performance and asset-library rights were not independently verified. The repository software license is Zlib; third-party assets and external media terms are separate. No installation, service invocation, generation or playback performed.",
+    "url": "https://github.com/open-era/OpenVFX",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/open-era/OpenVFX/tree/3d0544f730545a37bf2725ae95e41842c6074bde"
+      },
+      {
+        "label": "Pinned author README",
+        "url": "https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/README.md"
+      },
+      {
+        "label": "Pinned project code license",
+        "url": "https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/package.json"
+      },
+      {
+        "label": "Pinned docs/INTEGRATIONS.md",
+        "url": "https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/docs/INTEGRATIONS.md"
+      },
+      {
+        "label": "Pinned plugins/README.md",
+        "url": "https://github.com/open-era/OpenVFX/blob/3d0544f730545a37bf2725ae95e41842c6074bde/plugins/README.md"
+      }
+    ],
+    "tags": [
+      "TypeScript",
+      "VFX",
+      "Three.js",
+      "Canvas",
+      "MCP"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "code"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "maneki-vfx-francosae",
+    "name": "Maneki VFX",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4 visual effects add-on and agent skill that compile JSON timelines and materials into game shaders.",
+    "detail": "Pinned documentation describes 2D and 3D effect layers, anchor binding, style presets and game runtime controls, including flash and shake scaling. Maintainer requires Godot 4.7 or later, display and GPU for the workflow. MIT code; THIRD_PARTY.md identifies separate fonts, fixture motion, rock models, trademarks and proprietary demo media. Maintainer examples are not independently run; no install, rendering or asset reuse performed.",
+    "url": "https://github.com/francosae/maneki-vfx",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/francosae/maneki-vfx/tree/38e2a71403ebbf30bab5836360419b0c7c5a9a32"
+      },
+      {
+        "label": "Pinned author README",
+        "url": "https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/README.md"
+      },
+      {
+        "label": "Pinned project code license",
+        "url": "https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/LICENSE"
+      },
+      {
+        "label": "Pinned docs/in-your-game.md",
+        "url": "https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/docs/in-your-game.md"
+      },
+      {
+        "label": "Pinned THIRD_PARTY.md",
+        "url": "https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/THIRD_PARTY.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "VFX",
+      "GLSL",
+      "JSON",
+      "Agent skill"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "blender-game-skills-majidmanzarpour",
+    "name": "Blender Game Skills",
+    "category": "3d",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Reference-driven Blender agent skill with staged modeling, measured review, export and reimport inspection.",
+    "detail": "Pinned README, skill and roundtrip script describe gated reference calibration, matched-camera silhouette review, topology and UV work, rigging, export manifests and clean Blender reimport. The metrics and checklist inform agent decisions; a source inspection does not prove visual quality, automated acceptance or engine import parity. MIT code, reference and delivered asset rights separate. No Blender execution, installation, rendering or model generation performed.",
+    "url": "https://github.com/majidmanzarpour/blender-game-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/majidmanzarpour/blender-game-skills/tree/f5a1a73aad4a75911185df76dcafd60b1a506c6d"
+      },
+      {
+        "label": "Pinned author README",
+        "url": "https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/README.md"
+      },
+      {
+        "label": "Pinned project code license",
+        "url": "https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/LICENSE"
+      },
+      {
+        "label": "Pinned skills/blender-image-to-3d/SKILL.md",
+        "url": "https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/skills/blender-image-to-3d/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/blender-image-to-3d/scripts/roundtrip.py",
+        "url": "https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/skills/blender-image-to-3d/scripts/roundtrip.py"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Agent skill",
+      "Reference modeling",
+      "GLB",
+      "Asset validation"
+    ],
+    "stages": [
+      "plan",
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
     "id": "blender",
     "name": "Blender",
     "category": "3d",
@@ -43904,6 +44057,60 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "isometric-game-agent-skills-0xheycat",
+    "name": "Isometric Game Agent Skills",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Agent skill collection for isometric asset pipelines, tilemaps, depth sorting, picking and Canvas2D scene prototypes.",
+    "detail": "Pinned README, demo README and pure JavaScript engine code describe reusable isometric transforms, depth ordering, procedural terrain and camera controls, with test cases for coordinate roundtrips and sorting. The demo is an interactive scene, not evidence of a complete game; tests were reviewed as code, not independently executed. MIT repository code; model, generated art and third-party dependencies have separate terms. No installation or runtime performed.",
+    "url": "https://github.com/0xheycat/isometric-game-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/0xheycat/isometric-game-skills/tree/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d"
+      },
+      {
+        "label": "Pinned author README",
+        "url": "https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/README.md"
+      },
+      {
+        "label": "Pinned project code license",
+        "url": "https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/LICENSE"
+      },
+      {
+        "label": "Pinned demo/README.md",
+        "url": "https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/demo/README.md"
+      },
+      {
+        "label": "Pinned engine/iso.js",
+        "url": "https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/engine/iso.js"
+      },
+      {
+        "label": "Pinned engine/iso.test.mjs",
+        "url": "https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/engine/iso.test.mjs"
+      }
+    ],
+    "tags": [
+      "Agent skills",
+      "Isometric",
+      "Canvas2D",
+      "Tilemap",
+      "Depth sorting"
+    ],
+    "stages": [
+      "plan",
+      "assets",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   },
   {
     "access": {

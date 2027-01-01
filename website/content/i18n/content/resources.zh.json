@@ -4539,5 +4539,21 @@
   "resource:unslop-godot-deadinternet": {
     "summary": "面向 Godot 4 Agent 的离线代码与场景扫描器，支持限定修复预览和可选隔离运行探针。",
     "detail": "固定 MIT 项目依据 Godot 版本元数据检查脚本、场景及设置。作者示例报告帧率相关运动和修复后的时间步长验证；phase0 文档区分类参考静态事实与五个 macOS 版本的运行探针。覆盖不证明所有 Godot 版本或平台；原生运行测试要求已安装的可信引擎与项目。未安装、执行测试或修改其他项目。"
+  },
+  "resource:openvfx-open-era": {
+    "summary": "面向浏览器游戏的可定位视觉特效，提供 TypeScript 源码、引擎接入与面向 Agent 的特效搜索接口。",
+    "detail": "固定 README、软件包元数据和接入文档说明可配置特效及 Three.js、Phaser、PixiJS、Canvas 2D、WebGL2 共用运行层；其他引擎可采用精灵图。维护者声明托管 MCP 端点和自有对比实验，性能与外部资产库权利未独立核实。仓库软件许可 Zlib；第三方资产及外部媒体条款独立。未安装、调用服务、生成或播放。"
+  },
+  "resource:maneki-vfx-francosae": {
+    "summary": "Godot 4 视觉特效插件与 Agent 技能，将 JSON 时间线和材质编译为游戏着色器。",
+    "detail": "固定文档说明二维与三维特效层、锚点绑定、风格预设和局内运行控制，包括闪光与震动缩放。维护者要求工作流使用 Godot 4.7 或以上版本、显示器和 GPU。代码 MIT；THIRD_PARTY.md 明确字体、测试动作、岩石模型、商标及专有演示媒体的独立权利。维护者示例未独立运行；未安装、渲染或复用资产。"
+  },
+  "resource:blender-game-skills-majidmanzarpour": {
+    "summary": "基于参考图的 Blender Agent 技能，包含分阶段建模、测量审阅、导出和重新导入检查。",
+    "detail": "固定 README、技能和 roundtrip 脚本说明参考校准、匹配镜头轮廓审阅、拓扑和 UV、绑定、导出清单和空 Blender 场景重新导入。测量与清单由 Agent 用于决策；源码审阅不能证明视觉质量、自动验收或引擎导入一致。代码 MIT，参考与交付资产权利独立；未运行 Blender、安装、渲染或生成模型。"
+  },
+  "resource:isometric-game-agent-skills-0xheycat": {
+    "summary": "面向等距视角资产流程、瓦片地图、深度排序、拾取和 Canvas2D 场景原型的 Agent 技能合集。",
+    "detail": "固定 README、演示 README 与纯 JavaScript 引擎代码说明可复用的等距坐标变换、深度排序、程序化地形和镜头控制，含坐标往返及排序测试用例。演示是交互场景，不能证明完整游戏；测试仅审阅源码，未独立执行。仓库代码 MIT，模型、生成美术及第三方依赖条款独立。未安装或运行。"
   }
 }
