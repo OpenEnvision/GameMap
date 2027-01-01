@@ -88438,5 +88438,228 @@
         "Reviewed arXiv v1. Institutional repository verifies published venue and pages. Publisher DOI could not be opened, not asserted here. No game level files, assets, models or runtime obtained. Results are author-reported and limited to the stated benchmark and constraints."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-1604-05791",
+    "title": "Procedural Urban Environments for FPS Games",
+    "description": "A historical Unity-based human-in-the-loop evolutionary tool for fictional urban game level generation and design-preference learning.",
+    "authors": "Jan Kruse, Ricardo Sosa, Andy M. Connor",
+    "year": 2016,
+    "publication": "Interactive Entertainment 2016, ACSW proceedings, ACM, article a77; reviewed arXiv v1 April 20, 2016",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Procedural level generation",
+      "Human-in-the-loop design",
+      "Evolutionary computation"
+    ],
+    "url": "https://arxiv.org/abs/1604.05791v1",
+    "arxivId": "1604.05791",
+    "pdfUrl": "https://arxiv.org/pdf/1604.05791v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author preprint",
+        "url": "https://arxiv.org/abs/1604.05791v1"
+      },
+      {
+        "label": "ACM publication DOI",
+        "url": "https://doi.org/10.1145/2843043.2843479"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned system design, user interaction and limitations",
+        "url": "https://arxiv.org/pdf/1604.05791v1"
+      }
+    ],
+    "classification": "Sections 3–5 describe a Unity prototype coupling interactive evolution of fictional game scenes with a human designer and a J48 preference classifier. Each design round presents nine candidates; two choices become positive examples, seven rejected examples, with 10 or 20 rounds used for testing. The small training sample and lack of multilevel interiors or complex indoor layouts are explicitly acknowledged; additional evaluator agents and player-behavior studies remain future work. The paper illustrates prototype-generated levels, not a controlled measured end-to-end game benchmark. No implementation code or independent runtime identified.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author preprint",
+          "url": "https://arxiv.org/abs/1604.05791v1"
+        },
+        {
+          "label": "Reviewed versioned full paper",
+          "url": "https://arxiv.org/pdf/1604.05791v1"
+        },
+        {
+          "label": "Auckland University of Technology repository",
+          "url": "https://openrepository.aut.ac.nz/items/891cd21b-6acb-42ba-ac36-822bd07bf2ac"
+        },
+        {
+          "label": "Monash University publication metadata",
+          "url": "https://research.monash.edu/en/publications/procedural-urban-environments-for-fps-games/"
+        }
+      ],
+      "notes": [
+        "Two institutional publication records corroborate the 2016 ACM DOI and conference. Title/code search and reviewed paper did not establish implementation code. Author prototype demonstrations only, no independent reproduction or real-world applications asserted."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2503-24099",
+    "title": "Level the Level: Balancing Game Levels for Asymmetric Player Archetypes With Reinforcement Learning",
+    "description": "Reinforcement-learning level editing for balancing fictional tile-based game archetypes, with explicit limitations of simulation-only objectives.",
+    "authors": "Florian Rupp, Kai Eckert",
+    "year": 2025,
+    "publication": "ACM FDG 2025; article 48; reviewed arXiv v1 March 31, 2025",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Procedural level generation",
+      "Game balancing",
+      "Reinforcement learning"
+    ],
+    "url": "https://arxiv.org/abs/2503.24099v1",
+    "arxivId": "2503.24099",
+    "doi": "10.1145/3723498.3723747",
+    "pdfUrl": "https://arxiv.org/pdf/2503.24099v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author preprint",
+        "url": "https://arxiv.org/abs/2503.24099v1"
+      },
+      {
+        "label": "Published DOI",
+        "url": "https://doi.org/10.1145/3723498.3723747"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned methods, empirical results and limitations",
+        "url": "https://arxiv.org/html/2503.24099v1"
+      }
+    ],
+    "classification": "Sections 4–5 evaluate tile swaps with PPO and heuristic opponents on the same 500 generated levels; initially balanced levels are excluded from Table 1. The authors report 56.5–80.4% balanced for four asymmetric pairings, outperforming random and hill-climbing baselines. Greater initial imbalance requires more training and lowers accuracy. Figure 3(d) shows reward exploitation: a level may deny both players a win and still receive a balanced score. The author repository provides environment, archetypes and models; the older training repository is separate and does not establish an overall reuse license. No independent run.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "feast-and-forage-env",
+          "url": "https://github.com/FlorianRupp/feast-and-forage-env",
+          "kind": "partial",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/FlorianRupp/feast-and-forage-env/blob/master/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Versioned original paper",
+          "url": "https://arxiv.org/html/2503.24099v1"
+        },
+        {
+          "label": "Author repository and README",
+          "url": "https://github.com/FlorianRupp/feast-and-forage-env"
+        },
+        {
+          "label": "Repository license",
+          "url": "https://github.com/FlorianRupp/feast-and-forage-env/blob/master/LICENSE"
+        }
+      ],
+      "notes": [
+        "MIT-licensed author environment, archetypes, notebook and trained models; README links separate code for training, whose repository-wide license is not established. Partial implementation source reviewed; no independent execution or replication."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2407-11396",
+    "title": "It might be balanced, but is it actually good? An Empirical Evaluation of Game Level Balancing",
+    "description": "Paired human playtesting of automatically balanced game levels, separating simulated balance from perceived gameplay quality.",
+    "authors": "Florian Rupp, Alessandro Puddu, Christian Becker-Asano, Kai Eckert",
+    "year": 2024,
+    "publication": "IEEE Conference on Games (CoG) 2024, pp. 1–4; reviewed arXiv v1 July 16, 2024",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Game balancing",
+      "Human playtesting",
+      "Evaluation methodology"
+    ],
+    "url": "https://arxiv.org/abs/2407.11396v1",
+    "arxivId": "2407.11396",
+    "doi": "10.1109/CoG60054.2024.10645642",
+    "pdfUrl": "https://arxiv.org/pdf/2407.11396v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author preprint",
+        "url": "https://arxiv.org/abs/2407.11396v1"
+      },
+      {
+        "label": "Published DOI",
+        "url": "https://doi.org/10.1109/CoG60054.2024.10645642"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned methods, empirical results and limitations",
+        "url": "https://arxiv.org/html/2407.11396v1"
+      }
+    ],
+    "classification": "Sections IV–V report 71 complete responses across four scenarios (16, 20, 23, 12); participants play paired versions in randomized order without knowing which is balanced. Six ordinal questions assess perceived resource availability and movement difficulty. Wilcoxon tests show differences in scenarios 1–3, but not scenario 4; some perceptions worsen. The authors do not correct multiple comparisons, and note that fixed scripted agents cannot capture human adaptation. Results are limited to these levels and do not prove universal improvements or fun. Public supplementary materials include paired maps, cleaned survey data and plots, not a runnable study implementation.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [
+        {
+          "label": "pcgrl-balancing-empirical-evaluation",
+          "url": "https://github.com/FlorianRupp/pcgrl-balancing-empirical-evaluation",
+          "kind": "materials",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/FlorianRupp/pcgrl-balancing-empirical-evaluation/blob/master/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Versioned original paper",
+          "url": "https://arxiv.org/html/2407.11396v1"
+        },
+        {
+          "label": "Author repository and README",
+          "url": "https://github.com/FlorianRupp/pcgrl-balancing-empirical-evaluation"
+        },
+        {
+          "label": "Repository license",
+          "url": "https://github.com/FlorianRupp/pcgrl-balancing-empirical-evaluation/blob/master/LICENSE"
+        }
+      ],
+      "notes": [
+        "MIT-licensed supplementary materials repository contains questions, maps, cleaned data and plots. The separately published balancing method is related but does not establish a runnable implementation of this study. No independent analysis or human playtest."
+      ]
+    }
   }
 ]

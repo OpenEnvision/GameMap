@@ -14617,5 +14617,221 @@
       "查阅作者页面和作者公开的真实游戏画面。",
       "观察虚构局内状态；未独立运行、获取游戏包或音频。"
     ]
+  },
+  "example:emberduel-luker": {
+    "description": "在平面棋盘上进行具有选择与回合反馈的回合制奇幻对决。",
+    "aiUse": "作者披露 Claude 编写代码、文本与程序化素材脚本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:check-out-ootn1910": {
+    "description": "具有房间目标与探索的第一人称酒店解谜冒险。",
+    "aiUse": "作者披露 Claude 编写代码与翻译，部分精灵图由 AI 辅助、模型由人类制作。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:glyphstrike-guilhermiip": {
+    "description": "具有计时回合和形状能力的固定通道虚构法术对决。",
+    "aiUse": "作者披露 Claude 编写源码与文本，另有人类制作的模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:be-the-storm-montanifarms": {
+    "description": "具有计时目标和环境交互的风格化玩具城镇风暴模拟。",
+    "aiUse": "作者披露 Claude Code 参与编程，游戏内模型由 AI 辅助生成。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:ultimo-pouso-demo-helenaadm": {
+    "description": "面向移动浏览器、具有对话和探索的三维叙事生存演示。",
+    "aiUse": "作者披露 Claude 编写三维代码，剧情与机制由创作者指导。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:the-last-sacrifice-zax-voldigoad": {
+    "description": "具有第三人称角色、遭遇与路标的低多边形奇幻冒险。",
+    "aiUse": "作者披露 AI 辅助编程和 Godot 开发，具体助手未确认。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:mega-ultra-95-chronicallyxonline": {
+    "description": "具有像素艺术环境与状态指示的复古第一人称虚构动作游戏。",
+    "aiUse": "作者披露 Claude Code 参与编程，ChatGPT 辅助图像。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:need-for-brakes-painfulstuble": {
+    "description": "具有速度、距离和慢动作指示的虚构夜间驾驶街机挑战。",
+    "aiUse": "作者披露 AI 辅助代码，未明确具体助手。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:cloud-leap-3d-apex-arcade": {
+    "description": "具有检查点和可收集星星的方块风格浮岛平台游戏。",
+    "aiUse": "作者披露 AI 辅助代码和图形，具体编程助手未确认。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:thistle-s-relegation-rescue-shape-up-or-ship-out-ktnsoftware": {
+    "description": "具有比赛控制的复古足球经营与比赛日模拟。",
+    "aiUse": "作者披露 Claude、Grok、Byte Dot 和 Codex 辅助开发，并由团队试玩。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:shape-up-slime-atelier-10e": {
+    "description": "具有形状变换、宝石和不同房间布局的洞穴平台解谜。",
+    "aiUse": "作者披露 Claude 编写代码，并通过模拟关卡测试与人类反馈调整。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:shape-up-rumble-agebreak": {
+    "description": "具有单人机器人练习模式的限时变形收集竞技场游戏。",
+    "aiUse": "作者披露 Claude Code 辅助编程并使用无头机器人对战调参。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:humbleworldtree-thetra00": {
+    "description": "将卡组构建与资源管理结合的治愈物理树木建造游戏。",
+    "aiUse": "作者披露 Godot 与 AI 辅助代码，未明确具体助手。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:tosha-nivermark-games": {
+    "description": "具有虚构电脑及公寓交互的第一人称心理恐怖冒险。",
+    "aiUse": "作者列出 Godot、Three.js 与 Blender，并披露 AI 辅助代码，未明确助手。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:echo-drift-shape-up-eddiedat": {
+    "description": "具有形状变换与作者所述自适应导演机制的几何生存竞技场。",
+    "aiUse": "作者披露大量 AI 辅助代码、设计和测试，未明确助手。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:emberfall-jh-e7o": {
+    "description": "具有流派成长、掉落和天赋选择的俯视暗黑奇幻生存游戏。",
+    "aiUse": "作者披露 Muse 参与代码与设计，Codex 辅助自动化试玩。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:junkyard-bloodsport-brewgazer": {
+    "description": "具有车辆定制和计时回合的虚构低多边形车辆竞技游戏。",
+    "aiUse": "作者披露 Claude Code 参与开发与 Blender 模型脚本；未使用另行编排的预告片素材。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:beam-em-up-ufo-critter-catcher-gibunsei": {
+    "description": "具有目标和连击的彩色低多边形飞碟动物收集游戏。",
+    "aiUse": "作者披露 Muse 参与 WebGL2 代码与生物模型，由人类指导。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:shape-up-danilo1986": {
+    "description": "通过匹配多边形与解锁更多边数推进的霓虹透视跑酷游戏。",
+    "aiUse": "作者披露 Claude 编写 Three.js 代码、着色器并自动化调参。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:shape-up-lawn-boss-tietou-engineering": {
+    "description": "具有合同进度、场景及设备升级的风格化草坪修整模拟。",
+    "aiUse": "作者披露 AI 辅助代码，由人类指导并试玩，具体助手未确认。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:shape-up-scrap-matinheydari": {
+    "description": "在纸艺剧场场景中通过切换折纸形态跨越障碍的侧视跑酷。",
+    "aiUse": "作者披露未命名的 AI 编程智能体参与 Three.js 代码与测试机器人，游戏内部分素材由 AI 绘制。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:midnight-shrine-kelznsuch": {
+    "description": "具有首领阶段、状态条和技能控制的竖屏奇幻街机游戏。",
+    "aiUse": "作者披露 Hark AI 助手参与代码、美术及设计。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:two-tips-uzicrack": {
+    "description": "复古第一人称虚构小游戏集合，包含三维房间中的限时井字棋。",
+    "aiUse": "作者披露 Google AI Studio 辅助开发，由人类指导。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:layer-up-printer-co-jam-edition-kelznsuch": {
+    "description": "具有订单、升级与街机经营模式的竖屏像素打印机企业模拟。",
+    "aiUse": "作者披露 Hark AI 助手参与代码、像素图形与设计。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:just-press-the-button-emvys-games": {
+    "description": "具有不同关卡和可切换角色形态的侧视平台解谜。",
+    "aiUse": "作者披露 ChatGPT 与 ImageGen 辅助编程、设计及美术，由人类指导。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:glitch-dead-blackout-trendbyte": {
+    "description": "具有探索、遭遇和状态指示的虚构第一人称地铁恐怖游戏。",
+    "aiUse": "作者披露 Claude 和 OpenAI Codex 辅助编程，由人类指导并试玩。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:three-nights-till-christmas-reforged-studios": {
+    "description": "具有探索与解谜任务的三维虚构圣诞恐怖冒险。",
+    "aiUse": "作者披露 Claude 参与代码、剧情和角色开发。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
   }
 }
