@@ -13119,5 +13119,133 @@
       "查阅作者页面和作者公开的真实游戏画面。",
       "观察虚构局内状态；未独立运行、获取游戏包或音频。"
     ]
+  },
+  "example:axiom-foundry-marzz06": {
+    "description": "低多边形工厂建设原型，包含标准模式进度与传送带物流。",
+    "aiUse": "作者说明这款原型源自四模型自主开发实验，未明确该版本使用的具体模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:origami-rumble-alevanini98": {
+    "description": "折纸风格的生物竞技场游戏，包含彩色折纸场景和操作界面。",
+    "aiUse": "作者说明 Claude 辅助开发，并使用 Three.js 程序化几何与动画。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:oasis-jorgemarinodev": {
+    "description": "低多边形岛屿探索原型，目标是发现三颗水晶。",
+    "aiUse": "作者说明 Codex 辅助实现和迭代，并通过 Blender MCP 检查资产。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:gloamdown-aceris-digital-foundry": {
+    "description": "第一人称体素地牢探险游戏，包含探索、遭遇与角色成长。",
+    "aiUse": "作者说明 Claude 辅助代码和文本，Voidless Monarch 3D 用于体素资产。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:break-line-benochansong": {
+    "description": "机器人在崩塌平台上竞技的生存游戏，包含多种比赛模式。",
+    "aiUse": "作者公开说明生成式 AI 辅助编程与写作。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:borrowed-bones-geoblockz": {
+    "description": "低多边形第三人称哥特冒险，目标是找回铃铛碎片。",
+    "aiUse": "作者页面列出代码、图形、声音和文本使用 AI 辅助，未明确具体工具。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:clawpon-blockyraven": {
+    "description": "竖屏虚拟抓娃娃机模拟游戏，包含三维收藏奖品。",
+    "aiUse": "作者说明 AI 辅助代码、文本及二维美术，三维奖品来自署名的 Polyfork。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:gearlets-badluckguy": {
+    "description": "使用 Blender 渲染零件的网格齿轮与链条逻辑谜题。",
+    "aiUse": "作者说明 Claude 辅助代码和游戏文本，零件为 Blender 渲染图。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:shape-up-titan-protocol-eclipsestudiodev": {
+    "description": "科幻竞技场动作游戏，具有几何角色形态与波次战斗。",
+    "aiUse": "作者说明 AI 辅助 C# 编程及 Meshy 模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:voxel-rpg-com-d-art": {
+    "description": "体素探索生存角色扮演游戏，包含物品栏、建设和任务进度。",
+    "aiUse": "作者页面公开说明代码与图形使用 AI 辅助。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:the-way-back-mzxrl": {
+    "description": "复古第一人称探索与生活模拟试玩，包含远征和家中区域。",
+    "aiUse": "作者页面公开说明代码、图形、声音及文本使用 AI 辅助。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:stumpflare-starquill": {
+    "description": "浏览器板球游戏，包含击球、投球和三维球场。",
+    "aiUse": "作者公开说明 AI 辅助代码与文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:pc-lan-party-muttbutthutt": {
+    "description": "怀旧虚拟局域网聚会场景，包含卡丁车竞速等小游戏。",
+    "aiUse": "作者说明 Claude 辅助大量代码及程序化图形，设计和试玩由人类负责。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:find-santa-in-korea-ystory": {
+    "description": "在风格化韩国场景中寻找隐藏物品的游戏，包含三维场景和收藏日志。",
+    "aiUse": "作者说明 AI 编程助手辅助场景开发、游戏逻辑及本地化。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:trash-panda-rampage-axiant": {
+    "description": "以杂乱厨房台面为场景的短时物理计分游戏。",
+    "aiUse": "作者说明 Claude 辅助代码与文本，Meshy AI 用于三维模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:samurai-duel-samuraiduel-dev": {
+    "description": "风格化三维武士竞技场对决，包含多种环境。",
+    "aiUse": "作者说明 Claude 辅助代码与英文文本，Meshy 用于角色模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
   }
 }

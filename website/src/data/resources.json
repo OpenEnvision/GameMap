@@ -4239,6 +4239,102 @@
     "verified": "2026-12-31"
   },
   {
+    "id": "corvus-aegisodin",
+    "name": "Corvus",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-oriented local-first Rust/Bevy engine with text protocol, headless scripted physics playtests and snapshots.",
+    "detail": "Pinned workspace uses Bevy, avian3d enhanced determinism, Luau and a compact stdio/MCP protocol. Author source test compares a seeded windowless play session trace and final state with replay; this does not prove all games or platforms are bit-exact. Exact author CI 52370604261 passed lint and Linux/Windows workspace tests, not independent execution or rendered performance. Code license MIT OR Apache-2.0; third-party terms separate.",
+    "url": "https://github.com/AegisOdin/Corvus",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/AegisOdin/Corvus/tree/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a"
+      },
+      {
+        "label": "Pinned project code license",
+        "url": "https://github.com/AegisOdin/Corvus/blob/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a/LICENSE-MIT"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/AegisOdin/Corvus/blob/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a/README.md"
+      },
+      {
+        "label": "Pinned test or implementation source",
+        "url": "https://github.com/AegisOdin/Corvus/blob/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a/crates/engine-cli/tests/play.rs"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/AegisOdin/Corvus/actions/runs/52370604261"
+      }
+    ],
+    "tags": [
+      "Rust",
+      "Bevy",
+      "Luau",
+      "Agent engine",
+      "Replay testing"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "yantra-engine-sbdhkfl",
+    "name": "Yantra Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Rust/wgpu 3D engine with structured scenes, offscreen rendering and scripted telemetry assertions.",
+    "detail": "Pinned author source exposes a Simulation trait, timed input spans and frame captures plus path-based expectations over JSON telemetry. Test reports and PNG frames are designed to use the normal renderer; no independent GPU, rendering or determinism result. Starter smoke and game-over playtest JSON present in the exact tree; no matching push CI returned. MIT source license, third-party and starter assets separate.",
+    "url": "https://github.com/sbdhkfl/yantra-engine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sbdhkfl/yantra-engine/tree/8ac682bff28a07b1bb724b72fa7afbe634c6bba1"
+      },
+      {
+        "label": "Pinned project code license",
+        "url": "https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/README.md"
+      },
+      {
+        "label": "Pinned test or implementation source",
+        "url": "https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/src/script.rs"
+      }
+    ],
+    "tags": [
+      "Rust",
+      "wgpu",
+      "Headless rendering",
+      "Agent engine",
+      "Telemetry assertions"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
     "id": "unreal-sun-temple-streaming",
     "name": "Unreal Engine · Stream the Sun Temple patio",
     "category": "engines",
@@ -27943,6 +28039,127 @@
     "verified": "2026-12-31"
   },
   {
+    "id": "hoard-krisuni",
+    "name": "Hoard",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Shared asset review boards for agent-assisted modeling, annotation, revision and version selection.",
+    "detail": "The author's local workflow organizes asset versions into gates, provides comparison and model-part annotation, and links proposal review to agent sessions. The reviewed Python server imports workspace, registry, preview, job, animation, proposal, Blender and Unreal integration components. The named MIT license covers the original software; asset, renderer and agent-service terms remain separate. Connection, model editing, test and proposal behavior were not independently run.",
+    "url": "https://github.com/KrisUni/hoard",
+    "links": [
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/KrisUni/hoard/blob/711c18ba9a4de1043f35ed820b81f24fdf0b5a02/README.md"
+      },
+      {
+        "label": "Local server source",
+        "url": "https://github.com/KrisUni/hoard/blob/711c18ba9a4de1043f35ed820b81f24fdf0b5a02/server.py"
+      },
+      {
+        "label": "MIT software license",
+        "url": "https://github.com/KrisUni/hoard/blob/711c18ba9a4de1043f35ed820b81f24fdf0b5a02/LICENSE"
+      }
+    ],
+    "tags": [
+      "Asset review",
+      "Version comparison",
+      "Agent workflows",
+      "3D annotation"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "strataweft-fokusnikd",
+    "name": "Strataweft",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Local story-to-world compiler with inspectable design decisions, world states and movement routes.",
+    "detail": "The pinned development README distinguishes 2.3.0 local route studies from the public 2.2.0 examples. The reviewed Node.js CLI exposes draft, review, approval, build, inspect, check and offline viewer commands, including new output and predecessor checks. The author describes constrained low-poly world studies, not complete games; engine integration, controller tuning and playtesting remain separate. MIT covers original project material, not separately referenced works. No agent installation, demo run, asset download or independent verification of generated worlds.",
+    "url": "https://github.com/Fokusnikd/strataweft",
+    "links": [
+      {
+        "label": "Pinned development documentation",
+        "url": "https://github.com/Fokusnikd/strataweft/blob/cfbefc2c1c2d24d249f2378d211512ae829189a9/README.md"
+      },
+      {
+        "label": "World compiler CLI",
+        "url": "https://github.com/Fokusnikd/strataweft/blob/cfbefc2c1c2d24d249f2378d211512ae829189a9/skill/strataweft-2/scripts/world.js"
+      },
+      {
+        "label": "MIT original material license",
+        "url": "https://github.com/Fokusnikd/strataweft/blob/cfbefc2c1c2d24d249f2378d211512ae829189a9/LICENSE"
+      }
+    ],
+    "tags": [
+      "World generation",
+      "Story-to-scene",
+      "Route analysis",
+      "Provenance"
+    ],
+    "stages": [
+      "plan",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "threejs-scene-craft-cerate",
+    "name": "Three.js Scene Craft",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Codex skill and JavaScript helpers for player-view scene composition, polish and visual checks.",
+    "detail": "The pinned skill describes inspecting the actual gameplay camera, comparing the same scene seed, camera and quality setting, and preserving controls and collision during visual refinement. Reviewed JavaScript implements bounded seeded XZ scattering and camera-frustum projection; the latter explicitly does not test occlusion. Root LICENSE was not found at the reviewed commit, so no open-source license is claimed for the skill or helper. An included MIT reference notice identifies EKKOLearnAI's separate inch-away project; reference imagery and the skill's original rights are not conflated. No skill installation, original image acquisition, code execution or gameplay validation.",
+    "url": "https://github.com/cerate/threejs-scene-craft",
+    "links": [
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/README.md"
+      },
+      {
+        "label": "Scene review skill source",
+        "url": "https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/SKILL.md"
+      },
+      {
+        "label": "Seeded scatter and camera helper source",
+        "url": "https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/assets/scene-tools.mjs"
+      },
+      {
+        "label": "Separate reference project license",
+        "url": "https://github.com/cerate/threejs-scene-craft/blob/3963a28186315008cbdb32cb5fbba8b7db2d0305/references/LICENSE-inch-away.txt"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "Scene art",
+      "Camera review",
+      "Visual QA"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
     "id": "blender",
     "name": "Blender",
     "category": "3d",
@@ -42082,6 +42299,102 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "bowerbird-lumiogames",
+    "name": "Bowerbird",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Folder-based game asset management with provenance, review, version comparison and agent-facing tools.",
+    "detail": "The author's source-available asset library tracks asset-side metadata, lineage and upstream changes, review stages, revision history and integrity issues. The pinned MCP and capability-table implementation shares interfaces with a CLI; documentation also describes thumbnail, model-view and version comparison features. Core terms are PolyForm Shield 1.0.0 with LumioGames' additional permissions and trademark notice; the plugin SDK, build tool and schema are individually MIT. The core license restricts competing asset management and game development products, including certain integrations. Local web service has no account permissions according to author docs. No install, network service, asset access, running tests or artwork adoption.",
+    "url": "https://github.com/LumioGames/Bowerbird",
+    "links": [
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/README.en.md"
+      },
+      {
+        "label": "MCP server source",
+        "url": "https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/packages/mcp/src/index.ts"
+      },
+      {
+        "label": "Shared capability source",
+        "url": "https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/packages/mcp/src/capabilities.ts"
+      },
+      {
+        "label": "Core license and additional permission",
+        "url": "https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/LICENSE"
+      },
+      {
+        "label": "Separate MIT plugin SDK license",
+        "url": "https://github.com/LumioGames/Bowerbird/blob/053e96dfabbcefee797e54c8dd44a8642f7b8f4d/packages/plugin-sdk/LICENSE"
+      }
+    ],
+    "tags": [
+      "Asset management",
+      "Provenance",
+      "Version review",
+      "MCP"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "sparkloom-voldwyce",
+    "name": "Sparkloom",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-directed game-art workflow connecting asset preparation, review and engine-oriented validation.",
+    "detail": "The reviewed Python package exposes a CLI, work directories and JSONL provenance logging. Author documentation describes local model/Blender/graphics workflows, retopology, texture baking, rigging, sprites, engine export and automated playtest review. The original program is MIT; bundled third-party materials keep separate terms. The pinned third-party notice explicitly identifies paid and restricted components and integrations requiring separate permission, so no blanket commercial-output or model rights claim is made. No workflow, installer, external service, model, game, audio, video or license-restricted materials were acquired or run.",
+    "url": "https://github.com/Voldwyce/sparkloom",
+    "links": [
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/README.md"
+      },
+      {
+        "label": "Python package metadata",
+        "url": "https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/pyproject.toml"
+      },
+      {
+        "label": "CLI source",
+        "url": "https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/sparkloom/cli.py"
+      },
+      {
+        "label": "Original program license",
+        "url": "https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/LICENSE"
+      },
+      {
+        "label": "Third-party dependency and rights notes",
+        "url": "https://github.com/Voldwyce/sparkloom/blob/70544b840574fda163cc0c124d7ae7dfca85d165/docs/TERCEROS.md"
+      }
+    ],
+    "tags": [
+      "Asset pipeline",
+      "Agent workflow",
+      "Visual QA",
+      "Engine export"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   },
   {
     "id": "swe-game",
