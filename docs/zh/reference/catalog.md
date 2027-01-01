@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1047 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1053 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -27,11 +27,11 @@
 
 - [1. 编程智能体](#agents) — 26 项资源
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
-- [3. 引擎与渲染](#engines) — 166 项资源
-- [4. 2D 美术与精灵](#2d) — 345 项资源
-- [5. 3D 资产与动画](#3d) — 251 项资源
+- [3. 引擎与渲染](#engines) — 167 项资源
+- [4. 2D 美术与精灵](#2d) — 346 项资源
+- [5. 3D 资产与动画](#3d) — 252 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 173 项资源
+- [7. 游戏生成与设计](#production) — 176 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -447,6 +447,7 @@ Godot core 检测兄弟节点重叠、文本裁剪、点击遮挡、信号与节
 | [Maul2D](https://github.com/Rawframe-Project/maul2d) · 2026 | 面向确定性快照、回滚及回放的 C17 游戏物理库。 | 工具与平台 | 代码开发 / 测试验证 |
 | [Ludra](https://github.com/ersingvn/ludra) · 2026 | 面向智能体的二维与三维游戏引擎，支持确定性模拟、玩法断言、搜索和视觉审阅。 | 工具与平台 | 代码开发 / 测试验证 |
 | [Hexcore](https://github.com/sean3z/hexcore) · 2026 | 具有 YAML 战役架构和独立校验命令行工具的 Godot 4.5 队伍 RPG 规则框架。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Whetstone](https://github.com/galaxygaming9999-hub/whetstone) · 2026 | 面向浏览器的 WebGPU 三维游戏引擎与编辑器，带命令行场景检查和智能体工具。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -522,6 +523,12 @@ MIT v0.99.8.7 原始代码包含 NW.js 编辑器、PixiJS 8 与 Three.js 渲染�
 固定版本的 Apache-2.0 C++26/Godot GDExtension 仓库明确说明它是框架，不是游戏或战役编辑器；将使用方的游戏场景和资产与规则、数据、架构校验和包加载分离。实际 hexcore-lint 入口支持战役或内容目录及存档文件，将架构、数据、资产根路径传入 lint_path，校验错误时返回非零退出码。作者说明 0.x API 尚不稳定，并记载了对绑定文档的 ctest 检查。这是固定源码观察，未独立运行、验证完整战役或声称 lint 能证明游戏可玩。较早的作者 itch 页面披露 AI 辅助代码，并单独署名 CC BY 4.0 的 SRD 5.1；框架许可不能自动覆盖所有战役或资产。未安装、下载游戏包、获取音频或登录。
 
 标签: `Godot` · `RPG framework` · `YAML` · `Content schemas` · `Campaign validation`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/sean3z/hexcore/tree/003e3dbc59e3092594f77fc6003be65e60cf8c40) · [Pinned Apache-2.0 license](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/LICENSE) · [Pinned framework README](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/README.md) · [Pinned campaign authoring guide](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/docs/your-first-campaign.md) · [Pinned validation CLI source](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/tools/hexcore_lint.cpp) · [Pinned Godot API documentation](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/docs/api.md) · [Creator publication and AI disclosure](https://sean3z.itch.io/hexcore)
+
+**[Whetstone](https://github.com/galaxygaming9999-hub/whetstone)**
+
+固定 MIT README 和 CLI 源码描述场景编辑器、JavaScript 游戏规则、WebGPU 渲染、场景检查及脚本化静帧捕获。作者比较明确将测试限制在一台 Windows Intel Iris Xe 笔记本的 Chrome 和 Edge；未声称支持主机或手机导出、联网或可视化脚本。公开图库是最高设置静态渲染，并非普通游戏证据。未下载、安装、执行代码、使用媒体或独立验证性能。
+
+标签: `WebGPU` · `Game engine` · `Scene editor` · `Agent tooling` · `Rendering`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/galaxygaming9999-hub/whetstone/tree/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9) · [Pinned README.md](https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/README.md) · [Pinned code license](https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/LICENSE.txt) · [Pinned docs/THREEJS.md](https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/docs/THREEJS.md) · [Pinned tools/whet.mjs](https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/tools/whet.mjs)
 
 </details>
 
@@ -1807,6 +1814,7 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 | [Krita MCP Animator](https://github.com/keemyhas/krita-mcp-animator) · 2026 | 面向 Krita 图层绘制、帧动画与 sprite 合成的 typed bridge。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [SpriteProof](https://github.com/amaduesCS/SpriteProof) · 2026 | 二维精灵接地与锚点保留重导，具人工核查与图集校验。 | 工具与平台 | 美术资产 / 测试验证 |
 | [TileForge](https://github.com/Oncillaa/tileforge) · 2026 | 有界离线 tilemap 草图与确定性 PNG/JSON 导出。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Jade Pass HTML5](https://github.com/Wanghl-WHU/JadePass-HTML5) · 2026 | 具有本地浏览器演示的 HTML5 Canvas 奇幻精灵目录与帧元数据素材包。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp) | 通过 API 和 MCP 生成像素角色、动画及无缝瓦片集的资产工具。 | 工具与平台 | 美术资产 / 场景 |
 | [Cavern](https://github.com/challacade/cavern) · 2026 | 使用 Lua 与 LÖVE2D 制作的完整 2D 冒险游戏，支持浏览器游玩（MIT / CC-BY-NC-ND-4.0）。 | 工具与平台 | 代码开发 / 美术资产 / 运行时 AI / 发布 |
 | [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) · 2026 | 历史悠久的旗舰级开源战术 Roguelike 地牢游戏，支持浏览器/SSH 在线与桌面端（GPLv2+）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
@@ -2272,6 +2280,12 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 作者网页编辑器两固定层、20原创16px tile、4–64网格及撤销/有界格式。精确CI51963601855仅Node模型和单文件产物build；可选真实浏览器 smoke源码核输入/图层/PNG透明度/touch/离线和非法导入保持项目，非该CI运行browser。作者未测第三方引擎/实体移动设备；导出合成图和自定义格式，非碰撞/逻辑/引擎互换保证。MIT源码，作者原创tile声明，输入权利另计；未取媒体/运行。
 
 标签: `Tilemap` · `Level blockout` · `Export validation`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/Oncillaa/tileforge/tree/904e8f5245f0ad3c6a582d5cced29b9704f8ce71) · [Pinned code license](https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/LICENSE) · [Pinned author documentation](https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/README.md) · [Pinned src/model.js](https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/src/model.js) · [Pinned tests/model.test.mjs](https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/tests/model.test.mjs) · [Pinned tests/browser_smoke.py](https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/tests/browser_smoke.py) · [Pinned .github/workflows/test.yml](https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/.github/workflows/test.yml) · [Exact author workflow result (not independently run)](https://github.com/Oncillaa/tileforge/actions/runs/51963601855)
+
+**[Jade Pass HTML5](https://github.com/Wanghl-WHU/JadePass-HTML5)**
+
+固定作者 README 声明 302 个 AI 辅助像素素材名称、328 个 PNG 文件及帧布局元数据、目录和 Canvas 辅助接口。仓库中的 Node 测试静态验证清单一致性、PNG 文件头、尺寸及锚点。作者声明代码和素材采用 MIT；未单独验证素材复用或第三方来源。未下载素材、安装软件、运行浏览器演示或执行测试。
+
+标签: `Pixel art` · `Sprites` · `Canvas` · `Animation frames` · `Asset validation`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/Wanghl-WHU/JadePass-HTML5/tree/63c3b4ce3f531aabccbb41961f265e987e5a2eeb) · [Pinned README.md](https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/README.md) · [Pinned code license](https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/LICENSE) · [Pinned test.cjs](https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/test.cjs)
 
 **[PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp)**
 
@@ -5531,6 +5545,7 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [Marmor](https://github.com/AndreaDev3D/Marmor) · 2026 | 面向 Agent 的 Rust 实体建模工具，提供脚本几何、检查、资产导出与 MCP。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [OpenVFX](https://github.com/open-era/OpenVFX) · 2026 | 面向浏览器游戏的可定位视觉特效，提供 TypeScript 源码、引擎接入与面向 Agent 的特效搜索接口。 | 工具与平台 | 美术资产 / 场景 / 代码开发 |
 | [Maneki VFX](https://github.com/francosae/maneki-vfx) · 2026 | Godot 4 视觉特效插件与 Agent 技能，将 JSON 时间线和材质编译为游戏着色器。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Nock3D](https://github.com/HeavenFYouMissed/nock3d) · 2026 | 面向智能体的代码定义三维场景与素材创作工具，带实时查看器和 GLB 导出。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -6265,6 +6280,12 @@ Rust依据seed/settings生成环境网格/贴图；源码测试核重复seed几�
 固定文档说明二维与三维特效层、锚点绑定、风格预设和局内运行控制，包括闪光与震动缩放。维护者要求工作流使用 Godot 4.7 或以上版本、显示器和 GPU。代码 MIT；THIRD_PARTY.md 明确字体、测试动作、岩石模型、商标及专有演示媒体的独立权利。维护者示例未独立运行；未安装、渲染或复用资产。
 
 标签: `Godot` · `VFX` · `GLSL` · `JSON` · `Agent skill`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/francosae/maneki-vfx/tree/38e2a71403ebbf30bab5836360419b0c7c5a9a32) · [Pinned author README](https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/README.md) · [Pinned project code license](https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/LICENSE) · [Pinned docs/in-your-game.md](https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/docs/in-your-game.md) · [Pinned THIRD_PARTY.md](https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/THIRD_PARTY.md)
+
+**[Nock3D](https://github.com/HeavenFYouMissed/nock3d)**
+
+固定 Apache-2.0 仓库声明私有 Node 软件包、Three.js 依赖、CLI 与查看器、场景建模技能及测试脚本。作者文档描述数据化场景、程序化模型和供其他编辑器使用的 GLB 导出。示例截图和演示为作者材料，未独立验证导出质量、编辑器兼容性，未安装、运行或生成素材；素材许可独立。
+
+标签: `Three.js` · `Agent tools` · `Procedural modeling` · `GLB` · `Scene editor`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/HeavenFYouMissed/nock3d/tree/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1) · [Pinned README.md](https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/README.md) · [Pinned code license](https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/LICENSE) · [Pinned package.json](https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/package.json) · [Pinned skills/nock3d/SKILL.md](https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/skills/nock3d/SKILL.md)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -7922,6 +7943,7 @@ FMOD 2.04 手册提供原始工程的下载说明。下载需免费账户，打�
 | --- | --- | --- | --- |
 | [3AGameFactory](https://github.com/OpenDCAI/GameFactory-3A) · 2026 | 通过技能包、模型流程和引擎适配器，协调游戏资产、玩法与 UI 制作。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 |
 | [Kiln](https://github.com/cozy99999/kiln) · 2026 | 面向智能体的小型 Three.js 引擎，提供无界面规则模拟与脚本化截图工具。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Evercore](https://github.com/Daku-Seikatsu/evercore-sim) · 2026 | 本地无界面游戏世界模拟工具包，提供情境创作、自主居民和因果任务记录。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
 | [Nakama](https://heroiclabs.com/docs/nakama/) | 为游戏接入玩家账号、匹配、持久化数据和多人会话。 | 工具与平台 | 代码开发 / 测试验证 / 发布 |
 
 <details>
@@ -7938,6 +7960,12 @@ FMOD 2.04 手册提供原始工程的下载说明。下载需免费账户，打�
 MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面测试按声明检查不变量、目标和相同种子的哈希；截图工具推进模拟时钟，并可直接赋值模拟状态。测试约束不足会留下覆盖缺口，脚本化截图不能证明正常操作与输入响应。作者报告特定平台检查，本目录未独立运行测试、安装器、游戏媒体或原生导出。
 
 标签: `Three.js` · `Rapier` · `Deterministic simulation` · `Agent game engine` · `QA`. 资料审阅日期: 2026-12-29. 延伸阅读: [Reviewed source revision](https://github.com/cozy99999/kiln/tree/c37537808a50f42a90d6aef4d14b7d95a21ec53b) · [许可协议](https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/LICENSE) · [第三方声明](https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/THIRD_PARTY.md) · [Headless test source](https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/tools/test.mjs) · [Scripted screenshot source](https://github.com/cozy99999/kiln/blob/c37537808a50f42a90d6aef4d14b7d95a21ec53b/tools/shot.mjs)
+
+**[Evercore](https://github.com/Daku-Seikatsu/evercore-sim)**
+
+固定 Apache-2.0 Python 软件包声明零运行时依赖，并描述由提示生成情境后以种子运行、无需持续模型调用的模拟。本地支持契约将确定性限制在相同的受支持特性标记、种子、Python 行为和命令序列。Unity、Unreal 适配器及公开托管仍属实验；作者报告一次本地 Ollama/Qwen 验收冒烟，并非通用兼容证明。草稿版本不等同于发布版本。未安装软件、使用凭据、本地模型、运行时或测试托管。
+
+标签: `Procedural generation` · `Game simulation` · `NPCs` · `Quest systems` · `Python`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/Daku-Seikatsu/evercore-sim/tree/ccc96d9646f97446ce5dab3aab7719051486b14a) · [Pinned README.md](https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/README.md) · [Pinned code license](https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/LICENSE) · [Pinned docs/RELEASE_CANDIDATE.md](https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/docs/RELEASE_CANDIDATE.md) · [Pinned pyproject.toml](https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/pyproject.toml)
 
 **[Nakama](https://heroiclabs.com/docs/nakama/)**
 
@@ -7968,6 +7996,7 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 | [Meng To Game Development Skills](https://github.com/MengTo/Skills/tree/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development) · 2026 | 面向 Three.js 和网页游戏的资产契约、玩法验证、性能与发布证据技能工作流。 | 工具与平台 | 美术资产 / 代码开发 / 测试验证 / 发布 |
 | [Godot Skills (vl4dt)](https://github.com/vl4dt/godot-skills) · 2026 | 具有 Pi 软件包与无界面开发、测试流程的 Godot 4.x 智能体技能。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
 | [Blender Agent Studio](https://github.com/ifBars/blender-agent-studio) · 2026 | 具备技术与视觉资产检查的智能体引导 Blender 建模和动画流程。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [playreel](https://github.com/senrecep/playreel) · 2026 | Claude Code 游戏润色技能插件，强调脚本试玩、性能测量和前后视觉证据。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -8077,6 +8106,12 @@ MIT v1.4.0 源码包含开发技能、发布前检查及网页试玩循环验证
 固定 MIT 插件说明可编辑 Blender 资产、求值后的拓扑与层级检查、位移接触、关键姿态以及重新导入对比。作者配对证据在未启用 MCP 下对比五组技能版与纯 Codex 样本：技能版均通过技术门槛，但一次灯具复测的三位盲评均更偏好基线；每组技能版报告的 token 均更多。部分视觉评审隐藏基线地面后重新渲染，技术结果保持原样。单独 Claude 样本没有基线。这只是小规模作者报告，非独立验证或连续运动证明。未安装或运行 Blender，未获取资产和音频。
 
 标签: `Blender` · `Agent skills` · `Animation` · `Asset validation` · `Paired evidence`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/ifBars/blender-agent-studio/tree/7064352f6e1aa812518ad9da320bb7737f97232b) · [Pinned MIT license](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/LICENSE) · [Pinned author README](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/README.md) · [Pinned animation workflow](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/plugins/blender-agent-studio/skills/blender-animation-workflow/SKILL.md) · [Pinned asset-validation workflow](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/plugins/blender-agent-studio/skills/blender-asset-validation/SKILL.md) · [Pinned paired quality evidence and failures](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/docs/plugin-quality-evidence.md)
+
+**[playreel](https://github.com/senrecep/playreel)**
+
+固定 MIT README 与市场清单描述逐项添加渲染技术、脚本化浏览器试玩及截图和测量对比。作者展示保持配送游戏规则但改变表现的示例，属作者证据而非独立验证。具体画面和性能技术针对 Three.js；Phaser 和 Godot 仅有指导而无对应技术代码。未安装、运行游戏、使用媒体或复现性能。
+
+标签: `Claude Code` · `Game rendering` · `Three.js` · `Playtesting` · `Visual QA`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/senrecep/playreel/tree/e0410a9009198020744fea5b865cdeff3f735c46) · [Pinned README.md](https://github.com/senrecep/playreel/blob/e0410a9009198020744fea5b865cdeff3f735c46/README.md) · [Pinned code license](https://github.com/senrecep/playreel/blob/e0410a9009198020744fea5b865cdeff3f735c46/LICENSE) · [Pinned .claude-plugin/marketplace.json](https://github.com/senrecep/playreel/blob/e0410a9009198020744fea5b865cdeff3f735c46/.claude-plugin/marketplace.json)
 
 </details>
 
@@ -8389,6 +8424,7 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Bowerbird](https://github.com/LumioGames/Bowerbird) · 2026 | 基于本地文件夹的游戏资产管理，提供来源追踪、审阅、版本对比和 Agent 接口。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Sparkloom](https://github.com/Voldwyce/sparkloom) · 2026 | 由 Agent 编排的游戏美术流程，连接资产准备、审阅与面向引擎的验证。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Unslop Godot](https://github.com/DeadInternetStudios/unslop-godot) · 2026 | 面向 Godot 4 Agent 的离线代码与场景扫描器，支持限定修复预览和可选隔离运行探针。 | 工具与平台 | 代码开发 / 测试验证 |
+| [ForjIA](https://github.com/acpdk/forjia) · 2026 | 跨引擎游戏生产智能体技能、确定性 Python 工具包与共享引擎操作契约。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -8909,6 +8945,12 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 固定 MIT 项目依据 Godot 版本元数据检查脚本、场景及设置。作者示例报告帧率相关运动和修复后的时间步长验证；phase0 文档区分类参考静态事实与五个 macOS 版本的运行探针。覆盖不证明所有 Godot 版本或平台；原生运行测试要求已安装的可信引擎与项目。未安装、执行测试或修改其他项目。
 
 标签: `Godot` · `GDScript` · `Static analysis` · `Agent skill` · `Playtest diagnostics`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/DeadInternetStudios/unslop-godot/tree/64115df06029998727d5a24ea667c3fc508948c4) · [Pinned MIT code license](https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/LICENSE) · [Pinned author README](https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/README.md) · [Pinned author validation and limitations](https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/docs/phase0.md)
+
+**[ForjIA](https://github.com/acpdk/forjia)**
+
+固定 Apache-2.0 架构文档描述技能、Python CLI、轻量 MCP 服务以及具有 MCP、CLI、计算机操作和人工回退的十二项引擎契约。已知缺陷文档明确指出 Unity、Unreal 与 O3DE 尚缺全面真实编辑器操作测试，部分操作仍为手工步骤，模型驱动的一次性端到端生产未测试。仅为作者报告，未安装、使用凭据、运行引擎或发布。
+
+标签: `Agent skills` · `Game production` · `MCP` · `Engine contract` · `Validation`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/acpdk/forjia/tree/44c77b1727be640667ba19092d0066a9b2dd7f7a) · [Pinned README.md](https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/README.md) · [Pinned code license](https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/LICENSE) · [Pinned docs/README.md](https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/docs/README.md) · [Pinned docs/ARCHITECTURE.md](https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/docs/ARCHITECTURE.md) · [Pinned docs/ENGINE-CONTRACT.md](https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/docs/ENGINE-CONTRACT.md) · [Pinned docs/debt.md](https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/docs/debt.md)
 
 **[Tiled](https://www.mapeditor.org/)**
 

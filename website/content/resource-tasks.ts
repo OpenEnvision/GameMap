@@ -55,6 +55,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "corvus-aegisodin",
           "yantra-engine-sbdhkfl",
           "hexcore-rules-framework",
+          "whetstone-galaxygaming9999",
         ],
       },
       {
@@ -272,6 +273,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "aseprite-batch-sprite-atlas",
           "gridlock-pixel-normalizer",
           "aseprite-mcp-rust",
+          "jade-pass-html5-wanghl",
         ],
         check:
           "Reload the atlas and frame metadata in the target engine. Pan the camera at fractional zoom to spot texture bleeding.",
@@ -339,6 +341,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "artifactgen-nikhilverma",
           "marmor-andreadev3d",
           "blender-game-skills-majidmanzarpour",
+          "nock3d-heavenfyoumissed",
         ],
         check:
           "Inspect the silhouette at the gameplay camera distance. Apply scale and confirm the pivot before export.",
@@ -608,6 +611,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "mengto-game-development-skills",
           "vl4dt-godot-skills",
           "blender-agent-studio-ifbars",
+          "forjia-acpdk",
+          "playreel-senrecep",
         ],
       },
       {
@@ -677,6 +682,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "roblox-dungeon-proximity-prompts",
           "roblox-team-round-loop",
           "blueprint-bin",
+          "evercore-sim-daku-seikatsu",
         ],
       },
       {

@@ -6107,5 +6107,99 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "nock3d-heavenfyoumissed",
+    "name": "Nock3D",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-oriented code-defined 3D scene and asset creation with a live viewer and GLB export.",
+    "detail": "Pinned Apache-2.0 repository declares a private Node package, Three.js dependency, CLI and viewer, scene/model skill and test scripts. Author documentation describes plain-data scenes, procedural models and GLB export to external editors. Example screenshots and demos are author materials; no independent export quality, editor compatibility, installation, runtime or asset generation verified. Asset rights remain separate.",
+    "url": "https://github.com/HeavenFYouMissed/nock3d",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/HeavenFYouMissed/nock3d/tree/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/package.json"
+      },
+      {
+        "label": "Pinned skills/nock3d/SKILL.md",
+        "url": "https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/skills/nock3d/SKILL.md"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "Agent tools",
+      "Procedural modeling",
+      "GLB",
+      "Scene editor"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "jade-pass-html5-wanghl",
+    "name": "Jade Pass HTML5",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "HTML5 Canvas fantasy sprite catalog and frame-aware asset kit with a local browser demonstration.",
+    "detail": "Pinned author README declares 302 named AI-assisted pixel assets and 328 PNG files with frame layout metadata, a catalog and Canvas helper. The checked-in Node test statically verifies manifest alignment, PNG headers, dimensions and anchors. The author states code and assets are MIT; no individual asset reuse or third-party provenance independently established. No assets downloaded, package installed, browser demo run or tests executed.",
+    "url": "https://github.com/Wanghl-WHU/JadePass-HTML5",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Wanghl-WHU/JadePass-HTML5/tree/63c3b4ce3f531aabccbb41961f265e987e5a2eeb"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/LICENSE"
+      },
+      {
+        "label": "Pinned test.cjs",
+        "url": "https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/test.cjs"
+      }
+    ],
+    "tags": [
+      "Pixel art",
+      "Sprites",
+      "Canvas",
+      "Animation frames",
+      "Asset validation"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

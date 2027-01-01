@@ -3526,5 +3526,116 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "forjia-acpdk",
+    "name": "ForjIA",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Cross-engine game-production agent skills, deterministic Python toolkit and shared engine-operation contract.",
+    "detail": "Pinned Apache-2.0 architecture describes skills, a Python CLI and thin MCP server, and a shared twelve-operation engine contract with MCP, CLI, computer-use and manual fallback. Known-debt documentation explicitly says Unity, Unreal and O3DE lack comprehensive real-editor operation tests, several operations remain manual, and model-driven one-shot end-to-end production is not tested. Author-reported capability only; no installation, credentials, engine execution or release action performed.",
+    "url": "https://github.com/acpdk/forjia",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/acpdk/forjia/tree/44c77b1727be640667ba19092d0066a9b2dd7f7a"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/LICENSE"
+      },
+      {
+        "label": "Pinned docs/README.md",
+        "url": "https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/docs/README.md"
+      },
+      {
+        "label": "Pinned docs/ARCHITECTURE.md",
+        "url": "https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/docs/ARCHITECTURE.md"
+      },
+      {
+        "label": "Pinned docs/ENGINE-CONTRACT.md",
+        "url": "https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/docs/ENGINE-CONTRACT.md"
+      },
+      {
+        "label": "Pinned docs/debt.md",
+        "url": "https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/docs/debt.md"
+      }
+    ],
+    "tags": [
+      "Agent skills",
+      "Game production",
+      "MCP",
+      "Engine contract",
+      "Validation"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "assets",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "evercore-sim-daku-seikatsu",
+    "name": "Evercore",
+    "category": "production",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Local headless game-world simulation toolkit with scenario authoring, autonomous inhabitants and causal quest records.",
+    "detail": "Pinned Apache-2.0 Python package declares zero runtime dependencies and documents prompt-to-scenario generation followed by seeded simulation without ongoing model calls. The local support contract limits determinism to matching supported flags, seed, Python behavior and command sequence. Unity/Unreal adapters and public hosting are experimental; the author reports one local Ollama/Qwen acceptance smoke, not general compatibility. Draft version is not proof of a published release. No package, credentials, local model, runtime or host testing performed.",
+    "url": "https://github.com/Daku-Seikatsu/evercore-sim",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Daku-Seikatsu/evercore-sim/tree/ccc96d9646f97446ce5dab3aab7719051486b14a"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/LICENSE"
+      },
+      {
+        "label": "Pinned docs/RELEASE_CANDIDATE.md",
+        "url": "https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/docs/RELEASE_CANDIDATE.md"
+      },
+      {
+        "label": "Pinned pyproject.toml",
+        "url": "https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/pyproject.toml"
+      }
+    ],
+    "tags": [
+      "Procedural generation",
+      "Game simulation",
+      "NPCs",
+      "Quest systems",
+      "Python"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

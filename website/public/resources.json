@@ -4315,6 +4315,56 @@
     "verified": "2027-01-01"
   },
   {
+    "id": "whetstone-galaxygaming9999",
+    "name": "Whetstone",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Browser-first WebGPU 3D game engine and editor with command-line scene checks and agent-facing tooling.",
+    "detail": "Pinned MIT README and CLI source describe a scene editor, JavaScript game rules, WebGPU renderer, scene checks and scripted still capture. Author comparison explicitly limits testing to a single Windows Intel Iris Xe laptop in Chrome and Edge; no console/mobile export, online play or visual scripting are claimed. Gallery pictures are highest-setting still renders, not ordinary gameplay evidence. No download, installation, code execution, media or independent performance verification.",
+    "url": "https://github.com/galaxygaming9999-hub/whetstone",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/galaxygaming9999-hub/whetstone/tree/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/LICENSE.txt"
+      },
+      {
+        "label": "Pinned docs/THREEJS.md",
+        "url": "https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/docs/THREEJS.md"
+      },
+      {
+        "label": "Pinned tools/whet.mjs",
+        "url": "https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/tools/whet.mjs"
+      }
+    ],
+    "tags": [
+      "WebGPU",
+      "Game engine",
+      "Scene editor",
+      "Agent tooling",
+      "Rendering"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
     "id": "unreal-sun-temple-streaming",
     "name": "Unreal Engine · Stream the Sun Temple patio",
     "category": "engines",
@@ -9158,6 +9208,51 @@
     ],
     "year": 2026,
     "verified": "2026-12-31"
+  },
+  {
+    "id": "jade-pass-html5-wanghl",
+    "name": "Jade Pass HTML5",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "HTML5 Canvas fantasy sprite catalog and frame-aware asset kit with a local browser demonstration.",
+    "detail": "Pinned author README declares 302 named AI-assisted pixel assets and 328 PNG files with frame layout metadata, a catalog and Canvas helper. The checked-in Node test statically verifies manifest alignment, PNG headers, dimensions and anchors. The author states code and assets are MIT; no individual asset reuse or third-party provenance independently established. No assets downloaded, package installed, browser demo run or tests executed.",
+    "url": "https://github.com/Wanghl-WHU/JadePass-HTML5",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Wanghl-WHU/JadePass-HTML5/tree/63c3b4ce3f531aabccbb41961f265e987e5a2eeb"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/LICENSE"
+      },
+      {
+        "label": "Pinned test.cjs",
+        "url": "https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/test.cjs"
+      }
+    ],
+    "tags": [
+      "Pixel art",
+      "Sprites",
+      "Canvas",
+      "Animation frames",
+      "Asset validation"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   },
   {
     "id": "pixellab",
@@ -28312,6 +28407,55 @@
     "verified": "2027-01-01"
   },
   {
+    "id": "nock3d-heavenfyoumissed",
+    "name": "Nock3D",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-oriented code-defined 3D scene and asset creation with a live viewer and GLB export.",
+    "detail": "Pinned Apache-2.0 repository declares a private Node package, Three.js dependency, CLI and viewer, scene/model skill and test scripts. Author documentation describes plain-data scenes, procedural models and GLB export to external editors. Example screenshots and demos are author materials; no independent export quality, editor compatibility, installation, runtime or asset generation verified. Asset rights remain separate.",
+    "url": "https://github.com/HeavenFYouMissed/nock3d",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/HeavenFYouMissed/nock3d/tree/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/package.json"
+      },
+      {
+        "label": "Pinned skills/nock3d/SKILL.md",
+        "url": "https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/skills/nock3d/SKILL.md"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "Agent tools",
+      "Procedural modeling",
+      "GLB",
+      "Scene editor"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
     "id": "blender",
     "name": "Blender",
     "category": "3d",
@@ -41137,6 +41281,117 @@
     "verified": "2027-01-01"
   },
   {
+    "id": "forjia-acpdk",
+    "name": "ForjIA",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Cross-engine game-production agent skills, deterministic Python toolkit and shared engine-operation contract.",
+    "detail": "Pinned Apache-2.0 architecture describes skills, a Python CLI and thin MCP server, and a shared twelve-operation engine contract with MCP, CLI, computer-use and manual fallback. Known-debt documentation explicitly says Unity, Unreal and O3DE lack comprehensive real-editor operation tests, several operations remain manual, and model-driven one-shot end-to-end production is not tested. Author-reported capability only; no installation, credentials, engine execution or release action performed.",
+    "url": "https://github.com/acpdk/forjia",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/acpdk/forjia/tree/44c77b1727be640667ba19092d0066a9b2dd7f7a"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/LICENSE"
+      },
+      {
+        "label": "Pinned docs/README.md",
+        "url": "https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/docs/README.md"
+      },
+      {
+        "label": "Pinned docs/ARCHITECTURE.md",
+        "url": "https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/docs/ARCHITECTURE.md"
+      },
+      {
+        "label": "Pinned docs/ENGINE-CONTRACT.md",
+        "url": "https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/docs/ENGINE-CONTRACT.md"
+      },
+      {
+        "label": "Pinned docs/debt.md",
+        "url": "https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/docs/debt.md"
+      }
+    ],
+    "tags": [
+      "Agent skills",
+      "Game production",
+      "MCP",
+      "Engine contract",
+      "Validation"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "assets",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "evercore-sim-daku-seikatsu",
+    "name": "Evercore",
+    "category": "production",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Local headless game-world simulation toolkit with scenario authoring, autonomous inhabitants and causal quest records.",
+    "detail": "Pinned Apache-2.0 Python package declares zero runtime dependencies and documents prompt-to-scenario generation followed by seeded simulation without ongoing model calls. The local support contract limits determinism to matching supported flags, seed, Python behavior and command sequence. Unity/Unreal adapters and public hosting are experimental; the author reports one local Ollama/Qwen acceptance smoke, not general compatibility. Draft version is not proof of a published release. No package, credentials, local model, runtime or host testing performed.",
+    "url": "https://github.com/Daku-Seikatsu/evercore-sim",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Daku-Seikatsu/evercore-sim/tree/ccc96d9646f97446ce5dab3aab7719051486b14a"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/LICENSE"
+      },
+      {
+        "label": "Pinned docs/RELEASE_CANDIDATE.md",
+        "url": "https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/docs/RELEASE_CANDIDATE.md"
+      },
+      {
+        "label": "Pinned pyproject.toml",
+        "url": "https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/pyproject.toml"
+      }
+    ],
+    "tags": [
+      "Procedural generation",
+      "Game simulation",
+      "NPCs",
+      "Quest systems",
+      "Python"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
     "id": "tiled",
     "name": "Tiled",
     "category": "production",
@@ -42598,6 +42853,52 @@
       "test"
     ],
     "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "playreel-senrecep",
+    "name": "playreel",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Claude Code game-polish skill plugin emphasizing scripted play, measured performance and before/after visual evidence.",
+    "detail": "Pinned MIT README and marketplace manifest describe one rendering technique at a time, scripted browser play and comparison of screenshots and measurements. Author shows a delivery-game example retaining the rules while changing presentation; the examples are author evidence, not independent validation. Concrete look/performance techniques target Three.js; Phaser and Godot receive guidance rather than supplied technique code. No installation, game execution, media use or performance reproduction performed.",
+    "url": "https://github.com/senrecep/playreel",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/senrecep/playreel/tree/e0410a9009198020744fea5b865cdeff3f735c46"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/senrecep/playreel/blob/e0410a9009198020744fea5b865cdeff3f735c46/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/senrecep/playreel/blob/e0410a9009198020744fea5b865cdeff3f735c46/LICENSE"
+      },
+      {
+        "label": "Pinned .claude-plugin/marketplace.json",
+        "url": "https://github.com/senrecep/playreel/blob/e0410a9009198020744fea5b865cdeff3f735c46/.claude-plugin/marketplace.json"
+      }
+    ],
+    "tags": [
+      "Claude Code",
+      "Game rendering",
+      "Three.js",
+      "Playtesting",
+      "Visual QA"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
       "3d"
     ],
     "year": 2026,
