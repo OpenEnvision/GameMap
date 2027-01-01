@@ -72903,4 +72903,556 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "verano-bay-lag1r",
+    "title": "Verano Bay",
+    "description": "A stylized flight game with coastal city routes, gates and course timing.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Opus 5.6 for the browser game.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/lag1r/verano-bay/blob/e9d52bb37892599388a064951682c898a81e82f7/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Verano Bay",
+      "url": "https://github.com/lag1r/verano-bay",
+      "kind": "source",
+      "note": "The 9/9 gate count, 46.2-second route completion and minimap establish a game finish state with the rendered helicopter and city still visible. Creator credits Claude Opus 5.6 and Three.js for the original browser game. Project-wide license not confirmed; no broader reuse rights. Fictional gameplay only; no aircraft operation advice, game runtime, audio, video or package accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/lag1r/verano-bay",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/lag1r/verano-bay/blob/e9d52bb37892599388a064951682c898a81e82f7/README.md",
+      "note": "The creator credits Claude Opus 5.6 for the browser game."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "verano-bay-lag1r",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "ed1a3976ddcd7c11f37cebb20faaf9b74b257ad8389632e70bf377bc641b753e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "numpties-blazinchronic",
+    "title": "Numpties",
+    "description": "A 3D learning-creature game with rule editing and a goal-driven arena.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude for the game; optional model integration is documented.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/wigandamo97-bit/numpties/blob/917d0804186c8a2d40d844f2f0df9e8837300464/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Numpties",
+      "url": "https://github.com/wigandamo97-bit/numpties",
+      "kind": "source",
+      "note": "The 1 of 60 home counter, goal panel and rule interface show an actual interactive game round and learning feedback rather than a cover. Creator credits Claude and Three.js; MIT license for own code and art. Optional language-model integration and author test results are not independently verified. No model service, prompt execution, game, audio, video or package accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/wigandamo97-bit/numpties",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/wigandamo97-bit/numpties/blob/917d0804186c8a2d40d844f2f0df9e8837300464/README.md",
+      "note": "The creator credits Claude for the game; optional model integration is documented."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "numpties-blazinchronic",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "d7410f1f1d9e0c3bc34823d8c3ee4073f80df0fc7b16ddbf8cb72cef6ae24189",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "soft-focus-j3nrick",
+    "title": "Soft Focus",
+    "description": "A first-person horror exploration game with a camcorder interface and environmental objectives.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code for development.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/J3nrick/soft-focus/blob/36e4bf4a45c3190d03ab036bb001cd78b21695a8/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Soft Focus",
+      "url": "https://github.com/J3nrick/soft-focus",
+      "kind": "source",
+      "note": "Fuse count 1/3, focus control, flash count 3, joystick and dialogue identify ordinary gameplay rather than a cover. Creator credits Claude Code and Three.js. Optional microphone and recordings are documented, but no permissions granted or audio, video, game runtime, or package accessed. Project-wide license not confirmed; no broader media rights implied. Fictional horror scene, no graphic violence. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/J3nrick/soft-focus",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/J3nrick/soft-focus/blob/36e4bf4a45c3190d03ab036bb001cd78b21695a8/README.md",
+      "note": "The creator credits Claude Code for development."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "soft-focus-j3nrick",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "8a10dfea0b90fabdd24026178b0d00e8a1c0984543f7fbfc70e922bc0ad3e5c3",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "parcelwing-omar-motion",
+    "title": "Parcelwing",
+    "description": "An illustrated flight puzzle with a bird delivery route, weather obstacles and collectible stamps.",
+    "engine": "MiniScript / JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Codex for design, implementation, vector art and testing.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/OmarElsiry/parcelwing/blob/16e6125b70efbb3f7261899a15fd86e73f42d382/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Parcelwing",
+      "url": "https://github.com/OmarElsiry/parcelwing",
+      "kind": "source",
+      "note": "Level 06 Mint tea, flight trajectory, stamp slots, weather obstacles and release-to-fly hint show a live puzzle state. Creator credits OpenAI Codex for design, MiniScript/JavaScript, vector art and testing. Original code MIT, creator screenshot CC BY 4.0; attribution Omar Motion — Parcelwing, https://github.com/OmarElsiry/parcelwing, https://creativecommons.org/licenses/by/4.0/. Proportionally normalized to 1280×720 WebP without cropping. Separate runtime/font rights; no video/audio/package/runtime accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/OmarElsiry/parcelwing",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/OmarElsiry/parcelwing/blob/16e6125b70efbb3f7261899a15fd86e73f42d382/README.md",
+      "note": "The creator credits Codex for design, implementation, vector art and testing."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "parcelwing-omar-motion",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "83a460513287cf8a836754c83936385cc8cfdf49a07c6f27bc2989a19a9fcf55",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "glowshoal-omar-motion",
+    "title": "Glowshoal",
+    "description": "An underwater puzzle with fish formations, rescues and gem collection.",
+    "engine": "MiniScript / JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Codex for design, coding, illustration, animation and testing.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/OmarElsiry/glowshoal/blob/f2a3495a23ab910c1739dd920038c13533da9280/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Glowshoal",
+      "url": "https://github.com/OmarElsiry/glowshoal",
+      "kind": "source",
+      "note": "Three hearts, 0/2 rescue progress, 22 gems, Ring/Ribbon/V formation controls and bubble rescue objective show the game interface and active level. Creator credits OpenAI Codex for design, code, illustrations, animation and testing. Original code MIT, creator screenshot CC BY 4.0; attribution Omar Motion — Glowshoal, https://github.com/OmarElsiry/glowshoal, https://creativecommons.org/licenses/by/4.0/. Proportionally normalized to 1280×720 WebP without cropping. Runtime/font rights separate; no video/audio/game archive/runtime accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/OmarElsiry/glowshoal",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/OmarElsiry/glowshoal/blob/f2a3495a23ab910c1739dd920038c13533da9280/README.md",
+      "note": "The creator credits Codex for design, coding, illustration, animation and testing."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "glowshoal-omar-motion",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "d8acdb0bb2687d0c77d5aefb004e7701da8765a69794e2e74a7ff54589a7d661",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "chess-siege-infinite-defense-cuervo-games",
+    "title": "Chess Siege: Infinite Defense",
+    "description": "A chess-inspired tactical board game with defense goals and action cards.",
+    "engine": "HTML5",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses AI-assisted programming, graphics and text and lists ChatGPT.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://cristianb74.itch.io/chess-siege",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Chess Siege: Infinite Defense",
+      "url": "https://cristianb74.itch.io/chess-siege",
+      "kind": "source",
+      "note": "Dominio del Fuego stage21, Your Turn, 3/3 defense, point and card controls show ordinary tactical gameplay rather than a cover. Creator itch page discloses AI-assisted programming, graphics and text; jam submission lists ChatGPT. Creator describes a 3D tactical browser game in development. No confirmed public source repository or explicit project license; source is creator page, not a code claim. No runtime, audio/video, game package, login or device permissions accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://cristianb74.itch.io/chess-siege",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://cristianb74.itch.io/chess-siege",
+      "note": "The creator discloses AI-assisted programming, graphics and text and lists ChatGPT."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "chess-siege-infinite-defense-cuervo-games",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "f8a9afd60e12ee58e9ff2940062f4322328b7a0b814ed4b4be2c9858e23ef035",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "fuga-do-quintal-vitorlany",
+    "title": "Fuga do quintal",
+    "description": "A low-poly dog racing prototype with laps, rivals and a sunny coastal course.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code Game Studios and Claude Opus 5.6 for the prototype.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/vitorlany/fuga-do-quintal/blob/a110366f86ccfdd6413491ad8693a8311c187c1b/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Fuga do quintal",
+      "url": "https://github.com/vitorlany/fuga-do-quintal",
+      "kind": "source",
+      "note": "Volta 1/3, position 1, elapsed 0:08.1, rival 9 m behind, Fetch ready, minimap and touch controls establish an active race frame; no title or cover. Creator README credits Claude Code Game Studios for the prototype. Screenshot introduction commit c4ad73bce366a7ab9886376ca0c2ba9b7a0cb60a states the GIFs and screenshots were recorded from the game and credits Claude Opus 5.6. The repository MIT license names original template author Donchitos; retain that distinction, with vitorlany as game creator and no separate screenshot reuse right asserted. Author describes plain JavaScript/three.js gameplay and prototype status. Homepage is author-linked, not independently played; source retained. No audio, GIF, native archive, runtime, login or connection to multiplayer accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/vitorlany/fuga-do-quintal",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/vitorlany/fuga-do-quintal/blob/a110366f86ccfdd6413491ad8693a8311c187c1b/README.md",
+      "note": "The creator credits Claude Code Game Studios and Claude Opus 5.6 for the prototype."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "fuga-do-quintal-vitorlany",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "83cf323311dfa5a1f2b61a407337007008a27239e5d5a150698ae24dc24a22c1",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "claw-code-taavish-thaman-wandering-hermit",
+    "title": "Claw Code",
+    "description": "A simulated robot-arm programming puzzle with block stacking and synchronized instruction timelines.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude for code and text and describes human puzzle design.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://wandering-hermit.itch.io/claw-code",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Claw Code",
+      "url": "https://wandering-hermit.itch.io/claw-code",
+      "kind": "source",
+      "note": "Level 13 Take turns, tick 23, selected instruction, active Stop control and two arm timelines show ordinary puzzle gameplay rather than a cover or model sheet. Creator Taavish Thaman explicitly identifies Claude-assisted code/text and human puzzle design; Godot HTML5, Windows and macOS, no confirmed public project repository or project license. Visual asset credit: Franka Emika Panda model from MuJoCo Menagerie by Google DeepMind, converted and restyled by creator, Apache-2.0, https://github.com/google-deepmind/mujoco_menagerie/tree/main/franka_emika_panda and https://github.com/google-deepmind/mujoco_menagerie/blob/main/franka_emika_panda/LICENSE (license content verified, blob d9a10c0d8e868ebf8da0b3dc95bb0be634c34bfe). Third-party model terms not project license; source creator page not an independent playable claim. No embedded game, animated image, audio, package, login or device access. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://wandering-hermit.itch.io/claw-code",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://wandering-hermit.itch.io/claw-code",
+      "note": "The creator credits Claude for code and text and describes human puzzle design."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "claw-code-taavish-thaman-wandering-hermit",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "4aeffdb26bda9e70b35f0fd7ac952239bcd9b90068b87a5d8f3ad435a1836097",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "newyear2027-yaley",
+    "title": "NewYear2027",
+    "description": "A short narrative exploration game about gathering residents in a snowy neighborhood before the countdown.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses AI-assisted code, graphics, sounds and text; specific tools are not identified.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://yaley.itch.io/newyear2027",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: NewYear2027",
+      "url": "https://yaley.itch.io/newyear2027",
+      "kind": "source",
+      "note": "The resident objective counter 0/18, first-person viewpoint, footprints, distant NPCs and explorable courtyard establish active gameplay; other gallery frames contain the title screen, dialogue, and the finale. Creator itch page discloses AI-assisted code, graphics, sounds and text, describes a completed short Godot 3D narrative exploration game released December 15, 2026; speak with 18 residents before the countdown. Specific AI tools, public source repository and project license not established. Windows executable listed 113 MB (metadata only); no package, runtime, music, audio or installation accessed. Creator source page only; no independently playable claim. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://yaley.itch.io/newyear2027",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://yaley.itch.io/newyear2027",
+      "note": "The creator discloses AI-assisted code, graphics, sounds and text; specific tools are not identified."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "newyear2027-yaley",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "19eb71998445c764aa5be7b71a31d808e93974ac0fdcf66d49dcfc25fca859d2",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "ai-2030-uprising-josh-hunt-datumfoundrynine",
+    "title": "AI 2030: UPRISING",
+    "description": "A first-person science-fiction narrative adventure chapter with exploration and puzzles.",
+    "engine": "Unreal Engine 5.8",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code agents for gameplay and levels and Gemini for props and review.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://datumfoundrynine.itch.io/ai-2030-uprising",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: AI 2030: UPRISING",
+      "url": "https://datumfoundrynine.itch.io/ai-2030-uprising",
+      "kind": "source",
+      "note": "The live first-person alley, booster inventory counts and selection controls establish interactive gameplay. Other gallery entries are item examination, lockbox, keypad and hub puzzles; the unmarked cinematic-looking still was excluded. Creator Josh Hunt identifies Claude Code agents for gameplay and levels, Gemini for props and audits, AI-assisted models and images. Author describes Unreal Engine 5.8 Epic AI MegaJam 2026 chapter one as a short in-development narrative stealth adventure, not a complete overall game. Specific public source repository and project license not established. Windows ZIP 770 MB metadata only; no download, game, video, sound, music or voice accessed. Genuine gameplay screenshot can contain AI-assisted in-game assets; creator page is source, not independent playable proof. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://datumfoundrynine.itch.io/ai-2030-uprising",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://datumfoundrynine.itch.io/ai-2030-uprising",
+      "note": "The creator credits Claude Code agents for gameplay and levels and Gemini for props and review."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "ai-2030-uprising-josh-hunt-datumfoundrynine",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "09804bce81682a1cdce426f6c4570e6ab2e52b3e61491a0252db84c751f96dd3",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "peel-off-one-small-task",
+    "title": "PEEL OFF",
+    "description": "A first-person incremental simulation demo about peeling and collecting window film.",
+    "engine": "Godot",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses AI-assisted code, graphics, sounds and text; specific tools are not confirmed.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://onesmallstudio.itch.io/peel-off",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: PEEL OFF",
+      "url": "https://onesmallstudio.itch.io/peel-off",
+      "kind": "source",
+      "note": "Floor 56, 5/144 demo windows, 5/6 floor windows, 3 in-game dollars, album 1/3 and a character-scene cue establish the interactive recycling loop; no title or cover. Creator itch page identifies AI-assisted code, graphics, sounds and text; Godot first-person incremental simulation demo with three floors and 144 windows, released December 15, 2026. No public project code or screenshot-specific reuse license confirmed. Creator expressly requires written permission to republish the game or modified builds; no game or build redistributed, only author-published static gameplay preview with original source. Windows/Linux ZIP metadata 46/40 MB only. No assets, audiovisual streams, music, runtime or native package accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://onesmallstudio.itch.io/peel-off",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://onesmallstudio.itch.io/peel-off",
+      "note": "The creator discloses AI-assisted code, graphics, sounds and text; specific tools are not confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "peel-off-one-small-task",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "691a3a34554a970cb5c7491c186312f19fc8deabb51ec6afbaf5e21b67ae8357",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "boost-or-die-feralfa-iron-falcon-games",
+    "title": "BOOST OR DIE",
+    "description": "A cinematic science-fiction mech action game in paid pre-launch development, with mission objectives and a rendered arena.",
+    "engine": "Unity",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses AI-assisted design, code, graphics and other content; specific tools are not confirmed.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://feralfa.itch.io/boost-or-die",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: BOOST OR DIE",
+      "url": "https://feralfa.itch.io/boost-or-die",
+      "kind": "source",
+      "note": "The 03:05 countdown, mission interface and character in a 3D environment establish a live gameplay scene rather than the title frame. Creator FerAlfa identifies Iron Falcon Games and discloses AI-assisted concept art, models, interfaces, coding, audio and text. Author describes two available missions in a paid pre-launch Unity project, and planned additional campaign content, not a complete game claim. No confirmed public project repository or screenshot-specific reuse permission; author page only. No purchase, runtime, audiovisual material, game package, or device permission accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://feralfa.itch.io/boost-or-die",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://feralfa.itch.io/boost-or-die",
+      "note": "The creator discloses AI-assisted design, code, graphics and other content; specific tools are not confirmed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "boost-or-die-feralfa-iron-falcon-games",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "c0e7ee9809c67e8919655bcf1a5b06e38268daa830261e54042b23fefb3c0279",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

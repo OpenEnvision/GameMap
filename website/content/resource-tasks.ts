@@ -57,6 +57,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "hexcore-rules-framework",
           "whetstone-galaxygaming9999",
           "simwren-danjdewhurst",
+          "susuki-baylel-games",
         ],
       },
       {
@@ -127,6 +128,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "raylib-reload-shader",
           "love-batched-tile-scrolling",
           "defold-frame-profiler",
+          "game-performance-optimization-skv",
         ],
       },
       {
@@ -161,6 +163,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "polypix64",
           "pixelmaker-godot-kbraiden",
           "opengamekit-selimagirel",
+          "deterministic-pixel-art-chenamel",
+          "pixelator-ermancekic",
         ],
         check:
           "Drop the sprite into a level at its final size. Check the silhouette against both light and dark backgrounds.",
@@ -346,6 +350,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "blender-game-skills-majidmanzarpour",
           "nock3d-heavenfyoumissed",
           "packsmith-maku85",
+          "galatea-unified-source",
         ],
         check:
           "Inspect the silhouette at the gameplay camera distance. Apply scale and confirm the pivot before export.",
@@ -464,6 +469,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "strataweft-fokusnikd",
           "threejs-scene-craft-cerate",
           "agentrender-loreglow",
+          "cozyclay-had0yun",
         ],
         check:
           "Walk through doors and over ramps with collision visible. Compare the visible mesh and the collision proxy.",
@@ -625,6 +631,12 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "xogot-ios-3d-skills-rookiegamez",
           "godot-gemini-antigravity-sanjsanj",
           "gamedev-craft-ndragun",
+          "godot-agent-harness-space8",
+          "unity-gamedev-workflow-ghost-shadow",
+          "blind-playtest-lukvy",
+          "godot-agent-skills-el4cteo",
+          "auto-game-builder-lifecharger",
+          "playdreams-harness-leanentropy",
         ],
       },
       {
@@ -696,6 +708,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "blueprint-bin",
           "evercore-sim-daku-seikatsu",
           "balancekit-jigballeta",
+          "game-juice-m4bwav",
+          "deslop-game-jvallejoarguez",
         ],
       },
       {

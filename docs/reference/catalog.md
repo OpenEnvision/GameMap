@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1068 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1082 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -27,11 +27,11 @@ This catalog lists **1068 resources** across game engines, assets, coding agents
 
 - [1. Coding agents](#agents) — 26 resources
 - [2. Engine & creation MCP servers](#engine-mcp) — 19 resources
-- [3. Engines & rendering](#engines) — 168 resources
-- [4. 2D art & sprites](#2d) — 348 resources
-- [5. 3D assets & animation](#3d) — 256 resources
+- [3. Engines & rendering](#engines) — 170 resources
+- [4. 2D art & sprites](#2d) — 350 resources
+- [5. 3D assets & animation](#3d) — 258 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 183 resources
+- [7. Game creation & design](#production) — 191 resources
 - [8. Publishing](#publishing) — 28 resources
 
 <a id="agents"></a>
@@ -449,6 +449,7 @@ Tags: `Unity` · `MCP` · `Game QA`. Source reviewed: 2026-12-30. Further readin
 | [Hexcore](https://github.com/sean3z/hexcore) · 2026 | Godot 4.5 party-RPG rules framework with YAML campaign schemas and a standalone validation CLI. | Tools & platforms | Coding / Scenes / Testing |
 | [Whetstone](https://github.com/galaxygaming9999-hub/whetstone) · 2026 | Browser-first WebGPU 3D game engine and editor with command-line scene checks and agent-facing tooling. | Tools & platforms | Coding / Scenes / Testing / Shipping |
 | [Simwren](https://github.com/danjdewhurst/simwren) · 2026 | TypeScript browser-game engine with reusable rules, bot matches, replays and seeded balance checks. | Tools & platforms | Coding / Scenes / Testing / Shipping |
+| [Susuki](https://github.com/Baylel-Games/susuki) · 2026 | Agent-oriented Rust/wgpu game engine for pixel-art sprite stacks, text-defined scenes and scripted gameplay evidence on desktop and web. | Tools & platforms | Coding / Scenes / Testing / Shipping |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -536,6 +537,29 @@ Tags: `WebGPU` · `Game engine` · `Scene editor` · `Agent tooling` · `Renderi
 Pinned agent and balance guides show seat-swapped seeded comparison, rule versions and reporting seat advantage separately from strategy. The documented head-start control illustrates confounding rather than verified real-player balance. No npm package, live server, sample game, bot test or deployment run.
 
 Tags: `Game engine` · `TypeScript` · `Replay` · `Seeded evaluation`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/danjdewhurst/simwren/tree/58af42af5c2871c5b7fc1a117852a37081ca9e34) · [Pinned README.md](https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/README.md) · [Pinned code license](https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/LICENSE) · [Pinned docs/agent-guide.md](https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/docs/agent-guide.md) · [Pinned docs/balance.md](https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/docs/balance.md)
+
+**[Susuki](https://github.com/Baylel-Games/susuki)**
+
+Pinned MIT Cargo package and engine library expose sprite-stack rendering, JSON levels, collision, input, UI and versioned saves. The app source distinguishes off-screen benchmarks, object-level reference comparisons and scripted stand-in players from interactive window input. CLI supports frame captures and scripted checks; ordinary gameplay and human visual review remain distinct. The author describes a prototype with four starter games, single-machine GPU benchmarks, incomplete input/lighting features and untested platforms. No build, demo, frame, audiovisual material or performance run was accessed.
+
+Tags: `Rust` · `wgpu` · `Pixel art` · `Agent workflow` · `Scripted testing`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/Baylel-Games/susuki/tree/59981b09aab9ca2a9e0964467252f6c745988caf) · [Pinned README.md](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/README.md) · [Pinned code license](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/LICENSE) · [Pinned Cargo.toml](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/Cargo.toml) · [Pinned src/lib.rs](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/src/lib.rs) · [Pinned src/app.rs](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/src/app.rs)
+
+</details>
+
+### Skill
+
+| Resource | Purpose and scope | Collection | Stages |
+| --- | --- | --- | --- |
+| [Game Performance Optimization](https://github.com/skvdhshuk-blip/game-performance-optimization) · 2026 | Cross-engine profiling skill with phase-matched frame probes, measurement guards and conservative bottleneck diagnosis. | Tools & platforms | Coding / Scenes / Testing |
+
+<details>
+<summary>Inputs, outputs, limitations, and further reading</summary>
+
+**[Game Performance Optimization](https://github.com/skvdhshuk-blip/game-performance-optimization)**
+
+Pinned MIT skill separates hotspot ranking, standalone frame baselines and paired comparisons. The frame-probe script requires phase-equivalent, ordered controls and summarizes percentiles; the protocol distinguishes section timing from VSync-masked full-frame timing and warns against extrapolating microbenchmarks. Historical gains in the examples are not portable guarantees. No profiling or performance measurement performed.
+
+Tags: `Profiling` · `Frame time` · `Paired A/B` · `Game performance` · `Godot`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/skvdhshuk-blip/game-performance-optimization/tree/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977) · [Pinned README.md](https://github.com/skvdhshuk-blip/game-performance-optimization/blob/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977/README.md) · [Pinned code license](https://github.com/skvdhshuk-blip/game-performance-optimization/blob/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977/LICENSE) · [Pinned SKILL.md](https://github.com/skvdhshuk-blip/game-performance-optimization/blob/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977/SKILL.md) · [Pinned references/measurement-and-ab-protocol.md](https://github.com/skvdhshuk-blip/game-performance-optimization/blob/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977/references/measurement-and-ab-protocol.md) · [Pinned scripts/summarize_frame_probe.py](https://github.com/skvdhshuk-blip/game-performance-optimization/blob/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977/scripts/summarize_frame_probe.py)
 
 </details>
 
@@ -1824,6 +1848,8 @@ Tags: `Unity` · `URP` · `2D lighting` · `Sprites`. Source reviewed: 2026-12-0
 | [Jade Pass HTML5](https://github.com/Wanghl-WHU/JadePass-HTML5) · 2026 | HTML5 Canvas fantasy sprite catalog and frame-aware asset kit with a local browser demonstration. | Tools & platforms | Assets / Scenes / Testing |
 | [OpenGameKit](https://github.com/selimagirel/OpenGameKit) · 2026 | Procedural pixel-art and game asset workbench with presets and optional agent integration. | Tools & platforms | Assets / Scenes / Testing |
 | [Bonekit](https://github.com/mangerik/bonekit) · 2026 | SVG vector character animation authoring and portable Godot/web runtime contract. | Tools & platforms | Assets / Coding / Scenes / Testing |
+| [Deterministic Pixel Art](https://github.com/Chenamel/deterministic-pixel-art) · 2026 | Deterministic pixel-art editing and engine export recipes for agent-generated tilesets, sprites, palettes and animations. | Tools & platforms | Assets / Scenes / Testing |
+| [Pixelator](https://github.com/ermancekic/Pixelator) · 2026 | Pixel-art editor and MCP server for agent-assisted sprites, tilesets, animation and structured visual review. | Tools & platforms | Assets / Scenes / Testing |
 | [PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp) | Generates pixel characters, animation, and seamless tilesets through API and MCP tools. | Tools & platforms | Assets / Scenes |
 | [Cavern](https://github.com/challacade/cavern) · 2026 | Complete 2D adventure game in Lua and LÖVE2D with browser playability (149 GitHub stars; MIT code license). | Tools & platforms | Coding / Assets / Runtime AI / Shipping |
 | [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) · 2026 | Flagship open-source tactical roguelike dungeon crawler playable online via browser/SSH or desktop (C++, GPLv2+). | Tools & platforms | Coding / Runtime AI / Shipping |
@@ -2307,6 +2333,18 @@ Tags: `Pixel art` · `Sprite generation` · `Tilesets` · `Agent tools`. Source 
 Pinned runtime specification defines fixed time-step inputs, basic movement, action clips, signal semantics and shared conformance data; the AI gateway protocol documents agent communication separately. Code is dual MIT/Apache-2.0; character and codec rights have separate boundaries. Runtime equivalence is specified, not independently tested; no editor or media accessed.
 
 Tags: `SVG` · `Character animation` · `Godot` · `Runtime contract`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/mangerik/bonekit/tree/e7eb633c1fbbaa2427c42ff69f9810951d20ddee) · [Pinned README.md](https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/README.md) · [Pinned code license](https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/LICENSE-MIT) · [Pinned LICENSE-APACHE](https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/LICENSE-APACHE) · [Pinned docs/runtime-spec.md](https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/docs/runtime-spec.md) · [Pinned docs/ai-protocol.md](https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/docs/ai-protocol.md)
+
+**[Deterministic Pixel Art](https://github.com/Chenamel/deterministic-pixel-art)**
+
+Pinned MIT source includes integer-pixel autotile recipes and export formats for Godot, Tiled and Aseprite. The author’s 1.6.0 verification report distinguishes 43 decoded RGBA image baselines from PNG compression identity, notes Pillow version-dependent rasterization, and reports 500 code tests. These are author-reported test results, not independent art-quality or reproducibility evidence. No images, package, recipe or tests run.
+
+Tags: `Pixel art` · `Autotiling` · `Godot` · `Aseprite` · `Deterministic export`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/Chenamel/deterministic-pixel-art/tree/726b700a7fbb7633eed242d74cec2d2a83c1f689) · [Pinned README.md](https://github.com/Chenamel/deterministic-pixel-art/blob/726b700a7fbb7633eed242d74cec2d2a83c1f689/README.md) · [Pinned code license](https://github.com/Chenamel/deterministic-pixel-art/blob/726b700a7fbb7633eed242d74cec2d2a83c1f689/LICENSE) · [Pinned docs/verification.md](https://github.com/Chenamel/deterministic-pixel-art/blob/726b700a7fbb7633eed242d74cec2d2a83c1f689/docs/verification.md) · [Pinned recipes/autotile.py](https://github.com/Chenamel/deterministic-pixel-art/blob/726b700a7fbb7633eed242d74cec2d2a83c1f689/recipes/autotile.py)
+
+**[Pixelator](https://github.com/ermancekic/Pixelator)**
+
+Pinned MIT documentation describes local HTTP and isolated stdio MCP modes, asset export and serialized project operations. Its quality comparison protocol holds model, task and guide version fixed where possible, recommends repeated close comparisons, and separates independent visual scores from the drawing agent’s own review. This is a protocol, not reproduced evidence of superior artwork. No install, asset generation, images or benchmark execution.
+
+Tags: `Pixel art` · `MCP` · `Tilesets` · `Sprite animation` · `Visual review`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/ermancekic/Pixelator/tree/330719d6f3f270ba202b6adb2ae1e7bfca383be2) · [Pinned README.md](https://github.com/ermancekic/Pixelator/blob/330719d6f3f270ba202b6adb2ae1e7bfca383be2/README.md) · [Pinned code license](https://github.com/ermancekic/Pixelator/blob/330719d6f3f270ba202b6adb2ae1e7bfca383be2/LICENSE) · [Pinned docs/mcp.md](https://github.com/ermancekic/Pixelator/blob/330719d6f3f270ba202b6adb2ae1e7bfca383be2/docs/mcp.md) · [Pinned docs/benchmark.md](https://github.com/ermancekic/Pixelator/blob/330719d6f3f270ba202b6adb2ae1e7bfca383be2/docs/benchmark.md)
 
 **[PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp)**
 
@@ -5393,6 +5431,7 @@ Tags: `Procedural generation` · `Blender` · `Synthetic data` · `Scenes`. Sour
 | [Blender Low-Poly Assets](https://github.com/0x0bug/blender-lowpoly-assets) · 2026 | Static low-poly creation and export skill with geometry validation and fresh previews. | Tools & platforms | Assets / Testing |
 | [Blender Skills · arjun988](https://github.com/arjun988/blender-skills) · 2026 | Original multi-agent-host Blender skill pack for modeling, technical art and engine export workflows. | Tools & platforms | Assets / Scenes / Testing |
 | [Blender Game Skills](https://github.com/majidmanzarpour/blender-game-skills) · 2026 | Reference-driven Blender agent skill with staged modeling, measured review, export and reimport inspection. | Tools & platforms | Planning / Assets / Testing |
+| [Galatea](https://github.com/Unified-Source/Galatea) · 2026 | Local 3D asset skill for Claude Code covering portrait-to-head geometry, GLB materials, prop reconstruction and basic biped rigging. | Tools & platforms | Assets / Scenes / Testing |
 | [Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets) | Builds reusable stylized 3D assets with Godot geometry and validation workflows. | Tools & platforms | Assets / Scenes / Testing |
 
 <details>
@@ -5427,6 +5466,12 @@ Tags: `Blender` · `Agent skills` · `Technical art` · `Asset workflows`. Sourc
 Pinned README, skill and roundtrip script describe gated reference calibration, matched-camera silhouette review, topology and UV work, rigging, export manifests and clean Blender reimport. The metrics and checklist inform agent decisions; a source inspection does not prove visual quality, automated acceptance or engine import parity. MIT code, reference and delivered asset rights separate. No Blender execution, installation, rendering or model generation performed.
 
 Tags: `Blender` · `Agent skill` · `Reference modeling` · `GLB` · `Asset validation`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/majidmanzarpour/blender-game-skills/tree/f5a1a73aad4a75911185df76dcafd60b1a506c6d) · [Pinned author README](https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/README.md) · [Pinned project code license](https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/LICENSE) · [Pinned skills/blender-image-to-3d/SKILL.md](https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/skills/blender-image-to-3d/SKILL.md) · [Pinned skills/blender-image-to-3d/scripts/roundtrip.py](https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/skills/blender-image-to-3d/scripts/roundtrip.py)
+
+**[Galatea](https://github.com/Unified-Source/Galatea)**
+
+The pinned MIT skill and Python CLI expose head, portrait, make, surface, rig and texture-map check stages, with explicit human inspection before finishing heads or models. Head and surface workflows can use CPU; optional reconstruction uses Pixal3D and TRELLIS.2 with large separate downloads and author-reported Windows RTX 3090 measurements only. Model terms are distinct from the code license, including DINOv3 custom terms and Qwen-Image research-only use. The author documents guessed unseen surfaces and joints, no full human bodies or facial animation, and limited rig types. No installation, model download, image access, generation or independent performance verification.
+
+Tags: `3D assets` · `Agent skills` · `GLB` · `Materials` · `Rigging`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/Unified-Source/Galatea/tree/645d1c7108b789fe24366158e92cc8c773fa2cf0) · [Pinned README.md](https://github.com/Unified-Source/Galatea/blob/645d1c7108b789fe24366158e92cc8c773fa2cf0/README.md) · [Pinned code license](https://github.com/Unified-Source/Galatea/blob/645d1c7108b789fe24366158e92cc8c773fa2cf0/LICENSE) · [Pinned plugin/THIRD-PARTY.md](https://github.com/Unified-Source/Galatea/blob/645d1c7108b789fe24366158e92cc8c773fa2cf0/plugin/THIRD-PARTY.md) · [Pinned plugin/galatea/galatea.py](https://github.com/Unified-Source/Galatea/blob/645d1c7108b789fe24366158e92cc8c773fa2cf0/plugin/galatea/galatea.py) · [Pinned plugin/skills/galatea/SKILL.md](https://github.com/Unified-Source/Galatea/blob/645d1c7108b789fe24366158e92cc8c773fa2cf0/plugin/skills/galatea/SKILL.md)
 
 **[Godot MCP 3D Asset Builder](https://github.com/LuigiDeFacci/godot-create-3d-assets)**
 
@@ -5571,6 +5616,7 @@ Tags: `Unreal Engine` · `PCG` · `Procedural environments` · `Sample project`.
 | [NiagaraAsCode](https://github.com/sheeepa/NiagaraAsCode) · 2026 | Bidirectional text workflows and Git mirrors for Unreal Niagara effects. | Tools & platforms | Assets / Coding / Scenes / Testing |
 | [AgentRender](https://github.com/LoreGlow/AgentRender) · 2026 | Source-reviewed Blender and Unreal scene observation/editing prototype with persistent sessions and quality routing. | Tools & platforms | Assets / Scenes / Testing |
 | [Packsmith](https://github.com/maku85/packsmith) · 2026 | Agent-assisted procedural 3D asset pack generation from a shared style specification. | Tools & platforms | Assets / Scenes / Testing |
+| [CozyClay](https://github.com/HaD0Yun/CozyClay) · 2026 | Local Three.js scene editor with revisioned source edits, object and camera controls, timeline shots and MCP-based visual inspection. | Tools & platforms | Assets / Scenes / Testing |
 | [Blender](https://github.com/blender/blender) | An open-source 3D creation suite for modeling, materials, rigging, animation, simulation, and rendering. | Tools & platforms | Assets / Scenes / Testing |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos's official Blender glTF 2.0 importer and exporter source, including validation and roundtrip tests. | Tools & platforms | Assets / Scenes / Testing / Shipping |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | Turns reference images into geometry and textures for 3D asset pipelines. | Tools & platforms | Assets |
@@ -6335,6 +6381,12 @@ Tags: `Blender` · `Unreal Engine` · `Scene editing` · `Visual feedback` · `A
 Pinned skill and README document style-driven code generation, shared palettes, GLB packs and selection manifests. Code MIT; example packs CC0 while the referenced photograph has separate rights. No source assets, models, reference photo, rendering or exports performed; output quality is not independently verified.
 
 Tags: `Asset generation` · `GLB` · `Procedural modeling` · `Agent skills`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/maku85/packsmith/tree/05792991d9b9f5abac1bf76a757f8f4f5cbb442c) · [Pinned README.md](https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/README.md) · [Pinned code license](https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/LICENSE) · [Pinned SKILL.md](https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/SKILL.md)
+
+**[CozyClay](https://github.com/HaD0Yun/CozyClay)**
+
+Pinned AGPL-3.0-or-later editor package and MCP protocol expose single trusted scene-module reads, revision-checked edits, object and light controls, camera rails, playhead captures and animation export. The author reports a 1,000-request comparison against Blender MCP and plain Three.js; mean task times were CozyClay 102 seconds, Blender 302 seconds and plain Three.js 140 seconds, while Blender won more image-quality comparisons (522 vs 171). These are author-reported, not reproduced; benchmark dataset and judging methods were not independently audited here. Earlier GPL contributions and third-party terms remain separate; modified network deployments have an AGPL source obligation. No installation, capture, export or benchmark execution.
+
+Tags: `Three.js` · `MCP` · `Scene editor` · `Camera rails` · `Previsualization`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/HaD0Yun/CozyClay/tree/53219e130ca70827291be9b8aa5ce931c9443425) · [Pinned README.md](https://github.com/HaD0Yun/CozyClay/blob/53219e130ca70827291be9b8aa5ce931c9443425/README.md) · [Pinned code license](https://github.com/HaD0Yun/CozyClay/blob/53219e130ca70827291be9b8aa5ce931c9443425/LICENSE) · [Pinned LICENSING.md](https://github.com/HaD0Yun/CozyClay/blob/53219e130ca70827291be9b8aa5ce931c9443425/LICENSING.md) · [Pinned package.json](https://github.com/HaD0Yun/CozyClay/blob/53219e130ca70827291be9b8aa5ce931c9443425/package.json) · [Pinned mcp/README.md](https://github.com/HaD0Yun/CozyClay/blob/53219e130ca70827291be9b8aa5ce931c9443425/mcp/README.md)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -8057,6 +8109,11 @@ Tags: `Multiplayer` · `Game backend` · `Matchmaking` · `Player data`. Source 
 | [Game Feel](https://github.com/jalapenoseed/game-feel) · 2026 | Game-feel and readability skill with genre-specific checks and an iterative visual and interaction polish workflow. | Tools & platforms | Coding / Scenes / Testing |
 | [Xogot iOS 3D Game Development Skills](https://github.com/rookiegamezstudio/xogot-ios-3d-skills) · 2026 | Agent skills describing Xogot iOS scene creation, viewport evidence and embedded-game playtest workflows. | Tools & platforms | Coding / Scenes / Testing / Shipping |
 | [GameDev Craft](https://github.com/ndragun92/gamedev-craft) · 2026 | Game-design and whole-build review skills with prioritized evidence and manual evaluation cases. | Tools & platforms | Planning / Coding / Scenes / Testing |
+| [Unity Game-dev Workflow](https://github.com/Ghost---Shadow/claude-unity-gamedev-workflow) · 2026 | Claude Code process kit for Unity editor bridge checks, asynchronous screenshots, worktree briefs and human visual review. | Tools & platforms | Planning / Coding / Scenes / Testing |
+| [Godot Agent Skills (EL4CTEO)](https://github.com/EL4CTEO/godot-skills) · 2026 | Godot 4.8 agent skills for typed game code, local API lookup, scene editing and engine-backed validation. | Tools & platforms | Planning / Coding / Scenes / Testing |
+| [PlayDreams Harness](https://github.com/LeanEntropy/playdreams-harness) · 2026 | Multi-engine Claude Code production harness with gated prototype and production workflows, agent roles and project contracts. | Tools & platforms | Planning / Coding / Scenes / Testing / Shipping |
+| [Game Juice](https://github.com/m4bwav/game-juice) · 2026 | Agent skills for mapping game-feel feedback, proposing reversible polish and spotting readability or accessibility risks. | Tools & platforms | Planning / Coding / Scenes / Testing |
+| [deslop-game](https://github.com/jvallejoarguez/deslop-game) · 2026 | A game-specific design-review skill that surfaces repetitive design choices for human evaluation. | Tools & platforms | Planning / Coding / Scenes / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -8196,6 +8253,36 @@ Tags: `Xogot` · `Godot` · `iOS` · `Agent skills` · `Visual QA`. Source revie
 Pinned audit skill frames scope, evidence, player friction and verification; evaluation documentation explicitly distinguishes manual judgment cases from automated packaging and file-integrity checks. Code and written documentation are MIT, screenshots separately licensed. No skill installed, evaluation executed, or screenshot accessed.
 
 Tags: `Agent skills` · `Game QA` · `Playtesting` · `Design review`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/ndragun92/gamedev-craft/tree/9902ae20f9b7e4fd9680a1e79219818158b66f2e) · [Pinned README.md](https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/README.md) · [Pinned code license](https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/LICENSE) · [Pinned skills/gamedev-craft-audit/SKILL.md](https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/skills/gamedev-craft-audit/SKILL.md) · [Pinned docs/evaluations.md](https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/docs/evaluations.md)
+
+**[Unity Game-dev Workflow](https://github.com/Ghost---Shadow/claude-unity-gamedev-workflow)**
+
+Pinned MIT README and skill describe an editor bridge for compilation, EditMode tests and captures, an asynchronous request queue, heavy-job locking and brief-driven builder worktrees. The workflow separates visual evidence from code checks and leaves art direction to the developer. Version 0.9.0 was extracted from one author project, scripts target Windows and Git Bash, and the generic editor C# has not been compiled in a fresh project. No installation, editor access, execution or independent validation.
+
+Tags: `Unity` · `Agent skills` · `Editor bridge` · `Visual review` · `Worktrees`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/Ghost---Shadow/claude-unity-gamedev-workflow/tree/2960c15f4a11aac0a7e4872e696eb55d6be08bd8) · [Pinned code license](https://github.com/Ghost---Shadow/claude-unity-gamedev-workflow/blob/2960c15f4a11aac0a7e4872e696eb55d6be08bd8/LICENSE) · [Pinned README.md](https://github.com/Ghost---Shadow/claude-unity-gamedev-workflow/blob/2960c15f4a11aac0a7e4872e696eb55d6be08bd8/README.md) · [Pinned skills/unity-gamedev-workflow/SKILL.md](https://github.com/Ghost---Shadow/claude-unity-gamedev-workflow/blob/2960c15f4a11aac0a7e4872e696eb55d6be08bd8/skills/unity-gamedev-workflow/SKILL.md)
+
+**[Godot Agent Skills (EL4CTEO)](https://github.com/EL4CTEO/godot-skills)**
+
+Pinned MIT collection documents 23 focused skills for GDScript and C#, including migration, navigation, physics, rendering and export. The validation script checks metadata, token budgets and reference links; a separate runner delegates to real-engine tests. The stated engine-version and compilation coverage are author claims, and a successful lint is not proof of gameplay quality. No installation or independent run.
+
+Tags: `Godot` · `Agent skills` · `GDScript` · `C#` · `Testing`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/EL4CTEO/godot-skills/tree/94f4bc909ae102d491c8e20521fccd480fdff365) · [Pinned README.md](https://github.com/EL4CTEO/godot-skills/blob/94f4bc909ae102d491c8e20521fccd480fdff365/README.md) · [Pinned code license](https://github.com/EL4CTEO/godot-skills/blob/94f4bc909ae102d491c8e20521fccd480fdff365/LICENSE) · [Pinned tools/validate_skills.py](https://github.com/EL4CTEO/godot-skills/blob/94f4bc909ae102d491c8e20521fccd480fdff365/tools/validate_skills.py) · [Pinned tools/run_tests.py](https://github.com/EL4CTEO/godot-skills/blob/94f4bc909ae102d491c8e20521fccd480fdff365/tools/run_tests.py)
+
+**[PlayDreams Harness](https://github.com/LeanEntropy/playdreams-harness)**
+
+Pinned Apache-2.0 documentation describes prototype/production lanes, an engine gate, scoped roles and hook-based state tracking for Godot, Unity and web engines. Reusable gates and contracts are design evidence, not independent validation of shipped-game quality. Hosted knowledge, sign-in, telemetry and other services are explicitly excluded from the harness code license; third-party assets retain separate terms. No install, account, service or engine action.
+
+Tags: `Game production` · `Agent workflow` · `Godot` · `Unity` · `Web`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/LeanEntropy/playdreams-harness/tree/20be242e8017fd81b0656d8785e7e51a0d86b8c7) · [Pinned README.md](https://github.com/LeanEntropy/playdreams-harness/blob/20be242e8017fd81b0656d8785e7e51a0d86b8c7/README.md) · [Pinned code license](https://github.com/LeanEntropy/playdreams-harness/blob/20be242e8017fd81b0656d8785e7e51a0d86b8c7/LICENSE) · [Pinned NOTICE](https://github.com/LeanEntropy/playdreams-harness/blob/20be242e8017fd81b0656d8785e7e51a0d86b8c7/NOTICE) · [Pinned docs/how-it-works.md](https://github.com/LeanEntropy/playdreams-harness/blob/20be242e8017fd81b0656d8785e7e51a0d86b8c7/docs/how-it-works.md)
+
+**[Game Juice](https://github.com/m4bwav/game-juice)**
+
+Pinned MIT scanner maps game moments to feedback channels using source heuristics, including inline HTML scripts. Findings are leads rather than verdicts; its documented soft error behavior can exit zero with an error field. Apply workflow describes toggles, named settings and revert notes; author routing evaluations show both passing and failing cases and depend on model context. No source scanned, feedback modified or evaluations run.
+
+Tags: `Game feel` · `Feedback` · `Accessibility` · `Agent skills` · `Source review`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/m4bwav/game-juice/tree/621db7714f1ea1faa381fbf2e9d5274a0c73f6c6) · [Pinned README.md](https://github.com/m4bwav/game-juice/blob/621db7714f1ea1faa381fbf2e9d5274a0c73f6c6/README.md) · [Pinned code license](https://github.com/m4bwav/game-juice/blob/621db7714f1ea1faa381fbf2e9d5274a0c73f6c6/LICENSE) · [Pinned skills/juice-scan/scripts/juice_scan.py](https://github.com/m4bwav/game-juice/blob/621db7714f1ea1faa381fbf2e9d5274a0c73f6c6/skills/juice-scan/scripts/juice_scan.py)
+
+**[deslop-game](https://github.com/jvallejoarguez/deslop-game)**
+
+Pinned MIT source provides a local heuristic scanner and a maker-directed review workflow for game text, UI and assets. The scan excludes many non-shipped directories, reports unreadable data and uses pattern counts as leads rather than evidence of AI authorship. Author sample is deliberately constructed to trigger patterns, not a validated benchmark. No install, scan, runtime, audio or evaluation was performed.
+
+Tags: `Game design` · `Quality review` · `Agent skills` · `Source review`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/jvallejoarguez/deslop-game/tree/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc) · [Pinned README.md](https://github.com/jvallejoarguez/deslop-game/blob/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc/README.md) · [Pinned LICENSE](https://github.com/jvallejoarguez/deslop-game/blob/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc/LICENSE) · [Pinned plugins/deslop-game/skills/deslop-game/SKILL.md](https://github.com/jvallejoarguez/deslop-game/blob/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc/plugins/deslop-game/skills/deslop-game/SKILL.md) · [Pinned plugins/deslop-game/skills/deslop-game/scripts/scan.mjs](https://github.com/jvallejoarguez/deslop-game/blob/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc/plugins/deslop-game/skills/deslop-game/scripts/scan.mjs)
 
 </details>
 
@@ -8511,6 +8598,9 @@ Tags: `Bevy` · `Rust` · `Arcade physics` · `ECS`. Source reviewed: 2026-12-03
 | [ForjIA](https://github.com/acpdk/forjia) · 2026 | Cross-engine game-production agent skills, deterministic Python toolkit and shared engine-operation contract. | Tools & platforms | Planning / Coding / Assets / Scenes / Testing / Shipping |
 | [Godot Gemini–Antigravity Game Factory](https://github.com/sanjsanj/godot-gemini-antigravity) · 2026 | Agent-oriented Godot project template with staged handoffs, headless error detection, controller focus-graph tests and GPU capture scripts. | Tools & platforms | Planning / Coding / Scenes / Testing / Shipping |
 | [BalanceKit](https://github.com/jigballeta/BalanceKit) · 2026 | Local game-economy modeling, seeded simulations and read-only agent balance checks. | Tools & platforms | Planning / Coding / Testing |
+| [Godot Agent Harness (SPACE8 LABS)](https://github.com/caiizilaz/godot-agent-harness) · 2026 | Godot-oriented agent workflow harness for bounded commands, strict evidence receipts, import checks and reusable test adapters. | Tools & platforms | Planning / Coding / Scenes / Testing |
+| [Blind Playtest](https://github.com/lukvy-ai/blind-playtest) · 2026 | Screen-based browser-game playtest harness for scripted input, paused deliberation and append-only player observations. | Tools & platforms | Scenes / Testing |
+| [Auto Game Builder](https://github.com/Lifecharger/auto-game-builder) · 2026 | Self-hosted game shipping and maintenance workflow connecting local builds, mobile dashboards and agent backlogs. | Tools & platforms | Coding / Testing / Shipping |
 | [Tiled](https://www.mapeditor.org/) | Build 2D levels with tile layers, object placement, terrain rules and reusable templates. | Tools & platforms | Planning / Assets / Scenes |
 | [TrenchBroom](https://trenchbroom.github.io/) | Block out rooms, ramps and corridors with solid brushes for Quake-engine games. | Tools & platforms | Planning / Scenes / Testing |
 | [ink and Inky](https://www.inklestudios.com/ink/) | Write branching dialogue, play through the choices in Inky and export the story for the web or a game engine. | Tools & platforms | Planning / Coding / Testing |
@@ -9049,6 +9139,24 @@ Tags: `Godot` · `Agent workflow` · `Headless testing` · `Controller QA` · `S
 Pinned scenario and agent documentation describes baseline-versus-candidate comparison, individual-player traces, seeded runs and read-only MCP operations. The maintained harbor example expects specific failures and a passing proposal; this is an author-defined regression example, not independent player evidence. No scenario, package or MCP server run.
 
 Tags: `Game balance` · `Economy` · `Simulation` · `MCP`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/jigballeta/BalanceKit/tree/9f1c4e41288ee90e36aef42ec57f0c4c892b1344) · [Pinned README.md](https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/README.md) · [Pinned code license](https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/LICENSE) · [Pinned docs/agents.md](https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/docs/agents.md) · [Pinned docs/scenarios.md](https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/docs/scenarios.md)
+
+**[Godot Agent Harness (SPACE8 LABS)](https://github.com/caiizilaz/godot-agent-harness)**
+
+Pinned MIT CLI separates read-only inspect and doctor from configured check execution; Godot adapter documents version, import, test-summary and fresh-capture checks, while a generic adapter uses literal arguments. The author reports a synthetic tool-correctness pilot improving accepted scenarios from 3/9 to 9/9 and local test suites, not end-to-end productivity savings. Native Windows and Unity/Unreal adapters are absent; no harness, test, project or media run was independently exercised.
+
+Tags: `Godot` · `Agent workflow` · `Evidence` · `Test adapters` · `CI`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/caiizilaz/godot-agent-harness/tree/33ab1c4bd9eb943eccea28e8c8941b4200cc2777) · [Pinned code license](https://github.com/caiizilaz/godot-agent-harness/blob/33ab1c4bd9eb943eccea28e8c8941b4200cc2777/LICENSE) · [Pinned README.md](https://github.com/caiizilaz/godot-agent-harness/blob/33ab1c4bd9eb943eccea28e8c8941b4200cc2777/README.md) · [Pinned tools/harness.py](https://github.com/caiizilaz/godot-agent-harness/blob/33ab1c4bd9eb943eccea28e8c8941b4200cc2777/tools/harness.py) · [Pinned docs/release-readiness.md](https://github.com/caiizilaz/godot-agent-harness/blob/33ab1c4bd9eb943eccea28e8c8941b4200cc2777/docs/release-readiness.md)
+
+**[Blind Playtest](https://github.com/lukvy-ai/blind-playtest)**
+
+Pinned MIT Python source defines local file or localhost browser sessions, ordered input and capture steps, bounded waits and idle cleanup; optional JavaScript execution is explicitly separate from the default screen-only workflow. The author describes three AI playtest sessions on one deliberate usability example, not evidence of general player realism or a validated evaluator. Linux/Python/Chrome are documented requirements; no game, browser, images, sample outputs or harness execution independently accessed.
+
+Tags: `Browser games` · `Playtesting` · `Screen-only` · `Evidence` · `QA`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/lukvy-ai/blind-playtest/tree/1f3ed5fb1877a240db2b18db5c062e9a3da3fb55) · [Pinned code license](https://github.com/lukvy-ai/blind-playtest/blob/1f3ed5fb1877a240db2b18db5c062e9a3da3fb55/LICENSE) · [Pinned README.md](https://github.com/lukvy-ai/blind-playtest/blob/1f3ed5fb1877a240db2b18db5c062e9a3da3fb55/README.md) · [Pinned blind_playtest.py](https://github.com/lukvy-ai/blind-playtest/blob/1f3ed5fb1877a240db2b18db5c062e9a3da3fb55/blind_playtest.py)
+
+**[Auto Game Builder](https://github.com/Lifecharger/auto-game-builder)**
+
+Pinned GPL-3.0 project documentation and FastAPI server source cover Android/iOS builds, store-track status, build/upload requests and agent task management across several engine types. Store uploads require the developer’s own accounts and signing; the hosted dashboard examples are demo data. API-key and HMAC controls are documented, not independently security-audited. No setup, credential access, build, upload or store action.
+
+Tags: `Shipping` · `Build automation` · `Mobile` · `Agent workflow` · `Store releases`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/Lifecharger/auto-game-builder/tree/c1446d60f31762df168c2c3bb8c1f3474495cbb6) · [Pinned README.md](https://github.com/Lifecharger/auto-game-builder/blob/c1446d60f31762df168c2c3bb8c1f3474495cbb6/README.md) · [Pinned code license](https://github.com/Lifecharger/auto-game-builder/blob/c1446d60f31762df168c2c3bb8c1f3474495cbb6/LICENSE) · [Pinned docs/api.md](https://github.com/Lifecharger/auto-game-builder/blob/c1446d60f31762df168c2c3bb8c1f3474495cbb6/docs/api.md) · [Pinned server/api/server.py](https://github.com/Lifecharger/auto-game-builder/blob/c1446d60f31762df168c2c3bb8c1f3474495cbb6/server/api/server.py)
 
 **[Tiled](https://www.mapeditor.org/)**
 

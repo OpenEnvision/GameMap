@@ -3829,5 +3829,151 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "godot-agent-harness-space8",
+    "name": "Godot Agent Harness (SPACE8 LABS)",
+    "category": "production",
+    "type": "tool",
+    "summary": "Godot-oriented agent workflow harness for bounded commands, strict evidence receipts, import checks and reusable test adapters.",
+    "detail": "Pinned MIT CLI separates read-only inspect and doctor from configured check execution; Godot adapter documents version, import, test-summary and fresh-capture checks, while a generic adapter uses literal arguments. The author reports a synthetic tool-correctness pilot improving accepted scenarios from 3/9 to 9/9 and local test suites, not end-to-end productivity savings. Native Windows and Unity/Unreal adapters are absent; no harness, test, project or media run was independently exercised.",
+    "tags": [
+      "Godot",
+      "Agent workflow",
+      "Evidence",
+      "Test adapters",
+      "CI"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/caiizilaz/godot-agent-harness",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/caiizilaz/godot-agent-harness/tree/33ab1c4bd9eb943eccea28e8c8941b4200cc2777"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/caiizilaz/godot-agent-harness/blob/33ab1c4bd9eb943eccea28e8c8941b4200cc2777/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/caiizilaz/godot-agent-harness/blob/33ab1c4bd9eb943eccea28e8c8941b4200cc2777/README.md"
+      },
+      {
+        "label": "Pinned tools/harness.py",
+        "url": "https://github.com/caiizilaz/godot-agent-harness/blob/33ab1c4bd9eb943eccea28e8c8941b4200cc2777/tools/harness.py"
+      },
+      {
+        "label": "Pinned docs/release-readiness.md",
+        "url": "https://github.com/caiizilaz/godot-agent-harness/blob/33ab1c4bd9eb943eccea28e8c8941b4200cc2777/docs/release-readiness.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "blind-playtest-lukvy",
+    "name": "Blind Playtest",
+    "category": "production",
+    "type": "tool",
+    "summary": "Screen-based browser-game playtest harness for scripted input, paused deliberation and append-only player observations.",
+    "detail": "Pinned MIT Python source defines local file or localhost browser sessions, ordered input and capture steps, bounded waits and idle cleanup; optional JavaScript execution is explicitly separate from the default screen-only workflow. The author describes three AI playtest sessions on one deliberate usability example, not evidence of general player realism or a validated evaluator. Linux/Python/Chrome are documented requirements; no game, browser, images, sample outputs or harness execution independently accessed.",
+    "tags": [
+      "Browser games",
+      "Playtesting",
+      "Screen-only",
+      "Evidence",
+      "QA"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/lukvy-ai/blind-playtest",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/lukvy-ai/blind-playtest/tree/1f3ed5fb1877a240db2b18db5c062e9a3da3fb55"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/lukvy-ai/blind-playtest/blob/1f3ed5fb1877a240db2b18db5c062e9a3da3fb55/LICENSE"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/lukvy-ai/blind-playtest/blob/1f3ed5fb1877a240db2b18db5c062e9a3da3fb55/README.md"
+      },
+      {
+        "label": "Pinned blind_playtest.py",
+        "url": "https://github.com/lukvy-ai/blind-playtest/blob/1f3ed5fb1877a240db2b18db5c062e9a3da3fb55/blind_playtest.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "auto-game-builder-lifecharger",
+    "name": "Auto Game Builder",
+    "category": "production",
+    "type": "tool",
+    "summary": "Self-hosted game shipping and maintenance workflow connecting local builds, mobile dashboards and agent backlogs.",
+    "detail": "Pinned GPL-3.0 project documentation and FastAPI server source cover Android/iOS builds, store-track status, build/upload requests and agent task management across several engine types. Store uploads require the developer’s own accounts and signing; the hosted dashboard examples are demo data. API-key and HMAC controls are documented, not independently security-audited. No setup, credential access, build, upload or store action.",
+    "tags": [
+      "Shipping",
+      "Build automation",
+      "Mobile",
+      "Agent workflow",
+      "Store releases"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Lifecharger/auto-game-builder",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Lifecharger/auto-game-builder/tree/c1446d60f31762df168c2c3bb8c1f3474495cbb6"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Lifecharger/auto-game-builder/blob/c1446d60f31762df168c2c3bb8c1f3474495cbb6/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Lifecharger/auto-game-builder/blob/c1446d60f31762df168c2c3bb8c1f3474495cbb6/LICENSE"
+      },
+      {
+        "label": "Pinned docs/api.md",
+        "url": "https://github.com/Lifecharger/auto-game-builder/blob/c1446d60f31762df168c2c3bb8c1f3474495cbb6/docs/api.md"
+      },
+      {
+        "label": "Pinned server/api/server.py",
+        "url": "https://github.com/Lifecharger/auto-game-builder/blob/c1446d60f31762df168c2c3bb8c1f3474495cbb6/server/api/server.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

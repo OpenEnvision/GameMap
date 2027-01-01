@@ -114,6 +114,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Hexcore | Sean Wragg (sean3z) | creator | [Primary source](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/LICENSE) | No published project mark | Maintainer name only |
 | Whetstone | galaxygaming9999-hub (Whetstone authors) | creator | [Primary source](https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/LICENSE.txt) | No published project mark | Maintainer name only |
 | Simwren | Daniel Dewhurst | creator | [Primary source](https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/LICENSE) | No published project mark | Maintainer name only |
+| Susuki | Baylel Games | creator | [Primary source](https://github.com/Baylel-Games/susuki/blob/59981b09aab9ca2a9e0964467252f6c745988caf/LICENSE) | No published project mark | Maintainer name only |
+| Game Performance Optimization | skvdhshuk-blip | creator | [Primary source](https://github.com/skvdhshuk-blip/game-performance-optimization/blob/6a5544eb4c71a827b7e42d9ee9d8a4ba699aa977/LICENSE) | No published project mark | Maintainer name only |
 | Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Add and unload an Addressables scene | Unity | brand | [Primary source](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
@@ -254,6 +256,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Jade Pass HTML5 | Wanghl-WHU (Jade Pass contributors) | creator | [Primary source](https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/LICENSE) | No published project mark | Maintainer name only |
 | OpenGameKit | Selim.py (selimagirel) | creator | [Primary source](https://github.com/selimagirel/OpenGameKit/blob/ecbabb9545867584c20d09777c056f0c9a1319b7/LICENSE) | No published project mark | Maintainer name only |
 | Bonekit | mangerik | creator | [Primary source](https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/LICENSE-MIT) | No published project mark | Maintainer name only |
+| Deterministic Pixel Art | Chenamel | creator | [Primary source](https://github.com/Chenamel/deterministic-pixel-art/blob/726b700a7fbb7633eed242d74cec2d2a83c1f689/LICENSE) | No published project mark | Maintainer name only |
+| Pixelator | Erman Cekic | creator | [Primary source](https://github.com/ermancekic/Pixelator/blob/330719d6f3f270ba202b6adb2ae1e7bfca383be2/LICENSE) | No published project mark | Maintainer name only |
 | PixelLab AI Agent Toolkit | PixelLab | brand | [Primary source](https://www.pixellab.ai/mcp) | [Original image](https://avatars.githubusercontent.com/u/151592092?v=4) | <code>logos/pixellab-c3af2d8508f8.png</code> |
 | Agent Sprite Forge | 0x0funky | creator | [Primary source](https://github.com/0x0funky/agent-sprite-forge) | No published project mark | Maintainer name only |
 | LDtk · Turn a painted grid into tiles | Deepnight Games / LDtk | brand | [Primary source](https://ldtk.io/docs/general/auto-layers/) | [Original image](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
@@ -684,6 +688,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | NiagaraAsCode | NiagaraAsCode contributors (sheeepa) | creator | [Primary source](https://github.com/sheeepa/NiagaraAsCode/blob/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc/LICENSE) | No published project mark | Maintainer name only |
 | AgentRender | AgentRender contributors (LoreGlow) | creator | [Primary source](https://github.com/LoreGlow/AgentRender/blob/de685677aa61265535a8c02aca0d13c36943dc26/LICENSE) | No published project mark | Maintainer name only |
 | Packsmith | maku85 | creator | [Primary source](https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/LICENSE) | No published project mark | Maintainer name only |
+| Galatea | Unified Source | creator | [Primary source](https://github.com/Unified-Source/Galatea/blob/645d1c7108b789fe24366158e92cc8c773fa2cf0/LICENSE) | No published project mark | Maintainer name only |
+| CozyClay | Doyun Ha (HaD0Yun) | creator | [Primary source](https://github.com/HaD0Yun/CozyClay/blob/53219e130ca70827291be9b8aa5ce931c9443425/README.md) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -1050,6 +1056,9 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Godot Gemini–Antigravity Game Factory | Sanjay Purswani (sanjsanj) | creator | [Primary source](https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/LICENSE) | No published project mark | Maintainer name only |
 | PurrNet Cheetah | Romer Intelligence / PurrNet | creator | [Primary source](https://github.com/PurrNet/Cheetah/blob/692eea52d065c603e3d8eef4d9902e34925cb97e/LICENSE) | No published project mark | Maintainer name only |
 | BalanceKit | BalanceKit contributors (jigballeta) | creator | [Primary source](https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/LICENSE) | No published project mark | Maintainer name only |
+| Godot Agent Harness (SPACE8 LABS) | caiizilaz (SPACE8 LABS) | creator | [Primary source](https://github.com/caiizilaz/godot-agent-harness/blob/33ab1c4bd9eb943eccea28e8c8941b4200cc2777/LICENSE) | No published project mark | Maintainer name only |
+| Blind Playtest | Lukvy (lukvy-ai) | creator | [Primary source](https://github.com/lukvy-ai/blind-playtest/blob/1f3ed5fb1877a240db2b18db5c062e9a3da3fb55/LICENSE) | No published project mark | Maintainer name only |
+| Auto Game Builder | Lifecharger | creator | [Primary source](https://github.com/Lifecharger/auto-game-builder/blob/c1446d60f31762df168c2c3bb8c1f3474495cbb6/README.md) | No published project mark | Maintainer name only |
 | SWE-Game | Shanghai Jiao Tong University | institution | [Primary source](https://arxiv.org/html/2609.33678) | [Original image](https://www.sjtu.edu.cn/resource/assets/img/ico/favicon.png) | <code>logos/swe-game-ea00c5243c24.png</code> |
 | PCGRL | PCGRL authors | brand | [Primary source](https://github.com/amidos2006/gym-pcgrl) | [Original image](https://raw.githubusercontent.com/amidos2006/gym-pcgrl/master/logo.png) | <code>logos/pcgrl-be574dedbd5a.png</code> |
 | PuzzleJAX | New York University · Tandon School of Engineering | institution | [Primary source](https://game.engineering.nyu.edu/about/) | [Original image](https://engineering.nyu.edu/themes/custom/tandon/images/favicon/apple-touch-icon.png) | <code>logos/new-york-university-tandon-school-of-engineering-d82ccba1edc3.png</code> |
@@ -1096,6 +1105,11 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Game Feel | Jalapeño Seed Productions | creator | [Primary source](https://github.com/jalapenoseed/game-feel/blob/43c50c2c1602a70f998d86ffe603b3b367e54a71/LICENSE) | No published project mark | Maintainer name only |
 | Xogot iOS 3D Game Development Skills | rookiegamezstudio (Xogot iOS 3D Skills Contributors) | creator | [Primary source](https://github.com/rookiegamezstudio/xogot-ios-3d-skills/blob/87a32d33433421ae531f12465d53e8dacba6c79a/LICENSE) | No published project mark | Maintainer name only |
 | GameDev Craft | Nemanja Dragun | creator | [Primary source](https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/LICENSE) | No published project mark | Maintainer name only |
+| Unity Game-dev Workflow | Souradeep Nanda (Ghost---Shadow) | creator | [Primary source](https://github.com/Ghost---Shadow/claude-unity-gamedev-workflow/blob/2960c15f4a11aac0a7e4872e696eb55d6be08bd8/LICENSE) | No published project mark | Maintainer name only |
+| Godot Agent Skills (EL4CTEO) | EL4CTEO | creator | [Primary source](https://github.com/EL4CTEO/godot-skills/blob/94f4bc909ae102d491c8e20521fccd480fdff365/LICENSE) | No published project mark | Maintainer name only |
+| PlayDreams Harness | Ohad Barzilay (Civax) | creator | [Primary source](https://github.com/LeanEntropy/playdreams-harness/blob/20be242e8017fd81b0656d8785e7e51a0d86b8c7/NOTICE) | No published project mark | Maintainer name only |
+| Game Juice | Mark Rogers (m4bwav) | creator | [Primary source](https://github.com/m4bwav/game-juice/blob/621db7714f1ea1faa381fbf2e9d5274a0c73f6c6/LICENSE) | No published project mark | Maintainer name only |
+| deslop-game | jvallejodev (jvallejoarguez) | creator | [Primary source](https://github.com/jvallejoarguez/deslop-game/blob/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc/LICENSE) | No published project mark | Maintainer name only |
 | CrazyGames | CrazyGames | brand | [Primary source](https://developer.crazygames.com/) | [Original image](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
 | Epic Games Store | Epic Games / Epic Games Store | brand | [Primary source](https://store.epicgames.com/en-US/distribution) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | GOG | GOG | brand | [Primary source](https://www.gog.com/pressroom/press-kit/) | [Original image](https://www.gog.com/pressroom/wp-content/uploads/2025/06/GOG_LOGO_DARK.png) | <code>logos/gog-e8ee9c8c97d9.png</code> |
@@ -1550,6 +1564,14 @@ Public pinned maintainer repository and license; creator identity only. No logo,
 ### Simwren
 
 Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.
+
+### Susuki
+
+Public pinned maintainer MIT code license; creator identity only. No logo, media, execution or independent results.
+
+### Game Performance Optimization
+
+Public pinned maintainer identity and code license; creator identity only. No logo, media, installation, execution or independent validation.
 
 ### Unreal Engine · Stream the Sun Temple patio
 
@@ -2110,6 +2132,14 @@ Public pinned maintainer repository and license; creator identity only. No logo,
 ### Bonekit
 
 Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.
+
+### Deterministic Pixel Art
+
+Public pinned maintainer identity and code license; creator identity only. No logo, media, installation, execution or independent validation.
+
+### Pixelator
+
+Public pinned maintainer identity and code license; creator identity only. No logo, media, installation, execution or independent validation.
 
 ### PixelLab AI Agent Toolkit
 
@@ -3831,6 +3861,14 @@ Public pinned maintainer repository and license; creator identity only. No logo,
 
 Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.
 
+### Galatea
+
+Public pinned maintainer code license; creator identity only. Third-party model terms separate. No logo, media, installation, execution or independent verification.
+
+### CozyClay
+
+Pinned public maintainer attribution and AGPL code license; creator identity only. No logo, media, installation, execution or independent validation.
+
 ### Blender
 
 Official Blender mirror and API quickstart source. The official organization avatar uses the Blender brand mark.
@@ -5295,6 +5333,18 @@ Public pinned maintainer repository and license; creator identity only. No logo,
 
 Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.
 
+### Godot Agent Harness (SPACE8 LABS)
+
+Public pinned maintainer and code license; creator identity only. No logo, media, execution, installation or independent validation.
+
+### Blind Playtest
+
+Public pinned maintainer and code license; creator identity only. No logo, media, execution, installation or independent validation.
+
+### Auto Game Builder
+
+Public pinned maintainer identity and code license; creator identity only. No logo, media, installation, execution or independent validation.
+
 ### SWE-Game
 
 The paper credits Shanghai Jiao Tong University alongside five other institutions. This mark comes from the university website and identifies one participating institution.
@@ -5478,6 +5528,26 @@ Public pinned maintainer repository and license; creator identity only. No logo,
 ### GameDev Craft
 
 Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.
+
+### Unity Game-dev Workflow
+
+Public pinned maintainer and code license; creator identity only. No logo, media, execution, installation or independent validation.
+
+### Godot Agent Skills (EL4CTEO)
+
+Public pinned maintainer identity and code license; creator identity only. No logo, media, installation, execution or independent validation.
+
+### PlayDreams Harness
+
+Public pinned maintainer identity and code license; creator identity only. No logo, media, installation, execution or independent validation.
+
+### Game Juice
+
+Public pinned maintainer identity and code license; creator identity only. No logo, media, installation, execution or independent validation.
+
+### deslop-game
+
+Public pinned maintainer identity and code license; creator identity only. No logo, media, installation or execution.
 
 ### CrazyGames
 
