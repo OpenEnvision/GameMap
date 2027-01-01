@@ -647,8 +647,11 @@ async function assertHomeDirectoryCounts(tree, path) {
   const allAgents = agents.find(
     (node) => attribute(node, "data-purpose") === "all",
   );
-  const countIn = (node, predicate) =>
-    Number(textContent(elements(node).find(predicate)).trim());
+  const countIn = (node, predicate) => {
+    const value = textContent(elements(node).find(predicate)).trim();
+    assert.match(value, /^(?:\d+|\d{1,3}(?:,\d{3})+)$/u);
+    return Number(value.replaceAll(",", ""));
+  };
   const strong = (node) => node.tagName === "strong";
   const allResourcesCount = countIn(allResources, strong);
   const expected = new Map([

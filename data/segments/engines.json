@@ -2297,5 +2297,266 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "reify-agent-engine",
+    "name": "Reify",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "C++23 agent-oriented virtual game engine with structured ABI, replay and verification gates.",
+    "detail": "Author reports 19/19 cross-ISA hash checks and native Linux/macOS runtime measurements; not independently replicated or proof of all simulation/render determinism. Exact CI 52827270094 six jobs passed Linux/macOS, sanitizers, lint and modular SDK; workflow explicitly relaxes timing gates on shared GPU-less runners, Vulkan compilation not full GPU validation. SHA-256 receipt is a digest, not signature or authenticity proof. Dual MIT/Apache-2.0 code; dependencies/assets separate. No engine, native package, audio, game, models or service run/download.",
+    "url": "https://github.com/reify-engine/reify",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/reify-engine/reify/tree/04b4fc81460872ab4069686f3a8661bb3900a927"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/reify-engine/reify/blob/04b4fc81460872ab4069686f3a8661bb3900a927/LICENSE-MIT"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/reify-engine/reify/blob/04b4fc81460872ab4069686f3a8661bb3900a927/README.md"
+      },
+      {
+        "label": "Pinned LICENSE-APACHE",
+        "url": "https://github.com/reify-engine/reify/blob/04b4fc81460872ab4069686f3a8661bb3900a927/LICENSE-APACHE"
+      },
+      {
+        "label": "Pinned ci.yml",
+        "url": "https://github.com/reify-engine/reify/blob/04b4fc81460872ab4069686f3a8661bb3900a927/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/reify-engine/reify/actions/runs/52827270094"
+      }
+    ],
+    "tags": [
+      "Agent engine",
+      "Deterministic replay",
+      "Verification receipts"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "runback-agent-engine",
+    "name": "Runback",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "JavaScript beta game engine with agent CLI for replay, branching and bounded playtest exploration.",
+    "detail": "Author v0.1.0-beta documents deterministic replay, search for winning input sequences and stored tests, not a general solvability oracle. CLI routes check/play/explore and returns failure when result.ok is false. Author first three examples found by explorer; other examples needed intermediate goals or scripted input. Windows/web author-tested only in Edge; Mac/Linux launch stand-in, mobile projects structure-only, unsigned. Exact push CI zero; author one laptop workload exceeds 16.7ms budget on dense objects, not universal performance. MIT code; dependencies/game assets separate. No runtime, games, native packages, audio or media.",
+    "url": "https://github.com/tgakathunderr/runback",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/tgakathunderr/runback/tree/0bf48fecfe733cfcd734588673d17b34e6e66ac4"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/package.json"
+      },
+      {
+        "label": "Pinned runback.js",
+        "url": "https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/bin/runback.js"
+      },
+      {
+        "label": "Pinned cli.js",
+        "url": "https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/src/node/cli.js"
+      }
+    ],
+    "tags": [
+      "Agent engine",
+      "Replay",
+      "Gameplay testing"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "overclock-js-cookiebubba",
+    "name": "Overclock.js",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A Three.js WebGPU engine with selective game modules and shared virtual-world state.",
+    "detail": "Pinned shared-water module separates shared virtual surface/flow state from local foam and appearance, with separate state-change handling; this is scoped synchronization, not whole-game deterministic parity. Author documents browser and room-host modules, the game supplies objectives/rules. WebGPU desktop keyboard/mouse requirement, flickering grass and compatibility limits are disclosed; bundled dependencies mean a clean install is not a verified equivalent. MIT engine, bundled third-party notices include separate library and preview-image terms. No exact-head push CI returned; no browser, multiplayer connection, game, assets, media or install tested.",
+    "url": "https://github.com/Cookiebubba/Overclock.js",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Cookiebubba/Overclock.js/tree/e2c84df5ef2264b46ee386291780b9ebbe94620a"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Cookiebubba/Overclock.js/blob/e2c84df5ef2264b46ee386291780b9ebbe94620a/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Cookiebubba/Overclock.js/blob/e2c84df5ef2264b46ee386291780b9ebbe94620a/README.md"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/Cookiebubba/Overclock.js/blob/e2c84df5ef2264b46ee386291780b9ebbe94620a/engine/src/water/shared.js"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/Cookiebubba/Overclock.js/blob/e2c84df5ef2264b46ee386291780b9ebbe94620a/THIRD_PARTY.md"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "WebGPU",
+      "Game engine"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "systole-agent-engine",
+    "name": "Systole",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-oriented experimental Blood engine with JSON scenes, stepping and snapshot workflows.",
+    "detail": "Authors document separate trusted compiled game and engine programs, JSON entity state, tick/step/rewind/replay and render-on-demand. Pinned frames.py measures local request times and draws cached first-scene descriptions in a separate benchmark, not normal gameplay FPS; test program outputs and source-reviewed methods are not independent runtime evidence. Author reports real gameplay on an M2 Pro Mac and one Linux PC; Windows headless tests only, Chromium automation plus one Linux Chrome game, no Firefox/Safari. Pre-alpha Blood and changing APIs; no untrusted-code isolation claim. MIT source with separate bgpu/bbox3d/Box2D and OFL font notices. No exact-head push CI returned; no native, examples, audio or assets run or fetched.",
+    "url": "https://github.com/gensprite-org/systole",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/gensprite-org/systole/tree/621523a81e51e6d31d1a1f080c1e72122bca181e"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/gensprite-org/systole/blob/621523a81e51e6d31d1a1f080c1e72122bca181e/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/gensprite-org/systole/blob/621523a81e51e6d31d1a1f080c1e72122bca181e/README.md"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/gensprite-org/systole/blob/621523a81e51e6d31d1a1f080c1e72122bca181e/DESIGN.md"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/gensprite-org/systole/blob/621523a81e51e6d31d1a1f080c1e72122bca181e/systole/tests/frames.py"
+      }
+    ],
+    "tags": [
+      "Blood",
+      "JSON scenes",
+      "Replay"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "dango-engine-changmenc",
+    "name": "Dango Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-oriented Three.js/Rapier game framework with retained tests and browser export verification.",
+    "detail": "Author benchmark compares four selected one-run pairs: tokens 452,520 to 317,930 and production time 3,026 to 1,375s; includes engine changes and reuses art, excludes engine development; a failed platformer rerun lowers savings to about 22%, one arena only 17% and more calls. Historical 4,007 to 369 draw calls toggles batching and recording together, raw timing traces unavailable; 500-block slow CPU example drops 137 to 124 FPS. Static frame agreement is not motion parity. Pinned test/many.test.js specifies batching regressions and explicit exceptions; exact CI 52799476652 light only. MIT source, third-party rights independent. No browser, games, screenshots, benchmark runtime or model calls.",
+    "url": "https://github.com/ChangmenC/dango-engine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ChangmenC/dango-engine/tree/da84e012a927b67039a0248096f137d86cabcb0e"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/README.md"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/docs/benchmarks.md"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/test/many.test.js"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/ChangmenC/dango-engine/actions/runs/52799476652"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/ChangmenC/dango-engine/actions/runs/52799463234"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/ChangmenC/dango-engine/actions/runs/52797577074"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "Rapier",
+      "Playtest verification"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
   }
 ]

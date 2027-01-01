@@ -83814,5 +83814,971 @@
         "Author experiments/reports only; no independent reproduction."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2612-43824",
+    "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
+    "description": "A native Blender benchmark for checking agent-produced geometry, animation and preservation of untouched scene components.",
+    "authors": "Tianfei Ren, Minhao Jing, Haodong Li, Yiran Zhu, Zhen Fang, Bo Zhao, Xiuyang Wu, Chenxi Sun, Hai Huang, Yan Feng, Hengyi Wang, Xinge Peng, Yongxuan Lv, Ruibing Wang, Yuzhu Wang, Yao Zhang, Lin Chen, Zehui Chen, Jie Huang, Feng Zhao",
+    "year": 2026,
+    "publication": "arXiv v1, 27 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "3D asset QA",
+      "Native editor verification",
+      "Animation"
+    ],
+    "url": "https://arxiv.org/abs/2612.43824v1",
+    "arxivId": "2612.43824",
+    "pdfUrl": "https://arxiv.org/pdf/2612.43824v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.43824v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.43824v1"
+      }
+    ],
+    "classification": "Authors evaluate 67 tasks derived from 61 reference sets: 17 Build, 22 Animate and 28 Revise, with 505 checks (487 deterministic and 18 visual form checks). The best reported aggregate is 81.4%, but fully solved tasks are only 49.3%. Fallback semantic binding, one visual judge and different coding harnesses limit comparability; the human binding audit covers only 34 cases. Pinned verifier/run.py actually invokes a bpy worker and resolves explicit names/globs before fixed-denominator scoring. No exact-head push workflow runs were returned. Geometry and kinematics checks are not production art quality or gameplay evaluation. MIT software; starter scenes CC0 per author, reference sheets separately attributed. No task assets, model, media, evaluation or native execution.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "nopnor/BlenderWorks",
+          "license": {
+            "name": "MIT",
+            "status": "open-source",
+            "url": "https://github.com/nopnor/BlenderWorks/blob/5c0fec74443c94a9287633f8baacaf39375701a0/LICENSE"
+          },
+          "url": "https://github.com/nopnor/BlenderWorks"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://nopnor.github.io/BlenderWorks/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.43824v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.43824v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author project page (metadata only)",
+          "url": "https://nopnor.github.io/BlenderWorks/"
+        },
+        {
+          "label": "Author repository exact commit",
+          "url": "https://github.com/nopnor/BlenderWorks/tree/5c0fec74443c94a9287633f8baacaf39375701a0"
+        },
+        {
+          "label": "Exact source license",
+          "url": "https://github.com/nopnor/BlenderWorks/blob/5c0fec74443c94a9287633f8baacaf39375701a0/LICENSE"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/nopnor/BlenderWorks/blob/5c0fec74443c94a9287633f8baacaf39375701a0/README.md"
+        },
+        {
+          "label": "Pinned generic evaluation runner source",
+          "url": "https://github.com/nopnor/BlenderWorks/blob/5c0fec74443c94a9287633f8baacaf39375701a0/verifier/run.py"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights are separate.",
+        "Authors evaluate 67 tasks derived from 61 reference sets: 17 Build, 22 Animate and 28 Revise, with 505 checks (487 deterministic and 18 visual form checks). The best reported aggregate is 81.4%, but fully solved tasks are only 49.3%. Fallback semantic binding, one visual judge and different coding harnesses limit comparability; the human binding audit covers only 34 cases. Pinned verifier/run.py actually invokes a bpy worker and resolves explicit names/globs before fixed-denominator scoring. No exact-head push workflow runs were returned. Geometry and kinematics checks are not production art quality or gameplay evaluation. MIT software; starter scenes CC0 per author, reference sheets separately attributed. No task assets, model, media, evaluation or native execution.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-43194",
+    "title": "MoMoBench: Benchmarking Agentic 3D Modeling and Motion",
+    "description": "A deliverable-focused benchmark for native animated Blender scenes and temporal defects.",
+    "authors": "Xiaowen Yang, Xiangkun Hu, Zhengfan Wu",
+    "year": 2026,
+    "publication": "arXiv v1, 22 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Blender",
+      "Rigged animation QA",
+      "Agent benchmark"
+    ],
+    "url": "https://arxiv.org/abs/2612.43194v1",
+    "arxivId": "2612.43194",
+    "pdfUrl": "https://arxiv.org/pdf/2612.43194v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.43194v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.43194v1"
+      }
+    ],
+    "classification": "Authors report 303 briefs, 101 classes, 14,064 criteria and 15 defect probes. Across 4,545 deliveries from 15 models, 70.7% fail at least one check; this is a benchmark-specific fraction, not a studio defect rate. Authors' human calibration uses 5,292 votes with 81.8% agreement and .911 ROC-AUC against consensus, not 5,292 people. Sequential timeline evaluation is useful but weighted probes, repeated votes from a single judge and harness differences constrain interpretation. Pinned scripts/run_eval.py mounts inputs read-only but requires judge API environment variables, defaults to an unpinned latest container tag and iterates available submission folders unless explicitly selected; missing submissions are not necessarily evaluated. No exact-head push workflow runs returned. Apache-2.0 source; dataset, generated deliveries and third-party asset rights separate. No game, model, assets or evaluation run.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "ernie-research/MoMoBench",
+          "license": {
+            "name": "Apache-2.0",
+            "status": "open-source",
+            "url": "https://github.com/ernie-research/MoMoBench/blob/ab33e7ef9282bb572f59218736d7a8968ddfa506/LICENSE"
+          },
+          "url": "https://github.com/ernie-research/MoMoBench"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://ernie-research.github.io/MoMoBench/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.43194v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.43194v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author project page (metadata only)",
+          "url": "https://ernie-research.github.io/MoMoBench/"
+        },
+        {
+          "label": "Author repository exact commit",
+          "url": "https://github.com/ernie-research/MoMoBench/tree/ab33e7ef9282bb572f59218736d7a8968ddfa506"
+        },
+        {
+          "label": "Exact source license",
+          "url": "https://github.com/ernie-research/MoMoBench/blob/ab33e7ef9282bb572f59218736d7a8968ddfa506/LICENSE"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/ernie-research/MoMoBench/blob/ab33e7ef9282bb572f59218736d7a8968ddfa506/README.md"
+        },
+        {
+          "label": "Pinned generic evaluation runner source",
+          "url": "https://github.com/ernie-research/MoMoBench/blob/ab33e7ef9282bb572f59218736d7a8968ddfa506/scripts/run_eval.py"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights are separate.",
+        "Authors report 303 briefs, 101 classes, 14,064 criteria and 15 defect probes. Across 4,545 deliveries from 15 models, 70.7% fail at least one check; this is a benchmark-specific fraction, not a studio defect rate. Authors' human calibration uses 5,292 votes with 81.8% agreement and .911 ROC-AUC against consensus, not 5,292 people. Sequential timeline evaluation is useful but weighted probes, repeated votes from a single judge and harness differences constrain interpretation. Pinned scripts/run_eval.py mounts inputs read-only but requires judge API environment variables, defaults to an unpinned latest container tag and iterates available submission folders unless explicitly selected; missing submissions are not necessarily evaluated. No exact-head push workflow runs returned. Apache-2.0 source; dataset, generated deliveries and third-party asset rights separate. No game, model, assets or evaluation run.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-46813",
+    "title": "Proxyboros: Motion-Faithful Dynamic Self-Intersection Repair for Rigged Mesh Animations",
+    "description": "Offline mesh-to-rig repair for reducing self-intersection while retaining motion.",
+    "authors": "Bangzhen Liu, Yuxin Yao, Dapeng Oliver Wu, Junhui Hou",
+    "year": 2026,
+    "publication": "arXiv v1, 28 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Mesh self-intersection",
+      "Skeletal motion repair",
+      "Animation QA"
+    ],
+    "url": "https://arxiv.org/abs/2612.46813v1",
+    "arxivId": "2612.46813",
+    "pdfUrl": "https://arxiv.org/pdf/2612.46813v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.46813v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.46813v1"
+      }
+    ],
+    "classification": "Authors alternate geometry proposals with temporal spline-constrained pose changes. Table 1 PoseShield benchmark penetration-volume reduction is 94.64% versus 94.24% ISIR, but intersection-free ratio 89.73% is lower than skeleton-fitting variants (91.72%, 92.42%). Thirty additional non-SMPL animations span 17–177 frames. Author runtime is 2.09 seconds/frame under their 90-frame setup, compared with faster ISIR at 1.53, not interactive. Rig expressiveness, residual intersections and metric voxelization limit repairs. Repository has a custom MIT + NO CLAUDE license explicitly excluding certain parties, not OSI MIT; no reuse recommendation. Third-party model/data and CUDA extension terms separate. No source execution, dependency, asset or motion retrieval; paper/readme/license metadata only.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "Bang2hen1iu/Proxyboros",
+          "license": {
+            "name": "MIT + NO CLAUDE (MITNC-1.0)",
+            "status": "restricted",
+            "url": "https://github.com/Bang2hen1iu/Proxyboros/blob/e81122dc0651875b853d9bbe4bde9e776aec71f0/LICENSE"
+          },
+          "url": "https://github.com/Bang2hen1iu/Proxyboros"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://bang2hen1iu.github.io/Proxyboros/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.46813v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.46813v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        {
+          "label": "Author project page (metadata only)",
+          "url": "https://bang2hen1iu.github.io/Proxyboros/"
+        },
+        {
+          "label": "Author repository exact commit",
+          "url": "https://github.com/Bang2hen1iu/Proxyboros/tree/e81122dc0651875b853d9bbe4bde9e776aec71f0"
+        },
+        {
+          "label": "Exact source license",
+          "url": "https://github.com/Bang2hen1iu/Proxyboros/blob/e81122dc0651875b853d9bbe4bde9e776aec71f0/LICENSE"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/Bang2hen1iu/Proxyboros/blob/e81122dc0651875b853d9bbe4bde9e776aec71f0/README.md"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY-NC-SA 4.0. Software, data, models, media and third-party asset rights are separate.",
+        "Authors alternate geometry proposals with temporal spline-constrained pose changes. Table 1 PoseShield benchmark penetration-volume reduction is 94.64% versus 94.24% ISIR, but intersection-free ratio 89.73% is lower than skeleton-fitting variants (91.72%, 92.42%). Thirty additional non-SMPL animations span 17–177 frames. Author runtime is 2.09 seconds/frame under their 90-frame setup, compared with faster ISIR at 1.53, not interactive. Rig expressiveness, residual intersections and metric voxelization limit repairs. Repository has a custom MIT + NO CLAUDE license explicitly excluding certain parties, not OSI MIT; no reuse recommendation. Third-party model/data and CUDA extension terms separate. No source execution, dependency, asset or motion retrieval; paper/readme/license metadata only.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-46643",
+    "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+    "description": "A specification-first multi-agent workflow with sampled visual and motion review of persistent 3D worlds.",
+    "authors": "Zhengyuan Lin, Xiaojie Xu, Zhen Li, Yufei Zheng, Runyi Li, Yonghao Yu, Gongxuan Wang, Zian Meng, Yuanyang Yin, Chuanhao Li, Kaipeng Zhang",
+    "year": 2026,
+    "publication": "arXiv v1, 29 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "build",
+      "test"
+    ],
+    "topics": [
+      "World specifications",
+      "Multi-agent scene authoring",
+      "Visual review"
+    ],
+    "url": "https://arxiv.org/abs/2612.46643v1",
+    "arxivId": "2612.46643",
+    "pdfUrl": "https://arxiv.org/pdf/2612.46643v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.46643v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.46643v1"
+      }
+    ],
+    "classification": "The author planner produces a shared world specification and separates building, review and supervision with revision records. Table 3's two exemplar worlds miss all three blind targets: mean visual .539/.616 versus .70, lower-quarter .440/.554 versus .60, motion .524/.566 versus .80. Reported zero contact violations applies only to sampled author audits; three impact frames are excluded from the main backface ratio. Limited direct comparison and substantial author production time do not establish general game quality or reproducible runtime. Project describes limited browser previews; no independently verified implementation repository. No preview, assets, models, services or engine run.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://zylinh.github.io/VividWorld/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.46643v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.46643v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author project page (metadata only)",
+          "url": "https://zylinh.github.io/VividWorld/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights are separate.",
+        "The author planner produces a shared world specification and separates building, review and supervision with revision records. Table 3's two exemplar worlds miss all three blind targets: mean visual .539/.616 versus .70, lower-quarter .440/.554 versus .60, motion .524/.566 versus .80. Reported zero contact violations applies only to sampled author audits; three impact frames are excluded from the main backface ratio. Limited direct comparison and substantial author production time do not establish general game quality or reproducible runtime. Project describes limited browser previews; no independently verified implementation repository. No preview, assets, models, services or engine run.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-42598",
+    "title": "Hybrid Mesh and Gaussian Representations for Efficient Rendering of Radiance Fields",
+    "description": "A hybrid representation using textured meshes and sparse Gaussian splats for view synthesis.",
+    "authors": "Victor Rong, Nicholas Milef, Yang Zhou, Frank Yang, Sanchit Garg, Dario Seyb, Todd Keeler, Carl Marshall",
+    "year": 2026,
+    "publication": "arXiv v1, 26 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "runtime",
+    "roles": [
+      "runtime",
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Hybrid rendering",
+      "Mesh and splats",
+      "Scene representation"
+    ],
+    "url": "https://arxiv.org/abs/2612.42598v1",
+    "arxivId": "2612.42598",
+    "pdfUrl": "https://arxiv.org/pdf/2612.42598v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.42598v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.42598v1"
+      }
+    ],
+    "classification": "Authors compare three scene benchmarks; Table 1 Mip-NeRF360 hybrid 27.17 PSNR with 616K splats versus MiniSplatting2 27.48 at the same count and 3DGS 27.50 at 2,731K. The 10K ablation full model reaches 23.51 PSNR; removal of mesh falls to 22.68, but removing occlusion regularization improves photometric scores to 23.59 while degrading intended geometric behavior. Texture resolution and geometry failures remain; radiance appearance is not automatically relightable material or game-engine performance. No author source release independently verified; no scene/assets/data or render run.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.42598v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.42598v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0. Software, data, models, media and third-party asset rights are separate.",
+        "Authors compare three scene benchmarks; Table 1 Mip-NeRF360 hybrid 27.17 PSNR with 616K splats versus MiniSplatting2 27.48 at the same count and 3DGS 27.50 at 2,731K. The 10K ablation full model reaches 23.51 PSNR; removal of mesh falls to 22.68, but removing occlusion regularization improves photometric scores to 23.59 while degrading intended geometric behavior. Texture resolution and geometry failures remain; radiance appearance is not automatically relightable material or game-engine performance. No author source release independently verified; no scene/assets/data or render run.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-46439",
+    "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation",
+    "description": "Text-conditioned local velocity generation for synthetic crowd animation scenes.",
+    "authors": "Ziyi Chang, Julien Pettre",
+    "year": 2026,
+    "publication": "arXiv v1, 29 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Virtual crowd animation",
+      "Text-conditioned motion",
+      "Procedural animation"
+    ],
+    "url": "https://arxiv.org/abs/2612.46439v1",
+    "arxivId": "2612.46439",
+    "pdfUrl": "https://arxiv.org/pdf/2612.46439v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.46439v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.46439v1"
+      }
+    ],
+    "classification": "Authors use Text-Crowd's official 60/20/20 split with zero to five obstacles and one to three groups. Table 1 average trajectory deviation 1.888 versus 2.010 adapted LIIF and 4.060 FieldDiffusion; strict success .9750 versus .9739 and .9360. These are synthetic virtual route metrics on a fixed 2D field with shared simulator and seeds; groups predicted separately and downstream handles interaction. Not animation pose fidelity, crowd safety or real-world validation. No official author implementation release independently verified. No dataset, trajectories, models or execution.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.46439v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.46439v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights are separate.",
+        "Authors use Text-Crowd's official 60/20/20 split with zero to five obstacles and one to three groups. Table 1 average trajectory deviation 1.888 versus 2.010 adapted LIIF and 4.060 FieldDiffusion; strict success .9750 versus .9739 and .9360. These are synthetic virtual route metrics on a fixed 2D field with shared simulator and seeds; groups predicted separately and downstream handles interaction. Not animation pose fidelity, crowd safety or real-world validation. No official author implementation release independently verified. No dataset, trajectories, models or execution.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-42270",
+    "title": "DisCoMesh: Efficient and Flexible Artist Mesh Generation via Sparse Computation powered Discrete Diffusion",
+    "description": "Parallel discrete generation and selective regeneration of semantic mesh parts.",
+    "authors": "Kaixu Chen, Xinyu Lian, Weipeng Zhong, Li Luo, Bo Dai, Feng Zhao, Zhaoyang Lyu",
+    "year": 2026,
+    "publication": "arXiv v1, 25 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Editable meshes",
+      "Part-level generation",
+      "Asset geometry QA"
+    ],
+    "url": "https://arxiv.org/abs/2612.42270v1",
+    "arxivId": "2612.42270",
+    "pdfUrl": "https://arxiv.org/pdf/2612.42270v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.42270v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.42270v1"
+      }
+    ],
+    "classification": "Authors compare eight shape-conditioned baselines on artist and dense mesh sets, and conduct ablations on 200 held-out shapes. Table 4 seam vertex distance falls from .0048 with both components removed to .0021 full model; nonzero distance is not guaranteed watertightness. Their selective editing depends on a supplied part, bounding box and separate reference geometry generator; preservation of unedited geometry is not proof of texture, UV, rig, collision or game-engine readiness. Single A800 inference comparisons are author experiments. Project linked by paper was not accessible in direct metadata review; no independently verified public implementation. No meshes, weights, videos, services or runtime retrieved.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://moondok.github.io/research/projects/DisCoMesh/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.42270v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.42270v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author project linked by paper or source",
+          "url": "https://moondok.github.io/research/projects/DisCoMesh/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights are separate.",
+        "Authors compare eight shape-conditioned baselines on artist and dense mesh sets, and conduct ablations on 200 held-out shapes. Table 4 seam vertex distance falls from .0048 with both components removed to .0021 full model; nonzero distance is not guaranteed watertightness. Their selective editing depends on a supplied part, bounding box and separate reference geometry generator; preservation of unedited geometry is not proof of texture, UV, rig, collision or game-engine readiness. Single A800 inference comparisons are author experiments. Project linked by paper was not accessible in direct metadata review; no independently verified public implementation. No meshes, weights, videos, services or runtime retrieved.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-43142",
+    "title": "LaRenderer: Latent-Space Rendering for Physically-Based Scene Representation",
+    "description": "A scene-latent and camera-decoder approach to generalizable global illumination.",
+    "authors": "Sicheng Zhou, Qingcheng Zhao, Ruofan Liang, Alec Jacobson",
+    "year": 2026,
+    "publication": "arXiv v1, 27 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "runtime",
+    "roles": [
+      "runtime",
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Neural rendering",
+      "Global illumination",
+      "Physically based scenes"
+    ],
+    "url": "https://arxiv.org/abs/2612.43142v1",
+    "arxivId": "2612.43142",
+    "pdfUrl": "https://arxiv.org/pdf/2612.43142v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.43142v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.43142v1"
+      }
+    ],
+    "classification": "Authors encode static bounded scenes into sparse voxel latents and decode views from cached scene context. Table 3 distilled one-step camera decoder is 0.11 seconds with 21.04 PSNR versus 1.11 seconds and 19.91 for five-step teacher; these are decoder timings, not full interactive frame time. Table 4 caustic quality falls from 22.53 PSNR at 1024 cubed input voxels to 11.81 at 256 cubed zero-shot. Finite latent resolution limits detail and training assumes room-scale static scenes, not arbitrary animated outdoor scenes. Manuscript describes 660K scene collection and future public release but data availability is not independently established. No author implementation found, no assets, data, models or rendering executed.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.43142v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.43142v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights are separate.",
+        "Authors encode static bounded scenes into sparse voxel latents and decode views from cached scene context. Table 3 distilled one-step camera decoder is 0.11 seconds with 21.04 PSNR versus 1.11 seconds and 19.91 for five-step teacher; these are decoder timings, not full interactive frame time. Table 4 caustic quality falls from 22.53 PSNR at 1024 cubed input voxels to 11.81 at 256 cubed zero-shot. Finite latent resolution limits detail and training assumes room-scale static scenes, not arbitrary animated outdoor scenes. Manuscript describes 660K scene collection and future public release but data availability is not independently established. No author implementation found, no assets, data, models or rendering executed.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-41484",
+    "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
+    "description": "Pretrained visual features for kernel-based spatiotemporal denoising of rendered radiance.",
+    "authors": "Vaibhav Vavilala, D. A. Forsyth",
+    "year": 2026,
+    "publication": "arXiv v1, 24 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "runtime",
+    "roles": [
+      "runtime",
+      "model"
+    ],
+    "topics": [
+      "Monte Carlo denoising",
+      "Rendering performance",
+      "Temporal consistency"
+    ],
+    "url": "https://arxiv.org/abs/2612.41484v1",
+    "arxivId": "2612.41484",
+    "pdfUrl": "https://arxiv.org/pdf/2612.41484v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.41484v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.41484v1"
+      }
+    ],
+    "classification": "Authors report all 1–512 spp PSNR improvements over OIDN and OptiX on 39 Mitsuba scenes for the full offline model. Their default window uses three future frames; the causal interactive variant costs 56 ms/frame and trails OIDN at 1–4 spp on Mitsuba, so it does not imply 60 fps in a game. RenderMan cross-frame method still leads at 32 spp; high-spp training noise synthesized and most scaling points use a single seed. Render-plus-denoise time savings are quality-target and scene dependent. Paper says code, models and evaluation will be linked; direct project metadata was inaccessible and release not independently confirmed. No model, scenes, video or render execution.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://deyes-denoise.pages.dev/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.41484v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.41484v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "Author project linked by paper or source",
+          "url": "https://deyes-denoise.pages.dev/"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0. Software, data, models, media and third-party asset rights are separate.",
+        "Authors report all 1–512 spp PSNR improvements over OIDN and OptiX on 39 Mitsuba scenes for the full offline model. Their default window uses three future frames; the causal interactive variant costs 56 ms/frame and trails OIDN at 1–4 spp on Mitsuba, so it does not imply 60 fps in a game. RenderMan cross-frame method still leads at 32 spp; high-spp training noise synthesized and most scaling points use a single seed. Render-plus-denoise time savings are quality-target and scene dependent. Paper says code, models and evaluation will be linked; direct project metadata was inaccessible and release not independently confirmed. No model, scenes, video or render execution.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-46211",
+    "title": "StrokeForm: Semantic Co-Speech Gesture Generation with Kinematically Grounded Motion Tokens",
+    "description": "Editable motion-token anchors for semantic gesture animation of virtual characters.",
+    "authors": "Jingchuan Hu, Hongyun Yu, Gaige Wang, Jianchuan Chen, Zhiwen Chen, Chengfei Lv",
+    "year": 2026,
+    "publication": "arXiv v1, 29 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "NPC gestures",
+      "Motion tokens",
+      "Semantic animation control"
+    ],
+    "url": "https://arxiv.org/abs/2612.46211v1",
+    "arxivId": "2612.46211",
+    "pdfUrl": "https://arxiv.org/pdf/2612.46211v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.46211v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.46211v1"
+      }
+    ],
+    "classification": "Authors evaluate 1,144/92/225 BEAT2 train/validation/test clips; all 25 speakers overlap across splits, not unseen-speaker evaluation. VQ planning improves semantic .25 to .40 and speech matching .16 to .25, but FGD worsens .421 to .588 for all speakers and realism Elo falls 967 to 934 (difference interval includes zero). Only 68% of 3,599 test events compile; reference form success 44.2% on retained subset and edits 33.8%, not all events. Human edit ratings concern 12 events and 20 participants, a different measure. No public author implementation independently verified; direct project metadata inaccessible. Virtual NPC animation research, not runtime latency or identity inference. No speech, audiovisual data, human assets, models or execution.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://pixelai-team.github.io/TaoGesture/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.46211v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.46211v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author project linked by paper or source",
+          "url": "https://pixelai-team.github.io/TaoGesture/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights are separate.",
+        "Authors evaluate 1,144/92/225 BEAT2 train/validation/test clips; all 25 speakers overlap across splits, not unseen-speaker evaluation. VQ planning improves semantic .25 to .40 and speech matching .16 to .25, but FGD worsens .421 to .588 for all speakers and realism Elo falls 967 to 934 (difference interval includes zero). Only 68% of 3,599 test events compile; reference form success 44.2% on retained subset and edits 33.8%, not all events. Human edit ratings concern 12 events and 20 participants, a different measure. No public author implementation independently verified; direct project metadata inaccessible. Virtual NPC animation research, not runtime latency or identity inference. No speech, audiovisual data, human assets, models or execution.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-42543",
+    "title": "FudeScript: A Drawing Language for AI Agents with Programmable and Shareable Brushes",
+    "description": "A programmable drawing interpreter for inspectable, editable brush recipes.",
+    "authors": "Ko Fujimura",
+    "year": 2026,
+    "publication": "arXiv v1, 26 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "design"
+    ],
+    "topics": [
+      "Procedural 2D art",
+      "Agent authoring",
+      "Reproducible asset recipes"
+    ],
+    "url": "https://arxiv.org/abs/2612.42543v1",
+    "arxivId": "2612.42543",
+    "pdfUrl": "https://arxiv.org/pdf/2612.42543v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.42543v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.42543v1"
+      }
+    ],
+    "classification": "Author tests 23 original agent programs: 23/23 identical Node redraws, 22/23 Chrome, with one difference on 23 pixels by at most one level. This is not universal determinism; library size can negate WebP savings (9/23), redraw 0.1–4.3 seconds, single computer and no comparison to other drawing languages. Code is not proof of authorship. In one four-agent rehearsal two agents shared brushes; no causal quality evaluation. Pinned src/script.ts actually parses a restricted AST with step/depth/point bounds, but browser main-thread execution and no general security audit prevent treating it as a sandbox guarantee. Root MIT, author CC0 claim limited to their generated published pictures/brushes, external content rights separate. No exact-head push CI returned. No agent services, brush programs, portraits, image/data or runtime accessed.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "kofujimura/fudescript",
+          "license": {
+            "name": "MIT",
+            "status": "open-source",
+            "url": "https://github.com/kofujimura/fudescript/blob/12a332e54a8d7944b568f2f4d20fc496c707e356/LICENSE"
+          },
+          "url": "https://github.com/kofujimura/fudescript"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://fudescript.agentsdraw.com/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.42543v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.42543v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "Author project linked by paper or source",
+          "url": "https://fudescript.agentsdraw.com/"
+        },
+        {
+          "label": "Author repository exact commit",
+          "url": "https://github.com/kofujimura/fudescript/tree/12a332e54a8d7944b568f2f4d20fc496c707e356"
+        },
+        {
+          "label": "Exact source license",
+          "url": "https://github.com/kofujimura/fudescript/blob/12a332e54a8d7944b568f2f4d20fc496c707e356/LICENSE"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/kofujimura/fudescript/blob/12a332e54a8d7944b568f2f4d20fc496c707e356/README.md"
+        },
+        {
+          "label": "Pinned generic code",
+          "url": "https://github.com/kofujimura/fudescript/blob/12a332e54a8d7944b568f2f4d20fc496c707e356/src/script.ts"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0. Software, data, models, media and third-party asset rights are separate.",
+        "Author tests 23 original agent programs: 23/23 identical Node redraws, 22/23 Chrome, with one difference on 23 pixels by at most one level. This is not universal determinism; library size can negate WebP savings (9/23), redraw 0.1–4.3 seconds, single computer and no comparison to other drawing languages. Code is not proof of authorship. In one four-agent rehearsal two agents shared brushes; no causal quality evaluation. Pinned src/script.ts actually parses a restricted AST with step/depth/point bounds, but browser main-thread execution and no general security audit prevent treating it as a sandbox guarantee. Root MIT, author CC0 claim limited to their generated published pictures/brushes, external content rights separate. No exact-head push CI returned. No agent services, brush programs, portraits, image/data or runtime accessed.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-45087",
+    "title": "TriDO: Learning Neural Deformable Optimizers in Seconds",
+    "description": "Learning a small history-aware mesh optimizer for virtual deformable and cloth simulation.",
+    "authors": "Bangzhe Huang, Ziming Liu",
+    "year": 2026,
+    "publication": "arXiv v1, 28 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "runtime",
+    "roles": [
+      "runtime",
+      "model"
+    ],
+    "topics": [
+      "Deformable simulation",
+      "Cloth animation",
+      "Numerical verification"
+    ],
+    "url": "https://arxiv.org/abs/2612.45087v1",
+    "arxivId": "2612.45087",
+    "pdfUrl": "https://arxiv.org/pdf/2612.45087v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.45087v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.45087v1"
+      }
+    ],
+    "classification": "Authors evaluate 14 of 15 NeDO scenes; with common 50K-step budget and history 3, RMSE 44.52 versus 66.89 mm, lower on 10/14. The 5K setup's 32.12 s A100 training loop excludes setup and final checkpoint; README reports 55.74 s process, schedule tuned on some scenes, only one seed. 5K vs 500K mean 61.18 vs 93.09 mm substantially influenced by one drift case; half-budget 50K TriDO only completes 13/14 and figure omits that mean. Pinned evaluate.py checks complete metadata, finite matching positions and reference steps/times, initial state, excludes first frame; this is numerical trajectory error not true game FPS or bitwise parity. Apache-2.0 source with NOTICE for NeDO/Newton; full benchmark data absent; third-party body/garment rights separate. Exact-head push CI empty; no model/weights, assets, data or execution.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "MetaCircleAI/TriDO",
+          "license": {
+            "name": "Apache-2.0",
+            "status": "open-source",
+            "url": "https://github.com/MetaCircleAI/TriDO/blob/97ab50f4faf3533dc0f6421e4e62772e32d3410c/LICENSE"
+          },
+          "url": "https://github.com/MetaCircleAI/TriDO"
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.45087v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.45087v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author repository exact commit",
+          "url": "https://github.com/MetaCircleAI/TriDO/tree/97ab50f4faf3533dc0f6421e4e62772e32d3410c"
+        },
+        {
+          "label": "Exact source license",
+          "url": "https://github.com/MetaCircleAI/TriDO/blob/97ab50f4faf3533dc0f6421e4e62772e32d3410c/LICENSE"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/MetaCircleAI/TriDO/blob/97ab50f4faf3533dc0f6421e4e62772e32d3410c/README.md"
+        },
+        {
+          "label": "Pinned generic code",
+          "url": "https://github.com/MetaCircleAI/TriDO/blob/97ab50f4faf3533dc0f6421e4e62772e32d3410c/evaluate.py"
+        },
+        {
+          "label": "Pinned third-party notices",
+          "url": "https://github.com/MetaCircleAI/TriDO/blob/97ab50f4faf3533dc0f6421e4e62772e32d3410c/NOTICE"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights are separate.",
+        "Authors evaluate 14 of 15 NeDO scenes; with common 50K-step budget and history 3, RMSE 44.52 versus 66.89 mm, lower on 10/14. The 5K setup's 32.12 s A100 training loop excludes setup and final checkpoint; README reports 55.74 s process, schedule tuned on some scenes, only one seed. 5K vs 500K mean 61.18 vs 93.09 mm substantially influenced by one drift case; half-budget 50K TriDO only completes 13/14 and figure omits that mean. Pinned evaluate.py checks complete metadata, finite matching positions and reference steps/times, initial state, excludes first frame; this is numerical trajectory error not true game FPS or bitwise parity. Apache-2.0 source with NOTICE for NeDO/Newton; full benchmark data absent; third-party body/garment rights separate. Exact-head push CI empty; no model/weights, assets, data or execution.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
   }
 ]

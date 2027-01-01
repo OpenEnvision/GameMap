@@ -23572,5 +23572,117 @@
   "resource:assetcoroner-vectorcmdr": {
     "summary": "14e14079b3b994a8c47af6da2c27f8448864370fdcaf86b6a36807c8a22f586b",
     "detail": "3d1f8dd3f8835a9c0269621a951563204b55c5b8e66101e22d114891b4a8d652"
+  },
+  "resource:wet-pixels-dead-internet-studios": {
+    "summary": "2af5435b54d4c80f2ae54e8366b5213c5216387795c0883d887ed72cd808449a",
+    "detail": "507a6a468390c07177127f57256085fd3e946ef5b8ed2efd584afe0ba1a9a834"
+  },
+  "resource:game-design-tokens-imeamangryang": {
+    "summary": "fd591e5b2b39179c3dd63c8e5cb0d3b8782f2fb8b8d9000817592153f1636868",
+    "detail": "3b339aa2f2a450566a5814307bfd84211e92fa3f7a09f097c0cb5fc7deda97b2"
+  },
+  "resource:reify-agent-engine": {
+    "summary": "55b1b5df3e1d60671c425a6881c8991e07b1966896f18d80a752652934743d21",
+    "detail": "2ae8f34077b5b9b33411fcf2f481d229965e43ea076f4e8f2a2715b7e71bf3b7"
+  },
+  "resource:runback-agent-engine": {
+    "summary": "4a58772771c0d45b5502732c33764f38c1ba693832594a2d33f4f219be840dc6",
+    "detail": "a5e530fa4a2000092e92354c4d0a12c53c73ad9f3873dce4d88d0c668d8224f4"
+  },
+  "resource:blender-unity-fbx-jbcom": {
+    "summary": "e86524a66a1f7f942cde00d41e329b8b3862f787a46d79c35ad7fe5f702c20bc",
+    "detail": "1dd6b483a64e3bda4fc8c502539d5d93fa30f207fc70e738b9092ebdcad7785a"
+  },
+  "resource:pixelforge-denis-novac": {
+    "summary": "92cb55467041fb0b56b4b93aa04e01a62f5d227ce733426a64bab36899076f3e",
+    "detail": "4e2a4a008f187e64e51ce2f2739fc64891fd5baeed5f1059e6f53bdd922d5c37"
+  },
+  "paper:paper-arxiv-2612-43824": {
+    "description": "bd8c408c797c26521739a584916b6a17068355354d373a6a9f1820afd0dff41e",
+    "classification": "71989cfe973e8b1379313808bce5ac8e80cdbe0fb0aa45c43b80ebd74d903a97",
+    "topics": "6ff8c55358d747c0ccf025508503eda044ae80534ceed65f631106490ae745e3"
+  },
+  "paper:paper-arxiv-2612-43194": {
+    "description": "55af8b4cef1a5a54b60d5e47a63f267e97b237276ea7f91e005dc1f6d313bc89",
+    "classification": "1b8967c731a7b8bac6cdf9a30963519d1ab857c6227686d88b9fbfa0fe027fce",
+    "topics": "21cfc8c8b5a195821007463436c3b1406210ab6a3fa32050b6c3f563979cc559"
+  },
+  "paper:paper-arxiv-2612-46813": {
+    "description": "8e23bfe7c3384f9cd36ef363e51f7c000eb65f57670a48ad365363c47fde8fe0",
+    "classification": "6ea4f4e125aa349b00b822e0d3e5fb338cbfbd6011ce6be7b8467ff6df577371",
+    "topics": "e5d865a44f28fb500f9146ea13e502aa96d242f22dcb7faf01e39f5a4f88dd43"
+  },
+  "paper:paper-arxiv-2612-46643": {
+    "description": "f2648a7483d09c4a3eaa98a552456f49b65baf8944a7690c62212e9491fc56ad",
+    "classification": "4d33e4750aae6e1475059656b2c48368a9054a08d17c3ba9372a417b76195d34",
+    "topics": "176027cb3a9406b9b8c0071b0a84dff9cb074f667a3905220e5eb36b23ac54e7"
+  },
+  "paper:paper-arxiv-2612-42598": {
+    "description": "730d942611c315377d0d040747475e860ae183adfa1fab0c04dbc47ca3254a61",
+    "classification": "9b3f9fbd6c875f3c1ba9dfa9d90085d212a85b6f7b7670782946ced4be28f122",
+    "topics": "96f54ccbaec30a0e90edd6b67f09cc37e06478caa1316ec10499deb9e64f2190"
+  },
+  "paper:paper-arxiv-2612-46439": {
+    "description": "69d42fb6b99e050fa2df13169df3a300c1b12589745a717f7363217ef13da35a",
+    "classification": "3e285121c1bb9bf3508b0bee92330c3c1683fabf4601caa28722cc511e57e64e",
+    "topics": "3451a560f723b29ea37a0decdebeb872e1abde7cedc361281d9fe1f4238fa619"
+  },
+  "paper:paper-arxiv-2612-42270": {
+    "description": "78bb3d3d97059725225867b9d50979fad7ca4e26627261ff48309332b0f5c228",
+    "classification": "03a02796cc2a959f821c2545eec1b17b2b37e2dd91c99c2451a0444cf7c81e00",
+    "topics": "6477f03ee637a2207649e8e44da4c8ef9584113016edb6f6ca47d7207b95680b"
+  },
+  "paper:paper-arxiv-2612-43142": {
+    "description": "5de77e517944eb947130a58a5dc23ae12c91dae24f4a56a36d3c5a379b98c0f1",
+    "classification": "18ccf8e04a637390d146499a829d5945fe81cc7e01c65d0db6e156de3fe39830",
+    "topics": "aaff4faaf5f5d0c0b07132aa4e2fcd1e6dad32f572d9942c6441453be4a6653f"
+  },
+  "paper:paper-arxiv-2612-41484": {
+    "description": "a61c88d522e9172ed946fd33f11aec22a695e94a2780b458fe6948720d909d68",
+    "classification": "45e05ca1bb9fdd146ae509ea22d6acb739929fc1ee4cd7331d7817381d11403e",
+    "topics": "18ebf75ab74444389a5eb0ce59f36fbfd8aac1de3a035061bc00a000ad0df4aa"
+  },
+  "paper:paper-arxiv-2612-46211": {
+    "description": "7860815ca438ad067997a6bde24fef7a0e25cf0989468fa07419d91dad214c57",
+    "classification": "05375fe67ce7d9374aff91edf6ab9e60286238450388e8cc59bf7d12ff9ffa23",
+    "topics": "c4a600c95746e4dfc09b7c64e1b9dda3d70df9484730ed6d934376b344c400ef"
+  },
+  "paper:paper-arxiv-2612-42543": {
+    "description": "458008076c58ce9f9bec7f0448621751f2ba72b50c9bcd623d822fa06451613a",
+    "classification": "b734b0c8b607f1e2bf8474461a4e82be1a0898294242a9121bd197b05563ba0e",
+    "topics": "b4f476b1c147d133ba4da96279c0142b925227d89f759706c0640a69d945d2e6"
+  },
+  "paper:paper-arxiv-2612-45087": {
+    "description": "fd2252e05a39fde2c0d07316d6b8b9c6d6e10a9a7ec4a08b8beec3e40246c448",
+    "classification": "688d0585f340d17686893af199b256ef9b8a2ab75d5b9d8c33c664bd875227e7",
+    "topics": "314e55405d9a1efc921d51dec3bfbc1b9d42e20aeeb9abc2429d073ad4971153"
+  },
+  "resource:overclock-js-cookiebubba": {
+    "summary": "c800f71c8aa624594d33cb5cdb84f47b0ea8571081964c576a57b6229a903617",
+    "detail": "af24d979ab25b6d7acae105afaf7a2aac0f6171df4cfb2d9ce44dcd9f016a578"
+  },
+  "resource:systole-agent-engine": {
+    "summary": "9f942d94611957f4afb9e5d30fad49892224de0221b455586b47ddd6f5af9be8",
+    "detail": "2c951d4e525332d94f11206015fbf643a3c1bcd0cad599b86f8bdaf6de794dcd"
+  },
+  "resource:hairflow-npr-blender": {
+    "summary": "1f84e13000882b752058e6dc1c48a7ff55b6d86a45f5cbf3c70575607d35df03",
+    "detail": "99f0f4f7745ce7ba30e45e10f6f735aa5a82c67ac745dff8028f763656606442"
+  },
+  "resource:pixelpen-bytehaven-dev": {
+    "summary": "f36e51cf6a94548278f89e1566aa58b8eb44298ef51b26d0a9e8fb5a74c7ea2f",
+    "detail": "1aa4a1101c6ccd482eadcafa45e523e41f6b21e96ddff0e3209f7b43bdf35d12"
+  },
+  "resource:godot-swfplayer-fuyu": {
+    "summary": "93fccec777fa0278213cd51a252f6622378694f295ff1f474b1711e8d7c84213",
+    "detail": "ea90dd4704ea977491c979989aa93df661689686262c65f548bc94fdeacb16b0"
+  },
+  "resource:dango-engine-changmenc": {
+    "summary": "a1651f4c972f1676f4626eff3bd74f826284e1bced9a9a776a4e90ccc8913585",
+    "detail": "8a1efcfcf4c4a6131dcb1c50f6bea8b289c8972f642d96e804d6b0ebf715a163"
+  },
+  "resource:stylized-2d-to-3d-fbx-awen": {
+    "summary": "61ced709cca78d3ad130406c8c75dda72e02f5dddcdd9d41e72c2b7d289659b3",
+    "detail": "821298e01a49440959663b9b32a66d7d00366fb70cf044debe8eafabcd3350fe"
   }
 }

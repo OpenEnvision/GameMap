@@ -3431,6 +3431,267 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "reify-agent-engine",
+    "name": "Reify",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "C++23 agent-oriented virtual game engine with structured ABI, replay and verification gates.",
+    "detail": "Author reports 19/19 cross-ISA hash checks and native Linux/macOS runtime measurements; not independently replicated or proof of all simulation/render determinism. Exact CI 52827270094 six jobs passed Linux/macOS, sanitizers, lint and modular SDK; workflow explicitly relaxes timing gates on shared GPU-less runners, Vulkan compilation not full GPU validation. SHA-256 receipt is a digest, not signature or authenticity proof. Dual MIT/Apache-2.0 code; dependencies/assets separate. No engine, native package, audio, game, models or service run/download.",
+    "url": "https://github.com/reify-engine/reify",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/reify-engine/reify/tree/04b4fc81460872ab4069686f3a8661bb3900a927"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/reify-engine/reify/blob/04b4fc81460872ab4069686f3a8661bb3900a927/LICENSE-MIT"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/reify-engine/reify/blob/04b4fc81460872ab4069686f3a8661bb3900a927/README.md"
+      },
+      {
+        "label": "Pinned LICENSE-APACHE",
+        "url": "https://github.com/reify-engine/reify/blob/04b4fc81460872ab4069686f3a8661bb3900a927/LICENSE-APACHE"
+      },
+      {
+        "label": "Pinned ci.yml",
+        "url": "https://github.com/reify-engine/reify/blob/04b4fc81460872ab4069686f3a8661bb3900a927/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/reify-engine/reify/actions/runs/52827270094"
+      }
+    ],
+    "tags": [
+      "Agent engine",
+      "Deterministic replay",
+      "Verification receipts"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "runback-agent-engine",
+    "name": "Runback",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "JavaScript beta game engine with agent CLI for replay, branching and bounded playtest exploration.",
+    "detail": "Author v0.1.0-beta documents deterministic replay, search for winning input sequences and stored tests, not a general solvability oracle. CLI routes check/play/explore and returns failure when result.ok is false. Author first three examples found by explorer; other examples needed intermediate goals or scripted input. Windows/web author-tested only in Edge; Mac/Linux launch stand-in, mobile projects structure-only, unsigned. Exact push CI zero; author one laptop workload exceeds 16.7ms budget on dense objects, not universal performance. MIT code; dependencies/game assets separate. No runtime, games, native packages, audio or media.",
+    "url": "https://github.com/tgakathunderr/runback",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/tgakathunderr/runback/tree/0bf48fecfe733cfcd734588673d17b34e6e66ac4"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/package.json"
+      },
+      {
+        "label": "Pinned runback.js",
+        "url": "https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/bin/runback.js"
+      },
+      {
+        "label": "Pinned cli.js",
+        "url": "https://github.com/tgakathunderr/runback/blob/0bf48fecfe733cfcd734588673d17b34e6e66ac4/src/node/cli.js"
+      }
+    ],
+    "tags": [
+      "Agent engine",
+      "Replay",
+      "Gameplay testing"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "overclock-js-cookiebubba",
+    "name": "Overclock.js",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "A Three.js WebGPU engine with selective game modules and shared virtual-world state.",
+    "detail": "Pinned shared-water module separates shared virtual surface/flow state from local foam and appearance, with separate state-change handling; this is scoped synchronization, not whole-game deterministic parity. Author documents browser and room-host modules, the game supplies objectives/rules. WebGPU desktop keyboard/mouse requirement, flickering grass and compatibility limits are disclosed; bundled dependencies mean a clean install is not a verified equivalent. MIT engine, bundled third-party notices include separate library and preview-image terms. No exact-head push CI returned; no browser, multiplayer connection, game, assets, media or install tested.",
+    "url": "https://github.com/Cookiebubba/Overclock.js",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Cookiebubba/Overclock.js/tree/e2c84df5ef2264b46ee386291780b9ebbe94620a"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Cookiebubba/Overclock.js/blob/e2c84df5ef2264b46ee386291780b9ebbe94620a/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Cookiebubba/Overclock.js/blob/e2c84df5ef2264b46ee386291780b9ebbe94620a/README.md"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/Cookiebubba/Overclock.js/blob/e2c84df5ef2264b46ee386291780b9ebbe94620a/engine/src/water/shared.js"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/Cookiebubba/Overclock.js/blob/e2c84df5ef2264b46ee386291780b9ebbe94620a/THIRD_PARTY.md"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "WebGPU",
+      "Game engine"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "systole-agent-engine",
+    "name": "Systole",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-oriented experimental Blood engine with JSON scenes, stepping and snapshot workflows.",
+    "detail": "Authors document separate trusted compiled game and engine programs, JSON entity state, tick/step/rewind/replay and render-on-demand. Pinned frames.py measures local request times and draws cached first-scene descriptions in a separate benchmark, not normal gameplay FPS; test program outputs and source-reviewed methods are not independent runtime evidence. Author reports real gameplay on an M2 Pro Mac and one Linux PC; Windows headless tests only, Chromium automation plus one Linux Chrome game, no Firefox/Safari. Pre-alpha Blood and changing APIs; no untrusted-code isolation claim. MIT source with separate bgpu/bbox3d/Box2D and OFL font notices. No exact-head push CI returned; no native, examples, audio or assets run or fetched.",
+    "url": "https://github.com/gensprite-org/systole",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/gensprite-org/systole/tree/621523a81e51e6d31d1a1f080c1e72122bca181e"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/gensprite-org/systole/blob/621523a81e51e6d31d1a1f080c1e72122bca181e/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/gensprite-org/systole/blob/621523a81e51e6d31d1a1f080c1e72122bca181e/README.md"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/gensprite-org/systole/blob/621523a81e51e6d31d1a1f080c1e72122bca181e/DESIGN.md"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/gensprite-org/systole/blob/621523a81e51e6d31d1a1f080c1e72122bca181e/systole/tests/frames.py"
+      }
+    ],
+    "tags": [
+      "Blood",
+      "JSON scenes",
+      "Replay"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "dango-engine-changmenc",
+    "name": "Dango Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-oriented Three.js/Rapier game framework with retained tests and browser export verification.",
+    "detail": "Author benchmark compares four selected one-run pairs: tokens 452,520 to 317,930 and production time 3,026 to 1,375s; includes engine changes and reuses art, excludes engine development; a failed platformer rerun lowers savings to about 22%, one arena only 17% and more calls. Historical 4,007 to 369 draw calls toggles batching and recording together, raw timing traces unavailable; 500-block slow CPU example drops 137 to 124 FPS. Static frame agreement is not motion parity. Pinned test/many.test.js specifies batching regressions and explicit exceptions; exact CI 52799476652 light only. MIT source, third-party rights independent. No browser, games, screenshots, benchmark runtime or model calls.",
+    "url": "https://github.com/ChangmenC/dango-engine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ChangmenC/dango-engine/tree/da84e012a927b67039a0248096f137d86cabcb0e"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/README.md"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/docs/benchmarks.md"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/test/many.test.js"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/ChangmenC/dango-engine/actions/runs/52799476652"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/ChangmenC/dango-engine/actions/runs/52799463234"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/ChangmenC/dango-engine/actions/runs/52797577074"
+      }
+    ],
+    "tags": [
+      "Three.js",
+      "Rapier",
+      "Playtest verification"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
     "id": "unreal-sun-temple-streaming",
     "name": "Unreal Engine · Stream the Sun Temple patio",
     "category": "engines",
@@ -7794,6 +8055,272 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "wet-pixels-dead-internet-studios",
+    "name": "Wet Pixels",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Layered pixel-art authoring and sprite export for Godot and other virtual game engines.",
+    "detail": "Pinned 0.2.0 alpha.1 documents editable paint layers, pixel tracing, corrections, sprite export and a Godot live viewer. Author verification includes original-plan regression and repeatable package comparisons, but exact push CI zero and no independent test. Author texel comparison 7,575 versus 451,584 excludes padding, identity maps, runtime pages and the rest of the scene; experimental depth ranks need integrated-GPU testing and palette ramps can flicker. MIT software/docs; studio artwork, previews and brand separate, not adopted. No runtime, native package, artwork or media acquired.",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/DeadInternetStudios/wet-pixels/tree/43d41088d260bf9024a34468a14c3b249dafde9c"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/DeadInternetStudios/wet-pixels/blob/43d41088d260bf9024a34468a14c3b249dafde9c/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/DeadInternetStudios/wet-pixels/blob/43d41088d260bf9024a34468a14c3b249dafde9c/README.md"
+      },
+      {
+        "label": "Pinned alpha.md",
+        "url": "https://github.com/DeadInternetStudios/wet-pixels/blob/43d41088d260bf9024a34468a14c3b249dafde9c/docs/alpha.md"
+      },
+      {
+        "label": "Pinned VERIFY.md",
+        "url": "https://github.com/DeadInternetStudios/wet-pixels/blob/43d41088d260bf9024a34468a14c3b249dafde9c/VERIFY.md"
+      },
+      {
+        "label": "Pinned NOTICE.md",
+        "url": "https://github.com/DeadInternetStudios/wet-pixels/blob/43d41088d260bf9024a34468a14c3b249dafde9c/NOTICE.md"
+      }
+    ],
+    "tags": [
+      "Pixel art",
+      "Godot",
+      "Sprite animation"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "game-design-tokens-imeamangryang",
+    "name": "Game Design Tokens",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-oriented game UI mockups, shared design tokens and engine-independent implementation handoff.",
+    "detail": "Author describes token-driven HTML mockups, feedback and 51 screen types, not a game-engine exporter. Exact author CI 52689171585 passed build, studio typecheck, Vitest, registry validation/synchronization and studio build; Electron binary explicitly skipped, no human playtest or actual visual fidelity proven. MIT source; generated or supplied art and other assets separate. No author design files, audio, model services, install or execution.",
+    "url": "https://github.com/Imeamangryang/GameDesignTokens",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Imeamangryang/GameDesignTokens/tree/9eb9d7c760c5e68c6fde601907bd88e66d0d6712"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Imeamangryang/GameDesignTokens/blob/9eb9d7c760c5e68c6fde601907bd88e66d0d6712/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Imeamangryang/GameDesignTokens/blob/9eb9d7c760c5e68c6fde601907bd88e66d0d6712/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/Imeamangryang/GameDesignTokens/blob/9eb9d7c760c5e68c6fde601907bd88e66d0d6712/package.json"
+      },
+      {
+        "label": "Pinned ci.yml",
+        "url": "https://github.com/Imeamangryang/GameDesignTokens/blob/9eb9d7c760c5e68c6fde601907bd88e66d0d6712/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/Imeamangryang/GameDesignTokens/actions/runs/52689171585"
+      }
+    ],
+    "tags": [
+      "UI authoring",
+      "Design tokens",
+      "Agent handoff"
+    ],
+    "stages": [
+      "plan",
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "pixelforge-denis-novac",
+    "name": "PixelForge",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Browser pixel-art and sprite-animation editor with Aseprite-style metadata export and project validation.",
+    "detail": "Actual validation source checks format, versions, 512x512 dimension bounds, duplicate IDs and unsafe keys. Text length is not UTF-8 byte count, and unknown export tag falls back to all frames; valid import or export does not verify sprite visual quality or engine compatibility. Exact author CI 52734650120 build/deploy passed with typecheck, Vitest and static build; no independent browser or engine test. MIT original code; dependencies and art separate, optional network/backend dependencies do not prove privacy. No image/audio/media, provider call, build or run.",
+    "url": "https://github.com/denis-novac/PixelForge",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/denis-novac/PixelForge/tree/6aaa6b90b6c0a1294d7211e15c967f03a61a2358"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/denis-novac/PixelForge/blob/6aaa6b90b6c0a1294d7211e15c967f03a61a2358/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/denis-novac/PixelForge/blob/6aaa6b90b6c0a1294d7211e15c967f03a61a2358/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/denis-novac/PixelForge/blob/6aaa6b90b6c0a1294d7211e15c967f03a61a2358/package.json"
+      },
+      {
+        "label": "Pinned deploy.yml",
+        "url": "https://github.com/denis-novac/PixelForge/blob/6aaa6b90b6c0a1294d7211e15c967f03a61a2358/.github/workflows/deploy.yml"
+      },
+      {
+        "label": "Pinned validation.ts",
+        "url": "https://github.com/denis-novac/PixelForge/blob/6aaa6b90b6c0a1294d7211e15c967f03a61a2358/src/utils/validation.ts"
+      },
+      {
+        "label": "Pinned exporters.ts",
+        "url": "https://github.com/denis-novac/PixelForge/blob/6aaa6b90b6c0a1294d7211e15c967f03a61a2358/src/engine/exporters.ts"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/denis-novac/PixelForge/actions/runs/52734650120"
+      }
+    ],
+    "tags": [
+      "Pixel art",
+      "Sprite sheets",
+      "Animation editor"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "pixelpen-bytehaven-dev",
+    "name": "PixelPen",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Offline pixel art and sprite animation workbench with Godot and Unity metadata exports.",
+    "detail": "Pinned author CI 52629135989 passes frontend lint/build/tests and Rust lint/tests; release 52629136171 passes four jobs including platform bundles, frontend/Rust tests and release validation, host-specific skipped jobs noted. These are not Godot/Unity gameplay execution or actual AI workflow production quality. README documents per-frame pivot, animation events, attachments and hitboxes; engine plugin and native editor licenses differ: editor GPL-3.0-only, actual Godot and Unity MIT license files, guide CC BY-SA 4.0, author samples CC BY 4.0. Local-only extra regression inputs and browser/engine acceptance are separately run, not established by exact CI. No release packages, art assets, agents, install or native execution.",
+    "url": "https://github.com/Bytehaven-dev/PixelPen",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Bytehaven-dev/PixelPen/tree/eca10b516f3228d6355789c7ef9a11dad3cbdb0d"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Bytehaven-dev/PixelPen/blob/eca10b516f3228d6355789c7ef9a11dad3cbdb0d/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Bytehaven-dev/PixelPen/blob/eca10b516f3228d6355789c7ef9a11dad3cbdb0d/README.md"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/Bytehaven-dev/PixelPen/blob/eca10b516f3228d6355789c7ef9a11dad3cbdb0d/.github/workflows/release.yml"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/Bytehaven-dev/PixelPen/blob/eca10b516f3228d6355789c7ef9a11dad3cbdb0d/plugins/godot/addons/pixelpen_runtime/LICENSE.md"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/Bytehaven-dev/PixelPen/blob/eca10b516f3228d6355789c7ef9a11dad3cbdb0d/plugins/unity/com.pixelpen.importer/LICENSE.md"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/Bytehaven-dev/PixelPen/actions/runs/52629136171"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/Bytehaven-dev/PixelPen/actions/runs/52629135989"
+      }
+    ],
+    "tags": [
+      "Pixel art",
+      "Sprite animation",
+      "Godot and Unity"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "godot-swfplayer-fuyu",
+    "name": "Godot-SWFPlayer",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Limited script-free SWF animation player and sprite-sheet pipeline for Godot 4.",
+    "detail": "Author documents trusted FWS/CWS subset only, no ActionScript, text, audio or full Flash/AIR app support, Windows Godot 4.7.2 author test scope, desktop only. Pinned offline inspector checks lengths, compression EOF and nesting/tag limits and labels absence of recognized script tags inconclusive, not a security guarantee or rendering PASS. Author test guide separates headless interface/timing and boundary tests from graphical checks; notes known Ruffle reference difference on animation edge. MIT code does not grant rights to external SWFs. Exact-head push CI empty; no SWF binaries, copyrighted animations, media, audio or engine execution.",
+    "url": "https://github.com/Fuyu-791123/Godot-SWFPlayer",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Fuyu-791123/Godot-SWFPlayer/tree/f329e01b777ec1abdd9ed60b289e6cd90a07c308"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Fuyu-791123/Godot-SWFPlayer/blob/f329e01b777ec1abdd9ed60b289e6cd90a07c308/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Fuyu-791123/Godot-SWFPlayer/blob/f329e01b777ec1abdd9ed60b289e6cd90a07c308/README.md"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/Fuyu-791123/Godot-SWFPlayer/blob/f329e01b777ec1abdd9ed60b289e6cd90a07c308/docs/TESTING.md"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/Fuyu-791123/Godot-SWFPlayer/blob/f329e01b777ec1abdd9ed60b289e6cd90a07c308/tools/inspect_swf.py"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Animation import",
+      "Sprite atlas"
+    ],
+    "stages": [
+      "assets",
+      "runtime",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
   },
   {
     "id": "pixellab",
@@ -25787,6 +26314,146 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "blender-unity-fbx-jbcom",
+    "name": "Blender to Unity FBX",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Static Blender collection FBX export and Unity import inspection with explicit asset handoff rules.",
+    "detail": "Pinned 0.1.0 CLI checks project-relative asset path, nonempty temporary export, destination replacement and existing Unity meta before moving output. Nonempty FBX is not geometric validity or material/animation parity; static meshes only, Unity owns importer/material overrides/prefabs. Exact author CI 52058229268 passed Node tests and npm packaging dry-run, not Blender or a running Unity Editor test. MIT source; Blender/Unity and assets separate. No project, asset, native engine, package or execution.",
+    "url": "https://github.com/jbcom/blender-unity-fbx",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/jbcom/blender-unity-fbx/tree/750a8f8d8319cf75af0b17a63ff1494d9e85067f"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/jbcom/blender-unity-fbx/blob/750a8f8d8319cf75af0b17a63ff1494d9e85067f/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/jbcom/blender-unity-fbx/blob/750a8f8d8319cf75af0b17a63ff1494d9e85067f/README.md"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/jbcom/blender-unity-fbx/blob/750a8f8d8319cf75af0b17a63ff1494d9e85067f/package.json"
+      },
+      {
+        "label": "Pinned ci.yml",
+        "url": "https://github.com/jbcom/blender-unity-fbx/blob/750a8f8d8319cf75af0b17a63ff1494d9e85067f/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Pinned blender-unity-fbx.mjs",
+        "url": "https://github.com/jbcom/blender-unity-fbx/blob/750a8f8d8319cf75af0b17a63ff1494d9e85067f/bin/blender-unity-fbx.mjs"
+      },
+      {
+        "label": "Exact author CI (not independently run)",
+        "url": "https://github.com/jbcom/blender-unity-fbx/actions/runs/52058229268"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Unity",
+      "FBX handoff"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "hairflow-npr-blender",
+    "name": "HairFlow NPR",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Blender procedural stylized hair UV and shader workflow with preset validation and restoration.",
+    "detail": "Author stable v1.0.0 and beta v1.1.0-beta.3; current scope Windows x64 Blender 5.1, SciPy wheel not contained in source and other host builds unverified. Pinned smoke.py uses synthetic sphere/grid, asserts original active UV retained for UV-only, preset roundtrip, invalid JSON fields rejected, restore clears materials, and missing-material operations cancel. These are source assertions, not proof of execution; do not establish complex hair seams, topology, rig or export/engine shading parity. Root GPLv3 text and README explicitly GPL-3.0-or-later; third-party dependency/reference terms separate. CI exact push empty. No installation, actual models, pictures or native execution.",
+    "url": "https://github.com/silkkk0812-ops/HairFlow-NPR",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/silkkk0812-ops/HairFlow-NPR/tree/365510dfb5c8fa775dac1b220bcb4fc6fa623983"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/silkkk0812-ops/HairFlow-NPR/blob/365510dfb5c8fa775dac1b220bcb4fc6fa623983/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/silkkk0812-ops/HairFlow-NPR/blob/365510dfb5c8fa775dac1b220bcb4fc6fa623983/README.md"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/silkkk0812-ops/HairFlow-NPR/blob/365510dfb5c8fa775dac1b220bcb4fc6fa623983/tests/smoke.py"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Procedural shader",
+      "UV diagnostics"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "stylized-2d-to-3d-fbx-awen",
+    "name": "Stylized 2D-to-3D FBX Pipeline",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Procedural Blender FBX workflow with blank-scene reimport and external-texture checks.",
+    "detail": "Pinned verify_fbx_qc.py rejects empty FBX directories, imports each file into a blank factory scene, measures meshes/polygons/bounds, checks FILE images for existing paths and renders a controlled studio view; missing referenced paths raise a final error. Zero missing files is not proof that expected textures are present, UV/PBR semantics correct, visual likeness, animation or engine portability. Missing optional HDRI falls back to ambient setup; third-party texture choices and concept art rights remain separate. Author describes optional vision/API steps, not verified offline end-to-end. Exact push CI empty, author showcase claims only. MIT code; no model, textures, reference artwork, FBX, Blender or AI service accessed.",
+    "url": "https://github.com/AwenAINotes/stylized-2d-to-3d-fbx",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/AwenAINotes/stylized-2d-to-3d-fbx/tree/510af9a0139e33f7d60b7b3466ad59cefbda0333"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/AwenAINotes/stylized-2d-to-3d-fbx/blob/510af9a0139e33f7d60b7b3466ad59cefbda0333/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/AwenAINotes/stylized-2d-to-3d-fbx/blob/510af9a0139e33f7d60b7b3466ad59cefbda0333/README.md"
+      },
+      {
+        "label": "Pinned method or test source",
+        "url": "https://github.com/AwenAINotes/stylized-2d-to-3d-fbx/blob/510af9a0139e33f7d60b7b3466ad59cefbda0333/scripts/verify_fbx_qc.py"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "FBX export",
+      "Asset QA"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
   },
   {
     "id": "blender",
