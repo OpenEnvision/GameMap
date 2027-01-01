@@ -88661,5 +88661,158 @@
         "MIT-licensed supplementary materials repository contains questions, maps, cleaned data and plots. The separately published balancing method is related but does not establish a runnable implementation of this study. No independent analysis or human playtest."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2002-05259",
+    "title": "Learning to Generate Levels From Nothing",
+    "description": "Self-supervised co-training of a game-playing agent and a differentiable level generator without required human example levels.",
+    "authors": "Philip Bontrager, Julian Togelius",
+    "year": 2021,
+    "publication": "IEEE Conference on Games (CoG) 2021; reviewed arXiv v2 August 9, 2021",
+    "referenceType": "conference-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Procedural level generation",
+      "Reinforcement learning",
+      "Curriculum learning"
+    ],
+    "url": "https://arxiv.org/abs/2002.05259v2",
+    "arxivId": "2002.05259",
+    "pdfUrl": "https://arxiv.org/pdf/2002.05259v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author preprint",
+        "url": "https://arxiv.org/abs/2002.05259v2"
+      },
+      {
+        "label": "Official 2021 conference paper",
+        "url": "https://ieee-cog.org/2021/assets/papers/paper_194.pdf"
+      },
+      {
+        "label": "IEEE publication",
+        "url": "https://ieeexplore.ieee.org/document/9619131"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned methods, results and limitations",
+        "url": "https://arxiv.org/html/2002.05259v2"
+      }
+    ],
+    "classification": "Sections III–V describe an actor-critic playing agent and generator learning from its value estimates, with a separate optional semi-supervised experiment using five examples. In the 2D GVGAI Zelda domain the authors report playable/winnable sampled levels after 50 million training frames in both experiments, but designs converge toward simple open layouts with few enemies. Limited policy generalization and errors on impossible levels remain. The MIT author code repository explicitly warns that defaults differ from the paper. This is not a guarantee of diverse, challenging levels or a reproduced run.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "GenerativePlayingNetworks",
+          "url": "https://github.com/pbontrager/GenerativePlayingNetworks",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/pbontrager/GenerativePlayingNetworks/blob/master/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Versioned full text",
+          "url": "https://arxiv.org/html/2002.05259v2"
+        },
+        {
+          "label": "Author repository",
+          "url": "https://github.com/pbontrager/GenerativePlayingNetworks"
+        },
+        {
+          "label": "Repository license",
+          "url": "https://github.com/pbontrager/GenerativePlayingNetworks/blob/master/LICENSE"
+        }
+      ],
+      "notes": [
+        "Author repository includes agent, models, game and paper_run.py; MIT license verified. README distinguishes paper configuration from current defaults. No code execution, dependencies installed or results reproduced."
+      ]
+    },
+    "doi": "10.1109/CoG52621.2021.9619131"
+  },
+  {
+    "id": "paper-arxiv-2201-10334",
+    "title": "Towards Objective Metrics for Procedurally Generated Video Game Levels",
+    "description": "Agent-trajectory level diversity and search-based difficulty metrics with cross-domain limitations emphasized.",
+    "authors": "Michael Beukman, Steven James, Christopher Cleghorn",
+    "year": 2022,
+    "publication": "arXiv preprint v3, March 9, 2022; journal publication not established",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "Procedural level generation",
+      "Game evaluation",
+      "Playability"
+    ],
+    "url": "https://arxiv.org/abs/2201.10334v3",
+    "arxivId": "2201.10334",
+    "pdfUrl": "https://arxiv.org/pdf/2201.10334v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Author preprint",
+        "url": "https://arxiv.org/abs/2201.10334v3"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned methods, results and limitations",
+        "url": "https://arxiv.org/html/2201.10334v3"
+      }
+    ],
+    "classification": "Sections III–V compare normalized edit distance between A* action trajectories and excess expanded nodes as diversity and difficulty measures, respectively. Experiments on mazes and Super Mario Bros. find trajectory diversity less sensitive to representation and level size than compression distance. On 30×30 mazes with identical paths and randomized unreachable tiles it marks all pairs identical. Difficulty loosely orders maze categories but shows no significant correlation with Mario level order, and some levels are not solvable by the chosen agent. Human difficulty validation is future work. Author code repository includes both the metrics and a separate generation project; no reproduction.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "label": "PCGNN",
+          "url": "https://github.com/Michael-Beukman/PCGNN",
+          "kind": "implementation",
+          "license": {
+            "status": "open-source",
+            "name": "MIT",
+            "url": "https://github.com/Michael-Beukman/PCGNN/blob/main/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Versioned full text",
+          "url": "https://arxiv.org/html/2201.10334v3"
+        },
+        {
+          "label": "Author repository",
+          "url": "https://github.com/Michael-Beukman/PCGNN"
+        },
+        {
+          "label": "Repository license",
+          "url": "https://github.com/Michael-Beukman/PCGNN/blob/main/LICENSE"
+        }
+      ],
+      "notes": [
+        "MIT author repository explicitly documents both projects and the A* metrics. No packages, code execution or independent results; metric depends on agent capability and tested domain."
+      ]
+    }
   }
 ]

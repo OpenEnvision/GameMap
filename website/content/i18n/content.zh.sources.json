@@ -25404,5 +25404,156 @@
     "description": "b8e2f1170fd43ce516085e4980aecf9a3778dabc4d36a0c4ad4a895f479169ed",
     "aiUse": "2f1ec786903b96b844e3520b232dfeccc619cc09e97c135507cedafe40d12357",
     "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "paper:paper-arxiv-2002-05259": {
+    "description": "02c8e50095e7649b0fa913f05f937d7fbebf2e57748e5ec9d40d61e6b0b9ef68",
+    "classification": "5987e36c4e613cb647f90b20336830afabfaffc483a260f93f78446e8c607bca",
+    "topics": "755e6495a1d4e07166550613309cb36ae327c202d0587ef6b042df32c7cfec3a"
+  },
+  "paper:paper-arxiv-2201-10334": {
+    "description": "11e4be9a37d7814ab50ffaffb5b2639f188ab7fc02ff4efab370f6ca85d6ceb9",
+    "classification": "20e93dd512161e075ff536d8a538ed9a69cb9e22a83f8b63ac7039fba8945114",
+    "topics": "418e778e075fda3c171170175601da6a8d87087323f6389e8baced3d0877460d"
+  },
+  "example:stamp-panic-mistmur": {
+    "description": "e9440e3f0909d2065bdac94cd88eefd5be1eb7e721bc9ba1957849eb959398a0",
+    "aiUse": "c762e624dcdb81ef4f23d3d2c2d17664afa89bc3c39696ef0af8e124ab679b0a",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:doublewick-tidepoolpip": {
+    "description": "cd14319903cae287963fbd3552ca0b6d3207af96087c85de244e8881c5119cc9",
+    "aiUse": "70344d78b4d98ecdc6a8b53452b9e2828f6e7bddd9f0eb78cd91547669e7d589",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:foldstrike-titiksha": {
+    "description": "536326b513e1626c103998f9a4bbd61a9e510ac10291ec769b88e0bc33063b18",
+    "aiUse": "2b76661c204f26f8cd90b09c623ad00b0695857bf1b8e742f8d16e4a77e36fd2",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:moonloom-joy0035": {
+    "description": "3a7dd74cf3c5d4c4ddd93a6d20ef62215d586ba8e05430ae58ebb0598c438055",
+    "aiUse": "03d126032728bee077802837f3ed3fcc775a6397fe071d10f4043beeee78d477",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:scrap-wars-multiversgaming": {
+    "description": "16c485a72b5618b6761ef9283d2b57796b3a8d0be7a2b1adeb5d69dbee154cd6",
+    "aiUse": "be5eb895c55fa01a3a86f194e06266ce580be287db863a1826a6a726d96dbc67",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:operation-north-pole-uzicrack": {
+    "description": "6a51f81e27c5b72c4f698e617242a20e9142d4082bc9ce4c88d1246a37fcb92f",
+    "aiUse": "c00988c97a93714505e5b0ac89181a23f695d7103dd43a62e43b08193261a68d",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:one-more-layer-kkssn55": {
+    "description": "753b98949c926698c1f06eab1765eca8625cee49d8d0b00f559a99bc57d299d7",
+    "aiUse": "c22621981cfe5b47ce9b69e2d6af3ff94b4d48abb1d4fdd7fb15d364b517f9e6",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:undercroft-vendatta77": {
+    "description": "ba31c4fbbd725d1336bc55c7a3c5985cb1d8ef98ef1d8dbb6ab67ebfc97cf227",
+    "aiUse": "49c432a29b7c24604131ee2aea748e32c469056117da7e347b92bb084dcb2364",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:chameleon-overdrive-indisync": {
+    "description": "9ae9d4236ae5bf15da8f19b184e13e5772e74fc670af2f5154f7b481b543de08",
+    "aiUse": "4177caf59aa9dcd5649ab584ee1e115a7413d79f4baf3f88409c3e348ba87b09",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:deadwater-kingterse": {
+    "description": "2b199bc7f27f95248b0d017ea44bf1a23956397e2560466c2027d63c66a23703",
+    "aiUse": "19ddab0f884adcb783bf7cca546f759d0874d6916bffaea438a80fdd81863dd5",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:project-ferrum-scrap-abdullahaalanazi": {
+    "description": "ff2f0d8a58a510a0bb4c39fcabb7f610d32f59e983ebce70736c5066d0fc06e4",
+    "aiUse": "a8ec9763059b7260be593dad94569450d466fc52762ce7454aed6e9e91c2e71c",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:crowd-surf-inked-alien": {
+    "description": "a142f712709d69160ce4609771b7cfde6e77d5810903a601aed6dda6b46ebeac",
+    "aiUse": "5d8bd54f6c064ecdd769e977427cbb3e22c4a70327b1daa90a44dac9d76ce4bd",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:shako-punch-linki-games": {
+    "description": "73f0c64638b532ad38f43d544daab010ca11c936b36dd9aeed08f4a005b5b210",
+    "aiUse": "fb9536667c1f144aeb58f94f9b38b71ce0399fd1bde7156021c2166724e87e38",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:forbidden-city-3d-emperor-simulator-damien819": {
+    "description": "dfe79dea95fca7cdbefde6730e2340fa0779d6b1d05098e397bf96d833780041",
+    "aiUse": "b8033e0d0f7776bc0302bef49e8b3dc8b385c50352a8e97df81d297774334c64",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9",
+    "title": "228d242d44b6f5950ef508876bce28cc0fafdd1a9421281b351b25ba9770a5bc"
+  },
+  "example:the-third-knock-mathemattic": {
+    "description": "43bc578c3b2d14c5f4bd1fed50c94255460e110eacf40a06125d2355da13d46e",
+    "aiUse": "e8736892d869c8d00d93328341ba14b9a07e9c02a2bcf3ec9fc258e3963fba73",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:palm-social-jkingz93": {
+    "description": "6dcde03bbfc5ef6827e53652789478217517fa066c3a1700a6172bab04b4c02e",
+    "aiUse": "d9edb59a0a81875727d28113db3c335f38262dbc7e5faecdfdfb2f391ab51db5",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:scandinavian-flick-chippingaround": {
+    "description": "b4d57b59d8930bc409ffbe35833e4940731cc1bb2842731648fd35bf23f1bf18",
+    "aiUse": "5cbab0c79e46dc7d0bf66b5730cd728918457319cbd73687f5221440daeeb6fd",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:werewolf-3d-dhip1205": {
+    "description": "2eab052c0808f58576792ce4bf22d3ef877792d5ca06767c52ac9978b3d71048",
+    "aiUse": "d85799d16ae4465c1999b3bff96d69760c5997714a7a6fa0c9e07515fab1b524",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:hero-city-open-world-superhero-game-salutgames": {
+    "description": "d7d444f7d6831ca2f7710c1cd6b62209bd5d2cfbcc765f2b16a9e895e0faf9f9",
+    "aiUse": "dc9f09961866d51366f3c17fa50713c5b9c45384549842e8f22149b36ba411e8",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:cici-galaxy-oxente-games": {
+    "description": "ba645a5c98738dab08f367d5a5e9f593d5589b35b294b5b2a92e94e83ac377a0",
+    "aiUse": "7ce3e2e14753f092915a2fd4bdc6e8b3433e49eca65d818dbf7dbd21ae1686c2",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:the-lantern-inn-demo-criogenio-com": {
+    "description": "0c635030a0ad528bad316246e6a2ff607dc48e1e8ec8ca83602246e1d3cf9e2e",
+    "aiUse": "db5107eb592da6c72cec26095dedd5cd102950a9dce1ba3ee18c4c0dca50291d",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:steel-front-free-beta-dowhara-games": {
+    "description": "f5707fbb3a804925489838ea5d1c828d4ff729a967a628bdf017589d4bc0c682",
+    "aiUse": "6096b57fd1f714c625c3d710a6c3005c05c26716969160687c46e0907a5ca864",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:ten-seconds-reodesuxz": {
+    "description": "1ebb9780f72752dff76d3ddcb3f4674f9fecd9ef040c71072c63e729a242ee4e",
+    "aiUse": "7345e23e8f357e087ec16b195c047580adb85d22293944ee97dc49652d2d373a",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:one-more-robot-down-between-worlds": {
+    "description": "c22e7a00fb7bc31b23eb8a68aafb63c3a85020ec67f905092cb2e88d7b3069dd",
+    "aiUse": "2006fa861cf8222424dbe3b27cf2facbdf66b8b197538b020146b9a5fddb47c0",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:ashford-online-ashfordonline": {
+    "description": "84905d9fb5f713d78a45503e50c69b1253e6d491ac3f1e116994efcfd9b2ee13",
+    "aiUse": "3cfa2ed1bcac460aef9299c141d4eeee0409c1b89eb42887d545a0744e5765cb",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:red-crayon-means-poppies-demo-edwordy": {
+    "description": "69f785b387b5dab91ccfad7d73ef1b991f446fca8bfde2d52582011f1aa3dcbc",
+    "aiUse": "5ea2557fe2770c01d5edc984263bcf3a6dd5706d4bc0cc5e01d636fdc4be72c5",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:hungry-hungry-ufo-hero-game-co": {
+    "description": "b60d0a0a871f6609abf60d639cd426ca4f372ceef50d70c0c482650545e82d3f",
+    "aiUse": "4262c2c3b9e2bcfbcedc56a616490d0ebdaf0032cdaa0fbd051787e3d5b5b9e5",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:night-shift-boseit-studio-boseit-studio": {
+    "description": "aea3730aaf54992a85d240ebaf4d266a42af3ca9a2cef4975041b1248673477f",
+    "aiUse": "e04784b569b982481ef5d8200dd558c7ac185e962e44babe2ce9e05f65915248",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
   }
 }

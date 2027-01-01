@@ -14833,5 +14833,230 @@
       "查阅作者页面和作者公开的真实游戏画面。",
       "观察虚构局内状态；未独立运行、获取游戏包或音频。"
     ]
+  },
+  "example:stamp-panic-mistmur": {
+    "description": "具有虚构申请、变化规则和连击计分的卡通限时桌面益智游戏。",
+    "aiUse": "作者披露 OpenAI Codex 参与 JavaScript、HTML、CSS、SVG、文本与测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:doublewick-tidepoolpip": {
+    "description": "通过旋转形状匹配两侧目标剪影的灯笼解谜游戏。",
+    "aiUse": "作者披露 OpenAI Codex 参与 Canvas 代码、素材与自动化测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:foldstrike-titiksha": {
+    "description": "具有回合计时与不同虚构角色的折纸动物横版对决。",
+    "aiUse": "作者披露 OpenAI Codex 智能体参与游戏代码、文本与程序化视觉。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:moonloom-joy0035": {
+    "description": "具有连接节点、蝴蝶与步数目标的月光丝线解谜游戏。",
+    "aiUse": "作者披露 OpenAI Codex 参与代码与谜题，局内背景由 AI 辅助生成。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:scrap-wars-multiversgaming": {
+    "description": "具有可定制部件与竞技场回合的风格化虚构车辆对抗游戏。",
+    "aiUse": "作者披露 Claude 参与代码与 3D 模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:operation-north-pole-uzicrack": {
+    "description": "具有工坊房间和开门目标的黑白第一人称卡通冒险游戏。",
+    "aiUse": "作者披露 Google AI Studio 参与开发。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:one-more-layer-kkssn55": {
+    "description": "具有配送目标、时机反馈与卡通猫咪的竖屏堆叠游戏。",
+    "aiUse": "作者披露 Claude 与 OpenAI Codex 参与代码和文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:undercroft-vendatta77": {
+    "description": "具有变形和合作竞技场目标的渲染地牢冒险游戏。",
+    "aiUse": "作者披露 Claude 参与代码、系统和检查。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:chameleon-overdrive-indisync": {
+    "description": "在风格化建筑环境中的三维虚构潜行动作游戏。",
+    "aiUse": "作者披露 Google AI Studio 和 AI 辅助编程。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:deadwater-kingterse": {
+    "description": "具有水下环境和探索玩法的虚构开放世界航海冒险。",
+    "aiUse": "作者披露 Google AI Studio 辅助原型设计与编程。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:project-ferrum-scrap-abdullahaalanazi": {
+    "description": "开发中的第一人称科幻恐怖冒险游戏。",
+    "aiUse": "作者披露 Claude 参与大部分代码，Meshy 参与模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:crowd-surf-inked-alien": {
+    "description": "具有分数反馈的风格化人群冲浪物理街机游戏。",
+    "aiUse": "作者披露 Claude Code 参与编程与代码生成的图形。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:shako-punch-linki-games": {
+    "description": "具有渲染海洋竞技场的风格化水下生物动作游戏。",
+    "aiUse": "作者披露 Claude Code 及由作者指导的 AI 辅助模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:forbidden-city-3d-emperor-simulator-damien819": {
+    "description": "具有选择与季节推进的历史题材虚构宫廷模拟游戏。",
+    "aiUse": "作者披露 AI 辅助代码和翻译，未指定编程助手。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ],
+    "title": "紫禁城：帝王模拟"
+  },
+  "example:the-third-knock-mathemattic": {
+    "description": "具有复古精灵背景的固定视角像素风宅邸探索冒险。",
+    "aiUse": "作者披露 OpenAI Codex 参与开发并使用 AI 辅助背景艺术。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:palm-social-jkingz93": {
+    "description": "具有家居交互与虚拟角色活动的海滩生活模拟游戏。",
+    "aiUse": "作者披露 AI 辅助代码以及人工编辑和试玩。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:scandinavian-flick-chippingaround": {
+    "description": "具有赛段进度和计时玩法的虚构第三人称森林拉力赛车原型。",
+    "aiUse": "作者披露 Claude Opus 5.6 与 AI 辅助代码。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:werewolf-3d-dhip1205": {
+    "description": "具有昼夜角色选择的第一人称卡通社交推理游戏。",
+    "aiUse": "作者披露 AI 辅助代码以及人类构思、规则和试玩。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:hero-city-open-world-superhero-game-salutgames": {
+    "description": "具有虚构机器人遭遇和升级的风格化超级英雄开放世界冒险。",
+    "aiUse": "作者披露 AI 辅助代码、图形和文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:cici-galaxy-oxente-games": {
+    "description": "具有弯曲小行星、重力变化和星星收集的行星平台冒险。",
+    "aiUse": "作者披露 AI 辅助代码、图形和声音。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:the-lantern-inn-demo-criogenio-com": {
+    "description": "具有多个角色职业的合作渲染地牢探险与旅店修复游戏。",
+    "aiUse": "作者披露 AI 辅助代码与翻译。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:steel-front-free-beta-dowhara-games": {
+    "description": "具有波次与资源进程的虚构渲染网格迷宫塔防测试版。",
+    "aiUse": "作者披露 AI 辅助代码。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:ten-seconds-reodesuxz": {
+    "description": "具有数字目标、剩余时间与连击计分的竖屏时钟街机游戏。",
+    "aiUse": "作者披露使用 AI 工具生成代码。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:one-more-robot-down-between-worlds": {
+    "description": "具有渲染主题竞技场的虚构第一人称机器人首领挑战街机游戏。",
+    "aiUse": "作者披露 AI 辅助开发和部分界面艺术。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:ashford-online-ashfordonline": {
+    "description": "具有探索、任务、装备与角色成长的风格化奇幻角色扮演游戏。",
+    "aiUse": "作者披露 AI 辅助代码和文本，并使用第三方 3D 素材。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:red-crayon-means-poppies-demo-edwordy": {
+    "description": "具有拼贴工具、艺术委托与资源管理的虚构叙事艺术游戏。",
+    "aiUse": "作者披露 AI 辅助编程与开发。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:hungry-hungry-ufo-hero-game-co": {
+    "description": "具有多彩关卡推进的复古形状匹配街机原型。",
+    "aiUse": "作者披露 Claude 辅助学习 Godot，并称设计和艺术素材为人工制作。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:night-shift-boseit-studio-boseit-studio": {
+    "description": "具有任务与剧情推进的虚构便利店夜班第一人称恐怖冒险。",
+    "aiUse": "作者披露 AI 辅助代码、图形、声音和文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
   }
 }
