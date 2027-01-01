@@ -13673,5 +13673,237 @@
       "查阅作者页面和作者公开的真实游戏画面。",
       "观察虚构局内状态；未独立运行、获取游戏包或音频。"
     ]
+  },
+  "example:gemstone-goods-dmzemo": {
+    "description": "经营宝石工坊，切割与打磨宝石、制作首饰并向顾客出售。",
+    "aiUse": "作者将代码与图形归于 Claude，并亲自设计玩法逻辑与成长系统。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:hinomori-a-samurai-action-game-clydiie": {
+    "description": "包含首领遭遇与角色状态界面的第三人称武士动作游戏。",
+    "aiUse": "作者称 Claude 编写了几乎全部代码，其他美术与素材来源独立。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:twelve-nights-nightwren-studio": {
+    "description": "围绕节日历、家务与交互道具的第一人称悬疑游戏。",
+    "aiUse": "作者将 AI 辅助编程归于 Claude，并说明使用生成语音；未审阅音频。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:neon-nitro-rush-shradz": {
+    "description": "霓虹城市街机赛车，具有对手车辆、距离目标和加速反馈。",
+    "aiUse": "作者披露代码、游戏文本及程序化素材使用了 AI 辅助。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:gridiron-27-hahaitstejas": {
+    "description": "浏览器美式足球游戏，具有虚构球队、局内状态与比分反馈。",
+    "aiUse": "作者披露代码、图形、声音与文本使用了 AI 辅助，并提供公开代码仓库。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:drift-kart-playogames": {
+    "description": "具有漂移、多赛道、对手车辆和比赛排名反馈的彩色卡丁车赛车。",
+    "aiUse": "作者披露 AI 辅助代码。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:skyline-leap-win985": {
+    "description": "具有蓄力跳跃、落点反馈及分数成长的屋顶跳跃游戏，原中文名为元气大跳跃。",
+    "aiUse": "作者披露 AI 辅助代码、图形和文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:warbanner-chess-pavelsevecek": {
+    "description": "具有人物化三维棋子、合法走法提示与棋谱的国际象棋游戏。",
+    "aiUse": "作者披露 AI 辅助代码，并提供包含 GPLv3 许可证文本的公开仓库；素材权利独立。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:ship-it-big-logistics-tycoon-malatesta-games": {
+    "description": "具有打包工位、包裹任务与运营进度的物流经营游戏。",
+    "aiUse": "Malatesta Games 披露代码和素材使用 AI 辅助，由人进行设计和审阅。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:find-the-golden-duck-malatesta-games": {
+    "description": "具有库存、搜寻地图和收集反馈的玩具鸭收集与自动化游戏。",
+    "aiUse": "Malatesta Games 披露代码和素材使用 AI 辅助，由人进行设计和审阅。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:shardfall-52in1": {
+    "description": "具有小地图、角色状态球与快捷栏的俯视三维地牢冒险游戏。",
+    "aiUse": "作者将代码、三维世界、声音与文本归于 Claude Code 中的 Claude Opus 5.5。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:t-minus-sixty-cocolitocollective": {
+    "description": "具有限时着陆、小队选择与船体状态的低多边形科幻自动战斗游戏。",
+    "aiUse": "作者披露 Claude Code 编程与 AI 辅助视觉素材，游戏由人主导。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:bad-take-gabriel-ravazzoli-ravazzoligabriel-commits": {
+    "description": "以电影摄影棚为主题的 2.5D 平台游戏，具有时间冻结机关、目标与导演耐心值。",
+    "aiUse": "作者将 Unreal 开发辅助归于 Claude，并将界面等制作辅助归于 ChatGPT/Codex。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:fantasy-world-5xnw-5xnw": {
+    "description": "以发光草地为场景、具有波次间升级机制的第三人称幻想动作 Roguelite。",
+    "aiUse": "作者披露 Claude 辅助 C# 编程与脚本生成三维美术。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:dig-dome-sam-hi": {
+    "description": "具有时限采矿任务与共享资源经济的第一人称采矿及穹顶防御游戏。",
+    "aiUse": "作者将代码和屏幕文本归于 Claude Code，素材包来源独立。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:god-s-ransom-dxvmxn": {
+    "description": "具有任务、探索与角色状态反馈的第一人称幻想地牢潜行动作游戏。",
+    "aiUse": "作者披露代码及制作素材使用 AI 辅助，开发帖子明确提到 Claude Code。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:once-upon-a-cut-angularstone": {
+    "description": "通过剪辑胶片改变片中游戏世界的第一人称解谜游戏。",
+    "aiUse": "作者披露 ChatGPT/Codex 编程辅助及人工整合的 AI 生成视觉素材。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:b2-yana1a": {
+    "description": "以地下室为场景、具有情境目标的第一人称心理探索游戏。",
+    "aiUse": "作者披露在 Unreal Engine 5 中使用 Codex 辅助编码与调试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:cinder-relay-marzz06-marzz06": {
+    "description": "实验性三维沙漠工厂模拟器，具有制造、传送带与恢复中继站里程碑；与 intrepion 的同名策略游戏不同。",
+    "aiUse": "作者称以 OpenAI Codex 自主开发作为实验，并非商业品质发行版。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:dunebreak-kfplay": {
+    "description": "具有沙滩和沙丘赛道、圈数与排名反馈的低多边形越野车赛车。",
+    "aiUse": "作者介绍使用 Claude Code、Three.js 与 Vite 构建游戏。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:fly-roadster-ubd-games": {
+    "description": "结合道路驾驶、加速和风格化飞行的竖屏街机游戏。",
+    "aiUse": "作者署名 Claude Code 和 Three.js，并说明游戏属于同人创作。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:jeju-summit-to-sea-gongdukr": {
+    "description": "结合空中圆环检查点、着陆与屋顶穿越的虚构岛屿竞速游戏。",
+    "aiUse": "作者介绍在 Unreal Engine 中使用 Claude Code 辅助以及程序化场景构建。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:ridgefall-kfplay": {
+    "description": "具有山地赛道及竞赛进度反馈的低多边形下坡自行车街机赛车。",
+    "aiUse": "作者介绍使用 Claude Code、Three.js 与 Vite 构建游戏。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:shifter-themanuelshift": {
+    "description": "具有沙地塑形、玩具车辆与场景目标的彩色施工解谜游戏。",
+    "aiUse": "作者报告 Claude Code 开发，并提供公开源码仓库。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:slime-homecoming-pajama-quest": {
+    "description": "竖屏 2.5D 史莱姆解谜游戏，具有障碍物与资源约束关卡。",
+    "aiUse": "作者说明核心代码由人编写，AI 辅助测试与打磨，并使用 Codex 协助 Blender 美术。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:s-l-i-m-e-simulated-life-in-manmade-environment-srfurst": {
+    "description": "具有工业场景障碍与计分计时挑战的三维史莱姆平台游戏。",
+    "aiUse": "作者将代码归于 Claude Code Agent，由团队主导与试玩调校。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:the-wind-remembers-sonel-lalphaes": {
+    "description": "具有滑翔、时间回溯和收集目标的横版叙事平台游戏。",
+    "aiUse": "作者团队介绍 Claude Code 编程及分层程序化美术。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:marble-king-director-s-cut-marble-king-1-4-players": {
+    "description": "具有切割制作流程、订单与库存的采石场经营游戏。",
+    "aiUse": "作者介绍 Claude Code 与 Codex 编程、人类主导调校及 AI 辅助模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:tall-enough-nurdauletsap": {
+    "description": "以剖面房屋为场景、具有物件堆叠玩法的固定视角 2.5D 节日装饰解谜。",
+    "aiUse": "作者页面署名 bubblytwist4337，并明确使用 Bash.tv 游戏构建器及 Claude Code 素材脚本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
   }
 }
