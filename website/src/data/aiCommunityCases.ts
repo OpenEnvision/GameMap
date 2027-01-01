@@ -48504,11 +48504,19 @@ export const aiCommunityCases: LearningPath[] = [
       "kind": "tutorial"
     },
     "demo": {
-      "label": "View source: A Clockwork Tail",
-      "url": "https://troy-chen.itch.io/a-clockwork-tail",
-      "kind": "source",
-      "note": "Author now lists free online browser play and demo/full ZIP containing HTML for local browsing, not native installers. No download, independent render, runtime/audio or puzzle solution. Selected practice stage and exact input/build unknown; author testing is not linked to this frame."
+      "label": "Play A Clockwork Tail",
+      "url": "https://dtaura.com/games/clockwork-tail/?entry=bridge&play=1",
+      "kind": "playable",
+      "note": "Official DTAURA English browser-play link for the Whaleback Bridge practice (WebGL 2 required; no ZIP download or account). Checked in a browser on 2027-01-01: rendered the 3D Whaleback Bridge scene and controls HUD; no gameplay playthrough, audio check, or puzzle solution claimed. The itch.io page remains linked for creator documentation, screenshot provenance, and demo/full HTML ZIPs; existing reuse-rights notes are unchanged."
     },
+    "distribution": [
+      {
+        "platform": "Official site (Chinese)",
+        "url": "https://dtaura.com/zh/games/clockwork-tail/?entry=bridge&play=1",
+        "kind": "playable",
+        "note": "Official DTAURA Simplified Chinese browser-play link for the Whaleback Bridge practice (WebGL 2 required; no ZIP download or account). Checked in a browser on 2027-01-01: rendered the localized 3D scene and controls HUD; no gameplay playthrough, audio check, or puzzle solution claimed."
+      }
+    ],
     "source": {
       "label": "View the project source",
       "url": "https://troy-chen.itch.io/a-clockwork-tail",
