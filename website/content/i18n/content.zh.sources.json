@@ -24308,5 +24308,160 @@
     "description": "3bb98da526ee55cf51e79f810668d468545ea52831ba710d23e55415008263d6",
     "aiUse": "5f1e93046cf46e88091bf49603d934c7947fe86d486ef429f9b2fab9949879da",
     "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "paper:paper-arxiv-2509-03682": {
+    "description": "4a706017dc42a44c71a84f9a0bc3791dd2eaa097d8d6ec2c78b3c52a6bb28058",
+    "classification": "f7907d74162f3201b7412fd6068b7b62ba4e05b54ab3f3ed4b8b5673d75bfe9d",
+    "topics": "efb67dc1c5ca1ec14f225d1e39b6546245487533eb0beccc75b40040985395dd"
+  },
+  "paper:paper-arxiv-2612-09618": {
+    "description": "81076a858a231b06659880e27933d035ed0cac92236569dbf6fc3e08fa3306d2",
+    "classification": "8b33abc22e8fe7b0cba558589a7c4d944d0b3ee0142cbd8f35a56ee52537f8a5",
+    "topics": "a9124aa822603ca13dea1e1ae7bfc2f39d1aca4ffb608e9ab22c043b689d595d"
+  },
+  "paper:paper-arxiv-2612-15179": {
+    "description": "6a887a6264e06c7aba95a8ecb5d20e643012b7061da7180438270ca423fddcf1",
+    "classification": "cbb841f38f26a1250572fd320ac9d2c0d24ea7040047e089d5e3ce16877afd33",
+    "topics": "2f3ae6ace4bb411463a001390b31530a3a000ad91f7ee3bb2f5a711288842538"
+  },
+  "paper:paper-arxiv-2612-47286": {
+    "description": "621914ea3f06aaa026a5057603e2700f0c818a9b68043f387b8f84e1107211f7",
+    "classification": "05f85981034d87bba1ba7804c2b0d11220ed1f5e8040adaa26fb865177c2d35f",
+    "topics": "309df036c7b50ede723755a57fcf5dad9548fab5829bb83ef5fd0b171e3a14eb"
+  },
+  "resource:marmor-andreadev3d": {
+    "summary": "061446e311704b2ac6b12a1a7a346d7a06688340d4d65f01b1788760a7f05d48",
+    "detail": "4f31e7b24502f4f03fb29297b5b877b771e4af72aee14f818d5a68380e146f96"
+  },
+  "resource:unslop-godot-deadinternet": {
+    "summary": "8da4e1a2e107cddc5cf08cc4f2753e6505f2563a51fa604037c35a32660db9e1",
+    "detail": "0ca12d9495973a2191b2967dafe10e94f2af1e73f3f6aa2b5642c7110a4d3c5d"
+  },
+  "example:koi-skyweave-zachstera3": {
+    "description": "bfc763a389ec5f4decd8e4aef565068f31ec51a01bcd61c928c548d54ffe4130",
+    "aiUse": "df84274f6cb00e19fc7beabb175b4a63069c441bf013fc0728eecb8dc9e78d99",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:fernbound-mkseo1012": {
+    "description": "39bc16c63ed013368562825437a43f458d29eb00f8cf59f175fe9fed0f546cdc",
+    "aiUse": "6b52fc75cdde36ad96d1159c4b2bc312ae31ec73052e54e98b8962471eeb2b62",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:nadir-after-hours-thevip3r": {
+    "description": "fd49dd357a1c3881b843bb9bf809fd54e4eec54942318db7f0cac1457a5cb225",
+    "aiUse": "e8aea0f477d04f7ad693a604cb6e96528cd236faf5ba1f2fd6732e42134b9c71",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:bay-nine-shine-byteway": {
+    "description": "bb8698be5be47d3b0297ca542d247ac5137b3c78b43f7f5eb72cd03a7aa9feb0",
+    "aiUse": "18909edcff53b01ee49922cefc85e3c0aef502d5642537e62c88522d3803d7fe",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:stretchy-2027-charbej": {
+    "description": "54afe394d890ece88385ecf866b393cd86ed8612a9de60219ce22ed283722c65",
+    "aiUse": "3678f306aed66a06b3c3bbbb2a2e28c1f8012f1c51308ba9673c8cef3b20322d",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:apex-tide-solstice-laravel840": {
+    "description": "f6436c9a4f8204f76dee6051805cf93036169b809f6e9339c9f23c8e6bbd7b2c",
+    "aiUse": "73810974d2c8d2618a979dea9af31345ff232a2db9008aeb334922d886711922",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:tiny-thieves-kiwitower": {
+    "description": "ae0eac77231588ec78c03176953764a499feff046ec1f90f03f79077689064b0",
+    "aiUse": "a987b39ec6895d45f68e6bb07bd9c93f0dfcacbaa597983da27534204cbda63d",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:echo-basin-vtj-pro": {
+    "description": "10bcf39eb887a65ae968e7ee3550cabb73b348a89e8e291647db9e6838b67ec9",
+    "aiUse": "12e94096cf025586aa60ad030e7bb1c90d41a2d464bdfb18512e89910b8f7a68",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:riftwake-mads0743": {
+    "description": "80dce145f752ad7c4cb651ac667de161240129d1314db1094751a66b1c7e5797",
+    "aiUse": "631b236ae2420f5c9dd9471e288a3e08c16d36c8d36511bc743a0dc244b3753d",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:snowrally-snowrally": {
+    "description": "61ffe0cab6dddc4f0ea7aa32c5a90d9d5f14678038f4f0494042443b1eb7a3dc",
+    "aiUse": "1c9983efb0185d009d270c4fb3de9f5406cf0808c1348183aad06405fda20b3a",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:spinpong-3d-table-tennis-apphrodite": {
+    "description": "e6d36ed3b715de35021973342a33ae0a201b1ec5101ec2bcc9a1236f733e1419",
+    "aiUse": "33ef4b2eddf58c0781121b7edc725776494900c812bd2e1fb5f2d3202494fc09",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:sunsail-compass-kenboot": {
+    "description": "13c366e0fc2c6b2d03cdb503493d059fb168c7a19961ad8bb8b5370e11c4c8e3",
+    "aiUse": "9fc27a70a95737a36e80a439d291e7a078b3635caf97152f78f18bd01f61a002",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9",
+    "title": "236fe2fb0bf9d94f642c73454adbfef7ea341303bd91637eb06bbc9b6d961bcd"
+  },
+  "example:genesis-genesismmo": {
+    "description": "69f81426fd25654d3e96cb945246cc97b9d7f4121389e536a1bf5d68cc521353",
+    "aiUse": "5e6c9ec331af22877bd9968f426dad9a5922f3c7e6ef1a57dfc4da91149893cf",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:after-the-last-show-uwsidkdksoaosks": {
+    "description": "4d1a61209dbd4d9069b07f69e59d2496670119f74cb44f3e81dac93708c5814f",
+    "aiUse": "ca9763dcbd4d55bc118b8b9fe6701cc9ef7d2fb8a336e243cc031fee4f6d0eff",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9",
+    "title": "1ce5021f011269ff0e30def3e67ba578c0bce0afbde0156d31e62118a23b3f74"
+  },
+  "example:missing-record-sametrt": {
+    "description": "6759f80586cd572f4fdb02d4db42083b5b224530479740fde8cb4aa4a9ac076d",
+    "aiUse": "0bb7adb6be40650b2fa537d8f19527266e4fbd159e18829052e56280e0bfa6db",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:cliff-jump-gozoho": {
+    "description": "41a1d7797dcb2aa4ddbab6ec884f5b2e35bd84e4003636e80ea3745c116c9112",
+    "aiUse": "9f3369b9e623f880a40b9ed2858f9fccf6f397ce3c0859ede511369a8641b4e3",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:dummyrun-bcosn": {
+    "description": "7408749a3dd05a733e9c186bccf2e5658c7db179e48bd99e925278c717ebc4d3",
+    "aiUse": "c4cee297dd83968ab8de65b87e456dadbb062d5684b711e15fd0a506ad19c1b7",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:grip-tide-brightgust": {
+    "description": "919f4b2ede1fd10102d23af884beae383e9a3715075babe3f3bf8d2899b89939",
+    "aiUse": "a326885a57fcf8eca58212ba8079aa0945090bdff0244b72435a74b7fd8299b4",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:none-of-it-gets-through-quantumwhisker": {
+    "description": "d283b2fcbce84eccb214c277de21e21dde68c79d76f8c64f10cbd8d85a0746cc",
+    "aiUse": "0b08e33005d2dc168533844d85309171f7ac7068a5f8e03837e8b01733de5543",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:night-frequency-sametrt": {
+    "description": "8f1a59c671c11c7bc09b16cb140f5300088ba29e1478e0a368c561e72482da55",
+    "aiUse": "87e16cc17fba46bf60bf7d2a62e5c6faec684e1fe37e8f22349329598a738047",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:silkborne-to-bay-thienhuynh95": {
+    "description": "f2aa146de3051b08401901d5239d680e4d4be4a541dc040a76f7b556c12d8926",
+    "aiUse": "58d9a4d66a861948653f38c18c4752778618e002f72983973935fc78eb7adc5c",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:time-fracture-benochansong": {
+    "description": "666743d27a5a5a95473a152072633b9bbc5f7fc1c438989ec8e6f854ffa2101a",
+    "aiUse": "e2a6596dd3dfe6f7d6ffedb103f302b6de3c9fdd494fdd561a344c88fb731e25",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:inspection-line-3-zak3939": {
+    "description": "840f89d23eae51fc6811bfe532e6be90650b2871b54ebe449ea56bf21d29c5a2",
+    "aiUse": "f6bdf7ca8dcf7c07033d40b4be59cc288481531df27c965c3347fe6a812b7b17",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:sing-us-skyward-first-flight-bryanchen0330": {
+    "description": "1ef9593447b32c700db90b7b9f3964635d81b9b04a66b295313196fffb157b10",
+    "aiUse": "f2a755b74b86b2711b556d57512face1a402327f5541a9eeb50c6d0d1b67b5b7",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:the-last-check-in-ooo226256-cmd": {
+    "description": "ae532382d0e65af71993ce0c5db3b93ba8bae77e688cf48bd42f17b5c25a5eec",
+    "aiUse": "44747346680faded9637fc691a05895096cab8a0a20f1af4a14b7c9f07c12144",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
   }
 }

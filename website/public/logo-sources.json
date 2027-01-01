@@ -10524,5 +10524,23 @@
     "logoSourceUrl": null,
     "notes": "Creator or maintainer credit only from pinned first-party source. The pinned skill describes inspecting the actual gameplay camera, comparing the same scene seed, camera and quality setting, and preserving controls and collision during visual refinement. Reviewed JavaScript implements bounded seeded XZ scattering and camera-frustum projection; the latter explicitly does not test occlusion. Root LICENSE was not found at the reviewed commit, so no open-source license is claimed for the skill or helper. An included MIT reference notice identifies EKKOLearnAI's separate inch-away project; reference imagery and the skill's original rights are not conflated. No skill installation, original image acquisition, code execution or gameplay validation. No logo or media adopted.",
     "sha256": null
+  },
+  "marmor-andreadev3d": {
+    "organization": "AndreaDev3D",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/NOTICE",
+    "logoSourceUrl": null,
+    "notes": "Pinned NOTICE credits AndreaDev3D modifications, wrong-nebula and upstream Forma contributors, with Blender ports separate. GPL-3.0-or-later code; no logo or asset adopted.",
+    "sha256": null
+  },
+  "unslop-godot-deadinternet": {
+    "organization": "Dead Internet",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT license credits Dead Internet. Source-only project review; native probes optional and not independently run. No logo or asset adopted.",
+    "sha256": null
   }
 }

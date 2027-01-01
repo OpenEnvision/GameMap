@@ -336,6 +336,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "game-ready-one-click-mavorklith",
           "windtree-michalogene",
           "artifactgen-nikhilverma",
+          "marmor-andreadev3d",
         ],
         check:
           "Inspect the silhouette at the gameplay camera distance. Apply scale and confirm the pivot before export.",

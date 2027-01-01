@@ -28160,6 +28160,55 @@
     "verified": "2027-01-01"
   },
   {
+    "id": "marmor-andreadev3d",
+    "name": "Marmor",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-oriented Rust solid-modeling tool with scriptable geometry, inspection, asset export and MCP.",
+    "detail": "Pinned v0.8.0 workspace and README describe headless constructive modeling, geometric lint/inspection, CPU previews, LOD and collision export, and explicit rig/animation clips. NOTICE identifies a GPL-3.0-or-later fork of Forma (now Sculta) and ports from Blender. Reported modeling parity, performance and agent comparisons are maintainer measurements, not independent evidence across all assets. Code license GPL-3.0-or-later; output, model and third-party terms separate. No install, generation or runtime performed.",
+    "url": "https://github.com/AndreaDev3D/Marmor",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/AndreaDev3D/Marmor/tree/f0b0fdf932ce776650b60f1fe2f2952673f6b376"
+      },
+      {
+        "label": "Pinned project code license",
+        "url": "https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/LICENSE"
+      },
+      {
+        "label": "Pinned author README",
+        "url": "https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/README.md"
+      },
+      {
+        "label": "Pinned upstream and change attribution",
+        "url": "https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/NOTICE"
+      },
+      {
+        "label": "Pinned workspace metadata",
+        "url": "https://github.com/AndreaDev3D/Marmor/blob/f0b0fdf932ce776650b60f1fe2f2952673f6b376/Cargo.toml"
+      }
+    ],
+    "tags": [
+      "Rust",
+      "MCP",
+      "Solid modeling",
+      "GLB",
+      "Game asset inspection"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
     "id": "blender",
     "name": "Blender",
     "category": "3d",
@@ -42387,6 +42436,51 @@
     ],
     "stages": [
       "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "unslop-godot-deadinternet",
+    "name": "Unslop Godot",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Godot 4 agent-oriented offline code and scene scanner with scoped fix previews and optional sandboxed runtime probes.",
+    "detail": "Pinned MIT project checks scripts, scenes and settings against versioned Godot metadata. Author example reports frame-rate dependent movement and a fixed-delta check; phase0 documentation distinguishes static class-reference facts from runtime probes on five macOS builds. Coverage is not proof of every Godot version or platform; native runtime tests require an installed trusted engine and project. No installation, test execution or edits to another project made.",
+    "url": "https://github.com/DeadInternetStudios/unslop-godot",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/DeadInternetStudios/unslop-godot/tree/64115df06029998727d5a24ea667c3fc508948c4"
+      },
+      {
+        "label": "Pinned MIT code license",
+        "url": "https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/LICENSE"
+      },
+      {
+        "label": "Pinned author README",
+        "url": "https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/README.md"
+      },
+      {
+        "label": "Pinned author validation and limitations",
+        "url": "https://github.com/DeadInternetStudios/unslop-godot/blob/64115df06029998727d5a24ea667c3fc508948c4/docs/phase0.md"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "GDScript",
+      "Static analysis",
+      "Agent skill",
+      "Playtest diagnostics"
+    ],
+    "stages": [
+      "code",
       "test"
     ],
     "dimensions": [

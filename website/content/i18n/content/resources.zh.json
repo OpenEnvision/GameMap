@@ -4531,5 +4531,13 @@
   "resource:threejs-scene-craft-cerate": {
     "summary": "面向玩家视角场景构图、精修和视觉检查的 Codex Skill 与 JavaScript 辅助模块。",
     "detail": "固定版本技能文档描述从实际游戏相机检查场景，对比同一场景种子、机位和画质设置，精修时保留操控与碰撞。已查阅 JavaScript 代码实现有边界的固定种子 XZ 散布与相机视锥投影，后者明确不判断遮挡。审阅提交未找到根 LICENSE，因此不声称技能或辅助代码采用开源许可。附带 MIT 参考声明指向 EKKOLearnAI 的独立 inch-away 项目，参考图与技能本身的权利不可混同。未安装技能、获取原图、执行代码或验证实际游戏。"
+  },
+  "resource:marmor-andreadev3d": {
+    "summary": "面向 Agent 的 Rust 实体建模工具，提供脚本几何、检查、资产导出与 MCP。",
+    "detail": "固定 v0.8.0 工作区与 README 说明无窗口构造式建模、几何 lint 与检查、CPU 预览、LOD 和碰撞导出，以及显式绑定与动画片段。NOTICE 标明基于 Forma（现 Sculta）的 GPL-3.0-or-later 派生项目及 Blender 算法移植。建模功能对比、性能与 Agent 比较由维护者报告，并非所有资产的独立实证。代码许可 GPL-3.0-or-later，输出、模型及第三方许可独立；未安装、生成或运行。"
+  },
+  "resource:unslop-godot-deadinternet": {
+    "summary": "面向 Godot 4 Agent 的离线代码与场景扫描器，支持限定修复预览和可选隔离运行探针。",
+    "detail": "固定 MIT 项目依据 Godot 版本元数据检查脚本、场景及设置。作者示例报告帧率相关运动和修复后的时间步长验证；phase0 文档区分类参考静态事实与五个 macOS 版本的运行探针。覆盖不证明所有 Godot 版本或平台；原生运行测试要求已安装的可信引擎与项目。未安装、执行测试或修改其他项目。"
   }
 }
