@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1044 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1047 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -27,11 +27,11 @@ This catalog lists **1044 resources** across game engines, assets, coding agents
 
 - [1. Coding agents](#agents) — 26 resources
 - [2. Engine & creation MCP servers](#engine-mcp) — 19 resources
-- [3. Engines & rendering](#engines) — 165 resources
+- [3. Engines & rendering](#engines) — 166 resources
 - [4. 2D art & sprites](#2d) — 345 resources
 - [5. 3D assets & animation](#3d) — 251 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 171 resources
+- [7. Game creation & design](#production) — 173 resources
 - [8. Publishing](#publishing) — 27 resources
 
 <a id="agents"></a>
@@ -446,6 +446,7 @@ Tags: `Unity` · `MCP` · `Game QA`. Source reviewed: 2026-12-30. Further readin
 | [BrioJS Core](https://github.com/brio-js/core) · 2026 | Web 2D and 3D game engine with seeded simulation, explicit stepping and serializable checkpoints. | Tools & platforms | Coding / Testing |
 | [Maul2D](https://github.com/Rawframe-Project/maul2d) · 2026 | C17 game physics library designed for deterministic snapshots, rollback and replay. | Tools & platforms | Coding / Testing |
 | [Ludra](https://github.com/ersingvn/ludra) · 2026 | Agent-oriented 2D and 3D game engine with deterministic simulation, gameplay assertions, search and visual review. | Tools & platforms | Coding / Testing |
+| [Hexcore](https://github.com/sean3z/hexcore) · 2026 | Godot 4.5 party-RPG rules framework with YAML campaign schemas and a standalone validation CLI. | Tools & platforms | Coding / Scenes / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -515,6 +516,12 @@ Tags: `Game physics` · `Rollback` · `Determinism` · `Replay`. Source reviewed
 Author v1.0 documentation describes scene JSON, fixed-step simulation, ordinary input replay, assertions, level-solving and fuzzing, and rendered screenshots from browser-based review. A scripted passing path is not proof of general playability; heuristic quality flags do not certify aesthetics. Development recordings may contain player sessions and were not accessed. Exact author push CI and Release workflow summaries succeeded; job-level evidence was unavailable, so test or platform coverage is not independently established. MIT original software credits Ludra contributors; dependencies, game assets and recordings have separate terms. No package, model, audio, user recording, engine or game was accessed or run.
 
 Tags: `Game engine` · `Deterministic simulation` · `Playtesting` · `Level verification`. Source reviewed: 2026-12-30. Further reading: [Pinned author source](https://github.com/ersingvn/ludra/tree/2787bb9ab458e0b82291f348563fce2b6a643604) · [MIT original software license](https://github.com/ersingvn/ludra/blob/2787bb9ab458e0b82291f348563fce2b6a643604/LICENSE) · [Pinned author documentation](https://github.com/ersingvn/ludra/blob/2787bb9ab458e0b82291f348563fce2b6a643604/README.md) · [Exact author CI workflow summary](https://github.com/ersingvn/ludra/actions/runs/50549583430) · [Exact author release workflow summary](https://github.com/ersingvn/ludra/actions/runs/50551032119)
+
+**[Hexcore](https://github.com/sean3z/hexcore)**
+
+The pinned Apache-2.0 C++26/Godot GDExtension repository explicitly identifies itself as a framework, not a game or campaign editor. It separates consumer game scenes and assets from rules, data, schema validation, and pack loading. The actual hexcore-lint entry point accepts campaign or content paths and save files, passes schema/data/asset roots to lint_path, and reports errors with nonzero exit status. The author describes an unstable 0.x API and a ctest binding-documentation check. These are pinned source observations, not an independent run, full campaign verification, or a claim that lint proves gameplay. An older author-published itch page reports AI-assisted code and separately credits SRD 5.1 under CC BY 4.0; the framework license does not by itself license every campaign or asset. No install, package, audio or account used.
+
+Tags: `Godot` · `RPG framework` · `YAML` · `Content schemas` · `Campaign validation`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/sean3z/hexcore/tree/003e3dbc59e3092594f77fc6003be65e60cf8c40) · [Pinned Apache-2.0 license](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/LICENSE) · [Pinned framework README](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/README.md) · [Pinned campaign authoring guide](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/docs/your-first-campaign.md) · [Pinned validation CLI source](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/tools/hexcore_lint.cpp) · [Pinned Godot API documentation](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/docs/api.md) · [Creator publication and AI disclosure](https://sean3z.itch.io/hexcore)
 
 </details>
 
@@ -7959,6 +7966,8 @@ Tags: `Multiplayer` · `Game backend` · `Matchmaking` · `Player data`. Source 
 | [Isometric Game Agent Skills](https://github.com/0xheycat/isometric-game-skills) · 2026 | Agent skill collection for isometric asset pipelines, tilemaps, depth sorting, picking and Canvas2D scene prototypes. | Tools & platforms | Planning / Assets / Coding / Testing |
 | [ForgeSkills](https://github.com/sekaikx/ForgeSkills) · 2026 | Artifact-gated game development skills with measurable visual and geometry verification. | Tools & platforms | Coding / Assets / Scenes / Testing |
 | [Meng To Game Development Skills](https://github.com/MengTo/Skills/tree/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development) · 2026 | Three.js and web-game workflows for asset contracts, gameplay verification, performance and release evidence. | Tools & platforms | Assets / Coding / Testing / Shipping |
+| [Godot Skills (vl4dt)](https://github.com/vl4dt/godot-skills) · 2026 | Godot 4.x agent skills with a Pi package and a headless development and testing workflow. | Tools & platforms | Coding / Scenes / Testing / Shipping |
+| [Blender Agent Studio](https://github.com/ifBars/blender-agent-studio) · 2026 | Agent-guided Blender modeling and animation workflows with technical and visual asset checks. | Tools & platforms | Assets / Scenes / Testing |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -8056,6 +8065,18 @@ Tags: `Agent skills` · `Game development` · `Artifact gates` · `Blender` · `
 The pinned MIT repository includes a distinct game-development skill family with gameplay architecture, asset pipeline, mobile, deterministic test fixtures, real browser player journeys and exact-commit release/read-back guidance. Source documents explicitly separate catalog-only or review-only assets from runtime integration, and local build readiness from production proof. These are authored procedures; their performance or coverage is not independently verified. No installation, asset/model generation, browser game execution or third-party API access performed.
 
 Tags: `Agent skills` · `Three.js` · `Game asset contracts` · `Browser QA` · `Release verification`. Source reviewed: 2027-01-01. Further reading: [Pinned game development skill family](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/README.md) · [Pinned repository MIT license](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/LICENSE) · [Pinned browser QA skill](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/test-playable-web-games/SKILL.md) · [Pinned deployment verification skill](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/ship-web-games/SKILL.md) · [Pinned rigged asset contract skill](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/build-rigged-game-assets/SKILL.md)
+
+**[Godot Skills (vl4dt)](https://github.com/vl4dt/godot-skills)**
+
+The pinned MIT package declares Pi skill discovery through skills/* and contains a headless workflow separating parse checks, project import, gdUnit4 tests and runtime smoke checks. It explicitly warns that parsing alone misses broken node paths, autoload dependencies and runtime type errors. README describes Godot 4.7 coverage, but this is source documentation rather than independent version or export verification. No package, editor, runtime, payments or credentials used.
+
+Tags: `Godot` · `Agent skills` · `Pi` · `Headless validation` · `Game testing`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/vl4dt/godot-skills/tree/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8) · [Pinned MIT license](https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/LICENSE) · [Pinned author README](https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/README.md) · [Pinned Pi package manifest](https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/package.json) · [Pinned headless validation workflow](https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/skills/godot-headless-workflow/SKILL.md)
+
+**[Blender Agent Studio](https://github.com/ifBars/blender-agent-studio)**
+
+The pinned MIT plugin documents editable Blender assets, evaluated topology and hierarchy checks, locomotion contacts, critical poses and fresh-import comparisons. Its author paired evidence compares five skill versus plain-Codex samples without MCP: the skill condition passed all five technical gates, but one lantern repeat lost all three blinded visual votes; every paired skill condition used more reported tokens. Some visual reviews rerendered baseline scenes with ground hidden while retaining original technical results. Separate Claude samples lack a baseline. These are small author-reported checks, not independent verification or continuous-motion proof. No installation, Blender execution, assets or audio obtained.
+
+Tags: `Blender` · `Agent skills` · `Animation` · `Asset validation` · `Paired evidence`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/ifBars/blender-agent-studio/tree/7064352f6e1aa812518ad9da320bb7737f97232b) · [Pinned MIT license](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/LICENSE) · [Pinned author README](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/README.md) · [Pinned animation workflow](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/plugins/blender-agent-studio/skills/blender-animation-workflow/SKILL.md) · [Pinned asset-validation workflow](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/plugins/blender-agent-studio/skills/blender-asset-validation/SKILL.md) · [Pinned paired quality evidence and failures](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/docs/plugin-quality-evidence.md)
 
 </details>
 

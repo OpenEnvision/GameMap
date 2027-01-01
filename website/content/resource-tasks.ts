@@ -54,6 +54,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "b2d-bjarneo",
           "corvus-aegisodin",
           "yantra-engine-sbdhkfl",
+          "hexcore-rules-framework",
         ],
       },
       {
@@ -605,6 +606,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "isometric-game-agent-skills-0xheycat",
           "forgeskills-sekaikx",
           "mengto-game-development-skills",
+          "vl4dt-godot-skills",
+          "blender-agent-studio-ifbars",
         ],
       },
       {

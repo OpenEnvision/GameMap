@@ -14377,5 +14377,245 @@
       "查阅作者页面和作者公开的真实游戏画面。",
       "观察虚构局内状态；未独立运行、获取游戏包或音频。"
     ]
+  },
+  "example:torched-erathul": {
+    "description": "具有甜点制作和订单评分的风格化烹饪街机游戏。",
+    "aiUse": "作者披露 Claude Code 辅助编程、着色器和测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:last-ember-milchinien": {
+    "description": "具有火炬资源、遭遇和升级机制的像素生存游戏。",
+    "aiUse": "作者披露 Claude Code 编写代码与程序化像素画。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:wolfpack-vendatta77": {
+    "description": "具有狼群成长和波次推进的俯视卡通游戏。",
+    "aiUse": "作者披露多 Claude 智能体参与制作，并由人类指导设计和试玩；未明确具体客户端。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:light-x-dungeon-rombotnik": {
+    "description": "具有有限照明资源和角色成长的第一人称队伍地牢游戏。",
+    "aiUse": "作者披露 Claude Code 参与编程、内容与实现。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:the-common-spare-epic-vultures": {
+    "description": "在固定视角市场中为各店铺分配共享电机的解谜游戏。",
+    "aiUse": "作者披露 ChatGPT 辅助 JavaScript、写作及程序化美术和声音编程。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:purrcel-express-gentlemanlemur": {
+    "description": "具有码头交互的低多边形岛屿航海与包裹配送游戏。",
+    "aiUse": "作者披露 Claude 编写代码，并由创作者亲自设计和建模岛屿。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:helio-chase-the-light-manxiaqu": {
+    "description": "在风景化滑翔航线中限时追逐发光圆环的游戏。",
+    "aiUse": "作者披露 AI 辅助游戏代码与 Three.js 程序化场景，未明确具体助手。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:cubed-out-b-games-assets": {
+    "description": "具有机器人和清理任务的第三人称卡通游戏。",
+    "aiUse": "作者披露 Claude 编写代码、文本和翻译，并通过代码生成素材。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:fiefcraft-vitx8": {
+    "description": "具有资源管理和模拟速度控制的中世纪定居点经营游戏。",
+    "aiUse": "作者披露 Claude 和 OpenAI Codex 辅助代码及素材生成脚本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:pixelbastion-gabomoncio": {
+    "description": "具有像素英雄、资源和可切换视角的奇幻波次防御策略游戏。",
+    "aiUse": "作者披露 Claude 辅助编写大量 Godot C# 代码，由创作者指导和测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:total-control-football-2027-carlos1988rm": {
+    "description": "具有球队成长及作者所述可玩 3D 比赛的足球经理游戏。",
+    "aiUse": "作者披露 Claude 辅助代码和文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:sauria-dr-raf": {
+    "description": "具有栖息地建设、游客与动物状态管理的恐龙公园经营游戏。",
+    "aiUse": "作者披露 Claude 辅助代码和文本，并单独署名人类制作的恐龙模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:wayfarer-macambogames": {
+    "description": "通过旋转立方体世界、连接水道并引导探险者的解谜游戏。",
+    "aiUse": "作者披露 Claude 辅助代码和文本，另行署名人类制作的模型和纹理。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:visiting-hours-mxdo": {
+    "description": "通过辨认变化和拍摄影像恢复记忆的第一人称观察解谜游戏。",
+    "aiUse": "作者披露 Claude 辅助 C# 代码、Blender 脚本和故事写作。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:kate-ment-mpider": {
+    "description": "通过物体属性转移进行解谜的复古第一人称冒险游戏。",
+    "aiUse": "开发者披露 AI 辅助编程、素材生成及技术测试，未确认具体助手。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:grand-apex-boseit-studio": {
+    "description": "具有驾驶舱视角、圈速和驾驶模式的虚构方程式赛道赛车游戏。",
+    "aiUse": "作者披露 AI 辅助代码；具体编码助手和独立运行情况未验证。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:le-voyage-last-convoy-that-s-it-studio": {
+    "description": "具有车辆维护与探索的第一人称抢先体验生存公路冒险。",
+    "aiUse": "作者披露 AI 辅助代码和其他制作环节，未明确编码客户端。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:skrrrt-rashed-khalifa-crashed-games": {
+    "description": "具有车道节奏目标、交通和连击计分的低多边形节奏驾驶游戏。",
+    "aiUse": "作者披露 AI 辅助代码和界面动画，视觉素材由人类制作。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:party-cart-sterep": {
+    "description": "具有赛道、对手和赛车自定义的卡通卡丁车课程项目。",
+    "aiUse": "作者页面披露 AI 辅助代码与图形，未明确具体工具和程度。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:sneckdowner-feral-worlds": {
+    "description": "具有除雪、任务及资源管理的讽刺性扫雪车模拟游戏。",
+    "aiUse": "作者团队披露 Claude 和 Google Antigravity 参与代码和程序化素材制作。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:courier-rush-titotimmie": {
+    "description": "具有包裹配送、路线和时间限制的风格化社区配送游戏。",
+    "aiUse": "作者披露 Claude 编写 Godot GDScript，由人类指导设计并审阅。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:keep-the-fire-crambeary": {
+    "description": "具有物资、保暖和家庭交互的五日第一人称冬季生存游戏。",
+    "aiUse": "作者披露 Claude、Codex 和 Gemini 辅助编码。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:peace-probably-orvakoz": {
+    "description": "具有接触决策和置信度反馈的第一人称外星翻译选择游戏。",
+    "aiUse": "作者披露 Grok Bot 编写代码与程序化美术，未确认具体 Grok 编码产品。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:last-night-at-bayfront-viral-shift-firmavirtual": {
+    "description": "具有影像收集与值班进度的霓虹第一人称摄像生存游戏。",
+    "aiUse": "作者披露 AI 辅助代码和界面文本，并署名人类制作的第三方模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:diebytile-mpekvoup": {
+    "description": "具有六边形棋盘遭遇和骰子卡牌效果的黑暗桌游构筑 Roguelite。",
+    "aiUse": "作者披露 AI 辅助代码，未明确助手。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:nightpilot-particle-arena": {
+    "description": "具有驾驶舱视角、自由飞行和竞速模式的科幻城市飞行游戏。",
+    "aiUse": "作者披露 Claude 编写游戏代码并通过代码生成场景。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:urban-fishing-kitty-sprinklez": {
+    "description": "具有鱼饵、计时抛竿和社区探索的俯视城市钓鱼游戏。",
+    "aiUse": "作者披露 AI 编码工具辅助制作，未明确具体助手。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:dungeon-delve-tiny-ember-studio": {
+    "description": "使用开发者可复用组件包制作的四房间紧凑 3D 奇幻地牢演示。",
+    "aiUse": "作者披露 Claude 辅助代码、ChatGPT 参与测试和评审；作者报告的测试并非独立复验。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:yesterkeep-xmflrtm2": {
+    "description": "在探索时冻结另一时代的时间切换地牢 Roguelite。",
+    "aiUse": "作者披露 Claude 辅助代码；固定作者 README 佐证时间切换机制。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:thornwick-the-lost-art-of-aliera-play-box-tech": {
+    "description": "具有牌组构建和微缩 3D 战斗棋盘的奇幻卡牌对决冒险。",
+    "aiUse": "作者披露 Claude 辅助代码与界面文本，Gemini 辅助部分图像。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
   }
 }

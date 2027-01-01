@@ -10596,5 +10596,32 @@
     "logoSourceUrl": null,
     "notes": "Pinned MIT license credits Meng To. Scoped game-development family only; separate third-party asset/provider terms; no logo or asset adopted.",
     "sha256": null
+  },
+  "vl4dt-godot-skills": {
+    "organization": "RoboCat (vl4dt)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and MIT license text; only maintainer identity displayed. No logo or artifact adopted; no installation, execution or independent validation.",
+    "sha256": null
+  },
+  "blender-agent-studio-ifbars": {
+    "organization": "Bars (ifBars)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and MIT license text; only maintainer identity displayed. No logo or artifact adopted; no installation, execution or independent validation.",
+    "sha256": null
+  },
+  "hexcore-rules-framework": {
+    "organization": "Sean Wragg (sean3z)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and Apache-2.0 license; older author page separately identifies creator and AI-assisted code. No logo or asset adopted; source-only review.",
+    "sha256": null
   }
 }

@@ -88377,5 +88377,66 @@
         "Reviewed arXiv v2, sections VI–VIII. Published article metadata corroborated by IEEE Computer Society. Author report and qualitative findings only; no game source, assets or runtime obtained."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2506-19359",
+    "title": "Evolutionary Level Repair",
+    "description": "Evolutionary search and quality-diversity methods for repairing nonfunctional generated game levels with limited edits.",
+    "authors": "Debosmita Bhaumik, Julian Togelius, Georgios N. Yannakakis, Ahmed Khalifa",
+    "year": 2025,
+    "publication": "GECCO 2025 Companion, Malaga, July 2025, pp. 771–774; reviewed arXiv v1, June 24, 2025",
+    "referenceType": "conference-paper",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "model"
+    ],
+    "topics": [
+      "Level repair",
+      "Quality diversity search",
+      "Procedural content generation"
+    ],
+    "url": "https://arxiv.org/abs/2506.19359v1",
+    "arxivId": "2506.19359",
+    "pdfUrl": "https://arxiv.org/pdf/2506.19359v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author preprint",
+        "url": "https://arxiv.org/abs/2506.19359v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned methods, experiment and limitations",
+        "url": "https://arxiv.org/html/2506.19359v1"
+      }
+    ],
+    "classification": "Sections 2–4 compare evolution strategy and MAP-Elites with random search and hill climbing using 20 generated, initially unplayable Lode Runner levels. They excluded levels below 30% initial playability, based on gold reachability and exploration rather than human play. The authors report all input levels repaired by hill climbing, ES and MAP-Elites, random search success of 26%, and archive coverage of 25% for ES versus 68% for MAP-Elites. MAP-Elites uses 2 million evaluations compared with 200,000 for ES and baselines; time cost and unused added ropes/ladders are acknowledged limitations. No implementation code identified in the reviewed version or title search; no independent reproduction.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author preprint",
+          "url": "https://arxiv.org/abs/2506.19359v1"
+        },
+        {
+          "label": "Versioned methods, experiment and limitations",
+          "url": "https://arxiv.org/html/2506.19359v1"
+        },
+        {
+          "label": "University of Malta bibliographic repository",
+          "url": "https://www.um.edu.mt/library/oar/handle/123456789/147355"
+        }
+      ],
+      "notes": [
+        "Reviewed arXiv v1. Institutional repository verifies published venue and pages. Publisher DOI could not be opened, not asserted here. No game level files, assets, models or runtime obtained. Results are author-reported and limited to the stated benchmark and constraints."
+      ]
+    }
   }
 ]

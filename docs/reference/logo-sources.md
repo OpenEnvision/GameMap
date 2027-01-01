@@ -111,6 +111,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | b2d | Bjarne Oeverli | creator | [Primary source](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/LICENSE) | No published project mark | Maintainer name only |
 | Corvus | The Corvus Contributors | creator | [Primary source](https://github.com/AegisOdin/Corvus/blob/5ec6dbdea7c271ebd7efcdbbd978dd5dfe6af48a/LICENSE-MIT) | No published project mark | Maintainer name only |
 | Yantra Engine | sbdhkfl | creator | [Primary source](https://github.com/sbdhkfl/yantra-engine/blob/8ac682bff28a07b1bb724b72fa7afbe634c6bba1/LICENSE) | No published project mark | Maintainer name only |
+| Hexcore | Sean Wragg (sean3z) | creator | [Primary source](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/LICENSE) | No published project mark | Maintainer name only |
 | Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Add and unload an Addressables scene | Unity | brand | [Primary source](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
@@ -1073,6 +1074,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Isometric Game Agent Skills | 0xheycat | creator | [Primary source](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/LICENSE) | No published project mark | Maintainer name only |
 | ForgeSkills | sekaikx | creator | [Primary source](https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/README.md) | No published project mark | Maintainer name only |
 | Meng To Game Development Skills | Meng To | creator | [Primary source](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/LICENSE) | No published project mark | Maintainer name only |
+| Godot Skills (vl4dt) | RoboCat (vl4dt) | creator | [Primary source](https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/LICENSE) | No published project mark | Maintainer name only |
+| Blender Agent Studio | Bars (ifBars) | creator | [Primary source](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/LICENSE) | No published project mark | Maintainer name only |
 | CrazyGames | CrazyGames | brand | [Primary source](https://developer.crazygames.com/) | [Original image](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
 | Epic Games Store | Epic Games / Epic Games Store | brand | [Primary source](https://store.epicgames.com/en-US/distribution) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | GOG | GOG | brand | [Primary source](https://www.gog.com/pressroom/press-kit/) | [Original image](https://www.gog.com/pressroom/wp-content/uploads/2025/06/GOG_LOGO_DARK.png) | <code>logos/gog-e8ee9c8c97d9.png</code> |
@@ -1514,6 +1517,10 @@ Pinned maintainer credit: The Corvus Contributors. MIT OR Apache-2.0 as Cargo.to
 ### Yantra Engine
 
 Pinned maintainer credit: sbdhkfl. MIT; host, dependencies and third-party rights separate. No logo or asset adopted.
+
+### Hexcore
+
+Public pinned maintainer repository and Apache-2.0 license; older author page separately identifies creator and AI-assisted code. No logo or asset adopted; source-only review.
 
 ### Unreal Engine · Stream the Sun Temple patio
 
@@ -5362,6 +5369,14 @@ Public pinned creator repository; Apache-2.0 license text. Maintainer account se
 ### Meng To Game Development Skills
 
 Pinned MIT license credits Meng To. Scoped game-development family only; separate third-party asset/provider terms; no logo or asset adopted.
+
+### Godot Skills (vl4dt)
+
+Public pinned maintainer repository and MIT license text; only maintainer identity displayed. No logo or artifact adopted; no installation, execution or independent validation.
+
+### Blender Agent Studio
+
+Public pinned maintainer repository and MIT license text; only maintainer identity displayed. No logo or artifact adopted; no installation, execution or independent validation.
 
 ### CrazyGames
 
