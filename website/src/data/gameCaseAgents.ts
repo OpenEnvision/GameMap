@@ -2297,4 +2297,13 @@ export const gameCaseAgents: Record<string, AttributionAgentId[]> = {
   "ai-2030-uprising-josh-hunt-datumfoundrynine": ["claude-code","gemini-model"],
   "peel-off-one-small-task": ["other"],
   "boost-or-die-feralfa-iron-falcon-games": ["other"],
+  "cold-orbit-dawnline-yahgoo-cold-orbit-dawnline-contributors": ["codex"],
+  "monsoon-echo-dheeraj-k": ["chatgpt","codex"],
+  "strada-gt-chris-awad": ["chatgpt"],
+  "gravity-zero-vincenzo-afk-code-license-names-bharani-kumar-s": ["claude-model"],
+  "root-routes-hquanhocuit": ["codex"],
+  "hang-in-there-khaled-alkhawaldeh": ["claude-code"],
+  "rimefall-ammosu": ["codex"],
+  "karayel-halitgoymen": ["claude-model"],
+  "opus-5-6-football-opus-5-6-football-contributors-az9713": ["claude-model"],
 };

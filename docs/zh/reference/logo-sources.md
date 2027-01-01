@@ -704,6 +704,28 @@
 | Game Juice | Mark Rogers (m4bwav) | 维护者 | [一手来源](https://github.com/m4bwav/game-juice/blob/621db7714f1ea1faa381fbf2e9d5274a0c73f6c6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Pixelator | Erman Cekic | 维护者 | [一手来源](https://github.com/ermancekic/Pixelator/blob/330719d6f3f270ba202b6adb2ae1e7bfca383be2/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | deslop-game | jvallejodev (jvallejoarguez) | 维护者 | [一手来源](https://github.com/jvallejoarguez/deslop-game/blob/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Alan Studios Framework | Alan Nicolas / Alan Studios | 维护者 | [一手来源](https://github.com/oalanicolas/alanstudio-framework/blob/8e9315d3ca90be8d3955eb4de5d28c568b826df9/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Nick Game Skills | Nivesh Gajengi (nickthelegend) | 维护者 | [一手来源](https://github.com/nickthelegend/nick-game-skills/blob/8f178b4700ab394c999ad0af679bff4dbb7d01c8/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| 2D GameDev Architect (GDA) | sebakine | 维护者 | [一手来源](https://github.com/sebakine/2d-gamedev-architect-skill/blob/bca50bc76f40ee8a0d212e6787c90b8462c2ff47/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| PennyBuff | MeshBrief contributors (FaeMesh1) | 维护者 | [一手来源](https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Trinkle | Jiufeng Li (CoreSheep) | 维护者 | [一手来源](https://github.com/CoreSheep/trinkle/blob/0779d24467019e713f4e2c742dd212280a9e11d3/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Game UX Skill | hiddentao | 维护者 | [一手来源](https://github.com/hiddentao/game-ux-skill/blob/36c07bb45802546ebca67ad12fc7cdd2dd634e23/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Canvas Pulse MCP | gurneev-singh | 维护者 | [一手来源](https://github.com/gurneev-singh/canvas-pulse-mcp/blob/bdc63f4f4d0328312b74007e1da4cf9a1c29caef/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Unreal Game Dev Skills | Riley Stahura | 维护者 | [一手来源](https://github.com/stahura/game-dev-skills/blob/49fc93d991ae3d5f84f7517561007a5186aedf13/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Unity Scene Preview Kit | Xubing Dai | 维护者 | [一手来源](https://github.com/Daixb5555/unity-scene-preview-kit/blob/dc01b85e2d671975ad085bf1c1a99cf74509dc4d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Roblox UI Check | Kwankawjin | 维护者 | [一手来源](https://github.com/Kwankawjin/roblox-ui-check/blob/f5db12386e8d9852028da848576c5e94a4f31fbb/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Lean Build for Unreal Engine | Reps85 | 维护者 | [一手来源](https://github.com/Reps85/unreal-lean-build/blob/7f5ca5102d018557edccc7ebc7697802f70f04aa/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| VertoMesh | refonzy | 维护者 | [一手来源](https://github.com/refonzy/vertomesh/blob/b8c30a23104516da91bf7a6b803ab18598fbba9b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| 3D Game Kit | SudoEngineer | 维护者 | [一手来源](https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Game Visuals Skill | Enis Ay | 维护者 | [一手来源](https://github.com/EnisAy35/game-visuals-skill/blob/446517ae9d80962b92614c87b3bea91473059098/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Game Craft Skills | game-craft-skills contributors | 维护者 | [一手来源](https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Unreal Release Toolkit | PSIX95 | 维护者 | [一手来源](https://github.com/PSIX95/unreal-release-toolkit/blob/a53ab5bdeba14fb65abc5f834fbe3248c56ab9c4/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Gameplay Tuning | Soleil Yu | 维护者 | [一手来源](https://github.com/shengyang998/gameplay-tuning/blob/081d0e4876aff1293d7942397b68c81dbbfe222b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Game Design Agent Skills | qiuaoru-coder | 维护者 | [一手来源](https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| GodotProof | Florent Delbey | 维护者 | [一手来源](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Monster Motion MCP | KYYXX-706 | 维护者 | [一手来源](https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Celpix MCP | Bohua Wang (Celpix) | 维护者 | [一手来源](https://github.com/wangbohua2942/celpix-mcp/blob/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Mesh Wizard | millZach | 维护者 | [一手来源](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3490,3 +3512,91 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### deslop-game
 
 维护者：jvallejodev (jvallejoarguez)。固定仓库提交：[f60487c7a6e0](https://github.com/jvallejoarguez/deslop-game/tree/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc)；[MIT 代码许可](https://github.com/jvallejoarguez/deslop-game/blob/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc/LICENSE)。仅收录公开资源及维护者名称，未采用标志或媒体，未执行或安装。
+
+### Alan Studios Framework
+
+维护者：Alan Nicolas / Alan Studios。固定仓库提交：[8e9315d3ca90](https://github.com/oalanicolas/alanstudio-framework/tree/8e9315d3ca90be8d3955eb4de5d28c568b826df9)；[MIT 代码许可](https://github.com/oalanicolas/alanstudio-framework/blob/8e9315d3ca90be8d3955eb4de5d28c568b826df9/LICENSE)。仅收录公开资源和维护者名称，未采用标志或媒体，未安装或执行。
+
+### Nick Game Skills
+
+维护者：Nivesh Gajengi (nickthelegend)。固定仓库提交：[8f178b4700ab](https://github.com/nickthelegend/nick-game-skills/tree/8f178b4700ab394c999ad0af679bff4dbb7d01c8)；[MIT 代码许可](https://github.com/nickthelegend/nick-game-skills/blob/8f178b4700ab394c999ad0af679bff4dbb7d01c8/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### 2D GameDev Architect (GDA)
+
+维护者：sebakine。固定仓库提交：[bca50bc76f40](https://github.com/sebakine/2d-gamedev-architect-skill/tree/bca50bc76f40ee8a0d212e6787c90b8462c2ff47)；[Apache-2.0 代码许可](https://github.com/sebakine/2d-gamedev-architect-skill/blob/bca50bc76f40ee8a0d212e6787c90b8462c2ff47/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### PennyBuff
+
+维护者：MeshBrief contributors (FaeMesh1)。固定仓库提交：[2c11d1226282](https://github.com/FaeMesh1/PennyBuff/tree/2c11d12262829ace36a800cf132285d6be13807a)；[MIT 代码许可](https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Trinkle
+
+维护者：Jiufeng Li (CoreSheep)。固定仓库提交：[0779d2446701](https://github.com/CoreSheep/trinkle/tree/0779d24467019e713f4e2c742dd212280a9e11d3)；[MIT 代码许可](https://github.com/CoreSheep/trinkle/blob/0779d24467019e713f4e2c742dd212280a9e11d3/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Game UX Skill
+
+维护者：hiddentao。固定仓库提交：[36c07bb45802](https://github.com/hiddentao/game-ux-skill/tree/36c07bb45802546ebca67ad12fc7cdd2dd634e23)；[MIT 代码许可](https://github.com/hiddentao/game-ux-skill/blob/36c07bb45802546ebca67ad12fc7cdd2dd634e23/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Canvas Pulse MCP
+
+维护者：gurneev-singh。固定仓库提交：[bdc63f4f4d03](https://github.com/gurneev-singh/canvas-pulse-mcp/tree/bdc63f4f4d0328312b74007e1da4cf9a1c29caef)；[MIT 代码许可](https://github.com/gurneev-singh/canvas-pulse-mcp/blob/bdc63f4f4d0328312b74007e1da4cf9a1c29caef/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Unreal Game Dev Skills
+
+维护者：Riley Stahura。固定仓库提交：[49fc93d991ae](https://github.com/stahura/game-dev-skills/tree/49fc93d991ae3d5f84f7517561007a5186aedf13)；[MIT 代码许可](https://github.com/stahura/game-dev-skills/blob/49fc93d991ae3d5f84f7517561007a5186aedf13/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Unity Scene Preview Kit
+
+维护者：Xubing Dai。固定仓库提交：[dc01b85e2d67](https://github.com/Daixb5555/unity-scene-preview-kit/tree/dc01b85e2d671975ad085bf1c1a99cf74509dc4d)；[MIT 代码许可](https://github.com/Daixb5555/unity-scene-preview-kit/blob/dc01b85e2d671975ad085bf1c1a99cf74509dc4d/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Roblox UI Check
+
+维护者：Kwankawjin。固定仓库提交：[f5db12386e8d](https://github.com/Kwankawjin/roblox-ui-check/tree/f5db12386e8d9852028da848576c5e94a4f31fbb)；[MIT 代码许可](https://github.com/Kwankawjin/roblox-ui-check/blob/f5db12386e8d9852028da848576c5e94a4f31fbb/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Lean Build for Unreal Engine
+
+维护者：Reps85。固定仓库提交：[7f5ca5102d01](https://github.com/Reps85/unreal-lean-build/tree/7f5ca5102d018557edccc7ebc7697802f70f04aa)；[MIT 代码许可](https://github.com/Reps85/unreal-lean-build/blob/7f5ca5102d018557edccc7ebc7697802f70f04aa/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### VertoMesh
+
+维护者：refonzy。固定仓库提交：[b8c30a231045](https://github.com/refonzy/vertomesh/tree/b8c30a23104516da91bf7a6b803ab18598fbba9b)；[MIT 代码许可](https://github.com/refonzy/vertomesh/blob/b8c30a23104516da91bf7a6b803ab18598fbba9b/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### 3D Game Kit
+
+维护者：SudoEngineer。固定仓库提交：[bad896001a25](https://github.com/Yadavbalbir/3d-game-kit/tree/bad896001a25b2a32571ecf8aa14fdce0584b615)；[MIT 代码许可](https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Game Visuals Skill
+
+维护者：Enis Ay。固定仓库提交：[446517ae9d80](https://github.com/EnisAy35/game-visuals-skill/tree/446517ae9d80962b92614c87b3bea91473059098)；[MIT 代码许可](https://github.com/EnisAy35/game-visuals-skill/blob/446517ae9d80962b92614c87b3bea91473059098/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Game Craft Skills
+
+维护者：game-craft-skills contributors。固定仓库提交：[2f7a0c56adb9](https://github.com/HYPERPASTA/game-craft-skills/tree/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142)；[MIT 代码许可](https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Unreal Release Toolkit
+
+维护者：PSIX95。固定仓库提交：[a53ab5bdeba1](https://github.com/PSIX95/unreal-release-toolkit/tree/a53ab5bdeba14fb65abc5f834fbe3248c56ab9c4)；[MIT 代码许可](https://github.com/PSIX95/unreal-release-toolkit/blob/a53ab5bdeba14fb65abc5f834fbe3248c56ab9c4/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Gameplay Tuning
+
+维护者：Soleil Yu。固定仓库提交：[081d0e4876af](https://github.com/shengyang998/gameplay-tuning/tree/081d0e4876aff1293d7942397b68c81dbbfe222b)；[MIT 代码许可](https://github.com/shengyang998/gameplay-tuning/blob/081d0e4876aff1293d7942397b68c81dbbfe222b/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Game Design Agent Skills
+
+维护者：qiuaoru-coder。固定仓库提交：[29e8c759ca26](https://github.com/qiuaoru-coder/game-design-agent-skills/tree/29e8c759ca26c6bd4f337744b647dc728bf322b6)；[MIT 代码许可](https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### GodotProof
+
+维护者：Florent Delbey。固定仓库提交：[93a352a13150](https://github.com/Izios515/godotproof/tree/93a352a13150d35e6aef09230e487c656408a20a)；[MIT 代码许可](https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Monster Motion MCP
+
+维护者：KYYXX-706。固定仓库提交：[34a958c3150a](https://github.com/KYYXX-706/monster-motion-3d-mcp/tree/34a958c3150ac87247d78eb644132c65142304b9)；[MIT 代码许可](https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Celpix MCP
+
+维护者：Bohua Wang (Celpix)。固定仓库提交：[75767fae8ccf](https://github.com/wangbohua2942/celpix-mcp/tree/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561)；[MIT 代码许可](https://github.com/wangbohua2942/celpix-mcp/blob/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Mesh Wizard
+
+维护者：millZach。固定仓库提交：[4aa3078fbbb6](https://github.com/millZach/Mesh-Wizard/tree/4aa3078fbbb62019cfe20c0deb02bda7c43cf436)；[MIT 代码许可](https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。

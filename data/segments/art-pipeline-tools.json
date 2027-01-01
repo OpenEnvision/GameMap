@@ -6689,5 +6689,329 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "pennybuff-meshbrief",
+    "name": "PennyBuff",
+    "category": "3d",
+    "type": "skill",
+    "summary": "An agent skill and local prompt-review toolkit for 3D object, building, and environment briefs.",
+    "detail": "Pinned MIT source uses local CLI/MCP prepare, search and finish commands to structure text briefs, retain requirements and flag draft issues. Author blind model-judge ratings concern text prompts, not generated geometry; one model’s readiness declined and Astra Max had no clear gain. The project states its reference-study overlap check is not a rights assessment. External references retain their own terms. No tool installation, prompt generation, model invocation, asset access or independent benchmark.",
+    "tags": [
+      "Agent tools",
+      "Source review",
+      "3D asset direction"
+    ],
+    "stages": [
+      "plan",
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/FaeMesh1/PennyBuff",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/FaeMesh1/PennyBuff/tree/2c11d12262829ace36a800cf132285d6be13807a"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/LICENSE"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/SKILL.md"
+      },
+      {
+        "label": "Pinned docs/benchmarks.md",
+        "url": "https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/docs/benchmarks.md"
+      },
+      {
+        "label": "Pinned PROVENANCE.md",
+        "url": "https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/PROVENANCE.md"
+      },
+      {
+        "label": "Pinned scripts/agent.py",
+        "url": "https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/scripts/agent.py"
+      },
+      {
+        "label": "Pinned meshbrief/cli.py",
+        "url": "https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/meshbrief/cli.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "vertomesh-refonzy",
+    "name": "VertoMesh",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A lightweight browser 3D modeling editor with geometry exports and a separate local MCP scene API.",
+    "detail": "Pinned MIT package, model validation and local MCP/server code expose primitive and indexed-mesh scene edits, model inspection and documented GLB, OBJ and Three.js export. The author documents loopback token/revision handling and explicit opt-in for edits; this was source review, not a security audit. No rigging, animation or full material round trip is claimed. The hosted editor cannot connect to local MCP. No installation, scene, renderer, export, release binary or model was run.",
+    "tags": [
+      "3D modeling",
+      "Three.js",
+      "glTF",
+      "Agent tools",
+      "Source review"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/refonzy/vertomesh",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/refonzy/vertomesh/tree/b8c30a23104516da91bf7a6b803ab18598fbba9b"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/refonzy/vertomesh/blob/b8c30a23104516da91bf7a6b803ab18598fbba9b/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/refonzy/vertomesh/blob/b8c30a23104516da91bf7a6b803ab18598fbba9b/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/refonzy/vertomesh/blob/b8c30a23104516da91bf7a6b803ab18598fbba9b/package.json"
+      },
+      {
+        "label": "Pinned server/mcp.js",
+        "url": "https://github.com/refonzy/vertomesh/blob/b8c30a23104516da91bf7a6b803ab18598fbba9b/server/mcp.js"
+      },
+      {
+        "label": "Pinned server/local.js",
+        "url": "https://github.com/refonzy/vertomesh/blob/b8c30a23104516da91bf7a6b803ab18598fbba9b/server/local.js"
+      },
+      {
+        "label": "Pinned src/model.js",
+        "url": "https://github.com/refonzy/vertomesh/blob/b8c30a23104516da91bf7a6b803ab18598fbba9b/src/model.js"
+      }
+    ],
+    "year": 2027,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "game-visuals-enisay",
+    "name": "Game Visuals Skill",
+    "category": "3d",
+    "type": "skill",
+    "summary": "A visual-production skill for selecting fitting art techniques and reviewing gameplay-camera readability.",
+    "detail": "Pinned MIT skill and technique reference organize visual work around silhouette, materials, lighting, animation, effects, UI clarity and measured frame budgets. Generic examples are starting guidance, not a certified engine package or evidence of visual quality. The author describes supporting Unity and Blender examples; no exemplar assets, shader, game, screenshot, audio or performance test was fetched or run.",
+    "tags": [
+      "Visual direction",
+      "Unity",
+      "Blender",
+      "Agent skills"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/EnisAy35/game-visuals-skill",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/EnisAy35/game-visuals-skill/tree/446517ae9d80962b92614c87b3bea91473059098"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/EnisAy35/game-visuals-skill/blob/446517ae9d80962b92614c87b3bea91473059098/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/EnisAy35/game-visuals-skill/blob/446517ae9d80962b92614c87b3bea91473059098/LICENSE"
+      },
+      {
+        "label": "Pinned game-visuals/SKILL.md",
+        "url": "https://github.com/EnisAy35/game-visuals-skill/blob/446517ae9d80962b92614c87b3bea91473059098/game-visuals/SKILL.md"
+      },
+      {
+        "label": "Pinned game-visuals/references/techniques.md",
+        "url": "https://github.com/EnisAy35/game-visuals-skill/blob/446517ae9d80962b92614c87b3bea91473059098/game-visuals/references/techniques.md"
+      }
+    ],
+    "year": 2027,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "monster-motion-3d-mcp",
+    "name": "Monster Motion MCP",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A local Blender-oriented creature animation and sprite-atlas production pipeline with a structured MCP interface.",
+    "detail": "Pinned MIT code defines MCP workflows for species specs, preview jobs, validation and lossless atlas packs with adapters. QA source checks deliverable presence, frame counts, alpha margins, loop endpoints and hashes; these are not sufficient to prove 3D foot contact, perceptual animation quality or equal results across models. Author showcases and reported tests were not independently reproduced. No artwork, video, audio, package, render or engine integration was fetched or run.",
+    "tags": [
+      "Blender",
+      "Creature animation",
+      "Sprite atlases",
+      "MCP",
+      "Source review"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/KYYXX-706/monster-motion-3d-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/KYYXX-706/monster-motion-3d-mcp/tree/34a958c3150ac87247d78eb644132c65142304b9"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/LICENSE"
+      },
+      {
+        "label": "Pinned server.py",
+        "url": "https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/server.py"
+      },
+      {
+        "label": "Pinned cel3d/qa.py",
+        "url": "https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/cel3d/qa.py"
+      },
+      {
+        "label": "Pinned cel3d/export_game.py",
+        "url": "https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/cel3d/export_game.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "celpix-mcp-wangbohua",
+    "name": "Celpix MCP",
+    "category": "2d",
+    "type": "tool",
+    "summary": "A local sprite-sheet MCP server for packing, slicing, inspection and engine-specific metadata export.",
+    "detail": "Pinned MIT TypeScript package and handlers register PNG inspection, frame packing/slicing, Sparrow XML parsing and Godot/Phaser/Unity-oriented metadata outputs. Local file operations write requested output paths; only trusted inputs and an appropriate project scope should be used. Image format and metadata claims are source-reviewed, not independently round-tripped or tested inside engines. No assets, images, installation or tool execution.",
+    "tags": [
+      "Sprite sheets",
+      "MCP",
+      "Atlas export",
+      "Source review"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/wangbohua2942/celpix-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/wangbohua2942/celpix-mcp/tree/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/wangbohua2942/celpix-mcp/blob/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/wangbohua2942/celpix-mcp/blob/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/wangbohua2942/celpix-mcp/blob/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561/package.json"
+      },
+      {
+        "label": "Pinned src/index.ts",
+        "url": "https://github.com/wangbohua2942/celpix-mcp/blob/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561/src/index.ts"
+      },
+      {
+        "label": "Pinned src/handlers.ts",
+        "url": "https://github.com/wangbohua2942/celpix-mcp/blob/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561/src/handlers.ts"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "mesh-wizard-millzach",
+    "name": "Mesh Wizard",
+    "category": "3d",
+    "type": "skill",
+    "summary": "A Blender character and prop review skill with reference alignment and exported animation intersection checks.",
+    "detail": "Pinned MIT skill and Python helpers examine reference alignment and approximate mesh intersections across sampled poses. The author reports small blind model-judge comparisons, slower builds, mixed creature outcomes and no game-engine tests; sampling and excluded small parts cannot certify collision-free animation. Base head and hand assets derive from Blender Studio Human Base Meshes (CC0), thumb poses from Stewart Smith's handy.js (MIT; retain its notice). No models, media, install, render or tests were run.",
+    "tags": [
+      "Blender",
+      "Mesh review",
+      "Character rigging",
+      "Agent skills"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/millZach/Mesh-Wizard",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/millZach/Mesh-Wizard/tree/4aa3078fbbb62019cfe20c0deb02bda7c43cf436"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/LICENSE"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/SKILL.md"
+      },
+      {
+        "label": "Pinned scripts/clip_check.py",
+        "url": "https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/scripts/clip_check.py"
+      },
+      {
+        "label": "Pinned scripts/line_up.py",
+        "url": "https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/scripts/line_up.py"
+      },
+      {
+        "label": "Pinned hands/LICENSE.handy",
+        "url": "https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/hands/LICENSE.handy"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

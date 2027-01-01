@@ -15474,5 +15474,77 @@
       "查阅作者页面和作者公开的真实游戏画面。",
       "观察虚构局内状态；未独立运行、获取游戏包或音频。"
     ]
+  },
+  "example:cold-orbit-dawnline-yahgoo-cold-orbit-dawnline-contributors": {
+    "description": "围绕地球进行热量、散热器及限时工作的航天器热管理谜题。",
+    "aiUse": "作者披露 GPT-6.3 Astra 与 Codex 参与游戏开发。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:monsoon-echo-dheeraj-k": {
+    "description": "通过记录回声和协同移动开启闸门的回合制谜题。",
+    "aiUse": "作者披露 ChatGPT 和 Codex 参与设计、代码、美术及测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:strada-gt-chris-awad": {
+    "description": "具有圈数、对手及竞速计时的风格化海岸赛车游戏。",
+    "aiUse": "作者在参赛页披露 Astra 辅助开发。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:gravity-zero-vincenzo-afk-code-license-names-bharani-kumar-s": {
+    "description": "具有对手、圈数进度与速度反馈的重力变化竞速游戏。",
+    "aiUse": "固定版本的客户端代码提交署名 Claude Opus 5.6 参与视觉效果。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:root-routes-hquanhocuit": {
+    "description": "在有限能量内引导根系寻找水源的路径规划谜题。",
+    "aiUse": "作者披露 Codex 参与布局、程序化模型及实现。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:hang-in-there-khaled-alkhawaldeh": {
+    "description": "具有平台、倒计时与坠落障碍的手绘垂直攀爬游戏。",
+    "aiUse": "作者披露 Claude Code 参与游戏代码与原创美术工具开发。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:rimefall-ammosu": {
+    "description": "具有雪山赛道、评分与多视角的滑雪和单板滑雪游戏。",
+    "aiUse": "原作者披露 GPT-6.3 Astra 通过六小时 Codex 会话完成实现。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:karayel-halitgoymen": {
+    "description": "具有夜间引航任务与船只指引的虚构灯塔守护叙事游戏。",
+    "aiUse": "作者披露 Claude Opus 5.6 编写代码，并记录后续反馈。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:opus-5-6-football-opus-5-6-football-contributors-az9713": {
+    "description": "具有虚构球队、规则驱动对手及进球回放的全场足球游戏。",
+    "aiUse": "作者披露 Claude 参与开发并记录比赛规则。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
   }
 }

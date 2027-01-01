@@ -9689,6 +9689,57 @@
     "verified": "2027-01-01"
   },
   {
+    "id": "celpix-mcp-wangbohua",
+    "name": "Celpix MCP",
+    "category": "2d",
+    "type": "tool",
+    "summary": "A local sprite-sheet MCP server for packing, slicing, inspection and engine-specific metadata export.",
+    "detail": "Pinned MIT TypeScript package and handlers register PNG inspection, frame packing/slicing, Sparrow XML parsing and Godot/Phaser/Unity-oriented metadata outputs. Local file operations write requested output paths; only trusted inputs and an appropriate project scope should be used. Image format and metadata claims are source-reviewed, not independently round-tripped or tested inside engines. No assets, images, installation or tool execution.",
+    "tags": [
+      "Sprite sheets",
+      "MCP",
+      "Atlas export",
+      "Source review"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/wangbohua2942/celpix-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/wangbohua2942/celpix-mcp/tree/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/wangbohua2942/celpix-mcp/blob/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/wangbohua2942/celpix-mcp/blob/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/wangbohua2942/celpix-mcp/blob/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561/package.json"
+      },
+      {
+        "label": "Pinned src/index.ts",
+        "url": "https://github.com/wangbohua2942/celpix-mcp/blob/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561/src/index.ts"
+      },
+      {
+        "label": "Pinned src/handlers.ts",
+        "url": "https://github.com/wangbohua2942/celpix-mcp/blob/75767fae8ccf1fa78c59f1b7a0b5c73aa8264561/src/handlers.ts"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
     "id": "pixellab",
     "name": "PixelLab AI Agent Toolkit",
     "category": "2d",
@@ -29209,6 +29260,279 @@
     "verified": "2027-01-01"
   },
   {
+    "id": "pennybuff-meshbrief",
+    "name": "PennyBuff",
+    "category": "3d",
+    "type": "skill",
+    "summary": "An agent skill and local prompt-review toolkit for 3D object, building, and environment briefs.",
+    "detail": "Pinned MIT source uses local CLI/MCP prepare, search and finish commands to structure text briefs, retain requirements and flag draft issues. Author blind model-judge ratings concern text prompts, not generated geometry; one model’s readiness declined and Astra Max had no clear gain. The project states its reference-study overlap check is not a rights assessment. External references retain their own terms. No tool installation, prompt generation, model invocation, asset access or independent benchmark.",
+    "tags": [
+      "Agent tools",
+      "Source review",
+      "3D asset direction"
+    ],
+    "stages": [
+      "plan",
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/FaeMesh1/PennyBuff",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/FaeMesh1/PennyBuff/tree/2c11d12262829ace36a800cf132285d6be13807a"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/LICENSE"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/SKILL.md"
+      },
+      {
+        "label": "Pinned docs/benchmarks.md",
+        "url": "https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/docs/benchmarks.md"
+      },
+      {
+        "label": "Pinned PROVENANCE.md",
+        "url": "https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/PROVENANCE.md"
+      },
+      {
+        "label": "Pinned scripts/agent.py",
+        "url": "https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/scripts/agent.py"
+      },
+      {
+        "label": "Pinned meshbrief/cli.py",
+        "url": "https://github.com/FaeMesh1/PennyBuff/blob/2c11d12262829ace36a800cf132285d6be13807a/meshbrief/cli.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "vertomesh-refonzy",
+    "name": "VertoMesh",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A lightweight browser 3D modeling editor with geometry exports and a separate local MCP scene API.",
+    "detail": "Pinned MIT package, model validation and local MCP/server code expose primitive and indexed-mesh scene edits, model inspection and documented GLB, OBJ and Three.js export. The author documents loopback token/revision handling and explicit opt-in for edits; this was source review, not a security audit. No rigging, animation or full material round trip is claimed. The hosted editor cannot connect to local MCP. No installation, scene, renderer, export, release binary or model was run.",
+    "tags": [
+      "3D modeling",
+      "Three.js",
+      "glTF",
+      "Agent tools",
+      "Source review"
+    ],
+    "stages": [
+      "assets",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/refonzy/vertomesh",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/refonzy/vertomesh/tree/b8c30a23104516da91bf7a6b803ab18598fbba9b"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/refonzy/vertomesh/blob/b8c30a23104516da91bf7a6b803ab18598fbba9b/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/refonzy/vertomesh/blob/b8c30a23104516da91bf7a6b803ab18598fbba9b/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/refonzy/vertomesh/blob/b8c30a23104516da91bf7a6b803ab18598fbba9b/package.json"
+      },
+      {
+        "label": "Pinned server/mcp.js",
+        "url": "https://github.com/refonzy/vertomesh/blob/b8c30a23104516da91bf7a6b803ab18598fbba9b/server/mcp.js"
+      },
+      {
+        "label": "Pinned server/local.js",
+        "url": "https://github.com/refonzy/vertomesh/blob/b8c30a23104516da91bf7a6b803ab18598fbba9b/server/local.js"
+      },
+      {
+        "label": "Pinned src/model.js",
+        "url": "https://github.com/refonzy/vertomesh/blob/b8c30a23104516da91bf7a6b803ab18598fbba9b/src/model.js"
+      }
+    ],
+    "year": 2027,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "game-visuals-enisay",
+    "name": "Game Visuals Skill",
+    "category": "3d",
+    "type": "skill",
+    "summary": "A visual-production skill for selecting fitting art techniques and reviewing gameplay-camera readability.",
+    "detail": "Pinned MIT skill and technique reference organize visual work around silhouette, materials, lighting, animation, effects, UI clarity and measured frame budgets. Generic examples are starting guidance, not a certified engine package or evidence of visual quality. The author describes supporting Unity and Blender examples; no exemplar assets, shader, game, screenshot, audio or performance test was fetched or run.",
+    "tags": [
+      "Visual direction",
+      "Unity",
+      "Blender",
+      "Agent skills"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/EnisAy35/game-visuals-skill",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/EnisAy35/game-visuals-skill/tree/446517ae9d80962b92614c87b3bea91473059098"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/EnisAy35/game-visuals-skill/blob/446517ae9d80962b92614c87b3bea91473059098/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/EnisAy35/game-visuals-skill/blob/446517ae9d80962b92614c87b3bea91473059098/LICENSE"
+      },
+      {
+        "label": "Pinned game-visuals/SKILL.md",
+        "url": "https://github.com/EnisAy35/game-visuals-skill/blob/446517ae9d80962b92614c87b3bea91473059098/game-visuals/SKILL.md"
+      },
+      {
+        "label": "Pinned game-visuals/references/techniques.md",
+        "url": "https://github.com/EnisAy35/game-visuals-skill/blob/446517ae9d80962b92614c87b3bea91473059098/game-visuals/references/techniques.md"
+      }
+    ],
+    "year": 2027,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "monster-motion-3d-mcp",
+    "name": "Monster Motion MCP",
+    "category": "3d",
+    "type": "tool",
+    "summary": "A local Blender-oriented creature animation and sprite-atlas production pipeline with a structured MCP interface.",
+    "detail": "Pinned MIT code defines MCP workflows for species specs, preview jobs, validation and lossless atlas packs with adapters. QA source checks deliverable presence, frame counts, alpha margins, loop endpoints and hashes; these are not sufficient to prove 3D foot contact, perceptual animation quality or equal results across models. Author showcases and reported tests were not independently reproduced. No artwork, video, audio, package, render or engine integration was fetched or run.",
+    "tags": [
+      "Blender",
+      "Creature animation",
+      "Sprite atlases",
+      "MCP",
+      "Source review"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/KYYXX-706/monster-motion-3d-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/KYYXX-706/monster-motion-3d-mcp/tree/34a958c3150ac87247d78eb644132c65142304b9"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/LICENSE"
+      },
+      {
+        "label": "Pinned server.py",
+        "url": "https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/server.py"
+      },
+      {
+        "label": "Pinned cel3d/qa.py",
+        "url": "https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/cel3d/qa.py"
+      },
+      {
+        "label": "Pinned cel3d/export_game.py",
+        "url": "https://github.com/KYYXX-706/monster-motion-3d-mcp/blob/34a958c3150ac87247d78eb644132c65142304b9/cel3d/export_game.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "mesh-wizard-millzach",
+    "name": "Mesh Wizard",
+    "category": "3d",
+    "type": "skill",
+    "summary": "A Blender character and prop review skill with reference alignment and exported animation intersection checks.",
+    "detail": "Pinned MIT skill and Python helpers examine reference alignment and approximate mesh intersections across sampled poses. The author reports small blind model-judge comparisons, slower builds, mixed creature outcomes and no game-engine tests; sampling and excluded small parts cannot certify collision-free animation. Base head and hand assets derive from Blender Studio Human Base Meshes (CC0), thumb poses from Stewart Smith's handy.js (MIT; retain its notice). No models, media, install, render or tests were run.",
+    "tags": [
+      "Blender",
+      "Mesh review",
+      "Character rigging",
+      "Agent skills"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/millZach/Mesh-Wizard",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/millZach/Mesh-Wizard/tree/4aa3078fbbb62019cfe20c0deb02bda7c43cf436"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/LICENSE"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/SKILL.md"
+      },
+      {
+        "label": "Pinned scripts/clip_check.py",
+        "url": "https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/scripts/clip_check.py"
+      },
+      {
+        "label": "Pinned scripts/line_up.py",
+        "url": "https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/scripts/line_up.py"
+      },
+      {
+        "label": "Pinned hands/LICENSE.handy",
+        "url": "https://github.com/millZach/Mesh-Wizard/blob/4aa3078fbbb62019cfe20c0deb02bda7c43cf436/hands/LICENSE.handy"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
     "id": "blender",
     "name": "Blender",
     "category": "3d",
@@ -43894,6 +44218,406 @@
     "verified": "2027-01-01"
   },
   {
+    "id": "alan-studios-framework",
+    "name": "Alan Studios Framework",
+    "category": "production",
+    "type": "framework",
+    "summary": "An engine-independent AI game-development harness for project discovery, milestone evidence, iteration and human playtest feedback.",
+    "detail": "Pinned MIT Python CLI and workflow documentation distinguish project signals and reports from observed gameplay, propose an intention-to-playtest iteration loop, and select platform-specific context for web, Unity, Godot, Unreal and other projects. The author explicitly does not claim automatic publishing, fun measurement or milestone promotion. Source excerpts reviewed; no workspace connected, project scaffolded, audio accessed, or runtime or tests executed.",
+    "tags": [
+      "Production workflow",
+      "Game development",
+      "Playtest evidence",
+      "Agent framework",
+      "Source review"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/oalanicolas/alanstudio-framework",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/oalanicolas/alanstudio-framework/tree/8e9315d3ca90be8d3955eb4de5d28c568b826df9"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/oalanicolas/alanstudio-framework/blob/8e9315d3ca90be8d3955eb4de5d28c568b826df9/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/oalanicolas/alanstudio-framework/blob/8e9315d3ca90be8d3955eb4de5d28c568b826df9/LICENSE"
+      },
+      {
+        "label": "Pinned game.py",
+        "url": "https://github.com/oalanicolas/alanstudio-framework/blob/8e9315d3ca90be8d3955eb4de5d28c568b826df9/scripts/game.py"
+      },
+      {
+        "label": "Pinned creative-workflow.md",
+        "url": "https://github.com/oalanicolas/alanstudio-framework/blob/8e9315d3ca90be8d3955eb4de5d28c568b826df9/references/creative-workflow.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "trinkle-coresheep",
+    "name": "Trinkle",
+    "category": "production",
+    "type": "framework",
+    "summary": "A multi-agent heuristic policy experiment framework with simulator-owned scoring and separated training, confirmation, validation and test stages.",
+    "detail": "Pinned MIT Python CLI supports explicit seed evaluation, optimization and testing a frozen run without an agent. Its documented team protocol uses comparable training cases, optional peer challenges and fresh confirmation, then keeps validation and test feedback out of agent prompts. Arcade examples and synthetic experiments are author evidence, not general game AI performance; paid provider calls and trusted local policies are separate. No simulator, package, model or benchmark was run.",
+    "tags": [
+      "Agent framework",
+      "Policy evaluation",
+      "Game AI",
+      "Source review"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/CoreSheep/trinkle",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/CoreSheep/trinkle/tree/0779d24467019e713f4e2c742dd212280a9e11d3"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/CoreSheep/trinkle/blob/0779d24467019e713f4e2c742dd212280a9e11d3/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/CoreSheep/trinkle/blob/0779d24467019e713f4e2c742dd212280a9e11d3/LICENSE"
+      },
+      {
+        "label": "Pinned pyproject.toml",
+        "url": "https://github.com/CoreSheep/trinkle/blob/0779d24467019e713f4e2c742dd212280a9e11d3/pyproject.toml"
+      },
+      {
+        "label": "Pinned docs/feedback.md",
+        "url": "https://github.com/CoreSheep/trinkle/blob/0779d24467019e713f4e2c742dd212280a9e11d3/docs/feedback.md"
+      },
+      {
+        "label": "Pinned docs/agent-teams.md",
+        "url": "https://github.com/CoreSheep/trinkle/blob/0779d24467019e713f4e2c742dd212280a9e11d3/docs/agent-teams.md"
+      },
+      {
+        "label": "Pinned src/trinkle/__main__.py",
+        "url": "https://github.com/CoreSheep/trinkle/blob/0779d24467019e713f4e2c742dd212280a9e11d3/src/trinkle/__main__.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "canvas-pulse-mcp",
+    "name": "Canvas Pulse MCP",
+    "category": "production",
+    "type": "tool",
+    "summary": "A local browser-inspection MCP for Canvas and WebGL game debugging, frame sampling and interaction evidence.",
+    "detail": "Pinned MIT TypeScript source registers four MCP tools for page inspection, profiling, interactions and DOM snapshots. A bounded frame sampler instruments WebGL draw calls and animation-frame events; it is an intrusive diagnostic of a browser session rather than hardware performance certification. Browser source accepts local paths and HTTP(S); use only authorized targets. No browser, external page, package or benchmark was run.",
+    "tags": [
+      "Game development",
+      "Agent tools",
+      "Source review",
+      "Playtesting"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/gurneev-singh/canvas-pulse-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/gurneev-singh/canvas-pulse-mcp/tree/bdc63f4f4d0328312b74007e1da4cf9a1c29caef"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/gurneev-singh/canvas-pulse-mcp/blob/bdc63f4f4d0328312b74007e1da4cf9a1c29caef/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/gurneev-singh/canvas-pulse-mcp/blob/bdc63f4f4d0328312b74007e1da4cf9a1c29caef/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/gurneev-singh/canvas-pulse-mcp/blob/bdc63f4f4d0328312b74007e1da4cf9a1c29caef/package.json"
+      },
+      {
+        "label": "Pinned src/index.ts",
+        "url": "https://github.com/gurneev-singh/canvas-pulse-mcp/blob/bdc63f4f4d0328312b74007e1da4cf9a1c29caef/src/index.ts"
+      },
+      {
+        "label": "Pinned src/tools/profile_frames.ts",
+        "url": "https://github.com/gurneev-singh/canvas-pulse-mcp/blob/bdc63f4f4d0328312b74007e1da4cf9a1c29caef/src/tools/profile_frames.ts"
+      },
+      {
+        "label": "Pinned src/browser.ts",
+        "url": "https://github.com/gurneev-singh/canvas-pulse-mcp/blob/bdc63f4f4d0328312b74007e1da4cf9a1c29caef/src/browser.ts"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "unity-scene-preview-kit",
+    "name": "Unity Scene Preview Kit",
+    "category": "production",
+    "type": "tool",
+    "summary": "An editor-only Unity package for camera-rendered scene previews and opt-in local capture requests from coding assistants.",
+    "detail": "Pinned MIT v0.1.1 C# capture code and Python client support scene, selected object and named-camera PNG requests with bounded dimensions. The author reports Unity 6.2 Windows checks for the previous release; this is a camera render, not a full Game View screenshot, and overlay UI, XR and unsupported rendering pipelines may be missing. The optional per-project file bridge is not an authentication boundary. No project, plugin, render or external service was run.",
+    "tags": [
+      "Unity",
+      "Scene preview",
+      "Agent tools",
+      "Source review"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Daixb5555/unity-scene-preview-kit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Daixb5555/unity-scene-preview-kit/tree/dc01b85e2d671975ad085bf1c1a99cf74509dc4d"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Daixb5555/unity-scene-preview-kit/blob/dc01b85e2d671975ad085bf1c1a99cf74509dc4d/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/Daixb5555/unity-scene-preview-kit/blob/dc01b85e2d671975ad085bf1c1a99cf74509dc4d/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/Daixb5555/unity-scene-preview-kit/blob/dc01b85e2d671975ad085bf1c1a99cf74509dc4d/package.json"
+      },
+      {
+        "label": "Pinned Tools~/capture.py",
+        "url": "https://github.com/Daixb5555/unity-scene-preview-kit/blob/dc01b85e2d671975ad085bf1c1a99cf74509dc4d/Tools~/capture.py"
+      },
+      {
+        "label": "Pinned Editor/ScenePreviewKit.cs",
+        "url": "https://github.com/Daixb5555/unity-scene-preview-kit/blob/dc01b85e2d671975ad085bf1c1a99cf74509dc4d/Editor/ScenePreviewKit.cs"
+      }
+    ],
+    "year": 2027,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "three-d-game-kit-sudoengineer",
+    "name": "3D Game Kit",
+    "category": "production",
+    "type": "framework",
+    "summary": "A browser game starter that turns public map data into a configurable 3D walking and driving environment.",
+    "detail": "Pinned MIT starter, package and map conversion source support a local Three.js scene from OpenStreetMap features alongside typical or invented height, appearance and ground details. Author notes flat ground and offline-published single-player scope; maps retain ODbL and OpenStreetMap attribution, and Microsoft Rocketbox characters and Three.js retain their own terms. The visual output is not a survey or official place representation. No map request, city, runtime, artwork, audio or publication was performed.",
+    "tags": [
+      "Three.js",
+      "Procedural maps",
+      "Source review",
+      "Agent workflow"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Yadavbalbir/3d-game-kit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Yadavbalbir/3d-game-kit/tree/bad896001a25b2a32571ecf8aa14fdce0584b615"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/LICENSE"
+      },
+      {
+        "label": "Pinned package.json",
+        "url": "https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/package.json"
+      },
+      {
+        "label": "Pinned CLAUDE.md",
+        "url": "https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/CLAUDE.md"
+      },
+      {
+        "label": "Pinned tools/make-map.mjs",
+        "url": "https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/tools/make-map.mjs"
+      },
+      {
+        "label": "Pinned public/licenses.txt",
+        "url": "https://github.com/Yadavbalbir/3d-game-kit/blob/bad896001a25b2a32571ecf8aa14fdce0584b615/public/licenses.txt"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "unreal-release-toolkit-psix95",
+    "name": "Unreal Release Toolkit",
+    "category": "production",
+    "type": "tool",
+    "summary": "An Unreal release QA skill and offline helpers for candidate manifests, ZIP checks and evidence ledgers.",
+    "detail": "Pinned MIT v0.1.0 Python code records file sizes and digests, validates portable paths, compares archive contents and produces conservative reports for declared test cases. The workflow distinguishes build success from ordinary-input gameplay, matched screenshot and isolated save evidence. A trusted manifest is required; integrity checking is neither malware scanning nor signature validation. Author reports unit tests; no helper, archive, project, build or release was run.",
+    "tags": [
+      "Unreal Engine",
+      "Release QA",
+      "Artifact integrity",
+      "Source review"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/PSIX95/unreal-release-toolkit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/PSIX95/unreal-release-toolkit/tree/a53ab5bdeba14fb65abc5f834fbe3248c56ab9c4"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/PSIX95/unreal-release-toolkit/blob/a53ab5bdeba14fb65abc5f834fbe3248c56ab9c4/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/PSIX95/unreal-release-toolkit/blob/a53ab5bdeba14fb65abc5f834fbe3248c56ab9c4/LICENSE"
+      },
+      {
+        "label": "Pinned skills/ue-release-qa/SKILL.md",
+        "url": "https://github.com/PSIX95/unreal-release-toolkit/blob/a53ab5bdeba14fb65abc5f834fbe3248c56ab9c4/skills/ue-release-qa/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/ue-release-qa/scripts/releaseproof.py",
+        "url": "https://github.com/PSIX95/unreal-release-toolkit/blob/a53ab5bdeba14fb65abc5f834fbe3248c56ab9c4/skills/ue-release-qa/scripts/releaseproof.py"
+      },
+      {
+        "label": "Pinned skills/ue-release-qa/scripts/qa_report.py",
+        "url": "https://github.com/PSIX95/unreal-release-toolkit/blob/a53ab5bdeba14fb65abc5f834fbe3248c56ab9c4/skills/ue-release-qa/scripts/qa_report.py"
+      },
+      {
+        "label": "Pinned skills/ue-release-qa/references/unreal-evidence.md",
+        "url": "https://github.com/PSIX95/unreal-release-toolkit/blob/a53ab5bdeba14fb65abc5f834fbe3248c56ab9c4/skills/ue-release-qa/references/unreal-evidence.md"
+      }
+    ],
+    "year": 2027,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "godotproof-izios515",
+    "name": "GodotProof",
+    "category": "production",
+    "type": "tool",
+    "summary": "A Godot 4 verification CLI, MCP server and skill for headless checks, PNG sanity tests and GLB audits.",
+    "detail": "Pinned MIT alpha Python package includes log parsing with timeouts, a standard-library PNG decoder with luminance thresholds, GLB header/chunk inspection and a camera probe generator. Passing checks cannot prove gameplay, visual correctness, complete glTF conformance or absence of defects; test fixtures and camera probes are diagnostic only. Author includes synthetic fixture tests, not human playtests. No engine, package, screenshot, model or tests were run.",
+    "tags": [
+      "Godot",
+      "MCP",
+      "Asset verification",
+      "Source review"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Izios515/godotproof",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Izios515/godotproof/tree/93a352a13150d35e6aef09230e487c656408a20a"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/LICENSE"
+      },
+      {
+        "label": "Pinned pyproject.toml",
+        "url": "https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/pyproject.toml"
+      },
+      {
+        "label": "Pinned skill/SKILL.md",
+        "url": "https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/skill/SKILL.md"
+      },
+      {
+        "label": "Pinned tests/test_godotproof.py",
+        "url": "https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/tests/test_godotproof.py"
+      },
+      {
+        "label": "Pinned src/godotproof/cli.py",
+        "url": "https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/src/godotproof/cli.py"
+      },
+      {
+        "label": "Pinned src/godotproof/image_qa.py",
+        "url": "https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/src/godotproof/image_qa.py"
+      },
+      {
+        "label": "Pinned src/godotproof/glb_audit.py",
+        "url": "https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/src/godotproof/glb_audit.py"
+      },
+      {
+        "label": "Pinned src/godotproof/diagnostics.py",
+        "url": "https://github.com/Izios515/godotproof/blob/93a352a13150d35e6aef09230e487c656408a20a/src/godotproof/diagnostics.py"
+      }
+    ],
+    "year": 2027,
+    "verified": "2027-01-01"
+  },
+  {
     "id": "swe-game",
     "name": "SWE-Game",
     "category": "production",
@@ -46058,6 +46782,486 @@
       {
         "label": "Pinned plugins/deslop-game/skills/deslop-game/scripts/scan.mjs",
         "url": "https://github.com/jvallejoarguez/deslop-game/blob/f60487c7a6e00214cc3caf5d3ef7e238b3db79fc/plugins/deslop-game/skills/deslop-game/scripts/scan.mjs"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "nick-game-skills-nivesh",
+    "name": "Nick Game Skills",
+    "category": "production",
+    "type": "skill",
+    "summary": "Agent skills and starter workflows for engine-specific game building, art direction, and repeatable browser QA.",
+    "detail": "Pinned collection includes 14 skills covering Unreal, Unity, Godot and browser projects. Its Playwright runner source creates bounded fresh browser sessions, records errors and frame intervals, and accepts a trusted local scenario module; documentation separates ordinary input from manual-time and autopilot tests. Starters and prompts are examples, not independent evidence of quality or device performance. The MIT code license is separate from linked projects; no install, runtime, media or benchmark execution.",
+    "tags": [
+      "Game development",
+      "Agent skills",
+      "Playtesting",
+      "Source review"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/nickthelegend/nick-game-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/nickthelegend/nick-game-skills/tree/8f178b4700ab394c999ad0af679bff4dbb7d01c8"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/nickthelegend/nick-game-skills/blob/8f178b4700ab394c999ad0af679bff4dbb7d01c8/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/nickthelegend/nick-game-skills/blob/8f178b4700ab394c999ad0af679bff4dbb7d01c8/LICENSE"
+      },
+      {
+        "label": "Pinned skills/game-qa/SKILL.md",
+        "url": "https://github.com/nickthelegend/nick-game-skills/blob/8f178b4700ab394c999ad0af679bff4dbb7d01c8/skills/game-qa/SKILL.md"
+      },
+      {
+        "label": "Pinned scripts/setup.mjs",
+        "url": "https://github.com/nickthelegend/nick-game-skills/blob/8f178b4700ab394c999ad0af679bff4dbb7d01c8/scripts/setup.mjs"
+      },
+      {
+        "label": "Pinned skills/game-qa/scripts/play.mjs",
+        "url": "https://github.com/nickthelegend/nick-game-skills/blob/8f178b4700ab394c999ad0af679bff4dbb7d01c8/skills/game-qa/scripts/play.mjs"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "2d-gamedev-architect-sebakine",
+    "name": "2D GameDev Architect (GDA)",
+    "category": "production",
+    "type": "skill",
+    "summary": "A 2D and 2.5D agent workflow with offline Rust project diagnostics and explicit milestone and QA routing.",
+    "detail": "Pinned Apache-2.0 source includes Rust static probes, state management and CLI/MCP routing for Godot, Unity, web and Bevy projects. Frame-trace parser validates CSV headers and positive durations; static asset, code and audio diagnostics are scoped checks rather than gameplay evidence. Author benchmarks are version- and machine-specific; illustrated concept studies are explicitly separate from actual game captures. No install, engine execution, game media, audio or benchmark reproduction.",
+    "tags": [
+      "Game development",
+      "Agent skills",
+      "Playtesting",
+      "Source review"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/sebakine/2d-gamedev-architect-skill",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sebakine/2d-gamedev-architect-skill/tree/bca50bc76f40ee8a0d212e6787c90b8462c2ff47"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/sebakine/2d-gamedev-architect-skill/blob/bca50bc76f40ee8a0d212e6787c90b8462c2ff47/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/sebakine/2d-gamedev-architect-skill/blob/bca50bc76f40ee8a0d212e6787c90b8462c2ff47/LICENSE"
+      },
+      {
+        "label": "Pinned docs/cli.md",
+        "url": "https://github.com/sebakine/2d-gamedev-architect-skill/blob/bca50bc76f40ee8a0d212e6787c90b8462c2ff47/docs/cli.md"
+      },
+      {
+        "label": "Pinned docs/evaluation.md",
+        "url": "https://github.com/sebakine/2d-gamedev-architect-skill/blob/bca50bc76f40ee8a0d212e6787c90b8462c2ff47/docs/evaluation.md"
+      },
+      {
+        "label": "Pinned src/main.rs",
+        "url": "https://github.com/sebakine/2d-gamedev-architect-skill/blob/bca50bc76f40ee8a0d212e6787c90b8462c2ff47/src/main.rs"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "game-ux-hiddentao",
+    "name": "Game UX Skill",
+    "category": "production",
+    "type": "skill",
+    "summary": "A game-specific UI design and review skill for diegetic interfaces, screen readability, input and accessibility.",
+    "detail": "Pinned MIT skill compares world-integrated interface options against plain controls, defines orientation/input requirements, and asks for review of layout, contrast, touch areas and HUD coverage. Author documentation references optional diagnostic scripts; implementation of those helpers was not confirmed in this review. Guidance is not measured accessibility or usability evidence. No installation, mockups, game media or user tests were run.",
+    "tags": [
+      "Game development",
+      "Agent tools",
+      "Source review",
+      "Game UX"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/hiddentao/game-ux-skill",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/hiddentao/game-ux-skill/tree/36c07bb45802546ebca67ad12fc7cdd2dd634e23"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/hiddentao/game-ux-skill/blob/36c07bb45802546ebca67ad12fc7cdd2dd634e23/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/hiddentao/game-ux-skill/blob/36c07bb45802546ebca67ad12fc7cdd2dd634e23/LICENSE"
+      },
+      {
+        "label": "Pinned game-ux/SKILL.md",
+        "url": "https://github.com/hiddentao/game-ux-skill/blob/36c07bb45802546ebca67ad12fc7cdd2dd634e23/game-ux/SKILL.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "game-dev-skills-stahura",
+    "name": "Unreal Game Dev Skills",
+    "category": "production",
+    "type": "skill",
+    "summary": "Two Unreal Engine creative-direction and RPG production skills grounded in an author-reported prototype workflow.",
+    "detail": "Pinned MIT text skills separate creative-direction review from specialist implementation, define regional world and quest pacing, and distinguish design targets from measured production results. The reference run used Astra and Neon on one high-end machine; the later packaged prototype is explicitly not the exact ten-hour snapshot, and example helper scripts are not bundled. Third-party illustrations, screenshots and release assets have separate terms. No install, native run, media or benchmark reproduction.",
+    "tags": [
+      "Game development",
+      "Agent tools",
+      "Source review",
+      "Creative direction"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/stahura/game-dev-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/stahura/game-dev-skills/tree/49fc93d991ae3d5f84f7517561007a5186aedf13"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/stahura/game-dev-skills/blob/49fc93d991ae3d5f84f7517561007a5186aedf13/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/stahura/game-dev-skills/blob/49fc93d991ae3d5f84f7517561007a5186aedf13/LICENSE"
+      },
+      {
+        "label": "Pinned skills/ambitious-creative-direction/SKILL.md",
+        "url": "https://github.com/stahura/game-dev-skills/blob/49fc93d991ae3d5f84f7517561007a5186aedf13/skills/ambitious-creative-direction/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/aaa-rpg-production-playbook/SKILL.md",
+        "url": "https://github.com/stahura/game-dev-skills/blob/49fc93d991ae3d5f84f7517561007a5186aedf13/skills/aaa-rpg-production-playbook/SKILL.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "roblox-ui-check-kwankawjin",
+    "name": "Roblox UI Check",
+    "category": "production",
+    "type": "skill",
+    "summary": "A Roblox Studio device-simulation skill combining screenshots with live UI layout checks.",
+    "detail": "Pinned MIT skill and Luau audit examine visible GUI bounds, clipped text, device safe areas, touch targets and overlaps while switching simulated screens. The author reports testing planted UI faults on a sample project, not large real games. Device simulation does not establish physical-device performance or usability; code and screenshots are complementary evidence. No Studio connection, scripts, game, simulated device or independent test was run.",
+    "tags": [
+      "Roblox Studio",
+      "UI review",
+      "Agent skills",
+      "Source review"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Kwankawjin/roblox-ui-check",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Kwankawjin/roblox-ui-check/tree/f5db12386e8d9852028da848576c5e94a4f31fbb"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Kwankawjin/roblox-ui-check/blob/f5db12386e8d9852028da848576c5e94a4f31fbb/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/Kwankawjin/roblox-ui-check/blob/f5db12386e8d9852028da848576c5e94a4f31fbb/LICENSE"
+      },
+      {
+        "label": "Pinned roblox-ui-check/SKILL.md",
+        "url": "https://github.com/Kwankawjin/roblox-ui-check/blob/f5db12386e8d9852028da848576c5e94a4f31fbb/roblox-ui-check/SKILL.md"
+      },
+      {
+        "label": "Pinned roblox-ui-check/references/devices.md",
+        "url": "https://github.com/Kwankawjin/roblox-ui-check/blob/f5db12386e8d9852028da848576c5e94a4f31fbb/roblox-ui-check/references/devices.md"
+      },
+      {
+        "label": "Pinned roblox-ui-check/references/ui-audit.md",
+        "url": "https://github.com/Kwankawjin/roblox-ui-check/blob/f5db12386e8d9852028da848576c5e94a4f31fbb/roblox-ui-check/references/ui-audit.md"
+      }
+    ],
+    "year": 2027,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "unreal-lean-build-reps85",
+    "name": "Lean Build for Unreal Engine",
+    "category": "production",
+    "type": "skill",
+    "summary": "A Windows Unreal Engine 5.9 skill and local helper for concise build, editor and log workflows.",
+    "detail": "Pinned MIT skill and Python helper cover project setup, editor lifecycle, compilation and condensed logs using the engine's bundled Python. The author compares single runs and reports lower token cost with different effort settings; these are not controlled multi-run estimates or independent results. Existing-project setup can modify plugin and MCP configuration, and editor Python access must remain trusted and local. No installation, project modification, editor or benchmark was run.",
+    "tags": [
+      "Unreal Engine",
+      "Build automation",
+      "Agent skills",
+      "Source review"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/Reps85/unreal-lean-build",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Reps85/unreal-lean-build/tree/7f5ca5102d018557edccc7ebc7697802f70f04aa"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Reps85/unreal-lean-build/blob/7f5ca5102d018557edccc7ebc7697802f70f04aa/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/Reps85/unreal-lean-build/blob/7f5ca5102d018557edccc7ebc7697802f70f04aa/LICENSE"
+      },
+      {
+        "label": "Pinned skills/unreal-lean-build/SKILL.md",
+        "url": "https://github.com/Reps85/unreal-lean-build/blob/7f5ca5102d018557edccc7ebc7697802f70f04aa/skills/unreal-lean-build/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/unreal-lean-build/scripts/ue.sh",
+        "url": "https://github.com/Reps85/unreal-lean-build/blob/7f5ca5102d018557edccc7ebc7697802f70f04aa/skills/unreal-lean-build/scripts/ue.sh"
+      },
+      {
+        "label": "Pinned skills/unreal-lean-build/scripts/ue.py",
+        "url": "https://github.com/Reps85/unreal-lean-build/blob/7f5ca5102d018557edccc7ebc7697802f70f04aa/skills/unreal-lean-build/scripts/ue.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "game-craft-skills-hyperpasta",
+    "name": "Game Craft Skills",
+    "category": "production",
+    "type": "skill",
+    "summary": "A modular game-development skill collection with local frame-time and glTF inspection helpers.",
+    "detail": "Pinned MIT skills separate design validation, real runtime checks and human playtest judgments. Reviewed Python helpers parse PresentMon CSV and glTF/GLB metadata; budgets and token estimates are author guidance and estimates, not universal limits or measured agent gains. Some deterministic diagnostic hooks are proposed for testing, not ordinary gameplay proof. No assets, engine, logs, model, plugin or performance test were accessed or run.",
+    "tags": [
+      "Agent skills",
+      "Game design",
+      "Rendering",
+      "Performance review"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/HYPERPASTA/game-craft-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/tree/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/LICENSE"
+      },
+      {
+        "label": "Pinned plugins/render/skills/frame-perf/SKILL.md",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/plugins/render/skills/frame-perf/SKILL.md"
+      },
+      {
+        "label": "Pinned plugins/render/skills/frame-perf/scripts/frametime.py",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/plugins/render/skills/frame-perf/scripts/frametime.py"
+      },
+      {
+        "label": "Pinned plugins/gamedesign/skills/playtest/SKILL.md",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/plugins/gamedesign/skills/playtest/SKILL.md"
+      },
+      {
+        "label": "Pinned plugins/gamedesign/skills/level-design/SKILL.md",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/plugins/gamedesign/skills/level-design/SKILL.md"
+      },
+      {
+        "label": "Pinned plugins/gamebuild/skills/game-assets/SKILL.md",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/plugins/gamebuild/skills/game-assets/SKILL.md"
+      },
+      {
+        "label": "Pinned plugins/gamebuild/skills/game-assets/scripts/glb_info.py",
+        "url": "https://github.com/HYPERPASTA/game-craft-skills/blob/2f7a0c56adb9b9a260515f0af9e38cbabd4ee142/plugins/gamebuild/skills/game-assets/scripts/glb_info.py"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "gameplay-tuning-soleil",
+    "name": "Gameplay Tuning",
+    "category": "production",
+    "type": "skill",
+    "summary": "A mechanics-review skill emphasizing subtraction, explicit time domains, retry state and evidence labels.",
+    "detail": "Pinned MIT skill and interaction/runtime references distinguish source inspection, automated checks, runtime evidence and human feedback. Guidance identifies competing timer, pause and retry assumptions and asks for bounded revision rather than adding mechanics by default. It advises against real-money random rewards and coercive retention patterns. Worked cases are illustrative, not independent usability or fairness results. No game, code execution, player data or test was accessed.",
+    "tags": [
+      "Game design",
+      "Mechanic interaction",
+      "Player agency",
+      "Agent skills"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/shengyang998/gameplay-tuning",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/shengyang998/gameplay-tuning/tree/081d0e4876aff1293d7942397b68c81dbbfe222b"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/shengyang998/gameplay-tuning/blob/081d0e4876aff1293d7942397b68c81dbbfe222b/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/shengyang998/gameplay-tuning/blob/081d0e4876aff1293d7942397b68c81dbbfe222b/LICENSE"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/shengyang998/gameplay-tuning/blob/081d0e4876aff1293d7942397b68c81dbbfe222b/SKILL.md"
+      },
+      {
+        "label": "Pinned references/interactions.md",
+        "url": "https://github.com/shengyang998/gameplay-tuning/blob/081d0e4876aff1293d7942397b68c81dbbfe222b/references/interactions.md"
+      },
+      {
+        "label": "Pinned references/runtime-and-playtest.md",
+        "url": "https://github.com/shengyang998/gameplay-tuning/blob/081d0e4876aff1293d7942397b68c81dbbfe222b/references/runtime-and-playtest.md"
+      }
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "game-design-agent-skills-qiuaoru",
+    "name": "Game Design Agent Skills",
+    "category": "production",
+    "type": "skill",
+    "summary": "A two-step game ideation and design-review skill set for turning a concept into testable gameplay.",
+    "detail": "Pinned MIT mechanism designer and reality-check skills organize state changes, repeatable loops, linked systems and a low-cost prototype, then separate assumptions from evidence and identify decisive playtest signals. The shadow-rotation worked example explicitly is illustrative, with no prototype or playtest result claimed. No agent installation, prototype, game, image or test was run.",
+    "tags": [
+      "Game design",
+      "Prototype planning",
+      "Design review",
+      "Agent skills"
+    ],
+    "stages": [
+      "plan",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "collection": "tools",
+    "url": "https://github.com/qiuaoru-coder/game-design-agent-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/qiuaoru-coder/game-design-agent-skills/tree/29e8c759ca26c6bd4f337744b647dc728bf322b6"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/README.md"
+      },
+      {
+        "label": "Pinned LICENSE",
+        "url": "https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/LICENSE"
+      },
+      {
+        "label": "Pinned gameplay-mechanism-designer/SKILL.md",
+        "url": "https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/gameplay-mechanism-designer/SKILL.md"
+      },
+      {
+        "label": "Pinned game-design-reality-check/SKILL.md",
+        "url": "https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/game-design-reality-check/SKILL.md"
+      },
+      {
+        "label": "Pinned examples/shadow-rotation-prototype.md",
+        "url": "https://github.com/qiuaoru-coder/game-design-agent-skills/blob/29e8c759ca26c6bd4f337744b647dc728bf322b6/examples/shadow-rotation-prototype.md"
       }
     ],
     "year": 2026,
