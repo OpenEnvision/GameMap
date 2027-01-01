@@ -13905,5 +13905,229 @@
       "查阅作者页面和作者公开的真实游戏画面。",
       "观察虚构局内状态；未独立运行、获取游戏包或音频。"
     ]
+  },
+  "example:chonkageddon-mark-hall": {
+    "description": "具有角色成长、遭遇战及状态反馈的彩色卡通幻想竞技场游戏。",
+    "aiUse": "作者将 TypeScript 和 Three.js 玩法实现归于 Codex，并由人主导。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:deepline-encore-vivangames": {
+    "description": "具有节奏成长与风格化遭遇的固定视角 2.5D 发光街机射击游戏。",
+    "aiUse": "作者披露 Claude 和 Codex 辅助编码及具有独立来源的 AI 制作素材。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:kendama-master-oishii-kato": {
+    "description": "具有剑玉技巧挑战与接球反馈的竖屏固定视角时机游戏。",
+    "aiUse": "作者署名 Codex 辅助代码、程序化视觉、动画和测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:slice-rush-3d-slicerushstudio": {
+    "description": "具有切割比例及尝试次数计分的固定视角切割街机解谜。",
+    "aiUse": "作者披露 Codex 辅助代码和程序化图形；仅静态审阅。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:starling-drift-axiant": {
+    "description": "具有星星收集和路线进度的横版单键飞行游戏。",
+    "aiUse": "作者将代码、美术和文本归于 OpenAI Codex。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:tarmonic-brightkeep": {
+    "description": "具有发光时机环与计分反馈的第三人称节奏驾驶游戏。",
+    "aiUse": "作者将代码与节奏图表归于 Claude；未独立获取音频。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:floor-four-demo-playtest-colnworks": {
+    "description": "采用虚构手机线索界面的第一人称异常探索试玩项目。",
+    "aiUse": "作者披露 Claude Code 辅助实现、人类主导设计和测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:hold-the-gate-aimerscoding": {
+    "description": "具有玩具式单位、波次和城门耐久度的竖屏固定视角防御街机游戏。",
+    "aiUse": "作者署名 Claude Code 与 Three.js 程序化几何。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:motherwell-streets-chrisolution": {
+    "description": "具有街道、任务标记和地图反馈的方块风第三人称开放世界游戏。",
+    "aiUse": "作者将代码和任务文本归于 Claude Code，并明确使用 OpenStreetMap 来源数据。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:pink-peaches-samirskr": {
+    "description": "具有道具搜寻和目标反馈的体素风第一人称悬疑冒险。",
+    "aiUse": "作者明确说明 Claude Code 实现游戏代码和体素视觉。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:spot-the-cow-weird-demon-games": {
+    "description": "具有卡通奶牛与回合反馈的限时点击匹配解谜游戏。",
+    "aiUse": "作者披露 AI 辅助代码并在开发说明中署名 Claude。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:midnight-store-0-00-nidinomozzi": {
+    "description": "围绕局内规则阅读与探索的第一人称便利店悬疑游戏。",
+    "aiUse": "作者署名 Claude Code 编程和程序化素材。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:keep-rolling-kuzgunay": {
+    "description": "具有时间轴轨道和限时角色交互的第一人称电影剪辑解谜。",
+    "aiUse": "作者署名五个 Claude Code 会话及由人主导的测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:lawn-uchilles": {
+    "description": "以市集为场景、具有色彩恢复解谜的水彩风第三人称冒险。",
+    "aiUse": "作者署名 Claude Code 编程和字幕，并独立说明美术与模型工具。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:lucky-step-theyeg": {
+    "description": "具有随步数变化规则的固定视角数字棋盘逻辑解谜。",
+    "aiUse": "作者披露 Claude Code 辅助 C#、编辑与求解工具及脚本模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:vellumo-wilds-trumpifyprints": {
+    "description": "具有城镇、伙伴、任务与成长的彩色体素风开放世界冒险。",
+    "aiUse": "作者将游戏构建归于 Codex，发布打磨由人完成。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:cut-captanfirst": {
+    "description": "以剪切和粘贴高亮物体为核心的黑白第一人称摄影棚解谜。",
+    "aiUse": "作者将编程和编辑器工作归于 Claude Code 与 Unreal MCP。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:cupid-studios-hyunalexa": {
+    "description": "具有提问选择、线索笔记与阶段成长的固定视角叙事访谈游戏。",
+    "aiUse": "作者署名 Claude Code 并介绍局内本地角色对话模型；未独立运行。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:director-s-fingers-season02": {
+    "description": "具有按时机执导镜头和计分的第一人称玩具电影摄影棚模拟游戏。",
+    "aiUse": "作者披露 Claude Code 与 Codex 辅助玩法、界面和集成。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:natsuyama-kernowgames": {
+    "description": "具有烹饪任务和情境交互反馈的第一人称村庄模拟游戏。",
+    "aiUse": "作者明确使用由人主导的 Claude Code Agent 工作室和脚本制作。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:retake-luisfsilva": {
+    "description": "具有渲染片场预览和时间轴编辑的电影场景操控解谜游戏。",
+    "aiUse": "作者将 C++ 和界面编程归于通过 Unreal MCP 工作的 Claude Code Agent。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:robocafe-soulast": {
+    "description": "具有风格化三维街机小游戏与互动角色情境的咖啡馆经营游戏。",
+    "aiUse": "作者署名 Claude Code 并描述局内本地 LLM 与 TTS 特性；未访问模型或音频。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:creative-differences-frans-nieuwland": {
+    "description": "具有计时挑战、连击和卡牌成长的高对比风格化动作竞技场游戏。",
+    "aiUse": "作者署名 Claude Code 辅助 Unreal 玩法、竞技场和特效，由人主导。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:direct-cut-alfredo-vallejo": {
+    "description": "具有虚构限时遭遇、专注值和连击计分的 2.5D 风格化动作游戏。",
+    "aiUse": "作者署名 Claude Code 与 Unreal MCP 实现玩法，由人主导。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:director-s-cut-unplayable-edition-lumaxsoftgames": {
+    "description": "在复古电视界面内呈现的固定视角短小游戏合集。",
+    "aiUse": "作者署名 Claude Code 编程，并另行披露其他 AI 制作工具。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:the-cutting-room-fsgni": {
+    "description": "具有机器人角色与录制镜头进度的风格化片场竞技场游戏。",
+    "aiUse": "作者介绍 Claude Code 和子 Agent 实现、人类主导以及 AI 辅助试玩。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:the-eighth-day-sennivolador": {
+    "description": "具有角色、清单任务和幸福度反馈的玩具式村庄沙盒游戏。",
+    "aiUse": "作者将玩法和脚本制作归于 Claude Code Agent。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:echo-shift-director-s-cut-seoul-media-studio": {
+    "description": "具有收集路线与定格机关的第三人称平台冒险游戏。",
+    "aiUse": "作者将玩法、关卡构建器和工具归于由人主导的 Claude Code Agent。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
   }
 }

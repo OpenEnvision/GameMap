@@ -64439,4 +64439,1292 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "chonkageddon-mark-hall",
+    "title": "CHONKAGEDDON",
+    "description": "A colorful cartoon fantasy arena game with character progression, encounters and status feedback.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Codex for TypeScript and Three.js gameplay under human direction.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://itchymeowmeow.itch.io/chonkageddon",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: CHONKAGEDDON",
+      "url": "https://itchymeowmeow.itch.io/chonkageddon",
+      "kind": "source",
+      "note": "The frame displays an ordinary rendered arena with a player character, level 5, score/timing and minimap feedback; opening illustration and cinematic frames were excluded. Author credits Codex for TypeScript and Three.js programming under Emberworks direction. No independent play, audio, package, real-world scenario or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://itchymeowmeow.itch.io/chonkageddon",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://itchymeowmeow.itch.io/chonkageddon",
+      "note": "The creator credits Codex for TypeScript and Three.js gameplay under human direction."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "chonkageddon-mark-hall",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "d9fe84bfc082235d0ff8e6a16d58d9733c322c67486c2bcd5ecb8d0977530181",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "deepline-encore-vivangames",
+    "title": "Deepline Encore",
+    "description": "A fixed-view 2.5D luminous arcade shooter with rhythm-based progression and stylized encounters.",
+    "engine": "Three.js",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses Claude and Codex-assisted coding and separately sourced AI production assets.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://vivangames.itch.io/deepline-encore",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Deepline Encore",
+      "url": "https://vivangames.itch.io/deepline-encore",
+      "kind": "source",
+      "note": "The frame has a rendered creature encounter, player ship, game status, score and movement prompt; the separate music-selection screen and effect-only views were excluded. Conservatively classify as fixed-view 2.5D. Author discloses Claude and Codex-assisted code and other AI production tools. The game includes music systems, but no audio, score adaptation, independent runtime, package or rights verification performed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://vivangames.itch.io/deepline-encore",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://vivangames.itch.io/deepline-encore",
+      "note": "The creator discloses Claude and Codex-assisted coding and separately sourced AI production assets."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "deepline-encore-vivangames",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "376071baf4d8114dac0e380272a23a0fd0daa71af9eaaa1d48beeeb550674636",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "kendama-master-oishii-kato",
+    "title": "KENDAMA MASTER",
+    "description": "A portrait fixed-view timing game with kendama trick challenges and catch feedback.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Codex-assisted code, procedural visuals, animation and testing.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://oishii-kato.itch.io/kendama-master",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: KENDAMA MASTER",
+      "url": "https://oishii-kato.itch.io/kendama-master",
+      "kind": "source",
+      "note": "The frame contains score 150, combo 1, time 59, PERFECT text and tap-to-catch interaction; the instructions and title images were excluded. Conservatively classify as 2.5D fixed view. The original bilingual title also includes Japanese text. Creator discloses Codex-assisted code, procedural visuals and animation. No independent runtime, download, audio or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://oishii-kato.itch.io/kendama-master",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://oishii-kato.itch.io/kendama-master",
+      "note": "The creator credits Codex-assisted code, procedural visuals, animation and testing."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "kendama-master-oishii-kato",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "454c9ad3932f543e5decf845bf46e6dbd58958e6530a573c3036317a7fb2440c",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "slice-rush-3d-slicerushstudio",
+    "title": "Slice Rush 3D",
+    "description": "A fixed-view slicing arcade puzzle with split-percentage and attempt scoring.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses Codex-assisted code and procedural graphics; static review only.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://slicerushstudio.itch.io/slice-rush-3d",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Slice Rush 3D",
+      "url": "https://slicerushstudio.itch.io/slice-rush-3d",
+      "kind": "source",
+      "note": "The frame shows a game attempt in progress with a rendered fruit, 99 percent score, attempt 2/5 and split feedback. Despite title, classify fixed-view slicing mechanics as 2.5D conservatively. Author discloses Codex-assisted programming and anonymous launch/round telemetry. Static creator image only; no gameplay load, telemetry, audio, download or license verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://slicerushstudio.itch.io/slice-rush-3d",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://slicerushstudio.itch.io/slice-rush-3d",
+      "note": "The creator discloses Codex-assisted code and procedural graphics; static review only."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "slice-rush-3d-slicerushstudio",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "c62e64a26737f8ec12b688227dbc77f0c9aeeb49301504ea08c96a104d946ac0",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "starling-drift-axiant",
+    "title": "Starling Drift",
+    "description": "A side-view one-button flying game with star collectibles and route progress.",
+    "engine": "Unknown",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits OpenAI Codex for code, artwork and text.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://axiant.itch.io/starling-drift",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Starling Drift",
+      "url": "https://axiant.itch.io/starling-drift",
+      "kind": "source",
+      "note": "The frame shows a player bird in flight, collectible stars, health and route 27 percent with sound-off UI. It is a normal game scene, classified 2D side-view. No audio accessed. Creator attributes code, artwork and text to OpenAI Codex and generated crystal model imagery to separate tools. No independent runtime, package or license verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://axiant.itch.io/starling-drift",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://axiant.itch.io/starling-drift",
+      "note": "The creator credits OpenAI Codex for code, artwork and text."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "starling-drift-axiant",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "e0185e9ef081a4be8fad7a681ac9f59b10873cb4871dff2c8cd31e4ca0cc462e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "tarmonic-brightkeep",
+    "title": "Tarmonic",
+    "description": "A third-person rhythm-driving game with glowing timing rings and score feedback.",
+    "engine": "Unity",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator attributes code and timing charts to Claude; audio not independently accessed.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://brightkeepgames.itch.io/tarmonic",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Tarmonic",
+      "url": "https://brightkeepgames.itch.io/tarmonic",
+      "kind": "source",
+      "note": "The frame shows the chase-camera car, navigation ring, PERFECT indicator, score 600, combo and game speed. It is a genuine active game state, not a title or scenic render. The author attributes code, timing charts and game text to Claude. The game is music-oriented, but no audio, music recreation, download, purchase, independent runtime or rights verification performed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://brightkeepgames.itch.io/tarmonic",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://brightkeepgames.itch.io/tarmonic",
+      "note": "The creator attributes code and timing charts to Claude; audio not independently accessed."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "tarmonic-brightkeep",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "0fe10074b69bc11e8b920d9ffe75fbf19185f5f161dfe4981da0ddeb90d29b7f",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "floor-four-demo-playtest-colnworks",
+    "title": "Floor Four – Demo Playtest",
+    "description": "A first-person anomaly exploration demo with a fictional smartphone-based clue interface.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator reports Claude Code-assisted implementation and human-directed design and testing.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://colnworks.itch.io/floor-four-demo-playtest",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Floor Four – Demo Playtest",
+      "url": "https://colnworks.itch.io/floor-four-demo-playtest",
+      "kind": "source",
+      "note": "A rendered corridor, fictional phone interface and Space-to-continue prompt demonstrate game interaction. The message names and times are fictional game content, not actual user communications. Creator states code was largely written with Claude Code; design, levels and anomaly ideas are human-directed. No independent run, gameplay log, audio, package or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://colnworks.itch.io/floor-four-demo-playtest",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://colnworks.itch.io/floor-four-demo-playtest",
+      "note": "The creator reports Claude Code-assisted implementation and human-directed design and testing."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "floor-four-demo-playtest-colnworks",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "665c23a0531a3089b5c3655dec57bcddfd2baccaa4a229ca6a98f73c8df948a0",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "hold-the-gate-aimerscoding",
+    "title": "Hold the Gate",
+    "description": "A portrait fixed-view defense arcade game with toy-like units, waves and gate health.",
+    "engine": "Three.js",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code and procedural Three.js geometry.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://aimerscoding.itch.io/hold-the-gate",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Hold the Gate",
+      "url": "https://aimerscoding.itch.io/hold-the-gate",
+      "kind": "source",
+      "note": "The frame shows Stage 1 Wave 4, in-game currency 27 and gate health 100/100, with fictional toy-like units along the path. Fixed overhead gameplay is classified conservatively as 2.5D. Creator credits Claude Code and procedural Three.js geometry. Static screenshot only; no independent gameplay, audio, package, license or real-world scenario claim. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://aimerscoding.itch.io/hold-the-gate",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://aimerscoding.itch.io/hold-the-gate",
+      "note": "The creator credits Claude Code and procedural Three.js geometry."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "hold-the-gate-aimerscoding",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "1ce88a734ac6db8665d39d1e41c3a35cdcf9e1ac7e1c776163d738d92927d259",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "motherwell-streets-chrisolution",
+    "title": "Motherwell Streets",
+    "description": "A blocky third-person open-world game with streets, mission markers and map feedback.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator attributes code and mission text to Claude Code and identifies OpenStreetMap source data.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://chrisolution.itch.io/motherwell-streets",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Motherwell Streets",
+      "url": "https://chrisolution.itch.io/motherwell-streets",
+      "kind": "source",
+      "note": "The frame displays a rendered 3D avatar and city environment, minimap, marker and currency; ordinary game state, not evidence of real-world activity or exact geography. Creator reports Claude Code-assisted code and mission text and use of OpenStreetMap data. No independent runtime, map accuracy, native package, audio or licensing verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://chrisolution.itch.io/motherwell-streets",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://chrisolution.itch.io/motherwell-streets",
+      "note": "The creator attributes code and mission text to Claude Code and identifies OpenStreetMap source data."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "motherwell-streets-chrisolution",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "6ea7f80e7534e65195dae0e5d777eb60694d934e875bc15a22f67a1a67764526",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "pink-peaches-samirskr",
+    "title": "Pink Peaches",
+    "description": "A voxel-style first-person mystery adventure with item searching and objective feedback.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator explicitly describes Claude Code implementation of the game and its voxel visuals.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://samirskr.itch.io/pink-peaches",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Pink Peaches",
+      "url": "https://samirskr.itch.io/pink-peaches",
+      "kind": "source",
+      "note": "The frame shows a lit collectible, game count 0/5, objective and player status bar, an ordinary gameplay state rather than a title or cover. Although code category is not separately selected in the platform disclosure, creator's text explicitly says Claude Code wrote the game code and generated voxel visuals. No independent runtime, package, audio or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://samirskr.itch.io/pink-peaches",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://samirskr.itch.io/pink-peaches",
+      "note": "The creator explicitly describes Claude Code implementation of the game and its voxel visuals."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "pink-peaches-samirskr",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "25704177d1534f0191bbef15725e6ade710c3d214f60d08391b035d4c1daf3c6",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "spot-the-cow-weird-demon-games",
+    "title": "Spot the Cow",
+    "description": "A timed point-and-click matching puzzle with cartoon cows and round feedback.",
+    "engine": "Three.js",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses AI-assisted code and explicitly credits Claude in development.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://weird-demon-games.itch.io/spot-the-cow",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Spot the Cow",
+      "url": "https://weird-demon-games.itch.io/spot-the-cow",
+      "kind": "source",
+      "note": "The image shows a round countdown 28.6, target and selection images, round 1/10 and a pause control. The title image was excluded; conservative 2D classification. Creator discloses AI-assisted code, graphics and other production work. All entities shown are fictional game graphics; no independent runtime, package, audio or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://weird-demon-games.itch.io/spot-the-cow",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://weird-demon-games.itch.io/spot-the-cow",
+      "note": "The creator discloses AI-assisted code and explicitly credits Claude in development."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "spot-the-cow-weird-demon-games",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "83235d0593b3a922fd8c3ad69f7a3f7c4e41d9047cb9c059d18ef8089ff67a76",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "midnight-store-0-00-nidinomozzi",
+    "title": "Midnight Store 0:00",
+    "description": "A first-person convenience store mystery centered on contextual rule-reading and exploration.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code for programming and procedural assets.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://nidinomozzi.itch.io/midnight-store-0am",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Midnight Store 0:00",
+      "url": "https://nidinomozzi.itch.io/midnight-store-0am",
+      "kind": "source",
+      "note": "The frame shows an opened in-game note overlay over a rendered store aisle, rather than the separate title or shift-opening card. It is a contextual game interaction, not an independent play claim. Creator page carries a Korean/English title and credits Claude Code for programming and procedural assets. The English title is used in the English catalog. No independent play, download, audio or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://nidinomozzi.itch.io/midnight-store-0am",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://nidinomozzi.itch.io/midnight-store-0am",
+      "note": "The creator credits Claude Code for programming and procedural assets."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "midnight-store-0-00-nidinomozzi",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "536ceef09e08ddb6531ee66a92356cfec47c296e8fc3e1350eb551c6a54242f5",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "keep-rolling-kuzgunay",
+    "title": "KEEP ROLLING",
+    "description": "A first-person film-editing puzzle with timeline tracks and timed role interactions.",
+    "engine": "Unreal Engine",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits five Claude Code sessions and human-directed testing.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://kuzgunay.itch.io/keep-rolling",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: KEEP ROLLING",
+      "url": "https://kuzgunay.itch.io/keep-rolling",
+      "kind": "source",
+      "note": "The frame shows the playable tutorial editing state with exit 9.7s, runner routes, print-film interaction and tracks, not a generic editor screenshot or title. Creator describes a first-person puzzle game made with five Claude Code sessions under human direction and playtesting. No independent runtime, package, audio or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://kuzgunay.itch.io/keep-rolling",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://kuzgunay.itch.io/keep-rolling",
+      "note": "The creator credits five Claude Code sessions and human-directed testing."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "keep-rolling-kuzgunay",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "3d636f93d540dfebdfaaa4e24ba0039528ee10179b8f5d72ee1cb83d28128504",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "lawn-uchilles",
+    "title": "LAWN",
+    "description": "A watercolor-style third-person adventure with color-restoration puzzles in a market.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code for programming and captions and separately identifies art/model tools.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://uchilles.itch.io/lawn",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: LAWN",
+      "url": "https://uchilles.itch.io/lawn",
+      "kind": "source",
+      "note": "The rendered character, partially colored market, life/time HUD and Space Colour prompt show an ordinary playable scene, not the separately depicted scenic-only image. Creator credits Claude Code for programming and captions and describes separate model and art sources. No independent runtime, package, audio or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://uchilles.itch.io/lawn",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://uchilles.itch.io/lawn",
+      "note": "The creator credits Claude Code for programming and captions and separately identifies art/model tools."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "lawn-uchilles",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "57a8d128e2b98933eb8610b3222d5fbb52dc9c8028acf0ed5c277062e9a23f32",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "lucky-step-theyeg",
+    "title": "Lucky Step",
+    "description": "A fixed-view numbered-board logic puzzle with step-count-dependent rules.",
+    "engine": "Unity",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator reports Claude Code assistance for C# code, editing and solver tools and scripted models.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://theyeg.itch.io/lucky-step",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Lucky Step",
+      "url": "https://theyeg.itch.io/lucky-step",
+      "kind": "source",
+      "note": "The frame shows World 4 Level 5, steps 0, par 19, controls and the puzzle board; normal level state separate from main menu. Number rules are puzzle mechanics, not wagering. Conservative fixed-view 2.5D. Author credits Claude Code for C# code, editor/solver and scripted models with human direction. No independent runtime, download, audio or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://theyeg.itch.io/lucky-step",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://theyeg.itch.io/lucky-step",
+      "note": "The creator reports Claude Code assistance for C# code, editing and solver tools and scripted models."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "lucky-step-theyeg",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "f7eab7d8a64dc1151aceebcd1a4aa7ff2374d12b0ec5304fbe3b504167abf5ad",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "vellumo-wilds-trumpifyprints",
+    "title": "Vellumo Wilds",
+    "description": "A colorful voxel-style open-world adventure with towns, companions, quests and progression.",
+    "engine": "Unknown",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator attributes the game build to Codex and human release polish.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://trumpifyprints.itch.io/vellumo-wilds",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Vellumo Wilds",
+      "url": "https://trumpifyprints.itch.io/vellumo-wilds",
+      "kind": "source",
+      "note": "The frame shows an actual rendered town with character, level 9, quest journal chapter 7, minimap and interaction prompt. It is a normal game scene, not a title or environment-only render. Author states the game was built with Codex and polished for release. No independent play, purchase, package, audio or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://trumpifyprints.itch.io/vellumo-wilds",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://trumpifyprints.itch.io/vellumo-wilds",
+      "note": "The creator attributes the game build to Codex and human release polish."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "vellumo-wilds-trumpifyprints",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "ce080184b1bdfadcaf4ea32506215dc542f7e87933ac2534711f82c105feaca1",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "cut-captanfirst",
+    "title": "CUT!",
+    "description": "A monochrome first-person film-set puzzle in which highlighted objects can be cut and pasted.",
+    "engine": "Unreal Engine",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code and Unreal MCP for programming and editor work.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://captanfirst.itch.io/cut-noir",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: CUT!",
+      "url": "https://captanfirst.itch.io/cut-noir",
+      "kind": "source",
+      "note": "The first-person scene shows a door outlined in yellow, matching the author's core mechanic of selecting yellow-marked objects to cut and paste. This is contextual in-game puzzle feedback; other scenic-only views were excluded. Author credits Claude Code and Unreal MCP for code/editor work under human direction. No independent runtime, native package, audio or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://captanfirst.itch.io/cut-noir",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://captanfirst.itch.io/cut-noir",
+      "note": "The creator credits Claude Code and Unreal MCP for programming and editor work."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "cut-captanfirst",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "6df00aae3bacfd7f7d38a8c342209c2d0fe5da15d34761d176a6201d085b382a",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "cupid-studios-hyunalexa",
+    "title": "Cupid Studios",
+    "description": "A fixed-view narrative interview game with question choices, clue notes and stage progression.",
+    "engine": "Unreal Engine",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code and describes local character dialogue models, not independently run.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://hyunalexa.itch.io/cupid-studios",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Cupid Studios",
+      "url": "https://hyunalexa.itch.io/cupid-studios",
+      "kind": "source",
+      "note": "The frame presents Case 1 interview, four reels left, an in-game character response, selectable questions and a newly discovered notebook clue. Normal fictional gameplay UI, not a real person or chat record. Conservatively classify as fixed-view 2.5D. Author credits Claude Code with Unreal MCP and describes local character-dialogue models. Static screenshot only; no local or remote AI calls, voice playback, audio, game package or license verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://hyunalexa.itch.io/cupid-studios",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://hyunalexa.itch.io/cupid-studios",
+      "note": "The creator credits Claude Code and describes local character dialogue models, not independently run."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "cupid-studios-hyunalexa",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "6062c2c871e328e7f74572026f6d02f5c55aaa3402261505699c598321c15c67",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "director-s-fingers-season02",
+    "title": "Director's Fingers",
+    "description": "A first-person toy movie-set simulation with timing-based shot direction and scoring.",
+    "engine": "Unreal Engine",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator discloses Claude Code and Codex assistance for gameplay, UI and integration.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://season02.itch.io/directors-fingers",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Director's Fingers",
+      "url": "https://season02.itch.io/directors-fingers",
+      "kind": "source",
+      "note": "The game displays Shot 02, Take 1, a specific objective, PERFECT indicator, timeline and elapsed time, distinct from the title scene. Author states Claude Code and Codex assisted gameplay, UI and integration under human direction. No independent run, audio, native package or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://season02.itch.io/directors-fingers",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://season02.itch.io/directors-fingers",
+      "note": "The creator discloses Claude Code and Codex assistance for gameplay, UI and integration."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "director-s-fingers-season02",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "fae40db737008e4f99bd930dc5cf2ae24f4675a16331f9fb1d6f23d372d958fb",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "natsuyama-kernowgames",
+    "title": "Natsuyama",
+    "description": "A first-person village simulation with cooking tasks and contextual interaction feedback.",
+    "engine": "Unreal Engine",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator identifies a Claude Code agent studio and scripted production under human direction.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://kernowgames.itch.io/natsuyama",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Natsuyama",
+      "url": "https://kernowgames.itch.io/natsuyama",
+      "kind": "source",
+      "note": "The frame displays Stir the pot, task 3 of 4, an interaction prompt and progress bar over a rendered pot. A title image was excluded. Author credits an AI-directed Claude Code development studio and scripted assets in Unreal Engine. Screenshot of fictional game mechanics only; no independent execution, package, audio or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://kernowgames.itch.io/natsuyama",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://kernowgames.itch.io/natsuyama",
+      "note": "The creator identifies a Claude Code agent studio and scripted production under human direction."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "natsuyama-kernowgames",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "a52e10727bbecbc57fe1e83faef87d23018cd5aba8e36ff71bdcb387f348a405",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "retake-luisfsilva",
+    "title": "RETAKE",
+    "description": "A film-scene manipulation puzzle with a rendered stage preview and timeline edits.",
+    "engine": "Unreal Engine",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator attributes C++ and UI programming to Claude Code agents through Unreal MCP.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://luisfsilva.itch.io/retake",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: RETAKE",
+      "url": "https://luisfsilva.itch.io/retake",
+      "kind": "source",
+      "note": "The frame shows a live game scene preview, timeline at 00:13 of 00:25, shot metadata and specific edit controls, not a general-purpose engine editor. The separate scene still was excluded. Author attributes C++ and UI work to Claude Code agents through Unreal MCP under human direction. No independent runtime, video/audio capture, package or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://luisfsilva.itch.io/retake",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://luisfsilva.itch.io/retake",
+      "note": "The creator attributes C++ and UI programming to Claude Code agents through Unreal MCP."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "retake-luisfsilva",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "b710697609e0cab93b0d77e7519fa892c9dac740114363749ea1439055ecdbe8",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "robocafe-soulast",
+    "title": "RoboCafe",
+    "description": "A cafe-management game with stylized 3D arcade minigames and interactive character scenarios.",
+    "engine": "Unreal Engine",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code and describes local LLM and TTS game features; no model or audio access.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://soulast.itch.io/robocafe",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: RoboCafe",
+      "url": "https://soulast.itch.io/robocafe",
+      "kind": "source",
+      "note": "The game displays GO Grab the beans, elapsed countdown 0:29, player avatar, collectibles and lane controls; ordinary in-game state rather than a title or concept image. Author discloses Claude Code programming and local LLM/TTS-driven game features in Unreal. Static source review only; no model calls, audio, runtime, native package or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://soulast.itch.io/robocafe",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://soulast.itch.io/robocafe",
+      "note": "The creator credits Claude Code and describes local LLM and TTS game features; no model or audio access."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "robocafe-soulast",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "8f4e9244fb1cfcfd244258facb112bb12d1cd4057ce218c6415e530254b83a3d",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "creative-differences-frans-nieuwland",
+    "title": "Creative Differences",
+    "description": "A high-contrast stylized action arena with timed runs, streaks and card progression.",
+    "engine": "Unreal Engine",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code for Unreal gameplay, arena and effects under human direction.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://frans-nieuwland.itch.io/creative-differences",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Creative Differences",
+      "url": "https://frans-nieuwland.itch.io/creative-differences",
+      "kind": "source",
+      "note": "The frame displays Day 1, 00:27/07:00, an active streak and game HUD over a stylized rendered arena. It is a genuine in-game state, distinct from promotional concept art. Creator credits Claude Code for Unreal gameplay, arena and effects. No independent execution, native package, audio, real-world weapon behavior or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://frans-nieuwland.itch.io/creative-differences",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://frans-nieuwland.itch.io/creative-differences",
+      "note": "The creator credits Claude Code for Unreal gameplay, arena and effects under human direction."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "creative-differences-frans-nieuwland",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "14f6fd490bf3d488db02fd9c7c40fd5392fa4a1c2cf3a365eb3cd77d43cff04e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "direct-cut-alfredo-vallejo",
+    "title": "Direct Cut",
+    "description": "A 2.5D stylized action game with timed fictional encounters, focus and combo scoring.",
+    "engine": "Unreal Engine",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code and Unreal MCP with human-directed gameplay implementation.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://alfredo-vallejo.itch.io/direct-cut",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Direct Cut",
+      "url": "https://alfredo-vallejo.itch.io/direct-cut",
+      "kind": "source",
+      "note": "The frame shows Scene 5 Take 1, focus, enemy count, comic-style combo feedback and score over stylized game characters. Conservative fixed-view 2.5D classification; fictional game mechanics. Creator credits Claude Code and Unreal MCP programming with human design and testing. No independent runtime, audio, package, real-world tactics or asset/license verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://alfredo-vallejo.itch.io/direct-cut",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://alfredo-vallejo.itch.io/direct-cut",
+      "note": "The creator credits Claude Code and Unreal MCP with human-directed gameplay implementation."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "direct-cut-alfredo-vallejo",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "745b2d2d3263bc60ed986be4413e6b0ff64b61c84ac22c898707f887e44f8576",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "director-s-cut-unplayable-edition-lumaxsoftgames",
+    "title": "Director's Cut: Unplayable Edition",
+    "description": "A fixed-view collection of short microgames presented inside a retro television.",
+    "engine": "Unreal Engine",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code programming and separately discloses other AI production tools.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://lumaxsoftgames.itch.io/directors-cut",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Director's Cut: Unplayable Edition",
+      "url": "https://lumaxsoftgames.itch.io/directors-cut",
+      "kind": "source",
+      "note": "The CRT-styled game frame shows Level 3, score, health hearts and WOW feedback; it is the game interface, not a promotional title. Conservative fixed-view 2.5D. Creator attributes programming to Claude Code and other production assets to separate AI tools. No independent execution, native download, audio or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://lumaxsoftgames.itch.io/directors-cut",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://lumaxsoftgames.itch.io/directors-cut",
+      "note": "The creator credits Claude Code programming and separately discloses other AI production tools."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "director-s-cut-unplayable-edition-lumaxsoftgames",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "6dccb2d4506fae4ffcb4f6c6cbf52b9eb925c8f39a23b73e2fd38a9528f89adf",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "the-cutting-room-fsgni",
+    "title": "The Cutting Room",
+    "description": "A stylized stage arena game with robot characters and recorded-take progression.",
+    "engine": "Unreal Engine",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator describes Claude Code and subagent implementation with human direction and AI-assisted playtesting.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://fsgni.itch.io/the-cutting-room",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: The Cutting Room",
+      "url": "https://fsgni.itch.io/the-cutting-room",
+      "kind": "source",
+      "note": "The frame shows a rendered scene, fight and take counters, player status, action feedback and controls; opening title was excluded. Screenshot acquisition method not independently verified. Author reports Claude Code and subagent implementation with human direction plus AI-assisted text-interface playtesting. No test-fixture or independent runtime claim, no audio/package or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://fsgni.itch.io/the-cutting-room",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://fsgni.itch.io/the-cutting-room",
+      "note": "The creator describes Claude Code and subagent implementation with human direction and AI-assisted playtesting."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "the-cutting-room-fsgni",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "9f8d0d692574c4a1252ef70d12f17cc0fa883dfa0774278870a69e66c326319f",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "the-eighth-day-sennivolador",
+    "title": "The Eighth Day",
+    "description": "A toy-like village sandbox with characters, task checklists and happiness feedback.",
+    "engine": "Unreal Engine",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code agents for gameplay and scripted production.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://sennivolador.itch.io/the-eighth-day",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: The Eighth Day",
+      "url": "https://sennivolador.itch.io/the-eighth-day",
+      "kind": "source",
+      "note": "The frame shows SPACE PROGRAM feedback, happiness and objective HUD, map and rendered village objects. This is a fictional game situation, not a real-world engineering or launch claim. Author credits Claude Code agents for Unreal gameplay and scripted production. No independent runtime, native package, audio, physical simulation or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://sennivolador.itch.io/the-eighth-day",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://sennivolador.itch.io/the-eighth-day",
+      "note": "The creator credits Claude Code agents for gameplay and scripted production."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "the-eighth-day-sennivolador",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "1a01bcadbcc81b0f186773a221987e4c35e77441681beff2b74180e38a1f7ecc",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "echo-shift-director-s-cut-seoul-media-studio",
+    "title": "ECHO//SHIFT: DIRECTOR'S CUT",
+    "description": "A third-person platforming adventure with collectible routes and freeze-frame puzzles.",
+    "engine": "Unreal Engine",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code agents for gameplay, level builders and tools under human direction.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://seoul-media-studio.itch.io/echoshift-directors-cut",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: ECHO//SHIFT: DIRECTOR'S CUT",
+      "url": "https://seoul-media-studio.itch.io/echoshift-directors-cut",
+      "kind": "source",
+      "note": "The image shows a rendered player character, collectible trail, Set 3 label, active freeze-frame prompt, counter and screen-visible control feedback. Opening title and separate concept picture excluded. Author attributes C++ gameplay, level builders and tools to Claude Code agents under human direction. No independent runtime, native download, audio or rights verification. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://seoul-media-studio.itch.io/echoshift-directors-cut",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://seoul-media-studio.itch.io/echoshift-directors-cut",
+      "note": "The creator credits Claude Code agents for gameplay, level builders and tools under human direction."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "echo-shift-director-s-cut-seoul-media-studio",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "52eab700573547c02cb679a5f2a4d3622e5e6ecc5f6d75e77146834e092ffa93",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

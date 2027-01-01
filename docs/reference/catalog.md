@@ -2,7 +2,7 @@
 
 > Pick a tool after checking what it can hand back to your game project.
 
-This catalog lists **1042 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
+This catalog lists **1044 resources** across game engines, assets, coding agents, production tools, and practical guides. Review dates appear with each entry. Check the source and released version before acting on an integration note.
 
 - [Interactive GameMap website — GitHub Pages](https://openenvision.org/GameMap/)
 - [A playable Three.js prototype for testing game rules](../guides/practical-guide.md)
@@ -31,7 +31,7 @@ This catalog lists **1042 resources** across game engines, assets, coding agents
 - [4. 2D art & sprites](#2d) — 345 resources
 - [5. 3D assets & animation](#3d) — 251 resources
 - [6. Audio & voice](#audio) — 40 resources
-- [7. Game creation & design](#production) — 169 resources
+- [7. Game creation & design](#production) — 171 resources
 - [8. Publishing](#publishing) — 27 resources
 
 <a id="agents"></a>
@@ -7957,6 +7957,8 @@ Tags: `Multiplayer` · `Game backend` · `Matchmaking` · `Player data`. Source 
 | [Blender Unreal Pipeline Skill](https://github.com/AiverReaver/blender-unreal-pipeline-skill) · 2026 | Claude Code skill documenting a Blender-to-Unreal game asset handoff and verification workflow. | Tools & platforms | Planning / Assets / Testing |
 | [Codex Godot Game Studio](https://github.com/jeffxuan/codex-godot-game-studio) · 2026 | Eight Godot-focused Codex skills plus portable Python checks for game project and release verification. | Tools & platforms | Planning / Coding / Testing |
 | [Isometric Game Agent Skills](https://github.com/0xheycat/isometric-game-skills) · 2026 | Agent skill collection for isometric asset pipelines, tilemaps, depth sorting, picking and Canvas2D scene prototypes. | Tools & platforms | Planning / Assets / Coding / Testing |
+| [ForgeSkills](https://github.com/sekaikx/ForgeSkills) · 2026 | Artifact-gated game development skills with measurable visual and geometry verification. | Tools & platforms | Coding / Assets / Scenes / Testing |
+| [Meng To Game Development Skills](https://github.com/MengTo/Skills/tree/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development) · 2026 | Three.js and web-game workflows for asset contracts, gameplay verification, performance and release evidence. | Tools & platforms | Assets / Coding / Testing / Shipping |
 
 <details>
 <summary>Inputs, outputs, limitations, and further reading</summary>
@@ -8042,6 +8044,18 @@ Tags: `Godot 4` · `Codex` · `Deterministic QA`. Source reviewed: 2026-12-30. F
 Pinned README, demo README and pure JavaScript engine code describe reusable isometric transforms, depth ordering, procedural terrain and camera controls, with test cases for coordinate roundtrips and sorting. The demo is an interactive scene, not evidence of a complete game; tests were reviewed as code, not independently executed. MIT repository code; model, generated art and third-party dependencies have separate terms. No installation or runtime performed.
 
 Tags: `Agent skills` · `Isometric` · `Canvas2D` · `Tilemap` · `Depth sorting`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/0xheycat/isometric-game-skills/tree/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d) · [Pinned author README](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/README.md) · [Pinned project code license](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/LICENSE) · [Pinned demo/README.md](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/demo/README.md) · [Pinned engine/iso.js](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/engine/iso.js) · [Pinned engine/iso.test.mjs](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/engine/iso.test.mjs)
+
+**[ForgeSkills](https://github.com/sekaikx/ForgeSkills)**
+
+The pinned Apache-2.0 library defines 28 skills spanning direction, staged building, asset creation, visual iteration and testing, supported by Blender and Python inspection scripts. The author reports an unsuccessful silhouette reconstruction (IoU 0.4628 against a 0.85 target) and a single unreplicated A/B in which skills increased token use without clearly improving the image. Godot, Unity, rigging and performance recipes remain untested in the reported environment. These are author results, not independent execution. No installation, media adoption or runtime performed.
+
+Tags: `Agent skills` · `Game development` · `Artifact gates` · `Blender` · `Visual validation` · `Regression testing`. Source reviewed: 2027-01-01. Further reading: [Pinned original source](https://github.com/sekaikx/ForgeSkills/tree/cefbba0720b58b110a2e8ab36e71e46246ea1e29) · [Pinned Apache-2.0 code license](https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/LICENSE) · [Pinned author README](https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/README.md) · [Pinned test results and failures](https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/docs/TEST_RESULTS.md) · [Pinned single-run A/B limitations](https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/docs/AB_TEST.md) · [Pinned skill and tooling index](https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/docs/README.md)
+
+**[Meng To Game Development Skills](https://github.com/MengTo/Skills/tree/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development)**
+
+The pinned MIT repository includes a distinct game-development skill family with gameplay architecture, asset pipeline, mobile, deterministic test fixtures, real browser player journeys and exact-commit release/read-back guidance. Source documents explicitly separate catalog-only or review-only assets from runtime integration, and local build readiness from production proof. These are authored procedures; their performance or coverage is not independently verified. No installation, asset/model generation, browser game execution or third-party API access performed.
+
+Tags: `Agent skills` · `Three.js` · `Game asset contracts` · `Browser QA` · `Release verification`. Source reviewed: 2027-01-01. Further reading: [Pinned game development skill family](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/README.md) · [Pinned repository MIT license](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/LICENSE) · [Pinned browser QA skill](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/test-playable-web-games/SKILL.md) · [Pinned deployment verification skill](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/ship-web-games/SKILL.md) · [Pinned rigged asset contract skill](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/build-rigged-game-assets/SKILL.md)
 
 </details>
 

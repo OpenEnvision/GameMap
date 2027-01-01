@@ -603,6 +603,8 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "forgeagent",
           "funplay-workbench",
           "isometric-game-agent-skills-0xheycat",
+          "forgeskills-sekaikx",
+          "mengto-game-development-skills",
         ],
       },
       {

@@ -642,5 +642,112 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "forgeskills-sekaikx",
+    "name": "ForgeSkills",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Artifact-gated game development skills with measurable visual and geometry verification.",
+    "detail": "The pinned Apache-2.0 library defines 28 skills spanning direction, staged building, asset creation, visual iteration and testing, supported by Blender and Python inspection scripts. The author reports an unsuccessful silhouette reconstruction (IoU 0.4628 against a 0.85 target) and a single unreplicated A/B in which skills increased token use without clearly improving the image. Godot, Unity, rigging and performance recipes remain untested in the reported environment. These are author results, not independent execution. No installation, media adoption or runtime performed.",
+    "url": "https://github.com/sekaikx/ForgeSkills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sekaikx/ForgeSkills/tree/cefbba0720b58b110a2e8ab36e71e46246ea1e29"
+      },
+      {
+        "label": "Pinned Apache-2.0 code license",
+        "url": "https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/LICENSE"
+      },
+      {
+        "label": "Pinned author README",
+        "url": "https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/README.md"
+      },
+      {
+        "label": "Pinned test results and failures",
+        "url": "https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/docs/TEST_RESULTS.md"
+      },
+      {
+        "label": "Pinned single-run A/B limitations",
+        "url": "https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/docs/AB_TEST.md"
+      },
+      {
+        "label": "Pinned skill and tooling index",
+        "url": "https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/docs/README.md"
+      }
+    ],
+    "tags": [
+      "Agent skills",
+      "Game development",
+      "Artifact gates",
+      "Blender",
+      "Visual validation",
+      "Regression testing"
+    ],
+    "stages": [
+      "code",
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "mengto-game-development-skills",
+    "name": "Meng To Game Development Skills",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Three.js and web-game workflows for asset contracts, gameplay verification, performance and release evidence.",
+    "detail": "The pinned MIT repository includes a distinct game-development skill family with gameplay architecture, asset pipeline, mobile, deterministic test fixtures, real browser player journeys and exact-commit release/read-back guidance. Source documents explicitly separate catalog-only or review-only assets from runtime integration, and local build readiness from production proof. These are authored procedures; their performance or coverage is not independently verified. No installation, asset/model generation, browser game execution or third-party API access performed.",
+    "url": "https://github.com/MengTo/Skills/tree/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development",
+    "links": [
+      {
+        "label": "Pinned game development skill family",
+        "url": "https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/README.md"
+      },
+      {
+        "label": "Pinned repository MIT license",
+        "url": "https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/LICENSE"
+      },
+      {
+        "label": "Pinned browser QA skill",
+        "url": "https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/test-playable-web-games/SKILL.md"
+      },
+      {
+        "label": "Pinned deployment verification skill",
+        "url": "https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/ship-web-games/SKILL.md"
+      },
+      {
+        "label": "Pinned rigged asset contract skill",
+        "url": "https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/build-rigged-game-assets/SKILL.md"
+      }
+    ],
+    "tags": [
+      "Agent skills",
+      "Three.js",
+      "Game asset contracts",
+      "Browser QA",
+      "Release verification"
+    ],
+    "stages": [
+      "assets",
+      "code",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

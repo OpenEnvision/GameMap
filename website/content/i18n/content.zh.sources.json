@@ -24779,5 +24779,153 @@
     "description": "b47b92693345ea83d896f7498cb3dfa5aaee983a13e0286664fa14b11001b6ac",
     "aiUse": "c9585f1d60b6fa453ba692346cdcd7b5d635042179f6ae7b9d4e0af05e7ac03f",
     "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "resource:forgeskills-sekaikx": {
+    "summary": "4a219413630edcc373be6c735acc24f954cff37b006d14d833504d5b2a5190ea",
+    "detail": "b01c254ff2786ea937c7648f90745f664532aa1e88eb173335c8abda42a6cc59"
+  },
+  "resource:mengto-game-development-skills": {
+    "summary": "0d4b4970fb8c11daaaae1c39305b3ac6f82d36c49d671be4b6e31c0350fb60c0",
+    "detail": "fc0cc89822048b3eb740c797f035b707ffda9b12294bbf477cdde90cfef6eae9"
+  },
+  "example:chonkageddon-mark-hall": {
+    "description": "1453143e4f3be7dad3b218353c1cd5cd67b7f7c1b3910c2c24823908c784bd3c",
+    "aiUse": "091bdfc408785b791d88dc511abf7de2e3801a5245083f56fc7b31aa42118113",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:deepline-encore-vivangames": {
+    "description": "9ae13e34d1f8e7c51e6a33cc07194ee6f7d57d5f4e71f833b43017f78ef71193",
+    "aiUse": "627015c6905abe37ca0ca11dc469e0abb7cc05e6a351cbfc25bfa2e08249f6e9",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:kendama-master-oishii-kato": {
+    "description": "eba5ad84b96fb41c8659f1a17658dceb421901455b654d93f88f8fc3dd61aabc",
+    "aiUse": "58ab714e49ee38cdf3b495313a8fd4047d054005fa5ccd8af608b3f081dbdc0a",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:slice-rush-3d-slicerushstudio": {
+    "description": "fc43a4f4bd6b7f2419494fbca64e88d75f10d1bf747671623670bb2ceb6075d6",
+    "aiUse": "78c5224c464e91721696a3ab28357eaa9f9484e8326f3ba3e2893073e9279afc",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:starling-drift-axiant": {
+    "description": "f165f9c93ae238a1d7108c459ff4b8d267e991500a5b6cb60edccd0414c290f5",
+    "aiUse": "2311ec2220459c58e0ecd61a0ce83b854bc93df45ca2e88dccd8ecc0646e5c46",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:tarmonic-brightkeep": {
+    "description": "8c8b1f1ceec49195629433be06979fb37393b324fe1888a0dfc0257aa3b61ef3",
+    "aiUse": "fea6bde41aeee76c07c1cae6b6a7647d2bbf944e5475c3b844d8f206c3240c28",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:floor-four-demo-playtest-colnworks": {
+    "description": "1b5b136314b15c7607c0745fee51a0f2965ce04edf3d102877cb64e08b88bb71",
+    "aiUse": "8519c068c714d69a7b889a98f0f69c61e55c8da172857d22020d1927e73c0dc6",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:hold-the-gate-aimerscoding": {
+    "description": "919e421c773f012a86d38f75b255fba30087264a41ad47937d1ce994325ec3d7",
+    "aiUse": "5b4a31176eaad7e7ad4a8e99f2f0adcde56ffd81607d3b15d77988254c549195",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:motherwell-streets-chrisolution": {
+    "description": "f94e76dbea1181d8be82915d1ee2e9e7c2e7e35936ce4d636436dbec75e431d8",
+    "aiUse": "1985715a04ac9bacd6aa099b808b356c4d2792f38d0775c7438dbae0d53dbf7a",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:pink-peaches-samirskr": {
+    "description": "3926797ae29d290bf837fea953ee0e7dcce62bce64a7828427a0e3577a08802d",
+    "aiUse": "09e3b78c6b67c4e7d20c0ea2fe0bba94b89909d31d56a7e18502bbf036abae90",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:spot-the-cow-weird-demon-games": {
+    "description": "2701f1690d242ccd06a062a4263b658e367725cb75a7fe0b15ed7a056a985311",
+    "aiUse": "c7ff7cf085972d561a66e0fc1446f75d062ed77e062b2f029b87e9ff277e22bb",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:midnight-store-0-00-nidinomozzi": {
+    "description": "e2f84dbf6d3b41dca17a58afe38c8c209dd976f1978cce7ee26a7222000de392",
+    "aiUse": "2dc3372f06254fbd5d16d788f1ce3fc3329fc04a48b76b1a117b00284b4e2995",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:keep-rolling-kuzgunay": {
+    "description": "c5cb5986be8d07ffe44845065ca7051049a78e0c0644625339d70702677ded72",
+    "aiUse": "d3e2c1d1ede377f5d7bdd230a6ab7f732e6dcf56648ab6da57743bf9cd63fec2",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:lawn-uchilles": {
+    "description": "ce25f5dd8b9011d4ea0c617932f72d4b822e7162ab1555d2bfac1b81c314db1e",
+    "aiUse": "104203d5efb39b5db988d6bfde6b425caaebd7c503e38c7eee93303792892275",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:lucky-step-theyeg": {
+    "description": "776c401a706ca3ef4fa4947c6ec096852eb5578f6b25fa222e96c159669ccc18",
+    "aiUse": "0fe45753bf5317f2c56dc965d0bf7c60da89556e7eb73e80412bf2ea7f8687a5",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:vellumo-wilds-trumpifyprints": {
+    "description": "1f429c0306a15e1fba32a2944d5e94dd6a0b4584d07c13a333efbde114b1bb62",
+    "aiUse": "93735afc5bd34b8f03c2c8e2aa55e3984fc08857243021a803dee3dfd4cf4855",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:cut-captanfirst": {
+    "description": "7c77c5b69a9e60e00649be95b29b2ea9a1296b39393c206b72d4b5d31313bba2",
+    "aiUse": "ef0f8cee87aa1376c4fd4ccbc1e784d745442a23bca6ac090923e310f8ff5e02",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:cupid-studios-hyunalexa": {
+    "description": "e20177fb163ce4fa3faad849a1adf7238bf7b19b8bc88e5f1ab9a8f565afcdd6",
+    "aiUse": "709d1c6e596c3780a682540ba2e0ebf9095e4f929a8aff018e5ac14fb47d2e71",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:director-s-fingers-season02": {
+    "description": "6368cdc3dd7ed81edc5c9e20d59f0d195e301c39a0642df39735ba95e330f109",
+    "aiUse": "d4cb8f84f78f76bc772599686da08a641dd7fb5f5519662a8aa9da884a23db44",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:natsuyama-kernowgames": {
+    "description": "cc81e77125ddbea81e24dd6b26849fe87c396d88e434ec8f8ff3efd62dae55ba",
+    "aiUse": "3abdcddd1248450c4a3ab91320bb2916afa948fa19ea203b5d2dff10695cd4fb",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:retake-luisfsilva": {
+    "description": "c587868b4b26f36546462b568d7e87c1754b49581ee67e278f3130cd357697b3",
+    "aiUse": "d244c08285f427e4691e706bbd5d00fa5891dde51a26e82e71dbd2ea13dd5e82",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:robocafe-soulast": {
+    "description": "a896af203fddaf25d1016c6ea79a11b55b80cdd4ede402c36907de86f1ed4a92",
+    "aiUse": "e85726da80cc691d853a342b406dd63c04378a4fb4cdc70b42080fbfd6f7902c",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:creative-differences-frans-nieuwland": {
+    "description": "1cd0b12ab2ae4dbc9efa9747802adea98fc1f49e868bbbe08f92cb56fdbfeb40",
+    "aiUse": "de64dc2d74afdbf14f2a07728ef95af403c7e01905f3113085a6a69cc0f77ee5",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:direct-cut-alfredo-vallejo": {
+    "description": "0c1ed027ef9b344093a09793e7076e095c30133b478621bb286624d9949dfd49",
+    "aiUse": "a9c865a3b3a609aff0195dff9b9fd9dd8b325e342e908c0d928c4cfb4d630947",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:director-s-cut-unplayable-edition-lumaxsoftgames": {
+    "description": "0e4aa1cb605f2888b2897141d53f0978370a2c404b03c9c42b562200531631dd",
+    "aiUse": "05827a28dd5069ed688f914bd15ae67cc96daa046d4704b109ef20a23a026c6b",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:the-cutting-room-fsgni": {
+    "description": "f270d83f7f2078c9993697e1980218d4b41724c7a50311c208d6e64d62b2db35",
+    "aiUse": "6d7587bdfb369ea2bc7a781641aed573878914dc8f62c4895af456570ce67e8b",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:the-eighth-day-sennivolador": {
+    "description": "7510ea59847fa3fc0a6eec58a111f704d13c11ac32428fa4c0759698158df5fd",
+    "aiUse": "c62fb7fe88cd4ff111393d1bf003ea79eb0066e2f2a036d63bed41c55daf230b",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:echo-shift-director-s-cut-seoul-media-studio": {
+    "description": "42fc01cd51829e19263bcfd021501a5c7293ee0a17f9dd3c65d036d473bef048",
+    "aiUse": "4d68db70dbaa96517836beac924c12478aac035812d985e01714b62eb288cc9d",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
   }
 }
