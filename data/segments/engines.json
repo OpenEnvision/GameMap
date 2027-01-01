@@ -3171,5 +3171,55 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "simwren-danjdewhurst",
+    "name": "Simwren",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "TypeScript browser-game engine with reusable rules, bot matches, replays and seeded balance checks.",
+    "detail": "Pinned agent and balance guides show seat-swapped seeded comparison, rule versions and reporting seat advantage separately from strategy. The documented head-start control illustrates confounding rather than verified real-player balance. No npm package, live server, sample game, bot test or deployment run.",
+    "url": "https://github.com/danjdewhurst/simwren",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/danjdewhurst/simwren/tree/58af42af5c2871c5b7fc1a117852a37081ca9e34"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/LICENSE"
+      },
+      {
+        "label": "Pinned docs/agent-guide.md",
+        "url": "https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/docs/agent-guide.md"
+      },
+      {
+        "label": "Pinned docs/balance.md",
+        "url": "https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/docs/balance.md"
+      }
+    ],
+    "tags": [
+      "Game engine",
+      "TypeScript",
+      "Replay",
+      "Seeded evaluation"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

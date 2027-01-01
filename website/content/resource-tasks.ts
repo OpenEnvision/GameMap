@@ -56,6 +56,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "yantra-engine-sbdhkfl",
           "hexcore-rules-framework",
           "whetstone-galaxygaming9999",
+          "simwren-danjdewhurst",
         ],
       },
       {
@@ -159,6 +160,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "spritekiln-first-character",
           "polypix64",
           "pixelmaker-godot-kbraiden",
+          "opengamekit-selimagirel",
         ],
         check:
           "Drop the sprite into a level at its final size. Check the silhouette against both light and dark backgrounds.",
@@ -199,6 +201,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "platelet-corasan",
           "krita-mcp-animator-keemyhas",
           "spriteproof-amaduescs",
+          "bonekit-mangerik",
         ],
         check:
           "Loop the walk cycle in both directions. Watch for sliding feet and a jump between the last and first frames.",
@@ -342,6 +345,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "marmor-andreadev3d",
           "blender-game-skills-majidmanzarpour",
           "nock3d-heavenfyoumissed",
+          "packsmith-maku85",
         ],
         check:
           "Inspect the silhouette at the gameplay camera distance. Apply scale and confirm the pivot before export.",
@@ -418,6 +422,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "honami-animation-system-loyal",
           "mixabridge-uzairdeveloper223",
           "animation-event-viewer-luvikung",
+          "neko-animator",
         ],
         check:
           "Retarget a walk and a turn. Compare foot contact, root motion and joint limits on the target skeleton.",
@@ -458,6 +463,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "scene-tools-fstxz",
           "strataweft-fokusnikd",
           "threejs-scene-craft-cerate",
+          "agentrender-loreglow",
         ],
         check:
           "Walk through doors and over ramps with collision visible. Compare the visible mesh and the collision proxy.",
@@ -474,6 +480,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "godot-vfx-remix-948245132",
           "openvfx-open-era",
           "maneki-vfx-francosae",
+          "niagara-as-code-sheeepa",
         ],
         check:
           "Spawn the effect repeatedly at the edge of the camera. Check bounds, culling and GPU frame time.",
@@ -613,6 +620,11 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "blender-agent-studio-ifbars",
           "forjia-acpdk",
           "playreel-senrecep",
+          "game-reviewer-skill-datto",
+          "game-feel-jalapenoseed",
+          "xogot-ios-3d-skills-rookiegamez",
+          "godot-gemini-antigravity-sanjsanj",
+          "gamedev-craft-ndragun",
         ],
       },
       {
@@ -683,6 +695,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "roblox-team-round-loop",
           "blueprint-bin",
           "evercore-sim-daku-seikatsu",
+          "balancekit-jigballeta",
         ],
       },
       {
@@ -703,6 +716,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "defold-xoxo-networked-turns",
           "bowerbird-lumiogames",
           "sparkloom-voldwyce",
+          "purrnet-cheetah",
         ],
       },
       {
@@ -754,6 +768,7 @@ export const resourceTasks: Partial<Record<Category, readonly ResourceTask[]>> =
           "crazygames-preview-to-launch",
           "poki-first-web-release",
           "roblox-publish-start-place",
+          "godot-asset-ledger-sik8h",
         ],
       },
       {

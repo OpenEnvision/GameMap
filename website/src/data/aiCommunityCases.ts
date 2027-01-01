@@ -72167,4 +72167,740 @@ export const aiCommunityCases: LearningPath[] = [
     }
   },
 
+  {
+    "id": "time-racers-anchorintegrationllc",
+    "title": "Time Racers",
+    "description": "A stylized kart racing game with coastal circuits, lap timing and rival racers.",
+    "engine": "WebGL 2",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Codex for original game code and generated assets.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/AnchorintegrationLLC/time-racers/blob/fc2b4a1db2d11fe5e41b1b70115b589b9961a858/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Time Racers",
+      "url": "https://github.com/AnchorintegrationLLC/time-racers",
+      "kind": "source",
+      "note": "Lap 1/2, third place, time 0:02.25, minimap and visible racing karts show ordinary active game state rather than cover art. Creator credits Codex for original 3D game code and generated assets. README explicitly says no open-source licence included; public repo is reference only and no broader reuse rights implied. No native package, media audio/video or independent runtime accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/AnchorintegrationLLC/time-racers",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/AnchorintegrationLLC/time-racers/blob/fc2b4a1db2d11fe5e41b1b70115b589b9961a858/README.md",
+      "note": "The creator credits Codex for original game code and generated assets."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "time-racers-anchorintegrationllc",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "97fed659cc7b6f4e914a387214dd46c7d3e89b1c082417372b56b9c9e8c3537e",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "the-last-wick-pratyaksha-prasad",
+    "title": "The Last Wick",
+    "description": "A drawing-and-physics puzzle game with a flame character, bridge drawing and stage objectives.",
+    "engine": "Phaser / TypeScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Codex for implementation and testing and discloses AI-assisted environment paintings.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/PRATYAKSHA-PRASAD/THE-LAST-WICK/blob/4b654c431833f82701393d281eb4cd0fa16d4942/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: The Last Wick",
+      "url": "https://github.com/PRATYAKSHA-PRASAD/THE-LAST-WICK",
+      "kind": "source",
+      "note": "District 1, stage 1/24, sparks 0/2, bridge and thermal tools, undo and play controls establish actual puzzle design state. Creator credits OpenAI Codex for implementation and testing and discloses AI-assisted environment paintings. Pinned MIT code license, separately qualified asset reuse rights. No music, audio, installation or independent runtime. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/PRATYAKSHA-PRASAD/THE-LAST-WICK",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/PRATYAKSHA-PRASAD/THE-LAST-WICK/blob/4b654c431833f82701393d281eb4cd0fa16d4942/README.md",
+      "note": "The creator credits Codex for implementation and testing and discloses AI-assisted environment paintings."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "the-last-wick-pratyaksha-prasad",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "35709478628e82b624bc378c4797487a7e3602ed27e716a81aa87681bc7fe056",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "snowball-paradox-gollyer2",
+    "title": "Snowball Paradox",
+    "description": "A time-loop platform puzzle where snowball echoes replay earlier runs to solve rooms.",
+    "engine": "HTML5 / JavaScript",
+    "track": "2d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Codex for the prototype and Claude Code for rebuilding the game.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/gollyer2/snowball-paradox/blob/d1404255ad092e749423eb9fd3da44aa4856ab5e/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Snowball Paradox",
+      "url": "https://github.com/gollyer2/snowball-paradox",
+      "kind": "source",
+      "note": "Room 8, The Snowball Machine, shows zero echoes left, one dash left, a 4.0-second timer, player, spring, obstacles and destination; the author press frame depicts ordinary gameplay rather than a cover. Creator credits Codex for the first version and Claude Code for the rebuilt game, with 41 rooms and five looks claimed in the README. Author press screenshot shown in pinned README. No explicit code or asset license confirmed; no broader reuse rights implied. Author test claims not independently verified. No game package, music, audio, video, or runtime accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/gollyer2/snowball-paradox",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/gollyer2/snowball-paradox/blob/d1404255ad092e749423eb9fd3da44aa4856ab5e/README.md",
+      "note": "The creator credits Codex for the prototype and Claude Code for rebuilding the game."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "snowball-paradox-gollyer2",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "c3996e023c54a4832273585b09609209fb5df26c318f1f8f2ef584078aaf63ce",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "plastic-patrol-kirtus-justus",
+    "title": "Plastic Patrol",
+    "description": "A turn-based game on a rendered tabletop with toy figures, desk objects and scenario objectives.",
+    "engine": "JavaScript / WebGL 2",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Codex for implementation, Blender modeling, testing and publication.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/KirtusJ/Plastic-Patrol/blob/4c09b8ca21bd42a988b8b7fcfe40fdf0891392b3/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Plastic Patrol",
+      "url": "https://github.com/KirtusJ/Plastic-Patrol",
+      "kind": "source",
+      "note": "Tape Creek order 01/05, Green turn 1, selected toy figures and character panels show the game board and interface; creator distinguishes real Chrome screenshots from promotional art. Codex assisted implementation, Blender modeling, testing and publication. Pinned NOTICE states no new project-wide license, proprietary upstream renderer and component-specific notices. Creator gallery is referenced only; no broader reuse rights implied. No package, music, video or runtime accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/KirtusJ/Plastic-Patrol",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/KirtusJ/Plastic-Patrol/blob/4c09b8ca21bd42a988b8b7fcfe40fdf0891392b3/README.md",
+      "note": "The creator credits Codex for implementation, Blender modeling, testing and publication."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "plastic-patrol-kirtus-justus",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "beecc366583e00692993d9e5a60f67a6bcc10a476f63ec41d10ecb09e7231281",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "mochi-mochi-breakout-tanuu5",
+    "title": "Mochi Mochi Breakout",
+    "description": "A rendered 3D breakout game with deforming mochi blocks and helper pickups.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code and describes automated Chrome playtesting.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/tanuu5/mochi-breakout/blob/90949655ed0f11a89826cae5e02f3dc7d13e239b/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Mochi Mochi Breakout",
+      "url": "https://github.com/tanuu5/mochi-breakout",
+      "kind": "source",
+      "note": "Score 500, stage 1, three-combo indicator, lives and helper blocks depict in-game mechanics; the creator states all gallery images are actual game screens and identifies automated browser playtesting, not human play. Creator credits Claude Code with Claude Opus 5.5 for implementation. MIT code/text license; rendered screenshot is author-published. Author describes automated Chrome play and capture hooks; precise input sequence not independently verified, no state-injection claim or human playthrough claim. No audio, video, game package or runtime accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/tanuu5/mochi-breakout",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/tanuu5/mochi-breakout/blob/90949655ed0f11a89826cae5e02f3dc7d13e239b/README.md",
+      "note": "The creator credits Claude Code and describes automated Chrome playtesting."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "mochi-mochi-breakout-tanuu5",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "b008f45098a0610d28381a0f898982a586ec37e58a02317dc7df6704699dca31",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "ebbwall-asalundberg0-code",
+    "title": "Ebbwall",
+    "description": "A city and kingdom simulation with rendered castle towns and resource management across eras.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code for development.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/asalundberg0-code/ebbwall/blob/81f01150b2d65689df76dff17d0b2009973f1b83/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Ebbwall",
+      "url": "https://github.com/asalundberg0-code/ebbwall",
+      "kind": "source",
+      "note": "Kingsbrook, population 202, season, resources, speed controls and build/kingdom/world interface show an active city simulation rather than a promotional render. Creator credits Claude Code and Three.js. README states no license for remaining code and asks before code reuse; no code reused or downloaded, author gameplay gallery referenced only, no broader asset rights implied. No installer, game package, audio, or runtime accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/asalundberg0-code/ebbwall",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/asalundberg0-code/ebbwall/blob/81f01150b2d65689df76dff17d0b2009973f1b83/README.md",
+      "note": "The creator credits Claude Code for development."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "ebbwall-asalundberg0-code",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "c5bbfc0caf8b99290e5a36be0aad72f91b09dfe0c75053ab83b6498cb716f9ae",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "side-hustle-city-that-ai-putzing-girl",
+    "title": "Side Hustle City",
+    "description": "A city driving game with delivery jobs, traffic, district progression and vehicle upgrades.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code for implementation and author-directed playtesting.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/thataiputzinggirl/side-hustle-city/blob/a705db30048564d03608906527df7bf64bed4752/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Side Hustle City",
+      "url": "https://github.com/thataiputzinggirl/side-hustle-city",
+      "kind": "source",
+      "note": "The delivery interface shows 0:49 remaining, 110 ft to the destination, in-game cash 2,310 and a stationary car at a traffic signal; it is an actual gameplay scene rather than title art. Creator credits Claude Code and describes its playtesting; original game under MIT code license. README documents optional testing shortcuts; screenshot input history and normal progression not independently verified. No game runtime, audio or video accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/thataiputzinggirl/side-hustle-city",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/thataiputzinggirl/side-hustle-city/blob/a705db30048564d03608906527df7bf64bed4752/README.md",
+      "note": "The creator credits Claude Code for implementation and author-directed playtesting."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "side-hustle-city-that-ai-putzing-girl",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "2d62d338d43f1e37cad2436805a8eaa599d779b25859c6613a75c0094aad3bd1",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "afterclock-bl6ser",
+    "title": "AFTERCLOCK",
+    "description": "A first-person basketball timing game with score tracking and replay mechanics.",
+    "engine": "Unreal Engine 5.6 / C++",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Codex for implementation and the asset pipeline.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/bl6ser/afterclock/blob/c22d94cdfd3aeec81f70be30432a3ea54b6f396e/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: AFTERCLOCK",
+      "url": "https://github.com/bl6ser/afterclock",
+      "kind": "source",
+      "note": "The made/attempts counter, active shot timing meter, court and player hands establish gameplay interface rather than a title or rendered promotional still. Creator explicitly credits Codex, Unreal Engine 5.6 and Blender 4.5, and author play feedback. Source package and Windows release are linked but not accessed or executed. MakeHuman geometry noted as CC0; Unreal Niagara content credited separately; project-wide licensing not confirmed. No wider reuse rights implied. No music, audio, video, game archive or runtime accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/bl6ser/afterclock",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/bl6ser/afterclock/blob/c22d94cdfd3aeec81f70be30432a3ea54b6f396e/README.md",
+      "note": "The creator credits Codex for implementation and the asset pipeline."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "afterclock-bl6ser",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "307d7997d668fbd6b7fc9caf62558966c4cb9c2033ea5630310d5da00de7efa8",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "istanbul-two-sides-muhammet-emin-akyuz",
+    "title": "Istanbul: Two Sides",
+    "description": "A browser city exploration and driving game with fictionalized neighborhoods and story missions.",
+    "engine": "Three.js / TypeScript / Rapier",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code and specialist AI agents for code, assets and documentation.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/emnakyz/istanbul-two-sides/blob/ceb1336e1fde4290a47f986d809fb4b484a415a2/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Istanbul: Two Sides",
+      "url": "https://github.com/emnakyz/istanbul-two-sides",
+      "kind": "source",
+      "note": "The first mission, 328 m marker, 250 lira, zero speed and damage, and touch controls identify the ordinary in-game driving interface. The creator describes desktop mobile emulation, not real-device verification. Creator credits Claude Code and specialist AI agents. Original code is MIT; name/logo and third-party asset rights are separate. Pinned ASSET_LICENSES.md documents the creator’s 95-record redistribution/modification review and vehicle-design caveats; linked attribution remains applicable. Image is creator-published, not a claim of asset reuse rights; no code or model packages copied. No audio, video, game runtime or independent mobile test. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/emnakyz/istanbul-two-sides",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/emnakyz/istanbul-two-sides/blob/ceb1336e1fde4290a47f986d809fb4b484a415a2/README.md",
+      "note": "The creator credits Claude Code and specialist AI agents for code, assets and documentation."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "istanbul-two-sides-muhammet-emin-akyuz",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "fc53614f825bd9701cff4871dadec026ef0d38224f9087540e28f7886a5b1713",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "saturn-league-celsowm",
+    "title": "Saturn League",
+    "description": "An original retro car-football game with timed matches, boost and split-screen modes.",
+    "engine": "Sega Saturn / LibSaturn",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code and reports emulator-only testing.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/celsowm/saturn-league/blob/ce1d434f3bf02a88b2bbdcc9026a506e26f4e7f3/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Saturn League",
+      "url": "https://github.com/celsowm/saturn-league",
+      "kind": "source",
+      "note": "The CPU/player score 0–0, 0:58 match clock and 17% boost gauge establish an active match frame. Author specifies emulator-only testing; no real hardware verified. Creator credits Claude Code and LibSaturn for the original game. Project-wide license not confirmed. No native program, emulator, ROM, game package, audio or video accessed; no independent runtime or copyright affiliation claim. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/celsowm/saturn-league",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/celsowm/saturn-league/blob/ce1d434f3bf02a88b2bbdcc9026a506e26f4e7f3/README.md",
+      "note": "The creator credits Claude Code and reports emulator-only testing."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "saturn-league-celsowm",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "410e07a1bea709c66b251fa7fc8b8ac0e6a8d12c2b606f5a5283b469176bb709",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "vyber-5-baleboy",
+    "title": "VYBER 5",
+    "description": "A stylized fictional giant-robot game with a short playable episode and timing interactions.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code and Google Gemini for 2D character artwork.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/baleboy/vyber5/blob/8eda96ce5c4b801183f2b52e20733f3eceebc127/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: VYBER 5",
+      "url": "https://github.com/baleboy/vyber5",
+      "kind": "source",
+      "note": "The on-screen barrier timing indicator, health, energy and input prompt show an actual game encounter, not a cover. Three.js and custom models/shaders are documented. Author credits Claude Code, AI-generated 2D character art and original game models/shaders/effects. Project-wide license not confirmed; source library licenses distinct. Fictional game demonstration only; no audio, music, video, game package or runtime accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/baleboy/vyber5",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/baleboy/vyber5/blob/8eda96ce5c4b801183f2b52e20733f3eceebc127/README.md",
+      "note": "The creator credits Claude Code and Google Gemini for 2D character artwork."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "vyber-5-baleboy",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "31c6aa77bdd0ca5900842d7720c44dc69db440b9c0df2303f2c196e07f8d7808",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "basar-the-loyal-guardian-nomad-ai-ochmn",
+    "title": "BASAR — The Loyal Guardian",
+    "description": "A herding game with a dog companion, sheep objectives and a text or voice command interface.",
+    "engine": "Three.js / TypeScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code for design, implementation, models and tests.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/ochmn/basar/blob/e2c346a5fd7574ebf65599c06b9f79b06d4c9b8c/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: BASAR — The Loyal Guardian",
+      "url": "https://github.com/ochmn/basar",
+      "kind": "source",
+      "note": "Level 2 Lost Lamb, 2:14 remaining, 0/15 count and offline command interface establish ordinary game state; the visible status reports driving sheep home. Creator identifies Claude Code for design, code, models and tests; in-development voice/text herding game. Creator reports AI service integration and offline commands; no keys, microphone, speech, audio, video, package or runtime accessed. Project-wide licensing not confirmed; library/asset credits separately documented. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/ochmn/basar",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/ochmn/basar/blob/e2c346a5fd7574ebf65599c06b9f79b06d4c9b8c/README.md",
+      "note": "The creator credits Claude Code for design, implementation, models and tests."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "basar-the-loyal-guardian-nomad-ai-ochmn",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "8c56cc7ae39e91688c11fdb7efb0c6508bbc10752055e7ea4be674dc1d2502ae",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "cactus-country-drwillard",
+    "title": "Cactus Country",
+    "description": "A first-person cactus photography game with regional exploration and field-guide objectives.",
+    "engine": "Three.js",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Opus 5.6 for the game from a single prompt.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Drwillard/cactus-country/blob/887fa8aefcb82aa585896b89f125ab07b6d3ef03/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Cactus Country",
+      "url": "https://github.com/Drwillard/cactus-country",
+      "kind": "source",
+      "note": "The field-guide 0/18 counter, Unknown plant photo prompt, Sonoran Desert clock and movement controls establish the in-game exploration interface. Creator credits Claude Opus 5.6 from one prompt. No project-wide license is specified; Three.js and font credits are recorded. README documents debugging hooks, precise author capture inputs unknown; no independent play claim and no runtime, sound or audio accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/Drwillard/cactus-country",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Drwillard/cactus-country/blob/887fa8aefcb82aa585896b89f125ab07b6d3ef03/README.md",
+      "note": "The creator credits Claude Opus 5.6 for the game from a single prompt."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "cactus-country-drwillard",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "e49b4fa33d8537591144e0e5f980b967a99cd56567b04cb9a324e83e7be10201",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "sakura-ronin-drivenup",
+    "title": "Sakura Ronin",
+    "description": "A rendered fictional samurai duel game with a round timer and a blossom-filled arena.",
+    "engine": "Three.js / Blender",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude and Blender for building and refining the game.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/driven-up/sakura-ronin/blob/ad2fa6a56beb0d6bcbddcf5aacb5ad2df630869a/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Sakura Ronin",
+      "url": "https://github.com/driven-up/sakura-ronin",
+      "kind": "source",
+      "note": "The 1:59 round timer, two health bars, character models and controls depict an in-game duel rather than a cover or Blender render. Creator credits Claude and Blender for the project, an unaffiliated fan-inspired original browser game. Modified Shadowflame Samurai by dark_igorek (https://sketchfab.com/3d-models/shadowflame-samurai-03def921ed814b3a9de5c5962b86a45c, CC BY 4.0) and Samurai Warrior by 3dUVpro (https://sketchfab.com/3d-models/samurai-warrior-a4c741e4e11d4caa942ad8e50041c202, CC BY 4.0), Mixamo moves and Poly Haven textures credited by author. No models, music, video, game archive or runtime accessed. Creator screenshot only; no broader rights claimed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/driven-up/sakura-ronin",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/driven-up/sakura-ronin/blob/ad2fa6a56beb0d6bcbddcf5aacb5ad2df630869a/README.md",
+      "note": "The creator credits Claude and Blender for building and refining the game."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "sakura-ronin-drivenup",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "bb118b56bfb7d41a4c96866a94a05e998b2918792a14fc28d337d227bc46d56a",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "fracture-parallel-realities-kartavya",
+    "title": "FRACTURE: Parallel Realities",
+    "description": "A floating-island puzzle with linked realities, move limits and thermal interactions.",
+    "engine": "Three.js / Devvit Web",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude Code and documents browser-based evidence capture.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/Kartavya1905/fracture-reality-v2/blob/594b2a2279fec32a5cae0b261c17d7b7606cc538/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: FRACTURE: Parallel Realities",
+      "url": "https://github.com/Kartavya1905/fracture-reality-v2",
+      "kind": "source",
+      "note": "Signature Challenge 0/par 6, island objectives and thermal-inversion control show the game puzzle board. Pinned evidence script captures this exact initial scene after a normal signature-challenge button click, before QA move hooks; tutorial preference is preset and software WebGL used. Creator credits Claude Code and original models/code; template license BSD-3-Clause (Reddit). Pinned scripts/validation/evidence.ts documents exact author capture, no injected board state in this selected frame or independent runtime claim. No game, video, audio or account accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/Kartavya1905/fracture-reality-v2",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/Kartavya1905/fracture-reality-v2/blob/594b2a2279fec32a5cae0b261c17d7b7606cc538/README.md",
+      "note": "The creator credits Claude Code and documents browser-based evidence capture."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "fracture-parallel-realities-kartavya",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "0d9c523c969bafff19bcc39fc2283a017a21d5835b84b2ace54e14d822bc1ba8",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
+  {
+    "id": "weekend-autocross-diggintootherside",
+    "title": "Weekend Autocross",
+    "description": "A 3D timed cone-course racing game with vehicle selection and personal best tracking.",
+    "engine": "Three.js / JavaScript",
+    "track": "3d",
+    "category": "ai-assisted",
+    "aiUse": "The creator credits Claude for development and describes headless robot benchmarks.",
+    "steps": [
+      "Review the author page and creator-published gameplay image.",
+      "Observe the fictional game frame; no independent execution, game package or audio access."
+    ],
+    "tutorial": {
+      "label": "Read the creator documentation",
+      "url": "https://github.com/DigginToOtherSide/weekend-autocross/blob/07afa42bae3d837fe4ec7014c388c039881e99e5/README.md",
+      "kind": "tutorial"
+    },
+    "demo": {
+      "label": "View project reference: Weekend Autocross",
+      "url": "https://github.com/DigginToOtherSide/weekend-autocross",
+      "kind": "source",
+      "note": "The 11.300 timer, target 36.56, 35 mph, gear 2 and course map show active time-trial gameplay rather than a garage or title. Creator credits Claude, and describes original browser code with headless robot benchmarking; specific screenshot input history and hardware are not independently verified. No project-wide license confirmed; no real trademark affiliation or model reuse rights claimed. No game, audio, video or runtime accessed. No deployment, installation or independent game completion verified."
+    },
+    "source": {
+      "label": "View the creator project reference",
+      "url": "https://github.com/DigginToOtherSide/weekend-autocross",
+      "scope": "unverified-project",
+      "note": "Creator-published actual gameplay screenshot; copyright remains with the respective rights holders. No broader media reuse permission is implied. No independent runtime, game package or audio/video access. Project and media reuse rights are not independently established."
+    },
+    "evidence": {
+      "label": "Creator project evidence",
+      "url": "https://github.com/DigginToOtherSide/weekend-autocross/blob/07afa42bae3d837fe4ec7014c388c039881e99e5/README.md",
+      "note": "The creator credits Claude for development and describes headless robot benchmarks."
+    },
+    "resourceIds": [],
+    "intake": {
+      "dataset": "GameMap author-source media review 2027-01-01",
+      "rowId": "weekend-autocross-diggintootherside",
+      "sourceDate": "2027-01-01",
+      "importedAt": "2027-01-01",
+      "sha256": "2eb82786eb2aa2dc6f33d3c3c800751f67ff1687994bbdbd129482f90008872b",
+      "verification": "Provided directory; source, release, code and asset licenses not independently rechecked",
+      "homepage": null
+    }
+  },
+
 ]

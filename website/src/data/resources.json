@@ -4442,6 +4442,56 @@
     "verified": "2027-01-01"
   },
   {
+    "id": "simwren-danjdewhurst",
+    "name": "Simwren",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "TypeScript browser-game engine with reusable rules, bot matches, replays and seeded balance checks.",
+    "detail": "Pinned agent and balance guides show seat-swapped seeded comparison, rule versions and reporting seat advantage separately from strategy. The documented head-start control illustrates confounding rather than verified real-player balance. No npm package, live server, sample game, bot test or deployment run.",
+    "url": "https://github.com/danjdewhurst/simwren",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/danjdewhurst/simwren/tree/58af42af5c2871c5b7fc1a117852a37081ca9e34"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/LICENSE"
+      },
+      {
+        "label": "Pinned docs/agent-guide.md",
+        "url": "https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/docs/agent-guide.md"
+      },
+      {
+        "label": "Pinned docs/balance.md",
+        "url": "https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/docs/balance.md"
+      }
+    ],
+    "tags": [
+      "Game engine",
+      "TypeScript",
+      "Replay",
+      "Seeded evaluation"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
     "id": "unreal-sun-temple-streaming",
     "name": "Unreal Engine · Stream the Sun Temple patio",
     "category": "engines",
@@ -9322,6 +9372,107 @@
     ],
     "stages": [
       "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "opengamekit-selimagirel",
+    "name": "OpenGameKit",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Procedural pixel-art and game asset workbench with presets and optional agent integration.",
+    "detail": "Pinned usage guide documents local palette-based sprite, tile and effect customization, export recipes and procedural audio tooling. Software is MIT; supplied character artwork is separately credited and not covered automatically. Preset and compatibility claims are from maintainers, not measured here; no artwork, audio, generation, installation or export performed.",
+    "url": "https://github.com/selimagirel/OpenGameKit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/selimagirel/OpenGameKit/tree/ecbabb9545867584c20d09777c056f0c9a1319b7"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/selimagirel/OpenGameKit/blob/ecbabb9545867584c20d09777c056f0c9a1319b7/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/selimagirel/OpenGameKit/blob/ecbabb9545867584c20d09777c056f0c9a1319b7/LICENSE"
+      },
+      {
+        "label": "Pinned docs/GUIDE.md",
+        "url": "https://github.com/selimagirel/OpenGameKit/blob/ecbabb9545867584c20d09777c056f0c9a1319b7/docs/GUIDE.md"
+      },
+      {
+        "label": "Pinned THIRD_PARTY_NOTICES.md",
+        "url": "https://github.com/selimagirel/OpenGameKit/blob/ecbabb9545867584c20d09777c056f0c9a1319b7/THIRD_PARTY_NOTICES.md"
+      }
+    ],
+    "tags": [
+      "Pixel art",
+      "Sprite generation",
+      "Tilesets",
+      "Agent tools"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "bonekit-mangerik",
+    "name": "Bonekit",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "SVG vector character animation authoring and portable Godot/web runtime contract.",
+    "detail": "Pinned runtime specification defines fixed time-step inputs, basic movement, action clips, signal semantics and shared conformance data; the AI gateway protocol documents agent communication separately. Code is dual MIT/Apache-2.0; character and codec rights have separate boundaries. Runtime equivalence is specified, not independently tested; no editor or media accessed.",
+    "url": "https://github.com/mangerik/bonekit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/mangerik/bonekit/tree/e7eb633c1fbbaa2427c42ff69f9810951d20ddee"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/LICENSE-MIT"
+      },
+      {
+        "label": "Pinned LICENSE-APACHE",
+        "url": "https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/LICENSE-APACHE"
+      },
+      {
+        "label": "Pinned docs/runtime-spec.md",
+        "url": "https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/docs/runtime-spec.md"
+      },
+      {
+        "label": "Pinned docs/ai-protocol.md",
+        "url": "https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/docs/ai-protocol.md"
+      }
+    ],
+    "tags": [
+      "SVG",
+      "Character animation",
+      "Godot",
+      "Runtime contract"
+    ],
+    "stages": [
+      "assets",
+      "code",
       "scene",
       "test"
     ],
@@ -28563,6 +28714,189 @@
     "verified": "2027-01-01"
   },
   {
+    "id": "neko-animator",
+    "name": "Neko Animator",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "3D rig animation editor with IK, hand and foot pins, spring motion and export-oriented authoring.",
+    "detail": "Pinned README and standalone spring-step source describe a timeline, IK, limb pinning and a shared spring update for baking and runtime. Maintainer documentation describes model export and foot-slide measurements; no imported character, runtime clip, FBX/GLB export or accuracy check was performed.",
+    "url": "https://github.com/neko-legends/neko-animator",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/neko-legends/neko-animator/tree/55d3d5fe547ad563016947c393b7f550a66cd360"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/neko-legends/neko-animator/blob/55d3d5fe547ad563016947c393b7f550a66cd360/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/neko-legends/neko-animator/blob/55d3d5fe547ad563016947c393b7f550a66cd360/LICENSE"
+      },
+      {
+        "label": "Pinned src/core/spring-step.ts",
+        "url": "https://github.com/neko-legends/neko-animator/blob/55d3d5fe547ad563016947c393b7f550a66cd360/src/core/spring-step.ts"
+      }
+    ],
+    "tags": [
+      "Animation",
+      "IK",
+      "Rigging",
+      "Foot contact"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "niagara-as-code-sheeepa",
+    "name": "NiagaraAsCode",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Bidirectional text workflows and Git mirrors for Unreal Niagara effects.",
+    "detail": "Pinned plugin guide describes native GraphDsl/ToolsetRegistry and compatibility backends, source-of-truth uasset editing, transactional rollback after parse or compile failures and deterministic ndsl mirrors. The author documents UE version ranges and coverage; no engine, plugin, effect compilation or parity run was performed.",
+    "url": "https://github.com/sheeepa/NiagaraAsCode",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sheeepa/NiagaraAsCode/tree/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/sheeepa/NiagaraAsCode/blob/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/sheeepa/NiagaraAsCode/blob/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc/LICENSE"
+      },
+      {
+        "label": "Pinned Plugins/NiagaraDslToolset/README.md",
+        "url": "https://github.com/sheeepa/NiagaraAsCode/blob/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc/Plugins/NiagaraDslToolset/README.md"
+      }
+    ],
+    "tags": [
+      "Unreal Engine",
+      "Niagara",
+      "VFX",
+      "MCP",
+      "Version control"
+    ],
+    "stages": [
+      "assets",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "agentrender-loreglow",
+    "name": "AgentRender",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Source-reviewed Blender and Unreal scene observation/editing prototype with persistent sessions and quality routing.",
+    "detail": "Pinned validation explicitly marks the development snapshot release blocked, with measurements limited to two Blender scenes, two Unreal maps and three game templates on one Linux NVIDIA host. Router source distinguishes quality tiers. No performance or visual parity claim is independently established; no render, plugin installation or execution.",
+    "url": "https://github.com/LoreGlow/AgentRender",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/LoreGlow/AgentRender/tree/de685677aa61265535a8c02aca0d13c36943dc26"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/LoreGlow/AgentRender/blob/de685677aa61265535a8c02aca0d13c36943dc26/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/LoreGlow/AgentRender/blob/de685677aa61265535a8c02aca0d13c36943dc26/LICENSE"
+      },
+      {
+        "label": "Pinned docs/VALIDATION.md",
+        "url": "https://github.com/LoreGlow/AgentRender/blob/de685677aa61265535a8c02aca0d13c36943dc26/docs/VALIDATION.md"
+      },
+      {
+        "label": "Pinned agentrender/router.py",
+        "url": "https://github.com/LoreGlow/AgentRender/blob/de685677aa61265535a8c02aca0d13c36943dc26/agentrender/router.py"
+      }
+    ],
+    "tags": [
+      "Blender",
+      "Unreal Engine",
+      "Scene editing",
+      "Visual feedback",
+      "Agent tools"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "packsmith-maku85",
+    "name": "Packsmith",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-assisted procedural 3D asset pack generation from a shared style specification.",
+    "detail": "Pinned skill and README document style-driven code generation, shared palettes, GLB packs and selection manifests. Code MIT; example packs CC0 while the referenced photograph has separate rights. No source assets, models, reference photo, rendering or exports performed; output quality is not independently verified.",
+    "url": "https://github.com/maku85/packsmith",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/maku85/packsmith/tree/05792991d9b9f5abac1bf76a757f8f4f5cbb442c"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/LICENSE"
+      },
+      {
+        "label": "Pinned SKILL.md",
+        "url": "https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/SKILL.md"
+      }
+    ],
+    "tags": [
+      "Asset generation",
+      "GLB",
+      "Procedural modeling",
+      "Agent skills"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
     "id": "blender",
     "name": "Blender",
     "category": "3d",
@@ -42956,6 +43290,152 @@
     "verified": "2027-01-01"
   },
   {
+    "id": "godot-gemini-antigravity-sanjsanj",
+    "name": "Godot Gemini–Antigravity Game Factory",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-oriented Godot project template with staged handoffs, headless error detection, controller focus-graph tests and GPU capture scripts.",
+    "detail": "Pinned MIT source shows a sequential headless runner treating script errors as failures despite a zero exit code, a BFS focus-graph and user-facing copy test, and a windowed screenshot script with explicit resolution presets. Screenshot script expects an authored capture scene and only checks output presence, not gameplay quality. Author labels Godot 4.8 and store-readiness aspirations; neither engine version support nor actual release readiness was independently tested. No editor, package, credentials, media or store action.",
+    "url": "https://github.com/sanjsanj/godot-gemini-antigravity",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sanjsanj/godot-gemini-antigravity/tree/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/LICENSE"
+      },
+      {
+        "label": "Pinned tools/run_tests.py",
+        "url": "https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/tools/run_tests.py"
+      },
+      {
+        "label": "Pinned tests/test_focus_graph.gd",
+        "url": "https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/tests/test_focus_graph.gd"
+      },
+      {
+        "label": "Pinned tools/capture_screenshots.py",
+        "url": "https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/tools/capture_screenshots.py"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Agent workflow",
+      "Headless testing",
+      "Controller QA",
+      "Screenshot capture"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "purrnet-cheetah",
+    "name": "PurrNet Cheetah",
+    "category": "production",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Deterministic multiplayer ECS runtime with a separate simulation layer, prediction and rollback.",
+    "detail": "Pinned README describes a simulation written in the engine language and compiled to native code or WebAssembly, with server authority, prediction, rollback and multi-engine packages. The license credits Romer Intelligence, Pebbles Games Consultancy and Riten SARL. Bit-identical execution and compatibility are author claims; no compiler, samples, servers or benchmarks were run.",
+    "url": "https://github.com/PurrNet/Cheetah",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/PurrNet/Cheetah/tree/692eea52d065c603e3d8eef4d9902e34925cb97e"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/PurrNet/Cheetah/blob/692eea52d065c603e3d8eef4d9902e34925cb97e/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/PurrNet/Cheetah/blob/692eea52d065c603e3d8eef4d9902e34925cb97e/LICENSE"
+      }
+    ],
+    "tags": [
+      "Multiplayer",
+      "Rollback",
+      "ECS",
+      "Determinism"
+    ],
+    "stages": [
+      "code",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "balancekit-jigballeta",
+    "name": "BalanceKit",
+    "category": "production",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Local game-economy modeling, seeded simulations and read-only agent balance checks.",
+    "detail": "Pinned scenario and agent documentation describes baseline-versus-candidate comparison, individual-player traces, seeded runs and read-only MCP operations. The maintained harbor example expects specific failures and a passing proposal; this is an author-defined regression example, not independent player evidence. No scenario, package or MCP server run.",
+    "url": "https://github.com/jigballeta/BalanceKit",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/jigballeta/BalanceKit/tree/9f1c4e41288ee90e36aef42ec57f0c4c892b1344"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/LICENSE"
+      },
+      {
+        "label": "Pinned docs/agents.md",
+        "url": "https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/docs/agents.md"
+      },
+      {
+        "label": "Pinned docs/scenarios.md",
+        "url": "https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/docs/scenarios.md"
+      }
+    ],
+    "tags": [
+      "Game balance",
+      "Economy",
+      "Simulation",
+      "MCP"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
     "id": "swe-game",
     "name": "SWE-Game",
     "category": "production",
@@ -44682,6 +45162,203 @@
     "verified": "2027-01-01"
   },
   {
+    "id": "game-reviewer-skill-datto",
+    "name": "Game Reviewer Skill",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Evidence-oriented game review skill with project inspection, genre calibration, runtime observations and false-positive pruning.",
+    "detail": "Pinned MIT README and skill specify a staged review: inspect the project, calibrate missing goals, apply genre-specific criteria, and check findings against source, logs or inspected frames. The pixel-football specialist documents game-specific readability and control criteria. The process distinguishes green tests from game quality but does not establish evaluator accuracy or independently validated review scores. Review is described as read-only, with optional profile persistence; no skill setup, execution or game files changed.",
+    "url": "https://github.com/Datto27/game-reviewer-skill",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Datto27/game-reviewer-skill/tree/07fa2df539bbe10dbfaa56eafc403263d04a297d"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Datto27/game-reviewer-skill/blob/07fa2df539bbe10dbfaa56eafc403263d04a297d/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Datto27/game-reviewer-skill/blob/07fa2df539bbe10dbfaa56eafc403263d04a297d/LICENSE"
+      },
+      {
+        "label": "Pinned skills/game-reviewer/SKILL.md",
+        "url": "https://github.com/Datto27/game-reviewer-skill/blob/07fa2df539bbe10dbfaa56eafc403263d04a297d/skills/game-reviewer/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/game-reviewer/references/categories/pixel_football.md",
+        "url": "https://github.com/Datto27/game-reviewer-skill/blob/07fa2df539bbe10dbfaa56eafc403263d04a297d/skills/game-reviewer/references/categories/pixel_football.md"
+      }
+    ],
+    "tags": [
+      "Game QA",
+      "Agent skills",
+      "Visual review",
+      "Evidence",
+      "Playtesting"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "game-feel-jalapenoseed",
+    "name": "Game Feel",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Game-feel and readability skill with genre-specific checks and an iterative visual and interaction polish workflow.",
+    "detail": "Pinned MIT skill documents nine gameplay checks and six rendering checks, including near-miss input forgiveness, readable effects and consistent visual comparison. Its review-only mode distinguishes critique from edits, and the documentation proposes playing and rechecking the weakest areas. These are author-defined heuristics and workflow guidance, not evidence of independent improvement or production-ready visual quality. No plugin installation, game execution or media accessed.",
+    "url": "https://github.com/jalapenoseed/game-feel",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/jalapenoseed/game-feel/tree/43c50c2c1602a70f998d86ffe603b3b367e54a71"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/jalapenoseed/game-feel/blob/43c50c2c1602a70f998d86ffe603b3b367e54a71/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/jalapenoseed/game-feel/blob/43c50c2c1602a70f998d86ffe603b3b367e54a71/LICENSE"
+      },
+      {
+        "label": "Pinned plugins/game-feel/skills/game-feel/SKILL.md",
+        "url": "https://github.com/jalapenoseed/game-feel/blob/43c50c2c1602a70f998d86ffe603b3b367e54a71/plugins/game-feel/skills/game-feel/SKILL.md"
+      }
+    ],
+    "tags": [
+      "Game feel",
+      "Agent skills",
+      "Input",
+      "Rendering",
+      "Playtesting"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "xogot-ios-3d-skills-rookiegamez",
+    "name": "Xogot iOS 3D Game Development Skills",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Agent skills describing Xogot iOS scene creation, viewport evidence and embedded-game playtest workflows.",
+    "detail": "Pinned MIT README and two skills describe distinguishing editor viewport frames from embedded game frames, bounded playtest input, live-node inspection and cleanup. The author claims compatibility with several skill hosts; no actual iOS device, Xogot tool registration, export compatibility or execution was independently verified. The instructions are documentation only; no installation, device permission, game or media accessed.",
+    "url": "https://github.com/rookiegamezstudio/xogot-ios-3d-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/rookiegamezstudio/xogot-ios-3d-skills/tree/87a32d33433421ae531f12465d53e8dacba6c79a"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/rookiegamezstudio/xogot-ios-3d-skills/blob/87a32d33433421ae531f12465d53e8dacba6c79a/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/rookiegamezstudio/xogot-ios-3d-skills/blob/87a32d33433421ae531f12465d53e8dacba6c79a/LICENSE"
+      },
+      {
+        "label": "Pinned skills/xogot-viewport-and-visual-qa/SKILL.md",
+        "url": "https://github.com/rookiegamezstudio/xogot-ios-3d-skills/blob/87a32d33433421ae531f12465d53e8dacba6c79a/skills/xogot-viewport-and-visual-qa/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/xogot-playtest-debug-and-ship/SKILL.md",
+        "url": "https://github.com/rookiegamezstudio/xogot-ios-3d-skills/blob/87a32d33433421ae531f12465d53e8dacba6c79a/skills/xogot-playtest-debug-and-ship/SKILL.md"
+      }
+    ],
+    "tags": [
+      "Xogot",
+      "Godot",
+      "iOS",
+      "Agent skills",
+      "Visual QA"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "gamedev-craft-ndragun",
+    "name": "GameDev Craft",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Game-design and whole-build review skills with prioritized evidence and manual evaluation cases.",
+    "detail": "Pinned audit skill frames scope, evidence, player friction and verification; evaluation documentation explicitly distinguishes manual judgment cases from automated packaging and file-integrity checks. Code and written documentation are MIT, screenshots separately licensed. No skill installed, evaluation executed, or screenshot accessed.",
+    "url": "https://github.com/ndragun92/gamedev-craft",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ndragun92/gamedev-craft/tree/9902ae20f9b7e4fd9680a1e79219818158b66f2e"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/LICENSE"
+      },
+      {
+        "label": "Pinned skills/gamedev-craft-audit/SKILL.md",
+        "url": "https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/skills/gamedev-craft-audit/SKILL.md"
+      },
+      {
+        "label": "Pinned docs/evaluations.md",
+        "url": "https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/docs/evaluations.md"
+      }
+    ],
+    "tags": [
+      "Agent skills",
+      "Game QA",
+      "Playtesting",
+      "Design review"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
     "access": {
       "demo": {
         "kind": "service",
@@ -45334,6 +46011,52 @@
       "2d"
     ],
     "verified": "2026-12-03"
+  },
+  {
+    "id": "godot-asset-ledger-sik8h",
+    "name": "Godot Asset Ledger",
+    "category": "publishing",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Local Godot asset-provenance ledger and disclosure, credits and audit draft generator.",
+    "detail": "Pinned MIT README and Python source describe a standard-library CLI recording per-asset or glob origin, model, licence and credit metadata, auditing missing entries and generating editable release disclosure and credit drafts. The author explicitly says it does not validate recorded licences or submit to stores, holds no credentials and is not legal advice. No actual project scan, file modification, store submission, policy verification or execution performed.",
+    "url": "https://github.com/sik8h/godot-asset-ledger",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/sik8h/godot-asset-ledger/tree/2ff86d2309a87dea1192d6f2d70895acaca306f6"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/sik8h/godot-asset-ledger/blob/2ff86d2309a87dea1192d6f2d70895acaca306f6/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/sik8h/godot-asset-ledger/blob/2ff86d2309a87dea1192d6f2d70895acaca306f6/LICENSE"
+      },
+      {
+        "label": "Pinned asset_ledger.py",
+        "url": "https://github.com/sik8h/godot-asset-ledger/blob/2ff86d2309a87dea1192d6f2d70895acaca306f6/asset_ledger.py"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "Asset provenance",
+      "AI disclosure",
+      "Release preparation",
+      "Audit"
+    ],
+    "stages": [
+      "assets",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   },
   {
     "id": "google-play-console",

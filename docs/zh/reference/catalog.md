@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1053 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1068 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -27,12 +27,12 @@
 
 - [1. 编程智能体](#agents) — 26 项资源
 - [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
-- [3. 引擎与渲染](#engines) — 167 项资源
-- [4. 2D 美术与精灵](#2d) — 346 项资源
-- [5. 3D 资产与动画](#3d) — 252 项资源
+- [3. 引擎与渲染](#engines) — 168 项资源
+- [4. 2D 美术与精灵](#2d) — 348 项资源
+- [5. 3D 资产与动画](#3d) — 256 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 176 项资源
-- [8. 发行与发布](#publishing) — 27 项资源
+- [7. 游戏生成与设计](#production) — 183 项资源
+- [8. 发行与发布](#publishing) — 28 项资源
 
 <a id="agents"></a>
 
@@ -448,6 +448,7 @@ Godot core 检测兄弟节点重叠、文本裁剪、点击遮挡、信号与节
 | [Ludra](https://github.com/ersingvn/ludra) · 2026 | 面向智能体的二维与三维游戏引擎，支持确定性模拟、玩法断言、搜索和视觉审阅。 | 工具与平台 | 代码开发 / 测试验证 |
 | [Hexcore](https://github.com/sean3z/hexcore) · 2026 | 具有 YAML 战役架构和独立校验命令行工具的 Godot 4.5 队伍 RPG 规则框架。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Whetstone](https://github.com/galaxygaming9999-hub/whetstone) · 2026 | 面向浏览器的 WebGPU 三维游戏引擎与编辑器，带命令行场景检查和智能体工具。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
+| [Simwren](https://github.com/danjdewhurst/simwren) · 2026 | TypeScript 浏览器游戏引擎，支持共享规则、机器人对局、回放与带种子平衡检查。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -529,6 +530,12 @@ MIT v0.99.8.7 原始代码包含 NW.js 编辑器、PixiJS 8 与 Three.js 渲染�
 固定 MIT README 和 CLI 源码描述场景编辑器、JavaScript 游戏规则、WebGPU 渲染、场景检查及脚本化静帧捕获。作者比较明确将测试限制在一台 Windows Intel Iris Xe 笔记本的 Chrome 和 Edge；未声称支持主机或手机导出、联网或可视化脚本。公开图库是最高设置静态渲染，并非普通游戏证据。未下载、安装、执行代码、使用媒体或独立验证性能。
 
 标签: `WebGPU` · `Game engine` · `Scene editor` · `Agent tooling` · `Rendering`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/galaxygaming9999-hub/whetstone/tree/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9) · [Pinned README.md](https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/README.md) · [Pinned code license](https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/LICENSE.txt) · [Pinned docs/THREEJS.md](https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/docs/THREEJS.md) · [Pinned tools/whet.mjs](https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/tools/whet.mjs)
+
+**[Simwren](https://github.com/danjdewhurst/simwren)**
+
+固定智能体及平衡指南展示交换席位的种子比较、规则版本和单独报告席位与策略优势。作者的先发优势对照演示混淆因素，而非验证真实玩家平衡。未安装 npm 包、运行服务器、样例游戏、机器人测试或部署。
+
+标签: `Game engine` · `TypeScript` · `Replay` · `Seeded evaluation`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/danjdewhurst/simwren/tree/58af42af5c2871c5b7fc1a117852a37081ca9e34) · [Pinned README.md](https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/README.md) · [Pinned code license](https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/LICENSE) · [Pinned docs/agent-guide.md](https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/docs/agent-guide.md) · [Pinned docs/balance.md](https://github.com/danjdewhurst/simwren/blob/58af42af5c2871c5b7fc1a117852a37081ca9e34/docs/balance.md)
 
 </details>
 
@@ -1815,6 +1822,8 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 | [SpriteProof](https://github.com/amaduesCS/SpriteProof) · 2026 | 二维精灵接地与锚点保留重导，具人工核查与图集校验。 | 工具与平台 | 美术资产 / 测试验证 |
 | [TileForge](https://github.com/Oncillaa/tileforge) · 2026 | 有界离线 tilemap 草图与确定性 PNG/JSON 导出。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Jade Pass HTML5](https://github.com/Wanghl-WHU/JadePass-HTML5) · 2026 | 具有本地浏览器演示的 HTML5 Canvas 奇幻精灵目录与帧元数据素材包。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [OpenGameKit](https://github.com/selimagirel/OpenGameKit) · 2026 | 面向像素美术和游戏素材的程序化工作台，提供预设及可选智能体集成。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Bonekit](https://github.com/mangerik/bonekit) · 2026 | SVG 矢量角色动画创作工具，附 Godot/Web 可移植运行时契约。 | 工具与平台 | 美术资产 / 代码开发 / 场景 / 测试验证 |
 | [PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp) | 通过 API 和 MCP 生成像素角色、动画及无缝瓦片集的资产工具。 | 工具与平台 | 美术资产 / 场景 |
 | [Cavern](https://github.com/challacade/cavern) · 2026 | 使用 Lua 与 LÖVE2D 制作的完整 2D 冒险游戏，支持浏览器游玩（MIT / CC-BY-NC-ND-4.0）。 | 工具与平台 | 代码开发 / 美术资产 / 运行时 AI / 发布 |
 | [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) · 2026 | 历史悠久的旗舰级开源战术 Roguelike 地牢游戏，支持浏览器/SSH 在线与桌面端（GPLv2+）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
@@ -2286,6 +2295,18 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 固定作者 README 声明 302 个 AI 辅助像素素材名称、328 个 PNG 文件及帧布局元数据、目录和 Canvas 辅助接口。仓库中的 Node 测试静态验证清单一致性、PNG 文件头、尺寸及锚点。作者声明代码和素材采用 MIT；未单独验证素材复用或第三方来源。未下载素材、安装软件、运行浏览器演示或执行测试。
 
 标签: `Pixel art` · `Sprites` · `Canvas` · `Animation frames` · `Asset validation`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/Wanghl-WHU/JadePass-HTML5/tree/63c3b4ce3f531aabccbb41961f265e987e5a2eeb) · [Pinned README.md](https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/README.md) · [Pinned code license](https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/LICENSE) · [Pinned test.cjs](https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/test.cjs)
+
+**[OpenGameKit](https://github.com/selimagirel/OpenGameKit)**
+
+固定使用指南描述本地调色板、精灵、瓦片及效果定制、导出配方和程序化音效工具。软件采用 MIT，随附角色美术单独署名，不自动适用软件许可。预设和兼容性为维护者主张；未获取美术或音频，未生成、安装或导出。
+
+标签: `Pixel art` · `Sprite generation` · `Tilesets` · `Agent tools`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/selimagirel/OpenGameKit/tree/ecbabb9545867584c20d09777c056f0c9a1319b7) · [Pinned README.md](https://github.com/selimagirel/OpenGameKit/blob/ecbabb9545867584c20d09777c056f0c9a1319b7/README.md) · [Pinned code license](https://github.com/selimagirel/OpenGameKit/blob/ecbabb9545867584c20d09777c056f0c9a1319b7/LICENSE) · [Pinned docs/GUIDE.md](https://github.com/selimagirel/OpenGameKit/blob/ecbabb9545867584c20d09777c056f0c9a1319b7/docs/GUIDE.md) · [Pinned THIRD_PARTY_NOTICES.md](https://github.com/selimagirel/OpenGameKit/blob/ecbabb9545867584c20d09777c056f0c9a1319b7/THIRD_PARTY_NOTICES.md)
+
+**[Bonekit](https://github.com/mangerik/bonekit)**
+
+固定运行时规范定义时间步输入、基础运动、动作片段、信号语义与一致性测试数据；AI 网关协议另行描述智能体通信。代码采用 MIT/Apache-2.0 双许可，角色与编解码器权利另有边界。未独立验证运行时等价性，未执行编辑器或获取媒体。
+
+标签: `SVG` · `Character animation` · `Godot` · `Runtime contract`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/mangerik/bonekit/tree/e7eb633c1fbbaa2427c42ff69f9810951d20ddee) · [Pinned README.md](https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/README.md) · [Pinned code license](https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/LICENSE-MIT) · [Pinned LICENSE-APACHE](https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/LICENSE-APACHE) · [Pinned docs/runtime-spec.md](https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/docs/runtime-spec.md) · [Pinned docs/ai-protocol.md](https://github.com/mangerik/bonekit/blob/e7eb633c1fbbaa2427c42ff69f9810951d20ddee/docs/ai-protocol.md)
 
 **[PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp)**
 
@@ -5546,6 +5567,10 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [OpenVFX](https://github.com/open-era/OpenVFX) · 2026 | 面向浏览器游戏的可定位视觉特效，提供 TypeScript 源码、引擎接入与面向 Agent 的特效搜索接口。 | 工具与平台 | 美术资产 / 场景 / 代码开发 |
 | [Maneki VFX](https://github.com/francosae/maneki-vfx) · 2026 | Godot 4 视觉特效插件与 Agent 技能，将 JSON 时间线和材质编译为游戏着色器。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Nock3D](https://github.com/HeavenFYouMissed/nock3d) · 2026 | 面向智能体的代码定义三维场景与素材创作工具，带实时查看器和 GLB 导出。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Neko Animator](https://github.com/neko-legends/neko-animator) · 2026 | 支持 IK、手脚固定、弹簧运动和导出的三维骨骼动画编辑器。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [NiagaraAsCode](https://github.com/sheeepa/NiagaraAsCode) · 2026 | 面向 Unreal Niagara 特效的双向文本工作流与 Git 镜像。 | 工具与平台 | 美术资产 / 代码开发 / 场景 / 测试验证 |
+| [AgentRender](https://github.com/LoreGlow/AgentRender) · 2026 | Blender 与 Unreal 场景观察和编辑原型，提供持久会话及质量路由。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Packsmith](https://github.com/maku85/packsmith) · 2026 | 采用统一风格规格的智能体辅助程序化三维素材包生成工具。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -6286,6 +6311,30 @@ Rust依据seed/settings生成环境网格/贴图；源码测试核重复seed几�
 固定 Apache-2.0 仓库声明私有 Node 软件包、Three.js 依赖、CLI 与查看器、场景建模技能及测试脚本。作者文档描述数据化场景、程序化模型和供其他编辑器使用的 GLB 导出。示例截图和演示为作者材料，未独立验证导出质量、编辑器兼容性，未安装、运行或生成素材；素材许可独立。
 
 标签: `Three.js` · `Agent tools` · `Procedural modeling` · `GLB` · `Scene editor`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/HeavenFYouMissed/nock3d/tree/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1) · [Pinned README.md](https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/README.md) · [Pinned code license](https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/LICENSE) · [Pinned package.json](https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/package.json) · [Pinned skills/nock3d/SKILL.md](https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/skills/nock3d/SKILL.md)
+
+**[Neko Animator](https://github.com/neko-legends/neko-animator)**
+
+固定 README 与独立弹簧步进源码描述时间轴、IK、肢体固定以及烘焙和运行时共用的弹簧更新。维护者文档描述模型导出与脚滑测量；未导入角色、运行片段、导出 FBX/GLB 或验证精度。
+
+标签: `Animation` · `IK` · `Rigging` · `Foot contact`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/neko-legends/neko-animator/tree/55d3d5fe547ad563016947c393b7f550a66cd360) · [Pinned README.md](https://github.com/neko-legends/neko-animator/blob/55d3d5fe547ad563016947c393b7f550a66cd360/README.md) · [Pinned code license](https://github.com/neko-legends/neko-animator/blob/55d3d5fe547ad563016947c393b7f550a66cd360/LICENSE) · [Pinned src/core/spring-step.ts](https://github.com/neko-legends/neko-animator/blob/55d3d5fe547ad563016947c393b7f550a66cd360/src/core/spring-step.ts)
+
+**[NiagaraAsCode](https://github.com/sheeepa/NiagaraAsCode)**
+
+固定插件指南描述原生 GraphDsl/ToolsetRegistry 及兼容后端，以 uasset 为真实来源进行编辑，解析或编译失败时回滚，并生成确定性 ndsl 镜像。引擎版本范围与覆盖情况为作者说明；未运行引擎、插件、特效编译或等价性测试。
+
+标签: `Unreal Engine` · `Niagara` · `VFX` · `MCP` · `Version control`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/sheeepa/NiagaraAsCode/tree/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc) · [Pinned README.md](https://github.com/sheeepa/NiagaraAsCode/blob/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc/README.md) · [Pinned code license](https://github.com/sheeepa/NiagaraAsCode/blob/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc/LICENSE) · [Pinned Plugins/NiagaraDslToolset/README.md](https://github.com/sheeepa/NiagaraAsCode/blob/f6442e43f5f09c28fd5af3bf6aea91c85fadc0cc/Plugins/NiagaraDslToolset/README.md)
+
+**[AgentRender](https://github.com/LoreGlow/AgentRender)**
+
+固定验证文档明确将开发快照标记为发布阻塞，测试限于单台 Linux NVIDIA 主机的两个 Blender 场景、两个 Unreal 地图及三个游戏模板。路由器源码区分质量层级。未独立建立性能或画面一致性结论，未渲染、安装插件或执行。
+
+标签: `Blender` · `Unreal Engine` · `Scene editing` · `Visual feedback` · `Agent tools`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/LoreGlow/AgentRender/tree/de685677aa61265535a8c02aca0d13c36943dc26) · [Pinned README.md](https://github.com/LoreGlow/AgentRender/blob/de685677aa61265535a8c02aca0d13c36943dc26/README.md) · [Pinned code license](https://github.com/LoreGlow/AgentRender/blob/de685677aa61265535a8c02aca0d13c36943dc26/LICENSE) · [Pinned docs/VALIDATION.md](https://github.com/LoreGlow/AgentRender/blob/de685677aa61265535a8c02aca0d13c36943dc26/docs/VALIDATION.md) · [Pinned agentrender/router.py](https://github.com/LoreGlow/AgentRender/blob/de685677aa61265535a8c02aca0d13c36943dc26/agentrender/router.py)
+
+**[Packsmith](https://github.com/maku85/packsmith)**
+
+固定技能及 README 描述基于风格的代码生成、共享调色板、GLB 素材包及选择清单。代码 MIT，示例包 CC0，参考照片另有权利。未获取素材、模型或照片，未渲染或导出；未独立验证输出品质。
+
+标签: `Asset generation` · `GLB` · `Procedural modeling` · `Agent skills`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/maku85/packsmith/tree/05792991d9b9f5abac1bf76a757f8f4f5cbb442c) · [Pinned README.md](https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/README.md) · [Pinned code license](https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/LICENSE) · [Pinned SKILL.md](https://github.com/maku85/packsmith/blob/05792991d9b9f5abac1bf76a757f8f4f5cbb442c/SKILL.md)
 
 **[Blender](https://github.com/blender/blender)**
 
@@ -7944,6 +7993,7 @@ FMOD 2.04 手册提供原始工程的下载说明。下载需免费账户，打�
 | [3AGameFactory](https://github.com/OpenDCAI/GameFactory-3A) · 2026 | 通过技能包、模型流程和引擎适配器，协调游戏资产、玩法与 UI 制作。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 |
 | [Kiln](https://github.com/cozy99999/kiln) · 2026 | 面向智能体的小型 Three.js 引擎，提供无界面规则模拟与脚本化截图工具。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Evercore](https://github.com/Daku-Seikatsu/evercore-sim) · 2026 | 本地无界面游戏世界模拟工具包，提供情境创作、自主居民和因果任务记录。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
+| [PurrNet Cheetah](https://github.com/PurrNet/Cheetah) · 2026 | 独立确定性多人游戏 ECS 模拟层，支持服务器权威、预测与回滚。 | 工具与平台 | 代码开发 / 测试验证 / 发布 |
 | [Nakama](https://heroiclabs.com/docs/nakama/) | 为游戏接入玩家账号、匹配、持久化数据和多人会话。 | 工具与平台 | 代码开发 / 测试验证 / 发布 |
 
 <details>
@@ -7966,6 +8016,12 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 固定 Apache-2.0 Python 软件包声明零运行时依赖，并描述由提示生成情境后以种子运行、无需持续模型调用的模拟。本地支持契约将确定性限制在相同的受支持特性标记、种子、Python 行为和命令序列。Unity、Unreal 适配器及公开托管仍属实验；作者报告一次本地 Ollama/Qwen 验收冒烟，并非通用兼容证明。草稿版本不等同于发布版本。未安装软件、使用凭据、本地模型、运行时或测试托管。
 
 标签: `Procedural generation` · `Game simulation` · `NPCs` · `Quest systems` · `Python`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/Daku-Seikatsu/evercore-sim/tree/ccc96d9646f97446ce5dab3aab7719051486b14a) · [Pinned README.md](https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/README.md) · [Pinned code license](https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/LICENSE) · [Pinned docs/RELEASE_CANDIDATE.md](https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/docs/RELEASE_CANDIDATE.md) · [Pinned pyproject.toml](https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/pyproject.toml)
+
+**[PurrNet Cheetah](https://github.com/PurrNet/Cheetah)**
+
+固定 README 描述以引擎语言定义模拟，编译为原生代码或 WebAssembly，并提供服务器权威、预测、回滚与多引擎包。许可记录 Romer Intelligence、Pebbles Games Consultancy 与 Riten SARL。跨机器位一致性及兼容性为作者主张；未运行编译器、样例、服务器或基准。
+
+标签: `Multiplayer` · `Rollback` · `ECS` · `Determinism`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/PurrNet/Cheetah/tree/692eea52d065c603e3d8eef4d9902e34925cb97e) · [Pinned README.md](https://github.com/PurrNet/Cheetah/blob/692eea52d065c603e3d8eef4d9902e34925cb97e/README.md) · [Pinned code license](https://github.com/PurrNet/Cheetah/blob/692eea52d065c603e3d8eef4d9902e34925cb97e/LICENSE)
 
 **[Nakama](https://heroiclabs.com/docs/nakama/)**
 
@@ -7997,6 +8053,10 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 | [Godot Skills (vl4dt)](https://github.com/vl4dt/godot-skills) · 2026 | 具有 Pi 软件包与无界面开发、测试流程的 Godot 4.x 智能体技能。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
 | [Blender Agent Studio](https://github.com/ifBars/blender-agent-studio) · 2026 | 具备技术与视觉资产检查的智能体引导 Blender 建模和动画流程。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [playreel](https://github.com/senrecep/playreel) · 2026 | Claude Code 游戏润色技能插件，强调脚本试玩、性能测量和前后视觉证据。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Game Reviewer Skill](https://github.com/Datto27/game-reviewer-skill) · 2026 | 面向证据的游戏审阅技能，包含项目检查、类型校准、运行时观察与误报排除。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 |
+| [Game Feel](https://github.com/jalapenoseed/game-feel) · 2026 | 带类型化检查以及迭代视觉和交互润色流程的游戏手感与可读性技能。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Xogot iOS 3D Game Development Skills](https://github.com/rookiegamezstudio/xogot-ios-3d-skills) · 2026 | 描述 Xogot iOS 场景创建、视口证据和嵌入游戏试玩流程的智能体技能。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 发布 |
+| [GameDev Craft](https://github.com/ndragun92/gamedev-craft) · 2026 | 提供游戏设计及整包审阅技能，强调按优先级列证据与手动评估案例。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -8112,6 +8172,30 @@ MIT v1.4.0 源码包含开发技能、发布前检查及网页试玩循环验证
 固定 MIT README 与市场清单描述逐项添加渲染技术、脚本化浏览器试玩及截图和测量对比。作者展示保持配送游戏规则但改变表现的示例，属作者证据而非独立验证。具体画面和性能技术针对 Three.js；Phaser 和 Godot 仅有指导而无对应技术代码。未安装、运行游戏、使用媒体或复现性能。
 
 标签: `Claude Code` · `Game rendering` · `Three.js` · `Playtesting` · `Visual QA`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/senrecep/playreel/tree/e0410a9009198020744fea5b865cdeff3f735c46) · [Pinned README.md](https://github.com/senrecep/playreel/blob/e0410a9009198020744fea5b865cdeff3f735c46/README.md) · [Pinned code license](https://github.com/senrecep/playreel/blob/e0410a9009198020744fea5b865cdeff3f735c46/LICENSE) · [Pinned .claude-plugin/marketplace.json](https://github.com/senrecep/playreel/blob/e0410a9009198020744fea5b865cdeff3f735c46/.claude-plugin/marketplace.json)
+
+**[Game Reviewer Skill](https://github.com/Datto27/game-reviewer-skill)**
+
+固定 MIT README 与技能文档给出分阶段审阅：检查项目、校准缺失目标、应用特定类型标准，并依据源码、日志或实际检查画面验证发现。像素足球专门指南描述特定可读性和控制标准。该流程区分通过测试与游戏品质，但未建立评分准确度或独立验证的评审分数。作者描述评审为只读，支持可选资料保存；未安装技能、执行或修改游戏文件。
+
+标签: `Game QA` · `Agent skills` · `Visual review` · `Evidence` · `Playtesting`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/Datto27/game-reviewer-skill/tree/07fa2df539bbe10dbfaa56eafc403263d04a297d) · [Pinned README.md](https://github.com/Datto27/game-reviewer-skill/blob/07fa2df539bbe10dbfaa56eafc403263d04a297d/README.md) · [Pinned code license](https://github.com/Datto27/game-reviewer-skill/blob/07fa2df539bbe10dbfaa56eafc403263d04a297d/LICENSE) · [Pinned skills/game-reviewer/SKILL.md](https://github.com/Datto27/game-reviewer-skill/blob/07fa2df539bbe10dbfaa56eafc403263d04a297d/skills/game-reviewer/SKILL.md) · [Pinned skills/game-reviewer/references/categories/pixel_football.md](https://github.com/Datto27/game-reviewer-skill/blob/07fa2df539bbe10dbfaa56eafc403263d04a297d/skills/game-reviewer/references/categories/pixel_football.md)
+
+**[Game Feel](https://github.com/jalapenoseed/game-feel)**
+
+固定 MIT 技能描述九项游戏玩法检查和六项渲染检查，包括近失输入容错、清晰效果和一致的视觉比较。只读审阅模式区分批评与编辑，文档建议试玩并复查最弱环节。这些是作者定义的启发式方法和流程指导，并非独立验证的改进或成品视觉质量。未安装插件、运行游戏或访问媒体。
+
+标签: `Game feel` · `Agent skills` · `Input` · `Rendering` · `Playtesting`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/jalapenoseed/game-feel/tree/43c50c2c1602a70f998d86ffe603b3b367e54a71) · [Pinned README.md](https://github.com/jalapenoseed/game-feel/blob/43c50c2c1602a70f998d86ffe603b3b367e54a71/README.md) · [Pinned code license](https://github.com/jalapenoseed/game-feel/blob/43c50c2c1602a70f998d86ffe603b3b367e54a71/LICENSE) · [Pinned plugins/game-feel/skills/game-feel/SKILL.md](https://github.com/jalapenoseed/game-feel/blob/43c50c2c1602a70f998d86ffe603b3b367e54a71/plugins/game-feel/skills/game-feel/SKILL.md)
+
+**[Xogot iOS 3D Game Development Skills](https://github.com/rookiegamezstudio/xogot-ios-3d-skills)**
+
+固定 MIT README 与两项技能描述区分编辑器视口及嵌入游戏画面、限时试玩输入、运行节点检查及清理。作者声称兼容若干技能宿主；未独立验证实际 iOS 设备、Xogot 工具注册、导出兼容性或执行。说明仅作源文档，未安装、授权设备、访问游戏或媒体。
+
+标签: `Xogot` · `Godot` · `iOS` · `Agent skills` · `Visual QA`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/rookiegamezstudio/xogot-ios-3d-skills/tree/87a32d33433421ae531f12465d53e8dacba6c79a) · [Pinned README.md](https://github.com/rookiegamezstudio/xogot-ios-3d-skills/blob/87a32d33433421ae531f12465d53e8dacba6c79a/README.md) · [Pinned code license](https://github.com/rookiegamezstudio/xogot-ios-3d-skills/blob/87a32d33433421ae531f12465d53e8dacba6c79a/LICENSE) · [Pinned skills/xogot-viewport-and-visual-qa/SKILL.md](https://github.com/rookiegamezstudio/xogot-ios-3d-skills/blob/87a32d33433421ae531f12465d53e8dacba6c79a/skills/xogot-viewport-and-visual-qa/SKILL.md) · [Pinned skills/xogot-playtest-debug-and-ship/SKILL.md](https://github.com/rookiegamezstudio/xogot-ios-3d-skills/blob/87a32d33433421ae531f12465d53e8dacba6c79a/skills/xogot-playtest-debug-and-ship/SKILL.md)
+
+**[GameDev Craft](https://github.com/ndragun92/gamedev-craft)**
+
+固定审阅技能明确范围、证据、玩家阻碍和验证；评估文档区分手动判断案例与自动化包装和文件完整性检查。代码及文字为 MIT，截图另行许可。未安装技能、执行评估或访问截图。
+
+标签: `Agent skills` · `Game QA` · `Playtesting` · `Design review`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/ndragun92/gamedev-craft/tree/9902ae20f9b7e4fd9680a1e79219818158b66f2e) · [Pinned README.md](https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/README.md) · [Pinned code license](https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/LICENSE) · [Pinned skills/gamedev-craft-audit/SKILL.md](https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/skills/gamedev-craft-audit/SKILL.md) · [Pinned docs/evaluations.md](https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/docs/evaluations.md)
 
 </details>
 
@@ -8425,6 +8509,8 @@ Epic 为 UE 5.6 重制了 Stack O Bot。用 Epic Games 账户登录 Fab，免费
 | [Sparkloom](https://github.com/Voldwyce/sparkloom) · 2026 | 由 Agent 编排的游戏美术流程，连接资产准备、审阅与面向引擎的验证。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Unslop Godot](https://github.com/DeadInternetStudios/unslop-godot) · 2026 | 面向 Godot 4 Agent 的离线代码与场景扫描器，支持限定修复预览和可选隔离运行探针。 | 工具与平台 | 代码开发 / 测试验证 |
 | [ForjIA](https://github.com/acpdk/forjia) · 2026 | 跨引擎游戏生产智能体技能、确定性 Python 工具包与共享引擎操作契约。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 场景 / 测试验证 / 发布 |
+| [Godot Gemini–Antigravity Game Factory](https://github.com/sanjsanj/godot-gemini-antigravity) · 2026 | 面向智能体的 Godot 项目模板，具有阶段交接、无界面错误检测、控制器焦点图测试以及 GPU 截图脚本。 | 工具与平台 | 需求规划 / 代码开发 / 场景 / 测试验证 / 发布 |
+| [BalanceKit](https://github.com/jigballeta/BalanceKit) · 2026 | 本地游戏经济建模、带种子模拟及只读智能体数值检查。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
 | [Tiled](https://www.mapeditor.org/) | 用瓦片图层、对象摆放、地形规则和可复用模板制作 2D 关卡。 | 工具与平台 | 需求规划 / 美术资产 / 场景 |
 | [TrenchBroom](https://trenchbroom.github.io/) | 用实体刷搭建房间、斜坡和走廊，为 Quake 系引擎的游戏制作可试玩的关卡白盒。 | 工具与平台 | 需求规划 / 场景 / 测试验证 |
 | [ink and Inky](https://www.inklestudios.com/ink/) | 编写带分支的对白，在 Inky 中逐条试玩选项，再导出到网页或游戏引擎。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
@@ -8952,6 +9038,18 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 
 标签: `Agent skills` · `Game production` · `MCP` · `Engine contract` · `Validation`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/acpdk/forjia/tree/44c77b1727be640667ba19092d0066a9b2dd7f7a) · [Pinned README.md](https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/README.md) · [Pinned code license](https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/LICENSE) · [Pinned docs/README.md](https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/docs/README.md) · [Pinned docs/ARCHITECTURE.md](https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/docs/ARCHITECTURE.md) · [Pinned docs/ENGINE-CONTRACT.md](https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/docs/ENGINE-CONTRACT.md) · [Pinned docs/debt.md](https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/docs/debt.md)
 
+**[Godot Gemini–Antigravity Game Factory](https://github.com/sanjsanj/godot-gemini-antigravity)**
+
+固定 MIT 源码展示顺序无界面测试运行器，在退出码零但有脚本错误时判定失败；还包括 BFS 焦点图和面向玩家文本测试，以及明确分辨率预设的窗口化截图脚本。截图脚本依赖作者编写的捕获场景并检查输出存在，不证明游戏品质。作者描述 Godot 4.8 与商店就绪目标，未独立验证引擎版本支持或实际发布就绪。未运行编辑器、软件包、凭据、媒体或商店操作。
+
+标签: `Godot` · `Agent workflow` · `Headless testing` · `Controller QA` · `Screenshot capture`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/sanjsanj/godot-gemini-antigravity/tree/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6) · [Pinned README.md](https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/README.md) · [Pinned code license](https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/LICENSE) · [Pinned tools/run_tests.py](https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/tools/run_tests.py) · [Pinned tests/test_focus_graph.gd](https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/tests/test_focus_graph.gd) · [Pinned tools/capture_screenshots.py](https://github.com/sanjsanj/godot-gemini-antigravity/blob/0913eb7e4c2a518006816fed2cb7ef16d3bf72f6/tools/capture_screenshots.py)
+
+**[BalanceKit](https://github.com/jigballeta/BalanceKit)**
+
+固定场景与智能体文档描述基线与候选比较、玩家轨迹、带种子运行以及只读 MCP 操作。维护者示例预期特定失败及通过的提案，这是作者定义的回归样例而非独立玩家证据。未运行场景、软件包或 MCP 服务。
+
+标签: `Game balance` · `Economy` · `Simulation` · `MCP`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/jigballeta/BalanceKit/tree/9f1c4e41288ee90e36aef42ec57f0c4c892b1344) · [Pinned README.md](https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/README.md) · [Pinned code license](https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/LICENSE) · [Pinned docs/agents.md](https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/docs/agents.md) · [Pinned docs/scenarios.md](https://github.com/jigballeta/BalanceKit/blob/9f1c4e41288ee90e36aef42ec57f0c4c892b1344/docs/scenarios.md)
+
 **[Tiled](https://www.mapeditor.org/)**
 
 绘制地图后，可用对象图层和自定义属性标注出生点、触发区和导航提示。导出 TMX 或 JSON，将这些对象接入目标引擎的玩法逻辑。导入前确认引擎支持所用的地图方向、图层功能和属性类型。Tiled 是开源的本地关卡编辑器，支持命令行导出。
@@ -9262,6 +9360,23 @@ MIT Rust 项目不包含 Godot 引擎代码。作者 DESIGN.md 区分自身整�
 从 Valve 手册中的应用和内容仓库构建脚本开始。启用 Preview，先在本地检查文件映射。拥有该应用构建权限的 Steamworks 合作伙伴可以上传正式构建并将其设置到私有分支。在 Steam 客户端选择该分支安装，公开发布前核对实际文件。
 
 标签: `Steamworks` · `SteamPipe` · `Release branches` · `Desktop builds`. 资料审阅日期: 2026-12-03. 延伸阅读: [设置 Steam 测试分支](https://partner.steamgames.com/doc/store/application/branches)
+
+</details>
+
+### 工具
+
+| 资源 | 用途与范围 | 所属集合 | 阶段 |
+| --- | --- | --- | --- |
+| [Godot Asset Ledger](https://github.com/sik8h/godot-asset-ledger) · 2026 | 本地 Godot 素材来源台账与披露、署名和审计草稿生成工具。 | 工具与平台 | 美术资产 / 测试验证 / 发布 |
+
+<details>
+<summary>输入、输出、局限与延伸阅读</summary>
+
+**[Godot Asset Ledger](https://github.com/sik8h/godot-asset-ledger)**
+
+固定 MIT README 与 Python 源码描述标准库 CLI，记录逐素材或通配路径的来源、模型、许可和署名元数据，检查未登记项并生成可编辑的发布披露及署名草稿。作者明确指出不验证已记录许可、不向商店提交、不持有凭据且不是法律建议。未实际扫描项目、修改文件、提交商店、验证政策或执行。
+
+标签: `Godot` · `Asset provenance` · `AI disclosure` · `Release preparation` · `Audit`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/sik8h/godot-asset-ledger/tree/2ff86d2309a87dea1192d6f2d70895acaca306f6) · [Pinned README.md](https://github.com/sik8h/godot-asset-ledger/blob/2ff86d2309a87dea1192d6f2d70895acaca306f6/README.md) · [Pinned code license](https://github.com/sik8h/godot-asset-ledger/blob/2ff86d2309a87dea1192d6f2d70895acaca306f6/LICENSE) · [Pinned asset_ledger.py](https://github.com/sik8h/godot-asset-ledger/blob/2ff86d2309a87dea1192d6f2d70895acaca306f6/asset_ledger.py)
 
 </details>
 

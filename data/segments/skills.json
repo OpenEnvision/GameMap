@@ -899,5 +899,202 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "game-reviewer-skill-datto",
+    "name": "Game Reviewer Skill",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Evidence-oriented game review skill with project inspection, genre calibration, runtime observations and false-positive pruning.",
+    "detail": "Pinned MIT README and skill specify a staged review: inspect the project, calibrate missing goals, apply genre-specific criteria, and check findings against source, logs or inspected frames. The pixel-football specialist documents game-specific readability and control criteria. The process distinguishes green tests from game quality but does not establish evaluator accuracy or independently validated review scores. Review is described as read-only, with optional profile persistence; no skill setup, execution or game files changed.",
+    "url": "https://github.com/Datto27/game-reviewer-skill",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Datto27/game-reviewer-skill/tree/07fa2df539bbe10dbfaa56eafc403263d04a297d"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/Datto27/game-reviewer-skill/blob/07fa2df539bbe10dbfaa56eafc403263d04a297d/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Datto27/game-reviewer-skill/blob/07fa2df539bbe10dbfaa56eafc403263d04a297d/LICENSE"
+      },
+      {
+        "label": "Pinned skills/game-reviewer/SKILL.md",
+        "url": "https://github.com/Datto27/game-reviewer-skill/blob/07fa2df539bbe10dbfaa56eafc403263d04a297d/skills/game-reviewer/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/game-reviewer/references/categories/pixel_football.md",
+        "url": "https://github.com/Datto27/game-reviewer-skill/blob/07fa2df539bbe10dbfaa56eafc403263d04a297d/skills/game-reviewer/references/categories/pixel_football.md"
+      }
+    ],
+    "tags": [
+      "Game QA",
+      "Agent skills",
+      "Visual review",
+      "Evidence",
+      "Playtesting"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "game-feel-jalapenoseed",
+    "name": "Game Feel",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Game-feel and readability skill with genre-specific checks and an iterative visual and interaction polish workflow.",
+    "detail": "Pinned MIT skill documents nine gameplay checks and six rendering checks, including near-miss input forgiveness, readable effects and consistent visual comparison. Its review-only mode distinguishes critique from edits, and the documentation proposes playing and rechecking the weakest areas. These are author-defined heuristics and workflow guidance, not evidence of independent improvement or production-ready visual quality. No plugin installation, game execution or media accessed.",
+    "url": "https://github.com/jalapenoseed/game-feel",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/jalapenoseed/game-feel/tree/43c50c2c1602a70f998d86ffe603b3b367e54a71"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/jalapenoseed/game-feel/blob/43c50c2c1602a70f998d86ffe603b3b367e54a71/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/jalapenoseed/game-feel/blob/43c50c2c1602a70f998d86ffe603b3b367e54a71/LICENSE"
+      },
+      {
+        "label": "Pinned plugins/game-feel/skills/game-feel/SKILL.md",
+        "url": "https://github.com/jalapenoseed/game-feel/blob/43c50c2c1602a70f998d86ffe603b3b367e54a71/plugins/game-feel/skills/game-feel/SKILL.md"
+      }
+    ],
+    "tags": [
+      "Game feel",
+      "Agent skills",
+      "Input",
+      "Rendering",
+      "Playtesting"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "xogot-ios-3d-skills-rookiegamez",
+    "name": "Xogot iOS 3D Game Development Skills",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Agent skills describing Xogot iOS scene creation, viewport evidence and embedded-game playtest workflows.",
+    "detail": "Pinned MIT README and two skills describe distinguishing editor viewport frames from embedded game frames, bounded playtest input, live-node inspection and cleanup. The author claims compatibility with several skill hosts; no actual iOS device, Xogot tool registration, export compatibility or execution was independently verified. The instructions are documentation only; no installation, device permission, game or media accessed.",
+    "url": "https://github.com/rookiegamezstudio/xogot-ios-3d-skills",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/rookiegamezstudio/xogot-ios-3d-skills/tree/87a32d33433421ae531f12465d53e8dacba6c79a"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/rookiegamezstudio/xogot-ios-3d-skills/blob/87a32d33433421ae531f12465d53e8dacba6c79a/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/rookiegamezstudio/xogot-ios-3d-skills/blob/87a32d33433421ae531f12465d53e8dacba6c79a/LICENSE"
+      },
+      {
+        "label": "Pinned skills/xogot-viewport-and-visual-qa/SKILL.md",
+        "url": "https://github.com/rookiegamezstudio/xogot-ios-3d-skills/blob/87a32d33433421ae531f12465d53e8dacba6c79a/skills/xogot-viewport-and-visual-qa/SKILL.md"
+      },
+      {
+        "label": "Pinned skills/xogot-playtest-debug-and-ship/SKILL.md",
+        "url": "https://github.com/rookiegamezstudio/xogot-ios-3d-skills/blob/87a32d33433421ae531f12465d53e8dacba6c79a/skills/xogot-playtest-debug-and-ship/SKILL.md"
+      }
+    ],
+    "tags": [
+      "Xogot",
+      "Godot",
+      "iOS",
+      "Agent skills",
+      "Visual QA"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
+  },
+  {
+    "id": "gamedev-craft-ndragun",
+    "name": "GameDev Craft",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Game-design and whole-build review skills with prioritized evidence and manual evaluation cases.",
+    "detail": "Pinned audit skill frames scope, evidence, player friction and verification; evaluation documentation explicitly distinguishes manual judgment cases from automated packaging and file-integrity checks. Code and written documentation are MIT, screenshots separately licensed. No skill installed, evaluation executed, or screenshot accessed.",
+    "url": "https://github.com/ndragun92/gamedev-craft",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ndragun92/gamedev-craft/tree/9902ae20f9b7e4fd9680a1e79219818158b66f2e"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/LICENSE"
+      },
+      {
+        "label": "Pinned skills/gamedev-craft-audit/SKILL.md",
+        "url": "https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/skills/gamedev-craft-audit/SKILL.md"
+      },
+      {
+        "label": "Pinned docs/evaluations.md",
+        "url": "https://github.com/ndragun92/gamedev-craft/blob/9902ae20f9b7e4fd9680a1e79219818158b66f2e/docs/evaluations.md"
+      }
+    ],
+    "tags": [
+      "Agent skills",
+      "Game QA",
+      "Playtesting",
+      "Design review"
+    ],
+    "stages": [
+      "plan",
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]
