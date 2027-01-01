@@ -84780,5 +84780,2336 @@
         "Author results and source review only; no independent reproduction."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2612-46738",
+    "title": "MAS-World: Benchmarking Long-Horizon Multi-Agent Systems in a Shared Game World",
+    "description": "Evaluating collaborative construction and coordination in a shared interactive game world.",
+    "authors": "Shengtian Yang, Yaxuan Wang, Zichun Wu, Chenghao Li, Kaibing Yang, Bingli Wang, Jianan Chen, Yi Chen, Yu Li, Yewen Li, Xi Xia, Zhiyuan Wu, Dong Wang, Lei Feng",
+    "year": 2026,
+    "publication": "arXiv v1, 29 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "play"
+    ],
+    "topics": [
+      "Multi-agent collaboration",
+      "Long-horizon game benchmark",
+      "Final-state verification"
+    ],
+    "url": "https://arxiv.org/abs/2612.46738v1",
+    "arxivId": "2612.46738",
+    "pdfUrl": "https://arxiv.org/pdf/2612.46738v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.46738v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.46738v1"
+      }
+    ],
+    "classification": "Authors use 71 Minecraft-derived blueprints (1,766–31,626 target blocks) and 120 separate small training tasks. Scores measure correct block placement (BHR) and projected material matches across five views (VHR), not general gameplay success. Two GPT-6.2 Sol builders average 10.78% BHR and 10.00% VHR. Four versus eight builders across 213 matched model–blueprint pairs: larger teams score worse under a two-hour deadline, improve VHR at equal rounds with no clear BHR gain; message crowding is trace-based diagnosis, not general causal law. Figure 1 is illustrative, not actual counts. Linked project metadata access failed; no verified implementation repository. Original game/blueprint rights separate; no proprietary content, traces, model, data, service or game run.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://masbench-project.netlify.app/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.46738v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.46738v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "Author project linked by paper or source",
+          "url": "https://masbench-project.netlify.app/"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0. Software, data, models, media and third-party asset rights are separate.",
+        "Authors use 71 Minecraft-derived blueprints (1,766–31,626 target blocks) and 120 separate small training tasks. Scores measure correct block placement (BHR) and projected material matches across five views (VHR), not general gameplay success. Two GPT-6.2 Sol builders average 10.78% BHR and 10.00% VHR. Four versus eight builders across 213 matched model–blueprint pairs: larger teams score worse under a two-hour deadline, improve VHR at equal rounds with no clear BHR gain; message crowding is trace-based diagnosis, not general causal law. Figure 1 is illustrative, not actual counts. Linked project metadata access failed; no verified implementation repository. Original game/blueprint rights separate; no proprietary content, traces, model, data, service or game run.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-44595",
+    "title": "GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
+    "description": "A recurrent visual game controller evaluated under constrained reaction budgets.",
+    "authors": "Jiacheng Sui, Zhongxu Sun, Zhicheng Liu, Wenlin Liu, Ting-Bing Xu, Huilin Deng, Kangning Niu, Junjun Hu, Zhongliang Zhang, Hongyu Pan, Fan Jiang, Mu Xu",
+    "year": 2026,
+    "publication": "arXiv v1, 28 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "play",
+    "roles": [
+      "play",
+      "test",
+      "model"
+    ],
+    "topics": [
+      "Visual game agents",
+      "Reaction budget",
+      "Closed-loop evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2612.44595v1",
+    "arxivId": "2612.44595",
+    "pdfUrl": "https://arxiv.org/pdf/2612.44595v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.44595v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.44595v1"
+      }
+    ],
+    "classification": "Authors report 20 GameDojo games and 120 encounters, 1B inference 141.9 ms per step on their single GPU, easy-tier real-time completion 41.7%; this is not full game rendering latency. Separate 100-task GTA V benchmark trained on about 80 hours of game footage reports 31% versus 16% zero-shot Qwen3.8-Max, unequal training regime. Compact action coverage excludes rare combinations, fixed 200 ms chunks lose within-chunk direction changes, recurrent state resets between decisions, confidence commitment is irreversible and offline-only imitation may accumulate errors. No public author source verified. Scope is fictional game evaluation; no game assets, data, models, executable or media fetched or run.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.44595v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.44595v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0. Software, data, models, media and third-party asset rights are separate.",
+        "Authors report 20 GameDojo games and 120 encounters, 1B inference 141.9 ms per step on their single GPU, easy-tier real-time completion 41.7%; this is not full game rendering latency. Separate 100-task GTA V benchmark trained on about 80 hours of game footage reports 31% versus 16% zero-shot Qwen3.8-Max, unequal training regime. Compact action coverage excludes rare combinations, fixed 200 ms chunks lose within-chunk direction changes, recurrent state resets between decisions, confidence commitment is irreversible and offline-only imitation may accumulate errors. No public author source verified. Scope is fictional game evaluation; no game assets, data, models, executable or media fetched or run.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-47147",
+    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+    "description": "A code-first approach to producing frame sequences directly from editable pixel programs.",
+    "authors": "Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang, Yu Qi, Wenqian Zhang, Feiyang Liu, Cheng Ye, Yixuan Ye, Yatian Pang, Siyuan Wang, Zhen Liu, Yandong Wen, Weiyang Liu",
+    "year": 2026,
+    "publication": "arXiv v1, 29 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Procedural pixels",
+      "Visual world modeling",
+      "Animation verification"
+    ],
+    "url": "https://arxiv.org/abs/2612.47147v1",
+    "arxivId": "2612.47147",
+    "pdfUrl": "https://arxiv.org/pdf/2612.47147v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.47147v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.47147v1"
+      }
+    ],
+    "classification": "Authors evaluate nine benchmarks; for virtual visual dynamics, Table 1 GPT-6.2 Sol pixel programming 52.71/69.52 compared with controlled Blender 42.36/45.96 on the first two metrics, but marked baseline entries omit the frame-zero fidelity gate, so the comparison is not protocol-identical. Initial valid draft versus post-revision shows marginal aggregate improvement but extra reported cost. Text-only realism trails diffusion; a plausible rendered sequence is not an interactive world or verified physical simulation. Exact author repo has Apache-2.0 license, describes example programs and explicitly says full framework/evaluation harness coming later; no implementation run or complete evaluator verified. No example code, video, dataset, model or provider execution; paper/reference only.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [
+        {
+          "kind": "materials",
+          "label": "Sphere-AI-Lab/PixelWorld",
+          "license": {
+            "name": "Apache-2.0",
+            "status": "open-source",
+            "url": "https://github.com/Sphere-AI-Lab/PixelWorld/blob/2c9f00d2a230dfc842b847f04a611b579c981475/LICENSE"
+          },
+          "url": "https://github.com/Sphere-AI-Lab/PixelWorld"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://spherelab.ai/PixelWorld/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.47147v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.47147v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "Author project linked by paper or source",
+          "url": "https://spherelab.ai/PixelWorld/"
+        },
+        {
+          "label": "Author repository exact commit",
+          "url": "https://github.com/Sphere-AI-Lab/PixelWorld/tree/2c9f00d2a230dfc842b847f04a611b579c981475"
+        },
+        {
+          "label": "Exact source license",
+          "url": "https://github.com/Sphere-AI-Lab/PixelWorld/blob/2c9f00d2a230dfc842b847f04a611b579c981475/LICENSE"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/Sphere-AI-Lab/PixelWorld/blob/2c9f00d2a230dfc842b847f04a611b579c981475/README.md"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0. Software, data, models, media and third-party asset rights are separate.",
+        "Authors evaluate nine benchmarks; for virtual visual dynamics, Table 1 GPT-6.2 Sol pixel programming 52.71/69.52 compared with controlled Blender 42.36/45.96 on the first two metrics, but marked baseline entries omit the frame-zero fidelity gate, so the comparison is not protocol-identical. Initial valid draft versus post-revision shows marginal aggregate improvement but extra reported cost. Text-only realism trails diffusion; a plausible rendered sequence is not an interactive world or verified physical simulation. Exact author repo has Apache-2.0 license, describes example programs and explicitly says full framework/evaluation harness coming later; no implementation run or complete evaluator verified. No example code, video, dataset, model or provider execution; paper/reference only.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-44383",
+    "title": "CineCodeBench: A Fine-Grained, Checklist-Grounded Benchmark for Programmatic Video Recreation and Controlled Adaptation",
+    "description": "Checklist-based diagnostics for code-generated motion graphics and controlled visual adaptation.",
+    "authors": "Xingyang He, Pengyu Wang, Changtai Zhu, Jie Liu, Pengfei Wang, Jijun Cheng, Jie Liu, Xipeng Qiu",
+    "year": 2026,
+    "publication": "arXiv v1, 28 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "build"
+    ],
+    "topics": [
+      "Procedural animation",
+      "Visual checklist verification",
+      "Motion adaptation"
+    ],
+    "url": "https://arxiv.org/abs/2612.44383v1",
+    "arxivId": "2612.44383",
+    "pdfUrl": "https://arxiv.org/pdf/2612.44383v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.44383v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.44383v1"
+      }
+    ],
+    "classification": "Authors report 137 silent animated clips, 411 tasks, 16,923 checks (11,374 unique) spanning three aligned tiers; strongest strict dimension score 59.1. 95.9% agreement is a blind 40-clip internal audit, not universal evaluator reliability. Offline CPU six-hour limit and no audio constrain scope; it is animation/video evaluation, not game interaction. Pinned sanitizer removes non-allowlisted top-level fields and rejects missing id/check, but permitted free text still requires review; not a proof of all leakage prevention. Root Apache-2.0 code, README separately marks data CC BY-NC 4.0 academic only and paper ethics broadly describes non-commercial evaluation release; no blanket commercial reuse recommendation. Exact push CI empty. No actual clips/checklists, answers, data, model, sandbox or execution.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "hxyyyds/CineCodeBench",
+          "license": {
+            "name": "Apache-2.0 (root code; dataset/author release restrictions separate)",
+            "status": "open-source",
+            "url": "https://github.com/hxyyyds/CineCodeBench/blob/7752c0ef77192d3f04a942c9f5f035d918e75f49/LICENSE"
+          },
+          "url": "https://github.com/hxyyyds/CineCodeBench"
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.44383v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.44383v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author repository exact commit",
+          "url": "https://github.com/hxyyyds/CineCodeBench/tree/7752c0ef77192d3f04a942c9f5f035d918e75f49"
+        },
+        {
+          "label": "Exact source license",
+          "url": "https://github.com/hxyyyds/CineCodeBench/blob/7752c0ef77192d3f04a942c9f5f035d918e75f49/LICENSE"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/hxyyyds/CineCodeBench/blob/7752c0ef77192d3f04a942c9f5f035d918e75f49/README.md"
+        },
+        {
+          "label": "Pinned generic code",
+          "url": "https://github.com/hxyyyds/CineCodeBench/blob/7752c0ef77192d3f04a942c9f5f035d918e75f49/cinecodebench/sanitize.py"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights are separate.",
+        "Authors report 137 silent animated clips, 411 tasks, 16,923 checks (11,374 unique) spanning three aligned tiers; strongest strict dimension score 59.1. 95.9% agreement is a blind 40-clip internal audit, not universal evaluator reliability. Offline CPU six-hour limit and no audio constrain scope; it is animation/video evaluation, not game interaction. Pinned sanitizer removes non-allowlisted top-level fields and rejects missing id/check, but permitted free text still requires review; not a proof of all leakage prevention. Root Apache-2.0 code, README separately marks data CC BY-NC 4.0 academic only and paper ethics broadly describes non-commercial evaluation release; no blanket commercial reuse recommendation. Exact push CI empty. No actual clips/checklists, answers, data, model, sandbox or execution.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-44502",
+    "title": "TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting",
+    "description": "Trajectory coding of dynamic Gaussian representations to reduce stored scene size.",
+    "authors": "Stefan Schulz, Fernando Edelstein, Hannah Dröge, Reinhard Klein, Markus Plack",
+    "year": 2026,
+    "publication": "arXiv v1, 28 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "runtime",
+    "roles": [
+      "runtime",
+      "model"
+    ],
+    "topics": [
+      "Dynamic scene representation",
+      "Gaussian compression",
+      "Rate–distortion tradeoffs"
+    ],
+    "url": "https://arxiv.org/abs/2612.44502v1",
+    "arxivId": "2612.44502",
+    "pdfUrl": "https://arxiv.org/pdf/2612.44502v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.44502v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.44502v1"
+      }
+    ],
+    "classification": "N3V author comparison six scenes, level 1 1.59 to .99 MB with PSNR 27.44 to 27.27, level 6 13.86 to 7.40 MB with 30.05 to 29.61. These are compressed bitstream sizes and same-renderer FPS, not whole download, decode latency or interactive game performance. Fixed codebook saturates on dense scenes, uniform keyframes inefficient, trajectories compressed independently. Release only N3V, Technicolor configs/models pending. Pinned generic verify_paper_numbers.py reads archived mean metrics and totals bitstream sizes; it recomputes ratios, not images, renders or independent accuracy. Root CC BY-NC 4.0 code derived from upstream; no commercial reuse recommendation; third-party terms separate. Exact push CI empty; no bitstream, model, data or render downloaded or run.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "StefanMSchulz/TAC-4DGS",
+          "license": {
+            "name": "CC BY-NC 4.0",
+            "status": "restricted",
+            "url": "https://github.com/StefanMSchulz/TAC-4DGS/blob/7a856554cd3fa52d22e6a099fa65a686ccadc327/LICENSE.txt"
+          },
+          "url": "https://github.com/StefanMSchulz/TAC-4DGS"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://stefanmschulz.github.io/TAC-4DGS_webpage"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.44502v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.44502v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author project linked by paper or source",
+          "url": "https://stefanmschulz.github.io/TAC-4DGS_webpage"
+        },
+        {
+          "label": "Author repository exact commit",
+          "url": "https://github.com/StefanMSchulz/TAC-4DGS/tree/7a856554cd3fa52d22e6a099fa65a686ccadc327"
+        },
+        {
+          "label": "Exact source license",
+          "url": "https://github.com/StefanMSchulz/TAC-4DGS/blob/7a856554cd3fa52d22e6a099fa65a686ccadc327/LICENSE.txt"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/StefanMSchulz/TAC-4DGS/blob/7a856554cd3fa52d22e6a099fa65a686ccadc327/README.md"
+        },
+        {
+          "label": "Pinned generic code",
+          "url": "https://github.com/StefanMSchulz/TAC-4DGS/blob/7a856554cd3fa52d22e6a099fa65a686ccadc327/src/tools/verify_paper_numbers.py"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights are separate.",
+        "N3V author comparison six scenes, level 1 1.59 to .99 MB with PSNR 27.44 to 27.27, level 6 13.86 to 7.40 MB with 30.05 to 29.61. These are compressed bitstream sizes and same-renderer FPS, not whole download, decode latency or interactive game performance. Fixed codebook saturates on dense scenes, uniform keyframes inefficient, trajectories compressed independently. Release only N3V, Technicolor configs/models pending. Pinned generic verify_paper_numbers.py reads archived mean metrics and totals bitstream sizes; it recomputes ratios, not images, renders or independent accuracy. Root CC BY-NC 4.0 code derived from upstream; no commercial reuse recommendation; third-party terms separate. Exact push CI empty; no bitstream, model, data or render downloaded or run.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-40857",
+    "title": "Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction",
+    "description": "Adaptive assignment of heterogeneous primitives for 3D scene reconstruction under capacity budgets.",
+    "authors": "Stanley Edward, Alejandro Amat, Albert Mosella-Montoro, Francisco Vicente Carrasco, Fernando De la Torre",
+    "year": 2026,
+    "publication": "arXiv v1, 24 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "runtime",
+    "roles": [
+      "runtime",
+      "model",
+      "build"
+    ],
+    "topics": [
+      "Scene reconstruction",
+      "Hybrid primitives",
+      "Rendering cost"
+    ],
+    "url": "https://arxiv.org/abs/2612.40857v1",
+    "arxivId": "2612.40857",
+    "pdfUrl": "https://arxiv.org/pdf/2612.40857v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.40857v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.40857v1"
+      }
+    ],
+    "classification": "Authors evaluate three scene benchmarks. Mip-NeRF 360 1M setting 28.770 PSNR and 185 MB versus ImprovedGS 28.513 and 420 MB; rendering 12.7 ms versus faster 7.8 ms, not universally faster. Unconstrained Tanks & Temples PSNR 24.595 trails 3DGS-MCMC 24.665 despite lower LPIPS. Training timings omit scene precomputation; hand-designed routing can misclassify specular regions; triangle-only ablation trails original triangle baseline partly due to capacity. Static radiance reconstruction not editable collision-ready game mesh or full-frame game runtime. Author project explicitly says Code soon; paper-only, no available implementation confirmed. No scene data, render or media accessed, no execution.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://humansensinglab.github.io/amps/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.40857v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.40857v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author project linked by paper or source",
+          "url": "https://humansensinglab.github.io/amps/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights are separate.",
+        "Authors evaluate three scene benchmarks. Mip-NeRF 360 1M setting 28.770 PSNR and 185 MB versus ImprovedGS 28.513 and 420 MB; rendering 12.7 ms versus faster 7.8 ms, not universally faster. Unconstrained Tanks & Temples PSNR 24.595 trails 3DGS-MCMC 24.665 despite lower LPIPS. Training timings omit scene precomputation; hand-designed routing can misclassify specular regions; triangle-only ablation trails original triangle baseline partly due to capacity. Static radiance reconstruction not editable collision-ready game mesh or full-frame game runtime. Author project explicitly says Code soon; paper-only, no available implementation confirmed. No scene data, render or media accessed, no execution.",
+        "Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-05606",
+    "title": "TopoRefine: Geometry-Guided Topology Refinement for Native 3D Generation",
+    "description": "Geometry-guided refinement of generated mesh vertices and connectivity.",
+    "authors": "Dongfang Sun, Xianze Fang, Jingnan Gao, Qiyuan Feng, Jiayin Zhu, Yunuo Chen, Jiangjing Lyu, Yichao Yan",
+    "year": 2026,
+    "publication": "arXiv v1, 3 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Mesh topology",
+      "Asset refinement",
+      "Geometry quality"
+    ],
+    "url": "https://arxiv.org/abs/2612.05606v1",
+    "arxivId": "2612.05606",
+    "pdfUrl": "https://arxiv.org/pdf/2612.05606v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.05606v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.05606v1"
+      }
+    ],
+    "classification": "Authors use two 300-mesh test sets with the same reference-asset set, held out from training; not 600 independent reference assets. On TaoFlowForge outputs, Hausdorff error drops 18.7% and normalized Euler error 29.3%; on MeshFlow Euler improves only 3.9%. MeshFix achieves lower Euler error but worse geometry, so topology metrics alone are inadequate. Local occupied-cell refinement cannot infer entirely missing major components; LATO.2 results retain shape distortions despite reducing nonmanifold edges. Author project directly inaccessible and no implementation independently verified. No models, datasets, meshes, media or execution.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://seven7sun.github.io/TopoRefine/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.05606v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.05606v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author project linked by paper or source",
+          "url": "https://seven7sun.github.io/TopoRefine/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights are separate. See classification for specific method, validation and failure limits. Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-10443",
+    "title": "PIS: Pose-Interpolation Smoothness for Skinning Weight Refinement",
+    "description": "Training-free optimization of skinning weights while retaining skeleton and LBS runtime.",
+    "authors": "Shaofeng Yin, Ting Lei, Yang Liu",
+    "year": 2026,
+    "publication": "arXiv v1, 7 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Skinning weights",
+      "Rig refinement",
+      "Motion quality"
+    ],
+    "url": "https://arxiv.org/abs/2612.10443v1",
+    "arxivId": "2612.10443",
+    "pdfUrl": "https://arxiv.org/pdf/2612.10443v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.10443v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.10443v1"
+      }
+    ],
+    "classification": "Authors report 98 valid UniRig initializations out of Balanced-102, not universal rig repair; 92 all-positive cases as pinned inventory assertion. Additional SkinCells comparison on 20 assets shows lower median normalized errors but paired p=.177–.812, no significant superiority, 50 versus 1,500 steps unequal. Volumetric BBW audit has 6 usable outputs/98, 63 explicit failures and 29 lacking terminal status; not 92 confirmed failures. Fixed skeleton leaves skeleton-side issues, geometric error is not artistic quality and no human perceptual study. Pinned MIT source test_public_api.py asserts finite normalized weights and identity pose on a tiny synthetic mesh; test_release_scope checks source/record inventory, not recomputation. No exact push CI returned; third-party rigs, data and predictors separately licensed. No human assets, motion data, models, engine or scripts run.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "Fugtemypt123/PIS",
+          "license": {
+            "name": "MIT",
+            "status": "open-source",
+            "url": "https://github.com/Fugtemypt123/PIS/blob/fcbc7e8eaafba5f041ab379f7f8eccdcd25851f5/LICENSE"
+          },
+          "url": "https://github.com/Fugtemypt123/PIS"
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.10443v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.10443v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "Author repository exact commit",
+          "url": "https://github.com/Fugtemypt123/PIS/tree/fcbc7e8eaafba5f041ab379f7f8eccdcd25851f5"
+        },
+        {
+          "label": "Exact source license",
+          "url": "https://github.com/Fugtemypt123/PIS/blob/fcbc7e8eaafba5f041ab379f7f8eccdcd25851f5/LICENSE"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/Fugtemypt123/PIS/blob/fcbc7e8eaafba5f041ab379f7f8eccdcd25851f5/README.md"
+        },
+        {
+          "label": "Pinned generic source or test",
+          "url": "https://github.com/Fugtemypt123/PIS/blob/fcbc7e8eaafba5f041ab379f7f8eccdcd25851f5/tests/test_public_api.py"
+        },
+        {
+          "label": "Pinned scope inventory test",
+          "url": "https://github.com/Fugtemypt123/PIS/blob/fcbc7e8eaafba5f041ab379f7f8eccdcd25851f5/tests/test_release_scope.py"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0. Software, data, models, media and third-party asset rights are separate. See classification for specific method, validation and failure limits. Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-14255",
+    "title": "LCQRemesh: Loop-Constrained Quad Remeshing for Animation",
+    "description": "Quad remeshing with explicit loop constraints and alternate guiding fields.",
+    "authors": "Egor Fokin, Arya Faghihy, Hou In Ivan Tam, Manolis Savva",
+    "year": 2026,
+    "publication": "arXiv v1, 9 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Quad remeshing",
+      "Edge loops",
+      "Animation topology"
+    ],
+    "url": "https://arxiv.org/abs/2612.14255v1",
+    "arxivId": "2612.14255",
+    "pdfUrl": "https://arxiv.org/pdf/2612.14255v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.14255v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.14255v1"
+      }
+    ],
+    "classification": "Author 101 artist meshes: 36.0% reference loop recovery versus AutoRemesher 26.0% and CrossLift 11.8%; same AutoRemesher guiding field 34.5%, artist field 44.4%, no guarantee that all semantic loops recovered. Mirror-symmetric 58-mesh ablation improves loop matches 30.0 to 33.0% but CD worsens 2.00 to 2.55. Author time around 90s, offline. Pinned default.yaml controls candidate collar drop, symmetry tolerance, coverage refinement and defaults curvature_share to zero unless configured; not hard whole-job deadline or all inputs. Apache-2.0 source; third-party AutoRemesher/libQEx/CrossLift and artist assets, rigs and motion terms independent (author notes Mixamo redistribution restriction). Exact push CI empty; no mesh/rig/data/provider/engine or code execution.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "3dlg-hcvc/lcqremesh",
+          "license": {
+            "name": "Apache-2.0",
+            "status": "open-source",
+            "url": "https://github.com/3dlg-hcvc/lcqremesh/blob/40b727e59b554c1c97b0adce61dc72dba417f03d/LICENSE"
+          },
+          "url": "https://github.com/3dlg-hcvc/lcqremesh"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://3dlg-hcvc.github.io/lcqremesh/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.14255v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.14255v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "Author project linked by paper or source",
+          "url": "https://3dlg-hcvc.github.io/lcqremesh/"
+        },
+        {
+          "label": "Author repository exact commit",
+          "url": "https://github.com/3dlg-hcvc/lcqremesh/tree/40b727e59b554c1c97b0adce61dc72dba417f03d"
+        },
+        {
+          "label": "Exact source license",
+          "url": "https://github.com/3dlg-hcvc/lcqremesh/blob/40b727e59b554c1c97b0adce61dc72dba417f03d/LICENSE"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/3dlg-hcvc/lcqremesh/blob/40b727e59b554c1c97b0adce61dc72dba417f03d/README.md"
+        },
+        {
+          "label": "Pinned generic source or test",
+          "url": "https://github.com/3dlg-hcvc/lcqremesh/blob/40b727e59b554c1c97b0adce61dc72dba417f03d/lcqremesh/default.yaml"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0. Software, data, models, media and third-party asset rights are separate. See classification for specific method, validation and failure limits. Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-16189",
+    "title": "EPIC: Robust Self-Intersection Handling via Early Prevention in Neural Cloth Simulation",
+    "description": "A learned virtual cloth simulator that penalizes shallow crossings early in rollouts.",
+    "authors": "Sinan Wang, Zhouyingcheng Liao, Jinjin He, Yuchen Sun, Duowen Chen, Jihun Yu, Taku Komura, Bo Zhu",
+    "year": 2026,
+    "publication": "arXiv v2, 18 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime",
+      "test"
+    ],
+    "topics": [
+      "Neural cloth simulation",
+      "Self-intersection QA",
+      "Virtual character animation"
+    ],
+    "url": "https://arxiv.org/abs/2612.16189v2",
+    "arxivId": "2612.16189",
+    "pdfUrl": "https://arxiv.org/pdf/2612.16189v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.16189v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.16189v2"
+      }
+    ],
+    "classification": "Version 2 author evaluation uses SENC's four held-out sequences, 2,175 frames per garment. Reported EPIC pairs/frame 1.48/2.31/.526 (T-shirt/long skirt/dress), SENC 61.2/24.8/14.8; residual intersecting frames 15.2/6.4/5.5%, not collision-free. Authors explicitly report a deep single-frame tuck with higher peak penetration energy than SENC. Pinned tools/eval_selfcol.py optionally disables native SENC volume loss on ImportError and uses sentinel -1 for unavailable CGAL metric; missing optional measure is not zero intersections. MIT core plus optional GPL CGAL and third-party SMPL/data terms separate. Exact push CI empty. No garment, body/motion data, checkpoint, package, GPU or native evaluation.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "swang3081/EPIC",
+          "license": {
+            "name": "MIT",
+            "status": "open-source",
+            "url": "https://github.com/swang3081/EPIC/blob/ab8f8d7b93785a3e482640ffa2af8ee0559c0e1e/LICENSE"
+          },
+          "url": "https://github.com/swang3081/EPIC"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://swang3081.github.io/EPIC/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.16189v2"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.16189v2"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "Author project linked by paper or source",
+          "url": "https://swang3081.github.io/EPIC/"
+        },
+        {
+          "label": "Author repository exact commit",
+          "url": "https://github.com/swang3081/EPIC/tree/ab8f8d7b93785a3e482640ffa2af8ee0559c0e1e"
+        },
+        {
+          "label": "Exact source license",
+          "url": "https://github.com/swang3081/EPIC/blob/ab8f8d7b93785a3e482640ffa2af8ee0559c0e1e/LICENSE"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/swang3081/EPIC/blob/ab8f8d7b93785a3e482640ffa2af8ee0559c0e1e/README.md"
+        },
+        {
+          "label": "Pinned generic source or test",
+          "url": "https://github.com/swang3081/EPIC/blob/ab8f8d7b93785a3e482640ffa2af8ee0559c0e1e/tools/eval_selfcol.py"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0. Software, data, models, media and third-party asset rights are separate. See classification for specific method, validation and failure limits. Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-19929",
+    "title": "Neural Motion Path: A Path-Based Authoring System for Pre-Rendered Character Animation",
+    "description": "Path-based editing of pre-rendered character motion with inferred joint rotations.",
+    "authors": "Jiwon Yi, Yoonsang Lee",
+    "year": 2026,
+    "publication": "IEEE TVCG 32(7), 7017–7030 (2026); arXiv v1, 12 December 2026",
+    "referenceType": "journal-paper",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Character path editing",
+      "Constraint-driven animation",
+      "Interactive authoring"
+    ],
+    "url": "https://arxiv.org/abs/2612.19929v1",
+    "arxivId": "2612.19929",
+    "pdfUrl": "https://arxiv.org/pdf/2612.19929v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.19929v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.19929v1"
+      }
+    ],
+    "classification": "Published IEEE TVCG 32(7), 7017–7030, DOI 10.1109/TVCG.2026.3693253; arXiv accepted manuscript is same work. Authors compare 12 novice users and two tasks: pose task faster/fewer edits, success difference p=.125; more objectives in global path task p=.066, edit counts p=.459, not broad superiority. Author ~58fps viewer and 16ms feedback on given RTX3070/CPU, ±1second future/past path context; offline editable motion, not real-time player responsiveness. Root MIT source separately gated non-commercial research checkpoints and LaFAN1 dataset CC BY-NC-ND per author. Exact push CI empty; no checkpoints, human motions/assets, data, video, code or viewer execution.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "keasyone/NMP",
+          "license": {
+            "name": "MIT",
+            "status": "open-source",
+            "url": "https://github.com/keasyone/NMP/blob/9fbe83500f94be6ac2f1a590100b2bc167d8d341/LICENSE"
+          },
+          "url": "https://github.com/keasyone/NMP"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://cgrhyu.github.io/publications/2026-nmp.html"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.19929v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.19929v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Published journal version (same work)",
+          "url": "https://doi.org/10.1109/TVCG.2026.3693253"
+        },
+        {
+          "label": "Author project linked by paper or source",
+          "url": "https://cgrhyu.github.io/publications/2026-nmp.html"
+        },
+        {
+          "label": "Author repository exact commit",
+          "url": "https://github.com/keasyone/NMP/tree/9fbe83500f94be6ac2f1a590100b2bc167d8d341"
+        },
+        {
+          "label": "Exact source license",
+          "url": "https://github.com/keasyone/NMP/blob/9fbe83500f94be6ac2f1a590100b2bc167d8d341/LICENSE"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/keasyone/NMP/blob/9fbe83500f94be6ac2f1a590100b2bc167d8d341/README.md"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights are separate. See classification for specific method, validation and failure limits. Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-12511",
+    "title": "AutoLight: Automating Scene Lighting from a Single Target Image",
+    "description": "Recover editable native game-engine lights from a target rendering using a differentiable proxy.",
+    "authors": "Yunfan Zeng, Luyan Cao, Yiting Lin, Tuo Chen, Kai Yan, Pedro V. Sander, Kui Wu",
+    "year": 2026,
+    "publication": "arXiv v1, 8 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "design",
+      "test"
+    ],
+    "topics": [
+      "Engine-native lighting",
+      "Inverse rendering",
+      "Visual authoring QA"
+    ],
+    "url": "https://arxiv.org/abs/2612.12511v1",
+    "arxivId": "2612.12511",
+    "pdfUrl": "https://arxiv.org/pdf/2612.12511v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.12511v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.12511v1"
+      }
+    ],
+    "classification": "Authors test eight views of four in-production Unity scenes, both native-light ground truth and AI-edited targets. Mean light agreement .915 on known lights versus single GPT-6 Astra run .692 per view; generated targets have no ground-truth lights. Mean proxy capture 8.1s once/view and optimization 64s known or 92s generated; 30min agent cap and token/cost estimates are author conditions not general savings. Redrawn edges and sharp floor reflections cannot be matched by lights alone; known-view alignment without displacement reduces score .92 to .89. One game, fixed geometry and scene/view, no blinded artist preference or full game visual quality guarantee. No verified author source, scenes or images retrieved; no rendering, provider, tools or engine run.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.12511v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.12511v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0. Software, data, models, media and third-party asset rights are separate. See classification for specific method, validation and failure limits. Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-08726",
+    "title": "AIR: Agentic Inverse Rendering of Indoor Lighting and Materials",
+    "description": "An agent-plus-measurement workflow for estimating editable lights and materials in virtual rooms.",
+    "authors": "Chenyu Liu",
+    "year": 2026,
+    "publication": "arXiv v1, 5 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Lighting and materials",
+      "Agent tool design",
+      "Visual provenance"
+    ],
+    "url": "https://arxiv.org/abs/2612.08726v1",
+    "arxivId": "2612.08726",
+    "pdfUrl": "https://arxiv.org/pdf/2612.08726v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.08726v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned author method, experiment and limitations",
+        "url": "https://arxiv.org/html/2612.08726v1"
+      }
+    ],
+    "classification": "Author course project evaluates four synthetic rooms, 132 rendered views each, known mesh/camera, new-light PSNR 30.47 versus tool-free same agent 23.78 and numerical baseline 22.98; IRIS 8-bit versus FIPT HDR input, not homogeneous conditions. No real photographs evaluated. 37/54 metal facts supported; six inconclusive, eleven contradicted, two known wrong facts retained despite contradictory fit preferences. Peak room material fit ~31GB on author RTX A6000, offline. Pinned smoke_api.py uses real API with fake tool server, checks log strings and file presence, not physical/render correctness. MIT code, external scene and dependency rights independent; exact push CI empty. No actual rooms, photos, data, agents, keys, models, engines or API accessed/run.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "Ryu0523/AIR",
+          "license": {
+            "name": "MIT",
+            "status": "open-source",
+            "url": "https://github.com/Ryu0523/AIR/blob/4134f126c4749484532eb6572fe1798a7b5749b1/LICENSE"
+          },
+          "url": "https://github.com/Ryu0523/AIR"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://ryu0523.github.io/AIR/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.08726v1"
+        },
+        {
+          "label": "Versioned paper, method and limitations",
+          "url": "https://arxiv.org/html/2612.08726v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author project linked by paper or source",
+          "url": "https://ryu0523.github.io/AIR/"
+        },
+        {
+          "label": "Author repository exact commit",
+          "url": "https://github.com/Ryu0523/AIR/tree/4134f126c4749484532eb6572fe1798a7b5749b1"
+        },
+        {
+          "label": "Exact source license",
+          "url": "https://github.com/Ryu0523/AIR/blob/4134f126c4749484532eb6572fe1798a7b5749b1/LICENSE"
+        },
+        {
+          "label": "Pinned author README",
+          "url": "https://github.com/Ryu0523/AIR/blob/4134f126c4749484532eb6572fe1798a7b5749b1/README.md"
+        },
+        {
+          "label": "Pinned generic source or test",
+          "url": "https://github.com/Ryu0523/AIR/blob/4134f126c4749484532eb6572fe1798a7b5749b1/agent/tests/smoke_api.py"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights are separate. See classification for specific method, validation and failure limits. Author results and source review only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-25265",
+    "title": "View-Consistent 3D Material Editing with Physically Based Inverse Rendering",
+    "description": "Inverse-rendered PBR surface attributes for persistent editable material grouping.",
+    "authors": "Wen Cao, Zeyang Huang, Daniel Jönsson, Jonas Unger",
+    "year": 2026,
+    "publication": "arXiv v1, 15 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Material editing",
+      "PBR",
+      "Asset reconstruction"
+    ],
+    "url": "https://arxiv.org/abs/2612.25265v1",
+    "arxivId": "2612.25265",
+    "pdfUrl": "https://arxiv.org/pdf/2612.25265v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.25265v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.25265v1"
+      }
+    ],
+    "classification": "Authors estimate base color, metallicity and roughness on a shared UV mesh, precompute groups and then look up a clicked group. Across three prepared assets and 16 trials per scene, single-click held-out IoU 95.78–99.29%; author click-to-mask latency 1.56–1.72 ms excludes reconstruction/group preparation. Brush-seeded baseline on gnome/hot dog achieves 97.79/97.48 vs 97.03/95.78 for method, so not uniformly superior. Fixed calibrated static object/lighting, ambiguities, fixed geometry, grouping may merge or split material and cause unintended distant edits; opaque isotropic only. No official implementation found; supplemental web demo author-described, not verified/run.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.25265v1"
+        },
+        {
+          "label": "Versioned paper method, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.25265v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights separate. Author results only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-21794",
+    "title": "CelVec: Generating Vector Illustrations with Coupled Strokes and Regions",
+    "description": "Coupled line and fill vector structures for editable 2D artwork.",
+    "authors": "Xingyue Lin, Shuai Peng, Linchuan Gan, Jin Jiang, Liangcai Gao",
+    "year": 2026,
+    "publication": "arXiv v1, 14 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Vector assets",
+      "Editable artwork",
+      "Structural constraints"
+    ],
+    "url": "https://arxiv.org/abs/2612.21794v1",
+    "arxivId": "2612.21794",
+    "pdfUrl": "https://arxiv.org/pdf/2612.21794v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.21794v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.21794v1"
+      }
+    ],
+    "classification": "Authors link curves by shared contour, endpoint binding and containment, optimizing via differentiable rendering. Test 128 text prompts (52 simple/76 complex) and 128 synthetic references (64/64), not game UI or artist workflow evaluation. At 64 paths complex-text SigLIP 15.13, self-intersection .03%; unbounded VTracer image fidelity stronger (649.4 paths), simple-image LayerVec at 128 paths SSIM .945 vs .912 for CelVec, so tradeoff rather than universal win. Disabling relationship modules yields seams/detached strokes/spill. Editing only qualitative; no official implementation verified or independent reproduction.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.21794v1"
+        },
+        {
+          "label": "Versioned paper method, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.21794v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY-SA 4.0. Software, data, models, media and third-party asset rights separate. Author results only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-12680",
+    "title": "GS-Filter: Neural Filtering for Anti-Aliased 3D Gaussian Splatting",
+    "description": "Screen-space residual filtering for Gaussian-splat scene rendering artifacts.",
+    "authors": "Dongwei Ye, Letian Huang, Yanwen Guo, yuanqi Li, Jie Guo",
+    "year": 2026,
+    "publication": "arXiv v1, 8 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "runtime",
+    "roles": [
+      "runtime",
+      "model"
+    ],
+    "topics": [
+      "Gaussian splatting",
+      "Antialiasing",
+      "Scene rendering"
+    ],
+    "url": "https://arxiv.org/abs/2612.12680v1",
+    "arxivId": "2612.12680",
+    "pdfUrl": "https://arxiv.org/pdf/2612.12680v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.12680v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.12680v1"
+      }
+    ],
+    "classification": "Author U-Net uses depth/anisotropy entropy to target needle artifacts; >100 synthetic Blender scenes for training, eight test scenes weighted by image instead of equal scene. RTX4090 neural step 1.507/2.949 ms at 800×800/1920×1080, total added overhead 1.55/3.09 ms including auxiliary maps, not total rendering or game frame time. Some LPIPS regressions (3DGS drum .265→.271); real scenes use upsampled approximate closeup references, not actual captured truth. Poor reconstructions unrecoverable and no explicit cross-view constraint. No verified author code release or independent execution.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.12680v1"
+        },
+        {
+          "label": "Versioned paper method, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.12680v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights separate. Author results only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-15910",
+    "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+    "description": "Learning editable SVG layer and contour structure from raster inputs.",
+    "authors": "Mingrui Zhao, Pengkai Zhu, Sunil Hadap, Seungbae Bang",
+    "year": 2026,
+    "publication": "arXiv v1, 9 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "SVG generation",
+      "Layer structure",
+      "Asset editability"
+    ],
+    "url": "https://arxiv.org/abs/2612.15910v1",
+    "arxivId": "2612.15910",
+    "pdfUrl": "https://arxiv.org/pdf/2612.15910v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.15910v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.15910v1"
+      }
+    ],
+    "classification": "Author flow learns ordered contour occupancy and fragments, assembled into editable strokes/fills. Preprocessed SVG-Stack train1.3M/val69K/test3,740. Table1 metrics only valid outputs and per-metric eligible denominators, success separate; VTracer foreground IoU96.79 vs StruC95.91, fidelity not universally best. Fragment connection errors can generate major fill mistakes even when geometry preserved; optional graph cut lacks global optimum; morphing requires isomorphic shape topology. Author project lists code pending approval, no implementation released confirmed. Paper restrictive license, no assets/models/data or run.",
+    "access": {
+      "codeStatus": "not-released",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://mingrui-zhao.github.io/StruC/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.15910v1"
+        },
+        {
+          "label": "Versioned paper method, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.15910v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        },
+        {
+          "label": "Author project linked by paper or source",
+          "url": "https://mingrui-zhao.github.io/StruC/"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY-NC-ND 4.0. Software, data, models, media and third-party asset rights separate. Author results only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-20533",
+    "title": "VoxWeave: Watertight Mesh Reconstruction via Differentiable Parametric Surfaces",
+    "description": "Rule-stitched voxel Bézier surfaces for watertight asset reconstruction.",
+    "authors": "Dongdong Bai, Tiantian Liu, Junyu Liu, Jupeng Luo, Chang Liu, Tianyu Huang",
+    "year": 2026,
+    "publication": "arXiv v1, 13 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model"
+    ],
+    "topics": [
+      "Mesh reconstruction",
+      "Watertight topology",
+      "Asset validation"
+    ],
+    "url": "https://arxiv.org/abs/2612.20533v1",
+    "arxivId": "2612.20533",
+    "pdfUrl": "https://arxiv.org/pdf/2612.20533v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.20533v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.20533v1"
+      }
+    ],
+    "classification": "Authors construct voxel scaffold with NeRF, rule-based conversion to connected patches then optimize control points/texture. 7 synthetic objects with 100 training/validation/test views each and 3 selected Myles depth-only objects; not large real-world game assets. Author RTX3080 table4 4.42 min training, modified baseline ExMesh*15.36 min; hardware and tasks limited. Watertight output not proof of appearance/physics correctness; sensitivity to hyperparameters, cannot natively handle open/unbounded scenes; unlit appearance not full PBR. No official implementation found; no assets, data or execution.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.20533v1"
+        },
+        {
+          "label": "Versioned paper method, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.20533v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights separate. Author results only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-30011",
+    "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
+    "description": "Selective 4D Gaussian appearance capacity gated by sampled rendering improvements.",
+    "authors": "Guoxi Huang, Ge Gao, Zipeng Qi, Haoran Wang, Zeke Xie, Nantheera Anantrasirichai",
+    "year": 2026,
+    "publication": "arXiv v2, 28 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "runtime",
+    "roles": [
+      "runtime",
+      "model"
+    ],
+    "topics": [
+      "4D Gaussian",
+      "Dynamic rendering",
+      "Capacity verification"
+    ],
+    "url": "https://arxiv.org/abs/2612.30011v2",
+    "arxivId": "2612.30011",
+    "pdfUrl": "https://arxiv.org/pdf/2612.30011v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.30011v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.30011v2"
+      }
+    ],
+    "classification": "Author v2 N3DV matched7k iterations/backbone +0.86dB, 6.4% non-DC rows active, 4.8× smaller,3387 FPS; renderer-only, not game FPS. README newer 3422 FPS separate, no parity assumption. Two disjoint observation verification sets not whole scene or motion geometry oracle; D-NeRF monocular floating artifacts despite lower loss. Source has optional skip verification and several gate modes, CPU rollback test checks parameter/optimizer state, not rendering parity. Exact CI none returned; Dec26 Apache2 source, v1 separate, external rasterizer/data/weights terms separate; no model/data/media or execution.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "BinCVER/Flash4DGS",
+          "license": {
+            "name": "Apache-2.0",
+            "status": "open-source",
+            "url": "https://github.com/BinCVER/Flash4DGS/blob/2e8404a71f305029bb67240d541107ef3fcdf8d4/LICENSE"
+          },
+          "url": "https://github.com/BinCVER/Flash4DGS"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://bincver.github.io/Flash4DGS/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.30011v2"
+        },
+        {
+          "label": "Versioned paper method, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.30011v2"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author project linked by paper or source",
+          "url": "https://bincver.github.io/Flash4DGS/"
+        },
+        {
+          "label": "Pinned implementation source",
+          "url": "https://github.com/BinCVER/Flash4DGS/tree/2e8404a71f305029bb67240d541107ef3fcdf8d4"
+        },
+        {
+          "label": "Pinned code license",
+          "url": "https://github.com/BinCVER/Flash4DGS/blob/2e8404a71f305029bb67240d541107ef3fcdf8d4/LICENSE"
+        },
+        {
+          "label": "Pinned author documentation",
+          "url": "https://github.com/BinCVER/Flash4DGS/blob/2e8404a71f305029bb67240d541107ef3fcdf8d4/README.md"
+        },
+        {
+          "label": "Pinned flash4dgs/growth/appearance_allocator.py",
+          "url": "https://github.com/BinCVER/Flash4DGS/blob/2e8404a71f305029bb67240d541107ef3fcdf8d4/flash4dgs/growth/appearance_allocator.py"
+        },
+        {
+          "label": "Pinned tests/test_allocator_commit_rollback.py",
+          "url": "https://github.com/BinCVER/Flash4DGS/blob/2e8404a71f305029bb67240d541107ef3fcdf8d4/tests/test_allocator_commit_rollback.py"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights separate. Author results only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-31944",
+    "title": "StrandLift: Real-Time Hair Simulation with Sparse Neural Prediction and Contact Correction",
+    "description": "Sparse recurrent hair dynamics with persistent collision correction.",
+    "authors": "Mohamad Mohebifar",
+    "year": 2026,
+    "publication": "arXiv v1, 19 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "runtime",
+    "roles": [
+      "runtime",
+      "model"
+    ],
+    "topics": [
+      "Hair simulation",
+      "Contact correction",
+      "Animation runtime"
+    ],
+    "url": "https://arxiv.org/abs/2612.31944v1",
+    "arxivId": "2612.31944",
+    "pdfUrl": "https://arxiv.org/pdf/2612.31944v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.31944v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.31944v1"
+      }
+    ],
+    "classification": "Author paper 120k strands, 8 prediction sites; two characters/two rapid motions, full combined change 2 deep crossings and26.80mm mean rod reference error at1252 updates/s RTX4090, dense output not game rendering; motion travel83.3% reference vs87% before. Public release exact f0be605 distinct procedural checkpoint and benchmark 4 clips/60 steps, default ears988 updates/s, 10.20mm, zero >4mm sampled points on same 6.25mm solver grid, not proof zero segment crossings; timing repeats not independent motions, reference shares field. Source CPU artifact checks/GPU conditional, no exact push run returned; separate release Apache2 source and author claims own procedural weights, paper models/characters not released. No model/data/media/native execution.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "mohebifar/strand-lift",
+          "license": {
+            "name": "Apache-2.0",
+            "status": "open-source",
+            "url": "https://github.com/mohebifar/strand-lift/blob/f0be6052a6ff749fcd78a844ed4bd960e7d299de/LICENSE"
+          },
+          "url": "https://github.com/mohebifar/strand-lift"
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.31944v1"
+        },
+        {
+          "label": "Versioned paper method, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.31944v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Pinned implementation source",
+          "url": "https://github.com/mohebifar/strand-lift/tree/f0be6052a6ff749fcd78a844ed4bd960e7d299de"
+        },
+        {
+          "label": "Pinned code license",
+          "url": "https://github.com/mohebifar/strand-lift/blob/f0be6052a6ff749fcd78a844ed4bd960e7d299de/LICENSE"
+        },
+        {
+          "label": "Pinned author documentation",
+          "url": "https://github.com/mohebifar/strand-lift/blob/f0be6052a6ff749fcd78a844ed4bd960e7d299de/README.md"
+        },
+        {
+          "label": "Pinned docs/licenses.md",
+          "url": "https://github.com/mohebifar/strand-lift/blob/f0be6052a6ff749fcd78a844ed4bd960e7d299de/docs/licenses.md"
+        },
+        {
+          "label": "Pinned docs/benchmark.md",
+          "url": "https://github.com/mohebifar/strand-lift/blob/f0be6052a6ff749fcd78a844ed4bd960e7d299de/docs/benchmark.md"
+        },
+        {
+          "label": "Pinned tests/test_release.py",
+          "url": "https://github.com/mohebifar/strand-lift/blob/f0be6052a6ff749fcd78a844ed4bd960e7d299de/tests/test_release.py"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights separate. Author results only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-33031",
+    "title": "BVHMesh: Face-First Mesh Generation on a Bounding Volume Hierarchy",
+    "description": "Face-first artist mesh generation and constrained half-edge stitching.",
+    "authors": "Si-Tong Wei, Ran Dan, Enyu Luo, Yinghao Xu, Baoquan Chen, Peng-Shuai Wang",
+    "year": 2026,
+    "publication": "arXiv v1, 20 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "Mesh generation",
+      "Topology constraints",
+      "Asset QA"
+    ],
+    "url": "https://arxiv.org/abs/2612.33031v1",
+    "arxivId": "2612.33031",
+    "pdfUrl": "https://arxiv.org/pdf/2612.33031v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.33031v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.33031v1"
+      }
+    ],
+    "classification": "Author point-cloud generation on Toys4K non-manifold edge ratio zero vs MeshFlow11.50%; RTX5090 batch1 around15s full input-to-mesh in tested >10k face range, not rendering. 200 ground-truth perturbed soups ablation matching precision/recall distinct from generated meshes. Source quality evaluator optionally restricts common-output IDs and skips exact self-intersection for large meshes; absent evaluation not zero defects. Topology constraints do not prove watertightness, rig suitability or visual correctness. Official MIT code, third-party implementations and weights/data rights separate; no exact push CI returned; no runtime/model/data/asset/media.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "sig-pku/BvhMesh",
+          "license": {
+            "name": "MIT",
+            "status": "open-source",
+            "url": "https://github.com/sig-pku/BvhMesh/blob/34c8de5e15c702060032aa3637daa00f9adcbac9/LICENSE"
+          },
+          "url": "https://github.com/sig-pku/BvhMesh"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://bvhmesh.pages.dev/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.33031v1"
+        },
+        {
+          "label": "Versioned paper method, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.33031v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author project linked by paper or source",
+          "url": "https://bvhmesh.pages.dev/"
+        },
+        {
+          "label": "Pinned implementation source",
+          "url": "https://github.com/sig-pku/BvhMesh/tree/34c8de5e15c702060032aa3637daa00f9adcbac9"
+        },
+        {
+          "label": "Pinned code license",
+          "url": "https://github.com/sig-pku/BvhMesh/blob/34c8de5e15c702060032aa3637daa00f9adcbac9/LICENSE"
+        },
+        {
+          "label": "Pinned author documentation",
+          "url": "https://github.com/sig-pku/BvhMesh/blob/34c8de5e15c702060032aa3637daa00f9adcbac9/README.md"
+        },
+        {
+          "label": "Pinned octbvh/utils/edge_utils.py",
+          "url": "https://github.com/sig-pku/BvhMesh/blob/34c8de5e15c702060032aa3637daa00f9adcbac9/octbvh/utils/edge_utils.py"
+        },
+        {
+          "label": "Pinned tools/evaluate_mesh_quality.py",
+          "url": "https://github.com/sig-pku/BvhMesh/blob/34c8de5e15c702060032aa3637daa00f9adcbac9/tools/evaluate_mesh_quality.py"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights separate. Author results only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-32745",
+    "title": "GaugeLock-GS: Certifying and Pricing Geometric Tolerances in Gaussian Splatting",
+    "description": "Persistent geometric anchor constraints for assessing reconstructed scene drift.",
+    "authors": "Fariborz Taherkhani",
+    "year": 2026,
+    "publication": "arXiv v1, 16 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "model"
+    ],
+    "topics": [
+      "Gaussian reconstruction",
+      "Geometric tolerance",
+      "QA"
+    ],
+    "url": "https://arxiv.org/abs/2612.32745v1",
+    "arxivId": "2612.32745",
+    "pdfUrl": "https://arxiv.org/pdf/2612.32745v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.32745v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.32745v1"
+      }
+    ],
+    "classification": "Author 7 DTU scenes40k steps: free geometry +0.65dB but center support error+75%, extracted mesh+22%;0.10mm tolerance recovers12% gain at2% support cost. Certificate applies frozen normals and tangent planes of anchors, not actual true world surface; bad anchors retained. Tanks/Temples locked recall12.3%, precision50.6%; Mip-NeRF360 all-view COLMAP is transductive, not strict NVS, Courthouse validation fail, Kitchen/Caterpillar incomplete. MIT own code runner CPU tests verify path/split/no writes dry-run, not GPU reconstruction; backend and data terms separate, exact push CI none returned; no model/data/assets/scene downloads or execution.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "Ulteraa/GaugeLock-GS",
+          "license": {
+            "name": "MIT",
+            "status": "open-source",
+            "url": "https://github.com/Ulteraa/GaugeLock-GS/blob/87447ce1a740eb8feefbd62d3c6a978e3869c74a/LICENSE"
+          },
+          "url": "https://github.com/Ulteraa/GaugeLock-GS"
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.32745v1"
+        },
+        {
+          "label": "Versioned paper method, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.32745v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Pinned implementation source",
+          "url": "https://github.com/Ulteraa/GaugeLock-GS/tree/87447ce1a740eb8feefbd62d3c6a978e3869c74a"
+        },
+        {
+          "label": "Pinned code license",
+          "url": "https://github.com/Ulteraa/GaugeLock-GS/blob/87447ce1a740eb8feefbd62d3c6a978e3869c74a/LICENSE"
+        },
+        {
+          "label": "Pinned author documentation",
+          "url": "https://github.com/Ulteraa/GaugeLock-GS/blob/87447ce1a740eb8feefbd62d3c6a978e3869c74a/README.md"
+        },
+        {
+          "label": "Pinned code/common/gaugelock/bounded.py",
+          "url": "https://github.com/Ulteraa/GaugeLock-GS/blob/87447ce1a740eb8feefbd62d3c6a978e3869c74a/code/common/gaugelock/bounded.py"
+        },
+        {
+          "label": "Pinned code/tests/test_shared_runner.py",
+          "url": "https://github.com/Ulteraa/GaugeLock-GS/blob/87447ce1a740eb8feefbd62d3c6a978e3869c74a/code/tests/test_shared_runner.py"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights separate. Author results only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-17004",
+    "title": "RSIGames-Play: A Receipt-Grounded Framework for Cross-Episode Game Learning, Execution Contracts, and Reproducibility Boundaries",
+    "description": "Receipt-backed action execution and cross-episode learning with matched evidence.",
+    "authors": "Lin Wang, YiJun Jiang, JunYe Chen, Yan Mo, YeYu Su, Shuaiqi Cheng, Zhidian Yuan, ChiHeng Xu",
+    "year": 2026,
+    "publication": "arXiv v1, 10 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "play",
+      "runtime"
+    ],
+    "topics": [
+      "Execution receipts",
+      "Game agents",
+      "Paired evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2612.17004v1",
+    "arxivId": "2612.17004",
+    "pdfUrl": "https://arxiv.org/pdf/2612.17004v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.17004v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.17004v1"
+      }
+    ],
+    "classification": "Author adapter observe/act, revision/session/expiry and persistent intent before dispatch; unresolved effects unknown, paired rule proposals require matched completed receipts. Author CAIRNFALL 28/30 sealed starts and62 archive episodes/1050 native steps replay, not independently run; LavaGap 53 held-out seeds/14 layouts matches adapter's prior effect labels, not novel discovery. One matched recorded hash does not establish hidden-state/RNG equality, one pair not stochastic causality. Exact paper commit100e0b99 CI47464208551 two jobs green scoring/replay/contract tests, not new model trials. Apache2 framework, third-party game content excluded; no game/native/media/data/provider execution or access.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "Coolnextai/RSIGames-Play",
+          "license": {
+            "name": "Apache-2.0",
+            "status": "open-source",
+            "url": "https://github.com/Coolnextai/RSIGames-Play/blob/100e0b99ece64b7daf2cd39513a0b04aa289bbc8/LICENSE"
+          },
+          "url": "https://github.com/Coolnextai/RSIGames-Play"
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.17004v1"
+        },
+        {
+          "label": "Versioned paper method, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.17004v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Pinned original source",
+          "url": "https://github.com/Coolnextai/RSIGames-Play/tree/100e0b99ece64b7daf2cd39513a0b04aa289bbc8"
+        },
+        {
+          "label": "Pinned code license",
+          "url": "https://github.com/Coolnextai/RSIGames-Play/blob/100e0b99ece64b7daf2cd39513a0b04aa289bbc8/LICENSE"
+        },
+        {
+          "label": "Pinned author documentation",
+          "url": "https://github.com/Coolnextai/RSIGames-Play/blob/100e0b99ece64b7daf2cd39513a0b04aa289bbc8/README.md"
+        },
+        {
+          "label": "Pinned runtime/environment.py",
+          "url": "https://github.com/Coolnextai/RSIGames-Play/blob/100e0b99ece64b7daf2cd39513a0b04aa289bbc8/runtime/environment.py"
+        },
+        {
+          "label": "Pinned learning/evaluation.py",
+          "url": "https://github.com/Coolnextai/RSIGames-Play/blob/100e0b99ece64b7daf2cd39513a0b04aa289bbc8/learning/evaluation.py"
+        },
+        {
+          "label": "Pinned tests/test_environment.py",
+          "url": "https://github.com/Coolnextai/RSIGames-Play/blob/100e0b99ece64b7daf2cd39513a0b04aa289bbc8/tests/test_environment.py"
+        },
+        {
+          "label": "Pinned tests/test_learning.py",
+          "url": "https://github.com/Coolnextai/RSIGames-Play/blob/100e0b99ece64b7daf2cd39513a0b04aa289bbc8/tests/test_learning.py"
+        },
+        {
+          "label": "Pinned .github/workflows/verify.yml",
+          "url": "https://github.com/Coolnextai/RSIGames-Play/blob/100e0b99ece64b7daf2cd39513a0b04aa289bbc8/.github/workflows/verify.yml"
+        },
+        {
+          "label": "Exact author CI (not independently run)",
+          "url": "https://github.com/Coolnextai/RSIGames-Play/actions/runs/47464208551"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights separate. Author results only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-17023",
+    "title": "RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence Boundaries",
+    "description": "Versioned game-agent scoring with executor-only controls and explicit evidence limits.",
+    "authors": "Lin Wang, YiJun Jiang, JunYe Chen, Yan Mo, YeYu Su, Shuaiqi Cheng, Zhidian Yuan, ChiHeng Xu",
+    "year": 2026,
+    "publication": "arXiv v1, 10 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "play"
+    ],
+    "topics": [
+      "Score recalculation",
+      "Game agent evaluation",
+      "Causal controls"
+    ],
+    "url": "https://arxiv.org/abs/2612.17023v1",
+    "arxivId": "2612.17023",
+    "pdfUrl": "https://arxiv.org/pdf/2612.17023v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.17023v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.17023v1"
+      }
+    ],
+    "classification": "Companion benchmark, distinct repository/evaluation study: author offline recomputed324 scores,9 learners,81 paired starts,63 improved; harmonic mean9.88→13.81. Post-hoc executor-only contrast attributes3.08 of3.94 gain to executor vs rule0.86 CI[-2.11,4.29], learner sign-flip p=.0625; no causal general self-learning claim. Equal3-attempt short task both77/100. Author did not rerun batch or byte-verify recordings, potential provider drift. Generic scoring source reports missing as unscored, rejects duplicate/success outside budget; no exact push CI returned at pinned dc7ac3cc. Apache2 own code, CC BY4 own docs/data, third-party game visuals/ROM/audio not licensed by project. No game/recordings/data/media/model execution or retrieval.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "Coolnextai/RSIGames-PlayBench",
+          "license": {
+            "name": "Apache-2.0",
+            "status": "open-source",
+            "url": "https://github.com/Coolnextai/RSIGames-PlayBench/blob/dc7ac3cc35287b686eed467d77c6e958043ed73c/LICENSE"
+          },
+          "url": "https://github.com/Coolnextai/RSIGames-PlayBench"
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.17023v1"
+        },
+        {
+          "label": "Versioned paper method, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.17023v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Pinned original source",
+          "url": "https://github.com/Coolnextai/RSIGames-PlayBench/tree/dc7ac3cc35287b686eed467d77c6e958043ed73c"
+        },
+        {
+          "label": "Pinned code license",
+          "url": "https://github.com/Coolnextai/RSIGames-PlayBench/blob/dc7ac3cc35287b686eed467d77c6e958043ed73c/LICENSE"
+        },
+        {
+          "label": "Pinned author documentation",
+          "url": "https://github.com/Coolnextai/RSIGames-PlayBench/blob/dc7ac3cc35287b686eed467d77c6e958043ed73c/README.md"
+        },
+        {
+          "label": "Pinned tools/generic_score.py",
+          "url": "https://github.com/Coolnextai/RSIGames-PlayBench/blob/dc7ac3cc35287b686eed467d77c6e958043ed73c/tools/generic_score.py"
+        },
+        {
+          "label": "Pinned tools/tests/test_scoring.py",
+          "url": "https://github.com/Coolnextai/RSIGames-PlayBench/blob/dc7ac3cc35287b686eed467d77c6e958043ed73c/tools/tests/test_scoring.py"
+        },
+        {
+          "label": "Pinned docs/methodology.md",
+          "url": "https://github.com/Coolnextai/RSIGames-PlayBench/blob/dc7ac3cc35287b686eed467d77c6e958043ed73c/docs/methodology.md"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights separate. Author results only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-28679",
+    "title": "The Non-Player Character Bank",
+    "description": "Structured dialogue-state and persistence evaluation for fictional game characters.",
+    "authors": "Xiao Zhang, Qianru Meng, Huiyuan Lai",
+    "year": 2026,
+    "publication": "arXiv v1, 17 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "design"
+    ],
+    "topics": [
+      "NPC dialogue",
+      "State consistency",
+      "Persistence evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2612.28679v1",
+    "arxivId": "2612.28679",
+    "pdfUrl": "https://arxiv.org/pdf/2612.28679v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.28679v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.28679v1"
+      }
+    ],
+    "classification": "Author dataset description20,655 cases/37 fictional NPCs/7 games/21 capabilities; 8 models complete2064 24-turn persistence episodes, boundary weakest, full context can reduce one character-consistency outcome; two top models tied within reported interval. Text-only English, supplied state not engine perception, memory retrieval, animation or complete NPC system. Source documentation acknowledges diverse copyright/quoted spans and aggregate case validity28 unpaid volunteers, no institutional review; no private data accessed. Linked site inaccessible directly, no official implementation verified, no game assets, dialogue dataset, provider/model or runtime acquired/run. Paper CC BY4 does not license third-party character material.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project or release description",
+          "url": "https://npcbank.org"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.28679v1"
+        },
+        {
+          "label": "Versioned paper method, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.28679v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "Author project or release description",
+          "url": "https://npcbank.org"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0. Software, data, models, media and third-party asset rights separate. Author results only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-04595",
+    "title": "A Game-Integrated On-Device Gaming Assistant",
+    "description": "On-device game onboarding assistant using developer-authored retrieval and selective state access.",
+    "authors": "Dominik Jeurissen, Ji-Eun Lee, Ram Rangan, Duygu Çakmak",
+    "year": 2026,
+    "publication": "arXiv v1, 2 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "design",
+    "roles": [
+      "design",
+      "test",
+      "runtime"
+    ],
+    "topics": [
+      "Game onboarding",
+      "State retrieval",
+      "Dialogue QA"
+    ],
+    "url": "https://arxiv.org/abs/2612.04595v1",
+    "arxivId": "2612.04595",
+    "pdfUrl": "https://arxiv.org/pdf/2612.04595v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.04595v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.04595v1"
+      }
+    ],
+    "classification": "Authors prototype turn-based Total War: Pharaoh, 336 questions =212 assistance (117 static/54 conversation/41 state) +124 guardrail. Qwen3-8B Q4_K_M, GPT-5 1–5 judge iteratively calibrated against human subset. Full assistance3.42, state2.32 ties semantic-only; weakest guardrail3.98 vs lexical4.26—more context induces plausible fabrication, not universal safety or player UX. Single proprietary game and turn-based portion, not player study/full gameplay or real-time latency. Author C++ integration project note exists, no official source verified; no commercial game/code/assets or model data/media/runtime accessed.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project or release description",
+          "url": "https://dominikjeurissen.com/projects/total-war-assistant/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.04595v1"
+        },
+        {
+          "label": "Versioned paper method, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.04595v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        },
+        {
+          "label": "Author project or release description",
+          "url": "https://dominikjeurissen.com/projects/total-war-assistant/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights separate. Author results only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-00888",
+    "title": "ArkBench: Can Agents Discover Synergy in Combinatorial Decision Spaces?",
+    "description": "Simulator-based evaluation separating strategic composition from final game progress.",
+    "authors": "Tianai Sheng, Liangyu Li, Ruijia Feng, Peijia Hou, Yihua Lu, Haoxiang Xu, Zherui Zhao",
+    "year": 2026,
+    "publication": "arXiv v1, 1 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "play"
+    ],
+    "topics": [
+      "Game agent evaluation",
+      "Composition metrics",
+      "Benchmark design"
+    ],
+    "url": "https://arxiv.org/abs/2612.00888v1",
+    "arxivId": "2612.00888",
+    "pdfUrl": "https://arxiv.org/pdf/2612.00888v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.00888v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.00888v1"
+      }
+    ],
+    "classification": "Author adapted community simulator with structured text observations—not vision or actual proprietary game; difficulty12,112 valid episodes (6×17 +2×5), pooled34 clears and1507 battles. Expert co-occurrence weights estimated from403 of446 last-battle records, sparse pairs zero and <2 eligible groups unscorable. Association not causal synergy; 43 of59 final-round objective failures had no breakthrough, so spatial proxy cannot replace completion. No author implementation verified; community simulator rights distinct and no games, game assets, human recordings or data accessed. No execution or real-world tactics.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.00888v1"
+        },
+        {
+          "label": "Versioned paper method, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.00888v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+        }
+      ],
+      "notes": [
+        "Paper terms: arXiv nonexclusive distribution. Software, data, models, media and third-party asset rights separate. Author results only; no independent reproduction."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2612-20963",
+    "title": "Dust: Small Open Models That Write 3D Assets as Code",
+    "description": "Structured editable 3D asset programs using a compact Blender-based language.",
+    "authors": "Thibault Neveu, Andrea Loy, Lucy Paureau, Maëlys Jusseaux, Glenn Avezoux, Fadwa Qorchi, July Rabot",
+    "year": 2026,
+    "publication": "arXiv v1, 13 December 2026",
+    "referenceType": "preprint",
+    "primaryRole": "build",
+    "roles": [
+      "build",
+      "model",
+      "test"
+    ],
+    "topics": [
+      "3D asset code",
+      "Asset validation",
+      "Model evaluation"
+    ],
+    "url": "https://arxiv.org/abs/2612.20963v1",
+    "arxivId": "2612.20963",
+    "pdfUrl": "https://arxiv.org/pdf/2612.20963v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2612.20963v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, experiments and limitations",
+        "url": "https://arxiv.org/html/2612.20963v1"
+      }
+    ],
+    "classification": "Author describes 116,151 programs across six datasets, 9B 3DCodeBench 99.5% build rate/rigid F1 .475 vs GPT6.2 Sol .537; build validity not geometry or material correctness. Single pass, wrong part attachment despite connectivity reward, in-distribution Sand3D-Bench, source-ID-only CAD decontamination, controlled studies one size. Official Sand3D language v1.7.0 exact9b1e7c related runtime only; author CI45351101292 bpy5.2 suite incl USD/IFC and fresh-process fixture determinism, not Dust training or generation evaluation. Apache2 library; author press CC BY-NC4 model weights, CC BY4 dataset with source licenses retained; no broad commercial model reuse. No weights, data, assets, generated code or runtime obtained/executed.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "materials",
+          "label": "Sandflow-ai/sand3d (supporting DSL/runtime)",
+          "license": {
+            "name": "Apache-2.0",
+            "status": "open-source",
+            "url": "https://github.com/Sandflow-ai/sand3d/blob/9b1e7c579788c2c41445a830764e47549ee5115f/LICENSE"
+          },
+          "url": "https://github.com/Sandflow-ai/sand3d"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project or release description",
+          "url": "https://sandflow.ai/press/dust-9b/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2026-12-31",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2612.20963v1"
+        },
+        {
+          "label": "Versioned paper method, experiments and limitations",
+          "url": "https://arxiv.org/html/2612.20963v1"
+        },
+        {
+          "label": "Paper license boundary",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "label": "Author project or release description",
+          "url": "https://sandflow.ai/press/dust-9b/"
+        },
+        {
+          "label": "Pinned original source",
+          "url": "https://github.com/Sandflow-ai/sand3d/tree/9b1e7c579788c2c41445a830764e47549ee5115f"
+        },
+        {
+          "label": "Pinned code license",
+          "url": "https://github.com/Sandflow-ai/sand3d/blob/9b1e7c579788c2c41445a830764e47549ee5115f/LICENSE"
+        },
+        {
+          "label": "Pinned author documentation",
+          "url": "https://github.com/Sandflow-ai/sand3d/blob/9b1e7c579788c2c41445a830764e47549ee5115f/README.md"
+        },
+        {
+          "label": "Pinned tests/test_determinism.py",
+          "url": "https://github.com/Sandflow-ai/sand3d/blob/9b1e7c579788c2c41445a830764e47549ee5115f/tests/test_determinism.py"
+        },
+        {
+          "label": "Pinned tests/test_export_usd.py",
+          "url": "https://github.com/Sandflow-ai/sand3d/blob/9b1e7c579788c2c41445a830764e47549ee5115f/tests/test_export_usd.py"
+        },
+        {
+          "label": "Pinned .github/workflows/tests.yml",
+          "url": "https://github.com/Sandflow-ai/sand3d/blob/9b1e7c579788c2c41445a830764e47549ee5115f/.github/workflows/tests.yml"
+        },
+        {
+          "label": "Exact author CI (not independently run)",
+          "url": "https://github.com/Sandflow-ai/sand3d/actions/runs/45351101292"
+        }
+      ],
+      "notes": [
+        "Paper terms: CC BY 4.0. Software, data, models, media and third-party asset rights separate. Author results only; no independent reproduction."
+      ]
+    }
   }
 ]

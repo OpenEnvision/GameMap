@@ -4407,5 +4407,101 @@
   "resource:stylized-2d-to-3d-fbx-awen": {
     "summary": "程序化 Blender FBX 工作流，空白场景重导与外链贴图检查。",
     "detail": "固定 verify_fbx_qc.py 拒绝空 FBX 目录，每文件空白 factory scene 重导、计网格/面/边界、检查 FILE 图片路径并渲染固定影棚；已引用外链缺失最终报错。zero missing 不证明期望贴图存在、UV/PBR 语义、视觉一致、动画或跨引擎可用。可选 HDRI 缺失回退环境，第三方贴图及原画权利独立。作者另述可选视觉/API 步骤，未验证端到端离线。精确 push CI 空；示例为作者声明。MIT 代码，未访问模型、纹理、参考画、FBX、Blender 或 AI 服务。"
+  },
+  "resource:platelet-corasan": {
+    "summary": "文本编写的程序化像素资产与多视角、姿态审阅。",
+    "detail": "作者用 Blood、CPU 栅格化及短文本规格生成一致风格 sprite 并导出。精确 build 52066470231 四平台 build、四 try、same-pixels 比对与 release 成功。workflow 对生成 PNG 文件字节取哈希并比较 Linux x64/arm64、macOS ARM、Windows x64 清单，证据仅 fixture 输出，非任意资产或艺术正确性。内存预算仅 Linux 跑；固定 Blood 版本不支持 Intel Mac。作者声明程序、style、example MIT，输入图片权利另计。未安装、取得示例、媒体或执行原生/生成图。"
+  },
+  "resource:godot-vfx-remix-948245132": {
+    "summary": "模块化视觉特效组合及 Three.js/GLSL 到 Godot 转换参考。",
+    "detail": "固定 test-composer.mjs 断言时间轴抽样矩阵有限、实例数界限、shader preamble 位置和撤销重做。进程内测试用索引模块及抽样 tick，非视觉渲染/引擎等价；本次未运行。精确 workflow 51412956246 总体失败，静态 build 成功后 Pages setup 失败、deploy 跳过。package 1.0.0 有 Godot/motion parity 测试入口，并非该 CI 已验。编译器 Apache-2.0，第三方库为 MIT 和 Vision PCG 资产条款，后者禁止单独或收费素材包转售，非统一 Apache。未取资产、浏览器渲染、MCP 或原生运行。"
+  },
+  "resource:ue2unity-richenberg": {
+    "summary": "授权 Unreal 到 Unity 工程的跨引擎资产转换及对比工作流。",
+    "detail": "固定 scan.py 列 asset registry 和选定类 tag；export.py 增量哈希仅 .uasset，缺文件空值，非完整依赖来源或输出保真。作者 roadmap 报 16 骨架、动画与 root motion；curve 仅名称、多段 montage 仅首段、材质/场景/LOD 验证不完整。作者对比台同机位图与像素差，不证明 shader、动画或运行一致。精确头 push CI 空。MIT 工具不覆盖专有 UE/Unity 代码或商店/Epic 资产，仅转换其自身权利准许目标引擎的授权素材。未取或运行引擎、专有工程、资产包、原生程序、媒体。"
+  },
+  "resource:virtual-engine-vatansevdimeren": {
+    "summary": "Windows C++20 DirectX11 面向代理引擎及状态、视觉 QA 检查。",
+    "detail": "作者称每 preset 112 CTests 及视觉/快照 smoke；精确 52598230935 Windows MSVC 四 preset CTest 步骤通过。workflow 三 demo module 重复 PNG 零阈值比对、视觉 smoke 仅 release 条件执行，其余跳过。120 tick 4 帧加单 bot smoke；作者 fixture 相等非全面确定性、渲染正确或真人通关。Windows/DX11 宿主，可信编译代码非独立沙箱。MIT 主源，未安装依赖、取 demo 资产、运行原生、多人服务、音频或模型。"
+  },
+  "resource:textura-fabian-becker": {
+    "summary": "有 seed 的程序化 PBR 材质程序，支持纹理通道及 Godot 导出。",
+    "detail": "固定 Cargo v1.3.0 及独立 MIT/Apache 许可文件。精确 CI 52843124571 lint 与 Win/macOS/Linux cargo test 成功；release 52843162542 各目标 build/publish 通过，但 host test 仅 Linux；registry 发布成功。精确 CI 未跑 Godot。固定 godot_smoke.gd 校验 256 像素纹理、ORM 材质与 GLB 导入；仅至少一个有效 surface 即成功，其他缺失/异常 surface 与材质视觉正确性未保证。CPU 渲染与导出非 GPU 一致或完整场景验收。未运行引擎、取网格 fixture、纹理、模型、包、API 或 MCP。"
+  },
+  "resource:matforge-mcp-poogni": {
+    "summary": "面向代理的 Material Maker 节点图编写及 PBR 纹理检查。",
+    "detail": "固定 server 有 typed MCP 调用及纯色输出警告；bridge_client 复制桥文件到选定 checkout、import 子进程未检查返回状态，并在日志目录保留/清理 autosave。离屏 1x1 窗口仍需实际 Godot GPU compute renderer，非真正无头或沙箱。loopback 非安全保证，宿主路径需用户控制。作者只测 Win10/11，Linux/macOS 未测，精确头 push CI 空。MIT wrapper 与上游 Material Maker 权利独立；不建议直接安装，未取模型、材质、预览或调用 MCP/服务。"
+  },
+  "resource:krita-mcp-animator-keemyhas": {
+    "summary": "面向 Krita 图层绘制、帧动画与 sprite 合成的 typed bridge。",
+    "detail": "固定 v1.5.5 package，作者 CI 50494112364 Node20/22 smoke+syntax 两组通过。实际 safety-and-tools 测试使用 mock HTTP bridge，合成 checkpoint/history/validate 成功响应，非实机 Krita 重开工程、像素保真或权限隔离证明。golden shot 独立脚本未被 CI 调用。Krita 宿主及可选媒体导出依赖条款独立；本地控制会有副作用须可信工程/授权。MIT wrapper，素材媒体权利另计。未运行 Krita、配置宿主插件、访问本地文件/服务、生成音视频、模型或 MCP。"
+  },
+  "resource:ropix-assets-ropix-engine": {
+    "summary": "面向 Rust 的游戏资产导入与受限 glTF 资源校验库。",
+    "detail": "源码校验 glTF/GLB 几何、核心 PBR、骨骼动画通道及外部资源限额。作者精确 CI 47168968165 七任务全绿，包括 Linux/macOS/Windows 构建及默认/全功能测试；47168968108 依赖审计通过。源测试拒绝无效网格/URI、循环层级及超限；不证明解析器绝对安全或引擎视觉质量。只支持三角形，拒绝 morph 几何，非骨骼通道警告跳过，不支持 KTX2/Draco/材质扩展，样条播放由调用者负责。MPL-2.0 仅库源码，不覆盖专有 Ropix Engine 和第三方素材。"
+  },
+  "resource:3d-asset-inspector-phumwiwat": {
+    "summary": "按配置检查导入前网格、材质、变换及绑定元数据。",
+    "detail": "作者 CLI 检查几何、法线、UV、材质、预算、骨骼元数据，可选 Blender/FBX 转换器及 Khronos validator。精确 CI 48601124427 的 Python 3.10/3.12 测试通过；源码测试合成 cube/几何缺陷，不证明引擎导入或视觉正确。validator 缺失、超时、输出不可读进入 skipped；verdict 仅看 findings，所以 PASS 仍可跳过 FILE001。有损修复须目检，profile 阈值非平台认证。MIT 核心，外部 Blender/FBX2glTF 独立，未采用第三方游戏/模组资产。"
+  },
+  "resource:spriteproof-amaduescs": {
+    "summary": "二维精灵接地与锚点保留重导，具人工核查与图集校验。",
+    "detail": "作者 v0.3.0-rc.3 以 alpha 推接地点候选，排除故意腾空/不明接地；测试含负锚点及 1px 重导不一致。作者冻结最终120题：1.7B direction 三轮252/360、规则141/360；60 条无需编辑中6条误提案。35B hybrid 单轮109/120。题目由作者编写，植入位移，模型仅文字；12个抽样文件/图集校验含3个错误语义选择也通过，格式正确非选择正确。Godot 图形验证条件开启，该实验无引擎渲染；精确 push CI 未返回。原创源码/美术 MIT、外部测试素材 CC0 独立署名、输入权利另计。"
+  },
+  "resource:gameasset-flow-dxd99234": {
+    "summary": "本地 ComfyUI 编排与二维/三维游戏美术资产门禁。",
+    "detail": "作者 v0.4 提供道具、柔性角色、GLB LOD 工作流。CPU 源测试校验分辨率/alpha/边缘 halo 及合成 topology metadata；部分 3D UI 测试断言预置审计状态/非空文件，非重算几何或引擎质量。README 称457 CPU 测试，固定 VALIDATION_FINAL 历史报告本地/解包428/428；口径不同，无精确 push CI 返回。GPU 流程未独立复现。MIT 仅原创源码，Hunyuan3D-2.1 有地区/MAU/模型训练限制，其他权重/工具独立许可，不推荐笼统商用复用。未取得模型或示例素材。"
+  },
+  "resource:game-harness-haoyangsam": {
+    "summary": "Unity CLI/MCP 编辑器桥及显式验证状态的证据账本。",
+    "detail": "作者 v1.2.0 不嵌入 AI 调度；40 MCP 工具、37 编辑器动作、任务证据/快照/工作流。精确 CI 51950998139 Windows/Node22 语法模板与单元/文档通过；文档报告168测试，但当前版本未重跑真实 Unity E2E。历史0.9.1 Claude→Unity 13/13 EditMode 与 build 仅作者报告，非1.2.0 parity；首次远程 CI 因无 Unity/CRLF 假设失败后修复。缺 XML/平台不符不算验证；HMAC 非 OS 隔离或远程证明。安装、配置、自定义指令须明确项目授权；未确认 npm 发布或玩法评分。MIT 自有源码、Unity/Sculta 独立。"
+  },
+  "resource:playonce-chodingcoder": {
+    "summary": "真人录制浏览器游戏输入带，按帧回放并做回归断言。",
+    "detail": "浏览器 QA 录输入、seed、可选 watched state、抽样灰度缩略图。源码 compareCheckpoints 跳过缺失 recorded 帧，只要有匹配样本且无差异即可 same，16×9 灰度均差容差10；局部匹配非完整回放等价。作者精确 CI 48487621339 三任务 Ubuntu/Windows Node22/24 typecheck、tests 与故意失败示例门禁通过。回放载入当前源码及干净浏览器；不支持 worker/server 回复录制、touch/gamepad、嵌套 iframe 或实时时钟 CSS/动画。checkpoint 证据非修复证明或完整状态。MIT 源码；未访问 tape 或游戏录制，未运行。"
+  },
+  "resource:meshbudgeteer-modexter349": {
+    "summary": "静态道具网格/纹理简化，导出后重导核验。",
+    "detail": "作者 Blender worker 拒绝绑定/动画/morph与不支持几何，静态减面/纹理重采样，另存 GLB 后重导核验三角形存在及纹理尺寸上限。集成测试依赖安装 Blender：程序 sphere 实际减面、128×64→64×32 等比、源哈希/拒覆盖；精确 pin 无 push CI 返回，作者仅报告 Blender4.3.2。重导查非空拓扑/尺寸，非全UV/材质保真或GPU内存降低，复杂节点/导出 metadata 可变。MIT 工具，Blender 独立；未下载资产或执行。"
+  },
+  "resource:luau-playtest-nequs96": {
+    "summary": "数值游戏规则及脚本玩家策略的配对种子模拟。",
+    "detail": "Rust 嵌入 Luau 在 Roblox 外加载规则模块，相同seed前后比较，近似2×SE边际；>=8 seeds、非零变化超边际才 clear。源码测试3脚本玩家×7 seed=21行，1/4线程及3线程复用输出相等，错误字段拒绝，非任意模块确定性或置信保证。作者精确 CI 52655983362 三OS release测试/构建/示例通过。README含silent stand-ins、随机序列不同于Roblox、向量double、不评物理/UI/真人乐趣；模拟策略约束结论、复用可能共享状态、关闭内部检查配置非隔离。MIT核心，Luau/mlua独立，未运行程序或游戏。"
+  },
+  "resource:sceneguard-mcp-onions-x": {
+    "summary": "只读 Godot 编辑器/运行场景检查，检测 UI 遮挡、连线与节点路径。",
+    "detail": "Godot core 检测兄弟节点重叠、文本裁剪、点击遮挡、信号与节点路径；有界遍历及ignore metadata，零finding非完整UI正确。作者CI52764685888五任务全绿，Node路由/打包和4.3/4.4/4.5/4.8无头核心；运行日志4.5+测试，旧版本unsupported是有意限制非完整覆盖。合成PASS遮挡反例非真实用户试玩。loopback和浏览器Origin拒绝非本地认证/隔离，运行日志或有项目信息。MIT源码，未访问服务/日志或运行游戏。"
+  },
+  "resource:meshpilot-obj-preflight": {
+    "summary": "浏览器端静态资产分析和预算驱动几何简化。",
+    "detail": "作者v0.6.0检查OBJ/STL/glTF/GLB并简化/缩纹理。精确CI52766283961 Python/Node几何及离线包测试、WebGL/软件渲染smoke通过。合成测试含坏索引、非有限顶点、凹多边形三角化、面积/重复面；CLI不完整检查UV/法线/材质/自交/一般多边形面积。RGB预览近似，缺alpha/PBR/法线图且有上限；JPEG有损、拓扑限制减面，不保证绑定/视觉/GPU质量。MIT源码，未取或运行模型、截图、浏览器、二进制。"
+  },
+  "resource:tileforge-oncilla": {
+    "summary": "有界离线 tilemap 草图与确定性 PNG/JSON 导出。",
+    "detail": "作者网页编辑器两固定层、20原创16px tile、4–64网格及撤销/有界格式。精确CI51963601855仅Node模型和单文件产物build；可选真实浏览器 smoke源码核输入/图层/PNG透明度/touch/离线和非法导入保持项目，非该CI运行browser。作者未测第三方引擎/实体移动设备；导出合成图和自定义格式，非碰撞/逻辑/引擎互换保证。MIT源码，作者原创tile声明，输入权利另计；未取媒体/运行。"
+  },
+  "resource:gml-for-godot-trashbash": {
+    "summary": "Godot 的 GML 语言扩展及 GameMaker 项目导入器。",
+    "detail": "作者披露AI编写语言/导入器；文档报告导入兼容测试2371/2496、公开源项目64/82无脚本错误，非全游戏或可玩。精确CI52652172173 14绿（6平台build、4 Linux/macOS/Windows Godot4.4.1/4.8无头test、style/check/pack/release），Android/web build非原生试玩，作者称尚未在macOS玩游戏。导入器保留原工程并记缺失特性；benchmark核心代码非游戏帧性能。MIT自有源码，LiquidFun/Yoga/原GameMaker项目权益独立，未取游戏包、媒体、专有源码或运行。"
+  },
+  "resource:windtree-michalogene": {
+    "summary": "程序化关节树、风场动画及 GLB/参数配方导出。",
+    "detail": "作者alpha逐叶关节几何/风模拟；GPU smoke源码核关节长度、重复模拟、静风/阵风、有限值，导出测试通过下载UI，精确push CI未返回。作者仅Windows RTX4060笔电Chrome159全场景47–49FPS/CPU步6–9ms，报告Blender5.2/Godot4.7.2导入；非移动端/其他硬件或通用复现。风速示意，未校准真实树动力，允许枝叶穿插、烘焙动作不循环、树皮仅顶点色。MIT源码，作者CC0 Poly Haven纹理账本独立，未取GLB/纹理/实际资产或运行。"
+  },
+  "resource:artifactgen-nikhilverma": {
+    "summary": "程序化环境道具与PBR纹理，提供GLB及游戏引擎集成。",
+    "detail": "Rust依据seed/settings生成环境网格/贴图；源码测试核重复seed几何/LOD前缀、有限数值/索引及预算。精确CI52821252685四任务全绿含三OS单元/示例/Bevy和web build；Windows/macOS跳过job/playground测试，GPU专项默认ignored，非跨设备真实GPU或全场景性能。作者M3 Pro近景11–18FPS，细节岩石约10秒生成，AI照片评分非人评/实时生成。MIT自有代码、Infinigen移植BSD3须署名，比较照片版权归原作者。未取资产/媒体或执行原生/GPU。"
+  },
+  "resource:debrief-kafk3d": {
+    "summary": "Godot 游戏内试玩反馈记录与编辑器审阅队列。",
+    "detail": "作者插件记录标注帧、节点路径、可选watch state、近期输入/帧时，再跟踪审阅状态。CLI合成fixture测试show/log时间窗口、take/ask/fixed/重开及缺报错；fixed文字非修复/玩家复现证明，owner关闭是流程非权限隔离。作者仅macOS Godot4.7.2/4.8测试，精确push CI未返回。Compatibility无前几秒，4.7独立board打开退出偶发crash；release/headless默认静默。MIT core，OFL字体/CC0示例独立，report或敏感；未读实际报告/日志/截图或运行。"
+  },
+  "resource:hbridge-buap": {
+    "summary": "Blender/Houdini 几何、属性和USD往返桥。",
+    "detail": "作者v0.2.1 Windows Blender5.2/Houdini22.0.508称264检查；源程序网格往返allclose1e-5、更改拓扑测试要求UV，不是全部自定义属性/材质/渲染器保真。导出跳过不支持domain/内部属性，复杂程序材质跨渲染器差异；全render需Karma XPU/ABsRender。精确push CI无返回，未独立运行。loopback其他本地进程可发场景命令，非权限隔离。根MIT用于Houdini/独立工具，Blender插件GPL3-or-later另证；专有宿主/组件/资产独立许可。未取得或执行DCC、场景、资产、服务。"
+  },
+  "resource:b2d-bjarneo": {
+    "summary": "Blood 语言二维/三维游戏引擎及原生/WASM构建链。",
+    "detail": "作者早期引擎面向Linux/Windows/Android/browser，含无头测试指南与AI skill。精确CI52572717713单Ubuntu任务单元/集成、docs和非空WASM build过；非空二进制非浏览器试玩，无该次Windows/Android运行CI。合成刚体测试检查落地/质量/接触，非普遍物理正确。作者RTX2080 SUPER的20万crowd .7ms、百万移动对象3ms是组件负载，不证明全项目帧预算/全部硬件。MIT引擎自有源码、Box2D/Box3D/Vera独立署名；未取/运行示例、二进制、音视频或引擎。"
   }
 }

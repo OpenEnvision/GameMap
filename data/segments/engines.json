@@ -2558,5 +2558,415 @@
     ],
     "year": 2026,
     "verified": "2026-12-31"
+  },
+  {
+    "id": "virtual-engine-vatansevdimeren",
+    "name": "Virtual Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Windows C++20 DirectX 11 agent-oriented engine with state and visual QA checks.",
+    "detail": "Author calls 112 CTests per preset and a visual/snapshot smoke suite; exact 52598230935 Windows MSVC four presets succeeded with CTest steps. Actual workflow visual smoke and repeated PNG difference at threshold zero for three demo modules is conditional only on release; other presets skip. Checks four frames over 120 ticks and one bot smoke; author fixture equality is not comprehensive determinism, rendering correctness or human gameplay success. Host Windows/DX11 scope, compiled trusted code not independent sandbox. MIT source; no dependency installation, demo source assets, native application, multiplayer/service, audio or model run.",
+    "url": "https://github.com/vatansevdimeren/Virtual-Engine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/vatansevdimeren/Virtual-Engine/tree/82421045a8c315726b57e45ddbef38a74e0f3dde"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/vatansevdimeren/Virtual-Engine/blob/82421045a8c315726b57e45ddbef38a74e0f3dde/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/vatansevdimeren/Virtual-Engine/blob/82421045a8c315726b57e45ddbef38a74e0f3dde/README.md"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/vatansevdimeren/Virtual-Engine/blob/82421045a8c315726b57e45ddbef38a74e0f3dde/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/vatansevdimeren/Virtual-Engine/actions/runs/52598230935"
+      }
+    ],
+    "tags": [
+      "DirectX 11",
+      "Agent engine",
+      "Determinism QA"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "game-harness-haoyangsam",
+    "name": "Game Harness",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity CLI/MCP editor bridge and evidence ledger with explicit validation states.",
+    "detail": "Author v1.2.0 no embedded AI scheduler; 40 MCP tools, 37 editor actions, job evidence, snapshot and workflow. Exact CI 51950998139 green Windows/Node22 syntax/templates and unit/docs; docs report 168 tests, no current Unity end-to-end rerun. Historical 0.9.1 Claude→Unity 13/13 EditMode and build is author-reported, not v1.2.0 parity; first remote CI failed on no-Unity/CRLF assumptions, fixed and reran. Nil XML or mismatched platform is unverified; evidence HMAC is not OS isolation or remote attestation. Optional Unity installation/configuration/custom commands require explicit project authority; no npm release confirmed or gameplay scoring. MIT own source, Unity and Sculta separate.",
+    "url": "https://github.com/HaoyangSam/game-harness",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/HaoyangSam/game-harness/tree/baffd08359e5c21d131f16e7bfa841bc3f050637"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/README.md"
+      },
+      {
+        "label": "Pinned docs/verification.md",
+        "url": "https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/docs/verification.md"
+      },
+      {
+        "label": "Pinned lib/evidence.mjs",
+        "url": "https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/lib/evidence.mjs"
+      },
+      {
+        "label": "Pinned tests/evidence-jobs.test.mjs",
+        "url": "https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/tests/evidence-jobs.test.mjs"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/HaoyangSam/game-harness/actions/runs/51950998139"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Agent workflow",
+      "Evidence ledger"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "playonce-chodingcoder",
+    "name": "playonce",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Human-recorded browser game input tapes with frame replay and regression assertions.",
+    "detail": "Browser QA records inputs, seed, optional watched state and sampled grayscale screenshots; source compareCheckpoints ignores unmatched recorded frames and sets same after any positive matching sample, with 16×9 mean-difference tolerance 10, so partial match is not full replay identity. Author exact CI 48487621339 three jobs Node22/24 Ubuntu and Windows typecheck/tests and deliberate example failure gate. Uses current game source, fresh browser state; no worker/server reply replay, touch/gamepad, nested iframe or real-time CSS/animation clocks. Recorded checkpoints are evidence, not repair proof or complete deterministic state. MIT code; no tapes or game recordings accessed, no execution.",
+    "url": "https://github.com/chodingcoder/playonce",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/chodingcoder/playonce/tree/16875b6ce28cb6bc0469a64dffac50b19d1710df"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/README.md"
+      },
+      {
+        "label": "Pinned src/compare.js",
+        "url": "https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/src/compare.js"
+      },
+      {
+        "label": "Pinned src/replay.js",
+        "url": "https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/src/replay.js"
+      },
+      {
+        "label": "Pinned src/runtime.js",
+        "url": "https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/src/runtime.js"
+      },
+      {
+        "label": "Pinned test/unit.test.js",
+        "url": "https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/test/unit.test.js"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/chodingcoder/playonce/actions/runs/48487621339"
+      }
+    ],
+    "tags": [
+      "Browser QA",
+      "Input replay",
+      "Regression testing"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "luau-playtest-nequs96",
+    "name": "luau-playtest",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Seed-paired simulation of numerical game rules and scripted player strategies.",
+    "detail": "Rust/embedded Luau loads user rule modules outside Roblox, compares same seeds before/after using paired differences and approximate 2×SE margin, clear only with >=8 seeds and nonzero change beyond margin. Source tests 21 rows across three scripted players/7 seeds equality under 1/4 threads and 3 threads with reuse, wrong field errors, not arbitrary module determinism or confidence guarantee. Exact CI 52655983362 three OS author release test/build/example success. README silent stand-ins, random sequence differs from Roblox, vectors double precision, no physics/UI/human fun; simulator policy bounds conclusion, module reuse can share state, author internal-checks disabled config not safety isolation. MIT core/Luau/mlua separate, no program or game execution.",
+    "url": "https://github.com/nequs96/luau-playtest",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/nequs96/luau-playtest/tree/044992ddfa93f910a3bab61e3f910a677ca1e9e8"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/README.md"
+      },
+      {
+        "label": "Pinned src/stats.rs",
+        "url": "https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/src/stats.rs"
+      },
+      {
+        "label": "Pinned src/runs.rs",
+        "url": "https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/src/runs.rs"
+      },
+      {
+        "label": "Pinned tests/runs.rs",
+        "url": "https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/tests/runs.rs"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Pinned src/state.rs",
+        "url": "https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/src/state.rs"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/nequs96/luau-playtest/actions/runs/52655983362"
+      }
+    ],
+    "tags": [
+      "Simulation testing",
+      "Paired seeds",
+      "Game balance"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "gml-for-godot-trashbash",
+    "name": "GML for Godot",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "GML script language extension and GameMaker project importer for Godot.",
+    "detail": "Author AI-authored language/importer; docs report 2371/2496 imported compatibility tests and 64/82 public source projects no script error, not all games/playability. Exact CI52652172173 14 green jobs (six platform builds, four Linux/macOS/Windows headless test jobs on Godot4.4.1 and4.8, style/check/pack/release), Android/web build not native playtest; author says no macOS game play yet. Importer preserves source, records missing features; benchmark comparisons core code, not game frame performance. MIT own code, LiquidFun/Yoga and GameMaker project content independent; no game packages, media, native or proprietary code fetched or run.",
+    "url": "https://github.com/TrashBash/GML-for-Godot",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/TrashBash/GML-for-Godot/tree/c2bd0691613b25857bc333f5113dabb2f8b0281f"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/README.md"
+      },
+      {
+        "label": "Pinned project/addons/gml/importer/gm_missing.gd",
+        "url": "https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/project/addons/gml/importer/gm_missing.gd"
+      },
+      {
+        "label": "Pinned docs/coming-from-gamemaker.md",
+        "url": "https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/docs/coming-from-gamemaker.md"
+      },
+      {
+        "label": "Pinned project/benchmark/README.md",
+        "url": "https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/project/benchmark/README.md"
+      },
+      {
+        "label": "Pinned .github/workflows/build.yml",
+        "url": "https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/.github/workflows/build.yml"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/TrashBash/GML-for-Godot/actions/runs/52652172173"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "GameMaker migration",
+      "Compatibility"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "debrief-kafk3d",
+    "name": "Debrief",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "In-game Godot playtest report capture and an editor review queue.",
+    "detail": "Author plugin records marked frame, selected node paths, optional watched state and recent input/frame time, then tracks review statuses. Source CLI synthetic fixture tests show/log time window, take/ask/fixed/reopened status and missing report failure; fixed text does not independently prove successful correction or player reproduction, owner close is workflow convention not permission isolation. Godot author tested4.7.2/4.8 on macOS only; exact push CI none returned. Compatibility excludes preceding seconds, 4.7 can crash during quit with board open; release/headless silent by default. MIT core, OFL font/CC0 example distinct; report data may be sensitive, no actual reports/logs/screenshots accessed or runtime.",
+    "url": "https://github.com/kafk3d/debrief",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/kafk3d/debrief/tree/e0c63900d6f07379e6564d10f488c5d3011d1636"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/README.md"
+      },
+      {
+        "label": "Pinned addons/debrief/debrief.py",
+        "url": "https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/addons/debrief/debrief.py"
+      },
+      {
+        "label": "Pinned addons/debrief/README.md",
+        "url": "https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/addons/debrief/README.md"
+      },
+      {
+        "label": "Pinned addons/debrief/test/test.py",
+        "url": "https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/addons/debrief/test/test.py"
+      },
+      {
+        "label": "Pinned addons/debrief/test/test.gd",
+        "url": "https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/addons/debrief/test/test.gd"
+      }
+    ],
+    "tags": [
+      "Playtest reports",
+      "Godot",
+      "Review workflow"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "b2d-bjarneo",
+    "name": "b2d",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Blood-language 2D/3D game engine with native and WebAssembly build paths.",
+    "detail": "Author young engine exports Linux/Windows/Android/browser, with headless engine test guide and AI skill. Exact CI52572717713 one Ubuntu job unit/integration, docs and nonempty WASM compile pass; nonempty binary not browser gameplay; no Windows/Android runtime CI here. Source synthetic rigid body tests assert settling, mass and contact; not universal physics correctness. Author workload reports e.g.200k crowd .7ms RTX2080 SUPER, one million moving objects3ms; component benchmarks do not establish full project frame budget or all hardware. MIT own engine, bundled Box2D/Box3D and Vera font notices distinct. No engine examples, binary, audio/media or runtime acquired/run.",
+    "url": "https://github.com/bjarneo/b2d",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/bjarneo/b2d/tree/c4772f3dee1db2dfdf4aa21d332fc64280fed481"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/README.md"
+      },
+      {
+        "label": "Pinned docs/contributing.md",
+        "url": "https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/docs/contributing.md"
+      },
+      {
+        "label": "Pinned src/solid3_tests.blood",
+        "url": "https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/src/solid3_tests.blood"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Pinned NOTICE",
+        "url": "https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/NOTICE"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/bjarneo/b2d/actions/runs/52572717713"
+      }
+    ],
+    "tags": [
+      "Game engine",
+      "Blood language",
+      "Engine QA"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
   }
 ]

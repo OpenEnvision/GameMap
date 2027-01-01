@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1005 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1029 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -26,10 +26,10 @@
 ## 目录
 
 - [1. 编程智能体](#agents) — 26 项资源
-- [2. 引擎与创作工具 MCP](#engine-mcp) — 18 项资源
-- [3. 引擎与渲染](#engines) — 156 项资源
-- [4. 2D 美术与精灵](#2d) — 341 项资源
-- [5. 3D 资产与动画](#3d) — 232 项资源
+- [2. 引擎与创作工具 MCP](#engine-mcp) — 19 项资源
+- [3. 引擎与渲染](#engines) — 163 项资源
+- [4. 2D 美术与精灵](#2d) — 345 项资源
+- [5. 3D 资产与动画](#3d) — 244 项资源
 - [6. 音频与配音](#audio) — 40 项资源
 - [7. 游戏生成与设计](#production) — 165 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
@@ -295,6 +295,7 @@ Copilot 能生成代码改动、建议终端命令，并根据错误继续调整
 | [Biome libGDX MCP](https://github.com/german-krasnikov/biome-libgdx-mcp) · 2026 | 检查并编辑运行中的 libGDX 桌面游戏已注册 Scene2D 与三维对象。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [XUUnity MCP](https://github.com/FoxsterDev/xuunity-mcp) · 2026 | 面向编译、场景断言及测试证据的本地 Unity 编辑器验证桥。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 | [Godot Agent Kit](https://github.com/Godot4-Addons/godot-agent-kit) · 2026 | 提供语义断言、输入序列和项目验证的 Godot 编辑器与游戏质检桥接工具。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [SceneGuard MCP](https://github.com/ONIONS-X/sceneguard-mcp) · 2026 | 只读 Godot 编辑器/运行场景检查，检测 UI 遮挡、连线与节点路径。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -400,6 +401,12 @@ MIT 源码审阅的独立工具。精确 Integration Tests 工作流通过 Windo
 作者源码描述分离的编辑器与运行时组件、测试前分析、语义观察和输入序列断言、无界面验证以及针对 Godot 版本的文档。作者声明支持 Godot 4.5+，开发测试使用 4.7.2；未确认更广泛兼容性或精确 push CI。状态修改和调试接口不属于本次静态架构审阅范围。未使用或再现其音频与音乐生成能力。原始 MIT 软件具名 GrandpaEJ；Godot、第三方资产与依赖条款独立。未安装、连接编辑器或网络、运行游戏/运行时及获取音频。
 
 标签: `Godot` · `Editor integration` · `QA` · `Semantic assertions`. 资料审阅日期: 2026-12-30. 延伸阅读: [Pinned author source](https://github.com/Godot4-Addons/godot-agent-kit/tree/41b73921cdfc70e1667dd025034dddb722346a00) · [MIT original software license](https://github.com/Godot4-Addons/godot-agent-kit/blob/41b73921cdfc70e1667dd025034dddb722346a00/LICENSE) · [Pinned author documentation](https://github.com/Godot4-Addons/godot-agent-kit/blob/41b73921cdfc70e1667dd025034dddb722346a00/README.md)
+
+**[SceneGuard MCP](https://github.com/ONIONS-X/sceneguard-mcp)**
+
+Godot core 检测兄弟节点重叠、文本裁剪、点击遮挡、信号与节点路径；有界遍历及ignore metadata，零finding非完整UI正确。作者CI52764685888五任务全绿，Node路由/打包和4.3/4.4/4.5/4.8无头核心；运行日志4.5+测试，旧版本unsupported是有意限制非完整覆盖。合成PASS遮挡反例非真实用户试玩。loopback和浏览器Origin拒绝非本地认证/隔离，运行日志或有项目信息。MIT源码，未访问服务/日志或运行游戏。
+
+标签: `Godot` · `UI QA` · `Agent inspection`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/ONIONS-X/sceneguard-mcp/tree/dddb45eef95e1a78276a2ae6ae1e25061361ca6c) · [Pinned code license](https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/LICENSE) · [Pinned author documentation](https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/README.md) · [Pinned addons/sceneguard/sceneguard_core.gd](https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/addons/sceneguard/sceneguard_core.gd) · [Pinned src/bridge.ts](https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/src/bridge.ts) · [Pinned tests/godot/sceneguard_core_test.gd](https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/tests/godot/sceneguard_core_test.gd) · [Pinned .github/workflows/ci.yml](https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/.github/workflows/ci.yml) · [Exact author workflow result (not independently run)](https://github.com/ONIONS-X/sceneguard-mcp/actions/runs/52764685888)
 
 </details>
 
@@ -866,6 +873,13 @@ Epic 的 UE5 工程内含大小两张城市地图。先打开 Small_City_LVL，�
 | [Overclock.js](https://github.com/Cookiebubba/Overclock.js) · 2026 | 基于 Three.js WebGPU 的游戏引擎，按需提供模块及共享虚拟世界状态。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI |
 | [Systole](https://github.com/gensprite-org/systole) · 2026 | 面向代理的实验 Blood 引擎，JSON 场景、逐步运行及快照工作流。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 运行时 AI |
 | [Dango Engine](https://github.com/ChangmenC/dango-engine) · 2026 | 面向代理的 Three.js/Rapier 游戏框架，支持保留测试及浏览器导出验证。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 运行时 AI |
+| [Virtual Engine](https://github.com/vatansevdimeren/Virtual-Engine) · 2026 | Windows C++20 DirectX11 面向代理引擎及状态、视觉 QA 检查。 | 工具与平台 | 代码开发 / 场景 / 测试验证 / 运行时 AI |
+| [Game Harness](https://github.com/HaoyangSam/game-harness) · 2026 | Unity CLI/MCP 编辑器桥及显式验证状态的证据账本。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [playonce](https://github.com/chodingcoder/playonce) · 2026 | 真人录制浏览器游戏输入带，按帧回放并做回归断言。 | 工具与平台 | 代码开发 / 测试验证 |
+| [luau-playtest](https://github.com/nequs96/luau-playtest) · 2026 | 数值游戏规则及脚本玩家策略的配对种子模拟。 | 工具与平台 | 代码开发 / 测试验证 |
+| [GML for Godot](https://github.com/TrashBash/GML-for-Godot) · 2026 | Godot 的 GML 语言扩展及 GameMaker 项目导入器。 | 工具与平台 | 代码开发 / 场景 / 测试验证 |
+| [Debrief](https://github.com/kafk3d/debrief) · 2026 | Godot 游戏内试玩反馈记录与编辑器审阅队列。 | 工具与平台 | 场景 / 测试验证 |
+| [b2d](https://github.com/bjarneo/b2d) · 2026 | Blood 语言二维/三维游戏引擎及原生/WASM构建链。 | 工具与平台 | 代码开发 / 场景 / 运行时 AI / 测试验证 |
 | [Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA) · 2026 | 标志性的开源回合制末世生存 Roguelike 游戏，拥有程序化开放世界（CC-BY-SA-3.0）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
 | [Endless Sky](https://github.com/endless-sky/endless-sky) · 2026 | 使用 C++ 编写的开源太空探索、星际贸易与舰队战斗沙盒游戏（GPL-3.0）。 | 工具与平台 | 代码开发 / 美术资产 / 发布 |
 | [The Battle for Wesnoth](https://github.com/wesnoth/wesnoth) · 2026 | 经典的开源奇幻回合制战术策略游戏，含多条单人战役与在线对战（GPL-2.0+）。 | 工具与平台 | 需求规划 / 代码开发 / 美术资产 / 运行时 AI / 发布 |
@@ -1097,6 +1111,48 @@ Epic 的 UE5 工程内含大小两张城市地图。先打开 Small_City_LVL，�
 作者四对单次筛选记录 token 452,520→317,930、制作 3026→1375 秒；引擎中途改进并复用美术，排除引擎研发，平台失败重跑计入时约省 22%，庭院只 17% 且调用更多。历史 4007→369 draw 同时切换合批与录制，原始 GPU trace 无；500 方块慢 CPU 137→124 FPS 反例。静帧一致非运动一致。固定 test/many.test.js 有合批回归及明确例外；精确 CI 52799476652 仅 light。MIT 主代码，第三方权利独立。未浏览器运行、游戏、截图、benchmark 或模型调用。
 
 标签: `Three.js` · `Rapier` · `Playtest verification`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/ChangmenC/dango-engine/tree/da84e012a927b67039a0248096f137d86cabcb0e) · [Pinned code license](https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/LICENSE) · [Pinned author documentation](https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/README.md) · [Pinned method or test source](https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/docs/benchmarks.md) · [Pinned method or test source](https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/test/many.test.js) · [Exact author workflow result (not independently run)](https://github.com/ChangmenC/dango-engine/actions/runs/52799476652) · [Exact author workflow result (not independently run)](https://github.com/ChangmenC/dango-engine/actions/runs/52799463234) · [Exact author workflow result (not independently run)](https://github.com/ChangmenC/dango-engine/actions/runs/52797577074)
+
+**[Virtual Engine](https://github.com/vatansevdimeren/Virtual-Engine)**
+
+作者称每 preset 112 CTests 及视觉/快照 smoke；精确 52598230935 Windows MSVC 四 preset CTest 步骤通过。workflow 三 demo module 重复 PNG 零阈值比对、视觉 smoke 仅 release 条件执行，其余跳过。120 tick 4 帧加单 bot smoke；作者 fixture 相等非全面确定性、渲染正确或真人通关。Windows/DX11 宿主，可信编译代码非独立沙箱。MIT 主源，未安装依赖、取 demo 资产、运行原生、多人服务、音频或模型。
+
+标签: `DirectX 11` · `Agent engine` · `Determinism QA`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/vatansevdimeren/Virtual-Engine/tree/82421045a8c315726b57e45ddbef38a74e0f3dde) · [Pinned code license](https://github.com/vatansevdimeren/Virtual-Engine/blob/82421045a8c315726b57e45ddbef38a74e0f3dde/LICENSE) · [Pinned author documentation](https://github.com/vatansevdimeren/Virtual-Engine/blob/82421045a8c315726b57e45ddbef38a74e0f3dde/README.md) · [Pinned method, rights or test source](https://github.com/vatansevdimeren/Virtual-Engine/blob/82421045a8c315726b57e45ddbef38a74e0f3dde/.github/workflows/ci.yml) · [Exact author workflow result (not independently run)](https://github.com/vatansevdimeren/Virtual-Engine/actions/runs/52598230935)
+
+**[Game Harness](https://github.com/HaoyangSam/game-harness)**
+
+作者 v1.2.0 不嵌入 AI 调度；40 MCP 工具、37 编辑器动作、任务证据/快照/工作流。精确 CI 51950998139 Windows/Node22 语法模板与单元/文档通过；文档报告168测试，但当前版本未重跑真实 Unity E2E。历史0.9.1 Claude→Unity 13/13 EditMode 与 build 仅作者报告，非1.2.0 parity；首次远程 CI 因无 Unity/CRLF 假设失败后修复。缺 XML/平台不符不算验证；HMAC 非 OS 隔离或远程证明。安装、配置、自定义指令须明确项目授权；未确认 npm 发布或玩法评分。MIT 自有源码、Unity/Sculta 独立。
+
+标签: `Unity` · `Agent workflow` · `Evidence ledger`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/HaoyangSam/game-harness/tree/baffd08359e5c21d131f16e7bfa841bc3f050637) · [Pinned code license](https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/LICENSE) · [Pinned author documentation](https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/README.md) · [Pinned docs/verification.md](https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/docs/verification.md) · [Pinned lib/evidence.mjs](https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/lib/evidence.mjs) · [Pinned tests/evidence-jobs.test.mjs](https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/tests/evidence-jobs.test.mjs) · [Pinned .github/workflows/ci.yml](https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/.github/workflows/ci.yml) · [Exact author workflow result (not independently run)](https://github.com/HaoyangSam/game-harness/actions/runs/51950998139)
+
+**[playonce](https://github.com/chodingcoder/playonce)**
+
+浏览器 QA 录输入、seed、可选 watched state、抽样灰度缩略图。源码 compareCheckpoints 跳过缺失 recorded 帧，只要有匹配样本且无差异即可 same，16×9 灰度均差容差10；局部匹配非完整回放等价。作者精确 CI 48487621339 三任务 Ubuntu/Windows Node22/24 typecheck、tests 与故意失败示例门禁通过。回放载入当前源码及干净浏览器；不支持 worker/server 回复录制、touch/gamepad、嵌套 iframe 或实时时钟 CSS/动画。checkpoint 证据非修复证明或完整状态。MIT 源码；未访问 tape 或游戏录制，未运行。
+
+标签: `Browser QA` · `Input replay` · `Regression testing`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/chodingcoder/playonce/tree/16875b6ce28cb6bc0469a64dffac50b19d1710df) · [Pinned code license](https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/LICENSE) · [Pinned author documentation](https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/README.md) · [Pinned src/compare.js](https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/src/compare.js) · [Pinned src/replay.js](https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/src/replay.js) · [Pinned src/runtime.js](https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/src/runtime.js) · [Pinned test/unit.test.js](https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/test/unit.test.js) · [Pinned .github/workflows/ci.yml](https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/.github/workflows/ci.yml) · [Exact author workflow result (not independently run)](https://github.com/chodingcoder/playonce/actions/runs/48487621339)
+
+**[luau-playtest](https://github.com/nequs96/luau-playtest)**
+
+Rust 嵌入 Luau 在 Roblox 外加载规则模块，相同seed前后比较，近似2×SE边际；>=8 seeds、非零变化超边际才 clear。源码测试3脚本玩家×7 seed=21行，1/4线程及3线程复用输出相等，错误字段拒绝，非任意模块确定性或置信保证。作者精确 CI 52655983362 三OS release测试/构建/示例通过。README含silent stand-ins、随机序列不同于Roblox、向量double、不评物理/UI/真人乐趣；模拟策略约束结论、复用可能共享状态、关闭内部检查配置非隔离。MIT核心，Luau/mlua独立，未运行程序或游戏。
+
+标签: `Simulation testing` · `Paired seeds` · `Game balance`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/nequs96/luau-playtest/tree/044992ddfa93f910a3bab61e3f910a677ca1e9e8) · [Pinned code license](https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/LICENSE) · [Pinned author documentation](https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/README.md) · [Pinned src/stats.rs](https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/src/stats.rs) · [Pinned src/runs.rs](https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/src/runs.rs) · [Pinned tests/runs.rs](https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/tests/runs.rs) · [Pinned .github/workflows/ci.yml](https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/.github/workflows/ci.yml) · [Pinned src/state.rs](https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/src/state.rs) · [Exact author workflow result (not independently run)](https://github.com/nequs96/luau-playtest/actions/runs/52655983362)
+
+**[GML for Godot](https://github.com/TrashBash/GML-for-Godot)**
+
+作者披露AI编写语言/导入器；文档报告导入兼容测试2371/2496、公开源项目64/82无脚本错误，非全游戏或可玩。精确CI52652172173 14绿（6平台build、4 Linux/macOS/Windows Godot4.4.1/4.8无头test、style/check/pack/release），Android/web build非原生试玩，作者称尚未在macOS玩游戏。导入器保留原工程并记缺失特性；benchmark核心代码非游戏帧性能。MIT自有源码，LiquidFun/Yoga/原GameMaker项目权益独立，未取游戏包、媒体、专有源码或运行。
+
+标签: `Godot` · `GameMaker migration` · `Compatibility`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/TrashBash/GML-for-Godot/tree/c2bd0691613b25857bc333f5113dabb2f8b0281f) · [Pinned code license](https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/LICENSE) · [Pinned author documentation](https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/README.md) · [Pinned project/addons/gml/importer/gm_missing.gd](https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/project/addons/gml/importer/gm_missing.gd) · [Pinned docs/coming-from-gamemaker.md](https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/docs/coming-from-gamemaker.md) · [Pinned project/benchmark/README.md](https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/project/benchmark/README.md) · [Pinned .github/workflows/build.yml](https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/.github/workflows/build.yml) · [Exact author workflow result (not independently run)](https://github.com/TrashBash/GML-for-Godot/actions/runs/52652172173)
+
+**[Debrief](https://github.com/kafk3d/debrief)**
+
+作者插件记录标注帧、节点路径、可选watch state、近期输入/帧时，再跟踪审阅状态。CLI合成fixture测试show/log时间窗口、take/ask/fixed/重开及缺报错；fixed文字非修复/玩家复现证明，owner关闭是流程非权限隔离。作者仅macOS Godot4.7.2/4.8测试，精确push CI未返回。Compatibility无前几秒，4.7独立board打开退出偶发crash；release/headless默认静默。MIT core，OFL字体/CC0示例独立，report或敏感；未读实际报告/日志/截图或运行。
+
+标签: `Playtest reports` · `Godot` · `Review workflow`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/kafk3d/debrief/tree/e0c63900d6f07379e6564d10f488c5d3011d1636) · [Pinned code license](https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/LICENSE) · [Pinned author documentation](https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/README.md) · [Pinned addons/debrief/debrief.py](https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/addons/debrief/debrief.py) · [Pinned addons/debrief/README.md](https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/addons/debrief/README.md) · [Pinned addons/debrief/test/test.py](https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/addons/debrief/test/test.py) · [Pinned addons/debrief/test/test.gd](https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/addons/debrief/test/test.gd)
+
+**[b2d](https://github.com/bjarneo/b2d)**
+
+作者早期引擎面向Linux/Windows/Android/browser，含无头测试指南与AI skill。精确CI52572717713单Ubuntu任务单元/集成、docs和非空WASM build过；非空二进制非浏览器试玩，无该次Windows/Android运行CI。合成刚体测试检查落地/质量/接触，非普遍物理正确。作者RTX2080 SUPER的20万crowd .7ms、百万移动对象3ms是组件负载，不证明全项目帧预算/全部硬件。MIT引擎自有源码、Box2D/Box3D/Vera独立署名；未取/运行示例、二进制、音视频或引擎。
+
+标签: `Game engine` · `Blood language` · `Engine QA`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/bjarneo/b2d/tree/c4772f3dee1db2dfdf4aa21d332fc64280fed481) · [Pinned code license](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/LICENSE) · [Pinned author documentation](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/README.md) · [Pinned docs/contributing.md](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/docs/contributing.md) · [Pinned src/solid3_tests.blood](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/src/solid3_tests.blood) · [Pinned .github/workflows/ci.yml](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/.github/workflows/ci.yml) · [Pinned NOTICE](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/NOTICE) · [Exact author workflow result (not independently run)](https://github.com/bjarneo/b2d/actions/runs/52572717713)
 
 **[Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA)**
 
@@ -1726,6 +1782,10 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 | [PixelForge](https://github.com/denis-novac/PixelForge) · 2026 | 浏览器像素画与精灵动画编辑器，提供 Aseprite 风格元数据导出及项目校验。 | 工具与平台 | 美术资产 / 测试验证 |
 | [PixelPen](https://github.com/Bytehaven-dev/PixelPen) · 2026 | 离线像素美术与 sprite 动画工作台，提供 Godot/Unity 元数据导出。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Godot-SWFPlayer](https://github.com/Fuyu-791123/Godot-SWFPlayer) · 2026 | Godot 4 限定无脚本 SWF 动画播放器及图集管线。 | 工具与平台 | 美术资产 / 运行时 AI / 测试验证 |
+| [Platelet](https://github.com/corasan/platelet) · 2026 | 文本编写的程序化像素资产与多视角、姿态审阅。 | 工具与平台 | 美术资产 / 测试验证 |
+| [Krita MCP Animator](https://github.com/keemyhas/krita-mcp-animator) · 2026 | 面向 Krita 图层绘制、帧动画与 sprite 合成的 typed bridge。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [SpriteProof](https://github.com/amaduesCS/SpriteProof) · 2026 | 二维精灵接地与锚点保留重导，具人工核查与图集校验。 | 工具与平台 | 美术资产 / 测试验证 |
+| [TileForge](https://github.com/Oncillaa/tileforge) · 2026 | 有界离线 tilemap 草图与确定性 PNG/JSON 导出。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp) | 通过 API 和 MCP 生成像素角色、动画及无缝瓦片集的资产工具。 | 工具与平台 | 美术资产 / 场景 |
 | [Cavern](https://github.com/challacade/cavern) · 2026 | 使用 Lua 与 LÖVE2D 制作的完整 2D 冒险游戏，支持浏览器游玩（MIT / CC-BY-NC-ND-4.0）。 | 工具与平台 | 代码开发 / 美术资产 / 运行时 AI / 发布 |
 | [Dungeon Crawl Stone Soup](https://github.com/crawl/crawl) · 2026 | 历史悠久的旗舰级开源战术 Roguelike 地牢游戏，支持浏览器/SSH 在线与桌面端（GPLv2+）。 | 工具与平台 | 代码开发 / 运行时 AI / 发布 |
@@ -2167,6 +2227,30 @@ Godot 4.7 的 Mobile 渲染器工程附有 GLSL 计算着色器、对应的 GDSc
 作者仅支持可信 FWS/CWS 子集，不执行 ActionScript，不支持文本、音频、完整 Flash/AIR；作者 Windows Godot 4.7.2 桌面测试范围。固定离线 inspector 校验大小、压缩 EOF、嵌套/tag 限额，未识别脚本 tag 标 inconclusive，非安全保证或渲染 PASS。作者测试指南分隔无头接口/计时/边界与图形验证，记 Ruffle 参考边缘动画差异。MIT 代码不授权外部 SWF。精确头 push CI 空，未取得 SWF 二进制、受保护动画、媒体或音频，也未执行引擎。
 
 标签: `Godot` · `Animation import` · `Sprite atlas`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/Fuyu-791123/Godot-SWFPlayer/tree/f329e01b777ec1abdd9ed60b289e6cd90a07c308) · [Pinned code license](https://github.com/Fuyu-791123/Godot-SWFPlayer/blob/f329e01b777ec1abdd9ed60b289e6cd90a07c308/LICENSE) · [Pinned author documentation](https://github.com/Fuyu-791123/Godot-SWFPlayer/blob/f329e01b777ec1abdd9ed60b289e6cd90a07c308/README.md) · [Pinned method or test source](https://github.com/Fuyu-791123/Godot-SWFPlayer/blob/f329e01b777ec1abdd9ed60b289e6cd90a07c308/docs/TESTING.md) · [Pinned method or test source](https://github.com/Fuyu-791123/Godot-SWFPlayer/blob/f329e01b777ec1abdd9ed60b289e6cd90a07c308/tools/inspect_swf.py)
+
+**[Platelet](https://github.com/corasan/platelet)**
+
+作者用 Blood、CPU 栅格化及短文本规格生成一致风格 sprite 并导出。精确 build 52066470231 四平台 build、四 try、same-pixels 比对与 release 成功。workflow 对生成 PNG 文件字节取哈希并比较 Linux x64/arm64、macOS ARM、Windows x64 清单，证据仅 fixture 输出，非任意资产或艺术正确性。内存预算仅 Linux 跑；固定 Blood 版本不支持 Intel Mac。作者声明程序、style、example MIT，输入图片权利另计。未安装、取得示例、媒体或执行原生/生成图。
+
+标签: `Pixel art` · `Procedural sprites` · `Cross-platform verification`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/corasan/platelet/tree/4651b42f5aef2d20d1f08cb2eddeeceb46283e64) · [Pinned code license](https://github.com/corasan/platelet/blob/4651b42f5aef2d20d1f08cb2eddeeceb46283e64/LICENSE) · [Pinned author documentation](https://github.com/corasan/platelet/blob/4651b42f5aef2d20d1f08cb2eddeeceb46283e64/README.md) · [Pinned method, rights or test source](https://github.com/corasan/platelet/blob/4651b42f5aef2d20d1f08cb2eddeeceb46283e64/.github/workflows/build.yml) · [Exact author workflow result (not independently run)](https://github.com/corasan/platelet/actions/runs/52066470231)
+
+**[Krita MCP Animator](https://github.com/keemyhas/krita-mcp-animator)**
+
+固定 v1.5.5 package，作者 CI 50494112364 Node20/22 smoke+syntax 两组通过。实际 safety-and-tools 测试使用 mock HTTP bridge，合成 checkpoint/history/validate 成功响应，非实机 Krita 重开工程、像素保真或权限隔离证明。golden shot 独立脚本未被 CI 调用。Krita 宿主及可选媒体导出依赖条款独立；本地控制会有副作用须可信工程/授权。MIT wrapper，素材媒体权利另计。未运行 Krita、配置宿主插件、访问本地文件/服务、生成音视频、模型或 MCP。
+
+标签: `Krita` · `2D animation` · `Sprite sheets`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/keemyhas/krita-mcp-animator/tree/dbc1e245bac1d9b1fd5b65fa6e9946afb7c5acf6) · [Pinned code license](https://github.com/keemyhas/krita-mcp-animator/blob/dbc1e245bac1d9b1fd5b65fa6e9946afb7c5acf6/LICENSE) · [Pinned author documentation](https://github.com/keemyhas/krita-mcp-animator/blob/dbc1e245bac1d9b1fd5b65fa6e9946afb7c5acf6/README.md) · [Pinned method, rights or test source](https://github.com/keemyhas/krita-mcp-animator/blob/dbc1e245bac1d9b1fd5b65fa6e9946afb7c5acf6/package.json) · [Pinned method, rights or test source](https://github.com/keemyhas/krita-mcp-animator/blob/dbc1e245bac1d9b1fd5b65fa6e9946afb7c5acf6/.github/workflows/ci.yml) · [Pinned method, rights or test source](https://github.com/keemyhas/krita-mcp-animator/blob/dbc1e245bac1d9b1fd5b65fa6e9946afb7c5acf6/test/safety-and-tools.test.mjs) · [Exact author workflow result (not independently run)](https://github.com/keemyhas/krita-mcp-animator/actions/runs/50494112364)
+
+**[SpriteProof](https://github.com/amaduesCS/SpriteProof)**
+
+作者 v0.3.0-rc.3 以 alpha 推接地点候选，排除故意腾空/不明接地；测试含负锚点及 1px 重导不一致。作者冻结最终120题：1.7B direction 三轮252/360、规则141/360；60 条无需编辑中6条误提案。35B hybrid 单轮109/120。题目由作者编写，植入位移，模型仅文字；12个抽样文件/图集校验含3个错误语义选择也通过，格式正确非选择正确。Godot 图形验证条件开启，该实验无引擎渲染；精确 push CI 未返回。原创源码/美术 MIT、外部测试素材 CC0 独立署名、输入权利另计。
+
+标签: `Sprite grounding` · `Anchor reimport` · `Atlas validation`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/amaduesCS/SpriteProof/tree/82cb3c4cdad034e95e2564a8519dd29df04a02b4) · [Pinned code license](https://github.com/amaduesCS/SpriteProof/blob/82cb3c4cdad034e95e2564a8519dd29df04a02b4/LICENSE) · [Pinned author documentation](https://github.com/amaduesCS/SpriteProof/blob/82cb3c4cdad034e95e2564a8519dd29df04a02b4/README.md) · [Pinned docs/generalization.md](https://github.com/amaduesCS/SpriteProof/blob/82cb3c4cdad034e95e2564a8519dd29df04a02b4/docs/generalization.md) · [Pinned src/core.js](https://github.com/amaduesCS/SpriteProof/blob/82cb3c4cdad034e95e2564a8519dd29df04a02b4/src/core.js) · [Pinned tests/core.test.cjs](https://github.com/amaduesCS/SpriteProof/blob/82cb3c4cdad034e95e2564a8519dd29df04a02b4/tests/core.test.cjs) · [Pinned tests/browser.cjs](https://github.com/amaduesCS/SpriteProof/blob/82cb3c4cdad034e95e2564a8519dd29df04a02b4/tests/browser.cjs)
+
+**[TileForge](https://github.com/Oncillaa/tileforge)**
+
+作者网页编辑器两固定层、20原创16px tile、4–64网格及撤销/有界格式。精确CI51963601855仅Node模型和单文件产物build；可选真实浏览器 smoke源码核输入/图层/PNG透明度/touch/离线和非法导入保持项目，非该CI运行browser。作者未测第三方引擎/实体移动设备；导出合成图和自定义格式，非碰撞/逻辑/引擎互换保证。MIT源码，作者原创tile声明，输入权利另计；未取媒体/运行。
+
+标签: `Tilemap` · `Level blockout` · `Export validation`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/Oncillaa/tileforge/tree/904e8f5245f0ad3c6a582d5cced29b9704f8ce71) · [Pinned code license](https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/LICENSE) · [Pinned author documentation](https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/README.md) · [Pinned src/model.js](https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/src/model.js) · [Pinned tests/model.test.mjs](https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/tests/model.test.mjs) · [Pinned tests/browser_smoke.py](https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/tests/browser_smoke.py) · [Pinned .github/workflows/test.yml](https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/.github/workflows/test.yml) · [Exact author workflow result (not independently run)](https://github.com/Oncillaa/tileforge/actions/runs/51963601855)
 
 **[PixelLab AI Agent Toolkit](https://www.pixellab.ai/mcp)**
 
@@ -5401,6 +5485,18 @@ MIT v0.1.0 源码检查求值几何、变换、绕序、流形性、退化元素
 | [Blender to Unity FBX](https://github.com/jbcom/blender-unity-fbx) · 2026 | Blender 静态集合 FBX 导出及 Unity 导入检查，明确资产交接规则。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [HairFlow NPR](https://github.com/silkkk0812-ops/HairFlow-NPR) · 2026 | Blender 程序化风格化头发 UV、shader、预设校验和恢复流程。 | 工具与平台 | 美术资产 / 测试验证 |
 | [Stylized 2D-to-3D FBX Pipeline](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx) · 2026 | 程序化 Blender FBX 工作流，空白场景重导与外链贴图检查。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Godot VFX Remix](https://github.com/948245132/godot-vfx-remix) · 2026 | 模块化视觉特效组合及 Three.js/GLSL 到 Godot 转换参考。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [UE2Unity](https://github.com/richenberg/UE2Unity) · 2026 | 授权 Unreal 到 Unity 工程的跨引擎资产转换及对比工作流。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Textura](https://github.com/fabian-becker/textura) · 2026 | 有 seed 的程序化 PBR 材质程序，支持纹理通道及 Godot 导出。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Matforge MCP](https://github.com/Poogni/matforge-mcp) · 2026 | 面向代理的 Material Maker 节点图编写及 PBR 纹理检查。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [Ropix Assets](https://github.com/Ropix-Engine/ropix-assets) · 2026 | 面向 Rust 的游戏资产导入与受限 glTF 资源校验库。 | 工具与平台 | 美术资产 / 测试验证 |
+| [3D Asset Inspector](https://github.com/PHUMWIWAT/3d-asset-inspector) · 2026 | 按配置检查导入前网格、材质、变换及绑定元数据。 | 工具与平台 | 美术资产 / 测试验证 |
+| [GameAsset-Flow](https://github.com/dxd99234-commits/GameAsset-Flow) · 2026 | 本地 ComfyUI 编排与二维/三维游戏美术资产门禁。 | 工具与平台 | 美术资产 / 测试验证 |
+| [MeshBudgeteer](https://github.com/modexter349-dot/MeshBudgeteer) · 2026 | 静态道具网格/纹理简化，导出后重导核验。 | 工具与平台 | 美术资产 / 测试验证 |
+| [MeshPilot (OBJ Preflight)](https://github.com/maisamakife1-ai/obj-preflight) · 2026 | 浏览器端静态资产分析和预算驱动几何简化。 | 工具与平台 | 美术资产 / 测试验证 |
+| [WindTree](https://github.com/Michalogene/windtree) · 2026 | 程序化关节树、风场动画及 GLB/参数配方导出。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [artifactgen](https://github.com/NikhilVerma/artifactgen) · 2026 | 程序化环境道具与PBR纹理，提供GLB及游戏引擎集成。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
+| [HBridge](https://github.com/Buap/HBridge) · 2026 | Blender/Houdini 几何、属性和USD往返桥。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Blender](https://github.com/blender/blender) | 用于建模、材质、绑定、动画、模拟和渲染的开源 3D 创作套件。 | 工具与平台 | 美术资产 / 场景 / 测试验证 |
 | [Khronos · glTF-Blender-IO](https://github.com/KhronosGroup/glTF-Blender-IO) | Khronos 官方 Blender glTF 2.0 导入与导出源码，包含验证及往返测试。 | 工具与平台 | 美术资产 / 场景 / 测试验证 / 发布 |
 | [Hunyuan3D 2.0](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) · 2025 | 从参考图生成几何与纹理，为 3D 资产流程提供输入。 | 工具与平台 | 美术资产 |
@@ -6027,6 +6123,78 @@ Hoork 固定插件 0.3.2。作者描述 Godot 4 中可定制块类型、声明�
 固定 verify_fbx_qc.py 拒绝空 FBX 目录，每文件空白 factory scene 重导、计网格/面/边界、检查 FILE 图片路径并渲染固定影棚；已引用外链缺失最终报错。zero missing 不证明期望贴图存在、UV/PBR 语义、视觉一致、动画或跨引擎可用。可选 HDRI 缺失回退环境，第三方贴图及原画权利独立。作者另述可选视觉/API 步骤，未验证端到端离线。精确 push CI 空；示例为作者声明。MIT 代码，未访问模型、纹理、参考画、FBX、Blender 或 AI 服务。
 
 标签: `Blender` · `FBX export` · `Asset QA`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx/tree/510af9a0139e33f7d60b7b3466ad59cefbda0333) · [Pinned code license](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx/blob/510af9a0139e33f7d60b7b3466ad59cefbda0333/LICENSE) · [Pinned author documentation](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx/blob/510af9a0139e33f7d60b7b3466ad59cefbda0333/README.md) · [Pinned method or test source](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx/blob/510af9a0139e33f7d60b7b3466ad59cefbda0333/scripts/verify_fbx_qc.py)
+
+**[Godot VFX Remix](https://github.com/948245132/godot-vfx-remix)**
+
+固定 test-composer.mjs 断言时间轴抽样矩阵有限、实例数界限、shader preamble 位置和撤销重做。进程内测试用索引模块及抽样 tick，非视觉渲染/引擎等价；本次未运行。精确 workflow 51412956246 总体失败，静态 build 成功后 Pages setup 失败、deploy 跳过。package 1.0.0 有 Godot/motion parity 测试入口，并非该 CI 已验。编译器 Apache-2.0，第三方库为 MIT 和 Vision PCG 资产条款，后者禁止单独或收费素材包转售，非统一 Apache。未取资产、浏览器渲染、MCP 或原生运行。
+
+标签: `Godot` · `VFX` · `Shader conversion`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/948245132/godot-vfx-remix/tree/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c) · [Pinned code license](https://github.com/948245132/godot-vfx-remix/blob/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c/LICENSE) · [Pinned author documentation](https://github.com/948245132/godot-vfx-remix/blob/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c/README.md) · [Pinned method, rights or test source](https://github.com/948245132/godot-vfx-remix/blob/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c/package.json) · [Pinned method, rights or test source](https://github.com/948245132/godot-vfx-remix/blob/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c/scripts/test-composer.mjs) · [Pinned method, rights or test source](https://github.com/948245132/godot-vfx-remix/blob/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c/vendor/00GameDevs-VFX-Library/LICENSE) · [Pinned method, rights or test source](https://github.com/948245132/godot-vfx-remix/blob/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c/vendor/vision-pcg-vfx/LICENSE.txt) · [Exact author workflow result (not independently run)](https://github.com/948245132/godot-vfx-remix/actions/runs/51412956246)
+
+**[UE2Unity](https://github.com/richenberg/UE2Unity)**
+
+固定 scan.py 列 asset registry 和选定类 tag；export.py 增量哈希仅 .uasset，缺文件空值，非完整依赖来源或输出保真。作者 roadmap 报 16 骨架、动画与 root motion；curve 仅名称、多段 montage 仅首段、材质/场景/LOD 验证不完整。作者对比台同机位图与像素差，不证明 shader、动画或运行一致。精确头 push CI 空。MIT 工具不覆盖专有 UE/Unity 代码或商店/Epic 资产，仅转换其自身权利准许目标引擎的授权素材。未取或运行引擎、专有工程、资产包、原生程序、媒体。
+
+标签: `Unreal` · `Unity` · `Asset conversion`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/richenberg/UE2Unity/tree/7116a611e236a7b1702358e2ab0527b29aa8d78a) · [Pinned code license](https://github.com/richenberg/UE2Unity/blob/7116a611e236a7b1702358e2ab0527b29aa8d78a/LICENSE) · [Pinned author documentation](https://github.com/richenberg/UE2Unity/blob/7116a611e236a7b1702358e2ab0527b29aa8d78a/README.md) · [Pinned method, rights or test source](https://github.com/richenberg/UE2Unity/blob/7116a611e236a7b1702358e2ab0527b29aa8d78a/docs/09-roadmap.md) · [Pinned method, rights or test source](https://github.com/richenberg/UE2Unity/blob/7116a611e236a7b1702358e2ab0527b29aa8d78a/docs/10-bancada.md) · [Pinned method, rights or test source](https://github.com/richenberg/UE2Unity/blob/7116a611e236a7b1702358e2ab0527b29aa8d78a/Packages/com.metal.ue2unity/Tools~/ue/scan.py) · [Pinned method, rights or test source](https://github.com/richenberg/UE2Unity/blob/7116a611e236a7b1702358e2ab0527b29aa8d78a/Packages/com.metal.ue2unity/Tools~/ue/export.py)
+
+**[Textura](https://github.com/fabian-becker/textura)**
+
+固定 Cargo v1.3.0 及独立 MIT/Apache 许可文件。精确 CI 52843124571 lint 与 Win/macOS/Linux cargo test 成功；release 52843162542 各目标 build/publish 通过，但 host test 仅 Linux；registry 发布成功。精确 CI 未跑 Godot。固定 godot_smoke.gd 校验 256 像素纹理、ORM 材质与 GLB 导入；仅至少一个有效 surface 即成功，其他缺失/异常 surface 与材质视觉正确性未保证。CPU 渲染与导出非 GPU 一致或完整场景验收。未运行引擎、取网格 fixture、纹理、模型、包、API 或 MCP。
+
+标签: `Procedural PBR` · `CPU material generation` · `Godot export`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/fabian-becker/textura/tree/44b80c545595da5465d02bed5df0acf30012fab8) · [Pinned code license](https://github.com/fabian-becker/textura/blob/44b80c545595da5465d02bed5df0acf30012fab8/LICENSE-MIT) · [Pinned author documentation](https://github.com/fabian-becker/textura/blob/44b80c545595da5465d02bed5df0acf30012fab8/README.md) · [Pinned method, rights or test source](https://github.com/fabian-becker/textura/blob/44b80c545595da5465d02bed5df0acf30012fab8/LICENSE-APACHE) · [Pinned method, rights or test source](https://github.com/fabian-becker/textura/blob/44b80c545595da5465d02bed5df0acf30012fab8/Cargo.toml) · [Pinned method, rights or test source](https://github.com/fabian-becker/textura/blob/44b80c545595da5465d02bed5df0acf30012fab8/tests/godot_smoke.gd) · [Exact author workflow result (not independently run)](https://github.com/fabian-becker/textura/actions/runs/52843162419) · [Exact author workflow result (not independently run)](https://github.com/fabian-becker/textura/actions/runs/52843162542) · [Exact author workflow result (not independently run)](https://github.com/fabian-becker/textura/actions/runs/52843124571)
+
+**[Matforge MCP](https://github.com/Poogni/matforge-mcp)**
+
+固定 server 有 typed MCP 调用及纯色输出警告；bridge_client 复制桥文件到选定 checkout、import 子进程未检查返回状态，并在日志目录保留/清理 autosave。离屏 1x1 窗口仍需实际 Godot GPU compute renderer，非真正无头或沙箱。loopback 非安全保证，宿主路径需用户控制。作者只测 Win10/11，Linux/macOS 未测，精确头 push CI 空。MIT wrapper 与上游 Material Maker 权利独立；不建议直接安装，未取模型、材质、预览或调用 MCP/服务。
+
+标签: `Material Maker` · `PBR node graphs` · `Texture inspection`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/Poogni/matforge-mcp/tree/629ce6d76a6f1c24b25f36494c1747763a401085) · [Pinned code license](https://github.com/Poogni/matforge-mcp/blob/629ce6d76a6f1c24b25f36494c1747763a401085/LICENSE) · [Pinned author documentation](https://github.com/Poogni/matforge-mcp/blob/629ce6d76a6f1c24b25f36494c1747763a401085/README.md) · [Pinned method, rights or test source](https://github.com/Poogni/matforge-mcp/blob/629ce6d76a6f1c24b25f36494c1747763a401085/matforge_mcp/server.py) · [Pinned method, rights or test source](https://github.com/Poogni/matforge-mcp/blob/629ce6d76a6f1c24b25f36494c1747763a401085/matforge_mcp/bridge_client.py) · [Pinned method, rights or test source](https://github.com/Poogni/matforge-mcp/blob/629ce6d76a6f1c24b25f36494c1747763a401085/docs/architecture.md)
+
+**[Ropix Assets](https://github.com/Ropix-Engine/ropix-assets)**
+
+源码校验 glTF/GLB 几何、核心 PBR、骨骼动画通道及外部资源限额。作者精确 CI 47168968165 七任务全绿，包括 Linux/macOS/Windows 构建及默认/全功能测试；47168968108 依赖审计通过。源测试拒绝无效网格/URI、循环层级及超限；不证明解析器绝对安全或引擎视觉质量。只支持三角形，拒绝 morph 几何，非骨骼通道警告跳过，不支持 KTX2/Draco/材质扩展，样条播放由调用者负责。MPL-2.0 仅库源码，不覆盖专有 Ropix Engine 和第三方素材。
+
+标签: `glTF` · `Import validation` · `Skeletal animation`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/Ropix-Engine/ropix-assets/tree/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d) · [Pinned code license](https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/LICENSE) · [Pinned author documentation](https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/README.md) · [Pinned src/import/gltf.rs](https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/src/import/gltf.rs) · [Pinned src/path.rs](https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/src/path.rs) · [Pinned tests/security.rs](https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/tests/security.rs) · [Pinned .github/workflows/ci.yml](https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/.github/workflows/ci.yml) · [Pinned docs/licensing.md](https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/docs/licensing.md) · [Exact author workflow result (not independently run)](https://github.com/Ropix-Engine/ropix-assets/actions/runs/47168968108) · [Exact author workflow result (not independently run)](https://github.com/Ropix-Engine/ropix-assets/actions/runs/47168968165)
+
+**[3D Asset Inspector](https://github.com/PHUMWIWAT/3d-asset-inspector)**
+
+作者 CLI 检查几何、法线、UV、材质、预算、骨骼元数据，可选 Blender/FBX 转换器及 Khronos validator。精确 CI 48601124427 的 Python 3.10/3.12 测试通过；源码测试合成 cube/几何缺陷，不证明引擎导入或视觉正确。validator 缺失、超时、输出不可读进入 skipped；verdict 仅看 findings，所以 PASS 仍可跳过 FILE001。有损修复须目检，profile 阈值非平台认证。MIT 核心，外部 Blender/FBX2glTF 独立，未采用第三方游戏/模组资产。
+
+标签: `Mesh QA` · `Asset checks` · `Import profiles`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/PHUMWIWAT/3d-asset-inspector/tree/7e4fe11d08772ccca070c1c8a25002aa14ba337d) · [Pinned code license](https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/LICENSE) · [Pinned author documentation](https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/README.md) · [Pinned inspector/checks/validator.py](https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/inspector/checks/validator.py) · [Pinned inspector/checks/rig.py](https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/inspector/checks/rig.py) · [Pinned inspector/report.py](https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/inspector/report.py) · [Pinned tests/test_checks.py](https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/tests/test_checks.py) · [Pinned .github/workflows/tests.yml](https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/.github/workflows/tests.yml) · [Exact author workflow result (not independently run)](https://github.com/PHUMWIWAT/3d-asset-inspector/actions/runs/48601124427)
+
+**[GameAsset-Flow](https://github.com/dxd99234-commits/GameAsset-Flow)**
+
+作者 v0.4 提供道具、柔性角色、GLB LOD 工作流。CPU 源测试校验分辨率/alpha/边缘 halo 及合成 topology metadata；部分 3D UI 测试断言预置审计状态/非空文件，非重算几何或引擎质量。README 称457 CPU 测试，固定 VALIDATION_FINAL 历史报告本地/解包428/428；口径不同，无精确 push CI 返回。GPU 流程未独立复现。MIT 仅原创源码，Hunyuan3D-2.1 有地区/MAU/模型训练限制，其他权重/工具独立许可，不推荐笼统商用复用。未取得模型或示例素材。
+
+标签: `Asset pipeline` · `Quality gates` · `LOD`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/dxd99234-commits/GameAsset-Flow/tree/dc1268480cd0a0f4c89c2eb1f851508e23c86251) · [Pinned code license](https://github.com/dxd99234-commits/GameAsset-Flow/blob/dc1268480cd0a0f4c89c2eb1f851508e23c86251/LICENSE) · [Pinned author documentation](https://github.com/dxd99234-commits/GameAsset-Flow/blob/dc1268480cd0a0f4c89c2eb1f851508e23c86251/README.md) · [Pinned tests/test_core_quality_gate.py](https://github.com/dxd99234-commits/GameAsset-Flow/blob/dc1268480cd0a0f4c89c2eb1f851508e23c86251/tests/test_core_quality_gate.py) · [Pinned tests/test_prop3d_studio_node.py](https://github.com/dxd99234-commits/GameAsset-Flow/blob/dc1268480cd0a0f4c89c2eb1f851508e23c86251/tests/test_prop3d_studio_node.py) · [Pinned THIRD_PARTY_LICENSES.md](https://github.com/dxd99234-commits/GameAsset-Flow/blob/dc1268480cd0a0f4c89c2eb1f851508e23c86251/THIRD_PARTY_LICENSES.md) · [Pinned docs/VALIDATION_FINAL.md](https://github.com/dxd99234-commits/GameAsset-Flow/blob/dc1268480cd0a0f4c89c2eb1f851508e23c86251/docs/VALIDATION_FINAL.md)
+
+**[MeshBudgeteer](https://github.com/modexter349-dot/MeshBudgeteer)**
+
+作者 Blender worker 拒绝绑定/动画/morph与不支持几何，静态减面/纹理重采样，另存 GLB 后重导核验三角形存在及纹理尺寸上限。集成测试依赖安装 Blender：程序 sphere 实际减面、128×64→64×32 等比、源哈希/拒覆盖；精确 pin 无 push CI 返回，作者仅报告 Blender4.3.2。重导查非空拓扑/尺寸，非全UV/材质保真或GPU内存降低，复杂节点/导出 metadata 可变。MIT 工具，Blender 独立；未下载资产或执行。
+
+标签: `Mesh optimization` · `GLB` · `Asset validation`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/modexter349-dot/MeshBudgeteer/tree/fed45925a15eb9c002b555f29cb3d3ec6a46567f) · [Pinned code license](https://github.com/modexter349-dot/MeshBudgeteer/blob/fed45925a15eb9c002b555f29cb3d3ec6a46567f/LICENSE) · [Pinned author documentation](https://github.com/modexter349-dot/MeshBudgeteer/blob/fed45925a15eb9c002b555f29cb3d3ec6a46567f/README.md) · [Pinned meshbudgeteer/core.py](https://github.com/modexter349-dot/MeshBudgeteer/blob/fed45925a15eb9c002b555f29cb3d3ec6a46567f/meshbudgeteer/core.py) · [Pinned meshbudgeteer/worker.py](https://github.com/modexter349-dot/MeshBudgeteer/blob/fed45925a15eb9c002b555f29cb3d3ec6a46567f/meshbudgeteer/worker.py) · [Pinned tests/test_asset.py](https://github.com/modexter349-dot/MeshBudgeteer/blob/fed45925a15eb9c002b555f29cb3d3ec6a46567f/tests/test_asset.py)
+
+**[MeshPilot (OBJ Preflight)](https://github.com/maisamakife1-ai/obj-preflight)**
+
+作者v0.6.0检查OBJ/STL/glTF/GLB并简化/缩纹理。精确CI52766283961 Python/Node几何及离线包测试、WebGL/软件渲染smoke通过。合成测试含坏索引、非有限顶点、凹多边形三角化、面积/重复面；CLI不完整检查UV/法线/材质/自交/一般多边形面积。RGB预览近似，缺alpha/PBR/法线图且有上限；JPEG有损、拓扑限制减面，不保证绑定/视觉/GPU质量。MIT源码，未取或运行模型、截图、浏览器、二进制。
+
+标签: `Asset optimization` · `Mesh QA` · `Offline tools`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/maisamakife1-ai/obj-preflight/tree/74cd106f4269b8e2604a0ec71e129ff9f001d606) · [Pinned code license](https://github.com/maisamakife1-ai/obj-preflight/blob/74cd106f4269b8e2604a0ec71e129ff9f001d606/LICENSE) · [Pinned author documentation](https://github.com/maisamakife1-ai/obj-preflight/blob/74cd106f4269b8e2604a0ec71e129ff9f001d606/README.md) · [Pinned test_preflight.py](https://github.com/maisamakife1-ai/obj-preflight/blob/74cd106f4269b8e2604a0ec71e129ff9f001d606/test_preflight.py) · [Pinned test_offline.py](https://github.com/maisamakife1-ai/obj-preflight/blob/74cd106f4269b8e2604a0ec71e129ff9f001d606/test_offline.py) · [Pinned .github/workflows/tests.yml](https://github.com/maisamakife1-ai/obj-preflight/blob/74cd106f4269b8e2604a0ec71e129ff9f001d606/.github/workflows/tests.yml) · [Pinned test_geometry.cjs](https://github.com/maisamakife1-ai/obj-preflight/blob/74cd106f4269b8e2604a0ec71e129ff9f001d606/test_geometry.cjs) · [Exact author workflow result (not independently run)](https://github.com/maisamakife1-ai/obj-preflight/actions/runs/52766283961)
+
+**[WindTree](https://github.com/Michalogene/windtree)**
+
+作者alpha逐叶关节几何/风模拟；GPU smoke源码核关节长度、重复模拟、静风/阵风、有限值，导出测试通过下载UI，精确push CI未返回。作者仅Windows RTX4060笔电Chrome159全场景47–49FPS/CPU步6–9ms，报告Blender5.2/Godot4.7.2导入；非移动端/其他硬件或通用复现。风速示意，未校准真实树动力，允许枝叶穿插、烘焙动作不循环、树皮仅顶点色。MIT源码，作者CC0 Poly Haven纹理账本独立，未取GLB/纹理/实际资产或运行。
+
+标签: `Procedural vegetation` · `Animation export` · `GLB`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/Michalogene/windtree/tree/77c0bdcbd6055b19d450cd71331cb999c9bdec0b) · [Pinned code license](https://github.com/Michalogene/windtree/blob/77c0bdcbd6055b19d450cd71331cb999c9bdec0b/LICENSE) · [Pinned author documentation](https://github.com/Michalogene/windtree/blob/77c0bdcbd6055b19d450cd71331cb999c9bdec0b/README.md) · [Pinned src/export-glb.js](https://github.com/Michalogene/windtree/blob/77c0bdcbd6055b19d450cd71331cb999c9bdec0b/src/export-glb.js) · [Pinned tests/smoke.mjs](https://github.com/Michalogene/windtree/blob/77c0bdcbd6055b19d450cd71331cb999c9bdec0b/tests/smoke.mjs) · [Pinned tests/export.mjs](https://github.com/Michalogene/windtree/blob/77c0bdcbd6055b19d450cd71331cb999c9bdec0b/tests/export.mjs) · [Pinned THIRD_PARTY.md](https://github.com/Michalogene/windtree/blob/77c0bdcbd6055b19d450cd71331cb999c9bdec0b/THIRD_PARTY.md)
+
+**[artifactgen](https://github.com/NikhilVerma/artifactgen)**
+
+Rust依据seed/settings生成环境网格/贴图；源码测试核重复seed几何/LOD前缀、有限数值/索引及预算。精确CI52821252685四任务全绿含三OS单元/示例/Bevy和web build；Windows/macOS跳过job/playground测试，GPU专项默认ignored，非跨设备真实GPU或全场景性能。作者M3 Pro近景11–18FPS，细节岩石约10秒生成，AI照片评分非人评/实时生成。MIT自有代码、Infinigen移植BSD3须署名，比较照片版权归原作者。未取资产/媒体或执行原生/GPU。
+
+标签: `Procedural props` · `PBR` · `LOD`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/NikhilVerma/artifactgen/tree/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a) · [Pinned code license](https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/LICENSE) · [Pinned author documentation](https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/README.md) · [Pinned crates/artifactgen/tests/single.rs](https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/crates/artifactgen/tests/single.rs) · [Pinned crates/artifactgen/tests/leaf_energy.rs](https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/crates/artifactgen/tests/leaf_energy.rs) · [Pinned crates/bevy_artifactgen/tests/graphics_card.rs](https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/crates/bevy_artifactgen/tests/graphics_card.rs) · [Pinned .github/workflows/ci.yml](https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/.github/workflows/ci.yml) · [Pinned THIRD_PARTY.md](https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/THIRD_PARTY.md) · [Exact author workflow result (not independently run)](https://github.com/NikhilVerma/artifactgen/actions/runs/52821252685)
+
+**[HBridge](https://github.com/Buap/HBridge)**
+
+作者v0.2.1 Windows Blender5.2/Houdini22.0.508称264检查；源程序网格往返allclose1e-5、更改拓扑测试要求UV，不是全部自定义属性/材质/渲染器保真。导出跳过不支持domain/内部属性，复杂程序材质跨渲染器差异；全render需Karma XPU/ABsRender。精确push CI无返回，未独立运行。loopback其他本地进程可发场景命令，非权限隔离。根MIT用于Houdini/独立工具，Blender插件GPL3-or-later另证；专有宿主/组件/资产独立许可。未取得或执行DCC、场景、资产、服务。
+
+标签: `DCC roundtrip` · `USD` · `Attribute transfer`. 资料审阅日期: 2026-12-31. 延伸阅读: [Pinned original source](https://github.com/Buap/HBridge/tree/9e2779ef5403d548455752a2c928653883b24942) · [Pinned code license](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/LICENSE) · [Pinned author documentation](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/README.md) · [Pinned blender/hbridge/LICENSE](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/blender/hbridge/LICENSE) · [Pinned blender/hbridge/server.py](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/blender/hbridge/server.py) · [Pinned tests/run.py](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/tests/run.py) · [Pinned blender/hbridge/meshio.py](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/blender/hbridge/meshio.py) · [Pinned tests/houdini_test.py](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/tests/houdini_test.py)
 
 **[Blender](https://github.com/blender/blender)**
 

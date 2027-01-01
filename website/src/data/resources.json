@@ -1520,6 +1520,66 @@
     "verified": "2026-12-30"
   },
   {
+    "id": "sceneguard-mcp-onions-x",
+    "name": "SceneGuard MCP",
+    "category": "engine-mcp",
+    "type": "mcp",
+    "collection": "tools",
+    "summary": "Read-only Godot editor/runtime scene checks for UI obstruction, connections and node paths.",
+    "detail": "Godot core checks sibling overlap, clipping, blocked clicks, signals and node paths; bounded traversals and explicit ignore metadata mean no findings is not complete UI correctness. Author CI52764685888 five green jobs Node routing/packaging and headless core on 4.3/4.4/4.5/4.8; runtime logs tested 4.5+ while older graceful unsupported is not complete log coverage. Synthetic tests include PASS overlay blocking sibling; not a normal real-player playtest. Loopback and browser-Origin rejection not local authentication/isolation, runtime logs may expose project info. MIT code only; no service, logs or game accessed/run.",
+    "url": "https://github.com/ONIONS-X/sceneguard-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ONIONS-X/sceneguard-mcp/tree/dddb45eef95e1a78276a2ae6ae1e25061361ca6c"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/README.md"
+      },
+      {
+        "label": "Pinned addons/sceneguard/sceneguard_core.gd",
+        "url": "https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/addons/sceneguard/sceneguard_core.gd"
+      },
+      {
+        "label": "Pinned src/bridge.ts",
+        "url": "https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/src/bridge.ts"
+      },
+      {
+        "label": "Pinned tests/godot/sceneguard_core_test.gd",
+        "url": "https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/tests/godot/sceneguard_core_test.gd"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/ONIONS-X/sceneguard-mcp/actions/runs/52764685888"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "UI QA",
+      "Agent inspection"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
     "id": "godot-engine",
     "name": "Godot Engine",
     "category": "engines",
@@ -3763,6 +3823,416 @@
       "runtime"
     ],
     "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "virtual-engine-vatansevdimeren",
+    "name": "Virtual Engine",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Windows C++20 DirectX 11 agent-oriented engine with state and visual QA checks.",
+    "detail": "Author calls 112 CTests per preset and a visual/snapshot smoke suite; exact 52598230935 Windows MSVC four presets succeeded with CTest steps. Actual workflow visual smoke and repeated PNG difference at threshold zero for three demo modules is conditional only on release; other presets skip. Checks four frames over 120 ticks and one bot smoke; author fixture equality is not comprehensive determinism, rendering correctness or human gameplay success. Host Windows/DX11 scope, compiled trusted code not independent sandbox. MIT source; no dependency installation, demo source assets, native application, multiplayer/service, audio or model run.",
+    "url": "https://github.com/vatansevdimeren/Virtual-Engine",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/vatansevdimeren/Virtual-Engine/tree/82421045a8c315726b57e45ddbef38a74e0f3dde"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/vatansevdimeren/Virtual-Engine/blob/82421045a8c315726b57e45ddbef38a74e0f3dde/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/vatansevdimeren/Virtual-Engine/blob/82421045a8c315726b57e45ddbef38a74e0f3dde/README.md"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/vatansevdimeren/Virtual-Engine/blob/82421045a8c315726b57e45ddbef38a74e0f3dde/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/vatansevdimeren/Virtual-Engine/actions/runs/52598230935"
+      }
+    ],
+    "tags": [
+      "DirectX 11",
+      "Agent engine",
+      "Determinism QA"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "runtime"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "game-harness-haoyangsam",
+    "name": "Game Harness",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Unity CLI/MCP editor bridge and evidence ledger with explicit validation states.",
+    "detail": "Author v1.2.0 no embedded AI scheduler; 40 MCP tools, 37 editor actions, job evidence, snapshot and workflow. Exact CI 51950998139 green Windows/Node22 syntax/templates and unit/docs; docs report 168 tests, no current Unity end-to-end rerun. Historical 0.9.1 Claude→Unity 13/13 EditMode and build is author-reported, not v1.2.0 parity; first remote CI failed on no-Unity/CRLF assumptions, fixed and reran. Nil XML or mismatched platform is unverified; evidence HMAC is not OS isolation or remote attestation. Optional Unity installation/configuration/custom commands require explicit project authority; no npm release confirmed or gameplay scoring. MIT own source, Unity and Sculta separate.",
+    "url": "https://github.com/HaoyangSam/game-harness",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/HaoyangSam/game-harness/tree/baffd08359e5c21d131f16e7bfa841bc3f050637"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/README.md"
+      },
+      {
+        "label": "Pinned docs/verification.md",
+        "url": "https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/docs/verification.md"
+      },
+      {
+        "label": "Pinned lib/evidence.mjs",
+        "url": "https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/lib/evidence.mjs"
+      },
+      {
+        "label": "Pinned tests/evidence-jobs.test.mjs",
+        "url": "https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/tests/evidence-jobs.test.mjs"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/HaoyangSam/game-harness/actions/runs/51950998139"
+      }
+    ],
+    "tags": [
+      "Unity",
+      "Agent workflow",
+      "Evidence ledger"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "playonce-chodingcoder",
+    "name": "playonce",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Human-recorded browser game input tapes with frame replay and regression assertions.",
+    "detail": "Browser QA records inputs, seed, optional watched state and sampled grayscale screenshots; source compareCheckpoints ignores unmatched recorded frames and sets same after any positive matching sample, with 16×9 mean-difference tolerance 10, so partial match is not full replay identity. Author exact CI 48487621339 three jobs Node22/24 Ubuntu and Windows typecheck/tests and deliberate example failure gate. Uses current game source, fresh browser state; no worker/server reply replay, touch/gamepad, nested iframe or real-time CSS/animation clocks. Recorded checkpoints are evidence, not repair proof or complete deterministic state. MIT code; no tapes or game recordings accessed, no execution.",
+    "url": "https://github.com/chodingcoder/playonce",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/chodingcoder/playonce/tree/16875b6ce28cb6bc0469a64dffac50b19d1710df"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/README.md"
+      },
+      {
+        "label": "Pinned src/compare.js",
+        "url": "https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/src/compare.js"
+      },
+      {
+        "label": "Pinned src/replay.js",
+        "url": "https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/src/replay.js"
+      },
+      {
+        "label": "Pinned src/runtime.js",
+        "url": "https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/src/runtime.js"
+      },
+      {
+        "label": "Pinned test/unit.test.js",
+        "url": "https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/test/unit.test.js"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/chodingcoder/playonce/actions/runs/48487621339"
+      }
+    ],
+    "tags": [
+      "Browser QA",
+      "Input replay",
+      "Regression testing"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "luau-playtest-nequs96",
+    "name": "luau-playtest",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Seed-paired simulation of numerical game rules and scripted player strategies.",
+    "detail": "Rust/embedded Luau loads user rule modules outside Roblox, compares same seeds before/after using paired differences and approximate 2×SE margin, clear only with >=8 seeds and nonzero change beyond margin. Source tests 21 rows across three scripted players/7 seeds equality under 1/4 threads and 3 threads with reuse, wrong field errors, not arbitrary module determinism or confidence guarantee. Exact CI 52655983362 three OS author release test/build/example success. README silent stand-ins, random sequence differs from Roblox, vectors double precision, no physics/UI/human fun; simulator policy bounds conclusion, module reuse can share state, author internal-checks disabled config not safety isolation. MIT core/Luau/mlua separate, no program or game execution.",
+    "url": "https://github.com/nequs96/luau-playtest",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/nequs96/luau-playtest/tree/044992ddfa93f910a3bab61e3f910a677ca1e9e8"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/README.md"
+      },
+      {
+        "label": "Pinned src/stats.rs",
+        "url": "https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/src/stats.rs"
+      },
+      {
+        "label": "Pinned src/runs.rs",
+        "url": "https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/src/runs.rs"
+      },
+      {
+        "label": "Pinned tests/runs.rs",
+        "url": "https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/tests/runs.rs"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Pinned src/state.rs",
+        "url": "https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/src/state.rs"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/nequs96/luau-playtest/actions/runs/52655983362"
+      }
+    ],
+    "tags": [
+      "Simulation testing",
+      "Paired seeds",
+      "Game balance"
+    ],
+    "stages": [
+      "code",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "gml-for-godot-trashbash",
+    "name": "GML for Godot",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "GML script language extension and GameMaker project importer for Godot.",
+    "detail": "Author AI-authored language/importer; docs report 2371/2496 imported compatibility tests and 64/82 public source projects no script error, not all games/playability. Exact CI52652172173 14 green jobs (six platform builds, four Linux/macOS/Windows headless test jobs on Godot4.4.1 and4.8, style/check/pack/release), Android/web build not native playtest; author says no macOS game play yet. Importer preserves source, records missing features; benchmark comparisons core code, not game frame performance. MIT own code, LiquidFun/Yoga and GameMaker project content independent; no game packages, media, native or proprietary code fetched or run.",
+    "url": "https://github.com/TrashBash/GML-for-Godot",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/TrashBash/GML-for-Godot/tree/c2bd0691613b25857bc333f5113dabb2f8b0281f"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/README.md"
+      },
+      {
+        "label": "Pinned project/addons/gml/importer/gm_missing.gd",
+        "url": "https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/project/addons/gml/importer/gm_missing.gd"
+      },
+      {
+        "label": "Pinned docs/coming-from-gamemaker.md",
+        "url": "https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/docs/coming-from-gamemaker.md"
+      },
+      {
+        "label": "Pinned project/benchmark/README.md",
+        "url": "https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/project/benchmark/README.md"
+      },
+      {
+        "label": "Pinned .github/workflows/build.yml",
+        "url": "https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/.github/workflows/build.yml"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/TrashBash/GML-for-Godot/actions/runs/52652172173"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "GameMaker migration",
+      "Compatibility"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "debrief-kafk3d",
+    "name": "Debrief",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "In-game Godot playtest report capture and an editor review queue.",
+    "detail": "Author plugin records marked frame, selected node paths, optional watched state and recent input/frame time, then tracks review statuses. Source CLI synthetic fixture tests show/log time window, take/ask/fixed/reopened status and missing report failure; fixed text does not independently prove successful correction or player reproduction, owner close is workflow convention not permission isolation. Godot author tested4.7.2/4.8 on macOS only; exact push CI none returned. Compatibility excludes preceding seconds, 4.7 can crash during quit with board open; release/headless silent by default. MIT core, OFL font/CC0 example distinct; report data may be sensitive, no actual reports/logs/screenshots accessed or runtime.",
+    "url": "https://github.com/kafk3d/debrief",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/kafk3d/debrief/tree/e0c63900d6f07379e6564d10f488c5d3011d1636"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/README.md"
+      },
+      {
+        "label": "Pinned addons/debrief/debrief.py",
+        "url": "https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/addons/debrief/debrief.py"
+      },
+      {
+        "label": "Pinned addons/debrief/README.md",
+        "url": "https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/addons/debrief/README.md"
+      },
+      {
+        "label": "Pinned addons/debrief/test/test.py",
+        "url": "https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/addons/debrief/test/test.py"
+      },
+      {
+        "label": "Pinned addons/debrief/test/test.gd",
+        "url": "https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/addons/debrief/test/test.gd"
+      }
+    ],
+    "tags": [
+      "Playtest reports",
+      "Godot",
+      "Review workflow"
+    ],
+    "stages": [
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "b2d-bjarneo",
+    "name": "b2d",
+    "category": "engines",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Blood-language 2D/3D game engine with native and WebAssembly build paths.",
+    "detail": "Author young engine exports Linux/Windows/Android/browser, with headless engine test guide and AI skill. Exact CI52572717713 one Ubuntu job unit/integration, docs and nonempty WASM compile pass; nonempty binary not browser gameplay; no Windows/Android runtime CI here. Source synthetic rigid body tests assert settling, mass and contact; not universal physics correctness. Author workload reports e.g.200k crowd .7ms RTX2080 SUPER, one million moving objects3ms; component benchmarks do not establish full project frame budget or all hardware. MIT own engine, bundled Box2D/Box3D and Vera font notices distinct. No engine examples, binary, audio/media or runtime acquired/run.",
+    "url": "https://github.com/bjarneo/b2d",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/bjarneo/b2d/tree/c4772f3dee1db2dfdf4aa21d332fc64280fed481"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/README.md"
+      },
+      {
+        "label": "Pinned docs/contributing.md",
+        "url": "https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/docs/contributing.md"
+      },
+      {
+        "label": "Pinned src/solid3_tests.blood",
+        "url": "https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/src/solid3_tests.blood"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Pinned NOTICE",
+        "url": "https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/NOTICE"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/bjarneo/b2d/actions/runs/52572717713"
+      }
+    ],
+    "tags": [
+      "Game engine",
+      "Blood language",
+      "Engine QA"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "runtime",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
       "3d"
     ],
     "year": 2026,
@@ -8391,6 +8861,220 @@
     "stages": [
       "assets",
       "runtime",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "platelet-corasan",
+    "name": "Platelet",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Text-authored procedural pixel assets with multi-view and pose review.",
+    "detail": "Author uses Blood, CPU rasterization and a compact text specification for style-consistent sprite generation/export. Exact build run 52066470231: four platform build and four try jobs plus same-pixels comparison and release succeeded. Workflow hashes generated PNG bytes and compares manifests across Linux x64/arm64, macOS ARM and Windows x64; evidence covers fixture output files, not all arbitrary assets or artistic correctness. Memory-budget step runs only Linux; Intel Mac unsupported at pinned Blood version. MIT program, styles and examples per author; input image provenance separate. No installation, examples, media, native or generated image executed/acquired.",
+    "url": "https://github.com/corasan/platelet",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/corasan/platelet/tree/4651b42f5aef2d20d1f08cb2eddeeceb46283e64"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/corasan/platelet/blob/4651b42f5aef2d20d1f08cb2eddeeceb46283e64/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/corasan/platelet/blob/4651b42f5aef2d20d1f08cb2eddeeceb46283e64/README.md"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/corasan/platelet/blob/4651b42f5aef2d20d1f08cb2eddeeceb46283e64/.github/workflows/build.yml"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/corasan/platelet/actions/runs/52066470231"
+      }
+    ],
+    "tags": [
+      "Pixel art",
+      "Procedural sprites",
+      "Cross-platform verification"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "krita-mcp-animator-keemyhas",
+    "name": "Krita MCP Animator",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Typed Krita bridge for layer-based drawing, frame animation, and sprite composition.",
+    "detail": "Pinned v1.5.5 package, author CI 50494112364 Node 20/22 smoke and syntax tests both succeed. Actual safety-and-tools test uses a mock HTTP bridge with synthetic success responses for checkpoint, history and validate; does not prove actual Krita project reopen, pixel fidelity or permission isolation. Golden shot test is a separate script not invoked by CI workflow. Host Krita and optional media export dependencies separate; local control has side effects and requires trusted project/approval. MIT wrapper; actual assets/media rights independent. No Krita, host/plugin setup, file/service access, audio/video generation, model or MCP execution.",
+    "url": "https://github.com/keemyhas/krita-mcp-animator",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/keemyhas/krita-mcp-animator/tree/dbc1e245bac1d9b1fd5b65fa6e9946afb7c5acf6"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/keemyhas/krita-mcp-animator/blob/dbc1e245bac1d9b1fd5b65fa6e9946afb7c5acf6/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/keemyhas/krita-mcp-animator/blob/dbc1e245bac1d9b1fd5b65fa6e9946afb7c5acf6/README.md"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/keemyhas/krita-mcp-animator/blob/dbc1e245bac1d9b1fd5b65fa6e9946afb7c5acf6/package.json"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/keemyhas/krita-mcp-animator/blob/dbc1e245bac1d9b1fd5b65fa6e9946afb7c5acf6/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/keemyhas/krita-mcp-animator/blob/dbc1e245bac1d9b1fd5b65fa6e9946afb7c5acf6/test/safety-and-tools.test.mjs"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/keemyhas/krita-mcp-animator/actions/runs/50494112364"
+      }
+    ],
+    "tags": [
+      "Krita",
+      "2D animation",
+      "Sprite sheets"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "spriteproof-amaduescs",
+    "name": "SpriteProof",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "2D sprite grounding and anchor-preserving reimport with explicit review and atlas checks.",
+    "detail": "Author v0.3.0-rc.3 maps alpha-based contact candidates and excludes intentional lift/unknown contact; tests assert negative anchors and one-pixel reimport mismatch. Author frozen final 120 requests: 1.7B direction mode 252/360 vs rules 141/360 across three repeats; six of 60 no-edit proposals unwanted. 35B one run 109/120 hybrid. Author authored requests, planted shifts, model text-only; twelve sampled file/atlas checks passed including three incorrect semantic selections, so format integrity is not selection correctness. Godot graphics conditional, no engine graphics for that experiment; exact push CI none returned. MIT original code/art, CC0 external test fixtures credited separately, imported rights separate.",
+    "url": "https://github.com/amaduesCS/SpriteProof",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/amaduesCS/SpriteProof/tree/82cb3c4cdad034e95e2564a8519dd29df04a02b4"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/amaduesCS/SpriteProof/blob/82cb3c4cdad034e95e2564a8519dd29df04a02b4/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/amaduesCS/SpriteProof/blob/82cb3c4cdad034e95e2564a8519dd29df04a02b4/README.md"
+      },
+      {
+        "label": "Pinned docs/generalization.md",
+        "url": "https://github.com/amaduesCS/SpriteProof/blob/82cb3c4cdad034e95e2564a8519dd29df04a02b4/docs/generalization.md"
+      },
+      {
+        "label": "Pinned src/core.js",
+        "url": "https://github.com/amaduesCS/SpriteProof/blob/82cb3c4cdad034e95e2564a8519dd29df04a02b4/src/core.js"
+      },
+      {
+        "label": "Pinned tests/core.test.cjs",
+        "url": "https://github.com/amaduesCS/SpriteProof/blob/82cb3c4cdad034e95e2564a8519dd29df04a02b4/tests/core.test.cjs"
+      },
+      {
+        "label": "Pinned tests/browser.cjs",
+        "url": "https://github.com/amaduesCS/SpriteProof/blob/82cb3c4cdad034e95e2564a8519dd29df04a02b4/tests/browser.cjs"
+      }
+    ],
+    "tags": [
+      "Sprite grounding",
+      "Anchor reimport",
+      "Atlas validation"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "tileforge-oncilla",
+    "name": "TileForge",
+    "category": "2d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Bounded offline tilemap sketching and deterministic PNG/JSON exports.",
+    "detail": "Author browser editor two fixed layers, 20 original 16px tiles, 4–64 grid, undo and bounded format. Exact CI51963601855 Node model tests and standalone artifact build only, optional actual browser smoke source checks input/layers/PNG transparency/touch/offline and malformed import preserves project; not that CI executing browser. No third-party engine/mobile devices tested per author; exports flattened images and custom format, not collision/logic/engine-ready interchange. MIT code and author original tiles claims, imported rights independent. No browser/runtime or media accessed.",
+    "url": "https://github.com/Oncillaa/tileforge",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Oncillaa/tileforge/tree/904e8f5245f0ad3c6a582d5cced29b9704f8ce71"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/README.md"
+      },
+      {
+        "label": "Pinned src/model.js",
+        "url": "https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/src/model.js"
+      },
+      {
+        "label": "Pinned tests/model.test.mjs",
+        "url": "https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/tests/model.test.mjs"
+      },
+      {
+        "label": "Pinned tests/browser_smoke.py",
+        "url": "https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/tests/browser_smoke.py"
+      },
+      {
+        "label": "Pinned .github/workflows/test.yml",
+        "url": "https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/.github/workflows/test.yml"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/Oncillaa/tileforge/actions/runs/51963601855"
+      }
+    ],
+    "tags": [
+      "Tilemap",
+      "Level blockout",
+      "Export validation"
+    ],
+    "stages": [
+      "assets",
+      "scene",
       "test"
     ],
     "dimensions": [
@@ -26550,6 +27234,702 @@
       "Blender",
       "FBX export",
       "Asset QA"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "godot-vfx-remix-948245132",
+    "name": "Godot VFX Remix",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Modular visual-effect composition and Three.js/GLSL-to-Godot conversion reference.",
+    "detail": "Pinned test-composer.mjs asserts timeline sample matrices finite, instancing bounds, shader preamble placement and undo/redo. This in-process test uses indexed modules and sampled ticks, not visual renderer or engine equivalence; not run independently. Exact workflow 51412956246 overall failure after static build succeeded, Pages setup failed and deploy skipped. Package 1.0.0 declares Godot and motion parity tests, not established by that run. Compiler Apache-2.0; bundled external libraries have MIT and Vision PCG asset terms, latter prohibits standalone or paid bundle resale, not blanket Apache. No assets, browser, rendering, MCP or native execution.",
+    "url": "https://github.com/948245132/godot-vfx-remix",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/948245132/godot-vfx-remix/tree/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/948245132/godot-vfx-remix/blob/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/948245132/godot-vfx-remix/blob/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c/README.md"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/948245132/godot-vfx-remix/blob/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c/package.json"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/948245132/godot-vfx-remix/blob/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c/scripts/test-composer.mjs"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/948245132/godot-vfx-remix/blob/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c/vendor/00GameDevs-VFX-Library/LICENSE"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/948245132/godot-vfx-remix/blob/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c/vendor/vision-pcg-vfx/LICENSE.txt"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/948245132/godot-vfx-remix/actions/runs/51412956246"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "VFX",
+      "Shader conversion"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "ue2unity-richenberg",
+    "name": "UE2Unity",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Cross-engine asset translation and comparison workflow for authorized Unreal-to-Unity projects.",
+    "detail": "Pinned scan.py lists asset registry entries and selected class tags; export.py has incremental source hash of .uasset only (empty on missing file), not dependency-wide provenance or output fidelity. Author roadmap reports 16 skeletons, animation and root motion, curve names only, multi-segment montages first segment only, incomplete material/scene/LOD test coverage. Author comparison bench uses corresponding camera renders and reported pixel differences; matching camera cannot establish shader, animation or runtime equivalence. No exact-head push CI returned. MIT code, user may convert only assets whose own rights permit target-engine use; proprietary UE/Unity code and marketplace/Epic assets not covered. No engine, proprietary projects, asset packages, native or media retrieved or run.",
+    "url": "https://github.com/richenberg/UE2Unity",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/richenberg/UE2Unity/tree/7116a611e236a7b1702358e2ab0527b29aa8d78a"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/richenberg/UE2Unity/blob/7116a611e236a7b1702358e2ab0527b29aa8d78a/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/richenberg/UE2Unity/blob/7116a611e236a7b1702358e2ab0527b29aa8d78a/README.md"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/richenberg/UE2Unity/blob/7116a611e236a7b1702358e2ab0527b29aa8d78a/docs/09-roadmap.md"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/richenberg/UE2Unity/blob/7116a611e236a7b1702358e2ab0527b29aa8d78a/docs/10-bancada.md"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/richenberg/UE2Unity/blob/7116a611e236a7b1702358e2ab0527b29aa8d78a/Packages/com.metal.ue2unity/Tools~/ue/scan.py"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/richenberg/UE2Unity/blob/7116a611e236a7b1702358e2ab0527b29aa8d78a/Packages/com.metal.ue2unity/Tools~/ue/export.py"
+      }
+    ],
+    "tags": [
+      "Unreal",
+      "Unity",
+      "Asset conversion"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "textura-fabian-becker",
+    "name": "Textura",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Seeded procedural PBR material programs with texture-channel and Godot exports.",
+    "detail": "Pinned v1.3.0 Cargo package and separate MIT/Apache license files. Exact CI 52843124571 lint and cargo tests Windows/macOS/Linux succeed; release 52843162542 build/publish all target jobs, host tests only Linux; registry publish succeeded. No exact Godot run in CI. Pinned godot_smoke.gd checks 256 pixel texture sizes, ORM material and imports a GLB; success requires only at least one valid surface, so missing/malformed other surfaces and material visual correctness may escape. CPU rendering and export are not GPU parity or complete scene validation. No engine, mesh fixture, textures, model, packages, API or MCP execution.",
+    "url": "https://github.com/fabian-becker/textura",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/fabian-becker/textura/tree/44b80c545595da5465d02bed5df0acf30012fab8"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/fabian-becker/textura/blob/44b80c545595da5465d02bed5df0acf30012fab8/LICENSE-MIT"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/fabian-becker/textura/blob/44b80c545595da5465d02bed5df0acf30012fab8/README.md"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/fabian-becker/textura/blob/44b80c545595da5465d02bed5df0acf30012fab8/LICENSE-APACHE"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/fabian-becker/textura/blob/44b80c545595da5465d02bed5df0acf30012fab8/Cargo.toml"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/fabian-becker/textura/blob/44b80c545595da5465d02bed5df0acf30012fab8/tests/godot_smoke.gd"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/fabian-becker/textura/actions/runs/52843162419"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/fabian-becker/textura/actions/runs/52843162542"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/fabian-becker/textura/actions/runs/52843124571"
+      }
+    ],
+    "tags": [
+      "Procedural PBR",
+      "CPU material generation",
+      "Godot export"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "matforge-mcp-poogni",
+    "name": "Matforge MCP",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Agent-accessible Material Maker node-graph authoring and PBR texture inspection.",
+    "detail": "Pinned server implements typed MCP calls and flat-output warning; bridge_client copies bridge files into the chosen checkout, runs an import subprocess without a checked return status, and retains/prunes autosaves under its log directory. Offscreen 1x1 window still requires real Godot GPU compute renderer; not truly headless or sandboxed. Loopback is not a security guarantee; host and paths need user control. Author tested Windows 10/11 only, Linux/macOS untested. No exact-head push CI returned. MIT wrapper and upstream Material Maker author license separately; no endorsement of installation, model, materials, previews, MCP calls, or service execution.",
+    "url": "https://github.com/Poogni/matforge-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Poogni/matforge-mcp/tree/629ce6d76a6f1c24b25f36494c1747763a401085"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Poogni/matforge-mcp/blob/629ce6d76a6f1c24b25f36494c1747763a401085/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Poogni/matforge-mcp/blob/629ce6d76a6f1c24b25f36494c1747763a401085/README.md"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/Poogni/matforge-mcp/blob/629ce6d76a6f1c24b25f36494c1747763a401085/matforge_mcp/server.py"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/Poogni/matforge-mcp/blob/629ce6d76a6f1c24b25f36494c1747763a401085/matforge_mcp/bridge_client.py"
+      },
+      {
+        "label": "Pinned method, rights or test source",
+        "url": "https://github.com/Poogni/matforge-mcp/blob/629ce6d76a6f1c24b25f36494c1747763a401085/docs/architecture.md"
+      }
+    ],
+    "tags": [
+      "Material Maker",
+      "PBR node graphs",
+      "Texture inspection"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "ropix-assets-ropix-engine",
+    "name": "Ropix Assets",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Game asset importer and validation library for Rust with bounded glTF resources.",
+    "detail": "Rust source validates glTF/GLB geometry, core PBR, skeletal animation channels and external resource limits. Author exact CI 47168968165 seven green jobs including Linux/macOS/Windows build and default/all-feature tests; 47168968108 dependency audit success. Source tests reject invalid mesh/URI, cyclic hierarchy and limits; these aren't parser immunity or engine visual verification. Triangle-only; morph geometry rejected, non-skeletal channels warned/skipped, KTX2/Draco/material extensions not supported; spline playback is caller-owned. MPL-2.0 covers library, not proprietary Ropix Engine or third-party assets.",
+    "url": "https://github.com/Ropix-Engine/ropix-assets",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Ropix-Engine/ropix-assets/tree/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/README.md"
+      },
+      {
+        "label": "Pinned src/import/gltf.rs",
+        "url": "https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/src/import/gltf.rs"
+      },
+      {
+        "label": "Pinned src/path.rs",
+        "url": "https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/src/path.rs"
+      },
+      {
+        "label": "Pinned tests/security.rs",
+        "url": "https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/tests/security.rs"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Pinned docs/licensing.md",
+        "url": "https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/docs/licensing.md"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/Ropix-Engine/ropix-assets/actions/runs/47168968108"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/Ropix-Engine/ropix-assets/actions/runs/47168968165"
+      }
+    ],
+    "tags": [
+      "glTF",
+      "Import validation",
+      "Skeletal animation"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "3d-asset-inspector-phumwiwat",
+    "name": "3D Asset Inspector",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Profile-based pre-import QA of mesh, material, transform and rig metadata.",
+    "detail": "Author CLI checks geometry, normals, UVs, materials, budgets and rig metadata with engine profiles, optional Blender/FBX converters and Khronos validator. Exact CI 48601124427 passed Python 3.10/3.12 tests; source tests synthetic clean cube and geometry defects, not engine import or visual correctness. Validator absence, timeout or unreadable output adds skipped; verdict uses only findings, so PASS may coexist with skipped FILE001. Lossy fixes require visual review; profile thresholds are not platform certification. MIT core, Blender/FBX2glTF external separate; no third-party game/mod assets adopted.",
+    "url": "https://github.com/PHUMWIWAT/3d-asset-inspector",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/PHUMWIWAT/3d-asset-inspector/tree/7e4fe11d08772ccca070c1c8a25002aa14ba337d"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/README.md"
+      },
+      {
+        "label": "Pinned inspector/checks/validator.py",
+        "url": "https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/inspector/checks/validator.py"
+      },
+      {
+        "label": "Pinned inspector/checks/rig.py",
+        "url": "https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/inspector/checks/rig.py"
+      },
+      {
+        "label": "Pinned inspector/report.py",
+        "url": "https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/inspector/report.py"
+      },
+      {
+        "label": "Pinned tests/test_checks.py",
+        "url": "https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/tests/test_checks.py"
+      },
+      {
+        "label": "Pinned .github/workflows/tests.yml",
+        "url": "https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/.github/workflows/tests.yml"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/PHUMWIWAT/3d-asset-inspector/actions/runs/48601124427"
+      }
+    ],
+    "tags": [
+      "Mesh QA",
+      "Asset checks",
+      "Import profiles"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "gameasset-flow-dxd99234",
+    "name": "GameAsset-Flow",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Local ComfyUI orchestration and asset quality gates for 2D/3D game art.",
+    "detail": "Author v0.4 proposes prop, deformable character and GLB LOD workflows. CPU source tests check resolution/alpha/halo and synthetic topology metadata; some 3D UI tests assert prefilled audit status/nonempty files, not recomputed geometry or engine quality. README says 457 CPU tests, pinned VALIDATION_FINAL historical report 428/428 local and unpacked; distinct evidence counts, no exact push CI returned. GPU workflow has no independent reproduction. MIT original code only; Hunyuan3D-2.1 external terms have geographic/MAU and model-training restrictions; other weights/tools follow own terms, no blanket commercial reuse recommendation. No models or example assets obtained.",
+    "url": "https://github.com/dxd99234-commits/GameAsset-Flow",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/dxd99234-commits/GameAsset-Flow/tree/dc1268480cd0a0f4c89c2eb1f851508e23c86251"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/dxd99234-commits/GameAsset-Flow/blob/dc1268480cd0a0f4c89c2eb1f851508e23c86251/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/dxd99234-commits/GameAsset-Flow/blob/dc1268480cd0a0f4c89c2eb1f851508e23c86251/README.md"
+      },
+      {
+        "label": "Pinned tests/test_core_quality_gate.py",
+        "url": "https://github.com/dxd99234-commits/GameAsset-Flow/blob/dc1268480cd0a0f4c89c2eb1f851508e23c86251/tests/test_core_quality_gate.py"
+      },
+      {
+        "label": "Pinned tests/test_prop3d_studio_node.py",
+        "url": "https://github.com/dxd99234-commits/GameAsset-Flow/blob/dc1268480cd0a0f4c89c2eb1f851508e23c86251/tests/test_prop3d_studio_node.py"
+      },
+      {
+        "label": "Pinned THIRD_PARTY_LICENSES.md",
+        "url": "https://github.com/dxd99234-commits/GameAsset-Flow/blob/dc1268480cd0a0f4c89c2eb1f851508e23c86251/THIRD_PARTY_LICENSES.md"
+      },
+      {
+        "label": "Pinned docs/VALIDATION_FINAL.md",
+        "url": "https://github.com/dxd99234-commits/GameAsset-Flow/blob/dc1268480cd0a0f4c89c2eb1f851508e23c86251/docs/VALIDATION_FINAL.md"
+      }
+    ],
+    "tags": [
+      "Asset pipeline",
+      "Quality gates",
+      "LOD"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "meshbudgeteer-modexter349",
+    "name": "MeshBudgeteer",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Static-prop mesh and texture optimization with post-export reimport checks.",
+    "detail": "Author Blender worker rejects rigging/animation/morphs and unsupported geometry, applies static decimation/texture resampling, exports separate GLB and reimports to verify triangle presence and texture cap. Source integration tests conditional on installed Blender: procedural sphere, actual triangle decrease, aspect-preserving 128×64→64×32, source digest and overwrite protection. Exact pin no returned push workflow, author reports Blender4.3.2 only. Reimport checks nonempty topology and size, not full UV/material fidelity or GPU memory reduction; complex node graphs/export metadata may change. MIT tool, Blender separate, no untrusted asset or native execution.",
+    "url": "https://github.com/modexter349-dot/MeshBudgeteer",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/modexter349-dot/MeshBudgeteer/tree/fed45925a15eb9c002b555f29cb3d3ec6a46567f"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/modexter349-dot/MeshBudgeteer/blob/fed45925a15eb9c002b555f29cb3d3ec6a46567f/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/modexter349-dot/MeshBudgeteer/blob/fed45925a15eb9c002b555f29cb3d3ec6a46567f/README.md"
+      },
+      {
+        "label": "Pinned meshbudgeteer/core.py",
+        "url": "https://github.com/modexter349-dot/MeshBudgeteer/blob/fed45925a15eb9c002b555f29cb3d3ec6a46567f/meshbudgeteer/core.py"
+      },
+      {
+        "label": "Pinned meshbudgeteer/worker.py",
+        "url": "https://github.com/modexter349-dot/MeshBudgeteer/blob/fed45925a15eb9c002b555f29cb3d3ec6a46567f/meshbudgeteer/worker.py"
+      },
+      {
+        "label": "Pinned tests/test_asset.py",
+        "url": "https://github.com/modexter349-dot/MeshBudgeteer/blob/fed45925a15eb9c002b555f29cb3d3ec6a46567f/tests/test_asset.py"
+      }
+    ],
+    "tags": [
+      "Mesh optimization",
+      "GLB",
+      "Asset validation"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "meshpilot-obj-preflight",
+    "name": "MeshPilot (OBJ Preflight)",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Browser-side static asset analysis and budget-driven geometry simplification.",
+    "detail": "Author v0.6.0 examines OBJ/STL/glTF/GLB and uses simplification/texture resizing. Exact CI52766283961 successful Python/Node geometry and offline package tests including WebGL/software rendering smoke. Synthetic tests cover bad indices, nonfinite vertices, concave triangulation, area and duplicate faces; CLI does not check full UV/normal/material/self-intersection/area for general polygons. RGB preview approximate (no alpha/PBR/normal maps, bounded preview); JPEG lossy and topology may prevent target reduction, not guarantee rig/visual/GPU runtime quality. MIT code; no actual models, screenshots, browser or binary acquired/run.",
+    "url": "https://github.com/maisamakife1-ai/obj-preflight",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/maisamakife1-ai/obj-preflight/tree/74cd106f4269b8e2604a0ec71e129ff9f001d606"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/maisamakife1-ai/obj-preflight/blob/74cd106f4269b8e2604a0ec71e129ff9f001d606/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/maisamakife1-ai/obj-preflight/blob/74cd106f4269b8e2604a0ec71e129ff9f001d606/README.md"
+      },
+      {
+        "label": "Pinned test_preflight.py",
+        "url": "https://github.com/maisamakife1-ai/obj-preflight/blob/74cd106f4269b8e2604a0ec71e129ff9f001d606/test_preflight.py"
+      },
+      {
+        "label": "Pinned test_offline.py",
+        "url": "https://github.com/maisamakife1-ai/obj-preflight/blob/74cd106f4269b8e2604a0ec71e129ff9f001d606/test_offline.py"
+      },
+      {
+        "label": "Pinned .github/workflows/tests.yml",
+        "url": "https://github.com/maisamakife1-ai/obj-preflight/blob/74cd106f4269b8e2604a0ec71e129ff9f001d606/.github/workflows/tests.yml"
+      },
+      {
+        "label": "Pinned test_geometry.cjs",
+        "url": "https://github.com/maisamakife1-ai/obj-preflight/blob/74cd106f4269b8e2604a0ec71e129ff9f001d606/test_geometry.cjs"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/maisamakife1-ai/obj-preflight/actions/runs/52766283961"
+      }
+    ],
+    "tags": [
+      "Asset optimization",
+      "Mesh QA",
+      "Offline tools"
+    ],
+    "stages": [
+      "assets",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "windtree-michalogene",
+    "name": "WindTree",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Procedural jointed trees with wind simulation and GLB or parameter-recipe export.",
+    "detail": "Author early alpha generates per-leaf articulated geometry and wind; source GPU smoke checks joint lengths, repeated simulation, calm/gust and finite output, export test drives actual download UI. No exact push CI returned. Author single Windows RTX4060 laptop Chrome159 47–49 FPS full scene and6–9ms CPU simulation, reports Blender5.2/Godot4.7.2 import; not mobile/other hardware, no universal reproducibility. Wind illustrative, no calibrated tree dynamics, interpenetrations possible, baked motion not loop, bark vertex color only. MIT code, author CC0 Poly Haven texture manifest separate. No actual assets, GLB, textures or runtime acquired/run.",
+    "url": "https://github.com/Michalogene/windtree",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Michalogene/windtree/tree/77c0bdcbd6055b19d450cd71331cb999c9bdec0b"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Michalogene/windtree/blob/77c0bdcbd6055b19d450cd71331cb999c9bdec0b/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Michalogene/windtree/blob/77c0bdcbd6055b19d450cd71331cb999c9bdec0b/README.md"
+      },
+      {
+        "label": "Pinned src/export-glb.js",
+        "url": "https://github.com/Michalogene/windtree/blob/77c0bdcbd6055b19d450cd71331cb999c9bdec0b/src/export-glb.js"
+      },
+      {
+        "label": "Pinned tests/smoke.mjs",
+        "url": "https://github.com/Michalogene/windtree/blob/77c0bdcbd6055b19d450cd71331cb999c9bdec0b/tests/smoke.mjs"
+      },
+      {
+        "label": "Pinned tests/export.mjs",
+        "url": "https://github.com/Michalogene/windtree/blob/77c0bdcbd6055b19d450cd71331cb999c9bdec0b/tests/export.mjs"
+      },
+      {
+        "label": "Pinned THIRD_PARTY.md",
+        "url": "https://github.com/Michalogene/windtree/blob/77c0bdcbd6055b19d450cd71331cb999c9bdec0b/THIRD_PARTY.md"
+      }
+    ],
+    "tags": [
+      "Procedural vegetation",
+      "Animation export",
+      "GLB"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "artifactgen-nikhilverma",
+    "name": "artifactgen",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Procedural environment props and PBR texture generation with GLB and engine integration.",
+    "detail": "Rust procedural seeds/settings generate environment meshes and maps; source tests cover repeat-seed geometry/LOD prefix, finite/index bounds and budgets. Exact CI52821252685 four jobs green incl three OS unit/examples/Bevy and web build; job/playground tests skipped Windows/macOS, GPU-specific tests explicitly ignored by default. Not evidence of real GPU or full scene performance across devices. Author close-up M3 Pro 11–18FPS and detailed boulder ~10s creation, AI-photo judge scores variable—not human benchmark or real-time generator. MIT own code, ported Infinigen BSD3 notice; third-party comparison photos remain rights holders. No assets/media/native/GPU acquired/run.",
+    "url": "https://github.com/NikhilVerma/artifactgen",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/NikhilVerma/artifactgen/tree/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/README.md"
+      },
+      {
+        "label": "Pinned crates/artifactgen/tests/single.rs",
+        "url": "https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/crates/artifactgen/tests/single.rs"
+      },
+      {
+        "label": "Pinned crates/artifactgen/tests/leaf_energy.rs",
+        "url": "https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/crates/artifactgen/tests/leaf_energy.rs"
+      },
+      {
+        "label": "Pinned crates/bevy_artifactgen/tests/graphics_card.rs",
+        "url": "https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/crates/bevy_artifactgen/tests/graphics_card.rs"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Pinned THIRD_PARTY.md",
+        "url": "https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/THIRD_PARTY.md"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/NikhilVerma/artifactgen/actions/runs/52821252685"
+      }
+    ],
+    "tags": [
+      "Procedural props",
+      "PBR",
+      "LOD"
+    ],
+    "stages": [
+      "assets",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
+  },
+  {
+    "id": "hbridge-buap",
+    "name": "HBridge",
+    "category": "3d",
+    "type": "tool",
+    "collection": "tools",
+    "summary": "Blender/Houdini geometry, attribute and USD roundtrip bridge.",
+    "detail": "Author v0.2.1 Windows Blender5.2/Houdini22.0.508 claims264 checks; source procedural grid roundtrip allclose1e-5 and topology-change test requiring UV, not all custom attribute/material/renderer fidelity. Export source skips unsupported domains/internal attributes; complex procedural materials differ and full render coverage requires Karma XPU/ABsRender. Exact push CI none returned, no independent runtime. Loopback allows other local processes to issue scene commands, not permission boundary. Root MIT for Houdini/independent tooling, Blender add-on GPL3-or-later confirmed separately; proprietary host/addons/assets terms separate. No DCC, scene, asset or server execution/acquisition.",
+    "url": "https://github.com/Buap/HBridge",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/Buap/HBridge/tree/9e2779ef5403d548455752a2c928653883b24942"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/README.md"
+      },
+      {
+        "label": "Pinned blender/hbridge/LICENSE",
+        "url": "https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/blender/hbridge/LICENSE"
+      },
+      {
+        "label": "Pinned blender/hbridge/server.py",
+        "url": "https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/blender/hbridge/server.py"
+      },
+      {
+        "label": "Pinned tests/run.py",
+        "url": "https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/tests/run.py"
+      },
+      {
+        "label": "Pinned blender/hbridge/meshio.py",
+        "url": "https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/blender/hbridge/meshio.py"
+      },
+      {
+        "label": "Pinned tests/houdini_test.py",
+        "url": "https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/tests/houdini_test.py"
+      }
+    ],
+    "tags": [
+      "DCC roundtrip",
+      "USD",
+      "Attribute transfer"
     ],
     "stages": [
       "assets",

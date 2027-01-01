@@ -53,6 +53,7 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | XUUnity MCP | Siarhei Khalandachou | creator | [Primary source](https://github.com/FoxsterDev/xuunity-mcp/blob/c4d8256f07d2118a14cf05f0c6ac8256704e57db/LICENSE) | No published project mark | Maintainer name only |
 | Godot Agent Kit | GrandpaEJ | creator | [Primary source](https://github.com/Godot4-Addons/godot-agent-kit/blob/41b73921cdfc70e1667dd025034dddb722346a00/LICENSE) | No published project mark | Maintainer name only |
 | Unity MCP · Deathwing | Deathwing | creator | [Primary source](https://github.com/Deathwing/unity-mcp/blob/ad05f15e3aae5034928b4d02267c5783b50632c2/LICENSE) | No published project mark | Maintainer name only |
+| SceneGuard MCP | ONIONS-X | creator | [Primary source](https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/LICENSE) | No published project mark | Maintainer name only |
 | Godot Engine | Godot Engine | brand | [Primary source](https://github.com/godotengine/godot) | [Original image](https://github.com/godotengine.png?size=256) | <code>logos/godot-engine-3c9b7f792300.png</code> |
 | Unity | Unity | brand | [Primary source](https://github.com/Unity-Technologies/2d-techdemos) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
 | Unreal Engine | Epic Games / Unreal Engine | brand | [Primary source](https://www.youtube.com/@UnrealEngine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
@@ -101,6 +102,13 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Overclock.js | The engine contributors | creator | [Primary source](https://github.com/Cookiebubba/Overclock.js/blob/e2c84df5ef2264b46ee386291780b9ebbe94620a/LICENSE) | No published project mark | Maintainer name only |
 | Systole | Timur Turatbekov | creator | [Primary source](https://github.com/gensprite-org/systole/blob/621523a81e51e6d31d1a1f080c1e72122bca181e/LICENSE) | No published project mark | Maintainer name only |
 | Dango Engine | ChangmenC and dango-engine contributors | creator | [Primary source](https://github.com/ChangmenC/dango-engine/blob/da84e012a927b67039a0248096f137d86cabcb0e/LICENSE) | No published project mark | Maintainer name only |
+| Virtual Engine | Eren Vatansevdim | creator | [Primary source](https://github.com/vatansevdimeren/Virtual-Engine/blob/82421045a8c315726b57e45ddbef38a74e0f3dde/LICENSE) | No published project mark | Maintainer name only |
+| Game Harness | game-harness contributors | creator | [Primary source](https://github.com/HaoyangSam/game-harness/blob/baffd08359e5c21d131f16e7bfa841bc3f050637/LICENSE) | No published project mark | Maintainer name only |
+| playonce | playonce contributors | creator | [Primary source](https://github.com/chodingcoder/playonce/blob/16875b6ce28cb6bc0469a64dffac50b19d1710df/LICENSE) | No published project mark | Maintainer name only |
+| luau-playtest | nequs96 | creator | [Primary source](https://github.com/nequs96/luau-playtest/blob/044992ddfa93f910a3bab61e3f910a677ca1e9e8/LICENSE) | No published project mark | Maintainer name only |
+| GML for Godot | TrashBash | creator | [Primary source](https://github.com/TrashBash/GML-for-Godot/blob/c2bd0691613b25857bc333f5113dabb2f8b0281f/LICENSE) | No published project mark | Maintainer name only |
+| Debrief | kafk3d | creator | [Primary source](https://github.com/kafk3d/debrief/blob/e0c63900d6f07379e6564d10f488c5d3011d1636/LICENSE) | No published project mark | Maintainer name only |
+| b2d | Bjarne Oeverli | creator | [Primary source](https://github.com/bjarneo/b2d/blob/c4772f3dee1db2dfdf4aa21d332fc64280fed481/LICENSE) | No published project mark | Maintainer name only |
 | Unreal Engine · Stream the Sun Temple patio | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/unreal-engine/level-streaming-using-volumes-in-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unreal Engine · Paint a heightfield with a Blueprint | Epic Games / Unreal Engine | brand | [Primary source](https://dev.epicgames.com/documentation/en-us/unreal-engine/content-examples-sample-project-for-unreal-engine) | [Original image](https://yt3.googleusercontent.com/0OaY5g8EnG30Ap6uCJ48YQNbHNve6vJJX_c6hrr41WfERQ4g0mzSssqLCcZb3DQkTjobHQ44=s900-c-k-c0x00ffffff-no-rj) | <code>logos/unreal-engine-cae86004ea2a.jpg</code> |
 | Unity · Add and unload an Addressables scene | Unity | brand | [Primary source](https://github.com/Unity-Technologies/Addressables-Sample/tree/master/Basic/Scene%20Loading) | [Original image](https://github.com/Unity-Technologies.png?size=256) | <code>logos/unity-c20a05de0895.png</code> |
@@ -234,6 +242,10 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | PixelForge | PixelForge Contributors | creator | [Primary source](https://github.com/denis-novac/PixelForge/blob/6aaa6b90b6c0a1294d7211e15c967f03a61a2358/LICENSE) | No published project mark | Maintainer name only |
 | PixelPen | PixelPen contributors | creator | [Primary source](https://github.com/Bytehaven-dev/PixelPen/blob/eca10b516f3228d6355789c7ef9a11dad3cbdb0d/README.md) | No published project mark | Maintainer name only |
 | Godot-SWFPlayer | Fuyu-791123 | creator | [Primary source](https://github.com/Fuyu-791123/Godot-SWFPlayer/blob/f329e01b777ec1abdd9ed60b289e6cd90a07c308/LICENSE) | No published project mark | Maintainer name only |
+| Platelet | Henry Paulino | creator | [Primary source](https://github.com/corasan/platelet/blob/4651b42f5aef2d20d1f08cb2eddeeceb46283e64/LICENSE) | No published project mark | Maintainer name only |
+| Krita MCP Animator | Synapse | creator | [Primary source](https://github.com/keemyhas/krita-mcp-animator/blob/dbc1e245bac1d9b1fd5b65fa6e9946afb7c5acf6/LICENSE) | No published project mark | Maintainer name only |
+| SpriteProof | SpriteProof contributors | creator | [Primary source](https://github.com/amaduesCS/SpriteProof/blob/82cb3c4cdad034e95e2564a8519dd29df04a02b4/LICENSE) | No published project mark | Maintainer name only |
+| TileForge | Oncilla | creator | [Primary source](https://github.com/Oncillaa/tileforge/blob/904e8f5245f0ad3c6a582d5cced29b9704f8ce71/LICENSE) | No published project mark | Maintainer name only |
 | PixelLab AI Agent Toolkit | PixelLab | brand | [Primary source](https://www.pixellab.ai/mcp) | [Original image](https://avatars.githubusercontent.com/u/151592092?v=4) | <code>logos/pixellab-c3af2d8508f8.png</code> |
 | Agent Sprite Forge | 0x0funky | creator | [Primary source](https://github.com/0x0funky/agent-sprite-forge) | No published project mark | Maintainer name only |
 | LDtk · Turn a painted grid into tiles | Deepnight Games / LDtk | brand | [Primary source](https://ldtk.io/docs/general/auto-layers/) | [Original image](https://ldtk.io/wp-content/uploads/2023/10/cropped-appIcon-192x192.png) | <code>logos/ldtk-ce192e90b641.png</code> |
@@ -640,6 +652,18 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Blender to Unity FBX | Jon Bogaty | creator | [Primary source](https://github.com/jbcom/blender-unity-fbx/blob/750a8f8d8319cf75af0b17a63ff1494d9e85067f/LICENSE) | No published project mark | Maintainer name only |
 | HairFlow NPR | silkkk0812-ops | creator | [Primary source](https://github.com/silkkk0812-ops/HairFlow-NPR/blob/365510dfb5c8fa775dac1b220bcb4fc6fa623983/README.md) | No published project mark | Maintainer name only |
 | Stylized 2D-to-3D FBX Pipeline | Awen (@AwenAINotes) | creator | [Primary source](https://github.com/AwenAINotes/stylized-2d-to-3d-fbx/blob/510af9a0139e33f7d60b7b3466ad59cefbda0333/LICENSE) | No published project mark | Maintainer name only |
+| Godot VFX Remix | 948245132 | creator | [Primary source](https://github.com/948245132/godot-vfx-remix/blob/82bb8d5d4a8ef95ce937ffd0c5724175d60d2e4c/README.md) | No published project mark | Maintainer name only |
+| UE2Unity | Richenberg | creator | [Primary source](https://github.com/richenberg/UE2Unity/blob/7116a611e236a7b1702358e2ab0527b29aa8d78a/LICENSE) | No published project mark | Maintainer name only |
+| Textura | fabian-becker | creator | [Primary source](https://github.com/fabian-becker/textura/blob/44b80c545595da5465d02bed5df0acf30012fab8/LICENSE-MIT) | No published project mark | Maintainer name only |
+| Matforge MCP | Poogni | creator | [Primary source](https://github.com/Poogni/matforge-mcp/blob/629ce6d76a6f1c24b25f36494c1747763a401085/LICENSE) | No published project mark | Maintainer name only |
+| Ropix Assets | Ropix Studio | creator | [Primary source](https://github.com/Ropix-Engine/ropix-assets/blob/8e4ce1117ced8872a34d7a73bc00644ab81e3e6d/LICENSE) | No published project mark | Maintainer name only |
+| 3D Asset Inspector | PHUMWIWAT | creator | [Primary source](https://github.com/PHUMWIWAT/3d-asset-inspector/blob/7e4fe11d08772ccca070c1c8a25002aa14ba337d/LICENSE) | No published project mark | Maintainer name only |
+| GameAsset-Flow | GameAsset-Flow Contributors | creator | [Primary source](https://github.com/dxd99234-commits/GameAsset-Flow/blob/dc1268480cd0a0f4c89c2eb1f851508e23c86251/LICENSE) | No published project mark | Maintainer name only |
+| MeshBudgeteer | MeshBudgeteer contributors | creator | [Primary source](https://github.com/modexter349-dot/MeshBudgeteer/blob/fed45925a15eb9c002b555f29cb3d3ec6a46567f/LICENSE) | No published project mark | Maintainer name only |
+| MeshPilot (OBJ Preflight) | maisamakife1-ai | creator | [Primary source](https://github.com/maisamakife1-ai/obj-preflight/blob/74cd106f4269b8e2604a0ec71e129ff9f001d606/LICENSE) | No published project mark | Maintainer name only |
+| WindTree | WindTree contributors | creator | [Primary source](https://github.com/Michalogene/windtree/blob/77c0bdcbd6055b19d450cd71331cb999c9bdec0b/LICENSE) | No published project mark | Maintainer name only |
+| artifactgen | artifactgen contributors | creator | [Primary source](https://github.com/NikhilVerma/artifactgen/blob/1a6777d4866c873b2fd5e273edfd7c7f00dbae2a/LICENSE) | No published project mark | Maintainer name only |
+| HBridge | Buap | creator | [Primary source](https://github.com/Buap/HBridge/blob/9e2779ef5403d548455752a2c928653883b24942/LICENSE) | No published project mark | Maintainer name only |
 | Blender | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Blender Python · API Quickstart | Blender | brand | [Primary source](https://github.com/blender/blender) | [Original image](https://github.com/blender.png?size=256) | <code>logos/blender-2f115b53a895.png</code> |
 | Khronos · glTF-Blender-IO | Khronos Group | creator | [Primary source](https://github.com/KhronosGroup/glTF-Blender-IO) | [Original image](https://github.com/KhronosGroup.png?size=256) | <code>logos/khronos-group-f784820a94fc.png</code> |
@@ -1244,6 +1268,10 @@ Credit GrandpaEJ as named in the pinned original MIT software license. Other dep
 
 Pinned author copyright: 2026 Deathwing. Third-party rights separately governed; no logo or assets adopted.
 
+### SceneGuard MCP
+
+Pinned maintainer credit: ONIONS-X. MIT code scope; third-party and host rights separate. No logo or asset adopted.
+
 ### Godot Engine
 
 Official engine and its own documentation/demo repositories. The official Godot organization avatar is its recognizable project logo.
@@ -1435,6 +1463,34 @@ Pinned maintainer credit: Timur Turatbekov. MIT; third-party rights separate. No
 ### Dango Engine
 
 Pinned maintainer credit: ChangmenC and dango-engine contributors. MIT; third-party rights separate. No logo or asset adopted.
+
+### Virtual Engine
+
+Pinned maintainer credit: Eren Vatansevdim. MIT; host, dependencies and third-party rights separate. No logo or asset adopted.
+
+### Game Harness
+
+Pinned maintainer credit: game-harness contributors. MIT code scope; host, dependency and third-party rights separate. No logo or asset adopted.
+
+### playonce
+
+Pinned maintainer credit: playonce contributors. MIT code scope; host, dependency and third-party rights separate. No logo or asset adopted.
+
+### luau-playtest
+
+Pinned maintainer credit: nequs96. MIT code scope; third-party and host rights separate. No logo or asset adopted.
+
+### GML for Godot
+
+Pinned maintainer credit: TrashBash. MIT code scope; third-party and host rights separate. No logo or asset adopted.
+
+### Debrief
+
+Pinned maintainer credit: kafk3d. MIT; third-party and host rights separate. No logo or asset adopted.
+
+### b2d
+
+Pinned maintainer credit: Bjarne Oeverli. MIT; third-party and host rights separate. No logo or asset adopted.
 
 ### Unreal Engine · Stream the Sun Temple patio
 
@@ -1967,6 +2023,22 @@ Pinned maintainer credit: PixelPen contributors. GPL-3.0-only (editor); MIT engi
 ### Godot-SWFPlayer
 
 Pinned maintainer credit: Fuyu-791123. MIT; third-party rights separate. No logo or asset adopted.
+
+### Platelet
+
+Pinned maintainer credit: Henry Paulino. MIT; host, dependencies and third-party rights separate. No logo or asset adopted.
+
+### Krita MCP Animator
+
+Pinned maintainer credit: Synapse. MIT; host, dependencies and third-party rights separate. No logo or asset adopted.
+
+### SpriteProof
+
+Pinned maintainer credit: SpriteProof contributors. MIT code scope; host, dependency and third-party rights separate. No logo or asset adopted.
+
+### TileForge
+
+Pinned maintainer credit: Oncilla. MIT code scope; third-party and host rights separate. No logo or asset adopted.
 
 ### PixelLab AI Agent Toolkit
 
@@ -3591,6 +3663,54 @@ Pinned maintainer credit: silkkk0812-ops. GPL-3.0-or-later; third-party rights s
 ### Stylized 2D-to-3D FBX Pipeline
 
 Pinned maintainer credit: Awen (@AwenAINotes). MIT; third-party rights separate. No logo or asset adopted.
+
+### Godot VFX Remix
+
+Pinned maintainer credit: 948245132. Apache-2.0 (compiler/tools); separate asset licenses; host, dependencies and third-party rights separate. No logo or asset adopted.
+
+### UE2Unity
+
+Pinned maintainer credit: Richenberg. MIT; host, dependencies and third-party rights separate. No logo or asset adopted.
+
+### Textura
+
+Pinned maintainer credit: fabian-becker. MIT OR Apache-2.0; host, dependencies and third-party rights separate. No logo or asset adopted.
+
+### Matforge MCP
+
+Pinned maintainer credit: Poogni. MIT; host, dependencies and third-party rights separate. No logo or asset adopted.
+
+### Ropix Assets
+
+Pinned maintainer credit: Ropix Studio. MPL-2.0 code scope; host, dependency and third-party rights separate. No logo or asset adopted.
+
+### 3D Asset Inspector
+
+Pinned maintainer credit: PHUMWIWAT. MIT code scope; host, dependency and third-party rights separate. No logo or asset adopted.
+
+### GameAsset-Flow
+
+Pinned maintainer credit: GameAsset-Flow Contributors. MIT code scope; host, dependency and third-party rights separate. No logo or asset adopted.
+
+### MeshBudgeteer
+
+Pinned maintainer credit: MeshBudgeteer contributors. MIT code scope; third-party and host rights separate. No logo or asset adopted.
+
+### MeshPilot (OBJ Preflight)
+
+Pinned maintainer credit: maisamakife1-ai. MIT code scope; third-party and host rights separate. No logo or asset adopted.
+
+### WindTree
+
+Pinned maintainer credit: WindTree contributors. MIT code scope; third-party and host rights separate. No logo or asset adopted.
+
+### artifactgen
+
+Pinned maintainer credit: artifactgen contributors. MIT; third-party and host rights separate. No logo or asset adopted.
+
+### HBridge
+
+Pinned maintainer credit: Buap. MIT Houdini/independent tooling; GPL-3.0-or-later Blender add-on; third-party and host rights separate. No logo or asset adopted.
 
 ### Blender
 

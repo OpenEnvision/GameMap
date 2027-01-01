@@ -626,5 +626,65 @@
     ],
     "year": 2026,
     "verified": "2026-12-30"
+  },
+  {
+    "id": "sceneguard-mcp-onions-x",
+    "name": "SceneGuard MCP",
+    "category": "engine-mcp",
+    "type": "mcp",
+    "collection": "tools",
+    "summary": "Read-only Godot editor/runtime scene checks for UI obstruction, connections and node paths.",
+    "detail": "Godot core checks sibling overlap, clipping, blocked clicks, signals and node paths; bounded traversals and explicit ignore metadata mean no findings is not complete UI correctness. Author CI52764685888 five green jobs Node routing/packaging and headless core on 4.3/4.4/4.5/4.8; runtime logs tested 4.5+ while older graceful unsupported is not complete log coverage. Synthetic tests include PASS overlay blocking sibling; not a normal real-player playtest. Loopback and browser-Origin rejection not local authentication/isolation, runtime logs may expose project info. MIT code only; no service, logs or game accessed/run.",
+    "url": "https://github.com/ONIONS-X/sceneguard-mcp",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/ONIONS-X/sceneguard-mcp/tree/dddb45eef95e1a78276a2ae6ae1e25061361ca6c"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/LICENSE"
+      },
+      {
+        "label": "Pinned author documentation",
+        "url": "https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/README.md"
+      },
+      {
+        "label": "Pinned addons/sceneguard/sceneguard_core.gd",
+        "url": "https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/addons/sceneguard/sceneguard_core.gd"
+      },
+      {
+        "label": "Pinned src/bridge.ts",
+        "url": "https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/src/bridge.ts"
+      },
+      {
+        "label": "Pinned tests/godot/sceneguard_core_test.gd",
+        "url": "https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/tests/godot/sceneguard_core_test.gd"
+      },
+      {
+        "label": "Pinned .github/workflows/ci.yml",
+        "url": "https://github.com/ONIONS-X/sceneguard-mcp/blob/dddb45eef95e1a78276a2ae6ae1e25061361ca6c/.github/workflows/ci.yml"
+      },
+      {
+        "label": "Exact author workflow result (not independently run)",
+        "url": "https://github.com/ONIONS-X/sceneguard-mcp/actions/runs/52764685888"
+      }
+    ],
+    "tags": [
+      "Godot",
+      "UI QA",
+      "Agent inspection"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2026-12-31"
   }
 ]
