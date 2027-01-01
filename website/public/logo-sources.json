@@ -10578,5 +10578,23 @@
     "logoSourceUrl": null,
     "notes": "Pinned MIT LICENSE credits 0xheycat. No logo, generated art or demo assets adopted.",
     "sha256": null
+  },
+  "forgeskills-sekaikx": {
+    "organization": "sekaikx",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/README.md",
+    "logoSourceUrl": null,
+    "notes": "Public pinned creator repository; Apache-2.0 license text. Maintainer account sekaikx; no logo or asset adopted. Author test claims and failures retained separately from independent validation.",
+    "sha256": null
+  },
+  "mengto-game-development-skills": {
+    "organization": "Meng To",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Pinned MIT license credits Meng To. Scoped game-development family only; separate third-party asset/provider terms; no logo or asset adopted.",
+    "sha256": null
   }
 }

@@ -1071,6 +1071,8 @@ Original artwork is displayed with its aspect ratio and colors intact. Wide word
 | Blender Unreal Pipeline Skill | AiverReaver | creator | [Primary source](https://github.com/AiverReaver/blender-unreal-pipeline-skill/blob/b590525b58879189fa017d35860fa9a955a82df6/LICENSE) | No published project mark | Maintainer name only |
 | Codex Godot Game Studio | 2026 jeffxuan | creator | [Primary source](https://github.com/jeffxuan/codex-godot-game-studio/blob/5fe144b14c6ad6fd135a0bf65e2c356b2c2bd213/LICENSE) | No published project mark | Maintainer name only |
 | Isometric Game Agent Skills | 0xheycat | creator | [Primary source](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/LICENSE) | No published project mark | Maintainer name only |
+| ForgeSkills | sekaikx | creator | [Primary source](https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/README.md) | No published project mark | Maintainer name only |
+| Meng To Game Development Skills | Meng To | creator | [Primary source](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/LICENSE) | No published project mark | Maintainer name only |
 | CrazyGames | CrazyGames | brand | [Primary source](https://developer.crazygames.com/) | [Original image](https://imgs.crazygames.com/favicons/favicon-transparent.png?quality=95&metadata=none&width=196&height=196&fit=crop) | <code>logos/crazygames-c284e89a355c.jpg</code> |
 | Epic Games Store | Epic Games / Epic Games Store | brand | [Primary source](https://store.epicgames.com/en-US/distribution) | [Original image](https://github.com/EpicGames.png?size=256) | <code>logos/epic-games-unreal-engine-e0295cf4837c.png</code> |
 | GOG | GOG | brand | [Primary source](https://www.gog.com/pressroom/press-kit/) | [Original image](https://www.gog.com/pressroom/wp-content/uploads/2025/06/GOG_LOGO_DARK.png) | <code>logos/gog-e8ee9c8c97d9.png</code> |
@@ -5352,6 +5354,14 @@ Pinned author credit: 2026 jeffxuan; MIT source only, host/dependencies and asse
 ### Isometric Game Agent Skills
 
 Pinned MIT LICENSE credits 0xheycat. No logo, generated art or demo assets adopted.
+
+### ForgeSkills
+
+Public pinned creator repository; Apache-2.0 license text. Maintainer account sekaikx; no logo or asset adopted. Author test claims and failures retained separately from independent validation.
+
+### Meng To Game Development Skills
+
+Pinned MIT license credits Meng To. Scoped game-development family only; separate third-party asset/provider terms; no logo or asset adopted.
 
 ### CrazyGames
 

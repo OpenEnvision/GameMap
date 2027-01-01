@@ -2,7 +2,7 @@
 
 > 选工具前先查它能交回项目什么。
 
-这份目录收录 **1042 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
+这份目录收录 **1044 项资源**，涵盖游戏引擎、资产、编程代理、制作工具与实用指南。每条都有资料审阅日期。按接入说明动手前，先核对来源和发布版本。
 
 - [交互式 GameMap 网站——GitHub Pages](https://openenvision.org/GameMap/)
 - [用于检验游戏规则的 Three.js 可玩原型](../guides/practical-guide.md)
@@ -31,7 +31,7 @@
 - [4. 2D 美术与精灵](#2d) — 345 项资源
 - [5. 3D 资产与动画](#3d) — 251 项资源
 - [6. 音频与配音](#audio) — 40 项资源
-- [7. 游戏生成与设计](#production) — 169 项资源
+- [7. 游戏生成与设计](#production) — 171 项资源
 - [8. 发行与发布](#publishing) — 27 项资源
 
 <a id="agents"></a>
@@ -7957,6 +7957,8 @@ MIT 自有代码和美术，依赖和外部资产遵循各自许可。无界面�
 | [Blender Unreal Pipeline Skill](https://github.com/AiverReaver/blender-unreal-pipeline-skill) · 2026 | Claude Code 技能，记录 Blender 到 Unreal 游戏资产交接及验证流程。 | 工具与平台 | 需求规划 / 美术资产 / 测试验证 |
 | [Codex Godot Game Studio](https://github.com/jeffxuan/codex-godot-game-studio) · 2026 | 八项面向 Godot 的 Codex 技能及便携 Python 检查，服务游戏项目与发布证据。 | 工具与平台 | 需求规划 / 代码开发 / 测试验证 |
 | [Isometric Game Agent Skills](https://github.com/0xheycat/isometric-game-skills) · 2026 | 面向等距视角资产流程、瓦片地图、深度排序、拾取和 Canvas2D 场景原型的 Agent 技能合集。 | 工具与平台 | 需求规划 / 美术资产 / 代码开发 / 测试验证 |
+| [ForgeSkills](https://github.com/sekaikx/ForgeSkills) · 2026 | 具有产物验收门槛的游戏开发技能库，提供可量化视觉和几何检查。 | 工具与平台 | 代码开发 / 美术资产 / 场景 / 测试验证 |
+| [Meng To Game Development Skills](https://github.com/MengTo/Skills/tree/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development) · 2026 | 面向 Three.js 和网页游戏的资产契约、玩法验证、性能与发布证据技能工作流。 | 工具与平台 | 美术资产 / 代码开发 / 测试验证 / 发布 |
 
 <details>
 <summary>输入、输出、局限与延伸阅读</summary>
@@ -8042,6 +8044,18 @@ MIT v1.4.0 源码包含开发技能、发布前检查及网页试玩循环验证
 固定 README、演示 README 与纯 JavaScript 引擎代码说明可复用的等距坐标变换、深度排序、程序化地形和镜头控制，含坐标往返及排序测试用例。演示是交互场景，不能证明完整游戏；测试仅审阅源码，未独立执行。仓库代码 MIT，模型、生成美术及第三方依赖条款独立。未安装或运行。
 
 标签: `Agent skills` · `Isometric` · `Canvas2D` · `Tilemap` · `Depth sorting`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/0xheycat/isometric-game-skills/tree/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d) · [Pinned author README](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/README.md) · [Pinned project code license](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/LICENSE) · [Pinned demo/README.md](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/demo/README.md) · [Pinned engine/iso.js](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/engine/iso.js) · [Pinned engine/iso.test.mjs](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/engine/iso.test.mjs)
+
+**[ForgeSkills](https://github.com/sekaikx/ForgeSkills)**
+
+固定 Apache-2.0 技能库定义 28 项技能，涵盖方向选择、分阶段构建、资产制作、视觉迭代和测试，并提供 Blender 与 Python 检查脚本。作者如实报告轮廓重建失败（IoU 0.4628，门槛 0.85）及仅一次 A/B 比较（技能版增加 token，画面未明确改善）。Godot、Unity、绑定及性能流程在作者报告环境中尚未测试。上述为作者证据，非独立运行。未安装、采用媒体或执行运行时。
+
+标签: `Agent skills` · `Game development` · `Artifact gates` · `Blender` · `Visual validation` · `Regression testing`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned original source](https://github.com/sekaikx/ForgeSkills/tree/cefbba0720b58b110a2e8ab36e71e46246ea1e29) · [Pinned Apache-2.0 code license](https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/LICENSE) · [Pinned author README](https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/README.md) · [Pinned test results and failures](https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/docs/TEST_RESULTS.md) · [Pinned single-run A/B limitations](https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/docs/AB_TEST.md) · [Pinned skill and tooling index](https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/docs/README.md)
+
+**[Meng To Game Development Skills](https://github.com/MengTo/Skills/tree/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development)**
+
+固定 MIT 仓库包含独立游戏开发技能族，涵盖玩法架构、资产管线、移动端、确定性测试夹具、真实浏览器玩家旅程及精确提交发布回读。源文档明确区分仅目录或审阅的资产与真实运行时集成、本地构建就绪与生产部署证据。上述为作者流程，并未独立验证性能或覆盖；未安装、生成资产或模型、运行网页游戏或访问第三方 API。
+
+标签: `Agent skills` · `Three.js` · `Game asset contracts` · `Browser QA` · `Release verification`. 资料审阅日期: 2027-01-01. 延伸阅读: [Pinned game development skill family](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/README.md) · [Pinned repository MIT license](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/LICENSE) · [Pinned browser QA skill](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/test-playable-web-games/SKILL.md) · [Pinned deployment verification skill](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/ship-web-games/SKILL.md) · [Pinned rigged asset contract skill](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/agent-skills/game-development/build-rigged-game-assets/SKILL.md)
 
 </details>
 

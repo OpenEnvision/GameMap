@@ -664,6 +664,8 @@
 | Maneki VFX | Pluh Inc. | 维护者 | [一手来源](https://github.com/francosae/maneki-vfx/blob/38e2a71403ebbf30bab5836360419b0c7c5a9a32/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Blender Game Skills | Majid Manzarpour | 维护者 | [一手来源](https://github.com/majidmanzarpour/blender-game-skills/blob/f5a1a73aad4a75911185df76dcafd60b1a506c6d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Isometric Game Agent Skills | 0xheycat | 维护者 | [一手来源](https://github.com/0xheycat/isometric-game-skills/blob/6d2ddb08f2aac81005b62a3e5ebc9caeefc4dd8d/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| ForgeSkills | sekaikx | 维护者 | [一手来源](https://github.com/sekaikx/ForgeSkills/blob/cefbba0720b58b110a2e8ab36e71e46246ea1e29/README.md) | 仅署名维护者 | 仅显示维护者名称 |
+| Meng To Game Development Skills | Meng To | 维护者 | [一手来源](https://github.com/MengTo/Skills/blob/e822e1e038c94172ed35ecf986c81249795bb7a8/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3290,3 +3292,11 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Isometric Game Agent Skills
 
 按固定 MIT LICENSE 署名 0xheycat；未采用标志、生成美术或演示资产。
+
+### ForgeSkills
+
+按固定公开项目仓库署名维护账号 sekaikx；项目代码 Apache-2.0，未采用标志或素材，作者测试与失败记录不表示独立运行。
+
+### Meng To Game Development Skills
+
+按固定 MIT 许可证署名 Meng To；仅收录游戏开发技能族，不采用标志或素材，不将作者流程宣称为独立运行结果。
