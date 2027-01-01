@@ -24619,5 +24619,165 @@
     "description": "518f2318dd7bcb2320f791a549e5058d268a6ceed2dfa7880cc1555536219147",
     "aiUse": "ecc9a8be72b5a5daa59506e40d2846fb9dd67b03f9bb2d5049c76c0f24b4697d",
     "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "paper:paper-arxiv-2610-33894": {
+    "description": "3a950cd7d80d39ee810605a9066949d2b48d5f646422d99ab506f17e48950c79",
+    "classification": "69a9fb98fc26a0069db6e0352b1e80b54e688fe7904c6ec6538f11e3c31bf47e",
+    "topics": "cc4981392a03ca8413e942468d65420fc4ab0476292593aff4d4c49b1508f457"
+  },
+  "paper:paper-arxiv-2507-18352": {
+    "description": "c0b427fc781c00a941c70cbff8a1926b6febb84ccbcf282e708825096dac5a46",
+    "classification": "bab8a81e5bf0ce37f0a882a59579c4a62b662d0e216c1068f91a81f176828eb3",
+    "topics": "8135b7c3ef4f8f2945ee9167b4e6e3ee84864ac79a37ab5d2692e6681ab9e597"
+  },
+  "paper:paper-arxiv-2006-07508": {
+    "description": "ce2b3a58e3a5863aad4a53bc22719355e846f7df6a6fd3be93b73fb484f94dab",
+    "classification": "0b520dcfdd90f3e25611124bf70712d33b3ef45e892bc5b6391be324afed52a5",
+    "topics": "b88a1d191a1036514e2589c493719276a15b9456826e1d201bb25afa3a78a19c"
+  },
+  "example:gemstone-goods-dmzemo": {
+    "description": "9e4d0552542a34f69a032df4997a92c67fb783a3bdf42932938bb8a5b1ce15e1",
+    "aiUse": "f38bca2b651a6cbff21528b02dbec36d09797c683f573d264f26721ceecec74e",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:hinomori-a-samurai-action-game-clydiie": {
+    "description": "01144f9bbe1cdffa96064661df94ea474f1f167497b54278ccbcdeae01397f8d",
+    "aiUse": "6416c940f5e6001999e5a72aa5a98962cfed9a04ab4d6926f8e0e27fe6a216e9",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:twelve-nights-nightwren-studio": {
+    "description": "d41e9880293d8a75f5b027577b5244b32cbd71608fe1e1acf66cad3be9da3c29",
+    "aiUse": "6f4c8bc737e49192a2cd48ad5fc1c9f5bae9da79b8b7716b30a3bfb2f493e2eb",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:neon-nitro-rush-shradz": {
+    "description": "2382dda8cad30aa790848d956ee7efb2bcfb3c8b6f0757ae8ba00017d24028a8",
+    "aiUse": "4f158654c87f651c04219b0876bdc738af60ab44735e061d8b30919d8fbf2fef",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:gridiron-27-hahaitstejas": {
+    "description": "70d16d76abd480e031b7674c74aa1ad110fbe393d561ec3edc4191b76d25043d",
+    "aiUse": "23b9c1b0e2c3a23fed6ec95968018710282ae8c6d448d77cc96bace8d06f842b",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:drift-kart-playogames": {
+    "description": "970cfc7cc00619f0aca5d5ada533a06dbd9d4c8078f2cfb4079d653fcc0f0ca5",
+    "aiUse": "6096b57fd1f714c625c3d710a6c3005c05c26716969160687c46e0907a5ca864",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:skyline-leap-win985": {
+    "description": "459d97b51833629a84f2a756d46efc3a8cf50e6de207fa1bd8da2cc933bbd888",
+    "aiUse": "dc9f09961866d51366f3c17fa50713c5b9c45384549842e8f22149b36ba411e8",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:warbanner-chess-pavelsevecek": {
+    "description": "691ff3c241148a626f402c288d3d15ec39c5380cd87d9df94e325efc235e8cd6",
+    "aiUse": "3fed41fd647bb1e74c20f51bced0c6855de7af3b140eeae75435168fb6c70c33",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:ship-it-big-logistics-tycoon-malatesta-games": {
+    "description": "7f6b24aa8e4e0a56e4d2babcbfda91e268faa399563b33dfd66d8ebec20d7918",
+    "aiUse": "73b368a3b596ee04adb60de428e2b3bef2a195970895b3fa1b64f0bcdb61f6d6",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:find-the-golden-duck-malatesta-games": {
+    "description": "1663fa79519d5fd33ae4014e6864d43f7555306685b8031546ffc54216637d47",
+    "aiUse": "73b368a3b596ee04adb60de428e2b3bef2a195970895b3fa1b64f0bcdb61f6d6",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:shardfall-52in1": {
+    "description": "394c9dea383b3b9281408d0463af551b3508d93670df47a4e95accd86da01a8f",
+    "aiUse": "d322b1728169804b41a552abb43f7c1d7dcf5d6e9515d21a84ad90cfba4e3522",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:t-minus-sixty-cocolitocollective": {
+    "description": "65fad6914ba05b1808a96fdb7870aabe9b31df2f0e1a06afa6b470d73e1d19e8",
+    "aiUse": "a8dc20d8e18f9b57200a8b8ecc84bd47036f2540cf0da5586749363ac1c32b87",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:bad-take-gabriel-ravazzoli-ravazzoligabriel-commits": {
+    "description": "2396d317a5bfe2ad4efcb079d538c6a5c370e13c0bfc8061d7cc170c42a2607e",
+    "aiUse": "5fa3d2c9608f16d305985e0a19c73b65d95f39ddb89f4ad320e7d23536762a55",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:fantasy-world-5xnw-5xnw": {
+    "description": "ba6adbaf376b5bc107066b8239ffc77ae41940f6ce12de3c8851fc3ed2091f3f",
+    "aiUse": "6cd178e6f448b40bda0ed2f812c62f304e947e422309d3969d0fe7ce95a34f93",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:dig-dome-sam-hi": {
+    "description": "ba806584189bf4befcbb9459f34390f4c4a8847bb684a375591c030c8692591f",
+    "aiUse": "d02b9404a61afe966366eb43f8d6cefe56c6a8c69577e0acfe2f6cbc8bd3d8a5",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:god-s-ransom-dxvmxn": {
+    "description": "59dd7d9361fdec97a82e1422555776fd25a5befb4244125efee681d2ff9db3a3",
+    "aiUse": "8ff29412d24bbd526ac6f59db909cb3d4719479beea1c053862a0561685dcf8c",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:once-upon-a-cut-angularstone": {
+    "description": "345908f1565fe42c34f4553f7c9e9f0c01b81f7c88c5f6b288f595c2748f8e0f",
+    "aiUse": "8c98fc0c2eb5bd75fa2456d4fa9de4b08507a1104ec4732b09cbdf92b2a858ee",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:b2-yana1a": {
+    "description": "2d259daf3cec4ed426e20119070190009393529026caa7e1beac70dac86c2296",
+    "aiUse": "c1774fda7e0f2fe2da1be53f80e4cfe401d6e56936aa987f9fe7a62fbb9cadc3",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:cinder-relay-marzz06-marzz06": {
+    "description": "e838e54660f82edb606f7a1379bc37330f8d66e15aa11d0b2a9c3a7c4428186e",
+    "aiUse": "19cd8804500f33954c0a4c2379124f168e7e64e85948d362351cd8d646578802",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:dunebreak-kfplay": {
+    "description": "a56931b379b924c8811654ee994341ba38d4063ad4096026ecc5d9234133057f",
+    "aiUse": "3a1ac5c388cb3767b7ce92bb97cf3bf32b9182d22f66175a4759a9180708f0b8",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:fly-roadster-ubd-games": {
+    "description": "9043209dfd858e4cd9b647568fb6fa34a428d7bbf145158fe5c889a81dfb5134",
+    "aiUse": "47ebfc8b5672439d749f98e0cb020d81d4d6bbb885f856e4200243e86adf027c",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:jeju-summit-to-sea-gongdukr": {
+    "description": "f7094a727cf92771ea5913956692020a8762025ff57b074ee2116df025275934",
+    "aiUse": "1dce0187ea11c55582b648fe3909a5bec6a731157a7d7301c90970939302b6b4",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:ridgefall-kfplay": {
+    "description": "3c99f968836a3ed0c9e1b1f232b6b983bd05763061e0418cc752ae78fa1b9133",
+    "aiUse": "3a1ac5c388cb3767b7ce92bb97cf3bf32b9182d22f66175a4759a9180708f0b8",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:shifter-themanuelshift": {
+    "description": "d41493229c356cab5ac50f6ffe48d60fdf538a2ff34daedfcba2bb034edaf8fa",
+    "aiUse": "f544a5700bb220c29cc08ed9b415a63be720c1fd618daf263f4800c5d1562b33",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:slime-homecoming-pajama-quest": {
+    "description": "7672afc2c7f76c4b13d95eec8d7b3bc0c39940b1681fcf4b20f11988e8fad688",
+    "aiUse": "9ece4a4133e2db7e77fa448fef6b21266a79b35c40083808792ba8dc713147f7",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:s-l-i-m-e-simulated-life-in-manmade-environment-srfurst": {
+    "description": "358e5991f68d4c51fda4ca419cf14b3dcdcb905058ad12c769594c20e91650cc",
+    "aiUse": "9c96f6c42b5f94770b0d952f4e64eb80be504567daf321d6181466b93f4ac7e2",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:the-wind-remembers-sonel-lalphaes": {
+    "description": "8045d73ad88cf38db1e4f6887463b892ae2ee17911d9662d7816bf14cd41238c",
+    "aiUse": "92b6e9ada91c82e6b5457e9e8227c19e220f85e6d02a1cbdc5fc9cdac9d57ddd",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:marble-king-director-s-cut-marble-king-1-4-players": {
+    "description": "c21d7e5a26a7ce8003d9979ce213fa0675c7ea3bee1c75272f088eda68132709",
+    "aiUse": "a40630f34a6ee5125aa22ec2a449b0d7033a633acdba51f5333c8c6f5bbf985d",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:tall-enough-nurdauletsap": {
+    "description": "b47b92693345ea83d896f7498cb3dfa5aaee983a13e0286664fa14b11001b6ac",
+    "aiUse": "c9585f1d60b6fa453ba692346cdcd7b5d635042179f6ae7b9d4e0af05e7ac03f",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
   }
 }

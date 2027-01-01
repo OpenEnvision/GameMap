@@ -88079,5 +88079,239 @@
         "Paper and author public code reviewed; no license, game installations, saves, images, protected audio, data access or independent runs. Benchmark results not independently replicated."
       ]
     }
+  },
+  {
+    "id": "paper-arxiv-2610-33894",
+    "title": "WMEval: Evaluating Interactive World Models Grounded on Physical Simulations",
+    "description": "Benchmark comparing interactive world models with action-aligned physics simulation reference trajectories.",
+    "authors": "Lanxiang Hu, Yixin Huang, Abhilash Shankarampeta, Zilin Dai, Yuyuan Wu, Kun Qian, Junze Liu, Arvind Srinivasan, Mingjia Huo, Will Lin, Kai Zhong, Weiqi Zhang, Tian Wang, Qingjun Cui, Tajana Rosing, Hao Zhang",
+    "year": 2026,
+    "publication": "arXiv v2, 27 October 2026",
+    "referenceType": "preprint",
+    "primaryRole": "test",
+    "roles": [
+      "test",
+      "model"
+    ],
+    "topics": [
+      "Interactive world models",
+      "Physics-grounded evaluation",
+      "Action-aligned trajectories"
+    ],
+    "url": "https://arxiv.org/abs/2610.33894v2",
+    "arxivId": "2610.33894",
+    "pdfUrl": "https://arxiv.org/pdf/2610.33894v2",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2610.33894v2"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2610.33894v2"
+      }
+    ],
+    "classification": "Matched Unity and model action trajectories cover nine scenes and state-based references. Appendix E reports fixed setup and camera for a fluid case, nonzero Unity self-match errors, and sensitivity to judge sampling (Unity CSR 53 to 87 when K increases from 4 to 8 on the same questions). Some initial scene mismatches are excluded; VLM and visual state estimation introduce uncertainty. Pinned repository documents checksums, unsupported-action reporting, five-seed headline guidance, separately acquired checkpoints and credentialed judges. Dataset access and code license not independently established; no independent evaluation.",
+    "access": {
+      "codeStatus": "source-available",
+      "repositories": [
+        {
+          "kind": "benchmark",
+          "label": "hao-ai-lab/WMEval",
+          "url": "https://github.com/hao-ai-lab/WMEval",
+          "license": {
+            "name": "License not established",
+            "status": "unspecified"
+          }
+        }
+      ],
+      "projects": [
+        {
+          "label": "Author project page linked by repository",
+          "url": "https://snyhlx.github.io/wmeval-blog/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2610.33894v2"
+        },
+        {
+          "label": "Versioned paper method, evaluation and limitations",
+          "url": "https://arxiv.org/html/2610.33894v2"
+        },
+        {
+          "label": "Pinned author benchmark documentation",
+          "url": "https://github.com/hao-ai-lab/WMEval/blob/923b751f2bc355696c069ed09e928bac4c81abfa/README.md"
+        },
+        {
+          "label": "Pinned evaluation dimensions",
+          "url": "https://github.com/hao-ai-lab/WMEval/blob/923b751f2bc355696c069ed09e928bac4c81abfa/docs/evaluation_dimensions.md"
+        },
+        {
+          "label": "Pinned dataset revision receipt",
+          "url": "https://github.com/hao-ai-lab/WMEval/blob/923b751f2bc355696c069ed09e928bac4c81abfa/lite/DATASET_REVISION"
+        },
+        {
+          "label": "Pinned evaluation runner source",
+          "url": "https://github.com/hao-ai-lab/WMEval/blob/923b751f2bc355696c069ed09e928bac4c81abfa/tools/run_wmeval_lite.py"
+        }
+      ],
+      "notes": [
+        "Public repository source reviewed at 923b751f2bc355696c069ed09e928bac4c81abfa; root LICENSE returned not found. Dataset URL linked by README was not accessible. No videos, weights, data, credentials or runtime obtained. Current benchmark source documentation is distinct from the earlier paper results."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2507-18352",
+    "title": "Tiny is not small enough: High-quality, low-resource facial animation models through hybrid knowledge distillation",
+    "description": "Compact speech-driven facial animation using hybrid knowledge distillation for game-oriented resource constraints.",
+    "authors": "Zhen Han, Mattias Teye, Derek Yadgaroff, Judith Bütepage",
+    "year": 2025,
+    "publication": "ACM Transactions on Graphics 44(4), Article 104, July 2025; DOI 10.1145/3730929",
+    "referenceType": "journal-paper",
+    "primaryRole": "model",
+    "roles": [
+      "model",
+      "runtime"
+    ],
+    "topics": [
+      "Facial animation",
+      "Speech-driven animation",
+      "Knowledge distillation"
+    ],
+    "url": "https://arxiv.org/abs/2507.18352v3",
+    "arxivId": "2507.18352",
+    "pdfUrl": "https://arxiv.org/pdf/2507.18352v3",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2507.18352v3"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, evaluation and limitations",
+        "url": "https://arxiv.org/html/2507.18352v3"
+      }
+    ],
+    "classification": "A two-step distillation method combines pseudo-labels generated by a teacher and a compact model used as a second teacher. Convolutional and fully connected student models offer separate size or look-ahead tradeoffs; authors report a 3.4 MB variant and a low-latency variant using 81 ms future context, not necessarily the same model or end-to-end latency. Section 6.5 discusses 64 ms context jitter and 16.7 ms smoothing overhead. Evaluation focuses on neutral expression and an in-house face rig; cross-rig generalization remains limited. The author project site repository is a website, not a released implementation. No independent runtime, model, audio or video obtained.",
+    "access": {
+      "codeStatus": "not-found",
+      "repositories": [],
+      "projects": [
+        {
+          "label": "Author project page",
+          "url": "https://electronicarts.github.io/tiny-voice2face/"
+        }
+      ],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2507.18352v3"
+        },
+        {
+          "label": "Versioned paper method, evaluation and limitations",
+          "url": "https://arxiv.org/html/2507.18352v3"
+        },
+        {
+          "label": "Publisher DOI",
+          "url": "https://doi.org/10.1145/3730929"
+        },
+        {
+          "label": "Public author project website source, not implementation",
+          "url": "https://github.com/electronicarts/tiny-voice2face"
+        }
+      ],
+      "notes": [
+        "Implementation code not identified in the paper or linked project website source. No audio or video accessed, no independent inference."
+      ]
+    }
+  },
+  {
+    "id": "paper-arxiv-2006-07508",
+    "title": "Realistic Physics Based Character Controller",
+    "description": "Physics-based character control prototype with Unity animation references and reinforcement learning.",
+    "authors": "Joe Booth, Vladimir Ivanov",
+    "year": 2020,
+    "publication": "arXiv v1, 12 June 2020",
+    "referenceType": "preprint",
+    "primaryRole": "runtime",
+    "roles": [
+      "runtime",
+      "model"
+    ],
+    "topics": [
+      "Physics-based character animation",
+      "Animation imitation",
+      "Unity ML-Agents"
+    ],
+    "url": "https://arxiv.org/abs/2006.07508v1",
+    "arxivId": "2006.07508",
+    "pdfUrl": "https://arxiv.org/pdf/2006.07508v1",
+    "resourceIds": [],
+    "origins": [
+      {
+        "label": "Original author paper",
+        "url": "https://arxiv.org/abs/2006.07508v1"
+      }
+    ],
+    "citedSections": [
+      {
+        "label": "Versioned paper method, evaluation and limitations",
+        "url": "https://arxiv.org/pdf/2006.07508v1"
+      }
+    ],
+    "classification": "Sections 3–4 distinguish animation imitation with phase input from responsive user-control tracking of an animated reference. Authors compare joint-actuation variants and report reference-tracking behavior in a simple humanoid. Section 6 explicitly notes the limited controller and imperfect motion match, and proposes richer motion-capture references as future work. Pinned community-maintained Marathon Environments repository contains Apache-2.0 code and documents a preview controller based on Unity 2020.1 beta with older ML-Agents dependencies; it is not an officially supported production controller. No builds, animations or training run.",
+    "access": {
+      "codeStatus": "open-source",
+      "repositories": [
+        {
+          "kind": "implementation",
+          "label": "Unity-Technologies/marathon-envs",
+          "url": "https://github.com/Unity-Technologies/marathon-envs",
+          "license": {
+            "name": "Apache-2.0",
+            "status": "open-source",
+            "url": "https://github.com/Unity-Technologies/marathon-envs/blob/58852e9ac22eac56ca46d1780573cc6c32278a71/LICENSE"
+          }
+        }
+      ],
+      "projects": [],
+      "demos": [],
+      "reviewStatus": "source-reviewed",
+      "checkedAt": "2027-01-01",
+      "evidence": [
+        {
+          "label": "Original author paper",
+          "url": "https://arxiv.org/abs/2006.07508v1"
+        },
+        {
+          "label": "Versioned paper method, evaluation and limitations",
+          "url": "https://arxiv.org/pdf/2006.07508v1"
+        },
+        {
+          "label": "Pinned repository documentation",
+          "url": "https://github.com/Unity-Technologies/marathon-envs/blob/58852e9ac22eac56ca46d1780573cc6c32278a71/README.md"
+        },
+        {
+          "label": "Pinned project code license",
+          "url": "https://github.com/Unity-Technologies/marathon-envs/blob/58852e9ac22eac56ca46d1780573cc6c32278a71/LICENSE"
+        }
+      ],
+      "notes": [
+        "Author-reported experiments only. Source README describes the controller as preview and the repository as community maintained. Third-party animation and model terms remain separate. No old dependency installation, native build, audio or video accessed."
+      ]
+    }
   }
 ]
