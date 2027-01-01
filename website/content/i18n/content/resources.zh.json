@@ -4575,5 +4575,29 @@
   "resource:hexcore-rules-framework": {
     "summary": "具有 YAML 战役架构和独立校验命令行工具的 Godot 4.5 队伍 RPG 规则框架。",
     "detail": "固定版本的 Apache-2.0 C++26/Godot GDExtension 仓库明确说明它是框架，不是游戏或战役编辑器；将使用方的游戏场景和资产与规则、数据、架构校验和包加载分离。实际 hexcore-lint 入口支持战役或内容目录及存档文件，将架构、数据、资产根路径传入 lint_path，校验错误时返回非零退出码。作者说明 0.x API 尚不稳定，并记载了对绑定文档的 ctest 检查。这是固定源码观察，未独立运行、验证完整战役或声称 lint 能证明游戏可玩。较早的作者 itch 页面披露 AI 辅助代码，并单独署名 CC BY 4.0 的 SRD 5.1；框架许可不能自动覆盖所有战役或资产。未安装、下载游戏包、获取音频或登录。"
+  },
+  "resource:nock3d-heavenfyoumissed": {
+    "summary": "面向智能体的代码定义三维场景与素材创作工具，带实时查看器和 GLB 导出。",
+    "detail": "固定 Apache-2.0 仓库声明私有 Node 软件包、Three.js 依赖、CLI 与查看器、场景建模技能及测试脚本。作者文档描述数据化场景、程序化模型和供其他编辑器使用的 GLB 导出。示例截图和演示为作者材料，未独立验证导出质量、编辑器兼容性，未安装、运行或生成素材；素材许可独立。"
+  },
+  "resource:forjia-acpdk": {
+    "summary": "跨引擎游戏生产智能体技能、确定性 Python 工具包与共享引擎操作契约。",
+    "detail": "固定 Apache-2.0 架构文档描述技能、Python CLI、轻量 MCP 服务以及具有 MCP、CLI、计算机操作和人工回退的十二项引擎契约。已知缺陷文档明确指出 Unity、Unreal 与 O3DE 尚缺全面真实编辑器操作测试，部分操作仍为手工步骤，模型驱动的一次性端到端生产未测试。仅为作者报告，未安装、使用凭据、运行引擎或发布。"
+  },
+  "resource:playreel-senrecep": {
+    "summary": "Claude Code 游戏润色技能插件，强调脚本试玩、性能测量和前后视觉证据。",
+    "detail": "固定 MIT README 与市场清单描述逐项添加渲染技术、脚本化浏览器试玩及截图和测量对比。作者展示保持配送游戏规则但改变表现的示例，属作者证据而非独立验证。具体画面和性能技术针对 Three.js；Phaser 和 Godot 仅有指导而无对应技术代码。未安装、运行游戏、使用媒体或复现性能。"
+  },
+  "resource:whetstone-galaxygaming9999": {
+    "summary": "面向浏览器的 WebGPU 三维游戏引擎与编辑器，带命令行场景检查和智能体工具。",
+    "detail": "固定 MIT README 和 CLI 源码描述场景编辑器、JavaScript 游戏规则、WebGPU 渲染、场景检查及脚本化静帧捕获。作者比较明确将测试限制在一台 Windows Intel Iris Xe 笔记本的 Chrome 和 Edge；未声称支持主机或手机导出、联网或可视化脚本。公开图库是最高设置静态渲染，并非普通游戏证据。未下载、安装、执行代码、使用媒体或独立验证性能。"
+  },
+  "resource:evercore-sim-daku-seikatsu": {
+    "summary": "本地无界面游戏世界模拟工具包，提供情境创作、自主居民和因果任务记录。",
+    "detail": "固定 Apache-2.0 Python 软件包声明零运行时依赖，并描述由提示生成情境后以种子运行、无需持续模型调用的模拟。本地支持契约将确定性限制在相同的受支持特性标记、种子、Python 行为和命令序列。Unity、Unreal 适配器及公开托管仍属实验；作者报告一次本地 Ollama/Qwen 验收冒烟，并非通用兼容证明。草稿版本不等同于发布版本。未安装软件、使用凭据、本地模型、运行时或测试托管。"
+  },
+  "resource:jade-pass-html5-wanghl": {
+    "summary": "具有本地浏览器演示的 HTML5 Canvas 奇幻精灵目录与帧元数据素材包。",
+    "detail": "固定作者 README 声明 302 个 AI 辅助像素素材名称、328 个 PNG 文件及帧布局元数据、目录和 Canvas 辅助接口。仓库中的 Node 测试静态验证清单一致性、PNG 文件头、尺寸及锚点。作者声明代码和素材采用 MIT；未单独验证素材复用或第三方来源。未下载素材、安装软件、运行浏览器演示或执行测试。"
   }
 }

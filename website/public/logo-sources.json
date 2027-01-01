@@ -10623,5 +10623,59 @@
     "logoSourceUrl": null,
     "notes": "Public pinned maintainer repository and Apache-2.0 license; older author page separately identifies creator and AI-assisted code. No logo or asset adopted; source-only review.",
     "sha256": null
+  },
+  "nock3d-heavenfyoumissed": {
+    "organization": "HeavenFYouMissed",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator handle only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "forjia-acpdk": {
+    "organization": "acpdk",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator handle only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "playreel-senrecep": {
+    "organization": "senrecep",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/senrecep/playreel/blob/e0410a9009198020744fea5b865cdeff3f735c46/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator handle only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "whetstone-galaxygaming9999": {
+    "organization": "galaxygaming9999-hub (Whetstone authors)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/LICENSE.txt",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "evercore-sim-daku-seikatsu": {
+    "organization": "Daku-Seikatsu",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
+  },
+  "jade-pass-html5-wanghl": {
+    "organization": "Wanghl-WHU (Jade Pass contributors)",
+    "kind": "creator",
+    "asset": null,
+    "sourceUrl": "https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/LICENSE",
+    "logoSourceUrl": null,
+    "notes": "Public pinned maintainer repository and license; creator identity only. No logo, media, installation, execution or independent validation.",
+    "sha256": null
   }
 }

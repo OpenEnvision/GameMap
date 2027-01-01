@@ -853,5 +853,51 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "playreel-senrecep",
+    "name": "playreel",
+    "category": "production",
+    "type": "skill",
+    "collection": "tools",
+    "summary": "Claude Code game-polish skill plugin emphasizing scripted play, measured performance and before/after visual evidence.",
+    "detail": "Pinned MIT README and marketplace manifest describe one rendering technique at a time, scripted browser play and comparison of screenshots and measurements. Author shows a delivery-game example retaining the rules while changing presentation; the examples are author evidence, not independent validation. Concrete look/performance techniques target Three.js; Phaser and Godot receive guidance rather than supplied technique code. No installation, game execution, media use or performance reproduction performed.",
+    "url": "https://github.com/senrecep/playreel",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/senrecep/playreel/tree/e0410a9009198020744fea5b865cdeff3f735c46"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/senrecep/playreel/blob/e0410a9009198020744fea5b865cdeff3f735c46/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/senrecep/playreel/blob/e0410a9009198020744fea5b865cdeff3f735c46/LICENSE"
+      },
+      {
+        "label": "Pinned .claude-plugin/marketplace.json",
+        "url": "https://github.com/senrecep/playreel/blob/e0410a9009198020744fea5b865cdeff3f735c46/.claude-plugin/marketplace.json"
+      }
+    ],
+    "tags": [
+      "Claude Code",
+      "Game rendering",
+      "Three.js",
+      "Playtesting",
+      "Visual QA"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test"
+    ],
+    "dimensions": [
+      "2d",
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]

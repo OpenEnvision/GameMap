@@ -15058,5 +15058,197 @@
       "查阅作者页面和作者公开的真实游戏画面。",
       "观察虚构局内状态；未独立运行、获取游戏包或音频。"
     ]
+  },
+  "example:nile-legends-nile-legend-1000-levels": {
+    "description": "具有探索和关卡目标的渲染埃及题材冒险游戏。",
+    "aiUse": "作者披露 AI 辅助代码与内容。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:shadow-array-peter-ycs": {
+    "description": "具有关卡推进和对齐目标的限时像素风方块排列谜题。",
+    "aiUse": "作者披露 OpenAI Codex 参与游戏代码、像素艺术程序、界面和本地化。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:cihan-mehmetsamilokten-lab": {
+    "description": "具有地图探索、贸易与资源管理的历史题材虚构策略游戏。",
+    "aiUse": "作者披露 AI 辅助代码、文本和艺术素材。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:tickaboo-floe-parade-studio": {
+    "description": "具有卡通幽灵猫、共享倒计时与星星收集的时间循环灯笼解谜游戏。",
+    "aiUse": "作者披露 OpenAI Codex 参与设计、代码、矢量图形、文本与测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:10-second-chef-pythonsnake-fab": {
+    "description": "具有限时订单与食材排序的卡通烹饪街机游戏。",
+    "aiUse": "作者披露 Muse 参与代码和美术。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:pixel-pop-train-color-puzzle-wishgg": {
+    "description": "通过车厢顺序清除图案中匹配色块的彩色火车谜题。",
+    "aiUse": "作者披露 AI 辅助代码、图形和文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:selfwake-csaf-core-systems-asset-factory": {
+    "description": "具有过去移动轨迹、收集物与分数推进的竖屏时间循环街机游戏。",
+    "aiUse": "作者披露 AI 辅助代码、图形和文本，采用程序绘制视觉与 AI 辅助背景。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:christmas-morning-simulator-3up-moon": {
+    "description": "具有礼物计分和收集推进的温馨像素风拆礼物游戏。",
+    "aiUse": "作者披露 CodePen AI 与 OpenAI Codex 辅助编程和测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:california-city-lightstick": {
+    "description": "具有驾驶玩法与代码生成城市几何的风格化开放城市探索游戏。",
+    "aiUse": "作者披露 AI 辅助代码、图形和文本，大部分世界由代码生成。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:rex-bites-jc-buenaventura": {
+    "description": "具有等距收集和横版跑酷模式的复古体素恐龙街机游戏。",
+    "aiUse": "作者披露 Gemini 参与 Godot 游戏玩法，Meshy 参与三维恐龙模型。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:harborhaven-sails-siege-unbentstudios": {
+    "description": "具有贸易、探索与岛屿聚落建设的彩色虚构航海冒险。",
+    "aiUse": "作者披露生成式 AI 辅助编程，并称公开游戏媒体源于实际游戏捕获。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:monrpg-kalbiribs": {
+    "description": "具有任务与虚构首领遭遇的渲染开放世界奇幻角色扮演冒险。",
+    "aiUse": "作者披露 AI 辅助代码和文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:ruckbau-demo-wr-n": {
+    "description": "具有方块回收与建设项目的平静第一人称体素城市重建试玩。",
+    "aiUse": "作者披露 AI 助手参与代码及大部分局内文本，人工负责设计和试玩。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:the-dying-dawn-yussifii": {
+    "description": "具有村庄任务、探索和角色成长的低多边形奇幻角色扮演冒险。",
+    "aiUse": "作者披露 AI 辅助代码。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:slap-yourself-the-pl-arifur49": {
+    "description": "具有房间目标、探索和物品栏的虚构第一人称时间旅行冒险。",
+    "aiUse": "作者披露 AI 辅助代码。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:mahasona-the-awakening-dhanushkasampath": {
+    "description": "具有昼夜活动和虚构板球玩法的民俗题材村庄冒险。",
+    "aiUse": "作者披露 AI 辅助代码、图形、声音和文本。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:revline-car-dealer-racing-game-source-revlinegarage": {
+    "description": "具有赛车与车辆管理的虚构城市驾驶和汽车经销原型。",
+    "aiUse": "作者披露 AI 辅助 JavaScript、局内文本和视觉元素。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:deepvein-anstapnever": {
+    "description": "具有矿石收集、交易、装备成长与虚构矿井守护者的第三人称渲染采矿冒险。",
+    "aiUse": "作者披露 OpenAI Codex 参与游戏代码、生产工具、环境与测试，第三方素材另有署名。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:crown-cart-miguel-branco-miguelbranco80": {
+    "description": "具有聚落建设和资源推进的渲染虚构中世纪即时策略游戏。",
+    "aiUse": "作者披露 OpenAI Codex Persistent 模式参与游戏开发。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:drive-the-t-boston2193": {
+    "description": "具有多个虚拟线路和时段设置的渲染第一人称地铁观光模拟游戏。",
+    "aiUse": "作者称游戏使用 Claude 开发。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:grow-a-plant-nafayfaisel-tech": {
+    "description": "具有成长推进与宠物伙伴的风格化虚拟植物养护模拟游戏。",
+    "aiUse": "作者披露 Claude 与 Astra 参与开发。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:dusk-ace-tomstagg": {
+    "description": "在渲染秋季湖泊和山脉上展开的虚构飞行街机游戏。",
+    "aiUse": "作者披露 Claude Code 中的 Claude Opus 5.6 参与开发。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:puppy-simulator-arnavt14": {
+    "description": "具有家庭场景交互和户外探索的彩色虚拟小狗冒险游戏。",
+    "aiUse": "作者披露 Claude Code 参与开发，并报告自动化游戏规则测试。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
+  },
+  "example:sapline-express-nearbycoder": {
+    "description": "具有季节运输和成长环目标的插画式微型铁路经营游戏。",
+    "aiUse": "作者披露 OpenAI Codex 和 Blood 参与游戏生产，原创艺术使用 AI 辅助。",
+    "steps": [
+      "查阅作者页面和作者公开的真实游戏画面。",
+      "观察虚构局内状态；未独立运行、获取游戏包或音频。"
+    ]
   }
 }

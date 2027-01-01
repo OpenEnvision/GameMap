@@ -25555,5 +25555,149 @@
     "description": "aea3730aaf54992a85d240ebaf4d266a42af3ca9a2cef4975041b1248673477f",
     "aiUse": "e04784b569b982481ef5d8200dd558c7ac185e962e44babe2ce9e05f65915248",
     "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "resource:nock3d-heavenfyoumissed": {
+    "summary": "1a7315874a90f9f4c1e51c002bf3b6b7032951dddf3f11eff0355c2190ea80ec",
+    "detail": "41ea43196111a4edd2a88ff1ce497b8de144baae732aaefd53f2d340f59755b4"
+  },
+  "resource:forjia-acpdk": {
+    "summary": "b443ed6e08b8c7bab00837d1105fad57a8ce476fe9c12782a9a226b76f227ec5",
+    "detail": "7c8d3570f9861b9d554dad6d904f406b8946cca16ef27c1c442efc9444ab2725"
+  },
+  "resource:playreel-senrecep": {
+    "summary": "5f4e4de54a17f9444cef2cc41ad88b6b5d551e886aca376821cea311febce767",
+    "detail": "6aac67b7e2c614455a52f4dbc40e91f4259435745c507ece6997ba38a108b2ab"
+  },
+  "resource:whetstone-galaxygaming9999": {
+    "summary": "861f27b0c7dc88325bac6b7e463ae419e2f7fda2d517a92185778469b209f7cf",
+    "detail": "d2c3bf4523dff05b30f76d83ae72ad4db91da230ba3ab69ef6612c61b8f0c8bc"
+  },
+  "resource:evercore-sim-daku-seikatsu": {
+    "summary": "a3882f4e451360952dfd79c2da8d2285c28209a3360a716ec7e3e3cb398e66fc",
+    "detail": "571a70a74d9d1ed83f3b644a574ab938c5453b5d55330b92f77637d6e394a909"
+  },
+  "resource:jade-pass-html5-wanghl": {
+    "summary": "bc616f2bf198feb6a0cd3bfd069240d577c6271c5a1f8d5de3f2747202d1a6f2",
+    "detail": "df3b5fc42cc579c1aac32d0f992178a7664ab339c05bfae7e3d00737e4bab73a"
+  },
+  "example:nile-legends-nile-legend-1000-levels": {
+    "description": "3d8caa27ab264c4aa53f88f02a09d1698a779c22c57505a7f684e1dea2911c2e",
+    "aiUse": "b06955fab567d3297e26b13721445d87226f8e495603e9122eccb7794dc85df9",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:shadow-array-peter-ycs": {
+    "description": "144bc1d9471ef852f64742db31f40935afb11b6f08cd5ba017a441538b070203",
+    "aiUse": "4e4af1dbc87a69e00c3bcf6f3875fe5de4f8ce9fe47db0d1faf0c92327e77c8d",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:cihan-mehmetsamilokten-lab": {
+    "description": "fd2090ddcf0b6a3c7c0bf4f9ae8d60395d4da4936ee1fb795b4c6aac5dbd582e",
+    "aiUse": "0a91f2024b9ea4dc092bc2ee84abda0f85676dea080e9766629546bd7d1b74b2",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:tickaboo-floe-parade-studio": {
+    "description": "7b8a13d264f8eeaab7d9a93e3b02a5c86e04c4176bdcf86045a57d989a54860c",
+    "aiUse": "294250feb887ae50528665b277a405d0a0c354e89dccf8db8887f3762deb06cb",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:10-second-chef-pythonsnake-fab": {
+    "description": "00ae5c2f38f088d7e74630f2c8873c06e1c6abe2c56de5983586072b5466c9d4",
+    "aiUse": "0372450b0a508e00a0c5493a289d61dfee8b53f0f6ebe417c1e53cccdb09d3cd",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:pixel-pop-train-color-puzzle-wishgg": {
+    "description": "7e8a6540e98e7e347020195fd51f32df3036462800e3d441e467c42d2c020d7e",
+    "aiUse": "dc9f09961866d51366f3c17fa50713c5b9c45384549842e8f22149b36ba411e8",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:selfwake-csaf-core-systems-asset-factory": {
+    "description": "fa4c1186f50345dfc1d6ec26e579e1581fbba51822361dcc6bcf474edfb204ae",
+    "aiUse": "53012ce9ea7abc038724692a8b9efe29781f90f60a910664979c122aa45ed362",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:christmas-morning-simulator-3up-moon": {
+    "description": "94888baf64d693bc212b1209c8173b2b8082ce7d5e4a70c9cdd1828a7236ddc3",
+    "aiUse": "2a4c4f1fed40491522a8b96ca3f4bf5cfea71b55f4f4a6fa349fcf404cf7131a",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:california-city-lightstick": {
+    "description": "11a8c9665f58a4f57e1846db03faa9c38ea8f3f27e85936129d53b3a61ed973f",
+    "aiUse": "ea444286eeba569f6969a713d30dfd056664e2252ea328e5c4538b4d68c463ec",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:rex-bites-jc-buenaventura": {
+    "description": "48812a5f25e2534204a507dd1cc0432075c370b296cb1076c5935d885138c626",
+    "aiUse": "5d8a5c3b2f38b63ecf61bfd324aa50f983ed20017323568fb727e7fdbba6bb5a",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:harborhaven-sails-siege-unbentstudios": {
+    "description": "c6eecffe76d76e3eee7365a4874fb559a4abdb4f2f6208ddf75b8f060513569e",
+    "aiUse": "e8aab789a798e58f7009ce5aa265da0d31ebb9a6d721ea50b47e762cfaf72355",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:monrpg-kalbiribs": {
+    "description": "8083813ae7d66d0eb604bc48752291a382a4209e8e4bb2f61ddd0bc64b3c8de7",
+    "aiUse": "25da4c382fe13454d6a7140cac875a4b6cfa2ec18da5ffc2e0d3800b64142793",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:ruckbau-demo-wr-n": {
+    "description": "2245685dd53c9f03052304ad90738dc5daa2fc7d17c0cf3abae7fa8810cbc77c",
+    "aiUse": "d9416d518dbe0afe9c35a14fba4c02ddb34d4b4bf6dbbdc8d4d3163ade617c18",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:the-dying-dawn-yussifii": {
+    "description": "d7783819042e7b518aa48c053a4e390f5c18943c090e794e7acb981fb9affd59",
+    "aiUse": "6096b57fd1f714c625c3d710a6c3005c05c26716969160687c46e0907a5ca864",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:slap-yourself-the-pl-arifur49": {
+    "description": "525b539d3600d560f832b3698895dfdecb3190d3c35b26aaf29e1434c20d1e3b",
+    "aiUse": "6096b57fd1f714c625c3d710a6c3005c05c26716969160687c46e0907a5ca864",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:mahasona-the-awakening-dhanushkasampath": {
+    "description": "c52cec6af123281219a80c06997713a2db11c9e510e21ea540ed2dc6b546566a",
+    "aiUse": "e04784b569b982481ef5d8200dd558c7ac185e962e44babe2ce9e05f65915248",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:revline-car-dealer-racing-game-source-revlinegarage": {
+    "description": "a1b8776e457a52446f8e844c20cfe0b80cc34e2b053a2ff953ef6ac7d395a1b5",
+    "aiUse": "19c7db47093d6ab2b57ee3afa383acedb4d65c938e5a0a7ccdb9efec94b75246",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:deepvein-anstapnever": {
+    "description": "aaffa41eba87a67a5ed7ed1d68143d8c85cb457c8b19d91ad2aa8bc4c23e35f9",
+    "aiUse": "5c155457a4da44605adf5838f80d28105657c66e76e039cd648e6263d22c5ac7",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:crown-cart-miguel-branco-miguelbranco80": {
+    "description": "d36c3e9af2e560950c6aeed069674ec97418492e46d4d0841432abf5acdee2c4",
+    "aiUse": "ea08a037afbc056a6a35d1bb84e62343b0a2ca3ff4b09cac131d4dd4ede1a0be",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:drive-the-t-boston2193": {
+    "description": "b28c6ab279aa8d1097723a963f052f6a4d1e51580c5d5f29abda565abf8344d3",
+    "aiUse": "f7b1e1ad1d5da09a2f991aa44c9ee92726bdb6782e57452f2b62e8dd5af8f479",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:grow-a-plant-nafayfaisel-tech": {
+    "description": "0f80b98cdcac81b5f260153ddc012036f389afaeabbe103e4700105ed90a54e7",
+    "aiUse": "3d13d621aa45f5a1c136269a7081f16c881faa0fab2f4a703692889bf78f5cc4",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:dusk-ace-tomstagg": {
+    "description": "66d9b13cfa6af62bed7f38bb6472a11282b7647797dca84ba009146b62db498d",
+    "aiUse": "b8a240613a5b9d1a2918bc3f950e4e24637baf32f7c87ba062e138c79e2843f0",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:puppy-simulator-arnavt14": {
+    "description": "9f9b81932a96505f2c430a6ee159fee484e2de8a97713c817127433d6091d165",
+    "aiUse": "cb23c774586216395a7210af918d885c52256513a767e8e15e9482e3d09dfd57",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
+  },
+  "example:sapline-express-nearbycoder": {
+    "description": "48060229d33a31d4233e5acc6d5e0e98f37863788158f030b7488413fd9bdd56",
+    "aiUse": "10012e123b97aa2d06d9b78a7fc3f8369677fc2af4047ead283db141e4a5feea",
+    "steps": "a28857a02893f67835ce2fbde5502d5973b3fa47faef387017a06f1ac3528fb9"
   }
 }

@@ -669,6 +669,12 @@
 | Godot Skills (vl4dt) | RoboCat (vl4dt) | 维护者 | [一手来源](https://github.com/vl4dt/godot-skills/blob/5632f73596f8f0f7dc120ddb0b98556cbf3eaeb8/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Blender Agent Studio | Bars (ifBars) | 维护者 | [一手来源](https://github.com/ifBars/blender-agent-studio/blob/7064352f6e1aa812518ad9da320bb7737f97232b/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 | Hexcore | Sean Wragg (sean3z) | 维护者 | [一手来源](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Nock3D | HeavenFYouMissed | 维护者 | [一手来源](https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| ForjIA | acpdk | 维护者 | [一手来源](https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| playreel | senrecep | 维护者 | [一手来源](https://github.com/senrecep/playreel/blob/e0410a9009198020744fea5b865cdeff3f735c46/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Whetstone | galaxygaming9999-hub (Whetstone authors) | 维护者 | [一手来源](https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/LICENSE.txt) | 仅署名维护者 | 仅显示维护者名称 |
+| Evercore | Daku-Seikatsu | 维护者 | [一手来源](https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
+| Jade Pass HTML5 | Wanghl-WHU (Jade Pass contributors) | 维护者 | [一手来源](https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/LICENSE) | 仅署名维护者 | 仅显示维护者名称 |
 
 ## 署名说明
 
@@ -3315,3 +3321,27 @@ MIT 版权声明只有年份，未具名；仅署名仓库维护者 satelliteofl
 ### Hexcore
 
 维护者：Sean Wragg (sean3z)。固定仓库提交：[003e3dbc59e3](https://github.com/sean3z/hexcore/tree/003e3dbc59e3092594f77fc6003be65e60cf8c40)；[Apache-2.0 许可](https://github.com/sean3z/hexcore/blob/003e3dbc59e3092594f77fc6003be65e60cf8c40/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未安装或执行。
+
+### Nock3D
+
+维护者：HeavenFYouMissed。固定仓库提交：[484a1d4e3cd4](https://github.com/HeavenFYouMissed/nock3d/tree/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1)；[Apache-2.0 许可](https://github.com/HeavenFYouMissed/nock3d/blob/484a1d4e3cd47d5b932d40e3e5303fde7469c1e1/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### ForjIA
+
+维护者：acpdk。固定仓库提交：[44c77b1727be](https://github.com/acpdk/forjia/tree/44c77b1727be640667ba19092d0066a9b2dd7f7a)；[Apache-2.0 许可](https://github.com/acpdk/forjia/blob/44c77b1727be640667ba19092d0066a9b2dd7f7a/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### playreel
+
+维护者：senrecep。固定仓库提交：[e0410a900919](https://github.com/senrecep/playreel/tree/e0410a9009198020744fea5b865cdeff3f735c46)；[MIT 许可](https://github.com/senrecep/playreel/blob/e0410a9009198020744fea5b865cdeff3f735c46/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Whetstone
+
+维护者：galaxygaming9999-hub (Whetstone authors)。固定仓库提交：[19413d3dcaf4](https://github.com/galaxygaming9999-hub/whetstone/tree/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9)；[MIT 许可](https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/LICENSE.txt)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Evercore
+
+维护者：Daku-Seikatsu。固定仓库提交：[ccc96d9646f9](https://github.com/Daku-Seikatsu/evercore-sim/tree/ccc96d9646f97446ce5dab3aab7719051486b14a)；[Apache-2.0 许可](https://github.com/Daku-Seikatsu/evercore-sim/blob/ccc96d9646f97446ce5dab3aab7719051486b14a/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。
+
+### Jade Pass HTML5
+
+维护者：Wanghl-WHU (Jade Pass contributors)。固定仓库提交：[63c3b4ce3f53](https://github.com/Wanghl-WHU/JadePass-HTML5/tree/63c3b4ce3f531aabccbb41961f265e987e5a2eeb)；[MIT 许可](https://github.com/Wanghl-WHU/JadePass-HTML5/blob/63c3b4ce3f531aabccbb41961f265e987e5a2eeb/LICENSE)。仅收录公开资源与维护者名称，未采用标志或媒体，未执行或安装。

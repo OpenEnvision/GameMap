@@ -3121,5 +3121,55 @@
     ],
     "year": 2026,
     "verified": "2027-01-01"
+  },
+  {
+    "id": "whetstone-galaxygaming9999",
+    "name": "Whetstone",
+    "category": "engines",
+    "type": "framework",
+    "collection": "tools",
+    "summary": "Browser-first WebGPU 3D game engine and editor with command-line scene checks and agent-facing tooling.",
+    "detail": "Pinned MIT README and CLI source describe a scene editor, JavaScript game rules, WebGPU renderer, scene checks and scripted still capture. Author comparison explicitly limits testing to a single Windows Intel Iris Xe laptop in Chrome and Edge; no console/mobile export, online play or visual scripting are claimed. Gallery pictures are highest-setting still renders, not ordinary gameplay evidence. No download, installation, code execution, media or independent performance verification.",
+    "url": "https://github.com/galaxygaming9999-hub/whetstone",
+    "links": [
+      {
+        "label": "Pinned original source",
+        "url": "https://github.com/galaxygaming9999-hub/whetstone/tree/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9"
+      },
+      {
+        "label": "Pinned README.md",
+        "url": "https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/README.md"
+      },
+      {
+        "label": "Pinned code license",
+        "url": "https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/LICENSE.txt"
+      },
+      {
+        "label": "Pinned docs/THREEJS.md",
+        "url": "https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/docs/THREEJS.md"
+      },
+      {
+        "label": "Pinned tools/whet.mjs",
+        "url": "https://github.com/galaxygaming9999-hub/whetstone/blob/19413d3dcaf4e7ed1006f04568a5ece4e7a329a9/tools/whet.mjs"
+      }
+    ],
+    "tags": [
+      "WebGPU",
+      "Game engine",
+      "Scene editor",
+      "Agent tooling",
+      "Rendering"
+    ],
+    "stages": [
+      "code",
+      "scene",
+      "test",
+      "ship"
+    ],
+    "dimensions": [
+      "3d"
+    ],
+    "year": 2026,
+    "verified": "2027-01-01"
   }
 ]
